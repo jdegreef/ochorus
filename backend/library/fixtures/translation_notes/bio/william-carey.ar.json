@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "william-carey",
+ "language": "ar",
+ "job_issue": 8650,
+ "references": [
+  {
+   "reference": "Psalms 46:10",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Isaiah 54:2",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  }
+ ]
+}
