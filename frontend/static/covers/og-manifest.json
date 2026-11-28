@@ -6809,6 +6809,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ar/a-retrospect": {
+			"ground": "aa1a973a7f28dbdf21a7f9c0a4f6edf29078aa29a58f2d65b77d692d3ec6bade",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "ebaa8266fbf9c81056d706f1167947feb843be101f97d1744e22960f81007206",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ar/a-retrospect-children": {
 			"ground": "8bcdf218d8e8d900cbc063e27798884b7113002b345dd9917e8c33dff33665d2",
 			"style": "revival",
@@ -6986,6 +7001,21 @@
 				255,
 				540
 			]
+		},
+		"ar/answers-to-prayer": {
+			"ground": "5e52fa886edf6984b285bfe491d05571d3a255684bf294612022ade6819ac40e",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "ebaa8266fbf9c81056d706f1167947feb843be101f97d1744e22960f81007206",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
+			"caps": false,
+			"sitemark": null
 		},
 		"ar/around-the-wicket-gate": {
 			"ground": "4af94a4e0217fe54ffa3731833b3c8eb052d52b46f798e15bd4d4d74d5382d73",
@@ -24124,6 +24154,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/a-retrospect": {
+			"ground": "8418bc157f0c0f16db1846c603816eacb4f21b04b1ce946adc96a114c828e640",
+			"style": "revival",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "f36feae5363a90b83288a44fbd3d4f2a1b774d41f412b88d508596e52f368b4b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"hi/a-retrospect-children": {
 			"ground": "e3267bebb8bc0b733c8911414290b923de0338a59192508a2397703577bdfe33",
 			"style": "revival",
@@ -34448,6 +34493,21 @@
 				509
 			]
 		},
+		"lg/a-retrospect": {
+			"ground": "fe97abff661dea736bcc42ea0c4319b56ce6a6fbd663ec000a52cc872cbd2d92",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "67ca80b3d0add450af4848e579b7b1d4d64ad8222bef3305aac6010eed6a4104",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"lg/a-retrospect-children": {
 			"ground": "c3f635bdee82227aacce7319d1907208e56d3c4bd1d9ebca128bd0b1d0981691",
 			"style": "revival",
@@ -34669,6 +34729,21 @@
 				250,
 				545
 			]
+		},
+		"lg/answers-to-prayer": {
+			"ground": "b9f921c3311d7cf0dc81243225e558cebab0ebc64cf05a73033f3d11ec0d15aa",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "67ca80b3d0add450af4848e579b7b1d4d64ad8222bef3305aac6010eed6a4104",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
+			"caps": false,
+			"sitemark": null
 		},
 		"lg/around-the-wicket-gate": {
 			"ground": "1b257a847092cab8af4f7c6d5b1f6827fa059678ba1805331c20bff58f2d4d6c",
@@ -53415,6 +53490,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"uk/a-retrospect": {
+			"ground": "cb7350bf97d2392acdc14113f1418d3d5442fe421b25c746d9a7350f8ef586c8",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e2505b6416608a7d2de159aeb3c3c2b29c8caa5ea84e7cd0a776a13b03577fcd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"uk/a-retrospect-children": {
 			"ground": "11faca10402a361a0b5e3e17ae207041ab75c9d351c1686dfbb779f9e908db84",
 			"style": "revival",
@@ -55275,6 +55365,39 @@
 			"middle": [
 				276,
 				519
+			]
+		},
+		"uk/the-christians-secret-of-a-happy-life-4": {
+			"ground": "b3377471544949a4a4f2abcf9be13daffe9d4d788b2d20e77fd66c4ca76482ab",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e2505b6416608a7d2de159aeb3c3c2b29c8caa5ea84e7cd0a776a13b03577fcd",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[169, 218, 431, 300],
+					[161, 290, 439, 372],
+					[91, 362, 509, 444],
+					[218, 435, 382, 517]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				223,
+				572
 			]
 		},
 		"uk/the-fourfold-gospel": {
