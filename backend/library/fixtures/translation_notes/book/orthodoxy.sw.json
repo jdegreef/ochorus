@@ -1,0 +1,85 @@
+{
+ "kind": "book",
+ "slug": "orthodoxy",
+ "language": "sw",
+ "job_issue": 8532,
+ "references": [
+  {
+   "reference": "John 8:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 19:24",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 19:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 22:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 1:52",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Job 3:16",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Proverbs 23:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Song of Solomon 6:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 26:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 20:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 9:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 19:40",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Job 38:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 14:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 2:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 4:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  }
+ ]
+}

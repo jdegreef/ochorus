@@ -8088,6 +8088,36 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ar/orthodoxy": {
+			"ground": "4d57e00f9602ca893b5a5c2acb9c216a140f6e27d27fcbc7cf24f620d8ee45ab",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "ebaa8266fbf9c81056d706f1167947feb843be101f97d1744e22960f81007206",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[137, 102, 463, 131]
+				],
+				"title": [
+					[144, 344, 456, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				514
+			]
+		},
 		"ar/pilgrims-progress": {
 			"ground": "9e0a4426d01ec0414ece972b8d364cf3de899d5eabe0454eb42ab30f468d8fe7",
 			"style": "press",
@@ -36034,6 +36064,37 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"lg/orthodoxy": {
+			"ground": "8cf7ca54c7b522db28c54eed8e0c7e163abd9db122c26b22a9bd67e778831296",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "67ca80b3d0add450af4848e579b7b1d4d64ad8222bef3305aac6010eed6a4104",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[137, 102, 463, 131]
+				],
+				"title": [
+					[157, 321, 443, 403],
+					[185, 391, 415, 473]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				270,
+				525
+			]
+		},
 		"lg/pilgrims-progress": {
 			"ground": "70a60aa20638bb200073879645130b7856329ee0c52ea24d17f71965158d71b3",
 			"style": "press",
@@ -49080,6 +49141,36 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"sw/orthodoxy": {
+			"ground": "e1ef326668c0890301066cc8fa09894ab5e39c4c1203e5baac3b3d03719e9a7b",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "67ca80b3d0add450af4848e579b7b1d4d64ad8222bef3305aac6010eed6a4104",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[137, 102, 463, 131]
+				],
+				"title": [
+					[91, 348, 509, 445]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				299,
+				496
+			]
+		},
 		"sw/pandita-ramabai-a-life-children": {
 			"ground": "082a0ae07be505929fd1a78b8c106405d703880cf2dbcade8ceacc7b33ba9928",
 			"style": "young",
@@ -55028,6 +55119,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"uk/orthodoxy": {
+			"ground": "ec91a81cec656bba8547bc80c09a28e4981ac1354b35ff2c777bb1c0c5c1b0eb",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e2505b6416608a7d2de159aeb3c3c2b29c8caa5ea84e7cd0a776a13b03577fcd",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[137, 102, 463, 131]
+				],
+				"title": [
+					[100, 348, 500, 445]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				299,
+				496
+			]
 		},
 		"uk/pilgrims-progress": {
 			"ground": "3a15ca7b869df47ff721b290a360bc2a19c6d2e1e668e7eda915e727264a74e1",
