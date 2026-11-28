@@ -5,40 +5,137 @@
  "job_issue": 9127,
  "references": [
   {
-   "reference": "Isaiah 9:6",
-   "status": "mined",
-   "block_index": 0,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Hebrews 11:1a",
+   "reference": "Hebrews 11:1",
    "status": "mined",
    "block_index": 1,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 11:27",
+   "status": "mined",
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Philippians 3:8",
+   "status": "mined",
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Hebrews 13:8",
+   "status": "mined",
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Hebrews 1:10",
+   "status": "mined",
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Hebrews 1:11-12",
+   "status": "mined",
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Hebrews 2:11",
+   "status": "mined",
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Colossians 1:20",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 57:21",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Philippians 4:7",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 112:7",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 85:8",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Romans 5:1",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 37:37",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 45:22",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Hebrews 3:13",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Proverbs 9:6",
+   "status": "mined",
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 9:6",
+   "status": "self_rendered",
+   "block_index": 0
   },
   {
    "reference": "Isaiah 9:6a",
-   "status": "mined",
-   "block_index": 0,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 0
   },
   {
    "reference": "1 Timothy 3:16a",
-   "status": "mined",
-   "block_index": 6,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 6
   },
   {
    "reference": "1 Timothy 3:15b",
-   "status": "mined",
-   "block_index": 6,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 6
   },
   {
    "reference": "Isaiah 9:6b",
-   "status": "mined",
-   "block_index": 0,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 0
   },
   {
    "reference": "Romans 8:31b",
@@ -47,9 +144,8 @@
   },
   {
    "reference": "Isaiah 9:6c",
-   "status": "mined",
-   "block_index": 0,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 0
   },
   {
    "reference": "Judges 13:18",
@@ -62,129 +158,35 @@
    "block_index": 12
   },
   {
-   "reference": "Matthew 11:27b",
-   "status": "mined",
-   "block_index": 12,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Philippians 3:8a",
-   "status": "mined",
-   "block_index": 12,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Hebrews 2:11b",
-   "status": "mined",
-   "block_index": 18,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Hebrews 13:8",
-   "status": "mined",
-   "block_index": 18,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Hebrews 1:10",
-   "status": "mined",
-   "block_index": 18,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Hebrews 1:11",
-   "status": "mined",
-   "block_index": 18,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Hebrews 1:12",
-   "status": "mined",
-   "block_index": 18,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Psalm 85:8b",
-   "status": "mined",
-   "block_index": 20,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Isaiah 57:21a",
-   "status": "mined",
-   "block_index": 20,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Philippians 4:7a",
-   "status": "mined",
-   "block_index": 20,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Colossians 1:20b",
-   "status": "mined",
-   "block_index": 20,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
    "reference": "Mark 4:39b",
-   "status": "mined",
-   "block_index": 20,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Romans 5:1b",
-   "status": "mined",
-   "block_index": 20,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Psalm 112:7b",
-   "status": "mined",
-   "block_index": 20,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Psalm 37:37",
-   "status": "mined",
-   "block_index": 21,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Isaiah 45:22a",
-   "status": "mined",
-   "block_index": 24,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Matthew 11:28",
-   "status": "mined",
-   "block_index": 24,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Hebrews 3:13b",
-   "status": "mined",
-   "block_index": 25,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 20
   },
   {
    "reference": "Proverbs 13:15b",
-   "status": "mined",
-   "block_index": 27,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Proverbs 9:6a",
-   "status": "mined",
-   "block_index": 28,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 27
   },
   {
    "reference": "Proverbs 29:1",
    "status": "self_rendered",
    "block_index": 28
+  },
+  {
+   "reference": "Psalm 102:25",
+   "status": "self_rendered",
+   "block_index": 18
+  },
+  {
+   "reference": "1 Timothy 3:15",
+   "status": "self_rendered",
+   "block_index": 6
+  },
+  {
+   "reference": "1 Timothy 3:16",
+   "status": "self_rendered",
+   "block_index": 6
   }
- ]
+ ],
+ "note": "Re-quoted 2026-11-28 from the Synodal translation to the Open Word Bible (OWB), Balanced, Russian (founder decision: Russian quotes OWB everywhere). Mined rows are verbatim owb-ru at English verse numbering; self_rendered rows are allusions, the author's paraphrase, or quotations the translator renders."
 }

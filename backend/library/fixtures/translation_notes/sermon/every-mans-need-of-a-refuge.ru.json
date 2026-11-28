@@ -5,38 +5,37 @@
  "job_issue": 9136,
  "references": [
   {
-   "reference": "Isaiah 32:2",
-   "status": "self_rendered",
-   "block_index": 0
-  },
-  {
-   "reference": "1 Peter 5:8b",
+   "reference": "1 Peter 5:8",
    "status": "mined",
    "block_index": 32,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   },
   {
    "reference": "Ephesians 6:11",
    "status": "mined",
    "block_index": 32,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Acts 17:31",
+   "status": "mined",
+   "block_index": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 32:2",
+   "status": "self_rendered",
+   "block_index": 0
   },
   {
    "reference": "Ephesians 6:12",
-   "status": "mined",
-   "block_index": 32,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 32
   },
   {
    "reference": "Matthew 3:7",
    "status": "self_rendered",
    "block_index": 33
-  },
-  {
-   "reference": "Acts 17:31a",
-   "status": "mined",
-   "block_index": 33,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
   },
   {
    "reference": "Romans 2:5",
@@ -49,27 +48,15 @@
    "block_index": 34
   },
   {
-   "reference": "Isaiah 53:6a",
-   "status": "mined",
-   "block_index": 35,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Isaiah 53:6b",
-   "status": "mined",
-   "block_index": 35,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Isaiah 53:6c",
-   "status": "mined",
-   "block_index": 35,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
    "reference": "Isaiah 53:6c",
    "status": "self_rendered",
    "block_index": 35
+  },
+  {
+   "reference": "Isaiah 53:6",
+   "status": "self_rendered",
+   "block_index": 35
   }
- ]
+ ],
+ "note": "Re-quoted 2026-11-28 from the Synodal translation to the Open Word Bible (OWB), Balanced, Russian (founder decision: Russian quotes OWB everywhere). Mined rows are verbatim owb-ru at English verse numbering; self_rendered rows are allusions, the author's paraphrase, or quotations the translator renders."
 }
