@@ -7344,6 +7344,36 @@
 				526
 			]
 		},
+		"ar/ever-increasing-faith": {
+			"ground": "ec533793476b68af655d7197ffeffa73adc05b3039dc0f3238158958186979f5",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "ebaa8266fbf9c81056d706f1167947feb843be101f97d1744e22960f81007206",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[134, 234, 466, 324]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				387
+			]
+		},
 		"ar/faithful-with-little": {
 			"ground": "9faf81572afc59d090dc79629139e1b84078f8e69f4464c023b40dcb38996a72",
 			"style": "originals",
@@ -35137,6 +35167,38 @@
 				528
 			]
 		},
+		"lg/ever-increasing-faith": {
+			"ground": "2a3f96344f7bebae7ee33c5c91042461c3690381790b28a1bd91aefcda2a2348",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "67ca80b3d0add450af4848e579b7b1d4d64ad8222bef3305aac6010eed6a4104",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[154, 223, 446, 299],
+					[122, 289, 478, 365],
+					[142, 354, 458, 430]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				482
+			]
+		},
 		"lg/faithful-with-little": {
 			"ground": "8a03179b03dbc6835561dc3fd065b3dde2b3ed2bc3a21fd06ecd6cdc63f14536",
 			"style": "originals",
@@ -47567,6 +47629,37 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"sw/ever-increasing-faith": {
+			"ground": "9982491fe81ea2151897b188b259bf40e338960886c3ba3137ee3ca95f2cfe01",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "67ca80b3d0add450af4848e579b7b1d4d64ad8222bef3305aac6010eed6a4104",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[80, 223, 520, 305],
+					[209, 294, 391, 376]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				427
+			]
+		},
 		"sw/exodus": {
 			"ground": "c5d2416025ea7b76b9130b2474ebb2f4d5b7ab32036a6264bae3d5b07fa5e987",
 			"style": "devotional",
@@ -54044,6 +54137,37 @@
 			"middle": [
 				265,
 				530
+			]
+		},
+		"uk/ever-increasing-faith": {
+			"ground": "f204f8f9923e2f7d601020d78542ea18861d7b1b26a847db553166eba7b24318",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e2505b6416608a7d2de159aeb3c3c2b29c8caa5ea84e7cd0a776a13b03577fcd",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[185, 223, 415, 299],
+					[62, 289, 538, 365]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				417
 			]
 		},
 		"uk/faithful-with-little": {
