@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "william-carey",
+ "language": "uk",
+ "job_issue": 8652,
+ "references": [
+  {
+   "reference": "Psalms 46:10",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Isaiah 54:2",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  }
+ ]
+}
