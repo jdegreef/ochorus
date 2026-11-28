@@ -8,78 +8,126 @@
    "reference": "Ezekiel 36:32",
    "status": "mined",
    "block_index": 0,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   },
   {
-   "reference": "Galatians 4:30b",
+   "reference": "Ezekiel 36:24",
    "status": "mined",
    "block_index": 1,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   },
   {
-   "reference": "Ezekiel 36:32a",
-   "status": "mined",
-   "block_index": 0,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Ezekiel 36:24a",
+   "reference": "Ezekiel 36:25",
    "status": "mined",
    "block_index": 1,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   },
   {
-   "reference": "Ezekiel 36:25a",
+   "reference": "Ezekiel 36:26",
    "status": "mined",
    "block_index": 1,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   },
   {
-   "reference": "Ezekiel 36:26a",
+   "reference": "Ezekiel 36:27",
    "status": "mined",
    "block_index": 1,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   },
   {
-   "reference": "Ezekiel 36:27a",
+   "reference": "Ezekiel 36:32",
    "status": "mined",
    "block_index": 1,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   },
   {
-   "reference": "Ezekiel 36:32a",
+   "reference": "Galatians 4:30",
    "status": "mined",
-   "block_index": 0,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   },
   {
    "reference": "Ezekiel 36:32",
    "status": "mined",
    "block_index": 4,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Ezekiel 36:32",
+   "status": "mined",
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Ezekiel 36:32",
+   "status": "mined",
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "1 Peter 2:9",
+   "status": "mined",
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 1:13",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Romans 3:4",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 1:18",
+   "status": "mined",
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Ezekiel 36:32",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Song of Solomon 5:2",
+   "status": "mined",
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Ezekiel 36:32",
+   "status": "mined",
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Luke 5:32",
+   "status": "mined",
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Revelation 1:5",
+   "status": "mined",
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   },
   {
    "reference": "Hebrews 2:16",
    "status": "self_rendered",
    "block_index": 4
-  },
-  {
-   "reference": "Ezekiel 36:32",
-   "status": "mined",
-   "block_index": 10,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Ezekiel 36:32",
-   "status": "mined",
-   "block_index": 10,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "1 Peter 2:9b",
-   "status": "mined",
-   "block_index": 12,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
   },
   {
    "reference": "1 Peter 1:5",
@@ -88,105 +136,54 @@
   },
   {
    "reference": "Psalm 115:1a",
-   "status": "mined",
-   "block_index": 19,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Romans 3:4b",
-   "status": "mined",
-   "block_index": 20,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 19
   },
   {
    "reference": "Galatians 1:1b",
-   "status": "mined",
-   "block_index": 20,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "John 1:13a",
-   "status": "mined",
-   "block_index": 20,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 20
   },
   {
    "reference": "Romans 13:4b",
-   "status": "mined",
-   "block_index": 22,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Isaiah 1:18",
-   "status": "mined",
-   "block_index": 22,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 22
   },
   {
    "reference": "Acts 16:31b",
-   "status": "mined",
-   "block_index": 22,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 22
   },
   {
    "reference": "Ezekiel 33:11a",
-   "status": "mined",
-   "block_index": 22,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Ezekiel 36:32",
-   "status": "mined",
-   "block_index": 10,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Song of Solomon 5:2b",
-   "status": "mined",
-   "block_index": 26,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Ezekiel 36:32a",
-   "status": "mined",
-   "block_index": 0,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Ezekiel 36:32a",
-   "status": "mined",
-   "block_index": 0,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 22
   },
   {
    "reference": "1 Timothy 1:15b",
-   "status": "mined",
-   "block_index": 27,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Luke 18:13b",
-   "status": "mined",
-   "block_index": 29,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 27
   },
   {
    "reference": "Matthew 9:13b",
-   "status": "mined",
-   "block_index": 29,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 29
   },
   {
    "reference": "Matthew 9:12b",
-   "status": "mined",
-   "block_index": 29,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 29
   },
   {
    "reference": "Revelation 1:5b-6",
-   "status": "mined",
-   "block_index": 34,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "status": "self_rendered",
+   "block_index": 34
+  },
+  {
+   "reference": "Ezekiel 33:11",
+   "status": "self_rendered",
+   "block_index": 22
   }
- ]
+ ],
+ "note": "Re-quoted 2026-11-28 from the Synodal translation to the Open Word Bible (OWB), Balanced, Russian (founder decision: Russian quotes OWB everywhere). Mined rows are verbatim owb-ru at English verse numbering; self_rendered rows are allusions, the author's paraphrase, or quotations the translator renders."
 }
