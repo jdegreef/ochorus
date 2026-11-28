@@ -1,0 +1,33 @@
+{
+ "kind": "sermon",
+ "slug": "how-to-cultivate-the-holy-spirits-companionship",
+ "language": "uk",
+ "job_issue": 8572,
+ "references": [
+  {
+   "reference": "John 14:16-17",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Amos 3:3",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "John 14:18",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Isaiah 60:13",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "1 Peter 3:4",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  }
+ ]
+}
