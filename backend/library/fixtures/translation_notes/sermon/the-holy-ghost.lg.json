@@ -1,0 +1,63 @@
+{
+ "kind": "sermon",
+ "slug": "the-holy-ghost",
+ "language": "lg",
+ "job_issue": 8639,
+ "references": [
+  {
+   "reference": "Luke 24:49",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Acts 1:8",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Luke 21:15",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Zechariah 4:6",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Romans 1:16",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 2:4",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Philippians 3:13",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Mark 16:7",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Matthew 25:24",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Matthew 25:26",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Luke 19:22",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  }
+ ]
+}
