@@ -8259,6 +8259,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ar/religious-experience-and-journal": {
+			"ground": "8a195e8a296384cda56b59f2dabfa778a5c5614e6616719702ca2dcebc38bb40",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "ebaa8266fbf9c81056d706f1167947feb843be101f97d1744e22960f81007206",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[140, 180, 460, 258],
+					[201, 274, 399, 352]
+				],
+				"subtitle": [
+					[183, 421, 417, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				457
+			]
+		},
 		"ar/rise-up-men-of-god-2": {
 			"ground": "fccef2e782dd899e510d91e8c007ded6f397cbf3fe1dd2da56c771895ebd3809",
 			"style": "originals",
@@ -25730,6 +25764,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/religious-experience-and-journal": {
+			"ground": "c3bbd3b18c87e6a4ebdd3ac68520b98c327feeccb399d2ed5a981611271ba9ae",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "f36feae5363a90b83288a44fbd3d4f2a1b774d41f412b88d508596e52f368b4b",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[154, 181, 446, 246],
+					[174, 263, 426, 328]
+				],
+				"subtitle": [
+					[96, 405, 504, 427]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				433
+			]
+		},
 		"hi/rise-up-men-of-god-2": {
 			"ground": "eaf5c07b9d4d5091dd33bd0936f1635a1113cfe0002c51f513959ddafab33728",
 			"style": "originals",
@@ -36140,6 +36208,43 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"lg/religious-experience-and-journal": {
+			"ground": "55d5a06e8b3c20a61b2b67c2504e6897e75a6f992445de9c5b7dc0012518ffab",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "67ca80b3d0add450af4848e579b7b1d4d64ad8222bef3305aac6010eed6a4104",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[114, 172, 486, 232],
+					[96, 232, 504, 292],
+					[121, 291, 479, 351],
+					[95, 351, 505, 411]
+				],
+				"subtitle": [
+					[151, 474, 449, 502],
+					[183, 502, 417, 530]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				530
+			]
 		},
 		"lg/revival-lectures": {
 			"ground": "4e6c648b97ba933d2f6b619e5ee947929c6c3ac010964d5f75a62bd4e9ae82e8",
@@ -49207,6 +49312,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"sw/religious-experience-and-journal": {
+			"ground": "4512b4c125b07c509dc2b80b9d409d1c8f9457cc63b786f5f1d3977602381b4d",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "67ca80b3d0add450af4848e579b7b1d4d64ad8222bef3305aac6010eed6a4104",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[164, 172, 436, 235],
+					[66, 234, 534, 297]
+				],
+				"subtitle": [
+					[47, 361, 553, 389]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				389
+			]
+		},
 		"sw/revelation": {
 			"ground": "13354a6cbf02851d68b36329a3f25702d3f2511f384c574d3b561a9a2ae96990",
 			"style": "devotional",
@@ -54970,6 +55109,40 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"uk/religious-experience-and-journal": {
+			"ground": "9d5209eb9ff6ca66cf844fbb4e7976fae0ad09509b7cfc6cc954fb8f2028b5b2",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e2505b6416608a7d2de159aeb3c3c2b29c8caa5ea84e7cd0a776a13b03577fcd",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[76, 173, 524, 243],
+					[158, 244, 442, 314]
+				],
+				"subtitle": [
+					[44, 379, 556, 407]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				407
+			]
 		},
 		"uk/revival-lectures": {
 			"ground": "a2640902a293e5d92ef0a9825e2c797fe6b23470b05fe2f057105c6b4016b57b",
