@@ -1,0 +1,22 @@
+{
+ "kind": "bio",
+ "slug": "william-j-seymour",
+ "language": "ar",
+ "job_issue": 8869,
+ "references": [
+  {
+   "reference": "Luke 24:49b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Philippians 4:6b",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 28:19b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  }
+ ]
+}
