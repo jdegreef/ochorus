@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "smith-wigglesworth",
+ "language": "uk",
+ "job_issue": 8685,
+ "references": [
+  {
+   "reference": "Mark 5:36",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  }
+ ]
+}

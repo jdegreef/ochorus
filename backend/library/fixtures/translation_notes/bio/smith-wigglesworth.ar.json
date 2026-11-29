@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "smith-wigglesworth",
+ "language": "ar",
+ "job_issue": 8683,
+ "references": [
+  {
+   "reference": "Mark 5:36b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  }
+ ]
+}
