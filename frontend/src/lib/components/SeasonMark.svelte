@@ -68,7 +68,7 @@
 			stroke-dasharray="{(C * lentDay) / 40} {C}"
 			transform="rotate(-90 20 20)"
 		/>
-		<text x="20" y="24.5" text-anchor="middle" class="count">{lentDay}</text>
+		<text x="20" y="24.5" text-anchor="middle" font-size="12" class="lent-day">{lentDay}</text>
 	</svg>
 {/if}
 
@@ -112,9 +112,9 @@
 		stroke-width: 3;
 		stroke-linecap: round;
 	}
-	.count {
+	/* Sized in the ring's own 40-unit grid (the attribute), not the type scale. */
+	.lent-day {
 		font-family: var(--font-display);
-		font-size: 12px;
 		fill: var(--color-text);
 	}
 	@media (prefers-reduced-motion: no-preference) {
