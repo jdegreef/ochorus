@@ -2476,6 +2476,10 @@
 		<!-- The chapter's ending. In page mode it starts on a fresh column, so the
 		     last page of every chapter is where to go next (see .chapter-end). -->
 		<div class="chapter-end" bind:this={chapterEndEl}>
+			<!-- The text is over: the same gold rule-and-lozenge that opened it. -->
+			<div class="end-ornament" aria-hidden="true">
+				<svg viewBox="0 0 96 12" width="96" height="12"><path d="M0 6h38M58 6h38" stroke="currentColor" stroke-width="1" /><path d="M48 1l5 5-5 5-5-5z" fill="currentColor" /></svg>
+			</div>
 			<!-- The chapter's questions, first in the ending so a family reading
 			     aloud meets them before anything else (questionsCopy picks the voice
 			     and whether answers start folded). Plain text, so no {@html}. -->
@@ -3279,6 +3283,10 @@
 		   two-column spread when it's 2. */
 		column-width: calc(var(--page-w) / var(--cols) - 2 * var(--pgpad));
 		column-gap: calc(2 * var(--pgpad));
+		/* The spread's spine: a faint hairline down the middle of a two-column
+		   page, as between the leaves of an open book. With one column the rule
+		   falls in the gutter between page windows, which is never on screen. */
+		column-rule: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
 		column-fill: auto;
 		/* --page-dir is 1 (LTR) or -1 (RTL): RTL pages advance rightwards. --drag is
 		   the live touch offset (physical px, added straight so it follows the
@@ -3714,6 +3722,15 @@
 	}
 	.foot-next {
 		color: var(--accent);
+	}
+	/* The ornament that closes the text (top of .chapter-end): gold, centred. */
+	.end-ornament {
+		margin: 2.5rem 0 0.5rem;
+		color: var(--ornament);
+		line-height: 0;
+	}
+	.end-ornament svg {
+		margin-inline: auto;
 	}
 	.foot-aa {
 		font-family: var(--font-display);
