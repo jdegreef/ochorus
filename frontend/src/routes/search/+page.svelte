@@ -54,6 +54,8 @@
 	import { page } from '$app/stores';
 	import PageHeader from '$lib/components/PageHeader.svelte';
 	import GroupHeading from '$lib/components/GroupHeading.svelte';
+	import { churchCalendar } from '$lib/churchCalendar.svelte';
+	import { seasonSearchKey, seasonTerms } from '$lib/seasonSearch';
 
 	const t = i18n.t;
 
@@ -625,6 +627,9 @@
 	// What other readers search most (aggregate, server-side). Empty when the
 	// log is too sparse — the section simply doesn't render.
 	let popular = $state<string[]>([]);
+	// What the church year puts first ($lib/seasonSearch): read on mount, as
+	// the page is prerendered on the build's own day.
+	let season = $state<string[]>([]);
 
 	/** The search box, so arriving on this page can put the caret in it. */
 	let input = $state<HTMLInputElement | null>(null);
@@ -654,6 +659,8 @@
 		}
 
 		recent = readJSON<string[]>(RECENT_KEY, []).filter((s) => typeof s === 'string');
+		const seasonKey = seasonSearchKey(new Date(), churchCalendar.tradition);
+		season = seasonKey ? seasonTerms(t(seasonKey)) : [];
 		listTopics(getLang())
 			.then((all) => (topics = all.slice(0, 10)))
 			.catch(() => (topics = []));
@@ -807,6 +814,16 @@
 			</div>
 		</section>
 	{/if}
+	{#if season.length}
+		<section class="mb-8">
+			<h2 class="section-label">
+				{t('search.season')}
+			</h2>
+			<div class="flex flex-wrap gap-2">
+				{#each season as term (term)}{@render queryChip(term)}{/each}
+			</div>
+		</section>
+	{/if}
 	{#if popular.length}
 		<section class="mb-8">
 			<h2 class="section-label">
@@ -834,7 +851,7 @@
 			</div>
 		</section>
 	{/if}
-	{#if showRecent && !recent.length && !topics.length && !popular.length}
+	{#if showRecent && !recent.length && !topics.length && !popular.length && !season.length}
 		<p class="text-small text-muted">{t('search.prompt')}</p>
 	{/if}
 {/snippet}
