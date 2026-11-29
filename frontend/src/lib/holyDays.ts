@@ -33,17 +33,18 @@ export type HolyDay =
 /** The verse each day reads (a key of a feast-verses file); none on Holy
  *  Saturday, the day of silence. */
 export type FeastVerse =
-	| 'birth'
-	| 'glory'
-	| 'mercies'
-	| 'arise'
-	| 'finished'
-	| 'risen'
-	| 'tongues'
-	| SevenWord;
+	'birth' | 'glory' | 'mercies' | 'arise' | 'finished' | 'risen' | 'tongues' | SevenWord;
 
 /** The seven last words from the cross, in the order they are kept. */
-export const SEVEN_WORDS = ['forgive', 'paradise', 'behold', 'forsaken', 'thirst', 'finished', 'commend'] as const;
+export const SEVEN_WORDS = [
+	'forgive',
+	'paradise',
+	'behold',
+	'forsaken',
+	'thirst',
+	'finished',
+	'commend'
+] as const;
 export type SevenWord = (typeof SEVEN_WORDS)[number];
 
 export const HOLY_DAY_VERSE: Readonly<Record<HolyDay, FeastVerse | null>> = {

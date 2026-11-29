@@ -113,6 +113,7 @@ describe('goodFridayVerse', () => {
 	});
 	it('has every word in every locale', async () => {
 		for (const lang of ['en', 'es', 'ar', 'am', 'ja', 'ru'])
-			for (const w of SEVEN_WORDS) expect((await feastVerse(lang, w))?.text, `${lang} ${w}`).toBeTruthy();
+			for (const w of SEVEN_WORDS)
+				expect((await feastVerse(lang, w))?.text, `${lang} ${w}`).toBeTruthy();
 	});
 });
