@@ -34,6 +34,7 @@
 	import BrandMark from '$lib/components/BrandMark.svelte';
 	import type { currentBook as CurrentBookStore } from '$lib/currentBook.svelte';
 	import { blessingFor } from '$lib/benediction';
+	import { churchCalendar, resolveTradition } from '$lib/churchCalendar.svelte';
 	import { elementVisible } from '$lib/scrollSpy.svelte';
 	import { pageShowsBook } from '$lib/footerResume';
 	import { footerFeedback } from '$lib/footerFeedback.svelte';
@@ -90,7 +91,9 @@
 		return store.watch();
 	});
 
-	const blessing = $derived(blessingFor(lang.current));
+	const blessing = $derived(
+		blessingFor(lang.current, new Date(), resolveTradition(churchCalendar.choice, lang.current))
+	);
 
 	// Tell FeedbackFab once the band — which carries "Send feedback" — has
 	// scrolled into view, or past it, so the floating button steps aside

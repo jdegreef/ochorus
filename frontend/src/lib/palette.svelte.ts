@@ -1,4 +1,5 @@
 import { browser } from '$app/environment';
+import { churchCalendar } from './churchCalendar.svelte';
 import { storageHealth } from './storageHealth.svelte';
 import { canViewTransition, crossfade } from './crossfade';
 import {
@@ -54,7 +55,7 @@ class PalettePref {
 
 	/** What is painted: the choice, or the Church year's season today. */
 	get applied(): AppliedPalette {
-		return appliedPalette(this.current);
+		return appliedPalette(this.current, new Date(), churchCalendar.tradition);
 	}
 
 	init() {

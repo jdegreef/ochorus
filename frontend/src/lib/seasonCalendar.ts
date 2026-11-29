@@ -26,7 +26,7 @@
  * client-side — a prerender would freeze on the build day.
  */
 import { localDayNumber } from './dailyArticles';
-import { adventStart, dayNumber, easterDay } from './liturgical';
+import { adventStart, christmasDay, dayNumber, januaryChristmas, paschaDay, type Tradition } from './liturgical';
 import { chapterPath } from './editionHref';
 import { ApiError } from './api';
 import { getBookExact, listSermons } from './library-public';
@@ -118,24 +118,37 @@ export interface SeasonWindow {
 	days: number[];
 }
 
-/** Advent Sunday to Christmas Eve, a door every day. */
-export function adventWindow(year: number): SeasonWindow {
+/**
+ * Advent Sunday to Christmas Eve, a door every day. A calendar that keeps
+ * Christmas on 7 January (`januaryChristmas`) has its forty-day fast instead
+ * of Advent; it gets the same number of doors as the West's Advent that year,
+ * ending on its own Christmas Eve, so the last door is still the birth on the
+ * night before the feast.
+ */
+export function adventWindow(year: number, t: Tradition = 'western'): SeasonWindow {
 	const start = adventStart(year);
-	return { season: 'advent', year, days: range(start, dayNumber(year, 11, 24)) };
+	const days = range(start, dayNumber(year, 11, 24));
+	if (!januaryChristmas(t)) return { season: 'advent', year, days };
+	const eve = christmasDay(year + 1, t) - 1;
+	return { season: 'advent', year, days: days.map((d) => d - days[days.length - 1] + eve) };
 }
 
-/** Ash Wednesday (Easter − 46) to Holy Saturday, without the Sundays: forty. */
-export function lentWindow(year: number): SeasonWindow {
-	const easter = easterDay(year);
+/** Forty days without their Sundays, ending on Holy Saturday: from Ash
+ *  Wednesday (Easter − 46) in the West; on the Orthodox and Ethiopian Easter,
+ *  the last forty such days of their longer fast. */
+export function lentWindow(year: number, t: Tradition = 'western'): SeasonWindow {
+	const easter = paschaDay(year, t);
 	return { season: 'lent', year, days: range(easter - 46, easter - 1).filter((d) => weekday(d) !== 0) };
 }
 
 /** The calendar season the reader's local `date` falls in, or null. A Sunday
  *  in Lent is inside it, though it has no door of its own. */
-export function seasonWindowOn(date: Date): SeasonWindow | null {
+export function seasonWindowOn(date: Date, t: Tradition = 'western'): SeasonWindow | null {
 	const today = localDayNumber(date);
 	const year = date.getFullYear();
-	for (const w of [adventWindow(year), lentWindow(year)]) {
+	// A January-Christmas Advent ends in the new year: the one still open in
+	// early January began the year before.
+	for (const w of [adventWindow(year, t), adventWindow(year - 1, t), lentWindow(year, t)]) {
 		if (today >= w.days[0] && today <= w.days[w.days.length - 1]) return w;
 	}
 	return null;
@@ -305,8 +318,12 @@ async function fetchShelf(lang: string, books: string[]): Promise<Shelf> {
  * book that fails drops only its own doors, and the shelf is not kept, so
  * the next call asks for it again.
  */
-export async function loadCalendar(now: Date, lang: string): Promise<Calendar | null> {
-	const w = seasonWindowOn(now);
+export async function loadCalendar(
+	now: Date,
+	lang: string,
+	t: Tradition = 'western'
+): Promise<Calendar | null> {
+	const w = seasonWindowOn(now, t);
 	const entries = w ? SEASON_DOORS[w.season] : [];
 	if (!w || !entries.length) return null;
 	const key = `${w.season}-${w.year}-${lang}`;
@@ -326,4 +343,13 @@ export async function loadCalendar(now: Date, lang: string): Promise<Calendar | 
 	const doors = resolveDoors(w, entries, got, lang, localDayNumber(now));
 	if (!enoughDoors(w, doors)) return null;
 	return { window: w, doors, today: doors.find((d) => d.state === 'today') ?? null };
+}
+
+/** The calendar's title and tagline keys: outside the West the fast before
+ *  Christmas is not called Advent. */
+export function calendarKeys(season: CalendarSeason, t: Tradition = 'western'): { title: string; tagline: string } {
+	if (season === 'lent') return { title: 'calendar.lentTitle', tagline: 'calendar.lentTagline' };
+	return t === 'western'
+		? { title: 'calendar.adventTitle', tagline: 'calendar.adventTagline' }
+		: { title: 'calendar.fastTitle', tagline: 'calendar.fastTagline' };
 }

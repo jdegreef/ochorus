@@ -9,7 +9,8 @@
 	import { getLang } from '$lib/lang.svelte';
 	import { hydrateSrc } from '$lib/hydrateSrc';
 	import { i18n } from '$lib/i18n.svelte';
-	import { feastDay, liturgicalSeason, SEASON_COLOUR } from '$lib/liturgical';
+	import { feastDay, liturgicalSeason, SEASON_COLOUR, seasonLabelKey } from '$lib/liturgical';
+	import { churchCalendar } from '$lib/churchCalendar.svelte';
 	import { artCredit, SEASON_ART, type ArtCredit } from '$lib/heroArt';
 	import { dayPart } from '$lib/greeting';
 	import { prayerHour } from '$lib/prayerHours';
@@ -72,12 +73,23 @@
 	// left open overnight is right when the reader comes back to it (as
 	// HomeArticles below re-picks its shelf).
 	let now = $state(new Date());
-	const today = $derived(
-		new Intl.DateTimeFormat(getLang(), { weekday: 'long', day: 'numeric', month: 'long' }).format(now)
-	);
-	const season = $derived(liturgicalSeason(now));
+	// The reader's church calendar ($lib/churchCalendar): the season, its
+	// name and the feast days all follow it, so a Russian reader is in the
+	// Nativity Fast, not Advent, and has Easter on the Orthodox day.
+	const tradition = $derived(churchCalendar.tradition);
+	// An Amharic reader keeping the Ethiopian calendar sees the Ethiopian date
+	// first (as their own calendars print it), the civil one after it.
+	const today = $derived.by(() => {
+		const lang = getLang();
+		const civil = new Intl.DateTimeFormat(lang, { weekday: 'long', day: 'numeric', month: 'long' });
+		if (lang !== 'am' || tradition !== 'ethiopian') return civil.format(now);
+		const ethiopic = new Intl.DateTimeFormat('am-u-ca-ethiopic', { weekday: 'long', day: 'numeric', month: 'long' });
+		const short = new Intl.DateTimeFormat('am', { day: 'numeric', month: 'short' });
+		return `${ethiopic.format(now)} (${short.format(now)})`;
+	});
+	const season = $derived(liturgicalSeason(now, tradition));
 	const seasonArt = $derived(SEASON_ART[season]);
-	const feast = $derived(feastDay(now));
+	const feast = $derived(feastDay(now, tradition));
 	const hour = $derived(prayerHour(now.getHours()));
 
 	// The current book's painting washes the band; a plate, or a painting that
@@ -193,9 +205,9 @@
 			<p class="eyebrow home-hero-date mb-3">
 				{today}<span class="sr-only">, </span><span class="home-hero-season"
 					><span class="home-hero-season-dot" style:background="var(--season-{SEASON_COLOUR[season]})" aria-hidden="true"
-					></span>{#if season === 'advent' && getLang() === 'en'}<a href="/advent/" class="home-hero-season-link"
+					></span>{#if season === 'advent' && tradition === 'western' && getLang() === 'en'}<a href="/advent/" class="home-hero-season-link"
 							>{i18n.t('liturgical.advent')}</a
-						>{:else}{i18n.t(`liturgical.${season}`)}{/if}<span class="home-hero-hour hidden sm:inline"
+						>{:else}{i18n.t(seasonLabelKey(season, tradition))}{/if}<span class="home-hero-hour hidden sm:inline"
 						><span class="sr-only">, </span>{i18n.t(`hours.${hour}`)}</span
 					></span
 				>

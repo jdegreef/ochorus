@@ -202,3 +202,19 @@ describe('loadCalendar', () => {
 		vi.doUnmock('./library-public');
 	});
 });
+
+describe('calendars outside the West', () => {
+	it('ends the Orthodox Advent window on its own Christmas Eve', () => {
+		const w = adventWindow(2026, 'orthodox');
+		expect(w.days.length).toBe(adventWindow(2026).days.length);
+		expect(w.days[w.days.length - 1]).toBe(Date.UTC(2027, 0, 6) / 86_400_000);
+		expect(seasonWindowOn(new Date(2027, 0, 3), 'orthodox')?.season).toBe('advent');
+		expect(seasonWindowOn(new Date(2026, 11, 1), 'orthodox')).toBeNull();
+	});
+
+	it('lays Lent on the Orthodox Easter', () => {
+		const w = lentWindow(2027, 'orthodox');
+		expect(w.days.length).toBe(40);
+		expect(w.days[w.days.length - 1]).toBe(Date.UTC(2027, 4, 1) / 86_400_000);
+	});
+});
