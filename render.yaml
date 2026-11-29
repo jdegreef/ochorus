@@ -337,6 +337,8 @@ services:
         # can set the title over a wordless ground (plan/topic/series fans are
         # prerendered): change what it emits and the reader must rebuild.
         - backend/library/cover_face.py
+        # Its painting tones (the colour a cover shows while it loads).
+        - backend/library/data/cover_tones/**
         # Computed at SERIALIZE time, not stored — so editing any of these
         # rewrites pages that are already on disk, with nothing else changing.
         # `annotate_references` wraps the Bible refs in every chapter and sermon

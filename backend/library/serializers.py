@@ -11,7 +11,7 @@ from rest_framework import serializers
 
 from .alternate_titles import alternate_titles
 from .contemporize import MODERN_LANGUAGE
-from .cover_face import COVER_AUTHOR_FIELDS, cover_face
+from .cover_face import COVER_AUTHOR_FIELDS, cover_face, cover_tone
 from .curated_art import credit
 from .daily_books import DATED_BOOKS
 from .export_policy import is_exportable
@@ -568,6 +568,8 @@ class BookListSerializer(LocalizedMixin, serializers.ModelSerializer):
     """
 
     author = CardAuthorSerializer(read_only=True)
+    # The painting's average colour, the placeholder while it loads (`cover_face`).
+    cover_tone = serializers.SerializerMethodField()
     chapter_count = serializers.IntegerField(source="num_chapters", read_only=True)
     word_count = serializers.IntegerField(source="total_words", read_only=True)
     topics = serializers.SerializerMethodField()
@@ -588,6 +590,7 @@ class BookListSerializer(LocalizedMixin, serializers.ModelSerializer):
             "author",
             "source_type",
             "cover_color",
+            "cover_tone",
             "cover_url",
             # The volume numeral a cover sets over its title; null outside an
             # ordered series. A column, so it costs the shelf no query.
@@ -630,6 +633,9 @@ class BookListSerializer(LocalizedMixin, serializers.ModelSerializer):
             cached = book_topic_map(language)
             self._topic_map = (language, cached)
         return cached.get(obj.slug, [])
+
+    def get_cover_tone(self, obj):
+        return cover_tone(obj.cover_url)
 
     def get_has_modern_edition(self, obj):
         """Same rule as the detail's, answered from ONE query per response (the
@@ -791,6 +797,7 @@ class BookIndexSerializer(BookListSerializer):
     """
 
     chapter_count = None
+    cover_tone = None
     word_count = None
     topics = None
     has_modern_edition = None
@@ -1169,6 +1176,7 @@ class CoverBookSerializer(BookListSerializer):
             "author",
             "source_type",
             "cover_color",
+            "cover_tone",
             "cover_url",
             "series_position",
             "chapter_count",

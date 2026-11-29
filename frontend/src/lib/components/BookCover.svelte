@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { coverGradient, coverSrcset, isArtCover, isPlateCover } from '$lib/coverArt';
+	import { coverGradient, coverSrcset, coverThumbSrcset, isArtCover, isPlateCover } from '$lib/coverArt';
 	import { isLongTitle, titleFit } from '$lib/coverCardMarkup';
 	import { coverTitle, editionOf } from '$lib/coverTitle';
 	import { coverLayoutFor, inkDarkFor, typeTopFor } from '$lib/coverLayouts';
@@ -76,7 +76,8 @@
 		rounded = 'rounded-card',
 		priority = false,
 		eager = false,
-		byline = false
+		byline = false,
+		thumb = false
 	}: {
 		/** Any `CoverBook` fits; a tile or search hit carries just these fields. */
 		book: CoverFace;
@@ -95,6 +96,9 @@
 		 * Progress, John Bunyan") — where the cover stands for the book with no
 		 * caption beside it (the home hero), so the image says whose it is. */
 		byline?: boolean;
+		/** Drawn in a fixed slot no wider than 80px (a search row, a list fan):
+		 * ask for the 160px variant at 1x rather than the 320 (`coverThumbSrcset`). */
+		thumb?: boolean;
 	} = $props();
 
 	// Keyed by the URL they describe, not free-floating: the book page renders
@@ -166,11 +170,13 @@
 	 *  that keeps them on this book (see `$lib/hydrateSrc`). */
 	const source = $derived({
 		src: assetUrl(book.cover_url),
-		srcset: assetSrcset(coverSrcset(book.cover_url)) || undefined
+		srcset: assetSrcset((thumb ? coverThumbSrcset : coverSrcset)(book.cover_url)) || undefined
 	});
 	const label = $derived(
 		`${t('a11y.coverOf')} ${book.title}${byline && book.author?.name ? `, ${book.author.name}` : ''}`
 	);
+	/** Checked here as well as where it is written: it lands in a `style`. */
+	const tone = $derived(/^#[0-9a-f]{6}$/i.test(book.cover_tone ?? '') ? book.cover_tone : null);
 	/** Eager for the page's LCP image and a shelf's first row; lazy otherwise. */
 	const loading = $derived<'eager' | 'lazy'>(priority || eager ? 'eager' : 'lazy');
 	const setTitle = $derived(coverTitle(book));
@@ -310,7 +316,14 @@
 		     with it. `loaded` now only retires the shimmer, which would otherwise
 		     animate under every cover forever. -->
 		{#if !loaded && !priority}
-			<div class="skeleton absolute inset-0"></div>
+			<!-- A painting waits in its own average colour (`cover_tone`), so a
+			     shelf fills in the colours it is about to show rather than a
+			     band of shimmer; any other cover keeps the shimmer. -->
+			{#if tone}
+				<div class="absolute inset-0" style="background-color: {tone}"></div>
+			{:else}
+				<div class="skeleton absolute inset-0"></div>
+			{/if}
 		{/if}
 		<img
 			src={source.src}

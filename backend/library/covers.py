@@ -84,6 +84,12 @@ COVER_WIDTHS = (320, 640)
 #: densities, and a third would break that pairing. ~3 KB, so the band (the
 #: page's largest image, so its LCP) paints early on a slow phone.
 WASH_WIDTH = 96
+#: The variant a FIXED small slot asks for (`coverThumbSrcset`): the 40px topic
+#: fans, the 48px search rows and the shelf-card fans, at 1x with the 320 as
+#: 2x. Those slots used to fetch the 320 at 1x, four times the pixels they
+#: paint. Not in `COVER_WIDTHS` for the wash's reason: it would break the 1x/2x
+#: pairing the 128px+ covers rely on.
+THUMB_WIDTH = 160
 
 
 def art_url(slug: str) -> tuple[str, str]:

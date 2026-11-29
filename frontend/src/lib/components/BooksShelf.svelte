@@ -722,6 +722,16 @@
 	.browse-row > :global(*) {
 		scroll-snap-align: start;
 	}
+	/* Rows past the first screen are not laid out or painted until a reader
+	   nears them: /books carries a dozen rails of six or more drawn covers
+	   each, and every one set its type (and its container queries) on load.
+	   `auto` remembers each row's real height once it has rendered, so the
+	   scrollbar does not jump; the estimate is a row of cards on a phone. The
+	   first two rows are the first screen at every width, and stay as they are. */
+	.browse-rows > section:nth-child(n + 3) {
+		content-visibility: auto;
+		contain-intrinsic-size: auto 24rem;
+	}
 	@container browse-rows (min-width: 36rem) {
 		.browse-row {
 			--across: 4;

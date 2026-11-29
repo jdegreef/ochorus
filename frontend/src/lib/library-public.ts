@@ -72,6 +72,9 @@ export interface BookSummary {
 	author: CardAuthor;
 	source_type: SourceType;
 	cover_color: string;
+	/** A painting's average colour (#rrggbb), the placeholder while it loads;
+	 *  "" or absent for any other cover. */
+	cover_tone?: string;
 	cover_url: string;
 	/**
 	 * This edition's volume in its series — the numeral its cover sets over the
@@ -126,6 +129,7 @@ export const COVER_BOOK_KEYS = [
 	'cover_byline',
 	'source_type',
 	'cover_color',
+	'cover_tone',
 	'cover_url',
 	'series_position',
 	'series',
@@ -166,6 +170,7 @@ export const COVER_FACE_KEYS = [
 	'cover_title',
 	'cover_byline',
 	'cover_color',
+	'cover_tone',
 	'cover_url',
 	'series_position'
 ] as const;
