@@ -56,7 +56,7 @@ def _titles(keys) -> dict[tuple[str, str], str]:
 
 def translation_rows(queue: job_status.Queue, now=None) -> list[dict]:
     """One row per open translation job, with its live status and PR."""
-    keys = {key: None for key in queue.jobs}
+    keys = dict.fromkeys(queue.jobs)
     status_of = job_status.statuses(keys, lambda: queue, now=now)
     titles = _titles(queue.jobs)
     rows = []
