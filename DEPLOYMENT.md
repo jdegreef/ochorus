@@ -177,6 +177,26 @@ Let's Encrypt certificates, then check:
 **Rollback:** restore the old `@`/`www` values at the registrar — the low TTL
 makes it quick.
 
+## Monitoring and backups
+
+- **Uptime** (`.github/workflows/uptime.yml`): every 15 minutes GitHub checks the
+  home page, `/books/` and the API's `/api/health/` (which fails when the database
+  is unreachable). Three failures in a row open one issue labelled `uptime`, and
+  it closes itself on recovery; GitHub emails watchers on the new issue. Point it
+  at other hosts with the repository variables `UPTIME_SITE_URL` and
+  `UPTIME_API_URL`.
+- **Reader-data backup** (`.github/workflows/backup-reader-data.yml`): nightly,
+  encrypted `pg_dump` of the user tables (accounts, reading, feedback, emails),
+  restored into a scratch Postgres and row-count checked every run. Needs the
+  repository secrets `BACKUP_DATABASE_URL` and `BACKUP_PASSPHRASE` (keep the
+  passphrase somewhere off GitHub too); skipped until they exist.
+- **Requests** carry an `X-Request-ID` header, the same id is printed on every log
+  line (`WARNING [<id>] ...`) and tagged on the Sentry event. With `SENTRY_DSN`
+  set, 2% of requests are traced (`SENTRY_TRACES_SAMPLE_RATE`, `0` turns it off).
+- **Database limits**: the web process caps a query at 30 s
+  (`DB_STATEMENT_TIMEOUT_MS`), and dropped pooled connections are retried
+  (`CONN_HEALTH_CHECKS`). `manage.py release` is not capped.
+
 ## Refreshing / adding content later
 
 Re-run the importers locally, regenerate the fixture, commit, and push. The
