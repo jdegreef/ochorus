@@ -30,6 +30,7 @@
     "library/quote_seed.py",
     "library/curated_art.py",
     "library/alternate_titles.py",
+    "library/book_ages.py",
     "library/scripture.py",
     "library/scripture_graph.py",
     "library/bible_crossrefs.py",
