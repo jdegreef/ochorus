@@ -1575,6 +1575,36 @@ CURATED_GROUND: dict[str, Artwork] = {
         "of holiness, and finds it in the low place. Replaced the crop of the "
         "designed cover, which stretched a strip of a 443px raster into bands.",
     ),
+    # Three designed covers whose picture was a stock photograph (praying
+    # hands, a woman at prayer, figures leaping on a beach) sat oddly beside
+    # museum paintings on the same shelf (cover ideas #26, founder yes
+    # 2026-11-29). Each English edition already wore its ground with live
+    # type (ENGLISH_ON_GROUND), so the ground is all that changes; the
+    # designed files stay frozen, unworn.
+    "godliness": Artwork(
+        "aic", 874, "Jean Charles Cazin", "Landscape", "c. 1895",
+        "Catherine Booth's Godliness is practical holiness preached to working "
+        "people: a rutted country road past a cottage and a field under a grey "
+        "sky, nothing lovely about it but the faithfulness of the ground. A "
+        "plain, serious picture for a plain, serious book, replacing a stock "
+        "photograph of praying hands.",
+        focus=0.3,
+    ),
+    "purity-of-heart": Artwork(
+        "aic", 97933, "Claude Monet", "Water Lily Pond", "1917–19",
+        "“Blessed are the pure in heart”: still water that holds the "
+        "sky, and lilies that open white out of it. William Booth's subject is a "
+        "heart made clean rather than kept apart, and Monet's pond is a living one. "
+        "Replaces a stock photograph of a woman at prayer.",
+    ),
+    "the-christians-secret-of-a-happy-life-4": Artwork(
+        "met", 437847, "Constant Troyon", "Road in the Woods", "mid-1840s",
+        "Hannah Whitall Smith's secret is rest: a life that walks on in trust "
+        "instead of striving. A sunlit road under tall trees, one figure going "
+        "quietly along it. Replaces a stock photograph of figures leaping on "
+        "a beach at sunset. Inset: the Met's scan keeps a strip of frame.",
+        inset=0.03,
+    ),
     "prayer-the-pulse-of-life": Artwork(
         "met", 11113, "Winslow Homer", "Cannon Rock", "1895",
         "Water that does not stop moving, painted from a stretch of Maine coast "

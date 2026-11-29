@@ -368,13 +368,6 @@ DERIVED_GROUND: dict[str, Ground] = {
         glow=((0.5, 0.0, 1.6, 0.49, 0.4), (0.5, 0.49, 1.25, 0.28, 0.48), (0.5, 1.0, 1.6, 0.26, 0.36)),
         source="75428579274b21090f44604464e1608fa54321307892f01791ac7b1f46a28713",
     ),
-    "godliness": Ground(0.36, 0.84, 0.09, 1.85, foot=0.08,
-        source="50b72ef83e3f24780d1274148d034ea55317bb5c2d36c1b339d2213c80593dd1",
-    ),
-    # Two walkers climbing a dune, from under the subtitle (~0.395) to their
-    # footprints above the URL (~0.925). The band used to stop at their feet,
-    # which put `BookCover`'s Ochorus mark on top of them; a small foot lifts
-    # them into the gap between the title and the mark.
     "he-holds-my-tomorrows": Ground(0.40, 0.915, 0.02, 1.10, sky=0.20, foot=0.04,
         # Set in dark ink like Soar (founder, 2026-11-02): light from the top
         # and the foot, and a band behind the title, so the photograph shows between.
@@ -450,15 +443,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     ),
         source="5e38bc71fc780ffdba0c2c3ee3df4276c2f47e5f6f6d9323667005641a3df66a",
     ),
-    "purity-of-heart": Ground(0.54, 0.93, 0.09, 2.00,
-        erase=(Erase(0.36, 0.82, 0.64, 0.935, "any", thin=False),),
-        source="f3659ad885cb95c3bf8f0d954d45c078c709674407fd560fcc4cf96d1bd60554",
-    ),
-    # Four men in silhouette, arms raised against a sea sunset — the words-free
-    # band from just under the title (~0.46) to the frame's foot. A silhouette
-    # against a bright sky wants a low sky so the men don't blur upward into it,
-    # and a small foot lifts them clear of the Ochorus mark BookCover sets at the
-    # plate's foot. The ministry lockup sits at the lower right, painted out.
     "rise-up-men-of-god-2": Ground(0.46, 0.93, 0.08, 1.10, sky=0.20, foot=0.05,
         erase=(Erase(0.37, 0.865, 0.63, 0.96, "any", thin=False),),
         source="183c80450cd76f8c3522bdae6a8ca1490896ba71656cefbd645b741387237d31",
@@ -548,9 +532,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     # silhouettes. inset 0.05 clears the cover's white hairline frame; the band is
     # a silhouette against a sunset, so a shallow sky extension (0.22) keeps the
     # figures from blurring up into the sky, and a slight lift carries white type.
-    "the-christians-secret-of-a-happy-life-4": Ground(0.56, 0.82, 0.06, 1.15, sky=0.22,
-        source="d9b9836cb2eaa1cd8d669cb3f2fc880ed884c0ab020e13afb7fde2e6ea2685e5",
-    ),
     "the-person-and-work-of-the-holy-spirit": Ground(0.41, 0.82, 0.10, 1.00, foot=0.45,
         source="854342772afb4da0ac470fdc3b92b253794051942e82bde23a3681388c7bab60",
     ),
