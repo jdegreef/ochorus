@@ -24,6 +24,8 @@
  * keeps the note out of <title> and every meta tag.
  */
 
+import { liturgicalSeason, type Tradition } from './liturgical';
+
 /** The giver's first name, in graphemes. */
 export const GIFT_NAME_MAX = 40;
 /** The note, in graphemes — one text message's worth. */
@@ -212,3 +214,11 @@ export function giftFromHash(hash: string): Gift | null {
  *  name or a note. */
 export const GIFT_CREATED_EVENT = 'Gift created';
 export const GIFT_OPENED_EVENT = 'Gift opened';
+
+/** Whether a gift opens wrapped as a Christmas parcel on `date`: through the
+ *  fast before Christmas and Christmastide, by the reader's church calendar
+ *  (so an Orthodox reader's parcel stays wrapped until Theophany). */
+export const giftIsWrapped = (date: Date, t: Tradition): boolean => {
+	const season = liturgicalSeason(date, t);
+	return season === 'advent' || season === 'christmas';
+};

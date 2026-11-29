@@ -583,6 +583,10 @@
 	--season-white: #f6ecd2;
 	--season-red: #e0625a;
 	--season-green: #86c08f;
+	/* A Christmas gift's ribbon and bow (routes/gift): decoration on the card's
+	   edge, never under text, so one deep red holds in every theme. */
+	--ribbon: #9c2a2a;
+	--ribbon-bow: #b8362f;
 	/* The sky over the hero by the hour of prayer ($lib/prayerHours): washed
 	   in along the band's top, under the scrim, so the text's contrast never
 	   rests on it (palettes.test.ts measures the scrim over a WHITE painting,

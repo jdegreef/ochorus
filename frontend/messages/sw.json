@@ -1337,6 +1337,8 @@
   "gift_share_title": "Kitabu kwa ajili yako: %t%",
   "gift_from": "Zawadi kutoka kwa %name%",
   "gift_for_you": "Zawadi kwa ajili yako",
+  "gift_from_christmas": "Zawadi ya Krismasi kutoka kwa %name%",
+  "gift_for_you_christmas": "Zawadi ya Krismasi kwa ajili yako",
   "gift_note_heading": "Ujumbe kutoka kwa %name%",
   "gift_note_heading_anon": "Ujumbe kutoka kwa mtumaji",
   "gift_note_disclaimer": "Umeandikwa na mtu aliyekutumia kiungo hiki, si na Ochorus.",
