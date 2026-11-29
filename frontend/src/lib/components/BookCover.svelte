@@ -330,12 +330,12 @@
 			<!-- Japanese is cut into phrases joined by <wbr> (`phrases`), so under
 			     keep-all a line breaks between phrases and nowhere else. -->
 			<div class="title" {lang} dir="auto">
-				{#each titleParts as part, i}{#if i}<wbr />{/if}{part}{/each}
+				{#each titleParts as part, i (i)}{#if i}<wbr />{/if}{part}{/each}
 			</div>
 			{#if edition.edition}<div class="edition" {lang} dir="auto">{edition.edition}</div>{/if}
 			<div class="rule"></div>
 			{#if subtitle}<div class="subtitle" {lang} dir="auto">
-				{#each subtitleParts as part, i}{#if i}<wbr />{/if}{part}{/each}
+				{#each subtitleParts as part, i (i)}{#if i}<wbr />{/if}{part}{/each}
 			</div>{/if}
 		</div>
 		<!-- The band the plate file draws its topic emblem into. Reserved here
