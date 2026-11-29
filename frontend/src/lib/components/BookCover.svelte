@@ -2,13 +2,20 @@
 	import { assetSrcset, assetUrl } from '$lib/assetUrl';
 	import { coverGradient, coverSrcset, isArtCover, isPlateCover } from '$lib/coverArt';
 	import { isLongTitle, titleFit } from '$lib/coverCardMarkup';
-	import { coverTitle, editionOf } from '$lib/coverTitle';
+	import { coverSubtitle, coverTitle, editionOf, phrases } from '$lib/coverTitle';
 	import { coverLayoutFor, inkDarkFor, typeTopFor } from '$lib/coverLayouts';
 	import { framedBar, groundBar } from '$lib/groundBars';
 	import { scrimStrength } from '$lib/coverScrim';
 	import { groundLift } from '$lib/coverLift';
 	import { medallionFor } from '$lib/coverMedallions';
-	import { coverStyleFor, coverVolume, scriptOf, siteMarkFor, smallCapsFor } from '$lib/coverStyles';
+	import {
+		coverStyleFor,
+		coverVolume,
+		scriptOf,
+		siteMarkFor,
+		smallCapsFor,
+		verticalTitleFor
+	} from '$lib/coverStyles';
 	import { contentLang } from '$lib/reading';
 	import { eraOf } from '$lib/eras';
 	// The cover's whole drawing, in the one file that also feeds the share-card
@@ -168,14 +175,35 @@
 		src: assetUrl(book.cover_url),
 		srcset: assetSrcset(coverSrcset(book.cover_url)) || undefined
 	});
+	/**
+	 * Which edition of a work this is, as a ribbon on the corner — or null for
+	 * the full text in its own language. The edition line under the title says
+	 * the same thing, in tracked capitals about 3px tall at shelf size, so the
+	 * full, teens and children editions of a work were the same picture side by
+	 * side; and a Modern English edition wears its original's very file and had
+	 * no mark at all. Drawn here, outside the cover's type, so it lands on a
+	 * designed raster too (The Inner Chamber's Modern English edition is one)
+	 * without touching the frozen file, and so the share twins never carry it.
+	 */
+	const ribbon = $derived<{ kind: 'teens' | 'children' | 'modern'; text: string } | null>(
+		book.language === 'en-modern'
+			? { kind: 'modern', text: t('reader.modern_edition') }
+			: /-teens$/.test(book.slug)
+				? { kind: 'teens', text: t('audience.rung_teens') }
+				: /-children$/.test(book.slug)
+					? { kind: 'children', text: t('audience.rung_children') }
+					: null
+	);
 	const label = $derived(
-		`${t('a11y.coverOf')} ${book.title}${byline && book.author?.name ? `, ${book.author.name}` : ''}`
+		`${t('a11y.coverOf')} ${book.title}${ribbon?.kind === 'modern' ? ` (${ribbon.text})` : ''}${byline && book.author?.name ? `, ${book.author.name}` : ''}`
 	);
 	/** Eager for the page's LCP image and a shelf's first row; lazy otherwise. */
 	const loading = $derived<'eager' | 'lazy'>(priority || eager ? 'eager' : 'lazy');
 	const setTitle = $derived(coverTitle(book));
 	/** The words set large, and a young edition's edition line under them. */
 	const edition = $derived(editionOf(book.slug, setTitle));
+	/** The subtitle the cover sets — the whole of it unless it is a paragraph. */
+	const subtitle = $derived(coverSubtitle(book.subtitle));
 
 	/** The address set where the Ochorus mark goes, or null for the mark. */
 	const sitemark = $derived(siteMarkFor(book.author.slug));
@@ -189,6 +217,8 @@
 	 *  `contentLang` exists for, and every other content-language attribute in
 	 *  the app already goes through it. */
 	const lang = $derived(contentLang(book.language));
+	const titleParts = $derived(phrases(edition.words, book.language));
+	const subtitleParts = $derived(phrases(subtitle, book.language));
 	/** The script whose metrics this edition needs correcting for; null for
 	 *  Latin. The FACE needs no class — app.css's stacks fall back per glyph. */
 	const script = $derived(scriptOf(lang));
@@ -198,6 +228,8 @@
 	 *  otherwise — a spread rather than `dir={…}`, which Svelte writes as the
 	 *  `dir` property and so leaves `dir=""` behind on every other cover. */
 	const blockDir = $derived(script === 'arabic' ? { dir: 'rtl' as const } : {});
+	/** A right-to-left edition is bound on the right, so its spine is there. */
+	const rtl = $derived(script === 'arabic');
 	/** The layout a painting is composed in (`coverLayouts.ts`); null for the
 	 *  framed composition, and always null off a painting. */
 	const layout = $derived(isArt ? coverLayoutFor(book.author.slug, script, book.slug, book.title) : null);
@@ -243,6 +275,7 @@
 			isLongTitle(edition.words) && 'long-title',
 			titleFit(edition.words),
 			isArt && typeTopFor(book.slug, layout) && 'type-top',
+			isArt && !layout && verticalTitleFor(book.slug, script) && 'vertical',
 			smallCapsFor(book.slug) && 'caps-small'
 		]}
 		{...blockDir}
@@ -274,11 +307,15 @@
 			     reaches these nodes and reads the label instead. The metrics come
 			     from the class above, which the LANGUAGE decides — never the
 			     characters (see `scriptOf`). -->
-			<div class="title" {lang} dir="auto">{edition.words}</div>
+			<!-- Japanese is cut into phrases joined by <wbr> (`phrases`), so under
+			     keep-all a line breaks between phrases and nowhere else. -->
+			<div class="title" {lang} dir="auto">
+				{#each titleParts as part, i}{#if i}<wbr />{/if}{part}{/each}
+			</div>
 			{#if edition.edition}<div class="edition" {lang} dir="auto">{edition.edition}</div>{/if}
 			<div class="rule"></div>
-			{#if book.subtitle}<div class="subtitle" {lang} dir="auto">
-				{book.subtitle}
+			{#if subtitle}<div class="subtitle" {lang} dir="auto">
+				{#each subtitleParts as part, i}{#if i}<wbr />{/if}{part}{/each}
 			</div>{/if}
 		</div>
 		<!-- The band the plate file draws its topic emblem into. Reserved here
@@ -387,7 +424,8 @@
 	     shelf of books. Here and not in `cover-type.css`, because it belongs to
 	     the cover as the site shows it: share cards and downloads are flat
 	     prints of the face and must not carry it. -->
-	<div class="cover-spine" aria-hidden="true"></div>
+	<div class={['cover-spine', rtl && 'rtl']} aria-hidden="true"></div>
+	{#if ribbon}<span class="cover-ribbon {ribbon.kind}" aria-hidden="true">{ribbon.text}</span>{/if}
 </div>
 
 <style>
@@ -415,6 +453,50 @@
 			rgb(0 0 0 / 0.12) 3.2%,
 			transparent 7%
 		);
+	}
+	.cover-spine.rtl {
+		transform: scaleX(-1);
+	}
+	/* The edition ribbon: a tab hung from the foot of the cover, over the
+	   painting's least busy corner (the mark is centred, the spine is left).
+	   Sized off the cover — it is a container — with a floor, so it is still
+	   a word at 64px and no louder than a caption at 300px. `inset-inline-end`
+	   so an Arabic cover hangs it on its left, away from its right-hand spine. */
+	.cover-edge {
+		container-type: inline-size;
+	}
+	.cover-ribbon {
+		position: absolute;
+		z-index: 6;
+		bottom: 0;
+		inset-inline-end: 7cqw;
+		max-width: 80%;
+		padding: max(3px, 2.6cqw) max(4px, 3cqw) max(4px, 3.4cqw);
+		border-radius: 2px 2px 0 0;
+		font: 700 max(9px, 5.2cqw) / 1 var(--font-sans);
+		letter-spacing: 0.01em;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		box-shadow: 0 -1px 3px rgb(0 0 0 / 0.25);
+		pointer-events: none;
+	}
+	@container (min-width: 220px) {
+		.cover-ribbon {
+			font-size: 3.6cqw;
+		}
+	}
+	.cover-ribbon.teens {
+		background: #f2c14e;
+		color: #241a04;
+	}
+	.cover-ribbon.children {
+		background: #86d4b0;
+		color: #08281b;
+	}
+	.cover-ribbon.modern {
+		background: #dfe6ff;
+		color: #12205a;
 	}
 </style>
 

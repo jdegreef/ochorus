@@ -90,6 +90,7 @@ from library.ingest import (
 )
 from library.localization import is_english_edition
 from library.quote_marks import mark_counts, mispaired_marks
+from library.search_aliases import cover_name
 from library.text import is_blank_title
 
 EXPECTED_MODELS = {
@@ -1884,9 +1885,11 @@ class CoverAssetTests(SimpleTestCase):
             # part of what the card was made from.
             # The byline the cover SETS: `cover_byline` when the book names the
             # person it is about, else its author (what `BookCover` draws).
-            author = fields.get("cover_byline") or names.get(
-                fields["author"][0], {}
-            ).get("name", fields["author"][0])
+            author = (
+                fields.get("cover_byline")
+                or cover_name(fields["author"][0], language)
+                or names.get(fields["author"][0], {}).get("name", fields["author"][0])
+            )
             blob = source.read_bytes() + "\0{}\0{}\0{}".format(
                 _cover_title(fields), fields.get("subtitle") or "", author
             ).encode()

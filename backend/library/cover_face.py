@@ -11,6 +11,7 @@ The author must be loaded with the book (``select_related("author")``); every
 caller's queryset already joins it.
 """
 
+from .search_aliases import cover_name
 
 # The author fields a cover draws; ``CoverAuthorSerializer`` uses the same list.
 COVER_AUTHOR_FIELDS = ("slug", "name", "birth_year")
@@ -25,5 +26,7 @@ COVER_FACE_FIELDS = (
 def cover_face(book) -> dict:
     return {
         **{f: getattr(book, f) for f in COVER_FACE_FIELDS},
+        # The byline as the card sets it (`BookListSerializer.get_cover_byline`).
+        "cover_byline": book.cover_byline or cover_name(book.author.slug, book.language),
         "author": {f: getattr(book.author, f) for f in COVER_AUTHOR_FIELDS},
     }

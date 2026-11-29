@@ -7,8 +7,10 @@ Preachers"), a birth or religious name ("Nicholas Herman" for Brother
 Lawrence), or a work's Latin or traditional title ("De Civitate Dei",
 "Foxe's Book of Martyrs"). Those live here, keyed by slug.
 
-Search-only: nothing here is shown to a reader, so a wrong entry costs a stray
-result, never a wrong page. Keep each entry a name the person or work is
+The aliases are search-only: nothing in them is shown to a reader, so a wrong
+entry costs a stray result, never a wrong page. The per-language NAMES
+(``data/author_names/names.json``) are also what a translated cover's byline sets
+(``cover_name``), so a wrong one there IS shown. Keep each entry a name the person or work is
 genuinely known by, and spell it the way it is usually written — matching
 folds case, accents and punctuation (see ``people.words``).
 
@@ -93,8 +95,8 @@ def books_named(words: list[str]) -> list[str]:
     return found
 
 
-#: How each author's name is written in each language (data/author_names.json).
-AUTHOR_NAMES_FILE = Path(__file__).parent / "data" / "author_names.json"
+#: How each author's name is written in each language.
+AUTHOR_NAMES_FILE = Path(__file__).parent / "data" / "author_names" / "names.json"
 
 
 @cache
@@ -112,3 +114,16 @@ def other_names(slug: str) -> list[str]:
     for forms in author_names_by_language().get(slug, {}).values():
         names.extend(forms)
     return names
+
+
+def cover_name(slug: str, language: str) -> str:
+    """The author's name as a ``language`` cover sets it: the usual form from
+    ``data/author_names/names.json``, or "" where the language writes it as
+    English does.
+
+    The twin generator (``frontend/scripts/generate-cover-og.mjs``) and the
+    manifest gate (``tests_fixture``) read the same first form, so a card and
+    its share image cannot spell a name apart."""
+    base = language.split("-")[0]
+    forms = author_names_by_language().get(slug, {}).get(base) or []
+    return forms[0] if forms else ""

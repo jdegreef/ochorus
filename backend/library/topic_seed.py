@@ -879,6 +879,10 @@ TOPICS = [
             "amy-carmichael-a-life-children",
             "david-livingstone-a-life-children",
             "c-t-studd-a-life-children",
+            "a-retrospect-children",
+            "amanda-smith-autobiography-children",
+            "pilgrims-progress-children",
+            "the-life-of-trust-children",
         ],
     ),
 ]
