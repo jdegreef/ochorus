@@ -430,7 +430,7 @@
 	<li>
 		<a {href} class="clip" style="--clip-hue: var(--hl-{hl.color})">
 			{#if hl.text}
-				<span class="clip-quote block text-body text-text">“{hl.text}”</span>
+				<span class="clip-quote block text-body text-text"><q>{hl.text}</q></span>
 				{#if hl.detached}
 					<span class="mt-1 block text-micro text-muted">{t('marks.detached')}</span>
 				{/if}
