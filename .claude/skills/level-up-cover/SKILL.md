@@ -95,6 +95,8 @@ the picture:
   `tune_art_scrim.py <slug> --dry-run`, and copying `static/covers/<slug>.png`
   aside each time — real type, real scrim value per candidate, one montage.
 
+**Search and proof with the two helpers** (2026-11-29). `uv run python scripts/search_museum_art.py "<subject>"` asks AIC, Cleveland and the Met (v1.1) at once, keeps open-access paintings, drops every object already in `curated_art.py`, and writes one labelled contact sheet (`source:object_id` under each tile). After `paint_covers`, `uv run python scripts/proof_cover.py <slug> ...` lays every language's twin out at 48, 128 and 300px. **Attach that proof sheet to the PR**, not only the English cover: a break in Korean or a byline lost at 48px only shows there. Which composition a work gets, and the cap on layouts, is in `docs/covers.md` ("Which composition a book gets").
+
 **LOOK before you pick.** Both search APIs return junk mixed with gems, so
 download the small images, montage them into a contact sheet, and Read it — then
 mock the actual cover (3:4 crop + scrim + white title) so you judge the COVER,
