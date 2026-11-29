@@ -1024,6 +1024,42 @@ CURATED_PLANS = [
             chapters("revelation", 2, 2),  # Revelation 1: the living one
         ],
     ),
+    # The Twelve Days of Christmas, 25 December to 5 January: the whole of
+    # On the Incarnation (57 short sections), several a day, so the season
+    # after Christmas has a reading of its own in every language that has it.
+    (
+        "twelve-days-of-christmas",
+        "The Twelve Days of Christmas",
+        "Twelve days from Christmas Day to the eve of Epiphany with Athanasius, "
+        "reading the whole of On the Incarnation a few sections at a time: why "
+        "the Word made the world, how we fell into death, why God Himself had "
+        "to come, the cross and the empty tomb, what the prophets foretold, and "
+        "the answer to those who scoff. Begin on 25 December. About ten minutes "
+        "a day.",
+        readings("on-the-incarnation", [4, 4, 4, 4, 4, 5, 4, 3, 6, 5, 6, 8]),
+    ),
+    # The Week of Prayer for Christian Unity, 18 to 25 January: eight days of
+    # Andrew Murray on praying together and the prayer of Christ for his church.
+    (
+        "week-of-prayer-for-unity",
+        "A Week of Prayer for Christian Unity",
+        "Eight days of prayer with Andrew Murray, for the week from 18 to 25 "
+        "January when Christians everywhere pray for the unity Christ asked "
+        "for: the prayer He taught us to pray together, prayer and love, the "
+        "power of united prayer, prayer for labourers, the Spirit who prays in "
+        "us, Christ our intercessor and high priest, and the ministry of "
+        "intercession. About ten minutes a day.",
+        [
+            chapters("school-of-prayer", 5, 5),  # The Model Prayer
+            chapters("school-of-prayer", 15, 15),  # Prayer and Love
+            chapters("school-of-prayer", 16, 16),  # The Power of United Prayer
+            chapters("school-of-prayer", 10, 10),  # Prayer Provides Labourers
+            chapters("school-of-prayer", 26, 26),  # The Holy Spirit and Prayer
+            chapters("school-of-prayer", 27, 27),  # Christ the Intercessor
+            chapters("school-of-prayer", 28, 28),  # Christ the High Priest
+            chapters("school-of-prayer", 31, 31),  # The Ministry of Intercession
+        ],
+    ),
     # The Bible's story in sixty chapters, a chapter a day (Open Word Bible:
     # chapter order N+1 is chapter N, after each book's introduction).
     (

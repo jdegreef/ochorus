@@ -214,5 +214,13 @@
   "note": [
    "Backed by the ko editions rooted-1 (shipped), rooted-2 and rooted-3 (Korean batch of 2026-11-20); ships with rooted-3.ko so seed_plans never publishes this plan with an English title in Korean. Volume names are the shipped subtitles' heads: 심긴 나무 (rooted-1), 예수님 따라가기 (rooted-2), 열매 맺기 (rooted-3); the series is 뿌리내림, as every volume's title has it. 합니다체, the ko plan-card register."
   ]
+ },
+ "twelve-days-of-christmas": {
+  "title": "성탄절 열이틀",
+  "description": "성탄절부터 주현절 전날까지 열이틀 동안 아타나시우스와 함께 『성육신에 관하여』 전체를 하루에 몇 절씩 읽습니다. 말씀이 왜 세상을 지으셨는지, 우리가 어떻게 죽음에 빠졌는지, 왜 하나님께서 친히 오셔야 했는지, 십자가와 빈 무덤, 선지자들이 미리 말한 것, 그리고 조롱하는 이들에게 주는 대답. 12월 25일에 시작하세요. 하루 약 10분."
+ },
+ "week-of-prayer-for-unity": {
+  "title": "그리스도인 일치를 위한 기도 주간",
+  "description": "앤드루 머리와 함께하는 여드레의 기도. 세계 곳곳의 그리스도인이 그리스도께서 구하신 하나 됨을 위해 기도하는 1월 18일부터 25일까지의 주간을 위해 『그리스도와 함께하는 기도 학교』에서 고른 장들입니다. 함께 드리라고 가르치신 기도, 기도와 사랑, 합심 기도의 능력, 일꾼을 위한 기도, 우리 안에서 기도하시는 성령, 우리의 중보자이시며 대제사장이신 그리스도, 그리고 중보의 사역. 하루 약 10분."
  }
 }
