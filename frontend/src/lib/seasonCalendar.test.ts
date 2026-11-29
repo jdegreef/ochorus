@@ -114,6 +114,7 @@ describe('doorState', () => {
 });
 
 describe('resolveDoors', () => {
+	const key = (r: CalendarEntry['reading']) => (r.kind === 'sermon' ? r.slug : `${r.book}/${r.chapter}`);
 	const entries: CalendarEntry[] = [
 		{ reading: { kind: 'sermon', slug: 'unto-us' } },
 		{ reading: { kind: 'chapter', book: 'waiting', chapter: 30, ref: 'Luke 12:36' } },
@@ -150,6 +151,27 @@ describe('resolveDoors', () => {
 	it('a missing chapter drops its door', () => {
 		const doors = resolveDoors(w, entries, shelf('en'), 'en', 101);
 		expect(doors.find((d) => d.n === 4)).toBeUndefined();
+	});
+
+	it('opens a door on its stand-in when the language lacks the reading', () => {
+		const withAlt: CalendarEntry[] = [
+			{ reading: { kind: 'sermon', slug: 'english-only' }, alt: { kind: 'sermon', slug: 'unto-us' } },
+			{ reading: { kind: 'sermon', slug: 'unto-us' }, alt: { kind: 'chapter', book: 'waiting', chapter: 30, ref: 'Luke 12:36' } }
+		];
+		const fr = resolveDoors({ ...w, days: [100, 101] }, withAlt, shelf('fr'), 'fr', 101);
+		expect(fr.map((d) => d.title)).toEqual(['Un enfant nous est né', 'Un enfant nous est né']);
+		// Where the day's own reading exists, the stand-in stays shut.
+		const en = resolveDoors({ ...w, days: [100, 101] }, withAlt, shelf('en'), 'en', 101);
+		expect(en.map((d) => d.title)).toEqual(['Only English', 'Unto Us']);
+	});
+
+	it('gives every Advent reading a distinct stand-in from another book', () => {
+		const alts = ADVENT_DOORS.map((e) => e.alt).filter((a) => !!a);
+		expect(alts.length).toBeGreaterThan(0);
+		const k = (r: NonNullable<CalendarEntry['alt']>) => (r.kind === 'sermon' ? r.slug : `${r.book}/${r.chapter}`);
+		expect(new Set(alts.map(k)).size).toBe(alts.length);
+		const primaries = new Set(ADVENT_DOORS.map((e) => key(e.reading)));
+		for (const a of alts) expect(primaries.has(k(a))).toBe(false);
 	});
 
 	it('hides a calendar left with too few doors', () => {
