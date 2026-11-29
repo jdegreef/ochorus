@@ -1090,5 +1090,6 @@ class MedallionTests(SimpleTestCase):
         # Founder decision (2026-11): no photo of uncertain copyright on a cover.
         from library.medallions import MEDALLIONS
 
-        for slug in ("c-s-lewis-a-life", "corrie-ten-boom-a-life", "elisabeth-elliot-a-life"):
-            self.assertNotIn(slug, MEDALLIONS)
+        for base in ("c-s-lewis-a-life", "corrie-ten-boom-a-life", "elisabeth-elliot-a-life"):
+            for slug in (base, f"{base}-teens", f"{base}-children"):
+                self.assertNotIn(slug, MEDALLIONS)
