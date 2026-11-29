@@ -290,6 +290,47 @@ export interface MyWorkSection {
 export const getMyWork = () =>
 	apiFetch<{ me: string; sections: MyWorkSection[]; total: number }>('/api/admin/my-work/');
 
+// --- Jobs board (/admin/jobs) -------------------------------------------------
+
+/** Where one open job is now (backend `admin_views/jobs_board.py`). */
+export type JobBoardStatus =
+	| 'queued'
+	| 'in_progress'
+	| 'stalled'
+	| 'review'
+	| 'done'
+	| 'unknown';
+
+export interface JobBoardRow {
+	kind: 'translation' | 'content_edit';
+	/** book / sermon / plan / bio / topic / article, or a content-edit kind. */
+	type: string;
+	slug: string;
+	language: string;
+	title: string;
+	number: number | null;
+	url: string;
+	status: JobBoardStatus;
+	/** The open PR shipping it, when there is one. */
+	pr_url: string | null;
+	created_at: string;
+	updated_at: string;
+}
+
+export interface JobsBoard {
+	configured: boolean;
+	/** ok, stale (last good read), partial (content-edit read failed), down, off. */
+	github: 'ok' | 'stale' | 'partial' | 'down' | 'off';
+	read_at?: string | null;
+	stale_after_hours?: number;
+	counts?: Partial<Record<JobBoardStatus, number>>;
+	jobs: JobBoardRow[];
+}
+
+/** Every open job; `refresh` skips the server's ~2-minute cached read. */
+export const getJobsBoard = (refresh = false) =>
+	apiFetch<JobsBoard>(`/api/admin/jobs/${refresh ? '?refresh=1' : ''}`);
+
 // --- System status (/admin/status) -------------------------------------------
 // When each scheduled job last ran (JobHeartbeat) and whether email goes out.
 export type JobState = 'ok' | 'late' | 'failing' | 'paused' | 'never';

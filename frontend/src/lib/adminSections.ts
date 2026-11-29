@@ -36,6 +36,8 @@ export const ADMIN_SECTIONS: AdminSection[] = [
 	{ href: '/admin/coverage', label: 'Coverage matrix', group: 'Overview', capability: 'reporting' },
 	{ href: '/admin/language-health', label: 'Language health', group: 'Overview', capability: 'reporting' },
 	{ href: '/admin/activity', label: 'Activity', group: 'Overview', capability: 'reporting' },
+	// Every open translation and content-edit job, and where it is now.
+	{ href: '/admin/jobs', label: 'Jobs', group: 'Overview', capability: 'translate' },
 
 	// The inventory lists ($lib/adminCatalog): reporting views, like the book
 	// and sermon admin pages they open.
