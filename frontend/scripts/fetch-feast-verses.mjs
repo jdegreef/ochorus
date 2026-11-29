@@ -47,7 +47,14 @@ const PASSAGES = {
 	arise: { usfm: 'ISA', chapter: 60, verses: [1] },
 	finished: { usfm: 'JHN', chapter: 19, verses: [30] },
 	risen: { usfm: 'MAT', chapter: 28, verses: [6] },
-	tongues: { usfm: 'ACT', chapter: 2, verses: [6] }
+	tongues: { usfm: 'ACT', chapter: 2, verses: [6] },
+	// The seven last words, said through the three hours on Good Friday.
+	forgive: { usfm: 'LUK', chapter: 23, verses: [34] },
+	paradise: { usfm: 'LUK', chapter: 23, verses: [43] },
+	behold: { usfm: 'JHN', chapter: 19, verses: [26, 27] },
+	forsaken: { usfm: 'MAT', chapter: 27, verses: [46] },
+	thirst: { usfm: 'JHN', chapter: 19, verses: [28] },
+	commend: { usfm: 'LUK', chapter: 23, verses: [46] }
 };
 
 const QUOTES = /^[\s“”‘’"«»]+|[\s“”‘’"«»]+$/g;

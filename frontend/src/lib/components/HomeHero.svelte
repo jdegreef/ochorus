@@ -13,7 +13,7 @@
 	import { churchCalendar } from '$lib/churchCalendar.svelte';
 	import {
 		feastVerse,
-		HOLY_DAY_VERSE,
+		holyDayVerse,
 		holyDay,
 		holyDayTitleKey,
 		isQuietDay,
@@ -111,7 +111,8 @@
 	const candlelit = $derived(holy === 'christmasEve' || holy === 'newYearsEve');
 	let verse = $state<FeastVerseText | null>(null);
 	$effect(() => {
-		const key = holy ? HOLY_DAY_VERSE[holy] : null;
+		// Good Friday's three hours read the seven last words in turn.
+		const key = holy ? holyDayVerse(holy, now) : null;
 		const lang = getLang();
 		verse = null;
 		if (!key) return;

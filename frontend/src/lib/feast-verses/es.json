@@ -34,5 +34,35 @@
 		"book": "Hechos",
 		"passage": "2:6",
 		"text": "Y hecho este estruendo, juntóse la multitud; y estaban confusos, porque cada uno les oía hablar su propia lengua."
+	},
+	"forgive": {
+		"book": "Lucas",
+		"passage": "23:34",
+		"text": "Y Jesús decía: Padre, perdónalos, porque no saben lo que hacen. Y partiendo sus vestidos, echaron suertes."
+	},
+	"paradise": {
+		"book": "Lucas",
+		"passage": "23:43",
+		"text": "Entonces Jesús le dijo: De cierto te digo, que hoy estarás conmigo en el paraíso."
+	},
+	"behold": {
+		"book": "Juan",
+		"passage": "19:26–27",
+		"text": "Y como vió Jesús á la madre, y al discípulo que él amaba, que estaba presente, dice á su madre: Mujer, he ahí tu hijo. Después dice al discípulo: He ahí tu madre. Y desde aquella hora el discípulo la recibió consigo."
+	},
+	"forsaken": {
+		"book": "Mateo",
+		"passage": "27:46",
+		"text": "Y cerca de la hora de nona, Jesús exclamó con grande voz, diciendo: Eli, Eli, ¿lama sabachtani? Esto es: Dios mío, Dios mío, ¿por qué me has desamparado?"
+	},
+	"thirst": {
+		"book": "Juan",
+		"passage": "19:28",
+		"text": "Después de esto, sabiendo Jesús que todas las cosas eran ya cumplidas, para que la Escritura se cumpliese, dijo: Sed tengo."
+	},
+	"commend": {
+		"book": "Lucas",
+		"passage": "23:46",
+		"text": "Entonces Jesús, clamando á gran voz, dijo: Padre, en tus manos encomiendo mi espíritu. Y habiendo dicho esto, espiró."
 	}
 }
