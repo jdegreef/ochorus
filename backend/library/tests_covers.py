@@ -1056,6 +1056,9 @@ class CoverAssetPlanTests(SimpleTestCase):
             ),
             mock.patch("sys.argv", ["build_cover_assets.py", "--works", "my-work"]),
             mock.patch("builtins.print"),
+            # `plan` is mocked to no sources, so the real write would replace the
+            # committed tones.json with `{}` on every test run.
+            mock.patch.object(module, "write_tones", return_value=False),
         ):
             module.main()
         persist.assert_called_once_with(Path("x.json"), "cover_url", "/covers/art/my-work.jpg")
