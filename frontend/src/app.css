@@ -983,7 +983,13 @@
 		font-size: var(--fs-body);
 		border: 1px solid transparent;
 		cursor: pointer;
-		transition: background var(--duration-fast) ease, border-color var(--duration-fast) ease, color var(--duration-fast) ease;
+		transition: background var(--duration-fast) ease, border-color var(--duration-fast) ease, color var(--duration-fast) ease, transform var(--duration-fast) ease;
+	}
+	/* A press you can feel: the button gives a little under the finger. */
+	@media (prefers-reduced-motion: no-preference) {
+		.btn:active:not(:disabled) {
+			transform: scale(0.98);
+		}
 	}
 	/* A disabled button must LOOK disabled. There was no :disabled rule, so a
 	   Save/Sync/Export or resend button sat at full opacity with a normal cursor
