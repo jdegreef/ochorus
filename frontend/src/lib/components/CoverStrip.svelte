@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { assetSrcset, assetUrl } from '$lib/assetUrl';
 	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { coverGradient, coverSrcset } from '$lib/coverArt';
+	import { coverGradient, coverSrcset, coverThumbSrcset } from '$lib/coverArt';
 	import { tileFace, type BookTile } from '$lib/library-public';
 	import { localizeHref } from '$lib/href';
 	import BookCover from './BookCover.svelte';
@@ -58,6 +58,8 @@
 	// The chip sits under the deck's back cover; the spread has no back corner
 	// for it, so it shows no chip.
 	const more = $derived(fan ? covers.length - shown.length : 0);
+	// A strip's covers are 2.5rem / 4.75rem: the 160px variant is their 1x.
+	const thumb = $derived(size === 'sm' || size === 'lg');
 </script>
 
 {#if covers.length}
@@ -80,9 +82,13 @@
 			>
 				{#if face}
 					<!-- Drawn, not a bare image: a plate ground has no words. -->
-					<BookCover book={face} rounded="" priority={eager} byline={spread} />
+					<BookCover book={face} rounded="" priority={eager} byline={spread} {thumb} />
 				{:else if cover.cover_url}
-					{@const source = { src: assetUrl(cover.cover_url), srcset: assetSrcset(coverSrcset(cover.cover_url)) || undefined }}
+					{@const source = {
+						src: assetUrl(cover.cover_url),
+						srcset:
+							assetSrcset((thumb ? coverThumbSrcset : coverSrcset)(cover.cover_url)) || undefined
+					}}
 					<img
 						src={source.src}
 						srcset={source.srcset}

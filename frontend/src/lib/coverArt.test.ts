@@ -5,7 +5,10 @@ import { allBookRows } from '../test/bookRows';
 
 import {
 	COVER_WIDTHS,
+	THUMB_WIDTH,
 	WASH_WIDTH,
+	coverFiles,
+	coverThumbSrcset,
 	coverWash,
 	LANDSCAPE_HEIGHT,
 	LANDSCAPE_WIDTH,
@@ -134,6 +137,28 @@ describe('cover wash', () => {
 
 	it('is never a srcset candidate', () => {
 		expect(coverSrcset('/covers/godliness.jpg')).not.toContain(`-${WASH_WIDTH}.webp`);
+	});
+});
+
+describe('cover thumb', () => {
+	it('names the width the builder writes', () => {
+		const match = PY.match(/^THUMB_WIDTH = (\d+)/m);
+		expect(match, 'THUMB_WIDTH not found in covers.py — was it renamed?').toBeTruthy();
+		expect(THUMB_WIDTH).toBe(Number(match![1]));
+	});
+
+	it('pairs the thumb at 1x with the 320 at 2x, and offers nothing elsewhere', () => {
+		expect(coverThumbSrcset('/covers/art/humility-2.jpg')).toBe(
+			'/covers/art/humility-2-160.webp 1x, /covers/art/humility-2-320.webp 2x'
+		);
+		expect(coverThumbSrcset('/covers/all-of-grace.svg')).toBe('');
+		expect(coverThumbSrcset('/portraits/andrew-murray.jpg')).toBe('');
+		expect(coverThumbSrcset(null)).toBe('');
+	});
+
+	it('is cached with an offline book', () => {
+		expect(coverFiles('/covers/art/humility-2.jpg')).toContain('/covers/art/humility-2-160.webp');
+		expect(coverFiles('/covers/all-of-grace.svg')).toEqual([]);
 	});
 });
 

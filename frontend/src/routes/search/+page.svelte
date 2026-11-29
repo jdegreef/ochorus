@@ -5,7 +5,7 @@
 	import Arrow from '$lib/components/Arrow.svelte';
 	import { hydrateSrc } from '$lib/hydrateSrc';
 	import Icon from '$lib/components/Icon.svelte';
-	import { coverSrcset } from '$lib/coverArt';
+	import { coverThumbSrcset } from '$lib/coverArt';
 	import BookCover from '$lib/components/BookCover.svelte';
 	import SermonMonogram from '$lib/components/SermonMonogram.svelte';
 	import { onMount } from 'svelte';
@@ -750,10 +750,10 @@
 		     cover's "Cover of …" label would read it twice (the old thumb was
 		     alt=""). -->
 		<div class="flex-none {large ? 'w-16' : 'w-9'}" aria-hidden="true">
-			<BookCover book={row.face} rounded="rounded-sm" />
+			<BookCover book={row.face} rounded="rounded-sm" thumb />
 		</div>
 	{:else if row.image}
-		{@const source = { src: assetUrl(row.image), srcset: assetSrcset(coverSrcset(row.image)) || undefined }}
+		{@const source = { src: assetUrl(row.image), srcset: assetSrcset(coverThumbSrcset(row.image)) || undefined }}
 		{@const boxStyle = [
 			row.color ? `background-color:${row.color}` : '',
 			row.focus ? `object-position:${row.focus}` : ''
@@ -1054,7 +1054,7 @@
 			     matcher had something, a "did you mean" — a dead end for every other
 			     query. The same routes out the blank page offers work here, and this
 			     is where a reader actually needs them. -->
-			<p class="text-body text-text">{t('search.noResults')} “{ran}”.</p>
+			<p class="text-body text-text">{t('search.noResults')} <q>{ran}</q>.</p>
 			{#if suggestion}
 				<p class="mt-2 text-small text-muted">
 					{t('search.didYouMean')}

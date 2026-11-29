@@ -150,7 +150,7 @@
 
 			<section class="sheet" aria-labelledby="step-q">
 				<p class="verse">
-					{#if verse}<span class="verse-text">“{verse.verses.map((v) => v.text).join(' ')}”</span>{/if}
+					{#if verse}<span class="verse-text"><q>{verse.verses.map((v) => v.text).join(' ')}</q></span>{/if}
 					<span class="verse-ref">{ref}</span>
 				</p>
 				<p id="step-q" class="question">{t(`notebook.stepQ_${step}`)}</p>

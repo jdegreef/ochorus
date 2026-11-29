@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { glossaryHref, glossaryTermsIn, titleCase } from '$lib/glossary';
-	import { tableQuestion } from '$lib/tableQuestions';
 	import { assetHtml } from '$lib/assetUrl';
 	import { hasVerseNumbers, markVerse } from '$lib/verse';
+	import { markTitleEcho } from '$lib/titleEcho';
 	import { anchorParagraphs, paragraphFromHash } from '$lib/paragraphAnchor';
 	import { alignHeadingLevels } from '$lib/headingLevels';
-	import { smartQuotesHtml } from '$lib/smartQuotes';
+	import { smartQuotes, smartQuotesHtml } from '$lib/smartQuotes';
 	import { bibleChapterMeta, bibleChapterTitle, chapterMeta, isBibleChapter } from '$lib/bookSeo';
 	import { OWB_SLUG } from '$lib/openWordBible';
 	import { partQualified } from '$lib/bookParts';
@@ -69,7 +69,8 @@
 		minutesLeft as minutesLeftOf,
 		HEADER_OFFSET,
 		placeAfterLayout,
-		prefersReducedMotion
+		prefersReducedMotion,
+		scrollBehavior
 	} from '$lib/reading';
 	import { pageOfOffset, pagedFraction } from '$lib/pageMath';
 	import { EARLY_RESUME_TAG } from '$lib/earlyResume';
@@ -1555,7 +1556,7 @@
 	/** Scroll a screenful (0.85 of the viewport) — shared by the space key and the
 	 *  opt-in tap-to-page-down, so "a page" is one number in one place. */
 	function pageScroll(dir: 1 | -1) {
-		window.scrollBy({ top: dir * window.innerHeight * 0.85, behavior: 'smooth' });
+		window.scrollBy({ top: dir * window.innerHeight * 0.85, behavior: scrollBehavior() });
 	}
 
 	/** Keyboard: ←/→ chapters (or paragraph skip while listening), space pages. */
@@ -1908,7 +1909,7 @@
 		markTapTurnsPage: (ev) => pagedTurn(ev) !== 'none',
 		body: () => body,
 		topIndex: currentIndex,
-		reveal: (el) => (paged ? goToPage(pageOfNode(el), false) : el.scrollIntoView({ block: 'center', behavior: 'smooth' })),
+		reveal: (el) => (paged ? goToPage(pageOfNode(el), false) : el.scrollIntoView({ block: 'center', behavior: scrollBehavior() })),
 		listenTitle: () => chapterName(chapter.order, chapter.title),
 		listenArtist: () => chapter.author_name,
 		listenAlbum: () => chapter.book_title,
@@ -1985,8 +1986,9 @@
 	);
 	// "A question for the table" (Brave for God): one for a parent to ask at
 	// dinner after the story. Only the original text (a modern edition is
-	// another wording of it) and only where this language has one.
-	const tableQ = $derived(edition === 'modern' ? null : tableQuestion(slug, chapter.order, language));
+	// another wording of it, and its load sends none) and only where this
+	// language has one ($lib/tableQuestions, read in +page.ts).
+	const tableQ = $derived(edition === 'modern' ? null : data.tableQ);
 	$effect.pre(() => {
 		readerPrefs.scripture = verseNumbered;
 	});
@@ -2108,7 +2110,7 @@
 	     the end of its "⋯" group (ReaderSiteLinks). -->
 	<div
 		bind:this={chromeEl}
-		class="reader-chrome top-0 inset-x-0 z-(--z-pinned) border-b border-border bg-bg/90 backdrop-blur max-sm:bg-bg/97 max-sm:backdrop-blur-none"
+		class="reader-chrome top-0 inset-x-0 z-(--z-pinned) border-b border-border bg-bg/90 backdrop-blur max-sm:bg-bg max-sm:backdrop-blur-none"
 		class:fixed={paged || showPeek}
 		class:sticky={!paged && !showPeek}
 		class:peeking={showPeek}
@@ -2415,7 +2417,7 @@
 				<span class="ms-1 text-accent">· {t('reader.modernEdition')}</span>
 			{/if}
 		</p>
-		<h1 bind:this={titleEl} class="text-h1" class:mb-8={!hasBrief} class:mb-4={hasBrief} dir="auto" lang={contentLang(language)}>{chapterName(chapter.order, chapter.title)}</h1>
+		<h1 bind:this={titleEl} class="text-h1" class:mb-8={!hasBrief} class:mb-4={hasBrief} dir="auto" lang={contentLang(language)}>{smartQuotes(chapterName(chapter.order, chapter.title), language)}</h1>
 
 		<!-- "Previously:" and "In this chapter" (`Chapter.previously`/`summary`):
 		     a sentence or two each, set quietly under the title — muted, a start
@@ -2430,6 +2432,15 @@
 					<p class="brief-label">{t('reader.inThisChapter')}</p>
 					<p class="brief-summary">{chapter.summary}</p>
 				{/if}
+			</div>
+		{/if}
+
+		<!-- A printer's rule-and-lozenge between the chapter's head and its first word, so
+		     the opening reads as a page of a book. Not on a children's story,
+		     which opens on its verse card. -->
+		{#if !childrens}
+			<div class="chapter-ornament" aria-hidden="true">
+				<svg viewBox="0 0 96 12" width="96" height="12"><path d="M0 6h38M58 6h38" stroke="currentColor" stroke-width="1" /><path d="M48 1l5 5-5 5-5-5z" fill="currentColor" /></svg>
 			</div>
 		{/if}
 
@@ -2455,7 +2466,7 @@
 			<!-- Body HTML is cleaned server-side to a safe tag subset on ingest. Quotes
 			     are curled at render time, length-preserving ($lib/smartQuotes). -->
 			<!-- eslint-disable-next-line svelte/no-at-html-tags -->
-			<div class="reading" class:story={childrens} class:no-verse-numbers={!readerPrefs.verseNumbers} class:ink-in={inkIn} onanimationend={inkDried} bind:this={body} dir="auto" lang={contentLang(language)} data-order={chapter.order} data-chapter-body>{@html alignHeadingLevels(anchorParagraphs(assetHtml(markVerse(smartQuotesHtml(chapter.body_html, language)))))}</div>
+			<div class="reading" class:story={childrens} class:no-verse-numbers={!readerPrefs.verseNumbers} class:ink-in={inkIn} onanimationend={inkDried} bind:this={body} dir="auto" lang={contentLang(language)} data-order={chapter.order} data-chapter-body>{@html alignHeadingLevels(anchorParagraphs(assetHtml(markTitleEcho(markVerse(smartQuotesHtml(chapter.body_html, language)), chapter.title))))}</div>
 			<!-- Parsed straight after the body — its previousElementSibling, so it
 			     stays INSIDE .par-wrap, next to the body — so it can put a returning
 			     reader at their paragraph before first paint (see $lib/earlyResume).
@@ -2476,6 +2487,10 @@
 		<!-- The chapter's ending. In page mode it starts on a fresh column, so the
 		     last page of every chapter is where to go next (see .chapter-end). -->
 		<div class="chapter-end" bind:this={chapterEndEl}>
+			<!-- The text is over: the same gold rule-and-lozenge that opened it. -->
+			<div class="end-ornament" aria-hidden="true">
+				<svg viewBox="0 0 96 12" width="96" height="12"><path d="M0 6h38M58 6h38" stroke="currentColor" stroke-width="1" /><path d="M48 1l5 5-5 5-5-5z" fill="currentColor" /></svg>
+			</div>
 			<!-- The chapter's questions, first in the ending so a family reading
 			     aloud meets them before anything else (questionsCopy picks the voice
 			     and whether answers start folded). Plain text, so no {@html}. -->
@@ -3084,6 +3099,17 @@
 		font-family: var(--font-display);
 		font-style: italic;
 	}
+	/* The ornament under the chapter's head (above). Gold, the ornament colour
+	   the drop cap's gilt uses, centred on the measure. */
+	.chapter-ornament {
+		margin: -1rem 0 1.5rem;
+		text-align: center;
+		color: var(--ornament);
+		line-height: 0;
+	}
+	.chapter-ornament svg {
+		margin-inline: auto;
+	}
 
 	/* ── A children's edition: the story look ─────────────────────────────────
 	   Its chapters share one shape (the fixtures' young-reader editions): an
@@ -3279,6 +3305,10 @@
 		   two-column spread when it's 2. */
 		column-width: calc(var(--page-w) / var(--cols) - 2 * var(--pgpad));
 		column-gap: calc(2 * var(--pgpad));
+		/* The spread's spine: a faint hairline down the middle of a two-column
+		   page, as between the leaves of an open book. With one column the rule
+		   falls in the gutter between page windows, which is never on screen. */
+		column-rule: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
 		column-fill: auto;
 		/* --page-dir is 1 (LTR) or -1 (RTL): RTL pages advance rightwards. --drag is
 		   the live touch offset (physical px, added straight so it follows the
@@ -3714,6 +3744,15 @@
 	}
 	.foot-next {
 		color: var(--accent);
+	}
+	/* The ornament that closes the text (top of .chapter-end): gold, centred. */
+	.end-ornament {
+		margin: 2.5rem 0 0.5rem;
+		color: var(--ornament);
+		line-height: 0;
+	}
+	.end-ornament svg {
+		margin-inline: auto;
 	}
 	.foot-aa {
 		font-family: var(--font-display);

@@ -160,7 +160,7 @@
 							<p class="meta">{date(n.createdAt)}{#if n.ref}{` · ${n.ref}`}{/if}</p>
 							{#if n.title}<p class="item-title">{n.title}</p>{/if}
 							{#if n.source?.quote}
-								<blockquote class="quote">“{n.source.quote}” <span class="meta">— {n.source.title}</span></blockquote>
+								<blockquote class="quote"><q>{n.source.quote}</q> <span class="meta">— {n.source.title}</span></blockquote>
 							{/if}
 							{#if n.body}<div class="body rich-body"><RichText text={n.body} /></div>{/if}
 						</div>

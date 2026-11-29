@@ -148,8 +148,12 @@ describe('readerPrefs store', () => {
 		expect(stored().align).toBe('justify');
 		expect(readerPrefs.style).toContain('--reading-align:justify');
 		expect(readerPrefs.style).toContain('--reading-hyphens:auto');
+		// Justified is set book-style: indents, not gaps, between paragraphs.
+		expect(readerPrefs.style).toContain('--reading-para-gap:0');
+		expect(readerPrefs.style).toContain('--reading-para-indent:1.5em');
 		readerPrefs.setAlign('left');
 		expect(readerPrefs.style).toContain('--reading-align:start');
+		expect(readerPrefs.style).not.toContain('--reading-para-gap');
 	});
 
 	it('reads left-ragged in page mode until the reader picks Justified', () => {

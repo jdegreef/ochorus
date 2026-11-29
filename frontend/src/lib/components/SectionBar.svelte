@@ -8,6 +8,7 @@
 -->
 <script lang="ts">
 	import { tick } from 'svelte';
+	import { scrollBehavior } from '$lib/reading';
 	import { jumpToSection, scrollSpy, SUBNAV_H_EST } from '$lib/scrollSpy.svelte';
 
 	let {
@@ -45,7 +46,7 @@
 
 	$effect(() => {
 		const tab = spy.active && bar?.querySelector<HTMLElement>(`a[href="#${spy.active}"]`);
-		if (tab && bar) bar.scrollTo({ left: tab.offsetLeft - 24, behavior: 'smooth' });
+		if (tab && bar) bar.scrollTo({ left: tab.offsetLeft - 24, behavior: scrollBehavior() });
 	});
 </script>
 

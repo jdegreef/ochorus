@@ -59,6 +59,7 @@ from library.covers import (
     COVER_WIDTHS,
     OG_MANIFEST,
     RASTER_SUFFIXES,
+    THUMB_WIDTH,
     WASH_WIDTH,
     H,
     W,
@@ -1772,7 +1773,7 @@ class CoverAssetTests(SimpleTestCase):
             cover = _cover(f)
             if not cover.endswith(RASTER_SUFFIXES):
                 continue
-            for width in (*COVER_WIDTHS, WASH_WIDTH):
+            for width in (*COVER_WIDTHS, WASH_WIDTH, THUMB_WIDTH):
                 variant = variant_url(cover, width)
                 if not (STATIC_DIR / variant.lstrip("/")).is_file():
                     missing.append(variant)

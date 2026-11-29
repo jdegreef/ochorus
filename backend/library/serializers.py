@@ -10,8 +10,9 @@ from django.utils.text import slugify
 from rest_framework import serializers
 
 from .alternate_titles import alternate_titles
+from .book_ages import BOOK_AGES
 from .contemporize import MODERN_LANGUAGE
-from .cover_face import COVER_AUTHOR_FIELDS, cover_face
+from .cover_face import COVER_AUTHOR_FIELDS, cover_face, cover_tone
 from .curated_art import credit
 from .daily_books import DATED_BOOKS
 from .export_policy import is_exportable
@@ -178,11 +179,15 @@ AUDIENCE_AGES = {
 def book_ages(book) -> dict | None:
     """``{"min_age", "max_age"}`` for a book written for young readers or teens,
     else None: its series' range when it is in a series (a series with no ages
-    names none — "never guessed", ``Series.min_age``), else its retold
-    edition's audience's, by the hubs' rule (``_is_retold``)."""
+    names none — "never guessed", ``Series.min_age``), else the age curated
+    for the book itself (``book_ages.BOOK_AGES``), else its retold edition's
+    audience's, by the hubs' rule (``_is_retold``)."""
     series = book.series
     if series is not None:
         return {"min_age": series.min_age, "max_age": series.max_age} if series.min_age is not None else None
+    if book.slug in BOOK_AGES:
+        lo, hi = BOOK_AGES[book.slug]
+        return {"min_age": lo, "max_age": hi}
     for audience, suffix in AUDIENCE_EDITION_SUFFIX.items():
         if _is_retold(book.slug, suffix, _retold_bases([book.slug], suffix)):
             return AUDIENCE_AGES[audience]
@@ -573,6 +578,8 @@ class BookListSerializer(LocalizedMixin, serializers.ModelSerializer):
     # book is ABOUT), else the author's name as the edition's language writes it
     # (`search_aliases.cover_name`), else "" and `BookCover` sets `author.name`.
     cover_byline = serializers.SerializerMethodField()
+    # The painting's average colour, the placeholder while it loads (`cover_face`).
+    cover_tone = serializers.SerializerMethodField()
     chapter_count = serializers.IntegerField(source="num_chapters", read_only=True)
     word_count = serializers.IntegerField(source="total_words", read_only=True)
     topics = serializers.SerializerMethodField()
@@ -593,6 +600,7 @@ class BookListSerializer(LocalizedMixin, serializers.ModelSerializer):
             "author",
             "source_type",
             "cover_color",
+            "cover_tone",
             "cover_url",
             # The volume numeral a cover sets over its title; null outside an
             # ordered series. A column, so it costs the shelf no query.
@@ -638,6 +646,8 @@ class BookListSerializer(LocalizedMixin, serializers.ModelSerializer):
 
     def get_cover_byline(self, obj):
         return obj.cover_byline or cover_name(obj.author.slug, obj.language)
+    def get_cover_tone(self, obj):
+        return cover_tone(obj.cover_url)
 
     def get_has_modern_edition(self, obj):
         """Same rule as the detail's, answered from ONE query per response (the
@@ -800,6 +810,7 @@ class BookIndexSerializer(BookListSerializer):
 
     chapter_count = None
     cover_byline = None
+    cover_tone = None
     word_count = None
     topics = None
     has_modern_edition = None
@@ -1178,6 +1189,7 @@ class CoverBookSerializer(BookListSerializer):
             "author",
             "source_type",
             "cover_color",
+            "cover_tone",
             "cover_url",
             "series_position",
             "chapter_count",

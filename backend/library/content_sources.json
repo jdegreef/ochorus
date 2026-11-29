@@ -30,6 +30,7 @@
     "library/quote_seed.py",
     "library/curated_art.py",
     "library/alternate_titles.py",
+    "library/book_ages.py",
     "library/scripture.py",
     "library/scripture_graph.py",
     "library/bible_crossrefs.py",
@@ -52,7 +53,8 @@
     "library/bible_companions.py",
     "library/bible_overview.py",
     "library/data/author_names",
-    "library/search_aliases.py"
+    "library/search_aliases.py",
+    "library/data/cover_tones"
   ],
   "_reader_exempt_note": [
     "Modules the serializers import that carry NO reader prose, so a change to",

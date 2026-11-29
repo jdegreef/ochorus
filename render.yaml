@@ -333,6 +333,9 @@ services:
         # and it touches no frontend path, so without this entry a book would
         # keep answering to one name until an unrelated commit rebuilt it.
         - backend/library/alternate_titles.py
+        # The Young Readers hub's book cards carry their reading ages from this
+        # module, and the prerendered hub inlines them for its age buttons.
+        - backend/library/book_ages.py
         # The fields every strip tile and search thumbnail carries so its cover
         # can set the title over a wordless ground (plan/topic/series fans are
         # prerendered): change what it emits and the reader must rebuild.
@@ -341,6 +344,8 @@ services:
         # byline (`search_aliases.cover_name`), so a fixed name must rebuild.
         - backend/library/data/author_names/**
         - backend/library/search_aliases.py
+        # Its painting tones (the colour a cover shows while it loads).
+        - backend/library/data/cover_tones/**
         # Computed at SERIALIZE time, not stored — so editing any of these
         # rewrites pages that are already on disk, with nothing else changing.
         # `annotate_references` wraps the Bible refs in every chapter and sermon

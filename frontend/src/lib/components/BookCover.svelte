@@ -1,6 +1,14 @@
 <script lang="ts">
 	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { coverGradient, coverSrcset, isArtCover, isPlateCover } from '$lib/coverArt';
+	import {
+		channels,
+		coverGradient,
+		coverSrcset,
+		coverThumbSrcset,
+		isArtCover,
+		isPlateCover,
+		relativeLuminance
+	} from '$lib/coverArt';
 	import { isLongTitle, titleFit } from '$lib/coverCardMarkup';
 	import { coverSubtitle, coverTitle, editionOf, phrases } from '$lib/coverTitle';
 	import { coverLayoutFor, inkDarkFor, typeTopFor } from '$lib/coverLayouts';
@@ -83,7 +91,8 @@
 		rounded = 'rounded-card',
 		priority = false,
 		eager = false,
-		byline = false
+		byline = false,
+		thumb = false
 	}: {
 		/** Any `CoverBook` fits; a tile or search hit carries just these fields. */
 		book: CoverFace;
@@ -102,6 +111,9 @@
 		 * Progress, John Bunyan") — where the cover stands for the book with no
 		 * caption beside it (the home hero), so the image says whose it is. */
 		byline?: boolean;
+		/** Drawn in a fixed slot no wider than 80px (a search row, a list fan):
+		 * ask for the 160px variant at 1x rather than the 320 (`coverThumbSrcset`). */
+		thumb?: boolean;
 	} = $props();
 
 	// Keyed by the URL they describe, not free-floating: the book page renders
@@ -173,7 +185,7 @@
 	 *  that keeps them on this book (see `$lib/hydrateSrc`). */
 	const source = $derived({
 		src: assetUrl(book.cover_url),
-		srcset: assetSrcset(coverSrcset(book.cover_url)) || undefined
+		srcset: assetSrcset((thumb ? coverThumbSrcset : coverSrcset)(book.cover_url)) || undefined
 	});
 	/**
 	 * Which edition of a work this is, as a ribbon on the corner — or null for
@@ -197,6 +209,14 @@
 	const label = $derived(
 		`${t('a11y.coverOf')} ${book.title}${ribbon?.kind === 'modern' ? ` (${ribbon.text})` : ''}${byline && book.author?.name ? `, ${book.author.name}` : ''}`
 	);
+	/** Checked here as well as where it is written: it lands in a `style`. */
+	const tone = $derived(/^#[0-9a-f]{6}$/i.test(book.cover_tone ?? '') ? book.cover_tone : null);
+	/** The brightest fifth of the library's grounds, by their measured tones
+	 *  (`cover_tones/tones.json`, 2026-11-29): pale skies and the Bible parchment. */
+	const BRIGHT_GROUND = 0.33;
+	/** A painting bright enough to glare on a dark page (a pale sky, a snowfield):
+	 *  Lamplight dims it a little (cover ideas #68). Measured from its tone. */
+	const bright = $derived(tone ? relativeLuminance(channels(tone)) > BRIGHT_GROUND : false);
 	/** Eager for the page's LCP image and a shelf's first row; lazy otherwise. */
 	const loading = $derived<'eager' | 'lazy'>(priority || eager ? 'eager' : 'lazy');
 	const setTitle = $derived(coverTitle(book));
@@ -336,7 +356,7 @@
 	</div>
 {/snippet}
 
-<div class="cover-edge relative aspect-[3/4] w-full overflow-hidden {rounded} shadow-sm">
+<div class="cover-edge relative aspect-[3/4] w-full overflow-hidden {rounded} shadow-sm" class:bright>
 	{#if book.cover_url && !failed}
 		<!-- The placeholder sits UNDER the image, not instead of it: an image
 		     paints the moment it decodes and covers it, with no script involved.
@@ -347,7 +367,14 @@
 		     with it. `loaded` now only retires the shimmer, which would otherwise
 		     animate under every cover forever. -->
 		{#if !loaded && !priority}
-			<div class="skeleton absolute inset-0"></div>
+			<!-- A painting waits in its own average colour (`cover_tone`), so a
+			     shelf fills in the colours it is about to show rather than a
+			     band of shimmer; any other cover keeps the shimmer. -->
+			{#if tone}
+				<div class="absolute inset-0" style="background-color: {tone}"></div>
+			{:else}
+				<div class="skeleton absolute inset-0"></div>
+			{/if}
 		{/if}
 		<img
 			src={source.src}
@@ -429,6 +456,10 @@
 </div>
 
 <style>
+	/* Lamplight only: the page is dark, and a bright painting beside it glares. */
+	:global(:root:not([data-theme='light'], [data-theme='sepia'])) .cover-edge.bright {
+		filter: brightness(0.88);
+	}
 	/* On the paper themes a pale cover (Murray's wash, Chesterton's fade, the
 	   floral girls' series — 50 of 358 English covers start within 1.15:1 of the
 	   page) dissolved into the page under shadow-sm alone. A warm hairline holds

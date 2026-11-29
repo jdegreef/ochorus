@@ -96,16 +96,18 @@
 	.author-hero-details {
 		grid-column: 1 / -1;
 	}
-	/* A light print: the photograph on a thin surface mat with a hairline
-	   edge, raised a little off the page like the book page's cover. */
+	/* A light print: the photograph in a thin mat of the page's own paper,
+	   edged in a gold keyline (the ornament metal, so a silver palette strikes
+	   it silver) rather than a white photo-print border, raised a little off
+	   the page like the book page's cover. */
 	.author-hero-print {
 		margin: 0;
 		width: 5.5rem;
 		aspect-ratio: 4 / 5;
 		padding: 0.25rem;
-		border: 1px solid var(--border);
+		border: 1px solid color-mix(in srgb, var(--ornament) 70%, transparent);
 		border-radius: var(--radius-sm);
-		background: var(--surface);
+		background: var(--bg);
 		box-shadow: var(--shadow-card);
 	}
 	.author-hero-print img,

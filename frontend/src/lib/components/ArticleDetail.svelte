@@ -524,7 +524,7 @@
 					<a href={inArticleLang(`/books/${lead.slug}`)} class="teaser-title mt-3">{lead.title}</a>
 					<p class="text-small text-muted">{lead.author.name}</p>
 					{#if bookQuote}
-						<p class="rail-quote">“{bookQuote.text}”</p>
+						<p class="rail-quote"><q>{bookQuote.text}</q></p>
 					{/if}
 					<a href={inArticleLang(bookChapterPath(lead.slug, 1, false))} class="btn btn-primary btn-sm mt-4">
 						{t('book.beginReading')}

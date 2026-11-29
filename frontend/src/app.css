@@ -722,6 +722,9 @@
 	h3 {
 		font-family: var(--font-display);
 		color: var(--text);
+		/* Even line lengths on every heading, so a title never ends on a lone
+		   word ("The Author's Apology for His / Book"). */
+		text-wrap: balance;
 	}
 	h1 {
 		font-size: var(--fs-h1);
@@ -980,7 +983,13 @@
 		font-size: var(--fs-body);
 		border: 1px solid transparent;
 		cursor: pointer;
-		transition: background var(--duration-fast) ease, border-color var(--duration-fast) ease, color var(--duration-fast) ease;
+		transition: background var(--duration-fast) ease, border-color var(--duration-fast) ease, color var(--duration-fast) ease, transform var(--duration-fast) ease;
+	}
+	/* A press you can feel: the button gives a little under the finger. */
+	@media (prefers-reduced-motion: no-preference) {
+		.btn:active:not(:disabled) {
+			transform: scale(0.98);
+		}
 	}
 	/* A disabled button must LOOK disabled. There was no :disabled rule, so a
 	   Save/Sync/Export or resend button sat at full opacity with a normal cursor
@@ -1318,6 +1327,10 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	font-size: calc(1.18rem * var(--reading-scale, 1));
 	line-height: var(--reading-leading, 1.85);
 	color: var(--text);
+	/* Old-style figures in running text ("in 1678", "chapter 12"), as a book
+	   sets them; a face without them falls back to its lining figures. Verse
+	   numbers ask for lining figures back (`.reading sup.v`). */
+	font-variant-numeric: oldstyle-nums;
 	/* Type inside the prose is sized in `em`, i.e. relative to this. Set here
 	   rather than on each rule so the whole block scales as one. */
 	--prose-h2: 1.42em;
@@ -1365,7 +1378,7 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
    a gilt initial's raised edge in a printed devotional. (No RTL variant: no
    right-to-left text gets a floated initial — see above. Print drops the gilt
    with the colour; see the print block.) */
-:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-letter {
+:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-letter {
 	float: inline-start;
 	/* The house serif, not --font-display: that follows the site style
 	   (site-fonts.css), and an initial is part of the page, not the chrome. */
@@ -1377,6 +1390,16 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	padding-top: 0.06em;
 	color: var(--initial);
 	text-shadow: 0.035em 0.035em 0 color-mix(in srgb, var(--ornament) 75%, transparent);
+}
+
+/* The rest of the capped paragraph's first line in small caps, the printed
+   book's way out of an initial. Same gates as the initial. A first paragraph
+   of verse gets neither: a three-line float over a hanging-indented stanza
+   printed the cap across the second line's words (the Apology to Pilgrim's
+   Progress), and a poem's first line is not a prose opening. */
+:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-line {
+	font-variant-caps: small-caps;
+	letter-spacing: 0.02em;
 }
 
 /* INK-IN: the first time a reader reaches a chapter (the chapter route sets
@@ -1401,10 +1424,10 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 }
 @media (prefers-reduced-motion: no-preference) {
 	@supports (color: color-mix(in srgb, red calc(1 * 50%), blue)) {
-		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)) {
+		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)) {
 			animation: ink-in 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s backwards;
 		}
-		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-letter {
+		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-letter {
 			color: color-mix(in srgb, var(--initial) calc(var(--initial-ink) * 100%), transparent);
 			text-shadow:
 				0.035em 0.035em 0 color-mix(in srgb, var(--ornament) calc(var(--initial-ink) * 75%), transparent),
@@ -1493,7 +1516,7 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	color: var(--accent);
 }
 .reading p {
-	margin: 0 0 1.15em;
+	margin: 0 0 var(--reading-para-gap, 1.15em);
 	hanging-punctuation: first;
 	/* Reader-controlled text alignment; justified prose enables hyphenation so
 	   the ragged spacing stays tight (uses the element's inherited lang). */
@@ -1505,12 +1528,23 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	orphans: 2;
 	widows: 2;
 }
+/* A chapter body's opening that repeats its own title ($lib/titleEcho marks
+   it): the reader's <h1> already says it. */
+.reading .title-echo {
+	display: none;
+}
 /* Verse quoted in prose — a stanza the body sets one `<p>` per line, marked by
    $lib/verse at render time. Set as a stanza: no paragraph gap between its
    lines (only after the last), a little tighter than the prose, ragged rather
    than justified, and indented off the reading edge with a hanging indent, so a
    line too long for the measure wraps visibly as one line. A source-indented
    line (`.indent`, alternate lines of a hymn) steps in once more. */
+/* Book-style paragraphs (justified text, readerPrefs.styleFor): a prose
+   paragraph that follows another opens on an indent instead of a gap. Not the
+   first after a heading, a quote or a stanza, which a book leaves flush. */
+.reading p:not(.verse) + p:not(.verse) {
+	text-indent: var(--reading-para-indent, 0);
+}
 .reading p.verse {
 	margin: 0;
 	padding-inline-start: 4em;
@@ -1563,11 +1597,35 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 .reading i {
 	font-style: italic;
 }
+/* A section break, set as a printer's ornament rather than a plain rule: two
+   gold hairlines and a lozenge — the same mark the chapter route sets under a
+   chapter's head (.chapter-ornament), so a book's breaks all speak one way. */
 .reading hr {
+	position: relative;
+	overflow: visible;
 	border: none;
-	border-top: 1px solid var(--border);
+	width: 6rem;
+	height: 0.75rem;
 	margin: 2em auto;
-	width: 40%;
+	color: var(--ornament);
+	background:
+		linear-gradient(currentColor, currentColor) left center / 40% 1px no-repeat,
+		linear-gradient(currentColor, currentColor) right center / 40% 1px no-repeat;
+}
+.reading hr::after {
+	content: '';
+	position: absolute;
+	inset-inline-start: 50%;
+	top: 50%;
+	width: 0.42rem;
+	height: 0.42rem;
+	background: currentColor;
+	/* tilt-ok: a lozenge ornament, not a book */
+	transform: translate(-50%, -50%) rotate(45deg);
+}
+[dir='rtl'] .reading hr::after {
+	/* tilt-ok: the same lozenge, RTL */
+	transform: translate(50%, -50%) rotate(45deg);
 }
 /* In-book illustrations (`<figure><img><figcaption>`, allowlisted by the
    sanitizer, self-hosted under /illustrations/). The <img> carries its own
@@ -2382,8 +2440,11 @@ nav.appnav .navsearch.navsearch-away {
    not interactive, and in accent it reads as a link sitting above real links.
    The eyebrow above a page title keeps accent — there it IS the page's
    identity, and there is only one per page. */
+/* The family is stated, as .eyebrow's is: on an <h2> the base heading rule
+   would otherwise set it in the display serif (beauty review #9). */
 .section-label {
 	margin-bottom: 0.75rem;
+	font-family: var(--font-sans);
 	font-size: var(--fs-small);
 	line-height: 1.5;
 	font-weight: 600;
@@ -2455,8 +2516,14 @@ nav.appnav .navsearch.navsearch-away {
    Colour is deliberately NOT set here. These component classes are unlayered,
    so a `text-accent` beside the class would silently lose — and an eyebrow is
    accent above a page title (there it is the page's identity), muted in a
-   popover, and white on a cover scrim. Every call site states its own colour. */
+   popover, and white on a cover scrim. Every call site states its own colour.
+
+   The family IS set: 15 eyebrows are headings (<h2 class="eyebrow">), and the
+   base h1-h3 rule gave those the display serif, so "WHERE TO START READING"
+   sat in serif caps a few lines under "THE MISSIONARY CENTURY" in sans caps
+   (beauty review #9). One recipe, one family. */
 .eyebrow {
+	font-family: var(--font-sans);
 	font-size: var(--fs-eyebrow);
 	line-height: 1.4;
 	font-weight: 600;
@@ -3794,4 +3861,49 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
 }
 :is(blockquote, .italic):is(:lang(ko), :lang(ja)) {
 	font-style: normal;
+}
+
+/* Japanese headings break at phrase boundaries (bunsetsu) where the browser
+   can find them, so a title never strands one kana or splits a word across
+   its two lines (beauty review #85). Headings only: in running prose the
+   character-level break above is right, and auto-phrase would leave ragged
+   lines. A browser without it keeps line-break: strict. */
+:is(h1, h2, h3, .text-h1, .text-h2, .text-h3):lang(ja) {
+	word-break: auto-phrase;
+}
+
+/* Arabic is never tracked (beauty review #82). Letter-spacing pulls apart
+   the joins a cursive script depends on, and the tracked uppercase eyebrow it
+   comes from has no meaning in a script without capitals: the eyebrow keeps
+   its weight and colour to set it apart instead. On the element itself (not
+   an Arabic ancestor), so a Latin island (lang="en") keeps its tracking;
+   !important because every tracked label is a class or a utility that would
+   otherwise win. A cover is left alone: cover-type.css sets each script's
+   tracking itself, and a Latin byline on an Arabic edition keeps its caps. */
+:lang(ar):not(.cover-type, .cover-plate, :is(.cover-type, .cover-plate) *) {
+	letter-spacing: 0 !important;
+}
+/* The Arabic display headings (beauty review #81). Amiri, a tall Naskh, ships
+   400 and 700 only, so the house 600 resolved to 700 and the long ascenders
+   and descenders met at the Latin heading's 1.15 leading: heavy and tight.
+   The page title asks for 500: the font matcher takes Amiri's 400 for that
+   (nothing heavier is tried below 500), while a Latin name in the heading,
+   still in variable Fraunces, sets at a real 500 rather than thinning to
+   400. Every heading takes a Naskh's line height. */
+:is(h1, .text-h1, .text-display):lang(ar) {
+	font-weight: 500;
+}
+:is(h1, h2, h3, .text-h1, .text-h2, .text-h3, .text-display):lang(ar) {
+	line-height: 1.5;
+}
+
+/* Amharic, Hindi and Korean read one step larger with more leading than the
+   Latin page (beauty review #84). Ethiopic syllables, Devanagari's
+   headstroke and its matras, and Hangul's stacked blocks are all denser per
+   character than Latin at the same font size, so the reading size the Latin
+   was set to is small for them. One step (~8%) larger, ~10% more leading,
+   on top of whatever size and spacing the reader has chosen. */
+.reading:is(:lang(am), :lang(hi), :lang(ko)) {
+	font-size: calc(1.18rem * 1.08 * var(--reading-scale, 1));
+	line-height: calc(var(--reading-leading, 1.85) * 1.1);
 }
