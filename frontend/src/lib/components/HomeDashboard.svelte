@@ -25,6 +25,8 @@
 	import HomeHighlight from '$lib/components/HomeHighlight.svelte';
 	import HomeArticles from '$lib/components/HomeArticles.svelte';
 	import DiscoverStrip from '$lib/components/DiscoverStrip.svelte';
+	import SeasonShelf from '$lib/components/SeasonShelf.svelte';
+	import type { ShelfSeason } from '$lib/seasonShelf';
 	import TopicChips from '$lib/components/TopicChips.svelte';
 	import HomeHero from '$lib/components/HomeHero.svelte';
 	import OnThisDay from '$lib/components/OnThisDay.svelte';
@@ -48,6 +50,7 @@
 		featured: CoverBook[];
 		topics?: TopicCount[];
 		tonight?: TonightItem[];
+		seasons?: Partial<Record<ShelfSeason, CoverBook[]>>;
 	}
 	let { data }: { data: HomeData } = $props();
 
@@ -159,6 +162,10 @@
 
 <!-- Generic discovery for a reader with little history yet (RecommendedNext
      above self-hides without one). Same six-book strip as the logged-out page. -->
+<!-- For this season: the Church year's row (Advent, Christmas, Lent, Easter,
+     Pentecost), none in Ordinary Time. -->
+<SeasonShelf rows={data.seasons} />
+
 <DiscoverStrip books={featured} />
 
 <!-- Eight articles for today — turns over daily; renders nothing in a language

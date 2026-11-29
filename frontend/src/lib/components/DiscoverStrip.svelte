@@ -28,8 +28,19 @@
 	let {
 		books,
 		band = 'night',
-		belowHero = false
-	}: { books: CoverBook[]; band?: 'night' | 'none'; belowHero?: boolean } = $props();
+		belowHero = false,
+		title = '',
+		href = '/books',
+		linkText = ''
+	}: {
+		books: CoverBook[];
+		band?: 'night' | 'none';
+		belowHero?: boolean;
+		/** Another shelf in the same shape ("For this season"): its own heading and link. */
+		title?: string;
+		href?: string;
+		linkText?: string;
+	} = $props();
 
 	const t = i18n.t;
 
@@ -61,9 +72,9 @@
 	<section class="page-col px-5 pt-14">
 		<SectionHeader
 			section={band === 'night' ? 'books' : undefined}
-			title={t('home.discoverNext')}
-			href={localizeHref('/books')}
-			linkText={t('home.allBooks')}
+			title={title || t('home.discoverNext')}
+			href={localizeHref(href)}
+			linkText={linkText || t('home.allBooks')}
 		/>
 		<!-- Its own layout rather than .book-grid (whose open-shelf ramp passes
 		     through five columns and would strand a sixth card):
