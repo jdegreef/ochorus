@@ -1,6 +1,5 @@
 <script lang="ts">
 	import { glossaryHref, glossaryTermsIn, titleCase } from '$lib/glossary';
-	import { tableQuestion } from '$lib/tableQuestions';
 	import { assetHtml } from '$lib/assetUrl';
 	import { hasVerseNumbers, markVerse } from '$lib/verse';
 	import { anchorParagraphs, paragraphFromHash } from '$lib/paragraphAnchor';
@@ -1985,8 +1984,9 @@
 	);
 	// "A question for the table" (Brave for God): one for a parent to ask at
 	// dinner after the story. Only the original text (a modern edition is
-	// another wording of it) and only where this language has one.
-	const tableQ = $derived(edition === 'modern' ? null : tableQuestion(slug, chapter.order, language));
+	// another wording of it, and its load sends none) and only where this
+	// language has one ($lib/tableQuestions, read in +page.ts).
+	const tableQ = $derived(edition === 'modern' ? null : data.tableQ);
 	$effect.pre(() => {
 		readerPrefs.scripture = verseNumbered;
 	});

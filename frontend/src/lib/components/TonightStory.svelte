@@ -27,8 +27,20 @@
 		at = dayIndex(new Date(), people.length);
 	});
 	const p = $derived(people[at % Math.max(people.length, 1)]);
-	// The story's question for the table, where this language has one.
-	const ask = $derived(p ? tableQuestion(p.book, p.chapter, lang.current) : null);
+	// The story's question for the table, where this language has one. Its
+	// language file loads on demand, so the question fills in after mount.
+	let ask = $state<string | null>(null);
+	$effect(() => {
+		const book = p?.book;
+		const chapter = p?.chapter;
+		const language = lang.current;
+		let live = true;
+		ask = null;
+		if (book && chapter) tableQuestion(book, chapter, language).then((q) => live && (ask = q));
+		return () => {
+			live = false;
+		};
+	});
 </script>
 
 {#if p}
