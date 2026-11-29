@@ -1,0 +1,38 @@
+{
+	"bible": "owb-en",
+	"birth": {
+		"book": "Luke",
+		"passage": "2:11",
+		"text": "Today, in David's town, a Savior has been born for you: Christ, the Lord."
+	},
+	"glory": {
+		"book": "Luke",
+		"passage": "2:14",
+		"text": "Glory to God in the heights of heaven, and on earth peace to the people he favors!"
+	},
+	"mercies": {
+		"book": "Lamentations",
+		"passage": "3:22–23",
+		"text": "It is by the LORD's loyal love that we have not been wiped out, for his mercies have not failed. They are new each morning; how great is your faithfulness!"
+	},
+	"arise": {
+		"book": "Isaiah",
+		"passage": "60:1",
+		"text": "Rise up and shine, for your light has come; the glory of the LORD has dawned over you."
+	},
+	"finished": {
+		"book": "John",
+		"passage": "19:30",
+		"text": "When Jesus had taken the sour wine, he said, \"It is finished.\" Then he bowed his head and handed over his spirit."
+	},
+	"risen": {
+		"book": "Matthew",
+		"passage": "28:6",
+		"text": "He is not here. He has been raised, just as he foretold. Come and see where he was lying."
+	},
+	"tongues": {
+		"book": "Acts",
+		"passage": "2:6",
+		"text": "At this sound the people flocked together, and they were bewildered, for each one heard them speaking in their own language."
+	}
+}
