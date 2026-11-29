@@ -487,6 +487,7 @@
 						title={t('nav.search')}
 					>
 						<Icon name="search" size={18} />
+						<span class="navsearch-label" aria-hidden="true">{t('nav.search')}</span>
 						<kbd class="navsearch-kbd" aria-hidden="true">{searchKbd}</kbd>
 					</button>
 					<!-- No language control here, deliberately. Switching locale lives in
