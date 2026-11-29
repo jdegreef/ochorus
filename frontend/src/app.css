@@ -3801,3 +3801,48 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
 :is(blockquote, .italic):is(:lang(ko), :lang(ja)) {
 	font-style: normal;
 }
+
+/* Japanese headings break at phrase boundaries (bunsetsu) where the browser
+   can find them, so a title never strands one kana or splits a word across
+   its two lines (beauty review #85). Headings only: in running prose the
+   character-level break above is right, and auto-phrase would leave ragged
+   lines. A browser without it keeps line-break: strict. */
+:is(h1, h2, h3, .text-h1, .text-h2, .text-h3):lang(ja) {
+	word-break: auto-phrase;
+}
+
+/* Arabic is never tracked (beauty review #82). Letter-spacing pulls apart
+   the joins a cursive script depends on, and the tracked uppercase eyebrow it
+   comes from has no meaning in a script without capitals: the eyebrow keeps
+   its weight and colour to set it apart instead. On the element itself (not
+   an Arabic ancestor), so a Latin island (lang="en") keeps its tracking;
+   !important because every tracked label is a class or a utility that would
+   otherwise win. A cover is left alone: cover-type.css sets each script's
+   tracking itself, and a Latin byline on an Arabic edition keeps its caps. */
+:lang(ar):not(.cover-type, .cover-plate, :is(.cover-type, .cover-plate) *) {
+	letter-spacing: 0 !important;
+}
+/* The Arabic display headings (beauty review #81). Amiri, a tall Naskh, ships
+   400 and 700 only, so the house 600 resolved to 700 and the long ascenders
+   and descenders met at the Latin heading's 1.15 leading: heavy and tight.
+   The page title asks for 500: the font matcher takes Amiri's 400 for that
+   (nothing heavier is tried below 500), while a Latin name in the heading,
+   still in variable Fraunces, sets at a real 500 rather than thinning to
+   400. Every heading takes a Naskh's line height. */
+:is(h1, .text-h1, .text-display):lang(ar) {
+	font-weight: 500;
+}
+:is(h1, h2, h3, .text-h1, .text-h2, .text-h3, .text-display):lang(ar) {
+	line-height: 1.5;
+}
+
+/* Amharic, Hindi and Korean read one step larger with more leading than the
+   Latin page (beauty review #84). Ethiopic syllables, Devanagari's
+   headstroke and its matras, and Hangul's stacked blocks are all denser per
+   character than Latin at the same font size, so the reading size the Latin
+   was set to is small for them. One step (~8%) larger, ~10% more leading,
+   on top of whatever size and spacing the reader has chosen. */
+.reading:is(:lang(am), :lang(hi), :lang(ko)) {
+	font-size: calc(1.18rem * 1.08 * var(--reading-scale, 1));
+	line-height: calc(var(--reading-leading, 1.85) * 1.1);
+}

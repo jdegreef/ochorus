@@ -1054,7 +1054,7 @@
 			     matcher had something, a "did you mean" — a dead end for every other
 			     query. The same routes out the blank page offers work here, and this
 			     is where a reader actually needs them. -->
-			<p class="text-body text-text">{t('search.noResults')} “{ran}”.</p>
+			<p class="text-body text-text">{t('search.noResults')} <q>{ran}</q>.</p>
 			{#if suggestion}
 				<p class="mt-2 text-small text-muted">
 					{t('search.didYouMean')}
