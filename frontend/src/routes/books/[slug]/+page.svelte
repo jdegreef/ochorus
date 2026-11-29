@@ -3,7 +3,7 @@
 	import ForPromo from '$lib/components/ForPromo.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
 	import ReadBar from '$lib/components/ReadBar.svelte';
-	import { coverWash, isPlateCover, shareCard, shareImage } from '$lib/coverArt';
+	import { coverWash, isArtCover, isPlateCover, shareCard, shareImage } from '$lib/coverArt';
 	import { hydrateSrc } from '$lib/hydrateSrc';
 	import { authorLdType, authorPath, isImprint } from '$lib/originals';
 	import { type BookDetail, formatLifespan, isTranslated } from '$lib/library-public';
@@ -70,6 +70,7 @@
 	import { sermonsOnHref } from '$lib/sermonsOn';
 	import Portrait from '$lib/components/Portrait.svelte';
 	import BookCover from '$lib/components/BookCover.svelte';
+	import PaintingSheet from '$lib/components/PaintingSheet.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import { listen } from '$lib/listen.svelte';
 	import { listenBookFor, requestBookListen } from '$lib/listenBook';
@@ -365,6 +366,13 @@
 	const ogImage = $derived(share ? absUrl(share.url) : '');
 	const cover = $derived(shareImage(book));
 	const coverImage = $derived(cover ? absUrl(cover.url) : '');
+	/** The museum painting a cover is set over, when it has a credit to show. */
+	const painting = $derived(
+		isArtCover(book.cover_url) && book.artwork_credit
+			? { src: book.cover_url, credit: book.artwork_credit }
+			: null
+	);
+	let paintingOpen = $state(false);
 	// Watson's *All Things for Good* carries "A Divine Cordial" as its SUBTITLE
 	// and as an alternate title, so the page printed it twice, two lines apart.
 	// Dropped from the visible line, NOT from `alternateName`: a subtitle does
@@ -708,7 +716,23 @@
 				<!-- data-cover-landing: where a tapped shelf cover flies to ($lib/coverFlight). -->
 				<div class="hero-cover" data-cover-landing>
 					<BookCover {book} priority />
+					{#if painting}
+						<!-- Tap the cover to see the painting under it (cover ideas #34). -->
+						<button
+							type="button"
+							class="painting-open"
+							aria-label={t('book.seePainting')}
+							onclick={() => (paintingOpen = true)}
+						></button>
+					{/if}
 				</div>
+				{#if paintingOpen && painting}
+					<PaintingSheet
+						src={painting.src}
+						credit={painting.credit}
+						onClose={() => (paintingOpen = false)}
+					/>
+				{/if}
 			</div>
 
 			<div class="book-hero-head min-w-0">
@@ -1662,6 +1686,18 @@
 	   be a rectangle behind it — so it reads for a painting, a plate and a
 	   designed raster alike, with no fake spine drawn over the artwork. A slim
 	   page-edge on the fore-edge, from theme tokens, implies the book's depth. */
+	.painting-open {
+		position: absolute;
+		inset: 0;
+		z-index: 1;
+		border-radius: var(--radius-card);
+		background: transparent;
+		cursor: zoom-in;
+	}
+	.painting-open:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: 3px;
+	}
 	.hero-cover {
 		position: relative;
 		filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.12)) drop-shadow(0 12px 20px rgb(0 0 0 / 0.22));
