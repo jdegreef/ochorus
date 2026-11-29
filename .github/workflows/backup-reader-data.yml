@@ -1,0 +1,128 @@
+name: Back up reader data
+
+# Nightly copy of the data Ochorus cannot rebuild: accounts, reading progress,
+# highlights, notes, bookmarks, plans, journals, feedback and email state. The
+# library itself is NOT dumped — it is rebuilt from the committed fixture on
+# every deploy — so this stays small.
+#
+# Supabase's own daily backups are the first line; this is the second, held
+# outside Supabase, and it is RESTORED every night into a throwaway Postgres
+# and its row counts compared with the source, so a backup that would not
+# restore fails loudly instead of being found out during an incident.
+#
+# The repository is public, and so are its Actions artifacts, so the dump is
+# encrypted (AES-256, gpg symmetric) before upload. It needs two secrets:
+#   BACKUP_DATABASE_URL  a Postgres connection string with read access
+#                        (the Supabase session-pooler URL, like DATABASE_URL)
+#   BACKUP_PASSPHRASE    a long random passphrase; keep a copy OFF GitHub
+# Without them the run is skipped with a notice, not failed.
+#
+# Restore: download the artifact, then
+#   gpg -d reader-data.dump.gpg > reader-data.dump
+#   pg_restore --no-owner --data-only -d "$TARGET_URL" reader-data.dump
+on:
+  schedule:
+    - cron: '17 9 * * *' # 01:17 Pacific, the quietest hour
+  workflow_dispatch:
+
+concurrency:
+  group: backup-reader-data
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      scratch:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: scratch
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      SOURCE: ${{ secrets.BACKUP_DATABASE_URL }}
+      PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+      SCRATCH: postgresql://postgres:scratch@localhost:5432/postgres
+      # The reader-data tables: Django's user table and the four apps that hold
+      # what readers and the admin create.
+      TABLES: "public.auth_user public.accounts_* public.reading_* public.feedback_* public.emails_*"
+    steps:
+      - name: Skip without secrets
+        id: gate
+        run: |
+          if [[ -z "$SOURCE" || -z "$PASSPHRASE" ]]; then
+            echo "::notice::BACKUP_DATABASE_URL / BACKUP_PASSPHRASE not set; skipping the backup."
+            echo "go=" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install the Postgres 17 client
+        if: steps.gate.outputs.go
+        run: |
+          sudo install -d /usr/share/postgresql-common/pgdg
+          sudo curl -fsSo /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc \
+            https://www.postgresql.org/media/keys/ACCC4CF8.asc
+          echo "deb [signed-by=/usr/share/postgresql-common/pgdg/apt.postgresql.org.asc] https://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" \
+            | sudo tee /etc/apt/sources.list.d/pgdg.list >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq postgresql-client-17
+          echo /usr/lib/postgresql/17/bin >> "$GITHUB_PATH"
+
+      - name: Dump
+        if: steps.gate.outputs.go
+        run: |
+          set -euo pipefail
+          args=(); for t in $TABLES; do args+=(-t "$t"); done
+          pg_dump "$SOURCE" --format=custom --no-owner --no-privileges "${args[@]}" -f reader-data.dump
+          # Row counts at dump time, for the restore check. Read from the dump's
+          # own table list so the two sides name exactly the same tables.
+          pg_restore -l reader-data.dump | awk '$4=="TABLE" && $5=="DATA" {print $6"."$7}' | sort -u > tables.txt
+          test -s tables.txt || { echo "::error::the dump holds no tables"; exit 1; }
+          while read -r t; do
+            echo "$t $(psql "$SOURCE" -XAtc "select count(*) from $t")"
+          done < tables.txt > source-counts.txt
+          echo "$(wc -l < tables.txt) tables, $(du -h reader-data.dump | cut -f1)"
+
+      - name: Restore drill
+        if: steps.gate.outputs.go
+        run: |
+          set -euo pipefail
+          # Schema + data into an empty Postgres. Foreign keys into tables this
+          # dump leaves out cannot be created there; those errors are expected,
+          # so success is judged by the row counts, table by table.
+          pg_restore --no-owner --no-privileges -d "$SCRATCH" reader-data.dump 2> restore.log || true
+          while read -r t n; do
+            echo "$t $(psql "$SCRATCH" -XAtc "select count(*) from $t")"
+          done < source-counts.txt > restored-counts.txt
+          if ! diff -u source-counts.txt restored-counts.txt; then
+            echo "::error::the restored copy does not match the source"; tail -50 restore.log; exit 1
+          fi
+          echo "Restored and verified: $(awk '{s+=$2} END {print s}' restored-counts.txt) rows in $(wc -l < restored-counts.txt) tables."
+          {
+            echo "### Reader-data backup"
+            echo
+            echo "Restored and verified. Rows per table:"
+            echo
+            echo '```'; cat restored-counts.txt; echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Encrypt
+        if: steps.gate.outputs.go
+        run: |
+          gpg --batch --yes --pinentry-mode loopback --symmetric --cipher-algo AES256 \
+            --passphrase-fd 0 -o reader-data.dump.gpg reader-data.dump <<<"$PASSPHRASE"
+          shred -u reader-data.dump
+
+      - name: Upload
+        if: steps.gate.outputs.go
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: reader-data-${{ github.run_id }}
+          path: reader-data.dump.gpg
+          retention-days: 30
+          if-no-files-found: error
