@@ -2601,7 +2601,7 @@ class WordPassagesView(PublicContentCacheMixin, APIView):
         word = word.lower()
         if len(word) > word_passages.MAX_WORD or not word_passages.WORD_RE.match(word):
             raise Http404("Not a glossary word")
-        key = f"word-passages:v2:{word}"
+        key = f"word-passages:v3:{word}"
         found = cache.get(key)
         if found is None:
             found = {

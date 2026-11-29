@@ -2405,14 +2405,17 @@ export interface WordPassage {
 	href: string;
 }
 
-/** An Open Word Bible verse that uses a glossary word, split like a passage;
- *  `href` opens its chapter in the library's Bible ("" when it isn't printed). */
+/** A Bible verse that uses a glossary word, split like a passage; `href`
+ *  opens its chapter in the library's Bible ("" when it isn't printed).
+ *  `bible` names the translation quoted: the Open Word Bible, or the ASV for
+ *  an old word OWB doesn't use (optional from an API behind this build). */
 export interface WordVerse {
 	ref: string;
 	before: string;
 	match: string;
 	after: string;
 	href: string;
+	bible?: string;
 }
 
 /** Up to three passages using `word` (backend `library.word_passages`), and
