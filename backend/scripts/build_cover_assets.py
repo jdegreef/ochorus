@@ -60,7 +60,6 @@ from library.covers import (  # noqa: E402
     variant_url,
     wears_designed_english,
 )
-from library.cover_face import TONES_FILE  # noqa: E402
 from library.designed_covers import DESIGNED_BY_SLUG  # noqa: E402
 
 COVERS = BACKEND.parent / "frontend" / "static" / "covers"
