@@ -1,0 +1,30 @@
+{
+ "kind": "bio",
+ "slug": "samson-occom",
+ "language": "ru",
+ "job_issue": 10059,
+ "references": [
+  {
+   "reference": "Romans 6:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Genesis 2:23",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 24:44a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Hebrews 6:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 9:3",
+   "status": "self_rendered"
+  }
+ ]
+}
