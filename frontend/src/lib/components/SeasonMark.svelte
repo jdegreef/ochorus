@@ -78,27 +78,28 @@
 		overflow: visible;
 	}
 	.ring {
+		/* hex-ok: the wreath's evergreen, painted the same in both themes */
 		fill: color-mix(in srgb, var(--season-green) 45%, #2f4a25);
 	}
 	.leaf {
-		fill: #4f7a3a;
+		fill: #4f7a3a; /* hex-ok: evergreen leaf */
 	}
 	.leaf-light {
-		fill: #6b9a4c;
+		fill: #6b9a4c; /* hex-ok: evergreen leaf, lit side */
 	}
 	.violet {
-		fill: #6b4fa8;
+		fill: #6b4fa8; /* hex-ok: Advent violet candle, a liturgical colour not a theme one */
 	}
 	.rose {
-		fill: #c9789a;
+		fill: #c9789a; /* hex-ok: Gaudete rose candle, a liturgical colour */
 	}
 	.christ {
-		fill: #fbf3dc;
-		stroke: #d9c48c;
+		fill: #fbf3dc; /* hex-ok: Christ candle wax */
+		stroke: #d9c48c; /* hex-ok: Christ candle wax edge */
 		stroke-width: 0.6;
 	}
 	.flame {
-		fill: #f6b73c;
+		fill: #f6b73c; /* hex-ok: candle flame */
 		filter: drop-shadow(0 0 2px rgba(246, 183, 60, 0.6));
 	}
 	.track {
