@@ -69,6 +69,35 @@ drawn over the ground carry dark ink, so a layout needs no scrim. It is chosen
 per author, so an author's books look alike; an author not in `AUTHOR_LAYOUT`
 stays framed. Changing one redraws their twins — run `npm run og:covers`.
 
+### Which composition a book gets
+
+Five looks share the shelf, and the rule for each is one line. Take the
+first that applies:
+
+1. **A designed raster.** Only an English edition whose hand-made cover is in
+   `DESIGNED`, and only while it survives at thumbnail size (otherwise
+   `ENGLISH_ON_GROUND`). We are not adding new ones. A new Original gets a
+   ground (an original or a painting) and live type.
+2. **The parchment leaf** (`framed-light`, type from the top, dark ink).
+   Reserved for Scripture, meaning the Open Word Bible's own books. Only
+   Scripture wears it, so a reader can tell at a glance when they are holding
+   the Bible.
+3. **An author layout** (band, box, split, fade, diagonal, wash, rail). Every
+   painted book by an author in `AUTHOR_LAYOUT` gets one. An author earns a
+   layout once they have **at least four painted works** and a shelf that reads
+   as theirs. One layout and hue per author, never per book.
+4. **Framed** (the painting full bleed under a measured scrim). This is the
+   house default, and it covers everyone else. `framed-top` is the same thing
+   with the type moved up because the painting's subject sits low (`TYPE_TOP`).
+5. **A plate.** Only a book still waiting for its painting.
+
+**The cap:** laid-out editions stay under **30%** of the shelf. Framed is the
+publisher's voice, and the layouts are accents. If every author had a layout,
+the shelf would look as uniform as one where nobody does.
+`coverLayoutShare.test.ts` measures this against `og-manifest.json`. At the
+time of writing the shelf is about 76% framed (framed, light and top together)
+and about 24% laid out. If the cap fails, retire a layout before adding one.
+
 The eight styles: `inscriptional`, `devotional`, `press`, `enlightenment`,
 `revival`, `house` (by century); `originals` (Ochorus' own imprint);
 `young` (the For Young Readers shelf, by book).
