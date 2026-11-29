@@ -234,6 +234,11 @@ urlpatterns = [
         name="admin-review-verse",
     ),
     path(
+        "api/admin/jobs/",
+        lazy_view("library.admin_views.jobs_board", "AdminJobsBoardView"),
+        name="admin-jobs-board",
+    ),
+    path(
         "api/admin/translation-jobs/",
         lazy_view("library.admin_views.jobs", "AdminTranslationJobsView"),
         name="admin-translation-jobs",
