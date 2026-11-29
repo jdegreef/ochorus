@@ -2382,8 +2382,11 @@ nav.appnav .navsearch.navsearch-away {
    not interactive, and in accent it reads as a link sitting above real links.
    The eyebrow above a page title keeps accent — there it IS the page's
    identity, and there is only one per page. */
+/* The family is stated, as .eyebrow's is: on an <h2> the base heading rule
+   would otherwise set it in the display serif (beauty review #9). */
 .section-label {
 	margin-bottom: 0.75rem;
+	font-family: var(--font-sans);
 	font-size: var(--fs-small);
 	line-height: 1.5;
 	font-weight: 600;
@@ -2455,8 +2458,14 @@ nav.appnav .navsearch.navsearch-away {
    Colour is deliberately NOT set here. These component classes are unlayered,
    so a `text-accent` beside the class would silently lose — and an eyebrow is
    accent above a page title (there it is the page's identity), muted in a
-   popover, and white on a cover scrim. Every call site states its own colour. */
+   popover, and white on a cover scrim. Every call site states its own colour.
+
+   The family IS set: 15 eyebrows are headings (<h2 class="eyebrow">), and the
+   base h1-h3 rule gave those the display serif, so "WHERE TO START READING"
+   sat in serif caps a few lines under "THE MISSIONARY CENTURY" in sans caps
+   (beauty review #9). One recipe, one family. */
 .eyebrow {
+	font-family: var(--font-sans);
 	font-size: var(--fs-eyebrow);
 	line-height: 1.4;
 	font-weight: 600;

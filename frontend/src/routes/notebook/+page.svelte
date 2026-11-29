@@ -1,6 +1,7 @@
 <script lang="ts">
 	import EmptyArt from '$lib/components/EmptyArt.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
+	import { scrollBehavior } from '$lib/reading';
 	import { page } from '$app/stores';
 	import { goto } from '$app/navigation';
 	import { getLang } from '$lib/lang.svelte';
@@ -113,7 +114,7 @@
 		if (name) url.searchParams.set('collection', name);
 		else url.searchParams.delete('collection');
 		goto(url, { replaceState: true, keepFocus: true, noScroll: true });
-		if (name) window.scrollTo({ top: 0, behavior: 'smooth' });
+		if (name) window.scrollTo({ top: 0, behavior: scrollBehavior() });
 	}
 
 	const journalFilter = $derived<JournalFilter | null>(collectionFilter !== null ? 'all' : VIEWS[view].journal);
@@ -168,7 +169,7 @@
 	function prayFor(person: string, group: PrayerGroup | '') {
 		prefill = { person, group };
 		composerKey += 1;
-		window.scrollTo({ top: 0, behavior: 'smooth' });
+		window.scrollTo({ top: 0, behavior: scrollBehavior() });
 	}
 	// Pinned entries sit above the days, once; everything else keeps its day.
 	const split = $derived(splitPinned(entries));

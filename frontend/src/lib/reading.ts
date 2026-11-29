@@ -266,6 +266,14 @@ export function prefersReducedMotion(): boolean {
 	return window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
 }
 
+/** The `behavior` for a scroll the app starts itself: smooth, unless the reader
+ *  asked for less motion. The CSS kill switch in app.css cannot reach these —
+ *  a `behavior` passed to scrollTo/scrollIntoView overrides `scroll-behavior`
+ *  — so every one asks here (`reducedMotion.test.ts` holds them to it). */
+export function scrollBehavior(): ScrollBehavior {
+	return prefersReducedMotion() ? 'auto' : 'smooth';
+}
+
 /**
  * Is the primary pointer a finger? Same shape as `prefersReducedMotion`: a
  * one-shot read for client code (event handlers, onMount). For a value that
