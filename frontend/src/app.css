@@ -1493,7 +1493,7 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	color: var(--accent);
 }
 .reading p {
-	margin: 0 0 1.15em;
+	margin: 0 0 var(--reading-para-gap, 1.15em);
 	hanging-punctuation: first;
 	/* Reader-controlled text alignment; justified prose enables hyphenation so
 	   the ragged spacing stays tight (uses the element's inherited lang). */
@@ -1511,6 +1511,12 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
    than justified, and indented off the reading edge with a hanging indent, so a
    line too long for the measure wraps visibly as one line. A source-indented
    line (`.indent`, alternate lines of a hymn) steps in once more. */
+/* Book-style paragraphs (justified text, readerPrefs.styleFor): a prose
+   paragraph that follows another opens on an indent instead of a gap. Not the
+   first after a heading, a quote or a stanza, which a book leaves flush. */
+.reading p:not(.verse) + p:not(.verse) {
+	text-indent: var(--reading-para-indent, 0);
+}
 .reading p.verse {
 	margin: 0;
 	padding-inline-start: 4em;
