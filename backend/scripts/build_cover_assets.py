@@ -49,6 +49,7 @@ BACKEND = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BACKEND))
 
 from library.content_fixtures import book_editions, persist_field  # noqa: E402
+from library.cover_face import TONES_FILE  # noqa: E402
 from library.covers import (  # noqa: E402
     COVER_WIDTHS,
     RASTER_SUFFIXES,

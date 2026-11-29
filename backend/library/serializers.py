@@ -10,6 +10,7 @@ from django.utils.text import slugify
 from rest_framework import serializers
 
 from .alternate_titles import alternate_titles
+from .book_ages import BOOK_AGES
 from .contemporize import MODERN_LANGUAGE
 from .cover_face import COVER_AUTHOR_FIELDS, cover_face, cover_tone
 from .curated_art import credit
@@ -177,11 +178,15 @@ AUDIENCE_AGES = {
 def book_ages(book) -> dict | None:
     """``{"min_age", "max_age"}`` for a book written for young readers or teens,
     else None: its series' range when it is in a series (a series with no ages
-    names none — "never guessed", ``Series.min_age``), else its retold
-    edition's audience's, by the hubs' rule (``_is_retold``)."""
+    names none — "never guessed", ``Series.min_age``), else the age curated
+    for the book itself (``book_ages.BOOK_AGES``), else its retold edition's
+    audience's, by the hubs' rule (``_is_retold``)."""
     series = book.series
     if series is not None:
         return {"min_age": series.min_age, "max_age": series.max_age} if series.min_age is not None else None
+    if book.slug in BOOK_AGES:
+        lo, hi = BOOK_AGES[book.slug]
+        return {"min_age": lo, "max_age": hi}
     for audience, suffix in AUDIENCE_EDITION_SUFFIX.items():
         if _is_retold(book.slug, suffix, _retold_bases([book.slug], suffix)):
             return AUDIENCE_AGES[audience]
