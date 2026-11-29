@@ -1608,9 +1608,11 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	width: 0.42rem;
 	height: 0.42rem;
 	background: currentColor;
+	/* tilt-ok: a lozenge ornament, not a book */
 	transform: translate(-50%, -50%) rotate(45deg);
 }
 [dir='rtl'] .reading hr::after {
+	/* tilt-ok: the same lozenge, RTL */
 	transform: translate(50%, -50%) rotate(45deg);
 }
 /* In-book illustrations (`<figure><img><figcaption>`, allowlisted by the
