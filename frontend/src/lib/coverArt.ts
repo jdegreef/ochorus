@@ -185,6 +185,9 @@ export const COVER_WIDTHS = [320, 640];
 /** The tiny variant the book page blurs into its hero band — `WASH_WIDTH` in
  *  covers.py. Not a srcset candidate (see `coverSrcset`). */
 export const WASH_WIDTH = 96;
+/** The variant a fixed slot of 80px or less asks for at 1x — `THUMB_WIDTH` in
+ *  covers.py, and `coverThumbSrcset` below. */
+export const THUMB_WIDTH = 160;
 const RASTER = /\.(jpe?g|png)$/;
 
 /**
@@ -275,6 +278,32 @@ export function coverSrcset(url: string | null | undefined): string {
 	return coverVariants(url)
 		.map((file, i) => `${file} ${i + 1}x`)
 		.join(', ');
+}
+
+/** The 160px variant beside a raster cover; null where `coverVariants` offers
+ *  nothing. */
+export function coverThumb(url: string | null | undefined): string | null {
+	if (!url?.startsWith('/covers/') || !RASTER.test(url)) return null;
+	return `${url.replace(RASTER, '')}-${THUMB_WIDTH}.webp`;
+}
+
+/** Every variant file a reader may ask for beside a raster cover — what an
+ *  offline download caches (the srcset pair and the thumb). */
+export function coverFiles(url: string | null | undefined): string[] {
+	const thumb = coverThumb(url);
+	return thumb ? [...coverVariants(url), thumb] : [];
+}
+
+/**
+ * `coverSrcset` for a slot of 80px or less (the 40px topic fans, a 36px search
+ * row): the 160 at 1x and the 320 at 2x. Those slots fetched the 320 at 1x —
+ * four times the pixels they paint, ~10 KB a cover where ~3 KB will do. Density
+ * descriptors for `coverSrcset`'s reason; the slot is fixed by the layout.
+ */
+export function coverThumbSrcset(url: string | null | undefined): string {
+	const thumb = coverThumb(url);
+	const [small] = coverVariants(url);
+	return thumb ? `${thumb} 1x, ${small} 2x` : '';
 }
 
 /**

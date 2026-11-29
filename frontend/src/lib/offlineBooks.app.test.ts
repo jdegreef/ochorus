@@ -107,6 +107,7 @@ describe('downloading in the app', () => {
 			'/covers/art/humility.jpg',
 			'/covers/art/humility-320.webp',
 			'/covers/art/humility-640.webp',
+			'/covers/art/humility-160.webp',
 			'/illustrations/humility/plate.jpg'
 		];
 		expect(p.saved.map((s) => s.url).sort()).toEqual(images.map((i) => `https://ochorus.com${i}`).sort());
