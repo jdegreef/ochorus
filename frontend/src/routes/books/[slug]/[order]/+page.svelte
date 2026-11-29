@@ -68,7 +68,8 @@
 		minutesLeft as minutesLeftOf,
 		HEADER_OFFSET,
 		placeAfterLayout,
-		prefersReducedMotion
+		prefersReducedMotion,
+		scrollBehavior
 	} from '$lib/reading';
 	import { pageOfOffset, pagedFraction } from '$lib/pageMath';
 	import { EARLY_RESUME_TAG } from '$lib/earlyResume';
@@ -1554,7 +1555,7 @@
 	/** Scroll a screenful (0.85 of the viewport) — shared by the space key and the
 	 *  opt-in tap-to-page-down, so "a page" is one number in one place. */
 	function pageScroll(dir: 1 | -1) {
-		window.scrollBy({ top: dir * window.innerHeight * 0.85, behavior: 'smooth' });
+		window.scrollBy({ top: dir * window.innerHeight * 0.85, behavior: scrollBehavior() });
 	}
 
 	/** Keyboard: ←/→ chapters (or paragraph skip while listening), space pages. */
@@ -1907,7 +1908,7 @@
 		markTapTurnsPage: (ev) => pagedTurn(ev) !== 'none',
 		body: () => body,
 		topIndex: currentIndex,
-		reveal: (el) => (paged ? goToPage(pageOfNode(el), false) : el.scrollIntoView({ block: 'center', behavior: 'smooth' })),
+		reveal: (el) => (paged ? goToPage(pageOfNode(el), false) : el.scrollIntoView({ block: 'center', behavior: scrollBehavior() })),
 		listenTitle: () => chapterName(chapter.order, chapter.title),
 		listenArtist: () => chapter.author_name,
 		listenAlbum: () => chapter.book_title,
