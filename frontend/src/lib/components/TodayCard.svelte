@@ -9,7 +9,10 @@
 	import { localizeHref } from '$lib/href';
 	import { churchCalendar } from '$lib/churchCalendar.svelte';
 	import { calendarKeys, loadCalendar, type Calendar } from '$lib/seasonCalendar';
+	import { candleOf, lentDay as lentDayOf, wreathCandles } from '$lib/seasonMarks';
+	import { liturgicalSeason, SEASON_COLOUR } from '$lib/liturgical';
 	import SectionHeader from '$lib/components/SectionHeader.svelte';
+	import SeasonMark from '$lib/components/SeasonMark.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
 
 	const t = i18n.t;
@@ -37,6 +40,21 @@
 	 */
 
 	let picks = $state<TodayPicks | null>(null);
+	/** The day the picks are for: the season's marks (the Advent wreath, the
+	 *  Lent ring, the card's tint) follow it, so they turn over with them. */
+	let day = $state<Date | null>(null);
+	const tradition = $derived(churchCalendar.tradition);
+	const candles = $derived(day ? wreathCandles(day, tradition) : 0);
+	const candle = $derived(candleOf(candles));
+	const lent = $derived(day ? lentDayOf(day, tradition) : null);
+	// The card wears its season (beauty #20): a breath of violet in Advent and
+	// Lent, of gold at Christmas and Easter; nothing in Ordinary Time.
+	const season = $derived(day ? liturgicalSeason(day, tradition) : 'ordinary');
+	const tint = $derived(
+		season === 'ordinary' || season === 'pentecost' || season === 'holyWeek'
+			? ''
+			: `color-mix(in srgb, var(--season-${SEASON_COLOUR[season] === 'white' ? 'white' : 'violet'}) ${SEASON_COLOUR[season] === 'white' ? 22 : 9}%, var(--color-surface))`
+	);
 	/** In Advent or Lent: the season's calendar ($lib/seasonCalendar), for the
 	 *  row under the columns that leads to it on /today. Loaded beside the
 	 *  picks, not with them: its book fetches must not hold the card back. */
@@ -71,6 +89,7 @@
 		const next = await loadTodayPicks(now, lang);
 		if (key !== pickedFor) return;
 		dateLabel = now.toLocaleDateString(lang, { weekday: 'long', day: 'numeric', month: 'long' });
+		day = now;
 		picks = next;
 	}
 
@@ -87,7 +106,7 @@
 
 {#if !picks || columns}
 	<section id="today" class="page-col px-5 pt-8 sm:pt-14" aria-busy={!picks} style:scroll-margin-top="var(--pinned-offset, 4rem)">
-		<div class="rounded-2xl border border-border bg-surface px-5 py-6 sm:px-8 sm:py-7">
+		<div class="rounded-2xl border border-border bg-surface px-5 py-6 sm:px-8 sm:py-7" style:background={tint || null}>
 			{#if picks}
 				<SectionHeader
 					title={t('home.todayTitle')}
@@ -152,12 +171,27 @@
 						</li>
 					{/if}
 				</ul>
-				{#if calendar}
-					<a class="calendar-row mt-6 text-small font-semibold text-accent" href="{localizeHref('/today')}#calendar"
-						>{t(calendarKeys(calendar.window.season, churchCalendar.tradition).title)} · {t(
-							calendar.today ? 'calendar.openToday' : 'calendar.seeDoors'
-						)} <Arrow /></a
-					>
+				{#if calendar || candle || lent}
+					<!-- The season's row: the wreath (one more candle each Sunday of
+					     Advent) or the forty-day ring of Lent, its line, and the
+					     season's door calendar where the language has one. -->
+					<div class="calendar-row mt-6 flex flex-wrap items-center gap-x-4 gap-y-2">
+						{#if candle || lent}
+							<span class="flex items-center gap-3">
+								<SeasonMark lit={candles} lentDay={lent} />
+								<span class="season-line text-small"
+									>{candle ? t(`wreath.${candle}`) : t('lentRing.day').replace('%n%', String(lent))}</span
+								>
+							</span>
+						{/if}
+						{#if calendar}
+							<a class="calendar-link text-small font-semibold text-accent" href="{localizeHref('/today')}#calendar"
+								>{t(calendarKeys(calendar.window.season, tradition).title)} · {t(
+									calendar.today ? 'calendar.openToday' : 'calendar.seeDoors'
+								)} <Arrow /></a
+							>
+						{/if}
+					</div>
 				{/if}
 			{:else}
 				<!-- The card's shape while the day is picked: the header's two lines,
@@ -241,10 +275,20 @@
 	}
 	/* The season's calendar, under the columns: a hairline, then the link. */
 	.calendar-row {
-		display: block;
 		padding-block-start: 1rem;
 		border-block-start: 1px solid var(--border);
+	}
+	.calendar-link {
 		text-decoration: none;
+	}
+	/* After the mark: the candle's name, in the display face. */
+	.season-line {
+		font-family: var(--font-display);
+		color: var(--color-text);
+	}
+	/* With the wreath beside it, the calendar's link takes the row's end. */
+	.calendar-row > .calendar-link:not(:first-child) {
+		margin-inline-start: auto;
 	}
 	.today-link:hover .title,
 	.today-link:focus-visible .title {
