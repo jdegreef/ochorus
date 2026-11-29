@@ -93,7 +93,8 @@
 
 	{#if verses.length}
 		<!-- The word in the library's own Bible (the Open Word Bible), each
-		     verse opening its chapter there. -->
+		     verse opening its chapter there. An old word OWB doesn't use comes
+		     from the ASV instead, and is labelled so. -->
 		<section class="mb-10" aria-labelledby="in-bible">
 			<h2 id="in-bible" class="section-label">{t('glossary.inBible')}</h2>
 			<ol class="passages">
@@ -101,9 +102,9 @@
 					<li class="passage verse">
 						<p class="excerpt" lang="en">{v.before}<mark>{v.match}</mark>{v.after}</p>
 						{#if v.href}
-							<a class="who" href={v.href}><span class="font-semibold">{v.ref}</span><span class="sep mx-1">·</span>Open Word Bible <Arrow /></a>
+							<a class="who" href={v.href}><span class="font-semibold">{v.ref}</span><span class="sep mx-1">·</span>{v.bible ?? 'Open Word Bible'} <Arrow /></a>
 						{:else}
-							<span class="who"><span class="font-semibold">{v.ref}</span><span class="sep mx-1">·</span>Open Word Bible</span>
+							<span class="who"><span class="font-semibold">{v.ref}</span><span class="sep mx-1">·</span>{v.bible ?? 'Open Word Bible'}</span>
 						{/if}
 					</li>
 				{/each}
