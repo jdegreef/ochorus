@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "athanasius-of-alexandria",
+ "language": "ru",
+ "job_issue": 10050,
+ "references": [
+  {
+   "reference": "Psalms 136:1b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Romans 7:24a",
+   "status": "self_rendered"
+  }
+ ]
+}
