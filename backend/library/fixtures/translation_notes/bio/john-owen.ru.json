@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "john-owen",
+ "language": "ru",
+ "job_issue": 10054,
+ "references": [
+  {
+   "reference": "Matthew 8:26a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  }
+ ]
+}

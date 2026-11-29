@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "blaise-pascal",
+ "language": "ru",
+ "job_issue": 10053,
+ "references": [
+  {
+   "reference": "Psalms 119:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "2 Timothy 1:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  }
+ ]
+}

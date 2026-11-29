@@ -1,0 +1,23 @@
+{
+ "kind": "bio",
+ "slug": "richard-sibbes",
+ "language": "ru",
+ "job_issue": 10055,
+ "references": [
+  {
+   "reference": "Matthew 12:20a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalms 42:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 14:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  }
+ ]
+}

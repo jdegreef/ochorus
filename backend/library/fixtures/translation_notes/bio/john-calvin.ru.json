@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "john-calvin",
+ "language": "ru",
+ "job_issue": 10058,
+ "references": [
+  {
+   "reference": "Psalms 13:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  }
+ ]
+}
