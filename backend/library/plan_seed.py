@@ -1024,6 +1024,29 @@ CURATED_PLANS = [
             chapters("revelation", 2, 2),  # Revelation 1: the living one
         ],
     ),
+    # Holy Week day by day, Palm Sunday to Holy Saturday, in the Open Word
+    # Bible (chapter order N+1 is chapter N): the week's own events on the
+    # day each happened, then Easter: The Risen Lord takes up the story.
+    (
+        "holy-week-day-by-day",
+        "Holy Week, Day by Day",
+        "Seven days from Palm Sunday to Holy Saturday, one Gospel chapter a "
+        "day in the Open Word Bible, each on the day it happened: the King "
+        "rides into Jerusalem, the temple is cleansed and the fig tree "
+        "withers, the questions in the temple courts, the anointing at Bethany "
+        "and the price of betrayal, the washing of the disciples' feet, the "
+        "cross, and the long Sabbath in the tomb. Begin on Palm Sunday. About "
+        "five minutes a day.",
+        [
+            chapters("gospel-of-matthew", 22, 22),  # Matthew 21: the King comes
+            chapters("gospel-of-mark", 12, 12),  # Mark 11: the temple cleansed
+            chapters("gospel-of-mark", 13, 13),  # Mark 12: questions in the temple
+            chapters("gospel-of-matthew", 27, 27),  # Matthew 26: Bethany, betrayal
+            chapters("gospel-of-john", 14, 14),  # John 13: the feet washed
+            chapters("gospel-of-john", 20, 20),  # John 19: the cross
+            chapters("gospel-of-luke", 24, 24),  # Luke 23: laid in the tomb
+        ],
+    ),
     # The Twelve Days of Christmas, 25 December to 5 January: the whole of
     # On the Incarnation (57 short sections), several a day, so the season
     # after Christmas has a reading of its own in every language that has it.
