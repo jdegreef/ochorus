@@ -2,9 +2,10 @@
 	import { glossaryHref, glossaryTermsIn, titleCase } from '$lib/glossary';
 	import { assetHtml } from '$lib/assetUrl';
 	import { hasVerseNumbers, markVerse } from '$lib/verse';
+	import { markTitleEcho } from '$lib/titleEcho';
 	import { anchorParagraphs, paragraphFromHash } from '$lib/paragraphAnchor';
 	import { alignHeadingLevels } from '$lib/headingLevels';
-	import { smartQuotesHtml } from '$lib/smartQuotes';
+	import { smartQuotes, smartQuotesHtml } from '$lib/smartQuotes';
 	import { bibleChapterMeta, bibleChapterTitle, chapterMeta, isBibleChapter } from '$lib/bookSeo';
 	import { OWB_SLUG } from '$lib/openWordBible';
 	import { partQualified } from '$lib/bookParts';
@@ -2108,7 +2109,7 @@
 	     the end of its "⋯" group (ReaderSiteLinks). -->
 	<div
 		bind:this={chromeEl}
-		class="reader-chrome top-0 inset-x-0 z-(--z-pinned) border-b border-border bg-bg/90 backdrop-blur max-sm:bg-bg/97 max-sm:backdrop-blur-none"
+		class="reader-chrome top-0 inset-x-0 z-(--z-pinned) border-b border-border bg-bg/90 backdrop-blur max-sm:bg-bg max-sm:backdrop-blur-none"
 		class:fixed={paged || showPeek}
 		class:sticky={!paged && !showPeek}
 		class:peeking={showPeek}
@@ -2415,7 +2416,7 @@
 				<span class="ms-1 text-accent">· {t('reader.modernEdition')}</span>
 			{/if}
 		</p>
-		<h1 bind:this={titleEl} class="text-h1" class:mb-8={!hasBrief} class:mb-4={hasBrief} dir="auto" lang={contentLang(language)}>{chapterName(chapter.order, chapter.title)}</h1>
+		<h1 bind:this={titleEl} class="text-h1" class:mb-8={!hasBrief} class:mb-4={hasBrief} dir="auto" lang={contentLang(language)}>{smartQuotes(chapterName(chapter.order, chapter.title), language)}</h1>
 
 		<!-- "Previously:" and "In this chapter" (`Chapter.previously`/`summary`):
 		     a sentence or two each, set quietly under the title — muted, a start
@@ -2430,6 +2431,15 @@
 					<p class="brief-label">{t('reader.inThisChapter')}</p>
 					<p class="brief-summary">{chapter.summary}</p>
 				{/if}
+			</div>
+		{/if}
+
+		<!-- A printer's rule-and-lozenge between the chapter's head and its first word, so
+		     the opening reads as a page of a book. Not on a children's story,
+		     which opens on its verse card. -->
+		{#if !childrens}
+			<div class="chapter-ornament" aria-hidden="true">
+				<svg viewBox="0 0 96 12" width="96" height="12"><path d="M0 6h38M58 6h38" stroke="currentColor" stroke-width="1" /><path d="M48 1l5 5-5 5-5-5z" fill="currentColor" /></svg>
 			</div>
 		{/if}
 
@@ -2455,7 +2465,7 @@
 			<!-- Body HTML is cleaned server-side to a safe tag subset on ingest. Quotes
 			     are curled at render time, length-preserving ($lib/smartQuotes). -->
 			<!-- eslint-disable-next-line svelte/no-at-html-tags -->
-			<div class="reading" class:story={childrens} class:no-verse-numbers={!readerPrefs.verseNumbers} class:ink-in={inkIn} onanimationend={inkDried} bind:this={body} dir="auto" lang={contentLang(language)} data-order={chapter.order} data-chapter-body>{@html alignHeadingLevels(anchorParagraphs(assetHtml(markVerse(smartQuotesHtml(chapter.body_html, language)))))}</div>
+			<div class="reading" class:story={childrens} class:no-verse-numbers={!readerPrefs.verseNumbers} class:ink-in={inkIn} onanimationend={inkDried} bind:this={body} dir="auto" lang={contentLang(language)} data-order={chapter.order} data-chapter-body>{@html alignHeadingLevels(anchorParagraphs(assetHtml(markTitleEcho(markVerse(smartQuotesHtml(chapter.body_html, language)), chapter.title))))}</div>
 			<!-- Parsed straight after the body — its previousElementSibling, so it
 			     stays INSIDE .par-wrap, next to the body — so it can put a returning
 			     reader at their paragraph before first paint (see $lib/earlyResume).
@@ -3083,6 +3093,17 @@
 		margin-top: 0.15rem;
 		font-family: var(--font-display);
 		font-style: italic;
+	}
+	/* The ornament under the chapter's head (above). Gold, the ornament colour
+	   the drop cap's gilt uses, centred on the measure. */
+	.chapter-ornament {
+		margin: -1rem 0 1.5rem;
+		text-align: center;
+		color: var(--ornament);
+		line-height: 0;
+	}
+	.chapter-ornament svg {
+		margin-inline: auto;
 	}
 
 	/* ── A children's edition: the story look ─────────────────────────────────

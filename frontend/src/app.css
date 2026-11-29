@@ -722,6 +722,9 @@
 	h3 {
 		font-family: var(--font-display);
 		color: var(--text);
+		/* Even line lengths on every heading, so a title never ends on a lone
+		   word ("The Author's Apology for His / Book"). */
+		text-wrap: balance;
 	}
 	h1 {
 		font-size: var(--fs-h1);
@@ -1318,6 +1321,10 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	font-size: calc(1.18rem * var(--reading-scale, 1));
 	line-height: var(--reading-leading, 1.85);
 	color: var(--text);
+	/* Old-style figures in running text ("in 1678", "chapter 12"), as a book
+	   sets them; a face without them falls back to its lining figures. Verse
+	   numbers ask for lining figures back (`.reading sup.v`). */
+	font-variant-numeric: oldstyle-nums;
 	/* Type inside the prose is sized in `em`, i.e. relative to this. Set here
 	   rather than on each rule so the whole block scales as one. */
 	--prose-h2: 1.42em;
@@ -1365,7 +1372,7 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
    a gilt initial's raised edge in a printed devotional. (No RTL variant: no
    right-to-left text gets a floated initial — see above. Print drops the gilt
    with the colour; see the print block.) */
-:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-letter {
+:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-letter {
 	float: inline-start;
 	/* The house serif, not --font-display: that follows the site style
 	   (site-fonts.css), and an initial is part of the page, not the chrome. */
@@ -1377,6 +1384,16 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	padding-top: 0.06em;
 	color: var(--initial);
 	text-shadow: 0.035em 0.035em 0 color-mix(in srgb, var(--ornament) 75%, transparent);
+}
+
+/* The rest of the capped paragraph's first line in small caps, the printed
+   book's way out of an initial. Same gates as the initial. A first paragraph
+   of verse gets neither: a three-line float over a hanging-indented stanza
+   printed the cap across the second line's words (the Apology to Pilgrim's
+   Progress), and a poem's first line is not a prose opening. */
+:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-line {
+	font-variant-caps: small-caps;
+	letter-spacing: 0.02em;
 }
 
 /* INK-IN: the first time a reader reaches a chapter (the chapter route sets
@@ -1401,10 +1418,10 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 }
 @media (prefers-reduced-motion: no-preference) {
 	@supports (color: color-mix(in srgb, red calc(1 * 50%), blue)) {
-		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)) {
+		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)) {
 			animation: ink-in 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s backwards;
 		}
-		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-letter {
+		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-letter {
 			color: color-mix(in srgb, var(--initial) calc(var(--initial-ink) * 100%), transparent);
 			text-shadow:
 				0.035em 0.035em 0 color-mix(in srgb, var(--ornament) calc(var(--initial-ink) * 75%), transparent),
@@ -1505,6 +1522,11 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	orphans: 2;
 	widows: 2;
 }
+/* A chapter body's opening that repeats its own title ($lib/titleEcho marks
+   it): the reader's <h1> already says it. */
+.reading .title-echo {
+	display: none;
+}
 /* Verse quoted in prose — a stanza the body sets one `<p>` per line, marked by
    $lib/verse at render time. Set as a stanza: no paragraph gap between its
    lines (only after the last), a little tighter than the prose, ragged rather
@@ -1563,11 +1585,33 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 .reading i {
 	font-style: italic;
 }
+/* A section break, set as a printer's ornament rather than a plain rule: two
+   gold hairlines and a lozenge — the same mark the chapter route sets under a
+   chapter's head (.chapter-ornament), so a book's breaks all speak one way. */
 .reading hr {
+	position: relative;
+	overflow: visible;
 	border: none;
-	border-top: 1px solid var(--border);
+	width: 6rem;
+	height: 0.75rem;
 	margin: 2em auto;
-	width: 40%;
+	color: var(--ornament);
+	background:
+		linear-gradient(currentColor, currentColor) left center / 40% 1px no-repeat,
+		linear-gradient(currentColor, currentColor) right center / 40% 1px no-repeat;
+}
+.reading hr::after {
+	content: '';
+	position: absolute;
+	inset-inline-start: 50%;
+	top: 50%;
+	width: 0.42rem;
+	height: 0.42rem;
+	background: currentColor;
+	transform: translate(-50%, -50%) rotate(45deg);
+}
+[dir='rtl'] .reading hr::after {
+	transform: translate(50%, -50%) rotate(45deg);
 }
 /* In-book illustrations (`<figure><img><figcaption>`, allowlisted by the
    sanitizer, self-hosted under /illustrations/). The <img> carries its own
