@@ -1945,6 +1945,13 @@ export interface HubChallenge {
 	days: number;
 }
 
+/** The reading age a hub card carries (backend `book_ages`); absent from an
+ *  API behind this build, and null for a book with none. */
+export interface AgeRange {
+	min_age?: number | null;
+	max_age?: number | null;
+}
+
 export interface AudienceShelf {
 	series: SeriesSummary[];
 	/** The series' anthologies as faces, each opening its chapter. Optional: an
@@ -1953,10 +1960,11 @@ export interface AudienceShelf {
 	/** A few short quotations by those people, one each — English only, like
 	 *  every quote. Optional for the same reason as `people`. */
 	quotes?: SavedQuote[];
-	/** The "(For Children)" / "(For Teens)" retellings no series above holds. */
-	editions: BookSummary[];
+	/** The "(For Children)" / "(For Teens)" retellings no series above holds,
+	 *  each with its reading age (`min_age` / `max_age`, as on a series). */
+	editions: (BookSummary & AgeRange)[];
 	/** The rest of the audience's topic shelf, in its curator's order. */
-	more: BookSummary[];
+	more: (BookSummary & AgeRange)[];
 	plans: PlanSummary[];
 	/** That topic, when it has a title in this language — the "whole shelf" link. */
 	topic: { slug: string; title: string } | null;

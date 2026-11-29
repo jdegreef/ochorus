@@ -80,6 +80,29 @@ class AudienceShelfTests(TestCase):
         self.assertEqual(self._slugs(data["more"]), ["north-wind"])
         self.assertEqual(data["topic"], {"slug": "for-young-readers", "title": "For Young Readers"})
 
+    def test_cards_carry_the_books_reading_age(self):
+        """The age buttons narrow the books too: each card has its range, and
+        a book with none carries None (shown at every age)."""
+        self._book("pilgrims-progress")
+        self._book("pilgrims-progress-children")
+        self._book("north-wind")
+        for slug in ("pilgrims-progress-children", "north-wind"):
+            TopicBook.objects.create(topic=self.topic, book_slug=slug)
+        data = self._get()
+        self.assertEqual(
+            (data["editions"][0]["min_age"], data["editions"][0]["max_age"]), (6, 10)
+        )
+        self.assertEqual((data["more"][0]["min_age"], data["more"][0]["max_age"]), (None, None))
+
+    def test_every_aged_book_is_a_real_book(self):
+        from .book_ages import BOOK_AGES
+        from .content_fixtures import BOOKS_DIR
+
+        missing = [s for s in BOOK_AGES if not (BOOKS_DIR / f"{s}.en.json").exists()]
+        self.assertEqual(missing, [])
+        for slug, (lo, hi) in BOOK_AGES.items():
+            self.assertLess(lo, hi, slug)
+
     def test_cards_carry_the_books_hook(self):
         book = self._book("north-wind")
         book.hook = "A boy, a wind, and the way home."
@@ -508,11 +531,18 @@ class BookAgesTests(TestCase):
         self.assertIsNone(self._ages("straight-talk-teens", series=series))
 
     def test_a_retold_edition_reads_its_audiences(self):
+        Book.objects.create(author=self.author, slug="holy-war", title="HW", language="sw")
+        self.assertEqual(self._ages("holy-war-children"), {"min_age": 8, "max_age": 12})
+
+    def test_a_curated_age_beats_the_audience_default(self):
+        """``book_ages.BOOK_AGES``: a retelling read aloud to younger children
+        says so, and an old classic with no suffix gets its age too."""
         Book.objects.create(author=self.author, slug="pilgrims-progress", title="PP", language="sw")
-        self.assertEqual(self._ages("pilgrims-progress-children"), {"min_age": 8, "max_age": 12})
+        self.assertEqual(self._ages("pilgrims-progress-children"), {"min_age": 6, "max_age": 10})
+        self.assertEqual(self._ages("divine-songs-for-children"), {"min_age": 4, "max_age": 8})
 
     def test_a_suffix_alone_and_everything_else_have_no_ages(self):
-        self.assertIsNone(self._ages("divine-songs-for-children"))
+        self.assertIsNone(self._ages("hymns-for-little-ones-children"))
         self.assertIsNone(self._ages("all-of-grace"))
         adults = Series.objects.create(slug="key-teachings", title="KT", audience="adults")
         self.assertIsNone(self._ages("kt-1", series=adults))
