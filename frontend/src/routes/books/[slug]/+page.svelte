@@ -404,6 +404,20 @@
 			ages ? { text: ages, title: undefined } : null
 		].filter((f) => f !== null)
 	);
+	/** The young-reader editions are `<base>-teens` / `<base>-children`. */
+	const retelling = $derived(/-(teens|children)$/.test(book.slug));
+	const baseSlug = $derived(book.slug.replace(/-(teens|children)$/, ''));
+	const editionLd = $derived(
+		(book.editions ?? [])
+			.filter((e) => e.slug !== book.slug)
+			.map((e) => {
+				const url = absUrl(localizeHref(`/books/${e.slug}/`));
+				return {
+					slug: e.slug,
+					ld: { '@type': 'Book', '@id': bookId(url), name: e.title, inLanguage: e.language, url }
+				};
+			})
+	);
 	const bookLd = $derived(
 		jsonLd({
 			'@context': 'https://schema.org',
@@ -430,7 +444,17 @@
 				sameAs: book.author_same_as?.length ? book.author_same_as : undefined
 			},
 			description: book.description || undefined,
-			image: coverImage || undefined,
+			// The cover as an ImageObject, carrying the painting's credit: an image
+			// result names who painted it rather than nothing (cover ideas #43).
+			// `build-share-cards.mjs` reads `image.url` to find the card's source.
+			image: coverImage
+				? {
+						'@type': 'ImageObject',
+						url: coverImage,
+						...(cover?.width ? { width: cover.width, height: cover.height } : {}),
+						...(book.artwork_credit ? { creditText: book.artwork_credit } : {})
+					}
+				: undefined,
 			inLanguage: book.language,
 			url: canonical,
 			isAccessibleForFree: true,
@@ -511,6 +535,11 @@
 				book.language !== 'en' && book.source_type !== 'public_domain' && enEdition
 					? { '@type': 'Book', inLanguage: 'en', url: enEdition.href }
 					: undefined,
+			// The retellings of the same work, both ways (cover ideas #44): the full
+			// text lists its teens and children editions, and each of those names
+			// the work it retells — the slug convention the `editions` row reads.
+			workExample: !retelling && editionLd.length ? editionLd.map((e) => e.ld) : undefined,
+			exampleOfWork: retelling ? editionLd.find((e) => e.slug === baseSlug)?.ld : undefined,
 			workTranslation:
 				book.language === 'en' && book.source_type === 'public_domain' && siblingEditions.length
 					? siblingEditions.map((a) => ({ '@type': 'Book', inLanguage: a.loc, url: a.href }))

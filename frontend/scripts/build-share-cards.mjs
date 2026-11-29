@@ -42,8 +42,12 @@
  * every source, so the fallback is for rows the repo does not know about.)
  */
 import sharp from 'sharp';
-import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import satori from 'satori';
+import { Resvg } from '@resvg/resvg-js';
 import { LANDSCAPE_HEIGHT as H, LANDSCAPE_WIDTH as W } from '../src/lib/coverArt.ts';
 
 const BUILD = resolve(process.cwd(), process.argv[2] ?? 'build');
@@ -72,6 +76,12 @@ function pages(dir = BUILD) {
 const OG_IMAGE = /<meta property="og:image" content="([^"]+)"/;
 const LD = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g;
 
+/** Card path → the prerendered pages that name it, for `version`. */
+const namedBy = new Map();
+/** Card path → the words set beside the cover (`words`), from its book page. */
+const wordsFor = new Map();
+const HTML_LANG = /<html lang="([^"]+)"/;
+
 /** Card path → the cover to compose it from (null where no page says). */
 function wanted() {
 	const cards = new Map();
@@ -82,11 +92,18 @@ function wanted() {
 		const card = new URL(og).pathname;
 		if (!card.startsWith(CARDS)) continue;
 		if (!cards.has(card)) cards.set(card, null);
+		namedBy.set(card, [...(namedBy.get(card) ?? []), file]);
 		// Only a book page states the cover; an author page names the same card
 		// as its first book's page and leaves the source to that page.
 		for (const [, json] of html.matchAll(LD)) {
 			const ld = JSON.parse(json);
-			if (ld['@type'] === 'Book' && ld.image) cards.set(card, new URL(ld.image).pathname);
+			// An ImageObject since the cover carries its painting's credit; a bare
+			// URL before that.
+			const image = ld['@type'] === 'Book' && (ld.image?.url ?? ld.image);
+			if (image) cards.set(card, new URL(image).pathname);
+			if (image && ld.name) {
+				wordsFor.set(card, words(HTML_LANG.exec(html)?.[1] ?? 'en', ld.name, ld.description));
+			}
 		}
 	}
 	return cards;
@@ -131,6 +148,72 @@ async function cover(src) {
 	return { image, cw };
 }
 
+// ── The words beside it ──────────────────────────────────────────────────────
+
+/**
+ * Locales whose words the vendored Fraunces and Hanken faces can set. A card
+ * for any other script (Arabic, Devanagari, CJK, Ge'ez, Cyrillic) keeps the
+ * cover alone, centred — satori draws text from these TTFs only, and a card of
+ * tofu is worse than a card of cover.
+ */
+const SET_LOCALES = new Set(['en', 'es', 'fr', 'pt', 'sw', 'lg', 'vi']);
+const FONTS = resolve(dirname(fileURLToPath(import.meta.url)), 'fonts');
+let faces;
+const loadFaces = () =>
+	(faces ??= [
+		{ name: 'serif', data: readFileSync(join(FONTS, 'Fraunces-Regular.ttf')), weight: 400, style: 'normal' },
+		{ name: 'serif', data: readFileSync(join(FONTS, 'Fraunces-Italic.ttf')), weight: 400, style: 'italic' },
+		{ name: 'sans', data: readFileSync(join(FONTS, 'HankenGrotesk-Medium.ttf')), weight: 500, style: 'normal' }
+	]);
+
+/** "Read free on Ochorus", per locale: the embed's own line (`embed_read_free`). */
+const readFree = (locale) => {
+	try {
+		const messages = JSON.parse(readFileSync(resolve(FONTS, '../../messages', `${locale}.json`), 'utf8'));
+		return messages.embed_read_free || null;
+	} catch {
+		return null;
+	}
+};
+
+/** The description's first sentence, kept to a line or three. */
+function firstLine(description) {
+	const text = (description ?? '').replace(/\s+/g, ' ').trim();
+	if (!text) return '';
+	const sentence = /^(.{40,}?[.!?])(\s|$)/.exec(text)?.[1] ?? text;
+	if (sentence.length <= 150) return sentence;
+	return `${sentence.slice(0, 150).replace(/\s+\S*$/, '')}…`;
+}
+
+/** What a card sets beside its cover, or null to set the cover alone (cover
+ *  ideas #9: the title, a line from the book, and that it is free). */
+function words(locale, title, description) {
+	const base = locale.split('-')[0];
+	const free = readFree(base);
+	if (!SET_LOCALES.has(base) || !free) return null;
+	return { title, line: firstLine(description), free };
+}
+
+/** The words as a transparent panel the width of the text column. */
+async function panel({ title, line, free }, width) {
+	const div = (style, children) => ({ type: 'div', props: { style, children } });
+	const node = div(
+		{ display: 'flex', flexDirection: 'column', justifyContent: 'center', width, height: H, color: '#faf6ef' },
+		[
+			div({ fontFamily: 'serif', fontSize: title.length > 40 ? 46 : 56, lineHeight: 1.08, lineClamp: 3 }, title),
+			line
+				? div(
+						{ fontFamily: 'serif', fontStyle: 'italic', fontSize: 27, lineHeight: 1.35, marginTop: 22, color: '#e9e1d2', lineClamp: 4 },
+						line
+					)
+				: null,
+			div({ fontFamily: 'sans', fontWeight: 500, fontSize: 24, marginTop: 30, color: '#e0b45c' }, free)
+		].filter(Boolean)
+	);
+	const svg = await satori(node, { width, height: H, fonts: loadFaces() });
+	return new Resvg(svg, { fitTo: { mode: 'width', value: width } }).render().asPng();
+}
+
 /** A soft shadow under a cover of this width, so it reads as an object on the
  *  ground. Covers come in a handful of widths, so each is drawn once. */
 const shadows = new Map();
@@ -142,15 +225,21 @@ function shadow(cw) {
 	return shadows.get(cw);
 }
 
-async function card(src, dest) {
+async function card(src, dest, text) {
 	const { image, cw } = await cover(src);
-	const left = Math.round((W - cw) / 2);
+	// With words, the cover moves to the start and the words take the rest;
+	// without, it stands centred as it always has.
+	const GUTTER = 64;
+	const left = text ? 2 * PAD : Math.round((W - cw) / 2);
+	const textLeft = left + cw + GUTTER;
+	const layers = [
+		{ input: await shadow(cw), top: PAD - SPREAD, left: left - SPREAD },
+		{ input: image, top: PAD, left }
+	];
+	if (text) layers.push({ input: await panel(text, W - textLeft - 2 * PAD), top: 0, left: textLeft });
 	mkdirSync(dirname(dest), { recursive: true });
 	await sharp(await ground(src))
-		.composite([
-			{ input: await shadow(cw), top: PAD - SPREAD, left: left - SPREAD },
-			{ input: image, top: PAD, left }
-		])
+		.composite(layers)
 		.jpeg({ quality: 82, mozjpeg: true })
 		.toFile(dest);
 }
@@ -159,6 +248,43 @@ async function card(src, dest) {
 async function fallback(dest) {
 	mkdirSync(dirname(dest), { recursive: true });
 	await sharp(join(BUILD, FALLBACK)).resize(W, H).jpeg({ quality: 82 }).toFile(dest);
+}
+
+/**
+ * Give each page's card URL its card's digest: `…/a-retrospect-teens.jpg?v=3f9a2c1d`.
+ *
+ * WhatsApp, Facebook and X cache a preview by the image's URL, and this one
+ * never changed: a cover that was fixed went on showing the old picture in
+ * every new share for as long as the platform kept it (cover ideas #3). The
+ * digest is of the card's own bytes, so anything that moves a pixel — the
+ * painting, the title, the type recipe — moves the URL, and nothing else does.
+ * The file stays at its plain path; the query only busts the caches.
+ */
+function version(cards) {
+	let pagesRewritten = 0;
+	const byFile = new Map();
+	for (const card of cards) {
+		const v = createHash('sha256')
+			.update(readFileSync(join(BUILD, card)))
+			.digest('hex')
+			.slice(0, 10);
+		for (const file of namedBy.get(card) ?? []) {
+			byFile.set(file, [...(byFile.get(file) ?? []), [card, v]]);
+		}
+	}
+	for (const [file, list] of byFile) {
+		let html = readFileSync(file, 'utf8');
+		for (const [card, v] of list) {
+			// Only the meta tags' `content="https://…<card>"`: an exact URL ending
+			// in the card's path, so a second run (or an already-versioned URL)
+			// is left as it is.
+			const esc = card.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+			html = html.replace(new RegExp(`(content="https?://[^"]*${esc})"`, 'g'), `$1?v=${v}"`);
+		}
+		writeFileSync(file, html);
+		pagesRewritten++;
+	}
+	return pagesRewritten;
 }
 
 async function main() {
@@ -180,13 +306,14 @@ async function main() {
 	for (let i = 0; i < jobs.length; i += 4) {
 		await Promise.all(
 			jobs.slice(i, i + 4).map((j) =>
-				j.src ? card(j.src, join(BUILD, j.card)) : fallback(join(BUILD, j.card))
+				j.src ? card(j.src, join(BUILD, j.card), wordsFor.get(j.card)) : fallback(join(BUILD, j.card))
 			)
 		);
 	}
+	const versioned = version(jobs.map((j) => j.card));
 	console.log(
 		`build-share-cards: ${jobs.length - orphans.length} cards, ${orphans.length} fallbacks, ` +
-			`in ${((Date.now() - started) / 1000).toFixed(1)}s`
+			`${versioned} pages versioned, in ${((Date.now() - started) / 1000).toFixed(1)}s`
 	);
 }
 
