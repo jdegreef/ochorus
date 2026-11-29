@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { assetUrl } from '$lib/assetUrl';
 	import { i18n } from '$lib/i18n.svelte';
+	import { hydrateSrc } from '$lib/hydrateSrc';
 	import ModalShell from '$lib/components/ModalShell.svelte';
 
 	/**
@@ -27,6 +28,7 @@
 	<figure class="flex flex-col gap-3">
 		<img
 			src={assetUrl(src)}
+			use:hydrateSrc={{ src: assetUrl(src) }}
 			alt=""
 			class="max-h-[70vh] w-full rounded-md object-contain"
 			decoding="async"

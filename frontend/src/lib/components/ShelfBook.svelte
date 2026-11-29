@@ -289,6 +289,7 @@
 		box-shadow:
 			inset 0 -2px 3px rgb(0 0 0 / 0.35),
 			0 1px 3px rgb(0 0 0 / 0.35);
+		/* tilt-ok: a wax seal pressed on by hand, not a book. */
 		rotate: -8deg;
 	}
 </style>
