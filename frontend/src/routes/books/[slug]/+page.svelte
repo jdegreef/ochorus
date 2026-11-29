@@ -54,7 +54,6 @@
 	import { tabStrip } from '$lib/actions/tabStrip';
 	import { CONTENTS_COLLAPSE_AT, contentsWindow } from '$lib/contentsWindow';
 	import { chapterBars, chapterRangeText } from '$lib/chapterLengths';
-	import { firstSentence } from '$lib/firstSentence';
 	import { partEnds, partGroups, partLine } from '$lib/bookParts';
 	import { chapterGridFor, chapterNumber } from '$lib/chapterGrid';
 	import BookCard from '$lib/components/BookCard.svelte';
@@ -605,19 +604,18 @@
 		return { loc, name: localeName(loc), before, after };
 	});
 	// "At a glance" (top-50 #3): the empty end side of a wide hero holds the
-	// book's first line, its chapters as bars and the "Also in" link — all of
+	// book's chapters as bars and the "Also in" link — all of
 	// it from the page's own payload, no further fetch. Only from the hero's
 	// wide container step (CSS); below it the panel is hidden, since About's
 	// opening aside, Contents and the facts line's link already say the same
 	// further down a phone's page.
-	const firstLine = $derived(book.opening ? firstSentence(book.opening.text) : '');
 	const bars = $derived(
 		chapterBars(
 			book.chapters.map((c) => c.word_count),
 			readingMinutes
 		)
 	);
-	const hasGlance = $derived(!!firstLine || !!bars);
+	const hasGlance = $derived(!!bars);
 	// No "about the author" band for a byline that is not a person (the house
 	// imprint, the Bible's translation): its name links to its own page instead.
 	const hasAuthorBand = $derived(!isImprint(book.author));
@@ -820,24 +818,14 @@
 			     title block and the read card leave empty. Shown only from the
 			     hero's widest container step; below it every line here is said
 			     further down the page (About's opening aside, Contents, the facts
-			     line's languages link), so a phone gets no longer for it. The
-			     first line is the server's opening excerpt (library/opening.py),
-			     cut to its first sentence. -->
+			     line's languages link), so a phone gets no longer for it. It no
+			     longer quotes the first line: About's opening aside sets the same
+			     words a scroll below, and on a wide screen both were in view at
+			     once. -->
 			{#if hasGlance}
 				<aside class="book-glance" aria-labelledby="glance-heading">
 					<h2 id="glance-heading" class="eyebrow text-muted">{t('book.glance')}</h2>
 					<dl class="mt-3 text-small">
-						{#if firstLine}
-							<div>
-								<dt>{t('book.firstLine')}</dt>
-								<dd class="glance-line font-display" lang={contentLang(book.language)} dir="auto">{firstLine}</dd>
-								<!-- Named, because opening.py skips front matter: the line
-								     may open chapter 2 or 3, not the book. -->
-								<dd class="text-muted" dir="auto">
-									{t('book.openingFrom').replace('%chapter%', book.opening?.chapter ?? '')}
-								</dd>
-							</div>
-						{/if}
 						{#if bars}
 							<div>
 								<dt>{t('book.chapterLengths')}</dt>
@@ -1355,10 +1343,12 @@
 						<span class="contents-mark" class:read class:current
 							>{ch.order}{#if read}<span class="sr-only">{`, ${t('settings.heatmapRead')}`}</span>{/if}</span
 						>
-						<span class="flex-1 text-body" dir="auto">{chapterName(ch.order, ch.title)}</span>
+						<span class="contents-title text-body" dir="auto">{chapterName(ch.order, ch.title)}</span>
 						{#if current}
 							<span class="whitespace-nowrap text-small font-semibold text-accent">{t('book.continue')} <Arrow /></span>
 						{:else}
+							<!-- A printed contents' dotted leader, title to minutes. -->
+							<span class="contents-leader" aria-hidden="true"></span>
 							<span class="text-small text-muted">{i18n.unit('common.min', readingMinutes(ch.word_count))}</span>
 						{/if}
 					</a>
@@ -1839,22 +1829,12 @@
 			display: none;
 		}
 	}
-	.book-glance dl > div + div {
-		margin-top: 1rem;
-		padding-top: 1rem;
-		border-top: 1px solid var(--border);
-	}
 	.book-glance dt {
 		font-weight: 600;
 		color: var(--text);
 	}
 	.book-glance dd {
 		margin-top: 0.375rem;
-	}
-	.glance-line {
-		font-size: var(--fs-body);
-		line-height: 1.45;
-		color: var(--text);
 	}
 	.glance-bars {
 		display: flex;
@@ -2127,6 +2107,28 @@
 		border-radius: var(--radius-card);
 		color: var(--text);
 		text-decoration: none;
+	}
+	/* The title takes what it needs; the leader runs the rest of the way to the
+	   minutes, as in a printed table of contents. The current row (Continue)
+	   has no leader, so its title still fills the row. */
+	.contents-title {
+		flex: 1 1 auto;
+		min-width: 0;
+	}
+	.contents-row:has(.contents-leader) .contents-title {
+		flex-grow: 0;
+	}
+	.contents-leader {
+		flex: 1 1 1.5rem;
+		min-width: 1.5rem;
+		align-self: center;
+		margin-top: 0.55em;
+		border-bottom: 1.5px dotted color-mix(in srgb, var(--border-strong) 60%, transparent);
+	}
+	/* One column of chapters reads at a book's width, not the page's: the
+	   minutes sit near their titles instead of across a wide gap. */
+	.contents-path:not(.two-col) {
+		max-width: 44rem;
 	}
 	.contents-row:hover {
 		background: var(--surface-2);
