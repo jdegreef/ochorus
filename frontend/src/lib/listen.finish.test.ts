@@ -1,5 +1,9 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
 
+// Listen is switched off site-wide (`$lib/listenFlag`); these tests keep the
+// engine itself working so turning it back on is one line.
+vi.mock('./listenFlag', () => ({ LISTEN_ENABLED: true }));
+
 /**
  * The `onFinish` hook drives audiobook roll-over: it must fire exactly once when
  * playback runs off the end on its own, and never on a user stop. Verified with

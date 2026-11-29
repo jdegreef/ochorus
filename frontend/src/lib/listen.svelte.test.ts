@@ -1,5 +1,9 @@
-import { describe, it, expect, beforeEach } from 'vitest';
+import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { listen, clampRate, RATES, RATE_MIN, RATE_MAX } from './listen.svelte';
+
+// Listen is switched off site-wide (`$lib/listenFlag`); these tests keep the
+// engine itself working so turning it back on is one line.
+vi.mock('./listenFlag', () => ({ LISTEN_ENABLED: true }));
 
 // SpeechSynthesis isn't in jsdom, so these exercise the pure voice-resolution
 // logic directly by seeding `listen.voices` — the part a device can't vary.

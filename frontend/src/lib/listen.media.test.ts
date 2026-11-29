@@ -1,5 +1,9 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
 
+// Listen is switched off site-wide (`$lib/listenFlag`); these tests keep the
+// engine itself working so turning it back on is one line.
+vi.mock('./listenFlag', () => ({ LISTEN_ENABLED: true }));
+
 /**
  * Listen ⇄ the OS Media Session: the lock screen must show what is being read,
  * its play state must follow Listen's, and its buttons must drive Listen

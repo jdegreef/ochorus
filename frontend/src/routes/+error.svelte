@@ -15,6 +15,7 @@
 	import { dayNumber, pickByDay } from '$lib/dailyPicks';
 	import BookCover from '$lib/components/BookCover.svelte';
 	import SermonCard from '$lib/components/SermonCard.svelte';
+	import { LISTEN_ENABLED } from '$lib/listenFlag';
 
 	const t = i18n.t;
 
@@ -209,7 +210,7 @@
 		{#if sermonPicks.length}
 			<section>
 				<h2 class="text-h2 mb-1">{t('error.picksSermonsHeading')}</h2>
-				<p class="mb-6 text-small text-muted">{t('error.picksSermonsSub')}</p>
+				{#if LISTEN_ENABLED}<p class="mb-6 text-small text-muted">{t('error.picksSermonsSub')}</p>{/if}
 				<div class="sermon-list">
 					{#each sermonPicks as sermon (sermon.slug)}
 						<div data-testid="notfound-sermon"><SermonCard {sermon} showAuthor /></div>
