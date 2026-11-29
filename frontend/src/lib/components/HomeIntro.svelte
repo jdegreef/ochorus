@@ -43,6 +43,10 @@
 	// real GET to /search (works with no JS); with JS we intercept and navigate
 	// client-side so it stays in the SPA.
 	let query = $state('');
+	// Phones show the reader's own language and a "+N" pill; the rest open on
+	// tap. Thirteen pills took four rows there and pushed the library button and
+	// the Today card out of the first screen. Wider screens always show all.
+	let allLanguages = $state(false);
 	function submitSearch(e: Event) {
 		e.preventDefault();
 		goto(localizeHref(searchHref(query)));
@@ -128,6 +132,7 @@
 						<a
 							href={localeHome('/', { locale: l.code as (typeof locales)[number] })}
 							class="lang-pill"
+							class:lang-rest={l.code !== lang.current && !allLanguages}
 							aria-current={l.code === lang.current ? 'true' : undefined}
 							lang={l.code}
 							dir={getTextDirection(l.code)}
@@ -138,6 +143,15 @@
 							}}>{l.native_name}</a
 						>
 					{/each}
+					{#if !allLanguages}
+						<button
+							type="button"
+							class="lang-pill lang-more"
+							aria-label={t('nav.language')}
+							aria-expanded="false"
+							onclick={() => (allLanguages = true)}>+{(languages.length - 1).toLocaleString(lang.current)}</button
+						>
+					{/if}
 				</nav>
 			{/if}
 			<!-- The one primary on the view, named for where it goes (#4): the
@@ -218,6 +232,27 @@
 	.lang-pill:hover {
 		border-color: var(--accent);
 		color: var(--accent);
+	}
+	/* Phones (see allLanguages): the reader's language first, then "+N"; the
+	   other pills wait for the tap. A 44px target there, with room to spare
+	   now the row is one line. */
+	.lang-more {
+		display: none;
+		cursor: pointer;
+	}
+	@media (max-width: 639.98px) {
+		.lang-pill {
+			min-height: 2.75rem;
+		}
+		.lang-pill[aria-current='true'] {
+			order: -1;
+		}
+		.lang-rest {
+			display: none;
+		}
+		.lang-more {
+			display: inline-flex;
+		}
 	}
 	.lang-pill[aria-current='true'] {
 		border-color: var(--accent);
