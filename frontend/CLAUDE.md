@@ -61,6 +61,12 @@ API. Public content routes are prerendered for SEO (`prerender = true` + an
   tokens (`app.css` / STYLE_GUIDE.md) — so a rebrand or a legibility fix is one
   edit, not a hunt.
 
+- **Listen (read-aloud) is switched off** (`$lib/listenFlag`, founder
+  2026-11-29) until there's a great long-term solution. The engine, bar and
+  buttons stay in the tree and every surface keys on `listen.offered` (or the
+  flag itself, for copy); a new Listen entry point must too. Don't advertise
+  read-aloud in copy while it's off.
+
 ## Formatting
 
 - **Keep clean files clean; never reformat a file you didn't change.**

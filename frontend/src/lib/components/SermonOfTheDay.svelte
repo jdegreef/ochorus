@@ -8,6 +8,7 @@
 	import { portraitPosition } from '$lib/portraits';
 	import { pickDailySermon } from '$lib/dailySermon';
 	import SermonPlate from '$lib/components/SermonPlate.svelte';
+	import { LISTEN_ENABLED } from '$lib/listenFlag';
 
 	const t = i18n.t;
 
@@ -69,7 +70,7 @@
 					     its leading whitespace trimmed by the compiler, which rendered
 					     "A. B. Simpson· 1 Kings" with the space missing. -->
 					{pick.author.name}{#if pick.scripture_ref}{` · ${pick.scripture_ref}`}{/if}
-					· {readingTime(pick.word_count)} — {t('home.sermonReadOrListen')} ▶
+					· {readingTime(pick.word_count)}{#if LISTEN_ENABLED}{` — ${t('home.sermonReadOrListen')} ▶`}{/if}
 				</p>
 			</SermonPlate>
 		</a>

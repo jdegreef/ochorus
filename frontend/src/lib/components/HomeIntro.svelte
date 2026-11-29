@@ -13,6 +13,7 @@
 	import { heroSearch } from '$lib/heroSearch.svelte';
 	import { localizeHref as localeHome, getTextDirection, type locales } from '$lib/paraglide/runtime';
 	import { onMount } from 'svelte';
+	import { LISTEN_ENABLED } from '$lib/listenFlag';
 
 	/**
 	 * The logged-out home's hero (HomeMarketing): what the reader gets, said
@@ -47,7 +48,7 @@
 		goto(localizeHref(searchHref(query)));
 	}
 
-	const trust = [t('home.proofFree'), t('home.proofNoAds'), t('home.proofOffline')];
+	const trust = [t('home.proofFree'), t('home.proofNoAds'), LISTEN_ENABLED ? t('home.proofOffline') : t('home.proofOfflineRead')];
 
 	// "In your language", shown rather than claimed (design review 2026-11,
 	// #3): the languages the footer's switcher offers — the advertised ones

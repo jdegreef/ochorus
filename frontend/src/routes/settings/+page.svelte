@@ -387,7 +387,7 @@
 				</div>
 			{:else if section === 'reading'}
 				<h2 class="text-h2 mb-1">{t('settings.navReading')}</h2>
-				<p class="mb-6 text-small text-muted">{t('settings.readingSubtitle')}</p>
+				<p class="mb-6 text-small text-muted">{listen.offered ? t('settings.readingSubtitle') : t('settings.readingSubtitleNoListen')}</p>
 
 				<!-- The width and size chosen below, drawn as a real page as they change. -->
 				<ReadingPreview />
@@ -506,7 +506,8 @@
 					</div>
 				</div>
 
-				<!-- Listen: voice + speed -->
+				<!-- Listen: voice + speed (hidden while LISTEN_ENABLED is off) -->
+				{#if listen.offered}
 				<div class="setting-row">
 					<div>
 						<div class="setting-label">{t('settings.voice')}</div>
@@ -559,6 +560,7 @@
 							<span class="min-w-11 text-end tabular-nums text-small">{speedDraft}×</span>
 						</div>
 					</div>
+				{/if}
 				{/if}
 			{:else if section === 'appearance'}
 				<h2 class="text-h2 mb-1">{t('settings.navAppearance')}</h2>
