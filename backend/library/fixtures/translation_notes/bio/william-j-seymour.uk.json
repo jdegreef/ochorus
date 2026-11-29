@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "william-j-seymour",
+ "language": "uk",
+ "job_issue": 8815,
+ "references": [
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Luke 24:49",
+   "status": "self_rendered"
+  }
+ ]
+}
