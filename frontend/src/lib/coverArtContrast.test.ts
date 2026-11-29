@@ -108,7 +108,7 @@ describe('the scrim over a painting', () => {
 		// would darken a composition that sets dark ink and has no scrim.
 		const rule = /\n\.cover-plate\.over-art \.cover-type \.middle::after \{([\s\S]*?)\n\}/.exec(COVER_CSS)![1];
 		expect(rule).toMatch(/z-index: -1;/);
-		expect(rule).toMatch(/opacity: var\(--scrim-strength, 1\);/);
+		expect(rule).toMatch(/opacity: calc\(var\(--scrim-strength, 1\) \* var\(--script-scrim, 1\)\);/);
 		expect(COVER_CSS).toMatch(/\.cover-plate\.over-art:not\(\.has-layout, \.ink-dark\) \.cover-type \.middle \{[^}]*isolation: isolate;/);
 		expect(COVER_CSS).toMatch(/\.cover-plate\.over-art\.ink-dark \.cover-type \.middle::after \{\s*display: none;/);
 		expect(COVER_CSS).toMatch(/\.cover-plate\.over-art\.has-layout \.cover-type \.middle::after,/);

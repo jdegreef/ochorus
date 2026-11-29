@@ -1,5 +1,5 @@
 {
-  "_about": "How each author's name is written in each site language, for SEARCH ONLY (library/people.py): a reader in Korean types 무디, not Moody. Keyed by author slug, then language; each list is the forms readers use (the usual transliteration first, then a common variant). Only where the language writes the name differently from the English row. Nominative forms; Korean particles, Arabic letter variants, Japanese long-vowel marks and Devanagari nukta are folded at match time. Not shown to readers.",
+  "_about": "How each author's name is written in each site language, for search (library/people.py: a reader in Korean types 무디, not Moody) and for the byline a translated cover sets (search_aliases.cover_name, the FIRST form). Keyed by author slug, then language; each list is the forms readers use (the usual transliteration first, then a common variant). Only where the language writes the name differently from the English row. Nominative forms; Korean particles, Arabic letter variants, Japanese long-vowel marks and Devanagari nukta are folded at match time.",
   "a-b-simpson": {
     "am": ["ኤ. ቢ. ሲምፕሰን"], "ar": ["أ. ب. سمبسون"], "hi": ["ए. बी. सिम्पसन"],
     "ja": ["A・B・シンプソン"], "ko": ["A. B. 심프슨"], "uk": ["А. Б. Сімпсон"]

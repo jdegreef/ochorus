@@ -278,21 +278,21 @@
    no Arabic title ever reaches Amiri. */
 :root {
 	/*                       latin                    arabic               devanagari              cyrillic */
-	--cover-face-inscriptional: 'Cinzel Variable', 'Amiri', 'Martel', 'Old Standard TT', var(--font-display);
-	--cover-face-devotional: 'EB Garamond Variable', 'Amiri', 'Tiro Devanagari Hindi', var(--font-display);
-	--cover-face-press: 'IM Fell English', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', var(--font-display);
-	--cover-face-enlightenment: 'Libre Baskerville', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', var(--font-display);
-	--cover-face-revival: 'Playfair Display Variable', 'Amiri', 'Martel', var(--font-display);
+	--cover-face-inscriptional: 'Cinzel Variable', 'Amiri', 'Martel', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-devotional: 'EB Garamond Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-press: 'IM Fell English', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-enlightenment: 'Libre Baskerville', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-revival: 'Playfair Display Variable', 'Amiri', 'Martel', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
 	/* Amatic SC ships its own Cyrillic, so no fourth face. */
-	--cover-face-lettered: 'Amatic SC', 'Amiri', 'Tiro Devanagari Hindi', var(--font-display);
+	--cover-face-lettered: 'Amatic SC', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
 	/* `devotional` and `revival` name no Cyrillic face because EB Garamond and
 	   Playfair ship one already. Fraunces does not, so Ukrainian's contemporary
 	   recipe is PT Serif — and this token names Fraunces itself rather than
 	   opening with var(--font-display), for the reason above. */
-	--cover-face-house: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', var(--font-display);
+	--cover-face-house: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
 	/* The imprint is the house face set louder, so it names the same stack —
 	   its own token only because every recipe must have one to be checked. */
-	--cover-face-originals: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', var(--font-display);
+	--cover-face-originals: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
 	/* The one sans on a cover, and the one token that costs no download: every
 	   family in it is already fetched for the interface, in --font-sans's own
 	   order. PT Sans is not optional: Hanken Grotesk ships Cyrillic EXTENDED

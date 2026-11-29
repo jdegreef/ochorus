@@ -50,6 +50,7 @@ from .scripture_graph import (
     quoted_verses,
     treated_passages,
 )
+from .search_aliases import cover_name
 from .text import word_count
 
 #: A dated book's slug → its year-long plan's slug.
@@ -573,6 +574,10 @@ class BookListSerializer(LocalizedMixin, serializers.ModelSerializer):
     """
 
     author = CardAuthorSerializer(read_only=True)
+    # What the cover's byline sets: the book's own `cover_byline` (the person a
+    # book is ABOUT), else the author's name as the edition's language writes it
+    # (`search_aliases.cover_name`), else "" and `BookCover` sets `author.name`.
+    cover_byline = serializers.SerializerMethodField()
     # The painting's average colour, the placeholder while it loads (`cover_face`).
     cover_tone = serializers.SerializerMethodField()
     chapter_count = serializers.IntegerField(source="num_chapters", read_only=True)
@@ -639,6 +644,8 @@ class BookListSerializer(LocalizedMixin, serializers.ModelSerializer):
             self._topic_map = (language, cached)
         return cached.get(obj.slug, [])
 
+    def get_cover_byline(self, obj):
+        return obj.cover_byline or cover_name(obj.author.slug, obj.language)
     def get_cover_tone(self, obj):
         return cover_tone(obj.cover_url)
 
@@ -802,6 +809,7 @@ class BookIndexSerializer(BookListSerializer):
     """
 
     chapter_count = None
+    cover_byline = None
     cover_tone = None
     word_count = None
     topics = None

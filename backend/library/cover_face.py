@@ -15,6 +15,8 @@ import json
 from functools import cache
 from pathlib import Path
 
+from .search_aliases import cover_name
+
 #: A painting's average colour by its url, written by
 #: ``scripts/build_cover_assets.py``: the placeholder a cover shows while its
 #: pixels load, so a shelf fills in the painting's own colour, not grey.
@@ -46,6 +48,8 @@ COVER_FACE_DERIVED = ("cover_tone",)
 def cover_face(book) -> dict:
     return {
         **{f: getattr(book, f) for f in COVER_FACE_FIELDS},
+        # The byline as the card sets it (`BookListSerializer.get_cover_byline`).
+        "cover_byline": book.cover_byline or cover_name(book.author.slug, book.language),
         "cover_tone": cover_tone(book.cover_url),
         "author": {f: getattr(book.author, f) for f in COVER_AUTHOR_FIELDS},
     }

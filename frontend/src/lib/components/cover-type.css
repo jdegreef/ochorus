@@ -132,7 +132,7 @@
 	position: absolute;
 	inset: 0;
 	pointer-events: none;
-	opacity: var(--scrim-strength, 1);
+	opacity: calc(var(--scrim-strength, 1) * var(--script-scrim, 1));
 	background: linear-gradient(
 		180deg,
 			rgb(0 0 0 / 0.26) 0%,
@@ -215,7 +215,7 @@
 	   padding, named there so the two cannot come apart. */
 	inset: -12cqw calc(-1 * var(--type-pad-x));
 	pointer-events: none;
-	opacity: var(--scrim-strength, 1);
+	opacity: calc(var(--scrim-strength, 1) * var(--script-scrim, 1));
 	background: linear-gradient(
 		180deg,
 		rgb(0 0 0 / 0) 0,
@@ -1116,11 +1116,95 @@
 }
 
 
-/* NO ITALIC EXISTS in Arabic or Devanagari, so the subtitle's `font-style:
+/* JAPANESE, KOREAN, GE'EZ. Caseless, untracked, and drawn in two weights.
+ *
+ * WHERE A LINE MAY BREAK is the correction that shows. CSS lets CJK text break
+ * between ANY two characters, which is right for running text and wrong for a
+ * title: the live twins had 식탁에서 누 / 리는 잔치 and アマンダ・ス / ミスの物語,
+ * a word torn in half on the one line a reader reads first.
+ * * Korean is written with spaces between words, so `keep-all` is the whole
+ *   fix: it breaks at the spaces and nowhere else.
+ * * Japanese has no spaces. Its title and subtitle arrive cut into phrases
+ *   joined by <wbr> (`coverTitle.phrases`), and `keep-all` then breaks at
+ *   those and at punctuation (・, 、, an edition's bracket) only — where a
+ *   typesetter would. `word-break: auto-phrase` looked like the answer, but the
+ *   Chromium that draws the twins ships without its phrase model and broke
+ *   キリストにとど|まれ. `anywhere` is the last resort so a long run cannot
+ *   overflow.
+ * Ge'ez separates words with spaces too (and ፡ in older print), so it takes
+ * Korean's rule.
+ *
+ * TRACKING to zero: these recipes track Latin capitals, and tracked kana or
+ * Hangul reads as a row of separate stamps rather than a word. WEIGHTS: the
+ * Noto serifs are linked in 400 and 700 only (`fonts-ja.css` and its
+ * neighbours), so a recipe asking 500 or 600 gets the one it would have been
+ * rounded to anyway, said out loud. */
+.cover-type:is(.script-japanese, .script-korean, .script-ethiopic) :is(.title, .edition, .subtitle, .volume) {
+	letter-spacing: 0;
+	word-break: keep-all;
+	overflow-wrap: anywhere;
+}
+.cover-type.script-japanese .title,
+.cover-type.script-korean .title,
+.cover-type.script-ethiopic .title {
+	font-weight: 400;
+	letter-spacing: 0;
+	line-height: 1.35;
+}
+.cover-type.script-japanese.style-inscriptional .title,
+.cover-type.script-japanese.style-revival .title,
+.cover-type.script-japanese.style-house .title,
+.cover-type.script-japanese.style-lettered .title,
+.cover-type.script-japanese.style-originals .title,
+.cover-type.script-japanese.style-young .title,
+.cover-type.script-korean.style-inscriptional .title,
+.cover-type.script-korean.style-revival .title,
+.cover-type.script-korean.style-house .title,
+.cover-type.script-korean.style-lettered .title,
+.cover-type.script-korean.style-originals .title,
+.cover-type.script-korean.style-young .title,
+.cover-type.script-ethiopic.style-inscriptional .title,
+.cover-type.script-ethiopic.style-revival .title,
+.cover-type.script-ethiopic.style-house .title,
+.cover-type.script-ethiopic.style-lettered .title,
+.cover-type.script-ethiopic.style-originals .title,
+.cover-type.script-ethiopic.style-young .title {
+	font-weight: 700;
+}
+/* The edition line's tracked capitals and its dashes are a Latin title page's;
+   子ども向け is a phrase, set plain. */
+.cover-type:is(.script-japanese, .script-korean, .script-ethiopic) .edition {
+	text-transform: none;
+}
+
+/* MORE SCRIM UNDER A HAIRLINE SCRIPT. `--scrim-strength` is measured per
+   painting against a Latin title, whose stems are the heaviest thing on the
+   cover. A kana, Hangul or Ge'ez title at the same size is mostly hairline and
+   loses contrast first, so the same painting darkens a fifth more under it. A
+   strength already at 1 stays at 1 (opacity clamps), so the darkest grounds
+   are untouched. On the plate, where both scrims read it; `:has` because the
+   script is named on the type block inside. */
+.cover-plate.over-art:has(> .cover-type:is(.script-japanese, .script-korean, .script-ethiopic)) {
+	--script-scrim: 1.2;
+}
+
+/* VIETNAMESE stacks a tone mark over a circumflex (Ẩ, Ộ, Ễ), so a Latin
+   recipe's tight leading crashes the marks into the descenders of the line
+   above, worst in the capitals recipes. Keyed on the LANGUAGE, which `lang` on
+   the words carries, because the script is Latin and `scriptOf` rightly says
+   nothing. */
+.cover-type .title:lang(vi) {
+	line-height: 1.3;
+}
+
+/* NO ITALIC EXISTS in Arabic, Devanagari, Japanese, Korean or Ge'ez, so the subtitle's `font-style:
    italic` was being satisfied by the browser SLANTING the upright — a fake
    nobody drew. Cyrillic is absent on purpose: both its faces ship a real one. */
 .cover-type.script-arabic .subtitle,
-.cover-type.script-devanagari .subtitle {
+.cover-type.script-devanagari .subtitle,
+.cover-type.script-japanese .subtitle,
+.cover-type.script-korean .subtitle,
+.cover-type.script-ethiopic .subtitle {
 	font-style: normal;
 	/* THREE OF THE COMPOSITIONS TRACK THE SUBTITLE — the small-caps line a
 	   period title page sets under its title — and tracking is exactly what
@@ -1556,6 +1640,15 @@
 	writing-mode: vertical-rl;
 	transform: rotate(180deg);
 }
+/* Japanese and Korean read a spine top to bottom with their characters
+   upright — tategaki — so their rail is not turned to read upward as a Latin
+   one is (cover ideas #49). The rotated rail set 告白 lying on its side. */
+.cover-plate.over-art.cover-layout-rail .cover-type:is(.script-japanese, .script-korean) :is(.middle, .byline) {
+	transform: none;
+}
+.cover-plate.over-art.cover-layout-rail .cover-type:is(.script-japanese, .script-korean) .title {
+	text-orientation: upright;
+}
 .cover-plate.over-art.cover-layout-rail .cover-type .middle {
 	flex: 1;
 	min-height: 0;
@@ -1661,4 +1754,37 @@
 	.cover-type:not(.long-title) .title {
 		zoom: 1.25;
 	}
+}
+/* AND BELOW 56px, NOT EVEN THE TITLE. A list row's cover is 48px wide, where
+   the title sets at about five pixels — a grey smudge — and the row prints the
+   same title in full beside it. The painting alone reads as that book's cover;
+   a smudge over it reads as a broken one. */
+@container (max-width: 56px) {
+	.cover-type .middle {
+		visibility: hidden;
+	}
+}
+
+/* ═══ VERTICAL (`coverStyles.VERTICAL_TITLES`) ════════════════════════════════
+   A Japanese title set down the cover, as a Japanese book is lettered, on a
+   framed painting only. The words run top to bottom in one column (`nowrap`:
+   every title on the list is short enough to, which is why it is a list), the
+   byline and mark stay across the top and foot, and the edition line, rule and
+   subtitle sit under the column. The fit zoom is cancelled — it measures a
+   title's WIDTH, and a vertical one has none to speak of — so the column is
+   sized here, to stop well clear of the byline and the mark. Seven classes,
+   at the foot of the file, to outrank the fit rules above. */
+.cover-plate.over-art:not(.has-layout) .cover-type.vertical.script-japanese:not(.long-title) .middle {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.cover-plate.over-art:not(.has-layout) .cover-type.vertical.script-japanese:not(.long-title) .title {
+	zoom: 1;
+	writing-mode: vertical-rl;
+	white-space: nowrap;
+	font-size: 11cqw;
+	line-height: 1.1;
+	letter-spacing: 0.12em;
+	max-height: 66cqw;
 }

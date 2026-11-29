@@ -120,13 +120,20 @@ import {
 // `script-` class, no `lang` and no `dir`: an Arabic preview would have been
 // set in the Latin face and laid out left-to-right.
 import { coverPlateMarkup } from '../src/lib/coverCardMarkup.ts';
-import { coverTitle, editionOf } from '../src/lib/coverTitle.ts';
+import { coverSubtitle, coverTitle, editionOf, phrases } from '../src/lib/coverTitle.ts';
 import { scrimStrength } from '../src/lib/coverScrim.ts';
 import { groundLift } from '../src/lib/coverLift.ts';
 import { medallionFor } from '../src/lib/coverMedallions.ts';
 import { coverLayoutFor, inkDarkFor, layoutKey, typeTopFor } from '../src/lib/coverLayouts.ts';
 import { framedBar, groundBar } from '../src/lib/groundBars.ts';
-import { coverStyleFor, coverVolume, scriptOf, siteMarkFor, smallCapsFor } from '../src/lib/coverStyles.ts';
+import {
+	coverStyleFor,
+	coverVolume,
+	scriptOf,
+	siteMarkFor,
+	smallCapsFor,
+	verticalTitleFor
+} from '../src/lib/coverStyles.ts';
 import { eraOf } from '../src/lib/eras.ts';
 import { baseEdition } from '../src/lib/reading-schema.ts';
 
@@ -217,6 +224,15 @@ const HEIGHT = TWIN_HEIGHT;
 // ── The content ─────────────────────────────────────────────────────────────
 
 /** Author slug → the fields a cover needs of them, from the shared fixture. */
+// The author's name as each language writes it — the FIRST form, as the API's
+// `search_aliases.cover_name` reads it, so a card and its twin set one byline.
+const COVER_NAMES = JSON.parse(
+	readFileSync(resolve(CONTENT, '../../data/author_names/names.json'), 'utf8')
+);
+function coverName(slug, language) {
+	return COVER_NAMES[slug]?.[language.split('-')[0]]?.[0] ?? '';
+}
+
 function authors() {
 	const rows = JSON.parse(readFileSync(resolve(CONTENT, 'authors.json'), 'utf8'));
 	return new Map(
@@ -271,7 +287,7 @@ function needTwins() {
 				subtitle: fields.subtitle || '',
 				// The byline the cover sets (`BookCover`): the person a book is
 				// about when it names one, else its author.
-				author: fields.cover_byline || author.name,
+				author: fields.cover_byline || coverName(author.slug, language) || author.name,
 				// The card is set in the style the cover is set in — one table, read
 				// from the app's own module rather than restated here.
 				style: coverStyleFor(eraOf(author.birth_year), author.slug, fields.slug),
@@ -322,6 +338,8 @@ function needTwins() {
 		.map((b) => ({ ...b, dark: b.art && inkDarkFor(b.slug, b.layout) }))
 		// A title in small capitals — the component's call.
 		.map((b) => ({ ...b, caps: smallCapsFor(b.slug) }))
+		// A Japanese title set down the cover — the component's call.
+		.map((b) => ({ ...b, vertical: b.art && !b.layout && verticalTitleFor(b.slug, b.script) }))
 		.filter((b) => hasTwin(b.cover));
 }
 
@@ -720,7 +738,9 @@ html,body{margin:0}
 				book.medallion && !book.layout
 					? `data:image/webp;base64,${readFileSync(resolve(STATIC, book.medallion.replace(/^\//, ''))).toString('base64')}`
 					: null,
-			subtitle: book.subtitle,
+			subtitle: coverSubtitle(book.subtitle),
+			titleParts: phrases(editionOf(book.slug, book.title).words, book.language),
+			subtitleParts: phrases(coverSubtitle(book.subtitle), book.language),
 			style: book.style,
 			volume: book.volume,
 			script: book.script,
@@ -731,6 +751,7 @@ html,body{margin:0}
 			top: book.top,
 			dark: book.dark,
 			caps: book.caps,
+			vertical: book.vertical,
 			sitemark: book.sitemark
 		},
 		LOCKUP
@@ -912,6 +933,9 @@ function made(book, groundBytes) {
 		layout: layoutKey(book.layout, book.top, book.dark),
 		bar: book.bar,
 		caps: book.caps,
+		// Recorded only where it is set, so the 2,400 twins that are not
+		// vertical keep the entry they had.
+		...(book.vertical ? { vertical: true } : {}),
 		sitemark: book.sitemark
 	};
 }
@@ -1038,7 +1062,7 @@ async function main() {
 			continue;
 		}
 
-		browser ??= await chromium.launch();
+		browser ??= await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
 		page ??= await browser.newPage({
 			viewport: { width: WIDTH, height: HEIGHT },
 			deviceScaleFactor: 1

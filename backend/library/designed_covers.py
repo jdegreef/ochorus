@@ -622,9 +622,23 @@ DESIGNED_BY_SLUG: dict[str, str] = {
 #: ``prayer-the-pulse-of-life`` (their designed file IS the English twin path,
 #: ``/covers/<slug>.png``), ``the-inner-chamber`` (no croppable picture; its
 #: ground is a museum painting, which would change the book, not sharpen it),
-#: ``the-secret-of-guidance`` (568x852, effectively full size), and the ten
-#: young-reader covers, which are 600x800 already.
+#: ``the-secret-of-guidance`` (568x852, effectively full size).
+#:
+#: The nine English young-reader covers joined on 2026-11-29 (cover ideas #2
+#: and #23, approved by the founder): full-size, but an older generation, with
+#: an OCHORUS text wordmark where every other cover carries the lockup, while
+#: their own translations already wore the painting with live type and the
+#: edition ribbon. Their files stay frozen as the source of the crop.
 ENGLISH_ON_GROUND: frozenset[str] = frozenset({
+    "a-retrospect-children",
+    "a-retrospect-teens",
+    "amanda-smith-autobiography-children",
+    "amanda-smith-autobiography-teens",
+    "pilgrims-progress-children",
+    "pilgrims-progress-teens",
+    "talks-to-the-farmer-teens",
+    "the-life-of-trust-children",
+    "the-life-of-trust-teens",
     "clothed-with-strength-and-dignity",
     "feasting-at-the-table",
     "godliness",

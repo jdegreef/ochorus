@@ -52,6 +52,10 @@ export interface CoverCardBook {
 	script?: string | null;
 	/** The edition's language tag, for shaping. */
 	lang: string;
+	/** The title and subtitle cut where a line may break (`coverTitle.phrases`),
+	 *  joined with `<wbr>`; absent = one part. Japanese only, today. */
+	titleParts?: string[];
+	subtitleParts?: string[];
 	/** Is the ground a painting? A painting has no emblem beneath it to leave
 	 *  room for; a plate does. */
 	art: boolean;
@@ -68,6 +72,9 @@ export interface CoverCardBook {
 	dark?: boolean;
 	/** A title set in small capitals, from `coverStyles.smallCapsFor`. */
 	caps?: boolean;
+	/** A Japanese title set vertically, from `coverStyles.verticalTitleFor`.
+	 *  Framed painting only. */
+	vertical?: boolean;
 	/** The address set in place of the Ochorus mark (`coverStyles.siteMarkFor`);
 	 *  null for the mark. */
 	sitemark?: string | null;
@@ -86,7 +93,34 @@ export interface CoverCardBook {
 export const LONG_TITLE_CHARS = 48;
 
 export function isLongTitle(title: string): boolean {
-	return title.length > LONG_TITLE_CHARS;
+	return titleWidth(title) > LONG_TITLE_CHARS;
+}
+
+/**
+ * How wide a title sets, in Latin-letter widths: a full-width glyph — kana,
+ * Hangul, a Han character, a full-width bracket — counts two, everything else
+ * one. The size classes below were tuned by counting characters, which is a
+ * width only in a script whose letters are about one em-half wide; 神による癒やし
+ * is seven characters and as wide as fourteen Latin letters, so it was being
+ * set up as a SHORT title and broke onto a second line. Code points, not UTF-16
+ * units, so a surrogate pair is one glyph. No layout pass: both renderers must
+ * decide it identically from the string.
+ */
+export function titleWidth(title: string): number {
+	let n = 0;
+	for (const ch of title) {
+		const cp = ch.codePointAt(0) ?? 0;
+		n +=
+			(cp >= 0x1100 && cp <= 0x115f) || // Hangul Jamo initials
+			(cp >= 0x2e80 && cp <= 0xa4cf) || // CJK radicals … kana … Han … Yi
+			(cp >= 0xac00 && cp <= 0xd7a3) || // Hangul syllables
+			(cp >= 0xf900 && cp <= 0xfaff) || // CJK compatibility ideographs
+			(cp >= 0xff00 && cp <= 0xff60) || // full-width forms
+			(cp >= 0x20000 && cp <= 0x3fffd) // Han extensions
+				? 2
+				: 1;
+	}
+	return n;
 }
 
 /**
@@ -97,15 +131,20 @@ export function isLongTitle(title: string): boolean {
  * which left a one-word title like "Holiness" set as small as "The Saints'
  * Everlasting Rest" in a field of empty painting. The class scales the title
  * (`zoom` in `cover-type.css`, so the recipe's own size is what grows) on a
- * framed painting only. Counted in characters, like `isLongTitle`, so both
- * renderers decide it without a layout pass.
+ * framed painting only. Counted in Latin-letter widths (`titleWidth`), like
+ * `isLongTitle`, so both renderers decide it without a layout pass.
  */
 export function titleFit(title: string): 'fit-short' | 'fit-mid' | 'fit-roomy' | null {
-	const n = title.length;
+	const n = titleWidth(title);
 	return n <= 9 ? 'fit-short' : n <= 16 ? 'fit-mid' : n <= 24 ? 'fit-roomy' : null;
 }
 
 /** Escape text for an HTML attribute or a text node. */
+/** Parts escaped and joined with `<wbr>`, the component's `{#each}`. */
+function joinParts(parts: string[] | undefined, whole: string): string {
+	return (parts ?? [whole]).map(escapeHtml).join('<wbr>');
+}
+
 export function escapeHtml(value: string): string {
 	return value
 		.replace(/&/g, '&amp;')
@@ -137,6 +176,7 @@ export function coverTypeMarkup(book: CoverCardBook, lockup: string): string {
 	const fit = titleFit(book.title);
 	if (fit) classes.push(fit);
 	if (book.art && book.top) classes.push('type-top');
+	if (book.art && !book.layout && book.vertical) classes.push('vertical');
 	if (book.caps) classes.push('caps-small');
 	const lang = escapeHtml(book.lang);
 	// The byline takes NO `lang`, matching the component: an author's name is
@@ -158,12 +198,12 @@ export function coverTypeMarkup(book: CoverCardBook, lockup: string): string {
 					? `<div class="volume" lang="${lang}">${escapeHtml(book.volume)}</div>`
 					: ''
 		}
-		<div class="title" lang="${lang}" dir="auto">${escapeHtml(book.title)}</div>
+		<div class="title" lang="${lang}" dir="auto">${joinParts(book.titleParts, book.title)}</div>
 		${book.edition ? `<div class="edition" lang="${lang}" dir="auto">${escapeHtml(book.edition)}</div>` : ''}
 		<div class="rule"></div>
 		${
 			book.subtitle
-				? `<div class="subtitle" lang="${lang}" dir="auto">${escapeHtml(book.subtitle)}</div>`
+				? `<div class="subtitle" lang="${lang}" dir="auto">${joinParts(book.subtitleParts, book.subtitle)}</div>`
 				: ''
 		}
 	</div>
