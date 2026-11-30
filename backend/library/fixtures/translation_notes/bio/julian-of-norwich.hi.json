@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "julian-of-norwich",
+ "language": "hi",
+ "job_issue": 8877,
+ "references": [
+  {
+   "reference": "1 John 4:8",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Matthew 23:37",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  }
+ ]
+}
