@@ -1605,6 +1605,52 @@ CURATED_GROUND: dict[str, Artwork] = {
         "a beach at sunset. Inset: the Met's scan keeps a strip of frame.",
         inset=0.03,
     ),
+    # The Ochorus Ministries house series, whose grounds were crops of stock
+    # photographs (hands on a Bible, men and women at prayer, silhouettes at
+    # sunset). Founder yes, 2026-11-29 (cover idea #26), as one set: so the
+    # series still reads as a series, the five later volumes are 19th-century
+    # American landscape, and the first a Dutch pastoral for its shepherds.
+    # Each English edition already wore its ground with live type
+    # (ENGLISH_ON_GROUND); the designed files stay frozen, unworn.
+    "men-who-tended-the-flock-2": Artwork(
+        "cma", 142285, "Adriaen van de Velde", "Sleeping Shepherds", "1663",
+        "Pastors and shepherds of the church: a flock at rest under a tree in "
+        "the evening, and the shepherds who keep it resting with them. Replaces "
+        "a stock photograph of two shepherds driving a flock at sunset.",
+        focus=0.6,
+    ),
+    "men-and-women-who-gave-everything-2": Artwork(
+        "cma", 118042, "Eugène Boudin", "The Dock of Deauville", "1891",
+        "Missionaries, evangelists and Bible teachers who left home: tall ships "
+        "at the dock under a wide sky, rigged and ready to sail. Replaces a "
+        "stock photograph of hands on an open Bible.",
+    ),
+    "women-who-moved-heaven-2": Artwork(
+        "aic", 97291, "Sanford Robinson Gifford", "Kauterskill Clove, Catskill Mountains", "1880",
+        "Ten women of prayer: a deep mountain gorge filled with golden light, "
+        "as if from a sun just out of sight. Replaces a stock photograph of "
+        "women worshipping with hands raised.",
+    ),
+    "men-who-moved-heaven": Artwork(
+        "cma", 143771, "Jasper F. Cropsey", "Mount Washington, New Hampshire", "1870",
+        "Ten men of prayer: a mountain over still water in autumn, the kind of "
+        "high place men have gone up to pray. Replaces a stock photograph of "
+        "hands open over a Bible.",
+    ),
+    "men-of-prayer-2": Artwork(
+        "cma", 148960, "Jasper F. Cropsey", "Trees and a Stream on a Hillside", "1853",
+        "Fifteen voices on prayer: a hidden stream under tall trees, a quiet "
+        "place apart. Replaces a stock photograph of two men praying over a "
+        "Bible.",
+    ),
+    "rise-up-men-of-god-2": Artwork(
+        "aic", 185185, "Thomas Doughty", "Coming Squall (Nahant Beach with a Summer Shower)", "1835",
+        "A call to men to stand up: surf breaking on the beach and a small boat "
+        "holding its course as the squall comes in. Replaces a stock photograph "
+        "of four men with arms raised against a sunset. Inset: the scan keeps "
+        "a strip of frame.",
+        inset=0.03,
+    ),
     "prayer-the-pulse-of-life": Artwork(
         "met", 11113, "Winslow Homer", "Cannon Rock", "1895",
         "Water that does not stop moving, painted from a stretch of Maine coast "

@@ -630,7 +630,7 @@ class CuratedArtTests(TestCase):
             for slug, shared, keeps in (
                 ("waiting-on-god", True, False),        # CURATED
                 ("the-secret-of-guidance", True, True),  # DERIVED_GROUND
-                ("men-who-moved-heaven", True, False),  # ENGLISH_ON_GROUND
+                ("jesus-himself-2", True, False),       # ENGLISH_ON_GROUND
                 ("a-designed-work", True, True),        # CURATED_GROUND
                 ("a-work-in-no-tier-at-all", False, False),
             ):
@@ -746,10 +746,10 @@ class CuratedCoversSurviveForceTests(TestCase):
 
         from library.designed_covers import DERIVED_GROUND
 
-        slug = "men-who-moved-heaven"
+        slug = "jesus-himself-2"
         self.assertIn(slug, DERIVED_GROUND, "fixture assumes this slug is derived")
         Book.objects.create(
-            slug=slug, language="sw", title="Wanaume Walioisogeza Mbingu",
+            slug=slug, language="sw", title="Yesu Mwenyewe",
             author=self.author, cover_url=f"/covers/sw/{slug}.svg", cover_color="#634836",
         )
         out = StringIO()

@@ -391,42 +391,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     "lord-teach-us-to-pray-2": Ground(0.44, 0.84, 0.03, 2.50,
         source="d1a60e268eb163232e075407d5b3ca24ee2caf70b056dce1f02ad048117c6da0",
     ),
-    # A photograph of hands on an open Bible, a finger following the text. The
-    # title fills the upper third and the "Volume 2 …" subtitle ends by ~0.65;
-    # the words-free picture is the open page spread below it, taken past the
-    # Ochorus mark (erased) to the frame's foot so the spread is not a sliver.
-    # Two shepherds walking their flock through dust at sunset. The words-free
-    # band runs from under the "10 Mighty Christian Pastors" subtitle (~0.51)
-    # to the frame's foot (~0.935); the 0.09 inset crops inside the white
-    # hairline frame (x ~0.08 / ~0.92) instead of erasing it over pale sheep.
-    # The Ochorus lockup sits on the dust between the sheep, painted out.
-    "men-who-tended-the-flock-2": Ground(0.52, 0.93, 0.09, 1.10, sky=0.25, foot=0.05,
-        erase=(Erase(0.40, 0.82, 0.60, 0.90, "light"),),
-        source="e051d1a0e83eb33f8254ef9a68fbe79c2cc6f0ba3b271a0a10de15a77a5eb1b5",
-    ),
-    "men-and-women-who-gave-everything-2": Ground(0.62, 0.93, 0.08, 1.12, sky=0.22,
-        erase=(Erase(0.36, 0.82, 0.64, 0.935, "any", thin=False),),
-        source="40ae45aab2c1e92e509dc5b655d7ca07c53f42988a3a0907581f2e4591807bca",
-    ),
-    # Two men praying over an open Bible, from just under the subtitle (~0.485)
-    # to the frame's foot (~0.94), the subtitle's hairline rule (~0.53) erased; the 0.09 inset crops inside the
-    # hairline frame (x ~0.08 / ~0.92). The Ochorus mark sits on their hands
-    # and the page, painted out.
-    "men-of-prayer-2": Ground(0.49, 0.93, 0.09, 1.12, sky=0.12,
-        erase=(Erase(0.15, 0.515, 0.85, 0.55, "light"),
-               Erase(0.36, 0.82, 0.64, 0.935, "any", thin=False)),
-        source="3be5d85a8b6ab71b7b8d0d7d88a43e10d1d39dddbe52382c57eea5fa25db4ac1",
-    ),
-    # Hands open in prayer over a Bible on a dark table, from under the "10
-    # Mighty Christian Men of Prayer" subtitle (~0.558) to the frame's foot
-    # (~0.94); the 0.09 inset crops inside the white hairline frame (x ~0.08 /
-    # ~0.92). The Ochorus lockup sits on the Bible's edge and the lower hands,
-    # painted out. Near-black above the hands, so a heavier lift than the
-    # series' other covers.
-    "men-who-moved-heaven": Ground(0.57, 0.935, 0.09, 1.30, foot=0.05,
-        erase=(Erase(0.36, 0.82, 0.64, 0.935, "any", thin=False),),
-        source="46b871cd0fe570bf38f6f6fe628064d7643d5d5baee2f77777331c347fd4ab99",
-    ),
     # The stream, the path and the pilgrim resting on the bank, from under
     # "Progress" to above the wordmark, the rule and subtitle painted off the
     # white water. Bunyan's `band` shows only the middle ~44% of the ground, so
@@ -442,10 +406,6 @@ DERIVED_GROUND: dict[str, Ground] = {
         Erase(0.17, 0.620, 0.83, 0.660, "light"),
     ),
         source="5e38bc71fc780ffdba0c2c3ee3df4276c2f47e5f6f6d9323667005641a3df66a",
-    ),
-    "rise-up-men-of-god-2": Ground(0.46, 0.93, 0.08, 1.10, sky=0.20, foot=0.05,
-        erase=(Erase(0.37, 0.865, 0.63, 0.96, "any", thin=False),),
-        source="183c80450cd76f8c3522bdae6a8ca1490896ba71656cefbd645b741387237d31",
     ),
     # The whole stream between the title (~0.20) and the URL (~0.93), with the
     # "Walking by Faith" subtitle painted out of the water. The last recipe
@@ -547,14 +507,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     "the-unselfishness-of-god": Ground(0.44, 0.74, 0.09, 1.15, sky=0.15,
         erase=(Erase(0.15, 0.30, 0.85, 0.47),),
         source="da76ca7d2a047bac2463d0ab58af54f40d987ce0bf5127001d102d553f8f4078",
-    ),
-    # The title, byline and subtitle fill the top half over a darkened worship
-    # scene; the words-free picture is the band BELOW the subtitle (~0.58) and
-    # above the Ochorus wordmark at the foot (~0.88) — the praying women with
-    # hands raised. Indoor scene, so no sky extension.
-    "women-who-moved-heaven-2": Ground(0.59, 0.93, 0.10, 1.20,
-        erase=(Erase(0.36, 0.82, 0.64, 0.935, "any", thin=False),),
-        source="471f2e18290bd563bab4220c6664aea4adebbcc06e1c07749f9843ef805cad0f",
     ),
 }
 
