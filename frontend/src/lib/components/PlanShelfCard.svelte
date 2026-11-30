@@ -93,9 +93,14 @@
 		</p>
 		{#if dots}
 			<!-- The plan's days, drawn: a dot a day, the reader's done days filled.
-			     Decorative — the line above says the length in words. Where they
-			     draw they show the progress too, so the bar below gives way. -->
-			<span class="days" aria-hidden="true"
+			     The line above says the length in words, so until the plan is
+			     started they are decoration; once it is, they stand in for the bar
+			     below and carry its label. -->
+			<span
+				class="days"
+				role={started ? 'img' : undefined}
+				aria-label={started ? dayLabel : undefined}
+				aria-hidden={started ? undefined : 'true'}
 				>{#each { length: dots } as _, i (i)}<i class:on={doneSet.has(i + 1)}></i>{/each}</span
 			>
 		{/if}
