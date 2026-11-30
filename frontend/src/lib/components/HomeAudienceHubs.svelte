@@ -35,7 +35,8 @@
 				{@const fan = (covers[h.audience] ?? []).map(toBookTile)}
 				<a
 					href={localizeHref(h.href)}
-					class="door card-tint rounded-card border border-border p-5 {h.audience === 'teens' ? 'door-cool' : 'door-warm'}"
+					class="door card-tint rounded-card border border-border p-5"
+					data-audience={h.audience}
 					class:has-fan={fan.length}
 				>
 					{#if !fan.length}
@@ -75,11 +76,13 @@
 	/* Its own ground: a breath of the paper's warmth for the young readers,
 	   of the accent's cool for the teens. Mixed into the surface, so dark
 	   mode gets the same idea at night. */
-	.door-warm {
-		background: color-mix(in srgb, var(--gold) 14%, var(--surface));
+	/* Each door on its audience's own soft colour (app.css --audience-*), so
+	   the door, the hub it opens and the ribbons on its books agree. */
+	.door[data-audience='young_readers'] {
+		background: var(--audience-children-soft);
 	}
-	.door-cool {
-		background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+	.door[data-audience='teens'] {
+		background: var(--audience-teens-soft);
 	}
 	.door-fan {
 		display: block;

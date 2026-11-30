@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { firstSentence } from '$lib/firstSentence';
 	import type { PlanSummary } from '$lib/library-public';
 	import { assetSrcset, assetUrl } from '$lib/assetUrl';
 	import { hydrateSrc } from '$lib/hydrateSrc';
@@ -48,18 +49,15 @@
 	/** A row of dots holds a month; a longer plan says its length in words only. */
 	const DOTS_MAX = 40;
 	const dots = $derived(home && plan.day_count <= DOTS_MAX ? plan.day_count : 0);
-	const doneSet = $derived(new Set(planProgress.doneDays(plan.slug)));
-	/** The description up to the end of its first sentence where that is short
-	 *  enough to stand alone, else the whole (clamped to two lines). */
-	const blurb = $derived.by(() => {
-		if (!home) return plan.description;
-		const m = /^.{20,150}?[.!?。！？।](?=\s|$)/su.exec(plan.description);
-		return m ? m[0] : plan.description;
-	});
+	const doneDays = $derived(planProgress.doneDays(plan.slug));
+	const doneSet = $derived(new Set(doneDays));
+	/** The description up to the end of its first sentence (`firstSentence`),
+	 *  rather than an ellipsis at the two-line clamp. */
+	const blurb = $derived(home ? firstSentence(plan.description, 150) : plan.description);
 	// The plan's curated accent: the hue of a cover with no colour of its own,
 	// and of the emblem standing in for a plan with no covers.
 	const meta = $derived(planMeta(plan.slug));
-	const done = $derived(planProgress.doneDays(plan.slug).length);
+	const done = $derived(doneDays.length);
 	const started = $derived(planProgress.isStarted(plan.slug));
 	/** Rounded minutes of reading in an average day of the plan. */
 	const perDay = $derived(planMinutesPerDay(plan));
@@ -95,14 +93,14 @@
 		</p>
 		{#if dots}
 			<!-- The plan's days, drawn: a dot a day, the reader's done days filled.
-			     Decorative — the line above says the length in words, and a
-			     started plan's bar below says the progress. -->
+			     Decorative — the line above says the length in words. Where they
+			     draw they show the progress too, so the bar below gives way. -->
 			<span class="days" aria-hidden="true"
 				>{#each { length: dots } as _, i (i)}<i class:on={doneSet.has(i + 1)}></i>{/each}</span
 			>
 		{/if}
 		<p class="mt-1.5 line-clamp-2 text-small text-muted">{blurb}</p>
-		{#if started && !home}
+		{#if started && !dots}
 			<!-- Pushed to the foot, so started plans' bars line up across a row. -->
 			<div class="mt-auto pt-2.5">
 				<ProgressBar percent={(done / plan.day_count) * 100} label={dayLabel} />
