@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "christmas-evans",
+ "language": "ja",
+ "job_issue": 10023,
+ "references": [
+  {
+   "reference": "Revelation 1:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Timothy 6:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  }
+ ]
+}
