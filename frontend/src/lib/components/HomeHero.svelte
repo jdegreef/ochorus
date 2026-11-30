@@ -11,6 +11,15 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { feastDay, liturgicalSeason, SEASON_COLOUR, seasonLabelKey } from '$lib/liturgical';
 	import { churchCalendar } from '$lib/churchCalendar.svelte';
+	import {
+		feastVerse,
+		HOLY_DAY_VERSE,
+		holyDay,
+		holyDayTitleKey,
+		isQuietDay,
+		type FeastVerseText
+	} from '$lib/holyDays';
+	import PentecostTongues from '$lib/components/PentecostTongues.svelte';
 	import { artCredit, SEASON_ART, type ArtCredit } from '$lib/heroArt';
 	import { dayPart } from '$lib/greeting';
 	import { prayerHour } from '$lib/prayerHours';
@@ -91,6 +100,29 @@
 	const seasonArt = $derived(SEASON_ART[season]);
 	const feast = $derived(feastDay(now, tradition));
 	const hour = $derived(prayerHour(now.getHours()));
+
+	// A holy day ($lib/holyDays) puts its own words where the greeting was,
+	// with the day's verse from the reader's Bible, loaded on the day only.
+	// Good Friday and Holy Saturday are quiet: the band loses its colour.
+	// Christmas Eve and New Year's Eve, from the late afternoon, are lit by
+	// one candle.
+	const holy = $derived(holyDay(now, tradition, getLang()));
+	const quiet = $derived(isQuietDay(holy));
+	const candlelit = $derived(holy === 'christmasEve' || holy === 'newYearsEve');
+	let verse = $state<FeastVerseText | null>(null);
+	$effect(() => {
+		const key = holy ? HOLY_DAY_VERSE[holy] : null;
+		const lang = getLang();
+		verse = null;
+		if (!key) return;
+		let live = true;
+		void feastVerse(lang, key).then((v) => {
+			if (live) verse = v;
+		});
+		return () => {
+			live = false;
+		};
+	});
 
 	// The current book's painting washes the band; a plate, or a painting that
 	// failed to load, leaves it to the season's.
@@ -179,7 +211,7 @@
 	});
 </script>
 
-<section class="home-hero" class:offscreen class:pale bind:this={hero}>
+<section class="home-hero" class:offscreen class:pale class:quiet class:candlelit bind:this={hero}>
 	<!-- The painting twice: blurred and scaled as the band's colour (a 600px
 	     ground stretched to the page width only reads as a smear), and whole,
 	     sharp and framed beside the greeting, where it is seen at its own size.
@@ -198,6 +230,7 @@
 	{/if}
 	<div class="home-hero-scrim" style:--sky="var(--sky-{hour})"></div>
 	<div class="home-hero-grain"></div>
+	{#if candlelit}<div class="home-hero-candle" aria-hidden="true"></div>{/if}
 	{#if feast}<HeroFeast {feast} />{/if}
 	<HeroSky {now} {feast} />
 	<div class="page-col relative flex items-end justify-between gap-8 px-5 pb-8 pt-9 sm:pb-9 sm:pt-11">
@@ -212,7 +245,20 @@
 					></span
 				>
 			</p>
-			<h1 class="text-display home-hero-ink">{greeting}</h1>
+			{#if holy}
+				<h1 class="text-display home-hero-ink">{t(holyDayTitleKey(holy, tradition))}</h1>
+				{#if holy === 'easter'}
+					<p class="home-hero-ink mt-1 font-display text-h3">{t('holyDay.easterReply')}</p>
+				{/if}
+				{#if verse}
+					<blockquote class="home-hero-verse mt-3 max-w-xl">
+						<p class="home-hero-ink font-display text-body" dir="auto">{verse.text}</p>
+						<footer class="home-hero-sub mt-1 text-small" dir="auto">{verse.book} {verse.passage}</footer>
+					</blockquote>
+				{/if}
+			{:else}
+				<h1 class="text-display home-hero-ink">{greeting}</h1>
+			{/if}
 			<div class="mt-4"><Fleuron {drawIn} /></div>
 			{#if current}
 				<div class="home-hero-resume mt-6">
@@ -269,6 +315,7 @@
 			</span>
 		{/if}
 	</div>
+	{#if holy === 'pentecost'}<PentecostTongues />{/if}
 </section>
 
 <style>
@@ -428,6 +475,32 @@
 	}
 	.home-hero-meter :global(.fill) {
 		background: var(--hero-gilt);
+	}
+	/* Good Friday and Holy Saturday: the band and its painting lose their
+	   colour, and the sky's wash with them. */
+	.home-hero.quiet .home-hero-wash,
+	.home-hero.quiet .home-hero-plate {
+		filter: grayscale(0.9);
+	}
+	.home-hero.quiet .home-hero-scrim {
+		--sky: transparent;
+	}
+	/* Christmas Eve and New Year's Eve: one candle's warmth low on the band. */
+	.home-hero-candle {
+		position: absolute;
+		inset: 0;
+		pointer-events: none;
+		background: radial-gradient(
+			ellipse 40% 70% at 78% 100%,
+			color-mix(in srgb, var(--hero-gilt) 38%, transparent) 0%,
+			transparent 70%
+		);
+	}
+	/* The day's verse: a gilt rule before it, as on the mat. */
+	.home-hero-verse {
+		margin: 0;
+		padding-inline-start: 0.9rem;
+		border-inline-start: 2px solid var(--hero-gilt);
 	}
 	.home-hero-ink {
 		color: var(--hero-ink);
