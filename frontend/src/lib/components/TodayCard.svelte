@@ -268,7 +268,7 @@
 		display: block;
 		margin-block: 0.5rem 0.4rem;
 		color: var(--ornament);
-		font-size: 0.6rem;
+		font-size: var(--fs-micro);
 		line-height: 1;
 	}
 	/* The verse is read, not scanned: the display face, book weight, a size
@@ -306,13 +306,13 @@
 		height: auto;
 	}
 	.tile :global(.pic.face) {
-		border-radius: 9999px;
+		border-radius: var(--radius-pill);
 		object-fit: cover;
 	}
 	.pic.bible {
 		display: grid;
 		place-items: center;
-		border-radius: 9999px;
+		border-radius: var(--radius-pill);
 		background: color-mix(in srgb, var(--color-accent) 10%, transparent);
 		color: var(--color-accent);
 	}
