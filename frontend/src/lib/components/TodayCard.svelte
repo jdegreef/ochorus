@@ -293,8 +293,9 @@
 		align-items: center;
 		gap: 0.875rem;
 	}
+	/* No display here: a flex item is a block already, and Portrait's initials
+	   fallback keeps its own flex centring. */
 	.tile :global(.pic) {
-		display: block;
 		flex: none;
 		width: 3.25rem;
 		height: 3.25rem;
