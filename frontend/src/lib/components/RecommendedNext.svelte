@@ -7,6 +7,7 @@
 	import { getLang } from '$lib/lang.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/paraglide/runtime';
+	import { isImprint } from '$lib/originals';
 	import BookCard from './BookCard.svelte';
 	import SectionHeader from '$lib/components/SectionHeader.svelte';
 
@@ -58,7 +59,10 @@
 			const b = bySlug.get(slug);
 			if (!b) continue;
 			for (const tp of b.topics) topicAffinity.add(tp.slug);
-			authorAffinity.add(b.author.slug);
+			// A house imprint is a byline, not a writer: it spans a theology
+			// book and a children's fantasy series, so reading one says nothing
+			// about wanting the other.
+			if (!isImprint(b.author)) authorAffinity.add(b.author.slug);
 		}
 		if (!topicAffinity.size && !authorAffinity.size && !favAuthors.size) return [];
 

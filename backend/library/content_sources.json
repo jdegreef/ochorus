@@ -31,6 +31,7 @@
     "library/curated_art.py",
     "library/alternate_titles.py",
     "library/book_ages.py",
+    "library/book_kinds.py",
     "library/scripture.py",
     "library/scripture_graph.py",
     "library/bible_crossrefs.py",
