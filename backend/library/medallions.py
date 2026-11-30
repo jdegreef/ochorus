@@ -36,7 +36,7 @@ class Medallion(NamedTuple):
 MEDALLIONS: dict[str, Medallion] = {
     "amy-carmichael-a-life": Medallion("amy-carmichael", 0.60, 0.46, 0.38),
     "c-t-studd-a-life": Medallion("c-t-studd", 0.48, 0.13, 0.22),
-    "david-livingstone-a-life": Medallion("david-livingstone", 0.61, 0.25, 0.30),
+    "david-livingstone-a-life": Medallion("david-livingstone", 0.52, 0.30, 0.44),
     "george-muller-of-bristol": Medallion("george-muller", 0.55, 0.43, 0.48),
     "john-hyde-a-life": Medallion("john-hyde", 0.50, 0.47, 0.86),
     "mary-slessor-a-life": Medallion("mary-slessor", 0.50, 0.27, 0.44),
