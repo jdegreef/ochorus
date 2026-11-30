@@ -181,7 +181,11 @@ export const COVER_SCRIPTS = [
 	// the fontsource subset names, as for the three above.
 	'japanese',
 	'korean',
-	'ethiopic'
+	'ethiopic',
+	// Simplified Chinese takes the same three corrections as Japanese: no
+	// italic, no tracking, and a title that wraps between phrases, not mid-word,
+	// as Japanese does. Its face is Noto Serif SC (`fonts-zh.css`).
+	'chinese'
 ] as const;
 
 /**
@@ -229,7 +233,7 @@ export type CoverScript = (typeof COVER_SCRIPTS)[number];
  *
  * Absent scripts are Latin's case, deliberately: Latn is what the recipes are
  * already written in and needs no entry, and a script with no entry — Hebrew,
- * Ge'ez, Han — is set exactly as it is today rather than corrected by numbers
+ * Thai, Georgian — is set exactly as it is today rather than corrected by numbers
  * measured against a font nobody chose for it. That is the same shape as
  * `coverStyleFor` dressing an author it has never heard of.
  */
@@ -239,7 +243,8 @@ const SCRIPT_SUBTAG: Record<string, CoverScript> = {
 	Cyrl: 'cyrillic',
 	Jpan: 'japanese',
 	Kore: 'korean',
-	Ethi: 'ethiopic'
+	Ethi: 'ethiopic',
+	Hans: 'chinese'
 };
 
 /**

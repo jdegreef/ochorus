@@ -393,7 +393,7 @@ describe('cover scripts', () => {
 				subsets.has('latin'),
 				`--cover-face-${style} leads with ${first}, which ships no latin subset`
 			).toBe(true);
-			for (const script of ['arabic', 'devanagari', 'japanese', 'korean', 'ethiopic']) {
+			for (const script of ['arabic', 'devanagari', 'japanese', 'korean', 'ethiopic', 'chinese']) {
 				expect(
 					subsets.has(script),
 					`--cover-face-${style} leads with ${first}, a ${script} face — an English ` +
@@ -462,7 +462,7 @@ describe('cover scripts', () => {
 		// the browser obliges by slanting the upright, which is a synthesis
 		// nobody drew. Cyrillic is absent on purpose: both its faces ship a real
 		// italic.
-		for (const script of ['arabic', 'devanagari', 'japanese', 'korean', 'ethiopic']) {
+		for (const script of ['arabic', 'devanagari', 'japanese', 'korean', 'ethiopic', 'chinese']) {
 			expect(
 				COVER_CSS,
 				`.script-${script} .subtitle still asks for an italic that does not exist`
