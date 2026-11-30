@@ -1,0 +1,146 @@
+{
+ "kind": "sermon",
+ "slug": "faith",
+ "language": "vi",
+ "job_issue": 10232,
+ "references": [
+  {
+   "reference": "Hebrews 11:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Leviticus 2:13",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 11:6a",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Genesis 4:4b-5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "1 Peter 3:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 10:14b-15a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 5:39",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Peter 3:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 11:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 11:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 11:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 11:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 11:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 11:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 11:17a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 11:26",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 11:20a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 11:21a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 11:22a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 11:29",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 11:30a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 11:31a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 11:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "1 Samuel 26:21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 3:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "1 John 1:8",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "James 2:14",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 5:31",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ezekiel 33:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  }
+ ]
+}
