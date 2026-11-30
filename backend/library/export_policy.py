@@ -793,6 +793,18 @@ EXPORT_PILOT = frozenset({
     ("lamentations", "zh"),
     ("ezekiel", "zh"),
     ("daniel", "zh"),
+    ("hosea", "zh"),
+    ("joel", "zh"),
+    ("amos", "zh"),
+    ("obadiah", "zh"),
+    ("jonah", "zh"),
+    ("micah", "zh"),
+    ("nahum", "zh"),
+    ("habakkuk", "zh"),
+    ("zephaniah", "zh"),
+    ("haggai", "zh"),
+    ("zechariah", "zh"),
+    ("malachi", "zh"),
 })
 
 
