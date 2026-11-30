@@ -72,6 +72,11 @@ export interface HomeShelves {
 	/** The logged-out home's Discover shelf, right under the hero: `featured`'s
 	 *  pick with the hero's books left out and its authors avoided. */
 	discover: CoverBook[];
+	/** "A book for this week" (homepage beauty #18): one painted full text
+	 *  with a selling line of its own (`hook`), the same all week, leading the
+	 *  Discover row. Optional: a language whose books carry no hook has none,
+	 *  and the row stands alone. */
+	weekBook?: { book: CoverBook; hook: string };
 	authors: AuthorTileData[];
 	topics: TopicCount[];
 	/** The library's totals in this language — /about's stats band reads them. */
@@ -103,6 +108,8 @@ export interface HomeShelves {
 	 *  snapshot has none, and the row hides. */
 	seasons?: Partial<Record<ShelfSeason, CoverBook[]>>;
 }
+
+
 
 /** A sermon row's fields — no topics, no dates: the row needs only these. */
 export type SermonTile = Pick<
@@ -275,13 +282,15 @@ export function deriveHomeShelves(
 	// only, filtered BEFORE `pickByDay`, so the six still favour six authors.
 	const pickSix = (pool: BookSummary[], avoid: string[] = []) =>
 		pickByDay(pool, 6, day, (b) => b.author.slug, avoid).map(toCoverBook);
+	const discover = pickSix(discoverPool(painted, hero), hero.map((b) => b.author.slug));
 	return {
 		hero: hero.map(toCoverFace),
 		// The classics on the dashboard's shelf too, as on the logged-out one (#12).
 		featured: pickSix(discoverPool(painted, [])),
 		// Under the hero: none of the books it fans out, and other writers
 		// first, so the first two blocks of the page never repeat each other.
-		discover: pickSix(discoverPool(painted, hero), hero.map((b) => b.author.slug)),
+		discover,
+		weekBook: weekBook(painted, [...hero, ...discover].map((b) => b.slug), day),
 		// Most-published first (name breaks ties, so the cap is stable across
 		// builds) — if only eight authors fit, they should be the substantial ones.
 		authors: authors
@@ -311,6 +320,21 @@ export function deriveHomeShelves(
 	};
 }
 
+/** The week's book: of the painted full texts with a hook (not a young-
+ *  reader edition, not one the hero or the row already shows), one chosen by
+ *  the week number, so every deploy in a week leads with the same book. */
+export function weekBook(
+	painted: BookSummary[],
+	shown: string[],
+	day: number
+): HomeShelves['weekBook'] {
+	const pool = painted
+		.filter((b) => b.hook?.trim() && !editionKind(b.slug) && !shown.includes(b.slug))
+		.sort((a, b) => a.slug.localeCompare(b.slug));
+	if (!pool.length) return undefined;
+	const b = pool[Math.floor(day / 7) % pool.length];
+	return { book: toCoverBook(b), hook: b.hook!.trim() };
+}
 /** The hero's three: the curated classics this language has, in their places,
  *  each missing one filled by another painted full-text book (never a
  *  young-reader edition) — by an author the fan does not have yet where it
