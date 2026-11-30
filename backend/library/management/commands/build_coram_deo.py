@@ -6,8 +6,9 @@ Introduction, twenty-seven chapters in five parts (Foundations, Walking with
 God, Becoming Like Christ, Living as God's People, Living for God's Purposes), a
 Conclusion, an appendix on unity in essentials and a glossary. Every chapter opens with a
 key Scripture, teaches from the Bible, tells the story of one man or woman of
-God in depth, and ends with "Questions for reflection" and "A step for this
-week".
+God in depth, and ends with "A step for this week"; its "Questions for
+reflection" are the answered ``NN.questions.json``, shown once as the reader's
+expandable list, not repeated in the body.
 
 Scripture is quoted from the Open Word Bible (OWB), Balanced level, with the
 reader setting that capitalises pronouns for God — the house style of the other
@@ -48,7 +49,7 @@ APPENDICES = 1
 #: The glossary after the appendix: plain-language help for a newcomer.
 GLOSSARY = 1
 #: How every chapter (and the Conclusion) ends; a chapter missing one is a broken page.
-REQUIRED = ("Questions for reflection", "A step for this week")
+REQUIRED = ("A step for this week",)
 
 ATTRIBUTION = (
     "© James DeGreef and Ochorus. An Ochorus Original, free to read and share. "
@@ -156,11 +157,11 @@ def manuscript() -> tuple[str, dict[str, list]]:
     questions: dict[str, list] = {}
     for order, f in enumerate(files, start=1):
         qa = json.loads(f.with_suffix(".questions.json").read_text())
-        if not (2 <= len(qa) <= 5) or any(
+        if not (3 <= len(qa) <= 7) or any(
             set(item) != {"question", "answer"} or not all(str(v).strip() for v in item.values())
             for item in qa
         ):
-            raise CommandError(f"{f.stem}.questions.json: 2–5 {{question, answer}} pairs, none blank.")
+            raise CommandError(f"{f.stem}.questions.json: 3–7 {{question, answer}} pairs, none blank.")
         questions[str(order)] = qa
     return "\n\n".join(f.read_text() for f in files), questions
 

@@ -43,6 +43,8 @@ async function signIn(beforeInit?: () => Promise<void>) {
 	theme.init();
 	await beforeInit?.();
 	const { auth } = await import('./auth.svelte');
+	// The session the client restores is the one localStorage holds.
+	localStorage.setItem('sb-test-auth-token', JSON.stringify({ refresh_token: 'r', user: session.user }));
 	await auth.init();
 	return theme;
 }
