@@ -28,6 +28,7 @@ from . import languages as languages_module
 from .contemporize import MODERN_LANGUAGE
 from .export_policy import EXPORT_EDITIONS, is_exportable
 from .http_cache import (
+    DETAIL_RESPONSE_CACHE,
     PublicContentCacheMixin,
     _if_none_match,
     content_etag,
@@ -362,6 +363,12 @@ class BookListView(PublicContentCacheMixin, generics.ListAPIView):
 
 class BookDetailView(PublicContentCacheMixin, generics.RetrieveAPIView):
     serializer_class = BookDetailSerializer
+    # 0.5-1 s of the one worker per uncached read (2026-11-30), and asked for
+    # by the book page, the Today card and the season calendar, and by the web
+    # build for every edition. The body is a pure function of the URL and the
+    # content. Its own alias: an entry per edition would cull the lists.
+    response_cache = True
+    response_cache_alias = DETAIL_RESPONSE_CACHE
 
     def get_object(self):
         return get_object_or_404(

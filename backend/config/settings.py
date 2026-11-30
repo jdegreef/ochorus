@@ -543,6 +543,23 @@ CACHES = {
         "TIMEOUT": 7 * 24 * 3600,
         "OPTIONS": {"MAX_ENTRIES": 3000},
     },
+    # Per-item bodies (``response_cache_alias = DETAIL_RESPONSE_CACHE``): one
+    # book detail per edition, ~17 KB each, so ~10,000 entries and ~200 MB at
+    # most. Apart from "responses" so a crawl over every edition culls only
+    # other details, never the lists.
+    "responses_detail": {
+        "BACKEND": (
+            "django.core.cache.backends.dummy.DummyCache"
+            if _TESTING
+            else "django.core.cache.backends.filebased.FileBasedCache"
+        ),
+        "LOCATION": os.getenv(
+            "DETAIL_RESPONSE_CACHE_DIR",
+            os.path.join(tempfile.gettempdir(), "ochorus-detail-cache"),
+        ),
+        "TIMEOUT": 7 * 24 * 3600,
+        "OPTIONS": {"MAX_ENTRIES": 15000},
+    },
     # The admin's own memo (library.admin_cache): the dashboard stats, the
     # content audit's full-library scan and the GitHub job-queue reads. On disk
     # rather than in "default" because the one gunicorn worker recycles every

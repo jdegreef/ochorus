@@ -40,7 +40,7 @@ from .jobs import GITHUB_API, get_all, github_headers
 
 #: The train's cron (deploy-train.yml): minute 5 of these UTC hours. Kept here
 #: by hand; ``tests_admin_ops`` reads the workflow and fails if they drift.
-TRAIN_HOURS_UTC = (3, 15, 21)
+TRAIN_HOURS_UTC = (6, 13, 21)
 TRAIN_MINUTE = 5
 TRAIN_WORKFLOW = "deploy-train.yml"
 #: The one check branch protection requires on main.

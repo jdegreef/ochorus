@@ -30,6 +30,7 @@ import { adventStart, christmasDay, dayNumber, januaryChristmas, paschaDay, type
 import { chapterPath } from './editionHref';
 import { ApiError } from './api';
 import { getBookExact, listSermonPicks } from './library-public';
+import { readTodaySnapshot, type SnapshotShelf } from './todaySnapshot';
 
 export type CalendarSeason = 'advent' | 'lent';
 
@@ -343,7 +344,45 @@ export interface Calendar {
  *  /today ask for the same one, and a day turning over reuses it. */
 const shelves = new Map<string, Promise<Shelf>>();
 
-async function fetchShelf(lang: string, books: string[]): Promise<Shelf> {
+/** The sermon slugs a season's doors read. */
+const doorSermons = (entries: readonly CalendarEntry[]): Set<string> =>
+	new Set(entries.flatMap((e) => [e.reading, e.alt].flatMap((r) => (r?.kind === 'sermon' ? [r.slug] : []))));
+
+/** A stored shelf ($lib/todaySnapshot) as `resolveDoors` reads it. */
+export const shelfFrom = (s: SnapshotShelf): Shelf => ({
+	sermons: new Map(s.sermons.map((x) => [x.slug, x])),
+	books: new Map(s.books.map((b) => [b.slug, b]))
+});
+
+/** A season's shelf in `lang` as the build stores it: only the sermons and
+ *  chapter titles its doors read. Null for a season with no doors; throws
+ *  when a book could not be fetched, so a build never stores a partial one. */
+export async function snapshotShelf(lang: string, season: CalendarSeason): Promise<SnapshotShelf | null> {
+	const entries = SEASON_DOORS[season];
+	if (!entries.length) return null;
+	const shelf = await liveShelf(lang, doorBooks(entries));
+	if (shelf.partial) throw new Error(`season shelf ${season}/${lang}: a book fetch failed`);
+	const wanted = doorSermons(entries);
+	return {
+		sermons: [...shelf.sermons.entries()]
+			.filter(([slug]) => wanted.has(slug))
+			.map(([slug, s]) => ({ slug, title: s.title, scripture_ref: s.scripture_ref })),
+		books: [...shelf.books.entries()].map(([slug, b]) => ({
+			slug,
+			title: b.title,
+			...(b.has_modern_edition ? { has_modern_edition: true } : {}),
+			chapters: b.chapters.map((c) => ({ order: c.order, title: c.title }))
+		}))
+	};
+}
+
+/** The build's stored shelf when there is one, else the live API's. */
+async function fetchShelf(lang: string, season: CalendarSeason, books: string[]): Promise<Shelf> {
+	const stored = (await readTodaySnapshot(lang))?.seasons?.[season];
+	return stored ? shelfFrom(stored) : liveShelf(lang, books);
+}
+
+async function liveShelf(lang: string, books: string[]): Promise<Shelf> {
 	let partial = false;
 	const [sermons, editions] = await Promise.all([
 		// The slim pick rows carry all a door reads (slug, language, title,
@@ -387,7 +426,7 @@ export async function loadCalendar(
 	const key = `${w.season}-${w.year}-${lang}`;
 	let shelf = shelves.get(key);
 	if (!shelf) {
-		shelf = fetchShelf(lang, doorBooks(entries));
+		shelf = fetchShelf(lang, w.season, doorBooks(entries));
 		shelves.set(key, shelf);
 	}
 	let got: Shelf;

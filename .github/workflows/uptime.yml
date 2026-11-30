@@ -8,6 +8,12 @@ name: Uptime
 # only when the failing set changes, and closes it when every check passes.
 # GitHub emails the repo's watchers on a new issue, which is the alert.
 #
+# Slow is tracked apart from down: a check that answers correctly but slower
+# than UPTIME_SLOW_SECONDS (default 3) on all three tries opens its own `slow`
+# issue the same way. On 2026-11-30 every check here passed while readers
+# waited seconds per page; a slow day now shows up the same morning. The book
+# record probe is the API's heaviest common read.
+#
 # Targets are overridable with repository variables, so moving the API to
 # api.ochorus.com (DEPLOYMENT.md) needs no code change:
 #   UPTIME_SITE_URL   default https://ochorus.com/
@@ -32,6 +38,7 @@ jobs:
     env:
       SITE: ${{ vars.UPTIME_SITE_URL || 'https://ochorus.com/' }}
       API: ${{ vars.UPTIME_API_URL || 'https://ochorus-api.onrender.com/api/health/' }}
+      SLOW: ${{ vars.UPTIME_SLOW_SECONDS || '3' }}
     steps:
       - name: Probe
         id: probe
@@ -43,26 +50,36 @@ jobs:
             "Home page|${SITE}|Ochorus"
             "Books shelf|${SITE%/}/books/|Ochorus"
             "API health (database reachable)|${API}|\"status\":\"ok\""
+            "API book record|${API%/api/health/}/api/library/books/genesis/?language=en|\"slug\":\"genesis\""
           )
-          failed=()
+          failed=(); slow=()
           for c in "${checks[@]}"; do
             IFS='|' read -r name url want <<<"$c"
-            ok=""
+            ok=""; fast=""
             for attempt in 1 2 3; do
               body=$(curl -sS -L --max-time 20 -A 'ochorus-uptime/1.0' \
                 -w '\n%{http_code} %{time_total}' "$url" 2>&1) || true
               meta=$(tail -n1 <<<"$body"); code=${meta%% *}; secs=${meta##* }
               if [[ "$code" == 200 ]] && grep -qF -- "$want" <<<"$body"; then
-                echo "ok   $name ($code, ${secs}s)"; ok=1; break
+                ok=1
+                if awk -v s="$secs" -v lim="$SLOW" 'BEGIN { exit !(s <= lim) }'; then
+                  echo "ok   $name ($code, ${secs}s)"; fast=1; break
+                fi
+                echo "slow $name attempt $attempt (${secs}s > ${SLOW}s)"
+              else
+                echo "fail $name attempt $attempt ($code)"; ok=""
               fi
-              echo "fail $name attempt $attempt ($code)"
               [[ $attempt -lt 3 ]] && sleep 25
             done
-            [[ -z "$ok" ]] && failed+=("$name — $url (last status $code)")
+            if [[ -z "$ok" ]]; then failed+=("$name — $url (last status $code)")
+            elif [[ -z "$fast" ]]; then slow+=("$name — $url (last ${secs}s, limit ${SLOW}s)"); fi
           done
           {
             echo 'failed<<EOF'
             printf '%s\n' "${failed[@]}"
+            echo 'EOF'
+            echo 'slow<<EOF'
+            printf '%s\n' "${slow[@]}"
             echo 'EOF'
           } >> "$GITHUB_OUTPUT"
 
@@ -94,5 +111,38 @@ jobs:
             exit 1
           elif [[ -n "$open" ]]; then
             gh issue comment "$open" --body "All checks passing again at $now ([run]($RUN))."
+            gh issue close "$open" --reason completed
+          fi
+
+      - name: Open, update or close the slow issue
+        # Runs even when the down step failed the job: slow and down are
+        # tracked apart, and a check that is down is not also called slow.
+        if: always()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          SLOWS: ${{ steps.probe.outputs.slow }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          now="$(date -u '+%Y-%m-%d %H:%M UTC')"
+          open=$(gh issue list --label slow --state open --json number --jq '.[0].number // empty')
+          if [[ -n "${SLOWS//[$'\n ']/}" ]]; then
+            list=$(sed '/^$/d; s/^/- /' <<<"$SLOWS")
+            names=$(sed '/^$/d; s/ — .*//' <<<"$SLOWS" | paste -sd, - | sed 's/,/, /g')
+            if [[ -z "$open" ]]; then
+              gh label create slow --color FBCA04 --description 'Site or API answering slowly (uptime.yml)' --force >/dev/null
+              gh issue create --label slow --title "Site slow: $names" \
+                --body "$(printf '**Slow since %s** ([run](%s))\n\n%s\n\nEach check answered correctly but slower than the limit on all three tries. This closes itself when every check is fast again.' "$now" "$RUN" "$list")"
+            else
+              last=$(gh issue view "$open" --json body,comments --jq '(.comments | last | .body) // .body')
+              if ! grep -qF -- "$list" <<<"$last"; then
+                gh issue comment "$open" --body "$(printf 'Still slow at %s ([run](%s)):\n\n%s' "$now" "$RUN" "$list")"
+              fi
+            fi
+            echo "::warning::checks slow: $names"
+          elif [[ -n "$open" ]]; then
+            gh issue comment "$open" --body "All checks fast again at $now ([run]($RUN))."
             gh issue close "$open" --reason completed
           fi
