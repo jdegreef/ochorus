@@ -102,6 +102,41 @@ export interface HomeShelves {
 	 *  ($lib/seasonShelf); the browser shows today's. Optional: an older
 	 *  snapshot has none, and the row hides. */
 	seasons?: Partial<Record<ShelfSeason, CoverBook[]>>;
+	/** Three covers for each young-reader hub's door on the home page
+	 *  (`HomeAudienceHubs`, homepage beauty #6): the curated `HUB_COVER_SLUGS`
+	 *  this language has, filled from its other painted editions for that
+	 *  audience. Optional: an older snapshot has none, and the doors keep
+	 *  their icon. */
+	hubCovers?: Partial<Record<HubAudience, CoverFace[]>>;
+}
+
+/** The covers each hub's door fans out, in their places: the young-reader
+ *  classics and series that stand for each shelf best. */
+export const HUB_COVER_SLUGS: Record<HubAudience, readonly string[]> = {
+	young_readers: ['pilgrims-progress-children', 'brave-for-god', 'tell-me-the-story-1'],
+	teens: ['rooted-1', 'pilgrims-progress-teens', 'real-questions-1']
+};
+const HUB_COVER_COUNT = 3;
+
+/** Each hub's three door covers (`HomeShelves.hubCovers`): the curated slugs
+ *  this language has, the rest filled from its painted editions for that
+ *  audience. A hub with fewer than two to show gets none, and keeps its icon. */
+export function hubCovers(
+	painted: BookSummary[],
+	audiences: HubAudience[]
+): Partial<Record<HubAudience, CoverFace[]>> {
+	const bySlug = new Map(painted.map((b) => [b.slug, b]));
+	const out: Partial<Record<HubAudience, CoverFace[]>> = {};
+	for (const audience of audiences) {
+		const curated = HUB_COVER_SLUGS[audience]
+			.map((slug) => bySlug.get(slug))
+			.filter((b): b is BookSummary => !!b);
+		const kind = audience === 'teens' ? 'teens' : 'children';
+		const fill = painted.filter((b) => editionKind(b.slug) === kind && !curated.includes(b));
+		const picks = [...curated, ...fill].slice(0, HUB_COVER_COUNT);
+		if (picks.length >= 2) out[audience] = picks.map(toCoverFace);
+	}
+	return out;
 }
 
 /** A sermon row's fields — no topics, no dates: the row needs only these. */
@@ -306,6 +341,7 @@ export function deriveHomeShelves(
 		tonight: tonightPool({ books, sermons, authors }, language, day),
 		sermons: homeSermons(sermons, day),
 		seasons: seasonShelves(books),
+		hubCovers: hubCovers(painted, audiences),
 		needs: availableNeeds(topics),
 		plans: { picks: pickByDay(startablePlans(plans), HOME_PLAN_COUNT, day, (p) => p.slug), total: plans.length }
 	};

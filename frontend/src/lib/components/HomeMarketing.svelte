@@ -177,7 +177,7 @@
 <HomeSermons sermons={data.sermons} />
 
 <!-- For young readers and teens — the hubs this language has. -->
-<HomeAudienceHubs audiences={data.audiences ?? []} />
+<HomeAudienceHubs audiences={data.audiences ?? []} covers={data.hubCovers} />
 
 <!-- Authors: a row of faces with the name under each. Hidden when the shelf
      is empty, same reason as the book row. -->
