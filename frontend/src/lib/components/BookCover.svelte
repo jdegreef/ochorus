@@ -265,11 +265,11 @@
 	const bar = $derived(
 		layout ? groundBar(book.cover_url) : isArt ? framedBar(book.cover_url) : 0
 	);
+	/** A plate's face: the `portrait` a caller passes, on a coverless plate. */
+	const plateFace = $derived(!isArt && !book.cover_url ? (portrait ?? null) : null);
 	/** A biography's portrait medallion (`coverMedallions.ts`), over a framed
-	 *  painting only: a layout composes its own page. */
-	const medallion = $derived(
-		isArt && !layout ? medallionFor(book.slug) : !isArt && !book.cover_url ? portrait : null
-	);
+	 *  painting only: a layout composes its own page. Else the plate's face. */
+	const medallion = $derived((isArt && !layout ? medallionFor(book.slug) : null) ?? plateFace);
 	const medallionSource = $derived(
 		medallion ? { src: assetUrl(medallion) } : { src: '' }
 	);
@@ -324,8 +324,8 @@
 			     centre the numeral and the words together. -->
 			<!-- A biography's subject in a medallion above the title
 			     (`coverMedallions.ts`); its volume numeral rides on the rim. -->
-			{#if medallion}<div class="medallion" class:toned={medallion === portrait}>
-					<img src={medallionSource.src} alt="" use:hydrateSrc={medallionSource} />{#if volume}<div class="volume" {lang}>{volume}</div>{/if}
+			{#if medallion}<div class="medallion" class:toned={!!plateFace}>
+					<img src={medallionSource.src} alt="" {loading} use:hydrateSrc={medallionSource} />{#if volume}<div class="volume" {lang}>{volume}</div>{/if}
 				</div>
 			{:else if volume}<div class="volume" {lang}>{volume}</div>{/if}
 			<!-- `lang` on the words themselves, not on the plate: it is what lets
