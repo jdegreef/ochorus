@@ -7,7 +7,8 @@
 	import { contentLang, readingTime } from '$lib/reading';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
-	import { loadCalendar, type Calendar } from '$lib/seasonCalendar';
+	import { churchCalendar } from '$lib/churchCalendar.svelte';
+	import { calendarKeys, loadCalendar, type Calendar } from '$lib/seasonCalendar';
 	import SectionHeader from '$lib/components/SectionHeader.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
 
@@ -48,7 +49,7 @@
 		const key = dateKey(now);
 		if (key === calendarFor) return;
 		calendarFor = key;
-		const cal = await loadCalendar(now, lang);
+		const cal = await loadCalendar(now, lang, churchCalendar.tradition);
 		if (key !== calendarFor) return;
 		calendar = cal;
 		// No calendar costs no fetch to ask again (out of season, or a cached
@@ -153,7 +154,7 @@
 				</ul>
 				{#if calendar}
 					<a class="calendar-row mt-6 text-small font-semibold text-accent" href="{localizeHref('/today')}#calendar"
-						>{t(calendar.window.season === 'advent' ? 'calendar.adventTitle' : 'calendar.lentTitle')} · {t(
+						>{t(calendarKeys(calendar.window.season, churchCalendar.tradition).title)} · {t(
 							calendar.today ? 'calendar.openToday' : 'calendar.seeDoors'
 						)} <Arrow /></a
 					>

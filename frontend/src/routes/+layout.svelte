@@ -53,7 +53,6 @@
 	import { BIBLE_PATH, isBibleBook } from '$lib/bible';
 	import BrandMark from '$lib/components/BrandMark.svelte';
 	import BrandSprite from '$lib/components/BrandSprite.svelte';
-	import PentecostFlames from '$lib/components/PentecostFlames.svelte';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
 	import { dismissable } from '$lib/actions/dismissable';
 	// Preload the primary Latin subsets of the two brand fonts (display + body).
@@ -104,6 +103,9 @@
 	// and One Tap (which waits seconds before asking anyway) — on idle after load.
 	const pwaToasts = lazyComponent(() => import('$lib/components/PwaToasts.svelte'));
 	const oneTap = lazyComponent(() => import('$lib/components/OneTap.svelte'));
+	// The logo's feast marks (Pentecost's flames) burn a day or two a year, so
+	// their code, and the church calendar's, comes on idle, not with every page.
+	const logoMarks = lazyComponent(() => import('$lib/components/PentecostFlames.svelte'));
 	$effect(() => {
 		if (paletteUi.open) commandPalette.load();
 	});
@@ -114,6 +116,7 @@
 		onIdle(() => {
 			if (embedded) return;
 			pwaToasts.load();
+			logoMarks.load();
 			if (auth.enabled && ONE_TAP_ENABLED) oneTap.load();
 		})
 	);
@@ -423,7 +426,7 @@
 		>
 			<div class="appnav-inner chrome-col">
 			<!-- No separate wordmark: the logo carries "Ochorus" in the artwork. -->
-			<a class="brand" href={localizeHref('/')}><BrandMark height={42} /><PentecostFlames /></a>
+			<a class="brand" href={localizeHref('/')}><BrandMark height={42} />{#if logoMarks.component}<logoMarks.component />{/if}</a>
 			<button
 				class="navtoggle"
 				aria-label={t('a11y.menu')}

@@ -18,6 +18,8 @@
 	} from '$lib/readerPrefs.svelte';
 	import { siteFont, SITE_FONTS, SITE_FONT_LABEL_KEY } from '$lib/siteFont.svelte';
 	import { palette } from '$lib/palette.svelte';
+	import { CALENDAR_CHOICES, CALENDAR_LABEL_KEY, churchCalendar, normalizeCalendar } from '$lib/churchCalendar.svelte';
+	import { defaultTradition } from '$lib/liturgical';
 	import PalettePicker from '$lib/components/PalettePicker.svelte';
 	import ThemePicker from '$lib/components/ThemePicker.svelte';
 	import FontPicker from '$lib/components/FontPicker.svelte';
@@ -609,6 +611,29 @@
 						<div class="setting-sub">{t('settings.paletteSub')}</div>
 					</div>
 					<PalettePicker label={t('settings.palette')} />
+				</div>
+
+				<!-- Church calendar — which dates the seasons and feasts keep
+				     ($lib/churchCalendar): the language's usual one, or the reader's. -->
+				<div class="setting-row">
+					<div>
+						<div class="setting-label">{t('settings.calendar')}</div>
+						<div class="setting-sub">{t('settings.calendarSub')}</div>
+					</div>
+					<select
+						class="field max-w-64"
+						aria-label={t('settings.calendar')}
+						value={churchCalendar.choice}
+						onchange={(e) => churchCalendar.set(normalizeCalendar(e.currentTarget.value))}
+					>
+						{#each CALENDAR_CHOICES as c (c)}
+							<option value={c}
+								>{c === 'auto'
+									? `${t('settings.calendarAuto')} (${t(CALENDAR_LABEL_KEY[defaultTradition(lang.current)])})`
+									: t(CALENDAR_LABEL_KEY[c])}</option
+							>
+						{/each}
+					</select>
 				</div>
 
 				<!-- Site style — the interface's typeface, not the book text's. -->
