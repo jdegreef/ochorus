@@ -1,0 +1,268 @@
+{
+  "_note": [
+    "Simplified Chinese shelf prose, mainland Protestant register (神, 上主 in quotations, 圣灵, 主耶稣, 恩典), using the glossary language_seed.py names for zh. Typography per the zh Language.typography: “ ” / ‘ ’ quotation marks, 《 》 for titles, full-width punctuation, no spaces in the prose. A draft for native review.",
+    "Shelf verses are WHOLE verses, verbatim from the Open Word Bible (OWB), Balanced, Chinese (CC0; bundled as data/bible/owb-zh-b.json.gz, built with 他/你 for God throughout), at the English shelf's chapter:verse; only the book name is localized, in the full mainland form (约翰福音 15:4), with a space before the numbers and none between verses. Two spans, as the other OWB shelves take them: holy-spirit quotes the oracle inside Zech 4:6 (from 不是靠强力), and to-the-ends-of-the-earth drops the closing ” of the speech that ends at Acts 1:8. Psalm 68:31 keeps OWB's 古实. Founder decision 2026-11-30: Chinese quotes OWB everywhere, from its launch.",
+    "Names follow established Chinese Protestant usage: 司布真, 怀特腓, 卫斯理, 巴克斯特, 班扬, 欧文, 爱德华兹, 华森, 肯培, 奥古斯丁, 亚他那修, 盖恩夫人, 威廉·劳, 布雷纳德, 戴德生, 艾米·卡迈克尔, 穆勒, 芬尼, 克劳瑟, 理查德·艾伦.",
+    "christ-and-the-cross carries no verse, as in English."
+  ],
+  "prayer": {
+    "title": "论祷告",
+    "description": "学习祷告，也学习不住地祷告。这些经典谈祷告的内在生命，从隐秘处的祷告，到得胜的代求。",
+    "scripture": {
+      "reference": "耶利米书 33:3",
+      "text": "你向我呼求，我就回答你。我要让你知道伟大的事，就是你够不着的事，是你从来不知道的。"
+    }
+  },
+  "holy-spirit": {
+    "title": "圣灵",
+    "description": "圣灵的浸、内住与工作：神为基督徒生活所应许的能力。",
+    "scripture": {
+      "reference": "撒迦利亚书 4:6",
+      "text": "不是靠强力，也不是靠权能，而是靠我的灵，万军之上主说。"
+    }
+  },
+  "deeper-life": {
+    "title": "更深的属灵生命",
+    "description": "圣洁、降服，以及与基督一同藏在神里面的丰盛生命：写给愿意更进一步的人。",
+    "scripture": {
+      "reference": "歌罗西书 3:3",
+      "text": "因为你们已经死了，你们现在所有的生命是和基督一起隐藏在神里面的。"
+    }
+  },
+  "grace-and-comfort": {
+    "title": "恩典与安慰",
+    "description": "神永不失败的恩典，和他在每一次试炼中的安慰：给疲乏之人的好消息。",
+    "scripture": {
+      "reference": "哥林多后书 12:9",
+      "text": "但他回答我：“有我的恩典，你就足够了，因为能力正是在软弱中才完全发挥出来。”所以，我更乐意夸我的软弱，好让基督的能力像帐幕一样覆庇我。"
+    }
+  },
+  "revival-and-missions": {
+    "title": "复兴与宣教",
+    "description": "为福音倾倒的生命，和一次次属灵的觉醒：点燃火热之心的柴薪。",
+    "scripture": {
+      "reference": "哈巴谷书 3:2",
+      "text": "上主啊，我听见了你的名声，就心存敬畏。上主啊，求你在我们这时代重新施行你的作为，在我们这时代使它显明；即使在烈怒中，也要记念怜悯。"
+    }
+  },
+  "faith-and-guidance": {
+    "title": "信心与引导",
+    "description": "为日用的饮食、前面的道路和每一个应许信靠神：凭着信心，不凭着眼见。",
+    "scripture": {
+      "reference": "箴言 3:6",
+      "text": "无论做什么事，都要把他放在心上，他就会在你前面开出一条笔直的路。"
+    }
+  },
+  "the-gospel-call": {
+    "title": "福音的呼召",
+    "description": "世上最古老的邀请：来吧，悔改，相信。传道人恳切劝勉未信的人，罪人中的罪魁也为所寻得的恩典作见证。",
+    "scripture": {
+      "reference": "哥林多后书 5:20",
+      "text": "所以，我们是为基督说话的使节，而且是神他自己借着我们发出他的呼吁。我们代表基督恳求你们：要与神和好。"
+    }
+  },
+  "enduring-classics": {
+    "title": "历久弥新的经典",
+    "description": "几百年来陪伴天路客的书：奥古斯丁的忏悔、班扬的梦、肯培的劝勉。古老的路，至今仍是美好的。",
+    "scripture": {
+      "reference": "耶利米书 6:16",
+      "text": "上主这样说：要站在十字路口四处观看，打听那些古老的路，哪一条是美好的道路，就走在其中，这样，你们的灵魂就会找到安歇。他们却回答：“我们不走那条路。”"
+    }
+  },
+  "the-way-of-holiness": {
+    "title": "圣洁之路",
+    "description": "分别出来归给神：省察神的诫命，诚实地追求完全，让心中的情感经过试验而显为真实。",
+    "scripture": {
+      "reference": "希伯来书 12:14",
+      "text": "要努力与所有人和平相处，也要追求圣洁，因为离了圣洁，没有人能见到主。"
+    }
+  },
+  "the-preached-word": {
+    "title": "所传讲的道",
+    "description": "印在纸上的伟大讲道：怀特腓和卫斯理放声传讲，司布真在他的农夫们中间，还有巴克斯特对每一位灵魂牧人的嘱咐。",
+    "scripture": {
+      "reference": "罗马书 10:14",
+      "text": "那么，他们若没有信他，怎能呼求他呢？他们若从来没有听过他，又怎能信他呢？没有人宣讲，他们又怎能听见呢？"
+    }
+  },
+  "christ-and-the-cross": {
+    "title": "基督与十字架",
+    "description": "救主的位格与工作：被杀的羔羊，十字架的羞辱与得胜，基督的超越，以及那空的坟墓。"
+  },
+  "the-puritans": {
+    "title": "清教徒",
+    "description": "清教徒朴实而深刻的神学：班扬的天路客，欧文论内住的罪，华森的温暖，爱德华兹的火热。真理被深深地印在人心上。",
+    "scripture": {
+      "reference": "希伯来书 4:12",
+      "text": "因为神的道是活的，并且在发挥作用，它的锋刃比任何两刃的剑更锐利。它一直刺进去，穿透魂与灵，穿透关节与骨髓，并且衡量人心里的思想和意图。"
+    }
+  },
+  "abiding-in-christ": {
+    "title": "住在基督里",
+    "description": "葡萄树上的枝子：与主耶稣联合、相交，以及那唯独从常常靠近他而流出的生命。",
+    "scripture": {
+      "reference": "约翰福音 15:4",
+      "text": "你们要留在我里面，我也会留在你们里面。枝子不能靠自己结果子，它必须留在葡萄树上。同样，你们不留在我里面，也不能结果子。"
+    }
+  },
+  "women-of-faith": {
+    "title": "信心的女性",
+    "description": "母亲、宣教士和默观者：她们祷告、受苦、勇往直前，从盖恩夫人的囚室，到获得自由的女奴所站的讲台。",
+    "scripture": {
+      "reference": "箴言 31:30",
+      "text": "魅力会骗人，美貌像一口气一样消散，唯有敬畏上主的女子才配得称赞。"
+    }
+  },
+  "voices-of-the-early-church": {
+    "title": "早期教会的声音",
+    "description": "最初几个世纪的信仰，用他们自己的话说出来：奥古斯丁敞开的心，亚他那修论道成肉身，以及殉道者和牧者的书信。",
+    "scripture": {
+      "reference": "希伯来书 12:1",
+      "text": "所以，既然有一大片见证人的云彩环绕着我们，我们也应当卸下一切重担，抛开那轻易缠住我们的罪，用忍耐跑完为我们设定的赛程。"
+    }
+  },
+  "day-by-day": {
+    "title": "日日灵粮",
+    "description": "早晨一篇，晚上一篇：喂养灵魂的日用粮食，从司布真深受喜爱的经典，到安静时刻的书。",
+    "scripture": {
+      "reference": "耶利米哀歌 3:22–23",
+      "text": "我们没有被除灭，全靠上主的慈爱，因为他的怜悯从未衰竭。每个清晨，它们都焕然一新；你的信实何等伟大！"
+    }
+  },
+  "the-east-african-revival": {
+    "title": "东非复兴",
+    "description": "Tukutendereza Yesu（我们赞美你，耶稣）：这场复兴从坎帕拉的一座山丘开始，传遍六个国家，持续了将近一个世纪，并教导人在光明中行走。",
+    "scripture": {
+      "reference": "约翰一书 1:7",
+      "text": "但如果我们在光中行走，正如他在光中一样，我们就彼此相交，而且他的儿子耶稣的血不断地洁净我们，除去每一样罪。"
+    }
+  },
+  "contemporary-voices": {
+    "title": "当代的声音",
+    "description": "古老的道路上仍有活着的向导：今天的教师为东非和更远的地方写作，在门徒今天所面对的问题中与他们相遇。",
+    "scripture": {
+      "reference": "诗篇 145:4",
+      "text": "每一代人都要向下一代称颂你的作为，宣扬你大能的事迹。"
+    }
+  },
+  "the-inner-life": {
+    "title": "内在的生命",
+    "description": "转向内心的道路：肯培、威廉·劳和盖恩夫人，神的爱，隐秘处关上的门，灵魂单独与他同在。",
+    "scripture": {
+      "reference": "马太福音 6:6",
+      "text": "但你祷告时，要进到里面的房间，关上门，向你那位在隐秘处的父祷告。你的父看见隐秘中的事，他会回报你。"
+    }
+  },
+  "the-great-awakening": {
+    "title": "大觉醒",
+    "description": "震动两个大陆的讲道：怀特腓和卫斯理在露天传讲，爱德华兹在他的会众中间，芬尼论复兴，还有火焰底下的真理。",
+    "scripture": {
+      "reference": "诗篇 85:6",
+      "text": "你不再一次使我们复兴，让你的子民因你欢喜吗？"
+    }
+  },
+  "the-body-of-christ": {
+    "title": "基督的身体",
+    "description": "教会是一个活的整体：彼此互为肢体，与元首连结，并由此流出服事与牧养。",
+    "scripture": {
+      "reference": "哥林多前书 12:27",
+      "text": "你们是基督的身体，你们每个人都是其中的一部分。"
+    }
+  },
+  "for-those-who-lead": {
+    "title": "写给带领者",
+    "description": "给牧人和得人灵魂者的嘱托：牧师的看顾，传道人在祷告中的能力，以及怎样领人归向基督。",
+    "scripture": {
+      "reference": "彼得前书 5:2",
+      "text": "要像牧人那样照料你们当中神的羊群。要甘心乐意地看顾他们，照着神所要的方式，而不是因为被迫；不是为了给自己赚钱，而是乐意、积极地去做。"
+    }
+  },
+  "the-wesleys-and-early-methodism": {
+    "title": "卫斯理兄弟与早期循道运动",
+    "description": "一场成为运动的觉醒：约翰·卫斯理的讲道和他平实的记述，塑造他的母亲，以及随之而来的火热。",
+    "scripture": {
+      "reference": "路加福音 24:32",
+      "text": "他们互相说：“他在路上和我们谈话，把圣经向我们打开的时候，我们不是觉得心里像火在烧吗？”"
+    }
+  },
+  "foundations-of-the-faith": {
+    "title": "信仰的根基",
+    "description": "古老的教义，平实地持守：道成肉身，神的恩典与旨意，神的诫命，以及那一次交付圣徒的基本真道。",
+    "scripture": {
+      "reference": "犹大书 3",
+      "text": "亲爱的朋友们，我本来一直尽力要写信给你们，谈我们共同拥有的救恩，但我发现我必须写信劝你们，要为那一次就永远交给圣徒的信仰努力奋战。"
+    }
+  },
+  "saints-of-the-african-diaspora": {
+    "title": "非洲裔散居群体中的圣徒",
+    "description": "由黑人的声音传扬的福音：理查德·艾伦和那些生而自由的传道人，不肯沉默的圣洁运动女性，以及在尼日尔河上的克劳瑟。",
+    "scripture": {
+      "reference": "诗篇 68:31",
+      "text": "埃及的高官要来到；古实要迅速举手向神祷告。"
+    }
+  },
+  "the-grace-of-god": {
+    "title": "神的恩典",
+    "description": "从始至终都是恩典：白白赐下、至高无上、完全够用，丰丰富富地临到罪人中的罪魁，也托住最软弱的圣徒。",
+    "scripture": {
+      "reference": "以弗所书 2:8",
+      "text": "因为你们得救，是凭着这恩典，借着信心。这一切都不是你们自己做成的，而是神的礼物。"
+    }
+  },
+  "victory-over-sin": {
+    "title": "胜过罪",
+    "description": "为圣洁而有的内心争战：治死罪，清心，使情感归于正轨，以及进入至圣所的道路。",
+    "scripture": {
+      "reference": "罗马书 6:14",
+      "text": "罪不会再当你们的主人，因为你们不是活在律法之下，而是活在恩典之下。"
+    }
+  },
+  "to-the-ends-of-the-earth": {
+    "title": "直到地极",
+    "description": "宣教士的日记：布雷纳德在森林里，戴德生在中国，艾米·卡迈克尔在印度，克劳瑟在尼日尔河上。不惜任何代价传扬福音。",
+    "scripture": {
+      "reference": "使徒行传 1:8",
+      "text": "但圣灵来到你们身上的时候，你们会领受能力，并且要为我作见证：在耶路撒冷，在整个犹太和撒玛利亚，一直到大地最远的地方。"
+    }
+  },
+  "faith-for-the-impossible": {
+    "title": "为不可能的事而有的信心",
+    "description": "相信神说的话：穆勒的孤儿单单靠着祷告得到喂养，等候神的恩典，以及永不倒闭的信心银行。",
+    "scripture": {
+      "reference": "马可福音 9:23",
+      "text": "耶稣对他说：“‘你要是能’！对信的人来说，什么事都有可能。”"
+    }
+  },
+  "men-of-valour": {
+    "title": "大能的勇士",
+    "description": "给男人的呼召：祷告、带领、献上一切、看顾羊群。为神的儿子们写的勇敢生命。",
+    "scripture": {
+      "reference": "哥林多前书 16:13",
+      "text": "要警觉。要在信心上坚守阵地。要勇敢，要坚强。"
+    }
+  },
+  "for-teens": {
+    "title": "写给青少年",
+    "description": "青少年时期的信仰：来到基督面前，归属于他的子民，并有跟随他的勇气。简短、平实、真诚的书，还有为他摆上的真实生命故事，是为年轻读者写的，或者他们完全读得懂。",
+    "scripture": {
+      "reference": "提摩太前书 4:12",
+      "text": "不要让任何人因为你年轻就看不起你，反而要在说话和生活上，在爱、信心和纯洁上，给信徒树立榜样。"
+    }
+  },
+  "soar-like-the-eagle": {
+    "title": "如鹰展翅上腾",
+    "description": "等候上主的人必重新得力：这些经典讲的是，当你自己的力气用尽时，怎样从神那里得着能力。写给疲乏的人：学会等候、安息，再一次如鹰展翅上腾。",
+    "scripture": {
+      "reference": "以赛亚书 40:31",
+      "text": "但那些等候上主的人，会重新充满力量。他们要像鹰一样，张开翅膀高高飞翔。他们奔跑也不会力竭，行走也不会疲倦。"
+    }
+  },
+  "for-young-readers": {
+    "title": "写给小读者",
+    "description": "用简单的话讲述的信仰，写给孩子和陪他们一起读的人：那回家旅程的伟大故事，用孩子能听懂的语言讲出来。随着更多作品为孩子重述和写成，这个书架也会不断增长。",
+    "scripture": {
+      "reference": "马太福音 19:14",
+      "text": "耶稣说：“让孩子们来吧。不要阻挡他们到我这里来，因为天国是给像他们这样的人的。”"
+    }
+  }
+}
