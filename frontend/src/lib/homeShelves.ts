@@ -72,11 +72,6 @@ export interface HomeShelves {
 	/** The logged-out home's Discover shelf, right under the hero: `featured`'s
 	 *  pick with the hero's books left out and its authors avoided. */
 	discover: CoverBook[];
-	/** "A book for this week" (homepage beauty #18): one painted full text
-	 *  with a selling line of its own (`hook`), the same all week, leading the
-	 *  Discover row. Optional: a language whose books carry no hook has none,
-	 *  and the row stands alone. */
-	weekBook?: { book: CoverBook; hook: string };
 	authors: AuthorTileData[];
 	topics: TopicCount[];
 	/** The library's totals in this language — /about's stats band reads them. */
@@ -107,6 +102,11 @@ export interface HomeShelves {
 	 *  ($lib/seasonShelf); the browser shows today's. Optional: an older
 	 *  snapshot has none, and the row hides. */
 	seasons?: Partial<Record<ShelfSeason, CoverBook[]>>;
+	/** "A book for this week" (homepage beauty #18): one painted full text
+	 *  with a selling line of its own (`hook`), the same all week, leading the
+	 *  Discover row. Optional: a language whose books carry no hook has none,
+	 *  and the row stands alone. */
+	weekBook?: { book: CoverBook; hook: string };
 }
 
 
