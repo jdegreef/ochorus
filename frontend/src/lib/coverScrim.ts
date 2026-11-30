@@ -168,10 +168,10 @@ export const COVER_SCRIM: Record<string, number> = {
 	'mary-slessor-a-life-teens': 0.80,
 	'meditations-maria-w-stewart': 0.75,
 	'memoirs-of-mrs-zilpha-elaw': 0.70,
-	'men-and-women-who-gave-everything-2': 0.40,
-	'men-of-prayer-2': 0.10,
-	'men-who-moved-heaven': 0.10,
-	'men-who-tended-the-flock-2': 0.10,
+	'men-and-women-who-gave-everything-2': 0.70,
+	'men-of-prayer-2': 0.90,
+	'men-who-moved-heaven': 0.60,
+	'men-who-tended-the-flock-2': 0.45,
 	'morning-comes': 0.10,
 	'mortification-of-sin': 0.30,
 	'mortification-of-sin-teens': 0.10,
@@ -212,7 +212,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'revelations-of-divine-love': 0.80,
 	'revival-fires': 0.60,
 	'revival-lectures': 0.80,
-	'rise-up-men-of-god-2': 0.55,
+	'rise-up-men-of-god-2': 0.80,
 	'rooted-1': 0.70,
 	'rooted-2': 0.15,
 	'rooted-3': 0.10,
@@ -309,7 +309,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'way-into-holiest': 0.75,
 	'who-is-the-rich-man-that-shall-be-saved': 0.60,
 	'with-and-without-christ': 0.80,
-	'women-who-moved-heaven-2': 0.10,
+	'women-who-moved-heaven-2': 0.60,
 };
 
 /** How far to scale the scrim over one work's painting. */

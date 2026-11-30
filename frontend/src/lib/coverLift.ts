@@ -87,10 +87,8 @@ export const COVER_LIFT: Record<string, number> = {
 	'lord-teach-us-to-pray-2': 1.45,
 	'mary-slessor-a-life-children': 1.45,
 	'mary-slessor-a-life-teens': 1.45,
-	'men-and-women-who-gave-everything-2': 1.45,
-	'men-of-prayer-2': 1.20,
-	'men-who-moved-heaven': 1.45,
-	'men-who-tended-the-flock-2': 1.10,
+	'men-of-prayer-2': 1.25,
+	'men-who-tended-the-flock-2': 1.35,
 	'morning-comes': 1.45,
 	'mortification-of-sin': 1.05,
 	'mortification-of-sin-teens': 1.45,
@@ -112,7 +110,6 @@ export const COVER_LIFT: Record<string, number> = {
 	'real-questions-3': 1.45,
 	'revelations-of-divine-love': 1.45,
 	'revival-fires': 1.15,
-	'rise-up-men-of-god-2': 1.30,
 	'rooted-4': 1.20,
 	'samuel-ajayi-crowther-a-life-children': 1.30,
 	'samuel-ajayi-crowther-a-life-teens': 1.45,
@@ -157,7 +154,6 @@ export const COVER_LIFT: Record<string, number> = {
 	'tukutendereza': 1.45,
 	'watchman-nee-a-life-teens': 1.15,
 	'who-is-the-rich-man-that-shall-be-saved': 1.10,
-	'women-who-moved-heaven-2': 1.45,
 };
 
 /** How far to brighten one work's painting. */
