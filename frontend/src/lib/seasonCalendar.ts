@@ -29,7 +29,7 @@ import { localDayNumber } from './dailyArticles';
 import { adventStart, christmasDay, dayNumber, januaryChristmas, paschaDay, type Tradition } from './liturgical';
 import { chapterPath } from './editionHref';
 import { ApiError } from './api';
-import { getBookExact, listSermons } from './library-public';
+import { getBookExact, listSermonPicks } from './library-public';
 
 export type CalendarSeason = 'advent' | 'lent';
 
@@ -346,7 +346,11 @@ const shelves = new Map<string, Promise<Shelf>>();
 async function fetchShelf(lang: string, books: string[]): Promise<Shelf> {
 	let partial = false;
 	const [sermons, editions] = await Promise.all([
-		listSermons(lang),
+		// The slim pick rows carry all a door reads (slug, language, title,
+		// scripture_ref), and are the very request the Today card's sermon pick
+		// makes, so apiFetch shares it: the full shelf was 430 KB (99 KB gzipped)
+		// fetched on every home page view through Advent, for four fields.
+		listSermonPicks(lang),
 		Promise.all(
 			books.map((slug) =>
 				getBookExact(slug, lang).catch((e) => {
