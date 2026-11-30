@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "john-henry-newman",
+ "language": "ja",
+ "job_issue": 10020,
+ "references": [
+  {
+   "reference": "John 10:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  }
+ ]
+}

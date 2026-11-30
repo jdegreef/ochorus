@@ -290,6 +290,48 @@ export interface MyWorkSection {
 export const getMyWork = () =>
 	apiFetch<{ me: string; sections: MyWorkSection[]; total: number }>('/api/admin/my-work/');
 
+// --- Bible versions (/admin/bibles) ---------------------------------------------
+
+/** A work whose translation notes quote Scripture and never name OWB. */
+export interface RequoteItem {
+	type: 'book' | 'sermon' | 'bio';
+	slug: string;
+	title: string;
+	quotations: number;
+	/** The Bible the notes name, or '' when they name none. */
+	source: string;
+	/** The open re-quote issue, if one is filed. */
+	job_url: string;
+}
+
+export interface BibleLanguage {
+	code: string;
+	name: string;
+	status: string;
+	bible_code: string;
+	bible_label: string;
+	bible_licence: string;
+	/** Quotes the Open Word Bible, by its settings or the founder's decision. */
+	owb: boolean;
+	/** Decided OWB, but the settings still name another Bible. */
+	settings_lag: boolean;
+	backlog: number;
+	queued: number;
+	/** Only for the language asked for with `?language=`. */
+	items?: RequoteItem[];
+}
+
+export const getBibles = (language = '') =>
+	apiFetch<{ languages: BibleLanguage[]; can_queue: boolean; github: boolean }>(
+		`/api/admin/bibles/${language ? `?language=${encodeURIComponent(language)}` : ''}`
+	);
+
+export const queueRequote = (type: RequoteItem['type'], slug: string, language: string) =>
+	apiFetch<{ url: string; created: boolean }>('/api/admin/bibles/requote/', {
+		method: 'POST',
+		body: JSON.stringify({ type, slug, language })
+	});
+
 // --- Jobs board (/admin/jobs) -------------------------------------------------
 
 /** Where one open job is now (backend `admin_views/jobs_board.py`). */
@@ -313,6 +355,10 @@ export interface JobBoardRow {
 	status: JobBoardStatus;
 	/** The open PR shipping it, when there is one. */
 	pr_url: string | null;
+	/** `urgent` jobs are taken before older ones. */
+	priority?: 'normal' | 'urgent';
+	/** The batch the job was filed in ('' when none). */
+	batch?: string;
 	created_at: string;
 	updated_at: string;
 }
@@ -330,6 +376,13 @@ export interface JobsBoard {
 /** Every open job; `refresh` skips the server's ~2-minute cached read. */
 export const getJobsBoard = (refresh = false) =>
 	apiFetch<JobsBoard>(`/api/admin/jobs/${refresh ? '?refresh=1' : ''}`);
+
+/** Release a worker's claim, or withdraw a job (closed as not planned). */
+export const actOnJob = (number: number, action: 'release' | 'withdraw') =>
+	apiFetch<{ number: number; action: string; ok: boolean }>('/api/admin/jobs/action/', {
+		method: 'POST',
+		body: JSON.stringify({ number, action })
+	});
 
 // --- System status (/admin/status) -------------------------------------------
 // When each scheduled job last ran (JobHeartbeat) and whether email goes out.
@@ -364,6 +417,70 @@ export interface AdminStatus {
 	worst: 'ok' | 'late' | 'failing' | 'never';
 }
 export const getAdminStatus = () => apiFetch<AdminStatus>('/api/admin/status/');
+
+/** What is merged on main but not live yet, and when the deploy train leaves. */
+export interface PendingDeploy {
+	live_commit: string;
+	main_commit: string;
+	/** null when GitHub couldn't be asked (`github` says why). */
+	ahead_by: number | null;
+	commits: { sha: string; title: string; at: string; url: string }[];
+	next_train_at: string;
+	deploy_train: boolean;
+	/** A super admin with a deploy token set: the Deploy now button works. */
+	can_deploy: boolean;
+	github: 'ok' | 'stale' | 'down' | 'off';
+	read_at?: string;
+}
+export const getPendingDeploy = (refresh = false) =>
+	apiFetch<PendingDeploy>(`/api/admin/status/deploys/${refresh ? '?refresh=1' : ''}`);
+export const deployNow = (force = false) =>
+	apiFetch<{ started: boolean; detail: string }>('/api/admin/status/deploy-now/', {
+		method: 'POST',
+		body: JSON.stringify({ force })
+	});
+
+export type PrCheck = 'passing' | 'failing' | 'running' | 'none' | null;
+export interface OpenPr {
+	number: number;
+	title: string;
+	url: string;
+	author: string;
+	draft: boolean;
+	auto_merge: boolean;
+	created_at: string;
+	/** The required check on the head commit; null when it wasn't looked up. */
+	check: PrCheck;
+	/** How many queue jobs it ships. */
+	jobs: number;
+}
+export interface OpenPrs {
+	configured: boolean;
+	prs: OpenPr[];
+	read_at?: string;
+	stale?: boolean;
+	required_check?: string;
+}
+export const getOpenPrs = (refresh = false) =>
+	apiFetch<OpenPrs>(`/api/admin/status/prs/${refresh ? '?refresh=1' : ''}`);
+
+/** A setup step outside the code: `auto` ones are read from settings. */
+export interface Chore {
+	id: string;
+	title: string;
+	why: string;
+	where: string;
+	done: boolean;
+	how: 'auto' | 'manual';
+	by: string;
+	at: string | null;
+}
+export const getChores = () => apiFetch<{ chores: Chore[] }>('/api/admin/status/chores/');
+export const markChore = (id: string, done: boolean) =>
+	apiFetch<{ id: string; done: boolean }>('/api/admin/status/chores/', {
+		method: 'POST',
+		body: JSON.stringify({ id, done })
+	});
 
 // --- Inventory lists (/admin/books, /admin/authors, …) ------------------------
 // One page of one kind, filtered and sorted server-side; the per-kind columns
@@ -630,6 +747,30 @@ export const checkAdminLanguageDeploy = (code: string) =>
 		`/api/admin/languages/${encodeURIComponent(code)}/deploy-check/`
 	);
 
+/** A launch step outside the app (edge rule, Search Console, …), ticked by hand. */
+export interface GoLiveStep {
+	id: string;
+	title: string;
+	why: string;
+	where: string;
+	/** Text to copy, already filled in for this language; may be empty. */
+	copy: string;
+	done: boolean;
+	by: string;
+	at: string | null;
+}
+
+export const getGoLiveSteps = (code: string) =>
+	apiFetch<{ code: string; steps: GoLiveStep[] }>(
+		`/api/admin/languages/${encodeURIComponent(code)}/golive-steps/`
+	);
+
+export const markGoLiveStep = (code: string, step: string, done: boolean) =>
+	apiFetch<{ code: string; step: string; done: boolean }>(
+		`/api/admin/languages/${encodeURIComponent(code)}/golive-steps/`,
+		{ method: 'POST', body: JSON.stringify({ step, done }) }
+	);
+
 export const getAdminLanguageDetail = (code: string) =>
 	apiFetch<AdminLanguageDetail>(`/api/admin/languages/${encodeURIComponent(code)}/`);
 
@@ -800,6 +941,9 @@ export interface AdminTranslationJob {
 	url: string;
 	number: number;
 	state: 'queued' | 'in_progress';
+	priority?: 'normal' | 'urgent';
+	batch?: string;
+	per_pr?: number | null;
 	created_at: string;
 }
 
@@ -834,11 +978,22 @@ export const countJobsByLanguageType = (
 	return counts;
 };
 
-export const createAdminTranslationJob = (body: {
-	type: TranslationJobType;
-	slug: string;
-	language: string;
-}) =>
+/** How a set of jobs filed together ships: ahead of older jobs or not, as one
+ *  batch of `per_pr` items per PR, with a note for the worker. */
+export interface JobBatchOptions {
+	priority?: 'normal' | 'urgent';
+	batch?: string;
+	per_pr?: number;
+	note?: string;
+}
+
+export const createAdminTranslationJob = (
+	body: {
+		type: TranslationJobType;
+		slug: string;
+		language: string;
+	} & JobBatchOptions
+) =>
 	apiFetch<{ job: AdminTranslationJob; created: boolean }>('/api/admin/translation-jobs/', {
 		method: 'POST',
 		body: JSON.stringify(body)
@@ -982,6 +1137,8 @@ export interface ReviewItem {
 	lane: ReviewLane;
 	/** Reader impact — the default order (backend library/review_impact.py). */
 	impact: ReviewImpact;
+	/** Exposure × likelihood of a mistake — the `risk` sort (backend library/review_risk.py). */
+	risk?: { score: number; likelihood: number; exposure: number; reasons: string[] };
 }
 
 /**

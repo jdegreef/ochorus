@@ -575,6 +575,7 @@
 					<span class="text-muted">Sort</span>
 					<select class="field" bind:value={fSort} onchange={setSort}>
 						<option value="impact">Most read first</option>
+						<option value="risk">Riskiest first</option>
 						<option value="oldest">Waiting longest</option>
 						<option value="remaining">Fewest verses left</option>
 						<option value="flagged">Most unverified verses</option>
@@ -617,6 +618,13 @@
 				{/if}
 			</div>
 
+			{#if fSort === 'risk'}
+				<p class="text-small mb-3 text-muted">
+					<span class="font-semibold text-text">Riskiest first.</span>
+					How likely a reader is to meet a mistake: unverified verses, never examined, and length,
+					multiplied by how much it is read. Hover a row's risk for its reasons.
+				</p>
+			{/if}
 			{#if fSort === 'impact'}
 				<!-- What "most read" means, so the order (and each row's figure) can be trusted. -->
 				<p class="text-small mb-3 text-muted">
@@ -752,6 +760,17 @@
 										class="text-micro rounded-full border border-border-strong px-2 text-muted"
 										title="The pipeline recorded no scripture notes, so nothing was checked. Read it in full."
 										>Not examined</span
+									>
+								{/if}
+
+								{#if fSort === 'risk' && i.risk}
+									<!-- Exposure × likelihood of a mistake (backend library/review_risk.py). -->
+									<span
+										class="text-micro rounded-full border border-border-strong px-2 font-semibold"
+										title="Risk {i.risk.score}: {i.risk.reasons.length
+											? i.risk.reasons.join(', ')
+											: 'nothing stands out'}."
+										>Risk {i.risk.score}</span
 									>
 								{/if}
 

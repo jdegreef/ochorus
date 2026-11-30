@@ -2571,6 +2571,8 @@ class AdminAction(models.Model):
         # list leaving the building, is worth a row; a dashboard refresh is not.
         USER_VIEW = "user.view", "Reader's record opened with their email shown"
         USER_EXPORT = "user.export", "Reader list exported"
+        DEPLOY_NOW = "deploy.now", "Deploy train started by hand"
+        CHORE_MARK = "chore.mark", "Owed chore ticked or unticked"
 
     action = models.CharField(max_length=32, choices=Action.choices)
     #: Who, by email — the identity `IsAdminEmail` gates on. Blank only when a

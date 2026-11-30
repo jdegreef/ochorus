@@ -1,0 +1,72 @@
+{
+ "kind": "sermon",
+ "slug": "jehovah-jireh",
+ "language": "hi",
+ "job_issue": 8872,
+ "references": [
+  {
+   "reference": "Genesis 22:14a",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Genesis 22:7",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Genesis 22:8",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "1 Peter 5:7",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Genesis 22:13",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Genesis 22:12",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Genesis 22:14b",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "John 1:29",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 24:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 8:21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 94:18a",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Psalms 94:18b",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Psalms 46:5b",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Job 5:19",
+   "status": "self_rendered"
+  }
+ ]
+}
