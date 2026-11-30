@@ -20,6 +20,7 @@ import {
 	type CoverFace,
 	type HubAudience,
 	type PlanSummary,
+	type Quote,
 	type SermonSummary,
 	type TopicCount,
 	type TopicSummary
@@ -138,25 +139,34 @@ export interface SermonQuote {
 const QUOTE_MAX = 160;
 
 /**
- * The line the sermons section leads with: one reviewed quotation drawn from
- * a sermon this language has, short enough for the card, chosen per deploy
- * like the shelves. One request lists the authors with quotations, one more
- * each fetches their quotes. Tolerant: a failed request only means no line.
+ * Every reviewed sermon quotation short enough for the card. The featured
+ * pool (`/quotes/featured/`) holds about one sermon line, so this lists the
+ * quoted authors and reads each one's page. Tolerant: a failed request only
+ * means fewer lines. (A `kind=sermon` filter on the API would make it one
+ * request.)
  */
-export async function sermonQuote(
-	sermons: SermonSummary[],
-	day: number
-): Promise<SermonQuote | undefined> {
-	const bySlug = new Map(sermons.map((s) => [s.slug, s]));
+async function sermonQuotePool(): Promise<Quote[]> {
 	const authors = await listQuoteAuthors().catch(() => []);
 	const pages = await Promise.all(
 		authors.map((a) => getQuotePage(a.slug).then((p) => p.quotes, () => []))
 	);
-	const pool = pages
-		.flat()
-		.filter((q) => q.source.kind === 'sermon' && bySlug.has(q.source.slug) && q.text.length <= QUOTE_MAX)
+	return pages.flat().filter((q) => q.source.kind === 'sermon' && q.text.length <= QUOTE_MAX);
+}
+
+/**
+ * The line the sermons section leads with: one quotation from the pool drawn
+ * from a sermon this language has, chosen per deploy like the shelves.
+ */
+export function sermonQuote(
+	pool: Quote[],
+	sermons: SermonSummary[],
+	day: number
+): SermonQuote | undefined {
+	const bySlug = new Map(sermons.map((s) => [s.slug, s]));
+	const fits = pool
+		.filter((q) => bySlug.has(q.source.slug))
 		.sort((x, y) => x.slug.localeCompare(y.slug));
-	const [q] = pickByDay(pool, 1, day, (x) => x.source.slug);
+	const [q] = pickByDay(fits, 1, day, (x) => x.source.slug);
 	if (!q) return undefined;
 	return { sermon: sermonTile(bySlug.get(q.source.slug)!), text: q.text, paragraph: q.paragraph };
 }
@@ -374,6 +384,11 @@ function heroBooks(painted: BookSummary[], day: number): BookSummary[] {
 
 /** Fetch the four lists for `lang` and derive the snapshot, seeded with today. */
 export async function homeShelves(lang: string): Promise<HomeShelves> {
+	// At build only, and started beside the lists rather than after them: the
+	// phone app derives this snapshot on the device at each launch
+	// (`readHomeSnapshot`), where a dozen quote requests for one line would
+	// cost the first screen.
+	const quotes = lang === 'en' && !IS_APP ? sermonQuotePool() : null;
 	const [books, authors, topics, sermons, audiences, plans] = await Promise.all([
 		shelf(listBooks(lang)),
 		// The endpoint defaults to `en`, so calling it bare gave EVERY locale's
@@ -399,11 +414,8 @@ export async function homeShelves(lang: string): Promise<HomeShelves> {
 		listPlans(lang).catch(() => [] as PlanSummary[])
 	]);
 	const shelves = deriveHomeShelves({ books, authors, topics, sermons, audiences, plans }, dayNumber(), lang);
-	// At build only: the phone app derives this snapshot on the device at each
-	// launch (`readHomeSnapshot`), where a dozen quote requests for one line
-	// would cost the first screen.
-	if (lang === 'en' && shelves.sermons && !IS_APP) {
-		const quote = await sermonQuote(sermons, dayNumber());
+	if (quotes && shelves.sermons) {
+		const quote = sermonQuote(await quotes, sermons, dayNumber());
 		if (quote) shelves.sermons.quote = quote;
 	}
 	return shelves;

@@ -8,6 +8,7 @@
 	import { LISTEN_PARAM } from '$lib/listenOnArrival';
 	import Icon from '$lib/components/Icon.svelte';
 	import Portrait from '$lib/components/Portrait.svelte';
+	import QuoteText from '$lib/components/QuoteText.svelte';
 	import SectionHeader from '$lib/components/SectionHeader.svelte';
 
 	/**
@@ -48,6 +49,16 @@
 	const panelId = $props.id();
 </script>
 
+<!-- The preacher, passage and length under a sermon's title: a row's and the
+     lead card's. One line on purpose: whitespace between the tags would print. -->
+{#snippet byline(s: SermonTile)}
+	<span class="block text-small text-muted"
+		>{s.author.name}{#if s.scripture_ref}<span class="sep meta-sep" aria-hidden="true">·</span><span class="passage"
+				>{s.scripture_ref}</span
+			>{/if}<span class="sep meta-sep" aria-hidden="true">·</span>{readingTime(s.word_count)}</span
+	>
+{/snippet}
+
 {#if sermons && tabs.length}
 	<section class="page-col px-5 pt-14">
 		<SectionHeader
@@ -72,7 +83,8 @@
 		{/if}
 		<div id={panelId} class:with-lead={lead}>
 		{#if lead && quote}
-			{@const href = localizeHref(`/sermons/${lead.slug}`)}
+			<!-- To the line itself, as a quote card links (`quoteHref`). -->
+			{@const href = localizeHref(`/sermons/${lead.slug}/?p=${quote.paragraph}`)}
 			<a class="lead" {href}>
 				<Portrait
 					slug={lead.author.slug}
@@ -84,14 +96,10 @@
 				/>
 				<span class="min-w-0">
 					<blockquote class="lead-quote m-0" lang={contentLang(lead.language) || undefined}>
-						<q>{quote.text}</q>
+						<q><QuoteText text={quote.text} /></q>
 					</blockquote>
 					<span class="row-title mt-3 block" lang={contentLang(lead.language) || undefined} dir="auto">{lead.title}</span>
-					<span class="block text-small text-muted"
-						>{lead.author.name}{#if lead.scripture_ref}<span class="sep meta-sep" aria-hidden="true">·</span><span class="passage"
-								>{lead.scripture_ref}</span
-							>{/if}<span class="sep meta-sep" aria-hidden="true">·</span>{readingTime(lead.word_count)}</span
-					>
+					{@render byline(lead)}
 				</span>
 			</a>
 		{/if}
@@ -109,11 +117,7 @@
 					/>
 					<a class="row-link min-w-0" {href}>
 						<span class="row-title block" lang={contentLang(s.language) || undefined} dir="auto">{s.title}</span>
-						<span class="block text-small text-muted"
-							>{s.author.name}{#if s.scripture_ref}<span class="sep meta-sep" aria-hidden="true">·</span><span class="passage"
-									>{s.scripture_ref}</span
-								>{/if}<span class="sep meta-sep" aria-hidden="true">·</span>{readingTime(s.word_count)}</span
-						>
+						{@render byline(s)}
 						{#if s.summary}
 							<span class="mt-0.5 line-clamp-1 text-small text-text" lang={contentLang(s.language) || undefined}
 								>{s.summary}</span
