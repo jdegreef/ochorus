@@ -1,0 +1,120 @@
+{
+ "kind": "sermon",
+ "slug": "four-reasons-we-need-revival-in-north-america",
+ "language": "vi",
+ "job_issue": 10230,
+ "references": [
+  {
+   "reference": "Exodus 14:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Exodus 33:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 4:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Hebrews 4:11a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Exodus 33:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Exodus 33:19-23",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 9:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Isaiah 9:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Isaiah 9:8-12a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Luke 21:28",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Kings 6:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Kings 6:17",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 110:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 4:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Revelation 4:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Song of Solomon 5:16",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Song of Solomon 2:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 22:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 2:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 8:31",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Chronicles 7:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "2 Chronicles 7:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "2 Chronicles 7:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Exodus 33:17-19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Chronicles 7:14",
+   "status": "self_rendered"
+  }
+ ]
+}
