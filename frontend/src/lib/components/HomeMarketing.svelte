@@ -52,6 +52,7 @@
 		authors: AuthorTileData[];
 		topics?: TopicCount[];
 		audiences?: HubAudience[];
+		hubCovers?: Partial<Record<HubAudience, CoverFace[]>>;
 		/** Absent from a snapshot built before the shelf existed. */
 		tonight?: TonightItem[];
 		needs?: string[];
