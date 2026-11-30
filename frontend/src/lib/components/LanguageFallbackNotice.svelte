@@ -3,7 +3,7 @@
 	import { languageNameIn, localeName } from '$lib/lang.svelte';
 	import { localizeHref } from '$lib/href';
 	import type { LanguageFallback } from '$lib/languageFallback';
-	import type { Hreflang } from '$lib/seo';
+	import { hreflangTag, type Hreflang } from '$lib/seo';
 	import Icon from '$lib/components/Icon.svelte';
 
 	/**
@@ -59,7 +59,7 @@
 					<a
 						href={ed.href}
 						class="tag"
-						hreflang={ed.loc}
+						hreflang={hreflangTag(ed.loc)}
 						lang={ed.loc}
 						aria-current={ed.loc === fallback.shown ? 'page' : undefined}
 						data-sveltekit-reload>{localeName(ed.loc)}</a

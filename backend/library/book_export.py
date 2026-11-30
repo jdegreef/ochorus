@@ -893,6 +893,9 @@ html { font-family: "EB Garamond", "Noto Naskh Arabic", "Noto Serif Devanagari",
 /* Japanese takes the JP cut of Noto CJK: the KR cut above has kana and kanji
    too, but in Korean glyph forms (直, 骨, 写 differ), and it comes first. */
 html:lang(ja) { font-family: "EB Garamond", "Noto Serif CJK JP", Georgia, serif; }
+/* Simplified Chinese takes the SC cut, for the same reason: 骨, 直 and 角 are
+   drawn differently in the KR and JP cuts. */
+html:lang(zh) { font-family: "EB Garamond", "Noto Serif CJK SC", Georgia, serif; }
 body { margin: 0; }
 .cover { page: front; break-after: page; height: 210mm; width: 148mm; margin: 0; overflow: hidden; }
 .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }

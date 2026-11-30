@@ -53,7 +53,7 @@
 		</div>
 		{#if name}
 			<div class="mt-4 flex flex-wrap items-center justify-center gap-3">
-				<BookplateSave slug={book.slug} {name} title={book.title} author={book.author.name} {date} {style} />
+				<BookplateSave slug={book.slug} {name} title={book.title} author={book.author.name} {date} {style} lang={book.language} />
 				<a class="text-small text-muted hover:text-accent" href="{localizeHref('/favorites')}#bookplates"
 					>{t('bookplate.all')} <Arrow /></a
 				>

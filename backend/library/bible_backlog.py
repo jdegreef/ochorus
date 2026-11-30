@@ -34,7 +34,7 @@ QUOTING = {"mined", "self_rendered"}
 # here as well as read off `Language.bible_code`, because a language's settings
 # can lag the decision (Vietnamese's still named Cadman after the switch), and
 # the page should say so rather than hide that language's backlog.
-OWB_EVERYWHERE = frozenset({"am", "sw", "ja", "vi", "ru"})
+OWB_EVERYWHERE = frozenset({"am", "sw", "ja", "vi", "ru", "zh"})
 
 
 def is_owb(bible_code: str) -> bool:

@@ -36,7 +36,8 @@ const BIBLES = {
 	vi: 'vietnamese',
 	ko: 'korean',
 	ja: 'owb-ja',
-	ru: 'owb-ru'
+	ru: 'owb-ru',
+	zh: 'owb-zh'
 };
 
 /** The verses, in KJV numbering (which OWB-ru keeps too). */
@@ -63,6 +64,9 @@ const QUOTES = /^[\s“”‘’"«»]+|[\s“”‘’"«»]+$/g;
 // apostrophe (Swahili aung'aze) is kept.
 const STRAIGHT = /^[\s“”‘’"'«»]+|[\s“”‘’"'«»]+$/g;
 
+/** Locales written without spaces between words: a passage's verses join bare. */
+const UNSPACED = new Set(['ja', 'zh']);
+
 function clean(text, locale, bible, first = true) {
 	let s = text.replace(bible.startsWith('owb-') ? STRAIGHT : QUOTES, '');
 	if (locale === 'fr') s = s.replace(/’ /g, '’').replace(/ ’/g, '’');
@@ -72,7 +76,10 @@ function clean(text, locale, bible, first = true) {
 	// Japanese: OWB sets the Aaronic blessing inside the speech that frames
 	// it (「…」), and Japanese writes no spaces (the bundle is built without
 	// them; stripping here only guards a passage join).
-	if (locale === 'ja') s = s.replace(/^[\s「『]+|[\s」』]+。?$/g, '').replace(/\s+/g, '');
+	if (locale === 'ja') s = s.replace(/^[\s「『]+|[\s」』]+。?$/g, '');
+	// Chinese is built without spaces too; its speech marks are the curly
+	// ones the trim above already takes.
+	if (UNSPACED.has(locale)) s = s.replace(/\s+/g, '');
 	// Russian: a passage that opens mid-sentence in lower case starts the
 	// blessing with a capital (its FIRST verse only — a later verse continues
 	// the sentence); any editor's [brackets] print as text.
@@ -98,7 +105,8 @@ const OWB_BOOKS = {
  * moved to OWB on 2026-11-18, Swahili and Japanese on 2026-11-19, Russian on
  * 2026-11-28 (founder decisions: every work in those languages quotes OWB).
  * Swahili, Japanese and Russian keep the forms their earlier Bibles printed
- * here (Russian in the short forms its library cites: Иуды, 2 Коринфянам).
+ * here (Russian in the short forms its library cites: Иуды, 2 Коринфянам); Chinese
+ * uses the full mainland names its translations cite (路加福音, 使徒行传).
  */
 const OWB_BOOK_NAMES = {
 	'owb-am': {
@@ -125,6 +133,14 @@ const OWB_BOOK_NAMES = {
 		JHN: 'Иоанна',
 		MAT: 'Матфея',
 		ACT: 'Деяния'
+	},
+	'owb-zh': {
+		LUK: '路加福音',
+		LAM: '耶利米哀歌',
+		ISA: '以赛亚书',
+		JHN: '约翰福音',
+		MAT: '马太福音',
+		ACT: '使徒行传'
 	}
 };
 const owbCache = {};
@@ -195,7 +211,7 @@ for (const [locale, bible] of Object.entries(BIBLES)) {
 			})(),
 			text: picked
 				.map((v, i) => clean(v.text, locale, bible, i === 0))
-				.join(locale === 'ja' ? '' : ' ')
+				.join(UNSPACED.has(locale) ? '' : ' ')
 		};
 	}
 	mkdirSync(OUT_DIR, { recursive: true });
