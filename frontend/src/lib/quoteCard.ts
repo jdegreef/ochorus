@@ -24,6 +24,11 @@ export interface QuoteCardOptions {
 	 *  Optional, and Latin when absent — a caller that does not know is no worse
 	 *  off than before, rather than broken. */
 	language?: string;
+	/** The book's wordless cover painting (`/covers/art/…`, same origin), to
+	 *  frame the card as a print mounted on the book's own art (beauty review
+	 *  #98). Optional: without one, or if it fails to load or would taint the
+	 *  canvas, the card is the plain paper it always was. */
+	ground?: string;
 }
 
 /**
@@ -223,6 +228,40 @@ export function drawPaper(ctx: CanvasRenderingContext2D) {
 	ctx.strokeRect(48.5, 48.5, SIZE - 97, SIZE - 97);
 }
 
+/** Load a same-origin image for a canvas, or null if it does not load. */
+async function loadImage(src: string): Promise<HTMLImageElement | null> {
+	const img = new Image();
+	img.decoding = 'async';
+	img.src = src;
+	try {
+		await img.decode();
+		return img;
+	} catch {
+		return null;
+	}
+}
+
+/** The card mounted on the book's painting: the art cover-fitted to the whole
+ *  card, and the paper laid over it with a thin margin of painting showing
+ *  round it, like a print in a mat of its own picture. */
+export function drawGround(ctx: CanvasRenderingContext2D, img: HTMLImageElement) {
+	const scale = Math.max(SIZE / img.naturalWidth, SIZE / img.naturalHeight);
+	const w = img.naturalWidth * scale;
+	const h = img.naturalHeight * scale;
+	ctx.drawImage(img, (SIZE - w) / 2, (SIZE - h) / 2, w, h);
+	const inset = 64;
+	ctx.save();
+	ctx.shadowColor = 'rgba(20,14,8,0.35)';
+	ctx.shadowBlur = 28;
+	ctx.shadowOffsetY = 6;
+	ctx.fillStyle = PAPER;
+	ctx.fillRect(inset, inset, SIZE - inset * 2, SIZE - inset * 2);
+	ctx.restore();
+	ctx.strokeStyle = 'rgba(176,125,34,0.45)';
+	ctx.lineWidth = 2;
+	ctx.strokeRect(inset + 14.5, inset + 14.5, SIZE - inset * 2 - 29, SIZE - inset * 2 - 29);
+}
+
 /** The card's foot: a gold rule, the mark and wordmark, and the site. */
 export function drawFooter(ctx: CanvasRenderingContext2D, margin: number, site?: string) {
 	const footY = 946;
@@ -250,6 +289,18 @@ export function drawFooter(ctx: CanvasRenderingContext2D, margin: number, site?:
 
 /** Render the card to a PNG Blob. */
 export async function renderQuoteCard(opts: QuoteCardOptions): Promise<Blob> {
+	const ground = opts.ground ? await loadImage(opts.ground) : null;
+	try {
+		return await paintQuoteCard(opts, ground);
+	} catch (e) {
+		// A painting the canvas may not read back (cross-origin, as in the app)
+		// makes toBlob throw: send the plain card rather than nothing.
+		if (ground) return await paintQuoteCard(opts, null);
+		throw e;
+	}
+}
+
+async function paintQuoteCard(opts: QuoteCardOptions, ground: HTMLImageElement | null): Promise<Blob> {
 	const script = cardScript(opts.language ?? 'en');
 	const style = quoteStyle(script);
 	await ensureFonts(script, [opts.quote, opts.author, opts.source].join(' '));
@@ -259,7 +310,8 @@ export async function renderQuoteCard(opts: QuoteCardOptions): Promise<Blob> {
 	const ctx = canvas.getContext('2d');
 	if (!ctx) throw new Error('canvas 2d unavailable');
 
-	drawPaper(ctx);
+	if (ground) drawGround(ctx, ground);
+	else drawPaper(ctx);
 
 	const margin = 132;
 	const maxWidth = SIZE - margin * 2;
@@ -301,7 +353,11 @@ export async function renderQuoteCard(opts: QuoteCardOptions): Promise<Blob> {
 	drawFooter(ctx, margin, opts.site);
 
 	return await new Promise<Blob>((resolve, reject) => {
-		canvas.toBlob((blob) => (blob ? resolve(blob) : reject(new Error('toBlob failed'))), 'image/png');
+		try {
+			canvas.toBlob((blob) => (blob ? resolve(blob) : reject(new Error('toBlob failed'))), 'image/png');
+		} catch (e) {
+			reject(e);
+		}
 	});
 }
 

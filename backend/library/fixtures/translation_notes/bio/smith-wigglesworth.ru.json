@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "smith-wigglesworth",
+ "language": "ru",
+ "job_issue": 10047,
+ "references": [
+  {
+   "reference": "Mark 5:36b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  }
+ ]
+}

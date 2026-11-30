@@ -4,6 +4,7 @@
 	import { page } from '$app/stores';
 	import { afterNavigate, beforeNavigate, goto, onNavigate } from '$app/navigation';
 	import { flyCover, noteCoverTap } from '$lib/coverFlight';
+	import { turnChapter } from '$lib/chapterTurn';
 	import { midBook } from '$lib/midBook.svelte';
 	import { crossesLocale } from '$lib/localeNavigation';
 	import { theme } from '$lib/theme.svelte';
@@ -102,9 +103,10 @@
 	// and One Tap (which waits seconds before asking anyway) — on idle after load.
 	const pwaToasts = lazyComponent(() => import('$lib/components/PwaToasts.svelte'));
 	const oneTap = lazyComponent(() => import('$lib/components/OneTap.svelte'));
-	// The logo's feast marks (Pentecost's flames) burn a day or two a year, so
-	// their code, and the church calendar's, comes on idle, not with every page.
-	const logoMarks = lazyComponent(() => import('$lib/components/PentecostFlames.svelte'));
+	// The logo's feast marks (Pentecost's flames, the Christmas star, the Easter
+	// lily) burn a few days a year, so their code, and the church calendar's,
+	// comes on idle, not with every page.
+	const logoMarks = lazyComponent(() => import('$lib/components/LogoMarks.svelte'));
 	$effect(() => {
 		if (paletteUi.open) commandPalette.load();
 	});
@@ -213,6 +215,7 @@
 	// A tapped cover flies into the book page it opens ($lib/coverFlight;
 	// the tap is noted by <svelte:document> below).
 	onNavigate(flyCover);
+	onNavigate(turnChapter);
 
 	// Leaving a chapter is the safe moment to take a waiting app update.
 	afterNavigate(({ from, to }) => {

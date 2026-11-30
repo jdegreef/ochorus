@@ -1093,3 +1093,67 @@ class MedallionTests(SimpleTestCase):
         for base in ("c-s-lewis-a-life", "corrie-ten-boom-a-life", "elisabeth-elliot-a-life"):
             for slug in (base, f"{base}-teens", f"{base}-children"):
                 self.assertNotIn(slug, MEDALLIONS)
+
+
+class InkMatchesGroundTests(SimpleTestCase):
+    """Dark or light ink on a framed painting is a hand list (`INK_DARK`);
+    this is the measurement that keeps the list honest (cover idea #27).
+
+    It picks nothing. It fails when the list and the picture disagree: a
+    dark-ink ground that is not pale where the title lands, or a pale ground
+    set in white ink that nobody chose (`PALE_GROUND_WHITE_INK`)."""
+
+    def _framed_grounds(self):
+        import json
+
+        from library.covers import OG_MANIFEST
+
+        twins = json.loads(OG_MANIFEST.read_text())["twins"]
+        art = OG_MANIFEST.parent / "art"
+        for slug, twin in sorted(twins.items()):
+            ground = art / f"{slug}.jpg"
+            if "/" in slug or not (twin.get("layout") or "").startswith("framed"):
+                continue
+            if ground.is_file():
+                yield slug, ground
+
+    def test_ink_agrees_with_the_ground(self):
+        from library.covers import (
+            DARK_INK_FLOOR,
+            INK_DARK,
+            PALE_GROUND,
+            PALE_GROUND_WHITE_INK,
+            title_band_luminance,
+        )
+
+        dim, unchosen, seen, checked = [], [], set(), 0
+        for slug, ground in self._framed_grounds():
+            seen.add(slug)
+            checked += slug in INK_DARK
+            lum = title_band_luminance(ground)
+            if slug in INK_DARK and lum < DARK_INK_FLOOR:
+                dim.append(f"{slug} ({lum:.2f})")
+            if (
+                slug not in INK_DARK
+                and lum >= PALE_GROUND
+                and slug not in PALE_GROUND_WHITE_INK
+            ):
+                unchosen.append(f"{slug} ({lum:.2f})")
+        self.assertGreater(checked, 10, "found no dark-ink grounds to measure")
+        self.assertEqual(
+            dim,
+            [],
+            f"set in dark ink but darker than {DARK_INK_FLOOR} behind the title — "
+            "take it out of INK_DARK (both copies) or lighten the ground",
+        )
+        self.assertEqual(
+            unchosen,
+            [],
+            f"paler than {PALE_GROUND} behind the title but set in white ink — "
+            "move it to INK_DARK, or add it to covers.PALE_GROUND_WHITE_INK",
+        )
+        self.assertEqual(
+            sorted(PALE_GROUND_WHITE_INK - seen),
+            [],
+            "PALE_GROUND_WHITE_INK names a work that is no longer a framed ground",
+        )

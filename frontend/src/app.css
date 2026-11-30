@@ -583,6 +583,10 @@
 	--season-white: #f6ecd2;
 	--season-red: #e0625a;
 	--season-green: #86c08f;
+	/* A Christmas gift's ribbon and bow (routes/gift): decoration on the card's
+	   edge, never under text, so one deep red holds in every theme. */
+	--ribbon: #9c2a2a;
+	--ribbon-bow: #b8362f;
 	/* The sky over the hero by the hour of prayer ($lib/prayerHours): washed
 	   in along the band's top, under the scrim, so the text's contrast never
 	   rests on it (palettes.test.ts measures the scrim over a WHITE painting,
@@ -1253,6 +1257,59 @@
 ::view-transition-group(book-cover) {
 	animation-duration: 440ms;
 	animation-timing-function: cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+
+/* A turn to the next or previous chapter ($lib/chapterTurn): the chapter
+   alone slides a short way and fades, toward the reading start for Next and
+   from it for Previous, while the bar and the page around it hold still. In
+   RTL "toward the start" is rightward, so the distance flips. */
+:root {
+	--turn-shift: 2.5rem;
+}
+[dir='rtl'] {
+	--turn-shift: -2.5rem;
+}
+::view-transition-old(chapter),
+::view-transition-new(chapter) {
+	animation-duration: 300ms;
+	animation-timing-function: cubic-bezier(0.3, 0.7, 0.2, 1);
+	animation-fill-mode: both;
+}
+:root[data-turn='next']::view-transition-old(chapter) {
+	animation-name: turn-out-start;
+}
+:root[data-turn='next']::view-transition-new(chapter) {
+	animation-name: turn-in-end;
+}
+:root[data-turn='prev']::view-transition-old(chapter) {
+	animation-name: turn-out-end;
+}
+:root[data-turn='prev']::view-transition-new(chapter) {
+	animation-name: turn-in-start;
+}
+@keyframes turn-out-start {
+	to {
+		opacity: 0;
+		transform: translateX(calc(-1 * var(--turn-shift)));
+	}
+}
+@keyframes turn-in-end {
+	from {
+		opacity: 0;
+		transform: translateX(var(--turn-shift));
+	}
+}
+@keyframes turn-out-end {
+	to {
+		opacity: 0;
+		transform: translateX(var(--turn-shift));
+	}
+}
+@keyframes turn-in-start {
+	from {
+		opacity: 0;
+		transform: translateX(calc(-1 * var(--turn-shift)));
+	}
 }
 
 /* A loading placeholder: a block of parchment (the band's ground, warmed
@@ -3690,7 +3747,10 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
 	inset-inline: 0;
 	height: 2px;
 	z-index: var(--z-chrome);
-	background: var(--accent);
+	/* The ornament metal (gold; silver in a silver palette), not the link
+	   accent: the line is a book's gilt edge filling as you read, not
+	   something to press (beauty review #66). */
+	background: var(--ornament);
 	/* transform-origin takes no logical keyword, so RTL is flipped explicitly
 	   below — otherwise the bar fills from the left while the text runs
 	   right-to-left. */

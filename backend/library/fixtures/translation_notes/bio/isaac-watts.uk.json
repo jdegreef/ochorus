@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "isaac-watts",
+ "language": "uk",
+ "job_issue": 8892,
+ "references": [
+  {
+   "reference": "Jeremiah 12:1",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Hebrews 11:4",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "kind": "bio",
+ "slug": "smith-wigglesworth",
+ "language": "hi",
+ "job_issue": 8684,
+ "references": [
+  {
+   "reference": "Mark 5:36b",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Jeremiah 9:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 1:8b",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  }
+ ]
+}

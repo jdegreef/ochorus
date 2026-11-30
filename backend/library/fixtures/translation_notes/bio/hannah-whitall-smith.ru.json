@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "hannah-whitall-smith",
+ "language": "ru",
+ "job_issue": 10044,
+ "references": [
+  {
+   "reference": "John 16:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 16:23",
+   "status": "self_rendered"
+  }
+ ]
+}

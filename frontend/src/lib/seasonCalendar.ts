@@ -44,6 +44,10 @@ export interface CalendarEntry {
 	reading: DoorReading;
 	/** May be left out when the season is short (Advent only). */
 	spare?: true;
+	/** Read instead where the reading isn't in the reader's language: a
+	 *  chapter of a widely translated book on the same theme, so a smaller
+	 *  library still gets its calendar (seasonal idea #5). */
+	alt?: DoorReading;
 }
 
 const sermon = (slug: string, spare?: true): CalendarEntry => ({ reading: { kind: 'sermon', slug }, spare });
@@ -59,7 +63,7 @@ const chapter = (book: string, n: number, ref: string, spare?: true): CalendarEn
  * on Christmas Eve. Seven spares, one more than the shortest Advent (22 days)
  * needs.
  */
-export const ADVENT_DOORS: readonly CalendarEntry[] = [
+const ADVENT_READINGS: readonly CalendarEntry[] = [
 	// Waiting for the Lord
 	chapter('waiting-on-god', 30, 'Luke 12:36'), // For the Coming of His Son
 	sermon('the-practical-hope-of-the-lords-coming'), // Simpson, James 5:7-8
@@ -93,6 +97,50 @@ export const ADVENT_DOORS: readonly CalendarEntry[] = [
 	sermon('the-angels-message-and-song'), // Newton, Luke 2:8-14
 	sermon('the-story-of-the-birth-of-jesus') // Luther, Luke 2:1-14 — Christmas Eve
 ];
+
+const ch = (book: string, n: number, ref: string): DoorReading => ({ kind: 'chapter', book, chapter: n, ref });
+const wog = (n: number, ref: string) => ch('waiting-on-god', n, ref);
+const oti = (n: number, ref: string) => ch('on-the-incarnation', n, ref);
+const readingKey = (r: DoorReading) => (r.kind === 'sermon' ? r.slug : `${r.book}/${r.chapter}`);
+
+/**
+ * Each Advent door's stand-in, from the two Advent books nearly every
+ * language has: Murray's Waiting on God and Athanasius's On the Incarnation
+ * (13 of the 14 languages each). No chapter stands in twice, and none is a
+ * door of its own. The references are the chapter's own text.
+ */
+const ADVENT_ALTS: Readonly<Record<string, DoorReading>> = {
+	'the-practical-hope-of-the-lords-coming': wog(20, 'Isaiah 25:9'), // To Reveal Himself
+	'one-antidote-for-many-ills': wog(13, 'Psalm 37:7'), // Patiently
+	'waiting-only-upon-god': wog(3, 'Psalm 62:1'), // The God of Our Salvation
+	'the-appearing-of-the-grace-of-god': wog(25, 'Isaiah 64:4'), // For Unlooked-for Things
+	'comfort-ye-my-people': wog(23, 'Isaiah 40:31'), // The Almighty One
+	'waiting-and-singing': wog(12, 'Psalm 33:18'), // In Humble Fear and Hope
+	'the-first-apology/33': oti(38, 'Isaiah 35:4'), // Clear prophecies of God in the flesh
+	'the-first-apology/34': oti(36, 'Micah 5:2'), // Prophecies of His sovereignty
+	'the-immutability-of-god': wog(24, 'Isaiah 30:18'), // Its Certainty of Blessing
+	'brave-encouragements': wog(10, 'Psalm 27:14'), // Strong and of Good Courage
+	'the-joy-bringer': wog(26, 'Lamentations 3:25'), // To Know His Goodness
+	'the-heavenly-workers-and-the-earthly-watchers': wog(18, 'Psalm 130:6'), // For His Light in the Heart
+	'unto-us-a-child-is-born': oti(14, 'Isaiah 9:6'), // A portrait restored from the original
+	'bethlehem-and-its-good-news': oti(15, 'John 1:14'), // The Word condescended
+	'grace-and-truth': oti(16, 'John 1:17'), // He came to draw our sight to Himself
+	'behold-the-lamb-of-god': oti(54, 'John 1:29'), // The Word Incarnate
+	'the-mystery-of-godliness': oti(13, '1 Timothy 3:16'), // Was God to keep silence?
+	'hurlbuts-life-of-christ/4': wog(29, 'Luke 2:25'), // For Redemption (Simeon)
+	'hurlbuts-life-of-christ/5': oti(43, 'Luke 1:31'), // He came in human form
+	'hurlbuts-life-of-christ/6': wog(15, 'Luke 1:49'), // For More Than We Know
+	'hurlbuts-life-of-christ/7': wog(22, 'Luke 1:68'), // Who Waits on Us
+	'hurlbuts-life-of-christ/8': oti(4, 'Luke 2:7'), // Our creation and the Incarnation
+	'the-angels-message-and-song': oti(45, 'Luke 2:14'), // Creation shows the glory of God
+	'the-story-of-the-birth-of-jesus': oti(49, 'Luke 2:11') // His Birth and Miracles
+};
+
+/** Advent's doors, each with its stand-in. */
+export const ADVENT_DOORS: readonly CalendarEntry[] = ADVENT_READINGS.map((e) => ({
+	...e,
+	alt: ADVENT_ALTS[readingKey(e.reading)]
+}));
 
 /**
  * Lent's forty doors — not curated yet (Ash Wednesday 2027 is 10 February).
@@ -210,7 +258,9 @@ export interface Door {
 
 /** The book slugs a season's doors read from — what a loader must fetch. */
 export const doorBooks = (entries: readonly CalendarEntry[]): string[] => [
-	...new Set(entries.flatMap((e) => (e.reading.kind === 'chapter' ? [e.reading.book] : [])))
+	...new Set(
+		entries.flatMap((e) => [e.reading, e.alt].flatMap((r) => (r?.kind === 'chapter' ? [r.book] : [])))
+	)
 ];
 
 /**
@@ -227,14 +277,11 @@ export function resolveDoors(
 	const fitted = fitEntries(entries, w.days.length);
 	const en = lang === 'en';
 	const doors: Door[] = [];
-	w.days.forEach((day, i) => {
-		const r = fitted[i]?.reading;
-		if (!r) return;
-		const base = { n: i + 1, day, state: doorState(day, today) };
+	const door = (r: DoorReading, base: Pick<Door, 'n' | 'day' | 'state'>): Door | null => {
 		if (r.kind === 'sermon') {
 			const s = shelf.sermons.get(r.slug);
-			if (!s) return;
-			doors.push({
+			if (!s) return null;
+			return {
 				...base,
 				title: s.title,
 				source: '',
@@ -244,13 +291,12 @@ export function resolveDoors(
 				slug: r.slug,
 				chapter: 0,
 				hasModern: false
-			});
-			return;
+			};
 		}
 		const b = shelf.books.get(r.book);
 		const c = b?.chapters.find((ch) => ch.order === r.chapter);
-		if (!b || !c) return;
-		doors.push({
+		if (!b || !c) return null;
+		return {
 			...base,
 			title: c.title,
 			source: b.title,
@@ -260,7 +306,15 @@ export function resolveDoors(
 			slug: r.book,
 			chapter: r.chapter,
 			hasModern: !!b.has_modern_edition
-		});
+		};
+	};
+	w.days.forEach((day, i) => {
+		const e = fitted[i];
+		if (!e?.reading) return;
+		const base = { n: i + 1, day, state: doorState(day, today) };
+		// A language without the day's reading opens the door on its stand-in.
+		const d = door(e.reading, base) ?? (e.alt ? door(e.alt, base) : null);
+		if (d) doors.push(d);
 	});
 	return doors;
 }
