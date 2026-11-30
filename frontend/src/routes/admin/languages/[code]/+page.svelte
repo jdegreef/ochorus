@@ -8,6 +8,7 @@
 	import { batchId, jobOptions, loadPerPr, type BatchSettings } from '$lib/jobBatch';
 	import ProgressBar from '$lib/components/ProgressBar.svelte';
 	import LanguageSettingsCard from '$lib/components/LanguageSettingsCard.svelte';
+	import GoLiveSteps from '$lib/components/admin/GoLiveSteps.svelte';
 	import { checkLabels } from '$lib/languageHealth';
 	import { workPath } from '$lib/editionHref';
 	import type { WorkKind } from '$lib/reading-schema';
@@ -825,6 +826,13 @@
 							>
 								{deployState.detail}
 							</p>
+						{/if}
+
+						{#if !language.data?.is_source}
+							<GoLiveSteps
+								code={readiness.code}
+								canEdit={auth.can('language_admin', 'act', readiness.code)}
+							/>
 						{/if}
 					{/if}
 				</section>

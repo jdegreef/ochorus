@@ -641,6 +641,30 @@ export const checkAdminLanguageDeploy = (code: string) =>
 		`/api/admin/languages/${encodeURIComponent(code)}/deploy-check/`
 	);
 
+/** A launch step outside the app (edge rule, Search Console, …), ticked by hand. */
+export interface GoLiveStep {
+	id: string;
+	title: string;
+	why: string;
+	where: string;
+	/** Text to copy, already filled in for this language; may be empty. */
+	copy: string;
+	done: boolean;
+	by: string;
+	at: string | null;
+}
+
+export const getGoLiveSteps = (code: string) =>
+	apiFetch<{ code: string; steps: GoLiveStep[] }>(
+		`/api/admin/languages/${encodeURIComponent(code)}/golive-steps/`
+	);
+
+export const markGoLiveStep = (code: string, step: string, done: boolean) =>
+	apiFetch<{ code: string; step: string; done: boolean }>(
+		`/api/admin/languages/${encodeURIComponent(code)}/golive-steps/`,
+		{ method: 'POST', body: JSON.stringify({ step, done }) }
+	);
+
 export const getAdminLanguageDetail = (code: string) =>
 	apiFetch<AdminLanguageDetail>(`/api/admin/languages/${encodeURIComponent(code)}/`);
 
