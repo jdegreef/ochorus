@@ -827,6 +827,46 @@ INK_DARK = frozenset({
     "the-key-in-my-hand",
 }) | OPEN_WORD_BIBLE
 
+#: The band a framed cover sets its title in, as fractions of the ground
+#: (left, top, right, bottom): the middle of the plate, inside the frame.
+TITLE_BAND = (0.10, 0.39, 0.90, 0.57)
+
+#: How pale a framed ground must be behind its title before it is a candidate
+#: for dark ink, and how pale an `INK_DARK` ground must stay to keep it. Mean
+#: luminance 0-1 over `TITLE_BAND`. Measured 2026-11-29 over the 467 grounds:
+#: the median white-ink painting is 0.34, the palest dark-ink one 0.74.
+PALE_GROUND = 0.80
+DARK_INK_FLOOR = 0.70
+
+#: Framed grounds paler than `PALE_GROUND` behind the title that keep white
+#: ink on purpose, under a measured scrim (`art_scrim.py`). The contrast gate
+#: already holds their words readable; this list is so that a NEW pale ground
+#: is a choice someone makes, not an accident (cover idea #27, founder
+#: 2026-11-29: flag the disagreement rather than pick ink automatically).
+#: Moving one to `INK_DARK` needs its own `DARK_INK_BOXES_BY_SLUG` row.
+PALE_GROUND_WHITE_INK = frozenset({
+    "catechetical-lectures",
+    "the-god-of-all-comfort",
+    "the-person-and-work-of-the-holy-spirit",
+    "the-unselfishness-of-god",
+})
+
+
+def title_band_luminance(ground) -> float:
+    """Mean luminance (0-1) of a ground image behind the framed title."""
+    from PIL import Image
+
+    with Image.open(ground) as im:
+        grey = im.convert("L")
+        w, h = grey.size
+        left, top, right, bottom = TITLE_BAND
+        band = grey.crop(
+            (int(left * w), int(top * h), int(right * w), int(bottom * h))
+        ).resize((60, 20))
+        hist = band.histogram()
+    return sum(i * n for i, n in enumerate(hist)) / (sum(hist) * 255)
+
+
 #: `--cover-ink-dark` in `cover-type.css`.
 DARK_INK = (0x23, 0x1A, 0x24)
 
