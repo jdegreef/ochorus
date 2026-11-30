@@ -37,12 +37,12 @@ class NextTrainTests(SimpleTestCase):
     def test_next_departure(self):
         at = lambda *a: datetime(*a, tzinfo=UTC)  # noqa: E731
         self.assertEqual(
-            ops.next_train(at(2026, 11, 30, 0, 26)), at(2026, 11, 30, 3, 5)
+            ops.next_train(at(2026, 11, 30, 0, 26)), at(2026, 11, 30, 6, 5)
         )
         self.assertEqual(
-            ops.next_train(at(2026, 11, 30, 3, 5)), at(2026, 11, 30, 15, 5)
+            ops.next_train(at(2026, 11, 30, 6, 5)), at(2026, 11, 30, 13, 5)
         )
-        self.assertEqual(ops.next_train(at(2026, 11, 30, 22, 0)), at(2026, 12, 1, 3, 5))
+        self.assertEqual(ops.next_train(at(2026, 11, 30, 22, 0)), at(2026, 12, 1, 6, 5))
 
     def test_matches_the_workflow_cron(self):
         wf = Path(settings.BASE_DIR).parent / ".github/workflows/deploy-train.yml"
