@@ -33,6 +33,7 @@ import { availableNeeds } from '$lib/needFinder';
 import { startWith } from '$lib/sermonPicks';
 import { lengthBucket } from '$lib/sermonLength';
 import { DEFAULT_WPM } from '$lib/readingPace.svelte';
+import { seasonShelves, type ShelfSeason } from '$lib/seasonShelf';
 
 /**
  * The home page's public shelves — the hero's covers, Discover, the authors grid, the topic chips
@@ -97,6 +98,10 @@ export interface HomeShelves {
 	 *  these", three under 10 minutes, the three newest — and the shelf's size.
 	 *  Optional: an older snapshot has none, and the section hides. */
 	sermons?: HomeSermons;
+	/** "For this season": each season's row this language can fill
+	 *  ($lib/seasonShelf); the browser shows today's. Optional: an older
+	 *  snapshot has none, and the row hides. */
+	seasons?: Partial<Record<ShelfSeason, CoverBook[]>>;
 }
 
 /** A sermon row's fields — no topics, no dates: the row needs only these. */
@@ -300,6 +305,7 @@ export function deriveHomeShelves(
 		audiences,
 		tonight: tonightPool({ books, sermons, authors }, language, day),
 		sermons: homeSermons(sermons, day),
+		seasons: seasonShelves(books),
 		needs: availableNeeds(topics),
 		plans: { picks: pickByDay(startablePlans(plans), HOME_PLAN_COUNT, day, (p) => p.slug), total: plans.length }
 	};
