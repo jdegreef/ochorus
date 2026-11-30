@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "george-macdonald",
+ "language": "ja",
+ "job_issue": 10024,
+ "references": [
+  {
+   "reference": "Matthew 5:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 John 1:5",
+   "status": "self_rendered"
+  }
+ ]
+}
