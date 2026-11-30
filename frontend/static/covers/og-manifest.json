@@ -45139,6 +45139,21 @@
 				468
 			]
 		},
+		"ru/absolute-surrender": {
+			"ground": "6413a17cbbba2215c863a3d1c0c7ef7bb5acbcb7aa9ef8ae2b1fd58073114cef",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "c2d9ad23577738d6f729684c4e1b9b2939ac67ceae031d347c6d88b455d3426e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/acts-of-the-apostles": {
 			"ground": "792e03c5714ea0a2e0a9f1ba03bc7ca20fdaa6c3110be60853d968b4eb4616d8",
 			"style": "devotional",
@@ -45558,6 +45573,51 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"ru/gleanings-among-the-sheaves": {
+			"ground": "1f8fb354c5aa0b02f5ebed4af08745f23627c3f307652886eaabf61aadc599db",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "c2d9ad23577738d6f729684c4e1b9b2939ac67ceae031d347c6d88b455d3426e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"ru/godliness": {
+			"ground": "9e34f0a5fd347acedaa42be9b32f949cf34e957720670802f20c92dee3793600",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "c2d9ad23577738d6f729684c4e1b9b2939ac67ceae031d347c6d88b455d3426e",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[134, 102, 466, 131]
+				],
+				"title": [
+					[80, 348, 520, 445]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				299,
+				496
+			]
 		},
 		"ru/gospel-of-john": {
 			"ground": "088ad231a18f75d2a89fd591799faf2de43843accaed186101d64b1f66b5055d",
@@ -46232,6 +46292,21 @@
 				499
 			]
 		},
+		"ru/the-inner-chamber": {
+			"ground": "79010f789e3332f2dc11075dfb952e310f09b338b0e4311728480c14b2c775bc",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "c2d9ad23577738d6f729684c4e1b9b2939ac67ceae031d347c6d88b455d3426e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/the-life-of-trust-children": {
 			"ground": "31c97a01aaedc59341bce5bcf889e44be60c2654ef951155104d45ce15b9157e",
 			"style": "young",
@@ -46263,6 +46338,37 @@
 			"middle": [
 				326,
 				468
+			]
+		},
+		"ru/the-unselfishness-of-god": {
+			"ground": "f403c54fcaa4d986fbc69141c5e9938ae3fce90bd1d0a1c7224d7799d8a7bd38",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "c2d9ad23577738d6f729684c4e1b9b2939ac67ceae031d347c6d88b455d3426e",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[84, 268, 516, 373],
+					[224, 360, 376, 465]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				275,
+				520
 			]
 		},
 		"ru/titus": {
