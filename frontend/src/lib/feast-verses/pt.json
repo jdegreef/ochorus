@@ -34,5 +34,35 @@
 		"book": "Atos",
 		"passage": "2:6",
 		"text": "Quando se ouviu este som, a multidão se ajuntou e ficou perplexa, porque cada um os ouvia falar na sua própria língua."
+	},
+	"forgive": {
+		"book": "Lucas",
+		"passage": "23:34",
+		"text": "Jesus disse: “Pai, perdoa-lhes, pois eles não sabem o que estão fazendo.” Dividindo as suas vestes entre si, lançaram sortes."
+	},
+	"paradise": {
+		"book": "Lucas",
+		"passage": "23:43",
+		"text": "Jesus lhe disse: “Em verdade te digo, hoje estarás comigo no Paraíso."
+	},
+	"behold": {
+		"book": "João",
+		"passage": "19:26–27",
+		"text": "Quando Jesus, pois, viu sua mãe e o discípulo a quem ele amava em pé ali, disse a sua mãe: “Mulher, eis aí o seu filho! Depois disse ao discípulo: “Eis aí a sua mãe!” E daquela hora em diante, o discípulo a levou para a sua própria casa."
+	},
+	"forsaken": {
+		"book": "Mateus",
+		"passage": "27:46",
+		"text": "Por volta da nona hora, Jesus clamou em alta voz, dizendo: “Eli, Eli, lima sabactâni?” Isto é: “Deus meu, Deus meu, por que me abandonaste?"
+	},
+	"thirst": {
+		"book": "João",
+		"passage": "19:28",
+		"text": "Depois disso, Jesus, vendo que todas as coisas já estavam consumadas, para que a Escritura se cumprisse, disse: “Tenho sede!"
+	},
+	"commend": {
+		"book": "Lucas",
+		"passage": "23:46",
+		"text": "Jesus, clamando com alta voz, disse: “Pai, nas tuas mãos entrego o meu espírito!” Tendo dito isso, ele expirou."
 	}
 }

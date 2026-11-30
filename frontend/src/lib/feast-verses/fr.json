@@ -34,5 +34,35 @@
 		"book": "Actes",
 		"passage": "2:6",
 		"text": "Au bruit qui eut lieu, la multitude accourut, et elle fut confondue parce que chacun les entendait parler dans sa propre langue."
+	},
+	"forgive": {
+		"book": "Luc",
+		"passage": "23:34",
+		"text": "Jésus dit: Père, pardonne-leur, car ils ne savent ce qu’ils font. Ils se partagèrent ses vêtements, en tirant au sort."
+	},
+	"paradise": {
+		"book": "Luc",
+		"passage": "23:43",
+		"text": "Jésus lui répondit: Je te le dis en vérité, aujourd’hui tu seras avec moi dans le paradis."
+	},
+	"behold": {
+		"book": "Jean",
+		"passage": "19:26–27",
+		"text": "Jésus, voyant sa mère, et auprès d’elle le disciple qu’il aimait, dit à sa mère: Femme, voilà ton fils. Puis il dit au disciple: Voilà ta mère. Et, dès ce moment, le disciple la prit chez lui."
+	},
+	"forsaken": {
+		"book": "Matthieu",
+		"passage": "27:46",
+		"text": "Et vers la neuvième heure, Jésus s’écria d’une voix forte: Éli, Éli, lama sabachthani? c’est-à-dire: Mon Dieu, mon Dieu, pourquoi m’as-tu abandonné?"
+	},
+	"thirst": {
+		"book": "Jean",
+		"passage": "19:28",
+		"text": "Après cela, Jésus, qui savait que tout était déjà consommé, dit, afin que l’Écriture fût accomplie: J’ai soif."
+	},
+	"commend": {
+		"book": "Luc",
+		"passage": "23:46",
+		"text": "Jésus s’écria d’une voix forte: Père, je remets mon esprit entre tes mains. Et, en disant ces paroles, il expira."
 	}
 }

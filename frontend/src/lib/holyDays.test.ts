@@ -1,5 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { feastVerse, holyDay, holyDayTitleKey, isQuietDay } from './holyDays';
+import {
+	feastVerse,
+	goodFridayVerse,
+	holyDay,
+	holyDayTitleKey,
+	holyDayVerse,
+	isQuietDay,
+	SEVEN_WORDS
+} from './holyDays';
 
 const at = (y: number, m: number, d: number, h = 10) => new Date(y, m - 1, d, h);
 
@@ -83,5 +91,29 @@ describe('feastVerse', () => {
 				expect((await feastVerse(lang, key))?.text, `${lang} ${key}`).toBeTruthy();
 			}
 		}
+	});
+});
+
+describe('goodFridayVerse', () => {
+	const at = (h: number, min = 0) => new Date(2027, 2, 26, h, min);
+	it('reads the seven last words through the three hours, in order', () => {
+		expect(goodFridayVerse(at(11, 59))).toBe('finished');
+		expect(goodFridayVerse(at(12))).toBe('forgive');
+		expect(goodFridayVerse(at(12, 30))).toBe('paradise');
+		expect(goodFridayVerse(at(13))).toBe('behold');
+		expect(goodFridayVerse(at(13, 35))).toBe('forsaken');
+		expect(goodFridayVerse(at(14))).toBe('thirst');
+		expect(goodFridayVerse(at(14, 20))).toBe('finished');
+		expect(goodFridayVerse(at(14, 59))).toBe('commend');
+		expect(goodFridayVerse(at(15))).toBe('finished');
+	});
+	it('reads it on Good Friday only', () => {
+		expect(holyDayVerse('goodFriday', at(12))).toBe('forgive');
+		expect(holyDayVerse('easter', at(12))).toBe('risen');
+	});
+	it('has every word in every locale', async () => {
+		for (const lang of ['en', 'es', 'ar', 'am', 'ja', 'ru'])
+			for (const w of SEVEN_WORDS)
+				expect((await feastVerse(lang, w))?.text, `${lang} ${w}`).toBeTruthy();
 	});
 });

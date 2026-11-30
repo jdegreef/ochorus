@@ -32,7 +32,20 @@ export type HolyDay =
 
 /** The verse each day reads (a key of a feast-verses file); none on Holy
  *  Saturday, the day of silence. */
-export type FeastVerse = 'birth' | 'glory' | 'mercies' | 'arise' | 'finished' | 'risen' | 'tongues';
+export type FeastVerse =
+	'birth' | 'glory' | 'mercies' | 'arise' | 'finished' | 'risen' | 'tongues' | SevenWord;
+
+/** The seven last words from the cross, in the order they are kept. */
+export const SEVEN_WORDS = [
+	'forgive',
+	'paradise',
+	'behold',
+	'forsaken',
+	'thirst',
+	'finished',
+	'commend'
+] as const;
+export type SevenWord = (typeof SEVEN_WORDS)[number];
 
 export const HOLY_DAY_VERSE: Readonly<Record<HolyDay, FeastVerse | null>> = {
 	christmasEve: 'birth', // Luke 2:11
@@ -96,6 +109,22 @@ export function holyDay(date: Date, t: Tradition = 'western', lang = 'en'): Holy
 		return 'lunarNewYear';
 	return null;
 }
+
+/**
+ * Good Friday's verse at `date`'s hour. Through the three hours, noon to
+ * three, when darkness covered the land, the seven last words are read one
+ * after another, each for a seventh of the time (Luke 23:34 at noon, Luke
+ * 23:46 at the ninth hour's approach); before and after, "It is finished".
+ */
+export function goodFridayVerse(date: Date): FeastVerse {
+	const minutes = (date.getHours() - 12) * 60 + date.getMinutes();
+	if (minutes < 0 || minutes >= 180) return 'finished';
+	return SEVEN_WORDS[Math.floor((minutes * SEVEN_WORDS.length) / 180)];
+}
+
+/** The verse a holy day reads at `date`. */
+export const holyDayVerse = (d: HolyDay, date: Date): FeastVerse | null =>
+	d === 'goodFriday' ? goodFridayVerse(date) : HOLY_DAY_VERSE[d];
 
 /** A holy day's title key. Epiphany is Theophany in the Orthodox churches. */
 export function holyDayTitleKey(d: HolyDay, t: Tradition = 'western'): string {
