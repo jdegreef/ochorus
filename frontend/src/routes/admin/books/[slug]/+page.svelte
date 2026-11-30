@@ -5,6 +5,8 @@
 	import { adminResource } from '$lib/adminResource.svelte';
 	import AdminGate from '$lib/components/AdminGate.svelte';
 	import QueueFixButton from '$lib/components/QueueFixButton.svelte';
+	import JobBatchControls from '$lib/components/admin/JobBatchControls.svelte';
+	import { batchId, jobOptions, type BatchSettings } from '$lib/jobBatch';
 	import ReachCurve from '$lib/components/ReachCurve.svelte';
 	import PublishToggle from '$lib/components/PublishToggle.svelte';
 	import { SOURCE_LABELS } from '$lib/adminCatalog';
@@ -81,15 +83,48 @@
 		const st = stageOf(m);
 		return (st === 'none' || st === 'closed' || st === 'unknown') && auth.can('translate', 'suggest', m.code);
 	};
-	async function translate(slug: string, m: Missing) {
+	// How the next press ships. Into many languages, one PR per language is the
+	// usual shape, so this page starts at 1 rather than the remembered size.
+	let batch = $state<BatchSettings>({ perPr: 1, urgent: false, note: '' });
+	let fillingAll = $state(false);
+
+	async function translate(slug: string, m: Missing, batchOf = '') {
 		filing[m.code] = true;
 		try {
-			await createAdminTranslationJob({ type: 'book', slug, language: m.code });
+			await createAdminTranslationJob({
+				type: 'book',
+				slug,
+				language: m.code,
+				...jobOptions(batch, batchOf)
+			});
 			filed[m.code] = { stage: 'queued' };
 		} catch (e) {
 			filed[m.code] = { error: e instanceof Error ? e.message : 'Could not file the job.' };
 		} finally {
 			filing[m.code] = false;
+		}
+	}
+
+	/** File the book into every language still missing it, as one batch. */
+	async function translateAll(slug: string, missing: Missing[]) {
+		const todo = missing.filter(canFile);
+		if (!todo.length) return;
+		if (
+			!confirm(
+				`Queue ${slug} into ${todo.length} language${todo.length === 1 ? '' : 's'}` +
+					`${batch.urgent ? ', urgent' : ''}? This opens ${todo.length} GitHub issue` +
+					`${todo.length === 1 ? '' : 's'}.`
+			)
+		)
+			return;
+		fillingAll = true;
+		const id = batchId(`${slug}-all`);
+		try {
+			// Sequential, like the language page's "Queue all": gentle on GitHub,
+			// and each row shows its own result as it lands.
+			for (const m of todo) await translate(slug, m, id);
+		} finally {
+			fillingAll = false;
 		}
 	}
 
@@ -224,6 +259,23 @@
 						<p class="mt-1 text-small text-muted">
 							Where each language's translation job stands. Filing one opens a GitHub issue a worker picks up.
 						</p>
+						{@const fileable = b.untranslated.languages.filter(canFile)}
+						{#if auth.canQueueTranslations && fileable.length > 1}
+							<div class="mt-3 flex flex-col gap-3">
+								<JobBatchControls bind:settings={batch} />
+								<div>
+									<button
+										class="btn btn-sm btn-primary"
+										disabled={fillingAll}
+										aria-busy={fillingAll ? 'true' : undefined}
+										onclick={() => translateAll(b.slug, b.untranslated!.languages)}
+									>
+										{#if fillingAll}<span class="btn-spinner" aria-hidden="true"></span>{/if}
+										Translate into all {fileable.length} missing languages
+									</button>
+								</div>
+							</div>
+						{/if}
 					{/if}
 					<ul class="mt-3 divide-y divide-border rounded-card border border-border">
 						{#each b.untranslated.languages as m (m.code)}

@@ -313,6 +313,10 @@ export interface JobBoardRow {
 	status: JobBoardStatus;
 	/** The open PR shipping it, when there is one. */
 	pr_url: string | null;
+	/** `urgent` jobs are taken before older ones. */
+	priority?: 'normal' | 'urgent';
+	/** The batch the job was filed in ('' when none). */
+	batch?: string;
 	created_at: string;
 	updated_at: string;
 }
@@ -330,6 +334,13 @@ export interface JobsBoard {
 /** Every open job; `refresh` skips the server's ~2-minute cached read. */
 export const getJobsBoard = (refresh = false) =>
 	apiFetch<JobsBoard>(`/api/admin/jobs/${refresh ? '?refresh=1' : ''}`);
+
+/** Release a worker's claim, or withdraw a job (closed as not planned). */
+export const actOnJob = (number: number, action: 'release' | 'withdraw') =>
+	apiFetch<{ number: number; action: string; ok: boolean }>('/api/admin/jobs/action/', {
+		method: 'POST',
+		body: JSON.stringify({ number, action })
+	});
 
 // --- System status (/admin/status) -------------------------------------------
 // When each scheduled job last ran (JobHeartbeat) and whether email goes out.
@@ -800,6 +811,9 @@ export interface AdminTranslationJob {
 	url: string;
 	number: number;
 	state: 'queued' | 'in_progress';
+	priority?: 'normal' | 'urgent';
+	batch?: string;
+	per_pr?: number | null;
 	created_at: string;
 }
 
@@ -834,11 +848,22 @@ export const countJobsByLanguageType = (
 	return counts;
 };
 
-export const createAdminTranslationJob = (body: {
-	type: TranslationJobType;
-	slug: string;
-	language: string;
-}) =>
+/** How a set of jobs filed together ships: ahead of older jobs or not, as one
+ *  batch of `per_pr` items per PR, with a note for the worker. */
+export interface JobBatchOptions {
+	priority?: 'normal' | 'urgent';
+	batch?: string;
+	per_pr?: number;
+	note?: string;
+}
+
+export const createAdminTranslationJob = (
+	body: {
+		type: TranslationJobType;
+		slug: string;
+		language: string;
+	} & JobBatchOptions
+) =>
 	apiFetch<{ job: AdminTranslationJob; created: boolean }>('/api/admin/translation-jobs/', {
 		method: 'POST',
 		body: JSON.stringify(body)

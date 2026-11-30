@@ -44,6 +44,18 @@ three of them gives none of them one.
    is an AI draft of a campaign email someone is waiting on — a few hundred
    words, minutes of work, and it ships nothing to the repo. Take the oldest
    email job before any other type, whatever its age (recipe: "email" below).
+   **Then urgent jobs.** An issue labelled `priority:urgent` (the admin's
+   "Urgent" box) comes before every non-urgent job, oldest urgent first.
+   **Batches.** When the job's JSON block carries `"batch"` (and usually
+   `"per_pr"`), it was filed with others by one "Queue all" press: take up to
+   `per_pr` open jobs of that SAME batch together (same language, oldest first,
+   none live-claimed), claim each, and ship them as ONE PR whose body lists
+   every job's title line plus a `Closes #N` for each. No `per_pr` means one
+   job per PR. A `**Note from the admin:**` line in the body is an instruction
+   for this job (a Bible choice, verses to keep): follow it unless it breaks a
+   guardrail, and say in the PR body that you did. Jobs without a batch keep
+   the one-job default (or the founder's standing batch sizes, when a session
+   is told to batch).
 2. **Conflict gate.** For every job issue carrying the `in-progress` label:
    - updated **≥ 6 hours ago** → stale claim (a crashed run); comment that
      you're reclaiming it, remove the label, and treat it as queued.
