@@ -92,7 +92,8 @@
 		priority = false,
 		eager = false,
 		byline = false,
-		thumb = false
+		thumb = false,
+		portrait = null
 	}: {
 		/** Any `CoverBook` fits; a tile or search hit carries just these fields. */
 		book: CoverFace;
@@ -114,6 +115,11 @@
 		/** Drawn in a fixed slot no wider than 80px (a search row, a list fan):
 		 * ask for the 160px variant at 1x rather than the 320 (`coverThumbSrcset`). */
 		thumb?: boolean;
+		/** A face for a PLATE — a sermon's preacher, a writer's biography — worn
+		 *  in the biographies' medallion above the title (homepage beauty #5),
+		 *  toned sepia in CSS as `build_medallions.py` tones a cut one. A shelf of
+		 *  sermon plates was one tile repeated; the face tells them apart. */
+		portrait?: string | null;
 	} = $props();
 
 	// Keyed by the URL they describe, not free-floating: the book page renders
@@ -261,7 +267,9 @@
 	);
 	/** A biography's portrait medallion (`coverMedallions.ts`), over a framed
 	 *  painting only: a layout composes its own page. */
-	const medallion = $derived(isArt && !layout ? medallionFor(book.slug) : null);
+	const medallion = $derived(
+		isArt && !layout ? medallionFor(book.slug) : !isArt && !book.cover_url ? portrait : null
+	);
 	const medallionSource = $derived(
 		medallion ? { src: assetUrl(medallion) } : { src: '' }
 	);
@@ -316,7 +324,7 @@
 			     centre the numeral and the words together. -->
 			<!-- A biography's subject in a medallion above the title
 			     (`coverMedallions.ts`); its volume numeral rides on the rim. -->
-			{#if medallion}<div class="medallion">
+			{#if medallion}<div class="medallion" class:toned={medallion === portrait}>
 					<img src={medallionSource.src} alt="" use:hydrateSrc={medallionSource} />{#if volume}<div class="volume" {lang}>{volume}</div>{/if}
 				</div>
 			{:else if volume}<div class="volume" {lang}>{volume}</div>{/if}

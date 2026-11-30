@@ -5,6 +5,7 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { readingMinutes, readingTime } from '$lib/reading';
 	import { sermonArt, sermonCoverFace } from '$lib/sermonArt';
+	import { platePortrait } from '$lib/portraits';
 	import { inkSafe } from '$lib/coverArt';
 	import { scrollEdges } from '$lib/actions/scrollEdges';
 	import BookCard from '$lib/components/BookCard.svelte';
@@ -62,7 +63,12 @@
 		has_modern_edition: false
 	});
 
-	function card(item: TonightItem): { book: CoverBook; href: string; kind: string } {
+	function card(item: TonightItem): {
+		book: CoverBook;
+		href: string;
+		kind: string;
+		portrait?: string | null;
+	} {
 		const words = wordsOf(item);
 		if (item.kind === 'book') {
 			return { book: item.book, href: `/books/${item.book.slug}`, kind: t('search.typeBook') };
@@ -71,7 +77,9 @@
 			return {
 				book: { ...sermonCoverFace(item.sermon), ...plateExtras(words) },
 				href: `/sermons/${item.sermon.slug}`,
-				kind: t('search.typeSermon')
+				kind: t('search.typeSermon'),
+				// The preacher's face on the plate (homepage beauty #5).
+				portrait: platePortrait(item.sermon.author.slug)
 			};
 		}
 		const w = item.writer;
@@ -93,7 +101,8 @@
 				...plateExtras(words)
 			},
 			href: `/authors/${w.slug}#bio`,
-			kind
+			kind,
+			portrait: platePortrait(w.slug)
 		};
 	}
 </script>
@@ -111,6 +120,7 @@
 					{@const label = `${c.kind} · ${readingTime(wordsOf(item))}`}
 					<BookCard
 						book={c.book}
+						portrait={c.portrait}
 						showAuthor={item.kind !== 'bio'}
 						showSeries={false}
 						link={{
