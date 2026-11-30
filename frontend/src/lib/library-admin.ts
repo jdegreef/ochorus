@@ -1095,6 +1095,8 @@ export interface ReviewItem {
 	lane: ReviewLane;
 	/** Reader impact — the default order (backend library/review_impact.py). */
 	impact: ReviewImpact;
+	/** Exposure × likelihood of a mistake — the `risk` sort (backend library/review_risk.py). */
+	risk?: { score: number; likelihood: number; exposure: number; reasons: string[] };
 }
 
 /**
