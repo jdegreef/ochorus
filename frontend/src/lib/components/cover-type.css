@@ -767,11 +767,6 @@
 	border-radius: 50%;
 	object-fit: cover;
 }
-/* A plate's face (BookCover `portrait`): the author photo as it is, toned here
-   to the cut medallions' sepia so a photograph sits with the plate's colour. */
-.cover-type .medallion.toned img {
-	filter: grayscale(1) sepia(0.35) contrast(1.05);
-}
 .cover-type .medallion .volume {
 	position: absolute;
 	left: 50%;

@@ -464,6 +464,12 @@
 </div>
 
 <style>
+	/* A plate's face (the `portrait` prop): the author photo as it is, toned to
+	   the cut medallions' sepia so a photograph sits with the plate's colour.
+	   Scoped here, not in cover-type.css, which the og twins are drawn from. */
+	.medallion.toned img {
+		filter: grayscale(1) sepia(0.35) contrast(1.05);
+	}
 	/* Lamplight only: the page is dark, and a bright painting beside it glares. */
 	:global(:root:not([data-theme='light'], [data-theme='sepia'])) .cover-edge.bright {
 		filter: brightness(0.88);
