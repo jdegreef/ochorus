@@ -200,7 +200,7 @@ describe('loadCalendar', () => {
 		const calls: string[] = [];
 		let hurlbutFails = true;
 		vi.doMock('./library-public', () => ({
-			listSermons: async () => [],
+			listSermonPicks: async () => [],
 			getBookExact: async (slug: string, lang: string) => {
 				calls.push(slug);
 				if (slug === 'the-first-apology') throw new ApiError(404, null);

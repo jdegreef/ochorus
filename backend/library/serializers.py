@@ -11,6 +11,7 @@ from rest_framework import serializers
 
 from .alternate_titles import alternate_titles
 from .book_ages import BOOK_AGES
+from .book_kinds import book_kind
 from .contemporize import MODERN_LANGUAGE
 from .cover_face import COVER_AUTHOR_FIELDS, cover_face, cover_tone
 from .curated_art import credit
@@ -2130,7 +2131,8 @@ class BookDetailSerializer(BookListSerializer):
         return treated_passages(obj.pk)
 
     # How many related books to surface, and how much a shared topic counts
-    # relative to sharing the author (a shared topic is the stronger signal).
+    # relative to sharing the writer or series (a shared topic is the stronger
+    # signal). A book by the same writer AND in the same series counts once.
     RELATED_LIMIT = 6
     TOPIC_WEIGHT = 2
     AUTHOR_WEIGHT = 1
@@ -2238,10 +2240,19 @@ class BookDetailSerializer(BookListSerializer):
         return _topic_chips(obj.language, entries__book_slug=obj.slug)
 
     def get_related(self, obj):
-        """"More like this" — other books in the same language ranked by how
-        many topics they share with this one (the strong signal), then a boost
-        for being by the same author. Books present only in another language are
-        excluded, so every suggestion is one the reader can open here."""
+        """"More like this" — other books in the same language, of the same
+        KIND (audience and genre, ``book_kinds``), ranked by how many topics
+        they share with this one (the strong signal), then a boost for being by
+        the same writer or in the same series. Books present only in another
+        language are excluded, so every suggestion is one the reader can open
+        here.
+
+        Kind first, because the signals below can't see it: a shared topic
+        shelf (Pilgrim's Progress sits on grown-ups' shelves and the children's)
+        and above all a shared imprint byline, which spans a theology book and
+        a children's fantasy series alike. An imprint (``Author.is_imprint``)
+        is therefore no writer signal at all — the same reason the plan page's
+        "More like this" leaves it out (``relatedPlans``)."""
         scores: dict[str, int] = {}
 
         # Shared-topic overlap: how many of this work's topics each other work
@@ -2259,15 +2270,23 @@ class BookDetailSerializer(BookListSerializer):
             for row in overlaps:
                 scores[row["book_slug"]] = row["shared"] * self.TOPIC_WEIGHT
 
-        # Same-author boost — limited to works published in this language.
-        author_slugs = (
-            Book.objects.filter(
-                author_id=obj.author_id, language=obj.language, is_published=True
-            )
+        # Same-writer and same-series boosts — limited to works published in
+        # this language. One query for both.
+        kin = Q(series_id=obj.series_id) if obj.series_id else Q(pk__in=[])
+        if not obj.author.is_imprint:
+            kin |= Q(author_id=obj.author_id)
+        kin_rows = (
+            Book.objects.filter(kin, language=obj.language, is_published=True)
             .exclude(slug=obj.slug)
-            .values_list("slug", flat=True)
+            .values_list("slug", "author_id", "series_id")
         )
-        for slug in author_slugs:
+        author_set: set[str] = set()
+        series_set: set[str] = set()
+        for slug, author_id, series_id in kin_rows:
+            if author_id == obj.author_id and not obj.author.is_imprint:
+                author_set.add(slug)
+            if obj.series_id and series_id == obj.series_id:
+                series_set.add(slug)
             scores[slug] = scores.get(slug, 0) + self.AUTHOR_WEIGHT
 
         # A young-reader edition of THIS work shares its author (and often its
@@ -2280,15 +2299,18 @@ class BookDetailSerializer(BookListSerializer):
         if not scores:
             return []
 
-        candidates = (
-            Book.objects.filter(
+        kind = book_kind(obj)
+        candidates = [
+            b
+            for b in Book.objects.filter(
                 slug__in=scores.keys(), language=obj.language, is_published=True
             )
-            .select_related("author")
+            .select_related("author", "series")
             .defer(*AUTHOR_CARD_DEFER)
             .prefetch_related(card_author_translations(obj.language))
             .annotate(**BOOK_CARD_ANNOTATIONS)
-        )
+            if book_kind(b) == kind
+        ]
         ranked = sorted(
             candidates, key=lambda b: (-scores.get(b.slug, 0), b.sort_order, b.title)
         )
@@ -2296,13 +2318,13 @@ class BookDetailSerializer(BookListSerializer):
         data = BookListSerializer(top, many=True, context=self.context).data
 
         # Why each work is suggested, so the page can label it: another book by
-        # the same author, else one that shares a topic shelf. Only the reason
-        # KIND (and, for a topic, its slug) is returned — the page composes the
-        # visible label from data it already holds (the card's own author name,
-        # the book's localized topic titles), so this stays language-agnostic and
-        # adds no query per candidate. Same-author wins when a work is both, as it
-        # is the clearer label. One extra query, over only the works returned.
-        author_set = set(author_slugs)
+        # the same writer, else one in the same series, else one that shares a
+        # topic shelf. Only the reason KIND (and, for a topic, its slug) is
+        # returned — the page composes the visible label from data it already
+        # holds (the card's own author name, the book's localized topic titles),
+        # so this stays language-agnostic and adds no query per candidate. Same
+        # writer wins when a work is several, as it is the clearer label. One
+        # extra query, over only the works returned.
         shared_topic: dict[str, str] = {}
         if topic_ids:
             rows = (
@@ -2318,6 +2340,8 @@ class BookDetailSerializer(BookListSerializer):
             slug = item["slug"]
             if slug in author_set:
                 item["reason"] = {"kind": "author"}
+            elif slug in series_set:
+                item["reason"] = {"kind": "series"}
             elif slug in shared_topic:
                 item["reason"] = {"kind": "topic", "topic": shared_topic[slug]}
             else:
