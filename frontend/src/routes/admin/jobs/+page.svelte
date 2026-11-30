@@ -1,7 +1,8 @@
 <script lang="ts">
 	import { adminResource } from '$lib/adminResource.svelte';
 	import AdminGate from '$lib/components/AdminGate.svelte';
-	import { adminEditionHref, getJobsBoard } from '$lib/library-admin';
+	import { auth } from '$lib/auth.svelte';
+	import { actOnJob, adminEditionHref, getJobsBoard } from '$lib/library-admin';
 	import type { JobBoardRow, JobBoardStatus, JobsBoard } from '$lib/library-admin';
 	import { relativeTime } from '$lib/relativeTime';
 
@@ -48,6 +49,7 @@
 			.sort(
 				(a, b) =>
 					ORDER.indexOf(a.status) - ORDER.indexOf(b.status) ||
+					Number(b.priority === 'urgent') - Number(a.priority === 'urgent') ||
 					a.created_at.localeCompare(b.created_at)
 			)
 	);
@@ -94,6 +96,29 @@
 			: j.type === 'sermon'
 				? `/admin/sermons/${encodeURIComponent(j.slug)}`
 				: null;
+	// Release a stalled claim / withdraw a queued job, from this page. Both edit a
+	// GitHub issue, so each asks first; the row then waits on a refresh.
+	const canAct = $derived(auth.canQueueTranslations);
+	let acting = $state<Record<string, boolean>>({});
+	let acted = $state<Record<string, string>>({});
+	async function act(j: JobBoardRow, action: 'release' | 'withdraw') {
+		const n = j.number;
+		if (n == null) return;
+		const what =
+			action === 'release'
+				? `Release the worker's claim on #${j.number}? The next run may take it.`
+				: `Withdraw #${j.number} (${j.title} → ${j.language})? It closes as not planned.`;
+		if (!confirm(what)) return;
+		acting[j.url] = true;
+		try {
+			await actOnJob(n, action);
+			acted[j.url] = action === 'release' ? 'Released' : 'Withdrawn';
+		} catch (e) {
+			acted[j.url] = e instanceof Error ? e.message : 'Failed';
+		} finally {
+			acting[j.url] = false;
+		}
+	}
 	const KIND_LABEL: Record<JobBoardRow['kind'], string> = {
 		translation: 'Translation',
 		content_edit: 'Content fix'
@@ -214,7 +239,11 @@
 										<span class="font-normal text-muted">→ {j.language}</span>
 									</span>
 									<span class="text-small text-muted">
-										{KIND_LABEL[j.kind]} · {j.type} · filed {ago(
+										{#if j.priority === 'urgent'}<span class="font-semibold text-danger">
+												Urgent
+											</span> ·
+										{/if}{KIND_LABEL[j.kind]} · {j.type}{#if j.batch}
+											· batch {j.batch}{/if} · filed {ago(
 											j.created_at
 										)}{#if j.status === 'in_progress' || j.status === 'stalled'}
 											· last touched {ago(j.updated_at)}{/if}
@@ -224,6 +253,17 @@
 									<span class="font-semibold {STATUS[j.status].tone}">
 										{STATUS[j.status].label}
 									</span>
+									{#if acted[j.url]}
+										<span class="text-muted">{acted[j.url]}</span>
+									{:else if canAct && j.number && (j.status === 'stalled' || j.status === 'queued')}
+										<button
+											class="font-semibold text-accent hover:underline disabled:opacity-50"
+											disabled={acting[j.url]}
+											onclick={() => act(j, j.status === 'stalled' ? 'release' : 'withdraw')}
+										>
+											{j.status === 'stalled' ? 'Release claim' : 'Withdraw'}
+										</button>
+									{/if}
 									{#if j.pr_url}<a
 											href={j.pr_url}
 											class="text-accent hover:underline"

@@ -75,6 +75,8 @@ def translation_rows(queue: job_status.Queue, now=None) -> list[dict]:
                 # edition already shipped and the issue was left open.
                 "status": status_of[key],
                 "pr_url": queue.pr_for(key),
+                "priority": job.get("priority", "normal"),
+                "batch": job.get("batch", ""),
                 "created_at": job.get("created_at", ""),
                 "updated_at": job.get("updated_at", ""),
             }
@@ -99,6 +101,8 @@ def content_edit_rows() -> list[dict]:
             "url": job.get("url", ""),
             "status": job["state"],
             "pr_url": None,
+            "priority": "normal",
+            "batch": "",
             "created_at": job.get("created_at", ""),
             "updated_at": job.get("created_at", ""),
         }

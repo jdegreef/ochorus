@@ -4,6 +4,8 @@
 	import { auth } from '$lib/auth.svelte';
 	import { adminResource } from '$lib/adminResource.svelte';
 	import AdminGate from '$lib/components/AdminGate.svelte';
+	import JobBatchControls from '$lib/components/admin/JobBatchControls.svelte';
+	import { batchId, jobOptions, loadPerPr, type BatchSettings } from '$lib/jobBatch';
 	import ProgressBar from '$lib/components/ProgressBar.svelte';
 	import LanguageSettingsCard from '$lib/components/LanguageSettingsCard.svelte';
 	import { checkLabels } from '$lib/languageHealth';
@@ -43,6 +45,8 @@
 	let jobsConfigured = $state<boolean | null>(null);
 	let queueing = $state<string | null>(null); // "type:slug" while POSTing
 	let queueError = $state<string | null>(null);
+	// How the next queue press ships (urgent, items per PR, a worker note).
+	let batch = $state<BatchSettings>({ perPr: loadPerPr(), urgent: false, note: '' });
 
 	// Readiness: fetched separately from the detail payload because the Bible
 	// check makes a live API call. Failure is non-fatal — the page is still
@@ -258,8 +262,13 @@
 
 	// One POST + the dedup that both the single and bulk paths need — kept in one
 	// place so they can't drift.
-	async function postJob(type: TranslationJobType, slug: string) {
-		const res = await createAdminTranslationJob({ type, slug, language: data.code });
+	async function postJob(type: TranslationJobType, slug: string, batchOf = '') {
+		const res = await createAdminTranslationJob({
+			type,
+			slug,
+			language: data.code,
+			...jobOptions(batch, batchOf)
+		});
 		if (!jobs.some((j) => j.url === res.job.url)) jobs = [...jobs, res.job];
 	}
 
@@ -284,7 +293,7 @@
 	// count first. Sequential (not Promise.all) to keep it gentle on the API and
 	// to stop cleanly on the first error. `busy` gates every queue control while
 	// any single or bulk POST is in flight.
-	let bulkQueueing = $state<TranslationJobType | null>(null);
+	let bulkQueueing = $state<TranslationJobType | 'level1' | null>(null);
 	const busy = $derived(queueing !== null || bulkQueueing !== null);
 
 	// Queueing translation work is super-admin-only: a language admin sees this
@@ -293,20 +302,46 @@
 	const canQueue = $derived(auth.canQueueTranslations);
 
 	async function queueBulk(type: TranslationJobType, rows: { slug: string }[]) {
-		const pending = rows.filter((r) => !jobFor(type, r.slug));
+		await queueBatch(
+			type,
+			rows.map((r) => ({ type, slug: r.slug })),
+			`${type} translation`
+		);
+	}
+
+	/** Every queueable missing Level 1 item, across all kinds, as one batch. */
+	const level1Gap = $derived(
+		(targets?.kinds ?? []).flatMap((k) =>
+			queueable(k.groups)
+				.filter((i) => !jobFor(k.job_type, i.slug))
+				.map((i) => ({ type: k.job_type, slug: i.slug }))
+		)
+	);
+
+	// One batch: every row shares a batch id, so the worker ships them together,
+	// `batch.perPr` to a PR.
+	async function queueBatch(
+		key: TranslationJobType | 'level1',
+		rows: { type: TranslationJobType; slug: string }[],
+		noun: string
+	) {
+		const pending = rows.filter((r) => !jobFor(r.type, r.slug));
 		if (!pending.length) return;
+		const prs = Math.ceil(pending.length / batch.perPr);
 		if (
 			!confirm(
-				`Queue ${pending.length} ${type} translation${pending.length === 1 ? '' : 's'} for ` +
-					`${detail?.language.name ?? data.code}? This opens ${pending.length} GitHub issue` +
-					`${pending.length === 1 ? '' : 's'}.`
+				`Queue ${pending.length} ${noun}${pending.length === 1 ? '' : 's'} for ` +
+					`${detail?.language.name ?? data.code}${batch.urgent ? ', urgent' : ''}? This opens ` +
+					`${pending.length} GitHub issue${pending.length === 1 ? '' : 's'}, shipped as about ` +
+					`${prs} PR${prs === 1 ? '' : 's'} of ${batch.perPr}.`
 			)
 		)
 			return;
 		queueError = null;
-		bulkQueueing = type;
+		bulkQueueing = key;
+		const id = batchId(`${data.code}-${key}`);
 		try {
-			for (const r of pending) await postJob(type, r.slug);
+			for (const r of pending) await postJob(r.type, r.slug, id);
 		} catch (e) {
 			const body = e instanceof ApiError ? (e.body as { detail?: string } | null) : null;
 			queueError =
@@ -612,6 +647,10 @@
 				{/each}
 			</nav>
 
+			{#if canQueue && jobsConfigured !== false && !d.is_source}
+				<div class="mb-6"><JobBatchControls bind:settings={batch} /></div>
+			{/if}
+
 			{#if !d.is_source}
 				<!-- Readiness. Read-only about the verdict, editable about the BAR: the
 				     thresholds are a judgement (a language with a big catalogue behind it
@@ -858,11 +897,22 @@
 				>
 					<div class="mb-3 flex flex-wrap items-baseline justify-between gap-2">
 						<h2 class="text-h3">Level 1 targets</h2>
-						{#if targetsTotal}
-							<span class="text-small tabular-nums text-muted"
-								>{fmt(targetsTotal.done)} of {fmt(targetsTotal.target)} · {pct(targetsTotal.done, targetsTotal.target)}%</span
-							>
-						{/if}
+						<span class="flex flex-wrap items-baseline gap-3">
+							{#if targetsTotal}
+								<span class="text-small tabular-nums text-muted"
+									>{fmt(targetsTotal.done)} of {fmt(targetsTotal.target)} · {pct(targetsTotal.done, targetsTotal.target)}%</span
+								>
+							{/if}
+							{#if canQueue && jobsConfigured !== false && level1Gap.length}
+								<button
+									class="text-small font-semibold text-accent hover:underline disabled:opacity-50"
+									disabled={busy}
+									onclick={() => queueBatch('level1', level1Gap, 'Level 1 translation')}
+								>
+									{bulkQueueing === 'level1' ? 'Queueing…' : `Queue the whole gap (${fmt(level1Gap.length)})`}
+								</button>
+							{/if}
+						</span>
 					</div>
 					{#if targetsError}
 						<p class="text-small text-warning">{targetsError}</p>
