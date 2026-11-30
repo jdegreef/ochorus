@@ -1,4 +1,5 @@
 <script lang="ts">
+	import type { PlatePortrait } from '$lib/portraits';
 	import * as m from '$lib/paraglide/messages.js';
 	import Arrow from '$lib/components/Arrow.svelte';
 	import { type CoverBook } from '$lib/library-public';
@@ -73,7 +74,7 @@
 		portrait = null
 	}: {
 		book: CoverBook;
-		portrait?: string | null;
+		portrait?: PlatePortrait | null;
 		showAuthor?: boolean;
 		priority?: boolean;
 		eager?: boolean;

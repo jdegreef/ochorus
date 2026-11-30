@@ -5,7 +5,7 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { readingMinutes, readingTime } from '$lib/reading';
 	import { sermonArt, sermonCoverFace } from '$lib/sermonArt';
-	import { platePortrait } from '$lib/portraits';
+	import { platePortrait, type PlatePortrait } from '$lib/portraits';
 	import { inkSafe } from '$lib/coverArt';
 	import { scrollEdges } from '$lib/actions/scrollEdges';
 	import BookCard from '$lib/components/BookCard.svelte';
@@ -67,7 +67,7 @@
 		book: CoverBook;
 		href: string;
 		kind: string;
-		portrait?: string | null;
+		portrait?: PlatePortrait | null;
 	} {
 		const words = wordsOf(item);
 		if (item.kind === 'book') {
