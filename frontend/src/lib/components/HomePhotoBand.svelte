@@ -51,6 +51,7 @@
 		align-items: flex-end;
 		min-height: clamp(18rem, 42vw, 30rem);
 		overflow: hidden;
+		/* hex-ok: the photograph's own dark, shown while it loads — the same in both themes */
 		background: #1a140d;
 	}
 	.photo {
