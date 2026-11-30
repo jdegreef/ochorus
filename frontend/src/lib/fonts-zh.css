@@ -1,0 +1,19 @@
+/* Simplified Chinese — loaded ONLY on Chinese pages (the root layout links this
+   sheet when the locale is `zh`), for the reason fonts-ja.css gives: a CJK face
+   is split into ~100 numbered unicode-range slices per weight, and carrying
+   those declarations in app.css would charge every reader for glyphs only a
+   Chinese page draws.
+
+   The families are NAMED in app.css's stacks after the Japanese and Korean
+   ones. Off a Chinese page they are undeclared and skipped; on one, the JP
+   and KR sheets are not linked, so Han characters reach SC and take their
+   Chinese forms (骨, 直 and 角 differ between the SC, JP and KR cuts). Only
+   where several sheets are linked at once (admin, /for) would a Chinese line
+   take the Japanese forms, the same trade Korean made with Japanese.
+
+   Noto Serif/Sans SC: the same superfamily as the JP and KR pairs, with the
+   700 the display stack's headings reach. */
+@import '@fontsource/noto-serif-sc/400.css';
+@import '@fontsource/noto-serif-sc/700.css';
+@import '@fontsource/noto-sans-sc/400.css';
+@import '@fontsource/noto-sans-sc/700.css';

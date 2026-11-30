@@ -4,6 +4,7 @@ import amFonts from './fonts-am.css?url';
 import arFonts from './fonts-ar.css?url';
 import hiFonts from './fonts-hi.css?url';
 import jaFonts from './fonts-ja.css?url';
+import zhFonts from './fonts-zh.css?url';
 import koFonts from './fonts-ko.css?url';
 import ukFonts from './fonts-uk.css?url';
 import ruFonts from './fonts-ru.css?url';
@@ -25,6 +26,7 @@ export const SCRIPT_FONTS: Readonly<Record<string, string>> = {
 	am: amFonts,
 	ko: koFonts,
 	ja: jaFonts,
+	zh: zhFonts,
 	ru: ruFonts
 };
 

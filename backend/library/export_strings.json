@@ -284,5 +284,27 @@
   "answers_young": "Ghi chú cho người lớn",
   "answers_teens": "Một cách trả lời",
   "questions_reflect": "Câu hỏi suy ngẫm"
+ },
+ "zh": {
+  "about": "关于本书",
+  "ai_unreviewed": "这是由人工智能翻译、尚待母语人士审阅的译本，并非作者的原文。",
+  "author_title": "关于作者",
+  "chapter": "第{n}章",
+  "contents": "目录",
+  "edition": "本版由 Ochorus——一座免费的基督教经典图书馆——预备。",
+  "full_bio": "完整传记请见：",
+  "more": "更多免费经典请见：",
+  "ochorus_html": "<p class=\"vision\">“让基督教信仰的伟大经典免费供应给世界各地的教会——用他们自己的语言，为了神的荣耀。”</p><p>Ochorus 是一个以加拿大维多利亚和乌干达坎帕拉为基地的基督教事工。自 2021 年起，我们寻找过去伟大的基督教书籍，为今天的读者悉心编辑，然后免费送出——免费阅读，免费保存。</p><p>我们不只是一个网站。我们把在乌干达印刷的书直接送到东非各地人们的手中——在牧者大会上，也在邀请我们服事的教会、学校和监狱里。</p><h2>在 {site} 继续阅读</h2><ul><li>数百部经典、讲道和传记——全部免费，没有广告，无需账户。</li><li>多种语言的书——从英语和斯瓦希里语到阿拉伯语和印地语。</li><li>读经计划、标记和笔记，在你的每台设备上同步。</li><li>可以收听，也可以保存书籍离线阅读。</li><li>像这本一样的免费下载。欢迎自由分享。</li></ul><p class=\"verse\">“你们得到的时候没有付代价，所以给的时候也不要收代价。” <span>马太福音 10:8</span></p>",
+  "ochorus_title": "关于 Ochorus",
+  "public_domain": "本书的文本属于公有领域。本版由 Ochorus——一座免费的基督教经典图书馆——预备。",
+  "published": "首次出版于 {year} 年。",
+  "read_online": "免费在线阅读：",
+  "translation_edition": "本译本由 Ochorus——一座免费的基督教经典图书馆——预备。",
+  "translation_rights": "本书的原文属于公有领域。本译本由 Ochorus——一座免费的基督教经典图书馆——预备。",
+  "questions_young": "一起聊一聊",
+  "questions_teens": "值得思考的问题",
+  "answers_young": "给大人的提示",
+  "answers_teens": "一种回答方式",
+  "questions_reflect": "思考题"
  }
 }

@@ -47,7 +47,7 @@ export interface QuoteCardOptions {
  * device chose, on the one surface built to leave the site.
  */
 export const CARD_SERIF =
-	"'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'PT Serif', Georgia, 'Times New Roman', serif";
+	"'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'PT Serif', Georgia, 'Times New Roman', serif";
 
 /**
  * How the quote itself is set, per script.
@@ -172,7 +172,8 @@ export const SCRIPT_FACE: Record<string, string> = {
 	cyrillic: 'PT Serif',
 	ethiopic: 'Noto Serif Ethiopic',
 	korean: 'Noto Serif KR',
-	japanese: 'Noto Serif JP'
+	japanese: 'Noto Serif JP',
+	chinese: 'Noto Serif SC'
 };
 
 /** Scripts a card draws that the COVER table (`scriptOf`) leaves out: covers
@@ -180,7 +181,15 @@ export const SCRIPT_FACE: Record<string, string> = {
  *  card still has to preload these faces and must not slant them. Before this,
  *  an Amharic card never preloaded Noto Serif Ethiopic: `scriptOf('am')` is
  *  null, so the entry above was unreachable. */
-const CARD_ONLY_SCRIPT: Record<string, string> = { Ethi: 'ethiopic', Kore: 'korean', Jpan: 'japanese' };
+const CARD_ONLY_SCRIPT: Record<string, string> = {
+	Ethi: 'ethiopic',
+	Kore: 'korean',
+	Jpan: 'japanese',
+	// Until covers carry a Chinese correction (`coverStyles.COVER_SCRIPTS`),
+	// which lands with the first Chinese book: a cover-type.css change redraws
+	// every share twin, so it rides with the twins that need it.
+	Hans: 'chinese'
+};
 
 /** The script a card in this language is set for; null for Latin. */
 export function cardScript(language: string): string | null {

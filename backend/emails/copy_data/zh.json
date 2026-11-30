@@ -1,0 +1,173 @@
+{
+  "welcome": {
+    "subject": "欢迎来到 Ochorus",
+    "preheader": "一座安静的基督教经典图书馆——永远免费。",
+    "heading": "欢迎来到 Ochorus",
+    "greeting": "{name}，你好：",
+    "paragraphs": [
+      "感谢你注册 Ochorus。Ochorus 是一座免费、没有广告的图书馆，让你可以用自己的语言阅读属于公有领域的基督教经典。",
+      "这里的每一本书你都可以自由阅读。从慕安得烈到托马斯·肯培，都是论祷告、奉献和更深属灵生命的伟大著作。没有什么要买，也没有什么要退订。",
+      "最好的开始方式，就是开始读。挑一本吸引你的书，或者跟着一个每天只需几分钟的简短读经计划走。"
+    ],
+    "cta_label": "开始阅读",
+    "cta_path": "welcome",
+    "signoff": "愿恩惠平安与你同在。",
+    "signature": "Ochorus 团队"
+  },
+  "pick_plan": {
+    "subject": "每天几分钟就够了",
+    "preheader": "简短的读经计划，是最容易的开始方式。",
+    "heading": "找到你的节奏",
+    "greeting": "{name}，你好：",
+    "paragraphs": [
+      "坚持在 Ochorus 上阅读的人，几乎都是这样开始的：一个每天只需几分钟的简短读经计划。",
+      "计划带着你一点一点读完一部经典，所以阅读不会堆积起来，习惯也会自然养成。挑一个适合你现在所处阶段的计划吧。"
+    ],
+    "cta_label": "查看读经计划",
+    "cta_path": "plans",
+    "signoff": "愿恩惠平安与你同在。",
+    "signature": "Ochorus 团队"
+  },
+  "finish_first_book": {
+    "subject": "从上次停下的地方接着读",
+    "preheader": "你的第一本书在等你——每天几分钟就能读完。",
+    "heading": "读完你开始的那本书",
+    "greeting": "{name}，你好：",
+    "paragraphs": [
+      "你已经开始读了。最难的第一步，你已经迈出去了。你打开的书就保存在你停下的地方。",
+      "读完第一本书，本身就是一份小小的奖赏。你只需要每天几分钟。你读到哪里，我们会替你记着。"
+    ],
+    "cta_label": "继续阅读",
+    "cta_path": "reading",
+    "signoff": "愿恩惠平安与你同在。",
+    "signature": "Ochorus 团队"
+  },
+  "classic": {
+    "subject": "一部值得花时间读的经典",
+    "preheader": "它被人读了几百年，是有原因的。",
+    "heading": "一本值得读的书",
+    "greeting": "{name}，你好：",
+    "paragraphs": [
+      "如果你不知道从哪里开始，就从那些经历了一切潮流、一直被人阅读的书开始吧。这些经典是一代又一代读者反复回去读的。",
+      "它们篇幅不长，却很深刻，会安静地改变人的一生：慕安得烈论谦卑，劳伦斯弟兄论神的同在，托马斯·肯培论效法基督。今晚打开一本吧。"
+    ],
+    "cta_label": "浏览图书馆",
+    "cta_path": "books",
+    "signoff": "愿恩惠平安与你同在。",
+    "signature": "Ochorus 团队"
+  },
+  "comeback": {
+    "subject": "你读了一半的书在等你",
+    "preheader": "从上次停下的地方接着读就好。",
+    "heading": "欢迎回来",
+    "greeting": "{name}，你好：",
+    "paragraphs": [
+      "已经有一段时间了，不过没关系，书会等你。你开始读的一切都还在原处。",
+      "只要有几分钟安静的时间，你就可以接着读下去。你读到的位置已经保存好了，随时欢迎你回来。"
+    ],
+    "cta_label": "继续阅读",
+    "cta_path": "",
+    "signoff": "愿恩惠平安与你同在。",
+    "signature": "Ochorus 团队"
+  },
+  "winback": {
+    "subject": "你的书房还是原来的样子",
+    "preheader": "好久不见——你读到的位置还在，一切仍然免费。",
+    "heading": "我们替你留着读到的位置",
+    "greeting": "{name}，你好：",
+    "paragraphs": [
+      "你上次来 Ochorus 已经有一段时间了，不过没关系，日子总是很忙。我们只是想告诉你，你的书房还在这里，和你离开时一模一样。",
+      "一切仍然免费，没有广告，并且属于你。你可以用自己的语言阅读论祷告和更深属灵生命的伟大著作。只要你有几分钟安静的时间，就有一本好书在等你。"
+    ],
+    "cta_label": "回到 Ochorus",
+    "cta_path": "",
+    "signoff": "愿恩惠平安与你同在。",
+    "signature": "Ochorus 团队"
+  },
+  "finish_series": {
+    "subject": "故事还在继续：{next}",
+    "preheader": "你读完了《{finished}》——下一本在等你。",
+    "heading": "读下一本吗？",
+    "greeting": "{name}，你好：",
+    "paragraphs": [
+      "你读完了《{finished}》。希望这是一段有收获的时光。",
+      "这本书属于一套丛书，下一本《{next}》已经准备好，随时可以读。一本书会引向下一本。"
+    ],
+    "cta_label": "开始读《{next}》",
+    "cta_path": "",
+    "signoff": "愿恩惠平安与你同在。",
+    "signature": "Ochorus 团队"
+  },
+  "plan_reminder": {
+    "subject": "第 {day} 天 · {plan}",
+    "preheader": "今天的阅读：{reading}",
+    "heading": "{reading}",
+    "greeting": "{name}，你好：",
+    "paragraphs": [
+      "{plan}（共 {total} 天）第 {day} 天的阅读已经为你准备好了。"
+    ],
+    "cta_label": "阅读第 {day} 天",
+    "cta_path": "",
+    "signoff": "愿恩惠平安与你同在。",
+    "signature": "Ochorus 团队"
+  },
+  "plan_paused": {
+    "subject": "你在{plan}中的位置已保存",
+    "preheader": "准备好了，随时可以接着读。",
+    "heading": "你的位置已保存",
+    "greeting": "{name}，你好：",
+    "paragraphs": [
+      "你停在了{plan}的第 {day} 天。不必着急，准备好了，随时可以从那里接着读。",
+      "我们已暂停每天的提醒。你读下一天的内容时，提醒就会重新开始。"
+    ],
+    "cta_label": "阅读第 {day} 天",
+    "cta_path": "",
+    "signoff": "愿恩惠平安与你同在。",
+    "signature": "Ochorus 团队"
+  },
+  "milestone": {
+    "subject": "读完 {count} 本书——真了不起",
+    "preheader": "这是一个真正的里程碑。接着读下一本吧。",
+    "heading": "读完了 {count} 本书",
+    "greeting": "{name}，你好：",
+    "paragraphs": [
+      "你在 Ochorus 上读完了 {count} 本书。这是一个值得停下来纪念的真正里程碑。",
+      "每一本都是世世代代支持和激励读者的经典，而你把它从头读到了尾。准备好了，随时开始读下一本。"
+    ],
+    "cta_label": "找下一本书",
+    "cta_path": "",
+    "signoff": "愿恩惠平安与你同在。",
+    "signature": "Ochorus 团队"
+  },
+  "digest": {
+    "subject": "Ochorus 这一个月",
+    "preheader": "图书馆的新书，以及几本值得接着读的书。",
+    "heading": "Ochorus 这一个月",
+    "greeting": "{name}，你好：",
+    "paragraphs": [
+      "这里是本月新加入图书馆的书，以及几本值得你接着读的书。"
+    ],
+    "cta_label": "浏览图书馆",
+    "cta_path": "books",
+    "signoff": "愿恩惠平安与你同在。",
+    "signature": "Ochorus 团队",
+    "continue_heading": "继续阅读",
+    "continue_label": "从第 {chapter} 章接着读",
+    "new_heading": "本月新书",
+    "quote_heading": "值得记住的一句话",
+    "plan_heading": "可以开始的读经计划"
+  },
+  "new_in_language": {
+    "subject": "Ochorus 上新出的{language}书籍",
+    "preheader": "刚刚用你的语言出版。",
+    "heading": "新出的{language}书籍",
+    "greeting": "{name}，你好：",
+    "paragraphs": [
+      "这些经典刚刚在 Ochorus 上以{language}出版。今天起每一本都可以免费阅读。"
+    ],
+    "cta_label": "查看整个图书馆",
+    "cta_path": "books",
+    "signoff": "愿恩惠平安与你同在。",
+    "signature": "Ochorus 团队"
+  }
+}

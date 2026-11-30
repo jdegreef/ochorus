@@ -2,7 +2,7 @@
 	import Arrow from '$lib/components/Arrow.svelte';
 	import { toBookTile, type BookSummary } from '$lib/library-public';
 	import { SITE_URL } from '$lib/config';
-	import { jsonLd, breadcrumbLd, hreflangFor, absUrl, publisherLd } from '$lib/seo';
+	import { jsonLd, breadcrumbLd, hreflangFor, hreflangTag, absUrl, publisherLd } from '$lib/seo';
 	import { localizeHref } from '$lib/href';
 	import { i18n } from '$lib/i18n.svelte';
 	import { lang, localeName } from '$lib/lang.svelte';
@@ -364,7 +364,7 @@
 								<a
 									class="tag"
 									href={l.href}
-									hreflang={l.loc}
+									hreflang={hreflangTag(l.loc)}
 									lang={l.loc}
 									data-sveltekit-reload
 								>

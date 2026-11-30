@@ -266,11 +266,12 @@ describe('cover scripts', () => {
 	const SUBSETS = ['latin', 'cyrillic', 'arabic', 'devanagari', 'greek', 'vietnamese', 'ethiopic'];
 	/** fontsource cuts CJK faces into numbered unicode-range slices rather than
 	 *  named subsets, so a Japanese or Korean family is known by its package. */
-	const CJK_PACKAGE: Record<string, string> = { jp: 'japanese', kr: 'korean' };
+	const CJK_PACKAGE: Record<string, string> = { jp: 'japanese', kr: 'korean', sc: 'chinese' };
 	const subsetsOf = (family: string) => {
 		const dir = packageDir(family);
 		if (!dir) return new Set<string>();
-		const cjk = CJK_PACKAGE[pkgSlug(family).split('-').pop() ?? ''];
+		// By the Noto package name: Amatic SC also ends in "-sc" and is Latin.
+		const cjk = CJK_PACKAGE[/^noto-(?:serif|sans)-([a-z]+)$/.exec(pkgSlug(family))?.[1] ?? ''];
 		if (cjk) return new Set(['latin', cjk]);
 		const files = readdirSync(join(dir, 'files')).join('\n');
 		// `-latin-` would also match inside `-latin-ext-`, and a family can ship
@@ -544,9 +545,14 @@ describe('cover scripts', () => {
 	});
 
 	it('leaves no script correction unreachable', () => {
-		// A `.script-*` block no language can ever wear is CSS nobody reads.
+		// A `.script-*` block no language can ever wear is CSS nobody reads. A
+		// site locale counts before its first book lands (Chinese joined the
+		// interface first, as Vietnamese did): its covers are on the way.
+		const locales = JSON.parse(
+			readFileSync(join(process.cwd(), 'project.inlang', 'settings.json'), 'utf8')
+		).locales as string[];
 		const reachable = new Set(
-			[...new Set(readdirSync(join(CONTENT, 'books')).map((f) => f.split('.')[1]))]
+			[...new Set([...readdirSync(join(CONTENT, 'books')).map((f) => f.split('.')[1]), ...locales])]
 				.map((code) => scriptOf(code))
 				.filter((s) => s !== null)
 		);

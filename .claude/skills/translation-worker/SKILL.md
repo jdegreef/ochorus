@@ -462,6 +462,14 @@ So when the English does not say what it should:
      quotation OWB's words win, the glossary governs the prose. The ~100 ru
      works shipped before 2026-11-28 quote Synodal (in Synodal numbering) and
      are candidates for re-quoting; the Synodal notes above describe that world.
+   - **Chinese (Simplified, `zh`) quotes `owb-zh` from its first work**
+     (founder decision 2026-11-30; never the Union Version, Take Root `cus`).
+     The bundle is built with God's pronoun as 他/你 throughout (OWB-zh's 祂/祢
+     setting reached only some verses), with no spaces. Cite books by their full
+     mainland names (约翰福音 15:4, 罗马书 8:28, 哥林多后书 13:14). OWB-zh calls
+     the divine name 上主 and uses 神, not 上帝; inside a quotation OWB's words
+     win, the glossary governs the prose. Book titles take 《 》, quotations
+     “ ” / ‘ ’, never 「 」 (that is Traditional/Japanese practice).
    - **Japanese wording and register follow OWB**, which mixes である and
      です・ます by book; the translator's own prose stays です・ます. The bundle
      already drops the space OWB's exporter puts between poetic lines.
