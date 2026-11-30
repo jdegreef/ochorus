@@ -254,11 +254,11 @@
 			   painting has no edge but the screen's. */
 			--wash-dir: to left;
 			-webkit-mask-image:
-				linear-gradient(var(--wash-dir), #000 30%, transparent 100%),
-				linear-gradient(to top, transparent, #000 30%);
+				linear-gradient(var(--wash-dir), black 30%, transparent 100%),
+				linear-gradient(to top, transparent, black 30%);
 			mask-image:
-				linear-gradient(var(--wash-dir), #000 30%, transparent 100%),
-				linear-gradient(to top, transparent, #000 30%);
+				linear-gradient(var(--wash-dir), black 30%, transparent 100%),
+				linear-gradient(to top, transparent, black 30%);
 			-webkit-mask-composite: source-in;
 			mask-composite: intersect;
 			pointer-events: none;
