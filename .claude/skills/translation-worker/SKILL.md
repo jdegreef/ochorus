@@ -496,6 +496,13 @@ So when the English does not say what it should:
    ends are unchanged. Then update the notes rows to the OWB `source_file`.
    The language file's `decisions` are the recurring-word calls earlier waves
    settled: reuse them, and add a new one when a wave settles one.
+   **Re-quote jobs** are GitHub issues labelled `requote-job`, titled
+   `[requote] <book|sermon|bio>:<slug> -> <lang>`, filed from the admin's
+   Bible versions page (`/admin/bibles`, `library/bible_backlog.py`). That page
+   estimates the backlog from notes that never name OWB, so a job can be a
+   work already re-quoted whose notes were not updated: run the inventory
+   first, and if nothing needs re-quoting, fix the notes' `source_file` and
+   close the issue. Otherwise re-quote as above, ship one PR, close the issue.
 
 The `english-qa` skill has the full triage table and the rule that matters most:
 archaic spelling and period punctuation are the text, not defects in it.

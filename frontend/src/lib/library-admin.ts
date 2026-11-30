@@ -290,6 +290,48 @@ export interface MyWorkSection {
 export const getMyWork = () =>
 	apiFetch<{ me: string; sections: MyWorkSection[]; total: number }>('/api/admin/my-work/');
 
+// --- Bible versions (/admin/bibles) ---------------------------------------------
+
+/** A work whose translation notes quote Scripture and never name OWB. */
+export interface RequoteItem {
+	type: 'book' | 'sermon' | 'bio';
+	slug: string;
+	title: string;
+	quotations: number;
+	/** The Bible the notes name, or '' when they name none. */
+	source: string;
+	/** The open re-quote issue, if one is filed. */
+	job_url: string;
+}
+
+export interface BibleLanguage {
+	code: string;
+	name: string;
+	status: string;
+	bible_code: string;
+	bible_label: string;
+	bible_licence: string;
+	/** Quotes the Open Word Bible, by its settings or the founder's decision. */
+	owb: boolean;
+	/** Decided OWB, but the settings still name another Bible. */
+	settings_lag: boolean;
+	backlog: number;
+	queued: number;
+	/** Only for the language asked for with `?language=`. */
+	items?: RequoteItem[];
+}
+
+export const getBibles = (language = '') =>
+	apiFetch<{ languages: BibleLanguage[]; can_queue: boolean; github: boolean }>(
+		`/api/admin/bibles/${language ? `?language=${encodeURIComponent(language)}` : ''}`
+	);
+
+export const queueRequote = (type: RequoteItem['type'], slug: string, language: string) =>
+	apiFetch<{ url: string; created: boolean }>('/api/admin/bibles/requote/', {
+		method: 'POST',
+		body: JSON.stringify({ type, slug, language })
+	});
+
 // --- Jobs board (/admin/jobs) -------------------------------------------------
 
 /** Where one open job is now (backend `admin_views/jobs_board.py`). */

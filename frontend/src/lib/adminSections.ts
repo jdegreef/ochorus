@@ -56,6 +56,8 @@ export const ADMIN_SECTIONS: AdminSection[] = [
 	{ href: '/admin/import', label: 'Import document', group: 'Library', capability: 'publish', verb: 'approve' },
 
 	{ href: '/admin/review', label: 'Review queue', group: 'Quality', capability: 'review' },
+	// Each language's Bible, and the works still quoting the old one.
+	{ href: '/admin/bibles', label: 'Bible versions', group: 'Quality', capability: 'translate' },
 	{ href: '/admin/audit', label: 'Content audit', group: 'Quality', capability: 'audit' },
 	{ href: '/admin/covers', label: 'Cover wall', group: 'Quality', capability: 'audit' },
 	{ href: '/admin/feedback', label: 'Feedback', group: 'Quality', capability: 'feedback' },
