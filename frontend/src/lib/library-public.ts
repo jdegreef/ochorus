@@ -910,7 +910,7 @@ export interface AuthorBio {
 
 /** What `AuthorTile` draws — see `CoverBook`. A field the tile starts reading
  *  goes in this list, and the home snapshot then carries it too. */
-export const AUTHOR_TILE_KEYS = ['slug', 'name', 'photo_url', 'book_count'] as const;
+export const AUTHOR_TILE_KEYS = ['slug', 'name', 'photo_url', 'book_count', 'birth_year', 'death_year'] as const;
 export type AuthorTileData = Pick<AuthorBio, (typeof AUTHOR_TILE_KEYS)[number]>;
 
 /** A writer's dates as displayed: "1843–1919", or "b. 1938" when there is no

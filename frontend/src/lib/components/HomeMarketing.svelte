@@ -17,6 +17,9 @@
 	import { shownNeeds } from '$lib/needFinder';
 	import HomeAudienceHubs from '$lib/components/HomeAudienceHubs.svelte';
 	import Portrait from '$lib/components/Portrait.svelte';
+	import Fleuron from '$lib/components/Fleuron.svelte';
+	import HomePhotoBand from '$lib/components/HomePhotoBand.svelte';
+	import { formatLifespan } from '$lib/library-public';
 	import SectionHeader from '$lib/components/SectionHeader.svelte';
 	import HomeForGroups from '$lib/components/HomeForGroups.svelte';
 	import HomePlans from '$lib/components/HomePlans.svelte';
@@ -150,6 +153,10 @@
      above the row it would push the books down after first paint. -->
 <TonightShelf items={data.tonight ?? []} />
 
+<!-- The house's printer's ornament between the page's halves (homepage
+     beauty #15): the books above, the ways in below. -->
+<div class="home-break" aria-hidden="true"><Fleuron /></div>
+
 <!-- Create-an-account band. Five bands run behind one component (four A/B
      arms + a progress-targeted one); it self-gates on `auth.enabled`, so it
      stays hidden where accounts don't work and never bakes into the
@@ -176,60 +183,102 @@
      Listen. Before the young readers' hubs, after the plans. -->
 <HomeSermons sermons={data.sermons} />
 
+<div class="home-break" aria-hidden="true"><Fleuron /></div>
+
 <!-- For young readers and teens — the hubs this language has. -->
 <HomeAudienceHubs audiences={data.audiences ?? []} />
 
-<!-- Authors: a row of faces with the name under each. Hidden when the shelf
-     is empty, same reason as the book row. -->
+<!-- Authors: a row of faces with the name and dates under each, on the page's
+     one night band (homepage beauty #8, #10): five thousand pixels of the same
+     paper had nothing to mark their middle, and black-and-white portraits look
+     their best on ink. Each face in the author page's gold keyline mat
+     (#10173), so photographs from four centuries read as one set. Hidden when
+     the shelf is empty, same reason as the book row. -->
 {#if authors.length}
-	<section class="page-col px-5 pt-14">
-		<SectionHeader
-			title={t('home.authorsTitle')}
-			href={localizeHref('/biographies')}
-			linkText={t('home.allBiographies')}
-		/>
-		<ul class="grid grid-cols-4 gap-x-3 gap-y-6 lg:grid-cols-8">
-			{#each authors as author (author.slug)}
-				<li>
-					<a
-						href={localizeHref(authorPath(author.slug))}
-						class="group flex flex-col items-center gap-2.5 text-center hover:no-underline"
-					>
-						<Portrait
-							slug={author.slug}
-							name={author.name}
-							url={author.photo_url}
-							px={96}
-							tone="hover"
-							decorative
-							initialsClass="text-h3"
-							class="aspect-square h-auto w-full max-w-[4.5rem] sm:max-w-24"
-						/>
-						<!-- Two lines at most. A phone's column can be ~70px (360px
-						     screen) and the narrowest page width leaves ~80px at eight
-						     a row, so the face shrinks to its cell (`w-full`, capped)
-						     and a long single name ("Wigglesworth") breaks rather than
-						     running into its neighbour. -->
-						<span
-							class="line-clamp-2 w-full break-words text-small font-medium text-text hyphens-auto group-hover:text-accent group-focus-visible:text-accent"
-							>{author.name}</span
+	<div class="night-band">
+		<section class="page-col px-5 pt-14">
+			<SectionHeader
+				title={t('home.authorsTitle')}
+				href={localizeHref('/biographies')}
+				linkText={t('home.allBiographies')}
+			/>
+			<ul class="grid grid-cols-4 gap-x-3 gap-y-6 lg:grid-cols-8">
+				{#each authors as author (author.slug)}
+					{@const years = formatLifespan(author.birth_year ?? null, author.death_year ?? null, t('common.bornPrefix'))}
+					<li>
+						<a
+							href={localizeHref(authorPath(author.slug))}
+							class="group flex flex-col items-center gap-2.5 text-center hover:no-underline"
 						>
-					</a>
-				</li>
-			{/each}
-		</ul>
-	</section>
+							<Portrait
+								slug={author.slug}
+								name={author.name}
+								url={author.photo_url}
+								px={96}
+								tone="hover"
+								decorative
+								initialsClass="text-h3"
+								class="night-face aspect-square h-auto w-full max-w-[4.5rem] sm:max-w-24"
+							/>
+							<!-- Two lines at most. A phone's column can be ~70px (360px
+							     screen) and the narrowest page width leaves ~80px at eight
+							     a row, so the face shrinks to its cell (`w-full`, capped)
+							     and a long single name ("Wigglesworth") breaks rather than
+							     running into its neighbour. -->
+							<span
+								class="night-name line-clamp-2 w-full break-words text-small font-medium hyphens-auto"
+								>{author.name}</span
+							>
+							{#if years}<span class="night-years">{years}</span>{/if}
+						</a>
+					</li>
+				{/each}
+			</ul>
+		</section>
+	</div>
 {/if}
 
 <!-- What an answer engine is asked about the site, answered here (and as
      FAQPage JSON-LD): what Ochorus is, that it is free, which languages. -->
 <HomeQuestions />
 
+<!-- Readers holding the books (homepage beauty #7): the page's one living
+     face, and the ministry behind the library. -->
+<HomePhotoBand />
+
 <!-- The leader behind the reader: one closing line for churches and
      ministries and a link to the /for/ hub (design #27). -->
 <div class="pb-20"><HomeForGroups /></div>
 
 <style>
+	/* A break between the page's halves: the ornament centred on its own. */
+	.home-break {
+		display: flex;
+		justify-content: center;
+		padding-block-start: 3.5rem;
+	}
+	/* The authors' faces on the night band: a thin mat of the band's own
+	   ground edged in the ornament gold, as the author page's print is. */
+	.night-band :global(.night-face) {
+		padding: 3px;
+		background: var(--bg);
+		border: 1px solid color-mix(in srgb, var(--ornament) 70%, transparent);
+	}
+	.night-name {
+		color: var(--text);
+	}
+	.night-band a:hover .night-name,
+	.night-band a:focus-visible .night-name {
+		color: var(--accent);
+	}
+	/* The writer's dates in the display face's old-style figures. */
+	.night-years {
+		margin-block-start: -0.35rem;
+		font-family: var(--font-display);
+		font-size: var(--fs-small);
+		font-variant-numeric: oldstyle-nums;
+		color: var(--muted);
+	}
 	/*
 	 * The strip only exists for a returning reader: both blocks inside render
 	 * nothing when there is no reading activity, leaving a wrapper whose only
