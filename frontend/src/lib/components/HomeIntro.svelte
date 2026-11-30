@@ -75,7 +75,10 @@
 	// The headline broken where its sense breaks, at the first comma (#13):
 	// "Classic Christian books, / free to read in your language" rather than a
 	// line that opens on "books,". One line where the title has no comma.
-	const titleLines = $derived(heroTitleLines(t('home.heroTitle')));
+	const heroTitle = $derived(t('home.heroTitle'));
+	const titleLines = $derived(heroTitleLines(heroTitle));
+	// The space the title had at its break, kept: none after Japanese "、".
+	const titleGap = $derived(heroTitle.startsWith(`${titleLines[0]} `) ? ' ' : '');
 
 	// The painting behind the hero (#1): the middle cover's own ground, a
 	// wordless painting, washed into the page's paper from the inline end. Only
@@ -142,7 +145,7 @@
 	<div class="intro">
 		<div class="intro-head min-w-0">
 			<h1 class="text-display mb-4 max-w-2xl">
-				{#each titleLines as line, i (i)}{#if i}{' '}{/if}<span class="title-line">{line}</span>{/each}
+				{#each titleLines as line, i (i)}{#if i}{titleGap}{/if}<span class="title-line">{line}</span>{/each}
 			</h1>
 			<p class="mb-6 max-w-lg text-body text-muted max-sm:hidden">{t('home.heroTagline')}</p>
 		</div>
