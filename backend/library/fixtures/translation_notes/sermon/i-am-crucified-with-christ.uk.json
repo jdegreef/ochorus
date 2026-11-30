@@ -1,0 +1,104 @@
+{
+ "kind": "sermon",
+ "slug": "i-am-crucified-with-christ",
+ "language": "uk",
+ "job_issue": 8883,
+ "references": [
+  {
+   "reference": "Galatians 2:20",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 12:30",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Matthew 12:30a",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "John 8:24b",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Mark 16:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 6:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Colossians 1:27",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Ephesians 1:6",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Colossians 2:10",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 1:30",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Hebrews 13:21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 12:22-23",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 22:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 John 3:2",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 3:30",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "James 1:24",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 90:17",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 22:11",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Matthew 6:10a",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Matthew 6:10",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  }
+ ]
+}
