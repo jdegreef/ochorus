@@ -5,6 +5,8 @@
 	import { HOME_FOR_LINE, PROMO_WORDS, promoLocale } from '$lib/forPromos';
 	import { FOR_EVENT } from '$lib/forSections';
 	import { lang } from '$lib/lang.svelte';
+	import { assetUrl } from '$lib/assetUrl';
+	import { hydrateSrc } from '$lib/hydrateSrc';
 
 	/**
 	 * The home page's closing band for churches and ministries (design #27,
@@ -23,11 +25,27 @@
 	// hub's own order (FOR_LINKS).
 	const EXAMPLES = ['small-groups', 'schools', 'prison-ministry'];
 	const examples = FOR_LINKS.filter((l) => EXAMPLES.includes(l.slug));
+
+	// A school Ochorus serves in Uganda (the About page's photo), beside the
+	// words (homepage beauty #16): the band closes the page, so it wears the
+	// house's paper and one picture of the people it is for, not the accent's
+	// lavender that read like a notice. Decorative — the words say it.
+	const school = { src: assetUrl('/about/school-720.webp') };
 </script>
 
 {#if locale}
 	<section class="page-col px-5 pt-14" aria-labelledby="home-for-lead" lang={locale}>
 		<div class="for-band">
+			<img
+				src={school.src}
+				use:hydrateSrc={school}
+				alt=""
+				loading="lazy"
+				width="720"
+				height="480"
+				class="for-photo"
+			/>
+			<div class="for-words">
 			<h2 id="home-for-lead" class="text-h3">{PROMO_WORDS[locale].allLead}</h2>
 			<p class="mt-1 max-w-2xl text-body text-muted">{HOME_FOR_LINE[locale](FOR_LINKS.length)}</p>
 			<div class="mt-4 flex flex-wrap items-center gap-2">
@@ -46,18 +64,37 @@
 					>{PROMO_WORDS[locale].all} <Arrow /></a
 				>
 			</div>
+			</div>
 		</div>
 	</section>
 {/if}
 
 <style>
-	/* A band of its own, on the accent's soft ground, rather than one line
-	   between hairlines that read as a footnote. */
+	/* A band of its own on the house's second paper, under a thin rule of
+	   the ornament gold, with the school's photo at the start (#16). */
 	.for-band {
-		padding: 1.25rem 1.5rem;
-		border: 1px solid var(--accent-soft-border);
+		display: grid;
+		overflow: hidden;
+		border: 1px solid var(--border);
+		border-top: 2px solid color-mix(in srgb, var(--ornament) 80%, transparent);
 		border-radius: var(--radius-card);
-		background: var(--accent-soft);
+		background: var(--surface-2);
+	}
+	.for-photo {
+		width: 100%;
+		height: 10rem;
+		object-fit: cover;
+	}
+	.for-words {
+		padding: 1.25rem 1.5rem;
+	}
+	@media (min-width: 48rem) {
+		.for-band {
+			grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+		}
+		.for-photo {
+			height: 100%;
+		}
 	}
 	.for-pill {
 		display: inline-flex;

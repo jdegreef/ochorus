@@ -55,7 +55,7 @@ describe('deriveHomeShelves', () => {
 		expect(Object.keys(featured[0])).not.toContain('topics');
 		expect(Object.keys(featured[0])).not.toContain('created_at');
 		expect(Object.keys(featured[0].author)).not.toContain('bio');
-		expect(Object.keys(authors[0]).sort()).toEqual(['book_count', 'name', 'photo_url', 'slug']);
+		expect(Object.keys(authors[0]).sort()).toEqual(['birth_year', 'book_count', 'death_year', 'name', 'photo_url', 'slug']);
 		expect(Object.keys(topics[0]).sort()).toEqual(['book_count', 'sermon_count', 'slug', 'title']);
 	});
 

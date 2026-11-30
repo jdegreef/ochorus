@@ -28,7 +28,7 @@ const SNAPSHOT: HomeShelves = {
 	hero: [],
 	discover: [],
 	featured: [],
-	authors: [{ slug: 'a', name: 'A', photo_url: '', book_count: 1 }],
+	authors: [{ slug: 'a', name: 'A', photo_url: '', book_count: 1, birth_year: null, death_year: null }],
 	topics: [],
 	counts: { books: 1, sermons: 0 },
 	audiences: ['young_readers'],
