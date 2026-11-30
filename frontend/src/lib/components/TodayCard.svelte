@@ -129,7 +129,8 @@
 					     2026-11, #7): an ellipsis through a verse cuts off its point. -->
 					<figure class="verse-lead" class:alone={!columns}>
 						<span class="eyebrow block text-accent">{t('home.todayVerse')}</span>
-						<span class="ornament" aria-hidden="true">◆</span>
+						<!-- Drawn, not a ◆ glyph: a glyph takes each script's fallback font. -->
+						<svg class="ornament" viewBox="0 0 8 8" width="8" height="8" aria-hidden="true"><path d="M4 0 8 4 4 8 0 4z" fill="currentColor" /></svg>
 						<blockquote class="verse m-0" lang={v.lang} dir="auto">{v.text}</blockquote>
 						<figcaption class="mt-2 text-small text-muted" lang={v.lang} dir="auto">{v.ref}</figcaption>
 					</figure>
@@ -266,10 +267,8 @@
 	}
 	.ornament {
 		display: block;
-		margin-block: 0.5rem 0.4rem;
+		margin: 0.6rem auto 0.5rem;
 		color: var(--ornament);
-		font-size: var(--fs-micro);
-		line-height: 1;
 	}
 	/* The verse is read, not scanned: the display face, book weight, a size
 	   up from body. No italic — Arabic, Amharic and Hindi have none, and a
@@ -289,8 +288,7 @@
 	.tiles {
 		padding-block-start: 1.25rem;
 	}
-	.tile,
-	.today-link.tile {
+	.tile {
 		display: flex;
 		align-items: center;
 		gap: 0.875rem;
@@ -313,7 +311,7 @@
 		display: grid;
 		place-items: center;
 		border-radius: var(--radius-pill);
-		background: color-mix(in srgb, var(--color-accent) 10%, transparent);
+		background: var(--color-accent-soft);
 		color: var(--color-accent);
 	}
 	.col + .col {
@@ -335,7 +333,6 @@
 	   Eight-for-today rows do: the title turns to accent, on hover and keyboard
 	   focus alike. */
 	.today-link {
-		display: block;
 		height: 100%;
 		color: var(--color-text);
 		text-decoration: none;
