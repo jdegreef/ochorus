@@ -64,6 +64,7 @@
 		plans?: { picks: PlanSummary[]; total: number };
 		sermons?: HomeSermonsData;
 		seasons?: Partial<Record<ShelfSeason, CoverBook[]>>;
+		weekBook?: { book: CoverBook; hook: string };
 	}
 	let { data }: { data: HomeData } = $props();
 
@@ -142,7 +143,7 @@
 <TodayCard />
 
 <!-- Books -->
-<DiscoverStrip books={featured} band="none" belowHero />
+<DiscoverStrip books={featured} band="none" belowHero lead={data.weekBook} />
 
 <!-- For this season: the Church year's row, chosen in the browser. -->
 <SeasonShelf rows={data.seasons} />
