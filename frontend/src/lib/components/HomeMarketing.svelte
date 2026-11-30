@@ -1,7 +1,7 @@
 <script lang="ts">
 	import HomeQuestions from '$lib/components/HomeQuestions.svelte';
 	import { authorPath } from '$lib/originals';
-	import type { CoverBook, CoverFace, AuthorTileData, TopicCount, HubAudience, PlanSummary } from '$lib/library-public';
+	import type { CoverBook, CoverFace, TopicCount, HubAudience, PlanSummary } from '$lib/library-public';
 	import { localizeHref } from '$lib/href';
 	import { i18n } from '$lib/i18n.svelte';
 	import ContinueReading, { hold as continueHold } from '$lib/components/ContinueReading.svelte';
@@ -29,7 +29,7 @@
 	import HomeResume, { hold as resumeHold } from '$lib/components/HomeResume.svelte';
 	import { currentBook } from '$lib/currentBook.svelte';
 	import { onMount } from 'svelte';
-	import type { HomeSermons as HomeSermonsData } from '$lib/homeShelves';
+	import type { HomeAuthor, HomeSermons as HomeSermonsData } from '$lib/homeShelves';
 
 	/**
 	 * The logged-OUT home page: what a first-time visitor and every crawler sees.
@@ -52,7 +52,7 @@
 		hero?: CoverFace[];
 		featured: CoverBook[];
 		discover?: CoverBook[];
-		authors: AuthorTileData[];
+		authors: HomeAuthor[];
 		topics?: TopicCount[];
 		audiences?: HubAudience[];
 		/** Absent from a snapshot built before the shelf existed. */
@@ -67,7 +67,7 @@
 	let { data }: { data: HomeData } = $props();
 
 	const featured = $derived<CoverBook[]>(data.discover ?? data.featured);
-	const authors = $derived<AuthorTileData[]>(data.authors);
+	const authors = $derived<HomeAuthor[]>(data.authors);
 	const topics = $derived<TopicCount[]>(data.topics ?? []);
 	// Gated as NeedFinder gates them, so one of the two always draws.
 	const needs = $derived(shownNeeds(data.needs ?? []).map((n) => n.id));
@@ -204,7 +204,7 @@
 			/>
 			<ul class="grid grid-cols-4 gap-x-3 gap-y-6 lg:grid-cols-8">
 				{#each authors as author (author.slug)}
-					{@const years = formatLifespan(author.birth_year ?? null, author.death_year ?? null, t('common.bornPrefix'))}
+					{@const years = formatLifespan(author.birth_year, author.death_year, t('common.bornPrefix'))}
 					<li>
 						<a
 							href={localizeHref(authorPath(author.slug))}

@@ -15,24 +15,30 @@
 	 * every catalogue.
 	 */
 	const t = i18n.t;
+	// The About hero's two crops: the tall one on a phone keeps the faces in
+	// frame where the wide one would be cut to its middle.
+	const wide = assetSrcset('/about/hero-wide-1000.jpg 1000w, /about/hero-wide.jpg 1600w');
 	const photo = {
-		src: assetUrl('/about/hero-wide-1000.jpg'),
-		srcset: assetSrcset('/about/hero-wide-1000.jpg 1000w, /about/hero-wide.jpg 1600w')
+		src: assetUrl('/about/hero-tall-800.jpg'),
+		srcset: assetSrcset('/about/hero-tall-800.jpg 800w, /about/hero-tall.jpg 1600w')
 	};
 </script>
 
 <section class="photo-band mt-14" aria-labelledby="home-photo-title">
-	<img
-		src={photo.src}
-		srcset={photo.srcset}
-		use:hydrateSrc={photo}
-		sizes="100vw"
-		alt={t('about.heroAlt')}
-		loading="lazy"
-		width="1600"
-		height="710"
-		class="photo"
-	/>
+	<picture>
+		<source media="(min-width: 768px)" srcset={wide} sizes="100vw" />
+		<img
+			src={photo.src}
+			srcset={photo.srcset}
+			use:hydrateSrc={photo}
+			sizes="100vw"
+			alt={t('about.heroAlt')}
+			loading="lazy"
+			width="1600"
+			height="1105"
+			class="photo"
+		/>
+	</picture>
 	<!-- The caption on a scrim at the photo's foot; theme-fixed light ink, as
 	     the About hero's is, because the ground is the photograph. -->
 	<div class="caption page-col px-5">

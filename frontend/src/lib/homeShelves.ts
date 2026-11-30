@@ -11,7 +11,6 @@ import {
 	toCoverFace,
 	TOPIC_COUNT_KEYS,
 	type AuthorBio,
-	type AuthorTileData,
 	type BookSummary,
 	type CoverBook,
 	type CoverFace,
@@ -72,7 +71,7 @@ export interface HomeShelves {
 	/** The logged-out home's Discover shelf, right under the hero: `featured`'s
 	 *  pick with the hero's books left out and its authors avoided. */
 	discover: CoverBook[];
-	authors: AuthorTileData[];
+	authors: HomeAuthor[];
 	topics: TopicCount[];
 	/** The library's totals in this language — /about's stats band reads them. */
 	counts: { books: number; sermons: number };
@@ -231,7 +230,11 @@ function startablePlans(plans: PlanSummary[]): PlanSummary[] {
 const shelf = <T>(pending: Promise<T[]>): Promise<T[]> =>
 	building ? pending : pending.catch(() => []);
 
-const authorTile = (a: AuthorBio): AuthorTileData => pick(a, AUTHOR_TILE_KEYS);
+/** What the home roster draws: an author tile, and the years under the name
+ *  on the night band (homepage beauty #10). */
+const HOME_AUTHOR_KEYS = [...AUTHOR_TILE_KEYS, 'birth_year', 'death_year'] as const;
+export type HomeAuthor = Pick<AuthorBio, (typeof HOME_AUTHOR_KEYS)[number]>;
+const authorTile = (a: AuthorBio): HomeAuthor => pick(a, HOME_AUTHOR_KEYS);
 const topicCount = (t: TopicSummary): TopicCount => pick(t, TOPIC_COUNT_KEYS);
 
 /**
