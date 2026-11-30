@@ -282,7 +282,13 @@ export function deriveHomeShelves(
 	// only, filtered BEFORE `pickByDay`, so the six still favour six authors.
 	const pickSix = (pool: BookSummary[], avoid: string[] = []) =>
 		pickByDay(pool, 6, day, (b) => b.author.slug, avoid).map(toCoverBook);
-	const discover = pickSix(discoverPool(painted, hero), hero.map((b) => b.author.slug));
+	// Chosen before the row, from the week number alone, so it holds all week
+	// (the row is picked per day); the row then leaves it out.
+	const week = weekBook(painted, hero.map((b) => b.slug), day);
+	const discover = pickSix(
+		discoverPool(painted, hero).filter((b) => b.slug !== week?.book.slug),
+		hero.map((b) => b.author.slug)
+	);
 	return {
 		hero: hero.map(toCoverFace),
 		// The classics on the dashboard's shelf too, as on the logged-out one (#12).
@@ -290,7 +296,7 @@ export function deriveHomeShelves(
 		// Under the hero: none of the books it fans out, and other writers
 		// first, so the first two blocks of the page never repeat each other.
 		discover,
-		weekBook: weekBook(painted, [...hero, ...discover].map((b) => b.slug), day),
+		weekBook: week,
 		// Most-published first (name breaks ties, so the cap is stable across
 		// builds) — if only eight authors fit, they should be the substantial ones.
 		authors: authors
@@ -321,8 +327,9 @@ export function deriveHomeShelves(
 }
 
 /** The week's book: of the painted full texts with a hook (not a young-
- *  reader edition, not one the hero or the row already shows), one chosen by
- *  the week number, so every deploy in a week leads with the same book. */
+ *  reader edition, not one the hero shows — its curated classics hold still),
+ *  one chosen by the week number, so every deploy in a week leads with the
+ *  same book. The Discover row is picked after it and leaves it out. */
 export function weekBook(
 	painted: BookSummary[],
 	shown: string[],
