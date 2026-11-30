@@ -43,9 +43,10 @@
 	     the About hero's is, because the ground is the photograph. -->
 	<div class="caption page-col px-5">
 		<h2 id="home-photo-title" class="text-h2 max-w-[22ch] text-white">{t('about.heading')}</h2>
-		<a href={localizeHref('/about')} class="mt-2 inline-block text-body font-semibold text-white"
-			>{t('about.storyEyebrow')} <Arrow /></a
-		>
+		<a href={localizeHref('/about')} class="mt-2 inline-block text-body font-semibold text-white">
+			{t('about.storyEyebrow')}
+			<Arrow />
+		</a>
 	</div>
 </section>
 
