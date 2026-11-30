@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { goalPace, yearStats, yearsWithData } from './yearInBooks';
+import { goalPace, lookBackYear, yearStats, yearsWithData } from './yearInBooks';
 import type { BookSummary } from './library-public';
 
 const book = (slug: string, author: string, word_count: number | null = 60_000) =>
@@ -81,5 +81,18 @@ describe('goalPace', () => {
 
 	it('judges a past year on the whole goal', () => {
 		expect(goalPace(9, 12, '2026-09-23', 2025)).toEqual({ status: 'behind', by: 3 });
+	});
+});
+
+describe('lookBackYear', () => {
+	const on = (y: number, m: number, d: number) => new Date(y, m - 1, d, 12);
+	it('looks back on the year from 26 December to 15 January', () => {
+		expect(lookBackYear(on(2026, 12, 25))).toBeNull();
+		expect(lookBackYear(on(2026, 12, 26))).toBe(2026);
+		expect(lookBackYear(on(2026, 12, 31))).toBe(2026);
+		expect(lookBackYear(on(2027, 1, 1))).toBe(2026);
+		expect(lookBackYear(on(2027, 1, 15))).toBe(2026);
+		expect(lookBackYear(on(2027, 1, 16))).toBeNull();
+		expect(lookBackYear(on(2027, 6, 1))).toBeNull();
 	});
 });

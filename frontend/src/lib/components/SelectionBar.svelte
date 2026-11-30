@@ -29,6 +29,7 @@
 		url: string;
 		color?: string;
 		year?: number | null;
+		ground?: string;
 	}
 
 	let {
@@ -258,7 +259,7 @@
 				const { sharePostcard } = await import('$lib/postcardCard');
 				await sharePostcard({ ...card, color: cite.color, year: cite.year });
 			} else {
-				await shareQuoteCard(card);
+				await shareQuoteCard({ ...card, ground: cite.ground });
 			}
 		} catch {
 			/* rendering/sharing failed — nothing to surface, the quote is still selected */

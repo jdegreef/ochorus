@@ -183,5 +183,13 @@
       "AI-drafted; awaiting native review. a-retrospect-children.uk (job #8437) completes the plan's three-book set in Ukrainian (the-life-of-trust-children.uk and amanda-smith-autobiography-children.uk already ship), so seed_plans creates the uk row and this prose ships in the same PR.",
       "Book titles quoted verbatim from the uk editions; names as in their text (Джордж Мюллер, Гадсон Тейлор, Аманда Сміт). «Поговоріть разом» echoes the editions' own study-question opener."
     ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "Дванадцять днів Різдва",
+    "description": "Дванадцять днів, від Різдва до навечір’я Богоявлення, з Афанасієм: уся книга Про втілення Слова, кілька розділів щодня. Навіщо Слово створило світ, як ми впали в смерть, чому мав прийти Сам Бог, хрест і порожній гріб, що провістили пророки, і відповідь тим, хто глузує. Почніть у день Різдва. Близько десяти хвилин на день."
+  },
+  "week-of-prayer-for-unity": {
+    "title": "Тиждень молитви за єдність християн",
+    "description": "Вісім днів молитви з Ендрю Мюрреєм, на тиждень з 18 по 25 січня, коли християни всюди моляться за єдність, якої просив Христос, з книги З Христом у школі молитви: молитва, якої Він навчив нас молитися разом, молитва і любов, сила спільної молитви, молитва за робітників, Дух, що молиться в нас, Христос — наш заступник і первосвященник, і служіння заступництва. Близько десяти хвилин на день."
   }
 }

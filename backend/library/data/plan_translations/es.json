@@ -356,5 +356,17 @@
     "note": [
       "Planes de lectura de la Biblia en español (Open Word Bible, build_owb_book --language es): las citas de Salmos 1:1, Salmos 150:6 y Proverbios 1:7 son las palabras de owb-es."
     ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "Los doce días de Navidad",
+    "description": "Doce días, desde el día de Navidad hasta la víspera de la Epifanía, con Atanasio, leyendo entero Sobre la encarnación unas pocas secciones cada día: por qué el Verbo hizo el mundo, cómo caímos en la muerte, por qué Dios mismo tenía que venir, la cruz y la tumba vacía, lo que anunciaron los profetas y la respuesta a los que se burlan. Empiece el 25 de diciembre. Unos diez minutos al día."
+  },
+  "week-of-prayer-for-unity": {
+    "title": "Una semana de oración por la unidad de los cristianos",
+    "description": "Ocho días de oración con Andrew Murray, para la semana del 18 al 25 de enero en que los cristianos de todo el mundo oran por la unidad que Cristo pidió, con Con Cristo en la escuela de oración: la oración que nos enseñó a orar juntos, la oración y el amor, el poder de la oración unida, la oración por obreros, el Espíritu que ora en nosotros, Cristo nuestro intercesor y sumo sacerdote, y el ministerio de la intercesión. Unos diez minutos al día."
+  },
+  "holy-week-day-by-day": {
+    "title": "La Semana Santa, día a día",
+    "description": "Siete días, del Domingo de Ramos al Sábado Santo, un capítulo de los Evangelios al día en la Open Word Bible, cada uno el día en que sucedió: el Rey entra en Jerusalén, el templo es purificado y la higuera se seca, las preguntas en los atrios del templo, la unción en Betania y el precio de la traición, el lavamiento de los pies de los discípulos, la cruz y el largo sábado en el sepulcro. Empiece el Domingo de Ramos. Unos cinco minutos al día."
   }
 }

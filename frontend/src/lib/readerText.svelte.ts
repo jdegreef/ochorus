@@ -58,6 +58,8 @@ export interface Cite {
 	 *  stamp and postmark; absent where the work has none (sermons, bios). */
 	color?: string;
 	year?: number | null;
+	/** The book's wordless cover painting, for the quote card's mount. */
+	ground?: string;
 }
 
 /**

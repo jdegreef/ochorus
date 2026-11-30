@@ -302,5 +302,17 @@
     "note": [
       "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible, build_owb_book --language sw): nukuu za Zaburi 1:1 na 150:6 ni maneno ya owb-sw."
     ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "Siku Kumi na Mbili za Krismasi",
+    "description": "Siku kumi na mbili, kuanzia siku ya Krismasi hadi mkesha wa Epifania, pamoja na Athanasius, ukisoma kitabu kizima cha Kuhusu Kufanyika Mwili sehemu chache kila siku: kwa nini Neno aliuumba ulimwengu, jinsi tulivyoanguka katika mauti, kwa nini Mungu mwenyewe alipaswa kuja, msalaba na kaburi tupu, yale manabii waliyotabiri, na jibu kwa wanaodhihaki. Anza tarehe 25 Desemba. Takriban dakika kumi kwa siku."
+  },
+  "week-of-prayer-for-unity": {
+    "title": "Juma la Maombi kwa ajili ya Umoja wa Wakristo",
+    "description": "Siku nane za maombi pamoja na Andrew Murray, kwa ajili ya juma la tarehe 18 hadi 25 Januari ambapo Wakristo kila mahali huomba kwa ajili ya umoja ambao Kristo aliuomba, kutoka Pamoja na Kristo katika Shule ya Maombi: sala aliyotufundisha kuomba pamoja, maombi na upendo, nguvu ya maombi ya pamoja, kuombea watenda kazi, Roho anayeomba ndani yetu, Kristo mwombezi wetu na kuhani mkuu, na huduma ya maombezi. Takriban dakika kumi kwa siku."
+  },
+  "holy-week-day-by-day": {
+    "title": "Juma Kuu, Siku kwa Siku",
+    "description": "Siku saba, kuanzia Jumapili ya Matawi hadi Jumamosi Kuu, sura moja ya Injili kila siku katika Open Word Bible, kila moja siku ile ilipotukia: Mfalme anaingia Yerusalemu, hekalu linatakaswa na mtini unanyauka, maswali katika nyua za hekalu, kupakwa mafuta huko Bethania na bei ya usaliti, kuoshwa miguu kwa wanafunzi, msalaba, na Sabato ndefu kaburini. Anza Jumapili ya Matawi. Takriban dakika tano kwa siku."
   }
 }

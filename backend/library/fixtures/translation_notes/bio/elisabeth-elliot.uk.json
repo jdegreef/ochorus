@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "elisabeth-elliot",
+ "language": "uk",
+ "job_issue": 8889,
+ "references": [
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Deuteronomy 33:27a",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  }
+ ]
+}

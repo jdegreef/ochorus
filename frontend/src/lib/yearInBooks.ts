@@ -135,3 +135,15 @@ export function goalPace(
 	if (done === expected) return { status: 'on', by: 0 };
 	return { status: 'behind', by: expected - done };
 }
+
+/** The year the home page looks back on around the new year: from 26
+ *  December, the year ending; through 15 January, the year just gone.
+ *  Otherwise null, and the home card shows the year so far. */
+export function lookBackYear(date: Date): number | null {
+	const y = date.getFullYear();
+	const m = date.getMonth();
+	const d = date.getDate();
+	if (m === 11 && d >= 26) return y;
+	if (m === 0 && d <= 15) return y - 1;
+	return null;
+}
