@@ -26,5 +26,19 @@
     "note": [
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, New Testament 2026-11-30). AI-drafted; awaiting native review."
     ]
+  },
+  "psalms-in-150-days": {
+    "title": "150天读完诗篇",
+    "description": "五个月里每天读一篇诗篇，采用 Open Word Bible，逐行排印：这是圣经自己的祷告书，有赞美也有哀歌，有信靠也有感谢，从“何等有福啊”一直到“愿每一个有呼吸的生物都赞美上主！”",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old Testament 2026-11-30): the quotes of Psalm 1:1, Psalm 150:6 and Proverbs 1:7 are owb-zh's words. AI-drafted; awaiting native review."
+    ]
+  },
+  "proverbs-in-a-month": {
+    "title": "一个月读完箴言",
+    "description": "一个月里每天读一章箴言，采用 Open Word Bible：三十一章给日常生活的智慧，从“知识从敬畏上主开始”一直到那位贤能的妻子。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old Testament 2026-11-30): the quotes of Psalm 1:1, Psalm 150:6 and Proverbs 1:7 are owb-zh's words. AI-drafted; awaiting native review."
+    ]
   }
 }
