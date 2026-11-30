@@ -194,28 +194,6 @@
 		src: assetUrl(book.cover_url),
 		srcset: assetSrcset((thumb ? coverThumbSrcset : coverSrcset)(book.cover_url)) || undefined
 	});
-	/**
-	 * Which edition of a work this is, as a ribbon on the corner — or null for
-	 * the full text in its own language. The edition line under the title says
-	 * the same thing, in tracked capitals about 3px tall at shelf size, so the
-	 * full, teens and children editions of a work were the same picture side by
-	 * side; and a Modern English edition wears its original's very file and had
-	 * no mark at all. Drawn here, outside the cover's type, so it lands on a
-	 * designed raster too (The Inner Chamber's Modern English edition is one)
-	 * without touching the frozen file, and so the share twins never carry it.
-	 */
-	const ribbon = $derived<{ kind: 'teens' | 'children' | 'modern'; text: string } | null>(
-		book.language === 'en-modern'
-			? { kind: 'modern', text: t('reader.modern_edition') }
-			: /-teens$/.test(book.slug)
-				? { kind: 'teens', text: t('audience.rung_teens') }
-				: /-children$/.test(book.slug)
-					? { kind: 'children', text: t('audience.rung_children') }
-					: null
-	);
-	const label = $derived(
-		`${t('a11y.coverOf')} ${book.title}${ribbon?.kind === 'modern' ? ` (${ribbon.text})` : ''}${byline && book.author?.name ? `, ${book.author.name}` : ''}`
-	);
 	/** Checked here as well as where it is written: it lands in a `style`. */
 	const tone = $derived(/^#[0-9a-f]{6}$/i.test(book.cover_tone ?? '') ? book.cover_tone : null);
 	/** The brightest fifth of the library's grounds, by their measured tones
@@ -229,6 +207,36 @@
 	const setTitle = $derived(coverTitle(book));
 	/** The words set large, and a young edition's edition line under them. */
 	const edition = $derived(editionOf(book.slug, setTitle));
+	/**
+	 * Which edition of a work this is, as a ribbon on the corner — or null for
+	 * the full text in its own language. The edition line under the title says
+	 * the same thing, in tracked capitals about 3px tall at shelf size, so the
+	 * full, teens and children editions of a work were the same picture side by
+	 * side; and a Modern English edition wears its original's very file and had
+	 * no mark at all. Drawn here, outside the cover's type, so it lands on a
+	 * designed raster too (The Inner Chamber's Modern English edition is one)
+	 * without touching the frozen file, and so the share twins never carry it.
+	 *
+	 * A young edition wears it only when its cover does NOT already print the
+	 * audience: a designed young raster has "FOR TEENS" in its pixels, and a
+	 * drawn cover sets the edition line under the title, so a ribbon there said
+	 * "for teens" twice on one cover (founder, 2026-11-30). Kept for a drawn
+	 * young cover whose title carries no "(For Teens)" suffix to set.
+	 */
+	const ribbon = $derived<{ kind: 'teens' | 'children' | 'modern'; text: string } | null>(
+		book.language === 'en-modern'
+			? { kind: 'modern', text: t('reader.modern_edition') }
+			: isDesigned || edition.edition
+				? null
+				: /-teens$/.test(book.slug)
+					? { kind: 'teens', text: t('audience.rung_teens') }
+					: /-children$/.test(book.slug)
+						? { kind: 'children', text: t('audience.rung_children') }
+						: null
+	);
+	const label = $derived(
+		`${t('a11y.coverOf')} ${book.title}${ribbon?.kind === 'modern' ? ` (${ribbon.text})` : ''}${byline && book.author?.name ? `, ${book.author.name}` : ''}`
+	);
 	/** The subtitle the cover sets — the whole of it unless it is a paragraph. */
 	const subtitle = $derived(coverSubtitle(book.subtitle));
 
