@@ -79,4 +79,7 @@ EXPOSE 8000
 # toward the plan limit over a process's lifetime; recycling resets the ratchet with a clean handover
 # instead of an OOM kill. With one worker, requests queue in the listen backlog
 # while its replacement boots (they wait, they don't fail).
-CMD ["sh", "-c", "uv run gunicorn config.wsgi:application --bind 0.0.0.0:${PORT:-8000} --workers 1 --threads 4 --timeout 120 --max-requests 500 --max-requests-jitter 100"]
+#
+# start-web.sh runs exactly that (workers from WEB_CONCURRENCY, default 1) and
+# drains on SIGTERM so a deploy's handover drops no requests.
+CMD ["sh", "start-web.sh"]

@@ -24,6 +24,10 @@ services:
     dockerfilePath: ./Dockerfile
     plan: starter # always-on; avoids cold-start spin-down
     healthCheckPath: /api/health/
+    # backend/start-web.sh keeps serving 10 s after SIGTERM, then gives
+    # gunicorn up to 25 s to finish in-flight requests: 35 s, past Render's
+    # 30 s default before SIGKILL.
+    maxShutdownDelaySeconds: 45
     # Off: the deploy train (.github/workflows/deploy-train.yml) ships main in
     # batches three times a day, moving this service and ochorus-web to the
     # same green commit together (the email cron below is not on the train).
