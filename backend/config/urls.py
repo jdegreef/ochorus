@@ -460,6 +460,12 @@ urlpatterns = [
         lazy_view("library.admin_views.languages", "AdminLanguageDeployCheckView"),
         name="admin-language-deploy-check",
     ),
+    # The launch steps outside the app (edge rule, Search Console, …), ticked by hand.
+    path(
+        "api/admin/languages/<str:code>/golive-steps/",
+        lazy_view("library.admin_views.languages", "AdminLanguageGoLiveStepsView"),
+        name="admin-language-golive-steps",
+    ),
     path("api/emails/", include("emails.urls")),
     path("api/feedback/", include("feedback.urls")),
     path("api/library/", include("library.urls")),
