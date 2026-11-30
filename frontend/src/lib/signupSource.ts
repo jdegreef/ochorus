@@ -3,6 +3,7 @@ import { readJSON, writeJSON } from './persisted';
 import { SIGNUP_VARIANTS } from './signupBand';
 import { track } from './analytics';
 import { apiFetch } from './api';
+import { onIdle } from './lazyComponent.svelte';
 import { withParam } from './loginHref';
 
 /**
@@ -110,6 +111,19 @@ const seen = new Set<string>();
  * prompt's way.
  */
 function countPrompt(source: SignupSource, kind: 'seen' | 'started'): void {
+	// A view is usually counted while the page is still loading (the footer's
+	// band, the home page's prompt), where it took 2-4 s of the API's one
+	// worker on 2026-11-30, beside the page's own reads. It waits for idle;
+	// keepalive still delivers it if the reader leaves first. A start is sent
+	// at once: the page is about to leave.
+	if (kind === 'seen' && typeof window !== 'undefined') {
+		onIdle(() => postPrompt(source, kind), 5000);
+		return;
+	}
+	postPrompt(source, kind);
+}
+
+function postPrompt(source: SignupSource, kind: 'seen' | 'started'): void {
 	void apiFetch<void>('/api/auth/prompt-event/', {
 		method: 'POST',
 		body: JSON.stringify({ source, kind }),

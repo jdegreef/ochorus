@@ -6,6 +6,8 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
  */
 const apiFetch = vi.hoisted(() => vi.fn((_url: string, _init?: RequestInit) => Promise.resolve()));
 vi.mock('./api', () => ({ apiFetch }));
+// A view is counted once the page is idle; run that at once here.
+vi.mock('./lazyComponent.svelte', () => ({ onIdle: (fn: () => void) => (fn(), () => {}) }));
 
 const { _resetSeen, noteSignupSource, promptSeen, signupStarted } = await import('./signupSource');
 

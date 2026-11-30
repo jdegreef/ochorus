@@ -47,6 +47,9 @@ describe('#recordSignupSource wiring', () => {
 			'ochorus:signup_source',
 			JSON.stringify({ source: 'library', at: Date.now() })
 		);
+		// The OAuth redirect lands with Supabase's PKCE verifier stored, which is
+		// what tells init a sign-in is under way and the client must load.
+		localStorage.setItem('sb-test-auth-token-code-verifier', '"v"');
 		await auth.init();
 		const call = apiFetch.mock.calls.find((c) => c[0] === '/api/auth/signup-source/');
 		expect(call, 'expected a POST to /api/auth/signup-source/').toBeTruthy();
