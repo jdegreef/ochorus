@@ -365,6 +365,70 @@ export interface AdminStatus {
 }
 export const getAdminStatus = () => apiFetch<AdminStatus>('/api/admin/status/');
 
+/** What is merged on main but not live yet, and when the deploy train leaves. */
+export interface PendingDeploy {
+	live_commit: string;
+	main_commit: string;
+	/** null when GitHub couldn't be asked (`github` says why). */
+	ahead_by: number | null;
+	commits: { sha: string; title: string; at: string; url: string }[];
+	next_train_at: string;
+	deploy_train: boolean;
+	/** A super admin with a deploy token set: the Deploy now button works. */
+	can_deploy: boolean;
+	github: 'ok' | 'stale' | 'down' | 'off';
+	read_at?: string;
+}
+export const getPendingDeploy = (refresh = false) =>
+	apiFetch<PendingDeploy>(`/api/admin/status/deploys/${refresh ? '?refresh=1' : ''}`);
+export const deployNow = (force = false) =>
+	apiFetch<{ started: boolean; detail: string }>('/api/admin/status/deploy-now/', {
+		method: 'POST',
+		body: JSON.stringify({ force })
+	});
+
+export type PrCheck = 'passing' | 'failing' | 'running' | 'none' | null;
+export interface OpenPr {
+	number: number;
+	title: string;
+	url: string;
+	author: string;
+	draft: boolean;
+	auto_merge: boolean;
+	created_at: string;
+	/** The required check on the head commit; null when it wasn't looked up. */
+	check: PrCheck;
+	/** How many queue jobs it ships. */
+	jobs: number;
+}
+export interface OpenPrs {
+	configured: boolean;
+	prs: OpenPr[];
+	read_at?: string;
+	stale?: boolean;
+	required_check?: string;
+}
+export const getOpenPrs = (refresh = false) =>
+	apiFetch<OpenPrs>(`/api/admin/status/prs/${refresh ? '?refresh=1' : ''}`);
+
+/** A setup step outside the code: `auto` ones are read from settings. */
+export interface Chore {
+	id: string;
+	title: string;
+	why: string;
+	where: string;
+	done: boolean;
+	how: 'auto' | 'manual';
+	by: string;
+	at: string | null;
+}
+export const getChores = () => apiFetch<{ chores: Chore[] }>('/api/admin/status/chores/');
+export const markChore = (id: string, done: boolean) =>
+	apiFetch<{ id: string; done: boolean }>('/api/admin/status/chores/', {
+		method: 'POST',
+		body: JSON.stringify({ id, done })
+	});
+
 // --- Inventory lists (/admin/books, /admin/authors, …) ------------------------
 // One page of one kind, filtered and sorted server-side; the per-kind columns
 // and links live in `$lib/adminCatalog`.
