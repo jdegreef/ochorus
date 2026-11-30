@@ -336,6 +336,7 @@ services:
         # The Young Readers hub's book cards carry their reading ages from this
         # module, and the prerendered hub inlines them for its age buttons.
         - backend/library/book_ages.py
+        - backend/library/book_kinds.py
         # The fields every strip tile and search thumbnail carries so its cover
         # can set the title over a wordless ground (plan/topic/series fans are
         # prerendered): change what it emits and the reader must rebuild.

@@ -36,6 +36,14 @@ describe('finishedPicks', () => {
 		expect(picks.related.map((x) => x.slug)).toEqual(['power-of-prayer', 'pilgrims-progress']);
 	});
 
+	it('offers no "More by" list for a house imprint', () => {
+		const house = { ...book, author: { slug: 'house', is_imprint: true } } as unknown as BookDetail;
+		const catalog = [b('fire-against-the-dark', 'house'), b('after-his-heart', 'house')];
+		const picks = finishedPicks({ book: house, catalog, plans: [], progress: none, max: 4 });
+		expect(picks.moreByAuthor).toEqual([]);
+		expect(picks.related.map((x) => x.slug)).toEqual(['with-christ', 'power-of-prayer', 'pilgrims-progress']);
+	});
+
 	it('caps each list', () => {
 		const catalog = ['a', 'b', 'c', 'd', 'e'].map((s) => b(s));
 		expect(finishedPicks({ book, catalog, plans: [], progress: none, max: 2 }).moreByAuthor).toHaveLength(2);
