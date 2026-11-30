@@ -1,0 +1,133 @@
+{
+ "kind": "sermon",
+ "slug": "pauls-first-prayer",
+ "language": "hi",
+ "job_issue": 8540,
+ "references": [
+  {
+   "reference": "Acts 9:11b",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 9:4",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Acts 9:11",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Acts 9:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Isaiah 65:24",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Luke 10:21",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 15:10",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Matthew 11:28a",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Ezekiel 3:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 53:1",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Hebrews 2:13",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ephesians 1:6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 3:9b",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Luke 18:11-12",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 9:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ephesians 1:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 49:4b",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Isaiah 66:8b",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Ephesians 2:12",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 7:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 16:24",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ezekiel 33:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 111:4b",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Hosea 14:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 115:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 65:24a",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  }
+ ]
+}
