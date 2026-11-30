@@ -103,7 +103,7 @@
 		toQa,
 		chapterHreflang
 	} from '$lib/seo';
-	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH, coverVariants, landscapeUrl, shareImage } from '$lib/coverArt';
+	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH, coverVariants, isArtCover, landscapeUrl, shareImage } from '$lib/coverArt';
 	import { baseEdition, bookChapterPath, modernChapterPath } from '$lib/reading-schema';
 	import { localizeHref } from '$lib/href';
 	import ReaderControls from '$lib/components/ReaderControls.svelte';
@@ -1887,7 +1887,10 @@
 		url: $page.url.href,
 		// The postcard's stamp colour and postmark year, once the book has loaded.
 		color: bookForProgress?.cover_color,
-		year: bookForProgress?.publication_year
+		year: bookForProgress?.publication_year,
+		// The quote card's mount: the cover's painting, only when it is a
+		// wordless one (a designed cover carries its English title).
+		ground: isArtCover(bookForProgress?.cover_url) ? bookForProgress?.cover_url : undefined
 	});
 
 	// Everything attached to the TEXT — highlights, notes, the selection bar,
@@ -2408,6 +2411,20 @@
 				<PlanDayStrip {plan} day={planDay} oncomplete={completeDay} run={planRun} class="mb-6" />
 			{/if}
 		</div>
+
+		<!-- A title page before the first chapter (beauty review #57): the
+		     book's name, its author and the publisher's mark under a printer's
+		     rule, as a printed book opens. Not on a children's story (it opens
+		     on its verse card) or a book of the Bible. Decorative: the H1 below
+		     is still the page's heading, and the breadcrumb names the book. -->
+		{#if chapter.order === 1 && !childrens && !owb}
+			<div class="title-page" aria-hidden="true">
+				<p class="title-page-title" dir="auto" lang={contentLang(language)}>{smartQuotes(chapter.book_title, language)}</p>
+				<p class="title-page-author" dir="auto" lang={contentLang(language)}>{chapter.author_name}</p>
+				<svg viewBox="0 0 96 12" width="72" height="9"><path d="M0 6h38M58 6h38" stroke="currentColor" stroke-width="1" /><path d="M48 1l5 5-5 5-5-5z" fill="currentColor" /></svg>
+				<p class="title-page-imprint">Ochorus</p>
+			</div>
+		{/if}
 
 		<p class="eyebrow chapter-kicker mb-1 text-muted">
 			{#if chapter.part}<span lang={contentLang(language)}>{chapter.part.title}</span>{' · '}{/if}{t('continue.chapter')} {chapter.order} · {readingTime(chapter.word_count)}
@@ -3103,6 +3120,42 @@
 	}
 	/* The ornament under the chapter's head (above). Gold, the ornament colour
 	   the drop cap's gilt uses, centred on the measure. */
+	/* The title page: centred, the book's name in the display face a step
+	   above the chapter title, the author in small caps, the ornament metal,
+	   and the imprint tracked small, with a hairline beneath to close it. */
+	.title-page {
+		margin-block: 0.5rem 3rem;
+		padding-block-end: 2.5rem;
+		border-block-end: 1px solid var(--border);
+		text-align: center;
+		color: var(--ornament);
+	}
+	.title-page svg {
+		margin: 1.25rem auto;
+	}
+	.title-page-title {
+		font-family: var(--font-display);
+		font-size: var(--fs-display);
+		font-weight: 500;
+		line-height: 1.15;
+		text-wrap: balance;
+		color: var(--text);
+	}
+	.title-page-author {
+		margin-top: 0.75rem;
+		font-family: var(--font-display);
+		font-size: var(--fs-h3);
+		font-variant-caps: small-caps;
+		letter-spacing: 0.04em;
+		color: var(--muted);
+	}
+	.title-page-imprint {
+		font-size: var(--fs-eyebrow);
+		font-weight: 600;
+		text-transform: uppercase;
+		letter-spacing: 0.2em;
+		color: var(--muted);
+	}
 	.chapter-ornament {
 		margin: -1rem 0 1.5rem;
 		text-align: center;

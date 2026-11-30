@@ -4,7 +4,7 @@
 	import { libraryBooks } from '$lib/resumeBooks';
 	import { readingActivity } from '$lib/readingActivity.svelte';
 	import { readingPace } from '$lib/readingPace.svelte';
-	import { yearStats } from '$lib/yearInBooks';
+	import { lookBackYear, yearStats } from '$lib/yearInBooks';
 	import type { BookSummary } from '$lib/library-public';
 	import { getLang } from '$lib/lang.svelte';
 	import { localizeHref } from '$lib/href';
@@ -23,7 +23,11 @@
 	 */
 	const t = i18n.t;
 	const MAX_COVERS = 12;
-	const year = new Date().getFullYear();
+	// Around the new year the card turns into a look back at the year ending
+	// (26 Dec to 15 Jan): its days read and best streak join the books, and a
+	// year of reading with no book finished still gets its look back.
+	const lookBack = lookBackYear(new Date());
+	const year = lookBack ?? new Date().getFullYear();
 
 	let books = $state<BookSummary[]>([]);
 	let ticks = $state(0);
@@ -32,8 +36,8 @@
 		ticks++;
 		// yearStats with no catalog still counts the year's finishes (it reads
 		// them from progress), so the gate and the card share one definition.
-		const finished = yearStats({ progress: allProgress(), books: [], days: [], year, wpm: 0 }).finished;
-		if (!finished) return;
+		const glance = yearStats({ progress: allProgress(), books: [], days: readingActivity.days(), year, wpm: 0 });
+		if (!glance.finished) return;
 		libraryBooks(getLang())
 			.then((list) => (books = list))
 			.catch(() => {});
@@ -57,17 +61,33 @@
 	});
 </script>
 
-{#if stats.finished}
+{#if stats.finished || (lookBack !== null && stats.daysRead > 0)}
 	<section class="page-col px-5 pt-14">
 		<div class="flex flex-col gap-6 rounded-card border border-border bg-surface p-6 sm:flex-row sm:items-start sm:gap-8 sm:p-8">
 			<div class="shrink-0 sm:w-56">
-				<p class="eyebrow text-gold-ink">{t('year.title')} · {year}</p>
+				<p class="eyebrow text-gold-ink">
+					{lookBack !== null ? t('year.lookBack').replace('%y%', String(year)) : `${t('year.title')} · ${year}`}
+				</p>
 				<!-- The number and what it counts on one line: stacked, they left a
 				     tall empty column beside nothing on a phone. -->
 				<p class="mt-2 flex items-baseline gap-3">
 					<span class="font-display text-h1 leading-none">{stats.finished}</span>
 					<span class="text-body text-muted">{t('year.statFinished')}</span>
 				</p>
+				{#if lookBack !== null}
+					<dl class="mt-3 grid grid-cols-2 gap-3 text-small">
+						<div>
+							<dt class="text-muted">{t('year.statDays')}</dt>
+							<dd class="font-display text-h3">{stats.daysRead}</dd>
+						</div>
+						{#if stats.longestStreak > 1}
+							<div>
+								<dt class="text-muted">{t('year.statLongest')}</dt>
+								<dd class="font-display text-h3">{stats.longestStreak}</dd>
+							</div>
+						{/if}
+					</dl>
+				{/if}
 			</div>
 			<!-- The covers as a straight grid, newest first, each a way back
 			     into its book (as on the Bookshelf's year). Only covers this language

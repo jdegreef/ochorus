@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "william-carey",
+ "language": "ru",
+ "job_issue": 10074,
+ "references": [
+  {
+   "reference": "Isaiah 54:2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalms 46:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  }
+ ]
+}

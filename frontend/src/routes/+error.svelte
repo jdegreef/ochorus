@@ -16,6 +16,7 @@
 	import BookCover from '$lib/components/BookCover.svelte';
 	import SermonCard from '$lib/components/SermonCard.svelte';
 	import { LISTEN_ENABLED } from '$lib/listenFlag';
+	import EmptyArt from '$lib/components/EmptyArt.svelte';
 
 	const t = i18n.t;
 
@@ -114,6 +115,10 @@
 <div class="page-col px-5 pb-24">
 	<!-- Hero -->
 	<section class="mx-auto flex max-w-xl flex-col items-center pt-20 pb-4 text-center">
+		<!-- A spot drawing, as every empty state wears (beauty review #93): a
+		     dotted way to a signpost for a lost address, a snuffed candle for a
+		     failure. -->
+		<EmptyArt name={isNotFound ? 'path' : 'failed'} class="mb-4" />
 		<p class="mb-2 font-display text-display leading-none text-muted/60">{status || 500}</p>
 		<h1 class="text-h1 mb-3">{title}</h1>
 		<p class="mb-6 text-body text-muted">{message}</p>

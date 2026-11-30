@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "julian-of-norwich",
+ "language": "sw",
+ "job_issue": 8841,
+ "references": [
+  {
+   "reference": "1 John 4:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 23:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  }
+ ]
+}

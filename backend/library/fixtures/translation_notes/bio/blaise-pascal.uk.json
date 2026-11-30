@@ -1,0 +1,22 @@
+{
+ "kind": "bio",
+ "slug": "blaise-pascal",
+ "language": "uk",
+ "job_issue": 8886,
+ "references": [
+  {
+   "reference": "Psalms 119:16b",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "2 Timothy 1:12",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Exodus 3:6",
+   "status": "self_rendered"
+  }
+ ]
+}
