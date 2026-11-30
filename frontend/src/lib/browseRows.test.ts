@@ -24,11 +24,11 @@ describe('browseRows', () => {
 	});
 
 	it('tops a thin Start here up from featured order, skipping young-reader editions', () => {
-		const books = [book('confessions'), book('a-children'), book('b-teens'), ...many(10, 'x')];
+		const books = [book(START_HERE[0]), book('a-children'), book('b-teens'), ...many(10, 'x')];
 		const start = browseRows(books)[0];
 		expect(start.topic).toBeNull();
 		const slugs = start.books.map((b) => b.slug);
-		expect(slugs[0]).toBe('confessions');
+		expect(slugs[0]).toBe(START_HERE[0]);
 		expect(slugs).not.toContain('a-children');
 		expect(slugs).not.toContain('b-teens');
 		expect(slugs.length).toBe(8);
