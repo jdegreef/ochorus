@@ -55,6 +55,7 @@
 		authors: HomeAuthor[];
 		topics?: TopicCount[];
 		audiences?: HubAudience[];
+		hubCovers?: Partial<Record<HubAudience, CoverFace[]>>;
 		/** Absent from a snapshot built before the shelf existed. */
 		tonight?: TonightItem[];
 		needs?: string[];
@@ -186,7 +187,7 @@
 <div class="home-break" aria-hidden="true"><Fleuron /></div>
 
 <!-- For young readers and teens — the hubs this language has. -->
-<HomeAudienceHubs audiences={data.audiences ?? []} />
+<HomeAudienceHubs audiences={data.audiences ?? []} covers={data.hubCovers} />
 
 <!-- Authors: a row of faces with the name and dates under each, on the page's
      one night band (homepage beauty #8, #10): five thousand pixels of the same

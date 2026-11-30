@@ -112,8 +112,8 @@
 					>{#if meta}<img
 							src="/emblems/{meta.emblem}.svg"
 							alt=""
-							width="24"
-							height="24"
+							width="40"
+							height="40"
 							loading="lazy"
 							use:hydrateSrc={{ src: `/emblems/${meta.emblem}.svg` }}
 						/>{/if}{t(needLabelKey(need.id))}</button
@@ -220,14 +220,24 @@
 			border-color var(--duration-fast),
 			background-color var(--duration-fast);
 	}
+	/* The emblem shown at a size its drawing reads at (homepage beauty #11),
+	   over its label, centred, on a stronger wash of its topic's accent: at
+	   24px beside the words it read as an icon, and two-line labels left the
+	   row ragged. */
 	.need-tile.has-emblem {
-		gap: 0.6rem;
-		padding-inline-start: 0.75rem;
-		background: color-mix(in srgb, var(--topic-accent) 7%, var(--surface));
-		border-color: color-mix(in srgb, var(--topic-accent) 24%, var(--border));
+		flex-direction: column;
+		justify-content: center;
+		gap: 0.5rem;
+		padding: 0.875rem 0.625rem 0.75rem;
+		text-align: center;
+		text-wrap: balance;
+		background: color-mix(in srgb, var(--topic-accent) 11%, var(--surface));
+		border-color: color-mix(in srgb, var(--topic-accent) 26%, var(--border));
 	}
 	.need-tile img {
 		flex: none;
+		width: 2.5rem;
+		height: 2.5rem;
 	}
 	.need-tile:hover {
 		border-color: var(--accent);
