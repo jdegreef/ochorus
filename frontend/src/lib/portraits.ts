@@ -222,6 +222,17 @@ export function portraitSrcset(url: string | null | undefined): string | undefin
 	return PORTRAIT_WIDTHS.map((w) => `${m[1]}-${w}.webp ${w}w`).join(', ');
 }
 
+/** The writer's portrait at medallion size (the 224px variant), where
+ *  `static/portraits/` holds one — `PORTRAIT_POSITION` is its inventory — for
+ *  a plate that wears its preacher's or subject's face (BookCover `portrait`),
+ *  with the crop that keeps the face in a round frame (the files are tall). */
+export type PlatePortrait = { src: string; position: string };
+export function platePortrait(slug: string): PlatePortrait | null {
+	return slug in PORTRAIT_POSITION
+		? { src: `/portraits/${slug}-${PORTRAIT_WIDTHS[1]}.webp`, position: portraitPosition(slug) }
+		: null;
+}
+
 /** Initials for the placeholder avatar shown when a person has no portrait —
  * first letter of the first two words, uppercased. One home so the author
  * header, the bio card and the person card can't drift apart. */

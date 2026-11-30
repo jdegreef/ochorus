@@ -1,4 +1,5 @@
 <script lang="ts">
+	import type { PlatePortrait } from '$lib/portraits';
 	import * as m from '$lib/paraglide/messages.js';
 	import Arrow from '$lib/components/Arrow.svelte';
 	import { type CoverBook } from '$lib/library-public';
@@ -68,9 +69,12 @@
 		 * `collapseEditions`). Above one, the cover gets a quiet stacked edge and
 		 * a small "3 editions" marker; the book page is where the reader chooses.
 		 */
-		editions = 1
+		editions = 1,
+		/** A face for a sermon's or a writer's plate (BookCover `portrait`). */
+		portrait = null
 	}: {
 		book: CoverBook;
+		portrait?: PlatePortrait | null;
 		showAuthor?: boolean;
 		priority?: boolean;
 		eager?: boolean;
@@ -129,7 +133,7 @@
 			<!-- Its other editions, as sheets stacked behind the cover. -->
 			<span class="edition-stack" aria-hidden="true"></span>
 		{/if}
-		<BookCover {book} {priority} {eager} />
+		<BookCover {book} {priority} {eager} {portrait} />
 		{#if editionsLabel}
 			<!-- In the link's label too, which overrides this text. -->
 			<span class="edition-count" aria-hidden="true">{editionsLabel}</span>
