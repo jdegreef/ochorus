@@ -225,6 +225,10 @@ RESPONSE_CACHE_ON = override_settings(
             "BACKEND": "django.core.cache.backends.locmem.LocMemCache",
             "LOCATION": "response-cache-tests",
         },
+        "responses_detail": {
+            "BACKEND": "django.core.cache.backends.locmem.LocMemCache",
+            "LOCATION": "detail-cache-tests",
+        },
     }
 )
 
@@ -247,6 +251,7 @@ class ResponseCacheTests(TestCase):
         from django.core.cache import caches
 
         caches["responses"].clear()
+        caches["responses_detail"].clear()
         self.client = APIClient()
 
     def test_a_second_read_is_the_same_body_with_almost_no_queries(self):
@@ -283,5 +288,25 @@ class ResponseCacheTests(TestCase):
     def test_a_view_that_did_not_opt_in_is_not_stored(self):
         from django.core.cache import caches
 
-        self.client.get(reverse("book-detail", args=["humility"]))
+        self.client.get(reverse("chapter-detail", args=["humility", 1]))
         self.assertEqual(caches["responses"]._cache, {})
+        self.assertEqual(caches["responses_detail"]._cache, {})
+
+    def test_a_book_detail_is_stored_apart_from_the_lists(self):
+        from django.core.cache import caches
+
+        url = reverse("book-detail", args=["humility"])
+        first = self.client.get(url)
+        self.assertEqual(caches["responses"]._cache, {})
+        self.assertEqual(len(caches["responses_detail"]._cache), 1)
+        with CaptureQueriesContext(connection) as ctx:
+            second = self.client.get(url)
+        self.assertEqual(second.content, first.content)
+        self.assertLessEqual(len(ctx.captured_queries), 1, ctx.captured_queries)
+
+    def test_a_publish_busts_a_stored_book_detail(self):
+        url = reverse("book-detail", args=["humility"])
+        self.client.get(url)
+        Book.objects.filter(pk=self.book.pk).update(title="Humility (Revised)")
+        ContentRevision.bump()
+        self.assertIn("Humility (Revised)", self.client.get(url).content.decode())
