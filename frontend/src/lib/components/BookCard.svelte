@@ -126,7 +126,7 @@
 		(editionsLabel ? ` · ${editionsLabel}` : '')}
 	aria-describedby={hook ? hookId : undefined}
 >
-	<!-- The whole cover block (the cover, its hover overlay and the ribbon)
+	<!-- The whole cover block (the cover and its hover overlay)
 	     tips together on hover, so the overlay stays on the cover. -->
 	<div class="book-card-cover relative">
 		{#if editionsLabel}
@@ -137,14 +137,6 @@
 		{#if editionsLabel}
 			<!-- In the link's label too, which overrides this text. -->
 			<span class="edition-count" aria-hidden="true">{editionsLabel}</span>
-		{/if}
-		{#if edition}
-			<!-- The audience as a ribbon on the cover, so a teens or children's
-			     edition is told apart at a glance across a shelf. Its words are the
-			     book's own translated title suffix (edition.ts): no new strings.
-			     Hidden from assistive tech: the card's label is the full title,
-			     "(For Teens)" and all. -->
-			<span class="edition-ribbon" data-kind={edition.kind} aria-hidden="true">{edition.audience}</span>
 		{/if}
 		<span
 			class="pointer-events-none absolute inset-x-0 bottom-0 flex items-center justify-end gap-1 rounded-b-card bg-gradient-to-t from-black/60 to-transparent px-3 pb-2 pt-6 text-small font-semibold text-white opacity-0 transition-opacity group-hover:opacity-100"
@@ -185,49 +177,6 @@
 </a>
 
 <style>
-	/* A young-reader edition's ribbon across the cover's lower corner: the top
-	   carries the author's name on the designed covers, the foot only a small
-	   centred mark. Teens in cypress, children in ochre; ink in the surface colour (each hue clears 4.5:1 against
-	   --surface in every theme). A long
-	   translated audience truncates rather than wrapping over the cover, and
-	   the ribbon steps aside on hover for the "Begin reading" label. */
-	.edition-ribbon {
-		position: absolute;
-		bottom: 1.6rem;
-		/* Inside the cover's edge, not hanging off it (design review 2026-11,
-		   #13): the overhang read as a misplaced sticker on an even shelf. */
-		inset-inline-end: 0.4rem;
-		max-width: calc(100% - 0.8rem);
-		overflow: hidden;
-		white-space: nowrap;
-		text-overflow: ellipsis;
-		padding: 0.15rem 0.5rem;
-		border-radius: 3px;
-		font-size: var(--fs-micro);
-		font-weight: 700;
-		letter-spacing: 0.06em;
-		text-transform: uppercase;
-		color: var(--surface);
-		background: var(--audience-teens);
-		box-shadow: 0 3px 6px -3px rgb(0 0 0 / 0.45);
-		pointer-events: none;
-		transition: opacity var(--duration-fast);
-	}
-	.edition-ribbon[data-kind='children'] {
-		background: var(--audience-children);
-	}
-	.book-card:hover .edition-ribbon {
-		opacity: 0;
-	}
-	@media print {
-		.edition-ribbon {
-			color: var(--text);
-			background: none;
-			border: 1px solid currentColor;
-			box-shadow: none;
-		}
-	}
-
 	/* A work with several editions on the shelf (design review #26): two
 	   sheets peek out past the cover's outer and lower edges, the paper of the
 	   page behind it with a hairline each, so the stack reads in every theme.
