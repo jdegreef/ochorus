@@ -16,7 +16,8 @@ export const prerender = true;
 
 export const entries: EntryGenerator = () => locales.map((lang) => ({ lang }));
 
-/** A locale's chapter-of-the-day lengths; a book the locale lacks is left out. */
+/** A locale's chapter-of-the-day lengths. A book the locale lacks is stored
+ *  empty, so the page knows not to ask the API for it either. */
 async function chapterWords(lang: string): Promise<TodaySnapshot['chapterWords']> {
 	if (!bibleIn(lang)) return {};
 	const out: TodaySnapshot['chapterWords'] = {};
@@ -26,6 +27,7 @@ async function chapterWords(lang: string): Promise<TodaySnapshot['chapterWords']
 			out[slug] = Object.fromEntries(book.chapters.map((c) => [String(c.order), c.word_count ?? 0]));
 		} catch (e) {
 			if (!(e instanceof ApiError && e.status === 404)) throw e;
+			out[slug] = {};
 		}
 	}
 	return out;
