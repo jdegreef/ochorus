@@ -139,6 +139,26 @@ urlpatterns = [
         name="admin-status",
     ),
     path(
+        "api/admin/status/deploys/",
+        lazy_view("library.admin_views.ops", "AdminPendingDeployView"),
+        name="admin-status-deploys",
+    ),
+    path(
+        "api/admin/status/deploy-now/",
+        lazy_view("library.admin_views.ops", "AdminDeployNowView"),
+        name="admin-status-deploy-now",
+    ),
+    path(
+        "api/admin/status/prs/",
+        lazy_view("library.admin_views.ops", "AdminOpenPRsView"),
+        name="admin-status-prs",
+    ),
+    path(
+        "api/admin/status/chores/",
+        lazy_view("library.admin_views.ops", "AdminChoresView"),
+        name="admin-status-chores",
+    ),
+    path(
         "api/admin/activity/",
         lazy_view("library.admin_views.activity", "AdminActivityView"),
         name="admin-activity",
