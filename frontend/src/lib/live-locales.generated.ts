@@ -11,17 +11,17 @@
 // overwrites this from the API before every deploy. Read it as "the last list
 // someone happened to commit", never as "what the site currently advertises" —
 // checking the registry, or the live footer, is how you answer that.
-export const LIVE_LOCALES = ["en","es","sw","lg","pt","ar","fr","hi","ja","ko","ru","uk","vi","am"] as const;
+export const LIVE_LOCALES = ["en","es","sw","lg","pt"] as const;
 
 // Each live language's autonym, as the registry holds it. The reader
 // prefers these over the hand-maintained map in lang.svelte.ts, so
 // correcting a name in the admin reaches the picker on the next build.
-export const LIVE_LOCALE_NAMES: Record<string, string> = {"en":"English","es":"Español","sw":"Kiswahili","lg":"Luganda","pt":"Português","ar":"العربية","fr":"Français","hi":"हिन्दी","ja":"日本語","ko":"한국어","ru":"Русский","uk":"Українська","vi":"Tiếng Việt","am":"አማርኛ"};
+export const LIVE_LOCALE_NAMES: Record<string, string> = {"en":"English","es":"Español","sw":"Kiswahili","lg":"Luganda","pt":"Português"};
 
 // Each live language's published-book count — the footer's language
 // tiles. Empty when the API predates the field; the tiles then show names.
-export const LIVE_LOCALE_BOOKS: Record<string, number> = {"en":465,"es":242,"sw":193,"lg":108,"pt":205,"ar":102,"fr":258,"hi":101,"ja":66,"ko":136,"ru":86,"uk":101,"vi":107,"am":244};
+export const LIVE_LOCALE_BOOKS: Record<string, number> = {};
 
 // The live languages with at least one published article — the Articles
 // hub's hreflang set (routes/articles).
-export const ARTICLE_LOCALES: readonly string[] = ["en","es","sw","lg","pt","ar","fr","hi","ja","ko","ru","uk","vi","am"];
+export const ARTICLE_LOCALES: readonly string[] = ["en","es","sw","lg","pt"];
