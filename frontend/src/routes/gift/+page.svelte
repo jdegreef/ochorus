@@ -9,7 +9,8 @@
 	import { favorites } from '$lib/favorites.svelte';
 	import { track } from '$lib/analytics';
 	import { getBook, type BookDetail } from '$lib/library-public';
-	import { GIFT_OPENED_EVENT, giftFromHash, type Gift } from '$lib/gift';
+	import { GIFT_OPENED_EVENT, giftFromHash, giftIsWrapped, type Gift } from '$lib/gift';
+	import { churchCalendar } from '$lib/churchCalendar.svelte';
 	import BookCover from '$lib/components/BookCover.svelte';
 
 	/**
@@ -30,6 +31,9 @@
 	let gift = $state<Gift | null>(null);
 	let book = $state<BookDetail | null>(null);
 	let loaded = $state(false);
+	// Through Advent and Christmastide a gift opens as a parcel. Read on mount:
+	// the shell is prerendered, and the build's date is not the reader's.
+	let wrapped = $state(false);
 
 	// The fragment is taken off the address bar once read: Plausible's script
 	// reports `location.href`, fragment included, with every pageview and
@@ -80,6 +84,7 @@
 	}
 
 	onMount(() => {
+		wrapped = giftIsWrapped(new Date(), churchCalendar.tradition);
 		load();
 		window.addEventListener('hashchange', load);
 		return () => window.removeEventListener('hashchange', load);
@@ -100,7 +105,9 @@
 		const [before, after = ''] = t(key).split('%name%');
 		return [before, after];
 	};
-	const fromLine = $derived(gift?.name ? around('gift.from') : null);
+	const fromLine = $derived(
+		gift?.name ? around(wrapped ? 'gift.fromChristmas' : 'gift.from') : null
+	);
 	const noteHeading = $derived(gift?.name ? around('gift.noteHeading') : null);
 
 	function openGift() {
@@ -119,12 +126,27 @@
 </svelte:head>
 
 <div class="page-col px-5 py-10">
-	<section class="gift rounded-card border border-border bg-surface" aria-labelledby="gift-title">
+	<section
+		class="gift rounded-card border border-border bg-surface"
+		class:wrapped={wrapped && !!book}
+		aria-labelledby="gift-title"
+	>
 		{#if book && gift && firstChapter}
+			{#if wrapped}
+				<!-- Ribbon and bow: decoration only; the eyebrow says "A Christmas gift". -->
+				<span class="ribbon ribbon-across" aria-hidden="true"></span>
+				<span class="ribbon ribbon-down" aria-hidden="true"></span>
+				<svg class="bow" viewBox="0 0 60 40" aria-hidden="true">
+					<path
+						d="M30 20 C10 0 0 14 8 22 C14 28 26 22 30 20Z M30 20 C50 0 60 14 52 22 C46 28 34 22 30 20Z"
+					/>
+					<circle cx="30" cy="20" r="5" />
+				</svg>
+			{/if}
 			<div class="gift-cover" aria-hidden="true"><BookCover {book} /></div>
 			<div class="min-w-0">
 				<p class="eyebrow text-gold-ink">
-					{#if fromLine}{fromLine[0]}<bdi>{gift.name}</bdi>{fromLine[1]}{:else}{t('gift.forYou')}{/if}
+					{#if fromLine}{fromLine[0]}<bdi>{gift.name}</bdi>{fromLine[1]}{:else}{t(wrapped ? 'gift.forYouChristmas' : 'gift.forYou')}{/if}
 				</p>
 				<h1 id="gift-title" class="font-display mt-1 text-h2" lang={book.language}>{book.title}</h1>
 				<p class="text-small text-muted">
@@ -182,6 +204,44 @@
 			gap: 1.5rem;
 			padding: 1.5rem;
 		}
+	}
+	/* The Christmas parcel: a ribbon across the top and down the end side,
+	   tied in a bow, with the card's content set below and inside it. */
+	.wrapped {
+		position: relative;
+		overflow: hidden;
+		padding-top: 3.5rem;
+		padding-inline-end: 3.75rem;
+	}
+	.ribbon {
+		position: absolute;
+		background: var(--ribbon);
+	}
+	.ribbon-across {
+		inset-inline: 0;
+		top: 1.25rem;
+		height: 0.8rem;
+	}
+	.ribbon-down {
+		inset-block: 0;
+		inset-inline-end: 2rem;
+		width: 0.8rem;
+	}
+	.bow {
+		position: absolute;
+		top: 0.3rem;
+		inset-inline-end: 0.4rem;
+		width: 4rem;
+		height: 2.7rem;
+	}
+	.bow path {
+		fill: var(--ribbon-bow);
+	}
+	.bow circle {
+		fill: var(--gold);
+	}
+	.wrapped > :not(.ribbon, .bow) {
+		position: relative;
 	}
 	.gift-wide,
 	.gift-note,

@@ -1337,6 +1337,8 @@
   "gift_share_title": "Ekitabo kyo: %t%",
   "gift_from": "Ekirabo okuva eri %name%",
   "gift_for_you": "Ekirabo kyo",
+  "gift_from_christmas": "Ekirabo kya Ssekukkulu okuva eri %name%",
+  "gift_for_you_christmas": "Ekirabo kyo ekya Ssekukkulu",
   "gift_note_heading": "Obubaka okuva eri %name%",
   "gift_note_heading_anon": "Obubaka okuva eri eyakiweereza",
   "gift_note_disclaimer": "Bwawandiikibwa omuntu eyakuweereza enkolagana eno, si Ochorus.",

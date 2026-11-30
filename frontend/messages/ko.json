@@ -1337,6 +1337,8 @@
   "gift_share_title": "당신을 위한 책: %t%",
   "gift_from": "%name% 님의 선물",
   "gift_for_you": "당신을 위한 선물",
+  "gift_from_christmas": "%name% 님의 성탄 선물",
+  "gift_for_you_christmas": "당신을 위한 성탄 선물",
   "gift_note_heading": "%name% 님의 메시지",
   "gift_note_heading_anon": "보낸 분의 메시지",
   "gift_note_disclaimer": "이 링크를 보낸 분이 쓴 글이며, Ochorus가 쓴 것이 아닙니다.",

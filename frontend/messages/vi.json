@@ -1337,6 +1337,8 @@
   "gift_share_title": "Một cuốn sách dành cho bạn: %t%",
   "gift_from": "Món quà từ %name%",
   "gift_for_you": "Món quà dành cho bạn",
+  "gift_from_christmas": "Món quà Giáng Sinh từ %name%",
+  "gift_for_you_christmas": "Món quà Giáng Sinh dành cho bạn",
   "gift_note_heading": "Lời nhắn từ %name%",
   "gift_note_heading_anon": "Lời nhắn từ người gửi",
   "gift_note_disclaimer": "Do người gửi đường liên kết này viết, không phải Ochorus.",

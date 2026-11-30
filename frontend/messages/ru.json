@@ -1337,6 +1337,8 @@
   "gift_share_title": "Книга для вас: %t%",
   "gift_from": "Подарок от %name%",
   "gift_for_you": "Подарок для вас",
+  "gift_from_christmas": "Рождественский подарок от %name%",
+  "gift_for_you_christmas": "Рождественский подарок для вас",
   "gift_note_heading": "Записка от %name%",
   "gift_note_heading_anon": "Записка от отправителя",
   "gift_note_disclaimer": "Написано человеком, который отправил вам эту ссылку, а не Ochorus.",
