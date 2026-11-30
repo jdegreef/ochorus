@@ -12,6 +12,7 @@
 	} from '$lib/coverArt';
 	import { isLongTitle, titleFit } from '$lib/coverCardMarkup';
 	import { coverSubtitle, coverTitle, editionOf, phrases } from '$lib/coverTitle';
+	import { editionKind } from '$lib/edition';
 	import { coverLayoutFor, inkDarkFor, typeTopFor } from '$lib/coverLayouts';
 	import { framedBar, groundBar } from '$lib/groundBars';
 	import { scrimStrength } from '$lib/coverScrim';
@@ -349,7 +350,7 @@
 			<div class="title" {lang} dir="auto">
 				{#each titleParts as part, i (i)}{#if i}<wbr />{/if}{part}{/each}
 			</div>
-			{#if edition.edition}<div class="edition" {lang} dir="auto">{edition.edition}</div>{/if}
+			{#if edition.edition}<div class="edition" data-audience={editionKind(book.slug)} {lang} dir="auto">{edition.edition}</div>{/if}
 			<div class="rule"></div>
 			{#if subtitle}<div class="subtitle" {lang} dir="auto">
 				{#each subtitleParts as part, i (i)}{#if i}<wbr />{/if}{part}{/each}

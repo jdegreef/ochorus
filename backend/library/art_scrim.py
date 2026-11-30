@@ -236,7 +236,7 @@ ART_SCRIM: dict[str, float] = {
     "table-talk": 0.70,
     "talks-to-the-farmer": 0.40,
     "talks-to-the-farmer-children": 0.40,
-    "talks-to-the-farmer-teens": 0.10,
+    "talks-to-the-farmer-teens": 0.20,
     "tell-me-the-story-1": 0.65,
     "tell-me-the-story-2": 0.65,
     "tell-me-the-story-3": 0.65,

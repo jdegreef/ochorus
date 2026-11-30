@@ -39,6 +39,9 @@ export interface CoverCardBook {
 	subtitle?: string | null;
 	/** A young edition's edition line (`coverTitle.editionOf`), set under the title. */
 	edition?: string | null;
+	/** Which young audience that line names (`edition.editionKind`): it picks
+	 *  the line's ink, gold for children and mint for teens. */
+	audience?: 'teens' | 'children' | null;
 	/** A `coverStyles` id — `devotional`, `press`, … */
 	style: string;
 	/** A biography's medallion image (`coverMedallions.ts`): a URL in the
@@ -199,7 +202,7 @@ export function coverTypeMarkup(book: CoverCardBook, lockup: string): string {
 					: ''
 		}
 		<div class="title" lang="${lang}" dir="auto">${joinParts(book.titleParts, book.title)}</div>
-		${book.edition ? `<div class="edition" lang="${lang}" dir="auto">${escapeHtml(book.edition)}</div>` : ''}
+		${book.edition ? `<div class="edition"${book.audience ? ` data-audience="${book.audience}"` : ''} lang="${lang}" dir="auto">${escapeHtml(book.edition)}</div>` : ''}
 		<div class="rule"></div>
 		${
 			book.subtitle

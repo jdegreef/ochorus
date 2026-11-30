@@ -779,19 +779,35 @@
 	background: rgb(24 18 13 / 0.92);
 }
 
-/* A YOUNG EDITION'S LINE — « For Teens », « para jóvenes », « ለወጣቶች » — taken
-   off the title (`coverTitle.editionOf`) and set under it in tracked capitals
-   between dashes, as the designed English young covers have always set
-   "— FOR TEENS —". Capitals also settle the four capitalisations the
-   translations carry. Over the title's own colour, a little quieter. */
+/* A YOUNG EDITION'S LINE — « For Children », « para jóvenes », « ለወጣቶች » — taken
+   off the title (`coverTitle.editionOf`) and set under it as the title's own
+   subtitle: italic, between dashes, as the book's words are written. It was
+   tracked capitals at 3.4cqw — about 6px on a shelf, so the line that says who
+   a book is for could not be read, and a sticker over the Ochorus mark said it
+   instead (founder, 2026-11-30: the sticker went in #10265, this line now
+   carries the audience alone). Over a painting it is inked in the audience's
+   colour, below; on a plate or a layout it keeps the title's ink. */
 .cover-type .edition {
-	margin-top: 2.6cqw;
+	margin-top: 2cqw;
 	font-family: var(--font-display);
-	font-size: 3.4cqw;
-	letter-spacing: 0.22em;
-	text-transform: uppercase;
-	opacity: 0.88;
+	font-size: 6cqw;
+	font-style: italic;
+	font-weight: 500;
+	line-height: 1.15;
+	letter-spacing: 0.01em;
 	white-space: nowrap;
+}
+/* Gold for children, mint for teens — the light tints of the audience hues
+   (`--audience-*` in app.css) that the shelf and the hubs wear. Each is at
+   least as light as the white-at-0.88 ink `covers.INK["edition"]` measures the
+   painting against (relative luminance 0.78 / 0.80 vs 0.75), so the contrast
+   gate's model stays the conservative one. Hex because this is artwork ink,
+   not a theme surface (the file's hex-ok note). */
+.cover-plate.over-art:not(.has-layout, .ink-dark) .cover-type .edition[data-audience='children'] {
+	color: #ffe2a0;
+}
+.cover-plate.over-art:not(.has-layout, .ink-dark) .cover-type .edition[data-audience='teens'] {
+	color: #c8f0da;
 }
 .cover-type .edition::before {
 	content: '— ';
@@ -1171,10 +1187,11 @@
 .cover-type.script-ethiopic.style-young .title {
 	font-weight: 700;
 }
-/* The edition line's tracked capitals and its dashes are a Latin title page's;
-   子ども向け is a phrase, set plain. */
-.cover-type:is(.script-japanese, .script-korean, .script-ethiopic) .edition {
-	text-transform: none;
+/* Italic is a Latin and Cyrillic title page's; 子ども向け, बच्चों के लिए and the
+   Arabic are set upright (their faces carry no italic, and a browser's slanted
+   fake reads as a mistake). */
+.cover-type:is(.script-japanese, .script-korean, .script-ethiopic, .script-devanagari, .script-arabic) .edition {
+	font-style: normal;
 }
 
 /* MORE SCRIM UNDER A HAIRLINE SCRIPT. `--scrim-strength` is measured per
