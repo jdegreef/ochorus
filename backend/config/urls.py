@@ -108,6 +108,17 @@ urlpatterns = [
         lazy_view("library.admin_views.content", "AdminTranslationMarkCurrentView"),
         name="admin-translation-mark-current",
     ),
+    # Each language's Bible and the works still quoting its old one.
+    path(
+        "api/admin/bibles/",
+        lazy_view("library.admin_views.bibles", "AdminBiblesView"),
+        name="admin-bibles",
+    ),
+    path(
+        "api/admin/bibles/requote/",
+        lazy_view("library.admin_views.bibles", "AdminRequoteJobView"),
+        name="admin-bibles-requote",
+    ),
     path(
         "api/admin/language-health/",
         lazy_view("library.admin_views.health", "AdminLanguageHealthView"),
