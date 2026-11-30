@@ -19,6 +19,7 @@ import { pickDailySermon } from '$lib/dailySermon';
 import { pickToday, type Verse } from '$lib/todayCard';
 import { lookupScripture } from '$lib/scripture.svelte';
 import { contentLang } from '$lib/reading';
+import { readTodaySnapshot } from '$lib/todaySnapshot';
 
 export type TodayPicks = {
 	reading: DailyEntry | null;
@@ -66,7 +67,7 @@ export async function loadDayVerse(day: Date, lang: string): Promise<TodayPicks[
 export async function loadTodayPicks(now: Date, lang: string): Promise<TodayPicks> {
 	const [readings, sermons, chapter] = await Promise.all([
 		getDailyShelf(dateKey(now), lang).then((r) => r.readings, () => []),
-		listSermonPicks(lang).catch(() => []),
+		readTodaySnapshot(lang).then((snap) => snap?.sermons ?? listSermonPicks(lang)).catch(() => []),
 		chapterOf(now, lang)
 	]);
 	const { reading, verses } = pickToday(readings, now);
@@ -79,7 +80,12 @@ export async function loadTodayPicks(now: Date, lang: string): Promise<TodayPick
 async function chapterOf(now: Date, lang: string): Promise<TodayPicks['chapter']> {
 	if (!bibleIn(lang)) return null;
 	const pick = pickDailyChapter(now, lang);
-	const toc = await getBook(pick.slug, lang).then((b) => b.chapters, () => []);
-	const word_count = toc.find((c) => c.order === pick.order)?.word_count;
+	// The build's lengths ($lib/todaySnapshot) spare the page a whole Bible
+	// book's record from the API for one number.
+	const stored = (await readTodaySnapshot(lang))?.chapterWords?.[pick.slug];
+	const word_count = stored
+		? stored[String(pick.order)]
+		: (await getBook(pick.slug, lang).then((b) => b.chapters, () => [])).find((c) => c.order === pick.order)
+				?.word_count;
 	return word_count ? { ...pick, word_count } : pick;
 }
