@@ -1,4 +1,5 @@
 <script lang="ts">
+	import EndOrnament from '$lib/components/EndOrnament.svelte';
 	import { glossaryHref, glossaryTermsIn, titleCase } from '$lib/glossary';
 	import { assetHtml } from '$lib/assetUrl';
 	import { hasVerseNumbers, markVerse } from '$lib/verse';
@@ -2504,9 +2505,10 @@
 		<!-- The chapter's ending. In page mode it starts on a fresh column, so the
 		     last page of every chapter is where to go next (see .chapter-end). -->
 		<div class="chapter-end" bind:this={chapterEndEl}>
-			<!-- The text is over: the same gold rule-and-lozenge that opened it. -->
+			<!-- The text is over: the same gold rule-and-lozenge that opened it, its
+			     lozenge the season's device through the church year. -->
 			<div class="end-ornament" aria-hidden="true">
-				<svg viewBox="0 0 96 12" width="96" height="12"><path d="M0 6h38M58 6h38" stroke="currentColor" stroke-width="1" /><path d="M48 1l5 5-5 5-5-5z" fill="currentColor" /></svg>
+				<EndOrnament />
 			</div>
 			<!-- The chapter's questions, first in the ending so a family reading
 			     aloud meets them before anything else (questionsCopy picks the voice
@@ -3804,7 +3806,7 @@
 		color: var(--ornament);
 		line-height: 0;
 	}
-	.end-ornament svg {
+	.end-ornament :global(svg) {
 		margin-inline: auto;
 	}
 	.foot-aa {

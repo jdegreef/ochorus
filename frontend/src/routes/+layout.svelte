@@ -103,9 +103,10 @@
 	// and One Tap (which waits seconds before asking anyway) — on idle after load.
 	const pwaToasts = lazyComponent(() => import('$lib/components/PwaToasts.svelte'));
 	const oneTap = lazyComponent(() => import('$lib/components/OneTap.svelte'));
-	// The logo's feast marks (Pentecost's flames) burn a day or two a year, so
-	// their code, and the church calendar's, comes on idle, not with every page.
-	const logoMarks = lazyComponent(() => import('$lib/components/PentecostFlames.svelte'));
+	// The logo's feast marks (Pentecost's flames, the Christmas star, the Easter
+	// lily) burn a few days a year, so their code, and the church calendar's,
+	// comes on idle, not with every page.
+	const logoMarks = lazyComponent(() => import('$lib/components/LogoMarks.svelte'));
 	$effect(() => {
 		if (paletteUi.open) commandPalette.load();
 	});
