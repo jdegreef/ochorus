@@ -194,35 +194,48 @@
 		width: 36cqw;
 		filter: brightness(0.93);
 	}
-	/* The spread (the home hero): three upright books side by side, the middle
-	   one larger, raised and in front, the outer two a step back (smaller,
-	   lower, a shade darker). They don't overlap — a 2cqw gap each side — so
-	   every cover shows whole. Sized off the width (cqw) in a box whose
-	   aspect-ratio is fixed, so nothing moves when the covers arrive.
+	/* The spread (the home hero): three upright books standing on one shelf
+	   (homepage beauty #14) — a shared baseline, the middle one larger and in
+	   front, the outer two a shade darker and tucked a little behind it, over
+	   one soft shadow on the ledge, so they read as a row of books rather than
+	   three pictures. The overlap is 3cqw of an outer cover's inner edge, so
+	   every title and byline still shows whole. Sized off the width (cqw) in a
+	   box whose aspect-ratio is fixed, so nothing moves when the covers arrive.
 	   Symmetric, so it needs no mirroring in a right-to-left locale. */
 	.spread {
 		aspect-ratio: 100 / 52;
 	}
+	.spread::after {
+		content: '';
+		position: absolute;
+		z-index: 0;
+		inset-inline: 6cqw;
+		bottom: -1.5cqw;
+		height: 3cqw;
+		border-radius: 50%;
+		background: rgb(40 25 5 / 0.28);
+		filter: blur(1.6cqw);
+	}
 	.spread .cover,
 	.spread .cover:first-child:not(:only-of-type) {
 		bottom: 0;
-		inset-inline-start: 0;
-		width: 30cqw;
+		inset-inline-start: 2cqw;
+		width: 32cqw;
 		filter: brightness(0.96);
 		z-index: 1;
 	}
 	.spread .cover:nth-child(2) {
-		bottom: 3.5cqw;
-		inset-inline-start: 32cqw;
-		width: 36cqw;
+		bottom: 0;
+		inset-inline-start: 31cqw;
+		width: 38cqw;
 		filter: none;
 		z-index: 2;
 	}
 	/* Restated in full: the deck's third-cover rule above is as specific. */
 	.spread .cover:nth-child(3) {
 		bottom: 0;
-		inset-inline-start: 70cqw;
-		width: 30cqw;
+		inset-inline-start: 66cqw;
+		width: 32cqw;
 		filter: brightness(0.96);
 		z-index: 1;
 	}
