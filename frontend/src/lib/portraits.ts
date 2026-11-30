@@ -25,7 +25,7 @@
  * crop never trims the sides and an x other than 50% would do nothing.
  */
 export const PORTRAIT_POSITION: Record<string, string> = {
-	'a-b-simpson': '50% 50%', // square source — the crop takes the whole plate
+	'a-b-simpson': '50% 0%', // head-and-shoulders crop of the 1914 Pardington frontispiece
 	'a-w-tozer': '50% 65%', // 1950s bust; face centred at ~55% of a 0.75 plate — 2% left the eyes below centre and cut the chin
 	'absalom-jones': '50% 29%', // Raphaelle Peale 1810 oil, cropped to a bust; face at ~41% of a 0.75 plate
 	'alexander-maclaren': '50% 0%', // 1889 bust photo; face high at ~22% of a 0.75 plate
@@ -60,7 +60,7 @@ export const PORTRAIT_POSITION: Record<string, string> = {
 	'cyprian-of-carthage': '50% 0%', // icon: bust, face at ~22%
 	'cyril-of-jerusalem': '50% 0%', // 14th-c. fresco icon, cropped to the figure; head at ~22% of a 0.80 plate
 	'david-brainerd': '50% 0%',
-	'david-livingstone': '50% 3%', // seated Annan photo; face high at ~25% of a 0.82 plate
+	'david-livingstone': '50% 0%', // head-and-shoulders crop of Wellcome V0027205; face at ~28%
 	'derek-prince': '50% 5%', // studio bust; face at ~29% of a 0.71 plate
 	'dietrich-bonhoeffer': '50% 0%', // 1939 standing figure; head high at ~15% of a 0.63 plate
 	'dora-yu': '50% 17%', // 1916 memoir frontispiece, cropped from a seated studio photo; face at ~38%
