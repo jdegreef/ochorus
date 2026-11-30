@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "phillips-brooks",
+ "language": "ja",
+ "job_issue": 10026,
+ "references": [
+  {
+   "reference": "Psalms 78:72a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  }
+ ]
+}
