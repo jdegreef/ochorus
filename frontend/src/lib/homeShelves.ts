@@ -1,10 +1,13 @@
 import { building } from '$app/environment';
+import { IS_APP } from '$lib/platform';
 import {
 	listBooks,
 	listAuthors,
 	listTopics,
 	listSermons,
 	listPlans,
+	getQuotePage,
+	listQuoteAuthors,
 	AUTHOR_TILE_KEYS,
 	pick,
 	toCoverBook,
@@ -116,6 +119,46 @@ export interface HomeSermons {
 	short: SermonTile[];
 	recent: SermonTile[];
 	total: number;
+	/** One reviewed sentence from a sermon, in its preacher's own words
+	 *  (homepage beauty #9): that sermon leads "Start with these" as a card
+	 *  with the line. English only — the quotations are drawn from the English
+	 *  texts. Optional: none found, and the list stands as it was. */
+	quote?: SermonQuote;
+}
+
+export interface SermonQuote {
+	/** The sermon the line is from, as a row draws it. */
+	sermon: SermonTile;
+	text: string;
+	/** The reader's `?p=` index of the paragraph it stands in. */
+	paragraph: number;
+}
+
+/** A quotation fits the card at two or three lines of the display face. */
+const QUOTE_MAX = 160;
+
+/**
+ * The line the sermons section leads with: one reviewed quotation drawn from
+ * a sermon this language has, short enough for the card, chosen per deploy
+ * like the shelves. One request lists the authors with quotations, one more
+ * each fetches their quotes. Tolerant: a failed request only means no line.
+ */
+export async function sermonQuote(
+	sermons: SermonSummary[],
+	day: number
+): Promise<SermonQuote | undefined> {
+	const bySlug = new Map(sermons.map((s) => [s.slug, s]));
+	const authors = await listQuoteAuthors().catch(() => []);
+	const pages = await Promise.all(
+		authors.map((a) => getQuotePage(a.slug).then((p) => p.quotes, () => []))
+	);
+	const pool = pages
+		.flat()
+		.filter((q) => q.source.kind === 'sermon' && bySlug.has(q.source.slug) && q.text.length <= QUOTE_MAX)
+		.sort((x, y) => x.slug.localeCompare(y.slug));
+	const [q] = pickByDay(pool, 1, day, (x) => x.source.slug);
+	if (!q) return undefined;
+	return { sermon: sermonTile(bySlug.get(q.source.slug)!), text: q.text, paragraph: q.paragraph };
 }
 
 /**
@@ -355,5 +398,13 @@ export async function homeShelves(lang: string): Promise<HomeShelves> {
 		// Tolerant even while building, like topics: a section that hides.
 		listPlans(lang).catch(() => [] as PlanSummary[])
 	]);
-	return deriveHomeShelves({ books, authors, topics, sermons, audiences, plans }, dayNumber(), lang);
+	const shelves = deriveHomeShelves({ books, authors, topics, sermons, audiences, plans }, dayNumber(), lang);
+	// At build only: the phone app derives this snapshot on the device at each
+	// launch (`readHomeSnapshot`), where a dozen quote requests for one line
+	// would cost the first screen.
+	if (lang === 'en' && shelves.sermons && !IS_APP) {
+		const quote = await sermonQuote(sermons, dayNumber());
+		if (quote) shelves.sermons.quote = quote;
+	}
+	return shelves;
 }
