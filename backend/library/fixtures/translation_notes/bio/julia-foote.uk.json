@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "julia-foote",
+ "language": "uk",
+ "job_issue": 8893,
+ "references": [
+  {
+   "reference": "Zechariah 3:2b",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Genesis 16:12",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Philippians 3:10",
+   "status": "self_rendered"
+  }
+ ]
+}
