@@ -10,6 +10,8 @@
 	import TonightShelf from '$lib/components/TonightShelf.svelte';
 	import type { TonightItem } from '$lib/tonightShelf';
 	import DiscoverStrip from '$lib/components/DiscoverStrip.svelte';
+	import SeasonShelf from '$lib/components/SeasonShelf.svelte';
+	import type { ShelfSeason } from '$lib/seasonShelf';
 	import TopicChips from '$lib/components/TopicChips.svelte';
 	import NeedFinder from '$lib/components/NeedFinder.svelte';
 	import { shownNeeds } from '$lib/needFinder';
@@ -57,6 +59,7 @@
 		counts?: { books: number; sermons: number };
 		plans?: { picks: PlanSummary[]; total: number };
 		sermons?: HomeSermonsData;
+		seasons?: Partial<Record<ShelfSeason, CoverBook[]>>;
 	}
 	let { data }: { data: HomeData } = $props();
 
@@ -136,6 +139,9 @@
 
 <!-- Books -->
 <DiscoverStrip books={featured} band="none" belowHero />
+
+<!-- For this season: the Church year's row, chosen in the browser. -->
+<SeasonShelf rows={data.seasons} />
 
 <!-- Tonight, under 20 minutes (idea #27): whole works to finish in one
      sitting, in the evening only. It appears at mount (the clock is the
