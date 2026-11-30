@@ -5,6 +5,7 @@
 	import { searchHref } from '$lib/searchState';
 	import { toBookTile, type CoverFace, SEARCH_MAX_CHARS } from '$lib/library-public';
 	import { coverVariants, isArtCover } from '$lib/coverArt';
+	import { isPaleGround } from '$lib/groundBars';
 	import { assetUrl } from '$lib/assetUrl';
 	import { heroTitleLines, countsLedger } from '$lib/homeHero';
 	import CoverStrip from '$lib/components/CoverStrip.svelte';
@@ -78,10 +79,12 @@
 
 	// The painting behind the hero (#1): the middle cover's own ground, a
 	// wordless painting, washed into the page's paper from the inline end. Only
-	// over a painting — a plate has nothing to show at that size.
+	// over a painting — a plate has nothing to show at that size — and, as the
+	// signed-in hero's band (HomeHero), not over a pale one: it would whiten
+	// the words in front.
 	const wash = $derived.by(() => {
 		const url = tiles[1]?.cover_url;
-		if (!isArtCover(url)) return '';
+		if (!isArtCover(url) || isPaleGround(url)) return '';
 		const file = coverVariants(url).at(-1);
 		return file ? assetUrl(file) : '';
 	});
@@ -131,8 +134,8 @@
 
 <section class="hero relative pt-8 sm:pt-16">
 	{#if wash}
-		<!-- Decorative: the covers in front name the books. A background, not an
-		     <img>, so it never competes with the covers for the LCP slot. -->
+		<!-- Decorative: the covers in front name the books. Shown from 768px only,
+		     so a phone never fetches it. -->
 		<div class="hero-wash" aria-hidden="true" style="background-image: url('{wash}')"></div>
 	{/if}
 	<div class="page-col relative px-5">
@@ -367,6 +370,7 @@
 		color: var(--text);
 		font-size: var(--fs-small);
 		text-decoration: none;
+		cursor: pointer;
 	}
 	.lang-pill:hover {
 		border-color: var(--accent);
@@ -375,12 +379,6 @@
 	/* Every width (see allLanguages): the reader's language first, then "+N";
 	   the other pills wait for the tap. A 44px target on a phone, with room to
 	   spare now the row is one line. */
-	.lang-more {
-		cursor: pointer;
-	}
-	.lang-pill[aria-current='true'] {
-		order: -1;
-	}
 	.lang-rest {
 		display: none;
 	}
@@ -390,6 +388,7 @@
 		}
 	}
 	.lang-pill[aria-current='true'] {
+		order: -1;
 		border-color: var(--accent);
 		color: var(--accent);
 		font-weight: 600;
