@@ -88,6 +88,11 @@ export interface HomeShelves {
 	 *  a snapshot from before the finder reads as none, and the home falls back
 	 *  to the topic chips. */
 	needs?: string[];
+	/** "A book for this week" (homepage beauty #18): one painted full text
+	 *  with a selling line of its own (`hook`), the same all week, leading the
+	 *  Discover row. Optional: a language whose books carry no hook has none,
+	 *  and the row stands alone. */
+	weekBook?: { book: CoverBook; hook: string };
 	/** Reading plans on the logged-out home (design review 2026-11, #21):
 	 *  three, rotated per deploy like the shelves, and how many this language
 	 *  has for the "See all" link. Optional: an older snapshot has none, and
@@ -102,11 +107,6 @@ export interface HomeShelves {
 	 *  ($lib/seasonShelf); the browser shows today's. Optional: an older
 	 *  snapshot has none, and the row hides. */
 	seasons?: Partial<Record<ShelfSeason, CoverBook[]>>;
-	/** "A book for this week" (homepage beauty #18): one painted full text
-	 *  with a selling line of its own (`hook`), the same all week, leading the
-	 *  Discover row. Optional: a language whose books carry no hook has none,
-	 *  and the row stands alone. */
-	weekBook?: { book: CoverBook; hook: string };
 }
 
 
