@@ -121,6 +121,7 @@ import {
 // set in the Latin face and laid out left-to-right.
 import { coverPlateMarkup } from '../src/lib/coverCardMarkup.ts';
 import { coverSubtitle, coverTitle, editionOf, phrases } from '../src/lib/coverTitle.ts';
+import { editionKind } from '../src/lib/edition.ts';
 import { scrimStrength } from '../src/lib/coverScrim.ts';
 import { groundLift } from '../src/lib/coverLift.ts';
 import { medallionFor } from '../src/lib/coverMedallions.ts';
@@ -752,6 +753,7 @@ html,body{margin:0}
 			// its edition line — the component's call (`editionOf`).
 			title: editionOf(book.slug, book.title).words,
 			edition: editionOf(book.slug, book.title).edition,
+			audience: editionKind(book.slug),
 			medallion:
 				book.medallion && !book.layout
 					? `data:image/webp;base64,${readFileSync(resolve(STATIC, book.medallion.replace(/^\//, ''))).toString('base64')}`
