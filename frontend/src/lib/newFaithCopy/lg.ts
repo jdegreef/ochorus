@@ -1,0 +1,126 @@
+import type { NewFaithCopy } from './types';
+
+const copy: NewFaithCopy = {
+	seoTitle: 'Omupya mu Kukkiriza: wiiki zo ezisooka ng’Omukristaayo',
+	seoDescription:
+		'Wakakkiriza Yesu? Tandikira wano: essomo limu ettono buli lunaku, ekitabo ekisooka ekitegeerekeka, n’okuddamu okwangu eri ebibuuzo by’omukkiriza omupya yenna. Bwereere, tewetaaga akawunti.',
+	eyebrow: 'Omupya mu Kukkiriza',
+	title: 'Tukwanirizza. Wakatandika.',
+	letter: [
+		'Bw’oba nga wakakkiriza Yesu, olupapula luno lwa ggwe.',
+		'Tekikwetaagisa kumanya bingi kati. Ku ntandikwa tewali amanyi bingi. Obulamu bw’Ekikristaayo buyigibwa lunaku ku lunaku, era abantu abali ku bisenge bino baabuyiga nga bw’ogenda okubuyiga.',
+		'Kale tandika mpola. Soma essomo limu ettono ekiro kino, saba mu bigambo byo, era odde enkya. Wiiki ezijja tujja kuzitambulira mu mitendera, lumu ku lumu.'
+	],
+	free: 'Buli kimu wano kya bwereere, ku ssimu yonna. Tewetaaga akawunti.',
+	startPlan: 'Tandika Olunaku 1 ekiro kino',
+	planMeta: 'Omupya mu Kukkiriza: essomo limu ettono buli lunaku okumala ennaku %n%.',
+	firstBookEyebrow: 'Ekitabo kyo ekisooka',
+	firstBookWhy:
+		'Kyawandiikibwa eri abo abatandika okutambula. Essuula ennyimpi era ennyangu, ezijjudde amawulire amalungi.',
+	readChapterOne: 'Soma Essuula 1',
+	chapterMinutes: 'Eddakiika nga %m% buli ssuula',
+	share: 'Weereza omuntu olupapula luno',
+	shareHeading: 'Omanyi omuntu eyakakkiriza?',
+	shareBody: 'Mumuweereze olupapula luno. Terusasula kantu, era asobola okutandika ekiro kino.',
+	shareSubject: 'Oli mupya mu kukkiriza? Tandikira wano',
+	shareMessage:
+		'Oli mupya mu kukkiriza? Olupapula luno lulina ekitabo ekisooka, essomo limu ettono buli lunaku mu wiiki zo ezisooka, n’okuddamu okwangu eri ebibuuzo ebinene. Bwereere ku ssimu yonna, tewetaaga kwewandiisa:',
+	invite: {
+		copy: 'Koppa obubaka',
+		copied: 'Bukoppeddwa',
+		selected: 'Bulondeddwa: nyiga Ctrl+C, oba nyiga okumala akaseera olonde Koppa.',
+		announced: 'Obubaka bukoppeddwa',
+		email: 'Imeeyili'
+	},
+	qr: {
+		show: 'QR code',
+		hide: 'Kweka QR code',
+		download: 'Wanula QR code',
+		alt: (what) => `QR code: ${what}`
+	},
+	flyer: {
+		print: 'Kuba kaadi ey’okwaniriza',
+		eyebrow: 'Tukwanirizza mu maka',
+		title: 'Wiiki zo ezisooka ne Yesu',
+		line: 'Ekitabo ekisooka, essomo limu ettono buli lunaku, n’okuddamu okwangu eri ebibuuzo ebinene.',
+		scan: 'Kuba ekifaananyi ne kkamera y’essimu yo, oba ggulawo',
+		free: 'Bwereere okusoma ku ssimu oba kompyuta yonna. Tewali birango, era tewetaaga kwewandiisa.'
+	},
+	pathHeading: 'Ebibuuzo omusanvu ebisooka, mu mutendera',
+	pathNote: 'Buli kimu kisomebwa mangu. Soma kimu buli lunaku, oba byonna omusanvu wiiki eno.',
+	pathStep: 'Omutendera %n%',
+	askingHeading: 'Ebibuuzo by’oyinza okuba nabyo',
+	askingNote: 'Buli Mukristaayo omupya abibuuza. Si ggwe osoose.',
+	asking: {
+		doubt: 'Nkyalina okubuusabuusa',
+		again: 'Nzizeemu okwonoona',
+		now: 'Kati nkole ki?'
+	},
+	ladderHeading: 'Ebitabo eby’okutandikirako',
+	ladderNote: 'Bisome mu mutendera guno. Buli kimu kizimbira ku kyakisooka.',
+	rungs: ['Okusooka', 'Oluvannyuma', 'Ate'],
+	simpler: 'Mu bigambo ebyangu',
+	bibleHeading: 'Okusoma Bayibuli',
+	bibleBody:
+		'Bayibuli ntereke ya bitabo 66. Totandikira ku lupapula olusooka. Tandikira ku Njiri, emboozi ya Yesu, ebirala bijja kweyoleka okuva awo.',
+	bibleStart: 'Gy’otandikira mu Bayibuli',
+	bibleStory: 'Emboozi yonna mu kutuula okumu',
+	noBible:
+		'Tekikwetaagisa kuba na Bayibuli. Buli lunyiriri olwogerwako mu ssomo lweggula ng’okutteko omulundi gumu.',
+	wordsHeading: 'Ebigambo kkumi by’olina okumanya',
+	wordsNote:
+		'Abakristaayo bakozesa ebigambo by’oyinza okuba nga tewabiwulirangako. Bino bye kkumi ebisinga obukulu, buli kimu mu sentensi emu ennyangu.',
+	wordsMore: 'Ebigambo byonna, nga binnyonnyoddwa',
+	dailyHeading: 'Eddakiika kkumi buli lunaku',
+	dailyNote: 'Empisa ssatu entono ezitwala Omukristaayo omupya ewala.',
+	daily: {
+		read: ['Soma', 'Essomo limu ettono. Enteekateeka ekuteekerateekera, lunaku ku lunaku.'],
+		pray: ['Saba', 'Yogera ne Katonda mu bigambo byo. Bw’oba tomanyi ky’oyogera, saba Zabbuli.'],
+		tell: ['Buulira', 'Buulira omuntu omu ky’osomye leero, oba ekikyuse mu ggwe.']
+	},
+	churchHeading: 'Tewatondebwa kutambula wekka',
+	churchBody:
+		'Abakristaayo bakulira wamu. Noonya ekkanisa eyigiriza Bayibuli era eyogera ku Yesu, ogende Ssande eno. Omuntu bw’aba nga yakuweerezza olupapula luno, mubuuze gy’asabira.',
+	sermonsHeading: 'Wiiki mukaaga ku bintu ebisookerwako',
+	sermonsNote:
+		'Okuzaalibwa omulundi ogwokubiri, okusonyiyibwa, obukakafu bw’obulokozi n’okukula mu kisa, okubuulira kumu buli wiiki. Buli kumu kulina ebibuuzo eby’okukubaganyaako ebirowoozo ne mukwano gwo.',
+	livesHeading: 'Obulamu obwatandika buggya',
+	livesNote: 'Engeri abalala gye bajja mu kukkiriza, mu bigambo byabwe. Bangi baasooka kulwana.',
+	friendsHeading: 'Mikwano egyakusooka',
+	friendsNote:
+		'Abawandiisi b’ogenda okusisinkana wano. Buli omu ku bo yali mupya mu kukkiriza ekiseera kimu.',
+	plansHeading: 'Bw’omaliriza',
+	plansNote: 'Enteekateeka endala ez’okusoma okweyongerayo, essomo limu ettono buli lunaku.',
+	questionsHeading: 'Ebibuuzo by’Abakristaayo abapya',
+	questions: [
+		{
+			q: 'Nakakkiriza. Ntandikira wa?',
+			a: 'Tandika n’enteekateeka y’okusoma Omupya mu Kukkiriza: essomo limu ettono buli lunaku mu wiiki zo ezisooka. Wamu nayo, soma Ekkubo Erituusa eri Katonda ekya D. L. Moody, ekitabo ekimpi ekyawandiikirwa abo abatandika okutambula.'
+		},
+		{
+			q: 'Nneetaaga okugula Bayibuli?',
+			a: 'Si ku ntandikwa. Buli lunyiriri mu masomo lweggula ng’olukutteko. Bangi oluvannyuma baagala okubeera ne Bayibuli yaabwe ekubiddwa mu kyapa.'
+		},
+		{
+			q: 'Ate bwe mba nkyabuusabuusa?',
+			a: 'Okubuusabuusa kwa bulijjo, naddala ku ntandikwa. Tekitegeeza nti okukkiriza kwo si kwa mazima. Kibuulire Katonda mu bwesimbu, era weeyongere n’amasomo ga buli lunaku.'
+		},
+		{
+			q: 'Ate bwe nnaayonoona nate?',
+			a: 'Kijja kubaawo, nga bwe kyali eri Abakristaayo bonna abaakusooka. Okusonyiwa kwa Katonda tekuggwaawo. Kimwatulire, kikyuuke, era weeyongereyo ng’okimanyi nti Ye asonyiwa.'
+		},
+		{
+			q: 'Nnina okugenda mu kkanisa?',
+			a: 'Abakristaayo bayitibwa okukulira wamu, kale yee, noonya ekkanisa. Noonya ekkanisa eyigiriza Bayibuli era eyogera ku Yesu. Omuntu bw’aba yakuweerezza olupapula luno, mubuuze gy’asabira.'
+		},
+		{
+			q: 'Byonna bino ddala bya bwereere?',
+			a: 'Yee. Buli kitabo, enteekateeka y’okusoma n’ebiwandiiko ku Ochorus bya bwereere okusoma, awatali akawunti. Akawunti ey’obwereere si ya buwaze: ekukuumira w’otuuse ku byuma byo byonna.'
+		}
+	],
+	closeHeading: 'Tandika ekiro kino',
+	closeBody: 'Essomo limu ettono limala leero. Tujja kubeera wano enkya.',
+	leaders: 'Oyamba omuntu okutandika okutambula? Laba Ochorus eri abakkiriza abapya'
+};
+
+export default copy;
