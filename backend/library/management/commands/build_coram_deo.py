@@ -18,7 +18,9 @@ quoted verbatim from their books in the library.
 The prose is committed as Markdown under ``data/coram-deo/`` — one file per
 chapter, ``NN.md`` (00 the Introduction … 29 the appendix, 30 the glossary), each opening with its
 ``## Title``, in the closed Markdown subset of ``build_rooted.parse`` — with
-each chapter's answered questions beside it as ``NN.questions.json``.
+each chapter's answered questions beside it as ``NN.questions.json``, and every
+chapter's one-or-two-sentence "In this chapter" note, in order, in
+``summaries.json``.
 
 Fixture-driven: ``seed_books`` creates the book on the next deploy from
 ``fixtures/content/books/coram-deo.en.json``. Idempotent.
@@ -166,6 +168,15 @@ def manuscript() -> tuple[str, dict[str, list]]:
     return "\n\n".join(f.read_text() for f in files), questions
 
 
+def summaries() -> list[str]:
+    """Every chapter's "In this chapter" summary, in reading order: plain text, none blank."""
+    notes = json.loads((DATA_DIR / SLUG / "summaries.json").read_text())
+    want = CHAPTERS + 2 + APPENDICES + GLOSSARY
+    if len(notes) != want or not all(isinstance(s, str) and s.strip() and "<" not in s for s in notes):
+        raise CommandError(f"summaries.json: {want} plain-text summaries, none blank.")
+    return notes
+
+
 def check_shape(chapters: list[tuple[str, str]]) -> None:
     """Introduction, twenty-seven chapters, Conclusion, the appendix, the glossary — each chapter in full shape."""
     titles = [title for title, _ in chapters]
@@ -197,6 +208,7 @@ class Command(BaseCommand):
             raise CommandError(f"author {AUTHOR_SLUG!r} not found — seed authors.json first.") from exc
 
         text, questions = manuscript()
+        notes = summaries()
         chapters = parse(text)
         check_shape(chapters)
 
@@ -232,6 +244,7 @@ class Command(BaseCommand):
                 title=title,
                 body_html=body,
                 study_questions=questions[str(order)],
+                summary=notes[order - 1],
             )
             self.stdout.write(f"  ch {order}: {title[:56]:56} {wc:>4} words")
 
