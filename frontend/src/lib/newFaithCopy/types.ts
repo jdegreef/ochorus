@@ -30,8 +30,9 @@ export interface NewFaithCopy {
 	/** Under the letter: the page is free and needs no account. */
 	free: string;
 
-	/** The plan button. `%n%` is the plan's number of days. */
+	/** The plan button. */
 	startPlan: string;
+	/** Under it: `%n%` is the plan's number of days. */
 	planMeta: string;
 	/** The first-book card. `%m%` is the minutes a chapter takes. */
 	firstBookEyebrow: string;
@@ -58,11 +59,11 @@ export interface NewFaithCopy {
 		free: string;
 	};
 
-	/** "Your first seven days" ($lib/newFaithSteps). `count` holds `%n%` (done)
-	 *  and `%m%` (all); each item is [title, hint]. */
 	/** "Send a first book, with a note from you": the gift sheet ($lib/gift)
 	 *  over the page's books. */
 	gift: { heading: string; body: string; button: string; choose: string };
+	/** "Your first seven days" ($lib/newFaithSteps). `count` holds `%n%` (done)
+	 *  and `%m%` (all); each item is [title, hint]. */
 	steps: {
 		heading: string;
 		note: string;

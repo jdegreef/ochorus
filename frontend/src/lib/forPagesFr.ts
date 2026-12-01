@@ -511,7 +511,7 @@ export const FOR_PAGES_FR: ForPage[] = [
 		ideas: [
 			{
 				title: 'Un lien, la semaine même',
-				body: 'Envoyez Le chemin vers Dieu à un nouveau croyant la semaine où il vient à la foi. Cela ne coûte rien, et il peut commencer le soir même.'
+				body: 'Envoyez à un nouveau croyant la page Nouveau dans la foi la semaine où il vient à la foi : un premier livre, un court plan quotidien et des réponses simples, écrits pour lui. Cela ne coûte rien, et il peut commencer le soir même.'
 			},
 			{
 				title: 'Lire côte à côte',
@@ -594,8 +594,9 @@ export const FOR_PAGES_FR: ForPage[] = [
 			}
 		],
 		invite: {
-			text: 'Nouveau dans la foi ? Ochorus propose des premiers livres gratuits et des sermons sur l’essentiel de la foi, sur n’importe quel téléphone. Sans inscription.',
-			href: '/books'
+			text: 'Nouveau dans la foi ? Ochorus propose des premiers livres gratuits et un court plan de lecture quotidien pour vos premières semaines, sur n’importe quel téléphone. Sans inscription.',
+			// La page écrite pour le nouveau croyant lui-même ($lib/newFaith).
+			href: '/new'
 		},
 		questions: [
 			{ q: 'Ochorus est-il vraiment gratuit ?', a: FREE_ANSWER },
