@@ -1,6 +1,6 @@
 import adapter from '@sveltejs/adapter-static';
 
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 
 import { APP, appAssetOrigin } from './app-target.js';
 import { cspDirectives } from './csp.config.js';
@@ -61,6 +61,11 @@ function withAppImages(directives) {
 const LOCALES = JSON.parse(
 	readFileSync(new URL('./project.inlang/settings.json', import.meta.url), 'utf8')
 ).locales.filter((l) => l !== 'en');
+
+/** The languages New to the Faith (/new/) is written in: its copy files. */
+const NEW_FAITH_LOCALES = readdirSync(new URL('./src/lib/newFaithCopy/', import.meta.url))
+	.filter((f) => /^[a-z]{2,3}(-[a-z]+)?\.ts$/.test(f))
+	.map((f) => f.replace(/\.ts$/, ''));
 
 /**
  * The native app's build (scripts/build-app.mjs; `APP`) prerenders nothing.
@@ -168,7 +173,11 @@ const config = {
 					`/${l}/rss/`,
 					// The gift landing shell (routes/gift/+page.ts): nothing links to it.
 					`/${l}/gift/`
-				])
+				]),
+				// New to the Faith, in each language it is written in (one copy file
+				// each, $lib/newFaithCopy). Seeded rather than left to the crawl: a
+				// language without a file has no page, so the list is the files.
+				...NEW_FAITH_LOCALES.map((l) => (l === 'en' ? '/new/' : `/${l}/new/`))
 			],
 			// Routes that are prerenderable but legitimately unreached at build:
 			// /sermons/[slug], /plans/[slug] and /topics/[slug] have no pages when

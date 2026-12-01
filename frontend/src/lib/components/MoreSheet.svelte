@@ -9,7 +9,7 @@
 	import { loginHref, withSignup } from '$lib/loginHref';
 	import { seenOnView, withSource } from '$lib/signupSource';
 	import { openFrom } from '$lib/signInSheet.svelte';
-	import { PRIMARY_NAV, BIBLE_NAV, ORIGINALS_DEST, hubDests, primaryNav } from '$lib/contentNav';
+	import { PRIMARY_NAV, BIBLE_NAV, ORIGINALS_DEST, hubDests, newFaithDests, primaryNav } from '$lib/contentNav';
 	import { AUDIENCE_HUBS } from '$lib/audienceHub';
 	import { ACCOUNT_NAV } from '$lib/accountNav';
 	import { theme, THEME_OPTIONS } from '$lib/theme.svelte';
@@ -43,7 +43,8 @@
 		// offers the Bible exactly where they do.
 		[
 			...(primaryNav(lang.current).includes(BIBLE_NAV) ? [{ href: BIBLE_NAV.href, labelKey: 'nav.bible' }] : []),
-			...hubDests(lang.current)
+			...hubDests(lang.current),
+			...newFaithDests(lang.current)
 		].map(
 			(d) => ({ href: localizeHref(d.href), labelKey: d.labelKey })
 		)

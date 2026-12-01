@@ -14,11 +14,13 @@ Usage:
 
 from __future__ import annotations
 
+import re
+
 from django.core.management.base import CommandError
 
-from library.covers import cover_path
+from library.covers import cover_path, volume_cover_fields
 from library.management.commands._translate_base import TranslateCommand
-from library.models import Book, Chapter
+from library.models import Book, Chapter, SeriesTranslation
 from library.sanitize import clean_fragment
 from library.translation import (
     translate_book_meta,
@@ -72,13 +74,27 @@ class Command(TranslateCommand):
             meta = translate_book_meta(
                 client, language, source.title, source.subtitle, source.description, source.hook
             )
+            title = meta["title"][:300] or source.title
+            subtitle = meta["subtitle"][:300]
+            # A series whose covers set each volume's own name under the series
+            # (`covers.VOLUME_NAME_SERIES`): both read from THIS edition's words,
+            # the series name from its own translation row, or else the title's
+            # opening ("Raconte-moi l’histoire – Livre 2 : …").
+            volume = {}
+            if source.series_id:
+                series_name = (
+                    SeriesTranslation.objects.filter(series_id=source.series_id, language=language)
+                    .values_list("title", flat=True)
+                    .first()
+                ) or re.split(r"\s+[–—-]\s+|\s*[:：፦]\s*", title)[0].strip()
+                volume = volume_cover_fields(source.series.slug, title, subtitle, series_name)
             target, _ = Book.objects.update_or_create(
                 slug=slug,
                 language=language,
                 defaults={
                     "author": source.author,
-                    "title": meta["title"][:300] or source.title,
-                    "subtitle": meta["subtitle"][:300],
+                    "title": title,
+                    "subtitle": subtitle,
                     "description": meta["description"],
                     "hook": meta.get("hook", "")[:200],
                     "source_type": Book.SourceType.AI_UNREVIEWED,
@@ -90,8 +106,10 @@ class Command(TranslateCommand):
                     # right hue in the meantime.
                     "cover_url": cover_path(slug, language)[0],
                     "cover_color": source.cover_color,
-                    # A name, not prose: the same in every edition.
+                    # A name, not prose: the same in every edition — except a
+                    # series kicker, which is in the edition's language.
                     "cover_byline": source.cover_byline,
+                    **volume,
                     # pdf_url deliberately left empty: the PDF is the English
                     # edition and would mislead on a translated book page.
                     "sort_order": source.sort_order,

@@ -1677,6 +1677,37 @@ class CoverAssetTests(SimpleTestCase):
             copied, [], "translated edition sets the English cover title — translate it or blank it"
         )
 
+    def test_volume_name_series_set_the_volume_and_the_series(self):
+        """Every edition of a series whose cover sets the volume's own name
+        under the series (`covers.VOLUME_NAME_SERIES`) carries both: the name
+        as `cover_title` and the series as `cover_byline`. Without them its
+        cover falls back to the whole long title under "Ochorus Originals" —
+        the look the 2026-12 redesign retired — and a translation copied from
+        English would set the English series name over its own words."""
+        from library.covers import VOLUME_NAME_SERIES
+
+        english = {f["slug"]: f for f in self.books if f["language"] == "en"}
+        bad = sorted(
+            f"{f['slug']}.{f['language']}"
+            for f in self.books
+            if (f.get("series") or [None])[0] in VOLUME_NAME_SERIES
+            and (
+                not f.get("cover_title")
+                or not f.get("cover_byline")
+                or (
+                    not is_english_edition(f["language"])
+                    and f["cover_byline"] == english.get(f["slug"], {}).get("cover_byline")
+                    and f["cover_byline"] not in f["title"]
+                )
+            )
+        )
+        self.assertEqual(
+            bad,
+            [],
+            "set cover_title to the volume's name and cover_byline to the series "
+            "in the edition's language (covers.volume_cover_fields reads both)",
+        )
+
     def test_translated_editions_translate_their_hook(self):
         """A translated edition's hook is not the English one, word for word.
 
