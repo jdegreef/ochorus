@@ -310,7 +310,7 @@
 			'cover-type',
 			`style-${style}`,
 			script && `script-${script}`,
-			isLongTitle(edition.words) && 'long-title',
+			isLongTitle(edition.words, book.language) && 'long-title',
 			titleFit(edition.words),
 			isArt && typeTopFor(book.slug, layout) && 'type-top',
 			isArt && !layout && verticalTitleFor(book.slug, script) && 'vertical',
