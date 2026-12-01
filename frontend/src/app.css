@@ -46,6 +46,11 @@
    (see `lettered` in coverStyles.ts). One weight — the 700 a thin face needs
    to hold up over a photograph. It ships Cyrillic of its own. */
 @import '@fontsource/amatic-sc/700.css';
+/* Anton: the condensed poster capitals of the two Originals series dressed as
+   printed posters (Anchored's risograph, Brave for God's travel poster; the
+   `riso` and `poster` layouts in cover-type.css). One weight; Latin only, so
+   a Cyrillic title takes PT Sans from the stack. */
+@import '@fontsource/anton/400.css';
 
 /* The same recipes in the scripts the Latin faces do not cover. Ochorus reads
    in eight languages and five of them are Latin; the other three had NO cover
@@ -301,6 +306,9 @@
 	   script declares only the cover tokens and --font-display: a var() the
 	   card never declares invalidates the whole stack, and the title lands in
 	   Times with nothing to say so. */
+	/* The poster layouts' capitals (Anchored, Brave for God). The scripts it
+	   lacks fall to the sans faces --cover-face-young already fetches. */
+	--cover-face-poster: 'Anton', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
 	--cover-face-young: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
 }
 
