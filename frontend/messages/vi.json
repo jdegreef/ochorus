@@ -370,7 +370,7 @@
   "plans_milestones": "Cột mốc",
   "plans_remind_at": "Nhắc tôi lúc",
   "plans_email_toggle": "Gửi email cho tôi mỗi bài đọc vào giờ này",
-  "plans_email_toggle_hint": "Chỉ vào những ngày đọc. Sẽ tạm dừng nếu bạn ngưng đọc vài ngày.",
+  "plans_email_toggle_hint": "Chỉ vào những ngày đọc. Sẽ tạm dừng nếu bạn ngưng đọc vài ngày. Email có thể đến muộn tối đa 15 phút so với giờ bạn chọn.",
   "plans_email_signin": "Nhận mỗi bài đọc qua email (tài khoản miễn phí)",
   "plans_add_calendar": "Thêm vào lịch của tôi",
   "plans_calendar_hint": "Mỗi bài đọc sẽ hiện trên lịch của bạn, kèm lời nhắc vào buổi sáng hôm đó.",

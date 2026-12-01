@@ -370,7 +370,7 @@
   "plans_milestones": "節目",
   "plans_remind_at": "通知時刻",
   "plans_email_toggle": "この時刻に毎回の読書分をメールで受け取る",
-  "plans_email_toggle_hint": "読む日にのみ送信します。数日間読まないと一時停止します。",
+  "plans_email_toggle_hint": "読む日にのみ送信します。数日間読まないと一時停止します。設定した時刻から最大15分遅れて届くことがあります。",
   "plans_email_signin": "毎回の読書分をメールで受け取る（無料アカウント）",
   "plans_add_calendar": "カレンダーに追加",
   "plans_calendar_hint": "毎回の読書分がカレンダーに登録され、その日の朝に通知が届きます。",
