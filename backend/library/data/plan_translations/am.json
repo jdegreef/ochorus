@@ -328,6 +328,13 @@
    "Amharic Bible plan prose (Open Word Bible, build_owb_book --language am): book names as OWB Amharic names them (data/books.json), and the quotations (Psalm 1:1 and 150:6, Proverbs 1:7 and 31:10) are owb-am's words. Season names reuse the library's settled terms (messages/am.json liturgical_*: የምጽአት ወቅት, ዐቢይ ጾም, ሰሙነ ሕማማት), with የስቅለት ዓርብ, የትንሣኤ እሑድ and የገና ዋዜማ as the am books write them."
   ]
  },
+ "new-testament-gospels-woven": {
+  "title": "አዲስ ኪዳን በአንድ ዓመት፣ ወንጌላት በዓመቱ ሁሉ ተሰራጭተው",
+  "description": "አዲስ ኪዳን በሙሉ በOpen Word Bible፣ በቀን አንድ ምዕራፍ፦ ሁሉም 260 ምዕራፎች፤ ስለዚህ በሳምንት አምስት ቀናት ዓመቱን ይሞላሉ፣ ቅዳሜና እሑድም ያመለጠውን ለማካካስ ይቀራሉ። አራቱን ወንጌላት አስቀድሞ ከማንበብ ይልቅ፣ እያንዳንዱ ወንጌል የዓመቱን አንድ ክፍል ይከፍታል፣ መልእክቶቹም ይከተሉታል፦ ማቴዎስ፣ ከዚያም ከሐዋርያት ሥራ እስከ 2 ቆሮንቶስ፤ ማርቆስ፣ ከዚያም ከገላትያ እስከ ቈላስይስ፤ ሉቃስ፣ ከዚያም ከ1 ተሰሎንቄ እስከ ፊልሞና፤ ዮሐንስ፣ ከዚያም ከዕብራውያን እስከ ዮሐንስ ራእይ። በቀን አምስት ደቂቃ ገደማ፤ የኢየሱስ ሕይወትም ከጥቂት ወራት በላይ አይርቅም።",
+  "note": [
+   "Amharic Bible plan prose (Open Word Bible): book names as OWB Amharic names them. AI-drafted; awaiting native review."
+  ]
+ },
  "twelve-days-of-christmas": {
   "title": "የገና አሥራ ሁለቱ ቀናት",
   "description": "ከገና ቀን እስከ ጥምቀት ዋዜማ አሥራ ሁለት ቀናት ከአትናቴዎስ ጋር፥ ስለ ሥጋዌ የተባለውን መጽሐፍ በየቀኑ ጥቂት ክፍሎችን በማንበብ ሙሉውን፦ ቃሉ ዓለምን ለምን እንደ ፈጠረ፥ እንዴት በሞት ውስጥ እንደ ወደቅን፥ እግዚአብሔር ራሱ ለምን መምጣት እንዳስፈለገው፥ መስቀሉና ባዶው መቃብር፥ ነቢያት አስቀድመው የተናገሩትና ለሚያፌዙ የተሰጠው መልስ። በገና ቀን ይጀምሩ። በቀን አሥር ደቂቃ ያህል።"

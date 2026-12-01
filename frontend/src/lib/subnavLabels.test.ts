@@ -2,6 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { ADMIN_ROUTE_DIRS } from './adminSource';
 
 /**
  * Reader-facing pages build their tab strips and jump navs from `{ id, label }`
@@ -16,7 +17,7 @@ function pages(dir: string, out: string[] = []): string[] {
 	for (const name of readdirSync(dir)) {
 		const path = join(dir, name);
 		if (statSync(path).isDirectory()) {
-			if (name !== 'admin') pages(path, out);
+			if (name !== 'admin' && !ADMIN_ROUTE_DIRS.includes(name)) pages(path, out);
 		} else if (name === '+page.svelte') out.push(path);
 	}
 	return out;

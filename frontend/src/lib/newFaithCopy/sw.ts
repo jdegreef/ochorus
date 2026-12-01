@@ -1,0 +1,158 @@
+import type { NewFaithCopy } from './types';
+
+const copy: NewFaithCopy = {
+	seoTitle: 'Mpya katika Imani: wiki zako za kwanza kama Mkristo',
+	seoDescription:
+		'Umempokea Yesu hivi karibuni? Anza hapa: somo fupi moja kila siku, kitabu cha kwanza kilicho wazi, na majibu rahisi kwa maswali ya kila mwamini mpya. Bure, bila akaunti.',
+	eyebrow: 'Mpya katika Imani',
+	title: 'Karibu. Umeanza tu.',
+	letter: [
+		'Kama umemwamini Yesu hivi karibuni, ukurasa huu ni kwa ajili yako.',
+		'Huhitaji kujua mengi bado. Mwanzoni hakuna anayejua mengi. Maisha ya Kikristo hujifunzwa siku moja baada ya nyingine, na watu walio katika rafu hizi walijifunza vivyo hivyo kama utakavyojifunza wewe.',
+		'Kwa hiyo anza kidogo. Soma somo fupi moja usiku huu, omba kwa maneno yako mwenyewe, kisha urudi kesho. Tutapitia wiki chache zijazo hatua moja baada ya nyingine.'
+	],
+	free: 'Kila kitu hapa ni bure, kwenye simu yoyote. Huhitaji akaunti.',
+	startPlan: 'Anza Siku ya 1 usiku huu',
+	planMeta: 'Mpya katika Imani: somo fupi moja kila siku kwa siku %n%.',
+	firstBookEyebrow: 'Kitabu chako cha kwanza',
+	firstBookWhy:
+		'Kiliandikwa kwa ajili ya watu wanaopiga hatua zao za kwanza. Sura fupi na rahisi, zilizojaa habari njema.',
+	readChapterOne: 'Soma Sura ya 1',
+	chapterMinutes: 'Takriban dakika %m% kwa kila sura',
+	share: 'Mtumie mtu ukurasa huu',
+	shareHeading: 'Unamjua mtu aliyeamini hivi karibuni?',
+	shareBody: 'Mtumie ukurasa huu. Hauna gharama yoyote, na anaweza kuanza usiku huu.',
+	shareSubject: 'Mpya katika imani? Anza hapa',
+	shareMessage:
+		'Mpya katika imani? Ukurasa huu una kitabu cha kwanza, somo fupi moja kila siku kwa wiki zako za kwanza, na majibu rahisi kwa maswali makubwa. Ni bure kwenye simu yoyote, bila kujisajili:',
+	invite: {
+		copy: 'Nakili ujumbe',
+		copied: 'Umenakiliwa',
+		selected: 'Umechaguliwa: bonyeza Ctrl+C, au bonyeza kwa muda kisha Nakili.',
+		announced: 'Ujumbe umenakiliwa',
+		email: 'Barua pepe'
+	},
+	qr: {
+		show: 'Msimbo wa QR',
+		hide: 'Ficha msimbo wa QR',
+		download: 'Pakua msimbo wa QR',
+		alt: (what) => `Msimbo wa QR: ${what}`
+	},
+	flyer: {
+		print: 'Chapisha kadi ya kukaribisha',
+		eyebrow: 'Karibu katika familia',
+		title: 'Wiki zako za kwanza pamoja na Yesu',
+		line: 'Kitabu cha kwanza, somo fupi moja kila siku, na majibu rahisi kwa maswali makubwa.',
+		scan: 'Piga picha kwa kamera ya simu yako, au fungua',
+		free: 'Bure kusoma kwenye simu au kompyuta yoyote. Hakuna matangazo, na hakuna kujisajili.'
+	},
+	gift: {
+		heading: 'Tuma kitabu cha kwanza, pamoja na ujumbe wako',
+		body: 'Chagua kimoja kati ya vitabu vilivyo kwenye ukurasa huu na uongeze maneno machache yako. Watakifungua pamoja na ujumbe wako. Ni bure, na hawahitaji akaunti.',
+		button: 'Tuma kitabu pamoja na ujumbe',
+		choose: 'Kitabu kipi?'
+	},
+
+	steps: {
+		heading: 'Siku zako saba za kwanza',
+		note: 'Mambo madogo kwa wiki yako ya kwanza. Yawekee alama unapoyafanya. Hakuna haraka.',
+		count: '%n% kati ya %m% yamekamilika',
+		allDone: 'Yote yamekamilika. Endelea na somo fupi moja kila siku.',
+		mark: 'Weka alama imekamilika',
+		unmark: 'Ondoa alama',
+		items: {
+			plan: ['Soma Siku ya 1 ya mpango', 'Somo fupi moja la kuanzia'],
+			book: [
+				'Fungua Sura ya 1 ya kitabu chako cha kwanza',
+				'Hii hujiwekea alama yenyewe unapoanza kusoma'
+			],
+			pray: ['Omba kwa maneno yako mwenyewe', 'Mshukuru Mungu, na umweleze yaliyo moyoni mwako'],
+			bible: ['Soma Yohana 1 katika Biblia', 'Yesu ni nani, tangu mwanzo wa Injili ya Yohana'],
+			word: ['Jifunze neno moja kati ya yale kumi', 'Yako chini zaidi kwenye ukurasa huu'],
+			tell: [
+				'Mweleze mtu mmoja kwamba umeamini',
+				'Rafiki, mtu wa familia yako, au aliyekutumia ukurasa huu'
+			],
+			church: ['Nenda kanisani Jumapili hii', 'Tafuta kanisa linalofundisha Biblia']
+		}
+	},
+	pathHeading: 'Maswali saba ya kwanza, kwa mpangilio',
+	pathNote: 'Kila moja ni somo fupi. Soma moja kila siku, au yote saba wiki hii.',
+	pathStep: 'Hatua ya %n%',
+	askingHeading: 'Maswali unayoweza kuwa nayo',
+	askingNote: 'Kila Mkristo mpya huuliza maswali haya. Wewe si wa kwanza.',
+	asking: {
+		doubt: 'Bado nina mashaka',
+		again: 'Nimekosea tena',
+		now: 'Sasa nifanye nini?'
+	},
+	ladderHeading: 'Vitabu vya kuanzia',
+	ladderNote: 'Visome kwa mpangilio huu. Kila kimoja kinajenga juu ya kilichotangulia.',
+	rungs: ['Kwanza', 'Kisha', 'Baadaye'],
+	simpler: 'Kwa maneno rahisi zaidi',
+	bibleHeading: 'Kusoma Biblia',
+	bibleBody:
+		'Biblia ni maktaba ya vitabu 66. Huanzi kwenye ukurasa wa kwanza. Anza na Injili, habari ya Yesu, na mengine yatafunguka kutoka hapo.',
+	bibleStart: 'Mahali pa kuanzia katika Biblia',
+	bibleStory: 'Habari nzima kwa kikao kimoja',
+	noBible: 'Huhitaji kuwa na Biblia. Kila mstari unaotajwa katika somo hufunguka kwa mguso mmoja.',
+	wordsHeading: 'Maneno kumi ya kujua',
+	wordsNote:
+		'Wakristo hutumia maneno ambayo huenda hujawahi kuyasikia. Haya ni kumi muhimu zaidi, kila moja kwa sentensi moja rahisi.',
+	wordsMore: 'Maneno yote, yameelezwa',
+	dailyHeading: 'Dakika kumi kila siku',
+	dailyNote: 'Tabia tatu ndogo zinazomfikisha Mkristo mpya mbali sana.',
+	daily: {
+		read: ['Soma', 'Somo fupi moja. Mpango unakuandalia, siku moja baada ya nyingine.'],
+		pray: [
+			'Omba',
+			'Zungumza na Mungu kwa maneno yako mwenyewe. Kama hujui la kusema, omba zaburi.'
+		],
+		tell: ['Mweleze mtu', 'Mweleze mtu mmoja ulichosoma leo, au kilichobadilika ndani yako.']
+	},
+	churchHeading: 'Hukuumbwa kutembea peke yako',
+	churchBody:
+		'Wakristo hukua pamoja. Tafuta kanisa linalofundisha Biblia na kumhubiri Yesu, kisha uende Jumapili hii. Kama mtu fulani amekutumia ukurasa huu, muulize anasali wapi.',
+	sermonsHeading: 'Wiki sita juu ya mambo ya msingi',
+	sermonsNote:
+		'Kuzaliwa upya, msamaha, uhakika wa wokovu na kukua katika neema, hubiri moja kila wiki. Kila moja lina maswali ya kujadili na rafiki.',
+	livesHeading: 'Maisha yaliyoanza upya',
+	livesNote:
+		'Jinsi wengine walivyokuja kwenye imani, kwa maneno yao wenyewe. Wengi wao walihangaika kwanza.',
+	friendsHeading: 'Marafiki waliotangulia mbele yako',
+	friendsNote: 'Waandishi utakaokutana nao hapa. Kila mmoja wao aliwahi kuwa mpya katika imani.',
+	plansHeading: 'Ukimaliza',
+	plansNote: 'Mipango zaidi ya kusoma ili uendelee, somo fupi moja kila siku.',
+	questionsHeading: 'Maswali ya Wakristo wapya',
+	questions: [
+		{
+			q: 'Nimekuwa Mkristo hivi karibuni. Nianzie wapi?',
+			a: 'Anza na mpango wa kusoma Mpya katika Imani: somo fupi moja kila siku kwa wiki zako za kwanza. Pamoja nao, soma Njia ya Kumwendea Mungu ya D. L. Moody, kitabu kifupi kilichoandikwa kwa ajili ya wanaopiga hatua zao za kwanza.'
+		},
+		{
+			q: 'Je, ninahitaji kununua Biblia?',
+			a: 'Si kwa kuanzia. Kila mstari katika masomo hufunguka kwa mguso, na Biblia nzima inaweza kusomwa bure kwenye Ochorus. Baadaye wengi hupenda kuwa na Biblia yao iliyochapishwa.'
+		},
+		{
+			q: 'Je, nikiwa bado na mashaka?',
+			a: 'Mashaka ni ya kawaida, hasa mwanzoni. Hayamaanishi kwamba imani yako si ya kweli. Zungumza na Mungu kuhusu hayo kwa uwazi, na uendelee na masomo ya kila siku.'
+		},
+		{
+			q: 'Je, nikitenda dhambi tena?',
+			a: 'Itatokea, kama ilivyowatokea Wakristo wote kabla yako. Msamaha wa Mungu haukomi. Mwambie, achana nayo, na uendelee mbele ukiwa na hakika kwamba Yeye husamehe.'
+		},
+		{
+			q: 'Je, ni lazima niende kanisani?',
+			a: 'Wakristo wameitwa kukua pamoja, kwa hiyo ndiyo, tafuta kanisa. Tafuta kanisa linalofundisha Biblia na kumhubiri Yesu. Kama mtu fulani amekutumia ukurasa huu, muulize anasali wapi.'
+		},
+		{
+			q: 'Je, haya yote ni bure kweli?',
+			a: 'Ndiyo. Kila kitabu, mpango wa kusoma na makala kwenye Ochorus ni bure kusoma, bila akaunti. Akaunti ya bure ni ya hiari: inahifadhi mahali ulipofikia kwenye vifaa vyako vyote.'
+		}
+	],
+	closeHeading: 'Anza usiku huu',
+	closeBody: 'Somo fupi moja linatosha kwa leo. Tutakuwa hapa kesho.',
+	leaders: 'Unamsaidia mtu kupiga hatua zake za kwanza? Tazama Ochorus kwa waamini wapya'
+};
+
+export default copy;

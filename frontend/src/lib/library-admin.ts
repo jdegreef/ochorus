@@ -290,7 +290,7 @@ export interface MyWorkSection {
 export const getMyWork = () =>
 	apiFetch<{ me: string; sections: MyWorkSection[]; total: number }>('/api/admin/my-work/');
 
-// --- Bible versions (/admin/bibles) ---------------------------------------------
+// --- Bible versions (/languages/bibles) ---------------------------------------------
 
 /** A work whose translation notes quote Scripture and never name OWB. */
 export interface RequoteItem {
@@ -332,7 +332,7 @@ export const queueRequote = (type: RequoteItem['type'], slug: string, language: 
 		body: JSON.stringify({ type, slug, language })
 	});
 
-// --- Jobs board (/admin/jobs) -------------------------------------------------
+// --- Jobs board (/languages/jobs) -------------------------------------------------
 
 /** Where one open job is now (backend `admin_views/jobs_board.py`). */
 export type JobBoardStatus =
@@ -482,7 +482,7 @@ export const markChore = (id: string, done: boolean) =>
 		body: JSON.stringify({ id, done })
 	});
 
-// --- Inventory lists (/admin/books, /admin/authors, …) ------------------------
+// --- Inventory lists (/content/books, /content/authors, …) ------------------------
 // One page of one kind, filtered and sorted server-side; the per-kind columns
 // and links live in `$lib/adminCatalog`.
 export const getAdminCatalog = (kind: CatalogKind, query: CatalogQuery = {}) =>
@@ -2826,7 +2826,7 @@ export const formatRate = (rate: number) => `${Math.round(rate * 100)}%`;
 /** A chapter row's anchor on its admin book page, and the link to it: what
  *  "Open chapter" lands on (the row with the fix buttons). */
 export const adminChapterId = (language: string, order: number) => `ch-${language}-${order}`;
-export const adminBookHref = (slug: string) => `/admin/books/${encodeURIComponent(slug)}`;
+export const adminBookHref = (slug: string) => `/content/books/${encodeURIComponent(slug)}`;
 /** An edition's section on its admin book page, and the link to it. */
 export const adminEditionId = (language: string) => `ed-${language}`;
 export const adminEditionHref = (slug: string, language: string) =>

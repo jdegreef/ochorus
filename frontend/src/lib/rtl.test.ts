@@ -29,6 +29,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { ADMIN_ROUTE_DIRS } from './adminSource';
 
 const SRC = join(process.cwd(), 'src');
 
@@ -48,11 +49,13 @@ function svelteFiles(dir: string, out: string[] = []): string[] {
 /** Admin is English-only and always LTR — see the note in admin/+page.svelte. */
 const ADMIN_ONLY = [
 	join('routes', 'admin'),
+	join('components', 'admin'),
 	join('components', 'AddLanguageForm.svelte'),
 	join('components', 'LanguageSettingsCard.svelte')
 ];
 
-const isAdmin = (path: string) => ADMIN_ONLY.some((frag) => path.includes(frag));
+const isAdmin = (path: string) =>
+	ADMIN_ONLY.some((frag) => path.includes(frag)) || ADMIN_ROUTE_DIRS.some((dir) => path.includes(join('routes', dir)));
 
 /**
  * The same mistake, one layer down: a scoped `<style>` block. The class scan

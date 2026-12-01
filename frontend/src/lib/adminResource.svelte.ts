@@ -20,7 +20,7 @@
  *
  * A tenth page written by copying a ninth inherits both by luck. A tenth page
  * written on this helper inherits them by construction — which is exactly what
- * `/admin/import` did not do: it has no gate at all, and an unauthorised import
+ * `/content/import` did not do: it has no gate at all, and an unauthorised import
  * surfaces as a raw API error string in the upload form.
  */
 import { untrack } from 'svelte';
@@ -88,7 +88,7 @@ export class AdminResource<T> {
  * @param message  Fallback text when the failure carries no message of its own.
  * @param key      Reactive values the load depends on beyond identity — read by
  *                 the effect itself, so a client-side navigation from
- *                 `/admin/books/a` to `/admin/books/b` re-fetches.
+ *                 `/content/books/a` to `/content/books/b` re-fetches.
  * @param onLoad   Runs on a payload that wasn't superseded — for the follow-up
  *                 requests a detail page chains off what it just loaded.
  *

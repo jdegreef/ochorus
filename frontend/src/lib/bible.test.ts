@@ -529,7 +529,7 @@ describe('biblePathSteps', () => {
 
 	it('names real chapters in every path', () => {
 		// Every step is inside its book's chapter range (the canon's own counts).
-		const LAST: Record<number, number> = { 1: 50, 19: 150, 20: 31, 23: 66, 40: 28, 41: 16, 42: 24, 43: 21, 45: 16, 50: 4, 51: 4, 52: 5, 59: 5, 66: 22 };
+		const LAST: Record<number, number> = { 1: 50, 19: 150, 20: 31, 23: 66, 40: 28, 41: 16, 42: 24, 43: 21, 45: 16, 49: 6, 50: 4, 51: 4, 52: 5, 59: 5, 62: 5, 66: 22 };
 		for (const p of BIBLE_PATHS)
 			for (const s of p.steps) expect(s.chapter ?? 1).toBeLessThanOrEqual(LAST[s.position] ?? 0);
 		expect(new Set(BIBLE_PATHS.map((p) => p.id)).size).toBe(BIBLE_PATHS.length);

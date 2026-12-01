@@ -26,6 +26,7 @@
 		SERIES_DEST,
 		AUDIENCE_DESTS,
 		ORIGINALS_DEST,
+		newFaithDests,
 		AZ_INDEX_DEST,
 		hubDests
 	} from '$lib/contentNav';
@@ -189,6 +190,12 @@
 		     of a language they are written in (English, French). -->
 		{#snippet moreList()}
 			<ul class="footer-links">
+				<!-- New to the Faith, first: the page a reader is most likely to be
+				     sending someone (`contentNav.newFaithDests`, in the languages it
+				     is written in). -->
+				{#each newFaithDests(lang.current) as d (d.href)}
+					<li><a href={pageHref(d.href)}>{t(d.labelKey)}</a></li>
+				{/each}
 				<li><a href={pageHref(SERIES_DEST.href)}>{t(SERIES_DEST.labelKey)}</a></li>
 				{#each AUDIENCE_DESTS as d (d.href)}
 					<li><a href={pageHref(d.href)}>{t(d.labelKey)}</a></li>

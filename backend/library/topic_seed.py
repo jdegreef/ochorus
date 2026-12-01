@@ -1382,6 +1382,7 @@ TOPIC_ARTICLES = {
         "jesus-himself-2-guide",
         "the-masters-indwelling-guide",
         "feasting-at-the-table-guide",
+        "do-i-have-to-go-to-church",
     ],
     "grace-and-comfort": [
         "how-to-trust-god-in-suffering",
@@ -1403,6 +1404,8 @@ TOPIC_ARTICLES = {
         "gleanings-among-the-sheaves-guide",
         "the-key-in-my-hand-guide",
         "why-do-we-long-for-something-more",
+        "what-if-i-sin-again-after-becoming-a-christian",
+        "is-it-normal-to-feel-this-way-as-a-new-christian",
     ],
     "revival-and-missions": [
         "what-is-revival-and-how-does-it-begin",
@@ -1420,6 +1423,7 @@ TOPIC_ARTICLES = {
         "a-retrospect-guide",
         "religious-experience-and-journal-guide",
         "life-experience-gospel-labours-guide",
+        "how-to-tell-your-family-you-became-a-christian",
     ],
     "faith-and-guidance": [
         "how-to-find-gods-will-for-your-life",
@@ -1437,6 +1441,7 @@ TOPIC_ARTICLES = {
         "the-secret-of-guidance-guide",
         "the-fundamental-doctrines-of-the-christian-faith-guide",
         "he-holds-my-tomorrows-guide",
+        "is-it-normal-to-feel-this-way-as-a-new-christian",
     ],
     "the-gospel-call": [
         "how-to-be-born-again",
@@ -1465,6 +1470,7 @@ TOPIC_ARTICLES = {
         "talks-to-the-farmer-guide",
         "a-call-to-the-unconverted-guide",
         "all-of-grace-guide",
+        "how-to-tell-your-family-you-became-a-christian",
     ],
     "the-way-of-holiness": [
         "what-is-sanctification",
@@ -1491,6 +1497,7 @@ TOPIC_ARTICLES = {
         "first-epistle-of-clement-guide",
         "godliness-guide",
         "purity-of-heart-guide",
+        "what-if-i-sin-again-after-becoming-a-christian",
     ],
     "enduring-classics": [
         "pilgrims-progress-guide",
