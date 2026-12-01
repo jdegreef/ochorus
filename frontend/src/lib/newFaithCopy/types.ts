@@ -30,8 +30,9 @@ export interface NewFaithCopy {
 	/** Under the letter: the page is free and needs no account. */
 	free: string;
 
-	/** The plan button. `%n%` is the plan's number of days. */
+	/** The plan button. */
 	startPlan: string;
+	/** Under it: `%n%` is the plan's number of days. */
 	planMeta: string;
 	/** The first-book card. `%m%` is the minutes a chapter takes. */
 	firstBookEyebrow: string;
