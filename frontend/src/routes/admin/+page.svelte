@@ -97,19 +97,19 @@
 		if (!att) return [];
 		const rows: HubRow[] = [];
 		if (att.empty_chapters)
-			rows.push({ tier: 'critical', value: fmt(att.empty_chapters), big: true, label: 'Empty chapters', why: 'Published chapters with no body text.', href: '/admin/audit' });
+			rows.push({ tier: 'critical', value: fmt(att.empty_chapters), big: true, label: 'Empty chapters', why: 'Published chapters with no body text.', href: '/content/audit' });
 		if (att.empty_books)
-			rows.push({ tier: 'critical', value: fmt(att.empty_books), big: true, label: 'Books with no chapters', why: 'A published book that opens to nothing.', href: '/admin/audit' });
+			rows.push({ tier: 'critical', value: fmt(att.empty_books), big: true, label: 'Books with no chapters', why: 'A published book that opens to nothing.', href: '/content/audit' });
 		if (att.unreviewed_translations) {
 			// The review queue's age rides on its own row rather than repeating it.
 			const review = att.queues?.find((q) => q.key === 'review');
 			const age = review && review.oldest_days >= 1 ? ` The oldest has waited ${review.oldest_days} day${review.oldest_days === 1 ? '' : 's'}.` : '';
-			rows.push({ tier: 'backlog', value: fmt(att.unreviewed_translations), big: true, label: 'AI translations awaiting review', why: `AI translations a native speaker has not yet checked. Readers never see this state.${age}`, href: '/admin/review' });
+			rows.push({ tier: 'backlog', value: fmt(att.unreviewed_translations), big: true, label: 'AI translations awaiting review', why: `AI translations a native speaker has not yet checked. Readers never see this state.${age}`, href: '/languages/review' });
 		}
 		if (att.searches.zero_30d)
-			rows.push({ tier: 'demand', value: fmt(att.searches.zero_30d), big: true, label: 'Searches that found nothing · 30d', why: `Readers asked; the library had no answer — ${Math.round(att.searches.zero_rate * 100)}% of searches.`, href: '/admin/search' });
+			rows.push({ tier: 'demand', value: fmt(att.searches.zero_30d), big: true, label: 'Searches that found nothing · 30d', why: `Readers asked; the library had no answer — ${Math.round(att.searches.zero_rate * 100)}% of searches.`, href: '/crm/search' });
 		for (const l of att.languages_missing_books)
-			rows.push({ tier: 'demand', value: l.name, big: false, label: `${l.name} live with 0 books`, why: `${fmt(l.sermons)} sermon${l.sermons === 1 ? '' : 's'}, but nothing for a book reader to open.`, href: `/admin/languages/${l.code}` });
+			rows.push({ tier: 'demand', value: l.name, big: false, label: `${l.name} live with 0 books`, why: `${fmt(l.sermons)} sermon${l.sermons === 1 ? '' : 's'}, but nothing for a book reader to open.`, href: `/languages/${l.code}` });
 		return rows;
 	});
 	// Each queue, with how long its oldest item has waited: a count alone hides
@@ -191,16 +191,16 @@
 	const flags = $derived(
 		stats
 			? [
-					{ label: 'unpublished books', n: stats.attention.unpublished_books, href: '/admin/unpublished' },
-					{ label: 'unpublished sermons', n: stats.attention.unpublished_sermons, href: '/admin/unpublished' },
+					{ label: 'unpublished books', n: stats.attention.unpublished_books, href: '/content/unpublished' },
+					{ label: 'unpublished sermons', n: stats.attention.unpublished_sermons, href: '/content/unpublished' },
 					{
 						label: 'unreviewed AI translations',
 						n: stats.attention.unreviewed_translations,
-						href: '/admin/review'
+						href: '/languages/review'
 					},
-					{ label: 'authors without a bio', n: stats.attention.authors_without_bio, href: '/admin/authors-without-bio' },
+					{ label: 'authors without a bio', n: stats.attention.authors_without_bio, href: '/content/authors-without-bio' },
 					// The audit lists the empty chapters themselves (integrity check).
-					{ label: 'empty chapters', n: stats.attention.empty_chapters, href: '/admin/audit' }
+					{ label: 'empty chapters', n: stats.attention.empty_chapters, href: '/content/audit' }
 				].filter((f) => f.n > 0)
 			: []
 	);
@@ -354,7 +354,7 @@
 			<section class="mb-10">
 				<div class="mb-1 flex flex-wrap items-center justify-between gap-2">
 					<h2 class="text-h2">By language</h2>
-					<a href="/admin/coverage" class="text-small font-semibold text-accent hover:underline">Coverage matrix →</a>
+					<a href="/languages/coverage" class="text-small font-semibold text-accent hover:underline">Coverage matrix →</a>
 				</div>
 				<p class="mb-3 text-small text-muted">
 					Select a language to see what's translated and what to work on next.
@@ -395,11 +395,11 @@
 								<tr
 									class="cursor-pointer border-b border-border last:border-0 hover:bg-surface-2"
 									onclick={(e) => {
-										if (!(e.target as HTMLElement).closest('a')) goto(`/admin/languages/${l.code}`);
+										if (!(e.target as HTMLElement).closest('a')) goto(`/languages/${l.code}`);
 									}}
 								>
 									<td class="px-4 py-3">
-										<a href="/admin/languages/{l.code}" class="font-semibold text-accent hover:underline">{l.name}</a>
+										<a href="/languages/{l.code}" class="font-semibold text-accent hover:underline">{l.name}</a>
 										<span class="text-small text-muted">· {l.code}</span>
 									</td>
 									<td class="px-4 py-3 text-right tabular-nums">

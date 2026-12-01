@@ -51,9 +51,9 @@ describe('countLabel', () => {
 
 describe('CATALOG', () => {
 	it('links books and sermons to their admin pages, and every kind to the site', () => {
-		expect(CATALOG.books.adminHref!(row())).toBe('/admin/books/humility');
+		expect(CATALOG.books.adminHref!(row())).toBe('/content/books/humility');
 		expect(CATALOG.sermons.adminHref!(row({ slug: 'do-you-pray' }))).toBe(
-			'/admin/sermons/do-you-pray'
+			'/content/sermons/do-you-pray'
 		);
 		expect(CATALOG.authors.adminHref).toBeUndefined();
 		expect(CATALOG.quotes.siteHref(row({ author: { slug: 'am', name: 'A' } }))).toBe('/quotes/am');
@@ -71,6 +71,6 @@ describe('CATALOG', () => {
 
 	it('has a rail entry for every list', () => {
 		const hrefs = ADMIN_SECTIONS.map((s) => s.href);
-		for (const kind of Object.keys(CATALOG)) expect(hrefs).toContain(`/admin/${kind}`);
+		for (const kind of Object.keys(CATALOG)) expect(hrefs).toContain(`/content/${kind}`);
 	});
 });

@@ -42,7 +42,7 @@ PRESETS: dict[str, list[tuple[str, str]]] = {
     ],
     # Runs their language end to end — publish, confirm reviews, act on the
     # queues and authors, triage the reader feedback for their languages, and
-    # VIEW their language's readiness cockpit (/admin/languages/<code>).
+    # VIEW their language's readiness cockpit (/languages/<code>).
     # Deliberately WITHOUT user/PII analytics, and the language-admin grant is
     # VIEW only: create/settings/thresholds (:act) and go-live (:approve) stay
     # super admin — the destructive, global levers a read grant can't reach on

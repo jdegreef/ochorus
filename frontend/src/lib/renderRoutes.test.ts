@@ -112,7 +112,9 @@ describe('render.yaml routing rules', () => {
 		// 70 -> 71 for Russian's landing rewrite (/ru -> /ru.html): a locale's
 		// landing page is the one per-locale rule, and Render's cap is 200.
 		// 71 -> 72 for Chinese's (/zh -> /zh.html), the same rule.
-		expect(all.length).toBeLessThanOrEqual(72);
+		// 72 -> 84 for the admin's three new roots (/content, /languages, /crm),
+		// each bare and under /:lang, with and without a subtree.
+		expect(all.length).toBeLessThanOrEqual(84);
 	});
 
 	it('has no catch-all, so a missing page answers 404', () => {

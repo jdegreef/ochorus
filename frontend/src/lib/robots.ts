@@ -7,6 +7,9 @@ import { locales } from '$lib/paraglide/runtime';
  */
 export const APP_ONLY = [
 	'/admin',
+	'/content',
+	'/languages',
+	'/crm',
 	'/settings',
 	'/login',
 	'/account',

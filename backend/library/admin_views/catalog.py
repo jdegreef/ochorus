@@ -4,7 +4,7 @@ Before this, a book's admin page could only be reached from a dashboard row or
 a language's drill-down, a sermon's from a search, and authors, plans, topics,
 articles, quotes and series had no admin page at all. ``GET
 /api/admin/catalog/<kind>/`` lists one kind with search, filters, sorting and
-pagination, so each gets a browsable admin shelf (``routes/admin/<kind>``).
+pagination, so each gets a browsable admin shelf (``routes/content/<kind>``).
 
 Read-only, and a reporting view like the stats it sits beside — the same gate
 as the book and sermon admin pages it links to (``reporting:view``).

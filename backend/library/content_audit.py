@@ -394,7 +394,7 @@ def render_alert(scan: dict, rises: dict[str, tuple[int, int]]) -> tuple[str, st
         _describe(check, item) for check in rises for item in scan["integrity_raw"][check]
     ][:ALERT_EXAMPLES]
     example_html = "".join(f"<li>{escape(e)}</li>" for e in examples)
-    url = f"{settings.PUBLIC_SITE_URL}/admin/audit"
+    url = f"{settings.PUBLIC_SITE_URL}/content/audit"
     scope = scan["scope"]
     html = (
         "<p>The scheduled content audit found data-integrity problems that the "
