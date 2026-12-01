@@ -251,6 +251,7 @@
 	}
 	@keyframes stamp {
 		from {
+			/* tilt-ok: a step's seal coming down at a slant, not a book cover; it lands straight */
 			transform: scale(1.5) rotate(-12deg);
 			opacity: 0.4;
 		}
