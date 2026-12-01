@@ -46,6 +46,14 @@ const copy: NewFaithCopy = {
 		scan: 'Piga picha kwa kamera ya simu yako, au fungua',
 		free: 'Bure kusoma kwenye simu au kompyuta yoyote. Hakuna matangazo, na hakuna kujisajili.'
 	},
+	gift: {
+		heading: 'Tuma kitabu cha kwanza, pamoja na ujumbe wako',
+		body: 'Chagua kimoja kati ya vitabu vilivyo kwenye ukurasa huu na uongeze maneno machache yako. Watakifungua pamoja na ujumbe wako. Ni bure, na hawahitaji akaunti.',
+		button: 'Tuma kitabu pamoja na ujumbe',
+		choose: 'Kitabu kipi?',
+		after: 'Mpya katika imani? Anza hapa'
+	},
+
 	steps: {
 		heading: 'Siku zako saba za kwanza',
 		note: 'Mambo madogo kwa wiki yako ya kwanza. Yawekee alama unapoyafanya. Hakuna haraka.',

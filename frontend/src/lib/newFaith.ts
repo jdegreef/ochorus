@@ -149,6 +149,17 @@ export function ladder(books: readonly BookSummary[]): LadderRung[] {
 	});
 }
 
+/** The books "Send a first book" offers: each rung, then its simpler edition. */
+export const giftChoices = (rungs: readonly LadderRung[]): { slug: string; title: string }[] =>
+	rungs
+		.flatMap((r) => [r.book, ...(r.simpler ? [r.simpler] : [])])
+		.map(({ slug, title }) => ({ slug, title }));
+
+/** Whether `slug` is one of the page's first books, so a gift of it can lead
+ *  back to /new: a ladder book or its simpler edition. */
+export const isFirstBook = (slug: string): boolean =>
+	LADDER.some((l) => slug === l || slug === `${l}-teens`);
+
 /** Minutes an average chapter of `book` takes, or 0 when it can't be told. */
 export function chapterMinutes(book: Pick<BookSummary, 'word_count' | 'chapter_count'>): number {
 	if (!book.word_count || !book.chapter_count) return 0;

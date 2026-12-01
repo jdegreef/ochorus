@@ -46,6 +46,14 @@ const copy: NewFaithCopy = {
 		scan: 'Kuba ekifaananyi ne kkamera y’essimu yo, oba ggulawo',
 		free: 'Bwereere okusoma ku ssimu oba kompyuta yonna. Tewali birango, era tewetaaga kwewandiisa.'
 	},
+	gift: {
+		heading: 'Weereza ekitabo ekisooka, n’obubaka bwo',
+		body: 'Londa kimu ku bitabo ebiri ku lupapula luno era owandiikeko ebigambo bitono ebibyo. Bajja kukiggulawo n’obubaka bwo. Kya bwereere, era tebeetaaga akawunti.',
+		button: 'Weereza ekitabo n’obubaka',
+		choose: 'Kitabo ki?',
+		after: 'Oli muggya mu kukkiriza? Tandikira wano'
+	},
+
 	steps: {
 		heading: 'Ennaku zo omusanvu ezisooka',
 		note: 'Ebintu ebitono eby’omu wiiki yo esooka. Biteekeko akabonero nga bw’obikola. Tewali kwanguyiriza.',

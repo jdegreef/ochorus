@@ -12,6 +12,7 @@
 	import { GIFT_OPENED_EVENT, giftFromHash, giftIsWrapped, type Gift } from '$lib/gift';
 	import { churchCalendar } from '$lib/churchCalendar.svelte';
 	import BookCover from '$lib/components/BookCover.svelte';
+	import { NEW_FAITH_PATH, isFirstBook, loadCopy } from '$lib/newFaith';
 
 	/**
 	 * A gift link's landing page: "A gift from <name>", the book, the giver's
@@ -110,6 +111,17 @@
 	);
 	const noteHeading = $derived(gift?.name ? around('gift.noteHeading') : null);
 
+	// A first book from New to the Faith's sender ($lib/newFaith) leads back to
+	// /new in the gift's language, where the rest of the first weeks are.
+	let newFaithLine = $state<string | null>(null);
+	$effect(() => {
+		const g = book && gift && isFirstBook(book.slug) ? gift.lang : null;
+		let live = true;
+		newFaithLine = null;
+		if (g) loadCopy(g).then((copy) => live && (newFaithLine = copy?.gift.after ?? null));
+		return () => (live = false);
+	});
+
 	function openGift() {
 		if (!book || !gift) return;
 		if (!favorites.has('book', book.slug)) favorites.toggle('book', book.slug);
@@ -172,6 +184,9 @@
 					{t('gift.open')}
 				</a>
 				<p class="w-full text-small text-muted">{t('gift.saves')}</p>
+				{#if newFaithLine}
+					<a class="w-full text-small" href={inLang(`${NEW_FAITH_PATH}/`)}>{newFaithLine}</a>
+				{/if}
 			</div>
 		{:else if loaded}
 			<div class="gift-wide min-w-0">

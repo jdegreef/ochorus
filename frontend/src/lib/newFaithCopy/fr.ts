@@ -46,6 +46,14 @@ const copy: NewFaithCopy = {
 		scan: 'Scannez avec l’appareil photo de votre téléphone, ou ouvrez',
 		free: 'Gratuit, sur tout téléphone ou ordinateur. Sans publicité et sans inscription.'
 	},
+	gift: {
+		heading: 'Offrez un premier livre, avec un mot de vous',
+		body: 'Choisissez l’un des livres de cette page et ajoutez quelques mots. La personne l’ouvrira avec votre mot. C’est gratuit, sans compte.',
+		button: 'Offrir un livre avec un mot',
+		choose: 'Quel livre ?',
+		after: 'Nouveau dans la foi ? Commencez ici'
+	},
+
 	steps: {
 		heading: 'Vos sept premiers jours',
 		note: 'De petites choses pour votre première semaine. Cochez-les au fur et à mesure. Rien ne presse.',

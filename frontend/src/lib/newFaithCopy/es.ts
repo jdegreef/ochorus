@@ -46,6 +46,14 @@ const copy: NewFaithCopy = {
 		scan: 'Escanea con la cámara del teléfono, o abre',
 		free: 'Gratis en cualquier teléfono u ordenador. Sin anuncios y sin registrarte.'
 	},
+	gift: {
+		heading: 'Envía un primer libro con una nota tuya',
+		body: 'Elige uno de los libros de esta página y añade unas palabras tuyas. Lo abrirán con tu nota. Es gratis y no necesitan cuenta.',
+		button: 'Enviar un libro con una nota',
+		choose: '¿Qué libro?',
+		after: '¿Nuevo en la fe? Empieza aquí'
+	},
+
 	steps: {
 		heading: 'Tus primeros siete días',
 		note: 'Cosas pequeñas para tu primera semana. Márcalas a medida que las hagas. No hay prisa.',

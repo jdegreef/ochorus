@@ -46,6 +46,14 @@ const copy: NewFaithCopy = {
 		scan: 'Quét bằng máy ảnh điện thoại, hoặc mở',
 		free: 'Đọc miễn phí trên mọi điện thoại hay máy tính. Không quảng cáo, không cần đăng ký.'
 	},
+	gift: {
+		heading: 'Gửi một cuốn sách đầu tiên, kèm lời nhắn của bạn',
+		body: 'Chọn một cuốn sách trên trang này và thêm vài lời của chính bạn. Họ sẽ mở sách cùng lời nhắn của bạn. Hoàn toàn miễn phí, không cần tài khoản.',
+		button: 'Gửi sách kèm lời nhắn',
+		choose: 'Cuốn sách nào?',
+		after: 'Mới tin Chúa? Hãy bắt đầu tại đây'
+	},
+
 	steps: {
 		heading: 'Bảy ngày đầu tiên của bạn',
 		note: 'Những việc nhỏ cho tuần đầu tiên. Đánh dấu khi bạn làm xong. Không cần vội.',

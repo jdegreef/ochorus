@@ -3,6 +3,7 @@
 	import BookCard from '$lib/components/BookCard.svelte';
 	import BookCover from '$lib/components/BookCover.svelte';
 	import ForInvite from '$lib/components/ForInvite.svelte';
+	import GiftSheet from '$lib/components/GiftSheet.svelte';
 	import Icon, { type IconName } from '$lib/components/Icon.svelte';
 	import PersonCard from '$lib/components/PersonCard.svelte';
 	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
@@ -24,6 +25,7 @@
 		NEW_FAITH_LOCALES,
 		NEW_FAITH_PATH,
 		chapterMinutes,
+		giftChoices,
 		shareMessage
 	} from '$lib/newFaith';
 	import { hreflangExact, jsonLd, pickQa } from '$lib/seo';
@@ -59,6 +61,8 @@
 			: null
 	);
 	const report = (action: string) => track(NEW_FAITH_EVENT, { action });
+	const gifts = $derived(giftChoices(data.ladder));
+	let giving = $state(false);
 
 	/** Where each first-week step leads (`NewFaithSteps`). */
 	const stepHrefs = $derived({
@@ -420,6 +424,37 @@
 				}}
 			/>
 		</div>
+		{#if gifts.length}
+			<div class="give mt-6 max-w-2xl rounded-card border border-border bg-surface">
+				<div class="min-w-0">
+					<h3 class="font-display text-h3 font-semibold">{c.gift.heading}</h3>
+					<p class="mt-1 text-small text-muted">{c.gift.body}</p>
+				</div>
+				<button
+					type="button"
+					class="btn btn-ghost"
+					aria-haspopup="dialog"
+					onclick={() => {
+						giving = true;
+						report('gift-open');
+					}}
+				>
+					<Icon name="gift" size={16} />
+					{c.gift.button}
+				</button>
+			</div>
+			{#if giving}
+				<GiftSheet
+					choices={gifts}
+					language={lang}
+					heading={c.gift.heading}
+					intro={c.gift.body}
+					chooseLabel={c.gift.choose}
+					source="new"
+					onClose={() => (giving = false)}
+				/>
+			{/if}
+		{/if}
 	</section>
 
 	<QandA title={c.questionsHeading} items={qa.items} headingClass="text-h2" />
@@ -453,6 +488,14 @@
 			grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
 			gap: 3rem;
 		}
+	}
+	.give {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 1rem;
+		padding: 1.25rem;
 	}
 	.aside {
 		display: grid;
