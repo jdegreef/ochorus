@@ -13,13 +13,8 @@
 	import WordCards from '$lib/components/WordCards.svelte';
 	import { track } from '$lib/analytics';
 	import NewFaithSteps from '$lib/components/NewFaithSteps.svelte';
-	import {
-		BIBLE_STORY_PATH,
-		bibleChapterOrder,
-		bibleIn,
-		bibleStartPath,
-		passageHref
-	} from '$lib/bible';
+	import { BIBLE_STORY_PATH, bibleChapterOrder, bibleIn, passageHref } from '$lib/bible';
+	import { bibleStartPath } from '$lib/bibleStart';
 	import { BIBLE_STEP } from '$lib/newFaithSteps';
 	import { HOLD_VERSES } from '$lib/newFaithVerses';
 	import { SITE_URL } from '$lib/config';
