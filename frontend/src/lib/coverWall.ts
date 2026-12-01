@@ -1,5 +1,5 @@
 /**
- * The cover wall's judgements, apart from its drawing (`routes/admin/covers`).
+ * The cover wall's judgements, apart from its drawing (`routes/content/covers`).
  *
  * The cover gates hold each cover up on its own — contrast, digests,
  * provenance. What none of them can see is the SHELF: a painter given five

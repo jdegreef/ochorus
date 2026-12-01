@@ -47,9 +47,9 @@ describe('opensSection', () => {
 
 	it('opens what the grants open and never a super-only section', () => {
 		const sections = open(reviewer);
-		expect(sections).toContain('/admin/review');
+		expect(sections).toContain('/languages/review');
 		expect(sections).toContain('/admin/help');
-		expect(sections).not.toContain('/admin/users');
+		expect(sections).not.toContain('/crm/users');
 		expect(sections).not.toContain('/admin/team');
 	});
 });
@@ -61,7 +61,7 @@ describe('sectionRequirement', () => {
 		const words = (href: string) =>
 			sectionRequirement(ADMIN_SECTIONS.find((s) => s.href === href)!, label);
 		expect(words('/admin/team')).toBe('Super admin only');
-		expect(words('/admin/users')).toBe('Needs <users>');
+		expect(words('/crm/users')).toBe('Needs <users>');
 		expect(words('/admin/help')).toBe('Needs any admin access');
 	});
 

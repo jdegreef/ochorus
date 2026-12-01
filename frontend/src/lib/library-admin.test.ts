@@ -6,8 +6,8 @@ describe('adminEditionHref', () => {
 	// The audit's "worst books first" Open lands on the edition's section of
 	// the admin book page, whose id is adminEditionId.
 	it('links to the edition section of the admin book page', () => {
-		expect(adminEditionHref('the-key', 'sw')).toBe(`/admin/books/the-key#${adminEditionId('sw')}`);
-		expect(adminEditionHref('a b', 'en')).toBe('/admin/books/a%20b#ed-en');
+		expect(adminEditionHref('the-key', 'sw')).toBe(`/content/books/the-key#${adminEditionId('sw')}`);
+		expect(adminEditionHref('a b', 'en')).toBe('/content/books/a%20b#ed-en');
 	});
 });
 

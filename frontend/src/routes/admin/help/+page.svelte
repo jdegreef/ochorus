@@ -62,7 +62,7 @@
 	});
 
 	// The review hand-off, step by step, with the queue's real button labels
-	// (routes/admin/review: "Submit for approval" without approve, then "Confirm").
+	// (routes/languages/review: "Submit for approval" without approve, then "Confirm").
 	const REVIEW_STEPS = [
 		{ who: 'Arrives', what: 'AI translation', note: 'Ships unreviewed. Readers can already read it.' },
 		{ who: 'Reviewer', what: 'Reads it', note: 'Presses “Submit for approval”.' },

@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { isAdminSource } from './adminRoutes';
 
 /**
  * No bare "→" / "←" in reader-facing markup.
@@ -37,7 +38,7 @@ describe('text arrows mirror in right-to-left locales', () => {
 		const offenders: string[] = [];
 		for (const file of svelteFiles(SRC)) {
 			const rel = relative(SRC, file);
-			if (rel.startsWith('routes/admin') || rel.endsWith('Arrow.svelte')) continue;
+			if (isAdminSource(rel) || rel.endsWith('Arrow.svelte')) continue;
 			const markup = markupOf(readFileSync(file, 'utf8'));
 			markup.split('\n').forEach((line) => {
 				if (/[←→]/.test(line)) offenders.push(`${rel}: ${line.trim().slice(0, 80)}`);

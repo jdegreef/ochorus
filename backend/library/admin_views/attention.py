@@ -64,7 +64,7 @@ def queue_ages(request) -> list[dict]:
             qs = qs.filter(content_language__in=allowed)
         agg = qs.aggregate(n=Count("id"), oldest=Min("created_at"))
         if agg["n"]:
-            out.append({"key": "feedback", "label": "Feedback waiting for triage", "href": "/admin/feedback", "count": agg["n"], **_age(agg["oldest"], now)})
+            out.append({"key": "feedback", "label": "Feedback waiting for triage", "href": "/crm/feedback", "count": agg["n"], **_age(agg["oldest"], now)})
 
     if has_capability(request, AdminCapability.REVIEW, AdminVerb.VIEW):
         allowed = allowed_languages(request, AdminCapability.REVIEW, AdminVerb.VIEW)
@@ -75,17 +75,17 @@ def queue_ages(request) -> list[dict]:
         # unreviewed and leaves the queue when approved.
         agg = qs.aggregate(n=Count("id"), oldest=Min("created_at"))
         if agg["n"]:
-            out.append({"key": "review", "label": "AI translations waiting for review", "href": "/admin/review", "count": agg["n"], **_age(agg["oldest"], now)})
+            out.append({"key": "review", "label": "AI translations waiting for review", "href": "/languages/review", "count": agg["n"], **_age(agg["oldest"], now)})
 
     if has_capability(request, AdminCapability.EMAIL, AdminVerb.VIEW):
         soon = Broadcast.objects.filter(
             status=BroadcastStatus.SCHEDULED, scheduled_at__lte=now + timedelta(hours=24)
         ).count()
         if soon:
-            out.append({"key": "scheduled", "label": "Emails scheduled in the next 24 hours", "href": "/admin/emails", "count": soon, "oldest_at": None, "oldest_days": 0, "tone": "fresh"})
+            out.append({"key": "scheduled", "label": "Emails scheduled in the next 24 hours", "href": "/crm/emails", "count": soon, "oldest_at": None, "oldest_days": 0, "tone": "fresh"})
         paused = Broadcast.objects.filter(status=BroadcastStatus.PAUSED).count()
         if paused:
-            out.append({"key": "paused", "label": "Emails paused mid-send", "href": "/admin/emails", "count": paused, "oldest_at": None, "oldest_days": 0, "tone": "stale"})
+            out.append({"key": "paused", "label": "Emails paused mid-send", "href": "/crm/emails", "count": paused, "oldest_at": None, "oldest_days": 0, "tone": "stale"})
     return out
 
 

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { can, type Scopes } from './adminAccess';
-import { ADMIN_SECTIONS, ADMIN_SYSTEMS, opensSection, sectionRequirement, systemOfPath } from './adminSections';
+import { ADMIN_SECTIONS, ADMIN_SYSTEMS, legacyAdminPath, opensSection, sectionRequirement, systemOfPath } from './adminSections';
 
 const scope = (capability: string, verb: string) => ({
 	capability,
@@ -21,13 +21,13 @@ describe('opensSection with a verb', () => {
 	const languageAdmin = viewer([scope('publish', 'act'), scope('reporting', 'view')]);
 
 	it('opens import and email to a content admin', () => {
-		expect(opensSection(section('/admin/import'), contentAdmin)).toBe(true);
-		expect(opensSection(section('/admin/emails/compose'), contentAdmin)).toBe(true);
+		expect(opensSection(section('/content/import'), contentAdmin)).toBe(true);
+		expect(opensSection(section('/crm/emails/compose'), contentAdmin)).toBe(true);
 	});
 
 	it('keeps import and email from a language admin one rung below', () => {
-		expect(opensSection(section('/admin/import'), languageAdmin)).toBe(false);
-		expect(opensSection(section('/admin/emails'), languageAdmin)).toBe(false);
+		expect(opensSection(section('/content/import'), languageAdmin)).toBe(false);
+		expect(opensSection(section('/crm/emails'), languageAdmin)).toBe(false);
 	});
 
 	it('keeps Team & access super-admin only', () => {
@@ -36,8 +36,8 @@ describe('opensSection with a verb', () => {
 	});
 
 	it('names the verb a section needs', () => {
-		expect(sectionRequirement(section('/admin/import'), (c) => c)).toBe('Needs publish · Approve');
-		expect(sectionRequirement(section('/admin/emails'), (c) => c)).toBe('Needs email');
+		expect(sectionRequirement(section('/content/import'), (c) => c)).toBe('Needs publish · Approve');
+		expect(sectionRequirement(section('/crm/emails'), (c) => c)).toBe('Needs email');
 	});
 });
 
@@ -54,18 +54,50 @@ describe('admin systems', () => {
 	it('finds the system of a section and of its drill-downs', () => {
 		expect(systemOfPath('/admin')).toBe('admin');
 		expect(systemOfPath('/admin/team')).toBe('admin');
-		expect(systemOfPath('/admin/books')).toBe('content');
-		expect(systemOfPath('/admin/books/humility')).toBe('content');
-		expect(systemOfPath('/admin/sermons/the-blood')).toBe('content');
-		expect(systemOfPath('/admin/authors-without-bio')).toBe('content');
-		expect(systemOfPath('/admin/review')).toBe('languages');
-		expect(systemOfPath('/admin/languages/sw')).toBe('languages');
-		expect(systemOfPath('/admin/users/abc')).toBe('crm');
-		expect(systemOfPath('/admin/emails/flows/3')).toBe('crm');
-		expect(systemOfPath('/admin/emails/automations/welcome')).toBe('crm');
+		expect(systemOfPath('/content/books')).toBe('content');
+		expect(systemOfPath('/content/books/humility')).toBe('content');
+		expect(systemOfPath('/content/sermons/the-blood')).toBe('content');
+		expect(systemOfPath('/content/authors-without-bio')).toBe('content');
+		expect(systemOfPath('/languages/review')).toBe('languages');
+		expect(systemOfPath('/languages/sw')).toBe('languages');
+		expect(systemOfPath('/crm/users/abc')).toBe('crm');
+		expect(systemOfPath('/crm/emails/flows/3')).toBe('crm');
+		expect(systemOfPath('/crm/emails/automations/welcome')).toBe('crm');
 	});
 
 	it('falls back to Admin for a page no system claims', () => {
 		expect(systemOfPath('/admin/something-new')).toBe('admin');
+	});
+});
+
+describe('admin roots', () => {
+	it('match the systems', async () => {
+		const { ADMIN_ROOTS } = await import('./adminRoutes');
+		expect([...ADMIN_ROOTS]).toEqual(ADMIN_SYSTEMS.map((s) => s.root));
+	});
+
+	it('puts every section under its own system root', () => {
+		for (const s of ADMIN_SECTIONS) expect(systemOfPath(s.href), s.href).toBe(s.system);
+	});
+});
+
+describe('old /admin links', () => {
+	it('send moved pages to their new address, keeping the rest of the path', () => {
+		expect(legacyAdminPath('/admin/books')).toBe('/content/books');
+		expect(legacyAdminPath('/admin/books/humility')).toBe('/content/books/humility');
+		expect(legacyAdminPath('/admin/authors')).toBe('/content/authors');
+		expect(legacyAdminPath('/admin/authors-without-bio')).toBe('/content/authors-without-bio');
+		expect(legacyAdminPath('/admin/language-health')).toBe('/languages/health');
+		expect(legacyAdminPath('/admin/languages/sw')).toBe('/languages/sw');
+		expect(legacyAdminPath('/admin/review')).toBe('/languages/review');
+		expect(legacyAdminPath('/admin/users/abc')).toBe('/crm/users/abc');
+		expect(legacyAdminPath('/admin/emails/flows/3')).toBe('/crm/emails/flows/3');
+	});
+
+	it('leave pages that stayed in Admin, and unknown paths, alone', () => {
+		expect(legacyAdminPath('/admin/team')).toBeNull();
+		expect(legacyAdminPath('/admin/help')).toBeNull();
+		expect(legacyAdminPath('/admin/nope')).toBeNull();
+		expect(legacyAdminPath('/admin/bookshelf')).toBeNull();
 	});
 });

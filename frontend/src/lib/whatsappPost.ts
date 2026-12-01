@@ -2,7 +2,7 @@ import type { TodayPicks } from '$lib/todayPicks';
 
 /**
  * The day's post for an Ochorus WhatsApp channel, composed in the admin
- * (/admin/whatsapp) so running a channel is a copy and a paste each morning:
+ * (/crm/whatsapp) so running a channel is a copy and a paste each morning:
  * the date, the verse, the chapter of the day, today's devotional reading and
  * the sermon of the day
  * (the home Today card's picks, $lib/todayPicks), each with a plain link.

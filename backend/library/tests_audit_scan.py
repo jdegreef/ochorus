@@ -86,7 +86,7 @@ class AuditScanCommandTests(TestCase):
         self.assertIn("Books with no chapters", kw["html"])
         self.assertIn("0 → 1", kw["html"])
         self.assertIn("empty [en]", kw["html"])
-        self.assertIn("https://ochorus.example.com/admin/audit", kw["html"])
+        self.assertIn("https://ochorus.example.com/content/audit", kw["html"])
         self.assertIn("empty_books 0→1", row.alert_note)
 
     def test_no_email_when_unchanged(self):

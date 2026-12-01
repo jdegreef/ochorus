@@ -15,6 +15,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { isAdminSource } from './adminRoutes';
 
 const SRC = join(process.cwd(), 'src');
 
@@ -84,7 +85,7 @@ describe('type scale', () => {
 		for (const file of svelteFiles(SRC)) {
 			const rel = file.replace(SRC, 'src');
 			if (
-				rel.includes('/admin/') ||
+				isAdminSource(rel) ||
 				rel.endsWith('src/routes/+page.svelte') ||
 				rel.endsWith('src/lib/components/HomeIntro.svelte') ||
 				rel.endsWith('src/lib/components/HomeHero.svelte') ||
@@ -110,7 +111,7 @@ describe('type scale', () => {
 		const offenders: string[] = [];
 		for (const file of svelteFiles(SRC)) {
 			const rel = file.slice(file.indexOf('src/'));
-			if (rel.includes('/admin/')) continue;
+			if (isAdminSource(rel)) continue;
 			const src = readFileSync(file, 'utf-8');
 			for (const line of src.split('\n')) {
 				if (/<h[2-6]\b[^>]*\btext-h1\b/.test(line)) offenders.push(`${rel}: ${line.trim()}`);
@@ -126,7 +127,7 @@ describe('type scale', () => {
 		const offenders: string[] = [];
 		for (const file of svelteFiles(SRC)) {
 			const rel = file.replace(SRC, 'src');
-			if (rel.includes('/admin/')) continue;
+			if (isAdminSource(rel)) continue;
 			const src = readFileSync(file, 'utf-8');
 			for (const m of src.match(/\btext-(?:xs|sm|base|lg|xl|[2-9]xl)\b/g) ?? [])
 				offenders.push(`${rel}: ${m}`);

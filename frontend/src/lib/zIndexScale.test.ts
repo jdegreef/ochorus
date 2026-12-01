@@ -13,6 +13,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { ADMIN_ROUTE_DIRS } from './adminRoutes';
 
 const SRC = join(process.cwd(), 'src');
 
@@ -20,7 +21,7 @@ function sourceFiles(dir: string, out: string[] = []): string[] {
 	for (const name of readdirSync(dir)) {
 		const path = join(dir, name);
 		if (statSync(path).isDirectory()) {
-			if (name === 'paraglide' || name === 'node_modules' || name === 'admin') continue;
+			if (name === 'paraglide' || name === 'node_modules' || ADMIN_ROUTE_DIRS.includes(name) || name === 'admin') continue;
 			sourceFiles(path, out);
 		} else if (name.endsWith('.svelte') || name.endsWith('.css')) {
 			out.push(path);

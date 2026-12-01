@@ -36,7 +36,7 @@ describe('oneTap', () => {
 	it('asks on reading pages, not where a page already asks or would be intruded on', () => {
 		for (const p of ['/', '/books/humility/', '/fr/books/humility/1/', '/login-help', '/articles/'])
 			expect(oneTapAllowedOn(p), p).toBe(true);
-		for (const p of ['/login', '/fr/login', '/reset-password', '/welcome', '/admin', '/admin/books', '/email/preferences/x'])
+		for (const p of ['/login', '/fr/login', '/reset-password', '/welcome', '/admin', '/content/books', '/email/preferences/x'])
 			expect(oneTapAllowedOn(p), p).toBe(false);
 	});
 

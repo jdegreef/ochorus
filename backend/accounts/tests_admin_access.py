@@ -51,7 +51,7 @@ class AdminGrantModelTests(TestCase):
 
 @override_settings(DEBUG=False, ADMIN_EMAILS={"super@ochorus.com"})
 class RequireCapabilityEnforcementTests(TestCase):
-    """Live gate, DEBUG off. /admin/stats needs reporting:view; /admin/users needs users:view."""
+    """Live gate, DEBUG off. /admin/stats needs reporting:view; /crm/users needs users:view."""
 
     def setUp(self):
         self.client = APIClient()
@@ -215,7 +215,7 @@ class AdminGrantsCommandTests(TestCase):
 
     def test_language_admin_gets_a_read_only_language_cockpit(self):
         # The language_admin preset grants LANGUAGE_ADMIN at VIEW — so a language
-        # admin can open /admin/languages/<code> — but NOT the act/approve levers
+        # admin can open /languages/<code> — but NOT the act/approve levers
         # (thresholds/settings/create are :act, go-live is :approve), which stay
         # super admin. Guards the preset intent so a future edit can't silently
         # drop the cockpit or over-grant the destructive levers.
