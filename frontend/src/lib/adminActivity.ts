@@ -110,20 +110,20 @@ export interface ParsedTarget {
 export function parseTarget(target: string): ParsedTarget {
 	const [kind, slug, lang] = (target ?? '').split(':');
 	if (kind === 'language' && slug)
-		return { kind: 'language', slug, href: `/admin/languages/${slug}` };
+		return { kind: 'language', slug, href: `/languages/${slug}` };
 	if (kind === 'author' && slug) return { kind: 'author', slug, href: `/authors/${slug}` };
 	if (kind === 'book' && slug)
 		return { kind: 'document', slug, lang: lang || undefined, href: adminBookHref(slug) };
 	if (kind === 'sermon' && slug)
-		return { kind: 'document', slug, lang: lang || undefined, href: `/admin/sermons/${slug}` };
+		return { kind: 'document', slug, lang: lang || undefined, href: `/content/sermons/${slug}` };
 	// Articles and plans are per-language editions too, without an admin page.
 	if ((kind === 'article' || kind === 'plan') && slug)
 		return { kind: 'document', slug, lang: lang || undefined, href: null };
 	// A reader (`user:<uid>`): their admin page. The server titles the row with
 	// their display name; 'A reader' is the fallback.
-	if (kind === 'user' && slug) return { kind: 'other', slug: 'A reader', href: `/admin/users/${slug}` };
+	if (kind === 'user' && slug) return { kind: 'other', slug: 'A reader', href: `/crm/users/${slug}` };
 	// The reader list as a whole (an export).
-	if (target === 'users') return { kind: 'other', slug: 'Reader list', href: '/admin/users' };
+	if (target === 'users') return { kind: 'other', slug: 'Reader list', href: '/crm/users' };
 	return { kind: 'other', slug: target ?? '', href: null };
 }
 

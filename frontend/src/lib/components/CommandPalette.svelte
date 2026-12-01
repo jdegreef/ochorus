@@ -157,7 +157,7 @@
 				? lang.available
 						.map((l) => ({ code: l.code, names: [nameOfLanguage(l.code, 'en') ?? l.name, l.name] }))
 						.filter((l) => l.code === term || l.names.some((n) => n.toLowerCase().includes(term)))
-						.map((l) => ({ key: 'admin:lang:' + l.code, kind: 'cmd', label: 'Admin', title: `Language: ${l.names[0]}`, meta: l.code, href: `/admin/languages/${l.code}` }))
+						.map((l) => ({ key: 'admin:lang:' + l.code, kind: 'cmd', label: 'Admin', title: `Language: ${l.names[0]}`, meta: l.code, href: `/languages/${l.code}` }))
 				: [];
 		return [...sections, ...languages];
 	});

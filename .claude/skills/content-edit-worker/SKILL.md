@@ -67,7 +67,7 @@ coexist). Four kinds share the queue:
     the files win. Never hand-edit a reviewed row (see `backend/CLAUDE.md`).
 
 - **`audit-fix`** — one book edition's open findings for one **content-audit** check,
-  filed by the audit page's (`/admin/audit`) "Send to fix queue". Title
+  filed by the audit page's (`/content/audit`) "Send to fix queue". Title
   `[edit] audit-fix book:<slug>/<lang> check:<check>` (no `#order`); JSON
   `{"job": "audit-fix", "type": "book", "slug": …, "language": …, "check": …, "orders": [N, …]}`.
   The body lists each chapter (order, current title, the scan's evidence: `ends` /
