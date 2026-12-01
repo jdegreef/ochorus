@@ -304,6 +304,82 @@ export const BIBLE_PATHS: readonly {
 		]
 	},
 	{
+		id: 'new',
+		slug: 'new-christians',
+		label: { en: 'Just believed', es: 'Acabas de creer', fr: 'Vous venez de croire', pt: 'Acabou de crer', sw: 'Umeamini sasa hivi', am: 'አሁን ገና አምነዋል' },
+		title: { en: 'New Christian? Five Bible Chapters to Read First', es: '¿Nuevo creyente? Cinco capítulos de la Biblia para empezar', fr: 'Nouveau chrétien ? Cinq chapitres de la Bible pour commencer', pt: 'Novo cristão? Cinco capítulos da Bíblia para começar', sw: 'Mkristo mpya? Sura tano za Biblia za kusoma kwanza', am: 'አዲስ ክርስቲያን ነዎት? መጀመሪያ የሚነበቡ አምስት የመጽሐፍ ቅዱስ ምዕራፎች' },
+		lede: {
+			en: 'For your first weeks: what has happened to you, and what is true of you now.',
+			es: 'Para tus primeras semanas: lo que te ha pasado y lo que ahora es verdad de ti.',
+			fr: 'Pour vos premières semaines : ce qui vous est arrivé, et ce qui est vrai de vous maintenant.',
+			pt: 'Para as suas primeiras semanas: o que aconteceu com você e o que agora é verdade a seu respeito.',
+			sw: 'Kwa wiki zako za kwanza: kilichokutokea, na kilicho kweli kukuhusu sasa.',
+			am: 'ለመጀመሪያዎቹ ሳምንታትዎ፦ ምን እንደ ደረሰብዎና አሁን ስለ እርስዎ እውነት የሆነው።'
+		},
+		steps: [
+			{
+				position: 43,
+				chapter: 3,
+				why: {
+					en: 'Jesus and Nicodemus: what it means to be born again, and why God sent his Son.',
+					es: 'Jesús y Nicodemo: qué significa nacer de nuevo, y por qué Dios envió a su Hijo.',
+					fr: 'Jésus et Nicodème : ce que veut dire naître de nouveau, et pourquoi Dieu a envoyé son Fils.',
+					pt: 'Jesus e Nicodemos: o que significa nascer de novo, e por que Deus enviou o seu Filho.',
+					sw: 'Yesu na Nikodemo: maana ya kuzaliwa upya, na kwa nini Mungu alimtuma Mwanawe.',
+					am: 'ኢየሱስና ኒቆዲሞስ፦ ዳግመኛ መወለድ ምን ማለት እንደ ሆነና እግዚአብሔር ልጁን ለምን እንደ ላከ።'
+				}
+			},
+			{
+				position: 49,
+				chapter: 2,
+				why: {
+					en: 'Saved by grace through faith, as a gift: once far off, now brought near.',
+					es: 'Salvados por gracia mediante la fe, como un regalo: antes lejos, ahora cerca.',
+					fr: 'Sauvés par grâce, par la foi, comme un don : autrefois loin, maintenant rapprochés.',
+					pt: 'Salvos pela graça, por meio da fé, como um presente: antes longe, agora perto.',
+					sw: 'Kuokolewa kwa neema kupitia imani, kama zawadi: zamani mbali, sasa karibu.',
+					am: 'በእምነት በኩል በጸጋ እንደ ስጦታ መዳን፦ ቀድሞ ሩቅ የነበርን፣ አሁን ቀርበናል።'
+				}
+			},
+			{
+				position: 45,
+				chapter: 5,
+				why: {
+					en: 'Peace with God, and a love that came for us while we were still sinners.',
+					es: 'Paz con Dios, y un amor que vino a buscarnos cuando aún éramos pecadores.',
+					fr: 'La paix avec Dieu, et un amour venu nous chercher alors que nous étions encore pécheurs.',
+					pt: 'Paz com Deus, e um amor que veio nos buscar quando ainda éramos pecadores.',
+					sw: 'Amani na Mungu, na upendo uliotujia tulipokuwa bado wenye dhambi.',
+					am: 'ከእግዚአብሔር ጋር ሰላም፣ ገና ኃጢአተኞች ሳለን ወደ እኛ የመጣ ፍቅር።'
+				}
+			},
+			{
+				position: 45,
+				chapter: 8,
+				why: {
+					en: 'No condemnation, the Spirit within you, and nothing that can separate you from God’s love.',
+					es: 'Ninguna condenación, el Espíritu en ti, y nada que pueda separarte del amor de Dios.',
+					fr: 'Aucune condamnation, l’Esprit en vous, et rien qui puisse vous séparer de l’amour de Dieu.',
+					pt: 'Nenhuma condenação, o Espírito em você, e nada que possa separá-lo do amor de Deus.',
+					sw: 'Hakuna hukumu, Roho ndani yako, na hakuna kitu kinachoweza kukutenga na upendo wa Mungu.',
+					am: 'ኵነኔ የለም፤ መንፈስ በውስጥዎ አለ፤ ከእግዚአብሔርም ፍቅር ሊለይዎ የሚችል ምንም ነገር የለም።'
+				}
+			},
+			{
+				position: 62,
+				chapter: 1,
+				why: {
+					en: 'Walking in the light, and what to do when you sin again: confess, and be forgiven.',
+					es: 'Andar en la luz, y qué hacer cuando vuelves a pecar: confesarlo y ser perdonado.',
+					fr: 'Marcher dans la lumière, et que faire quand vous péchez de nouveau : le confesser, et être pardonné.',
+					pt: 'Andar na luz, e o que fazer quando você pecar de novo: confessar e ser perdoado.',
+					sw: 'Kutembea nuruni, na la kufanya unapotenda dhambi tena: kukiri, na kusamehewa.',
+					am: 'በብርሃን መመላለስ፣ እንደ ገና ኃጢአት ሲሠሩ የሚያደርጉት፦ መናዘዝና ይቅርታ ማግኘት።'
+				}
+			}
+		]
+	},
+	{
 		id: 'grief',
 		slug: 'grief-and-hard-times',
 		label: { en: 'Grief and hard times', es: 'Duelo y tiempos difíciles', fr: 'Deuil et temps difficiles', pt: 'Luto e tempos difíceis', sw: 'Huzuni na nyakati ngumu', am: 'ሐዘንና አስቸጋሪ ጊዜያት' },
