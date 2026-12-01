@@ -112,6 +112,13 @@ class ReviewQueueTests(TestCase):
     def _get(self, **params):
         return self.client.get(self.url, params).json()
 
+    def test_every_row_carries_a_risk_and_the_risk_sort_orders_by_it(self):
+        data = self._get(sort="risk")
+        scores = [r["risk"]["score"] for r in data["results"]]
+        self.assertTrue(scores)
+        self.assertEqual(scores, sorted(scores, reverse=True))
+        self.assertTrue(all(isinstance(r["risk"]["reasons"], list) for r in data["results"]))
+
     def test_sermons_appear(self):
         """The regression this suite exists for."""
         kinds = {r["kind"] for r in self._get()["results"]}

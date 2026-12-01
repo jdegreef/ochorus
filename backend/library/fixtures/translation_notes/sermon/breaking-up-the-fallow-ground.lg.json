@@ -1,0 +1,18 @@
+{
+ "kind": "sermon",
+ "slug": "breaking-up-the-fallow-ground",
+ "language": "lg",
+ "job_issue": 8571,
+ "references": [
+  {
+   "reference": "Hosea 10:12",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Matthew 7:12",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  }
+ ]
+}

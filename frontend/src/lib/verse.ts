@@ -49,8 +49,12 @@ const ENTITY: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', 
 /** A trailing scripture citation, "(1 Corinthians 1:2)": not part of the line. */
 const CITATION = /\s*\([^)]*\d[^)]*\)$/;
 const OPENS_ON_CAPITAL = /^[\s"'“‘«]*\p{Lu}/u;
-/** "Apollyon:" / "Christian." / "Mr. Worldly Wiseman:" — a speaker, not a line. */
-const SPEAKER = /^\W*\p{Lu}[\p{L}.' ]{0,30}[.:]\s/u;
+/** "Apollyon:" / "Christian." / "Mr. Worldly Wiseman:" — a speaker, not a line.
+ *  Every word of a label is capitalised; a line of verse that merely has a colon
+ *  ("In such a mode: nay, I had undertook", the Apology to Pilgrim's Progress)
+ *  has lower-case words before it, and once read as a speaker it broke its
+ *  stanza in two. */
+const SPEAKER = /^\W*\p{Lu}[\p{L}.']*(?: \p{Lu}[\p{L}.']*){0,3}[.:]\s/u;
 const SENTENCE_END = /[.?!][\s"'”’)\]»]*$/;
 const OPEN_QUOTE = /^[“"]/;
 const CLOSE_QUOTE = /[”"][\s.,;:!?—-]*$/;

@@ -15,7 +15,8 @@
     "vi",
     "ko",
     "ja",
-    "ru"
+    "ru",
+    "zh"
   ],
   "modules": [
     "./local-plugins/plugin-message-format.js"

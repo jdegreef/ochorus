@@ -1,5 +1,6 @@
 <script lang="ts">
-	import type { HubAudience } from '$lib/library-public';
+	import { toBookTile, type CoverFace, type HubAudience } from '$lib/library-public';
+	import CoverStrip from '$lib/components/CoverStrip.svelte';
 	import { AUDIENCE_HUBS } from '$lib/audienceHub';
 	import { localizeHref } from '$lib/href';
 	import { i18n } from '$lib/i18n.svelte';
@@ -11,8 +12,16 @@
 	 * shown only for the hubs this language has something in (the snapshot's
 	 * `audiences`, so a locale never links to an empty hub). Renders nothing
 	 * when neither has.
+	 *
+	 * Each door fans out three of its own covers (homepage beauty #6) on a
+	 * ground of its own — warm for the young readers, cool for the teens — so
+	 * a parent sees at once what a child would read. A door with no covers in
+	 * the snapshot keeps its icon.
 	 */
-	let { audiences }: { audiences: HubAudience[] } = $props();
+	let {
+		audiences,
+		covers = {}
+	}: { audiences: HubAudience[]; covers?: Partial<Record<HubAudience, CoverFace[]>> } = $props();
 	const t = i18n.t;
 
 	const hubs = $derived(AUDIENCE_HUBS.filter((h) => audiences.includes(h.audience)));
@@ -23,22 +32,62 @@
 		<h2 class="text-h2 mb-6">{t('audience.homeHeading')}</h2>
 		<div class="grid gap-4 sm:grid-cols-2">
 			{#each hubs as h (h.href)}
+				{@const fan = (covers[h.audience] ?? []).map(toBookTile)}
 				<a
 					href={localizeHref(h.href)}
-					class="card-tint flex gap-4 rounded-card border border-border bg-surface p-5"
+					class="door card-tint rounded-card border border-border p-5"
+					data-audience={h.audience}
+					class:has-fan={fan.length}
 				>
-					<span
-						class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent-soft text-accent"
-						aria-hidden="true"
-					>
-						<Icon name={h.icon} size={20} />
-					</span>
-					<span class="min-w-0">
+					{#if !fan.length}
+						<span
+							class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent-soft text-accent"
+							aria-hidden="true"
+						>
+							<Icon name={h.icon} size={20} />
+						</span>
+					{/if}
+					<span class="min-w-0 self-center">
 						<h3 class="text-h3 mb-1 text-text">{t(h.labelKey)} <Arrow /></h3>
 						<span class="block text-small text-muted">{t(h.taglineKey)}</span>
 					</span>
+					{#if fan.length}
+						<span class="door-fan"><CoverStrip covers={fan} size="fan" /></span>
+					{/if}
 				</a>
 			{/each}
 		</div>
 	</section>
 {/if}
+
+<style>
+	/* A door: the words, then its covers fanned at the inline end. */
+	.door {
+		display: flex;
+		gap: 1rem;
+		align-items: flex-start;
+	}
+	.door.has-fan {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 40%);
+		align-items: center;
+		padding-block: 1.25rem 1rem;
+	}
+	/* Its own ground: a breath of the paper's warmth for the young readers,
+	   of the accent's cool for the teens. Mixed into the surface, so dark
+	   mode gets the same idea at night. */
+	/* Each door on its audience's own soft colour (app.css --audience-*), so
+	   the door, the hub it opens and the ribbons on its books agree. */
+	.door[data-audience='young_readers'] {
+		background: var(--audience-children-soft);
+	}
+	.door[data-audience='teens'] {
+		background: var(--audience-teens-soft);
+	}
+	.door-fan {
+		display: block;
+		max-width: 13rem;
+		margin-inline-start: auto;
+		width: 100%;
+	}
+</style>

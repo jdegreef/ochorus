@@ -150,6 +150,14 @@ describe('canonName', () => {
 		expect(chapterLabel(23, 53, 'fr')).toBe('Ésaïe 53');
 		expect(chapterLabel(19, 23, 'pt')).toBe('Salmo 23');
 		expect(canonName(66, 'pt')).toBe('Apocalipse');
+		expect(chapterLabel(19, 23, 'sw')).toBe('Zaburi 23');
+		expect(canonName(19, 'sw')).toBe('Zaburi');
+		expect(chapterLabel(22, 1, 'sw')).toBe('Wimbo Ulio Bora 1');
+		expect(canonName(66, 'sw')).toBe('Ufunuo');
+		expect(chapterLabel(19, 23, 'am')).toBe('መዝሙር 23');
+		expect(canonName(19, 'am')).toBe('መዝሙረ ዳዊት');
+		expect(chapterLabel(44, 2, 'am')).toBe('የሐዋርያት ሥራ 2');
+		expect(canonName(66, 'am')).toBe('የዮሐንስ ራእይ');
 		expect([canonName(0, 'en'), canonName(67, 'en'), canonName(null, 'en')]).toEqual([null, null, null]);
 	});
 });
@@ -496,7 +504,7 @@ describe('bibleTopics', () => {
 });
 
 describe('biblePathSteps', () => {
-	const W = { en: 'w', es: 'v', fr: 'f', pt: 'p' };
+	const W = { en: 'w', es: 'v', fr: 'f', pt: 'p', sw: 's', am: 'a' };
 	const ps = { slug: 'psalms', title: 'The Psalms', series_position: 19, chapter_count: 152 };
 	const john = { slug: 'gospel-of-john', title: 'The Gospel of John', series_position: 43, chapter_count: 23 };
 
@@ -521,7 +529,7 @@ describe('biblePathSteps', () => {
 
 	it('names real chapters in every path', () => {
 		// Every step is inside its book's chapter range (the canon's own counts).
-		const LAST: Record<number, number> = { 1: 50, 19: 150, 20: 31, 23: 66, 40: 28, 41: 16, 42: 24, 43: 21, 45: 16, 50: 4, 51: 4, 52: 5, 59: 5, 66: 22 };
+		const LAST: Record<number, number> = { 1: 50, 19: 150, 20: 31, 23: 66, 40: 28, 41: 16, 42: 24, 43: 21, 45: 16, 49: 6, 50: 4, 51: 4, 52: 5, 59: 5, 62: 5, 66: 22 };
 		for (const p of BIBLE_PATHS)
 			for (const s of p.steps) expect(s.chapter ?? 1).toBeLessThanOrEqual(LAST[s.position] ?? 0);
 		expect(new Set(BIBLE_PATHS.map((p) => p.id)).size).toBe(BIBLE_PATHS.length);
@@ -557,8 +565,15 @@ describe('the hub locales’ book names', () => {
 });
 
 describe('quotations on the hub', () => {
-	// Each language's quotation marks: «…» in Spanish, « … » in French, “…” in Portuguese.
-	const MARKS: Record<string, RegExp> = { es: /«([^»]+)»/g, fr: /«\s([^»]+?)\s»/g, pt: /“([^”]+)”/g };
+	// Each language's quotation marks: «…» in Spanish and Amharic, « … » in
+	// French, “…” in Portuguese and Swahili.
+	const MARKS: Record<string, RegExp> = {
+		es: /«([^»]+)»/g,
+		fr: /«\s([^»]+?)\s»/g,
+		pt: /“([^”]+)”/g,
+		sw: /“([^”]+)”/g,
+		am: /«([^»]+)»/g
+	};
 
 	it.each(Object.keys(MARKS))('quote the Open Word Bible (owb-%s-b) word for word', async (lang) => {
 		const { readFileSync } = await import('node:fs');
@@ -578,5 +593,18 @@ describe('quotations on the hub', () => {
 		const quoted = reasons.flatMap((r) => [...r.matchAll(MARKS[lang])].map((m) => m[1]));
 		expect(quoted.length).toBeGreaterThan(0);
 		for (const q of quoted) expect(text, q).toContain(q);
+	});
+});
+
+describe('the "Where to start" paths’ own pages', () => {
+	it('gives every path a distinct, URL-safe slug and a title in every hub locale', async () => {
+		const { BIBLE_PATHS, bibleStartPath } = await import('./bibleHub');
+		const slugs = BIBLE_PATHS.map((p) => p.slug);
+		expect(new Set(slugs).size).toBe(slugs.length);
+		for (const p of BIBLE_PATHS) {
+			expect(p.slug).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+			expect(bibleStartPath(p.slug)).toBe(`/bible/start/${p.slug}/`);
+			for (const l of BIBLE_LOCALES) expect(p.title[l].length).toBeGreaterThan(10);
+		}
 	});
 });

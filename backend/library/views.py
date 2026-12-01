@@ -28,6 +28,7 @@ from . import languages as languages_module
 from .contemporize import MODERN_LANGUAGE
 from .export_policy import EXPORT_EDITIONS, is_exportable
 from .http_cache import (
+    DETAIL_RESPONSE_CACHE,
     PublicContentCacheMixin,
     _if_none_match,
     content_etag,
@@ -105,6 +106,7 @@ from .serializers import (
     _retold_bases,
     article_lead_book_map,
     article_topic_map,
+    book_ages,
     book_topic_map,
     lead_book_cards,
     plan_article_index,
@@ -361,6 +363,12 @@ class BookListView(PublicContentCacheMixin, generics.ListAPIView):
 
 class BookDetailView(PublicContentCacheMixin, generics.RetrieveAPIView):
     serializer_class = BookDetailSerializer
+    # 0.5-1 s of the one worker per uncached read (2026-11-30), and asked for
+    # by the book page, the Today card and the season calendar, and by the web
+    # build for every edition. The body is a pure function of the URL and the
+    # content. Its own alias: an entry per edition would cull the lists.
+    response_cache = True
+    response_cache_alias = DETAIL_RESPONSE_CACHE
 
     def get_object(self):
         return get_object_or_404(
@@ -1552,8 +1560,9 @@ class AudienceShelfView(PublicContentCacheMixin, APIView):
                 "series": series,
                 "people": people,
                 "quotes": _audience_quotes(people, language),
-                "editions": BookListSerializer(editions, many=True, context=ctx).data,
-                "more": BookListSerializer(more, many=True, context=ctx).data,
+                # Each card carries its reading age (``book_ages``) for the age buttons.
+                "editions": _with_ages(editions, BookListSerializer(editions, many=True, context=ctx).data),
+                "more": _with_ages(more, BookListSerializer(more, many=True, context=ctx).data),
                 "plans": PlanListSerializer(plans, many=True, context=plan_ctx).data,
                 "articles": ArticleListSerializer(articles, many=True, context=article_ctx).data,
                 "leader_guides": BookListSerializer(leader_guides, many=True, context=ctx).data,
@@ -1568,6 +1577,15 @@ class AudienceShelfView(PublicContentCacheMixin, APIView):
                 "languages": languages,
             }
         )
+
+
+def _with_ages(books, cards):
+    """The hub's book cards, each with ``min_age`` / ``max_age`` — the book
+    page's own range (``serializers.book_ages``), None where it has none."""
+    for book, card in zip(books, cards, strict=True):
+        ages = book_ages(book) or {}
+        card["min_age"], card["max_age"] = ages.get("min_age"), ages.get("max_age")
+    return cards
 
 
 def _series_map(series) -> dict | None:
@@ -2601,7 +2619,7 @@ class WordPassagesView(PublicContentCacheMixin, APIView):
         word = word.lower()
         if len(word) > word_passages.MAX_WORD or not word_passages.WORD_RE.match(word):
             raise Http404("Not a glossary word")
-        key = f"word-passages:v2:{word}"
+        key = f"word-passages:v3:{word}"
         found = cache.get(key)
         if found is None:
             found = {

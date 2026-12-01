@@ -1,14 +1,31 @@
 <script lang="ts">
+	import type { PlatePortrait } from '$lib/portraits';
 	import { assetSrcset, assetUrl } from '$lib/assetUrl';
-	import { coverGradient, coverSrcset, isArtCover, isPlateCover } from '$lib/coverArt';
+	import {
+		channels,
+		coverGradient,
+		coverSrcset,
+		coverThumbSrcset,
+		isArtCover,
+		isPlateCover,
+		relativeLuminance
+	} from '$lib/coverArt';
 	import { isLongTitle, titleFit } from '$lib/coverCardMarkup';
-	import { coverTitle, editionOf } from '$lib/coverTitle';
+	import { coverSubtitle, coverTitle, editionOf, phrases } from '$lib/coverTitle';
+	import { editionKind } from '$lib/edition';
 	import { coverLayoutFor, inkDarkFor, typeTopFor } from '$lib/coverLayouts';
 	import { framedBar, groundBar } from '$lib/groundBars';
 	import { scrimStrength } from '$lib/coverScrim';
 	import { groundLift } from '$lib/coverLift';
 	import { medallionFor } from '$lib/coverMedallions';
-	import { coverStyleFor, coverVolume, scriptOf, siteMarkFor, smallCapsFor } from '$lib/coverStyles';
+	import {
+		coverStyleFor,
+		coverVolume,
+		scriptOf,
+		siteMarkFor,
+		smallCapsFor,
+		verticalTitleFor
+	} from '$lib/coverStyles';
 	import { contentLang } from '$lib/reading';
 	import { eraOf } from '$lib/eras';
 	// The cover's whole drawing, in the one file that also feeds the share-card
@@ -76,7 +93,9 @@
 		rounded = 'rounded-card',
 		priority = false,
 		eager = false,
-		byline = false
+		byline = false,
+		thumb = false,
+		portrait = null
 	}: {
 		/** Any `CoverBook` fits; a tile or search hit carries just these fields. */
 		book: CoverFace;
@@ -95,6 +114,14 @@
 		 * Progress, John Bunyan") — where the cover stands for the book with no
 		 * caption beside it (the home hero), so the image says whose it is. */
 		byline?: boolean;
+		/** Drawn in a fixed slot no wider than 80px (a search row, a list fan):
+		 * ask for the 160px variant at 1x rather than the 320 (`coverThumbSrcset`). */
+		thumb?: boolean;
+		/** A face for a PLATE — a sermon's preacher, a writer's biography — worn
+		 *  in the biographies' medallion above the title (homepage beauty #5),
+		 *  toned sepia in CSS as `build_medallions.py` tones a cut one. A shelf of
+		 *  sermon plates was one tile repeated; the face tells them apart. */
+		portrait?: PlatePortrait | null;
 	} = $props();
 
 	// Keyed by the URL they describe, not free-floating: the book page renders
@@ -166,16 +193,53 @@
 	 *  that keeps them on this book (see `$lib/hydrateSrc`). */
 	const source = $derived({
 		src: assetUrl(book.cover_url),
-		srcset: assetSrcset(coverSrcset(book.cover_url)) || undefined
+		srcset: assetSrcset((thumb ? coverThumbSrcset : coverSrcset)(book.cover_url)) || undefined
 	});
-	const label = $derived(
-		`${t('a11y.coverOf')} ${book.title}${byline && book.author?.name ? `, ${book.author.name}` : ''}`
-	);
+	/** Checked here as well as where it is written: it lands in a `style`. */
+	const tone = $derived(/^#[0-9a-f]{6}$/i.test(book.cover_tone ?? '') ? book.cover_tone : null);
+	/** The brightest fifth of the library's grounds, by their measured tones
+	 *  (`cover_tones/tones.json`, 2026-11-29): pale skies and the Bible parchment. */
+	const BRIGHT_GROUND = 0.33;
+	/** A painting bright enough to glare on a dark page (a pale sky, a snowfield):
+	 *  Lamplight dims it a little (cover ideas #68). Measured from its tone. */
+	const bright = $derived(tone ? relativeLuminance(channels(tone)) > BRIGHT_GROUND : false);
 	/** Eager for the page's LCP image and a shelf's first row; lazy otherwise. */
 	const loading = $derived<'eager' | 'lazy'>(priority || eager ? 'eager' : 'lazy');
 	const setTitle = $derived(coverTitle(book));
 	/** The words set large, and a young edition's edition line under them. */
 	const edition = $derived(editionOf(book.slug, setTitle));
+	/**
+	 * Which edition of a work this is, as a ribbon on the corner — or null for
+	 * the full text in its own language. The edition line under the title says
+	 * the same thing, in tracked capitals about 3px tall at shelf size, so the
+	 * full, teens and children editions of a work were the same picture side by
+	 * side; and a Modern English edition wears its original's very file and had
+	 * no mark at all. Drawn here, outside the cover's type, so it lands on a
+	 * designed raster too (The Inner Chamber's Modern English edition is one)
+	 * without touching the frozen file, and so the share twins never carry it.
+	 *
+	 * A young edition wears it only when its cover does NOT already print the
+	 * audience: a designed young raster has "FOR TEENS" in its pixels, and a
+	 * drawn cover sets the edition line under the title, so a ribbon there said
+	 * "for teens" twice on one cover (founder, 2026-11-30). Kept for a drawn
+	 * young cover whose title carries no "(For Teens)" suffix to set.
+	 */
+	const ribbon = $derived<{ kind: 'teens' | 'children' | 'modern'; text: string } | null>(
+		book.language === 'en-modern'
+			? { kind: 'modern', text: t('reader.modern_edition') }
+			: isDesigned || edition.edition
+				? null
+				: /-teens$/.test(book.slug)
+					? { kind: 'teens', text: t('audience.rung_teens') }
+					: /-children$/.test(book.slug)
+						? { kind: 'children', text: t('audience.rung_children') }
+						: null
+	);
+	const label = $derived(
+		`${t('a11y.coverOf')} ${book.title}${ribbon?.kind === 'modern' ? ` (${ribbon.text})` : ''}${byline && book.author?.name ? `, ${book.author.name}` : ''}`
+	);
+	/** The subtitle the cover sets — the whole of it unless it is a paragraph. */
+	const subtitle = $derived(coverSubtitle(book.subtitle));
 
 	/** The address set where the Ochorus mark goes, or null for the mark. */
 	const sitemark = $derived(siteMarkFor(book.author.slug));
@@ -189,6 +253,8 @@
 	 *  `contentLang` exists for, and every other content-language attribute in
 	 *  the app already goes through it. */
 	const lang = $derived(contentLang(book.language));
+	const titleParts = $derived(phrases(edition.words, book.language));
+	const subtitleParts = $derived(phrases(subtitle, book.language));
 	/** The script whose metrics this edition needs correcting for; null for
 	 *  Latin. The FACE needs no class — app.css's stacks fall back per glyph. */
 	const script = $derived(scriptOf(lang));
@@ -198,6 +264,8 @@
 	 *  otherwise — a spread rather than `dir={…}`, which Svelte writes as the
 	 *  `dir` property and so leaves `dir=""` behind on every other cover. */
 	const blockDir = $derived(script === 'arabic' ? { dir: 'rtl' as const } : {});
+	/** A right-to-left edition is bound on the right, so its spine is there. */
+	const rtl = $derived(script === 'arabic');
 	/** The layout a painting is composed in (`coverLayouts.ts`); null for the
 	 *  framed composition, and always null off a painting. */
 	const layout = $derived(isArt ? coverLayoutFor(book.author.slug, script, book.slug, book.title) : null);
@@ -207,9 +275,11 @@
 	const bar = $derived(
 		layout ? groundBar(book.cover_url) : isArt ? framedBar(book.cover_url) : 0
 	);
+	/** A plate's face: the `portrait` a caller passes, on a coverless plate. */
+	const plateFace = $derived(!isArt && !book.cover_url ? (portrait ?? null) : null);
 	/** A biography's portrait medallion (`coverMedallions.ts`), over a framed
-	 *  painting only: a layout composes its own page. */
-	const medallion = $derived(isArt && !layout ? medallionFor(book.slug) : null);
+	 *  painting only: a layout composes its own page. Else the plate's face. */
+	const medallion = $derived((isArt && !layout ? medallionFor(book.slug) : null) ?? plateFace?.src ?? null);
 	const medallionSource = $derived(
 		medallion ? { src: assetUrl(medallion) } : { src: '' }
 	);
@@ -240,9 +310,10 @@
 			'cover-type',
 			`style-${style}`,
 			script && `script-${script}`,
-			isLongTitle(edition.words) && 'long-title',
+			isLongTitle(edition.words, book.language) && 'long-title',
 			titleFit(edition.words),
 			isArt && typeTopFor(book.slug, layout) && 'type-top',
+			isArt && !layout && verticalTitleFor(book.slug, script) && 'vertical',
 			smallCapsFor(book.slug) && 'caps-small'
 		]}
 		{...blockDir}
@@ -263,8 +334,8 @@
 			     centre the numeral and the words together. -->
 			<!-- A biography's subject in a medallion above the title
 			     (`coverMedallions.ts`); its volume numeral rides on the rim. -->
-			{#if medallion}<div class="medallion">
-					<img src={medallionSource.src} alt="" use:hydrateSrc={medallionSource} />{#if volume}<div class="volume" {lang}>{volume}</div>{/if}
+			{#if medallion}<div class="medallion" class:toned={!!plateFace}>
+					<img src={medallionSource.src} alt="" {loading} style:object-position={plateFace?.position} use:hydrateSrc={medallionSource} />{#if volume}<div class="volume" {lang}>{volume}</div>{/if}
 				</div>
 			{:else if volume}<div class="volume" {lang}>{volume}</div>{/if}
 			<!-- `lang` on the words themselves, not on the plate: it is what lets
@@ -274,11 +345,15 @@
 			     reaches these nodes and reads the label instead. The metrics come
 			     from the class above, which the LANGUAGE decides — never the
 			     characters (see `scriptOf`). -->
-			<div class="title" {lang} dir="auto">{edition.words}</div>
-			{#if edition.edition}<div class="edition" {lang} dir="auto">{edition.edition}</div>{/if}
+			<!-- Japanese is cut into phrases joined by <wbr> (`phrases`), so under
+			     keep-all a line breaks between phrases and nowhere else. -->
+			<div class="title" {lang} dir="auto">
+				{#each titleParts as part, i (i)}{#if i}<wbr />{/if}{part}{/each}
+			</div>
+			{#if edition.edition}<div class="edition" data-audience={editionKind(book.slug)} {lang} dir="auto">{edition.edition}</div>{/if}
 			<div class="rule"></div>
-			{#if book.subtitle}<div class="subtitle" {lang} dir="auto">
-				{book.subtitle}
+			{#if subtitle}<div class="subtitle" {lang} dir="auto">
+				{#each subtitleParts as part, i (i)}{#if i}<wbr />{/if}{part}{/each}
 			</div>{/if}
 		</div>
 		<!-- The band the plate file draws its topic emblem into. Reserved here
@@ -299,7 +374,7 @@
 	</div>
 {/snippet}
 
-<div class="cover-edge relative aspect-[3/4] w-full overflow-hidden {rounded} shadow-sm">
+<div class="cover-edge relative aspect-[3/4] w-full overflow-hidden {rounded} shadow-sm" class:bright>
 	{#if book.cover_url && !failed}
 		<!-- The placeholder sits UNDER the image, not instead of it: an image
 		     paints the moment it decodes and covers it, with no script involved.
@@ -310,7 +385,14 @@
 		     with it. `loaded` now only retires the shimmer, which would otherwise
 		     animate under every cover forever. -->
 		{#if !loaded && !priority}
-			<div class="skeleton absolute inset-0"></div>
+			<!-- A painting waits in its own average colour (`cover_tone`), so a
+			     shelf fills in the colours it is about to show rather than a
+			     band of shimmer; any other cover keeps the shimmer. -->
+			{#if tone}
+				<div class="absolute inset-0" style="background-color: {tone}"></div>
+			{:else}
+				<div class="skeleton absolute inset-0"></div>
+			{/if}
 		{/if}
 		<img
 			src={source.src}
@@ -387,10 +469,21 @@
 	     shelf of books. Here and not in `cover-type.css`, because it belongs to
 	     the cover as the site shows it: share cards and downloads are flat
 	     prints of the face and must not carry it. -->
-	<div class="cover-spine" aria-hidden="true"></div>
+	<div class={['cover-spine', rtl && 'rtl']} aria-hidden="true"></div>
+	{#if ribbon}<span class="cover-ribbon {ribbon.kind}" aria-hidden="true">{ribbon.text}</span>{/if}
 </div>
 
 <style>
+	/* A plate's face (the `portrait` prop): the author photo as it is, toned to
+	   the cut medallions' sepia so a photograph sits with the plate's colour.
+	   Scoped here, not in cover-type.css, which the og twins are drawn from. */
+	.medallion.toned img {
+		filter: grayscale(1) sepia(0.35) contrast(1.05);
+	}
+	/* Lamplight only: the page is dark, and a bright painting beside it glares. */
+	:global(:root:not([data-theme='light'], [data-theme='sepia'])) .cover-edge.bright {
+		filter: brightness(0.88);
+	}
 	/* On the paper themes a pale cover (Murray's wash, Chesterton's fade, the
 	   floral girls' series — 50 of 358 English covers start within 1.15:1 of the
 	   page) dissolved into the page under shadow-sm alone. A warm hairline holds
@@ -415,6 +508,50 @@
 			rgb(0 0 0 / 0.12) 3.2%,
 			transparent 7%
 		);
+	}
+	.cover-spine.rtl {
+		transform: scaleX(-1);
+	}
+	/* The edition ribbon: a tab hung from the foot of the cover, over the
+	   painting's least busy corner (the mark is centred, the spine is left).
+	   Sized off the cover — it is a container — with a floor, so it is still
+	   a word at 64px and no louder than a caption at 300px. `inset-inline-end`
+	   so an Arabic cover hangs it on its left, away from its right-hand spine. */
+	.cover-edge {
+		container-type: inline-size;
+	}
+	.cover-ribbon {
+		position: absolute;
+		z-index: 6;
+		bottom: 0;
+		inset-inline-end: 7cqw;
+		max-width: 80%;
+		padding: max(3px, 2.6cqw) max(4px, 3cqw) max(4px, 3.4cqw);
+		border-radius: 2px 2px 0 0;
+		font: 700 max(9px, 5.2cqw) / 1 var(--font-sans);
+		letter-spacing: 0.01em;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		box-shadow: 0 -1px 3px rgb(0 0 0 / 0.25);
+		pointer-events: none;
+	}
+	@container (min-width: 220px) {
+		.cover-ribbon {
+			font-size: 3.6cqw;
+		}
+	}
+	.cover-ribbon.teens {
+		background: #f2c14e;
+		color: #241a04;
+	}
+	.cover-ribbon.children {
+		background: #86d4b0;
+		color: #08281b;
+	}
+	.cover-ribbon.modern {
+		background: #dfe6ff;
+		color: #12205a;
 	}
 </style>
 

@@ -663,7 +663,7 @@ export const FOR_PAGES: ForPage[] = [
 		ideas: [
 			{
 				title: 'One link, the week they believe',
-				body: 'Send a new believer The Way to God or the New to the Faith plan the same week. It costs nothing and they can start that night.'
+				body: 'Send a new believer the New to the Faith page the same week: a first book, a short daily plan and plain answers, written to them. It costs nothing and they can start that night.'
 			},
 			{
 				title: 'Read a plan side by side',
@@ -748,7 +748,8 @@ export const FOR_PAGES: ForPage[] = [
 		],
 		invite: {
 			text: 'New to the faith? Ochorus has free first books and a short daily reading plan for your first weeks, on any phone. No account needed.',
-			href: '/plans/new-to-the-faith'
+			// The page written to the new believer themself ($lib/newFaith).
+			href: '/new'
 		},
 		questions: [
 			{ q: 'Is Ochorus really free?', a: FREE_ANSWER },
@@ -1363,9 +1364,9 @@ export const FOR_PAGES: ForPage[] = [
 				link: { href: '/plans', label: 'See the reading plans' }
 			},
 			{
-				icon: 'headphones',
-				title: 'On their phone, ready to listen',
-				body: 'Everything works on a phone with no sign-up, and any chapter can be read aloud with Listen, for the bus, the walk or the drive home from camp.'
+				icon: 'download',
+				title: 'On their phone, even offline',
+				body: 'Everything works on a phone with no sign-up, and a saved book keeps reading without a signal, for the bus, the walk or the drive home from camp.'
 			}
 		],
 		ideasHeading: 'Ways to use it in your youth ministry',
@@ -2026,7 +2027,7 @@ export const FOR_PAGES: ForPage[] = [
 			},
 			{
 				q: 'Is there anything for people who struggle to read?',
-				a: 'Yes. The editions for young readers and teens retell many classics in simpler words, and any chapter can be read aloud with Listen.'
+				a: 'Yes. The editions for young readers and teens retell many classics in simpler words, and any chapter can be set in larger type with more space between the lines.'
 			}
 		],
 		closeHeading: 'Bring the classics to the people you serve',
@@ -2180,7 +2181,7 @@ export const FOR_PAGES: ForPage[] = [
 			},
 			{
 				q: 'What about readers who struggle with older English?',
-				a: 'Many classics come in editions that retell them in plain words, and The Pilgrim’s Progress comes in words of one syllable. Online, any chapter can also be read aloud with Listen.'
+				a: 'Many classics come in editions that retell them in plain words, and The Pilgrim’s Progress comes in words of one syllable. Online, any chapter can also be set in larger type with more space between the lines.'
 			},
 			{
 				q: 'Is there a page for prison chaplains?',
@@ -2503,9 +2504,9 @@ export const FOR_PAGES: ForPage[] = [
 				link: { href: '/plans', label: 'See the reading plans' }
 			},
 			{
-				icon: 'headphones',
-				title: 'Read-aloud built in',
-				body: 'Any chapter can be read aloud with Listen: for read-aloud time, for a young reader following the words, or in the car.'
+				icon: 'page',
+				title: 'Easy on young eyes',
+				body: 'Any chapter can be set in larger type with more space between the lines, for a young reader following the words or for reading aloud together.'
 			}
 		],
 		ideasHeading: 'Ways to use it in your homeschool',
@@ -2643,16 +2644,16 @@ export const FOR_PAGES: ForPage[] = [
 				link: { href: '/teens', label: 'Books for teens' }
 			},
 			{
-				icon: 'headphones',
-				title: 'Listen together',
-				body: 'Any chapter can be read aloud with Listen, so children can follow the words, or listen in the car.'
+				icon: 'users',
+				title: 'Read together',
+				body: 'Any chapter can be set in larger type, so children can follow the words as you read it aloud to them.'
 			}
 		],
 		ideasHeading: 'Ways families use it',
 		ideas: [
 			{
 				title: 'Bedtime stories',
-				body: 'Read a chapter of a children’s edition together, or let Listen read it while they follow along.'
+				body: 'Read a chapter of a children’s edition together, and let them follow the words as you go.'
 			},
 			{
 				title: 'A daily habit for teens',

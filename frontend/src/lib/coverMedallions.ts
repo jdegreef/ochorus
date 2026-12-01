@@ -5,11 +5,14 @@
 // Keyed by work slug, so every language edition of the work wears it.
 
 export const COVER_MEDALLIONS: ReadonlySet<string> = new Set([
+	'amanda-smith-autobiography',
 	'amy-carmichael-a-life',
 	'c-t-studd-a-life',
 	'david-livingstone-a-life',
+	'finney-memoirs',
 	'george-muller-of-bristol',
 	'john-hyde-a-life',
+	'life-of-pascal',
 	'mary-slessor-a-life',
 	'pandita-ramabai-a-life',
 	'samuel-ajayi-crowther-a-life',

@@ -6,7 +6,9 @@ Wallet, Wisdom for Everyday Money, Generous Like God, Treasure That Lasts), a
 Conclusion and three appendices (a 30-day reading plan, a one-page money plan
 and a ten-week group guide). Every chapter opens with a story, sets one of
 thirty key verses, teaches, quotes "A voice from the past" from a classic in
-the library, and ends with "Practice this week" and "For groups".
+the library, and ends with "Practice this week". The questions for groups
+are the answered "Questions for reflection" (``questions.json``), shown once
+as the reader's expandable list, not repeated in the body.
 
 Scripture is quoted from the Open Word Bible (OWB), Balanced level, with the
 reader setting that capitalises pronouns for God — the house style of every
@@ -43,7 +45,7 @@ SLUG = "faithful-with-little"
 CHAPTERS = 20
 APPENDICES = 3
 # The shape every chapter promises; a chapter missing one is a broken page.
-REQUIRED = ("A voice from the past", "Practice this week", "For groups")
+REQUIRED = ("A voice from the past", "Practice this week")
 
 ATTRIBUTION = (
     "© Ochorus. An Ochorus Original, free to read and share. Scripture quotations "
@@ -156,11 +158,11 @@ class Command(BaseCommand):
         if set(questions) != {str(n) for n in range(1, len(chapters) + 1)}:
             raise CommandError("questions.json must hold every chapter's questions, and only those.")
         for order, qa in questions.items():
-            if not (2 <= len(qa) <= 5) or any(
+            if not (3 <= len(qa) <= 7) or any(
                 set(item) != {"question", "answer"} or not all(str(v).strip() for v in item.values())
                 for item in qa
             ):
-                raise CommandError(f"questions.json chapter {order}: 2–5 {{question, answer}} pairs, none blank.")
+                raise CommandError(f"questions.json chapter {order}: 3–7 {{question, answer}} pairs, none blank.")
         check_shape(chapters)
 
         content = {

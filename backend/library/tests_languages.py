@@ -172,7 +172,7 @@ class LanguageRegistrySeedTests(TestCase):
         call_command("seed_languages")
         codes = set(Language.objects.values_list("code", flat=True))
         # English (the source) plus every translation target.
-        self.assertEqual(codes, {"en", "es", "sw", "lg", "pt", "ar", "hi", "uk", "fr", "vi", "ko", "ja", "ru"})
+        self.assertEqual(codes, {"en", "es", "sw", "lg", "pt", "ar", "hi", "uk", "fr", "vi", "ko", "ja", "ru", "zh"})
 
         en = Language.objects.get(code="en")
         self.assertTrue(en.is_source)
@@ -1413,3 +1413,21 @@ class PlanThresholdTests(TestCase):
         lang.min_plans = 0
         lang.save(update_fields=["min_plans"])
         self.assertEqual(self._report(lang)["plans"].status, readiness_module.SKIPPED)
+
+
+class LanguageSuggestionAliasTests(SimpleTestCase):
+    def test_simplified_chinese_is_not_suggested_once_zh_exists(self):
+        # Take Root lists Simplified Chinese as zh-hans; the site routes it as zh.
+        from . import language_suggestions
+
+        catalogue = [
+            {"language_code": "zh-hans", "code": "cus", "is_public_domain": True},
+            {"language_code": "tl", "code": "tglulb", "is_public_domain": True},
+        ]
+        with mock.patch.object(language_suggestions, "_translations", return_value=catalogue):
+            codes = [s["code"] for s in language_suggestions.suggestions({"en", "zh"})]
+            self.assertNotIn("zh-hans", codes)
+            self.assertIn("tl", codes)
+            self.assertIn(
+                "zh-hans", [s["code"] for s in language_suggestions.suggestions({"en"})]
+            )

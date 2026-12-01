@@ -35,7 +35,7 @@
 	width="34rem"
 >
 	<blockquote class="jd-quote">
-		<p>“{source.quote}”</p>
+		<p><q>{source.quote}</q></p>
 		<footer class="text-micro text-muted">{source.title}</footer>
 	</blockquote>
 	<EntryComposer bind:this={composer} editing {kind} {onsave} oncancel={onclose} />

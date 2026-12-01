@@ -1,0 +1,230 @@
+{
+ "kind": "sermon",
+ "slug": "god-is-our-refuge-and-strength",
+ "language": "vi",
+ "job_issue": 10233,
+ "references": [
+  {
+   "reference": "Luke 21:26a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Corinthians 13:1b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Deuteronomy 6:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Deuteronomy 6:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Deuteronomy 6:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 46:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 23:1-2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 56:3a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Proverbs 18:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Matthew 25:32a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Matthew 25:31-32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Matthew 25:31-32",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Jeremiah 31:35-37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 46:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Revelation 7:9-10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Revelation 7:14",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 21:26",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 46:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 115:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Genesis 2:7",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Genesis 1:28",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 1:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 1:14",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 9:6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 4:10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 16:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Matthew 16:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 14:17",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 4:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 1:49",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Peter 3:10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 24:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Song of Solomon 8:5",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 17:26",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 46:2-3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 46:4-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 46:6-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 46:8-9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 46:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Revelation 5:9-13",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 46:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 127:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 4:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 3:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Romans 12:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 23:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  }
+ ]
+}

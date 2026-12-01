@@ -51,7 +51,7 @@ BIBLE_DIR = Path(__file__).resolve().parents[1] / "library" / "data" / "bible"
 #: わたしが…」 against the ja typography rule (no spaces after punctuation). The
 #: space is layout, not wording, so it is dropped here wherever no Latin letter
 #: or digit stands beside it; every character of the text is kept.
-NO_SPACE_LANGUAGES = frozenset({"ja"})
+NO_SPACE_LANGUAGES = frozenset({"ja", "zh"})
 _UNSPACED_JOIN = re.compile(r"(?<![A-Za-z0-9]) (?![A-Za-z0-9])")
 
 
@@ -59,8 +59,11 @@ _UNSPACED_JOIN = re.compile(r"(?<![A-Za-z0-9]) (?![A-Za-z0-9])")
 #: choices `build_owb_book.LANGUAGES` makes for the reading editions, so the
 #: popover quotes a verse exactly as the book prints it. English keeps the
 #: lower-case deity pronoun its 66 books are set in; OWB's default (and every
-#: other language's edition) capitalises it.
-SETTINGS = {"en": {"deity_pronoun": 0}}
+#: other language's edition) capitalises it. Chinese takes 他/你 for God, as
+#: the Union Version does: OWB-zh leaves some pronouns for God outside the
+#: deity_pronoun setting (Psalm 23:2's first 他), so the honorific 祂/祢 would
+#: switch forms mid-verse, and 他 reads the same either way.
+SETTINGS = {"en": {"deity_pronoun": 0}, "zh": {"deity_pronoun": 0}}
 
 
 def out_path(language: str) -> Path:

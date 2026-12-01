@@ -8,6 +8,7 @@
 -->
 <script lang="ts">
 	import { tick } from 'svelte';
+	import { scrollBehavior } from '$lib/reading';
 	import { jumpToSection, scrollSpy, SUBNAV_H_EST } from '$lib/scrollSpy.svelte';
 
 	let {
@@ -32,7 +33,7 @@
 		bar?.parentElement?.style.setProperty('--section-bar-h', `${barH || SUBNAV_H_EST}px`);
 	});
 
-	// A cold load of `/admin/engagement#plans`: the sections only exist once
+	// A cold load of `/crm/engagement#plans`: the sections only exist once
 	// the data arrives, after the browser has given up on the hash, so land
 	// it once they are there.
 	let landed = false;
@@ -45,7 +46,7 @@
 
 	$effect(() => {
 		const tab = spy.active && bar?.querySelector<HTMLElement>(`a[href="#${spy.active}"]`);
-		if (tab && bar) bar.scrollTo({ left: tab.offsetLeft - 24, behavior: 'smooth' });
+		if (tab && bar) bar.scrollTo({ left: tab.offsetLeft - 24, behavior: scrollBehavior() });
 	});
 </script>
 

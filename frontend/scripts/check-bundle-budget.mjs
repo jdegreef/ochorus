@@ -193,7 +193,7 @@ export function measure(root) {
 			.map((f) => `assets/${f}`);
 	const globalCss = sumFiles(
 		root,
-		css.filter((f) => !/fonts-(ko|ja)/.test(f) && existsSync(join(root, f)))
+		css.filter((f) => !/fonts-(ko|ja|zh)/.test(f) && existsSync(join(root, f)))
 	);
 
 	return { entryClosure, largestChunk, largestCatalogue, globalCss };

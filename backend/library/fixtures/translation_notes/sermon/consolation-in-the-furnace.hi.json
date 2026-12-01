@@ -1,0 +1,237 @@
+{
+ "kind": "sermon",
+ "slug": "consolation-in-the-furnace",
+ "language": "hi",
+ "job_issue": 8542,
+ "references": [
+  {
+   "reference": "Daniel 3:25",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 5:7",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Timothy 6:6",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Matthew 6:33",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 12:15",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Proverbs 15:17",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Mark 8:36",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Isaiah 57:20",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 14:22",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "John 15:18",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "John 15:19",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Psalms 104:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Timothy 3:12",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 10:24",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ezra 4:19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 103:6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ecclesiastes 7:7",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ephesians 2:2",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Psalms 73:2",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 12:10",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Psalms 139:22",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 88:18",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Psalms 127:1",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Jeremiah 48:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 12:6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Lamentations 3:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Lamentations 3:15-16",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 47:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Samuel 3:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Daniel 3:24",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 12:10",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Luke 12:19",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Psalms 84:2",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Genesis 5:24",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Galatians 5:25",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 17:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Daniel 3:27",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Revelation 7:13",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Acts 26:14",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Song of Solomon 2:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Song of Solomon 1:2",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Song of Solomon 6:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Samuel 23:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 33:14",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 12:29",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Hebrews 12:29",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Malachi 4:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 20:14",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Hebrews 4:12",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Mark 9:48",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 10:28",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Jeremiah 48:11",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  }
+ ]
+}

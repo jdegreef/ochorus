@@ -10,8 +10,10 @@ from django.utils.text import slugify
 from rest_framework import serializers
 
 from .alternate_titles import alternate_titles
+from .book_ages import BOOK_AGES
+from .book_kinds import book_kind
 from .contemporize import MODERN_LANGUAGE
-from .cover_face import COVER_AUTHOR_FIELDS, cover_face
+from .cover_face import COVER_AUTHOR_FIELDS, cover_face, cover_tone
 from .curated_art import credit
 from .daily_books import DATED_BOOKS
 from .export_policy import is_exportable
@@ -49,6 +51,7 @@ from .scripture_graph import (
     quoted_verses,
     treated_passages,
 )
+from .search_aliases import cover_name
 from .text import word_count
 
 #: A dated book's slug → its year-long plan's slug.
@@ -177,11 +180,15 @@ AUDIENCE_AGES = {
 def book_ages(book) -> dict | None:
     """``{"min_age", "max_age"}`` for a book written for young readers or teens,
     else None: its series' range when it is in a series (a series with no ages
-    names none — "never guessed", ``Series.min_age``), else its retold
-    edition's audience's, by the hubs' rule (``_is_retold``)."""
+    names none — "never guessed", ``Series.min_age``), else the age curated
+    for the book itself (``book_ages.BOOK_AGES``), else its retold edition's
+    audience's, by the hubs' rule (``_is_retold``)."""
     series = book.series
     if series is not None:
         return {"min_age": series.min_age, "max_age": series.max_age} if series.min_age is not None else None
+    if book.slug in BOOK_AGES:
+        lo, hi = BOOK_AGES[book.slug]
+        return {"min_age": lo, "max_age": hi}
     for audience, suffix in AUDIENCE_EDITION_SUFFIX.items():
         if _is_retold(book.slug, suffix, _retold_bases([book.slug], suffix)):
             return AUDIENCE_AGES[audience]
@@ -323,6 +330,9 @@ def _available_languages(model, slug: str) -> list[str]:
 #: The editions whose chapters are offered to search besides English.
 _INDEXED_SOURCES = (Book.SourceType.AI_REVIEWED, Book.SourceType.PUBLIC_DOMAIN)
 
+#: The series the Bible's books are in (``build_owb_book.SERIES_SLUG``).
+_BIBLE_SERIES = "the-bible"
+
 
 def _book_languages(slug: str) -> tuple[list[str], list[str]]:
     """(available, indexed) locales of book ``slug``, in ONE query.
@@ -333,15 +343,28 @@ def _book_languages(slug: str) -> tuple[list[str], list[str]]:
     ``approve_translation``) or written in its language (``public_domain``).
     The chapter page's hreflang follows it, as the sitemap's chapter rule does
     (frontend ``advertisesChapters``). Admin-only state, never shown to readers.
+
+    A book of the Bible is indexed in every language it has: past its
+    introduction its text is the Open Word Bible's own published translation in
+    that language, not an AI rendering of ours, so the review gate doesn't apply
+    (the sitemap's ``bible`` section lists the same chapters). The set is per
+    book, so the book's introduction carries these alternates too, though the
+    sitemap still leaves an unreviewed introduction out: one page per book.
     """
     rows = set(
         Book.objects.filter(is_published=True, slug=slug)
         .exclude(language=MODERN_LANGUAGE)
         .order_by()
-        .values_list("language", "source_type")
+        .values_list("language", "source_type", "series__slug")
     )
-    available = sorted({lang for lang, _ in rows})
-    indexed = sorted({lang for lang, src in rows if lang == "en" or src in _INDEXED_SOURCES})
+    available = sorted({lang for lang, _, _ in rows})
+    indexed = sorted(
+        {
+            lang
+            for lang, src, series in rows
+            if lang == "en" or src in _INDEXED_SOURCES or series == _BIBLE_SERIES
+        }
+    )
     return available, indexed
 
 
@@ -552,6 +575,12 @@ class BookListSerializer(LocalizedMixin, serializers.ModelSerializer):
     """
 
     author = CardAuthorSerializer(read_only=True)
+    # What the cover's byline sets: the book's own `cover_byline` (the person a
+    # book is ABOUT), else the author's name as the edition's language writes it
+    # (`search_aliases.cover_name`), else "" and `BookCover` sets `author.name`.
+    cover_byline = serializers.SerializerMethodField()
+    # The painting's average colour, the placeholder while it loads (`cover_face`).
+    cover_tone = serializers.SerializerMethodField()
     chapter_count = serializers.IntegerField(source="num_chapters", read_only=True)
     word_count = serializers.IntegerField(source="total_words", read_only=True)
     topics = serializers.SerializerMethodField()
@@ -572,6 +601,7 @@ class BookListSerializer(LocalizedMixin, serializers.ModelSerializer):
             "author",
             "source_type",
             "cover_color",
+            "cover_tone",
             "cover_url",
             # The volume numeral a cover sets over its title; null outside an
             # ordered series. A column, so it costs the shelf no query.
@@ -614,6 +644,11 @@ class BookListSerializer(LocalizedMixin, serializers.ModelSerializer):
             cached = book_topic_map(language)
             self._topic_map = (language, cached)
         return cached.get(obj.slug, [])
+
+    def get_cover_byline(self, obj):
+        return obj.cover_byline or cover_name(obj.author.slug, obj.language)
+    def get_cover_tone(self, obj):
+        return cover_tone(obj.cover_url)
 
     def get_has_modern_edition(self, obj):
         """Same rule as the detail's, answered from ONE query per response (the
@@ -775,6 +810,8 @@ class BookIndexSerializer(BookListSerializer):
     """
 
     chapter_count = None
+    cover_byline = None
+    cover_tone = None
     word_count = None
     topics = None
     has_modern_edition = None
@@ -1153,6 +1190,7 @@ class CoverBookSerializer(BookListSerializer):
             "author",
             "source_type",
             "cover_color",
+            "cover_tone",
             "cover_url",
             "series_position",
             "chapter_count",
@@ -1996,15 +2034,15 @@ class BookDetailSerializer(BookListSerializer):
 
     # A book of the Bible: its overview card — traditional author, date, key
     # verse quoted live from the bundled Open Word Bible, theme
-    # (library/bible_overview.py). Null on every other book and every other
-    # language: the editorial is English, as the Bible books are.
+    # (library/bible_overview.py), in the edition's own language. Null on every
+    # other book, and in a language with no overview words.
     bible_overview = serializers.SerializerMethodField()
 
     def get_bible_overview(self, obj) -> dict | None:
-        from .bible_crossrefs import is_bible_book
         from .bible_overview import overview
 
-        return overview(obj.slug) if is_bible_book(obj) else None
+        bible = obj.series_id is not None and obj.series.slug == _BIBLE_SERIES
+        return overview(obj.slug, obj.language) if bible else None
 
     def get_daily(self, obj) -> bool:
         return obj.slug in DATED_BOOKS
@@ -2093,7 +2131,8 @@ class BookDetailSerializer(BookListSerializer):
         return treated_passages(obj.pk)
 
     # How many related books to surface, and how much a shared topic counts
-    # relative to sharing the author (a shared topic is the stronger signal).
+    # relative to sharing the writer or series (a shared topic is the stronger
+    # signal). A book by the same writer AND in the same series counts once.
     RELATED_LIMIT = 6
     TOPIC_WEIGHT = 2
     AUTHOR_WEIGHT = 1
@@ -2201,10 +2240,19 @@ class BookDetailSerializer(BookListSerializer):
         return _topic_chips(obj.language, entries__book_slug=obj.slug)
 
     def get_related(self, obj):
-        """"More like this" — other books in the same language ranked by how
-        many topics they share with this one (the strong signal), then a boost
-        for being by the same author. Books present only in another language are
-        excluded, so every suggestion is one the reader can open here."""
+        """"More like this" — other books in the same language, of the same
+        KIND (audience and genre, ``book_kinds``), ranked by how many topics
+        they share with this one (the strong signal), then a boost for being by
+        the same writer or in the same series. Books present only in another
+        language are excluded, so every suggestion is one the reader can open
+        here.
+
+        Kind first, because the signals below can't see it: a shared topic
+        shelf (Pilgrim's Progress sits on grown-ups' shelves and the children's)
+        and above all a shared imprint byline, which spans a theology book and
+        a children's fantasy series alike. An imprint (``Author.is_imprint``)
+        is therefore no writer signal at all — the same reason the plan page's
+        "More like this" leaves it out (``relatedPlans``)."""
         scores: dict[str, int] = {}
 
         # Shared-topic overlap: how many of this work's topics each other work
@@ -2222,15 +2270,23 @@ class BookDetailSerializer(BookListSerializer):
             for row in overlaps:
                 scores[row["book_slug"]] = row["shared"] * self.TOPIC_WEIGHT
 
-        # Same-author boost — limited to works published in this language.
-        author_slugs = (
-            Book.objects.filter(
-                author_id=obj.author_id, language=obj.language, is_published=True
-            )
+        # Same-writer and same-series boosts — limited to works published in
+        # this language. One query for both.
+        kin = Q(series_id=obj.series_id) if obj.series_id else Q(pk__in=[])
+        if not obj.author.is_imprint:
+            kin |= Q(author_id=obj.author_id)
+        kin_rows = (
+            Book.objects.filter(kin, language=obj.language, is_published=True)
             .exclude(slug=obj.slug)
-            .values_list("slug", flat=True)
+            .values_list("slug", "author_id", "series_id")
         )
-        for slug in author_slugs:
+        author_set: set[str] = set()
+        series_set: set[str] = set()
+        for slug, author_id, series_id in kin_rows:
+            if author_id == obj.author_id and not obj.author.is_imprint:
+                author_set.add(slug)
+            if obj.series_id and series_id == obj.series_id:
+                series_set.add(slug)
             scores[slug] = scores.get(slug, 0) + self.AUTHOR_WEIGHT
 
         # A young-reader edition of THIS work shares its author (and often its
@@ -2243,15 +2299,18 @@ class BookDetailSerializer(BookListSerializer):
         if not scores:
             return []
 
-        candidates = (
-            Book.objects.filter(
+        kind = book_kind(obj)
+        candidates = [
+            b
+            for b in Book.objects.filter(
                 slug__in=scores.keys(), language=obj.language, is_published=True
             )
-            .select_related("author")
+            .select_related("author", "series")
             .defer(*AUTHOR_CARD_DEFER)
             .prefetch_related(card_author_translations(obj.language))
             .annotate(**BOOK_CARD_ANNOTATIONS)
-        )
+            if book_kind(b) == kind
+        ]
         ranked = sorted(
             candidates, key=lambda b: (-scores.get(b.slug, 0), b.sort_order, b.title)
         )
@@ -2259,13 +2318,13 @@ class BookDetailSerializer(BookListSerializer):
         data = BookListSerializer(top, many=True, context=self.context).data
 
         # Why each work is suggested, so the page can label it: another book by
-        # the same author, else one that shares a topic shelf. Only the reason
-        # KIND (and, for a topic, its slug) is returned — the page composes the
-        # visible label from data it already holds (the card's own author name,
-        # the book's localized topic titles), so this stays language-agnostic and
-        # adds no query per candidate. Same-author wins when a work is both, as it
-        # is the clearer label. One extra query, over only the works returned.
-        author_set = set(author_slugs)
+        # the same writer, else one in the same series, else one that shares a
+        # topic shelf. Only the reason KIND (and, for a topic, its slug) is
+        # returned — the page composes the visible label from data it already
+        # holds (the card's own author name, the book's localized topic titles),
+        # so this stays language-agnostic and adds no query per candidate. Same
+        # writer wins when a work is several, as it is the clearer label. One
+        # extra query, over only the works returned.
         shared_topic: dict[str, str] = {}
         if topic_ids:
             rows = (
@@ -2281,6 +2340,8 @@ class BookDetailSerializer(BookListSerializer):
             slug = item["slug"]
             if slug in author_set:
                 item["reason"] = {"kind": "author"}
+            elif slug in series_set:
+                item["reason"] = {"kind": "series"}
             elif slug in shared_topic:
                 item["reason"] = {"kind": "topic", "topic": shared_topic[slug]}
             else:
@@ -2571,10 +2632,11 @@ class ChapterBatch:
         self._pages = pages
         # A Bible chapter's related passages (library/bible_crossrefs): the
         # published Bible books they may link, looked up once per run.
-        from .bible_crossrefs import is_bible_book
+        from .bible_crossrefs import is_bible_edition
 
-        self._is_bible = is_bible_book(book)
+        self._is_bible = is_bible_edition(book)
         self._bible_slugs = None
+        self._bible_names = None
 
         # A Bible book's chapters link the scripture page of the passage they
         # ARE ("what the classics say"); every other book has none.
@@ -2600,17 +2662,27 @@ class ChapterBatch:
         return [{"ref": r, "page": self._pages.get(r)} for r in self._cited[chapter.pk]]
 
     def related_passages(self, chapter):
-        from .bible_crossrefs import published_bible_slugs, related_passages
+        from .bible_crossrefs import (
+            chapter_names,
+            published_bible_slugs,
+            related_passages,
+        )
 
         if not self._is_bible:
             return []
+        language = chapter.book.language
 
         def published():
             if self._bible_slugs is None:
-                self._bible_slugs = published_bible_slugs()
+                self._bible_slugs = published_bible_slugs(language)
             return self._bible_slugs
 
-        return related_passages(chapter.book, chapter, published)
+        def names():
+            if self._bible_names is None:
+                self._bible_names = chapter_names(language)
+            return self._bible_names
+
+        return related_passages(chapter.book, chapter, published, names)
 
     def classics_page(self, chapter):
         if self._bible is None:

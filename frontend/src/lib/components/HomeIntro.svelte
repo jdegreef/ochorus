@@ -4,6 +4,10 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { searchHref } from '$lib/searchState';
 	import { toBookTile, type CoverFace, SEARCH_MAX_CHARS } from '$lib/library-public';
+	import { coverVariants, isArtCover } from '$lib/coverArt';
+	import { isPaleGround } from '$lib/groundBars';
+	import { assetUrl } from '$lib/assetUrl';
+	import { heroTitleLines, countsLedger } from '$lib/homeHero';
 	import CoverStrip from '$lib/components/CoverStrip.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
@@ -13,6 +17,7 @@
 	import { heroSearch } from '$lib/heroSearch.svelte';
 	import { localizeHref as localeHome, getTextDirection, type locales } from '$lib/paraglide/runtime';
 	import { onMount } from 'svelte';
+	import { LISTEN_ENABLED } from '$lib/listenFlag';
 
 	/**
 	 * The logged-out home's hero (HomeMarketing): what the reader gets, said
@@ -22,9 +27,11 @@
 	 * today's reading as a text link, then the library's counts over the
 	 * muted trust line (design review 2026-11, #3–#6).
 	 *
-	 * The covers sit at the inline end on a wide screen and under the words on
-	 * a tablet; a phone leaves them out, so the Today card reaches the first
-	 * screen (design review 2026-11, #30). They come from the build's home snapshot (`hero`,
+	 * The covers sit at the inline end on a wide screen, over the middle
+	 * cover's own painting washed into the paper (homepage beauty #1), and
+	 * between the headline and the search below that — small on a phone, where
+	 * the tagline steps aside to pay for them so the Today card still starts in
+	 * the first screen (#3; design review 2026-11, #30 had left them out). They come from the build's home snapshot (`hero`,
 	 * `$lib/homeShelves`), so the prerendered HTML and its hydration draw the
 	 * same three and no extra request is made for them.
 	 */
@@ -42,12 +49,18 @@
 	// real GET to /search (works with no JS); with JS we intercept and navigate
 	// client-side so it stays in the SPA.
 	let query = $state('');
+	// The reader's own language and a "+N" pill; the rest open on tap. Thirteen
+	// pills took four rows on a phone and pushed the library button and the
+	// Today card out of the first screen; on a wide screen their three rows were
+	// the heaviest thing in the hero, outweighing the search and the one button
+	// (homepage beauty #4), so every width now opens on the one line.
+	let allLanguages = $state(false);
 	function submitSearch(e: Event) {
 		e.preventDefault();
 		goto(localizeHref(searchHref(query)));
 	}
 
-	const trust = [t('home.proofFree'), t('home.proofNoAds'), t('home.proofOffline')];
+	const trust = [t('home.proofFree'), t('home.proofNoAds'), LISTEN_ENABLED ? t('home.proofOffline') : t('home.proofOfflineRead')];
 
 	// "In your language", shown rather than claimed (design review 2026-11,
 	// #3): the languages the footer's switcher offers — the advertised ones
@@ -59,6 +72,38 @@
 	// The library's breadth as numbers (#6): this language's own counts from
 	// the build's snapshot, in the share card's words. Hidden where the
 	// snapshot came back empty (offline), rather than claiming "0 books".
+	// The headline broken where its sense breaks, at the first comma (#13):
+	// "Classic Christian books, / free to read in your language" rather than a
+	// line that opens on "books,". One line where the title has no comma.
+	const heroTitle = $derived(t('home.heroTitle'));
+	const titleLines = $derived(heroTitleLines(heroTitle));
+	// The space the title had at its break, kept: none after Japanese "、".
+	const titleGap = $derived(heroTitle.startsWith(`${titleLines[0]} `) ? ' ' : '');
+
+	// The painting behind the hero (#1): the middle cover's own ground, a
+	// wordless painting, washed into the page's paper from the inline end. Only
+	// over a painting — a plate has nothing to show at that size — and, as the
+	// signed-in hero's band (HomeHero), not over a pale one: it would whiten
+	// the words in front.
+	const wash = $derived.by(() => {
+		const url = tiles[1]?.cover_url;
+		if (!isArtCover(url) || isPaleGround(url)) return '';
+		const file = coverVariants(url).at(-1);
+		return file ? assetUrl(file) : '';
+	});
+
+	// The counts as a small ledger (#17): each number in the display face over
+	// its word. A language whose wording wraps the number in words on both
+	// sides (ja "本{books}冊") keeps the one line.
+	const ledger = $derived(
+		counts.books
+			? countsLedger(t('home.shareCounts'), {
+					books: counts.books.toLocaleString(lang.current),
+					sermons: counts.sermons.toLocaleString(lang.current),
+					languages: languages.length.toLocaleString(lang.current)
+				})
+			: null
+	);
 	const countsLine = $derived(
 		counts.books
 			? t('home.shareCounts')
@@ -90,11 +135,28 @@
 	});
 </script>
 
-<section class="page-col px-5 pt-8 sm:pt-16">
+<section class="hero relative pt-8 sm:pt-16">
+	{#if wash}
+		<!-- Decorative: the covers in front name the books. Shown from 768px only,
+		     so a phone never fetches it. -->
+		<div class="hero-wash" aria-hidden="true" style="background-image: url('{wash}')"></div>
+	{/if}
+	<div class="page-col relative px-5">
 	<div class="intro">
-		<div class="min-w-0">
-			<h1 class="text-display mb-4 max-w-xl">{t('home.heroTitle')}</h1>
-			<p class="mb-6 max-w-lg text-body text-muted">{t('home.heroTagline')}</p>
+		<div class="intro-head min-w-0">
+			<h1 class="text-display mb-4 max-w-2xl">
+				{#each titleLines as line, i (i)}{#if i}{titleGap}{/if}<span class="title-line">{line}</span>{/each}
+			</h1>
+			<p class="mb-6 max-w-lg text-body text-muted max-sm:hidden">{t('home.heroTagline')}</p>
+		</div>
+		{#if tiles.length}
+			<!-- The covers are a picture of the library and a way into it: each
+			     links to its own book, labelled with its title and author. -->
+			<div class="intro-fan">
+				<CoverStrip covers={tiles} size="spread" priority />
+			</div>
+		{/if}
+		<div class="intro-rest min-w-0">
 			<form
 				bind:this={form}
 				onsubmit={submitSearch}
@@ -127,6 +189,7 @@
 						<a
 							href={localeHome('/', { locale: l.code as (typeof locales)[number] })}
 							class="lang-pill"
+							class:lang-rest={l.code !== lang.current && !allLanguages}
 							aria-current={l.code === lang.current ? 'true' : undefined}
 							lang={l.code}
 							dir={getTextDirection(l.code)}
@@ -137,6 +200,15 @@
 							}}>{l.native_name}</a
 						>
 					{/each}
+					{#if !allLanguages}
+						<button
+							type="button"
+							class="lang-pill lang-more"
+							aria-label={t('nav.language')}
+							aria-expanded="false"
+							onclick={() => (allLanguages = true)}>+{(languages.length - 1).toLocaleString(lang.current)}</button
+						>
+					{/if}
 				</nav>
 			{/if}
 			<!-- The one primary on the view, named for where it goes (#4): the
@@ -148,50 +220,138 @@
 				<a href={localizeHref('/books')} class="btn btn-primary btn-solid">{t('home.browseLibrary')}</a>
 				<a href="#today" class="text-body font-semibold">{t('home.todayReading')} <Arrow /></a>
 			</div>
-			{#if countsLine}
+			{#if ledger}
+				<ul class="ledger mt-6">
+					{#each ledger as row (row.label)}
+						<li><span class="ledger-n">{row.n}</span> <span class="ledger-w">{row.label}</span></li>
+					{/each}
+				</ul>
+			{:else if countsLine}
 				<p class="mt-5 text-body font-semibold text-text">{countsLine}</p>
 			{/if}
-			<p class="{countsLine ? 'mt-1' : 'mt-5'} text-small text-muted">
+			<p class="{ledger ? 'mt-3' : countsLine ? 'mt-1' : 'mt-5'} text-small text-muted">
 				{#each trust as label, i (label)}{#if i}<span class="sep trust-sep" aria-hidden="true">·</span>{/if}{label}{/each}
 			</p>
 		</div>
-		{#if tiles.length}
-			<!-- The covers are a picture of the library and a way into it: each
-			     links to its own book, labelled with its title and author. -->
-			<div class="intro-fan">
-				<CoverStrip covers={tiles} size="spread" priority />
-			</div>
-		{/if}
+	</div>
 	</div>
 </section>
 
 <style>
+	/* The painting behind the hero (homepage beauty #1): the middle cover's
+	   wordless ground over the inline-end half, dissolving into the page's own
+	   ground toward the words, so the text keeps plain paper (and its contrast)
+	   and the covers stand in front of a place. Not on a phone, where the
+	   covers sit under the headline and the words need the whole width. */
+	.hero-wash {
+		display: none;
+	}
+	@media (min-width: 768px) {
+		.hero-wash {
+			display: block;
+			position: absolute;
+			inset-block: 0;
+			inset-inline-end: 0;
+			width: 58%;
+			background-size: cover;
+			background-position: center 40%;
+			opacity: 0.92;
+			/* Faded toward the words and toward the page below, so the
+			   painting has no edge but the screen's. */
+			--wash-dir: to left;
+			-webkit-mask-image:
+				linear-gradient(var(--wash-dir), black 30%, transparent 100%),
+				linear-gradient(to top, transparent, black 30%);
+			mask-image:
+				linear-gradient(var(--wash-dir), black 30%, transparent 100%),
+				linear-gradient(to top, transparent, black 30%);
+			-webkit-mask-composite: source-in;
+			mask-composite: intersect;
+			pointer-events: none;
+		}
+		:global([dir='rtl']) .hero-wash {
+			--wash-dir: to right;
+		}
+		/* The painting runs to the hero's foot, so the hero ends on air, not on
+		   the Today card's edge. */
+		.hero {
+			padding-bottom: 3.5rem;
+		}
+	}
+	/* Each half of the headline holds together and wraps within itself (#13). */
+	/* On a phone the column is too narrow for a half to hold on one line, so
+	   the title wraps as one there. */
+	@media (min-width: 640px) {
+		.title-line {
+			display: inline-block;
+			text-wrap: balance;
+		}
+	}
+	/* The library's counts as a small ledger (#17): the number in the display
+	   face with old-style figures, its word under it. */
+	.ledger {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1.75rem;
+		padding: 0;
+		list-style: none;
+	}
+	.ledger li {
+		display: flex;
+		flex-direction: column;
+	}
+	.ledger-n {
+		font-family: var(--font-display);
+		font-size: var(--fs-h3);
+		font-weight: 500;
+		line-height: 1.1;
+		color: var(--text);
+		font-variant-numeric: oldstyle-nums;
+	}
+	.ledger-w {
+		font-size: var(--fs-small);
+		color: var(--muted);
+	}
+	/* Phone: headline, then the covers, then the search (#3) — a library shows
+	   its books in the first screen. The tagline steps aside there to pay for
+	   them, so the Today card still starts inside the first screen. */
 	.intro {
 		display: grid;
 		grid-template-columns: minmax(0, 1fr);
-		gap: 1.75rem;
+		grid-template-areas: 'head' 'fan' 'rest';
+		column-gap: 3rem;
 		align-items: center;
 	}
-	/* Not on a phone (design review 2026-11, #30): under the words there, the
-	   fan pushed the Today card — the first thing to read — out of the first
-	   screen. The discover shelf a scroll below carries the covers. */
+	.intro-head {
+		grid-area: head;
+	}
+	.intro-rest {
+		grid-area: rest;
+	}
 	.intro-fan {
-		display: none;
-		width: min(100%, 24rem);
-		margin-inline: auto;
+		grid-area: fan;
+		width: min(100%, 15rem);
+		margin: 0 auto 1.5rem;
 	}
 	@media (min-width: 640px) {
 		.intro-fan {
-			display: block;
+			width: min(100%, 24rem);
+			margin-bottom: 2rem;
 		}
 	}
 	@media (min-width: 768px) {
 		.intro {
 			grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-			gap: 3rem;
+			grid-template-areas: 'head fan' 'rest fan';
+			align-items: end;
+		}
+		.intro-rest {
+			align-self: start;
 		}
 		.intro-fan {
 			width: min(100%, 34rem);
+			margin-bottom: 0;
+			align-self: center;
 		}
 	}
 	/* The hero's one loud control — solid accent, as the footer's invite is
@@ -213,12 +373,25 @@
 		color: var(--text);
 		font-size: var(--fs-small);
 		text-decoration: none;
+		cursor: pointer;
 	}
 	.lang-pill:hover {
 		border-color: var(--accent);
 		color: var(--accent);
 	}
+	/* Every width (see allLanguages): the reader's language first, then "+N";
+	   the other pills wait for the tap. A 44px target on a phone, with room to
+	   spare now the row is one line. */
+	.lang-rest {
+		display: none;
+	}
+	@media (max-width: 639.98px) {
+		.lang-pill {
+			min-height: 2.75rem;
+		}
+	}
 	.lang-pill[aria-current='true'] {
+		order: -1;
 		border-color: var(--accent);
 		color: var(--accent);
 		font-weight: 600;

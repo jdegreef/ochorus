@@ -311,6 +311,12 @@
 		"year": "ca. 1874",
 		"credit": "Jean-François Millet, “Haystacks: Autumn” (ca. 1874). The Metropolitan Museum of Art, Open Access."
 	},
+	"godliness": {
+		"artist": "Jean Charles Cazin",
+		"title": "Landscape",
+		"year": "c. 1895",
+		"credit": "Jean Charles Cazin, “Landscape” (c. 1895). The Art Institute of Chicago, CC0."
+	},
 	"gods-way-of-peace": {
 		"artist": "Johan Thomas Lundbye",
 		"title": "An Evening beside Lake Arresø",
@@ -551,6 +557,30 @@
 		"year": "1862",
 		"credit": "Robert S. Duncanson, “View of Lake Pepin, Minnesota” (1862). The Cleveland Museum of Art, CC0."
 	},
+	"men-and-women-who-gave-everything-2": {
+		"artist": "Eugène Boudin",
+		"title": "The Dock of Deauville",
+		"year": "1891",
+		"credit": "Eugène Boudin, “The Dock of Deauville” (1891). The Cleveland Museum of Art, CC0."
+	},
+	"men-of-prayer-2": {
+		"artist": "Jasper F. Cropsey",
+		"title": "Trees and a Stream on a Hillside",
+		"year": "1853",
+		"credit": "Jasper F. Cropsey, “Trees and a Stream on a Hillside” (1853). The Cleveland Museum of Art, CC0."
+	},
+	"men-who-moved-heaven": {
+		"artist": "Jasper F. Cropsey",
+		"title": "Mount Washington, New Hampshire",
+		"year": "1870",
+		"credit": "Jasper F. Cropsey, “Mount Washington, New Hampshire” (1870). The Cleveland Museum of Art, CC0."
+	},
+	"men-who-tended-the-flock-2": {
+		"artist": "Adriaen van de Velde",
+		"title": "Sleeping Shepherds",
+		"year": "1663",
+		"credit": "Adriaen van de Velde, “Sleeping Shepherds” (1663). The Cleveland Museum of Art, CC0."
+	},
 	"ministry-of-intercession": {
 		"artist": "Emanuel de Witte",
 		"title": "Interior of the Oude Kerk, Delft",
@@ -761,6 +791,12 @@
 		"year": "c. 1890",
 		"credit": "Jean-François Rafaëlli, “Notre Dame de Paris” (c. 1890). The Art Institute of Chicago, CC0."
 	},
+	"purity-of-heart": {
+		"artist": "Claude Monet",
+		"title": "Water Lily Pond",
+		"year": "1917–19",
+		"credit": "Claude Monet, “Water Lily Pond” (1917–19). The Art Institute of Chicago, CC0."
+	},
 	"purpose-in-prayer": {
 		"artist": "Salomon van Ruysdael",
 		"title": "A Country Road",
@@ -802,6 +838,12 @@
 		"title": "View of Schroon Mountain, Essex County, New York, After a Storm",
 		"year": "1838",
 		"credit": "Thomas Cole, “View of Schroon Mountain, Essex County, New York, After a Storm” (1838). The Cleveland Museum of Art, CC0."
+	},
+	"rise-up-men-of-god-2": {
+		"artist": "Thomas Doughty",
+		"title": "Coming Squall (Nahant Beach with a Summer Shower)",
+		"year": "1835",
+		"credit": "Thomas Doughty, “Coming Squall (Nahant Beach with a Summer Shower)” (1835). The Art Institute of Chicago, CC0."
 	},
 	"samuel-ajayi-crowther-a-life": {
 		"artist": "Nicholas Matthews Condy",
@@ -922,6 +964,12 @@
 		"title": "Morning in New England",
 		"year": "1873",
 		"credit": "James M. Hart, “Morning in New England” (1873). The Cleveland Museum of Art, CC0."
+	},
+	"the-christians-secret-of-a-happy-life-4": {
+		"artist": "Constant Troyon",
+		"title": "Road in the Woods",
+		"year": "mid-1840s",
+		"credit": "Constant Troyon, “Road in the Woods” (mid-1840s). The Metropolitan Museum of Art, Open Access."
 	},
 	"the-city-of-god": {
 		"artist": "John Martin",
@@ -1288,6 +1336,12 @@
 		"title": "Hardwar, India",
 		"year": "1875",
 		"credit": "Edward Lear, “Hardwar, India” (1875). The Cleveland Museum of Art, CC0."
+	},
+	"women-who-moved-heaven-2": {
+		"artist": "Sanford Robinson Gifford",
+		"title": "Kauterskill Clove, Catskill Mountains",
+		"year": "1880",
+		"credit": "Sanford Robinson Gifford, “Kauterskill Clove, Catskill Mountains” (1880). The Art Institute of Chicago, CC0."
 	},
 	"working-for-god": {
 		"artist": "Martin Johnson Heade",

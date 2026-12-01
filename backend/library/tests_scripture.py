@@ -612,7 +612,7 @@ class BundledOwbBibleTests(SimpleTestCase):
     def test_each_bundle_holds_the_whole_bible(self):
         from library import scripture
 
-        for lang in ("am", "sw", "ja", "es", "fr", "pt", "hi", "uk", "vi", "ko", "ru"):
+        for lang in ("am", "sw", "ja", "es", "fr", "pt", "hi", "uk", "vi", "ko", "ru", "zh"):
             with self.subTest(lang=lang):
                 self.assertIn(lang, scripture.owb_languages())
                 verses, _joined = scripture._owb(lang)
@@ -729,3 +729,29 @@ class SwahiliAndJapaneseQuoteOwbTests(SimpleTestCase):
         self.assertTrue(passage)
         self.assertNotIn(" ", passage)
         self.assertIn(" ", m.fetch_passage_text("owb-sw", "Lamentations 3:22-23"))
+
+
+class ChineseQuotesOwbTests(SimpleTestCase):
+    """Simplified Chinese quotes OWB from its first work (founder decision,
+    2026-11-30), offline from its bundle, with no ASCII space (as Japanese) and
+    with 他 for God: the bundle is built with the deity_pronoun default, since
+    OWB-zh leaves some of God's pronouns outside the setting (Psalm 23:2)."""
+
+    def test_the_seed_points_at_the_bundle(self):
+        from library import translation as m
+        from library.language_seed import SEED_LANGUAGES
+
+        self.assertEqual(SEED_LANGUAGES["zh"]["bible"], "owb-zh")
+        with mock.patch.object(m.requests, "get", side_effect=AssertionError("network")):
+            self.assertTrue(m.fetch_verse_text("owb-zh", "John 3:16").startswith("因为神对世界的爱"))
+
+    def test_no_ascii_space_and_one_pronoun_for_god(self):
+        from library import scripture
+
+        verses, _joined = scripture._owb("zh")
+        self.assertEqual([vid for vid, text in verses.items() if " " in text], [])
+        self.assertEqual([vid for vid, text in verses.items() if "祂" in text or "祢" in text], [])
+        self.assertEqual(
+            scripture.owb_verse(19023002, "zh")[1],
+            "他让我在一片青翠的草地上安然躺下；他温和地带我到水边，让我在那里歇息。",
+        )

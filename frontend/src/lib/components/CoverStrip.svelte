@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { assetSrcset, assetUrl } from '$lib/assetUrl';
 	import { hydrateSrc } from '$lib/hydrateSrc';
-	import { coverGradient, coverSrcset } from '$lib/coverArt';
+	import { coverGradient, coverSrcset, coverThumbSrcset } from '$lib/coverArt';
 	import { tileFace, type BookTile } from '$lib/library-public';
 	import { localizeHref } from '$lib/href';
 	import BookCover from './BookCover.svelte';
@@ -58,6 +58,8 @@
 	// The chip sits under the deck's back cover; the spread has no back corner
 	// for it, so it shows no chip.
 	const more = $derived(fan ? covers.length - shown.length : 0);
+	// A strip's covers are 2.5rem / 4.75rem: the 160px variant is their 1x.
+	const thumb = $derived(size === 'sm' || size === 'lg');
 </script>
 
 {#if covers.length}
@@ -80,9 +82,13 @@
 			>
 				{#if face}
 					<!-- Drawn, not a bare image: a plate ground has no words. -->
-					<BookCover book={face} rounded="" priority={eager} byline={spread} />
+					<BookCover book={face} rounded="" priority={eager} byline={spread} {thumb} />
 				{:else if cover.cover_url}
-					{@const source = { src: assetUrl(cover.cover_url), srcset: assetSrcset(coverSrcset(cover.cover_url)) || undefined }}
+					{@const source = {
+						src: assetUrl(cover.cover_url),
+						srcset:
+							assetSrcset((thumb ? coverThumbSrcset : coverSrcset)(cover.cover_url)) || undefined
+					}}
 					<img
 						src={source.src}
 						srcset={source.srcset}
@@ -188,35 +194,48 @@
 		width: 36cqw;
 		filter: brightness(0.93);
 	}
-	/* The spread (the home hero): three upright books side by side, the middle
-	   one larger, raised and in front, the outer two a step back (smaller,
-	   lower, a shade darker). They don't overlap — a 2cqw gap each side — so
-	   every cover shows whole. Sized off the width (cqw) in a box whose
-	   aspect-ratio is fixed, so nothing moves when the covers arrive.
+	/* The spread (the home hero): three upright books standing on one shelf
+	   (homepage beauty #14) — a shared baseline, the middle one larger and in
+	   front, the outer two a shade darker and tucked a little behind it, over
+	   one soft shadow on the ledge, so they read as a row of books rather than
+	   three pictures. The overlap is 3cqw of an outer cover's inner edge, so
+	   every title and byline still shows whole. Sized off the width (cqw) in a
+	   box whose aspect-ratio is fixed, so nothing moves when the covers arrive.
 	   Symmetric, so it needs no mirroring in a right-to-left locale. */
 	.spread {
 		aspect-ratio: 100 / 52;
 	}
+	.spread::after {
+		content: '';
+		position: absolute;
+		z-index: 0;
+		inset-inline: 6cqw;
+		bottom: -1.5cqw;
+		height: 3cqw;
+		border-radius: 50%;
+		background: rgb(40 25 5 / 0.28);
+		filter: blur(1.6cqw);
+	}
 	.spread .cover,
 	.spread .cover:first-child:not(:only-of-type) {
 		bottom: 0;
-		inset-inline-start: 0;
-		width: 30cqw;
+		inset-inline-start: 2cqw;
+		width: 32cqw;
 		filter: brightness(0.96);
 		z-index: 1;
 	}
 	.spread .cover:nth-child(2) {
-		bottom: 3.5cqw;
-		inset-inline-start: 32cqw;
-		width: 36cqw;
+		bottom: 0;
+		inset-inline-start: 31cqw;
+		width: 38cqw;
 		filter: none;
 		z-index: 2;
 	}
 	/* Restated in full: the deck's third-cover rule above is as specific. */
 	.spread .cover:nth-child(3) {
 		bottom: 0;
-		inset-inline-start: 70cqw;
-		width: 30cqw;
+		inset-inline-start: 66cqw;
+		width: 32cqw;
 		filter: brightness(0.96);
 		z-index: 1;
 	}

@@ -1,4 +1,5 @@
 import { error, redirect } from '@sveltejs/kit';
+import { tableQuestion } from '$lib/tableQuestions';
 import { building } from '$app/environment';
 import { getChapterWithLang, listBooks } from '$lib/library-public';
 import { getLang } from '$lib/lang.svelte';
@@ -111,6 +112,9 @@ export const load: PageLoad = async ({ params, url, fetch }) => {
 		(await orNotFound(() =>
 			getChapterWithLang(params.slug, order, getLang(), chapterFetch(fetch))
 		));
+	// "A question for the table" (Brave for God), in the language the story is
+	// in; loaded only for those four books, so it is in the prerendered page.
+	const tableQ = await tableQuestion(params.slug, order, language);
 	// The shared reader component's prop shape: the modern route sets 'modern'.
-	return { chapter, slug: params.slug, language, edition: null as 'modern' | null };
+	return { chapter, slug: params.slug, language, edition: null as 'modern' | null, tableQ };
 };

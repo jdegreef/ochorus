@@ -356,5 +356,24 @@
     "note": [
       "Planes de lectura de la Biblia en español (Open Word Bible, build_owb_book --language es): las citas de Salmos 1:1, Salmos 150:6 y Proverbios 1:7 son las palabras de owb-es."
     ]
+  },
+  "new-testament-gospels-woven": {
+    "title": "El Nuevo Testamento en un año, con los Evangelios a lo largo del año",
+    "description": "Todo el Nuevo Testamento en la Open Word Bible, un capítulo al día: los 260 capítulos, de modo que cinco días a la semana llenan un año y dejan el fin de semana para ponerse al día. En lugar de leer primero los cuatro Evangelios, cada uno abre una etapa del año y las cartas lo siguen: Mateo, y luego de Hechos a 2 Corintios; Marcos, y luego de Gálatas a Colosenses; Lucas, y luego de 1 Tesalonicenses a Filemón; Juan, y luego de Hebreos a Apocalipsis. Unos cinco minutos al día, y la vida de Jesús nunca queda a más de unos meses.",
+    "note": [
+      "Planes de lectura de la Biblia en español (Open Word Bible): nombres de los libros como los nombran las ediciones owb-es. AI-drafted; awaiting native review."
+    ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "Los doce días de Navidad",
+    "description": "Doce días, desde el día de Navidad hasta la víspera de la Epifanía, con Atanasio, leyendo entero Sobre la encarnación unas pocas secciones cada día: por qué el Verbo hizo el mundo, cómo caímos en la muerte, por qué Dios mismo tenía que venir, la cruz y la tumba vacía, lo que anunciaron los profetas y la respuesta a los que se burlan. Empiece el 25 de diciembre. Unos diez minutos al día."
+  },
+  "week-of-prayer-for-unity": {
+    "title": "Una semana de oración por la unidad de los cristianos",
+    "description": "Ocho días de oración con Andrew Murray, para la semana del 18 al 25 de enero en que los cristianos de todo el mundo oran por la unidad que Cristo pidió, con Con Cristo en la escuela de oración: la oración que nos enseñó a orar juntos, la oración y el amor, el poder de la oración unida, la oración por obreros, el Espíritu que ora en nosotros, Cristo nuestro intercesor y sumo sacerdote, y el ministerio de la intercesión. Unos diez minutos al día."
+  },
+  "holy-week-day-by-day": {
+    "title": "La Semana Santa, día a día",
+    "description": "Siete días, del Domingo de Ramos al Sábado Santo, un capítulo de los Evangelios al día en la Open Word Bible, cada uno el día en que sucedió: el Rey entra en Jerusalén, el templo es purificado y la higuera se seca, las preguntas en los atrios del templo, la unción en Betania y el precio de la traición, el lavamiento de los pies de los discípulos, la cruz y el largo sábado en el sepulcro. Empiece el Domingo de Ramos. Unos cinco minutos al día."
   }
 }

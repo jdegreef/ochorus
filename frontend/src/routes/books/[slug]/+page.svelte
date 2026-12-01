@@ -3,7 +3,7 @@
 	import ForPromo from '$lib/components/ForPromo.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
 	import ReadBar from '$lib/components/ReadBar.svelte';
-	import { coverWash, isPlateCover, shareCard, shareImage } from '$lib/coverArt';
+	import { coverWash, isArtCover, isPlateCover, shareCard, shareImage } from '$lib/coverArt';
 	import { hydrateSrc } from '$lib/hydrateSrc';
 	import { authorLdType, authorPath, isImprint } from '$lib/originals';
 	import { type BookDetail, formatLifespan, isTranslated } from '$lib/library-public';
@@ -40,7 +40,8 @@
 		PUBLIC_DOMAIN_MARK,
 		bookId,
 		personId,
-		authorNodeId
+		authorNodeId,
+		hreflangTag
 	} from '$lib/seo';
 	import QandA from '$lib/components/QandA.svelte';
 	import LanguageFallbackNotice from '$lib/components/LanguageFallbackNotice.svelte';
@@ -54,7 +55,6 @@
 	import { tabStrip } from '$lib/actions/tabStrip';
 	import { CONTENTS_COLLAPSE_AT, contentsWindow } from '$lib/contentsWindow';
 	import { chapterBars, chapterRangeText } from '$lib/chapterLengths';
-	import { firstSentence } from '$lib/firstSentence';
 	import { partEnds, partGroups, partLine } from '$lib/bookParts';
 	import { chapterGridFor, chapterNumber } from '$lib/chapterGrid';
 	import BookCard from '$lib/components/BookCard.svelte';
@@ -67,8 +67,10 @@
 	import type { BookSummary } from '$lib/library-public';
 	import PersonCard from '$lib/components/PersonCard.svelte';
 	import SermonCard from '$lib/components/SermonCard.svelte';
+	import { sermonsOnHref } from '$lib/sermonsOn';
 	import Portrait from '$lib/components/Portrait.svelte';
 	import BookCover from '$lib/components/BookCover.svelte';
+	import PaintingSheet from '$lib/components/PaintingSheet.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import { listen } from '$lib/listen.svelte';
 	import { listenBookFor, requestBookListen } from '$lib/listenBook';
@@ -364,6 +366,13 @@
 	const ogImage = $derived(share ? absUrl(share.url) : '');
 	const cover = $derived(shareImage(book));
 	const coverImage = $derived(cover ? absUrl(cover.url) : '');
+	/** The museum painting a cover is set over, when it has a credit to show. */
+	const painting = $derived(
+		isArtCover(book.cover_url) && book.artwork_credit
+			? { src: book.cover_url, credit: book.artwork_credit }
+			: null
+	);
+	let paintingOpen = $state(false);
 	// Watson's *All Things for Good* carries "A Divine Cordial" as its SUBTITLE
 	// and as an alternate title, so the page printed it twice, two lines apart.
 	// Dropped from the visible line, NOT from `alternateName`: a subtitle does
@@ -403,6 +412,20 @@
 			ages ? { text: ages, title: undefined } : null
 		].filter((f) => f !== null)
 	);
+	/** The young-reader editions are `<base>-teens` / `<base>-children`. */
+	const retelling = $derived(/-(teens|children)$/.test(book.slug));
+	const baseSlug = $derived(book.slug.replace(/-(teens|children)$/, ''));
+	const editionLd = $derived(
+		(book.editions ?? [])
+			.filter((e) => e.slug !== book.slug)
+			.map((e) => {
+				const url = absUrl(localizeHref(`/books/${e.slug}/`));
+				return {
+					slug: e.slug,
+					ld: { '@type': 'Book', '@id': bookId(url), name: e.title, inLanguage: e.language, url }
+				};
+			})
+	);
 	const bookLd = $derived(
 		jsonLd({
 			'@context': 'https://schema.org',
@@ -429,7 +452,17 @@
 				sameAs: book.author_same_as?.length ? book.author_same_as : undefined
 			},
 			description: book.description || undefined,
-			image: coverImage || undefined,
+			// The cover as an ImageObject, carrying the painting's credit: an image
+			// result names who painted it rather than nothing (cover ideas #43).
+			// `build-share-cards.mjs` reads `image.url` to find the card's source.
+			image: coverImage
+				? {
+						'@type': 'ImageObject',
+						url: coverImage,
+						...(cover?.width ? { width: cover.width, height: cover.height } : {}),
+						...(book.artwork_credit ? { creditText: book.artwork_credit } : {})
+					}
+				: undefined,
 			inLanguage: book.language,
 			url: canonical,
 			isAccessibleForFree: true,
@@ -510,6 +543,11 @@
 				book.language !== 'en' && book.source_type !== 'public_domain' && enEdition
 					? { '@type': 'Book', inLanguage: 'en', url: enEdition.href }
 					: undefined,
+			// The retellings of the same work, both ways (cover ideas #44): the full
+			// text lists its teens and children editions, and each of those names
+			// the work it retells — the slug convention the `editions` row reads.
+			workExample: !retelling && editionLd.length ? editionLd.map((e) => e.ld) : undefined,
+			exampleOfWork: retelling ? editionLd.find((e) => e.slug === baseSlug)?.ld : undefined,
 			workTranslation:
 				book.language === 'en' && book.source_type === 'public_domain' && siblingEditions.length
 					? siblingEditions.map((a) => ({ '@type': 'Book', inLanguage: a.loc, url: a.href }))
@@ -575,19 +613,18 @@
 		return { loc, name: localeName(loc), before, after };
 	});
 	// "At a glance" (top-50 #3): the empty end side of a wide hero holds the
-	// book's first line, its chapters as bars and the "Also in" link — all of
+	// book's chapters as bars and the "Also in" link — all of
 	// it from the page's own payload, no further fetch. Only from the hero's
 	// wide container step (CSS); below it the panel is hidden, since About's
 	// opening aside, Contents and the facts line's link already say the same
 	// further down a phone's page.
-	const firstLine = $derived(book.opening ? firstSentence(book.opening.text) : '');
 	const bars = $derived(
 		chapterBars(
 			book.chapters.map((c) => c.word_count),
 			readingMinutes
 		)
 	);
-	const hasGlance = $derived(!!firstLine || !!bars);
+	const hasGlance = $derived(!!bars);
 	// No "about the author" band for a byline that is not a person (the house
 	// imprint, the Bible's translation): its name links to its own page instead.
 	const hasAuthorBand = $derived(!isImprint(book.author));
@@ -707,7 +744,23 @@
 				<!-- data-cover-landing: where a tapped shelf cover flies to ($lib/coverFlight). -->
 				<div class="hero-cover" data-cover-landing>
 					<BookCover {book} priority />
+					{#if painting}
+						<!-- Tap the cover to see the painting under it (cover ideas #34). -->
+						<button
+							type="button"
+							class="painting-open"
+							aria-label={t('book.seePainting')}
+							onclick={() => (paintingOpen = true)}
+						></button>
+					{/if}
 				</div>
+				{#if paintingOpen && painting}
+					<PaintingSheet
+						src={painting.src}
+						credit={painting.credit}
+						onClose={() => (paintingOpen = false)}
+					/>
+				{/if}
 			</div>
 
 			<div class="book-hero-head min-w-0">
@@ -790,24 +843,14 @@
 			     title block and the read card leave empty. Shown only from the
 			     hero's widest container step; below it every line here is said
 			     further down the page (About's opening aside, Contents, the facts
-			     line's languages link), so a phone gets no longer for it. The
-			     first line is the server's opening excerpt (library/opening.py),
-			     cut to its first sentence. -->
+			     line's languages link), so a phone gets no longer for it. It no
+			     longer quotes the first line: About's opening aside sets the same
+			     words a scroll below, and on a wide screen both were in view at
+			     once. -->
 			{#if hasGlance}
 				<aside class="book-glance" aria-labelledby="glance-heading">
 					<h2 id="glance-heading" class="eyebrow text-muted">{t('book.glance')}</h2>
 					<dl class="mt-3 text-small">
-						{#if firstLine}
-							<div>
-								<dt>{t('book.firstLine')}</dt>
-								<dd class="glance-line font-display" lang={contentLang(book.language)} dir="auto">{firstLine}</dd>
-								<!-- Named, because opening.py skips front matter: the line
-								     may open chapter 2 or 3, not the book. -->
-								<dd class="text-muted" dir="auto">
-									{t('book.openingFrom').replace('%chapter%', book.opening?.chapter ?? '')}
-								</dd>
-							</div>
-						{/if}
 						{#if bars}
 							<div>
 								<dt>{t('book.chapterLengths')}</dt>
@@ -820,9 +863,7 @@
 											{@const ch = book.chapters[i]}
 											<span
 												style:height="{h}%"
-												title="{chapterNameIn(ch.order, ch.title, book.title)} · {readingMinutes(ch.word_count)} {t(
-													'common.min'
-												)}"
+												title="{chapterNameIn(ch.order, ch.title, book.title)} · {i18n.unit('common.min', readingMinutes(ch.word_count))}"
 											></span>
 										{/each}
 									</div>
@@ -908,7 +949,7 @@
 							class="btn {book.daily ? 'btn-ghost' : 'btn-primary btn-solid'} flex-col gap-0"
 							>{readLabel}{#if fresh && readChapter}{' '}<span class="btn-sub" dir="auto"
 									>{chapterNameIn(readOrder, readChapter.title, book.title)}{readChapter.word_count
-										? ` · ${readingMinutes(readChapter.word_count)} ${t('common.min')}`
+										? ` · ${i18n.unit('common.min', readingMinutes(readChapter.word_count))}`
 										: ''}</span
 								>{/if}</a
 						>
@@ -1265,7 +1306,7 @@
 						class:current
 						aria-current={current ? 'step' : undefined}
 						aria-label="{chapterName(ch.order, ch.title)}{read ? `, ${t('settings.heatmapRead')}` : ''}"
-						title="{chapterName(ch.order, ch.title)} · {readingMinutes(ch.word_count)} {t('common.min')}"
+						title="{chapterName(ch.order, ch.title)} · {i18n.unit('common.min', readingMinutes(ch.word_count))}"
 						dir="auto">{n ?? chapterName(ch.order, ch.title)}</a
 					>
 				</li>
@@ -1327,11 +1368,13 @@
 						<span class="contents-mark" class:read class:current
 							>{ch.order}{#if read}<span class="sr-only">{`, ${t('settings.heatmapRead')}`}</span>{/if}</span
 						>
-						<span class="flex-1 text-body" dir="auto">{chapterName(ch.order, ch.title)}</span>
+						<span class="contents-title text-body" dir="auto">{chapterName(ch.order, ch.title)}</span>
 						{#if current}
 							<span class="whitespace-nowrap text-small font-semibold text-accent">{t('book.continue')} <Arrow /></span>
 						{:else}
-							<span class="text-small text-muted">{readingMinutes(ch.word_count)} {t('common.min')}</span>
+							<!-- A printed contents' dotted leader, title to minutes. -->
+							<span class="contents-leader" aria-hidden="true"></span>
+							<span class="text-small text-muted">{i18n.unit('common.min', readingMinutes(ch.word_count))}</span>
 						{/if}
 					</a>
 				</li>
@@ -1437,7 +1480,7 @@
 					<ul class="flex flex-wrap gap-2" aria-labelledby="editions-langs">
 						{#each siblingEditions as ed (ed.loc)}
 							<li>
-								<a href={ed.href} class="tag" hreflang={ed.loc} lang={ed.loc} dir="auto" data-sveltekit-reload
+								<a href={ed.href} class="tag" hreflang={hreflangTag(ed.loc)} lang={ed.loc} dir="auto" data-sveltekit-reload
 									>{localeName(ed.loc)}</a
 								>
 							</li>
@@ -1491,9 +1534,12 @@
 				{/each}
 			</div>
 			{#if shelf.count > shelf.sermons.length}
+				<!-- Its own page (/sermons/on/<book>/) once it has enough sermons;
+				     the shelf's facet otherwise. -->
+				{@const onPage = sermonsOnHref(book.series_position, shelf.count)}
 				<p class="mt-3">
 					<a
-						href={localizeHref(`/sermons?book=${encodeURIComponent(shelf.book)}`)}
+						href={localizeHref(onPage ?? `/sermons?book=${encodeURIComponent(shelf.book)}`)}
 						class="text-small font-semibold text-accent hover:underline"
 						>{t('bible.sermonsAll').replace('%count%', String(shelf.count)).replace('%book%', shelf.book)}
 						<Arrow /></a
@@ -1660,6 +1706,18 @@
 	   be a rectangle behind it — so it reads for a painting, a plate and a
 	   designed raster alike, with no fake spine drawn over the artwork. A slim
 	   page-edge on the fore-edge, from theme tokens, implies the book's depth. */
+	.painting-open {
+		position: absolute;
+		inset: 0;
+		z-index: 1;
+		border-radius: var(--radius-card);
+		background: transparent;
+		cursor: zoom-in;
+	}
+	.painting-open:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: 3px;
+	}
 	.hero-cover {
 		position: relative;
 		filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.12)) drop-shadow(0 12px 20px rgb(0 0 0 / 0.22));
@@ -1808,22 +1866,12 @@
 			display: none;
 		}
 	}
-	.book-glance dl > div + div {
-		margin-top: 1rem;
-		padding-top: 1rem;
-		border-top: 1px solid var(--border);
-	}
 	.book-glance dt {
 		font-weight: 600;
 		color: var(--text);
 	}
 	.book-glance dd {
 		margin-top: 0.375rem;
-	}
-	.glance-line {
-		font-size: var(--fs-body);
-		line-height: 1.45;
-		color: var(--text);
 	}
 	.glance-bars {
 		display: flex;
@@ -2096,6 +2144,28 @@
 		border-radius: var(--radius-card);
 		color: var(--text);
 		text-decoration: none;
+	}
+	/* The title takes what it needs; the leader runs the rest of the way to the
+	   minutes, as in a printed table of contents. The current row (Continue)
+	   has no leader, so its title still fills the row. */
+	.contents-title {
+		flex: 1 1 auto;
+		min-width: 0;
+	}
+	.contents-row:has(.contents-leader) .contents-title {
+		flex-grow: 0;
+	}
+	.contents-leader {
+		flex: 1 1 1.5rem;
+		min-width: 1.5rem;
+		align-self: center;
+		margin-top: 0.55em;
+		border-bottom: 1.5px dotted color-mix(in srgb, var(--border-strong) 60%, transparent);
+	}
+	/* One column of chapters reads at a book's width, not the page's: the
+	   minutes sit near their titles instead of across a wide gap. */
+	.contents-path:not(.two-col) {
+		max-width: 44rem;
 	}
 	.contents-row:hover {
 		background: var(--surface-2);

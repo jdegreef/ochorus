@@ -1,0 +1,122 @@
+{
+ "kind": "sermon",
+ "slug": "the-right-kind-of-faith",
+ "language": "vi",
+ "job_issue": 10227,
+ "references": [
+  {
+   "reference": "Acts 16:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "James 2:19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 11:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Jeremiah 17:5-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 1:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 146:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Jeremiah 17:5",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 30:1-3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 146:3-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Mark 11:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Galatians 1:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Matthew 24:24",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Timothy 4:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 20:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Romans 10:15-17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Job 22:21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 2:5",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 3:33",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 22:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Romans 10:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Jeremiah 17:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  }
+ ]
+}

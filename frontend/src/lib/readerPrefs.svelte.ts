@@ -571,7 +571,10 @@ class ReaderPrefs {
 			`--reading-font:${FONT_STACK[this.font]}`,
 			`--reading-align:${cssAlign(align)}`,
 			`--reading-margin:${MARGIN[this.margin]}`,
-			`--reading-hyphens:${align === 'justify' ? 'auto' : 'manual'}`
+			`--reading-hyphens:${align === 'justify' ? 'auto' : 'manual'}`,
+			// Justified text is set as a printed book sets it: paragraphs marked by
+			// a first-line indent, not a blank line (app.css `.reading p`).
+			...(align === 'justify' ? ['--reading-para-gap:0', '--reading-para-indent:1.5em'] : [])
 		].join(';');
 	}
 

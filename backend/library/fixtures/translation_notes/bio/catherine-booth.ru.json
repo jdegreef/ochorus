@@ -5,21 +5,22 @@
  "job_issue": 9161,
  "references": [
   {
-   "reference": "2 Corinthians 6:14a",
+   "reference": "2 Corinthians 6:14",
    "status": "mined",
    "block_index": 7,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   },
   {
-   "reference": "2 Corinthians 12:9a",
+   "reference": "2 Corinthians 12:9",
    "status": "mined",
-   "block_index": 26,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   },
   {
    "reference": "1 Corinthians 4:10a",
    "status": "self_rendered",
    "block_index": 11
   }
- ]
+ ],
+ "note": "Re-quoted 2026-11-28 from the Synodal translation to the Open Word Bible (OWB), Balanced, Russian (founder decision: Russian quotes OWB everywhere). Mined rows are verbatim owb-ru at English verse numbering; self_rendered rows are allusions, the author's paraphrase, or quotations the translator renders."
 }

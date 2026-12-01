@@ -51,7 +51,7 @@ describe('withTrailingSlash', () => {
 	});
 
 	it('leaves non-detail and client-only routes alone', () => {
-		expect(withTrailingSlash('/admin/books/humility')).toBe('/admin/books/humility');
+		expect(withTrailingSlash('/content/books/humility')).toBe('/content/books/humility');
 		expect(withTrailingSlash('/settings')).toBe('/settings');
 		expect(withTrailingSlash('/notebook')).toBe('/notebook');
 	});

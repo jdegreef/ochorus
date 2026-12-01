@@ -297,6 +297,43 @@ NEW_TESTAMENT_IN_90_DAYS = (
     ("revelation", (3, 5, 5, 5, 4)),
 )
 
+# The New Testament in a Year, with the Gospels woven through: the Open Word
+# Bible's 27 books in an order first asked for by Canvas Church Oak Bay
+# (2026-12-01) — each Gospel opens a stretch of the year and the letters
+# follow it — one chapter a day, all 260, so five days a week fill 52 weeks
+# (a church reads it on weekdays together, `?together=<monday>&days=weekdays`,
+# and the /new-testament-in-a-year page is that link). A book and its chapter count; a
+# literal for the same reason as the two above: day N is a public contract.
+NEW_TESTAMENT_GOSPELS_WOVEN = (
+    ("gospel-of-matthew", 28),
+    ("acts-of-the-apostles", 28),
+    ("romans", 16),
+    ("1-corinthians", 16),
+    ("2-corinthians", 13),
+    ("gospel-of-mark", 16),
+    ("galatians", 6),
+    ("ephesians", 6),
+    ("philippians", 4),
+    ("colossians", 4),
+    ("gospel-of-luke", 24),
+    ("1-thessalonians", 5),
+    ("2-thessalonians", 3),
+    ("1-timothy", 6),
+    ("2-timothy", 4),
+    ("titus", 3),
+    ("philemon", 1),
+    ("gospel-of-john", 21),
+    ("hebrews", 13),
+    ("james", 5),
+    ("1-peter", 5),
+    ("2-peter", 3),
+    ("1-john", 5),
+    ("2-john", 1),
+    ("3-john", 1),
+    ("jude", 1),
+    ("revelation", 22),
+)
+
 # Curated plans that walk through SEVERAL works in order. An item is a book
 # slug (the whole book, chapter by chapter), ``chapters(slug, first, last)``
 # (a span of one book) or ``article(slug)`` (one day reading that article).
@@ -1024,6 +1061,65 @@ CURATED_PLANS = [
             chapters("revelation", 2, 2),  # Revelation 1: the living one
         ],
     ),
+    # Holy Week day by day, Palm Sunday to Holy Saturday, in the Open Word
+    # Bible (chapter order N+1 is chapter N): the week's own events on the
+    # day each happened, then Easter: The Risen Lord takes up the story.
+    (
+        "holy-week-day-by-day",
+        "Holy Week, Day by Day",
+        "Seven days from Palm Sunday to Holy Saturday, one Gospel chapter a "
+        "day in the Open Word Bible, each on the day it happened: the King "
+        "rides into Jerusalem, the temple is cleansed and the fig tree "
+        "withers, the questions in the temple courts, the anointing at Bethany "
+        "and the price of betrayal, the washing of the disciples' feet, the "
+        "cross, and the long Sabbath in the tomb. Begin on Palm Sunday. About "
+        "five minutes a day.",
+        [
+            chapters("gospel-of-matthew", 22, 22),  # Matthew 21: the King comes
+            chapters("gospel-of-mark", 12, 12),  # Mark 11: the temple cleansed
+            chapters("gospel-of-mark", 13, 13),  # Mark 12: questions in the temple
+            chapters("gospel-of-matthew", 27, 27),  # Matthew 26: Bethany, betrayal
+            chapters("gospel-of-john", 14, 14),  # John 13: the feet washed
+            chapters("gospel-of-john", 20, 20),  # John 19: the cross
+            chapters("gospel-of-luke", 24, 24),  # Luke 23: laid in the tomb
+        ],
+    ),
+    # The Twelve Days of Christmas, 25 December to 5 January: the whole of
+    # On the Incarnation (57 short sections), several a day, so the season
+    # after Christmas has a reading of its own in every language that has it.
+    (
+        "twelve-days-of-christmas",
+        "The Twelve Days of Christmas",
+        "Twelve days from Christmas Day to the eve of Epiphany with Athanasius, "
+        "reading the whole of On the Incarnation a few sections at a time: why "
+        "the Word made the world, how we fell into death, why God Himself had "
+        "to come, the cross and the empty tomb, what the prophets foretold, and "
+        "the answer to those who scoff. Begin on 25 December. About ten minutes "
+        "a day.",
+        readings("on-the-incarnation", [4, 4, 4, 4, 4, 5, 4, 3, 6, 5, 6, 8]),
+    ),
+    # The Week of Prayer for Christian Unity, 18 to 25 January: eight days of
+    # Andrew Murray on praying together and the prayer of Christ for his church.
+    (
+        "week-of-prayer-for-unity",
+        "A Week of Prayer for Christian Unity",
+        "Eight days of prayer with Andrew Murray, for the week from 18 to 25 "
+        "January when Christians everywhere pray for the unity Christ asked "
+        "for: the prayer He taught us to pray together, prayer and love, the "
+        "power of united prayer, prayer for labourers, the Spirit who prays in "
+        "us, Christ our intercessor and high priest, and the ministry of "
+        "intercession. About ten minutes a day.",
+        [
+            chapters("school-of-prayer", 5, 5),  # The Model Prayer
+            chapters("school-of-prayer", 15, 15),  # Prayer and Love
+            chapters("school-of-prayer", 16, 16),  # The Power of United Prayer
+            chapters("school-of-prayer", 10, 10),  # Prayer Provides Labourers
+            chapters("school-of-prayer", 26, 26),  # The Holy Spirit and Prayer
+            chapters("school-of-prayer", 27, 27),  # Christ the Intercessor
+            chapters("school-of-prayer", 28, 28),  # Christ the High Priest
+            chapters("school-of-prayer", 31, 31),  # The Ministry of Intercession
+        ],
+    ),
     # The Bible's story in sixty chapters, a chapter a day (Open Word Bible:
     # chapter order N+1 is chapter N, after each book's introduction).
     (
@@ -1126,6 +1222,20 @@ CURATED_PLANS = [
             for slug, per_day in NEW_TESTAMENT_IN_90_DAYS
             for item in readings(slug, per_day, 2)
         ],
+    ),
+    (
+        "new-testament-gospels-woven",
+        "The New Testament in a Year, the Gospels Woven Through",
+        "The whole New Testament in the Open Word Bible, one chapter a day: all "
+        "260 chapters, so five days a week fill a year and leave the weekend to "
+        "catch up. Rather than reading the four Gospels first, each one opens a "
+        "stretch of the year and the letters follow it: Matthew, then Acts to 2 "
+        "Corinthians; Mark, then Galatians to Colossians; Luke, then 1 "
+        "Thessalonians to Philemon; John, then Hebrews to Revelation. About "
+        "five minutes a day, and the life of Jesus is never more than a few "
+        "months away.",
+        # first=2: an Open Word Bible edition's chapter 1 is its introduction.
+        [chapters(slug, 2, n + 1) for slug, n in NEW_TESTAMENT_GOSPELS_WOVEN],
     ),
     # Scripture with the classics: a Romans chapter of the Open Word Bible,
     # then (most days after) the chapter of Luther's teaching that grew from

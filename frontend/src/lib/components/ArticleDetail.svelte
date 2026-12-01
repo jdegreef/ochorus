@@ -10,7 +10,7 @@
 	import { readerPrefs } from '$lib/readerPrefs.svelte';
 	import { localizeHref } from '$lib/href';
 	import { portraitSrcset } from '$lib/portraits';
-	import { absUrl, jsonLd, breadcrumbLd, publisherLd, pickQa, toQa } from '$lib/seo';
+	import { absUrl, jsonLd, breadcrumbLd, publisherLd, pickQa, toQa, hreflangTag } from '$lib/seo';
 	import QandA from '$lib/components/QandA.svelte';
 	import { getLang, localeName } from '$lib/lang.svelte';
 	import { editionSeo, languageFallback } from '$lib/languageFallback';
@@ -317,7 +317,7 @@
 							     set per document, so a client-side hop would keep this one. -->
 							{#each otherEditions as e, i (e.loc)}{#if i}{' · '}{/if}<a
 									href={e.href}
-									hreflang={e.loc}
+									hreflang={hreflangTag(e.loc)}
 									lang={e.loc}
 									data-sveltekit-reload>{localeName(e.loc)}</a
 								>{/each}
@@ -524,7 +524,7 @@
 					<a href={inArticleLang(`/books/${lead.slug}`)} class="teaser-title mt-3">{lead.title}</a>
 					<p class="text-small text-muted">{lead.author.name}</p>
 					{#if bookQuote}
-						<p class="rail-quote">“{bookQuote.text}”</p>
+						<p class="rail-quote"><q>{bookQuote.text}</q></p>
 					{/if}
 					<a href={inArticleLang(bookChapterPath(lead.slug, 1, false))} class="btn btn-primary btn-sm mt-4">
 						{t('book.beginReading')}

@@ -1,0 +1,106 @@
+{
+ "kind": "sermon",
+ "slug": "thanksgiving-sermon-abolition-of-the-slave-trade",
+ "language": "lg",
+ "job_issue": 8635,
+ "references": [
+  {
+   "reference": "Exodus 3:7-8",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Psalms 97:2",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Psalms 98:1",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Psalms 98:3",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Hebrews 13:8",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Luke 2:14",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Psalms 105:1-2",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Isaiah 51:1",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Sirach 10:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Deuteronomy 26:5",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "2 Timothy 3:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 10:34",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Acts 17:26",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Isaiah 64:1",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Psalms 68:31",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Isaiah 2:20",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Isaiah 11:9",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Isaiah 11:6",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Isaiah 55:13",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Isaiah 6:3",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  }
+ ]
+}

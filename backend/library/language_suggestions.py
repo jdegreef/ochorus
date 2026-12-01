@@ -45,6 +45,11 @@ NAME_OVERRIDES = {
     "el": "Greek",                       # catalogue: "Greek Modern"
 }
 
+# Catalogue codes the site carries under a shorter code: Simplified Chinese is
+# routed as ``zh`` (/zh/), the catalogue says ``zh-hans``. Without this, the
+# language we already have would keep being suggested.
+SITE_CODE = {"zh-hans": "zh"}
+
 # code -> (native name, approximate global speakers in millions)
 LANGUAGE_REFERENCE: dict[str, tuple[str, int]] = {
     "zh-hans": ("简体中文", 1100),
@@ -138,7 +143,7 @@ def suggestions(existing: set[str] | None = None, limit: int = 30) -> list[dict]
     best: dict[str, dict] = {}
     for t in _translations():
         code = t.get("language_code")
-        if code in NOT_A_READING_LANGUAGE or code in existing:
+        if code in NOT_A_READING_LANGUAGE or code in existing or SITE_CODE.get(code) in existing:
             continue
         if code not in LANGUAGE_REFERENCE:
             continue

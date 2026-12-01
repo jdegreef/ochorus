@@ -50,6 +50,8 @@ FRIEND: dict[str, str] = {
     "ja": "読者",
     # "Здравствуйте, {name}!" — an unnamed reader is addressed as a reader.
     "ru": "дорогой читатель",
+    # "{name}，你好" — an unnamed reader is addressed as 读者.
+    "zh": "读者",
 }
 
 

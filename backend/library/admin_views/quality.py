@@ -47,6 +47,7 @@ from ..review_impact import EXPLANATION as IMPACT_EXPLANATION
 from ..review_impact import RECENT_DAYS as IMPACT_RECENT_DAYS
 from ..review_impact import WINDOW_DAYS as IMPACT_WINDOW_DAYS
 from ..review_impact import edition_impact
+from ..review_risk import risk as review_risk
 
 
 # No `language_arg`: POST is a batch whose language is per item, so the view-level
@@ -166,6 +167,9 @@ class AdminReviewQueueView(AdminAudited, APIView):
             # must not render an absence of notes as an absence of problems.
             r["notes_recorded"] = k in noted
             r["impact"] = impact[k]
+            # Exposure × likelihood of a mistake (library.review_risk): the
+            # `risk` sort, and the badge that says why.
+            r["risk"] = review_risk(r)
             # A row sent back sits in its own lane whatever its notes say, so a
             # needs-work item can never be offered as "ready".
             r["lane"] = (
@@ -258,6 +262,17 @@ class AdminReviewQueueView(AdminAudited, APIView):
             sel.sort(key=lambda r: (-r["notes"]["self_rendered"], r["language"], r["title"]))
         elif sort == "largest":
             sel.sort(key=lambda r: -(r.get("words") or 0))
+        elif sort == "risk":
+            # Most likely to put a mistake in front of readers first.
+            sel.sort(
+                key=lambda r: (
+                    -r["risk"]["score"],
+                    -r["impact"]["score"],
+                    r.get("created_at") or "",
+                    r["language"],
+                    r["title"],
+                )
+            )
         elif sort == "oldest":  # the fairest proxy for neglect
             sel.sort(key=lambda r: (r.get("created_at") or "", r["language"], r["title"]))
         else:  # impact (the default) — most-read first; see library.review_impact

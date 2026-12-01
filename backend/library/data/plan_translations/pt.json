@@ -244,6 +244,13 @@
    "Planos de leitura da Bíblia em português (Open Word Bible, build_owb_book --language pt): as citações de Salmos 1:1 e 150:6 são as palavras de owb-pt."
   ]
  },
+ "new-testament-gospels-woven": {
+  "title": "O Novo Testamento em um ano, com os Evangelhos ao longo do ano",
+  "description": "O Novo Testamento inteiro na Open Word Bible, um capítulo por dia: os 260 capítulos, de modo que cinco dias por semana preenchem um ano e deixam o fim de semana para pôr a leitura em dia. Em vez de ler primeiro os quatro Evangelhos, cada um abre uma etapa do ano e as cartas vêm depois dele: Mateus, depois de Atos a 2 Coríntios; Marcos, depois de Gálatas a Colossenses; Lucas, depois de 1 Tessalonicenses a Filemom; João, depois de Hebreus a Apocalipse. Cerca de cinco minutos por dia, e a vida de Jesus nunca fica a mais de alguns meses de distância.",
+  "note": [
+   "Planos de leitura da Bíblia em português (Open Word Bible): nomes dos livros como as edições owb-pt os chamam. AI-drafted; awaiting native review."
+  ]
+ },
  "proverbs-in-a-month": {
   "title": "Provérbios em um mês",
   "description": "Um capítulo de Provérbios para cada dia do mês na Open Word Bible: trinta e um capítulos de sabedoria para a vida de todos os dias, desde o temor do SENHOR como o começo do conhecimento até a mulher virtuosa.",
@@ -264,5 +271,17 @@
   "note": [
    "Planos de leitura da Bíblia em português (Open Word Bible, build_owb_book --language pt): as citações de Salmos 1:1 e 150:6 são as palavras de owb-pt."
   ]
+ },
+ "twelve-days-of-christmas": {
+  "title": "Os doze dias de Natal",
+  "description": "Doze dias, do dia de Natal à véspera da Epifania, com Atanásio, lendo por inteiro A Encarnação do Verbo, algumas secções de cada vez: porque o Verbo fez o mundo, como caímos na morte, porque o próprio Deus tinha de vir, a cruz e o túmulo vazio, o que os profetas anunciaram e a resposta aos que zombam. Comece a 25 de dezembro. Cerca de dez minutos por dia."
+ },
+ "week-of-prayer-for-unity": {
+  "title": "Uma semana de oração pela unidade dos cristãos",
+  "description": "Oito dias de oração com Andrew Murray, para a semana de 18 a 25 de janeiro em que os cristãos de todo o mundo oram pela unidade que Cristo pediu, com Com Cristo na Escola de Oração: a oração que Ele nos ensinou a orar juntos, a oração e o amor, o poder da oração unida, a oração por trabalhadores, o Espírito que ora em nós, Cristo nosso intercessor e sumo sacerdote, e o ministério da intercessão. Cerca de dez minutos por dia."
+ },
+ "holy-week-day-by-day": {
+  "title": "A Semana Santa, dia a dia",
+  "description": "Sete dias, do Domingo de Ramos ao Sábado Santo, um capítulo dos Evangelhos por dia na Open Word Bible, cada um no dia em que aconteceu: o Rei entra em Jerusalém, o templo é purificado e a figueira seca, as perguntas nos pátios do templo, a unção em Betânia e o preço da traição, o lava-pés dos discípulos, a cruz e o longo sábado no túmulo. Comece no Domingo de Ramos. Cerca de cinco minutos por dia."
  }
 }

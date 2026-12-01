@@ -48,7 +48,7 @@
 						<Bookplate compact {name} title={p.book.title} author={p.book.author.name} {date} {style} lang={p.book.language} />
 					</a>
 					{#if name}
-						<BookplateSave small slug={p.book.slug} {name} title={p.book.title} author={p.book.author.name} {date} {style} />
+						<BookplateSave small slug={p.book.slug} {name} title={p.book.title} author={p.book.author.name} {date} {style} lang={p.book.language} />
 					{/if}
 				</li>
 			{/each}

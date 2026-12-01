@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { isSermonTile, type BookTile, type TopicSummary } from '$lib/library-public';
 	import { SITE_URL } from '$lib/config';
-	import { itemList, hreflangAll } from '$lib/seo';
+	import { breadcrumbLd, itemList, hreflangAll } from '$lib/seo';
 	import Seo from '$lib/components/Seo.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
@@ -46,9 +46,9 @@
 	// and announcing what it does NOT have first made the card contradict itself.
 	const countParts = (tp: TopicSummary): string[] =>
 		[
-			tp.book_count && `${tp.book_count} ${i18n.tn(tp.book_count, 'common.bookOne', 'common.bookMany')}`,
+			tp.book_count && i18n.count(tp.book_count, 'common.bookOne', 'common.bookMany'),
 			tp.sermon_count &&
-				`${tp.sermon_count} ${i18n.tn(tp.sermon_count, 'common.sermonOne', 'common.sermonMany')}`
+				i18n.count(tp.sermon_count, 'common.sermonOne', 'common.sermonMany')
 		].filter((p): p is string => !!p);
 
 	// schema.org ItemList of the topical shelves — an ordered roster for
@@ -69,16 +69,25 @@
 	// correctly omitted them — two contradictory claims, with the wrong one on
 	// the site's most-crawled pages.
 	const hreflang = hreflangAll('/topics');
+	// Home › Topics, as JSON-LD: the shelf's head stays plain (design review #4),
+	// so the trail is for the result snippet, where Google shows it in place of
+	// the bare URL.
+	const crumbsLd = $derived(
+		breadcrumbLd([
+			{ name: t('common.home'), href: localizeHref('/') },
+			{ name: t('topics.title'), href: localizeHref('/topics') }
+		])
+	);
 	const canonical = `${SITE_URL}${localizeHref('/topics')}`;
 </script>
 
 <Seo
-	title={`${t('topics.title')} — Ochorus`}
+	title={`${t('topics.metaTitle')} — Ochorus`}
 	description={t('topics.tagline')}
 	{canonical}
 	{hreflang}
 	ogImage={`${SITE_URL}/og/topics.png`}
-	structuredData={topics.length ? [topicsLd] : []}
+	structuredData={topics.length ? [topicsLd, crumbsLd] : [crumbsLd]}
 />
 
 <div class="page-col px-5 py-10">
@@ -88,8 +97,7 @@
 		meta={topics.length ? topicCounts : undefined}
 	/>
 	{#snippet topicCounts()}
-		{topics.length}
-		{i18n.tn(topics.length, 'common.topicOne', 'common.topicMany')}
+		{i18n.count(topics.length, 'common.topicOne', 'common.topicMany')}
 	{/snippet}
 
 	{#if loadError}

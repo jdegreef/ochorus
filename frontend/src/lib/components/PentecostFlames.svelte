@@ -3,6 +3,7 @@
 	import { watchToday } from '$lib/today';
 	import { FLAME_PATH } from '$lib/flamePath';
 	import { feastDay } from '$lib/liturgical';
+	import { churchCalendar } from '$lib/churchCalendar.svelte';
 
 	/**
 	 * Whit Sunday: three small tongues of fire over the header's logo ("there
@@ -17,7 +18,9 @@
 	 * the flames flicker up once and then burn still.
 	 */
 	let on = $state(false);
-	onMount(() => watchToday((now) => (on = feastDay(now) === 'pentecost')));
+	onMount(() =>
+		watchToday((now) => (on = feastDay(now, churchCalendar.tradition) === 'pentecost'))
+	);
 </script>
 
 {#if on}

@@ -48,7 +48,8 @@ import {
 	sharp,
 	text,
 	wordmark,
-	UPRIGHT
+	UPRIGHT,
+	placeCount
 } from './card-kit.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -61,7 +62,7 @@ const LOCALES = JSON.parse(
 const RTL = new Set(['ar']);
 /** Locales whose "Read …" line carries its own quotation marks; the rest
  *  italicise the title instead. */
-const MARKED = new Set(['ar', 'hi', 'uk', 'am', 'ru']);
+const MARKED = new Set(['ar', 'hi', 'uk', 'am', 'ru', 'zh']);
 
 // The arch the portrait sits in, and the column beside it.
 const ARCH = { w: 330, h: 430, top: 72, edge: 72 };
@@ -154,7 +155,7 @@ const lifespan = (a, born) =>
  *  same size, so Arabic takes a step more. */
 const lineSize = (locale, quoting) => (quoting ? 29 : locale === 'ar' ? 40 : 34);
 
-const count = (n, one, many) => (n ? `${n} ${n === 1 ? one : many}` : '');
+const count = (n, one, many) => (n ? placeCount(n === 1 ? one : many, n) : '');
 
 async function draw(locale, author, own, msg, quote, portraitFile) {
 	const { base, ax, col, rtl } = await ground(locale, msg.author_share_footer);

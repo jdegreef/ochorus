@@ -1,0 +1,108 @@
+{
+ "kind": "sermon",
+ "slug": "pauls-first-prayer",
+ "language": "uk",
+ "job_issue": 8549,
+ "references": [
+  {
+   "reference": "Acts 9:11",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Acts 9:4",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Acts 9:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Isaiah 65:24",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Luke 10:21",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Luke 15:10",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Isaiah 53:1",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Matthew 3:9",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Luke 18:11-12",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 9:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ephesians 1:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 49:4b",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Isaiah 66:8",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ephesians 2:12",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 7:11b",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Luke 16:24",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ezekiel 33:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 145:8a",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Hosea 14:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 115:1",
+   "status": "self_rendered"
+  }
+ ]
+}

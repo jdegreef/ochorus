@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "smith-wigglesworth",
+ "language": "lg",
+ "job_issue": 8682,
+ "references": [
+  {
+   "reference": "Luke 8:50",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  }
+ ]
+}
