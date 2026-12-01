@@ -645,10 +645,10 @@ services:
       # group's banner says which day it is, so the one code means "today"
       # all year. Printed, so the link must never change.
       - type: redirect
-        source: /canvas
+        source: /new-testament-in-a-year
         destination: /plans/new-testament-gospels-woven/?together=2027-01-04&days=weekdays
       - type: redirect
-        source: /canvas/
+        source: /new-testament-in-a-year/
         destination: /plans/new-testament-gospels-woven/?together=2027-01-04&days=weekdays
       # A book retired as a duplicate of the work it paraphrased
       # (corrections.RETIRED_BOOKS). Only the book page: its chapter URLs and
