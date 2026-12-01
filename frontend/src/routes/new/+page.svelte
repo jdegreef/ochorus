@@ -10,10 +10,18 @@
 	import QandA from '$lib/components/QandA.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import SermonCard from '$lib/components/SermonCard.svelte';
+	import WordCards from '$lib/components/WordCards.svelte';
 	import { track } from '$lib/analytics';
 	import NewFaithSteps from '$lib/components/NewFaithSteps.svelte';
-	import { BIBLE_PATH, BIBLE_STORY_PATH, bibleChapterOrder, bibleIn } from '$lib/bible';
+	import {
+		BIBLE_PATH,
+		BIBLE_STORY_PATH,
+		bibleChapterOrder,
+		bibleIn,
+		passageHref
+	} from '$lib/bible';
 	import { BIBLE_STEP } from '$lib/newFaithSteps';
+	import { HOLD_VERSES } from '$lib/newFaithVerses';
 	import { SITE_URL } from '$lib/config';
 	import { FOR_LOCALES, forPath } from '$lib/forLinks';
 	import { localizeHref } from '$lib/href';
@@ -329,9 +337,37 @@
 					</div>
 				{/each}
 			</dl>
+			{#if c.cards}
+				<WordCards {words} copy={c.cards} onaction={report} />
+			{/if}
 			<p class="mt-4 text-small">
 				<a href={localizeHref('/glossary/')}>{c.wordsMore} <Arrow /></a>
 			</p>
+		</section>
+	{/if}
+
+	{#if c.verses}
+		{@const vc = c.verses}
+		<section class="mt-14" aria-labelledby="nf-verses">
+			<h2 id="nf-verses" class="text-h2">{vc.heading}</h2>
+			<p class="mt-2 max-w-prose text-body text-muted">{vc.note}</p>
+			<ol class="verses mt-6">
+				{#each HOLD_VERSES as v (v.reference)}
+					{@const href = passageHref(v)}
+					<li class="rounded-card border border-border bg-surface p-4">
+						<blockquote class="font-display text-body">{v.text}</blockquote>
+						<p class="mt-2 text-small font-semibold">
+							{#if href}
+								<a href={localizeHref(href)} onclick={() => report('verse-open')}>{v.reference}</a>
+							{:else}
+								{v.reference}
+							{/if}
+							<span class="font-normal text-muted">· {vc.version}</span>
+						</p>
+						<p class="mt-1 text-small text-muted">{v.why}</p>
+					</li>
+				{/each}
+			</ol>
 		</section>
 	{/if}
 
@@ -482,6 +518,17 @@
 		.hero {
 			grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
 			gap: 3rem;
+		}
+	}
+	.verses {
+		display: grid;
+		gap: 1rem;
+		list-style: none;
+		padding: 0;
+	}
+	@media (min-width: 768px) {
+		.verses {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
 		}
 	}
 	.give {

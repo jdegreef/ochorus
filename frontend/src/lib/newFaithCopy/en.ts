@@ -67,7 +67,7 @@ const copy: NewFaithCopy = {
 			book: ['Open Chapter 1 of your first book', 'This ticks itself when you start reading'],
 			pray: ['Pray, in your own words', 'Thank God, and tell Him what is on your heart'],
 			bible: ['Read John 1 in the Bible', 'Who Jesus is, from the start of John’s Gospel'],
-			word: ['Learn one of the ten words', 'They’re further down this page'],
+			word: ['Learn one of the ten words', 'Mark one you know on the flashcards below'],
 			tell: [
 				'Tell one person you believe',
 				'A friend, someone in your family, or the person who sent you this page'
@@ -100,6 +100,22 @@ const copy: NewFaithCopy = {
 	wordsNote:
 		'Christians use some words you may not have heard before. Here are the ten that matter most, each in one plain sentence.',
 	wordsMore: 'All the words, explained',
+	cards: {
+		open: 'Practise them as flashcards',
+		label: 'Flashcards',
+		card: 'Card %n% of %m%',
+		known: '%n% of %m% known',
+		tap: 'Tap to see what it means',
+		know: 'I know this one',
+		knew: 'Known',
+		back: 'Back',
+		next: 'Next'
+	},
+	verses: {
+		heading: 'Ten verses to hold on to',
+		note: 'On a day you feel far from God, read these. They say what is true of you now, whatever you feel.',
+		version: 'OWB'
+	},
 	dailyHeading: 'Ten minutes a day',
 	dailyNote: 'Three small habits that carry a new Christian a long way.',
 	daily: {

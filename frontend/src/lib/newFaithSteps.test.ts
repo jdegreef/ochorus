@@ -1,11 +1,19 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { READING_DATA_KEYS } from './reading-schema';
-import { BIBLE_STEP, STEPS_KEY, newFaithSteps, stepTicks, type StepFacts } from './newFaithSteps';
+import {
+	BIBLE_STEP,
+	STEPS_KEY,
+	WORDS_KEY,
+	newFaithSteps,
+	stepTicks,
+	type StepFacts
+} from './newFaithSteps';
 
 const facts = (over: Partial<StepFacts> = {}): StepFacts => ({
 	hasPlan: true,
 	hasBible: true,
 	hasWords: true,
+	wordsKnown: 0,
 	planDaysDone: 0,
 	firstBook: 'the-way-to-god',
 	opened: () => false,
@@ -37,11 +45,17 @@ describe('newFaithSteps', () => {
 
 	it('ticks reading steps from what the reader did, and keeps them ticked', () => {
 		const steps = newFaithSteps(
-			facts({ planDaysDone: 1, opened: (slug) => slug === BIBLE_STEP, ticked: ['pray'] })
+			facts({
+				planDaysDone: 1,
+				wordsKnown: 2,
+				opened: (slug) => slug === BIBLE_STEP,
+				ticked: ['pray']
+			})
 		);
 		const by = Object.fromEntries(steps.map((s) => [s.key, s]));
 		expect(by.plan).toMatchObject({ done: true, auto: true });
 		expect(by.bible).toMatchObject({ done: true, auto: true });
+		expect(by.word).toMatchObject({ done: true, auto: true });
 		expect(by.book).toMatchObject({ done: false, auto: false });
 		expect(by.pray).toMatchObject({ done: true, auto: false });
 	});
@@ -64,6 +78,7 @@ describe('stepTicks', () => {
 
 	it('are wiped on sign-out with the rest of the reader’s data', () => {
 		expect(READING_DATA_KEYS).toContain(STEPS_KEY);
+		expect(READING_DATA_KEYS).toContain(WORDS_KEY);
 	});
 
 	it('survive a corrupt value', () => {

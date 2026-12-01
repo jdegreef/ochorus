@@ -1,5 +1,5 @@
 import { DeviceSet } from './deviceSet.svelte';
-import { NEW_FAITH_STEPS_KEY } from './reading-schema';
+import { NEW_FAITH_STEPS_KEY, NEW_FAITH_WORDS_KEY } from './reading-schema';
 
 /**
  * New to the Faith's "Your first seven days" (/new/, $lib/newFaith): a short
@@ -36,6 +36,8 @@ export interface StepFacts {
 	hasBible: boolean;
 	/** The page shows the ten words (English only, like the glossary). */
 	hasWords: boolean;
+	/** How many of the ten words the reader has marked known (WordCards). */
+	wordsKnown: number;
 	/** Days of that plan the reader has marked done. */
 	planDaysDone: number;
 	/** The first book's slug, when the language has one. */
@@ -54,10 +56,15 @@ export function newFaithSteps(f: StepFacts): Step[] {
 	if (f.firstBook) steps.push(step('book', f.opened(f.firstBook)));
 	steps.push(step('pray'));
 	if (f.hasBible) steps.push(step('bible', f.opened(BIBLE_STEP)));
-	if (f.hasWords) steps.push(step('word'));
+	if (f.hasWords) steps.push(step('word', f.wordsKnown > 0));
 	steps.push(step('tell'), step('church'));
 	return steps;
 }
 
 /** The reader's own ticks, on this device. */
 export const stepTicks = new DeviceSet(STEPS_KEY);
+
+/** The ten words the reader has marked "I know this one" on the flashcards
+ *  (WordCards); marking one ticks the "word" step on the same page. */
+export const WORDS_KEY = NEW_FAITH_WORDS_KEY;
+export const knownWords = new DeviceSet(WORDS_KEY);

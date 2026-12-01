@@ -62,9 +62,11 @@ export const RESUME_BOOKS_KEY = 'ochorus:resume-books';
 // Device-local, never synced, like the pace — but it says what someone has
 // played and guessed, so it is wiped on sign-out with the rest.
 export const QUOTE_GAME_KEY = 'ochorus:whose-words';
-// New to the Faith's first-week ticks ($lib/newFaithSteps). Device-local,
-// never synced, but it says what someone has done, so wiped on sign-out too.
+// New to the Faith's first-week ticks and the words it has learned
+// ($lib/newFaithSteps). Device-local, never synced, but they say what someone
+// has done, so wiped on sign-out too.
 export const NEW_FAITH_STEPS_KEY = 'ochorus:new-faith-steps';
+export const NEW_FAITH_WORDS_KEY = 'ochorus:new-faith-words';
 // Legacy device-local sermon stores, folded into MARKS_KEY / ANCHOR_KEY under
 // `sermon:`-prefixed keys when sermons joined the synced reading layer
 // (roadmap #10). Kept only so the one-time migrations and the sign-out wipe
@@ -109,6 +111,7 @@ export const READING_DATA_KEYS = [
 	RESUME_BOOKS_KEY,
 	QUOTE_GAME_KEY,
 	NEW_FAITH_STEPS_KEY,
+	NEW_FAITH_WORDS_KEY,
 	LEGACY_SERMON_MARKS_KEY,
 	LEGACY_SERMON_ANCHOR_KEY,
 	SYNC_OWED_KEY

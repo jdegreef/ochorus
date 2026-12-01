@@ -34,10 +34,16 @@ describe('the copy files', () => {
 	it('load for each language and are complete', async () => {
 		const en = await loadCopy('en');
 		expect(en).not.toBeNull();
-		const keys = Object.keys(en!).sort();
+		// `cards` and `verses` are English's alone (their content is English).
+		const OPTIONAL = ['cards', 'verses'];
+		const required = (c: object) =>
+			Object.keys(c)
+				.filter((k) => !OPTIONAL.includes(k))
+				.sort();
+		const keys = required(en!);
 		for (const l of NEW_FAITH_LOCALES) {
 			const c = await loadCopy(l);
-			expect(Object.keys(c!).sort(), l).toEqual(keys);
+			expect(required(c!), l).toEqual(keys);
 			expect(c!.letter.length, l).toBeGreaterThan(1);
 			expect(c!.questions.length, l).toBeGreaterThanOrEqual(2);
 			expect(c!.rungs, l).toHaveLength(3);
