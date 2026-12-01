@@ -18,6 +18,7 @@ const SLASHED_INDEXES = new Set([
 	'gift',
 	'glossary',
 	'new',
+	'new-testament-in-a-year',
 	'open-word-bible',
 	'originals',
 	'quotes',

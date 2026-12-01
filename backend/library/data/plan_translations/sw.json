@@ -303,6 +303,13 @@
       "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible, build_owb_book --language sw): nukuu za Zaburi 1:1 na 150:6 ni maneno ya owb-sw."
     ]
   },
+  "new-testament-gospels-woven": {
+    "title": "Agano Jipya kwa Mwaka Mmoja, Injili Zikienea Mwaka Mzima",
+    "description": "Agano Jipya lote katika Open Word Bible, sura moja kwa siku: sura zote 260, hivyo siku tano kwa wiki zinajaza mwaka mzima na kuacha mwisho wa wiki kwa kufidia siku zilizopita. Badala ya kusoma Injili nne kwanza, kila moja inafungua sehemu ya mwaka na nyaraka zinaifuata: Mathayo, kisha kuanzia Matendo hadi 2 Wakorintho; Marko, kisha kuanzia Wagalatia hadi Wakolosai; Luka, kisha kuanzia 1 Wathesalonike hadi Filemoni; Yohana, kisha kuanzia Waebrania hadi Ufunuo. Takriban dakika tano kwa siku, na maisha ya Yesu hayako mbali zaidi ya miezi michache.",
+    "note": [
+      "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible): majina ya vitabu kama matoleo ya owb-sw yanavyoyaita. AI-drafted; awaiting native review."
+    ]
+  },
   "twelve-days-of-christmas": {
     "title": "Siku Kumi na Mbili za Krismasi",
     "description": "Siku kumi na mbili, kuanzia siku ya Krismasi hadi mkesha wa Epifania, pamoja na Athanasius, ukisoma kitabu kizima cha Kuhusu Kufanyika Mwili sehemu chache kila siku: kwa nini Neno aliuumba ulimwengu, jinsi tulivyoanguka katika mauti, kwa nini Mungu mwenyewe alipaswa kuja, msalaba na kaburi tupu, yale manabii waliyotabiri, na jibu kwa wanaodhihaki. Anza tarehe 25 Desemba. Takriban dakika kumi kwa siku."
