@@ -192,9 +192,11 @@ def split_psalm_title(text: str, language: str = "en") -> tuple[str, str]:
     end = 0
     while m := LANGUAGES[language].psalm_title.match(text, end):
         end = m.end()
-    return " ".join(text[:end].split()), text[end:]
+    return LANGUAGES[language].tidy(" ".join(text[:end].split())), text[end:]
 
 _SPAN = re.compile(r"\{\{([a-z_]+):([^{}]*)\}\}")
+#: A space with no Latin letter or digit beside it (see `Language.unspaced`).
+_UNSPACED_JOIN = re.compile(r"(?<![A-Za-z0-9]) (?![A-Za-z0-9])")
 _VERSE = re.compile(r"\\v (\d+) ?")
 _LINE = re.compile(r" ?\\q ?")
 _EMBED = re.compile(r"\{\{OWB:([A-Z0-9]+\.\d+\.\d+\.s\d+)\}\}")
@@ -245,9 +247,10 @@ def plain(text: str, lines: bool = False, language: str = "en") -> str:
     """A rendering with every setting at its default. Its poetry lines run
     together, or with `lines` are kept apart by a newline."""
     text = _SPAN.sub(lambda m: choose(m, language), text)
+    tidy = LANGUAGES[language].tidy
     if not lines:
-        return curl_singles(" ".join(_LINE.sub(" ", text).split()))
-    return "\n".join(curl_singles(" ".join(line.split())) for line in _LINE.split(text))
+        return tidy(curl_singles(" ".join(_LINE.sub(" ", text).split())))
+    return "\n".join(tidy(curl_singles(" ".join(line.split()))) for line in _LINE.split(text))
 
 
 def heading_text(heading: str, language: str = "en") -> str:
@@ -291,6 +294,19 @@ class Language:
     defaults: dict = field(default_factory=dict)
     #: Whether the language quotes « » outside (`quote_marks.convert`).
     outer_guillemets: bool = False
+    #: Written without spaces between words (Chinese): sentences and verses
+    #: join bare, and OWB's layout space around a poetry break is dropped
+    #: wherever no Latin letter or digit stands beside it — the rule the
+    #: bundled popover text follows (`scripts/build_owb_bible.py`).
+    unspaced: bool = False
+
+    @property
+    def space(self) -> str:
+        """What stands between two sentences or verses run together."""
+        return "" if self.unspaced else " "
+
+    def tidy(self, text: str) -> str:
+        return _UNSPACED_JOIN.sub("", text) if self.unspaced else text
 
 
 LANGUAGES = {
@@ -462,6 +478,31 @@ LANGUAGES = {
         defaults={"deity_pronoun": 1},
         outer_guillemets=True,
     ),
+    # OWB's own Chinese notes (`i18n/zh.json` disputed_note, disputed_note_mark),
+    # with the book left to {ref}. The deity pronoun stays at OWB's first
+    # option, 他/你: OWB-zh sets some pronouns for God outside that setting, so
+    # 祂/祢 would switch forms mid-verse (as `scripts/build_owb_bible.py` says).
+    "zh": Language(
+        introduction="导言",
+        conclusion="结语",
+        attribution=(
+            "经文出自 Open Word Bible（{site}），简体中文，“均衡”级别，"
+            "commit {commit}：以 CC0 1.0 贡献给公共领域。导言和结语由 Ochorus 撰写。"
+        ),
+        disputed_note="最早的抄本没有{ref}。大多数圣经都像这里一样印出这段，并用括号隔开。",
+        own_notes={"MRK.16.8.s2": (
+            "马可福音最早的抄本到16:8结束。后面的两个结尾，一个短的和16:9–20较长的"
+            "一个，是后来加上的。大多数圣经都像这里一样印出它们，并用括号隔开。"
+        )},
+        # "交给指挥。", "大卫的诗。", "大卫的。", "一首诗。", "上行之诗。",
+        # "按“不要毁坏”的曲调。", "用弦乐器。": one sentence each, ending in 。.
+        psalm_title=re.compile(
+            r"(?:交给指挥|用(?:弦乐器|笛)|作记念用|给耶杜顿|按[^。！？\n]*"
+            r"|[^。！？\n，“”]{0,12}(?:诗|歌|祷告|马斯基勒|米克坦|示迦约)"
+            r"|[^。！？\n，“”]{1,10}的)(?:，[^。！？\n]*)?。[ \n]*"
+        ),
+        unspaced=True,
+    ),
 }
 
 
@@ -630,7 +671,7 @@ class Source:
             whole = sorted(s for s in sources if s != main and spread[s] == {english})
             parts = [self.summaries[s] for s in sorted([main, *whole]) if s in self.summaries]
             if parts:
-                out[english] = " ".join(parts)
+                out[english] = LANGUAGES[self.language].space.join(parts)
         return out
 
     def _words(self, chapter: int) -> list[dict]:
@@ -675,6 +716,7 @@ class Source:
         para: list[tuple[str, bool]] | None = None
         in_disputed = False
         every_line = self.code in VERSE
+        space = LANGUAGES[self.language].space
 
         title: list[str] = []
         #: English (chapter, verse)s already numbered — see `verse_number`.
@@ -687,13 +729,13 @@ class Source:
             if para:
                 parts = [para[0][0]]
                 for (_, before), (text, line) in zip(para, para[1:], strict=False):
-                    parts += ["<br>" if every_line or before or line else " ", text]
+                    parts += ["<br>" if every_line or before or line else space, text]
                 out.append("<p>" + "".join(parts) + "</p>")
             para = None
 
         def close_title():
             if title:
-                out.append("<p><em>" + " ".join(title) + "</em></p>")
+                out.append("<p><em>" + space.join(title) + "</em></p>")
                 title.clear()
 
         # A psalm whose title shares its first verse (see PSALM_TITLE).
@@ -809,7 +851,9 @@ class Source:
 
         def text(m: re.Match) -> str:
             return escape(
-                " ".join(t for _, t in verses_of(self.sentence(m[1]), language=self.language)),
+                LANGUAGES[self.language].space.join(
+                    t for _, t in verses_of(self.sentence(m[1]), language=self.language)
+                ),
                 quote=False,
             )
 

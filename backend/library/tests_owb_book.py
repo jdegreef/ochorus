@@ -245,6 +245,49 @@ class SpanishEditionTests(SimpleTestCase):
             Source(fake.root, "PSA", "xx")
 
 
+class ChineseEditionTests(SimpleTestCase):
+    """`--language zh`: written without spaces, so nothing joins with one."""
+
+    def source(self, code: str, records: list[dict], name: str) -> Source:
+        for r in records:
+            r["renderings"]["zh"] = {"B": r["renderings"].pop("en")["B"]}
+        chapter = records[0]["refs"][0].split(".")[1]
+        fake = FakeCheckout({code: {chapter: records}}, {})
+        self.addCleanup(fake.close)
+        (fake.root / "data" / "books.json").write_text(
+            json.dumps({"books": {code: {"en": code, "zh": name}}})
+        )
+        return Source(fake.root, code, "zh")
+
+    def test_sentences_and_verses_run_on_with_no_space(self):
+        source = self.source("MRK", [
+            record("MRK.4.39.s1", ["MRK.4.39"], "耶稣醒来。"),
+            record("MRK.4.40.s1", ["MRK.4.40"], "风停了。"),
+            record("MRK.4.41.s1", ["MRK.4.41"], "他问他们。"),
+        ], "马可福音")
+        self.assertEqual(
+            layout(source, 4, source.chapters()[4]), "<p>耶稣醒来。风停了。他问他们。</p>"
+        )
+
+    def test_a_poetry_break_drops_its_layout_space_and_the_title_is_peeled(self):
+        source = self.source("PSA", [record(
+            "PSA.23.1.s1", ["PSA.23.1"],
+            "大卫的诗。 \\q 牧养我的，是{{divine_name:上主|雅威}}； \\q 我永远不会有缺乏。",
+        )], "诗篇")
+        self.assertEqual(
+            layout(source, 23, source.chapters()[23]),
+            "<p><em>大卫的诗。</em></p><p>牧养我的，是上主；<br>我永远不会有缺乏。</p>",
+        )
+
+    def test_a_space_beside_latin_letters_is_kept(self):
+        source = self.source("MRK", [
+            record("MRK.1.1.s1", ["MRK.1.1"], "这是 Open Word Bible 的译文。"),
+        ], "马可福音")
+        self.assertEqual(
+            layout(source, 1, source.chapters()[1]), "<p>这是 Open Word Bible 的译文。</p>"
+        )
+
+
 class NewTestamentTests(SimpleTestCase):
     def test_revelation_12_18_opens_english_chapter_13(self):
         """OWB's hand-kept New Testament table: SBLGNT 12:18 is English 13:1."""

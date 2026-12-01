@@ -184,11 +184,7 @@ export const SCRIPT_FACE: Record<string, string> = {
 const CARD_ONLY_SCRIPT: Record<string, string> = {
 	Ethi: 'ethiopic',
 	Kore: 'korean',
-	Jpan: 'japanese',
-	// Until covers carry a Chinese correction (`coverStyles.COVER_SCRIPTS`),
-	// which lands with the first Chinese book: a cover-type.css change redraws
-	// every share twin, so it rides with the twins that need it.
-	Hans: 'chinese'
+	Jpan: 'japanese'
 };
 
 /** The script a card in this language is set for; null for Latin. */
