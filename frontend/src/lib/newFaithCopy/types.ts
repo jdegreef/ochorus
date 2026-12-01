@@ -59,11 +59,11 @@ export interface NewFaithCopy {
 		free: string;
 	};
 
-	/** "Your first seven days" ($lib/newFaithSteps). `count` holds `%n%` (done)
-	 *  and `%m%` (all); each item is [title, hint]. */
 	/** "Send a first book, with a note from you": the gift sheet ($lib/gift)
 	 *  over the page's books. */
 	gift: { heading: string; body: string; button: string; choose: string };
+	/** "Your first seven days" ($lib/newFaithSteps). `count` holds `%n%` (done)
+	 *  and `%m%` (all); each item is [title, hint]. */
 	steps: {
 		heading: string;
 		note: string;

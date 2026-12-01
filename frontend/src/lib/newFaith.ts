@@ -14,15 +14,10 @@ import {
 import type { NewFaithCopy } from './newFaithCopy/types';
 import { readingMinutes } from './reading';
 
-import { LADDER } from './newFaithLocales';
+import { LADDER } from './newFaithReturn';
 
-export {
-	LADDER,
-	NEW_FAITH_LOCALES,
-	NEW_FAITH_PATH,
-	isFirstBook,
-	newFaithIn
-} from './newFaithLocales';
+export { NEW_FAITH_LOCALES, NEW_FAITH_PATH, newFaithIn } from './newFaithLocales';
+export { LADDER, isFirstBook } from './newFaithReturn';
 export type { NewFaithCopy } from './newFaithCopy/types';
 
 /**
