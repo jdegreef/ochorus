@@ -39,7 +39,15 @@ export const COVER_LAYOUT_IDS = [
 	'diagonal', // a slanted paper panel over the painting
 	'duotone', // the painting reprinted pale, in the book's colour
 	'wash', // the painting full bleed, fading to paper behind the title
-	'rail' // a paper rail up the left edge, the title running up it
+	'rail', // a paper rail up the left edge, the title running up it
+	// The Originals series' own art directions (2026-12, picked by the founder
+	// from mockups): each ground is drawn for its type, so the type sits at
+	// fixed places on it, in the series' face. Keyed by book in BOOK_LAYOUT.
+	'storybook', // Tell Me the Story: a cut-paper window in a cream page
+	'riso', // Anchored: a two-ink risograph poster
+	'linocut', // They Were Young: a block print, black and one colour
+	'fantasy', // The Lamplighters of Gloamhaven: a painted novel cover
+	'poster' // Brave for God: a 1930s travel poster
 ] as const;
 
 export type CoverLayoutId = (typeof COVER_LAYOUT_IDS)[number];
@@ -301,7 +309,36 @@ export const BOOK_LAYOUT: Record<string, CoverLayout | null> = {
 	'the-person-and-work-of-the-holy-spirit': null,
 	// Drawn storybook ground (2026-10-30, curated_art.ORIGINAL_GROUND): framed,
 	// not Spurgeon's band.
-	'talks-to-the-farmer-children': null
+	'talks-to-the-farmer-children': null,
+	// The Originals series looks (see COVER_LAYOUT_IDS). The hue is a SLOT, not
+	// a colour here: each layout gives its volumes their own inks per hue in
+	// cover-type.css, so a series can tell its books apart by colour.
+	'tell-me-the-story-1': { layout: 'storybook', hue: 'oxblood' },
+	'tell-me-the-story-2': { layout: 'storybook', hue: 'navy' },
+	'tell-me-the-story-3': { layout: 'storybook', hue: 'mauve' },
+	'tell-me-the-story-4': { layout: 'storybook', hue: 'indigo' },
+	'tell-me-the-story-5': { layout: 'storybook', hue: 'teal' },
+	'tell-me-the-story-6': { layout: 'storybook', hue: 'slate' },
+	'tell-me-the-story-7': { layout: 'storybook', hue: 'rust' },
+	'tell-me-the-story-8': { layout: 'storybook', hue: 'ochre' },
+	'tell-me-the-story-9': { layout: 'storybook', hue: 'sage' },
+	'anchored-1': { layout: 'riso', hue: 'teal' },
+	'anchored-2': { layout: 'riso', hue: 'navy' },
+	'they-were-young-1': { layout: 'linocut', hue: 'rust' },
+	'they-were-young-2': { layout: 'linocut', hue: 'navy' },
+	'they-were-young-3': { layout: 'linocut', hue: 'indigo' },
+	'they-were-young-4': { layout: 'linocut', hue: 'ochre' },
+	// Morning Comes is the one daylit book: its slot sets dark ink.
+	'fire-against-the-dark': { layout: 'fantasy', hue: 'ochre' },
+	'the-black-stair': { layout: 'fantasy', hue: 'mauve' },
+	'the-glowstone-bargain': { layout: 'fantasy', hue: 'teal' },
+	'the-hill-of-cinders': { layout: 'fantasy', hue: 'rust' },
+	'the-midsummer-flame': { layout: 'fantasy', hue: 'sage' },
+	'morning-comes': { layout: 'fantasy', hue: 'slate' },
+	'brave-for-god': { layout: 'poster', hue: 'teal' },
+	'brave-for-god-2': { layout: 'poster', hue: 'sage' },
+	'brave-for-god-3': { layout: 'poster', hue: 'indigo' },
+	'brave-for-god-4': { layout: 'poster', hue: 'slate' }
 };
 
 /**

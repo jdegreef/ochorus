@@ -1,6 +1,10 @@
 """The Originals series grounds of 2026-10-13: Real Questions 2-3, They Were Young
 3-4, Tell Me the Story 1-7 and The Big Story.
 
+They Were Young and Tell Me the Story were redrawn in 2026-12 (one art direction
+per series, `series_covers/`); their entries here no longer match the committed
+grounds and are kept only as history. Real Questions and The Big Story still do.
+
 Kept so a later volume can match its series exactly (Book 1 of Real Questions and
 They Were Young had no committed source and had to be re-measured from pixels).
 Each ground is an inline SVG rendered by headless Chrome at 2x and downscaled;
