@@ -30,7 +30,7 @@
 		/** The link the message ends with, which the code and the insert carry. */
 		link: string;
 		flyer: Flyer;
-		chrome: Pick<ForChrome, 'qr' | 'flyer'>;
+		chrome: { qr: ForChrome['qr']; flyer: Pick<ForChrome['flyer'], 'print'> };
 		/** Reports what the leader did, for the page's analytics. */
 		onaction?: (action: string) => void;
 	} = $props();

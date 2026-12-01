@@ -88,6 +88,10 @@ describe('scripts and direction', () => {
 		expect(textScripts('ማርያም')).toEqual(['ethiopic']);
 		expect(textScripts('김민지')).toEqual(['korean']);
 		expect(textScripts('山田はなこ')).toEqual(['japanese']);
+		// Han alone: Chinese on a Chinese page, Japanese elsewhere.
+		expect(textScripts('王明', 'zh')).toEqual(['chinese']);
+		expect(textScripts('王明')).toEqual(['japanese']);
+		expect(textScripts('山田はなこ', 'zh')).toEqual(['japanese']);
 		expect(textScripts('प्रिया')).toEqual(['devanagari']);
 	});
 	it('reads RTL from the first strong letter', () => {

@@ -159,10 +159,10 @@
 	const worksBits = $derived(
 		[
 			author.books.length
-				? `${author.books.length} ${i18n.tn(author.books.length, 'common.bookOne', 'common.bookMany')}`
+				? i18n.count(author.books.length, 'common.bookOne', 'common.bookMany')
 				: '',
 			author.sermons.length
-				? `${author.sermons.length} ${i18n.tn(author.sermons.length, 'common.sermonOne', 'common.sermonMany')}`
+				? i18n.count(author.sermons.length, 'common.sermonOne', 'common.sermonMany')
 				: ''
 		].filter(Boolean)
 	);
@@ -632,14 +632,14 @@
 					<a class="start-item start-link" href={localizeHref(`/plans/${authorPlan.slug}`)}>
 						<span class="text-small text-muted">{t('search.typePlan')}</span>
 						<span class="start-title" dir="auto">{authorPlan.title}</span>
-						<span class="text-small text-muted">{authorPlan.day_count} {t('plans.days')} <Arrow /></span>
+						<span class="start-meta text-small text-muted">{i18n.unit('plans.days', authorPlan.day_count)} <Arrow /></span>
 					</a>
 				{/if}
 				{#if startSermon}
 					<a class="start-item start-link" href={localizeHref(`/sermons/${startSermon.slug}`)}>
 						<span class="text-small text-muted">{t('search.typeSermon')}</span>
 						<span class="start-title" dir="auto">{startSermon.title}</span>
-						<span class="text-small text-muted">{readingTime(startSermon.word_count)} <Arrow /></span>
+						<span class="start-meta text-small text-muted">{readingTime(startSermon.word_count)} <Arrow /></span>
 					</a>
 				{/if}
 			</div>
@@ -1022,7 +1022,7 @@
      claiming "N min left" while scrolling those would be measuring the wrong
      thing. <Reader> supplies `frac` for the prose alone. -->
 {#if !readerUi.focus && !bioFolded && listen.status === 'idle' && frac > 0.01 && frac < 0.99}
-	<div class="min-left" aria-hidden="true">{minutesLeft} {t('sermon.minLeft')}</div>
+	<div class="min-left" aria-hidden="true">{i18n.unit('sermon.minLeft', minutesLeft)}</div>
 {/if}
 
 <!-- Bookmark the spot: floats, because this page's header scrolls away. -->
@@ -1305,6 +1305,9 @@
 		.start-book {
 			flex-grow: 1.6;
 		}
+		.start-meta {
+			min-height: 2.75rem;
+		}
 		.start-item + .start-item {
 			border-block-start: 0;
 			border-inline-start: 1px solid var(--border);
@@ -1320,6 +1323,19 @@
 	   widest of a row across the page column. */
 	.start-book .btn {
 		max-width: 22rem;
+	}
+	/* The plan's and the sermon's last line sits on the read button's line,
+	   at its height, so the three cells close on one baseline instead of the
+	   book's button hanging below two short links (beauty review #34). */
+	.start-meta {
+		display: flex;
+		align-items: center;
+		gap: 0.35rem;
+		margin-top: auto;
+	}
+	.start-link:hover .start-meta,
+	.start-link:focus-visible .start-meta {
+		color: var(--accent);
 	}
 	.start-title {
 		margin-top: 0.15rem;

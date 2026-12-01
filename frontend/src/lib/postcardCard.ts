@@ -61,7 +61,7 @@ export interface PostcardOptions {
  * Amiri or Tiro rather than to the device.
  */
 export const POSTCARD_SERIF =
-  "'EB Garamond Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'PT Serif', Georgia, 'Times New Roman', serif";
+  "'EB Garamond Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'PT Serif', Georgia, 'Times New Roman', serif";
 
 /** Aged card stock: the ground, its darker edges, and the ink written on it. */
 const STOCK = "#efe3c7";

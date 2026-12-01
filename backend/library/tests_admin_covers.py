@@ -1,10 +1,11 @@
 """The cover-wall endpoint: every published edition, its tier and provenance."""
 
-from django.test import TestCase, override_settings
+from django.test import SimpleTestCase, TestCase, override_settings
 from rest_framework.test import APIClient
 
 from .admin_views.covers import cover_tier
-from .curated_art import CURATED, ORIGINAL_GROUND
+from .content_fixtures import book_editions
+from .curated_art import CURATED, ORIGINAL_GROUND, credit
 from .designed_covers import DERIVED_GROUND, DESIGNED
 from .models import Author, Book
 
@@ -67,3 +68,24 @@ class AdminCoversViewTests(TestCase):
     def test_requires_admin(self):
         res = self.client.get("/api/admin/covers/")
         self.assertIn(res.status_code, (401, 403))
+
+
+class EveryGroundIsAccountedForTests(SimpleTestCase):
+    """Every published edition wearing a ground has a known source, and a painting has a credit.
+
+    The book page's cover credit comes from ``curated_art.credit``. A ground
+    under ``/covers/art/`` that is in none of the tables would show the
+    painting and leave the credit line blank, and the cover wall would call it
+    "other". A derived or original ground needs no museum line: its picture
+    is the house's own (a crop of the designed cover, or our painting).
+    """
+
+    def test_no_published_edition_wears_an_unaccounted_ground(self):
+        bad = []
+        for _, slug, language, fields in book_editions():
+            if not fields.get("is_published", True):
+                continue
+            tier = cover_tier(slug, fields.get("cover_url") or "")
+            if tier == "other" or (tier == "painting" and credit(slug) is None):
+                bad.append(f"{slug}.{language} ({tier}): {fields.get('cover_url')}")
+        self.assertEqual(bad, [], "add each to curated_art (with its source) or the derived/original table")

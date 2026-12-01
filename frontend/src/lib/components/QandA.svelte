@@ -99,6 +99,24 @@
 		line-height: 1.7;
 		color: var(--muted);
 	}
+	/* The answer opens and closes smoothly where the browser can animate a
+	   <details> (::details-content + interpolate-size); elsewhere it snaps, as
+	   before. */
+	@media (prefers-reduced-motion: no-preference) {
+		.qa-item {
+			interpolate-size: allow-keywords;
+		}
+		.qa-item::details-content {
+			block-size: 0;
+			overflow: clip;
+			transition:
+				block-size var(--duration-fast) ease,
+				content-visibility var(--duration-fast) allow-discrete;
+		}
+		.qa-item[open]::details-content {
+			block-size: auto;
+		}
+	}
 	@media (prefers-reduced-motion: reduce) {
 		.qa-q :global(.qa-chevron) {
 			transition: none;

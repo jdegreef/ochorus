@@ -44,6 +44,11 @@ export function togetherFromQuery(params: URLSearchParams): Together | null {
 	return isGroupCode(group) ? { start, rule, group } : { start, rule };
 }
 
+/** Where ochorus.com/new-testament-in-a-year goes (routes/new-testament-in-a-year):
+ *  printed on a church's booklet, so this is a public contract like a plan's
+ *  day numbers — change the plan's slug or dates and the paper breaks. */
+export const PRINTED_PLAN_LINK = '/plans/new-testament-gospels-woven/?together=2027-01-04&days=weekdays';
+
 /** The query string that carries `t` (daily is the default, so it is left out). */
 export const togetherQuery = (t: Together): string =>
 	`?${START}=${t.start}` + (t.rule === 'daily' ? '' : `&${DAYS}=${t.rule}`) + (t.group ? `&${GROUP}=${t.group}` : '');

@@ -55,6 +55,13 @@ describe('markVerse', () => {
 		expect(markVerse(html)).toBe(html);
 	});
 
+	it('keeps a line with a colon in its stanza (the Apology to Pilgrim’s Progress)', () => {
+		// pilgrims-progress ch. 1, as the body reaches the reader.
+		const apology =
+			'<p>That I at all should make a little book </p> <p>In such a mode: nay, I had undertook </p> <p>To make another; which, when almost done, </p> <p>Before I was aware I this begun. </p> <p>And thus it was: I, writing of the way </p> <p>And race of saints in this our gospel-day, </p>';
+		expect(classes(markVerse(apology))).toEqual(['verse', 'verse', 'verse', 'verse', 'verse', 'verse stanza-end']);
+	});
+
 	it('needs three lines, and lines that touch', () => {
 		const two = '<p>Were the whole realm of nature mine,</p><p>That were a present far too small;</p>';
 		expect(markVerse(two)).toBe(two);

@@ -6,8 +6,9 @@ Introduction, twenty-seven chapters in five parts (Foundations, Walking with
 God, Becoming Like Christ, Living as God's People, Living for God's Purposes), a
 Conclusion, an appendix on unity in essentials and a glossary. Every chapter opens with a
 key Scripture, teaches from the Bible, tells the story of one man or woman of
-God in depth, and ends with "Questions for reflection" and "A step for this
-week".
+God in depth, and ends with "A step for this week"; its "Questions for
+reflection" are the answered ``NN.questions.json``, shown once as the reader's
+expandable list, not repeated in the body.
 
 Scripture is quoted from the Open Word Bible (OWB), Balanced level, with the
 reader setting that capitalises pronouns for God — the house style of the other
@@ -17,7 +18,9 @@ quoted verbatim from their books in the library.
 The prose is committed as Markdown under ``data/coram-deo/`` — one file per
 chapter, ``NN.md`` (00 the Introduction … 29 the appendix, 30 the glossary), each opening with its
 ``## Title``, in the closed Markdown subset of ``build_rooted.parse`` — with
-each chapter's answered questions beside it as ``NN.questions.json``.
+each chapter's answered questions beside it as ``NN.questions.json``, and every
+chapter's one-or-two-sentence "In this chapter" note, in order, in
+``summaries.json``.
 
 Fixture-driven: ``seed_books`` creates the book on the next deploy from
 ``fixtures/content/books/coram-deo.en.json``. Idempotent.
@@ -48,7 +51,7 @@ APPENDICES = 1
 #: The glossary after the appendix: plain-language help for a newcomer.
 GLOSSARY = 1
 #: How every chapter (and the Conclusion) ends; a chapter missing one is a broken page.
-REQUIRED = ("Questions for reflection", "A step for this week")
+REQUIRED = ("A step for this week",)
 
 ATTRIBUTION = (
     "© James DeGreef and Ochorus. An Ochorus Original, free to read and share. "
@@ -156,13 +159,22 @@ def manuscript() -> tuple[str, dict[str, list]]:
     questions: dict[str, list] = {}
     for order, f in enumerate(files, start=1):
         qa = json.loads(f.with_suffix(".questions.json").read_text())
-        if not (2 <= len(qa) <= 5) or any(
+        if not (3 <= len(qa) <= 7) or any(
             set(item) != {"question", "answer"} or not all(str(v).strip() for v in item.values())
             for item in qa
         ):
-            raise CommandError(f"{f.stem}.questions.json: 2–5 {{question, answer}} pairs, none blank.")
+            raise CommandError(f"{f.stem}.questions.json: 3–7 {{question, answer}} pairs, none blank.")
         questions[str(order)] = qa
     return "\n\n".join(f.read_text() for f in files), questions
+
+
+def summaries() -> list[str]:
+    """Every chapter's "In this chapter" summary, in reading order: plain text, none blank."""
+    notes = json.loads((DATA_DIR / SLUG / "summaries.json").read_text())
+    want = CHAPTERS + 2 + APPENDICES + GLOSSARY
+    if len(notes) != want or not all(isinstance(s, str) and s.strip() and "<" not in s for s in notes):
+        raise CommandError(f"summaries.json: {want} plain-text summaries, none blank.")
+    return notes
 
 
 def check_shape(chapters: list[tuple[str, str]]) -> None:
@@ -196,6 +208,7 @@ class Command(BaseCommand):
             raise CommandError(f"author {AUTHOR_SLUG!r} not found — seed authors.json first.") from exc
 
         text, questions = manuscript()
+        notes = summaries()
         chapters = parse(text)
         check_shape(chapters)
 
@@ -231,6 +244,7 @@ class Command(BaseCommand):
                 title=title,
                 body_html=body,
                 study_questions=questions[str(order)],
+                summary=notes[order - 1],
             )
             self.stdout.write(f"  ch {order}: {title[:56]:56} {wc:>4} words")
 

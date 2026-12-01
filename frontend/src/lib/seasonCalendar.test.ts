@@ -114,6 +114,7 @@ describe('doorState', () => {
 });
 
 describe('resolveDoors', () => {
+	const key = (r: CalendarEntry['reading']) => (r.kind === 'sermon' ? r.slug : `${r.book}/${r.chapter}`);
 	const entries: CalendarEntry[] = [
 		{ reading: { kind: 'sermon', slug: 'unto-us' } },
 		{ reading: { kind: 'chapter', book: 'waiting', chapter: 30, ref: 'Luke 12:36' } },
@@ -152,6 +153,27 @@ describe('resolveDoors', () => {
 		expect(doors.find((d) => d.n === 4)).toBeUndefined();
 	});
 
+	it('opens a door on its stand-in when the language lacks the reading', () => {
+		const withAlt: CalendarEntry[] = [
+			{ reading: { kind: 'sermon', slug: 'english-only' }, alt: { kind: 'sermon', slug: 'unto-us' } },
+			{ reading: { kind: 'sermon', slug: 'unto-us' }, alt: { kind: 'chapter', book: 'waiting', chapter: 30, ref: 'Luke 12:36' } }
+		];
+		const fr = resolveDoors({ ...w, days: [100, 101] }, withAlt, shelf('fr'), 'fr', 101);
+		expect(fr.map((d) => d.title)).toEqual(['Un enfant nous est né', 'Un enfant nous est né']);
+		// Where the day's own reading exists, the stand-in stays shut.
+		const en = resolveDoors({ ...w, days: [100, 101] }, withAlt, shelf('en'), 'en', 101);
+		expect(en.map((d) => d.title)).toEqual(['Only English', 'Unto Us']);
+	});
+
+	it('gives every Advent reading a distinct stand-in from another book', () => {
+		const alts = ADVENT_DOORS.map((e) => e.alt).filter((a) => !!a);
+		expect(alts.length).toBeGreaterThan(0);
+		const k = (r: NonNullable<CalendarEntry['alt']>) => (r.kind === 'sermon' ? r.slug : `${r.book}/${r.chapter}`);
+		expect(new Set(alts.map(k)).size).toBe(alts.length);
+		const primaries = new Set(ADVENT_DOORS.map((e) => key(e.reading)));
+		for (const a of alts) expect(primaries.has(k(a))).toBe(false);
+	});
+
 	it('hides a calendar left with too few doors', () => {
 		const long = { ...w, days: Array.from({ length: 24 }, (_, i) => 100 + i) };
 		const mk = (n: number) => resolveDoors(long, entries.slice(0, 1), shelf('en'), 'en', 100).slice(0, n);
@@ -178,7 +200,7 @@ describe('loadCalendar', () => {
 		const calls: string[] = [];
 		let hurlbutFails = true;
 		vi.doMock('./library-public', () => ({
-			listSermons: async () => [],
+			listSermonPicks: async () => [],
 			getBookExact: async (slug: string, lang: string) => {
 				calls.push(slug);
 				if (slug === 'the-first-apology') throw new ApiError(404, null);
@@ -200,5 +222,77 @@ describe('loadCalendar', () => {
 		// A 404 is an answer, so a shelf without that book is kept.
 		expect(calls.length).toBe(after);
 		vi.doUnmock('./library-public');
+	});
+});
+
+describe("the build's stored shelf", () => {
+	it('builds the calendar from the stored shelf without asking the API', async () => {
+		vi.resetModules();
+		const calls: string[] = [];
+		vi.doMock('./library-public', () => ({
+			listSermonPicks: async () => (calls.push('sermons'), []),
+			getBookExact: async (slug: string) => (calls.push(slug), null)
+		}));
+		const chapters = Array.from({ length: 40 }, (_, i) => ({ order: i + 1, title: `c${i + 1}` }));
+		vi.doMock('./todaySnapshot', () => ({
+			readTodaySnapshot: async () => ({
+				sermons: [],
+				chapterWords: {},
+				seasons: {
+					advent: {
+						sermons: [],
+						books: ['waiting-on-god', 'the-first-apology', 'on-the-incarnation', 'hurlbuts-life-of-christ'].map(
+							(slug) => ({ slug, title: slug, chapters })
+						)
+					}
+				}
+			})
+		}));
+		const { loadCalendar } = await import('./seasonCalendar');
+		const cal = await loadCalendar(on(2026, 12, 6), 'en');
+		expect(calls).toEqual([]);
+		expect(cal?.doors.length).toBeGreaterThan(0);
+		vi.doUnmock('./library-public');
+		vi.doUnmock('./todaySnapshot');
+	});
+
+	it('stores only the sermons the doors read, and refuses a partial shelf', async () => {
+		vi.resetModules();
+		const { ApiError } = await import('./api');
+		let fail = false;
+		vi.doMock('./library-public', () => ({
+			listSermonPicks: async () => [
+				{ slug: 'unto-us-a-child-is-born', language: 'en', title: 'Unto Us', scripture_ref: 'Isa 9:6' },
+				{ slug: 'not-a-door', language: 'en', title: 'Other', scripture_ref: '' }
+			],
+			getBookExact: async (slug: string, lang: string) => {
+				if (fail) throw new ApiError(503, null);
+				return { slug, language: lang, title: slug, chapters: [{ order: 1, title: 'One', word_count: 9 }] };
+			}
+		}));
+		const { snapshotShelf } = await import('./seasonCalendar');
+		const shelf = await snapshotShelf('en', 'advent');
+		expect(shelf?.sermons.map((s) => s.slug)).toEqual(['unto-us-a-child-is-born']);
+		expect(shelf?.books[0].chapters).toEqual([{ order: 1, title: 'One' }]);
+		expect(await snapshotShelf('en', 'lent')).toBeNull();
+		fail = true;
+		await expect(snapshotShelf('en', 'advent')).rejects.toThrow(/book fetch failed/);
+		vi.doUnmock('./library-public');
+	});
+});
+
+describe('calendars outside the West', () => {
+	it('ends the Orthodox Advent window on its own Christmas Eve', () => {
+		const w = adventWindow(2026, 'orthodox');
+		expect(w.days.length).toBe(adventWindow(2026).days.length);
+		expect(w.days[w.days.length - 1]).toBe(Date.UTC(2027, 0, 6) / 86_400_000);
+		expect(seasonWindowOn(new Date(2027, 0, 3), 'orthodox')?.season).toBe('advent');
+		expect(seasonWindowOn(new Date(2026, 11, 1), 'orthodox')).toBeNull();
+	});
+
+	it('lays Lent on the Orthodox Easter', () => {
+		const w = lentWindow(2027, 'orthodox');
+		expect(w.days.length).toBe(40);
+		expect(w.days[w.days.length - 1]).toBe(Date.UTC(2027, 4, 1) / 86_400_000);
 	});
 });

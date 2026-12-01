@@ -120,13 +120,21 @@ import {
 // `script-` class, no `lang` and no `dir`: an Arabic preview would have been
 // set in the Latin face and laid out left-to-right.
 import { coverPlateMarkup } from '../src/lib/coverCardMarkup.ts';
-import { coverTitle, editionOf } from '../src/lib/coverTitle.ts';
+import { coverSubtitle, coverTitle, editionOf, phrases } from '../src/lib/coverTitle.ts';
+import { editionKind } from '../src/lib/edition.ts';
 import { scrimStrength } from '../src/lib/coverScrim.ts';
 import { groundLift } from '../src/lib/coverLift.ts';
 import { medallionFor } from '../src/lib/coverMedallions.ts';
 import { coverLayoutFor, inkDarkFor, layoutKey, typeTopFor } from '../src/lib/coverLayouts.ts';
 import { framedBar, groundBar } from '../src/lib/groundBars.ts';
-import { coverStyleFor, coverVolume, scriptOf, siteMarkFor, smallCapsFor } from '../src/lib/coverStyles.ts';
+import {
+	coverStyleFor,
+	coverVolume,
+	scriptOf,
+	siteMarkFor,
+	smallCapsFor,
+	verticalTitleFor
+} from '../src/lib/coverStyles.ts';
 import { eraOf } from '../src/lib/eras.ts';
 import { baseEdition } from '../src/lib/reading-schema.ts';
 
@@ -142,6 +150,8 @@ const APP_CSS = readFileSync(resolve(HERE, '../src/app.css'), 'utf8');
 const KO_CSS = readFileSync(resolve(HERE, '../src/lib/fonts-ko.css'), 'utf8');
 // Japanese the same way, for the same reason (fonts-ja.css).
 const JA_CSS = readFileSync(resolve(HERE, '../src/lib/fonts-ja.css'), 'utf8');
+// And Simplified Chinese (fonts-zh.css): Noto Serif/Sans SC, sliced the same way.
+const ZH_CSS = readFileSync(resolve(HERE, '../src/lib/fonts-zh.css'), 'utf8');
 /**
  * The CJK scripts whose faces ship as ~120 NUMBERED unicode-range slices per
  * weight rather than a named subset — read from their own sheet, which the
@@ -162,6 +172,13 @@ const SLICED = {
 		label: 'Japanese',
 		sheet: 'fonts-ja.css',
 		glyphs: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/gu
+	},
+	chinese: {
+		css: ZH_CSS,
+		tag: 'sc',
+		label: 'Chinese',
+		sheet: 'fonts-zh.css',
+		glyphs: /[\p{Script=Han}]/gu
 	}
 };
 // The other non-Latin scripts' faces, and the reader's, moved out of app.css too
@@ -169,7 +186,7 @@ const SLICED = {
 // they are a few KB, not Korean's 124 slices a weight, so their imports join
 // app.css's below rather than taking Korean's separate path. fonts-reader.css
 // counts because Libre Baskerville's 700 (a cover family's bold) lives there.
-// fonts-ja.css takes Korean's path too (numbered CJK slices; see `SLICED`).
+// fonts-ja.css and fonts-zh.css take Korean's path too (numbered CJK slices; see `SLICED`).
 //
 // IN THE ORDER app.css imported them before the split, and that is load-bearing:
 // each card's `fonts` digest (see `fontDigest`) hashes the face text in order,
@@ -217,6 +234,15 @@ const HEIGHT = TWIN_HEIGHT;
 // ── The content ─────────────────────────────────────────────────────────────
 
 /** Author slug → the fields a cover needs of them, from the shared fixture. */
+// The author's name as each language writes it — the FIRST form, as the API's
+// `search_aliases.cover_name` reads it, so a card and its twin set one byline.
+const COVER_NAMES = JSON.parse(
+	readFileSync(resolve(CONTENT, '../../data/author_names/names.json'), 'utf8')
+);
+function coverName(slug, language) {
+	return COVER_NAMES[slug]?.[language.split('-')[0]]?.[0] ?? '';
+}
+
 function authors() {
 	const rows = JSON.parse(readFileSync(resolve(CONTENT, 'authors.json'), 'utf8'));
 	return new Map(
@@ -271,7 +297,7 @@ function needTwins() {
 				subtitle: fields.subtitle || '',
 				// The byline the cover sets (`BookCover`): the person a book is
 				// about when it names one, else its author.
-				author: fields.cover_byline || author.name,
+				author: fields.cover_byline || coverName(author.slug, language) || author.name,
 				// The card is set in the style the cover is set in — one table, read
 				// from the app's own module rather than restated here.
 				style: coverStyleFor(eraOf(author.birth_year), author.slug, fields.slug),
@@ -322,6 +348,8 @@ function needTwins() {
 		.map((b) => ({ ...b, dark: b.art && inkDarkFor(b.slug, b.layout) }))
 		// A title in small capitals — the component's call.
 		.map((b) => ({ ...b, caps: smallCapsFor(b.slug) }))
+		// A Japanese title set down the cover — the component's call.
+		.map((b) => ({ ...b, vertical: b.art && !b.layout && verticalTitleFor(b.slug, b.script) }))
 		.filter((b) => hasTwin(b.cover));
 }
 
@@ -337,19 +365,27 @@ function twinPath(slug, language) {
 /** The `--cover-face-*` and `--font-display` declarations, as written. */
 const coverTokens = (face = null) =>
 	[...APP_CSS.matchAll(/^\s*(--(?:cover-face-[a-z]+|font-display):[^;]+);/gm)].map(([, decl]) =>
-		face === 'japanese' ? decl.trim() : withoutJapanese(decl.trim())
+		withoutOtherCjk(decl.trim(), face)
 	);
 
 /**
- * A token as every card but a Japanese one is set: without the JP families.
+ * A token as a card in `face` is set: without the JP families off a Japanese
+ * card, and without the SC ones off a Chinese card.
  *
  * They were added to the stacks after ~1,700 twins were drawn, and the tokens
  * are re-emitted into each card's face block, so naming them everywhere moved
  * every `fonts` digest and redrew the library for no visible change: off a
  * Japanese card no JP face is declared, and the browser skips the name. So
- * they stay where they draw something.
+ * they stay where they draw something. (Korean's KR was in the stacks before
+ * the first twin, so it stays everywhere.)
  */
-const withoutJapanese = (decl) => decl.replace(/,\s*'Noto (?:Serif|Sans) JP'/g, '');
+const LATE_CJK = { japanese: 'JP', chinese: 'SC' };
+const withoutOtherCjk = (decl, face) =>
+	Object.entries(LATE_CJK).reduce(
+		(d, [script, tag]) =>
+			script === face ? d : d.replace(new RegExp(`,\\s*'Noto (?:Serif|Sans) ${tag}'`, 'g'), ''),
+		decl
+	);
 
 /** EVERY quoted family in those tokens — what a cover can name, script faces
  *  included. One list for the named subsets and the Hangul slices alike. */
@@ -513,7 +549,8 @@ const FACE_SUBSET = {
 	Cyrl: 'cyrillic',
 	Ethi: 'ethiopic',
 	Kore: 'korean',
-	Jpan: 'japanese'
+	Jpan: 'japanese',
+	Hans: 'chinese'
 };
 function faceScriptOf(language) {
 	try {
@@ -716,11 +753,14 @@ html,body{margin:0}
 			// its edition line — the component's call (`editionOf`).
 			title: editionOf(book.slug, book.title).words,
 			edition: editionOf(book.slug, book.title).edition,
+			audience: editionKind(book.slug),
 			medallion:
 				book.medallion && !book.layout
 					? `data:image/webp;base64,${readFileSync(resolve(STATIC, book.medallion.replace(/^\//, ''))).toString('base64')}`
 					: null,
-			subtitle: book.subtitle,
+			subtitle: coverSubtitle(book.subtitle),
+			titleParts: phrases(editionOf(book.slug, book.title).words, book.language),
+			subtitleParts: phrases(coverSubtitle(book.subtitle), book.language),
 			style: book.style,
 			volume: book.volume,
 			script: book.script,
@@ -731,6 +771,7 @@ html,body{margin:0}
 			top: book.top,
 			dark: book.dark,
 			caps: book.caps,
+			vertical: book.vertical,
 			sitemark: book.sitemark
 		},
 		LOCKUP
@@ -912,6 +953,9 @@ function made(book, groundBytes) {
 		layout: layoutKey(book.layout, book.top, book.dark),
 		bar: book.bar,
 		caps: book.caps,
+		// Recorded only where it is set, so the 2,400 twins that are not
+		// vertical keep the entry they had.
+		...(book.vertical ? { vertical: true } : {}),
 		sitemark: book.sitemark
 	};
 }
@@ -1038,7 +1082,7 @@ async function main() {
 			continue;
 		}
 
-		browser ??= await chromium.launch();
+		browser ??= await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
 		page ??= await browser.newPage({
 			viewport: { width: WIDTH, height: HEIGHT },
 			deviceScaleFactor: 1

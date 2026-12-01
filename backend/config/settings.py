@@ -71,6 +71,9 @@ INSTALLED_APPS = [
 MIDDLEWARE = [
     # Outermost, so its measurement covers every other layer (config/memory.py).
     "config.memory.MemoryLogMiddleware",
+    # Tags the request, its log lines and its Sentry event with one id
+    # (config/request_id.py), and returns it as X-Request-ID.
+    "config.request_id.RequestIdMiddleware",
     "django.middleware.security.SecurityMiddleware",
     # Gzip the API's JSON (not the admin's; config/compression.py says why).
     # Outside every layer that writes the body, so it sees the final bytes;
@@ -117,8 +120,18 @@ DATABASE_URL = os.getenv("DATABASE_URL", "")
 
 if DATABASE_URL:
     DATABASES = {
-        "default": dj_database_url.parse(DATABASE_URL, conn_max_age=600),
+        # conn_health_checks: a pooled connection the pooler (or a Supabase
+        # restart) has dropped is retried once instead of failing the request
+        # that drew it — the 500 burst after every database maintenance window.
+        "default": dj_database_url.parse(
+            DATABASE_URL, conn_max_age=600, conn_health_checks=True
+        ),
     }
+    # statement_timeout for the web process (config/db_session.py says why
+    # only there).
+    from config import db_session as _db_session
+
+    _db_session.install()
 else:
     DATABASES = {
         "default": {
@@ -530,6 +543,23 @@ CACHES = {
         "TIMEOUT": 7 * 24 * 3600,
         "OPTIONS": {"MAX_ENTRIES": 3000},
     },
+    # Per-item bodies (``response_cache_alias = DETAIL_RESPONSE_CACHE``): one
+    # book detail per edition, ~17 KB each, so ~10,000 entries and ~200 MB at
+    # most. Apart from "responses" so a crawl over every edition culls only
+    # other details, never the lists.
+    "responses_detail": {
+        "BACKEND": (
+            "django.core.cache.backends.dummy.DummyCache"
+            if _TESTING
+            else "django.core.cache.backends.filebased.FileBasedCache"
+        ),
+        "LOCATION": os.getenv(
+            "DETAIL_RESPONSE_CACHE_DIR",
+            os.path.join(tempfile.gettempdir(), "ochorus-detail-cache"),
+        ),
+        "TIMEOUT": 7 * 24 * 3600,
+        "OPTIONS": {"MAX_ENTRIES": 15000},
+    },
     # The admin's own memo (library.admin_cache): the dashboard stats, the
     # content audit's full-library scan and the GitHub job-queue reads. On disk
     # rather than in "default" because the one gunicorn worker recycles every
@@ -630,7 +660,39 @@ if SENTRY_DSN:
         # check; this is the same value, doing a second job. Empty (local, CI)
         # sends no release rather than a wrong one.
         release=RELEASE_COMMIT or None,
-        # Errors only by default; raise these later if you want tracing/profiling.
-        traces_sample_rate=float(os.getenv("SENTRY_TRACES_SAMPLE_RATE", "0")),
+        # 2% of requests traced by default: enough to see which endpoints are
+        # slow, well inside Sentry's free quota at Ochorus's traffic. "0" in the
+        # environment turns tracing off.
+        traces_sample_rate=float(os.getenv("SENTRY_TRACES_SAMPLE_RATE", "0.02")),
         send_default_pii=False,
     )
+
+
+# --- Logging --------------------------------------------------------------------
+# One line per record on stdout (Render keeps stdout), each carrying the
+# request id (config/request_id.py) so a 500 in the log can be matched to its
+# Sentry event and to the X-Request-ID the client saw.
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "filters": {"request_id": {"()": "config.request_id.RequestIdFilter"}},
+    "formatters": {
+        "line": {"format": "%(levelname)s [%(request_id)s] %(name)s: %(message)s"},
+    },
+    "handlers": {
+        "stdout": {
+            "class": "logging.StreamHandler",
+            "stream": "ext://sys.stdout",
+            "filters": ["request_id"],
+            "formatter": "line",
+        },
+    },
+    # WARNING by default, as before this block (Python's last-resort handler
+    # printed WARNING and up); LOG_LEVEL=INFO in the environment widens it.
+    "root": {"handlers": ["stdout"], "level": os.getenv("LOG_LEVEL", "WARNING")},
+    "loggers": {
+        # 4xx/5xx are recorded; per-query DEBUG chatter stays off unless asked.
+        "django.request": {"level": "WARNING"},
+        "django.db.backends": {"level": os.getenv("DB_LOG_LEVEL", "WARNING")},
+    },
+}

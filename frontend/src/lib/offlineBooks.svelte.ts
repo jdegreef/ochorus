@@ -4,7 +4,7 @@ import { reindexOffline } from './appOffline.svelte';
 import { apiFetchText } from './api';
 import { remoteAsset } from './assetUrl';
 import { API_BASE_URL } from './config';
-import { coverVariants } from './coverArt';
+import { coverFiles } from './coverArt';
 import { illustrationSrcs } from './illustrations';
 import { bookApiPath, chapterApiPath } from './library-public';
 import { newestFirst, OFFLINE_BOOKS_KEY, readOfflineList, type OfflineBook } from './offlineList';
@@ -147,7 +147,7 @@ class OfflineBooks {
 			}
 			this.#progress(book, paths.length);
 		});
-		const wanted = [...new Set([book.cover_url, ...coverVariants(book.cover_url), ...pictures])].filter(
+		const wanted = [...new Set([book.cover_url, ...coverFiles(book.cover_url), ...pictures])].filter(
 			appSavesImage
 		);
 		const saved = new Set<string>();
@@ -284,7 +284,7 @@ class OfflineBooks {
 		// caching that alone downloaded a file nothing then fetched: the variant
 		// landed in the versioned cache instead, which `activate` drops on the
 		// next deploy, and a downloaded book quietly lost its cover.
-		const covers = [book.cover_url, ...coverVariants(book.cover_url)].filter(Boolean);
+		const covers = [book.cover_url, ...coverFiles(book.cover_url)].filter(Boolean);
 		for (const url of covers) {
 			try {
 				const res = await fetch(url, { mode: 'no-cors' });
@@ -352,7 +352,7 @@ class OfflineBooks {
 			}
 			const stillUsed = new Set(rest.map((b) => b.coverUrl));
 			if (meta?.coverUrl && !stillUsed.has(meta.coverUrl)) {
-				for (const url of [meta.coverUrl, ...coverVariants(meta.coverUrl)]) {
+				for (const url of [meta.coverUrl, ...coverFiles(meta.coverUrl)]) {
 					await cache.delete(url);
 				}
 			}

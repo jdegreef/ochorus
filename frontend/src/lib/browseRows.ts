@@ -28,18 +28,20 @@ interface RowBook {
 	topics?: { slug: string; title: string }[];
 }
 
-/** The newcomer's first books, by slug — the only hand list. */
+/** The newcomer's first books, by slug — the only hand list. Short, plain and
+ *  foundational (founder steer, 2026-11-30): each reads in about three hours or
+ *  less and is in nearly every site language. The long or dense classics
+ *  (Confessions, The Pilgrim's Progress, The Imitation of Christ) live in the
+ *  topic rows below. */
 export const START_HERE = [
-	'confessions',
-	'pilgrims-progress',
-	'the-pursuit-of-god',
-	'the-imitation-of-christ',
-	'the-inner-chamber',
-	'the-practice-of-the-presence-of-god',
-	'absolute-surrender',
 	'all-of-grace',
+	'the-way-to-god',
+	'how-to-succeed-in-the-christian-life',
+	'the-pursuit-of-god',
+	'the-practice-of-the-presence-of-god',
+	'around-the-wicket-gate',
 	'humility-2',
-	'the-way-to-god'
+	'absolute-surrender'
 ] as const;
 
 /** The topics tried for the rows after Start here, in order: prayer, the

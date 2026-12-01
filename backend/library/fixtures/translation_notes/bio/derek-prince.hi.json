@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "derek-prince",
+ "language": "hi",
+ "job_issue": 8863,
+ "references": [
+  {
+   "reference": "Exodus 19:6",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  }
+ ]
+}

@@ -511,7 +511,7 @@ export const FOR_PAGES_FR: ForPage[] = [
 		ideas: [
 			{
 				title: 'Un lien, la semaine même',
-				body: 'Envoyez Le chemin vers Dieu à un nouveau croyant la semaine où il vient à la foi. Cela ne coûte rien, et il peut commencer le soir même.'
+				body: 'Envoyez à un nouveau croyant la page Nouveau dans la foi la semaine où il vient à la foi : un premier livre, un court plan quotidien et des réponses simples, écrits pour lui. Cela ne coûte rien, et il peut commencer le soir même.'
 			},
 			{
 				title: 'Lire côte à côte',
@@ -594,8 +594,9 @@ export const FOR_PAGES_FR: ForPage[] = [
 			}
 		],
 		invite: {
-			text: 'Nouveau dans la foi ? Ochorus propose des premiers livres gratuits et des sermons sur l’essentiel de la foi, sur n’importe quel téléphone. Sans inscription.',
-			href: '/books'
+			text: 'Nouveau dans la foi ? Ochorus propose des premiers livres gratuits et un court plan de lecture quotidien pour vos premières semaines, sur n’importe quel téléphone. Sans inscription.',
+			// La page écrite pour le nouveau croyant lui-même ($lib/newFaith).
+			href: '/new'
 		},
 		questions: [
 			{ q: 'Ochorus est-il vraiment gratuit ?', a: FREE_ANSWER },
@@ -1095,9 +1096,9 @@ export const FOR_PAGES_FR: ForPage[] = [
 				link: { href: '/plans', label: 'Voir les plans de lecture' }
 			},
 			{
-				icon: 'headphones',
-				title: 'Sur leur téléphone, prêts à écouter',
-				body: 'Tout fonctionne sur téléphone sans inscription, et chaque chapitre peut être lu à voix haute avec Écouter : pour le bus, la marche ou le retour de camp.'
+				icon: 'download',
+				title: 'Sur leur téléphone, même hors ligne',
+				body: 'Tout fonctionne sur téléphone sans inscription, et un livre enregistré se lit même sans réseau : pour le bus, la marche ou le retour de camp.'
 			}
 		],
 		ideasHeading: 'Des idées pour votre groupe de jeunes',
@@ -1676,7 +1677,7 @@ export const FOR_PAGES_FR: ForPage[] = [
 			},
 			{
 				q: 'Y a-t-il quelque chose pour ceux qui ont du mal à lire ?',
-				a: 'Oui. Les éditions pour jeunes lecteurs et pour ados racontent plusieurs classiques avec des mots plus simples, et chaque chapitre peut être lu à voix haute avec Écouter.'
+				a: 'Oui. Les éditions pour jeunes lecteurs et pour ados racontent plusieurs classiques avec des mots plus simples, et chaque chapitre peut s’afficher en plus grands caractères, avec plus d’espace entre les lignes.'
 			}
 		],
 		closeHeading: 'Apportez les classiques à ceux que vous servez',
@@ -1812,7 +1813,7 @@ export const FOR_PAGES_FR: ForPage[] = [
 			},
 			{
 				q: 'Et pour les lecteurs que la langue ancienne rebute ?',
-				a: 'Beaucoup de classiques existent en éditions pour ados, en langage simple. En ligne, chaque chapitre peut aussi être lu à voix haute.'
+				a: 'Beaucoup de classiques existent en éditions pour ados, en langage simple. En ligne, chaque chapitre peut aussi s’afficher en plus grands caractères, avec plus d’espace entre les lignes.'
 			}
 		],
 		closeHeading: 'Portez l’espérance à l’intérieur',
@@ -2112,9 +2113,9 @@ export const FOR_PAGES_FR: ForPage[] = [
 				link: { href: '/plans', label: 'Voir les plans de lecture' }
 			},
 			{
-				icon: 'headphones',
-				title: 'La lecture à voix haute intégrée',
-				body: 'Chaque chapitre peut être lu à voix haute avec Écouter : pour le temps de lecture partagée, pour un jeune lecteur qui suit les mots, ou en voiture.'
+				icon: 'page',
+				title: 'Facile à lire pour les jeunes yeux',
+				body: 'Chaque chapitre peut s’afficher en plus grands caractères, avec plus d’espace entre les lignes : pour un jeune lecteur qui suit les mots, ou pour la lecture partagée à voix haute.'
 			}
 		],
 		ideasHeading: 'Des idées pour l’instruction en famille',
@@ -2248,16 +2249,16 @@ export const FOR_PAGES_FR: ForPage[] = [
 				link: { href: '/teens', label: 'Livres pour adolescents' }
 			},
 			{
-				icon: 'headphones',
-				title: 'Écouter ensemble',
-				body: 'Chaque chapitre peut être lu à voix haute avec Écouter : les enfants suivent les mots, ou écoutent en voiture.'
+				icon: 'users',
+				title: 'Lire ensemble',
+				body: 'Chaque chapitre peut s’afficher en plus grands caractères, pour que les enfants suivent les mots pendant que vous le lisez à voix haute.'
 			}
 		],
 		ideasHeading: 'Des idées pour les familles',
 		ideas: [
 			{
 				title: 'Des histoires pour le coucher',
-				body: 'Lisez ensemble un chapitre d’une édition pour enfants, ou laissez Écouter le lire pendant qu’ils suivent.'
+				body: 'Lisez ensemble un chapitre d’une édition pour enfants, et laissez-les suivre les mots au fil de la lecture.'
 			},
 			{
 				title: 'Une habitude quotidienne pour les plus grands',

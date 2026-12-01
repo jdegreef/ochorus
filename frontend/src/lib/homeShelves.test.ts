@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { deriveHomeShelves, HERO_SLUGS } from './homeShelves';
+import { deriveHomeShelves, HERO_SLUGS, hubCovers } from './homeShelves';
 import { COVER_BOOK_KEYS, toCoverBook } from './library-public';
 import { pickByDay } from './dailyPicks';
 import type { AuthorBio, BookSummary, SermonSummary, TopicSummary } from './library-public';
@@ -55,7 +55,7 @@ describe('deriveHomeShelves', () => {
 		expect(Object.keys(featured[0])).not.toContain('topics');
 		expect(Object.keys(featured[0])).not.toContain('created_at');
 		expect(Object.keys(featured[0].author)).not.toContain('bio');
-		expect(Object.keys(authors[0]).sort()).toEqual(['book_count', 'name', 'photo_url', 'slug']);
+		expect(Object.keys(authors[0]).sort()).toEqual(['birth_year', 'book_count', 'death_year', 'name', 'photo_url', 'slug']);
 		expect(Object.keys(topics[0]).sort()).toEqual(['book_count', 'sermon_count', 'slug', 'title']);
 	});
 
@@ -185,5 +185,20 @@ describe('deriveHomeShelves', () => {
 
 	it("counts the language's whole library, not the capped shelves", () => {
 		expect(deriveHomeShelves(lists(), 20000).counts).toEqual({ books: 20, sermons: 3 });
+	});
+});
+
+describe('hubCovers', () => {
+	it('puts the curated covers first, fills from the audience, and skips a hub with one', () => {
+		const books = [
+			book('rooted-1', 'ochorus'),
+			book('pilgrims-progress-teens', 'john-bunyan'),
+			book('confessions-teens', 'augustine'),
+			book('the-way-to-god-teens', 'moody'),
+			book('pilgrims-progress-children', 'john-bunyan')
+		];
+		const out = hubCovers(books, ['young_readers', 'teens']);
+		expect(out.teens?.map((c) => c.slug)).toEqual(['rooted-1', 'pilgrims-progress-teens', 'confessions-teens']);
+		expect(out.young_readers).toBeUndefined();
 	});
 });

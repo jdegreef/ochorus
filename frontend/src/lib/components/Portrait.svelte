@@ -69,7 +69,7 @@
 		height={px}
 		alt={decorative ? '' : `${t('a11y.portraitOf')} ${name}`}
 		{loading}
-		class="shrink-0 rounded-full border border-border object-cover {TONE[tone]} {klass}"
+		class="portrait-img shrink-0 rounded-full border border-border object-cover {TONE[tone]} {klass}"
 		style="object-position: {position ?? portraitPosition(slug)}"
 	/>
 {:else if fallback}
@@ -78,3 +78,12 @@
 		aria-hidden={decorative || undefined}>{initials(name)}</span
 	>
 {/if}
+
+<style>
+	/* A portrait waits as a soft disc of the photographs' own grey-brown, not
+	   an empty ring, so a row of faces settles in rather than popping in one by
+	   one (beauty review #40). The photograph paints over it. */
+	.portrait-img {
+		background-color: color-mix(in srgb, var(--muted) 22%, var(--surface-2));
+	}
+</style>

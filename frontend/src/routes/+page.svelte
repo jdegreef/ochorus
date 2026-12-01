@@ -5,6 +5,7 @@
 		WEBSITE_ID,
 		jsonLd,
 		hreflangAll,
+		hreflangTag,
 		organizationLd,
 		publisherLd
 	} from '$lib/seo';
@@ -118,7 +119,7 @@
 	<meta name="description" content={t('home.metaDescription')} />
 	<link rel="canonical" href="{SITE_URL}{localizeHref('/')}" />
 	{#each hreflang.alternates as a (a.loc)}
-		<link rel="alternate" hreflang={a.loc} href={a.href} />
+		<link rel="alternate" hreflang={hreflangTag(a.loc)} href={a.href} />
 	{/each}
 	<link rel="alternate" hreflang="x-default" href={hreflang.xDefault} />
 	<meta property="og:type" content="website" />

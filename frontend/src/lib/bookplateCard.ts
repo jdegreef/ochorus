@@ -44,6 +44,8 @@ export interface PlateText {
 	style: CoverStyleId;
 	/** The reader's locale — the date's and the connecting words' script. */
 	locale: string;
+	/** The edition's language, which settles the title's Han face. */
+	titleLang: string;
 }
 
 const W = 1080;
@@ -206,6 +208,9 @@ async function loadFaces(p: PlateText): Promise<void> {
 	// the device font. The serif stack's faces are the cards' own.
 	const scriptFace: Record<string, string> = p.style === 'young' ? SANS_SCRIPT_FACE : SCRIPT_FACE;
 	const all = [EX_LIBRIS, p.name, p.title].join(' ');
+	// Han in the name reads as the reader's language, in the title as the
+	// edition's — the same split the on-screen plate makes.
+	const scripts = new Set([...textScripts(p.name, p.locale), ...textScripts(p.title, p.titleLang)]);
 	await ensureFonts(cardScript(p.locale), [p.before, p.after, p.byline, p.date].join(' '));
 	try {
 		const fonts = (document as Document & { fonts?: FontFaceSet }).fonts;
@@ -214,7 +219,7 @@ async function loadFaces(p: PlateText): Promise<void> {
 		// plate matched the 700 face, which a load at 400 never fetched.
 		await Promise.all([
 			fonts.load(`${face.weight} 64px '${face.family}'`, all),
-			...textScripts(all).map((s) =>
+			...[...scripts].map((s) =>
 				scriptFace[s] ? fonts.load(`${face.weight} 64px '${scriptFace[s]}'`, all) : null
 			)
 		]);

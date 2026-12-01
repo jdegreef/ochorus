@@ -29,6 +29,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { isAdminSource } from './adminSource';
 
 const SRC = join(process.cwd(), 'src');
 
@@ -77,7 +78,7 @@ describe('prerender safety', () => {
 		for (const file of svelteFiles(SRC)) {
 			const rel = file.replace(SRC, 'src');
 			// Admin is client-only (prerender = false; ssr = false).
-			if (rel.includes('/admin/')) continue;
+			if (isAdminSource(rel)) continue;
 			const source = readFileSync(file, 'utf-8');
 			const head = /<svelte:head>([\s\S]*?)<\/svelte:head>/.exec(source)?.[1];
 			if (!head) continue;

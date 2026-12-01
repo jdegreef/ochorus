@@ -8,6 +8,7 @@
 	import { LISTEN_PARAM } from '$lib/listenOnArrival';
 	import Icon from '$lib/components/Icon.svelte';
 	import Portrait from '$lib/components/Portrait.svelte';
+	import QuoteText from '$lib/components/QuoteText.svelte';
 	import SectionHeader from '$lib/components/SectionHeader.svelte';
 
 	/**
@@ -34,8 +35,29 @@
 	const tabs = $derived(sermons ? TABS.filter((tab) => sermons[tab.id].length) : []);
 	let chosen = $state<Tab>('start');
 	const rows = $derived<SermonTile[]>(sermons?.[chosen] ?? []);
+	// Under "Start with these", a sermon with a line of its own leads as a
+	// card (homepage beauty #9): the preacher's face larger, one sentence in
+	// the preacher's own words, the passage and the length; the others stay
+	// rows beside it.
+	// The lead comes from the quotations, so it may not be one of the three;
+	// it then takes the third row's place, and the section still shows three.
+	const quote = $derived(chosen === 'start' ? sermons?.quote : undefined);
+	const lead = $derived(quote?.sermon);
+	const rest = $derived(
+		lead ? rows.filter((s) => s.slug !== lead.slug).slice(0, rows.length - 1) : rows
+	);
 	const panelId = $props.id();
 </script>
+
+<!-- The preacher, passage and length under a sermon's title: a row's and the
+     lead card's. One line on purpose: whitespace between the tags would print. -->
+{#snippet byline(s: SermonTile)}
+	<span class="block text-small text-muted"
+		>{s.author.name}{#if s.scripture_ref}<span class="sep meta-sep" aria-hidden="true">·</span><span class="passage"
+				>{s.scripture_ref}</span
+			>{/if}<span class="sep meta-sep" aria-hidden="true">·</span>{readingTime(s.word_count)}</span
+	>
+{/snippet}
 
 {#if sermons && tabs.length}
 	<section class="page-col px-5 pt-14">
@@ -59,8 +81,30 @@
 				{/each}
 			</div>
 		{/if}
-		<ul id={panelId} role="list" class="m-0 list-none p-0">
-			{#each rows as s (s.slug)}
+		<div id={panelId} class:with-lead={lead}>
+		{#if lead && quote}
+			<!-- To the line itself, as a quote card links (`quoteHref`). -->
+			{@const href = localizeHref(`/sermons/${lead.slug}/?p=${quote.paragraph}`)}
+			<a class="lead" {href}>
+				<Portrait
+					slug={lead.author.slug}
+					name={lead.author.name}
+					url={lead.author.photo_url}
+					px={80}
+					decorative
+					class="lead-face h-16 w-16 rounded-full object-cover sm:h-20 sm:w-20"
+				/>
+				<span class="min-w-0">
+					<blockquote class="lead-quote m-0" lang={contentLang(lead.language) || undefined}>
+						<q><QuoteText text={quote.text} /></q>
+					</blockquote>
+					<span class="row-title mt-3 block" lang={contentLang(lead.language) || undefined} dir="auto">{lead.title}</span>
+					{@render byline(lead)}
+				</span>
+			</a>
+		{/if}
+		<ul role="list" class="m-0 list-none p-0">
+			{#each rest as s (s.slug)}
 				{@const href = localizeHref(`/sermons/${s.slug}`)}
 				<li class="row">
 					<Portrait
@@ -73,11 +117,7 @@
 					/>
 					<a class="row-link min-w-0" {href}>
 						<span class="row-title block" lang={contentLang(s.language) || undefined} dir="auto">{s.title}</span>
-						<span class="block text-small text-muted"
-							>{s.author.name}{#if s.scripture_ref}<span class="sep meta-sep" aria-hidden="true">·</span><span class="passage"
-									>{s.scripture_ref}</span
-								>{/if}<span class="sep meta-sep" aria-hidden="true">·</span>{readingTime(s.word_count)}</span
-						>
+						{@render byline(s)}
 						{#if s.summary}
 							<span class="mt-0.5 line-clamp-1 text-small text-text" lang={contentLang(s.language) || undefined}
 								>{s.summary}</span
@@ -92,6 +132,7 @@
 				</li>
 			{/each}
 		</ul>
+		</div>
 	</section>
 {/if}
 
@@ -138,9 +179,51 @@
 	.meta-sep {
 		margin-inline: 0.35em;
 	}
+	/* The passage in the accent, as a link's colour is: the section's red was
+	   the only red on the page and pulled the eye off the titles (#9). */
 	.passage {
-		color: var(--section-sermons);
+		color: var(--accent);
 		font-weight: 600;
+	}
+	/* The leading sermon beside the other rows on a wide screen; above them
+	   on a phone. */
+	.with-lead {
+		display: grid;
+		gap: 0.75rem 2rem;
+		margin-block-start: 0.75rem;
+	}
+	@media (min-width: 48rem) {
+		.with-lead {
+			grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+			align-items: center;
+		}
+	}
+	.lead {
+		display: grid;
+		grid-template-columns: auto minmax(0, 1fr);
+		gap: 1.25rem;
+		align-items: start;
+		padding: 1.25rem 1.5rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-card);
+		background: var(--surface);
+		color: var(--text);
+		text-decoration: none;
+	}
+	.lead:hover .row-title,
+	.lead:focus-visible .row-title {
+		color: var(--accent);
+	}
+	.lead-quote {
+		font-family: var(--font-display);
+		font-size: var(--fs-h3);
+		font-weight: 400;
+		line-height: 1.4;
+		text-wrap: pretty;
+	}
+	/* The opening mark hung in the ornament gold: the line's one ornament. */
+	.lead-quote q::before {
+		color: var(--ornament);
 	}
 	.listen-btn {
 		display: inline-flex;

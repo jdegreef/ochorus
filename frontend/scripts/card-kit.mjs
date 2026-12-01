@@ -56,13 +56,13 @@ export const RULE = '#d9c29a';
 // Every face a card can need, in fallback order: fontconfig takes each glyph
 // from the first family that has it, so one description serves every script.
 export const SERIF =
-	'Fraunces, PT Serif, Amiri, Tiro Devanagari Hindi, Noto Serif Ethiopic, Noto Serif JP, Noto Serif KR';
+	'Fraunces, PT Serif, Amiri, Tiro Devanagari Hindi, Noto Serif Ethiopic, Noto Serif JP, Noto Serif KR, Noto Serif SC';
 export const SANS =
-	'Hanken Grotesk, PT Sans, Noto Sans Arabic, Noto Sans Devanagari, Noto Sans Ethiopic, Noto Sans JP, Noto Sans KR';
+	'Hanken Grotesk, PT Sans, Noto Sans Arabic, Noto Sans Devanagari, Noto Sans Ethiopic, Noto Sans JP, Noto Sans KR, Noto Sans SC';
 
 /** Card languages whose scripts have no italic: a synthesised slant on them
  *  reads as a rendering fault, so their quotes and titles stay upright. */
-export const UPRIGHT = new Set(['ar', 'hi', 'am', 'ko', 'ja']);
+export const UPRIGHT = new Set(['ar', 'hi', 'am', 'ko', 'ja', 'zh']);
 
 // ── Text ────────────────────────────────────────────────────────────────────
 
@@ -188,7 +188,15 @@ const SHELF = { max: 6, tall: 250, short: 234, gap: 26 };
 
 /** The gold badge: a number, its label in spaced capitals, and an optional
  *  line under them (a plan's "~9 min/day"). */
+/** A count in the locale's order — $lib/i18n's placeCount: a noun holding %n%
+ *  ("vitabu %n%", Swahili and Luganda count noun-first) places its own number. */
+export const placeCount = (noun, shown) =>
+	noun.includes('%n%') ? noun.replace('%n%', String(shown)) : `${shown} ${noun}`;
+
 export async function badge(locale, n, label, sub = '') {
+	// The badge stacks the number over its noun, so a noun-first locale's %n%
+	// ("vitabu %n%") has no place in the label.
+	label = label.replace(/\s*%n%\s*/, ' ').trim();
 	// Spaced capitals are a Latin idea: spacing Arabic letters breaks the joins
 	// between them, and Devanagari's headline, so those scripts set it plain.
 	const spacing = UPRIGHT.has(locale) ? '' : ' letter_spacing="2800"';
@@ -333,7 +341,7 @@ export function bookCovers(build) {
 			try {
 				const ld = JSON.parse(json);
 				if (ld['@type'] !== 'Book' || !ld.image) continue;
-				const file = join(build, new URL(ld.image).pathname);
+				const file = join(build, new URL(ld.image.url ?? ld.image).pathname);
 				if (existsSync(file)) found.set(slug, file);
 			} catch {
 				/* not this block */

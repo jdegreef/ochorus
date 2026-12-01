@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "julia-foote",
+ "language": "hi",
+ "job_issue": 8876,
+ "references": [
+  {
+   "reference": "Zechariah 3:2b",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Genesis 16:12",
+   "status": "self_rendered"
+  }
+ ]
+}

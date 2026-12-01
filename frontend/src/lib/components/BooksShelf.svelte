@@ -406,8 +406,7 @@
 	{#snippet bookCounts()}
 		<!-- Works, as the grid shows them; and, where young-reader editions fold
 		     into their full texts, every edition too, so neither number hides. -->
-		{slotCount}
-		{i18n.tn(slotCount, 'common.bookOne', 'common.bookMany')}
+		{i18n.count(slotCount, 'common.bookOne', 'common.bookMany')}
 		{#if slotCount < editionCount}
 			<span class="sep" aria-hidden="true">·</span>
 			{t('books.editionsCount').replace('%n%', String(editionCount))}
@@ -635,7 +634,7 @@
 						<BookListRow
 							book={biblePin}
 							href={`${BIBLE_PATH}/`}
-							meta={`${bibleBooks.length} ${i18n.tn(bibleBooks.length, 'common.bookOne', 'common.bookMany')}`}
+							meta={i18n.count(bibleBooks.length, 'common.bookOne', 'common.bookMany')}
 						/>
 					</div>
 				{/if}
@@ -722,6 +721,16 @@
 	}
 	.browse-row > :global(*) {
 		scroll-snap-align: start;
+	}
+	/* Rows past the first screen are not laid out or painted until a reader
+	   nears them: /books carries a dozen rails of six or more drawn covers
+	   each, and every one set its type (and its container queries) on load.
+	   `auto` remembers each row's real height once it has rendered, so the
+	   scrollbar does not jump; the estimate is a row of cards on a phone. The
+	   first two rows are the first screen at every width, and stay as they are. */
+	.browse-rows > section:nth-child(n + 3) {
+		content-visibility: auto;
+		contain-intrinsic-size: auto 24rem;
 	}
 	@container browse-rows (min-width: 36rem) {
 		.browse-row {

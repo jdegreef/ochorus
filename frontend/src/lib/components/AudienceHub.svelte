@@ -101,9 +101,9 @@
 	const parentsHeading = $derived(t(hub.parentsHeadingKey));
 
 	// The storybook hero's age buttons (Young Readers only): "how old is your
-	// reader?" narrows the series to those written for that age (each series'
-	// own min/max age) and scrolls there. Client state, so the prerendered page
-	// still lists every series.
+	// reader?" narrows the series and the books to those written for that age
+	// (each one's own min/max age; a book with none stays at every age) and
+	// scrolls there. Client state, so the prerendered page still lists them all.
 	const isYoung = $derived(hub.audience === 'young_readers');
 	const AGE_BANDS: [number, number][] = [
 		[6, 7],
@@ -113,9 +113,17 @@
 	let band = $state<number | null>(null);
 	const fits = (s: { min_age?: number | null; max_age?: number | null }, [lo, hi]: [number, number]) =>
 		(s.min_age ?? 0) <= hi && (s.max_age ?? 99) >= lo;
-	const bands = $derived(AGE_BANDS.filter((b) => shelf.series.some((s) => fits(s, b))));
+	const bands = $derived(
+		AGE_BANDS.filter((b) =>
+			[...shelf.series, ...shelf.editions, ...shelf.more].some((s) => fits(s, b))
+		)
+	);
 	const picked = $derived(band === null ? null : bands[band]);
 	const shownSeries = $derived(picked ? shelf.series.filter((s) => fits(s, picked)) : shelf.series);
+	const shownEditions = $derived(
+		picked ? shelf.editions.filter((s) => fits(s, picked)) : shelf.editions
+	);
+	const shownMore = $derived(picked ? shelf.more.filter((s) => fits(s, picked)) : shelf.more);
 	const bandLabel = (b: [number, number]) =>
 		t('audience.agesBand').replace('%from%', String(b[0])).replace('%to%', String(b[1]));
 	async function pickBand(i: number) {
@@ -219,10 +227,9 @@
 	</section>
 	{#snippet meta()}
 		<span class="whitespace-nowrap"
-			>{counts.books} {i18n.tn(counts.books, 'common.bookOne', 'common.bookMany')}</span
+			>{i18n.count(counts.books, 'common.bookOne', 'common.bookMany')}</span
 		>{#if counts.series}{' '}<span class="sep">·</span>{' '}<span class="whitespace-nowrap"
-				>{counts.series}
-				{i18n.tn(counts.series, 'common.seriesOne', 'common.seriesMany')}</span
+				>{i18n.count(counts.series, 'common.seriesOne', 'common.seriesMany')}</span
 			>{/if}
 	{/snippet}
 
@@ -405,9 +412,9 @@
 			</section>
 		{/if}
 
-		{#if shelf.editions.length}
+		{#if shownEditions.length}
 			<section id="retold" class="jump-anchor mb-12">
-				<GroupHeading name={t('audience.retoldHeading')} count={shelf.editions.length} />
+				<GroupHeading name={t('audience.retoldHeading')} count={shownEditions.length} />
 				<!-- The way up the ladder: each retelling's book page cross-links its
 				     teens edition and the full original (`editions`). -->
 				<p class="-mt-2 mb-5 max-w-2xl text-small text-muted">
@@ -416,7 +423,7 @@
 				<!-- Each retelling's next step up its ladder — the teens edition after
 				     the children's, the full original after the teens' — one tap away. -->
 				<div class="book-grid cover-rail hub-rail" use:scrollEdges>
-					{#each shelf.editions as book (book.slug)}
+					{#each shownEditions as book (book.slug)}
 						{@const next = nextRung(ladders[book.slug], book.slug)}
 						<div class="flex flex-col gap-2">
 							<BookCard {book} showAuthor perChapter hook={hub.hooks ? book.hook : ''} />
@@ -437,11 +444,11 @@
 			</section>
 		{/if}
 
-		{#if shelf.more.length}
+		{#if shownMore.length}
 			<section id="more" class="jump-anchor mb-12">
-				<GroupHeading name={t('audience.moreHeading')} count={shelf.more.length} />
+				<GroupHeading name={t('audience.moreHeading')} count={shownMore.length} />
 				<div class="book-grid cover-rail hub-rail" use:scrollEdges>
-					{#each shelf.more as book (book.slug)}
+					{#each shownMore as book (book.slug)}
 						<BookCard
 							{book}
 							showAuthor

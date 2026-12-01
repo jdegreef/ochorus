@@ -5,10 +5,11 @@
  "job_issue": 9159,
  "references": [
   {
-   "reference": "Romans 1:17b",
+   "reference": "Romans 1:17",
    "status": "mined",
-   "block_index": 7,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   }
- ]
+ ],
+ "note": "Re-quoted 2026-11-28 from the Synodal translation to the Open Word Bible (OWB), Balanced, Russian (founder decision: Russian quotes OWB everywhere). Mined rows are verbatim owb-ru at English verse numbering; self_rendered rows are allusions, the author's paraphrase, or quotations the translator renders."
 }

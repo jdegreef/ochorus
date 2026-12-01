@@ -1575,6 +1575,82 @@ CURATED_GROUND: dict[str, Artwork] = {
         "of holiness, and finds it in the low place. Replaced the crop of the "
         "designed cover, which stretched a strip of a 443px raster into bands.",
     ),
+    # Three designed covers whose picture was a stock photograph (praying
+    # hands, a woman at prayer, figures leaping on a beach) sat oddly beside
+    # museum paintings on the same shelf (cover ideas #26, founder yes
+    # 2026-11-29). Each English edition already wore its ground with live
+    # type (ENGLISH_ON_GROUND), so the ground is all that changes; the
+    # designed files stay frozen, unworn.
+    "godliness": Artwork(
+        "aic", 874, "Jean Charles Cazin", "Landscape", "c. 1895",
+        "Catherine Booth's Godliness is practical holiness preached to working "
+        "people: a rutted country road past a cottage and a field under a grey "
+        "sky, nothing lovely about it but the faithfulness of the ground. A "
+        "plain, serious picture for a plain, serious book, replacing a stock "
+        "photograph of praying hands.",
+        focus=0.3,
+    ),
+    "purity-of-heart": Artwork(
+        "aic", 97933, "Claude Monet", "Water Lily Pond", "1917–19",
+        "“Blessed are the pure in heart”: still water that holds the "
+        "sky, and lilies that open white out of it. William Booth's subject is a "
+        "heart made clean rather than kept apart, and Monet's pond is a living one. "
+        "Replaces a stock photograph of a woman at prayer.",
+    ),
+    "the-christians-secret-of-a-happy-life-4": Artwork(
+        "met", 437847, "Constant Troyon", "Road in the Woods", "mid-1840s",
+        "Hannah Whitall Smith's secret is rest: a life that walks on in trust "
+        "instead of striving. A sunlit road under tall trees, one figure going "
+        "quietly along it. Replaces a stock photograph of figures leaping on "
+        "a beach at sunset. Inset: the Met's scan keeps a strip of frame.",
+        inset=0.03,
+    ),
+    # The Ochorus Ministries house series, whose grounds were crops of stock
+    # photographs (hands on a Bible, men and women at prayer, silhouettes at
+    # sunset). Founder yes, 2026-11-29 (cover idea #26), as one set: so the
+    # series still reads as a series, the five later volumes are 19th-century
+    # American landscape, and the first a Dutch pastoral for its shepherds.
+    # Each English edition already wore its ground with live type
+    # (ENGLISH_ON_GROUND); the designed files stay frozen, unworn.
+    "men-who-tended-the-flock-2": Artwork(
+        "cma", 142285, "Adriaen van de Velde", "Sleeping Shepherds", "1663",
+        "Pastors and shepherds of the church: a flock at rest under a tree in "
+        "the evening, and the shepherds who keep it resting with them. Replaces "
+        "a stock photograph of two shepherds driving a flock at sunset.",
+        focus=0.6,
+    ),
+    "men-and-women-who-gave-everything-2": Artwork(
+        "cma", 118042, "Eugène Boudin", "The Dock of Deauville", "1891",
+        "Missionaries, evangelists and Bible teachers who left home: tall ships "
+        "at the dock under a wide sky, rigged and ready to sail. Replaces a "
+        "stock photograph of hands on an open Bible.",
+    ),
+    "women-who-moved-heaven-2": Artwork(
+        "aic", 97291, "Sanford Robinson Gifford", "Kauterskill Clove, Catskill Mountains", "1880",
+        "Ten women of prayer: a deep mountain gorge filled with golden light, "
+        "as if from a sun just out of sight. Replaces a stock photograph of "
+        "women worshipping with hands raised.",
+    ),
+    "men-who-moved-heaven": Artwork(
+        "cma", 143771, "Jasper F. Cropsey", "Mount Washington, New Hampshire", "1870",
+        "Ten men of prayer: a mountain over still water in autumn, the kind of "
+        "high place men have gone up to pray. Replaces a stock photograph of "
+        "hands open over a Bible.",
+    ),
+    "men-of-prayer-2": Artwork(
+        "cma", 148960, "Jasper F. Cropsey", "Trees and a Stream on a Hillside", "1853",
+        "Fifteen voices on prayer: a hidden stream under tall trees, a quiet "
+        "place apart. Replaces a stock photograph of two men praying over a "
+        "Bible.",
+    ),
+    "rise-up-men-of-god-2": Artwork(
+        "aic", 185185, "Thomas Doughty", "Coming Squall (Nahant Beach with a Summer Shower)", "1835",
+        "A call to men to stand up: surf breaking on the beach and a small boat "
+        "holding its course as the squall comes in. Replaces a stock photograph "
+        "of four men with arms raised against a sunset. Inset: the scan keeps "
+        "a strip of frame.",
+        inset=0.03,
+    ),
     "prayer-the-pulse-of-life": Artwork(
         "met", 11113, "Winslow Homer", "Cannon Rock", "1895",
         "Water that does not stop moving, painted from a stretch of Maine coast "
@@ -1786,89 +1862,61 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "the first stars out; low on the left a house with a lit window and smoke "
         "rising like incense, and a figure kneeling beside it. No likeness.",
     ),
-    # The Lamplighters of Gloamhaven, Book 2 — a companion to Book 1's ground:
-    # the same slate dark and the Flame's gold, now underground. A vast cavern
-    # under faint stalactites; low on the left, Tobin climbs the Black Stair
-    # with the lamp held up and a short line of Delvers on the rope behind him;
-    # faint step-slabs climb the left edge into blackness. Upper two-thirds
-    # stays cavern-dark for the white title; the subject sits wholly below it.
-    # The Lamplighters of Gloamhaven, Book 4: the darkest hour before morning — Wren
-    # on an ash ridge low left with the lamp burning low, a carved-flame waystone, and
-    # behind, the black round Cinder Hill with the ruined Workshop against a thin dawn.
     "the-hill-of-cinders": Original(
-        "66054d71012ea96e5d580ab21e4dbbb640696757b9b3c9fd6f60f5f5dedd31be",
-        "Book 4's own image, the fourth of the set: the dark just before morning. "
-        "Drawn as SVG and rendered with Chrome; generator "
-        "scripts/original_grounds/lamplighters_4.py reproduces it byte-for-byte.",
+        "b66f04b46330fce07628e5fb37ade310bb5d4cf85b0647a5fc67ae3b2006984c",
+        "A painted fantasy-novel cover: the dark before morning, one dim "
+        "lamp climbing a hill of embers.",
     ),
-    # The Lamplighters of Gloamhaven, Book 5: Midsummer morning on the moor above
-    # Harrowgate. A small company in ink along a heather ridge, a small flame resting
-    # above each head; Wren at the left end holding out the lamp; warm wind in off
-    # the hills under a sky only beginning to warm. Sky stays deep for the title.
     "the-midsummer-flame": Original(
-        "a70c31eea61f31d23113cfb7f64dd84bb8ad9723c587f72166a99d3ddf2cb976",
-        "Book 5's own image, the fifth of the set: the flame given to everyone. "
-        "Drawn as SVG and rendered with headless Chromium; generator "
-        "scripts/original_grounds/lamplighters_5.py redraws it.",
+        "c3074c10cda734d29f5f2ee5628982ce9d4a1ba7fcd331a92dccbcca1469f44e",
+        "A painted fantasy-novel cover: a flame resting on every hill at "
+        "midsummer dusk, a child with a lantern.",
     ),
-    # The Lamplighters of Gloamhaven, Book 6: the first golden morning. The Bright
-    # Mountain low on the cover, a zigzag of lit waystones up its face to a fire on
-    # the summit, a small figure holding the lamp up as the sun breaks the horizon.
-    # The last night stays deep blue above; gold only below the subtitle row.
     "morning-comes": Original(
-        "d1da4d94f2256a2b407703c6eb65d756b2d69a101282b445b65bf87160be60bb",
-        "Book 6's own image, the last of the set: the sun golden again over the "
-        "Bright Mountain. Drawn as SVG and rendered with headless Chromium; "
-        "generator scripts/original_grounds/lamplighters_6.py redraws it.",
+        "6674456d756859ba6d3fa249225d3662533e819b03a48801b17cb30b00722dd1",
+        "A painted fantasy-novel cover in daylight: the sun golden again "
+        "over the Bright Mountain, a boat on the bright water.",
     ),
-    # The Lamplighters of Gloamhaven, Book 3: one small warm light against a huge cold
-    # one — Wren on the end of a harbour wall, low left, with the lamp; across the
-    # water, low right, the glowstone city of Vaelport in hard blue-white light.
     "the-glowstone-bargain": Original(
-        "ec5545b12ddd6c6ff05af6c66752199304ff00c13059e8f3922bd73b689b986a",
-        "Book 3's own image, paired with Books 1–2: the Flame's gold beside the "
-        "glowstones' cold white. Drawn as SVG and rendered with Chrome; generator "
-        "scripts/original_grounds/lamplighters_3.py reproduces it byte-for-byte.",
+        "034ac60c29b20465a574708a99ca1625e75c22642c6787acc52dcf8930384b0b",
+        "A painted fantasy-novel cover: Vaelport harbour lit by cold "
+        "glowstones, one small gold lantern on the quay.",
     ),
     "the-black-stair": Original(
-        "2e45be614b5546455b40045df3cf2f099798c3de82483ff6967c5860aa667296",
-        "Book 2's own image, paired with Book 1's: one small gold light carried "
-        "up through the dark by a frightened boy. Drawn as SVG and rendered with "
-        "Chrome (level-up-cover's vector recipe); the lamp sits where Book 1's does.",
+        "12a4a6af657e52afd2d5606b94f4c9bad6923b5dbe45abb7d7acbfcb225022f2",
+        "A painted fantasy-novel cover: a child carrying one gold light up "
+        "the black stair under a pale moon.",
     ),
-    # The Lamplighters of Gloamhaven, Book 1 (young readers, 9–12). Emberwick
-    # at gloaming under the cursed coin of a sun: the cold Great Beacon, the
-    # Ring of lamps along the wall with most of them failing, chimney smoke —
-    # and low on the left, Wren on a roof ridge with the brass lamp on her
-    # knee, her ribbon red in its light. The sky's upper two-thirds stays deep
-    # slate for the white title; the subject sits wholly below the title band.
+    # The Lamplighters of Gloamhaven (2026-12): the series art direction the founder picked from
+    # mockups. Wordless; the type is placed for it by its layout in
+    # cover-type.css. Generator: scripts/original_grounds/series_covers/.
     "fire-against-the-dark": Original(
-        "0cc3bf1039be408899b3ca04b1d41e64c10cea87940ea4ba33000c4e1c51e021",
-        "The book's own image: one small warm light in a grey city, carried by "
-        "a child. Drawn as SVG and rendered with Chrome (level-up-cover's "
-        "vector recipe); the lamp's glow keeps clear of the subtitle and mark.",
+        "8bf075bb1142534e1d1bac6f3081ac4bca9cbdd378ce0f30196e7d28b9f2277e",
+        "A painted fantasy-novel cover: Emberwick at night, a child "
+        "lighting the street lamp, its glow lighting the fog.",
     ),
-    # Brave for God 1–4 (young readers). A mid-century travel poster, one per
-    # volume: flat sun-ray skies, a big pale sun, and a young traveller with a
-    # scarf facing a new part of the wide world. Chosen 2026-09-29 from ten
-    # lighter concepts, replacing the first set (a child on a lit trail at night).
+    # Brave for God (2026-12): the series art direction the founder picked from
+    # mockups. Wordless; the type is placed for it by its layout in
+    # cover-type.css. Generator: scripts/original_grounds/series_covers/.
     "brave-for-god": Original(
-        "699635594792348fe4eb6f3aa0f3dd13c8cbf018768d2c71154e11847f5482e9",
-        "A sea voyage: a traveller on a red headland by a lighthouse, a steamer "
-        "on the turquoise sea under a sun-ray sky. Every bright element sits below "
-        "y602, under the lowest subtitle any edition sets (lg/sw wrap to y595).",
+        "718044769ee5b9c7d0ea777e2a5127e28318f966135eb34e69919906e20a161c",
+        "A 1930s travel poster: a steamer heading out under a sunburst, the "
+        "voyage out.",
     ),
     "brave-for-god-2": Original(
-        "507568a8f1e09fbd2e023a2737ee3a3cb67f5bfd2d937f6404120749f0d3ff43",
-        "A jungle river under an orange sky: palms, a winding river and a canoe.",
+        "e74f6d22488c3b51c31376bb61587128c198284bb8c48154c10c019ce46298a6",
+        "A 1930s travel poster: a traveller with a staff crossing the "
+        "African plain toward a snow-capped mountain.",
     ),
     "brave-for-god-3": Original(
-        "1b0e419349813afa1a8a05cdc3258d850516bf6df8c786478a86f2647619955d",
-        "A desert under a magenta sky: terracotta dunes, a camel caravan, an oasis.",
+        "139773952c03c94980e62df005b6a3f11591476234309ea489fd29efe8fa8f97",
+        "A 1930s travel poster: a junk on an Asian river below blue "
+        "mountains and a pagoda.",
     ),
     "brave-for-god-4": Original(
-        "a5c690a89c4784a4e108cf74d6cc6d857a2fffe7a855582d746777728d92c343",
-        "Snowy mountains under cobalt: pines, a snowfield and a small red cabin.",
+        "7c0f4fde14b0899d4d50bdafc50d6cdfd8bbf10d61a6a5f03e6718832bb4a383",
+        "A 1930s travel poster: a canoe off a volcanic island in the South "
+        "Seas, palms leaning over the sand.",
     ),
     "growing-in-wisdom": Original(
         "fe3a7ee388b67085b7aaceab5be296a9a50e20502cb234e5c8f6fc590f34c3b6",
@@ -2362,30 +2410,31 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "A great dim question mark under stars, with a small figure standing in "
         "its glowing dot: the series mark for Real Questions.",
     ),
-    # The teen Originals series (2026-10-09): one dim series mark behind the
-    # type, as Real Questions has, with a small warm light below the subtitle.
-    # Anchored has an anchor, They Were Young a lantern; the weather changes by
-    # volume. Drawn as inline SVG and rendered like the young-reader set above.
+    # Anchored (2026-12): the series art direction the founder picked from
+    # mockups. Wordless; the type is placed for it by its layout in
+    # cover-type.css. Generator: scripts/original_grounds/series_covers/.
     "anchored-1": Original(
-        "450b00b185c9965057ea4ba88f78602600a294db278bf5e288b8a017ab705998",
-        "A great dim anchor under a starry night sea, a small boat on the "
-        "horizon with its lamp lit: the series mark for Anchored, Book 1.",
+        "f0d468ae1b2919f66117b9f081fe4046b7b27b959a2740738e87015a8ae507eb",
+        "A two-ink risograph print, pink and teal on cream: an anchor "
+        "misregistered over a halftone sun and a striped sea.",
     ),
     "anchored-2": Original(
-        "5db81673592b904b4c552e83cb68008ddf1133d3333c0b388b24dd1f7aa82d37",
-        "The same anchor as dawn breaks low on the horizon: Anchored, Book 2, "
-        "faith carried into real life.",
+        "96869553420492b23e13bd8a0045b335d061646837a19b5d34b0e50b5c59febb",
+        "The same risograph anchor in orange and blue: faith carried into "
+        "real life.",
     ),
+    # They Were Young (2026-12): the series art direction the founder picked from
+    # mockups. Wordless; the type is placed for it by its layout in
+    # cover-type.css. Generator: scripts/original_grounds/series_covers/.
     "they-were-young-1": Original(
-        "52e2b3b63ead62454b0ce29095da1425e8d0d8b90883aff209e211efba4e994f",
-        "A great dim lantern under stars over a dark hill, a small lantern "
-        "burning below it: the series mark for They Were Young, Book 1 "
-        "(Called).",
+        "351dcca475f775549708d9b5f66e846759648f2775638833d0873517e596bac4",
+        "A linocut in black and red: a young figure called at sunrise, rays "
+        "carved behind him.",
     ),
     "they-were-young-2": Original(
-        "9a093ee6ab9e364e37ee6121e7ae904e413a8b886df110fc1d92a969dbbd0c4f",
-        "The same lantern in wind and rain, its small flame bent but still "
-        "burning: They Were Young, Book 2 (Tested).",
+        "f9bcc5dcc8558ef3840f34134dd4d524fae4a16254c4d19ee39d7360ead446cf",
+        "A linocut in black and blue: a young figure tested on a rock in a "
+        "storm, lightning overhead.",
     ),
     # The adult classics the museum sources could not reach from the session
     # (2026-10-09): painterly nocturnes and dawns, one true image from each
@@ -2513,60 +2562,62 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "Book 3.",
     ),
     "they-were-young-3": Original(
-        "94b4713a3274110c4ed8af6b34216e79f6160558ae19f8aec5adb35f990b18b0",
-        "The lantern in drifting fog, its small flame still lit below it: "
-        "They Were Young, Book 3 (Questions), six who wrestled with doubt.",
+        "6618cfa92f7ac0538b7c38a1df51efe4b2938be7e905c16020b77ca25cebb629",
+        "A linocut in black and violet: a young figure asking questions "
+        "under the moon and stars.",
     ),
     "they-were-young-4": Original(
-        "1225711d49abb1a815dbb6957b09d39db16486d85f3bad0f24dc461037c31886",
-        "The lantern at first light, dawn rising behind the hill and a path "
-        "going out over it: They Were Young, Book 4 (Sent).",
+        "22ecfdbe6d1835017ed9526cd7820d43279e8e04ed2489aefc4dfead1acd8ba0",
+        "A linocut in black and gold: a young figure sent down a road over "
+        "the mountains at sunrise.",
     ),
-    # Tell Me the Story 1–7 (2026-10-13), the storybook Bible for ages 6–10: one
-    # frame held constant (a grown-up and a child reading on the near hill), a
-    # sky emblem above the type and a far scene per volume, each from its book.
+    # Tell Me the Story (2026-12): the series art direction the founder picked from
+    # mockups. Wordless; the type is placed for it by its layout in
+    # cover-type.css. Generator: scripts/original_grounds/series_covers/.
     "tell-me-the-story-1": Original(
-        "9cb96be8d005d3940f26720e670371611fe4f28a830080fa50bf15b53a89edcf",
-        "Sun, moon and stars over a fruit tree by a river: God makes "
-        "everything, and a garden for Adam and Eve.",
+        "f2955b33af2c92e5edfb66fd4f2cfddb71e92c16bb33e5ddcb4dbb6a74ac9f80",
+        "Cut paper in an arched window: a sunrise over a garden by a river, "
+        "God making everything.",
     ),
     "tell-me-the-story-2": Original(
-        "e3a3b1102dd75924904c697644ef6ffa86912910a4560a46f8854005f31ee57b",
-        "A pillar of fire over a path through the sea, its walls of water "
-        "standing up on either side and a family crossing on dry ground.",
+        "5b3888f7e510c5d5f9cf6a333701372a62dc5ded16e3aa492a47befe5c22b847",
+        "Cut paper in an arched window: walls of water standing up and a "
+        "family crossing the sea on dry ground under the pillar of fire.",
     ),
     "tell-me-the-story-3": Original(
-        "9c72301ee630cb44f60c6676d33b3d8ca30e35b67d3c9fc290d2dd1209aa8150",
-        "A gold crown over a walled city and its temple: waiting for the "
-        "king, from Samuel to Nehemiah.",
+        "59080c3a0b0aedb89eb5c72a21685f61fa4153002e65c638ead2bb9cd4f7bcb9",
+        "Cut paper in an arched window: a walled city and its temple, a "
+        "shepherd boy and his sheep before it.",
     ),
     "tell-me-the-story-4": Original(
-        "e59ad4a97b7f3209e050443d88309364933f11c96e12acc5e1fadf1a7c74b81d",
-        "One great star over a small lit stable: born in Bethlehem.",
+        "f081023269b85c50462955a895be021d002408fbbb855d797cd12502d77525fd",
+        "Cut paper in an arched window: the star over a stable in "
+        "Bethlehem, a shepherd watching.",
     ),
     "tell-me-the-story-5": Original(
-        "907c235fa129fdaf37203c08b62dae2a8cd9f664fc7133b59c1b2c554b310bc3",
-        "A fishing boat on the lake under a bright sun: the storm on the "
-        "lake, walking on the water, the loaves and fish.",
+        "e47db809bdca8317c6fd28145c6a645b892004efa68ad9a4971edbd810e20301",
+        "Cut paper in an arched window: a fishing boat on the Sea of "
+        "Galilee under a pale sun.",
     ),
     "tell-me-the-story-6": Original(
-        "0766afc20259df261f30151dafac26b69ddcdaab8424ffbedd792ee639485758",
-        "The sun rising over a garden tomb with its stone rolled away.",
+        "5859eb5a33a0654e321010299d8f6c78c77b55244a69b9c0c0dc4254344b1f53",
+        "Cut paper in an arched window: the empty tomb, its stone rolled "
+        "away, under a rainbow of dawn.",
     ),
     "tell-me-the-story-7": Original(
-        "1b2b47c9a9becfaa74bec7412cd5a1c4bc1e02b95d3a92fe68d1c0ca658289f9",
-        "A dove and three tongues of fire over a city, a road leading out "
-        "of it: wind and fire, and the light on the road.",
+        "95ebbcbf3fd52ed3f71cd774d7c687973f11d549696ce64bfc7428dfa59058a8",
+        "Cut paper in an arched window: the disciples in one room, tongues "
+        "of fire over them.",
     ),
     "tell-me-the-story-8": Original(
-        "da1db4a34ff80cfc5c66c101acace8f3f31ed96b274620d03221abbab90e2b07",
-        "The tree of life in the sky over Paul's ship sailing for a far city: "
-        "to the ends of the earth, and all things made new.",
+        "1e6fc1743c63f5253c72daca081c0a5002eb6824801b639ab0ca6db354f1c86b",
+        "Cut paper in an arched window: Paul's ship under sail toward a far "
+        "lighthouse.",
     ),
     "tell-me-the-story-9": Original(
-        "07f457869aa19e6bf8da072d7d5445f8dbc24571f8558b13d9ac6a36da793402",
-        "David's lyre in an evening sky over still waters and two sheep in a "
-        "green pasture: the songs and wise words of the Bible.",
+        "1ebaaf7ce044ab53fc1073161a4f7a0c2537358835cf434a012453ccc5bfc19f",
+        "Cut paper in an arched window: the shepherd's psalm, a figure with "
+        "a harp among sheep under the moon.",
     ),
     # The Big Story (2026-10-13), the whole Bible for teens.
     "the-big-story": Original(

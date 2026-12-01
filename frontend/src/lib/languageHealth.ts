@@ -174,7 +174,7 @@ export function nextActions(
 			? `Clear the go-live ${blocking.length === 1 ? 'blocker' : 'blockers'}: ${blocking.map((c) => c.label).join(', ')}`
 			: 'Close the remaining go-live gaps',
 		perUnit: null,
-		href: `/admin/languages/${code}#sec-readiness`,
+		href: `/languages/${code}#sec-readiness`,
 		cta: 'Open readiness'
 	});
 
@@ -201,7 +201,7 @@ export function nextActions(
 				missingBooks && mixTotal
 					? (pts.coverage.max * shelf.mix.books) / mixTotal / shelf.source.books
 					: null,
-			href: `/admin/languages/${code}#sec-${worst?.k ?? 'books'}`,
+			href: `/languages/${code}#sec-${worst?.k ?? 'books'}`,
 			cta: `Open ${worst?.k ?? 'books'}`
 		});
 	} else {
@@ -211,7 +211,7 @@ export function nextActions(
 			gain: pts.coverage.lost,
 			label: `Translate more books (${missing} of ${sourceBooks} not here yet)`,
 			perUnit: sourceBooks ? pts.coverage.max / sourceBooks : null,
-			href: `/admin/languages/${code}#sec-books`,
+			href: `/languages/${code}#sec-books`,
 			cta: 'Open books'
 		});
 	}
@@ -223,7 +223,7 @@ export function nextActions(
 			gain: pts.review.lost,
 			label: `Review ${plural(unreviewed, 'AI-translated book')}`,
 			perUnit: l.content.published_books ? pts.review.max / l.content.published_books : null,
-			href: `/admin/review?language=${code}`,
+			href: `/languages/review?language=${code}`,
 			cta: 'Open review queue'
 		});
 	}

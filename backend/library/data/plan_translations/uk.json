@@ -103,6 +103,22 @@
       "Reader address «вас» follows the uk Spurgeon editions. AI-drafted, awaiting native review."
     ]
   },
+  "new-to-the-faith": {
+    "title": "Новим у вірі",
+    "description": "П'ять із половиною тижнів для кожного, хто лише починає життя з Христом. Чарлз Сперджен зустрічає вас біля Тісної Брами з найпростішою допомогою, щоб довіритися Ісусові; а тоді Р. А. Торрі, який писав для новонавернених, показує, як добре почати, — певність спасіння, Святий Дух, церква, Біблія, молитва і свідчення. Короткі статті дорогою відповідають на питання, які ставить кожен новий християнин: що таке Євангеліє, чому помер Ісус, що означають хрещення і Вечеря Господня і як далі зростати.",
+    "note": [
+      "Job #8489 (how-to-succeed-in-the-christian-life → uk, «Як досягти успіху в християнському житті»), which backs this plan. AI-drafted, awaiting native review. «біля Тісної Брами» echoes the shipped uk title of around-the-wicket-gate («Біля Тісної Брами») as the first-steps-for-teens card does; «Що таке Євангеліє» echoes the shipped uk article title; reader address «вас» follows the uk Spurgeon editions.",
+      "seed_plans creates the (new-to-the-faith, uk) row only once every source is published in uk."
+    ]
+  },
+  "brave-for-god-24-true-stories": {
+    "title": "Відважні для Бога: 24 правдиві історії",
+    "description": "Три з половиною тижні правдивих історій для юних читачів, по одній щодня: усі чотири книжки «Відважні для Бога» — двадцять четверо звичайних людей з усіх куточків світу, які довіряли Богові й стали відважними.",
+    "note": [
+      "AI-drafted (2026-11-28); awaiting native review. Queue batch of 2026-11-28: brave-for-god-3.uk and brave-for-god-4.uk (jobs #8448, #8450) complete the four-book set in Ukrainian, so seed_plans creates the uk row and this prose ships in the same PR.",
+      "The series name is quoted verbatim from the uk book titles and series row «Відважні для Бога» (Книжка друга/третя/четверта)."
+    ]
+  },
   "faithful-with-little": {
     "title": "Вірний у малому: гроші й серце",
     "description": "Три тижні з тим, що вся Біблія каже про гроші, — по одному короткому розділу щодня. Усе належить Богові; серце за гаманцем; чесна праця, планування й борги; щедрі, як Бог; і скарб, що не минає, — а в дорозі поруч Джон Веслі, Джордж Мюллер, Чарлз Сперджен і А. В. Тозер. Кожен день закінчується однією справою на практиці, а тридцять ключових віршів книги дають ще місяць читання.",
@@ -145,5 +161,35 @@
     "note": [
       "Job #7626 (book:mortification-of-sin -> uk) wrote this: mortification-of-sin is one of the plan's three source books, so the plan prose ships with it. all-things-for-good.uk («Усе на добро») has shipped; the plan row will not appear in uk until the-bruised-reed.uk also ships, and that job should keep or deliberately revise this wording. «усе допомагає до доброго» is Kulish Rom 8:28 as all-things-for-good.uk quotes it (9×); Ватсон is that edition's spelling; Овен matches «Про умертвіння гріха у віруючих». AI-drafted."
     ]
+  },
+  "women-of-faith": {
+    "title": "Жінки віри",
+    "description": "Довша подорож із трьома видатними жінками. Ганна Віталл Сміт відкриває таємницю щасливого християнського життя, а автобіографії Аманди Беррі Сміт і Джулії А. Дж. Фут — двох чорношкірих жінок, які проповідували Євангеліє в світі дев’ятнадцятого століття, — показують, як цю таємницю прожили дорогою ціною.",
+    "note": [
+      "AI-drafted (2026-11-28), awaiting native review. Added with the book:the-christians-secret-of-a-happy-life-4 -> uk job (#8531). Prose-ahead: amanda-smith-autobiography and a-brand-plucked-from-the-fire have no uk edition yet, so the plan appears in uk once both ship."
+    ]
+  },
+  "voices-of-the-early-church": {
+    "title": "Голоси ранньої Церкви",
+    "description": "Перші християнські століття їхніми власними словами. Климент Римський пише від церкви в Римі, коли ще жило покоління самих апостолів, Ігнатій Антіохійський надсилає свої послання дорогою на мученицьку смерть, а Афанасій Олександрійський викладає серце віри — чому Сам Бог став людиною — у творі «Про втілення Слова». Короткі щоденні читання протягом приблизно чотирьох місяців.",
+    "note": [
+      "AI-drafted (2026-11-28), awaiting native review. Added with the book:on-the-incarnation -> uk job (#8505), which completes the set (Clement and Ignatius already ship in uk) and makes this plan creatable in uk. Titles follow the uk editions."
+    ]
+  },
+  "family-devotions-heroes-who-trusted-god": {
+    "title": "Сімейні читання: герої, які довіряли Богові",
+    "description": "П’ять тижнів п’ятихвилинних сімейних читань: правдиві історії трьох людей, які в усьому довіряли Богові, — щовечора один короткий розділ уголос. Джордж Мюллер і його сироти («Життя довіри (Для дітей)»), Гадсон Тейлор на шляху до Китаю («Погляд назад (Для дітей)») та Аманда Сміт, народжена в рабстві, яка молилася про пару черевиків («Історія Аманди Сміт (Для дітей)»). Кожен розділ закінчується молитвою і трьома питаннями, щоб поговорити разом.",
+    "note": [
+      "AI-drafted; awaiting native review. a-retrospect-children.uk (job #8437) completes the plan's three-book set in Ukrainian (the-life-of-trust-children.uk and amanda-smith-autobiography-children.uk already ship), so seed_plans creates the uk row and this prose ships in the same PR.",
+      "Book titles quoted verbatim from the uk editions; names as in their text (Джордж Мюллер, Гадсон Тейлор, Аманда Сміт). «Поговоріть разом» echoes the editions' own study-question opener."
+    ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "Дванадцять днів Різдва",
+    "description": "Дванадцять днів, від Різдва до навечір’я Богоявлення, з Афанасієм: уся книга Про втілення Слова, кілька розділів щодня. Навіщо Слово створило світ, як ми впали в смерть, чому мав прийти Сам Бог, хрест і порожній гріб, що провістили пророки, і відповідь тим, хто глузує. Почніть у день Різдва. Близько десяти хвилин на день."
+  },
+  "week-of-prayer-for-unity": {
+    "title": "Тиждень молитви за єдність християн",
+    "description": "Вісім днів молитви з Ендрю Мюрреєм, на тиждень з 18 по 25 січня, коли християни всюди моляться за єдність, якої просив Христос, з книги З Христом у школі молитви: молитва, якої Він навчив нас молитися разом, молитва і любов, сила спільної молитви, молитва за робітників, Дух, що молиться в нас, Христос — наш заступник і первосвященник, і служіння заступництва. Близько десяти хвилин на день."
   }
 }

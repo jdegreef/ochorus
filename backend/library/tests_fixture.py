@@ -59,6 +59,7 @@ from library.covers import (
     COVER_WIDTHS,
     OG_MANIFEST,
     RASTER_SUFFIXES,
+    THUMB_WIDTH,
     WASH_WIDTH,
     H,
     W,
@@ -90,6 +91,7 @@ from library.ingest import (
 )
 from library.localization import is_english_edition
 from library.quote_marks import mark_counts, mispaired_marks
+from library.search_aliases import cover_name
 from library.text import is_blank_title
 
 EXPECTED_MODELS = {
@@ -1296,7 +1298,7 @@ class ArticleQaShapeTests(SimpleTestCase):
 class ChapterQuestionsShapeTests(SimpleTestCase):
     """``Chapter.study_questions`` — the young-reader editions' "Talk about it"
     at the end of a chapter: the same plain-text contract as book Q&A, a short
-    set (the authoring target is three), and on every chapter of an edition
+    set (three to seven; the authoring target is three), and on every chapter of an edition
     that has them, so a family never meets a chapter that stops asking."""
 
     def test_question_sets_are_well_formed_and_complete(self):
@@ -1317,9 +1319,49 @@ class ChapterQuestionsShapeTests(SimpleTestCase):
                         c["study_questions"],
                         {"question", "answer"},
                         f"{path.name} ch.{c['order']}",
-                        count=(2, 5),
+                        count=(3, 7),
                     )
         self.assertGreaterEqual(books, 10)  # the young-reader editions, and a few adult books
+
+    # The reader draws a chapter's questions as one expandable list after the
+    # text, headed in the edition's language (``sermon_questions_title``), so a
+    # body section of its own questions shows them twice. These are the body
+    # headings the house books once ended on (After His Heart, Coram Deo, and
+    # Faithful with Little's "For groups"), in every language they shipped in.
+    _BODY_QUESTION_HEADINGS = frozenset(
+        {
+            "Questions for reflection", "For groups",
+            "ለማሰላሰያ የሚሆኑ ጥያቄዎች", "ለማሰላሰል የሚረዱ ጥያቄዎች", "ለቡድን ውይይት",
+            "أسئلة للتأمل", "أسئلة للتأمّل", "للمجموعات",
+            "Preguntas para reflexionar", "Para grupos",
+            "Questions pour la réflexion", "Pour les groupes",
+            "मनन के लिए प्रश्न", "समूहों के लिए",
+            "振り返りのための問い", "黙想のための問い", "グループで話し合うために",
+            "묵상 질문", "묵상을 위한 질문", "소그룹 나눔",
+            "Ebibuuzo eby’Okufumiitirizaako", "Ebibuuzo eby’okufumiitirizaako", "Ku lw’ebibinja",
+            "Perguntas para reflexão",
+            "Вопросы для размышления",
+            "Maswali ya kutafakari", "Kwa vikundi",
+            "Запитання для роздумів", "Для груп",
+            "Câu hỏi suy ngẫm", "Dành cho nhóm",
+        }
+    )
+
+    def test_a_chapter_with_questions_does_not_repeat_them_in_its_text(self):
+        heading = re.compile(r"<h[23][^>]*>(.*?)</h[23]>", re.S)
+        for path, rows in files_by_path().items():
+            if path.parent != BOOKS_DIR:
+                continue
+            for row in rows[1:]:
+                c = row["fields"]
+                if not c.get("study_questions"):
+                    continue
+                titles = {_TAG.sub("", h).strip() for h in heading.findall(c.get("body_html", ""))}
+                with self.subTest(book=path.name, chapter=c["order"]):
+                    self.assertFalse(
+                        titles & self._BODY_QUESTION_HEADINGS,
+                        "the reader already shows this chapter's questions; drop the body section",
+                    )
 
     def test_family_devotions_read_only_chapters_that_ask(self):
         # Each card promises "three questions to talk about together", so every
@@ -1635,6 +1677,37 @@ class CoverAssetTests(SimpleTestCase):
             copied, [], "translated edition sets the English cover title — translate it or blank it"
         )
 
+    def test_volume_name_series_set_the_volume_and_the_series(self):
+        """Every edition of a series whose cover sets the volume's own name
+        under the series (`covers.VOLUME_NAME_SERIES`) carries both: the name
+        as `cover_title` and the series as `cover_byline`. Without them its
+        cover falls back to the whole long title under "Ochorus Originals" —
+        the look the 2026-12 redesign retired — and a translation copied from
+        English would set the English series name over its own words."""
+        from library.covers import VOLUME_NAME_SERIES
+
+        english = {f["slug"]: f for f in self.books if f["language"] == "en"}
+        bad = sorted(
+            f"{f['slug']}.{f['language']}"
+            for f in self.books
+            if (f.get("series") or [None])[0] in VOLUME_NAME_SERIES
+            and (
+                not f.get("cover_title")
+                or not f.get("cover_byline")
+                or (
+                    not is_english_edition(f["language"])
+                    and f["cover_byline"] == english.get(f["slug"], {}).get("cover_byline")
+                    and f["cover_byline"] not in f["title"]
+                )
+            )
+        )
+        self.assertEqual(
+            bad,
+            [],
+            "set cover_title to the volume's name and cover_byline to the series "
+            "in the edition's language (covers.volume_cover_fields reads both)",
+        )
+
     def test_translated_editions_translate_their_hook(self):
         """A translated edition's hook is not the English one, word for word.
 
@@ -1771,7 +1844,7 @@ class CoverAssetTests(SimpleTestCase):
             cover = _cover(f)
             if not cover.endswith(RASTER_SUFFIXES):
                 continue
-            for width in (*COVER_WIDTHS, WASH_WIDTH):
+            for width in (*COVER_WIDTHS, WASH_WIDTH, THUMB_WIDTH):
                 variant = variant_url(cover, width)
                 if not (STATIC_DIR / variant.lstrip("/")).is_file():
                     missing.append(variant)
@@ -1884,9 +1957,11 @@ class CoverAssetTests(SimpleTestCase):
             # part of what the card was made from.
             # The byline the cover SETS: `cover_byline` when the book names the
             # person it is about, else its author (what `BookCover` draws).
-            author = fields.get("cover_byline") or names.get(
-                fields["author"][0], {}
-            ).get("name", fields["author"][0])
+            author = (
+                fields.get("cover_byline")
+                or cover_name(fields["author"][0], language)
+                or names.get(fields["author"][0], {}).get("name", fields["author"][0])
+            )
             blob = source.read_bytes() + "\0{}\0{}\0{}".format(
                 _cover_title(fields), fields.get("subtitle") or "", author
             ).encode()
@@ -2937,6 +3012,25 @@ class BibleInAYearTests(SimpleTestCase):
         for slug, per_day in NEW_TESTAMENT_IN_90_DAYS:
             self.assertEqual(sum(per_day), sum(whole[slug]), slug)
         self.assertEqual(sum(len(per_day) for _, per_day in NEW_TESTAMENT_IN_90_DAYS), 90)
+
+    def test_the_gospels_woven_plan_reads_every_new_testament_chapter_once(self):
+        """``new-testament-gospels-woven`` (the Canvas Church order, printed
+        on a 2027 booklet whose QR opens it) reads the same 27 books, each
+        chapter once, one a day: 260 days, so five a week fill 52 weeks. Each
+        Gospel opens one of four stretches and the letters follow it."""
+        from library.plan_seed import (
+            NEW_TESTAMENT_GOSPELS_WOVEN,
+            NEW_TESTAMENT_IN_90_DAYS,
+        )
+
+        whole = {slug: sum(per_day) for slug, per_day in NEW_TESTAMENT_IN_90_DAYS}
+        self.assertEqual(dict(NEW_TESTAMENT_GOSPELS_WOVEN), whole)
+        self.assertEqual(len(NEW_TESTAMENT_GOSPELS_WOVEN), 27)
+        self.assertEqual(sum(n for _, n in NEW_TESTAMENT_GOSPELS_WOVEN), 52 * 5)
+        order = [slug for slug, _ in NEW_TESTAMENT_GOSPELS_WOVEN]
+        gospels = ["gospel-of-matthew", "gospel-of-mark", "gospel-of-luke", "gospel-of-john"]
+        self.assertEqual([order.index(g) for g in gospels], [0, 5, 10, 17])
+        self.assertEqual(order[-1], "revelation")
         self.assertEqual(sum(sum(per_day) for _, per_day in NEW_TESTAMENT_IN_90_DAYS), 260)
 
 

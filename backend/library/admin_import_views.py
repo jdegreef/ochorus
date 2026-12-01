@@ -14,10 +14,11 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from accounts.models import AdminCapability, AdminVerb
-from accounts.permissions import IsAdminEmail, requires
+from accounts.permissions import requires
 
 from . import invalidation, upload_import
 from .audit import AdminAudited, AdminNotAudited
+from .duplicates import similar_works
 from .languages import known_codes, language_map
 from .models import AdminAction, Author
 from .serializers import AuthorSerializer
@@ -64,6 +65,7 @@ class AdminAuthorCreateView(AdminAudited, APIView):
         return Response({**AuthorSerializer(author).data, "book_count": 0}, status=201)
 
 
+@requires(AdminCapability.PUBLISH, verb=AdminVerb.APPROVE)
 class AdminImportLanguagesView(APIView):
     """GET → every language we support publishing in (not just ones with content).
 
@@ -71,14 +73,12 @@ class AdminImportLanguagesView(APIView):
     published book, which would make it impossible to import the *first* book in
     a new language. The import picker uses this fuller list instead.
 
-    Super-admin-only: document import is reserved to the ``ADMIN_EMAILS``
-    allowlist (a founder product decision, 2026-09-21). Language admins run
-    review/QA on their languages, not raw content ingestion — so the whole import
-    surface, picker included, is gated on :class:`IsAdminEmail` rather than the
-    ``PUBLISH`` capability a grantee could hold.
+    Gated on ``publish:approve`` — super admins and the Content admin role
+    (added 2026-11-26). Language admins run review/QA on their languages, not raw
+    content ingestion (a founder product decision, 2026-09-21): they hold
+    ``publish:act``, one rung below, so the whole import surface, picker
+    included, stays out of their reach.
     """
-
-    permission_classes = [IsAdminEmail]
 
     def get(self, request):
         # Every language the registry knows — the import form's target list.
@@ -87,12 +87,12 @@ class AdminImportLanguagesView(APIView):
         return Response([_language_entry(code) for code in language_map()])
 
 
+@requires(AdminCapability.PUBLISH, verb=AdminVerb.APPROVE)
 class AdminImportParseView(AdminNotAudited, APIView):
     """POST a file (+ ``kind`` = book|sermon) → detected-chapters preview, no save.
 
-    Super-admin-only (see :class:`AdminImportLanguagesView`)."""
+    Gated on ``publish:approve`` (see :class:`AdminImportLanguagesView`)."""
 
-    permission_classes = [IsAdminEmail]
     audit_exempt = (
         "Parses an upload into a preview and returns it. Nothing is written — "
         "publishing is a separate request, and that one is audited."
@@ -114,12 +114,12 @@ class AdminImportParseView(AdminNotAudited, APIView):
         return Response(result)
 
 
+@requires(AdminCapability.PUBLISH, verb=AdminVerb.APPROVE)
 class AdminImportPublishView(AdminAudited, APIView):
     """POST reviewed content → create the Book+Chapters or Sermon; return its link.
 
-    Super-admin-only (see :class:`AdminImportLanguagesView`)."""
+    Gated on ``publish:approve`` (see :class:`AdminImportLanguagesView`)."""
 
-    permission_classes = [IsAdminEmail]
     audit_action = AdminAction.Action.CONTENT_PUBLISH
 
     def audit_entry(self, request, response):
@@ -133,6 +133,8 @@ class AdminImportPublishView(AdminAudited, APIView):
             "title": data.get("title", ""),
             "chapters": data.get("chapters"),
             "source_url": (request.data.get("source_url") or "").strip(),
+            # Published past a "looks like a duplicate" warning.
+            **({"allowed_duplicate": True} if request.data.get("allow_duplicate") is True else {}),
         }
 
     def post(self, request):
@@ -171,6 +173,23 @@ class AdminImportPublishView(AdminAudited, APIView):
         author = Author.objects.filter(slug=text("author_slug")).first()
         if not author:
             return Response({"detail": "Unknown author — pick one from the list."}, status=400)
+
+        # Likely a copy of a work we already have? Show it and stop, unless the
+        # admin has seen the matches and chosen to go ahead (``allow_duplicate``).
+        if d.get("allow_duplicate") is not True:
+            matches = similar_works(kind, title, language, author.slug)
+            if matches:
+                return Response(
+                    {
+                        "detail": (
+                            f"This looks like {len(matches)} {kind}"
+                            f"{'s' if len(matches) > 1 else ''} already in the library. "
+                            "Check before publishing a second copy."
+                        ),
+                        "duplicates": matches,
+                    },
+                    status=409,
+                )
 
         if kind == "book":
             chapters = d.get("chapters") or []

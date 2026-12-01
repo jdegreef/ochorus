@@ -28,7 +28,7 @@
 		passageHref,
 		testamentKey
 	} from '$lib/bible';
-	import { BIBLE_PATHS, bibleStarts, biblePathSteps } from '$lib/bibleHub';
+	import { BIBLE_PATHS, bibleStarts, biblePathSteps, bibleStartPath } from '$lib/bibleHub';
 	import { goto } from '$app/navigation';
 	import { lookupScripture } from '$lib/scripture.svelte';
 	import { passageSuggestions, quickPassages } from '$lib/biblePassage';
@@ -80,26 +80,30 @@
 	 * locale (`BibleText`), rather than as 14-locale catalogue keys.
 	 */
 	const COPY = {
-		balanced: { en: 'Balanced', es: 'Equilibrado', fr: 'Équilibré', pt: 'Equilibrado' },
-		freeToShare: { en: 'Free to share', es: 'Libre para compartir', fr: 'Libre à partager', pt: 'Livre para compartilhar' },
+		balanced: { en: 'Balanced', es: 'Equilibrado', fr: 'Équilibré', pt: 'Equilibrado', sw: 'Uwiano', am: 'ሚዛናዊ' },
+		freeToShare: { en: 'Free to share', es: 'Libre para compartir', fr: 'Libre à partager', pt: 'Livre para compartilhar', sw: 'Huru kushirikiwa', am: 'ለማካፈል ነጻ' },
 		noteWhat: {
 			en: "A new translation of the Bible from the Hebrew and Greek, in today's English. Every sentence is translated three ways, from word-for-word to plain; Ochorus prints the Balanced one, faithful to the original and easy to read.",
 			es: 'Una nueva traducción de la Biblia hecha directamente del hebreo y el griego, en el español de hoy. Ochorus imprime su nivel Equilibrado: fiel al original y fácil de leer.',
 			fr: 'Une nouvelle traduction de la Bible faite directement à partir de l’hébreu et du grec, dans le français d’aujourd’hui. Ochorus en publie le niveau Équilibré : fidèle à l’original et facile à lire.',
-			pt: 'Uma nova tradução da Bíblia feita diretamente do hebraico e do grego, no português de hoje. O Ochorus publica o seu nível Equilibrado: fiel ao original e fácil de ler.'
+			pt: 'Uma nova tradução da Bíblia feita diretamente do hebraico e do grego, no português de hoje. O Ochorus publica o seu nível Equilibrado: fiel ao original e fácil de ler.',
+			sw: 'Tafsiri mpya ya Biblia kutoka Kiebrania na Kigiriki, kwa Kiswahili cha leo. Ochorus inachapisha kiwango chake cha Uwiano: aminifu kwa asili, na rahisi kusoma.',
+			am: 'በቀጥታ ከዕብራይስጥና ከግሪክ በዛሬው አማርኛ የተተረጎመ አዲስ የመጽሐፍ ቅዱስ ትርጉም። Ochorus ሚዛናዊ ደረጃውን ያቀርባል፦ ለመጀመሪያው ጽሑፍ ታማኝ፣ ለማንበብም ቀላል።'
 		},
 		noteFree: {
 			en: 'It is given to the public domain, so anyone may read, copy, print and share it, free.',
 			es: 'Está cedida al dominio público, así que cualquiera puede leerla, copiarla, imprimirla y compartirla, gratis.',
 			fr: 'Elle est versée au domaine public : chacun peut la lire, la copier, l’imprimer et la partager, gratuitement.',
-			pt: 'Ela foi cedida ao domínio público, então qualquer pessoa pode lê-la, copiá-la, imprimi-la e compartilhá-la, de graça.'
+			pt: 'Ela foi cedida ao domínio público, então qualquer pessoa pode lê-la, copiá-la, imprimi-la e compartilhá-la, de graça.',
+			sw: 'Imetolewa kwa umma, kwa hiyo mtu yeyote anaweza kuisoma, kuinakili, kuichapisha na kuishiriki, bure.',
+			am: 'ለሕዝብ የተሰጠ ስለ ሆነ ማንም ሰው በነጻ ሊያነበው፣ ሊገለብጠው፣ ሊያትመውና ሊያካፍለው ይችላል።'
 		},
-		moreAbout: { en: 'More about the translation', es: 'Más sobre la traducción', fr: 'En savoir plus sur la traduction', pt: 'Mais sobre a tradução' },
-		passagesOn: { en: 'Passages on', es: 'Pasajes sobre', fr: 'Passages sur', pt: 'Passagens sobre' },
-		chooseWay: { en: 'Choose a way in', es: 'Elegir por dónde entrar', fr: 'Choisir par où entrer', pt: 'Escolher por onde entrar' },
-		newToBible: { en: 'New to the Bible', es: 'Nuevo en la Biblia', fr: 'Nouveau dans la Bible', pt: 'Novo na Bíblia' },
-		showCovers: { en: 'Show covers', es: 'Ver portadas', fr: 'Afficher les couvertures', pt: 'Ver capas' },
-		aboutOwb: { en: 'About the Open Word Bible', es: 'Acerca de la Open Word Bible', fr: 'À propos de l’Open Word Bible', pt: 'Sobre a Open Word Bible' }
+		moreAbout: { en: 'More about the translation', es: 'Más sobre la traducción', fr: 'En savoir plus sur la traduction', pt: 'Mais sobre a tradução', sw: 'Zaidi kuhusu tafsiri hii', am: 'ስለ ትርጉሙ ተጨማሪ' },
+		passagesOn: { en: 'Passages on', es: 'Pasajes sobre', fr: 'Passages sur', pt: 'Passagens sobre', sw: 'Vifungu kuhusu', am: 'ክፍሎች በርዕስ' },
+		chooseWay: { en: 'Choose a way in', es: 'Elegir por dónde entrar', fr: 'Choisir par où entrer', pt: 'Escolher por onde entrar', sw: 'Chagua pa kuanzia', am: 'የመግቢያ መንገድ ይምረጡ' },
+		newToBible: { en: 'New to the Bible', es: 'Nuevo en la Biblia', fr: 'Nouveau dans la Bible', pt: 'Novo na Bíblia', sw: 'Mgeni katika Biblia', am: 'ለመጽሐፍ ቅዱስ አዲስ ከሆኑ' },
+		showCovers: { en: 'Show covers', es: 'Ver portadas', fr: 'Afficher les couvertures', pt: 'Ver capas', sw: 'Onyesha majalada', am: 'ሽፋኖችን አሳይ' },
+		aboutOwb: { en: 'About the Open Word Bible', es: 'Acerca de la Open Word Bible', fr: 'À propos de l’Open Word Bible', pt: 'Sobre a Open Word Bible', sw: 'Kuhusu Open Word Bible', am: 'ስለ Open Word Bible' }
 	} satisfies Record<string, BibleText>;
 	const say = (text: BibleText) => bibleText(text, lang);
 
@@ -237,7 +241,7 @@
 </script>
 
 <Seo
-	title={`${t('nav.bible')} — Ochorus`}
+	title={`${t('bible.metaTitle')} — Ochorus`}
 	description={t('bible.tagline')}
 	{canonical}
 	{hreflang}
@@ -258,11 +262,9 @@
 		meta={books.length ? counts : undefined}
 	/>
 	{#snippet counts()}
-		{books.length}
-		{i18n.tn(books.length, 'common.bookOne', 'common.bookMany')}
+		{i18n.count(books.length, 'common.bookOne', 'common.bookMany')}
 		{#if chapters}
-			· {chapters.toLocaleString(lang)}
-			{i18n.tn(chapters, 'book.chapterOne', 'book.chaptersMany')}
+			· {i18n.count(chapters, 'book.chapterOne', 'book.chaptersMany', chapters.toLocaleString(lang))}
 		{/if}
 	{/snippet}
 	<!-- What the translation is, where a reader first wonders: who made it, what
@@ -403,7 +405,7 @@
 							{#snippet progress()}
 								<ProgressBar
 									percent={(done / plan.day_count) * 100}
-									label={`${plan.title}: ${done} ${t('plans.of')} ${plan.day_count} ${t('plans.days')}`}
+									label={`${plan.title}: ${i18n.unit('plans.days', `${done} ${t('plans.of')} ${plan.day_count}`)}`}
 								/>
 							{/snippet}
 						</ContinueRow>
@@ -446,13 +448,20 @@
 					<button type="button" class="chip" class:active={!startPath} aria-pressed={!startPath} onclick={() => (pathId = 'first')}
 						>{say(COPY.newToBible)}</button
 					>
+					<!-- Each path is a link to its own page (/bible/start/<slug>/), so
+					     the prerendered hub links all four and the crawl reaches them; a
+					     plain click shows the path in place instead, as before. -->
 					{#each BIBLE_PATHS as p (p.id)}
-						<button
-							type="button"
+						<a
+							href={localizeHref(bibleStartPath(p.slug))}
 							class="chip"
 							class:active={pathId === p.id}
-							aria-pressed={pathId === p.id}
-							onclick={() => (pathId = p.id)}>{say(p.label)}</button
+							aria-current={pathId === p.id ? 'true' : undefined}
+							onclick={(e) => {
+								if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+								e.preventDefault();
+								pathId = p.id;
+							}}>{say(p.label)}</a
 						>
 					{/each}
 				</div>
@@ -514,7 +523,9 @@
 					{/if}
 				</div>
 				{#each testament.divisions as group (group.division.id)}
-					<section class="bible-division">
+					<!-- Its own anchor (/bible/#gospels), so a division can be linked and
+					     the canon strip's division names can jump to it. -->
+					<section class="bible-division" id={group.division.id}>
 						<GroupHeading as="h3" name={t(divisionKey(group.division.id))} count={group.books.length} />
 						{#if asCovers}
 							<BibleCoverGrid books={group.books} bind:open={openBook} {placeOf} {linksOf} />
@@ -744,6 +755,9 @@
 	}
 	.bible-testament + .bible-testament {
 		margin-top: 3rem;
+	}
+	.bible-division {
+		scroll-margin-top: calc(var(--pinned-offset, 5rem) + 0.5rem);
 	}
 	.bible-division + .bible-division {
 		margin-top: 2.25rem;

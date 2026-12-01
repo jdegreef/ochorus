@@ -237,7 +237,7 @@ class AliasSearchTests(TestCase):
 
 class NamesInEachLanguageTests(SimpleTestCase):
     """A reader types the name the way their language writes it
-    (library/data/author_names.json)."""
+    (library/data/author_names/names.json)."""
 
     def people(self, slug, name):
         from .search_aliases import other_names

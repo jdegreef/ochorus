@@ -11,6 +11,12 @@
 		     --bg. The boot script below repaints it for a reader who chose
 		     another theme or palette. -->
 		<meta name="theme-color" content="#faf6ef" />
+		<!-- Lets Google show a page's image large (Discover, image results): a
+		     book's share card is 1200x630 for exactly that, and without this the
+		     default is a thumbnail. `googlebot` rather than `robots`, because a
+		     page that already states a robots directive is how
+		     `markUnadvertisedNoindex` knows to leave it alone. -->
+		<meta name="googlebot" content="max-image-preview:large" />
 		<link rel="manifest" href="/manifest.json" />
 		<!-- Tab icon is the wordmark's own capital O, not the book-and-quill mark.
 		     The mark is hairline artwork: at 16px it collapses into an unreadable

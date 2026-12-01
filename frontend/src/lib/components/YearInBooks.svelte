@@ -9,7 +9,7 @@
 	import { readingGoal, BOOKS_GOAL_MAX, BOOKS_GOAL_MIN } from '$lib/readingGoal.svelte';
 	import { readingPace } from '$lib/readingPace.svelte';
 	import { localToday } from '$lib/streak';
-	import { goalPace, yearStats, yearsWithData } from '$lib/yearInBooks';
+	import { goalPace, lookBackYear, yearStats, yearsWithData } from '$lib/yearInBooks';
 	import type { BookSummary } from '$lib/library-public';
 	import type { ProgressRecord, WorkKind } from '$lib/reading-schema';
 	import BookCover from './BookCover.svelte';
@@ -43,7 +43,8 @@
 	const thisYear = Number(today.slice(0, 4));
 	const days = $derived(readingActivity.days());
 	const years = $derived(yearsWithData(progress, days, thisYear));
-	let year = $state(thisYear);
+	// In early January the home card's look-back lands on the year just gone.
+	let year = $state(lookBackYear(new Date()) ?? thisYear);
 
 	const stats = $derived(
 		yearStats({ progress, books, days, year, wpm: readingPace.wpm })

@@ -28,7 +28,7 @@
 		/>
 		<div class="grid items-stretch gap-x-6 gap-y-7 sm:grid-cols-2 lg:grid-cols-3">
 			{#each plans as plan (plan.slug)}
-				<PlanShelfCard {plan} headingLevel={3} />
+				<PlanShelfCard {plan} headingLevel={3} home />
 			{/each}
 		</div>
 	</section>

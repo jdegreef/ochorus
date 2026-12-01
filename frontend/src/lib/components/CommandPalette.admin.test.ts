@@ -102,7 +102,7 @@ describe('CommandPalette admin shortcuts', () => {
 		await vi.advanceTimersByTimeAsync(250);
 		flushSync();
 		const link = document.querySelector<HTMLAnchorElement>('[aria-label="Open Humility in admin"]');
-		expect(link?.getAttribute('href')).toMatch(/\/admin\/books\/humility\/?$/);
+		expect(link?.getAttribute('href')).toMatch(/\/content\/books\/humility\/?$/);
 		expect(document.querySelector('[aria-label="Open Do You Pray? in admin"]')).not.toBeNull();
 		// Down past "Show all results" to the book hit, then ⌘↵.
 		const key = (k: string, extra: KeyboardEventInit = {}) =>
@@ -111,11 +111,11 @@ describe('CommandPalette admin shortcuts', () => {
 		for (let i = 0; i < at; i++) key('ArrowDown');
 		flushSync();
 		key('Enter', { metaKey: true });
-		expect(gotoSpy).toHaveBeenLastCalledWith(expect.stringMatching(/\/admin\/books\/humility\/?$/));
+		expect(gotoSpy).toHaveBeenLastCalledWith(expect.stringMatching(/\/content\/books\/humility\/?$/));
 		// Plain ↵ still opens the reader page.
 		key('Enter');
 		expect(gotoSpy).toHaveBeenLastCalledWith(expect.stringMatching(/\/books\/humility\/?$/));
-		expect(gotoSpy.mock.lastCall![0]).not.toContain('/admin/');
+		expect(gotoSpy.mock.lastCall![0]).not.toContain('/content/');
 	});
 
 	it('sends an author hit to the admin author list, searched for them', async () => {
@@ -129,7 +129,7 @@ describe('CommandPalette admin shortcuts', () => {
 		await vi.advanceTimersByTimeAsync(250);
 		flushSync();
 		const link = document.querySelector<HTMLAnchorElement>('[aria-label="Open Andrew Murray in admin"]');
-		expect(link?.getAttribute('href')).toMatch(/\/admin\/authors\/?\?q=Andrew%20Murray$/);
+		expect(link?.getAttribute('href')).toMatch(/\/content\/authors\/?\?q=Andrew%20Murray$/);
 	});
 
 	it("opens a language's admin page by its English name or code", () => {

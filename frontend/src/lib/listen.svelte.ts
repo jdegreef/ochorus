@@ -10,6 +10,7 @@ import {
 	unbindMediaSession,
 	type ListenMedia
 } from './listenMedia';
+import { LISTEN_ENABLED } from './listenFlag';
 
 /**
  * "Listen" mode — reads the open chapter aloud with the browser's built-in
@@ -93,7 +94,7 @@ function loadPrefs(): Stored {
 }
 
 class Listen {
-	readonly supported = browser && 'speechSynthesis' in window;
+	readonly supported = LISTEN_ENABLED && browser && 'speechSynthesis' in window;
 	/**
 	 * Whether to DRAW the Listen controls — `supported`, except in the
 	 * prerender, which assumes it. Every browser the site targets has speech
@@ -106,7 +107,7 @@ class Listen {
 	 * the rare browser without it sees a change, and that one removes a button.
 	 * Logic still asks `supported`.
 	 */
-	readonly offered = !browser || this.supported;
+	readonly offered = LISTEN_ENABLED && (!browser || this.supported);
 
 	status = $state<'idle' | 'playing' | 'paused'>('idle');
 	/** Index of the paragraph being spoken; -1 when idle. */

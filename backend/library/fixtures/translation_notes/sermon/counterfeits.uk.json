@@ -1,0 +1,55 @@
+{
+ "kind": "sermon",
+ "slug": "counterfeits",
+ "language": "uk",
+ "job_issue": 8884,
+ "references": [
+  {
+   "reference": "Numbers 32:23",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 John 1:7",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Exodus 7:9-10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Exodus 7:11b",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Exodus 7:12",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Matthew 15:13",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Mark 5:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Zechariah 4:6b",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Luke 24:49b",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  },
+  {
+   "reference": "Acts 1:5",
+   "status": "mined",
+   "source_file": "Kulish (1905) Bible text"
+  }
+ ]
+}

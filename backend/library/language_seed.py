@@ -463,35 +463,28 @@ SEED_LANGUAGES: dict[str, dict] = {
     "ru": {
         "name": "Russian",
         "native": "Русский",
-        # The Synodal translation (Синодальный перевод: NT 1862, whole Bible
-        # 1876) — PUBLIC DOMAIN, and still the Bible of nearly every Russian-
-        # speaking church, Orthodox and Protestant alike, so the verses a reader
-        # meets in a Spurgeon or Moody translation are the ones they already
-        # know. No credit line is owed and no bibleCredit.ts entry.
+        # The Open Word Bible, Russian Balanced (CC0), bundled as
+        # data/bible/owb-ru-b.json.gz (scripts/build_owb_bible.py --language
+        # ru) and served offline by translation.fetch_chapter (founder
+        # decision, 2026-11-28: every Russian work quotes OWB, as Amharic,
+        # Swahili, Japanese and Vietnamese do). It replaced the Synodal
+        # translation (Take Root `synodal`, 1876, public domain), which needed
+        # the network and served the Psalms in LXX numbering (Eng Ps 23 = Пс
+        # 22), a trap every Russian job had to remember. OWB uses English
+        # numbering and is complete (66 books) and CC0, so no credit line is
+        # owed and no bibleCredit.ts entry.
         #
-        # Pre-1918 in origin, but Take Root serves it in modern spelling (no ѣ,
-        # no hard signs), which is how it is printed today.
-        #
-        # An Open Word Bible in Russian is in progress (2026-11). If it should
-        # become the authoritative text for translations, that is a one-line
-        # change here — make it BEFORE the first Russian content job, since every
-        # job quotes scripture verbatim from this code and a later switch means
-        # re-quoting what has shipped.
-        #
-        # `bible` is the Take Root code, verified 2026-11-14 against
-        # api.takeroot.bible/api/bible/translations/ ("Synodal Translation
-        # (1876)", public domain): JHN 1 returns 51 verses, and John 15:4 reads
-        # «Пребудьте во Мне, и Я в вас», as expected. Re-check with
-        # CHECK_BIBLE_CODES=1 uv run python manage.py test \
-        #     library.tests_languages.LanguageSeedTableTests
-        "bible": "synodal",
+        # The ~117 Russian works shipped before the switch quote Synodal and
+        # are being re-quoted to OWB; until each is, it keeps Synodal wording
+        # and Synodal verse numbers.
+        "bible": "owb-ru",
         # The NAME of the text, not a description: the translation prompt says
         # "use the supplied {bible_label} wording", so this is what it quotes.
-        "bible_label": "Синодальный перевод",
-        # Protestant register, but in the shared Synodal vocabulary every
-        # Russian church uses: Бог, Господь, Святой Дух. "abide" is the Synodal's
-        # own John 15:4 (пребудьте) and "the flesh" its Romans 8 плоть. A draft
-        # for native review.
+        "bible_label": "Open Word Bible (OWB), Balanced",
+        # Protestant register, in the shared vocabulary every Russian church
+        # uses: Бог, Господь, Святой Дух. "abide" is OWB's own John 15:4
+        # (пребывайте, as the Synodal's пребудьте) and "the flesh" its Romans 8
+        # плоть. A draft for native review.
         "glossary": {
             "justification": "оправдание",
             "sanctification": "освящение",
@@ -504,6 +497,69 @@ SEED_LANGUAGES: dict[str, dict] = {
             "godliness": "благочестие",
             "intercession": "ходатайство / заступничество",
             "surrender": "предание себя Богу / посвящение",
+        },
+    },
+    "zh": {
+        "name": "Chinese (Simplified)",
+        "native": "简体中文",
+        # The Open Word Bible, Chinese Balanced (CC0), bundled as
+        # data/bible/owb-zh-b.json.gz (scripts/build_owb_bible.py --language
+        # zh) and served offline by translation.fetch_chapter (founder
+        # decision, 2026-11-30: Chinese quotes OWB from its first work, as
+        # Amharic, Swahili, Japanese, Vietnamese and Russian do). OWB-zh is
+        # complete (66 books), uses English verse numbering and is CC0, so no
+        # credit line is owed and no bibleCredit.ts entry. The Chinese Union
+        # Version (Take Root `cus`, 1919, public domain) is the fallback only.
+        #
+        # Built with 他/你 for God (the deity_pronoun default, as the Union
+        # Version prints it), not the honorific 祂/祢: OWB-zh leaves some of
+        # God's pronouns outside that setting, so 祂 would switch forms mid-verse.
+        # Its divine name is 上主 (not the Union Version's 耶和华) and it says 神.
+        #
+        # Code `zh`, not `zh-hans`: the URL prefix and the fixture file names
+        # are two-letter elsewhere in the code. Search engines are told `zh-Hans`
+        # in hreflang (frontend seo.hreflangTag); `<html lang>` stays `zh`.
+        "bible": "owb-zh",
+        # The NAME of the text, not a description: the translation prompt says
+        # "use the supplied {bible_label} wording", so this is what it quotes.
+        "bible_label": "Open Word Bible (OWB), Balanced",
+        # smartQuotes.ts curls straight marks, but nothing supplies 《》 or the
+        # full-width forms, and the reader cannot remove the spaces English
+        # leaves after punctuation, so the translation sets them (see
+        # Language.typography).
+        "typography": (
+            "Set Simplified Chinese typography in the text itself. It overrides "
+            "the rules above on preserving HTML entities and keeping English name "
+            "forms wherever they conflict. Quotations in mainland marks: “ ” "
+            "outside, ‘ ’ inside a quotation — including each &quot; entity or "
+            "straight quote in the source, which are quotation marks, not "
+            "entities to preserve; never 「 」 and never a straight \". Book "
+            "titles in 《 》. Full-width ，。、；：？！ and （ ）, no spaces "
+            "between words or after punctuation, the ellipsis as …… and the dash "
+            "as ——. Verse references in Western digits: 约翰福音 15:4. Personal "
+            "names take their established Chinese forms (司布真, 慕安得烈, 戴德生, "
+            "班扬, 慕迪) and otherwise a standard transliteration with the "
+            "middle dot (约翰·卫斯理), never left in Latin letters. No italics "
+            "for emphasis in Chinese: keep the source's <em> tags, which the "
+            "reader sets upright."
+        ),
+        # Protestant mainland register: 神 (never 天主), 圣灵, 主. "abide" is
+        # OWB's own John 15:4 (留在我里面) and "the flesh" its Romans 8 肉体;
+        # 称义 is its Romans 5:1 (被称为义), 敬虔 its 1 Timothy 4:7, 代求 its
+        # 1 Timothy 2:1. Mainland punctuation: “ ” and ‘ ’, 《》 for titles,
+        # ……, ——. A draft for native review.
+        "glossary": {
+            "justification": "称义",
+            "sanctification": "成圣",
+            "atonement": "赎罪 / 救赎",
+            "grace": "恩典",
+            "the flesh": "肉体",
+            "abide": "留在（基督里）/ 常在",
+            "the Holy Spirit": "圣灵",
+            "the Lord": "主",
+            "godliness": "敬虔",
+            "intercession": "代求 / 代祷",
+            "surrender": "降服 / 献上自己",
         },
     },
 }

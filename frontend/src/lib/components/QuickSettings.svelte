@@ -62,8 +62,12 @@
 		title={t('settings.title')}
 		onclick={() => (open = !open)}
 	>
-		<Icon name="gear" size={19} />
-		<!-- The palette in use, as a dot on the gear: says there are colours in
+		<!-- "Aa", not a gear (nav/footer review #7): this opens display settings
+		     (theme, colours, font, width), and a gear beside Sign in read as
+		     "account settings". Reading apps use the same glyph. Hidden from
+		     assistive tech: the button's label already says what it is. -->
+		<span class="prefs-aa" aria-hidden="true">Aa</span>
+		<!-- The palette in use, as a dot on the glyph: says there are colours in
 		     here to choose. Hidden on the house palette, where it would say
 		     nothing. -->
 		{#if palette.current !== 'parchment'}

@@ -27,6 +27,12 @@
 export const SHELL_ROUTES = [
 	'/admin',
 	'/admin/*',
+	'/content',
+	'/content/*',
+	'/languages',
+	'/languages/*',
+	'/crm',
+	'/crm/*',
 	'/settings',
 	'/favorites',
 	'/notebook',

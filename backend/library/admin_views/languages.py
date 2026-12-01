@@ -23,7 +23,7 @@ from rest_framework.views import APIView
 from accounts.models import AdminCapability, AdminVerb
 from accounts.permissions import requires
 
-from .. import golive, readiness
+from .. import golive, golive_steps, readiness
 from ..audit import AdminAudited
 from ..language_seed import SEED_LANGUAGES
 from ..language_suggestions import licence_for, suggestions
@@ -571,3 +571,43 @@ def language_settings(lang: Language) -> dict:
         "missing_glossary_terms": missing_glossary_terms(lang.glossary),
         "repo_managed": lang.code in SEED_LANGUAGES or lang.is_source,
     }
+
+
+@requires(
+    AdminCapability.LANGUAGE_ADMIN,
+    verbs={"GET": AdminVerb.VIEW, "POST": AdminVerb.ACT},
+    language_arg="code",
+)
+class AdminLanguageGoLiveStepsView(AdminAudited, APIView):
+    """The launch steps outside the app (`golive_steps`), and their hand ticks.
+
+    GET lists them for the language; POST ``{"step": id, "done": bool}`` ticks
+    or unticks one. The tick IS the audit row, so the activity log and this
+    checklist can't disagree.
+    """
+
+    audit_action = AdminAction.Action.LANGUAGE_SETTINGS
+
+    def audit_entry(self, request, response):
+        return golive_steps.target_for(response.data["code"]), {
+            "golive_step": response.data["step"],
+            "done": response.data["done"],
+        }
+
+    def get(self, request, code):
+        lang = Language.objects.filter(code=code.lower()).first()
+        if lang is None:
+            return Response({"detail": "Unknown language."}, status=status.HTTP_404_NOT_FOUND)
+        return Response({"code": lang.code, "steps": golive_steps.report(lang.code)})
+
+    def post(self, request, code):
+        lang = Language.objects.filter(code=code.lower()).first()
+        if lang is None:
+            return Response({"detail": "Unknown language."}, status=status.HTTP_404_NOT_FOUND)
+        step = golive_steps.by_id(str(request.data.get("step") or ""))
+        if step is None:
+            return Response({"detail": "Unknown step."}, status=status.HTTP_400_BAD_REQUEST)
+        done = request.data.get("done")
+        if not isinstance(done, bool):
+            return Response({"detail": "done must be true or false."}, status=status.HTTP_400_BAD_REQUEST)
+        return Response({"code": lang.code, "step": step.id, "done": done})

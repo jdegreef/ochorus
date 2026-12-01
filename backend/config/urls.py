@@ -108,6 +108,17 @@ urlpatterns = [
         lazy_view("library.admin_views.content", "AdminTranslationMarkCurrentView"),
         name="admin-translation-mark-current",
     ),
+    # Each language's Bible and the works still quoting its old one.
+    path(
+        "api/admin/bibles/",
+        lazy_view("library.admin_views.bibles", "AdminBiblesView"),
+        name="admin-bibles",
+    ),
+    path(
+        "api/admin/bibles/requote/",
+        lazy_view("library.admin_views.bibles", "AdminRequoteJobView"),
+        name="admin-bibles-requote",
+    ),
     path(
         "api/admin/language-health/",
         lazy_view("library.admin_views.health", "AdminLanguageHealthView"),
@@ -134,9 +145,39 @@ urlpatterns = [
         name="admin-audit-dismiss",
     ),
     path(
+        "api/admin/status/",
+        lazy_view("library.admin_views.status", "AdminStatusView"),
+        name="admin-status",
+    ),
+    path(
+        "api/admin/status/deploys/",
+        lazy_view("library.admin_views.ops", "AdminPendingDeployView"),
+        name="admin-status-deploys",
+    ),
+    path(
+        "api/admin/status/deploy-now/",
+        lazy_view("library.admin_views.ops", "AdminDeployNowView"),
+        name="admin-status-deploy-now",
+    ),
+    path(
+        "api/admin/status/prs/",
+        lazy_view("library.admin_views.ops", "AdminOpenPRsView"),
+        name="admin-status-prs",
+    ),
+    path(
+        "api/admin/status/chores/",
+        lazy_view("library.admin_views.ops", "AdminChoresView"),
+        name="admin-status-chores",
+    ),
+    path(
         "api/admin/activity/",
         lazy_view("library.admin_views.activity", "AdminActivityView"),
         name="admin-activity",
+    ),
+    path(
+        "api/admin/my-work/",
+        lazy_view("library.admin_views.my_work", "AdminMyWorkView"),
+        name="admin-my-work",
     ),
     path(
         "api/admin/engagement/",
@@ -224,6 +265,16 @@ urlpatterns = [
         name="admin-review-verse",
     ),
     path(
+        "api/admin/jobs/",
+        lazy_view("library.admin_views.jobs_board", "AdminJobsBoardView"),
+        name="admin-jobs-board",
+    ),
+    path(
+        "api/admin/jobs/action/",
+        lazy_view("library.admin_views.jobs", "AdminJobActionView"),
+        name="admin-jobs-action",
+    ),
+    path(
         "api/admin/translation-jobs/",
         lazy_view("library.admin_views.jobs", "AdminTranslationJobsView"),
         name="admin-translation-jobs",
@@ -232,6 +283,11 @@ urlpatterns = [
         "api/admin/team/",
         lazy_view("library.admin_views.team", "AdminTeamView"),
         name="admin-team",
+    ),
+    path(
+        "api/admin/onboarding/",
+        lazy_view("library.admin_views.onboarding", "AdminOnboardingView"),
+        name="admin-onboarding",
     ),
     path(
         "api/admin/roles/",
@@ -439,6 +495,12 @@ urlpatterns = [
         "api/admin/languages/<str:code>/deploy-check/",
         lazy_view("library.admin_views.languages", "AdminLanguageDeployCheckView"),
         name="admin-language-deploy-check",
+    ),
+    # The launch steps outside the app (edge rule, Search Console, …), ticked by hand.
+    path(
+        "api/admin/languages/<str:code>/golive-steps/",
+        lazy_view("library.admin_views.languages", "AdminLanguageGoLiveStepsView"),
+        name="admin-language-golive-steps",
     ),
     path("api/emails/", include("emails.urls")),
     path("api/feedback/", include("feedback.urls")),

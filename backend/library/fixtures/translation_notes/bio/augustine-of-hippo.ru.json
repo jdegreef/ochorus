@@ -5,22 +5,17 @@
  "job_issue": 9172,
  "references": [
   {
-   "reference": "Romans 13:13b",
+   "reference": "Romans 13:13-14",
    "status": "mined",
-   "block_index": 22,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   },
   {
-   "reference": "Romans 13:14",
+   "reference": "Romans 14:1",
    "status": "mined",
-   "block_index": 22,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
-  },
-  {
-   "reference": "Romans 14:1a",
-   "status": "mined",
-   "block_index": 22,
-   "source_file": "Синодальный перевод (Take Root synodal) Bible text"
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
   }
- ]
+ ],
+ "note": "Re-quoted 2026-11-28 from the Synodal translation to the Open Word Bible (OWB), Balanced, Russian (founder decision: Russian quotes OWB everywhere). Mined rows are verbatim owb-ru at English verse numbering; self_rendered rows are allusions, the author's paraphrase, or quotations the translator renders."
 }

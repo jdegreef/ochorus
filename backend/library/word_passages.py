@@ -22,8 +22,8 @@ an example of "art" that is about painting would teach the wrong thing.
 the books of ``the-bible`` series) is not one of "the classics": its verses
 using the word come back on their own (``bible_verses_for``), read from the
 bundled OWB text, each linked to the chapter in the library's Bible. OWB is a
-modern translation, so an archaic word ("peradventure") has none — an empty
-list, honestly, rather than another Bible's wording.
+modern translation, so an archaic word ("peradventure") has none; those
+words are answered from the ASV instead, and say so (``bible_verses_for``).
 
 English only: the glossary is English, and so are the works it quotes.
 """
@@ -40,6 +40,8 @@ from django.db import connection
 BIBLE_SERIES = "the-bible"
 #: The Bible text the verses are read from (``bible_store``).
 BIBLE = "owb-en"
+#: The name each quoted translation is shown under.
+BIBLE_NAMES = {BIBLE: "Open Word Bible", "asv": "American Standard Version"}
 
 #: Glossary words that are also an everyday word with another sense: match the
 #: archaic use only. The regex runs on the served text; the phrase feeds the
@@ -193,11 +195,23 @@ def passages_for(word: str) -> list[dict]:
 
 
 def bible_verses_for(word: str, limit: int = LIMIT) -> list[dict]:
-    """Up to ``limit`` OWB verses using ``word`` (the same whole-word rule as
-    the passages), from different books of the Bible, in a stable
-    word-specific order, then canonical order for reading. Each is
-    ``{ref, before, match, after, href}``; ``href`` opens the chapter in the
-    library's Bible ("" when the library doesn't print that book)."""
+    """Up to ``limit`` verses using ``word`` (the same whole-word rule as the
+    passages), from different books of the Bible, in a stable word-specific
+    order, then canonical order for reading. Each is ``{ref, before, match,
+    after, href, bible}``; ``href`` opens the chapter in the library's Bible
+    ("" when the library doesn't print that book), ``bible`` names the
+    translation quoted.
+
+    OWB first. OWB is a modern translation, so most of the glossary's old
+    words are not in it; for those the ASV (public domain, the KJV-era
+    wording the classics quote) answers instead, labelled as the ASV —
+    founder decision 2026-11-28. A word in neither is an honest empty list."""
+    from . import bible_store
+
+    return _verses_in(BIBLE, word, limit) or _verses_in(bible_store.ASV, word, limit)
+
+
+def _verses_in(bible_code: str, word: str, limit: int) -> list[dict]:
     import pythonbible as bible
 
     from . import bible_store
@@ -206,7 +220,7 @@ def bible_verses_for(word: str, limit: int = LIMIT) -> list[dict]:
     pattern = pattern_for(word)
     needle = PHRASES.get(word, (None, word))[1].split()[-1].split("-")[0]
     try:
-        rows = bible_store.containing(BIBLE, needle)
+        rows = bible_store.containing(bible_code, needle)
     except Exception:
         return []
     hits = [(vid, text, m) for vid, text in rows if (m := pattern.search(text))]
@@ -234,6 +248,7 @@ def bible_verses_for(word: str, limit: int = LIMIT) -> list[dict]:
                 "after": after,
                 # A Bible chapter's URL is its Bible number (library.chapter_urls).
                 "href": f"/books/{slug}/{chapter}/" if slug and chapter in printed else "",
+                "bible": BIBLE_NAMES[bible_code],
             }
         )
     return out

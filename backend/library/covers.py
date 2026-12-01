@@ -84,6 +84,12 @@ COVER_WIDTHS = (320, 640)
 #: densities, and a third would break that pairing. ~3 KB, so the band (the
 #: page's largest image, so its LCP) paints early on a slow phone.
 WASH_WIDTH = 96
+#: The variant a FIXED small slot asks for (`coverThumbSrcset`): the 40px topic
+#: fans, the 48px search rows and the shelf-card fans, at 1x with the 320 as
+#: 2x. Those slots used to fetch the 320 at 1x, four times the pixels they
+#: paint. Not in `COVER_WIDTHS` for the wash's reason: it would break the 1x/2x
+#: pairing the 128px+ covers rely on.
+THUMB_WIDTH = 160
 
 
 def art_url(slug: str) -> tuple[str, str]:
@@ -802,6 +808,37 @@ def ink_contrast(plate, slug: str, rows: dict) -> dict:
     return out
 
 
+#: The Originals series whose covers set each volume's OWN name as the title
+#: and the series as the kicker above it (the `storybook`, `linocut` and `riso`
+#: layouts in the frontend's `coverLayouts.BOOK_LAYOUT`, 2026-12): a Tell Me the
+#: Story cover reads "In the Beginning" under "Tell Me the Story", not a ninth
+#: "Tell Me the Story". Each edition carries that in `cover_title` (the volume's
+#: name) and `cover_byline` (the series, in its language), so a new edition
+#: must set both — `translate_book` fills them with `volume_cover_fields`, and
+#: `tests_fixture` fails an edition that has neither.
+VOLUME_NAME_SERIES = frozenset({"tell-me-the-story", "they-were-young", "anchored"})
+
+
+def volume_cover_fields(series_slug: str, title: str, subtitle: str, series_name: str) -> dict[str, str]:
+    """``cover_title`` and ``cover_byline`` for an edition of one of
+    ``VOLUME_NAME_SERIES``, read from its own title and subtitle; ``{}`` for
+    any other book. A field that cannot be read is left empty.
+
+    The volume's name ends the title ("Tell Me the Story – Book 1: In the
+    Beginning", fr "… – Livre 1 : Au commencement") — except Anchored's, whose
+    title is "Anchored – 30 Days with God for Teens – Book 1" and whose name
+    opens the subtitle ("Is It True? Who Am I? …", "Real Life: faith for …")."""
+    if series_slug not in VOLUME_NAME_SERIES:
+        return {}
+    if series_slug == "anchored":
+        m = re.match(r"(.+?(?:[?？]|(?=\s*[:：])))", subtitle)
+        name = m.group(1).strip() if m else ""
+    else:
+        parts = re.split(r"\s*[:：፦]\s*", title)
+        name = parts[-1].strip() if len(parts) > 1 else ""
+    return {"cover_title": name, "cover_byline": series_name}
+
+
 #: Framed works whose PALE ground takes DARK ink and no scrim:
 #: `coverLayouts.INK_DARK`, mirrored here so the gate measures the right ink.
 #: The scrim tuner skips them (there is no white type to carry), and the
@@ -820,6 +857,46 @@ INK_DARK = frozenset({
     "stepping-stones-2",
     "the-key-in-my-hand",
 }) | OPEN_WORD_BIBLE
+
+#: The band a framed cover sets its title in, as fractions of the ground
+#: (left, top, right, bottom): the middle of the plate, inside the frame.
+TITLE_BAND = (0.10, 0.39, 0.90, 0.57)
+
+#: How pale a framed ground must be behind its title before it is a candidate
+#: for dark ink, and how pale an `INK_DARK` ground must stay to keep it. Mean
+#: luminance 0-1 over `TITLE_BAND`. Measured 2026-11-29 over the 467 grounds:
+#: the median white-ink painting is 0.34, the palest dark-ink one 0.74.
+PALE_GROUND = 0.80
+DARK_INK_FLOOR = 0.70
+
+#: Framed grounds paler than `PALE_GROUND` behind the title that keep white
+#: ink on purpose, under a measured scrim (`art_scrim.py`). The contrast gate
+#: already holds their words readable; this list is so that a NEW pale ground
+#: is a choice someone makes, not an accident (cover idea #27, founder
+#: 2026-11-29: flag the disagreement rather than pick ink automatically).
+#: Moving one to `INK_DARK` needs its own `DARK_INK_BOXES_BY_SLUG` row.
+PALE_GROUND_WHITE_INK = frozenset({
+    "catechetical-lectures",
+    "the-god-of-all-comfort",
+    "the-person-and-work-of-the-holy-spirit",
+    "the-unselfishness-of-god",
+})
+
+
+def title_band_luminance(ground) -> float:
+    """Mean luminance (0-1) of a ground image behind the framed title."""
+    from PIL import Image
+
+    with Image.open(ground) as im:
+        grey = im.convert("L")
+        w, h = grey.size
+        left, top, right, bottom = TITLE_BAND
+        band = grey.crop(
+            (int(left * w), int(top * h), int(right * w), int(bottom * h))
+        ).resize((60, 20))
+        hist = band.histogram()
+    return sum(i * n for i, n in enumerate(hist)) / (sum(hist) * 255)
+
 
 #: `--cover-ink-dark` in `cover-type.css`.
 DARK_INK = (0x23, 0x1A, 0x24)
