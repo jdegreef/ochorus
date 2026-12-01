@@ -1,0 +1,241 @@
+import { NEW_BELIEVER_PATH } from './articleIndex';
+import type {
+	ArticleSummary,
+	AuthorBio,
+	BookSummary,
+	PlanSummary,
+	SermonSummary
+} from './library-public';
+import type { NewFaithCopy } from './newFaithCopy/types';
+import { readingMinutes } from './reading';
+
+export { NEW_FAITH_LOCALES, NEW_FAITH_PATH, newFaithIn } from './newFaithLocales';
+export type { NewFaithCopy } from './newFaithCopy/types';
+
+/**
+ * New to the Faith (/new/): one page, written TO someone who has just come to
+ * Christ, that a pastor or friend can send them the week they believe. It is
+ * mostly an arrangement of what the library already holds — the New to the
+ * Faith plan, Moody's and Spurgeon's first books, the articles' new-believer
+ * path — in the order a beginner needs them. The page for the people who
+ * disciple them is /for/new-believers ($lib/forPages), which links here.
+ *
+ * Everything below is a list of slugs. Each section shows what the page's
+ * language has of its list and nothing else (no English fallback), and a
+ * section with nothing to show is left out, so one page serves a language
+ * with the whole library and one with a few books alike.
+ */
+
+/** The Plausible event: props `{ action }` (`start-plan`, `first-book`,
+ *  `share-copy`, `share-whatsapp`, `share-email`, …). Visits are pageviews. */
+export const NEW_FAITH_EVENT = 'New to the Faith';
+
+/** The plan the page's one big button starts. */
+export const START_PLAN = 'new-to-the-faith';
+
+/** "Three books to start with", in reading order; the first one the language
+ *  has is also the hero's "Your first book". */
+export const LADDER = [
+	'the-way-to-god',
+	'all-of-grace',
+	'how-to-succeed-in-the-christian-life'
+] as const;
+
+/** How others came to faith, in their own words. */
+export const LIVES = [
+	'grace-abounding',
+	'confessions',
+	'amanda-smith-autobiography',
+	'how-i-became-a-christian',
+	'pilgrims-progress',
+	'the-life-of-trust'
+] as const;
+
+/** The writers a new believer meets first. */
+export const FRIENDS = [
+	'dwight-l-moody',
+	'charles-h-spurgeon',
+	'r-a-torrey',
+	'john-bunyan',
+	'augustine-of-hippo',
+	'amanda-berry-smith',
+	'j-c-ryle'
+] as const;
+
+/** Six weeks on the basics: the /for/new-believers series, as a list. */
+export const BASICS = [
+	'are-you-born-again',
+	'the-new-birth',
+	'are-you-forgiven',
+	'assurance-of-salvation',
+	'faith-and-assurance',
+	'how-to-grow-in-grace',
+	'the-way-of-salvation-made-plain',
+	'salvation-by-faith'
+] as const;
+export const BASICS_WEEKS = 6;
+
+/** Plans for after the first one. */
+export const NEXT_PLANS = [
+	'school-of-prayer-31-days',
+	'grace-for-every-sinner',
+	'the-pilgrims-way',
+	'first-steps-for-teens'
+] as const;
+
+/** "Questions you might be asking", by how the reader feels. Each group shows
+ *  the articles its language has, and a group with none is left out. */
+export const ASKING = {
+	doubt: [
+		'can-i-be-a-christian-and-have-doubts',
+		'how-to-overcome-doubt',
+		'how-do-we-know-jesus-rose',
+		'is-the-bible-reliable',
+		'is-jesus-the-only-way'
+	],
+	again: [
+		'what-is-grace',
+		'how-to-deal-with-guilt-and-shame',
+		'how-to-overcome-sin-and-temptation',
+		'what-is-repentance'
+	],
+	now: [
+		'who-is-the-holy-spirit',
+		'how-to-pray-the-psalms',
+		'how-to-share-your-faith',
+		'what-is-the-lords-supper',
+		'how-to-memorize-scripture'
+	]
+} as const satisfies Record<keyof NewFaithCopy['asking'], readonly string[]>;
+
+/** The article each daily habit links to (the plan is "Read"'s link). */
+export const DAILY_LINKS = {
+	pray: ['how-to-pray-the-psalms', 'how-to-pray-so-god-answers'],
+	tell: ['how-to-share-your-faith']
+} as const;
+
+/** The church section's articles. */
+export const CHURCH = [
+	'what-is-the-church',
+	'what-is-baptism',
+	'what-is-the-lords-supper'
+] as const;
+
+/** How many links a "Questions you might be asking" group shows. */
+const ASKING_MAX = 4;
+
+/** `slugs`' items that `items` has, in `slugs`' order. */
+export function pick<T extends { slug: string }>(
+	items: readonly T[],
+	slugs: readonly string[]
+): T[] {
+	const bySlug = new Map(items.map((i) => [i.slug, i]));
+	return slugs.flatMap((s) => bySlug.get(s) ?? []);
+}
+
+/** One rung of "Three books to start with": the book, and its simpler
+ *  retelling where the language has one (the `-teens` edition — the slug
+ *  convention is the link, root CLAUDE.md). */
+export interface LadderRung {
+	book: BookSummary;
+	simpler: BookSummary | null;
+}
+
+export function ladder(books: readonly BookSummary[]): LadderRung[] {
+	const bySlug = new Map(books.map((b) => [b.slug, b]));
+	return LADDER.flatMap((slug) => {
+		const book = bySlug.get(slug);
+		return book ? [{ book, simpler: bySlug.get(`${slug}-teens`) ?? null }] : [];
+	});
+}
+
+/** Minutes an average chapter of `book` takes, or 0 when it can't be told. */
+export function chapterMinutes(book: Pick<BookSummary, 'word_count' | 'chapter_count'>): number {
+	if (!book.word_count || !book.chapter_count) return 0;
+	return readingMinutes(book.word_count / book.chapter_count);
+}
+
+export interface AskingGroup {
+	key: keyof NewFaithCopy['asking'];
+	articles: ArticleSummary[];
+}
+
+/** The question groups this language can answer, each with what it has.
+ *  An article already on the numbered path isn't repeated. */
+export function askingGroups(articles: readonly ArticleSummary[]): AskingGroup[] {
+	const onPath = new Set<string>(NEW_BELIEVER_PATH);
+	const rest = articles.filter((a) => !onPath.has(a.slug));
+	return (Object.keys(ASKING) as AskingGroup['key'][]).flatMap((key) => {
+		const found = pick(rest, ASKING[key]).slice(0, ASKING_MAX);
+		return found.length ? [{ key, articles: found }] : [];
+	});
+}
+
+/** Everything the page shows, from this language's own lists. */
+export interface NewFaithData {
+	plan: PlanSummary | null;
+	ladder: LadderRung[];
+	/** The numbered path ($lib/articleIndex NEW_BELIEVER_PATH). */
+	path: ArticleSummary[];
+	asking: AskingGroup[];
+	pray: ArticleSummary | null;
+	tell: ArticleSummary | null;
+	church: ArticleSummary[];
+	lives: BookSummary[];
+	friends: AuthorBio[];
+	basics: SermonSummary[];
+	plans: PlanSummary[];
+}
+
+/** The minimum path worth numbering; a language with fewer gets none. */
+const PATH_MIN = 3;
+
+/**
+ * The page's sections from the language's lists. Any list may be null — a
+ * request that failed costs its section, not the page.
+ */
+export function newFaithData(lists: {
+	books: readonly BookSummary[] | null;
+	articles: readonly ArticleSummary[] | null;
+	plans: readonly PlanSummary[] | null;
+	authors: readonly AuthorBio[] | null;
+	sermons: readonly SermonSummary[] | null;
+}): NewFaithData {
+	const books = lists.books ?? [];
+	const articles = lists.articles ?? [];
+	const plans = lists.plans ?? [];
+	const path = pick(articles, NEW_BELIEVER_PATH);
+	return {
+		plan: plans.find((p) => p.slug === START_PLAN) ?? null,
+		ladder: ladder(books),
+		path: path.length >= PATH_MIN ? path : [],
+		asking: askingGroups(articles),
+		pray: pick(articles, DAILY_LINKS.pray)[0] ?? null,
+		tell: pick(articles, DAILY_LINKS.tell)[0] ?? null,
+		church: pick(articles, CHURCH),
+		lives: pick(books, LIVES),
+		friends: pick(lists.authors ?? [], FRIENDS),
+		basics: pick(lists.sermons ?? [], BASICS).slice(0, BASICS_WEEKS),
+		plans: pick(plans, NEXT_PLANS)
+	};
+}
+
+/** The message "Send this page to someone" copies: the copy's words, then the
+ *  page's address on its own line, so a chat app previews it. */
+export const shareMessage = (copy: Pick<NewFaithCopy, 'shareMessage'>, url: string): string =>
+	`${copy.shareMessage}\n${url}`;
+
+/** Each language's words, loaded on this page only (`$lib/newFaithCopy`). */
+const COPIES = import.meta.glob<NewFaithCopy>(['./newFaithCopy/*.ts', '!./newFaithCopy/types.ts'], {
+	import: 'default'
+});
+
+/** The languages with a copy file — what NEW_FAITH_LOCALES must list. */
+export const copyLocales = (): string[] =>
+	Object.keys(COPIES).map((k) => k.replace(/^.*\/(.+)\.ts$/, '$1'));
+
+/** The page's words in `locale`, or null where it isn't written. */
+export async function loadCopy(locale: string): Promise<NewFaithCopy | null> {
+	const load = COPIES[`./newFaithCopy/${locale}.ts`];
+	return load ? load() : null;
+}
