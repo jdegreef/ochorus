@@ -727,9 +727,12 @@ class Command(BaseCommand):
             "source_url": "",
             "series": series_row,
             "series_position": volume,
-            "cover_title": "Tell Me the Story",
             "sort_order": book_sort_order(slug),
             **VOLUMES[volume],
+            # The cover sets the volume's own name under the series.
+            **covers.volume_cover_fields(
+                SERIES, VOLUMES[volume]["title"], VOLUMES[volume].get("subtitle", ""), "Tell Me the Story"
+            ),
         }
         book, created = Book.objects.update_or_create(
             slug=slug,
