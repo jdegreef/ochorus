@@ -70,7 +70,7 @@ def similar_works(
                     "same_author": same_author,
                     "is_published": published,
                     "match": round(ratio, 2),
-                    "admin_path": f"/admin/{'books' if kind == 'book' else 'sermons'}/{slug}",
+                    "admin_path": f"/content/{'books' if kind == 'book' else 'sermons'}/{slug}",
                 }
             )
     out.sort(key=lambda r: (-r["match"], not r["same_author"]))

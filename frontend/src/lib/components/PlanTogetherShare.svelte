@@ -1,4 +1,6 @@
 <script lang="ts">
+	import Arrow from '$lib/components/Arrow.svelte';
+	import { IS_APP } from '$lib/platform';
 	import Icon from '$lib/components/Icon.svelte';
 	import ShareButton from '$lib/components/ShareButton.svelte';
 	import { i18n } from '$lib/i18n.svelte';
@@ -9,6 +11,7 @@
 	import { localizeHref } from '$lib/href';
 	import { loginHref } from '$lib/loginHref';
 	import { groupDateFormat, nextMonday, togetherQuery } from '$lib/planTogether';
+	import { bookletHref } from '$lib/planBooklet';
 	import { MIN_COUNTED, createGroup } from '$lib/readingGroups';
 	import { localToday } from '$lib/streak';
 
@@ -120,8 +123,17 @@
 				</div>
 			{/if}
 			<p class="link mt-3 text-small text-muted">{link}</p>
-			<div class="mt-3">
+			<div class="mt-3 flex flex-wrap items-center gap-4">
 				<ShareButton url={link} title={invite} showLabel />
+				<!-- The same dates on paper: a booklet whose QR is this link (the
+				     web only: the apps cannot print). -->
+				{#if !IS_APP}
+					<a
+						class="text-small font-semibold text-accent hover:underline"
+						href={bookletHref(slug, { start, rule, group })}
+						>{t('plans.printLink')} <Arrow /></a
+					>
+				{/if}
 			</div>
 		{/if}
 	</div>

@@ -1,6 +1,6 @@
 /**
- * The admin's inventory lists: one page per kind of content (`/admin/books`,
- * `/admin/authors`, …), all drawn by `AdminCatalog.svelte` from the config
+ * The admin's inventory lists: one page per kind of content (`/content/books`,
+ * `/content/authors`, …), all drawn by `AdminCatalog.svelte` from the config
  * below over `GET /api/admin/catalog/<kind>/` (backend
  * `library/admin_views/catalog.py`, whose `KINDS` must offer the same kinds,
  * sorts and statuses).

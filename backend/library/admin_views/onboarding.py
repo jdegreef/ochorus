@@ -33,7 +33,7 @@ STEPS: list[tuple[str, str, str, str, str, str, tuple[str, ...]]] = [
         V.ACT,
         "Record your first review decision",
         "Open the review queue, read a translation against its source, and approve it or mark what needs work.",
-        "/admin/review",
+        "/languages/review",
         (A.REVIEW_DECIDE,),
     ),
     (
@@ -42,7 +42,7 @@ STEPS: list[tuple[str, str, str, str, str, str, tuple[str, ...]]] = [
         V.ACT,
         "Triage one piece of reader feedback",
         "Give it a status, take it, or turn a chapter suggestion into a fix job.",
-        "/admin/feedback",
+        "/crm/feedback",
         (A.FEEDBACK_TRIAGE,),
     ),
     (
@@ -51,7 +51,7 @@ STEPS: list[tuple[str, str, str, str, str, str, tuple[str, ...]]] = [
         V.SUGGEST,
         "File a fix from a book page",
         "On any book's admin page, use Fix title or Flag text on a chapter. A worker turns it into a reviewed change.",
-        "/admin/books",
+        "/content/books",
         (A.CONTENT_EDIT_JOB,),
     ),
     (
@@ -60,7 +60,7 @@ STEPS: list[tuple[str, str, str, str, str, str, tuple[str, ...]]] = [
         V.APPROVE,
         "Send yourself a test email",
         "Open a draft in Compose and use Send test to me, so you know how an email looks before anyone else gets it.",
-        "/admin/emails/compose",
+        "/crm/emails/compose",
         (A.BROADCAST_TEST,),
     ),
     (
@@ -69,7 +69,7 @@ STEPS: list[tuple[str, str, str, str, str, str, tuple[str, ...]]] = [
         V.ACT,
         "Settle one content-audit finding",
         "Fix it, send it to the fix queue, or accept it as known.",
-        "/admin/audit",
+        "/content/audit",
         (A.AUDIT_DISMISS, A.CONTENT_EDIT_JOB),
     ),
 ]

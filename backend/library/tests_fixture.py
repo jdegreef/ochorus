@@ -1677,6 +1677,37 @@ class CoverAssetTests(SimpleTestCase):
             copied, [], "translated edition sets the English cover title — translate it or blank it"
         )
 
+    def test_volume_name_series_set_the_volume_and_the_series(self):
+        """Every edition of a series whose cover sets the volume's own name
+        under the series (`covers.VOLUME_NAME_SERIES`) carries both: the name
+        as `cover_title` and the series as `cover_byline`. Without them its
+        cover falls back to the whole long title under "Ochorus Originals" —
+        the look the 2026-12 redesign retired — and a translation copied from
+        English would set the English series name over its own words."""
+        from library.covers import VOLUME_NAME_SERIES
+
+        english = {f["slug"]: f for f in self.books if f["language"] == "en"}
+        bad = sorted(
+            f"{f['slug']}.{f['language']}"
+            for f in self.books
+            if (f.get("series") or [None])[0] in VOLUME_NAME_SERIES
+            and (
+                not f.get("cover_title")
+                or not f.get("cover_byline")
+                or (
+                    not is_english_edition(f["language"])
+                    and f["cover_byline"] == english.get(f["slug"], {}).get("cover_byline")
+                    and f["cover_byline"] not in f["title"]
+                )
+            )
+        )
+        self.assertEqual(
+            bad,
+            [],
+            "set cover_title to the volume's name and cover_byline to the series "
+            "in the edition's language (covers.volume_cover_fields reads both)",
+        )
+
     def test_translated_editions_translate_their_hook(self):
         """A translated edition's hook is not the English one, word for word.
 
@@ -2981,6 +3012,25 @@ class BibleInAYearTests(SimpleTestCase):
         for slug, per_day in NEW_TESTAMENT_IN_90_DAYS:
             self.assertEqual(sum(per_day), sum(whole[slug]), slug)
         self.assertEqual(sum(len(per_day) for _, per_day in NEW_TESTAMENT_IN_90_DAYS), 90)
+
+    def test_the_gospels_woven_plan_reads_every_new_testament_chapter_once(self):
+        """``new-testament-gospels-woven`` (the Canvas Church order, printed
+        on a 2027 booklet whose QR opens it) reads the same 27 books, each
+        chapter once, one a day: 260 days, so five a week fill 52 weeks. Each
+        Gospel opens one of four stretches and the letters follow it."""
+        from library.plan_seed import (
+            NEW_TESTAMENT_GOSPELS_WOVEN,
+            NEW_TESTAMENT_IN_90_DAYS,
+        )
+
+        whole = {slug: sum(per_day) for slug, per_day in NEW_TESTAMENT_IN_90_DAYS}
+        self.assertEqual(dict(NEW_TESTAMENT_GOSPELS_WOVEN), whole)
+        self.assertEqual(len(NEW_TESTAMENT_GOSPELS_WOVEN), 27)
+        self.assertEqual(sum(n for _, n in NEW_TESTAMENT_GOSPELS_WOVEN), 52 * 5)
+        order = [slug for slug, _ in NEW_TESTAMENT_GOSPELS_WOVEN]
+        gospels = ["gospel-of-matthew", "gospel-of-mark", "gospel-of-luke", "gospel-of-john"]
+        self.assertEqual([order.index(g) for g in gospels], [0, 5, 10, 17])
+        self.assertEqual(order[-1], "revelation")
         self.assertEqual(sum(sum(per_day) for _, per_day in NEW_TESTAMENT_IN_90_DAYS), 260)
 
 

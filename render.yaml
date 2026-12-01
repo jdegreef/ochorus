@@ -706,13 +706,31 @@ services:
       # this block, that list and the route tree in step.
       #
       # These come FIRST: the `:lang` index rules further down would otherwise
-      # catch the app's own two-segment routes (/admin/books, /admin/sermons,
-      # /admin/search) and rewrite them to a .html that does not exist.
+      # catch the app's own two-segment routes (/content/books, /content/sermons,
+      # /crm/search; the admin's four roots) and rewrite them to a .html that does not exist.
       - type: rewrite
         source: /admin
         destination: /200.html
       - type: rewrite
         source: /admin/*
+        destination: /200.html
+      - type: rewrite
+        source: /content
+        destination: /200.html
+      - type: rewrite
+        source: /content/*
+        destination: /200.html
+      - type: rewrite
+        source: /languages
+        destination: /200.html
+      - type: rewrite
+        source: /languages/*
+        destination: /200.html
+      - type: rewrite
+        source: /crm
+        destination: /200.html
+      - type: rewrite
+        source: /crm/*
         destination: /200.html
       - type: rewrite
         source: /settings
@@ -760,6 +778,24 @@ services:
         destination: /200.html
       - type: rewrite
         source: /:lang/admin/*
+        destination: /200.html
+      - type: rewrite
+        source: /:lang/content
+        destination: /200.html
+      - type: rewrite
+        source: /:lang/content/*
+        destination: /200.html
+      - type: rewrite
+        source: /:lang/languages
+        destination: /200.html
+      - type: rewrite
+        source: /:lang/languages/*
+        destination: /200.html
+      - type: rewrite
+        source: /:lang/crm
+        destination: /200.html
+      - type: rewrite
+        source: /:lang/crm/*
         destination: /200.html
       - type: rewrite
         source: /:lang/settings
@@ -971,7 +1007,7 @@ services:
       # (https://whatsapp.com/channel/...). Unset = no "Follow on WhatsApp" link
       # anywhere; set it once the channel exists and the next build shows one on
       # /today and in the footer ($lib/config). The day's post to paste into the
-      # channel is composed at /admin/whatsapp.
+      # channel is composed at /crm/whatsapp.
       - key: PUBLIC_WHATSAPP_CHANNEL_URL
         sync: false
       # How long the prebuild waits for ochorus-api to serve THIS commit's

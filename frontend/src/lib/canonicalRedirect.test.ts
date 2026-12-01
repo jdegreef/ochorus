@@ -24,7 +24,7 @@ describe('canonicalRedirect', () => {
 	});
 
 	it('leaves canonical URLs, index pages and app routes where they are', () => {
-		for (const p of ['/books/humility/', '/books', '/', '/search', '/reading', '/admin/books', '/biographies']) {
+		for (const p of ['/books/humility/', '/books', '/', '/search', '/reading', '/content/books', '/biographies']) {
 			expect(canonicalRedirect(at('ochorus.com', p), SITE), p).toBeNull();
 		}
 	});

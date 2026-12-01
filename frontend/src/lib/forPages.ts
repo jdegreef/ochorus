@@ -663,7 +663,7 @@ export const FOR_PAGES: ForPage[] = [
 		ideas: [
 			{
 				title: 'One link, the week they believe',
-				body: 'Send a new believer The Way to God or the New to the Faith plan the same week. It costs nothing and they can start that night.'
+				body: 'Send a new believer the New to the Faith page the same week: a first book, a short daily plan and plain answers, written to them. It costs nothing and they can start that night.'
 			},
 			{
 				title: 'Read a plan side by side',
@@ -748,7 +748,8 @@ export const FOR_PAGES: ForPage[] = [
 		],
 		invite: {
 			text: 'New to the faith? Ochorus has free first books and a short daily reading plan for your first weeks, on any phone. No account needed.',
-			href: '/plans/new-to-the-faith'
+			// The page written to the new believer themself ($lib/newFaith).
+			href: '/new'
 		},
 		questions: [
 			{ q: 'Is Ochorus really free?', a: FREE_ANSWER },
