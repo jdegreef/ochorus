@@ -1,4 +1,5 @@
 import { DeviceSet } from './deviceSet.svelte';
+import { NEW_FAITH_STEPS_KEY, NEW_FAITH_WORDS_KEY } from './reading-schema';
 
 /**
  * New to the Faith's "Your first seven days" (/new/, $lib/newFaith): a short
@@ -23,7 +24,7 @@ export interface Step {
 }
 
 /** The reader's own ticks, by step key. */
-export const STEPS_KEY = 'ochorus:new-faith-steps';
+export const STEPS_KEY = NEW_FAITH_STEPS_KEY;
 
 /** The first Bible chapter the list sends a reader to: John 1. */
 export const BIBLE_STEP = 'gospel-of-john';
@@ -65,5 +66,5 @@ export const stepTicks = new DeviceSet(STEPS_KEY);
 
 /** The ten words the reader has marked "I know this one" on the flashcards
  *  (WordCards); marking one ticks the "word" step on the same page. */
-export const WORDS_KEY = 'ochorus:new-faith-words';
+export const WORDS_KEY = NEW_FAITH_WORDS_KEY;
 export const knownWords = new DeviceSet(WORDS_KEY);
