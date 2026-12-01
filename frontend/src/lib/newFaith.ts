@@ -38,6 +38,10 @@ export type { NewFaithCopy } from './newFaithCopy/types';
  *  `share-copy`, `share-whatsapp`, `share-email`, …). Visits are pageviews. */
 export const NEW_FAITH_EVENT = 'New to the Faith';
 
+/** The Bible hub's path for someone who has just believed (bibleHub's
+ *  BIBLE_PATHS): /new's way into the Bible, in the hub's languages. */
+export const BIBLE_START = 'new-christians';
+
 /** The plan the page's one big button starts. */
 export const START_PLAN = 'new-to-the-faith';
 

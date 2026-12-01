@@ -8,6 +8,7 @@ import type {
 } from './library-public';
 import {
 	BASICS_WEEKS,
+	BIBLE_START,
 	NEW_FAITH_LOCALES,
 	askingGroups,
 	chapterMinutes,
@@ -58,6 +59,13 @@ describe('the copy files', () => {
 
 	it('has no page in a language without a file', async () => {
 		expect(await loadCopy('xx')).toBeNull();
+	});
+});
+
+describe('BIBLE_START', () => {
+	it('is one of the Bible hub’s paths', async () => {
+		const { BIBLE_PATHS } = await import('./bibleHub');
+		expect(BIBLE_PATHS.map((p) => p.slug)).toContain(BIBLE_START);
 	});
 });
 

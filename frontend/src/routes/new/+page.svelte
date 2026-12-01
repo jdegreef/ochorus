@@ -13,13 +13,8 @@
 	import WordCards from '$lib/components/WordCards.svelte';
 	import { track } from '$lib/analytics';
 	import NewFaithSteps from '$lib/components/NewFaithSteps.svelte';
-	import {
-		BIBLE_PATH,
-		BIBLE_STORY_PATH,
-		bibleChapterOrder,
-		bibleIn,
-		passageHref
-	} from '$lib/bible';
+	import { BIBLE_STORY_PATH, bibleChapterOrder, bibleIn, passageHref } from '$lib/bible';
+	import { bibleStartPath } from '$lib/bibleStart';
 	import { BIBLE_STEP } from '$lib/newFaithSteps';
 	import { HOLD_VERSES } from '$lib/newFaithVerses';
 	import { SITE_URL } from '$lib/config';
@@ -28,6 +23,7 @@
 	import { readingTime } from '$lib/reading';
 	import { bookChapterPath } from '$lib/reading-schema';
 	import {
+		BIBLE_START,
 		NEW_FAITH_EVENT,
 		NEW_FAITH_LOCALES,
 		NEW_FAITH_PATH,
@@ -306,7 +302,7 @@
 			<div class="mt-4 flex flex-wrap gap-3">
 				<a
 					class="btn btn-ghost hover:no-underline"
-					href="{localizeHref(BIBLE_PATH)}#starts-heading"
+					href={localizeHref(bibleStartPath(BIBLE_START))}
 					onclick={() => report('bible-start')}
 				>
 					<Icon name="scroll" size={16} />
