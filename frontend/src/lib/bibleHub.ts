@@ -8,7 +8,6 @@
 
 import {
 	BIBLE_DIVISIONS,
-	BIBLE_PATH,
 	bibleChapterCount,
 	byTestament,
 	bibleChapterOrder,
