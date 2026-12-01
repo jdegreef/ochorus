@@ -50,8 +50,7 @@ const copy: NewFaithCopy = {
 		heading: 'Gửi một cuốn sách đầu tiên, kèm lời nhắn của bạn',
 		body: 'Chọn một cuốn sách trên trang này và thêm vài lời của chính bạn. Họ sẽ mở sách cùng lời nhắn của bạn. Hoàn toàn miễn phí, không cần tài khoản.',
 		button: 'Gửi sách kèm lời nhắn',
-		choose: 'Cuốn sách nào?',
-		after: 'Mới tin Chúa? Hãy bắt đầu tại đây'
+		choose: 'Cuốn sách nào?'
 	},
 
 	steps: {

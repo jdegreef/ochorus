@@ -1,15 +1,28 @@
-import { NEW_BELIEVER_PATH } from './articleIndex';
-import type {
-	ArticleSummary,
-	AuthorBio,
-	BookSummary,
-	PlanSummary,
-	SermonSummary
+import { NEW_BELIEVER_PATH, newBelieverPath } from './articleIndex';
+import {
+	listArticles,
+	listAuthors,
+	listBooks,
+	listPlans,
+	listSermons,
+	type ArticleSummary,
+	type AuthorBio,
+	type BookSummary,
+	type PlanSummary,
+	type SermonSummary
 } from './library-public';
 import type { NewFaithCopy } from './newFaithCopy/types';
 import { readingMinutes } from './reading';
 
-export { NEW_FAITH_LOCALES, NEW_FAITH_PATH, newFaithIn } from './newFaithLocales';
+import { LADDER } from './newFaithLocales';
+
+export {
+	LADDER,
+	NEW_FAITH_LOCALES,
+	NEW_FAITH_PATH,
+	isFirstBook,
+	newFaithIn
+} from './newFaithLocales';
 export type { NewFaithCopy } from './newFaithCopy/types';
 
 /**
@@ -30,20 +43,12 @@ export type { NewFaithCopy } from './newFaithCopy/types';
  *  `share-copy`, `share-whatsapp`, `share-email`, …). Visits are pageviews. */
 export const NEW_FAITH_EVENT = 'New to the Faith';
 
-/** The plan the page's one big button starts. */
 /** The Bible hub's path for someone who has just believed (bibleHub's
  *  BIBLE_PATHS): /new's way into the Bible, in the hub's languages. */
 export const BIBLE_START = 'new-christians';
 
+/** The plan the page's one big button starts. */
 export const START_PLAN = 'new-to-the-faith';
-
-/** "Three books to start with", in reading order; the first one the language
- *  has is also the hero's "Your first book". */
-export const LADDER = [
-	'the-way-to-god',
-	'all-of-grace',
-	'how-to-succeed-in-the-christian-life'
-] as const;
 
 /** How others came to faith, in their own words. */
 export const LIVES = [
@@ -162,11 +167,6 @@ export const giftChoices = (rungs: readonly LadderRung[]): { slug: string; title
 		.flatMap((r) => [r.book, ...(r.simpler ? [r.simpler] : [])])
 		.map(({ slug, title }) => ({ slug, title }));
 
-/** Whether `slug` is one of the page's first books, so a gift of it can lead
- *  back to /new: a ladder book or its simpler edition. */
-export const isFirstBook = (slug: string): boolean =>
-	LADDER.some((l) => slug === l || slug === `${l}-teens`);
-
 /** Minutes an average chapter of `book` takes, or 0 when it can't be told. */
 export function chapterMinutes(book: Pick<BookSummary, 'word_count' | 'chapter_count'>): number {
 	if (!book.word_count || !book.chapter_count) return 0;
@@ -203,10 +203,16 @@ export interface NewFaithData {
 	friends: AuthorBio[];
 	basics: SermonSummary[];
 	plans: PlanSummary[];
+	/** "Ten words to know", English only like the glossary they come from. */
+	words: KeyWord[];
 }
 
-/** The minimum path worth numbering; a language with fewer gets none. */
-const PATH_MIN = 3;
+/** One of the ten words, ready to draw (no glossary on the page itself). */
+export interface KeyWord {
+	word: string;
+	definition: string;
+	href: string;
+}
 
 /**
  * The page's sections from the language's lists. Any list may be null — a
@@ -222,11 +228,10 @@ export function newFaithData(lists: {
 	const books = lists.books ?? [];
 	const articles = lists.articles ?? [];
 	const plans = lists.plans ?? [];
-	const path = pick(articles, NEW_BELIEVER_PATH);
 	return {
 		plan: plans.find((p) => p.slug === START_PLAN) ?? null,
 		ladder: ladder(books),
-		path: path.length >= PATH_MIN ? path : [],
+		path: newBelieverPath([...articles]),
 		asking: askingGroups(articles),
 		pray: pick(articles, DAILY_LINKS.pray)[0] ?? null,
 		tell: pick(articles, DAILY_LINKS.tell)[0] ?? null,
@@ -234,8 +239,40 @@ export function newFaithData(lists: {
 		lives: pick(books, LIVES),
 		friends: pick(lists.authors ?? [], FRIENDS),
 		basics: pick(lists.sermons ?? [], BASICS).slice(0, BASICS_WEEKS),
-		plans: pick(plans, NEXT_PLANS)
+		plans: pick(plans, NEXT_PLANS),
+		words: []
 	};
+}
+
+/**
+ * A language's page data, from its live lists. The page reads it from the
+ * build's snapshot (routes/new-data) rather than calling this itself: SvelteKit
+ * inlines a load's fetched responses into the prerendered HTML, and the five
+ * whole lists are over a megabyte for the twenty-odd rows the page shows. The
+ * app, which prerenders nothing, calls it directly. Loud: a list that fails
+ * fails the snapshot, so a page can't ship with its shelves silently missing.
+ */
+export async function loadNewFaithData(lang: string): Promise<NewFaithData> {
+	const [books, articles, plans, authors, sermons] = await Promise.all([
+		listBooks(lang),
+		listArticles(lang),
+		listPlans(lang),
+		listAuthors(lang),
+		listSermons(lang)
+	]);
+	// The glossary is English only ($lib/glossary), like its pages; resolved
+	// here so no other language's page loads it.
+	const words =
+		lang === 'en'
+			? await import('./glossary').then((g) =>
+					g.KEY_WORDS.map((word) => ({
+						word,
+						definition: g.definitionOf(word),
+						href: g.glossaryHref(word)
+					}))
+				)
+			: [];
+	return { ...newFaithData({ books, articles, plans, authors, sermons }), words };
 }
 
 /** The message "Send this page to someone" copies: the copy's words, then the

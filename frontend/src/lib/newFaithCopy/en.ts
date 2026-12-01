@@ -52,8 +52,7 @@ const copy: NewFaithCopy = {
 		heading: 'Send a first book, with a note from you',
 		body: 'Pick one of the books on this page and add a few words of your own. They open it with your note. It’s free, and they won’t need an account.',
 		button: 'Send a book with a note',
-		choose: 'Which book?',
-		after: 'New to the faith? Start here'
+		choose: 'Which book?'
 	},
 
 	steps: {
@@ -101,6 +100,22 @@ const copy: NewFaithCopy = {
 	wordsNote:
 		'Christians use some words you may not have heard before. Here are the ten that matter most, each in one plain sentence.',
 	wordsMore: 'All the words, explained',
+	cards: {
+		open: 'Practise them as flashcards',
+		label: 'Flashcards',
+		card: 'Card %n% of %m%',
+		known: '%n% of %m% known',
+		tap: 'Tap to see what it means',
+		know: 'I know this one',
+		knew: 'Known',
+		back: 'Back',
+		next: 'Next'
+	},
+	verses: {
+		heading: 'Ten verses to hold on to',
+		note: 'On a day you feel far from God, read these. They say what is true of you now, whatever you feel.',
+		version: 'OWB'
+	},
 	dailyHeading: 'Ten minutes a day',
 	dailyNote: 'Three small habits that carry a new Christian a long way.',
 	daily: {

@@ -1,42 +1,38 @@
-import { beforeEach, describe, expect, it } from 'vitest';
-import { HOLD_VERSES, heldVerse } from './newFaithVerses';
-import { WORDS_KEY, knownWords } from './newFaithWords.svelte';
+import { describe, expect, it } from 'vitest';
+import { passageHref } from './bible';
+import { HOLD_VERSES } from './newFaithVerses';
+import { WORDS_KEY, knownWords } from './newFaithSteps';
 
 describe('HOLD_VERSES', () => {
 	it('is ten distinct verses, each with a line for someone new', () => {
 		expect(HOLD_VERSES).toHaveLength(10);
-		expect(new Set(HOLD_VERSES.map((v) => v.ref)).size).toBe(10);
-		for (const v of HOLD_VERSES) expect(v.why.length, v.ref).toBeGreaterThan(10);
-	});
-});
-
-describe('heldVerse', () => {
-	const v = { ref: 'Ephesians 2:8-9', why: 'A gift.' };
-
-	it('joins the verses and links the Bible chapter at the first verse', () => {
-		const held = heldVerse(v, {
-			reference: 'Ephesians 2:8-9',
-			version: 'Open Word Bible',
-			verses: [
-				{ number: 8, text: 'For it is by grace. ' },
-				{ number: 9, text: 'Not by works.' }
-			],
-			bible_chapter: { slug: 'ephesians', order: 3 }
-		});
-		expect(held.text).toBe('For it is by grace. Not by works.');
-		expect(held.href).toMatch(/ephesians.*#v8$/);
+		expect(new Set(HOLD_VERSES.map((v) => v.reference)).size).toBe(10);
+		for (const v of HOLD_VERSES) expect(v.why.length, v.reference).toBeGreaterThan(10);
 	});
 
-	it('keeps the reference alone when the lookup failed', () => {
-		expect(heldVerse(v, null)).toMatchObject({ text: '', href: null, ref: v.ref });
+	it('quote the Open Word Bible (owb-en-b) word for word', async () => {
+		const { readFileSync } = await import('node:fs');
+		const { gunzipSync } = await import('node:zlib');
+		const { resolve } = await import('node:path');
+		const owb = JSON.parse(
+			gunzipSync(
+				readFileSync(resolve(__dirname, '../../../backend/library/data/bible/owb-en-b.json.gz'))
+			).toString('utf8')
+		) as { verses: Record<string, string> };
+		const text = Object.values(owb.verses).join(' ').replace(/'/g, '’');
+		for (const v of HOLD_VERSES) expect(text, v.reference).toContain(v.text);
+	});
+
+	it('link into the library’s Bible at the verse', () => {
+		const eph = HOLD_VERSES.find((v) => v.reference === 'Ephesians 2:8-9')!;
+		expect(passageHref(eph)).toMatch(/ephesians.*#v8$/);
 	});
 });
 
 describe('knownWords', () => {
-	beforeEach(() => localStorage.clear());
-
 	it('toggles a word on this device', () => {
-		expect(knownWords.has('adoption')).toBe(false);
+		localStorage.clear();
+		knownWords.load();
 		knownWords.toggle('adoption');
 		expect(knownWords.list).toEqual(['adoption']);
 		expect(JSON.parse(localStorage.getItem(WORDS_KEY)!)).toEqual(['adoption']);

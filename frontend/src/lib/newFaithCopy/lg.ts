@@ -50,8 +50,7 @@ const copy: NewFaithCopy = {
 		heading: 'Weereza ekitabo ekisooka, n’obubaka bwo',
 		body: 'Londa kimu ku bitabo ebiri ku lupapula luno era owandiikeko ebigambo bitono ebibyo. Bajja kukiggulawo n’obubaka bwo. Kya bwereere, era tebeetaaga akawunti.',
 		button: 'Weereza ekitabo n’obubaka',
-		choose: 'Kitabo ki?',
-		after: 'Oli muggya mu kukkiriza? Tandikira wano'
+		choose: 'Kitabo ki?'
 	},
 
 	steps: {

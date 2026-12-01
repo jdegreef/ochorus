@@ -50,8 +50,7 @@ const copy: NewFaithCopy = {
 		heading: 'Envía un primer libro con una nota tuya',
 		body: 'Elige uno de los libros de esta página y añade unas palabras tuyas. Lo abrirán con tu nota. Es gratis y no necesitan cuenta.',
 		button: 'Enviar un libro con una nota',
-		choose: '¿Qué libro?',
-		after: '¿Nuevo en la fe? Empieza aquí'
+		choose: '¿Qué libro?'
 	},
 
 	steps: {
