@@ -302,7 +302,7 @@ NEW_TESTAMENT_IN_90_DAYS = (
 # (2026-12-01) — each Gospel opens a stretch of the year and the letters
 # follow it — one chapter a day, all 260, so five days a week fill 52 weeks
 # (a church reads it on weekdays together, `?together=<monday>&days=weekdays`,
-# and render.yaml's /new-testament-in-a-year is that link). A book and its chapter count; a
+# and the /new-testament-in-a-year page is that link). A book and its chapter count; a
 # literal for the same reason as the two above: day N is a public contract.
 NEW_TESTAMENT_GOSPELS_WOVEN = (
     ("gospel-of-matthew", 28),
