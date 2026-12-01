@@ -1,10 +1,16 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import Icon from '$lib/components/Icon.svelte';
+	import ProgressBar from '$lib/components/ProgressBar.svelte';
 	import { planProgress } from '$lib/planProgress.svelte';
 	import { getProgressRecord } from '$lib/progress';
-	import { knownWords } from '$lib/newFaithWords.svelte';
-	import { newFaithSteps, readTicks, toggleTick, type StepKey } from '$lib/newFaithSteps';
+	import {
+		BIBLE_STEP,
+		knownWords,
+		newFaithSteps,
+		stepTicks,
+		type StepKey
+	} from '$lib/newFaithSteps';
 	import type { NewFaithCopy } from '$lib/newFaithCopy/types';
 
 	/**
@@ -15,18 +21,17 @@
 	 *
 	 * The prerendered page draws every step unticked; the reader's own state
 	 * arrives on mount (and on `ochorus:sync`, another tab or a sign-in merge),
-	 * as /welcome's checklist does.
+	 * as /welcome's checklist does. A step shows only where the page has
+	 * somewhere for it to lead (`hrefs`), save the three that need no page.
 	 */
 	let {
 		words,
-		lang,
 		planSlug,
 		firstBook,
 		hrefs,
 		onaction
 	}: {
 		words: NewFaithCopy['steps'];
-		lang: string;
 		planSlug: string | null;
 		firstBook: string | null;
 		/** Where each step's title links, already localized; a step without
@@ -35,37 +40,38 @@
 		onaction?: (action: string) => void;
 	} = $props();
 
-	let ticks = $state<string[]>([]);
-	let seen = $state(0);
+	/** The chapters this device has opened, read once on mount and on sync. */
+	let opened = $state<ReadonlySet<string>>(new Set());
 
 	onMount(() => {
-		const refresh = () => {
-			ticks = readTicks();
-			seen++;
-		};
+		stepTicks.load();
+		knownWords.load();
+		const refresh = () =>
+			(opened = new Set(
+				[firstBook, BIBLE_STEP].filter((s): s is string => !!s && !!getProgressRecord(s))
+			));
 		refresh();
 		window.addEventListener('ochorus:sync', refresh);
 		return () => window.removeEventListener('ochorus:sync', refresh);
 	});
 
-	const steps = $derived.by(() => {
-		void seen;
-		return newFaithSteps({
-			lang,
+	const steps = $derived(
+		newFaithSteps({
 			hasPlan: !!planSlug,
+			hasBible: !!hrefs.bible,
+			hasWords: !!hrefs.word,
+			wordsKnown: knownWords.list.length,
 			planDaysDone: planSlug ? planProgress.doneDays(planSlug).length : 0,
 			firstBook,
-			wordsKnown: seen > 0 ? knownWords.list.length : 0,
-			opened: (slug) => seen > 0 && !!getProgressRecord(slug),
-			ticked: ticks
-		});
-	});
+			opened: (slug) => opened.has(slug),
+			ticked: stepTicks.list
+		})
+	);
 	const done = $derived(steps.filter((s) => s.done).length);
 
 	function toggle(key: StepKey) {
-		const was = ticks.includes(key);
-		ticks = toggleTick(ticks, key);
-		onaction?.(`step-${was ? 'untick' : 'tick'}-${key}`);
+		onaction?.(`step-${stepTicks.has(key) ? 'untick' : 'tick'}-${key}`);
+		stepTicks.toggle(key);
 	}
 </script>
 
@@ -77,8 +83,8 @@
 		</span>
 	</div>
 	<p class="mt-1 text-small text-muted">{words.note}</p>
-	<div class="bar mt-3" aria-hidden="true">
-		<i style="width: {(done / steps.length) * 100}%"></i>
+	<div class="mt-3">
+		<ProgressBar percent={(done / steps.length) * 100} label={words.heading} />
 	</div>
 	<ul class="mt-3 grid gap-1">
 		{#each steps as step (step.key)}
@@ -120,18 +126,6 @@
 <style>
 	.steps {
 		padding: 1.25rem;
-	}
-	.bar {
-		height: 4px;
-		border-radius: var(--radius-sm);
-		background: var(--surface-2);
-		overflow: hidden;
-	}
-	.bar i {
-		display: block;
-		height: 100%;
-		background: var(--accent);
-		transition: width var(--duration-base) ease;
 	}
 	.step {
 		display: flex;

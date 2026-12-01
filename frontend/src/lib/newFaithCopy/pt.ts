@@ -50,8 +50,7 @@ const copy: NewFaithCopy = {
 		heading: 'Envie um primeiro livro, com um recado seu',
 		body: 'Escolha um dos livros desta página e escreva algumas palavras suas. A pessoa vai abri-lo com o seu recado. É grátis e não precisa de conta.',
 		button: 'Enviar um livro com um recado',
-		choose: 'Qual livro?',
-		after: 'Novo na fé? Comece aqui'
+		choose: 'Qual livro?'
 	},
 
 	steps: {

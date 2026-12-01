@@ -12,7 +12,7 @@
 	import { GIFT_OPENED_EVENT, giftFromHash, giftIsWrapped, type Gift } from '$lib/gift';
 	import { churchCalendar } from '$lib/churchCalendar.svelte';
 	import BookCover from '$lib/components/BookCover.svelte';
-	import { NEW_FAITH_PATH, isFirstBook, loadCopy } from '$lib/newFaith';
+	import { NEW_FAITH_PATH, NEW_FAITH_RETURN, isFirstBook, newFaithIn } from '$lib/newFaithLocales';
 
 	/**
 	 * A gift link's landing page: "A gift from <name>", the book, the giver's
@@ -111,16 +111,13 @@
 	);
 	const noteHeading = $derived(gift?.name ? around('gift.noteHeading') : null);
 
-	// A first book from New to the Faith's sender ($lib/newFaith) leads back to
-	// /new in the gift's language, where the rest of the first weeks are.
-	let newFaithLine = $state<string | null>(null);
-	$effect(() => {
-		const g = book && gift && isFirstBook(book.slug) ? gift.lang : null;
-		let live = true;
-		newFaithLine = null;
-		if (g) loadCopy(g).then((copy) => live && (newFaithLine = copy?.gift.after ?? null));
-		return () => (live = false);
-	});
+	// A first book from New to the Faith's sender ($lib/newFaithLocales) leads
+	// back to /new in the gift's language, where the rest of the first weeks are.
+	const newFaithLine = $derived(
+		book && gift && newFaithIn(gift.lang) && isFirstBook(book)
+			? NEW_FAITH_RETURN[gift.lang as keyof typeof NEW_FAITH_RETURN]
+			: null
+	);
 
 	function openGift() {
 		if (!book || !gift) return;

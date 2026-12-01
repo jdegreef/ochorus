@@ -615,8 +615,5 @@ export function biblePathSteps<
 	});
 }
 
-/** Where the "Where to start" paths each have a page of their own. */
-export const BIBLE_START_PATH = `${BIBLE_PATH}/start`;
-
-/** A path's own page (unlocalized, slashed: it prerenders to …/index.html). */
-export const bibleStartPath = (slug: string): string => `${BIBLE_START_PATH}/${slug}/`;
+// The paths' own pages: in $lib/bible, so a page can link one cheaply.
+export { BIBLE_START_PATH, bibleStartPath } from '$lib/bible';
