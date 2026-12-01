@@ -12,5 +12,19 @@
     "note": [
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Gospels and Acts 2026-11-30). AI-drafted; awaiting native review."
     ]
+  },
+  "easter-the-risen-lord": {
+    "title": "复活节：复活的主",
+    "description": "从复活节主日到下一个主日的八天，采用 Open Word Bible，每天读一章关于复活的经文：空坟墓和园中的马利亚，以马忤斯的路上，大使命，坟墓旁的少年人，湖边的早餐，保罗论死人中初熟的果子，受洗进入新生命，以及灯台中间那位永活的。每天大约四分钟。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, New Testament 2026-11-30). AI-drafted; awaiting native review."
+    ]
+  },
+  "new-testament-in-90-days": {
+    "title": "90天读完新约",
+    "description": "采用 Open Word Bible，从马太福音到启示录按次序读完整本新约：全部260章，分90天读完。大多数日子读两到四章，大约十分钟，分配得使每天的长度大致相同，并且不跨越两卷书；最短的书信各自占一天。走过四福音书，使徒行传中教会最初的日子，保罗和其他使徒的书信，一直到新天新地。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, New Testament 2026-11-30). AI-drafted; awaiting native review."
+    ]
   }
 }

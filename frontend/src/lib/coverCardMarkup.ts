@@ -95,8 +95,17 @@ export interface CoverCardBook {
  */
 export const LONG_TITLE_CHARS = 48;
 
-export function isLongTitle(title: string): boolean {
-	return titleWidth(title) > LONG_TITLE_CHARS;
+/** A Chinese title this many glyphs long or more steps down too. Han sets
+ *  wider than kana at the same size, and 帖撒罗尼迦前书 at the `fit-mid` zoom
+ *  broke as 帖撒罗尼迦前|书 and pushed its subtitle into the painting's own
+ *  lettering. Chinese only, so no Japanese cover moves. */
+export const LONG_CHINESE_TITLE_GLYPHS = 7;
+
+export function isLongTitle(title: string, lang = ''): boolean {
+	return (
+		titleWidth(title) > LONG_TITLE_CHARS ||
+		(lang.split('-')[0] === 'zh' && [...title].length >= LONG_CHINESE_TITLE_GLYPHS)
+	);
 }
 
 /**
@@ -175,7 +184,7 @@ export function coverTypeMarkup(book: CoverCardBook, lockup: string): string {
 	// being the exception is how the exception stops being noticed.
 	const classes = ['cover-type', `style-${escapeHtml(book.style)}`];
 	if (book.script) classes.push(`script-${escapeHtml(book.script)}`);
-	if (isLongTitle(book.title)) classes.push('long-title');
+	if (isLongTitle(book.title, book.lang)) classes.push('long-title');
 	const fit = titleFit(book.title);
 	if (fit) classes.push(fit);
 	if (book.art && book.top) classes.push('type-top');
