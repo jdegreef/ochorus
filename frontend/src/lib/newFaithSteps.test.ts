@@ -1,4 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest';
+import { READING_DATA_KEYS } from './reading-schema';
 import { BIBLE_STEP, STEPS_KEY, newFaithSteps, stepTicks, type StepFacts } from './newFaithSteps';
 
 const facts = (over: Partial<StepFacts> = {}): StepFacts => ({
@@ -59,6 +60,10 @@ describe('stepTicks', () => {
 		expect(JSON.parse(localStorage.getItem(STEPS_KEY)!)).toEqual(['pray']);
 		stepTicks.toggle('pray');
 		expect(stepTicks.list).toEqual([]);
+	});
+
+	it('are wiped on sign-out with the rest of the reader’s data', () => {
+		expect(READING_DATA_KEYS).toContain(STEPS_KEY);
 	});
 
 	it('survive a corrupt value', () => {

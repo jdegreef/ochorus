@@ -36,8 +36,10 @@
 
 	/** The chapters this device has opened, read once on mount and on sync. */
 	let opened = $state<ReadonlySet<string>>(new Set());
+	let mounted = $state(false);
 
 	onMount(() => {
+		mounted = true;
 		stepTicks.load();
 		const refresh = () =>
 			(opened = new Set(
@@ -53,7 +55,7 @@
 			hasPlan: !!planSlug,
 			hasBible: !!hrefs.bible,
 			hasWords: !!hrefs.word,
-			planDaysDone: planSlug ? planProgress.doneDays(planSlug).length : 0,
+			planDaysDone: mounted && planSlug ? planProgress.doneDays(planSlug).length : 0,
 			firstBook,
 			opened: (slug) => opened.has(slug),
 			ticked: stepTicks.list

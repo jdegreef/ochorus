@@ -221,14 +221,16 @@ export function newFaithData(lists: {
 	const books = lists.books ?? [];
 	const articles = lists.articles ?? [];
 	const plans = lists.plans ?? [];
+	const path = newBelieverPath([...articles]);
 	return {
 		plan: plans.find((p) => p.slug === START_PLAN) ?? null,
 		ladder: ladder(books),
-		path: newBelieverPath([...articles]),
+		path,
 		asking: askingGroups(articles),
 		pray: pick(articles, DAILY_LINKS.pray)[0] ?? null,
 		tell: pick(articles, DAILY_LINKS.tell)[0] ?? null,
-		church: pick(articles, CHURCH),
+		// Not again where the numbered path already has it.
+		church: pick(articles, CHURCH).filter((a) => !path.some((p) => p.slug === a.slug)),
 		lives: pick(books, LIVES),
 		friends: pick(lists.authors ?? [], FRIENDS),
 		basics: pick(lists.sermons ?? [], BASICS).slice(0, BASICS_WEEKS),
