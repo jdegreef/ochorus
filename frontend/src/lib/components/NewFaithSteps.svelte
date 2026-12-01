@@ -4,7 +4,13 @@
 	import ProgressBar from '$lib/components/ProgressBar.svelte';
 	import { planProgress } from '$lib/planProgress.svelte';
 	import { getProgressRecord } from '$lib/progress';
-	import { BIBLE_STEP, newFaithSteps, stepTicks, type StepKey } from '$lib/newFaithSteps';
+	import {
+		BIBLE_STEP,
+		knownWords,
+		newFaithSteps,
+		stepTicks,
+		type StepKey
+	} from '$lib/newFaithSteps';
 	import type { NewFaithCopy } from '$lib/newFaithCopy/types';
 
 	/**
@@ -41,6 +47,7 @@
 	onMount(() => {
 		mounted = true;
 		stepTicks.load();
+		knownWords.load();
 		const refresh = () =>
 			(opened = new Set(
 				[firstBook, BIBLE_STEP].filter((s): s is string => !!s && !!getProgressRecord(s))
@@ -55,6 +62,7 @@
 			hasPlan: !!planSlug,
 			hasBible: !!hrefs.bible,
 			hasWords: !!hrefs.word,
+			wordsKnown: knownWords.list.length,
 			planDaysDone: mounted && planSlug ? planProgress.doneDays(planSlug).length : 0,
 			firstBook,
 			opened: (slug) => opened.has(slug),

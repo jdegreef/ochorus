@@ -13,11 +13,14 @@
 	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
 	import { planCardUrl } from '$lib/planCard';
 	import { localizeHref } from '$lib/href';
+	import { bookletHref } from '$lib/planBooklet';
 	import { getLang } from '$lib/lang.svelte';
 	import ForPromo from '$lib/components/ForPromo.svelte';
 	import LanguageFallbackNotice from '$lib/components/LanguageFallbackNotice.svelte';
 	import { editionSeo, languageFallback } from '$lib/languageFallback';
 	import CoverStrip from '$lib/components/CoverStrip.svelte';
+	import Arrow from '$lib/components/Arrow.svelte';
+	import { IS_APP } from '$lib/platform';
 	import FavoriteButton from '$lib/components/FavoriteButton.svelte';
 	import ShareButton from '$lib/components/ShareButton.svelte';
 	import PlanTogetherBanner from '$lib/components/PlanTogetherBanner.svelte';
@@ -614,6 +617,15 @@
 			     button names it, so no heading says it twice). -->
 			<p class="mb-2 text-small text-muted">{t('together.hint')}</p>
 			<PlanTogetherShare slug={plan.slug} title={plan.title} url={canonical} {today} />
+			<!-- On paper: the plan as a folded booklet for a church or group (the
+			     web only: the apps cannot print). -->
+			{#if !IS_APP}
+				<p class="mt-3 text-small">
+					<a class="text-accent hover:underline" href={bookletHref(plan.slug)}
+						>{t('plans.printLink')} <Arrow /></a
+					>
+				</p>
+			{/if}
 
 			<!-- What comes after today: the next few days, dated for a reader going
 			     a day at a time. -->

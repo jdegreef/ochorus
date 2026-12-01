@@ -94,6 +94,24 @@ export interface NewFaithCopy {
 	wordsHeading: string;
 	wordsNote: string;
 	wordsMore: string;
+	/** The ten words as flashcards (WordCards). Only where the page has the
+	 *  words, which is where the glossary is: English. */
+	cards?: {
+		open: string;
+		label: string;
+		/** %n% of %m% */
+		card: string;
+		/** %n% of %m% */
+		known: string;
+		tap: string;
+		know: string;
+		knew: string;
+		back: string;
+		next: string;
+	};
+	/** "Ten verses to hold on to" ($lib/newFaithVerses): only where its verse
+	 *  text is, which is English. `version` names the Bible quoted. */
+	verses?: { heading: string; note: string; version: string };
 	dailyHeading: string;
 	dailyNote: string;
 	daily: { read: [string, string]; pray: [string, string]; tell: [string, string] };

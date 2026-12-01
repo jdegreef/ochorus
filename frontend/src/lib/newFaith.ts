@@ -38,6 +38,10 @@ export type { NewFaithCopy } from './newFaithCopy/types';
  *  `share-copy`, `share-whatsapp`, `share-email`, …). Visits are pageviews. */
 export const NEW_FAITH_EVENT = 'New to the Faith';
 
+/** The Bible hub's path for someone who has just believed (bibleHub's
+ *  BIBLE_PATHS): /new's way into the Bible, in the hub's languages. */
+export const BIBLE_START = 'new-christians';
+
 /** The plan the page's one big button starts. */
 export const START_PLAN = 'new-to-the-faith';
 
@@ -87,6 +91,7 @@ export const NEXT_PLANS = [
  *  the articles its language has, and a group with none is left out. */
 export const ASKING = {
 	doubt: [
+		'is-it-normal-to-feel-this-way-as-a-new-christian',
 		'can-i-be-a-christian-and-have-doubts',
 		'how-to-overcome-doubt',
 		'how-do-we-know-jesus-rose',
@@ -94,6 +99,7 @@ export const ASKING = {
 		'is-jesus-the-only-way'
 	],
 	again: [
+		'what-if-i-sin-again-after-becoming-a-christian',
 		'what-is-grace',
 		'how-to-deal-with-guilt-and-shame',
 		'how-to-overcome-sin-and-temptation',
@@ -111,11 +117,12 @@ export const ASKING = {
 /** The article each daily habit links to (the plan is "Read"'s link). */
 export const DAILY_LINKS = {
 	pray: ['how-to-pray-the-psalms', 'how-to-pray-so-god-answers'],
-	tell: ['how-to-share-your-faith']
+	tell: ['how-to-tell-your-family-you-became-a-christian', 'how-to-share-your-faith']
 } as const;
 
 /** The church section's articles. */
 export const CHURCH = [
+	'do-i-have-to-go-to-church',
 	'what-is-the-church',
 	'what-is-baptism',
 	'what-is-the-lords-supper'
