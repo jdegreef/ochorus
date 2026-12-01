@@ -2,6 +2,7 @@ import type { IconName } from '$lib/components/Icon.svelte';
 import { ORIGINALS_PATH } from '$lib/originals';
 import { AUDIENCE_HUBS } from '$lib/audienceHubs';
 import { BIBLE_PATH, bibleIn } from '$lib/bible';
+import { NEW_FAITH_PATH, newFaithIn } from '$lib/newFaithLocales';
 
 /**
  * The one ordered source for the reader-facing content-type lists.
@@ -152,3 +153,13 @@ export const AZ_INDEX_DEST: HubDest = { href: '/authors', labelKey: 'nav.azIndex
  *  (their books are translated, so each locale has its own copy). The trailing
  *  slash comes from `localizeHref` (isSlashedPath). */
 export const AUDIENCE_DESTS: HubDest[] = AUDIENCE_HUBS;
+
+/** New to the Faith (/new/, $lib/newFaith): the page sent to someone who has
+ *  just come to Christ. Not a top-nav slot (it is a door, not a shelf): the
+ *  footer's More column, the palette and the phone's More sheet offer it, in
+ *  the languages it is written in only — elsewhere it has no page. The
+ *  trailing slash comes from `localizeHref` (isSlashedPath). */
+export const NEW_FAITH_DEST: HubDest = { href: NEW_FAITH_PATH, labelKey: 'nav.newToFaith' };
+
+/** [NEW_FAITH_DEST] where its page exists in `locale`, else nothing. */
+export const newFaithDests = (locale: string): HubDest[] => (newFaithIn(locale) ? [NEW_FAITH_DEST] : []);
