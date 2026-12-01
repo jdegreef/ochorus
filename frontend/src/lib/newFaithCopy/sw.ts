@@ -50,8 +50,7 @@ const copy: NewFaithCopy = {
 		heading: 'Tuma kitabu cha kwanza, pamoja na ujumbe wako',
 		body: 'Chagua kimoja kati ya vitabu vilivyo kwenye ukurasa huu na uongeze maneno machache yako. Watakifungua pamoja na ujumbe wako. Ni bure, na hawahitaji akaunti.',
 		button: 'Tuma kitabu pamoja na ujumbe',
-		choose: 'Kitabu kipi?',
-		after: 'Mpya katika imani? Anza hapa'
+		choose: 'Kitabu kipi?'
 	},
 
 	steps: {

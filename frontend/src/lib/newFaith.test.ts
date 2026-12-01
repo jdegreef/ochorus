@@ -90,10 +90,11 @@ describe('giftChoices', () => {
 	});
 
 	it('knows a gift of one of them leads back to /new', () => {
-		expect(isFirstBook('the-way-to-god')).toBe(true);
-		expect(isFirstBook('the-way-to-god-teens')).toBe(true);
-		expect(isFirstBook('the-way-to-god-children')).toBe(false);
-		expect(isFirstBook('some-other-book')).toBe(false);
+		const b = (slug: string, title = slug) => ({ slug, title });
+		expect(isFirstBook(b('the-way-to-god'))).toBe(true);
+		expect(isFirstBook(b('the-way-to-god-teens', 'The Way to God (For Teens)'))).toBe(true);
+		expect(isFirstBook(b('the-way-to-god-children', 'The Way to God (For Children)'))).toBe(true);
+		expect(isFirstBook(b('some-other-book'))).toBe(false);
 	});
 });
 

@@ -52,8 +52,7 @@ const copy: NewFaithCopy = {
 		heading: 'Send a first book, with a note from you',
 		body: 'Pick one of the books on this page and add a few words of your own. They open it with your note. It’s free, and they won’t need an account.',
 		button: 'Send a book with a note',
-		choose: 'Which book?',
-		after: 'New to the faith? Start here'
+		choose: 'Which book?'
 	},
 
 	steps: {

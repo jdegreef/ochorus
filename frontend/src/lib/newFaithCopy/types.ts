@@ -61,8 +61,8 @@ export interface NewFaithCopy {
 	/** "Your first seven days" ($lib/newFaithSteps). `count` holds `%n%` (done)
 	 *  and `%m%` (all); each item is [title, hint]. */
 	/** "Send a first book, with a note from you": the gift sheet ($lib/gift)
-	 *  over the page's books, and the way back to /new from that gift. */
-	gift: { heading: string; body: string; button: string; choose: string; after: string };
+	 *  over the page's books. */
+	gift: { heading: string; body: string; button: string; choose: string };
 	steps: {
 		heading: string;
 		note: string;
