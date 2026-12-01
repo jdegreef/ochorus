@@ -1,0 +1,126 @@
+import type { NewFaithCopy } from './types';
+
+const copy: NewFaithCopy = {
+	seoTitle: 'Nuevo en la fe: tus primeras semanas como cristiano',
+	seoDescription:
+		'¿Acabas de hacerte cristiano? Empieza aquí: una lectura breve al día, un primer libro claro y respuestas sencillas a las preguntas de todo nuevo creyente. Gratis y sin cuenta.',
+	eyebrow: 'Nuevo en la fe',
+	title: 'Bienvenido. Acabas de empezar.',
+	letter: [
+		'Si hace poco has puesto tu confianza en Jesús, esta página es para ti.',
+		'Todavía no necesitas saber mucho. Al principio nadie sabe mucho. La vida cristiana se aprende día a día, y las personas de estos estantes la aprendieron igual que tú.',
+		'Así que empieza poco a poco. Lee una lectura breve esta noche, ora con tus propias palabras y vuelve mañana. Recorreremos juntos las próximas semanas, paso a paso.'
+	],
+	free: 'Todo aquí es gratis, en cualquier teléfono. No necesitas una cuenta.',
+	startPlan: 'Empieza el día 1 esta noche',
+	planMeta: 'Nuevo en la fe: una lectura breve al día durante %n% días.',
+	firstBookEyebrow: 'Tu primer libro',
+	firstBookWhy:
+		'Escrito para quienes dan sus primeros pasos. Capítulos breves y sencillos, llenos de buenas noticias.',
+	readChapterOne: 'Leer el capítulo 1',
+	chapterMinutes: 'Unos %m% minutos por capítulo',
+	share: 'Enviar esta página a alguien',
+	shareHeading: '¿Conoces a alguien que acaba de creer?',
+	shareBody: 'Envíale esta página. No cuesta nada y puede empezar esta misma noche.',
+	shareSubject: '¿Nuevo en la fe? Empieza aquí',
+	shareMessage:
+		'¿Nuevo en la fe? Esta página tiene un primer libro, una lectura breve al día para tus primeras semanas y respuestas sencillas a las grandes preguntas. Es gratis en cualquier teléfono, sin registrarte:',
+	invite: {
+		copy: 'Copiar el mensaje',
+		copied: 'Copiado',
+		selected: 'Seleccionado: pulsa Ctrl+C, o mantén pulsado y elige Copiar.',
+		announced: 'Mensaje copiado',
+		email: 'Correo'
+	},
+	qr: {
+		show: 'Código QR',
+		hide: 'Ocultar el código QR',
+		download: 'Descargar el código QR',
+		alt: (what) => `Código QR: ${what}`
+	},
+	flyer: {
+		print: 'Imprimir una tarjeta de bienvenida',
+		eyebrow: 'Bienvenido a la familia',
+		title: 'Tus primeras semanas con Jesús',
+		line: 'Un primer libro, una lectura breve al día y respuestas sencillas a las grandes preguntas.',
+		scan: 'Escanea con la cámara del teléfono, o abre',
+		free: 'Gratis en cualquier teléfono u ordenador. Sin anuncios y sin registrarte.'
+	},
+	pathHeading: 'Siete primeras preguntas, en orden',
+	pathNote: 'Cada una se lee en poco tiempo. Lee una al día, o las siete esta semana.',
+	pathStep: 'Paso %n%',
+	askingHeading: 'Preguntas que quizá te haces',
+	askingNote: 'Todo cristiano nuevo se las hace. No eres el primero.',
+	asking: {
+		doubt: 'Todavía tengo dudas',
+		again: 'He vuelto a fallar',
+		now: '¿Y ahora qué hago?'
+	},
+	ladderHeading: 'Libros para empezar',
+	ladderNote: 'Léelos en este orden. Cada uno se apoya en el anterior.',
+	rungs: ['Primero', 'Después', 'Luego'],
+	simpler: 'En palabras más sencillas',
+	bibleHeading: 'Leer la Biblia',
+	bibleBody:
+		'La Biblia es una biblioteca de 66 libros. No se empieza por la primera página. Empieza por un Evangelio, la historia de Jesús, y deja que el resto se abra desde ahí.',
+	bibleStart: 'Por dónde empezar en la Biblia',
+	bibleStory: 'Toda la historia de una sentada',
+	noBible:
+		'No necesitas tener una Biblia. Cada versículo que aparece en una lectura se abre con un toque.',
+	wordsHeading: 'Diez palabras que conviene conocer',
+	wordsNote:
+		'Los cristianos usan algunas palabras que quizá no has oído antes. Estas son las diez más importantes, cada una en una frase sencilla.',
+	wordsMore: 'Todas las palabras, explicadas',
+	dailyHeading: 'Diez minutos al día',
+	dailyNote: 'Tres hábitos pequeños que llevan muy lejos a un cristiano nuevo.',
+	daily: {
+		read: ['Lee', 'Una lectura breve. El plan te la prepara, día a día.'],
+		pray: ['Ora', 'Habla con Dios con tus propias palabras. Si no sabes qué decir, ora un salmo.'],
+		tell: ['Cuenta', 'Cuéntale a una persona lo que leíste hoy, o lo que ha cambiado en ti.']
+	},
+	churchHeading: 'No estás hecho para hacerlo solo',
+	churchBody:
+		'Los cristianos crecen juntos. Busca una iglesia que enseñe la Biblia y hable de Jesús, y ve este domingo. Si alguien te envió esta página, pregúntale a qué iglesia va.',
+	sermonsHeading: 'Seis semanas sobre lo básico',
+	sermonsNote:
+		'El nuevo nacimiento, el perdón, la seguridad de la salvación y el crecimiento en la gracia, un sermón por semana. Cada uno trae preguntas para conversar con un amigo.',
+	livesHeading: 'Vidas que volvieron a empezar',
+	livesNote: 'Cómo otros llegaron a la fe, con sus propias palabras. Muchos lucharon antes.',
+	friendsHeading: 'Amigos que fueron delante de ti',
+	friendsNote:
+		'Los autores que vas a conocer aquí. Cada uno de ellos fue nuevo en la fe alguna vez.',
+	plansHeading: 'Cuando termines',
+	plansNote: 'Más planes de lectura para seguir adelante, una lectura breve al día.',
+	questionsHeading: 'Preguntas de los cristianos nuevos',
+	questions: [
+		{
+			q: 'Acabo de hacerme cristiano. ¿Por dónde empiezo?',
+			a: 'Empieza con el plan de lectura Nuevo en la fe: una lectura breve al día durante tus primeras semanas. A la vez, lee El Camino a Dios de D. L. Moody, un libro breve escrito para quienes dan sus primeros pasos.'
+		},
+		{
+			q: '¿Necesito comprar una Biblia?',
+			a: 'Para empezar, no. Cada versículo de las lecturas se abre con un toque, y toda la Biblia se puede leer gratis en Ochorus. Con el tiempo, a muchos les gusta tener una Biblia impresa propia.'
+		},
+		{
+			q: '¿Y si todavía tengo dudas?',
+			a: 'Las dudas son comunes, sobre todo al principio. No significan que tu fe no sea real. Habla de ellas con Dios con sinceridad y sigue con las lecturas de cada día.'
+		},
+		{
+			q: '¿Y si vuelvo a pecar?',
+			a: 'Pasará, como les ha pasado a todos los cristianos antes que tú. El perdón de Dios no se agota. Confiésaselo, apártate de ello y sigue adelante, seguro de que Él perdona.'
+		},
+		{
+			q: '¿Tengo que ir a una iglesia?',
+			a: 'Los cristianos están llamados a crecer juntos, así que sí, busca una. Busca una iglesia que enseñe la Biblia y hable de Jesús. Si alguien te envió esta página, pregúntale a cuál va.'
+		},
+		{
+			q: '¿De verdad todo esto es gratis?',
+			a: 'Sí. Todos los libros, planes de lectura y artículos de Ochorus se leen gratis y sin cuenta. Una cuenta gratuita es opcional: guarda tu lugar en todos tus dispositivos.'
+		}
+	],
+	closeHeading: 'Empieza esta noche',
+	closeBody: 'Una lectura breve basta por hoy. Aquí estaremos mañana.',
+	leaders: '¿Acompañas a alguien en sus primeros pasos? Mira Ochorus para nuevos creyentes'
+};
+
+export default copy;

@@ -41,6 +41,7 @@ EDGE_RULE_PATHS = (
     "for",
     "gift",
     "glossary",
+    "new",
     "open-word-bible",
     "originals",
     "quotes",

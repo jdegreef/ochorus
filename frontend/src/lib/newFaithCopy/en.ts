@@ -1,0 +1,129 @@
+import type { NewFaithCopy } from './types';
+
+const copy: NewFaithCopy = {
+	seoTitle: 'New to the Faith: Your First Weeks as a Christian',
+	seoDescription:
+		'Just become a Christian? Start here: one short reading a day, a clear first book, and plain answers to the questions every new believer asks. Free, no account needed.',
+	eyebrow: 'New to the Faith',
+	title: 'Welcome. You’ve just begun.',
+	letter: [
+		'If you have recently put your trust in Jesus, this page is for you.',
+		'You don’t need to know much yet. Nobody does at the start. The Christian life is learned a day at a time, and the people on these shelves learned it the same way you will.',
+		'So start small. Read one short reading tonight, pray in your own words, and come back tomorrow. We’ll take the next few weeks one step at a time.'
+	],
+	free: 'Everything here is free, on any phone. You don’t need an account.',
+
+	startPlan: 'Start Day 1 tonight',
+	planMeta: 'New to the Faith: one short reading a day for %n% days.',
+	firstBookEyebrow: 'Your first book',
+	firstBookWhy: 'Written for people taking their first steps. Plain chapters, full of good news.',
+	readChapterOne: 'Read Chapter 1',
+	chapterMinutes: 'About %m% minutes a chapter',
+
+	share: 'Send this page to someone',
+	shareHeading: 'Know someone who has just believed?',
+	shareBody: 'Send them this page. It costs nothing, and they can start tonight.',
+	shareMessage:
+		'New to the faith? This page has a first book, one short reading a day for your first weeks, and plain answers to the big questions. It’s free on any phone, with no sign-up:',
+	shareSubject: 'New to the faith? Start here',
+	invite: {
+		copy: 'Copy the message',
+		copied: 'Copied',
+		selected: 'Selected: press Ctrl+C, or long-press and Copy.',
+		announced: 'Message copied',
+		email: 'Email'
+	},
+	qr: {
+		show: 'QR code',
+		hide: 'Hide QR code',
+		download: 'Download QR code',
+		alt: (what) => `QR code: ${what}`
+	},
+	flyer: {
+		print: 'Print a welcome card',
+		eyebrow: 'Welcome to the family',
+		title: 'Your first weeks with Jesus',
+		line: 'A first book, one short reading a day, and plain answers to the big questions.',
+		scan: 'Scan with your phone’s camera, or open',
+		free: 'Free to read on any phone or computer. No ads, and no sign-up needed.'
+	},
+
+	pathHeading: 'Seven first questions, in order',
+	pathNote: 'Each one is a short read. Take one a day, or all seven this week.',
+	pathStep: 'Step %n%',
+	askingHeading: 'Questions you might be asking',
+	askingNote: 'Every new Christian asks these. You are not the first.',
+	asking: {
+		doubt: 'I still have doubts',
+		again: 'I’ve messed up again',
+		now: 'What do I do now?'
+	},
+	ladderHeading: 'Three books to start with',
+	ladderNote: 'Read them in this order. Each one builds on the last.',
+	rungs: ['First', 'Next', 'Then'],
+	simpler: 'In simpler words',
+	bibleHeading: 'Reading the Bible',
+	bibleBody:
+		'The Bible is a library of 66 books. You don’t start at page one. Begin with a Gospel, the story of Jesus, and let the rest open up from there.',
+	bibleStart: 'Where to start in the Bible',
+	bibleStory: 'The whole story in one sitting',
+	noBible:
+		'You don’t need to own a Bible. Every verse mentioned in a reading here opens with one tap.',
+	wordsHeading: 'Ten words to know',
+	wordsNote:
+		'Christians use some words you may not have heard before. Here are the ten that matter most, each in one plain sentence.',
+	wordsMore: 'All the words, explained',
+	dailyHeading: 'Ten minutes a day',
+	dailyNote: 'Three small habits that carry a new Christian a long way.',
+	daily: {
+		read: ['Read', 'One short reading. The plan sets it out for you, a day at a time.'],
+		pray: ['Pray', 'Talk to God in your own words. If you don’t know what to say, pray a Psalm.'],
+		tell: ['Tell', 'Tell one person what you read today, or what has changed in you.']
+	},
+	churchHeading: 'You were not meant to do this alone',
+	churchBody:
+		'Christians grow together. Find a church that teaches the Bible and talks about Jesus, and go this Sunday. If someone sent you this page, ask them where they go.',
+	sermonsHeading: 'Six weeks on the basics',
+	sermonsNote:
+		'The new birth, forgiveness, assurance and growing in grace, one sermon a week. Each has questions to talk through with a friend.',
+	livesHeading: 'Lives that began again',
+	livesNote: 'How others came to faith, in their own words. Many of them struggled first.',
+	friendsHeading: 'Friends who went before you',
+	friendsNote: 'The writers you’ll meet here. Each one was new to the faith once.',
+	plansHeading: 'When you finish',
+	plansNote: 'More reading plans to keep going, one short reading a day.',
+
+	questionsHeading: 'Questions new Christians ask',
+	questions: [
+		{
+			q: 'I’ve just become a Christian. Where do I start?',
+			a: 'Start with the New to the Faith reading plan: one short reading a day for your first weeks. Alongside it, read The Way to God by D. L. Moody, a short book written for people taking their first steps.'
+		},
+		{
+			q: 'Do I need to buy a Bible?',
+			a: 'Not to begin. Every Bible verse in the readings here opens with a tap, and the whole Bible can be read on Ochorus for free. Many people later like to have a printed Bible of their own.'
+		},
+		{
+			q: 'What if I still have doubts?',
+			a: 'Doubts are common, especially at the start. They don’t mean your faith isn’t real. Read “Can I be a Christian and have doubts?” and keep going with the daily readings.'
+		},
+		{
+			q: 'What if I sin again?',
+			a: 'You will, and so has every Christian before you. God’s forgiveness doesn’t run out. Confess it to Him, turn from it, and read “What is grace?” to see why you can be sure He forgives.'
+		},
+		{
+			q: 'Do I have to go to church?',
+			a: 'Christians are meant to grow together, so yes, find one. Look for a church that teaches the Bible and talks about Jesus. If someone sent you this page, ask them where they go.'
+		},
+		{
+			q: 'Is all of this really free?',
+			a: 'Yes. Every book, reading plan and article on Ochorus is free to read, with no account needed. A free account is optional: it keeps your place across your devices.'
+		}
+	],
+
+	closeHeading: 'Start tonight',
+	closeBody: 'One short reading is enough for today. We’ll be here tomorrow.',
+	leaders: 'Helping someone take their first steps? See Ochorus for new believers'
+};
+
+export default copy;

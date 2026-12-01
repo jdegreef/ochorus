@@ -66,6 +66,7 @@ import { BIBLE_PATHS, bibleStartPath } from '$lib/bibleHub';
 import { OWB_PATH } from '$lib/openWordBible';
 import { ADVENT_PLAN } from '$lib/advent';
 import { FOR_INDEX, FOR_LINKS, FOR_LOCALES, forPath } from '$lib/forLinks';
+import { NEW_FAITH_PATH, newFaithIn } from '$lib/newFaithLocales';
 import { AUDIENCE_HUBS } from '$lib/audienceHub';
 import { hubLanguages } from '$lib/audienceHubData';
 import { APP_ONLY } from '$lib/robots';
@@ -586,6 +587,13 @@ async function build(): Promise<SitemapData> {
 	// frontend, and no API row says when it last changed.
 	pages.push({ byLocale: new Map(FOR_LOCALES.map((l) => [l, FOR_INDEX])) });
 	for (const link of FOR_LINKS) pages.push({ byLocale: new Map(FOR_LOCALES.map((l) => [l, forPath(link.slug)])) });
+
+	// New to the Faith ($lib/newFaith), in each advertised language it is
+	// written in. Undated, like the "Ochorus for …" pages: its words live in the
+	// frontend, and the works it links to are dated on their own pages.
+	const newFaithLocales = ADVERTISED_LOCALES.filter(newFaithIn);
+	if (newFaithLocales.length)
+		pages.push({ byLocale: new Map(newFaithLocales.map((l) => [l, `${NEW_FAITH_PATH}/`])) });
 
 	// The house imprint's shelf, in each advertised locale that has one of its
 	// books (no English fallback, so an empty locale has no page to list).

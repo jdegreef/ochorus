@@ -8,6 +8,7 @@
 		SERIES_DEST,
 		AUDIENCE_DESTS,
 		ORIGINALS_DEST,
+		newFaithDests,
 		AZ_INDEX_DEST,
 		hubDests
 	} from '$lib/contentNav';
@@ -52,6 +53,7 @@
 		...primaryNav(getLang()).map((d) => ({ href: d.href, label: t(d.labelKey) })),
 		{ href: SERIES_DEST.href, label: t(SERIES_DEST.labelKey) },
 		...AUDIENCE_DESTS.map((d) => ({ href: d.href, label: t(d.labelKey) })),
+		...newFaithDests(getLang()).map((d) => ({ href: d.href, label: t(d.labelKey) })),
 		{ href: AZ_INDEX_DEST.href, label: t(AZ_INDEX_DEST.labelKey) },
 		// The English-only hubs.
 		...hubDests(getLang()).map((d) => ({ href: d.href, label: t(d.labelKey) })),
