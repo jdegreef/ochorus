@@ -32,14 +32,6 @@ export const BIBLE_PATH = '/bible';
  */
 export const BIBLE_STORY_PATH = `${BIBLE_PATH}/story`;
 
-/** Where the hub's "Where to start" paths ($lib/bibleHub) each have a page of
- *  their own. Here, beside the story's, so a page can link one without pulling
- *  every path's text into its chunk. */
-export const BIBLE_START_PATH = `${BIBLE_PATH}/start`;
-
-/** A path's own page (unlocalized, slashed: it prerenders to …/index.html). */
-export const bibleStartPath = (slug: string): string => `${BIBLE_START_PATH}/${slug}/`;
-
 // BIBLE_LOCALES and bibleIn live in $lib/bibleLocales (no imports, so
 // $lib/originals can ask them without an import cycle); re-exported here.
 import { bibleIn } from '$lib/bibleLocales';

@@ -615,4 +615,4 @@ export function biblePathSteps<
 }
 
 // The paths' own pages: in $lib/bible, so a page can link one cheaply.
-export { BIBLE_START_PATH, bibleStartPath } from '$lib/bible';
+export { BIBLE_START_PATH, bibleStartPath } from '$lib/bibleStart';
