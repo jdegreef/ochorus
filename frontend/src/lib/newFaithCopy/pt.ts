@@ -12,6 +12,61 @@ const copy: NewFaithCopy = {
 		'Então comece pequeno. Faça uma leitura curta esta noite, ore com as suas próprias palavras e volte amanhã. Vamos atravessar as próximas semanas um passo de cada vez.'
 	],
 	free: 'Tudo aqui é grátis, em qualquer celular. Você não precisa de conta.',
+	chapters: {
+		label: 'Nesta página',
+		tonight: 'Esta noite',
+		week: 'Esta semana',
+		month: 'Este mês',
+		life: 'Para a vida'
+	},
+	tonight: {
+		eyebrow: 'Esta noite',
+		minutes: 'Cerca de %m% minutos',
+		day: 'Dia 1: %t%',
+		items: ['Leia o dia 1 do plano', 'Ore com suas próprias palavras', 'Volte amanhã para o dia 2']
+	},
+	welcomeBack: {
+		title: 'Bem-vindo de volta. O dia %n% está pronto.',
+		body: 'Continue de onde parou. Uma leitura curta basta por hoje.',
+		button: 'Continuar com o dia %n%',
+		bar: 'Dia %n% · Continuar',
+		doneTitle: 'Você terminou o plano. Muito bem!',
+		doneButton: 'Escolha o que ler a seguir'
+	},
+	truths: {
+		heading: 'Três coisas que já são verdade sobre você',
+		note: 'Seja o que for que você sinta esta noite, é isto que Deus diz de você.',
+		items: [
+			['Você está perdoado.', '1 João 1:9'],
+			['Você é filho de Deus.', 'João 1:12'],
+			['Você está em paz com Deus.', 'Romanos 5:1']
+		]
+	},
+	feelings: {
+		heading: 'O que você sente é normal',
+		body: 'Talvez você sinta alegria, ou alívio, ou quase nada. Tudo isso é normal. Sua fé está firmada no que Deus fez, não no que você sente esta noite.'
+	},
+	notYet: {
+		heading: 'Com o que não se preocupar ainda',
+		items: [
+			'Entender cada parte da Bíblia',
+			'Saber o jeito “certo” de orar',
+			'Consertar a vida inteira esta semana',
+			'Ter resposta para todo mundo que perguntar'
+		]
+	},
+	questionTabs: {
+		label: 'Perguntas',
+		order: 'Em ordem',
+		struggling: 'Quando é difícil',
+		quick: 'Respostas rápidas'
+	},
+	wordsAll: 'Ver as dez palavras',
+	closeSteps: {
+		tonight: ['Esta noite', 'Leia o dia 1 e ore com suas próprias palavras.'],
+		tomorrow: ['Amanhã', 'Volte para o dia 2. Uma leitura curta basta.'],
+		sunday: ['Domingo', 'Vá à igreja. Pergunte a quem lhe enviou esta página onde ele vai.']
+	},
 	startPlan: 'Comece o dia 1 esta noite',
 	planMeta: 'Novo na Fé: uma leitura curta por dia durante %n% dias.',
 	firstBookEyebrow: 'Seu primeiro livro',

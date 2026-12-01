@@ -30,6 +30,50 @@ export interface NewFaithCopy {
 	/** Under the letter: the page is free and needs no account. */
 	free: string;
 
+	/** The welcome letter's last word: a verse, where this language's page
+	 *  quotes a Bible it can name (the OWB's languages). `ref` is the
+	 *  reference as this language writes it. */
+	signoff?: { text: string; ref: string; version: string };
+
+	/** The four chapters the page is grouped into, and the sticky bar that
+	 *  jumps between them (`SectionBar`). `label` names the bar. */
+	chapters: { label: string; tonight: string; week: string; month: string; life: string };
+	/** "Tonight": the one thing to do, before the plan has begun. `minutes`
+	 *  holds `%m%`, a day's reading time; `day` holds `%t%`, Day 1's title.
+	 *  `items` are the three small steps of tonight. */
+	tonight: {
+		eyebrow: string;
+		minutes: string;
+		day: string;
+		items: [string, string, string];
+	};
+	/** The same card once the plan has begun on this device. `%n%` is the
+	 *  next day; `bar` is the sticky bar's continue link. `doneTitle` and
+	 *  `doneButton` once every day is read. */
+	welcomeBack: {
+		title: string;
+		body: string;
+		button: string;
+		bar: string;
+		doneTitle: string;
+		doneButton: string;
+	};
+	/** "Three things that are true of you now", each [line, reference], the
+	 *  reference as this language writes it, in TRUTHS' order
+	 *  ($lib/newFaithVerses). */
+	truths: { heading: string; note: string; items: [string, string][] };
+	/** "However you feel is normal". */
+	feelings: { heading: string; body: string };
+	/** "What not to worry about yet": short lines. */
+	notYet: { heading: string; items: string[] };
+	/** The questions area's three tabs: the numbered path, the struggles,
+	 *  and the answered questions. `label` names the tab list. */
+	questionTabs: { label: string; order: string; struggling: string; quick: string };
+	/** The fold that holds all ten words under the flashcards. */
+	wordsAll: string;
+	/** The page's close: three small columns, each [when, what]. */
+	closeSteps: { tonight: [string, string]; tomorrow: [string, string]; sunday: [string, string] };
+
 	/** The plan button. */
 	startPlan: string;
 	/** Under it: `%n%` is the plan's number of days. */
