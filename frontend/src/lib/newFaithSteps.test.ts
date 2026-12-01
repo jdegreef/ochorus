@@ -13,6 +13,7 @@ const facts = (over: Partial<StepFacts> = {}): StepFacts => ({
 	hasPlan: true,
 	planDaysDone: 0,
 	firstBook: 'the-way-to-god',
+	wordsKnown: 0,
 	opened: () => false,
 	ticked: [],
 	...over
@@ -42,11 +43,17 @@ describe('newFaithSteps', () => {
 
 	it('ticks reading steps from what the reader did, and keeps them ticked', () => {
 		const steps = newFaithSteps(
-			facts({ planDaysDone: 1, opened: (slug) => slug === BIBLE_STEP, ticked: ['pray'] })
+			facts({
+				planDaysDone: 1,
+				wordsKnown: 2,
+				opened: (slug) => slug === BIBLE_STEP,
+				ticked: ['pray']
+			})
 		);
 		const by = Object.fromEntries(steps.map((s) => [s.key, s]));
 		expect(by.plan).toMatchObject({ done: true, auto: true });
 		expect(by.bible).toMatchObject({ done: true, auto: true });
+		expect(by.word).toMatchObject({ done: true, auto: true });
 		expect(by.book).toMatchObject({ done: false, auto: false });
 		expect(by.pray).toMatchObject({ done: true, auto: false });
 	});

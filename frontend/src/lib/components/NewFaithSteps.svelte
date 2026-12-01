@@ -3,6 +3,7 @@
 	import Icon from '$lib/components/Icon.svelte';
 	import { planProgress } from '$lib/planProgress.svelte';
 	import { getProgressRecord } from '$lib/progress';
+	import { knownWords } from '$lib/newFaithWords.svelte';
 	import { newFaithSteps, readTicks, toggleTick, type StepKey } from '$lib/newFaithSteps';
 	import type { NewFaithCopy } from '$lib/newFaithCopy/types';
 
@@ -54,6 +55,7 @@
 			hasPlan: !!planSlug,
 			planDaysDone: planSlug ? planProgress.doneDays(planSlug).length : 0,
 			firstBook,
+			wordsKnown: seen > 0 ? knownWords.list.length : 0,
 			opened: (slug) => seen > 0 && !!getProgressRecord(slug),
 			ticked: ticks
 		});

@@ -68,7 +68,7 @@ const copy: NewFaithCopy = {
 			book: ['Open Chapter 1 of your first book', 'This ticks itself when you start reading'],
 			pray: ['Pray, in your own words', 'Thank God, and tell Him what is on your heart'],
 			bible: ['Read John 1 in the Bible', 'Who Jesus is, from the start of John’s Gospel'],
-			word: ['Learn one of the ten words', 'They’re further down this page'],
+			word: ['Learn one of the ten words', 'Mark one you know on the flashcards below'],
 			tell: [
 				'Tell one person you believe',
 				'A friend, someone in your family, or the person who sent you this page'

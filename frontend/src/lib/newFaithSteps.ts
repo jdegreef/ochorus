@@ -37,6 +37,8 @@ export interface StepFacts {
 	planDaysDone: number;
 	/** The first book's slug, when the language has one. */
 	firstBook: string | null;
+	/** How many of the ten words the reader has marked known (WordCards). */
+	wordsKnown: number;
 	/** Whether the reader has opened a chapter of `slug` on this device. */
 	opened: (slug: string) => boolean;
 	ticked: readonly string[];
@@ -52,7 +54,7 @@ export function newFaithSteps(f: StepFacts): Step[] {
 	steps.push(step('pray'));
 	if (bibleIn(f.lang)) steps.push(step('bible', f.opened(BIBLE_STEP)));
 	// The glossary is English only ($lib/glossary).
-	if (f.lang === 'en') steps.push(step('word'));
+	if (f.lang === 'en') steps.push(step('word', f.wordsKnown > 0));
 	steps.push(step('tell'), step('church'));
 	return steps;
 }

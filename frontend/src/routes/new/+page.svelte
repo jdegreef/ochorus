@@ -10,10 +10,12 @@
 	import QandA from '$lib/components/QandA.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import SermonCard from '$lib/components/SermonCard.svelte';
+	import WordCards from '$lib/components/WordCards.svelte';
 	import { track } from '$lib/analytics';
 	import NewFaithSteps from '$lib/components/NewFaithSteps.svelte';
 	import { BIBLE_PATH, BIBLE_STORY_PATH, bibleChapterOrder, bibleIn } from '$lib/bible';
 	import { BIBLE_STEP } from '$lib/newFaithSteps';
+	import { VERSES_HEADING, VERSES_NOTE } from '$lib/newFaithVerses';
 	import { SITE_URL } from '$lib/config';
 	import { FOR_LOCALES, forPath } from '$lib/forLinks';
 	import { KEY_WORDS, definitionOf, glossaryHref } from '$lib/glossary';
@@ -334,9 +336,35 @@
 					</div>
 				{/each}
 			</dl>
+			<WordCards {words} define={definitionOf} onaction={report} />
 			<p class="mt-4 text-small">
 				<a href={localizeHref('/glossary/')}>{c.wordsMore} <Arrow /></a>
 			</p>
+		</section>
+	{/if}
+
+	{#if data.verses.length}
+		<section class="mt-14" aria-labelledby="nf-verses">
+			<h2 id="nf-verses" class="text-h2">{VERSES_HEADING}</h2>
+			<p class="mt-2 max-w-prose text-body text-muted">{VERSES_NOTE}</p>
+			<ol class="verses mt-6">
+				{#each data.verses as v (v.ref)}
+					<li class="rounded-card border border-border bg-surface p-4">
+						{#if v.text}
+							<blockquote class="font-display text-body">{v.text}</blockquote>
+						{/if}
+						<p class="mt-2 text-small font-semibold">
+							{#if v.href}
+								<a href={localizeHref(v.href)} onclick={() => report('verse-open')}>{v.ref}</a>
+							{:else}
+								{v.ref}
+							{/if}
+							<span class="font-normal text-muted">· OWB</span>
+						</p>
+						<p class="mt-1 text-small text-muted">{v.why}</p>
+					</li>
+				{/each}
+			</ol>
 		</section>
 	{/if}
 
@@ -487,6 +515,17 @@
 		.hero {
 			grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
 			gap: 3rem;
+		}
+	}
+	.verses {
+		display: grid;
+		gap: 1rem;
+		list-style: none;
+		padding: 0;
+	}
+	@media (min-width: 768px) {
+		.verses {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
 		}
 	}
 	.give {
