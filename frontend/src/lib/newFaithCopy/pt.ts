@@ -46,6 +46,32 @@ const copy: NewFaithCopy = {
 		scan: 'Aponte a câmera do celular, ou abra',
 		free: 'Grátis em qualquer celular ou computador. Sem anúncios e sem cadastro.'
 	},
+	steps: {
+		heading: 'Seus primeiros sete dias',
+		note: 'Pequenas coisas para a sua primeira semana. Marque conforme for fazendo. Sem pressa.',
+		count: '%n% de %m% feitas',
+		allDone: 'Tudo feito. Continue com uma leitura curta por dia.',
+		mark: 'Marcar como feito',
+		unmark: 'Marcar como não feito',
+		items: {
+			plan: ['Leia o dia 1 do plano', 'Uma leitura curta para começar'],
+			book: [
+				'Abra o capítulo 1 do seu primeiro livro',
+				'Isto se marca sozinho quando você começa a ler'
+			],
+			pray: [
+				'Ore com as suas próprias palavras',
+				'Agradeça a Deus e conte a Ele o que está no seu coração'
+			],
+			bible: ['Leia João 1 na Bíblia', 'Quem é Jesus, desde o início do Evangelho de João'],
+			word: ['Aprenda uma das dez palavras', 'Estão mais abaixo nesta página'],
+			tell: [
+				'Conte a uma pessoa que você crê',
+				'Um amigo, alguém da família ou quem lhe enviou esta página'
+			],
+			church: ['Vá à igreja neste domingo', 'Procure uma que ensine a Bíblia']
+		}
+	},
 	pathHeading: 'Sete primeiras perguntas, em ordem',
 	pathNote: 'Cada uma é uma leitura curta. Leia uma por dia, ou as sete nesta semana.',
 	pathStep: 'Passo %n%',
