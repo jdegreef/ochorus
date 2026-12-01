@@ -36,7 +36,7 @@
 	import { planDayCovering, runStep } from '$lib/planRun';
 	import PlanDayDone from '$lib/components/PlanDayDone.svelte';
 	import PlanDayStrip from '$lib/components/PlanDayStrip.svelte';
-	import { reflectPrompt } from '$lib/journal';
+	import { PLAN_QUESTIONS, QUESTION_PLANS, reflectPrompt } from '$lib/journal';
 	import {
 		saveProgress,
 		getScrollAnchor,
@@ -2538,9 +2538,15 @@
 			{:else if plan && planDay}
 				<section class="plan-reflect mt-12 border-t border-border pt-6" aria-labelledby="reflect-heading">
 					<h2 id="reflect-heading" class="section-heading">{t('notebook.reflectHeading')}</h2>
+					{#if QUESTION_PLANS.has(plan.slug)}
+						<!-- The plan's own questions (journal.QUESTION_PLANS), asked every day. -->
+						<ul class="plan-asks mb-4 text-body">
+							{#each PLAN_QUESTIONS as q (q)}<li>{t(q)}</li>{/each}
+						</ul>
+					{/if}
 					{#await import('$lib/components/notebook/ReflectBox.svelte') then { default: ReflectBox }}
 						<ReflectBox
-							prompt={t(`notebook.reflectPrompt${reflectPrompt(planDay)}`)}
+							prompt={QUESTION_PLANS.has(plan.slug) ? t('notebook.reflectAttention') : t(`notebook.reflectPrompt${reflectPrompt(planDay)}`)}
 							title={`${t('plans.day')} ${planDay}: ${chapterName(chapter.order, chapter.title)}`}
 							collection={plan.title}
 							source={{
@@ -3924,5 +3930,13 @@
 	.alongside-link:hover .alongside-title,
 	.alongside-link:focus-visible .alongside-title {
 		color: var(--accent);
+	}
+	/* A plan's three questions: a plain list, the reading's own measure. */
+	.plan-asks {
+		list-style: disc;
+		padding-inline-start: 1.25rem;
+	}
+	.plan-asks li + li {
+		margin-top: 0.25rem;
 	}
 </style>
