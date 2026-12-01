@@ -36,6 +36,8 @@ export class DeviceSet {
 
 	/** Add or remove `item`, and save. */
 	toggle(item: string) {
+		// Re-read first ($lib/persisted): another tab may have written since.
+		this.#read();
 		this.list = this.has(item) ? this.list.filter((x) => x !== item) : [...this.list, item];
 		writeJSON(this.key, this.list);
 	}

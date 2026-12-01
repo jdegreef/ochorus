@@ -1,4 +1,5 @@
 import { DeviceSet } from './deviceSet.svelte';
+import { NEW_FAITH_STEPS_KEY } from './reading-schema';
 
 /**
  * New to the Faith's "Your first seven days" (/new/, $lib/newFaith): a short
@@ -23,7 +24,7 @@ export interface Step {
 }
 
 /** The reader's own ticks, by step key. */
-export const STEPS_KEY = 'ochorus:new-faith-steps';
+export const STEPS_KEY = NEW_FAITH_STEPS_KEY;
 
 /** The first Bible chapter the list sends a reader to: John 1. */
 export const BIBLE_STEP = 'gospel-of-john';
