@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { isAdminSource } from './adminRoutes';
+import { isAdminSource } from './adminSource';
 
 /**
  * No bare "→" / "←" in reader-facing markup.

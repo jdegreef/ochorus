@@ -29,7 +29,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { ADMIN_ROUTE_DIRS } from './adminRoutes';
+import { ADMIN_ROUTE_DIRS } from './adminSource';
 
 const SRC = join(process.cwd(), 'src');
 

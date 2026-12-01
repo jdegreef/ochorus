@@ -26,7 +26,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { isAdminSource } from './adminRoutes';
+import { isAdminSource } from './adminSource';
 
 const SRC = join(process.cwd(), 'src');
 
