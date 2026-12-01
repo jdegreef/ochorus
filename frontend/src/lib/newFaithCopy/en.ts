@@ -48,6 +48,13 @@ const copy: NewFaithCopy = {
 		free: 'Free to read on any phone or computer. No ads, and no sign-up needed.'
 	},
 
+	gift: {
+		heading: 'Send a first book, with a note from you',
+		body: 'Pick one of the books on this page and add a few words of your own. They open it with your note. It’s free, and they won’t need an account.',
+		button: 'Send a book with a note',
+		choose: 'Which book?'
+	},
+
 	steps: {
 		heading: 'Your first seven days',
 		note: 'Small things for your first week. Tick them off as you go. There’s no rush.',
