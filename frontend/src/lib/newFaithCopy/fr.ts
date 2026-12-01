@@ -46,6 +46,39 @@ const copy: NewFaithCopy = {
 		scan: 'Scannez avec l’appareil photo de votre téléphone, ou ouvrez',
 		free: 'Gratuit, sur tout téléphone ou ordinateur. Sans publicité et sans inscription.'
 	},
+	gift: {
+		heading: 'Offrez un premier livre, avec un mot de vous',
+		body: 'Choisissez l’un des livres de cette page et ajoutez quelques mots. La personne l’ouvrira avec votre mot. C’est gratuit, sans compte.',
+		button: 'Offrir un livre avec un mot',
+		choose: 'Quel livre ?'
+	},
+
+	steps: {
+		heading: 'Vos sept premiers jours',
+		note: 'De petites choses pour votre première semaine. Cochez-les au fur et à mesure. Rien ne presse.',
+		count: '%n% sur %m% faites',
+		allDone: 'Tout est fait. Continuez avec une courte lecture par jour.',
+		mark: 'Marquer comme fait',
+		unmark: 'Marquer comme non fait',
+		items: {
+			plan: ['Lisez le jour 1 du plan', 'Une courte lecture pour commencer'],
+			book: [
+				'Ouvrez le chapitre 1 de votre premier livre',
+				'Cela se coche tout seul quand vous commencez à lire'
+			],
+			pray: [
+				'Priez avec vos propres mots',
+				'Remerciez Dieu et dites-lui ce que vous avez sur le cœur'
+			],
+			bible: ['Lisez Jean 1 dans la Bible', 'Qui est Jésus, dès le début de l’Évangile de Jean'],
+			word: ['Apprenez l’un des dix mots', 'Ils sont plus bas sur cette page'],
+			tell: [
+				'Dites à une personne que vous croyez',
+				'Un ami, quelqu’un de votre famille, ou la personne qui vous a envoyé cette page'
+			],
+			church: ['Allez à l’église dimanche', 'Cherchez-en une qui enseigne la Bible']
+		}
+	},
 	pathHeading: 'Sept premières questions, dans l’ordre',
 	pathNote: 'Chacune se lit rapidement. Une par jour, ou les sept cette semaine.',
 	pathStep: 'Étape %n%',

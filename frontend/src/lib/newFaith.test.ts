@@ -12,6 +12,8 @@ import {
 	askingGroups,
 	chapterMinutes,
 	copyLocales,
+	giftChoices,
+	isFirstBook,
 	ladder,
 	loadCopy,
 	newFaithData,
@@ -70,6 +72,29 @@ describe('ladder', () => {
 		expect(rungs.map((r) => r.book.slug)).toEqual(['the-way-to-god', 'all-of-grace']);
 		expect(rungs[0].simpler?.slug).toBe('the-way-to-god-teens');
 		expect(rungs[1].simpler).toBeNull();
+	});
+});
+
+describe('giftChoices', () => {
+	it('offers each first book, then its simpler edition', () => {
+		const rungs = ladder([
+			book('all-of-grace'),
+			book('the-way-to-god'),
+			book('the-way-to-god-teens')
+		]);
+		expect(giftChoices(rungs).map((c) => c.slug)).toEqual([
+			'the-way-to-god',
+			'the-way-to-god-teens',
+			'all-of-grace'
+		]);
+	});
+
+	it('knows a gift of one of them leads back to /new', () => {
+		const b = (slug: string, title = slug) => ({ slug, title });
+		expect(isFirstBook(b('the-way-to-god'))).toBe(true);
+		expect(isFirstBook(b('the-way-to-god-teens', 'The Way to God (For Teens)'))).toBe(true);
+		expect(isFirstBook(b('the-way-to-god-children', 'The Way to God (For Children)'))).toBe(true);
+		expect(isFirstBook(b('some-other-book'))).toBe(false);
 	});
 });
 

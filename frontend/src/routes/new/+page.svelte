@@ -3,6 +3,7 @@
 	import BookCard from '$lib/components/BookCard.svelte';
 	import BookCover from '$lib/components/BookCover.svelte';
 	import ForInvite from '$lib/components/ForInvite.svelte';
+	import GiftSheet from '$lib/components/GiftSheet.svelte';
 	import Icon, { type IconName } from '$lib/components/Icon.svelte';
 	import PersonCard from '$lib/components/PersonCard.svelte';
 	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
@@ -10,7 +11,9 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import SermonCard from '$lib/components/SermonCard.svelte';
 	import { track } from '$lib/analytics';
-	import { BIBLE_PATH, BIBLE_STORY_PATH, bibleIn } from '$lib/bible';
+	import NewFaithSteps from '$lib/components/NewFaithSteps.svelte';
+	import { BIBLE_PATH, BIBLE_STORY_PATH, bibleChapterOrder, bibleIn } from '$lib/bible';
+	import { BIBLE_STEP } from '$lib/newFaithSteps';
 	import { SITE_URL } from '$lib/config';
 	import { FOR_LOCALES, forPath } from '$lib/forLinks';
 	import { localizeHref } from '$lib/href';
@@ -21,6 +24,7 @@
 		NEW_FAITH_LOCALES,
 		NEW_FAITH_PATH,
 		chapterMinutes,
+		giftChoices,
 		shareMessage
 	} from '$lib/newFaith';
 	import { hreflangExact, jsonLd, pickQa } from '$lib/seo';
@@ -55,8 +59,23 @@
 			: null
 	);
 	const report = (action: string) => track(NEW_FAITH_EVENT, { action });
+	const gifts = $derived(giftChoices(data.ladder));
+	let giving = $state(false);
 	const articleHref = (a: { slug: string }) => localizeHref(`/articles/${a.slug}/`);
 	const firstHref = $derived(first ? localizeHref(bookChapterPath(first.slug, 1, false)) : null);
+
+	/** Where each first-week step leads (`NewFaithSteps`). */
+	const stepHrefs = $derived({
+		plan: planHref ?? undefined,
+		book: firstHref ?? undefined,
+		pray: data.pray ? articleHref(data.pray) : undefined,
+		bible: bibleIn(lang)
+			? localizeHref(bookChapterPath(BIBLE_STEP, bibleChapterOrder(1), false))
+			: undefined,
+		word: words.length ? '#nf-words' : undefined,
+		tell: data.tell ? articleHref(data.tell) : undefined,
+		church: data.church[0] ? articleHref(data.church[0]) : undefined
+	});
 
 	/** The daily habits, each with the page it leads to where the language has one. */
 	type Habit = {
@@ -134,39 +153,48 @@
 			{/if}
 		</div>
 
-		{#if first}
-			<div class="first rounded-card border border-border bg-surface">
-				<a
-					class="first-cover"
-					href={firstHref}
-					tabindex="-1"
-					aria-hidden="true"
-					onclick={() => report('first-book')}
-				>
-					<BookCover book={first} />
-				</a>
-				<div class="min-w-0">
-					<p class="eyebrow text-gold-ink">{c.firstBookEyebrow}</p>
-					<h2 class="mt-1 font-display text-h3 font-semibold" lang={first.language}>
-						{first.title}
-					</h2>
-					<p class="text-small text-muted">{first.author.name}</p>
-					<p class="mt-2 text-small">{c.firstBookWhy}</p>
+		<div class="aside">
+			{#if first}
+				<div class="first rounded-card border border-border bg-surface">
 					<a
-						class="btn btn-sm mt-3 hover:no-underline"
+						class="first-cover"
 						href={firstHref}
+						tabindex="-1"
+						aria-hidden="true"
 						onclick={() => report('first-book')}
 					>
-						{c.readChapterOne}
+						<BookCover book={first} />
 					</a>
-					{#if firstMinutes}
-						<p class="mt-2 text-small text-muted">
-							{c.chapterMinutes.replace('%m%', String(firstMinutes))}
-						</p>
-					{/if}
+					<div class="min-w-0">
+						<p class="eyebrow text-gold-ink">{c.firstBookEyebrow}</p>
+						<h2 class="mt-1 font-display text-h3 font-semibold" lang={first.language}>
+							{first.title}
+						</h2>
+						<p class="text-small text-muted">{first.author.name}</p>
+						<p class="mt-2 text-small">{c.firstBookWhy}</p>
+						<a
+							class="btn btn-sm mt-3 hover:no-underline"
+							href={firstHref}
+							onclick={() => report('first-book')}
+						>
+							{c.readChapterOne}
+						</a>
+						{#if firstMinutes}
+							<p class="mt-2 text-small text-muted">
+								{c.chapterMinutes.replace('%m%', String(firstMinutes))}
+							</p>
+						{/if}
+					</div>
 				</div>
-			</div>
-		{/if}
+			{/if}
+			<NewFaithSteps
+				words={c.steps}
+				planSlug={data.plan?.slug ?? null}
+				firstBook={first?.slug ?? null}
+				hrefs={stepHrefs}
+				onaction={report}
+			/>
+		</div>
 	</section>
 
 	{#if data.path.length}
@@ -391,6 +419,37 @@
 				}}
 			/>
 		</div>
+		{#if gifts.length}
+			<div class="give mt-6 max-w-2xl rounded-card border border-border bg-surface">
+				<div class="min-w-0">
+					<h3 class="font-display text-h3 font-semibold">{c.gift.heading}</h3>
+					<p class="mt-1 text-small text-muted">{c.gift.body}</p>
+				</div>
+				<button
+					type="button"
+					class="btn btn-ghost"
+					aria-haspopup="dialog"
+					onclick={() => {
+						giving = true;
+						report('gift-open');
+					}}
+				>
+					<Icon name="gift" size={16} />
+					{c.gift.button}
+				</button>
+			</div>
+			{#if giving}
+				<GiftSheet
+					choices={gifts}
+					language={lang}
+					heading={c.gift.heading}
+					intro={c.gift.body}
+					chooseLabel={c.gift.choose}
+					source="new"
+					onClose={() => (giving = false)}
+				/>
+			{/if}
+		{/if}
 	</section>
 
 	<QandA title={c.questionsHeading} items={qa.items} headingClass="text-h2" />
@@ -424,6 +483,19 @@
 			grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
 			gap: 3rem;
 		}
+	}
+	.give {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 1rem;
+		padding: 1.25rem;
+	}
+	.aside {
+		display: grid;
+		gap: 1.25rem;
+		min-width: 0;
 	}
 	.letter {
 		display: grid;

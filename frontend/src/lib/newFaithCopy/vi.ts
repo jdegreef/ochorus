@@ -46,6 +46,39 @@ const copy: NewFaithCopy = {
 		scan: 'Quét bằng máy ảnh điện thoại, hoặc mở',
 		free: 'Đọc miễn phí trên mọi điện thoại hay máy tính. Không quảng cáo, không cần đăng ký.'
 	},
+	gift: {
+		heading: 'Gửi một cuốn sách đầu tiên, kèm lời nhắn của bạn',
+		body: 'Chọn một cuốn sách trên trang này và thêm vài lời của chính bạn. Họ sẽ mở sách cùng lời nhắn của bạn. Hoàn toàn miễn phí, không cần tài khoản.',
+		button: 'Gửi sách kèm lời nhắn',
+		choose: 'Cuốn sách nào?'
+	},
+
+	steps: {
+		heading: 'Bảy ngày đầu tiên của bạn',
+		note: 'Những việc nhỏ cho tuần đầu tiên. Đánh dấu khi bạn làm xong. Không cần vội.',
+		count: 'Đã xong %n%/%m%',
+		allDone: 'Đã xong hết. Hãy tiếp tục mỗi ngày một bài đọc ngắn.',
+		mark: 'Đánh dấu đã xong',
+		unmark: 'Bỏ đánh dấu',
+		items: {
+			plan: ['Đọc Ngày 1 của kế hoạch', 'Một bài đọc ngắn để bắt đầu'],
+			book: ['Mở Chương 1 của quyển sách đầu tiên', 'Mục này tự đánh dấu khi bạn bắt đầu đọc'],
+			pray: [
+				'Cầu nguyện bằng lời của chính bạn',
+				'Cảm tạ Đức Chúa Trời, và thưa với Ngài điều trong lòng bạn'
+			],
+			bible: [
+				'Đọc Giăng 1 trong Kinh Thánh',
+				'Chúa Giê-xu là ai, từ phần mở đầu sách Phúc Âm Giăng'
+			],
+			word: ['Học một trong mười từ', 'Ở phía dưới trang này'],
+			tell: [
+				'Kể cho một người rằng bạn đã tin',
+				'Một người bạn, người trong gia đình, hoặc người đã gửi trang này cho bạn'
+			],
+			church: ['Đi nhà thờ Chúa Nhật này', 'Tìm một hội thánh dạy Kinh Thánh']
+		}
+	},
 	pathHeading: 'Bảy câu hỏi đầu tiên, theo thứ tự',
 	pathNote: 'Mỗi câu là một bài đọc ngắn. Mỗi ngày một bài, hoặc cả bảy trong tuần này.',
 	pathStep: 'Bước %n%',

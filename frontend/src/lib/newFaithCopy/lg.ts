@@ -46,6 +46,36 @@ const copy: NewFaithCopy = {
 		scan: 'Kuba ekifaananyi ne kkamera y’essimu yo, oba ggulawo',
 		free: 'Bwereere okusoma ku ssimu oba kompyuta yonna. Tewali birango, era tewetaaga kwewandiisa.'
 	},
+	gift: {
+		heading: 'Weereza ekitabo ekisooka, n’obubaka bwo',
+		body: 'Londa kimu ku bitabo ebiri ku lupapula luno era owandiikeko ebigambo bitono ebibyo. Bajja kukiggulawo n’obubaka bwo. Kya bwereere, era tebeetaaga akawunti.',
+		button: 'Weereza ekitabo n’obubaka',
+		choose: 'Kitabo ki?'
+	},
+
+	steps: {
+		heading: 'Ennaku zo omusanvu ezisooka',
+		note: 'Ebintu ebitono eby’omu wiiki yo esooka. Biteekeko akabonero nga bw’obikola. Tewali kwanguyiriza.',
+		count: '%n% ku %m% bikoleddwa',
+		allDone: 'Byonna bikoleddwa. Weeyongere n’essomo limu ettono buli lunaku.',
+		mark: 'Teekako akabonero',
+		unmark: 'Ggyako akabonero',
+		items: {
+			plan: ['Soma Olunaku 1 olw’enteekateeka', 'Essomo limu ettono ery’okutandika'],
+			book: [
+				'Ggulawo Essuula 1 ey’ekitabo kyo ekisooka',
+				'Kino kyeteekako akabonero bw’otandika okusoma'
+			],
+			pray: ['Saba mu bigambo byo', 'Weebaze Katonda, era omubuulire ebiri ku mutima gwo'],
+			bible: ['Soma Yokaana 1 mu Bayibuli', 'Yesu y’ani, okuva ku ntandikwa y’Enjiri ya Yokaana'],
+			word: ['Yiga ekigambo kimu ku kkumi', 'Biri wansi ku lupapula luno'],
+			tell: [
+				'Buulira omuntu omu nti okkiriza',
+				'Mukwano gwo, omuntu ow’omu maka go, oba eyakuweereza olupapula luno'
+			],
+			church: ['Genda mu kkanisa Ssande eno', 'Noonya eyigiriza Bayibuli']
+		}
+	},
 	pathHeading: 'Ebibuuzo omusanvu ebisooka, mu mutendera',
 	pathNote: 'Buli kimu kisomebwa mangu. Soma kimu buli lunaku, oba byonna omusanvu wiiki eno.',
 	pathStep: 'Omutendera %n%',

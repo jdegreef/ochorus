@@ -46,6 +46,36 @@ const copy: NewFaithCopy = {
 		scan: 'Piga picha kwa kamera ya simu yako, au fungua',
 		free: 'Bure kusoma kwenye simu au kompyuta yoyote. Hakuna matangazo, na hakuna kujisajili.'
 	},
+	gift: {
+		heading: 'Tuma kitabu cha kwanza, pamoja na ujumbe wako',
+		body: 'Chagua kimoja kati ya vitabu vilivyo kwenye ukurasa huu na uongeze maneno machache yako. Watakifungua pamoja na ujumbe wako. Ni bure, na hawahitaji akaunti.',
+		button: 'Tuma kitabu pamoja na ujumbe',
+		choose: 'Kitabu kipi?'
+	},
+
+	steps: {
+		heading: 'Siku zako saba za kwanza',
+		note: 'Mambo madogo kwa wiki yako ya kwanza. Yawekee alama unapoyafanya. Hakuna haraka.',
+		count: '%n% kati ya %m% yamekamilika',
+		allDone: 'Yote yamekamilika. Endelea na somo fupi moja kila siku.',
+		mark: 'Weka alama imekamilika',
+		unmark: 'Ondoa alama',
+		items: {
+			plan: ['Soma Siku ya 1 ya mpango', 'Somo fupi moja la kuanzia'],
+			book: [
+				'Fungua Sura ya 1 ya kitabu chako cha kwanza',
+				'Hii hujiwekea alama yenyewe unapoanza kusoma'
+			],
+			pray: ['Omba kwa maneno yako mwenyewe', 'Mshukuru Mungu, na umweleze yaliyo moyoni mwako'],
+			bible: ['Soma Yohana 1 katika Biblia', 'Yesu ni nani, tangu mwanzo wa Injili ya Yohana'],
+			word: ['Jifunze neno moja kati ya yale kumi', 'Yako chini zaidi kwenye ukurasa huu'],
+			tell: [
+				'Mweleze mtu mmoja kwamba umeamini',
+				'Rafiki, mtu wa familia yako, au aliyekutumia ukurasa huu'
+			],
+			church: ['Nenda kanisani Jumapili hii', 'Tafuta kanisa linalofundisha Biblia']
+		}
+	},
 	pathHeading: 'Maswali saba ya kwanza, kwa mpangilio',
 	pathNote: 'Kila moja ni somo fupi. Soma moja kila siku, au yote saba wiki hii.',
 	pathStep: 'Hatua ya %n%',

@@ -1,4 +1,5 @@
 import type { ForChrome } from '../forChrome';
+import type { StepKey } from '../newFaithSteps';
 
 /**
  * The words of the New to the Faith page (/new/, `$lib/newFaith`), one file per
@@ -56,6 +57,21 @@ export interface NewFaithCopy {
 		line: string;
 		scan: string;
 		free: string;
+	};
+
+	/** "Send a first book, with a note from you": the gift sheet ($lib/gift)
+	 *  over the page's books. */
+	gift: { heading: string; body: string; button: string; choose: string };
+	/** "Your first seven days" ($lib/newFaithSteps). `count` holds `%n%` (done)
+	 *  and `%m%` (all); each item is [title, hint]. */
+	steps: {
+		heading: string;
+		note: string;
+		count: string;
+		allDone: string;
+		mark: string;
+		unmark: string;
+		items: Record<StepKey, [string, string]>;
 	};
 
 	/** Section headings and their one-line notes. */

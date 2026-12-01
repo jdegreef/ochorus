@@ -14,7 +14,10 @@ import {
 import type { NewFaithCopy } from './newFaithCopy/types';
 import { readingMinutes } from './reading';
 
+import { LADDER } from './newFaithReturn';
+
 export { NEW_FAITH_LOCALES, NEW_FAITH_PATH, newFaithIn } from './newFaithLocales';
+export { LADDER, isFirstBook } from './newFaithReturn';
 export type { NewFaithCopy } from './newFaithCopy/types';
 
 /**
@@ -37,14 +40,6 @@ export const NEW_FAITH_EVENT = 'New to the Faith';
 
 /** The plan the page's one big button starts. */
 export const START_PLAN = 'new-to-the-faith';
-
-/** "Three books to start with", in reading order; the first one the language
- *  has is also the hero's "Your first book". */
-export const LADDER = [
-	'the-way-to-god',
-	'all-of-grace',
-	'how-to-succeed-in-the-christian-life'
-] as const;
 
 /** How others came to faith, in their own words. */
 export const LIVES = [
@@ -153,6 +148,12 @@ export function ladder(books: readonly BookSummary[]): LadderRung[] {
 		return book ? [{ book, simpler: bySlug.get(`${slug}-teens`) ?? null }] : [];
 	});
 }
+
+/** The books "Send a first book" offers: each rung, then its simpler edition. */
+export const giftChoices = (rungs: readonly LadderRung[]): { slug: string; title: string }[] =>
+	rungs
+		.flatMap((r) => [r.book, ...(r.simpler ? [r.simpler] : [])])
+		.map(({ slug, title }) => ({ slug, title }));
 
 /** Minutes an average chapter of `book` takes, or 0 when it can't be told. */
 export function chapterMinutes(book: Pick<BookSummary, 'word_count' | 'chapter_count'>): number {
