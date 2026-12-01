@@ -58240,6 +58240,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/ecclesiastes": {
+			"ground": "7a792e76162bda6996327f51440e45d6dfa39d55fe299410c4ad0a809ded3e72",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "38b69a354d6df09265cb632848be6af5d3c6045fc9ddc5a08cc89755c85cc801",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"zh/ephesians": {
 			"ground": "fc1c6e42e0e47be51dcd3c7c817228519fe9ca8f1c653d62202e3faa8676d037",
 			"style": "devotional",
@@ -58420,6 +58435,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/job": {
+			"ground": "3803d3b1fbe421f8ca24a50deb9b786b891a40fe99b2f81ee027833aa19441c0",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "7daaffca56ff275cc4726b32d13480e1731f27025cda7fe1e8e1bd525256582b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"zh/joshua": {
 			"ground": "b406c0a5931565431b3ae4c0a6f210df0ac552ef8889e2cfa18d04fbaa30fc78",
 			"style": "devotional",
@@ -58540,6 +58570,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/proverbs": {
+			"ground": "ee458f424560b7bffc2a53651c63ee95b15249a81dd25795bcc748ac6e98f0df",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "08ac15220d76a6aae1a3d096eae561c91ddbd2e78648ffb6cc62ae5eeb3ca3d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"zh/psalms": {
+			"ground": "f7f045bb0357a64f0dddf64ec53f1be3efbeedacdb8f348e05c1e8446efbde4c",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d1cb37d5d10f1bd23cdeda774eaf3bfa9ab6b1a427a20d024c380b99d62ff871",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"zh/revelation": {
 			"ground": "21c521b26a11ffe19b67e608c8ea4ef50d8cac2d11456e751e50a3949156c833",
 			"style": "devotional",
@@ -58576,6 +58636,21 @@
 			"volume": null,
 			"script": "chinese",
 			"fonts": "a238a3f4b29137b35efeaf3075d0a608773650cc84f6344abd3bfd86ac09a100",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"zh/song-of-songs": {
+			"ground": "8946323c55646194f44607dd0820feb42b55f56aece8c8cf84767a5614a26d54",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "65b1ab07a5735183832d4517f6d359a501a3f0abd6a817fc6787ee8851d4d5aa",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
