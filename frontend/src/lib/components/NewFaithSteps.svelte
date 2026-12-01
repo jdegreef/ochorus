@@ -133,7 +133,7 @@
 					<span class="block text-small text-muted">{hint}</span>
 					{#if isNext && href}
 						<a
-							class="btn btn-primary btn-sm mt-2 hover:no-underline"
+							class="btn btn-primary btn-solid btn-sm mt-2 hover:no-underline"
 							{href}
 							onclick={() => onaction?.(`step-open-${step.key}`)}
 						>
@@ -208,8 +208,8 @@
 	.stop a:hover {
 		color: var(--accent);
 	}
-	.stop .btn-primary,
-	.stop .btn-primary:hover {
+	.stop .btn-solid,
+	.stop .btn-solid:hover {
 		color: var(--accent-contrast);
 	}
 	.stop.done a,
