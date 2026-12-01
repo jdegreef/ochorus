@@ -48,6 +48,26 @@ const copy: NewFaithCopy = {
 		free: 'Free to read on any phone or computer. No ads, and no sign-up needed.'
 	},
 
+	steps: {
+		heading: 'Your first seven days',
+		note: 'Small things for your first week. Tick them off as you go. There’s no rush.',
+		count: '%n% of %m% done',
+		allDone: 'All done. Keep going with one short reading a day.',
+		mark: 'Mark as done',
+		unmark: 'Mark as not done',
+		items: {
+			plan: ['Read Day 1 of the plan', 'One short reading to begin'],
+			book: ['Open Chapter 1 of your first book', 'This ticks itself when you start reading'],
+			pray: ['Pray, in your own words', 'Thank God, and tell Him what is on your heart'],
+			bible: ['Read John 1 in the Bible', 'Who Jesus is, from the start of John’s Gospel'],
+			word: ['Learn one of the ten words', 'They’re further down this page'],
+			tell: [
+				'Tell one person you believe',
+				'A friend, someone in your family, or the person who sent you this page'
+			],
+			church: ['Go to church this Sunday', 'Look for one that teaches the Bible']
+		}
+	},
 	pathHeading: 'Seven first questions, in order',
 	pathNote: 'Each one is a short read. Take one a day, or all seven this week.',
 	pathStep: 'Step %n%',
