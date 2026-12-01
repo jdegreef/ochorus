@@ -115,6 +115,10 @@ export interface NewFaithCopy {
 		allDone: string;
 		mark: string;
 		unmark: string;
+		/** Over the first step not yet done. */
+		next: string;
+		/** The button that prints the seven days as a bookmark. */
+		print: string;
 		items: Record<StepKey, [string, string]>;
 	};
 
@@ -155,7 +159,24 @@ export interface NewFaithCopy {
 	};
 	/** "Ten verses to hold on to" ($lib/newFaithVerses): only where its verse
 	 *  text is, which is English. `version` names the Bible quoted. */
-	verses?: { heading: string; note: string; version: string };
+	verses?: {
+		heading: string;
+		note: string;
+		version: string;
+		/** Keeping them: each as a lock screen (on one of the four `grounds`,
+		 *  $lib/newFaithKeepsakes), all ten as printed wallet cards. */
+		keep?: {
+			heading: string;
+			note: string;
+			/** The ground picker's name. */
+			ground: string;
+			grounds: Record<'indigo' | 'amber' | 'moss' | 'plum', string>;
+			save: string;
+			saving: string;
+			saved: string;
+			print: string;
+		};
+	};
 	dailyHeading: string;
 	dailyNote: string;
 	daily: { read: [string, string]; pray: [string, string]; tell: [string, string] };

@@ -122,6 +122,8 @@ const copy: NewFaithCopy = {
 		allDone: 'Đã xong hết. Hãy tiếp tục mỗi ngày một bài đọc ngắn.',
 		mark: 'Đánh dấu đã xong',
 		unmark: 'Bỏ đánh dấu',
+		next: 'Tiếp theo',
+		print: 'In một thẻ đánh dấu sách',
 		items: {
 			plan: ['Đọc Ngày 1 của kế hoạch', 'Một bài đọc ngắn để bắt đầu'],
 			book: ['Mở Chương 1 của quyển sách đầu tiên', 'Mục này tự đánh dấu khi bạn bắt đầu đọc'],

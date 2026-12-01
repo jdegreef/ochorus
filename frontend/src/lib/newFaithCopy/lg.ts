@@ -115,6 +115,8 @@ const copy: NewFaithCopy = {
 		allDone: 'Byonna bikoleddwa. Weeyongere n’essomo limu ettono buli lunaku.',
 		mark: 'Teekako akabonero',
 		unmark: 'Ggyako akabonero',
+		next: 'Ekiddako',
+		print: 'Kuba akabonero k’ekitabo',
 		items: {
 			plan: ['Soma Olunaku 1 olw’enteekateeka', 'Essomo limu ettono ery’okutandika'],
 			book: [
