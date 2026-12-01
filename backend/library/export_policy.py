@@ -766,6 +766,11 @@ EXPORT_PILOT = frozenset({
     ("3-john", "zh"),
     ("jude", "zh"),
     ("revelation", "zh"),
+    ("genesis", "zh"),
+    ("exodus", "zh"),
+    ("leviticus", "zh"),
+    ("numbers", "zh"),
+    ("deuteronomy", "zh"),
 })
 
 
