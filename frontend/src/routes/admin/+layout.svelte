@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/stores';
 	import { auth } from '$lib/auth.svelte';
-	import { ADMIN_GROUPS, ADMIN_SECTIONS, opensSection } from '$lib/adminSections';
+	import { ADMIN_SECTIONS, ADMIN_SYSTEMS, opensSection, systemOfPath } from '$lib/adminSections';
 	import { SCRIPT_FONTS, linkSheet } from '$lib/fontSheets';
 	import { onMount } from 'svelte';
 
@@ -14,13 +14,30 @@
 	// Only the sections the signed-in user can reach (the list and the rule live
 	// in $lib/adminSections, shared with the Help page's "Where things live").
 	const visible = $derived(ADMIN_SECTIONS.filter((s) => opensSection(s, auth)));
-	// Under their headings, in the groups' order; a group the viewer can open
-	// nothing in is left out entirely rather than drawn as an empty heading.
-	const groups = $derived(
-		ADMIN_GROUPS.map((g) => ({ name: g, sections: visible.filter((s) => s.group === g) })).filter(
-			(g) => g.sections.length
+	// The systems in the switch: only those the viewer can open something in,
+	// each linking to its first section the viewer can open.
+	const systems = $derived(
+		ADMIN_SYSTEMS.map((sys) => ({ ...sys, home: visible.find((s) => s.system === sys.key)?.href })).filter(
+			(sys) => sys.home
 		)
 	);
+	// The open system follows the page; a page in a system the viewer has no
+	// menu in (a drill-down reached by link) falls back to their first system.
+	const current = $derived.by(() => {
+		const key = systemOfPath($page.url.pathname);
+		return systems.find((s) => s.key === key) ?? systems[0];
+	});
+	// The open system's sections, under their headings in list order; a heading
+	// the viewer can open nothing under is left out rather than drawn empty.
+	const groups = $derived.by(() => {
+		const out: { name: string; sections: typeof visible }[] = [];
+		for (const s of visible.filter((s) => s.system === current?.key)) {
+			const g = out.find((g) => g.name === s.group);
+			if (g) g.sections.push(s);
+			else out.push({ name: s.group, sections: [s] });
+		}
+		return out;
+	});
 
 	// Exact match for the dashboard root; prefix match for sections (so a future
 	// /admin/coverage/… detail page keeps its parent highlighted).
@@ -51,10 +68,32 @@
 			</a>
 		</div>
 
-		<!-- Mobile: one scrollable pill row, as before. Desktop: the same links
-		     under group headings — two dozen links in one column read as a wall. -->
+		<!-- The four systems (Admin, Content, Languages, CRM): a segmented switch.
+		     Shown only when the viewer can open more than one. -->
+		{#if systems.length > 1}
+			<nav aria-label="Admin systems" class="px-3 pt-3">
+				<div class="grid gap-0.5 rounded-sm bg-surface-2 p-0.5" style:grid-template-columns="repeat({systems.length}, minmax(0, 1fr))">
+					{#each systems as sys (sys.key)}
+						{@const on = sys.key === current?.key}
+						<a
+							href={sys.home}
+							title={sys.blurb}
+							aria-current={on ? 'true' : undefined}
+							class="truncate rounded-sm px-1 py-1.5 text-center text-micro font-semibold transition-colors hover:no-underline {on
+								? 'bg-surface text-accent shadow-sm'
+								: 'text-muted hover:text-text'}"
+						>
+							{sys.label}
+						</a>
+					{/each}
+				</div>
+			</nav>
+		{/if}
+
+		<!-- Mobile: one scrollable pill row. Desktop: the open system's links
+		     under group headings. -->
 		<nav
-			aria-label="Admin sections"
+			aria-label="{current?.label ?? 'Admin'} sections"
 			class="flex gap-1 overflow-x-auto px-3 py-3 md:mt-1 md:flex-col md:gap-0 md:overflow-visible"
 		>
 			{#each groups as g (g.name)}

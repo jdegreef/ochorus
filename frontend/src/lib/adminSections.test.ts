@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { can, type Scopes } from './adminAccess';
-import { ADMIN_SECTIONS, opensSection, sectionRequirement } from './adminSections';
+import { ADMIN_SECTIONS, ADMIN_SYSTEMS, opensSection, sectionRequirement, systemOfPath } from './adminSections';
 
 const scope = (capability: string, verb: string) => ({
 	capability,
@@ -38,5 +38,34 @@ describe('opensSection with a verb', () => {
 	it('names the verb a section needs', () => {
 		expect(sectionRequirement(section('/admin/import'), (c) => c)).toBe('Needs publish · Approve');
 		expect(sectionRequirement(section('/admin/emails'), (c) => c)).toBe('Needs email');
+	});
+});
+
+describe('admin systems', () => {
+	it('puts every section in a known system', () => {
+		const keys = ADMIN_SYSTEMS.map((s) => s.key) as string[];
+		for (const s of ADMIN_SECTIONS) expect(keys).toContain(s.system);
+	});
+
+	it('gives every system at least one section', () => {
+		for (const sys of ADMIN_SYSTEMS) expect(ADMIN_SECTIONS.some((s) => s.system === sys.key)).toBe(true);
+	});
+
+	it('finds the system of a section and of its drill-downs', () => {
+		expect(systemOfPath('/admin')).toBe('admin');
+		expect(systemOfPath('/admin/team')).toBe('admin');
+		expect(systemOfPath('/admin/books')).toBe('content');
+		expect(systemOfPath('/admin/books/humility')).toBe('content');
+		expect(systemOfPath('/admin/sermons/the-blood')).toBe('content');
+		expect(systemOfPath('/admin/authors-without-bio')).toBe('content');
+		expect(systemOfPath('/admin/review')).toBe('languages');
+		expect(systemOfPath('/admin/languages/sw')).toBe('languages');
+		expect(systemOfPath('/admin/users/abc')).toBe('crm');
+		expect(systemOfPath('/admin/emails/flows/3')).toBe('crm');
+		expect(systemOfPath('/admin/emails/automations/welcome')).toBe('crm');
+	});
+
+	it('falls back to Admin for a page no system claims', () => {
+		expect(systemOfPath('/admin/something-new')).toBe('admin');
 	});
 });
