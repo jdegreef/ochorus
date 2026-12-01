@@ -1,5 +1,4 @@
-import { bibleIn } from './bibleLocales';
-import { readJSON, writeJSON } from './persisted';
+import { DeviceSet } from './deviceSet.svelte';
 
 /**
  * New to the Faith's "Your first seven days" (/new/, $lib/newFaith): a short
@@ -30,9 +29,12 @@ export const STEPS_KEY = 'ochorus:new-faith-steps';
 export const BIBLE_STEP = 'gospel-of-john';
 
 export interface StepFacts {
-	lang: string;
 	/** The New to the Faith plan exists in this language. */
 	hasPlan: boolean;
+	/** The library's Bible exists in this language (the page links John 1). */
+	hasBible: boolean;
+	/** The page shows the ten words (English only, like the glossary). */
+	hasWords: boolean;
 	/** Days of that plan the reader has marked done. */
 	planDaysDone: number;
 	/** The first book's slug, when the language has one. */
@@ -50,22 +52,11 @@ export function newFaithSteps(f: StepFacts): Step[] {
 	if (f.hasPlan) steps.push(step('plan', f.planDaysDone > 0));
 	if (f.firstBook) steps.push(step('book', f.opened(f.firstBook)));
 	steps.push(step('pray'));
-	if (bibleIn(f.lang)) steps.push(step('bible', f.opened(BIBLE_STEP)));
-	// The glossary is English only ($lib/glossary).
-	if (f.lang === 'en') steps.push(step('word'));
+	if (f.hasBible) steps.push(step('bible', f.opened(BIBLE_STEP)));
+	if (f.hasWords) steps.push(step('word'));
 	steps.push(step('tell'), step('church'));
 	return steps;
 }
 
-/** The reader's ticks, from this device. */
-export const readTicks = (): string[] => {
-	const v = readJSON<unknown>(STEPS_KEY, []);
-	return Array.isArray(v) ? v.filter((k): k is string => typeof k === 'string') : [];
-};
-
-/** Tick or untick one step; returns the new ticks. */
-export function toggleTick(ticks: readonly string[], key: StepKey): string[] {
-	const next = ticks.includes(key) ? ticks.filter((k) => k !== key) : [...ticks, key];
-	writeJSON(STEPS_KEY, next);
-	return next;
-}
+/** The reader's own ticks, on this device. */
+export const stepTicks = new DeviceSet(STEPS_KEY);
