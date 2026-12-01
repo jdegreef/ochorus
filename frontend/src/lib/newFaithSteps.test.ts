@@ -1,19 +1,13 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import {
-	BIBLE_STEP,
-	STEPS_KEY,
-	newFaithSteps,
-	readTicks,
-	toggleTick,
-	type StepFacts
-} from './newFaithSteps';
+import { BIBLE_STEP, STEPS_KEY, newFaithSteps, stepTicks, type StepFacts } from './newFaithSteps';
 
 const facts = (over: Partial<StepFacts> = {}): StepFacts => ({
-	lang: 'en',
 	hasPlan: true,
+	hasBible: true,
+	hasWords: true,
+	wordsKnown: 0,
 	planDaysDone: 0,
 	firstBook: 'the-way-to-god',
-	wordsKnown: 0,
 	opened: () => false,
 	ticked: [],
 	...over
@@ -34,10 +28,10 @@ describe('newFaithSteps', () => {
 
 	it('leaves out what the language has no page for', () => {
 		// Swahili has the Bible but not the glossary; Hindi has neither.
-		expect(newFaithSteps(facts({ lang: 'sw' })).map((s) => s.key)).not.toContain('word');
-		const hi = newFaithSteps(facts({ lang: 'hi', hasPlan: false, firstBook: null })).map(
-			(s) => s.key
-		);
+		expect(newFaithSteps(facts({ hasWords: false })).map((s) => s.key)).not.toContain('word');
+		const hi = newFaithSteps(
+			facts({ hasPlan: false, hasBible: false, hasWords: false, firstBook: null })
+		).map((s) => s.key);
 		expect(hi).toEqual(['pray', 'tell', 'church']);
 	});
 
@@ -59,22 +53,27 @@ describe('newFaithSteps', () => {
 	});
 });
 
-describe('ticks', () => {
-	beforeEach(() => localStorage.clear());
+describe('stepTicks', () => {
+	beforeEach(() => {
+		localStorage.clear();
+		stepTicks.load();
+	});
 
 	it('toggle and persist on this device', () => {
-		expect(readTicks()).toEqual([]);
-		const one = toggleTick([], 'pray');
-		expect(one).toEqual(['pray']);
-		expect(readTicks()).toEqual(['pray']);
-		expect(toggleTick(one, 'pray')).toEqual([]);
-		expect(readTicks()).toEqual([]);
+		expect(stepTicks.list).toEqual([]);
+		stepTicks.toggle('pray');
+		expect(stepTicks.list).toEqual(['pray']);
+		expect(JSON.parse(localStorage.getItem(STEPS_KEY)!)).toEqual(['pray']);
+		stepTicks.toggle('pray');
+		expect(stepTicks.list).toEqual([]);
 	});
 
 	it('survive a corrupt value', () => {
 		localStorage.setItem(STEPS_KEY, '{"not":"a list"}');
-		expect(readTicks()).toEqual([]);
+		stepTicks.load();
+		expect(stepTicks.list).toEqual([]);
 		localStorage.setItem(STEPS_KEY, '["pray", 3]');
-		expect(readTicks()).toEqual(['pray']);
+		stepTicks.load();
+		expect(stepTicks.list).toEqual(['pray']);
 	});
 });

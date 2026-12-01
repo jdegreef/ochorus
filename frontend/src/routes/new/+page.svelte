@@ -13,12 +13,17 @@
 	import WordCards from '$lib/components/WordCards.svelte';
 	import { track } from '$lib/analytics';
 	import NewFaithSteps from '$lib/components/NewFaithSteps.svelte';
-	import { BIBLE_PATH, BIBLE_STORY_PATH, bibleChapterOrder, bibleIn } from '$lib/bible';
+	import {
+		BIBLE_PATH,
+		BIBLE_STORY_PATH,
+		bibleChapterOrder,
+		bibleIn,
+		passageHref
+	} from '$lib/bible';
 	import { BIBLE_STEP } from '$lib/newFaithSteps';
-	import { VERSES_HEADING, VERSES_NOTE } from '$lib/newFaithVerses';
+	import { HOLD_VERSES } from '$lib/newFaithVerses';
 	import { SITE_URL } from '$lib/config';
 	import { FOR_LOCALES, forPath } from '$lib/forLinks';
-	import { KEY_WORDS, definitionOf, glossaryHref } from '$lib/glossary';
 	import { localizeHref } from '$lib/href';
 	import { readingTime } from '$lib/reading';
 	import { bookChapterPath } from '$lib/reading-schema';
@@ -55,8 +60,7 @@
 	const pageUrl = $derived(`${SITE_URL}${localizeHref(path)}`);
 	const invite = $derived(shareMessage(c, pageUrl));
 	const qa = $derived(pickQa(c.questions, []));
-	// The glossary is English only ($lib/glossary), like its pages.
-	const words = $derived(lang === 'en' ? KEY_WORDS : []);
+	const words = $derived(data.words);
 	const leaders = $derived(
 		(FOR_LOCALES as readonly string[]).includes(lang)
 			? forPath('new-believers', lang as (typeof FOR_LOCALES)[number])
@@ -65,30 +69,34 @@
 	const report = (action: string) => track(NEW_FAITH_EVENT, { action });
 	const gifts = $derived(giftChoices(data.ladder));
 	let giving = $state(false);
+	const articleHref = (a: { slug: string }) => localizeHref(`/articles/${a.slug}/`);
+	const firstHref = $derived(first ? localizeHref(bookChapterPath(first.slug, 1, false)) : null);
 
 	/** Where each first-week step leads (`NewFaithSteps`). */
 	const stepHrefs = $derived({
 		plan: planHref ?? undefined,
-		book: first ? localizeHref(bookChapterPath(first.slug, 1, false)) : undefined,
-		pray: data.pray ? localizeHref(`/articles/${data.pray.slug}/`) : undefined,
+		book: firstHref ?? undefined,
+		pray: data.pray ? articleHref(data.pray) : undefined,
 		bible: bibleIn(lang)
 			? localizeHref(bookChapterPath(BIBLE_STEP, bibleChapterOrder(1), false))
 			: undefined,
 		word: words.length ? '#nf-words' : undefined,
-		tell: data.tell ? localizeHref(`/articles/${data.tell.slug}/`) : undefined,
-		church: data.church[0] ? localizeHref(`/articles/${data.church[0].slug}/`) : undefined
+		tell: data.tell ? articleHref(data.tell) : undefined,
+		church: data.church[0] ? articleHref(data.church[0]) : undefined
 	});
 
-	const DAILY: { key: 'read' | 'pray' | 'tell'; icon: IconName }[] = [
-		{ key: 'read', icon: 'book' },
-		{ key: 'pray', icon: 'heart' },
-		{ key: 'tell', icon: 'users' }
-	];
-	const dailyHref = (key: 'read' | 'pray' | 'tell'): string | null => {
-		if (key === 'read') return planHref;
-		const a = key === 'pray' ? data.pray : data.tell;
-		return a ? localizeHref(`/articles/${a.slug}/`) : null;
+	/** The daily habits, each with the page it leads to where the language has one. */
+	type Habit = {
+		key: 'read' | 'pray' | 'tell';
+		icon: IconName;
+		href: string | null;
+		label?: string;
 	};
+	const daily: Habit[] = $derived([
+		{ key: 'read', icon: 'book', href: planHref, label: data.plan?.title },
+		{ key: 'pray', icon: 'heart', href: data.pray && articleHref(data.pray), label: data.pray?.h1 },
+		{ key: 'tell', icon: 'users', href: data.tell && articleHref(data.tell), label: data.tell?.h1 }
+	]);
 
 	const pageLd = $derived(
 		jsonLd({
@@ -155,11 +163,10 @@
 
 		<div class="aside">
 			{#if first}
-				{@const href = localizeHref(bookChapterPath(first.slug, 1, false))}
 				<div class="first rounded-card border border-border bg-surface">
 					<a
 						class="first-cover"
-						{href}
+						href={firstHref}
 						tabindex="-1"
 						aria-hidden="true"
 						onclick={() => report('first-book')}
@@ -175,7 +182,7 @@
 						<p class="mt-2 text-small">{c.firstBookWhy}</p>
 						<a
 							class="btn btn-sm mt-3 hover:no-underline"
-							{href}
+							href={firstHref}
 							onclick={() => report('first-book')}
 						>
 							{c.readChapterOne}
@@ -190,7 +197,6 @@
 			{/if}
 			<NewFaithSteps
 				words={c.steps}
-				{lang}
 				planSlug={data.plan?.slug ?? null}
 				firstBook={first?.slug ?? null}
 				hrefs={stepHrefs}
@@ -208,7 +214,7 @@
 				{#each data.path as a, i (a.slug)}
 					<li>
 						<a
-							href={localizeHref(`/articles/${a.slug}/`)}
+							href={articleHref(a)}
 							class="step rounded-card border border-border bg-surface text-inherit hover:no-underline"
 							onclick={() => report(`path-${i + 1}`)}
 						>
@@ -238,7 +244,7 @@
 						<h3 class="font-display text-h3 font-semibold">{c.asking[g.key]}</h3>
 						<ul class="mt-2 flex flex-col gap-1.5">
 							{#each g.articles as a (a.slug)}
-								<li><a href={localizeHref(`/articles/${a.slug}/`)} class="text-body">{a.h1}</a></li>
+								<li><a href={articleHref(a)} class="text-body">{a.h1}</a></li>
 							{/each}
 						</ul>
 					</div>
@@ -271,8 +277,7 @@
 		<h2 id="nf-daily" class="text-h2">{c.dailyHeading}</h2>
 		<p class="mt-2 max-w-prose text-body text-muted">{c.dailyNote}</p>
 		<ul class="daily mt-6">
-			{#each DAILY as d (d.key)}
-				{@const href = dailyHref(d.key)}
+			{#each daily as d (d.key)}
 				<li class="rounded-card border border-border bg-surface p-5">
 					<span class="inline-flex items-center gap-2 text-h3 font-display font-semibold">
 						<span class="inline-flex text-gold-ink"><Icon name={d.icon} size={22} /></span>{c.daily[
@@ -280,14 +285,10 @@
 						][0]}
 					</span>
 					<p class="mt-2 text-body text-muted">{c.daily[d.key][1]}</p>
-					{#if href}
+					{#if d.href}
 						<p class="mt-3 text-small">
-							<a {href} onclick={() => report(`daily-${d.key}`)}>
-								{d.key === 'read'
-									? data.plan?.title
-									: d.key === 'pray'
-										? data.pray?.h1
-										: data.tell?.h1}
+							<a href={d.href} onclick={() => report(`daily-${d.key}`)}>
+								{d.label}
 								<Arrow />
 							</a>
 						</p>
@@ -327,39 +328,41 @@
 			<h2 id="nf-words" class="text-h2">{c.wordsHeading}</h2>
 			<p class="mt-2 max-w-prose text-body text-muted">{c.wordsNote}</p>
 			<dl class="words mt-6">
-				{#each words as w (w)}
+				{#each words as w (w.word)}
 					<div class="rounded-card border border-border bg-surface p-4">
 						<dt class="font-display text-h3 font-semibold capitalize">
-							<a class="text-accent" href={localizeHref(glossaryHref(w))}>{w}</a>
+							<a class="text-accent" href={localizeHref(w.href)}>{w.word}</a>
 						</dt>
-						<dd class="mt-1 text-small text-muted">{definitionOf(w)}</dd>
+						<dd class="mt-1 text-small text-muted">{w.definition}</dd>
 					</div>
 				{/each}
 			</dl>
-			<WordCards {words} define={definitionOf} onaction={report} />
+			{#if c.cards}
+				<WordCards {words} copy={c.cards} onaction={report} />
+			{/if}
 			<p class="mt-4 text-small">
 				<a href={localizeHref('/glossary/')}>{c.wordsMore} <Arrow /></a>
 			</p>
 		</section>
 	{/if}
 
-	{#if data.verses.length}
+	{#if c.verses}
+		{@const vc = c.verses}
 		<section class="mt-14" aria-labelledby="nf-verses">
-			<h2 id="nf-verses" class="text-h2">{VERSES_HEADING}</h2>
-			<p class="mt-2 max-w-prose text-body text-muted">{VERSES_NOTE}</p>
+			<h2 id="nf-verses" class="text-h2">{vc.heading}</h2>
+			<p class="mt-2 max-w-prose text-body text-muted">{vc.note}</p>
 			<ol class="verses mt-6">
-				{#each data.verses as v (v.ref)}
+				{#each HOLD_VERSES as v (v.reference)}
+					{@const href = passageHref(v)}
 					<li class="rounded-card border border-border bg-surface p-4">
-						{#if v.text}
-							<blockquote class="font-display text-body">{v.text}</blockquote>
-						{/if}
+						<blockquote class="font-display text-body">{v.text}</blockquote>
 						<p class="mt-2 text-small font-semibold">
-							{#if v.href}
-								<a href={localizeHref(v.href)} onclick={() => report('verse-open')}>{v.ref}</a>
+							{#if href}
+								<a href={localizeHref(href)} onclick={() => report('verse-open')}>{v.reference}</a>
 							{:else}
-								{v.ref}
+								{v.reference}
 							{/if}
-							<span class="font-normal text-muted">· OWB</span>
+							<span class="font-normal text-muted">· {vc.version}</span>
 						</p>
 						<p class="mt-1 text-small text-muted">{v.why}</p>
 					</li>
@@ -375,7 +378,7 @@
 			<ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
 				{#each data.church as a (a.slug)}
 					<li>
-						<a href={localizeHref(`/articles/${a.slug}/`)} class="text-body">{a.h1} <Arrow /></a>
+						<a href={articleHref(a)} class="text-body">{a.h1} <Arrow /></a>
 					</li>
 				{/each}
 			</ul>

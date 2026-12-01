@@ -1,45 +1,44 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import Icon from '$lib/components/Icon.svelte';
-	import { knownWords } from '$lib/newFaithWords.svelte';
+	import { knownWords } from '$lib/newFaithSteps';
+	import type { KeyWord, NewFaithCopy } from '$lib/newFaith';
 
 	/**
-	 * New to the Faith's ten words as flashcards (/new/, English, like the
-	 * glossary they come from): one card at a time, the word on the front and
-	 * its meaning on the back. "I know this one" is kept on this device
-	 * ($lib/newFaithWords); nothing is scored or timed.
-	 *
-	 * English strings live here, not in $lib/newFaithCopy: the deck only
-	 * appears where the glossary does, which is English.
+	 * New to the Faith's ten words as flashcards (/new/, where the words are):
+	 * one card at a time, the word on the front and its meaning on the back.
+	 * "I know this one" is kept on this device (`knownWords`), and marking one
+	 * ticks the first-week checklist's word step; nothing is scored or timed.
 	 */
 	let {
 		words,
-		define,
+		copy,
 		onaction
 	}: {
-		words: readonly string[];
-		define: (word: string) => string;
+		words: readonly KeyWord[];
+		copy: NonNullable<NewFaithCopy['cards']>;
 		onaction?: (action: string) => void;
 	} = $props();
 
 	let open = $state(false);
 	let at = $state(0);
 	let flipped = $state(false);
-	// Read after mount: the prerendered page draws every card unknown.
-	let mounted = $state(false);
-	onMount(() => (mounted = true));
-	const known = $derived(mounted ? knownWords.list : []);
 
-	const word = $derived(words[at] ?? '');
-	const knownHere = $derived(words.filter((w) => known.includes(w)).length);
+	onMount(() => knownWords.load());
+
+	const card = $derived(words[at]);
+	const isKnown = $derived(!!card && knownWords.has(card.word));
+	const knownHere = $derived(words.filter((w) => knownWords.has(w.word)).length);
+	const count = (s: string, n: number) =>
+		s.replace('%n%', String(n)).replace('%m%', String(words.length));
 
 	function go(step: number) {
 		at = (at + step + words.length) % words.length;
 		flipped = false;
 	}
 	function toggleKnown() {
-		onaction?.(known.includes(word) ? 'word-unknown' : 'word-known');
-		knownWords.toggle(word);
+		onaction?.(isKnown ? 'word-unknown' : 'word-known');
+		knownWords.toggle(card.word);
 	}
 </script>
 
@@ -53,13 +52,13 @@
 		}}
 	>
 		<Icon name="layers" size={16} />
-		Practise them as flashcards
+		{copy.open}
 	</button>
-{:else}
-	<div class="deck mt-6 max-w-md" role="group" aria-label="Flashcards">
+{:else if card}
+	<div class="deck mt-6 max-w-md" role="group" aria-label={copy.label}>
 		<div class="flex items-baseline justify-between text-small text-muted">
-			<span>Card {at + 1} of {words.length}</span>
-			<span aria-live="polite">{knownHere} of {words.length} known</span>
+			<span>{count(copy.card, at + 1)}</span>
+			<span aria-live="polite">{count(copy.known, knownHere)}</span>
 		</div>
 		<button
 			type="button"
@@ -72,28 +71,30 @@
 			}}
 		>
 			{#if flipped}
-				<span class="block text-small text-muted capitalize">{word}</span>
-				<span class="mt-2 block text-body">{define(word)}</span>
+				<span class="block text-small text-muted capitalize">{card.word}</span>
+				<span class="mt-2 block text-body">{card.definition}</span>
 			{:else}
-				<span class="block font-display text-h2 font-semibold capitalize">{word}</span>
-				<span class="mt-3 block text-small text-muted">Tap to see what it means</span>
+				<span class="block font-display text-h2 font-semibold capitalize">{card.word}</span>
+				<span class="mt-3 block text-small text-muted">{copy.tap}</span>
 			{/if}
 		</button>
 		<div class="mt-3 flex flex-wrap items-center gap-2">
 			<button type="button" class="btn btn-sm btn-ghost" onclick={() => go(-1)}>
-				<Icon name="chevron-left" size={16} /> Back
+				<Icon name="chevron-left" size={16} />
+				{copy.back}
 			</button>
 			<button
 				type="button"
 				class="btn btn-sm btn-ghost"
-				aria-pressed={known.includes(word)}
+				aria-pressed={isKnown}
 				onclick={toggleKnown}
 			>
 				<Icon name="check" size={16} />
-				{known.includes(word) ? 'Known' : 'I know this one'}
+				{isKnown ? copy.knew : copy.know}
 			</button>
 			<button type="button" class="btn btn-sm btn-ghost ms-auto" onclick={() => go(1)}>
-				Next <Icon name="chevron-right" size={16} />
+				{copy.next}
+				<Icon name="chevron-right" size={16} />
 			</button>
 		</div>
 	</div>

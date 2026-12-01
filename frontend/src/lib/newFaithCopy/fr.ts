@@ -50,8 +50,7 @@ const copy: NewFaithCopy = {
 		heading: 'Offrez un premier livre, avec un mot de vous',
 		body: 'Choisissez l’un des livres de cette page et ajoutez quelques mots. La personne l’ouvrira avec votre mot. C’est gratuit, sans compte.',
 		button: 'Offrir un livre avec un mot',
-		choose: 'Quel livre ?',
-		after: 'Nouveau dans la foi ? Commencez ici'
+		choose: 'Quel livre ?'
 	},
 
 	steps: {

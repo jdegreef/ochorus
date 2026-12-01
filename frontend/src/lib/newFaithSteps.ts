@@ -1,5 +1,4 @@
-import { bibleIn } from './bibleLocales';
-import { readJSON, writeJSON } from './persisted';
+import { DeviceSet } from './deviceSet.svelte';
 
 /**
  * New to the Faith's "Your first seven days" (/new/, $lib/newFaith): a short
@@ -30,15 +29,18 @@ export const STEPS_KEY = 'ochorus:new-faith-steps';
 export const BIBLE_STEP = 'gospel-of-john';
 
 export interface StepFacts {
-	lang: string;
 	/** The New to the Faith plan exists in this language. */
 	hasPlan: boolean;
+	/** The library's Bible exists in this language (the page links John 1). */
+	hasBible: boolean;
+	/** The page shows the ten words (English only, like the glossary). */
+	hasWords: boolean;
+	/** How many of the ten words the reader has marked known (WordCards). */
+	wordsKnown: number;
 	/** Days of that plan the reader has marked done. */
 	planDaysDone: number;
 	/** The first book's slug, when the language has one. */
 	firstBook: string | null;
-	/** How many of the ten words the reader has marked known (WordCards). */
-	wordsKnown: number;
 	/** Whether the reader has opened a chapter of `slug` on this device. */
 	opened: (slug: string) => boolean;
 	ticked: readonly string[];
@@ -52,22 +54,16 @@ export function newFaithSteps(f: StepFacts): Step[] {
 	if (f.hasPlan) steps.push(step('plan', f.planDaysDone > 0));
 	if (f.firstBook) steps.push(step('book', f.opened(f.firstBook)));
 	steps.push(step('pray'));
-	if (bibleIn(f.lang)) steps.push(step('bible', f.opened(BIBLE_STEP)));
-	// The glossary is English only ($lib/glossary).
-	if (f.lang === 'en') steps.push(step('word', f.wordsKnown > 0));
+	if (f.hasBible) steps.push(step('bible', f.opened(BIBLE_STEP)));
+	if (f.hasWords) steps.push(step('word', f.wordsKnown > 0));
 	steps.push(step('tell'), step('church'));
 	return steps;
 }
 
-/** The reader's ticks, from this device. */
-export const readTicks = (): string[] => {
-	const v = readJSON<unknown>(STEPS_KEY, []);
-	return Array.isArray(v) ? v.filter((k): k is string => typeof k === 'string') : [];
-};
+/** The reader's own ticks, on this device. */
+export const stepTicks = new DeviceSet(STEPS_KEY);
 
-/** Tick or untick one step; returns the new ticks. */
-export function toggleTick(ticks: readonly string[], key: StepKey): string[] {
-	const next = ticks.includes(key) ? ticks.filter((k) => k !== key) : [...ticks, key];
-	writeJSON(STEPS_KEY, next);
-	return next;
-}
+/** The ten words the reader has marked "I know this one" on the flashcards
+ *  (WordCards); marking one ticks the "word" step on the same page. */
+export const WORDS_KEY = 'ochorus:new-faith-words';
+export const knownWords = new DeviceSet(WORDS_KEY);
