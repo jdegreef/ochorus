@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { onIdle } from '$lib/lazyComponent.svelte';
 	import { watchToday } from '$lib/today';
 	import { dateKey } from '$lib/dailyDate';
 	import { loadTodayPicks, type TodayPicks } from '$lib/todayPicks';
@@ -86,7 +87,12 @@
 	// is retried and the pick matches the sermons shelf's.
 	async function loadToday(now: Date) {
 		const lang = getLang();
-		void loadSeason(now, lang);
+		// The calendar row sits under the card and costs a book fetch per
+		// season book (four in Advent, none served from cache), so it waits
+		// for the page to settle instead of racing the first paint's covers,
+		// fonts and the picks above it.
+		cancelSeason();
+		cancelSeason = onIdle(() => void loadSeason(now, lang));
 		const key = dateKey(now);
 		if (key === pickedFor) return;
 		pickedFor = key;
@@ -97,7 +103,14 @@
 		picks = next;
 	}
 
-	onMount(() => watchToday((now) => void loadToday(now)));
+	let cancelSeason = () => {};
+	onMount(() => {
+		const stop = watchToday((now) => void loadToday(now));
+		return () => {
+			cancelSeason();
+			stop();
+		};
+	});
 
 	// The verse leads the card, across its width (homepage beauty #2): it is
 	// the day's one line to read, and in a column of its own beside two short

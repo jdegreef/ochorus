@@ -119,6 +119,26 @@ export function storedSessionUser(): { email: string } | null {
 }
 
 /**
+ * Whether the Supabase client has anything to do on this page load: a stored
+ * session, a sign-in flow under way (a PKCE verifier, or the redirect back
+ * from Google or an emailed link), or the phone app, whose sessions live in
+ * the device store rather than localStorage.
+ */
+export function signInPending(): boolean {
+	if (!browser) return false;
+	if (IS_APP || storedSessionUser()) return true;
+	try {
+		for (let i = 0; i < localStorage.length; i++) {
+			if ((localStorage.key(i) ?? '').startsWith('sb-')) return true;
+		}
+	} catch {
+		return true; // can't tell: load it, as before
+	}
+	const { search, hash } = window.location;
+	return /[?&#](code|access_token|refresh_token|error_description|token_hash)=/.test(search + hash);
+}
+
+/**
  * Auth + cross-device preference sync. Supabase owns the credentials; on sign-in
  * we pull the Django-side profile (reading prefs) and apply it, and we push prefs
  * back when they change. Everything degrades gracefully when auth is unconfigured.
@@ -236,9 +256,50 @@ class Auth {
 		this.#ready = true;
 		setAuthTokenProvider(() => this.#token);
 
+		if (!authEnabled) {
+			this.initialized = true; // auth unconfigured — nothing to restore
+			return;
+		}
+		// A reader with no session and no sign-in under way has nothing for the
+		// client to restore, so its 56 KB (gzipped) are not loaded for them: on
+		// 2026-11-30 it was the largest script every anonymous home page view
+		// fetched. It loads on the first sign-in action (#client), or when
+		// another tab signs in (the storage event carries the sb- key).
+		if (!signInPending()) {
+			this.#applySession(null);
+			this.initialized = true;
+			const onStorage = (e: StorageEvent) => {
+				if (!e.key?.startsWith('sb-')) return;
+				window.removeEventListener('storage', onStorage);
+				void this.#connect();
+			};
+			window.addEventListener('storage', onStorage);
+			return;
+		}
+		await this.#connect();
+	}
+
+	#connecting: Promise<void> | null = null;
+
+	/** Load the client, restore its session and follow its changes; once. */
+	#connect(): Promise<void> {
+		this.#connecting ??= this.#attach();
+		return this.#connecting;
+	}
+
+	/** The client for an auth action, connected first so its session change
+	 *  is followed like a restored one. */
+	async #client() {
+		// Only once init has run (the layout's job); a failed restore must
+		// never stand in the way of the action itself.
+		if (this.#ready) await this.#connect().catch(() => {});
+		return supabase();
+	}
+
+	async #attach() {
 		const sb = await supabase();
 		if (!sb) {
-			this.initialized = true; // auth unconfigured — nothing to restore
+			this.initialized = true;
 			return;
 		}
 
@@ -305,7 +366,7 @@ class Auth {
 	// a catalogue key.
 
 	async signIn(email: string, password: string): Promise<string | null> {
-		const sb = await supabase();
+		const sb = await this.#client();
 		if (!sb) return NOT_CONFIGURED;
 		const { error } = await sb.auth.signInWithPassword({ email, password });
 		// `||`, not `??`: an AuthError with an empty-string code would otherwise
@@ -316,7 +377,7 @@ class Auth {
 
 	/** `returnTo`: the page the confirmation link brings the reader back to. */
 	async signUp(email: string, password: string, returnTo?: string): Promise<string | null> {
-		const sb = await supabase();
+		const sb = await this.#client();
 		if (!sb) return NOT_CONFIGURED;
 		const { error } = await sb.auth.signUp({
 			email,
@@ -335,7 +396,7 @@ class Auth {
 	 * unconfirmed, and say "sent again" about an email they never asked for.
 	 */
 	async resendSignup(email: string, returnTo?: string): Promise<string | null> {
-		const sb = await supabase();
+		const sb = await this.#client();
 		if (!sb) return NOT_CONFIGURED;
 		const { error } = await sb.auth.resend({
 			type: 'signup',
@@ -352,7 +413,7 @@ class Auth {
 	 * app signs in with it (`verifyEmailCode`); its link opens the website.
 	 */
 	async signInWithMagicLink(email: string, returnTo?: string): Promise<string | null> {
-		const sb = await supabase();
+		const sb = await this.#client();
 		if (!sb) return NOT_CONFIGURED;
 		const { error } = await sb.auth.signInWithOtp({
 			email,
@@ -369,7 +430,7 @@ class Auth {
 
 	/** OAuth via Google. On success the browser navigates away to Google. */
 	async signInWithGoogle(returnTo?: string): Promise<string | null> {
-		const sb = await supabase();
+		const sb = await this.#client();
 		if (!sb) return NOT_CONFIGURED;
 		const { error } = await sb.auth.signInWithOAuth({
 			provider: 'google',
@@ -390,7 +451,7 @@ class Auth {
 	 * site can't be replayed here.
 	 */
 	async signInWithGoogleIdToken(token: string, nonce: string): Promise<string | null> {
-		const sb = await supabase();
+		const sb = await this.#client();
 		if (!sb) return NOT_CONFIGURED;
 		const { error } = await sb.auth.signInWithIdToken({ provider: 'google', token, nonce });
 		// `||`, not `??`: see signIn.
@@ -403,7 +464,7 @@ class Auth {
 	 * the reader comes back to the app to sign in with it.
 	 */
 	async sendPasswordReset(email: string): Promise<string | null> {
-		const sb = await supabase();
+		const sb = await this.#client();
 		if (!sb) return NOT_CONFIGURED;
 		const base = origin();
 		const redirectTo = base ? `${base}/reset-password` : undefined;
@@ -423,7 +484,7 @@ class Auth {
 	 * `{{ .Token }}` (docs/launch-checklist.md).
 	 */
 	async verifyEmailCode(email: string, token: string, type: 'email' | 'signup'): Promise<string | null> {
-		const sb = await supabase();
+		const sb = await this.#client();
 		if (!sb) return NOT_CONFIGURED;
 		// Spaces are how a code gets pasted ("123 456"); anything else that is not
 		// a 6–10 digit code is wrong without asking Supabase, whose answer to an
@@ -437,7 +498,7 @@ class Auth {
 
 	/** Set a new password during a recovery session (from the reset link). */
 	async updatePassword(password: string): Promise<string | null> {
-		const sb = await supabase();
+		const sb = await this.#client();
 		if (!sb) return NOT_CONFIGURED;
 		const { error } = await sb.auth.updateUser({ password });
 		// `||`, not `??`: an AuthError with an empty-string code would otherwise
@@ -470,7 +531,7 @@ class Auth {
 		// unsynced, so it can't stash what the reader chose to discard.
 		readingSync.clearOnSignOut();
 		welcome.forgetPage();
-		await (await supabase())?.auth.signOut();
+		await (await this.#client())?.auth.signOut();
 		this.user = null;
 		this.#token = null;
 		this.isAdmin = false;

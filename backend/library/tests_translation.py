@@ -684,6 +684,13 @@ class TranslationPreflightTests(TestCase):
             with self.subTest(language=code):
                 self.assertNotIn("TYPOGRAPHY", system_prompt(code))
 
+    def test_chinese_prompt_sets_mainland_marks(self):
+        call_command("seed_languages", verbosity=0)
+        zh = system_prompt("zh")
+        self.assertIn("TYPOGRAPHY:", zh)
+        self.assertIn("《 》", zh)
+        self.assertIn("never 「 」", zh)
+
 
 class TopicTranslationJobTests(TestCase):
     """The `topic` job type: queueing a shelf for translation.

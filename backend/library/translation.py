@@ -90,7 +90,7 @@ USFM_ORDER: tuple[str, ...] = tuple(dict.fromkeys(BOOK_USFM.values()))
 #: ``owb-<language>`` reads ``library/data/bible/owb-<language>-b.json.gz``.
 OWB_PREFIX = "owb-"
 #: Bibles in a language written without spaces: their verses join with none.
-UNSPACED_BIBLES = frozenset({"owb-ja"})
+UNSPACED_BIBLES = frozenset({"owb-ja", "owb-zh"})
 
 
 @dataclass(frozen=True)

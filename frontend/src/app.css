@@ -244,9 +244,9 @@
    style (site-fonts.css) — only the ones that say var(--font-display) would.
    Plain, the utilities emit `var(--font-display)` and follow the token. */
 @theme {
-	--font-display: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'PT Serif', 'Fraunces Fallback', Georgia,
+	--font-display: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'PT Serif', 'Fraunces Fallback', Georgia,
 		'Times New Roman', serif;
-	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR',
+	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC',
 		'PT Sans', 'Hanken Grotesk Fallback', ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
@@ -283,21 +283,21 @@
    no Arabic title ever reaches Amiri. */
 :root {
 	/*                       latin                    arabic               devanagari              cyrillic */
-	--cover-face-inscriptional: 'Cinzel Variable', 'Amiri', 'Martel', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
-	--cover-face-devotional: 'EB Garamond Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
-	--cover-face-press: 'IM Fell English', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
-	--cover-face-enlightenment: 'Libre Baskerville', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
-	--cover-face-revival: 'Playfair Display Variable', 'Amiri', 'Martel', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-inscriptional: 'Cinzel Variable', 'Amiri', 'Martel', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-devotional: 'EB Garamond Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-press: 'IM Fell English', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-enlightenment: 'Libre Baskerville', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-revival: 'Playfair Display Variable', 'Amiri', 'Martel', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
 	/* Amatic SC ships its own Cyrillic, so no fourth face. */
-	--cover-face-lettered: 'Amatic SC', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-lettered: 'Amatic SC', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
 	/* `devotional` and `revival` name no Cyrillic face because EB Garamond and
 	   Playfair ship one already. Fraunces does not, so Ukrainian's contemporary
 	   recipe is PT Serif — and this token names Fraunces itself rather than
 	   opening with var(--font-display), for the reason above. */
-	--cover-face-house: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-house: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
 	/* The imprint is the house face set louder, so it names the same stack —
 	   its own token only because every recipe must have one to be checked. */
-	--cover-face-originals: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-originals: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
 	/* The one sans on a cover, and the one token that costs no download: every
 	   family in it is already fetched for the interface, in --font-sans's own
 	   order. PT Sans is not optional: Hanken Grotesk ships Cyrillic EXTENDED
@@ -308,8 +308,8 @@
 	   Times with nothing to say so. */
 	/* The poster layouts' capitals (Anchored, Brave for God). The scripts it
 	   lacks fall to the sans faces --cover-face-young already fetches. */
-	--cover-face-poster: 'Anton', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
-	--cover-face-young: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
+	--cover-face-poster: 'Anton', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
+	--cover-face-young: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
 }
 
 /* Runtime theme variables. Default = "lamplight" (dark); [data-theme='light']
@@ -437,9 +437,9 @@
 	   PT Serif above. Hanken was not even a partial answer for Cyrillic — it
 	   ships `cyrillic-ext` (U+0460-052F) and not the base block, so Б, і, ї and є
 	   all fell through it and only ґ did not. Latin still never leaves Hanken. */
-	--font-display: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'PT Serif', 'Fraunces Fallback', Georgia,
+	--font-display: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'PT Serif', 'Fraunces Fallback', Georgia,
 		'Times New Roman', serif;
-	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR',
+	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC',
 		'PT Sans', 'Hanken Grotesk Fallback', ui-sans-serif, system-ui, -apple-system, sans-serif;
 	--reading-scale: 1;
 	/* Motion, per STYLE_GUIDE §7 (quiet and quick, 120-240ms). Eight distinct
@@ -1443,7 +1443,7 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
    a gilt initial's raised edge in a printed devotional. (No RTL variant: no
    right-to-left text gets a floated initial — see above. Print drops the gilt
    with the colour; see the print block.) */
-:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-letter {
+:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-letter {
 	float: inline-start;
 	/* The house serif, not --font-display: that follows the site style
 	   (site-fonts.css), and an initial is part of the page, not the chrome. */
@@ -1462,7 +1462,7 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
    of verse gets neither: a three-line float over a hanging-indented stanza
    printed the cap across the second line's words (the Apology to Pilgrim's
    Progress), and a poem's first line is not a prose opening. */
-:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-line {
+:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-line {
 	font-variant-caps: small-caps;
 	letter-spacing: 0.02em;
 }
@@ -1489,10 +1489,10 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 }
 @media (prefers-reduced-motion: no-preference) {
 	@supports (color: color-mix(in srgb, red calc(1 * 50%), blue)) {
-		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)) {
+		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh)) {
 			animation: ink-in 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s backwards;
 		}
-		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-letter {
+		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-letter {
 			color: color-mix(in srgb, var(--initial) calc(var(--initial-ink) * 100%), transparent);
 			text-shadow:
 				0.035em 0.035em 0 color-mix(in srgb, var(--ornament) calc(var(--initial-ink) * 75%), transparent),
@@ -3944,16 +3944,20 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
    italic (Noto Serif/Sans JP ship none), so emphasis keeps its weight rather
    than taking a synthesised slant — the rules below, for both — and Japanese
    takes no dropped initial.
-   The faces load from $lib/fonts-ja.css, on Japanese pages only. */
-:lang(ja) {
+   The faces load from $lib/fonts-ja.css, on Japanese pages only.
+   Simplified Chinese is the same: no spaces, a break between any two
+   characters, strict keeping 。，、 and closing marks off a line's start,
+   upright emphasis, no dropped initial; its faces are $lib/fonts-zh.css. */
+:lang(ja),
+:lang(zh) {
 	line-break: strict;
 	overflow-wrap: break-word;
 }
-:is(em, i, cite):is(:lang(ko), :lang(ja)) {
+:is(em, i, cite):is(:lang(ko), :lang(ja), :lang(zh)) {
 	font-style: normal;
 	font-weight: 600;
 }
-:is(blockquote, .italic):is(:lang(ko), :lang(ja)) {
+:is(blockquote, .italic):is(:lang(ko), :lang(ja), :lang(zh)) {
 	font-style: normal;
 }
 

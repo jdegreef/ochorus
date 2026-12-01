@@ -65,7 +65,7 @@ def config_for(language: str) -> str:
 # querysets keep the scan to that language's rows, and no stored vector is read,
 # so nothing needs re-indexing. A bigram/pg_bigm index is the scaling step if a
 # Japanese shelf ever grows large enough for the scan to show.
-SUBSTRING_LANGUAGES = {"ja"}
+SUBSTRING_LANGUAGES = {"ja", "zh"}
 
 
 def uses_fts(language: str) -> bool:

@@ -17,6 +17,7 @@
 		author,
 		date,
 		style,
+		lang,
 		small = false
 	}: {
 		slug: string;
@@ -25,6 +26,8 @@
 		author: string;
 		date: string;
 		style: CoverStyleId;
+		/** The edition's language, for the title. */
+		lang: string;
 		small?: boolean;
 	} = $props();
 	const t = i18n.t;
@@ -44,7 +47,8 @@
 				...plateWords(t, author),
 				date,
 				style,
-				locale: getLang()
+				locale: getLang(),
+				titleLang: lang
 			});
 			saved = result === 'shared' || result === 'downloaded';
 		} catch {

@@ -58,7 +58,7 @@ import { locales } from '$lib/paraglide/runtime';
 import { ADVERTISED_LOCALES, UNADVERTISED_LOCALES } from '$lib/advertised-locales';
 import { ERAS, eraOf } from '$lib/eras';
 import { shareImage } from '$lib/coverArt';
-import { absUrl } from '$lib/seo';
+import { absUrl, hreflangTag } from '$lib/seo';
 import { xmlEscape } from '$lib/xml';
 import { ORIGINALS_PATH, ORIGINALS_SLUG, hasBylinePage } from '$lib/originals';
 import { BIBLE_PATH, BIBLE_SERIES, BIBLE_STORY_PATH, bibleIn, isBibleBook } from '$lib/bible';
@@ -146,7 +146,7 @@ export interface Entry {
  */
 export function urlXml(entry: Entry, only?: string): string {
 	const alts = [...entry.byLocale.entries()]
-		.map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${loc(l, p)}"/>`)
+		.map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${hreflangTag(l)}" href="${loc(l, p)}"/>`)
 		.join('\n');
 	// x-default follows the head-tag convention (PR #209): the English URL when
 	// the work exists in English, else the first available language.

@@ -36,7 +36,7 @@ const CJK_BREAK = /[\s、。・，．！？：；「」『』（）［］【】�
  * one character in Japanese, where a single kanji (神, 愛, 罪) is a whole word.
  */
 export function minQueryLength(lang: string): number {
-	return lang === 'ja' ? 1 : 2;
+	return lang === 'ja' || lang === 'zh' ? 1 : 2;
 }
 
 /** A ceiling on wrapped ranges, so a short query can't split thousands of nodes. */

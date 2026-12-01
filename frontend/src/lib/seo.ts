@@ -85,6 +85,17 @@ export const authorNodeId = (authorUrl: string, type: 'Organization' | 'Person')
 /** The `@id` of the Book an edition page is about, from its absolute URL. */
 export const bookId = (bookUrl: string) => `${bookUrl}#book`;
 
+/** The BCP 47 tag an hreflang attribute names for a locale. Our URL code is
+ *  the bare language (`/zh/`), but "zh" alone does not say WHICH script, and
+ *  search engines serve Simplified to mainland/Singapore readers by the
+ *  `zh-Hans` tag. Every other locale's code is already its tag. `<html lang>`
+ *  stays the bare code (earlyResume compares it with the locale). */
+const HREFLANG_TAGS: Record<string, string> = { zh: 'zh-Hans' };
+
+export function hreflangTag(locale: string): string {
+	return HREFLANG_TAGS[locale] ?? locale;
+}
+
 /**
  * Open Graph locale codes (language_TERRITORY — what Facebook accepts) for the
  * UI locales. The territory is the edition's main readership, not a claim that
@@ -104,7 +115,8 @@ export const OG_LOCALES: Record<string, string> = {
 	vi: 'vi_VN',
 	ko: 'ko_KR',
 	ja: 'ja_JP',
-	ru: 'ru_RU'
+	ru: 'ru_RU',
+	zh: 'zh_CN'
 };
 
 export interface Hreflang {

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { OG_LOCALES, fitTitle, truncateMeta, type Hreflang } from '$lib/seo';
+	import { OG_LOCALES, fitTitle, hreflangTag, truncateMeta, type Hreflang } from '$lib/seo';
 	import { getLocale } from '$lib/paraglide/runtime';
 	import { SITE_URL } from '$lib/config';
 
@@ -85,7 +85,7 @@
 	<link rel="canonical" href={canonical} />
 	{#if hreflang}
 		{#each hreflang.alternates as a (a.loc)}
-			<link rel="alternate" hreflang={a.loc} href={a.href} />
+			<link rel="alternate" hreflang={hreflangTag(a.loc)} href={a.href} />
 		{/each}
 		<link rel="alternate" hreflang="x-default" href={hreflang.xDefault} />
 	{/if}

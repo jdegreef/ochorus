@@ -40,7 +40,8 @@
 		PUBLIC_DOMAIN_MARK,
 		bookId,
 		personId,
-		authorNodeId
+		authorNodeId,
+		hreflangTag
 	} from '$lib/seo';
 	import QandA from '$lib/components/QandA.svelte';
 	import LanguageFallbackNotice from '$lib/components/LanguageFallbackNotice.svelte';
@@ -1479,7 +1480,7 @@
 					<ul class="flex flex-wrap gap-2" aria-labelledby="editions-langs">
 						{#each siblingEditions as ed (ed.loc)}
 							<li>
-								<a href={ed.href} class="tag" hreflang={ed.loc} lang={ed.loc} dir="auto" data-sveltekit-reload
+								<a href={ed.href} class="tag" hreflang={hreflangTag(ed.loc)} lang={ed.loc} dir="auto" data-sveltekit-reload
 									>{localeName(ed.loc)}</a
 								>
 							</li>

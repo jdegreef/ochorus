@@ -85,7 +85,7 @@ export const PLATE_FACES: Record<CoverStyleId, { family: string; weight: number 
  *  Canvas falls back per glyph through this list like the DOM does, so an
  *  Arabic name on an IM Fell plate lands on Amiri, not the device serif. */
 const SERIF_SCRIPTS =
-	"'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif Ethiopic', 'Noto Serif KR', 'Noto Serif JP', Georgia, 'Times New Roman', serif";
+	"'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif Ethiopic', 'Noto Serif KR', 'Noto Serif JP', 'Noto Serif SC', Georgia, 'Times New Roman', serif";
 /** The young-reader plate's sans face for each script — named once, for its
  *  stack below and for the PNG, which has to load the face it draws in. */
 export const SANS_SCRIPT_FACE: Record<PlateScript, string> = {
@@ -94,7 +94,8 @@ export const SANS_SCRIPT_FACE: Record<PlateScript, string> = {
 	cyrillic: 'PT Sans',
 	ethiopic: 'Noto Sans Ethiopic',
 	korean: 'Noto Sans KR',
-	japanese: 'Noto Sans JP'
+	japanese: 'Noto Sans JP',
+	chinese: 'Noto Sans SC'
 };
 const SANS_SCRIPTS = `${Object.values(SANS_SCRIPT_FACE)
 	.map((f) => `'${f}'`)
@@ -105,7 +106,14 @@ export function plateFontStack(style: CoverStyleId): string {
 	return `'${PLATE_FACES[style].family}', ${style === 'young' ? SANS_SCRIPTS : SERIF_SCRIPTS}`;
 }
 
-export type PlateScript = 'arabic' | 'devanagari' | 'cyrillic' | 'ethiopic' | 'korean' | 'japanese';
+export type PlateScript =
+	| 'arabic'
+	| 'devanagari'
+	| 'cyrillic'
+	| 'ethiopic'
+	| 'korean'
+	| 'japanese'
+	| 'chinese';
 
 /** Script → a locale whose font sheet (`fontSheets.SCRIPT_FONTS`) carries it. */
 export const SCRIPT_SHEET: Record<PlateScript, string> = {
@@ -114,7 +122,8 @@ export const SCRIPT_SHEET: Record<PlateScript, string> = {
 	cyrillic: 'uk',
 	ethiopic: 'am',
 	korean: 'ko',
-	japanese: 'ja'
+	japanese: 'ja',
+	chinese: 'zh'
 };
 
 const SCRIPT_TESTS: [PlateScript, RegExp][] = [
@@ -123,16 +132,25 @@ const SCRIPT_TESTS: [PlateScript, RegExp][] = [
 	['cyrillic', /\p{Script=Cyrillic}/u],
 	['ethiopic', /\p{Script=Ethiopic}/u],
 	['korean', /\p{Script=Hangul}/u],
-	['japanese', /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u]
+	['japanese', /[\p{Script=Hiragana}\p{Script=Katakana}]/u]
 ];
+
+const HAN = /\p{Script=Han}/u;
 
 /**
  * The non-Latin scripts in a piece of text — what a plate has to load a face
  * for. Read from the TEXT, not the page's language: an Arabic name on an
- * English page still needs Amiri.
+ * English page still needs Amiri. `lang` (the page's language) only settles
+ * which Han face: see below.
  */
-export function textScripts(text: string): PlateScript[] {
-	return SCRIPT_TESTS.filter(([, re]) => re.test(text)).map(([s]) => s);
+export function textScripts(text: string, lang = ''): PlateScript[] {
+	const found = SCRIPT_TESTS.filter(([, re]) => re.test(text)).map(([s]) => s);
+	// Han alone does not say which language it is, and the SC and JP faces
+	// draw some characters differently: kana anywhere makes it Japanese, else
+	// a Chinese page's Han is Chinese and every other page's stays Japanese
+	// (as it was before Chinese, so a Japanese name keeps its face).
+	if (HAN.test(text) && !found.includes('japanese')) found.push(lang === 'zh' ? 'chinese' : 'japanese');
+	return found;
 }
 
 /** Whether a line reads right to left: its first strong character does. */

@@ -779,19 +779,35 @@
 	background: rgb(24 18 13 / 0.92);
 }
 
-/* A YOUNG EDITION'S LINE — « For Teens », « para jóvenes », « ለወጣቶች » — taken
-   off the title (`coverTitle.editionOf`) and set under it in tracked capitals
-   between dashes, as the designed English young covers have always set
-   "— FOR TEENS —". Capitals also settle the four capitalisations the
-   translations carry. Over the title's own colour, a little quieter. */
+/* A YOUNG EDITION'S LINE — « For Children », « para jóvenes », « ለወጣቶች » — taken
+   off the title (`coverTitle.editionOf`) and set under it as the title's own
+   subtitle: italic, between dashes, as the book's words are written. It was
+   tracked capitals at 3.4cqw — about 6px on a shelf, so the line that says who
+   a book is for could not be read, and a sticker over the Ochorus mark said it
+   instead (founder, 2026-11-30: the sticker went in #10265, this line now
+   carries the audience alone). Over a painting it is inked in the audience's
+   colour, below; on a plate or a layout it keeps the title's ink. */
 .cover-type .edition {
-	margin-top: 2.6cqw;
+	margin-top: 2cqw;
 	font-family: var(--font-display);
-	font-size: 3.4cqw;
-	letter-spacing: 0.22em;
-	text-transform: uppercase;
-	opacity: 0.88;
+	font-size: 6cqw;
+	font-style: italic;
+	font-weight: 500;
+	line-height: 1.15;
+	letter-spacing: 0.01em;
 	white-space: nowrap;
+}
+/* Gold for children, mint for teens — the light tints of the audience hues
+   (`--audience-*` in app.css) that the shelf and the hubs wear. Each is at
+   least as light as the white-at-0.88 ink `covers.INK["edition"]` measures the
+   painting against (relative luminance 0.78 / 0.80 vs 0.75), so the contrast
+   gate's model stays the conservative one. Hex because this is artwork ink,
+   not a theme surface (the file's hex-ok note). */
+.cover-plate.over-art:not(.has-layout, .ink-dark) .cover-type .edition[data-audience='children'] {
+	color: #ffe2a0;
+}
+.cover-plate.over-art:not(.has-layout, .ink-dark) .cover-type .edition[data-audience='teens'] {
+	color: #c8f0da;
 }
 .cover-type .edition::before {
 	content: '— ';
@@ -1139,12 +1155,13 @@
  * Noto serifs are linked in 400 and 700 only (`fonts-ja.css` and its
  * neighbours), so a recipe asking 500 or 600 gets the one it would have been
  * rounded to anyway, said out loud. */
-.cover-type:is(.script-japanese, .script-korean, .script-ethiopic) :is(.title, .edition, .subtitle, .volume) {
+.cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic) :is(.title, .edition, .subtitle, .volume) {
 	letter-spacing: 0;
 	word-break: keep-all;
 	overflow-wrap: anywhere;
 }
 .cover-type.script-japanese .title,
+.cover-type.script-chinese .title,
 .cover-type.script-korean .title,
 .cover-type.script-ethiopic .title {
 	font-weight: 400;
@@ -1157,6 +1174,12 @@
 .cover-type.script-japanese.style-lettered .title,
 .cover-type.script-japanese.style-originals .title,
 .cover-type.script-japanese.style-young .title,
+.cover-type.script-chinese.style-inscriptional .title,
+.cover-type.script-chinese.style-revival .title,
+.cover-type.script-chinese.style-house .title,
+.cover-type.script-chinese.style-lettered .title,
+.cover-type.script-chinese.style-originals .title,
+.cover-type.script-chinese.style-young .title,
 .cover-type.script-korean.style-inscriptional .title,
 .cover-type.script-korean.style-revival .title,
 .cover-type.script-korean.style-house .title,
@@ -1171,20 +1194,21 @@
 .cover-type.script-ethiopic.style-young .title {
 	font-weight: 700;
 }
-/* The edition line's tracked capitals and its dashes are a Latin title page's;
-   子ども向け is a phrase, set plain. */
-.cover-type:is(.script-japanese, .script-korean, .script-ethiopic) .edition {
-	text-transform: none;
+/* Italic is a Latin and Cyrillic title page's; 子ども向け, 儿童版, बच्चों के लिए and the
+   Arabic are set upright (their faces carry no italic, and a browser's slanted
+   fake reads as a mistake). */
+.cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic, .script-devanagari, .script-arabic) .edition {
+	font-style: normal;
 }
 
 /* MORE SCRIM UNDER A HAIRLINE SCRIPT. `--scrim-strength` is measured per
    painting against a Latin title, whose stems are the heaviest thing on the
-   cover. A kana, Hangul or Ge'ez title at the same size is mostly hairline and
+   cover. A kana, Han, Hangul or Ge'ez title at the same size is mostly hairline and
    loses contrast first, so the same painting darkens a fifth more under it. A
    strength already at 1 stays at 1 (opacity clamps), so the darkest grounds
    are untouched. On the plate, where both scrims read it; `:has` because the
    script is named on the type block inside. */
-.cover-plate.over-art:has(> .cover-type:is(.script-japanese, .script-korean, .script-ethiopic)) {
+.cover-plate.over-art:has(> .cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic)) {
 	--script-scrim: 1.2;
 }
 
@@ -1197,12 +1221,13 @@
 	line-height: 1.3;
 }
 
-/* NO ITALIC EXISTS in Arabic, Devanagari, Japanese, Korean or Ge'ez, so the subtitle's `font-style:
+/* NO ITALIC EXISTS in Arabic, Devanagari, Japanese, Chinese, Korean or Ge'ez, so the subtitle's `font-style:
    italic` was being satisfied by the browser SLANTING the upright — a fake
    nobody drew. Cyrillic is absent on purpose: both its faces ship a real one. */
 .cover-type.script-arabic .subtitle,
 .cover-type.script-devanagari .subtitle,
 .cover-type.script-japanese .subtitle,
+.cover-type.script-chinese .subtitle,
 .cover-type.script-korean .subtitle,
 .cover-type.script-ethiopic .subtitle {
 	font-style: normal;
@@ -1640,13 +1665,13 @@
 	writing-mode: vertical-rl;
 	transform: rotate(180deg);
 }
-/* Japanese and Korean read a spine top to bottom with their characters
+/* Japanese, Chinese and Korean read a spine top to bottom with their characters
    upright — tategaki — so their rail is not turned to read upward as a Latin
    one is (cover ideas #49). The rotated rail set 告白 lying on its side. */
-.cover-plate.over-art.cover-layout-rail .cover-type:is(.script-japanese, .script-korean) :is(.middle, .byline) {
+.cover-plate.over-art.cover-layout-rail .cover-type:is(.script-japanese, .script-chinese, .script-korean) :is(.middle, .byline) {
 	transform: none;
 }
-.cover-plate.over-art.cover-layout-rail .cover-type:is(.script-japanese, .script-korean) .title {
+.cover-plate.over-art.cover-layout-rail .cover-type:is(.script-japanese, .script-chinese, .script-korean) .title {
 	text-orientation: upright;
 }
 .cover-plate.over-art.cover-layout-rail .cover-type .middle {

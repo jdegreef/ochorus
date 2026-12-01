@@ -737,6 +737,13 @@ EXPORT_PILOT = frozenset({
     ("3-john", "am"),
     ("jude", "am"),
     ("revelation", "am"),
+    # The Chinese Bible: OWB's Simplified Chinese Balanced text
+    # (build_owb_book --language zh), New Testament first.
+    ("gospel-of-matthew", "zh"),
+    ("gospel-of-mark", "zh"),
+    ("gospel-of-luke", "zh"),
+    ("gospel-of-john", "zh"),
+    ("acts-of-the-apostles", "zh"),
 })
 
 

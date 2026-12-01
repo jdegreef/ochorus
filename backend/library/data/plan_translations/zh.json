@@ -1,0 +1,16 @@
+{
+  "john-in-21-days": {
+    "title": "21天读约翰福音",
+    "description": "用三个星期读第四卷福音书，采用 Open Word Bible，每天一章：成了肉身的道，七个神迹，“我是”的话，楼上漫长的告别，作为荣耀时刻的十字架，以及湖边的早餐。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Gospels and Acts 2026-11-30). AI-drafted; awaiting native review."
+    ]
+  },
+  "holy-week-day-by-day": {
+    "title": "圣周，一天一天地读",
+    "description": "从棕枝主日到圣周六的七天，每天读一章福音书，采用 Open Word Bible，每一章都在它所记之事发生的那一天读：君王骑驴进耶路撒冷，圣殿被洁净、无花果树枯干，圣殿院子里的问答，伯大尼的膏抹和出卖的价钱，为门徒洗脚，十字架，以及在坟墓里漫长的安息日。从棕枝主日开始。每天大约五分钟。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Gospels and Acts 2026-11-30). AI-drafted; awaiting native review."
+    ]
+  }
+}

@@ -1298,7 +1298,7 @@ class ArticleQaShapeTests(SimpleTestCase):
 class ChapterQuestionsShapeTests(SimpleTestCase):
     """``Chapter.study_questions`` — the young-reader editions' "Talk about it"
     at the end of a chapter: the same plain-text contract as book Q&A, a short
-    set (the authoring target is three), and on every chapter of an edition
+    set (three to seven; the authoring target is three), and on every chapter of an edition
     that has them, so a family never meets a chapter that stops asking."""
 
     def test_question_sets_are_well_formed_and_complete(self):
@@ -1319,9 +1319,49 @@ class ChapterQuestionsShapeTests(SimpleTestCase):
                         c["study_questions"],
                         {"question", "answer"},
                         f"{path.name} ch.{c['order']}",
-                        count=(2, 5),
+                        count=(3, 7),
                     )
         self.assertGreaterEqual(books, 10)  # the young-reader editions, and a few adult books
+
+    # The reader draws a chapter's questions as one expandable list after the
+    # text, headed in the edition's language (``sermon_questions_title``), so a
+    # body section of its own questions shows them twice. These are the body
+    # headings the house books once ended on (After His Heart, Coram Deo, and
+    # Faithful with Little's "For groups"), in every language they shipped in.
+    _BODY_QUESTION_HEADINGS = frozenset(
+        {
+            "Questions for reflection", "For groups",
+            "ለማሰላሰያ የሚሆኑ ጥያቄዎች", "ለማሰላሰል የሚረዱ ጥያቄዎች", "ለቡድን ውይይት",
+            "أسئلة للتأمل", "أسئلة للتأمّل", "للمجموعات",
+            "Preguntas para reflexionar", "Para grupos",
+            "Questions pour la réflexion", "Pour les groupes",
+            "मनन के लिए प्रश्न", "समूहों के लिए",
+            "振り返りのための問い", "黙想のための問い", "グループで話し合うために",
+            "묵상 질문", "묵상을 위한 질문", "소그룹 나눔",
+            "Ebibuuzo eby’Okufumiitirizaako", "Ebibuuzo eby’okufumiitirizaako", "Ku lw’ebibinja",
+            "Perguntas para reflexão",
+            "Вопросы для размышления",
+            "Maswali ya kutafakari", "Kwa vikundi",
+            "Запитання для роздумів", "Для груп",
+            "Câu hỏi suy ngẫm", "Dành cho nhóm",
+        }
+    )
+
+    def test_a_chapter_with_questions_does_not_repeat_them_in_its_text(self):
+        heading = re.compile(r"<h[23][^>]*>(.*?)</h[23]>", re.S)
+        for path, rows in files_by_path().items():
+            if path.parent != BOOKS_DIR:
+                continue
+            for row in rows[1:]:
+                c = row["fields"]
+                if not c.get("study_questions"):
+                    continue
+                titles = {_TAG.sub("", h).strip() for h in heading.findall(c.get("body_html", ""))}
+                with self.subTest(book=path.name, chapter=c["order"]):
+                    self.assertFalse(
+                        titles & self._BODY_QUESTION_HEADINGS,
+                        "the reader already shows this chapter's questions; drop the body section",
+                    )
 
     def test_family_devotions_read_only_chapters_that_ask(self):
         # Each card promises "three questions to talk about together", so every

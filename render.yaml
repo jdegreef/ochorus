@@ -24,6 +24,10 @@ services:
     dockerfilePath: ./Dockerfile
     plan: starter # always-on; avoids cold-start spin-down
     healthCheckPath: /api/health/
+    # backend/start-web.sh keeps serving 10 s after SIGTERM, then gives
+    # gunicorn up to 25 s to finish in-flight requests: 35 s, past Render's
+    # 30 s default before SIGKILL.
+    maxShutdownDelaySeconds: 45
     # Off: the deploy train (.github/workflows/deploy-train.yml) ships main in
     # batches three times a day, moving this service and ochorus-web to the
     # same green commit together (the email cron below is not on the train).
@@ -336,6 +340,7 @@ services:
         # The Young Readers hub's book cards carry their reading ages from this
         # module, and the prerendered hub inlines them for its age buttons.
         - backend/library/book_ages.py
+        - backend/library/book_kinds.py
         # The fields every strip tile and search thumbnail carries so its cover
         # can set the title over a wordless ground (plan/topic/series fans are
         # prerendered): change what it emits and the reader must rebuild.
@@ -478,6 +483,9 @@ services:
         name: Content-Security-Policy
         value: "frame-ancestors *"
       - path: /ru/embed/*
+        name: Content-Security-Policy
+        value: "frame-ancestors *"
+      - path: /zh/embed/*
         name: Content-Security-Policy
         value: "frame-ancestors *"
       - path: /*
@@ -873,6 +881,9 @@ services:
       - type: rewrite
         source: /ru
         destination: /ru.html
+      - type: rewrite
+        source: /zh
+        destination: /zh.html
       # Each UI locale's index pages: one `:lang` rule per page (Render
       # substitutes the placeholder into the destination). A `:lang` that is not
       # a locale (`/x/books`) rewrites to a .html that does not exist and gets a

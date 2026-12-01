@@ -51,7 +51,8 @@ export const LOCALE_NAMES: Record<string, string> = {
 	vi: 'Tiếng Việt',
 	ko: '한국어',
 	ja: '日本語',
-	ru: 'Русский'
+	ru: 'Русский',
+	zh: '简体中文'
 };
 
 /** The registry's autonym if it has one, else the map above, else the code. */

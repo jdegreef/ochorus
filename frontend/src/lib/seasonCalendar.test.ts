@@ -200,7 +200,7 @@ describe('loadCalendar', () => {
 		const calls: string[] = [];
 		let hurlbutFails = true;
 		vi.doMock('./library-public', () => ({
-			listSermons: async () => [],
+			listSermonPicks: async () => [],
 			getBookExact: async (slug: string, lang: string) => {
 				calls.push(slug);
 				if (slug === 'the-first-apology') throw new ApiError(404, null);
@@ -221,6 +221,62 @@ describe('loadCalendar', () => {
 		await loadCalendar(day, 'en');
 		// A 404 is an answer, so a shelf without that book is kept.
 		expect(calls.length).toBe(after);
+		vi.doUnmock('./library-public');
+	});
+});
+
+describe("the build's stored shelf", () => {
+	it('builds the calendar from the stored shelf without asking the API', async () => {
+		vi.resetModules();
+		const calls: string[] = [];
+		vi.doMock('./library-public', () => ({
+			listSermonPicks: async () => (calls.push('sermons'), []),
+			getBookExact: async (slug: string) => (calls.push(slug), null)
+		}));
+		const chapters = Array.from({ length: 40 }, (_, i) => ({ order: i + 1, title: `c${i + 1}` }));
+		vi.doMock('./todaySnapshot', () => ({
+			readTodaySnapshot: async () => ({
+				sermons: [],
+				chapterWords: {},
+				seasons: {
+					advent: {
+						sermons: [],
+						books: ['waiting-on-god', 'the-first-apology', 'on-the-incarnation', 'hurlbuts-life-of-christ'].map(
+							(slug) => ({ slug, title: slug, chapters })
+						)
+					}
+				}
+			})
+		}));
+		const { loadCalendar } = await import('./seasonCalendar');
+		const cal = await loadCalendar(on(2026, 12, 6), 'en');
+		expect(calls).toEqual([]);
+		expect(cal?.doors.length).toBeGreaterThan(0);
+		vi.doUnmock('./library-public');
+		vi.doUnmock('./todaySnapshot');
+	});
+
+	it('stores only the sermons the doors read, and refuses a partial shelf', async () => {
+		vi.resetModules();
+		const { ApiError } = await import('./api');
+		let fail = false;
+		vi.doMock('./library-public', () => ({
+			listSermonPicks: async () => [
+				{ slug: 'unto-us-a-child-is-born', language: 'en', title: 'Unto Us', scripture_ref: 'Isa 9:6' },
+				{ slug: 'not-a-door', language: 'en', title: 'Other', scripture_ref: '' }
+			],
+			getBookExact: async (slug: string, lang: string) => {
+				if (fail) throw new ApiError(503, null);
+				return { slug, language: lang, title: slug, chapters: [{ order: 1, title: 'One', word_count: 9 }] };
+			}
+		}));
+		const { snapshotShelf } = await import('./seasonCalendar');
+		const shelf = await snapshotShelf('en', 'advent');
+		expect(shelf?.sermons.map((s) => s.slug)).toEqual(['unto-us-a-child-is-born']);
+		expect(shelf?.books[0].chapters).toEqual([{ order: 1, title: 'One' }]);
+		expect(await snapshotShelf('en', 'lent')).toBeNull();
+		fail = true;
+		await expect(snapshotShelf('en', 'advent')).rejects.toThrow(/book fetch failed/);
 		vi.doUnmock('./library-public');
 	});
 });

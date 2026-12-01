@@ -121,6 +121,7 @@ import {
 // set in the Latin face and laid out left-to-right.
 import { coverPlateMarkup } from '../src/lib/coverCardMarkup.ts';
 import { coverSubtitle, coverTitle, editionOf, phrases } from '../src/lib/coverTitle.ts';
+import { editionKind } from '../src/lib/edition.ts';
 import { scrimStrength } from '../src/lib/coverScrim.ts';
 import { groundLift } from '../src/lib/coverLift.ts';
 import { medallionFor } from '../src/lib/coverMedallions.ts';
@@ -149,6 +150,8 @@ const APP_CSS = readFileSync(resolve(HERE, '../src/app.css'), 'utf8');
 const KO_CSS = readFileSync(resolve(HERE, '../src/lib/fonts-ko.css'), 'utf8');
 // Japanese the same way, for the same reason (fonts-ja.css).
 const JA_CSS = readFileSync(resolve(HERE, '../src/lib/fonts-ja.css'), 'utf8');
+// And Simplified Chinese (fonts-zh.css): Noto Serif/Sans SC, sliced the same way.
+const ZH_CSS = readFileSync(resolve(HERE, '../src/lib/fonts-zh.css'), 'utf8');
 /**
  * The CJK scripts whose faces ship as ~120 NUMBERED unicode-range slices per
  * weight rather than a named subset — read from their own sheet, which the
@@ -169,6 +172,13 @@ const SLICED = {
 		label: 'Japanese',
 		sheet: 'fonts-ja.css',
 		glyphs: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/gu
+	},
+	chinese: {
+		css: ZH_CSS,
+		tag: 'sc',
+		label: 'Chinese',
+		sheet: 'fonts-zh.css',
+		glyphs: /[\p{Script=Han}]/gu
 	}
 };
 // The other non-Latin scripts' faces, and the reader's, moved out of app.css too
@@ -176,7 +186,7 @@ const SLICED = {
 // they are a few KB, not Korean's 124 slices a weight, so their imports join
 // app.css's below rather than taking Korean's separate path. fonts-reader.css
 // counts because Libre Baskerville's 700 (a cover family's bold) lives there.
-// fonts-ja.css takes Korean's path too (numbered CJK slices; see `SLICED`).
+// fonts-ja.css and fonts-zh.css take Korean's path too (numbered CJK slices; see `SLICED`).
 //
 // IN THE ORDER app.css imported them before the split, and that is load-bearing:
 // each card's `fonts` digest (see `fontDigest`) hashes the face text in order,
@@ -355,19 +365,27 @@ function twinPath(slug, language) {
 /** The `--cover-face-*` and `--font-display` declarations, as written. */
 const coverTokens = (face = null) =>
 	[...APP_CSS.matchAll(/^\s*(--(?:cover-face-[a-z]+|font-display):[^;]+);/gm)].map(([, decl]) =>
-		face === 'japanese' ? decl.trim() : withoutJapanese(decl.trim())
+		withoutOtherCjk(decl.trim(), face)
 	);
 
 /**
- * A token as every card but a Japanese one is set: without the JP families.
+ * A token as a card in `face` is set: without the JP families off a Japanese
+ * card, and without the SC ones off a Chinese card.
  *
  * They were added to the stacks after ~1,700 twins were drawn, and the tokens
  * are re-emitted into each card's face block, so naming them everywhere moved
  * every `fonts` digest and redrew the library for no visible change: off a
  * Japanese card no JP face is declared, and the browser skips the name. So
- * they stay where they draw something.
+ * they stay where they draw something. (Korean's KR was in the stacks before
+ * the first twin, so it stays everywhere.)
  */
-const withoutJapanese = (decl) => decl.replace(/,\s*'Noto (?:Serif|Sans) JP'/g, '');
+const LATE_CJK = { japanese: 'JP', chinese: 'SC' };
+const withoutOtherCjk = (decl, face) =>
+	Object.entries(LATE_CJK).reduce(
+		(d, [script, tag]) =>
+			script === face ? d : d.replace(new RegExp(`,\\s*'Noto (?:Serif|Sans) ${tag}'`, 'g'), ''),
+		decl
+	);
 
 /** EVERY quoted family in those tokens — what a cover can name, script faces
  *  included. One list for the named subsets and the Hangul slices alike. */
@@ -531,7 +549,8 @@ const FACE_SUBSET = {
 	Cyrl: 'cyrillic',
 	Ethi: 'ethiopic',
 	Kore: 'korean',
-	Jpan: 'japanese'
+	Jpan: 'japanese',
+	Hans: 'chinese'
 };
 function faceScriptOf(language) {
 	try {
@@ -734,6 +753,7 @@ html,body{margin:0}
 			// its edition line — the component's call (`editionOf`).
 			title: editionOf(book.slug, book.title).words,
 			edition: editionOf(book.slug, book.title).edition,
+			audience: editionKind(book.slug),
 			medallion:
 				book.medallion && !book.layout
 					? `data:image/webp;base64,${readFileSync(resolve(STATIC, book.medallion.replace(/^\//, ''))).toString('base64')}`

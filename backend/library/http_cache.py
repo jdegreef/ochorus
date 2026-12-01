@@ -130,6 +130,11 @@ def _if_none_match(request, etag: str) -> bool:
 #: (``config/settings.py``): file-based, on the instance's disk.
 RESPONSE_CACHE = "responses"
 
+#: Where a per-item view's bodies live instead (``response_cache_alias``): one
+#: entry per edition, ~10,000 of them, which in RESPONSE_CACHE would cull the
+#: big lists that alias holds a few hundred of.
+DETAIL_RESPONSE_CACHE = "responses_detail"
+
 
 def _response_key(request) -> str:
     """The cache key for one rendered response: the release-tracking ETag (path,
@@ -140,13 +145,13 @@ def _response_key(request) -> str:
     return f"body:{date.today().year}:{content_etag(request, release=True)}"
 
 
-def _enabled() -> bool:
+def _enabled(alias: str = RESPONSE_CACHE) -> bool:
     """False when the alias is a DummyCache (the test suite), so a disabled
     cache costs no key computation at all."""
     from django.core.cache import caches
     from django.core.cache.backends.dummy import DummyCache
 
-    return not isinstance(caches[RESPONSE_CACHE], DummyCache)
+    return not isinstance(caches[alias], DummyCache)
 
 
 def _cacheable_renderer(response) -> bool:
@@ -176,6 +181,9 @@ class PublicContentCacheMixin:
     #: Opt in only for a view whose body is a pure function of its URL and the
     #: content: nothing per reader, per day or random.
     response_cache = False
+    #: The alias that view's bodies go to: RESPONSE_CACHE for a list, and
+    #: DETAIL_RESPONSE_CACHE for a view with one entry per item.
+    response_cache_alias = RESPONSE_CACHE
 
     def dispatch(self, request, *args, **kwargs):
         # Conditional GET: when the client already holds this content version,
@@ -189,8 +197,9 @@ class PublicContentCacheMixin:
                 not_modified["ETag"] = etag
                 set_cache_headers(not_modified)
                 return not_modified
-        if self.response_cache and _enabled() and request.method in ("GET", "HEAD"):
-            hit = _cached_body(request)
+        alias = self.response_cache_alias
+        if self.response_cache and _enabled(alias) and request.method in ("GET", "HEAD"):
+            hit = _cached_body(request, alias)
             if hit is not None:
                 return hit
         return super().dispatch(request, *args, **kwargs)
@@ -202,18 +211,19 @@ class PublicContentCacheMixin:
         if request.method in ("GET", "HEAD") and response.status_code == 200:
             set_cache_headers(response)
             response["ETag"] = content_etag(request, release=self.etag_tracks_release)
-            if self.response_cache and _enabled() and _cacheable_renderer(response):
-                _store_body(request, response)
+            alias = self.response_cache_alias
+            if self.response_cache and _enabled(alias) and _cacheable_renderer(response):
+                _store_body(request, response, alias)
         return response
 
 
-def _cached_body(request):
+def _cached_body(request, alias: str = RESPONSE_CACHE):
     """A stored response for this request's content key, or None."""
     from django.core.cache import caches
     from django.http import HttpResponse
 
     try:
-        stored = caches[RESPONSE_CACHE].get(_response_key(request))
+        stored = caches[alias].get(_response_key(request))
     except Exception:  # noqa: BLE001 -- a broken cache is a miss, never an error
         return None
     if not stored:
@@ -225,13 +235,13 @@ def _cached_body(request):
     return response
 
 
-def _store_body(request, response) -> None:
+def _store_body(request, response, alias: str = RESPONSE_CACHE) -> None:
     from django.core.cache import caches
 
     response.render()
     # A full disk or a broken cache must not fail the read.
     with contextlib.suppress(Exception):
-        caches[RESPONSE_CACHE].set(
+        caches[alias].set(
             _response_key(request),
             (response["Content-Type"], response.content, response["ETag"]),
         )
