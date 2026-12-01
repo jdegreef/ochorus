@@ -13,11 +13,14 @@
 	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
 	import { planCardUrl } from '$lib/planCard';
 	import { localizeHref } from '$lib/href';
+	import { bookletHref } from '$lib/planBooklet';
 	import { getLang } from '$lib/lang.svelte';
 	import ForPromo from '$lib/components/ForPromo.svelte';
 	import LanguageFallbackNotice from '$lib/components/LanguageFallbackNotice.svelte';
 	import { editionSeo, languageFallback } from '$lib/languageFallback';
 	import CoverStrip from '$lib/components/CoverStrip.svelte';
+	import Arrow from '$lib/components/Arrow.svelte';
+	import { IS_APP } from '$lib/platform';
 	import FavoriteButton from '$lib/components/FavoriteButton.svelte';
 	import ShareButton from '$lib/components/ShareButton.svelte';
 	import PlanTogetherBanner from '$lib/components/PlanTogetherBanner.svelte';
@@ -195,13 +198,18 @@
 	);
 
 	/** The jump chips' targets and labels: one per book section. Volumes of ONE
-	 *  series (a shared cover title, distinct series_position) are named by
-	 *  their number ("Book 1"); anything else by its title. */
+	 *  series (a shared series name, distinct series_position) are named by
+	 *  their number ("Book 1"); anything else by its title. A series' name is
+	 *  its shared cover title — or, where each volume's cover sets its own name
+	 *  under the series (Tell Me the Story, Anchored, They Were Young), the
+	 *  cover byline its title opens with. */
 	const groupId = (g: PlanGroup) => `plan-${g.key}`;
+	const seriesName = (c: (typeof plan.covers)[number] | undefined) =>
+		c?.cover_byline && c.title.startsWith(c.cover_byline) ? c.cover_byline : c?.cover_title;
 	const groupLabels = $derived.by(() => {
 		const tiles = groups.map((g) => coverBySlug.get(g.bookSlug));
 		const positions = tiles.map((c) => c?.series_position);
-		const series = new Set(tiles.map((c) => c?.cover_title));
+		const series = new Set(tiles.map(seriesName));
 		const numbered =
 			positions.every((n) => n) &&
 			new Set(positions).size === positions.length &&
@@ -217,7 +225,12 @@
 			const chip = t('originals.volume').replace('%n%', String(positions[i]));
 			// Only a "Head: the rest" subtitle has a head to borrow; any other
 			// shape keeps the book's own title.
-			const head = tiles[i]?.subtitle?.match(/^(.{1,40}?)\s*[:：]/u)?.[1];
+			// A volume whose cover sets its own name has that name to borrow.
+			const own = tiles[i]?.cover_title;
+			const head =
+				own && own !== seriesName(tiles[i])
+					? own
+					: tiles[i]?.subtitle?.match(/^(.{1,40}?)\s*[:：]/u)?.[1];
 			return { chip, name: head ? `${chip} · ${head}` : g.bookTitle };
 		});
 	});
@@ -604,6 +617,15 @@
 			     button names it, so no heading says it twice). -->
 			<p class="mb-2 text-small text-muted">{t('together.hint')}</p>
 			<PlanTogetherShare slug={plan.slug} title={plan.title} url={canonical} {today} />
+			<!-- On paper: the plan as a folded booklet for a church or group (the
+			     web only: the apps cannot print). -->
+			{#if !IS_APP}
+				<p class="mt-3 text-small">
+					<a class="text-accent hover:underline" href={bookletHref(plan.slug)}
+						>{t('plans.printLink')} <Arrow /></a
+					>
+				</p>
+			{/if}
 
 			<!-- What comes after today: the next few days, dated for a reader going
 			     a day at a time. -->

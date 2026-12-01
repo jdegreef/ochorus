@@ -357,6 +357,13 @@
       "Planes de lectura de la Biblia en español (Open Word Bible, build_owb_book --language es): las citas de Salmos 1:1, Salmos 150:6 y Proverbios 1:7 son las palabras de owb-es."
     ]
   },
+  "new-testament-gospels-woven": {
+    "title": "El Nuevo Testamento en un año, con los Evangelios a lo largo del año",
+    "description": "Todo el Nuevo Testamento en la Open Word Bible, un capítulo al día: los 260 capítulos, de modo que cinco días a la semana llenan un año y dejan el fin de semana para ponerse al día. En lugar de leer primero los cuatro Evangelios, cada uno abre una etapa del año y las cartas lo siguen: Mateo, y luego de Hechos a 2 Corintios; Marcos, y luego de Gálatas a Colosenses; Lucas, y luego de 1 Tesalonicenses a Filemón; Juan, y luego de Hebreos a Apocalipsis. Unos cinco minutos al día, y la vida de Jesús nunca queda a más de unos meses.",
+    "note": [
+      "Planes de lectura de la Biblia en español (Open Word Bible): nombres de los libros como los nombran las ediciones owb-es. AI-drafted; awaiting native review."
+    ]
+  },
   "twelve-days-of-christmas": {
     "title": "Los doce días de Navidad",
     "description": "Doce días, desde el día de Navidad hasta la víspera de la Epifanía, con Atanasio, leyendo entero Sobre la encarnación unas pocas secciones cada día: por qué el Verbo hizo el mundo, cómo caímos en la muerte, por qué Dios mismo tenía que venir, la cruz y la tumba vacía, lo que anunciaron los profetas y la respuesta a los que se burlan. Empiece el 25 de diciembre. Unos diez minutos al día."

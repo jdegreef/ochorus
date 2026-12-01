@@ -808,6 +808,37 @@ def ink_contrast(plate, slug: str, rows: dict) -> dict:
     return out
 
 
+#: The Originals series whose covers set each volume's OWN name as the title
+#: and the series as the kicker above it (the `storybook`, `linocut` and `riso`
+#: layouts in the frontend's `coverLayouts.BOOK_LAYOUT`, 2026-12): a Tell Me the
+#: Story cover reads "In the Beginning" under "Tell Me the Story", not a ninth
+#: "Tell Me the Story". Each edition carries that in `cover_title` (the volume's
+#: name) and `cover_byline` (the series, in its language), so a new edition
+#: must set both — `translate_book` fills them with `volume_cover_fields`, and
+#: `tests_fixture` fails an edition that has neither.
+VOLUME_NAME_SERIES = frozenset({"tell-me-the-story", "they-were-young", "anchored"})
+
+
+def volume_cover_fields(series_slug: str, title: str, subtitle: str, series_name: str) -> dict[str, str]:
+    """``cover_title`` and ``cover_byline`` for an edition of one of
+    ``VOLUME_NAME_SERIES``, read from its own title and subtitle; ``{}`` for
+    any other book. A field that cannot be read is left empty.
+
+    The volume's name ends the title ("Tell Me the Story – Book 1: In the
+    Beginning", fr "… – Livre 1 : Au commencement") — except Anchored's, whose
+    title is "Anchored – 30 Days with God for Teens – Book 1" and whose name
+    opens the subtitle ("Is It True? Who Am I? …", "Real Life: faith for …")."""
+    if series_slug not in VOLUME_NAME_SERIES:
+        return {}
+    if series_slug == "anchored":
+        m = re.match(r"(.+?(?:[?？]|(?=\s*[:：])))", subtitle)
+        name = m.group(1).strip() if m else ""
+    else:
+        parts = re.split(r"\s*[:：፦]\s*", title)
+        name = parts[-1].strip() if len(parts) > 1 else ""
+    return {"cover_title": name, "cover_byline": series_name}
+
+
 #: Framed works whose PALE ground takes DARK ink and no scrim:
 #: `coverLayouts.INK_DARK`, mirrored here so the gate measures the right ink.
 #: The scrim tuner skips them (there is no white type to carry), and the

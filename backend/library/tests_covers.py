@@ -1157,3 +1157,39 @@ class InkMatchesGroundTests(SimpleTestCase):
             [],
             "PALE_GROUND_WHITE_INK names a work that is no longer a framed ground",
         )
+
+
+class VolumeCoverFieldsTests(SimpleTestCase):
+    """`translate_book` reads a new edition's cover name and series from its own
+    words (`covers.volume_cover_fields`), so its cover is never the English
+    series name over a long translated title."""
+
+    def test_the_name_ends_the_title(self):
+        from library.covers import volume_cover_fields
+
+        self.assertEqual(
+            volume_cover_fields(
+                "tell-me-the-story", "Raconte-moi l’histoire – Livre 2 : Sortis d’Égypte", "", "Raconte-moi l’histoire"
+            ),
+            {"cover_title": "Sortis d’Égypte", "cover_byline": "Raconte-moi l’histoire"},
+        )
+        self.assertEqual(
+            volume_cover_fields("they-were-young", "ወጣቶች ነበሩ – መጽሐፍ 1፦ የተጠሩ", "", "ወጣቶች ነበሩ")["cover_title"],
+            "የተጠሩ",
+        )
+
+    def test_anchored_takes_the_subtitles_head(self):
+        from library.covers import volume_cover_fields
+
+        def name(subtitle):
+            return volume_cover_fields("anchored", "Anchored – Book 1", subtitle, "Anchored")["cover_title"]
+
+        self.assertEqual(name("Is It True? Who Am I? Honest questions"), "Is It True?")
+        self.assertEqual(name("Est-ce vrai ? Qui suis-je ?"), "Est-ce vrai ?")
+        self.assertEqual(name("Real Life: faith for the mind, the screen"), "Real Life")
+        self.assertEqual(name("La vraie vie : la foi"), "La vraie vie")
+
+    def test_other_books_are_left_alone(self):
+        from library.covers import volume_cover_fields
+
+        self.assertEqual(volume_cover_fields("rooted", "Rooted – Book 1: Planted", "", "Rooted"), {})

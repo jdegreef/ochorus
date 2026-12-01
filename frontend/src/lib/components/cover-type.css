@@ -1813,3 +1813,571 @@
 	letter-spacing: 0.12em;
 	max-height: 66cqw;
 }
+
+/* ═══ THE ORIGINALS SERIES LAYOUTS (2026-12) ══════════════════════════════════
+   Five of the Ochorus Originals series wear an art direction of their own,
+   each borrowed from a printing tradition that suits its readers and picked by
+   the founder from mockups: a cut-paper storybook (Tell Me the Story), a
+   two-ink risograph poster (Anchored), a linocut (They Were Young), a painted
+   fantasy-novel cover (The Lamplighters of Gloamhaven) and a 1930s travel
+   poster (Brave for God).
+
+   THE GROUND IS DRAWN FOR THE TYPE. Unlike the layouts above, which lay paper
+   over a painting nobody composed for them, these grounds
+   (`scripts/original_grounds/series_covers/`) leave a place for every word: the
+   storybook's cream page and keystone, the riso's open stock above the anchor,
+   the linocut's paper above its block, the poster's sky. So the type sits at
+   fixed places, in the series' own face, and nothing is laid over the picture.
+   The ground is shown whole: no crop (`scale: none`), no scrim, no lift.
+
+   THE HUE IS A SLOT. Each volume of a series takes one of the nine hues in
+   `coverLayouts.BOOK_LAYOUT`, and each layout below gives that slot its own
+   inks (`--v`, or the riso's and poster's named inks), matched to that
+   volume's ground. `--c-*` from the hue are not used.
+
+   THE KICKER IS THE SERIES. The byline line sets `cover_byline`, which these
+   books set to the series name in their own language, and the title is the
+   volume's own name (`cover_title`): "In the Beginning", not a ninth "Tell Me
+   the Story". The Lamplighters' subtitle already names its series, so it is
+   lettered across the top and the byline keeps its author.
+
+   BELOW 220px (an iPad's shelf draws a cover at ~140px) the subtitle and the
+   mark go and the title and numeral grow, as the mockups were judged. */
+.cover-ground:has(
+		~ .cover-plate:is(
+				.cover-layout-storybook,
+				.cover-layout-riso,
+				.cover-layout-linocut,
+				.cover-layout-fantasy,
+				.cover-layout-poster
+			)
+	) {
+	scale: none;
+}
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster)
+	.cover-type
+	.middle {
+	display: contents;
+}
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster)
+	.cover-type
+	:is(.byline, .volume, .title, .subtitle, .brandmark) {
+	margin: 0;
+	opacity: 1;
+}
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster)
+	.cover-type
+	.rule {
+	display: none;
+}
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster)
+	.cover-type
+	.subtitle {
+	display: block;
+}
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster)
+	.cover-type
+	.brandmark {
+	position: absolute;
+	left: 0;
+	right: 0;
+	display: flex;
+	justify-content: center;
+}
+
+/* ── storybook: Tell Me the Story. A cream page with an arched window cut in
+   it; the series across the top between two rules, the volume's name in the
+   house face in its own colour, the subtitle under it, and the numeral on the
+   arch's keystone. */
+.cover-plate.over-art.cover-layout-storybook .cover-type {
+	color: var(--v);
+	--mark-h: 6.4cqw;
+}
+.cover-plate.over-art.cover-layout-storybook.cover-hue-oxblood { --v: #c94a5c; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-navy { --v: #1f6fb4; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-mauve { --v: #7c3a83; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-indigo { --v: #2b4592; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-teal { --v: #127d8c; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-slate { --v: #5b4aa8; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-rust { --v: #b8322f; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-ochre { --v: #1f5f9a; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-sage { --v: #1f6f6a; }
+.cover-plate.over-art.cover-layout-storybook .cover-type .byline {
+	position: absolute;
+	top: 5.2cqw;
+	left: 6cqw;
+	right: 6cqw;
+	font-family: var(--cover-face-young);
+	font-weight: 800;
+	font-size: 3.6cqw;
+	line-height: 1;
+	letter-spacing: 0.22em;
+	color: var(--v);
+}
+.cover-plate.over-art.cover-layout-storybook .cover-type .byline::before,
+.cover-plate.over-art.cover-layout-storybook .cover-type .byline::after {
+	content: '';
+	display: inline-block;
+	width: 6cqw;
+	height: 0.35cqw;
+	margin: 0 2.2cqw;
+	vertical-align: 0.9cqw;
+	background: currentColor;
+	opacity: 0.6;
+}
+.cover-plate.over-art.cover-layout-storybook .cover-type .title {
+	position: absolute;
+	top: 11cqw;
+	left: 6cqw;
+	right: 6cqw;
+	height: 22cqw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-family: var(--cover-face-originals);
+	font-weight: 900;
+	font-size: 11.4cqw;
+	line-height: 0.98;
+	letter-spacing: -0.02em;
+}
+.cover-plate.over-art.cover-layout-storybook .cover-type.long-title .title {
+	font-size: 8.6cqw;
+}
+.cover-plate.over-art.cover-layout-storybook .cover-type .subtitle {
+	position: absolute;
+	top: 34cqw;
+	left: 7cqw;
+	right: 7cqw;
+	max-height: 8cqw;
+	overflow: hidden;
+	font-family: var(--cover-face-young);
+	font-weight: 600;
+	font-size: 3.3cqw;
+	line-height: 1.2;
+	color: #6a5236;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-storybook .cover-type .volume {
+	position: absolute;
+	top: 42.6cqw;
+	left: 44cqw;
+	width: 12cqw;
+	height: 12cqw;
+	border: 0;
+	background: #f6ecd6;
+	color: var(--v);
+	font-family: var(--cover-face-originals);
+	font-weight: 900;
+	font-size: 7cqw;
+	box-shadow:
+		0 0.8cqw 1.6cqw rgb(40 20 5 / 0.45),
+		inset 0 0 0 0.7cqw var(--v);
+}
+.cover-plate.over-art.cover-layout-storybook .cover-type .brandmark {
+	bottom: 0.4cqw;
+	color: #8a6d48;
+}
+
+/* ── riso: Anchored. Two inks overprinted on cream stock; the question is the
+   title, set huge in the second ink with the first misregistered under it, the
+   series in a first-ink tab above. The subtitle is not set: it opens with the
+   same question the title now is. */
+.cover-plate.over-art.cover-layout-riso.cover-hue-teal { --a: #ff4f8b; --b: #00828c; }
+.cover-plate.over-art.cover-layout-riso.cover-hue-navy { --a: #ff6b2c; --b: #2b4faa; }
+.cover-plate.over-art.cover-layout-riso .cover-type {
+	color: var(--b);
+	text-align: start;
+	--mark-h: 6cqw;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type .byline {
+	position: absolute;
+	top: 6cqw;
+	left: 7cqw;
+	max-width: 66cqw;
+	padding: 1.4cqw 2.4cqw 1.2cqw;
+	font-family: var(--cover-face-poster);
+	font-weight: 400;
+	font-size: 4.4cqw;
+	line-height: 1;
+	letter-spacing: 0.12em;
+	background: var(--a);
+	color: #f4ede0;
+	mix-blend-mode: multiply;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type .volume {
+	position: absolute;
+	top: 5cqw;
+	right: 7cqw;
+	width: 9cqw;
+	height: 9cqw;
+	border: 0.6cqw solid var(--b);
+	font-family: var(--cover-face-poster);
+	font-weight: 400;
+	font-size: 4.6cqw;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type .title {
+	position: absolute;
+	top: 16cqw;
+	left: 6.5cqw;
+	width: 72cqw;
+	font-family: var(--cover-face-poster);
+	font-weight: 400;
+	font-size: 20cqw;
+	line-height: 0.88;
+	text-transform: uppercase;
+	mix-blend-mode: multiply;
+	text-shadow: 1.1cqw 0.8cqw 0 color-mix(in srgb, var(--a) 70%, transparent);
+}
+.cover-plate.over-art.cover-layout-riso .cover-type.long-title .title {
+	font-size: 14cqw;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type[dir='rtl'] :is(.byline, .title) {
+	left: auto;
+	right: 7cqw;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type[dir='rtl'] .volume {
+	right: auto;
+	left: 7cqw;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type .subtitle {
+	display: none;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type .brandmark {
+	bottom: 0.6cqw;
+	left: auto;
+	right: 6cqw;
+	color: #f4ede0;
+}
+
+/* ── linocut: They Were Young. Black ink and one colour on rough paper, the
+   print in a block below; the series and its numeral in the colour, the word
+   the book is named for in a display serif above the block. A wrapping row
+   rather than fixed places, so the numeral follows the series however long a
+   language makes it. */
+.cover-plate.over-art.cover-layout-linocut.cover-hue-rust { --v: #d9472b; }
+.cover-plate.over-art.cover-layout-linocut.cover-hue-navy { --v: #2f62b0; }
+.cover-plate.over-art.cover-layout-linocut.cover-hue-indigo { --v: #6a44a8; }
+.cover-plate.over-art.cover-layout-linocut.cover-hue-ochre { --v: #c9850f; }
+.cover-plate.over-art.cover-layout-linocut .cover-type {
+	flex-flow: row wrap;
+	justify-content: center;
+	align-items: center;
+	align-content: flex-start;
+	padding: 5.6cqw 8cqw 0;
+	color: #1e1a17;
+	--mark-h: 5.4cqw;
+}
+.cover-plate.over-art.cover-layout-linocut .cover-type .byline {
+	max-width: 70cqw;
+	font-family: var(--cover-face-young);
+	font-weight: 700;
+	font-size: 3.9cqw;
+	line-height: 1.2;
+	letter-spacing: 0.24em;
+	color: var(--v);
+}
+.cover-plate.over-art.cover-layout-linocut .cover-type .volume {
+	width: 7cqw;
+	height: 7cqw;
+	margin-inline-start: 1.2cqw;
+	border: 0;
+	background: var(--v);
+	color: #efe5d0;
+	font-family: var(--cover-face-young);
+	font-weight: 700;
+	font-size: 4cqw;
+}
+.cover-plate.over-art.cover-layout-linocut .cover-type .title {
+	flex-basis: 100%;
+	margin-top: 1.2cqw;
+	font-family: var(--cover-face-revival);
+	font-weight: 700;
+	font-size: 16cqw;
+	line-height: 1.02;
+	letter-spacing: -0.02em;
+}
+.cover-plate.over-art.cover-layout-linocut .cover-type.long-title .title {
+	font-size: 11cqw;
+}
+.cover-plate.over-art.cover-layout-linocut .cover-type .subtitle {
+	flex-basis: 100%;
+	margin-top: 1.4cqw;
+	padding: 0 3cqw;
+	font-family: var(--cover-face-revival);
+	font-weight: 500;
+	font-size: 3.8cqw;
+	line-height: 1.18;
+	color: #4a3f33;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-linocut .cover-type .brandmark {
+	bottom: 0.6cqw;
+	color: #6a5a48;
+}
+
+/* ── fantasy: The Lamplighters of Gloamhaven. A painted town where the
+   lamplight lights the fog; the series lettered across the top as a novel's
+   is with the author under it, then the title in glowing inscriptional
+   capitals and the book's number between two rules, all above the picture's
+   subject (the author once stood lower, and landed on The Black Stair's
+   moon). Morning Comes (`slate`) is the one book
+   in daylight, so its ink is dark. */
+.cover-plate.over-art.cover-layout-fantasy .cover-type {
+	align-items: center;
+	padding: 5cqw 5cqw 0;
+	color: var(--v);
+	--accent: #ffcf87;
+	--glow: 0 0.4cqw 2cqw rgb(0 0 0 / 0.6), 0 0 6cqw rgb(255 180 80 / 0.35);
+	--mark-h: 6.4cqw;
+}
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-ochre { --v: #ffe7b5; }
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-mauve { --v: #f6e3ff; }
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-teal { --v: #e6f6ff; }
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-rust { --v: #ffe0c8; }
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-sage { --v: #fff1d6; }
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-slate .cover-type {
+	--v: #3a1e14;
+	--accent: #8a3a1a;
+	--glow: 0 0 5cqw rgb(255 240 200 / 0.9);
+}
+/* Morning Comes' foot is dark water, so its mark stays pale. */
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-slate .cover-type .brandmark {
+	color: #fff1d6;
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type .subtitle {
+	order: 1;
+	max-width: 84cqw;
+	font-family: var(--cover-face-inscriptional);
+	font-weight: 700;
+	font-size: 4.4cqw;
+	line-height: 1.25;
+	letter-spacing: 0.1em;
+	color: var(--accent);
+	text-shadow: var(--glow);
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type .title {
+	order: 3;
+	margin-top: 4cqw;
+	font-family: var(--cover-face-inscriptional);
+	font-weight: 800;
+	font-size: 10.6cqw;
+	line-height: 1.04;
+	letter-spacing: 0.01em;
+	text-shadow: var(--glow);
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type.long-title .title {
+	font-size: 8cqw;
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type .volume {
+	order: 4;
+	display: flex;
+	align-items: center;
+	gap: 2cqw;
+	width: auto;
+	height: auto;
+	margin-top: 2cqw;
+	border: 0;
+	font-family: var(--cover-face-inscriptional);
+	font-weight: 700;
+	font-size: 4.4cqw;
+	color: var(--accent);
+	text-shadow: var(--glow);
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type .volume::before,
+.cover-plate.over-art.cover-layout-fantasy .cover-type .volume::after {
+	content: '';
+	width: 7cqw;
+	height: 1px;
+	background: currentColor;
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type .byline {
+	order: 2;
+	max-width: 84cqw;
+	margin-top: 1.6cqw;
+	font-family: var(--cover-face-inscriptional);
+	font-weight: 600;
+	font-size: 3cqw;
+	letter-spacing: 0.3em;
+	color: var(--accent);
+	text-shadow: var(--glow);
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type .brandmark {
+	bottom: 1.6cqw;
+	color: var(--accent);
+}
+
+/* ── poster: Brave for God. A steamship-age travel poster in flat bands with
+   a sunburst, one destination per book: the title in condensed capitals on the
+   sky, the numeral in a ringed disc, the subtitle on a ticket at the foot. The
+   byline is not set: the series is the title. */
+.cover-plate.over-art.cover-layout-poster.cover-hue-teal { --p: #f4e3c3; --d: #173a52; }
+.cover-plate.over-art.cover-layout-poster.cover-hue-sage { --p: #f6e2b4; --d: #3b2416; }
+.cover-plate.over-art.cover-layout-poster.cover-hue-indigo { --p: #f3e6cc; --d: #26203a; }
+.cover-plate.over-art.cover-layout-poster.cover-hue-slate { --p: #f2ead2; --d: #173c44; }
+.cover-plate.over-art.cover-layout-poster .cover-type {
+	color: var(--d);
+	text-align: start;
+	--mark-h: 4.6cqw;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type .byline {
+	display: none;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type .title {
+	position: absolute;
+	top: 7cqw;
+	left: 7.5cqw;
+	right: 30cqw;
+	font-family: var(--cover-face-poster);
+	font-weight: 400;
+	font-size: 15cqw;
+	line-height: 0.92;
+	text-transform: uppercase;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type.long-title .title {
+	font-size: 11cqw;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type .volume {
+	position: absolute;
+	top: 7.5cqw;
+	right: 7.5cqw;
+	width: 17cqw;
+	height: 17cqw;
+	border: 0;
+	background: var(--d);
+	color: var(--p);
+	font-family: var(--cover-face-poster);
+	font-weight: 400;
+	font-size: 10cqw;
+	box-shadow:
+		0 0 0 1.2cqw var(--p),
+		0 0 0 1.6cqw var(--d);
+}
+.cover-plate.over-art.cover-layout-poster .cover-type[dir='rtl'] .title {
+	left: 30cqw;
+	right: 7.5cqw;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type[dir='rtl'] .volume {
+	right: auto;
+	left: 7.5cqw;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type .subtitle {
+	position: absolute;
+	bottom: 9.5cqw;
+	left: 8cqw;
+	right: 8cqw;
+	padding: 2.2cqw 3cqw;
+	border: 0.5cqw solid var(--d);
+	background: var(--p);
+	font-family: var(--cover-face-young);
+	font-weight: 700;
+	font-size: 3.3cqw;
+	line-height: 1.3;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	text-align: center;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type .brandmark {
+	bottom: 4.4cqw;
+	color: var(--p);
+}
+
+/* Anton is Latin only, and its scripts' sans faces read thin at its size,
+   so they take their bold (Noto Sans Arabic, Devanagari, JP and KR, and PT
+   Sans for Cyrillic, all ship a 700). Ethiopic's sans has only a 400, so it
+   is set a step smaller instead, and its long words are never split. */
+.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster)
+	.cover-type:is(.script-arabic, .script-devanagari, .script-cyrillic, .script-japanese, .script-korean)
+	.title {
+	font-weight: 700;
+}
+/* PT Sans is wider than Anton, and « ОТВАЖНЫЕ » ran into the poster's disc. */
+.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster) .cover-type.script-cyrillic .title {
+	font-size: 12cqw;
+}
+.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster) .cover-type.script-ethiopic .title {
+	font-size: 11cqw;
+	line-height: 1.2;
+	overflow-wrap: normal;
+}
+
+/* ── at shelf size: the title and numeral, larger; no subtitle, no mark. */
+@container (max-width: 220px) {
+	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-linocut, .cover-layout-poster) .cover-type .subtitle,
+	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster)
+		.cover-type
+		.brandmark {
+		display: none;
+	}
+	.cover-plate.over-art.cover-layout-storybook .cover-type .byline {
+		top: 4cqw;
+		font-size: 5cqw;
+		letter-spacing: 0.06em;
+	}
+	.cover-plate.over-art.cover-layout-storybook .cover-type .byline::before,
+	.cover-plate.over-art.cover-layout-storybook .cover-type .byline::after {
+		display: none;
+	}
+	.cover-plate.over-art.cover-layout-storybook .cover-type .title {
+		top: 10cqw;
+		height: 30cqw;
+		font-size: 12.6cqw;
+	}
+	.cover-plate.over-art.cover-layout-storybook .cover-type.long-title .title {
+		font-size: 10cqw;
+	}
+	.cover-plate.over-art.cover-layout-riso .cover-type .byline {
+		font-size: 6cqw;
+		letter-spacing: 0.06em;
+	}
+	.cover-plate.over-art.cover-layout-riso .cover-type .volume {
+		width: 12cqw;
+		height: 12cqw;
+		font-size: 6.4cqw;
+	}
+	.cover-plate.over-art.cover-layout-riso .cover-type .title {
+		font-size: 22cqw;
+	}
+	.cover-plate.over-art.cover-layout-linocut .cover-type .byline {
+		font-size: 5.4cqw;
+		letter-spacing: 0.06em;
+	}
+	.cover-plate.over-art.cover-layout-linocut .cover-type .volume {
+		width: 9cqw;
+		height: 9cqw;
+		font-size: 5.4cqw;
+	}
+	.cover-plate.over-art.cover-layout-linocut .cover-type .title {
+		font-size: 18cqw;
+	}
+	.cover-plate.over-art.cover-layout-fantasy .cover-type .subtitle,
+	.cover-plate.over-art.cover-layout-fantasy .cover-type .byline {
+		display: none;
+	}
+	.cover-plate.over-art.cover-layout-fantasy .cover-type .title {
+		margin-top: 10cqw;
+		font-size: 12.4cqw;
+	}
+	.cover-plate.over-art.cover-layout-fantasy .cover-type .volume {
+		font-size: 6cqw;
+	}
+	.cover-plate.over-art.cover-layout-poster .cover-type .title {
+		font-size: 17cqw;
+	}
+	/* A long title grows too, a step less: the long-title rules above carry
+	   one class more than these and would otherwise keep it small. */
+	.cover-plate.over-art.cover-layout-riso .cover-type.long-title .title {
+		font-size: 17cqw;
+	}
+	.cover-plate.over-art.cover-layout-linocut .cover-type.long-title .title {
+		font-size: 14cqw;
+	}
+	.cover-plate.over-art.cover-layout-fantasy .cover-type.long-title .title {
+		font-size: 10cqw;
+	}
+	.cover-plate.over-art.cover-layout-poster .cover-type.long-title .title {
+		font-size: 13cqw;
+	}
+}

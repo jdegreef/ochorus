@@ -297,6 +297,43 @@ NEW_TESTAMENT_IN_90_DAYS = (
     ("revelation", (3, 5, 5, 5, 4)),
 )
 
+# The New Testament in a Year, with the Gospels woven through: the Open Word
+# Bible's 27 books in an order first asked for by Canvas Church Oak Bay
+# (2026-12-01) — each Gospel opens a stretch of the year and the letters
+# follow it — one chapter a day, all 260, so five days a week fill 52 weeks
+# (a church reads it on weekdays together, `?together=<monday>&days=weekdays`,
+# and the /new-testament-in-a-year page is that link). A book and its chapter count; a
+# literal for the same reason as the two above: day N is a public contract.
+NEW_TESTAMENT_GOSPELS_WOVEN = (
+    ("gospel-of-matthew", 28),
+    ("acts-of-the-apostles", 28),
+    ("romans", 16),
+    ("1-corinthians", 16),
+    ("2-corinthians", 13),
+    ("gospel-of-mark", 16),
+    ("galatians", 6),
+    ("ephesians", 6),
+    ("philippians", 4),
+    ("colossians", 4),
+    ("gospel-of-luke", 24),
+    ("1-thessalonians", 5),
+    ("2-thessalonians", 3),
+    ("1-timothy", 6),
+    ("2-timothy", 4),
+    ("titus", 3),
+    ("philemon", 1),
+    ("gospel-of-john", 21),
+    ("hebrews", 13),
+    ("james", 5),
+    ("1-peter", 5),
+    ("2-peter", 3),
+    ("1-john", 5),
+    ("2-john", 1),
+    ("3-john", 1),
+    ("jude", 1),
+    ("revelation", 22),
+)
+
 # Curated plans that walk through SEVERAL works in order. An item is a book
 # slug (the whole book, chapter by chapter), ``chapters(slug, first, last)``
 # (a span of one book) or ``article(slug)`` (one day reading that article).
@@ -1185,6 +1222,20 @@ CURATED_PLANS = [
             for slug, per_day in NEW_TESTAMENT_IN_90_DAYS
             for item in readings(slug, per_day, 2)
         ],
+    ),
+    (
+        "new-testament-gospels-woven",
+        "The New Testament in a Year, the Gospels Woven Through",
+        "The whole New Testament in the Open Word Bible, one chapter a day: all "
+        "260 chapters, so five days a week fill a year and leave the weekend to "
+        "catch up. Rather than reading the four Gospels first, each one opens a "
+        "stretch of the year and the letters follow it: Matthew, then Acts to 2 "
+        "Corinthians; Mark, then Galatians to Colossians; Luke, then 1 "
+        "Thessalonians to Philemon; John, then Hebrews to Revelation. About "
+        "five minutes a day, and the life of Jesus is never more than a few "
+        "months away.",
+        # first=2: an Open Word Bible edition's chapter 1 is its introduction.
+        [chapters(slug, 2, n + 1) for slug, n in NEW_TESTAMENT_GOSPELS_WOVEN],
     ),
     # Scripture with the classics: a Romans chapter of the Open Word Bible,
     # then (most days after) the chapter of Luther's teaching that grew from
