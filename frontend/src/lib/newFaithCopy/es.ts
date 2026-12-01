@@ -67,6 +67,54 @@ const copy: NewFaithCopy = {
 		tomorrow: ['Mañana', 'Vuelve para el día 2. Una lectura breve basta.'],
 		sunday: ['El domingo', 'Ve a la iglesia. Pregunta a quien te envió adónde va.']
 	},
+	hardDay: {
+		button: '¿Un día difícil?',
+		heading: '¿Qué te pasa?',
+		chips: {
+			again: 'He vuelto a fallar',
+			doubt: 'Tengo dudas',
+			nothing: 'No siento nada',
+			far: 'Siento a Dios lejos'
+		},
+		readNext: 'Para leer',
+		close: 'Cerrar'
+	},
+	newLife: {
+		ask: '¿Cuándo creíste?',
+		askNote: 'Si sabes el día, añádelo y contaremos los días contigo. Se queda en este teléfono.',
+		dateLabel: 'El día que creíste',
+		set: 'Guardar el día',
+		change: 'Cambiar la fecha',
+		clear: 'Quitar la fecha',
+		day: 'Día %n% de tu nueva vida',
+		dayShort: 'Día %n%',
+		since: 'Creíste el %d%.',
+		trackLabel: 'Hitos',
+		milestones: {
+			week: 'Una semana con Jesús',
+			month: 'Un mes con Jesús',
+			hundred: 'Cien días con Jesús',
+			year: 'Un año con Jesús'
+		},
+		milestoneBody: 'Has leído, has orado y has seguido adelante. Así crece todo cristiano.',
+		save: 'Guardar la tarjeta',
+		send: 'Enviar a %name%',
+		sendMessage: 'Hoy es el día %n% de mi nueva vida con Jesús. Gracias por enviarme esa página.',
+		later: 'Ahora no'
+	},
+	sender: {
+		heading: 'Añade tu nombre y una nota',
+		body: 'Verá tus palabras arriba de la página cuando abra tu enlace.',
+		name: 'Tu nombre',
+		note: 'Una nota breve (opcional)',
+		linkLabel: 'Tu enlace',
+		copy: 'Copiar mi enlace',
+		copied: 'Enlace copiado',
+		banner: '%name% te envió esta página'
+	},
+	baptism:
+		'Pregunta en tu iglesia sobre el bautismo. Es la forma en que los cristianos siempre han dicho, delante de otros, que pertenecen a Jesús.',
+	teens: '¿Eres adolescente? Hay un plan escrito para ti.',
 	startPlan: 'Empieza el día 1 esta noche',
 	planMeta: 'Nuevo en la fe: una lectura breve al día durante %n% días.',
 	firstBookEyebrow: 'Tu primer libro',
