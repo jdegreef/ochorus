@@ -354,8 +354,11 @@ class Command(BaseCommand):
             "source_url": "",
             "series": series_row,
             "series_position": volume,
-            "cover_title": "They Were Young",
             **VOLUMES[volume],
+            # The cover sets the volume's own name under the series.
+            **covers.volume_cover_fields(
+                SERIES, VOLUMES[volume]["title"], VOLUMES[volume].get("subtitle", ""), "They Were Young"
+            ),
         }
         book, created = Book.objects.update_or_create(
             slug=slug,
