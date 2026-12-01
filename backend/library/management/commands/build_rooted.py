@@ -1179,6 +1179,11 @@ class Command(BaseCommand):
             "series_position": volume,
             "cover_title": COVER_TITLE[series],
             **meta,
+            # Anchored's covers set the volume's own name under the series
+            # (`covers.VOLUME_NAME_SERIES`); the rest keep the series title.
+            **covers.volume_cover_fields(
+                series, str(meta["title"]), str(meta.get("subtitle", "")), COVER_TITLE[series]
+            ),
         }
         book, created = Book.objects.update_or_create(
             slug=slug,

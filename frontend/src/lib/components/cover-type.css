@@ -2117,8 +2117,10 @@
 
 /* ── fantasy: The Lamplighters of Gloamhaven. A painted town where the
    lamplight lights the fog; the series lettered across the top as a novel's
-   is, the title in glowing inscriptional capitals, the book's number between
-   two rules and the author under it, all above the picture's subject. Morning Comes (`slate`) is the one book
+   is with the author under it, then the title in glowing inscriptional
+   capitals and the book's number between two rules, all above the picture's
+   subject (the author once stood lower, and landed on The Black Stair's
+   moon). Morning Comes (`slate`) is the one book
    in daylight, so its ink is dark. */
 .cover-plate.over-art.cover-layout-fantasy .cover-type {
 	align-items: center;
@@ -2138,6 +2140,10 @@
 	--accent: #8a3a1a;
 	--glow: 0 0 5cqw rgb(255 240 200 / 0.9);
 }
+/* Morning Comes' foot is dark water, so its mark stays pale. */
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-slate .cover-type .brandmark {
+	color: #fff1d6;
+}
 .cover-plate.over-art.cover-layout-fantasy .cover-type .subtitle {
 	order: 1;
 	max-width: 84cqw;
@@ -2151,8 +2157,8 @@
 	text-wrap: balance;
 }
 .cover-plate.over-art.cover-layout-fantasy .cover-type .title {
-	order: 2;
-	margin-top: 7cqw;
+	order: 3;
+	margin-top: 4cqw;
 	font-family: var(--cover-face-inscriptional);
 	font-weight: 800;
 	font-size: 10.6cqw;
@@ -2164,13 +2170,13 @@
 	font-size: 8cqw;
 }
 .cover-plate.over-art.cover-layout-fantasy .cover-type .volume {
-	order: 3;
+	order: 4;
 	display: flex;
 	align-items: center;
 	gap: 2cqw;
 	width: auto;
 	height: auto;
-	margin-top: 3cqw;
+	margin-top: 2cqw;
 	border: 0;
 	font-family: var(--cover-face-inscriptional);
 	font-weight: 700;
@@ -2186,9 +2192,9 @@
 	background: currentColor;
 }
 .cover-plate.over-art.cover-layout-fantasy .cover-type .byline {
-	order: 4;
+	order: 2;
 	max-width: 84cqw;
-	margin-top: 2.4cqw;
+	margin-top: 1.6cqw;
 	font-family: var(--cover-face-inscriptional);
 	font-weight: 600;
 	font-size: 3cqw;
@@ -2359,5 +2365,19 @@
 	}
 	.cover-plate.over-art.cover-layout-poster .cover-type .title {
 		font-size: 17cqw;
+	}
+	/* A long title grows too, a step less: the long-title rules above carry
+	   one class more than these and would otherwise keep it small. */
+	.cover-plate.over-art.cover-layout-riso .cover-type.long-title .title {
+		font-size: 17cqw;
+	}
+	.cover-plate.over-art.cover-layout-linocut .cover-type.long-title .title {
+		font-size: 14cqw;
+	}
+	.cover-plate.over-art.cover-layout-fantasy .cover-type.long-title .title {
+		font-size: 10cqw;
+	}
+	.cover-plate.over-art.cover-layout-poster .cover-type.long-title .title {
+		font-size: 13cqw;
 	}
 }
