@@ -8,6 +8,7 @@
  * Russian reader's Christmas Eve is 6 January, their Easter week the Orthodox
  * one. Pure date arithmetic on the reader's local day and hour.
  */
+import { verseLoader, type VerseFile, type VerseText } from './verseFiles';
 import { localDayNumber } from './dailyArticles';
 import {
 	christmasDay,
@@ -135,22 +136,10 @@ export function holyDayTitleKey(d: HolyDay, t: Tradition = 'western'): string {
 /** The quiet days: the hero lays down its ornaments and its colour. */
 export const isQuietDay = (d: HolyDay | null) => d === 'goodFriday' || d === 'holySaturday';
 
-export interface FeastVerseText {
-	book: string;
-	passage: string;
-	text: string;
-}
-type VerseFile = { bible: string } & Record<FeastVerse, FeastVerseText>;
-
-const FILES = import.meta.glob<VerseFile>('./feast-verses/*.json', { import: 'default' });
+export type FeastVerseText = VerseText;
 
 /** The verse in `lang`'s Bible, or null (a locale with no file, a failed load). */
-export async function feastVerse(lang: string, key: FeastVerse): Promise<FeastVerseText | null> {
-	const load = FILES[`./feast-verses/${lang}.json`];
-	if (!load) return null;
-	try {
-		return (await load())[key] ?? null;
-	} catch {
-		return null;
-	}
-}
+export const feastVerse = verseLoader<FeastVerse>(
+	import.meta.glob<VerseFile<FeastVerse>>('./feast-verses/*.json', { import: 'default' }),
+	'./feast-verses'
+);

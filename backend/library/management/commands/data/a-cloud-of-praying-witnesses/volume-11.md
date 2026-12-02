@@ -1026,7 +1026,7 @@ Notice what his last prayer held together. He longed to be with Christ. But he d
 
 ### Golden bowls
 
-This series takes its name from a vision. In Volume 3 (chapter 20) we stood with the apostle John, an old prisoner on the island of Patmos, as heaven's door opened before him. He saw the Lamb who had been slaughtered, and around Him the elders bowing low. "Every one of them had a harp, and they held gold bowls full of incense, which are the prayers of God's holy people" (Revelation 5:8). Later he saw an angel at the golden altar, and "the smoke of the incense rose with the prayers of God's holy people from the angel's hand before God" (Revelation 8:4).
+This book takes its name from a vision. In Volume 3 (chapter 20) we stood with the apostle John, an old prisoner on the island of Patmos, as heaven's door opened before him. He saw the Lamb who had been slaughtered, and around Him the elders bowing low. "Every one of them had a harp, and they held gold bowls full of incense, which are the prayers of God's holy people" (Revelation 5:8). Later he saw an angel at the golden altar, and "the smoke of the incense rose with the prayers of God's holy people from the angel's hand before God" (Revelation 8:4).
 
 Think of a bowl. A bowl is made to hold things and keep them. It is filled little by little. And when John looked, the bowls were already full.
 

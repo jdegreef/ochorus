@@ -1069,6 +1069,18 @@ class LocalizedAuthorBioTests(TestCase):
         self.assertEqual(row["author"]["name"], self.author.name)
         self.assertNotIn("bio", row["author"])
 
+    def test_sermon_outline_is_slim(self):
+        # The shelf's Sermon of the day band reads only the outline of the day's
+        # sermon, never its body.
+        Sermon.objects.filter(slug="a-sermon").update(main_points=["One", "Two"])
+        res = self.client.get("/api/library/sermons/a-sermon/?language=lg&fields=outline")
+        self.assertEqual(res.status_code, 200)
+        self.assertEqual(res.data, {"slug": "a-sermon", "main_points": ["One", "Two"]})
+        self.assertEqual(
+            self.client.get("/api/library/sermons/nope/?language=lg&fields=outline").status_code,
+            404,
+        )
+
     def test_english_is_unaffected(self):
         res = self.client.get("/api/library/books/tomorrows/?language=en")
         self.assertEqual(res.data["author"]["bio"], "An itinerant pastor.")

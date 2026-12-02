@@ -7,9 +7,11 @@ Books are addressed by their canonical ``slug`` plus a ``language`` query param
 import hashlib
 import logging
 import re
+from concurrent.futures import ThreadPoolExecutor
 
 from django.conf import settings
 from django.core.cache import cache
+from django.db import connection, connections
 from django.db.models import Count, F, Prefetch, Q, Sum
 from django.http import Http404, HttpResponse, HttpResponseNotModified
 from django.shortcuts import get_object_or_404
@@ -95,6 +97,7 @@ from .serializers import (
     SeriesBookSerializer,
     SermonDetailSerializer,
     SermonListSerializer,
+    SermonOutlineSerializer,
     SermonPickSerializer,
     TopicDetailSerializer,
     TopicListSerializer,
@@ -598,9 +601,22 @@ class SermonListView(PublicContentCacheMixin, generics.ListAPIView):
 class SermonDetailView(PublicContentCacheMixin, generics.RetrieveAPIView):
     serializer_class = SermonDetailSerializer
 
+    def _outline_only(self) -> bool:
+        """``?fields=outline``: the slug and main points, for the shelf's
+        Sermon of the day band (SermonOutlineSerializer)."""
+        return self.request.query_params.get("fields") == "outline"
+
+    def get_serializer_class(self):
+        return SermonOutlineSerializer if self._outline_only() else SermonDetailSerializer
+
     def get_object(self):
+        qs = (
+            Sermon.objects.only("slug", "main_points")
+            if self._outline_only()
+            else Sermon.objects.select_related("author")
+        )
         return get_object_or_404(
-            Sermon.objects.select_related("author"),
+            qs,
             slug=self.kwargs["slug"],
             language=_language(self.request),
             is_published=True,
@@ -1811,6 +1827,39 @@ class _SearchThrottle(ScopedCacheThrottle):
     scope = "search"
 
 
+def _side_by_side(first, second):
+    """``(first(), second())``, the two run at once when that is safe.
+
+    Both halves of a merged search are a string of short queries, and each
+    query's cost is mostly the round trip to the database: run one after the
+    other, a cold "mercy" took about 1.3 s where either half alone was a few
+    hundred ms (site review, 2 Dec 2026). ``second`` runs on a helper thread,
+    which Django gives its own connection; that connection is closed when it
+    finishes, so a pool of idle helper connections can't pile up.
+    """
+    if not settings.SEARCH_PARALLEL or connection.vendor != "postgresql":
+        return first(), second()
+
+    def own_connection():
+        try:
+            return second()
+        finally:
+            connections.close_all()
+
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        later = pool.submit(own_connection)
+        return first(), later.result()
+
+
+def _merged_with_counts(q: str, language: str, scope):
+    """The merged search's list, then its per-type counts and caps."""
+    results, (counts, capped) = _side_by_side(
+        lambda: search_library(q, language, scope),
+        lambda: count_by_type(q, language, scope),
+    )
+    return results, counts, capped
+
+
 class SearchView(APIView):
     """Ranked full-text search across published chapters and sermons.
 
@@ -1875,10 +1924,7 @@ class SearchView(APIView):
         # popular-searches report counts readers, not computations.
         results, counts, capped = memoized(
             "merged",
-            lambda: (
-                search_library(searched, language, scope),
-                *count_by_type(searched, language, scope),
-            ),
+            lambda: _merged_with_counts(searched, language, scope),
             searched,
             language,
             scope,
@@ -2582,10 +2628,15 @@ class QuoteFeaturedView(APIView):
     consecutive days rotate writers. Within a writer the order is the quote
     slug's — an author + content hash, so stable across deploys yet unrelated
     to reading order. Reviewed only, as every quote view.
+
+    ``?kind=sermon`` keeps only quotations from sermons: the Sermons shelf
+    hangs one between its rows on each page of its list.
     """
 
     def get(self, request):
         rows = _short_quotes().order_by("author__name", "slug")
+        if request.query_params.get("kind") == "sermon":
+            rows = rows.filter(sermon__isnull=False)
         by_author: dict[int, list] = {}
         for q in rows:
             picks = by_author.setdefault(q.author_id, [])
@@ -2814,10 +2865,45 @@ class ScripturePagesView(APIView):
     Not a reader-facing endpoint.
     """
 
+    #: Most-cited verse pages per book the /scripture/ hub lists — the
+    #: reader's ``scriptureIndex.TOP_VERSES_PER_BOOK``.
+    HUB_VERSES_PER_BOOK = 5
+
     def get(self, request):
         from .scripture_graph import current_pages
 
-        return Response(current_pages())
+        pages = current_pages()
+        if request.query_params.get("hub"):
+            return Response(self._hub(pages))
+        return Response(pages)
+
+    @classmethod
+    def _hub(cls, pages: list[dict]) -> dict:
+        """What the /scripture/ hub draws, and nothing else.
+
+        The hub is prerendered, and the whole page list rode inside its HTML as
+        the load's inlined response: 5,469 entries, 866 KB of a 1.1 MB page
+        (site review, 2 Dec 2026). It shows every chapter page but only each
+        book's few most-cited verses, plus how many verse pages there are; so
+        that is what this sends, without the sitemap's ``updated_at``. Ordered
+        as the reader orders them, so the cut keeps the verses it would show.
+        """
+        keep = ("book", "book_title", "book_order", "chapter", "verse", "citing_count")
+        chapters, verses = [], {}
+        for p in pages:
+            row = {k: p[k] for k in keep}
+            if p["verse"] is None:
+                chapters.append(row)
+            else:
+                verses.setdefault(p["book"], []).append(row)
+        top = []
+        for rows in verses.values():
+            rows.sort(key=lambda r: (-r["citing_count"], r["chapter"], r["verse"]))
+            top += rows[: cls.HUB_VERSES_PER_BOOK]
+        return {
+            "pages": chapters + top,
+            "verse_count": sum(len(rows) for rows in verses.values()),
+        }
 
 
 class BibleLinksView(APIView):
