@@ -8,12 +8,19 @@
 
 import {
 	CARD_SERIF,
+	GOLD,
+	INK,
+	MUTED,
+	SIZE,
 	cardScript,
+	drawFooter,
 	drawMark,
+	drawPaper,
 	ensureFonts,
 	fitQuote,
 	quoteStyle,
 	shareCardImage,
+	wrapLines,
 	type CardShareResult
 } from './quoteCard';
 
@@ -126,4 +133,75 @@ export async function shareWallpaper(wp: Wallpaper): Promise<CardShareResult> {
 	const blob = await renderWallpaper(wp);
 	const slug = wp.reference.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 	return shareCardImage(blob, `ochorus-${slug}.png`, `${wp.text} (${wp.reference})`);
+}
+
+export interface MilestoneCard {
+	/** "Day 7". */
+	eyebrow: string;
+	/** "One week with Jesus". */
+	title: string;
+	body: string;
+	/** A verse to close on, where the page quotes one. */
+	verse?: { text: string; ref: string };
+	language?: string;
+}
+
+/** Draw a milestone as a square paper card, the quote card's family: a
+ *  double gold rule, the day, the title, a line, and a verse to close. */
+export async function renderMilestone(m: MilestoneCard): Promise<Blob> {
+	const script = cardScript(m.language ?? 'en');
+	await ensureFonts(script, [m.eyebrow, m.title, m.body, m.verse?.text ?? ''].join(' '));
+	const canvas = document.createElement('canvas');
+	canvas.width = SIZE;
+	canvas.height = SIZE;
+	const ctx = canvas.getContext('2d');
+	if (!ctx) throw new Error('canvas 2d unavailable');
+	drawPaper(ctx);
+	ctx.strokeStyle = GOLD;
+	ctx.lineWidth = 3;
+	ctx.strokeRect(78, 78, SIZE - 156, SIZE - 156);
+
+	const margin = 140;
+	const width = SIZE - margin * 2;
+	ctx.textAlign = 'center';
+	ctx.textBaseline = 'alphabetic';
+	ctx.fillStyle = GOLD;
+	ctx.font = `700 34px ${CARD_SERIF}`;
+	ctx.fillText(m.eyebrow.toUpperCase(), SIZE / 2, 230);
+
+	ctx.fillStyle = INK;
+	ctx.font = `600 76px ${CARD_SERIF}`;
+	let y = 330;
+	for (const line of wrapLines(ctx, m.title, width)) {
+		ctx.fillText(line, SIZE / 2, y);
+		y += 88;
+	}
+	ctx.fillStyle = MUTED;
+	ctx.font = `400 36px ${CARD_SERIF}`;
+	y += 10;
+	for (const line of wrapLines(ctx, m.body, width)) {
+		ctx.fillText(line, SIZE / 2, y);
+		y += 50;
+	}
+	if (m.verse) {
+		const room = 900 - y - 40;
+		const fit = fitQuote(ctx, `“${m.verse.text}”`, width, room - 50, quoteStyle(script), 38, 26);
+		ctx.fillStyle = INK;
+		ctx.font = `${quoteStyle(script)} ${fit.fontSize}px ${CARD_SERIF}`;
+		y += 40;
+		for (const line of fit.lines) {
+			y += fit.lineHeight;
+			ctx.fillText(line, SIZE / 2, y);
+		}
+		ctx.fillStyle = GOLD;
+		ctx.font = `600 28px ${CARD_SERIF}`;
+		ctx.fillText(m.verse.ref, SIZE / 2, y + 48);
+	}
+	ctx.textAlign = 'left';
+	drawFooter(ctx, margin, 'ochorus.com');
+	return toBlob(canvas);
+}
+
+export async function shareMilestone(m: MilestoneCard, text: string): Promise<CardShareResult> {
+	return shareCardImage(await renderMilestone(m), 'ochorus-milestone.png', text);
 }

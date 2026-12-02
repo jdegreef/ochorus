@@ -74,6 +74,56 @@ const copy: NewFaithCopy = {
 			'Allez à l’église. Demandez à la personne qui vous a envoyé cette page où elle va.'
 		]
 	},
+	hardDay: {
+		button: 'Une journée difficile ?',
+		heading: 'Que se passe-t-il ?',
+		chips: {
+			again: 'J’ai encore échoué',
+			doubt: 'J’ai des doutes',
+			nothing: 'Je ne ressens rien',
+			far: 'Dieu me semble loin'
+		},
+		readNext: 'À lire',
+		close: 'Fermer'
+	},
+	newLife: {
+		ask: 'Quand avez-vous cru ?',
+		askNote:
+			'Si vous connaissez le jour, ajoutez-le : nous compterons les jours avec vous. Il reste sur ce téléphone.',
+		dateLabel: 'Le jour où vous avez cru',
+		set: 'Enregistrer le jour',
+		change: 'Changer la date',
+		clear: 'Retirer la date',
+		day: 'Jour %n% de votre vie nouvelle',
+		dayShort: 'Jour %n%',
+		since: 'Vous avez cru le %d%.',
+		trackLabel: 'Étapes',
+		milestones: {
+			week: 'Une semaine avec Jésus',
+			month: 'Un mois avec Jésus',
+			hundred: 'Cent jours avec Jésus',
+			year: 'Un an avec Jésus'
+		},
+		milestoneBody: 'Vous avez lu, prié et persévéré. C’est ainsi que tout chrétien grandit.',
+		save: 'Enregistrer la carte',
+		send: 'Envoyer à %name%',
+		sendMessage:
+			'Aujourd’hui, c’est le jour %n% de ma vie nouvelle avec Jésus. Merci de m’avoir envoyé cette page.',
+		later: 'Pas maintenant'
+	},
+	sender: {
+		heading: 'Ajoutez votre nom et un mot',
+		body: 'Vos mots s’afficheront en haut de la page quand la personne ouvrira votre lien.',
+		name: 'Votre nom',
+		note: 'Un petit mot (facultatif)',
+		linkLabel: 'Votre lien',
+		copy: 'Copier mon lien',
+		copied: 'Lien copié',
+		banner: '%name% vous a envoyé cette page'
+	},
+	baptism:
+		'Parlez du baptême à votre Église. C’est ainsi que les chrétiens ont toujours dit, devant les autres, qu’ils appartiennent à Jésus.',
+	teens: 'Vous êtes ado ? Un plan a été écrit pour vous.',
 	startPlan: 'Commencer le jour 1 ce soir',
 	planMeta: 'Nouveau dans la foi : une courte lecture par jour pendant %n% jours.',
 	firstBookEyebrow: 'Votre premier livre',

@@ -67,6 +67,54 @@ const copy: NewFaithCopy = {
 		tomorrow: ['내일', '2일차를 위해 다시 오세요. 짧은 읽기 하나면 충분합니다.'],
 		sunday: ['주일', '교회에 가세요. 이 페이지를 보내 준 사람에게 어느 교회에 다니는지 물어보세요.']
 	},
+	hardDay: {
+		button: '힘든 하루인가요?',
+		heading: '무슨 일이 있나요?',
+		chips: {
+			again: '또 실수했어요',
+			doubt: '의심이 들어요',
+			nothing: '아무것도 느껴지지 않아요',
+			far: '하나님이 멀게 느껴져요'
+		},
+		readNext: '이어서 읽기',
+		close: '닫기'
+	},
+	newLife: {
+		ask: '언제 믿게 되었나요?',
+		askNote: '그날을 안다면 적어 주세요. 함께 날을 세어 드릴게요. 이 휴대폰에만 저장됩니다.',
+		dateLabel: '믿게 된 날',
+		set: '날짜 저장',
+		change: '날짜 바꾸기',
+		clear: '날짜 지우기',
+		day: '새 삶의 %n%일째',
+		dayShort: '%n%일째',
+		since: '%d%에 믿게 되었어요.',
+		trackLabel: '이정표',
+		milestones: {
+			week: '예수님과 함께한 일주일',
+			month: '예수님과 함께한 한 달',
+			hundred: '예수님과 함께한 백 일',
+			year: '예수님과 함께한 일 년'
+		},
+		milestoneBody: '읽고, 기도하고, 꾸준히 걸어왔어요. 모든 그리스도인은 이렇게 자랍니다.',
+		save: '카드 저장',
+		send: '%name%에게 보내기',
+		sendMessage: '오늘은 예수님과 함께하는 새 삶의 %n%일째예요. 그 페이지를 보내 줘서 고마워요.',
+		later: '나중에'
+	},
+	sender: {
+		heading: '이름과 짧은 메모 남기기',
+		body: '상대가 링크를 열면 페이지 맨 위에 당신의 말이 보입니다.',
+		name: '이름',
+		note: '짧은 메모 (선택)',
+		linkLabel: '내 링크',
+		copy: '내 링크 복사',
+		copied: '링크를 복사했어요',
+		banner: '%name% 님이 이 페이지를 보냈어요'
+	},
+	baptism:
+		'교회에 세례에 대해 물어보세요. 그리스도인들은 언제나 이렇게 다른 사람들 앞에서 자신이 예수님께 속했음을 고백해 왔습니다.',
+	teens: '십대인가요? 당신을 위해 쓴 계획이 있어요.',
 	startPlan: '오늘 밤 1일째 시작하기',
 	planMeta: '새로 믿는 이들을 위하여: %n%일 동안 하루 한 편의 짧은 읽기.',
 	firstBookEyebrow: '당신의 첫 책',

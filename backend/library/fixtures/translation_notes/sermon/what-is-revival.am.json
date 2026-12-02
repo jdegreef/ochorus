@@ -4,6 +4,9 @@
     "language": "am",
     "job_issue": 8254,
     "pull_request": null,
+    "note": [
+        "Re-quoted 2026-12-01 to the Open Word Bible (OWB), Amharic, Balanced edition (CC0; library/data/bible/owb-am-b.json.gz, read offline as owb-am), per the founder decision of 2026-11-18 (Amharic quotes OWB everywhere). This supersedes what the notes below say about the 1962 UBS Bible and about wording borrowed from other Amharic works: every `mined` row is now a verbatim OWB span in its block (exact OWB pieces may be joined with '…'); `self_rendered` rows are allusions and paraphrases left as the translator's prose."
+    ],
     "references": [
         {
             "reference": "Job 40:4",
@@ -12,13 +15,14 @@
         },
         {
             "reference": "Isaiah 6:5",
-            "status": "self_rendered",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 8
         },
         {
             "reference": "Luke 18:13",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 11
         },
         {
@@ -33,7 +37,8 @@
         },
         {
             "reference": "John 3:16",
-            "status": "self_rendered",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 14
         },
         {
@@ -59,12 +64,13 @@
         {
             "reference": "Acts 2:12",
             "status": "self_rendered",
+            "why": "the townspeople's question doubled in the preacher's own words ('What is this? What is it?')",
             "block_index": 31
         },
         {
             "reference": "Acts 2:2",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 32
         }
     ]
