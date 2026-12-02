@@ -584,7 +584,7 @@
 						names={chipOf}
 						readIn={(g) => readIn(g.days)}
 						dateOf={(g) => {
-							const on = dateOf.get(g.first);
+							const on = dated ? dateOf.get(g.first) : undefined;
 							return on ? dateFmt.short.format(on) : '';
 						}}
 						{hue}
@@ -820,7 +820,7 @@
 					<!-- Keyed on the plan: its choices are seeded per plan, so moving to
 					     another plan re-seeds rather than carrying these over. -->
 					{#key plan.slug}
-						<PlanCalendar {plan} {today} {started} {doneSet} {sections} {dayHref} {dayTitle} {group} />
+						<PlanCalendar {plan} {today} {started} {doneSet} {sections} {dayHref} {dayTitle} {group} joined={!!planTogether.get(plan.slug)} />
 					{/key}
 				{:else}
 					<!-- One chip per book, pinned while the list scrolls: a jump to (and
@@ -832,7 +832,7 @@
 						     not 27 chips in a row. Same jumps as the chips. -->
 						<nav class="plan-movements" aria-label={t('nav.books')} style:--plan-hue={hue}>
 							{#each movements as m (m.lead.key)}
-								{@const from = dateOf.get(m.first)}
+								{@const from = dated ? dateOf.get(m.first) : undefined}
 								{@const sealed = allRead(m.groups.flatMap((g) => g.days))}
 								<div class="movement" class:sealed>
 									<p class="flex items-center gap-2 text-small font-semibold text-text" dir="auto">
@@ -980,6 +980,25 @@
 
 	<!-- A run of days, in weeks when it is longer than one. The week holding the
 	     next reading opens; in a run that doesn't hold it, the first week does. -->
+	{#snippet weekVerse(days: PlanDay[])}
+		{@const v = verseIn(days)}
+		{#if v}
+			<!-- The week's verse, from one of its own readings. -->
+			<p class="week-verse" lang={contentLang(plan.language)} dir="auto">
+				<span class="font-display text-text">{v.text}</span>
+				<span class="tag verse-chip ms-1 align-middle">{v.reference}</span>
+				<button
+					type="button"
+					class="btn btn-ghost btn-sm ms-1 align-middle"
+					disabled={sharing}
+					onclick={() => shareWeekVerse(v)}
+				>
+					<Icon name="share" size={14} />{t('plans.lockScreen')}
+				</button>
+			</p>
+		{/if}
+	{/snippet}
+
 	{#snippet weekList(days: PlanDay[], hasNext: boolean)}
 		{@const weeks = weeksOf(days, READS_PER_WEEK[rule])}
 		{#if weeks.length > 1}
@@ -1011,26 +1030,13 @@
 						</span>
 						<Icon name="chevron-right" size={16} class="chevron" mirror={false} />
 					</summary>
-					{#if verseIn(w)}
-						{@const v = verseIn(w)!}
-						<!-- The week's verse, from one of its own readings. -->
-						<p class="week-verse" lang={contentLang(plan.language)} dir="auto">
-							<span class="font-display text-text">{v.text}</span>
-							<span class="tag verse-chip ms-1 align-middle">{v.reference}</span>
-							<button
-								type="button"
-								class="btn btn-ghost btn-sm ms-1 align-middle"
-								disabled={sharing}
-								onclick={() => shareWeekVerse(v)}
-							>
-								<Icon name="share" size={14} />{t('plans.lockScreen')}
-							</button>
-						</p>
-					{/if}
+					{@render weekVerse(w)}
 					{@render dayRows(w)}
 				</details>
 			{/each}
 		{:else}
+			<!-- A book read inside one week still has that week's verse. -->
+			{@render weekVerse(days)}
 			{@render dayRows(days)}
 		{/if}
 	{/snippet}

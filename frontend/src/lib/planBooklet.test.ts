@@ -3,6 +3,7 @@ import {
 	bookletPages,
 	bookletWeeks,
 	bookmarkWeeks,
+	dayLabeller,
 	weekLine,
 	imposeBooklet,
 	introBlocks,
@@ -100,5 +101,22 @@ describe('bookmarkWeeks', () => {
 	it('deals evenly otherwise, and a short plan fills fewer', () => {
 		expect(bookmarkWeeks(weeks).map((b) => b.length)).toEqual([13, 13, 13, 13]);
 		expect(bookmarkWeeks(weeks.slice(0, 2)).length).toBe(2);
+	});
+});
+
+describe('dayLabeller', () => {
+	it('names the book beside a title several books share, and leaves a Bible chapter alone', () => {
+		const days = [
+			{ book_title: 'Humility', chapter_title: 'Chapter 1' },
+			{ book_title: 'Abide in Christ', chapter_title: 'Chapter 1' },
+			{ book_title: 'The Gospel of Matthew', chapter_title: 'Matthew 5' },
+			{ book_title: 'An Article', chapter_title: '' }
+		];
+		expect(days.map(dayLabeller(days))).toEqual([
+			'Humility · Chapter 1',
+			'Abide in Christ · Chapter 1',
+			'Matthew 5',
+			'An Article'
+		]);
 	});
 });

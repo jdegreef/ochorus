@@ -3060,7 +3060,7 @@ class PlanDetailSerializer(PlanListSerializer):
         }
         out = []
         for slug, reference in picks:
-            found = key_verse(slug, reference, obj.language)
+            found = key_verse(slug, reference, obj.language, anchor=False)
             # English chapter n is the reader's chapter n + 1 (the introduction).
             day = found and day_of.get((slug, found["chapter"] + 1))
             if found and day and found.get("text"):

@@ -246,3 +246,25 @@ export function bookmarkWeeks(weeks: BookletWeek[], cuts: number[] = []): Bookle
 	const per = Math.ceil(weeks.length / 4);
 	return [0, 1, 2, 3].map((i) => weeks.slice(i * per, (i + 1) * per)).filter((b) => b.length);
 }
+
+/** A chapter title without its number: "Matthew" of "Matthew 5". */
+export const titleStem = (title: string): string | null => /^(.*\S)\s+\d+$/.exec(title)?.[1] ?? null;
+
+/**
+ * How each day of a plan is named on paper: its chapter title, with its book
+ * beside it when the title names none. A stem more than one book shares
+ * ("Chapter" of "Chapter 5") names no book; a Bible chapter's stem is its own
+ * book's ("1 Corinthians"), so it stands alone.
+ */
+export function dayLabeller<D extends { book_title: string; chapter_title: string }>(days: D[]): (d: D) => string {
+	const books = new Map<string, Set<string>>();
+	for (const d of days) {
+		const s = titleStem(d.chapter_title);
+		if (s) books.set(s, (books.get(s) ?? new Set()).add(d.book_title));
+	}
+	return (d) => {
+		if (!d.chapter_title) return d.book_title;
+		const s = titleStem(d.chapter_title);
+		return s && (books.get(s)?.size ?? 0) > 1 ? `${d.book_title} · ${d.chapter_title}` : d.chapter_title;
+	};
+}

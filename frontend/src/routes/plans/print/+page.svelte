@@ -6,7 +6,7 @@
 	import { getLang } from '$lib/lang.svelte';
 	import { localizeHref } from '$lib/href';
 	import { SITE_URL } from '$lib/config';
-	import { getPlan, type PlanDetail, type PlanDay } from '$lib/library-public';
+	import { getPlan, type PlanDetail } from '$lib/library-public';
 	import { groupPlanDays } from '$lib/planGroups';
 	import { planMovements } from '$lib/planMovements';
 	import {
@@ -22,7 +22,9 @@
 		bookletWeeks,
 		bookmarkWeeks,
 		imposeBooklet,
+		dayLabeller,
 		introBlocks,
+		titleStem,
 		weekLine,
 		type BookletPage,
 		type BookletWeek,
@@ -122,23 +124,14 @@
 	 *  group link without its query, which only the scan needs. */
 	const shownLink = $derived((own || planUrl).replace(/^https?:\/\//, '').replace(/\/$/, ''));
 
-	/** A chapter title without its number: "Matthew" of "Matthew 5". */
-	const stem = (title: string) => /^(.*\S)\s+\d+$/.exec(title)?.[1] ?? null;
-	/** Stems more than one book shares ("Chapter" of "Chapter 5"): those titles
-	 *  name no book, so their book goes beside them. A Bible chapter's stem is
-	 *  its own book's ("1 Corinthians"), so it stands alone. */
-	const sharedStems = $derived.by(() => {
-		const books = new Map<string, Set<string>>();
-		for (const d of plan?.days ?? []) {
-			const s = stem(d.chapter_title);
-			if (s) books.set(s, (books.get(s) ?? new Set()).add(d.book_title));
-		}
-		return new Set([...books].filter(([, b]) => b.size > 1).map(([s]) => s));
-	});
-	function label(d: PlanDay): string {
-		if (!d.chapter_title) return d.book_title;
-		const s = stem(d.chapter_title);
-		return s && sharedStems.has(s) ? `${d.book_title} · ${d.chapter_title}` : d.chapter_title;
+	/** Each day's name on paper ($lib/planBooklet.dayLabeller). */
+	const label = $derived(dayLabeller(plan?.days ?? []));
+	/** "The Gospel of Matthew" reads as Matthew on a narrow line: the book's
+	 *  chapters' own stem, when that names this book alone. */
+	function shortTitle(day: number, bookTitle: string): string {
+		const d = plan?.days[day - 1];
+		const s = d && label(d) === d.chapter_title ? titleStem(d.chapter_title) : null;
+		return s ?? bookTitle;
 	}
 	const weeks = $derived<BookletWeek[]>(
 		plan && startDate
@@ -167,11 +160,7 @@
 		const on = new Map(weeks.flatMap((w) => w.items).map((it) => [it.day, it]));
 		return groups.map((g) => {
 			const first = on.get(g.first)!;
-			// "The Gospel of Matthew" reads as Matthew on a narrow line: its
-			// chapters' own stem, when that names this book alone.
-			const s = stem(plan!.days.find((d) => d.day === g.first)?.chapter_title ?? '');
-			const title = s && !sharedStems.has(s) ? s : g.bookTitle;
-			return { title, from: first.date, to: on.get(g.last)!.date };
+			return { title: shortTitle(g.first, g.bookTitle), from: first.date, to: on.get(g.last)!.date };
 		});
 	});
 
@@ -263,20 +252,26 @@
 		const lines = Math.max(1, ...weeks.map((w) => w.items.length));
 		const rowHeight = Math.min(96, ONE_PAGE.height / rows);
 		const line = Math.min(11, (rowHeight - ONE_PAGE.heading - 4) / lines);
-		return { rowHeight, line };
+		// Under about six points a line cannot be read: a longer plan keeps to the booklet.
+		return { rowHeight, line, fits: line >= 6 };
 	});
 	/** Four bookmarks, cut at the plan's stretches when it has four. */
 	const bookmarks = $derived.by(() => {
 		if (!plan) return [];
 		const groups = groupPlanDays(plan.days);
 		const moves = planMovements(plan.slug, groups);
-		return bookmarkWeeks(
+		const marks = bookmarkWeeks(
 			weeks,
 			moves.map((m) => m.first)
-		).map((ws, i) => ({
+		);
+		// Named for the book that opens each stretch, when the weeks were cut at
+		// the stretches (each bookmark's last reading inside its own) and not
+		// dealt evenly.
+		const last = (ws: BookletWeek[]) => ws[ws.length - 1].items.at(-1)!.day;
+		const cut = moves.length === marks.length && marks.every((ws, i) => last(ws) >= moves[i].first && last(ws) <= moves[i].last);
+		return marks.map((ws, i) => ({
 			weeks: ws,
-			// A stretch's bookmark is named for the book that opens it.
-			name: moves.length === 4 ? (stem(label(plan!.days[moves[i].first - 1])) ?? moves[i].lead.bookTitle) : '',
+			name: cut ? shortTitle(moves[i].first, moves[i].lead.bookTitle) : '',
 			lineHeight: Math.min(26, 500 / Math.max(1, ws.length))
 		}));
 	});
@@ -486,7 +481,7 @@
 
 			<div class="mt-6 flex flex-wrap items-center gap-3">
 				<div class="seg" role="group">
-					{#each Object.entries(LAYOUTS) as [l, key] (l)}
+					{#each Object.entries(LAYOUTS).filter(([l]) => l !== 'one' || onePage.fits) as [l, key] (l)}
 						<button
 							type="button"
 							class:active={layout === l}

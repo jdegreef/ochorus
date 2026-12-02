@@ -8,7 +8,7 @@
 	import { localizeHref } from '$lib/href';
 	import { getPlan, type PlanDetail } from '$lib/library-public';
 	import { PLAN_QUESTIONS, QUESTION_PLANS } from '$lib/journal';
-	import { bookletWeeks, weekLine } from '$lib/planBooklet';
+	import { bookletWeeks, dayLabeller, weekLine } from '$lib/planBooklet';
 	import { parseIsoDay, planRule } from '$lib/planSchedule';
 	import { nextMonday, togetherFromQuery, type Together } from '$lib/planTogether';
 	import { planDayPath } from '$lib/editionHref';
@@ -47,11 +47,12 @@
 		if (!plan) return [];
 		const byDay = new Map(plan.days.map((d) => [d.day, d]));
 		const verses = plan.verses ?? [];
+		const label = dayLabeller(plan.days);
 		// Undated, the weeks still fall as the plan's own pace cuts them: any
 		// Monday gives the same weeks.
 		const start = parseIsoDay(group?.start ?? '') ?? parseIsoDay(nextMonday(today))!;
 		return bookletWeeks(
-			plan.days.map((d) => ({ day: d.day, label: d.chapter_title || d.book_title })),
+			plan.days.map((d) => ({ day: d.day, label: label(d) })),
 			start,
 			planRule(plan.slug, null, group)
 		).map((w) => {
@@ -61,12 +62,16 @@
 				...w,
 				line: weekLine(w.items.map((it) => it.label)),
 				days: w.items.map((it) => ({ ...it, heading: byDay.get(it.day)?.heading ?? '', href: localizeHref(planDayPath(plan!.slug, byDay.get(it.day)!)) })),
-				verse: verses.find((v) => v.day >= first && v.day <= last),
-				now: !!group && today >= w.from && today.getTime() < w.to.getTime() + 3 * 864e5
+				verse: verses.find((v) => v.day >= first && v.day <= last)
 			};
 		});
 	});
-	const nowWeek = $derived(weeks.find((w) => w.now));
+	/** The group's week today: the last one begun, until a week after the plan ends. */
+	const nowWeek = $derived.by(() => {
+		const end = weeks.at(-1)?.to;
+		if (!group || !end || today.getTime() > end.getTime() + 7 * 864e5) return undefined;
+		return weeks.findLast((w) => w.from <= today);
+	});
 	const questions = $derived(plan && QUESTION_PLANS.has(plan.slug) ? PLAN_QUESTIONS.map((k) => t(k)) : []);
 
 	const dayFmt = $derived(new Intl.DateTimeFormat(lang, { month: 'short', day: 'numeric' }));
@@ -110,10 +115,10 @@
 	{#if plan}
 		<div class="mt-8 grid gap-4">
 			{#each weeks as w (w.n)}
-				<section id="week-{w.n}" class="lead-week rounded-card border border-border bg-surface p-5 scroll-mt-24" class:now={w.now}>
+				<section id="week-{w.n}" class="lead-week rounded-card border border-border bg-surface p-5 scroll-mt-24" class:now={w.n === nowWeek?.n}>
 					<p class="text-micro font-semibold uppercase tracking-wide text-muted">
 						{weekName(w.n)}{#if group}{' · '}{range(w.from, w.to)}{/if}
-						{#if w.now}<span class="tag ms-2 normal-case">{t('plans.leadNow')}</span>{/if}
+						{#if w.n === nowWeek?.n}<span class="tag ms-2 normal-case">{t('plans.leadNow')}</span>{/if}
 					</p>
 					<h2 class="text-h3 mt-1" dir="auto">{w.line}</h2>
 					{#if w.verse}
