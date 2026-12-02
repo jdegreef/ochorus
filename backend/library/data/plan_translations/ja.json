@@ -242,5 +242,13 @@
    "Queue job #10040. rooted-1.ja ships; rooted-2 and rooted-3 have no ja edition yet. seed_plans does NOT create the ja row until every source book has a published ja edition; the prose ships ahead (as family-devotions-pilgrims-journey did).",
    "『根をはる』 and 神さまとすごす follow the shipped ja series title (根をはる——子どものための神さまとすごす30日), 「植えられて」 is rooted-1.ja's subtitle, and うれしい知らせ echoes its description. PROVISIONAL: 「イエスさまに従う」 (Following Jesus) and 「実を育てる」 (Growing Fruit) are this card's own renderings; align to rooted-2/3.ja when they ship. AI-drafted; awaiting native review."
   ]
+ },
+ "daughters-of-the-king-three-months": {
+  "title": "王さまの娘たち——神さまとすごす3か月",
+  "description": "9歳から12歳の女の子のための、神さまとすごす3か月です。『王さまの娘たち』の全3巻——「愛されている」「勇敢に」「大きくなる」——を、毎日一つの短いデボーションで読みます。キリストにあるあなたがだれなのか、語り、仕える勇気、そして知恵をもって大きくなることを学びます。",
+  "note": [
+   "Queue job #8919. daughters-of-the-king-1.ja ships; Books 2 and 3 have no ja edition yet. seed_plans does NOT create the ja row until every source book has a published ja edition; the prose ships ahead (as rooted-three-months-books-1-3 did).",
+   "『王さまの娘たち』 and 神さまとすごす follow the shipped ja series title; 「愛されている」 is the head of daughters-of-the-king-1.ja's subtitle. PROVISIONAL: 「勇敢に」 (Brave) and 「大きくなる」 (Growing Up) are this card's own renderings; align to daughters-of-the-king-2/3.ja when they ship. AI-drafted; awaiting native review."
+  ]
  }
 }
