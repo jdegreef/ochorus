@@ -27,8 +27,7 @@
 	// is always fetched fresh, even there: the shelf's own copy is the
 	// prerendered snapshot, and picking from a list of a different length
 	// than the home page's would show two different sermons of the day.
-	let { embedded = false, reserve = false }: { embedded?: boolean; reserve?: boolean } =
-		$props();
+	let { embedded = false, reserve = false }: { embedded?: boolean; reserve?: boolean } = $props();
 
 	let pick = $state<SermonPick | null>(null);
 	// The fetch has answered (with a pick or without): a reserve that would
@@ -70,7 +69,9 @@
 					     its leading whitespace trimmed by the compiler, which rendered
 					     "A. B. Simpson· 1 Kings" with the space missing. -->
 					{pick.author.name}{#if pick.scripture_ref}{` · ${pick.scripture_ref}`}{/if}
-					· {readingTime(pick.word_count)}{#if LISTEN_ENABLED}{` — ${t('home.sermonReadOrListen')} ▶`}{/if}
+					· {readingTime(
+						pick.word_count
+					)}{#if LISTEN_ENABLED}{` — ${t('home.sermonReadOrListen')} ▶`}{/if}
 				</p>
 			</SermonPlate>
 		</a>
@@ -85,8 +86,12 @@
 	<div class="sotw-placeholder rounded-card border border-border" aria-hidden="true">
 		<div class="min-w-0 flex-1">
 			<p class="eyebrow mb-2 text-accent">{t('home.sermonOfDay')}</p>
-			<div class="text-h2 mb-1"><span class="skeleton inline-block w-3/5 rounded-md">&nbsp;</span></div>
-			<div class="text-small"><span class="skeleton inline-block w-2/5 rounded-md">&nbsp;</span></div>
+			<div class="text-h2 mb-1">
+				<span class="skeleton inline-block w-3/5 rounded-md">&nbsp;</span>
+			</div>
+			<div class="text-small">
+				<span class="skeleton inline-block w-2/5 rounded-md">&nbsp;</span>
+			</div>
 		</div>
 		<span class="sotw-chip skeleton rounded-full"></span>
 	</div>

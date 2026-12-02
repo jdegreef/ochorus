@@ -79,7 +79,11 @@
 		defaults: FILTER_DEFAULTS,
 		// `len`, `group` and `sort` are enums — an off-list value in the URL falls
 		// back to the default. `topic` is a free-text slug (like `book`).
-		allowed: { len: LENGTH_BUCKETS, group: ['all', 'preacher'], sort: ['shelf', 'scripture', 'title', 'shortest'] },
+		allowed: {
+			len: LENGTH_BUCKETS,
+			group: ['all', 'preacher'],
+			sort: ['shelf', 'scripture', 'title', 'shortest']
+		},
 		url: () => $page.url
 	});
 
@@ -158,7 +162,11 @@
 		const q = queryChip(filters);
 		if (q) c.push(q);
 		if (filters.values.book)
-			c.push({ kind: 'book', label: filters.values.book, onRemove: () => (filters.values.book = '') });
+			c.push({
+				kind: 'book',
+				label: filters.values.book,
+				onRemove: () => (filters.values.book = '')
+			});
 		if (filters.values.len) {
 			const b = filters.values.len as LengthBucket;
 			c.push({ kind: 'len', label: t(LENGTH_LABEL[b]), onRemove: () => (filters.values.len = '') });
@@ -221,7 +229,9 @@
 		// returned as-is rather than copied only to not sort it. While the row
 		// shows them, its three wait for their preacher's last turn.
 		if (sort === 'shelf')
-			return group === 'all' ? featuredOrder(filtered, defaultView ? startSlugs : undefined) : filtered;
+			return group === 'all'
+				? featuredOrder(filtered, defaultView ? startSlugs : undefined)
+				: filtered;
 		const arr = [...filtered];
 		switch (sort) {
 			case 'scripture':
@@ -357,7 +367,9 @@
 			if (e) e.count++;
 			else m.set(s.author.slug, { author: s.author, count: 1 });
 		}
-		return [...m.values()].sort((a, b) => b.count - a.count || a.author.name.localeCompare(b.author.name));
+		return [...m.values()].sort(
+			(a, b) => b.count - a.count || a.author.name.localeCompare(b.author.name)
+		);
 	});
 	/** The By-preacher view of these filters. No `#preacher-<slug>` fragment:
 	 *  the prerender crawler ignores the query, so it would look for that id on
@@ -401,7 +413,11 @@
 <!-- Shared by the inline row (sm up) and the phone sheet, so a control is
      defined once. -->
 {#snippet bookSelect(cls: string)}
-	<select bind:value={filters.values.book} aria-label={t('sermons.allBooks')} class="filter-field {cls}">
+	<select
+		bind:value={filters.values.book}
+		aria-label={t('sermons.allBooks')}
+		class="filter-field {cls}"
+	>
 		<option value="">{t('sermons.allBooks')}</option>
 		{#each bookFacets as b (b.name)}
 			<option value={b.name}>{b.name} ({b.count})</option>
@@ -414,14 +430,18 @@
 			class={btnCls}
 			class:active={group === 'all'}
 			onclick={() => (filters.values.group = 'all')}
-			aria-pressed={group === 'all'}>{t('sermons.groupAll')}</button
+			aria-pressed={group === 'all'}
 		>
+			{t('sermons.groupAll')}
+		</button>
 		<button
 			class={btnCls}
 			class:active={group === 'preacher'}
 			onclick={() => (filters.values.group = 'preacher')}
-			aria-pressed={group === 'preacher'}>{t('sermons.groupPreacher')}</button
+			aria-pressed={group === 'preacher'}
 		>
+			{t('sermons.groupPreacher')}
+		</button>
 	</div>
 {/snippet}
 
@@ -499,7 +519,11 @@
 				<!-- How long it runs, in reading-time buckets (<10 / 10–30 / 30+ min) —
 				     a length you can shop for, not just sort by. An empty bucket is
 				     dropped, like the book scope above. -->
-				<select bind:value={filters.values.len} aria-label={t('sermons.allLengths')} class="filter-field">
+				<select
+					bind:value={filters.values.len}
+					aria-label={t('sermons.allLengths')}
+					class="filter-field"
+				>
 					<option value="">{t('sermons.allLengths')}</option>
 					{#each LENGTH_BUCKETS as b (b)}
 						{#if lengthFacets[b]}
@@ -547,9 +571,10 @@
 									class:active={filters.values.len === b}
 									aria-pressed={filters.values.len === b}
 									onclick={() => pickLength(b)}
-									>{t(LENGTH_LABEL[b])}
-									<span class="count">{lengthFacets[b]}</span></button
 								>
+									{t(LENGTH_LABEL[b])}
+									<span class="count">{lengthFacets[b]}</span>
+								</button>
 							{/if}
 						{/each}
 					</div>
@@ -585,8 +610,9 @@
 								href={preacherHref()}
 								class="mt-3 inline-block text-small"
 								onclick={(e) => pickPreacher(e)}
-								>{t('sermons.railAllPreachers').replace('%n%', String(railPreachers.length))}</a
 							>
+								{t('sermons.railAllPreachers').replace('%n%', String(railPreachers.length))}
+							</a>
 						{/if}
 					</section>
 				{/if}
@@ -594,7 +620,6 @@
 		{/if}
 
 		<div class="shelf-main">
-
 			<!-- Topic filter — a chip row for taxonomy, under the controls. Mirrors the
 			     Books shelf; the shared component reuses the Books labels (the same "All
 			     topics" / "Filter by topic") and shows only when the shelf spans >1 topic. -->
@@ -645,11 +670,13 @@
 									/>
 									<span class="min-w-0">
 										<span class="start-title">{s.title}</span>
-										<span class="block text-small text-muted"
-											>{s.author.name}{' '}<span class="sep" aria-hidden="true">·</span>{' '}<span
-												class="whitespace-nowrap">{readingTime(s.word_count)}</span
-											></span
-										>
+										<span class="block text-small text-muted">
+											{s.author.name}{' '}<span class="sep" aria-hidden="true">·</span>{' '}<span
+												class="whitespace-nowrap"
+											>
+												{readingTime(s.word_count)}
+											</span>
+										</span>
 									</span>
 								</a>
 							</li>
@@ -688,9 +715,9 @@
 							onclick={() => (canonOpen = !canonOpen)}
 						>
 							{t('sermons.byScripture')}
-							<svg class="chev" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"
-								><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.75" /></svg
-							>
+							<svg class="chev" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+								<path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.75" />
+							</svg>
 						</button>
 						<span class="hidden sm:inline">{t('sermons.byScripture')}</span>
 					</h2>
@@ -704,24 +731,29 @@
 									{@const onPage = sermonsOnHref(c.position, c.count)}
 									<!-- The visible label is the abbreviation (and count); the
 									     accessible name is the full book and "N sermons". -->
-									{#snippet label()}<span aria-hidden="true" class="canon-abbr">{c.abbr}</span
-										>{#if c.count}<span aria-hidden="true" class="canon-count">{c.count}</span
-											>{/if}<span class="sr-only">{c.name}, {sermonsLabel(c.count)}</span
-										>{/snippet}
+									{#snippet label()}<span aria-hidden="true" class="canon-abbr">
+											{c.abbr}
+										</span>{#if c.count}<span aria-hidden="true" class="canon-count">
+												{c.count}
+											</span>{/if}<span class="sr-only">
+											{c.name}, {sermonsLabel(c.count)}
+										</span>{/snippet}
 									<li>
 										{#if onPage}
 											<!-- A book with its own page (/sermons/on/<book>/) opens it:
 											     the crawlable view, grouped by chapter. -->
-											<a href={localizeHref(onPage)} class="canon-cell heat-{c.heat}"
-												>{@render label()}</a
-											>
+											<a href={localizeHref(onPage)} class="canon-cell heat-{c.heat}">
+												{@render label()}
+											</a>
 										{:else if c.count}
 											<a
 												href={bookHref(c.name)}
 												rel="nofollow"
 												class="canon-cell heat-{c.heat}"
-												onclick={(e) => pickBook(e, c.name)}>{@render label()}</a
+												onclick={(e) => pickBook(e, c.name)}
 											>
+												{@render label()}
+											</a>
 										{:else}
 											<span class="canon-cell canon-empty">{@render label()}</span>
 										{/if}
@@ -791,9 +823,11 @@
 							<!-- Years, then the count as words: a bare count after a
 							     lifespan read as one figure ("1843–1919 15"). -->
 							{#snippet detail()}
-								<span class="text-small font-normal count"
-									>{#if lifespan}{lifespan}<span class="sep">{' · '}</span>{/if}{sermonsLabel(g.items.length)}</span
-								>
+								<span class="text-small font-normal count">
+									{#if lifespan}{lifespan}<span class="sep">{' · '}</span>{/if}{sermonsLabel(
+										g.items.length
+									)}
+								</span>
 							{/snippet}
 						</GroupHeading>
 						{@render sermonList(g.items, collapsed ? PREVIEW : Infinity, `preacher-list-${a.slug}`)}

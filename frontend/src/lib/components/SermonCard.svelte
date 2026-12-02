@@ -71,13 +71,16 @@
 		<h3 id="{uid}-t" class="sermon-row-title">{sermon.title}</h3>
 		<!-- Spaces are explicit ({' '}) around each dot, so the gap is even and a
 		     screen reader's description still separates the segments. -->
-		<span id="{uid}-m" class="sermon-row-meta"
-			>{#if showAuthor}<span>{sermon.author.name}</span>{' '}<span class="sep" aria-hidden="true">·</span>{' '}{/if}{#if sermon.scripture_ref}<span
-					>{sermon.scripture_ref}</span
-				>{' '}<span class="sep" aria-hidden="true">·</span>{' '}{/if}<span class="whitespace-nowrap"
-				>{readingTime(sermon.word_count)}</span
-			></span
-		>
+		<span id="{uid}-m" class="sermon-row-meta">
+			{#if showAuthor}<span>{sermon.author.name}</span>{' '}<span class="sep" aria-hidden="true">
+					·
+				</span>{' '}{/if}{#if sermon.scripture_ref}<span>{sermon.scripture_ref}</span>{' '}<span
+					class="sep"
+					aria-hidden="true"
+				>
+					·
+				</span>{' '}{/if}<span class="whitespace-nowrap">{readingTime(sermon.word_count)}</span>
+		</span>
 		{#if sermon.summary}
 			<span class="sermon-row-brief line-clamp-1">{sermon.summary}</span>
 		{/if}
