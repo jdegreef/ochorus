@@ -1,0 +1,711 @@
+{
+    "kind": "book",
+    "slug": "key-teachings-of-gareth-evans",
+    "language": "ja",
+    "job_issue": 8146,
+    "pull_request": 10400,
+    "references": [
+        {
+            "reference": "Psalm 37:23-24",
+            "status": "mined",
+            "chapter_order": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Thessalonians 5:21",
+            "status": "mined",
+            "chapter_order": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Psalm 71:18",
+            "status": "mined",
+            "chapter_order": 2,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Hebrews 11:6",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "James 2:19",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Luke 4:12",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Thessalonians 5:8",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "OWB has 希望 for hope inside the quotation while the prose uses the fixed term 望み; the breastplate/heart and helmet/head argument is otherwise carried by OWB's 胸当て and 兜."
+        },
+        {
+            "reference": "Mark 9:24",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "The KJV's 'said with tears, Lord' is absent from OWB; the quotation follows OWB."
+        },
+        {
+            "reference": "Hebrews 10:38",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Mark 9:24b",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:8-9",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Romans 5:1",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 John 2:13-14a",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "The English cites 1 John 2:13 (KJV versification); OWB places the little-children clause at the start of 2:14, so the quotation runs 2:13 plus the first sentence of 2:14 and the Japanese reference reads 2:13-14."
+        },
+        {
+            "reference": "Galatians 5:22-23",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "The author's point is that the KJV list names faith; OWB has 誠実 (faithfulness) there, so the quoted list does not contain the word 信仰."
+        },
+        {
+            "reference": "Psalm 1:3",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Corinthians 12:9",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Hebrews 12:2",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Romans 10:17",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJV has hearing by the word of God; OWB reads キリストについての言葉 (the word about Christ)."
+        },
+        {
+            "reference": "Isaiah 41:13",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Hebrews 11:31",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Luke 7:9",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Genesis 6:22",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Psalm 73:23-24",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Galatians 2:19c-20",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "The English cites Galatians 2:20 (KJV); OWB puts the crucified-with-Christ clause at the end of 2:19, so the Japanese quotes 2:19c-20 and cites 2:19-20. Also, the author's argument rests on the KJV's faith OF the Son of God, while OWB reads 神の子への信仰 (faith IN the Son of God)."
+        },
+        {
+            "reference": "James 2:17",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Hebrews 6:19",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "OWB has 希望 inside quotations (here and in Romans 5:5, 1 Peter 1:3, Romans 15:13) while the prose uses the house term 望み."
+        },
+        {
+            "reference": "Romans 5:5",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Acts 26:6",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Genesis 5:24",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "The English recites the verse without quote marks; the Japanese sets OWB's words in 「」 inside the sentence."
+        },
+        {
+            "reference": "1 Peter 1:3",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Hebrews 10:35",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:18",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "OWB's verse 18 ends mid-sentence with a comma, as the KJV extract does."
+        },
+        {
+            "reference": "Romans 8:16-17",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Romans 15:13",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 10:27",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Kings 19:12",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJV's \"still small voice\" is OWB's 静けさのようにかすかな音 (a sound, not a voice); the author's prose keeps 静かでかすかな声."
+        },
+        {
+            "reference": "Psalm 46:10",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJV \"Be still\" is OWB's 争いをやめて, so the epigraph no longer names the stillness the surrounding paragraph argues for."
+        },
+        {
+            "reference": "1 John 4:1",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Thessalonians 5:19-21",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Matthew 18:19",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Samuel 3:9b",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "Recited without marks in the closing prayer (Speak, Lord, for Your servant is listening); OWB's words used as they stand."
+        },
+        {
+            "reference": "Proverbs 3:5-6",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Psalm 37:23",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJV has the steps of a good man \"ordered by the LORD\"; OWB reads 歩みを確かにされる and makes the second clause a condition, so the chapter's \"God orders the steps\" motif is rendered 歩みを確かにされる to match."
+        },
+        {
+            "reference": "Romans 8:28",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Genesis 50:20",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Peter 1:7",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Psalm 23:4",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 15:4",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 15:7a",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "The English quotes only \"if ye abide in me\"; OWB carries the conditional at the end of the clause, so the whole if-clause of 15:7 is quoted (body and study answer 1)."
+        },
+        {
+            "reference": "Psalm 80:14",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 15:1a",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 15:2",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 15:5",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Matthew 11:29-30",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJV \"my yoke is easy\" is OWB's 首になじみ; the prose lead-in follows OWB."
+        },
+        {
+            "reference": "Isaiah 40:31",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "Also recited in the closing prayer (run and not be weary, walk and not faint) in OWB's words; the eagle is 鷲 in the quotation, わし in prose."
+        },
+        {
+            "reference": "Ephesians 1:3",
+            "status": "mined",
+            "chapter_order": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:6",
+            "status": "mined",
+            "chapter_order": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJVの「accepted in the beloved」（受け入れられた）はOWBでは「最愛の方に結ばれたわたしたちに、惜しみなく与えてくださいました」で、本文の「受け入れられ」という語は引用にない。"
+        },
+        {
+            "reference": "Romans 8:1",
+            "status": "mined",
+            "chapter_order": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJVの後半「who walk not after the flesh, but after the Spirit」はOWBの本文にないため、引用はOWBの節全体のみ。"
+        },
+        {
+            "reference": "Ephesians 2:6",
+            "status": "mined",
+            "chapter_order": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Hebrews 4:9",
+            "status": "mined",
+            "chapter_order": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:17",
+            "status": "mined",
+            "chapter_order": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Exodus 33:17",
+            "status": "mined",
+            "chapter_order": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Exodus 33:17b",
+            "status": "mined",
+            "chapter_order": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Acts 1:8",
+            "status": "mined",
+            "chapter_order": 11,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 20:22",
+            "status": "mined",
+            "chapter_order": 11,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Luke 24:49",
+            "status": "mined",
+            "chapter_order": 11,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Acts 19:2",
+            "status": "mined",
+            "chapter_order": 11,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJVの「since ye believed」（信じてから）はOWBでは「信じるようになったとき」で、信じることと受けることを時間的に分ける含みはKJVより弱い。"
+        },
+        {
+            "reference": "Luke 4:18",
+            "status": "mined",
+            "chapter_order": 11,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJVの「to heal the brokenhearted」（心の砕かれた者を癒やし）の句はOWBの本文にない。"
+        },
+        {
+            "reference": "Luke 11:13",
+            "status": "mined",
+            "chapter_order": 11,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 5:18-21",
+            "status": "mined",
+            "chapter_order": 11,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Zechariah 4:6b",
+            "status": "mined",
+            "chapter_order": 11,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Corinthians 11:25",
+            "status": "mined",
+            "chapter_order": 12,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 13:14",
+            "status": "mined",
+            "chapter_order": 12,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 13:34",
+            "status": "mined",
+            "chapter_order": 12,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 14:15",
+            "status": "mined",
+            "chapter_order": 12,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Corinthians 11:28",
+            "status": "mined",
+            "chapter_order": 12,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 17:21",
+            "status": "mined",
+            "chapter_order": 12,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Corinthians 12:21",
+            "status": "mined",
+            "chapter_order": 12,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Luke 17:1",
+            "status": "mined",
+            "chapter_order": 13,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Peter 2:8a",
+            "status": "mined",
+            "chapter_order": 13,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "The chapter title and argument use the KJV phrase 'rock of offence' (つまずきの岩); OWB reads 人がつまずく石、人を倒す岩, so the exact phrase is not in the quoted verse."
+        },
+        {
+            "reference": "Genesis 4:7",
+            "status": "mined",
+            "chapter_order": 13,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 6:66",
+            "status": "mined",
+            "chapter_order": 13,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Matthew 11:6",
+            "status": "mined",
+            "chapter_order": 13,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Hebrews 12:15",
+            "status": "mined",
+            "chapter_order": 13,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:26-27",
+            "status": "mined",
+            "chapter_order": 13,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:32",
+            "status": "mined",
+            "chapter_order": 14,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Thessalonians 5:23",
+            "status": "mined",
+            "chapter_order": 14,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Psalm 147:3",
+            "status": "mined",
+            "chapter_order": 14,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Matthew 18:18",
+            "status": "mined",
+            "chapter_order": 14,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 20:23",
+            "status": "mined",
+            "chapter_order": 14,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Acts 7:60",
+            "status": "mined",
+            "chapter_order": 14,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Matthew 5:44",
+            "status": "mined",
+            "chapter_order": 14,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "The KJV verse quoted in English includes 'bless them that curse you, do good to them that hate you'; OWB follows the shorter text and lacks those clauses, so the Japanese quotation is shorter."
+        },
+        {
+            "reference": "Isaiah 53:5",
+            "status": "self_rendered",
+            "chapter_order": 14,
+            "why": "Recited in the closing prayer re-personed to address Christ (You/my); rendered in OWB's vocabulary, not verbatim."
+        },
+        {
+            "reference": "Deuteronomy 32:11-12a",
+            "status": "mined",
+            "chapter_order": 15,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "The English stops at 'so the LORD alone did lead him'; the OWB sentence runs on, so the quotation is cut at 導かれ (continuative form) rather than at a full stop."
+        },
+        {
+            "reference": "Luke 22:26",
+            "status": "mined",
+            "chapter_order": 15,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "2 Kings 4:2",
+            "status": "mined",
+            "chapter_order": 15,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Peter 4:10",
+            "status": "mined",
+            "chapter_order": 15,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Chronicles 15:13",
+            "status": "mined",
+            "chapter_order": 15,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Exodus 33:18b",
+            "status": "mined",
+            "chapter_order": 16,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "2 Chronicles 7:14",
+            "status": "mined",
+            "chapter_order": 16,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Exodus 33:15b",
+            "status": "mined",
+            "chapter_order": 16,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJV has 'thy presence'; OWB reads あなたご自身 (You Yourself), so the chapter's key word 臨在 is not in the quoted verse."
+        },
+        {
+            "reference": "Exodus 33:21b-22",
+            "status": "mined",
+            "chapter_order": 16,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "English quotes the lead-in 'And the LORD said'; dropped with OWB's unbalanced opening 「."
+        },
+        {
+            "reference": "Psalm 24:3-4",
+            "status": "mined",
+            "chapter_order": 16,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJV 'lifted up his soul unto vanity' is rendered quite differently in OWB; no argument hangs on it."
+        },
+        {
+            "reference": "Revelation 5:12b",
+            "status": "mined",
+            "chapter_order": 16,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "English quotes the lead-in 'Saying with a loud voice'; dropped."
+        },
+        {
+            "reference": "Numbers 14:24",
+            "status": "mined",
+            "chapter_order": 16,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJV 'seed' is OWB 子孫 and 'followed me fully' is 心を尽くして; prose 'seed of Caleb' follows OWB as カレブの子孫."
+        },
+        {
+            "reference": "Philippians 1:6",
+            "status": "mined",
+            "chapter_order": 17,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "James 1:22",
+            "status": "mined",
+            "chapter_order": 17,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Psalm 73:23",
+            "status": "mined",
+            "chapter_order": 17,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "KJV 'thou hast holden me by my right hand' fits the hand-holding motif; OWB has 右の手を取ってくださった (took), not 握る."
+        },
+        {
+            "reference": "Psalm 16:6",
+            "status": "mined",
+            "chapter_order": 17,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "James 1:22a",
+            "status": "mined",
+            "chapter_order": 17,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "why": "Study answer 2: English recites the clause without quote marks; set in 「」 with OWB's wording, whose clause order (hearers first, then doers) reverses the KJV's."
+        },
+        {
+            "reference": "2 Timothy 2:15",
+            "status": "mined",
+            "chapter_order": 18,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Proverbs 4:18",
+            "status": "mined",
+            "chapter_order": 18,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        }
+    ]
+}

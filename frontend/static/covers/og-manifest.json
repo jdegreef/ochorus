@@ -28052,6 +28052,45 @@
 				484
 			]
 		},
+		"ja/key-teachings-of-gareth-evans": {
+			"ground": "460d52abb01d5c140812b44d72f61b010e0074e97df140eafd2cd96e80264130",
+			"style": "originals",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "92221533635ddd36c02086eb8a04d74d163836e3eabd4c8d6bc900855af2b428",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[172, 176, 428, 239],
+					[146, 246, 454, 309],
+					[171, 315, 326, 378],
+					[326, 315, 429, 378]
+				],
+				"subtitle": [
+					[111, 448, 222, 476],
+					[222, 448, 311, 476],
+					[311, 448, 422, 476],
+					[422, 448, 489, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				479
+			]
+		},
 		"ja/key-teachings-of-richard-baxter": {
 			"ground": "f5bc229249877b2855ca8a50c68e4f0ca1a84b411b0466acf5648d99c9dee491",
 			"style": "originals",
