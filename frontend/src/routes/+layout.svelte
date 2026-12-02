@@ -38,7 +38,7 @@
 	import { lazyComponent, onIdle } from '$lib/lazyComponent.svelte';
 	import { signInSheet } from '$lib/signInSheet.svelte';
 	import { ONE_TAP_ENABLED } from '$lib/oneTap';
-	import { applyHeldPlanEmail } from '$lib/planEmail';
+	import { hasHeldPlanEmail } from '$lib/planEmailHeld';
 	import TabBar from '$lib/components/TabBar.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import type { IconName } from '$lib/components/Icon.svelte';
@@ -196,10 +196,12 @@
 	});
 
 	// A plan's daily email asked for while signed out is turned on here, the
-	// moment an account exists, however it arrived ($lib/planEmail).
+	// moment an account exists, however it arrived ($lib/planEmail). Loaded only
+	// when a choice is held, so the plan schedules stay out of every page's bundle.
 	$effect(() => {
 		// untrack: applying writes the plan schedules, which this shouldn't depend on.
-		if (auth.user) untrack(applyHeldPlanEmail);
+		if (auth.user && untrack(hasHeldPlanEmail))
+			void import('$lib/planEmail').then((m) => m.applyHeldPlanEmail());
 	});
 
 	// A navigation into another locale must be a full document load: the
