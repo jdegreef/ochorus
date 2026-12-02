@@ -18,7 +18,6 @@
 	import { holdFlag, TABBAR_FLAG } from '$lib/presenceFlag';
 	import { goto } from '$app/navigation';
 	import { appNav } from '$lib/appNav.svelte';
-	import { sectionTarget } from '$lib/appNavCore';
 
 	/**
 	 * The phone app bar, in thumb reach; the layout decides where it shows.
@@ -82,8 +81,8 @@
 		if (inLibrary) appNav.rememberSection('library', $page.url.pathname + $page.url.search);
 	});
 	function onTab(e: MouseEvent, tab: Tab) {
-		if (!appNav.enabled || !tab.section || e.metaKey || e.ctrlKey) return;
-		const target = sectionTarget(appNav.sectionPage(tab.section), inLibrary, location.pathname + location.search);
+		if (!tab.section || e.metaKey || e.ctrlKey) return;
+		const target = appNav.sectionTarget(tab.section, inLibrary);
 		if (!target) return;
 		e.preventDefault();
 		void goto(target);

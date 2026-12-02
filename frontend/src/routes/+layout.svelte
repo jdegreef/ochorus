@@ -28,7 +28,6 @@
 	import { initWebVitals, notePageView } from '$lib/webVitals';
 	import { install } from '$lib/install.svelte';
 	import { appNav } from '$lib/appNav.svelte';
-	import { sectionTarget } from '$lib/appNavCore';
 	import { localizeHref, getLocale, getTextDirection } from '$lib/paraglide/runtime';
 	import AccountMenu from '$lib/components/AccountMenu.svelte';
 	import QuickSettings from '$lib/components/QuickSettings.svelte';
@@ -114,6 +113,7 @@
 	// page menu and the edge swipe — never loaded on the website in a tab.
 	// The swipe is the home-screen web app's only: the native app's web view
 	// does it itself (iOS's back-forward gesture, Android's system Back).
+	const backButton = lazyComponent(() => import('$lib/components/AppBackButton.svelte'));
 	const pageMenu = lazyComponent(() => import('$lib/components/AppPageMenu.svelte'));
 	const edgeSwipe = lazyComponent(() => import('$lib/components/EdgeSwipe.svelte'));
 	// "Back to reading" — on the website too: a detour out of a chapter loses
@@ -124,6 +124,7 @@
 	const readingReturn = lazyComponent(() => import('$lib/components/ReadingReturn.svelte'));
 	$effect(() => {
 		if (!appNav.enabled || embedded) return;
+		backButton.load();
 		pageMenu.load();
 		// iOS only: there an installed web app has no back gesture at all;
 		// Android's system Back already goes back (and a page-level swipe
@@ -351,26 +352,6 @@
 	);
 	const navMoreActive = $derived(navMore.some((d) => d.active));
 
-	// ——— The installed app's Back button (app-navigation ideas #1, #5) ———
-	// Where Back goes: back through this visit's own history when there is
-	// some; otherwise UP — to the page's parent from its breadcrumb, else Home —
-	// so a page opened from a shared link or a notification still has a way
-	// out, and Back never closes the app. Nothing on the home page with no
-	// history behind it.
-	const backTarget = $derived.by<{ label: string; href?: string } | null>(() => {
-		if (appNav.canBack) return { label: appNav.backLabel || t('nav.back') };
-		if (appNav.parent) return { label: appNav.parent.name, href: appNav.parent.href };
-		if ($page.route.id === '/') return null;
-		return { label: t('nav.home'), href: localizeHref('/') };
-	});
-	function goBack() {
-		if (!backTarget) return;
-		// Up, not back: replace this entry, so the next Back goes up again
-		// instead of returning here.
-		if (backTarget.href) void goto(backTarget.href, { replaceState: true });
-		else history.back();
-	}
-
 	// Sections remember the page you left them on: in the app, tapping Books
 	// from Sermons returns to the book you were on; tapping Books while in
 	// Books goes to its front page (the link's own href).
@@ -384,8 +365,8 @@
 	}
 	function onSectionClick(e: MouseEvent, href: string) {
 		navOpen = false;
-		if (!appNav.enabled || href === '/' || e.metaKey || e.ctrlKey || e.shiftKey) return;
-		const target = sectionTarget(appNav.sectionPage(href), isActive(href), location.pathname + location.search);
+		if (href === '/' || e.metaKey || e.ctrlKey || e.shiftKey) return;
+		const target = appNav.sectionTarget(href, isActive(href));
 		if (!target) return;
 		e.preventDefault();
 		void goto(target);
@@ -531,19 +512,8 @@
 		>
 			<div class="appnav-inner chrome-col">
 			<div class="navstart">
-			{#if appNav.enabled && backTarget}
-				<!-- The installed app's Back (no browser button there), named for
-				     where it goes. A button: it may step back through history. -->
-				<button
-					class="appback"
-					onclick={goBack}
-					aria-label={`${t('nav.back')}: ${backTarget.label}`}
-					title={backTarget.label}
-				>
-					<Icon name="chevron-left" size={22} />
-					<span class="appback-label"><bdi>{backTarget.label}</bdi></span>
-				</button>
-			{/if}
+			<!-- The installed app's Back (AppBackButton; none in a browser tab). -->
+			{#if backButton.component}<backButton.component />{/if}
 			<!-- No separate wordmark: the logo carries "Ochorus" in the artwork. -->
 			<a class="brand" href={localizeHref('/')}><BrandMark height={42} />{#if logoMarks.component}<logoMarks.component />{/if}</a>
 			</div>
@@ -651,7 +621,7 @@
 	<TabBar />
 {/if}
 {#if siteChrome && appNav.detour && readingReturn.component}<readingReturn.component />{/if}
-{#if edgeSwipe.component && !embedded}<edgeSwipe.component onback={goBack} disabled={inReader} />{/if}
+{#if edgeSwipe.component && !embedded}<edgeSwipe.component disabled={inReader} />{/if}
 {#if commandPalette.component}<commandPalette.component />{/if}
 {#if pwaToasts.component}<pwaToasts.component />{/if}
 {#if auth.enabled && signInSheetUi.component}<signInSheetUi.component />{/if}

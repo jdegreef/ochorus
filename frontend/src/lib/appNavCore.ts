@@ -99,18 +99,3 @@ function trim(l: Ledger): Ledger {
 		prev: Object.fromEntries(Object.entries(l.prev).filter(([k]) => !drop.has(k)))
 	};
 }
-
-/**
- * Sections remember the page you left them on (idea #5): tapping a section
- * you are NOT in returns to that page; tapping the one you ARE in goes to its
- * front. Returns the href to go to instead of the link's own, or null to let
- * the link do what it does.
- */
-export function sectionTarget(
-	remembered: string | undefined,
-	inSection: boolean,
-	current: string
-): string | null {
-	if (inSection || !remembered || remembered === current) return null;
-	return remembered;
-}

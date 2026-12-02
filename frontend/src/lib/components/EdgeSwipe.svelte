@@ -1,5 +1,8 @@
 <script lang="ts">
 	import { appNav } from '$lib/appNav.svelte';
+	import { backTarget, goBack } from '$lib/appNavHistory';
+	import { i18n } from '$lib/i18n.svelte';
+	import { localizeHref } from '$lib/href';
 	import Icon from '$lib/components/Icon.svelte';
 	import { EDGE, COMMIT, edgeSide, swipeProgress } from '$lib/edgeSwipe';
 
@@ -16,7 +19,15 @@
 	 * swipe has gone far enough to count; let go short of that and nothing
 	 * happens.
 	 */
-	let { onback, disabled = false }: { onback: () => void; disabled?: boolean } = $props();
+	let { disabled = false }: { disabled?: boolean } = $props();
+	const onback = () =>
+		goBack(
+			backTarget(appNav, {
+				label: i18n.t('nav.home'),
+				href: localizeHref('/'),
+				back: i18n.t('nav.back')
+			})
+		);
 
 	let side = $state<'back' | 'forward' | null>(null);
 	let startX = 0;

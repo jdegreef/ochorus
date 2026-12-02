@@ -8,8 +8,7 @@ import {
 	canForward,
 	cleanLabel,
 	forwardLabel,
-	label,
-	sectionTarget
+	label
 } from './appNavCore';
 
 describe('appNav ledger', () => {
@@ -76,17 +75,5 @@ describe('cleanLabel', () => {
 	it('collapses space and drops the site suffix', () => {
 		expect(cleanLabel('  Book\n Series — Ochorus ')).toBe('Book Series');
 		expect(cleanLabel(undefined)).toBe('');
-	});
-});
-
-describe('sectionTarget', () => {
-	it('returns to the remembered page from another section', () => {
-		expect(sectionTarget('/series/anchored', false, '/sermons')).toBe('/series/anchored');
-	});
-	it('lets the link go to the front from inside the section', () => {
-		expect(sectionTarget('/series/anchored', true, '/series/anchored')).toBeNull();
-	});
-	it('does nothing with no memory', () => {
-		expect(sectionTarget(undefined, false, '/sermons')).toBeNull();
 	});
 });
