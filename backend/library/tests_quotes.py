@@ -922,6 +922,12 @@ class QuoteFeaturedAndContextApiTests(TestCase):
         self.assertEqual(pool[1]["author"], {"slug": "b", "name": "Beta Writer"})
         self.assertEqual(pool[1]["source"]["kind"], "sermon")
 
+    def test_the_pool_can_be_sermons_only(self):
+        self._quote("a-0", self.a, "Alpha line.", chapter=self.chapter, paragraph=1)
+        self._quote("b-0", self.b, "Beta line.", sermon=self.sermon, paragraph=1)
+        pool = self.client.get("/api/library/quotes/featured/?kind=sermon").data
+        self.assertEqual([q["slug"] for q in pool], ["b-0"])
+
     def test_context_is_the_served_paragraph_as_text(self):
         self._quote("q1", self.a, "The line itself.", chapter=self.chapter, paragraph=1)
         res = self.client.get("/api/library/quotes/context/q1/")
