@@ -3,7 +3,7 @@
     "slug": "ministry-of-intercession",
     "language": "ja",
     "job_issue": 8105,
-    "pull_request": null,
+    "pull_request": 10316,
     "note": [
         "Scripture is the Open Word Bible (OWB), Japanese, Balanced edition (CC0), bundled as library/data/bible/owb-ja-b.json.gz and read offline (owb-ja).",
         "A `mined` row is a quotation (or verbatim recitation) whose every piece, pieces joined by '……' allowed, is a verbatim span of the cited OWB verse(s); each was checked mechanically against the bundle. A `self_rendered` row carries its reason in `why`: a KJV reading the author argues from that OWB does not have."
