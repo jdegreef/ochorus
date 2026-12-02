@@ -3,7 +3,7 @@
     "slug": "susanna-wesley-clarke",
     "language": "ja",
     "job_issue": 8109,
-    "pull_request": null,
+    "pull_request": 10320,
     "note": [
         "Scripture authority is the Open Word Bible (OWB), Japanese, Balanced edition (CC0), read offline from the bundle (owb-ja). The English carries no verse citations; these rows are the quotations and recitations the translators recognised inside the letters and narrative. A `mined` row is verbatim OWB (pieces joined by …… allowed), checked mechanically against the bundle; a `self_rendered` row is a quotation the writer re-persons, paraphrases or alludes to, translated in the translator's own words. block_index is the paragraph within the chapter named by chapter_order."
     ],
