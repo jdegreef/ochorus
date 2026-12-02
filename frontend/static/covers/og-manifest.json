@@ -27365,6 +27365,21 @@
 				457
 			]
 		},
+		"ja/ministry-of-intercession": {
+			"ground": "b295fec27dbd2dd8b3b3d7866dccd0b17861ea46c04c8dadd126e65babae51ab",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "031e481e365c310476aa62d339ec30bccb5cf83609786aa985ba02afcaa9577d",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/mortification-of-sin": {
 			"ground": "5ae25bf73dd7e21150402d505ccd647e1284cab50282f9e9be1b896edfeea1c3",
 			"style": "press",
