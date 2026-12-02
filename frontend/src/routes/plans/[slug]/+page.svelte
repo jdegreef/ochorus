@@ -49,6 +49,10 @@
 	import { elementVisible, jumpToSection } from '$lib/scrollSpy.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import PlanCalendar from '$lib/components/PlanCalendar.svelte';
+	import PlanRibbon from '$lib/components/PlanRibbon.svelte';
+	import Emblem from '$lib/components/Emblem.svelte';
+	import { leadKeys, planMovements } from '$lib/planMovements';
+	import { OWB_PATH, OWB_SLUG } from '$lib/openWordBible';
 	import ReadBar from '$lib/components/ReadBar.svelte';
 	import { readJSON, writeJSON } from '$lib/persisted';
 
@@ -277,7 +281,11 @@
 			series.size === 1 &&
 			!series.has('');
 		return groups.map((g, i) => {
-			if (!numbered) return { chip: g.bookTitle || t('search.groupArticles'), name: g.bookTitle };
+			// A book of the Bible is known by its short name ("2 Thessalonians",
+			// as its cover sets it), which is what fits a chip; its section keeps
+			// the full title.
+			const short = tiles[i]?.author?.slug === OWB_SLUG ? tiles[i]?.cover_title : '';
+			if (!numbered) return { chip: short || g.bookTitle || t('search.groupArticles'), name: g.bookTitle };
 			// A series' volumes share one long title ("Daughters of the King – 30
 			// Days with God for Girls – Book 1"); what tells them apart is the
 			// number and the subtitle's head ("Beloved: who you are…"), so they
@@ -295,6 +303,14 @@
 			return { chip, name: head ? `${chip} · ${head}` : g.bookTitle };
 		});
 	});
+	/** The plan's larger stretches, each opened by a lead book (planMovements):
+	 *  the New Testament year's four Gospels. Empty for most plans. */
+	const movements = $derived(planMovements(plan.slug, groups));
+	const leads = $derived(leadKeys(movements));
+	const hue = $derived(planMeta(plan.slug).accent);
+	const chipOf = $derived(new Map(groups.map((g, i) => [g.key, groupLabels[i].chip])));
+	/** The ribbon: a plan of several books drawn as one band a book. */
+	const ribbon = $derived(groups.length >= 3);
 	/** Each book's display name, by slug — the section heads and the read card. */
 	const bookName = $derived(
 		new Map(groups.map((g, i) => [g.bookSlug, groupLabels[i].name] as const).filter(([s]) => s))
@@ -399,7 +415,16 @@
 	     writers, its shape in one sentence, and the read card right under that,
 	     where the eye already is, on every width. -->
 	<section class="plan-hero" class:no-art={!plan.covers.length}>
-		{#if plan.covers.length}
+		{#if movements.length && plan.covers.length}
+			<!-- A plan with movements wears its own emblem: its books are the
+			     Bible's, whose covers are one design 27 times over, and the emblem
+			     is the plan's idea (the ribbon below draws the books). -->
+			<div class="plan-hero-art solo">
+				<div class="plan-hero-emblem" style:--plan-hue={hue}>
+					<Emblem name={planMeta(plan.slug).emblem} size={96} />
+				</div>
+			</div>
+		{:else if plan.covers.length}
 			{@const solo = plan.covers.length === 1}
 			<div class="plan-hero-art" class:solo>
 				<CoverStrip covers={heroCovers} size={solo ? 'one' : 'fan'} priority />
@@ -426,10 +451,23 @@
 				<ul class="plan-byline">
 					{#each writers as a (a.slug)}
 						<li>
+							{#if a.slug === OWB_SLUG}
+								<!-- A translation, not a person: named as one, with no
+								     monogram ("OW" read as somebody's initials). -->
+								<span class="plan-writer text-body">
+									<Icon name="book" size={18} class="text-muted" />
+									<span
+										><a href={localizeHref(OWB_PATH)} class="text-accent hover:underline">{a.name}</a><span
+											class="text-muted">{' · '}{t('plans.owbNote')}</span
+										></span
+									>
+								</span>
+							{:else}
 							<a href={localizeHref(authorPath(a.slug))} class="plan-writer text-body text-accent hover:underline">
 								<Portrait slug={a.slug} name={a.name} url={a.photo_url} px={28} class="h-7 w-7" initialsClass="text-micro" decorative />
 								<span>{a.name}</span>
 							</a>
+							{/if}
 						</li>
 					{/each}
 				</ul>
@@ -438,6 +476,22 @@
 		<div class="plan-hero-about min-w-0">
 			{#if plan.description}
 				<p class="max-w-xl text-body text-muted" dir="auto">{plan.description}</p>
+			{/if}
+			{#if ribbon}
+				<div class="mt-4 max-w-xl">
+					<PlanRibbon
+						{groups}
+						{leads}
+						names={chipOf}
+						readIn={(g) => readIn(g.days)}
+						dateOf={(g) => {
+							const on = dateOf.get(g.first);
+							return on ? dateFmt.short.format(on) : '';
+						}}
+						{hue}
+						label="{plan.title}: {planBooks.map((b) => b.title).join(', ')}"
+					/>
+				</div>
 			{/if}
 			<p class="mt-3 text-small font-medium text-text">{factsLine}</p>
 			<!-- The pace, where the finish date it sets is said (the calendar has
@@ -577,7 +631,9 @@
 			<!-- The journey rail, once started: every day as a tick in its book's
 			     run — read, today, still to come, in the series segments' colours.
 			     Decorative: the read card's progress bar says it in words. -->
-			{#if started}
+			<!-- A plan of many books (the dense rail) is drawn by the hero's ribbon,
+			     which fills the same way: not said twice. -->
+			{#if started && !(ribbon && denseRail)}
 				<div class="plan-rail" class:dense={denseRail} aria-hidden="true">
 					{#each groups as g, gi (g.key)}
 						<div class="rail-seg" style="flex-grow: {g.days.length}">
@@ -636,7 +692,35 @@
 					<!-- One chip per book, pinned while the list scrolls: a jump to (and
 					     open of) that book's section. Anchors, so every day stays in the
 					     prerendered page. -->
-					{#if grouped}
+					{#if movements.length}
+						<!-- A plan with movements: its books under the stretch each
+						     belongs to, the lead book marked — four things to take in,
+						     not 27 chips in a row. Same jumps as the chips. -->
+						<nav class="plan-movements" aria-label={t('nav.books')} style:--plan-hue={hue}>
+							{#each movements as m (m.lead.key)}
+								{@const from = dateOf.get(m.first)}
+								<div class="movement">
+									<p class="text-small font-semibold text-text" dir="auto">
+										<span class="tabular-nums text-muted">{m.number}</span>{' · '}{chipOf.get(m.lead.key)}
+									</p>
+									<p class="text-micro text-muted">
+										{dayRange(m)}{#if from}{' · '}{dateFmt.short.format(from)}{/if}
+									</p>
+									<div class="mt-2 flex flex-wrap gap-1.5">
+										{#each m.groups as g (g.key)}
+											<a
+												class="tag"
+												class:lead={leads.has(g.key)}
+												href="#{groupId(g)}"
+												onclick={(e) => openSection(e, groupId(g))}
+												dir="auto">{chipOf.get(g.key)}</a
+											>
+										{/each}
+									</div>
+								</div>
+							{/each}
+						</nav>
+					{:else if grouped}
 						<nav
 							class="plan-jump chip-scroller"
 							use:scrollEdges
@@ -655,7 +739,13 @@
 						{#if grouped}
 							{@const read = readIn(g.days)}
 							{@const cover = g.bookSlug ? coverBySlug.get(g.bookSlug) : undefined}
-							<details id={groupId(g)} class="plan-group" open={hasNext || (openAt === null && gi === 0)}>
+							<details
+								id={groupId(g)}
+								class="plan-group"
+								class:lead={leads.has(g.key)}
+								style:--plan-hue={hue}
+								open={hasNext || (openAt === null && gi === 0)}
+							>
 								<summary class="plan-group-head">
 									{#if cover}<CoverStrip covers={[cover]} max={1} size="lg" />{/if}
 									<span class="min-w-0 flex-1">
@@ -872,6 +962,45 @@
 		border: 1px solid var(--border);
 		border-radius: var(--radius-card);
 		background: var(--surface);
+	}
+	/* A lead book's section (planMovements) carries the plan's hue down its
+	   leading edge, and on its days: the thread seen while the list scrolls. */
+	.plan-group.lead {
+		border-inline-start: 3px solid var(--plan-hue);
+	}
+	.plan-group.lead :global(.day-toggle:not([aria-pressed='true'])) {
+		border-color: color-mix(in srgb, var(--plan-hue) 60%, var(--border));
+	}
+	.plan-movements {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+		gap: 0.625rem;
+		margin-bottom: 1rem;
+	}
+	.movement {
+		padding: 0.75rem 0.875rem;
+		border: 1px solid var(--border);
+		border-inline-start: 3px solid var(--plan-hue);
+		border-radius: var(--radius-card);
+		background: var(--surface);
+	}
+	.movement .tag.lead {
+		border-color: color-mix(in srgb, var(--plan-hue) 55%, var(--border));
+		background: color-mix(in srgb, var(--plan-hue) 16%, var(--surface));
+		font-weight: 600;
+	}
+	.plan-hero-emblem {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		aspect-ratio: 1;
+		border: 1px solid color-mix(in srgb, var(--plan-hue) 35%, var(--border));
+		border-radius: var(--radius-card);
+		background: color-mix(in srgb, var(--plan-hue) 14%, var(--surface));
+	}
+	.plan-hero-emblem :global(svg) {
+		width: 62%;
+		height: 62%;
 	}
 	/* "Add to my calendar" (`?view=calendar`) lands on the days, clear of the
 	   app nav and the pinned chips too. */
