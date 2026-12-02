@@ -28,8 +28,8 @@
     ]
   },
   "new-testament-gospels-woven": {
-    "title": "一年读完新约，四福音穿插其间",
-    "description": "采用 Open Word Bible，每天一章读完整本新约：共260章，每周读五天正好一年，周末留作补读。不是先读完四卷福音书，而是让每卷福音书开启一年中的一段，书信紧随其后：马太福音，然后从使徒行传到哥林多后书；马可福音，然后从加拉太书到歌罗西书；路加福音，然后从帖撒罗尼迦前书到腓利门书；约翰福音，然后从希伯来书到启示录。每天大约五分钟，耶稣的生平永远不会离你超过几个月。",
+    "title": "一年读完新约：四福音穿插其间",
+    "description": "采用 Open Word Bible，每天一章、每周五天读完整本新约：260章正好读满一年，周末留作补读。每卷福音书开启一年中的一段，书信紧随其后，耶稣的生平永远不会离你超过几个月。每天大约四分钟。",
     "note": [
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh): book names as the owb-zh editions name them. AI-drafted; awaiting native review."
     ]
@@ -74,6 +74,13 @@
     "description": "用 Open Word Bible 读完整本圣经，从创世记到启示录依次读：365天读完全部1,189章。大多数日子读两到四章，大约十分钟，每天长度相近，并且不跨卷；诗篇一次读几篇，最短的书信各占一天。走过律法和历史，诗歌和先知，福音书、书信和新的创造。",
     "note": [
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old and New Testaments 2026-11-30). AI-drafted; awaiting native review."
+    ]
+  },
+  "grace-for-every-sinner": {
+    "title": "通往神的路：给每一个罪人的恩典",
+    "description": "用一个月的时间，读那最古老的好消息：巴克斯特向未归正的人发出的温柔呼召，慕迪讲通往神的路，还有司布真的《全是恩典》。这是关于罪人怎样得救、又怎样确知自己得救的最朴实的指南。",
+    "note": [
+      "Shipping with the-way-to-god.zh, a-call-to-the-unconverted.zh and all-of-grace.zh (step 4 of the zh launch). The title opens with the zh edition's own title (通往神的路); 《全是恩典》 is the shipped zh title of all-of-grace. AI-written; for native review with the books."
     ]
   }
 }

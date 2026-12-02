@@ -907,7 +907,14 @@ export const EMBLEM_ART = {
 		<ellipse cx="21.6" cy="41.4" rx="1.3" ry="2" transform="rotate(-38 21.6 41.4)" fill="${BRD}"/>
 		<ellipse cx="25.6" cy="35.6" rx="1.2" ry="1.8" transform="rotate(-42 25.6 35.6)" fill="${BRD}" fill-opacity=".75"/>
 		<ellipse cx="28.6" cy="36.6" rx="1.2" ry="1.8" transform="rotate(-42 28.6 36.6)" fill="${BRD}" fill-opacity=".75"/>
-		<ellipse cx="32.6" cy="30.4" rx="1" ry="1.5" transform="rotate(-48 32.6 30.4)" fill="${BRD}" fill-opacity=".5"/>`
+		<ellipse cx="32.6" cy="30.4" rx="1" ry="1.5" transform="rotate(-48 32.6 30.4)" fill="${BRD}" fill-opacity=".5"/>`,
+	// The New Testament with the Gospels woven through: four gold threads (the
+	// four Gospels) passing over and under the warp of the year.
+	'woven-gospels': `
+		<rect x="6" y="6" width="36" height="36" rx="4.5" fill="${CR}"/>
+		<path d="M8 13h32 M8 21h32 M8 29h32 M8 37h32" stroke="${GD}" stroke-width="4" stroke-linecap="round"/>
+		<path d="M12 8v32 M18 8v32 M24 8v32 M30 8v32 M36 8v32" stroke="${B}" stroke-width="3.2" stroke-linecap="round"/>
+		<path d="M8.8 13h6.4 M20.8 13h6.4 M32.8 13h6.4 M14.8 21h6.4 M26.8 21h6.4 M8.8 29h6.4 M20.8 29h6.4 M32.8 29h6.4 M14.8 37h6.4 M26.8 37h6.4" stroke="${G}" stroke-width="4"/>`
 } as const;
 
 export type EmblemName = keyof typeof EMBLEM_ART;

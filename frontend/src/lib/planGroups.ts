@@ -55,9 +55,30 @@ export function groupPlanDays(days: PlanDay[]): PlanGroup[] {
 	return groups;
 }
 
-/** A group's days cut into weeks of seven; a group of a week or less is one. */
-export function weeksOf(days: PlanDay[]): PlanDay[][] {
-	const weeks: PlanDay[][] = [];
-	for (let i = 0; i < days.length; i += WEEK) weeks.push(days.slice(i, i + WEEK));
+/** A week of the day list: its days and the number it is called by. */
+export interface PlanWeek {
+	number: number;
+	days: PlanDay[];
+}
+
+/**
+ * A group's days cut into weeks. Read every day, a week is seven of the
+ * group's own days, counted from the group's first ("Week 2" of Romans).
+ * Read on fewer days (`perWeek` 5 or 6), a week is a week of the PLAN — days
+ * 1–5, 6–10 … whichever book they fall in — and keeps the plan's number, so
+ * "we're on week 12" means the same on the page as on a printed schedule.
+ */
+export function weeksOf(days: PlanDay[], perWeek = WEEK): PlanWeek[] {
+	const weeks: PlanWeek[] = [];
+	if (perWeek >= WEEK) {
+		for (let i = 0; i < days.length; i += WEEK) weeks.push({ number: i / WEEK + 1, days: days.slice(i, i + WEEK) });
+		return weeks;
+	}
+	for (const d of days) {
+		const number = Math.floor((d.day - 1) / perWeek) + 1;
+		const cur = weeks.at(-1);
+		if (cur?.number === number) cur.days.push(d);
+		else weeks.push({ number, days: [d] });
+	}
 	return weeks;
 }

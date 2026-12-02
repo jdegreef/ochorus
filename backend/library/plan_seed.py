@@ -334,6 +334,69 @@ NEW_TESTAMENT_GOSPELS_WOVEN = (
     ("revelation", 22),
 )
 
+# A verse to carry through each week of a plan: one from that week's own
+# readings, in reading order, as ``(book slug, English reference)``. The plan
+# page quotes it at the head of the week (``PlanDetailSerializer.get_verses``),
+# in the plan's language, from the bundled Open Word Bible. For the New
+# Testament year that is 52: one for each week of five chapters
+# (``tests_topics_plans`` checks each falls in its own week and resolves).
+PLAN_WEEK_VERSES = {
+    "new-testament-gospels-woven": (
+        ("gospel-of-matthew", "Matthew 5:16"),
+        ("gospel-of-matthew", "Matthew 6:33"),
+        ("gospel-of-matthew", "Matthew 11:28"),
+        ("gospel-of-matthew", "Matthew 16:24"),
+        ("gospel-of-matthew", "Matthew 22:37"),
+        ("gospel-of-matthew", "Matthew 28:19"),
+        ("acts-of-the-apostles", "Acts 4:12"),
+        ("acts-of-the-apostles", "Acts 10:43"),
+        ("acts-of-the-apostles", "Acts 16:31"),
+        ("acts-of-the-apostles", "Acts 20:24"),
+        ("acts-of-the-apostles", "Acts 26:18"),
+        ("romans", "Romans 1:16"),
+        ("romans", "Romans 8:28"),
+        ("romans", "Romans 12:2"),
+        ("1-corinthians", "1 Corinthians 1:18"),
+        ("1-corinthians", "1 Corinthians 6:19"),
+        ("1-corinthians", "1 Corinthians 13:13"),
+        ("1-corinthians", "1 Corinthians 15:58"),
+        ("2-corinthians", "2 Corinthians 5:17"),
+        ("2-corinthians", "2 Corinthians 12:9"),
+        ("gospel-of-mark", "Mark 1:15"),
+        ("gospel-of-mark", "Mark 8:34"),
+        ("gospel-of-mark", "Mark 10:45"),
+        ("galatians", "Galatians 2:20"),
+        ("ephesians", "Ephesians 2:8"),
+        ("philippians", "Philippians 1:6"),
+        ("philippians", "Philippians 4:6"),
+        ("gospel-of-luke", "Luke 2:11"),
+        ("gospel-of-luke", "Luke 6:31"),
+        ("gospel-of-luke", "Luke 11:9"),
+        ("gospel-of-luke", "Luke 15:7"),
+        ("gospel-of-luke", "Luke 19:10"),
+        ("gospel-of-luke", "Luke 24:6"),
+        ("1-thessalonians", "1 Thessalonians 5:16"),
+        ("1-timothy", "1 Timothy 6:6"),
+        ("2-timothy", "2 Timothy 3:16"),
+        ("gospel-of-john", "John 1:14"),
+        ("gospel-of-john", "John 3:16"),
+        ("gospel-of-john", "John 11:25"),
+        ("gospel-of-john", "John 15:5"),
+        ("gospel-of-john", "John 20:31"),
+        ("hebrews", "Hebrews 4:16"),
+        ("hebrews", "Hebrews 11:1"),
+        ("james", "James 1:22"),
+        ("1-peter", "1 Peter 1:3"),
+        ("1-peter", "1 Peter 5:7"),
+        ("1-john", "1 John 4:19"),
+        ("revelation", "Revelation 1:8"),
+        ("revelation", "Revelation 3:20"),
+        ("revelation", "Revelation 12:11"),
+        ("revelation", "Revelation 14:13"),
+        ("revelation", "Revelation 21:4"),
+    ),
+}
+
 # Curated plans that walk through SEVERAL works in order. An item is a book
 # slug (the whole book, chapter by chapter), ``chapters(slug, first, last)``
 # (a span of one book) or ``article(slug)`` (one day reading that article).
@@ -1225,15 +1288,12 @@ CURATED_PLANS = [
     ),
     (
         "new-testament-gospels-woven",
-        "The New Testament in a Year, the Gospels Woven Through",
-        "The whole New Testament in the Open Word Bible, one chapter a day: all "
-        "260 chapters, so five days a week fill a year and leave the weekend to "
-        "catch up. Rather than reading the four Gospels first, each one opens a "
-        "stretch of the year and the letters follow it: Matthew, then Acts to 2 "
-        "Corinthians; Mark, then Galatians to Colossians; Luke, then 1 "
-        "Thessalonians to Philemon; John, then Hebrews to Revelation. About "
-        "five minutes a day, and the life of Jesus is never more than a few "
-        "months away.",
+        "The New Testament in a Year: the Gospels Woven Through",
+        "The whole New Testament in the Open Word Bible, one chapter a day, "
+        "five days a week: 260 chapters fill a year and leave the weekends to "
+        "catch up. Each Gospel opens a stretch of the year and the letters "
+        "follow it, so the life of Jesus is never more than a few months "
+        "away. About four minutes a day.",
         # first=2: an Open Word Bible edition's chapter 1 is its introduction.
         [chapters(slug, 2, n + 1) for slug, n in NEW_TESTAMENT_GOSPELS_WOVEN],
     ),

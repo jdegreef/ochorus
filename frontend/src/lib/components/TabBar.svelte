@@ -16,6 +16,8 @@
 		BIBLE_NAV
 	} from '$lib/contentNav';
 	import { holdFlag, TABBAR_FLAG } from '$lib/presenceFlag';
+	import { goto } from '$app/navigation';
+	import { appNav } from '$lib/appNav.svelte';
 
 	/**
 	 * The phone app bar, in thumb reach; the layout decides where it shows.
@@ -46,10 +48,16 @@
 	const routeId = $derived($page.route.id ?? '');
 	const under = (prefixes: string[]) => prefixes.some((p) => routeId === p || routeId.startsWith(`${p}/`));
 
-	type Tab = { href: string; label: string; icon: IconName; active: boolean };
+	type Tab = { href: string; label: string; icon: IconName; active: boolean; section?: string };
 	const LEFT = $derived<Tab[]>([
 		{ href: localizeHref('/'), label: t('nav.home'), icon: 'grid', active: routeId === '/' },
-		{ href: localizeHref('/books'), label: t('common.library'), icon: 'book', active: under(LIBRARY) }
+		{
+			href: localizeHref('/books'),
+			label: t('common.library'),
+			icon: 'book',
+			active: under(LIBRARY),
+			section: 'library'
+		}
 	]);
 	const RIGHT = $derived<Tab[]>([
 		{
@@ -64,6 +72,21 @@
 		}
 	]);
 	const showFeedback = $derived(auth.enabled && !!auth.user);
+
+	// In the installed app the Library tab returns to the shelf page it was
+	// left on (app-navigation idea #5); tapped while in the Library it goes to
+	// the Books front, as its href says.
+	const inLibrary = $derived(under(LIBRARY));
+	$effect(() => {
+		if (inLibrary) appNav.rememberSection('library', $page.url.pathname + $page.url.search);
+	});
+	function onTab(e: MouseEvent, tab: Tab) {
+		if (!tab.section || e.metaKey || e.ctrlKey) return;
+		const target = appNav.sectionTarget(tab.section, inLibrary);
+		if (!target) return;
+		e.preventDefault();
+		void goto(target);
+	}
 </script>
 
 {#snippet tabLink(tab: Tab)}
@@ -72,6 +95,7 @@
 		class="tab"
 		class:active={tab.active}
 		aria-current={tab.active ? 'page' : undefined}
+		onclick={(e) => onTab(e, tab)}
 	>
 		<span class="tab-icon"><Icon name={tab.icon} size={22} /></span>
 		<span class="tab-label">{tab.label}</span>
