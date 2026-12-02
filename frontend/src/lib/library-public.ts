@@ -1544,6 +1544,10 @@ export interface PlanDay {
 	entry_date?: string;
 	book_title: string;
 	chapter_title: string;
+	/** A Bible chapter's first section heading ("The Sermon on the Mount"): what
+	 *  the day is about, where the title is only a number. "" for other books;
+	 *  absent from an API behind this build. */
+	heading?: string;
 	word_count: number;
 	/** The book has a published Modern English edition — so a day's link can
 	 *  honour "Prefer Modern English". Optional: a plan page prerendered before

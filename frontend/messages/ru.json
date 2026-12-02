@@ -323,6 +323,7 @@
   "plans_week": "Неделя %n%",
   "plans_read_of": "Прочитано: %n% из %m%",
   "plans_about_book": "Об этой книге",
+  "plans_book_intro": "Введение к этой книге",
   "plans_about_min_per_day": "около %n% минут в день",
   "plans_finish_if_start": "закончите %d%, если начнёте сегодня",
   "plans_finish_reading_daily": "закончите %d%, читая каждый день",

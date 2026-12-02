@@ -1,6 +1,7 @@
 import re
 from collections import Counter
 from functools import reduce
+from html import unescape
 from operator import or_
 
 from django.db.models import Case, Count, Q, QuerySet, Sum, Value, When
@@ -2827,7 +2828,35 @@ def plan_chapter_index(plans, language, with_openings=False):
             )
         )
         fields.append("opening")
+        # The start of the body itself, for the day list's section heading
+        # (``chapter_heading``): a Bible chapter is named only by its number.
+        rows = rows.annotate(
+            head=Case(
+                When(chapters_of(firsts), then=Substr("body_html", 1, HEADING_WINDOW)),
+                default=Value(""),
+            )
+        )
+        fields.append("head")
     return {(c["book__slug"], c["order"]): c for c in rows.values(*fields)}
+
+
+#: How far into a chapter's HTML the day list looks for its first heading.
+#: Most Open Word Bible chapters open on one; a chapter that continues the
+#: last one's section reaches its first within a few verses.
+HEADING_WINDOW = 1500
+
+_FIRST_HEADING = re.compile(r"<h([2-4])[^>]*>([^<]{1,80})</h\1>")
+
+#: The Bible's byline (``build_owb_book.AUTHOR_SLUG``).
+OWB_AUTHOR_SLUG = "open-word-bible"
+
+
+def chapter_heading(html: str) -> str:
+    """The first section heading in ``html`` ("The Sermon on the Mount"), or
+    "". Plain text only: a heading holding markup is skipped rather than
+    stripped, so nothing but the translation's own words reaches the list."""
+    m = _FIRST_HEADING.search(html or "")
+    return unescape(m[2]).strip() if m else ""
 
 
 def plan_book_index(plans, language):
@@ -2923,6 +2952,8 @@ def _plan_reading(day, chapters, articles, entries):
         "book_title": c["book__title"],
         "word_count": sum(r["word_count"] for r in run),
         "opening": c.get("opening", ""),
+        # A day of several chapters is named by its span, not one's heading.
+        "head": c.get("head", "") if len(run) == 1 else "",
     }
 
 
@@ -2971,12 +3002,17 @@ class PlanDaySerializer(serializers.ModelSerializer):
     # The verse the day's chapter opens on ("Ruth 1:16"), or "" — the day list
     # wears it as a chip, so a reader sees what each day is about.
     key_verse = serializers.CharField(read_only=True, default="")
+    # What the day's chapter is about, in the translation's own words: the
+    # first section heading of a Bible chapter ("The Sermon on the Mount"),
+    # whose title is only its number. "" for every other book, whose chapter
+    # titles already say.
+    heading = serializers.CharField(read_only=True, default="")
 
     class Meta:
         model = PlanDay
         fields = [
             "day", "book_slug", "chapter_order", "chapter_count", "article_slug",
-            "entry_date", "book_title", "chapter_title", "word_count", "has_modern_edition", "key_verse",
+            "entry_date", "book_title", "chapter_title", "word_count", "has_modern_edition", "key_verse", "heading",
         ]
 
 
@@ -3024,6 +3060,7 @@ class PlanDetailSerializer(PlanListSerializer):
 
     def get_days(self, obj):
         days = list(obj.days.all())
+        books = self._books(obj)
         # Titles and lengths come from the same page-wide indexes the card
         # fields read (``_reading``), so nothing is fetched a fourth time here.
         # Modern English is an English edition: a plan in any other language
@@ -3048,6 +3085,12 @@ class PlanDetailSerializer(PlanListSerializer):
             # Only the detail view's index carries openings; any other caller
             # (the serializer used directly) just gets no chips.
             d.key_verse = epigraph_reference(r.get("opening", ""))
+            book = books.get(d.book_slug)
+            d.heading = (
+                chapter_heading(r.get("head", ""))
+                if book and book.author.slug == OWB_AUTHOR_SLUG
+                else ""
+            )
         return PlanDaySerializer(days, many=True).data
 
 
