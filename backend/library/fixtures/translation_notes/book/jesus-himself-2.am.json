@@ -12,13 +12,6 @@
  "references": [
   {
    "reference": "Luke 24:31",
-   "block_index": -1,
-   "chapter_order": 1,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
-  },
-  {
-   "reference": "Luke 24:31",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 1,
