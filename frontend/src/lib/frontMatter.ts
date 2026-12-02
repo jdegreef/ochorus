@@ -11,10 +11,19 @@
  * Deliberately narrow: English titles only (the titles this was checked
  * against), and never "Introduction", which in this library is usually the
  * author's own opening argument (127 English books start with one) rather than
- * something to step over.
+ * something to step over. The WHOLE title must be front matter: "The Preface
+ * to the Lord's Prayer" is Watson's exposition itself, and "The Epistle
+ * Dedicatory, and Chapter I: Introduction" carries the work's first chapter.
  */
-const FRONT_MATTER =
-	/^(?:(?:the\s+)?(?:author[’']s\s+|editor[’']s\s+|translator[’']s\s+|lecturer[’']s\s+)?(?:preface|prefatory\s+note|foreword|dedication|epistle\s+dedicatory|apology(?:\s+for\s+his\s+book)?)|to\s+the\s+reader)\b/i;
+const FRONT_MATTER = new RegExp(
+	'^(?:the\\s+)?(?:short\\s+)?' +
+		"(?:(?:author|editor|translator|lecturer|reporter)[’']s\\s+)?" +
+		'(?:preface|prefatory\\s+note|foreword|dedication|epistle\\s+dedicatory|' +
+		'apology(?:\\s+for\\s+his\\s+book)?|advertisement(?:\\s+by\\s+the\\s+\\w+)?|' +
+		'(?:an\\s+advertisement|(?:the\\s+)?epistle)\\s+to\\s+the\\s+reader|to\\s+the\\s+reader)' +
+		'(?:\\s+to\\s+the\\s+(?:reader|\\w+\\s+edition))?\\.?$',
+	'i'
+);
 
 export function isFrontMatter(title: string, language: string): boolean {
 	return language === 'en' && FRONT_MATTER.test(title.trim());

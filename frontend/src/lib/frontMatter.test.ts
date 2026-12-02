@@ -10,7 +10,12 @@ describe('isFrontMatter', () => {
 		'To the Reader',
 		'Dedication',
 		'The Epistle Dedicatory',
-		'Foreword'
+		'Foreword',
+		'Advertisement by the Reporter',
+		'An Advertisement to the Reader',
+		'The Epistle to the Reader',
+		'Short Preface',
+		'Preface to the Second Edition'
 	])('steps over %s', (title) => expect(isFrontMatter(title, 'en')).toBe(true));
 
 	it.each([

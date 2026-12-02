@@ -18,7 +18,6 @@
 	import { localizeHref as localeHome, getTextDirection, type locales } from '$lib/paraglide/runtime';
 	import { onMount } from 'svelte';
 	import { LISTEN_ENABLED } from '$lib/listenFlag';
-	import { series_card_languages } from '$lib/paraglide/messages.js';
 
 	/**
 	 * The logged-out home's hero (HomeMarketing): what the reader gets, said
@@ -50,8 +49,8 @@
 	// real GET to /search (works with no JS); with JS we intercept and navigate
 	// client-side so it stays in the SPA.
 	let query = $state('');
-	// The reader's own language and an "In N languages" pill (a bare "+13"
-	// didn't say languages to the visitor who needs it most — site review,
+	// The reader's own language and a "Languages" pill with a globe (a bare
+	// "+13" didn't say languages to the visitor who needs it most — site review,
 	// 2 Dec 2026); the rest open on tap. Thirteen
 	// pills took four rows on a phone and pushed the library button and the
 	// Today card out of the first screen; on a wide screen their three rows were
@@ -209,7 +208,7 @@
 							class="lang-pill lang-more"
 							aria-expanded="false"
 							onclick={() => (allLanguages = true)}
-							><Icon name="globe" size={16} />{series_card_languages({ count: languages.length })}</button
+							><Icon name="globe" size={16} />{t('footer.languages')}</button
 						>
 					{/if}
 				</nav>
@@ -382,7 +381,7 @@
 		border-color: var(--accent);
 		color: var(--accent);
 	}
-	/* Every width (see allLanguages): the reader's language first, then "+N";
+	/* Every width (see allLanguages): the reader's language first, then "Languages";
 	   the other pills wait for the tap. A 44px target on a phone, with room to
 	   spare now the row is one line. */
 	.lang-rest {

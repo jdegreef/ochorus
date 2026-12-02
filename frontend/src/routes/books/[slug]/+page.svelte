@@ -964,12 +964,14 @@
 										: ''}</span
 								>{/if}</a
 						>
+						{#if !book.daily}{@render reassurance()}{/if}
 						{#if fresh && storyOrder != null}
-							<a href={readHref(firstOrder)} class="text-small text-muted underline hover:text-text" dir="auto"
-								>{t('book.frontMatterFirst').replace('%t%', book.chapters[0].title)}</a
+							<!-- The front matter the button stepped over, one tap away. A
+							     replacer function, so a "$&" in a title stays text. -->
+							<a href={readHref(firstOrder)} class="py-1 text-small text-muted underline hover:text-text" dir="auto"
+								>{t('book.frontMatterFirst').replace('%t%', () => book.chapters[0].title)}</a
 							>
 						{/if}
-						{#if !book.daily}{@render reassurance()}{/if}
 						{#if listenWhole}
 							<!-- A book of the Bible, listened to straight through: its first
 							     chapter opens already reading aloud, and the reader's roll-over
@@ -1983,12 +1985,16 @@
 	   doesn't compete with the read button. */
 	.about-meta a,
 	.also-in-link {
-		/* Inline padding grows the hit area to 24px (WCAG 2.2) without moving the line. */
-		padding-block: 0.25rem;
 		color: var(--text);
 		text-decoration: underline;
 		text-decoration-color: var(--border-strong);
 		text-underline-offset: 0.2em;
+	}
+	/* One line, never wrapped: inline padding grows its hit area to 24px
+	   (WCAG 2.2) without moving the line. (The Topics and Scripture links wrap,
+	   so the same padding there would overlap the line above.) */
+	.also-in-link {
+		padding-block: 0.25rem;
 	}
 	.about-meta a:hover,
 	.also-in-link:hover {
