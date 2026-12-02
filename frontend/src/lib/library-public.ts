@@ -2211,6 +2211,18 @@ export interface ScriptureNeighbour {
 export const listScripturePages = (f?: Fetch) =>
 	apiFetch<ScripturePageEntry[]>('/api/library/scripture/pages/', {}, f);
 
+/** What the /scripture/ hub draws: every chapter page, each book's most-cited
+ *  verse pages (`scriptureIndex.TOP_VERSES_PER_BOOK`), and how many verse pages
+ *  there are. The full list rode inside the prerendered hub as 866 KB of
+ *  inlined JSON; this is the part the page shows. */
+export interface ScriptureHubList {
+	pages: ScripturePageEntry[];
+	verse_count: number;
+}
+
+export const listScriptureHub = (f?: Fetch) =>
+	apiFetch<ScriptureHubList>('/api/library/scripture/pages/?hub=1', {}, f);
+
 /** One Bible book across the library — the /scripture/<book>/ page. */
 export interface ScriptureBookPage {
 	book: { slug: string; title: string; order: number };

@@ -807,6 +807,7 @@
   "book_meta_fallback": "%title% በ%name% — በOchorus ላይ በነጻ ያንብቡ።",
   "book_meta_download": "በ%formats% በነጻ ያውርዱ።",
   "book_title_tag": "%title% በ%name% — በመስመር ላይ በነጻ ያንብቡ — Ochorus",
+  "book_title_tag_imprint": "%title% — በመስመር ላይ በነጻ ያንብቡ — Ochorus",
   "chapter_title_tag": "%chapter% — %title% በ%name% — Ochorus",
   "book_other_titles": "ሌሎች ርዕሶች",
   "book_about_work": "ስለዚህ መጽሐፍ",

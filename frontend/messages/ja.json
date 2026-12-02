@@ -807,6 +807,7 @@
   "book_meta_fallback": "%name%『%title%』 — Ochorus で無料で読めます。",
   "book_meta_download": "%formats% を無料でダウンロード。",
   "book_title_tag": "%name%『%title%』 — オンラインで無料で読む — Ochorus",
+  "book_title_tag_imprint": "『%title%』 — オンラインで無料で読む — Ochorus",
   "chapter_title_tag": "%chapter% — %name%『%title%』 — Ochorus",
   "book_other_titles": "ほかの本",
   "book_about_work": "この本について",

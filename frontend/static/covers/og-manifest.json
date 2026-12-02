@@ -27093,6 +27093,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/daughters-of-the-king-1": {
+			"ground": "2b9c46306ea03f71da50eab9d7d884779a6b335d364daaa0ab5814bd0149cfee",
+			"style": "young",
+			"volume": "1",
+			"script": "japanese",
+			"fonts": "d3c71f38fbc38781e7908b9a4e73664fede6a3a4694b5a812348b8338007941c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/divine-healing": {
 			"ground": "3810a3bb1166ab3df55628839e80557ef1f160e3525d52988633618f0f679e78",
 			"style": "devotional",
