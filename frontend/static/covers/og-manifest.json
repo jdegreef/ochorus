@@ -27153,6 +27153,36 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/godliness": {
+			"ground": "34dcab6a7b878ee9019fdfc2f9710197831914f2a040b1c35bf4c48404124a97",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "3f21a57c6c1a774cb811802f016136f7deeca3393b9d2168e9db87744ae6689e",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[166, 106, 434, 135]
+				],
+				"title": [
+					[217, 344, 383, 454]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				288,
+				512
+			]
+		},
 		"ja/grace-abounding": {
 			"ground": "25bee3d9ac5d759fd0ac01bfda7215766bb65a5d335e289822816a53b3917d76",
 			"style": "press",
