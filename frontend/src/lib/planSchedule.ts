@@ -48,6 +48,12 @@ export function schedulePlan<T>(items: T[], start: Date, rule: ReadingDays): { i
 	return out;
 }
 
+/** The date a plan of `dayCount` readings ends on, from `start` on `rule`. */
+export function planEndDate(dayCount: number, start: Date, rule: ReadingDays): Date {
+	const days = schedulePlan(Array.from({ length: Math.max(1, dayCount) }), start, rule);
+	return days[days.length - 1].date;
+}
+
 /**
  * Plans written for a pace other than every day: the church's New Testament
  * year is 260 chapters, five a week for 52 weeks, with the weekend to catch

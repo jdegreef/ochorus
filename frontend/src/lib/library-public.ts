@@ -1268,6 +1268,13 @@ export const listSermons = (language = 'en', f?: Fetch) =>
 export const listSermonPicks = (language = 'en') =>
 	apiFetch<SermonPick[]>(`/api/library/sermons/?language=${language}&fields=pick`);
 
+/** One sermon's outline (its main points), for the shelf's Sermon of the day
+ *  band — `?fields=outline`, so the body never comes with it. */
+export const getSermonOutline = (slug: string, language = 'en') =>
+	apiFetch<{ slug: string; main_points: string[] }>(
+		`/api/library/sermons/${encodeURIComponent(slug)}/?language=${language}&fields=outline`
+	);
+
 // Every language the library supports publishing in — not just ones that
 // already have content — so the admin import picker can start a new language.
 export const listImportLanguages = () =>
@@ -2211,6 +2218,18 @@ export interface ScriptureNeighbour {
 export const listScripturePages = (f?: Fetch) =>
 	apiFetch<ScripturePageEntry[]>('/api/library/scripture/pages/', {}, f);
 
+/** What the /scripture/ hub draws: every chapter page, each book's most-cited
+ *  verse pages (`scriptureIndex.TOP_VERSES_PER_BOOK`), and how many verse pages
+ *  there are. The full list rode inside the prerendered hub as 866 KB of
+ *  inlined JSON; this is the part the page shows. */
+export interface ScriptureHubList {
+	pages: ScripturePageEntry[];
+	verse_count: number;
+}
+
+export const listScriptureHub = (f?: Fetch) =>
+	apiFetch<ScriptureHubList>('/api/library/scripture/pages/?hub=1', {}, f);
+
 /** One Bible book across the library — the /scripture/<book>/ page. */
 export interface ScriptureBookPage {
 	book: { slug: string; title: string; order: number };
@@ -2399,6 +2418,14 @@ export interface SavedQuote extends Quote {
 /** The /quotes index's featured pool — short reviewed quotes, writers interleaved. */
 export const listFeaturedQuotes = (f?: Fetch) =>
 	apiFetch<SavedQuote[]>('/api/library/quotes/featured/', {}, f);
+
+/** The featured pool's sermon quotations only — the lines the Sermons shelf
+ *  hangs between its rows. Filtered here as well, so an API from before
+ *  `?kind=sermon` still yields only sermons. */
+export const listSermonQuotes = async (f?: Fetch) =>
+	(await apiFetch<SavedQuote[]>('/api/library/quotes/featured/?kind=sermon', {}, f)).filter(
+		(q) => q.source.kind === 'sermon'
+	);
 
 // --- Glossary examples -----------------------------------------------------------
 

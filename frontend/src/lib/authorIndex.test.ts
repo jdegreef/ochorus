@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { authorIndex, countWriters, filingKey, filingName, filterIndex, foldEditions, indexRows, initialOf, withPin } from './authorIndex';
+import { authorIndex, countWriters, filingKey, filingName, filterIndex, foldEditions, indexRows, initialOf, railLetters, withPin } from './authorIndex';
 
 const author = (slug: string, name: string) => ({
 	slug,
@@ -19,6 +19,24 @@ describe('initialOf', () => {
 		expect(initialOf('  étienne')).toBe('E');
 		expect(initialOf('Ángel')).toBe('A');
 		expect(initialOf('1st Writer')).toBe('#');
+	});
+
+	it('files a name in another script under its own letter', () => {
+		expect(initialOf('Беньян, Джон')).toBe('Б');
+		expect(initialOf('جون بنيان')).toBe('ج');
+		expect(initialOf('존 번연')).toBe('ᄌ');
+		expect(initialOf('Ørsted')).toBe('#');
+	});
+});
+
+describe('railLetters', () => {
+	it('keeps the full A–Z for Latin names', () => {
+		expect(railLetters(new Set(['B', 'T']))).toHaveLength(26);
+		expect(railLetters(new Set(['B', '#'])).at(-1)).toBe('#');
+	});
+
+	it('lists the letters present for another script', () => {
+		expect(railLetters(new Set(['С', 'Б', '#']))).toEqual(['Б', 'С', '#']);
 	});
 });
 

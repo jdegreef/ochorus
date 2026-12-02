@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { filingKey, initialOf } from '$lib/authorIndex';
+	import { filingKey, initialOf, railLetters } from '$lib/authorIndex';
 	import { onMount, tick } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/stores';
@@ -347,7 +347,6 @@
 
 	// A–Z jump targets for the name sort: first writer per initial letter. Each
 	// card already carries id={slug} + scroll-mt, so the rail links to #<slug>.
-	const AZ = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 	const firstByLetter = $derived.by(() => {
 		const m = new Map<string, string>();
 		if (filters.values.sort !== 'name') return m;
@@ -685,7 +684,7 @@
 				     first, then scroll. -->
 				<AzRail
 					class="sm:ms-auto"
-					letters={AZ}
+					letters={railLetters(new Set(firstByLetter.keys()))}
 					present={(l) => firstByLetter.has(l)}
 					onjump={(l) => jumpTo(firstByLetter.get(l)!)}
 					label={t('bios.jumpAz')}

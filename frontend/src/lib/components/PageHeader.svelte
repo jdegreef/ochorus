@@ -27,7 +27,8 @@
 		title,
 		tagline = '',
 		meta,
-		srOnly = false
+		srOnly = false,
+		children
 	}: {
 		/** Optional kicker above the title, e.g. "SERMONS". Rendered uppercase. */
 		eyebrow?: string;
@@ -43,6 +44,12 @@
 		 * header, design review #25). Tagline and meta are dropped with it.
 		 */
 		srOnly?: boolean;
+		/**
+		 * Words a shelf keeps under its title, before the tagline — the Sermons
+		 * shelf's epigraph, a verse from the reader's own Bible. Words, not a
+		 * device: the design-review rule above still holds.
+		 */
+		children?: Snippet;
 	} = $props();
 </script>
 
@@ -54,11 +61,12 @@
 			<p class="eyebrow mb-2 text-accent">{eyebrow}</p>
 		{/if}
 		<h1 class="text-h1 mb-2">{title}</h1>
+		{@render children?.()}
 		{#if tagline || meta}
 			<p class="max-w-2xl text-body text-muted">
-				{#if tagline}{tagline}{#if meta}{' '}{/if}{/if}{#if meta}<span class="page-header-count"
-						>{@render meta()}</span
-					>{/if}
+				{#if tagline}{tagline}{#if meta}{' '}{/if}{/if}{#if meta}<span class="page-header-count">
+						{@render meta()}
+					</span>{/if}
 			</p>
 		{/if}
 	</header>
