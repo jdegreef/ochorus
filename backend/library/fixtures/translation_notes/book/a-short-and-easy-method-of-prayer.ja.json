@@ -3,7 +3,7 @@
  "slug": "a-short-and-easy-method-of-prayer",
  "language": "ja",
  "job_issue": 8119,
- "pull_request": null,
+ "pull_request": 10308,
  "note": [
   "Scripture authority is the Open Word Bible (OWB), Japanese, Balanced edition (CC0), bundled as library/data/bible/owb-ja-b.json.gz and read offline (owb-ja).",
   "A `mined` row is a verbatim OWB span (the whole verse, or the shortest span carrying the quoted clause; pieces joined with …… where Guyon drops words). `self_rendered` rows are allusions and paraphrases in Guyon's own voice, the deuterocanonical books OWB does not carry (Wisdom, Sirach), and places where she argues from a reading OWB does not have, left as the translator's prose."
