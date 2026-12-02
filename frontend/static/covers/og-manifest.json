@@ -28555,6 +28555,38 @@
 				361
 			]
 		},
+		"ja/rise-up-men-of-god-2": {
+			"ground": "a04e6e422364e28e54a3101ef1b01c2730bd363712482162233d69130628be0b",
+			"style": "originals",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "7add7a083ba794d365d35056cd1bd3c0a2c80e152710d32e459de83ec748d561",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[115, 299, 485, 375],
+					[116, 382, 239, 458],
+					[239, 382, 484, 458]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				296,
+				499
+			]
+		},
 		"ja/rooted-1": {
 			"ground": "7d31fc8bdd1f76b96bc4e2c61607aec703d92b158368e534c7494ae1640bb57a",
 			"style": "young",
