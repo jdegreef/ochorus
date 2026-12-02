@@ -13,6 +13,66 @@ const copy: NewFaithCopy = {
 	],
 	free: 'Everything here is free, on any phone. You don’t need an account.',
 
+	signoff: {
+		text: 'Of this I am convinced: the one who started a good work in you will keep working at it until it is finished on the day of Christ Jesus.',
+		ref: 'Philippians 1:6',
+		version: 'OWB'
+	},
+	chapters: {
+		label: 'On this page',
+		tonight: 'Tonight',
+		week: 'This week',
+		month: 'This month',
+		life: 'For life'
+	},
+	tonight: {
+		eyebrow: 'Tonight',
+		minutes: 'About %m% minutes',
+		day: 'Day 1: %t%',
+		items: ['Read Day 1 of the plan', 'Pray, in your own words', 'Come back tomorrow for Day 2']
+	},
+	welcomeBack: {
+		title: 'Welcome back. Day %n% is ready.',
+		body: 'Pick up where you left off. One short reading is enough for today.',
+		button: 'Continue with Day %n%',
+		bar: 'Day %n% · Continue',
+		doneTitle: 'You finished the plan. Well done.',
+		doneButton: 'Choose what to read next'
+	},
+	truths: {
+		heading: 'Three things that are true of you now',
+		note: 'Whatever you feel tonight, God says this about you.',
+		items: [
+			['You are forgiven.', '1 John 1:9'],
+			['You are God’s child.', 'John 1:12'],
+			['You are at peace with God.', 'Romans 5:1']
+		]
+	},
+	feelings: {
+		heading: 'However you feel is normal',
+		body: 'You might feel joy, or relief, or not much at all. All of these are normal. Your faith rests on what God has done, not on how you feel tonight.'
+	},
+	notYet: {
+		heading: 'What not to worry about yet',
+		items: [
+			'Understanding every part of the Bible',
+			'Knowing the “right” way to pray',
+			'Fixing your whole life this week',
+			'Having an answer for everyone who asks'
+		]
+	},
+	questionTabs: {
+		label: 'Questions',
+		order: 'In order',
+		struggling: 'When it’s hard',
+		quick: 'Quick answers'
+	},
+	wordsAll: 'See all ten words',
+	closeSteps: {
+		tonight: ['Tonight', 'Read Day 1, and pray in your own words.'],
+		tomorrow: ['Tomorrow', 'Come back for Day 2. One short reading is enough.'],
+		sunday: ['Sunday', 'Go to church. Ask the person who sent you where they go.']
+	},
 	startPlan: 'Start Day 1 tonight',
 	planMeta: 'New to the Faith: one short reading a day for %n% days.',
 	firstBookEyebrow: 'Your first book',
@@ -75,8 +135,8 @@ const copy: NewFaithCopy = {
 			church: ['Go to church this Sunday', 'Look for one that teaches the Bible']
 		}
 	},
-	pathHeading: 'Seven first questions, in order',
-	pathNote: 'Each one is a short read. Take one a day, or all seven this week.',
+	pathHeading: 'What just happened to me?',
+	pathNote: 'Seven short answers, in order. Take one a day, or all seven this week.',
 	pathStep: 'Step %n%',
 	askingHeading: 'Questions you might be asking',
 	askingNote: 'Every new Christian asks these. You are not the first.',
@@ -85,18 +145,18 @@ const copy: NewFaithCopy = {
 		again: 'I’ve messed up again',
 		now: 'What do I do now?'
 	},
-	ladderHeading: 'Three books to start with',
-	ladderNote: 'Read them in this order. Each one builds on the last.',
+	ladderHeading: 'What should I read first?',
+	ladderNote: 'Three books, in this order. Each one builds on the last.',
 	rungs: ['First', 'Next', 'Then'],
 	simpler: 'In simpler words',
-	bibleHeading: 'Reading the Bible',
+	bibleHeading: 'Where do I start in the Bible?',
 	bibleBody:
 		'The Bible is a library of 66 books. You don’t start at page one. Begin with a Gospel, the story of Jesus, and let the rest open up from there.',
 	bibleStart: 'Where to start in the Bible',
 	bibleStory: 'The whole story in one sitting',
 	noBible:
 		'You don’t need to own a Bible. Every verse mentioned in a reading here opens with one tap.',
-	wordsHeading: 'Ten words to know',
+	wordsHeading: 'What do these Christian words mean?',
 	wordsNote:
 		'Christians use some words you may not have heard before. Here are the ten that matter most, each in one plain sentence.',
 	wordsMore: 'All the words, explained',
@@ -116,8 +176,8 @@ const copy: NewFaithCopy = {
 		note: 'On a day you feel far from God, read these. They say what is true of you now, whatever you feel.',
 		version: 'OWB'
 	},
-	dailyHeading: 'Ten minutes a day',
-	dailyNote: 'Three small habits that carry a new Christian a long way.',
+	dailyHeading: 'What do I do each day?',
+	dailyNote: 'Ten minutes, three small habits. They carry a new Christian a long way.',
 	daily: {
 		read: ['Read', 'One short reading. The plan sets it out for you, a day at a time.'],
 		pray: ['Pray', 'Talk to God in your own words. If you don’t know what to say, pray a Psalm.'],

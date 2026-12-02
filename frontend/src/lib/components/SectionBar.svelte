@@ -7,7 +7,7 @@
 	lit tab in view.
 -->
 <script lang="ts">
-	import { tick } from 'svelte';
+	import { tick, type Snippet } from 'svelte';
 	import { scrollBehavior } from '$lib/reading';
 	import { jumpToSection, scrollSpy, SUBNAV_H_EST } from '$lib/scrollSpy.svelte';
 
@@ -15,12 +15,16 @@
 		sections,
 		label = 'Sections',
 		onjump,
+		end,
 		class: cls = ''
 	}: {
 		sections: { id: string; label: string }[];
 		/** The bar's accessible name, in the page's language. */
 		label?: string;
 		onjump?: (id: string) => void;
+		/** Something to pin at the row's end, after the tabs (New to the
+		 *  Faith's "Day 3 · Continue"). */
+		end?: Snippet;
 		class?: string;
 	} = $props();
 
@@ -68,4 +72,5 @@
 			}}>{s.label}</a
 		>
 	{/each}
+	{#if end}<span class="ms-auto flex shrink-0 items-center ps-3">{@render end()}</span>{/if}
 </nav>
