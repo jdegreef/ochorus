@@ -1,0 +1,9 @@
+{
+ "why": "OCR slip in Christmas Evans's The Resurrection of Jesus, found while translating it to Japanese (job #10011): 'touch arid examine his person' for 'touch and examine his person'. One word; no other edition carries it.",
+ "replacements": [
+  [
+   "touch arid examine",
+   "touch and examine"
+  ]
+ ]
+}

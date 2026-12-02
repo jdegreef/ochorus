@@ -39,6 +39,7 @@ export const EMBLEM_HUES: Record<EmblemName, string> = {
 	'easy-yoke': '#d9a441',
 	'feast-table': '#d9a441',
 	'field-sunrise': '#d9a441',
+	'first-steps': '#5f4227',
 	'fourth-in-fire': '#d9a441',
 	'globe-and-book': '#5a9e4d',
 	'golden-censer': '#a97a24',

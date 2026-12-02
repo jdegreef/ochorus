@@ -30,6 +30,96 @@ export interface NewFaithCopy {
 	/** Under the letter: the page is free and needs no account. */
 	free: string;
 
+	/** The welcome letter's last word: a verse, where this language's page
+	 *  quotes a Bible it can name (the OWB's languages). `ref` is the
+	 *  reference as this language writes it. */
+	signoff?: { text: string; ref: string; version: string };
+
+	/** The four chapters the page is grouped into, and the sticky bar that
+	 *  jumps between them (`SectionBar`). `label` names the bar. */
+	chapters: { label: string; tonight: string; week: string; month: string; life: string };
+	/** "Tonight": the one thing to do, before the plan has begun. `minutes`
+	 *  holds `%m%`, a day's reading time; `day` holds `%t%`, Day 1's title.
+	 *  `items` are the three small steps of tonight. */
+	tonight: {
+		eyebrow: string;
+		minutes: string;
+		day: string;
+		items: [string, string, string];
+	};
+	/** The same card once the plan has begun on this device. `%n%` is the
+	 *  next day; `bar` is the sticky bar's continue link. `doneTitle` and
+	 *  `doneButton` once every day is read. */
+	welcomeBack: {
+		title: string;
+		body: string;
+		button: string;
+		bar: string;
+		doneTitle: string;
+		doneButton: string;
+	};
+	/** "Three things that are true of you now", each [line, reference], the
+	 *  reference as this language writes it, in TRUTHS' order
+	 *  ($lib/newFaithVerses). */
+	truths: { heading: string; note: string; items: [string, string][] };
+	/** "However you feel is normal". */
+	feelings: { heading: string; body: string };
+	/** "What not to worry about yet": short lines. */
+	notYet: { heading: string; items: string[] };
+	/** The questions area's three tabs: the numbered path, the struggles,
+	 *  and the answered questions. `label` names the tab list. */
+	questionTabs: { label: string; order: string; struggling: string; quick: string };
+	/** The fold that holds all ten words under the flashcards. */
+	wordsAll: string;
+	/** The page's close: three small columns, each [when, what]. */
+	closeSteps: { tonight: [string, string]; tomorrow: [string, string]; sunday: [string, string] };
+
+	/** "Having a hard day?" ($lib/components/HardDay): the button, the
+	 *  question, its four answers, and the dialog's chrome. */
+	hardDay: {
+		button: string;
+		heading: string;
+		chips: { again: string; doubt: string; nothing: string; far: string };
+		readNext: string;
+		close: string;
+	};
+	/** "Day %n% of your new life" ($lib/newFaithLife). `since` holds `%d%`,
+	 *  the date; `send` and `sendMessage` hold `%name%` and `%n%`. */
+	newLife: {
+		ask: string;
+		askNote: string;
+		dateLabel: string;
+		set: string;
+		change: string;
+		clear: string;
+		day: string;
+		dayShort: string;
+		since: string;
+		trackLabel: string;
+		milestones: { week: string; month: string; hundred: string; year: string };
+		milestoneBody: string;
+		save: string;
+		send: string;
+		sendMessage: string;
+		later: string;
+	};
+	/** The sender's own link: name and note ($lib/components/SenderLink),
+	 *  and the greeting it opens with (`banner`, `%name%`). */
+	sender: {
+		heading: string;
+		body: string;
+		name: string;
+		note: string;
+		linkLabel: string;
+		copy: string;
+		copied: string;
+		banner: string;
+	};
+	/** The church band's line about baptism, over the article's link. */
+	baptism: string;
+	/** "Are you a teenager?", over the teens' plan. */
+	teens: string;
+
 	/** The plan button. */
 	startPlan: string;
 	/** Under it: `%n%` is the plan's number of days. */
@@ -71,6 +161,10 @@ export interface NewFaithCopy {
 		allDone: string;
 		mark: string;
 		unmark: string;
+		/** Over the first step not yet done. */
+		next: string;
+		/** The button that prints the seven days as a bookmark. */
+		print: string;
 		items: Record<StepKey, [string, string]>;
 	};
 
@@ -111,7 +205,26 @@ export interface NewFaithCopy {
 	};
 	/** "Ten verses to hold on to" ($lib/newFaithVerses): only where its verse
 	 *  text is, which is English. `version` names the Bible quoted. */
-	verses?: { heading: string; note: string; version: string };
+	verses?: {
+		heading: string;
+		note: string;
+		version: string;
+		/** Over the day's verse, once the plan has begun ("Today's verse"). */
+		today?: string;
+		/** Keeping them: each as a lock screen (on one of the four `grounds`,
+		 *  $lib/newFaithKeepsakes), all ten as printed wallet cards. */
+		keep?: {
+			heading: string;
+			note: string;
+			/** The ground picker's name. */
+			ground: string;
+			grounds: Record<'indigo' | 'amber' | 'moss' | 'plum', string>;
+			save: string;
+			saving: string;
+			saved: string;
+			print: string;
+		};
+	};
 	dailyHeading: string;
 	dailyNote: string;
 	daily: { read: [string, string]; pray: [string, string]; tell: [string, string] };

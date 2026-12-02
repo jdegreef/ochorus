@@ -12,6 +12,111 @@ const copy: NewFaithCopy = {
 		'Então comece pequeno. Faça uma leitura curta esta noite, ore com as suas próprias palavras e volte amanhã. Vamos atravessar as próximas semanas um passo de cada vez.'
 	],
 	free: 'Tudo aqui é grátis, em qualquer celular. Você não precisa de conta.',
+	chapters: {
+		label: 'Nesta página',
+		tonight: 'Esta noite',
+		week: 'Esta semana',
+		month: 'Este mês',
+		life: 'Para a vida'
+	},
+	tonight: {
+		eyebrow: 'Esta noite',
+		minutes: 'Cerca de %m% minutos',
+		day: 'Dia 1: %t%',
+		items: ['Leia o dia 1 do plano', 'Ore com suas próprias palavras', 'Volte amanhã para o dia 2']
+	},
+	welcomeBack: {
+		title: 'Bem-vindo de volta. O dia %n% está pronto.',
+		body: 'Continue de onde parou. Uma leitura curta basta por hoje.',
+		button: 'Continuar com o dia %n%',
+		bar: 'Dia %n% · Continuar',
+		doneTitle: 'Você terminou o plano. Muito bem!',
+		doneButton: 'Escolha o que ler a seguir'
+	},
+	truths: {
+		heading: 'Três coisas que já são verdade sobre você',
+		note: 'Seja o que for que você sinta esta noite, é isto que Deus diz de você.',
+		items: [
+			['Você está perdoado.', '1 João 1:9'],
+			['Você é filho de Deus.', 'João 1:12'],
+			['Você está em paz com Deus.', 'Romanos 5:1']
+		]
+	},
+	feelings: {
+		heading: 'O que você sente é normal',
+		body: 'Talvez você sinta alegria, ou alívio, ou quase nada. Tudo isso é normal. Sua fé está firmada no que Deus fez, não no que você sente esta noite.'
+	},
+	notYet: {
+		heading: 'Com o que não se preocupar ainda',
+		items: [
+			'Entender cada parte da Bíblia',
+			'Saber o jeito “certo” de orar',
+			'Consertar a vida inteira esta semana',
+			'Ter resposta para todo mundo que perguntar'
+		]
+	},
+	questionTabs: {
+		label: 'Perguntas',
+		order: 'Em ordem',
+		struggling: 'Quando é difícil',
+		quick: 'Respostas rápidas'
+	},
+	wordsAll: 'Ver as dez palavras',
+	closeSteps: {
+		tonight: ['Esta noite', 'Leia o dia 1 e ore com suas próprias palavras.'],
+		tomorrow: ['Amanhã', 'Volte para o dia 2. Uma leitura curta basta.'],
+		sunday: ['Domingo', 'Vá à igreja. Pergunte a quem lhe enviou esta página onde ele vai.']
+	},
+	hardDay: {
+		button: 'Um dia difícil?',
+		heading: 'O que está acontecendo?',
+		chips: {
+			again: 'Errei de novo',
+			doubt: 'Tenho dúvidas',
+			nothing: 'Não sinto nada',
+			far: 'Deus parece distante'
+		},
+		readNext: 'Para ler',
+		close: 'Fechar'
+	},
+	newLife: {
+		ask: 'Quando você creu?',
+		askNote:
+			'Se você sabe o dia, adicione-o, e contaremos os dias com você. Ele fica neste telefone.',
+		dateLabel: 'O dia em que você creu',
+		set: 'Salvar o dia',
+		change: 'Mudar a data',
+		clear: 'Remover a data',
+		day: 'Dia %n% da sua nova vida',
+		dayShort: 'Dia %n%',
+		since: 'Você creu em %d%.',
+		trackLabel: 'Marcos',
+		milestones: {
+			week: 'Uma semana com Jesus',
+			month: 'Um mês com Jesus',
+			hundred: 'Cem dias com Jesus',
+			year: 'Um ano com Jesus'
+		},
+		milestoneBody: 'Você leu, orou e continuou. É assim que todo cristão cresce.',
+		save: 'Salvar o cartão',
+		send: 'Enviar para %name%',
+		sendMessage:
+			'Hoje é o dia %n% da minha nova vida com Jesus. Obrigado por me enviar aquela página.',
+		later: 'Agora não'
+	},
+	sender: {
+		heading: 'Adicione seu nome e um recado',
+		body: 'A pessoa verá suas palavras no topo da página quando abrir seu link.',
+		name: 'Seu nome',
+		note: 'Um recado curto (opcional)',
+		linkLabel: 'Seu link',
+		copy: 'Copiar meu link',
+		copied: 'Link copiado',
+		banner: '%name% enviou esta página para você'
+	},
+	baptism:
+		'Pergunte na sua igreja sobre o batismo. É assim que os cristãos sempre disseram, diante de outros, que pertencem a Jesus.',
+	teens: 'Você é adolescente? Há um plano escrito para você.',
 	startPlan: 'Comece o dia 1 esta noite',
 	planMeta: 'Novo na Fé: uma leitura curta por dia durante %n% dias.',
 	firstBookEyebrow: 'Seu primeiro livro',
@@ -60,6 +165,8 @@ const copy: NewFaithCopy = {
 		allDone: 'Tudo feito. Continue com uma leitura curta por dia.',
 		mark: 'Marcar como feito',
 		unmark: 'Marcar como não feito',
+		next: 'Próximo passo',
+		print: 'Imprimir um marcador',
 		items: {
 			plan: ['Leia o dia 1 do plano', 'Uma leitura curta para começar'],
 			book: [
