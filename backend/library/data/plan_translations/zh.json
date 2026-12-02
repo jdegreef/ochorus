@@ -75,5 +75,12 @@
     "note": [
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old and New Testaments 2026-11-30). AI-drafted; awaiting native review."
     ]
+  },
+  "grace-for-every-sinner": {
+    "title": "通往神的路：给每一个罪人的恩典",
+    "description": "用一个月的时间，读那最古老的好消息：巴克斯特向未归正的人发出的温柔呼召，慕迪讲通往神的路，还有司布真的《全是恩典》。这是关于罪人怎样得救、又怎样确知自己得救的最朴实的指南。",
+    "note": [
+      "Shipping with the-way-to-god.zh, a-call-to-the-unconverted.zh and all-of-grace.zh (step 4 of the zh launch). The title opens with the zh edition's own title (通往神的路); 《全是恩典》 is the shipped zh title of all-of-grace. AI-written; for native review with the books."
+    ]
   }
 }

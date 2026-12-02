@@ -52,7 +52,7 @@ from .scripture_graph import (
     quoted_verses,
     treated_passages,
 )
-from .search_aliases import cover_name
+from .search_aliases import cover_name, display_name
 from .text import word_count
 
 #: A dated book's slug → its year-long plan's slug.
@@ -468,7 +468,18 @@ class LocalizedMixin:
         )
 
 
-class AuthorSerializer(LocalizedMixin, serializers.ModelSerializer):
+class LocalizedNameMixin(LocalizedMixin):
+    """An author serializer whose ``name`` is written the reader's way
+    (``search_aliases.display_name``): "Джон Беньян" on a Russian page."""
+
+    def to_representation(self, instance):
+        data = super().to_representation(instance)
+        if "name" in data:
+            data["name"] = display_name(instance.slug, data["name"], self._language())
+        return data
+
+
+class AuthorSerializer(LocalizedNameMixin, serializers.ModelSerializer):
     """The author of a book/sermon card — name, portrait, and short bio.
 
     The bio is localized (``AuthorTranslation``), like the biographies page's.
@@ -527,7 +538,7 @@ class SermonAuthorSerializer(CardAuthorSerializer):
         return data
 
 
-class AuthorListSerializer(LocalizedMixin, serializers.ModelSerializer):
+class AuthorListSerializer(LocalizedNameMixin, serializers.ModelSerializer):
     """Authors for the Biographies page, with how many books each has."""
 
     book_count = serializers.IntegerField(source="num_books", read_only=True)
@@ -837,10 +848,24 @@ class SermonPickSerializer(LocalizedMixin, serializers.ModelSerializer):
         fields = ["slug", "language", "title", "scripture_ref", "word_count", "author"]
 
 
+class SermonOutlineSerializer(serializers.ModelSerializer):
+    """A sermon's outline alone (``?fields=outline`` on the detail route).
+
+    The Sermons shelf's "Sermon of the day" band prints the day's sermon as
+    I, II, III… from its main points. The pick is chosen in the browser from
+    the slim ``?fields=pick`` rows, so adding main points THERE would ship
+    every sermon's outline to draw one; and the full detail carries the body.
+    """
+
+    class Meta:
+        model = Sermon
+        fields = ["slug", "main_points"]
+
+
 class SermonDetailSerializer(serializers.ModelSerializer):
     """A single sermon with its full body, for the reader."""
 
-    author_name = serializers.CharField(source="author.name", read_only=True)
+    author_name = serializers.SerializerMethodField()
     author_slug = serializers.CharField(source="author.slug", read_only=True)
     author_photo = serializers.CharField(source="author.photo_url", read_only=True)
     body_html = serializers.SerializerMethodField()
@@ -851,6 +876,9 @@ class SermonDetailSerializer(serializers.ModelSerializer):
     # same list BookDetail carries as author_same_as, so a sermon's Person node
     # names WHICH person it is, not just a matching name.
     author_same_as = serializers.SerializerMethodField()
+
+    def get_author_name(self, obj):
+        return display_name(obj.author.slug, obj.author.name, obj.language)
 
     def get_author_same_as(self, obj):
         return obj.author.same_as or []
@@ -1162,7 +1190,7 @@ def first_book_slug(related) -> str | None:
     return next((slug for kind, slug in related_entries(related) if kind == "book"), None)
 
 
-class CoverAuthorSerializer(serializers.ModelSerializer):
+class CoverAuthorSerializer(LocalizedNameMixin, serializers.ModelSerializer):
     """The author fields a book COVER draws — the frontend's ``CoverBook.author``
     (``COVER_AUTHOR_KEYS``), and nothing else: no bio, no portrait."""
 
@@ -1560,7 +1588,7 @@ class ArticleDetailSerializer(ArticleListSerializer):
         ]
 
 
-class AuthorDetailSerializer(LocalizedMixin, serializers.ModelSerializer):
+class AuthorDetailSerializer(LocalizedNameMixin, serializers.ModelSerializer):
     """An author page: bio, dates, their books and their sermons in a language."""
 
     book_count = serializers.SerializerMethodField()
@@ -2112,7 +2140,7 @@ class BookDetailSerializer(BookListSerializer):
             out.append(
                 {
                     "slug": person.slug,
-                    "name": person.name,
+                    "name": display_name(person.slug, person.name, lang),
                     "photo_url": person.photo_url,
                     "birth_year": person.birth_year,
                     "death_year": person.death_year,
@@ -2358,7 +2386,7 @@ class ChapterDetailSerializer(serializers.ModelSerializer):
     body_html = serializers.SerializerMethodField()
     book_title = serializers.CharField(source="book.title", read_only=True)
     book_slug = serializers.CharField(source="book.slug", read_only=True)
-    author_name = serializers.CharField(source="book.author.name", read_only=True)
+    author_name = serializers.SerializerMethodField()
     author_slug = serializers.CharField(source="book.author.slug", read_only=True)
     # The book's review state, so the reader can badge an unreviewed AI
     # translation — a whole chapter of one would otherwise read as an original
@@ -2383,6 +2411,10 @@ class ChapterDetailSerializer(serializers.ModelSerializer):
     # Me the Story) has no "-children" edition slug to say so, and the reader
     # keys its young-reader layout on one or the other.
     book_audience = serializers.SerializerMethodField()
+
+    def get_author_name(self, obj):
+        # A chapter row is its book's language, so that is the reader's.
+        return display_name(obj.book.author.slug, obj.book.author.name, obj.book.language)
 
     def get_public_domain(self, obj) -> bool:
         # One answer per book per request: a batch run serializes many chapters
@@ -3083,7 +3115,7 @@ class PlanDetailSerializer(PlanListSerializer):
                 authors.append(
                     {
                         "slug": book.author.slug,
-                        "name": book.author.name,
+                        "name": display_name(book.author.slug, book.author.name, obj.language),
                         "photo_url": book.author.photo_url,
                     }
                 )
@@ -3371,7 +3403,7 @@ class TopicDetailSerializer(TopicListSerializer):
             if author and author.slug not in seen:
                 seen[author.slug] = {
                     "slug": author.slug,
-                    "name": author.name,
+                    "name": display_name(author.slug, author.name, self._language()),
                     "photo_url": author.photo_url,
                     "birth_year": author.birth_year,
                     "death_year": author.death_year,

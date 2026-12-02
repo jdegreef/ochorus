@@ -26,6 +26,7 @@
 	import { reportAiReferral } from '$lib/aiReferral';
 	import { initWebVitals, notePageView } from '$lib/webVitals';
 	import { install } from '$lib/install.svelte';
+	import { appNav } from '$lib/appNav.svelte';
 	import { localizeHref, getLocale, getTextDirection } from '$lib/paraglide/runtime';
 	import AccountMenu from '$lib/components/AccountMenu.svelte';
 	import QuickSettings from '$lib/components/QuickSettings.svelte';
@@ -107,6 +108,25 @@
 	// lily) burn a few days a year, so their code, and the church calendar's,
 	// comes on idle, not with every page.
 	const logoMarks = lazyComponent(() => import('$lib/components/LogoMarks.svelte'));
+	// The installed app's own way around (no browser chrome there): the "•••"
+	// page menu and the edge swipe — never loaded on the website in a tab.
+	// The swipe is the home-screen web app's only: the native app's web view
+	// does it itself (iOS's back-forward gesture, Android's system Back).
+	let chrome = $state<typeof import('$lib/appChrome')>();
+	$effect(() => {
+		if (appNav.enabled && !embedded && !chrome) void import('$lib/appChrome').then((m) => (chrome = m));
+	});
+	// iOS only: there an installed web app has no back gesture at all; the
+	// native app's web view has its own, and Android's system Back already
+	// goes back (a page-level swipe beside the browser's own would step twice).
+	const withSwipe = $derived(!!chrome && !IS_APP && chrome.appleTouch && !embedded);
+	// "Back to reading" — on the website too: a detour out of a chapter loses
+	// the place in a browser tab just as easily. What notices the detour (and
+	// draws the pill) loads with the first reading surface.
+	let detour = $state<typeof import('$lib/readingDetour')>();
+	$effect(() => {
+		if (inReader && !detour) void import('$lib/readingDetour').then((m) => (detour = m));
+	});
 	$effect(() => {
 		if (paletteUi.open) commandPalette.load();
 	});
@@ -172,6 +192,7 @@
 		// LCP + TTFB (`Page load`); loads after idle, off with analytics — see $lib/webVitals.
 		initWebVitals(getLocale());
 		if (!embedded) install.init();
+		if (!embedded) appNav.init();
 	});
 
 	// A plan's daily email asked for while signed out is turned on here, the
@@ -190,6 +211,11 @@
 	// stops a hover preload running the target's load in the wrong locale.
 	beforeNavigate(({ from, to, type, cancel }) => {
 		midBook.navigated();
+		// The page being left, named for the Back button that will return to it.
+		appNav.leaving(
+			document.querySelector('main h1')?.textContent || document.title
+		);
+		detour?.noteDetour(from, to, type, $page.data);
 		// The church widget's document may sit in any site's frame (render.yaml
 		// lets only [/<lang>]/embed/* be framed). A client-side hop out of it —
 		// an error page's link, say — would bring the full site, sign-in
@@ -218,8 +244,11 @@
 	onNavigate(turnChapter);
 
 	// Leaving a chapter is the safe moment to take a waiting app update.
-	afterNavigate(({ from, to }) => {
+	afterNavigate(({ from, to, type }) => {
 		pwa.navigated();
+		appNav.arrived(type);
+		rememberSection(to?.url);
+		if (isReaderRoute(to?.route.id ?? null)) appNav.detour = null;
 		notePageView(to?.route.id);
 		// Focus mode hides this layout's nav and footer, and only the reading
 		// surfaces carry a way out of it (FocusExit, Escape). It was never reset,
@@ -315,6 +344,26 @@
 		].map((d) => ({ ...d, active: isActive(d.path) }))
 	);
 	const navMoreActive = $derived(navMore.some((d) => d.active));
+
+	// Sections remember the page you left them on: in the app, tapping Books
+	// from Sermons returns to the book you were on; tapping Books while in
+	// Books goes to its front page (the link's own href).
+	function rememberSection(url: URL | undefined) {
+		// Not a chapter or sermon: a section returns to a shelf page, not into
+		// the text (the reader keeps its own place, and Continue offers it).
+		if (!url || isReaderRoute($page.route.id)) return;
+		for (const item of NAV) {
+			if (item.href !== '/' && isActive(item.href)) appNav.rememberSection(item.href, url.pathname + url.search);
+		}
+	}
+	function onSectionClick(e: MouseEvent, href: string) {
+		navOpen = false;
+		if (href === '/' || e.metaKey || e.ctrlKey || e.shiftKey) return;
+		const target = appNav.sectionTarget(href, isActive(href));
+		if (!target) return;
+		e.preventDefault();
+		void goto(target);
+	}
 
 	// Mobile nav drawer (collapsed behind a hamburger on small screens).
 	let navOpen = $state(false);
@@ -426,8 +475,12 @@
 			use:dismissable={{ open: navOpen, onDismiss: () => (navOpen = false) }}
 		>
 			<div class="appnav-inner chrome-col">
+			<div class="navstart">
+			<!-- The installed app's Back (AppBackButton; none in a browser tab). -->
+			{#if chrome}<chrome.BackButton />{/if}
 			<!-- No separate wordmark: the logo carries "Ochorus" in the artwork. -->
 			<a class="brand" href={localizeHref('/')}><BrandMark height={42} />{#if logoMarks.component}<logoMarks.component />{/if}</a>
+			</div>
 			<button
 				class="navtoggle"
 				aria-label={t('a11y.menu')}
@@ -453,7 +506,7 @@
 							aria-current={isActive(item.href) ? 'page' : undefined}
 							data-section={item.section}
 							data-home={item.href === '/' ? '' : undefined}
-							onclick={() => (navOpen = false)}><Icon name={item.icon} />{item.label}</a
+							onclick={(e) => onSectionClick(e, item.href)}><Icon name={item.icon} />{item.label}</a
 						>
 					{/each}
 				</div>
@@ -512,6 +565,7 @@
 					<!-- Quick settings: gear opens a theme + reading-width popover (the
 					     full Settings page is still linked from the account menu). -->
 					<QuickSettings />
+					{#if chrome}<chrome.PageMenu />{/if}
 					<AccountMenu />
 			</div>
 			</div>
@@ -530,6 +584,8 @@
 {#if withTabBar}
 	<TabBar />
 {/if}
+{#if siteChrome && appNav.detour && detour}<detour.ReadingReturn />{/if}
+{#if chrome && withSwipe}<chrome.EdgeSwipe disabled={inReader} />{/if}
 {#if commandPalette.component}<commandPalette.component />{/if}
 {#if pwaToasts.component}<pwaToasts.component />{/if}
 {#if auth.enabled && signInSheetUi.component}<signInSheetUi.component />{/if}

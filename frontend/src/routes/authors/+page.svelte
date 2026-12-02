@@ -5,7 +5,7 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { lang } from '$lib/lang.svelte';
 	import { hreflangAll, itemList } from '$lib/seo';
-	import { authorIndex, filingKey, filterIndex, indexRows, withPin } from '$lib/authorIndex';
+	import { authorIndex, filingKey, filterIndex, indexRows, railLetters, withPin } from '$lib/authorIndex';
 	import { BIBLE_PATH, bibleIn, isBibleBook } from '$lib/bible';
 	import { foldText } from '$lib/searchNormalize';
 	import { SvelteSet } from 'svelte/reactivity';
@@ -126,11 +126,11 @@
 	}
 
 	// The A–Z rail is the full alphabet, so its shape doesn't change with the
-	// language or the filter; letters with nobody under them are dimmed.
-	const AZ = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+	// filter; letters with nobody under them are dimmed. Names in another
+	// script (a localized page) get a rail of the letters they start with.
 	const anchor = (letter: string) => `letter-${letter === '#' ? 'other' : letter}`;
 	const present = $derived(new Set(listedGroups.map((g) => g.letter)));
-	const rail = $derived(present.has('#') ? [...AZ, '#'] : AZ);
+	const rail = $derived(railLetters(present));
 	// Joined so the effect below re-binds only when the SET of letters changes,
 	// not on every keystroke that rebuilds `shownGroups`.
 	const letterIds = $derived(listedGroups.map((g) => anchor(g.letter)).join(' '));

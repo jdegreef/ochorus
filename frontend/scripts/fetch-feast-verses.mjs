@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * Regenerates src/lib/feast-verses/<locale>.json: the verse the home hero
+ * Regenerates src/lib/feast-verses/<locale>.json (and src/lib/shelf-verses/,
+ * the shelves' epigraphs: SHELF_PASSAGES below): the verse the home hero
  * shows on each holy day (Christmas Eve, Christmas, the New Year, Epiphany,
  * Good Friday, Easter, Pentecost; $lib/holyDays), VERBATIM from each locale's
  * own Bible — the same Bibles, and the same small clean-ups, as the footer
@@ -17,6 +18,9 @@ import { gunzipSync } from 'node:zlib';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(HERE, '..', 'src', 'lib', 'feast-verses');
+/** The shelves' epigraphs ($lib/shelfVerse): same Bibles, a file of their own,
+ *  so a shelf page never loads the holy days' verses or the reverse. */
+const SHELF_DIR = join(HERE, '..', 'src', 'lib', 'shelf-verses');
 const owbFile = (code) =>
 	join(HERE, '..', '..', 'backend', 'library', 'data', 'bible', `${code}-b.json.gz`);
 const API = 'https://api.takeroot.bible/api/bible';
@@ -58,6 +62,12 @@ const PASSAGES = {
 	commend: { usfm: 'LUK', chapter: 23, verses: [46] }
 };
 
+/** The shelf epigraphs, keyed by what they head. */
+const SHELF_PASSAGES = {
+	// The Sermons shelf: "faith comes from hearing".
+	hearing: { usfm: 'ROM', chapter: 10, verses: [17] }
+};
+
 const QUOTES = /^[\s“”‘’"«»]+|[\s“”‘’"«»]+$/g;
 // OWB quotes with straight marks: Numbers 6:26 closes on ."' (the Lord's
 // speech, then Moses'). Only the ends are trimmed, so a word-internal
@@ -97,7 +107,8 @@ const OWB_BOOKS = {
 	ISA: [23, 'Isaiah'],
 	JHN: [43, 'John'],
 	MAT: [40, 'Matthew'],
-	ACT: [44, 'Acts']
+	ACT: [44, 'Acts'],
+	ROM: [45, 'Romans']
 };
 /**
  * Book names for the OWB locales other than English, as each library already
@@ -115,7 +126,8 @@ const OWB_BOOK_NAMES = {
 		ISA: 'ኢሳይያስ',
 		JHN: 'ዮሐንስ',
 		MAT: 'ማቴዎስ',
-		ACT: 'የሐዋርያት ሥራ'
+		ACT: 'የሐዋርያት ሥራ',
+		ROM: 'ሮሜ'
 	},
 	'owb-sw': {
 		LUK: 'Luka',
@@ -123,16 +135,26 @@ const OWB_BOOK_NAMES = {
 		ISA: 'Isaya',
 		JHN: 'Yohana',
 		MAT: 'Mathayo',
-		ACT: 'Matendo'
+		ACT: 'Matendo',
+		ROM: 'Warumi'
 	},
-	'owb-ja': { LUK: 'ルカ', LAM: '哀歌', ISA: 'イザヤ', JHN: 'ヨハネ', MAT: 'マタイ', ACT: '使徒' },
+	'owb-ja': {
+		LUK: 'ルカ',
+		LAM: '哀歌',
+		ISA: 'イザヤ',
+		JHN: 'ヨハネ',
+		MAT: 'マタイ',
+		ACT: '使徒',
+		ROM: 'ローマ'
+	},
 	'owb-ru': {
 		LUK: 'Луки',
 		LAM: 'Плач Иеремии',
 		ISA: 'Исаия',
 		JHN: 'Иоанна',
 		MAT: 'Матфея',
-		ACT: 'Деяния'
+		ACT: 'Деяния',
+		ROM: 'Римлянам'
 	},
 	'owb-zh': {
 		LUK: '路加福音',
@@ -140,7 +162,8 @@ const OWB_BOOK_NAMES = {
 		ISA: '以赛亚书',
 		JHN: '约翰福音',
 		MAT: '马太福音',
-		ACT: '使徒行传'
+		ACT: '使徒行传',
+		ROM: '罗马书'
 	}
 };
 const owbCache = {};
@@ -179,46 +202,51 @@ function span(numbers) {
 const only = process.argv.includes('--only')
 	? process.argv[process.argv.indexOf('--only') + 1]
 	: null;
-const out = {};
-for (const [locale, bible] of Object.entries(BIBLES)) {
-	if (only && locale !== only) continue;
-	out[locale] = { bible };
-	for (const [key, p] of Object.entries(PASSAGES)) {
-		const data = await chapter(bible, p.usfm, p.chapter);
-		const all = data.verses.map((v) => ({ n: Number(v.number), text: String(v.text).trim() }));
-		const picked = p.last ? all.slice(-p.last) : all.filter((v) => p.verses.includes(v.n));
-		// Some editions merge verses (am-ulb prints Hebrews 13:20–21 as one
-		// entry numbered 20): a requested verse may be absent only when the
-		// verse before it was printed, i.e. it was folded into that one.
-		const ok = p.last
-			? picked.length === p.last
-			: picked[0]?.n === p.verses[0] &&
-				p.verses.every(
-					(n, i) =>
-						all.some((v) => v.n === n) || (i > 0 && all.some((v) => v.n === p.verses[i - 1]))
+async function build(passages, dir) {
+	const out = {};
+	for (const [locale, bible] of Object.entries(BIBLES)) {
+		if (only && locale !== only) continue;
+		out[locale] = { bible };
+		for (const [key, p] of Object.entries(passages)) {
+			const data = await chapter(bible, p.usfm, p.chapter);
+			const all = data.verses.map((v) => ({ n: Number(v.number), text: String(v.text).trim() }));
+			const picked = p.last ? all.slice(-p.last) : all.filter((v) => p.verses.includes(v.n));
+			// Some editions merge verses (am-ulb prints Hebrews 13:20–21 as one
+			// entry numbered 20): a requested verse may be absent only when the
+			// verse before it was printed, i.e. it was folded into that one.
+			const ok = p.last
+				? picked.length === p.last
+				: picked[0]?.n === p.verses[0] &&
+					p.verses.every(
+						(n, i) =>
+							all.some((v) => v.n === n) || (i > 0 && all.some((v) => v.n === p.verses[i - 1]))
+					);
+			if (!ok || picked.some((v) => !v.text)) {
+				throw new Error(
+					`${locale} ${key}: verses missing (got ${picked.map((v) => v.n).join(', ')})`
 				);
-		if (!ok || picked.some((v) => !v.text)) {
-			throw new Error(
-				`${locale} ${key}: verses missing (got ${picked.map((v) => v.n).join(', ')})`
-			);
+			}
+			out[locale][key] = {
+				book: String(data.book_name).trim(),
+				// Jude is one chapter: cited by verse alone, as Bibles print it.
+				passage: (() => {
+					const nums = p.last ? picked.map((v) => v.n) : p.verses;
+					return `${p.chapter}:${span(nums)}`;
+				})(),
+				text: picked
+					.map((v, i) => clean(v.text, locale, bible, i === 0))
+					.join(UNSPACED.has(locale) ? '' : ' ')
+			};
 		}
-		out[locale][key] = {
-			book: String(data.book_name).trim(),
-			// Jude is one chapter: cited by verse alone, as Bibles print it.
-			passage: (() => {
-				const nums = p.last ? picked.map((v) => v.n) : p.verses;
-				return `${p.chapter}:${span(nums)}`;
-			})(),
-			text: picked
-				.map((v, i) => clean(v.text, locale, bible, i === 0))
-				.join(UNSPACED.has(locale) ? '' : ' ')
-		};
+		mkdirSync(dir, { recursive: true });
+		writeFileSync(
+			join(dir, `${locale}.json`),
+			JSON.stringify(out[locale], null, '\t') + '\n',
+			'utf-8'
+		);
+		console.log(`✓ ${locale} (${bible})`);
 	}
-	mkdirSync(OUT_DIR, { recursive: true });
-	writeFileSync(
-		join(OUT_DIR, `${locale}.json`),
-		JSON.stringify(out[locale], null, '\t') + '\n',
-		'utf-8'
-	);
-	console.log(`✓ ${locale} (${bible})`);
 }
+
+await build(PASSAGES, OUT_DIR);
+await build(SHELF_PASSAGES, SHELF_DIR);
