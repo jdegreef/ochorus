@@ -27138,6 +27138,44 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/first-epistle-of-clement": {
+			"ground": "54eb4cb3b25520e5bb8ae28642a747196c235299cba18035f204edcdd918d9ac",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "cef811bb53342b6681c1b671a428a33fbc1d443646dff1909dd44f3fb0828b98",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[166, 106, 434, 135]
+				],
+				"title": [
+					[154, 299, 446, 365],
+					[177, 365, 325, 431],
+					[325, 365, 423, 431]
+				],
+				"subtitle": [
+					[123, 470, 211, 498],
+					[211, 470, 300, 498],
+					[300, 470, 411, 498],
+					[411, 470, 478, 498]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				299,
+				501
+			]
+		},
 		"ja/gleanings-among-the-sheaves": {
 			"ground": "4aa509903db2112f8e36ec001af8ab3a42d6b8ec9bd2e4ac08f74cb41c10af35",
 			"style": "revival",
@@ -27152,6 +27190,36 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"ja/godliness": {
+			"ground": "34dcab6a7b878ee9019fdfc2f9710197831914f2a040b1c35bf4c48404124a97",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "3f21a57c6c1a774cb811802f016136f7deeca3393b9d2168e9db87744ae6689e",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[166, 106, 434, 135]
+				],
+				"title": [
+					[217, 344, 383, 454]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				288,
+				512
+			]
 		},
 		"ja/grace-abounding": {
 			"ground": "25bee3d9ac5d759fd0ac01bfda7215766bb65a5d335e289822816a53b3917d76",
@@ -58225,12 +58293,42 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/daniel": {
+			"ground": "6e765dd442aef321f942e11aae2bf79704020dae652dc03a4a17ab0e8533e66d",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "862c824394de94a38c4460f58e7da8d59adb3e345275960dc8ad811555085dfe",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"zh/deuteronomy": {
 			"ground": "c2e242688ce28984f31f5c335218085585297d1b57f6357ae17064705ba3d0a7",
 			"style": "devotional",
 			"volume": null,
 			"script": "chinese",
 			"fonts": "9f76bdc2a15e4243ebcc90b6691ce0489af2fc78bf9bab0d0e95163dffbe5f1f",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"zh/ecclesiastes": {
+			"ground": "7a792e76162bda6996327f51440e45d6dfa39d55fe299410c4ad0a809ded3e72",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "38b69a354d6df09265cb632848be6af5d3c6045fc9ddc5a08cc89755c85cc801",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -58276,6 +58374,21 @@
 			"volume": null,
 			"script": "chinese",
 			"fonts": "b31d6c8909215441ce9e58da106900493c44f33fa96cf8f2807d5c54026c2782",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"zh/ezekiel": {
+			"ground": "6655559bbf61f72010fe590e750c1591b958c45d4a3261052138ba8414bfb2c0",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "e6fb1b1e469d495f41754ad7d980c984306b2ce58013b1253529050eac2ab675",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -58405,12 +58518,57 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/isaiah": {
+			"ground": "ea0d201c15b8c5ce9bcacb7b1ab2ca67f83611c918a4d46ac57ace97db2d3c99",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "7629b0b993d0d1c1221c885cd3b73413c059ddc4bf10d03261b820a11c4be948",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"zh/james": {
 			"ground": "3aa3f20b56169ead16ab96c5d75754a13b1dc309d49ae17568b5ab7b62ce156a",
 			"style": "devotional",
 			"volume": null,
 			"script": "chinese",
 			"fonts": "e6fb1b1e469d495f41754ad7d980c984306b2ce58013b1253529050eac2ab675",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"zh/jeremiah": {
+			"ground": "ef92b503cfd24e4fcda9e866f7404367ecde1d30e195f0f094ab73469336f162",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "3ea182a6b84d434616be72c77c53ef4f939607e7d38ce9c4ce68610dd77499bc",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"zh/job": {
+			"ground": "3803d3b1fbe421f8ca24a50deb9b786b891a40fe99b2f81ee027833aa19441c0",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "7daaffca56ff275cc4726b32d13480e1731f27025cda7fe1e8e1bd525256582b",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -58456,6 +58614,21 @@
 			"volume": null,
 			"script": "chinese",
 			"fonts": "1622107eeb2e2dc728e1c65237bc4e1d9aa252f301ba822d328f0bffc069cdc3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"zh/lamentations": {
+			"ground": "1e8850530baee0df766004c363247b7ea9e453f19e9cb5cfad169345c2a8c688",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "fc59ba499951c4c4e01d31078cbfdde2d63c106b3502404c2dd726f40bf22797",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -58540,6 +58713,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/proverbs": {
+			"ground": "ee458f424560b7bffc2a53651c63ee95b15249a81dd25795bcc748ac6e98f0df",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "08ac15220d76a6aae1a3d096eae561c91ddbd2e78648ffb6cc62ae5eeb3ca3d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"zh/psalms": {
+			"ground": "f7f045bb0357a64f0dddf64ec53f1be3efbeedacdb8f348e05c1e8446efbde4c",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d1cb37d5d10f1bd23cdeda774eaf3bfa9ab6b1a427a20d024c380b99d62ff871",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"zh/revelation": {
 			"ground": "21c521b26a11ffe19b67e608c8ea4ef50d8cac2d11456e751e50a3949156c833",
 			"style": "devotional",
@@ -58576,6 +58779,21 @@
 			"volume": null,
 			"script": "chinese",
 			"fonts": "a238a3f4b29137b35efeaf3075d0a608773650cc84f6344abd3bfd86ac09a100",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"zh/song-of-songs": {
+			"ground": "8946323c55646194f44607dd0820feb42b55f56aece8c8cf84767a5614a26d54",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "65b1ab07a5735183832d4517f6d359a501a3f0abd6a817fc6787ee8851d4d5aa",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
