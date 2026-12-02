@@ -115,6 +115,8 @@ const copy: NewFaithCopy = {
 		allDone: 'Todo listo. Sigue con una lectura breve al día.',
 		mark: 'Marcar como hecho',
 		unmark: 'Marcar como no hecho',
+		next: 'Siguiente',
+		print: 'Imprimir un marcapáginas',
 		items: {
 			plan: ['Lee el día 1 del plan', 'Una lectura breve para empezar'],
 			book: ['Abre el capítulo 1 de tu primer libro', 'Se marca solo cuando empiezas a leer'],
