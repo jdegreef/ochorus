@@ -12,6 +12,61 @@ const copy: NewFaithCopy = {
 		'Así que empieza poco a poco. Lee una lectura breve esta noche, ora con tus propias palabras y vuelve mañana. Recorreremos juntos las próximas semanas, paso a paso.'
 	],
 	free: 'Todo aquí es gratis, en cualquier teléfono. No necesitas una cuenta.',
+	chapters: {
+		label: 'En esta página',
+		tonight: 'Esta noche',
+		week: 'Esta semana',
+		month: 'Este mes',
+		life: 'Para toda la vida'
+	},
+	tonight: {
+		eyebrow: 'Esta noche',
+		minutes: 'Unos %m% minutos',
+		day: 'Día 1: %t%',
+		items: ['Lee el día 1 del plan', 'Ora con tus propias palabras', 'Vuelve mañana para el día 2']
+	},
+	welcomeBack: {
+		title: 'Bienvenido de nuevo. El día %n% te espera.',
+		body: 'Sigue donde lo dejaste. Una lectura breve basta por hoy.',
+		button: 'Seguir con el día %n%',
+		bar: 'Día %n% · Seguir',
+		doneTitle: 'Terminaste el plan. ¡Bien hecho!',
+		doneButton: 'Elige qué leer ahora'
+	},
+	truths: {
+		heading: 'Tres cosas que ya son verdad de ti',
+		note: 'Sientas lo que sientas esta noche, esto dice Dios de ti.',
+		items: [
+			['Estás perdonado.', '1 Juan 1:9'],
+			['Eres hijo de Dios.', 'Juan 1:12'],
+			['Tienes paz con Dios.', 'Romanos 5:1']
+		]
+	},
+	feelings: {
+		heading: 'Sientas lo que sientas, es normal',
+		body: 'Puede que sientas alegría, o alivio, o casi nada. Todo eso es normal. Tu fe descansa en lo que Dios ha hecho, no en lo que sientes esta noche.'
+	},
+	notYet: {
+		heading: 'De qué no preocuparte todavía',
+		items: [
+			'Entender cada parte de la Biblia',
+			'Saber la manera «correcta» de orar',
+			'Arreglar toda tu vida esta semana',
+			'Tener respuesta para todo el que pregunte'
+		]
+	},
+	questionTabs: {
+		label: 'Preguntas',
+		order: 'En orden',
+		struggling: 'Cuando cuesta',
+		quick: 'Respuestas rápidas'
+	},
+	wordsAll: 'Ver las diez palabras',
+	closeSteps: {
+		tonight: ['Esta noche', 'Lee el día 1 y ora con tus propias palabras.'],
+		tomorrow: ['Mañana', 'Vuelve para el día 2. Una lectura breve basta.'],
+		sunday: ['El domingo', 'Ve a la iglesia. Pregunta a quien te envió adónde va.']
+	},
 	startPlan: 'Empieza el día 1 esta noche',
 	planMeta: 'Nuevo en la fe: una lectura breve al día durante %n% días.',
 	firstBookEyebrow: 'Tu primer libro',
