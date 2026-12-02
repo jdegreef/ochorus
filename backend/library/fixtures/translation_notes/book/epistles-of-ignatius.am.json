@@ -35,6 +35,13 @@
    "chapter_order": 6
   },
   {
+   "reference": "1 Peter 5:5",
+   "status": "mined",
+   "block_index": 12,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
    "reference": "1 Thessalonians 5:17",
    "status": "self_rendered",
    "block_index": 21,
