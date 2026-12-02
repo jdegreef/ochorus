@@ -688,6 +688,7 @@
   "book_last_opened": "Mở lần cuối: chương %n%",
   "book_back_to_furthest": "Quay lại chương %n%, chỗ xa nhất bạn đã đọc",
   "book_begin_reading": "Bắt đầu đọc",
+  "book_front_matter_first": "Hoặc bắt đầu từ: %t%",
   "book_continue_ch": "Đọc tiếp · chương",
   "book_download_pdf": "Tải PDF",
   "book_chapters_many": "chương",

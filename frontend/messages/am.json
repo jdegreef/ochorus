@@ -688,6 +688,7 @@
   "book_last_opened": "መጨረሻ የከፈቱት፦ ምዕራፍ %n%",
   "book_back_to_furthest": "ወደ ምዕራፍ %n% ይመለሱ፣ እስከዚያ አንብበዋል",
   "book_begin_reading": "ማንበብ ይጀምሩ",
+  "book_front_matter_first": "ወይም በ፦ %t% ጀምር",
   "book_continue_ch": "ይቀጥሉ · ምዕ.",
   "book_download_pdf": "PDF ያውርዱ",
   "book_chapters_many": "ምዕራፎች",

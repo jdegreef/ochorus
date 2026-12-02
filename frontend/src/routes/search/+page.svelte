@@ -993,7 +993,9 @@
 			     is the whole point of the card; a whole chapter printed in full pushed
 			     every search result below the fold — the reader asked a question and
 			     got a wall instead of an answer plus their results. -->
-			<p class="scripture-answer-body mt-2">
+			<!-- A verse or two in italics, as a quotation; a longer passage in roman
+			     type, as the Bible reader sets it — italic tires the eye over thirteen. -->
+			<p class="scripture-answer-body mt-2" class:passage={verses.length > 2}>
 				{#each clamped ? verses.slice(0, SCRIPTURE_PREVIEW) : verses as v (v.number)}<sup
 						class="scripture-answer-num">{v.number}</sup
 					>{v.text}{' '}{/each}{#if clamped}<span class="text-muted">…</span>{/if}
@@ -1315,6 +1317,9 @@
 		font-style: italic;
 		line-height: 1.6;
 		color: var(--text);
+	}
+	.scripture-answer-body.passage {
+		font-style: normal;
 	}
 	/* One measure per context, following the reader's Width control the way the
 	   page shells do — a hardcoded ch cap would have been the one thing on the
