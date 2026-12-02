@@ -78,7 +78,8 @@ export const PLAN_META: Record<string, { accent: string; emblem: EmblemName }> =
 	'faith-in-the-fire': { accent: '#b3474f', emblem: 'refiners-crucible' }, // tried as gold
 	'power-from-on-high': { accent: '#d98324', emblem: 'pentecost-fire' }, // tongues as of fire
 	'everything-for-christ': { accent: '#8a5bbf', emblem: 'poured-out' }, // a life poured out
-	'new-to-the-faith': { accent: '#c48a2c', emblem: 'first-steps' } // the first steps toward the cross
+	'new-to-the-faith': { accent: '#c48a2c', emblem: 'first-steps' }, // the first steps toward the cross
+	'new-testament-gospels-woven': { accent: '#b08a2e', emblem: 'woven-gospels' } // four gold threads through the year
 };
 
 export const SERMON_EMBLEMS: Record<string, EmblemName> = {

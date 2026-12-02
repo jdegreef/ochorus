@@ -109,5 +109,6 @@ export const EMBLEM_HUES: Record<EmblemName, string> = {
 	'warmed-heart': '#d9a441',
 	'watchmans-bell': '#a97a24',
 	'waymark': '#4a6fb5',
-	'wheat-sheaf': '#d9a441'
+	'wheat-sheaf': '#d9a441',
+	'woven-gospels': '#d9a441'
 };
