@@ -3,7 +3,7 @@
 import { getPlan, listPlans } from '$lib/library-public';
 import { orNotFound } from '$lib/loadHelpers';
 import { getLang } from '$lib/lang.svelte';
-import { relatedPlans } from '$lib/relatedPlans';
+import { planRoutes, relatedPlans } from '$lib/relatedPlans';
 import type { EntryGenerator, PageLoad } from './$types';
 
 // Trailing-slash canonical -> prerenders to plans/<slug>/index.html, which the
@@ -40,5 +40,9 @@ export const load: PageLoad = async ({ params, fetch }) => {
 		orNotFound(() => getPlan(params.slug, lang, fetch)),
 		listPlans(lang, fetch).catch(() => [])
 	]);
-	return { plan, related: relatedPlans(plan, all) };
+	// The same books at another pace are a choice of route, shown as one; they
+	// are not also "more like this".
+	const routes = planRoutes(plan.slug, all);
+	const others = all.filter((p) => !routes.includes(p));
+	return { plan, routes, related: relatedPlans(plan, others) };
 };

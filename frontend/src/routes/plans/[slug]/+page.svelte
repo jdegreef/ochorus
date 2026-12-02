@@ -22,12 +22,12 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { ORIGINALS_SLUG, authorPath } from '$lib/originals';
 	import { SITE_URL } from '$lib/config';
-	import { absUrl, jsonLd, breadcrumbLd } from '$lib/seo';
+	import { absUrl, jsonLd, breadcrumbLd, faqPage, hreflangTag } from '$lib/seo';
 	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
 	import { planCardUrl } from '$lib/planCard';
 	import { localizeHref } from '$lib/href';
-	import { bookletHref } from '$lib/planBooklet';
-	import { getLang } from '$lib/lang.svelte';
+	import { bookletHref, leaderHref } from '$lib/planBooklet';
+	import { getLang, localeName } from '$lib/lang.svelte';
 	import ForPromo from '$lib/components/ForPromo.svelte';
 	import LanguageFallbackNotice from '$lib/components/LanguageFallbackNotice.svelte';
 	import { editionSeo, languageFallback } from '$lib/languageFallback';
@@ -56,7 +56,6 @@
 	import QandA from '$lib/components/QandA.svelte';
 	import { planNote } from '$lib/planNotes';
 	import { PLAN_QUESTIONS, QUESTION_PLANS } from '$lib/journal';
-	import { faqPage } from '$lib/seo';
 	import ReadBar from '$lib/components/ReadBar.svelte';
 	import { readJSON, writeJSON } from '$lib/persisted';
 
@@ -64,6 +63,8 @@
 	const plan = $derived<PlanDetail>(data.plan);
 	/** "More like this": up to three plans sharing a book or writer (see relatedPlans), from the loader. */
 	const related = $derived<PlanSummary[]>(data.related);
+	/** The same books at other paces (relatedPlans.planRoutes), this plan among them. */
+	const routes = $derived<PlanSummary[]>(data.routes);
 	const t = i18n.t;
 
 	// Self-referential canonical + hreflang — an English canonical here would
@@ -75,6 +76,8 @@
 	const fallback = $derived(languageFallback(getLang(), plan.language));
 	const seo = $derived(editionSeo(path, plan.available_languages, fallback));
 	const hreflang = $derived(seo.hreflang);
+	/** The plan's other languages, each named in its own (the book page's "Also in"). */
+	const alsoIn = $derived(hreflang.alternates.filter((a) => a.loc !== plan.language));
 	const canonical = $derived(seo.canonical);
 	/** The day list's sections: runs of days by book (see planGroups). One run
 	 *  (a single-book plan) draws no section chrome — the header already says it. */
@@ -238,21 +241,18 @@
 	});
 	/** A "read together" group, by its link or joined on this device: its dates
 	 *  are the plan's dates here (the banner and the calendar already say so). */
-	let mounted = $state(false);
-	onMount(() => (mounted = true));
-	const group = $derived(
-		mounted ? (togetherFromQuery(page.url.searchParams) ?? planTogether.get(plan.slug)) : null
-	);
+	const group = $derived(today ? (togetherFromQuery(page.url.searchParams) ?? planTogether.get(plan.slug)) : null);
+	const withYear = (d: Date) =>
+		(d.getFullYear() === today?.getFullYear() ? dateFmt.monthDay : dateFmt.monthDayYear).format(d);
 	/** The group's last reading day; a year is named once it isn't this one. */
 	const groupEnd = $derived.by(() => {
-		if (!group || !today) return '';
-		const end = planEndDate(plan.day_count, parseIsoDay(group.start)!, group.rule);
-		return (end.getFullYear() === today.getFullYear() ? dateFmt.monthDay : dateFmt.monthDayYear).format(end);
+		if (!group) return '';
+		return withYear(planEndDate(plan.day_count, parseIsoDay(group.start)!, group.rule));
 	});
 	/** The days the plan is read on: the group's, the reader's own choice (a
 	 *  device preference, so only once mounted), else the pace the plan was
 	 *  written for — which is what the prerender lays the weeks out by. */
-	const prefs = $derived(mounted ? planSchedules.get(plan.slug) : {});
+	const prefs = $derived(today ? planSchedules.get(plan.slug) : {});
 	const rule = $derived(planRule(plan.slug, prefs.rule, group));
 	/** Every reading still ahead on its date (planDates: the calendar's own). */
 	const schedule = $derived(
@@ -262,11 +262,9 @@
 	/** Dates are shown in the list once they are the reader's own: a started
 	 *  plan or a group's. Before that they would only be "if you began today". */
 	const dated = $derived(started || !!group);
-	const withYear = (d: Date) =>
-		(d.getFullYear() === today?.getFullYear() ? dateFmt.monthDay : dateFmt.monthDayYear).format(d);
 	const finishDate = $derived(schedule.length ? withYear(schedule.at(-1)!.date) : '');
 	/** A plan not yet started counts from today unless the reader picked a later start. */
-	const startsToday = $derived(!schedule.length || localToday(schedule[0].date) === localToday(today ?? new Date()));
+	const startsToday = $derived(!schedule.length || localToday(schedule[0].date) === localToday(today!));
 	/** One read count for a run of days — a book section, a week, a rail segment. */
 	const readIn = (days: PlanDay[]) => days.filter((d) => doneSet.has(d.day)).length;
 	const perDay = $derived(planMinutesPerDay(plan));
@@ -372,13 +370,22 @@
 	/** A finished movement as a card to share: where the reader has reached,
 	 *  the books just read and that stretch's last verse of the week. */
 	let sharing = $state(false);
-	async function shareMovement(m: (typeof movements)[number]) {
+	/** One card at a time, drawn by the keepsakes module (loaded when asked for). */
+	async function share(draw: (k: typeof import('$lib/newFaithKeepsakes')) => Promise<unknown>) {
 		if (sharing) return;
 		sharing = true;
 		try {
-			const { shareMilestone } = await import('$lib/newFaithKeepsakes');
+			await draw(await import('$lib/newFaithKeepsakes'));
+		} catch {
+			// Nothing drawn or shared: the page is as it was.
+		} finally {
+			sharing = false;
+		}
+	}
+	const shareMovement = (m: (typeof movements)[number]) =>
+		share((k) => {
 			const verse = (plan.verses ?? []).findLast((v) => v.day >= m.first && v.day <= m.last);
-			await shareMilestone(
+			return k.shareMilestone(
 				{
 					eyebrow: `${t('plans.day')} ${m.last} ${t('plans.of')} ${plan.day_count}`,
 					title: titleParts.main,
@@ -388,12 +395,10 @@
 				},
 				`${plan.title} ${canonical}`
 			);
-		} catch {
-			// Nothing drawn or shared: the page is as it was.
-		} finally {
-			sharing = false;
-		}
-	}
+		});
+	/** A week's verse as a lock screen, to carry the week on a phone. */
+	const shareWeekVerse = (v: { reference: string; text: string }) =>
+		share((k) => k.shareWallpaper({ text: v.text, reference: v.reference, ground: 'indigo', language: plan.language }));
 	/** The ribbon: a plan of several books drawn as one band a book. */
 	const ribbon = $derived(groups.length >= 3);
 	/** Each book's display name, by slug — the section heads and the read card. */
@@ -579,7 +584,7 @@
 						names={chipOf}
 						readIn={(g) => readIn(g.days)}
 						dateOf={(g) => {
-							const on = dateOf.get(g.first);
+							const on = dated ? dateOf.get(g.first) : undefined;
 							return on ? dateFmt.short.format(on) : '';
 						}}
 						{hue}
@@ -815,7 +820,7 @@
 					<!-- Keyed on the plan: its choices are seeded per plan, so moving to
 					     another plan re-seeds rather than carrying these over. -->
 					{#key plan.slug}
-						<PlanCalendar {plan} {today} {started} {doneSet} {sections} {dayHref} {dayTitle} />
+						<PlanCalendar {plan} {today} {started} {doneSet} {sections} {dayHref} {dayTitle} {group} joined={!!planTogether.get(plan.slug)} />
 					{/key}
 				{:else}
 					<!-- One chip per book, pinned while the list scrolls: a jump to (and
@@ -827,7 +832,7 @@
 						     not 27 chips in a row. Same jumps as the chips. -->
 						<nav class="plan-movements" aria-label={t('nav.books')} style:--plan-hue={hue}>
 							{#each movements as m (m.lead.key)}
-								{@const from = dateOf.get(m.first)}
+								{@const from = dated ? dateOf.get(m.first) : undefined}
 								{@const sealed = allRead(m.groups.flatMap((g) => g.days))}
 								<div class="movement" class:sealed>
 									<p class="flex items-center gap-2 text-small font-semibold text-text" dir="auto">
@@ -944,6 +949,9 @@
 					>
 				</p>
 			{/if}
+			<p class="mt-2 text-small">
+				<a class="text-accent hover:underline" href={leaderHref(plan.slug, group)}>{t('plans.leadLink')} <Arrow /></a>
+			</p>
 
 			<!-- What comes after today: the next few days, dated for a reader going
 			     a day at a time. -->
@@ -972,6 +980,25 @@
 
 	<!-- A run of days, in weeks when it is longer than one. The week holding the
 	     next reading opens; in a run that doesn't hold it, the first week does. -->
+	{#snippet weekVerse(days: PlanDay[])}
+		{@const v = verseIn(days)}
+		{#if v}
+			<!-- The week's verse, from one of its own readings. -->
+			<p class="week-verse" lang={contentLang(plan.language)} dir="auto">
+				<span class="font-display text-text">{v.text}</span>
+				<span class="tag verse-chip ms-1 align-middle">{v.reference}</span>
+				<button
+					type="button"
+					class="btn btn-ghost btn-sm ms-1 align-middle"
+					disabled={sharing}
+					onclick={() => shareWeekVerse(v)}
+				>
+					<Icon name="share" size={14} />{t('plans.lockScreen')}
+				</button>
+			</p>
+		{/if}
+	{/snippet}
+
 	{#snippet weekList(days: PlanDay[], hasNext: boolean)}
 		{@const weeks = weeksOf(days, READS_PER_WEEK[rule])}
 		{#if weeks.length > 1}
@@ -1003,18 +1030,13 @@
 						</span>
 						<Icon name="chevron-right" size={16} class="chevron" mirror={false} />
 					</summary>
-					{#if verseIn(w)}
-						{@const v = verseIn(w)!}
-						<!-- The week's verse, from one of its own readings. -->
-						<p class="week-verse" lang={contentLang(plan.language)} dir="auto">
-							<span class="font-display text-text">{v.text}</span>
-							<span class="tag verse-chip ms-1 align-middle">{v.reference}</span>
-						</p>
-					{/if}
+					{@render weekVerse(w)}
 					{@render dayRows(w)}
 				</details>
 			{/each}
 		{:else}
+			<!-- A book read inside one week still has that week's verse. -->
+			{@render weekVerse(days)}
 			{@render dayRows(days)}
 		{/if}
 	{/snippet}
@@ -1086,6 +1108,44 @@
 	     its books or writers, drawn as they are on the /plans shelf. Computed in
 	     the load so it prerenders; absent (no heading) when nothing relates or
 	     the list failed to load. Reuses the book page's "More like this" key. -->
+	{#if routes.length}
+		<!-- The same books at another pace: which one, said in a row each. -->
+		<section class="mt-12" aria-labelledby="plan-routes-h">
+			<h2 id="plan-routes-h" class="section-heading">{t('plans.routesTitle')}</h2>
+			<ul class="routes">
+				{#each routes as r (r.slug)}
+					{@const mins = planMinutesPerDay(r)}
+					<li class:here={r.slug === plan.slug}>
+						<a
+							class="font-display text-text hover:underline"
+							href={localizeHref(`/plans/${r.slug}/`)}
+							aria-current={r.slug === plan.slug ? 'page' : undefined}
+							dir="auto">{r.title}</a
+						>
+						<span class="text-small text-muted">
+							{i18n.unit('plans.days', r.day_count)}{#if mins}{' · '}{t('plans.aboutMinPerDay').replace('%n%', String(mins))}{/if}
+						</span>
+					</li>
+				{/each}
+			</ul>
+		</section>
+	{/if}
+	{#if alsoIn.length}
+		<!-- The plan's other languages, said where a reader can see them (the
+		     hreflang tags only tell a crawler). -->
+		<section class="mt-10" aria-labelledby="plan-langs-h">
+			<h2 id="plan-langs-h" class="section-label">{t('book.alsoIn')}</h2>
+			<ul class="flex flex-wrap gap-2">
+				{#each alsoIn as l (l.loc)}
+					<li>
+						<a href={l.href} class="tag" hreflang={hreflangTag(l.loc)} lang={l.loc} dir="auto" data-sveltekit-reload
+							>{localeName(l.loc)}</a
+						>
+					</li>
+				{/each}
+			</ul>
+		</section>
+	{/if}
 	{#if related.length}
 		<section class="mt-12">
 			<h2 class="section-heading">{t('book.related')}</h2>
@@ -1199,6 +1259,24 @@
 		border-inline-start: 2px solid var(--gold);
 		font-size: var(--fs-small);
 		line-height: 1.5;
+	}
+	.routes {
+		display: grid;
+		gap: 0.5rem;
+	}
+	.routes li {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 0.25rem 1rem;
+		padding: 0.75rem 1rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-sm);
+		background: var(--surface);
+	}
+	.routes li.here {
+		border-inline-start: 3px solid var(--gold);
 	}
 	.plan-notes {
 		display: grid;

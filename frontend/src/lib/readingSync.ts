@@ -725,7 +725,7 @@ class ReadingSync {
 		this.#debounce(`plan-schedule:${slug}`, () => {
 			return apiFetch<ServerPlanSchedule>(`/api/reading/plan-schedule/${slug}/`, {
 				method: 'PUT',
-				body: JSON.stringify(scheduleToServer(prefs))
+				body: JSON.stringify(scheduleToServer(prefs, slug))
 			})
 				.then((row) => {
 					this.#adoptScheduleStamp(slug, prefs, row);
@@ -747,8 +747,8 @@ class ReadingSync {
 		const all = readJson<Record<string, PlanSchedulePrefs>>(PLAN_SCHEDULE_KEY, {});
 		if (!all[slug] || all[slug].updatedAt !== sent.updatedAt) return;
 		const theirs = scheduleFromServer(row);
-		const sameChoice = JSON.stringify(scheduleToServer({ ...sent, updatedAt: 0 })) ===
-			JSON.stringify(scheduleToServer({ ...theirs, updatedAt: 0 }));
+		const sameChoice = JSON.stringify(scheduleToServer({ ...sent, updatedAt: 0 }, slug)) ===
+			JSON.stringify(scheduleToServer({ ...theirs, updatedAt: 0 }, slug));
 		if (sameChoice && theirs.updatedAt === sent.updatedAt) return;
 		all[slug] = sameChoice ? { ...all[slug], updatedAt: theirs.updatedAt } : theirs;
 		localStorage.setItem(PLAN_SCHEDULE_KEY, JSON.stringify(all));
@@ -879,7 +879,7 @@ class ReadingSync {
 			})),
 			plan_schedules: Object.entries(localSchedules).map(([slug, p]) => ({
 				plan_slug: slug,
-				...scheduleToServer(p)
+				...scheduleToServer(p, slug)
 			})),
 			journal: journalRows,
 			// Every shelf, tombstones too: the server merges per book, so sending

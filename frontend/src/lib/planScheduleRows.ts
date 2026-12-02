@@ -3,7 +3,7 @@
  * directions of the mapping in one place (as shelvesData does for shelves),
  * so a field rename is one edit and the round trip is testable on its own.
  */
-import type { ReadingDays } from './planSchedule';
+import { planRule, type ReadingDays } from './planSchedule';
 
 export interface PlanSchedulePrefs {
 	/** `YYYY-MM-DD` the reader chose to start on (a plan not yet started). */
@@ -32,10 +32,12 @@ export interface ServerPlanSchedule {
  *  broad 'ochorus:sync' every reading store re-reads on. */
 export const PLAN_SCHEDULES_EVENT = 'ochorus:plan-schedules';
 
-/** A plan's choices as the API takes them — the PUT body, or a merge row. */
-export const scheduleToServer = (p: PlanSchedulePrefs) => ({
+/** A plan's choices as the API takes them — the PUT body, or a merge row.
+ *  A reader who chose no pace is on the plan's own (`planRule`), and the
+ *  account is told that one: its reminders go out on the days the page shows. */
+export const scheduleToServer = (p: PlanSchedulePrefs, slug = '') => ({
 	start_on: p.start ?? null,
-	reading_days: p.rule ?? 'daily',
+	reading_days: planRule(slug, p.rule),
 	remind_at: p.time ?? '',
 	email_reminder: p.email ?? false,
 	updated_at: p.updatedAt

@@ -21,7 +21,7 @@
 		weekStart,
 		type ReadingDays
 	} from '$lib/planSchedule';
-	import { planTogether } from '$lib/planTogether.svelte';
+	import type { Together } from '$lib/planTogether';
 	import type { PlanDay, PlanDetail } from '$lib/library-public';
 	import Icon from './Icon.svelte';
 
@@ -44,12 +44,17 @@
 		doneSet,
 		sections,
 		dayHref,
-		dayTitle
+		dayTitle,
+		group,
+		joined
 	}: {
 		plan: PlanDetail;
 		today: Date;
 		started: boolean;
 		doneSet: Set<number>;
+		group: Together | null;
+		/** The group is one this device joined, not only a link being looked at. */
+		joined: boolean;
 		/** The plan's book runs, named as the page names them, for the milestones. */
 		sections: { key: string; label: string; days: PlanDay[] }[];
 		dayHref: (day: number) => string;
@@ -60,9 +65,9 @@
 	// The reader's choices, read live from the synced store (another device's
 	// choice lands here after a merge); the controls write straight back to it.
 	const prefs = $derived(planSchedules.get(plan.slug));
-	// A "read together" group this device joined sets the dates instead: the
-	// plan lies on the group's calendar, whatever the reader's own choices.
-	const group = $derived(planTogether.get(plan.slug));
+	// A "read together" group (the page's: a link's, or one joined here) sets
+	// the dates instead: the plan lies on the group's calendar, whatever the
+	// reader's own choices.
 	const rule = $derived<ReadingDays>(planRule(plan.slug, prefs.rule, group));
 	// Alerts default to the daily reminder time the reader set in Settings.
 	const time = $derived(prefs.time ?? readReminderTime());
@@ -146,7 +151,7 @@
 	<!-- The schedule's levers: when to start (a new plan only) and which days. -->
 	<div class="cal-controls">
 		{#if group}
-			<p class="cal-field text-small text-muted">✓ {t('together.joined')}</p>
+			{#if joined}<p class="cal-field text-small text-muted">✓ {t('together.joined')}</p>{/if}
 		{:else if !started}
 			<label class="cal-field">
 				<span class="text-eyebrow text-muted">{t('plans.startOn')}</span>

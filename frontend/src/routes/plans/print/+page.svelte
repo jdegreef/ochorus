@@ -6,8 +6,9 @@
 	import { getLang } from '$lib/lang.svelte';
 	import { localizeHref } from '$lib/href';
 	import { SITE_URL } from '$lib/config';
-	import { getPlan, type PlanDetail, type PlanDay } from '$lib/library-public';
+	import { getPlan, type PlanDetail } from '$lib/library-public';
 	import { groupPlanDays } from '$lib/planGroups';
+	import { planMovements } from '$lib/planMovements';
 	import {
 		READING_DAYS,
 		READING_DAY_LABELS,
@@ -19,8 +20,12 @@
 		bookletCss,
 		bookletPages,
 		bookletWeeks,
+		bookmarkWeeks,
 		imposeBooklet,
+		dayLabeller,
 		introBlocks,
+		titleStem,
+		weekLine,
 		type BookletPage,
 		type BookletWeek,
 		type WeekGrid
@@ -66,7 +71,7 @@
 	let groupCode = $state<string | undefined>(undefined);
 	/** The church's own link for the code, once they type one. */
 	let qrOverride = $state<string | null>(null);
-	let layout = $state<'sheets' | 'pages'>('sheets');
+	let layout = $state<keyof typeof LAYOUTS>('sheets');
 
 	const slug = $derived(page.url.searchParams.get('plan') ?? '');
 
@@ -119,23 +124,14 @@
 	 *  group link without its query, which only the scan needs. */
 	const shownLink = $derived((own || planUrl).replace(/^https?:\/\//, '').replace(/\/$/, ''));
 
-	/** A chapter title without its number: "Matthew" of "Matthew 5". */
-	const stem = (title: string) => /^(.*\S)\s+\d+$/.exec(title)?.[1] ?? null;
-	/** Stems more than one book shares ("Chapter" of "Chapter 5"): those titles
-	 *  name no book, so their book goes beside them. A Bible chapter's stem is
-	 *  its own book's ("1 Corinthians"), so it stands alone. */
-	const sharedStems = $derived.by(() => {
-		const books = new Map<string, Set<string>>();
-		for (const d of plan?.days ?? []) {
-			const s = stem(d.chapter_title);
-			if (s) books.set(s, (books.get(s) ?? new Set()).add(d.book_title));
-		}
-		return new Set([...books].filter(([, b]) => b.size > 1).map(([s]) => s));
-	});
-	function label(d: PlanDay): string {
-		if (!d.chapter_title) return d.book_title;
-		const s = stem(d.chapter_title);
-		return s && sharedStems.has(s) ? `${d.book_title} · ${d.chapter_title}` : d.chapter_title;
+	/** Each day's name on paper ($lib/planBooklet.dayLabeller). */
+	const label = $derived(dayLabeller(plan?.days ?? []));
+	/** "The Gospel of Matthew" reads as Matthew on a narrow line: the book's
+	 *  chapters' own stem, when that names this book alone. */
+	function shortTitle(day: number, bookTitle: string): string {
+		const d = plan?.days[day - 1];
+		const s = d && label(d) === d.chapter_title ? titleStem(d.chapter_title) : null;
+		return s ?? bookTitle;
 	}
 	const weeks = $derived<BookletWeek[]>(
 		plan && startDate
@@ -164,11 +160,7 @@
 		const on = new Map(weeks.flatMap((w) => w.items).map((it) => [it.day, it]));
 		return groups.map((g) => {
 			const first = on.get(g.first)!;
-			// "The Gospel of Matthew" reads as Matthew on a narrow line: its
-			// chapters' own stem, when that names this book alone.
-			const s = stem(plan!.days.find((d) => d.day === g.first)?.chapter_title ?? '');
-			const title = s && !sharedStems.has(s) ? s : g.bookTitle;
-			return { title, from: first.date, to: on.get(g.last)!.date };
+			return { title: shortTitle(g.first, g.bookTitle), from: first.date, to: on.get(g.last)!.date };
 		});
 	});
 
@@ -252,10 +244,51 @@
 		backTooLong = !!pg && pg.scrollHeight > pg.clientHeight + 1;
 	});
 
-	const pageStyle = $derived(
-		`@page { size: ${layout === 'sheets' ? '11in' : '5.5in'} 8.5in; margin: 0; }`
-	);
-	const LAYOUTS = { sheets: 'plans.printReady', pages: 'plans.printPages' } as const;
+	/** The whole plan on one letter page for a fridge or a Bible's back cover:
+	 *  every week in four columns, the type sized to what the page holds. */
+	const ONE_PAGE = { columns: 4, height: 664, heading: 10 };
+	const onePage = $derived.by(() => {
+		const rows = Math.max(1, Math.ceil(weeks.length / ONE_PAGE.columns));
+		const lines = Math.max(1, ...weeks.map((w) => w.items.length));
+		const rowHeight = Math.min(96, ONE_PAGE.height / rows);
+		const line = Math.min(11, (rowHeight - ONE_PAGE.heading - 4) / lines);
+		// Under about six points a line cannot be read: a longer plan keeps to the booklet.
+		return { rowHeight, line, fits: line >= 6 };
+	});
+	/** Four bookmarks, cut at the plan's stretches when it has four. */
+	const bookmarks = $derived.by(() => {
+		if (!plan) return [];
+		const groups = groupPlanDays(plan.days);
+		const moves = planMovements(plan.slug, groups);
+		const marks = bookmarkWeeks(
+			weeks,
+			moves.map((m) => m.first)
+		);
+		// Named for the book that opens each stretch, when the weeks were cut at
+		// the stretches (each bookmark's last reading inside its own) and not
+		// dealt evenly.
+		const last = (ws: BookletWeek[]) => ws[ws.length - 1].items.at(-1)!.day;
+		const cut = moves.length === marks.length && marks.every((ws, i) => last(ws) >= moves[i].first && last(ws) <= moves[i].last);
+		return marks.map((ws, i) => ({
+			weeks: ws,
+			name: cut ? shortTitle(moves[i].first, moves[i].lead.bookTitle) : '',
+			lineHeight: Math.min(26, 500 / Math.max(1, ws.length))
+		}));
+	});
+
+	const PAGE_SIZE = {
+		sheets: '11in 8.5in',
+		pages: '5.5in 8.5in',
+		one: '8.5in 11in',
+		bookmarks: '11in 8.5in'
+	} as const;
+	const pageStyle = $derived(`@page { size: ${PAGE_SIZE[layout]}; margin: 0; }`);
+	const LAYOUTS = {
+		sheets: 'plans.printReady',
+		pages: 'plans.printPages',
+		one: 'plans.printOnePage',
+		bookmarks: 'plans.printBookmarks'
+	} as const;
 </script>
 
 <svelte:head>
@@ -448,7 +481,7 @@
 
 			<div class="mt-6 flex flex-wrap items-center gap-3">
 				<div class="seg" role="group">
-					{#each Object.entries(LAYOUTS) as [l, key] (l)}
+					{#each Object.entries(LAYOUTS).filter(([l]) => l !== 'one' || onePage.fits) as [l, key] (l)}
 						<button
 							type="button"
 							class:active={layout === l}
@@ -489,9 +522,53 @@
 						></span>
 					</div>
 				{/each}
-			{:else}
+			{:else if layout === 'pages'}
 				<div class="pages">
 					{#each pages as _, i (i)}{@render pageView(i + 1)}{/each}
+				</div>
+			{:else if layout === 'one'}
+				<div class="sheet one bk-ink" style:--one-line={`${onePage.line}pt`}>
+					<div class="one-head">
+						<h2>{heading}</h2>
+						{#if church.name}<p>{church.name}</p>{/if}
+					</div>
+					<div
+						class="one-weeks"
+						style:grid-template-columns={`repeat(${ONE_PAGE.columns}, minmax(0, 1fr))`}
+						style:grid-auto-rows={`${onePage.rowHeight}pt`}
+					>
+						{#each weeks as w (w.n)}
+							<div class="one-wk">
+								<div class="one-wh">
+									<span>{t('plans.printWeek').replace('%n%', String(w.n))}</span>
+									<span class="dates">{range(w.from, w.to)}</span>
+								</div>
+								{#each w.items as it (it.day)}
+									<div class="one-it"><span class="box" aria-hidden="true"></span>{it.label}</div>
+								{/each}
+							</div>
+						{/each}
+					</div>
+					<p class="one-foot">{shownLink}</p>
+				</div>
+			{:else}
+				<div class="sheet marks bk-ink">
+					{#each bookmarks as b, i (i)}
+						<div class="mark">
+							<p class="mk-plan">{heading}</p>
+							{#if b.name}<p class="mk-name">{b.name}</p>{/if}
+							<div class="mk-weeks" style:--mk-line={`${b.lineHeight}pt`}>
+								{#each b.weeks as w (w.n)}
+									<div class="mk-wk">
+										<span class="box" aria-hidden="true"></span>
+										<span class="mk-date">{range(w.from, w.to)}</span>
+										<span>{weekLine(w.items.map((it) => it.label))}</span>
+									</div>
+								{/each}
+							</div>
+							<p class="mk-foot">{church.name || shownLink}</p>
+						</div>
+					{/each}
 				</div>
 			{/if}
 		</div>
@@ -557,6 +634,137 @@
 	.pages .bk-page {
 		box-shadow: 0 1px 3px rgb(0 0 0 / 0.2);
 	}
+	/* The one-page checklist and the bookmarks: the booklet's ink on a whole
+	   letter sheet. In points, like the booklet's pages. */
+	.bk-ink {
+		background: var(--paper);
+		color: var(--ink);
+		font-family: var(--font-sans);
+	}
+	.sheet.one {
+		display: block;
+		width: 8.5in;
+		height: 11in;
+		padding: 36pt 34pt 24pt;
+		overflow: hidden;
+	}
+	.one-head {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 12pt;
+		padding-bottom: 6pt;
+		margin-bottom: 8pt;
+		border-bottom: 0.6pt solid var(--ink);
+	}
+	.one-head h2 {
+		font-family: var(--font-display);
+		font-size: 15pt;
+		font-weight: 600;
+		line-height: 1.15;
+	}
+	.one-head p,
+	.one-foot {
+		font-size: 7.5pt;
+		color: var(--grey);
+		white-space: nowrap;
+	}
+	.one-foot {
+		margin-top: 4pt;
+		text-align: end;
+	}
+	.one-weeks {
+		display: grid;
+		column-gap: 12pt;
+	}
+	.one-wk {
+		overflow: hidden;
+	}
+	.one-wh {
+		display: flex;
+		justify-content: space-between;
+		height: 10pt;
+		font-size: 6.4pt;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+		border-bottom: 0.3pt solid var(--rule);
+	}
+	.one-wh .dates {
+		font-weight: 400;
+		color: var(--grey);
+		text-transform: none;
+		letter-spacing: 0;
+	}
+	.one-it,
+	.mk-wk {
+		display: flex;
+		align-items: center;
+		gap: 3pt;
+	}
+	.one-it {
+		height: var(--one-line);
+		font-size: min(7.6pt, calc(var(--one-line) * 0.78));
+		white-space: nowrap;
+		overflow: hidden;
+	}
+	.bk-ink .box {
+		flex: none;
+		width: 5pt;
+		height: 5pt;
+		border: 0.5pt solid var(--ink);
+	}
+	.sheet.marks {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+	}
+	.mark {
+		display: flex;
+		flex-direction: column;
+		min-width: 0;
+		padding: 26pt 14pt 18pt;
+		border-inline-end: 0.3pt dashed var(--rule);
+	}
+	.mark:last-child {
+		border-inline-end: 0;
+	}
+	.mk-plan {
+		font-size: 6.4pt;
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		color: var(--grey);
+	}
+	.mk-name {
+		font-family: var(--font-display);
+		font-size: 17pt;
+		font-weight: 600;
+		line-height: 1.1;
+		margin-top: 2pt;
+	}
+	.mk-weeks {
+		flex: 1;
+		margin-top: 10pt;
+		padding-top: 6pt;
+		border-top: 0.6pt solid var(--ink);
+	}
+	.mk-wk {
+		min-height: var(--mk-line);
+		font-size: 7.4pt;
+		line-height: 1.15;
+		border-bottom: 0.3pt solid var(--rule);
+	}
+	.mk-date {
+		flex: none;
+		width: 46pt;
+		font-size: 6.4pt;
+		color: var(--grey);
+	}
+	.mk-foot {
+		font-size: 6.4pt;
+		color: var(--grey);
+		overflow-wrap: anywhere;
+	}
 	.fold {
 		--rule: #ccc; /* hex-ok: a fold mark, faint on paper */
 		position: absolute;
@@ -572,12 +780,15 @@
 	}
 
 	/* One half-letter page, in points so the figures in $lib/planBooklet hold. */
-	.bk-page {
+	.bk-page,
+	.bk-ink {
 		/* hex-ok: printed paper, the same in a dark theme: one ink and its greys */
 		--paper: #fff; /* hex-ok: paper */
 		--ink: #222831; /* hex-ok: ink */
 		--grey: #6b7178; /* hex-ok: ink, grey */
 		--rule: #b9bdc2; /* hex-ok: ink, rules */
+	}
+	.bk-page {
 		--sea: #2f5d7c; /* hex-ok: ink, headings */
 		position: relative;
 		flex: none;

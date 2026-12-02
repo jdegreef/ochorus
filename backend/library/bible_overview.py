@@ -139,12 +139,14 @@ def _anchor_exists(slug: str, order: int, verse: int, language: str = "en") -> b
 
 
 @lru_cache(maxsize=512)
-def key_verse(slug: str, reference: str, language: str = "en") -> dict | None:
+def key_verse(slug: str, reference: str, language: str = "en", anchor: bool = True) -> dict | None:
     """``{reference, text, chapter, verse}`` for a key verse, or None when the
     Bible lookup cannot resolve it. ``chapter`` is its ENGLISH chapter (the
     reader prints English chapter ``n`` as reader chapter ``n + 1``); ``verse``
     is the reader's ``#v<n>`` anchor there, or None where the reader prints no
-    such anchor in that chapter — the card then links the chapter's top."""
+    such anchor in that chapter — the card then links the chapter's top. A
+    caller that links no verse passes ``anchor=False`` and is spared the
+    chapter body that check reads (``verse`` is then None)."""
     ref = reference.replace("–", "-")
     ids = sorted(reference_verse_ids(ref))
     if not ids:
@@ -171,7 +173,7 @@ def key_verse(slug: str, reference: str, language: str = "en") -> dict | None:
         "reference": label,
         "text": trim_borrowed_quotes(set_quotes(text, language), *marks),
         "chapter": chapter,
-        "verse": verse if _anchor_exists(slug, chapter + 1, verse, language) else None,
+        "verse": verse if anchor and _anchor_exists(slug, chapter + 1, verse, language) else None,
     }
 
 

@@ -2864,7 +2864,11 @@ def plan_chapter_index(plans, language, with_openings=False):
         # (``chapter_heading``): a Bible chapter is named only by its number.
         rows = rows.annotate(
             head=Case(
-                When(chapters_of(firsts), then=Substr("body_html", 1, HEADING_WINDOW)),
+                # Only the Bible's chapters: no other book's body is read for it.
+                When(
+                    chapters_of(firsts) & Q(book__author__slug=OWB_AUTHOR_SLUG),
+                    then=Substr("body_html", 1, HEADING_WINDOW),
+                ),
                 default=Value(""),
             )
         )
@@ -3088,7 +3092,7 @@ class PlanDetailSerializer(PlanListSerializer):
         }
         out = []
         for slug, reference in picks:
-            found = key_verse(slug, reference, obj.language)
+            found = key_verse(slug, reference, obj.language, anchor=False)
             # English chapter n is the reader's chapter n + 1 (the introduction).
             day = found and day_of.get((slug, found["chapter"] + 1))
             if found and day and found.get("text"):
