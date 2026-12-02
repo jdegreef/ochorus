@@ -1,0 +1,350 @@
+{
+    "kind": "book",
+    "slug": "talks-to-the-farmer-teens",
+    "language": "ja",
+    "job_issue": 8901,
+    "pull_request": 10344,
+    "note": [
+        "Scripture is quoted verbatim from the Open Word Bible, Japanese Balanced (owb-ja); the English edition's ESV wording and its (ESV) tags are not carried over. Rows marked mined were verified by script as exact substrings of the cited OWB verse(s). self_rendered rows are places where the author's point depends on wording OWB does not have. Rows without block_index sit in the chapter's study questions."
+    ],
+    "references": [
+        {
+            "reference": "Proverbs 24:30-32",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 1
+        },
+        {
+            "reference": "Proverbs 24:32",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 1
+        },
+        {
+            "reference": "Proverbs 24:30",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 1
+        },
+        {
+            "reference": "Proverbs 6:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 5,
+            "chapter_order": 1
+        },
+        {
+            "reference": "Proverbs 24:30",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "chapter_order": 1
+        },
+        {
+            "reference": "Proverbs 24:30-32",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 2
+        },
+        {
+            "reference": "Matthew 6:13",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 12,
+            "chapter_order": 2
+        },
+        {
+            "reference": "Job 1:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 15,
+            "chapter_order": 2
+        },
+        {
+            "reference": "Psalm 147:16-18",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 3
+        },
+        {
+            "reference": "Psalm 147:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 3
+        },
+        {
+            "reference": "Psalm 147:18",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 3
+        },
+        {
+            "reference": "Luke 23:43",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 5,
+            "chapter_order": 3
+        },
+        {
+            "reference": "Isaiah 44:22",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 6,
+            "chapter_order": 3
+        },
+        {
+            "reference": "John 12:24-25",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 4
+        },
+        {
+            "reference": "John 12:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 4
+        },
+        {
+            "reference": "John 12:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "chapter_order": 4
+        },
+        {
+            "reference": "Isaiah 28:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 5
+        },
+        {
+            "reference": "Isaiah 28:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "chapter_order": 5
+        },
+        {
+            "reference": "Amos 6:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 6
+        },
+        {
+            "reference": "Genesis 6:3",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 2,
+            "chapter_order": 6
+        },
+        {
+            "reference": "Luke 8:5-8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 7
+        },
+        {
+            "reference": "Isaiah 28:25",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 8
+        },
+        {
+            "reference": "1 Timothy 4:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 3,
+            "chapter_order": 8
+        },
+        {
+            "reference": "Isaiah 28:25",
+            "status": "self_rendered",
+            "block_index": 3,
+            "chapter_order": 8
+        },
+        {
+            "reference": "Isaiah 28:25",
+            "status": "self_rendered",
+            "chapter_order": 8
+        },
+        {
+            "reference": "Psalm 65:9-10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 9
+        },
+        {
+            "reference": "Mark 4:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 3,
+            "chapter_order": 9
+        },
+        {
+            "reference": "Psalm 65:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 9
+        },
+        {
+            "reference": "Mark 4:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "chapter_order": 9
+        },
+        {
+            "reference": "1 Corinthians 3:6-9",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 10
+        },
+        {
+            "reference": "Mark 4:27",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 4,
+            "chapter_order": 10
+        },
+        {
+            "reference": "Mark 4:27",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "chapter_order": 10
+        },
+        {
+            "reference": "Isaiah 53:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 11
+        },
+        {
+            "reference": "Luke 23:34",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 2,
+            "chapter_order": 11
+        },
+        {
+            "reference": "Psalm 30:5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 8,
+            "chapter_order": 11
+        },
+        {
+            "reference": "Luke 23:34",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "chapter_order": 11
+        },
+        {
+            "reference": "Psalm 104:14",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 12
+        },
+        {
+            "reference": "Isaiah 9:3",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 13
+        },
+        {
+            "reference": "Ruth 2:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 14
+        },
+        {
+            "reference": "Ruth 2:14",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 7,
+            "chapter_order": 14
+        },
+        {
+            "reference": "Amos 2:13",
+            "status": "self_rendered",
+            "block_index": 0,
+            "chapter_order": 15
+        },
+        {
+            "reference": "Isaiah 40:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 3,
+            "chapter_order": 15
+        },
+        {
+            "reference": "Matthew 27:46",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 5,
+            "chapter_order": 15
+        },
+        {
+            "reference": "Isaiah 28:27-28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 16
+        },
+        {
+            "reference": "Isaiah 28:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 16
+        },
+        {
+            "reference": "Psalm 30:5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 7,
+            "chapter_order": 16
+        },
+        {
+            "reference": "Isaiah 28:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "chapter_order": 16
+        },
+        {
+            "reference": "Matthew 13:30",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0,
+            "chapter_order": 17
+        },
+        {
+            "reference": "1 Thessalonians 4:18",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 6,
+            "chapter_order": 17
+        },
+        {
+            "reference": "Matthew 13:30",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "chapter_order": 17
+        }
+    ]
+}
