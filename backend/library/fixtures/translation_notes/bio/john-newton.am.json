@@ -13,10 +13,9 @@
  "references": [
   {
    "reference": "1 Corinthians 15:10",
-   "status": "mined",
+   "status": "self_rendered",
    "block_index": 31,
-   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
-   "why": "Newton's saying; its second half is OWB's «አሁን ያለሁትን ያደረገኝ የእግዚአብሔር ጸጋ ነው»"
+   "why": "Newton's own saying; its second half now carries OWB's «አሁን ያለሁትን ያደረገኝ የእግዚአብሔር ጸጋ ነው»"
   }
  ]
 }
