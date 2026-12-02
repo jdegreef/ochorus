@@ -28011,6 +28011,41 @@
 			"caps": true,
 			"sitemark": null
 		},
+		"ja/susanna-wesley-clarke": {
+			"ground": "4167dced8d0c0617b2030b2b389bbe570e49b0c0fe1ccadab86be4e6ab6ede4e",
+			"style": "press",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "e55bd9a3966c34ce2662ddcbf98843e57c99ea7411514d715d4d4d97aaa643d3",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[151, 106, 449, 135]
+				],
+				"title": [
+					[147, 289, 453, 367],
+					[147, 372, 453, 450]
+				],
+				"subtitle": [
+					[145, 515, 255, 543],
+					[255, 515, 455, 543]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				254,
+				546
+			]
+		},
 		"ja/talks-to-the-farmer-children": {
 			"ground": "f91d879811a6bf42d8957fc0c57d9b40931679e3fbb093adcf361466dd36dcf7",
 			"style": "young",
