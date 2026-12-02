@@ -1,0 +1,41 @@
+{
+ "why": "Slips in Murray's Holy in Christ found while translating it to Japanese (job #8117): seven citations that do not hold the words quoted beside them (2 Thess 2:13, twice; Lev 22:31-33; 1 Cor 3:16; 1 Cor 3:17; Eph 1:4 and 5:27 run together; 1 Thess 3:13, a verse the chapter does not have; Rom 16:2), 'it' for 'its', and one lower-case pronoun for Christ.",
+ "replacements": [
+  [
+   "2 Thess. ii. 12",
+   "2 Thess. ii. 13"
+  ],
+  [
+   "(xxii. 21, 33)",
+   "(xxii. 31–33)"
+  ],
+  [
+   "Divine Love does it separating work",
+   "Divine Love does its separating work"
+  ],
+  [
+   "(1 Cor. iii. 14, vi. 19)",
+   "(1 Cor. iii. 16, vi. 19)"
+  ],
+  [
+   "the life of holiness which he had lived",
+   "the life of holiness which He had lived"
+  ],
+  [
+   "1 Cor. iii. 16, vi. 13, 19.",
+   "1 Cor. iii. 17, vi. 13, 19."
+  ],
+  [
+   "Eph. i. 4, 5, 27",
+   "Eph. i. 4, v. 27"
+  ],
+  [
+   "1 Thess. iii. 15",
+   "1 Thess. iii. 13"
+  ],
+  [
+   "(Rom. xvi. 3; Eph. v. 3)",
+   "(Rom. xvi. 2; Eph. v. 3)"
+  ]
+ ]
+}

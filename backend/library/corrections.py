@@ -1504,6 +1504,7 @@ _HOLY_IN_CHRIST_COLOPHON: list[tuple[str, str]] = [
     ("власної печаті».</p>", "<p>КІНЕЦЬ.</p>"),
     ("않으실 것입니다.”</p>", "<p>끝.</p>"),
     ("của chính Ngài.”</p>", "<p>HẾT.</p>"),
+    ("決して破られません」</p>", "<p>終わり。</p>"),
 ]
 
 
@@ -2114,7 +2115,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             #
             # A full stop missing after the chapter numeral, against the
             # book's own form everywhere else ("Lev. xx. 7, 8").
-            ("(xxii 21, 33)", "(xxii. 21, 33)"),
+            # (and, since job #8117, the verses themselves: the words quoted
+            # are Lev 22:31-33.)
+            ("(xxii 21, 33)", "(xxii. 31–33)"),
             ("(2 Cor. vi 16–18)", "(2 Cor. vi. 16–18)"),
             ("Phil ii. 15, iii. 6", "Phil. ii. 15, iii. 6"),
             # Pronouns capitalised as if for God where they name a man. The
