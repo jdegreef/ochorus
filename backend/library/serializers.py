@@ -469,7 +469,7 @@ class LocalizedMixin:
 
 class LocalizedNameMixin(LocalizedMixin):
     """An author serializer whose ``name`` is written the reader's way
-    (``search_aliases.display_name``): "Джон Буньян" on a Russian page."""
+    (``search_aliases.display_name``): "Джон Беньян" on a Russian page."""
 
     def to_representation(self, instance):
         data = super().to_representation(instance)
@@ -1175,7 +1175,7 @@ def first_book_slug(related) -> str | None:
     return next((slug for kind, slug in related_entries(related) if kind == "book"), None)
 
 
-class CoverAuthorSerializer(serializers.ModelSerializer):
+class CoverAuthorSerializer(LocalizedNameMixin, serializers.ModelSerializer):
     """The author fields a book COVER draws — the frontend's ``CoverBook.author``
     (``COVER_AUTHOR_KEYS``), and nothing else: no bio, no portrait."""
 

@@ -35,15 +35,32 @@ export interface IndexEntry<A extends IndexAuthor, B extends IndexBook<IndexAuth
 }
 
 export interface IndexGroup<A extends IndexAuthor, B extends IndexBook<IndexAuthor>> {
-	/** A–Z, or '#' for a name that doesn't start with a Latin letter. */
+	/** A–Z for a Latin name; a name in another script files under its own first
+	 *  letter (Б, ج, a Hangul initial consonant); '#' for anything else. */
 	letter: string;
 	entries: IndexEntry<A, B>[];
 }
 
-/** The letter a name files under: its first letter, accents folded ("Á" → "A"). */
+/**
+ * The letter a name files under: its first letter, accents folded ("Á" → "A").
+ * Names reach this page in the reader's script (Russian "Джон Беньян", Korean
+ * "존 번연"), so a letter of another script files under itself rather than
+ * all under '#'. Folding is NFD, so a Hangul syllable files under its initial
+ * consonant (존 → ᄌ), the way Korean indexes group.
+ */
 export function initialOf(name: string): string {
 	const c = foldText(name.trim())[0]?.toUpperCase() ?? '';
-	return c >= 'A' && c <= 'Z' ? c : '#';
+	if (c >= 'A' && c <= 'Z') return c;
+	return /\p{L}/u.test(c) && !/\p{Script=Latin}/u.test(c) ? c : '#';
+}
+
+/** The letters of a jump rail: the full A–Z when every name is Latin (so its
+ *  shape doesn't change with the filter), else the letters present, in order. */
+export function railLetters(present: ReadonlySet<string>): string[] {
+	const az = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+	const other = [...present].filter((l) => l !== '#' && !az.includes(l));
+	const letters = other.length ? [...present].filter((l) => l !== '#').sort((x, y) => x.localeCompare(y)) : az;
+	return present.has('#') ? [...letters, '#'] : letters;
 }
 
 const GENERATIONAL = /^(?:jr|sr|ii|iii|iv)\.?,?$/i;
