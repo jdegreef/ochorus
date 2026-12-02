@@ -956,13 +956,6 @@
    "why": "the title of Murray's book as the Amharic library ships it; not a quotation of the verse"
   },
   {
-<<<<<<< HEAD
-   "reference": "Psalms 62:5",
-   "status": "self_rendered",
-   "block_index": 23,
-   "chapter_order": 14,
-   "why": "was mined from the-masters-indwelling.am, which now quotes OWB; this wording is no longer that file's, so the translator's rendering stands until this work is re-quoted"
-=======
    "reference": "Genesis 49:18",
    "status": "mined",
    "block_index": 4,
@@ -1003,7 +996,6 @@
    "block_index": 23,
    "chapter_order": 14,
    "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
->>>>>>> origin/main
   },
   {
    "reference": "Isaiah 30:18",
