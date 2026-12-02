@@ -1167,6 +1167,13 @@
    "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
+   "reference": "Galatians 2:19",
+   "status": "mined",
+   "block_index": 6,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
    "reference": "Revelation 5:12",
    "status": "mined",
    "block_index": 8,
@@ -1876,6 +1883,13 @@
   {
    "reference": "1 Corinthians 15:28",
    "status": "mined",
+   "block_index": 6,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 15:28",
+   "status": "mined",
    "block_index": 7,
    "chapter_order": 13,
    "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
@@ -1994,6 +2008,13 @@
   },
   {
    "reference": "Psalm 25:15",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 15:28",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 13,
