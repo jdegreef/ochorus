@@ -68,7 +68,7 @@ export function dueMilestone(day: number, seen: readonly number[]): Milestone | 
  *  characters, spaces collapsed, cut to length. */
 const clean = (s: string, max: number) =>
 	s
-		.replace(/[\u0000-\u001f\u007f-\u009f​-‏‪-‮⁦-⁩]/g, ' ')
+		.replace(/[\p{Cc}\p{Cf}]/gu, ' ')
 		.replace(/\s+/g, ' ')
 		.trim()
 		.slice(0, max)
