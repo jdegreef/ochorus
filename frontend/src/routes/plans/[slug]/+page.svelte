@@ -22,7 +22,7 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { ORIGINALS_SLUG, authorPath } from '$lib/originals';
 	import { SITE_URL } from '$lib/config';
-	import { absUrl, jsonLd, breadcrumbLd, hreflangTag } from '$lib/seo';
+	import { absUrl, jsonLd, breadcrumbLd, faqPage, hreflangTag } from '$lib/seo';
 	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
 	import { planCardUrl } from '$lib/planCard';
 	import { localizeHref } from '$lib/href';
@@ -56,7 +56,6 @@
 	import QandA from '$lib/components/QandA.svelte';
 	import { planNote } from '$lib/planNotes';
 	import { PLAN_QUESTIONS, QUESTION_PLANS } from '$lib/journal';
-	import { faqPage } from '$lib/seo';
 	import ReadBar from '$lib/components/ReadBar.svelte';
 	import { readJSON, writeJSON } from '$lib/persisted';
 
@@ -242,21 +241,18 @@
 	});
 	/** A "read together" group, by its link or joined on this device: its dates
 	 *  are the plan's dates here (the banner and the calendar already say so). */
-	let mounted = $state(false);
-	onMount(() => (mounted = true));
-	const group = $derived(
-		mounted ? (togetherFromQuery(page.url.searchParams) ?? planTogether.get(plan.slug)) : null
-	);
+	const group = $derived(today ? (togetherFromQuery(page.url.searchParams) ?? planTogether.get(plan.slug)) : null);
+	const withYear = (d: Date) =>
+		(d.getFullYear() === today?.getFullYear() ? dateFmt.monthDay : dateFmt.monthDayYear).format(d);
 	/** The group's last reading day; a year is named once it isn't this one. */
 	const groupEnd = $derived.by(() => {
-		if (!group || !today) return '';
-		const end = planEndDate(plan.day_count, parseIsoDay(group.start)!, group.rule);
-		return (end.getFullYear() === today.getFullYear() ? dateFmt.monthDay : dateFmt.monthDayYear).format(end);
+		if (!group) return '';
+		return withYear(planEndDate(plan.day_count, parseIsoDay(group.start)!, group.rule));
 	});
 	/** The days the plan is read on: the group's, the reader's own choice (a
 	 *  device preference, so only once mounted), else the pace the plan was
 	 *  written for — which is what the prerender lays the weeks out by. */
-	const prefs = $derived(mounted ? planSchedules.get(plan.slug) : {});
+	const prefs = $derived(today ? planSchedules.get(plan.slug) : {});
 	const rule = $derived(planRule(plan.slug, prefs.rule, group));
 	/** Every reading still ahead on its date (planDates: the calendar's own). */
 	const schedule = $derived(
@@ -266,11 +262,9 @@
 	/** Dates are shown in the list once they are the reader's own: a started
 	 *  plan or a group's. Before that they would only be "if you began today". */
 	const dated = $derived(started || !!group);
-	const withYear = (d: Date) =>
-		(d.getFullYear() === today?.getFullYear() ? dateFmt.monthDay : dateFmt.monthDayYear).format(d);
 	const finishDate = $derived(schedule.length ? withYear(schedule.at(-1)!.date) : '');
 	/** A plan not yet started counts from today unless the reader picked a later start. */
-	const startsToday = $derived(!schedule.length || localToday(schedule[0].date) === localToday(today ?? new Date()));
+	const startsToday = $derived(!schedule.length || localToday(schedule[0].date) === localToday(today!));
 	/** One read count for a run of days — a book section, a week, a rail segment. */
 	const readIn = (days: PlanDay[]) => days.filter((d) => doneSet.has(d.day)).length;
 	const perDay = $derived(planMinutesPerDay(plan));
@@ -376,13 +370,22 @@
 	/** A finished movement as a card to share: where the reader has reached,
 	 *  the books just read and that stretch's last verse of the week. */
 	let sharing = $state(false);
-	async function shareMovement(m: (typeof movements)[number]) {
+	/** One card at a time, drawn by the keepsakes module (loaded when asked for). */
+	async function share(draw: (k: typeof import('$lib/newFaithKeepsakes')) => Promise<unknown>) {
 		if (sharing) return;
 		sharing = true;
 		try {
-			const { shareMilestone } = await import('$lib/newFaithKeepsakes');
+			await draw(await import('$lib/newFaithKeepsakes'));
+		} catch {
+			// Nothing drawn or shared: the page is as it was.
+		} finally {
+			sharing = false;
+		}
+	}
+	const shareMovement = (m: (typeof movements)[number]) =>
+		share((k) => {
 			const verse = (plan.verses ?? []).findLast((v) => v.day >= m.first && v.day <= m.last);
-			await shareMilestone(
+			return k.shareMilestone(
 				{
 					eyebrow: `${t('plans.day')} ${m.last} ${t('plans.of')} ${plan.day_count}`,
 					title: titleParts.main,
@@ -392,25 +395,10 @@
 				},
 				`${plan.title} ${canonical}`
 			);
-		} catch {
-			// Nothing drawn or shared: the page is as it was.
-		} finally {
-			sharing = false;
-		}
-	}
+		});
 	/** A week's verse as a lock screen, to carry the week on a phone. */
-	async function shareWeekVerse(v: { reference: string; text: string }) {
-		if (sharing) return;
-		sharing = true;
-		try {
-			const { shareWallpaper } = await import('$lib/newFaithKeepsakes');
-			await shareWallpaper({ text: v.text, reference: v.reference, ground: 'indigo', language: plan.language });
-		} catch {
-			// Nothing drawn or shared: the page is as it was.
-		} finally {
-			sharing = false;
-		}
-	}
+	const shareWeekVerse = (v: { reference: string; text: string }) =>
+		share((k) => k.shareWallpaper({ text: v.text, reference: v.reference, ground: 'indigo', language: plan.language }));
 	/** The ribbon: a plan of several books drawn as one band a book. */
 	const ribbon = $derived(groups.length >= 3);
 	/** Each book's display name, by slug — the section heads and the read card. */
@@ -832,7 +820,7 @@
 					<!-- Keyed on the plan: its choices are seeded per plan, so moving to
 					     another plan re-seeds rather than carrying these over. -->
 					{#key plan.slug}
-						<PlanCalendar {plan} {today} {started} {doneSet} {sections} {dayHref} {dayTitle} />
+						<PlanCalendar {plan} {today} {started} {doneSet} {sections} {dayHref} {dayTitle} {group} />
 					{/key}
 				{:else}
 					<!-- One chip per book, pinned while the list scrolls: a jump to (and

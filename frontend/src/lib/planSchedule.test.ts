@@ -1,4 +1,3 @@
-import { localToday } from './streak';
 import { describe, expect, it, vi } from 'vitest';
 import { monthGrid, parseIsoDay, readsOn, schedulePlan, WEEK_START_FALLBACK, weekStart, planDates, planRule } from './planSchedule';
 import { localToday as isoDay } from './streak';
@@ -159,7 +158,7 @@ describe('googleCalendarUrl', () => {
 describe('a plan on its dates', () => {
 	const days = Array.from({ length: 10 }, (_, i) => ({ day: i + 1 }));
 	const wed = new Date(2026, 11, 2); // Wednesday 2 December 2026
-	const iso = (s: { date: Date }[]) => s.map((x) => localToday(x.date));
+	const iso = (s: { date: Date }[]) => s.map((x) => isoDay(x.date));
 	it('reads on the pace the plan was written for until the reader chooses', () => {
 		expect(planRule('new-testament-gospels-woven')).toBe('weekdays');
 		expect(planRule('new-testament-gospels-woven', 'daily')).toBe('daily');

@@ -66,6 +66,7 @@
 			};
 		});
 	});
+	const nowWeek = $derived(weeks.find((w) => w.now));
 	const questions = $derived(plan && QUESTION_PLANS.has(plan.slug) ? PLAN_QUESTIONS.map((k) => t(k)) : []);
 
 	const dayFmt = $derived(new Intl.DateTimeFormat(lang, { month: 'short', day: 'numeric' }));
@@ -95,8 +96,8 @@
 			</p>
 		{:else if plan}
 			<div class="mt-4 flex flex-wrap items-center gap-3">
-				{#if weeks.some((w) => w.now)}
-					<a class="btn btn-sm" href="#week-{weeks.find((w) => w.now)!.n}">{t('plans.leadNow')} <Arrow /></a>
+				{#if nowWeek}
+					<a class="btn btn-sm" href="#week-{nowWeek.n}">{t('plans.leadNow')} <Arrow /></a>
 				{/if}
 				<!-- The phone apps' web view cannot print (see PrintFlyer). -->
 				{#if !IS_APP}

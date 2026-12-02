@@ -54,7 +54,7 @@ export function schedulePlan<T>(items: T[], start: Date, rule: ReadingDays): { i
  * up. The plan page (and its prerender) lays such a plan out at its own pace
  * until the reader chooses another.
  */
-export const PLAN_DEFAULT_RULE: Readonly<Record<string, ReadingDays>> = {
+const PLAN_DEFAULT_RULE: Readonly<Record<string, ReadingDays>> = {
 	'new-testament-gospels-woven': 'weekdays'
 };
 

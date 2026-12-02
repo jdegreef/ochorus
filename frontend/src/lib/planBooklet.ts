@@ -16,7 +16,7 @@ import { localToday } from './streak';
 /** The print page for a plan, on a group's dates when it has them. */
 const planShell = (path: string, slug: string, together?: Together | null): string =>
 	`${localizeHref(path)}${together ? `${togetherQuery(together)}&` : '?'}plan=${encodeURIComponent(slug)}`;
-export const bookletHref = (slug: string, together?: Together): string => planShell('/plans/print/', slug, together);
+export const bookletHref = (slug: string, together?: Together | null): string => planShell('/plans/print/', slug, together);
 /** The leader's guide (`/plans/lead/`), on the group's dates when in one. */
 export const leaderHref = (slug: string, together?: Together | null): string =>
 	planShell('/plans/lead/', slug, together);

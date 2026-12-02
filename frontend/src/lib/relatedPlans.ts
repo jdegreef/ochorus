@@ -57,7 +57,7 @@ export function relatedPlans(
  * choosing between them is choosing a pace, not a subject. Declared by slug;
  * a plan in no family has none.
  */
-export const PLAN_ROUTES: readonly (readonly string[])[] = [
+const PLAN_ROUTES: readonly (readonly string[])[] = [
 	['new-testament-in-90-days', 'new-testament-gospels-woven']
 ];
 

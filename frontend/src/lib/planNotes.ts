@@ -13,7 +13,7 @@ export interface PlanNote {
 	body: string;
 }
 
-export const PLAN_NOTES: Readonly<Record<string, Readonly<Record<string, PlanNote>>>> = {
+const PLAN_NOTES: Readonly<Record<string, Readonly<Record<string, PlanNote>>>> = {
 	'new-testament-gospels-woven': {
 		en: {
 			title: 'Why weave the Gospels through the year?',

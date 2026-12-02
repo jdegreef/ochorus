@@ -263,7 +263,7 @@
 		const lines = Math.max(1, ...weeks.map((w) => w.items.length));
 		const rowHeight = Math.min(96, ONE_PAGE.height / rows);
 		const line = Math.min(11, (rowHeight - ONE_PAGE.heading - 4) / lines);
-		return { rows, rowHeight, line };
+		return { rowHeight, line };
 	});
 	/** Four bookmarks, cut at the plan's stretches when it has four. */
 	const bookmarks = $derived.by(() => {
@@ -276,7 +276,7 @@
 		).map((ws, i) => ({
 			weeks: ws,
 			// A stretch's bookmark is named for the book that opens it.
-			name: moves.length === 4 ? label(plan!.days[moves[i].first - 1]).replace(/\s+\d+$/, '') : '',
+			name: moves.length === 4 ? (stem(label(plan!.days[moves[i].first - 1])) ?? moves[i].lead.bookTitle) : '',
 			lineHeight: Math.min(26, 500 / Math.max(1, ws.length))
 		}));
 	});
@@ -567,7 +567,7 @@
 									<div class="mk-wk">
 										<span class="box" aria-hidden="true"></span>
 										<span class="mk-date">{range(w.from, w.to)}</span>
-										<span class="mk-read">{weekLine(w.items.map((it) => it.label))}</span>
+										<span>{weekLine(w.items.map((it) => it.label))}</span>
 									</div>
 								{/each}
 							</div>
@@ -642,10 +642,6 @@
 	/* The one-page checklist and the bookmarks: the booklet's ink on a whole
 	   letter sheet. In points, like the booklet's pages. */
 	.bk-ink {
-		--paper: #fff; /* hex-ok: paper */
-		--ink: #222831; /* hex-ok: ink */
-		--grey: #6b7178; /* hex-ok: ink, grey */
-		--rule: #b9bdc2; /* hex-ok: ink, rules */
 		background: var(--paper);
 		color: var(--ink);
 		font-family: var(--font-sans);
@@ -789,12 +785,15 @@
 	}
 
 	/* One half-letter page, in points so the figures in $lib/planBooklet hold. */
-	.bk-page {
+	.bk-page,
+	.bk-ink {
 		/* hex-ok: printed paper, the same in a dark theme: one ink and its greys */
 		--paper: #fff; /* hex-ok: paper */
 		--ink: #222831; /* hex-ok: ink */
 		--grey: #6b7178; /* hex-ok: ink, grey */
 		--rule: #b9bdc2; /* hex-ok: ink, rules */
+	}
+	.bk-page {
 		--sea: #2f5d7c; /* hex-ok: ink, headings */
 		position: relative;
 		flex: none;
