@@ -27138,6 +27138,44 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/first-epistle-of-clement": {
+			"ground": "54eb4cb3b25520e5bb8ae28642a747196c235299cba18035f204edcdd918d9ac",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "cef811bb53342b6681c1b671a428a33fbc1d443646dff1909dd44f3fb0828b98",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[166, 106, 434, 135]
+				],
+				"title": [
+					[154, 299, 446, 365],
+					[177, 365, 325, 431],
+					[325, 365, 423, 431]
+				],
+				"subtitle": [
+					[123, 470, 211, 498],
+					[211, 470, 300, 498],
+					[300, 470, 411, 498],
+					[411, 470, 478, 498]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				299,
+				501
+			]
+		},
 		"ja/gleanings-among-the-sheaves": {
 			"ground": "4aa509903db2112f8e36ec001af8ab3a42d6b8ec9bd2e4ac08f74cb41c10af35",
 			"style": "revival",
