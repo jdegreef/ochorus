@@ -16,7 +16,7 @@
 	} from '$lib/planSchedule';
 	import { planSchedules } from '$lib/planSchedules.svelte';
 	import { localToday } from '$lib/streak';
-	import { togetherFromQuery } from '$lib/planTogether';
+	import { groupStatus, togetherFromQuery } from '$lib/planTogether';
 	import { planTogether } from '$lib/planTogether.svelte';
 	import { contentLang, planMinutesPerDay, planTimeLeft, readingMinutes, readingTime } from '$lib/reading';
 	import { i18n } from '$lib/i18n.svelte';
@@ -346,6 +346,54 @@
 	const leads = $derived(leadKeys(movements));
 	const hue = $derived(planMeta(plan.slug).accent);
 	const chipOf = $derived(new Map(groups.map((g, i) => [g.key, groupLabels[i].chip])));
+	/** The next lead book still ahead, and the date it begins: in the long run
+	 *  of letters, the Gospel to look forward to. Once started, with dates. */
+	const leadAhead = $derived.by(() => {
+		if (!started || next === null) return null;
+		const m = movements.find((x) => x.first > next);
+		const on = m && dateOf.get(m.first);
+		return m && on ? { name: chipOf.get(m.lead.key) ?? '', date: withYear(on) } : null;
+	});
+	/** Behind a group: the readings before the group's current day still
+	 *  unread, and the day a reader doing two a day is level again. */
+	const behind = $derived.by(() => {
+		if (!group || !today || !started) return null;
+		const s = groupStatus(group, plan.day_count, today);
+		if (s.kind !== 'today' && s.kind !== 'next') return null;
+		const n = plan.days.filter((d) => d.day < s.day && !doneSet.has(d.day)).length;
+		if (!n) return null;
+		const level = dateOf.get(Math.min(plan.day_count, s.day + n - 1));
+		return level ? { n, date: dateFmt.row.format(level) } : null;
+	});
+	/** A week's verse: the one whose day falls in it. */
+	const verseIn = (days: PlanDay[]) =>
+		(plan.verses ?? []).find((v) => v.day >= days[0].day && v.day <= days[days.length - 1].day);
+	const allRead = (days: PlanDay[]) => days.length > 0 && readIn(days) === days.length;
+	/** A finished movement as a card to share: where the reader has reached,
+	 *  the books just read and that stretch's last verse of the week. */
+	let sharing = $state(false);
+	async function shareMovement(m: (typeof movements)[number]) {
+		if (sharing) return;
+		sharing = true;
+		try {
+			const { shareMilestone } = await import('$lib/newFaithKeepsakes');
+			const verse = (plan.verses ?? []).findLast((v) => v.day >= m.first && v.day <= m.last);
+			await shareMilestone(
+				{
+					eyebrow: `${t('plans.day')} ${m.last} ${t('plans.of')} ${plan.day_count}`,
+					title: titleParts.main,
+					body: m.groups.map((g) => chipOf.get(g.key)).join(' · '),
+					verse: verse && { text: verse.text, ref: verse.reference },
+					language: plan.language
+				},
+				`${plan.title} ${canonical}`
+			);
+		} catch {
+			// Nothing drawn or shared: the page is as it was.
+		} finally {
+			sharing = false;
+		}
+	}
 	/** The ribbon: a plan of several books drawn as one band a book. */
 	const ribbon = $derived(groups.length >= 3);
 	/** Each book's display name, by slug — the section heads and the read card. */
@@ -599,6 +647,16 @@
 								</div>
 							</div>
 						{/if}
+						{#if leadAhead}
+							<p class="read-note lead" style:--plan-hue={hue}>
+								{t('plans.leadBegins').replace('%t%', () => leadAhead.name).replace('%d%', () => leadAhead.date)}
+							</p>
+						{/if}
+						{#if behind}
+							<p class="read-note">
+								{t('plans.behindGroup').replace('%n%', String(behind.n)).replace('%d%', () => behind.date)}
+							</p>
+						{/if}
 						{#if started}
 							<!-- How far through, as a garden: a flower for each day read, a
 							     sprout for today, seeds for the days ahead (PlanGarden). -->
@@ -770,9 +828,22 @@
 						<nav class="plan-movements" aria-label={t('nav.books')} style:--plan-hue={hue}>
 							{#each movements as m (m.lead.key)}
 								{@const from = dateOf.get(m.first)}
-								<div class="movement">
-									<p class="text-small font-semibold text-text" dir="auto">
-										<span class="tabular-nums text-muted">{m.number}</span>{' · '}{chipOf.get(m.lead.key)}
+								{@const sealed = allRead(m.groups.flatMap((g) => g.days))}
+								<div class="movement" class:sealed>
+									<p class="flex items-center gap-2 text-small font-semibold text-text" dir="auto">
+										<span><span class="tabular-nums text-muted">{m.number}</span>{' · '}{chipOf.get(m.lead.key)}</span>
+										{#if sealed}
+											<!-- A stretch read through: its seal, and a card to share. -->
+											<span class="seal" aria-hidden="true">✓</span>
+											<button
+												type="button"
+												class="btn btn-ghost btn-sm ms-auto"
+												disabled={sharing}
+												onclick={() => shareMovement(m)}
+											>
+												<Icon name="share" size={14} />{t('reader.share')}
+											</button>
+										{/if}
 									</p>
 									<p class="text-micro text-muted">
 										{dayRange(m)}{#if from}{' · '}{dateFmt.short.format(from)}{/if}
@@ -822,7 +893,10 @@
 									<span class="min-w-0 flex-1">
 										<span class="eyebrow block text-muted">{dayRange(g)}</span>
 										<span class="plan-group-title" dir="auto"
-											>{groupLabels[gi].name || t('search.groupArticles')}</span
+											>{groupLabels[gi].name || t('search.groupArticles')}{#if started && read === g.days.length}<span
+													class="seal ms-2"
+													aria-hidden="true">✓</span
+												>{/if}</span
 										>
 										<span class="block text-small text-muted">
 											{#if started && read}
@@ -929,6 +1003,14 @@
 						</span>
 						<Icon name="chevron-right" size={16} class="chevron" mirror={false} />
 					</summary>
+					{#if verseIn(w)}
+						{@const v = verseIn(w)!}
+						<!-- The week's verse, from one of its own readings. -->
+						<p class="week-verse" lang={contentLang(plan.language)} dir="auto">
+							<span class="font-display text-text">{v.text}</span>
+							<span class="tag verse-chip ms-1 align-middle">{v.reference}</span>
+						</p>
+					{/if}
 					{@render dayRows(w)}
 				</details>
 			{/each}
@@ -1076,6 +1158,47 @@
 			line-clamp: 3;
 			overflow: hidden;
 		}
+	}
+	/* A finished book or stretch: a small gold seal, stamped like the road's. */
+	.seal {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 1.25rem;
+		height: 1.25rem;
+		flex-shrink: 0;
+		border-radius: 999px;
+		background: var(--gold);
+		box-shadow:
+			inset 0 0 0 2px var(--gold),
+			inset 0 0 0 3px color-mix(in srgb, var(--surface) 70%, transparent);
+		color: var(--text);
+		font-family: var(--font-sans);
+		font-size: 0.6875rem;
+		font-weight: 700;
+		line-height: 1;
+		vertical-align: middle;
+	}
+	.read-note {
+		margin-top: 0.625rem;
+		padding: 0.5rem 0.75rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-sm);
+		background: var(--surface);
+		font-size: var(--fs-small);
+		color: var(--text);
+	}
+	.read-note.lead {
+		border-color: color-mix(in srgb, var(--plan-hue) 40%, var(--border));
+		background: color-mix(in srgb, var(--plan-hue) 12%, var(--surface));
+		font-weight: 600;
+	}
+	.week-verse {
+		margin-block: 0.25rem 0.5rem;
+		padding-inline-start: 0.75rem;
+		border-inline-start: 2px solid var(--gold);
+		font-size: var(--fs-small);
+		line-height: 1.5;
 	}
 	.plan-notes {
 		display: grid;

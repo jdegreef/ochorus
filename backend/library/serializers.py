@@ -3020,12 +3020,14 @@ class PlanDetailSerializer(PlanListSerializer):
     days = serializers.SerializerMethodField()
     available_languages = serializers.SerializerMethodField()
     authors = serializers.SerializerMethodField()
+    verses = serializers.SerializerMethodField()
 
     class Meta(PlanListSerializer.Meta):
         fields = PlanListSerializer.Meta.fields + [
             "days",
             "available_languages",
             "authors",
+            "verses",
         ]
 
     def get_available_languages(self, obj):
@@ -3035,6 +3037,31 @@ class PlanDetailSerializer(PlanListSerializer):
         """Every book's cover, not the shelf card's five: the day list draws one
         on each book's section."""
         return _plan_covers(obj, self._books(obj), limit=None)
+
+    def get_verses(self, obj):
+        """The plan's weekly verses (``plan_seed.PLAN_WEEK_VERSES``), each
+        ``{day, reference, text}``: the day whose chapter holds it, and the
+        verse in this plan's language, quoted from the bundled Open Word Bible
+        — never translated here. One this language cannot quote is left out."""
+        from .bible_overview import key_verse
+        from .plan_seed import PLAN_WEEK_VERSES
+
+        picks = PLAN_WEEK_VERSES.get(obj.slug)
+        if not picks:
+            return []
+        day_of = {
+            (d.book_slug, d.chapter_order): d.day
+            for d in obj.days.all()
+            if d.book_slug and not d.entry_date
+        }
+        out = []
+        for slug, reference in picks:
+            found = key_verse(slug, reference, obj.language)
+            # English chapter n is the reader's chapter n + 1 (the introduction).
+            day = found and day_of.get((slug, found["chapter"] + 1))
+            if found and day and found.get("text"):
+                out.append({"day": day, "reference": found["reference"], "text": found["text"]})
+        return out
 
     def get_authors(self, obj):
         """The distinct writers this plan reads through, in the order their books

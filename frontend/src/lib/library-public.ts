@@ -1569,6 +1569,9 @@ export interface PlanDetail extends PlanSummary {
 	 * no byline (rolling-deploy skew). `photo_url` is the hero byline's small
 	 * portrait — optional too, so an older API draws initials. */
 	authors?: { slug: string; name: string; photo_url?: string }[];
+	/** A verse for each week (the day whose chapter holds it), quoted in the
+	 *  plan's language. Only plans that carry them; absent from an older API. */
+	verses?: { day: number; reference: string; text: string }[];
 }
 
 /**

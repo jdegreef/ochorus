@@ -324,6 +324,8 @@
   "plans_read_of": "Прочитано %n% з %m%",
   "plans_about_book": "Про цю книгу",
   "plans_book_intro": "Вступ до цієї книги",
+  "plans_lead_begins": "%t%: початок %d%",
+  "plans_behind_group": "Читань позаду групи: %n%. Читайте по два на день — і наздоженете її до %d%.",
   "plans_about_min_per_day": "близько %n% хв на день",
   "plans_finish_if_start": "завершите %d%, якщо почнете сьогодні",
   "plans_finish_reading_daily": "завершите %d%, читаючи щодня",
