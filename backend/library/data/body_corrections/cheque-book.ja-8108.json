@@ -1,0 +1,25 @@
+{
+ "why": "Printing slips in the English Cheque Book found while translating it to Japanese (job #8108): a comma for a full stop before a new sentence, a stray capital, two dashes flattened to hyphens, and a quotation whose missing close has one place to go. Spurgeon's own loose wording (\"like Dan\", \"unto Abraham\") and the quotes whose close is a guess are left as printed.",
+ "replacements": [
+  [
+   "all the woes of the flesh, In a little while",
+   "all the woes of the flesh. In a little while"
+  ],
+  [
+   "On no one Occasion will the Lord",
+   "On no one occasion will the Lord"
+  ],
+  [
+   "all the armies of sin-impurity, drunkenness",
+   "all the armies of sin—impurity, drunkenness"
+  ],
+  [
+   "My bells shall ring -why should they not?",
+   "My bells shall ring—why should they not?"
+  ],
+  [
+   "\"Thou shalt glorify me. Ah! that we will do",
+   "\"Thou shalt glorify me.\" Ah! that we will do"
+  ]
+ ]
+}

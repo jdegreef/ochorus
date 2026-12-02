@@ -162,5 +162,13 @@
   "note": [
    "Ships with first-epistle-of-clement.ja (job #8132), which completes the plan's three ja sources (epistles-of-ignatius.ja and on-the-incarnation.ja already ship). Book title quoted as shipped (『言の受肉』); names follow the ja editions (クレメンス, イグナティオス, アタナシオス). AI-drafted; awaiting native review."
   ]
+ },
+ "cheque-book-year": {
+  "title": "『信仰銀行の小切手帳』とともに歩む一年",
+  "description": "チャールズ・スポルジョンによる日ごとの約束。一年の毎日に神の約束を一つずつ、それを信仰によって受け取るための短いことばとともに読みます。どの日からでも始められます。1日目は1月1日の読み物で、その後は毎日、次の日の分を読みます。一日に1、2分です。",
+  "note": [
+   "Daily plan backed by the ja edition of cheque-book (queue job #8108; the edition's title 『信仰銀行の小切手帳』 is quoted on the card). Ships in the same PR as the book so seed_plans does not publish an English-titled card in Japanese.",
+   "「1月1日」 is the edition's own date-marker form (M月D日)."
+  ]
  }
 }

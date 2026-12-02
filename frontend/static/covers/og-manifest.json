@@ -27030,6 +27030,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/cheque-book": {
+			"ground": "0b55bf5badbd685fd709bb8fdc45a7ab893eeff9d942622d4620ead905743be4",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "15bc7e86dd564f6ebbd06e5d2c1e33762a3614a9c9608d66793462a16da0cf3a",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/clothed-with-strength-and-dignity": {
 			"ground": "524e6353d318b45927eb1e23562a0352f0ba5630d1f6b0f0130cf210443a9d99",
 			"style": "originals",
@@ -27326,6 +27341,21 @@
 			"layout": "framed-light",
 			"bar": 0,
 			"caps": true,
+			"sitemark": null
+		},
+		"ja/holy-in-christ": {
+			"ground": "7aebcb7b74921ad433b212e21f70fd95c6041a19d7e37cb5c2eb7bb79516b402",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d68c568ffd715831aa37734b911b0eb61608bf5032190a4b4ce801f79f75f158",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
 			"sitemark": null
 		},
 		"ja/how-i-became-a-christian": {
@@ -27964,6 +27994,21 @@
 			"layout": "wash/sage",
 			"bar": 0.04,
 			"caps": false,
+			"sitemark": null
+		},
+		"ja/stepping-stones-2": {
+			"ground": "e05a4e444918070009cf1be20893c33439f2a096f70d3184af53cc6c4a21677f",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "3883a364a307f0264438166ce7c30b67e84bb48034ed48e8dd6d22fd92d1b6f9",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
 			"sitemark": null
 		},
 		"ja/talks-to-the-farmer-children": {
