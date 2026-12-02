@@ -27303,6 +27303,36 @@
 				491
 			]
 		},
+		"ja/jesus-himself-2": {
+			"ground": "69532a780d6afcd6e172743fbae26fddc903597a20bc7c95f5cb966750249cbd",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "3e0433e2ec48ed217142db9ad14ab863a0d0dd487ad7d56de30bc1d8c6a0f1dd",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[136, 106, 464, 135]
+				],
+				"title": [
+					[61, 317, 539, 422]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				316,
+				484
+			]
+		},
 		"ja/men-and-women-who-gave-everything-2": {
 			"ground": "8982564b0d519ad4babdfca7f49bda95ef8c6193b85f0409e00dc6b46a0cc6b6",
 			"style": "originals",
