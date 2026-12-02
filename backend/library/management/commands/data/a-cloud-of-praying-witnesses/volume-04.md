@@ -1402,7 +1402,7 @@ The next year they set out for home together. At Ostia, the port of Rome, while 
 > "One thing there was for which I desired to linger for a while in this life, that I might see thee a Catholic Christian before I died. My God hath done this for me more abundantly, that I should now see thee withal, despising earthly happiness, become His servant: what do I here?"
 > Augustine of Hippo, *Confessions*
 
-A few days later she fell ill with a fever. She asked her sons not to worry about where her body was buried: "this only I request, that you would remember me at the Lord's altar, wherever you be." (Christians of different traditions understand prayer for those who have died in different ways. All of us can see in her words a heart that wanted to stay close to her family in Christ.) When someone asked if she was afraid to die so far from home, she answered, "Nothing is far to God." She died in the fifty-sixth year of her age, in 387. Augustine was thirty-three.
+A few days later she fell ill with a fever. She asked her sons not to worry about where her body was buried: "this only I request, that you would remember me at the Lord's altar, wherever you be." (Christians of different traditions understand prayer for those who have died in different ways. All of us can see in her words a heart that wanted to stay close to her family in Christ.) When someone asked if she was afraid to die so far from home, she answered, "Nothing is far to God." She died in the fifty-sixth year of her age, in 387. Augustine was thirty-two.
 
 ### Three key insights
 
