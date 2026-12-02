@@ -26,10 +26,11 @@
 
 	const t = i18n.t;
 	const prefs = $derived(planSchedules.get(slug));
-	// A time picked here is the reader's; until then it follows the plan's own
-	// (or Settings') reminder time, as PlanDayRemind's does.
+	// Once the email is on, the plan's saved time is the truth: it can also
+	// change in the calendar view on this same page. Before that, a time picked
+	// here is held for the switch, else the plan's own (or Settings') time.
 	let picked = $state<string | null>(null);
-	const time = $derived(picked ?? planRemindTime(slug));
+	const time = $derived(prefs.email ? planRemindTime(slug) : (picked ?? planRemindTime(slug)));
 
 	function setTime(value: string) {
 		// A cleared input isn't a time; keep the last one.
