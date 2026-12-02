@@ -27222,6 +27222,21 @@
 			"caps": true,
 			"sitemark": null
 		},
+		"ja/holy-in-christ": {
+			"ground": "7aebcb7b74921ad433b212e21f70fd95c6041a19d7e37cb5c2eb7bb79516b402",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d68c568ffd715831aa37734b911b0eb61608bf5032190a4b4ce801f79f75f158",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/how-i-became-a-christian": {
 			"ground": "14222ce6cd946cc84237b9d7bbb16799a042a80a6f363616ea19b7a2896575fd",
 			"style": "revival",
