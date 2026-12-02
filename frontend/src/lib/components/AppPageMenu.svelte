@@ -1,5 +1,4 @@
 <script lang="ts">
-	import { appNav } from '$lib/appNav.svelte';
 	import { ledger } from '$lib/appNavHistory.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { IS_APP, canShare, share } from '$lib/platform';
