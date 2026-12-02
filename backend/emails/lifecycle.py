@@ -12,7 +12,8 @@ latency to authentication and a failed send simply retries next pass.
 
 The sequence:
 
-* ``welcome``          — immediately (first sweep after sign-up).
+* ``welcome``          — on the reader's first sign-in (:func:`send_welcome_soon`),
+  with the sweep as the fallback when that send didn't go out.
 * ``pick_plan``        — day 2+, only if the reader hasn't started a reading plan.
 * ``finish_first_book`` — day 3+, the reader opened a book but hasn't finished one.
 * ``classic``          — day 4+.
@@ -22,10 +23,13 @@ The sequence:
 
 from __future__ import annotations
 
+import logging
+import threading
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timedelta
 
+from django.db import connections, transaction
 from django.utils import timezone
 
 from accounts.models import UserProfile
@@ -41,6 +45,8 @@ from .models import (
 from .recipient import verified_email
 from .rendering import render_step
 from .sending import deliver
+
+logger = logging.getLogger(__name__)
 
 WELCOME_STEP = "welcome"
 PLAN_STEP = "pick_plan"
@@ -221,8 +227,8 @@ def send_due(profile) -> EmailMessage | None:
 
 
 def send_welcome(profile) -> EmailMessage | None:
-    """Send the welcome step specifically, once. Retained as a focused entry
-    point (and for the sign-up path); the sweep reaches it via :func:`send_due`."""
+    """Send the welcome step specifically, once. The sign-in path's entry point
+    (:func:`send_welcome_soon`); the sweep reaches it via :func:`send_due`."""
     subscription, _ = EmailSubscription.objects.get_or_create(profile=profile)
     existing = EmailMessage.objects.filter(idempotency_key=welcome_key(profile)).first()
     if existing and existing.status == SendStatus.SENT:
@@ -242,3 +248,43 @@ def candidate_profiles(cutoff):
     grows large.
     """
     return UserProfile.objects.filter(created_at__gte=cutoff).order_by("created_at")
+
+
+def _send_welcome_by_id(profile_id) -> None:
+    """The background half of :func:`send_welcome_soon`. Never raises: a failure
+    is logged and the sweep's welcome step sends it on a later pass instead."""
+    try:
+        profile = UserProfile.objects.filter(pk=profile_id).first()
+        if profile is not None:
+            send_welcome(profile)
+    except Exception:
+        logger.exception("welcome email on sign-in failed for profile %s", profile_id)
+
+
+def _in_background(fn, *args) -> None:
+    """Run ``fn(*args)`` on a daemon thread that closes its own DB connection.
+
+    The seam tests replace to run inline. Daemon, so a worker restart never
+    waits on a send — a send cut off that way is the sweep's to finish.
+    """
+
+    def run():
+        try:
+            fn(*args)
+        finally:
+            connections.close_all()
+
+    threading.Thread(target=run, name="welcome-email", daemon=True).start()
+
+
+def send_welcome_soon(profile) -> None:
+    """Send the welcome as soon as a new profile is committed, off the request.
+
+    Called by sign-in when it creates the profile. ``on_commit`` so the thread
+    (a different DB connection) can see the row; a thread so the Supabase
+    address lookup and the Resend call add no latency to sign-in and can never
+    fail it. ``deliver()``'s idempotency key keeps this and the sweep from both
+    sending.
+    """
+    profile_id = profile.pk
+    transaction.on_commit(lambda: _in_background(_send_welcome_by_id, profile_id))
