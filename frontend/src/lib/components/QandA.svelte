@@ -26,7 +26,8 @@
 		title,
 		headingClass = 'text-h3',
 		openFirst = true,
-		hint = ''
+		hint = '',
+		class: cls = 'mt-12'
 	}: {
 		items: { q: string; a: string }[];
 		title: string;
@@ -36,11 +37,13 @@
 		openFirst?: boolean;
 		/** One muted line under the heading (e.g. who the answers are for). */
 		hint?: string;
+		/** The section's own classes: its top margin, by default. */
+		class?: string;
 	} = $props();
 </script>
 
 {#if items.length}
-	<section id="questions" class="jump-anchor mt-12" aria-labelledby="qa-heading">
+	<section id="questions" class="jump-anchor {cls}" aria-labelledby="qa-heading">
 		<h2 id="qa-heading" class={headingClass}>{title}</h2>
 		{#if hint}
 			<p class="mt-1 text-small text-muted">{hint}</p>

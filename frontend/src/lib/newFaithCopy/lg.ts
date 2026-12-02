@@ -12,6 +12,61 @@ const copy: NewFaithCopy = {
 		'Kale tandika mpola. Soma essomo limu ettono ekiro kino, saba mu bigambo byo, era odde enkya. Wiiki ezijja tujja kuzitambulira mu mitendera, lumu ku lumu.'
 	],
 	free: 'Buli kimu wano kya bwereere, ku ssimu yonna. Tewetaaga akawunti.',
+	chapters: {
+		label: 'Ku lupapula luno',
+		tonight: 'Ekiro kino',
+		week: 'Wiiki eno',
+		month: 'Omwezi guno',
+		life: 'Obulamu bwonna'
+	},
+	tonight: {
+		eyebrow: 'Ekiro kino',
+		minutes: 'Eddakiika nga %m%',
+		day: 'Olunaku 1: %t%',
+		items: ['Soma Olunaku 1 olw’enteekateeka', 'Saba mu bigambo byo', 'Komawo enkya ku Lunaku 2']
+	},
+	welcomeBack: {
+		title: 'Tukwanirizza nate. Olunaku %n% lwetegese.',
+		body: 'Weeyongere we wakoma. Essomo limu ettono limala leero.',
+		button: 'Weeyongere n’Olunaku %n%',
+		bar: 'Olunaku %n% · Weeyongere',
+		doneTitle: 'Omalirizza enteekateeka. Weebale nnyo.',
+		doneButton: 'Londa ky’onoosoma oluvannyuma'
+	},
+	truths: {
+		heading: 'Ebintu bisatu eby’amazima ku ggwe kati',
+		note: 'Ne bw’owulira otya ekiro kino, Katonda agamba bw’ati ku ggwe.',
+		items: [
+			['Osonyiyiddwa.', '1 Yokaana 1:9'],
+			['Oli mwana wa Katonda.', 'Yokaana 1:12'],
+			['Olina emirembe ne Katonda.', 'Abaruumi 5:1']
+		]
+	},
+	feelings: {
+		heading: 'Engeri gy’owuliramu ya bulijjo',
+		body: 'Oyinza okuwulira essanyu, oba okuwummula, oba obutawulira kintu kinene. Ebyo byonna bya bulijjo. Okukkiriza kwo kwesigamye ku ebyo Katonda by’akoze, so si ku ngeri gy’owuliramu ekiro kino.'
+	},
+	notYet: {
+		heading: 'Ebitakweraliikiriza kati',
+		items: [
+			'Okutegeera buli kitundu kya Bayibuli',
+			'Okumanya engeri “entuufu” ey’okusaba',
+			'Okutereeza obulamu bwo bwonna wiiki eno',
+			'Okuba n’eky’okuddamu eri buli abuuza'
+		]
+	},
+	questionTabs: {
+		label: 'Ebibuuzo',
+		order: 'Mu mutendera',
+		struggling: 'Bwe kiba kizibu',
+		quick: 'Okuddamu okumpi'
+	},
+	wordsAll: 'Laba ebigambo byonna ekkumi',
+	closeSteps: {
+		tonight: ['Ekiro kino', 'Soma Olunaku 1, era osabe mu bigambo byo.'],
+		tomorrow: ['Enkya', 'Komawo ku Lunaku 2. Essomo limu ettono limala.'],
+		sunday: ['Ssande', 'Genda mu kkanisa. Buuza eyakuweereza olupapula luno gy’asabira.']
+	},
 	startPlan: 'Tandika Olunaku 1 ekiro kino',
 	planMeta: 'Omupya mu Kukkiriza: essomo limu ettono buli lunaku okumala ennaku %n%.',
 	firstBookEyebrow: 'Ekitabo kyo ekisooka',
@@ -60,6 +115,8 @@ const copy: NewFaithCopy = {
 		allDone: 'Byonna bikoleddwa. Weeyongere n’essomo limu ettono buli lunaku.',
 		mark: 'Teekako akabonero',
 		unmark: 'Ggyako akabonero',
+		next: 'Ekiddako',
+		print: 'Kuba akabonero k’ekitabo',
 		items: {
 			plan: ['Soma Olunaku 1 olw’enteekateeka', 'Essomo limu ettono ery’okutandika'],
 			book: [

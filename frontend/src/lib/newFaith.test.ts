@@ -19,9 +19,11 @@ import {
 	loadCopy,
 	newFaithData,
 	pick,
-	shareMessage
+	shareMessage,
+	tonightState
 } from './newFaith';
 import { NEW_BELIEVER_PATH } from './articleIndex';
+import { TRUTHS } from './newFaithVerses';
 
 const book = (slug: string, extra: Partial<BookSummary> = {}) =>
 	({ slug, title: slug, word_count: 20000, chapter_count: 10, ...extra }) as BookSummary;
@@ -35,8 +37,9 @@ describe('the copy files', () => {
 	it('load for each language and are complete', async () => {
 		const en = await loadCopy('en');
 		expect(en).not.toBeNull();
-		// `cards` and `verses` are English's alone (their content is English).
-		const OPTIONAL = ['cards', 'verses'];
+		// `cards` and `verses` are English's alone (their content is English);
+		// `signoff` quotes a verse, so only where the page can name its Bible.
+		const OPTIONAL = ['cards', 'verses', 'signoff'];
 		const required = (c: object) =>
 			Object.keys(c)
 				.filter((k) => !OPTIONAL.includes(k))
@@ -52,8 +55,33 @@ describe('the copy files', () => {
 			expect(c!.planMeta, l).toContain('%n%');
 			expect(c!.chapterMinutes, l).toContain('%m%');
 			expect(c!.pathStep, l).toContain('%n%');
+			expect(c!.tonight.minutes, l).toContain('%m%');
+			expect(c!.tonight.day, l).toContain('%t%');
+			for (const k of ['title', 'button', 'bar'] as const)
+				expect(c!.welcomeBack[k], `${l} welcomeBack.${k}`).toContain('%n%');
+			// One line per truth, in TRUTHS' order.
+			expect(c!.truths.items, l).toHaveLength(TRUTHS.length);
+			expect(c!.notYet.items.length, l).toBeGreaterThanOrEqual(3);
+			expect(c!.steps.next && c!.steps.print, l).toBeTruthy();
 			// Read-aloud is switched off ($lib/listenFlag): no copy may offer it.
 			expect(JSON.stringify(c), l).not.toMatch(/listen|read aloud|audio/i);
+		}
+	});
+
+	it('sign the letter with the Open Word Bible, word for word', async () => {
+		const { readFileSync } = await import('node:fs');
+		const { gunzipSync } = await import('node:zlib');
+		const { resolve } = await import('node:path');
+		for (const l of NEW_FAITH_LOCALES) {
+			const sign = (await loadCopy(l))!.signoff;
+			if (!sign) continue;
+			expect(sign.version, l).toBe('OWB');
+			const file = resolve(__dirname, `../../../backend/library/data/bible/owb-${l}-b.json.gz`);
+			const owb = JSON.parse(gunzipSync(readFileSync(file)).toString('utf8')) as {
+				verses: Record<string, string>;
+			};
+			const text = Object.values(owb.verses).join(' ').replace(/'/g, '’');
+			expect(text, l).toContain(sign.text);
 		}
 	});
 
@@ -200,5 +228,18 @@ describe('shareMessage', () => {
 		expect(shareMessage({ shareMessage: 'Start here:' }, 'https://x/new/')).toBe(
 			'Start here:\nhttps://x/new/'
 		);
+	});
+});
+
+describe('tonightState', () => {
+	const plan = { day_count: 3 };
+	it('offers tonight until the plan has begun on this device', () => {
+		expect(tonightState(null, true, [1])).toEqual({ kind: 'start' });
+		expect(tonightState(plan, false, [])).toEqual({ kind: 'start' });
+	});
+	it('offers the first day not yet read, then the next thing', () => {
+		expect(tonightState(plan, true, [])).toEqual({ kind: 'back', day: 1 });
+		expect(tonightState(plan, true, [1, 3])).toEqual({ kind: 'back', day: 2 });
+		expect(tonightState(plan, true, [3, 1, 2])).toEqual({ kind: 'done' });
 	});
 });

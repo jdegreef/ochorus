@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
+	import { onMount, untrack } from 'svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import { knownWords } from '$lib/newFaithSteps';
 	import type { KeyWord, NewFaithCopy } from '$lib/newFaith';
@@ -13,14 +13,18 @@
 	let {
 		words,
 		copy,
+		startOpen = false,
 		onaction
 	}: {
 		words: readonly KeyWord[];
 		copy: NonNullable<NewFaithCopy['cards']>;
+		/** Show the deck at once, not behind its button (/new shows the cards
+		 *  first and folds the list of ten under them). */
+		startOpen?: boolean;
 		onaction?: (action: string) => void;
 	} = $props();
 
-	let open = $state(false);
+	let open = $state(untrack(() => startOpen));
 	let at = $state(0);
 	let flipped = $state(false);
 
