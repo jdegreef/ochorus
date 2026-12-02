@@ -35,7 +35,11 @@
 		{#each items as item, i (item.href)}
 			{#if i < items.length - 1}
 				<li class="flex items-center gap-1.5">
-					<a href={localizeHref(item.href)} class="crumb hover:text-text"><bdi>{item.name}</bdi></a>
+					<!-- 24px tall to the finger (WCAG 2.2 target size), the line unchanged:
+					     the padding is taken back by the margin; touch screens get more. -->
+					<a href={localizeHref(item.href)} class="crumb -my-1 py-1 hover:text-text">
+						<bdi>{item.name}</bdi>
+					</a>
 					<!-- No flip: › is a bidi-mirrored character, drawn as ‹ in RTL already. -->
 					<span aria-hidden="true">›</span>
 				</li>

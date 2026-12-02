@@ -54,7 +54,7 @@ from library.management.commands.import_web import fetch
 from library.models import Author, Book, Chapter
 
 SLUG = "foxes-book-of-martyrs"
-TITLE = "Fox's Book of Martyrs"
+TITLE = "Fox’s Book of Martyrs"
 SUBTITLE = "Edited by William Byron Forbush (1926), with additions"
 AUTHOR_SLUG = "john-foxe"
 PUBLICATION_YEAR = 1926

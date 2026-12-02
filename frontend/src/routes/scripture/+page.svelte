@@ -33,7 +33,8 @@
 	// The sticky section bar, when there are sections to jump between.
 	const showSubnav = $derived(sections.length >= 2);
 	const books = $derived(sections.flatMap((s) => s.books));
-	const verseCount = $derived(pages.filter((p) => p.verse !== null).length);
+	// Every verse page, not only the few per book the hub's list carries.
+	const verseCount = $derived(data.verseCount);
 
 	// Every chapter chip is shaded by how many passages cite it, cut by rank
 	// (see heatScale) so the scale holds as the library grows. The count used

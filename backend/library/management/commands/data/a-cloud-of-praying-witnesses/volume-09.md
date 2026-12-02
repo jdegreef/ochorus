@@ -158,9 +158,9 @@ Holy Spirit of God, You fill those who yield to You. Thank You for Evan Roberts,
 
 > "And afterward I will pour out My Spirit upon all people. Your sons and your daughters will prophesy; your old men will have dreams, and your young men will see visions." (Joel 2:28)
 
-At half past three on the morning of 30 June 1905, an American teacher named Minnie Abrams was woken in her room at Mukti, a large Christian home for women and girls at Kedgaon in western India. One of the older girls was at her door. Come and rejoice with us, the girl said. One of the young women had received the Holy Spirit. When Abrams reached the girls' building, everyone there was on her knees, weeping, praying and confessing her sins. In the middle sat the young woman, telling the others what God had done for her.
+At half past three on the morning of 29 June 1905, an American teacher named Minnie Abrams was woken in her room at Mukti, a large Christian home for women and girls at Kedgaon in western India. One of the older girls was at her door. Come and rejoice with us, the girl said. One of the young women had received the Holy Spirit. When Abrams reached the girls' building, everyone there was on her knees, weeping, praying and confessing her sins. In the middle sat the young woman, telling the others what God had done for her.
 
-That evening Pandita Ramabai, the founder of Mukti, was teaching the Bible in the church to the members of a prayer circle. Then, as the story was told soon afterwards, many in the room began to pray aloud at once. Small children, older girls and young women wept and confessed their sins. Some prayed for hours. Abrams wrote: "From that time our Bible-school was turned into an enquiry room." Lessons stopped, and "we all, teachers and students," she said, "entered the school conducted by the Holy Spirit."
+The next evening Pandita Ramabai, the founder of Mukti, was teaching the Bible in the church to the members of a prayer circle. Then, as the story was told soon afterwards, many in the room began to pray aloud at once. Small children, older girls and young women wept and confessed their sins. Some prayed for hours. Abrams wrote: "From that time our Bible-school was turned into an enquiry room." Lessons stopped, and "we all, teachers and students," she said, "entered the school conducted by the Holy Spirit."
 
 Many of these girls had come to Mukti as famine orphans or child widows. Soon they would go out across India to pray and to preach.
 
@@ -324,9 +324,9 @@ Every January the Christian men of northern Korea came to the city of Pyongyang 
 
 For a week nothing unusual happened. On Sunday evening, 13 January, the meeting seemed dead, and the missionaries went home weary. At noon on Monday they met and cried out to God in earnest.
 
-That Monday night, 14 January, each man who came in felt, Blair wrote, that the room was full of God's presence. After a short sermon, an American missionary named Graham Lee took charge and invited the men to pray. So many began praying at once that Lee said, "If you want to pray like that, all pray." Then the whole congregation began to pray out loud, all together.
+That Monday night, 14 January, each man who came in felt, the missionary William Blair wrote, that the room was full of God's presence. After a short sermon, an American missionary named Graham Lee took charge and invited the men to pray. So many began praying at once that Lee said, "If you want to pray like that, all pray." Then the whole congregation began to pray out loud, all together.
 
-His colleague William Blair never forgot the sound. "The effect was indescribable," he wrote. "Not confusion, but a vast harmony of sound and spirit, a mingling together of souls moved by an irresistible impulse of prayer." To him it sounded "like the falling of many waters, an ocean of prayer beating against God's throne."
+William Blair never forgot the sound. "The effect was indescribable," he wrote. "Not confusion, but a vast harmony of sound and spirit, a mingling together of souls moved by an irresistible impulse of prayer." To him it sounded "like the falling of many waters, an ocean of prayer beating against God's throne."
 
 As they prayed, a deep sorrow for sin came over the room. Someone began to weep, and soon the whole congregation was weeping. Lee wrote at the time that "man after man would rise, confess his sins, break down and weep." His own cook stood up to confess, broke down, and cried across the room, "Pastor, tell me, is there any hope for me, can I be forgiven?" The meeting went on until two in the morning, "with confession and weeping and praying."
 
@@ -515,7 +515,7 @@ Charles Spurgeon, writing about this psalm in a little book of daily promises, s
 
 One more lesson changed the way Hyde prayed for others. He was once praying for an Indian pastor whose church seemed cold. He began, "O Father, thou knowest how cold," and then stopped, as if a finger had been laid on his lips. He remembered that God says of His people, "whoever touches you touches the pupil of His eye" (Zechariah 2:8). Hyde asked forgiveness for being "an accuser of the brethren." Then he asked God to show him what was good in that pastor's life, and he spent the time thanking God for it. Soon afterward, McGaw says, he heard that the pastor had been wonderfully renewed.
 
-In 1911, very ill, Hyde left India. In England the American evangelist J. Wilbur Chapman met him at small, struggling meetings in Shrewsbury. Chapman later wrote that Hyde came to his room, knelt, and waited five minutes in silence before he said, "Oh God!" Then he prayed for others as Chapman had never heard anyone pray. "I rose from my knees to know what real prayer was," Chapman wrote. Hyde died in Northampton, Massachusetts, on 17 February 1912, at the age of forty-six. A friend in India later heard that his last words were in Urdu: "Shout, the victory of Jesus Christ!"
+In 1911, very ill, Hyde left India. In England the American evangelist J. Wilbur Chapman met him at small, struggling meetings in Shrewsbury. Chapman later wrote that Hyde came to his room, knelt, and waited five minutes in silence before he said, "Oh God!" Then he prayed for others as Chapman had never heard anyone pray. "I rose from my knees to know what real prayer was," Chapman wrote. Hyde died in Northampton, Massachusetts, on 17 February 1912, at the age of forty-six. A friend in India later heard that his last words were in Punjabi: "Shout, the victory of Jesus Christ!"
 
 ### Three key insights
 
@@ -1086,7 +1086,7 @@ Watchman Nee was born in 1903 in Shantou and grew up in Fuzhou. After his conver
 
 In 1922 he and a few friends began to meet in a home in Fuzhou to break bread, pray and read the Bible together, without a foreign mission or a paid pastor. This was the beginning of what became the local churches, often called the "Little Flock" by others. Nee taught that all the believers in one city should meet as one church, and that every believer, not only the pastor, has a part to play. By the late 1940s there were hundreds of these churches across China.
 
-Nee was often ill, yet he preached, trained workers and edited magazines. The best known in English, *The Normal Christian Life*, comes from talks he gave in Europe in 1938 and 1939, published in 1957.
+Nee was often ill, yet he preached, trained workers and edited magazines. The best known of his books in English, *The Normal Christian Life*, comes from talks he gave in Europe in 1938 and 1939, published in 1957.
 
 ### The church on its knees
 

@@ -62,7 +62,12 @@
 	// the footer's card is chosen for the reader ($lib/footerSignup), so it
 	// isn't the band's pitch repeated (founder call, 2026-11-13, reversing
 	// design review #16).
-	const showInvite = $derived(auth.enabled && !auth.expectedUser && !path.startsWith('/login'));
+	// Never under search: a reader there hasn't found what they came for yet,
+	// and the card filled the space while results were still loading (site
+	// review, 2 Dec 2026) — on a site that says no account is needed.
+	const showInvite = $derived(
+		auth.enabled && !auth.expectedUser && !path.startsWith('/login') && !path.startsWith('/search')
+	);
 	// Signed in: their current book, unless this page already shows it (home's
 	// hero, their lists, the book itself — pageShowsBook). Home never resolves it.
 	const wantResume = $derived(!!auth.user && path !== '/');

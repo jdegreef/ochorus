@@ -1549,7 +1549,7 @@ She also knew the struggle. "I am a poor exponent of faith," she admitted, meani
 
 Moses spoke Deuteronomy 31:8 to Joshua, who was about to lead Israel into a land full of danger. God did not promise him an easy road. He promised to go ahead, to walk beside, and never to let go. The letter to the Hebrews gives the same promise to every believer (Hebrews 13:5). J. C. Ryle, an English bishop of Mary's own century, wrote of it:
 
-> "Only let a sinner lay hold on Christ by faith and then, however feeble, Christ's word is pledged to him, “I will never leave thee nor forsake thee.” He may correct him occasionally in love. He may gently reprove him at times. But He will never, never give him up."
+> "Only let a sinner lay hold on Christ by faith and then, however feeble, Christ's word is pledged to him, 'I will never leave thee nor forsake thee.' He may correct him occasionally in love. He may gently reprove him at times. But He will never, never give him up."
 > J. C. Ryle, *Holiness*
 
 That is what Mary found on the forest path. The Lord had gone ahead of her into Okoyong. And He was with her in the dark, even when all she could say was "Father!"
