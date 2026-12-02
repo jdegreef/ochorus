@@ -4,78 +4,81 @@
   "language": "am",
   "job_issue": 4199,
   "pull_request": null,
+  "note": [
+    "Re-quoted 2026-12-01 to the Open Word Bible (OWB), Amharic, Balanced edition (CC0; library/data/bible/owb-am-b.json.gz, read offline as owb-am), per the founder decision of 2026-11-18 (Amharic quotes OWB everywhere). This supersedes what the notes below say about the 1962 UBS Bible and about wording borrowed from other Amharic works: every `mined` row is now a verbatim OWB span in its block (exact OWB pieces may be joined with '…'); `self_rendered` rows are allusions and paraphrases left as the translator's prose.",
+    "The exposition follows OWB Psalm 1 clause by clause. Where the author's prose leans on an AV word OWB words differently, the prose carries a small bridge: block 4 glosses «የሚያደርገው ሁሉ መልካም ይሆንለታል» with (ማለትም ይከናወንለታል) for 'shall prosper'; block 9 argues from OWB's 'የማይመራ'; block 19 keeps 'the seat of the scornful' as የፌዘኞች ወንበር; block 39 glosses 'ወቅቱ ሲደርስ' with በጊዜው."
+  ],
   "references": [
     {
       "reference": "Psalm 37:7",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 2
     },
     {
       "reference": "Psalm 73:11",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 2
     },
     {
       "reference": "Psalm 1:3",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 4
     },
     {
       "reference": "Psalm 1:1",
       "status": "mined",
-      "source_file": "days-of-heaven-upon-earth.am.json",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 7
     },
     {
       "reference": "Psalm 1:1",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 9
     },
     {
       "reference": "Matthew 16:23",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 13
     },
     {
       "reference": "Psalm 1:1",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 15
     },
     {
       "reference": "John 12:32",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 17
     },
     {
       "reference": "Hebrews 7:26",
-      "status": "self_rendered",
-      "block_index": 17
-    },
-    {
-      "reference": "2 Corinthians 6:14",
       "status": "mined",
-      "source_file": "Amharic Bible 1962 (amh_amh)",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 17
     },
     {
-      "reference": "2 Corinthians 6:16",
+      "reference": "2 Corinthians 6:14-18",
       "status": "mined",
-      "source_file": "Amharic Bible 1962 (amh_amh)",
-      "block_index": 17
-    },
-    {
-      "reference": "2 Corinthians 6:17-18",
-      "status": "self_rendered",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 17
     },
     {
       "reference": "Psalm 1:1",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 18
     },
     {
       "reference": "Psalm 1:2",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 22
     },
     {
@@ -85,13 +88,14 @@
     },
     {
       "reference": "Matthew 12:34",
-      "status": "self_rendered",
-      "why": "was mined from how-to-succeed-in-the-christian-life.am.json's pre-OWB wording, which that work no longer carries; not verbatim OWB here",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 24
     },
     {
       "reference": "Psalm 119:165",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 27
     },
     {
@@ -101,38 +105,62 @@
     },
     {
       "reference": "Psalm 1:3",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 34
     },
     {
       "reference": "Psalm 1:3",
       "status": "self_rendered",
+      "why": "OWB's words recited inside the author's own heading",
+      "block_index": 38
+    },
+    {
+      "reference": "Psalm 1:3",
+      "status": "self_rendered",
+      "why": "OWB's words with a one-time gloss (በጊዜው) for the author's 'in season'",
+      "block_index": 39
+    },
+    {
+      "reference": "Psalm 1:3",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 43
     },
     {
       "reference": "Psalm 1:3",
       "status": "self_rendered",
+      "why": "OWB's words recited inside the author's own sentence",
+      "block_index": 45
+    },
+    {
+      "reference": "Psalm 1:3",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 46
     },
     {
       "reference": "Matthew 11:26",
       "status": "mined",
-      "source_file": "Amharic Bible 1962 (amh_amh)",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 47
     },
     {
       "reference": "Psalm 1:3",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 48
     },
     {
       "reference": "Psalm 1:3",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 49
     },
     {
       "reference": "Psalm 1:4",
-      "status": "self_rendered",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
       "block_index": 51
     },
     {

@@ -12,6 +12,118 @@ const copy: NewFaithCopy = {
 		'Alors commencez petit. Lisez une courte lecture ce soir, priez avec vos propres mots et revenez demain. Nous ferons les prochaines semaines un pas à la fois.'
 	],
 	free: 'Tout est gratuit ici, sur n’importe quel téléphone. Pas besoin de compte.',
+	chapters: {
+		label: 'Sur cette page',
+		tonight: 'Ce soir',
+		week: 'Cette semaine',
+		month: 'Ce mois-ci',
+		life: 'Pour la vie'
+	},
+	tonight: {
+		eyebrow: 'Ce soir',
+		minutes: 'Environ %m% minutes',
+		day: 'Jour 1 : %t%',
+		items: [
+			'Lisez le jour 1 du plan',
+			'Priez avec vos propres mots',
+			'Revenez demain pour le jour 2'
+		]
+	},
+	welcomeBack: {
+		title: 'Bon retour. Le jour %n% vous attend.',
+		body: 'Reprenez là où vous vous êtes arrêté. Une courte lecture suffit pour aujourd’hui.',
+		button: 'Continuer avec le jour %n%',
+		bar: 'Jour %n% · Continuer',
+		doneTitle: 'Vous avez terminé le plan. Bravo.',
+		doneButton: 'Choisir la suite'
+	},
+	truths: {
+		heading: 'Trois choses vraies de vous dès maintenant',
+		note: 'Quoi que vous ressentiez ce soir, voici ce que Dieu dit de vous.',
+		items: [
+			['Vous êtes pardonné.', '1 Jean 1.9'],
+			['Vous êtes enfant de Dieu.', 'Jean 1.12'],
+			['Vous êtes en paix avec Dieu.', 'Romains 5.1']
+		]
+	},
+	feelings: {
+		heading: 'Ce que vous ressentez est normal',
+		body: 'Vous ressentez peut-être de la joie, du soulagement, ou pas grand-chose. Tout cela est normal. Votre foi repose sur ce que Dieu a fait, pas sur ce que vous ressentez ce soir.'
+	},
+	notYet: {
+		heading: 'Ce qui peut attendre',
+		items: [
+			'Comprendre chaque partie de la Bible',
+			'Savoir la « bonne » façon de prier',
+			'Changer toute votre vie cette semaine',
+			'Avoir réponse à toutes les questions'
+		]
+	},
+	questionTabs: {
+		label: 'Questions',
+		order: 'Dans l’ordre',
+		struggling: 'Quand c’est dur',
+		quick: 'Réponses courtes'
+	},
+	wordsAll: 'Voir les dix mots',
+	closeSteps: {
+		tonight: ['Ce soir', 'Lisez le jour 1 et priez avec vos propres mots.'],
+		tomorrow: ['Demain', 'Revenez pour le jour 2. Une courte lecture suffit.'],
+		sunday: [
+			'Dimanche',
+			'Allez à l’église. Demandez à la personne qui vous a envoyé cette page où elle va.'
+		]
+	},
+	hardDay: {
+		button: 'Une journée difficile ?',
+		heading: 'Que se passe-t-il ?',
+		chips: {
+			again: 'J’ai encore échoué',
+			doubt: 'J’ai des doutes',
+			nothing: 'Je ne ressens rien',
+			far: 'Dieu me semble loin'
+		},
+		readNext: 'À lire',
+		close: 'Fermer'
+	},
+	newLife: {
+		ask: 'Quand avez-vous cru ?',
+		askNote:
+			'Si vous connaissez le jour, ajoutez-le : nous compterons les jours avec vous. Il reste sur ce téléphone.',
+		dateLabel: 'Le jour où vous avez cru',
+		set: 'Enregistrer le jour',
+		change: 'Changer la date',
+		clear: 'Retirer la date',
+		day: 'Jour %n% de votre vie nouvelle',
+		dayShort: 'Jour %n%',
+		since: 'Vous avez cru le %d%.',
+		trackLabel: 'Étapes',
+		milestones: {
+			week: 'Une semaine avec Jésus',
+			month: 'Un mois avec Jésus',
+			hundred: 'Cent jours avec Jésus',
+			year: 'Un an avec Jésus'
+		},
+		milestoneBody: 'Vous avez lu, prié et persévéré. C’est ainsi que tout chrétien grandit.',
+		save: 'Enregistrer la carte',
+		send: 'Envoyer à %name%',
+		sendMessage:
+			'Aujourd’hui, c’est le jour %n% de ma vie nouvelle avec Jésus. Merci de m’avoir envoyé cette page.',
+		later: 'Pas maintenant'
+	},
+	sender: {
+		heading: 'Ajoutez votre nom et un mot',
+		body: 'Vos mots s’afficheront en haut de la page quand la personne ouvrira votre lien.',
+		name: 'Votre nom',
+		note: 'Un petit mot (facultatif)',
+		linkLabel: 'Votre lien',
+		copy: 'Copier mon lien',
+		copied: 'Lien copié',
+		banner: '%name% vous a envoyé cette page'
+	},
+	baptism:
+		'Parlez du baptême à votre Église. C’est ainsi que les chrétiens ont toujours dit, devant les autres, qu’ils appartiennent à Jésus.',
+	teens: 'Vous êtes ado ? Un plan a été écrit pour vous.',
 	startPlan: 'Commencer le jour 1 ce soir',
 	planMeta: 'Nouveau dans la foi : une courte lecture par jour pendant %n% jours.',
 	firstBookEyebrow: 'Votre premier livre',
@@ -60,6 +172,8 @@ const copy: NewFaithCopy = {
 		allDone: 'Tout est fait. Continuez avec une courte lecture par jour.',
 		mark: 'Marquer comme fait',
 		unmark: 'Marquer comme non fait',
+		next: 'Prochaine étape',
+		print: 'Imprimer un marque-page',
 		items: {
 			plan: ['Lisez le jour 1 du plan', 'Une courte lecture pour commencer'],
 			book: [

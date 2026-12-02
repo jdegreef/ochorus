@@ -1,0 +1,128 @@
+{
+    "kind": "sermon",
+    "slug": "burdens-and-gifts",
+    "language": "ja",
+    "job_issue": 9856,
+    "pull_request": 10315,
+    "references": [
+        {
+            "reference": "Isaiah 40:28-31",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 6
+        },
+        {
+            "reference": "John 15:5a",
+            "status": "self_rendered",
+            "block_index": 9
+        },
+        {
+            "reference": "Matthew 11:29a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 9
+        },
+        {
+            "reference": "Matthew 11:30",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 9
+        },
+        {
+            "reference": "2 Kings 4:2a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 14
+        },
+        {
+            "reference": "2 Kings 4:2b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 14
+        },
+        {
+            "reference": "Romans 8:9b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 15
+        },
+        {
+            "reference": "1 Corinthians 12:11b",
+            "status": "self_rendered",
+            "block_index": 15
+        },
+        {
+            "reference": "Ephesians 4:12a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 19
+        },
+        {
+            "reference": "John 4:20",
+            "status": "self_rendered",
+            "block_index": 27
+        },
+        {
+            "reference": "1 Samuel 4:9",
+            "status": "self_rendered",
+            "block_index": 30
+        },
+        {
+            "reference": "1 Samuel 4:21a",
+            "status": "self_rendered",
+            "block_index": 30
+        },
+        {
+            "reference": "1 Samuel 8:5b",
+            "status": "self_rendered",
+            "block_index": 37
+        },
+        {
+            "reference": "Judges 21:25",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 40
+        },
+        {
+            "reference": "Numbers 4:15",
+            "status": "self_rendered",
+            "block_index": 48
+        },
+        {
+            "reference": "John 17:5",
+            "status": "self_rendered",
+            "block_index": 53
+        },
+        {
+            "reference": "John 17:15",
+            "status": "self_rendered",
+            "block_index": 54
+        },
+        {
+            "reference": "John 17:20",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 54
+        },
+        {
+            "reference": "John 17:21",
+            "status": "self_rendered",
+            "block_index": 55
+        },
+        {
+            "reference": "John 17:23",
+            "status": "self_rendered",
+            "block_index": 55
+        },
+        {
+            "reference": "Hebrews 12:1",
+            "status": "self_rendered",
+            "block_index": 60
+        },
+        {
+            "reference": "1 John 1:9b",
+            "status": "self_rendered",
+            "block_index": 62
+        }
+    ]
+}

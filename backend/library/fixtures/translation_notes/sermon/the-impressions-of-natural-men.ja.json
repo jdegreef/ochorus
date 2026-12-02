@@ -1,0 +1,124 @@
+{
+    "kind": "sermon",
+    "slug": "the-impressions-of-natural-men",
+    "language": "ja",
+    "job_issue": 10014,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Hosea 6:4",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0
+        },
+        {
+            "reference": "Hosea 6:4a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 2
+        },
+        {
+            "reference": "Exodus 15:2a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 6
+        },
+        {
+            "reference": "Mark 10:17b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 7
+        },
+        {
+            "reference": "Acts 24:25",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 8
+        },
+        {
+            "reference": "Acts 26:28",
+            "status": "self_rendered",
+            "block_index": 9
+        },
+        {
+            "reference": "Matthew 7:14b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 11
+        },
+        {
+            "reference": "Job 27:10b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 19
+        },
+        {
+            "reference": "1 Corinthians 1:21b",
+            "status": "self_rendered",
+            "block_index": 20
+        },
+        {
+            "reference": "Jeremiah 50:4b-5a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 21
+        },
+        {
+            "reference": "Song of Solomon 3:3b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 21
+        },
+        {
+            "reference": "Malachi 2:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 21
+        },
+        {
+            "reference": "Job 40:4a",
+            "status": "self_rendered",
+            "block_index": 26
+        },
+        {
+            "reference": "Jeremiah 32:40b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 27
+        },
+        {
+            "reference": "Philippians 1:6",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 27
+        },
+        {
+            "reference": "Hebrews 10:26b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 30
+        },
+        {
+            "reference": "Jeremiah 8:20",
+            "status": "self_rendered",
+            "block_index": 30
+        },
+        {
+            "reference": "Romans 9:18a",
+            "status": "self_rendered",
+            "block_index": 33
+        },
+        {
+            "reference": "Luke 17:32",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 36
+        },
+        {
+            "reference": "Genesis 19:17b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 36
+        }
+    ]
+}
