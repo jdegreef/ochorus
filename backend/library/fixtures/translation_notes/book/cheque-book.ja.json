@@ -3,7 +3,7 @@
  "slug": "cheque-book",
  "language": "ja",
  "job_issue": 8108,
- "pull_request": null,
+ "pull_request": 10329,
  "note": [
   "Scripture authority is the Open Word Bible (OWB), Japanese, Balanced edition (CC0), bundled as library/data/bible/owb-ja-b.json.gz and read offline (owb-ja). Every promise line and every Scripture quotation in the meditations is quoted from it.",
   "A `mined` row is a quotation whose every piece (pieces joined by '……' allowed) is a verbatim span of the cited OWB verse(s), checked mechanically at build time; OWB's inner quote marks become 『』 inside a quotation. A `self_rendered` row carries its reason in `why`: usually a King James reading Spurgeon's comment depends on that OWB renders differently, or his own adapted wording."
