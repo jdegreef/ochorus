@@ -45,7 +45,16 @@ describe('groupPlanDays', () => {
 describe('weeksOf', () => {
 	it('cuts days into sevens, the last week short', () => {
 		const days = Array.from({ length: 32 }, (_, i) => day(i + 1, 'a'));
-		expect(weeksOf(days).map((w) => w.length)).toEqual([7, 7, 7, 7, 4]);
+		expect(weeksOf(days).map((w) => w.days.length)).toEqual([7, 7, 7, 7, 4]);
+		expect(weeksOf(days).map((w) => w.number)).toEqual([1, 2, 3, 4, 5]);
 		expect(weeksOf(days.slice(0, 5)).length).toBe(1);
+	});
+	it('read five days a week, a week is the plan\'s week whatever book it falls in', () => {
+		// A book that runs days 27–38: weeks 6 (days 26–30) to 8 (36–40) of the plan.
+		const days = Array.from({ length: 12 }, (_, i) => day(i + 27, 'a'));
+		const weeks = weeksOf(days, 5);
+		expect(weeks.map((w) => w.number)).toEqual([6, 7, 8]);
+		expect(weeks.map((w) => w.days.length)).toEqual([4, 5, 3]);
+		expect(weeks[1].days[0].day).toBe(31);
 	});
 });
