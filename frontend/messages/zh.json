@@ -688,6 +688,7 @@
   "book_last_opened": "上次打开：第 %n% 章",
   "book_back_to_furthest": "回到第 %n% 章，你读到的最远处",
   "book_begin_reading": "开始阅读",
+  "book_front_matter_first": "或从「%t%」开始",
   "book_continue_ch": "继续 · 第",
   "book_download_pdf": "下载 PDF",
   "book_chapters_many": "章",

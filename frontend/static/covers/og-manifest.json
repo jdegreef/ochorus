@@ -9264,7 +9264,7 @@
 			"sitemark": null
 		},
 		"at-the-masters-feet": {
-			"ground": "a7392c62b15e86671437b504959000c0db0ce0b442d7a118bc65b9201c66254b",
+			"ground": "f524791eeb00ecd54296bab1b200c3dc1afaf0522d66b5391918d0c19c8086e7",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
@@ -9283,7 +9283,7 @@
 				],
 				"title": [
 					[217, 289, 383, 371],
-					[116, 360, 484, 442]
+					[114, 360, 486, 442]
 				],
 				"subtitle": [
 					[108, 514, 492, 535],
@@ -11215,6 +11215,40 @@
 				509
 			]
 		},
+		"es/a-mighty-fortress": {
+			"ground": "75e26a7f31d16e558c0d53247511e9243aa2c82df83c1967022f2005a6c47442",
+			"style": "originals",
+			"volume": "6",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 283, 311, 327],
+					[87, 361, 513, 437]
+				],
+				"subtitle": [
+					[176, 495, 424, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				523
+			]
+		},
 		"es/a-retrospect": {
 			"ground": "7f0ee0a58a9f7485e372b76b524cf13ce7f440fca5970d5a4a0062529f2ef21b",
 			"style": "revival",
@@ -12354,6 +12388,41 @@
 				427
 			]
 		},
+		"es/every-tribe-and-tongue": {
+			"ground": "a9bd3a9b4e1e87a26c289e7d3d7abdd7734be31b60bdfb607746f7fa7cf0e1ca",
+			"style": "originals",
+			"volume": "10",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[279, 250, 321, 294],
+					[103, 328, 497, 404],
+					[175, 394, 425, 470]
+				],
+				"subtitle": [
+					[148, 528, 452, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"es/exodus": {
 			"ground": "7e9a00af358c5a695253dc29f393408aa3a37e540d4ce0b9bef1c1a90ea1a5e1",
 			"style": "devotional",
@@ -12398,6 +12467,41 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"es/faithful-unto-death": {
+			"ground": "c3d4759b492c9948d80d5f95eaefb62f3832ff0e8fc24de847178e53743118b9",
+			"style": "originals",
+			"volume": "4",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 250, 311, 294],
+					[125, 328, 475, 404],
+					[157, 394, 443, 470]
+				],
+				"subtitle": [
+					[146, 528, 454, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
 		},
 		"es/faithful-with-little": {
 			"ground": "967482d41070c020186890aa8726246a516fdd04f8d9568a10f019affe9ee8a0",
@@ -12672,6 +12776,40 @@
 			"middle": [
 				294,
 				501
+			]
+		},
+		"es/golden-bowls": {
+			"ground": "f04a21af3ccafeb93c0e961e91e79d97c8b439a420f831468f5a0b698935bbc1",
+			"style": "originals",
+			"volume": "11",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[283, 283, 317, 327],
+					[108, 361, 492, 437]
+				],
+				"subtitle": [
+					[128, 495, 472, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				523
 			]
 		},
 		"es/gospel-of-john": {
@@ -14203,6 +14341,40 @@
 				475
 			]
 		},
+		"es/open-your-mouth-wide": {
+			"ground": "137de02d5429dd78a3ea6be5c15ac087e6d08afd8fb3651af8a5d01e8b78c6ba",
+			"style": "originals",
+			"volume": "8",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.15,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 283, 311, 327],
+					[45, 361, 555, 437]
+				],
+				"subtitle": [
+					[167, 495, 433, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				523
+			]
+		},
 		"es/orthodoxy": {
 			"ground": "73ad0cdee7c57e2f91299844fa2ffcca568a9da0be7f4d8fa79c89e4d6a27f40",
 			"style": "revival",
@@ -14793,6 +14965,41 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"es/revival-fires": {
+			"ground": "01b6198114096cfc935ceb9dfe864f87519d59f27276cdf45f062094ed062cd7",
+			"style": "originals",
+			"volume": "9",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.15,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 250, 311, 294],
+					[152, 328, 448, 404],
+					[115, 394, 485, 470]
+				],
+				"subtitle": [
+					[183, 528, 417, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"es/revival-lectures": {
 			"ground": "5ee194c42c95aa84af332789a2b8fb7be0f8d5c28451f9ee66ca0beecd1df41d",
 			"style": "revival",
@@ -15193,6 +15400,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"es/seven-times-a-day": {
+			"ground": "d44799d931888d454294e2005eebdecb6f0b816968921f925e14e6184876db35",
+			"style": "originals",
+			"volume": "5",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 283, 311, 327],
+					[53, 361, 547, 437]
+				],
+				"subtitle": [
+					[144, 495, 456, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				523
+			]
+		},
 		"es/soar-like-the-eagle-3": {
 			"ground": "34228875589f0a71700b32209b93b8ee9ffa1d4b97a63b967351058ff86bdc50",
 			"style": "devotional",
@@ -15537,6 +15778,41 @@
 			"middle": [
 				259,
 				536
+			]
+		},
+		"es/the-fire-on-the-altar": {
+			"ground": "b715c5c01fdd6a10e2cdbb0bf93a3e61eb512ccf4358c754ecac6644170220ee",
+			"style": "originals",
+			"volume": "7",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[291, 250, 310, 294],
+					[179, 328, 421, 404],
+					[105, 394, 495, 470]
+				],
+				"subtitle": [
+					[63, 528, 537, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
 			]
 		},
 		"es/the-fourfold-gospel": {
@@ -16896,7 +17172,7 @@
 			]
 		},
 		"foxes-book-of-martyrs": {
-			"ground": "81f2241d738b9deea1f9eb739167d3f3a224e5d9cccc4f486cdf38dd49e1ce5d",
+			"ground": "7fd670433b073ad091304f486775372dff77c388c827073fc475cdc679dcd0d9",
 			"style": "press",
 			"volume": null,
 			"script": "latin",
@@ -16914,7 +17190,7 @@
 					[202, 102, 398, 131]
 				],
 				"title": [
-					[154, 292, 446, 370],
+					[153, 292, 447, 370],
 					[164, 356, 436, 434]
 				],
 				"subtitle": [
@@ -17299,6 +17575,41 @@
 			"middle": [
 				319,
 				476
+			]
+		},
+		"fr/a-mighty-fortress": {
+			"ground": "5802e3607b9db4ef48a459a830eec7cc2474ff810560bb5951ee4587aa4f4e4e",
+			"style": "originals",
+			"volume": "6",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 250, 311, 294],
+					[89, 328, 511, 404],
+					[147, 394, 453, 470]
+				],
+				"subtitle": [
+					[181, 528, 419, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
 			]
 		},
 		"fr/a-retrospect": {
@@ -18721,6 +19032,41 @@
 				417
 			]
 		},
+		"fr/every-tribe-and-tongue": {
+			"ground": "0d2ce1b75ba4e3a8274d21599a05faf2f00263e0fd42ee17a61ecc1de7f8762e",
+			"style": "originals",
+			"volume": "10",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[279, 250, 321, 294],
+					[57, 328, 543, 404],
+					[72, 394, 528, 470]
+				],
+				"subtitle": [
+					[160, 528, 440, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"fr/exodus": {
 			"ground": "5ed55e7e5e5109915ef9be749e1989f0ed530139ea11bb253cdfa62ad6e53bec",
 			"style": "devotional",
@@ -18765,6 +19111,41 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"fr/faithful-unto-death": {
+			"ground": "8895941fca1d5d4220a660cf7d8bc5deeea19a083743e29f58e04125d1b7feaa",
+			"style": "originals",
+			"volume": "4",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 250, 311, 294],
+					[79, 328, 521, 404],
+					[191, 394, 409, 470]
+				],
+				"subtitle": [
+					[164, 528, 436, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
 		},
 		"fr/faithful-with-little": {
 			"ground": "84c1432f94717b3c6e9b3cee4ee1e804b5d563d96650274a369705d26b69baa0",
@@ -19037,6 +19418,40 @@
 			"middle": [
 				294,
 				501
+			]
+		},
+		"fr/golden-bowls": {
+			"ground": "cad3defa730071b42c5f497b7de54901e41234fba17fa372d447538b8f06ab5b",
+			"style": "originals",
+			"volume": "11",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[283, 283, 317, 327],
+					[71, 361, 529, 437]
+				],
+				"subtitle": [
+					[110, 495, 490, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				523
 			]
 		},
 		"fr/gospel-of-john": {
@@ -20684,6 +21099,41 @@
 				484
 			]
 		},
+		"fr/open-your-mouth-wide": {
+			"ground": "bf1270610d79596a62fdd9d1e0ff712ef8407a51ac93104cbe4a80ed6337bfc4",
+			"style": "originals",
+			"volume": "8",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.15,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 250, 311, 294],
+					[112, 328, 488, 404],
+					[157, 394, 443, 470]
+				],
+				"subtitle": [
+					[162, 528, 438, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"fr/orthodoxy": {
 			"ground": "7bf559f5f20acbc58bc609d10c8bc3fc2a472fd0bfa093b47378275be55d8800",
 			"style": "revival",
@@ -21342,6 +21792,41 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fr/revival-fires": {
+			"ground": "cb91eb28a2e07eedde0e961f15b24f3d96e1e0ac47a995df90b5d5b919a22c2a",
+			"style": "originals",
+			"volume": "9",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.15,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 250, 311, 294],
+					[177, 328, 423, 404],
+					[170, 394, 430, 470]
+				],
+				"subtitle": [
+					[224, 528, 376, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"fr/revival-lectures": {
 			"ground": "78f49badbb9df52845d3e5a8181f23bcf2c092e851437c2be98c2546310b4dcd",
 			"style": "revival",
@@ -21738,6 +22223,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fr/seven-times-a-day": {
+			"ground": "69a3c31c3d4c72684fab2ef86ec2e94bae35c5d9204c694e2a6442c7c2a24677",
+			"style": "originals",
+			"volume": "5",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 283, 311, 327],
+					[43, 361, 557, 437]
+				],
+				"subtitle": [
+					[116, 495, 484, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				523
+			]
+		},
 		"fr/soar-like-the-eagle-3": {
 			"ground": "322f45535c205c9db6a5334ceedb7559e7f1b2787b0690123a55e3b09ebf5ac2",
 			"style": "devotional",
@@ -22071,6 +22590,40 @@
 			"middle": [
 				295,
 				500
+			]
+		},
+		"fr/the-fire-on-the-altar": {
+			"ground": "de50b8e770ac21f5126da7a3c55c49f8454c82c63eda8cdb66ff4f85b2ff6124",
+			"style": "originals",
+			"volume": "7",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[291, 283, 310, 327],
+					[54, 361, 546, 437]
+				],
+				"subtitle": [
+					[118, 495, 482, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				523
 			]
 		},
 		"fr/the-fourfold-gospel": {
@@ -23263,7 +23816,7 @@
 			]
 		},
 		"gods-way-of-peace": {
-			"ground": "64d50f33b4e795d82325765060b73f5d3fc9d5a0e2dbfb34023cbbc8e12109a8",
+			"ground": "96fcf4fdad86207b3a98ebf0326e9a6479bb53b4f94de2ccda05b1e7d5e4920c",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
@@ -23281,7 +23834,7 @@
 					[145, 102, 455, 131]
 				],
 				"title": [
-					[157, 321, 443, 403],
+					[156, 321, 444, 403],
 					[184, 391, 416, 473]
 				],
 				"mark": [
@@ -26429,7 +26982,7 @@
 			]
 		},
 		"hurlbuts-life-of-christ": {
-			"ground": "240797e0ce2ea4cd6f9c05909bd08242cbf91bc90d3d28c26c9cd855b1d77902",
+			"ground": "ad1ee9430a3220ae2a5281eb39e36c91323900c7fc5e91736b27e6fec307aaf6",
 			"style": "young",
 			"volume": null,
 			"script": "latin",
@@ -26447,7 +27000,7 @@
 					[97, 102, 503, 131]
 				],
 				"title": [
-					[184, 285, 416, 360],
+					[182, 285, 418, 360],
 					[136, 346, 464, 421]
 				],
 				"subtitle": [
@@ -28862,7 +29415,7 @@
 			]
 		},
 		"john-ploughmans-pictures": {
-			"ground": "bd0b53a5d83358e323fb798593d0f5e6b6b858d08f9a60c32e49e7ef7ece39bf",
+			"ground": "51ad0bf458fd78591517aa6e3efbaeeaf6935641bdc05293966b5bb3630051f7",
 			"style": "revival",
 			"volume": "2",
 			"script": "latin",
@@ -28877,7 +29430,7 @@
 			"sitemark": null
 		},
 		"john-ploughmans-talk": {
-			"ground": "f83d6e848a88d09dec404fc0271d39da57fb59f35265bafd9a07c9c1014c79b7",
+			"ground": "36297ee586008a508490808af159c10dd8741ea799a64e3d866ce46e3383b711",
 			"style": "revival",
 			"volume": "1",
 			"script": "latin",
@@ -38153,7 +38706,7 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"pilgrims-progress": {
-			"ground": "8127b1cc84e2573af44c41f4f7dfbf76f7e9ee51ea8beab21a3883579fd6e5a8",
+			"ground": "b40e94b89a6b578841ae04ba9fdacad2fbcb2e5902c629a20123ce3d879cf78b",
 			"style": "press",
 			"volume": null,
 			"script": "latin",
@@ -38168,7 +38721,7 @@
 			"sitemark": null
 		},
 		"pilgrims-progress-children": {
-			"ground": "1685b7efa56fec4db8fb4afd9b3d3640deb20706be07cb6d8459d78474519a30",
+			"ground": "cce7b7f6c765ce59a9d7e3a5b760b5c00c38de1ed518496724f01405f5c1d58b",
 			"style": "young",
 			"volume": null,
 			"script": "latin",
@@ -38186,7 +38739,7 @@
 					[177, 102, 423, 131]
 				],
 				"title": [
-					[139, 283, 461, 358],
+					[137, 283, 463, 358],
 					[189, 345, 411, 420]
 				],
 				"edition": [
@@ -38236,7 +38789,7 @@
 			]
 		},
 		"pilgrims-progress-words-of-one-syllable": {
-			"ground": "19b2ddf9bccbfaa8f4ab3d9b10c44bd1446a32b2b8e931fd4700a1066809b425",
+			"ground": "5d788f58937b615e6bec984b984df6c28c69b91cc9223c2a8cd87bdb8b7072d2",
 			"style": "young",
 			"volume": null,
 			"script": "latin",
@@ -50599,7 +51152,7 @@
 			]
 		},
 		"the-christians-great-interest": {
-			"ground": "2e52c41447e19bd618a05a1b23aae97d0e3b00585bf5d2a01a4b1f1f6232a309",
+			"ground": "123f3572dfc93cd1c22815e57628ac1a5a8cbe081976f97ea845d3ce1ceea67a",
 			"style": "press",
 			"volume": null,
 			"script": "latin",
@@ -50617,7 +51170,7 @@
 					[139, 102, 461, 131]
 				],
 				"title": [
-					[119, 330, 482, 403],
+					[118, 330, 482, 403],
 					[132, 389, 468, 462]
 				],
 				"mark": [
@@ -51583,7 +52136,7 @@
 			]
 		},
 		"the-lords-prayer": {
-			"ground": "eada67edd9a01c8543e96e1fe898e7902aff462a5e9ad416f94335110616d4af",
+			"ground": "3498dd3657f5c74657027651a372144c142d9a15d7a6d6cfa73a6ca0f57d1374",
 			"style": "press",
 			"volume": null,
 			"script": "latin",
