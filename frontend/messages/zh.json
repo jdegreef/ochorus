@@ -326,6 +326,7 @@
   "plans_about_min_per_day": "每天约 %n% 分钟",
   "plans_finish_if_start": "如果今天开始，将于 %d% 读完",
   "plans_finish_reading_daily": "每天阅读，将于 %d% 读完",
+  "plans_finish_on_date": "将于 %d% 读完",
   "plans_coming_up": "接下来",
   "plans_view_list": "列表",
   "plans_view_calendar": "日历",

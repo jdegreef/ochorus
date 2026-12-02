@@ -49,6 +49,25 @@ export function togetherFromQuery(params: URLSearchParams): Together | null {
  *  day numbers — change the plan's slug or dates and the paper breaks. */
 export const PRINTED_PLAN_LINK = '/plans/new-testament-gospels-woven/?together=2027-01-04&days=weekdays';
 
+/**
+ * A plan whose group is announced on the plan page itself, not only to those
+ * who arrive by its link: the church's printed plan starts on one day for
+ * everyone, and most people are sent the plain address. Offered from now until
+ * `until` (two weeks in: late joiners can still catch up at the weekends);
+ * after that the plain page is a plan again, and the printed link still opens
+ * the group. The same group as PRINTED_PLAN_LINK (planTogether.test checks).
+ */
+export const FEATURED_GROUPS: Readonly<Record<string, Together & { until: string }>> = {
+	'new-testament-gospels-woven': { start: '2027-01-04', rule: 'weekdays', until: '2027-01-18' }
+};
+
+/** The group a plan's own page offers on `today`, or null. */
+export function featuredGroup(slug: string, today: Date): Together | null {
+	const f = FEATURED_GROUPS[slug];
+	if (!f || localToday(today) > f.until) return null;
+	return { start: f.start, rule: f.rule };
+}
+
 /** The query string that carries `t` (daily is the default, so it is left out). */
 export const togetherQuery = (t: Together): string =>
 	`?${START}=${t.start}` + (t.rule === 'daily' ? '' : `&${DAYS}=${t.rule}`) + (t.group ? `&${GROUP}=${t.group}` : '');
