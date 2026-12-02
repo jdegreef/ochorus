@@ -15,6 +15,7 @@ from .models import (
     Author,
     Book,
     Chapter,
+    ChapterCitation,
     Sermon,
 )
 from .search import search_library
@@ -259,6 +260,42 @@ class CitationIndexTests(TestCase):
         call_command("index_citations")
         refs = list(ch.citations.values_list("ref_text", flat=True))
         self.assertEqual(refs, ["Romans 8:28"])
+
+    def test_index_command_walks_more_than_one_batch(self):
+        from library.management.commands import index_citations as cmd
+
+        book = self._book()
+        for order in range(1, 6):
+            Chapter.objects.create(
+                book=book, order=order, title=f"T{order}",
+                body_html="<p>As John 3:16 says.</p>",
+            )
+        with mock.patch.object(cmd, "BATCH", 2):
+            call_command("index_citations")
+        self.assertFalse(
+            Chapter.objects.filter(citations_indexed_at__isnull=True).exists()
+        )
+        self.assertEqual(ChapterCitation.objects.filter(chapter__book=book).count(), 5)
+
+    def test_rescan_migration_clears_every_stamp_in_batches(self):
+        import importlib
+
+        from django.apps import apps
+        from django.utils import timezone
+
+        m = importlib.import_module(
+            "library.migrations.0233_rescan_citations_for_roman_prefixes"
+        )
+        self.assertFalse(m.Migration.atomic)
+        book = self._book()
+        for order in range(1, 6):
+            Chapter.objects.create(book=book, order=order, title=f"T{order}")
+        Chapter.objects.update(citations_indexed_at=timezone.now())
+        with mock.patch.object(m, "BATCH", 2):
+            m.clear_stamps(apps, None)
+        self.assertFalse(
+            Chapter.objects.filter(citations_indexed_at__isnull=False).exists()
+        )
 
     def test_search_finds_citing_chapters_by_overlap(self):
 

@@ -2,6 +2,7 @@
 	import { SITE_URL } from '$lib/config';
 	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '$lib/seo';
 	import PageHeader from '$lib/components/PageHeader.svelte';
+	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import WhoseWords from '$lib/components/WhoseWords.svelte';
 	import { i18n } from '$lib/i18n.svelte';
@@ -45,6 +46,7 @@
 />
 
 <div class="page-col px-5 py-10">
+	<Breadcrumb items={crumbs} />
 	<PageHeader title={t('game.title')} tagline={t('game.tagline')} />
 	<WhoseWords />
 </div>

@@ -636,7 +636,7 @@ Many English-speaking Christians know Bernard's name from a hymn. In 1849 Edward
 
 For centuries the poem was credited to Bernard. Most scholars now think it was probably written by an unknown writer of his time, or a little after, who loved his teaching. But it sounds very much like him. Here is how Bernard himself spoke of the name of Jesus in one of his sermons, as John Calvin quoted him four hundred years later:
 
-> "The name of Jesus is not only light but food also, yea, oil, without which all the food of the soul is dry; salt, without which as a condiment whatever is set before us is insipid; in fine, honey in the mouth, melody in the ear, joy in the heart, and, at the same time, medicine; every discourse where this name is not heard is absurd"
+> "The name of Jesus is not only light but food also, yea, oil, without which all the food of the soul is dry; salt, without which as a condiment whatever is set before us is insipid; in fine, honey in the mouth, melody in the ear, joy in the heart, and, at the same time, medicine; every discourse where this name is not heard is absurd."
 > John Calvin, *Institutes of the Christian Religion*
 
 ### A shadow on his life
@@ -1072,7 +1072,7 @@ Barlaam's deeper concern was serious. He taught that God is so far above us that
 
 The monks of Athos asked Gregory Palamas to answer him. Palamas wrote a long defense of the hesychasts, known as the *Triads*. He agreed with Barlaam that God's inner being is beyond all knowing, forever. But, he said, God truly gives Himself to us. Through His grace, His energies, His working, the living God touches us, and not only something that stands between us and Him. When Jesus "was transfigured" before the disciples, "His face shone like the sun, and His clothes turned white as light" (Matthew 17:2). That light, said Palamas, was God's own glory.
 
-Church councils in Constantinople, in 1341 and again in 1351, agreed with Palamas, and the Orthodox Church honors him as a saint and a great teacher. Barlaam returned to Italy. Christians of other traditions have not all agreed with him on every point. But we can all take his main concern to heart: in prayer we do not only think about a distant God. We meet the living God who comes to us. Palamas became archbishop of Thessalonica in 1347. In 1354 he was captured by the Turks and held for about a year. He died in 1359.
+Church councils in Constantinople, in 1341 and again in 1351, agreed with Palamas, and the Orthodox Church honors him as a saint and a great teacher. Barlaam returned to Italy. Christians of other traditions have not all agreed with Palamas on every point. But we can all take his main concern to heart: in prayer we do not only think about a distant God. We meet the living God who comes to us. Palamas became archbishop of Thessalonica in 1347. In 1354 he was captured by the Turks and held for about a year. He died in 1359.
 
 ### Learning to wait
 
@@ -1328,7 +1328,7 @@ Lord God, You set watchmen on the walls of Your city and told them not to be sil
 
 > "Take the veil from my eyes, so that I may see the wonders in Your instruction." (Psalm 119:18)
 
-In the 1370s and 1380s, if you went to church in an English village, you would hear the Bible read in Latin. Most of the people did not. They knew the stories from sermons and from the paintings on the church walls. But very few had ever held the Scriptures in their own tongue.
+In the 1370s and 1380s, if you went to church in an English village, you would hear the Bible read in Latin. Most of the people did not understand it. They knew the stories from sermons and from the paintings on the church walls. But very few had ever held the Scriptures in their own tongue.
 
 At Oxford, England's great university, a scholar named John Wycliffe became convinced that this had to change. He believed that the Bible is the highest authority for every Christian, and that every Christian should be able to know it.
 
@@ -1471,7 +1471,7 @@ Why pray for enemies? For their sake, because God may change their hearts. But a
 
 ### For us today
 
-Many believers today know what it is to be falsely accused, put in prison or threatened because of their faith. In parts of the Middle East, Africa and Asia, Christians face hatred from neighbors and from governments. He shows that it is possible to suffer injustice without letting bitterness take over the heart.
+Many believers today know what it is to be falsely accused, put in prison or threatened because of their faith. In parts of the Middle East, Africa and Asia, Christians face hatred from neighbors and from governments. Hus shows that it is possible to suffer injustice without letting bitterness take over the heart.
 
 Most of us will never face a fire. But all of us have people who have hurt us: a relative who cheated us, a coworker who lied about us, a neighbor who mocks our faith. Jesus' command is the same for us. Pray for them. Not only "Lord, stop them," but "Lord, forgive them and bless them."
 

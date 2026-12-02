@@ -1,0 +1,14 @@
+{
+    "kind": "bio",
+    "slug": "hudson-taylor",
+    "language": "zh",
+    "job_issue": null,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "John 19:30",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        }
+    ]
+}

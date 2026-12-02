@@ -855,7 +855,7 @@ The church in Japan did not end. In villages around Nagasaki and on the islands 
 
 They had no priests, no church buildings, and soon no printed books, because a book could cost a whole family their lives. So they organized themselves. In each community one person kept the church calendar, so that the people knew when to fast and when to celebrate. Another was the baptizer, who baptized each newborn child with water in the name of the Father, the Son and the Holy Spirit. Their prayers were called *orasho*, from the Latin word for prayer. Parents taught them to children by mouth, and they were said softly, so that neighbors would not hear: the Lord's Prayer, the Hail Mary, the Creed, and prayers of sorrow for sin. Some families prayed before a statue of Mary made to look like a Buddhist figure.
 
-They also kept a hope. Their tradition tells of a Japanese catechist named Bastian, put to death in the 1600s, who said that after seven generations priests would come again from across the sea. It is also said that they had learned to look for three signs of true priests: they would be unmarried, they would honor Mary, and they would be sent by the bishop of Rome. That may be why the woman at Ōura asked about the statue of Mary. She was testing whether this was the church her ancestors had known.
+They also kept a hope. Their tradition tells of a Japanese catechist named Bastian, put to death in the 1600s, who said that after seven generations priests would come again from across the sea. It is also said that they had learned to look for three signs of true priests: they would be unmarried, they would honor Mary, and they would be sent by the bishop of Rome. That may be why the woman in the new church asked about the statue of Mary. She was testing whether this was the church her ancestors had known.
 
 Psalm 91 describes this kind of life. The one who "makes a home under the cover of the Most High" is safe in God's shade, even through the night. The psalm goes on: "This is what I say about the LORD: 'He is my shelter and my stronghold, my God, the one I rely on'" (Psalm 91:2). The hidden Christians had no walls to protect them, but they had a hiding place in God. Charles Spurgeon preached on this verse:
 
@@ -1482,7 +1482,7 @@ The story also asks something of all of us. Most of the Anabaptists were killed 
 
 And Dirk Willems asks the hardest question of all. When the person who has hurt us is in trouble, will we turn back to help?
 
-The prayers of these martyrs did not end in the fire. In Volume 7, *The Fire on the Altar*, we will meet the Moravians, who kept prayer going day and night for a hundred years, together with the Wesleys and the praying people of the Great Awakening.
+The prayers of these martyrs did not end in the fire. In Volume 7, *The Fire on the Altar*, we will meet the Moravians, who kept prayer going day and night for about a hundred years, together with the Wesleys and the praying people of the Great Awakening.
 
 ### Try this
 

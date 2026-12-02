@@ -273,3 +273,37 @@ class NamesInEachLanguageTests(SimpleTestCase):
             for language, forms in by_language.items():
                 self.assertIn(language, site, slug)
                 self.assertTrue(forms and all(isinstance(f, str) and f.strip() for f in forms), slug)
+
+
+class DisplayNameTests(TestCase):
+    """A byline is written the reader's way: "جون بنيان" on an Arabic page, not
+    "John Bunyan" glued to an Arabic "لـ" (site review, 2 Dec 2026)."""
+
+    def test_display_name_uses_the_languages_form_and_falls_back_to_the_row(self):
+        from .search_aliases import display_name
+
+        self.assertEqual(display_name("john-bunyan", "John Bunyan", "ru"), "Джон Беньян")
+        self.assertEqual(display_name("john-bunyan", "John Bunyan", "en"), "John Bunyan")
+        # A language that writes the name as English does keeps the row's name.
+        self.assertEqual(display_name("john-bunyan", "John Bunyan", "sw"), "John Bunyan")
+        self.assertEqual(display_name("no-such-author", "Somebody", "ar"), "Somebody")
+
+    def test_api_names_the_author_in_the_readers_language(self):
+        from rest_framework.test import APIClient
+
+        from .models import Author, Book, Chapter
+
+        author = Author.objects.create(slug="john-bunyan", name="John Bunyan")
+        book = Book.objects.create(
+            author=author, slug="pilgrims-progress", language="ru",
+            title="Путешествие пилигрима", is_published=True,
+        )
+        Chapter.objects.create(book=book, order=1, title="I", body_html="<p>x</p>")
+        client = APIClient()
+        res = client.get("/api/library/books/pilgrims-progress/?language=ru")
+        self.assertEqual(res.status_code, 200)
+        self.assertEqual(res.data["author"]["name"], "Джон Беньян")
+        res = client.get("/api/library/books/pilgrims-progress/chapters/1/?language=ru")
+        self.assertEqual(res.data["author_name"], "Джон Беньян")
+        res = client.get("/api/library/authors/john-bunyan/?language=ru")
+        self.assertEqual(res.data["name"], "Джон Беньян")

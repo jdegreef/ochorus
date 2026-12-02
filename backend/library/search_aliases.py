@@ -116,6 +116,18 @@ def other_names(slug: str) -> list[str]:
     return names
 
 
+def display_name(slug: str, name: str, language: str) -> str:
+    """The author's name as a ``language`` reader should see it: the usual form
+    in that language's script (``cover_name``), else the library's own ``name``.
+
+    A name is the one field that falls back to English: an untranslated name is
+    still the right person, where an untranslated bio is not prose the reader
+    asked for. Covers already set this form, so a byline and the cover above it
+    now agree ("جون بنيان" on both, not the cover in Arabic and the byline in
+    Latin letters)."""
+    return (language and cover_name(slug, language)) or name
+
+
 def cover_name(slug: str, language: str) -> str:
     """The author's name as a ``language`` cover sets it: the usual form from
     ``data/author_names/names.json``, or "" where the language writes it as
