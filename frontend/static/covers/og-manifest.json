@@ -59137,6 +59137,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/a-call-to-the-unconverted": {
+			"ground": "dbd7d2132d84ef860f7004ff73d91727a9fa7b3a97ab913fff91a957f73e1c8f",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "346ee093778ab29874ee23066538b16922ace5c9f9c4a2ce423a2ada13511c6c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/acts-of-the-apostles": {
 			"ground": "8322a6735b5930d395ccf05afd0bc476c560b459c015d10171d9afff44602fa6",
 			"style": "devotional",
@@ -59752,6 +59767,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/orthodoxy": {
+			"ground": "2f32508decd36273351df17664702b7ab1c293213d285dd1f9bf4532fedd6cb5",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "a908adbcda595122537a493e82c3342d60e9844b469b804197c342645b78c0be",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[137, 102, 463, 131]
+				],
+				"title": [
+					[135, 342, 465, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				510
+			]
+		},
 		"zh/philemon": {
 			"ground": "853807760128918b2012166f19c9c7fce4e72108b98c3bedbc7c4d0e55803bf0",
 			"style": "devotional",
@@ -59781,6 +59826,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/pilgrims-progress": {
+			"ground": "e6b1824e5c9ecd3a0bf456fb5da564edf83c8e8689d9efde96a5ff628c273125",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "1a59ed06fbab5a2de494f7c6b6cf297d1ac29bda8b854451be083541b90c6896",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/proverbs": {
 			"ground": "ee458f424560b7bffc2a53651c63ee95b15249a81dd25795bcc748ac6e98f0df",
@@ -59871,6 +59931,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/the-way-to-god": {
+			"ground": "eedeeadf5b821db2e3ed04c57b03eb3277945e2b47841e4a24a45a605dbb103a",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "c069b71f07219c2f6ba2e69e797944f9a40d12fd8e6da06211932f26bdb100ab",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/titus": {
 			"ground": "02f8a4c385f41e0934f2231838e2eeb45bd7f0bb5dd83db8c68fdc6a4c912f3c",
