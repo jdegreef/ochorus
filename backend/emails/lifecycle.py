@@ -48,6 +48,10 @@ from .sending import deliver
 
 logger = logging.getLogger(__name__)
 
+#: How long the sign-in welcome waits before it reads the profile and sends —
+#: long enough for the site to have saved the new reader's language.
+WELCOME_DELAY_SECONDS = 30
+
 WELCOME_STEP = "welcome"
 PLAN_STEP = "pick_plan"
 FIRST_BOOK_STEP = "finish_first_book"
@@ -261,8 +265,9 @@ def _send_welcome_by_id(profile_id) -> None:
         logger.exception("welcome email on sign-in failed for profile %s", profile_id)
 
 
-def _in_background(fn, *args) -> None:
-    """Run ``fn(*args)`` on a daemon thread that closes its own DB connection.
+def _in_background(fn, *args, delay: float = 0) -> None:
+    """Run ``fn(*args)`` after ``delay`` seconds on a daemon thread that closes
+    its own DB connection.
 
     The seam tests replace to run inline. Daemon, so a worker restart never
     waits on a send — a send cut off that way is the sweep's to finish.
@@ -274,17 +279,30 @@ def _in_background(fn, *args) -> None:
         finally:
             connections.close_all()
 
-    threading.Thread(target=run, name="welcome-email", daemon=True).start()
+    timer = threading.Timer(delay, run)
+    timer.name = "welcome-email"
+    timer.daemon = True
+    timer.start()
 
 
 def send_welcome_soon(profile) -> None:
-    """Send the welcome as soon as a new profile is committed, off the request.
+    """Send the welcome shortly after a new profile is committed, off the request.
 
     Called by sign-in when it creates the profile. ``on_commit`` so the thread
     (a different DB connection) can see the row; a thread so the Supabase
     address lookup and the Resend call add no latency to sign-in and can never
     fail it. ``deliver()``'s idempotency key keeps this and the sweep from both
     sending.
+
+    It waits :data:`WELCOME_DELAY_SECONDS` and reads the profile afresh: a new
+    profile is created with the default ``locale`` ("en"), and the site saves
+    the reader's real language in a follow-up request a moment later
+    (``auth.svelte.ts`` pushes a fresh account's prefs), so sending at once
+    would greet a Spanish reader in English.
     """
     profile_id = profile.pk
-    transaction.on_commit(lambda: _in_background(_send_welcome_by_id, profile_id))
+    transaction.on_commit(
+        lambda: _in_background(
+            _send_welcome_by_id, profile_id, delay=WELCOME_DELAY_SECONDS
+        )
+    )

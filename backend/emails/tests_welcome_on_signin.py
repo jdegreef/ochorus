@@ -21,7 +21,7 @@ from rest_framework.test import APIRequestFactory
 from accounts.authentication import SupabaseJWTAuthentication
 from accounts.models import UserProfile
 
-from .lifecycle import _in_background, send_due, welcome_key
+from .lifecycle import WELCOME_DELAY_SECONDS, _in_background, send_due, welcome_key
 from .models import EmailMessage, SendStatus
 
 SECRET = "test-jwt-secret"
@@ -48,7 +48,7 @@ def _request():
     )
 
 
-def _inline(fn, *args):
+def _inline(fn, *args, delay=0):
     fn(*args)
 
 
@@ -90,6 +90,26 @@ class WelcomeOnFirstSignInTests(TestCase):
         profile = self.sign_in()
         self.assertIsNone(send_due(profile))
         self.assertEqual(send.call_count, 1)
+
+    def test_it_waits_before_sending(self, send, background):
+        self.sign_in()
+        self.assertEqual(background.call_args.kwargs["delay"], WELCOME_DELAY_SECONDS)
+        self.assertGreaterEqual(WELCOME_DELAY_SECONDS, 10)
+
+    def test_language_saved_after_sign_up_is_the_one_used(self, send, background):
+        # The site saves a new reader's language in a follow-up request, after
+        # the profile was created with the default "en". The delayed send reads
+        # the profile afresh, so it greets them in their language.
+        queued = []
+        background.side_effect = lambda fn, *args, delay=0: queued.append((fn, args))
+        profile = self.sign_in()
+        self.assertEqual(profile.locale, "en")
+        UserProfile.objects.filter(pk=profile.pk).update(locale="es")
+        for fn, args in queued:
+            fn(*args)
+        self.assertEqual(send.call_args.kwargs["subject"], "Bienvenido a Ochorus")
+        message = EmailMessage.objects.get(idempotency_key=welcome_key(profile))
+        self.assertEqual(message.locale, "es")
 
     def test_nothing_is_queued_before_the_commit(self, send, background):
         # Without the commit the thread could not see the new profile.
@@ -139,7 +159,7 @@ class InBackgroundTests(TestCase):
             seen["thread"] = threading.current_thread()
             ran.set()
 
-        _in_background(work, 42)
+        _in_background(work, 42, delay=0.05)
         self.assertTrue(ran.wait(timeout=5))
         self.assertEqual(seen["value"], 42)
         self.assertIsNot(seen["thread"], threading.current_thread())
