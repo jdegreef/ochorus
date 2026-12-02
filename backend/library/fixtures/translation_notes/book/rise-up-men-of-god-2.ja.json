@@ -3,6 +3,7 @@
  "slug": "rise-up-men-of-god-2",
  "language": "ja",
  "job_issue": 8138,
+ "pull_request": 10348,
  "note": [
   "Scripture is quoted from the Open Word Bible, Balanced edition (owb-ja, CC0), per the founder decision that Japanese quotes OWB for every work (2026-11-19); the English edition quotes the NIV.",
   "A `mined` row is a quotation (cited, uncited, or a verbatim recitation without marks) whose words are exact OWB, checked against the bundled text: a span of the verse, or pieces of it joined with '……'. block_index counts per chapter (chapter_order).",
