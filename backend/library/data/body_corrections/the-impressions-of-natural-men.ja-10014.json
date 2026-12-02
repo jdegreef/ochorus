@@ -1,0 +1,25 @@
+{
+ "why": "Five transcription slips in M'Cheyne's The Impressions of Natural Men, found while translating it to Japanese (job #10014): 'ot' for 'of', 'sons-on-law', 'Lot as the morning' for 'but as the morning' (Lot's wife paragraph), and two full stops standing where a comma belongs mid-sentence. No other word changes.",
+ "replacements": [
+  [
+   "the words ot his mouth",
+   "the words of his mouth"
+  ],
+  [
+   "sons-on-law",
+   "sons-in-law"
+  ],
+  [
+   "anxious steps; Lot as the morning",
+   "anxious steps; but as the morning"
+  ],
+  [
+   "A natural man. under concern",
+   "A natural man, under concern"
+  ],
+  [
+   "saying. Saw ye him",
+   "saying, Saw ye him"
+  ]
+ ]
+}
