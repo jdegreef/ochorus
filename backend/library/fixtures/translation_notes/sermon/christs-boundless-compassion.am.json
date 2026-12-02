@@ -5,152 +5,189 @@
  "job_issue": 3566,
  "pull_request": null,
  "note": [
-  "Amharic (am) is new to the library and not yet in language_seed.py (added from the admin). Scripture authority is the 1962 Amharic Bible (United Bible Societies; NT revised 2003) — the text Amharic churches of every tradition quote. Its New Testament was fetched whole from the ebible mirror (gracious-tech/fetch_collection, bibles/amh_amh, USFM; ebible id `amh`). The mirror carries the NT only, so every Old Testament quotation is necessarily self_rendered in the 1962 register.",
-  "Licence: the mirror records the 1962/2003 text as © UBS, attribution required, non-commercial, no derivatives. Verbatim quotation in this free library is neither commercial nor a derivative, but the credit line is owed wherever these verses render — see the PR; a founder decision before Amharic goes live.",
-  "A `mined` row means an exact byte substring of the 1962 NT of at least 20 characters, measured against the finished text — not a translator's claim; its source_file names the edition, not a corpus file (no Amharic corpus exists yet). Shorter or adapted quotations are self_rendered."
+  "Scripture authority is the Open Word Bible (OWB), Amharic, Balanced edition (CC0), read offline from the bundled owb-am text, per the founder decision of 2026-11-18 that every Amharic work quotes OWB. Every quotation was re-quoted to it verbatim, replacing the 1962 UBS wording and the Old Testament renderings made in its register: the text (Matthew 14:14), the words of Christ and of those he met that Moody quotes, and the verses he recites without marks (Matthew 21:9, Matthew 26:75, Luke 19:10).",
+  "A `mined` row is a verbatim OWB span in that block: the whole verse, or the shortest span carrying the quoted clause. `self_rendered` rows (each with a `why`) are allusions, Moody's own applications of a verse to his hearer, and retellings in his own words.",
+  "Notable calls. The text's 'moved with compassion' is OWB «በጥልቅ ራራላቸው»; Moody's own prose keeps አዘነ / በርኅራኄ ተነካ. 'Lord, if thou wilt, thou canst make me clean' is quoted from Luke 5:12, where OWB has the words in one span (Matthew 8:2 has the same words either side of the narrator's አለ); 'I will; be thou clean' joins OWB's two words «እፈልጋለሁ … ንጻ!» as the other Amharic works do. The bruised reed is OWB «የተጣመመውን ሸምበቆ አይቆርጥም፤ ሊጠፋ የቀረበውንም የመብራት ፈትል አያጠፋም» (decision bruised-reed; the image occurs once, so no gloss). Saul's 'what wouldst Thou have me to do?' is OWB Acts 22:10 (founder rule: OWB Acts 9:6 lacks the question), and 'I am Jesus whom thou persecutest: it is hard for thee to kick against the pricks' is OWB Acts 26:15 and 26:14, since OWB Acts 9:5 lacks the goads. Revelation 5:12 keeps the whole OWB verse where the English quotes only 'Worthy is the Lamb that was slain', as the earlier Amharic did. 'The chiefest among ten thousand, and altogether lovely' joins OWB Song of Solomon 5:10 and 5:16 with '…'."
  ],
  "references": [
   {
    "reference": "Matthew 14:14",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 0
   },
   {
    "reference": "Matthew 14:14",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 1
   },
   {
    "reference": "Matthew 12:20",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 2
   },
   {
    "reference": "Leviticus 13:45",
    "status": "self_rendered",
+   "why": "the leper's cry, which Moody gives three times ('Unclean! unclean! unclean!'); the word is OWB's ርኩስ, the form his own",
    "block_index": 5
   },
   {
-   "reference": "Matthew 8:2",
+   "reference": "Luke 5:12",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 5
   },
   {
    "reference": "Matthew 8:3",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 7
   },
   {
    "reference": "Luke 7:14",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 10
   },
   {
    "reference": "Mark 4:39",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 11
   },
   {
    "reference": "Luke 19:10",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 14
   },
   {
    "reference": "John 8:11",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 15
   },
   {
    "reference": "Luke 15:12",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 17
   },
   {
    "reference": "Luke 15:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 21
+  },
+  {
+   "reference": "Luke 15:20",
    "status": "self_rendered",
+   "why": "Moody's retelling of the father running ('he sees him afar off, and he has compassion on him') in his own present-tense narration; not a quotation",
    "block_index": 21
   },
   {
    "reference": "Matthew 21:9",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 23
   },
   {
    "reference": "Matthew 23:37",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 23
+  },
+  {
+   "reference": "Luke 19:44",
+   "status": "self_rendered",
+   "why": "allusion ('if they had only known the day of their visitation'); not a quotation",
+   "block_index": 24
   },
   {
    "reference": "John 1:29",
    "status": "self_rendered",
+   "why": "allusion ('behold the Lamb of God weeping over you') built into the author's own sentence; not a quotation",
    "block_index": 24
   },
   {
    "reference": "Matthew 26:75",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 26
   },
   {
    "reference": "Acts 9:4",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 28
   },
   {
    "reference": "Acts 9:5",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 28
   },
   {
-   "reference": "Acts 9:6",
+   "reference": "Acts 26:14",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 28
+  },
+  {
+   "reference": "Acts 26:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 28
+  },
+  {
+   "reference": "Acts 22:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 28
   },
   {
    "reference": "John 3:16",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 31
   },
   {
    "reference": "Revelation 5:12",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 32
   },
   {
    "reference": "Song of Solomon 5:10",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 32
   },
   {
    "reference": "Song of Solomon 5:16",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 32
   },
   {
    "reference": "John 14:6",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 34
   },
   {
    "reference": "John 11:44",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 41
   },
   {
    "reference": "Luke 7:50",
    "status": "self_rendered",
+   "why": "'Go in peace' said to the hearer in the masculine (በሰላም ሂድ); OWB's words are addressed to a woman (በሰላም ሂጂ)",
    "block_index": 41
   }
  ]

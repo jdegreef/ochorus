@@ -67,6 +67,56 @@ const copy: NewFaithCopy = {
 		tomorrow: ['Amanhã', 'Volte para o dia 2. Uma leitura curta basta.'],
 		sunday: ['Domingo', 'Vá à igreja. Pergunte a quem lhe enviou esta página onde ele vai.']
 	},
+	hardDay: {
+		button: 'Um dia difícil?',
+		heading: 'O que está acontecendo?',
+		chips: {
+			again: 'Errei de novo',
+			doubt: 'Tenho dúvidas',
+			nothing: 'Não sinto nada',
+			far: 'Deus parece distante'
+		},
+		readNext: 'Para ler',
+		close: 'Fechar'
+	},
+	newLife: {
+		ask: 'Quando você creu?',
+		askNote:
+			'Se você sabe o dia, adicione-o, e contaremos os dias com você. Ele fica neste telefone.',
+		dateLabel: 'O dia em que você creu',
+		set: 'Salvar o dia',
+		change: 'Mudar a data',
+		clear: 'Remover a data',
+		day: 'Dia %n% da sua nova vida',
+		dayShort: 'Dia %n%',
+		since: 'Você creu em %d%.',
+		trackLabel: 'Marcos',
+		milestones: {
+			week: 'Uma semana com Jesus',
+			month: 'Um mês com Jesus',
+			hundred: 'Cem dias com Jesus',
+			year: 'Um ano com Jesus'
+		},
+		milestoneBody: 'Você leu, orou e continuou. É assim que todo cristão cresce.',
+		save: 'Salvar o cartão',
+		send: 'Enviar para %name%',
+		sendMessage:
+			'Hoje é o dia %n% da minha nova vida com Jesus. Obrigado por me enviar aquela página.',
+		later: 'Agora não'
+	},
+	sender: {
+		heading: 'Adicione seu nome e um recado',
+		body: 'A pessoa verá suas palavras no topo da página quando abrir seu link.',
+		name: 'Seu nome',
+		note: 'Um recado curto (opcional)',
+		linkLabel: 'Seu link',
+		copy: 'Copiar meu link',
+		copied: 'Link copiado',
+		banner: '%name% enviou esta página para você'
+	},
+	baptism:
+		'Pergunte na sua igreja sobre o batismo. É assim que os cristãos sempre disseram, diante de outros, que pertencem a Jesus.',
+	teens: 'Você é adolescente? Há um plano escrito para você.',
 	startPlan: 'Comece o dia 1 esta noite',
 	planMeta: 'Novo na Fé: uma leitura curta por dia durante %n% dias.',
 	firstBookEyebrow: 'Seu primeiro livro',
@@ -115,6 +165,8 @@ const copy: NewFaithCopy = {
 		allDone: 'Tudo feito. Continue com uma leitura curta por dia.',
 		mark: 'Marcar como feito',
 		unmark: 'Marcar como não feito',
+		next: 'Próximo passo',
+		print: 'Imprimir um marcador',
 		items: {
 			plan: ['Leia o dia 1 do plano', 'Uma leitura curta para começar'],
 			book: [

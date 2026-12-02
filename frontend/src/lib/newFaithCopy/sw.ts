@@ -72,6 +72,55 @@ const copy: NewFaithCopy = {
 		tomorrow: ['Kesho', 'Rudi kwa Siku ya 2. Somo moja fupi linatosha.'],
 		sunday: ['Jumapili', 'Nenda kanisani. Muulize aliyekutumia ukurasa huu anakoabudu.']
 	},
+	hardDay: {
+		button: 'Una siku ngumu?',
+		heading: 'Kuna nini?',
+		chips: {
+			again: 'Nimekosea tena',
+			doubt: 'Nina mashaka',
+			nothing: 'Sijisikii chochote',
+			far: 'Mungu anaonekana yuko mbali'
+		},
+		readNext: 'Soma kisha',
+		close: 'Funga'
+	},
+	newLife: {
+		ask: 'Uliamini lini?',
+		askNote: 'Ukiijua siku, iongeze, nasi tutahesabu siku pamoja nawe. Inabaki kwenye simu hii.',
+		dateLabel: 'Siku uliyoamini',
+		set: 'Hifadhi siku',
+		change: 'Badilisha tarehe',
+		clear: 'Ondoa tarehe',
+		day: 'Siku ya %n% ya maisha yako mapya',
+		dayShort: 'Siku ya %n%',
+		since: 'Uliamini tarehe %d%.',
+		trackLabel: 'Hatua muhimu',
+		milestones: {
+			week: 'Wiki moja na Yesu',
+			month: 'Mwezi mmoja na Yesu',
+			hundred: 'Siku mia moja na Yesu',
+			year: 'Mwaka mmoja na Yesu'
+		},
+		milestoneBody: 'Umesoma, umeomba na umeendelea. Ndivyo kila Mkristo anavyokua.',
+		save: 'Hifadhi kadi',
+		send: 'Mtumie %name%',
+		sendMessage:
+			'Leo ni siku ya %n% ya maisha yangu mapya na Yesu. Asante kwa kunitumia ukurasa ule.',
+		later: 'Si sasa'
+	},
+	sender: {
+		heading: 'Ongeza jina lako na ujumbe',
+		body: 'Ataona maneno yako juu ya ukurasa akifungua kiungo chako.',
+		name: 'Jina lako',
+		note: 'Ujumbe mfupi (si lazima)',
+		linkLabel: 'Kiungo chako',
+		copy: 'Nakili kiungo changu',
+		copied: 'Kiungo kimenakiliwa',
+		banner: '%name% amekutumia ukurasa huu'
+	},
+	baptism:
+		'Uliza kanisa lako kuhusu kubatizwa. Ndivyo Wakristo walivyosema siku zote, mbele ya wengine, kwamba wao ni wa Yesu.',
+	teens: 'Wewe ni kijana? Kuna mpango ulioandikwa kwa ajili yako.',
 	startPlan: 'Anza Siku ya 1 usiku huu',
 	planMeta: 'Mpya katika Imani: somo fupi moja kila siku kwa siku %n%.',
 	firstBookEyebrow: 'Kitabu chako cha kwanza',
@@ -120,6 +169,8 @@ const copy: NewFaithCopy = {
 		allDone: 'Yote yamekamilika. Endelea na somo fupi moja kila siku.',
 		mark: 'Weka alama imekamilika',
 		unmark: 'Ondoa alama',
+		next: 'Inayofuata',
+		print: 'Chapisha alama ya kitabu',
 		items: {
 			plan: ['Soma Siku ya 1 ya mpango', 'Somo fupi moja la kuanzia'],
 			book: [

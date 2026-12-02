@@ -4,6 +4,11 @@
 	import BookCover from '$lib/components/BookCover.svelte';
 	import ForInvite from '$lib/components/ForInvite.svelte';
 	import GiftSheet from '$lib/components/GiftSheet.svelte';
+	import HardDay from '$lib/components/HardDay.svelte';
+	import HoldVerses from '$lib/components/HoldVerses.svelte';
+	import NewLifeCounter from '$lib/components/NewLifeCounter.svelte';
+	import SenderLink from '$lib/components/SenderLink.svelte';
+	import { newLife, senderFrom } from '$lib/newFaithLife.svelte';
 	import Icon, { type IconName } from '$lib/components/Icon.svelte';
 	import PersonCard from '$lib/components/PersonCard.svelte';
 	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
@@ -34,7 +39,8 @@
 		chapterMinutes,
 		giftChoices,
 		shareMessage,
-		tonightState
+		tonightState,
+		verseForDay
 	} from '$lib/newFaith';
 	import { hreflangExact, jsonLd, pickQa } from '$lib/seo';
 
@@ -118,7 +124,21 @@
 	/** The plan's progress on this device, read once mounted (the
 	 *  prerendered page is everyone's first evening) and on every change. */
 	let mounted = $state(false);
-	onMount(() => (mounted = true));
+	onMount(() => {
+		newLife.load();
+		// A friend's link (`?from=Sarah&note=…`): keep who sent it, so the page
+		// greets them now and on every return, and a milestone card can go
+		// back to them.
+		const from = senderFrom(location.search);
+		if (from) newLife.setSender(from);
+		mounted = true;
+	});
+	const sender = $derived(mounted ? (newLife.state.sender ?? null) : null);
+	let hardOpen = $state(false);
+	const openHard = (from: string) => {
+		hardOpen = true;
+		report(`hard-day-open-${from}`);
+	};
 	const tonight = $derived(
 		mounted && data.plan
 			? tonightState(
@@ -130,6 +150,10 @@
 	);
 	const tonightMinutes = $derived(data.plan ? planMinutesPerDay(data.plan) : 0);
 	const dayOne = $derived(data.plan?.day_one?.chapter_title ?? '');
+	/** The day's verse once the plan has begun (where the page has the ten). */
+	const todayVerse = $derived(
+		tonight.kind === 'back' && c.verses ? verseForDay(HOLD_VERSES, tonight.day) : null
+	);
 	const nth = (s: string, n: number) => s.replaceAll('%n%', String(n));
 
 	/** "Three things that are true of you now": the language's own words,
@@ -208,6 +232,16 @@
 	     beside what is already true of them, then the two worries a first
 	     evening has: "do I feel right?" and "what must I know?". -->
 	<section id="tonight" class="jump-anchor" aria-labelledby="nf-title">
+		{#if sender}
+			<!-- Their friend's words, as text: the link carries them (newFaithLife). -->
+			<div class="sentby mb-4 rounded-card" role="note">
+				<span class="avatar" aria-hidden="true">{[...sender.name][0]?.toUpperCase()}</span>
+				<span class="min-w-0">
+					<span class="block font-semibold">{c.sender.banner.replace('%name%', sender.name)}</span>
+					{#if sender.note}<span class="block font-display italic">“{sender.note}”</span>{/if}
+				</span>
+			</div>
+		{/if}
 		<div class="dawn rounded-card">
 			<svg class="sun" viewBox="0 0 320 320" aria-hidden="true" focusable="false">
 				<circle cx="160" cy="190" r="74" class="sun-disc" />
@@ -252,62 +286,79 @@
 		</div>
 
 		<div class="tonight-row mt-6">
-			<div class="tonight rounded-card border border-border bg-surface">
-				{#if tonight.kind === 'back'}
-					<p class="eyebrow text-accent">{c.chapters.tonight}</p>
-					<h2 class="mt-1 font-display text-h3 font-semibold">
-						{nth(c.welcomeBack.title, tonight.day)}
-					</h2>
-					<p class="mt-2 text-body text-muted">{c.welcomeBack.body}</p>
-					{#if planHref}
+			<div class="grid min-w-0 gap-5">
+				<div class="tonight rounded-card border border-border bg-surface">
+					{#if tonight.kind === 'back'}
+						<p class="eyebrow text-accent">{c.chapters.tonight}</p>
+						<h2 class="mt-1 font-display text-h3 font-semibold">
+							{nth(c.welcomeBack.title, tonight.day)}
+						</h2>
+						<p class="mt-2 text-body text-muted">{c.welcomeBack.body}</p>
+						{#if todayVerse && c.verses}
+							<figure class="today mt-4">
+								<figcaption class="eyebrow text-gold-ink">{c.verses.today}</figcaption>
+								<blockquote class="mt-1 font-display text-body">{todayVerse.text}</blockquote>
+								<p class="mt-1 text-small text-muted">
+									{todayVerse.reference} · {c.verses.version}
+								</p>
+							</figure>
+						{/if}
+						{#if planHref}
+							<a
+								class="btn btn-primary mt-4 hover:no-underline"
+								href={planHref}
+								onclick={() => report('continue-plan')}
+							>
+								{nth(c.welcomeBack.button, tonight.day)}
+							</a>
+						{/if}
+					{:else if tonight.kind === 'done'}
+						<h2 class="font-display text-h3 font-semibold">{c.welcomeBack.doneTitle}</h2>
 						<a
 							class="btn btn-primary mt-4 hover:no-underline"
-							href={planHref}
-							onclick={() => report('continue-plan')}
+							href="#for-life"
+							onclick={() => report('plan-done-next')}
 						>
-							{nth(c.welcomeBack.button, tonight.day)}
+							{c.welcomeBack.doneButton}
 						</a>
-					{/if}
-				{:else if tonight.kind === 'done'}
-					<h2 class="font-display text-h3 font-semibold">{c.welcomeBack.doneTitle}</h2>
-					<a
-						class="btn btn-primary mt-4 hover:no-underline"
-						href="#for-life"
-						onclick={() => report('plan-done-next')}
-					>
-						{c.welcomeBack.doneButton}
-					</a>
-				{:else}
-					<p class="eyebrow text-gold-ink">
-						{c.tonight.eyebrow}{#if tonightMinutes}<span class="sep" aria-hidden="true">
-								{' · '}
-							</span>{c.tonight.minutes.replace('%m%', String(tonightMinutes))}{/if}
-					</p>
-					{#if dayOne}
-						<h2 class="mt-1 font-display text-h3 font-semibold">
-							{c.tonight.day.replace('%t%', dayOne)}
-						</h2>
-					{/if}
-					<ol class="tonight-steps mt-3">
-						{#each c.tonight.items as item, i (item)}
-							<li><span class="n" aria-hidden="true">{i + 1}</span>{item}</li>
-						{/each}
-					</ol>
-					{#if planHref}
-						<a
-							class="btn btn-primary mt-5 hover:no-underline"
-							href={planHref}
-							onclick={() => report('start-plan')}
-						>
-							{c.startPlan}
-						</a>
-					{/if}
-					{#if data.plan}
-						<p class="mt-3 text-small text-muted">
-							{c.planMeta.replace('%n%', String(data.plan.day_count))}
+					{:else}
+						<p class="eyebrow text-gold-ink">
+							{c.tonight.eyebrow}{#if tonightMinutes}<span class="sep" aria-hidden="true">
+									{' · '}
+								</span>{c.tonight.minutes.replace('%m%', String(tonightMinutes))}{/if}
 						</p>
+						{#if dayOne}
+							<h2 class="mt-1 font-display text-h3 font-semibold">
+								{c.tonight.day.replace('%t%', dayOne)}
+							</h2>
+						{/if}
+						<ol class="tonight-steps mt-3">
+							{#each c.tonight.items as item, i (item)}
+								<li><span class="n" aria-hidden="true">{i + 1}</span>{item}</li>
+							{/each}
+						</ol>
+						{#if planHref}
+							<a
+								class="btn btn-primary mt-5 hover:no-underline"
+								href={planHref}
+								onclick={() => report('start-plan')}
+							>
+								{c.startPlan}
+							</a>
+						{/if}
+						{#if data.plan}
+							<p class="mt-3 text-small text-muted">
+								{c.planMeta.replace('%n%', String(data.plan.day_count))}
+							</p>
+						{/if}
 					{/if}
-				{/if}
+				</div>
+				<NewLifeCounter
+					copy={c.newLife}
+					{lang}
+					verse={c.signoff ? { text: c.signoff.text, ref: c.signoff.ref } : undefined}
+					onaction={report}
+				/>
 			</div>
 
 			<section class="truths" aria-labelledby="nf-truths">
@@ -333,6 +384,10 @@
 						</li>
 					{/each}
 				</ul>
+				<button type="button" class="btn btn-ghost btn-sm mt-5" onclick={() => openHard('truths')}>
+					<Icon name="heart" size={15} />
+					{c.hardDay.button}
+				</button>
 			</section>
 		</div>
 
@@ -357,6 +412,15 @@
 		onjump={(id) => report(`jump-${id}`)}
 	>
 		{#snippet end()}
+			<button
+				type="button"
+				class="hard-pill me-2"
+				aria-label={c.hardDay.button}
+				title={c.hardDay.button}
+				onclick={() => openHard('bar')}
+			>
+				<Icon name="heart" size={16} />
+			</button>
 			{#if tonight.kind === 'back' && planHref}
 				<a
 					class="continue whitespace-nowrap text-small font-semibold hover:no-underline"
@@ -381,6 +445,7 @@
 				planSlug={data.plan?.slug ?? null}
 				firstBook={first?.slug ?? null}
 				hrefs={stepHrefs}
+				url={pageUrl}
 				onaction={report}
 			/>
 			{#if first}
@@ -417,6 +482,16 @@
 				</div>
 			{/if}
 		</div>
+
+		{#if data.teens}
+			<p class="mt-5 text-small">
+				{c.teens}
+				<a href={localizeHref(`/plans/${data.teens.slug}`)} onclick={() => report('teens-plan')}>
+					{data.teens.title}
+					<Arrow />
+				</a>
+			</p>
+		{/if}
 
 		{#if qTabs.length}
 			<!-- One questions area, three ways in: in order, by how it feels,
@@ -527,6 +602,15 @@
 		<section class="church mt-14 rounded-card px-6 py-8" aria-labelledby="nf-church">
 			<h2 id="nf-church" class="text-h2">{c.churchHeading}</h2>
 			<p class="mt-2 max-w-prose text-body">{c.churchBody}</p>
+			{#if data.baptism}
+				<p class="mt-3 max-w-prose text-body">
+					{c.baptism}
+					<a href={articleHref(data.baptism)} onclick={() => report('baptism')}>
+						{data.baptism.h1}
+						<Arrow />
+					</a>
+				</p>
+			{/if}
 			{#if data.church.length}
 				<ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
 					{#each data.church as a (a.slug)}
@@ -616,30 +700,7 @@
 		{/if}
 
 		{#if c.verses}
-			{@const vc = c.verses}
-			<section class="mt-14" aria-labelledby="nf-verses">
-				<h2 id="nf-verses" class="text-h2">{vc.heading}</h2>
-				<p class="mt-2 max-w-prose text-body text-muted">{vc.note}</p>
-				<ol class="verses mt-6">
-					{#each HOLD_VERSES as v (v.reference)}
-						{@const href = passageHref(v)}
-						<li class="rounded-card border border-border bg-surface p-4">
-							<blockquote class="font-display text-body">{v.text}</blockquote>
-							<p class="mt-2 text-small font-semibold">
-								{#if href}
-									<a href={localizeHref(href)} onclick={() => report('verse-open')}>
-										{v.reference}
-									</a>
-								{:else}
-									{v.reference}
-								{/if}
-								<span class="font-normal text-muted">· {vc.version}</span>
-							</p>
-							<p class="mt-1 text-small text-muted">{v.why}</p>
-						</li>
-					{/each}
-				</ol>
-			</section>
+			<HoldVerses copy={c.verses} {lang} onaction={report} />
 		{/if}
 
 		{#if data.ladder.length > 1}
@@ -741,6 +802,9 @@
 					}}
 				/>
 			</div>
+			<div class="mt-6 max-w-2xl">
+				<SenderLink copy={c.sender} {pageUrl} onaction={report} />
+			</div>
 			{#if gifts.length}
 				<div class="give mt-6 max-w-2xl rounded-card border border-border bg-surface">
 					<div class="min-w-0">
@@ -800,6 +864,16 @@
 		</section>
 	</section>
 </div>
+
+{#if hardOpen}
+	<HardDay
+		copy={c.hardDay}
+		asking={data.asking}
+		withVerses={!!c.verses}
+		onClose={() => (hardOpen = false)}
+		onaction={report}
+	/>
+{/if}
 
 {#snippet wordList()}
 	<dl class="words mt-4">
@@ -996,6 +1070,43 @@
 		border-top: 0;
 		cursor: pointer;
 	}
+	.sentby {
+		display: flex;
+		align-items: flex-start;
+		gap: 0.85rem;
+		padding: 1rem 1.25rem;
+		border: 1px solid var(--border);
+		background: color-mix(in srgb, var(--gold) 14%, var(--surface));
+	}
+	.avatar {
+		display: inline-grid;
+		flex: none;
+		place-items: center;
+		width: 2.5rem;
+		height: 2.5rem;
+		border-radius: 50%;
+		background: var(--accent);
+		color: var(--accent-contrast);
+		font-weight: 700;
+	}
+	.today blockquote {
+		margin: 0;
+	}
+	.hard-pill {
+		display: inline-grid;
+		place-items: center;
+		width: 2rem;
+		height: 2rem;
+		border-radius: 50%;
+		border: 1px solid var(--border-strong);
+		background: var(--surface);
+		color: var(--gold-ink);
+		cursor: pointer;
+	}
+	.hard-pill:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: 2px;
+	}
 	.church {
 		background: var(--accent-soft);
 		border: 1px solid var(--accent-soft-border);
@@ -1037,17 +1148,6 @@
 		border-top: 2px solid var(--gold);
 	}
 
-	.verses {
-		display: grid;
-		gap: 1rem;
-		list-style: none;
-		padding: 0;
-	}
-	@media (min-width: 768px) {
-		.verses {
-			grid-template-columns: repeat(2, minmax(0, 1fr));
-		}
-	}
 	.give {
 		display: flex;
 		flex-wrap: wrap;

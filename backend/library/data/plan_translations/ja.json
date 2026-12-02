@@ -155,5 +155,92 @@
  "week-of-prayer-for-unity": {
   "title": "キリスト者一致祈祷週間",
   "description": "アンドリュー・マーレーとともに祈る八日間。世界中のキリスト者がキリストの求められた一致のために祈る1月18日から25日の週のために、『キリストと共に祈りの学び舎で』から選びました。ともに祈るよう教えられた祈り、祈りと愛、心を合わせる祈りの力、働き手のための祈り、私たちのうちで祈られる御霊、私たちのとりなし手であり大祭司であるキリスト、そしてとりなしの務め。一日およそ十分です。"
+ },
+ "voices-of-the-early-church": {
+  "title": "初代教会の声",
+  "description": "キリスト教の最初の数世紀を、その時代の人々自身の言葉で読みます。ローマのクレメンスは、使徒たちの世代がまだ生きていたころにローマの教会から手紙を書き、アンティオキアのイグナティオスは殉教への道の途上で手紙を送り、アレクサンドリアのアタナシオスは『言の受肉』で、信仰の核心——なぜ神ご自身が人となられたのか——を説き明かします。およそ四か月にわたる、毎日の短い読書です。",
+  "note": [
+   "Ships with first-epistle-of-clement.ja (job #8132), which completes the plan's three ja sources (epistles-of-ignatius.ja and on-the-incarnation.ja already ship). Book title quoted as shipped (『言の受肉』); names follow the ja editions (クレメンス, イグナティオス, アタナシオス). AI-drafted; awaiting native review."
+  ]
+ },
+ "cheque-book-year": {
+  "title": "『信仰銀行の小切手帳』とともに歩む一年",
+  "description": "チャールズ・スポルジョンによる日ごとの約束。一年の毎日に神の約束を一つずつ、それを信仰によって受け取るための短いことばとともに読みます。どの日からでも始められます。1日目は1月1日の読み物で、その後は毎日、次の日の分を読みます。一日に1、2分です。",
+  "note": [
+   "Daily plan backed by the ja edition of cheque-book (queue job #8108; the edition's title 『信仰銀行の小切手帳』 is quoted on the card). Ships in the same PR as the book so seed_plans does not publish an English-titled card in Japanese.",
+   "「1月1日」 is the edition's own date-marker form (M月D日)."
+  ]
+ },
+ "anchored-two-months": {
+  "title": "錨をおろして——十代のための神さまとすごす2か月",
+  "description": "13歳から17歳の読者のための、神さまとすごす2か月です。『錨をおろして』の2冊——「それは本当？わたしはだれ？」と「リアルな毎日」——を、毎日一つのデボーションで読みます。信仰についての正直な問い、キリストにあるあなたはだれなのか、そして心配、スマホやネット、友だち関係、家庭、悲しみのなかでイエスさまに従うこと。毎日の終わりに、古典の一章への案内があります。",
+  "note": [
+   "Queue job #10031. Neither anchored-1 nor anchored-2 has a ja edition yet. seed_plans does NOT create the ja row until every source book has a published ja edition; the prose ships ahead (as family-devotions-pilgrims-journey did).",
+   "PROVISIONAL titles: 『錨をおろして』 (Anchored) and the two book names 「それは本当？わたしはだれ？」/「リアルな毎日」 are this card's own renderings, modelled on the shipped Rooted series title (根をはる——…神さまとすごす30日). When anchored-1/2.ja ship, align this card to their titles in the same PR. 'screens' is rendered スマホやネット. です・ます体. AI-drafted; awaiting native review."
+  ]
+ },
+ "christ-our-healer": {
+  "title": "私たちの癒やし主キリスト",
+  "description": "救い主、聖め主、癒やし主、そして来たるべき王であるキリストを学ぶ6週間です。A. B. シンプソンが四重の福音とその癒やしの務めを説き明かし、アンドリュー・マーレーが、来たるべきいのちの保証として今もからだを癒やしてくださる主についての一か月の黙想で締めくくります。",
+  "note": [
+   "Queue job #10032. Of the three sources only divine-healing.ja (『神による癒やし』) ships; the-fourfold-gospel (job #8898) and the-gospel-of-healing have no ja edition yet. seed_plans does NOT create the ja row until every source book has a published ja edition; the prose ships ahead (as family-devotions-pilgrims-journey did).",
+   "Like the English, it describes the books rather than quoting titles; 四重の福音 / 聖め主 / 癒やし主 and the name A. B. シンプソン follow the ja corpus, 癒やし follows 『神による癒やし』. If the-fourfold-gospel.ja takes a different title wording, align 四重の福音 here. です・ます体. AI-drafted; awaiting native review."
+  ]
+ },
+ "family-devotions-brave-and-faithful": {
+  "title": "家族の礼拝――勇敢で忠実な人たち",
+  "description": "5週間の、5分間の家族の礼拝です。三人の勇敢な女の人の本当のお話を、毎晩、短い章を一つずつ声に出して読みます。ナイジェリアでふたごの赤ちゃんを助けた、スコットランドの織物工場の少女メアリー・スレッサー、インドのやもめや少女たちのために家を建てたパンディタ・ラマバイ、そして戦争のときにユダヤ人の隣人たちをかくまい、ゆるすことを学んだコーリー・テン・ブームです。どの章もお祈りと、いっしょに話し合う三つの問いで終わります。",
+  "note": [
+   "Queue job #10033. None of mary-slessor-a-life-children, pandita-ramabai-a-life-children, corrie-ten-boom-a-life-children has a ja edition yet. seed_plans does NOT create the ja row until every source book has a published ja edition; the prose ships ahead (as family-devotions-pilgrims-journey did).",
+   "Describes the books rather than quoting titles, like the English, so nothing here waits on a title. Names follow the ja corpus (メアリー・スレッサー, パンディタ・ラマバイ, コーリー・テン・ブーム). Family devotions = 家族の礼拝 with the ―― dash, phrasing as in family-devotions-heroes-who-trusted-god. AI-drafted; awaiting native review."
+  ]
+ },
+ "family-devotions-boy-from-osogun": {
+  "title": "家族の礼拝――オソグンから来た少年",
+  "description": "12夜の、5分間の家族の礼拝です。奴隷として売られ、大きくなって自分の民にその言葉の聖書をとどけた、ヨルバ人の少年サミュエル・アジャイ・クラウザーといっしょに読みます。毎晩、短い章を一つ声に出して読みましょう。海の上で止められた奴隷船、お母さんにもう一度会えた日、女王さまの前でとなえたヨルバ語の主の祈り、そして、とらわれの身だったときに食べものをくれた親切な奴隷たち。どの章もお祈りと、いっしょに話し合う三つの問いで終わります。",
+  "note": [
+   "Queue job #10034. samuel-ajayi-crowther-a-life-children has no ja edition yet. seed_plans does NOT create the ja row until every source book has a published ja edition; the prose ships ahead (as family-devotions-pilgrims-journey did).",
+   "Describes the book rather than quoting its title. Names follow the ja corpus (サミュエル・アジャイ・クラウザー, オソグン, ヨルバ). Phrasing as in family-devotions-talking-with-god. AI-drafted; awaiting native review."
+  ]
+ },
+ "tell-me-the-christmas-story": {
+  "title": "クリスマスのお話を聞かせて——アドベントの読書プラン",
+  "description": "子どもたちと、いっしょに読む大人のための、聖書のお話のアドベント（待降節）カレンダーです。12月1日から25日まで、毎晩、5分間のお話を一つ読みます。神さまがエバに、アブラハムに、モーセに、ダビデに、そしてイザヤを通してくださった約束から始まり、その約束をたどって、天使のおとずれ、マリアの「はい」、クリスマス・イブのベツレヘムでのお誕生、そしてクリスマスの日の羊飼いたちまで進みます。12月1日に始めましょう。どのお話もお祈りと、いっしょに話し合う三つの問いで終わります。",
+  "note": [
+   "Queue job #10035. Sources are chapters of tell-me-the-story-1 to -4; none has a ja edition yet. seed_plans does NOT create the ja row until every source book has a published ja edition; the prose ships ahead (as family-devotions-pilgrims-journey did).",
+   "PROVISIONAL: 「お話を聞かせて」 renders the Tell Me the Story series name, which has no ja title yet; when the series ships in ja, align this card's title to it in the same PR. Bible names follow owb-ja (エバ, アブラハム, マリア, 羊飼い). 読書プラン is the ja UI's word for a plan. AI-drafted; awaiting native review."
+  ]
+ },
+ "tell-me-the-easter-story": {
+  "title": "イースターのお話を聞かせて——イースターのための読書プラン",
+  "description": "子どもたちと、いっしょに読む大人のための、29夜の聖書のお話です。毎晩、5分間のお話を一つ読みます。まず、十字架を指し示す約束から始まります。神さまが備えてくださる小羊、過越、旗ざおの上の蛇、ヨナの三日間、そして良い羊飼いです。それからイエスさまといっしょにエルサレムへ歩み、最後の晩餐、園、十字架を通って、空っぽのお墓へ、さらにイースターの週をたどって昇天まで進みます。イースターの3週間前の日曜日に始めると、聖金曜日、聖土曜日、イースターの日曜日が、ちょうどその日のお話に当たります。どのお話もお祈りと、いっしょに話し合う三つの問いで終わります。",
+  "note": [
+   "Queue job #10036. Sources are chapters of tell-me-the-story-1, -2, -3, -5, -6 and -9; none has a ja edition yet. seed_plans does NOT create the ja row until every source book has a published ja edition; the prose ships ahead (as family-devotions-pilgrims-journey did).",
+   "PROVISIONAL: 「お話を聞かせて」 renders the Tell Me the Story series name (same call as tell-me-the-christmas-story); align when the series ships in ja. Bible wording follows owb-ja (小羊を備えてくださる Gen 22:8, 過越 Exod 12:11, 旗ざおの上 Num 21:9, 良い羊飼い John 10:11). AI-drafted; awaiting native review."
+  ]
+ },
+ "deeper-life-in-christ": {
+  "title": "より深いいのち——あなたがたのうちにおられるキリスト",
+  "description": "さらなる努力ではなく、一人のお方です。より深いいのちの秘訣は、うちに生きておられるキリストご自身にあります。アンドリュー・マーレーが『イエスご自身』でイエスご自身のすばらしさから語り始め、続いて『内に住まわれる主』で内住のいのちを説き明かします。そしてハドソン・テーラーが、愛する方との結びつきと交わりの安息のうちに締めくくります。",
+  "note": [
+   "Queue job #10037. jesus-himself-2.ja (『イエスご自身』) and the-masters-indwelling.ja (『内に住まわれる主』) ship and are quoted exactly; union-and-communion has no ja edition yet. seed_plans does NOT create the ja row until every source book has a published ja edition; the prose ships ahead (as family-devotions-pilgrims-journey did).",
+   "'Christ in You' = あなたがたのうちにおられるキリスト, the owb-ja wording of Colossians 1:27. 結びつきと交わり renders Union and Communion descriptively; when union-and-communion.ja ships, align it to that edition's title. ハドソン・テーラー as on the shipped family-devotions-heroes-who-trusted-god card. です・ます体. AI-drafted; awaiting native review."
+  ]
+ },
+ "they-were-young-two-weeks": {
+  "title": "彼らは若かった——本当のお話の2週間",
+  "description": "13歳から17歳の読者のための、2週間の本当のお話です。『彼らは若かった』の2冊——「召されて」と「試されて」——を、毎日一人の生涯ずつ読みます。吹雪のなかのスポルジョン、デラウェアのリチャード・アレンから、パトリック、ペルペトゥア、ウガンダの殉教者たちまで。どのお話も、じっくり考えるための問いで終わります。",
+  "note": [
+   "Queue job #10039. Neither they-were-young-1 nor they-were-young-2 has a ja edition yet. seed_plans does NOT create the ja row until every source book has a published ja edition; the prose ships ahead (as family-devotions-pilgrims-journey did).",
+   "PROVISIONAL titles: 『彼らは若かった』 (They Were Young), 「召されて」 (Called) and 「試されて」 (Tested) are this card's own renderings; align to they-were-young-1/2.ja when they ship. Names follow the ja corpus (スポルジョン, リチャード・アレン, パトリック, ペルペトゥア, ウガンダの殉教者たち). です・ます体. AI-drafted; awaiting native review."
+  ]
+ },
+ "rooted-three-months-books-1-3": {
+  "title": "根をはる——神さまとすごす3か月（第1〜3巻）",
+  "description": "9歳から12歳の読者のための、神さまとすごす3か月です。『根をはる』の最初の3冊——「植えられて」「イエスさまに従う」「実を育てる」——を、毎日一つの短いデボーションで読みます。神さまがどんな方か、イエスさまのうれしい知らせ、飼い葉おけから空っぽのお墓までイエスさまといっしょに歩むこと、そして御霊の実を育てることを学びます。",
+  "note": [
+   "Queue job #10040. rooted-1.ja ships; rooted-2 and rooted-3 have no ja edition yet. seed_plans does NOT create the ja row until every source book has a published ja edition; the prose ships ahead (as family-devotions-pilgrims-journey did).",
+   "『根をはる』 and 神さまとすごす follow the shipped ja series title (根をはる——子どものための神さまとすごす30日), 「植えられて」 is rooted-1.ja's subtitle, and うれしい知らせ echoes its description. PROVISIONAL: 「イエスさまに従う」 (Following Jesus) and 「実を育てる」 (Growing Fruit) are this card's own renderings; align to rooted-2/3.ja when they ship. AI-drafted; awaiting native review."
+  ]
  }
 }
