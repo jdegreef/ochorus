@@ -62,6 +62,7 @@ describe('the copy files', () => {
 			// One line per truth, in TRUTHS' order.
 			expect(c!.truths.items, l).toHaveLength(TRUTHS.length);
 			expect(c!.notYet.items.length, l).toBeGreaterThanOrEqual(3);
+			expect(c!.steps.next && c!.steps.print, l).toBeTruthy();
 			// Read-aloud is switched off ($lib/listenFlag): no copy may offer it.
 			expect(JSON.stringify(c), l).not.toMatch(/listen|read aloud|audio/i);
 		}

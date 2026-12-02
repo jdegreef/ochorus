@@ -120,6 +120,8 @@ const copy: NewFaithCopy = {
 		allDone: 'Yote yamekamilika. Endelea na somo fupi moja kila siku.',
 		mark: 'Weka alama imekamilika',
 		unmark: 'Ondoa alama',
+		next: 'Inayofuata',
+		print: 'Chapisha alama ya kitabu',
 		items: {
 			plan: ['Soma Siku ya 1 ya mpango', 'Somo fupi moja la kuanzia'],
 			book: [

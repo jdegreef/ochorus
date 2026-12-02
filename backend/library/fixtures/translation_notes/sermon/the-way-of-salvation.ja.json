@@ -1,0 +1,242 @@
+{
+    "kind": "sermon",
+    "slug": "the-way-of-salvation",
+    "language": "ja",
+    "job_issue": 10009,
+    "pull_request": null,
+    "note": [
+        "Scripture authority is the Open Word Bible (OWB), Japanese, Balanced edition (CC0), bundled as library/data/bible/owb-ja-b.json.gz and read offline (owb-ja).",
+        "A `mined` row is a verbatim OWB span, or exact OWB pieces joined with '……'. Inner quotation marks follow the house nesting (「 」 / 『 』) and the preacher's italics are kept inside a quotation; the words are OWB's. `self_rendered` rows are allusions, paraphrases and bare citations, as each `why` says.",
+        "The preacher argues from the KJV's words 'power' (John 1:12), 'hath' (John 5:24, 3:36; Isaiah 53:6) and 'take' (Revelation 22:17). OWB reads 権利, 持っている / ある, and 受けなさい; the quotations keep OWB and the prose argues from OWB's word, except 'power', which stays 力 in the preacher's own sentences."
+    ],
+    "references": [
+        {
+            "reference": "Acts 16:23-40",
+            "status": "self_rendered",
+            "block_index": 0,
+            "why": "the reading's citation heading, not a quotation"
+        },
+        {
+            "reference": "Acts 16:30",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 1
+        },
+        {
+            "reference": "Acts 16:31",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 3
+        },
+        {
+            "reference": "Luke 19:10",
+            "status": "self_rendered",
+            "block_index": 4,
+            "why": "a hearer's summary of the verse in indirect speech, the preacher's paraphrase"
+        },
+        {
+            "reference": "Mark 16:16",
+            "status": "self_rendered",
+            "block_index": 4,
+            "why": "a hearer's summary of the verse in indirect speech, the preacher's paraphrase"
+        },
+        {
+            "reference": "James 2:19",
+            "status": "self_rendered",
+            "block_index": 4,
+            "why": "allusion in the preacher's own voice, no quotation marks"
+        },
+        {
+            "reference": "John 1:11-12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 6
+        },
+        {
+            "reference": "John 1:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 7
+        },
+        {
+            "reference": "Jeremiah 3:14",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 9
+        },
+        {
+            "reference": "John 3:29",
+            "status": "self_rendered",
+            "block_index": 9,
+            "why": "cited by reference only, no wording quoted"
+        },
+        {
+            "reference": "Romans 7:4",
+            "status": "self_rendered",
+            "block_index": 9,
+            "why": "cited by reference only, no wording quoted"
+        },
+        {
+            "reference": "Genesis 24:57",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 14
+        },
+        {
+            "reference": "Genesis 24:58",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 14
+        },
+        {
+            "reference": "Genesis 24:55",
+            "status": "self_rendered",
+            "block_index": 14,
+            "why": "the preacher's own paraphrase of the family's reply (\"No, she shall wait awhile\")"
+        },
+        {
+            "reference": "Genesis 24:58",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 15
+        },
+        {
+            "reference": "Romans 8:17",
+            "status": "self_rendered",
+            "block_index": 20,
+            "why": "allusion (\"joint-heirs with Christ\") in the preacher's own sentence"
+        },
+        {
+            "reference": "John 1:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 22
+        },
+        {
+            "reference": "Ruth 1:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 28
+        },
+        {
+            "reference": "Ruth 1:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 28
+        },
+        {
+            "reference": "Ruth 1:16",
+            "status": "self_rendered",
+            "block_index": 30,
+            "why": "the preacher's own condensed paraphrase (\"I will follow thee; and thy God shall be my God\")"
+        },
+        {
+            "reference": "Job 13:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 41
+        },
+        {
+            "reference": "Colossians 1:27",
+            "status": "self_rendered",
+            "block_index": 42,
+            "why": "allusion (\"Christ in us the hope of glory\") in the preacher's own sentence"
+        },
+        {
+            "reference": "John 5:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 44
+        },
+        {
+            "reference": "John 5:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 45
+        },
+        {
+            "reference": "John 5:24",
+            "status": "self_rendered",
+            "block_index": 45,
+            "why": "\"I have passed from darkness into light\" is the preacher's paraphrase; the verse itself is quoted from OWB in the same block"
+        },
+        {
+            "reference": "Revelation 22:17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 47
+        },
+        {
+            "reference": "John 3:36",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 49
+        },
+        {
+            "reference": "John 6:47",
+            "status": "self_rendered",
+            "block_index": 49,
+            "why": "cited by reference only, no wording quoted"
+        },
+        {
+            "reference": "Isaiah 53:6",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 50
+        },
+        {
+            "reference": "1 Peter 2:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 50
+        },
+        {
+            "reference": "1 Peter 1:18-19",
+            "status": "self_rendered",
+            "block_index": 53,
+            "why": "allusion recast in the preacher's own sentence (\"not with corruptible things, such as silver and gold\")"
+        },
+        {
+            "reference": "Hebrews 2:3",
+            "status": "self_rendered",
+            "block_index": 54,
+            "why": "allusion joined to Matthew 23:33 in the preacher's own question"
+        },
+        {
+            "reference": "Matthew 23:33",
+            "status": "self_rendered",
+            "block_index": 54,
+            "why": "allusion (\"the damnation of hell\") in the preacher's own question"
+        },
+        {
+            "reference": "Matthew 27:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 56
+        },
+        {
+            "reference": "Isaiah 53",
+            "status": "self_rendered",
+            "block_index": 65,
+            "why": "cited by reference only, no wording quoted"
+        },
+        {
+            "reference": "Job 13:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 73
+        },
+        {
+            "reference": "1 Timothy 1:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 75
+        },
+        {
+            "reference": "Revelation 3:20",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 76
+        }
+    ]
+}

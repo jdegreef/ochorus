@@ -122,6 +122,8 @@ const copy: NewFaithCopy = {
 		allDone: 'All done. Keep going with one short reading a day.',
 		mark: 'Mark as done',
 		unmark: 'Mark as not done',
+		next: 'Next',
+		print: 'Print a bookmark',
 		items: {
 			plan: ['Read Day 1 of the plan', 'One short reading to begin'],
 			book: ['Open Chapter 1 of your first book', 'This ticks itself when you start reading'],
@@ -174,7 +176,17 @@ const copy: NewFaithCopy = {
 	verses: {
 		heading: 'Ten verses to hold on to',
 		note: 'On a day you feel far from God, read these. They say what is true of you now, whatever you feel.',
-		version: 'OWB'
+		version: 'OWB',
+		keep: {
+			heading: 'Keep them with you',
+			note: 'Save any verse as your phone’s lock screen, and change it each week as you learn them. Or print all ten as cards for your wallet.',
+			ground: 'Lock screen colour',
+			grounds: { indigo: 'Night blue', amber: 'Amber', moss: 'Moss green', plum: 'Plum' },
+			save: 'Save as lock screen',
+			saving: 'Drawing it…',
+			saved: 'Saved',
+			print: 'Print as wallet cards'
+		}
 	},
 	dailyHeading: 'What do I do each day?',
 	dailyNote: 'Ten minutes, three small habits. They carry a new Christian a long way.',
