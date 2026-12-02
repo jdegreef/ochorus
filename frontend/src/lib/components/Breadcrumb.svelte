@@ -5,6 +5,7 @@
 	// unslashed by that helper, so nothing else changes.
 	import { localizeHref } from '$lib/href';
 	import { i18n } from '$lib/i18n.svelte';
+	import { appNav } from '$lib/appNav.svelte';
 
 	// A visible breadcrumb trail for detail pages — the on-page counterpart of
 	// the JSON-LD BreadcrumbList in the head (see seo.ts breadcrumb()), so the
@@ -13,6 +14,18 @@
 	// link. Hrefs are unlocalized app paths — localizeHref adds the locale prefix.
 	let { items }: { items: { name: string; href: string }[] } = $props();
 	const t = i18n.t;
+
+	// The trail's parent is where the installed app's Back button goes when
+	// there is no history to step back through (a shared link, a notification).
+	$effect(() => {
+		const p = items.at(-2);
+		const parent = p ? { href: localizeHref(p.href), name: p.name } : null;
+		appNav.parent = parent;
+		// Only clear what this trail set: the next page's trail may already be up.
+		return () => {
+			if (appNav.parent === parent) appNav.parent = null;
+		};
+	});
 </script>
 
 <!-- A list, so a screen reader announces "list, N items" and each crumb's
@@ -23,8 +36,8 @@
 			{#if i < items.length - 1}
 				<li class="flex items-center gap-1.5">
 					<!-- 24px tall to the finger (WCAG 2.2 target size), the line unchanged:
-					     the padding is taken back by the margin. -->
-					<a href={localizeHref(item.href)} class="-my-1 py-1 hover:text-text">
+					     the padding is taken back by the margin; touch screens get more. -->
+					<a href={localizeHref(item.href)} class="crumb -my-1 py-1 hover:text-text">
 						<bdi>{item.name}</bdi>
 					</a>
 					<!-- No flip: › is a bidi-mirrored character, drawn as ‹ in RTL already. -->
@@ -38,3 +51,18 @@
 		{/each}
 	</ol>
 </nav>
+
+<style>
+	/* A finger-sized target on touch screens, without moving the trail: an
+	   invisible hit area around each crumb (the nav buttons' pattern). */
+	@media (pointer: coarse) {
+		.crumb {
+			position: relative;
+		}
+		.crumb::after {
+			content: '';
+			position: absolute;
+			inset: -0.8rem -0.3rem;
+		}
+	}
+</style>
