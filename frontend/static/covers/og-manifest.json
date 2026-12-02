@@ -28101,6 +28101,37 @@
 				485
 			]
 		},
+		"ja/the-masters-indwelling": {
+			"ground": "b77037090b034d720510b8b8fd2c7b716b97392f01d690acd637eebe8d14abb4",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "dc21e990a3c0be21e5c8c0a03e05d1133df0e1fd2f2c28acfe819f54c58882ae",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[136, 106, 464, 135]
+				],
+				"title": [
+					[220, 263, 380, 368],
+					[59, 371, 541, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				262,
+				538
+			]
+		},
 		"ja/the-person-and-work-of-the-holy-spirit": {
 			"ground": "8d95312055e197e5eeabce22676f29dcb830227dc04bc88e697424207dfbcc36",
 			"style": "revival",
