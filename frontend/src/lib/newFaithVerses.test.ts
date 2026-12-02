@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { passageHref } from './bible';
-import { HOLD_VERSES } from './newFaithVerses';
+import { HOLD_VERSES, TRUTHS, truthVerses } from './newFaithVerses';
 import { WORDS_KEY, knownWords } from './newFaithSteps';
 
 describe('HOLD_VERSES', () => {
@@ -26,6 +26,12 @@ describe('HOLD_VERSES', () => {
 	it('link into the library’s Bible at the verse', () => {
 		const eph = HOLD_VERSES.find((v) => v.reference === 'Ephesians 2:8-9')!;
 		expect(passageHref(eph)).toMatch(/ephesians.*#v8$/);
+	});
+});
+
+describe('TRUTHS', () => {
+	it('are three of the ten, in order', () => {
+		expect(truthVerses().map((v) => v?.reference)).toEqual([...TRUTHS]);
 	});
 });
 
