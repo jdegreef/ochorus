@@ -5,388 +5,465 @@
  "job_issue": 3703,
  "pull_request": null,
  "note": [
-  "Scripture authority is the 1962 Amharic Bible (UBS; NT revised 2003). Its New Testament is on disk whole (ebible mirror gracious-tech/fetch_collection, bibles/amh_amh). The mirror carries no Old Testament, so OT quotations reuse the wording of an already-shipped Amharic work where one quotes the same verse (source_file names it) and are otherwise self_rendered in the 1962 register.",
-  "A `mined` row was re-measured against the finished text: an exact byte substring of at least 20 characters of the 1962 NT verse (or 25 of the cited corpus file) inside that block. Shorter or re-personed quotations are self_rendered, whatever the translator believed. The mirror bridges some verse ranges into one entry holding only part of their text (e.g. John 5:41-43, Revelation 4:9-11, Ephesians 3:8-10), so verses inside those ranges could not be quoted verbatim and are self_rendered."
+  "Scripture authority is the Open Word Bible (OWB), Amharic, Balanced edition (CC0), read offline from the bundled owb-am text, per the founder decision of 2026-11-18 that every Amharic work quotes OWB. Every quotation was re-quoted to it verbatim, replacing the 1962 UBS wording and the Old Testament renderings made in its register: the seventeen chapter epigraphs, the verses the retelling quotes inside its prose, and the one recited without marks (Matthew 13:23 'a hundredfold, sixty, thirty' in chapter 7).",
+  "A `mined` row is a verbatim OWB span in that block: the whole verse or range, the shortest span carrying the quoted clause, or OWB pieces joined with '…' where the English itself cuts the verse (the epigraphs of chapters 2, 3, 7, 8, 9, 10 and 16; Psalm 147:16-18 in chapter 3, where the emphasis the English puts on 'He' now sits on OWB's verbs). `self_rendered` rows (each with a `why`) are allusions, retellings of a parable or a story, and the two places where the author argues from a KJV wording OWB does not have.",
+  "Family consistency: every verse this edition shares with the full talks-to-the-farmer.am (already re-quoted to OWB) uses the same OWB span and the same calls. Proverbs 24:30-32 is OWB «በታካች ሰው እርሻ አጠገብ አለፍኩ …» and the sluggard's 'a little more sleep' is OWB Proverbs 24:33; Genesis 6:3 is OWB «መንፈሴ በሰው ውስጥ ለዘላለም አይኖርም» (OWB has 'remain in', not 'strive with'), as the full edition's chapter 6 has it; Isaiah 40:15 is OWB «ጠረፎችን እንደ ደቃቅ ዱቄት ያነሣል»; the cry from the cross is OWB Matthew 27:46 «አምላኬ፣ አምላኬ፣ ለምን ትተኸኛል?»; Matthew 13:30 is «ስንዴውን ግን በጎተራዬ አስገቡት», so the word the last chapter lingers on is «አስገቡት». Two calls stay self_rendered exactly as in the full edition: 'the principal wheat' (Isaiah 28:25, «ምርጡ ስንዴ»; the epigraph itself is OWB's 'wheat in rows') and Amos 2:13 'I am pressed under you, as a cart is pressed', where OWB reads 'I will shake the ground beneath you'. The author's own prose keeps ሰነፍ for the sluggard and ውርጭ for frost; only the quoted words follow OWB (ታካች, አመዳይ)."
  ],
  "references": [
   {
    "reference": "Proverbs 24:30-32",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 1
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Proverbs 24:32",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 1,
-   "chapter_order": 1
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 24:33",
+   "status": "mined",
+   "block_index": 5,
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Proverbs 24:30-32",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 2
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 6:13",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 12,
-   "chapter_order": 2
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Job 1:10",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 15,
-   "chapter_order": 2
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 147:16-18",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 3
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 147:16-18",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 1,
-   "chapter_order": 3
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 23:43",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 44:22",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 6,
-   "chapter_order": 3
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 12:24",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 12:25",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 12:25",
    "status": "self_rendered",
    "block_index": 4,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "why": "Jesus' saying retold in the author's own words (hold on to your life and you lose it); not a quotation"
   },
   {
    "reference": "John 12:24",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 7,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 28:24",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Amos 6:12",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Genesis 6:3",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 2,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 114:8",
    "status": "self_rendered",
    "block_index": 7,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "why": "an allusion (flint turned into a flowing spring) inside the author's sentence; not a quotation"
   },
   {
    "reference": "Luke 8:5-8",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 8:11",
    "status": "self_rendered",
    "block_index": 2,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "the parable's explanation retold in the author's own words; not a quotation"
   },
   {
    "reference": "Luke 8:12",
    "status": "self_rendered",
    "block_index": 3,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "the parable's explanation retold in the author's own words; not a quotation"
   },
   {
    "reference": "Luke 8:13",
    "status": "self_rendered",
    "block_index": 4,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "the parable's explanation retold in the author's own words; not a quotation"
   },
   {
    "reference": "Luke 8:14",
    "status": "self_rendered",
    "block_index": 5,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "the parable's explanation retold in the author's own words; not a quotation"
   },
   {
    "reference": "Matthew 13:23",
    "status": "mined",
    "block_index": 6,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 28:25",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 28:25",
    "status": "self_rendered",
-   "block_index": 0,
-   "chapter_order": 8
+   "block_index": 3,
+   "chapter_order": 8,
+   "why": "the author builds the chapter on the KJV phrase 'the principal wheat'; OWB Isaiah 28:25 sows the wheat 'in rows', so the recurring phrase stays the translator's, as in the full edition"
   },
   {
    "reference": "1 Timothy 4:8",
    "status": "mined",
    "block_index": 3,
    "chapter_order": 8,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 65:9-10",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Mark 4:28",
    "status": "mined",
    "block_index": 3,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 65:10",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 5,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 56:8",
    "status": "self_rendered",
    "block_index": 5,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "why": "an allusion (God keeps your tears in a bottle); not a quotation"
   },
   {
    "reference": "1 Corinthians 3:6-9",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 10,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 3:6",
    "status": "self_rendered",
    "block_index": 2,
-   "chapter_order": 10
+   "chapter_order": 10,
+   "why": "an allusion (the growing is God's part); no verse text in the block"
   },
   {
    "reference": "1 Corinthians 3:8",
    "status": "self_rendered",
    "block_index": 3,
-   "chapter_order": 10
+   "chapter_order": 10,
+   "why": "an allusion (planters and waterers, each rewarded for faithfulness); no verse text in the block"
   },
   {
    "reference": "Mark 4:26-27",
    "status": "self_rendered",
    "block_index": 5,
-   "chapter_order": 10
+   "chapter_order": 10,
+   "why": "an allusion to the seed growing unseen; no verse text in the block"
   },
   {
    "reference": "Mark 4:38",
    "status": "self_rendered",
    "block_index": 7,
-   "chapter_order": 10
+   "chapter_order": 10,
+   "why": "no verse text in the block; the closing application ('the growing is his') only echoes the chapter's theme"
   },
   {
    "reference": "Isaiah 53:7",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 26:53",
    "status": "self_rendered",
    "block_index": 2,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion (he could have called down legions); not a quotation"
   },
   {
    "reference": "Luke 23:34",
    "status": "mined",
    "block_index": 2,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Peter 2:23",
    "status": "self_rendered",
    "block_index": 2,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion (not one word against his enemies); not a quotation"
   },
   {
    "reference": "Acts 26:14",
    "status": "self_rendered",
    "block_index": 5,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "the old saying about kicking against the goads, alluded to in the author's words; not a quotation"
   },
   {
    "reference": "Psalm 30:5",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 8,
    "chapter_order": 11,
-   "why": "the shared wording came from a work since re-quoted to OWB; this block's text is not OWB verbatim"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 104:14",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 12
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 104:14",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 3,
-   "chapter_order": 12
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 6:26-30",
    "status": "self_rendered",
    "block_index": 3,
-   "chapter_order": 12
+   "chapter_order": 12,
+   "why": "the argument from the lesser to the greater, an allusion; not a quotation"
   },
   {
    "reference": "Isaiah 9:3",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 13
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Galatians 6:7",
    "status": "self_rendered",
    "block_index": 2,
-   "chapter_order": 13
+   "chapter_order": 13,
+   "why": "the proverb 'you reap what you sow' in the author's own words; not a quotation"
   },
   {
    "reference": "1 Samuel 1:20",
    "status": "self_rendered",
    "block_index": 4,
-   "chapter_order": 13
+   "chapter_order": 13,
+   "why": "the meaning of Samuel's name as the English glosses it ('asked of God'); not a quotation"
   },
   {
    "reference": "Ruth 2:15",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 14
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Ruth 2:15-16",
    "status": "self_rendered",
    "block_index": 2,
-   "chapter_order": 14
+   "chapter_order": 14,
+   "why": "Boaz's orders retold in the author's own words; not a quotation"
   },
   {
    "reference": "Ruth 2:14",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 7,
-   "chapter_order": 14
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Amos 2:13",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 15
+   "chapter_order": 15,
+   "why": "the author argues from the KJV 'I am pressed under you, as a cart is pressed'; OWB reads 'I will shake the ground beneath you, as a cart shakes when loaded with sheaves'; worded exactly as the full edition words it"
   },
   {
    "reference": "Isaiah 40:15",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 3,
-   "chapter_order": 15
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 22:44",
    "status": "self_rendered",
    "block_index": 5,
-   "chapter_order": 15
+   "chapter_order": 15,
+   "why": "an allusion (sweat like drops of blood); not a quotation"
   },
   {
    "reference": "Matthew 27:46",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 15,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 28:27-28",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 16
+   "chapter_order": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 28:27-28",
    "status": "self_rendered",
    "block_index": 4,
-   "chapter_order": 16
+   "chapter_order": 16,
+   "why": "Isaiah's picture retold in the author's own words; not a quotation"
   },
   {
    "reference": "Isaiah 28:28",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 7,
-   "chapter_order": 16
+   "chapter_order": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 30:5",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 7,
    "chapter_order": 16,
-   "why": "the shared wording came from a work since re-quoted to OWB; this block's text is not OWB verbatim"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 13:30",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 17
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 13:24-30",
    "status": "self_rendered",
    "block_index": 2,
-   "chapter_order": 17
+   "chapter_order": 17,
+   "why": "the parable retold in the author's own words; its two quoted lines are the Matthew 13:30 row"
+  },
+  {
+   "reference": "Matthew 13:30",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 13:30",
+   "status": "mined",
+   "block_index": 4,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 13:39",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 4,
-   "chapter_order": 17
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Thessalonians 4:18",
    "status": "mined",
    "block_index": 6,
    "chapter_order": 17,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   }
  ]
 }
