@@ -26992,6 +26992,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/cheque-book": {
+			"ground": "0b55bf5badbd685fd709bb8fdc45a7ab893eeff9d942622d4620ead905743be4",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "15bc7e86dd564f6ebbd06e5d2c1e33762a3614a9c9608d66793462a16da0cf3a",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/clothed-with-strength-and-dignity": {
 			"ground": "524e6353d318b45927eb1e23562a0352f0ba5630d1f6b0f0130cf210443a9d99",
 			"style": "originals",

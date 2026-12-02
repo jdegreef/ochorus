@@ -155,5 +155,13 @@
  "week-of-prayer-for-unity": {
   "title": "キリスト者一致祈祷週間",
   "description": "アンドリュー・マーレーとともに祈る八日間。世界中のキリスト者がキリストの求められた一致のために祈る1月18日から25日の週のために、『キリストと共に祈りの学び舎で』から選びました。ともに祈るよう教えられた祈り、祈りと愛、心を合わせる祈りの力、働き手のための祈り、私たちのうちで祈られる御霊、私たちのとりなし手であり大祭司であるキリスト、そしてとりなしの務め。一日およそ十分です。"
+ },
+ "cheque-book-year": {
+  "title": "『信仰銀行の小切手帳』とともに歩む一年",
+  "description": "チャールズ・スポルジョンによる日ごとの約束。一年の毎日に神の約束を一つずつ、それを信仰によって受け取るための短いことばとともに読みます。どの日からでも始められます。1日目は1月1日の読み物で、その後は毎日、次の日の分を読みます。一日に1、2分です。",
+  "note": [
+   "Daily plan backed by the ja edition of cheque-book (queue job #8108; the edition's title 『信仰銀行の小切手帳』 is quoted on the card). Ships in the same PR as the book so seed_plans does not publish an English-titled card in Japanese.",
+   "「1月1日」 is the edition's own date-marker form (M月D日)."
+  ]
  }
 }
