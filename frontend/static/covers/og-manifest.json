@@ -27138,6 +27138,44 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/first-epistle-of-clement": {
+			"ground": "54eb4cb3b25520e5bb8ae28642a747196c235299cba18035f204edcdd918d9ac",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "cef811bb53342b6681c1b671a428a33fbc1d443646dff1909dd44f3fb0828b98",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[166, 106, 434, 135]
+				],
+				"title": [
+					[154, 299, 446, 365],
+					[177, 365, 325, 431],
+					[325, 365, 423, 431]
+				],
+				"subtitle": [
+					[123, 470, 211, 498],
+					[211, 470, 300, 498],
+					[300, 470, 411, 498],
+					[411, 470, 478, 498]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				299,
+				501
+			]
+		},
 		"ja/gleanings-among-the-sheaves": {
 			"ground": "4aa509903db2112f8e36ec001af8ab3a42d6b8ec9bd2e4ac08f74cb41c10af35",
 			"style": "revival",
@@ -27152,6 +27190,36 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"ja/godliness": {
+			"ground": "34dcab6a7b878ee9019fdfc2f9710197831914f2a040b1c35bf4c48404124a97",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "3f21a57c6c1a774cb811802f016136f7deeca3393b9d2168e9db87744ae6689e",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[166, 106, 434, 135]
+				],
+				"title": [
+					[217, 344, 383, 454]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				288,
+				512
+			]
 		},
 		"ja/grace-abounding": {
 			"ground": "25bee3d9ac5d759fd0ac01bfda7215766bb65a5d335e289822816a53b3917d76",
@@ -28031,6 +28099,37 @@
 			"middle": [
 				315,
 				485
+			]
+		},
+		"ja/the-masters-indwelling": {
+			"ground": "b77037090b034d720510b8b8fd2c7b716b97392f01d690acd637eebe8d14abb4",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "dc21e990a3c0be21e5c8c0a03e05d1133df0e1fd2f2c28acfe819f54c58882ae",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[136, 106, 464, 135]
+				],
+				"title": [
+					[220, 263, 380, 368],
+					[59, 371, 541, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				262,
+				538
 			]
 		},
 		"ja/the-person-and-work-of-the-holy-spirit": {

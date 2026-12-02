@@ -12,6 +12,66 @@ const copy: NewFaithCopy = {
 		'Kwa hiyo anza kidogo. Soma somo fupi moja usiku huu, omba kwa maneno yako mwenyewe, kisha urudi kesho. Tutapitia wiki chache zijazo hatua moja baada ya nyingine.'
 	],
 	free: 'Kila kitu hapa ni bure, kwenye simu yoyote. Huhitaji akaunti.',
+	signoff: {
+		text: 'Nina hakika na jambo hili: aliyeanza kazi njema ndani yenu ataendelea nayo mpaka aikamilishe siku ya Kristo Yesu.',
+		ref: 'Wafilipi 1:6',
+		version: 'OWB'
+	},
+	chapters: {
+		label: 'Katika ukurasa huu',
+		tonight: 'Usiku huu',
+		week: 'Wiki hii',
+		month: 'Mwezi huu',
+		life: 'Kwa maisha yote'
+	},
+	tonight: {
+		eyebrow: 'Usiku huu',
+		minutes: 'Takriban dakika %m%',
+		day: 'Siku ya 1: %t%',
+		items: ['Soma Siku ya 1 ya mpango', 'Omba kwa maneno yako mwenyewe', 'Rudi kesho kwa Siku ya 2']
+	},
+	welcomeBack: {
+		title: 'Karibu tena. Siku ya %n% iko tayari.',
+		body: 'Endelea ulipoishia. Somo moja fupi linatosha kwa leo.',
+		button: 'Endelea na Siku ya %n%',
+		bar: 'Siku ya %n% · Endelea',
+		doneTitle: 'Umemaliza mpango. Hongera.',
+		doneButton: 'Chagua cha kusoma baadaye'
+	},
+	truths: {
+		heading: 'Mambo matatu yaliyo kweli kwako sasa',
+		note: 'Hata ujisikie vipi usiku huu, Mungu anasema hivi juu yako.',
+		items: [
+			['Umesamehewa.', '1 Yohana 1:9'],
+			['Wewe ni mtoto wa Mungu.', 'Yohana 1:12'],
+			['Una amani na Mungu.', 'Warumi 5:1']
+		]
+	},
+	feelings: {
+		heading: 'Unavyojisikia ni kawaida',
+		body: 'Huenda unajisikia furaha, au faraja, au karibu hakuna kitu. Yote haya ni ya kawaida. Imani yako inasimama juu ya kile Mungu amefanya, si juu ya unavyojisikia usiku huu.'
+	},
+	notYet: {
+		heading: 'Usihangaike na haya bado',
+		items: [
+			'Kuelewa kila sehemu ya Biblia',
+			'Kujua njia “sahihi” ya kuomba',
+			'Kurekebisha maisha yako yote wiki hii',
+			'Kuwa na jibu kwa kila anayeuliza'
+		]
+	},
+	questionTabs: {
+		label: 'Maswali',
+		order: 'Kwa mpangilio',
+		struggling: 'Inapokuwa ngumu',
+		quick: 'Majibu mafupi'
+	},
+	wordsAll: 'Tazama maneno yote kumi',
+	closeSteps: {
+		tonight: ['Usiku huu', 'Soma Siku ya 1, na uombe kwa maneno yako mwenyewe.'],
+		tomorrow: ['Kesho', 'Rudi kwa Siku ya 2. Somo moja fupi linatosha.'],
+		sunday: ['Jumapili', 'Nenda kanisani. Muulize aliyekutumia ukurasa huu anakoabudu.']
+	},
 	startPlan: 'Anza Siku ya 1 usiku huu',
 	planMeta: 'Mpya katika Imani: somo fupi moja kila siku kwa siku %n%.',
 	firstBookEyebrow: 'Kitabu chako cha kwanza',
@@ -60,6 +120,8 @@ const copy: NewFaithCopy = {
 		allDone: 'Yote yamekamilika. Endelea na somo fupi moja kila siku.',
 		mark: 'Weka alama imekamilika',
 		unmark: 'Ondoa alama',
+		next: 'Inayofuata',
+		print: 'Chapisha alama ya kitabu',
 		items: {
 			plan: ['Soma Siku ya 1 ya mpango', 'Somo fupi moja la kuanzia'],
 			book: [

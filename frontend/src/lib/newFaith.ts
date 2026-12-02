@@ -291,3 +291,21 @@ export async function loadCopy(locale: string): Promise<NewFaithCopy | null> {
 	const load = COPIES[`./newFaithCopy/${locale}.ts`];
 	return load ? load() : null;
 }
+
+/**
+ * What the hero's "Tonight" card offers, from the plan's progress on this
+ * device: the first evening's three steps before the plan has begun, the next
+ * day once it has, and what to read next once every day is done.
+ */
+export type TonightState = { kind: 'start' } | { kind: 'back'; day: number } | { kind: 'done' };
+
+export function tonightState(
+	plan: Pick<PlanSummary, 'day_count'> | null,
+	started: boolean,
+	doneDays: readonly number[]
+): TonightState {
+	if (!plan || !started) return { kind: 'start' };
+	const done = new Set(doneDays);
+	for (let d = 1; d <= plan.day_count; d++) if (!done.has(d)) return { kind: 'back', day: d };
+	return { kind: 'done' };
+}
