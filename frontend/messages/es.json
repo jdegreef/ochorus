@@ -327,6 +327,7 @@
   "plans_week": "Semana %n%",
   "plans_read_of": "%n% de %m% leídos",
   "plans_about_book": "Sobre este libro",
+  "plans_book_intro": "Introducción a este libro",
   "plans_about_min_per_day": "unos %n% minutos al día",
   "plans_finish_if_start": "terminas el %d% si empiezas hoy",
   "plans_finish_reading_daily": "terminas el %d% leyendo a diario",

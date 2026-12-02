@@ -1142,3 +1142,27 @@ class RetireDuplicateBookMigrationTests(TestCase):
         self.assertEqual(
             self._plan_on_retired("pt", (1, 2, 3, 4, 5), published=False), {"lord-teach-us-to-pray-2"}
         )
+
+
+class ChapterHeadingTests(TestCase):
+    """The day list names a Bible chapter by its first section heading."""
+
+    def test_reads_the_first_heading_wherever_the_chapter_reaches_it(self):
+        from library.serializers import chapter_heading
+
+        self.assertEqual(
+            chapter_heading("<h3>The Sermon on the Mount</h3><p>Seeing the crowds…</p>"),
+            "The Sermon on the Mount",
+        )
+        self.assertEqual(
+            chapter_heading('<p><sup class="v">1</sup>When Jesus had finished…</p><h3>John’s question</h3>'),
+            "John’s question",
+        )
+        self.assertEqual(chapter_heading("<h3>Salt &amp; light</h3>"), "Salt & light")
+
+    def test_none_without_a_plain_heading(self):
+        from library.serializers import chapter_heading
+
+        self.assertEqual(chapter_heading("<p>No heading here.</p>"), "")
+        self.assertEqual(chapter_heading("<h3>Held <em>markup</em></h3>"), "")
+        self.assertEqual(chapter_heading(""), "")

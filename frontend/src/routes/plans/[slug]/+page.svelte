@@ -2,7 +2,7 @@
 	import { scrollEdges } from '$lib/actions/scrollEdges';
 	import { onMount, untrack } from 'svelte';
 	import { page } from '$app/state';
-	import { planDayPath } from '$lib/editionHref';
+	import { chapterPath, planDayPath } from '$lib/editionHref';
 	import type { PlanDay, PlanDetail, PlanSummary } from '$lib/library-public';
 	import { planProgress } from '$lib/planProgress.svelte';
 	import {
@@ -115,6 +115,16 @@
 	/** A day's title — the API has already dropped the book's own "Day 13 — ",
 	 *  which would contradict the plan day in the circle. */
 	const dayTitle = (d: PlanDay) => d.chapter_title || `${t('plans.day')} ${d.day}`;
+	/** A day named in full: a Bible chapter with what it is about ("Matthew 5 ·
+	 *  The Sermon on the Mount"), any other day by its title alone. */
+	const dayName = (d: PlanDay) => (d.heading ? `${dayTitle(d)} · ${d.heading}` : dayTitle(d));
+	/** The book's own introduction, offered before its first chapter and never
+	 *  counted as a day: an Open Word Bible edition opens on one (its chapter
+	 *  1), which a plan skips to begin at the text. */
+	const introHref = (g: PlanGroup) =>
+		coverBySlug.get(g.bookSlug)?.author?.slug === OWB_SLUG && g.days[0]?.chapter_order === 2
+			? localizeHref(chapterPath(g.bookSlug, 1, false))
+			: '';
 	const dayRange = (g: { first: number; last: number }) =>
 		g.first === g.last
 			? `${t('plans.day')} ${g.first}`
@@ -136,6 +146,9 @@
 			}))
 		})
 	);
+	/** A description long enough to push Start off a phone's first screen. */
+	const longDesc = $derived((plan.description ?? '').length > 220);
+	let descOpen = $state(false);
 	/** The plan's own note (why it is shaped as it is), in the plan's language. */
 	const note = $derived(planNote(plan.slug, plan.language));
 	/** The questions each day of this plan ends on (journal.QUESTION_PLANS):
@@ -479,7 +492,7 @@
 								<!-- A translation, not a person: named as one, with no
 								     monogram ("OW" read as somebody's initials). -->
 								<span class="plan-writer text-body">
-									<Icon name="book" size={18} class="text-muted" />
+									<Icon name="book" size={18} class="shrink-0 text-muted" />
 									<span
 										><a href={localizeHref(OWB_PATH)} class="text-accent hover:underline">{a.name}</a><span
 											class="text-muted">{' · '}{t('plans.owbNote')}</span
@@ -499,7 +512,16 @@
 		</div>
 		<div class="plan-hero-about min-w-0">
 			{#if plan.description}
-				<p class="max-w-xl text-body text-muted" dir="auto">{plan.description}</p>
+				<!-- On a phone a long description is three lines and a "Show more",
+				     so the plan's shape and its Start are on the first screen. -->
+				<p class="plan-desc max-w-xl text-body text-muted" class:clamped={longDesc && !descOpen} dir="auto">
+					{plan.description}
+				</p>
+				{#if longDesc && !descOpen}
+					<button type="button" class="mt-1 text-small font-medium text-accent sm:hidden" onclick={() => (descOpen = true)}
+						>{t('search.showMore')}</button
+					>
+				{/if}
 			{/if}
 			{#if ribbon}
 				<div class="mt-4 max-w-xl">
@@ -568,7 +590,7 @@
 									<p class="text-small text-muted" dir="auto">
 										<!-- The separator as an expression: literal spaces at an {#if}
 										     boundary are compiler-trimmed ("Prayer·9 min"). -->
-										{daySource(nextDay)}{#if nextDay.word_count}<span class="opacity-60">{' · '}</span
+										{nextDay.heading || daySource(nextDay)}{#if nextDay.word_count}<span class="opacity-60">{' · '}</span
 											>{i18n.unit('common.min', readingMinutes(nextDay.word_count))}{/if}
 									</p>
 									{#if nextDay.key_verse}
@@ -819,6 +841,11 @@
 											>{t('plans.aboutBook')}<Icon name="chevron-right" size={14} class="ms-0.5 inline" /></a
 										>
 									{/if}
+									{#if introHref(g)}
+										<a href={introHref(g)} class="ms-4 text-small font-medium text-accent hover:underline"
+											>{t('plans.bookIntro')}<Icon name="chevron-right" size={14} class="ms-0.5 inline" /></a
+										>
+									{/if}
 									{@render weekList(g.days, hasNext)}
 								</div>
 							</details>
@@ -855,7 +882,7 @@
 								<a href={dayHref(d.day)} class="coming-row">
 									<span class="coming-date text-small font-semibold text-muted tabular-nums">{d.date}</span>
 									<span class="min-w-0 flex-1">
-										<span class="block truncate text-body text-text" dir="auto">{dayTitle(d)}</span>
+										<span class="block truncate text-body text-text" dir="auto">{dayName(d)}</span>
 										<span class="block text-small text-muted"
 											>{t('plans.day')} {d.day} · {i18n.unit('common.min', readingMinutes(d.word_count || 0))}</span
 										>
@@ -947,7 +974,7 @@
 					>
 						<span class="min-w-0 flex-1">
 							<span class="block truncate text-body text-text" class:font-semibold={isNext} dir="auto">
-								{dayTitle(d)}
+								{dayName(d)}
 							</span>
 							<!-- The book is named once, on its section — not under every day. -->
 							<span class="block text-small text-muted">
@@ -1040,6 +1067,15 @@
 		border-color: color-mix(in srgb, var(--plan-hue) 55%, var(--border));
 		background: color-mix(in srgb, var(--plan-hue) 16%, var(--surface));
 		font-weight: 600;
+	}
+	@media (max-width: 639px) {
+		.plan-desc.clamped {
+			display: -webkit-box;
+			-webkit-box-orient: vertical;
+			-webkit-line-clamp: 3;
+			line-clamp: 3;
+			overflow: hidden;
+		}
 	}
 	.plan-notes {
 		display: grid;
