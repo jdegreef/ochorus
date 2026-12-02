@@ -5,7 +5,17 @@
 	import { planDayPath } from '$lib/editionHref';
 	import type { PlanDay, PlanDetail, PlanSummary } from '$lib/library-public';
 	import { planProgress } from '$lib/planProgress.svelte';
-	import { parseIsoDay, planEndDate } from '$lib/planSchedule';
+	import {
+		READING_DAYS,
+		READING_DAY_LABELS,
+		READS_PER_WEEK,
+		parseIsoDay,
+		planDates,
+		planEndDate,
+		planRule
+	} from '$lib/planSchedule';
+	import { planSchedules } from '$lib/planSchedules.svelte';
+	import { localToday } from '$lib/streak';
 	import { togetherFromQuery } from '$lib/planTogether';
 	import { planTogether } from '$lib/planTogether.svelte';
 	import { contentLang, planMinutesPerDay, planTimeLeft, readingMinutes, readingTime } from '$lib/reading';
@@ -176,17 +186,13 @@
 	 *  a prerendered date would be stale by the next morning. */
 	let today = $state<Date | null>(null);
 	onMount(() => (today = new Date()));
-	/** The date `n` days from today (call only once `today` is set). */
-	const dayFrom = (n: number) => {
-		const d = new Date(today!);
-		d.setDate(d.getDate() + n);
-		return d;
-	};
 	// Built once per language, not on every progress change.
 	const dateFmt = $derived({
 		monthDay: new Intl.DateTimeFormat(getLang(), { month: 'long', day: 'numeric' }),
 		monthDayYear: new Intl.DateTimeFormat(getLang(), { month: 'long', day: 'numeric', year: 'numeric' }),
 		weekday: new Intl.DateTimeFormat(getLang(), { weekday: 'short' }),
+		row: new Intl.DateTimeFormat(getLang(), { weekday: 'short', month: 'short', day: 'numeric' }),
+		short: new Intl.DateTimeFormat(getLang(), { month: 'short', day: 'numeric' }),
 		day: new Intl.DateTimeFormat(getLang(), { day: 'numeric' })
 	});
 	/** A "read together" group, by its link or joined on this device: its dates
@@ -202,7 +208,24 @@
 		const end = planEndDate(plan.day_count, parseIsoDay(group.start)!, group.rule);
 		return (end.getFullYear() === today.getFullYear() ? dateFmt.monthDay : dateFmt.monthDayYear).format(end);
 	});
-	const finishDate = $derived(today ? dateFmt.monthDay.format(dayFrom(daysLeft - 1)) : '');
+	/** The days the plan is read on: the group's, the reader's own choice (a
+	 *  device preference, so only once mounted), else the pace the plan was
+	 *  written for — which is what the prerender lays the weeks out by. */
+	const prefs = $derived(mounted ? planSchedules.get(plan.slug) : {});
+	const rule = $derived(planRule(plan.slug, prefs.rule, group));
+	/** Every reading still ahead on its date (planDates: the calendar's own). */
+	const schedule = $derived(
+		today ? planDates(plan.days, { today, started, done: doneSet, rule, start: prefs.start, group }) : []
+	);
+	const dateOf = $derived(new Map(schedule.map((s) => [s.item.day, s.date])));
+	/** Dates are shown in the list once they are the reader's own: a started
+	 *  plan or a group's. Before that they would only be "if you began today". */
+	const dated = $derived(started || !!group);
+	const withYear = (d: Date) =>
+		(d.getFullYear() === today?.getFullYear() ? dateFmt.monthDay : dateFmt.monthDayYear).format(d);
+	const finishDate = $derived(schedule.length ? withYear(schedule.at(-1)!.date) : '');
+	/** A plan not yet started counts from today unless the reader picked a later start. */
+	const startsToday = $derived(!schedule.length || localToday(schedule[0].date) === localToday(today ?? new Date()));
 	/** One read count for a run of days — a book section, a week, a rail segment. */
 	const readIn = (days: PlanDay[]) => days.filter((d) => doneSet.has(d.day)).length;
 	const perDay = $derived(planMinutesPerDay(plan));
@@ -220,7 +243,15 @@
 			groupEnd
 				? t('plans.finishOnDate').replace('%d%', () => groupEnd)
 				: next !== null && finishDate
-					? t(started ? 'plans.finishReadingDaily' : 'plans.finishIfStart').replace('%d%', () => finishDate)
+					? t(
+							started
+								? rule === 'daily'
+									? 'plans.finishReadingDaily'
+									: 'plans.finishOnDate'
+								: startsToday
+									? 'plans.finishIfStart'
+									: 'plans.finishOnDate'
+						).replace('%d%', () => finishDate)
 					: ''
 		]
 			.filter(Boolean)
@@ -287,7 +318,7 @@
 		for (let i = plan.days.findIndex((d) => d.day > next); i >= 0 && i < plan.days.length; i++) {
 			const d = plan.days[i];
 			if (doneSet.has(d.day)) continue;
-			const on: Date | null = today ? dayFrom(out.length + 1) : null;
+			const on: Date | null = dateOf.get(d.day) ?? null;
 			// "Sat 3": weekday then day, whatever order a combined format picks.
 			out.push({ ...d, date: on ? `${dateFmt.weekday.format(on)} ${dateFmt.day.format(on)}` : '' });
 			if (out.length === 3) break;
@@ -409,6 +440,22 @@
 				<p class="max-w-xl text-body text-muted" dir="auto">{plan.description}</p>
 			{/if}
 			<p class="mt-3 text-small font-medium text-text">{factsLine}</p>
+			<!-- The pace, where the finish date it sets is said (the calendar has
+			     the same control): a plan written for five days a week opens on
+			     that. A group reads on its own days, so it has no choice to make.
+			     The reader's own, so only once mounted. -->
+			{#if today && next !== null && !group}
+				<div class="seg mt-2 w-fit" role="group" aria-label={t('plans.readOn')}>
+					{#each READING_DAYS as r (r)}
+						<button
+							type="button"
+							class:active={rule === r}
+							aria-pressed={rule === r}
+							onclick={() => planSchedules.set(plan.slug, { rule: r })}>{t(READING_DAY_LABELS[r])}</button
+						>
+					{/each}
+				</div>
+			{/if}
 		</div>
 
 		<div class="plan-hero-start min-w-0">
@@ -686,17 +733,23 @@
 	<!-- A run of days, in weeks when it is longer than one. The week holding the
 	     next reading opens; in a run that doesn't hold it, the first week does. -->
 	{#snippet weekList(days: PlanDay[], hasNext: boolean)}
-		{@const weeks = weeksOf(days)}
+		{@const weeks = weeksOf(days, READS_PER_WEEK[rule])}
 		{#if weeks.length > 1}
-			{#each weeks as w, wi (w[0].day)}
+			{#each weeks as week, wi (week.days[0].day)}
+				{@const w = week.days}
 				{@const last = w[w.length - 1]}
+				{@const from = dated ? dateOf.get(w[0].day) : undefined}
+				{@const to = dated ? dateOf.get(last.day) : undefined}
 				<details class="plan-week" open={hasNext ? openAt! >= w[0].day && openAt! <= last.day : wi === 0}>
 					<summary class="plan-week-head">
-						<span class="font-semibold text-text">{t('plans.week').replace('%n%', String(wi + 1))}</span>
+						<span class="font-semibold text-text">{t('plans.week').replace('%n%', String(week.number))}</span>
 						<span class="min-w-0 flex-1 truncate text-muted">
-							{dayRange({ first: w[0].day, last: last.day })}<span class="hidden sm:inline"
-								>{' · '}{dayTitle(w[0])} – {dayTitle(last)}</span
-							>
+							<!-- The week's dates once they are the reader's own (and still
+							     ahead); its day numbers otherwise. -->
+							{#if from && to}{dateFmt.short.format(from)} – {dateFmt.short.format(to)}{:else}{dayRange({
+									first: w[0].day,
+									last: last.day
+								})}{/if}<span class="hidden sm:inline">{' · '}{dayTitle(w[0])} – {dayTitle(last)}</span>
 						</span>
 						{#if started}
 							<span class="sr-only"
@@ -724,6 +777,7 @@
 				{@const done = doneSet.has(d.day)}
 				{@const isNext = d.day === next}
 				{@const markLabel = t('plans.markDayDoneNum').replace('%n%', String(d.day))}
+				{@const on = dated && !done ? dateOf.get(d.day) : undefined}
 				<li
 					class="flex items-center gap-4 py-3 transition-opacity hover:opacity-100"
 					class:opacity-55={done && !isNext}
@@ -760,7 +814,10 @@
 							<span class="block text-small text-muted">
 								{#if d.article_slug}{t('search.typeArticle')}<span class="sep">{' · '}</span>{/if}{#if d.key_verse}<span
 										class="sm:hidden">{d.key_verse}<span class="sep">{' · '}</span></span
-									>{/if}{i18n.unit('common.min', readingMinutes(d.word_count || 0))}
+									>{/if}{#if on}{dateFmt.row.format(on)}<span class="sep">{' · '}</span>{/if}{i18n.unit(
+									'common.min',
+									readingMinutes(d.word_count || 0)
+								)}
 							</span>
 						</span>
 						{#if d.key_verse}
