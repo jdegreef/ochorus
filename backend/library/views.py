@@ -3228,6 +3228,10 @@ class ScriptureView(APIView):
                     {"detail": "Not in this Bible's text.", "omitted": True, "reference": omitted},
                     status=404,
                 )
+            # Named in the log so a 404 here can be traced to the text that
+            # cites it (the 1 Dec 404s were "II. Cor." references) instead of
+            # reading as a missing endpoint.
+            logger.info("scripture: unreadable reference %r", ref[:120])
             return Response({"detail": "No such reference."}, status=404)
         return Response({**data, "bible_chapter": _bible_reader_chapter(ref[:120])})
 

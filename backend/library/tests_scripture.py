@@ -68,6 +68,29 @@ class ScriptureTests(TestCase):
             self.assertEqual(res.status_code, 200, short)
             self.assertEqual(res.data["reference"], full)
 
+    def test_lookup_reads_a_roman_book_prefix_with_a_period(self):
+        # Victorian prose cites "I. John iv. 17". pythonbible dropped the "I."
+        # and answered with the Gospel (John 4:17); "III. John 2" opened the
+        # whole of John 2, and "II. Cor." found nothing at all (a 404).
+        for old, full in [
+            ("I. John iv. 17", "1 John 4:17"),
+            ("III. John 2", "3 John 2"),
+            ("II. Cor. v. 17", "2 Corinthians 5:17"),
+            ("II.Cor. ii. 14", "2 Corinthians 2:14"),
+            ("I. Sam. xv. 22", "1 Samuel 15:22"),
+            ("i. John 1:9", "1 John 1:9"),
+            ("Gen1:3", "Genesis 1:3"),
+        ]:
+            res = self.client.get(f"/api/library/scripture/?ref={old}")
+            self.assertEqual(res.status_code, 200, old)
+            self.assertEqual(res.data["reference"], full, old)
+
+    def test_annotate_keeps_a_roman_book_prefix_in_the_reference(self):
+        from library.scripture import annotate_references
+
+        out = annotate_references("<p>As He is (I. Peter v. 7).</p>")
+        self.assertIn('data-ref="I. Peter v. 7"', out)
+
     def test_a_verse_no_bundled_bible_prints_is_flagged_omitted(self):
         res = self.client.get("/api/library/scripture/?ref=Matthew 17:21")
         self.assertEqual(res.status_code, 404)
