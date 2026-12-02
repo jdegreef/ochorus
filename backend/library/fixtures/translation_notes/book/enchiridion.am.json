@@ -5,8 +5,11 @@
  "job_issue": 3760,
  "pull_request": null,
  "note": [
-  "Scripture authority is the 1962 Amharic Bible (UBS; NT revised 2003). Its New Testament is on disk whole (ebible mirror gracious-tech/fetch_collection, bibles/amh_amh). The mirror carries no Old Testament, so OT quotations reuse the wording of an already-shipped Amharic work where one quotes the same verse (source_file names it) and are otherwise self_rendered in the 1962 register.",
-  "A `mined` row was re-measured against the finished text: an exact byte substring of at least 20 characters of the 1962 NT verse (or 25 of the cited corpus file) inside that block. Shorter or re-personed quotations are self_rendered, whatever the translator believed. The mirror bridges some verse ranges into one entry holding only part of their text (e.g. John 5:41-43, Revelation 4:9-11, Ephesians 3:8-10), so verses inside those ranges could not be quoted verbatim and are self_rendered."
+  "Scripture authority is the Open Word Bible (OWB), Amharic, Balanced edition (CC0), quoted verbatim from the bundled owb-am text (backend/library/data/bible/owb-am-b.json.gz), per the founder decision of 2026-11-18 that every Amharic work quotes OWB. It replaces the 1962 Amharic Bible (UBS) wording and the self-rendered Old Testament wording this edition first shipped with.",
+  "2026-12 re-quote: a partial quotation is the shortest OWB span that carries Augustine's clause; where he drops words the OWB pieces are joined with '…'; a range is the OWB verses joined by a space; speech nested inside a verse is written ‹…›.",
+  "Augustine quotes an Old Latin Bible. Where OWB's wording serves his point the quotation is OWB. Where his argument rests on the Old Latin's own wording, the translator's rendering stands, self_rendered with the reason in `why`: Job 28:28 (pietas), Proverbs 16:1, Psalms 23:6 / 59:10 (mercy 'prevents' and 'follows'), Psalm 51:5 (plural sins), Psalm 54:1 and John 5:29 (the word 'judgment'), Psalm 77:9 ('in His anger'), Psalm 101:1, Psalm 111:2, Numbers 21:7 (singular 'serpent'), Zechariah 1:9 ('in me'), Isaiah 5:7 and Genesis 18:20 ('a cry'), Luke 1:28 / 1:30 ('grace'), Luke 11:41 ('alms'), Romans 1:3 ('was made'), Romans 3:20 ('flesh'), Matthew 12:33 ('make'), Philippians 4:7 ('all understanding'). Wisdom of Solomon and Sirach are outside OWB.",
+  "Rows that are mined for part of a quotation and keep the translator's wording for the rest: Psalm 43:1 ('Judge me, O God' is OWB; 'distinguish my cause' is the Old Latin Augustine argues from), Luke 11:42 (the woe and the tithe are OWB; 'judgment and the love of God' and 'these ought ye to have done' follow his exposition phrase by phrase), 1 Corinthians 6:7 ('why not rather be wronged' is OWB; 'utterly a fault' is the word his argument needs), Romans 9:16 and 9:11 (his own hypothetical inversions are built from OWB's words). Matthew 5:44 keeps the clause OWB's critical text lacks.",
+  "Recurring wordings: the Lord's Prayer is OWB Matthew 6:9-13 («ላንተ ያለብንን ዕዳ ይቅር በለን», «እኛ ደግሞ ዕዳ ያለባቸውን ይቅር እንዳልን», «ወደ ፈተና አታምጣን፤ ከክፉው ግን አድነን»); 1 Timothy 2:4 is «ሰዎች ሁሉ እንዲድኑ … ይፈልጋል»; Romans 9:16 is «ይህ ሰው በሚፈልገው ወይም በሚደክመው ላይ የተመሠረተ አይደለም፤ ምሕረት በሚያደርገው በእግዚአብሔር ላይ እንጂ», with one bridging gloss (ካልደከመ፥ ማለትም ካልሮጠ) where Augustine argues from 'runneth'."
  ],
  "references": [
   {
@@ -14,1487 +17,1841 @@
    "status": "mined",
    "block_index": 1,
    "chapter_order": 1,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "Wisdom of Solomon 6:24",
-   "status": "self_rendered",
-   "block_index": 1,
-   "chapter_order": 1
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 16:19",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 1,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Wisdom of Solomon 6:24",
+   "status": "self_rendered",
+   "block_index": 1,
+   "chapter_order": 1,
+   "why": "Wisdom of Solomon: deuterocanonical, outside OWB; translator's wording"
+  },
+  {
+   "reference": "Sirach 1:1",
+   "status": "self_rendered",
+   "block_index": 1,
+   "chapter_order": 1,
+   "why": "Sirach: deuterocanonical, outside OWB; translator's wording"
   },
   {
    "reference": "Job 28:28",
    "status": "self_rendered",
    "block_index": 3,
-   "chapter_order": 1
-  },
-  {
-   "reference": "Galatians 5:6",
-   "status": "self_rendered",
-   "block_index": 9,
-   "chapter_order": 1
+   "chapter_order": 1,
+   "why": "Augustine quotes the Old Latin ('pietas est sapientia') and goes on to expound the word pietas; OWB's 'the fear of the Lord' cannot carry the gloss"
   },
   {
    "reference": "1 Corinthians 3:11",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 1,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Galatians 5:6",
+   "status": "self_rendered",
+   "block_index": 9,
+   "chapter_order": 1,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Joel 2:32",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 13,
-   "chapter_order": 1
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 10:14",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 1,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 11:1",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 15,
-   "chapter_order": 1
-  },
-  {
-   "reference": "John 20:29",
-   "status": "self_rendered",
-   "block_index": 15,
-   "chapter_order": 1
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 8:24-25",
    "status": "mined",
    "block_index": 15,
    "chapter_order": 1,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 2:19",
    "status": "mined",
    "block_index": 15,
    "chapter_order": 1,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Galatians 5:6",
+   "status": "mined",
+   "block_index": 15,
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 20:29",
    "status": "self_rendered",
    "block_index": 15,
-   "chapter_order": 1
+   "chapter_order": 1,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Isaiah 5:20",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 9,
-   "chapter_order": 2
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 6:45",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 2,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 7:18",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 12,
-   "chapter_order": 2
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 7:18",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 2,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 12:33",
-   "status": "mined",
+   "status": "self_rendered",
    "block_index": 13,
    "chapter_order": 2,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "why": "Augustine argues from 'make the tree good' (facite): his hearers are the soil that can grow either tree; OWB reads 'count the tree good'"
   },
   {
    "reference": "Matthew 5:37",
-   "status": "mined",
+   "status": "self_rendered",
    "block_index": 17,
    "chapter_order": 2,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "why": "the bare formula 'Yea, yea; Nay, nay' used as Augustine's own phrase for assent, not the verse as worded"
   },
   {
    "reference": "Isaiah 5:20",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 21,
-   "chapter_order": 2
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Acts 12:9",
+   "reference": "Romans 1:17",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 2,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Acts 12:9",
+   "status": "self_rendered",
+   "block_index": 23,
+   "chapter_order": 2,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Galatians 5:6",
    "status": "self_rendered",
    "block_index": 25,
-   "chapter_order": 2
+   "chapter_order": 2,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Matthew 5:37",
    "status": "mined",
    "block_index": 27,
    "chapter_order": 2,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 6:12",
+   "status": "mined",
+   "block_index": 27,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 8:17",
    "status": "self_rendered",
    "block_index": 27,
-   "chapter_order": 2
-  },
-  {
-   "reference": "Matthew 6:12",
-   "status": "self_rendered",
-   "block_index": 27,
-   "chapter_order": 2
+   "chapter_order": 2,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Romans 5:12",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Galatians 4:26",
    "status": "self_rendered",
    "block_index": 11,
-   "chapter_order": 3
+   "chapter_order": 3,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Romans 4:17",
    "status": "self_rendered",
    "block_index": 11,
-   "chapter_order": 3
+   "chapter_order": 3,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Wisdom of Solomon 11:20",
    "status": "self_rendered",
    "block_index": 11,
-   "chapter_order": 3
-  },
-  {
-   "reference": "2 Peter 2:19",
-   "status": "mined",
-   "block_index": 13,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "Romans 7:14",
-   "status": "self_rendered",
-   "block_index": 13,
-   "chapter_order": 3
+   "why": "Wisdom of Solomon: deuterocanonical, outside OWB; translator's wording"
   },
   {
    "reference": "John 8:36",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Peter 2:19",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Ephesians 2:8",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 7:14",
    "status": "self_rendered",
    "block_index": 13,
-   "chapter_order": 3
+   "chapter_order": 3,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "1 Corinthians 7:25",
    "status": "mined",
    "block_index": 15,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Ephesians 2:8-9",
    "status": "mined",
    "block_index": 15,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Ephesians 2:10",
    "status": "mined",
    "block_index": 15,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 51:10",
+   "status": "mined",
+   "block_index": 15,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Corinthians 5:17",
    "status": "self_rendered",
    "block_index": 15,
-   "chapter_order": 3
-  },
-  {
-   "reference": "Psalm 51:10",
-   "status": "self_rendered",
-   "block_index": 15,
-   "chapter_order": 3
+   "chapter_order": 3,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Philippians 2:13",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 9:16",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Philippians 3:14",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Proverbs 16:1",
    "status": "self_rendered",
    "block_index": 17,
-   "chapter_order": 3
+   "chapter_order": 3,
+   "why": "Augustine quotes the Old Latin / Septuagint 'the preparation of the heart is from the Lord' and argues from it; OWB's verse says something else"
   },
   {
    "reference": "Psalm 59:10",
    "status": "self_rendered",
    "block_index": 17,
-   "chapter_order": 3
+   "chapter_order": 3,
+   "why": "Augustine's teaching on mercy that goes before and mercy that follows rests on the Old Latin verbs 'shall prevent me' / 'shall follow me'; OWB words the verse differently"
   },
   {
    "reference": "Psalm 23:6",
    "status": "self_rendered",
    "block_index": 17,
-   "chapter_order": 3
+   "chapter_order": 3,
+   "why": "Augustine's teaching on mercy that goes before and mercy that follows rests on the Old Latin verbs 'shall prevent me' / 'shall follow me'; OWB words the verse differently"
   },
   {
    "reference": "Psalm 90:9",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 1,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Job 14:1",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 1,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 3:36",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Ephesians 2:3",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 5:10",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 8:14",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 1:14",
+   "status": "mined",
+   "block_index": 3,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 3:20",
    "status": "self_rendered",
    "block_index": 3,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "why": "cited for the word 'flesh' standing for 'man'; OWB reads 'no one'"
   },
   {
    "reference": "John 1:1",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 5,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Philippians 2:6",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Philippians 2:7",
    "status": "self_rendered",
    "block_index": 5,
-   "chapter_order": 4
-  },
-  {
-   "reference": "Luke 1:28",
-   "status": "mined",
-   "block_index": 7,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "Luke 1:30",
-   "status": "mined",
-   "block_index": 7,
-   "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "John 1:14",
    "status": "mined",
    "block_index": 7,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Luke 1:34",
+   "reference": "Luke 1:28",
    "status": "self_rendered",
-   "block_index": 9,
-   "chapter_order": 4
+   "block_index": 7,
+   "chapter_order": 4,
+   "why": "Augustine argues from Mary 'full of grace' who 'found grace' (gratia) and sets it beside Christ 'full of grace' in John 1:14; OWB reads 'favour'"
+  },
+  {
+   "reference": "Luke 1:30",
+   "status": "self_rendered",
+   "block_index": 7,
+   "chapter_order": 4,
+   "why": "Augustine argues from Mary 'full of grace' who 'found grace' (gratia) and sets it beside Christ 'full of grace' in John 1:14; OWB reads 'favour'"
   },
   {
    "reference": "Luke 1:35",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 1:20",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Luke 1:34",
+   "status": "self_rendered",
+   "block_index": 9,
+   "chapter_order": 4,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "John 1:3",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 11,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 1:3",
    "status": "self_rendered",
    "block_index": 11,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "why": "Augustine argues from 'was made (factus) of the seed of David'; OWB reads 'was born'"
   },
   {
    "reference": "John 3:5",
    "status": "self_rendered",
    "block_index": 13,
-   "chapter_order": 4
-  },
-  {
-   "reference": "Romans 8:3",
-   "status": "self_rendered",
-   "block_index": 17,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "2 Corinthians 5:20",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Corinthians 5:21",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 8:3",
+   "status": "self_rendered",
+   "block_index": 17,
+   "chapter_order": 4,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Romans 6:10",
    "status": "self_rendered",
    "block_index": 17,
-   "chapter_order": 4
-  },
-  {
-   "reference": "Numbers 21:7",
-   "status": "self_rendered",
-   "block_index": 5,
-   "chapter_order": 5
+   "chapter_order": 4,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Matthew 2:20",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 32:31",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 5,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 32:4",
+   "status": "mined",
+   "block_index": 5,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Numbers 21:7",
    "status": "self_rendered",
    "block_index": 5,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "why": "cited as an example of the singular 'the serpent' standing for many; OWB has the plural"
   },
   {
    "reference": "Romans 5:12",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 7,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 20:5",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 9,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 18:2",
+   "status": "mined",
+   "block_index": 9,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 3:3",
    "status": "self_rendered",
    "block_index": 9,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Psalm 51:5",
    "status": "self_rendered",
    "block_index": 9,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "why": "Augustine argues from the Old Latin plurals 'in iniquities … in sins'; OWB has the singular"
   },
   {
    "reference": "Exodus 20:5",
    "status": "self_rendered",
    "block_index": 11,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "1 Timothy 2:5",
    "status": "self_rendered",
    "block_index": 13,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
-   "reference": "Matthew 3:3",
-   "status": "self_rendered",
+   "reference": "Psalm 2:7",
+   "status": "mined",
    "block_index": 15,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Mark 1:3",
+   "status": "mined",
+   "block_index": 15,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 1:29",
    "status": "self_rendered",
    "block_index": 15,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Romans 5:16",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 5:18",
    "status": "mined",
    "block_index": 19,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 6:1",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 5:20",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 21,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 6:2",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 6:3",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 6:4-11",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 6:11",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Galatians 5:24",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 6:4",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Colossians 3:1-3",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Colossians 3:4",
    "status": "mined",
    "block_index": 25,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 43:1",
+   "status": "mined",
+   "block_index": 27,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 5:29",
    "status": "self_rendered",
    "block_index": 27,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "why": "cited for the word 'judgment' used in a bad sense; OWB reads 'condemnation'"
   },
   {
    "reference": "Psalm 54:1",
    "status": "self_rendered",
    "block_index": 27,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "why": "cited for the word 'judge' used in a good sense; OWB reads 'plead my cause'"
   },
   {
-   "reference": "Psalm 43:1",
-   "status": "self_rendered",
-   "block_index": 27,
-   "chapter_order": 5
-  },
-  {
-   "reference": "Galatians 4:26",
-   "status": "self_rendered",
-   "block_index": 1,
-   "chapter_order": 6
+   "reference": "1 Corinthians 3:16",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 6:19",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 1,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 6:15",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 3:16",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Colossians 1:18",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 2:19",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Galatians 4:26",
+   "status": "self_rendered",
+   "block_index": 1,
+   "chapter_order": 6,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "2 Peter 2:4",
    "status": "mined",
    "block_index": 3,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 1:13",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 5,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 148:2",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 5,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Colossians 1:16",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 5,
-   "chapter_order": 6
-  },
-  {
-   "reference": "Zechariah 1:9",
-   "status": "self_rendered",
-   "block_index": 7,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 1:20",
    "status": "mined",
    "block_index": 7,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zechariah 1:9",
+   "status": "self_rendered",
+   "block_index": 7,
+   "chapter_order": 6,
+   "why": "Augustine argues from 'the angel that spake in me', not 'with me'; OWB reads 'with me'"
   },
   {
    "reference": "2 Corinthians 11:14",
-   "status": "mined",
+   "status": "self_rendered",
    "block_index": 9,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
-   "reference": "Romans 8:31",
+   "reference": "Romans 8:31-32",
    "status": "mined",
    "block_index": 11,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "Romans 8:32",
-   "status": "mined",
-   "block_index": 11,
-   "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Ephesians 1:10",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Colossians 1:19-20",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 13,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Philippians 4:7",
-   "status": "mined",
+   "status": "self_rendered",
    "block_index": 15,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "why": "Augustine argues that 'all understanding' takes in the angels' understanding too; OWB reads 'all our understanding'"
   },
   {
    "reference": "Matthew 18:10",
    "status": "self_rendered",
    "block_index": 15,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Luke 20:36",
    "status": "self_rendered",
    "block_index": 15,
-   "chapter_order": 6
-  },
-  {
-   "reference": "Luke 15:24",
-   "status": "self_rendered",
-   "block_index": 17,
-   "chapter_order": 6
-  },
-  {
-   "reference": "Romans 7:24",
-   "status": "self_rendered",
-   "block_index": 17,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Romans 8:14",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "Wisdom of Solomon 9:15",
-   "status": "self_rendered",
-   "block_index": 17,
-   "chapter_order": 6
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 John 1:8",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Luke 15:24",
+   "status": "self_rendered",
+   "block_index": 17,
+   "chapter_order": 6,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
+  },
+  {
+   "reference": "Romans 7:24",
+   "status": "self_rendered",
+   "block_index": 17,
+   "chapter_order": 6,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
+  },
+  {
+   "reference": "Wisdom of Solomon 9:15",
+   "status": "self_rendered",
+   "block_index": 17,
+   "chapter_order": 6,
+   "why": "Wisdom of Solomon: deuterocanonical, outside OWB; translator's wording"
+  },
+  {
+   "reference": "Psalm 38:9",
+   "status": "mined",
+   "block_index": 19,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 51:17",
    "status": "self_rendered",
    "block_index": 19,
-   "chapter_order": 6
-  },
-  {
-   "reference": "Psalm 38:9",
-   "status": "self_rendered",
-   "block_index": 19,
-   "chapter_order": 6
-  },
-  {
-   "reference": "Sirach 40:1",
-   "status": "self_rendered",
-   "block_index": 21,
-   "chapter_order": 6
-  },
-  {
-   "reference": "Acts 10:42",
-   "status": "self_rendered",
-   "block_index": 21,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "1 Corinthians 11:31-32",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Sirach 40:1",
+   "status": "self_rendered",
+   "block_index": 21,
+   "chapter_order": 6,
+   "why": "Sirach: deuterocanonical, outside OWB; translator's wording"
+  },
+  {
+   "reference": "Acts 10:42",
+   "status": "self_rendered",
+   "block_index": 21,
+   "chapter_order": 6,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Galatians 5:6",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "James 2:17",
-   "status": "self_rendered",
-   "block_index": 1,
-   "chapter_order": 7
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 2:14",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 3:15",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 6:9-10",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "1 Corinthians 3:12",
+   "reference": "James 2:17",
    "status": "self_rendered",
-   "block_index": 3,
-   "chapter_order": 7
+   "block_index": 1,
+   "chapter_order": 7,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "1 Corinthians 3:13-15",
    "status": "mined",
    "block_index": 3,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 7:32",
+   "status": "mined",
+   "block_index": 3,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 7:33",
+   "status": "mined",
+   "block_index": 3,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 3:15",
+   "status": "mined",
+   "block_index": 3,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 3:12",
+   "status": "self_rendered",
+   "block_index": 3,
+   "chapter_order": 7,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Sirach 27:5",
    "status": "self_rendered",
    "block_index": 3,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "Sirach: deuterocanonical, outside OWB; translator's wording"
+  },
+  {
+   "reference": "Matthew 25:34",
+   "status": "mined",
+   "block_index": 5,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 25:41",
+   "status": "mined",
+   "block_index": 5,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 6:10",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 6:9",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 6:12",
+   "status": "mined",
+   "block_index": 9,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Luke 11:41",
+   "status": "self_rendered",
+   "block_index": 11,
+   "chapter_order": 7,
+   "why": "Augustine's exposition turns on the word 'alms' (date eleemosynam), which he extends to mercy shown first to one's own soul; OWB reads 'give what is inside to the poor'"
+  },
+  {
+   "reference": "Matthew 6:12",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 5:44",
    "status": "self_rendered",
    "block_index": 13,
-   "chapter_order": 7
-  },
-  {
-   "reference": "John 14:6",
-   "status": "self_rendered",
-   "block_index": 15,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "OWB follows the critical text and lacks 'do good to them that hate you'; OWB's Matthew 5:44 words stand on either side and the missing clause is given in the words of OWB Luke 6:27"
   },
   {
    "reference": "Matthew 6:14-15",
    "status": "mined",
    "block_index": 15,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Luke 11:37-41",
+   "reference": "John 14:6",
+   "status": "self_rendered",
+   "block_index": 15,
+   "chapter_order": 7,
+   "why": "the compressed 'I am the truth' in Augustine's own sentence, not the verse as worded"
+  },
+  {
+   "reference": "Luke 11:37-40",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Acts 15:9",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 17,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Titus 1:15",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Luke 11:41",
+   "status": "self_rendered",
+   "block_index": 17,
+   "chapter_order": 7,
+   "why": "Augustine's exposition turns on the word 'alms' (date eleemosynam), which he extends to mercy shown first to one's own soul; OWB reads 'give what is inside to the poor'"
   },
   {
    "reference": "Romans 5:16",
    "status": "mined",
    "block_index": 19,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 5:8",
    "status": "mined",
    "block_index": 19,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 22:39",
    "status": "mined",
    "block_index": 19,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "Luke 11:39",
-   "status": "self_rendered",
-   "block_index": 19,
-   "chapter_order": 7
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 11:42",
    "status": "mined",
    "block_index": 19,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 23:26",
    "status": "mined",
    "block_index": 19,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Luke 11:41",
+   "status": "self_rendered",
+   "block_index": 19,
+   "chapter_order": 7,
+   "why": "Augustine's exposition turns on the word 'alms' (date eleemosynam), which he extends to mercy shown first to one's own soul; OWB reads 'give what is inside to the poor'"
+  },
+  {
+   "reference": "Sirach 30:24",
+   "status": "self_rendered",
+   "block_index": 19,
+   "chapter_order": 7,
+   "why": "Sirach: deuterocanonical, outside OWB; translator's wording"
   },
   {
    "reference": "Psalm 59:10",
    "status": "self_rendered",
    "block_index": 21,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "Augustine's teaching on mercy that goes before and mercy that follows rests on the Old Latin verbs 'shall prevent me' / 'shall follow me'; OWB words the verse differently"
+  },
+  {
+   "reference": "1 Corinthians 7:5",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 7:6",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 6:1",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 6:4-6",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 6:7",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 5:40",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 6:30",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 3:2",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Matthew 5:22",
+   "reference": "Matthew 6:12",
    "status": "mined",
-   "block_index": 25,
+   "block_index": 23,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 5:23-24",
    "status": "mined",
    "block_index": 25,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Galatians 4:11",
+   "status": "mined",
+   "block_index": 25,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 5:22",
+   "status": "mined",
+   "block_index": 25,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Galatians 4:10",
    "status": "self_rendered",
    "block_index": 25,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
+  },
+  {
+   "reference": "Galatians 4:11",
+   "status": "mined",
+   "block_index": 27,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 10:3",
+   "status": "mined",
+   "block_index": 27,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 5:7",
    "status": "self_rendered",
    "block_index": 27,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "Augustine argues that Scripture calls open, shameless iniquity itself 'a cry'; OWB makes it the cry of the wronged / a cry for help"
   },
   {
    "reference": "Genesis 18:20",
    "status": "self_rendered",
    "block_index": 27,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "Augustine argues that Scripture calls open, shameless iniquity itself 'a cry'; OWB makes it the cry of the wronged / a cry for help"
+  },
+  {
+   "reference": "Matthew 6:12",
+   "status": "mined",
+   "block_index": 29,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 6:13",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 29,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 27:1",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 29,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Timothy 2:25",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 31,
-   "chapter_order": 7
-  },
-  {
-   "reference": "Luke 22:62",
-   "status": "self_rendered",
-   "block_index": 31,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 22:61",
    "status": "mined",
    "block_index": 31,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Luke 22:62",
+   "status": "self_rendered",
+   "block_index": 31,
+   "chapter_order": 7,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Matthew 12:31-32",
    "status": "self_rendered",
    "block_index": 33,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "1 Corinthians 15:52",
    "status": "self_rendered",
    "block_index": 9,
-   "chapter_order": 8
-  },
-  {
-   "reference": "Wisdom of Solomon 9:15",
-   "status": "self_rendered",
-   "block_index": 15,
-   "chapter_order": 8
-  },
-  {
-   "reference": "Galatians 5:17",
-   "status": "self_rendered",
-   "block_index": 15,
-   "chapter_order": 8
-  },
-  {
-   "reference": "1 Corinthians 15:40",
-   "status": "self_rendered",
-   "block_index": 15,
-   "chapter_order": 8
+   "chapter_order": 8,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "1 Corinthians 15:50",
    "status": "mined",
    "block_index": 15,
    "chapter_order": 8,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "Luke 24:39",
-   "status": "self_rendered",
-   "block_index": 15,
-   "chapter_order": 8
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 15:44",
    "status": "mined",
    "block_index": 15,
    "chapter_order": 8,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Wisdom of Solomon 9:15",
+   "status": "self_rendered",
+   "block_index": 15,
+   "chapter_order": 8,
+   "why": "Wisdom of Solomon: deuterocanonical, outside OWB; translator's wording"
+  },
+  {
+   "reference": "Galatians 5:17",
+   "status": "self_rendered",
+   "block_index": 15,
+   "chapter_order": 8,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
+  },
+  {
+   "reference": "1 Corinthians 15:40",
+   "status": "self_rendered",
+   "block_index": 15,
+   "chapter_order": 8,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
+  },
+  {
+   "reference": "Luke 24:39",
+   "status": "self_rendered",
+   "block_index": 15,
+   "chapter_order": 8,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "1 Timothy 2:5",
    "status": "self_rendered",
    "block_index": 17,
-   "chapter_order": 8
+   "chapter_order": 8,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Matthew 25:41",
    "status": "self_rendered",
    "block_index": 17,
-   "chapter_order": 8
+   "chapter_order": 8,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Psalm 101:1",
    "status": "self_rendered",
    "block_index": 21,
-   "chapter_order": 8
+   "chapter_order": 8,
+   "why": "Augustine expounds 'mercy and judgment' as undeserved mercy and deserved judgment; OWB reads 'steadfast love and justice'"
   },
   {
    "reference": "Matthew 11:21",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 8,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 115:3",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 23,
-   "chapter_order": 8
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Timothy 2:4",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Timothy 2:4",
+   "status": "mined",
+   "block_index": 1,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 23:37",
    "status": "mined",
    "block_index": 1,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Romans 9:11",
+   "reference": "Psalm 135:6",
+   "status": "mined",
+   "block_index": 1,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 9:18",
    "status": "mined",
    "block_index": 3,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Romans 9:12",
-   "status": "self_rendered",
+   "reference": "Romans 9:11-12",
+   "status": "mined",
    "block_index": 3,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 9:13",
    "status": "mined",
    "block_index": 3,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 9:14",
    "status": "mined",
    "block_index": 3,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 9:15",
    "status": "mined",
    "block_index": 3,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 9:16",
+   "status": "mined",
+   "block_index": 3,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Ephesians 2:3",
    "status": "self_rendered",
    "block_index": 3,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
+  },
+  {
+   "reference": "Romans 9:16",
+   "status": "mined",
+   "block_index": 5,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 9:17",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 9:18",
+   "status": "mined",
+   "block_index": 5,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 9:19",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 9:20-21",
+   "status": "mined",
+   "block_index": 5,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 9:20",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "Romans 9:21",
-   "status": "mined",
-   "block_index": 5,
-   "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 3:19",
    "status": "self_rendered",
    "block_index": 5,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Psalm 111:2",
    "status": "self_rendered",
    "block_index": 7,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "why": "Old Latin 'sought out according to all His will', from which Augustine argues that God's will is always done; OWB reads differently"
   },
   {
    "reference": "Matthew 16:23",
    "status": "self_rendered",
    "block_index": 9,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Acts 21:10-12",
    "status": "self_rendered",
    "block_index": 9,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
+  },
+  {
+   "reference": "1 Timothy 2:4",
+   "status": "mined",
+   "block_index": 12,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 135:6",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Timothy 2:4",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 1:9",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Matthew 11:21",
-   "status": "self_rendered",
+   "reference": "1 Timothy 2:2",
+   "status": "mined",
    "block_index": 13,
-   "chapter_order": 9
-  },
-  {
-   "reference": "1 Timothy 2:1-2",
-   "status": "self_rendered",
-   "block_index": 13,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Timothy 2:3",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 13,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 11:42",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 11:21",
+   "status": "self_rendered",
+   "block_index": 13,
+   "chapter_order": 9,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Romans 6:23",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 1:16",
    "status": "self_rendered",
    "block_index": 21,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "1 Timothy 2:5",
    "status": "self_rendered",
    "block_index": 23,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Philippians 2:7",
    "status": "self_rendered",
    "block_index": 23,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "2 Corinthians 5:10",
    "status": "mined",
    "block_index": 27,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "Psalm 77:9",
-   "status": "self_rendered",
-   "block_index": 31,
-   "chapter_order": 9
-  },
-  {
-   "reference": "Romans 9:23",
-   "status": "self_rendered",
-   "block_index": 31,
-   "chapter_order": 9
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 25:46",
    "status": "mined",
    "block_index": 31,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 77:9",
+   "status": "self_rendered",
+   "block_index": 31,
+   "chapter_order": 9,
+   "why": "Augustine argues from 'in His anger' (in ira sua): the psalm does not say 'when His anger is past'; OWB makes anger the subject"
+  },
+  {
+   "reference": "Romans 9:23",
+   "status": "self_rendered",
+   "block_index": 31,
+   "chapter_order": 9,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "John 3:36",
    "status": "self_rendered",
    "block_index": 31,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Psalm 31:19",
    "status": "self_rendered",
    "block_index": 31,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Jeremiah 17:5",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 1,
-   "chapter_order": 10
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Matthew 6:10",
+   "reference": "Matthew 6:9-10",
    "status": "mined",
    "block_index": 3,
    "chapter_order": 10,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 6:11-13",
    "status": "mined",
    "block_index": 3,
    "chapter_order": 10,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 6:13",
+   "status": "mined",
+   "block_index": 5,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 11:2-4",
    "status": "self_rendered",
    "block_index": 5,
-   "chapter_order": 10
-  },
-  {
-   "reference": "Matthew 6:13",
-   "status": "self_rendered",
-   "block_index": 5,
-   "chapter_order": 10
+   "chapter_order": 10,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Romans 5:5",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
+  },
+  {
+   "reference": "Galatians 5:6",
+   "status": "mined",
+   "block_index": 1,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 13:13",
    "status": "self_rendered",
    "block_index": 1,
-   "chapter_order": 11
-  },
-  {
-   "reference": "Galatians 5:6",
-   "status": "self_rendered",
-   "block_index": 1,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Matthew 7:7",
    "status": "self_rendered",
    "block_index": 1,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Romans 5:5",
    "status": "self_rendered",
    "block_index": 1,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Romans 4:15",
    "status": "self_rendered",
    "block_index": 1,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "2 Peter 2:19",
    "status": "mined",
    "block_index": 3,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 5:20",
+   "status": "mined",
+   "block_index": 3,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 7:8",
    "status": "self_rendered",
    "block_index": 3,
-   "chapter_order": 11
-  },
-  {
-   "reference": "Romans 5:20",
-   "status": "self_rendered",
-   "block_index": 3,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "Wisdom of Solomon 11:20",
    "status": "self_rendered",
    "block_index": 3,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "Wisdom of Solomon: deuterocanonical, outside OWB; translator's wording"
   },
   {
    "reference": "John 1:17",
    "status": "self_rendered",
    "block_index": 3,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "John 3:8",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 5,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 14:9",
    "status": "mined",
    "block_index": 7,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 6:9",
    "status": "self_rendered",
    "block_index": 7,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "1 Timothy 1:5",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 22:40",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 7:1",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "2 Corinthians 5:7",
-   "status": "self_rendered",
-   "block_index": 9,
-   "chapter_order": 11
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 4:5",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 15:13",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Corinthians 5:7",
+   "status": "self_rendered",
+   "block_index": 9,
+   "chapter_order": 11,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   },
   {
    "reference": "1 Corinthians 15:26",
    "status": "self_rendered",
    "block_index": 9,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion, retelling or paraphrase in the author's own sentence, not a quotation; translator's wording"
   }
  ]
 }
