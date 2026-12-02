@@ -3,7 +3,7 @@
     "slug": "talks-to-the-farmer-teens",
     "language": "ja",
     "job_issue": 8901,
-    "pull_request": null,
+    "pull_request": 10344,
     "note": [
         "Scripture is quoted verbatim from the Open Word Bible, Japanese Balanced (owb-ja); the English edition's ESV wording and its (ESV) tags are not carried over. Rows marked mined were verified by script as exact substrings of the cited OWB verse(s). self_rendered rows are places where the author's point depends on wording OWB does not have. Rows without block_index sit in the chapter's study questions."
     ],
