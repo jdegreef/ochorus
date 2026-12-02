@@ -1,0 +1,210 @@
+{
+    "kind": "sermon",
+    "slug": "safety-fulness-and-sweet-refreshment-in-christ",
+    "language": "ja",
+    "job_issue": 10013,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Isaiah 32:2",
+            "status": "self_rendered",
+            "block_index": 0
+        },
+        {
+            "reference": "1 Peter 1:11-12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 2
+        },
+        {
+            "reference": "Psalm 125:2",
+            "status": "self_rendered",
+            "block_index": 12
+        },
+        {
+            "reference": "Genesis 2:17b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 21
+        },
+        {
+            "reference": "Genesis 2:17b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 30
+        },
+        {
+            "reference": "Deuteronomy 33:26-27a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 32
+        },
+        {
+            "reference": "Psalm 56:3-4",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 33
+        },
+        {
+            "reference": "Psalm 63:1",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 35
+        },
+        {
+            "reference": "Psalm 143:6",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 35
+        },
+        {
+            "reference": "Psalm 4:6a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 42
+        },
+        {
+            "reference": "Proverbs 30:15",
+            "status": "self_rendered",
+            "block_index": 44
+        },
+        {
+            "reference": "Psalm 4:6a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 45
+        },
+        {
+            "reference": "Isaiah 55:1-2",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 46
+        },
+        {
+            "reference": "John 7:37b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 46
+        },
+        {
+            "reference": "Revelation 22:17b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 46
+        },
+        {
+            "reference": "John 14:6",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 53
+        },
+        {
+            "reference": "Ephesians 2:13, 18-19",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 53
+        },
+        {
+            "reference": "John 10:9",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 53
+        },
+        {
+            "reference": "John 7:37",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 53
+        },
+        {
+            "reference": "Matthew 11:28a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 57
+        },
+        {
+            "reference": "Romans 7:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 58
+        },
+        {
+            "reference": "Psalm 55:6-8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 60
+        },
+        {
+            "reference": "Matthew 9:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 62
+        },
+        {
+            "reference": "John 4:14",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 63
+        },
+        {
+            "reference": "Song of Solomon 2:3b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 64
+        },
+        {
+            "reference": "Romans 10:6-8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 67
+        },
+        {
+            "reference": "Isaiah 61:1",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 67
+        },
+        {
+            "reference": "Genesis 3:15a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 72
+        },
+        {
+            "reference": "Psalm 22:12-13",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 77
+        },
+        {
+            "reference": "Galatians 3:27",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 82
+        },
+        {
+            "reference": "Romans 13:14",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 82
+        },
+        {
+            "reference": "John 6:48-51",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 83
+        },
+        {
+            "reference": "Psalm 90:1",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 84
+        },
+        {
+            "reference": "Colossians 3:11",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 85
+        }
+    ]
+}
