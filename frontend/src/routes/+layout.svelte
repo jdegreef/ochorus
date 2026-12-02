@@ -112,29 +112,18 @@
 	// page menu and the edge swipe — never loaded on the website in a tab.
 	// The swipe is the home-screen web app's only: the native app's web view
 	// does it itself (iOS's back-forward gesture, Android's system Back).
-	const backButton = lazyComponent(() => import('$lib/components/AppBackButton.svelte'));
-	const pageMenu = lazyComponent(() => import('$lib/components/AppPageMenu.svelte'));
-	const edgeSwipe = lazyComponent(() => import('$lib/components/EdgeSwipe.svelte'));
+	let chrome = $state<typeof import('$lib/appChrome')>();
+	$effect(() => {
+		if (appNav.enabled && !embedded && !chrome) void import('$lib/appChrome').then((m) => (chrome = m));
+	});
+	// iOS only: there an installed web app has no back gesture at all; the
+	// native app's web view has its own, and Android's system Back already
+	// goes back (a page-level swipe beside the browser's own would step twice).
+	const withSwipe = $derived(!!chrome && !IS_APP && chrome.appleTouch && !embedded);
 	// "Back to reading" — on the website too: a detour out of a chapter loses
-	// the place in a browser tab just as easily.
-	const isAppleTouch = () =>
-		/iPad|iPhone|iPod/.test(navigator.userAgent) ||
-		(/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-	const readingReturn = lazyComponent(() => import('$lib/components/ReadingReturn.svelte'));
-	$effect(() => {
-		if (!appNav.enabled || embedded) return;
-		backButton.load();
-		pageMenu.load();
-		// iOS only: there an installed web app has no back gesture at all;
-		// Android's system Back already goes back (and a page-level swipe
-		// beside the browser's own would step twice).
-		if (!IS_APP && isAppleTouch()) edgeSwipe.load();
-	});
-	$effect(() => {
-		if (appNav.detour) readingReturn.load();
-	});
-	// What notices the detour: from the first reading surface on.
-	let detour: typeof import('$lib/readingDetour') | undefined;
+	// the place in a browser tab just as easily. What notices the detour (and
+	// draws the pill) loads with the first reading surface.
+	let detour = $state<typeof import('$lib/readingDetour')>();
 	$effect(() => {
 		if (inReader && !detour) void import('$lib/readingDetour').then((m) => (detour = m));
 	});
@@ -488,7 +477,7 @@
 			<div class="appnav-inner chrome-col">
 			<div class="navstart">
 			<!-- The installed app's Back (AppBackButton; none in a browser tab). -->
-			{#if backButton.component}<backButton.component />{/if}
+			{#if chrome}<chrome.BackButton />{/if}
 			<!-- No separate wordmark: the logo carries "Ochorus" in the artwork. -->
 			<a class="brand" href={localizeHref('/')}><BrandMark height={42} />{#if logoMarks.component}<logoMarks.component />{/if}</a>
 			</div>
@@ -576,7 +565,7 @@
 					<!-- Quick settings: gear opens a theme + reading-width popover (the
 					     full Settings page is still linked from the account menu). -->
 					<QuickSettings />
-					{#if pageMenu.component}<pageMenu.component />{/if}
+					{#if chrome}<chrome.PageMenu />{/if}
 					<AccountMenu />
 			</div>
 			</div>
@@ -595,8 +584,8 @@
 {#if withTabBar}
 	<TabBar />
 {/if}
-{#if siteChrome && appNav.detour && readingReturn.component}<readingReturn.component />{/if}
-{#if edgeSwipe.component && !embedded}<edgeSwipe.component disabled={inReader} />{/if}
+{#if siteChrome && appNav.detour && detour}<detour.ReadingReturn />{/if}
+{#if chrome && withSwipe}<chrome.EdgeSwipe disabled={inReader} />{/if}
 {#if commandPalette.component}<commandPalette.component />{/if}
 {#if pwaToasts.component}<pwaToasts.component />{/if}
 {#if auth.enabled && signInSheetUi.component}<signInSheetUi.component />{/if}

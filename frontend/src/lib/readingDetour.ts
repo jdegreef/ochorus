@@ -2,6 +2,8 @@ import type { NavigationTarget } from '@sveltejs/kit';
 import { isReaderRoute } from './readerRoutes';
 import { appNav } from './appNav.svelte';
 
+export { default as ReadingReturn } from './components/ReadingReturn.svelte';
+
 /**
  * "Back to reading" (app-navigation idea #4): a chapter or sermon left by a
  * link in its text — a glossary word, an author, a verse page — is offered
