@@ -1,128 +1,170 @@
 {
-    "kind": "sermon",
-    "slug": "river-of-living-water",
-    "language": "am",
-    "job_issue": 8259,
-    "pull_request": null,
-    "references": [
-        {
-            "reference": "John 4:10",
-            "status": "self_rendered",
-            "block_index": 0
-        },
-        {
-            "reference": "John 7:38",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 0
-        },
-        {
-            "reference": "Isaiah 53:4-5",
-            "status": "self_rendered",
-            "block_index": 2
-        },
-        {
-            "reference": "John 4:9",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 4
-        },
-        {
-            "reference": "John 1:29",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 5
-        },
-        {
-            "reference": "1 John 1:7",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 5
-        },
-        {
-            "reference": "John 4:19",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 6
-        },
-        {
-            "reference": "Deuteronomy 18:15",
-            "status": "self_rendered",
-            "block_index": 6
-        },
-        {
-            "reference": "John 14:12-13",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 7
-        },
-        {
-            "reference": "Luke 24:49",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 7
-        },
-        {
-            "reference": "Acts 1:5",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 7
-        },
-        {
-            "reference": "Acts 2:16",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 7
-        },
-        {
-            "reference": "Acts 2:16-18",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 7
-        },
-        {
-            "reference": "Acts 2:39",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 7
-        },
-        {
-            "reference": "John 4:20",
-            "status": "self_rendered",
-            "block_index": 8
-        },
-        {
-            "reference": "John 4:24",
-            "status": "mined",
-            "source_file": "river-of-living-water.am.json",
-            "block_index": 8
-        },
-        {
-            "reference": "John 4:21",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 8
-        },
-        {
-            "reference": "1 Corinthians 2:9",
-            "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 8
-        },
-        {
-            "reference": "John 8:12",
-            "status": "self_rendered",
-            "block_index": 9
-        },
-        {
-            "reference": "John 16:13",
-            "status": "self_rendered",
-            "block_index": 9
-        },
-        {
-            "reference": "Matthew 10:8",
-            "status": "self_rendered",
-            "block_index": 10
-        }
-    ]
+ "kind": "sermon",
+ "slug": "river-of-living-water",
+ "language": "am",
+ "job_issue": 8259,
+ "pull_request": null,
+ "note": [
+  "Scripture authority is the Open Word Bible (OWB), Amharic, Balanced edition (CC0), read offline from the bundled owb-am text, per the founder decision of 2026-11-18 that every Amharic work quotes OWB. Every quotation was re-quoted to it verbatim, replacing the 1962 UBS wording and the Old Testament renderings made in its register: Seymour's quoted verses from John 4 and 7, John 14:12, Luke 24:49, Acts 1:5 and 2:16-18, 39, 1 Corinthians 2:9 and 1 John 1:7, and the verses he recites without marks (Isaiah 53:5, John 1:29, 'the promise of the Father').",
+  "A `mined` row is a verbatim OWB span in that block: the whole verse or range, or the shortest span carrying the quoted clause. `self_rendered` rows (each with a `why`) are allusions and Seymour's own adaptations of a verse into reported speech or the first person; they use OWB's vocabulary where they echo a verse.",
+  "Notable calls. Luke 24:49 follows OWB's «በዚህ ከተማ ቆዩ» (the AV's 'city of Jerusalem' is not in OWB). John 4:21 is OWB's verse as it stands; the English runs on into 4:23's 'and now is', which the Amharic never carried. The long Pentecost quotation is two OWB spans, Acts 2:16-18 and 2:39, either side of Seymour's '* * *'. John 4:9 joins two OWB pieces with '…' where the English drops the narrator's words. The sermon title «የሕይወት ውኃ ወንዝ» stays the title; the quoted John 7:38 reads OWB's «የሕያው ውኃ ወንዞች»."
+ ],
+ "references": [
+  {
+   "reference": "John 4:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 0
+  },
+  {
+   "reference": "John 7:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 0
+  },
+  {
+   "reference": "Acts 1:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 1
+  },
+  {
+   "reference": "Isaiah 53:4",
+   "status": "self_rendered",
+   "why": "reported speech ('the prophet said that he had borne our griefs…'), recast in OWB's words (በሽታዎቻችንን, ሕመሞቻችንን); not a verbatim span",
+   "block_index": 2
+  },
+  {
+   "reference": "Isaiah 53:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 2
+  },
+  {
+   "reference": "Isaiah 12:3",
+   "status": "self_rendered",
+   "why": "allusion ('draw waters out of the well of salvation') in the author's own sentence; not a quotation",
+   "block_index": 3
+  },
+  {
+   "reference": "John 4:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 4
+  },
+  {
+   "reference": "John 4:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 4
+  },
+  {
+   "reference": "John 1:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 5
+  },
+  {
+   "reference": "1 John 1:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 5
+  },
+  {
+   "reference": "John 4:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 6
+  },
+  {
+   "reference": "Deuteronomy 18:15",
+   "status": "self_rendered",
+   "why": "allusion ('that great prophet that Moses said the Lord would raise up'); not a quotation",
+   "block_index": 6
+  },
+  {
+   "reference": "John 14:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 7
+  },
+  {
+   "reference": "Luke 24:49",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 7
+  },
+  {
+   "reference": "Acts 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 7
+  },
+  {
+   "reference": "Acts 2:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 7
+  },
+  {
+   "reference": "Acts 2:16-18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 7
+  },
+  {
+   "reference": "Acts 2:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 7
+  },
+  {
+   "reference": "John 4:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 8
+  },
+  {
+   "reference": "John 4:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 8
+  },
+  {
+   "reference": "John 4:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 8
+  },
+  {
+   "reference": "1 Corinthians 2:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 8
+  },
+  {
+   "reference": "John 8:12",
+   "status": "self_rendered",
+   "why": "allusion ('Jesus came as the light of the world'); not a quotation",
+   "block_index": 9
+  },
+  {
+   "reference": "1 John 1:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "block_index": 9
+  },
+  {
+   "reference": "John 16:13",
+   "status": "self_rendered",
+   "why": "allusion ('to teach and lead us into all truth'); not a quotation",
+   "block_index": 9
+  },
+  {
+   "reference": "Matthew 10:8",
+   "status": "self_rendered",
+   "why": "the author's first-person adaptation ('Freely we receive, freely we give'), in OWB's ያለ ክፍያ; not a verbatim span",
+   "block_index": 10
+  }
+ ]
 }

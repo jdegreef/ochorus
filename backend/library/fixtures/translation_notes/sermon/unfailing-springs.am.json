@@ -5,122 +5,129 @@
  "job_issue": 3568,
  "pull_request": null,
  "note": [
-  "Amharic (am) is new to the library and not yet in language_seed.py (added from the admin). Scripture authority is the 1962 Amharic Bible (United Bible Societies; NT revised 2003) — the text Amharic churches of every tradition quote. Its New Testament was fetched whole from the ebible mirror (gracious-tech/fetch_collection, bibles/amh_amh, USFM; ebible id `amh`). The mirror carries the NT only, so every Old Testament quotation is necessarily self_rendered in the 1962 register.",
-  "Licence: the mirror records the 1962/2003 text as © UBS, attribution required, non-commercial, no derivatives. Verbatim quotation in this free library is neither commercial nor a derivative, but the credit line is owed wherever these verses render — see the PR; a founder decision before Amharic goes live.",
-  "A `mined` row means an exact byte substring of the 1962 NT of at least 20 characters, measured against the finished text — not a translator's claim; its source_file names the edition, not a corpus file (no Amharic corpus exists yet). Shorter or adapted quotations are self_rendered."
+  "Scripture authority is the Open Word Bible (OWB), Amharic, Balanced edition (CC0), read offline from the bundled owb-am text, per the founder decision of 2026-11-18 that every Amharic work quotes OWB. Every quotation was re-quoted to it verbatim, replacing the 1962 UBS wording and the Old Testament renderings made in its register: the two epigraphs (John 4:10, 14), Revelation 22:17 under the title, Taylor's quoted verses, and the verse he recites without marks (1 Corinthians 1:30).",
+  "A `mined` row is a verbatim OWB span in that block: the whole verse or range, or the shortest span carrying the quoted clause. `self_rendered` rows (each with a `why`) are allusions, the author's own re-translations and his prayer in his own words.",
+  "The sermon turns on John 4:14, 'shall never thirst'. OWB reads «ፈጽሞ ዳግመኛ አይጠማም», so the refrain is that span everywhere it recurs, and Taylor's word-by-word exposition now glosses «ፈጽሞ» for 'never' (the summary follows). OWB 4:14 has «የሚጠጣ» without ሁሉ; where he argues from 'Whosoever drinketh' the quotation is OWB's «የሚጠጣ» with a one-time gloss (ማለትም የሚጠጣ ሁሉ). His bracketed '[that of Jacob's well]' stands between two OWB pieces of John 4:13. John 6:35 is OWB; his 'more fully and literally' second rendering of the same verse is his own and stays the translator's. John 1:18 is self_rendered: he quotes it for the Greek 'at any time', which OWB (here and at 1 John 4:12) does not carry."
  ],
  "references": [
   {
    "reference": "John 4:10",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 1
   },
   {
    "reference": "John 4:14",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 2
   },
   {
    "reference": "Revelation 22:17",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 5
   },
   {
    "reference": "John 4:17",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 7
   },
   {
    "reference": "John 4:10",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 9
   },
   {
    "reference": "John 3:16",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 9
   },
   {
    "reference": "Matthew 28:20",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 9
   },
   {
    "reference": "Psalm 18:30",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 9
   },
   {
    "reference": "John 4:13",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 10
   },
   {
    "reference": "John 4:14",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 10
   },
   {
    "reference": "John 4:14",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 11
   },
   {
    "reference": "John 4:14",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 12
   },
   {
    "reference": "John 6:35",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 13
   },
   {
    "reference": "John 1:18",
-   "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "status": "self_rendered",
+   "why": "quoted for the Greek 'at any time', which OWB John 1:18 (and 1 John 4:12) lacks; OWB's words with መቼም ቢሆን supplied from the English",
    "block_index": 13
   },
   {
    "reference": "John 7:37",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 13
   },
   {
    "reference": "John 7:38",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 13
   },
   {
    "reference": "John 7:39",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 13
   },
   {
    "reference": "1 Corinthians 1:30",
-   "status": "self_rendered",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
    "block_index": 14
   },
   {
    "reference": "Ecclesiastes 10:10",
    "status": "self_rendered",
+   "why": "allusion ('the wisdom that is profitable to direct') woven into the author's sentence; not a quotation",
    "block_index": 19
   },
   {
    "reference": "John 4:14",
    "status": "self_rendered",
+   "why": "the author's own prayer ('You promised me that I should never thirst'), echoing OWB's ፈጽሞ ዳግመኛ; not a quotation",
    "block_index": 19
   }
  ]
