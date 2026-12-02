@@ -4,6 +4,7 @@
 	import BookCover from '$lib/components/BookCover.svelte';
 	import ForInvite from '$lib/components/ForInvite.svelte';
 	import GiftSheet from '$lib/components/GiftSheet.svelte';
+	import HoldVerses from '$lib/components/HoldVerses.svelte';
 	import Icon, { type IconName } from '$lib/components/Icon.svelte';
 	import PersonCard from '$lib/components/PersonCard.svelte';
 	import PlanShelfCard from '$lib/components/PlanShelfCard.svelte';
@@ -20,7 +21,7 @@
 	import { BIBLE_STORY_PATH, bibleChapterOrder, bibleIn, passageHref } from '$lib/bible';
 	import { bibleStartPath } from '$lib/bibleStart';
 	import { BIBLE_STEP } from '$lib/newFaithSteps';
-	import { HOLD_VERSES, truthVerses } from '$lib/newFaithVerses';
+	import { truthVerses } from '$lib/newFaithVerses';
 	import { SITE_URL } from '$lib/config';
 	import { FOR_LOCALES, forPath } from '$lib/forLinks';
 	import { localizeHref } from '$lib/href';
@@ -381,6 +382,7 @@
 				planSlug={data.plan?.slug ?? null}
 				firstBook={first?.slug ?? null}
 				hrefs={stepHrefs}
+				url={pageUrl}
 				onaction={report}
 			/>
 			{#if first}
@@ -616,30 +618,7 @@
 		{/if}
 
 		{#if c.verses}
-			{@const vc = c.verses}
-			<section class="mt-14" aria-labelledby="nf-verses">
-				<h2 id="nf-verses" class="text-h2">{vc.heading}</h2>
-				<p class="mt-2 max-w-prose text-body text-muted">{vc.note}</p>
-				<ol class="verses mt-6">
-					{#each HOLD_VERSES as v (v.reference)}
-						{@const href = passageHref(v)}
-						<li class="rounded-card border border-border bg-surface p-4">
-							<blockquote class="font-display text-body">{v.text}</blockquote>
-							<p class="mt-2 text-small font-semibold">
-								{#if href}
-									<a href={localizeHref(href)} onclick={() => report('verse-open')}>
-										{v.reference}
-									</a>
-								{:else}
-									{v.reference}
-								{/if}
-								<span class="font-normal text-muted">· {vc.version}</span>
-							</p>
-							<p class="mt-1 text-small text-muted">{v.why}</p>
-						</li>
-					{/each}
-				</ol>
-			</section>
+			<HoldVerses copy={c.verses} {lang} onaction={report} />
 		{/if}
 
 		{#if data.ladder.length > 1}
@@ -1037,17 +1016,6 @@
 		border-top: 2px solid var(--gold);
 	}
 
-	.verses {
-		display: grid;
-		gap: 1rem;
-		list-style: none;
-		padding: 0;
-	}
-	@media (min-width: 768px) {
-		.verses {
-			grid-template-columns: repeat(2, minmax(0, 1fr));
-		}
-	}
 	.give {
 		display: flex;
 		flex-wrap: wrap;
