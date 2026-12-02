@@ -74,7 +74,7 @@
   "clement-of-alexandria": {"es": ["Clemente de Alejandría"], "fr": ["Clément d'Alexandrie"], "pt": ["Clemente de Alexandria"]},
   "clement-of-rome": {
     "am": ["የሮሙ ቀሌምንጦስ"], "ar": ["إكليمندس الروماني"], "hi": ["रोम के क्लेमेंट"],
-    "ko": ["로마의 클레멘스"], "uk": ["Климент Римський"],
+    "ja": ["ローマのクレメンス"], "ko": ["로마의 클레멘스"], "uk": ["Климент Римський"],
     "es": ["Clemente de Roma"], "fr": ["Clément de Rome"], "pt": ["Clemente de Roma"]
   },
   "corrie-ten-boom": {
@@ -223,7 +223,7 @@
   "smith-wigglesworth": {"hi": ["स्मिथ विगल्सवर्थ"], "ko": ["스미스 위글스워스"]},
   "susanna-wesley": {
     "am": ["ሱዛና ዌስሊ"], "ar": ["سوزانا وسلي"], "hi": ["सुज़ाना वेस्ली"],
-    "ko": ["수잔나 웨슬리"], "uk": ["Сюзанна Веслі"]
+    "ja": ["スザンナ・ウェスレー"], "ko": ["수잔나 웨슬리"], "uk": ["Сюзанна Веслі"]
   },
   "teresa-of-avila": {"es": ["Teresa de Jesús", "Santa Teresa"], "fr": ["Thérèse d'Avila"], "pt": ["Teresa d'Ávila"]},
   "tertullian": {"es": ["Tertuliano"], "fr": ["Tertullien"], "pt": ["Tertuliano"]},

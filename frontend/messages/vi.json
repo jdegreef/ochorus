@@ -808,6 +808,7 @@
   "book_meta_fallback": "%title% của %name% — đọc miễn phí trên Ochorus.",
   "book_meta_download": "Tải miễn phí bản %formats%.",
   "book_title_tag": "%title% của %name% — đọc miễn phí trực tuyến — Ochorus",
+  "book_title_tag_imprint": "%title% — đọc miễn phí trực tuyến — Ochorus",
   "chapter_title_tag": "%chapter% — %title% của %name% — Ochorus",
   "book_other_titles": "Tên gọi khác",
   "book_about_work": "Về cuốn sách này",

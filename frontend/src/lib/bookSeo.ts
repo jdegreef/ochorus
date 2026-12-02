@@ -8,6 +8,25 @@ export const downloadFormats = (book: { pdf_url?: string; epub_url?: string }): 
 	[book.pdf_url && 'PDF', book.epub_url && 'EPUB'].filter(Boolean).join(' & ');
 
 /**
+ * Whether a book's <title> should leave out "by <author>".
+ *
+ * An imprint is not a person: "The First Letter of John by Open Word Bible" and
+ * "… by Ochorus Originals" read as errors in a search result, and the words are
+ * nobody's query. A title that already names its author ("The Life and Diary
+ * of David Brainerd") says it twice. Either way the author slot is spent on
+ * nothing, in a title that already runs past the ~60 characters a result shows.
+ */
+export function omitsAuthor(book: {
+	title: string;
+	author: { name: string; is_imprint?: boolean };
+}): boolean {
+	const name = book.author.name.trim();
+	return (
+		!!book.author.is_imprint || (!!name && book.title.toLowerCase().includes(name.toLowerCase()))
+	);
+}
+
+/**
  * A book's <title> with its download formats, when it has any.
  *
  * "<title> pdf" is one of the commonest ways a classic is searched for, and a

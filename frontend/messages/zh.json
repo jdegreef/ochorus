@@ -808,6 +808,7 @@
   "book_meta_fallback": "%name%著《%title%》——在 Ochorus 上免费阅读。",
   "book_meta_download": "免费下载 %formats%。",
   "book_title_tag": "《%title%》，%name%著，免费在线阅读 — Ochorus",
+  "book_title_tag_imprint": "《%title%》，免费在线阅读 — Ochorus",
   "chapter_title_tag": "%chapter% —《%title%》，%name%著 — Ochorus",
   "book_other_titles": "其他书名",
   "book_about_work": "关于本书",

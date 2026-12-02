@@ -808,6 +808,7 @@
   "book_meta_fallback": "%title% kya %name% — soma bwereere ku Ochorus.",
   "book_meta_download": "Wanula bwereere mu %formats%.",
   "book_title_tag": "%title% kya %name% — soma bwereere ku yintaneti — Ochorus",
+  "book_title_tag_imprint": "%title% — soma bwereere ku yintaneti — Ochorus",
   "chapter_title_tag": "%chapter% — %title% kya %name% — Ochorus",
   "book_other_titles": "Amannya amalala",
   "book_about_work": "Ku kitabo kino",

@@ -808,6 +808,7 @@
   "book_meta_fallback": "%title% — %name% द्वारा, Ochorus पर निःशुल्क पढ़ें।",
   "book_meta_download": "%formats% में निःशुल्क डाउनलोड करें।",
   "book_title_tag": "%title% — %name% द्वारा, ऑनलाइन निःशुल्क पढ़ें — Ochorus",
+  "book_title_tag_imprint": "%title% — ऑनलाइन निःशुल्क पढ़ें — Ochorus",
   "chapter_title_tag": "%chapter% — %title%, %name% द्वारा — Ochorus",
   "book_other_titles": "अन्य शीर्षक",
   "book_about_work": "इस पुस्तक के बारे में",
