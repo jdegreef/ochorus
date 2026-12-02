@@ -1,0 +1,404 @@
+{
+ "kind": "book",
+ "slug": "faithful-unto-death",
+ "language": "fr",
+ "job_issue": null,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Hebrews 11:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 0
+  },
+  {
+   "reference": "Psalm 55:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 36
+  },
+  {
+   "reference": "Acts 12:2",
+   "status": "self_rendered",
+   "block_index": 38
+  },
+  {
+   "reference": "Daniel 6:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 56
+  },
+  {
+   "reference": "Matthew 6:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 62
+  },
+  {
+   "reference": "1 Timothy 2:1-2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 88
+  },
+  {
+   "reference": "Philippians 4:3",
+   "status": "self_rendered",
+   "block_index": 98
+  },
+  {
+   "reference": "Proverbs 21:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 107
+  },
+  {
+   "reference": "Matthew 5:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 122
+  },
+  {
+   "reference": "Philippians 1:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 139
+  },
+  {
+   "reference": "Acts 11:26",
+   "status": "self_rendered",
+   "block_index": 148
+  },
+  {
+   "reference": "Philippians 1:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 156
+  },
+  {
+   "reference": "Philippians 1:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 156
+  },
+  {
+   "reference": "Hebrews 13:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 169
+  },
+  {
+   "reference": "Revelation 2:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 186
+  },
+  {
+   "reference": "Revelation 2:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 203
+  },
+  {
+   "reference": "Luke 22:42",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 209
+  },
+  {
+   "reference": "Psalm 71:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 219
+  },
+  {
+   "reference": "Psalm 23:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 238
+  },
+  {
+   "reference": "Ephesians 6:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 289
+  },
+  {
+   "reference": "Ephesians 6:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 307
+  },
+  {
+   "reference": "Romans 12:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 319
+  },
+  {
+   "reference": "Psalm 141:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 341
+  },
+  {
+   "reference": "Acts 7:59",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 355
+  },
+  {
+   "reference": "Daniel 6:10",
+   "status": "self_rendered",
+   "block_index": 357
+  },
+  {
+   "reference": "1 Thessalonians 5:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 358
+  },
+  {
+   "reference": "1 Timothy 2:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 364
+  },
+  {
+   "reference": "Hebrews 7:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 367
+  },
+  {
+   "reference": "Galatians 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 392
+  },
+  {
+   "reference": "Mark 14:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 414
+  },
+  {
+   "reference": "Hosea 2:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 444
+  },
+  {
+   "reference": "Matthew 6:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 450
+  },
+  {
+   "reference": "Romans 8:35",
+   "status": "self_rendered",
+   "block_index": 462
+  },
+  {
+   "reference": "Psalm 27:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 462
+  },
+  {
+   "reference": "Hosea 2:15",
+   "status": "self_rendered",
+   "block_index": 469
+  },
+  {
+   "reference": "Luke 5:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 470
+  },
+  {
+   "reference": "Ephesians 6:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 499
+  },
+  {
+   "reference": "1 Peter 5:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 525
+  },
+  {
+   "reference": "Psalm 70:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 543
+  },
+  {
+   "reference": "Psalm 70:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 559
+  },
+  {
+   "reference": "Psalm 31:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 587
+  },
+  {
+   "reference": "Luke 23:46",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 602
+  },
+  {
+   "reference": "Colossians 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 630
+  },
+  {
+   "reference": "Psalm 18:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 674
+  },
+  {
+   "reference": "Psalm 18:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 688
+  },
+  {
+   "reference": "Lamentations 2:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 724
+  },
+  {
+   "reference": "Psalm 62:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 780
+  },
+  {
+   "reference": "Romans 13:13-14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 787
+  },
+  {
+   "reference": "1 John 3:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 798
+  },
+  {
+   "reference": "1 Thessalonians 5:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 802
+  },
+  {
+   "reference": "Psalm 62:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 806
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 830
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 842
+  },
+  {
+   "reference": "Romans 8:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 845
+  },
+  {
+   "reference": "Luke 18:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 877
+  },
+  {
+   "reference": "Luke 18:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 879
+  },
+  {
+   "reference": "Luke 18:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 881
+  },
+  {
+   "reference": "Luke 18:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 882
+  },
+  {
+   "reference": "Luke 18:40",
+   "status": "self_rendered",
+   "block_index": 883
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 884
+  },
+  {
+   "reference": "1 Thessalonians 5:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 887
+  },
+  {
+   "reference": "Psalm 70:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 888
+  },
+  {
+   "reference": "Matthew 6:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 892
+  },
+  {
+   "reference": "Matthew 26:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 893
+  },
+  {
+   "reference": "2 Timothy 2:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 926
+  },
+  {
+   "reference": "Revelation 2:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 952
+  },
+  {
+   "reference": "Revelation 12:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French",
+   "block_index": 955
+  }
+ ]
+}
