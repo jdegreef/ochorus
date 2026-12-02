@@ -28080,6 +28080,40 @@
 				485
 			]
 		},
+		"ja/talks-to-the-farmer-teens": {
+			"ground": "d1948c1478ffc3b218c60a197fb836dc6111aea03ee1d5a08e8da72f87ded032",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "f335c9af6a504539de23492a3d041490fc911e8f2079ca3e1ccbefad13d8d12a",
+			"art": true,
+			"scrim": 0.2,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[122, 106, 478, 135]
+				],
+				"title": [
+					[118, 324, 336, 421],
+					[336, 324, 482, 421]
+				],
+				"edition": [
+					[194, 432, 406, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				268,
+				532
+			]
+		},
 		"ja/the-bruised-reed": {
 			"ground": "5d27f10a1207d116544153e4d7d5d61c7277525105bee7f2ea5f9395bfd42fc5",
 			"style": "press",
