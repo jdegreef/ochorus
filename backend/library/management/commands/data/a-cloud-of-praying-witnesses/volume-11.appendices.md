@@ -2254,7 +2254,7 @@ The books in the Ochorus library that each chapter recommends, volume by volume,
 - **Ch. 1, *The Friend Who Pleaded for a City***: *Prayer and Praying Men*, E. M. Bounds; *Mighty Power in Prayer*, Charles H. Spurgeon; *The Ministry of Intercession*, Andrew Murray
 - **Ch. 2, *"I Will Not Let You Go"***: *Prayer and Praying Men*, E. M. Bounds; *Mighty Power in Prayer*, Charles H. Spurgeon; *Purpose in Prayer*, E. M. Bounds
 - **Ch. 3, *Standing in the Gap***: *Prayer and Praying Men*, E. M. Bounds; *The Inner Chamber*, Andrew Murray; *The Ministry of Intercession*, Andrew Murray
-- **Ch. 4, *"Let Me See Your Glory"***: *The Inner Chamber*, Andrew Murray; *The Lord's Prayer*, Thomas Watson; *How to Pray*, R. A. Torrey
+- **Ch. 4, *"Let Me See Your Glory"***: *The Inner Chamber*, Andrew Murray; *The Lord’s Prayer*, Thomas Watson; *How to Pray*, R. A. Torrey
 - **Ch. 5, *Pouring Out the Soul***: *Prayer and Praying Men*, E. M. Bounds; *Purpose in Prayer*, E. M. Bounds; *The Essentials of Prayer*, E. M. Bounds
 - **Ch. 6, *The Sin of Not Praying***: *The Ministry of Intercession*, Andrew Murray; *Prayer and Praying Men*, E. M. Bounds; *With Christ in the School of Prayer*, Andrew Murray
 - **Ch. 7, *One Thing I Ask***: *The Pursuit of God*, A. W. Tozer; *The Necessity of Prayer*, E. M. Bounds; *The Practice of the Presence of God*, Brother Lawrence
@@ -2274,8 +2274,8 @@ The books in the Ochorus library that each chapter recommends, volume by volume,
 - **Ch. 1, *Very Early in the Morning***: *Power Through Prayer*, E. M. Bounds; *The Reality of Prayer*, E. M. Bounds; *The Ministry of Intercession*, Andrew Murray
 - **Ch. 2, *All Night on the Mountain***: *The Reality of Prayer*, E. M. Bounds; *Power Through Prayer*, E. M. Bounds
 - **Ch. 3, *"Lord, Teach Us to Pray"***: *With Christ in the School of Prayer*, Andrew Murray; *The Reality of Prayer*, E. M. Bounds
-- **Ch. 4, *Our Father in Heaven***: *The Lord's Prayer*, Thomas Watson; *With Christ in the School of Prayer*, Andrew Murray
-- **Ch. 5, *Bread, Forgiveness, Deliverance***: *The Lord's Prayer*, Thomas Watson; *With Christ in the School of Prayer*, Andrew Murray
+- **Ch. 4, *Our Father in Heaven***: *The Lord’s Prayer*, Thomas Watson; *With Christ in the School of Prayer*, Andrew Murray
+- **Ch. 5, *Bread, Forgiveness, Deliverance***: *The Lord’s Prayer*, Thomas Watson; *With Christ in the School of Prayer*, Andrew Murray
 - **Ch. 6, *The Secret Room***: *The Inner Chamber*, Andrew Murray; *With Christ in the School of Prayer*, Andrew Murray
 - **Ch. 7, *Ask, Seek, Knock***: *Mighty Power in Prayer*, Charles H. Spurgeon; *With Christ in the School of Prayer*, Andrew Murray
 - **Ch. 8, *Always Pray and Never Give Up***: *Answers to Prayer*, George Müller; *How to Pray*, R. A. Torrey; *Purpose in Prayer*, E. M. Bounds
@@ -2286,7 +2286,7 @@ The books in the Ochorus library that each chapter recommends, volume by volume,
 - **Ch. 13, *Ask the Lord of the Harvest***: *With Christ in the School of Prayer*, Andrew Murray; *The Reality of Prayer*, E. M. Bounds
 - **Ch. 14, *Thanks Before the Miracle***: *How to Pray*, R. A. Torrey; *The Essentials of Prayer*, E. M. Bounds; *Prevailing Prayer*, Dwight L. Moody
 - **Ch. 15, *Asking in His Name***: *With Christ in the School of Prayer*, Andrew Murray; *How to Pray*, R. A. Torrey
-- **Ch. 16, *"I Have Prayed for You"***: *The Reality of Prayer*, E. M. Bounds; *Mighty Power in Prayer*, Charles H. Spurgeon; *The Lord's Prayer*, Thomas Watson
+- **Ch. 16, *"I Have Prayed for You"***: *The Reality of Prayer*, E. M. Bounds; *Mighty Power in Prayer*, Charles H. Spurgeon; *The Lord’s Prayer*, Thomas Watson
 - **Ch. 17, *That They May All Be One***: *The Reality of Prayer*, E. M. Bounds; *With Christ in the School of Prayer*, Andrew Murray
 - **Ch. 18, *Not My Will but Yours***: *The Reality of Prayer*, E. M. Bounds; *Prevailing Prayer*, Dwight L. Moody
 - **Ch. 19, *Prayers from the Cross***: *The Reality of Prayer*, E. M. Bounds; *The Jerusalem Sinner Saved*, John Bunyan
@@ -2317,14 +2317,14 @@ The books in the Ochorus library that each chapter recommends, volume by volume,
 
 ### Volume 4
 
-- **Ch. 1, *Three Times a Day***: *The Lord's Prayer*, Thomas Watson; *Jesus, Teacher of Prayer*, Ochorus Originals; *On Prayer*, Tertullian
+- **Ch. 1, *Three Times a Day***: *The Lord’s Prayer*, Thomas Watson; *Jesus, Teacher of Prayer*, Ochorus Originals; *On Prayer*, Tertullian
 - **Ch. 2, *A Prayer for Rulers Who Persecute***: *The First Epistle of Clement to the Corinthians*, Clement of Rome; *The Epistle and Martyrdom of Polycarp*, Polycarp of Smyrna; *The Apology*, Tertullian
-- **Ch. 3, *Prayer on the Road to the Lions***: *The Epistles of Ignatius and His Life's Story*, Ignatius of Antioch; *Prayer and Praying Men*, E. M. Bounds
-- **Ch. 4, *"Eighty and Six Years Have I Served Him"***: *The Epistle and Martyrdom of Polycarp*, Polycarp of Smyrna; *The Epistles of Ignatius and His Life's Story*, Ignatius of Antioch; *Fox's Book of Martyrs*, John Foxe
+- **Ch. 3, *Prayer on the Road to the Lions***: *The Epistles of Ignatius and His Life’s Story*, Ignatius of Antioch; *Prayer and Praying Men*, E. M. Bounds
+- **Ch. 4, *"Eighty and Six Years Have I Served Him"***: *The Epistle and Martyrdom of Polycarp*, Polycarp of Smyrna; *The Epistles of Ignatius and His Life’s Story*, Ignatius of Antioch; *Fox’s Book of Martyrs*, John Foxe
 - **Ch. 5, *Prayer in a Prison Cell***: *They Were Young – Book 2: Tested*, Ochorus Originals; *The Epistles of Cyprian*, Cyprian of Carthage; *The Apology*, Tertullian
 - **Ch. 6, *Prayer, the Wall of Faith***: *On Prayer*, Tertullian; *The Apology*, Tertullian; *The Necessity of Prayer*, E. M. Bounds
 - **Ch. 7, *Prayer Rising Like Incense***: *The Church History*, Eusebius of Caesarea; *The Practice of the Presence of God*, Brother Lawrence; *With Christ in the School of Prayer*, Andrew Murray
-- **Ch. 8, *Why We Say "Our" Father***: *The Treatises of Cyprian*, Cyprian of Carthage; *The Epistles of Cyprian*, Cyprian of Carthage; *The Lord's Prayer*, Thomas Watson
+- **Ch. 8, *Why We Say "Our" Father***: *The Treatises of Cyprian*, Cyprian of Carthage; *The Epistles of Cyprian*, Cyprian of Carthage; *The Lord’s Prayer*, Thomas Watson
 - **Ch. 9, *Into the Desert to Pray***: *The Life of Antony*, Athanasius of Alexandria; *The Key Teachings of Athanasius of Alexandria*, Ochorus Originals; *The Inner Chamber*, Andrew Murray
 - **Ch. 10, *A Struggle to the Last Breath***: *The Life of Antony*, Athanasius of Alexandria; *Purpose in Prayer*, E. M. Bounds; *The Letters of St. Jerome*, Jerome
 - **Ch. 11, *"God, Come and Rescue Me"***: *Mighty Power in Prayer*, Charles H. Spurgeon; *Introduction to the Devout Life*, Francis de Sales; *The Rule and Exercises of Holy Living*, Jeremy Taylor
@@ -2352,8 +2352,8 @@ The books in the Ochorus library that each chapter recommends, volume by volume,
 - **Ch. 12, *Waiting in Stillness***: *Waiting on God*, Andrew Murray; *Faithful unto Death*, Ochorus Originals
 - **Ch. 13, *"All Shall Be Well"***: *Revelations of Divine Love*, Julian of Norwich; *All Things for Good*, Thomas Watson
 - **Ch. 14, *Giving God No Rest***: *The Dialogue*, Catherine of Siena; *The Essentials of Prayer*, E. M. Bounds; *The Ministry of Intercession*, Andrew Murray
-- **Ch. 15, *Open My Eyes to Your Word***: *Fox's Book of Martyrs*, John Foxe; *Foxe’s Book of Martyrs (For Teens)*, John Foxe; *What the Bible Teaches*, R. A. Torrey
-- **Ch. 16, *Praying for Those Who Burn You***: *Fox's Book of Martyrs*, John Foxe; *Jesus, Teacher of Prayer*, Ochorus Originals; *The Key Teachings of Corrie ten Boom*, Ochorus Originals
+- **Ch. 15, *Open My Eyes to Your Word***: *Fox’s Book of Martyrs*, John Foxe; *Foxe’s Book of Martyrs (For Teens)*, John Foxe; *What the Bible Teaches*, R. A. Torrey
+- **Ch. 16, *Praying for Those Who Burn You***: *Fox’s Book of Martyrs*, John Foxe; *Jesus, Teacher of Prayer*, Ochorus Originals; *The Key Teachings of Corrie ten Boom*, Ochorus Originals
 - **Ch. 17, *"Speak, for Your Servant Is Listening"***: *The Imitation of Christ*, Thomas à Kempis; *The Pursuit of God*, A. W. Tozer
 
 ### Volume 6
@@ -2361,7 +2361,7 @@ The books in the Ochorus library that each chapter recommends, volume by volume,
 - **Ch. 1, *Too Busy Not to Pray***: *Table Talk*, Martin Luther; *Purpose in Prayer*, E. M. Bounds; *The Key Teachings of Martin Luther*, Ochorus Originals
 - **Ch. 2, *A Simple Way to Pray***: *The Large Catechism*, Martin Luther; *The Small Catechism*, Martin Luther; *The Key Teachings of Martin Luther*, Ochorus Originals
 - **Ch. 3, *The Principal Exercise of Faith***: *Institutes of the Christian Religion*, John Calvin; *The Key Teachings of John Calvin*, Ochorus Originals
-- **Ch. 4, *Praying with the Mind Also***: *Fox's Book of Martyrs*, John Foxe; *Foxe’s Book of Martyrs (For Teens)*, John Foxe
+- **Ch. 4, *Praying with the Mind Also***: *Fox’s Book of Martyrs*, John Foxe; *Foxe’s Book of Martyrs (For Teens)*, John Foxe
 - **Ch. 5, *Give Me Scotland***: *Lectures to My Students*, Charles H. Spurgeon; *The Necessity of Prayer*, E. M. Bounds; *The Key Teachings of John Calvin*, Ochorus Originals
 - **Ch. 6, *Prayer as Friendship***: *Interior Castle*, Teresa of Ávila; *The Imitation of Christ*, Thomas à Kempis; *Jesus, Teacher of Prayer*, Ochorus Originals
 - **Ch. 7, *The Dark Night***: *Thoughts for the Quiet Hour*, Dwight L. Moody; *Sermons on Several Occasions*, John Wesley; *Waiting on God*, Andrew Murray
@@ -2372,7 +2372,7 @@ The books in the Ochorus library that each chapter recommends, volume by volume,
 - **Ch. 12, *Taste and See***: *Our Daily Walk*, F. B. Meyer; *Men Who Tended the Flock*, Ochorus Originals; *Evening by Evening*, Charles H. Spurgeon
 - **Ch. 13, *The Bruised Reed***: *The Bruised Reed*, Richard Sibbes; *Holiness*, J. C. Ryle
 - **Ch. 14, *Set Your Mind on Things Above***: *The Saints’ Everlasting Rest*, Richard Baxter; *The Reformed Pastor*, Richard Baxter; *The Key Teachings of Richard Baxter*, Ochorus Originals
-- **Ch. 15, *A Heart Without Words***: *Grace Abounding to the Chief of Sinners*, John Bunyan; *The Pilgrim's Progress*, John Bunyan; *The Key Teachings of John Bunyan*, Ochorus Originals
+- **Ch. 15, *A Heart Without Words***: *Grace Abounding to the Chief of Sinners*, John Bunyan; *The Pilgrim’s Progress*, John Bunyan; *The Key Teachings of John Bunyan*, Ochorus Originals
 - **Ch. 16, *Among the Pots and Pans***: *The Practice of the Presence of God*, Brother Lawrence; *The Practice of the Presence of God (For Teens)*, Brother Lawrence
 - **Ch. 17, *Prayer in the Fire***: *Sermons on Several Occasions*, John Wesley; *Foxe’s Book of Martyrs (For Teens)*, John Foxe
 
@@ -2398,7 +2398,7 @@ The books in the Ochorus library that each chapter recommends, volume by volume,
 
 ### Volume 8
 
-- **Ch. 1, *A Prayer Meeting in the Rain***: *The Evangelization of the World in This Generation*, John R. Mott; *Fox's Book of Martyrs*, John Foxe
+- **Ch. 1, *A Prayer Meeting in the Rain***: *The Evangelization of the World in This Generation*, John R. Mott; *Fox’s Book of Martyrs*, John Foxe
 - **Ch. 2, *The Man Who Prayed Ahead***: *Memoirs of Rev. Charles G. Finney*, Charles G. Finney; *Lectures on Revivals of Religion*, Charles G. Finney
 - **Ch. 3, *A Covenant with God***: *The Two Covenants*, Andrew Murray; *Spurgeon on the Holy Spirit*, Charles H. Spurgeon
 - **Ch. 4, *My Soul Thirsts for You***: *Power Through Prayer*, E. M. Bounds; *Lectures to My Students*, Charles H. Spurgeon
@@ -2425,9 +2425,9 @@ The books in the Ochorus library that each chapter recommends, volume by volume,
 - **Ch. 2, *Your Daughters Will Prophesy***: *Portraits of Courage – Pandita Ramabai*, Ochorus Originals; *Memoirs of Mrs. Zilpha Elaw*, Zilpha Elaw
 - **Ch. 3, *A Stable on Azusa Street***: *Baptism with the Holy Spirit*, R. A. Torrey; *Amanda Smith: An Autobiography*, Amanda Berry Smith; *The Holy Spirit, or Power from on High*, A. B. Simpson
 - **Ch. 4, *Everyone Praying Aloud Together***: *Homilies on the First Epistle of John*, Augustine of Hippo; *Prevailing Prayer*, Dwight L. Moody
-- **Ch. 5, *At the Break of Dawn***: *The Pilgrim's Progress*, John Bunyan; *The Inner Chamber*, Andrew Murray
+- **Ch. 5, *At the Break of Dawn***: *The Pilgrim’s Progress*, John Bunyan; *The Inner Chamber*, Andrew Murray
 - **Ch. 6, *Sowing in Tears***: *Portraits of Courage – Praying Hyde*, Ochorus Originals; *The Cheque Book of the Bank of Faith*, Charles H. Spurgeon
-- **Ch. 7, *Prayer Is Breathing***: *At the Master's Feet*, Sadhu Sundar Singh; *Reality and Religion*, Sadhu Sundar Singh
+- **Ch. 7, *Prayer Is Breathing***: *At the Master’s Feet*, Sadhu Sundar Singh; *Reality and Religion*, Sadhu Sundar Singh
 - **Ch. 8, *Let the Children Come***: *Things as They Are*, Amy Carmichael; *Portraits of Courage – Amy Carmichael*, Ochorus Originals
 - **Ch. 9, *Only Believe***: *Ever-Increasing Faith*, Smith Wigglesworth; *With Christ in the School of Prayer*, Andrew Murray
 - **Ch. 10, *Standing in the Gap for a World at War***: *Men of Prayer*, Ochorus Originals; *The Two Covenants*, Andrew Murray
@@ -2459,7 +2459,7 @@ The books in the Ochorus library that each chapter recommends, volume by volume,
 - **Ch. 13, *The 10/40 Window***: *The Evangelization of the World in This Generation*, John R. Mott; *The Ministry of Intercession*, Andrew Murray
 - **Ch. 14, *Pray for the Peace of the City***: *Prevailing Prayer*, Dwight L. Moody; *Memoirs of Rev. Charles G. Finney*, Charles G. Finney
 - **Ch. 15, *The Fire Is Lit Again***: *An All-Round Ministry*, Charles H. Spurgeon; *Reality and Religion*, Sadhu Sundar Singh; *The Fire on the Altar*, Ochorus Originals
-- **Ch. 16, *Your Kingdom Come***: *The Possibilities of Prayer*, E. M. Bounds; *The Lord's Prayer*, Thomas Watson
+- **Ch. 16, *Your Kingdom Come***: *The Possibilities of Prayer*, E. M. Bounds; *The Lord’s Prayer*, Thomas Watson
 - **Ch. 17, *All Night Before God***: *Evening by Evening*, Charles H. Spurgeon; *Jesus, Teacher of Prayer*, Ochorus Originals; *How to Pray*, R. A. Torrey
 - **Ch. 18, *Prayer in a Shipping Container***: *Devoted to Prayer*, Ochorus Originals; *Christ the Healer*, F. F. Bosworth; *Faithful unto Death*, Ochorus Originals
 - **Ch. 19, *Not Bowing to the Image***: *Expository Thoughts on Matthew*, J. C. Ryle; *Prayer and Praying Men*, E. M. Bounds; *Faithful unto Death*, Ochorus Originals
