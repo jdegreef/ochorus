@@ -18,7 +18,9 @@
 	 *   - either way, until the email is on: the calendar view, which makes the
 	 *     Google / .ics reminders with no account at all.
 	 * The end of each plan day still offers the email (PlanDayRemind) to a
-	 * reader who passed it by here.
+	 * reader who passed it by here. Once the plan is started the plan page
+	 * keeps this line for a signed-in reader, as where they see and change
+	 * the reminder time.
 	 */
 	let { slug }: { slug: string } = $props();
 
