@@ -807,6 +807,7 @@
   "book_meta_fallback": "%title% — %name%. Читайте безкоштовно на Ochorus.",
   "book_meta_download": "Безкоштовне завантаження у форматі %formats%.",
   "book_title_tag": "%title% — %name%. Читайте безкоштовно онлайн — Ochorus",
+  "book_title_tag_imprint": "%title%. Читайте безкоштовно онлайн — Ochorus",
   "chapter_title_tag": "%chapter% — %title% — %name% — Ochorus",
   "book_other_titles": "Інші назви",
   "book_about_work": "Про цю книгу",

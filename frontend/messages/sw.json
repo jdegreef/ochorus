@@ -807,6 +807,7 @@
   "book_meta_fallback": "%title% na %name% — soma bure kwenye Ochorus.",
   "book_meta_download": "Pakua bure kwa %formats%.",
   "book_title_tag": "%title% na %name% — soma bure mtandaoni — Ochorus",
+  "book_title_tag_imprint": "%title% — soma bure mtandaoni — Ochorus",
   "chapter_title_tag": "%chapter% — %title% na %name% — Ochorus",
   "book_other_titles": "Vichwa vingine",
   "book_about_work": "Kuhusu kitabu hiki",
