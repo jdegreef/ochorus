@@ -3,7 +3,7 @@
  "slug": "stepping-stones-2",
  "language": "ja",
  "job_issue": 8106,
- "pull_request": null,
+ "pull_request": 10332,
  "note": [
   "Scripture is the Open Word Bible (OWB), Balanced edition, Japanese, fetched offline (owb-ja) and pasted verbatim wherever the author quotes or recites a verse; each mined span was checked by script as a character-exact substring of the OWB verse. His many echoes, re-personed verses and paraphrases are self-rendered. Two places argue from KJV wording OWB does not have and are self-rendered on purpose: Gal 5:22 (\"faith\" where OWB reads 誠実) and Heb 11:1 (\"substance\" where OWB reads 確信). 1 Pet 3:15 follows OWB's verse division, which puts \"with gentleness and respect\" in 3:16, so the pasted verse ends at 備えていなさい。",
   "AI-translated (job #8106) in parallel chapter batches from one shared glossary, then reconciled across the book: one katakana form per person, place and organisation (ギャレス・エヴァンズ, アン, アナスタシス号, YWAM, トロント・ヘブライ・アカデミー), 定め for the \"appointments\" refrain, 資格証明書 for the Letter of Standing, closing quotation marks without 。. Prose in です・ます, first person わたし. Chapter study questions and the book Q&A are translated too. Slips in the English are rendered as written and listed in the PR, among them Rotterdam/Amsterdam as the port of joining, dating inconsistencies in ch. 25, \"Hillel and Shimei\" for Shammai, \"Christo Rey\" for Cristo Redentor, the date line \"west\" of Australia, Dominica for Hispaniola, and Nicky Cruz named as author of The Cross and the Switchblade. Awaiting native review."
