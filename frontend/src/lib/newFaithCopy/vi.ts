@@ -74,6 +74,56 @@ const copy: NewFaithCopy = {
 			'Hãy đến nhà thờ. Hỏi người đã gửi trang này cho bạn xem họ đi nhà thờ nào.'
 		]
 	},
+	hardDay: {
+		button: 'Một ngày khó khăn?',
+		heading: 'Có chuyện gì vậy?',
+		chips: {
+			again: 'Tôi lại vấp ngã',
+			doubt: 'Tôi có những nghi ngờ',
+			nothing: 'Tôi chẳng cảm thấy gì',
+			far: 'Đức Chúa Trời dường như ở xa'
+		},
+		readNext: 'Đọc tiếp',
+		close: 'Đóng'
+	},
+	newLife: {
+		ask: 'Bạn tin Chúa khi nào?',
+		askNote:
+			'Nếu bạn biết ngày đó, hãy thêm vào, chúng tôi sẽ cùng bạn đếm ngày. Nó chỉ lưu trên điện thoại này.',
+		dateLabel: 'Ngày bạn tin Chúa',
+		set: 'Lưu ngày',
+		change: 'Đổi ngày',
+		clear: 'Xóa ngày',
+		day: 'Ngày %n% trong đời sống mới của bạn',
+		dayShort: 'Ngày %n%',
+		since: 'Bạn tin Chúa vào %d%.',
+		trackLabel: 'Cột mốc',
+		milestones: {
+			week: 'Một tuần với Chúa Giê-xu',
+			month: 'Một tháng với Chúa Giê-xu',
+			hundred: 'Một trăm ngày với Chúa Giê-xu',
+			year: 'Một năm với Chúa Giê-xu'
+		},
+		milestoneBody: 'Bạn đã đọc, cầu nguyện và bước tiếp. Mọi Cơ Đốc nhân đều lớn lên như thế.',
+		save: 'Lưu tấm thẻ',
+		send: 'Gửi cho %name%',
+		sendMessage:
+			'Hôm nay là ngày %n% trong đời sống mới của tôi với Chúa Giê-xu. Cảm ơn bạn đã gửi cho tôi trang ấy.',
+		later: 'Để sau'
+	},
+	sender: {
+		heading: 'Thêm tên bạn và một lời nhắn',
+		body: 'Khi mở liên kết của bạn, họ sẽ thấy lời bạn ở đầu trang.',
+		name: 'Tên bạn',
+		note: 'Lời nhắn ngắn (không bắt buộc)',
+		linkLabel: 'Liên kết của bạn',
+		copy: 'Sao chép liên kết',
+		copied: 'Đã sao chép',
+		banner: '%name% đã gửi trang này cho bạn'
+	},
+	baptism:
+		'Hãy hỏi hội thánh của bạn về phép báp-têm. Đó là cách Cơ Đốc nhân luôn tuyên bố trước người khác rằng mình thuộc về Chúa Giê-xu.',
+	teens: 'Bạn là thiếu niên? Có một kế hoạch được viết cho bạn.',
 	startPlan: 'Bắt đầu Ngày 1 tối nay',
 	planMeta: 'Mới tin Chúa: mỗi ngày một bài đọc ngắn trong %n% ngày.',
 	firstBookEyebrow: 'Quyển sách đầu tiên của bạn',

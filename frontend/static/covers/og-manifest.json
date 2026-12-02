@@ -27966,6 +27966,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/stepping-stones-2": {
+			"ground": "e05a4e444918070009cf1be20893c33439f2a096f70d3184af53cc6c4a21677f",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "3883a364a307f0264438166ce7c30b67e84bb48034ed48e8dd6d22fd92d1b6f9",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
+		},
 		"ja/talks-to-the-farmer-children": {
 			"ground": "f91d879811a6bf42d8957fc0c57d9b40931679e3fbb093adcf361466dd36dcf7",
 			"style": "young",
