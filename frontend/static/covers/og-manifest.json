@@ -27484,6 +27484,45 @@
 				484
 			]
 		},
+		"ja/key-teachings-of-gareth-evans": {
+			"ground": "7d00c95c13894529a486ec4a667653f3138e566f33750bd394d91945c50cf421",
+			"style": "originals",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "92221533635ddd36c02086eb8a04d74d163836e3eabd4c8d6bc900855af2b428",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[151, 106, 449, 135]
+				],
+				"title": [
+					[172, 181, 428, 244],
+					[146, 251, 454, 314],
+					[171, 320, 326, 383],
+					[326, 320, 429, 383]
+				],
+				"subtitle": [
+					[111, 453, 222, 481],
+					[222, 453, 311, 481],
+					[311, 453, 422, 481],
+					[422, 453, 489, 481]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				178,
+				484
+			]
+		},
 		"ja/men-and-women-who-gave-everything-2": {
 			"ground": "8982564b0d519ad4babdfca7f49bda95ef8c6193b85f0409e00dc6b46a0cc6b6",
 			"style": "originals",
