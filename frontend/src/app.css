@@ -2033,6 +2033,47 @@ nav.appnav .brand {
 nav.appnav .brand:hover {
 	text-decoration: none;
 }
+/* The brand and, in the installed app, the Back button before it (appNav):
+   one grid cell, so the bar's three-track grid is unchanged. */
+nav.appnav .navstart {
+	display: flex;
+	align-items: center;
+	gap: 0.25rem;
+	min-width: 0;
+}
+nav.appnav .appback {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.1rem;
+	min-height: 2.75rem;
+	padding-block: 0;
+	padding-inline: 0.15rem 0.5rem;
+	margin-inline-start: -0.4rem;
+	background: none;
+	border: 0;
+	border-radius: var(--radius-pill);
+	color: var(--accent);
+	font-size: var(--fs-body);
+	font-weight: 600;
+	cursor: pointer;
+	min-width: 0;
+}
+nav.appnav .appback:hover {
+	background: var(--surface);
+}
+nav.appnav .appback-label {
+	max-width: 11rem;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+/* A phone's bar has room for the chevron only; its label is the button's
+   aria-label and title. */
+@media (max-width: 519.98px) {
+	nav.appnav .appback-label {
+		display: none;
+	}
+}
 /* On desktop the menu is the grid's auto middle track — it shrinks to the
    links it wraps and rides the bar's centre (see .appnav-inner / .navlinks).
    On a phone it becomes the full-width drawer (media query below). */

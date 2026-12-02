@@ -1,6 +1,8 @@
 <script lang="ts">
-	import { scrollEdges } from '$lib/actions/scrollEdges';
+	import { revealInStrip, scrollEdges } from '$lib/actions/scrollEdges';
+	import { hydrateSrc } from '$lib/hydrateSrc';
 	import { i18n } from '$lib/i18n.svelte';
+	import { TOPIC_META } from '$lib/emblemNames';
 
 	/**
 	 * The in-place topic filter for a shelf: an "All topics" chip plus one toggle
@@ -14,12 +16,12 @@
 	 * Shown only when the shelf spans more than one topic — a single-topic shelf
 	 * has nothing to filter, so the guard lives here rather than at each call site.
 	 *
-	 * From sm up the chips wrap, and a shelf with ~30 topics (Books, when it
-	 * still used this row) wrapped to four rows between the toolbar and the
-	 * list. So beyond COLLAPSE_AT the extra chips
-	 * sit behind a "Show N more" chip (a selected one always stays visible). On a
-	 * phone the row already scrolls sideways (.chip-scroller), so every chip is
-	 * shown there and the toggle is hidden.
+	 * One line at every width, scrolling sideways with a faded edge (sermons
+	 * 30 ideas, #9): it used to wrap from sm and hide extras behind a dashed
+	 * "Show N more" chip, two rows between the toolbar and the list. A topic
+	 * with curated art (TOPIC_META) wears its emblem and a wash of its accent,
+	 * as TopicPill does on the home page — the static file, not <Emblem>,
+	 * which would pull all of EMBLEM_ART into the page for 20px marks.
 	 */
 	let {
 		topics,
@@ -34,13 +36,24 @@
 	} = $props();
 
 	const t = i18n.t;
-	const COLLAPSE_AT = 6;
-	let expanded = $state(false);
-	const extra = $derived(Math.max(0, topics.length - COLLAPSE_AT));
+
+	// The pressed chip may sit past the edge (a shared link, Back): bring it
+	// into view whenever the selection changes.
+	let row = $state<HTMLElement>();
+	$effect(() => {
+		if (row && selected)
+			revealInStrip(row, row.querySelector<HTMLElement>('[aria-pressed="true"]'));
+	});
 </script>
 
 {#if topics.length > 1}
-	<div class="chip-scroller mb-6" use:scrollEdges aria-label={t('books.filterTopic')} role="group">
+	<div
+		class="cover-rail one-line mb-6"
+		bind:this={row}
+		use:scrollEdges
+		aria-label={t('books.filterTopic')}
+		role="group"
+	>
 		<span class="eyebrow text-muted me-1">{t('common.topics')}</span>
 		<button
 			class="chip"
@@ -50,43 +63,57 @@
 		>
 			{t('books.topicAll')}
 		</button>
-		{#each topics as tc, i (tc.slug)}
+		{#each topics as tc (tc.slug)}
+			{@const meta = TOPIC_META[tc.slug]}
 			<button
 				class="chip"
-				class:topic-extra={!expanded && i >= COLLAPSE_AT && selected !== tc.slug}
+				class:has-emblem={meta}
 				class:active={selected === tc.slug}
+				style:--topic-accent={meta?.accent}
 				onclick={() => onSelect(selected === tc.slug ? '' : tc.slug)}
 				aria-pressed={selected === tc.slug}
 			>
+				{#if meta}
+					<img
+						src="/emblems/{meta.emblem}.svg"
+						alt=""
+						width="20"
+						height="20"
+						loading="lazy"
+						use:hydrateSrc={{ src: `/emblems/${meta.emblem}.svg` }}
+					/>
+				{/if}
 				{tc.title}
 			</button>
 		{/each}
-		{#if extra}
-			<button
-				class="chip topic-toggle"
-				aria-expanded={expanded}
-				onclick={() => (expanded = !expanded)}
-			>
-				{expanded ? t('search.showLess') : t('bios.showMore').replace('%n%', String(extra))}
-			</button>
-		{/if}
 	</div>
 {/if}
 
 <style>
-	/* From sm up (where the chips wrap): collapsed extras are hidden and the
-	   toggle is shown. On a phone the row scrolls, so all chips show and the
-	   toggle is not needed. */
-	.topic-toggle {
-		display: none;
-		border-style: dashed;
+	/* One scrolling line at every width: a .cover-rail (faded edge and no
+	   scrollbar on a phone; a desktop keeps its native scrollbar, so a mouse
+	   can reach the far chips), laid out as the chip row. */
+	.one-line {
+		display: flex;
+		align-items: center;
+		gap: 0.375rem;
 	}
-	@media (min-width: 640px) {
-		.topic-extra {
-			display: none;
-		}
-		.topic-toggle {
-			display: inline-flex;
-		}
+	.one-line > * {
+		flex-shrink: 0;
+	}
+	/* The wash tints the ground and edge only, never the text (TopicPill). */
+	.has-emblem:not(.active) {
+		background: color-mix(in srgb, var(--topic-accent) 9%, var(--surface));
+		border-color: color-mix(in srgb, var(--topic-accent) 28%, var(--border));
+	}
+	.has-emblem {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		padding-block: 0.2rem;
+		padding-inline-start: 0.45rem;
+	}
+	img {
+		flex: none;
 	}
 </style>

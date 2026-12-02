@@ -4,6 +4,7 @@
 	import { SITE_URL } from '$lib/config';
 	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '$lib/seo';
 	import PageHeader from '$lib/components/PageHeader.svelte';
+	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import EmptyState from '$lib/components/EmptyState.svelte';
 	import AccountCta from '$lib/components/AccountCta.svelte';
@@ -58,6 +59,7 @@
 />
 
 <div class="page-col px-5 py-10">
+	<Breadcrumb items={crumbs} />
 	<PageHeader
 		title={t('quotes.byTopic')}
 		tagline={t('quotes.topicsTagline')}
