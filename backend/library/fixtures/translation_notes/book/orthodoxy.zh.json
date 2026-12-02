@@ -1,0 +1,137 @@
+{
+    "kind": "book",
+    "slug": "orthodoxy",
+    "language": "zh",
+    "job_issue": null,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "John 8:11",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Psalms 85:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Matthew 5:5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "John 19:24",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "John 19:23",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Luke 1:52",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Deuteronomy 6:5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Job 3:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Proverbs 23:26",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Song of Songs 6:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Psalms 104:21",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Acts 26:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Exodus 20:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Luke 9:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Timothy 1:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Matthew 18:22",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Ecclesiastes 3:19",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 John 2:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Luke 19:40",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Ephesians 1:4",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Job 38:11",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "Psalms 146:3",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Luke 14:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Matthew 26:41",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Genesis 2:18",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Matthew 4:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        }
+    ]
+}

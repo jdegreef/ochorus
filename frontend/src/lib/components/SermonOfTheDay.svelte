@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { listSermonPicks, type SermonPick } from '$lib/library-public';
+	import { getSermonOutline, listSermonPicks, type SermonPick } from '$lib/library-public';
+	import Portrait from '$lib/components/Portrait.svelte';
 	import { getLang } from '$lib/lang.svelte';
 	import { readingTime } from '$lib/reading';
 	import { i18n } from '$lib/i18n.svelte';
@@ -27,25 +28,139 @@
 	// is always fetched fresh, even there: the shelf's own copy is the
 	// prerendered snapshot, and picking from a list of a different length
 	// than the home page's would show two different sermons of the day.
-	let { embedded = false, reserve = false }: { embedded?: boolean; reserve?: boolean } =
-		$props();
+	let {
+		embedded = false,
+		reserve = false,
+		band = false
+	}: {
+		embedded?: boolean;
+		reserve?: boolean;
+		/**
+		 * The Sermons shelf's pulpit band (sermons 30 ideas, #1): the night
+		 * ground, the preacher's text above the title, and the sermon's own
+		 * outline as I, II, III… from its main points, fetched for this one
+		 * sermon after the pick (`?fields=outline`, never the body). A narrow
+		 * box (the desktop rail, a phone) drops the outline by container width.
+		 */
+		band?: boolean;
+	} = $props();
 
 	let pick = $state<SermonPick | null>(null);
 	// The fetch has answered (with a pick or without): a reserve that would
 	// otherwise shimmer "loading" for good after a failed or empty fetch goes.
 	let settled = $state(false);
+	let outline = $state<string[]>([]);
+	let bandEl = $state<HTMLElement>();
+	// The width below which the band's container query hides the outline
+	// (the desktop rail, a phone): no fetch for points nobody would see.
+	const OUTLINE_MIN_REM = 30;
+	let outlineAsked = false;
+
+	/** The band's content box is wide enough to show the outline. */
+	function wide(el: HTMLElement): boolean {
+		const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+		const box = getComputedStyle(el);
+		const inner =
+			el.clientWidth - parseFloat(box.paddingInlineStart) - parseFloat(box.paddingInlineEnd);
+		return inner > OUTLINE_MIN_REM * rem;
+	}
+
+	async function loadOutline(slug: string) {
+		outlineAsked = true;
+		try {
+			outline = (await getSermonOutline(slug, getLang())).main_points ?? [];
+		} catch {
+			outline = [];
+		}
+	}
 
 	onMount(async () => {
+		let p: SermonPick | null = null;
 		try {
-			pick = pickDailySermon(await listSermonPicks(getLang()), new Date());
+			p = pickDailySermon(await listSermonPicks(getLang()), new Date());
 		} catch {
-			pick = null;
+			p = null;
 		}
+		// Measured on the skeleton, which holds the outline's room: when the
+		// band will show the outline, the band lands once with it.
+		if (band && p && bandEl && wide(bandEl)) await loadOutline(p.slug);
+		pick = p;
 		settled = true;
+	});
+
+	// A band that was narrow or hidden at first (a filtered shelf hides the
+	// rail; a phone turned sideways) fetches its outline once it widens.
+	$effect(() => {
+		const el = bandEl;
+		if (!band || !pick || !el || outlineAsked) return;
+		const slug = pick.slug;
+		const ro = new ResizeObserver(() => {
+			if (!outlineAsked && wide(el)) {
+				ro.disconnect();
+				loadOutline(slug);
+			}
+		});
+		ro.observe(el);
+		return () => ro.disconnect();
 	});
 </script>
 
-{#if pick}
+{#if pick && band}
+	<a
+		href={localizeHref(`/sermons/${pick.slug}`)}
+		class="sotd-band night-band hover:no-underline"
+		bind:this={bandEl}
+	>
+		<div class="sotd-text">
+			<p class="eyebrow sotd-eyebrow">{t('home.sermonOfDay')}</p>
+			{#if pick.scripture_ref}<p class="sotd-ref">{pick.scripture_ref}</p>{/if}
+			<h2 class="sotd-title">{pick.title}</h2>
+			<p class="sotd-meta">
+				{pick.author.name}{' · '}<span class="whitespace-nowrap">
+					{readingTime(pick.word_count)}
+				</span>
+			</p>
+			{#if outline.length}
+				<ol class="sotd-outline">
+					{#each outline as point, i (i)}<li>{point}</li>{/each}
+				</ol>
+			{/if}
+			<span class="sotd-cta">{t('sermons.readSermon')}</span>
+		</div>
+		<Portrait
+			slug={pick.author.slug}
+			name={pick.author.name}
+			url={pick.author.photo_url}
+			px={112}
+			tone="color"
+			decorative
+			loading="eager"
+			class="sotd-face"
+			initialsClass="text-h3"
+		/>
+	</a>
+{:else if band && reserve && !settled}
+	<!-- The band's shape while the pick lands: the eyebrow is the same every
+	     day, so it prints at build time; title and byline are bars. -->
+	<div class="sotd-band night-band" aria-hidden="true" bind:this={bandEl}>
+		<div class="sotd-text">
+			<p class="eyebrow sotd-eyebrow">{t('home.sermonOfDay')}</p>
+			<p class="sotd-ref"><span class="skeleton inline-block w-1/4 rounded-md">&nbsp;</span></p>
+			<div class="sotd-title">
+				<span class="skeleton inline-block w-3/5 rounded-md">&nbsp;</span>
+			</div>
+			<p class="sotd-meta"><span class="skeleton inline-block w-2/5 rounded-md">&nbsp;</span></p>
+			<!-- The outline's and the button's room, hidden with them when narrow. -->
+			<ol class="sotd-outline">
+				{#each [70, 60, 75, 55] as w, i (i)}<li>
+						<span class="skeleton inline-block rounded-md" style:width="{w}%">&nbsp;</span>
+					</li>{/each}
+			</ol>
+			<span class="sotd-cta skeleton">&nbsp;</span>
+		</div>
+		<span class="sotd-face skeleton rounded-full"></span>
+	</div>
+{:else if pick}
 	<section class={embedded ? '' : 'page-col px-5 pt-14'}>
 		<!-- The plate IS this panel's card, so the hover affordance the old
 		     bordered box had has to live here — the plate itself heads a page
@@ -70,7 +185,9 @@
 					     its leading whitespace trimmed by the compiler, which rendered
 					     "A. B. Simpson· 1 Kings" with the space missing. -->
 					{pick.author.name}{#if pick.scripture_ref}{` · ${pick.scripture_ref}`}{/if}
-					· {readingTime(pick.word_count)}{#if LISTEN_ENABLED}{` — ${t('home.sermonReadOrListen')} ▶`}{/if}
+					· {readingTime(
+						pick.word_count
+					)}{#if LISTEN_ENABLED}{` — ${t('home.sermonReadOrListen')} ▶`}{/if}
 				</p>
 			</SermonPlate>
 		</a>
@@ -85,14 +202,131 @@
 	<div class="sotw-placeholder rounded-card border border-border" aria-hidden="true">
 		<div class="min-w-0 flex-1">
 			<p class="eyebrow mb-2 text-accent">{t('home.sermonOfDay')}</p>
-			<div class="text-h2 mb-1"><span class="skeleton inline-block w-3/5 rounded-md">&nbsp;</span></div>
-			<div class="text-small"><span class="skeleton inline-block w-2/5 rounded-md">&nbsp;</span></div>
+			<div class="text-h2 mb-1">
+				<span class="skeleton inline-block w-3/5 rounded-md">&nbsp;</span>
+			</div>
+			<div class="text-small">
+				<span class="skeleton inline-block w-2/5 rounded-md">&nbsp;</span>
+			</div>
 		</div>
 		<span class="sotw-chip skeleton rounded-full"></span>
 	</div>
 {/if}
 
 <style>
+	/* The pulpit band: the shared night ground (.night-band's tokens), as a
+	   card rather than a page band, so its band rhythm is reset here. A query
+	   container, so the rail's narrow column can drop the outline. */
+	.sotd-band.night-band {
+		display: flex;
+		align-items: center;
+		gap: 1.25rem;
+		margin: 0;
+		padding: 1.4rem 1.5rem;
+		border-radius: var(--radius-card);
+		container-type: inline-size;
+		color: var(--text);
+		text-decoration: none;
+	}
+	.sotd-text {
+		flex: 1;
+		min-width: 0;
+	}
+	.sotd-eyebrow {
+		color: var(--gold);
+	}
+	.sotd-ref {
+		margin-block-start: 0.6rem;
+		font-family: var(--font-display);
+		font-size: var(--fs-h3);
+		font-variant-caps: all-small-caps;
+		letter-spacing: 0.06em;
+		line-height: 1;
+		color: var(--gold);
+	}
+	.sotd-title {
+		margin-block-start: 0.25rem;
+		font-family: var(--font-display);
+		font-size: var(--fs-h1);
+		font-weight: 600;
+		line-height: 1.1;
+		text-wrap: balance;
+	}
+	.sotd-meta {
+		margin-block-start: 0.35rem;
+		font-size: var(--fs-small);
+		color: var(--muted);
+	}
+	.sotd-outline {
+		margin-block: 1rem 0;
+		padding-block-start: 0.85rem;
+		padding-inline-start: 2.2em;
+		border-block-start: 1px solid var(--border-strong);
+		list-style: upper-roman;
+		font-family: var(--font-display);
+		font-size: var(--fs-body);
+		line-height: 1.4;
+	}
+	.sotd-outline li + li {
+		margin-block-start: 0.4rem;
+	}
+	.sotd-outline li::marker {
+		color: var(--gold);
+		font-weight: 600;
+	}
+	.sotd-cta {
+		display: inline-block;
+		margin-block-start: 1rem;
+		padding: 0.45rem 1.1rem;
+		border-radius: var(--radius-pill);
+		background: var(--text);
+		color: var(--bg);
+		font-size: var(--fs-small);
+		font-weight: 600;
+		transition: background var(--duration-fast);
+	}
+	.sotd-band:hover .sotd-cta,
+	.sotd-band:focus-visible .sotd-cta {
+		background: var(--accent);
+	}
+	.sotd-band:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: 2px;
+	}
+	.sotd-band :global(.sotd-face) {
+		flex: none;
+		width: 7rem;
+		height: 7rem;
+		padding: 3px;
+		background: var(--bg);
+		border: 1.5px solid var(--gold);
+		border-radius: var(--radius-pill);
+	}
+	/* The rail (18–20rem) and a phone: no outline or button, a smaller face.
+	   (30rem is OUTLINE_MIN_REM above: below it the outline isn't fetched.) */
+	@container (max-width: 30rem) {
+		.sotd-outline,
+		.sotd-cta {
+			display: none;
+		}
+		.sotd-title {
+			font-size: var(--fs-h2);
+		}
+		.sotd-band :global(.sotd-face) {
+			width: 4rem;
+			height: 4rem;
+		}
+	}
+	/* The rail itself (20rem less padding): a tighter card. */
+	@container (max-width: 19rem) {
+		.sotd-title {
+			font-size: var(--fs-h3);
+		}
+		.sotd-band :global(.sotd-face) {
+			width: 3.25rem;
+			height: 3.25rem;
+		}
+	}
 	/* The compact plate's resting height, measured: eyebrow, a one-line h2 and
 	   the byline on desktop (114px); at phone width (SermonPlate's 30rem
 	   breakpoint) the title wraps to two lines (166px). A very long title on a

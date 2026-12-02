@@ -15,9 +15,9 @@
 	 * same wherever it is listed (one reading-time figure: the shared
 	 * `readingTime()`, never a page's own `word_count / 200`).
 	 *
-	 * A plain list row (design review #8): the title in the serif, ONE muted
-	 * meta line — preacher · passage · length — and one clamped line of the
-	 * "In brief". Hairlines between rows come from the list wrapper
+	 * A plain list row (design review #8): the passage as a small-caps kicker
+	 * (sermons 30 ideas #6), the title in the serif, ONE muted meta line —
+	 * preacher · length — and the "In brief" clamped to a line (two from sm). Hairlines between rows come from the list wrapper
 	 * (`.sermon-list`, below). The whole row is the link; there is nothing else
 	 * to click. It replaced a bordered card with an era rail, a passage
 	 * monogram, the passage again in capitals, a dotted leader and a chevron
@@ -46,6 +46,11 @@
 	// brief stays out of both, so a links list or rotor reads the title, not a
 	// 400-character paragraph (the clamp only hides it visually).
 	const uid = $props.id();
+	// The kicker (design: sermons 30 ideas, #6 and #14): the text a sermon was
+	// preached on rides above its title, as an old sermon volume heads each
+	// discourse. A sermon with no stated text takes its first topic instead, in
+	// italic, so its row keeps the list's rhythm.
+	const kickerTopic = $derived(sermon.scripture_ref ? '' : (sermon.topics?.[0]?.title ?? ''));
 </script>
 
 <a
@@ -53,7 +58,7 @@
 	class:with-face={showAuthor}
 	href={localizeHref(`/sermons/${sermon.slug}`)}
 	aria-labelledby="{uid}-t"
-	aria-describedby="{uid}-m"
+	aria-describedby={sermon.scripture_ref ? `${uid}-k ${uid}-m` : `${uid}-m`}
 >
 	{#if showAuthor}
 		<Portrait
@@ -67,19 +72,22 @@
 		/>
 	{/if}
 	<div class="sermon-row-text">
+		{#if sermon.scripture_ref}
+			<span id="{uid}-k" class="sermon-row-ref">{sermon.scripture_ref}</span>
+		{:else if kickerTopic}
+			<span class="sermon-row-ref topic" aria-hidden="true">{kickerTopic}</span>
+		{/if}
 		<!-- The <h3> keeps the title's heading semantics under the page's h2s. -->
 		<h3 id="{uid}-t" class="sermon-row-title">{sermon.title}</h3>
 		<!-- Spaces are explicit ({' '}) around each dot, so the gap is even and a
 		     screen reader's description still separates the segments. -->
-		<span id="{uid}-m" class="sermon-row-meta"
-			>{#if showAuthor}<span>{sermon.author.name}</span>{' '}<span class="sep" aria-hidden="true">·</span>{' '}{/if}{#if sermon.scripture_ref}<span
-					>{sermon.scripture_ref}</span
-				>{' '}<span class="sep" aria-hidden="true">·</span>{' '}{/if}<span class="whitespace-nowrap"
-				>{readingTime(sermon.word_count)}</span
-			></span
-		>
+		<span id="{uid}-m" class="sermon-row-meta">
+			{#if showAuthor}<span>{sermon.author.name}</span>{' '}<span class="sep" aria-hidden="true">
+					·
+				</span>{' '}{/if}<span class="whitespace-nowrap">{readingTime(sermon.word_count)}</span>
+		</span>
 		{#if sermon.summary}
-			<span class="sermon-row-brief line-clamp-1">{sermon.summary}</span>
+			<span class="sermon-row-brief line-clamp-1 sm:line-clamp-2">{sermon.summary}</span>
 		{/if}
 	</div>
 </a>
@@ -136,10 +144,31 @@
 		color: var(--muted);
 		font-variant-numeric: tabular-nums;
 	}
+	/* The text, in small capitals where the script has them (a no-op in the
+	   scripts that don't), muted, so the serif title still leads the row. */
+	.sermon-row-ref {
+		display: block;
+		margin-block-end: 0.1rem;
+		font-size: var(--fs-small);
+		font-weight: 600;
+		font-variant-caps: all-small-caps;
+		letter-spacing: 0.05em;
+		line-height: 1.2;
+		color: var(--muted);
+		font-variant-numeric: tabular-nums;
+	}
+	.sermon-row-ref.topic {
+		font-family: var(--font-display);
+		font-style: italic;
+		font-weight: 500;
+		font-variant-caps: normal;
+		letter-spacing: 0;
+	}
+	/* One line of the "In brief" on a phone, two from sm, where a single line
+	   stopped at ~60 characters with half the row empty. */
 	.sermon-row-brief {
-		/* line-clamp-1 sets display: -webkit-box; it stays a block of its own. */
 		margin-block-start: 0.2rem;
-		max-width: 64ch;
+		max-width: 72ch;
 		font-size: var(--fs-small);
 		color: var(--muted);
 	}

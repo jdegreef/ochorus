@@ -369,6 +369,14 @@ versions are their own, the core packages stay on one version) do:
   scripture/define popovers) and `dismissable` (menus, the hamburger nav,
   the Aa panel) do it for every user, and the selection bar does its own. A
   new kind of overlay built on neither should call `onBack` too.
+- **Finding your way without browser chrome** (`$lib/appNav.svelte.ts`, on in
+  the app and in the website added to a home screen): the top bar grows a Back
+  button named for where it goes (history first, else the page's breadcrumb
+  parent, else Home, so it never exits) and a "•••" page menu (Forward,
+  Reload, Copy link with the website's address, Share); the section links
+  return to the page each section was left on. iOS swipes back/forward from
+  the screen edges (`OchorusBridgeViewController` in `SceneDelegate.swift`);
+  the home-screen web app gets the same from `EdgeSwipe.svelte`.
 - **Links.** A tap on another origin opens the system's in-app browser
   (Safari View Controller / Chrome Custom Tab). A link to a file the website
   serves (`feed.xml`, sitemaps, `robots.txt`, a PDF) or any `download` link —

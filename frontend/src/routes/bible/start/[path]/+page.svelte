@@ -9,6 +9,7 @@
 	import { getLang } from '$lib/lang.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import PageHeader from '$lib/components/PageHeader.svelte';
+	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
 	import BookCover from '$lib/components/BookCover.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
 
@@ -59,6 +60,13 @@
 />
 
 <div class="page-col px-5 py-10">
+	<Breadcrumb
+		items={[
+			{ name: t('common.home'), href: '/' },
+			{ name: t('nav.bible'), href: `${BIBLE_PATH}/` },
+			{ name: say(startPath.label), href: path }
+		]}
+	/>
 	<PageHeader eyebrow={t('bible.startHeading')} title={say(startPath.title)} tagline={say(startPath.lede)} />
 
 	<ol class="steps" role="list">
