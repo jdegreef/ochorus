@@ -7,9 +7,11 @@ Books are addressed by their canonical ``slug`` plus a ``language`` query param
 import hashlib
 import logging
 import re
+from concurrent.futures import ThreadPoolExecutor
 
 from django.conf import settings
 from django.core.cache import cache
+from django.db import connection, connections
 from django.db.models import Count, F, Prefetch, Q, Sum
 from django.http import Http404, HttpResponse, HttpResponseNotModified
 from django.shortcuts import get_object_or_404
@@ -1811,6 +1813,39 @@ class _SearchThrottle(ScopedCacheThrottle):
     scope = "search"
 
 
+def _side_by_side(first, second):
+    """``(first(), second())``, the two run at once when that is safe.
+
+    Both halves of a merged search are a string of short queries, and each
+    query's cost is mostly the round trip to the database: run one after the
+    other, a cold "mercy" took about 1.3 s where either half alone was a few
+    hundred ms (site review, 2 Dec 2026). ``second`` runs on a helper thread,
+    which Django gives its own connection; that connection is closed when it
+    finishes, so a pool of idle helper connections can't pile up.
+    """
+    if not settings.SEARCH_PARALLEL or connection.vendor != "postgresql":
+        return first(), second()
+
+    def own_connection():
+        try:
+            return second()
+        finally:
+            connections.close_all()
+
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        later = pool.submit(own_connection)
+        return first(), later.result()
+
+
+def _merged_with_counts(q: str, language: str, scope):
+    """The merged search's list, then its per-type counts and caps."""
+    results, (counts, capped) = _side_by_side(
+        lambda: search_library(q, language, scope),
+        lambda: count_by_type(q, language, scope),
+    )
+    return results, counts, capped
+
+
 class SearchView(APIView):
     """Ranked full-text search across published chapters and sermons.
 
@@ -1875,10 +1910,7 @@ class SearchView(APIView):
         # popular-searches report counts readers, not computations.
         results, counts, capped = memoized(
             "merged",
-            lambda: (
-                search_library(searched, language, scope),
-                *count_by_type(searched, language, scope),
-            ),
+            lambda: _merged_with_counts(searched, language, scope),
             searched,
             language,
             scope,
