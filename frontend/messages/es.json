@@ -370,7 +370,7 @@
   "plans_milestones": "Etapas",
   "plans_remind_at": "Recordarme a las",
   "plans_email_toggle": "Envíame cada lectura por correo a esta hora",
-  "plans_email_toggle_hint": "Solo los días de lectura. Se pausa si dejas de leer unos días. Puede llegar hasta 15 minutos después de la hora que elijas.",
+  "plans_email_toggle_hint": "Solo los días de lectura. Se pausa si dejas de leer unos días. El correo llega en los 15 minutos siguientes a la hora que elijas.",
   "plans_email_signin": "Recibe cada lectura por correo (cuenta gratuita)",
   "plans_add_calendar": "Añadir a mi calendario",
   "plans_calendar_hint": "Cada lectura queda en tu calendario, con un recordatorio esa mañana.",
