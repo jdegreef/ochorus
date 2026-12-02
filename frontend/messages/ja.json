@@ -328,6 +328,8 @@
   "plans_read_of": "%m%件中%n%件を読了",
   "plans_about_book": "この本について",
   "plans_book_intro": "この書の紹介",
+  "plans_lead_begins": "%t%は%d%から",
+  "plans_behind_group": "グループより遅れている回数：%n%。1日2回読めば%d%に追いつきます。",
   "plans_about_min_per_day": "1日約%n%分",
   "plans_finish_if_start": "今日始めると%d%に完了",
   "plans_finish_reading_daily": "毎日読むと%d%に完了",

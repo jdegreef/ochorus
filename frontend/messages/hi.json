@@ -328,6 +328,8 @@
   "plans_read_of": "%m% में से %n% पढ़े गए",
   "plans_about_book": "इस पुस्तक के बारे में",
   "plans_book_intro": "इस पुस्तक का परिचय",
+  "plans_lead_begins": "%t% %d% को शुरू",
+  "plans_behind_group": "समूह से पीछे छूटे पाठ: %n%। दिन में दो पढ़ें तो %d% तक बराबर हो जाएँगे।",
   "plans_about_min_per_day": "रोज़ लगभग %n% मिनट",
   "plans_finish_if_start": "आज शुरू करें तो %d% को पूरा",
   "plans_finish_reading_daily": "रोज़ पढ़ें तो %d% को पूरा",

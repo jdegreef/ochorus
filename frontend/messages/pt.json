@@ -328,6 +328,8 @@
   "plans_read_of": "%n% de %m% lidos",
   "plans_about_book": "Sobre este livro",
   "plans_book_intro": "Introdução a este livro",
+  "plans_lead_begins": "%t% começa em %d%",
+  "plans_behind_group": "Leituras de atraso em relação ao grupo: %n%. Com duas por dia, você os alcança em %d%.",
   "plans_about_min_per_day": "cerca de %n% minutos por dia",
   "plans_finish_if_start": "termina em %d% se começar hoje",
   "plans_finish_reading_daily": "termina em %d% lendo todos os dias",

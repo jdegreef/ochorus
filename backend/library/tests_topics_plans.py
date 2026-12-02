@@ -1166,3 +1166,25 @@ class ChapterHeadingTests(TestCase):
         self.assertEqual(chapter_heading("<p>No heading here.</p>"), "")
         self.assertEqual(chapter_heading("<h3>Held <em>markup</em></h3>"), "")
         self.assertEqual(chapter_heading(""), "")
+
+
+class PlanWeekVerseTests(TestCase):
+    """A plan's weekly verses come from that week's own readings."""
+
+    def test_the_new_testament_year_has_one_verse_in_each_week_of_five(self):
+        from library.plan_seed import NEW_TESTAMENT_GOSPELS_WOVEN, PLAN_WEEK_VERSES
+        from library.scripture import lookup
+
+        first_day, day = {}, 1
+        for slug, count in NEW_TESTAMENT_GOSPELS_WOVEN:
+            first_day[slug] = day
+            day += count
+        picks = PLAN_WEEK_VERSES["new-testament-gospels-woven"]
+        self.assertEqual(len(picks), 52)
+        for week, (slug, reference) in enumerate(picks, start=1):
+            with self.subTest(reference=reference):
+                chapter = int(reference.rsplit(" ", 1)[1].split(":")[0])
+                on = first_day[slug] + chapter - 1
+                self.assertEqual((on - 1) // 5 + 1, week)
+                found = lookup(reference)
+                self.assertTrue(found and found.get("verses"), reference)
