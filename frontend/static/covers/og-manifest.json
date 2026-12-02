@@ -59089,6 +59089,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/all-of-grace": {
+			"ground": "9fc14f4338ff357d6d7cf1d89bc280d0808ee15a600a74389a323af79022ebf5",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "687d8025585e755b541eae2546497dc69005ef658b660196286f71a08179367f",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/amos": {
 			"ground": "bcf011752b7d93d0052dd55e305e3ceb675079037c9373319bd4b0543f23d5a6",
 			"style": "devotional",
@@ -59103,6 +59118,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/around-the-wicket-gate": {
+			"ground": "84243d954d7b2dc53da21dd615f1f2b436e9a88fd2be48b22187933131be4f7e",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "04d740bf6777720d445e6e49db40cd1024bf8627551cb4974f00da5ebb703795",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/colossians": {
 			"ground": "c9396a3d595444a670447dc27ca711c8f9b966b0b202809fa1de37177c2358b8",
@@ -59388,6 +59418,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/how-to-succeed-in-the-christian-life": {
+			"ground": "5526826a4da43267cc013353b5874084012f84777d742a92c387482d2340abc7",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "785de69c0e29a645470642cf20a968373eaa49c350f54b7b64adf2a85cb609d7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/isaiah": {
 			"ground": "ea0d201c15b8c5ce9bcacb7b1ab2ca67f83611c918a4d46ac57ace97db2d3c99",
