@@ -123,10 +123,10 @@
   },
   {
    "reference": "Psalms 42:1",
-   "status": "mined",
+   "status": "self_rendered",
    "block_index": 15,
    "chapter_order": 18,
-   "source_file": "broken-before-the-throne.am.json"
+   "why": "was mined from broken-before-the-throne.am.json's pre-OWB wording, which that work no longer carries (re-quoted to OWB); this work is not yet re-quoted, so its wording is the translator's for now"
   },
   {
    "reference": "Hebrews 2:10",
