@@ -3,6 +3,7 @@
 	import { onMount, untrack } from 'svelte';
 	import { page } from '$app/stores';
 	import { afterNavigate, beforeNavigate, goto, onNavigate } from '$app/navigation';
+	import type { NavigationTarget } from '@sveltejs/kit';
 	import { flyCover, noteCoverTap } from '$lib/coverFlight';
 	import { turnChapter } from '$lib/chapterTurn';
 	import { midBook } from '$lib/midBook.svelte';
@@ -26,6 +27,8 @@
 	import { reportAiReferral } from '$lib/aiReferral';
 	import { initWebVitals, notePageView } from '$lib/webVitals';
 	import { install } from '$lib/install.svelte';
+	import { appNav } from '$lib/appNav.svelte';
+	import { sectionTarget } from '$lib/appNavCore';
 	import { localizeHref, getLocale, getTextDirection } from '$lib/paraglide/runtime';
 	import AccountMenu from '$lib/components/AccountMenu.svelte';
 	import QuickSettings from '$lib/components/QuickSettings.svelte';
@@ -107,6 +110,29 @@
 	// lily) burn a few days a year, so their code, and the church calendar's,
 	// comes on idle, not with every page.
 	const logoMarks = lazyComponent(() => import('$lib/components/LogoMarks.svelte'));
+	// The installed app's own way around (no browser chrome there): the "•••"
+	// page menu and the edge swipe — never loaded on the website in a tab.
+	// The swipe is the home-screen web app's only: the native app's web view
+	// does it itself (iOS's back-forward gesture, Android's system Back).
+	const pageMenu = lazyComponent(() => import('$lib/components/AppPageMenu.svelte'));
+	const edgeSwipe = lazyComponent(() => import('$lib/components/EdgeSwipe.svelte'));
+	// "Back to reading" — on the website too: a detour out of a chapter loses
+	// the place in a browser tab just as easily.
+	const isAppleTouch = () =>
+		/iPad|iPhone|iPod/.test(navigator.userAgent) ||
+		(/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+	const readingReturn = lazyComponent(() => import('$lib/components/ReadingReturn.svelte'));
+	$effect(() => {
+		if (!appNav.enabled || embedded) return;
+		pageMenu.load();
+		// iOS only: there an installed web app has no back gesture at all;
+		// Android's system Back already goes back (and a page-level swipe
+		// beside the browser's own would step twice).
+		if (!IS_APP && isAppleTouch()) edgeSwipe.load();
+	});
+	$effect(() => {
+		if (appNav.detour) readingReturn.load();
+	});
 	$effect(() => {
 		if (paletteUi.open) commandPalette.load();
 	});
@@ -172,6 +198,7 @@
 		// LCP + TTFB (`Page load`); loads after idle, off with analytics — see $lib/webVitals.
 		initWebVitals(getLocale());
 		if (!embedded) install.init();
+		if (!embedded) appNav.init();
 	});
 
 	// A plan's daily email asked for while signed out is turned on here, the
@@ -190,6 +217,11 @@
 	// stops a hover preload running the target's load in the wrong locale.
 	beforeNavigate(({ from, to, type, cancel }) => {
 		midBook.navigated();
+		// The page being left, named for the Back button that will return to it.
+		appNav.leaving(
+			document.querySelector('main h1')?.textContent || document.title
+		);
+		noteDetour(from, to, type);
 		// The church widget's document may sit in any site's frame (render.yaml
 		// lets only [/<lang>]/embed/* be framed). A client-side hop out of it —
 		// an error page's link, say — would bring the full site, sign-in
@@ -218,8 +250,11 @@
 	onNavigate(turnChapter);
 
 	// Leaving a chapter is the safe moment to take a waiting app update.
-	afterNavigate(({ from, to }) => {
+	afterNavigate(({ from, to, type }) => {
 		pwa.navigated();
+		appNav.arrived(type);
+		rememberSection(to?.url);
+		if (isReaderRoute(to?.route.id ?? null)) appNav.detour = null;
 		notePageView(to?.route.id);
 		// Focus mode hides this layout's nav and footer, and only the reading
 		// surfaces carry a way out of it (FocusExit, Escape). It was never reset,
@@ -315,6 +350,56 @@
 		].map((d) => ({ ...d, active: isActive(d.path) }))
 	);
 	const navMoreActive = $derived(navMore.some((d) => d.active));
+
+	// ——— The installed app's Back button (app-navigation ideas #1, #5) ———
+	// Where Back goes: back through this visit's own history when there is
+	// some; otherwise UP — to the page's parent from its breadcrumb, else Home —
+	// so a page opened from a shared link or a notification still has a way
+	// out, and Back never closes the app. Nothing on the home page with no
+	// history behind it.
+	const backTarget = $derived.by<{ label: string; href?: string } | null>(() => {
+		if (appNav.canBack) return { label: appNav.backLabel || t('nav.back') };
+		if (appNav.parent) return { label: appNav.parent.name, href: appNav.parent.href };
+		if ($page.route.id === '/') return null;
+		return { label: t('nav.home'), href: localizeHref('/') };
+	});
+	function goBack() {
+		if (!backTarget) return;
+		if (backTarget.href) void goto(backTarget.href);
+		else history.back();
+	}
+
+	// Sections remember the page you left them on: in the app, tapping Books
+	// from Sermons returns to the book you were on; tapping Books while in
+	// Books goes to its front page (the link's own href).
+	function rememberSection(url: URL | undefined) {
+		if (!url) return;
+		for (const item of NAV) {
+			if (item.href !== '/' && isActive(item.href)) appNav.rememberSection(item.href, url.pathname + url.search);
+		}
+	}
+	function onSectionClick(e: MouseEvent, href: string) {
+		navOpen = false;
+		if (!appNav.enabled || href === '/' || e.metaKey || e.ctrlKey || e.shiftKey) return;
+		const target = sectionTarget(appNav.sectionPage(href), isActive(href), location.pathname + location.search);
+		if (!target) return;
+		e.preventDefault();
+		void goto(target);
+	}
+
+	// "Back to reading" (idea #4): a chapter or sermon left by a link out of the
+	// text — a glossary word, an author, a verse page — is offered back until
+	// the reader returns to a reading surface or dismisses it. Not when the
+	// reader went Back, nor to the book's own page (its Continue already does
+	// this), nor chapter to chapter.
+	function noteDetour(from: NavigationTarget | null, to: NavigationTarget | null, type: string) {
+		if (type === 'popstate' || type === 'leave' || !from || !to) return;
+		if (!isReaderRoute(from.route.id) || isReaderRoute(to.route.id)) return;
+		if (to.route.id === '/books/[slug]' && to.params?.slug === from.params?.slug) return;
+		const data = $page.data as { chapter?: { book_title?: string }; sermon?: { title?: string } };
+		const title = data.chapter?.book_title ?? data.sermon?.title;
+		if (title) appNav.detour = { href: from.url.pathname, title };
+	}
 
 	// Mobile nav drawer (collapsed behind a hamburger on small screens).
 	let navOpen = $state(false);
@@ -426,8 +511,23 @@
 			use:dismissable={{ open: navOpen, onDismiss: () => (navOpen = false) }}
 		>
 			<div class="appnav-inner chrome-col">
+			<div class="navstart">
+			{#if appNav.enabled && backTarget}
+				<!-- The installed app's Back (no browser button there), named for
+				     where it goes. A button: it may step back through history. -->
+				<button
+					class="appback"
+					onclick={goBack}
+					aria-label={`${t('nav.back')}: ${backTarget.label}`}
+					title={backTarget.label}
+				>
+					<Icon name="chevron-left" size={22} />
+					<span class="appback-label"><bdi>{backTarget.label}</bdi></span>
+				</button>
+			{/if}
 			<!-- No separate wordmark: the logo carries "Ochorus" in the artwork. -->
 			<a class="brand" href={localizeHref('/')}><BrandMark height={42} />{#if logoMarks.component}<logoMarks.component />{/if}</a>
+			</div>
 			<button
 				class="navtoggle"
 				aria-label={t('a11y.menu')}
@@ -453,7 +553,7 @@
 							aria-current={isActive(item.href) ? 'page' : undefined}
 							data-section={item.section}
 							data-home={item.href === '/' ? '' : undefined}
-							onclick={() => (navOpen = false)}><Icon name={item.icon} />{item.label}</a
+							onclick={(e) => onSectionClick(e, item.href)}><Icon name={item.icon} />{item.label}</a
 						>
 					{/each}
 				</div>
@@ -512,6 +612,7 @@
 					<!-- Quick settings: gear opens a theme + reading-width popover (the
 					     full Settings page is still linked from the account menu). -->
 					<QuickSettings />
+					{#if pageMenu.component}<pageMenu.component />{/if}
 					<AccountMenu />
 			</div>
 			</div>
@@ -530,6 +631,8 @@
 {#if withTabBar}
 	<TabBar />
 {/if}
+{#if siteChrome && appNav.detour && readingReturn.component}<readingReturn.component />{/if}
+{#if edgeSwipe.component && !embedded}<edgeSwipe.component onback={goBack} disabled={inReader} />{/if}
 {#if commandPalette.component}<commandPalette.component />{/if}
 {#if pwaToasts.component}<pwaToasts.component />{/if}
 {#if auth.enabled && signInSheetUi.component}<signInSheetUi.component />{/if}
