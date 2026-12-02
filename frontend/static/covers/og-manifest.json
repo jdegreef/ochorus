@@ -28052,6 +28052,44 @@
 				484
 			]
 		},
+		"ja/key-teachings-of-richard-baxter": {
+			"ground": "f5bc229249877b2855ca8a50c68e4f0ca1a84b411b0466acf5648d99c9dee491",
+			"style": "originals",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "92221533635ddd36c02086eb8a04d74d163836e3eabd4c8d6bc900855af2b428",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[147, 102, 453, 131]
+				],
+				"title": [
+					[147, 176, 453, 239],
+					[145, 246, 455, 309],
+					[171, 315, 326, 378],
+					[326, 315, 429, 378]
+				],
+				"subtitle": [
+					[78, 448, 189, 476],
+					[189, 448, 299, 476],
+					[299, 448, 522, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				479
+			]
+		},
 		"ja/men-and-women-who-gave-everything-2": {
 			"ground": "8982564b0d519ad4babdfca7f49bda95ef8c6193b85f0409e00dc6b46a0cc6b6",
 			"style": "originals",
