@@ -1,0 +1,6 @@
+# Found a security problem in Ochorus? Please tell us privately first.
+# RFC 9116. Renew "Expires" before it passes (at most a year ahead).
+Contact: mailto:support@ochorus.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://ochorus.com/.well-known/security.txt

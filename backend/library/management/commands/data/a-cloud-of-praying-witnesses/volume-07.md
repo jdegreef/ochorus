@@ -332,7 +332,7 @@ Father in heaven, from Your holy dwelling You care for orphans and defend widows
 
 > "Fire is to burn on the altar at all times, never going out." (Leviticus 6:13)
 
-On Monday, 13 August 1727, the people of a young village in Saxony, in eastern Germany, walked down a gentle slope to the parish church of Berthelsdorf to take Holy Communion together. Their village was called Herrnhut. It was only five years old.
+On Wednesday, 13 August 1727, the people of a young village in Saxony, in eastern Germany, walked down a gentle slope to the parish church of Berthelsdorf to take Holy Communion together. Their village was called Herrnhut. It was only five years old.
 
 Most of them were refugees. They had come over the mountains from Moravia and Bohemia, where Protestants were being hunted and imprisoned. In Volume 5 we met Jan Hus, who was burned at Constance in 1415. Some of his followers later formed the Unity of the Brethren. After the Brethren were outlawed in their homeland in the 1620s, some families had kept the faith in secret for a hundred years. These refugees were their children. A young nobleman, Count Nikolaus Ludwig von Zinzendorf, had let them settle on his land.
 
@@ -1208,7 +1208,7 @@ This week, let Allen and Jones teach you to pray for a church where all are one.
 
 ### A closing prayer
 
-Lord Jesus Christ, You welcome every sinner who comes to You, and You make us one family in Yourself. Thank You for Absalom Jones, who was pulled from his knees, and Richard Allen, who walked out beside him, and for how they still kept praying, who built houses of prayer and served a city that despised them. Forgive Your church for every time we have pushed others aside, even at prayer. When I am wronged, give me courage to speak the truth and grace to forgive. Take away my fear, so that I can serve the sick and the forgotten. Make Your church one, so that the world may believe. Amen.
+Lord Jesus Christ, You welcome every sinner who comes to You, and You make us one family in Yourself. Thank You for Absalom Jones, who was pulled from his knees, and Richard Allen, who walked out beside him, and for how they still kept praying, built houses of prayer and served a city that despised them. Forgive Your church for every time we have pushed others aside, even at prayer. When I am wronged, give me courage to speak the truth and grace to forgive. Take away my fear, so that I can serve the sick and the forgotten. Make Your church one, so that the world may believe. Amen.
 
 ### Questions for reflection
 

@@ -5,6 +5,7 @@
  "job_issue": 5748,
  "pull_request": 5779,
  "note": [
+  "Re-quoted 2026-12-01 to the Open Word Bible (OWB), Amharic, Balanced edition (CC0; library/data/bible/owb-am-b.json.gz, read offline as owb-am), per the founder decision of 2026-11-18 (Amharic quotes OWB everywhere). This supersedes what the notes below say about the 1962 UBS Bible and about wording borrowed from other Amharic works: every `mined` row is now a verbatim OWB span in its block (exact OWB pieces may be joined with '…'); `self_rendered` rows are allusions and paraphrases left as the translator's prose.",
   "Scripture authority is the 1962 Amharic Bible (UBS; NT revised 2003). Its New Testament is on disk whole in the ebible mirror (gracious-tech/fetch_collection, bibles/amh_amh/usfm/; re-verified for this job 2026-10-09: mat and 2co return 200, psa and isa 404). The mirror carries no Old Testament, so OT quotations reuse the wording of an already-shipped Amharic work where one quotes the same verse (source_file names it) and are otherwise self_rendered in the 1962 register.",
   "A `mined` row was re-measured against the finished text: an exact substring of at least 20 characters of the 1962 NT verse (or 25 of the cited corpus file) inside that block. Shorter, re-personed or partly composed quotations are self_rendered.",
   "The English epigraphs are simplified child paraphrases (\"— from Psalm 103\"); as in the shipped am children's editions (samuel-ajayi-crowther-a-life-children.am) each quotes the Bible's own wording for the part the English means and cites `— ከ<Book> <chapter>`. So chapter 1 says «ለሚፈሩት» (those who fear him) where the child English says \"those who love him\". Proverbs 17:17a matches rooted-5.am.json's words but is under the 25-character bar (and that file closes the clause with ፤), so it stays self_rendered. Joshua 1:9 reuses women-who-moved-heaven-2.am.json's clause but adds «ጽና፥ አይዞህ» for the English \"Be strong and of good courage\", so it is self_rendered. Psalm 27:10, 73:26, 82:4 and 30:5 have no shipped Amharic rendering; 73:26 borrows on-loving-god.am.json's opening «ሥጋዬና ልቤ አለቁ» but that file re-persons the rest. Chapter 11's Psalm 103:4 phrase follows the-fourfold-gospel.am.json's «ሕይወትህን ከጥፋት ይቤዣል» turned into a participle, so it is self_rendered.",
@@ -13,87 +14,101 @@
  "references": [
   {
    "reference": "Psalm 103:13",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
    "chapter_order": 1,
-   "why": "the wording was mined from all-things-for-good's 1962 text, which now quotes OWB; this work's quotation stands as translator's wording until it is itself re-quoted"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 119:105",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
    "chapter_order": 2,
-   "why": "wording was borrowed from growing-in-wisdom.am's pre-OWB Amharic, which that work no longer carries (re-quoted to OWB 2026-11-25); not verbatim OWB here"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 6:8b",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
    "chapter_order": 3,
-   "why": "the wording was mined from key-teachings-of-a-b-simpson.am before that work's re-quote to OWB (founder decision, 2026-11-18); it is no longer in any shipped file"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 6:8b",
+   "status": "mined",
+   "block_index": 7,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 27:10",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 73:26",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Joshua 1:9",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Proverbs 17:17a",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 82:4",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 8
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 40:11b",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 9,
-   "source_file": "the-god-of-all-comfort.am.json"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 5:9",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 10,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 30:5b",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 103:4a",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 5,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Corinthians 12:9a",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 12,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   }
  ]
 }

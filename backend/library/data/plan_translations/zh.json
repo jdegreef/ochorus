@@ -28,10 +28,59 @@
     ]
   },
   "new-testament-gospels-woven": {
-    "title": "一年读完新约，四福音穿插其间",
-    "description": "采用 Open Word Bible，每天一章读完整本新约：共260章，每周读五天正好一年，周末留作补读。不是先读完四卷福音书，而是让每卷福音书开启一年中的一段，书信紧随其后：马太福音，然后从使徒行传到哥林多后书；马可福音，然后从加拉太书到歌罗西书；路加福音，然后从帖撒罗尼迦前书到腓利门书；约翰福音，然后从希伯来书到启示录。每天大约五分钟，耶稣的生平永远不会离你超过几个月。",
+    "title": "一年读完新约：四福音穿插其间",
+    "description": "采用 Open Word Bible，每天一章、每周五天读完整本新约：260章正好读满一年，周末留作补读。每卷福音书开启一年中的一段，书信紧随其后，耶稣的生平永远不会离你超过几个月。每天大约四分钟。",
     "note": [
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh): book names as the owb-zh editions name them. AI-drafted; awaiting native review."
+    ]
+  },
+  "psalms-in-150-days": {
+    "title": "150天读完诗篇",
+    "description": "五个月里每天读一篇诗篇，采用 Open Word Bible，逐行排印：这是圣经自己的祷告书，有赞美也有哀歌，有信靠也有感谢，从“何等有福啊”一直到“愿每一个有呼吸的生物都赞美上主！”",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old Testament 2026-11-30): the quotes of Psalm 1:1, Psalm 150:6 and Proverbs 1:7 are owb-zh's words. AI-drafted; awaiting native review."
+    ]
+  },
+  "proverbs-in-a-month": {
+    "title": "一个月读完箴言",
+    "description": "一个月里每天读一章箴言，采用 Open Word Bible：三十一章给日常生活的智慧，从“知识从敬畏上主开始”一直到那位贤能的妻子。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old Testament 2026-11-30): the quotes of Psalm 1:1, Psalm 150:6 and Proverbs 1:7 are owb-zh's words. AI-drafted; awaiting native review."
+    ]
+  },
+  "advent-in-scripture": {
+    "title": "圣经中的将临期",
+    "description": "从12月1日到圣诞节的二十五天，每天读一章 Open Word Bible。先是应许：蛇被踩碎，赐给亚伯拉罕的福，从雅各而出的星，大卫永远的王位，以赛亚书中的婴孩、仆人和光，还有耶利米书中的苗裔、弥迦书中的伯利恒和玛拉基书中的使者。然后是道成了肉身，加百列和马利亚，约瑟的梦，平安夜的降生，以及圣诞节那天来朝拜的博士。每天大约三分钟。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old and New Testaments 2026-11-30). AI-drafted; awaiting native review."
+    ]
+  },
+  "lent-the-road-to-the-cross": {
+    "title": "大斋期：走向十字架的路",
+    "description": "为大斋期的四十天预备的四十段读经，采用 Open Word Bible。从圣灰星期三开始，星期一到星期六每天读一段，主日休息；受难日和圣星期六各有自己的一章。从呼召人一心归回开始，经过羔羊、逾越节和受苦的仆人，到耶稣定意面向耶路撒冷；然后是马太福音、马可福音和路加福音中的受难记；希伯来书、罗马书、腓立比书和彼得书信所说的十字架成就了什么；最后是约翰福音中一天一天的圣周。每天大约五分钟。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old and New Testaments 2026-11-30). AI-drafted; awaiting native review."
+    ]
+  },
+  "the-story-of-the-bible": {
+    "title": "圣经的故事",
+    "description": "用两个月读完整本圣经所讲的那一个故事，每天读一章 Open Word Bible：创造和堕落，给亚伯拉罕的应许，逾越节和过红海，律法和应许之地，大卫和对一位君王的应许，众先知，被掳和归回；然后是耶稣的降生、教导、钉十字架和复活，圣灵浇灌在教会身上，以及神与他的子民同住的新创造。六十个关键章节，每章大约四分钟。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old and New Testaments 2026-11-30). AI-drafted; awaiting native review."
+    ]
+  },
+  "bible-in-a-year": {
+    "title": "一年读完圣经",
+    "description": "用 Open Word Bible 读完整本圣经，从创世记到启示录依次读：365天读完全部1,189章。大多数日子读两到四章，大约十分钟，每天长度相近，并且不跨卷；诗篇一次读几篇，最短的书信各占一天。走过律法和历史，诗歌和先知，福音书、书信和新的创造。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old and New Testaments 2026-11-30). AI-drafted; awaiting native review."
+    ]
+  },
+  "grace-for-every-sinner": {
+    "title": "通往神的路：给每一个罪人的恩典",
+    "description": "用一个月的时间，读那最古老的好消息：巴克斯特向未归正的人发出的温柔呼召，慕迪讲通往神的路，还有司布真的《全是恩典》。这是关于罪人怎样得救、又怎样确知自己得救的最朴实的指南。",
+    "note": [
+      "Shipping with the-way-to-god.zh, a-call-to-the-unconverted.zh and all-of-grace.zh (step 4 of the zh launch). The title opens with the zh edition's own title (通往神的路); 《全是恩典》 is the shipped zh title of all-of-grace. AI-written; for native review with the books."
     ]
   }
 }

@@ -7,6 +7,6 @@ describe('adminWorkHref', () => {
 		expect(adminWorkHref('book', 'the-pursuit-of-god')).toBe(adminBookHref('the-pursuit-of-god'));
 	});
 	it('points a sermon at the admin sermon page', () => {
-		expect(adminWorkHref('sermon', 'do-you-pray')).toBe('/admin/sermons/do-you-pray');
+		expect(adminWorkHref('sermon', 'do-you-pray')).toBe('/content/sermons/do-you-pray');
 	});
 });

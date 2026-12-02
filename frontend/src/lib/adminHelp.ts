@@ -29,26 +29,26 @@ export const ABILITIES: Ability[] = [
 		label: 'See the content audit',
 		capability: 'audit',
 		verb: 'view',
-		href: '/admin/audit'
+		href: '/content/audit'
 	},
 	{
 		label: 'File translation jobs',
 		capability: 'translate',
 		verb: 'suggest',
-		href: '/admin/coverage'
+		href: '/languages/coverage'
 	},
 	{ label: 'File title-fix jobs', capability: 'content_edit', verb: 'suggest' },
 	{
 		label: 'Record review decisions',
 		capability: 'review',
 		verb: 'act',
-		href: '/admin/review'
+		href: '/languages/review'
 	},
 	{
 		label: 'Confirm other people’s reviews',
 		capability: 'review',
 		verb: 'approve',
-		href: '/admin/review'
+		href: '/languages/review'
 	},
 	{
 		label: 'Publish or unpublish editions',
@@ -59,31 +59,31 @@ export const ABILITIES: Ability[] = [
 		label: 'Triage reader feedback',
 		capability: 'feedback',
 		verb: 'act',
-		href: '/admin/feedback'
+		href: '/crm/feedback'
 	},
 	{
 		label: 'See user analytics',
 		capability: 'users',
 		verb: 'view',
-		href: '/admin/users'
+		href: '/crm/users'
 	},
 	{
 		label: 'See readers’ email addresses',
 		capability: 'users',
 		verb: 'approve',
-		href: '/admin/users'
+		href: '/crm/users'
 	},
 	{
 		label: 'Queue translation work',
 		capability: 'translate',
 		verb: 'approve',
-		href: '/admin/coverage'
+		href: '/languages/coverage'
 	},
 	{
 		label: 'Import books and sermons',
 		capability: 'publish',
 		verb: 'approve',
-		href: '/admin/import'
+		href: '/content/import'
 	},
 	{
 		label: 'Add languages and edit their settings',
@@ -94,13 +94,13 @@ export const ABILITIES: Ability[] = [
 		label: 'Write and edit emails',
 		capability: 'email',
 		verb: 'act',
-		href: '/admin/emails'
+		href: '/crm/emails'
 	},
 	{
 		label: 'Send emails to readers',
 		capability: 'email',
 		verb: 'approve',
-		href: '/admin/emails'
+		href: '/crm/emails'
 	},
 	{
 		label: 'Take a language live',

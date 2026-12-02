@@ -66,7 +66,7 @@ describe('nextActions', () => {
 		expect(top.gain).toBeCloseTo(21.1, 1);
 		expect(top.perUnit).toBeCloseTo(30 / 179);
 		expect(then.key).toBe('review');
-		expect(then.href).toBe('/admin/review?language=fr');
+		expect(then.href).toBe('/languages/review?language=fr');
 		expect(then.label).toBe('Review 50 AI-translated books');
 		expect(then.perUnit).toBeCloseTo(20 / 53);
 	});
@@ -92,7 +92,7 @@ describe('nextActions', () => {
 		const [top] = nextActions(l, 179, WEIGHTS);
 		expect(top.key).toBe('readiness');
 		expect(top.label).toBe('Clear the go-live blockers: Glossary, Interface strings');
-		expect(top.href).toBe('/admin/languages/fr#sec-readiness');
+		expect(top.href).toBe('/languages/fr#sec-readiness');
 	});
 
 	it('has nothing to say about the source language', () => {
@@ -152,7 +152,7 @@ describe('coverage across content kinds', () => {
 		expect(cov.label).toBe('Translate the missing content (126 books, 141 sermons, 38 bios, 25 plans)');
 		expect(cov.perUnit).toBeCloseTo((30 * 0.5) / 179);
 		// Books cost the most points, so the button opens them.
-		expect(cov.href).toBe('/admin/languages/fr#sec-books');
+		expect(cov.href).toBe('/languages/fr#sec-books');
 	});
 
 	it('uses the singular for one missing item, and points at the costliest gap', () => {
@@ -162,7 +162,7 @@ describe('coverage across content kinds', () => {
 		});
 		const cov = nextActions(l, 179, WEIGHTS, SHELF).find((a) => a.key === 'coverage')!;
 		expect(cov.label).toBe('Translate the missing content (1 sermon, 39 bios, 1 plan)');
-		expect(cov.href).toBe('/admin/languages/fr#sec-bios');
+		expect(cov.href).toBe('/languages/fr#sec-bios');
 		// Every book is here, so another book is worth nothing.
 		expect(cov.perUnit).toBeNull();
 	});

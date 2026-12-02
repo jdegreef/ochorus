@@ -2,19 +2,32 @@
 	import { scrollEdges } from '$lib/actions/scrollEdges';
 	import { onMount, untrack } from 'svelte';
 	import { page } from '$app/state';
-	import { planDayPath } from '$lib/editionHref';
+	import { chapterPath, planDayPath } from '$lib/editionHref';
 	import type { PlanDay, PlanDetail, PlanSummary } from '$lib/library-public';
 	import { planProgress } from '$lib/planProgress.svelte';
+	import {
+		READING_DAYS,
+		READING_DAY_LABELS,
+		READS_PER_WEEK,
+		parseIsoDay,
+		planDates,
+		planEndDate,
+		planRule
+	} from '$lib/planSchedule';
+	import { planSchedules } from '$lib/planSchedules.svelte';
+	import { localToday } from '$lib/streak';
+	import { groupStatus, togetherFromQuery } from '$lib/planTogether';
+	import { planTogether } from '$lib/planTogether.svelte';
 	import { contentLang, planMinutesPerDay, planTimeLeft, readingMinutes, readingTime } from '$lib/reading';
 	import { i18n } from '$lib/i18n.svelte';
 	import { ORIGINALS_SLUG, authorPath } from '$lib/originals';
 	import { SITE_URL } from '$lib/config';
-	import { absUrl, jsonLd, breadcrumbLd } from '$lib/seo';
+	import { absUrl, jsonLd, breadcrumbLd, faqPage, hreflangTag } from '$lib/seo';
 	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
 	import { planCardUrl } from '$lib/planCard';
 	import { localizeHref } from '$lib/href';
-	import { bookletHref } from '$lib/planBooklet';
-	import { getLang } from '$lib/lang.svelte';
+	import { bookletHref, leaderHref } from '$lib/planBooklet';
+	import { getLang, localeName } from '$lib/lang.svelte';
 	import ForPromo from '$lib/components/ForPromo.svelte';
 	import LanguageFallbackNotice from '$lib/components/LanguageFallbackNotice.svelte';
 	import { editionSeo, languageFallback } from '$lib/languageFallback';
@@ -37,6 +50,13 @@
 	import { elementVisible, jumpToSection } from '$lib/scrollSpy.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import PlanCalendar from '$lib/components/PlanCalendar.svelte';
+	import PlanRibbon from '$lib/components/PlanRibbon.svelte';
+	import Emblem from '$lib/components/Emblem.svelte';
+	import { leadKeys, planMovements } from '$lib/planMovements';
+	import { OWB_PATH, OWB_SLUG } from '$lib/openWordBible';
+	import QandA from '$lib/components/QandA.svelte';
+	import { planNote } from '$lib/planNotes';
+	import { PLAN_QUESTIONS, QUESTION_PLANS } from '$lib/journal';
 	import ReadBar from '$lib/components/ReadBar.svelte';
 	import { readJSON, writeJSON } from '$lib/persisted';
 
@@ -44,6 +64,8 @@
 	const plan = $derived<PlanDetail>(data.plan);
 	/** "More like this": up to three plans sharing a book or writer (see relatedPlans), from the loader. */
 	const related = $derived<PlanSummary[]>(data.related);
+	/** The same books at other paces (relatedPlans.planRoutes), this plan among them. */
+	const routes = $derived<PlanSummary[]>(data.routes);
 	const t = i18n.t;
 
 	// Self-referential canonical + hreflang — an English canonical here would
@@ -55,6 +77,8 @@
 	const fallback = $derived(languageFallback(getLang(), plan.language));
 	const seo = $derived(editionSeo(path, plan.available_languages, fallback));
 	const hreflang = $derived(seo.hreflang);
+	/** The plan's other languages, each named in its own (the book page's "Also in"). */
+	const alsoIn = $derived(hreflang.alternates.filter((a) => a.loc !== plan.language));
 	const canonical = $derived(seo.canonical);
 	/** The day list's sections: runs of days by book (see planGroups). One run
 	 *  (a single-book plan) draws no section chrome — the header already says it. */
@@ -69,13 +93,23 @@
 	const planBooks = $derived([
 		...new Map(groups.filter((g) => g.bookSlug).map((g) => [g.bookSlug, g.bookTitle]))
 	].map(([slug, title]) => ({ slug, title })));
+	/** The hero's deck: CoverStrip features the MIDDLE of three, so the first
+	 *  book of the plan goes there — the cover in front is the one Day 1 reads. */
+	const heroCovers = $derived(
+		plan.covers.length >= 3 ? [plan.covers[1], plan.covers[0], ...plan.covers.slice(2)] : plan.covers
+	);
+	/** Past a month, the total ("16 hr read") says less than the minutes a day
+	 *  the facts line gives, and reads as a warning: one time figure, not two. */
+	const showTotal = $derived(!!plan.total_words && plan.day_count <= 31);
 	const coverBySlug = $derived(new Map(plan.covers.map((c) => [c.slug, c])));
 	/** The writers to meet — not the house imprint (see the hero byline). */
 	const writers = $derived((plan.authors ?? []).filter((a) => a.slug !== ORIGINALS_SLUG));
 	/** "Daughters of the King: Three Months with God" set as a title over its
 	 *  subtitle, as a book's is (plans have no subtitle field of their own). */
 	const titleParts = $derived.by(() => {
-		const m = plan.title.match(/^(.+?)\s*[:：]\s+(.+)$/u);
+		// A full-width colon (Chinese, Japanese) takes no space after it; the
+		// Ethiopic preface colon is how an Amharic title sets off its subtitle.
+		const m = plan.title.match(/^(.+?)\s*(?::\s+|[：፦]\s*)(.+)$/u);
 		return m ? { main: m[1], sub: m[2] } : { main: plan.title, sub: '' };
 	});
 	const groupWords = (g: PlanGroup) => g.days.reduce((s, d) => s + (d.word_count || 0), 0);
@@ -85,6 +119,16 @@
 	/** A day's title — the API has already dropped the book's own "Day 13 — ",
 	 *  which would contradict the plan day in the circle. */
 	const dayTitle = (d: PlanDay) => d.chapter_title || `${t('plans.day')} ${d.day}`;
+	/** A day named in full: a Bible chapter with what it is about ("Matthew 5 ·
+	 *  The Sermon on the Mount"), any other day by its title alone. */
+	const dayName = (d: PlanDay) => (d.heading ? `${dayTitle(d)} · ${d.heading}` : dayTitle(d));
+	/** The book's own introduction, offered before its first chapter and never
+	 *  counted as a day: an Open Word Bible edition opens on one (its chapter
+	 *  1), which a plan skips to begin at the text. */
+	const introHref = (g: PlanGroup) =>
+		coverBySlug.get(g.bookSlug)?.author?.slug === OWB_SLUG && g.days[0]?.chapter_order === 2
+			? localizeHref(chapterPath(g.bookSlug, 1, false))
+			: '';
 	const dayRange = (g: { first: number; last: number }) =>
 		g.first === g.last
 			? `${t('plans.day')} ${g.first}`
@@ -106,6 +150,29 @@
 			}))
 		})
 	);
+	/** A description long enough to push Start off a phone's first screen. */
+	const longDesc = $derived((plan.description ?? '').length > 220);
+	let descOpen = $state(false);
+	/** The plan's own note (why it is shaped as it is), in the plan's language. */
+	const note = $derived(planNote(plan.slug, plan.language));
+	/** The questions each day of this plan ends on (journal.QUESTION_PLANS):
+	 *  shown here so a reader knows what a day asks before starting one. */
+	const dayQuestions = $derived(QUESTION_PLANS.has(plan.slug) ? PLAN_QUESTIONS.map((k) => t(k)) : []);
+	/** "How this plan works": the same few answers for every plan (the Bible
+	 *  one only where the plan reads it), as the visible accordion and the
+	 *  FAQPage markup built from the same array. */
+	const how = $derived(
+		[
+			{ q: t('plans.howMissQ'), a: t('plans.howMissA') },
+			{ q: t('plans.howAccountQ'), a: t('plans.howAccountA') },
+			...((plan.authors ?? []).some((a) => a.slug === OWB_SLUG)
+				? [{ q: t('plans.howBibleQ'), a: t('plans.howBibleA') }]
+				: []),
+			{ q: t('plans.howGroupQ'), a: t('plans.howGroupA') },
+			{ q: t('plans.howFinishQ'), a: t('plans.howFinishA') }
+		]
+	);
+	const howLd = $derived(faqPage(how));
 	// One crumb trail feeds both the visible <Breadcrumb> and the JSON-LD.
 	const crumbs = $derived([
 		{ name: t('common.home'), href: '/' },
@@ -164,19 +231,41 @@
 	 *  a prerendered date would be stale by the next morning. */
 	let today = $state<Date | null>(null);
 	onMount(() => (today = new Date()));
-	/** The date `n` days from today (call only once `today` is set). */
-	const dayFrom = (n: number) => {
-		const d = new Date(today!);
-		d.setDate(d.getDate() + n);
-		return d;
-	};
 	// Built once per language, not on every progress change.
 	const dateFmt = $derived({
 		monthDay: new Intl.DateTimeFormat(getLang(), { month: 'long', day: 'numeric' }),
+		monthDayYear: new Intl.DateTimeFormat(getLang(), { month: 'long', day: 'numeric', year: 'numeric' }),
 		weekday: new Intl.DateTimeFormat(getLang(), { weekday: 'short' }),
+		row: new Intl.DateTimeFormat(getLang(), { weekday: 'short', month: 'short', day: 'numeric' }),
+		short: new Intl.DateTimeFormat(getLang(), { month: 'short', day: 'numeric' }),
 		day: new Intl.DateTimeFormat(getLang(), { day: 'numeric' })
 	});
-	const finishDate = $derived(today ? dateFmt.monthDay.format(dayFrom(daysLeft - 1)) : '');
+	/** A "read together" group, by its link or joined on this device: its dates
+	 *  are the plan's dates here (the banner and the calendar already say so). */
+	const group = $derived(today ? (togetherFromQuery(page.url.searchParams) ?? planTogether.get(plan.slug)) : null);
+	const withYear = (d: Date) =>
+		(d.getFullYear() === today?.getFullYear() ? dateFmt.monthDay : dateFmt.monthDayYear).format(d);
+	/** The group's last reading day; a year is named once it isn't this one. */
+	const groupEnd = $derived.by(() => {
+		if (!group) return '';
+		return withYear(planEndDate(plan.day_count, parseIsoDay(group.start)!, group.rule));
+	});
+	/** The days the plan is read on: the group's, the reader's own choice (a
+	 *  device preference, so only once mounted), else the pace the plan was
+	 *  written for — which is what the prerender lays the weeks out by. */
+	const prefs = $derived(today ? planSchedules.get(plan.slug) : {});
+	const rule = $derived(planRule(plan.slug, prefs.rule, group));
+	/** Every reading still ahead on its date (planDates: the calendar's own). */
+	const schedule = $derived(
+		today ? planDates(plan.days, { today, started, done: doneSet, rule, start: prefs.start, group }) : []
+	);
+	const dateOf = $derived(new Map(schedule.map((s) => [s.item.day, s.date])));
+	/** Dates are shown in the list once they are the reader's own: a started
+	 *  plan or a group's. Before that they would only be "if you began today". */
+	const dated = $derived(started || !!group);
+	const finishDate = $derived(schedule.length ? withYear(schedule.at(-1)!.date) : '');
+	/** A plan not yet started counts from today unless the reader picked a later start. */
+	const startsToday = $derived(!schedule.length || localToday(schedule[0].date) === localToday(today!));
 	/** One read count for a run of days — a book section, a week, a rail segment. */
 	const readIn = (days: PlanDay[]) => days.filter((d) => doneSet.has(d.day)).length;
 	const perDay = $derived(planMinutesPerDay(plan));
@@ -190,9 +279,20 @@
 			// "1 book" says nothing the cover beside it doesn't.
 			planBooks.length > 1 ? i18n.count(planBooks.length, 'common.bookOne', 'common.bookMany') : '',
 			perDay ? t('plans.aboutMinPerDay').replace('%n%', String(perDay)) : '',
-			next !== null && finishDate
-				? t(started ? 'plans.finishReadingDaily' : 'plans.finishIfStart').replace('%d%', () => finishDate)
-				: ''
+			// A group reads on its own dates, whatever day this reader opens the page.
+			groupEnd
+				? t('plans.finishOnDate').replace('%d%', () => groupEnd)
+				: next !== null && finishDate
+					? t(
+							started
+								? rule === 'daily'
+									? 'plans.finishReadingDaily'
+									: 'plans.finishOnDate'
+								: startsToday
+									? 'plans.finishIfStart'
+									: 'plans.finishOnDate'
+						).replace('%d%', () => finishDate)
+					: ''
 		]
 			.filter(Boolean)
 			.join(' · ')
@@ -217,7 +317,11 @@
 			series.size === 1 &&
 			!series.has('');
 		return groups.map((g, i) => {
-			if (!numbered) return { chip: g.bookTitle || t('search.groupArticles'), name: g.bookTitle };
+			// A book of the Bible is known by its short name ("2 Thessalonians",
+			// as its cover sets it), which is what fits a chip; its section keeps
+			// the full title.
+			const short = tiles[i]?.author?.slug === OWB_SLUG ? tiles[i]?.cover_title : '';
+			if (!numbered) return { chip: short || g.bookTitle || t('search.groupArticles'), name: g.bookTitle };
 			// A series' volumes share one long title ("Daughters of the King – 30
 			// Days with God for Girls – Book 1"); what tells them apart is the
 			// number and the subtitle's head ("Beloved: who you are…"), so they
@@ -235,6 +339,69 @@
 			return { chip, name: head ? `${chip} · ${head}` : g.bookTitle };
 		});
 	});
+	/** The plan's larger stretches, each opened by a lead book (planMovements):
+	 *  the New Testament year's four Gospels. Empty for most plans. */
+	const movements = $derived(planMovements(plan.slug, groups));
+	const leads = $derived(leadKeys(movements));
+	const hue = $derived(planMeta(plan.slug).accent);
+	const chipOf = $derived(new Map(groups.map((g, i) => [g.key, groupLabels[i].chip])));
+	/** The next lead book still ahead, and the date it begins: in the long run
+	 *  of letters, the Gospel to look forward to. Once started, with dates. */
+	const leadAhead = $derived.by(() => {
+		if (!started || next === null) return null;
+		const m = movements.find((x) => x.first > next);
+		const on = m && dateOf.get(m.first);
+		return m && on ? { name: chipOf.get(m.lead.key) ?? '', date: withYear(on) } : null;
+	});
+	/** Behind a group: the readings before the group's current day still
+	 *  unread, and the day a reader doing two a day is level again. */
+	const behind = $derived.by(() => {
+		if (!group || !today || !started) return null;
+		const s = groupStatus(group, plan.day_count, today);
+		if (s.kind !== 'today' && s.kind !== 'next') return null;
+		const n = plan.days.filter((d) => d.day < s.day && !doneSet.has(d.day)).length;
+		if (!n) return null;
+		const level = dateOf.get(Math.min(plan.day_count, s.day + n - 1));
+		return level ? { n, date: dateFmt.row.format(level) } : null;
+	});
+	/** A week's verse: the one whose day falls in it. */
+	const verseIn = (days: PlanDay[]) =>
+		(plan.verses ?? []).find((v) => v.day >= days[0].day && v.day <= days[days.length - 1].day);
+	const allRead = (days: PlanDay[]) => days.length > 0 && readIn(days) === days.length;
+	/** A finished movement as a card to share: where the reader has reached,
+	 *  the books just read and that stretch's last verse of the week. */
+	let sharing = $state(false);
+	/** One card at a time, drawn by the keepsakes module (loaded when asked for). */
+	async function share(draw: (k: typeof import('$lib/newFaithKeepsakes')) => Promise<unknown>) {
+		if (sharing) return;
+		sharing = true;
+		try {
+			await draw(await import('$lib/newFaithKeepsakes'));
+		} catch {
+			// Nothing drawn or shared: the page is as it was.
+		} finally {
+			sharing = false;
+		}
+	}
+	const shareMovement = (m: (typeof movements)[number]) =>
+		share((k) => {
+			const verse = (plan.verses ?? []).findLast((v) => v.day >= m.first && v.day <= m.last);
+			return k.shareMilestone(
+				{
+					eyebrow: `${t('plans.day')} ${m.last} ${t('plans.of')} ${plan.day_count}`,
+					title: titleParts.main,
+					body: m.groups.map((g) => chipOf.get(g.key)).join(' · '),
+					verse: verse && { text: verse.text, ref: verse.reference },
+					language: plan.language
+				},
+				`${plan.title} ${canonical}`
+			);
+		});
+	/** A week's verse as a lock screen, to carry the week on a phone. */
+	const shareWeekVerse = (v: { reference: string; text: string }) =>
+		share((k) => k.shareWallpaper({ text: v.text, reference: v.reference, ground: 'indigo', language: plan.language }));
+	/** The ribbon: a plan of several books drawn as one band a book. */
+	const ribbon = $derived(groups.length >= 3);
 	/** Each book's display name, by slug — the section heads and the read card. */
 	const bookName = $derived(
 		new Map(groups.map((g, i) => [g.bookSlug, groupLabels[i].name] as const).filter(([s]) => s))
@@ -258,7 +425,7 @@
 		for (let i = plan.days.findIndex((d) => d.day > next); i >= 0 && i < plan.days.length; i++) {
 			const d = plan.days[i];
 			if (doneSet.has(d.day)) continue;
-			const on: Date | null = today ? dayFrom(out.length + 1) : null;
+			const on: Date | null = dateOf.get(d.day) ?? null;
 			// "Sat 3": weekday then day, whatever order a combined format picks.
 			out.push({ ...d, date: on ? `${dateFmt.weekday.format(on)} ${dateFmt.day.format(on)}` : '' });
 			if (out.length === 3) break;
@@ -324,7 +491,7 @@
 	ogImageWidth={LANDSCAPE_WIDTH}
 	ogImageHeight={LANDSCAPE_HEIGHT}
 	ogImageAlt={plan.title}
-	structuredData={[planLd, crumbsLd]}
+	structuredData={[planLd, crumbsLd, howLd]}
 />
 
 <!-- --pinned-offset: the app nav plus the book chips pinned over the list —
@@ -339,10 +506,19 @@
 	     writers, its shape in one sentence, and the read card right under that,
 	     where the eye already is, on every width. -->
 	<section class="plan-hero" class:no-art={!plan.covers.length}>
-		{#if plan.covers.length}
+		{#if movements.length && plan.covers.length}
+			<!-- A plan with movements wears its own emblem: its books are the
+			     Bible's, whose covers are one design 27 times over, and the emblem
+			     is the plan's idea (the ribbon below draws the books). -->
+			<div class="plan-hero-art solo">
+				<div class="plan-hero-emblem" style:--plan-hue={hue}>
+					<Emblem name={planMeta(plan.slug).emblem} size={96} />
+				</div>
+			</div>
+		{:else if plan.covers.length}
 			{@const solo = plan.covers.length === 1}
 			<div class="plan-hero-art" class:solo>
-				<CoverStrip covers={plan.covers} size={solo ? 'one' : 'fan'} priority />
+				<CoverStrip covers={heroCovers} size={solo ? 'one' : 'fan'} priority />
 			</div>
 		{/if}
 		<div class="plan-hero-head min-w-0">
@@ -350,7 +526,7 @@
 				<!-- The separator as an expression: a literal space at an {#if}
 				     boundary is compiler-trimmed ("Reading plan· 3 hr"). The day
 				     count leads the facts line below, so it isn't said twice. -->
-				{t('search.typePlan')}{#if plan.total_words}{' · '}{readingTime(plan.total_words)}{/if}
+				{t('search.typePlan')}{#if showTotal}{' · '}{readingTime(plan.total_words)}{/if}
 			</p>
 			<!-- The whole title stays the h1's text; its subtitle is drawn as the
 			     book page draws one. -->
@@ -366,10 +542,23 @@
 				<ul class="plan-byline">
 					{#each writers as a (a.slug)}
 						<li>
+							{#if a.slug === OWB_SLUG}
+								<!-- A translation, not a person: named as one, with no
+								     monogram ("OW" read as somebody's initials). -->
+								<span class="plan-writer text-body">
+									<Icon name="book" size={18} class="shrink-0 text-muted" />
+									<span
+										><a href={localizeHref(OWB_PATH)} class="text-accent hover:underline">{a.name}</a><span
+											class="text-muted">{' · '}{t('plans.owbNote')}</span
+										></span
+									>
+								</span>
+							{:else}
 							<a href={localizeHref(authorPath(a.slug))} class="plan-writer text-body text-accent hover:underline">
 								<Portrait slug={a.slug} name={a.name} url={a.photo_url} px={28} class="h-7 w-7" initialsClass="text-micro" decorative />
 								<span>{a.name}</span>
 							</a>
+							{/if}
 						</li>
 					{/each}
 				</ul>
@@ -377,9 +566,50 @@
 		</div>
 		<div class="plan-hero-about min-w-0">
 			{#if plan.description}
-				<p class="max-w-xl text-body text-muted" dir="auto">{plan.description}</p>
+				<!-- On a phone a long description is three lines and a "Show more",
+				     so the plan's shape and its Start are on the first screen. -->
+				<p class="plan-desc max-w-xl text-body text-muted" class:clamped={longDesc && !descOpen} dir="auto">
+					{plan.description}
+				</p>
+				{#if longDesc && !descOpen}
+					<button type="button" class="mt-1 text-small font-medium text-accent sm:hidden" onclick={() => (descOpen = true)}
+						>{t('search.showMore')}</button
+					>
+				{/if}
+			{/if}
+			{#if ribbon}
+				<div class="mt-4 max-w-xl">
+					<PlanRibbon
+						{groups}
+						{leads}
+						names={chipOf}
+						readIn={(g) => readIn(g.days)}
+						dateOf={(g) => {
+							const on = dated ? dateOf.get(g.first) : undefined;
+							return on ? dateFmt.short.format(on) : '';
+						}}
+						{hue}
+						label="{plan.title}: {planBooks.map((b) => b.title).join(', ')}"
+					/>
+				</div>
 			{/if}
 			<p class="mt-3 text-small font-medium text-text">{factsLine}</p>
+			<!-- The pace, where the finish date it sets is said (the calendar has
+			     the same control): a plan written for five days a week opens on
+			     that. A group reads on its own days, so it has no choice to make.
+			     The reader's own, so only once mounted. -->
+			{#if today && next !== null && !group}
+				<div class="seg mt-2 w-fit" role="group" aria-label={t('plans.readOn')}>
+					{#each READING_DAYS as r (r)}
+						<button
+							type="button"
+							class:active={rule === r}
+							aria-pressed={rule === r}
+							onclick={() => planSchedules.set(plan.slug, { rule: r })}>{t(READING_DAY_LABELS[r])}</button
+						>
+					{/each}
+				</div>
+			{/if}
 		</div>
 
 		<div class="plan-hero-start min-w-0">
@@ -414,7 +644,7 @@
 									<p class="text-small text-muted" dir="auto">
 										<!-- The separator as an expression: literal spaces at an {#if}
 										     boundary are compiler-trimmed ("Prayer·9 min"). -->
-										{daySource(nextDay)}{#if nextDay.word_count}<span class="opacity-60">{' · '}</span
+										{nextDay.heading || daySource(nextDay)}{#if nextDay.word_count}<span class="opacity-60">{' · '}</span
 											>{i18n.unit('common.min', readingMinutes(nextDay.word_count))}{/if}
 									</p>
 									{#if nextDay.key_verse}
@@ -422,6 +652,16 @@
 									{/if}
 								</div>
 							</div>
+						{/if}
+						{#if leadAhead}
+							<p class="read-note lead" style:--plan-hue={hue}>
+								{t('plans.leadBegins').replace('%t%', () => leadAhead.name).replace('%d%', () => leadAhead.date)}
+							</p>
+						{/if}
+						{#if behind}
+							<p class="read-note">
+								{t('plans.behindGroup').replace('%n%', String(behind.n)).replace('%d%', () => behind.date)}
+							</p>
 						{/if}
 						{#if started}
 							<!-- How far through, as a garden: a flower for each day read, a
@@ -491,6 +731,31 @@
 		</div>
 	</section>
 
+	<!-- What the plan is about to ask of a reader, before the days: why it is
+	     shaped as it is (planNotes) and the questions each day ends on. Only
+	     plans that have either; side by side from a tablet up. -->
+	{#if note || dayQuestions.length}
+		<section class="plan-notes" aria-label={t('plans.howTitle')}>
+			{#if note}
+				<div class="plan-note" lang={contentLang(plan.language)} dir="auto">
+					<h2 class="text-h3">{note.title}</h2>
+					<p class="mt-2 text-body text-muted">{note.body}</p>
+				</div>
+			{/if}
+			{#if dayQuestions.length}
+				<div class="plan-note">
+					<h2 class="text-h3">{t('plans.questionsTitle')}</h2>
+					<ol class="plan-questions">
+						{#each dayQuestions as q (q)}
+							<li>{q}</li>
+						{/each}
+					</ol>
+					<p class="plan-attention text-small text-muted">{t('notebook.reflectAttention')}</p>
+				</div>
+			{/if}
+		</section>
+	{/if}
+
 	<!-- The day list, and from a laptop up a panel beside it that stays put
 	     while it scrolls — the secondary things only: reading it with a group,
 	     and (once started) the next few days. The one action is in the hero.
@@ -507,7 +772,9 @@
 			<!-- The journey rail, once started: every day as a tick in its book's
 			     run — read, today, still to come, in the series segments' colours.
 			     Decorative: the read card's progress bar says it in words. -->
-			{#if started}
+			<!-- A plan of many books (the dense rail) is drawn by the hero's ribbon,
+			     which fills the same way: not said twice. -->
+			{#if started && !(ribbon && denseRail)}
 				<div class="plan-rail" class:dense={denseRail} aria-hidden="true">
 					{#each groups as g, gi (g.key)}
 						<div class="rail-seg" style="flex-grow: {g.days.length}">
@@ -560,13 +827,54 @@
 					<!-- Keyed on the plan: its choices are seeded per plan, so moving to
 					     another plan re-seeds rather than carrying these over. -->
 					{#key plan.slug}
-						<PlanCalendar {plan} {today} {started} {doneSet} {sections} {dayHref} {dayTitle} />
+						<PlanCalendar {plan} {today} {started} {doneSet} {sections} {dayHref} {dayTitle} {group} joined={!!planTogether.get(plan.slug)} />
 					{/key}
 				{:else}
 					<!-- One chip per book, pinned while the list scrolls: a jump to (and
 					     open of) that book's section. Anchors, so every day stays in the
 					     prerendered page. -->
-					{#if grouped}
+					{#if movements.length}
+						<!-- A plan with movements: its books under the stretch each
+						     belongs to, the lead book marked — four things to take in,
+						     not 27 chips in a row. Same jumps as the chips. -->
+						<nav class="plan-movements" aria-label={t('nav.books')} style:--plan-hue={hue}>
+							{#each movements as m (m.lead.key)}
+								{@const from = dated ? dateOf.get(m.first) : undefined}
+								{@const sealed = allRead(m.groups.flatMap((g) => g.days))}
+								<div class="movement" class:sealed>
+									<p class="flex items-center gap-2 text-small font-semibold text-text" dir="auto">
+										<span><span class="tabular-nums text-muted">{m.number}</span>{' · '}{chipOf.get(m.lead.key)}</span>
+										{#if sealed}
+											<!-- A stretch read through: its seal, and a card to share. -->
+											<span class="seal" aria-hidden="true">✓</span>
+											<button
+												type="button"
+												class="btn btn-ghost btn-sm ms-auto"
+												disabled={sharing}
+												onclick={() => shareMovement(m)}
+											>
+												<Icon name="share" size={14} />{t('reader.share')}
+											</button>
+										{/if}
+									</p>
+									<p class="text-micro text-muted">
+										{dayRange(m)}{#if from}{' · '}{dateFmt.short.format(from)}{/if}
+									</p>
+									<div class="mt-2 flex flex-wrap gap-1.5">
+										{#each m.groups as g (g.key)}
+											<a
+												class="tag"
+												class:lead={leads.has(g.key)}
+												href="#{groupId(g)}"
+												onclick={(e) => openSection(e, groupId(g))}
+												dir="auto">{chipOf.get(g.key)}</a
+											>
+										{/each}
+									</div>
+								</div>
+							{/each}
+						</nav>
+					{:else if grouped}
 						<nav
 							class="plan-jump chip-scroller"
 							use:scrollEdges
@@ -585,19 +893,29 @@
 						{#if grouped}
 							{@const read = readIn(g.days)}
 							{@const cover = g.bookSlug ? coverBySlug.get(g.bookSlug) : undefined}
-							<details id={groupId(g)} class="plan-group" open={hasNext || (openAt === null && gi === 0)}>
+							<details
+								id={groupId(g)}
+								class="plan-group"
+								class:lead={leads.has(g.key)}
+								style:--plan-hue={hue}
+								open={hasNext || (openAt === null && gi === 0)}
+							>
 								<summary class="plan-group-head">
 									{#if cover}<CoverStrip covers={[cover]} max={1} size="lg" />{/if}
 									<span class="min-w-0 flex-1">
 										<span class="eyebrow block text-muted">{dayRange(g)}</span>
 										<span class="plan-group-title" dir="auto"
-											>{groupLabels[gi].name || t('search.groupArticles')}</span
+											>{groupLabels[gi].name || t('search.groupArticles')}{#if started && read === g.days.length}<span
+													class="seal ms-2"
+													aria-hidden="true">✓</span
+												>{/if}</span
 										>
 										<span class="block text-small text-muted">
 											{#if started && read}
 												{t('plans.readOf').replace('%n%', String(read)).replace('%m%', String(g.days.length))}
 											{:else}
-												{i18n.unit('plans.days', g.days.length)} · {readingTime(groupWords(g))}
+												<!-- A one-day book: the eyebrow's "Day 183" has said it ("1 days"). -->
+												{#if g.days.length > 1}{i18n.unit('plans.days', g.days.length)}{' · '}{/if}{readingTime(groupWords(g))}
 											{/if}
 										</span>
 									</span>
@@ -607,6 +925,11 @@
 									{#if g.bookSlug}
 										<a href={localizeHref(`/books/${g.bookSlug}`)} class="text-small font-medium text-accent hover:underline"
 											>{t('plans.aboutBook')}<Icon name="chevron-right" size={14} class="ms-0.5 inline" /></a
+										>
+									{/if}
+									{#if introHref(g)}
+										<a href={introHref(g)} class="ms-4 text-small font-medium text-accent hover:underline"
+											>{t('plans.bookIntro')}<Icon name="chevron-right" size={14} class="ms-0.5 inline" /></a
 										>
 									{/if}
 									{@render weekList(g.days, hasNext)}
@@ -633,6 +956,9 @@
 					>
 				</p>
 			{/if}
+			<p class="mt-2 text-small">
+				<a class="text-accent hover:underline" href={leaderHref(plan.slug, group)}>{t('plans.leadLink')} <Arrow /></a>
+			</p>
 
 			<!-- What comes after today: the next few days, dated for a reader going
 			     a day at a time. -->
@@ -645,7 +971,7 @@
 								<a href={dayHref(d.day)} class="coming-row">
 									<span class="coming-date text-small font-semibold text-muted tabular-nums">{d.date}</span>
 									<span class="min-w-0 flex-1">
-										<span class="block truncate text-body text-text" dir="auto">{dayTitle(d)}</span>
+										<span class="block truncate text-body text-text" dir="auto">{dayName(d)}</span>
 										<span class="block text-small text-muted"
 											>{t('plans.day')} {d.day} · {i18n.unit('common.min', readingMinutes(d.word_count || 0))}</span
 										>
@@ -661,18 +987,43 @@
 
 	<!-- A run of days, in weeks when it is longer than one. The week holding the
 	     next reading opens; in a run that doesn't hold it, the first week does. -->
+	{#snippet weekVerse(days: PlanDay[])}
+		{@const v = verseIn(days)}
+		{#if v}
+			<!-- The week's verse, from one of its own readings. -->
+			<p class="week-verse" lang={contentLang(plan.language)} dir="auto">
+				<span class="font-display text-text">{v.text}</span>
+				<span class="tag verse-chip ms-1 align-middle">{v.reference}</span>
+				<button
+					type="button"
+					class="btn btn-ghost btn-sm ms-1 align-middle"
+					disabled={sharing}
+					onclick={() => shareWeekVerse(v)}
+				>
+					<Icon name="share" size={14} />{t('plans.lockScreen')}
+				</button>
+			</p>
+		{/if}
+	{/snippet}
+
 	{#snippet weekList(days: PlanDay[], hasNext: boolean)}
-		{@const weeks = weeksOf(days)}
+		{@const weeks = weeksOf(days, READS_PER_WEEK[rule])}
 		{#if weeks.length > 1}
-			{#each weeks as w, wi (w[0].day)}
+			{#each weeks as week, wi (week.days[0].day)}
+				{@const w = week.days}
 				{@const last = w[w.length - 1]}
+				{@const from = dated ? dateOf.get(w[0].day) : undefined}
+				{@const to = dated ? dateOf.get(last.day) : undefined}
 				<details class="plan-week" open={hasNext ? openAt! >= w[0].day && openAt! <= last.day : wi === 0}>
 					<summary class="plan-week-head">
-						<span class="font-semibold text-text">{t('plans.week').replace('%n%', String(wi + 1))}</span>
+						<span class="font-semibold text-text">{t('plans.week').replace('%n%', String(week.number))}</span>
 						<span class="min-w-0 flex-1 truncate text-muted">
-							{dayRange({ first: w[0].day, last: last.day })}<span class="hidden sm:inline"
-								>{' · '}{dayTitle(w[0])} – {dayTitle(last)}</span
-							>
+							<!-- The week's dates once they are the reader's own (and still
+							     ahead); its day numbers otherwise. -->
+							{#if from && to}{dateFmt.short.format(from)} – {dateFmt.short.format(to)}{:else}{dayRange({
+									first: w[0].day,
+									last: last.day
+								})}{/if}<span class="hidden sm:inline">{' · '}{dayTitle(w[0])} – {dayTitle(last)}</span>
 						</span>
 						{#if started}
 							<span class="sr-only"
@@ -686,10 +1037,13 @@
 						</span>
 						<Icon name="chevron-right" size={16} class="chevron" mirror={false} />
 					</summary>
+					{@render weekVerse(w)}
 					{@render dayRows(w)}
 				</details>
 			{/each}
 		{:else}
+			<!-- A book read inside one week still has that week's verse. -->
+			{@render weekVerse(days)}
 			{@render dayRows(days)}
 		{/if}
 	{/snippet}
@@ -700,6 +1054,7 @@
 				{@const done = doneSet.has(d.day)}
 				{@const isNext = d.day === next}
 				{@const markLabel = t('plans.markDayDoneNum').replace('%n%', String(d.day))}
+				{@const on = dated && !done ? dateOf.get(d.day) : undefined}
 				<li
 					class="flex items-center gap-4 py-3 transition-opacity hover:opacity-100"
 					class:opacity-55={done && !isNext}
@@ -730,13 +1085,16 @@
 					>
 						<span class="min-w-0 flex-1">
 							<span class="block truncate text-body text-text" class:font-semibold={isNext} dir="auto">
-								{dayTitle(d)}
+								{dayName(d)}
 							</span>
 							<!-- The book is named once, on its section — not under every day. -->
 							<span class="block text-small text-muted">
 								{#if d.article_slug}{t('search.typeArticle')}<span class="sep">{' · '}</span>{/if}{#if d.key_verse}<span
 										class="sm:hidden">{d.key_verse}<span class="sep">{' · '}</span></span
-									>{/if}{i18n.unit('common.min', readingMinutes(d.word_count || 0))}
+									>{/if}{#if on}{dateFmt.row.format(on)}<span class="sep">{' · '}</span>{/if}{i18n.unit(
+									'common.min',
+									readingMinutes(d.word_count || 0)
+								)}
 							</span>
 						</span>
 						{#if d.key_verse}
@@ -751,10 +1109,50 @@
 		</ol>
 	{/snippet}
 
+	<QandA items={how} title={t('plans.howTitle')} headingClass="section-heading" openFirst={false} />
+
 	<!-- More like this: where to go once this plan is done — the plans sharing
 	     its books or writers, drawn as they are on the /plans shelf. Computed in
 	     the load so it prerenders; absent (no heading) when nothing relates or
 	     the list failed to load. Reuses the book page's "More like this" key. -->
+	{#if routes.length}
+		<!-- The same books at another pace: which one, said in a row each. -->
+		<section class="mt-12" aria-labelledby="plan-routes-h">
+			<h2 id="plan-routes-h" class="section-heading">{t('plans.routesTitle')}</h2>
+			<ul class="routes">
+				{#each routes as r (r.slug)}
+					{@const mins = planMinutesPerDay(r)}
+					<li class:here={r.slug === plan.slug}>
+						<a
+							class="font-display text-text hover:underline"
+							href={localizeHref(`/plans/${r.slug}/`)}
+							aria-current={r.slug === plan.slug ? 'page' : undefined}
+							dir="auto">{r.title}</a
+						>
+						<span class="text-small text-muted">
+							{i18n.unit('plans.days', r.day_count)}{#if mins}{' · '}{t('plans.aboutMinPerDay').replace('%n%', String(mins))}{/if}
+						</span>
+					</li>
+				{/each}
+			</ul>
+		</section>
+	{/if}
+	{#if alsoIn.length}
+		<!-- The plan's other languages, said where a reader can see them (the
+		     hreflang tags only tell a crawler). -->
+		<section class="mt-10" aria-labelledby="plan-langs-h">
+			<h2 id="plan-langs-h" class="section-label">{t('book.alsoIn')}</h2>
+			<ul class="flex flex-wrap gap-2">
+				{#each alsoIn as l (l.loc)}
+					<li>
+						<a href={l.href} class="tag" hreflang={hreflangTag(l.loc)} lang={l.loc} dir="auto" data-sveltekit-reload
+							>{localeName(l.loc)}</a
+						>
+					</li>
+				{/each}
+			</ul>
+		</section>
+	{/if}
 	{#if related.length}
 		<section class="mt-12">
 			<h2 class="section-heading">{t('book.related')}</h2>
@@ -791,6 +1189,144 @@
 		border: 1px solid var(--border);
 		border-radius: var(--radius-card);
 		background: var(--surface);
+	}
+	/* A lead book's section (planMovements) carries the plan's hue down its
+	   leading edge, and on its days: the thread seen while the list scrolls. */
+	.plan-group.lead {
+		border-inline-start: 3px solid var(--plan-hue);
+	}
+	.plan-group.lead :global(.day-toggle:not([aria-pressed='true'])) {
+		border-color: color-mix(in srgb, var(--plan-hue) 60%, var(--border));
+	}
+	.plan-movements {
+		display: grid;
+		/* Two by two: four stretches read as a square, not three and a widow. */
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+		gap: 0.625rem;
+		margin-bottom: 1rem;
+	}
+	.movement {
+		padding: 0.75rem 0.875rem;
+		border: 1px solid var(--border);
+		border-inline-start: 3px solid var(--plan-hue);
+		border-radius: var(--radius-card);
+		background: var(--surface);
+	}
+	.movement .tag.lead {
+		border-color: color-mix(in srgb, var(--plan-hue) 55%, var(--border));
+		background: color-mix(in srgb, var(--plan-hue) 16%, var(--surface));
+		font-weight: 600;
+	}
+	@media (max-width: 639px) {
+		.plan-desc.clamped {
+			display: -webkit-box;
+			-webkit-box-orient: vertical;
+			-webkit-line-clamp: 3;
+			line-clamp: 3;
+			overflow: hidden;
+		}
+	}
+	/* A finished book or stretch: a small gold seal, stamped like the road's. */
+	.seal {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 1.25rem;
+		height: 1.25rem;
+		flex-shrink: 0;
+		border-radius: var(--radius-pill);
+		background: var(--gold);
+		box-shadow:
+			inset 0 0 0 2px var(--gold),
+			inset 0 0 0 3px color-mix(in srgb, var(--surface) 70%, transparent);
+		color: var(--text);
+		font-family: var(--font-sans);
+		font-size: var(--fs-micro);
+		font-weight: 700;
+		line-height: 1;
+		vertical-align: middle;
+	}
+	.read-note {
+		margin-top: 0.625rem;
+		padding: 0.5rem 0.75rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-sm);
+		background: var(--surface);
+		font-size: var(--fs-small);
+		color: var(--text);
+	}
+	.read-note.lead {
+		border-color: color-mix(in srgb, var(--plan-hue) 40%, var(--border));
+		background: color-mix(in srgb, var(--plan-hue) 12%, var(--surface));
+		font-weight: 600;
+	}
+	.week-verse {
+		margin-block: 0.25rem 0.5rem;
+		padding-inline-start: 0.75rem;
+		border-inline-start: 2px solid var(--gold);
+		font-size: var(--fs-small);
+		line-height: 1.5;
+	}
+	.routes {
+		display: grid;
+		gap: 0.5rem;
+	}
+	.routes li {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 0.25rem 1rem;
+		padding: 0.75rem 1rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-sm);
+		background: var(--surface);
+	}
+	.routes li.here {
+		border-inline-start: 3px solid var(--gold);
+	}
+	.plan-notes {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+		gap: 1rem;
+		margin-bottom: 2.5rem;
+	}
+	.plan-note {
+		padding: 1.25rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-card);
+		background: var(--surface);
+	}
+	.plan-questions {
+		margin-top: 0.5rem;
+		padding-inline-start: 1.25rem;
+		list-style: decimal;
+		font-family: var(--font-display);
+		color: var(--text);
+	}
+	.plan-questions li + li {
+		margin-top: 0.375rem;
+	}
+	/* The box the day's reflection is written in, drawn empty. */
+	.plan-attention {
+		margin-top: 0.75rem;
+		padding: 0.625rem 0.75rem;
+		border: 1px dashed var(--border-strong);
+		border-radius: var(--radius-sm);
+		font-style: italic;
+	}
+	.plan-hero-emblem {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		aspect-ratio: 1;
+		border: 1px solid color-mix(in srgb, var(--plan-hue) 35%, var(--border));
+		border-radius: var(--radius-card);
+		background: color-mix(in srgb, var(--plan-hue) 14%, var(--surface));
+	}
+	.plan-hero-emblem :global(svg) {
+		width: 62%;
+		height: 62%;
 	}
 	/* "Add to my calendar" (`?view=calendar`) lands on the days, clear of the
 	   app nav and the pinned chips too. */

@@ -501,6 +501,12 @@ STORAGES = {
 #    cache back in, so the behaviour is still proven, just not ambient.
 _TESTING = len(sys.argv) > 1 and sys.argv[1] == "test"
 
+# The merged search runs its list and its per-type counts at once, each on its
+# own database connection (library.views._side_by_side): about half the wait
+# on a cold query. Off under test, where a second connection can't see the
+# rows a TestCase wrote inside its open transaction.
+SEARCH_PARALLEL = not _TESTING
+
 CACHES = {
     # Dummy under test, for the same reason as "throttle" below: LocMemCache
     # lives for the whole process, so one test's memoised value is served to the

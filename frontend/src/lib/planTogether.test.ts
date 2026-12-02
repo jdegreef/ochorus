@@ -1,5 +1,15 @@
 import { describe, expect, it } from 'vitest';
-import { countedDay, groupStatus, nextMonday, togetherFromQuery, togetherQuery } from './planTogether';
+import {
+	FEATURED_GROUPS,
+	PRINTED_PLAN_LINK,
+	countedDay,
+	featuredGroup,
+	groupStatus,
+	nextMonday,
+	togetherFromQuery,
+	togetherQuery
+} from './planTogether';
+import { planEndDate } from './planSchedule';
 import { localToday } from './streak';
 
 const day = (iso: string) => {
@@ -84,5 +94,24 @@ describe('the offered start', () => {
 		expect(nextMonday(day('2026-10-12'))).toBe('2026-10-12'); // Monday
 		expect(nextMonday(day('2026-10-13'))).toBe('2026-10-19'); // Tuesday
 		expect(nextMonday(day('2026-10-18'))).toBe('2026-10-19'); // Sunday
+	});
+});
+
+describe('a plan that announces its group', () => {
+	const slug = 'new-testament-gospels-woven';
+	it('is the group the printed link opens', () => {
+		const [path, query] = PRINTED_PLAN_LINK.split('?');
+		expect(path).toBe(`/plans/${slug}/`);
+		const { until: _until, ...group } = FEATURED_GROUPS[slug];
+		expect(togetherFromQuery(new URLSearchParams(query))).toEqual(group);
+	});
+	it('is offered until two weeks in, then not', () => {
+		expect(featuredGroup(slug, new Date(2026, 11, 2))).toEqual({ start: '2027-01-04', rule: 'weekdays' });
+		expect(featuredGroup(slug, new Date(2027, 0, 18))).not.toBeNull();
+		expect(featuredGroup(slug, new Date(2027, 0, 19))).toBeNull();
+		expect(featuredGroup('school-of-prayer', new Date(2026, 11, 2))).toBeNull();
+	});
+	it('ends on the last weekday of the year: 260 readings, five a week', () => {
+		expect(localToday(planEndDate(260, new Date(2027, 0, 4), 'weekdays'))).toBe('2027-12-31');
 	});
 });

@@ -18,7 +18,7 @@ three of them gives none of them one.
 
 ## How the queue works
 
-- The admin language page (`/admin/languages/<code>`) files a **GitHub issue**
+- The admin language page (`/languages/<code>`) files a **GitHub issue**
   in `jdegreef/ochorus` per job: label `translation-job`, deterministic title
   `[translation] <type>:<slug> -> <lang>` (types: `book`, `sermon`, `plan`,
   `bio`), and a JSON block in the body. Backend: `library/admin_views/jobs.py`
@@ -506,7 +506,7 @@ So when the English does not say what it should:
    settled: reuse them, and add a new one when a wave settles one.
    **Re-quote jobs** are GitHub issues labelled `requote-job`, titled
    `[requote] <book|sermon|bio>:<slug> -> <lang>`, filed from the admin's
-   Bible versions page (`/admin/bibles`, `library/bible_backlog.py`). That page
+   Bible versions page (`/languages/bibles`, `library/bible_backlog.py`). That page
    estimates the backlog from notes that never name OWB, so a job can be a
    work already re-quoted whose notes were not updated: run the inventory
    first, and if nothing needs re-quoting, fix the notes' `source_file` and

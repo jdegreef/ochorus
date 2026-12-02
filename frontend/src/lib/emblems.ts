@@ -896,7 +896,25 @@ export const EMBLEM_ART = {
 		<path d="M21.5 42v-7a2.5 2.5 0 0 1 5 0v7z" fill="${BRD}"/>
 		<path d="M6 30h11v12H6zM31 30h11v12H31z" fill="${CR}"/>
 		<path d="M8.5 33h2.5v3H8.5zM37 33h2.5v3H37z" fill="${G}"/>
-		<path d="M4 42.5h40" stroke="${GR}" stroke-width="2.4" stroke-linecap="round"/>`
+		<path d="M4 42.5h40" stroke="${GR}" stroke-width="2.4" stroke-linecap="round"/>`,
+	// New to the Faith: the first footsteps on a path up to the cross, at dawn.
+	'first-steps': `
+		<circle cx="39" cy="12" r="8.5" fill="${G}" fill-opacity=".32"/>
+		<path d="M39 5v16M34.6 10h8.8" stroke="${BR}" stroke-width="2.4" stroke-linecap="round"/>
+		<path d="M2 45c5-9.5 13-15 24-17.5 5.2-1.2 9.6-3.6 13-7.2L46 21v24z" fill="${GR}"/>
+		<path d="M10 45c4.6-6.4 10.6-10.8 18.2-13.2 3.6-1.2 6.4-3.4 8.3-6.6l1.9.8c-1.2 4-3.4 7.1-6.7 9.3-5.3 3.5-9.4 6.7-12.2 9.7z" fill="${CR}"/>
+		<ellipse cx="18.2" cy="40.2" rx="1.3" ry="2" transform="rotate(-38 18.2 40.2)" fill="${BRD}"/>
+		<ellipse cx="21.6" cy="41.4" rx="1.3" ry="2" transform="rotate(-38 21.6 41.4)" fill="${BRD}"/>
+		<ellipse cx="25.6" cy="35.6" rx="1.2" ry="1.8" transform="rotate(-42 25.6 35.6)" fill="${BRD}" fill-opacity=".75"/>
+		<ellipse cx="28.6" cy="36.6" rx="1.2" ry="1.8" transform="rotate(-42 28.6 36.6)" fill="${BRD}" fill-opacity=".75"/>
+		<ellipse cx="32.6" cy="30.4" rx="1" ry="1.5" transform="rotate(-48 32.6 30.4)" fill="${BRD}" fill-opacity=".5"/>`,
+	// The New Testament with the Gospels woven through: four gold threads (the
+	// four Gospels) passing over and under the warp of the year.
+	'woven-gospels': `
+		<rect x="6" y="6" width="36" height="36" rx="4.5" fill="${CR}"/>
+		<path d="M8 13h32 M8 21h32 M8 29h32 M8 37h32" stroke="${GD}" stroke-width="4" stroke-linecap="round"/>
+		<path d="M12 8v32 M18 8v32 M24 8v32 M30 8v32 M36 8v32" stroke="${B}" stroke-width="3.2" stroke-linecap="round"/>
+		<path d="M8.8 13h6.4 M20.8 13h6.4 M32.8 13h6.4 M14.8 21h6.4 M26.8 21h6.4 M8.8 29h6.4 M20.8 29h6.4 M32.8 29h6.4 M14.8 37h6.4 M26.8 37h6.4" stroke="${G}" stroke-width="4"/>`
 } as const;
 
 export type EmblemName = keyof typeof EMBLEM_ART;

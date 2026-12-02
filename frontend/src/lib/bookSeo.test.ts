@@ -8,6 +8,7 @@ import {
 	distinctTitle,
 	downloadFormats,
 	isBibleChapter,
+	omitsAuthor,
 	titleWithFormats
 } from './bookSeo';
 
@@ -40,6 +41,10 @@ describe('titleWithFormats', () => {
 			expect(msgs.book_title_tag, l).toMatch(/ — Ochorus$/);
 			expect(titleWithFormats(msgs.book_title_tag, 'EPUB'), l).not.toContain('Ochorus');
 			expect(msgs.book_meta_download, l).toContain('%formats%');
+			// The no-author form is the same title with the author left out.
+			expect(msgs.book_title_tag_imprint, l).toMatch(/ — Ochorus$/);
+			expect(msgs.book_title_tag_imprint, l).toContain('%title%');
+			expect(msgs.book_title_tag_imprint, l).not.toContain('%name%');
 		}
 	});
 });
@@ -94,5 +99,20 @@ describe('Bible chapters', () => {
 			'Romans 8 (Open Word Bible): There is no condemnation.'
 		);
 		expect(bibleChapterMeta('Malachi 4', 'Open Word Bible', '')).toBe('Malachi 4 (Open Word Bible)');
+	});
+});
+
+describe('omitsAuthor', () => {
+	it('leaves out an imprint, which is not a person', () => {
+		expect(omitsAuthor({ title: 'The First Letter of John', author: { name: 'Open Word Bible', is_imprint: true } })).toBe(true);
+	});
+
+	it('leaves out a name the title already carries', () => {
+		const author = { name: 'David Brainerd' };
+		expect(omitsAuthor({ title: 'The Life and Diary of David Brainerd (For Teens)', author })).toBe(true);
+	});
+
+	it('keeps a real author the title does not name', () => {
+		expect(omitsAuthor({ title: 'Humility', author: { name: 'Andrew Murray', is_imprint: false } })).toBe(false);
 	});
 });

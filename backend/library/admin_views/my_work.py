@@ -64,7 +64,7 @@ class AdminMyWorkView(APIView):
             "key": "feedback",
             "title": "Feedback assigned to you",
             "empty": "No feedback is assigned to you.",
-            "href": "/admin/feedback",
+            "href": "/crm/feedback",
             "items": [
                 {
                     "id": f"feedback:{f.pk}",
@@ -79,7 +79,7 @@ class AdminMyWorkView(APIView):
                         if x
                     ),
                     "at": f.created_at,
-                    "href": "/admin/feedback",
+                    "href": "/crm/feedback",
                 }
                 for f in rows
             ],
@@ -102,14 +102,14 @@ class AdminMyWorkView(APIView):
             "key": "confirm",
             "title": "Review decisions waiting for your confirmation",
             "empty": "Nothing is waiting for you to confirm.",
-            "href": "/admin/review",
+            "href": "/languages/review",
             "items": [
                 {
                     "id": f"review:{r.kind}:{r.slug}:{r.language}",
                     "label": f"{r.slug} ({r.language}): {r.get_outcome_display().lower()}",
                     "meta": f"proposed by {r.reviewer or 'a reviewer'}",
                     "at": r.decided_at,
-                    "href": "/admin/review",
+                    "href": "/languages/review",
                 }
                 for r in rows
             ],
@@ -129,14 +129,14 @@ class AdminMyWorkView(APIView):
             "key": "proposed",
             "title": "Your review decisions waiting on an approver",
             "empty": "",
-            "href": "/admin/review",
+            "href": "/languages/review",
             "items": [
                 {
                     "id": f"proposed:{r.kind}:{r.slug}:{r.language}",
                     "label": f"{r.slug} ({r.language}): {r.get_outcome_display().lower()}",
                     "meta": "waiting for confirmation",
                     "at": r.decided_at,
-                    "href": "/admin/review",
+                    "href": "/languages/review",
                 }
                 for r in rows
             ],
@@ -168,7 +168,7 @@ class AdminMyWorkView(APIView):
             "key": "emails",
             "title": "Your emails not sent yet",
             "empty": "You have no unsent emails.",
-            "href": "/admin/emails/compose",
+            "href": "/crm/emails/compose",
             "items": [
                 {
                     "id": f"broadcast:{b.pk}",
@@ -180,7 +180,7 @@ class AdminMyWorkView(APIView):
                         else ""
                     ),
                     "at": b.updated_at,
-                    "href": f"/admin/emails/compose?id={b.pk}",
+                    "href": f"/crm/emails/compose?id={b.pk}",
                 }
                 for b in rows
             ],

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { BookTile, PlanDay, PlanSummary } from './library-public';
-import { relatedPlans, RELATED_PLANS_LIMIT } from './relatedPlans';
+import { planRoutes, relatedPlans, RELATED_PLANS_LIMIT } from './relatedPlans';
 
 const tile = (slug: string, author: string): BookTile => ({
 	kind: 'book',
@@ -107,5 +107,20 @@ describe('relatedPlans', () => {
 
 	it('returns nothing from an empty list (a failed fetch)', () => {
 		expect(relatedPlans(current, [])).toEqual([]);
+	});
+});
+
+describe('planRoutes', () => {
+	const woven = { ...summary('new-testament-gospels-woven', []), day_count: 260 };
+	const ninety = { ...summary('new-testament-in-90-days', []), day_count: 90 };
+	it('gives the family shortest first, the plan itself among them', () => {
+		expect(planRoutes(woven.slug, [woven, summary('other', []), ninety]).map((p) => p.slug)).toEqual([
+			ninety.slug,
+			woven.slug
+		]);
+	});
+	it('is empty for a lone route or a plan in no family', () => {
+		expect(planRoutes(woven.slug, [woven])).toEqual([]);
+		expect(planRoutes('other', [woven, ninety, summary('other', [])])).toEqual([]);
 	});
 });

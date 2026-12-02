@@ -39,6 +39,7 @@ export const EMBLEM_HUES: Record<EmblemName, string> = {
 	'easy-yoke': '#d9a441',
 	'feast-table': '#d9a441',
 	'field-sunrise': '#d9a441',
+	'first-steps': '#5f4227',
 	'fourth-in-fire': '#d9a441',
 	'globe-and-book': '#5a9e4d',
 	'golden-censer': '#a97a24',
@@ -108,5 +109,6 @@ export const EMBLEM_HUES: Record<EmblemName, string> = {
 	'warmed-heart': '#d9a441',
 	'watchmans-bell': '#a97a24',
 	'waymark': '#4a6fb5',
-	'wheat-sheaf': '#d9a441'
+	'wheat-sheaf': '#d9a441',
+	'woven-gospels': '#d9a441'
 };

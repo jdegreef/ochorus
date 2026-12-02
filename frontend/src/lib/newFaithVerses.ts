@@ -90,3 +90,15 @@ export const HOLD_VERSES: readonly HoldVerse[] = [
 		why: 'You can know you have eternal life.'
 	}
 ];
+
+/**
+ * "Three things that are true of you now", under /new's welcome: three of the
+ * ten, by reference. Each language's copy (`truths.items`) says them in its
+ * own words, in this order, with the reference as it writes it; the verse
+ * text itself shows only where the page has the ten (English).
+ */
+export const TRUTHS = ['1 John 1:9', 'John 1:12', 'Romans 5:1'] as const;
+
+/** TRUTHS' verses, from the ten. */
+export const truthVerses = (): HoldVerse[] =>
+	TRUTHS.map((r) => HOLD_VERSES.find((v) => v.reference === r)!);

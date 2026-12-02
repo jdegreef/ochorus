@@ -22,6 +22,7 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { pageWidth } from '$lib/pageWidth.svelte';
 	import { footerFeedback } from '$lib/footerFeedback.svelte';
+	import { isAdminRoute } from '$lib/adminRoutes';
 
 	const t = i18n.t;
 	let open = $state(false);
@@ -34,7 +35,7 @@
 			!!auth.user &&
 			!readerUi.focus &&
 			(!footerFeedback.reached || focused) &&
-			!($page.route.id ?? '').startsWith('/admin')
+			!isAdminRoute($page.route.id ?? '')
 	);
 </script>
 

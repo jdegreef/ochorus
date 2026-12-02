@@ -10,7 +10,7 @@ from unittest.mock import patch  # noqa: E402
 from django.conf import settings
 from django.core.management import call_command
 from django.db import connection
-from django.test import SimpleTestCase, TestCase, override_settings
+from django.test import SimpleTestCase, TestCase, TransactionTestCase, override_settings
 from rest_framework.test import APIClient
 
 from . import search as search_module
@@ -2004,3 +2004,26 @@ class JapaneseSearchTests(TestCase):
 
         self.assertFalse(uses_fts("ja"))
         self.assertEqual(uses_fts("ko"), connection.vendor == "postgresql")
+
+
+@override_settings(SEARCH_PARALLEL=True)
+class SideBySideSearchTests(TransactionTestCase):
+    """The merged search runs its list and its counts at once on Postgres
+    (views._side_by_side). A TransactionTestCase, because the helper thread's
+    own connection only sees rows that were committed."""
+
+    def test_parallel_merged_search_matches_the_sequential_one(self):
+        author = Author.objects.create(slug="a", name="Andrew Murray")
+        book = Book.objects.create(author=author, slug="b", language="en", title="Abiding")
+        for i in range(1, 4):
+            Chapter.objects.create(
+                book=book, order=i, title=f"C{i}", body_html=f"<p>Abide in prayer {i}.</p>"
+            )
+        res = APIClient().get("/api/library/search/?q=prayer&language=en")
+        self.assertEqual(res.status_code, 200)
+        self.assertEqual(res.data["totals"]["chapter"], 3)
+        sequential = search_library("prayer", "en")
+        self.assertEqual(
+            [(h["type"], h.get("chapter_order")) for h in res.data["results"]],
+            [(h["type"], h.get("chapter_order")) for h in sequential],
+        )

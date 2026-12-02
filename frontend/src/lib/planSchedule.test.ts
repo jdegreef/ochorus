@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { monthGrid, parseIsoDay, readsOn, schedulePlan, WEEK_START_FALLBACK, weekStart } from './planSchedule';
+import { monthGrid, parseIsoDay, readsOn, schedulePlan, WEEK_START_FALLBACK, weekStart, planDates, planRule } from './planSchedule';
 import { localToday as isoDay } from './streak';
 import { buildScheduleICS } from './reminder';
 
@@ -152,5 +152,38 @@ describe('googleCalendarUrl', () => {
 		).searchParams;
 		expect(q.get('recur')).toBe('RRULE:FREQ=DAILY;COUNT=3');
 		expect(q.has('ctz')).toBe(false);
+	});
+});
+
+describe('a plan on its dates', () => {
+	const days = Array.from({ length: 10 }, (_, i) => ({ day: i + 1 }));
+	const wed = new Date(2026, 11, 2); // Wednesday 2 December 2026
+	const iso = (s: { date: Date }[]) => s.map((x) => isoDay(x.date));
+	it('reads on the pace the plan was written for until the reader chooses', () => {
+		expect(planRule('new-testament-gospels-woven')).toBe('weekdays');
+		expect(planRule('new-testament-gospels-woven', 'daily')).toBe('daily');
+		expect(planRule('new-testament-gospels-woven', 'daily', { rule: 'monsat' })).toBe('monsat');
+		expect(planRule('school-of-prayer')).toBe('daily');
+	});
+	it('runs the unread days from today, skipping the weekend on weekdays', () => {
+		const s = planDates(days, { today: wed, started: true, done: new Set([1, 2]), rule: 'weekdays' });
+		expect(s[0].item.day).toBe(3);
+		expect(iso(s).slice(0, 4)).toEqual(['2026-12-02', '2026-12-03', '2026-12-04', '2026-12-07']);
+	});
+	it('starts a new plan on the chosen day, and a past choice gives way to today', () => {
+		const o = { today: wed, started: false, done: new Set<number>(), rule: 'daily' as const };
+		expect(iso(planDates(days, { ...o, start: '2026-12-10' }))[0]).toBe('2026-12-10');
+		expect(iso(planDates(days, { ...o, start: '2026-11-01' }))[0]).toBe('2026-12-02');
+	});
+	it("keeps a group's dates whatever has been read, listing only what is ahead", () => {
+		const s = planDates(days, {
+			today: wed,
+			started: true,
+			done: new Set([1, 2, 3, 4, 5, 6]),
+			rule: 'daily',
+			group: { start: '2026-11-30', rule: 'weekdays' }
+		});
+		expect(s[0].item.day).toBe(3);
+		expect(iso(s)[0]).toBe('2026-12-02');
 	});
 });

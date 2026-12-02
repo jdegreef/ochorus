@@ -15,11 +15,13 @@
 		READING_DAY_LABELS,
 		monthGrid,
 		parseIsoDay,
-		schedulePlan,
+		planDates,
+		planRule,
+		readsOn,
 		weekStart,
 		type ReadingDays
 	} from '$lib/planSchedule';
-	import { planTogether } from '$lib/planTogether.svelte';
+	import type { Together } from '$lib/planTogether';
 	import type { PlanDay, PlanDetail } from '$lib/library-public';
 	import Icon from './Icon.svelte';
 
@@ -42,12 +44,17 @@
 		doneSet,
 		sections,
 		dayHref,
-		dayTitle
+		dayTitle,
+		group,
+		joined
 	}: {
 		plan: PlanDetail;
 		today: Date;
 		started: boolean;
 		doneSet: Set<number>;
+		group: Together | null;
+		/** The group is one this device joined, not only a link being looked at. */
+		joined: boolean;
 		/** The plan's book runs, named as the page names them, for the milestones. */
 		sections: { key: string; label: string; days: PlanDay[] }[];
 		dayHref: (day: number) => string;
@@ -58,10 +65,10 @@
 	// The reader's choices, read live from the synced store (another device's
 	// choice lands here after a merge); the controls write straight back to it.
 	const prefs = $derived(planSchedules.get(plan.slug));
-	// A "read together" group this device joined sets the dates instead: the
-	// plan lies on the group's calendar, whatever the reader's own choices.
-	const group = $derived(planTogether.get(plan.slug));
-	const rule = $derived<ReadingDays>(group?.rule ?? prefs.rule ?? 'daily');
+	// A "read together" group (the page's: a link's, or one joined here) sets
+	// the dates instead: the plan lies on the group's calendar, whatever the
+	// reader's own choices.
+	const rule = $derived<ReadingDays>(planRule(plan.slug, prefs.rule, group));
 	// Alerts default to the daily reminder time the reader set in Settings.
 	const time = $derived(prefs.time ?? readReminderTime());
 	const todayIso = $derived(localToday(today));
@@ -71,17 +78,16 @@
 	/** A started plan runs from today; a new one from the chosen start. */
 	// startIso is always a real date on or after today; a started plan runs from today.
 	const start = $derived(started ? today : parseIsoDay(startIso)!);
-	// In a group, every day keeps the group's date, read or not, and only the
-	// ones still ahead are on the calendar (and in its reminders).
-	const schedule = $derived(
-		group
-			? schedulePlan(plan.days, parseIsoDay(group.start)!, group.rule).filter((s) => localToday(s.date) >= todayIso)
-			: schedulePlan(
-					plan.days.filter((d) => !doneSet.has(d.day)),
-					start,
-					rule
-				)
-	);
+	// The same dates the plan page's list shows (planDates): a group's days keep
+	// the group's dates, and only the ones still ahead are on the calendar (and
+	// in its reminders).
+	const schedule = $derived(planDates(plan.days, { today, started, done: doneSet, rule, start: startIso, group }));
+	/** A day off inside the plan's run (a weekend, read five days a week): the
+	 *  day to catch up on, and said so rather than left blank. */
+	const firstIso = $derived(schedule.length ? localToday(schedule[0].date) : '');
+	const lastIso = $derived(schedule.length ? localToday(schedule.at(-1)!.date) : '');
+	const isCatchUp = (cell: { date: Date; iso: string }) =>
+		rule !== 'daily' && !!firstIso && cell.iso > firstIso && cell.iso < lastIso && !readsOn(cell.date, rule);
 	const byDate = $derived(new Map(schedule.map((s) => [localToday(s.date), s.item])));
 	const dateOf = $derived(new Map(schedule.map((s) => [s.item.day, s.date])));
 	const fmt = $derived({
@@ -145,7 +151,7 @@
 	<!-- The schedule's levers: when to start (a new plan only) and which days. -->
 	<div class="cal-controls">
 		{#if group}
-			<p class="cal-field text-small text-muted">✓ {t('together.joined')}</p>
+			{#if joined}<p class="cal-field text-small text-muted">✓ {t('together.joined')}</p>{/if}
 		{:else if !started}
 			<label class="cal-field">
 				<span class="text-eyebrow text-muted">{t('plans.startOn')}</span>
@@ -205,7 +211,12 @@
 				{/each}
 				{#each weeks.flat() as cell (cell.iso)}
 					{@const d = byDate.get(cell.iso)}
-					<div class="cal-cell" class:out={cell.date.getMonth() !== month.getMonth()} class:today={cell.iso === todayIso}>
+					<div
+						class="cal-cell"
+						class:out={cell.date.getMonth() !== month.getMonth()}
+						class:today={cell.iso === todayIso}
+						class:rest={!d && isCatchUp(cell)}
+					>
 						<span class="cal-date tabular-nums" aria-hidden="true">{cell.date.getDate()}</span>
 						{#if d}
 							<a
@@ -217,6 +228,8 @@
 								<span class="block text-micro text-muted">{t('plans.day')} {d.day}</span>
 								<span class="cal-title line-clamp-2 text-micro max-sm:hidden">{dayTitle(d)}</span>
 							</a>
+						{:else if isCatchUp(cell)}
+							<span class="cal-rest text-micro text-muted max-sm:hidden">{t('plans.catchUp')}</span>
 						{/if}
 					</div>
 				{/each}
@@ -356,6 +369,14 @@
 	.cal-cell.today {
 		border-color: var(--accent);
 		background: var(--accent-soft);
+	}
+	/* A day off inside the plan's run: quieter than a reading day, not empty. */
+	.cal-cell.rest {
+		border-style: dashed;
+		background: transparent;
+	}
+	.cal-rest {
+		margin-top: 0.25rem;
 	}
 	.cal-date {
 		font-size: var(--fs-small);

@@ -16,6 +16,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { isAdminSource, isAdminRouteSource } from './adminSource';
 
 const SRC = join(process.cwd(), 'src');
 
@@ -61,7 +62,7 @@ describe('system classes are not redefined in scoped CSS', () => {
 			// Admin is English-only with its own surface. (Settings' `.seg` override
 			// was retired in E1 — it now uses the shared control and stacks its rows
 			// on mobile — so Settings is no longer exempt.)
-			if (rel.includes('/admin/')) continue;
+			if (isAdminSource(rel)) continue;
 			const style = /<style>([\s\S]*?)<\/style>/.exec(readFileSync(file, 'utf8'))?.[1];
 			if (!style) continue;
 			for (const line of style.split('\n')) {
@@ -88,7 +89,7 @@ describe('system classes are not redefined in scoped CSS', () => {
 		const files = [...svelteFiles(SRC), join(SRC, 'app.css')];
 		for (const file of files) {
 			const rel = file.replace(SRC, 'src');
-			if (rel.startsWith('src/routes/admin')) continue;
+			if (isAdminRouteSource(rel)) continue;
 			const text = readFileSync(file, 'utf8');
 			for (const m of text.matchAll(/:disabled[^{]*\{([^}]*)\}/g)) {
 				const o = /opacity:\s*([\d.]+)/.exec(m[1]);
@@ -119,7 +120,7 @@ describe('system classes are not redefined in scoped CSS', () => {
 		const SPAN = /<span([^>]*)>(\{' · '\}|\{" · "\}|·| · )<\/span>/g;
 		for (const file of svelteFiles(SRC)) {
 			const rel = file.replace(SRC, 'src');
-			if (rel.startsWith('src/routes/admin')) continue;
+			if (isAdminRouteSource(rel)) continue;
 			for (const m of readFileSync(file, 'utf8').matchAll(SPAN)) {
 				if (!/class="[^"]*\bsep\b/.test(m[1])) offenders.push(`${rel}: ${m[0]}`);
 			}

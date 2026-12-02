@@ -4,24 +4,27 @@
     "language": "am",
     "job_issue": 7959,
     "pull_request": null,
+    "note": [
+        "Re-quoted 2026-12-01 to the Open Word Bible (OWB), Amharic, Balanced edition (CC0; library/data/bible/owb-am-b.json.gz, read offline as owb-am), per the founder decision of 2026-11-18 (Amharic quotes OWB everywhere). This supersedes what the notes below say about the 1962 UBS Bible and about wording borrowed from other Amharic works: every `mined` row is now a verbatim OWB span in its block (exact OWB pieces may be joined with '…'); `self_rendered` rows are allusions and paraphrases left as the translator's prose."
+    ],
     "references": [
         {
             "reference": "John 14:16-17",
             "status": "mined",
-            "source_file": "how-to-cultivate-the-holy-spirits-companionship.am.json",
-            "block_index": 0
+            "block_index": 0,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "John 14:18",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 1
+            "block_index": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Amos 3:3",
-            "status": "self_rendered",
+            "status": "mined",
             "block_index": 42,
-            "why": "wording was borrowed from catholic-spirit.am's pre-OWB Amharic, which that work no longer carries (re-quoted to OWB 2026-11-25); not verbatim OWB here"
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Isaiah 60:13",
@@ -31,14 +34,14 @@
         {
             "reference": "1 Peter 3:4",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 69
+            "block_index": 69,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Matthew 19:6",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 77
+            "block_index": 77,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Genesis 5:24",
@@ -59,6 +62,18 @@
             "reference": "1 Corinthians 2:1-4",
             "status": "self_rendered",
             "block_index": 67
+        },
+        {
+            "reference": "Amos 3:3",
+            "status": "mined",
+            "block_index": 43,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+        },
+        {
+            "reference": "Amos 3:3",
+            "status": "self_rendered",
+            "block_index": 51,
+            "why": "the preacher's own shortened question ('can two persons walk together?'), not the verse"
         }
     ]
 }

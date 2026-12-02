@@ -4,7 +4,7 @@ A cover is judged on the shelf, beside its neighbours, at the size a reader
 meets it — and that is the one view nothing in the library gave. The gates hold
 each cover up on its own (contrast, digests, provenance); none of them can see
 that seven books in a row are brown landscapes, or that one painter has been
-given five covers. This endpoint feeds ``/admin/covers``, which lays the whole
+given five covers. This endpoint feeds ``/content/covers``, which lays the whole
 library out at thumbnail size and flags exactly that kind of sameness.
 
 It is read-only and derived. The page draws each edition from its composed
