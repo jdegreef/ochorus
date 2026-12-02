@@ -27191,6 +27191,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/feasting-at-the-table": {
+			"ground": "1e23e52e45b6c957553133749e102b36f22a611f824ad6a721d50bed98bfc00c",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "b316387ed31733129f8a378b7bc9bafa9afcbcae11fef469e1d751339f07d622",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
+		},
 		"ja/first-epistle-of-clement": {
 			"ground": "54eb4cb3b25520e5bb8ae28642a747196c235299cba18035f204edcdd918d9ac",
 			"style": "inscriptional",
