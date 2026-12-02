@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest';
 import {
 	bookletPages,
 	bookletWeeks,
+	bookmarkWeeks,
+	weekLine,
 	imposeBooklet,
 	introBlocks,
 	type BookletItem
@@ -77,5 +79,26 @@ describe('introBlocks', () => {
 			{ kind: 'ul', items: ['Who is God?', 'Who are we?'] },
 			{ kind: 'ul', items: ['A new list'] }
 		]);
+	});
+});
+
+describe('weekLine', () => {
+	it('folds a run of chapters to a range and keeps a book change apart', () => {
+		expect(weekLine(['Matthew 28', 'Acts 1', 'Acts 2', 'Acts 3', 'Acts 4'])).toBe('Matthew 28 · Acts 1–4');
+		expect(weekLine(['Philemon', 'John 1', 'John 2'])).toBe('Philemon · John 1–2');
+		expect(weekLine(['Mark 3', 'Mark 5'])).toBe('Mark 3 · Mark 5');
+	});
+});
+
+describe('bookmarkWeeks', () => {
+	const weeks = bookletWeeks(items(260), new Date(2027, 0, 4), 'weekdays');
+	it('cuts at the four stretches when given them', () => {
+		const marks = bookmarkWeeks(weeks, [1, 102, 138, 184]);
+		expect(marks.map((b) => b.length)).toEqual([20, 7, 9, 16]);
+		expect(marks[1][0].items.map((it) => it.day)).toContain(102);
+	});
+	it('deals evenly otherwise, and a short plan fills fewer', () => {
+		expect(bookmarkWeeks(weeks).map((b) => b.length)).toEqual([13, 13, 13, 13]);
+		expect(bookmarkWeeks(weeks.slice(0, 2)).length).toBe(2);
 	});
 });

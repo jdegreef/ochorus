@@ -22,12 +22,12 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { ORIGINALS_SLUG, authorPath } from '$lib/originals';
 	import { SITE_URL } from '$lib/config';
-	import { absUrl, jsonLd, breadcrumbLd } from '$lib/seo';
+	import { absUrl, jsonLd, breadcrumbLd, hreflangTag } from '$lib/seo';
 	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH } from '$lib/coverArt';
 	import { planCardUrl } from '$lib/planCard';
 	import { localizeHref } from '$lib/href';
-	import { bookletHref } from '$lib/planBooklet';
-	import { getLang } from '$lib/lang.svelte';
+	import { bookletHref, leaderHref } from '$lib/planBooklet';
+	import { getLang, localeName } from '$lib/lang.svelte';
 	import ForPromo from '$lib/components/ForPromo.svelte';
 	import LanguageFallbackNotice from '$lib/components/LanguageFallbackNotice.svelte';
 	import { editionSeo, languageFallback } from '$lib/languageFallback';
@@ -64,6 +64,8 @@
 	const plan = $derived<PlanDetail>(data.plan);
 	/** "More like this": up to three plans sharing a book or writer (see relatedPlans), from the loader. */
 	const related = $derived<PlanSummary[]>(data.related);
+	/** The same books at other paces (relatedPlans.planRoutes), this plan among them. */
+	const routes = $derived<PlanSummary[]>(data.routes);
 	const t = i18n.t;
 
 	// Self-referential canonical + hreflang — an English canonical here would
@@ -75,6 +77,8 @@
 	const fallback = $derived(languageFallback(getLang(), plan.language));
 	const seo = $derived(editionSeo(path, plan.available_languages, fallback));
 	const hreflang = $derived(seo.hreflang);
+	/** The plan's other languages, each named in its own (the book page's "Also in"). */
+	const alsoIn = $derived(hreflang.alternates.filter((a) => a.loc !== plan.language));
 	const canonical = $derived(seo.canonical);
 	/** The day list's sections: runs of days by book (see planGroups). One run
 	 *  (a single-book plan) draws no section chrome — the header already says it. */
@@ -388,6 +392,19 @@
 				},
 				`${plan.title} ${canonical}`
 			);
+		} catch {
+			// Nothing drawn or shared: the page is as it was.
+		} finally {
+			sharing = false;
+		}
+	}
+	/** A week's verse as a lock screen, to carry the week on a phone. */
+	async function shareWeekVerse(v: { reference: string; text: string }) {
+		if (sharing) return;
+		sharing = true;
+		try {
+			const { shareWallpaper } = await import('$lib/newFaithKeepsakes');
+			await shareWallpaper({ text: v.text, reference: v.reference, ground: 'indigo', language: plan.language });
 		} catch {
 			// Nothing drawn or shared: the page is as it was.
 		} finally {
@@ -944,6 +961,9 @@
 					>
 				</p>
 			{/if}
+			<p class="mt-2 text-small">
+				<a class="text-accent hover:underline" href={leaderHref(plan.slug, group)}>{t('plans.leadLink')} <Arrow /></a>
+			</p>
 
 			<!-- What comes after today: the next few days, dated for a reader going
 			     a day at a time. -->
@@ -1009,6 +1029,14 @@
 						<p class="week-verse" lang={contentLang(plan.language)} dir="auto">
 							<span class="font-display text-text">{v.text}</span>
 							<span class="tag verse-chip ms-1 align-middle">{v.reference}</span>
+							<button
+								type="button"
+								class="btn btn-ghost btn-sm ms-1 align-middle"
+								disabled={sharing}
+								onclick={() => shareWeekVerse(v)}
+							>
+								<Icon name="share" size={14} />{t('plans.lockScreen')}
+							</button>
 						</p>
 					{/if}
 					{@render dayRows(w)}
@@ -1086,6 +1114,44 @@
 	     its books or writers, drawn as they are on the /plans shelf. Computed in
 	     the load so it prerenders; absent (no heading) when nothing relates or
 	     the list failed to load. Reuses the book page's "More like this" key. -->
+	{#if routes.length}
+		<!-- The same books at another pace: which one, said in a row each. -->
+		<section class="mt-12" aria-labelledby="plan-routes-h">
+			<h2 id="plan-routes-h" class="section-heading">{t('plans.routesTitle')}</h2>
+			<ul class="routes">
+				{#each routes as r (r.slug)}
+					{@const mins = planMinutesPerDay(r)}
+					<li class:here={r.slug === plan.slug}>
+						<a
+							class="font-display text-text hover:underline"
+							href={localizeHref(`/plans/${r.slug}/`)}
+							aria-current={r.slug === plan.slug ? 'page' : undefined}
+							dir="auto">{r.title}</a
+						>
+						<span class="text-small text-muted">
+							{i18n.unit('plans.days', r.day_count)}{#if mins}{' · '}{t('plans.aboutMinPerDay').replace('%n%', String(mins))}{/if}
+						</span>
+					</li>
+				{/each}
+			</ul>
+		</section>
+	{/if}
+	{#if alsoIn.length}
+		<!-- The plan's other languages, said where a reader can see them (the
+		     hreflang tags only tell a crawler). -->
+		<section class="mt-10" aria-labelledby="plan-langs-h">
+			<h2 id="plan-langs-h" class="section-label">{t('book.alsoIn')}</h2>
+			<ul class="flex flex-wrap gap-2">
+				{#each alsoIn as l (l.loc)}
+					<li>
+						<a href={l.href} class="tag" hreflang={hreflangTag(l.loc)} lang={l.loc} dir="auto" data-sveltekit-reload
+							>{localeName(l.loc)}</a
+						>
+					</li>
+				{/each}
+			</ul>
+		</section>
+	{/if}
 	{#if related.length}
 		<section class="mt-12">
 			<h2 class="section-heading">{t('book.related')}</h2>
@@ -1199,6 +1265,24 @@
 		border-inline-start: 2px solid var(--gold);
 		font-size: var(--fs-small);
 		line-height: 1.5;
+	}
+	.routes {
+		display: grid;
+		gap: 0.5rem;
+	}
+	.routes li {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 0.25rem 1rem;
+		padding: 0.75rem 1rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-sm);
+		background: var(--surface);
+	}
+	.routes li.here {
+		border-inline-start: 3px solid var(--gold);
 	}
 	.plan-notes {
 		display: grid;

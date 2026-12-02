@@ -45,8 +45,8 @@ const GOLD_LIGHT = '#e0b45c';
 export interface Wallpaper {
 	text: string;
 	reference: string;
-	/** "OWB": the Bible quoted, after the reference. */
-	version: string;
+	/** "OWB": the Bible quoted, after the reference, when the caller knows it. */
+	version?: string;
 	ground: Ground;
 	language?: string;
 }
@@ -121,7 +121,7 @@ export async function renderWallpaper(wp: Wallpaper): Promise<Blob> {
 	ctx.fillRect(margin, y + 10, 72, 4);
 	ctx.fillStyle = SOFT;
 	ctx.font = `600 38px ${CARD_SERIF}`;
-	ctx.fillText(`${wp.reference} · ${wp.version}`, margin, y + 78);
+	ctx.fillText(wp.version ? `${wp.reference} · ${wp.version}` : wp.reference, margin, y + 78);
 
 	drawMark(ctx, margin, WALL_H - 230, 56, SOFT);
 	ctx.font = `600 34px ${CARD_SERIF}`;

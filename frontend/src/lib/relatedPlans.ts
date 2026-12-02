@@ -51,3 +51,24 @@ export function relatedPlans(
 		.slice(0, limit)
 		.map((x) => x.p);
 }
+
+/**
+ * ROUTES: plans that read the same books at different paces, so a reader
+ * choosing between them is choosing a pace, not a subject. Declared by slug;
+ * a plan in no family has none.
+ */
+export const PLAN_ROUTES: readonly (readonly string[])[] = [
+	['new-testament-in-90-days', 'new-testament-gospels-woven']
+];
+
+/**
+ * The plan's family of routes as this language has them, the plan itself
+ * included, shortest first. Empty unless another route exists here: one row
+ * is no comparison.
+ */
+export function planRoutes(slug: string, all: PlanSummary[]): PlanSummary[] {
+	const family = PLAN_ROUTES.find((f) => f.includes(slug));
+	if (!family) return [];
+	const routes = all.filter((p) => family.includes(p.slug)).sort((a, b) => a.day_count - b.day_count);
+	return routes.length > 1 && routes.some((p) => p.slug === slug) ? routes : [];
+}

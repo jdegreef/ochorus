@@ -14,8 +14,12 @@ import { togetherQuery, type Together } from './planTogether';
 import { localToday } from './streak';
 
 /** The print page for a plan, on a group's dates when it has them. */
-export const bookletHref = (slug: string, together?: Together): string =>
-	`${localizeHref('/plans/print/')}${together ? `${togetherQuery(together)}&` : '?'}plan=${encodeURIComponent(slug)}`;
+const planShell = (path: string, slug: string, together?: Together | null): string =>
+	`${localizeHref(path)}${together ? `${togetherQuery(together)}&` : '?'}plan=${encodeURIComponent(slug)}`;
+export const bookletHref = (slug: string, together?: Together): string => planShell('/plans/print/', slug, together);
+/** The leader's guide (`/plans/lead/`), on the group's dates when in one. */
+export const leaderHref = (slug: string, together?: Together | null): string =>
+	planShell('/plans/lead/', slug, together);
 
 export interface BookletItem {
 	day: number;
@@ -204,4 +208,41 @@ export function introBlocks(text: string): IntroBlock[] {
 		flush();
 	}
 	return out;
+}
+
+/**
+ * A week's readings on one line, for the bookmarks: "Matthew 28 · Acts 1–4".
+ * Runs of one book's numbered chapters fold to a range; anything else is
+ * listed as it is.
+ */
+export function weekLine(labels: string[]): string {
+	const runs: { stem: string | null; from: string; to: string }[] = [];
+	for (const label of labels) {
+		const m = /^(.*\S)\s+(\d+)$/.exec(label);
+		const last = runs[runs.length - 1];
+		if (m && last?.stem === m[1] && Number(m[2]) === Number(last.to) + 1) last.to = m[2];
+		else runs.push(m ? { stem: m[1], from: m[2], to: m[2] } : { stem: null, from: label, to: label });
+	}
+	return runs
+		.map((r) => (r.stem === null ? r.from : r.from === r.to ? `${r.stem} ${r.from}` : `${r.stem} ${r.from}–${r.to}`))
+		.join(' · ');
+}
+
+/**
+ * The weeks dealt onto four bookmarks. `cuts` are the day numbers that open a
+ * bookmark (a plan's movements): a week goes with the stretch its last
+ * reading falls in, so a Gospel's opening chapters head its own bookmark. Without four cuts the weeks are dealt evenly, and a plan
+ * of fewer than four weeks fills fewer bookmarks.
+ */
+export function bookmarkWeeks(weeks: BookletWeek[], cuts: number[] = []): BookletWeek[][] {
+	if (cuts.length === 4) {
+		const out: BookletWeek[][] = [[], [], [], []];
+		for (const w of weeks) {
+			const day = w.items[w.items.length - 1]?.day ?? 0;
+			out[Math.max(0, cuts.findLastIndex((c) => c <= day))].push(w);
+		}
+		if (out.every((b) => b.length)) return out;
+	}
+	const per = Math.ceil(weeks.length / 4);
+	return [0, 1, 2, 3].map((i) => weeks.slice(i * per, (i + 1) * per)).filter((b) => b.length);
 }
