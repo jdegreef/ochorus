@@ -3,7 +3,7 @@
     "slug": "jesus-himself-2",
     "language": "ja",
     "job_issue": 8115,
-    "pull_request": null,
+    "pull_request": 10306,
     "note": [
         "Scripture authority is the Open Word Bible (OWB), Japanese, Balanced edition (CC0), bundled as library/data/bible/owb-ja-b.json.gz and read offline (owb-ja). A `mined` row is a quotation whose every piece (pieces joined by \"……\" where Murray drops words) is a verbatim span of the cited OWB verse(s), checked mechanically against the bundle. Citations keep the library's short book names; the English edition's own citations are kept where it cites loosely (it cites Luke 24:25-26 for words of v.25, and Luke 24:23 for words of vv.22-23: the rows record the verse actually quoted).",
         "`self_rendered`: the prayer Murray builds on Genesis 32:26 and addresses to the Lord Jesus (person changed), and the words the English cites as John 6:38 (\"My Father, your will be done; I come to do your will\"), which are Murray's composite of Matt 26:42 and Heb 10:9 rather than John 6:38's wording. Left as the translator's prose, with no row: the chapter 2 title promise (\"I will come and dwell with you, and I will never leave you\", a composite), the allusions to Mal 4:2, 2 Cor 5:16, Isa 26:3, 1 Pet 1:8, Phil 2:8 and Ps 119:10, and Murray's remark on calling a brother a fool (Matt 5:22; OWB's Luke 24:25 reads 物わかりが悪く, so the Japanese keeps OWB inside the quotation and 愚か者 in the prose).",
