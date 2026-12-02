@@ -33,7 +33,7 @@ from library.management.commands.import_gutenberg import content_root, fetch_htm
 from library.models import Author, Book, Chapter
 
 SLUG = "pilgrims-progress-words-of-one-syllable"
-TITLE = "The Pilgrim's Progress in Words of One Syllable"
+TITLE = "The Pilgrim’s Progress in Words of One Syllable"
 SUBTITLE = "Bunyan's classic retold for young readers by Mary Godolphin"
 AUTHOR_SLUG = "john-bunyan"
 GUTENBERG_ID = "7088"

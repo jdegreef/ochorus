@@ -9264,7 +9264,7 @@
 			"sitemark": null
 		},
 		"at-the-masters-feet": {
-			"ground": "a7392c62b15e86671437b504959000c0db0ce0b442d7a118bc65b9201c66254b",
+			"ground": "f524791eeb00ecd54296bab1b200c3dc1afaf0522d66b5391918d0c19c8086e7",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
@@ -9283,7 +9283,7 @@
 				],
 				"title": [
 					[217, 289, 383, 371],
-					[116, 360, 484, 442]
+					[114, 360, 486, 442]
 				],
 				"subtitle": [
 					[108, 514, 492, 535],
@@ -16896,7 +16896,7 @@
 			]
 		},
 		"foxes-book-of-martyrs": {
-			"ground": "81f2241d738b9deea1f9eb739167d3f3a224e5d9cccc4f486cdf38dd49e1ce5d",
+			"ground": "7fd670433b073ad091304f486775372dff77c388c827073fc475cdc679dcd0d9",
 			"style": "press",
 			"volume": null,
 			"script": "latin",
@@ -16914,7 +16914,7 @@
 					[202, 102, 398, 131]
 				],
 				"title": [
-					[154, 292, 446, 370],
+					[153, 292, 447, 370],
 					[164, 356, 436, 434]
 				],
 				"subtitle": [
@@ -23263,7 +23263,7 @@
 			]
 		},
 		"gods-way-of-peace": {
-			"ground": "64d50f33b4e795d82325765060b73f5d3fc9d5a0e2dbfb34023cbbc8e12109a8",
+			"ground": "96fcf4fdad86207b3a98ebf0326e9a6479bb53b4f94de2ccda05b1e7d5e4920c",
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
@@ -23281,7 +23281,7 @@
 					[145, 102, 455, 131]
 				],
 				"title": [
-					[157, 321, 443, 403],
+					[156, 321, 444, 403],
 					[184, 391, 416, 473]
 				],
 				"mark": [
@@ -26429,7 +26429,7 @@
 			]
 		},
 		"hurlbuts-life-of-christ": {
-			"ground": "240797e0ce2ea4cd6f9c05909bd08242cbf91bc90d3d28c26c9cd855b1d77902",
+			"ground": "ad1ee9430a3220ae2a5281eb39e36c91323900c7fc5e91736b27e6fec307aaf6",
 			"style": "young",
 			"volume": null,
 			"script": "latin",
@@ -26447,7 +26447,7 @@
 					[97, 102, 503, 131]
 				],
 				"title": [
-					[184, 285, 416, 360],
+					[182, 285, 418, 360],
 					[136, 346, 464, 421]
 				],
 				"subtitle": [
@@ -28718,7 +28718,7 @@
 			]
 		},
 		"john-ploughmans-pictures": {
-			"ground": "bd0b53a5d83358e323fb798593d0f5e6b6b858d08f9a60c32e49e7ef7ece39bf",
+			"ground": "51ad0bf458fd78591517aa6e3efbaeeaf6935641bdc05293966b5bb3630051f7",
 			"style": "revival",
 			"volume": "2",
 			"script": "latin",
@@ -28733,7 +28733,7 @@
 			"sitemark": null
 		},
 		"john-ploughmans-talk": {
-			"ground": "f83d6e848a88d09dec404fc0271d39da57fb59f35265bafd9a07c9c1014c79b7",
+			"ground": "36297ee586008a508490808af159c10dd8741ea799a64e3d866ce46e3383b711",
 			"style": "revival",
 			"volume": "1",
 			"script": "latin",
@@ -38009,7 +38009,7 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"pilgrims-progress": {
-			"ground": "8127b1cc84e2573af44c41f4f7dfbf76f7e9ee51ea8beab21a3883579fd6e5a8",
+			"ground": "b40e94b89a6b578841ae04ba9fdacad2fbcb2e5902c629a20123ce3d879cf78b",
 			"style": "press",
 			"volume": null,
 			"script": "latin",
@@ -38024,7 +38024,7 @@
 			"sitemark": null
 		},
 		"pilgrims-progress-children": {
-			"ground": "1685b7efa56fec4db8fb4afd9b3d3640deb20706be07cb6d8459d78474519a30",
+			"ground": "cce7b7f6c765ce59a9d7e3a5b760b5c00c38de1ed518496724f01405f5c1d58b",
 			"style": "young",
 			"volume": null,
 			"script": "latin",
@@ -38042,7 +38042,7 @@
 					[177, 102, 423, 131]
 				],
 				"title": [
-					[139, 283, 461, 358],
+					[137, 283, 463, 358],
 					[189, 345, 411, 420]
 				],
 				"edition": [
@@ -38092,7 +38092,7 @@
 			]
 		},
 		"pilgrims-progress-words-of-one-syllable": {
-			"ground": "19b2ddf9bccbfaa8f4ab3d9b10c44bd1446a32b2b8e931fd4700a1066809b425",
+			"ground": "5d788f58937b615e6bec984b984df6c28c69b91cc9223c2a8cd87bdb8b7072d2",
 			"style": "young",
 			"volume": null,
 			"script": "latin",
@@ -50455,7 +50455,7 @@
 			]
 		},
 		"the-christians-great-interest": {
-			"ground": "2e52c41447e19bd618a05a1b23aae97d0e3b00585bf5d2a01a4b1f1f6232a309",
+			"ground": "123f3572dfc93cd1c22815e57628ac1a5a8cbe081976f97ea845d3ce1ceea67a",
 			"style": "press",
 			"volume": null,
 			"script": "latin",
@@ -50473,7 +50473,7 @@
 					[139, 102, 461, 131]
 				],
 				"title": [
-					[119, 330, 482, 403],
+					[118, 330, 482, 403],
 					[132, 389, 468, 462]
 				],
 				"mark": [
@@ -51439,7 +51439,7 @@
 			]
 		},
 		"the-lords-prayer": {
-			"ground": "eada67edd9a01c8543e96e1fe898e7902aff462a5e9ad416f94335110616d4af",
+			"ground": "3498dd3657f5c74657027651a372144c142d9a15d7a6d6cfa73a6ca0f57d1374",
 			"style": "press",
 			"volume": null,
 			"script": "latin",
