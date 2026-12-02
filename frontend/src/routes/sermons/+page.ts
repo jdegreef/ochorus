@@ -174,7 +174,8 @@
 // #1213). Rebuilds the localized /sw/sermons and /lg/sermons shelves.
 // prerender refresh 2026-08-21: the-joy-of-the-lord.pt (job #775, PR #1008)
 // prerender refresh 2026-08-20: himself.hi (job #700, PR #1004)
-import { listSermons } from '$lib/library-public';
+import { listSermonQuotes, listSermons, type SavedQuote } from '$lib/library-public';
+import { shelfVerse } from '$lib/shelfVerse';
 import { loadShelf } from '$lib/loadShelf';
 import { getLang } from '$lib/lang.svelte';
 import type { PageLoad } from './$types';
@@ -322,7 +323,7 @@ import type { PageLoad } from './$types';
  * keep serving the English title while the api served the Swahili one. Note
  * /lg/sermons already carries a Free Grace (job #249, Ekisa eky'Obwereere) —
  * this is the Swahili edition, a different file entirely.
-  *
+ *
  * Prerender refresh 2026-09-09 (queue jobs #1976-#1985): ten French
  * sermons landed as one-file-each editions — La grace gratuite (Free
  * Grace), Christ, tout et en tous (Christ All in All), La puissance du
@@ -336,8 +337,16 @@ import type { PageLoad } from './$types';
  * summaries. Each PR was backend-only (one fixture + one notes file), so
  * per the #741 note above Render would otherwise SKIP the web build and the
  * fr shelf would keep serving English titles while the API serves French.
-*/
+ */
 export const load: PageLoad = async ({ fetch }) => {
-	const { items, loadError } = await loadShelf(listSermons(getLang(), fetch));
-	return { sermons: items, loadError };
+	const lang = getLang();
+	// The epigraph and the lines hung between the rows are garnish: neither
+	// may fail the shelf. Quotations are English-only (quote_seed), so other
+	// shelves don't ask.
+	const [{ items, loadError }, verse, quotes] = await Promise.all([
+		loadShelf(listSermons(lang, fetch)),
+		shelfVerse(lang, 'hearing'),
+		lang === 'en' ? listSermonQuotes(fetch).catch((): SavedQuote[] => []) : ([] as SavedQuote[])
+	]);
+	return { sermons: items, loadError, verse, quotes };
 };

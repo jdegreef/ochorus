@@ -847,6 +847,20 @@ class SermonPickSerializer(LocalizedMixin, serializers.ModelSerializer):
         fields = ["slug", "language", "title", "scripture_ref", "word_count", "author"]
 
 
+class SermonOutlineSerializer(serializers.ModelSerializer):
+    """A sermon's outline alone (``?fields=outline`` on the detail route).
+
+    The Sermons shelf's "Sermon of the day" band prints the day's sermon as
+    I, II, III… from its main points. The pick is chosen in the browser from
+    the slim ``?fields=pick`` rows, so adding main points THERE would ship
+    every sermon's outline to draw one; and the full detail carries the body.
+    """
+
+    class Meta:
+        model = Sermon
+        fields = ["slug", "main_points"]
+
+
 class SermonDetailSerializer(serializers.ModelSerializer):
     """A single sermon with its full body, for the reader."""
 

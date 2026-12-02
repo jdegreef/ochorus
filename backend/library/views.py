@@ -97,6 +97,7 @@ from .serializers import (
     SeriesBookSerializer,
     SermonDetailSerializer,
     SermonListSerializer,
+    SermonOutlineSerializer,
     SermonPickSerializer,
     TopicDetailSerializer,
     TopicListSerializer,
@@ -600,9 +601,22 @@ class SermonListView(PublicContentCacheMixin, generics.ListAPIView):
 class SermonDetailView(PublicContentCacheMixin, generics.RetrieveAPIView):
     serializer_class = SermonDetailSerializer
 
+    def _outline_only(self) -> bool:
+        """``?fields=outline``: the slug and main points, for the shelf's
+        Sermon of the day band (SermonOutlineSerializer)."""
+        return self.request.query_params.get("fields") == "outline"
+
+    def get_serializer_class(self):
+        return SermonOutlineSerializer if self._outline_only() else SermonDetailSerializer
+
     def get_object(self):
+        qs = (
+            Sermon.objects.only("slug", "main_points")
+            if self._outline_only()
+            else Sermon.objects.select_related("author")
+        )
         return get_object_or_404(
-            Sermon.objects.select_related("author"),
+            qs,
             slug=self.kwargs["slug"],
             language=_language(self.request),
             is_published=True,
@@ -2614,10 +2628,15 @@ class QuoteFeaturedView(APIView):
     consecutive days rotate writers. Within a writer the order is the quote
     slug's — an author + content hash, so stable across deploys yet unrelated
     to reading order. Reviewed only, as every quote view.
+
+    ``?kind=sermon`` keeps only quotations from sermons: the Sermons shelf
+    hangs one between its rows on each page of its list.
     """
 
     def get(self, request):
         rows = _short_quotes().order_by("author__name", "slug")
+        if request.query_params.get("kind") == "sermon":
+            rows = rows.filter(sermon__isnull=False)
         by_author: dict[int, list] = {}
         for q in rows:
             picks = by_author.setdefault(q.author_id, [])

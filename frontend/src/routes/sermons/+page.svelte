@@ -1,6 +1,23 @@
 <script lang="ts">
 	import { authorPath } from '$lib/originals';
-	import { formatLifespan, type SermonSummary } from '$lib/library-public';
+	import {
+		formatLifespan,
+		quoteHref,
+		type SavedQuote,
+		type SermonSummary
+	} from '$lib/library-public';
+	import { assetSrcset, assetUrl } from '$lib/assetUrl';
+	import Fleuron from '$lib/components/Fleuron.svelte';
+	import Icon from '$lib/components/Icon.svelte';
+	import QuoteText from '$lib/components/QuoteText.svelte';
+	import {
+		centuriesSpanned,
+		clockWedge,
+		headFaces,
+		mostPreachedBooks,
+		QUOTE_AFTER_ROW
+	} from '$lib/sermonShelf';
+	import type { ShelfVerseText } from '$lib/shelfVerse';
 	import { SvelteSet } from 'svelte/reactivity';
 	import { SITE_URL } from '$lib/config';
 	import { collectionPage, breadcrumbLd, hreflangAll } from '$lib/seo';
@@ -14,6 +31,8 @@
 	import { sermonsOnBooks, sermonsOnHref, sermonsOnPath } from '$lib/sermonsOn';
 	import { isPlainPrimaryClick } from '$lib/plainClick';
 	import { tick } from 'svelte';
+	import { scrollEdges } from '$lib/actions/scrollEdges';
+	import { hydrateSrc } from '$lib/hydrateSrc';
 	import Portrait from '$lib/components/Portrait.svelte';
 	import ShowMore from '$lib/components/ShowMore.svelte';
 	import SermonCard from '$lib/components/SermonCard.svelte';
@@ -42,10 +61,22 @@
 	let { data } = $props();
 	const sermons = $derived<SermonSummary[]>(data.sermons);
 	const loadError = $derived<boolean>(data.loadError);
+	/** The epigraph: Romans 10:17 in the reader's own Bible, or null. */
+	const verse = $derived<ShelfVerseText | null>(data.verse);
+	/** Sermon quotations to hang between the rows (English only). */
+	const quotes = $derived<SavedQuote[]>(data.quotes);
 
 	// How much is on the shelf, for the header counts line — over the WHOLE shelf,
 	// not the current filter (it describes the library, like the Books header).
 	const preacherCount = $derived(new Set(sermons.map((s) => s.author.slug)).size);
+	/** "16 centuries" — the earliest preacher's death to this year — or null. */
+	const centuries = $derived(centuriesSpanned(sermons, new Date().getFullYear()));
+	/** The head's fan of faces, spread across those centuries. */
+	const fanFaces = $derived(headFaces(sermons));
+	/** The books this shelf preaches from most, as tiles wearing their grounds. */
+	const topBooks = $derived(mostPreachedBooks(sermons));
+	/** A preacher's portrait by slug, for the faces beside the hung quotes. */
+	const photoOf = $derived(new Map(sermons.map((s) => [s.author.slug, s.author.photo_url])));
 
 	// Self-referential canonical: each localized copy of this prerendered page
 	// points at ITSELF, not the English URL (which would deindex translations).
@@ -79,7 +110,11 @@
 		defaults: FILTER_DEFAULTS,
 		// `len`, `group` and `sort` are enums — an off-list value in the URL falls
 		// back to the default. `topic` is a free-text slug (like `book`).
-		allowed: { len: LENGTH_BUCKETS, group: ['all', 'preacher'], sort: ['shelf', 'scripture', 'title', 'shortest'] },
+		allowed: {
+			len: LENGTH_BUCKETS,
+			group: ['all', 'preacher'],
+			sort: ['shelf', 'scripture', 'title', 'shortest']
+		},
 		url: () => $page.url
 	});
 
@@ -101,6 +136,12 @@
 		short: 'sermons.lengthShort',
 		mid: 'sermons.lengthMid',
 		long: 'sermons.lengthLong'
+	};
+	/** Each bucket as a reader thinks of it, and the minutes its clock shows. */
+	const LENGTH_TILE: Record<LengthBucket, { k: string; minutes: number }> = {
+		short: { k: 'sermons.timeShort', minutes: 10 },
+		mid: { k: 'sermons.timeMid', minutes: 30 },
+		long: { k: 'sermons.timeLong', minutes: 60 }
 	};
 
 	/** Canonical position of a sermon's book; undated books sink to the end. */
@@ -158,7 +199,11 @@
 		const q = queryChip(filters);
 		if (q) c.push(q);
 		if (filters.values.book)
-			c.push({ kind: 'book', label: filters.values.book, onRemove: () => (filters.values.book = '') });
+			c.push({
+				kind: 'book',
+				label: filters.values.book,
+				onRemove: () => (filters.values.book = '')
+			});
 		if (filters.values.len) {
 			const b = filters.values.len as LengthBucket;
 			c.push({ kind: 'len', label: t(LENGTH_LABEL[b]), onRemove: () => (filters.values.len = '') });
@@ -221,7 +266,9 @@
 		// returned as-is rather than copied only to not sort it. While the row
 		// shows them, its three wait for their preacher's last turn.
 		if (sort === 'shelf')
-			return group === 'all' ? featuredOrder(filtered, defaultView ? startSlugs : undefined) : filtered;
+			return group === 'all'
+				? featuredOrder(filtered, defaultView ? startSlugs : undefined)
+				: filtered;
 		const arr = [...filtered];
 		switch (sort) {
 			case 'scripture':
@@ -253,9 +300,11 @@
 	// stays reachable for the prerender crawler without this list's full HTML:
 	// each preacher's page (/authors/<slug>, from the seeded A–Z) lists all of
 	// their sermons.
+	const PAGE = 24;
 	const pages = pager(
 		() => sorted,
-		() => Object.values(filters.values).join('|')
+		() => Object.values(filters.values).join('|'),
+		PAGE
 	);
 	export const snapshot = pagedSnapshot(() => (groups ? undefined : pages));
 
@@ -307,9 +356,8 @@
 		const u = writeFilters(base, { ...filters.values, book }, FILTER_DEFAULTS);
 		return u.pathname + u.search;
 	}
-	// Phone only: the grid opens on a tap, so it doesn't stand between the start
-	// row and the list. From sm it is always open (CSS — the prerendered HTML
-	// is the same at every width, so nothing moves after first paint).
+	// The full grid opens on a tap ("All books of the Bible") at every width:
+	// the most-preached tiles above it are the way in.
 	let canonOpen = $state(false);
 	const sermonsLabel = (n: number) => i18n.count(n, 'common.sermonOne', 'common.sermonMany');
 
@@ -336,9 +384,9 @@
 	// From lg the list's 48rem measure leaves the right of the column empty all
 	// the way down, so the shelf's secondary furniture moves into a sticky rail
 	// beside it: Sermon of the Day, a length shortcut and the preachers' faces.
-	// Below lg the rail is just Sermon of the Day, where it always sat; the
-	// length and preacher controls live in the filter row / sheet and the
-	// By-preacher view there. CSS only — the prerendered HTML is one layout.
+	// Below lg the rail is just Sermon of the Day, and the length tiles and
+	// the preachers' face strip sit in the column under Start-with. CSS only —
+	// the prerendered HTML is one layout.
 
 	/** "Short on time?": a one-tap length choice, the same `len` filter as the
 	 *  row's select. A second tap lifts it. */
@@ -357,7 +405,9 @@
 			if (e) e.count++;
 			else m.set(s.author.slug, { author: s.author, count: 1 });
 		}
-		return [...m.values()].sort((a, b) => b.count - a.count || a.author.name.localeCompare(b.author.name));
+		return [...m.values()].sort(
+			(a, b) => b.count - a.count || a.author.name.localeCompare(b.author.name)
+		);
 	});
 	/** The By-preacher view of these filters. No `#preacher-<slug>` fragment:
 	 *  the prerender crawler ignores the query, so it would look for that id on
@@ -401,28 +451,84 @@
 <!-- Shared by the inline row (sm up) and the phone sheet, so a control is
      defined once. -->
 {#snippet bookSelect(cls: string)}
-	<select bind:value={filters.values.book} aria-label={t('sermons.allBooks')} class="filter-field {cls}">
+	<select
+		bind:value={filters.values.book}
+		aria-label={t('sermons.allBooks')}
+		class="filter-field {cls}"
+	>
 		<option value="">{t('sermons.allBooks')}</option>
 		{#each bookFacets as b (b.name)}
 			<option value={b.name}>{b.name} ({b.count})</option>
 		{/each}
 	</select>
 {/snippet}
-{#snippet groupSeg(cls: string, btnCls: string)}
+<!-- `icons`: the inline row's form — two glyphs (a sermon, a preacher) named by
+     aria-label and title, so the row fits one line on an iPad (820px) and the
+     bar that pins is one control tall, not two. The phone sheet keeps words. -->
+{#snippet groupSeg(cls: string, btnCls: string, icons = false)}
 	<div class="seg {cls}">
 		<button
 			class={btnCls}
+			class:seg-icon={icons}
 			class:active={group === 'all'}
 			onclick={() => (filters.values.group = 'all')}
-			aria-pressed={group === 'all'}>{t('sermons.groupAll')}</button
+			aria-pressed={group === 'all'}
+			aria-label={icons ? t('sermons.groupAll') : undefined}
+			title={icons ? t('sermons.groupAll') : undefined}
 		>
+			{#if icons}<Icon name="mic" size={16} />{:else}{t('sermons.groupAll')}{/if}
+		</button>
 		<button
 			class={btnCls}
+			class:seg-icon={icons}
 			class:active={group === 'preacher'}
 			onclick={() => (filters.values.group = 'preacher')}
-			aria-pressed={group === 'preacher'}>{t('sermons.groupPreacher')}</button
+			aria-pressed={group === 'preacher'}
+			aria-label={icons ? t('sermons.groupPreacher') : undefined}
+			title={icons ? t('sermons.groupPreacher') : undefined}
 		>
+			{#if icons}<Icon name="users" size={16} />{:else}{t('sermons.groupPreacher')}{/if}
+		</button>
 	</div>
+{/snippet}
+
+<!-- "Short on time?" as three tiles, each a clock face filled to its length
+     (design: sermons 30 ideas, #10). The same `len` filter as the row's
+     select; a second tap lifts it. In the rail from lg, and in the column
+     below it, where the rail's furniture used to be desktop-only. -->
+{#snippet lengthTiles(cls: string, id: string)}
+	<section class="length-tiles {cls}" aria-labelledby={id}>
+		<h2 {id} class="section-label mb-3">{t('sermons.shortOnTime')}</h2>
+		<div class="length-grid">
+			{#each LENGTH_BUCKETS as b (b)}
+				{#if lengthFacets[b]}
+					<button
+						type="button"
+						class="length-tile"
+						class:active={filters.values.len === b}
+						aria-pressed={filters.values.len === b}
+						onclick={() => pickLength(b)}
+					>
+						<svg class="clock" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+							<circle
+								cx="20"
+								cy="20"
+								r="17.5"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="1.2"
+							/>
+							<path d={clockWedge(LENGTH_TILE[b].minutes)} fill="currentColor" />
+						</svg>
+						<span class="min-w-0">
+							<span class="length-name">{t(LENGTH_TILE[b].k)}</span>
+							<span class="length-sub">{t(LENGTH_LABEL[b])} · {lengthFacets[b]}</span>
+						</span>
+					</button>
+				{/if}
+			{/each}
+		</div>
+	</section>
 {/snippet}
 
 {#snippet clearFiltersAction()}
@@ -430,11 +536,41 @@
 {/snippet}
 
 <div class="page-col px-5 py-10" style="--pinned-offset: calc(var(--appnav-h, 0px) + {pinnedH}px)">
-	<PageHeader
-		title={t('nav.sermons')}
-		tagline={t('sermons.tagline')}
-		meta={sermons.length ? sermonCounts : undefined}
-	/>
+	<!-- The head (design: sermons 30 ideas, #3): the title, Romans 10:17 from
+	     the reader's own Bible as its epigraph (in place of the tagline; a
+	     locale with no verse keeps the tagline), the counts, and from sm a fan
+	     of preachers spread across the centuries. -->
+	<div class="shelf-head">
+		<PageHeader
+			title={t('nav.sermons')}
+			tagline={verse ? '' : t('sermons.tagline')}
+			meta={sermons.length ? sermonCounts : undefined}
+		>
+			{#if verse}
+				<blockquote class="epigraph">
+					<p><q>{verse.text}</q></p>
+					<footer>{verse.book} {verse.passage}</footer>
+				</blockquote>
+			{/if}
+		</PageHeader>
+		{#if fanFaces.length >= 4}
+			<ul class="head-fan" aria-hidden="true">
+				{#each fanFaces as a (a.slug)}
+					<li>
+						<Portrait
+							slug={a.slug}
+							name={a.name}
+							url={a.photo_url}
+							px={56}
+							tone="color"
+							decorative
+							class="head-face"
+						/>
+					</li>
+				{/each}
+			</ul>
+		{/if}
+	</div>
 	<!-- "N sermons · M preachers" — mirrors the Books shelf's count line, but names
 	     the writers behind the sermons as PREACHERS, not "authors": it's the
 	     accurate word (and the one this page's "By preacher" grouping already
@@ -444,6 +580,10 @@
 		{sermonsLabel(sermons.length)}
 		<span class="sep">·</span>
 		{i18n.count(preacherCount, 'common.preacherOne', 'common.preacherMany')}
+		{#if centuries}
+			<span class="sep">·</span>
+			{i18n.count(centuries, 'common.centuryOne', 'common.centuryMany')}
+		{/if}
 	{/snippet}
 
 	<!-- Filter bar, pinned under the app nav so the filters come WITH you — 24
@@ -459,7 +599,7 @@
 				autocomplete="off"
 				placeholder={t('sermons.filterPlaceholder')}
 				aria-label={t('sermons.filterPlaceholder')}
-				class="filter-field grow"
+				class="filter-field grow search-field"
 			/>
 			<!-- Phone only: the same controls, as one-tap choices in a sheet. -->
 			<FilterSheet
@@ -499,7 +639,11 @@
 				<!-- How long it runs, in reading-time buckets (<10 / 10–30 / 30+ min) —
 				     a length you can shop for, not just sort by. An empty bucket is
 				     dropped, like the book scope above. -->
-				<select bind:value={filters.values.len} aria-label={t('sermons.allLengths')} class="filter-field">
+				<select
+					bind:value={filters.values.len}
+					aria-label={t('sermons.allLengths')}
+					class="filter-field"
+				>
 					<option value="">{t('sermons.allLengths')}</option>
 					{#each LENGTH_BUCKETS as b (b)}
 						{#if lengthFacets[b]}
@@ -514,7 +658,7 @@
 					{/each}
 				</select>
 
-				{@render groupSeg('', '')}
+				{@render groupSeg('', '', true)}
 			</div>
 		</div>
 	</FilterBar>
@@ -534,26 +678,9 @@
 		{#if !loadError && sermons.length}
 			<aside class="shelf-rail">
 				<div class={filtering ? 'hidden lg:block' : 'mb-8 lg:mb-0'}>
-					<SermonOfTheDay embedded reserve />
+					<SermonOfTheDay reserve band />
 				</div>
-				<section class="rail-block hidden lg:block" aria-labelledby="rail-length">
-					<h2 id="rail-length" class="section-label">{t('sermons.shortOnTime')}</h2>
-					<div class="flex flex-wrap gap-2">
-						{#each LENGTH_BUCKETS as b (b)}
-							{#if lengthFacets[b]}
-								<button
-									type="button"
-									class="chip"
-									class:active={filters.values.len === b}
-									aria-pressed={filters.values.len === b}
-									onclick={() => pickLength(b)}
-									>{t(LENGTH_LABEL[b])}
-									<span class="count">{lengthFacets[b]}</span></button
-								>
-							{/if}
-						{/each}
-					</div>
-				</section>
+				{@render lengthTiles('rail-block hidden lg:block', 'rail-length')}
 				{#if railPreachers.length > 1}
 					<section class="rail-block hidden lg:block" aria-labelledby="rail-preachers">
 						<h2 id="rail-preachers" class="section-label">{t('sermons.railPreachers')}</h2>
@@ -585,8 +712,9 @@
 								href={preacherHref()}
 								class="mt-3 inline-block text-small"
 								onclick={(e) => pickPreacher(e)}
-								>{t('sermons.railAllPreachers').replace('%n%', String(railPreachers.length))}</a
 							>
+								{t('sermons.railAllPreachers').replace('%n%', String(railPreachers.length))}
+							</a>
 						{/if}
 					</section>
 				{/if}
@@ -594,7 +722,6 @@
 		{/if}
 
 		<div class="shelf-main">
-
 			<!-- Topic filter — a chip row for taxonomy, under the controls. Mirrors the
 			     Books shelf; the shared component reuses the Books labels (the same "All
 			     topics" / "Filter by topic") and shows only when the shelf spans >1 topic. -->
@@ -638,110 +765,232 @@
 										slug={s.author.slug}
 										name={s.author.name}
 										url={s.author.photo_url}
-										px={72}
+										px={88}
 										tone="color"
 										decorative
 										class="start-face"
 									/>
 									<span class="min-w-0">
+										{#if s.scripture_ref}<span class="start-ref">{s.scripture_ref}</span>{/if}
 										<span class="start-title">{s.title}</span>
-										<span class="block text-small text-muted"
-											>{s.author.name}{' '}<span class="sep" aria-hidden="true">·</span>{' '}<span
-												class="whitespace-nowrap">{readingTime(s.word_count)}</span
-											></span
-										>
+										{#if s.summary}<span class="start-brief line-clamp-2">{s.summary}</span>{/if}
+										<span class="block text-small text-muted">
+											{s.author.name}{' '}<span class="sep" aria-hidden="true">·</span>{' '}<span
+												class="whitespace-nowrap"
+											>
+												{readingTime(s.word_count)}
+											</span>
+										</span>
 									</span>
 								</a>
 							</li>
 						{/each}
 					</ul>
 				</section>
+
+				<!-- Below lg the rail is only Sermon of the day, so the preachers'
+				     faces and the length tiles live here instead (design: sermons 30
+				     ideas, #8 and #10) — an iPad held upright never saw either. -->
+				{#if railPreachers.length > 1}
+					<section class="mb-10 lg:hidden" aria-labelledby="strip-preachers">
+						<div class="mb-3 flex items-baseline justify-between gap-4">
+							<h2 id="strip-preachers" class="section-label">{t('sermons.railPreachers')}</h2>
+							<a href={preacherHref()} class="text-small" onclick={(e) => pickPreacher(e)}>
+								{t('sermons.railAllPreachers').replace('%n%', String(railPreachers.length))}
+							</a>
+						</div>
+						<ul class="preacher-strip cover-rail" use:scrollEdges>
+							{#each railPreachers as p (p.author.slug)}
+								<li>
+									<a
+										href={preacherHref()}
+										class="strip-face group"
+										onclick={(e) => pickPreacher(e, p.author.slug)}
+									>
+										<Portrait
+											slug={p.author.slug}
+											name={p.author.name}
+											url={p.author.photo_url}
+											px={56}
+											tone="color"
+											decorative
+											class="strip-img"
+										/>
+										<span class="strip-name line-clamp-2">{p.author.name}</span>
+										<span class="strip-count">{p.count}</span>
+									</a>
+								</li>
+							{/each}
+						</ul>
+					</section>
+				{/if}
+			{/if}
+			<!-- Outside Start-with, so a tapped tile stays put (pressed, and a
+			     second tap lifts it) once the shelf is filtering by length. -->
+			{#if !loadError && group === 'all' && (defaultView || filters.values.len)}
+				{@render lengthTiles('mb-10 lg:hidden', 'main-length')}
 			{/if}
 
-			<!-- Browse by Scripture (design #21): every book of the Bible, shaded by how
-			     many sermons here preach from it (the shared .heat-N wash, the count
-			     printed in the cell and in its name, so the shade is never the only
-			     signal). An empty book is muted text, not a link. A secondary section:
-			     hidden while filtering — the chosen book shows as a chip instead. -->
-			<!-- Off the grid (another language's shelf, or too few books for it), the
-			     books with their own page as plain links: the only way a crawler
-			     reaches a localized /sermons/on/<book>/ (the sitemap lists it). -->
-			{#if !canon && onBooks.length && !filtering && !loadError}
-				<section class="mb-10" aria-labelledby="by-scripture-links">
-					<h2 id="by-scripture-links" class="section-label mb-3">{t('sermons.byScripture')}</h2>
-					<ul class="flex flex-wrap gap-2">
-						{#each onBooks as b (b.position)}
-							<li><a class="tag" href={localizeHref(sermonsOnPath(b.position)!)}>{b.name}</a></li>
-						{/each}
-					</ul>
-				</section>
-			{/if}
-
-			{#if canon && !filtering && !loadError}
-				<section class="mb-10" class:canon-open={canonOpen} aria-labelledby="by-scripture">
-					<h2 id="by-scripture" class="section-label mb-4">
-						<button
-							type="button"
-							class="canon-toggle"
-							aria-expanded={canonOpen}
-							aria-controls="canon-body"
-							onclick={() => (canonOpen = !canonOpen)}
-						>
-							{t('sermons.byScripture')}
-							<svg class="chev" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"
-								><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.75" /></svg
+			<!-- Browse by Scripture (design #21; sermons 30 ideas #2): the books this
+			     shelf preaches from most, as tiles wearing their Bible edition's
+			     ground (its Hebrew or Greek name, so the same tile serves every
+			     language), each opening its /sermons/on/<book>/ page. Behind "All
+			     books of the Bible": every book, shaded by how many sermons preach
+			     from it (the shared .heat-N wash, the count printed in the cell and
+			     in its name, so the shade is never the only signal) — or, off the
+			     English shelf, the books with a page as plain links, the only way a
+			     crawler reaches a localized /sermons/on/<book>/ (the sitemap lists
+			     it; a closed panel is display:none, still in the HTML). A shelf too
+			     young for tiles shows the full list open, as before. A secondary
+			     section: hidden while filtering — the chosen book shows as a chip. -->
+			{#if !filtering && !loadError && (topBooks.length || canon || onBooks.length)}
+				{@const collapsible = topBooks.length > 0}
+				<section
+					class="mb-10"
+					class:canon-open={canonOpen || !collapsible}
+					aria-labelledby="by-scripture"
+				>
+					<div class="mb-4 flex items-baseline justify-between gap-4">
+						<h2 id="by-scripture" class="section-label">
+							{collapsible ? t('sermons.mostPreached') : t('sermons.byScripture')}
+						</h2>
+						{#if collapsible}
+							<button
+								type="button"
+								class="canon-toggle text-small"
+								aria-expanded={canonOpen}
+								aria-controls="canon-body"
+								onclick={() => (canonOpen = !canonOpen)}
 							>
-						</button>
-						<span class="hidden sm:inline">{t('sermons.byScripture')}</span>
-					</h2>
-					<div id="canon-body" class="canon-body">
-						{#each [canon.old, canon.new] as cells, i (i)}
-							<h3 class="eyebrow text-muted mb-2" class:mt-4={i > 0}>
-								{t(i ? 'scripture.newTestament' : 'scripture.oldTestament')}
-							</h3>
-							<ul class="canon">
-								{#each cells as c (c.name)}
-									{@const onPage = sermonsOnHref(c.position, c.count)}
-									<!-- The visible label is the abbreviation (and count); the
-									     accessible name is the full book and "N sermons". -->
-									{#snippet label()}<span aria-hidden="true" class="canon-abbr">{c.abbr}</span
-										>{#if c.count}<span aria-hidden="true" class="canon-count">{c.count}</span
-											>{/if}<span class="sr-only">{c.name}, {sermonsLabel(c.count)}</span
-										>{/snippet}
+								{t('sermons.allBooks')}
+								<svg class="chev" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+									<path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.75" />
+								</svg>
+							</button>
+						{/if}
+					</div>
+					{#if collapsible}
+						<ul class="top-books">
+							{#each topBooks as b (b.position)}
+								{@const source = {
+									src: assetUrl(`/covers/art/${b.art}-320.webp`),
+									srcset: assetSrcset(
+										`/covers/art/${b.art}-160.webp 160w, /covers/art/${b.art}-320.webp 320w`
+									)
+								}}
+								<li>
+									<a href={localizeHref(sermonsOnPath(b.position)!)} class="top-book">
+										<img
+											src={source.src}
+											srcset={source.srcset}
+											use:hydrateSrc={source}
+											sizes="(min-width: 64rem) 9rem, (min-width: 40rem) 15vw, 30vw"
+											alt=""
+											width="320"
+											height="320"
+											loading="lazy"
+										/>
+										<span class="top-book-name">{b.name}</span>
+										<span class="top-book-count">{sermonsLabel(b.count)}</span>
+									</a>
+								</li>
+							{/each}
+						</ul>
+					{/if}
+					<div id="canon-body" class="canon-body" class:mt-6={collapsible}>
+						{#if canon}
+							{#each [canon.old, canon.new] as cells, i (i)}
+								<h3 class="eyebrow text-muted mb-2" class:mt-4={i > 0}>
+									{t(i ? 'scripture.newTestament' : 'scripture.oldTestament')}
+								</h3>
+								<ul class="canon">
+									{#each cells as c (c.name)}
+										{@const onPage = sermonsOnHref(c.position, c.count)}
+										<!-- The visible label is the abbreviation (and count); the
+										     accessible name is the full book and "N sermons". -->
+										{#snippet label()}<span aria-hidden="true" class="canon-abbr">
+												{c.abbr}
+											</span>{#if c.count}<span aria-hidden="true" class="canon-count">
+													{c.count}
+												</span>{/if}<span class="sr-only">
+												{c.name}, {sermonsLabel(c.count)}
+											</span>{/snippet}
+										<li>
+											{#if onPage}
+												<!-- A book with its own page (/sermons/on/<book>/) opens it:
+												     the crawlable view, grouped by chapter. -->
+												<a href={localizeHref(onPage)} class="canon-cell heat-{c.heat}">
+													{@render label()}
+												</a>
+											{:else if c.count}
+												<a
+													href={bookHref(c.name)}
+													rel="nofollow"
+													class="canon-cell heat-{c.heat}"
+													onclick={(e) => pickBook(e, c.name)}
+												>
+													{@render label()}
+												</a>
+											{:else}
+												<span class="canon-cell canon-empty">{@render label()}</span>
+											{/if}
+										</li>
+									{/each}
+								</ul>
+							{/each}
+						{:else}
+							<ul class="flex flex-wrap gap-2">
+								{#each onBooks as b (b.position)}
 									<li>
-										{#if onPage}
-											<!-- A book with its own page (/sermons/on/<book>/) opens it:
-											     the crawlable view, grouped by chapter. -->
-											<a href={localizeHref(onPage)} class="canon-cell heat-{c.heat}"
-												>{@render label()}</a
-											>
-										{:else if c.count}
-											<a
-												href={bookHref(c.name)}
-												rel="nofollow"
-												class="canon-cell heat-{c.heat}"
-												onclick={(e) => pickBook(e, c.name)}>{@render label()}</a
-											>
-										{:else}
-											<span class="canon-cell canon-empty">{@render label()}</span>
-										{/if}
+										<a class="tag" href={localizeHref(sermonsOnPath(b.position)!)}>{b.name}</a>
 									</li>
 								{/each}
 							</ul>
-						{/each}
+						{/if}
 					</div>
 				</section>
 			{/if}
 
-			<!-- One sermon per line, a plain list (design #8): the title, one meta line
-			     (preacher · passage · length) and the first line of the "In brief",
+			<!-- One sermon per line, a plain list (design #8): the passage as a
+			     kicker, the title, one meta line (preacher · length) and the "In brief",
 			     hairlines between. The whole row opens the sermon. -->
-			{#snippet sermonList(items: SermonSummary[], limit = Infinity, id?: string)}
+			<!-- `withQuotes` (the unfiltered flat list, sermons 30 ideas #7): after the
+			     eighth row of every page of 24, one real line from a sermon on the
+			     shelf, its preacher and its sermon — so a page reads as a page, not
+			     a table. The quote links to its paragraph; the next page hangs the
+			     next quote. -->
+			{#snippet sermonList(
+				items: SermonSummary[],
+				limit = Infinity,
+				id?: string,
+				withQuotes = false
+			)}
 				<div {id} class="sermon-list">
 					{#each items as sermon, i (sermon.slug)}
 						<div class="contents" hidden={i >= limit}>
 							<SermonCard {sermon} {showAuthor} />
 						</div>
+						{#if withQuotes && quotes.length && i % PAGE === QUOTE_AFTER_ROW - 1 && i + 1 < items.length}
+							{@const q = quotes[Math.floor(i / PAGE) % quotes.length]}
+							<figure class="row-quote">
+								<Fleuron />
+								<blockquote><p><q><QuoteText text={q.text} /></q></p></blockquote>
+								<figcaption>
+									<Portrait
+										slug={q.author.slug}
+										name={q.author.name}
+										url={photoOf.get(q.author.slug)}
+										px={28}
+										tone="color"
+										decorative
+										class="row-quote-face"
+									/>
+									<span>
+										{q.author.name}, <a href={localizeHref(quoteHref(q))}>{q.source.title}</a>
+									</span>
+								</figcaption>
+							</figure>
+						{/if}
 					{/each}
 				</div>
 			{/snippet}
@@ -791,9 +1040,11 @@
 							<!-- Years, then the count as words: a bare count after a
 							     lifespan read as one figure ("1843–1919 15"). -->
 							{#snippet detail()}
-								<span class="text-small font-normal count"
-									>{#if lifespan}{lifespan}<span class="sep">{' · '}</span>{/if}{sermonsLabel(g.items.length)}</span
-								>
+								<span class="text-small font-normal count">
+									{#if lifespan}{lifespan}<span class="sep">{' · '}</span>{/if}{sermonsLabel(
+										g.items.length
+									)}
+								</span>
 							{/snippet}
 						</GroupHeading>
 						{@render sermonList(g.items, collapsed ? PREVIEW : Infinity, `preacher-list-${a.slug}`)}
@@ -813,7 +1064,7 @@
 					</section>
 				{/each}
 			{:else}
-				{@render sermonList(pages.visible)}
+				{@render sermonList(pages.visible, Infinity, undefined, !filtering)}
 				<ShowMore pager={pages} />
 			{/if}
 			<!-- The leader's way on, at the end of the shelf rather than in its head
@@ -843,10 +1094,29 @@
 		color: var(--text);
 		text-decoration: none;
 	}
+	/* Each face in the authors page's gold keyline mat: a thin margin of the
+	   page's own paper, edged in the ornament metal. */
 	.start-card :global(.start-face) {
 		flex: none;
 		width: 4rem;
 		height: 4rem;
+		padding: 3px;
+		background: var(--bg);
+		border: 1px solid color-mix(in srgb, var(--ornament) 70%, transparent);
+	}
+	.start-ref {
+		display: block;
+		font-size: var(--fs-small);
+		font-weight: 600;
+		font-variant-caps: all-small-caps;
+		letter-spacing: 0.05em;
+		line-height: 1.2;
+		color: var(--muted);
+	}
+	.start-brief {
+		margin-block-end: 0.3rem;
+		font-size: var(--fs-small);
+		color: var(--muted);
 	}
 	.start-title {
 		display: block;
@@ -909,16 +1179,13 @@
 		color: var(--muted);
 		box-shadow: inset 0 0 0 1px var(--border);
 	}
-	/* A phone's way to open the grid; from sm the plain label beside it shows
-	   instead (this scoped display would beat a `sm:hidden` utility). */
+	/* "All books of the Bible": opens the full list under the tiles. */
 	.canon-toggle {
 		display: inline-flex;
 		align-items: center;
-		gap: 0.4rem;
-		font: inherit;
-		letter-spacing: inherit;
-		text-transform: inherit;
-		color: inherit;
+		gap: 0.35rem;
+		color: var(--accent);
+		font-weight: 600;
 	}
 	.canon-toggle .chev {
 		transition: transform 0.15s ease;
@@ -926,7 +1193,8 @@
 	.canon-open .canon-toggle .chev {
 		transform: rotate(180deg);
 	}
-	/* Collapsed on a phone until the toggle opens it; always open from sm. */
+	/* Closed until the toggle opens it (or always open, on a shelf with no
+	   tiles — the section's canon-open class). */
 	.canon-body {
 		display: none;
 	}
@@ -939,7 +1207,7 @@
 	@media (min-width: 64rem) {
 		.shelf-split {
 			display: grid;
-			grid-template-columns: minmax(0, 1fr) 18rem;
+			grid-template-columns: minmax(0, 1fr) 20rem;
 			column-gap: 3rem;
 			align-items: start;
 		}
@@ -978,12 +1246,6 @@
 		border-color: var(--accent);
 	}
 	@media (min-width: 40rem) {
-		.canon-body {
-			display: block;
-		}
-		.canon-toggle {
-			display: none;
-		}
 		.start-with {
 			grid-template-columns: repeat(3, minmax(0, 1fr));
 			gap: 1.5rem;
@@ -994,8 +1256,254 @@
 			gap: 0.75rem;
 		}
 		.start-card :global(.start-face) {
-			width: 4.5rem;
-			height: 4.5rem;
+			width: 5.5rem;
+			height: 5.5rem;
 		}
+		/* Three cards, one baseline: every title holds two lines' room. */
+		.start-title {
+			min-height: 2.6em;
+		}
+	}
+
+	/* The head: the header and its epigraph, and from sm a fan of faces. */
+	@media (min-width: 40rem) {
+		.shelf-head {
+			display: grid;
+			grid-template-columns: minmax(0, 1fr) auto;
+			column-gap: 2rem;
+			align-items: end;
+		}
+		.shelf-head :global(header) {
+			grid-column: 1;
+		}
+	}
+	.epigraph {
+		max-width: 34rem;
+		margin: 0.25rem 0 0.75rem;
+		font-family: var(--font-display);
+		font-style: italic;
+		font-size: var(--fs-body);
+		line-height: 1.4;
+		color: var(--text);
+		text-wrap: pretty;
+	}
+	.epigraph footer {
+		margin-block-start: 0.25rem;
+		font-family: var(--font-sans);
+		font-style: normal;
+		font-size: var(--fs-small);
+		color: var(--muted);
+	}
+	.head-fan {
+		display: none;
+	}
+	@media (min-width: 40rem) {
+		.epigraph {
+			font-size: var(--fs-h3);
+		}
+		.head-fan {
+			display: flex;
+			margin: 0 0 2.25rem;
+			padding: 0;
+			padding-inline-start: 0.9rem;
+			list-style: none;
+		}
+		.head-fan li {
+			margin-inline-start: -0.9rem;
+		}
+		.head-fan :global(.head-face) {
+			width: 3.5rem;
+			height: 3.5rem;
+			border: 3px solid var(--bg);
+			box-shadow: 0 0 0 1px color-mix(in srgb, var(--ornament) 60%, transparent);
+		}
+	}
+	/* The search starts narrow and grows into what the row leaves, so the
+	   whole row fits one line from md (an iPad's 820px) and the pinned bar is
+	   one control tall. */
+	.search-field {
+		flex: 1 1 9rem;
+	}
+	/* The inline row's glyph buttons (groupSeg `icons`): square, 44px tall. */
+	:global(.seg) > .seg-icon {
+		display: inline-grid;
+		place-items: center;
+		min-width: 2.75rem;
+		padding-inline: 0.6rem;
+	}
+
+	/* "Short on time?" tiles. */
+	.length-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+		gap: 0.6rem;
+	}
+	.shelf-rail .length-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.length-tile {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		padding: 0.65rem 0.85rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-card);
+		background: var(--surface);
+		color: var(--accent);
+		text-align: start;
+		transition: border-color var(--duration-fast);
+	}
+	.length-tile:hover,
+	.length-tile:focus-visible {
+		border-color: var(--accent);
+	}
+	.length-tile.active {
+		border-color: var(--accent);
+		background: var(--accent-soft);
+	}
+	.length-tile .clock {
+		flex: none;
+	}
+	.length-name {
+		display: block;
+		font-family: var(--font-display);
+		font-weight: 600;
+		color: var(--text);
+		line-height: 1.25;
+	}
+	.length-sub {
+		display: block;
+		font-size: var(--fs-small);
+		color: var(--muted);
+		font-variant-numeric: tabular-nums;
+	}
+
+	/* The preachers below lg: one scrolling row of faces and names. */
+	.preacher-strip {
+		display: flex;
+		gap: 0.9rem;
+		margin: 0;
+		padding: 0 0 0.25rem;
+		list-style: none;
+	}
+	.preacher-strip li {
+		flex: none;
+		width: 4.75rem;
+	}
+	.strip-face {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 0.2rem;
+		color: var(--text);
+		text-align: center;
+		text-decoration: none;
+	}
+	.strip-face :global(.strip-img) {
+		width: 3.5rem;
+		height: 3.5rem;
+		box-shadow: 0 0 0 1px var(--border);
+	}
+	.strip-name {
+		font-size: var(--fs-small);
+		line-height: 1.25;
+	}
+	.strip-face:hover .strip-name,
+	.strip-face:focus-visible .strip-name {
+		color: var(--accent);
+	}
+	.strip-count {
+		font-size: var(--fs-micro);
+		color: var(--muted);
+		font-variant-numeric: tabular-nums;
+	}
+
+	/* The most-preached books: three across on a phone, six from sm. */
+	.top-books {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 1rem 0.75rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	@media (min-width: 40rem) {
+		.top-books {
+			grid-template-columns: repeat(6, minmax(0, 1fr));
+		}
+	}
+	.top-book {
+		display: block;
+		color: var(--text);
+		text-decoration: none;
+	}
+	/* The ground's lettering sits low on the 3:4 painting: a square crop
+	   centred there keeps the name and loses only blank paper. */
+	.top-book img {
+		display: block;
+		width: 100%;
+		height: auto;
+		aspect-ratio: 1;
+		object-fit: cover;
+		object-position: 50% 78%;
+		border-radius: var(--radius-sm);
+		box-shadow: var(--shadow-card);
+		transition: transform var(--duration-fast);
+	}
+	.top-book:hover img,
+	.top-book:focus-visible img {
+		transform: translateY(-2px);
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.top-book:hover img,
+		.top-book:focus-visible img {
+			transform: none;
+		}
+	}
+	.top-book-name {
+		display: block;
+		margin-block-start: 0.5rem;
+		font-family: var(--font-display);
+		font-weight: 600;
+		line-height: 1.2;
+	}
+	.top-book:hover .top-book-name,
+	.top-book:focus-visible .top-book-name {
+		color: var(--accent);
+	}
+	.top-book-count {
+		display: block;
+		font-size: var(--fs-small);
+		color: var(--muted);
+	}
+
+	/* A preacher's own line, hung between the rows. */
+	.row-quote {
+		margin: 0;
+		padding: 1.25rem 0 1.5rem;
+		text-align: center;
+	}
+	.row-quote :global(.fleuron) {
+		margin-inline: auto;
+	}
+	.row-quote blockquote {
+		max-width: 32ch;
+		margin: 0.9rem auto 0.75rem;
+		font-family: var(--font-display);
+		font-style: italic;
+		font-size: var(--fs-h2);
+		line-height: 1.35;
+		text-wrap: balance;
+	}
+	.row-quote figcaption {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+		font-size: var(--fs-small);
+		color: var(--muted);
+	}
+	.row-quote :global(.row-quote-face) {
+		width: 1.75rem;
+		height: 1.75rem;
 	}
 </style>
