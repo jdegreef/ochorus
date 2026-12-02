@@ -83,7 +83,7 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
 	import BookDownloadMenu from '$lib/components/BookDownloadMenu.svelte';
-	import { distinctTitle, downloadFormats, titleWithFormats } from '$lib/bookSeo';
+	import { distinctTitle, downloadFormats, omitsAuthor, titleWithFormats } from '$lib/bookSeo';
 	import ProgressBar from '$lib/components/ProgressBar.svelte';
 	import { auth } from '$lib/auth.svelte';
 	import { adminWorkHref } from '$lib/adminLinks';
@@ -343,7 +343,9 @@
 	// A downloadable edition names its formats too — see titleWithFormats.
 	const titleTag = $derived(
 		titleWithFormats(
-			t('book.titleTag').replace('%title%', distinctTitle(book)).replace('%name%', book.author.name),
+			t(omitsAuthor(book) ? 'book.titleTagImprint' : 'book.titleTag')
+				.replace('%title%', distinctTitle(book))
+				.replace('%name%', book.author.name),
 			formats
 		)
 	);

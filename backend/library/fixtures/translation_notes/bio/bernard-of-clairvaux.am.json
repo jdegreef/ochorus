@@ -3,15 +3,16 @@
  "slug": "bernard-of-clairvaux",
  "language": "am",
  "job_issue": 4235,
+ "note": [
+  "Re-quoted 2026-12-01 to the Open Word Bible (OWB), Amharic, Balanced edition (CC0; library/data/bible/owb-am-b.json.gz, read offline as owb-am), per the founder decision of 2026-11-18 (Amharic quotes OWB everywhere). This supersedes what the notes below say about the 1962 UBS Bible and about wording borrowed from other Amharic works: every `mined` row is now a verbatim OWB span in its block (exact OWB pieces may be joined with '…'); `self_rendered` rows are allusions and paraphrases left as the translator's prose.",
+  "The one scriptural phrase, 'debtor to the unwise also' (Romans 1:14), is a byte-exact fragment of the 1962 NT verse."
+ ],
  "references": [
   {
    "reference": "Romans 1:14",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 7
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   }
- ],
- "note": [
-  "The one scriptural phrase, 'debtor to the unwise also' (Romans 1:14), is a byte-exact fragment of the 1962 NT verse."
  ]
 }

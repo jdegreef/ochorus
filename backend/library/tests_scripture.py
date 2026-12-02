@@ -80,6 +80,9 @@ class ScriptureTests(TestCase):
             ("I. Sam. xv. 22", "1 Samuel 15:22"),
             ("i. John 1:9", "1 John 1:9"),
             ("Gen1:3", "Genesis 1:3"),
+            ("Ro15:5", "Romans 15:5"),
+            # An outline numeral before a verse 3 John lacks: the Gospel.
+            ("III. John 14:6", "John 14:6"),
         ]:
             res = self.client.get(f"/api/library/scripture/?ref={old}")
             self.assertEqual(res.status_code, 200, old)
@@ -90,6 +93,9 @@ class ScriptureTests(TestCase):
 
         out = annotate_references("<p>As He is (I. Peter v. 7).</p>")
         self.assertIn('data-ref="I. Peter v. 7"', out)
+        # No space after the period, as typeset in some editions.
+        out = annotate_references("<p>A new creature (II.Cor. v. 17).</p>")
+        self.assertIn('data-ref="II.Cor. v. 17"', out)
 
     def test_a_verse_no_bundled_bible_prints_is_flagged_omitted(self):
         res = self.client.get("/api/library/scripture/?ref=Matthew 17:21")

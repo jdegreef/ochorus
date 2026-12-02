@@ -4,68 +4,94 @@
     "language": "am",
     "job_issue": 8246,
     "pull_request": null,
+    "note": [
+        "Re-quoted 2026-12-01 to the Open Word Bible (OWB), Amharic, Balanced edition (CC0; library/data/bible/owb-am-b.json.gz, read offline as owb-am), per the founder decision of 2026-11-18 (Amharic quotes OWB everywhere). This supersedes what the notes below say about the 1962 UBS Bible and about wording borrowed from other Amharic works: every `mined` row is now a verbatim OWB span in its block (exact OWB pieces may be joined with '…'); `self_rendered` rows are allusions and paraphrases left as the translator's prose.",
+        "Three references moved with the re-quote. David's 'I believed, therefore have I spoken' (block 8, Psalm 116:10) is quoted in the words of OWB 2 Corinthians 4:13, where Paul cites it; OWB's Psalm 116:10 reads differently and cannot carry the author's point. 'They have healed the hurt of the daughter of my people slightly' (block 7) is quoted from OWB Jeremiah 8:11, the form of the saying that keeps 'daughter' (the earlier row named Jeremiah 6:14). 'Times of refreshing from the presence of the Lord' (block 18, Acts 3:19 in English) stands in OWB at Acts 3:20.",
+        "OWB Jeremiah 14:8 reads 'ባዕድ' where the title and the author's prose keep 'እንግዳ' (stranger); block 1 carries a one-time gloss '(ባዕድ)', and the refrain 'O the hope of Israel' is quoted everywhere as OWB's shortest clean span «የእስራኤል ተስፋ፣ በችግር ጊዜ የምታድነው ሆይ»."
+    ],
     "references": [
         {
             "reference": "Jeremiah 14:8-9",
-            "status": "self_rendered",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 0
         },
         {
-            "reference": "Song of Songs 1:2",
-            "status": "self_rendered",
+            "reference": "Jeremiah 14:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+            "block_index": 1
+        },
+        {
+            "reference": "Song of Solomon 1:2",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 3
         },
         {
             "reference": "Isaiah 48:4",
             "status": "self_rendered",
+            "why": "re-personed by the author ('their neck … their brow'); OWB addresses Israel in the second person",
             "block_index": 4
         },
         {
             "reference": "Isaiah 3:9",
-            "status": "self_rendered",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 4
         },
         {
             "reference": "Jeremiah 14:8",
-            "status": "self_rendered",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 4
         },
         {
-            "reference": "Jeremiah 6:14",
-            "status": "self_rendered",
+            "reference": "Jeremiah 8:11",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 7
         },
         {
             "reference": "Jude 1:23",
-            "status": "self_rendered",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 7
         },
         {
             "reference": "Philippians 3:18",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 7
         },
         {
             "reference": "2 Corinthians 5:11",
             "status": "mined",
-            "source_file": "the-method-of-grace.am.json",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 7
         },
         {
-            "reference": "Psalm 116:10",
-            "status": "self_rendered",
+            "reference": "2 Corinthians 4:13",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 8
+        },
+        {
+            "reference": "Jeremiah 14:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+            "block_index": 10
         },
         {
             "reference": "Matthew 18:19",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 11
         },
         {
             "reference": "Acts 4:31",
-            "status": "self_rendered",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 11
         },
         {
@@ -74,8 +100,27 @@
             "block_index": 11
         },
         {
-            "reference": "Acts 3:19",
-            "status": "self_rendered",
+            "reference": "Jeremiah 14:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+            "block_index": 11
+        },
+        {
+            "reference": "Jeremiah 14:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+            "block_index": 14
+        },
+        {
+            "reference": "Jeremiah 14:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+            "block_index": 16
+        },
+        {
+            "reference": "Acts 3:20",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
             "block_index": 18
         }
     ]

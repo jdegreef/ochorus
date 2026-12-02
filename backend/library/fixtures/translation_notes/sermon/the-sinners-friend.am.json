@@ -4,299 +4,372 @@
     "language": "am",
     "job_issue": 7847,
     "pull_request": null,
+    "note": [
+        "Scripture authority is the Open Word Bible (OWB), Amharic, Balanced edition (CC0), read offline from the bundled owb-am text, per the founder decision of 2026-11-18 that every Amharic work quotes OWB. Every quotation was re-quoted to it verbatim, replacing the 1962 UBS wording and the Old Testament renderings made in its register, including the verses recited without marks (Matthew 8:17 in block 9, Isaiah 53:12 in block 12, Matthew 20:28 'a ransom for many' in block 21). The summary and the study questions quote the same OWB words as the body.",
+        "A `mined` row is a verbatim OWB span in that block: the whole verse, the shortest span carrying the quoted clause, or OWB pieces joined with '…' where Spurgeon drops words (Matthew 23:37; 'Woe unto you, Scribes and Pharisees!', Matthew 23:13). His conflated 'Herein is love, that while we were yet sinners, in due time Christ died for the ungodly' joins three OWB pieces: 1 John 4:10, Romans 5:8 and Romans 5:6 (OWB's «እግዚአብሔርን ለማይፈሩ ሰዎች» for 'the ungodly'). `self_rendered` rows (each with a `why`) are allusions, retold stories, verses adapted to another person, and the places below where OWB cannot carry the preacher's point.",
+        "The text. Matthew 11:19 is OWB «የቀራጮችና የኃጢአተኞችም ጓደኛ» wherever the verse itself is quoted (blocks 0, 1, 4 and 21). OWB's word for 'friend' is ጓደኛ; the sermon's title and its refrain 'the sinner's friend' keep ወዳጅ, bridged once in block 1 (ማለትም ወዳጅ). John 15:13 has ወዳጆቹ in OWB itself.",
+        "Kept from the English, self_rendered: Psalm 68:18 ('gifts … for the rebellious also', where OWB has tribute received from the rebellious), Hosea 13:9 ('in me is thy help', where OWB reads 'you have risen against me, your helper'), Luke 9:56 (the KJV sentence is not in OWB), and Acts 9:15 'chosen vessel' (OWB 'instrument'). 'That he may open the kingdom of heaven for all believers' in block 18 is the Te Deum, not Scripture."
+    ],
     "references": [
         {
             "reference": "Matthew 11:19",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 0
+            "block_index": 0,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+        },
+        {
+            "reference": "Matthew 11:19",
+            "status": "mined",
+            "block_index": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+        },
+        {
+            "reference": "Matthew 11:19",
+            "status": "mined",
+            "block_index": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Matthew 1:3-6",
             "status": "self_rendered",
-            "block_index": 8
+            "block_index": 8,
+            "why": "the genealogy retold in the preacher's own words; not a quotation"
         },
         {
             "reference": "Romans 8:3",
             "status": "self_rendered",
-            "block_index": 9
+            "block_index": 9,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Matthew 8:17",
-            "status": "self_rendered",
-            "block_index": 9
+            "status": "mined",
+            "block_index": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Psalm 40:2",
             "status": "self_rendered",
-            "block_index": 9
+            "block_index": 9,
+            "why": "an allusion woven into the preacher's own sentence (the KJV's 'horrible pit … miry clay'); not a quotation"
         },
         {
             "reference": "Luke 19:9",
             "status": "self_rendered",
-            "block_index": 9
+            "block_index": 9,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Matthew 15:24",
             "status": "self_rendered",
-            "block_index": 10
+            "block_index": 10,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "John 4:29",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 10
+            "block_index": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Luke 19:5",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 10
+            "block_index": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Matthew 11:28",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 10
+            "block_index": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Matthew 23:37",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 10
+            "block_index": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Matthew 23:13",
             "status": "mined",
-            "source_file": "selected-sermons-whitefield.am.json",
-            "block_index": 10
+            "block_index": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Luke 15:8",
             "status": "self_rendered",
-            "block_index": 10
+            "block_index": 10,
+            "why": "the three parables of Luke 15 summarised in the preacher's own words; not a quotation"
         },
         {
             "reference": "John 6:37",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 10
+            "block_index": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Matthew 12:31",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 10
+            "block_index": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Hebrews 2:11",
             "status": "self_rendered",
-            "block_index": 11
+            "block_index": 11,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Luke 22:44",
             "status": "self_rendered",
-            "block_index": 11
+            "block_index": 11,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "John 17:20",
-            "status": "self_rendered",
-            "block_index": 11
+            "status": "mined",
+            "block_index": 11,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Luke 23:34",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 11
+            "block_index": 11,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Isaiah 53:9",
             "status": "self_rendered",
-            "block_index": 12
+            "block_index": 12,
+            "why": "an allusion woven into the preacher's own sentence ('so fond was he of sinners that he made his grave with the wicked'); not a quotation"
         },
         {
             "reference": "Isaiah 53:12",
+            "status": "mined",
+            "block_index": 12,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+        },
+        {
+            "reference": "Matthew 11:19",
             "status": "self_rendered",
-            "block_index": 12
+            "block_index": 12,
+            "why": "the sermon's refrain 'friend of sinners', the preacher's own short form of the text; it keeps ወዳጅ, bridged once to OWB's ጓደኛ in block 1"
         },
         {
             "reference": "1 John 4:10",
-            "status": "self_rendered",
-            "block_index": 12
+            "status": "mined",
+            "block_index": 12,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Romans 5:8",
-            "status": "self_rendered",
-            "block_index": 12
+            "status": "mined",
+            "block_index": 12,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Romans 5:6",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 12
+            "block_index": 12,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "John 15:13",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 12
+            "block_index": 12,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Romans 4:25",
             "status": "self_rendered",
-            "block_index": 13
+            "block_index": 13,
+            "why": "adapted to the third person ('he rose again for their justification'); not a quotation"
         },
         {
             "reference": "Psalm 24:7",
-            "status": "self_rendered",
-            "block_index": 18
+            "status": "mined",
+            "block_index": 18,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Psalm 68:18",
-            "status": "mined",
-            "source_file": "the-fundamental-doctrines-of-the-christian-faith.am.json",
-            "block_index": 18
+            "status": "self_rendered",
+            "block_index": 18,
+            "why": "the preacher argues that Christ's ascension gifts are 'for the rebellious also' (KJV); OWB Psalm 68:18 has him receive tribute from men, even from those who rebelled, so OWB cannot carry the point and the rendering from the English is kept"
         },
         {
             "reference": "Acts 5:31",
             "status": "self_rendered",
-            "block_index": 18
+            "block_index": 18,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Isaiah 62:1",
             "status": "self_rendered",
-            "block_index": 18
+            "block_index": 18,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "John 8:5-6",
             "status": "self_rendered",
-            "block_index": 21
+            "block_index": 21,
+            "why": "the story of the woman taken in adultery retold in the preacher's own words; not a quotation"
+        },
+        {
+            "reference": "Matthew 11:19",
+            "status": "mined",
+            "block_index": 21,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Matthew 3:10",
             "status": "self_rendered",
-            "block_index": 21
+            "block_index": 21,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Hosea 13:9",
             "status": "self_rendered",
-            "block_index": 21
+            "block_index": 21,
+            "why": "the preacher argues from the KJV 'thou hast destroyed thyself; but in me is thine help'; OWB reads 'you are destroyed, for you have risen against me, your helper', so the rendering from the English is kept"
         },
         {
             "reference": "Luke 9:56",
             "status": "self_rendered",
-            "block_index": 21
+            "block_index": 21,
+            "why": "the KJV sentence ('not come to destroy men's lives, but to save them') is not in OWB's Luke 9:56; the preacher's clause is rendered from the English"
         },
         {
             "reference": "John 3:17",
             "status": "self_rendered",
-            "block_index": 21
+            "block_index": 21,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Matthew 20:28",
-            "status": "self_rendered",
-            "block_index": 21
+            "status": "mined",
+            "block_index": 21,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Luke 13:7",
             "status": "self_rendered",
-            "block_index": 23
+            "block_index": 23,
+            "why": "the parable of the barren fig tree retold as the preacher's own story of the woodman; not a quotation"
         },
         {
             "reference": "Luke 13:8-9",
             "status": "self_rendered",
-            "block_index": 23
+            "block_index": 23,
+            "why": "the parable of the barren fig tree retold as the preacher's own story of the woodman; not a quotation"
         },
         {
             "reference": "1 Corinthians 9:16",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 50
+            "block_index": 50,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Acts 9:15",
             "status": "self_rendered",
-            "block_index": 50
+            "block_index": 50,
+            "why": "the preacher's own question plays on the KJV 'chosen vessel' (he goes on to the full bottle); OWB has 'instrument', so the phrase is kept"
         },
         {
             "reference": "Psalm 51:17",
             "status": "self_rendered",
-            "block_index": 50
+            "block_index": 50,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Matthew 5:6",
             "status": "self_rendered",
-            "block_index": 50
+            "block_index": 50,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Mark 5:26",
             "status": "self_rendered",
-            "block_index": 51
+            "block_index": 51,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Luke 7:42",
             "status": "self_rendered",
-            "block_index": 51
+            "block_index": 51,
+            "why": "a two-word phrase ('nothing to pay') adapted to one debtor; OWB's verse is plural and worded differently"
         },
         {
             "reference": "Isaiah 1:18",
             "status": "self_rendered",
-            "block_index": 52
+            "block_index": 52,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Matthew 25:21",
             "status": "self_rendered",
-            "block_index": 52
+            "block_index": 52,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Isaiah 33:16",
             "status": "self_rendered",
-            "block_index": 53
+            "block_index": 53,
+            "why": "adapted to the second person ('your bread shall be given you, and your water shall be sure'); not a quotation"
         },
         {
             "reference": "Hebrews 13:5",
             "status": "self_rendered",
-            "block_index": 56
+            "block_index": 56,
+            "why": "adapted to the third person ('he will never leave you nor forsake you'); not a quotation"
         },
         {
             "reference": "Isaiah 41:10",
-            "status": "self_rendered",
-            "block_index": 56
+            "status": "mined",
+            "block_index": 56,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Jeremiah 31:3",
             "status": "self_rendered",
-            "block_index": 56
+            "block_index": 56,
+            "why": "woven into words the preacher puts in Christ's mouth; OWB's verse addresses Israel in the feminine"
         },
         {
             "reference": "Revelation 15:2",
             "status": "self_rendered",
-            "block_index": 56
+            "block_index": 56,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "1 Timothy 1:15",
             "status": "self_rendered",
-            "block_index": 57
+            "block_index": 57,
+            "why": "the preacher's own statement, built in parallel with 'came into the world to save respectable people'; it echoes the verse without quoting it"
         },
         {
             "reference": "Luke 19:10",
             "status": "self_rendered",
-            "block_index": 58
+            "block_index": 58,
+            "why": "adapted ('to seek and to save sinners'); not a quotation"
         },
         {
             "reference": "Luke 14:23",
             "status": "self_rendered",
-            "block_index": 58
+            "block_index": 58,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Lamentations 1:12",
             "status": "self_rendered",
-            "block_index": 59
+            "block_index": 59,
+            "why": "an allusion woven into the preacher's own sentence; not a quotation"
         },
         {
             "reference": "Acts 16:31",
             "status": "self_rendered",
-            "block_index": 59
+            "block_index": 59,
+            "why": "adapted ('believe on him and you shall be saved'); not a quotation"
         }
     ]
 }

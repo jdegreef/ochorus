@@ -67,6 +67,9 @@ export const QUOTE_GAME_KEY = 'ochorus:whose-words';
 // has done, so wiped on sign-out too.
 export const NEW_FAITH_STEPS_KEY = 'ochorus:new-faith-steps';
 export const NEW_FAITH_WORDS_KEY = 'ochorus:new-faith-words';
+// The day they believed, the milestones already celebrated and who sent them
+// the page ($lib/newFaithLife). Device-local and personal: wiped on sign-out.
+export const NEW_FAITH_LIFE_KEY = 'ochorus:new-faith-life';
 // Legacy device-local sermon stores, folded into MARKS_KEY / ANCHOR_KEY under
 // `sermon:`-prefixed keys when sermons joined the synced reading layer
 // (roadmap #10). Kept only so the one-time migrations and the sign-out wipe
@@ -112,6 +115,7 @@ export const READING_DATA_KEYS = [
 	QUOTE_GAME_KEY,
 	NEW_FAITH_STEPS_KEY,
 	NEW_FAITH_WORDS_KEY,
+	NEW_FAITH_LIFE_KEY,
 	LEGACY_SERMON_MARKS_KEY,
 	LEGACY_SERMON_ANCHOR_KEY,
 	SYNC_OWED_KEY

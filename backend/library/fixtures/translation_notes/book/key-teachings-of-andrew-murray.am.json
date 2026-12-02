@@ -5,8 +5,8 @@
  "job_issue": 7579,
  "pull_request": null,
  "note": [
-  "Scripture authority is the 1962 Amharic Bible (UBS; NT revised 2003). Its New Testament is on disk whole (ebible mirror gracious-tech/fetch_collection, bibles/amh_amh, cleaned by scripts/bible_mirror.py). The mirror carries no Old Testament, so OT quotations reuse the wording of an already-shipped Amharic work where one quotes the same verse (source_file names it) and are otherwise self_rendered in the 1962 register.",
-  "A `mined` row was re-measured against the finished text: an exact substring of at least 20 characters of the 1962 NT verse (or 25 of a quotation found in the cited corpus file) inside that block. Shorter, re-personed or bridged-verse quotations (the mirror withholds 254 bridged verses) are self_rendered, whatever the translator believed.",
+  "Scripture authority is the Open Word Bible (OWB), Amharic, Balanced edition (CC0), bundled as library/data/bible/owb-am-b.json.gz and read offline (owb-am). Every Scripture quotation was re-quoted to it verbatim (founder decision, 2026-11-18: Amharic quotes OWB everywhere), replacing the 1962/2003 UBS wording the first edition carried.",
+  "A `mined` row is a verbatim OWB span in that block: the whole verse, verses joined, the shortest span carrying the quoted clause, or exact OWB pieces joined with '…'; verbatim recitations without quote marks count. `self_rendered` rows (each with a `why`) are bare citations, allusions, and the titles of Murray's own books and addresses, which stay as the Amharic library ships them.",
   "Andrew Murray's own words are ported from his shipped Amharic editions (absolute-surrender, humility-2, true-vine, the-masters-indwelling, holy-in-christ, waiting-on-god, school-of-prayer, the-inner-chamber, ministry-of-intercession, divine-healing) rather than retranslated, so the author reads the same across the library."
  ],
  "references": [
@@ -15,1082 +15,1386 @@
    "status": "mined",
    "block_index": 0,
    "chapter_order": 1,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 11:36",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 1,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:5",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Thessalonians 5:21",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 19,
-   "chapter_order": 1
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 5:16",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 2,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 15:4",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:1",
+   "status": "mined",
+   "block_index": 1,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:4",
+   "status": "mined",
+   "block_index": 1,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Colossians 2:6",
    "status": "mined",
    "block_index": 4,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:5",
+   "status": "self_rendered",
+   "block_index": 7,
+   "chapter_order": 3,
+   "why": "the title of Murray's address in Absolute Surrender, kept as that book's shipped Amharic chapter title; not a quotation of the verse"
   },
   {
    "reference": "John 15:5",
    "status": "mined",
    "block_index": 8,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:4",
+   "status": "mined",
+   "block_index": 11,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:1",
+   "status": "mined",
+   "block_index": 12,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:4",
+   "status": "mined",
+   "block_index": 12,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 14:23",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Isaiah 27:2",
+   "reference": "Isaiah 27:2-3",
    "status": "mined",
    "block_index": 18,
    "chapter_order": 3,
-   "source_file": "talks-to-the-farmer.am.json"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 15:1",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 3:9",
    "status": "mined",
    "block_index": 22,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:1",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 15:8",
    "status": "mined",
    "block_index": 26,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Galatians 5:22",
+   "reference": "Galatians 5:22-23",
    "status": "mined",
    "block_index": 29,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:1",
+   "status": "mined",
+   "block_index": 31,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 15:2",
    "status": "mined",
    "block_index": 31,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 15:3",
    "status": "mined",
    "block_index": 32,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 John 2:1",
    "status": "mined",
    "block_index": 37,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 15:16",
    "status": "mined",
    "block_index": 39,
    "chapter_order": 3,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 15:1",
    "status": "self_rendered",
    "block_index": 45,
-   "chapter_order": 3
+   "chapter_order": 3,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "Revelation 4:11",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
    "chapter_order": 4,
-   "why": "the wording was mined from humility-2's 1962 text, which now quotes OWB; this work's quotation stands as translator's wording until it is itself re-quoted"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 1:3",
    "status": "mined",
    "block_index": 4,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Psalms 104:27",
-   "status": "self_rendered",
+   "reference": "Psalm 104:27-28",
+   "status": "mined",
    "block_index": 6,
    "chapter_order": 4,
-   "why": "wording first borrowed from confessions.am.json, which now quotes OWB; this work keeps the earlier wording until its own OWB re-quote"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Corinthians 4:7",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 4:7",
    "status": "mined",
    "block_index": 11,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Proverbs 16:18",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 14,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 5:19",
+   "status": "mined",
+   "block_index": 15,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 5:19",
    "status": "mined",
    "block_index": 16,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 1:17",
    "status": "mined",
    "block_index": 20,
    "chapter_order": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Corinthians 4:7",
    "status": "self_rendered",
    "block_index": 29,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
-   "reference": "Philippians 2:5",
+   "reference": "Philippians 2:5-7",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 4:6",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Philippians 2:8",
+   "reference": "Philippians 2:7-8",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 11:29",
    "status": "mined",
    "block_index": 11,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Philippians 2:3",
    "status": "mined",
    "block_index": 14,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "1 Corinthians 15:9",
+   "reference": "1 Corinthians 15:9-10",
    "status": "mined",
    "block_index": 18,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 4:10",
    "status": "mined",
    "block_index": 22,
    "chapter_order": 5,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 4:10",
    "status": "self_rendered",
    "block_index": 29,
-   "chapter_order": 5
+   "chapter_order": 5,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "Romans 12:1",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Kings 20:4",
-   "status": "self_rendered",
-   "block_index": 2,
-   "chapter_order": 6
+   "status": "mined",
+   "block_index": 1,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "1 Corinthians 6:19",
-   "status": "self_rendered",
+   "reference": "1 Kings 20:4",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 6:19-20",
+   "status": "mined",
    "block_index": 9,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Philippians 2:13",
    "status": "mined",
    "block_index": 12,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Mark 9:24",
    "status": "mined",
    "block_index": 16,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Thessalonians 5:24",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 6,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 9:23",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 23,
    "chapter_order": 6,
-   "why": "mined from Holy in Christ's 1962 wording, which that book no longer carries (re-quoted to OWB); this work is not yet re-quoted, so its wording is the translator's for now"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 18:27",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Luke 18:27",
+   "status": "self_rendered",
+   "block_index": 1,
+   "chapter_order": 7,
+   "why": "the title of Murray's address in Absolute Surrender, kept as that book's shipped Amharic chapter title; not a quotation of the verse"
   },
   {
    "reference": "2 Corinthians 3:5",
    "status": "mined",
    "block_index": 4,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 7:22",
+   "status": "self_rendered",
+   "block_index": 8,
+   "chapter_order": 7,
+   "why": "Romans 7:18 and 7:22 recast in the third person inside the author's sentence; an allusion, the wording is the translator's own"
   },
   {
    "reference": "Romans 7:24",
+   "status": "self_rendered",
+   "block_index": 8,
+   "chapter_order": 7,
+   "why": "the title of Murray's address in Absolute Surrender, kept as that book's shipped Amharic chapter title; not a quotation of the verse"
+  },
+  {
+   "reference": "Romans 7:24-25",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 8:2",
    "status": "mined",
    "block_index": 10,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Philippians 2:13",
    "status": "mined",
    "block_index": 11,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Mark 14:31",
    "status": "mined",
    "block_index": 14,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Jeremiah 32:17",
    "status": "mined",
    "block_index": 18,
    "chapter_order": 7,
-   "source_file": "evening-by-evening.am.json"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 7:25",
+   "status": "mined",
+   "block_index": 22,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Corinthians 12:9",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 7,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 7:14",
    "status": "self_rendered",
    "block_index": 28,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "2 Corinthians 12:9",
    "status": "self_rendered",
    "block_index": 29,
-   "chapter_order": 7
+   "chapter_order": 7,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "1 Corinthians 3:1",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 8,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 5:12",
    "status": "mined",
    "block_index": 6,
    "chapter_order": 8,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 3:3",
    "status": "mined",
    "block_index": 8,
    "chapter_order": 8,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Galatians 5:24",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 8,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Galatians 5:16",
    "status": "mined",
    "block_index": 15,
    "chapter_order": 8,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Ephesians 3:16",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 18,
    "chapter_order": 8,
-   "why": "mined from Waiting on God's 1962 wording, which that book no longer carries (re-quoted to OWB); this work is not yet re-quoted, so its wording is the translator's for now"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Peter 3:18",
    "status": "mined",
    "block_index": 22,
    "chapter_order": 8,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Galatians 3:3",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Galatians 3:2",
    "status": "mined",
    "block_index": 4,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 16:7",
    "status": "mined",
    "block_index": 8,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 3:16",
    "status": "mined",
    "block_index": 10,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Acts 13:2",
+   "status": "mined",
+   "block_index": 12,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Acts 13:2",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Ephesians 5:18",
    "status": "mined",
    "block_index": 18,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 8:26",
    "status": "mined",
    "block_index": 22,
    "chapter_order": 9,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Ephesians 5:18",
    "status": "self_rendered",
    "block_index": 28,
-   "chapter_order": 9
+   "chapter_order": 9,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
-   "reference": "1 Peter 1:15",
-   "status": "self_rendered",
+   "reference": "1 Peter 1:15-16",
+   "status": "mined",
    "block_index": 0,
    "chapter_order": 10,
-   "why": "mined from Holy in Christ's 1962 wording, which that book no longer carries (re-quoted to OWB); this work is not yet re-quoted, so its wording is the translator's for now"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ephesians 1:4",
+   "status": "self_rendered",
+   "block_index": 1,
+   "chapter_order": 10,
+   "why": "the title of Murray's book as the Amharic library ships it; not a quotation of the verse"
   },
   {
    "reference": "Ephesians 1:4",
    "status": "mined",
    "block_index": 4,
    "chapter_order": 10,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 6:3",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 8,
    "chapter_order": 10,
-   "why": "mined from Holy in Christ's 1962 wording, which that book no longer carries (re-quoted to OWB); this work is not yet re-quoted, so its wording is the translator's for now"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 1:30",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 1:30",
    "status": "self_rendered",
-   "block_index": 13,
+   "block_index": 14,
    "chapter_order": 10,
-   "why": "the shared wording came from a work since re-quoted to OWB; this block's text is not OWB verbatim"
+   "why": "Murray's own sentence from Holy in Christ ('In Christ I see what God's holiness is, and what my holiness is'), not Scripture"
   },
   {
    "reference": "Hebrews 13:12",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 10,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 John 1:7",
    "status": "mined",
    "block_index": 19,
    "chapter_order": 10,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 12:14",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 10,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 John 3:2",
    "status": "mined",
    "block_index": 26,
    "chapter_order": 10,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 1:30",
    "status": "self_rendered",
    "block_index": 29,
-   "chapter_order": 10
+   "chapter_order": 10,
+   "why": "an allusion or bare citation; the wording is the translator's own"
+  },
+  {
+   "reference": "Ephesians 1:4",
+   "status": "self_rendered",
+   "block_index": 32,
+   "chapter_order": 10,
+   "why": "the title of Murray's book as the Amharic library ships it; not a quotation of the verse"
   },
   {
    "reference": "John 15:10",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:1",
+   "status": "mined",
+   "block_index": 1,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 15:10",
    "status": "self_rendered",
    "block_index": 1,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "John 15:10",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 3,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:9",
+   "status": "mined",
+   "block_index": 3,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 John 5:3",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 14:15",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 10,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 7:17",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 1:22",
    "status": "mined",
    "block_index": 15,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 John 3:22",
+   "status": "mined",
+   "block_index": 17,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 John 3:22",
    "status": "mined",
    "block_index": 18,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 15:10",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 5:8",
    "status": "mined",
    "block_index": 22,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 John 4:18",
+   "status": "mined",
+   "block_index": 24,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 John 4:19",
    "status": "mined",
    "block_index": 25,
    "chapter_order": 11,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 John 4:19",
    "status": "self_rendered",
    "block_index": 31,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "John 15:10",
    "status": "self_rendered",
    "block_index": 31,
-   "chapter_order": 11
+   "chapter_order": 11,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "John 13:34",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 12,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Galatians 5:22",
+   "status": "self_rendered",
+   "block_index": 1,
+   "chapter_order": 12,
+   "why": "the title of Murray's address in Absolute Surrender, kept as that book's shipped Amharic chapter title; not a quotation of the verse"
+  },
+  {
+   "reference": "Galatians 5:22-23",
    "status": "mined",
    "block_index": 4,
    "chapter_order": 12,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 5:5",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 8,
-   "chapter_order": 12
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 13:35",
    "status": "mined",
    "block_index": 12,
    "chapter_order": 12,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Ephesians 4:3",
+   "reference": "Ephesians 4:3-4",
    "status": "mined",
    "block_index": 16,
    "chapter_order": 12,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 13:4",
    "status": "mined",
    "block_index": 20,
    "chapter_order": 12,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 13:1",
    "status": "mined",
    "block_index": 24,
    "chapter_order": 12,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 5:14",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 13,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 8:17",
    "status": "mined",
    "block_index": 7,
    "chapter_order": 13,
-   "source_file": "himself.am.json"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 6:19",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 5:15",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 13,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 6:19",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 16,
-   "chapter_order": 13
-  },
-  {
-   "reference": "2 Timothy 4:20",
-   "status": "self_rendered",
-   "block_index": 20,
-   "chapter_order": 13
-  },
-  {
-   "reference": "Philippians 2:27",
-   "status": "self_rendered",
-   "block_index": 20,
-   "chapter_order": 13
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Timothy 5:23",
    "status": "self_rendered",
    "block_index": 20,
-   "chapter_order": 13
+   "chapter_order": 13,
+   "why": "an allusion or bare citation; the wording is the translator's own"
+  },
+  {
+   "reference": "2 Timothy 4:20",
+   "status": "self_rendered",
+   "block_index": 20,
+   "chapter_order": 13,
+   "why": "an allusion or bare citation; the wording is the translator's own"
+  },
+  {
+   "reference": "Philippians 2:27",
+   "status": "self_rendered",
+   "block_index": 20,
+   "chapter_order": 13,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "2 Corinthians 12:9",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 13,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 9:3",
    "status": "self_rendered",
    "block_index": 22,
-   "chapter_order": 13
+   "chapter_order": 13,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "Matthew 26:39",
    "status": "mined",
    "block_index": 24,
    "chapter_order": 13,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Philippians 3:21",
    "status": "mined",
    "block_index": 28,
    "chapter_order": 13,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 5:14",
    "status": "self_rendered",
    "block_index": 31,
-   "chapter_order": 13
+   "chapter_order": 13,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
-   "reference": "Psalms 62:1",
-   "status": "self_rendered",
+   "reference": "Psalm 62:1",
+   "status": "mined",
    "block_index": 0,
    "chapter_order": 14,
-   "why": "mined from Waiting on God's 1962 wording, which that book no longer carries (re-quoted to OWB); this work is not yet re-quoted, so its wording is the translator's for now"
-  },
-  {
-   "reference": "Genesis 49:18",
-   "status": "self_rendered",
-   "block_index": 4,
-   "chapter_order": 14
-  },
-  {
-   "reference": "Psalms 46:10",
-   "status": "self_rendered",
-   "block_index": 9,
-   "chapter_order": 14,
-   "why": "the wording was mined from the-power-of-stillness.am, which now quotes OWB (re-quoted 2026-11-25); this block still carries the pre-OWB Amharic wording"
-  },
-  {
-   "reference": "Isaiah 30:18",
-   "status": "self_rendered",
-   "block_index": 13,
-   "chapter_order": 14,
-   "why": "mined from Waiting on God's 1962 wording, which that book no longer carries (re-quoted to OWB); this work is not yet re-quoted, so its wording is the translator's for now"
-  },
-  {
-   "reference": "Isaiah 40:31",
-   "status": "self_rendered",
-   "block_index": 17,
-   "chapter_order": 14,
-   "why": "the wording was mined from burdens-and-gifts.am, which now quotes OWB (re-quoted 2026-11-25); this block still carries the pre-OWB Amharic wording"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Lamentations 3:26",
    "status": "self_rendered",
-   "block_index": 20,
+   "block_index": 1,
    "chapter_order": 14,
-   "why": "mined from Waiting on God's 1962 wording, which that book no longer carries (re-quoted to OWB); this work is not yet re-quoted, so its wording is the translator's for now"
+   "why": "the title of Murray's book as the Amharic library ships it; not a quotation of the verse"
   },
   {
-   "reference": "Psalms 62:5",
+   "reference": "Genesis 49:18",
+   "status": "mined",
+   "block_index": 4,
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 46:10",
+   "status": "mined",
+   "block_index": 9,
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 30:18",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 40:31",
+   "status": "mined",
+   "block_index": 17,
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Lamentations 3:26",
+   "status": "mined",
+   "block_index": 20,
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 62:5",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 14,
-   "source_file": "the-masters-indwelling.am.json"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 30:18",
    "status": "self_rendered",
    "block_index": 30,
-   "chapter_order": 14
+   "chapter_order": 14,
+   "why": "an allusion or bare citation; the wording is the translator's own"
+  },
+  {
+   "reference": "Lamentations 3:26",
+   "status": "self_rendered",
+   "block_index": 32,
+   "chapter_order": 14,
+   "why": "the title of Murray's book as the Amharic library ships it; not a quotation of the verse"
   },
   {
    "reference": "Luke 11:1",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 15,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Luke 11:1",
+   "status": "self_rendered",
+   "block_index": 1,
+   "chapter_order": 15,
+   "why": "the title of Murray's book as the Amharic library ships it; not a quotation of the verse"
   },
   {
    "reference": "Romans 8:26",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 15,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 6:6",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 15,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Mark 1:35",
    "status": "mined",
    "block_index": 11,
    "chapter_order": 15,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Psalms 16:8",
-   "status": "self_rendered",
+   "reference": "Psalm 16:8",
+   "status": "mined",
    "block_index": 16,
    "chapter_order": 15,
-   "why": "the key-teachings-of-richard-baxter.am wording this was mined from was re-quoted to OWB (2026-11-25); this block keeps the earlier Amharic rendering"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 4:8",
    "status": "mined",
    "block_index": 18,
    "chapter_order": 15,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 6:9",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 15,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 7:11",
    "status": "mined",
    "block_index": 23,
    "chapter_order": 15,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 7:7",
    "status": "mined",
    "block_index": 27,
    "chapter_order": 15,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 7:25",
    "status": "mined",
    "block_index": 30,
    "chapter_order": 15,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 26:39",
+   "status": "mined",
+   "block_index": 33,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 John 5:14",
    "status": "mined",
    "block_index": 34,
    "chapter_order": 15,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Mark 11:24",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 16,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Mark 10:51",
+   "status": "mined",
+   "block_index": 3,
+   "chapter_order": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Mark 10:51",
    "status": "mined",
    "block_index": 4,
    "chapter_order": 16,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Mark 11:24",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 8,
-   "chapter_order": 16
+   "chapter_order": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Mark 9:23",
    "status": "mined",
    "block_index": 9,
    "chapter_order": 16,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "1 John 5:14",
+   "reference": "Mark 11:24",
+   "status": "mined",
+   "block_index": 10,
+   "chapter_order": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 John 5:14-15",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 16,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 18:1",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 16,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Galatians 6:9",
    "status": "mined",
    "block_index": 19,
    "chapter_order": 16,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Mark 14:36",
+   "status": "mined",
+   "block_index": 22,
+   "chapter_order": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 26:39",
+   "status": "mined",
+   "block_index": 22,
+   "chapter_order": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Mark 14:36",
+   "status": "mined",
+   "block_index": 32,
+   "chapter_order": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 26:39",
+   "status": "mined",
+   "block_index": 32,
+   "chapter_order": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Samuel 12:23",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
    "chapter_order": 17,
-   "why": "its wording was mined from possibilities-of-prayer.am's pre-OWB (1962) text, which has since been re-quoted to OWB; this edition still carries the pre-OWB wording"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 4:2",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 4,
-   "chapter_order": 17
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Job 15:4",
+   "status": "self_rendered",
+   "block_index": 7,
+   "chapter_order": 17,
+   "why": "Murray takes the chapter title 'Restraining Prayer' from the AV wording; OWB reads «በፊቱም መመሰጥን ታሰናክላለህ» and has no 'restrain prayer', so the AV-shaped rendering is kept (as in ministry-of-intercession.am's epigraph)"
   },
   {
    "reference": "Joshua 7:12",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 8,
-   "chapter_order": 17
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 John 1:9",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 17,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 7:24",
+   "status": "mined",
+   "block_index": 15,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 6:14",
    "status": "mined",
    "block_index": 17,
    "chapter_order": 17,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 7:25",
    "status": "mined",
    "block_index": 19,
    "chapter_order": 17,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Psalms 103:13",
-   "status": "self_rendered",
+   "reference": "Psalm 103:13-14",
+   "status": "mined",
    "block_index": 22,
    "chapter_order": 17,
-   "why": "the wording was mined from marks-of-a-true-conversion.am, which now quotes OWB; this edition still carries the pre-OWB Amharic wording"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalms 103:14",
    "status": "self_rendered",
    "block_index": 29,
-   "chapter_order": 17
+   "chapter_order": 17,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "Ezekiel 22:30",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 18
+   "chapter_order": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Isaiah 62:6",
+   "reference": "Isaiah 62:6-7",
    "status": "mined",
    "block_index": 5,
    "chapter_order": 18,
-   "source_file": "talks-to-the-farmer.am.json"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Matthew 9:37",
+   "reference": "Matthew 9:37-38",
    "status": "mined",
    "block_index": 8,
    "chapter_order": 18,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Luke 11:5",
+   "reference": "Luke 11:5-6",
    "status": "mined",
    "block_index": 13,
    "chapter_order": 18,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Timothy 2:1",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 18,
-   "chapter_order": 18
+   "chapter_order": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Peter 2:9",
    "status": "mined",
    "block_index": 21,
    "chapter_order": 18,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Corinthians 5:14",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 25,
-   "chapter_order": 18
+   "chapter_order": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 9:38",
    "status": "self_rendered",
    "block_index": 28,
-   "chapter_order": 18
+   "chapter_order": 18,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "Romans 11:36",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 19,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 1:22",
    "status": "mined",
    "block_index": 6,
    "chapter_order": 19,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 15:5",
    "status": "mined",
    "block_index": 10,
    "chapter_order": 19,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Psalms 115:1",
+   "reference": "Psalm 115:1",
    "status": "mined",
    "block_index": 15,
    "chapter_order": 19,
-   "source_file": "selected-sermons-edwards.am.json"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Timothy 2:15",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 20,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Luke 11:1",
+   "status": "self_rendered",
+   "block_index": 3,
+   "chapter_order": 20,
+   "why": "the title of Murray's book as the Amharic library ships it; not a quotation of the verse"
   },
   {
    "reference": "John 15:1",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 7,
-   "chapter_order": 20
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Corinthians 12:7",
    "status": "self_rendered",
    "block_index": 20,
-   "chapter_order": 20
+   "chapter_order": 20,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "2 Timothy 4:20",
    "status": "self_rendered",
    "block_index": 20,
-   "chapter_order": 20
+   "chapter_order": 20,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "Matthew 26:39",
    "status": "self_rendered",
    "block_index": 20,
-   "chapter_order": 20
+   "chapter_order": 20,
+   "why": "an allusion or bare citation; the wording is the translator's own"
   },
   {
    "reference": "1 Thessalonians 5:21",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 28,
-   "chapter_order": 20
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   }
  ]
 }

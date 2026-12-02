@@ -148,7 +148,7 @@ _ROMAN = r"(?=[ivxlc])c?(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})"
 # "I. John iv. 17" and "II. Cor. v. 17": older prose puts a period after the
 # roman numeral, and without it here the candidate started at "John" — the
 # Gospel's verse, shown with full confidence (see `_numbered_prefix`).
-_BOOK_PREFIX = r"(?:(?:[1-3](?:st|nd|rd)?|I{1,3}\.?|First|Second|Third)\s+)?"
+_BOOK_PREFIX = r"(?:(?:[1-3](?:st|nd|rd)?|I{1,3}|First|Second|Third)\s+|I{1,3}\.\s*)?"
 # The books that take one. A "Book c." followed by "1 Corinthians" is a LIST of
 # citations ("Romans 8. 1 Corinthians 13"), not the verse "Romans 8:1".
 _NUMBERED = "|".join(
@@ -204,10 +204,6 @@ _HAS_DIGIT = re.compile(r"\d")
 _MAX_VERSES = 25
 
 
-# ~8k distinct candidates corpus-wide; 4096 thrashed (23% hits), so this needs
-# to be big enough to hold the corpus — but not unbounded, which let junk
-# candidates ratchet worker RSS for the process's lifetime (one of the
-# allocations behind the 2026-08-14 OOM).
 # A roman-numeral book prefix with a period, "I. John" / "iii. John" / "II.Cor.":
 # pythonbible reads "I John" but not the period, and then finds "John" alone —
 # so "I. John iv. 17" opened John 4:17 and "III. John 2" the whole of John 2.
@@ -222,14 +218,34 @@ def _numbered_prefix(text: str) -> str:
     return _ROMAN_PREFIX.sub(lambda m: _ROMAN_VALUE[m.group(1).lower()] + " ", text)
 
 
+
+# ~8k distinct candidates corpus-wide; 4096 thrashed (23% hits), so this needs
+# to be big enough to hold the corpus — but not unbounded, which let junk
+# candidates ratchet worker RSS for the process's lifetime (one of the
+# allocations behind the 2026-08-14 OOM).
 @lru_cache(maxsize=8192)
 def _first_reference(text: str):
     """The first valid Bible reference in ``text``, or None."""
+    numbered = _numbered_prefix(text)
+    for candidate in (numbered, text) if numbered != text else (text,):
+        # The text as written second: "III. John 14:6" heading a sermon's third
+        # point is the Gospel, not a verse 3 John lacks.
+        try:
+            refs = bible.get_references(candidate)
+        except Exception:
+            continue
+        if refs and _valid(refs[0]):
+            return refs[0]
+    return None
+
+
+def _valid(ref) -> bool:
+    """Whether every verse ``ref`` names exists (pythonbible parses "3 John
+    14:6" without checking that 3 John has one chapter)."""
     try:
-        refs = bible.get_references(_numbered_prefix(text))
+        return bool(bible.convert_reference_to_verse_ids(ref))
     except Exception:
-        return None
-    return refs[0] if refs else None
+        return False
 
 
 # Short forms pythonbible doesn't know but readers' texts (and the reader's own
@@ -253,8 +269,11 @@ _LOOKUP_ALIAS_NAMES = {
 def _lookup_reference(text: str):
     """``_first_reference`` for a reference someone asked to READ: also
     accepts the short forms in ``_LOOKUP_ALIASES``."""
-    expanded = _LOOKUP_ALIASES.sub(lambda m: _LOOKUP_ALIAS_NAMES[m.group(1)], text)
-    return _first_reference(_GLUED_CHAPTER.sub(r"\1 \2", expanded))
+    # Unglue first: the aliases need a word boundary, which "Ro15:5" lacks.
+    unglued = _GLUED_CHAPTER.sub(r"\1 \2", text)
+    return _first_reference(
+        _LOOKUP_ALIASES.sub(lambda m: _LOOKUP_ALIAS_NAMES[m.group(1)], unglued)
+    )
 
 
 def omitted_reference(ref_text: str) -> str | None:

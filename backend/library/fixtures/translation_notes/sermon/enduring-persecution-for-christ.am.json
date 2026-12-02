@@ -5,184 +5,202 @@
  "job_issue": 3673,
  "pull_request": null,
  "note": [
-  "Amharic (am) is new to the library and not yet in language_seed.py (added from the admin). Scripture authority is the 1962 Amharic Bible (United Bible Societies; NT revised 2003) — the text Amharic churches of every tradition quote. Its New Testament was fetched whole from the ebible mirror (gracious-tech/fetch_collection, bibles/amh_amh, USFM; ebible id `amh`). The mirror carries the NT only, so every Old Testament quotation is necessarily self_rendered in the 1962 register.",
-  "Licence: the mirror records the 1962/2003 text as © UBS, attribution required, non-commercial, no derivatives. Verbatim quotation in this free library is neither commercial nor a derivative, but the credit line is owed wherever these verses render — see the PR; a founder decision before Amharic goes live.",
-  "A `mined` row means an exact byte substring of the 1962 NT of at least 20 characters, measured against the finished text — not a translator's claim; its source_file names the edition, not a corpus file (no Amharic corpus exists yet). Shorter or adapted quotations are self_rendered."
+  "Scripture authority is the Open Word Bible (OWB), Amharic, Balanced edition (CC0), read offline from the bundled owb-am text, per the founder decision of 2026-11-18 that every Amharic work quotes OWB. Every quotation was re-quoted to it verbatim, replacing the 1962 UBS wording and the Old Testament renderings made in its register; the summary's «ከሰፈሩ ውጭ» follows the text (Hebrews 13:13).",
+  "A `mined` row is a verbatim OWB span in that block: the whole verse or range, or the shortest span carrying the quoted clause; exact pieces may be joined with '…' (Psalm 129:1-3). `self_rendered` rows (each with a `why`) are Calvin's own paraphrases and indirect references, which the old English translation prints inside quotation marks or reports in indirect speech.",
+  "Citations are left as the sermon prints them, slips included (Romans 7:36 for 8:36, 1 Corinthians 4:12 for 2 Corinthians 4:8-10, 'St. Paul' for Luke 21:28); the rows name the verse actually quoted."
  ],
  "references": [
   {
    "reference": "Hebrews 13:13",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 11
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Thessalonians 3:3",
-   "status": "self_rendered",
-   "block_index": 11
+   "status": "mined",
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 8:29",
-   "status": "self_rendered",
-   "block_index": 12
+   "status": "mined",
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Acts 5:41",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 13
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Peter 4:16",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 16
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 21:18",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 19
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Timothy 2:11",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 20
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 5:10",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 21
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 21:28",
-   "status": "self_rendered",
-   "block_index": 21
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 10:27",
-   "status": "self_rendered",
-   "block_index": 23
-  },
-  {
-   "reference": "Psalms 129:1",
-   "status": "self_rendered",
-   "block_index": 25
+   "status": "mined",
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 8:36",
-   "status": "self_rendered",
-   "block_index": 25
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Psalms 129:4",
-   "status": "self_rendered",
-   "block_index": 26
+   "reference": "Psalm 129:1-3",
+   "block_index": 25,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalms 125:3",
    "status": "self_rendered",
-   "block_index": 26
+   "block_index": 26,
+   "why": "Calvin's own paraphrase ('He breaks their staff, lest the good should fall away by being too hard pressed'); OWB's verse says something else, so the translator's rendering of his words stands"
+  },
+  {
+   "reference": "Psalm 129:4",
+   "block_index": 26,
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalms 7:15",
    "status": "self_rendered",
-   "block_index": 27
+   "block_index": 27,
+   "why": "Calvin's own paraphrase ('The wicked with all their efforts have not succeeded in that at which they aimed'), not the verse's wording"
   },
   {
    "reference": "2 Corinthians 4:8",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 27
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Corinthians 4:9",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 27
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Corinthians 4:10",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 27
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 12:1",
-   "status": "self_rendered",
-   "block_index": 28
+   "status": "mined",
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 11:35",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 28
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 11:36",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 28
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 11:37",
-   "status": "self_rendered",
-   "block_index": 28
+   "status": "mined",
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 11:38",
    "status": "self_rendered",
-   "block_index": 28
+   "block_index": 28,
+   "why": "the wandering in mountains and caves is retold in the preacher's sentence, not quoted"
   },
   {
    "reference": "Matthew 7:6",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 32
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Mark 8:38",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 32
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 21:15",
-   "status": "self_rendered",
-   "block_index": 35
+   "status": "mined",
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 21:21",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 37
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 24:44",
-   "status": "self_rendered",
-   "block_index": 37
+   "status": "mined",
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 21:18",
    "status": "self_rendered",
-   "block_index": 38
+   "block_index": 38,
+   "why": "an allusion in indirect speech (not a hair plucked from our heads without his leave)"
   },
   {
    "reference": "Psalms 116:15",
    "status": "self_rendered",
-   "block_index": 40
+   "block_index": 40,
+   "why": "indirect speech, and Calvin argues from 'precious' where OWB has «ከባድ ነገር»; the translator's wording stands"
   },
   {
    "reference": "Isaiah 26:21",
    "status": "self_rendered",
-   "block_index": 40
+   "block_index": 40,
+   "why": "indirect speech: the earth will disclose the blood; not a quotation"
   },
   {
    "reference": "Zechariah 2:8",
-   "status": "self_rendered",
-   "block_index": 41
+   "status": "mined",
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   }
  ]
 }

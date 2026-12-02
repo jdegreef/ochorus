@@ -807,6 +807,7 @@
   "book_meta_fallback": "%title% by %name% — free to read on Ochorus.",
   "book_meta_download": "Free %formats% download.",
   "book_title_tag": "%title% by %name% — read free online — Ochorus",
+  "book_title_tag_imprint": "%title% — read free online — Ochorus",
   "chapter_title_tag": "%chapter% — %title% by %name% — Ochorus",
   "book_other_titles": "Other titles",
   "book_about_work": "About this book",

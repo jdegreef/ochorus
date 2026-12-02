@@ -5,6 +5,7 @@
  "job_issue": 3719,
  "pull_request": null,
  "note": [
+  "Re-quoted 2026-12-01 to the Open Word Bible (OWB), Amharic, Balanced edition (CC0; library/data/bible/owb-am-b.json.gz, read offline as owb-am), per the founder decision of 2026-11-18 (Amharic quotes OWB everywhere). This supersedes what the notes below say about the 1962 UBS Bible and about wording borrowed from other Amharic works: every `mined` row is now a verbatim OWB span in its block (exact OWB pieces may be joined with '…'); `self_rendered` rows are allusions and paraphrases left as the translator's prose.",
   "Scripture authority is the 1962 Amharic Bible (UBS; NT revised 2003). Its New Testament is on disk whole (ebible mirror gracious-tech/fetch_collection, bibles/amh_amh). The mirror carries no Old Testament, so OT quotations reuse the wording of an already-shipped Amharic work where one quotes the same verse (source_file names it) and are otherwise self_rendered in the 1962 register.",
   "A `mined` row was re-measured against the finished text: an exact byte substring of at least 20 characters of the 1962 NT verse (or 25 of the cited corpus file) inside that block. Shorter or re-personed quotations are self_rendered, whatever the translator believed. The mirror bridges some verse ranges into one entry holding only part of their text (e.g. John 5:41-43, Revelation 4:9-11, Ephesians 3:8-10), so verses inside those ranges could not be quoted verbatim and are self_rendered."
  ],
@@ -43,7 +44,8 @@
    "reference": "Deuteronomy 32:15",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 3
+   "chapter_order": 3,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Isaiah 3:5",
@@ -61,7 +63,15 @@
    "reference": "Genesis 4:3-8",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 4
+   "chapter_order": 4,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Acts 7:27-28",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Galatians 2:9",
@@ -71,9 +81,10 @@
   },
   {
    "reference": "Genesis 2:23",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 6
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Peter 1:19",
@@ -89,9 +100,17 @@
   },
   {
    "reference": "Isaiah 1:16-20",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 33:11",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 8
+   "chapter_order": 8,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Hebrews 11:8",
@@ -101,21 +120,24 @@
   },
   {
    "reference": "Genesis 12:1-3",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 10
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Genesis 13:14-16",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 10
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Genesis 15:5",
-   "status": "self_rendered",
+   "reference": "Genesis 15:5-6",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 10
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "James 1:8",
@@ -127,31 +149,43 @@
    "reference": "Joshua 2:3-4",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 12
+   "chapter_order": 12,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Joshua 2:9-13",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 12
+   "chapter_order": 12,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Joshua 2:14-19",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 12
+   "chapter_order": 12,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Jeremiah 9:23",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 13
+   "chapter_order": 13,
+   "why": "patristic Septuagint/loose citation (Jeremiah 9:23-24 with 1 Corinthians 1:31, and words of Clement's own)"
   },
   {
    "reference": "Isaiah 66:2",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 13
+   "chapter_order": 13,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Luke 6:36-38",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 13,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Acts 5:29",
@@ -163,55 +197,70 @@
    "reference": "Proverbs 2:21-22",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 14
+   "chapter_order": 14,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Psalm 37:35-37",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 14
-  },
-  {
-   "reference": "Psalm 62:4",
-   "status": "self_rendered",
-   "block_index": 0,
-   "chapter_order": 15
-  },
-  {
-   "reference": "Psalm 78:36-37",
-   "status": "self_rendered",
-   "block_index": 0,
-   "chapter_order": 15
-  },
-  {
-   "reference": "Psalm 31:18",
-   "status": "self_rendered",
-   "block_index": 0,
-   "chapter_order": 15
+   "chapter_order": 14,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Psalm 12:3-5",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 15
+   "chapter_order": 15,
+   "why": "patristic Septuagint/loose citation (Septuagint ending 'I will deal confidently with him'; bracketed supply in the source)"
+  },
+  {
+   "reference": "Matthew 15:8",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 62:4",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 78:36-37",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 31:18",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 53:1b-6",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 16
-  },
-  {
-   "reference": "Psalm 22:6-8",
-   "status": "self_rendered",
-   "block_index": 0,
-   "chapter_order": 16
+   "chapter_order": 16,
+   "why": "patristic Septuagint/loose citation (Isaiah 53 after the Septuagint throughout)"
   },
   {
    "reference": "Philippians 2:8",
    "status": "self_rendered",
    "block_index": 0,
    "chapter_order": 16
+  },
+  {
+   "reference": "Psalm 22:6-8",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 11:37",
@@ -226,34 +275,53 @@
    "chapter_order": 17
   },
   {
-   "reference": "Genesis 18:27",
-   "status": "self_rendered",
-   "block_index": 0,
-   "chapter_order": 17
-  },
-  {
-   "reference": "Job 1:1",
-   "status": "self_rendered",
-   "block_index": 0,
-   "chapter_order": 17
-  },
-  {
    "reference": "Job 14:4-5",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 17
+   "chapter_order": 17,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Genesis 18:27",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Job 1:1",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 3:11",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 17,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Exodus 4:10",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 17,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Psalm 89:20",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 18
+   "chapter_order": 18,
+   "why": "patristic Septuagint/loose citation (composite of Psalm 89:20, 1 Samuel 13:14 and Acts 13:22)"
   },
   {
    "reference": "Psalm 51:1-17",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 18
+   "chapter_order": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Hebrews 12:1-2",
@@ -263,15 +331,17 @@
   },
   {
    "reference": "Job 38:11",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 20
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Proverbs 20:27",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 21
+   "chapter_order": 21,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Hebrews 13:17",
@@ -280,28 +350,38 @@
    "chapter_order": 21
   },
   {
-   "reference": "Psalm 34:11-14",
-   "status": "self_rendered",
+   "reference": "Psalm 34:11-17",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 22
+   "chapter_order": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 32:10",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 22
+   "chapter_order": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Malachi 3:1",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 23
+   "chapter_order": 23,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "James 1:8",
    "status": "self_rendered",
    "block_index": 0,
    "chapter_order": 23
+  },
+  {
+   "reference": "Habakkuk 2:3",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 23,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "1 Corinthians 15:20",
@@ -313,13 +393,15 @@
    "reference": "Psalm 3:5",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 26
+   "chapter_order": 26,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Job 19:26",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 26
+   "chapter_order": 26,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Hebrews 10:23",
@@ -328,16 +410,25 @@
    "chapter_order": 27
   },
   {
-   "reference": "Psalm 19:1-3",
+   "reference": "Psalm 19:1-2",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 19:3",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 27
+   "chapter_order": 27,
+   "why": "patristic Septuagint/loose citation: 'no words or speeches of which the voices are not heard' is the Septuagint sense, the reverse of OWB's"
   },
   {
    "reference": "Psalm 139:7-10",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 28
+   "chapter_order": 28,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "1 Timothy 2:8",
@@ -349,13 +440,15 @@
    "reference": "Deuteronomy 32:8-9",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 29
+   "chapter_order": 29,
+   "why": "patristic Septuagint/loose citation ('according to the number of the angels of God')"
   },
   {
    "reference": "Job 11:2-3",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 30
+   "chapter_order": 30,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Colossians 3:12",
@@ -370,10 +463,24 @@
    "chapter_order": 30
   },
   {
+   "reference": "1 Peter 5:5",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
    "reference": "Romans 9:5",
    "status": "self_rendered",
    "block_index": 0,
    "chapter_order": 32
+  },
+  {
+   "reference": "Genesis 22:17",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 32,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Romans 6:1-2",
@@ -382,29 +489,46 @@
    "chapter_order": 33
   },
   {
-   "reference": "Genesis 1:26",
-   "status": "self_rendered",
+   "reference": "Genesis 1:26-27",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 33
-  },
-  {
-   "reference": "Genesis 1:27",
-   "status": "self_rendered",
-   "block_index": 0,
-   "chapter_order": 33
+   "chapter_order": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Genesis 1:28",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 33
+   "chapter_order": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 Corinthians 2:9",
-   "status": "mined",
+   "status": "self_rendered",
    "block_index": 0,
    "chapter_order": 34,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "why": "Clement's reading 'for them that wait for Him' (Isaiah 64:4 LXX), which chapter 35 argues from; worded with OWB's 1 Corinthians 2:9 except that one word (OWB: 'those who love him')"
+  },
+  {
+   "reference": "Isaiah 40:10",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 34,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Daniel 7:10",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 34,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Isaiah 6:3",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 34,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "1 Corinthians 2:9",
@@ -420,9 +544,10 @@
   },
   {
    "reference": "Psalm 50:16-23",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 35
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Corinthians 3:18",
@@ -449,17 +574,32 @@
    "chapter_order": 36
   },
   {
-   "reference": "Hebrews 1:4",
+   "reference": "Hebrews 1:7",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 36,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
-   "reference": "Psalm 2:8",
+   "reference": "Psalm 2:7-8",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 1:13",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 1:4",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 36
+   "chapter_order": 36,
+   "why": "patristic Septuagint/loose citation: Clement conflates Hebrews 1:3-4 ('the brightness of His majesty'); worded with OWB's Hebrews 1:4 vocabulary"
   },
   {
    "reference": "2 Timothy 2:3-4",
@@ -486,6 +626,20 @@
    "chapter_order": 38
   },
   {
+   "reference": "Job 4:16-21",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 39,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Job 5:1-5",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 39,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
    "reference": "1 Corinthians 2:10",
    "status": "self_rendered",
    "block_index": 0,
@@ -501,44 +655,141 @@
    "reference": "Isaiah 60:17",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 42
+   "chapter_order": 42,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Hebrews 3:5",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 12:5",
    "status": "mined",
    "block_index": 0,
    "chapter_order": 46,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 18:25-26",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 46,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Matthew 26:24",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 46,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Matthew 18:6",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 46,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Psalm 118:19-20",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 48,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 32:1-2",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 50,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 26:20",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 48
+   "chapter_order": 50,
+   "why": "patristic Septuagint/loose citation"
   },
   {
    "reference": "Psalm 50:14-15",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 52
+   "chapter_order": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 51:17",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 69:30-32",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 52
+   "chapter_order": 52,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Deuteronomy 9:12-14",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 53,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Exodus 32:32",
+   "status": "self_rendered",
+   "block_index": 0,
+   "chapter_order": 53,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "1 Corinthians 10:26",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 54,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 118:18",
-   "status": "self_rendered",
+   "status": "mined",
    "block_index": 0,
-   "chapter_order": 56
+   "chapter_order": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 12:6",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Job 5:17-26",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 141:5",
    "status": "self_rendered",
    "block_index": 0,
-   "chapter_order": 56
+   "chapter_order": 56,
+   "why": "patristic Septuagint/loose citation"
+  },
+  {
+   "reference": "Proverbs 1:23-31",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   }
  ]
 }
