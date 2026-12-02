@@ -786,10 +786,10 @@
   },
   {
    "reference": "Psalms 62:5",
-   "status": "mined",
+   "status": "self_rendered",
    "block_index": 23,
    "chapter_order": 14,
-   "source_file": "the-masters-indwelling.am.json"
+   "why": "was mined from the-masters-indwelling.am, which now quotes OWB; this wording is no longer that file's, so the translator's rendering stands until this work is re-quoted"
   },
   {
    "reference": "Isaiah 30:18",
