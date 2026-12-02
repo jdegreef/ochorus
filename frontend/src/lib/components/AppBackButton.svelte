@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { appNav } from '$lib/appNav.svelte';
-	import { backTarget, goBack } from '$lib/appNavHistory';
+	import { backTarget, goBack } from '$lib/appNavHistory.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
 	import Icon from '$lib/components/Icon.svelte';

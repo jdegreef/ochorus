@@ -11,7 +11,7 @@ import { IS_APP } from '$lib/platform';
  * Deliberately lean: it is on every page's critical path (the root layout,
  * TabBar, Breadcrumb). The history ledger behind Back / Forward
  * ($lib/appNavHistory) loads only where `enabled` — never in a browser tab,
- * which has its own Back — and writes its answers into the fields below.
+ * which has its own Back.
  */
 
 export interface Crumb {
@@ -33,11 +33,6 @@ interface HistoryLedger {
 class AppNav {
 	/** The installed app: Back, the page menu and the edge swipe show. */
 	enabled = $state(IS_APP);
-	/** Filled by $lib/appNavHistory once loaded. */
-	canBack = $state(false);
-	canForward = $state(false);
-	backLabel = $state('');
-	forwardLabel = $state('');
 	/** The page's parent, from its visible breadcrumb (Breadcrumb registers it). */
 	parent = $state.raw<Crumb | null>(null);
 	/** Shown as "Back to reading" until the reader returns or dismisses it. */
@@ -54,7 +49,7 @@ class AppNav {
 			window.matchMedia?.('(display-mode: standalone)').matches ||
 			(navigator as Navigator & { standalone?: boolean }).standalone === true;
 		if (this.enabled)
-			void import('./appNavHistory').then((m) => (this.#ledger = m.startLedger(this)));
+			void import('./appNavHistory.svelte').then((m) => (this.#ledger = m.startLedger()));
 	}
 
 	/** Before leaving a page: its name, for the Back button that returns to it. */

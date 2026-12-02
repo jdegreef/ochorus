@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { appNav } from '$lib/appNav.svelte';
+	import { ledger } from '$lib/appNavHistory.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { IS_APP, canShare, share } from '$lib/platform';
 	import { SITE_URL } from '$lib/config';
@@ -68,12 +69,12 @@
 			role="group"
 			aria-label={t('nav.pageMenu')}
 		>
-			{#if appNav.canForward}
+			{#if ledger.canForward}
 				<button class="account-item more-item" onclick={forward}>
 					<Icon name="chevron-right" size={18} />
 					<span class="grow">{t('nav.forward')}</span>
-					{#if appNav.forwardLabel}
-						<span class="hint"><bdi>{appNav.forwardLabel}</bdi></span>
+					{#if ledger.forwardLabel}
+						<span class="hint"><bdi>{ledger.forwardLabel}</bdi></span>
 					{/if}
 				</button>
 			{/if}

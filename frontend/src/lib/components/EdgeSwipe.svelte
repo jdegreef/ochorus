@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { appNav } from '$lib/appNav.svelte';
-	import { backTarget, goBack } from '$lib/appNavHistory';
+	import { backTarget, goBack, ledger } from '$lib/appNavHistory.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
 	import Icon from '$lib/components/Icon.svelte';
@@ -41,7 +41,7 @@
 		const t = e.touches[0];
 		const rtl = document.documentElement.dir === 'rtl';
 		const s = edgeSide(t.clientX, window.innerWidth, rtl);
-		if (!s || (s === 'forward' && !appNav.canForward)) return;
+		if (!s || (s === 'forward' && !ledger.canForward)) return;
 		if (inScroller(e.target as Element | null)) return;
 		side = s;
 		fromLeft = t.clientX <= EDGE;

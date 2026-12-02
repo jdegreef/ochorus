@@ -3,7 +3,6 @@
 	import { onMount, untrack } from 'svelte';
 	import { page } from '$app/stores';
 	import { afterNavigate, beforeNavigate, goto, onNavigate } from '$app/navigation';
-	import type { NavigationTarget } from '@sveltejs/kit';
 	import { flyCover, noteCoverTap } from '$lib/coverFlight';
 	import { turnChapter } from '$lib/chapterTurn';
 	import { midBook } from '$lib/midBook.svelte';
@@ -134,6 +133,11 @@
 	$effect(() => {
 		if (appNav.detour) readingReturn.load();
 	});
+	// What notices the detour: from the first reading surface on.
+	let detour: typeof import('$lib/readingDetour') | undefined;
+	$effect(() => {
+		if (inReader && !detour) void import('$lib/readingDetour').then((m) => (detour = m));
+	});
 	$effect(() => {
 		if (paletteUi.open) commandPalette.load();
 	});
@@ -222,7 +226,7 @@
 		appNav.leaving(
 			document.querySelector('main h1')?.textContent || document.title
 		);
-		noteDetour(from, to, type);
+		detour?.noteDetour(from, to, type, $page.data);
 		// The church widget's document may sit in any site's frame (render.yaml
 		// lets only [/<lang>]/embed/* be framed). A client-side hop out of it —
 		// an error page's link, say — would bring the full site, sign-in
@@ -372,30 +376,6 @@
 		void goto(target);
 	}
 
-	// "Back to reading" (idea #4): a chapter or sermon left by a link out of the
-	// text — a glossary word, an author, a verse page — is offered back until
-	// the reader returns to a reading surface or dismisses it. Not when the
-	// reader went Back, nor to the book's own page (its Continue already does
-	// this), nor chapter to chapter.
-	function noteDetour(from: NavigationTarget | null, to: NavigationTarget | null, type: string) {
-		if (type === 'popstate' || type === 'leave' || !from || !to) return;
-		// A link the reader just tapped, and not one of the reader's own
-		// controls (its bars and "⋯" menu are navs / menus): a plan-day
-		// redirect or a tap on Home is a departure, not a detour.
-		if (!lastTap || Date.now() - lastTap.at > 1500 || !lastTap.inText) return;
-		if (!isReaderRoute(from.route.id) || isReaderRoute(to.route.id)) return;
-		if (to.route.id === '/books/[slug]' && to.params?.slug === from.params?.slug) return;
-		const data = $page.data as { chapter?: { book_title?: string }; sermon?: { title?: string } };
-		const title = data.chapter?.book_title ?? data.sermon?.title;
-		if (title) appNav.detour = { href: from.url.pathname + from.url.search, title };
-	}
-	let lastTap: { at: number; inText: boolean } | null = null;
-	function noteTap(e: MouseEvent) {
-		const a = (e.target as Element | null)?.closest?.('a');
-		if (!a) return;
-		lastTap = { at: Date.now(), inText: !a.closest('nav, header, .account-menu, [role="menu"]') };
-	}
-
 	// Mobile nav drawer (collapsed behind a hamburger on small screens).
 	let navOpen = $state(false);
 	// The search shortcut hint (the palette answers both ⌘K and Ctrl+K):
@@ -487,12 +467,7 @@
 </svelte:head>
 
 <svelte:window onkeydown={onWindowKeydown} />
-<svelte:document
-	onclickcapture={(e) => {
-		noteCoverTap(e);
-		noteTap(e);
-	}}
-/>
+<svelte:document onclickcapture={noteCoverTap} />
 
 <div
 	class="app-root flex min-h-screen flex-col"

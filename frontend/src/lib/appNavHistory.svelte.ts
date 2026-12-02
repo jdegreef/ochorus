@@ -17,7 +17,7 @@ import type { appNav as AppNavStore } from './appNav.svelte';
 /**
  * The installed app's history ledger (the pure arithmetic is $lib/appNavCore),
  * loaded by $lib/appNav only in the app: never part of the website's bundle
- * in a browser tab. It answers appNav's canBack / backLabel / … fields.
+ * in a browser tab. Its answers are in `ledger`.
  */
 
 const KEY = 'ochorus:appnav';
@@ -25,6 +25,14 @@ const KEY = 'ochorus:appnav';
 const HISTORY_INDEX = 'sveltekit:history';
 
 type Nav = typeof AppNavStore;
+
+/** What the ledger says now: the Back button, the page menu and the swipe read it. */
+export const ledger = $state({
+	canBack: false,
+	canForward: false,
+	backLabel: '',
+	forwardLabel: ''
+});
 
 function historyIndex(): number {
 	const i = (history.state as Record<string, unknown> | null)?.[HISTORY_INDEX];
@@ -40,7 +48,7 @@ function readLedger(): Ledger {
 	}
 }
 
-export function startLedger(nav: Nav) {
+export function startLedger() {
 	let index = historyIndex();
 	// A fresh launch (one history entry) starts a new ledger even if this
 	// tab's storage kept the last one.
@@ -48,10 +56,10 @@ export function startLedger(nav: Nav) {
 
 	function save(next: Ledger) {
 		l = next;
-		nav.canBack = canBack(l, index);
-		nav.canForward = canForward(l, index);
-		nav.backLabel = backLabel(l, index);
-		nav.forwardLabel = forwardLabel(l, index);
+		ledger.canBack = canBack(l, index);
+		ledger.canForward = canForward(l, index);
+		ledger.backLabel = backLabel(l, index);
+		ledger.forwardLabel = forwardLabel(l, index);
 		try {
 			sessionStorage.setItem(KEY, JSON.stringify(l));
 		} catch {
@@ -97,7 +105,7 @@ export function backTarget(
 	nav: Nav,
 	home: { label: string; href: string; back: string }
 ): { label: string; href?: string } | null {
-	if (nav.canBack) return { label: nav.backLabel || home.back };
+	if (ledger.canBack) return { label: ledger.backLabel || home.back };
 	if (nav.parent) return { label: nav.parent.name, href: nav.parent.href };
 	if (page.route.id === '/') return null;
 	return { label: home.label, href: home.href };
