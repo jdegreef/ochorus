@@ -3,7 +3,7 @@
     "slug": "the-masters-indwelling",
     "language": "ja",
     "job_issue": 8110,
-    "pull_request": null,
+    "pull_request": 10309,
     "note": [
         "Scripture authority is the Open Word Bible (OWB), Japanese, Balanced edition (CC0), bundled as library/data/bible/owb-ja-b.json.gz and read offline (owb-ja). The English edition prints an ESV/KJV mix; every quotation was replaced with OWB wording, and the (KJV)/(ESV) tags were dropped. Citations keep the library's short book names and the English reference numbers as printed.",
         "A `mined` row is a quotation whose every piece (pieces joined by \"……\" allowed; the inner 「」 of a nested quotation written 『』) is a verbatim span of the cited OWB verse(s), checked mechanically against the bundle. `self_rendered` rows are quotations Murray recasts (person changed, paraphrase, his own gloss inside the quotation) and places where he argues from a KJV word OWB does not carry: the motto \"that God may be all in all\" (1 Cor 15:28; OWB すべてのものの中ですべてとなられるため is used in the ch13 epigraph only), \"limit the Holy One of Israel\" (Ps 78:41; OWB 傷つけた), \"the kingdom of God is within you\" (Luke 17:21; OWB あなたがたの間に), and \"My soul, wait thou only upon God\" in ch3 block 11 (Ps 62:5; OWB 神の前で静まりなさい).",
