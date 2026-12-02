@@ -1226,14 +1226,11 @@ CURATED_PLANS = [
     (
         "new-testament-gospels-woven",
         "The New Testament in a Year: the Gospels Woven Through",
-        "The whole New Testament in the Open Word Bible, one chapter a day: all "
-        "260 chapters, so five days a week fill a year and leave the weekend to "
-        "catch up. Rather than reading the four Gospels first, each one opens a "
-        "stretch of the year and the letters follow it: Matthew, then Acts to 2 "
-        "Corinthians; Mark, then Galatians to Colossians; Luke, then 1 "
-        "Thessalonians to Philemon; John, then Hebrews to Revelation. About "
-        "five minutes a day, and the life of Jesus is never more than a few "
-        "months away.",
+        "The whole New Testament in the Open Word Bible, one chapter a day, "
+        "five days a week: 260 chapters fill a year and leave the weekends to "
+        "catch up. Each Gospel opens a stretch of the year and the letters "
+        "follow it, so the life of Jesus is never more than a few months "
+        "away. About four minutes a day.",
         # first=2: an Open Word Bible edition's chapter 1 is its introduction.
         [chapters(slug, 2, n + 1) for slug, n in NEW_TESTAMENT_GOSPELS_WOVEN],
     ),
