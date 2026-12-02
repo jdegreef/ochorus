@@ -330,6 +330,7 @@
   "plans_about_min_per_day": "1日約%n%分",
   "plans_finish_if_start": "今日始めると%d%に完了",
   "plans_finish_reading_daily": "毎日読むと%d%に完了",
+  "plans_finish_on_date": "%d%に完了",
   "plans_coming_up": "この先の予定",
   "plans_view_list": "リスト",
   "plans_view_calendar": "カレンダー",

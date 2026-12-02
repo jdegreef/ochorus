@@ -5,6 +5,9 @@
 	import { planDayPath } from '$lib/editionHref';
 	import type { PlanDay, PlanDetail, PlanSummary } from '$lib/library-public';
 	import { planProgress } from '$lib/planProgress.svelte';
+	import { parseIsoDay, planEndDate } from '$lib/planSchedule';
+	import { togetherFromQuery } from '$lib/planTogether';
+	import { planTogether } from '$lib/planTogether.svelte';
 	import { contentLang, planMinutesPerDay, planTimeLeft, readingMinutes, readingTime } from '$lib/reading';
 	import { i18n } from '$lib/i18n.svelte';
 	import { ORIGINALS_SLUG, authorPath } from '$lib/originals';
@@ -68,13 +71,23 @@
 	const planBooks = $derived([
 		...new Map(groups.filter((g) => g.bookSlug).map((g) => [g.bookSlug, g.bookTitle]))
 	].map(([slug, title]) => ({ slug, title })));
+	/** The hero's deck: CoverStrip features the MIDDLE of three, so the first
+	 *  book of the plan goes there — the cover in front is the one Day 1 reads. */
+	const heroCovers = $derived(
+		plan.covers.length >= 3 ? [plan.covers[1], plan.covers[0], ...plan.covers.slice(2)] : plan.covers
+	);
+	/** Past a month, the total ("16 hr read") says less than the minutes a day
+	 *  the facts line gives, and reads as a warning: one time figure, not two. */
+	const showTotal = $derived(!!plan.total_words && plan.day_count <= 31);
 	const coverBySlug = $derived(new Map(plan.covers.map((c) => [c.slug, c])));
 	/** The writers to meet — not the house imprint (see the hero byline). */
 	const writers = $derived((plan.authors ?? []).filter((a) => a.slug !== ORIGINALS_SLUG));
 	/** "Daughters of the King: Three Months with God" set as a title over its
 	 *  subtitle, as a book's is (plans have no subtitle field of their own). */
 	const titleParts = $derived.by(() => {
-		const m = plan.title.match(/^(.+?)\s*[:：]\s+(.+)$/u);
+		// A full-width colon (Chinese, Japanese) takes no space after it; the
+		// Ethiopic preface colon is how an Amharic title sets off its subtitle.
+		const m = plan.title.match(/^(.+?)\s*(?::\s+|[：፦]\s*)(.+)$/u);
 		return m ? { main: m[1], sub: m[2] } : { main: plan.title, sub: '' };
 	});
 	const groupWords = (g: PlanGroup) => g.days.reduce((s, d) => s + (d.word_count || 0), 0);
@@ -172,8 +185,22 @@
 	// Built once per language, not on every progress change.
 	const dateFmt = $derived({
 		monthDay: new Intl.DateTimeFormat(getLang(), { month: 'long', day: 'numeric' }),
+		monthDayYear: new Intl.DateTimeFormat(getLang(), { month: 'long', day: 'numeric', year: 'numeric' }),
 		weekday: new Intl.DateTimeFormat(getLang(), { weekday: 'short' }),
 		day: new Intl.DateTimeFormat(getLang(), { day: 'numeric' })
+	});
+	/** A "read together" group, by its link or joined on this device: its dates
+	 *  are the plan's dates here (the banner and the calendar already say so). */
+	let mounted = $state(false);
+	onMount(() => (mounted = true));
+	const group = $derived(
+		mounted ? (togetherFromQuery(page.url.searchParams) ?? planTogether.get(plan.slug)) : null
+	);
+	/** The group's last reading day; a year is named once it isn't this one. */
+	const groupEnd = $derived.by(() => {
+		if (!group || !today) return '';
+		const end = planEndDate(plan.day_count, parseIsoDay(group.start)!, group.rule);
+		return (end.getFullYear() === today.getFullYear() ? dateFmt.monthDay : dateFmt.monthDayYear).format(end);
 	});
 	const finishDate = $derived(today ? dateFmt.monthDay.format(dayFrom(daysLeft - 1)) : '');
 	/** One read count for a run of days — a book section, a week, a rail segment. */
@@ -189,9 +216,12 @@
 			// "1 book" says nothing the cover beside it doesn't.
 			planBooks.length > 1 ? i18n.count(planBooks.length, 'common.bookOne', 'common.bookMany') : '',
 			perDay ? t('plans.aboutMinPerDay').replace('%n%', String(perDay)) : '',
-			next !== null && finishDate
-				? t(started ? 'plans.finishReadingDaily' : 'plans.finishIfStart').replace('%d%', () => finishDate)
-				: ''
+			// A group reads on its own dates, whatever day this reader opens the page.
+			groupEnd
+				? t('plans.finishOnDate').replace('%d%', () => groupEnd)
+				: next !== null && finishDate
+					? t(started ? 'plans.finishReadingDaily' : 'plans.finishIfStart').replace('%d%', () => finishDate)
+					: ''
 		]
 			.filter(Boolean)
 			.join(' · ')
@@ -341,7 +371,7 @@
 		{#if plan.covers.length}
 			{@const solo = plan.covers.length === 1}
 			<div class="plan-hero-art" class:solo>
-				<CoverStrip covers={plan.covers} size={solo ? 'one' : 'fan'} priority />
+				<CoverStrip covers={heroCovers} size={solo ? 'one' : 'fan'} priority />
 			</div>
 		{/if}
 		<div class="plan-hero-head min-w-0">
@@ -349,7 +379,7 @@
 				<!-- The separator as an expression: a literal space at an {#if}
 				     boundary is compiler-trimmed ("Reading plan· 3 hr"). The day
 				     count leads the facts line below, so it isn't said twice. -->
-				{t('search.typePlan')}{#if plan.total_words}{' · '}{readingTime(plan.total_words)}{/if}
+				{t('search.typePlan')}{#if showTotal}{' · '}{readingTime(plan.total_words)}{/if}
 			</p>
 			<!-- The whole title stays the h1's text; its subtitle is drawn as the
 			     book page draws one. -->
@@ -590,7 +620,8 @@
 											{#if started && read}
 												{t('plans.readOf').replace('%n%', String(read)).replace('%m%', String(g.days.length))}
 											{:else}
-												{i18n.unit('plans.days', g.days.length)} · {readingTime(groupWords(g))}
+												<!-- A one-day book: the eyebrow's "Day 183" has said it ("1 days"). -->
+												{#if g.days.length > 1}{i18n.unit('plans.days', g.days.length)}{' · '}{/if}{readingTime(groupWords(g))}
 											{/if}
 										</span>
 									</span>

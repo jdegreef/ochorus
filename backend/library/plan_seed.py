@@ -1225,7 +1225,7 @@ CURATED_PLANS = [
     ),
     (
         "new-testament-gospels-woven",
-        "The New Testament in a Year, the Gospels Woven Through",
+        "The New Testament in a Year: the Gospels Woven Through",
         "The whole New Testament in the Open Word Bible, one chapter a day: all "
         "260 chapters, so five days a week fill a year and leave the weekend to "
         "catch up. Rather than reading the four Gospels first, each one opens a "

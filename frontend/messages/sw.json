@@ -330,6 +330,7 @@
   "plans_about_min_per_day": "takriban dakika %n% kwa siku",
   "plans_finish_if_start": "utamaliza tarehe %d% ukianza leo",
   "plans_finish_reading_daily": "utamaliza tarehe %d% ukisoma kila siku",
+  "plans_finish_on_date": "utamaliza tarehe %d%",
   "plans_coming_up": "Zinazofuata",
   "plans_view_list": "Orodha",
   "plans_view_calendar": "Kalenda",

@@ -48,6 +48,12 @@ export function schedulePlan<T>(items: T[], start: Date, rule: ReadingDays): { i
 	return out;
 }
 
+/** The date a plan of `dayCount` readings ends on, from `start` on `rule`. */
+export function planEndDate(dayCount: number, start: Date, rule: ReadingDays): Date {
+	const days = schedulePlan(Array.from({ length: Math.max(1, dayCount) }), start, rule);
+	return days[days.length - 1].date;
+}
+
 /**
  * The first day of the week where the browser can't say (no Intl week info:
  * Firefox, older WebKit), for the site's own languages — what Intl gives

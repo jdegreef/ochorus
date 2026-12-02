@@ -7,7 +7,7 @@
 	import { auth } from '$lib/auth.svelte';
 	import { localizeHref } from '$lib/href';
 	import { loginHref } from '$lib/loginHref';
-	import { countedDay, groupDateFormat, groupStatus, togetherFromQuery } from '$lib/planTogether';
+	import { countedDay, featuredGroup, groupDateFormat, groupStatus, togetherFromQuery } from '$lib/planTogether';
 	import { planTogether } from '$lib/planTogether.svelte';
 	import { getGroup, joinGroup, leaveGroup, type GroupTotals } from '$lib/readingGroups';
 
@@ -40,8 +40,10 @@
 
 	const joined = $derived(planTogether.get(slug));
 	/** The link's group wins over a joined one: following a new link is how a
-	 *  reader moves to another group. */
-	const group = $derived(fromLink ?? joined);
+	 *  reader moves to another group.
+	 *  A plan with an announced group (featuredGroup) offers it to everyone
+	 *  else, so the plain address says what the printed one does. */
+	const group = $derived(fromLink ?? joined ?? (mounted && today ? featuredGroup(slug, today) : null));
 	const isJoined = $derived(
 		!!group && !!joined && joined.start === group.start && joined.rule === group.rule && joined.group === group.group
 	);
