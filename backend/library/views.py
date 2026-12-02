@@ -2846,10 +2846,45 @@ class ScripturePagesView(APIView):
     Not a reader-facing endpoint.
     """
 
+    #: Most-cited verse pages per book the /scripture/ hub lists — the
+    #: reader's ``scriptureIndex.TOP_VERSES_PER_BOOK``.
+    HUB_VERSES_PER_BOOK = 5
+
     def get(self, request):
         from .scripture_graph import current_pages
 
-        return Response(current_pages())
+        pages = current_pages()
+        if request.query_params.get("hub"):
+            return Response(self._hub(pages))
+        return Response(pages)
+
+    @classmethod
+    def _hub(cls, pages: list[dict]) -> dict:
+        """What the /scripture/ hub draws, and nothing else.
+
+        The hub is prerendered, and the whole page list rode inside its HTML as
+        the load's inlined response: 5,469 entries, 866 KB of a 1.1 MB page
+        (site review, 2 Dec 2026). It shows every chapter page but only each
+        book's few most-cited verses, plus how many verse pages there are; so
+        that is what this sends, without the sitemap's ``updated_at``. Ordered
+        as the reader orders them, so the cut keeps the verses it would show.
+        """
+        keep = ("book", "book_title", "book_order", "chapter", "verse", "citing_count")
+        chapters, verses = [], {}
+        for p in pages:
+            row = {k: p[k] for k in keep}
+            if p["verse"] is None:
+                chapters.append(row)
+            else:
+                verses.setdefault(p["book"], []).append(row)
+        top = []
+        for rows in verses.values():
+            rows.sort(key=lambda r: (-r["citing_count"], r["chapter"], r["verse"]))
+            top += rows[: cls.HUB_VERSES_PER_BOOK]
+        return {
+            "pages": chapters + top,
+            "verse_count": sum(len(rows) for rows in verses.values()),
+        }
 
 
 class BibleLinksView(APIView):
