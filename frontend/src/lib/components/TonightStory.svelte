@@ -56,7 +56,7 @@
 			class="size-20 shrink-0 sm:size-24"
 			initialsClass="text-h3"
 		/>
-		<div class="min-w-0 flex-1">
+		<div class="body">
 			<h2 id="tonight-heading" class="eyebrow label">{t('audience.tonightStory')}</h2>
 			<p class="name font-display" dir="auto">{p.name}</p>
 			<p class="hook" dir="auto">{p.hook}</p>
@@ -100,6 +100,13 @@
 		box-shadow: 0 0 40px rgb(243 226 169 / 0.35);
 		opacity: 0.85;
 	}
+	/* The words take a line of their own on a phone. With a bare flex-1 (basis
+	   0) the row never wraps, so the portrait and the button squeezed the
+	   title into a one-word column. */
+	.body {
+		flex: 1 1 100%;
+		min-width: 0;
+	}
 	.label {
 		color: #f3e2a9;
 	}
@@ -139,8 +146,17 @@
 	}
 	@media (min-width: 640px) {
 		.tonight {
-			flex-wrap: nowrap;
 			padding: 1.5rem 2rem;
+		}
+	}
+	/* Side by side only once the row has room for a readable measure beside
+	   the portrait and the button. */
+	@media (min-width: 900px) {
+		.tonight {
+			flex-wrap: nowrap;
+		}
+		.body {
+			flex-basis: 0;
 		}
 	}
 </style>
