@@ -28114,6 +28114,37 @@
 				457
 			]
 		},
+		"ja/men-who-moved-heaven": {
+			"ground": "2b535435dd494a62591b1da7c691c54a3c920ba3afd16da7ed9d392bd260e240",
+			"style": "originals",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "661a123b1319e4745a2ea69c3b747efcedd22843f084825f04efd5d7e55f8798",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[239, 299, 361, 375],
+					[86, 382, 514, 458]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				296,
+				499
+			]
+		},
 		"ja/ministry-of-intercession": {
 			"ground": "b295fec27dbd2dd8b3b3d7866dccd0b17861ea46c04c8dadd126e65babae51ab",
 			"style": "devotional",
