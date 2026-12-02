@@ -688,6 +688,7 @@
   "book_last_opened": "마지막으로 연 곳: %n%장",
   "book_back_to_furthest": "가장 멀리 읽은 %n%장으로 돌아가기",
   "book_begin_reading": "읽기 시작",
+  "book_front_matter_first": "또는 「%t%」부터 읽기",
   "book_continue_ch": "계속 읽기 · 장",
   "book_download_pdf": "PDF 다운로드",
   "book_chapters_many": "장",

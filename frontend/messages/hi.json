@@ -688,6 +688,7 @@
   "book_last_opened": "पिछली बार खोला: अध्याय %n%",
   "book_back_to_furthest": "अध्याय %n% पर लौटें, जहाँ तक आपने पढ़ा",
   "book_begin_reading": "पढ़ना शुरू करें",
+  "book_front_matter_first": "या इससे शुरू करें: %t%",
   "book_continue_ch": "जारी रखें · अध्याय",
   "book_download_pdf": "PDF डाउनलोड करें",
   "book_chapters_many": "अध्याय",

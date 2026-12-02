@@ -688,6 +688,7 @@
   "book_last_opened": "最後に開いた箇所：第%n%章",
   "book_back_to_furthest": "最も先まで読んだ第%n%章に戻る",
   "book_begin_reading": "読み始める",
+  "book_front_matter_first": "または「%t%」から読む",
   "book_continue_ch": "続きを読む · 章",
   "book_download_pdf": "PDF をダウンロード",
   "book_chapters_many": "章",

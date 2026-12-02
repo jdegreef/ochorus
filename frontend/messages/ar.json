@@ -688,6 +688,7 @@
   "book_last_opened": "آخر ما فتحته: الفصل %n%",
   "book_back_to_furthest": "العودة إلى الفصل %n%، أبعد ما قرأت",
   "book_begin_reading": "ابدأ القراءة",
+  "book_front_matter_first": "أو ابدأ بـ: %t%",
   "book_continue_ch": "متابعة · فصل",
   "book_download_pdf": "تنزيل PDF",
   "book_chapters_many": "فصول",

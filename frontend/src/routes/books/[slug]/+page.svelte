@@ -84,6 +84,7 @@
 	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
 	import BookDownloadMenu from '$lib/components/BookDownloadMenu.svelte';
 	import { distinctTitle, downloadFormats, titleWithFormats } from '$lib/bookSeo';
+	import { storyStart } from '$lib/frontMatter';
 	import ProgressBar from '$lib/components/ProgressBar.svelte';
 	import { auth } from '$lib/auth.svelte';
 	import { adminWorkHref } from '$lib/adminLinks';
@@ -184,7 +185,17 @@
 	// A book of the Bible offers to be listened to straight through, where this
 	// browser can read aloud at all (`listen.offered`: always in the prerender).
 	const listenWhole = $derived(listenBookFor(book) && listen.offered);
-	const readOrder = $derived(resuming && resumeHere != null ? resumeHere : firstOrder);
+	/** Where a first read opens: past a leading preface / dedication / apology
+	 *  (`$lib/frontMatter`), which is offered beside the button instead. Null
+	 *  when the book opens on the work itself. */
+	const storyOrder = $derived(storyStart(book.chapters, book.language));
+	const readOrder = $derived(
+		resuming && resumeHere != null
+			? resumeHere
+			: finishedAt == null && storyOrder != null
+				? storyOrder
+				: firstOrder
+	);
 	/** A first-time reader (and the prerender): nothing to resume or re-read. */
 	const fresh = $derived(finishedAt == null && !resuming);
 	const readLabel = $derived(
@@ -953,6 +964,11 @@
 										: ''}</span
 								>{/if}</a
 						>
+						{#if fresh && storyOrder != null}
+							<a href={readHref(firstOrder)} class="text-small text-muted underline hover:text-text" dir="auto"
+								>{t('book.frontMatterFirst').replace('%t%', book.chapters[0].title)}</a
+							>
+						{/if}
 						{#if !book.daily}{@render reassurance()}{/if}
 						{#if listenWhole}
 							<!-- A book of the Bible, listened to straight through: its first
@@ -1967,6 +1983,8 @@
 	   doesn't compete with the read button. */
 	.about-meta a,
 	.also-in-link {
+		/* Inline padding grows the hit area to 24px (WCAG 2.2) without moving the line. */
+		padding-block: 0.25rem;
 		color: var(--text);
 		text-decoration: underline;
 		text-decoration-color: var(--border-strong);

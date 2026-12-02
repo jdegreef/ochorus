@@ -688,6 +688,7 @@
   "book_last_opened": "Abierto por última vez: capítulo %n%",
   "book_back_to_furthest": "Volver al capítulo %n%, hasta donde has leído",
   "book_begin_reading": "Comenzar a leer",
+  "book_front_matter_first": "O empieza por: %t%",
   "book_continue_ch": "Continuar · cap.",
   "book_download_pdf": "Descargar PDF",
   "book_chapters_many": "capítulos",

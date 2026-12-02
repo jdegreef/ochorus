@@ -18,6 +18,7 @@
 	import { localizeHref as localeHome, getTextDirection, type locales } from '$lib/paraglide/runtime';
 	import { onMount } from 'svelte';
 	import { LISTEN_ENABLED } from '$lib/listenFlag';
+	import { series_card_languages } from '$lib/paraglide/messages.js';
 
 	/**
 	 * The logged-out home's hero (HomeMarketing): what the reader gets, said
@@ -49,7 +50,9 @@
 	// real GET to /search (works with no JS); with JS we intercept and navigate
 	// client-side so it stays in the SPA.
 	let query = $state('');
-	// The reader's own language and a "+N" pill; the rest open on tap. Thirteen
+	// The reader's own language and an "In N languages" pill (a bare "+13"
+	// didn't say languages to the visitor who needs it most — site review,
+	// 2 Dec 2026); the rest open on tap. Thirteen
 	// pills took four rows on a phone and pushed the library button and the
 	// Today card out of the first screen; on a wide screen their three rows were
 	// the heaviest thing in the hero, outweighing the search and the one button
@@ -204,9 +207,9 @@
 						<button
 							type="button"
 							class="lang-pill lang-more"
-							aria-label={t('nav.language')}
 							aria-expanded="false"
-							onclick={() => (allLanguages = true)}>+{(languages.length - 1).toLocaleString(lang.current)}</button
+							onclick={() => (allLanguages = true)}
+							><Icon name="globe" size={16} />{series_card_languages({ count: languages.length })}</button
 						>
 					{/if}
 				</nav>
@@ -389,6 +392,9 @@
 		.lang-pill {
 			min-height: 2.75rem;
 		}
+	}
+	.lang-more {
+		gap: 0.35rem;
 	}
 	.lang-pill[aria-current='true'] {
 		order: -1;
