@@ -73,6 +73,55 @@ const copy: NewFaithCopy = {
 		tomorrow: ['Tomorrow', 'Come back for Day 2. One short reading is enough.'],
 		sunday: ['Sunday', 'Go to church. Ask the person who sent you where they go.']
 	},
+	hardDay: {
+		button: 'Having a hard day?',
+		heading: 'What’s going on?',
+		chips: {
+			again: 'I’ve messed up again',
+			doubt: 'I have doubts',
+			nothing: 'I don’t feel anything',
+			far: 'God feels far away'
+		},
+		readNext: 'Read next',
+		close: 'Close'
+	},
+	newLife: {
+		ask: 'When did you believe?',
+		askNote:
+			'If you know the day, add it, and we’ll count the days with you. It stays on this phone.',
+		dateLabel: 'The day you believed',
+		set: 'Save the day',
+		change: 'Change the date',
+		clear: 'Remove the date',
+		day: 'Day %n% of your new life',
+		dayShort: 'Day %n%',
+		since: 'You believed on %d%.',
+		trackLabel: 'Milestones',
+		milestones: {
+			week: 'One week with Jesus',
+			month: 'One month with Jesus',
+			hundred: 'A hundred days with Jesus',
+			year: 'One year with Jesus'
+		},
+		milestoneBody: 'You have read, prayed and kept going. That is how every Christian grows.',
+		save: 'Save the card',
+		send: 'Send to %name%',
+		sendMessage: 'Today is Day %n% of my new life with Jesus. Thank you for sending me that page.',
+		later: 'Not now'
+	},
+	sender: {
+		heading: 'Add your name and a note',
+		body: 'They’ll see your words at the top of the page when they open your link.',
+		name: 'Your name',
+		note: 'A short note (optional)',
+		linkLabel: 'Your link',
+		copy: 'Copy my link',
+		copied: 'Link copied',
+		banner: '%name% sent you this page'
+	},
+	baptism:
+		'Ask your church about being baptised. It is how Christians have always said, in front of others, that they belong to Jesus.',
+	teens: 'Are you a teenager? There’s a plan written for you.',
 	startPlan: 'Start Day 1 tonight',
 	planMeta: 'New to the Faith: one short reading a day for %n% days.',
 	firstBookEyebrow: 'Your first book',
@@ -177,6 +226,7 @@ const copy: NewFaithCopy = {
 		heading: 'Ten verses to hold on to',
 		note: 'On a day you feel far from God, read these. They say what is true of you now, whatever you feel.',
 		version: 'OWB',
+		today: 'Today’s verse',
 		keep: {
 			heading: 'Keep them with you',
 			note: 'Save any verse as your phone’s lock screen, and change it each week as you learn them. Or print all ten as cards for your wallet.',

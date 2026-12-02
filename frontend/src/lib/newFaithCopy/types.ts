@@ -74,6 +74,52 @@ export interface NewFaithCopy {
 	/** The page's close: three small columns, each [when, what]. */
 	closeSteps: { tonight: [string, string]; tomorrow: [string, string]; sunday: [string, string] };
 
+	/** "Having a hard day?" ($lib/components/HardDay): the button, the
+	 *  question, its four answers, and the dialog's chrome. */
+	hardDay: {
+		button: string;
+		heading: string;
+		chips: { again: string; doubt: string; nothing: string; far: string };
+		readNext: string;
+		close: string;
+	};
+	/** "Day %n% of your new life" ($lib/newFaithLife). `since` holds `%d%`,
+	 *  the date; `send` and `sendMessage` hold `%name%` and `%n%`. */
+	newLife: {
+		ask: string;
+		askNote: string;
+		dateLabel: string;
+		set: string;
+		change: string;
+		clear: string;
+		day: string;
+		dayShort: string;
+		since: string;
+		trackLabel: string;
+		milestones: { week: string; month: string; hundred: string; year: string };
+		milestoneBody: string;
+		save: string;
+		send: string;
+		sendMessage: string;
+		later: string;
+	};
+	/** The sender's own link: name and note ($lib/components/SenderLink),
+	 *  and the greeting it opens with (`banner`, `%name%`). */
+	sender: {
+		heading: string;
+		body: string;
+		name: string;
+		note: string;
+		linkLabel: string;
+		copy: string;
+		copied: string;
+		banner: string;
+	};
+	/** The church band's line about baptism, over the article's link. */
+	baptism: string;
+	/** "Are you a teenager?", over the teens' plan. */
+	teens: string;
+
 	/** The plan button. */
 	startPlan: string;
 	/** Under it: `%n%` is the plan's number of days. */
@@ -163,6 +209,8 @@ export interface NewFaithCopy {
 		heading: string;
 		note: string;
 		version: string;
+		/** Over the day's verse, once the plan has begun ("Today's verse"). */
+		today?: string;
 		/** Keeping them: each as a lock screen (on one of the four `grounds`,
 		 *  $lib/newFaithKeepsakes), all ten as printed wallet cards. */
 		keep?: {

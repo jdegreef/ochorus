@@ -19,8 +19,11 @@ import {
 	loadCopy,
 	newFaithData,
 	pick,
+	HARD_DAY_VERSES,
+	hardDayGroup,
 	shareMessage,
-	tonightState
+	tonightState,
+	verseForDay
 } from './newFaith';
 import { NEW_BELIEVER_PATH } from './articleIndex';
 import { TRUTHS } from './newFaithVerses';
@@ -241,5 +244,27 @@ describe('tonightState', () => {
 		expect(tonightState(plan, true, [])).toEqual({ kind: 'back', day: 1 });
 		expect(tonightState(plan, true, [1, 3])).toEqual({ kind: 'back', day: 2 });
 		expect(tonightState(plan, true, [3, 1, 2])).toEqual({ kind: 'done' });
+	});
+});
+
+describe('the hard-day answers', () => {
+	it('each quote one of the ten verses', async () => {
+		const { HOLD_VERSES } = await import('./newFaithVerses');
+		for (const ref of Object.values(HARD_DAY_VERSES))
+			expect(
+				HOLD_VERSES.some((v) => v.reference === ref),
+				ref
+			).toBe(true);
+		expect(hardDayGroup('again')).toBe('again');
+		expect(hardDayGroup('far')).toBe('doubt');
+	});
+});
+
+describe('verseForDay', () => {
+	it('takes the ten in turn', () => {
+		const ten = [...'abcdefghij'];
+		expect(verseForDay(ten, 1)).toBe('a');
+		expect(verseForDay(ten, 10)).toBe('j');
+		expect(verseForDay(ten, 11)).toBe('a');
 	});
 });
