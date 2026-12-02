@@ -12,6 +12,118 @@ const copy: NewFaithCopy = {
 		'Vậy hãy bắt đầu từ điều nhỏ. Tối nay đọc một bài đọc ngắn, cầu nguyện bằng lời của chính bạn, rồi ngày mai quay lại. Chúng ta sẽ cùng đi qua vài tuần tới, từng bước một.'
 	],
 	free: 'Mọi thứ ở đây đều miễn phí, trên bất kỳ điện thoại nào. Bạn không cần tài khoản.',
+	chapters: {
+		label: 'Trên trang này',
+		tonight: 'Tối nay',
+		week: 'Tuần này',
+		month: 'Tháng này',
+		life: 'Suốt đời'
+	},
+	tonight: {
+		eyebrow: 'Tối nay',
+		minutes: 'Khoảng %m% phút',
+		day: 'Ngày 1: %t%',
+		items: [
+			'Đọc Ngày 1 của kế hoạch',
+			'Cầu nguyện bằng lời của bạn',
+			'Ngày mai quay lại cho Ngày 2'
+		]
+	},
+	welcomeBack: {
+		title: 'Chào mừng bạn trở lại. Ngày %n% đã sẵn sàng.',
+		body: 'Tiếp tục từ chỗ bạn dừng lại. Hôm nay chỉ cần một bài đọc ngắn.',
+		button: 'Tiếp tục với Ngày %n%',
+		bar: 'Ngày %n% · Tiếp tục',
+		doneTitle: 'Bạn đã hoàn thành kế hoạch. Thật tuyệt.',
+		doneButton: 'Chọn bài đọc tiếp theo'
+	},
+	truths: {
+		heading: 'Ba điều nay đã là sự thật về bạn',
+		note: 'Dù tối nay bạn cảm thấy thế nào, Đức Chúa Trời phán điều này về bạn.',
+		items: [
+			['Bạn đã được tha thứ.', '1 Giăng 1:9'],
+			['Bạn là con của Đức Chúa Trời.', 'Giăng 1:12'],
+			['Bạn được hòa thuận với Đức Chúa Trời.', 'Rô-ma 5:1']
+		]
+	},
+	feelings: {
+		heading: 'Cảm xúc nào cũng là bình thường',
+		body: 'Có thể bạn thấy vui mừng, hoặc nhẹ nhõm, hoặc chẳng thấy gì nhiều. Tất cả đều bình thường. Đức tin của bạn đứng trên những gì Đức Chúa Trời đã làm, không phải trên cảm xúc của bạn tối nay.'
+	},
+	notYet: {
+		heading: 'Những điều chưa cần lo',
+		items: [
+			'Hiểu mọi phần trong Kinh Thánh',
+			'Biết cách cầu nguyện “đúng”',
+			'Sửa cả cuộc đời mình trong tuần này',
+			'Có câu trả lời cho mọi người hỏi'
+		]
+	},
+	questionTabs: {
+		label: 'Câu hỏi',
+		order: 'Theo thứ tự',
+		struggling: 'Khi thấy khó',
+		quick: 'Trả lời ngắn'
+	},
+	wordsAll: 'Xem cả mười từ',
+	closeSteps: {
+		tonight: ['Tối nay', 'Đọc Ngày 1 và cầu nguyện bằng lời của bạn.'],
+		tomorrow: ['Ngày mai', 'Quay lại cho Ngày 2. Một bài đọc ngắn là đủ.'],
+		sunday: [
+			'Chủ nhật',
+			'Hãy đến nhà thờ. Hỏi người đã gửi trang này cho bạn xem họ đi nhà thờ nào.'
+		]
+	},
+	hardDay: {
+		button: 'Một ngày khó khăn?',
+		heading: 'Có chuyện gì vậy?',
+		chips: {
+			again: 'Tôi lại vấp ngã',
+			doubt: 'Tôi có những nghi ngờ',
+			nothing: 'Tôi chẳng cảm thấy gì',
+			far: 'Đức Chúa Trời dường như ở xa'
+		},
+		readNext: 'Đọc tiếp',
+		close: 'Đóng'
+	},
+	newLife: {
+		ask: 'Bạn tin Chúa khi nào?',
+		askNote:
+			'Nếu bạn biết ngày đó, hãy thêm vào, chúng tôi sẽ cùng bạn đếm ngày. Nó chỉ lưu trên điện thoại này.',
+		dateLabel: 'Ngày bạn tin Chúa',
+		set: 'Lưu ngày',
+		change: 'Đổi ngày',
+		clear: 'Xóa ngày',
+		day: 'Ngày %n% trong đời sống mới của bạn',
+		dayShort: 'Ngày %n%',
+		since: 'Bạn tin Chúa vào %d%.',
+		trackLabel: 'Cột mốc',
+		milestones: {
+			week: 'Một tuần với Chúa Giê-xu',
+			month: 'Một tháng với Chúa Giê-xu',
+			hundred: 'Một trăm ngày với Chúa Giê-xu',
+			year: 'Một năm với Chúa Giê-xu'
+		},
+		milestoneBody: 'Bạn đã đọc, cầu nguyện và bước tiếp. Mọi Cơ Đốc nhân đều lớn lên như thế.',
+		save: 'Lưu tấm thẻ',
+		send: 'Gửi cho %name%',
+		sendMessage:
+			'Hôm nay là ngày %n% trong đời sống mới của tôi với Chúa Giê-xu. Cảm ơn bạn đã gửi cho tôi trang ấy.',
+		later: 'Để sau'
+	},
+	sender: {
+		heading: 'Thêm tên bạn và một lời nhắn',
+		body: 'Khi mở liên kết của bạn, họ sẽ thấy lời bạn ở đầu trang.',
+		name: 'Tên bạn',
+		note: 'Lời nhắn ngắn (không bắt buộc)',
+		linkLabel: 'Liên kết của bạn',
+		copy: 'Sao chép liên kết',
+		copied: 'Đã sao chép',
+		banner: '%name% đã gửi trang này cho bạn'
+	},
+	baptism:
+		'Hãy hỏi hội thánh của bạn về phép báp-têm. Đó là cách Cơ Đốc nhân luôn tuyên bố trước người khác rằng mình thuộc về Chúa Giê-xu.',
+	teens: 'Bạn là thiếu niên? Có một kế hoạch được viết cho bạn.',
 	startPlan: 'Bắt đầu Ngày 1 tối nay',
 	planMeta: 'Mới tin Chúa: mỗi ngày một bài đọc ngắn trong %n% ngày.',
 	firstBookEyebrow: 'Quyển sách đầu tiên của bạn',
@@ -60,6 +172,8 @@ const copy: NewFaithCopy = {
 		allDone: 'Đã xong hết. Hãy tiếp tục mỗi ngày một bài đọc ngắn.',
 		mark: 'Đánh dấu đã xong',
 		unmark: 'Bỏ đánh dấu',
+		next: 'Tiếp theo',
+		print: 'In một thẻ đánh dấu sách',
 		items: {
 			plan: ['Đọc Ngày 1 của kế hoạch', 'Một bài đọc ngắn để bắt đầu'],
 			book: ['Mở Chương 1 của quyển sách đầu tiên', 'Mục này tự đánh dấu khi bạn bắt đầu đọc'],

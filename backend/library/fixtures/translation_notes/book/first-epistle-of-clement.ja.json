@@ -1,0 +1,562 @@
+{
+ "kind": "book",
+ "slug": "first-epistle-of-clement",
+ "language": "ja",
+ "job_issue": 8132,
+ "pull_request": 10311,
+ "note": [
+  "Scripture authority is the Open Word Bible (OWB), Balanced edition, Japanese (bundled owb-ja). Clement quotes the Septuagint freely and without citations; where his wording says what the OWB verse says, OWB stands verbatim (mined). Where he follows a Septuagint reading, a composite, a paraphrase or an unknown source, the Japanese renders the English as it stands (self_rendered).",
+  "Every mined row was re-measured against the finished text: the OWB passage, or an exact run of at least 25 characters / 60% of it, is a substring of that chapter's body (quote marks aside). Anything shorter is self_rendered, whatever the translator believed."
+ ],
+ "references": [
+  {
+   "reference": "Titus 3:1",
+   "status": "self_rendered",
+   "chapter_order": 2,
+   "block_index": 2
+  },
+  {
+   "reference": "Deuteronomy 32:15",
+   "status": "self_rendered",
+   "chapter_order": 3,
+   "block_index": 3
+  },
+  {
+   "reference": "Genesis 4:3-8",
+   "status": "self_rendered",
+   "chapter_order": 4,
+   "block_index": 4
+  },
+  {
+   "reference": "Exodus 2:14",
+   "status": "self_rendered",
+   "chapter_order": 4,
+   "block_index": 4
+  },
+  {
+   "reference": "Genesis 2:23",
+   "status": "self_rendered",
+   "chapter_order": 6,
+   "block_index": 6
+  },
+  {
+   "reference": "Ezekiel 33:11",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "block_index": 8
+  },
+  {
+   "reference": "Ezekiel 18:30",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "block_index": 8
+  },
+  {
+   "reference": "Isaiah 1:16-20",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "block_index": 8
+  },
+  {
+   "reference": "Genesis 12:1-3",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "block_index": 10
+  },
+  {
+   "reference": "Genesis 13:14-16",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Genesis 15:5-6",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Joshua 2:3",
+   "status": "self_rendered",
+   "chapter_order": 12,
+   "block_index": 12
+  },
+  {
+   "reference": "Joshua 2:4-5",
+   "status": "self_rendered",
+   "chapter_order": 12,
+   "block_index": 12
+  },
+  {
+   "reference": "Joshua 2:9-13",
+   "status": "self_rendered",
+   "chapter_order": 12,
+   "block_index": 12
+  },
+  {
+   "reference": "Joshua 2:14-19",
+   "status": "self_rendered",
+   "chapter_order": 12,
+   "block_index": 12
+  },
+  {
+   "reference": "Jeremiah 9:23-24",
+   "status": "self_rendered",
+   "chapter_order": 13,
+   "block_index": 13
+  },
+  {
+   "reference": "Luke 6:36-38",
+   "status": "self_rendered",
+   "chapter_order": 13,
+   "block_index": 13
+  },
+  {
+   "reference": "Isaiah 66:2",
+   "status": "self_rendered",
+   "chapter_order": 13,
+   "block_index": 13
+  },
+  {
+   "reference": "Proverbs 2:21-22",
+   "status": "self_rendered",
+   "chapter_order": 14,
+   "block_index": 14
+  },
+  {
+   "reference": "Psalm 37:35-37",
+   "status": "self_rendered",
+   "chapter_order": 14,
+   "block_index": 14
+  },
+  {
+   "reference": "Mark 7:6",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Psalm 62:4",
+   "status": "self_rendered",
+   "chapter_order": 15,
+   "block_index": 15
+  },
+  {
+   "reference": "Psalm 78:36-37",
+   "status": "self_rendered",
+   "chapter_order": 15,
+   "block_index": 15
+  },
+  {
+   "reference": "Psalm 31:18",
+   "status": "self_rendered",
+   "chapter_order": 15,
+   "block_index": 15
+  },
+  {
+   "reference": "Psalm 12:3-5",
+   "status": "self_rendered",
+   "chapter_order": 15,
+   "block_index": 15
+  },
+  {
+   "reference": "Isaiah 53:1-12",
+   "status": "self_rendered",
+   "chapter_order": 16,
+   "block_index": 16
+  },
+  {
+   "reference": "Psalm 22:6-8",
+   "status": "self_rendered",
+   "chapter_order": 16,
+   "block_index": 16
+  },
+  {
+   "reference": "Genesis 18:27",
+   "status": "self_rendered",
+   "chapter_order": 17,
+   "block_index": 17
+  },
+  {
+   "reference": "Job 1:1",
+   "status": "self_rendered",
+   "chapter_order": 17,
+   "block_index": 17
+  },
+  {
+   "reference": "Job 14:4-5",
+   "status": "self_rendered",
+   "chapter_order": 17,
+   "block_index": 17
+  },
+  {
+   "reference": "Exodus 3:11",
+   "status": "self_rendered",
+   "chapter_order": 17,
+   "block_index": 17
+  },
+  {
+   "reference": "Exodus 4:10",
+   "status": "self_rendered",
+   "chapter_order": 17,
+   "block_index": 17
+  },
+  {
+   "reference": "James 4:14",
+   "status": "self_rendered",
+   "chapter_order": 17,
+   "block_index": 17
+  },
+  {
+   "reference": "Psalm 89:20",
+   "status": "self_rendered",
+   "chapter_order": 18,
+   "block_index": 18
+  },
+  {
+   "reference": "Psalm 51:1-17",
+   "status": "self_rendered",
+   "chapter_order": 18,
+   "block_index": 18
+  },
+  {
+   "reference": "Job 38:11",
+   "status": "self_rendered",
+   "chapter_order": 20,
+   "block_index": 20
+  },
+  {
+   "reference": "Proverbs 20:27",
+   "status": "self_rendered",
+   "chapter_order": 21,
+   "block_index": 21
+  },
+  {
+   "reference": "Psalm 34:11-17",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Psalm 32:10",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "James 1:8",
+   "status": "self_rendered",
+   "chapter_order": 23,
+   "block_index": 23
+  },
+  {
+   "reference": "Habakkuk 2:3",
+   "status": "self_rendered",
+   "chapter_order": 23,
+   "block_index": 23
+  },
+  {
+   "reference": "Malachi 3:1",
+   "status": "self_rendered",
+   "chapter_order": 23,
+   "block_index": 23
+  },
+  {
+   "reference": "Psalm 28:7",
+   "status": "self_rendered",
+   "chapter_order": 26,
+   "block_index": 26
+  },
+  {
+   "reference": "Psalm 3:5",
+   "status": "self_rendered",
+   "chapter_order": 26,
+   "block_index": 26
+  },
+  {
+   "reference": "Job 19:26",
+   "status": "self_rendered",
+   "chapter_order": 26,
+   "block_index": 26
+  },
+  {
+   "reference": "Job 9:12",
+   "status": "self_rendered",
+   "chapter_order": 27,
+   "block_index": 27
+  },
+  {
+   "reference": "Psalm 19:1-3",
+   "status": "self_rendered",
+   "chapter_order": 27,
+   "block_index": 27
+  },
+  {
+   "reference": "Psalm 139:7-10",
+   "status": "self_rendered",
+   "chapter_order": 28,
+   "block_index": 28
+  },
+  {
+   "reference": "Deuteronomy 32:8-9",
+   "status": "self_rendered",
+   "chapter_order": 29,
+   "block_index": 29
+  },
+  {
+   "reference": "Deuteronomy 4:34",
+   "status": "self_rendered",
+   "chapter_order": 29,
+   "block_index": 29
+  },
+  {
+   "reference": "1 Peter 5:5",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Job 11:2-3",
+   "status": "self_rendered",
+   "chapter_order": 30,
+   "block_index": 30
+  },
+  {
+   "reference": "Genesis 15:5",
+   "status": "self_rendered",
+   "chapter_order": 32,
+   "block_index": 32
+  },
+  {
+   "reference": "Genesis 1:26-27",
+   "status": "mined",
+   "chapter_order": 33,
+   "block_index": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Genesis 1:28",
+   "status": "self_rendered",
+   "chapter_order": 33,
+   "block_index": 33
+  },
+  {
+   "reference": "Isaiah 40:10",
+   "status": "self_rendered",
+   "chapter_order": 34,
+   "block_index": 34
+  },
+  {
+   "reference": "Daniel 7:10",
+   "status": "self_rendered",
+   "chapter_order": 34,
+   "block_index": 34
+  },
+  {
+   "reference": "Isaiah 6:3",
+   "status": "self_rendered",
+   "chapter_order": 34,
+   "block_index": 34
+  },
+  {
+   "reference": "1 Corinthians 2:9",
+   "status": "self_rendered",
+   "chapter_order": 34,
+   "block_index": 34
+  },
+  {
+   "reference": "Psalm 50:16-23",
+   "status": "mined",
+   "chapter_order": 35,
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Romans 1:32",
+   "status": "self_rendered",
+   "chapter_order": 35,
+   "block_index": 35
+  },
+  {
+   "reference": "Hebrews 1:3-4",
+   "status": "self_rendered",
+   "chapter_order": 36,
+   "block_index": 36
+  },
+  {
+   "reference": "Hebrews 1:7",
+   "status": "mined",
+   "chapter_order": 36,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Psalm 2:7-8",
+   "status": "mined",
+   "chapter_order": 36,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Psalm 110:1",
+   "status": "mined",
+   "chapter_order": 36,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Job 4:16-5:5",
+   "status": "self_rendered",
+   "chapter_order": 39,
+   "block_index": 39
+  },
+  {
+   "reference": "Job 15:15",
+   "status": "self_rendered",
+   "chapter_order": 39,
+   "block_index": 39
+  },
+  {
+   "reference": "Isaiah 60:17",
+   "status": "self_rendered",
+   "chapter_order": 42,
+   "block_index": 42
+  },
+  {
+   "reference": "Numbers 12:7",
+   "status": "self_rendered",
+   "chapter_order": 43,
+   "block_index": 43
+  },
+  {
+   "reference": "Unknown source",
+   "status": "self_rendered",
+   "chapter_order": 46,
+   "block_index": 46
+  },
+  {
+   "reference": "Psalm 18:25-26",
+   "status": "self_rendered",
+   "chapter_order": 46,
+   "block_index": 46
+  },
+  {
+   "reference": "Ephesians 4:25",
+   "status": "self_rendered",
+   "chapter_order": 46,
+   "block_index": 46
+  },
+  {
+   "reference": "Matthew 26:24",
+   "status": "self_rendered",
+   "chapter_order": 46,
+   "block_index": 46
+  },
+  {
+   "reference": "Psalm 118:19-20",
+   "status": "mined",
+   "chapter_order": 48,
+   "block_index": 48,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Peter 4:8",
+   "status": "self_rendered",
+   "chapter_order": 49,
+   "block_index": 49
+  },
+  {
+   "reference": "Isaiah 26:20",
+   "status": "self_rendered",
+   "chapter_order": 50,
+   "block_index": 50
+  },
+  {
+   "reference": "Psalm 32:1-2",
+   "status": "self_rendered",
+   "chapter_order": 50,
+   "block_index": 50
+  },
+  {
+   "reference": "Psalm 69:30-32",
+   "status": "self_rendered",
+   "chapter_order": 52,
+   "block_index": 52
+  },
+  {
+   "reference": "Psalm 50:14-15",
+   "status": "mined",
+   "chapter_order": 52,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Psalm 51:17",
+   "status": "self_rendered",
+   "chapter_order": 52,
+   "block_index": 52
+  },
+  {
+   "reference": "Deuteronomy 9:12",
+   "status": "self_rendered",
+   "chapter_order": 53,
+   "block_index": 53
+  },
+  {
+   "reference": "Deuteronomy 9:13-14",
+   "status": "self_rendered",
+   "chapter_order": 53,
+   "block_index": 53
+  },
+  {
+   "reference": "Exodus 32:32",
+   "status": "self_rendered",
+   "chapter_order": 53,
+   "block_index": 53
+  },
+  {
+   "reference": "Psalm 24:1",
+   "status": "self_rendered",
+   "chapter_order": 54,
+   "block_index": 54
+  },
+  {
+   "reference": "Psalm 118:18",
+   "status": "mined",
+   "chapter_order": 56,
+   "block_index": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Hebrews 12:6",
+   "status": "mined",
+   "chapter_order": 56,
+   "block_index": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Psalm 141:5",
+   "status": "self_rendered",
+   "chapter_order": 56,
+   "block_index": 56
+  },
+  {
+   "reference": "Job 5:17-26",
+   "status": "self_rendered",
+   "chapter_order": 56,
+   "block_index": 56
+  },
+  {
+   "reference": "Proverbs 1:23-31",
+   "status": "self_rendered",
+   "chapter_order": 57,
+   "block_index": 57
+  }
+ ]
+}
