@@ -59211,6 +59211,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/pilgrims-progress": {
+			"ground": "e6b1824e5c9ecd3a0bf456fb5da564edf83c8e8689d9efde96a5ff628c273125",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "1a59ed06fbab5a2de494f7c6b6cf297d1ac29bda8b854451be083541b90c6896",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/proverbs": {
 			"ground": "ee458f424560b7bffc2a53651c63ee95b15249a81dd25795bcc748ac6e98f0df",
 			"style": "devotional",
