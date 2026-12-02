@@ -864,6 +864,19 @@
   "series": [
    "key-teachings"
   ],
+  "language": "ja",
+  "title": "教えの核心",
+  "description": "一人の古典的著者の教えの核心へと導く、Ochorusによる短く忠実な手引きのシリーズです。各章は問いと祈りで結ばれ、読者を著者自身の書物へと案内します。",
+  "created_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-02T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "key-teachings"
+  ],
   "language": "ko",
   "title": "핵심 가르침",
   "description": "Ochorus가 펴내는 짧고 충실한 안내서로, 고전 작가 한 사람의 가르침의 핵심으로 독자를 이끕니다. 각 장은 질문과 기도로 끝나며, 독자를 그 작가가 직접 쓴 책들로 안내합니다.",
