@@ -53,6 +53,10 @@
 	import Emblem from '$lib/components/Emblem.svelte';
 	import { leadKeys, planMovements } from '$lib/planMovements';
 	import { OWB_PATH, OWB_SLUG } from '$lib/openWordBible';
+	import QandA from '$lib/components/QandA.svelte';
+	import { planNote } from '$lib/planNotes';
+	import { PLAN_QUESTIONS, QUESTION_PLANS } from '$lib/journal';
+	import { faqPage } from '$lib/seo';
 	import ReadBar from '$lib/components/ReadBar.svelte';
 	import { readJSON, writeJSON } from '$lib/persisted';
 
@@ -132,6 +136,26 @@
 			}))
 		})
 	);
+	/** The plan's own note (why it is shaped as it is), in the plan's language. */
+	const note = $derived(planNote(plan.slug, plan.language));
+	/** The questions each day of this plan ends on (journal.QUESTION_PLANS):
+	 *  shown here so a reader knows what a day asks before starting one. */
+	const dayQuestions = $derived(QUESTION_PLANS.has(plan.slug) ? PLAN_QUESTIONS.map((k) => t(k)) : []);
+	/** "How this plan works": the same few answers for every plan (the Bible
+	 *  one only where the plan reads it), as the visible accordion and the
+	 *  FAQPage markup built from the same array. */
+	const how = $derived(
+		[
+			{ q: t('plans.howMissQ'), a: t('plans.howMissA') },
+			{ q: t('plans.howAccountQ'), a: t('plans.howAccountA') },
+			...((plan.authors ?? []).some((a) => a.slug === OWB_SLUG)
+				? [{ q: t('plans.howBibleQ'), a: t('plans.howBibleA') }]
+				: []),
+			{ q: t('plans.howGroupQ'), a: t('plans.howGroupA') },
+			{ q: t('plans.howFinishQ'), a: t('plans.howFinishA') }
+		]
+	);
+	const howLd = $derived(faqPage(how));
 	// One crumb trail feeds both the visible <Breadcrumb> and the JSON-LD.
 	const crumbs = $derived([
 		{ name: t('common.home'), href: '/' },
@@ -400,7 +424,7 @@
 	ogImageWidth={LANDSCAPE_WIDTH}
 	ogImageHeight={LANDSCAPE_HEIGHT}
 	ogImageAlt={plan.title}
-	structuredData={[planLd, crumbsLd]}
+	structuredData={[planLd, crumbsLd, howLd]}
 />
 
 <!-- --pinned-offset: the app nav plus the book chips pinned over the list —
@@ -614,6 +638,31 @@
 			</div>
 		</div>
 	</section>
+
+	<!-- What the plan is about to ask of a reader, before the days: why it is
+	     shaped as it is (planNotes) and the questions each day ends on. Only
+	     plans that have either; side by side from a tablet up. -->
+	{#if note || dayQuestions.length}
+		<section class="plan-notes" aria-label={t('plans.howTitle')}>
+			{#if note}
+				<div class="plan-note" lang={contentLang(plan.language)} dir="auto">
+					<h2 class="text-h3">{note.title}</h2>
+					<p class="mt-2 text-body text-muted">{note.body}</p>
+				</div>
+			{/if}
+			{#if dayQuestions.length}
+				<div class="plan-note">
+					<h2 class="text-h3">{t('plans.questionsTitle')}</h2>
+					<ol class="plan-questions">
+						{#each dayQuestions as q (q)}
+							<li>{q}</li>
+						{/each}
+					</ol>
+					<p class="plan-attention text-small text-muted">{t('notebook.reflectAttention')}</p>
+				</div>
+			{/if}
+		</section>
+	{/if}
 
 	<!-- The day list, and from a laptop up a panel beside it that stays put
 	     while it scrolls — the secondary things only: reading it with a group,
@@ -922,6 +971,8 @@
 		</ol>
 	{/snippet}
 
+	<QandA items={how} title={t('plans.howTitle')} headingClass="section-heading" openFirst={false} />
+
 	<!-- More like this: where to go once this plan is done — the plans sharing
 	     its books or writers, drawn as they are on the /plans shelf. Computed in
 	     the load so it prerenders; absent (no heading) when nothing relates or
@@ -989,6 +1040,36 @@
 		border-color: color-mix(in srgb, var(--plan-hue) 55%, var(--border));
 		background: color-mix(in srgb, var(--plan-hue) 16%, var(--surface));
 		font-weight: 600;
+	}
+	.plan-notes {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+		gap: 1rem;
+		margin-bottom: 2.5rem;
+	}
+	.plan-note {
+		padding: 1.25rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-card);
+		background: var(--surface);
+	}
+	.plan-questions {
+		margin-top: 0.5rem;
+		padding-inline-start: 1.25rem;
+		list-style: decimal;
+		font-family: var(--font-display);
+		color: var(--text);
+	}
+	.plan-questions li + li {
+		margin-top: 0.375rem;
+	}
+	/* The box the day's reflection is written in, drawn empty. */
+	.plan-attention {
+		margin-top: 0.75rem;
+		padding: 0.625rem 0.75rem;
+		border: 1px dashed var(--border-strong);
+		border-radius: var(--radius-sm);
+		font-style: italic;
 	}
 	.plan-hero-emblem {
 		display: flex;
