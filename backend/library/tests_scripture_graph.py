@@ -684,3 +684,26 @@ class BibleBookIntroTests(SimpleTestCase):
         self.assertEqual(set(intros), books)
         bad = {s: len(t.split()) for s, t in intros.items() if not 40 <= len(t.split()) <= 110}
         self.assertEqual(bad, {}, "an overview should be one paragraph, 40-110 words")
+
+
+class ScriptureHubListTests(SimpleTestCase):
+    """``pages/?hub=1``: every chapter page, each book's five most-cited verse
+    pages, and the verse-page total — what the /scripture/ hub draws."""
+
+    def test_keeps_chapters_and_each_books_top_verses(self):
+        from .views import ScripturePagesView
+
+        def page(book, chapter, verse, n):
+            return {
+                "book": book, "book_title": book.title(), "book_order": 1, "chapter": chapter,
+                "verse": verse, "citing_count": n, "updated_at": "2026-12-01T00:00:00Z",
+            }
+
+        pages = [page("john", 3, None, 40)] + [page("john", 3, v, v) for v in range(1, 9)]
+        pages += [page("romans", 8, None, 30), page("romans", 8, 28, 12)]
+        hub = ScripturePagesView._hub(pages)
+        self.assertEqual(hub["verse_count"], 9)
+        john = [p["verse"] for p in hub["pages"] if p["book"] == "john" and p["verse"]]
+        self.assertEqual(john, [8, 7, 6, 5, 4])
+        self.assertEqual(len([p for p in hub["pages"] if p["verse"] is None]), 2)
+        self.assertNotIn("updated_at", hub["pages"][0])
