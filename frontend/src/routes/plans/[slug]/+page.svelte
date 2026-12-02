@@ -973,7 +973,8 @@
 	}
 	.plan-movements {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+		/* Two by two: four stretches read as a square, not three and a widow. */
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
 		gap: 0.625rem;
 		margin-bottom: 1rem;
 	}
