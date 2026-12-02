@@ -1167,14 +1167,14 @@
 		width: 1.25rem;
 		height: 1.25rem;
 		flex-shrink: 0;
-		border-radius: 999px;
+		border-radius: var(--radius-pill);
 		background: var(--gold);
 		box-shadow:
 			inset 0 0 0 2px var(--gold),
 			inset 0 0 0 3px color-mix(in srgb, var(--surface) 70%, transparent);
 		color: var(--text);
 		font-family: var(--font-sans);
-		font-size: 0.6875rem;
+		font-size: var(--fs-micro);
 		font-weight: 700;
 		line-height: 1;
 		vertical-align: middle;
