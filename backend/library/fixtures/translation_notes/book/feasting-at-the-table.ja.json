@@ -1,0 +1,681 @@
+{
+    "kind": "book",
+    "slug": "feasting-at-the-table",
+    "language": "ja",
+    "job_issue": 8900,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Ephesians 1:16b-19a",
+            "status": "mined",
+            "chapter_order": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Matthew 16:17",
+            "status": "mined",
+            "chapter_order": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Exodus 33:18",
+            "status": "mined",
+            "chapter_order": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Exodus 33:19",
+            "status": "self_rendered",
+            "chapter_order": 1,
+            "why": "Author's own paraphrase presented as a quotation (\"I know your name so I will show you My name\", conflating 33:17 and 33:19); no such sentence in OWB, translated conservatively."
+        },
+        {
+            "reference": "1 John 2:14",
+            "status": "mined",
+            "chapter_order": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Revelation 2:7",
+            "status": "mined",
+            "chapter_order": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Galatians 2:19b-20",
+            "status": "mined",
+            "chapter_order": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Colossians 1:27",
+            "status": "self_rendered",
+            "chapter_order": 1,
+            "why": "Author changes 'you' to 'us' (\"Christ in us – the hope of glory\"); OWB wording with あなたがた→わたしたち and a dash for the comma."
+        },
+        {
+            "reference": "Genesis 28:16",
+            "status": "mined",
+            "chapter_order": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 1:12",
+            "status": "mined",
+            "chapter_order": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Luke 4:21",
+            "status": "mined",
+            "chapter_order": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 3:16-19",
+            "status": "mined",
+            "chapter_order": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 14:6",
+            "status": "mined",
+            "chapter_order": 2,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Matthew 13:46",
+            "status": "mined",
+            "chapter_order": 2,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:3",
+            "status": "mined",
+            "chapter_order": 2,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 15:7",
+            "status": "mined",
+            "chapter_order": 2,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:5",
+            "status": "mined",
+            "chapter_order": 2,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:12",
+            "status": "mined",
+            "chapter_order": 2,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:6",
+            "status": "mined",
+            "chapter_order": 2,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:13",
+            "status": "mined",
+            "chapter_order": 2,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Corinthians 2:9",
+            "status": "self_rendered",
+            "chapter_order": 2,
+            "why": "The author quotes Tozer's loose paraphrase of the verse (attributed '(Tozer)'), not the verse itself; translated from Tozer's English."
+        },
+        {
+            "reference": "Acts 1:4",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Isaiah 44:3",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ezekiel 36:26a",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Joel 2:28",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Acts 2:33",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Acts 1:5",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Luke 24:49",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Psalm 24:4",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Hebrews 4:9",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Hebrews 4:10",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Romans 6:11",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:22",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Isaiah 40:31",
+            "status": "mined",
+            "chapter_order": 3,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:6",
+            "status": "self_rendered",
+            "chapter_order": 3,
+            "why": "The 「天上に座らせて」 quotation in the opening paragraph and study answer 1 is exact OWB. The section heading (unquoted recitation of 2:6) uses exact OWB pieces but drops OWB's middle clause 「この方とともによみがえらせ、」 without an ellipsis and carries the author's inserted gloss \"(the Father)\" as この方（御父）, although OWB's この方 refers to Christ."
+        },
+        {
+            "reference": "Ephesians 1:10",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:5",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:14",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 3:6",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:23",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:22",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:21",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 17:22",
+            "status": "self_rendered",
+            "chapter_order": 4,
+            "why": "Author's loose quotation with his own inserted glosses (the Father)/(the Son); OWB's わたしたちが一つであるように、彼らも一つとなるためである adapted to あなた（父）とわたし（御子）が so the glosses have something to attach to."
+        },
+        {
+            "reference": "John 17:23",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Corinthians 12:21",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:12",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:16",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 17:21",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:20",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Corinthians 3:16",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:18",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:19",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:10",
+            "status": "mined",
+            "chapter_order": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:1",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:3",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:11",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:12",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:13",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:19",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 3:8",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Exodus 6:7",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Exodus 2:24",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Exodus 3:6",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Exodus 3:15",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Exodus 19:5",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Mark 3:17",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 14:12",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Corinthians 11:24",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Matthew 26:26",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Corinthians 11:25",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Matthew 26:27",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Colossians 2:14",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 2:14-15",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Corinthians 11:27",
+            "status": "mined",
+            "chapter_order": 5,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 3:1",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 3:14",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 3:7",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 3:16",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:11",
+            "status": "mined",
+            "chapter_order": 6,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:1",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:17",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 5:2",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 5:8",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 5:15",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Psalm 1:3",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:18",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:19",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:22",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:24",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 5:18",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Corinthians 13:1",
+            "status": "mined",
+            "chapter_order": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 5:22",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "John 13:34",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 5:23",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 5:32",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Hebrews 12:15",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:27",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Romans 8:37",
+            "status": "mined",
+            "chapter_order": 8,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 3:10",
+            "status": "self_rendered",
+            "chapter_order": 8,
+            "why": "author's loose quote “all in heavenly places” (cited under 3:9) is not Paul's wording; OWB has 天上にいる支配者たちや権威者たち. Rendered 「天上にいるすべての者」, keeping OWB's 天上にいる."
+        },
+        {
+            "reference": "Ephesians 6:4",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "2 Corinthians 2:11",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 4:26-27",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 6:16",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Peter 5:8",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 6:11",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 6:12",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Thessalonians 5:8",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "1 Corinthians 13:13",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Ephesians 1:17-19",
+            "status": "mined",
+            "chapter_order": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        },
+        {
+            "reference": "Romans 8:39",
+            "status": "self_rendered",
+            "chapter_order": 9,
+            "why": "author's first-person paraphrase (\"nothing can separate me ... in Christ Jesus\"); OWB has わたしたち and a different sentence structure"
+        },
+        {
+            "reference": "1 John 4:4",
+            "status": "self_rendered",
+            "chapter_order": 9,
+            "why": "unquoted recitation with pronoun changed you→us; OWB wording kept otherwise (わたしたちのうちにおられる方は、世にいる者よりも偉大)"
+        },
+        {
+            "reference": "Acts 26:1-8",
+            "status": "self_rendered",
+            "chapter_order": 9,
+            "why": "author's own declared paraphrase of Paul before Agrippa, not the verse text"
+        }
+    ]
+}
