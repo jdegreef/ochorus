@@ -50,7 +50,7 @@
 	}
 </script>
 
-<div class="prefs" use:dismissable={{ open, onDismiss: () => (open = false) }}>
+<div class="app-page-menu" use:dismissable={{ open, onDismiss: () => (open = false) }}>
 	<button
 		class="prefs-btn"
 		aria-expanded={open}
@@ -122,6 +122,11 @@
 </div>
 
 <style>
+	/* Not .prefs: the tab bar's phone rule hides that wrapper, and this menu is
+	   most needed on a phone. */
+	.app-page-menu {
+		position: relative;
+	}
 	.grow {
 		flex: 1;
 	}

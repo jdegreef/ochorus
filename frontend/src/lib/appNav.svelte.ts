@@ -75,6 +75,20 @@ class AppNav {
 			IS_APP ||
 			window.matchMedia?.('(display-mode: standalone)').matches ||
 			(navigator as Navigator & { standalone?: boolean }).standalone === true;
+		// An in-page #anchor is a history entry SvelteKit makes without an
+		// afterNavigate (a push on hashchange; a popstate between two of them),
+		// so keep the index honest on those too. After SvelteKit's own
+		// listeners, which renumber the entry first.
+		window.addEventListener('hashchange', () => this.#sync(true));
+		window.addEventListener('popstate', () => setTimeout(() => this.#sync(false)));
+	}
+
+	#sync(push: boolean) {
+		if (!this.#started) return;
+		const index = historyIndex();
+		if (index === this.index) return;
+		this.#save(arrive(this.#ledger, this.index, index, push));
+		this.index = index;
 	}
 
 	get canBack() {
@@ -102,7 +116,9 @@ class AppNav {
 		const index = historyIndex();
 		if (!this.#started) {
 			this.#started = true;
-			this.#save(begin(readLedger(), index));
+			// A fresh launch (one history entry) starts a new ledger even if
+			// this tab's storage kept the last one.
+			this.#save(begin(history.length > 1 ? readLedger() : EMPTY_LEDGER, index));
 		} else {
 			this.#save(arrive(this.#ledger, this.index, index, type !== 'popstate'));
 		}

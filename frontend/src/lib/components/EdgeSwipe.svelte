@@ -31,12 +31,25 @@
 		const rtl = document.documentElement.dir === 'rtl';
 		const s = edgeSide(t.clientX, window.innerWidth, rtl);
 		if (!s || (s === 'forward' && !appNav.canForward)) return;
+		if (inScroller(e.target as Element | null)) return;
 		side = s;
 		fromLeft = t.clientX <= EDGE;
 		startX = t.clientX;
 		startY = t.clientY;
 		y = t.clientY;
 		progress = 0;
+	}
+	/** A touch on a shelf that scrolls sideways is that shelf's, not ours. */
+	function inScroller(el: Element | null): boolean {
+		for (; el && el !== document.body; el = el.parentElement) {
+			if (
+				el.scrollWidth > el.clientWidth + 1 &&
+				/auto|scroll/.test(getComputedStyle(el).overflowX)
+			) {
+				return true;
+			}
+		}
+		return false;
 	}
 	function move(e: TouchEvent) {
 		if (!side) return;

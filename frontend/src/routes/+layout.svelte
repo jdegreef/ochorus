@@ -365,7 +365,9 @@
 	});
 	function goBack() {
 		if (!backTarget) return;
-		if (backTarget.href) void goto(backTarget.href);
+		// Up, not back: replace this entry, so the next Back goes up again
+		// instead of returning here.
+		if (backTarget.href) void goto(backTarget.href, { replaceState: true });
 		else history.back();
 	}
 
@@ -373,7 +375,9 @@
 	// from Sermons returns to the book you were on; tapping Books while in
 	// Books goes to its front page (the link's own href).
 	function rememberSection(url: URL | undefined) {
-		if (!url) return;
+		// Not a chapter or sermon: a section returns to a shelf page, not into
+		// the text (the reader keeps its own place, and Continue offers it).
+		if (!url || isReaderRoute($page.route.id)) return;
 		for (const item of NAV) {
 			if (item.href !== '/' && isActive(item.href)) appNav.rememberSection(item.href, url.pathname + url.search);
 		}
@@ -394,11 +398,21 @@
 	// this), nor chapter to chapter.
 	function noteDetour(from: NavigationTarget | null, to: NavigationTarget | null, type: string) {
 		if (type === 'popstate' || type === 'leave' || !from || !to) return;
+		// A link the reader just tapped, and not one of the reader's own
+		// controls (its bars and "⋯" menu are navs / menus): a plan-day
+		// redirect or a tap on Home is a departure, not a detour.
+		if (!lastTap || Date.now() - lastTap.at > 1500 || !lastTap.inText) return;
 		if (!isReaderRoute(from.route.id) || isReaderRoute(to.route.id)) return;
 		if (to.route.id === '/books/[slug]' && to.params?.slug === from.params?.slug) return;
 		const data = $page.data as { chapter?: { book_title?: string }; sermon?: { title?: string } };
 		const title = data.chapter?.book_title ?? data.sermon?.title;
-		if (title) appNav.detour = { href: from.url.pathname, title };
+		if (title) appNav.detour = { href: from.url.pathname + from.url.search, title };
+	}
+	let lastTap: { at: number; inText: boolean } | null = null;
+	function noteTap(e: MouseEvent) {
+		const a = (e.target as Element | null)?.closest?.('a');
+		if (!a) return;
+		lastTap = { at: Date.now(), inText: !a.closest('nav, header, .account-menu, [role="menu"]') };
 	}
 
 	// Mobile nav drawer (collapsed behind a hamburger on small screens).
@@ -492,7 +506,12 @@
 </svelte:head>
 
 <svelte:window onkeydown={onWindowKeydown} />
-<svelte:document onclickcapture={noteCoverTap} />
+<svelte:document
+	onclickcapture={(e) => {
+		noteCoverTap(e);
+		noteTap(e);
+	}}
+/>
 
 <div
 	class="app-root flex min-h-screen flex-col"

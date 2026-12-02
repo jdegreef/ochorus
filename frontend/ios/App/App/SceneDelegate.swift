@@ -28,9 +28,26 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 /// installed app has no browser Back button, and this is the gesture iPad and
 /// iPhone people try first (app-navigation ideas, 2026-11-30). Same file as the
 /// scene delegate so the Xcode project needs no new entry.
+///
+/// Off on the reading surfaces (a chapter, a sermon), whose own swipes turn
+/// the page: the web view's URL follows the reader's client-side navigation,
+/// so it is watched and the gesture switched per page. Keep the pattern in
+/// step with READER_ROUTE_IDS in src/lib/readerRoutes.ts.
 class OchorusBridgeViewController: CAPBridgeViewController {
+    private var urlObservation: NSKeyValueObservation?
+    private static let readerPath = try! NSRegularExpression(
+        pattern: "^(/[a-z]{2,3}(-[A-Za-z]+)?)?/(books/[^/]+/(modern/)?[0-9]+|sermons/[^/]+)/?$"
+    )
+
     override func capacitorDidLoad() {
         super.capacitorDidLoad()
-        webView?.allowsBackForwardNavigationGestures = true
+        guard let webView = webView else { return }
+        webView.allowsBackForwardNavigationGestures = true
+        urlObservation = webView.observe(\.url, options: [.new]) { view, _ in
+            let path = view.url?.path ?? ""
+            let range = NSRange(path.startIndex..., in: path)
+            let reading = Self.readerPath.firstMatch(in: path, range: range) != nil
+            view.allowsBackForwardNavigationGestures = !reading
+        }
     }
 }

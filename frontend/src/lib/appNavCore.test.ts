@@ -51,11 +51,24 @@ describe('appNav ledger', () => {
 		expect(begin(l, 10).start).toBe(10); // an older index is a new visit
 	});
 
-	it('follows a full-document hop to an unrelated index', () => {
+	it('carries on across a full-document hop to an unrelated index', () => {
 		let l = begin(EMPTY_LEDGER, 5);
 		l = label(l, 5, 'Home');
-		l = arrive(l, 5, 9_000, true);
+		l = begin(l, 9_000); // the new document's first entry
+		expect(canBack(l, 9_000)).toBe(true);
 		expect(backLabel(l, 9_000)).toBe('Home');
+		l = arrive(l, 9_000, 5, false);
+		expect(canForward(l, 5)).toBe(true);
+	});
+
+	it('a replaceState goto adds no entry and keeps the Back label', () => {
+		let l = begin(EMPTY_LEDGER, 1);
+		l = label(l, 1, 'Home');
+		l = arrive(l, 1, 2, true);
+		l = label(l, 2, 'Books');
+		l = arrive(l, 2, 2, true); // a filter tap: same index
+		expect(backLabel(l, 2)).toBe('Home');
+		expect(canForward(l, 2)).toBe(false);
 	});
 });
 

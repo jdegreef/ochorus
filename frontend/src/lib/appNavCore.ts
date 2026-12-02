@@ -22,6 +22,8 @@ export interface Ledger {
 	labels: Record<string, string>;
 	/** The index each pushed entry was reached from. */
 	prev: Record<string, number>;
+	/** The index the visit was last on (a full-document load continues from it). */
+	last?: number;
 }
 
 export const EMPTY_LEDGER: Ledger = { start: 0, max: 0, labels: {}, prev: {} };
@@ -36,20 +38,28 @@ export function cleanLabel(text: string | null | undefined): string {
 	return s.replace(/\s+[—|–-]\s+Ochorus$/u, '').trim();
 }
 
-/** The visit's first entry: the ledger starts here. */
+/**
+ * A document's first entry. Inside a visit already under way (a reload, or a
+ * full-document hop between locales) the ledger carries on — the hop as a
+ * push from the entry it left; otherwise the ledger starts here.
+ */
 export function begin(l: Ledger, index: number): Ledger {
-	if (l.start && index >= l.start) return l; // a reload inside the same visit
-	return { start: index, max: index, labels: {}, prev: {} };
+	if (!l.start || index < l.start)
+		return { start: index, max: index, labels: {}, prev: {}, last: index };
+	if (l.last !== undefined && index > l.last && !(index in l.prev))
+		return arrive(l, l.last, index, true);
+	return { ...l, last: index };
 }
 
 /** A navigation landed on `index`, from `from` (a push) or by popstate. */
 export function arrive(l: Ledger, from: number, index: number, push: boolean): Ledger {
-	if (!push) return l;
+	// A popstate, or a replaceState goto (same index): no new entry.
+	if (!push || index === from) return { ...l, last: index };
 	// A push drops every forward entry the browser just dropped.
 	const kept = ([k]: [string, unknown]) => Number(k) <= from;
 	const labels = Object.fromEntries(Object.entries(l.labels).filter(kept));
 	const prev = { ...Object.fromEntries(Object.entries(l.prev).filter(kept)), [index]: from };
-	return trim({ ...l, max: index, prev, labels });
+	return trim({ ...l, max: index, prev, labels, last: index });
 }
 
 /** Name the entry being left. */
