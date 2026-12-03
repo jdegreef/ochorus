@@ -1,0 +1,172 @@
+{
+ "kind": "sermon",
+ "slug": "the-death-of-self",
+ "language": "lg",
+ "job_issue": 8533,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Galatians 2:19",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 9
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 9
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 9
+  },
+  {
+   "reference": "John 15:14",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 12
+  },
+  {
+   "reference": "2 Corinthians 3:5",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 14
+  },
+  {
+   "reference": "1 Samuel 15:22-23",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 15
+  },
+  {
+   "reference": "Acts 13:22",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 15
+  },
+  {
+   "reference": "Luke 22:42",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 15
+  },
+  {
+   "reference": "Matthew 26:33",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 16
+  },
+  {
+   "reference": "Daniel 4:30",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 17
+  },
+  {
+   "reference": "Daniel 4:31-32",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 17
+  },
+  {
+   "reference": "Genesis 3:5",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 26
+  },
+  {
+   "reference": "Exodus 20:3",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 26
+  },
+  {
+   "reference": "Ephesians 4:13",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 27
+  },
+  {
+   "reference": "Ephesians 4:2",
+   "status": "self_rendered",
+   "block_index": 29
+  },
+  {
+   "reference": "Romans 12:10",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 29
+  },
+  {
+   "reference": "Proverbs 28:26",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 32
+  },
+  {
+   "reference": "Proverbs 14:12",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 32
+  },
+  {
+   "reference": "Ephesians 2:21",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 36
+  },
+  {
+   "reference": "Galatians 6:2",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 36
+  },
+  {
+   "reference": "Philippians 4:3",
+   "status": "self_rendered",
+   "block_index": 36
+  },
+  {
+   "reference": "1 Chronicles 12:38",
+   "status": "self_rendered",
+   "block_index": 36
+  },
+  {
+   "reference": "2 Corinthians 5:14-15",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 37
+  },
+  {
+   "reference": "Job 42:5-6",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 40
+  },
+  {
+   "reference": "Philippians 2:10",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 42
+  },
+  {
+   "reference": "Song of Songs 2:16a",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 49
+  },
+  {
+   "reference": "Song of Songs 2:16b",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 49
+  }
+ ],
+ "note": [
+  "Scripture source: the Open Luganda Contemporary Bible (OLCB 2017, Biblica, CC BY-SA), parsed from the ebible mirror USX (bibles/lug_bib). mined rows are verbatim OLCB text (fragments where the preacher quotes part of a verse); self_rendered rows are where OLCB's wording or sense departs from the KJV the sermon argues from, or the preacher adapts the verse.",
+  "OLCB puts \"Nakomererwa wamu ne Kristo\" (crucified with Christ) at Galatians 2:19; the author's Gal 2:20 citation is kept. Hymn stanzas are rendered freely (no Luganda hymnal text found)."
+ ]
+}
