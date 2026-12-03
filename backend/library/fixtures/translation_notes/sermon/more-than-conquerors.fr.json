@@ -1,0 +1,114 @@
+{
+    "kind": "sermon",
+    "slug": "more-than-conquerors",
+    "language": "fr",
+    "job_issue": 8597,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Romans 8:37",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 0
+        },
+        {
+            "reference": "Joshua 11:23",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 4
+        },
+        {
+            "reference": "Joshua 11:20",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 5
+        },
+        {
+            "reference": "Isaiah 41:11-12",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 6
+        },
+        {
+            "reference": "James 1:2-3",
+            "status": "self_rendered",
+            "block_index": 10
+        },
+        {
+            "reference": "1 Corinthians 4:9",
+            "status": "self_rendered",
+            "block_index": 19
+        },
+        {
+            "reference": "Daniel 3:17-18",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 19
+        },
+        {
+            "reference": "Jeremiah 1:18-19",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 20
+        },
+        {
+            "reference": "Ezekiel 3:8-9",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 20
+        },
+        {
+            "reference": "Matthew 16:18",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 20
+        },
+        {
+            "reference": "James 1:12",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 22
+        },
+        {
+            "reference": "Ephesians 6:13",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 16
+        },
+        {
+            "reference": "Ephesians 6:10",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 24
+        },
+        {
+            "reference": "Ephesians 6:11",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 24
+        },
+        {
+            "reference": "2 Chronicles 20:15",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 24
+        },
+        {
+            "reference": "Exodus 14:14",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 24
+        },
+        {
+            "reference": "2 Corinthians 2:14",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 24
+        },
+        {
+            "reference": "2 Corinthians 2:14",
+            "status": "self_rendered",
+            "block_index": 24
+        }
+    ]
+}
