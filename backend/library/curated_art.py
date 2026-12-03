@@ -2858,6 +2858,15 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "085d5f173671da00a075c78033f1e7e5a20e9f8b137ac230a7cf16d69144147a",
         "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
+    # Learning to Pray with Andrew Murray (Ochorus Original, 2026-12-03), Vol. 3
+    # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
+    # scripts/original_grounds/learning_to_pray_murray.py.
+    "learning-to-pray-with-andrew-murray": Original(
+        "e724979a92d83d8c75d55e73d1b7e245588a1a3c272dfbe85770f7ac16f0819a",
+        "The mountains behind Wellington just before sunrise, a gabled Cape house "
+        "at their foot with one window lit and vines running down to the viewer: "
+        "Murray at his window before the sun cleared the mountain-tops. No likeness.",
+    ),
     # Learning to Pray with George Müller (Ochorus Original, 2026-12-03), Vol. 1
     # of Learning to Pray With. No museum host was reachable from the session
     # that shipped it, so the ground is drawn. Generator:

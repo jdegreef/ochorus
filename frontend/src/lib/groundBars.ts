@@ -71,6 +71,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'key-teachings-of-elisabeth-elliot': 0.020,
 	'knots-untied': 0.015,
 	'large-catechism': 0.040,
+	'learning-to-pray-with-andrew-murray': 0.110,
 	'learning-to-pray-with-george-muller': 0.110,
 	'learning-to-pray-with-hudson-taylor': 0.110,
 	'life-and-diary-of-david-brainerd': 0.020,

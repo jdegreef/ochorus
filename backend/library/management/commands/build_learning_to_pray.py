@@ -1,6 +1,7 @@
 """Build a volume of the house series *Learning to Pray With* from its
 manuscript: Volume 1 is *Learning to Pray with George Müller*, Volume 2
-*Learning to Pray with Hudson Taylor*.
+*Learning to Pray with Hudson Taylor*, Volume 3 *Learning to Pray with
+Andrew Murray*.
 
 A series for adults in which each volume follows one great man or woman of
 prayer through their whole life and lets them speak in their own words. Volume 1
@@ -34,8 +35,16 @@ with the early CIM histories (Broomhall 1915, Guinness) and Howard Taylor's
 *Growth of a Soul* (1911) for the rest; later retellings (the praise meeting
 for the Seventy, the Hundred's large gifts) are told as such.
 
+Volume 3 follows the same shape in five parts (named in its Introduction) and
+quotes Murray from his own books in the library (*Abide in Christ*, *With
+Christ in the School of Prayer*, *Humility*, *Absolute Surrender*, *Waiting on
+God*, *The Ministry of Intercession*) and his life from J. du Plessis's *The
+Life of Andrew Murray of South Africa* (1919); details the sources do not
+record word for word are told with care.
+
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 1
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 2
+    DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 3
 """
 
 from __future__ import annotations
@@ -219,6 +228,83 @@ VOLUMES: dict[int, dict[str, object]] = {
                 {
                     "question": "Which Bible translation does it use?",
                     "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Taylor quotes Scripture in his own words, his wording is kept.",
+                },
+            ],
+        },
+    },
+    3: {
+        "slug": "learning-to-pray-with-andrew-murray",
+        "book": {
+            "publication_year": 2026,
+            "title": "Learning to Pray with Andrew Murray",
+            "subtitle": "Twenty lessons from a lifetime in the school of prayer",
+            "cover_url": "/covers/art/learning-to-pray-with-andrew-murray.jpg",
+            "cover_color": covers.ink_safe("#24302a"),  # Wellington's mountains before sunrise
+            "description": (
+                "Learn to pray by walking with Andrew Murray, the South African pastor who "
+                "wrote With Christ in the School of Prayer and Abide in Christ. Twenty chapters "
+                "follow his life from his father's Friday evenings of prayer in Graaff-Reinet to "
+                "his last days in Wellington: the revival he tried to stop, the years he lost "
+                "his voice, the school of prayer, humility, absolute surrender, waiting on God "
+                "and the sin of prayerlessness. Each chapter ends with a practice for the week, "
+                "a prayer and questions."
+            ),
+            "about_html": (
+                "<p>On Friday evenings in Graaff-Reinet, a Scottish minister shut himself in "
+                "his study to plead with God for revival, and his children stood outside the "
+                "door and listened. One of them, Andrew Murray, grew up to become one of the "
+                "best-loved teachers of prayer the church has known. He led a revival he had "
+                "first tried to stop, lost his voice for two years, wrote With Christ in the "
+                "School of Prayer, and at eighty-three urged a gathering of ministers to repent "
+                "of the sin of prayerlessness. When he died in 1917, his biographer wrote that "
+                "he was gone, praying. This book invites you to learn alongside him. It is "
+                "Volume 3 of Learning to Pray With, an Ochorus series in which each book walks "
+                "with one great man or woman of prayer.</p>"
+                "<p>Its twenty chapters move in five parts. A Home of Prayer follows his "
+                "childhood, his school years in Aberdeen, his new birth in Utrecht and his first "
+                "lonely years on the frontier. Revival follows his marriage, the Worcester "
+                "conference of 1860, the revival in the prayer meetings and Abide in Christ. The "
+                "School of Suffering follows him to Wellington and through the silent years and "
+                "his healing. The School of Prayer opens his best-known book, from the secret "
+                "place to praying in Jesus' name, and ends with humility. Abiding to the End "
+                "follows absolute surrender, waiting on God, the ministry of intercession and "
+                "his last years.</p>"
+                "<p>Every chapter opens with a scene from Murray's life, draws out three lessons, "
+                "brings them into the reader's own life, and ends with a practice for the week, "
+                "a written prayer and five questions for reflection or discussion. Murray speaks "
+                "in his own words from his books, and his life is told from J. du Plessis's 1919 "
+                "biography. A timeline and a list of sources are at the back. Scripture is quoted "
+                "from the Open Word Bible (OWB), Balanced edition, which is dedicated to the "
+                "public domain.</p>"
+            ),
+            "qa": [
+                {
+                    "question": "What is Learning to Pray with Andrew Murray about?",
+                    "answer": "How Andrew Murray learned to pray, and how we can learn from him. Twenty chapters follow his life from his boyhood in Graaff-Reinet in the 1830s to his death in Wellington in 1917 and draw lessons on praying families, revival, abiding in Christ, praying for workers, suffering, the secret place, faith, praying in Jesus' name, humility, surrender, waiting on God, intercession and finishing well.",
+                },
+                {
+                    "question": "What is the Learning to Pray With series?",
+                    "answer": "A series of books on prayer, each built around one great man or woman of prayer. Each book follows one life from beginning to end, lets the person speak in their own words, and turns what they learned into practices for today. This third volume walks with Andrew Murray.",
+                },
+                {
+                    "question": "How is each chapter laid out?",
+                    "answer": "Each chapter opens with a scene from Murray's life and its background, draws out three lessons under What Was Happening, brings them into the present in Then and Now, and ends with a practice for the week, a written prayer and five questions for reflection or discussion.",
+                },
+                {
+                    "question": "How should I read it?",
+                    "answer": "One chapter a week works best. Read the chapter early in the week, do the practice each day, and come back to the questions at the end of the week. Murray's own books are free to read for anyone who wants to go further.",
+                },
+                {
+                    "question": "Can I read it with a small group?",
+                    "answer": "Yes. The five questions at the end of every chapter are written to start a conversation, and the weekly practices can be shared and reported on when the group meets.",
+                },
+                {
+                    "question": "Are the stories about Murray true?",
+                    "answer": "Murray speaks for himself from his own books, and the story of his life comes from J. du Plessis's biography of 1919, written by a younger colleague with access to his letters. Where the sources do not record a detail word for word, the book says so and tells it with care.",
+                },
+                {
+                    "question": "Which Bible translation does it use?",
+                    "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Murray quotes Scripture in his own words, his wording is kept.",
                 },
             ],
         },

@@ -128,6 +128,7 @@ ART_SCRIM: dict[str, float] = {
     "key-teachings-of-watchman-nee": 0.10,
     "knots-untied": 0.60,
     "large-catechism": 0.65,
+    "learning-to-pray-with-andrew-murray": 0.35,
     "learning-to-pray-with-george-muller": 0.75,
     "learning-to-pray-with-hudson-taylor": 0.75,
     "lectures-to-professing-christians": 0.90,
