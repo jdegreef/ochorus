@@ -283,5 +283,40 @@
  "holy-week-day-by-day": {
   "title": "A Semana Santa, dia a dia",
   "description": "Sete dias, do Domingo de Ramos ao Sábado Santo, um capítulo dos Evangelhos por dia na Open Word Bible, cada um no dia em que aconteceu: o Rei entra em Jerusalém, o templo é purificado e a figueira seca, as perguntas nos pátios do templo, a unção em Betânia e o preço da traição, o lava-pés dos discípulos, a cruz e o longo sábado no túmulo. Comece no Domingo de Ramos. Cerca de cinco minutos por dia."
+ },
+ "tell-me-the-christmas-story": {
+  "title": "Conte-me a história do Natal: um plano de Advento",
+  "description": "Um calendário de Advento de histórias da Bíblia para as crianças e os adultos que as leem com elas: uma história de cinco minutos por noite, de 1º a 25 de dezembro. Começa pelas promessas que Deus fez a Eva, a Abraão, a Moisés, a Davi e por meio de Isaías, e as acompanha até a visita do anjo, o sim de Maria, o nascimento em Belém na véspera de Natal e os pastores no dia de Natal. Comece em 1º de dezembro. Cada história termina com uma oração e três perguntas para conversar juntos.",
+  "note": [
+   "Job #8705. AI-drafted; awaiting native review. «Conte-me a história» is the shipped pt series name and the head of tell-me-the-story-1.pt's title («Conte-me a história – Livro 1: No princípio»); «termina com uma oração e […] perguntas para conversar juntos» follows the pt series description. Prose ahead: tell-me-the-story-2, -3 and -4 are not yet in pt, so seed_plans creates the (tell-me-the-christmas-story, pt) row only once they are published."
+  ]
+ },
+ "tell-me-the-easter-story": {
+  "title": "Conte-me a história da Páscoa: um plano para a Páscoa",
+  "description": "Vinte e nove noites de histórias da Bíblia para as crianças e os adultos que as leem com elas, uma história de cinco minutos por noite. Começa pelas promessas que apontam para a cruz: o cordeiro que Deus provê, a Páscoa no Egito, a serpente no poste, os três dias de Jonas e o Bom Pastor. Depois caminha com Jesus até Jerusalém, passando pela Última Ceia, pelo jardim e pela cruz, até o túmulo vazio, e segue pela semana da Páscoa até a ascensão. Comece no domingo que fica três semanas antes da Páscoa, e a Sexta-feira Santa, o Sábado de Aleluia e o Domingo de Páscoa cairão cada um na sua própria história. Cada história termina com uma oração e três perguntas para conversar juntos.",
+  "note": [
+   "Job #8706. AI-drafted; awaiting native review. «Conte-me a história» is the shipped pt series name (tell-me-the-story-1.pt); «túmulo vazio» follows rooted-2.pt. «a Páscoa no Egito» renders 'the Passover' so it is not confused with Easter (both are «Páscoa» in Portuguese). Prose ahead: tell-me-the-story-2, -3, -5, -6 and -9 are not yet in pt, so seed_plans creates the (tell-me-the-easter-story, pt) row only once they are published."
+  ]
+ },
+ "pursuit-of-holiness": {
+  "title": "Em busca da santidade",
+  "description": "Nove semanas sobre pertencer inteiramente ao Senhor. Andrew Murray mostra que a nossa santidade nasce da união com o Santo, William Law nos chama a uma vida devota em cada hora comum, e John Wesley expõe com clareza o que é a perfeição cristã — e o que ela não é.",
+  "note": [
+   "Job #8707. AI-drafted; awaiting native review. Murray's book is the shipped «Santo em Cristo» (holy-in-christ.pt). Prose ahead: a-serious-call and plain-account-christian-perfection are not yet in pt, so seed_plans creates the (pursuit-of-holiness, pt) row only once both are published; align «perfeição cristã» with plain-account-christian-perfection.pt's title when it ships."
+  ]
+ },
+ "send-the-fire": {
+  "title": "Envia o fogo: orando por avivamento",
+  "description": "Como o avivamento vem, e como orar para que ele desça. As palestras de Charles Finney sobre as condições do avivamento, R. A. Torrey sobre o batismo com o Espírito Santo que lhe dá poder, e os sermões pelos quais Deus sacudiu a Nova Inglaterra sob Jonathan Edwards.",
+  "note": [
+   "Job #8708. AI-drafted; awaiting native review. «palestras» and «avivamento» follow the shipped «Palestras sobre Avivamentos Religiosos» (revival-lectures.pt); «o batismo com o Espírito Santo» is the shipped title of baptism-with-the-holy-spirit.pt. The title's «Envia» is the imperative of a prayer addressed to God. Prose ahead: selected-sermons-edwards is not yet in pt, so seed_plans creates the (send-the-fire, pt) row only once it is published."
+  ]
+ },
+ "key-teachings-four-teachers": {
+  "title": "Os ensinamentos essenciais: quatro mestres",
+  "description": "Doze semanas com quatro mestres, um capítulo curto por dia, cada um terminando com perguntas e uma oração: Richard Baxter sobre o descanso eterno dos santos, Jonathan Edwards sobre a beleza de Deus e a verdadeira religião, A. B. Simpson sobre Cristo, nosso Salvador, Santificador, Curador e Rei que há de vir, e Watchman Nee sobre a vida cristã normal.",
+  "note": [
+   "Job #8709. AI-drafted; awaiting native review. «Os ensinamentos essenciais» is the shipped pt series name and the title head of key-teachings-of-richard-baxter.pt, -a-b-simpson.pt and -watchman-nee.pt; «o descanso eterno dos santos», «Cristo, nosso Salvador, Santificador, Curador e Rei que há de vir», «a vida cristã normal» and «cada um terminando com perguntas e uma oração» are those companions' own wording. Prose ahead: key-teachings-of-jonathan-edwards is not yet in pt, so seed_plans creates the (key-teachings-four-teachers, pt) row only once it is published."
+  ]
  }
 }
