@@ -108,6 +108,10 @@ class Entry:
     #: The words the day page shows (heading and body) — a plan day's
     #: reading time.
     words: int = 0
+    #: What follows the opening quotation's close in the entry's first
+    #: paragraph, uncut — its reference ("Ps. 16:8", "(Cantares 4:7)") when
+    #: the entry opens on a verse, else "". ``owb_verse_for`` reads it.
+    reference: str = ""
 
     @property
     def title(self) -> str:
@@ -137,6 +141,28 @@ def _is_heading(el, text: str, spec: DatedBook) -> bool:
         not s.strip() or s.find_parent(("b", "strong")) is not None
         for s in el.find_all(string=True)
     )
+
+
+#: A quote mark that can close a devotional's opening verse; its reference
+#: follows the last one ("…moved" Ps. 16:8, «…» (Cantares 4:7), 「…」（詩篇16:8）).
+_CLOSE_QUOTE = re.compile(r"[\"”»’」』]")
+_DIGITS = re.compile(r"\d+")
+
+
+#: A quote mark that can open one.
+_OPEN_QUOTE = re.compile(r"[\"“«„‘「『]")
+#: Past this, what follows the quotation is prose, not a reference.
+_REFERENCE_MAX = 60
+
+
+def _reference_tail(text: str) -> str:
+    """What follows a paragraph's last closing quote mark, when the paragraph
+    opens on a quotation and only a short reference follows it — else ""."""
+    found = list(_CLOSE_QUOTE.finditer(text))
+    if not _OPEN_QUOTE.match(text) or not found:
+        return ""
+    tail = text[found[-1].end() :].strip()
+    return tail if len(tail) <= _REFERENCE_MAX and _DIGITS.search(tail) else ""
 
 
 def _excerpt(text: str) -> str:
@@ -170,6 +196,7 @@ def month_entries(els: list, spec: DatedBook) -> list[Entry]:
                 heading=heading,
                 excerpt=_excerpt(texts[first]) if first is not None else "",
                 words=sum(len(texts[i].split()) for i in range(start + 1, end)),
+                reference=_reference_tail(texts[first]) if first is not None else "",
             )
         )
     return entries
@@ -308,6 +335,36 @@ def entry_payload(month: int, entry: Entry, requested: tuple[int, int], slug: st
         "chapter": chapter_order(slug, month),
         "paragraph": entry.start,
     }
+
+
+def owb_verse_for(english: Entry | None, translated: Entry, language: str) -> str | None:
+    """The OWB words, in ``language``, of the verse a translated entry opens on.
+
+    A translated devotional quotes its language's older Bible (Reina-Valera,
+    Louis Segond…), but Ochorus's Scripture is the Open Word Bible. The day's
+    reference is read from the ENGLISH edition's entry for the same date
+    (``english``), which pythonbible can parse, and printed from the language's
+    OWB. None when there is no English entry, no reference in it, no OWB for
+    the language, or the translated entry's own reference does not carry the
+    same chapter and verse numbers — a check that the two entries quote the
+    same verse, which also refuses a psalm the translation numbers the Hebrew
+    way (Psaume 6:10 for Ps. 6:9), whose label would not match OWB's words.
+    """
+    import pythonbible as bible
+
+    from . import scripture
+
+    if english is None or not english.reference or not translated.reference:
+        return None
+    found = scripture.owb_passage(english.reference, language)
+    if found is None:
+        return None
+    ref, text = found
+    numbers = {int(n) for n in _DIGITS.findall(translated.reference)}
+    # "Jude 24": a one-chapter book is cited by its verse alone.
+    one_chapter = bible.get_number_of_chapters(ref.book) == 1
+    wanted = {ref.start_verse} if one_chapter else {ref.start_chapter, ref.start_verse}
+    return text if wanted <= numbers else None
 
 
 def neighbours(month: int, day: int) -> tuple[str, str]:

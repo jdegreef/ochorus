@@ -2066,6 +2066,11 @@ export interface DailyEntry {
 	heading: string;
 	/** The opening line — usually the day's verse. */
 	excerpt: string;
+	/** Outside English, where the language has an Open Word Bible: the OWB's
+	 *  words for the verse the excerpt opens on (null when it has none). The
+	 *  excerpt itself quotes the language's older Bible. Absent in English and
+	 *  in a language with no OWB. */
+	verse?: string | null;
 	/** Where the entry sits in the book: its month chapter and the reader's
 	 *  `?p=` index of its date line. */
 	chapter: number;

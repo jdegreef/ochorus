@@ -252,8 +252,12 @@ def _valid(ref) -> bool:
 # reference parser, frontend ``biblePassage.ts``) use: "— Ro 15:5" in a daily
 # reading, "Mt 5:3" in 32 works. Expanded only where a reference is LOOKED UP
 # (the popover, its chapter link), never where one is found in prose, so which
-# spans get linked and counted stays exactly as it was.
-_LOOKUP_ALIASES = re.compile(r"\b(Ro|Mt|Mk|Lk|Revelations)\b\.?(?=\s*\d)")
+# spans get linked and counted stays exactly as it was. Ex, Ez, Jam and Phi are
+# the Cheque Book's and Our Daily Walk's ("Ex. 33:14", "Ez. xxxvi. 27",
+# "— Jam 1:2-3", "— Phi 4:5-6"), so a roman chapter counts too.
+_LOOKUP_ALIASES = re.compile(
+    r"\b(Ro|Mt|Mk|Lk|Revelations|Ex|Ez|Jam|Phi)\b\.?(?=\s*(?:\d|[ivxlc]+\b))"
+)
 # "Gen1:3", a typesetting slip in a daily reading's excerpt: the book glued to
 # its chapter. Only where a reference is looked up, like the aliases above.
 _GLUED_CHAPTER = re.compile(r"\b([A-Z][a-z]{1,}\.?)(\d{1,3}\s*:)")
@@ -263,6 +267,10 @@ _LOOKUP_ALIAS_NAMES = {
     "Mk": "Mark",
     "Lk": "Luke",
     "Revelations": "Revelation",
+    "Ex": "Exodus",
+    "Ez": "Ezekiel",
+    "Jam": "James",
+    "Phi": "Philippians",
 }
 
 
@@ -488,6 +496,31 @@ def lookup(ref_text: str) -> dict | None:
         # the popover passes off a fragment as the chapter.
         "truncated": len(all_ids) > _MAX_VERSES,
     }
+
+
+def owb_passage(ref_text: str, language: str) -> tuple[object, str] | None:
+    """(reference, text) of an ENGLISH reference in ``language``'s bundled OWB,
+    or None: no parseable reference, no OWB for the language, or a verse that
+    OWB lacks. A verse OWB prints joined to its neighbour is printed once.
+
+    For the Today card outside English (``daily_readings.owb_verse_for``): the
+    translated devotionals quote their language's old Bible, and Ochorus's
+    Scripture is the OWB, so the day's reference is read from the English
+    edition and its words from the reader's OWB."""
+    if language not in owb_languages():
+        return None
+    ref = _lookup_reference(ref_text)
+    if ref is None:
+        return None
+    texts, seen = [], set()
+    for vid in bible.convert_reference_to_verse_ids(ref)[:_MAX_VERSES]:
+        found = owb_verse(vid, language)
+        if found is None:
+            return None
+        if found[0] not in seen:
+            seen.add(found[0])
+            texts.append(found[1].strip())
+    return (ref, " ".join(texts)) if texts else None
 
 
 def chapter_of(ref_text: str) -> tuple[int, int] | None:
