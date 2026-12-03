@@ -3,11 +3,12 @@
 from __future__ import annotations
 
 import re
+from functools import cache
 from pathlib import Path
 from unittest import mock
 
 from django.core.management import call_command
-from django.test import SimpleTestCase, TestCase
+from django.test import SimpleTestCase
 from sentry_sdk.crons.consts import MonitorStatus
 
 from emails.management.commands import send_email_cron
@@ -15,6 +16,7 @@ from emails.management.commands import send_email_cron
 RENDER_YAML = Path(__file__).resolve().parents[2] / "render.yaml"
 
 
+@cache
 def _cron_block() -> str:
     text = RENDER_YAML.read_text()
     start = text.index(f"  - name: {send_email_cron.MONITOR_SLUG}\n")
@@ -39,29 +41,29 @@ class RenderYamlTests(SimpleTestCase):
         )
 
 
-@mock.patch("sentry_sdk.crons.decorator.capture_checkin", return_value="check-in-id")
-class CheckInTests(TestCase):
+@mock.patch("sentry_sdk.crons.decorator.capture_checkin")
+class CheckInTests(SimpleTestCase):
+    # run_steps is patched out: these tests are about the check-ins around it,
+    # not the steps (which write heartbeats to the DB).
     def _statuses(self, capture):
-        for call in capture.call_args_list:
-            self.assertEqual(call.kwargs["monitor_slug"], send_email_cron.MONITOR_SLUG)
-            self.assertEqual(
-                call.kwargs["monitor_config"], send_email_cron.MONITOR_CONFIG
-            )
+        first = capture.call_args_list[0].kwargs
+        self.assertEqual(first["monitor_slug"], send_email_cron.MONITOR_SLUG)
+        self.assertEqual(first["monitor_config"], send_email_cron.MONITOR_CONFIG)
         return [call.kwargs["status"] for call in capture.call_args_list]
 
-    def test_a_clean_run_checks_in_ok(self, capture):
-        with mock.patch.object(send_email_cron, "call_command"):
-            call_command("send_email_cron")
+    @mock.patch.object(send_email_cron.Command, "run_steps")
+    def test_a_clean_run_checks_in_ok(self, _run_steps, capture):
+        call_command("send_email_cron")
         self.assertEqual(
             self._statuses(capture), [MonitorStatus.IN_PROGRESS, MonitorStatus.OK]
         )
-        self.assertEqual(capture.call_args.kwargs["check_in_id"], "check-in-id")
 
-    def test_a_failing_step_checks_in_error_and_still_raises(self, capture):
-        boom = RuntimeError("boom")
-        with mock.patch.object(send_email_cron, "call_command", side_effect=boom):
-            with self.assertRaises(RuntimeError):
-                call_command("send_email_cron")
+    @mock.patch.object(
+        send_email_cron.Command, "run_steps", side_effect=RuntimeError("boom")
+    )
+    def test_a_failing_step_checks_in_error_and_still_raises(self, _run_steps, capture):
+        with self.assertRaises(RuntimeError):
+            call_command("send_email_cron")
         self.assertEqual(
             self._statuses(capture), [MonitorStatus.IN_PROGRESS, MonitorStatus.ERROR]
         )

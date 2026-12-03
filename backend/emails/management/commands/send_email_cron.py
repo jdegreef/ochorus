@@ -59,6 +59,8 @@ class Command(BaseCommand):
     def handle(self, *args, **options):
         # A step that raises propagates out of this block, so the check-in is
         # "error" and the uncaught exception itself is reported as an issue.
+        # A step that catches its own error (audit_scan below) leaves the run
+        # "ok": if steps are isolated later, re-raise once after the last one.
         with sentry_sdk.monitor(
             monitor_slug=MONITOR_SLUG, monitor_config=MONITOR_CONFIG
         ):
