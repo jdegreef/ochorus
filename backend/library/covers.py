@@ -818,16 +818,23 @@ def ink_contrast(plate, slug: str, rows: dict) -> dict:
 #: `tests_fixture` fails an edition that has neither.
 VOLUME_NAME_SERIES = frozenset({"tell-me-the-story", "they-were-young", "anchored"})
 
+#: Series whose cover sets the series name as the kicker over the book's OWN
+#: title (the `woodcut` and `chain` layouts, 2026-12): each edition carries the
+#: series, in its language, as `cover_byline`.
+SERIES_KICKER = frozenset({"a-cloud-of-praying-witnesses", "the-golden-chain"})
+
 
 def volume_cover_fields(series_slug: str, title: str, subtitle: str, series_name: str) -> dict[str, str]:
     """``cover_title`` and ``cover_byline`` for an edition of one of
-    ``VOLUME_NAME_SERIES``, read from its own title and subtitle; ``{}`` for
-    any other book. A field that cannot be read is left empty.
+    ``VOLUME_NAME_SERIES``, read from its own title and subtitle; only the
+    ``cover_byline`` for one of ``SERIES_KICKER``; ``{}`` for any other book. A field that cannot be read is left empty.
 
     The volume's name ends the title ("Tell Me the Story – Book 1: In the
     Beginning", fr "… – Livre 1 : Au commencement") — except Anchored's, whose
     title is "Anchored – 30 Days with God for Teens – Book 1" and whose name
     opens the subtitle ("Is It True? Who Am I? …", "Real Life: faith for …")."""
+    if series_slug in SERIES_KICKER:
+        return {"cover_byline": series_name}
     if series_slug not in VOLUME_NAME_SERIES:
         return {}
     if series_slug == "anchored":

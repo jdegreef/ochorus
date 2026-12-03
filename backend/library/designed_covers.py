@@ -322,12 +322,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     ),
         source="df182354203c95fb652f66605aca61511ebf76b1c2f3a4f1dc4930249cfde4c7",
     ),
-    "a-retrospect-teens": Ground(0.502, 0.89, 0.14, 1.35, foot=0.10, erase=(
-        Erase(0.20, 0.555, 0.80, 0.575, "light"),
-        Erase(0.17, 0.598, 0.83, 0.638, "light"),
-    ),
-        source="4b6813f19ad8ca22775338f4ed812187306dd7e3b9a9f497a36f27aa6ea0f444",
-    ),
     # A night sea: the breaking wave and the moon's track on the water, from
     # under "Smith" to above the wordmark. Framed, so the 0.20 inset crops IN
     # (the edges are near-black sea) and the wave sits below the centred title;
@@ -338,12 +332,6 @@ DERIVED_GROUND: dict[str, Ground] = {
         Erase(0.10, 0.640, 0.90, 0.680, "light"),
     ),
         source="8a499dcd89376c202a5eaf63356f33b66b350eff6555b59f7992585a94ded811",
-    ),
-    "amanda-smith-autobiography-teens": Ground(0.567, 0.92, 0.20, 1.80, foot=0.08, erase=(
-        Erase(0.20, 0.598, 0.80, 0.618, "light"),
-        Erase(0.17, 0.640, 0.83, 0.680, "light"),
-    ),
-        source="e8edd6cb79044d4d6ee9d5552e641256c0b4f75a35c6e6c7488b43cb475cb5fc",
     ),
     "baptism-with-the-holy-spirit": Ground(0.41, 0.84, 0.11, 1.15, foot=0.40,
         source="d7a50b3b4aef331a353c928d60f5a0a4db8328429a9e024e80dab6f11a8d9667",
@@ -401,12 +389,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     ),
         source="9250c3a997cdeff08f92539bc745ab5ee7adb483788d16e610c2b924125c98fe",
     ),
-    "pilgrims-progress-teens": Ground(0.563, 0.92, 0.05, 1.80, foot=0.30, erase=(
-        Erase(0.20, 0.578, 0.80, 0.598, "light"),
-        Erase(0.17, 0.620, 0.83, 0.660, "light"),
-    ),
-        source="5e38bc71fc780ffdba0c2c3ee3df4276c2f47e5f6f6d9323667005641a3df66a",
-    ),
     # The whole stream between the title (~0.20) and the URL (~0.93), with the
     # "Walking by Faith" subtitle painted out of the water. The last recipe
     # cropped IN to the centre 40% to avoid a blurred extension, which cost a
@@ -429,9 +411,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     # centres them in. (The children's edition wore a pixel-identical designed
     # cover and this same crop until 2026-10-30; it now has a drawn ground of
     # its own, `curated_art.ORIGINAL_GROUND`, so the two can be told apart.)
-    "talks-to-the-farmer-teens": Ground(0.602, 0.928, 0.10, 1.30, foot=0.25,
-        source="476d31c3de2cf2a401fe72bc31f1faa26b96128a0834610a7f7a9ea257591d2c",
-    ),
     # A golden sunset with an eagle. The bird flies between the lines of the
     # title, so the old crop settled for the sky below the subtitle — and the
     # translations of "Soar Like the Eagle" had no eagle. The ends of "LIKE
@@ -473,12 +452,6 @@ DERIVED_GROUND: dict[str, Ground] = {
         Erase(0.08, 0.607, 0.92, 0.650, "light"),
     ),
         source="71984f6a7041ad1bd19388512f88044e57e62efc49823a2f38bc2c2c7e834ba1",
-    ),
-    "the-life-of-trust-teens": Ground(0.57, 0.922, 0.22, 2.20, foot=0.10, erase=(
-        Erase(0.20, 0.605, 0.80, 0.625, "light"),
-        Erase(0.17, 0.646, 0.83, 0.687, "light"),
-    ),
-        source="65c2b20e3fa9bdd79b0ae99354579b4a81ade87f573cba9e7d9db495bbe892cf",
     ),
     # A dusk seascape: the band between the lower title rule (~0.57) and the
     # Ochorus wordmark on the water (~0.88) is pure sunset over sea — sky
@@ -561,17 +534,15 @@ DESIGNED_BY_SLUG: dict[str, str] = {
 #: and #23, approved by the founder): full-size, but an older generation, with
 #: an OCHORUS text wordmark where every other cover carries the lockup, while
 #: their own translations already wore the painting with live type and the
-#: edition ribbon. Their files stay frozen as the source of the crop.
+#: edition ribbon. Their files stay frozen as the source of the crop. The five
+#: of them that are Straight Talk books (``*-teens``) left this tier on
+#: 2026-12 for the series' own drawn ground (`curated_art.ORIGINAL_GROUND`);
+#: their designed files stay frozen and unworn.
 ENGLISH_ON_GROUND: frozenset[str] = frozenset({
     "a-retrospect-children",
-    "a-retrospect-teens",
     "amanda-smith-autobiography-children",
-    "amanda-smith-autobiography-teens",
     "pilgrims-progress-children",
-    "pilgrims-progress-teens",
-    "talks-to-the-farmer-teens",
     "the-life-of-trust-children",
-    "the-life-of-trust-teens",
     "clothed-with-strength-and-dignity",
     "feasting-at-the-table",
     "godliness",
