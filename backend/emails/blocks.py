@@ -5,7 +5,8 @@ an ordered list of typed blocks. Every block is structured data, never HTML: the
 template escapes all of it, so there is still nothing to sanitize.
 
 * Layout blocks carry their own words: ``heading``, ``text`` (blank lines split
-  paragraphs), ``button`` (label + a reader-site path), ``divider``, ``quote``.
+  paragraphs; ``**bold**`` and ``*italic*`` — see :func:`inline_html`), ``button``
+  (label + a reader-site path), ``divider``, ``quote``.
 * ``continue_reading`` is the reader's OWN book in progress — their most recent
   unfinished book, at the chapter they reached — so it differs per recipient and
   is left out for a reader with nothing in progress.
@@ -35,9 +36,12 @@ render through the one template.
 
 from __future__ import annotations
 
+import re
 from types import SimpleNamespace
 
 from django.db import models
+from django.utils.html import escape
+from django.utils.safestring import SafeString, mark_safe
 
 from library.chapter_urls import chapter_segment
 
@@ -110,6 +114,20 @@ BOOK_ROW_MAX = 3
 #: Guards against a runaway payload; far above any real email.
 MAX_BLOCKS = 60
 MAX_TEXT = 5000
+
+
+# ``**bold**`` and ``*italic*``: a marker must touch a word on its inner side,
+# so a lone ``*`` (a footnote, ``5 * 3``) is left as written.
+_BOLD = re.compile(r"\*\*(?=\S)(.+?)(?<=\S)\*\*")
+_ITALIC = re.compile(r"(?<![*\w])\*(?=[^\s*])(.+?)(?<=[^\s*])\*(?![*\w])")
+
+
+def inline_html(text: str) -> SafeString:
+    """A text block's paragraph as HTML: escaped first — so nothing a writer
+    types becomes markup — then ``**bold**`` → ``<strong>`` and ``*italic*`` →
+    ``<em>``. The only markup a text block can carry."""
+    html = _BOLD.sub(r"<strong>\1</strong>", escape(text))
+    return mark_safe(_ITALIC.sub(r"<em>\1</em>", html))  # noqa: S308 — escaped above
 
 
 def clean(blocks) -> list[dict]:
@@ -630,7 +648,7 @@ def resolve(
             # Blank lines separate paragraphs; single breaks stay in one.
             raw = b.get("text", "").replace("\r\n", "\n").split("\n\n")
             paras = [paragraph(p.strip()) for p in raw]
-            paras = [p for p in paras if p]
+            paras = [inline_html(p) for p in paras if p]
             if paras:
                 out.append({"type": kind, "paragraphs": paras})
         else:

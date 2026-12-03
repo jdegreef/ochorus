@@ -40,12 +40,18 @@ class WelcomeOverviewTests(_Clean):
             "free online library of classic Christian books",
             "Victoria, Canada and Kampala, Uganda",
             "What you&#x27;ll find",
-            "Biographies: the lives of the men and women behind the books.",
+            "BOOKS: the great works",
+            "BIOGRAPHIES: the lives of the men and women behind the books.",
+            "<em>to put the great Christian classics in the hands of readers "
+            "everywhere, at no cost.</em>",
+            "<strong>free to read, free to keep, with no ads and nothing to "
+            "unlock.</strong>",
             "Start reading",
             "https://ochorus.test/welcome",
         ):
             self.assertIn(words, email.html)
         self.assertNotIn("{first_name}", email.html)
+        self.assertNotIn("*", email.html)
         self.assertEqual(email.html.count("<hr"), 2, "two dividers")
 
     def test_a_language_not_rolled_out_keeps_its_own_short_welcome(self):

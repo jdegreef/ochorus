@@ -75,24 +75,24 @@ LIFECYCLE: dict[str, dict[str, dict[str, object]]] = {
                     "text": "Ochorus is a free online library of classic Christian books, "
                     "sermons and biographies, in many languages. We are a ministry "
                     "founded in 2021, based in Victoria, Canada and Kampala, Uganda, "
-                    "with one mission: to put the great Christian classics in the "
-                    "hands of readers everywhere, at no cost.",
+                    "with one mission: *to put the great Christian classics in the "
+                    "hands of readers everywhere, at no cost.*",
                 },
                 {
                     "type": "text",
                     "text": "We find great Christian books in the public domain, edit them "
-                    "carefully for easy reading, and publish them here: free to read, "
-                    "free to keep, with no ads and nothing to unlock.",
+                    "carefully for easy reading, and publish them here: **free to read, "
+                    "free to keep, with no ads and nothing to unlock.**",
                 },
                 {"type": "divider"},
                 {"type": "heading", "text": "What you'll find"},
                 {
                     "type": "text",
-                    "text": "Books: the great works of prayer, devotion and the deeper "
+                    "text": "BOOKS: the great works of prayer, devotion and the deeper "
                     "life, from Andrew Murray to Thomas à Kempis.\n\n"
-                    "Sermons: timeless preaching from Charles Spurgeon and others.\n\n"
-                    "Reading plans: a few minutes a day, one chapter at a time.\n\n"
-                    "Biographies: the lives of the men and women behind the books.",
+                    "SERMONS: timeless preaching from Charles Spurgeon and others.\n\n"
+                    "READING PLANS: a few minutes a day, one chapter at a time.\n\n"
+                    "BIOGRAPHIES: the lives of the men and women behind the books.",
                 },
                 {"type": "divider"},
                 {
