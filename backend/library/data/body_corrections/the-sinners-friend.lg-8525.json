@@ -1,0 +1,53 @@
+{
+ "why": "Slips in Spurgeon's The Sinner's Friend found while translating it to Luganda (job #8525): OCR letter swaps and spacing (sinner’ s, Azccheus, pubhicans, dishononr, shal, he/be, 1/I, bath/hath, Wounds, mocks/rocks, you/yon) and a dropped possessive apostrophe.",
+ "replacements": [
+  [
+   "a sinner’ s blood",
+   "a sinner’s blood"
+  ],
+  [
+   "“Azccheus,” said Christ",
+   "“Zaccheus,” said Christ"
+  ],
+  [
+   "“friend of pubhicans and sinners,”",
+   "“friend of publicans and sinners,”"
+  ],
+  [
+   "You may, perhaps, dishononr his cross",
+   "You may, perhaps, dishonour his cross"
+  ],
+  [
+   "your bread shal be given you",
+   "your bread shall be given you"
+  ],
+  [
+   "will still he with you when you come",
+   "will still be with you when you come"
+  ],
+  [
+   "and 1 think you will say",
+   "and I think you will say"
+  ],
+  [
+   "He who bath “nothing to pay”",
+   "He who hath “nothing to pay”"
+  ],
+  [
+   "to heal the man’s Wounds.",
+   "to heal the man’s wounds."
+  ],
+  [
+   "break upon the mocks of time",
+   "break upon the rocks of time"
+  ],
+  [
+   "Go to you jail, and walk",
+   "Go to yon jail, and walk"
+  ],
+  [
+   "They tell “the sinners friend” what",
+   "They tell “the sinner’s friend” what"
+  ]
+ ]
+}
