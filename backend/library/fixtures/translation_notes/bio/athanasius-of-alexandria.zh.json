@@ -1,0 +1,15 @@
+{
+    "kind": "bio",
+    "slug": "athanasius-of-alexandria",
+    "language": "zh",
+    "job_issue": 10532,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Psalm 136:1b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 10
+        }
+    ]
+}
