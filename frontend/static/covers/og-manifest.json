@@ -32203,6 +32203,43 @@
 				590
 			]
 		},
+		"learning-to-pray-with-susanna-wesley": {
+			"ground": "f06587793394994c461f7ed02302ab08ebf8262b24c9297ff47e5c8b2440dcab",
+			"style": "originals",
+			"volume": "4",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 203, 311, 247],
+					[127, 281, 473, 357],
+					[153, 347, 447, 423],
+					[58, 413, 542, 489]
+				],
+				"subtitle": [
+					[151, 548, 449, 576],
+					[163, 576, 437, 604]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				191,
+				604
+			]
+		},
 		"lectures-to-my-students": {
 			"ground": "37427d61536e130bbc8758ffd215417b5fd83a18d2235b959f50e85cfb657284",
 			"style": "revival",
