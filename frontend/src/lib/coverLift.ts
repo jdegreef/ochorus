@@ -53,6 +53,7 @@ export const COVER_LIFT: Record<string, number> = {
 	'knots-untied': 1.05,
 	'large-catechism': 1.45,
 	'learning-to-pray-with-george-muller': 1.45,
+	'learning-to-pray-with-hudson-taylor': 1.45,
 	'letters-of-jerome': 1.20,
 	'letters-of-samuel-rutherford': 1.30,
 	'life-and-diary-of-david-brainerd': 1.45,

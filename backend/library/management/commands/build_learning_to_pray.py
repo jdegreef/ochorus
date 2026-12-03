@@ -1,9 +1,10 @@
-"""Build *Learning to Pray with George Müller* — Volume 1 of the house series
-*Learning to Pray With* — from its manuscript.
+"""Build a volume of the house series *Learning to Pray With* from its
+manuscript: Volume 1 is *Learning to Pray with George Müller*, Volume 2
+*Learning to Pray with Hudson Taylor*.
 
 A series for adults in which each volume follows one great man or woman of
-prayer through their whole life and lets them speak in their own words. This
-volume is an Introduction, twenty chapters in four parts (Foundations, The Life
+prayer through their whole life and lets them speak in their own words. Volume 1
+is an Introduction, twenty chapters in four parts (Foundations, The Life
 of Faith, The Disciplines That Sustained Him, Persevering to the End), a
 Conclusion and two appendices (a timeline and the sources). Every chapter opens
 with a scene from Müller's life, gives the background, draws three lessons
@@ -27,7 +28,14 @@ Fixture-driven: ``seed_books`` creates the book on the next deploy from
 ``fixtures/content/books/<slug>.en.json``. Idempotent. The series row lives in
 ``fixtures/content/series.json``.
 
+Volume 2 follows the same shape in five parts (named in its Introduction) and
+quotes Taylor from *A Retrospect* and his 1869 letter on the exchanged life,
+with the early CIM histories (Broomhall 1915, Guinness) and Howard Taylor's
+*Growth of a Soul* (1911) for the rest; later retellings (the praise meeting
+for the Seventy, the Hundred's large gifts) are told as such.
+
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 1
+    DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 2
 """
 
 from __future__ import annotations
@@ -135,6 +143,82 @@ VOLUMES: dict[int, dict[str, object]] = {
                 {
                     "question": "Which Bible translation does it use?",
                     "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Müller quotes Scripture in his own words, his wording is kept.",
+                },
+            ],
+        },
+    },
+    2: {
+        "slug": "learning-to-pray-with-hudson-taylor",
+        "book": {
+            "publication_year": 2026,
+            "title": "Learning to Pray with Hudson Taylor",
+            "subtitle": "Twenty lessons from a life of faith in China",
+            "cover_url": "/covers/art/learning-to-pray-with-hudson-taylor.jpg",
+            "cover_color": covers.ink_safe("#2a2433"),  # river water before dawn
+            "description": (
+                "Learn to pray by walking with Hudson Taylor, who founded the China Inland "
+                "Mission and asked no one but God for its workers and its money. Twenty "
+                "chapters follow his life from his mother's prayer behind a locked door to his "
+                "last days in Changsha: the last half-crown, the becalmed ship, one solitary "
+                "cash, the surrender on Brighton beach, the exchanged life, a summer of graves "
+                "and praying for the Seventy and the Hundred. Each chapter ends with a practice "
+                "for the week, a prayer and questions."
+            ),
+            "about_html": (
+                "<p>One June afternoon in 1849, a mother far from home locked herself "
+                "in a room and resolved not to leave it until God answered her prayers for her "
+                "son. That same afternoon, in Barnsley, seventeen-year-old Hudson Taylor picked up "
+                "a gospel tract and came to faith in Christ. He spent the rest of his life "
+                "learning “to move man, through God, by prayer alone,” and the China "
+                "Inland Mission he founded grew to hundreds of workers without ever asking anyone "
+                "but God for help. This book invites you to learn alongside him. It is Volume 2 "
+                "of Learning to Pray With, an Ochorus series in which each book walks with one "
+                "great man or woman of prayer.</p>"
+                "<p>Its twenty chapters move in five parts. Learning at Home follows his "
+                "conversion, his surrender and his early tests of faith in Hull and London. "
+                "Learning in China follows the voyage, the lonely first years, the robbery, the "
+                "Ningbo convert who asked why he had not come sooner, one solitary cash and his "
+                "marriage to Maria Dyer. A Mission Born in Prayer covers his years of burden in "
+                "England, the Sunday on Brighton beach and the Lammermuir party. The Secret of "
+                "Rest follows the exchanged life of 1869 and the grief of 1870. Enlarging the "
+                "Tent follows the appeals for the Eighteen, the Seventy and the Hundred, and his "
+                "last years.</p>"
+                "<p>Every chapter opens with a scene from Taylor's life, draws out three lessons, "
+                "brings them into the reader's own life, and ends with a practice for the week, "
+                "a written prayer and five questions for reflection or discussion. Taylor speaks "
+                "in his own words from A Retrospect and his letters, and stories that come to us "
+                "only through later retellings are told as such. A timeline and a list of "
+                "sources are at the back. Scripture is quoted from the Open Word Bible (OWB), "
+                "Balanced edition, which is dedicated to the public domain.</p>"
+            ),
+            "qa": [
+                {
+                    "question": "What is Learning to Pray with Hudson Taylor about?",
+                    "answer": "How Hudson Taylor learned to pray, and how we can learn from him. Twenty chapters follow his life from his conversion in 1849 to his death in 1905 and draw lessons on persevering prayer, surrender, trusting God for daily needs, praying for the lost, making needs known to God alone, resting in Christ, grief, and praying boldly for great things.",
+                },
+                {
+                    "question": "What is the Learning to Pray With series?",
+                    "answer": "A series of books on prayer, each built around one great man or woman of prayer. Each book follows one life from beginning to end, lets the person speak in their own words, and turns what they learned into practices for today. This second volume walks with Hudson Taylor; the first walks with George Müller.",
+                },
+                {
+                    "question": "How is each chapter laid out?",
+                    "answer": "Each chapter opens with a scene from Taylor's life and its background, draws out three lessons under What Was Happening, brings them into the present in Then and Now, and ends with a practice for the week, a written prayer and five questions for reflection or discussion.",
+                },
+                {
+                    "question": "How should I read it?",
+                    "answer": "One chapter a week works best. Read the chapter early in the week, do the practice each day, and come back to the questions at the end of the week. Keeping a prayer journal alongside the book will help you see God's answers over the twenty weeks.",
+                },
+                {
+                    "question": "Can I read it with a small group?",
+                    "answer": "Yes. The five questions at the end of every chapter are written to start a conversation, and the weekly practices can be shared and reported on when the group meets.",
+                },
+                {
+                    "question": "Are the stories about Taylor true?",
+                    "answer": "Wherever possible Taylor speaks for himself, from A Retrospect and his letters, with help from early public-domain histories of the China Inland Mission. A few popular stories, such as the praise meeting before the Seventy arrived, come to us only through later retellings, and the book says so plainly when it tells them.",
+                },
+                {
+                    "question": "Which Bible translation does it use?",
+                    "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Taylor quotes Scripture in his own words, his wording is kept.",
                 },
             ],
         },

@@ -2868,6 +2868,15 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "Müller's first hour of the day, given to the Word and prayer before the "
         "children's breakfast was in hand. No likeness.",
     ),
+    # Learning to Pray with Hudson Taylor (Ochorus Original, 2026-12-03), Vol. 2
+    # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
+    # scripts/original_grounds/learning_to_pray_taylor.py.
+    "learning-to-pray-with-hudson-taylor": Original(
+        "94c43e68b3b0663425f158d12c58b365c86a5e3885c7e84e9fa1307b7b58a379",
+        "A river junk on still water at first light, its sail half-lowered and "
+        "one lantern burning at the stern: Taylor travelling China's rivers by "
+        "boat, praying for the inland provinces. No likeness.",
+    ),
 }
 
 
