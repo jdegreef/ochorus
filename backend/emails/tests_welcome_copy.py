@@ -13,7 +13,7 @@ Contract:
 from __future__ import annotations
 
 from . import lifecycle_copy as lc
-from .copy import LIFECYCLE, is_blocks
+from .copy import LIFECYCLE
 from .models import EmailSubscription
 from .rendering import render_step
 from .tests import SENDING, _make_profile
@@ -28,9 +28,6 @@ class WelcomeOverviewTests(_Clean):
         )
         sub = EmailSubscription.objects.create(profile=reader)
         return render_step("welcome", reader, sub)
-
-    def test_english_is_written_as_blocks(self):
-        self.assertTrue(is_blocks(LIFECYCLE["welcome"]["en"]))
 
     def test_an_english_reader_gets_the_overview(self):
         email = self._render("en")

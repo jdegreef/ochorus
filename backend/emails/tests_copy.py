@@ -6,13 +6,12 @@ import re
 
 from django.test import SimpleTestCase
 
-from emails.blocks import WORD_FIELDS, clean
+from emails.blocks import WORD_FIELDS, clean, is_blocks
 from emails.copy import (
     COPY_DATA,
     DEFAULT_LOCALE,
     FRIEND,
     LIFECYCLE,
-    is_blocks,
     step_copy,
 )
 

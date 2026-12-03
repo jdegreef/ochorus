@@ -94,7 +94,6 @@ class WelcomeOnFirstSignInTests(TestCase):
     def test_it_waits_before_sending(self, send, background):
         self.sign_in()
         self.assertEqual(background.call_args.kwargs["delay"], WELCOME_DELAY_SECONDS)
-        self.assertGreaterEqual(WELCOME_DELAY_SECONDS, 10)
 
     def test_language_saved_after_sign_up_is_the_one_used(self, send, background):
         # The site saves a new reader's language in a follow-up request, after

@@ -104,7 +104,7 @@ def original(step: str, lang: str) -> dict | None:
         for b in blocks:
             if b["type"] == blocks_mod.BlockType.BUTTON:
                 b["path"] = LINK
-    return {"subject": str(text["subject"]), "preheader": str(text.get("preheader", "")), "blocks": blocks_mod.clean(blocks)}
+    return {"subject": str(text["subject"]), "preheader": str(text.get("preheader", "")), "blocks": blocks}
 
 
 def languages(step: str) -> list[str]:

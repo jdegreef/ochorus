@@ -740,11 +740,6 @@ def _load_copy_data() -> None:
 _load_copy_data()
 
 
-def is_blocks(text: dict) -> bool:
-    """Whether a copy block is written as designer blocks, not flat fields."""
-    return isinstance(text, dict) and "blocks" in text
-
-
 def step_copy(step: str, locale: str) -> dict[str, object]:
     """The copy for ``step`` in ``locale``, falling back to English."""
     by_locale = LIFECYCLE[step]

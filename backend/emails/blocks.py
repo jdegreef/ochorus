@@ -182,11 +182,16 @@ def legacy_blocks(block: dict) -> list[dict]:
     return out
 
 
+def is_blocks(block) -> bool:
+    """Whether a language's content is written as blocks, not the old fixed fields."""
+    return isinstance(block, dict) and "blocks" in block
+
+
 def blocks_for(block: dict) -> list[dict]:
     """A language's blocks: its ``blocks`` list, else its legacy fields read as
     blocks — cleaned either way, so a malformed old row (a null paragraph, a
     number for a heading) renders as text instead of raising mid-send."""
-    if "blocks" in block:
+    if is_blocks(block):
         return clean(block["blocks"])
     return clean(legacy_blocks(block))
 
