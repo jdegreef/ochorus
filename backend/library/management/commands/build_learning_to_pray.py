@@ -1,0 +1,247 @@
+"""Build *Learning to Pray with George Müller* — Volume 1 of the house series
+*Learning to Pray With* — from its manuscript.
+
+A series for adults in which each volume follows one great man or woman of
+prayer through their whole life and lets them speak in their own words. This
+volume is an Introduction, twenty chapters in four parts (Foundations, The Life
+of Faith, The Disciplines That Sustained Him, Persevering to the End), a
+Conclusion and two appendices (a timeline and the sources). Every chapter opens
+with a scene from Müller's life, gives the background, draws three lessons
+under "What Was Happening", and ends with the same five sections
+(``REQUIRED``).
+
+Müller and his biographer A. T. Pierson are quoted from their public-domain
+works (the *Narrative*, *The Life of Trust*, *Answers to Prayer* and Pierson's
+*George Müller of Bristol*, all in the library). Stories that reach us only
+through later retellings, such as the fog off Newfoundland, are told as such.
+Scripture is quoted from the Open Word Bible (OWB), Balanced edition (CC0),
+each quotation checked against ``data/bible/owb-en-b.json.gz``.
+
+The prose is committed as Markdown under
+``data/learning-to-pray-with/<slug>.md`` (Ochorus's own writing, nothing
+fetched) in the closed Markdown subset of ``build_rooted.parse``, plus one
+extension: a ``#### `` line is a sub-heading (``<h3>``) under a ``### ``
+section (``<h2>``).
+
+Fixture-driven: ``seed_books`` creates the book on the next deploy from
+``fixtures/content/books/<slug>.en.json``. Idempotent. The series row lives in
+``fixtures/content/series.json``.
+
+    DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 1
+"""
+
+from __future__ import annotations
+
+import re
+
+from django.core.management.base import BaseCommand, CommandError
+from django.db import transaction
+
+from library import covers, english_audit
+from library.content_fixtures import book_sort_order
+from library.corrections import settled_chapter_body
+from library.ingest import clean_fragment, word_count
+from library.management.commands.build_faithful_with_little import ATTRIBUTION
+from library.management.commands.build_rooted import AUTHOR_SLUG, DATA_DIR, parse
+from library.models import Author, Book, Chapter, Series
+from library.quote_marks import convert
+
+SERIES_SLUG = "learning-to-pray-with"
+SERIES_DIR = DATA_DIR / SERIES_SLUG
+CHAPTERS = 20
+APPENDICES = 2
+
+# The sections every chapter carries; a chapter missing one is a broken page.
+REQUIRED = ("Then and Now", "A Prayer", "For Reflection or Discussion")
+# The week's practice is named in its heading: "Practice This Week: Pray a Promise".
+REQUIRED_OPENINGS = ("Practice This Week: ",)
+# The lesson section ("What Was Happening", in a few chapters named for its
+# place) teaches three lessons, each under its own sub-heading.
+LESSONS = 3
+
+# A ``#### `` line, which ``parse`` would refuse, travels through it as a
+# marked paragraph and comes out as an <h3>.
+_H3_MARK = "§H3§ "
+_H3_PARA = re.compile(rf"<p>{_H3_MARK}(.+?)</p>")
+
+VOLUMES: dict[int, dict[str, object]] = {
+    1: {
+        "slug": "learning-to-pray-with-george-muller",
+        "book": {
+            "publication_year": 2026,
+            "title": "Learning to Pray with George Müller",
+            "subtitle": "Twenty lessons from a life of answered prayer",
+            "cover_url": "/covers/art/learning-to-pray-with-george-muller.jpg",
+            "cover_color": covers.ink_safe("#3a2f24"),  # a Bristol stone brown
+            "description": (
+                "Learn to pray by walking with George Müller, who cared for more than ten "
+                "thousand orphans in Bristol without ever asking anyone but God for help. "
+                "Twenty chapters follow his life from a prayer meeting in Halle to his last "
+                "evening on Ashley Down: the empty orphan house, daily bread, telling no one "
+                "but God, the first business of the day, the broken boiler, praying for friends "
+                "for decades, and grief held in faith. Each chapter ends with a practice for "
+                "the week, a prayer and questions."
+            ),
+            "about_html": (
+                "<p>In November 1825 a restless, dishonest young student in Halle went with a "
+                "friend to a prayer meeting in a private house. He had never seen anyone kneel "
+                "to pray. That evening he did, and he spent the next seventy-two years learning "
+                "to pray. George Müller went on to care for more than ten thousand orphans in "
+                "Bristol without ever asking anyone but God for the money, and he wrote down "
+                "what he asked and what God gave. This book invites you to learn alongside him. "
+                "It is Volume 1 of Learning to Pray With, an Ochorus series in which each book "
+                "walks with one great man or woman of prayer.</p>"
+                "<p>Its twenty chapters move in four parts. Foundations shows how Müller learned "
+                "to pray: his conversion, his discovery of the Bible, his decision to depend on "
+                "God alone and the beginning of the orphan work. The Life of Faith follows the "
+                "lean years, when the children were fed one meal at a time. The Disciplines That "
+                "Sustained Him looks at the habits behind the answers: meditating on Scripture "
+                "before praying, seeking God's will, praying for people by name and his five "
+                "conditions of prevailing prayer. Persevering to the End follows him through "
+                "giving, grief, bold faith, old age and death.</p>"
+                "<p>Every chapter opens with a scene from Müller's life, draws out three lessons, "
+                "brings them into the reader's own life, and ends with a practice for the week, "
+                "a written prayer and five questions for reflection or discussion. Müller and "
+                "his biographer A. T. Pierson are quoted from their own writings, and stories "
+                "that come to us only through later retellings are told as such. A timeline and "
+                "a list of sources are at the back. Scripture is quoted from the Open Word Bible "
+                "(OWB), Balanced edition, which is dedicated to the public domain.</p>"
+            ),
+            "qa": [
+                {
+                    "question": "What is Learning to Pray with George Müller about?",
+                    "answer": "How George Müller learned to pray, and how we can learn from him. Twenty chapters follow his life from his conversion in 1825 to his death in 1898 and draw lessons on specific prayer, praying God's promises, daily dependence, meditating on Scripture before praying, seeking God's will, praying for others by name, giving, grief and persevering to the end.",
+                },
+                {
+                    "question": "What is the Learning to Pray With series?",
+                    "answer": "A series of books on prayer, each built around one great man or woman of prayer. Each book follows one life from beginning to end, lets the person speak in their own words, and turns what they learned into practices for today. This first volume walks with George Müller.",
+                },
+                {
+                    "question": "How is each chapter laid out?",
+                    "answer": "Each chapter opens with a scene from Müller's life and its background, draws out three lessons under What Was Happening, brings them into the present in Then and Now, and ends with a practice for the week, a written prayer and five questions for reflection or discussion.",
+                },
+                {
+                    "question": "How should I read it?",
+                    "answer": "One chapter a week works best. Read the chapter early in the week, do the practice each day, and come back to the questions at the end of the week. The book asks you to keep a prayer journal from the first chapter, writing down what you ask and what God does.",
+                },
+                {
+                    "question": "Can I read it with a small group?",
+                    "answer": "Yes. The five questions at the end of every chapter are written to start a conversation, and the weekly practices can be shared and reported on when the group meets.",
+                },
+                {
+                    "question": "Are the stories about Müller true?",
+                    "answer": "Wherever possible Müller speaks for himself, from his own Narrative and from Pierson's 1899 biography. A few popular stories, such as the fog that lifted at sea, come to us only through later retellings, and the book says so plainly when it tells them.",
+                },
+                {
+                    "question": "Which Bible translation does it use?",
+                    "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Müller quotes Scripture in his own words, his wording is kept.",
+                },
+            ],
+        },
+    },
+}
+
+
+def manuscript_chapters(text: str) -> list[tuple[str, str]]:
+    """``parse`` with ``#### `` sub-headings carried through as ``<h3>``."""
+    marked = "\n".join(
+        _H3_MARK + line[5:] if line.startswith("#### ") else line
+        for line in text.splitlines()
+    )
+    return [
+        (title, _H3_PARA.sub(r"<h3>\1</h3>", body)) for title, body in parse(marked)
+    ]
+
+
+def check_shape(chapters: list[tuple[str, str]]) -> None:
+    """Introduction, twenty chapters, Conclusion, two appendices — each chapter in full shape."""
+    titles = [title for title, _ in chapters]
+    if (
+        len(titles) != CHAPTERS + 2 + APPENDICES
+        or not titles[0].startswith("Introduction")
+        or not titles[1 + CHAPTERS].startswith("Conclusion")
+        or not all(t.startswith("Appendix") for t in titles[2 + CHAPTERS :])
+    ):
+        raise CommandError(
+            f"manuscript is not Introduction, {CHAPTERS} chapters, Conclusion, {APPENDICES} appendices: {titles}"
+        )
+    for title, body in chapters:
+        if _H3_MARK in body:
+            raise CommandError(f"{title!r}: a sub-heading outside its own line.")
+    for title, body in chapters[1 : 1 + CHAPTERS]:
+        missing = [label for label in REQUIRED if f"<h2>{label}</h2>" not in body]
+        missing += [label for label in REQUIRED_OPENINGS if f"<h2>{label}" not in body]
+        if body.count("<h3>") < LESSONS:
+            missing.append(f"{LESSONS} lessons")
+        if missing:
+            raise CommandError(f"{title!r}: missing {missing}.")
+
+
+class Command(BaseCommand):
+    help = "Build a volume of Learning to Pray With from its manuscript (dev DB); then serialize the fixture."
+
+    def add_arguments(self, parser):
+        parser.add_argument("volume", type=int)
+
+    @transaction.atomic
+    def handle(self, *args, **opts):
+        volume = opts["volume"]
+        if volume not in VOLUMES:
+            raise CommandError(f"no volume {volume}; known: {sorted(VOLUMES)}")
+        meta = VOLUMES[volume]
+        slug = meta["slug"]
+        try:
+            author = Author.objects.get(slug=AUTHOR_SLUG)
+        except Author.DoesNotExist as exc:
+            raise CommandError(
+                f"author {AUTHOR_SLUG!r} not found — seed authors.json first."
+            ) from exc
+        try:
+            series = Series.objects.get(slug=SERIES_SLUG)
+        except Series.DoesNotExist as exc:
+            raise CommandError(
+                f"series {SERIES_SLUG!r} not found — load series.json first."
+            ) from exc
+
+        chapters = manuscript_chapters((SERIES_DIR / f"{slug}.md").read_text())
+        check_shape(chapters)
+
+        content = {
+            "author": author,
+            "attribution": ATTRIBUTION,
+            "source_url": "",
+            "series": series,
+            "series_position": volume,
+            **meta["book"],
+        }
+        book, created = Book.objects.update_or_create(
+            slug=slug,
+            language="en",
+            defaults=content,
+            create_defaults={
+                **content,
+                "source_type": Book.SourceType.PUBLIC_DOMAIN,
+                "is_published": True,
+                "sort_order": book_sort_order(slug),
+            },
+        )
+        book.chapters.all().delete()
+
+        total = 0
+        for order, (title, body) in enumerate(chapters, start=1):
+            body, _ = convert(clean_fragment(body), outer_guillemets=False)
+            body = settled_chapter_body(slug, order, body)
+            title, _ = convert(title, outer_guillemets=False)
+            wc = word_count(body)
+            total += wc
+            Chapter.objects.create(book=book, order=order, title=title, body_html=body)
+            self.stdout.write(f"  ch {order}: {title[:56]:56} {wc:>4} words")
+
+        book.refresh_from_db()
+        english_audit.report(self, english_audit.audit_book(book), book.slug)
+        verb = "Created" if created else "Rebuilt"
+        self.stdout.write(
+            self.style.SUCCESS(
+                f"{verb} {book.title!r} — {book.chapter_count} chapters, {total} words"
+            )
+        )
