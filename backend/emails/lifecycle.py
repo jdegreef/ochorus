@@ -101,7 +101,9 @@ class LifecycleStep:
 
 #: Ordered — the sweep sends the first unsent step whose predicate is true.
 STEPS: list[LifecycleStep] = [
-    LifecycleStep(WELCOME_STEP, lambda c: True),
+    # Not at once: the site saves a new reader's language a moment after the
+    # profile is created (see send_welcome_soon), so the sweep waits as long.
+    LifecycleStep(WELCOME_STEP, lambda c: c.age_days * 86400 >= WELCOME_DELAY_SECONDS),
     LifecycleStep(
         PLAN_STEP, lambda c: c.age_days >= _PLAN_AFTER_DAYS and not c.has_plan
     ),
@@ -301,8 +303,11 @@ def send_welcome_soon(profile) -> None:
     would greet a Spanish reader in English.
     """
     profile_id = profile.pk
+    # robust: inside an atomic block the callback runs at commit, outside the
+    # caller's try/except — a thread that can't start must not fail sign-in.
     transaction.on_commit(
         lambda: _in_background(
             _send_welcome_by_id, profile_id, delay=WELCOME_DELAY_SECONDS
-        )
+        ),
+        robust=True,
     )

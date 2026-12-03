@@ -116,17 +116,23 @@ MAX_BLOCKS = 60
 MAX_TEXT = 5000
 
 
-# ``**bold**`` and ``*italic*``: a marker must touch a word on its inner side,
-# so a lone ``*`` (a footnote, ``5 * 3``) is left as written.
-_BOLD = re.compile(r"\*\*(?=\S)(.+?)(?<=\S)\*\*")
-_ITALIC = re.compile(r"(?<![*\w])\*(?=[^\s*])(.+?)(?<=[^\s*])\*(?![*\w])")
+# ``***both***``, ``**bold**`` and ``*italic*``: a marker must touch a word on
+# its inner side, so a lone ``*`` (a footnote, ``5 * 3``) is left as written; an
+# italic marker must not sit inside a Latin word (``snake*case*name``), but may
+# sit against CJK text, which has no spaces. Spans may cross a line break.
+_BOTH = re.compile(r"\*\*\*(?=\S)(.+?)(?<=\S)\*\*\*", re.DOTALL)
+_BOLD = re.compile(r"\*\*(?=\S)(.+?)(?<=\S)\*\*", re.DOTALL)
+_ITALIC = re.compile(
+    r"(?<![*A-Za-z0-9])\*(?=[^\s*])(.+?)(?<=[^\s*])\*(?![*A-Za-z0-9])", re.DOTALL
+)
 
 
 def inline_html(text: str) -> SafeString:
     """A text block's paragraph as HTML: escaped first — so nothing a writer
-    types becomes markup — then ``**bold**`` → ``<strong>`` and ``*italic*`` →
-    ``<em>``. The only markup a text block can carry."""
-    html = _BOLD.sub(r"<strong>\1</strong>", escape(text))
+    types becomes markup — then ``***both***``, ``**bold**`` → ``<strong>`` and
+    ``*italic*`` → ``<em>``. The only markup a text block can carry."""
+    html = _BOTH.sub(r"<strong><em>\1</em></strong>", escape(text))
+    html = _BOLD.sub(r"<strong>\1</strong>", html)
     return mark_safe(_ITALIC.sub(r"<em>\1</em>", html))  # noqa: S308 — escaped above
 
 

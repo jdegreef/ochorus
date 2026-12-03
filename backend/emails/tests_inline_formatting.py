@@ -44,3 +44,18 @@ class InlineFormattingTests(SimpleTestCase):
             inline_html("Grace and peace,\n*The team*"),
             "Grace and peace,\n<em>The team</em>",
         )
+
+    def test_italic_and_bold_work_against_cjk_text(self):
+        self.assertEqual(
+            inline_html("使命は*世界中の読者*です"), "使命は<em>世界中の読者</em>です"
+        )
+        self.assertEqual(inline_html("我们的*使命*是"), "我们的<em>使命</em>是")
+        self.assertEqual(inline_html("免费**阅读**"), "免费<strong>阅读</strong>")
+
+    def test_bold_italic_nests_properly(self):
+        self.assertEqual(
+            inline_html("***Free forever***"), "<strong><em>Free forever</em></strong>"
+        )
+
+    def test_a_span_may_cross_a_line_break(self):
+        self.assertEqual(inline_html("**two\nlines**"), "<strong>two\nlines</strong>")

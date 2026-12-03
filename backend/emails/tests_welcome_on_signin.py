@@ -16,6 +16,7 @@ from unittest import mock
 
 import jwt
 from django.test import TestCase, override_settings
+from django.utils import timezone
 from rest_framework.test import APIRequestFactory
 
 from accounts.authentication import SupabaseJWTAuthentication
@@ -124,6 +125,11 @@ class WelcomeOnFirstSignInTests(TestCase):
             profile = self.sign_in()
         send.side_effect = None
         send.return_value = "resend-retry"
+        # The sweep's welcome waits as long as the sign-in one does.
+        UserProfile.objects.filter(pk=profile.pk).update(
+            created_at=timezone.now() - timedelta(seconds=WELCOME_DELAY_SECONDS)
+        )
+        profile.refresh_from_db()
         message = send_due(profile)
         self.assertEqual(message.status, SendStatus.SENT)
         self.assertEqual(message.lifecycle_step, "welcome")
