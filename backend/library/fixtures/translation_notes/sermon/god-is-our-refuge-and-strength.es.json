@@ -1,0 +1,213 @@
+{
+ "kind": "sermon",
+ "slug": "god-is-our-refuge-and-strength",
+ "language": "es",
+ "job_issue": 8621,
+ "references": [
+  {
+   "reference": "Luke 21:26",
+   "status": "self_rendered",
+   "block_index": 1
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "source_file": "all-of-grace.es.json",
+   "block_index": 2
+  },
+  {
+   "reference": "1 Corinthians 13:1",
+   "status": "mined",
+   "source_file": "feasting-at-the-table.es.json",
+   "block_index": 6
+  },
+  {
+   "reference": "Deuteronomy 6:4",
+   "status": "mined",
+   "source_file": "religious-affections.es.json",
+   "block_index": 8
+  },
+  {
+   "reference": "Deuteronomy 6:5",
+   "status": "mined",
+   "source_file": "religious-affections.es.json",
+   "block_index": 8
+  },
+  {
+   "reference": "Psalm 23:1",
+   "status": "mined",
+   "source_file": "our-daily-walk.es.json",
+   "block_index": 21
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "source_file": "hurlbuts-life-of-christ.es.json",
+   "block_index": 22
+  },
+  {
+   "reference": "Proverbs 18:10",
+   "status": "self_rendered",
+   "block_index": 29
+  },
+  {
+   "reference": "Matthew 25:31",
+   "status": "self_rendered",
+   "block_index": 41
+  },
+  {
+   "reference": "Matthew 25:32",
+   "status": "self_rendered",
+   "block_index": 41
+  },
+  {
+   "reference": "Jeremiah 31:35",
+   "status": "self_rendered",
+   "block_index": 48
+  },
+  {
+   "reference": "Jeremiah 31:36",
+   "status": "self_rendered",
+   "block_index": 48
+  },
+  {
+   "reference": "Jeremiah 31:37",
+   "status": "self_rendered",
+   "block_index": 48
+  },
+  {
+   "reference": "Revelation 7:9",
+   "status": "self_rendered",
+   "block_index": 63
+  },
+  {
+   "reference": "Revelation 7:10",
+   "status": "self_rendered",
+   "block_index": 63
+  },
+  {
+   "reference": "Psalm 46:1",
+   "status": "mined",
+   "source_file": "cheque-book.es.json",
+   "block_index": 72
+  },
+  {
+   "reference": "Psalm 115:16",
+   "status": "self_rendered",
+   "block_index": 72
+  },
+  {
+   "reference": "Genesis 2:7",
+   "status": "self_rendered",
+   "block_index": 76
+  },
+  {
+   "reference": "John 1:14",
+   "status": "mined",
+   "source_file": "evening-by-evening.es.json",
+   "block_index": 78
+  },
+  {
+   "reference": "Matthew 16:18",
+   "status": "mined",
+   "source_file": "the-key-in-my-hand.es.json",
+   "block_index": 94
+  },
+  {
+   "reference": "Acts 14:17",
+   "status": "self_rendered",
+   "block_index": 97
+  },
+  {
+   "reference": "Matthew 24:22",
+   "status": "mined",
+   "source_file": "treatises-of-cyprian.es.json",
+   "block_index": 99
+  },
+  {
+   "reference": "Acts 9:6",
+   "status": "mined",
+   "source_file": "essentials-of-prayer.es.json",
+   "block_index": 88
+  },
+  {
+   "reference": "Matthew 4:10",
+   "status": "self_rendered",
+   "block_index": 89
+  },
+  {
+   "reference": "Psalm 46:2",
+   "status": "mined",
+   "source_file": "days-of-heaven-upon-earth.es.json",
+   "block_index": 112
+  },
+  {
+   "reference": "Psalm 46:3",
+   "status": "self_rendered",
+   "block_index": 112
+  },
+  {
+   "reference": "Psalm 46:4",
+   "status": "self_rendered",
+   "block_index": 112
+  },
+  {
+   "reference": "Psalm 46:5",
+   "status": "mined",
+   "source_file": "a-short-and-easy-method-of-prayer.es.json",
+   "block_index": 112
+  },
+  {
+   "reference": "Psalm 46:6",
+   "status": "self_rendered",
+   "block_index": 113
+  },
+  {
+   "reference": "Psalm 46:7",
+   "status": "self_rendered",
+   "block_index": 113
+  },
+  {
+   "reference": "Psalm 46:8",
+   "status": "self_rendered",
+   "block_index": 113
+  },
+  {
+   "reference": "Psalm 46:9",
+   "status": "self_rendered",
+   "block_index": 114
+  },
+  {
+   "reference": "Psalm 46:10a",
+   "status": "mined",
+   "source_file": "a-short-and-easy-method-of-prayer.es.json",
+   "block_index": 115
+  },
+  {
+   "reference": "Psalm 46:10b",
+   "status": "self_rendered",
+   "block_index": 115
+  },
+  {
+   "reference": "Revelation 5:12",
+   "status": "self_rendered",
+   "block_index": 116
+  },
+  {
+   "reference": "Revelation 5:13",
+   "status": "self_rendered",
+   "block_index": 116
+  },
+  {
+   "reference": "Psalm 127:2",
+   "status": "mined",
+   "source_file": "cheque-book.es.json",
+   "block_index": 117
+  },
+  {
+   "reference": "Psalm 3:5",
+   "status": "self_rendered",
+   "block_index": 118
+  }
+ ]
+}
