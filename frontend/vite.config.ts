@@ -5,6 +5,7 @@ import { sveltekit } from '@sveltejs/kit/vite';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig, type Plugin } from 'vite';
 import { APP, appAssetOrigin } from './app-target.js';
+import { cjkFontsPlugin } from './cjk-fonts.js';
 
 /**
  * Force absolute `/_app/immutable/…` URLs in client JS chunks.
@@ -83,6 +84,7 @@ export default defineConfig(({ isSsrBuild }) => ({
 			strategy: ['url', 'cookie', 'baseLocale']
 		}),
 		...(APP ? [appSkipsEntries()] : []),
+		cjkFontsPlugin({ app: APP }),
 		sveltekit(),
 		absoluteAssetUrls()
 	],

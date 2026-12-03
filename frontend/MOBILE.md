@@ -8,7 +8,7 @@ The phone apps are the same SvelteKit reader as the website, wrapped by
 | Output | `build/` — every public page prerendered for SEO, plus a `200.html` shell | `build-app/` — one `index.html` shell, nothing prerendered |
 | Content | baked in at build + live API | live API (`https://api.ochorus.com`) |
 | Images | served by the site itself | loaded from `https://ochorus.com`, not bundled (see below) |
-| Size | everything under `static/` | ~20 MB, capped at 24 MB (`bundle-budget.json` `appBundle`) |
+| Size | everything under `static/` | ~12 MB, capped at 14 MB (`bundle-budget.json` `appBundle`); Chinese, Japanese and Korean fonts download when needed (see "CJK fonts in the app") |
 | Offline | service worker + Cache API | downloaded books on the phone's own storage (see "Offline books in the app") |
 | Sign-in | Supabase: password, magic link, Google | Supabase: password and emailed one-time codes (see "Sign-in in the app") |
 | Needs the API to build | yes (prerender) | no |
@@ -77,6 +77,45 @@ heavy stays on the website:
 - `bundle-budget.json`'s `appBundle` caps the whole `build-app/` folder, and
   the app build fails above it. A new heavy folder under `static/` belongs in
   `REMOTE_DIRS`, not in a bigger budget.
+
+## CJK fonts in the app
+
+The Chinese, Japanese and Korean faces (Noto Serif + Sans, 400 + 700, per
+language) are ~37 MB of woff2, three times the rest of the app, and a reader
+of any other language never draws a glyph of them. So the app does not bundle
+them; it downloads a language's pack (~12–14 MB) the first time that reader
+needs it:
+
+- **What decides.** `neededCjk` (`$lib/cjkFonts`): the app's locale, the
+  phone's own first language (skipped when the phone asks to save data), and
+  the language of every downloaded book. The root layout asks at launch and on
+  every navigation (`cjkFontsFor`); a download of a book in one of the three
+  languages asks too (`$lib/offlineBooks`), alongside its chapters. Removing a
+  downloaded book deletes a pack nothing needs any more (`pruneCjkFonts`).
+- **Where from.** The website's build copies every slice to
+  `/fonts/cjk/<file>` (`scripts/build-cjk-fonts.mjs`, a `postbuild` step),
+  under @fontsource's own unhashed names. The app fetches them natively
+  (`offlineSaveFile`, like a downloaded book's images: no CORS needed) into
+  `fonts/` in its offline folder, six at a time, and records what arrived in
+  localStorage (`ochorus:cjk-fonts`). A pack that came in short is completed
+  on a later ask, at most every five minutes.
+- **How they draw.** Each slice is registered with the CSS Font Loading API
+  (`new FontFace(…, { unicodeRange })`, `document.fonts.add`) under the family
+  names app.css's stacks already list, from the app's own origin (CSP
+  `font-src 'self'`). As on the website, the web view then loads only the
+  slices a page draws. Until a pack has arrived, that script draws in the
+  phone's own CJK font: never blank, only a different face.
+- **What builds it.** `cjk-fonts.js` is the one list: which @fontsource
+  packages and weights make each pack, and the parser that reads their
+  sheets. Its Vite plugin (`cjkFontsPlugin`) serves each pack's slice list to
+  the app as `virtual:cjk-fonts/<lang>` (~60–80 KB, its own chunk) and, in the
+  app build only, resolves `fonts-ja.css` / `fonts-ko.css` / `fonts-zh.css` to
+  nothing, so their woff2 never enter `build-app/` and `SCRIPT_FONTS` links no
+  sheet for those locales. The website is unchanged. `cjkFontPacks.test.ts`
+  holds the list to those sheets and the files on disk.
+- **Keep `/fonts/cjk/`.** An installed app asks for those names for as long as
+  it is kept (the rule below). A new CJK language is a new entry in
+  `cjk-fonts.js` (and `CJK_LANGS`), not a bigger bundle.
 
 **Never rename or delete a public asset path that a shipped app might still
 ask for.** An installed app keeps asking for the paths it was built with — the
@@ -455,7 +494,8 @@ Making them visible needs one of (follow-ups, each needing device testing):
      plus the app's associated-domains entitlement. Then the magic link and
      the password reset can finish in the app.
 4. ~~**Lighter bundle**~~ — done (Oct 2026): `build-app/` went from 245 MB
-   to ~20 MB. Covers, portraits and illustrations load from ochorus.com; see
+   to ~20 MB, and to ~12 MB once the CJK fonts became a download (Dec 2026).
+   Covers, portraits and illustrations load from ochorus.com; see
    "How the app loads images".
 5. **Store release:** TestFlight and Play internal testing uploads from CI
    (fastlane), privacy labels, store listings, screenshots, and the iOS

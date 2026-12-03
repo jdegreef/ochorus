@@ -5,7 +5,9 @@ import { apiFetchText } from './api';
 import { remoteAsset } from './assetUrl';
 import { API_BASE_URL } from './config';
 import { coverFiles } from './coverArt';
+import { ensureCjkFonts, pruneCjkFonts } from './cjkFonts';
 import { illustrationSrcs } from './illustrations';
+import { inPool } from './inPool';
 import { bookApiPath, chapterApiPath } from './library-public';
 import { newestFirst, OFFLINE_BOOKS_KEY, readOfflineList, type OfflineBook } from './offlineList';
 import { writeJSON } from './persisted';
@@ -91,14 +93,6 @@ const appSavesImage = (path: string) =>
  */
 const chapterPath = (slug: string, order: number) => `/books/${slug}/${chapterSegment(slug, order)}/`;
 
-/** `fn` over `items`, `n` at a time. */
-async function inPool<T>(items: T[], n: number, fn: (item: T) => Promise<void>): Promise<void> {
-	const queue = [...items];
-	const worker = async () => {
-		while (queue.length) await fn(queue.shift()!);
-	};
-	await Promise.all(Array.from({ length: Math.min(n, queue.length) }, worker));
-}
 
 class OfflineBooks {
 	/** Bumped on any change so `list()` / `has()` re-derive. */
@@ -203,6 +197,9 @@ class OfflineBooks {
 			...orders.map((o) => chapterApiPath(book.slug, o, book.language))
 		];
 		this.active = { slug: book.slug, language: book.language, done: 0, total: paths.length };
+		// A Chinese, Japanese or Korean book reads offline in its own face, which
+		// the app does not bundle: fetch that language's fonts alongside, once.
+		if (IS_APP) void ensureCjkFonts(book.language);
 		try {
 			const old = this.#load().find((b) => sameEdition(b, book.slug, book.language));
 			// No `preloadCode` in the app: its code is all in the bundle.
@@ -312,6 +309,8 @@ class OfflineBooks {
 		if (IS_APP) {
 			if (meta) await this.#deleteFiles(meta, rest);
 			this.#save(rest);
+			// Its language's fonts too, once nothing else needs them.
+			void pruneCjkFonts();
 			return;
 		}
 		try {

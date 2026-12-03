@@ -12,7 +12,12 @@
    take the Japanese forms, the same trade Korean made with Japanese.
 
    Noto Serif/Sans SC: the same superfamily as the JP and KR pairs, with the
-   700 the display stack's headings reach. */
+   700 the display stack's headings reach.
+
+   The native app does not bundle this sheet's woff2 (~12 MB): its build
+   resolves the sheet to nothing and the app downloads the same slices from
+   /fonts/cjk/ the first time a reader needs them — cjk-fonts.js,
+   $lib/cjkFonts, MOBILE.md "CJK fonts in the app". */
 @import '@fontsource/noto-serif-sc/400.css';
 @import '@fontsource/noto-serif-sc/700.css';
 @import '@fontsource/noto-sans-sc/400.css';

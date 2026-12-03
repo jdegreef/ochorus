@@ -2,6 +2,7 @@ import { fileURLToPath } from 'node:url';
 import { svelte } from '@sveltejs/vite-plugin-svelte';
 import { defaultClientConditions } from 'vite';
 import { defineConfig } from 'vitest/config';
+import { cjkFontsPlugin } from './cjk-fonts.js';
 
 /**
  * Unit-test config for the reader's pure logic and localStorage stores.
@@ -14,7 +15,8 @@ import { defineConfig } from 'vitest/config';
  * environment supplies `localStorage`, which the stores persist to.
  */
 export default defineConfig({
-	plugins: [svelte({ compilerOptions: { runes: true } })],
+	// cjkFontsPlugin: `virtual:cjk-fonts/<lang>` ($lib/cjkFonts) from the real packs.
+	plugins: [svelte({ compilerOptions: { runes: true } }), cjkFontsPlugin({ app: false })],
 	resolve: {
 		// The plugin compiles components for the CLIENT, so `svelte` itself has to
 		// resolve to its browser entry too — without this, `mount()` comes from
