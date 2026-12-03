@@ -1,0 +1,210 @@
+{
+ "kind": "sermon",
+ "slug": "guard-the-gift",
+ "language": "es",
+ "job_issue": 8617,
+ "references": [
+  {
+   "reference": "Isaiah 40:28",
+   "status": "mined",
+   "source_file": "mortification-of-sin.es.json",
+   "block_index": 4
+  },
+  {
+   "reference": "Isaiah 40:29",
+   "status": "mined",
+   "source_file": "mortification-of-sin.es.json",
+   "block_index": 4
+  },
+  {
+   "reference": "Isaiah 40:30",
+   "status": "mined",
+   "source_file": "mortification-of-sin.es.json",
+   "block_index": 4
+  },
+  {
+   "reference": "Isaiah 40:31",
+   "status": "mined",
+   "source_file": "mortification-of-sin.es.json",
+   "block_index": 4
+  },
+  {
+   "reference": "Psalm 103:1",
+   "status": "mined",
+   "source_file": "soar-like-the-eagle-3.es.json",
+   "block_index": 7
+  },
+  {
+   "reference": "Psalm 103:2",
+   "status": "mined",
+   "source_file": "soar-like-the-eagle-3.es.json",
+   "block_index": 7
+  },
+  {
+   "reference": "Psalm 103:3",
+   "status": "mined",
+   "source_file": "soar-like-the-eagle-3.es.json",
+   "block_index": 7
+  },
+  {
+   "reference": "Psalm 103:4",
+   "status": "mined",
+   "source_file": "soar-like-the-eagle-3.es.json",
+   "block_index": 7
+  },
+  {
+   "reference": "Psalm 103:5",
+   "status": "mined",
+   "source_file": "soar-like-the-eagle-3.es.json",
+   "block_index": 7
+  },
+  {
+   "reference": "Philippians 1:6",
+   "status": "mined",
+   "source_file": "john-hyde-a-life.es.json",
+   "block_index": 19
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "mined",
+   "source_file": "how-to-bring-men-to-christ.es.json",
+   "block_index": 30
+  },
+  {
+   "reference": "Romans 5:8",
+   "status": "mined",
+   "source_file": "key-teachings-of-r-a-torrey.es.json",
+   "block_index": 30
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "source_file": "all-of-grace.es.json",
+   "block_index": 30
+  },
+  {
+   "reference": "Psalm 121:1",
+   "status": "self_rendered",
+   "block_index": 54
+  },
+  {
+   "reference": "2 Kings 4:1",
+   "status": "self_rendered",
+   "block_index": 48
+  },
+  {
+   "reference": "2 Kings 4:2",
+   "status": "self_rendered",
+   "block_index": 48
+  },
+  {
+   "reference": "2 Kings 4:3",
+   "status": "self_rendered",
+   "block_index": 49
+  },
+  {
+   "reference": "2 Kings 4:4",
+   "status": "self_rendered",
+   "block_index": 49
+  },
+  {
+   "reference": "2 Kings 4:5",
+   "status": "self_rendered",
+   "block_index": 49
+  },
+  {
+   "reference": "2 Kings 4:6",
+   "status": "self_rendered",
+   "block_index": 49
+  },
+  {
+   "reference": "2 Kings 4:7",
+   "status": "self_rendered",
+   "block_index": 49
+  },
+  {
+   "reference": "Ephesians 4:9",
+   "status": "self_rendered",
+   "block_index": 59
+  },
+  {
+   "reference": "Ephesians 4:10",
+   "status": "self_rendered",
+   "block_index": 59
+  },
+  {
+   "reference": "Ephesians 4:11",
+   "status": "mined",
+   "source_file": "key-teachings-of-watchman-nee.es.json",
+   "block_index": 59
+  },
+  {
+   "reference": "Romans 12:3",
+   "status": "self_rendered",
+   "block_index": 61
+  },
+  {
+   "reference": "Romans 12:4",
+   "status": "mined",
+   "source_file": "watchman-nee-a-life.es.json",
+   "block_index": 62
+  },
+  {
+   "reference": "Romans 12:5",
+   "status": "mined",
+   "source_file": "watchman-nee-a-life.es.json",
+   "block_index": 62
+  },
+  {
+   "reference": "Romans 12:6",
+   "status": "self_rendered",
+   "block_index": 62
+  },
+  {
+   "reference": "Romans 12:8",
+   "status": "self_rendered",
+   "block_index": 62
+  },
+  {
+   "reference": "Romans 12:9",
+   "status": "self_rendered",
+   "block_index": 62
+  },
+  {
+   "reference": "1 Corinthians 12:4",
+   "status": "mined",
+   "source_file": "key-teachings-of-r-a-torrey.es.json",
+   "block_index": 63
+  },
+  {
+   "reference": "1 Corinthians 12:5",
+   "status": "self_rendered",
+   "block_index": 63
+  },
+  {
+   "reference": "1 Corinthians 12:6",
+   "status": "self_rendered",
+   "block_index": 63
+  },
+  {
+   "reference": "1 Corinthians 12:7",
+   "status": "self_rendered",
+   "block_index": 63
+  },
+  {
+   "reference": "1 Corinthians 12:8",
+   "status": "self_rendered",
+   "block_index": 63
+  },
+  {
+   "reference": "1 Corinthians 12:9",
+   "status": "self_rendered",
+   "block_index": 63
+  },
+  {
+   "reference": "1 Corinthians 12:10",
+   "status": "self_rendered",
+   "block_index": 63
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "bio",
+ "slug": "john-foxe",
+ "language": "ja",
+ "job_issue": 10539,
+ "references": [
+  {
+   "reference": "Matthew 16:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "block_index": 18
+  }
+ ]
+}
