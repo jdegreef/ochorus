@@ -1,0 +1,89 @@
+{
+ "kind": "sermon",
+ "slug": "the-bridge-that-was-too-short",
+ "language": "fr",
+ "job_issue": 8588,
+ "references": [
+  {
+   "reference": "Acts 26:1",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 0
+  },
+  {
+   "reference": "Acts 26:2-3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 1
+  },
+  {
+   "reference": "Acts 26:4-7",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 2
+  },
+  {
+   "reference": "Acts 26:8-11",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 3
+  },
+  {
+   "reference": "Acts 26:17b-20a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 4
+  },
+  {
+   "reference": "Acts 26:20b-22",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 5
+  },
+  {
+   "reference": "Acts 26:23-25",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 6
+  },
+  {
+   "reference": "Acts 26:26",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 7
+  },
+  {
+   "reference": "Acts 26:27",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 8
+  },
+  {
+   "reference": "Acts 26:28",
+   "status": "self_rendered",
+   "block_index": 8
+  },
+  {
+   "reference": "Acts 26:29",
+   "status": "self_rendered",
+   "block_index": 8
+  },
+  {
+   "reference": "Matthew 27:4a",
+   "status": "self_rendered",
+   "block_index": 83
+  },
+  {
+   "reference": "John 8:11b",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 92
+  },
+  {
+   "reference": "Isaiah 1:18b",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 163
+  }
+ ]
+}
