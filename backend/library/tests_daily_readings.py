@@ -234,6 +234,79 @@ class DailyApiTests(_DatedBooks, TestCase):
         self.assertFalse(self.client.get(detail.format("the-fourfold-gospel")).json()["daily"])
 
 
+class OwbVerseTests(_DatedBooks, TestCase):
+    """Outside English the Today card's verse is the OWB's, not the translated
+    devotional's quotation of its language's older Bible (Reina-Valera's
+    "no seré conmovido" was on the Spanish home page on 2 December)."""
+
+    SHELF = "/api/library/daily/12-02/?language={}"
+
+    def dated(self, language, first_paragraph):
+        book = self.book(language=language)
+        order = daily_readings.chapter_order(book.slug, 12)
+        Chapter.objects.filter(book=book, order=order).update(
+            body_html=f"<h3>December 2</h3><p>{first_paragraph}</p><p>More.</p>"
+        )
+        return book
+
+    def test_the_spanish_shelf_carries_the_owb_verse(self):
+        self.dated("en", '"I have set the Lord always before me" Ps. 16:8')
+        self.dated("es", "«A Jehová he puesto siempre delante de mí; no seré conmovido» Salmos 16:8")
+        (reading,) = self.client.get(self.SHELF.format("es")).json()["readings"]
+        self.assertTrue(reading["excerpt"].startswith("«A Jehová"))
+        self.assertEqual(
+            reading["verse"],
+            "He colocado al SEÑOR frente a mí en todo momento; como Él está allí, "
+            "a mi derecha, nunca tropezaré.",
+        )
+
+    def test_english_carries_none(self):
+        self.dated("en", '"I have set the Lord always before me" Ps. 16:8')
+        (reading,) = self.client.get(self.SHELF.format("en")).json()["readings"]
+        self.assertNotIn("verse", reading)
+
+    def test_a_reference_that_disagrees_is_refused(self):
+        # A psalm numbered the Hebrew way (Psaume 6:10 for Ps. 6:9): OWB's
+        # words under the translation's label would be the wrong verse.
+        self.dated("en", '"The Lord will receive my prayer." Ps. 6:9')
+        self.dated("fr", "« L’Éternel accueille ma prière. » Psaume 6:10")
+        (reading,) = self.client.get(self.SHELF.format("fr")).json()["readings"]
+        self.assertIsNone(reading["verse"])
+
+    def test_no_english_edition_is_no_verse(self):
+        self.dated("es", "«Toda tú eres hermosa, amor mío». (Cantares 4:7)")
+        (reading,) = self.client.get(self.SHELF.format("es")).json()["readings"]
+        self.assertIsNone(reading["verse"])
+
+
+class OwbVerseForTests(SimpleTestCase):
+    def entry(self, first_paragraph):
+        (entry,) = _entries(f"<h3>December 2</h3><p>{first_paragraph}</p>")
+        return entry
+
+    def test_a_one_chapter_book_is_cited_by_its_verse(self):
+        english = self.entry("“Now unto him that is able to keep you from falling” (Jude 24)")
+        spanish = self.entry("«Y a aquel que es poderoso para guardaros sin caída». (Judas 24)")
+        self.assertTrue(daily_readings.owb_verse_for(english, spanish, "es"))
+
+    def test_the_reference_is_read_from_the_whole_paragraph(self):
+        # The excerpt is cut at 220 characters; the reference is past the cut.
+        long = "word " * 60
+        english = self.entry(f"“{long}” Ex. 33:14")
+        spanish = self.entry(f"«{long}» Éxodo 33:14")
+        self.assertTrue(english.excerpt.endswith("…"))
+        self.assertEqual(english.reference, "Ex. 33:14")
+        self.assertTrue(daily_readings.owb_verse_for(english, spanish, "es"))
+
+    def test_no_owb_no_verse(self):
+        english = self.entry('"I have set the Lord always before me" Ps. 16:8')
+        luganda = self.entry('"Nkulembeza Mukama buli kiseera" Zabbuli 16:8')
+        self.assertIsNone(daily_readings.owb_verse_for(english, luganda, "lg"))
+
+    def test_an_entry_that_opens_on_prose_has_no_reference(self):
+        self.assertEqual(self.entry("He said it in 1850, “and meant it” too.").reference, "")
+
+
 class DailyPlanTests(_DatedBooks, TestCase):
     """The year-long plans (plan_seed.DAILY_PLANS): seeded a day per dated entry,
     served with the entry's own title and length, and linked to the day page."""

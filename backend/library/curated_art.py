@@ -2951,6 +2951,16 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "The series' own image, the Golden Chain, under a night-blue sky. Drawn as SVG "
         "and rendered with Chrome; generator scripts/original_grounds/golden_chain.py.",
     ),
+    # Learning to Pray with George Müller (Ochorus Original, 2026-12-03), Vol. 1
+    # of Learning to Pray With. No museum host was reachable from the session
+    # that shipped it, so the ground is drawn. Generator:
+    # scripts/original_grounds/learning_to_pray.py.
+    "learning-to-pray-with-george-muller": Original(
+        "b144603b2e9629d939ecf8f5443fc1c0b4493e23d242d81f51089a066c14f31b",
+        "The orphan house on Ashley Down before dawn, every window dark but one: "
+        "Müller's first hour of the day, given to the Word and prayer before the "
+        "children's breakfast was in hand. No likeness.",
+    ),
 }
 
 

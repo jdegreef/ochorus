@@ -79,6 +79,7 @@ ART_LIFT: dict[str, float] = {
     "key-teachings-of-george-macdonald": 1.30,
     "knots-untied": 1.05,
     "large-catechism": 1.45,
+    "learning-to-pray-with-george-muller": 1.45,
     "letters-of-jerome": 1.20,
     "letters-of-samuel-rutherford": 1.30,
     "life-and-diary-of-david-brainerd": 1.45,

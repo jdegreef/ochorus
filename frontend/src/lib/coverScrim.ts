@@ -146,6 +146,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'key-teachings-of-watchman-nee': 0.10,
 	'knots-untied': 0.60,
 	'large-catechism': 0.65,
+	'learning-to-pray-with-george-muller': 0.75,
 	'lectures-to-professing-christians': 0.90,
 	'letters-and-minor-works': 0.85,
 	'letters-of-jerome': 0.80,

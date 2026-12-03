@@ -4,10 +4,12 @@
 // function, so no two of them can disagree about what today's verse is.
 //
 // The verse and the reading come from the dated devotionals' shelf
-// (`getDailyShelf`), so outside English the verse is in the reader's language
-// and Bible. English Scripture is the Open Word Bible (CLAUDE.md), so in
-// English the shelf only supplies the day's references: the first one the
-// Scripture API knows is shown in the OWB's words, tagged OWB. The sermon is
+// (`getDailyShelf`). Ochorus's Scripture is the Open Word Bible (CLAUDE.md),
+// so the shelf only supplies the day's references, and the verse is shown in
+// the OWB's words, tagged OWB: in English the first one the Scripture API
+// knows; elsewhere the first one the shelf has the reader's OWB for (its
+// `verse`, beside a translated excerpt that quotes an older Bible). Only a
+// language with no OWB shows the devotional's own quotation. The sermon is
 // `pickDailySermon`'s. Chosen with the caller's LOCAL date: every caller is
 // client-side for that reason.
 
@@ -34,10 +36,18 @@ export type TodayPicks = {
 /** How many of the shelf's references English tries in the OWB. */
 const OWB_TRIES = 3;
 
-/** The day's verse: the first candidate, or in English the first one the
- *  OWB has (looked up together; null when it has none of them). */
+/** The day's verse in the OWB: in English the first candidate the Scripture
+ *  API has (looked up together), elsewhere the first the shelf sent the OWB's
+ *  words for; null when there is none. Only where the shelf sends no OWB at
+ *  all (a language without one) is the first candidate's own quotation used. */
 async function verseOf(verses: (Verse & { from: DailyEntry })[], lang: string): Promise<TodayPicks['verse']> {
 	if (lang !== 'en') {
+		if (verses.some((v) => v.from.verse !== undefined)) {
+			const v = verses.find((v) => v.from.verse);
+			return v
+				? { text: v.from.verse!, ref: `${v.ref} · OWB`, lang: contentLang(v.from.book.language) }
+				: null;
+		}
 		const v = verses[0];
 		return v ? { text: v.text, ref: v.ref, lang: contentLang(v.from.book.language) } : null;
 	}
