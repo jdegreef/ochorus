@@ -98,7 +98,8 @@ def original(step: str, lang: str) -> dict | None:
     text = copy_mod.LIFECYCLE[step].get(lang)
     if text is None:
         return None
-    blocks = blocks_mod.legacy_blocks(text)
+    # Either shape: flat fields read as blocks, or blocks as written.
+    blocks = blocks_mod.blocks_for(text)
     if STEP_BY_KEY[step].link:
         for b in blocks:
             if b["type"] == blocks_mod.BlockType.BUTTON:
