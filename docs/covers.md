@@ -97,6 +97,9 @@ the shelf would look as uniform as one where nobody does.
 `coverLayoutShare.test.ts` measures this against `og-manifest.json`. At the
 time of writing the shelf is about 76% framed (framed, light and top together)
 and about 24% laid out. If the cap fails, retire a layout before adding one.
+A series look from `BOOK_LAYOUT` (Tell Me the Story's storybook, Straight
+Talk's poster type, …) is the series' own cover, not an author accent, so the
+cap does not count it (2026-12).
 
 The eight styles: `inscriptional`, `devotional`, `press`, `enlightenment`,
 `revival`, `house` (by century); `originals` (Ochorus' own imprint);

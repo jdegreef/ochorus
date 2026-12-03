@@ -1849,33 +1849,37 @@
 				.cover-layout-riso,
 				.cover-layout-linocut,
 				.cover-layout-fantasy,
-				.cover-layout-poster
+				.cover-layout-poster,
+				.cover-layout-teenposter,
+				.cover-layout-notebook,
+				.cover-layout-chain,
+				.cover-layout-woodcut
 			)
 	) {
 	scale: none;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
 	.cover-type
 	.middle {
 	display: contents;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
 	.cover-type
 	:is(.byline, .volume, .title, .subtitle, .brandmark) {
 	margin: 0;
 	opacity: 1;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
 	.cover-type
 	.rule {
 	display: none;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
 	.cover-type
 	.subtitle {
 	display: block;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
 	.cover-type
 	.brandmark {
 	position: absolute;
@@ -2284,20 +2288,347 @@
 	color: var(--p);
 }
 
+/* ═══ THE SECOND SET (2026-12) ═══════════════════════════════════════════════
+   Straight Talk, Real Questions, The Golden Chain and A Cloud of Praying
+   Witnesses, laid out like the five above (the ground drawn for the type, no
+   crop, scrim or lift), in the directions the founder picked from mockups:
+   poster type on a flat colour, a notebook page, a gold chain and a woodcut.
+   Grounds: `scripts/original_grounds/series_covers/` (`straight`, `realq`,
+   `chain`, `woodcut`). */
+
+/* ── teenposter: Straight Talk. The book's own colour is the ground; the
+   title is set huge in condensed capitals, the author small above it (hidden
+   for a life, whose byline only repeats its title: `.byline-echo`), and the
+   edition line on a yellow sticker. */
+.cover-plate.over-art.cover-layout-teenposter .cover-type {
+	color: #fff;
+	--mark-h: 6.6cqw;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type .byline {
+	position: absolute;
+	top: 8cqw;
+	left: 7cqw;
+	right: 33cqw;
+	font-family: var(--cover-face-young);
+	font-weight: 800;
+	font-size: 3.4cqw;
+	line-height: 1.2;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	text-align: start;
+	color: #fff;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type.byline-echo .byline {
+	display: none;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type .edition {
+	position: absolute;
+	top: 5cqw;
+	right: 5.5cqw;
+	width: 22cqw;
+	height: 22cqw;
+	display: grid;
+	place-items: center;
+	padding: 2.6cqw;
+	border-radius: 50%;
+	background: #ffd84a;
+	color: #151515;
+	font-family: var(--cover-face-poster);
+	font-style: normal;
+	font-weight: 400;
+	font-size: 4.8cqw;
+	line-height: 1;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	text-align: center;
+	white-space: normal;
+	/* tilt-ok: a sticker slapped on the cover, not the cover */
+	rotate: -12deg;
+	box-shadow: 0 0.6cqw 1.4cqw rgb(0 0 0 / 0.28);
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type .edition::before,
+.cover-plate.over-art.cover-layout-teenposter .cover-type .edition::after {
+	content: none;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type .title {
+	position: absolute;
+	top: 30cqw;
+	left: 6cqw;
+	right: 6cqw;
+	height: 76cqw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-family: var(--cover-face-poster);
+	font-weight: 400;
+	font-size: 15cqw;
+	line-height: 0.92;
+	text-transform: uppercase;
+	text-align: center;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type.fit-short .title {
+	font-size: 22cqw;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type.fit-mid .title {
+	font-size: 18cqw;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type.long-title .title {
+	font-size: 12cqw;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type[dir='rtl'] .byline {
+	left: 33cqw;
+	right: 7cqw;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type[dir='rtl'] .edition {
+	right: auto;
+	left: 5.5cqw;
+	/* tilt-ok: a sticker slapped on the cover, not the cover */
+	rotate: 12deg;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type :is(.subtitle, .volume) {
+	display: none;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type .brandmark {
+	bottom: 3.6cqw;
+	color: #fff;
+}
+
+/* ── notebook: Real Questions. A ruled page; the series in marker on the
+   tape, the subtitle in blue pen on the lines, the numeral in the red ring
+   at the foot. The byline is not set: the series is the title. */
+.cover-plate.over-art.cover-layout-notebook .cover-type {
+	color: #1d1d1d;
+	text-align: start;
+	--mark-h: 5cqw;
+}
+.cover-plate.over-art.cover-layout-notebook .cover-type .byline {
+	display: none;
+}
+.cover-plate.over-art.cover-layout-notebook .cover-type .title {
+	position: absolute;
+	top: 7.6cqw;
+	left: 13cqw;
+	right: 13cqw;
+	height: 14.6cqw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-family: var(--cover-face-lettered);
+	font-weight: 700;
+	font-size: 12.5cqw;
+	line-height: 1;
+	text-align: center;
+	/* tilt-ok: the words lie on a strip of tape stuck on askew */
+	rotate: -4deg;
+}
+.cover-plate.over-art.cover-layout-notebook .cover-type.long-title .title {
+	font-size: 9cqw;
+}
+.cover-plate.over-art.cover-layout-notebook .cover-type .subtitle {
+	position: absolute;
+	top: 26.9cqw;
+	left: 18cqw;
+	right: 8cqw;
+	font-family: var(--cover-face-lettered);
+	font-style: normal;
+	font-weight: 700;
+	font-size: 7cqw;
+	line-height: 7.333cqw;
+	color: #1f3a93;
+	/* tilt-ok: pen writing on the ruled lines, not the cover */
+	rotate: -1deg;
+}
+.cover-plate.over-art.cover-layout-notebook .cover-type .volume {
+	position: absolute;
+	top: 116cqw;
+	left: 69.3cqw;
+	width: 20cqw;
+	height: 12cqw;
+	border: 0;
+	border-radius: 0;
+	background: none;
+	color: #d2312b;
+	font-family: var(--cover-face-lettered);
+	font-weight: 700;
+	font-size: 10cqw;
+}
+.cover-plate.over-art.cover-layout-notebook .cover-type .brandmark {
+	bottom: 3cqw;
+	left: 17cqw;
+	right: auto;
+	color: #6f6a5e;
+}
+
+/* ── chain: The Golden Chain. A gold chain hangs down the right with the
+   Fathers' names beside it (drawn in the ground); the series in italic at the
+   top left, the Gospel's name large at the foot with the subtitle under it. */
+.cover-plate.over-art.cover-layout-chain {
+	--v: #e2b04a;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type {
+	color: #f4ead6;
+	text-align: start;
+	--mark-h: 5cqw;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type .byline {
+	position: absolute;
+	top: 8cqw;
+	left: 8cqw;
+	right: 38cqw;
+	font-family: var(--cover-face-devotional);
+	font-style: italic;
+	font-weight: 500;
+	font-size: 6.2cqw;
+	line-height: 1.05;
+	letter-spacing: 0;
+	text-transform: none;
+	white-space: normal;
+	overflow: visible;
+	text-overflow: clip;
+	color: #f4ead6;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type .volume {
+	position: absolute;
+	top: 19cqw;
+	left: 8cqw;
+	width: 8.5cqw;
+	height: 8.5cqw;
+	border: 0.5cqw solid var(--v);
+	color: var(--v);
+	font-family: var(--cover-face-originals);
+	font-weight: 600;
+	font-size: 4.4cqw;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type .title {
+	position: absolute;
+	left: 8cqw;
+	width: 56cqw;
+	top: 84cqw;
+	bottom: auto;
+	font-family: var(--cover-face-originals);
+	font-weight: 600;
+	font-size: 12cqw;
+	line-height: 0.95;
+	letter-spacing: -0.01em;
+	text-transform: none;
+	white-space: normal;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type.long-title .title {
+	font-size: 9cqw;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type .subtitle {
+	position: absolute;
+	left: 8cqw;
+	width: 54cqw;
+	top: 100cqw;
+	bottom: auto;
+	font-family: var(--cover-face-devotional);
+	font-style: italic;
+	font-weight: 400;
+	font-size: 3.5cqw;
+	line-height: 1.3;
+	letter-spacing: 0;
+	text-transform: none;
+	color: var(--v);
+	display: -webkit-box;
+	-webkit-line-clamp: 4;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type .brandmark {
+	bottom: 2.6cqw;
+	left: 8cqw;
+	right: auto;
+	color: var(--v);
+}
+
+/* ── woodcut: A Cloud of Praying Witnesses. Rays over a horizon on rough
+   paper and a black block below; the series on a paper banner at the top,
+   the numeral in the sun, the title and subtitle in paper on the block. */
+.cover-plate.over-art.cover-layout-woodcut .cover-type {
+	color: #efe5cf;
+	--mark-h: 5cqw;
+}
+.cover-plate.over-art.cover-layout-woodcut .cover-type .byline {
+	position: absolute;
+	top: 5cqw;
+	inset-inline: 0;
+	width: fit-content;
+	max-width: 84cqw;
+	margin-inline: auto;
+	padding: 1.6cqw 3cqw 1.3cqw;
+	border: 0.5cqw solid #1d1a17;
+	background: #efe5cf;
+	color: #1d1a17;
+	font-family: var(--cover-face-press);
+	font-size: 3.9cqw;
+	line-height: 1.15;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-woodcut .cover-type .volume {
+	position: absolute;
+	top: 66.5cqw;
+	left: 40cqw;
+	width: 20cqw;
+	height: 11cqw;
+	border: 0;
+	border-radius: 0;
+	background: none;
+	color: #efe5cf;
+	font-family: var(--cover-face-press);
+	font-size: 8cqw;
+}
+.cover-plate.over-art.cover-layout-woodcut .cover-type .title {
+	position: absolute;
+	top: 84cqw;
+	left: 7cqw;
+	right: 7cqw;
+	font-family: var(--cover-face-press);
+	font-size: 10.6cqw;
+	line-height: 1.02;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-woodcut .cover-type.long-title .title {
+	font-size: 8cqw;
+}
+.cover-plate.over-art.cover-layout-woodcut .cover-type .subtitle {
+	position: absolute;
+	left: 9cqw;
+	right: 9cqw;
+	bottom: 12cqw;
+	font-family: var(--cover-face-press);
+	font-style: italic;
+	font-size: 4cqw;
+	line-height: 1.25;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	line-clamp: 2;
+	overflow: hidden;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-woodcut .cover-type .brandmark {
+	bottom: 2.6cqw;
+	color: #efe5cf;
+}
+
 /* Anton is Latin only, and its scripts' sans faces read thin at its size,
    so they take their bold (Noto Sans Arabic, Devanagari, JP and KR, and PT
    Sans for Cyrillic, all ship a 700). Ethiopic's sans has only a 400, so it
    is set a step smaller instead, and its long words are never split. */
-.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster)
+.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster, .cover-layout-teenposter)
 	.cover-type:is(.script-arabic, .script-devanagari, .script-cyrillic, .script-japanese, .script-korean)
 	.title {
 	font-weight: 700;
 }
 /* PT Sans is wider than Anton, and « ОТВАЖНЫЕ » ran into the poster's disc. */
-.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster) .cover-type.script-cyrillic .title {
+.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster, .cover-layout-teenposter) .cover-type.script-cyrillic .title {
 	font-size: 12cqw;
 }
-.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster) .cover-type.script-ethiopic .title {
+.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster, .cover-layout-teenposter) .cover-type.script-ethiopic .title {
 	font-size: 11cqw;
 	line-height: 1.2;
 	overflow-wrap: normal;
@@ -2306,7 +2637,7 @@
 /* ── at shelf size: the title and numeral, larger; no subtitle, no mark. */
 @container (max-width: 220px) {
 	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-linocut, .cover-layout-poster) .cover-type .subtitle,
-	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster)
+	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
 		.cover-type
 		.brandmark {
 		display: none;
@@ -2379,5 +2710,39 @@
 	}
 	.cover-plate.over-art.cover-layout-poster .cover-type.long-title .title {
 		font-size: 13cqw;
+	}
+	.cover-plate.over-art:is(.cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut) .cover-type .subtitle {
+		display: none;
+	}
+	.cover-plate.over-art.cover-layout-teenposter .cover-type .byline {
+		font-size: 5cqw;
+		right: 30cqw;
+		letter-spacing: 0.04em;
+	}
+	.cover-plate.over-art.cover-layout-teenposter .cover-type .edition {
+		font-size: 6cqw;
+		width: 25cqw;
+		height: 25cqw;
+	}
+	.cover-plate.over-art.cover-layout-notebook .cover-type .title {
+		font-size: 15cqw;
+	}
+	.cover-plate.over-art.cover-layout-notebook .cover-type .volume {
+		font-size: 14cqw;
+	}
+	.cover-plate.over-art.cover-layout-chain .cover-type .title {
+		top: 92cqw;
+		font-size: 17cqw;
+	}
+	.cover-plate.over-art.cover-layout-woodcut .cover-type .byline {
+		font-size: 5.4cqw;
+		letter-spacing: 0.02em;
+	}
+	.cover-plate.over-art.cover-layout-woodcut .cover-type .title {
+		top: 86cqw;
+		font-size: 13cqw;
+	}
+	.cover-plate.over-art.cover-layout-woodcut .cover-type.long-title .title {
+		font-size: 10cqw;
 	}
 }

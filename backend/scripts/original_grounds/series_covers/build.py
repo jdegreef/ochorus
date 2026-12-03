@@ -4,11 +4,15 @@ They Were Young 1-4, The Lamplighters of Gloamhaven 1-6 and Brave for God 1-4.
 One art direction per series, picked by the founder from mockups: a cut-paper
 storybook (`tmts.py`), a two-ink risograph poster (`anchored.py`), a linocut
 (`twy.py`), a painted fantasy-novel cover (`lamp.py`) and a 1930s travel poster
-(`bfg.py`); `kit.py` holds the shapes, filters and textures they share. Each
+(`bfg.py`); and, in a second set, poster type for Straight Talk
+(`straight.py`), a notebook page for Real Questions (`realq.py`), a gold chain
+for The Golden Chain (`chain.py`) and a woodcut sunburst for A Cloud of Praying
+Witnesses (`woodcut.py`). `kit.py` holds the shapes, filters and textures they share. Each
 module's `cover(k)` returns the wordless SVG ground and the mockup's type (HTML
 and `CSS`), kept as the reference the site's layouts were set from: the type the
 site draws lives in `frontend/src/lib/components/cover-type.css` (the
-`storybook`, `riso`, `linocut`, `fantasy` and `poster` layouts).
+`storybook`, `riso`, `linocut`, `fantasy`, `poster`, `teenposter`, `notebook`,
+`chain` and `woodcut` layouts).
 
     python3 backend/scripts/original_grounds/series_covers/build.py OUTDIR [slug ...]
 
@@ -30,6 +34,9 @@ from PIL import Image
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+
+import straight  # noqa: E402  (the series modules sit beside this script)
+import woodcut  # noqa: E402
 
 SERIES = {
     "tmts": {k: f"tell-me-the-story-{k}" for k in range(1, 10)},
@@ -54,6 +61,15 @@ SERIES = {
         3: "brave-for-god-3",
         4: "brave-for-god-4",
     },
+    # 2026-12, the second set: Straight Talk, Real Questions, The Golden Chain
+    # and A Cloud of Praying Witnesses.
+    "straight": {k: k for k in straight.KEYS},
+    "realq": {k: f"real-questions-{k}" for k in range(1, 4)},
+    "chain": {
+        k: f"catena-aurea-{g}"
+        for k, g in enumerate(["matthew", "mark", "luke", "john"], 1)
+    },
+    "woodcut": woodcut.SLUGS,
 }
 
 SHOOT = """
@@ -64,6 +80,7 @@ const [dir, ...slugs] = process.argv.slice(1);
   const p = await b.newPage({viewport: {width: 600, height: 800}, deviceScaleFactor: 1});
   for (const s of slugs) {
     await p.goto('file://' + dir + '/' + s + '.html');
+    await p.evaluate(() => document.fonts.ready);
     await p.screenshot({path: dir + '/' + s + '.png'});
   }
   await b.close();

@@ -1680,19 +1680,21 @@ class CoverAssetTests(SimpleTestCase):
     def test_volume_name_series_set_the_volume_and_the_series(self):
         """Every edition of a series whose cover sets the volume's own name
         under the series (`covers.VOLUME_NAME_SERIES`) carries both: the name
-        as `cover_title` and the series as `cover_byline`. Without them its
+        as `cover_title` and the series as `cover_byline` (a `SERIES_KICKER`
+        series, the series alone). Without them its
         cover falls back to the whole long title under "Ochorus Originals" —
         the look the 2026-12 redesign retired — and a translation copied from
         English would set the English series name over its own words."""
-        from library.covers import VOLUME_NAME_SERIES
+        from library.covers import SERIES_KICKER, VOLUME_NAME_SERIES
 
         english = {f["slug"]: f for f in self.books if f["language"] == "en"}
+        series = lambda f: (f.get("series") or [None])[0]  # noqa: E731
         bad = sorted(
             f"{f['slug']}.{f['language']}"
             for f in self.books
-            if (f.get("series") or [None])[0] in VOLUME_NAME_SERIES
+            if series(f) in VOLUME_NAME_SERIES | SERIES_KICKER
             and (
-                not f.get("cover_title")
+                (series(f) in VOLUME_NAME_SERIES and not f.get("cover_title"))
                 or not f.get("cover_byline")
                 or (
                     not is_english_edition(f["language"])
@@ -2457,9 +2459,10 @@ class CoverAssetTests(SimpleTestCase):
         # a wordless ground EXISTS for the translations, not that it was cut
         # from the cover: `CURATED_GROUND` is the tier for a designed cover with
         # no croppable picture in it, and a work there is as covered as one in
-        # `DERIVED_GROUND`.
+        # `DERIVED_GROUND`. So is one whose series drew it a ground of its own
+        # (`ORIGINAL_GROUND`: the Straight Talk teens, 2026-12).
         self.assertEqual(
-            sorted(translated - set(DERIVED_GROUND) - set(CURATED_GROUND)), [],
+            sorted(translated - set(DERIVED_GROUND) - set(CURATED_GROUND) - set(ORIGINAL_GROUND)), [],
             "a work with a designed English cover now has a translation, and "
             "no wordless ground for it to wear — that edition would fall back "
             "to a flat plate. Add it to DERIVED_GROUND with its crop, then run "

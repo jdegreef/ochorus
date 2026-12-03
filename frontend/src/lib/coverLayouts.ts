@@ -47,7 +47,12 @@ export const COVER_LAYOUT_IDS = [
 	'riso', // Anchored: a two-ink risograph poster
 	'linocut', // They Were Young: a block print, black and one colour
 	'fantasy', // The Lamplighters of Gloamhaven: a painted novel cover
-	'poster' // Brave for God: a 1930s travel poster
+	'poster', // Brave for God: a 1930s travel poster
+	// The second set (2026-12), the same way.
+	'teenposter', // Straight Talk: poster type on the book's own colour
+	'notebook', // Real Questions: a ruled notebook page with tape
+	'chain', // The Golden Chain: a gold chain down a leather-dark ground
+	'woodcut' // A Cloud of Praying Witnesses: a woodcut sunburst
 ] as const;
 
 export type CoverLayoutId = (typeof COVER_LAYOUT_IDS)[number];
@@ -249,38 +254,14 @@ export const BOOK_LAYOUT: Record<string, CoverLayout | null> = {
 	'key-teachings-of-george-macdonald': null,
 	'key-teachings-of-g-k-chesterton': null,
 	'key-teachings-of-elisabeth-elliot': null,
-	// The retold classics for teens wear the teen family's object ground, which
-	// is drawn for the framed composition; the adult author's layout would crop
-	// it to a strip.
-	'grace-abounding-teens': null,
-	'confessions-teens': null,
-	'all-of-grace-teens': null,
-	'absolute-surrender-teens': null,
-	'foxes-book-of-martyrs-teens': null,
-	'how-to-succeed-in-the-christian-life-teens': null,
-	'life-and-diary-of-david-brainerd-teens': null,
-	'life-of-antony-teens': null,
-	'mortification-of-sin-teens': null,
-	'orthodoxy-teens': null,
-	'pensees-teens': null,
-	'the-bruised-reed-teens': null,
-	'the-imitation-of-christ-teens': null,
-	'the-practice-of-the-presence-of-god-teens': null,
-	'the-pursuit-of-god-teens': null,
-	'the-secret-of-guidance-teens': null,
-	'the-way-to-god-teens': null,
 	// Young-reader editions whose TRANSLATIONS wear a ground cropped from the
 	// English designed cover (designed_covers.DERIVED_GROUND): framed with their
 	// edition line like the English, not the adult author's band, panel or rail
 	// (es « El progreso del peregrino (para jóvenes) » on Bunyan's band, am
 	// « ወደ ኋላ መለስ ብሎ ማየት (ለወጣቶች) » up Hudson Taylor's rail, 2026-11-01).
 	'a-retrospect-children': null,
-	'a-retrospect-teens': null,
 	'pilgrims-progress-children': null,
-	'pilgrims-progress-teens': null,
-	'talks-to-the-farmer-teens': null,
 	'the-life-of-trust-children': null,
-	'the-life-of-trust-teens': null,
 	// TYPE_TOP paintings (2026-10-29): held framed, so their type is set from
 	// the top, whatever layout their author may wear later.
 	'christ-the-healer': null,
@@ -338,7 +319,61 @@ export const BOOK_LAYOUT: Record<string, CoverLayout | null> = {
 	'brave-for-god': { layout: 'poster', hue: 'teal' },
 	'brave-for-god-2': { layout: 'poster', hue: 'sage' },
 	'brave-for-god-3': { layout: 'poster', hue: 'indigo' },
-	'brave-for-god-4': { layout: 'poster', hue: 'slate' }
+	'brave-for-god-4': { layout: 'poster', hue: 'slate' },
+	// The second set (2026-12). Each series' colour is in its ground and its
+	// inks are fixed in cover-type.css, so the hue slot only keeps neighbours
+	// apart for the fallback plate.
+	'pilgrims-progress-teens': { layout: 'teenposter', hue: 'oxblood' },
+	'confessions-teens': { layout: 'teenposter', hue: 'mauve' },
+	'c-s-lewis-a-life-teens': { layout: 'teenposter', hue: 'teal' },
+	'all-of-grace-teens': { layout: 'teenposter', hue: 'navy' },
+	'corrie-ten-boom-a-life-teens': { layout: 'teenposter', hue: 'ochre' },
+	'the-practice-of-the-presence-of-god-teens': { layout: 'teenposter', hue: 'sage' },
+	'a-retrospect-teens': { layout: 'teenposter', hue: 'indigo' },
+	'absolute-surrender-teens': { layout: 'teenposter', hue: 'rust' },
+	'amanda-smith-autobiography-teens': { layout: 'teenposter', hue: 'slate' },
+	'amy-carmichael-a-life-teens': { layout: 'teenposter', hue: 'oxblood' },
+	'c-t-studd-a-life-teens': { layout: 'teenposter', hue: 'mauve' },
+	'david-livingstone-a-life-teens': { layout: 'teenposter', hue: 'teal' },
+	'elisabeth-elliot-a-life-teens': { layout: 'teenposter', hue: 'navy' },
+	'foxes-book-of-martyrs-teens': { layout: 'teenposter', hue: 'ochre' },
+	'grace-abounding-teens': { layout: 'teenposter', hue: 'sage' },
+	'how-to-succeed-in-the-christian-life-teens': { layout: 'teenposter', hue: 'indigo' },
+	'john-hyde-a-life-teens': { layout: 'teenposter', hue: 'rust' },
+	'life-and-diary-of-david-brainerd-teens': { layout: 'teenposter', hue: 'slate' },
+	'life-of-antony-teens': { layout: 'teenposter', hue: 'oxblood' },
+	'mary-slessor-a-life-teens': { layout: 'teenposter', hue: 'mauve' },
+	'mortification-of-sin-teens': { layout: 'teenposter', hue: 'teal' },
+	'orthodoxy-teens': { layout: 'teenposter', hue: 'navy' },
+	'pandita-ramabai-a-life-teens': { layout: 'teenposter', hue: 'ochre' },
+	'pensees-teens': { layout: 'teenposter', hue: 'sage' },
+	'samuel-ajayi-crowther-a-life-teens': { layout: 'teenposter', hue: 'indigo' },
+	'talks-to-the-farmer-teens': { layout: 'teenposter', hue: 'rust' },
+	'the-bruised-reed-teens': { layout: 'teenposter', hue: 'slate' },
+	'the-imitation-of-christ-teens': { layout: 'teenposter', hue: 'oxblood' },
+	'the-life-of-trust-teens': { layout: 'teenposter', hue: 'mauve' },
+	'the-pursuit-of-god-teens': { layout: 'teenposter', hue: 'teal' },
+	'the-secret-of-guidance-teens': { layout: 'teenposter', hue: 'navy' },
+	'the-way-to-god-teens': { layout: 'teenposter', hue: 'ochre' },
+	'watchman-nee-a-life-teens': { layout: 'teenposter', hue: 'sage' },
+	'real-questions-1': { layout: 'notebook', hue: 'ochre' },
+	'real-questions-2': { layout: 'notebook', hue: 'mauve' },
+	'real-questions-3': { layout: 'notebook', hue: 'teal' },
+	'catena-aurea-matthew': { layout: 'chain', hue: 'oxblood' },
+	'catena-aurea-mark': { layout: 'chain', hue: 'sage' },
+	'catena-aurea-luke': { layout: 'chain', hue: 'rust' },
+	'catena-aurea-john': { layout: 'chain', hue: 'navy' },
+	'the-prayers-jesus-learned': { layout: 'woodcut', hue: 'oxblood' },
+	'jesus-teacher-of-prayer': { layout: 'woodcut', hue: 'mauve' },
+	'devoted-to-prayer': { layout: 'woodcut', hue: 'teal' },
+	'faithful-unto-death': { layout: 'woodcut', hue: 'navy' },
+	'seven-times-a-day': { layout: 'woodcut', hue: 'ochre' },
+	'a-mighty-fortress': { layout: 'woodcut', hue: 'sage' },
+	'the-fire-on-the-altar': { layout: 'woodcut', hue: 'indigo' },
+	'open-your-mouth-wide': { layout: 'woodcut', hue: 'rust' },
+	'revival-fires': { layout: 'woodcut', hue: 'slate' },
+	'every-tribe-and-tongue': { layout: 'woodcut', hue: 'oxblood' },
+	'golden-bowls': { layout: 'woodcut', hue: 'mauve' }
 };
 
 /**
