@@ -318,5 +318,33 @@
   "note": [
    "Job #8709. AI-drafted; awaiting native review. «Os ensinamentos essenciais» is the shipped pt series name and the title head of key-teachings-of-richard-baxter.pt, -a-b-simpson.pt and -watchman-nee.pt; «o descanso eterno dos santos», «Cristo, nosso Salvador, Santificador, Curador e Rei que há de vir», «a vida cristã normal» and «cada um terminando com perguntas e uma oração» are those companions' own wording. Prose ahead: key-teachings-of-jonathan-edwards is not yet in pt, so seed_plans creates the (key-teachings-four-teachers, pt) row only once it is published."
   ]
+ },
+ "daughters-of-the-king-three-months": {
+  "title": "Filhas do Rei: três meses com Deus",
+  "description": "Três meses com Deus para meninas de 9 a 12 anos: os três livros de Filhas do Rei — Amada, Corajosa e Crescendo —, uma devoção curta por dia sobre quem você é em Cristo, coragem para falar e servir, e crescer com sabedoria.",
+  "note": [
+   "Job #8710. AI-drafted; awaiting native review. «Filhas do Rei» is the shipped pt series name and title head of daughters-of-the-king-1.pt and -2.pt; «Amada» and «Corajosa» are the heads of their shipped subtitles («Amada: quem você é…», «Corajosa: coragem diante da preocupação, uma voz para falar e mãos para servir»), and «coragem para falar e servir» echoes Book 2's. Book 3 is not yet in pt, so «Crescendo» renders its English subtitle head 'Growing Up' — align it with daughters-of-the-king-3.pt's subtitle when that ships. «uma devoção curta por dia» mirrors the shipped rooted-three-months-books-1-3 entry. Prose ahead: seed_plans creates the (daughters-of-the-king-three-months, pt) row only once Book 3 is published."
+  ]
+ },
+ "rooted-three-months-books-4-6": {
+  "title": "Enraizados: Três Meses com Deus — Livros 4–6",
+  "description": "Mais três meses com Deus para leitores de 9 a 12 anos: os três últimos livros de Enraizados — Firme na Tempestade, Estendendo os Ramos e Produzindo Fruto —, uma devoção curta por dia sobre ficar firme quando a vida é difícil, amar as pessoas ao seu redor e o propósito de Deus para a sua vida.",
+  "note": [
+   "Job #8711. AI-drafted; awaiting native review. Title mirrors the shipped «Enraizados: Três Meses com Deus — Livros 1–3» entry. «Enraizados» is the shipped pt series name; «Firme na Tempestade» is the head of rooted-4.pt's shipped subtitle («Firme na tempestade: coragem para quando…»), capitalised to match the 1–3 entry's book names, and «ficar firme» follows its description. rooted-5 (Branching Out) and rooted-6 (Bearing Fruit) are not yet in pt: «Estendendo os Ramos» and «Produzindo Fruto» are rendered here — Book 6 is deliberately not «Dando Fruto», which the 1–3 entry uses for Book 3 (Growing Fruit). Align both with the rooted-5.pt / rooted-6.pt subtitles when they ship. Prose ahead: the plan row appears only once rooted-5 and rooted-6 are published in pt."
+  ]
+ },
+ "sons-of-the-king-three-months": {
+  "title": "Filhos do Rei: três meses com Deus",
+  "description": "Três meses com Deus para meninos de 9 a 12 anos: os três livros de Filhos do Rei — Forte, Fiel e Crescendo —, uma devoção curta por dia sobre quem você é em Cristo, ser alguém digno de confiança, e crescer com sabedoria.",
+  "note": [
+   "Job #8712. AI-drafted; awaiting native review. No Sons of the King book or series name is in pt yet: «Filhos do Rei» is chosen to pair with the shipped sister series «Filhas do Rei», and «Forte», «Fiel» and «Crescendo» render the English subtitle heads Strong, Faithful and Growing Up («Crescendo» as in the daughters-of-the-king-three-months entry). Align the series name and the three heads with sons-of-the-king-1…3.pt when they ship. Prose ahead: none of the three source books is in pt, so seed_plans creates the (sons-of-the-king-three-months, pt) row only once all three are published."
+  ]
+ },
+ "women-of-faith": {
+  "title": "Mulheres de fé",
+  "description": "Uma jornada mais longa com três mulheres notáveis. Hannah Whitall Smith revela o segredo de uma vida feliz, e as autobiografias de Amanda Berry Smith e Julia A. J. Foote — duas mulheres negras que pregaram o evangelho pelo mundo do século XIX — mostram esse segredo vivido a um alto preço.",
+  "note": [
+   "Job #8713. AI-drafted; awaiting native review. «o segredo de uma vida feliz» follows the shipped title of the-christians-secret-of-a-happy-life-4.pt («O Segredo Cristão de uma Vida Feliz»). Prose ahead: amanda-smith-autobiography and a-brand-plucked-from-the-fire are not yet in pt, so seed_plans creates the (women-of-faith, pt) row only once both are published."
+  ]
  }
 }
