@@ -401,7 +401,7 @@
   "plans_milestones": "Emitendera",
   "plans_remind_at": "Nzijukiza ku ssaawa",
   "plans_email_toggle": "Mpeereza buli kusoma ku email mu ssaawa eno",
-  "plans_email_toggle_hint": "Ku nnaku z’okusoma zokka. Kiyimirira bw’olekera awo okusoma okumala ennaku ntono.",
+  "plans_email_toggle_hint": "Ku nnaku z’okusoma zokka. Kiyimirira bw’olekera awo okusoma okumala ennaku ntono. Email etuuka mu ddakiika 15 okuva ku ssaawa gy’olonze.",
   "plans_email_signin": "Funa buli kusoma ku email (akawunti ey’obwereere)",
   "plans_add_calendar": "Yongera ku kalenda yange",
   "plans_calendar_hint": "Buli kusoma kugenda ku kalenda yo, era ojjukizibwa ku makya g'olunaku olwo.",

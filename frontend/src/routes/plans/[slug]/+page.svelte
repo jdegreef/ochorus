@@ -39,6 +39,7 @@
 	import PlanTogetherBanner from '$lib/components/PlanTogetherBanner.svelte';
 	import PlanTogetherShare from '$lib/components/PlanTogetherShare.svelte';
 	import PlanStartRemind from '$lib/components/PlanStartRemind.svelte';
+	import { auth } from '$lib/auth.svelte';
 	import Portrait from '$lib/components/Portrait.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
@@ -692,7 +693,13 @@
 							</button>
 						{/if}
 					</div>
-					{#if !started}
+					<!-- The daily reminder: offered beside Start, and kept beside Continue
+					     for a signed-in reader once the plan is under way, so the time
+					     they chose stays in view and can be changed where they set it.
+					     Signed out, a started plan doesn't repeat the sign-in ask here:
+					     the end of each day makes it, and this one counts as
+					     `plan_start` in the sign-up figures. -->
+					{#if !started || auth.user}
 						<div class="read-card-remind">
 							<PlanStartRemind slug={plan.slug} />
 						</div>
