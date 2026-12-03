@@ -1,0 +1,73 @@
+{
+    "kind": "sermon",
+    "slug": "the-day-of-golden-opportunity",
+    "language": "fr",
+    "job_issue": 8589,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Hebrews 3:7",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 0
+        },
+        {
+            "reference": "Exodus 8:8",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 2
+        },
+        {
+            "reference": "Exodus 8:9",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 2
+        },
+        {
+            "reference": "Exodus 8:10",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 2
+        },
+        {
+            "reference": "Romans 3:23",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 6
+        },
+        {
+            "reference": "Philippians 4:7",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 6
+        },
+        {
+            "reference": "1 Peter 1:8",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 8
+        },
+        {
+            "reference": "John 8:34",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 12
+        },
+        {
+            "reference": "John 8:36",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 12
+        },
+        {
+            "reference": "Matthew 12:30",
+            "status": "self_rendered",
+            "block_index": 21
+        },
+        {
+            "reference": "Hebrews 12:17",
+            "status": "self_rendered",
+            "block_index": 27
+        }
+    ]
+}

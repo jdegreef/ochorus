@@ -1,0 +1,14 @@
+{
+ "kind": "bio",
+ "slug": "jeremy-taylor",
+ "language": "ja",
+ "job_issue": 10538,
+ "references": [
+  {
+   "reference": "Titus 2:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "block_index": 22
+  }
+ ]
+}

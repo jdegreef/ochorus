@@ -1,0 +1,14 @@
+{
+ "kind": "bio",
+ "slug": "david-brainerd",
+ "language": "ja",
+ "job_issue": 10535,
+ "references": [
+  {
+   "reference": "Acts 2:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "block_index": 20
+  }
+ ]
+}

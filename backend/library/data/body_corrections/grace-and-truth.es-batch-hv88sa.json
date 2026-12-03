@@ -1,0 +1,13 @@
+{
+ "why": "OCR slips in Maclaren's sermon found while translating it to Spanish (job #8619): 'lore' for 'love' (v/r confusion; the clause pairs grace with the love of God, then knowledge of Him) and a stray capital in 'given By Moses'.",
+ "replacements": [
+  [
+   "no manifest lore of God",
+   "no manifest love of God"
+  ],
+  [
+   "‘The law was given By Moses’",
+   "‘The law was given by Moses’"
+  ]
+ ]
+}

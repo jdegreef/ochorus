@@ -82,5 +82,12 @@
     "note": [
       "Shipping with the-way-to-god.zh, a-call-to-the-unconverted.zh and all-of-grace.zh (step 4 of the zh launch). The title opens with the zh edition's own title (通往神的路); 《全是恩典》 is the shipped zh title of all-of-grace. AI-written; for native review with the books."
     ]
+  },
+  "family-devotions-pilgrims-journey": {
+    "title": "家庭灵修：天路客的旅程",
+    "description": "给孩子们和陪他们一起读的大人预备的五分钟家庭灵修，大约三个半星期，每晚一章。每晚大声读一个短短的章节：先是班扬笔下的天路客走向天城的路，然后是司布真《给农夫的话（儿童版）》里农场的图画。每一章都以一段祷告和三个可以一起讨论的问题结束。",
+    "note": [
+      "Ships with pilgrims-progress-children.zh (《天路历程（儿童版）》) and talks-to-the-farmer-children.zh (《给农夫的话（儿童版）》), jobs #10447 and #10422, which complete this plan's sources in zh; without this prose seed_plans would publish an English-titled card in Chinese. The description quotes the shipped farm title exactly; 天路客 and 天城 are the words both Pilgrim's Progress zh editions use. Family devotions = 家庭灵修 (the zh UI's 灵修). AI-drafted; awaiting native review."
+    ]
   }
 }

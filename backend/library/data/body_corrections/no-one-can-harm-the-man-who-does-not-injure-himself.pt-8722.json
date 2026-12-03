@@ -1,0 +1,21 @@
+{
+ "why": "Typos in the NPNF text of Chrysostom's treatise, found while translating it to Portuguese (job #8722): misspellings and OCR letter swaps.",
+ "replacements": [
+  [
+   "lay seige",
+   "lay siege"
+  ],
+  [
+   "For yon cannot name",
+   "For you cannot name"
+  ],
+  [
+   "countess benefits",
+   "countless benefits"
+  ],
+  [
+   "perpetual doseing",
+   "perpetual dosing"
+  ]
+ ]
+}
