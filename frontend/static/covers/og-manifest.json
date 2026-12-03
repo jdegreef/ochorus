@@ -42625,6 +42625,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/jesus-himself-2": {
+			"ground": "14d3352e4de0bd53078ce4138207624fa88d5b57c9e098c8cf3582446e43a879",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[165, 103, 435, 132]
+				],
+				"title": [
+					[90, 308, 510, 427]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				316,
+				481
+			]
+		},
 		"ru/job": {
 			"ground": "74031ff1b2a077d4b8471d648d71c0b1aafd33d839dcd8318d8d96a7d094287a",
 			"style": "devotional",
@@ -55877,6 +55907,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/brave-for-god": {
+			"ground": "2d65c0db7477f8b1036dc65a3d4aef79ad151c1dd4cfee9b8d6b0bd59b0976be",
+			"style": "young",
+			"volume": "1",
+			"script": "chinese",
+			"fonts": "d011dfc76b8b159a23c34a77174441f8363595d0f9ad90787d8a72d70d6e93c7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/colossians": {
 			"ground": "c9396a3d595444a670447dc27ca711c8f9b966b0b202809fa1de37177c2358b8",
 			"style": "devotional",
@@ -56222,6 +56267,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/jesus-himself-2": {
+			"ground": "c5e81e9a6445ab77d696dbd526ccc42b40fa748c0cc14d1df5761278151ccb1c",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "7cbbb25f24f9abde1fc92fc41a77dc26d3472f698a857aeaa44c2aa92fc35731",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[149, 102, 451, 131]
+				],
+				"title": [
+					[118, 307, 482, 426]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				306,
+				489
+			]
+		},
 		"zh/job": {
 			"ground": "3803d3b1fbe421f8ca24a50deb9b786b891a40fe99b2f81ee027833aa19441c0",
 			"style": "devotional",
@@ -56507,6 +56582,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/pilgrims-progress-children": {
+			"ground": "f8a3bf5481b13a58e6b63193787c1e3d737babcf5f7722c30b1e14496e48a1cf",
+			"style": "young",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "afb8f2bdbb66878c8e6727b33057d22f7cb1800da51191df71f6f863bba8bdbe",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1.1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[177, 102, 423, 131]
+				],
+				"title": [
+					[185, 314, 415, 389]
+				],
+				"edition": [
+					[246, 400, 354, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
+		},
 		"zh/proverbs": {
 			"ground": "ee458f424560b7bffc2a53651c63ee95b15249a81dd25795bcc748ac6e98f0df",
 			"style": "devotional",
@@ -56596,6 +56704,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/talks-to-the-farmer-children": {
+			"ground": "c9d0be2740adf2647e1f8b4f4e29ac1df9a1c0090ed4ac389321febb995cf2f6",
+			"style": "young",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "afb8f2bdbb66878c8e6727b33057d22f7cb1800da51191df71f6f863bba8bdbe",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[97, 102, 503, 131]
+				],
+				"title": [
+					[156, 314, 444, 389]
+				],
+				"edition": [
+					[246, 400, 354, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
 		},
 		"zh/the-way-to-god": {
 			"ground": "eedeeadf5b821db2e3ed04c57b03eb3277945e2b47841e4a24a45a605dbb103a",

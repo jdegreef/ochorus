@@ -650,6 +650,19 @@
  "model": "library.seriestranslation",
  "fields": {
   "series": [
+   "brave-for-god"
+  ],
+  "language": "zh",
+  "title": "为神勇敢",
+  "description": "给小读者的信心真实故事：来自世界各地的普通人，他们信靠神，神就使他们变得勇敢。",
+  "created_at": "2026-12-03T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
    "daughters-of-the-king"
   ],
   "language": "am",
