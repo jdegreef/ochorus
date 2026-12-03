@@ -1,0 +1,41 @@
+{
+ "why": "Typos in the Lenker text of Luther's Christmas Eve sermon on Titus 2:11-15, found while translating it to Portuguese (job #8721): OCR letter drops, a digit zero printed for the vocative O, a doubled article, a stray quote mark.",
+ "replacements": [
+  [
+   "and thei words to the end",
+   "and their words to the end"
+  ],
+  [
+   "Since I cannot ind peace",
+   "Since I cannot find peace"
+  ],
+  [
+   "contiually",
+   "continually"
+  ],
+  [
+   "what the the Gospel, declares",
+   "what the Gospel declares"
+  ],
+  [
+   "0 Lord God",
+   "O Lord God"
+  ],
+  [
+   "0 Pope",
+   "O Pope"
+  ],
+  [
+   "0 Israel",
+   "O Israel"
+  ],
+  [
+   "unregeneratedcy",
+   "unregeneracy"
+  ],
+  [
+   "\"advent!' here",
+   "\"advent\" here"
+  ]
+ ]
+}
