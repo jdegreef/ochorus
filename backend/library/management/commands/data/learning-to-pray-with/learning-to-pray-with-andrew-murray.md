@@ -1407,7 +1407,7 @@ Murray devoted two lessons to these verses. The first he called "The Faith That 
 
 Murray knew how Christians usually handle this promise. We add qualifications. We say it must mean "if it is expedient" or "if it is God's will," and by the time we have finished qualifying it, there is not much promise left. Murray warned against this: "O let us beware of dealing thus with the Master's words. His promise is most literally true."
 
-The second lesson he called "The Secret of Believing Prayer." Here he asked the obvious question: How can anyone have faith like that? And he found the answer in the first three words Jesus spoke: "Have faith in God."
+The second lesson he called "The Secret of Believing Prayer." Here he asked the obvious question: How can anyone have faith like that? And he found the answer in the first four words Jesus spoke: "Have faith in God."
 
 ### What Was Happening in Mark 11
 
