@@ -186,6 +186,10 @@ services:
     # rebuilt this service's own Docker image outside the deploy train. So
     # the job is SUSPENDED in the dashboard (a Blueprint cannot suspend a
     # service) and auto-deploy is off here, so it stops paying for builds.
+    # Once it has run with SENTRY_DSN set, Sentry's cron monitor
+    # `ochorus-lifecycle-email` expects a check-in every 15 minutes: mute that
+    # monitor in Sentry (Crons) whenever you suspend the job here, or every
+    # skipped tick is reported as missed; unmute it when you resume.
     #
     # TO TURN EMAIL ON: set this back to `checksPass`, Blueprint → Sync, then
     # Render → ochorus-lifecycle-email → Manual Deploy → "Deploy latest

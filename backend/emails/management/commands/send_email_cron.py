@@ -19,8 +19,10 @@ that raised (failed), or one still going after ``max_runtime`` (slow). Without
 from __future__ import annotations
 
 import logging
+import math
 
 import sentry_sdk
+from django.conf import settings
 from django.core.management import call_command
 from django.core.management.base import BaseCommand
 
@@ -39,13 +41,16 @@ MONITOR_CONFIG = {
     # Minutes after the scheduled time before a run counts as MISSED. Render
     # boots a fresh container each tick, so a run starts a little late.
     "checkin_margin": 5,
-    # Minutes before a run still in progress counts as SLOW (a timeout): well
-    # past a normal run, and before it would run into the next tick.
-    "max_runtime": 10,
-    # Open an issue on the second bad run in a row, not the first: a run can
-    # fail once by design when it lands before the deploy train has migrated
-    # the API (render.yaml), and the next tick succeeds.
-    "failure_issue_threshold": 2,
+    # Minutes before a run still in progress counts as SLOW (a timeout). A run
+    # with a large broadcast queued sends for the whole EMAIL_SEND_BUDGET_SECONDS
+    # (12 minutes by default) by design, so allow that plus a couple of minutes
+    # for the sweeps before it: past this, a run is crowding the next tick.
+    "max_runtime": math.ceil(settings.EMAIL_SEND_BUDGET_SECONDS / 60) + 2,
+    # Open an issue on the third bad run in a row, not the first: runs can fail
+    # by design while the cron's image is ahead of the API's migrations (see
+    # render.yaml), and a deploy train can span two 15-minute ticks. Missed
+    # runs count too, so a stopped job is flagged within about 45 minutes.
+    "failure_issue_threshold": 3,
     "recovery_threshold": 1,
 }
 

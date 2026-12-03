@@ -7,6 +7,7 @@ from functools import cache
 from pathlib import Path
 from unittest import mock
 
+from django.conf import settings
 from django.core.management import call_command
 from django.test import SimpleTestCase
 from sentry_sdk.crons.consts import MonitorStatus
@@ -38,6 +39,16 @@ class RenderYamlTests(SimpleTestCase):
             _cron_block(),
             r"- key: SENTRY_DSN\n\s+fromService:\n\s+name: ochorus-api\n"
             r"\s+type: web\n\s+envVarKey: SENTRY_DSN\n",
+        )
+
+
+class MonitorConfigTests(SimpleTestCase):
+    def test_a_full_send_budget_is_not_a_timeout(self):
+        # send_due_broadcasts keeps sending until its budget is spent, so a run
+        # with a big broadcast queued is long by design, not slow.
+        self.assertGreater(
+            send_email_cron.MONITOR_CONFIG["max_runtime"] * 60,
+            settings.EMAIL_SEND_BUDGET_SECONDS,
         )
 
 
