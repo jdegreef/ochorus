@@ -53,7 +53,7 @@
 	import PlanRibbon from '$lib/components/PlanRibbon.svelte';
 	import Emblem from '$lib/components/Emblem.svelte';
 	import { leadKeys, planMovements } from '$lib/planMovements';
-	import { OWB_PATH, OWB_SLUG } from '$lib/openWordBible';
+	import { OWB_SLUG } from '$lib/openWordBible';
 	import QandA from '$lib/components/QandA.svelte';
 	import { planNote } from '$lib/planNotes';
 	import { PLAN_QUESTIONS, QUESTION_PLANS } from '$lib/journal';
@@ -548,7 +548,7 @@
 								<span class="plan-writer text-body">
 									<Icon name="book" size={18} class="shrink-0 text-muted" />
 									<span
-										><a href={localizeHref(OWB_PATH)} class="text-accent hover:underline">{a.name}</a><span
+										><a href={localizeHref(authorPath(OWB_SLUG))} class="text-accent hover:underline">{a.name}</a><span
 											class="text-muted">{' · '}{t('plans.owbNote')}</span
 										></span
 									>
