@@ -1,0 +1,402 @@
+{
+ "kind": "book",
+ "slug": "how-to-bring-men-to-christ",
+ "language": "ja",
+ "job_issue": 8817,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-ja, CC0), per the founder decision that Japanese quotes OWB for every work (2026-11-19). Inside a quotation OWB's own words stand (洗礼, 霊, ペトロ, 五旬祭) while the translator's prose keeps バプテスマ, 御霊 and the library's citation forms.",
+  "A `mined` row is a quotation (whole verse, a span of it, or a short verbatim phrase such as Torrey's question-and-answer drills on Prov 29:1, Isa 55:6, Matt 25:10) whose words are exact OWB, checked against the bundled text. Torrey lists hundreds of references he does not quote; only quoted or recited wording is listed here.",
+  "A `self_rendered` row is a re-personed or adapted quotation: Rom 9:2 ('our hearts'), Ps 130:3 (put as a question to the inquirer), Isa 53:5 (the pronoun drill 'my transgressions'), Matt 28:18 ('All power is given unto Him'), Jer 2:5 ('What iniquity have you found in the Lord?'), 2 Cor 4:4 ('hath blinded his mind'), Acts 20:31 (said of Paul in the third person)."
+ ],
+ "references": [
+  {
+   "reference": "Luke 22:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Romans 9:2",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Acts 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Isaiah 57:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 3
+  },
+  {
+   "reference": "John 8:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Psalm 130:3",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Galatians 3:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Romans 6:23a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Isaiah 53:5-6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Isaiah 53:5",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "John 3:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Isaiah 53:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 4
+  },
+  {
+   "reference": "John 1:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Romans 1:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 4
+  },
+  {
+   "reference": "1 Corinthians 15:3-4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Romans 10:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Galatians 3:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 4
+  },
+  {
+   "reference": "1 Timothy 1:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Luke 19:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Romans 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Matthew 28:18",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "1 Peter 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Jeremiah 29:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 5
+  },
+  {
+   "reference": "John 6:37b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Romans 10:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Deuteronomy 4:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Galatians 3:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 6
+  },
+  {
+   "reference": "John 5:40",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Luke 13:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Romans 3:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 6
+  },
+  {
+   "reference": "John 3:36b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Proverbs 14:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 6
+  },
+  {
+   "reference": "John 3:36a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Ephesians 1:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Romans 10:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Jeremiah 2:5",
+   "status": "self_rendered",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Jeremiah 2:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Jeremiah 2:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 7
+  },
+  {
+   "reference": "1 Corinthians 1:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 8
+  },
+  {
+   "reference": "1 Corinthians 2:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 8
+  },
+  {
+   "reference": "2 Corinthians 4:4",
+   "status": "self_rendered",
+   "chapter_order": 8
+  },
+  {
+   "reference": "2 Thessalonians 2:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Psalm 14:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Hebrews 10:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 8
+  },
+  {
+   "reference": "1 John 5:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Romans 9:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Jeremiah 2:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Isaiah 55:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Proverbs 29:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Matthew 25:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Acts 8:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 11
+  },
+  {
+   "reference": "2 Corinthians 6:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 12
+  },
+  {
+   "reference": "Amos 4:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 12
+  },
+  {
+   "reference": "Acts 20:31",
+   "status": "self_rendered",
+   "chapter_order": 12
+  },
+  {
+   "reference": "Acts 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Luke 24:49",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Acts 2:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 13
+  },
+  {
+   "reference": "1 Corinthians 12:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Acts 2:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Acts 2:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Acts 5:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Luke 11:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 13
+  },
+  {
+   "reference": "James 1:6-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 13
+  },
+  {
+   "reference": "1 John 5:14-15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Acts 2:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "chapter_order": 13
+  }
+ ]
+}

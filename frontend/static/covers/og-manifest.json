@@ -25887,6 +25887,21 @@
 				599
 			]
 		},
+		"ja/how-to-bring-men-to-christ": {
+			"ground": "8dde61e3613f273420fa3e31a86e323c47e4ed0e62a67fae66f9e673bb151559",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "fd8790ba27fcbef1a8ce49a3b4e1e378c9a404c55cadba455124a2024d14542a",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/how-to-succeed-in-the-christian-life": {
 			"ground": "7a30f4ebd333ed0d11182867837619c96cf5988ee503418927ae7adda503442f",
 			"style": "revival",
