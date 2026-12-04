@@ -27060,6 +27060,21 @@
 				389
 			]
 		},
+		"ja/the-reformed-pastor": {
+			"ground": "903231911f8beae62726b99fd8e669796b9b2d946dbcd3de08a1ca32b2d13397",
+			"style": "press",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "057605c71b560153bf8c63e6ab7c8f2fd554cf84174f10ca45d92d52d1c83c9e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/the-secret-of-guidance": {
 			"ground": "515cb972965d6b487712a4e9a43d90ddb6de5e904fc9ff3dc52790e73ba85559",
 			"style": "devotional",
