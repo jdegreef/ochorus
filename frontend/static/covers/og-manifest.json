@@ -27091,6 +27091,37 @@
 				484
 			]
 		},
+		"ja/the-unselfishness-of-god": {
+			"ground": "f11a470eabebe973d5dd0fd1b6ef616d295d330e465d5f48e46335b9d162b4b8",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "27502a98cd4bc0fac7d49bed70a435b3af73699e0415783f415888069d9bd1e2",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[91, 106, 509, 135]
+				],
+				"title": [
+					[118, 310, 300, 429],
+					[300, 310, 482, 429]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				309,
+				491
+			]
+		},
 		"ja/the-way-to-god": {
 			"ground": "04469d2ecd713452a4b09236024e4814cb0cad008dfbb078601692b30cd9cef5",
 			"style": "revival",
