@@ -25977,6 +25977,45 @@
 				484
 			]
 		},
+		"ja/key-teachings-of-a-b-simpson": {
+			"ground": "7f6c1bfa12042a660676839a102322faafec7f1441e18d774a64316c32a10480",
+			"style": "originals",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "e6ef6362e89d7a555435dc32b59f8d36969128c58926957b5049ea30e97575ff",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[43, 176, 146, 239],
+					[146, 176, 249, 239],
+					[249, 176, 557, 239],
+					[171, 246, 326, 309],
+					[326, 246, 429, 309]
+				],
+				"subtitle": [
+					[78, 378, 189, 406],
+					[189, 378, 299, 406],
+					[299, 378, 522, 406]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				409
+			]
+		},
 		"ja/key-teachings-of-gareth-evans": {
 			"ground": "460d52abb01d5c140812b44d72f61b010e0074e97df140eafd2cd96e80264130",
 			"style": "originals",
