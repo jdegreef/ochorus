@@ -133,6 +133,13 @@
    "Three-book plan backed by the vi editions of around-the-wicket-gate («Quanh Cửa Hẹp», already shipped), pilgrims-progress («Thiên Lộ Lịch Trình», new this batch) and grace-abounding («Ân Điển Dư Dật cho Kẻ Đứng Đầu Các Tội Nhân», already shipped). Ships with the Level 1 books batch 5 (vi), so seed_plans does not publish an English-titled card in Vietnamese. AI-drafted; awaiting native review. The card echoes the Spurgeon and Bunyan-testimony titles in lower case (“cửa hẹp”, “ân điển dư dật cho kẻ đứng đầu các tội nhân”) rather than quoting them, and does not name «Thiên Lộ Lịch Trình». “Khách hành hương” and “Thành Thiên Thượng” are the words the new full pilgrims-progress edition uses (the children's edition, and the family-devotions plan, say “lữ khách” / “Thành Thiên Quốc”); “the chief of sinners” = kẻ đứng đầu các tội nhân as that edition's title has it. Sentence case as the shipped vi plan titles are."
   ]
  },
+ "deeper-life-in-christ": {
+  "title": "Đời sống sâu nhiệm: Đấng Christ ở trong anh chị em",
+  "description": "Không phải cố gắng nhiều hơn, mà là một Đấng: bí quyết của đời sống sâu nhiệm là chính Đấng Christ sống bên trong chúng ta. Andrew Murray mở đầu bằng sự kỳ diệu của chính Chúa Giê-xu, rồi mở ra đời sống có Chúa ngự trong lòng, và Hudson Taylor khép lại trong sự an nghỉ của hiệp một và tương giao với Đấng Yêu Dấu.",
+  "note": [
+   "Three-book plan backed by the vi editions of jesus-himself-2 («Chính Chúa Giê-xu»), the-masters-indwelling («Chúa Ngự Trong Lòng») and union-and-communion («Hiệp Một và Tương Giao», new in this PR, queue job #10484) — the last of the three to reach vi, so this entry ships with it and seed_plans does not publish an English-titled card in Vietnamese. The description echoes all three titles in lower case rather than quoting them. Sentence case as the shipped vi plan titles are. AI-drafted; awaiting native review."
+  ]
+ },
  "grace-for-every-sinner": {
   "title": "Con Đường Đến Với Đức Chúa Trời: Ân điển cho mọi tội nhân",
   "description": "Một tháng với tin lành xưa nhất. Lời kêu gọi dịu dàng của Richard Baxter gửi những người chưa hoán cải, D. L. Moody về con đường đến với Đức Chúa Trời, và Tất Cả Bởi Ân Điển của Charles Spurgeon — những lời chỉ dẫn giản dị nhất về cách một tội nhân được cứu, và làm sao để biết chắc điều ấy.",

@@ -307,10 +307,10 @@
   },
   {
    "reference": "Ephesians 4:13",
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
-   "block_index": 18,
-   "chapter_order": 5
+   "status": "self_rendered",
+   "why": "an elided splice of Ephesians 4:12 and 4:13 (as in the English); OWB's wording for each half, joined by the author's ellipsis",
+   "chapter_order": 5,
+   "block_index": 18
   },
   {
    "reference": "Romans 12:9",
