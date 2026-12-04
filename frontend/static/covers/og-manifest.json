@@ -26776,6 +26776,21 @@
 				515
 			]
 		},
+		"ja/the-fourfold-gospel": {
+			"ground": "1919d77671fd1b01f1f1650e21433d1c6d691ca44672fafea959a97ac39d5724",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "ad3437de99adce3c9e2681a9d5c96394be502dbcc04b3ec97aa80ce06d6aea38",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/the-god-of-all-comfort": {
 			"ground": "84866a7bfecf685f8955c3fbd782ecd070ee4fece4eac993611024ca4f3a16dc",
 			"style": "devotional",
