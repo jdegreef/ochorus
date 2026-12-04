@@ -89,5 +89,12 @@
     "note": [
       "Ships with pilgrims-progress-children.zh (《天路历程（儿童版）》) and talks-to-the-farmer-children.zh (《给农夫的话（儿童版）》), jobs #10447 and #10422, which complete this plan's sources in zh; without this prose seed_plans would publish an English-titled card in Chinese. The description quotes the shipped farm title exactly; 天路客 and 天城 are the words both Pilgrim's Progress zh editions use. Family devotions = 家庭灵修 (the zh UI's 灵修). AI-drafted; awaiting native review."
     ]
+  },
+  "growing-in-wisdom-18-days": {
+    "title": "18天读《在智慧中成长》",
+    "description": "James DeGreef写给学生的指南，每天读一个短短的章节，共十八天。从发现你的人生目的，一直到建立对将来的异象，每一天都把实际的劝勉与一段经文、一段反思和一篇祷告结合在一起。",
+    "note": [
+      "Single-book plan backed by growing-in-wisdom.zh (《在智慧中成长》, job #10388), which ships with it; without this prose seed_plans would publish an English-titled card in Chinese and PlanTranslationCoverageTests would fail. The title follows 21天读约翰福音; James DeGreef is kept in Latin letters as in the edition's about_html; 反思 is the edition's word for each chapter's Reflection. AI-drafted; awaiting native review."
+    ]
   }
 }
