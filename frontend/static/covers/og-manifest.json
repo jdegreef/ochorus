@@ -26611,6 +26611,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/soar-like-the-eagle-3": {
+			"ground": "cd26ddc88e897a70edef4dbad1956dddebebd3a05b4e3ca3a391e21160f230eb",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1410bde96121e0e8ac7ff1543505b3a0bc2cabab887e8e736216bd0ca929bcb8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
+		},
 		"ja/stepping-stones-2": {
 			"ground": "e05a4e444918070009cf1be20893c33439f2a096f70d3184af53cc6c4a21677f",
 			"style": "devotional",
