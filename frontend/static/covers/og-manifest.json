@@ -30393,6 +30393,36 @@
 				499
 			]
 		},
+		"ko/men-who-tended-the-flock-2": {
+			"ground": "0ab6fd4e63e2b3fe6c006eb09ce49c879a1e8d5002bd258425d6aed0371c74bb",
+			"style": "originals",
+			"volume": null,
+			"script": "korean",
+			"fonts": "2ae691bf9add2924633393fe309ea5807ac4c1b69848578d15089acd2d201084",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[44, 341, 556, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				338,
+				457
+			]
+		},
 		"ko/ministry-of-intercession": {
 			"ground": "0abc17a9d3a2886f6c4b18da5b991ba112fbb87f9329c1ab017d6a54b2f62c58",
 			"style": "devotional",
@@ -39944,6 +39974,21 @@
 			"medallion": null,
 			"layout": "wash/sage",
 			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
+		"pt/separation-and-service": {
+			"ground": "95a07b5281a3334b2565a1f3da01719cb9d095295d8747001d3c3e78c1c0c8a4",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},

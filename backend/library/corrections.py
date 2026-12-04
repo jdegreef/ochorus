@@ -25010,6 +25010,9 @@ BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
 BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
     ("실제로 보여 줍니다.</p> <p>끝</p>", "<p>필사자 주:<br/>"),
 )
+BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
+    ("crucificado por nós.</p> <p>FIM.</p>", "<p>Nota do transcritor:<br/>"),
+)
 
 # --- English defects found while translating (queue batch 5) ---
 # OCR slips in the source scan, and miscited chapter headings: Hezekiah's healing is 2 Kings 20, the blind man John 9, Paul stoned at Lystra Acts 14:19, the temptation Matthew 4.
