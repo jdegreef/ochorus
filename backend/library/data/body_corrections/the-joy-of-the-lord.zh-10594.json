@@ -1,0 +1,13 @@
+{
+ "why": "Slips in the English The Joy of the Lord found while translating it to Chinese (job #10594): a stray comma splits \"a spiritual motherhood\", and a hyphen stands for the dash in \"our figure — the humblest housewife\".",
+ "replacements": [
+  [
+   "a spiritual, motherhood",
+   "a spiritual motherhood"
+  ],
+  [
+   "our figure-the humblest",
+   "our figure—the humblest"
+  ]
+ ]
+}
