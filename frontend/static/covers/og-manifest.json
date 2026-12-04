@@ -27121,6 +27121,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/they-were-young-1": {
+			"ground": "16608f6a4c22cf37d2d4667e6595ab7b18c1febefbeb909c40d4f7157ae87cdc",
+			"style": "originals",
+			"volume": "1",
+			"script": "japanese",
+			"fonts": "a7c5e6ad24765d29ff957b15ef241042f53a9738184889efac80063d71013fa7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/true-vine": {
 			"ground": "1e0fad1a8e067457fbba99e9701132b242d8853492553de53c780d60cc8f3c73",
 			"style": "devotional",

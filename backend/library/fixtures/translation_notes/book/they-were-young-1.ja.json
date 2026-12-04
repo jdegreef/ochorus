@@ -1,0 +1,84 @@
+{
+  "kind": "book",
+  "slug": "they-were-young-1",
+  "language": "ja",
+  "job_issue": 10441,
+  "pull_request": null,
+  "references": [
+    {
+      "reference": "1 Timothy 4:12",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+      "chapter": 1,
+      "block_index": 0
+    },
+    {
+      "reference": "Isaiah 45:22",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+      "chapter": 2,
+      "block_index": 18
+    },
+    {
+      "reference": "Isaiah 45:22a",
+      "status": "self_rendered",
+      "chapter": 2,
+      "block_index": 5
+    },
+    {
+      "reference": "1 Peter 2:7",
+      "status": "self_rendered",
+      "chapter": 2,
+      "block_index": 28
+    },
+    {
+      "reference": "Jeremiah 45:5",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+      "chapter": 2,
+      "block_index": 34
+    },
+    {
+      "reference": "Jeremiah 23:6",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+      "chapter": 4,
+      "block_index": 29
+    },
+    {
+      "reference": "John 14:6",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+      "chapter": 5,
+      "block_index": 27
+    },
+    {
+      "reference": "1 Corinthians 8:5-6",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+      "chapter": 6,
+      "block_index": 18
+    },
+    {
+      "reference": "Acts 16:26",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+      "chapter": 7,
+      "block_index": 13
+    },
+    {
+      "reference": "Daniel 5:27",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+      "chapter": 7,
+      "block_index": 22
+    },
+    {
+      "reference": "Genesis 28:17",
+      "status": "mined",
+      "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+      "chapter": 7,
+      "block_index": 32
+    }
+  ]
+}
