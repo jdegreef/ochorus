@@ -42230,6 +42230,40 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/epistles-of-ignatius": {
+			"ground": "deac1aeb65f88eded3fec6f25c69090e98f48dd70d747e525db4a71df142cffa",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[101, 102, 499, 131]
+				],
+				"title": [
+					[83, 290, 517, 379],
+					[113, 356, 487, 445]
+				],
+				"subtitle": [
+					[68, 471, 532, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				302,
+				493
+			]
+		},
 		"ru/esther": {
 			"ground": "6687a020ae2880215a721d4fe4507ff2527af229eb52ab20084da7d7e111cc33",
 			"style": "devotional",
@@ -43019,6 +43053,41 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/rooted-1": {
+			"ground": "6b335b4a227bf201cc1c5a84a21bdcb51a393fd79986893712456dbe921c3cf6",
+			"style": "young",
+			"volume": "1",
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[292, 272, 308, 316],
+					[134, 347, 466, 422]
+				],
+				"subtitle": [
+					[166, 478, 434, 506],
+					[121, 507, 479, 535]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				260,
+				535
+			]
+		},
 		"ru/ruth": {
 			"ground": "723725039191eeec5fe978f00796c8ac71c79e187153d9dd689881531e2f56ca",
 			"style": "devotional",
@@ -43206,6 +43275,38 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ru/women-who-moved-heaven-2": {
+			"ground": "aa8efe18b8c15a80e2bdb85e828f4c4926f0154fe6ec942ab8d509ba6fabebba",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[132, 275, 468, 351],
+					[172, 341, 429, 417],
+					[97, 407, 503, 483]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				515
+			]
 		},
 		"ru/zechariah": {
 			"ground": "c266ea509a003fe4a296249ca2a458f5fcb3594062e901e0e03b5f46877d4964",
