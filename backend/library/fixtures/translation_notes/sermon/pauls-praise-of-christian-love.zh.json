@@ -1,0 +1,104 @@
+{
+    "kind": "sermon",
+    "slug": "pauls-praise-of-christian-love",
+    "language": "zh",
+    "job_issue": 10643,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Philippians 2:3-4",
+            "status": "mined",
+            "block_index": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Corinthians 13:1",
+            "status": "mined",
+            "block_index": 1,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Corinthians 13:2",
+            "status": "mined",
+            "block_index": 4,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Corinthians 13:3",
+            "status": "mined",
+            "block_index": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "John 6:70",
+            "status": "mined",
+            "block_index": 7,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Corinthians 13:4",
+            "status": "mined",
+            "block_index": 14,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Corinthians 13:5",
+            "status": "mined",
+            "block_index": 22,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Corinthians 13:6",
+            "status": "mined",
+            "block_index": 25,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Proverbs 2:14",
+            "status": "mined",
+            "block_index": 25,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Corinthians 13:7",
+            "status": "mined",
+            "block_index": 27,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Corinthians 13:8",
+            "status": "mined",
+            "block_index": 31,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Corinthians 13:9",
+            "status": "mined",
+            "block_index": 33,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Corinthians 13:10",
+            "status": "mined",
+            "block_index": 34,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Corinthians 13:12",
+            "status": "mined",
+            "block_index": 34,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Corinthians 13:13",
+            "status": "mined",
+            "block_index": 37,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Romans 1:16",
+            "status": "self_rendered",
+            "block_index": 38
+        }
+    ]
+}

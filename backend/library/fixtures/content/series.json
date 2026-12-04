@@ -1346,6 +1346,19 @@
  "model": "library.seriestranslation",
  "fields": {
   "series": [
+   "rooted"
+  ],
+  "language": "zh",
+  "title": "扎根——少年儿童与神同行30天",
+  "description": "写给9到12岁读者的三十天灵修，一次一本书：一节经文，它的意思，一个值得想一想的问题，一件可以试着去做的事，以及一段祷告。",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
    "sons-of-the-king"
   ],
   "language": "am",
