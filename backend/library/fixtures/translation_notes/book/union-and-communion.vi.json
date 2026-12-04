@@ -290,7 +290,7 @@
    "reference": "Song of Songs 1:2",
    "status": "mined",
    "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
-   "block_index": 8,
+   "block_index": 3,
    "chapter_order": 4
   },
   {
@@ -374,7 +374,7 @@
    "reference": "Song of Songs 1:7",
    "status": "mined",
    "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
-   "block_index": 39,
+   "block_index": 38,
    "chapter_order": 4
   },
   {
@@ -563,7 +563,7 @@
    "reference": "Psalm 45:11",
    "status": "mined",
    "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
-   "block_index": 7,
+   "block_index": 6,
    "chapter_order": 5
   },
   {
@@ -612,7 +612,7 @@
    "reference": "Song of Songs 2:8",
    "status": "mined",
    "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
-   "block_index": 17,
+   "block_index": 18,
    "chapter_order": 5
   },
   {
@@ -983,7 +983,7 @@
    "reference": "Song of Songs 5:3",
    "status": "mined",
    "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
-   "block_index": 22,
+   "block_index": 21,
    "chapter_order": 7
   },
   {
@@ -1079,10 +1079,10 @@
   },
   {
    "reference": "Daniel 7:9",
-   "status": "self_rendered",
-   "why": "an allusion, a bare citation, or the author's own wording around a verse; translator's wording",
-   "chapter_order": 7,
-   "block_index": 64
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 67,
+   "chapter_order": 7
   },
   {
    "reference": "Song of Songs 5:11",
