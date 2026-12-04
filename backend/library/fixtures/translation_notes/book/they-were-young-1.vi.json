@@ -3,7 +3,7 @@
  "slug": "they-were-young-1",
  "language": "vi",
  "job_issue": 10435,
- "pull_request": null,
+ "pull_request": 10684,
  "note": [
   "AI translation (2026-12-04), awaiting native review. Scripture is quoted verbatim from the Open Word Bible (OWB), Vietnamese, Balanced edition (CC0; library/data/bible/owb-vi-b.json.gz, read offline as owb-vi), per the founder decision of 2026-11-21 (Vietnamese quotes OWB everywhere). Every `mined` row was machine-checked as a verbatim OWB span (quote marks and punctuation ignored; pieces joined with '…' checked one by one) within two verses of the cited reference, because OWB's numbering can differ from the English. `self_rendered` rows are the translator's own rendering and need review.",
   "Marked self_rendered although verbatim OWB: Isaiah 45:22. tests_mined_verification pairs a notes row with the translation's quotation by chapter:verse numbers alone, and in this book those numbers key a different cited quotation (another book's verse with the same numbers, or the King James wording the story deliberately keeps), so a `mined` claim would read as contradicted. A reviewer can confirm them against OWB-vi directly."

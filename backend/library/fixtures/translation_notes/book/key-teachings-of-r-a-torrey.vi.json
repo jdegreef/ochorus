@@ -3,7 +3,7 @@
  "slug": "key-teachings-of-r-a-torrey",
  "language": "vi",
  "job_issue": 10486,
- "pull_request": null,
+ "pull_request": 10684,
  "note": [
   "AI translation (2026-12-04), awaiting native review. Scripture is quoted verbatim from the Open Word Bible (OWB), Vietnamese, Balanced edition (CC0; library/data/bible/owb-vi-b.json.gz, read offline as owb-vi), per the founder decision of 2026-11-21 (Vietnamese quotes OWB everywhere). Every `mined` row was machine-checked as a verbatim OWB span (quote marks and punctuation ignored; pieces joined with '…' checked one by one) within two verses of the cited reference, because OWB's numbering can differ from the English. `self_rendered` rows are the translator's own rendering and need review."
  ],
