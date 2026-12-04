@@ -1,0 +1,117 @@
+{
+ "why": "Extraction slips in the English Prayer – The Pulse of Life found while translating it into Chinese (job #10399): letters split from their words by stray spaces (\"w hat\", \"P rayer\" at a drop cap, \"Ch rist\", \"g roanings\"), a space before a hyphen and before a comma, and the ordinal superscripts of \"1st and 2nd Samuel\" flattened to \"1 st and 2 nd\".",
+ "replacements": [
+  [
+   "do w hat",
+   "do what"
+  ],
+  [
+   "one -sided",
+   "one-sided"
+  ],
+  [
+   "<p>P rayer is the pulse",
+   "<p>Prayer is the pulse"
+  ],
+  [
+   "came t o the place",
+   "came to the place"
+  ],
+  [
+   "with g roanings",
+   "with groanings"
+  ],
+  [
+   "impor tant to Him",
+   "important to Him"
+  ],
+  [
+   "lose hope , but",
+   "lose hope, but"
+  ],
+  [
+   "He w ants you",
+   "He wants you"
+  ],
+  [
+   "doesn’t mat ter",
+   "doesn’t matter"
+  ],
+  [
+   "Thoug h I tried",
+   "Though I tried"
+  ],
+  [
+   "It’s a ki nd of prayer",
+   "It’s a kind of prayer"
+  ],
+  [
+   "“A s soon as",
+   "“As soon as"
+  ],
+  [
+   "gospel of Ch rist",
+   "gospel of Christ"
+  ],
+  [
+   "Another examp le",
+   "Another example"
+  ],
+  [
+   "agree on e arth",
+   "agree on earth"
+  ],
+  [
+   "“F aith is an assurance",
+   "“Faith is an assurance"
+  ],
+  [
+   "it wi ll be yours",
+   "it will be yours"
+  ],
+  [
+   "builds up hims elf",
+   "builds up himself"
+  ],
+  [
+   "benefit is prayi ng",
+   "benefit is praying"
+  ],
+  [
+   "example of a m other",
+   "example of a mother"
+  ],
+  [
+   "T hrough it, the Holy Spirit",
+   "Through it, the Holy Spirit"
+  ],
+  [
+   "everythi ng feels",
+   "everything feels"
+  ],
+  [
+   "prophecies ab out",
+   "prophecies about"
+  ],
+  [
+   "the de eper things",
+   "the deeper things"
+  ],
+  [
+   "appeared to h im",
+   "appeared to him"
+  ],
+  [
+   "1 st and 2 nd Samuel",
+   "1st and 2nd Samuel"
+  ],
+  [
+   "don’t mo ve to the bank",
+   "don’t move to the bank"
+  ],
+  [
+   "you are n ow a different",
+   "you are now a different"
+  ]
+ ]
+}

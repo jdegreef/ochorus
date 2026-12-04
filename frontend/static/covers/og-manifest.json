@@ -56615,6 +56615,37 @@
 				482
 			]
 		},
+		"zh/prayer-the-pulse-of-life": {
+			"ground": "bb2c69920f1b71a7f9ac7c6b41c8eedf66525c73aee813648c77179437c7e294",
+			"style": "house",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "ac97cb2151d0ee0ff6d22bf93fbe053d5e24560fa503148a3e8f791be0673352",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[143, 102, 457, 131]
+				],
+				"title": [
+					[185, 333, 415, 409],
+					[146, 416, 454, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				299,
+				496
+			]
+		},
 		"zh/proverbs": {
 			"ground": "ee458f424560b7bffc2a53651c63ee95b15249a81dd25795bcc748ac6e98f0df",
 			"style": "devotional",
@@ -56644,6 +56675,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/purity-of-heart": {
+			"ground": "f96b149717d69e1bce0a4667cfb3e04928dd8a423332a595fd12a47635ddbabe",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "07794e7246fc9d8f8a6dc9006215f2ba4743addf48a2b0e5202cd829e2bc5cab",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[157, 102, 443, 131]
+				],
+				"title": [
+					[135, 342, 465, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				510
+			]
 		},
 		"zh/revelation": {
 			"ground": "21c521b26a11ffe19b67e608c8ea4ef50d8cac2d11456e751e50a3949156c833",
@@ -56767,6 +56828,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/tukutendereza": {
+			"ground": "0a1b8de76f7b6cfe24fc6243eb0bccea1746e00fd0fcb37d151b512dd3eb76f8",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "9f76bdc2a15e4243ebcc90b6691ce0489af2fc78bf9bab0d0e95163dffbe5f1f",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[118, 319, 482, 378]
+				],
+				"subtitle": [
+					[189, 447, 411, 475]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				317,
+				478
+			]
 		},
 		"zh/zechariah": {
 			"ground": "b36d2dcf89a06bd5d78580cabb7b44f46e3d0f3fbbf35a2e1166355771ba6039",
