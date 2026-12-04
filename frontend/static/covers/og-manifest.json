@@ -26626,6 +26626,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/spurgeon-on-prayer": {
+			"ground": "eb29ba07d91c210aa0d6f09cbbf62c514e1a009a472ed2d954b29c4c9b49105e",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "2dd0b777847b9acaf51a8cf27708c75b1b4708f492b4b9297ab4088d1f39433c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/stepping-stones-2": {
 			"ground": "e05a4e444918070009cf1be20893c33439f2a096f70d3184af53cc6c4a21677f",
 			"style": "devotional",
