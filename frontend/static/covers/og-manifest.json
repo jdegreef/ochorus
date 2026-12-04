@@ -26806,6 +26806,21 @@
 				515
 			]
 		},
+		"ja/the-fundamental-doctrines-of-the-christian-faith": {
+			"ground": "07059522fe72a8b89c6e88395e4c3c1a1da28e8fc41beea4e569b8f1ff7b4153",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "c97c2f0cf060b4481d31e636212ccecbcdf7a3767329109dac9ec894c74bc44b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/the-god-of-all-comfort": {
 			"ground": "84866a7bfecf685f8955c3fbd782ecd070ee4fece4eac993611024ca4f3a16dc",
 			"style": "devotional",
