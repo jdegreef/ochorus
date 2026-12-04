@@ -2588,6 +2588,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # vi
             ('<p>Có lẽ chúng ta sẽ tự nhiên ',
              '<blockquote><em>“Ai muốn đi theo Ta, người ấy phải từ bỏ chính mình, mỗi ngày vác thập tự giá của mình, và cứ theo Ta.</em>—Lu-ca 9:23.</blockquote>'),
+            # ja
+            ('<p>主イエス・キリストのご生涯の',
+             '<blockquote><em>「わたしの後から来たいと願う者は、だれであれ、自分を否み、日々自分の十字架を担って、わたしについて来なさい。」</em>——ルカ9:23。</blockquote>'),
         ],
     },
     "all-sufficiency": {
