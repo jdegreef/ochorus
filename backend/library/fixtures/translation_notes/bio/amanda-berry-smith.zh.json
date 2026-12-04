@@ -1,0 +1,14 @@
+{
+    "kind": "bio",
+    "slug": "amanda-berry-smith",
+    "language": "zh",
+    "job_issue": 10655,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Isaiah 41:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        }
+    ]
+}
