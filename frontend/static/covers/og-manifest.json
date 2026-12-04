@@ -56346,6 +56346,39 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/first-epistle-of-clement": {
+			"ground": "c66436ed9faf9ddc0f46f184201a5e0050889caf8132af8c028ad11e9defccfa",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "133466711c894f10e7d7df39e600561d77c9ab4f4f45abb755390c892c6092ad",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[136, 102, 464, 131]
+				],
+				"title": [
+					[154, 322, 446, 401]
+				],
+				"subtitle": [
+					[189, 440, 411, 468]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				323,
+				471
+			]
+		},
 		"zh/galatians": {
 			"ground": "b0f8582a016bc8703bb66097ce2fe94f832738b4508345396f48074ead6e0bd9",
 			"style": "devotional",
@@ -56435,6 +56468,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/growing-in-wisdom": {
+			"ground": "110d944deeb0f9b28f32c2287ad93188bf3705092f72bc048a0d9e128cab4aff",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "20ed2ae003e499ab5556e43a42b213301fdf2d88e7076acc6e7dabe6f540df0e",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[116, 311, 484, 387]
+				],
+				"subtitle": [
+					[123, 456, 478, 484]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				308,
+				487
+			]
 		},
 		"zh/habakkuk": {
 			"ground": "63964a987b474d6938b3b4b07ad22dd8d6e4c45fe511513b95ae3f144d50153f",
@@ -56720,6 +56786,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/men-who-moved-heaven": {
+			"ground": "7c3f4998ccc7c92aac7eade942f55df640dfa928113d2a52e1ecf0bb928082f4",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "1a59ed06fbab5a2de494f7c6b6cf297d1ac29bda8b854451be083541b90c6896",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[116, 341, 484, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				338,
+				457
+			]
 		},
 		"zh/micah": {
 			"ground": "f121b4dd1312dfffd4bf5e4a2431b65ea247243087eee6936dd695bd3b70b983",
@@ -57059,6 +57155,39 @@
 			"middle": [
 				313,
 				482
+			]
+		},
+		"zh/the-practice-of-the-presence-of-god": {
+			"ground": "491558390c3db0cd2f873f7b5302ec8117064409df664316fc07ae307348ba29",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "a14124c8d14387e06413381078a80bead675a781beb89e1d54d3dcee57d99a59",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[85, 328, 515, 406]
+				],
+				"subtitle": [
+					[200, 470, 400, 498]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				293,
+				502
 			]
 		},
 		"zh/the-way-to-god": {
