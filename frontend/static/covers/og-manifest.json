@@ -26890,6 +26890,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/the-key-in-my-hand": {
+			"ground": "c79905dee8a2cd6e1ff76153aa9e0b9d9de07d870132f438f46a1e92e33ef806",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "dbf079a569eaf550ae471bcd71c9269d46d5affaa34574804d65fce7c9d1413a",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
+		},
 		"ja/the-life-of-trust-children": {
 			"ground": "d972902626a7fabf00cf87e24665ab0dbf5c5974937e19d44c591cf5da503ead",
 			"style": "young",
