@@ -42290,6 +42290,41 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/first-epistle-of-clement": {
+			"ground": "897583e33aab590fa507b4e95aaa5572ddacc069256480379bb8dfb531c76257",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[136, 102, 464, 131]
+				],
+				"title": [
+					[170, 274, 430, 349],
+					[118, 330, 482, 405],
+					[116, 386, 484, 461]
+				],
+				"subtitle": [
+					[100, 489, 500, 510]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				284,
+				511
+			]
+		},
 		"ru/galatians": {
 			"ground": "956d173889b42c1d8ec34f95d48c0b6fd7ac4ff775bb3e5293e8c27683eb7328",
 			"style": "devotional",
@@ -42820,6 +42855,37 @@
 				449
 			]
 		},
+		"ru/men-who-moved-heaven": {
+			"ground": "a04ec09b0920d54d64c788a7714716c25daddcfa152aea6ecbd5d1112ceba0d3",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[68, 308, 532, 384],
+					[98, 374, 502, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
+		},
 		"ru/micah": {
 			"ground": "f6805206877fd82024778e189a9c9d0cad64b5980f9053b44a29f8eb15a9c98c",
 			"style": "devotional",
@@ -43144,6 +43210,41 @@
 			"middle": [
 				322,
 				475
+			]
+		},
+		"ru/the-practice-of-the-presence-of-god": {
+			"ground": "d4bd6026678fee5526bd4251909fe2c6a95aed97b25cb0d49fa604156bba7893",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[177, 277, 423, 350],
+					[144, 336, 456, 409],
+					[194, 395, 406, 468]
+				],
+				"subtitle": [
+					[109, 522, 491, 543]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				251,
+				544
 			]
 		},
 		"ru/the-unselfishness-of-god": {
