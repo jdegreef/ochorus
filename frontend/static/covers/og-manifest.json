@@ -42290,6 +42290,41 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/first-epistle-of-clement": {
+			"ground": "897583e33aab590fa507b4e95aaa5572ddacc069256480379bb8dfb531c76257",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[136, 102, 464, 131]
+				],
+				"title": [
+					[170, 274, 430, 349],
+					[118, 330, 482, 405],
+					[116, 386, 484, 461]
+				],
+				"subtitle": [
+					[100, 489, 500, 510]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				284,
+				511
+			]
+		},
 		"ru/galatians": {
 			"ground": "956d173889b42c1d8ec34f95d48c0b6fd7ac4ff775bb3e5293e8c27683eb7328",
 			"style": "devotional",
@@ -42820,6 +42855,37 @@
 				449
 			]
 		},
+		"ru/men-who-moved-heaven": {
+			"ground": "a04ec09b0920d54d64c788a7714716c25daddcfa152aea6ecbd5d1112ceba0d3",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[68, 308, 532, 384],
+					[98, 374, 502, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
+		},
 		"ru/micah": {
 			"ground": "f6805206877fd82024778e189a9c9d0cad64b5980f9053b44a29f8eb15a9c98c",
 			"style": "devotional",
@@ -42959,6 +43025,37 @@
 				505
 			]
 		},
+		"ru/prayer-the-pulse-of-life": {
+			"ground": "9ac638dfed6189bc597a1c0bc097b204aa4130e4f9c571501c1b1319748559bc",
+			"style": "house",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[143, 102, 457, 131]
+				],
+				"title": [
+					[130, 339, 470, 415],
+					[106, 410, 494, 486]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
+		},
 		"ru/proverbs": {
 			"ground": "20ced68ee1bfa6218ead3d8c65b00098684561846e1502b1a502f35e1d435e61",
 			"style": "devotional",
@@ -42988,6 +43085,37 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"ru/purity-of-heart": {
+			"ground": "0c0cf163e0df1293df2836b872a21cb56ce5a5b7820c557e85b46618f40e990f",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[157, 102, 443, 131]
+				],
+				"title": [
+					[151, 307, 449, 404],
+					[181, 390, 419, 487]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				257,
+				538
+			]
 		},
 		"ru/revelation": {
 			"ground": "6216e6bc745ffe20dc68175789ff081fe28986de42422c1115b6471ccfa3301a",
@@ -43146,6 +43274,41 @@
 				475
 			]
 		},
+		"ru/the-practice-of-the-presence-of-god": {
+			"ground": "d4bd6026678fee5526bd4251909fe2c6a95aed97b25cb0d49fa604156bba7893",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[177, 277, 423, 350],
+					[144, 336, 456, 409],
+					[194, 395, 406, 468]
+				],
+				"subtitle": [
+					[109, 522, 491, 543]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				251,
+				544
+			]
+		},
 		"ru/the-unselfishness-of-god": {
 			"ground": "ffcac0d345a06aeb63a3794b66457281686f401e046c3d62f926d5a20f88073d",
 			"style": "devotional",
@@ -43206,6 +43369,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ru/tukutendereza": {
+			"ground": "7eb85b9cef935a2e934d46b901809470f8900ab67b152c72070ab767240cfacb",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[77, 313, 523, 389]
+				],
+				"subtitle": [
+					[53, 449, 547, 477]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				318,
+				477
+			]
 		},
 		"ru/zechariah": {
 			"ground": "c266ea509a003fe4a296249ca2a458f5fcb3594062e901e0e03b5f46877d4964",
@@ -55907,6 +56103,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/baptism-with-the-holy-spirit": {
+			"ground": "9698cc457c299c70a76b171918807ce6c6472e84aa5e2512cfe866154a30fe33",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d4ac34845d17bd6842121358e2cc06134aed0e7f9214c48955548834a32f7da6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.085,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/brave-for-god": {
 			"ground": "2d65c0db7477f8b1036dc65a3d4aef79ad151c1dd4cfee9b8d6b0bd59b0976be",
 			"style": "young",
@@ -55996,6 +56207,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/epistles-of-ignatius": {
+			"ground": "15688a64c9c46647c27ab04e842153d3fa1b76805ec664072a298747cc2e7221",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "bdc56e3fd15c5e683b3115cc74c760768cc1de42731e32530f67373727f908c2",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[101, 102, 499, 131]
+				],
+				"title": [
+					[125, 322, 475, 401]
+				],
+				"subtitle": [
+					[200, 440, 400, 468]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				323,
+				471
+			]
 		},
 		"zh/esther": {
 			"ground": "f7e2406d6daad06b0614c5ecc5c72e5c9aec3cbdbbcc248b4ef5d52ab0c23f10",
@@ -56736,6 +56980,40 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/rooted-1": {
+			"ground": "e96eb198f7eff5beca4850a0d4b7e5e565d2bb888b63ecfc4f9a9c79b179e6bc",
+			"style": "young",
+			"volume": "1",
+			"script": "chinese",
+			"fonts": "08c246a296d87e45ea89a35b8ca062e8471f2cc69ca86ca4b1cd732574349eaf",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[292, 276, 308, 320],
+					[242, 359, 358, 434]
+				],
+				"subtitle": [
+					[123, 499, 478, 527]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				264,
+				531
+			]
+		},
 		"zh/ruth": {
 			"ground": "0f0c752173244cf404126cc8757022687f507bb50b941758a1e144f0c4dcee44",
 			"style": "devotional",
@@ -56860,6 +57138,36 @@
 			"middle": [
 				317,
 				478
+			]
+		},
+		"zh/women-who-moved-heaven-2": {
+			"ground": "f1c862ec92ad9d79ba8b1205f86794a3d23c5252097b15171b552de713e19a80",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "a908adbcda595122537a493e82c3342d60e9844b469b804197c342645b78c0be",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[132, 348, 468, 407]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				346,
+				448
 			]
 		},
 		"zh/zechariah": {
