@@ -53416,6 +53416,21 @@
 			"caps": true,
 			"sitemark": null
 		},
+		"vi/fire-against-the-dark": {
+			"ground": "3dc9d2cf8f7a90a8952fe1b8fdf07fa4b2b9e434155100931aab1f3c7b80a847",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fantasy/ochre",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"vi/first-epistle-of-clement": {
 			"ground": "8bab0f954fb7e7fb2598bfd585115ba8d56b84ab43171ef8e7908d85b66d246a",
 			"style": "inscriptional",
@@ -54677,6 +54692,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"vi/the-black-stair": {
+			"ground": "66bb9a999d2060b4f198acfd5a7766a1bda3c736ca951bead0f6a0a4455c3414",
+			"style": "young",
+			"volume": "2",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fantasy/mauve",
+			"bar": 0.08,
+			"caps": false,
+			"sitemark": null
+		},
 		"vi/the-bruised-reed": {
 			"ground": "a4799c092856e7608157865b379e5df2c99670ebadad3918aa38400f61911b77",
 			"style": "press",
@@ -54850,6 +54880,21 @@
 			"layout": "wash/sage",
 			"bar": 0,
 			"caps": false,
+			"sitemark": null
+		},
+		"vi/the-key-in-my-hand": {
+			"ground": "014e5aea93fb80ac1852c720be234cbed45ccb486e2a81edb5e7d2eded9888f3",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
 			"sitemark": null
 		},
 		"vi/the-life-of-trust": {
@@ -55234,6 +55279,21 @@
 				312,
 				483
 			]
+		},
+		"vi/union-and-communion": {
+			"ground": "1d0bf4256dfb989bb1a96abe3041af1c8ae98b7d765ea45518481552aeaec714",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"vi/waiting-on-god": {
 			"ground": "3eb084336c84c393799df18450f7d8b619e15e1e2cbc068006e9867c71e2c08a",
