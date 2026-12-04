@@ -1,0 +1,1606 @@
+{
+ "kind": "book",
+ "slug": "union-and-communion",
+ "language": "vi",
+ "job_issue": 10484,
+ "note": [
+  "Scripture authority is the Open Word Bible (OWB), Vietnamese, Balanced edition (CC0), read offline from the bundled owb-vi text, per the founder decision of 2026-11-21 that Vietnamese quotes OWB for every work. Citations keep the vi library's book names (Nhã Ca, Giăng, Thi Thiên, 2 Cô-rinh-tô); Taylor's Roman-numeral citations ('John xv. 11') are given in Arabic numerals.",
+  "Taylor sets the Song out line by line; each line carries the OWB words that fall to it, split at OWB's own clause breaks, and a recurring verse is the same wherever it returns (2:10/2:13, 2:16/6:3, 2:17, 4:7, 5:2). A `mined` row is a verbatim OWB span located by script in that block; the reference list was seeded from the am edition's notes and re-checked against the vi text. OWB-vi's Song mixes 'anh/em' and 'chàng/tôi' by speaker; it is kept as OWB has it.",
+  "`self_rendered` rows carry a `why`. As in the am edition, the places where OWB's Song reads differently from the text Taylor argues from keep the translator's wording and are flagged as founder calls: 1:9 'a company of horses', the 2:7/3:5/8:4 refrain 'My love … until she please', 6:12 'my willing people', 8:2 'that Thou mightest instruct me', 8:5b's speaker, and 8:6 'a very flame of the LORD'. (3:6 'Who is this' needs no exception in Vietnamese: OWB's 'Ai' is ungendered.) Ecclesiastes 1:2 is OWB's 'breath' with a gloss outside the quotation marks (tức là hư không). Taylor's hymn and poem quotations are translated, not quoted from any Vietnamese hymnal.",
+  "AI-translated in-session; awaiting native review."
+ ],
+ "references": [
+  {
+   "reference": "John 17:3",
+   "status": "self_rendered",
+   "why": "Taylor's gloss or bracketed words stand inside the line, so the line is not OWB verbatim; translator's wording around OWB's",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Song of Songs 2:1",
+   "status": "self_rendered",
+   "why": "Taylor's gloss or bracketed words stand inside the line, so the line is not OWB verbatim; translator's wording around OWB's",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 2:3",
+   "status": "self_rendered",
+   "why": "Taylor's gloss or bracketed words stand inside the line, so the line is not OWB verbatim; translator's wording around OWB's",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 1:9",
+   "status": "self_rendered",
+   "why": "OWB-vi reads differently from the text Taylor argues from (founder call, as in the am edition); translator's wording: OWB 'a mare', Taylor 'a company of horses'",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 2:7",
+   "status": "self_rendered",
+   "why": "OWB-vi reads differently from the text Taylor argues from (founder call, as in the am edition); translator's wording: OWB 'love … until it is ready', Taylor 'My love … until she please'",
+   "chapter_order": 4
+  },
+  {
+   "reference": "2 Corinthians 3:18",
+   "status": "self_rendered",
+   "why": "Taylor's gloss or bracketed words stand inside the line, so the line is not OWB verbatim; translator's wording around OWB's",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 3:5",
+   "status": "self_rendered",
+   "why": "OWB-vi reads differently from the text Taylor argues from (founder call, as in the am edition); translator's wording: the refrain, as at 2:7",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 3:10",
+   "status": "self_rendered",
+   "why": "Taylor's gloss or bracketed words stand inside the line, so the line is not OWB verbatim; translator's wording around OWB's ('love-gifts')",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 5:4",
+   "status": "self_rendered",
+   "why": "Taylor recasts the line in the third person ('her' heart); translator's wording",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 6:4",
+   "status": "self_rendered",
+   "why": "Taylor's gloss or bracketed words stand inside the line, so the line is not OWB verbatim; translator's wording around OWB's ('or rather brilliant')",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 6:12",
+   "status": "self_rendered",
+   "why": "OWB-vi reads differently from the text Taylor argues from (founder call, as in the am edition); translator's wording: OWB 'Amminadib', Taylor 'my willing people'",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 8:2",
+   "status": "self_rendered",
+   "why": "OWB-vi reads differently from the text Taylor argues from (founder call, as in the am edition); translator's wording: OWB has the mother instruct; Taylor reads 'that Thou mightest instruct me'",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 8:4",
+   "status": "self_rendered",
+   "why": "OWB-vi reads differently from the text Taylor argues from (founder call, as in the am edition); translator's wording: the refrain, as at 2:7",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 2:3",
+   "status": "self_rendered",
+   "why": "Taylor's gloss or bracketed words stand inside the line, so the line is not OWB verbatim; translator's wording around OWB's",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 8:5",
+   "status": "self_rendered",
+   "why": "OWB-vi reads differently from the text Taylor argues from (founder call, as in the am edition); translator's wording: 8:5b's speaker (OWB: the bride awakens him)",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Song of Songs 8:6",
+   "status": "self_rendered",
+   "why": "OWB-vi reads differently from the text Taylor argues from (founder call, as in the am edition); translator's wording: OWB 'a mighty flame', Taylor 'a very flame of the LORD', which he argues from; glosses '(ardent love)', '(retentive)' inside",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Romans 8:35-39",
+   "status": "self_rendered",
+   "why": "Taylor's gloss or bracketed words stand inside the line, so the line is not OWB verbatim; translator's wording around OWB's ('R.V. margin')",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Song of Songs 2:17",
+   "status": "self_rendered",
+   "why": "Taylor's gloss or bracketed words stand inside the line, so the line is not OWB verbatim; translator's wording around OWB's ('(separation)')",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Acts 8:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 0,
+   "chapter_order": 1
+  },
+  {
+   "reference": "1 John 2:20",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 1,
+   "block_index": 0
+  },
+  {
+   "reference": "Romans 7:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 1,
+   "chapter_order": 1
+  },
+  {
+   "reference": "1 Corinthians 15:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 0,
+   "chapter_order": 2
+  },
+  {
+   "reference": "2 Timothy 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 1,
+   "chapter_order": 2
+  },
+  {
+   "reference": "John 3:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 2,
+   "chapter_order": 2
+  },
+  {
+   "reference": "Isaiah 54:5",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 2,
+   "block_index": 2
+  },
+  {
+   "reference": "Ephesians 5:22-32",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 2,
+   "block_index": 2
+  },
+  {
+   "reference": "1 Kings 10:1",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 2,
+   "block_index": 3
+  },
+  {
+   "reference": "Ecclesiastes 1:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 4,
+   "chapter_order": 2
+  },
+  {
+   "reference": "John 4:13-14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 4,
+   "chapter_order": 2
+  },
+  {
+   "reference": "John 4:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 4,
+   "chapter_order": 2
+  },
+  {
+   "reference": "Song of Songs 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 18,
+   "chapter_order": 2
+  },
+  {
+   "reference": "Song of Songs 6:13",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or the author's own wording around a verse; translator's wording",
+   "chapter_order": 2,
+   "block_index": 18
+  },
+  {
+   "reference": "Song of Songs 7:1",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or the author's own wording around a verse; translator's wording",
+   "chapter_order": 2,
+   "block_index": 18
+  },
+  {
+   "reference": "James 1:5",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or the author's own wording around a verse; translator's wording",
+   "chapter_order": 2,
+   "block_index": 20
+  },
+  {
+   "reference": "Song of Songs 1:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 0,
+   "chapter_order": 3
+  },
+  {
+   "reference": "John 15:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 1,
+   "chapter_order": 3
+  },
+  {
+   "reference": "1 John 1:1",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or the author's own wording around a verse; translator's wording",
+   "chapter_order": 3,
+   "block_index": 1
+  },
+  {
+   "reference": "1 John 1:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 1,
+   "chapter_order": 3
+  },
+  {
+   "reference": "1 John 1:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 1,
+   "chapter_order": 3
+  },
+  {
+   "reference": "Isaiah 55:9",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 3,
+   "block_index": 1
+  },
+  {
+   "reference": "Ephesians 2:1",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 2
+  },
+  {
+   "reference": "Isaiah 53:2",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 2
+  },
+  {
+   "reference": "Song of Songs 1:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 8,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Revelation 2:4",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 5
+  },
+  {
+   "reference": "Job 23:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 8,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Isaiah 53:3",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 10
+  },
+  {
+   "reference": "Song of Songs 1:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 12,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Genesis 22:2",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 15
+  },
+  {
+   "reference": "Song of Songs 1:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 28,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 2:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 22,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 1:5",
+   "status": "self_rendered",
+   "why": "Taylor turns the verse into a dialogue (the bride says 'I am black', the Bridegroom 'but comely'); OWB's words stand where they fit (ጠይም ነኝ, እንደ ቄዳር ድንኳኖች), the re-voiced replies are the translator's",
+   "chapter_order": 4,
+   "block_index": 30
+  },
+  {
+   "reference": "Song of Songs 1:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 35,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Matthew 7:3-5",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 36
+  },
+  {
+   "reference": "Galatians 5:22",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 36
+  },
+  {
+   "reference": "Song of Songs 1:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 39,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 43,
+   "chapter_order": 4
+  },
+  {
+   "reference": "1 Peter 5:4",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 46
+  },
+  {
+   "reference": "Matthew 25:40",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 47,
+   "chapter_order": 4
+  },
+  {
+   "reference": "1 John 5:19",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 53
+  },
+  {
+   "reference": "Song of Songs 1:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 55,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 1:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 57,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 1:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 62,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Romans 11:36",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 63
+  },
+  {
+   "reference": "Song of Songs 1:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 64,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 1:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 66,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 1:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 69,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 4:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 74,
+   "chapter_order": 4
+  },
+  {
+   "reference": "2 Corinthians 3:7",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 76
+  },
+  {
+   "reference": "Matthew 3:16",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 81
+  },
+  {
+   "reference": "John 12:32",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 4,
+   "block_index": 82
+  },
+  {
+   "reference": "Song of Songs 1:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 84,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 1:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 86,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 2:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 93,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 2:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 102,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 2:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 104,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Song of Songs 2:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 106,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Hebrews 13:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 118,
+   "chapter_order": 4
+  },
+  {
+   "reference": "John 15:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 118,
+   "chapter_order": 4
+  },
+  {
+   "reference": "Hebrews 2:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 2,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 3,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Psalm 45:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 4,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Psalm 45:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 7,
+   "chapter_order": 5
+  },
+  {
+   "reference": "1 John 5:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 8,
+   "chapter_order": 5
+  },
+  {
+   "reference": "1 John 2:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 9,
+   "chapter_order": 5
+  },
+  {
+   "reference": "James 4:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 9,
+   "chapter_order": 5
+  },
+  {
+   "reference": "2 Corinthians 6:14-15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 9,
+   "chapter_order": 5
+  },
+  {
+   "reference": "2 Corinthians 6:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 10,
+   "chapter_order": 5
+  },
+  {
+   "reference": "2 Corinthians 6:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 14,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 2:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 17,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 2:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 19,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 2:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 25,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 2:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 26,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 2:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 30,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 2:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 25,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 2:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 39,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 2:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 44,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 2:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 48,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 2:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 52,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 3:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 57,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 3:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 62,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 65,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 3:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 72,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 2:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 76,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Psalm 84:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 81,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Psalm 84:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 83,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Psalm 84:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 85,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Psalm 84:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 87,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Psalm 84:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 92,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Psalm 84:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 94,
+   "chapter_order": 5
+  },
+  {
+   "reference": "Song of Songs 3:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 11,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 3:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 15,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 3:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 23,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 3:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 24,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Psalm 45:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 27,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 3:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 30,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 34,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 1:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 33,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 37,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 41,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 46,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 2:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 46,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 50,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 53,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 59,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Matthew 28:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 59,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 59,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Psalm 23:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 60,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 61,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 66,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 71,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 73,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 74,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 78,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 81,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 86,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 5:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 97,
+   "chapter_order": 6
+  },
+  {
+   "reference": "Song of Songs 4:12",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or the author's own wording around a verse; translator's wording",
+   "chapter_order": 7,
+   "block_index": 4
+  },
+  {
+   "reference": "Song of Songs 5:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 9,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Revelation 3:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 12,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 2:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 12,
+   "chapter_order": 7
+  },
+  {
+   "reference": "John 5:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 16,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 5:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 22,
+   "chapter_order": 7
+  },
+  {
+   "reference": "1 Timothy 6:12",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 7,
+   "block_index": 21
+  },
+  {
+   "reference": "Song of Songs 5:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 28,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 5:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 33,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 5:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 40,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 38,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Proverbs 1:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 42,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Proverbs 1:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 45,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Proverbs 1:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 47,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Proverbs 1:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 48,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 52,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 5:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 55,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 5:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 60,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 5:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 63,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Daniel 7:9",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or the author's own wording around a verse; translator's wording",
+   "chapter_order": 7,
+   "block_index": 64
+  },
+  {
+   "reference": "Song of Songs 5:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 67,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Revelation 1:14",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or the author's own wording around a verse; translator's wording",
+   "chapter_order": 7,
+   "block_index": 65
+  },
+  {
+   "reference": "Song of Songs 5:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 67,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Revelation 1:15-16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 67,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Revelation 1:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 67,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Revelation 1:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 67,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 5:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 67,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 6:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 70,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 6:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 73,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 6:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 75,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 2:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 77,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 7:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 79,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 6:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 100,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 6:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 87,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 6:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 90,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 6:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 92,
+   "chapter_order": 7
+  },
+  {
+   "reference": "Song of Songs 6:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 4,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 9,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 5:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 9,
+   "chapter_order": 8
+  },
+  {
+   "reference": "John 21:15-17",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 8,
+   "block_index": 9
+  },
+  {
+   "reference": "Song of Songs 6:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 13,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Revelation 22:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 15,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Exodus 34:29",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 8,
+   "block_index": 20
+  },
+  {
+   "reference": "Song of Songs 7:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 21,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Isaiah 1:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 21,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Ephesians 6:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 21,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 7:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 21,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 7:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 24,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Psalm 92:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 26,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Psalm 92:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 29,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Psalm 92:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 30,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Psalm 92:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 34,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Revelation 7:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 36,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Revelation 7:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 36,
+   "chapter_order": 8
+  },
+  {
+   "reference": "John 15:1",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 8,
+   "block_index": 37
+  },
+  {
+   "reference": "Song of Songs 7:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 62,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 7:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 72,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 7:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 75,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 7:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 77,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 8:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 82,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Philippians 3:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 84,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 8:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 91,
+   "chapter_order": 8
+  },
+  {
+   "reference": "Song of Songs 3:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 11,
+   "chapter_order": 9
+  },
+  {
+   "reference": "John 8:58",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 14,
+   "chapter_order": 9
+  },
+  {
+   "reference": "Psalm 118:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 24,
+   "chapter_order": 9
+  },
+  {
+   "reference": "Exodus 28:9-21",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 9,
+   "block_index": 22
+  },
+  {
+   "reference": "Matthew 23:19",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 9,
+   "block_index": 23
+  },
+  {
+   "reference": "1 John 4:7",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 9,
+   "block_index": 25
+  },
+  {
+   "reference": "1 John 4:8",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 9,
+   "block_index": 25
+  },
+  {
+   "reference": "Song of Songs 8:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 33,
+   "chapter_order": 9
+  },
+  {
+   "reference": "Song of Songs 8:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 38,
+   "chapter_order": 9
+  },
+  {
+   "reference": "Song of Songs 8:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 46,
+   "chapter_order": 9
+  },
+  {
+   "reference": "Deuteronomy 33:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 48,
+   "chapter_order": 9
+  },
+  {
+   "reference": "Song of Songs 8:10",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or the author's own wording around a verse; translator's wording",
+   "chapter_order": 9,
+   "block_index": 46
+  },
+  {
+   "reference": "Song of Songs 8:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 52,
+   "chapter_order": 9
+  },
+  {
+   "reference": "Song of Songs 8:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 53,
+   "chapter_order": 9
+  },
+  {
+   "reference": "Genesis 2:15",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 9,
+   "block_index": 55
+  },
+  {
+   "reference": "Matthew 20:12",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 9,
+   "block_index": 55
+  },
+  {
+   "reference": "Song of Songs 8:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 59,
+   "chapter_order": 9
+  },
+  {
+   "reference": "2 Timothy 4:7",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 9,
+   "block_index": 59
+  },
+  {
+   "reference": "Genesis 15:1",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 9,
+   "block_index": 59
+  },
+  {
+   "reference": "Song of Songs 8:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 64,
+   "chapter_order": 9
+  },
+  {
+   "reference": "Psalm 22:3",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 9,
+   "block_index": 67
+  },
+  {
+   "reference": "Revelation 7:16-17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 70,
+   "chapter_order": 9
+  },
+  {
+   "reference": "Revelation 22:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 71,
+   "chapter_order": 9
+  },
+  {
+   "reference": "Revelation 22:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 73,
+   "chapter_order": 9
+  },
+  {
+   "reference": "Revelation 14:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 4,
+   "chapter_order": 10
+  },
+  {
+   "reference": "Luke 21:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 4,
+   "chapter_order": 10
+  },
+  {
+   "reference": "Philippians 3:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 4,
+   "chapter_order": 10
+  },
+  {
+   "reference": "Philippians 3:11",
+   "status": "self_rendered",
+   "why": "one word ('attain unto') woven into Taylor's sentence; translator's wording",
+   "chapter_order": 10,
+   "block_index": 3
+  },
+  {
+   "reference": "Luke 21:34-36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 4,
+   "chapter_order": 10
+  },
+  {
+   "reference": "Hebrews 9:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 5,
+   "chapter_order": 10
+  },
+  {
+   "reference": "1 Thessalonians 4:17",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 10,
+   "block_index": 4
+  },
+  {
+   "reference": "John 17:16",
+   "status": "self_rendered",
+   "why": "an allusion, a bare citation, or Taylor's own wording around a verse; translator's wording",
+   "chapter_order": 10,
+   "block_index": 4
+  }
+ ]
+}
