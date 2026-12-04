@@ -1,0 +1,41 @@
+{
+ "why": "OCR slips in Spurgeon's Free Grace found while translating it to Chinese (job #10634): a closing quotation mark opening the fourth Ezekiel 36 quotation, a dash lost in \"do?sink\", stray punctuation (\"any, merit\", \"anything .that\", \"deserts. to sow\"), a capital in mid-sentence \"there It stands\", \"His says\" / \"you sake\" for He says / your sake, \"thou I have nothing\" for though, and \"pike—staff\" for pike-staff.",
+ "replacements": [
+  [
+   "”<i>I</i> will put my Spirit",
+   "“<i>I</i> will put my Spirit"
+  ],
+  [
+   "and what do we do?sink ourselves",
+   "and what do we do?—sink ourselves"
+  ],
+  [
+   "without any regard to any, merit in us",
+   "without any regard to any merit in us"
+  ],
+  [
+   "by anything .that you do",
+   "by anything that you do"
+  ],
+  [
+   "their own deserts. to sow the wind",
+   "their own deserts, to sow the wind"
+  ],
+  [
+   "However, there It stands.",
+   "However, there it stands."
+  ],
+  [
+   "for His says, “Not for you sake do I this.”",
+   "for He says, “Not for your sake do I this.”"
+  ],
+  [
+   "But, Lord, thou I have nothing to bring",
+   "But, Lord, though I have nothing to bring"
+  ],
+  [
+   "as plain as a pike—staff",
+   "as plain as a pike-staff"
+  ]
+ ]
+}
