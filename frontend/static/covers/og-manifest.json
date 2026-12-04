@@ -26524,6 +26524,42 @@
 				361
 			]
 		},
+		"ja/revival-lectures": {
+			"ground": "a21367c3d740289c74c599742f0bc5038c429a6b288ba6472672431c42c254b2",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "14f2d6ddefac1d3fe1dda3acc1cee072e743abec99626df36a3a0f611efed09a",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[152, 106, 448, 135]
+				],
+				"title": [
+					[46, 323, 554, 420]
+				],
+				"subtitle": [
+					[134, 502, 266, 530],
+					[266, 502, 377, 530],
+					[377, 502, 444, 530],
+					[444, 502, 466, 530]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				267,
+				533
+			]
+		},
 		"ja/rise-up-men-of-god-2": {
 			"ground": "a04e6e422364e28e54a3101ef1b01c2730bd363712482162233d69130628be0b",
 			"style": "originals",
