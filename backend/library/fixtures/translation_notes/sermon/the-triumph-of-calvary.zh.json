@@ -1,0 +1,186 @@
+{
+    "kind": "sermon",
+    "slug": "the-triumph-of-calvary",
+    "language": "zh",
+    "job_issue": 10646,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Isaiah 63:1",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 0
+        },
+        {
+            "reference": "Isaiah 63:2",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 0
+        },
+        {
+            "reference": "Isaiah 63:3",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 0
+        },
+        {
+            "reference": "Isaiah 63:4",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 0
+        },
+        {
+            "reference": "Isaiah 63:5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 0
+        },
+        {
+            "reference": "Isaiah 63:6",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 0
+        },
+        {
+            "reference": "Hebrews 2:10",
+            "status": "self_rendered",
+            "block_index": 1
+        },
+        {
+            "reference": "Matthew 2:23",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 5
+        },
+        {
+            "reference": "Isaiah 26:19",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 8
+        },
+        {
+            "reference": "1 Peter 1:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 9
+        },
+        {
+            "reference": "Hebrews 7:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 9
+        },
+        {
+            "reference": "Hebrews 10:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 10
+        },
+        {
+            "reference": "Acts 2:31",
+            "status": "self_rendered",
+            "block_index": 10
+        },
+        {
+            "reference": "Revelation 6:2",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 11
+        },
+        {
+            "reference": "Isaiah 55:11",
+            "status": "self_rendered",
+            "block_index": 11
+        },
+        {
+            "reference": "Genesis 3:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 13
+        },
+        {
+            "reference": "Isaiah 42:13",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 14
+        },
+        {
+            "reference": "Isaiah 42:17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 14
+        },
+        {
+            "reference": "Isaiah 42:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 14
+        },
+        {
+            "reference": "Isaiah 52:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 14
+        },
+        {
+            "reference": "Revelation 22:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 14
+        },
+        {
+            "reference": "Malachi 4:2",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 14
+        },
+        {
+            "reference": "Isaiah 60:2",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 14
+        },
+        {
+            "reference": "1 Corinthians 15:54",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 16
+        },
+        {
+            "reference": "Ephesians 6:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 16
+        },
+        {
+            "reference": "John 20:19",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 18
+        },
+        {
+            "reference": "1 John 3:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 18
+        },
+        {
+            "reference": "Ezekiel 34:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 18
+        },
+        {
+            "reference": "Matthew 3:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 19
+        },
+        {
+            "reference": "Luke 14:17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 19
+        }
+    ]
+}

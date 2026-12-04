@@ -30393,6 +30393,36 @@
 				499
 			]
 		},
+		"ko/men-who-tended-the-flock-2": {
+			"ground": "0ab6fd4e63e2b3fe6c006eb09ce49c879a1e8d5002bd258425d6aed0371c74bb",
+			"style": "originals",
+			"volume": null,
+			"script": "korean",
+			"fonts": "2ae691bf9add2924633393fe309ea5807ac4c1b69848578d15089acd2d201084",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[44, 341, 556, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				338,
+				457
+			]
+		},
 		"ko/ministry-of-intercession": {
 			"ground": "0abc17a9d3a2886f6c4b18da5b991ba112fbb87f9329c1ab017d6a54b2f62c58",
 			"style": "devotional",
@@ -39947,6 +39977,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pt/separation-and-service": {
+			"ground": "95a07b5281a3334b2565a1f3da01719cb9d095295d8747001d3c3e78c1c0c8a4",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"pt/soar-like-the-eagle-3": {
 			"ground": "90997d9612fdc36d51ee377e7e43fa60c9c7e4468af2bc96606d5b5755d16e3b",
 			"style": "devotional",
@@ -42290,6 +42335,41 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/first-epistle-of-clement": {
+			"ground": "897583e33aab590fa507b4e95aaa5572ddacc069256480379bb8dfb531c76257",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[136, 102, 464, 131]
+				],
+				"title": [
+					[170, 274, 430, 349],
+					[118, 330, 482, 405],
+					[116, 386, 484, 461]
+				],
+				"subtitle": [
+					[100, 489, 500, 510]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				284,
+				511
+			]
+		},
 		"ru/galatians": {
 			"ground": "956d173889b42c1d8ec34f95d48c0b6fd7ac4ff775bb3e5293e8c27683eb7328",
 			"style": "devotional",
@@ -42820,6 +42900,37 @@
 				449
 			]
 		},
+		"ru/men-who-moved-heaven": {
+			"ground": "a04ec09b0920d54d64c788a7714716c25daddcfa152aea6ecbd5d1112ceba0d3",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[68, 308, 532, 384],
+					[98, 374, 502, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
+		},
 		"ru/micah": {
 			"ground": "f6805206877fd82024778e189a9c9d0cad64b5980f9053b44a29f8eb15a9c98c",
 			"style": "devotional",
@@ -42959,6 +43070,37 @@
 				505
 			]
 		},
+		"ru/prayer-the-pulse-of-life": {
+			"ground": "9ac638dfed6189bc597a1c0bc097b204aa4130e4f9c571501c1b1319748559bc",
+			"style": "house",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[143, 102, 457, 131]
+				],
+				"title": [
+					[130, 339, 470, 415],
+					[106, 410, 494, 486]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
+		},
 		"ru/proverbs": {
 			"ground": "20ced68ee1bfa6218ead3d8c65b00098684561846e1502b1a502f35e1d435e61",
 			"style": "devotional",
@@ -42988,6 +43130,37 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"ru/purity-of-heart": {
+			"ground": "0c0cf163e0df1293df2836b872a21cb56ce5a5b7820c557e85b46618f40e990f",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[157, 102, 443, 131]
+				],
+				"title": [
+					[151, 307, 449, 404],
+					[181, 390, 419, 487]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				257,
+				538
+			]
 		},
 		"ru/revelation": {
 			"ground": "6216e6bc745ffe20dc68175789ff081fe28986de42422c1115b6471ccfa3301a",
@@ -43146,6 +43319,41 @@
 				475
 			]
 		},
+		"ru/the-practice-of-the-presence-of-god": {
+			"ground": "d4bd6026678fee5526bd4251909fe2c6a95aed97b25cb0d49fa604156bba7893",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[177, 277, 423, 350],
+					[144, 336, 456, 409],
+					[194, 395, 406, 468]
+				],
+				"subtitle": [
+					[109, 522, 491, 543]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				251,
+				544
+			]
+		},
 		"ru/the-unselfishness-of-god": {
 			"ground": "ffcac0d345a06aeb63a3794b66457281686f401e046c3d62f926d5a20f88073d",
 			"style": "devotional",
@@ -43206,6 +43414,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ru/tukutendereza": {
+			"ground": "7eb85b9cef935a2e934d46b901809470f8900ab67b152c72070ab767240cfacb",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[77, 313, 523, 389]
+				],
+				"subtitle": [
+					[53, 449, 547, 477]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				318,
+				477
+			]
 		},
 		"ru/zechariah": {
 			"ground": "c266ea509a003fe4a296249ca2a458f5fcb3594062e901e0e03b5f46877d4964",
@@ -55967,6 +56208,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/baptism-with-the-holy-spirit": {
+			"ground": "9698cc457c299c70a76b171918807ce6c6472e84aa5e2512cfe866154a30fe33",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d4ac34845d17bd6842121358e2cc06134aed0e7f9214c48955548834a32f7da6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.085,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/brave-for-god": {
 			"ground": "2d65c0db7477f8b1036dc65a3d4aef79ad151c1dd4cfee9b8d6b0bd59b0976be",
 			"style": "young",
@@ -56057,6 +56313,39 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/epistles-of-ignatius": {
+			"ground": "15688a64c9c46647c27ab04e842153d3fa1b76805ec664072a298747cc2e7221",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "bdc56e3fd15c5e683b3115cc74c760768cc1de42731e32530f67373727f908c2",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[101, 102, 499, 131]
+				],
+				"title": [
+					[125, 322, 475, 401]
+				],
+				"subtitle": [
+					[200, 440, 400, 468]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				323,
+				471
+			]
+		},
 		"zh/esther": {
 			"ground": "f7e2406d6daad06b0614c5ecc5c72e5c9aec3cbdbbcc248b4ef5d52ab0c23f10",
 			"style": "devotional",
@@ -56116,6 +56405,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/first-epistle-of-clement": {
+			"ground": "c66436ed9faf9ddc0f46f184201a5e0050889caf8132af8c028ad11e9defccfa",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "133466711c894f10e7d7df39e600561d77c9ab4f4f45abb755390c892c6092ad",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[136, 102, 464, 131]
+				],
+				"title": [
+					[154, 322, 446, 401]
+				],
+				"subtitle": [
+					[189, 440, 411, 468]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				323,
+				471
+			]
 		},
 		"zh/galatians": {
 			"ground": "b0f8582a016bc8703bb66097ce2fe94f832738b4508345396f48074ead6e0bd9",
@@ -56206,6 +56528,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/growing-in-wisdom": {
+			"ground": "110d944deeb0f9b28f32c2287ad93188bf3705092f72bc048a0d9e128cab4aff",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "20ed2ae003e499ab5556e43a42b213301fdf2d88e7076acc6e7dabe6f540df0e",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[116, 311, 484, 387]
+				],
+				"subtitle": [
+					[123, 456, 478, 484]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				308,
+				487
+			]
 		},
 		"zh/habakkuk": {
 			"ground": "63964a987b474d6938b3b4b07ad22dd8d6e4c45fe511513b95ae3f144d50153f",
@@ -56492,6 +56847,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/men-who-moved-heaven": {
+			"ground": "7c3f4998ccc7c92aac7eade942f55df640dfa928113d2a52e1ecf0bb928082f4",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "1a59ed06fbab5a2de494f7c6b6cf297d1ac29bda8b854451be083541b90c6896",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[116, 341, 484, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				338,
+				457
+			]
+		},
 		"zh/micah": {
 			"ground": "f121b4dd1312dfffd4bf5e4a2431b65ea247243087eee6936dd695bd3b70b983",
 			"style": "devotional",
@@ -56735,6 +57120,40 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/rooted-1": {
+			"ground": "e96eb198f7eff5beca4850a0d4b7e5e565d2bb888b63ecfc4f9a9c79b179e6bc",
+			"style": "young",
+			"volume": "1",
+			"script": "chinese",
+			"fonts": "08c246a296d87e45ea89a35b8ca062e8471f2cc69ca86ca4b1cd732574349eaf",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[292, 276, 308, 320],
+					[242, 359, 358, 434]
+				],
+				"subtitle": [
+					[123, 499, 478, 527]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				264,
+				531
+			]
+		},
 		"zh/ruth": {
 			"ground": "0f0c752173244cf404126cc8757022687f507bb50b941758a1e144f0c4dcee44",
 			"style": "devotional",
@@ -56798,6 +57217,39 @@
 				482
 			]
 		},
+		"zh/the-practice-of-the-presence-of-god": {
+			"ground": "491558390c3db0cd2f873f7b5302ec8117064409df664316fc07ae307348ba29",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "a14124c8d14387e06413381078a80bead675a781beb89e1d54d3dcee57d99a59",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[85, 328, 515, 406]
+				],
+				"subtitle": [
+					[200, 470, 400, 498]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				293,
+				502
+			]
+		},
 		"zh/the-way-to-god": {
 			"ground": "eedeeadf5b821db2e3ed04c57b03eb3277945e2b47841e4a24a45a605dbb103a",
 			"style": "revival",
@@ -56827,6 +57279,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/women-who-moved-heaven-2": {
+			"ground": "f1c862ec92ad9d79ba8b1205f86794a3d23c5252097b15171b552de713e19a80",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "a908adbcda595122537a493e82c3342d60e9844b469b804197c342645b78c0be",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[132, 348, 468, 407]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				346,
+				448
+			]
 		},
 		"zh/zechariah": {
 			"ground": "b36d2dcf89a06bd5d78580cabb7b44f46e3d0f3fbbf35a2e1166355771ba6039",

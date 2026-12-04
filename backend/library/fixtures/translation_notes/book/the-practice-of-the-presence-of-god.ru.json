@@ -1,0 +1,68 @@
+{
+ "kind": "book",
+ "slug": "the-practice-of-the-presence-of-god",
+ "language": "ru",
+ "job_issue": 10475,
+ "pull_request": null,
+ "note": [
+  "Scripture authority: Open Word Bible (OWB), Balanced edition, Russian (bundled owb-ru, English verse numbering). A `mined` row is that wording verbatim (whole verse, a contiguous span, or exact pieces joined with an ellipsis; quote marks aside).",
+  "`self_rendered` rows are allusions, quotations recast to fit the sentence, or places where the author's wording departs from the Hebrew/Greek text OWB translates.",
+  "Brother Lawrence quotes no Scripture verbatim; every row is an allusion woven into his own sentence, rendered with the translator's wording."
+ ],
+ "references": [
+  {
+   "reference": "Mark 9:23",
+   "status": "self_rendered",
+   "chapter_order": 4,
+   "block_index": 52
+  },
+  {
+   "reference": "John 15:5",
+   "status": "self_rendered",
+   "chapter_order": 5,
+   "block_index": 67
+  },
+  {
+   "reference": "Psalm 16:8",
+   "status": "self_rendered",
+   "chapter_order": 5,
+   "block_index": 67
+  },
+  {
+   "reference": "Luke 10:42",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "block_index": 100
+  },
+  {
+   "reference": "Matthew 8:24-26",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "block_index": 100
+  },
+  {
+   "reference": "Ephesians 5:16",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "block_index": 99
+  },
+  {
+   "reference": "2 Corinthians 1:3",
+   "status": "self_rendered",
+   "chapter_order": 13,
+   "block_index": 131
+  },
+  {
+   "reference": "Matthew 6:21",
+   "status": "self_rendered",
+   "chapter_order": 13,
+   "block_index": 132
+  },
+  {
+   "reference": "Matthew 7:7",
+   "status": "self_rendered",
+   "chapter_order": 18,
+   "block_index": 156
+  }
+ ]
+}
