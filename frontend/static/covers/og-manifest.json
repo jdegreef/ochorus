@@ -26394,6 +26394,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/prayer-and-praying-men": {
+			"ground": "f430062bf9cba779b60ffdcaf4b657e58fac2b7e000049ad52bfc6e768bf1f83",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "c6d6d0f05e94b6ddbb3626ee67bcdf8b4a6cec4930c6dc1da9ed2ef3f9efd681",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/prayer-the-pulse-of-life": {
 			"ground": "57f95ca5830d52009f88fb2f204e42bb4e16c4a113e016153b8cd289997b3f37",
 			"style": "house",
