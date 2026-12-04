@@ -56678,6 +56678,36 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/humility-2": {
+			"ground": "3c9019c1f4f1f51683e77c55fdf95ab79ac568a2567d55da710d147727c85bb6",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "b271acd8bd39355d4b85eedd49c57c135822ec42d0b95f73a0b9d2107f8f33eb",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[149, 102, 451, 131]
+				],
+				"title": [
+					[209, 307, 391, 426]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				306,
+				489
+			]
+		},
 		"zh/isaiah": {
 			"ground": "ea0d201c15b8c5ce9bcacb7b1ab2ca67f83611c918a4d46ac57ace97db2d3c99",
 			"style": "devotional",
@@ -57210,6 +57240,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/school-of-prayer": {
+			"ground": "2cafc01737d6508fb3e07ff0c7a428387746948ffa502d56255e719331755c4c",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "2101f0c3a07ac4a95fee443c99f14e8b4705e6c6872679114890b155c62dc93b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/song-of-songs": {
 			"ground": "8946323c55646194f44607dd0820feb42b55f56aece8c8cf84767a5614a26d54",
 			"style": "devotional",
@@ -57257,6 +57302,21 @@
 				313,
 				482
 			]
+		},
+		"zh/the-inner-chamber": {
+			"ground": "47b71540733f6921ebf1deff9cf76f763dae207f7e6c968fbb195efee9dddf52",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "9bbb28308b83018192cdcfe493cd4d3e836e987dda70c81dc5b723a857dc1e36",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/the-practice-of-the-presence-of-god": {
 			"ground": "491558390c3db0cd2f873f7b5302ec8117064409df664316fc07ae307348ba29",
