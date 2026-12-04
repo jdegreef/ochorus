@@ -53453,6 +53453,21 @@
 				556
 			]
 		},
+		"vi/genesis": {
+			"ground": "83f26a40ce15007630e499e3659111360b571267405d3fe7c85165b26f3a61bf",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/gleanings-among-the-sheaves": {
 			"ground": "955352464308dc8ab46c9dfe3e99dbca83b851b245b15813cda9d9384337962f",
 			"style": "revival",
@@ -53497,6 +53512,51 @@
 				294,
 				501
 			]
+		},
+		"vi/gospel-of-john": {
+			"ground": "bd6a6637e8857a7a2580026ff7fde1d2834848f0dde55ae7290f33cba0deaf7b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/gospel-of-luke": {
+			"ground": "854d8f9ab42c185561d337c95043982e6070bfcb5c0dd0046bee4aa792af1d9f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/gospel-of-mark": {
+			"ground": "1869743f802940b934bf813107a3842743d9b4a1ca0b12cbae50c56efffa6d3b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/grace-abounding": {
 			"ground": "c4678112e1d05163c2ade2f96ff6d0251b8ac71f363e463f7c0063b75c69107f",

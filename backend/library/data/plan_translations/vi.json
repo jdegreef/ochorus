@@ -168,5 +168,12 @@
  "week-of-prayer-for-unity": {
   "title": "Tuần cầu nguyện cho sự hiệp nhất Cơ Đốc",
   "description": "Tám ngày cầu nguyện cùng Andrew Murray, cho tuần từ 18 đến 25 tháng 1, khi Cơ Đốc nhân khắp nơi cầu nguyện cho sự hiệp nhất mà Đấng Christ đã xin, từ cuốn Cùng Đấng Christ trong trường cầu nguyện: lời cầu nguyện Ngài dạy chúng ta cùng cầu nguyện, sự cầu nguyện và tình yêu, quyền năng của sự cầu nguyện hiệp một, cầu nguyện cho thợ gặt, Thánh Linh cầu nguyện trong chúng ta, Đấng Christ là Đấng cầu thay và thầy tế lễ thượng phẩm của chúng ta, và chức vụ cầu thay. Khoảng mười phút mỗi ngày."
+ },
+ "john-in-21-days": {
+  "title": "Phúc Âm Giăng trong 21 ngày",
+  "description": "Ba tuần với sách Phúc Âm thứ tư theo bản Open Word Bible, mỗi ngày một chương: Ngôi Lời trở nên xác thịt, bảy dấu lạ, các lời “Ta là”, lời từ biệt dài trong phòng cao, thập tự giá như giờ vinh quang, và bữa ăn sáng bên bờ biển hồ.",
+  "note": [
+   "Vietnamese Bible reading plans (Open Word Bible, build_owb_book --language vi, Mark, Luke, John and Genesis 2026-12-04). AI-drafted; awaiting native review."
+  ]
  }
 }
