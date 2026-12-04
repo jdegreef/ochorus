@@ -26093,6 +26093,44 @@
 				479
 			]
 		},
+		"ja/key-teachings-of-watchman-nee": {
+			"ground": "a092e6b716adf4731d79afe6280601f8e4f52b2ea611fae5deb813f22b60d995",
+			"style": "originals",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "92221533635ddd36c02086eb8a04d74d163836e3eabd4c8d6bc900855af2b428",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[120, 176, 480, 239],
+					[94, 246, 248, 309],
+					[248, 246, 403, 309],
+					[403, 246, 506, 309]
+				],
+				"subtitle": [
+					[78, 378, 189, 406],
+					[189, 378, 299, 406],
+					[299, 378, 522, 406]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				409
+			]
+		},
 		"ja/men-and-women-who-gave-everything-2": {
 			"ground": "8982564b0d519ad4babdfca7f49bda95ef8c6193b85f0409e00dc6b46a0cc6b6",
 			"style": "originals",
