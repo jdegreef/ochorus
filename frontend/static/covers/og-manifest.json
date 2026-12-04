@@ -42959,6 +42959,37 @@
 				505
 			]
 		},
+		"ru/prayer-the-pulse-of-life": {
+			"ground": "9ac638dfed6189bc597a1c0bc097b204aa4130e4f9c571501c1b1319748559bc",
+			"style": "house",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[143, 102, 457, 131]
+				],
+				"title": [
+					[130, 339, 470, 415],
+					[106, 410, 494, 486]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
+		},
 		"ru/proverbs": {
 			"ground": "20ced68ee1bfa6218ead3d8c65b00098684561846e1502b1a502f35e1d435e61",
 			"style": "devotional",
@@ -42988,6 +43019,37 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"ru/purity-of-heart": {
+			"ground": "0c0cf163e0df1293df2836b872a21cb56ce5a5b7820c557e85b46618f40e990f",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[157, 102, 443, 131]
+				],
+				"title": [
+					[151, 307, 449, 404],
+					[181, 390, 419, 487]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				257,
+				538
+			]
 		},
 		"ru/revelation": {
 			"ground": "6216e6bc745ffe20dc68175789ff081fe28986de42422c1115b6471ccfa3301a",
@@ -43206,6 +43268,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ru/tukutendereza": {
+			"ground": "7eb85b9cef935a2e934d46b901809470f8900ab67b152c72070ab767240cfacb",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[77, 313, 523, 389]
+				],
+				"subtitle": [
+					[53, 449, 547, 477]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				318,
+				477
+			]
 		},
 		"ru/zechariah": {
 			"ground": "c266ea509a003fe4a296249ca2a458f5fcb3594062e901e0e03b5f46877d4964",
