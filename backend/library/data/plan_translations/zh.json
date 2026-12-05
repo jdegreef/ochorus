@@ -132,6 +132,13 @@
       "Batch 2026-12-04. Completes its zh sources with the-person-and-work-of-the-holy-spirit.zh (《圣灵的位格与工作》, job #10455, this PR); baptism-with-the-holy-spirit.zh (《圣灵的洗》) already ships. AI-drafted."
     ]
   },
+  "school-of-prayer": {
+    "title": "祷告的根基",
+    "description": "用四个星期，跟随三位向导打下祷告的根基：慕安德烈讲主自己如何教我们祷告，慕迪讲得胜的祷告，汉娜·布因扎讲祷告是基督徒生活每天的脉搏。",
+    "note": [
+      "Batch 2026-12-04. Sources in zh: school-of-prayer.zh (《与基督同在祷告的学校》, PR for job #10350), prevailing-prayer.zh (《得胜的祷告》, job #10418, this PR) and prayer-the-pulse-of-life.zh (《祷告——生命的脉搏》, PR #10682). Shipped ahead so the plan has prose whichever of those merges last. AI-drafted."
+    ]
+  },
   "faith-in-the-fire": {
     "title": "赐一切安慰的神：烈火中的信心",
     "description": "写给那些难以祷告的日子。汉娜·怀特尔·史密斯讲赐一切安慰的神，加雷斯·埃文斯讲信靠那掌管我们明天的主——用五个星期，在生活不确定时走进安稳的平安。",
