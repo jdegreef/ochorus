@@ -56679,6 +56679,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/a-short-and-easy-method-of-prayer": {
+			"ground": "15eb75b29cdffc3a0c884a474518bc0fa7dd7ff802ffeb918deedd401f1be4e6",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d0af6d4bdd1359482048072fb2a1945f01320b68b72e8f438021ad7b5925b68b",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[99, 287, 501, 392]
+				],
+				"subtitle": [
+					[219, 477, 381, 505]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				508
+			]
+		},
 		"zh/absolute-surrender": {
 			"ground": "c4b644e78bb008a368b77e3fa69f48bc6200a35e8cf7b1160c60b8c946bae72f",
 			"style": "devotional",
@@ -57258,6 +57291,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/how-to-bring-men-to-christ": {
+			"ground": "78b524b8e4e3d435669652839a4a29e8da76b9873c1c300034ca059f9e6f708d",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "7c08c39db58ba281113daad869fce082e8f389eb7a8573eab5ff9dd62caf3e04",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/how-to-succeed-in-the-christian-life": {
 			"ground": "5526826a4da43267cc013353b5874084012f84777d742a92c387482d2340abc7",
 			"style": "revival",
@@ -57467,6 +57515,106 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/key-teachings-of-a-b-simpson": {
+			"ground": "f2a57f636cf6f1e702ed1336f8ecd74a07b3f8d17414b1f02224364905670f1c",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "466dcee9baed469a2c69f98207dc396b6edab4c8f87a7bf697015815e5cc77d7",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[132, 175, 468, 234]
+				],
+				"subtitle": [
+					[100, 303, 500, 331]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				335
+			]
+		},
+		"zh/key-teachings-of-gareth-evans": {
+			"ground": "0a842c3bf108781d4214a0c0394681f92d6ed3ddffc7c769f85a3624a4047fb7",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "b2af336e71ba806be5c7a8b6ea7992f053f1391b6b31605b8d6112c92fbd61b2",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[221, 175, 379, 234],
+					[108, 240, 492, 299]
+				],
+				"subtitle": [
+					[133, 368, 467, 396]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				399
+			]
+		},
+		"zh/key-teachings-of-richard-baxter": {
+			"ground": "482597f3b1bead1634f46ffeea8577313611300c23ec21e5ecb321921314aa8d",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "a7518d2615bafc2d0843ad48918315244d3b5d1a061c80f987a1d702a945988e",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[147, 102, 453, 131]
+				],
+				"title": [
+					[84, 175, 516, 234]
+				],
+				"subtitle": [
+					[133, 303, 467, 331]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				335
+			]
 		},
 		"zh/lamentations": {
 			"ground": "1e8850530baee0df766004c363247b7ea9e453f19e9cb5cfad169345c2a8c688",
@@ -57846,6 +57994,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/rise-up-men-of-god-2": {
+			"ground": "0a84efe141b5c87754af6eaf168b265c0ccdb58a962d06366b893a1ebc742055",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "1a59ed06fbab5a2de494f7c6b6cf297d1ac29bda8b854451be083541b90c6896",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[108, 348, 492, 407]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				346,
+				448
+			]
+		},
 		"zh/romans": {
 			"ground": "66082a7ebf0a347eda2718c9415bfe399665e3e8955106f4ef23f975a3c199d2",
 			"style": "devotional",
@@ -58156,6 +58334,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/they-were-young-1": {
+			"ground": "58f313dafe8194b8a306216ca9837742617a697aa45b17923b515cdbf44c90e5",
+			"style": "originals",
+			"volume": "1",
+			"script": "chinese",
+			"fonts": "710de0d7c460994e12e22006987b3456caa2a5c1c46d752299ccb8f707beecc6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},

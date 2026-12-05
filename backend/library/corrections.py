@@ -8805,6 +8805,8 @@ BODY_CORRECTIONS["how-to-bring-men-to-christ"].setdefault("replacements", []).ex
     ("1ኛ ዮሐንስ 4:14፤ ዮሐንስ 2:1-2፤", "1ኛ ዮሐንስ 4:14፤ 1ኛ ዮሐንስ 2:1-2፤"),            # am
     ("። 2ኛ ዮሐንስ 5:10 እግዚአብሔር", "። 1ኛ ዮሐንስ 5:10 እግዚአብሔር"),                  # am
 ])
+BODY_CORRECTIONS.setdefault("how-to-bring-men-to-christ", {}).setdefault("back_matter", []).append(
+    ("神才能使用他们。</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # zh
 # Two stanzas of verse lost at import (Gutenberg #73032). Every chapter heading
 # sits in its own wrapper div, so `import_gutenberg.split_by_heading` takes its
 # fallback walk, and that walk dropped every div that was not hand-made poem
