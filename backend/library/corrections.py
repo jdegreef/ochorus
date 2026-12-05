@@ -8771,6 +8771,8 @@ BODY_CORRECTIONS.setdefault("how-to-bring-men-to-christ", {})["back_matter"] = [
      "<p>“<i>Few books of recent years are better adapted to instruct"),
     ("перш ніж Бог зможе їх використати.</p>",
      "<p>“<i>Few books of recent years are better adapted to instruct"),
+    ("それを受けなければならないのです。</p>",
+     "<p>“<i>Few books of recent years are better adapted to instruct"),
 ]
 BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
     ("прежде чем Бог сможет их использовать.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # ru

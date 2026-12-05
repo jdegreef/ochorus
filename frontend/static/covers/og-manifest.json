@@ -26141,6 +26141,21 @@
 				599
 			]
 		},
+		"ja/how-to-bring-men-to-christ": {
+			"ground": "8dde61e3613f273420fa3e31a86e323c47e4ed0e62a67fae66f9e673bb151559",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "fd8790ba27fcbef1a8ce49a3b4e1e378c9a404c55cadba455124a2024d14542a",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/how-to-succeed-in-the-christian-life": {
 			"ground": "7a30f4ebd333ed0d11182867837619c96cf5988ee503418927ae7adda503442f",
 			"style": "revival",
@@ -26214,6 +26229,45 @@
 			"middle": [
 				316,
 				484
+			]
+		},
+		"ja/key-teachings-of-a-b-simpson": {
+			"ground": "7f6c1bfa12042a660676839a102322faafec7f1441e18d774a64316c32a10480",
+			"style": "originals",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "e6ef6362e89d7a555435dc32b59f8d36969128c58926957b5049ea30e97575ff",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[43, 176, 146, 239],
+					[146, 176, 249, 239],
+					[249, 176, 557, 239],
+					[171, 246, 326, 309],
+					[326, 246, 429, 309]
+				],
+				"subtitle": [
+					[78, 378, 189, 406],
+					[189, 378, 299, 406],
+					[299, 378, 522, 406]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				409
 			]
 		},
 		"ja/key-teachings-of-gareth-evans": {
@@ -26291,6 +26345,44 @@
 			"middle": [
 				173,
 				479
+			]
+		},
+		"ja/key-teachings-of-watchman-nee": {
+			"ground": "a092e6b716adf4731d79afe6280601f8e4f52b2ea611fae5deb813f22b60d995",
+			"style": "originals",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "92221533635ddd36c02086eb8a04d74d163836e3eabd4c8d6bc900855af2b428",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[120, 176, 480, 239],
+					[94, 246, 248, 309],
+					[248, 246, 403, 309],
+					[403, 246, 506, 309]
+				],
+				"subtitle": [
+					[78, 378, 189, 406],
+					[189, 378, 299, 406],
+					[299, 378, 522, 406]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				409
 			]
 		},
 		"ja/men-and-women-who-gave-everything-2": {
