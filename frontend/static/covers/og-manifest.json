@@ -26778,6 +26778,42 @@
 				361
 			]
 		},
+		"ja/revival-lectures": {
+			"ground": "a21367c3d740289c74c599742f0bc5038c429a6b288ba6472672431c42c254b2",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "14f2d6ddefac1d3fe1dda3acc1cee072e743abec99626df36a3a0f611efed09a",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[152, 106, 448, 135]
+				],
+				"title": [
+					[46, 323, 554, 420]
+				],
+				"subtitle": [
+					[134, 502, 266, 530],
+					[266, 502, 377, 530],
+					[377, 502, 444, 530],
+					[444, 502, 466, 530]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				267,
+				533
+			]
+		},
 		"ja/rise-up-men-of-god-2": {
 			"ground": "a04e6e422364e28e54a3101ef1b01c2730bd363712482162233d69130628be0b",
 			"style": "originals",
@@ -27314,6 +27350,21 @@
 				389
 			]
 		},
+		"ja/the-reformed-pastor": {
+			"ground": "903231911f8beae62726b99fd8e669796b9b2d946dbcd3de08a1ca32b2d13397",
+			"style": "press",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "057605c71b560153bf8c63e6ab7c8f2fd554cf84174f10ca45d92d52d1c83c9e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/the-secret-of-guidance": {
 			"ground": "515cb972965d6b487712a4e9a43d90ddb6de5e904fc9ff3dc52790e73ba85559",
 			"style": "devotional",
@@ -27343,6 +27394,37 @@
 			"middle": [
 				316,
 				484
+			]
+		},
+		"ja/the-unselfishness-of-god": {
+			"ground": "f11a470eabebe973d5dd0fd1b6ef616d295d330e465d5f48e46335b9d162b4b8",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "27502a98cd4bc0fac7d49bed70a435b3af73699e0415783f415888069d9bd1e2",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[91, 106, 509, 135]
+				],
+				"title": [
+					[118, 310, 300, 429],
+					[300, 310, 482, 429]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				309,
+				491
 			]
 		},
 		"ja/the-way-to-god": {
@@ -27424,6 +27506,44 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"ja/watchman-nee-a-life": {
+			"ground": "b8871d43e72ca698706b6b5443f542c42d09813063f6cc285fc2722928d676dd",
+			"style": "house",
+			"volume": "1",
+			"script": "japanese",
+			"fonts": "bc0c73c67142c6380c4c9ed3221ce08879b146986dc4d916da5c6fb86965c974",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": "a168f2144f009cece5fc01c0f4bc3dc6e6bcdd22ff525f97df73af446d1362ab",
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[86, 395, 514, 471],
+					[238, 478, 362, 554]
+				],
+				"subtitle": [
+					[134, 582, 244, 610],
+					[244, 582, 400, 610],
+					[400, 582, 466, 610],
+					[167, 615, 234, 643],
+					[234, 615, 433, 643]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				148,
+				647
+			]
 		},
 		"ja/women-who-moved-heaven-2": {
 			"ground": "efe0519df2527fd184f324ac063a4f50583dc7e6193260d667ba35bec5dec978",
