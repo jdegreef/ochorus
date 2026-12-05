@@ -23056,6 +23056,40 @@
 				350
 			]
 		},
+		"hi/key-teachings-of-r-a-torrey": {
+			"ground": "bf5f9592a95b84475d085184639abe3f13027c836850d2040200c67d3c6d55b6",
+			"style": "originals",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[154, 181, 446, 244],
+					[184, 261, 416, 324]
+				],
+				"subtitle": [
+					[71, 402, 529, 424]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				430
+			]
+		},
 		"hi/key-teachings-of-richard-baxter": {
 			"ground": "5fe1117c952d5d0d35fc81b85bfda32ac6e139e5f36f9aff9abd1a528494433b",
 			"style": "originals",
@@ -24425,6 +24459,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"hi/they-were-young-1": {
+			"ground": "181bea724928b4599b1330eb01e56f74b1d8d6f0ad724d1b7785c298a1354a40",
+			"style": "originals",
+			"volume": "1",
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -40148,6 +40197,40 @@
 			"middle": [
 				303,
 				492
+			]
+		},
+		"pt/table-talk": {
+			"ground": "30d16ad5d08dd900f65673b7882b6b49074b8c294354695efbb38c1ad5b12e0c",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[132, 102, 468, 131]
+				],
+				"title": [
+					[148, 289, 452, 382],
+					[197, 365, 403, 458]
+				],
+				"subtitle": [
+					[90, 509, 510, 530]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				265,
+				530
 			]
 		},
 		"pt/talks-to-the-farmer": {
