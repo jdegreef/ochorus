@@ -2018,6 +2018,21 @@
   "series": [
    "they-were-young"
   ],
+  "language": "vi",
+  "title": "Khi Họ Còn Trẻ",
+  "description": "Những câu chuyện có thật dành cho bạn đọc từ 13 đến 17 tuổi, về những người mà đức tin bắt đầu, hoặc bị thử thách, trước khi họ trưởng thành — được kể trọn vẹn, bằng chính lời của họ khi chúng tôi có, cùng những câu hỏi để suy nghĩ.",
+  "verse_text": "Đừng để ai xem thường con vì con còn trẻ",
+  "verse_ref": "1 Ti-mô-thê 4:12",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
   "language": "zh",
   "title": "他们曾经年轻",
   "description": "写给十三到十七岁读者的真实故事，讲述那些在长大成人之前信仰就已开始或经受考验的人——完整地讲述，凡有他们自己的话之处就用他们自己的话，并附有供思考的问题。",

@@ -55073,6 +55073,41 @@
 				494
 			]
 		},
+		"vi/key-teachings-of-r-a-torrey": {
+			"ground": "040fe7327da6481874c8fccb252b65bb1346315be2d0de2650a4f1cdb50be61d",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[72, 175, 528, 238],
+					[56, 242, 544, 305]
+				],
+				"subtitle": [
+					[151, 371, 449, 399],
+					[139, 399, 461, 427]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				427
+			]
+		},
 		"vi/key-teachings-of-richard-baxter": {
 			"ground": "76b15175204516e3dd1e7b6cb882eb7dc8b5420f7bed34bd6528d9c79bb71596",
 			"style": "originals",
@@ -55095,6 +55130,42 @@
 					[119, 175, 481, 238],
 					[166, 242, 434, 305],
 					[107, 309, 493, 372]
+				],
+				"subtitle": [
+					[151, 438, 449, 466],
+					[139, 466, 461, 494]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				494
+			]
+		},
+		"vi/key-teachings-of-watchman-nee": {
+			"ground": "caaf8b4274338925756c4e63c4b4d92678b7077762e51d28810e2929c4941c8b",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[119, 175, 481, 238],
+					[166, 242, 434, 305],
+					[109, 309, 491, 372]
 				],
 				"subtitle": [
 					[151, 438, 449, 466],
@@ -56332,6 +56403,21 @@
 				556
 			]
 		},
+		"vi/the-prayers-jesus-learned": {
+			"ground": "50d03b78eeb0b74dfdfc25d73525aff45ed3bf7a957b47c552bb1dd66b2f58cb",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "woodcut/oxblood",
+			"bar": 0.11,
+			"caps": false,
+			"sitemark": null
+		},
 		"vi/the-pursuit-of-god": {
 			"ground": "ac439e42147a7b7e255e5d4cfce2186ecc564d80cc3a61666d55bcb4dac7d2b3",
 			"style": "revival",
@@ -56466,6 +56552,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "teenposter/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"vi/they-were-young-1": {
+			"ground": "59c880022e27c0258f8e6f3383af00f72fc9edca4d4f68387d74e94c80397a20",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
