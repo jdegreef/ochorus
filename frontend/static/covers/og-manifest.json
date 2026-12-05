@@ -42044,6 +42044,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ru/all-things-for-good": {
+			"ground": "8929b01a8915b01bc26bc9ad0f5abcb7e5bbee7ca2df12a0d94f35ca5417c7d1",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/amanda-smith-autobiography-children": {
 			"ground": "7e081e4d1b38b3ac26badb6420367dff3156ae711541151a2a0a16c2c783ea5e",
 			"style": "young",
@@ -42274,6 +42289,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"ru/divine-healing": {
+			"ground": "f5fb11689fdf692920ff05495a45c42636d5da2a899c3d0ec6ebbf3bd474528d",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/ecclesiastes": {
 			"ground": "dfd54225b196cdeb859f4c6fa4569840184d7bef5b7cffc3c92d1f0a4b72058d",
@@ -43460,6 +43490,37 @@
 				505
 			]
 		},
+		"ru/the-god-of-all-comfort": {
+			"ground": "3d7c711cbcca3ad3889e3300fb21ee83289753d975460dc1bcb775cf5173ef03",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[107, 103, 493, 132]
+				],
+				"title": [
+					[134, 285, 466, 373],
+					[164, 362, 436, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				291,
+				506
+			]
+		},
 		"ru/the-imitation-of-christ": {
 			"ground": "e83ad6dd8d431dde9bf643225e8b5c0955317155b245c2be296246d8a5b958d7",
 			"style": "devotional",
@@ -43540,6 +43601,37 @@
 			"middle": [
 				322,
 				475
+			]
+		},
+		"ru/the-person-and-work-of-the-holy-spirit": {
+			"ground": "1b746bda11f6b27d5e91b14bbf2e8feae48dd55e43298186bf088b36547edfb7",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[200, 103, 400, 132]
+				],
+				"title": [
+					[71, 327, 529, 403],
+					[117, 392, 483, 468]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				276,
+				520
 			]
 		},
 		"ru/the-practice-of-the-presence-of-god": {
@@ -43716,6 +43808,21 @@
 				318,
 				477
 			]
+		},
+		"ru/waiting-on-god": {
+			"ground": "a68d748b93587b0ee6393037a32b2a59d409f6616c28892665a7e3115fd30da3",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/women-who-moved-heaven-2": {
 			"ground": "aa8efe18b8c15a80e2bdb85e828f4c4926f0154fe6ec942ab8d509ba6fabebba",
