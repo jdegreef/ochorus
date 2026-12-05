@@ -5228,9 +5228,11 @@ BODY_CORRECTIONS: dict[str, dict] = {
             ("복되신 주님의 이름에 영광을 돌립니다!</p>", "<p>끝</p>"),  # ko
             ("Ekitiibwa kibe eri erinnya lye ery’omukisa!</p>", "<p>ENKOMERERO</p>"),  # lg
             ("Glória ao seu bendito nome!</p>", "<p>FIM</p>"),  # pt
+            ("Слава Его благословенному имени!</p>", "<p>КОНЕЦ</p>"),  # ru
             ("Utukufu kwa jina Lake lililobarikiwa!</p>", "<p>MWISHO.</p>"),  # sw
             ("Слава Його благословенному імені!</p>", "<p>КІНЕЦЬ</p>"),  # uk
             ("Vinh hiển thay danh phước hạnh của Ngài!</p>", "<p>HẾT</p>"),  # vi
+            ("荣耀归于他可称颂的名！</p>", "<p>（完）</p>"),  # zh
         ],
     },
     "the-gospel-of-healing": {
@@ -8773,6 +8775,8 @@ BODY_CORRECTIONS.setdefault("how-to-bring-men-to-christ", {})["back_matter"] = [
     ("перш ніж Бог зможе їх використати.</p>",
      "<p>“<i>Few books of recent years are better adapted to instruct"),
 ]
+BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
+    ("прежде чем Бог сможет их использовать.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # ru
 # Transcription slips the ko translators hit (#7659), each with one reading:
 # misread letters, a lost word, stray punctuation inside citations, and two
 # miscited references (2 John has one chapter and the words quoted are 1 John
@@ -8806,6 +8810,8 @@ BODY_CORRECTIONS["how-to-bring-men-to-christ"].setdefault("replacements", []).ex
     ("1ኛ ዮሐንስ 4:14፤ ዮሐንስ 2:1-2፤", "1ኛ ዮሐንስ 4:14፤ 1ኛ ዮሐንስ 2:1-2፤"),            # am
     ("። 2ኛ ዮሐንስ 5:10 እግዚአብሔር", "። 1ኛ ዮሐንስ 5:10 እግዚአብሔር"),                  # am
 ])
+BODY_CORRECTIONS.setdefault("how-to-bring-men-to-christ", {}).setdefault("back_matter", []).append(
+    ("神才能使用他们。</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # zh
 # Two stanzas of verse lost at import (Gutenberg #73032). Every chapter heading
 # sits in its own wrapper div, so `import_gutenberg.split_by_heading` takes its
 # fallback walk, and that walk dropped every div that was not hand-made poem
@@ -25012,6 +25018,9 @@ BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
 )
 BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
     ("실제로 보여 줍니다.</p> <p>끝</p>", "<p>필사자 주:<br/>"),
+)
+BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
+    ("crucificado por nós.</p> <p>FIM.</p>", "<p>Nota do transcritor:<br/>"),
 )
 
 # --- English defects found while translating (queue batch 5) ---
