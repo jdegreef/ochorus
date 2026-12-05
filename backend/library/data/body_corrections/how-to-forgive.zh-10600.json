@@ -1,0 +1,25 @@
+{
+ "why": "Transcription slips in the English How to Forgive (an audio transcript) found while translating it to Chinese (job #10600): Watchman Nee's name heard as \"Watchman E\"; the chorus \"There's More\" sings \"beyond the high horizon\", not \"ice\"; \"In the Sweet By and By\" opens \"There's a land that is fairer than day\"; and the former guard greets Corrie ten Boom by her own name, which the transcript wrote \"Mr. Bohm\" and \"ten Bohm\".",
+ "replacements": [
+  [
+   "Watchman E said",
+   "Watchman Nee said"
+  ],
+  [
+   "beyond the ice horizon",
+   "beyond the high horizon"
+  ],
+  [
+   "fairer than they.",
+   "fairer than day."
+  ],
+  [
+   "Ah, Mr. Bohm",
+   "Ah, Miss ten Boom"
+  ],
+  [
+   "Fräulein ten Bohm",
+   "Fräulein ten Boom"
+  ]
+ ]
+}

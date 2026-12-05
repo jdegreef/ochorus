@@ -1,0 +1,61 @@
+{
+    "kind": "book",
+    "slug": "the-practice-of-the-presence-of-god",
+    "language": "zh",
+    "job_issue": 10476,
+    "pull_request": null,
+    "note": [
+        "Scripture authority is the Open Word Bible (OWB), Balanced edition, Chinese (bundled owb-zh, CC0), per the founder decision that Chinese quotes OWB for every work.",
+        "Brother Lawrence quotes no Scripture directly; every row is an allusion woven into his own words (or the editor's), so the Chinese keeps the translator's wording and each row is self_rendered. The footnote in the fourth conversation that names Galatians 1:10 and Ephesians 6:5-6 cites them without quoting them."
+    ],
+    "references": [
+        {
+            "reference": "Mark 9:23",
+            "status": "self_rendered",
+            "chapter_order": 4,
+            "block_index": 12
+        },
+        {
+            "reference": "John 15:5",
+            "status": "self_rendered",
+            "chapter_order": 5,
+            "block_index": 2
+        },
+        {
+            "reference": "Psalm 16:8",
+            "status": "self_rendered",
+            "chapter_order": 5,
+            "block_index": 2
+        },
+        {
+            "reference": "Luke 10:42",
+            "status": "self_rendered",
+            "chapter_order": 8,
+            "block_index": 7
+        },
+        {
+            "reference": "Matthew 8:24-26",
+            "status": "self_rendered",
+            "chapter_order": 8,
+            "block_index": 7
+        },
+        {
+            "reference": "Ephesians 5:16",
+            "status": "self_rendered",
+            "chapter_order": 8,
+            "block_index": 6
+        },
+        {
+            "reference": "2 Corinthians 1:3",
+            "status": "self_rendered",
+            "chapter_order": 13,
+            "block_index": 2
+        },
+        {
+            "reference": "Matthew 6:21",
+            "status": "self_rendered",
+            "chapter_order": 13,
+            "block_index": 3
+        }
+    ]
+}

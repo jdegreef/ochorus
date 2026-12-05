@@ -1,0 +1,13 @@
+{
+ "why": "Slips in the English Christ's Boundless Compassion found while translating it to Chinese (job #10641): the leper's words drop the s of \"canst\" (Matt 8:2), and \"too merciful\" lost its second o.",
+ "replacements": [
+  [
+   "Thou cant make me clean",
+   "Thou canst make me clean"
+  ],
+  [
+   "he was to merciful",
+   "he was too merciful"
+  ]
+ ]
+}
