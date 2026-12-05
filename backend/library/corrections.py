@@ -8772,6 +8772,8 @@ BODY_CORRECTIONS.setdefault("how-to-bring-men-to-christ", {})["back_matter"] = [
     ("перш ніж Бог зможе їх використати.</p>",
      "<p>“<i>Few books of recent years are better adapted to instruct"),
 ]
+BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
+    ("прежде чем Бог сможет их использовать.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # ru
 # Transcription slips the ko translators hit (#7659), each with one reading:
 # misread letters, a lost word, stray punctuation inside citations, and two
 # miscited references (2 John has one chapter and the words quoted are 1 John

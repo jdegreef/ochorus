@@ -958,6 +958,19 @@
   "series": [
    "key-teachings"
   ],
+  "language": "ru",
+  "title": "Ключевые учения",
+  "description": "Краткие и верные путеводители от Ochorus к сердцевине учения одного классического автора — каждая глава завершается вопросами и молитвой и ведёт читателя к собственным книгам автора.",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "key-teachings"
+  ],
   "language": "sw",
   "title": "Mafundisho Makuu",
   "description": "Miongozo mifupi na yenye uaminifu ya Ochorus kuhusu kiini cha mafundisho ya mwandishi mmoja wa kale — kila sura inamalizika kwa maswali na sala, na kumwelekeza msomaji kwenye vitabu vya mwandishi mwenyewe.",
