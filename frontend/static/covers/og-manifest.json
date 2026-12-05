@@ -58111,6 +58111,51 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/gleanings-among-the-sheaves": {
+			"ground": "df089b11af75ada3f8fa2ccaefa8590cad9220e8148fff178b29f687a2413960",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "7b785f042b613e2c7a9e3a3145c94bf719703494815936af9f510b746acead10",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/godliness": {
+			"ground": "6efa0a1c36ce8f87de8835bd75fdf3533a2779c99e61b7c5bc2eaaecf05cd896",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "78a8326d8eb85b99a8896c704c738baeffde5871230d893eabcedcf9ecb9f9eb",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[134, 102, 466, 131]
+				],
+				"title": [
+					[217, 342, 383, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				510
+			]
+		},
 		"zh/gospel-of-john": {
 			"ground": "72b41961a6bae61f77a88d1aa82bfacccea0b8fa87ee2dd5d8ca9d99d9bfda13",
 			"style": "devotional",
@@ -58724,6 +58769,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/ministry-of-intercession": {
+			"ground": "915efb2c7983950de9546312c692407b41f9eac2057ac11d597dbcd11354e051",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "f94651c28c047ec7f7c406afc325e4f6c8eb432a253b4efd76514f842d3877d3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/nahum": {
 			"ground": "27386f3968b90697c9957c65a146f64b3f4ab5e046a5233392ab0e4ebfc3a59a",
 			"style": "devotional",
@@ -59152,6 +59212,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/soar-like-the-eagle-3": {
+			"ground": "5a8ce2c8c31c2e052b93d074727d9b35e3484f45ba44d1f571a06239a9b7c483",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "5b5d108cf0b7e5d87c10df64ba4fa8ef0aaa5b67433bf655e8f02eb5d5d5992e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
+		},
 		"zh/song-of-songs": {
 			"ground": "8946323c55646194f44607dd0820feb42b55f56aece8c8cf84767a5614a26d54",
 			"style": "devotional",
@@ -59277,6 +59352,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"zh/the-masters-indwelling": {
+			"ground": "4b2026d8ba52ae68e5b74eb3ddcef06208bbf226243bb592c8f57925969b1164",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "9bbb28308b83018192cdcfe493cd4d3e836e987dda70c81dc5b723a857dc1e36",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[149, 102, 451, 131]
+				],
+				"title": [
+					[118, 307, 482, 426]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				306,
+				489
+			]
 		},
 		"zh/the-person-and-work-of-the-holy-spirit": {
 			"ground": "da707a79333ed73b7c97f62ff18cecc28f21a57c5ed651b815a79d51a69a41e4",
