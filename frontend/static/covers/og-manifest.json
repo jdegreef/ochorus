@@ -56554,6 +56554,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/confessions": {
+			"ground": "299ed87191a467269d9f192ef1f11a87bb463c569bc6c0e98bbe939451cf1d4b",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "cfb7ae343a02e7fb6e17d3d694b2d5de7a35e0d285a2f453bd99b9c5af0604ed",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/daniel": {
 			"ground": "6e765dd442aef321f942e11aae2bf79704020dae652dc03a4a17ab0e8533e66d",
 			"style": "devotional",
@@ -56907,6 +56922,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/he-holds-my-tomorrows": {
+			"ground": "fb124878125939624ec0a0d25d28eee4898e94b184bc20d9a268a5a3c1096b5e",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "ab871de9a37da605ea45e314450626f1cfc5d6d5e4553adb65c626fc5d817d01",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
 		},
 		"zh/hebrews": {
 			"ground": "4ce98bd4164b647a54d879eb99730fa7d551d9e9cc00e15f59220671aff18e8c",
@@ -57651,6 +57681,69 @@
 			"middle": [
 				313,
 				482
+			]
+		},
+		"zh/the-god-of-all-comfort": {
+			"ground": "2d34cc9fb6a1e07d7b559add950eede25b1594e7c4e4a16a02fbda7f7e9a8ca1",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d2d8b9c4e82f56bc6ad7249726d7ac2fe1052534717c7ca4e852e2282b0e33e4",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[85, 327, 515, 407]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				326,
+				469
+			]
+		},
+		"zh/the-imitation-of-christ": {
+			"ground": "a3c40dfbb01adc5f589ce9c88f5930a5811156286c32eff41f3b8ca1c35ec741",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "721bd8efeeb4d62fe49ebc69e27bce90b11e5656e80de32b1595597d5a01941f",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[139, 102, 461, 131]
+				],
+				"title": [
+					[118, 280, 482, 399]
+				],
+				"subtitle": [
+					[200, 484, 400, 512]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				279,
+				516
 			]
 		},
 		"zh/the-inner-chamber": {
