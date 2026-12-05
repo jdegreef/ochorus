@@ -1,0 +1,41 @@
+{
+    "kind": "sermon",
+    "slug": "self-denial-versus-self-assertion",
+    "language": "ja",
+    "job_issue": 10664,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Luke 9:23",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 0
+        },
+        {
+            "reference": "1 Corinthians 6:19b",
+            "status": "self_rendered",
+            "block_index": 2
+        },
+        {
+            "reference": "Romans 12:1",
+            "status": "self_rendered",
+            "block_index": 2
+        },
+        {
+            "reference": "1 Corinthians 15:31",
+            "status": "self_rendered",
+            "block_index": 4
+        },
+        {
+            "reference": "2 Corinthians 11:23b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 4
+        },
+        {
+            "reference": "John 18:36a",
+            "status": "self_rendered",
+            "block_index": 7
+        }
+    ]
+}

@@ -1,0 +1,82 @@
+{
+    "kind": "sermon",
+    "slug": "come-thou-into-the-ark",
+    "language": "ja",
+    "job_issue": 10666,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Genesis 7:1",
+            "status": "self_rendered",
+            "block_index": 0
+        },
+        {
+            "reference": "Luke 17:26-27",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 5
+        },
+        {
+            "reference": "Genesis 6:5-6",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 8
+        },
+        {
+            "reference": "Genesis 6:11-12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 8
+        },
+        {
+            "reference": "Genesis 6:11b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 26
+        },
+        {
+            "reference": "Genesis 9:20-21",
+            "status": "self_rendered",
+            "block_index": 26
+        },
+        {
+            "reference": "Jeremiah 7:34",
+            "status": "self_rendered",
+            "block_index": 44
+        },
+        {
+            "reference": "Luke 13:25a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 47
+        },
+        {
+            "reference": "Genesis 7:11",
+            "status": "self_rendered",
+            "block_index": 49
+        },
+        {
+            "reference": "Isaiah 34:4",
+            "status": "self_rendered",
+            "block_index": 60
+        },
+        {
+            "reference": "Matthew 23:37",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 62
+        },
+        {
+            "reference": "2 Samuel 18:33b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 66
+        },
+        {
+            "reference": "Mark 10:14b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 80
+        }
+    ]
+}

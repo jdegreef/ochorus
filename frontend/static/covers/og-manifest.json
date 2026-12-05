@@ -26141,6 +26141,21 @@
 				599
 			]
 		},
+		"ja/how-to-bring-men-to-christ": {
+			"ground": "8dde61e3613f273420fa3e31a86e323c47e4ed0e62a67fae66f9e673bb151559",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "fd8790ba27fcbef1a8ce49a3b4e1e378c9a404c55cadba455124a2024d14542a",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/how-to-succeed-in-the-christian-life": {
 			"ground": "7a30f4ebd333ed0d11182867837619c96cf5988ee503418927ae7adda503442f",
 			"style": "revival",
@@ -26214,6 +26229,45 @@
 			"middle": [
 				316,
 				484
+			]
+		},
+		"ja/key-teachings-of-a-b-simpson": {
+			"ground": "7f6c1bfa12042a660676839a102322faafec7f1441e18d774a64316c32a10480",
+			"style": "originals",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "e6ef6362e89d7a555435dc32b59f8d36969128c58926957b5049ea30e97575ff",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[43, 176, 146, 239],
+					[146, 176, 249, 239],
+					[249, 176, 557, 239],
+					[171, 246, 326, 309],
+					[326, 246, 429, 309]
+				],
+				"subtitle": [
+					[78, 378, 189, 406],
+					[189, 378, 299, 406],
+					[299, 378, 522, 406]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				409
 			]
 		},
 		"ja/key-teachings-of-gareth-evans": {
@@ -26291,6 +26345,44 @@
 			"middle": [
 				173,
 				479
+			]
+		},
+		"ja/key-teachings-of-watchman-nee": {
+			"ground": "a092e6b716adf4731d79afe6280601f8e4f52b2ea611fae5deb813f22b60d995",
+			"style": "originals",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "92221533635ddd36c02086eb8a04d74d163836e3eabd4c8d6bc900855af2b428",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[120, 176, 480, 239],
+					[94, 246, 248, 309],
+					[248, 246, 403, 309],
+					[403, 246, 506, 309]
+				],
+				"subtitle": [
+					[78, 378, 189, 406],
+					[189, 378, 299, 406],
+					[299, 378, 522, 406]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				409
 			]
 		},
 		"ja/men-and-women-who-gave-everything-2": {
@@ -26936,6 +27028,21 @@
 				516
 			]
 		},
+		"ja/soar-like-the-eagle-3": {
+			"ground": "cd26ddc88e897a70edef4dbad1956dddebebd3a05b4e3ca3a391e21160f230eb",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1410bde96121e0e8ac7ff1543505b3a0bc2cabab887e8e736216bd0ca929bcb8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
+		},
 		"ja/stepping-stones-2": {
 			"ground": "e05a4e444918070009cf1be20893c33439f2a096f70d3184af53cc6c4a21677f",
 			"style": "devotional",
@@ -27101,6 +27208,21 @@
 				515
 			]
 		},
+		"ja/the-fourfold-gospel": {
+			"ground": "1919d77671fd1b01f1f1650e21433d1c6d691ca44672fafea959a97ac39d5724",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "ad3437de99adce3c9e2681a9d5c96394be502dbcc04b3ec97aa80ce06d6aea38",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/the-god-of-all-comfort": {
 			"ground": "84866a7bfecf685f8955c3fbd782ecd070ee4fece4eac993611024ca4f3a16dc",
 			"style": "devotional",
@@ -27183,6 +27305,21 @@
 			"layout": "wash/sage",
 			"bar": 0,
 			"caps": false,
+			"sitemark": null
+		},
+		"ja/the-key-in-my-hand": {
+			"ground": "c79905dee8a2cd6e1ff76153aa9e0b9d9de07d870132f438f46a1e92e33ef806",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "dbf079a569eaf550ae471bcd71c9269d46d5affaa34574804d65fce7c9d1413a",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
 			"sitemark": null
 		},
 		"ja/the-life-of-trust-children": {
@@ -27474,6 +27611,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"ja/they-were-young-1": {
+			"ground": "16608f6a4c22cf37d2d4667e6595ab7b18c1febefbeb909c40d4f7157ae87cdc",
+			"style": "originals",
+			"volume": "1",
+			"script": "japanese",
+			"fonts": "a7c5e6ad24765d29ff957b15ef241042f53a9738184889efac80063d71013fa7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -54943,6 +55095,21 @@
 				556
 			]
 		},
+		"vi/genesis": {
+			"ground": "83f26a40ce15007630e499e3659111360b571267405d3fe7c85165b26f3a61bf",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/gleanings-among-the-sheaves": {
 			"ground": "955352464308dc8ab46c9dfe3e99dbca83b851b245b15813cda9d9384337962f",
 			"style": "revival",
@@ -54987,6 +55154,51 @@
 				294,
 				501
 			]
+		},
+		"vi/gospel-of-john": {
+			"ground": "bd6a6637e8857a7a2580026ff7fde1d2834848f0dde55ae7290f33cba0deaf7b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/gospel-of-luke": {
+			"ground": "854d8f9ab42c185561d337c95043982e6070bfcb5c0dd0046bee4aa792af1d9f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/gospel-of-mark": {
+			"ground": "1869743f802940b934bf813107a3842743d9b4a1ca0b12cbae50c56efffa6d3b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/grace-abounding": {
 			"ground": "c4678112e1d05163c2ade2f96ff6d0251b8ac71f363e463f7c0063b75c69107f",
@@ -56700,6 +56912,38 @@
 			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
+		},
+		"vi/the-rise-and-progress-of-religion-in-the-soul": {
+			"ground": "02d03120c3f298d87e5397487ebf880b07b68bf7f4a62767e8c286cdf5d900d0",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[129, 102, 471, 131]
+				],
+				"title": [
+					[44, 286, 556, 346],
+					[45, 349, 555, 409],
+					[44, 411, 556, 471]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				510
+			]
 		},
 		"vi/the-secret-of-guidance": {
 			"ground": "84580314d5fbdef005cd147eea1e564f938b74fbf7dd522b480e10d9ec6f0dd4",
