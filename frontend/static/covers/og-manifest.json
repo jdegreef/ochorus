@@ -7159,6 +7159,41 @@
 				347
 			]
 		},
+		"ar/key-teachings-of-r-a-torrey": {
+			"ground": "9c0ff62895cc2db7460a7a067099e9d70c5a928ebf369ca27f90cf562b39b035",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[64, 180, 536, 243]
+				],
+				"subtitle": [
+					[164, 311, 292, 350],
+					[292, 311, 366, 350],
+					[366, 311, 436, 350]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				347
+			]
+		},
 		"ar/key-teachings-of-richard-baxter": {
 			"ground": "2753abc43c3eac6c58aa6f406937248576b1462e49ad8db5d5f13017127842c2",
 			"style": "originals",
@@ -8588,6 +8623,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"ar/they-were-young-1": {
+			"ground": "6f85275297d36b87ff87d5c63b1921f1df063af24d0a2c4779cbc519c6fe8ab3",
+			"style": "originals",
+			"volume": "1",
+			"script": "arabic",
+			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -34901,6 +34951,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"lg/they-were-young-1": {
+			"ground": "d9d8e5a8e81857f3aa9ee731d93ec40bbafdcae64226c98f1dd5655e4c1e9dbd",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
