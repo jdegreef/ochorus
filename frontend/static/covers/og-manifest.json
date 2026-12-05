@@ -56888,6 +56888,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/men-of-prayer-2": {
+			"ground": "7c059d03b843a2ce9c61287f7997e354cb2c4aae65f67068130eefe0db6ab621",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "5337ba96c61b9d725b744a86153110650d1d2aff3c8f30e99b0c57b58c4590e0",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[178, 341, 422, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				338,
+				457
+			]
+		},
 		"zh/men-who-moved-heaven": {
 			"ground": "7c3f4998ccc7c92aac7eade942f55df640dfa928113d2a52e1ecf0bb928082f4",
 			"style": "originals",
@@ -57101,6 +57131,36 @@
 				482
 			]
 		},
+		"zh/power-through-prayer": {
+			"ground": "1a5c2df788f4c826b8b75f1938b011c2524a5883aa4be2af2ed9a906b344b8a8",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "8746fb2d286650fa3e043f2c672fd7aedb2bf7146f7933ae0ca3394a5a8b7a7e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/prevailing-prayer": {
+			"ground": "f052c8fbfe08c7490a4272c2d322893288c160198d0d2f8b6e7702f889763328",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "da30c5b81b2029edd493f6c4ab89545c418b64e3bc49332ced1d4dc0eab6fe41",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/proverbs": {
 			"ground": "ee458f424560b7bffc2a53651c63ee95b15249a81dd25795bcc748ac6e98f0df",
 			"style": "devotional",
@@ -57130,6 +57190,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/purpose-in-prayer": {
+			"ground": "fa68b6f03b94d5a26b5068f4af32ed205f904d46b9d7750097eaae444dcd8e73",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "4ec079338167af60b5ca4854f4dcba5181221636badaa462f56a581ffcb4929e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/revelation": {
 			"ground": "21c521b26a11ffe19b67e608c8ea4ef50d8cac2d11456e751e50a3949156c833",
@@ -57289,6 +57364,36 @@
 			"middle": [
 				293,
 				502
+			]
+		},
+		"zh/the-pursuit-of-god": {
+			"ground": "6edd379bd3b73ea9d8bf8b0ce7f490f4b326c0d21c81a1ab8f7f73d888cf2987",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "74448e7850d8dc6ef9d5cf16fa35ed0fbbb9472a228ce9a698cdfc927ced583f",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[193, 102, 407, 131]
+				],
+				"title": [
+					[176, 229, 424, 339]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				397
 			]
 		},
 		"zh/the-way-to-god": {
