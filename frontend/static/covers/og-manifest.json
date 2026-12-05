@@ -26793,6 +26793,42 @@
 				361
 			]
 		},
+		"ja/revival-lectures": {
+			"ground": "a21367c3d740289c74c599742f0bc5038c429a6b288ba6472672431c42c254b2",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "14f2d6ddefac1d3fe1dda3acc1cee072e743abec99626df36a3a0f611efed09a",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[152, 106, 448, 135]
+				],
+				"title": [
+					[46, 323, 554, 420]
+				],
+				"subtitle": [
+					[134, 502, 266, 530],
+					[266, 502, 377, 530],
+					[377, 502, 444, 530],
+					[444, 502, 466, 530]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				267,
+				533
+			]
+		},
 		"ja/rise-up-men-of-god-2": {
 			"ground": "a04e6e422364e28e54a3101ef1b01c2730bd363712482162233d69130628be0b",
 			"style": "originals",
@@ -26879,6 +26915,41 @@
 			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
+		},
+		"ja/selected-sermons-whitefield": {
+			"ground": "403b096143cafc86a532d4ce6144b1b1863a2e4a50894e2ff28cb7caf4e4f9c8",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "5cacb1d93faa307b72e4ab0dabdab8c2f339986cdefcd714483a5b039c24349e",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[93, 106, 507, 135]
+				],
+				"title": [
+					[53, 286, 547, 349],
+					[200, 354, 400, 417]
+				],
+				"subtitle": [
+					[233, 485, 322, 513],
+					[322, 485, 367, 513]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				284,
+				516
+			]
 		},
 		"ja/spurgeon-on-prayer": {
 			"ground": "eb29ba07d91c210aa0d6f09cbbf62c514e1a009a472ed2d954b29c4c9b49105e",
@@ -27359,6 +27430,21 @@
 				389
 			]
 		},
+		"ja/the-reformed-pastor": {
+			"ground": "903231911f8beae62726b99fd8e669796b9b2d946dbcd3de08a1ca32b2d13397",
+			"style": "press",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "057605c71b560153bf8c63e6ab7c8f2fd554cf84174f10ca45d92d52d1c83c9e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/the-secret-of-guidance": {
 			"ground": "515cb972965d6b487712a4e9a43d90ddb6de5e904fc9ff3dc52790e73ba85559",
 			"style": "devotional",
@@ -27388,6 +27474,37 @@
 			"middle": [
 				316,
 				484
+			]
+		},
+		"ja/the-unselfishness-of-god": {
+			"ground": "f11a470eabebe973d5dd0fd1b6ef616d295d330e465d5f48e46335b9d162b4b8",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "27502a98cd4bc0fac7d49bed70a435b3af73699e0415783f415888069d9bd1e2",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[91, 106, 509, 135]
+				],
+				"title": [
+					[118, 310, 300, 429],
+					[300, 310, 482, 429]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				309,
+				491
 			]
 		},
 		"ja/the-way-to-god": {
@@ -27469,6 +27586,44 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"ja/watchman-nee-a-life": {
+			"ground": "b8871d43e72ca698706b6b5443f542c42d09813063f6cc285fc2722928d676dd",
+			"style": "house",
+			"volume": "1",
+			"script": "japanese",
+			"fonts": "bc0c73c67142c6380c4c9ed3221ce08879b146986dc4d916da5c6fb86965c974",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": "a168f2144f009cece5fc01c0f4bc3dc6e6bcdd22ff525f97df73af446d1362ab",
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[86, 395, 514, 471],
+					[238, 478, 362, 554]
+				],
+				"subtitle": [
+					[134, 582, 244, 610],
+					[244, 582, 400, 610],
+					[400, 582, 466, 610],
+					[167, 615, 234, 643],
+					[234, 615, 433, 643]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				148,
+				647
+			]
 		},
 		"ja/women-who-moved-heaven-2": {
 			"ground": "efe0519df2527fd184f324ac063a4f50583dc7e6193260d667ba35bec5dec978",
@@ -32530,6 +32685,43 @@
 			"middle": [
 				205,
 				590
+			]
+		},
+		"learning-to-pray-with-susanna-wesley": {
+			"ground": "f06587793394994c461f7ed02302ab08ebf8262b24c9297ff47e5c8b2440dcab",
+			"style": "originals",
+			"volume": "4",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 203, 311, 247],
+					[127, 281, 473, 357],
+					[153, 347, 447, 423],
+					[58, 413, 542, 489]
+				],
+				"subtitle": [
+					[151, 548, 449, 576],
+					[163, 576, 437, 604]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				191,
+				604
 			]
 		},
 		"lectures-to-my-students": {
@@ -55118,6 +55310,41 @@
 				494
 			]
 		},
+		"vi/key-teachings-of-r-a-torrey": {
+			"ground": "040fe7327da6481874c8fccb252b65bb1346315be2d0de2650a4f1cdb50be61d",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[72, 175, 528, 238],
+					[56, 242, 544, 305]
+				],
+				"subtitle": [
+					[151, 371, 449, 399],
+					[139, 399, 461, 427]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				427
+			]
+		},
 		"vi/key-teachings-of-richard-baxter": {
 			"ground": "76b15175204516e3dd1e7b6cb882eb7dc8b5420f7bed34bd6528d9c79bb71596",
 			"style": "originals",
@@ -55140,6 +55367,42 @@
 					[119, 175, 481, 238],
 					[166, 242, 434, 305],
 					[107, 309, 493, 372]
+				],
+				"subtitle": [
+					[151, 438, 449, 466],
+					[139, 466, 461, 494]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				494
+			]
+		},
+		"vi/key-teachings-of-watchman-nee": {
+			"ground": "caaf8b4274338925756c4e63c4b4d92678b7077762e51d28810e2929c4941c8b",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[119, 175, 481, 238],
+					[166, 242, 434, 305],
+					[109, 309, 491, 372]
 				],
 				"subtitle": [
 					[151, 438, 449, 466],
@@ -56377,6 +56640,21 @@
 				556
 			]
 		},
+		"vi/the-prayers-jesus-learned": {
+			"ground": "50d03b78eeb0b74dfdfc25d73525aff45ed3bf7a957b47c552bb1dd66b2f58cb",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "woodcut/oxblood",
+			"bar": 0.11,
+			"caps": false,
+			"sitemark": null
+		},
 		"vi/the-pursuit-of-god": {
 			"ground": "ac439e42147a7b7e255e5d4cfce2186ecc564d80cc3a61666d55bcb4dac7d2b3",
 			"style": "revival",
@@ -56511,6 +56789,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "teenposter/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"vi/they-were-young-1": {
+			"ground": "59c880022e27c0258f8e6f3383af00f72fc9edca4d4f68387d74e94c80397a20",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
@@ -58415,6 +58708,37 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/prayer-the-pulse-of-life": {
+			"ground": "bb2c69920f1b71a7f9ac7c6b41c8eedf66525c73aee813648c77179437c7e294",
+			"style": "house",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "ac97cb2151d0ee0ff6d22bf93fbe053d5e24560fa503148a3e8f791be0673352",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[143, 102, 457, 131]
+				],
+				"title": [
+					[185, 333, 415, 409],
+					[146, 416, 454, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				299,
+				496
+			]
+		},
 		"zh/prevailing-prayer": {
 			"ground": "f052c8fbfe08c7490a4272c2d322893288c160198d0d2f8b6e7702f889763328",
 			"style": "revival",
@@ -58459,6 +58783,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/purity-of-heart": {
+			"ground": "f96b149717d69e1bce0a4667cfb3e04928dd8a423332a595fd12a47635ddbabe",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "07794e7246fc9d8f8a6dc9006215f2ba4743addf48a2b0e5202cd829e2bc5cab",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[157, 102, 443, 131]
+				],
+				"title": [
+					[135, 342, 465, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				510
+			]
 		},
 		"zh/purpose-in-prayer": {
 			"ground": "fa68b6f03b94d5a26b5068f4af32ed205f904d46b9d7750097eaae444dcd8e73",
@@ -58877,6 +59231,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"zh/tukutendereza": {
+			"ground": "0a1b8de76f7b6cfe24fc6243eb0bccea1746e00fd0fcb37d151b512dd3eb76f8",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "9f76bdc2a15e4243ebcc90b6691ce0489af2fc78bf9bab0d0e95163dffbe5f1f",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[118, 319, 482, 378]
+				],
+				"subtitle": [
+					[189, 447, 411, 475]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				317,
+				478
+			]
 		},
 		"zh/waiting-on-god": {
 			"ground": "bd495c55b3de2a403f74cb8e3eae819ed6711f18fffb2e34d36a30336ce0a766",
