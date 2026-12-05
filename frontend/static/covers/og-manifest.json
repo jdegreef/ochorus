@@ -18396,6 +18396,41 @@
 				474
 			]
 		},
+		"fr/hurlbuts-life-of-christ": {
+			"ground": "54651465cbe288c35dca57a53486896c69352f729aee1361a6a4d5dceb7ae622",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[97, 102, 503, 131]
+				],
+				"title": [
+					[102, 271, 498, 346],
+					[165, 332, 435, 407]
+				],
+				"subtitle": [
+					[109, 461, 491, 489],
+					[122, 489, 478, 517]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				278,
+				517
+			]
+		},
 		"fr/isaiah": {
 			"ground": "b309fa9443a81569d32294389c28f1951ac8247e097e06fe9e02994557881cd0",
 			"style": "devotional",
