@@ -958,6 +958,19 @@
   "series": [
    "key-teachings"
   ],
+  "language": "ru",
+  "title": "Ключевые учения",
+  "description": "Краткие и верные путеводители от Ochorus к сердцевине учения одного классического автора — каждая глава завершается вопросами и молитвой и ведёт читателя к собственным книгам автора.",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "key-teachings"
+  ],
   "language": "sw",
   "title": "Mafundisho Makuu",
   "description": "Miongozo mifupi na yenye uaminifu ya Ochorus kuhusu kiini cha mafundisho ya mwandishi mmoja wa kale — kila sura inamalizika kwa maswali na sala, na kumwelekeza msomaji kwenye vitabu vya mwandishi mwenyewe.",
@@ -989,6 +1002,19 @@
   "description": "Những quyển hướng dẫn ngắn gọn và trung thực của Ochorus, đi vào cốt lõi sự dạy dỗ của một tác giả kinh điển — mỗi chương kết thúc bằng các câu hỏi và một lời cầu nguyện, rồi dẫn người đọc đến chính các sách của tác giả ấy.",
   "created_at": "2026-11-09T00:00:00Z",
   "updated_at": "2026-11-09T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "key-teachings"
+  ],
+  "language": "zh",
+  "title": "核心教导",
+  "description": "Ochorus 编写的简短而忠实的导读，带领读者进入一位经典作者教导的核心——每章以问题和祷告结束，并引导读者去读作者本人的著作。",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
  }
 },
 {
@@ -1844,6 +1870,21 @@
   "series": [
    "they-were-young"
   ],
+  "language": "ar",
+  "title": "كانوا شبابًا",
+  "description": "قصص حقيقية للقرّاء من سن 13 إلى 17 عن أناس بدأ إيمانهم أو امتُحن قبل أن يكبروا، مرويّة كاملة، وبكلماتهم هم حيث وصلتنا، مع أسئلة للتفكير.",
+  "verse_text": "لَا يَسْتَهِنْ أَحَدٌ بِحَدَاثَتِكَ",
+  "verse_ref": "تيموثاوس الأولى 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
   "language": "es",
   "title": "Eran jóvenes",
   "description": "Historias verdaderas, para lectores de 13 a 17 años, de personas cuya fe comenzó, o fue puesta a prueba, antes de llegar a la edad adulta: contadas completas, con sus propias palabras cuando las tenemos, y con preguntas para pensar.",
@@ -1874,6 +1915,21 @@
   "series": [
    "they-were-young"
   ],
+  "language": "hi",
+  "title": "वे जवान थे",
+  "description": "13 से 17 वर्ष के पाठकों के लिए उन लोगों की सच्ची कहानियाँ जिनका विश्वास बड़े होने से पहले शुरू हुआ या परखा गया — पूरी सुनाई गईं, जहाँ उनके अपने शब्द मिलते हैं वहाँ उन्हीं के शब्दों में, और सोचने के लिए प्रश्नों के साथ।",
+  "verse_text": "कोई तेरी जवानी को तुच्छ न समझने पाए",
+  "verse_ref": "1 तीमुथियुस 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
   "language": "ko",
   "title": "그들이 젊었을 때",
   "description": "13세에서 17세 독자들을 위한 실화예요. 어른이 되기 전에 믿음이 시작되었거나 시험을 받은 사람들의 이야기를, 가능한 한 그들 자신의 말로 온전히 들려주고, 함께 생각해 볼 질문도 담았어요.",
@@ -1881,6 +1937,21 @@
   "verse_ref": "디모데전서 4:12",
   "created_at": "2026-11-21T00:00:00Z",
   "updated_at": "2026-11-21T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "lg",
+  "title": "Baali Bavubuka",
+  "description": "Emboozi entuufu ez’abasomi ab’emyaka 13 okutuuka ku 17, ez’abantu okukkiriza kwabwe kwatandika oba kwagezesebwa nga tebannakula — zinyumizibwa zonna, mu bigambo byabwe bo bennyini we tubirina, n’ebibuuzo eby’okufumiitirizaako.",
+  "verse_text": "Waleme kubaawo muntu n’omu akunyooma olw’obuvubuka bwo",
+  "verse_ref": "1 Timoseewo 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
  }
 },
 {
@@ -1907,6 +1978,21 @@
   "description": "Правдивые истории для читателей от 13 до 17 лет о людях, чья вера началась или прошла испытание ещё до того, как они выросли, — рассказанные целиком, их собственными словами там, где они сохранились, и с вопросами для размышления.",
   "verse_text": "Не позволяй никому смотреть на тебя свысока из-за того, что ты молод",
   "verse_ref": "1 Тимофею 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "zh",
+  "title": "他们曾经年轻",
+  "description": "写给十三到十七岁读者的真实故事，讲述那些在长大成人之前信仰就已开始或经受考验的人——完整地讲述，凡有他们自己的话之处就用他们自己的话，并附有供思考的问题。",
+  "verse_text": "不要让任何人因为你年轻就看不起你",
+  "verse_ref": "提摩太前书 4:12",
   "created_at": "2026-12-05T00:00:00Z",
   "updated_at": "2026-12-05T00:00:00Z"
  }
