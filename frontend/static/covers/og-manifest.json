@@ -58191,6 +58191,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/cheque-book": {
+			"ground": "d015809069465ccc601c86ae4a5ed8bb69c91ba533778c63429429d5f42750b6",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "478587bb7cd2cf339f404b4be600baa850348666a79402f4e4676e1e1704092e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/clothed-with-strength-and-dignity": {
 			"ground": "1074f9f4109f960b515cde88bce82206dd6875c791c0eeee2ef85c0496d9223b",
 			"style": "originals",
@@ -59646,6 +59661,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/spurgeon-on-prayer": {
+			"ground": "32bbee472568aa3897b9ea0d4aab9054e66f90082b75fa3711b2873b153df44e",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "edf890bd9fca1c5a242cb8dd135a52e555504db6d54acbc254077dddab263acd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/talks-to-the-farmer-children": {
 			"ground": "c9d0be2740adf2647e1f8b4f4e29ac1df9a1c0090ed4ac389321febb995cf2f6",
 			"style": "young",
@@ -59879,6 +59909,21 @@
 				173,
 				397
 			]
+		},
+		"zh/the-reformed-pastor": {
+			"ground": "4ab1f74c581a19cf53ca262f505574522e7a0f353cc67924ad8a193ae2afea91",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "331df6ec41aae53efda9955ea159c1ddd9de84e3288273da5902dcbf60c232e6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/the-way-to-god": {
 			"ground": "eedeeadf5b821db2e3ed04c57b03eb3277945e2b47841e4a24a45a605dbb103a",
