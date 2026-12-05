@@ -27028,6 +27028,21 @@
 				516
 			]
 		},
+		"ja/soar-like-the-eagle-3": {
+			"ground": "cd26ddc88e897a70edef4dbad1956dddebebd3a05b4e3ca3a391e21160f230eb",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1410bde96121e0e8ac7ff1543505b3a0bc2cabab887e8e736216bd0ca929bcb8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
+		},
 		"ja/stepping-stones-2": {
 			"ground": "e05a4e444918070009cf1be20893c33439f2a096f70d3184af53cc6c4a21677f",
 			"style": "devotional",
@@ -27193,6 +27208,21 @@
 				515
 			]
 		},
+		"ja/the-fourfold-gospel": {
+			"ground": "1919d77671fd1b01f1f1650e21433d1c6d691ca44672fafea959a97ac39d5724",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "ad3437de99adce3c9e2681a9d5c96394be502dbcc04b3ec97aa80ce06d6aea38",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/the-god-of-all-comfort": {
 			"ground": "84866a7bfecf685f8955c3fbd782ecd070ee4fece4eac993611024ca4f3a16dc",
 			"style": "devotional",
@@ -27275,6 +27305,21 @@
 			"layout": "wash/sage",
 			"bar": 0,
 			"caps": false,
+			"sitemark": null
+		},
+		"ja/the-key-in-my-hand": {
+			"ground": "c79905dee8a2cd6e1ff76153aa9e0b9d9de07d870132f438f46a1e92e33ef806",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "dbf079a569eaf550ae471bcd71c9269d46d5affaa34574804d65fce7c9d1413a",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
 			"sitemark": null
 		},
 		"ja/the-life-of-trust-children": {
@@ -27566,6 +27611,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"ja/they-were-young-1": {
+			"ground": "16608f6a4c22cf37d2d4667e6595ab7b18c1febefbeb909c40d4f7157ae87cdc",
+			"style": "originals",
+			"volume": "1",
+			"script": "japanese",
+			"fonts": "a7c5e6ad24765d29ff957b15ef241042f53a9738184889efac80063d71013fa7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
