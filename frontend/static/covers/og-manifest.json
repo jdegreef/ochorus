@@ -41966,6 +41966,40 @@
 				475
 			]
 		},
+		"ru/a-short-and-easy-method-of-prayer": {
+			"ground": "7dcffe23cfbae5d50ae5c7005098c0f5bae07d8fefb5bf7e7787f0cdb635cfbb",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[63, 266, 537, 348],
+					[88, 338, 512, 420]
+				],
+				"subtitle": [
+					[178, 496, 422, 524]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				524
+			]
+		},
 		"ru/absolute-surrender": {
 			"ground": "b4ce3f103746e634dd75847e02df9a894ab069df01d800ca4baaf9234272aec5",
 			"style": "devotional",
@@ -42709,6 +42743,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/how-to-bring-men-to-christ": {
+			"ground": "5908e566178736e4a172c2d4685f1f628f2a96c346c4ec0d47b4b07792c06301",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/how-to-succeed-in-the-christian-life": {
 			"ground": "6c814b54d4fa42b2c77d1cb3d8b9dfa62c9434177a613c6a1d42e15aa54af60d",
 			"style": "revival",
@@ -42918,6 +42967,108 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"ru/key-teachings-of-a-b-simpson": {
+			"ground": "7039290ebbc6ad21248d01212e8f433f594327f87be4bc0b489d2290e8ed770b",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[70, 169, 530, 232],
+					[111, 225, 489, 288]
+				],
+				"subtitle": [
+					[86, 349, 514, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
+		},
+		"ru/key-teachings-of-gareth-evans": {
+			"ground": "6e3ec3af6d60bea0b88cef2669c3334503815a90897cb1aeee85c7ba8f12c0e9",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[70, 169, 530, 232],
+					[123, 225, 477, 288]
+				],
+				"subtitle": [
+					[86, 349, 514, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
+		},
+		"ru/key-teachings-of-richard-baxter": {
+			"ground": "72fda240821ee81043e8f8f878326e1ae038f6198ddfc0dd8a3a45f61c3c9783",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[147, 102, 453, 131]
+				],
+				"title": [
+					[70, 169, 530, 232],
+					[74, 225, 526, 288]
+				],
+				"subtitle": [
+					[86, 349, 514, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
 		},
 		"ru/lamentations": {
 			"ground": "36d4eaee6fa2f8ab5448de9020c6807a26e09af2644320f0d0c252491f86e968",
