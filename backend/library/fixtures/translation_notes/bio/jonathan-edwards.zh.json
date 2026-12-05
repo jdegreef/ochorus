@@ -1,0 +1,23 @@
+{
+ "kind": "bio",
+ "slug": "jonathan-edwards",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "1 Timothy 1:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Deuteronomy 32:35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Acts 16:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}
