@@ -1,0 +1,21 @@
+{
+ "why": "Slips in Catherine Booth's Witnessing for Christ found while translating it to Chinese (job #10644): an opening quotation mark printed after the full stop instead of before \"As Thou hast sent Me\" (John 17:18), \"hole-and-comer\" for hole-and-corner (the same sermon says \"holes and corners\" two paragraphs on), \"be lives\" for he lives, and a stray \"I\" in \"I might have I talked\".",
+ "replacements": [
+  [
+   "which few understand.\" As Thou hast sent Me",
+   "which few understand. \"As Thou hast sent Me"
+  ],
+  [
+   "hole-and-comer",
+   "hole-and-corner"
+  ],
+  [
+   "as long as be lives",
+   "as long as he lives"
+  ],
+  [
+   "I might have I talked good to them",
+   "I might have talked good to them"
+  ]
+ ]
+}

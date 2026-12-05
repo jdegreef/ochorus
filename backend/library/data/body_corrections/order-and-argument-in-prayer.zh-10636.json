@@ -1,0 +1,9 @@
+{
+ "why": "A slip in Spurgeon's Order and Argument in Prayer found while translating it to Chinese (job #10636): \"has thou?\" for hast thou? beside \"thou hast thy mouth full\".",
+ "replacements": [
+  [
+   "thou hast thy mouth full this morning, has thou?",
+   "thou hast thy mouth full this morning, hast thou?"
+  ]
+ ]
+}
