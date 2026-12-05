@@ -1,0 +1,21 @@
+{
+ "why": "Transcription slips in Torrey's The Fundamental Doctrines of the Christian Faith found while translating it to Japanese (job #8915): a verb agreement slip, an OCR-misread verse marker (V. I for v. 1), Torrey's ASV 'all die' set as 'all died', and a pronoun for the believer wrongly capitalised as if for God.",
+ "replacements": [
+  [
+   "about inspiration to-day that appear at first sight",
+   "about inspiration to-day that appears at first sight"
+  ],
+  [
+   "(V. I)",
+   "(v. 1)"
+  ],
+  [
+   "For as in Adam all died",
+   "For as in Adam all die"
+  ],
+  [
+   "two Divine Persons praying for Him",
+   "two Divine Persons praying for him"
+  ]
+ ]
+}

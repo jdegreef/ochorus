@@ -1,0 +1,53 @@
+{
+ "why": "Transcription slips in Spurgeon's Mighty Power in Prayer found while translating it to Japanese (job #8914): OCR-split and misspelt words (Sa vior's, Rabshekah, ordinance for ordnance), dropped letters (the/then, you/your, that/than, a), the archaic 'Thou has' for 'Thou hast', and apostrophes standing for em dashes.",
+ "replacements": [
+  [
+   "Sa vior's",
+   "Savior's"
+  ],
+  [
+   "Thou has power",
+   "Thou hast power"
+  ],
+  [
+   "Rabshekah",
+   "Rabshakeh"
+  ],
+  [
+   "that any others I have ever attended",
+   "than any others I have ever attended"
+  ],
+  [
+   "ask that you class",
+   "ask that your class"
+  ],
+  [
+   "and the, <i>to look above you.</i>",
+   "and then, <i>to look above you.</i>"
+  ],
+  [
+   "supplication'we",
+   "supplication—we"
+  ],
+  [
+   "the time'none",
+   "the time—none"
+  ],
+  [
+   "Savior,'all",
+   "Savior,—all"
+  ],
+  [
+   "SERMON'1 Thessalonians",
+   "SERMON—1 Thessalonians"
+  ],
+  [
+   "in very forcible way",
+   "in a very forcible way"
+  ],
+  [
+   "piece of ordinance",
+   "piece of ordnance"
+  ]
+ ]
+}
