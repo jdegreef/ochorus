@@ -1,0 +1,58 @@
+{
+ "kind": "book",
+ "slug": "they-were-young-1",
+ "language": "hi",
+ "job_issue": 8857,
+ "references": [
+  {
+   "reference": "1 Timothy 4:12",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Isaiah 45:22",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "1 Peter 2:7",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Jeremiah 45:5",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Jeremiah 23:6",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "John 14:6",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 8:5-6",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Acts 16:26",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Daniel 5:27",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  },
+  {
+   "reference": "Genesis 28:17",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text"
+  }
+ ]
+}

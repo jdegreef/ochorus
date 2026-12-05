@@ -1,0 +1,59 @@
+{
+    "kind": "book",
+    "slug": "epistles-of-ignatius",
+    "language": "ru",
+    "job_issue": 10473,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "James 4:6",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+        },
+        {
+            "reference": "Matthew 12:33",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+        },
+        {
+            "reference": "Psalm 33:9",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "1 Corinthians 6:9-10",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "1 Corinthians 1:20",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+        },
+        {
+            "reference": "Proverbs 18:17",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "Isaiah 52:5",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "1 Corinthians 4:4",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+        },
+        {
+            "reference": "Matthew 3:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+        },
+        {
+            "reference": "Matthew 19:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+        },
+        {
+            "reference": "Matthew 10:16",
+            "status": "self_rendered"
+        }
+    ]
+}
