@@ -7230,6 +7230,41 @@
 				425
 			]
 		},
+		"ar/key-teachings-of-watchman-nee": {
+			"ground": "604e99b5d22ebb442f0402de8d10a890308f96af18f98a4ec4bae353023f1b83",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[66, 180, 534, 243]
+				],
+				"subtitle": [
+					[164, 311, 292, 350],
+					[292, 311, 366, 350],
+					[366, 311, 436, 350]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				347
+			]
+		},
 		"ar/life-and-diary-of-david-brainerd": {
 			"ground": "266c8be307fe1729099e597b5df30bfa8ef7b2c51ef5166f45d760e225a74e6f",
 			"style": "enlightenment",
@@ -23279,6 +23314,39 @@
 				430
 			]
 		},
+		"hi/key-teachings-of-watchman-nee": {
+			"ground": "37acd24a02dc9a68d4171e0baa2e70b964510632bf8d02be7143b0914e992ab9",
+			"style": "originals",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[48, 181, 552, 244]
+				],
+				"subtitle": [
+					[66, 322, 534, 344]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				350
+			]
+		},
 		"hi/life-and-diary-of-david-brainerd": {
 			"ground": "6df883eab749683a55119715b5af55ec2f763e67e5808caed72049141fbb0e2b",
 			"style": "enlightenment",
@@ -30793,6 +30861,40 @@
 				409
 			]
 		},
+		"ko/key-teachings-of-watchman-nee": {
+			"ground": "5f14caf1b8d698101919324d06d9fa7f631f793f190aecc3ec5dea4daf46852a",
+			"style": "originals",
+			"volume": null,
+			"script": "korean",
+			"fonts": "3c1bd146cf130c15b0205397470dbc2cf8a9ee8cac7c34babcef5911500e1f45",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[170, 176, 430, 239],
+					[170, 246, 430, 309]
+				],
+				"subtitle": [
+					[61, 378, 539, 406]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				409
+			]
+		},
 		"ko/life-experience-gospel-labours": {
 			"ground": "d32a3d1f5dd30bd27dfbb54b28a15c4f5bbfd5d8a368d80111849c08cc3e1133",
 			"style": "enlightenment",
@@ -34134,6 +34236,41 @@
 				"title": [
 					[80, 169, 520, 232],
 					[74, 225, 526, 288]
+				],
+				"subtitle": [
+					[138, 348, 462, 376],
+					[95, 376, 505, 404]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				404
+			]
+		},
+		"lg/key-teachings-of-watchman-nee": {
+			"ground": "9f1367c3e05fe79ed5921b7257ea8b2250e98e8bb1f76566739c21d007afce93",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[80, 169, 520, 232],
+					[76, 225, 524, 288]
 				],
 				"subtitle": [
 					[138, 348, 462, 376],
@@ -43762,6 +43899,40 @@
 				377
 			]
 		},
+		"ru/key-teachings-of-watchman-nee": {
+			"ground": "4f22e51c1804410574315b37ee67376868533522ec14229294fb31b02ca71162",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[70, 169, 530, 232],
+					[146, 225, 454, 288]
+				],
+				"subtitle": [
+					[86, 349, 514, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
+		},
 		"ru/lamentations": {
 			"ground": "36d4eaee6fa2f8ab5448de9020c6807a26e09af2644320f0d0c252491f86e968",
 			"style": "devotional",
@@ -52781,6 +52952,40 @@
 				377
 			]
 		},
+		"uk/key-teachings-of-watchman-nee": {
+			"ground": "19f26008682f6ba04a08e22b1db0ccf3a37bc00f305d3f38c2968159c4ce3e8a",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[95, 169, 505, 232],
+					[155, 225, 445, 288]
+				],
+				"subtitle": [
+					[65, 349, 535, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
+		},
 		"uk/life-and-diary-of-david-brainerd": {
 			"ground": "8c2cf0058400b377f13269dbb6da21ac7c7a1027286329fb21a63df4f86fd446",
 			"style": "enlightenment",
@@ -58699,6 +58904,39 @@
 				],
 				"subtitle": [
 					[133, 303, 467, 331]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				335
+			]
+		},
+		"zh/key-teachings-of-watchman-nee": {
+			"ground": "e36b3e45889efb6e2ab8919e0e7d691f4143cd2fda2db0bbd4af1ca80e39434e",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "b35cd70016e80cacb12e2cf0a956c5008a4d7396041a024dfe5f8d0e9e352f4e",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[108, 175, 492, 234]
+				],
+				"subtitle": [
+					[89, 303, 511, 331]
 				],
 				"mark": [
 					[232, 664, 368, 746]
