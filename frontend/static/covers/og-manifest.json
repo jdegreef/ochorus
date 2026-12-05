@@ -52510,6 +52510,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"uk/selected-sermons-whitefield": {
+			"ground": "019240ba707b88c6de1e93724c52b06ec2fde752c3f4aedc58e9d446df7431be",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[136, 103, 464, 132]
+				],
+				"title": [
+					[68, 246, 532, 316],
+					[180, 317, 420, 387],
+					[166, 388, 434, 458]
+				],
+				"subtitle": [
+					[148, 523, 452, 551]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				246,
+				551
+			]
+		},
 		"uk/soar-like-the-eagle-3": {
 			"ground": "0ab932386d18844969e8187c47f2f98e26238d8ae161fb4a36499e8beeb1fdd7",
 			"style": "devotional",
