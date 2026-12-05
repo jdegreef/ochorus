@@ -1988,6 +1988,36 @@
   "series": [
    "they-were-young"
   ],
+  "language": "sw",
+  "title": "Walikuwa Vijana",
+  "description": "Hadithi za kweli kwa wasomaji wa miaka 13 hadi 17 kuhusu watu ambao imani yao ilianza, au ilijaribiwa, kabla hawajakua — zimesimuliwa kwa ukamilifu, kwa maneno yao wenyewe pale tulipo nayo, pamoja na maswali ya kutafakari.",
+  "verse_text": "Usimwache mtu yeyote akudharau kwa sababu wewe ni kijana",
+  "verse_ref": "1 Timotheo 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "uk",
+  "title": "Вони були молоді",
+  "description": "Правдиві історії для читачів від 13 до 17 років про людей, чия віра почалася або була випробувана ще до того, як вони подорослішали, — розказані повністю, їхніми власними словами там, де вони збереглися, і з запитаннями для роздумів.",
+  "verse_text": "Нїхто ж нехай молодостю твоєю не гордує",
+  "verse_ref": "1 Тимотея 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
   "language": "zh",
   "title": "他们曾经年轻",
   "description": "写给十三到十七岁读者的真实故事，讲述那些在长大成人之前信仰就已开始或经受考验的人——完整地讲述，凡有他们自己的话之处就用他们自己的话，并附有供思考的问题。",
