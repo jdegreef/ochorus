@@ -44084,6 +44084,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/ministry-of-intercession": {
+			"ground": "fae8995105c197d92c11fcec607763bf358a2d159f3e75e5f2e68752259741f4",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/nahum": {
 			"ground": "1ef758e54775933ce03ec475256b2ef3452671eddd529a0fd6453bce3d07b3f4",
 			"style": "devotional",
@@ -44486,6 +44501,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ru/soar-like-the-eagle-3": {
+			"ground": "dadc095788b040d7d793cb5677dc03fe094e5b78c607535001f9d4c248036d25",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
+		},
 		"ru/song-of-songs": {
 			"ground": "daa138e77023200701cdfdd2dac6d7176f946f188553a64d0f0249ef75b51c0e",
 			"style": "devotional",
@@ -44646,6 +44676,37 @@
 			"middle": [
 				322,
 				475
+			]
+		},
+		"ru/the-masters-indwelling": {
+			"ground": "c3b8162e044433b50c42dd04f0ebdd3298399920758dc9f3e2da11cebc2a3bff",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[165, 103, 435, 132]
+				],
+				"title": [
+					[181, 285, 419, 373],
+					[56, 362, 544, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				291,
+				506
 			]
 		},
 		"ru/the-person-and-work-of-the-holy-spirit": {
