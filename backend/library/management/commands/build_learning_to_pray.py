@@ -1,7 +1,7 @@
 """Build a volume of the house series *Learning to Pray With* from its
 manuscript: Volume 1 is *Learning to Pray with George Müller*, Volume 2
 *Learning to Pray with Hudson Taylor*, Volume 3 *Learning to Pray with
-Andrew Murray*.
+Andrew Murray*, Volume 4 *Learning to Pray with Susanna Wesley*.
 
 A series for adults in which each volume follows one great man or woman of
 prayer through their whole life and lets them speak in their own words. Volume 1
@@ -42,9 +42,16 @@ God*, *The Ministry of Intercession*) and his life from J. du Plessis's *The
 Life of Andrew Murray of South Africa* (1919); details the sources do not
 record word for word are told with care.
 
+Volume 4 follows the same shape in five parts (named in its Introduction) and
+quotes Susanna Wesley from her letters as printed in Eliza Clarke's *Susanna
+Wesley* (1886) and from John Wesley's *Journal* (both in the library); family
+traditions (the apron, the 1702 separation, the Maxfield story) are told as
+such, and Clarke's misprinted date for the February 1725 letter is corrected.
+
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 1
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 2
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 3
+    DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 4
 """
 
 from __future__ import annotations
@@ -305,6 +312,82 @@ VOLUMES: dict[int, dict[str, object]] = {
                 {
                     "question": "Which Bible translation does it use?",
                     "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Murray quotes Scripture in his own words, his wording is kept.",
+                },
+            ],
+        },
+    },
+    4: {
+        "slug": "learning-to-pray-with-susanna-wesley",
+        "book": {
+            "publication_year": 2026,
+            "title": "Learning to Pray with Susanna Wesley",
+            "subtitle": "Twenty lessons from a life of prayer in a crowded house",
+            "cover_url": "/covers/art/learning-to-pray-with-susanna-wesley.jpg",
+            "cover_color": covers.ink_safe("#2e2a33"),  # Epworth rectory at dusk, one window lit
+            "description": (
+                "Learn to pray by walking with Susanna Wesley, the mother of John and Charles "
+                "Wesley, who found time for God in a crowded, poor and often troubled rectory. "
+                "Twenty chapters follow her life from her father's house in London to her "
+                "deathbed at the Foundery: the fire at Epworth, an hour with each child, the "
+                "kitchen meetings, her letters to her sons, years of sorrow and dryness, and a "
+                "new assurance at seventy. Each chapter ends with a practice, a prayer and "
+                "questions."
+            ),
+            "about_html": (
+                "<p>In a rectory in the Lincolnshire marshes, a mother of nineteen children "
+                "kept her hours of prayer in the middle of a crowded, poor and often unhappy "
+                "household. Susanna Wesley taught her children to pray before they could "
+                "kneel, gave each of them an evening alone with her every week, and filled her "
+                "kitchen with two hundred neighbors on Sunday nights. Her sons John and Charles "
+                "would help to change a nation, but she learned to pray long before they did, "
+                "and she was still learning at seventy. This book invites you to learn alongside "
+                "her. It is Volume 4 of Learning to Pray With, an Ochorus series in which each "
+                "book walks with one great man or woman of prayer.</p>"
+                "<p>Its twenty chapters move in five parts. A Daughter of Spital Yard follows her "
+                "girlhood in London, the rule she made for her time, her first years of marriage "
+                "and her children's first prayers. Through Fire and Prison follows a quarrel of "
+                "conscience, her husband's imprisonment, her letters to her eldest son and the "
+                "fire that destroyed the rectory. Praying for More follows a missionary story, "
+                "an evening with each child and the kitchen meetings. The Long Night follows her "
+                "sorrows over her daughters, her counsel to John, a season of dryness and her "
+                "husband's death. Light at Evening follows her last years in London, her new "
+                "assurance and her death.</p>"
+                "<p>Every chapter opens with a scene from Susanna's life, draws out three "
+                "lessons, brings them into the reader's own life, and ends with a practice for "
+                "the week, a written prayer and five questions for reflection or discussion. "
+                "Susanna speaks in her own words from her letters, and her life is told from "
+                "Eliza Clarke's 1886 biography and John Wesley's Journal. A timeline and a list "
+                "of sources are at the back. Scripture is quoted from the Open Word Bible (OWB), "
+                "Balanced edition, which is dedicated to the public domain.</p>"
+            ),
+            "qa": [
+                {
+                    "question": "What is Learning to Pray with Susanna Wesley about?",
+                    "answer": "How Susanna Wesley learned to pray, and how we can learn from her. Twenty chapters follow her life from her girlhood in London in the 1670s to her death at the Foundery in 1742 and draw lessons on a rule of life, teaching children to pray, praying through poverty and fire, praying for each person by name, opening the home, grief, spiritual dryness, letting go, assurance and finishing with praise.",
+                },
+                {
+                    "question": "What is the Learning to Pray With series?",
+                    "answer": "A series of books on prayer, each built around one great man or woman of prayer. Each book follows one life from beginning to end, lets the person speak in their own words, and turns what they learned into practices for today. This fourth volume walks with Susanna Wesley.",
+                },
+                {
+                    "question": "How is each chapter laid out?",
+                    "answer": "Each chapter opens with a scene from Susanna's life and its background, draws out three lessons under What Was Happening, brings them into the present in Then and Now, and ends with a practice for the week, a written prayer and five questions for reflection or discussion.",
+                },
+                {
+                    "question": "How should I read it?",
+                    "answer": "One chapter a week works best. Read the chapter early in the week, do the practice each day, and come back to the questions at the end of the week. Susanna's letters are free to read in Eliza Clarke's biography for anyone who wants to go further.",
+                },
+                {
+                    "question": "Can I read it with a small group?",
+                    "answer": "Yes. The five questions at the end of every chapter are written to start a conversation, and the weekly practices can be shared and reported on when the group meets.",
+                },
+                {
+                    "question": "Are the stories about Susanna Wesley true?",
+                    "answer": "Susanna speaks for herself from her letters, which her children kept, and the story of her life comes from Eliza Clarke's biography of 1886 and John Wesley's Journal. A few well-known family stories, such as her praying with her apron over her head, come only from later tradition, and the book says so plainly when it tells them.",
+                },
+                {
+                    "question": "Which Bible translation does it use?",
+                    "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Susanna or her sons quote Scripture in their own words, their wording is kept.",
                 },
             ],
         },
