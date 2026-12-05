@@ -7159,6 +7159,41 @@
 				347
 			]
 		},
+		"ar/key-teachings-of-r-a-torrey": {
+			"ground": "9c0ff62895cc2db7460a7a067099e9d70c5a928ebf369ca27f90cf562b39b035",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[64, 180, 536, 243]
+				],
+				"subtitle": [
+					[164, 311, 292, 350],
+					[292, 311, 366, 350],
+					[366, 311, 436, 350]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				347
+			]
+		},
 		"ar/key-teachings-of-richard-baxter": {
 			"ground": "2753abc43c3eac6c58aa6f406937248576b1462e49ad8db5d5f13017127842c2",
 			"style": "originals",
@@ -8588,6 +8623,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"ar/they-were-young-1": {
+			"ground": "6f85275297d36b87ff87d5c63b1921f1df063af24d0a2c4779cbc519c6fe8ab3",
+			"style": "originals",
+			"volume": "1",
+			"script": "arabic",
+			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -18682,6 +18732,42 @@
 				460
 			]
 		},
+		"fr/key-teachings-of-george-whitefield": {
+			"ground": "c03b92524f679b1b2ea3eff2ca721ce4f5c7b3d6864afd2e52378e683e8f0632",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[61, 169, 539, 232],
+					[120, 225, 480, 288],
+					[165, 280, 435, 343]
+				],
+				"subtitle": [
+					[164, 404, 436, 432],
+					[176, 432, 424, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
 		"fr/key-teachings-of-jonathan-edwards": {
 			"ground": "57c9711770f53ed58b070623533ef97f3b72083bf7b4e405f19e0ee08e9a32c1",
 			"style": "originals",
@@ -18704,6 +18790,42 @@
 					[61, 169, 539, 232],
 					[91, 225, 509, 288],
 					[188, 280, 412, 343]
+				],
+				"subtitle": [
+					[164, 404, 436, 432],
+					[176, 432, 424, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
+		"fr/key-teachings-of-martyn-lloyd-jones": {
+			"ground": "837e7c72228b0f9d84fd627473223b5170e5b126440dd2e0d11919d8bbddbf4f",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[103, 102, 497, 131]
+				],
+				"title": [
+					[61, 169, 539, 232],
+					[117, 225, 483, 288],
+					[146, 280, 454, 343]
 				],
 				"subtitle": [
 					[164, 404, 436, 432],
@@ -20581,6 +20703,39 @@
 				492
 			]
 		},
+		"fr/table-talk": {
+			"ground": "47009b0e9a2e5213d01e6940662c8658bb1485116d4d0cfaedad1f7839e64925",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[157, 102, 443, 131]
+				],
+				"title": [
+					[67, 327, 533, 420]
+				],
+				"subtitle": [
+					[148, 471, 452, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				303,
+				492
+			]
+		},
 		"fr/talks-to-the-farmer": {
 			"ground": "3d5eef9c6799c4f00b44ded7ff13f9707736ee09604b2485d233d5918b4d2675",
 			"style": "revival",
@@ -21319,6 +21474,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fr/the-spiritual-exercises": {
+			"ground": "1bde22e8d0e48fd40234726acf4f7d944dd0a5b4027d5bb90e9969b165f782a9",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.15,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[131, 102, 469, 131]
+				],
+				"title": [
+					[125, 292, 475, 370],
+					[185, 356, 415, 434]
+				],
+				"subtitle": [
+					[154, 487, 446, 508],
+					[139, 508, 461, 529]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				266,
+				529
+			]
+		},
 		"fr/the-unselfishness-of-god": {
 			"ground": "0308e223ae5be6442659563f6c51304a45dda1457dab15671358fe879f3deb57",
 			"style": "devotional",
@@ -21406,6 +21596,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "linocut/navy",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fr/they-were-young-3": {
+			"ground": "2b450fa42998f5f15a76239b658f1d0132c358ee28f16ab159202894e132cfdb",
+			"style": "originals",
+			"volume": "3",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/indigo",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
@@ -23006,6 +23211,40 @@
 				350
 			]
 		},
+		"hi/key-teachings-of-r-a-torrey": {
+			"ground": "bf5f9592a95b84475d085184639abe3f13027c836850d2040200c67d3c6d55b6",
+			"style": "originals",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[154, 181, 446, 244],
+					[184, 261, 416, 324]
+				],
+				"subtitle": [
+					[71, 402, 529, 424]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				430
+			]
+		},
 		"hi/key-teachings-of-richard-baxter": {
 			"ground": "5fe1117c952d5d0d35fc81b85bfda32ac6e139e5f36f9aff9abd1a528494433b",
 			"style": "originals",
@@ -24375,6 +24614,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"hi/they-were-young-1": {
+			"ground": "181bea724928b4599b1330eb01e56f74b1d8d6f0ad724d1b7785c298a1354a40",
+			"style": "originals",
+			"volume": "1",
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -34939,6 +35193,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"lg/they-were-young-1": {
+			"ground": "d9d8e5a8e81857f3aa9ee731d93ec40bbafdcae64226c98f1dd5655e4c1e9dbd",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"lg/thoughts-for-the-quiet-hour": {
 			"ground": "cf8bb767741138c60082df6025c592ff61b3af04987494e4236d8e10424295a2",
 			"style": "revival",
@@ -40120,6 +40389,40 @@
 				492
 			]
 		},
+		"pt/table-talk": {
+			"ground": "30d16ad5d08dd900f65673b7882b6b49074b8c294354695efbb38c1ad5b12e0c",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[132, 102, 468, 131]
+				],
+				"title": [
+					[148, 289, 452, 382],
+					[197, 365, 403, 458]
+				],
+				"subtitle": [
+					[90, 509, 510, 530]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				265,
+				530
+			]
+		},
 		"pt/talks-to-the-farmer": {
 			"ground": "ea913d3930b8d1d665f27cac6fd9fe3260015a46eb0b77f78ea522a4e8990685",
 			"style": "revival",
@@ -42001,6 +42304,40 @@
 				475
 			]
 		},
+		"ru/a-short-and-easy-method-of-prayer": {
+			"ground": "7dcffe23cfbae5d50ae5c7005098c0f5bae07d8fefb5bf7e7787f0cdb635cfbb",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[63, 266, 537, 348],
+					[88, 338, 512, 420]
+				],
+				"subtitle": [
+					[178, 496, 422, 524]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				524
+			]
+		},
 		"ru/absolute-surrender": {
 			"ground": "b4ce3f103746e634dd75847e02df9a894ab069df01d800ca4baaf9234272aec5",
 			"style": "devotional",
@@ -42063,6 +42400,36 @@
 				318,
 				477
 			]
+		},
+		"ru/all-of-grace": {
+			"ground": "5ac460bf41b74d6f8491683e10c710c103a10253b25512cfa2768db14e72bcd5",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ru/all-things-for-good": {
+			"ground": "8929b01a8915b01bc26bc9ad0f5abcb7e5bbee7ca2df12a0d94f35ca5417c7d1",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/amanda-smith-autobiography-children": {
 			"ground": "7e081e4d1b38b3ac26badb6420367dff3156ae711541151a2a0a16c2c783ea5e",
@@ -42250,6 +42617,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/confessions": {
+			"ground": "a216265ee089f848d179cd7d10f906667c75ef4e81e699c65a332e632d9b1118",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/daniel": {
 			"ground": "e50a8dc4ac11763267c9db89021cfd1529f39f6bd3f1981393547cae136290c6",
 			"style": "devotional",
@@ -42279,6 +42661,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"ru/divine-healing": {
+			"ground": "f5fb11689fdf692920ff05495a45c42636d5da2a899c3d0ec6ebbf3bd474528d",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/ecclesiastes": {
 			"ground": "dfd54225b196cdeb859f4c6fa4569840184d7bef5b7cffc3c92d1f0a4b72058d",
@@ -42684,6 +43081,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/how-to-bring-men-to-christ": {
+			"ground": "5908e566178736e4a172c2d4685f1f628f2a96c346c4ec0d47b4b07792c06301",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/how-to-succeed-in-the-christian-life": {
 			"ground": "6c814b54d4fa42b2c77d1cb3d8b9dfa62c9434177a613c6a1d42e15aa54af60d",
 			"style": "revival",
@@ -42894,6 +43306,108 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/key-teachings-of-a-b-simpson": {
+			"ground": "7039290ebbc6ad21248d01212e8f433f594327f87be4bc0b489d2290e8ed770b",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[70, 169, 530, 232],
+					[111, 225, 489, 288]
+				],
+				"subtitle": [
+					[86, 349, 514, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
+		},
+		"ru/key-teachings-of-gareth-evans": {
+			"ground": "6e3ec3af6d60bea0b88cef2669c3334503815a90897cb1aeee85c7ba8f12c0e9",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[70, 169, 530, 232],
+					[123, 225, 477, 288]
+				],
+				"subtitle": [
+					[86, 349, 514, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
+		},
+		"ru/key-teachings-of-richard-baxter": {
+			"ground": "72fda240821ee81043e8f8f878326e1ae038f6198ddfc0dd8a3a45f61c3c9783",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[147, 102, 453, 131]
+				],
+				"title": [
+					[70, 169, 530, 232],
+					[74, 225, 526, 288]
+				],
+				"subtitle": [
+					[86, 349, 514, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
+		},
 		"ru/lamentations": {
 			"ground": "36d4eaee6fa2f8ab5448de9020c6807a26e09af2644320f0d0c252491f86e968",
 			"style": "devotional",
@@ -42959,6 +43473,36 @@
 				],
 				"title": [
 					[93, 341, 507, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				346,
+				449
+			]
+		},
+		"ru/men-of-prayer-2": {
+			"ground": "2d6d83403de23355968c2d9d080800da41f20aab3d65677442258ce45c38151b",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[71, 341, 529, 417]
 				],
 				"mark": [
 					[232, 664, 368, 746]
@@ -43105,6 +43649,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/pilgrims-progress": {
+			"ground": "d9196fa50b0c67076948cc0634186fef416197cc00b9df0a02ef5fffa6c37f4a",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/pilgrims-progress-children": {
 			"ground": "e34ae309e7cc0178bbf097e2f7b22c5aad65334b3cf61f9cabc3d8e044efee15",
 			"style": "young",
@@ -43139,6 +43698,21 @@
 				505
 			]
 		},
+		"ru/power-through-prayer": {
+			"ground": "6214ca37a969e8a282a74f1173d268eb56220811a03010e9ba757d78a5df5c22",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/prayer-the-pulse-of-life": {
 			"ground": "9ac638dfed6189bc597a1c0bc097b204aa4130e4f9c571501c1b1319748559bc",
 			"style": "house",
@@ -43169,6 +43743,21 @@
 				311,
 				484
 			]
+		},
+		"ru/prevailing-prayer": {
+			"ground": "ff7026823fdde023d51834f41d9cfbf9e0fb9a41bbc38f631059edc73e00e73d",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/proverbs": {
 			"ground": "20ced68ee1bfa6218ead3d8c65b00098684561846e1502b1a502f35e1d435e61",
@@ -43231,6 +43820,21 @@
 				538
 			]
 		},
+		"ru/purpose-in-prayer": {
+			"ground": "fdbf8c4ad9ca3baf1fad294c9c98a2c098cb2baaf9b24e6b92ff8bb15287df1e",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/revelation": {
 			"ground": "6216e6bc745ffe20dc68175789ff081fe28986de42422c1115b6471ccfa3301a",
 			"style": "devotional",
@@ -43245,6 +43849,37 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"ru/rise-up-men-of-god-2": {
+			"ground": "9b5b2d6b6d41256247f0212ae4b8b002c7f40924ce0e3aab1be940c32f041843",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[124, 308, 476, 384],
+					[112, 374, 488, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
 		},
 		"ru/romans": {
 			"ground": "a7907081f1854514a1e5c69be189fe8782c0ba59c2be03be1dc840983ecec6cd",
@@ -43375,6 +44010,71 @@
 				505
 			]
 		},
+		"ru/the-god-of-all-comfort": {
+			"ground": "3d7c711cbcca3ad3889e3300fb21ee83289753d975460dc1bcb775cf5173ef03",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[107, 103, 493, 132]
+				],
+				"title": [
+					[134, 285, 466, 373],
+					[164, 362, 436, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				291,
+				506
+			]
+		},
+		"ru/the-imitation-of-christ": {
+			"ground": "e83ad6dd8d431dde9bf643225e8b5c0955317155b245c2be296246d8a5b958d7",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[139, 102, 461, 131]
+				],
+				"title": [
+					[90, 259, 510, 347],
+					[195, 337, 405, 425]
+				],
+				"subtitle": [
+					[50, 502, 550, 530]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				265,
+				530
+			]
+		},
 		"ru/the-inner-chamber": {
 			"ground": "099adb31c8e5b3c8a8947c7f7107140e13cbbeb93d6bbf654aaefdbd5f1173e5",
 			"style": "devotional",
@@ -43423,6 +44123,37 @@
 				475
 			]
 		},
+		"ru/the-person-and-work-of-the-holy-spirit": {
+			"ground": "1b746bda11f6b27d5e91b14bbf2e8feae48dd55e43298186bf088b36547edfb7",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[200, 103, 400, 132]
+				],
+				"title": [
+					[71, 327, 529, 403],
+					[117, 392, 483, 468]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				276,
+				520
+			]
+		},
 		"ru/the-practice-of-the-presence-of-god": {
 			"ground": "d4bd6026678fee5526bd4251909fe2c6a95aed97b25cb0d49fa604156bba7893",
 			"style": "press",
@@ -43458,6 +44189,37 @@
 				544
 			]
 		},
+		"ru/the-pursuit-of-god": {
+			"ground": "383fd70ec6c814e6c583a4bb1a295375bf80cc0fa712a626f4942edc507cf2d8",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[193, 102, 407, 131]
+				],
+				"title": [
+					[123, 222, 477, 319],
+					[221, 306, 379, 403]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				454
+			]
+		},
 		"ru/the-unselfishness-of-god": {
 			"ground": "ffcac0d345a06aeb63a3794b66457281686f401e046c3d62f926d5a20f88073d",
 			"style": "devotional",
@@ -43488,6 +44250,36 @@
 				276,
 				521
 			]
+		},
+		"ru/the-way-to-god": {
+			"ground": "e32485120e3505b1d47ebea0321a76ef0905f8ebf2b04bb05907908689430c62",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"ru/they-were-young-1": {
+			"ground": "9fa2193adb116a497aacd70a589fd1e19495ac5510eaa1355d8f73c60cc2e8c9",
+			"style": "originals",
+			"volume": "1",
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/titus": {
 			"ground": "20e302d121a3931ad6d19880ca79a2c24c95ca4ee75aeacc09f50be1dc54817b",
@@ -43551,6 +44343,21 @@
 				318,
 				477
 			]
+		},
+		"ru/waiting-on-god": {
+			"ground": "a68d748b93587b0ee6393037a32b2a59d409f6616c28892665a7e3115fd30da3",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/women-who-moved-heaven-2": {
 			"ground": "aa8efe18b8c15a80e2bdb85e828f4c4926f0154fe6ec942ab8d509ba6fabebba",
@@ -45952,6 +46759,41 @@
 				460
 			]
 		},
+		"sw/key-teachings-of-r-a-torrey": {
+			"ground": "71cad83d875c2435a853ec20e78d5e05d9bbda97b9b136322bf3feccb0156f2c",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[54, 169, 546, 232],
+					[114, 225, 486, 288]
+				],
+				"subtitle": [
+					[138, 348, 462, 376],
+					[128, 376, 472, 404]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				404
+			]
+		},
 		"sw/key-teachings-of-richard-baxter": {
 			"ground": "6ad0966d84a8b96afe6cb398cd7f7113303a7251da9fa4b471395c4fb4add1c3",
 			"style": "originals",
@@ -47853,6 +48695,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"sw/they-were-young-1": {
+			"ground": "a73bd4c0ee01b5d8aa5bdb887e7a2fd66345ff4d09056d1877df08517f50177c",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -51502,6 +52359,40 @@
 				377
 			]
 		},
+		"uk/key-teachings-of-r-a-torrey": {
+			"ground": "9e5e47e1ee00b8be034c9ce165b5af852cb8065edad37cd05b291aa27366bca1",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[95, 169, 505, 232],
+					[170, 225, 430, 288]
+				],
+				"subtitle": [
+					[65, 349, 535, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
+		},
 		"uk/key-teachings-of-richard-baxter": {
 			"ground": "30a2d018bdff1340faebd39a42e1cd662e85b6c5b37873a54f16e8929cef5769",
 			"style": "originals",
@@ -52238,6 +53129,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"uk/selected-sermons-whitefield": {
+			"ground": "019240ba707b88c6de1e93724c52b06ec2fde752c3f4aedc58e9d446df7431be",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[136, 103, 464, 132]
+				],
+				"title": [
+					[68, 246, 532, 316],
+					[180, 317, 420, 387],
+					[166, 388, 434, 458]
+				],
+				"subtitle": [
+					[148, 523, 452, 551]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				246,
+				551
+			]
+		},
 		"uk/soar-like-the-eagle-3": {
 			"ground": "0ab932386d18844969e8187c47f2f98e26238d8ae161fb4a36499e8beeb1fdd7",
 			"style": "devotional",
@@ -52866,6 +53792,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"uk/they-were-young-1": {
+			"ground": "d5aa5bcd59ee545a7115082c691a60163298d2a46e82aa0d23fef23455dd2faa",
+			"style": "originals",
+			"volume": "1",
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -56224,6 +57165,54 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/a-short-and-easy-method-of-prayer": {
+			"ground": "15eb75b29cdffc3a0c884a474518bc0fa7dd7ff802ffeb918deedd401f1be4e6",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d0af6d4bdd1359482048072fb2a1945f01320b68b72e8f438021ad7b5925b68b",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[99, 287, 501, 392]
+				],
+				"subtitle": [
+					[219, 477, 381, 505]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				508
+			]
+		},
+		"zh/absolute-surrender": {
+			"ground": "c4b644e78bb008a368b77e3fa69f48bc6200a35e8cf7b1160c60b8c946bae72f",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "5eccf220bc19ece6a21246275d66ca4472e339ab8aaa92941b4d487feefa9eae",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/acts-of-the-apostles": {
 			"ground": "8322a6735b5930d395ccf05afd0bc476c560b459c015d10171d9afff44602fa6",
 			"style": "devotional",
@@ -56250,6 +57239,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/all-things-for-good": {
+			"ground": "d94e0bb8ca335f619c64a660c85759588d68c1d8dae320b15d961aa98c19071b",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "7c35356510dc64def6a91f0ed807e99d4f9612a82ec8ef82812642fe5d82cec5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
@@ -56314,6 +57318,36 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/clothed-with-strength-and-dignity": {
+			"ground": "1074f9f4109f960b515cde88bce82206dd6875c791c0eeee2ef85c0496d9223b",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "2eaf67702ba5d0aa1c23da4ffe32135b0e5092d1895be66a108b3d56a32f3dd8",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[132, 348, 468, 407]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				346,
+				448
+			]
+		},
 		"zh/colossians": {
 			"ground": "c9396a3d595444a670447dc27ca711c8f9b966b0b202809fa1de37177c2358b8",
 			"style": "devotional",
@@ -56328,6 +57362,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/confessions": {
+			"ground": "299ed87191a467269d9f192ef1f11a87bb463c569bc6c0e98bbe939451cf1d4b",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "cfb7ae343a02e7fb6e17d3d694b2d5de7a35e0d285a2f453bd99b9c5af0604ed",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/daniel": {
 			"ground": "6e765dd442aef321f942e11aae2bf79704020dae652dc03a4a17ab0e8533e66d",
@@ -56358,6 +57407,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/divine-healing": {
+			"ground": "072508ffe1a5967090d21453ae1940960f403b571c072e3a37ab9e6ce4a8d293",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "1949e5d63c95835318f1537852c88a277f5d13124b30ee591e0e480d39dac668",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/ecclesiastes": {
 			"ground": "7a792e76162bda6996327f51440e45d6dfa39d55fe299410c4ad0a809ded3e72",
@@ -56668,6 +57732,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/he-holds-my-tomorrows": {
+			"ground": "fb124878125939624ec0a0d25d28eee4898e94b184bc20d9a268a5a3c1096b5e",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "ab871de9a37da605ea45e314450626f1cfc5d6d5e4553adb65c626fc5d817d01",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
+		},
 		"zh/hebrews": {
 			"ground": "4ce98bd4164b647a54d879eb99730fa7d551d9e9cc00e15f59220671aff18e8c",
 			"style": "devotional",
@@ -56698,6 +57777,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/how-to-bring-men-to-christ": {
+			"ground": "78b524b8e4e3d435669652839a4a29e8da76b9873c1c300034ca059f9e6f708d",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "7c08c39db58ba281113daad869fce082e8f389eb7a8573eab5ff9dd62caf3e04",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/how-to-succeed-in-the-christian-life": {
 			"ground": "5526826a4da43267cc013353b5874084012f84777d742a92c387482d2340abc7",
 			"style": "revival",
@@ -56712,6 +57806,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"zh/humility-2": {
+			"ground": "3c9019c1f4f1f51683e77c55fdf95ab79ac568a2567d55da710d147727c85bb6",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "b271acd8bd39355d4b85eedd49c57c135822ec42d0b95f73a0b9d2107f8f33eb",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[149, 102, 451, 131]
+				],
+				"title": [
+					[209, 307, 391, 426]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				306,
+				489
+			]
 		},
 		"zh/isaiah": {
 			"ground": "ea0d201c15b8c5ce9bcacb7b1ab2ca67f83611c918a4d46ac57ace97db2d3c99",
@@ -56878,6 +58002,106 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/key-teachings-of-a-b-simpson": {
+			"ground": "f2a57f636cf6f1e702ed1336f8ecd74a07b3f8d17414b1f02224364905670f1c",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "466dcee9baed469a2c69f98207dc396b6edab4c8f87a7bf697015815e5cc77d7",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[132, 175, 468, 234]
+				],
+				"subtitle": [
+					[100, 303, 500, 331]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				335
+			]
+		},
+		"zh/key-teachings-of-gareth-evans": {
+			"ground": "0a842c3bf108781d4214a0c0394681f92d6ed3ddffc7c769f85a3624a4047fb7",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "b2af336e71ba806be5c7a8b6ea7992f053f1391b6b31605b8d6112c92fbd61b2",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[221, 175, 379, 234],
+					[108, 240, 492, 299]
+				],
+				"subtitle": [
+					[133, 368, 467, 396]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				399
+			]
+		},
+		"zh/key-teachings-of-richard-baxter": {
+			"ground": "482597f3b1bead1634f46ffeea8577313611300c23ec21e5ecb321921314aa8d",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "a7518d2615bafc2d0843ad48918315244d3b5d1a061c80f987a1d702a945988e",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[147, 102, 453, 131]
+				],
+				"title": [
+					[84, 175, 516, 234]
+				],
+				"subtitle": [
+					[133, 303, 467, 331]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				335
+			]
+		},
 		"zh/lamentations": {
 			"ground": "1e8850530baee0df766004c363247b7ea9e453f19e9cb5cfad169345c2a8c688",
 			"style": "devotional",
@@ -56922,6 +58146,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/men-of-prayer-2": {
+			"ground": "7c059d03b843a2ce9c61287f7997e354cb2c4aae65f67068130eefe0db6ab621",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "5337ba96c61b9d725b744a86153110650d1d2aff3c8f30e99b0c57b58c4590e0",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[178, 341, 422, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				338,
+				457
+			]
 		},
 		"zh/men-who-moved-heaven": {
 			"ground": "7c3f4998ccc7c92aac7eade942f55df640dfa928113d2a52e1ecf0bb928082f4",
@@ -57136,6 +58390,36 @@
 				482
 			]
 		},
+		"zh/power-through-prayer": {
+			"ground": "1a5c2df788f4c826b8b75f1938b011c2524a5883aa4be2af2ed9a906b344b8a8",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "8746fb2d286650fa3e043f2c672fd7aedb2bf7146f7933ae0ca3394a5a8b7a7e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/prevailing-prayer": {
+			"ground": "f052c8fbfe08c7490a4272c2d322893288c160198d0d2f8b6e7702f889763328",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "da30c5b81b2029edd493f6c4ab89545c418b64e3bc49332ced1d4dc0eab6fe41",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/proverbs": {
 			"ground": "ee458f424560b7bffc2a53651c63ee95b15249a81dd25795bcc748ac6e98f0df",
 			"style": "devotional",
@@ -57166,6 +58450,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/purpose-in-prayer": {
+			"ground": "fa68b6f03b94d5a26b5068f4af32ed205f904d46b9d7750097eaae444dcd8e73",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "4ec079338167af60b5ca4854f4dcba5181221636badaa462f56a581ffcb4929e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/revelation": {
 			"ground": "21c521b26a11ffe19b67e608c8ea4ef50d8cac2d11456e751e50a3949156c833",
 			"style": "devotional",
@@ -57180,6 +58479,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/rise-up-men-of-god-2": {
+			"ground": "0a84efe141b5c87754af6eaf168b265c0ccdb58a962d06366b893a1ebc742055",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "1a59ed06fbab5a2de494f7c6b6cf297d1ac29bda8b854451be083541b90c6896",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[108, 348, 492, 407]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				346,
+				448
+			]
 		},
 		"zh/romans": {
 			"ground": "66082a7ebf0a347eda2718c9415bfe399665e3e8955106f4ef23f975a3c199d2",
@@ -57245,6 +58574,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/school-of-prayer": {
+			"ground": "2cafc01737d6508fb3e07ff0c7a428387746948ffa502d56255e719331755c4c",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "2101f0c3a07ac4a95fee443c99f14e8b4705e6c6872679114890b155c62dc93b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/song-of-songs": {
 			"ground": "8946323c55646194f44607dd0820feb42b55f56aece8c8cf84767a5614a26d54",
 			"style": "devotional",
@@ -57293,6 +58637,114 @@
 				482
 			]
 		},
+		"zh/the-god-of-all-comfort": {
+			"ground": "2d34cc9fb6a1e07d7b559add950eede25b1594e7c4e4a16a02fbda7f7e9a8ca1",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d2d8b9c4e82f56bc6ad7249726d7ac2fe1052534717c7ca4e852e2282b0e33e4",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[85, 327, 515, 407]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				326,
+				469
+			]
+		},
+		"zh/the-imitation-of-christ": {
+			"ground": "a3c40dfbb01adc5f589ce9c88f5930a5811156286c32eff41f3b8ca1c35ec741",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "721bd8efeeb4d62fe49ebc69e27bce90b11e5656e80de32b1595597d5a01941f",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[139, 102, 461, 131]
+				],
+				"title": [
+					[118, 280, 482, 399]
+				],
+				"subtitle": [
+					[200, 484, 400, 512]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				279,
+				516
+			]
+		},
+		"zh/the-inner-chamber": {
+			"ground": "47b71540733f6921ebf1deff9cf76f763dae207f7e6c968fbb195efee9dddf52",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "9bbb28308b83018192cdcfe493cd4d3e836e987dda70c81dc5b723a857dc1e36",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/the-person-and-work-of-the-holy-spirit": {
+			"ground": "da707a79333ed73b7c97f62ff18cecc28f21a57c5ed651b815a79d51a69a41e4",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "65b1ab07a5735183832d4517f6d359a501a3f0abd6a817fc6787ee8851d4d5aa",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[54, 356, 546, 437]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				300,
+				495
+			]
+		},
 		"zh/the-practice-of-the-presence-of-god": {
 			"ground": "491558390c3db0cd2f873f7b5302ec8117064409df664316fc07ae307348ba29",
 			"style": "press",
@@ -57326,6 +58778,36 @@
 				502
 			]
 		},
+		"zh/the-pursuit-of-god": {
+			"ground": "6edd379bd3b73ea9d8bf8b0ce7f490f4b326c0d21c81a1ab8f7f73d888cf2987",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "74448e7850d8dc6ef9d5cf16fa35ed0fbbb9472a228ce9a698cdfc927ced583f",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[193, 102, 407, 131]
+				],
+				"title": [
+					[176, 229, 424, 339]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				397
+			]
+		},
 		"zh/the-way-to-god": {
 			"ground": "eedeeadf5b821db2e3ed04c57b03eb3277945e2b47841e4a24a45a605dbb103a",
 			"style": "revival",
@@ -57338,6 +58820,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/they-were-young-1": {
+			"ground": "58f313dafe8194b8a306216ca9837742617a697aa45b17923b515cdbf44c90e5",
+			"style": "originals",
+			"volume": "1",
+			"script": "chinese",
+			"fonts": "710de0d7c460994e12e22006987b3456caa2a5c1c46d752299ccb8f707beecc6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -57355,6 +58852,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/true-vine": {
+			"ground": "a77e6062a16eceeba8e26c78b889d3f71731422c755da760ac060077af3d198c",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d6eebd33a5775cfeee9c04bbb481d64093f16a99f69f793b7bf4dfc70ec9e39b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/waiting-on-god": {
+			"ground": "bd495c55b3de2a403f74cb8e3eae819ed6711f18fffb2e34d36a30336ce0a766",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "4aea7783b28e26d68ab993232a5a8d864138b2424a5a99925041baaf841f9385",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/women-who-moved-heaven-2": {
 			"ground": "f1c862ec92ad9d79ba8b1205f86794a3d23c5252097b15171b552de713e19a80",
