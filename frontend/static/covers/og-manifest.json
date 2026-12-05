@@ -58755,6 +58755,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/holy-in-christ": {
+			"ground": "2c7193c5d1eddfbe5beba4acdca74917d79a9683c15d21721f65b5e0ad9b8fa4",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "cde4a264798006145bf9953079d62e7cfc271df9af8476b539e89c7213bc4cfd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/hosea": {
 			"ground": "95e1ab681910aa5bc6e88c940e8b357484114a4eba1af7d68fd126478b8ddf4c",
 			"style": "devotional",
@@ -59721,6 +59736,54 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/stepping-stones-2": {
+			"ground": "5bba9747c993f9b41b707b7c51cb65eff2acb4459039e50abe56cec96c82fa50",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "b47946c5ed3cb299c59148b76f22e80085a282d8be55019f1986defb20a84f55",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
+		},
+		"zh/susanna-wesley-clarke": {
+			"ground": "b917b4fed680cc409f35b01c0209558718bc5a2a41188050174cdd9b4b6f3d5b",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "8ef3e5f7ba9da5c059e0d2db62861413e90c64836f677dd04a295852c9f59113",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[145, 102, 455, 131]
+				],
+				"title": [
+					[109, 328, 491, 406]
+				],
+				"subtitle": [
+					[186, 470, 414, 498]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				293,
+				502
+			]
+		},
 		"zh/talks-to-the-farmer-children": {
 			"ground": "c9d0be2740adf2647e1f8b4f4e29ac1df9a1c0090ed4ac389321febb995cf2f6",
 			"style": "young",
@@ -59753,6 +59816,21 @@
 				313,
 				482
 			]
+		},
+		"zh/the-fundamental-doctrines-of-the-christian-faith": {
+			"ground": "f81c8a0b9d6280f99770fb78f38b1f46d4ec97b7d6aa68d7f8840e6be3663a1f",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "05f18d50058df8b8ca87c0fe7f6d1111c9b72bb1a75a656d6866d6b2e02a93b6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/the-god-of-all-comfort": {
 			"ground": "2d34cc9fb6a1e07d7b559add950eede25b1594e7c4e4a16a02fbda7f7e9a8ca1",
