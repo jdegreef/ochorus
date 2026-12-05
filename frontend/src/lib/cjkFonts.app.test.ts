@@ -144,6 +144,21 @@ describe('ensureCjkFonts', () => {
 		expect(installed().ja).toHaveLength(JA_FILES);
 	});
 
+	it('saves the first file alone, so the folders exist before the parallel downloads', async () => {
+		let running = 0;
+		const overlap: number[] = [];
+		p.saveFile.mockImplementation(async () => {
+			overlap.push(++running);
+			await new Promise((r) => setTimeout(r, 1));
+			running--;
+			return true;
+		});
+		await m.ensureCjkFonts('ja');
+		expect(overlap[0]).toBe(1);
+		expect(overlap[1]).toBe(1);
+		expect(Math.max(...overlap)).toBe(6);
+	});
+
 	it('ignores every other language', async () => {
 		await m.ensureCjkFonts('en');
 		await m.ensureCjkFonts('ar');

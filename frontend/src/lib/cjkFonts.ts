@@ -177,10 +177,16 @@ async function install(lang: CjkLang): Promise<void> {
 	const missing = all.filter((f) => !have.has(f.file));
 	const resting = Date.now() - (triedAt.get(lang) ?? -Infinity) < RETRY_MS;
 	if (missing.length && navigator.onLine && !resting) {
-		await inPool(missing, PARALLEL, async (f) => {
+		const save = async (f: CjkFontFile) => {
 			if (await offlineSaveFile(fontFile(f.file), `${APP_ASSET_ORIGIN}${SITE_DIR}${f.file}`))
 				have.add(f.file);
-		});
+		};
+		// The first file alone: it creates the folders the rest land in, and
+		// several downloads creating the same folder at once can fail on it (seen
+		// with Capacitor's web Filesystem: the first parallel batch lost a few).
+		const [first, ...rest] = missing;
+		await save(first);
+		await inPool(rest, PARALLEL, save);
 		recordInstalled(
 			lang,
 			all.filter((f) => have.has(f.file)).map((f) => f.file)
