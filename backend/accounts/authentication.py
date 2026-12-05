@@ -277,7 +277,17 @@ class SupabaseJWTAuthentication(authentication.BaseAuthentication):
                 "last_seen_at": now,
             },
         )
-        if not created:
+        if created:
+            # A first sign-in: the welcome goes now, off the request (see
+            # send_welcome_soon). Guarded so email can never fail sign-in; the
+            # cron's welcome step is the fallback.
+            try:
+                from emails.lifecycle import send_welcome_soon
+
+                send_welcome_soon(profile)
+            except Exception:
+                logger.exception("could not queue the welcome email")
+        else:
             self._touch_profile(profile, providers, now)
         return user
 
