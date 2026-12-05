@@ -1,0 +1,25 @@
+{
+ "why": "Transcription slips in the English The Golden Key of Prayer found while translating it to Chinese (job #10571): two words of George Herbert's \"The Bag\" split by a stray space (\"ha ve\" twice, \"Belie ve\"), a quoted \"if\" left without its closing mark, and the mother's nested quotation closed with a double mark only.",
+ "replacements": [
+  [
+   "If you ha ve anything",
+   "If you have anything"
+  ],
+  [
+   "(I ha ve no bag",
+   "(I have no bag"
+  ],
+  [
+   "(Belie ve me)",
+   "(Believe me)"
+  ],
+  [
+   "pray without an \"if when",
+   "pray without an \"if\" when"
+  ],
+  [
+   "my husband to the Truth.\"",
+   "my husband to the Truth.'\""
+  ]
+ ]
+}

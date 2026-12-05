@@ -1,0 +1,14 @@
+{
+ "kind": "bio",
+ "slug": "anselm-of-canterbury",
+ "language": "ja",
+ "job_issue": 10541,
+ "references": [
+  {
+   "reference": "Psalm 14:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "block_index": 22
+  }
+ ]
+}
