@@ -56189,6 +56189,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/absolute-surrender": {
+			"ground": "c4b644e78bb008a368b77e3fa69f48bc6200a35e8cf7b1160c60b8c946bae72f",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "5eccf220bc19ece6a21246275d66ca4472e339ab8aaa92941b4d487feefa9eae",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/acts-of-the-apostles": {
 			"ground": "8322a6735b5930d395ccf05afd0bc476c560b459c015d10171d9afff44602fa6",
 			"style": "devotional",
@@ -56323,6 +56338,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/divine-healing": {
+			"ground": "072508ffe1a5967090d21453ae1940960f403b571c072e3a37ab9e6ce4a8d293",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "1949e5d63c95835318f1537852c88a277f5d13124b30ee591e0e480d39dac668",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/ecclesiastes": {
 			"ground": "7a792e76162bda6996327f51440e45d6dfa39d55fe299410c4ad0a809ded3e72",
@@ -57380,6 +57410,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/true-vine": {
+			"ground": "a77e6062a16eceeba8e26c78b889d3f71731422c755da760ac060077af3d198c",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d6eebd33a5775cfeee9c04bbb481d64093f16a99f69f793b7bf4dfc70ec9e39b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/waiting-on-god": {
+			"ground": "bd495c55b3de2a403f74cb8e3eae819ed6711f18fffb2e34d36a30336ce0a766",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "4aea7783b28e26d68ab993232a5a8d864138b2424a5a99925041baaf841f9385",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/women-who-moved-heaven-2": {
 			"ground": "f1c862ec92ad9d79ba8b1205f86794a3d23c5252097b15171b552de713e19a80",
