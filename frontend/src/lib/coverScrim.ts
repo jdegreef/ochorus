@@ -77,7 +77,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'in-darkest-england-and-the-way-out': 0.20,
 	'indwelling-sin-in-believers': 0.70,
 	'institutes-of-the-christian-religion': 0.85,
-	'interior-castle': 0.30,
+	'interior-castle': 0.35,
 	'introduction-to-the-devout-life': 0.55,
 	'jesus-himself-2': 0.55,
 	'john-hyde-a-life': 0.80,
