@@ -32641,6 +32641,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/thoughts-for-the-quiet-hour": {
+			"ground": "4014f122891567e356eefb84fb09b641c7c4c82b5900ddaa6f77781abceeb783",
+			"style": "revival",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a00bebabdf278af3504e191811f424f96b456c6ff04decee37767834b7d1a7a5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ko/true-vine": {
 			"ground": "6570f17f91b2bd5dbdd127cddf45ded1e5e91e117195e0febe13638912069e60",
 			"style": "devotional",
@@ -39201,6 +39216,39 @@
 				480
 			]
 		},
+		"pt/interior-castle": {
+			"ground": "b96365a1b05f18ed89b907716f6c82bb6f353225b0aede17d66121e57f9d414a",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[159, 102, 441, 131]
+				],
+				"title": [
+					[58, 197, 542, 290]
+				],
+				"subtitle": [
+					[206, 341, 394, 362]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				362
+			]
+		},
 		"pt/isaiah": {
 			"ground": "c8dcaa27aeae4acb9cd76cf8efde27bfbec9503cdc995c6fa172346601b1ebf6",
 			"style": "devotional",
@@ -39507,6 +39555,41 @@
 					[84, 169, 516, 232],
 					[137, 225, 463, 288],
 					[131, 280, 469, 343]
+				],
+				"subtitle": [
+					[52, 404, 548, 432]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				432
+			]
+		},
+		"pt/key-teachings-of-jonathan-edwards": {
+			"ground": "215d1060f6c8387d42ac79e2dfc30404c288004db49efd5db0542de4c39cad48",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[117, 102, 483, 131]
+				],
+				"title": [
+					[84, 169, 516, 232],
+					[137, 225, 463, 288],
+					[63, 280, 537, 343]
 				],
 				"subtitle": [
 					[52, 404, 548, 432]
@@ -40303,6 +40386,21 @@
 			"medallion": null,
 			"layout": "teenposter/oxblood",
 			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pt/plain-account-christian-perfection": {
+			"ground": "bb7b2037818b85dd4bcc0e6b49b65b6dc5caef0735690278c61eb651f5a7d1bf",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/mauve",
+			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
 		},
@@ -52155,6 +52253,21 @@
 				272,
 				525
 			]
+		},
+		"uk/abide-in-christ": {
+			"ground": "471de95f2f37724cf66f94efc6351b07488f2dff513551d0de5dcf04b03add43",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
 		},
 		"uk/absolute-surrender": {
 			"ground": "ed28b6a1466f8f73de4f9b4bf8096233d8e86f85a49d62b63dade38814fac3c5",
