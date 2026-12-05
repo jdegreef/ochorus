@@ -7159,6 +7159,41 @@
 				347
 			]
 		},
+		"ar/key-teachings-of-r-a-torrey": {
+			"ground": "9c0ff62895cc2db7460a7a067099e9d70c5a928ebf369ca27f90cf562b39b035",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[64, 180, 536, 243]
+				],
+				"subtitle": [
+					[164, 311, 292, 350],
+					[292, 311, 366, 350],
+					[366, 311, 436, 350]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				347
+			]
+		},
 		"ar/key-teachings-of-richard-baxter": {
 			"ground": "2753abc43c3eac6c58aa6f406937248576b1462e49ad8db5d5f13017127842c2",
 			"style": "originals",
@@ -8588,6 +8623,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"ar/they-were-young-1": {
+			"ground": "6f85275297d36b87ff87d5c63b1921f1df063af24d0a2c4779cbc519c6fe8ab3",
+			"style": "originals",
+			"volume": "1",
+			"script": "arabic",
+			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -23006,6 +23056,40 @@
 				350
 			]
 		},
+		"hi/key-teachings-of-r-a-torrey": {
+			"ground": "bf5f9592a95b84475d085184639abe3f13027c836850d2040200c67d3c6d55b6",
+			"style": "originals",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[154, 181, 446, 244],
+					[184, 261, 416, 324]
+				],
+				"subtitle": [
+					[71, 402, 529, 424]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				430
+			]
+		},
 		"hi/key-teachings-of-richard-baxter": {
 			"ground": "5fe1117c952d5d0d35fc81b85bfda32ac6e139e5f36f9aff9abd1a528494433b",
 			"style": "originals",
@@ -24375,6 +24459,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"hi/they-were-young-1": {
+			"ground": "181bea724928b4599b1330eb01e56f74b1d8d6f0ad724d1b7785c298a1354a40",
+			"style": "originals",
+			"volume": "1",
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -34904,6 +35003,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"lg/they-were-young-1": {
+			"ground": "d9d8e5a8e81857f3aa9ee731d93ec40bbafdcae64226c98f1dd5655e4c1e9dbd",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"lg/thoughts-for-the-quiet-hour": {
 			"ground": "cf8bb767741138c60082df6025c592ff61b3af04987494e4236d8e10424295a2",
 			"style": "revival",
@@ -40085,6 +40199,40 @@
 				492
 			]
 		},
+		"pt/table-talk": {
+			"ground": "30d16ad5d08dd900f65673b7882b6b49074b8c294354695efbb38c1ad5b12e0c",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[132, 102, 468, 131]
+				],
+				"title": [
+					[148, 289, 452, 382],
+					[197, 365, 403, 458]
+				],
+				"subtitle": [
+					[90, 509, 510, 530]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				265,
+				530
+			]
+		},
 		"pt/talks-to-the-farmer": {
 			"ground": "ea913d3930b8d1d665f27cac6fd9fe3260015a46eb0b77f78ea522a4e8990685",
 			"style": "revival",
@@ -41966,6 +42114,40 @@
 				475
 			]
 		},
+		"ru/a-short-and-easy-method-of-prayer": {
+			"ground": "7dcffe23cfbae5d50ae5c7005098c0f5bae07d8fefb5bf7e7787f0cdb635cfbb",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[63, 266, 537, 348],
+					[88, 338, 512, 420]
+				],
+				"subtitle": [
+					[178, 496, 422, 524]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				524
+			]
+		},
 		"ru/absolute-surrender": {
 			"ground": "b4ce3f103746e634dd75847e02df9a894ab069df01d800ca4baaf9234272aec5",
 			"style": "devotional",
@@ -42709,6 +42891,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/how-to-bring-men-to-christ": {
+			"ground": "5908e566178736e4a172c2d4685f1f628f2a96c346c4ec0d47b4b07792c06301",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/how-to-succeed-in-the-christian-life": {
 			"ground": "6c814b54d4fa42b2c77d1cb3d8b9dfa62c9434177a613c6a1d42e15aa54af60d",
 			"style": "revival",
@@ -42918,6 +43115,108 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"ru/key-teachings-of-a-b-simpson": {
+			"ground": "7039290ebbc6ad21248d01212e8f433f594327f87be4bc0b489d2290e8ed770b",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[70, 169, 530, 232],
+					[111, 225, 489, 288]
+				],
+				"subtitle": [
+					[86, 349, 514, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
+		},
+		"ru/key-teachings-of-gareth-evans": {
+			"ground": "6e3ec3af6d60bea0b88cef2669c3334503815a90897cb1aeee85c7ba8f12c0e9",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[70, 169, 530, 232],
+					[123, 225, 477, 288]
+				],
+				"subtitle": [
+					[86, 349, 514, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
+		},
+		"ru/key-teachings-of-richard-baxter": {
+			"ground": "72fda240821ee81043e8f8f878326e1ae038f6198ddfc0dd8a3a45f61c3c9783",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[147, 102, 453, 131]
+				],
+				"title": [
+					[70, 169, 530, 232],
+					[74, 225, 526, 288]
+				],
+				"subtitle": [
+					[86, 349, 514, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
 		},
 		"ru/lamentations": {
 			"ground": "36d4eaee6fa2f8ab5448de9020c6807a26e09af2644320f0d0c252491f86e968",
@@ -56630,6 +56929,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/a-short-and-easy-method-of-prayer": {
+			"ground": "15eb75b29cdffc3a0c884a474518bc0fa7dd7ff802ffeb918deedd401f1be4e6",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d0af6d4bdd1359482048072fb2a1945f01320b68b72e8f438021ad7b5925b68b",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[99, 287, 501, 392]
+				],
+				"subtitle": [
+					[219, 477, 381, 505]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				508
+			]
+		},
 		"zh/absolute-surrender": {
 			"ground": "c4b644e78bb008a368b77e3fa69f48bc6200a35e8cf7b1160c60b8c946bae72f",
 			"style": "devotional",
@@ -57209,6 +57541,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/how-to-bring-men-to-christ": {
+			"ground": "78b524b8e4e3d435669652839a4a29e8da76b9873c1c300034ca059f9e6f708d",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "7c08c39db58ba281113daad869fce082e8f389eb7a8573eab5ff9dd62caf3e04",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/how-to-succeed-in-the-christian-life": {
 			"ground": "5526826a4da43267cc013353b5874084012f84777d742a92c387482d2340abc7",
 			"style": "revival",
@@ -57418,6 +57765,106 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/key-teachings-of-a-b-simpson": {
+			"ground": "f2a57f636cf6f1e702ed1336f8ecd74a07b3f8d17414b1f02224364905670f1c",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "466dcee9baed469a2c69f98207dc396b6edab4c8f87a7bf697015815e5cc77d7",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[132, 175, 468, 234]
+				],
+				"subtitle": [
+					[100, 303, 500, 331]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				335
+			]
+		},
+		"zh/key-teachings-of-gareth-evans": {
+			"ground": "0a842c3bf108781d4214a0c0394681f92d6ed3ddffc7c769f85a3624a4047fb7",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "b2af336e71ba806be5c7a8b6ea7992f053f1391b6b31605b8d6112c92fbd61b2",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[221, 175, 379, 234],
+					[108, 240, 492, 299]
+				],
+				"subtitle": [
+					[133, 368, 467, 396]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				399
+			]
+		},
+		"zh/key-teachings-of-richard-baxter": {
+			"ground": "482597f3b1bead1634f46ffeea8577313611300c23ec21e5ecb321921314aa8d",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "a7518d2615bafc2d0843ad48918315244d3b5d1a061c80f987a1d702a945988e",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[147, 102, 453, 131]
+				],
+				"title": [
+					[84, 175, 516, 234]
+				],
+				"subtitle": [
+					[133, 303, 467, 331]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				335
+			]
 		},
 		"zh/lamentations": {
 			"ground": "1e8850530baee0df766004c363247b7ea9e453f19e9cb5cfad169345c2a8c688",
@@ -57797,6 +58244,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/rise-up-men-of-god-2": {
+			"ground": "0a84efe141b5c87754af6eaf168b265c0ccdb58a962d06366b893a1ebc742055",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "1a59ed06fbab5a2de494f7c6b6cf297d1ac29bda8b854451be083541b90c6896",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[108, 348, 492, 407]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				346,
+				448
+			]
+		},
 		"zh/romans": {
 			"ground": "66082a7ebf0a347eda2718c9415bfe399665e3e8955106f4ef23f975a3c199d2",
 			"style": "devotional",
@@ -58107,6 +58584,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/they-were-young-1": {
+			"ground": "58f313dafe8194b8a306216ca9837742617a697aa45b17923b515cdbf44c90e5",
+			"style": "originals",
+			"volume": "1",
+			"script": "chinese",
+			"fonts": "710de0d7c460994e12e22006987b3456caa2a5c1c46d752299ccb8f707beecc6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
