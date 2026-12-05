@@ -42029,6 +42029,21 @@
 				477
 			]
 		},
+		"ru/all-of-grace": {
+			"ground": "5ac460bf41b74d6f8491683e10c710c103a10253b25512cfa2768db14e72bcd5",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/amanda-smith-autobiography-children": {
 			"ground": "7e081e4d1b38b3ac26badb6420367dff3156ae711541151a2a0a16c2c783ea5e",
 			"style": "young",
@@ -43104,6 +43119,21 @@
 				505
 			]
 		},
+		"ru/power-through-prayer": {
+			"ground": "6214ca37a969e8a282a74f1173d268eb56220811a03010e9ba757d78a5df5c22",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/prayer-the-pulse-of-life": {
 			"ground": "9ac638dfed6189bc597a1c0bc097b204aa4130e4f9c571501c1b1319748559bc",
 			"style": "house",
@@ -43195,6 +43225,21 @@
 				257,
 				538
 			]
+		},
+		"ru/purpose-in-prayer": {
+			"ground": "fdbf8c4ad9ca3baf1fad294c9c98a2c098cb2baaf9b24e6b92ff8bb15287df1e",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/revelation": {
 			"ground": "6216e6bc745ffe20dc68175789ff081fe28986de42422c1115b6471ccfa3301a",
@@ -43423,6 +43468,37 @@
 				544
 			]
 		},
+		"ru/the-pursuit-of-god": {
+			"ground": "383fd70ec6c814e6c583a4bb1a295375bf80cc0fa712a626f4942edc507cf2d8",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[193, 102, 407, 131]
+				],
+				"title": [
+					[123, 222, 477, 319],
+					[221, 306, 379, 403]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				454
+			]
+		},
 		"ru/the-unselfishness-of-god": {
 			"ground": "ffcac0d345a06aeb63a3794b66457281686f401e046c3d62f926d5a20f88073d",
 			"style": "devotional",
@@ -43453,6 +43529,21 @@
 				276,
 				521
 			]
+		},
+		"ru/the-way-to-god": {
+			"ground": "e32485120e3505b1d47ebea0321a76ef0905f8ebf2b04bb05907908689430c62",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/titus": {
 			"ground": "20e302d121a3931ad6d19880ca79a2c24c95ca4ee75aeacc09f50be1dc54817b",
