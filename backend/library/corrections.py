@@ -1493,6 +1493,7 @@ _HOLY_IN_CHRIST_PSALM_99: list[str] = [
 # ch33's printer's colophon, per edition (`back_matter` seams).
 _HOLY_IN_CHRIST_COLOPHON: list[tuple[str, str]] = [
     ("own seal.’</p>", "<p>THE END.</p>"),
+    ("собственную печать».</p>", "<p>КОНЕЦ.</p>"),
     ("propio sello.»</p>", "<p>FIN.</p>"),
     ("sceau. »</p>", "<p>FIN.</p>"),
     ("próprio selo.’</p>", "<p>FIM.</p>"),
