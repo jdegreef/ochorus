@@ -12,7 +12,8 @@ latency to authentication and a failed send simply retries next pass.
 
 The sequence:
 
-* ``welcome``          — immediately (first sweep after sign-up).
+* ``welcome``          — on the reader's first sign-in (:func:`send_welcome_soon`),
+  with the sweep as the fallback when that send didn't go out.
 * ``pick_plan``        — day 2+, only if the reader hasn't started a reading plan.
 * ``finish_first_book`` — day 3+, the reader opened a book but hasn't finished one.
 * ``classic``          — day 4+.
@@ -22,10 +23,13 @@ The sequence:
 
 from __future__ import annotations
 
+import logging
+import threading
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timedelta
 
+from django.db import connections, transaction
 from django.utils import timezone
 
 from accounts.models import UserProfile
@@ -41,6 +45,12 @@ from .models import (
 from .recipient import verified_email
 from .rendering import render_step
 from .sending import deliver
+
+logger = logging.getLogger(__name__)
+
+#: How long the sign-in welcome waits before it reads the profile and sends —
+#: long enough for the site to have saved the new reader's language.
+WELCOME_DELAY_SECONDS = 30
 
 WELCOME_STEP = "welcome"
 PLAN_STEP = "pick_plan"
@@ -91,7 +101,9 @@ class LifecycleStep:
 
 #: Ordered — the sweep sends the first unsent step whose predicate is true.
 STEPS: list[LifecycleStep] = [
-    LifecycleStep(WELCOME_STEP, lambda c: True),
+    # Not at once: the site saves a new reader's language a moment after the
+    # profile is created (see send_welcome_soon), so the sweep waits as long.
+    LifecycleStep(WELCOME_STEP, lambda c: c.age_days * 86400 >= WELCOME_DELAY_SECONDS),
     LifecycleStep(
         PLAN_STEP, lambda c: c.age_days >= _PLAN_AFTER_DAYS and not c.has_plan
     ),
@@ -221,8 +233,8 @@ def send_due(profile) -> EmailMessage | None:
 
 
 def send_welcome(profile) -> EmailMessage | None:
-    """Send the welcome step specifically, once. Retained as a focused entry
-    point (and for the sign-up path); the sweep reaches it via :func:`send_due`."""
+    """Send the welcome step specifically, once. The sign-in path's entry point
+    (:func:`send_welcome_soon`); the sweep reaches it via :func:`send_due`."""
     subscription, _ = EmailSubscription.objects.get_or_create(profile=profile)
     existing = EmailMessage.objects.filter(idempotency_key=welcome_key(profile)).first()
     if existing and existing.status == SendStatus.SENT:
@@ -242,3 +254,60 @@ def candidate_profiles(cutoff):
     grows large.
     """
     return UserProfile.objects.filter(created_at__gte=cutoff).order_by("created_at")
+
+
+def _send_welcome_by_id(profile_id) -> None:
+    """The background half of :func:`send_welcome_soon`. Never raises: a failure
+    is logged and the sweep's welcome step sends it on a later pass instead."""
+    try:
+        profile = UserProfile.objects.filter(pk=profile_id).first()
+        if profile is not None:
+            send_welcome(profile)
+    except Exception:
+        logger.exception("welcome email on sign-in failed for profile %s", profile_id)
+
+
+def _in_background(fn, *args, delay: float = 0) -> None:
+    """Run ``fn(*args)`` after ``delay`` seconds on a daemon thread that closes
+    its own DB connection.
+
+    The seam tests replace to run inline. Daemon, so a worker restart never
+    waits on a send — a send cut off that way is the sweep's to finish.
+    """
+
+    def run():
+        try:
+            fn(*args)
+        finally:
+            connections.close_all()
+
+    timer = threading.Timer(delay, run)
+    timer.name = "welcome-email"
+    timer.daemon = True
+    timer.start()
+
+
+def send_welcome_soon(profile) -> None:
+    """Send the welcome shortly after a new profile is committed, off the request.
+
+    Called by sign-in when it creates the profile. ``on_commit`` so the thread
+    (a different DB connection) can see the row; a thread so the Supabase
+    address lookup and the Resend call add no latency to sign-in and can never
+    fail it. ``deliver()``'s idempotency key keeps this and the sweep from both
+    sending.
+
+    It waits :data:`WELCOME_DELAY_SECONDS` and reads the profile afresh: a new
+    profile is created with the default ``locale`` ("en"), and the site saves
+    the reader's real language in a follow-up request a moment later
+    (``auth.svelte.ts`` pushes a fresh account's prefs), so sending at once
+    would greet a Spanish reader in English.
+    """
+    profile_id = profile.pk
+    # robust: inside an atomic block the callback runs at commit, outside the
+    # caller's try/except — a thread that can't start must not fail sign-in.
+    transaction.on_commit(
+        lambda: _in_background(
+            _send_welcome_by_id, profile_id, delay=WELCOME_DELAY_SECONDS
+        ),
+        robust=True,
+    )

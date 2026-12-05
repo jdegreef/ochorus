@@ -74,6 +74,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'learning-to-pray-with-andrew-murray': 0.110,
 	'learning-to-pray-with-george-muller': 0.110,
 	'learning-to-pray-with-hudson-taylor': 0.110,
+	'learning-to-pray-with-susanna-wesley': 0.110,
 	'life-and-diary-of-david-brainerd': 0.020,
 	'lord-teach-us-to-pray-2': 0.110,
 	'mary-slessor-a-life-children': 0.040,

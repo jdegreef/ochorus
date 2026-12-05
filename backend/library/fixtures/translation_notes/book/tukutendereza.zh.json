@@ -1,0 +1,79 @@
+{
+    "kind": "book",
+    "slug": "tukutendereza",
+    "language": "zh",
+    "job_issue": 10430,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "1 John 1:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Ephesians 5:18b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Galatians 3:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Ephesians 5:14b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Romans 1:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "James 5:16a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Philippians 1:21",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Matthew 5:44",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Revelation 12:11",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 Timothy 4:12a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Galatians 3:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "John 1:29b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 John 1:7b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "1 John 1:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        }
+    ]
+}

@@ -11,6 +11,12 @@ translation to the English shape: the same keys and paragraph count, the same
 
 Each block is a flat dict of strings; ``{name}`` is filled at render time.
 ``cta_path`` is a path on the reader site the button points to ("" = home).
+
+A block may instead be written as blocks — ``{"subject", "preheader",
+"blocks": [...]}`` in the designer's own format (emails/blocks.py) — for an
+email that needs more than paragraphs (a second heading, a divider). The
+designer then opens on exactly that layout. A language can keep the flat shape
+while the English is in blocks: it sends its own words until it is rolled out.
 """
 
 from __future__ import annotations
@@ -59,23 +65,45 @@ LIFECYCLE: dict[str, dict[str, dict[str, object]]] = {
     "welcome": {
         "en": {
             "subject": "Welcome to Ochorus",
-            "preheader": "A quiet library of Christian classics — free, forever.",
-            "heading": "Welcome to Ochorus",
-            "greeting": "Hello {name},",
-            "paragraphs": [
-                "Thank you for joining Ochorus — a free, ad-free library of "
-                "public-domain Christian classics, in your language.",
-                "Everything here is yours to read: the great works of prayer, "
-                "devotion, and the deeper life, from Andrew Murray to Thomas à "
-                "Kempis. Nothing to buy, nothing to unlock.",
-                "The best way to begin is simply to start reading. Pick a book "
-                "that draws you, or let a short reading plan carry you a few "
-                "minutes a day.",
+            "preheader": "A free library of Christian classics, in your language.",
+            "blocks": [
+                {"type": "heading", "text": "Welcome to Ochorus"},
+                {"type": "text", "text": "Hello {first_name},"},
+                {"type": "text", "text": "Thank you for joining Ochorus. We're so glad you're here."},
+                {
+                    "type": "text",
+                    "text": "Ochorus is a free online library of classic Christian books, "
+                    "sermons and biographies, in many languages. We are a ministry "
+                    "founded in 2021, based in Victoria, Canada and Kampala, Uganda, "
+                    "with one mission: *to put the great Christian classics in the "
+                    "hands of readers everywhere, at no cost.*",
+                },
+                {
+                    "type": "text",
+                    "text": "We find great Christian books in the public domain, edit them "
+                    "carefully for easy reading, and publish them here: **free to read, "
+                    "free to keep, with no ads and nothing to unlock.**",
+                },
+                {"type": "divider"},
+                {"type": "heading", "text": "What you'll find"},
+                {
+                    "type": "text",
+                    "text": "BOOKS: the great works of prayer, devotion and the deeper "
+                    "life, from Andrew Murray to Thomas à Kempis.\n\n"
+                    "SERMONS: timeless preaching from Charles Spurgeon and others.\n\n"
+                    "READING PLANS: a few minutes a day, one chapter at a time.\n\n"
+                    "BIOGRAPHIES: the lives of the men and women behind the books.",
+                },
+                {"type": "divider"},
+                {
+                    "type": "text",
+                    "text": "The best way to begin is simply to start reading. Pick a book "
+                    "that draws you, or let a short reading plan carry you a few "
+                    "minutes a day.",
+                },
+                {"type": "button", "label": "Start reading", "path": "welcome"},
+                {"type": "text", "text": "Grace and peace,\nThe Ochorus team"},
             ],
-            "cta_label": "Start reading",
-            "cta_path": "welcome",
-            "signoff": "Grace and peace,",
-            "signature": "The Ochorus team",
         },
         "es": {
             "subject": "Bienvenido a Ochorus",
