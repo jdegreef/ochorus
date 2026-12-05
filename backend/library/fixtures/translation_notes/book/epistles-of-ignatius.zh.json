@@ -1,0 +1,58 @@
+{
+ "kind": "book",
+ "slug": "epistles-of-ignatius",
+ "language": "zh",
+ "job_issue": 10474,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "James 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Psalm 33:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "1 Corinthians 1:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Matthew 3:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Matthew 19:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Matthew 10:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Matthew 12:33",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Corinthians 6:9-10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Proverbs 18:17",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 52:5",
+   "status": "self_rendered"
+  }
+ ],
+ "note": [
+  "Ignatius's scriptural allusions are worked into his own sentences, not cited. Where OWB's wording fits the allusion it is used (mined); where Ignatius's form departs from it (Proverbs 18:17 LXX 'the righteous man is a self-accuser', Isaiah 52:5 'woe unto him through whom My name is blasphemed', Matthew 12:33, 1 Corinthians 6:9-10) the line is rendered from Lightfoot's English (self_rendered)."
+ ]
+}
