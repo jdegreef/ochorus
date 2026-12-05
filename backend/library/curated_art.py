@@ -2858,6 +2858,16 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "085d5f173671da00a075c78033f1e7e5a20e9f8b137ac230a7cf16d69144147a",
         "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
+    # Learning to Pray with Susanna Wesley (Ochorus Original, 2026-12-03), Vol. 4
+    # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
+    # scripts/original_grounds/learning_to_pray_wesley.py.
+    "learning-to-pray-with-susanna-wesley": Original(
+        "84f07e55c86161516ba7501423e54648e88b711ae3b2daad811f078a5ddbdc34",
+        "The brick rectory at Epworth at dusk in the flat Lincolnshire country, its "
+        "kitchen windows lit along the ground floor, elms either side, a dyke in the "
+        "foreground holding the last of the sky and the evening star above: the "
+        "kitchen where the Sunday evening meetings gathered. No likeness.",
+    ),
     # Learning to Pray with Andrew Murray (Ochorus Original, 2026-12-03), Vol. 3
     # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
     # scripts/original_grounds/learning_to_pray_murray.py.

@@ -82,6 +82,13 @@ def _render_step(
         # A language with no words of its own gets the English — the edited
         # English when there is one, as it would get the original.
         edited = lifecycle_copy.live_email(step, copy_mod.DEFAULT_LOCALE)
+    if edited is None and blocks_mod.is_blocks(copy_mod.step_copy(step, lang)):
+        # The code's words are written as blocks: render them exactly as the
+        # designer shows them, through the same path as a published edit
+        # (step_copy fell back to English the same way).
+        edited = lifecycle_copy.original(step, lang) or lifecycle_copy.original(
+            step, copy_mod.DEFAULT_LOCALE
+        )
     if edited is not None:
         blocks = [
             {k: _fill(v, mapping) if k in blocks_mod.WORD_FIELDS else v for k, v in b.items()}

@@ -186,6 +186,10 @@ services:
     # rebuilt this service's own Docker image outside the deploy train. So
     # the job is SUSPENDED in the dashboard (a Blueprint cannot suspend a
     # service) and auto-deploy is off here, so it stops paying for builds.
+    # Once it has run with SENTRY_DSN set, Sentry's cron monitor
+    # `ochorus-lifecycle-email` expects a check-in every 15 minutes: mute that
+    # monitor in Sentry (Crons) whenever you suspend the job here, or every
+    # skipped tick is reported as missed; unmute it when you resume.
     #
     # TO TURN EMAIL ON: set this back to `checksPass`, Blueprint → Sync, then
     # Render → ochorus-lifecycle-email → Manual Deploy → "Deploy latest
@@ -270,6 +274,14 @@ services:
       # alert goes to settings' built-in default address only.
       - key: ADMIN_EMAILS
         sync: false
+      # Error monitoring for the cron: uncaught errors, plus the cron monitor's
+      # check-ins (send_email_cron: missed, failed and slow runs). The same DSN
+      # as the API; unset there, it is unset here and both are no-ops.
+      - key: SENTRY_DSN
+        fromService:
+          name: ochorus-api
+          type: web
+          envVarKey: SENTRY_DSN
       # The API's own public origin. The cron can't derive it (that comes from
       # the API service's RENDER_EXTERNAL_HOSTNAME), so set it to the API URL,
       # e.g. https://ochorus-api.onrender.com.

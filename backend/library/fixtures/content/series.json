@@ -1075,6 +1075,19 @@
   "series": [
    "portraits-of-courage"
   ],
+  "language": "ja",
+  "title": "勇気の肖像",
+  "description": "代価を計算したうえで、それでもキリストに従った男女の、本格的なキリスト教伝記です。一人ひとりの生涯をその教えと共に語り、聖書に照らして吟味し、感謝をもって、しかし聖人伝として美化することなく書いています。",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "portraits-of-courage"
+  ],
   "language": "ko",
   "title": "용기의 초상",
   "description": "대가를 계산하고도 그리스도를 따른 남녀들의 온전한 기독교 전기입니다. 각 생애를 그 가르침과 함께 들려주고, 성경에 비추어 가늠하며, 감사함으로 쓰되 성인전으로 미화하지 않았습니다.",
@@ -2025,6 +2038,21 @@
   "verse_ref": "1 Тимотея 4:12",
   "created_at": "2026-12-05T00:00:00Z",
   "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "vi",
+  "title": "Khi Họ Còn Trẻ",
+  "description": "Những câu chuyện có thật dành cho bạn đọc từ 13 đến 17 tuổi, về những người mà đức tin bắt đầu, hoặc bị thử thách, trước khi họ trưởng thành — được kể trọn vẹn, bằng chính lời của họ khi chúng tôi có, cùng những câu hỏi để suy nghĩ.",
+  "verse_text": "Đừng để ai xem thường con vì con còn trẻ",
+  "verse_ref": "1 Ti-mô-thê 4:12",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
  }
 },
 {
