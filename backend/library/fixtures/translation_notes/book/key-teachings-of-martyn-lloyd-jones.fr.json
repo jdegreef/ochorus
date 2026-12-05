@@ -1,0 +1,610 @@
+{
+ "kind": "book",
+ "slug": "key-teachings-of-martyn-lloyd-jones",
+ "language": "fr",
+ "job_issue": 10497,
+ "references": [
+  {
+   "reference": "1 Corinthians 2:2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 Thessalonians 5:21",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Philippians 3:7",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Jeremiah 17:9",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 7:21",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 7:18",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 13:5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Jeremiah 6:14",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 9:12",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Psalms 103:3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Ephesians 2:1",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Colossians 2:13",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Ephesians 2:2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Ephesians 2:3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 1:18",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Ephesians 2:4-5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 11:36",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 11:33",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 6:44",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Ephesians 1:4",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Ephesians 2:8-9",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Philippians 1:6",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 9:16",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Jonah 2:9",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Timothy 3:16",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 24:35",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "2 Peter 1:20-21",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Hebrews 4:12",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 1:18",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Psalms 119:105",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 5:1",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Job 25:4",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 3:24",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 3:26",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Ephesians 2:8",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 6:1-2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 5:2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 8:1",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Galatians 6:14",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 1:23-24",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 8:32",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 Peter 2:24",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 John 2:15",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 1:30",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 5:17",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 6:6",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 6:11",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 3:21-23",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 8:17",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 John 1:3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Colossians 3:3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 5:3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 5:20",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Isaiah 57:15",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 11:29",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 5:6",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 5:10",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 5:8",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 5:13",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 17:15",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Genesis 6:11",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 12:2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 5:14",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 5:16",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 3:2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 6:24",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 John 2:15-16",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 6:19-20",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 6:22",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 6:33",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Colossians 3:2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 6:21",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Psalms 42:5",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Philippians 4:4",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 Kings 19:5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Philippians 3:13-14",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 5:7",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Psalms 34:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 51:12",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 42:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 42:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Proverbs 4:23",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Lamentations 3:21-22",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Isaiah 26:3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Philippians 2:12-13",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 12:1",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Philippians 3:9",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 Peter 1:17",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Hebrews 12:6",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "James 1:25",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 Peter 1:8",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 8:9",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Acts 19:2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 8:16",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Ephesians 1:13",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 11:13",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Romans 5:5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Habakkuk 3:2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Acts 2:2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Isaiah 6:5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Zechariah 4:6",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Isaiah 64:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 85:6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Chronicles 7:14",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "2 Timothy 4:2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 1:21",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 24:32",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 2:4",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Acts 1:8",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Colossians 1:28",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Ephesians 4:3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Jude 1:3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 6:17",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Psalms 133:1",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 17:21",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Philippians 2:3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Psalms 43:5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 4:5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "2 Timothy 2:15",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  }
+ ]
+}
