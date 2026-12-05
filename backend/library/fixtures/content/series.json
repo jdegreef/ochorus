@@ -1803,6 +1803,19 @@
   "series": [
    "the-bible"
   ],
+  "language": "vi",
+  "title": "Kinh Thánh",
+  "description": "Các sách trong Kinh Thánh theo bản Open Word Bible, một bản dịch mới từ tiếng Hê-bơ-rơ và tiếng Hy Lạp được hiến tặng tự do vào phạm vi công cộng, theo thứ tự từ Sáng Thế Ký đến Khải Huyền. Mỗi sách có một lời giới thiệu về cấu trúc và ý nghĩa của sách, và một lời kết gợi ý nên đọc gì tiếp theo.",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
   "language": "zh",
   "title": "圣经",
   "description": "Open Word Bible 中的圣经书卷。这是一个从希伯来文和希腊文翻译、无偿贡献给公共领域的新译本，按照从创世记到启示录的次序排列。每一卷都有一篇介绍全书结构和意义的导言，以及一篇指引你接下来读什么的结语。",
@@ -1935,6 +1948,21 @@
   "verse_ref": "1 तीमुथियुस 4:12",
   "created_at": "2026-12-05T00:00:00Z",
   "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "ja",
+  "title": "彼らは若かった",
+  "description": "13歳から17歳の読者のための実話です。大人になる前に信仰が始まった人、あるいは信仰を試された人々の物語を、できるかぎり本人の言葉で、省かずに伝えます。考えるための問いも添えました。",
+  "verse_text": "あなたが若いからといって、だれにも軽く見られないようにしなさい",
+  "verse_ref": "第一テモテ4:12",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
  }
 },
 {

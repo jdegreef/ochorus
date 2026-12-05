@@ -478,6 +478,35 @@ LANGUAGES = {
         defaults={"deity_pronoun": 1},
         outer_guillemets=True,
     ),
+    # OWB's own Vietnamese notes (`i18n/vi.json` disputed_note, disputed_note_mark),
+    # with the book left to {book}. Quotation marks are “ ” as in English.
+    "vi": Language(
+        introduction="Lời Giới Thiệu",
+        conclusion="Lời Kết",
+        attribution=(
+            "Kinh Thánh trích từ Open Word Bible ({site}), tiếng Việt, cấp độ Cân bằng, "
+            "commit {commit}: được hiến tặng vào phạm vi công cộng theo CC0 1.0. "
+            "Lời giới thiệu và lời kết do Ochorus biên soạn."
+        ),
+        disputed_note=(
+            "Các bản chép tay sớm nhất của sách {book} không có {ref}. Phần lớn các bản "
+            "Kinh Thánh vẫn in đoạn này, như ở đây, tách riêng trong ngoặc vuông."
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "Các bản chép tay sớm nhất của sách Mác kết thúc ở 16:8. Hai đoạn kết theo "
+            "sau, một đoạn ngắn và đoạn dài hơn ở 16:9–20, được thêm vào về sau. Phần lớn "
+            "các bản Kinh Thánh vẫn in hai đoạn này, như ở đây, tách riêng trong ngoặc vuông."
+        )},
+        # "Cho nhạc trưởng.", "Thi thiên của Đa-vít.", "Lời cầu nguyện của
+        # Đa-vít.", "Bài ca đi lên.", "Của con cháu Cô-ra.", "Bài Mát-kin.": one
+        # sentence each.
+        psalm_title=re.compile(
+            r"(?:Cho nhạc trưởng|(?:Bài |Lời )?(?:[Tt]hi thiên|[Bb]ài ca|[Cc]ầu nguyện"
+            r"|[Mm]át-kin|[Mm]ích-tam|[Ss]i-ga-giôn)\b[^.!?\n]*"
+            r"|Của (?:con cháu Cô-ra|[A-ZĐ][^\s.,]*))\.[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+    ),
     # OWB's own Chinese notes (`i18n/zh.json` disputed_note, disputed_note_mark),
     # with the book left to {ref}. The deity pronoun stays at OWB's first
     # option, 他/你: OWB-zh sets some pronouns for God outside that setting, so
