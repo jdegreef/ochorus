@@ -1,0 +1,32 @@
+{
+ "kind": "sermon",
+ "slug": "breaking-up-the-fallow-ground",
+ "language": "ru",
+ "job_issue": 10619,
+ "references": [
+  {
+   "reference": "Hosea 10:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Luke 11:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 7:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "2 Thessalonians 2:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Revelation 2:5",
+   "status": "self_rendered"
+  }
+ ]
+}

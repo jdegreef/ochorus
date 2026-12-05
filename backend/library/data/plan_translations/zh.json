@@ -82,5 +82,68 @@
     "note": [
       "Shipping with the-way-to-god.zh, a-call-to-the-unconverted.zh and all-of-grace.zh (step 4 of the zh launch). The title opens with the zh edition's own title (通往神的路); 《全是恩典》 is the shipped zh title of all-of-grace. AI-written; for native review with the books."
     ]
+  },
+  "family-devotions-pilgrims-journey": {
+    "title": "家庭灵修：天路客的旅程",
+    "description": "给孩子们和陪他们一起读的大人预备的五分钟家庭灵修，大约三个半星期，每晚一章。每晚大声读一个短短的章节：先是班扬笔下的天路客走向天城的路，然后是司布真《给农夫的话（儿童版）》里农场的图画。每一章都以一段祷告和三个可以一起讨论的问题结束。",
+    "note": [
+      "Ships with pilgrims-progress-children.zh (《天路历程（儿童版）》) and talks-to-the-farmer-children.zh (《给农夫的话（儿童版）》), jobs #10447 and #10422, which complete this plan's sources in zh; without this prose seed_plans would publish an English-titled card in Chinese. The description quotes the shipped farm title exactly; 天路客 and 天城 are the words both Pilgrim's Progress zh editions use. Family devotions = 家庭灵修 (the zh UI's 灵修). AI-drafted; awaiting native review."
+    ]
+  },
+  "growing-in-wisdom-18-days": {
+    "title": "18天读《在智慧中成长》",
+    "description": "James DeGreef写给学生的指南，每天读一个短短的章节，共十八天。从发现你的人生目的，一直到建立对将来的异象，每一天都把实际的劝勉与一段经文、一段反思和一篇祷告结合在一起。",
+    "note": [
+      "Single-book plan backed by growing-in-wisdom.zh (《在智慧中成长》, job #10388), which ships with it; without this prose seed_plans would publish an English-titled card in Chinese and PlanTranslationCoverageTests would fail. The title follows 21天读约翰福音; James DeGreef is kept in Latin letters as in the edition's about_html; 反思 is the edition's word for each chapter's Reflection. AI-drafted; awaiting native review."
+    ]
+  },
+  "humility-12-days": {
+    "title": "12天读《谦卑》",
+    "description": "慕安德烈论一切美德之根的经典之作——十二天里每天读一个短章。",
+    "note": [
+      "Single-book plan backed by humility-2.zh (《谦卑》, job #10349), which ships with it in this PR (batch 2026-12-04). AI-drafted; awaiting native review."
+    ]
+  },
+  "the-inner-chamber-month": {
+    "title": "在内室的一个月",
+    "description": "养成每天祷告和读经的习惯：与慕安德烈一同度过三十六个清晨，每天一章。",
+    "note": [
+      "《内室》 is the zh title of the book itself (the-inner-chamber.zh, job #10351), which ships with it in this PR. AI-drafted."
+    ]
+  },
+  "school-of-prayer-31-days": {
+    "title": "祷告学校三十一天",
+    "description": "用一个月坐在唯一的老师脚前，与慕安德烈一同学习。每天打开耶稣亲口论祷告的一句话，从“主啊，请教我们怎样祷告”到最后一夜的应许，并以一段祷告结束。每天一课，约十分钟，一步步走向代求和祷告的生活。",
+    "note": [
+      "Job #10577, batch 2026-12-04. Backed by school-of-prayer.zh (《与基督同在祷告的学校》, job #10350) in this PR; quotes its OWB-zh Luke 11:1 wording “主啊，请教我们怎样祷告”. AI-drafted."
+    ]
+  },
+  "week-of-prayer-for-unity": {
+    "title": "基督徒合一祷告周",
+    "description": "与慕安德烈一同祷告八天，适用于每年1月18日至25日、世界各地基督徒为基督所求的合一而祷告的那一周，读《与基督同在祷告的学校》：他教导我们一同祷告的祷文、祷告与爱、同心祷告的能力、为工人祷告、在我们里面祷告的圣灵、基督我们的代求者和大祭司，以及代求的服事。每天约十分钟。",
+    "note": [
+      "Backed by school-of-prayer.zh (job #10350), which completes this plan's sources in zh in this PR (batch 2026-12-04). AI-drafted."
+    ]
+  },
+  "power-from-on-high": {
+    "title": "从上头来的能力：圣灵",
+    "description": "与托雷一同用四个星期认识被圣灵充满的生活：先读圣灵的洗和它为服事带来的能力，再更全面地研读住在每个信徒里面的圣灵的位格与工作。",
+    "note": [
+      "Batch 2026-12-04. Completes its zh sources with the-person-and-work-of-the-holy-spirit.zh (《圣灵的位格与工作》, job #10455, this PR); baptism-with-the-holy-spirit.zh (《圣灵的洗》) already ships. AI-drafted."
+    ]
+  },
+  "school-of-prayer": {
+    "title": "祷告的根基",
+    "description": "用四个星期，跟随三位向导打下祷告的根基：慕安德烈讲主自己如何教我们祷告，慕迪讲得胜的祷告，汉娜·布因扎讲祷告是基督徒生活每天的脉搏。",
+    "note": [
+      "Batch 2026-12-04. Sources in zh: school-of-prayer.zh (《与基督同在祷告的学校》, PR for job #10350), prevailing-prayer.zh (《得胜的祷告》, job #10418, this PR) and prayer-the-pulse-of-life.zh (《祷告——生命的脉搏》, PR #10682). Shipped ahead so the plan has prose whichever of those merges last. AI-drafted."
+    ]
+  },
+  "faith-in-the-fire": {
+    "title": "赐一切安慰的神：烈火中的信心",
+    "description": "写给那些难以祷告的日子。汉娜·怀特尔·史密斯讲赐一切安慰的神，加雷斯·埃文斯讲信靠那掌管我们明天的主——用五个星期，在生活不确定时走进安稳的平安。",
+    "note": [
+      "Job #10654, batch 2026-12-04. Backed by the-god-of-all-comfort.zh (《赐一切安慰的神》, job #10445) and he-holds-my-tomorrows.zh (《他掌管我的明天》, job #10362), both in this PR. AI-drafted."
+    ]
   }
 }

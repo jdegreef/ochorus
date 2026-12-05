@@ -10,7 +10,7 @@
 		isPlateCover,
 		relativeLuminance
 	} from '$lib/coverArt';
-	import { isLongTitle, titleFit } from '$lib/coverCardMarkup';
+	import { bylineEchoesTitle, isLongTitle, titleFit } from '$lib/coverCardMarkup';
 	import { coverSubtitle, coverTitle, editionOf, phrases } from '$lib/coverTitle';
 	import { editionKind } from '$lib/edition';
 	import { coverLayoutFor, inkDarkFor, typeTopFor } from '$lib/coverLayouts';
@@ -314,7 +314,8 @@
 			titleFit(edition.words),
 			isArt && typeTopFor(book.slug, layout) && 'type-top',
 			isArt && !layout && verticalTitleFor(book.slug, script) && 'vertical',
-			smallCapsFor(book.slug) && 'caps-small'
+			smallCapsFor(book.slug) && 'caps-small',
+			bylineEchoesTitle(book.cover_byline || book.author.name, edition.words) && 'byline-echo'
 		]}
 		{...blockDir}
 	>

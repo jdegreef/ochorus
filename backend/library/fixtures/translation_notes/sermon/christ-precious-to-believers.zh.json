@@ -1,0 +1,107 @@
+{
+    "kind": "sermon",
+    "slug": "christ-precious-to-believers",
+    "language": "zh",
+    "job_issue": 10635,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "1 Peter 2:7",
+            "status": "self_rendered",
+            "block_index": 0
+        },
+        {
+            "reference": "Numbers 23:23",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 1
+        },
+        {
+            "reference": "Matthew 10:37-38",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 8
+        },
+        {
+            "reference": "Hebrews 11:36",
+            "status": "self_rendered",
+            "block_index": 9
+        },
+        {
+            "reference": "Hebrews 12:4",
+            "status": "self_rendered",
+            "block_index": 9
+        },
+        {
+            "reference": "John 20:13",
+            "status": "self_rendered",
+            "block_index": 11
+        },
+        {
+            "reference": "Acts 26:29",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 15
+        },
+        {
+            "reference": "Job 2:4",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 15
+        },
+        {
+            "reference": "Luke 7:47",
+            "status": "self_rendered",
+            "block_index": 22
+        },
+        {
+            "reference": "Psalm 41:3",
+            "status": "self_rendered",
+            "block_index": 22
+        },
+        {
+            "reference": "Romans 8:28",
+            "status": "self_rendered",
+            "block_index": 22
+        },
+        {
+            "reference": "John 11:25",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 22
+        },
+        {
+            "reference": "Isaiah 46:4",
+            "status": "self_rendered",
+            "block_index": 22
+        },
+        {
+            "reference": "Psalm 23:4",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 22
+        },
+        {
+            "reference": "Psalm 119:9",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 25
+        },
+        {
+            "reference": "John 21:15-17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 25
+        },
+        {
+            "reference": "John 21:17",
+            "status": "self_rendered",
+            "block_index": 25
+        },
+        {
+            "reference": "1 John 4:19",
+            "status": "self_rendered",
+            "block_index": 25
+        }
+    ]
+}

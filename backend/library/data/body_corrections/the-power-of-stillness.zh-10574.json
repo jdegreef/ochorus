@@ -1,0 +1,29 @@
+{
+ "why": "Transcription slips in A. B. Simpson's sermon found while translating it to Chinese (job #10574): there for their, could of for could have, self-indication for self-vindication, gentile for gentle, and a lost full stop.",
+ "replacements": [
+  [
+   "hear nothing but there noise and din",
+   "hear nothing but their noise and din"
+  ],
+  [
+   "to hear His voice</p>",
+   "to hear His voice.</p>"
+  ],
+  [
+   "renew our strength , and learn",
+   "renew our strength, and learn"
+  ],
+  [
+   "controversy, and self-indication, and",
+   "controversy, and self-vindication, and"
+  ],
+  [
+   "whom He could of laid prostrate",
+   "whom He could have laid prostrate"
+  ],
+  [
+   "sound of gentile stillness",
+   "sound of gentle stillness"
+  ]
+ ]
+}

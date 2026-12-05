@@ -151,6 +151,26 @@ export function titleFit(title: string): 'fit-short' | 'fit-mid' | 'fit-roomy' |
 	return n <= 9 ? 'fit-short' : n <= 16 ? 'fit-mid' : n <= 24 ? 'fit-roomy' : null;
 }
 
+// The words alone, as `titleEcho.ts` compares them ("C. S. Lewis" is
+// "C.S. Lewis"). Copied, not imported: Node loads this file on its own for
+// the og twins, so it imports nothing.
+const words = (s: string) =>
+	s
+		.normalize('NFKD')
+		.replace(/\p{M}/gu, '')
+		.toLowerCase()
+		.replace(/[^\p{L}\p{N}]/gu, '');
+
+/**
+ * Whether the byline only repeats the title: a Straight Talk life names its
+ * subject across the top (« C. S. Lewis ») over the same name as its title.
+ * A layout that sets the byline as a kicker hides it then (`.byline-echo`).
+ */
+export function bylineEchoesTitle(byline: string, title: string): boolean {
+	const b = words(byline);
+	return b !== '' && b === words(title);
+}
+
 /** Escape text for an HTML attribute or a text node. */
 /** Parts escaped and joined with `<wbr>`, the component's `{#each}`. */
 function joinParts(parts: string[] | undefined, whole: string): string {
@@ -190,6 +210,7 @@ export function coverTypeMarkup(book: CoverCardBook, lockup: string): string {
 	if (book.art && book.top) classes.push('type-top');
 	if (book.art && !book.layout && book.vertical) classes.push('vertical');
 	if (book.caps) classes.push('caps-small');
+	if (bylineEchoesTitle(book.author, book.title)) classes.push('byline-echo');
 	const lang = escapeHtml(book.lang);
 	// The byline takes NO `lang`, matching the component: an author's name is
 	// one row for every edition, so it is Latin on an Arabic cover too, and

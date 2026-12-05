@@ -1,0 +1,125 @@
+{
+    "kind": "sermon",
+    "slug": "no-one-can-harm-the-man-who-does-not-injure-himself",
+    "language": "pt",
+    "job_issue": 8722,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Job 11:6",
+            "status": "self_rendered",
+            "block_index": 4
+        },
+        {
+            "reference": "Job 1:21",
+            "status": "mined",
+            "source_file": "Bíblia Livre (porbrbsl; ebible por_bpm) Bible text",
+            "block_index": 5
+        },
+        {
+            "reference": "1 Timothy 6:7",
+            "status": "mined",
+            "source_file": "Bíblia Livre (porbrbsl; ebible por_bpm) Bible text",
+            "block_index": 5
+        },
+        {
+            "reference": "Luke 6:26",
+            "status": "mined",
+            "source_file": "Bíblia Livre (porbrbsl; ebible por_bpm) Bible text",
+            "block_index": 5
+        },
+        {
+            "reference": "Luke 6:22-23",
+            "status": "self_rendered",
+            "block_index": 5
+        },
+        {
+            "reference": "2 Corinthians 4:16",
+            "status": "mined",
+            "source_file": "Bíblia Livre (porbrbsl; ebible por_bpm) Bible text",
+            "block_index": 5
+        },
+        {
+            "reference": "Colossians 1:24",
+            "status": "mined",
+            "source_file": "Bíblia Livre (porbrbsl; ebible por_bpm) Bible text",
+            "block_index": 6
+        },
+        {
+            "reference": "Romans 5:3",
+            "status": "self_rendered",
+            "block_index": 6
+        },
+        {
+            "reference": "Proverbs 27:7a",
+            "status": "mined",
+            "source_file": "Bíblia Livre (porbrbsl; ebible por_bpm) Bible text",
+            "block_index": 10
+        },
+        {
+            "reference": "Psalm 81:16",
+            "status": "self_rendered",
+            "block_index": 10
+        },
+        {
+            "reference": "Proverbs 27:7b",
+            "status": "self_rendered",
+            "block_index": 11
+        },
+        {
+            "reference": "Psalm 105:37",
+            "status": "mined",
+            "source_file": "Bíblia Livre (porbrbsl; ebible por_bpm) Bible text",
+            "block_index": 17
+        },
+        {
+            "reference": "Jonah 3:4",
+            "status": "self_rendered",
+            "block_index": 18
+        },
+        {
+            "reference": "Jonah 3:10",
+            "status": "self_rendered",
+            "block_index": 18
+        },
+        {
+            "reference": "Jonah 1:2",
+            "status": "self_rendered",
+            "block_index": 18
+        },
+        {
+            "reference": "Jonah 3:10",
+            "status": "self_rendered",
+            "block_index": 18
+        },
+        {
+            "reference": "Daniel 3:38 (LXX)",
+            "status": "self_rendered",
+            "block_index": 19
+        },
+        {
+            "reference": "Daniel 1:10a",
+            "status": "mined",
+            "source_file": "Bíblia Livre (porbrbsl; ebible por_bpm) Bible text",
+            "block_index": 19
+        },
+        {
+            "reference": "Daniel 1:10b",
+            "status": "mined",
+            "source_file": "Bíblia Livre (porbrbsl; ebible por_bpm) Bible text",
+            "block_index": 19
+        },
+        {
+            "reference": "Daniel 3:16b",
+            "status": "mined",
+            "source_file": "Bíblia Livre (porbrbsl; ebible por_bpm) Bible text",
+            "block_index": 22
+        },
+        {
+            "reference": "Daniel 3:17-18",
+            "status": "mined",
+            "source_file": "Bíblia Livre (porbrbsl; ebible por_bpm) Bible text",
+            "block_index": 22
+        }
+    ]
+}

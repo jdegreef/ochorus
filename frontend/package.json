@@ -31,6 +31,7 @@
 		"og:topics": "node scripts/generate-topic-og.mjs",
 		"og:for": "node scripts/generate-for-og.mjs",
 		"og:home": "node scripts/generate-home-og.mjs",
+		"og:new": "node scripts/generate-new-og.mjs",
 		"test": "vitest run",
 		"test:watch": "vitest",
 		"test:e2e": "playwright test",

@@ -1,0 +1,33 @@
+{
+    "kind": "sermon",
+    "slug": "breaking-up-the-fallow-ground",
+    "language": "zh",
+    "job_issue": 10651,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Hosea 10:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 0
+        },
+        {
+            "reference": "Exodus 34:14",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 17
+        },
+        {
+            "reference": "Luke 11:13",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 19
+        },
+        {
+            "reference": "Matthew 7:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese",
+            "block_index": 40
+        }
+    ]
+}

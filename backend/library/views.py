@@ -1360,15 +1360,32 @@ class DailyShelfView(PublicContentCacheMixin, APIView):
         ctx = {"request": request, "language": language, "book_topics": {}}
         cards = BookListSerializer(books, many=True, context=ctx).data
         version = daily_readings.content_version()
+        # Outside English each card also carries ``verse``: the OWB words of
+        # the verse its entry opens on, where the language has an OWB (null
+        # when it can't be found). The entry's own quotation is its language's
+        # older Bible, which the Today card must not print as the day's verse.
+        from .scripture import owb_languages
+
+        owb = language != "en" and language in owb_languages()
+        english = (
+            {b.slug: b for b in Book.objects.filter(slug__in=[b.slug for b in books], language="en")}
+            if owb
+            else {}
+        )
         readings = []
         for book, card in zip(books, cards, strict=True):
             found = daily_readings.find_entry(book, *requested, version)
             if found is None:
                 continue
             month, entry = found
-            readings.append(
-                {"book": card, **daily_readings.entry_payload(month, entry, requested, book.slug)}
-            )
+            payload = {"book": card, **daily_readings.entry_payload(month, entry, requested, book.slug)}
+            if owb:
+                en_book = english.get(book.slug)
+                en_entry = (
+                    daily_readings.entry_on(en_book, payload["date"], version) if en_book else None
+                )
+                payload["verse"] = daily_readings.owb_verse_for(en_entry, entry, language)
+            readings.append(payload)
         return Response({"readings": readings})
 
 
