@@ -1973,6 +1973,21 @@
   "series": [
    "they-were-young"
   ],
+  "language": "ru",
+  "title": "Они были молоды",
+  "description": "Правдивые истории для читателей от 13 до 17 лет о людях, чья вера началась или прошла испытание ещё до того, как они выросли, — рассказанные целиком, их собственными словами там, где они сохранились, и с вопросами для размышления.",
+  "verse_text": "Не позволяй никому смотреть на тебя свысока из-за того, что ты молод",
+  "verse_ref": "1 Тимофею 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
   "language": "sw",
   "title": "Walikuwa Vijana",
   "description": "Hadithi za kweli kwa wasomaji wa miaka 13 hadi 17 kuhusu watu ambao imani yao ilianza, au ilijaribiwa, kabla hawajakua — zimesimuliwa kwa ukamilifu, kwa maneno yao wenyewe pale tulipo nayo, pamoja na maswali ya kutafakari.",
