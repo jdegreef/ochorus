@@ -1,0 +1,29 @@
+{
+ "why": "Slips in the English Christ Precious to Believers found while translating it to Chinese (sermon:christ-precious-to-believers -> zh): \"so form every text\" for \"so from\", \"your business in\" for \"is\", \"seest if through a veil\" for \"it\", Acts 26:29 missing its \"as\" (\"such as I am\"), \"not to esteem him\" for \"nor\", and a stray comma in the \"Matthew 10:37-38\" citation.",
+ "replacements": [
+  [
+   "and so form every text in Scripture",
+   "and so from every text in Scripture"
+  ],
+  [
+   "your business in when you get to a text",
+   "your business is when you get to a text"
+  ],
+  [
+   "thou only seest if through a veil",
+   "thou only seest it through a veil"
+  ],
+  [
+   "“I would that ye were altogether such I am,”",
+   "“I would that ye were altogether such as I am,”"
+  ],
+  [
+   "has not ceased to love him, not to esteem him precious",
+   "has not ceased to love him, nor to esteem him precious"
+  ],
+  [
+   "—Matthew, 10:37-38.",
+   "—Matthew 10:37-38."
+  ]
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "why": "Printing slips in the English Himself found while translating it to Chinese (job #10576): a citation that lost its colon (\"Gal. 2 20\", printed \"Matt. 13: 43\" and \"Mark 11: 22\" elsewhere in the sermon), a stray single quote doubled onto the opening of Simpson's reflection on the Washington picture, and a question to Christ opened with a single quote but closed with a double.",
+ "replacements": [
+  [
+   "(Gal. 2 20)",
+   "(Gal. 2: 20)"
+  ],
+  [
+   "and I thought, \"'That is the way",
+   "and I thought, \"That is the way"
+  ],
+  [
+   "I asked, ' Cannot you be a will to me?\"",
+   "I asked, \"Cannot you be a will to me?\""
+  ]
+ ]
+}
