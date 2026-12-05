@@ -5225,9 +5225,11 @@ BODY_CORRECTIONS: dict[str, dict] = {
             ("복되신 주님의 이름에 영광을 돌립니다!</p>", "<p>끝</p>"),  # ko
             ("Ekitiibwa kibe eri erinnya lye ery’omukisa!</p>", "<p>ENKOMERERO</p>"),  # lg
             ("Glória ao seu bendito nome!</p>", "<p>FIM</p>"),  # pt
+            ("Слава Его благословенному имени!</p>", "<p>КОНЕЦ</p>"),  # ru
             ("Utukufu kwa jina Lake lililobarikiwa!</p>", "<p>MWISHO.</p>"),  # sw
             ("Слава Його благословенному імені!</p>", "<p>КІНЕЦЬ</p>"),  # uk
             ("Vinh hiển thay danh phước hạnh của Ngài!</p>", "<p>HẾT</p>"),  # vi
+            ("荣耀归于他可称颂的名！</p>", "<p>（完）</p>"),  # zh
         ],
     },
     "the-gospel-of-healing": {
