@@ -22918,6 +22918,21 @@
 				516
 			]
 		},
+		"hi/genesis": {
+			"ground": "53b610397c98a7ed574ce80a2b48ba41ca7b80c90806f66a68d7ff7aa5008447",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/gleanings-among-the-sheaves": {
 			"ground": "dad0c654e0fdfe32023d6e36fb337dc37d060b3ecf04e3e3f5f702572b3b9d40",
 			"style": "revival",
@@ -22962,6 +22977,51 @@
 				284,
 				515
 			]
+		},
+		"hi/gospel-of-john": {
+			"ground": "e0707c5b8873efebb4d9dab25ef70891dad0fc4847fed25db1f5c09f40b5a92b",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/gospel-of-luke": {
+			"ground": "87e7efbf3a2f372a1b6f74d637bb82681ad3b5b87a5136edc285a1387075381e",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/gospel-of-mark": {
+			"ground": "b0321f8d5b4b3819ddf2cdbfc546c74b648d0bd3f05957f3359dc5464d500fe7",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"hi/grace-abounding": {
 			"ground": "969798198315903168d015f5a981175c0bae1071dad83934d3f59029c37b14a4",

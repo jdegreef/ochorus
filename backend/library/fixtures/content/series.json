@@ -1764,6 +1764,19 @@
   "series": [
    "the-bible"
   ],
+  "language": "hi",
+  "title": "बाइबल",
+  "description": "Open Word Bible में बाइबल की पुस्तकें, जो इब्रानी और यूनानी से किया गया एक नया अनुवाद है और मुक्त रूप से सार्वजनिक डोमेन को दिया गया है, उत्पत्ति से प्रकाशितवाक्य तक के क्रम में। हर पुस्तक के साथ उसकी बनावट और अर्थ पर एक भूमिका, और आगे क्या पढ़ें, इस पर एक उपसंहार है।",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
   "language": "pt",
   "title": "A Bíblia",
   "description": "Os livros da Bíblia na Open Word Bible, uma nova tradução do hebraico e do grego dedicada livremente ao domínio público, na sua ordem, de Gênesis a Apocalipse. Cada livro tem uma introdução à sua forma e ao seu sentido, e uma conclusão sobre o que ler em seguida.",
