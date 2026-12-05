@@ -56234,6 +56234,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/all-things-for-good": {
+			"ground": "d94e0bb8ca335f619c64a660c85759588d68c1d8dae320b15d961aa98c19071b",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "7c35356510dc64def6a91f0ed807e99d4f9612a82ec8ef82812642fe5d82cec5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/amos": {
 			"ground": "bcf011752b7d93d0052dd55e305e3ceb675079037c9373319bd4b0543f23d5a6",
 			"style": "devotional",
@@ -56293,6 +56308,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"zh/clothed-with-strength-and-dignity": {
+			"ground": "1074f9f4109f960b515cde88bce82206dd6875c791c0eeee2ef85c0496d9223b",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "2eaf67702ba5d0aa1c23da4ffe32135b0e5092d1895be66a108b3d56a32f3dd8",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[132, 348, 468, 407]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				346,
+				448
+			]
 		},
 		"zh/colossians": {
 			"ground": "c9396a3d595444a670447dc27ca711c8f9b966b0b202809fa1de37177c2358b8",
@@ -57347,6 +57392,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"zh/the-person-and-work-of-the-holy-spirit": {
+			"ground": "da707a79333ed73b7c97f62ff18cecc28f21a57c5ed651b815a79d51a69a41e4",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "65b1ab07a5735183832d4517f6d359a501a3f0abd6a817fc6787ee8851d4d5aa",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[54, 356, 546, 437]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				300,
+				495
+			]
 		},
 		"zh/the-practice-of-the-presence-of-god": {
 			"ground": "491558390c3db0cd2f873f7b5302ec8117064409df664316fc07ae307348ba29",

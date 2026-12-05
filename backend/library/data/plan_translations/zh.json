@@ -124,5 +124,12 @@
     "note": [
       "Backed by school-of-prayer.zh (job #10350), which completes this plan's sources in zh in this PR (batch 2026-12-04). AI-drafted."
     ]
+  },
+  "power-from-on-high": {
+    "title": "从上头来的能力：圣灵",
+    "description": "与托雷一同用四个星期认识被圣灵充满的生活：先读圣灵的洗和它为服事带来的能力，再更全面地研读住在每个信徒里面的圣灵的位格与工作。",
+    "note": [
+      "Batch 2026-12-04. Completes its zh sources with the-person-and-work-of-the-holy-spirit.zh (《圣灵的位格与工作》, job #10455, this PR); baptism-with-the-holy-spirit.zh (《圣灵的洗》) already ships. AI-drafted."
+    ]
   }
 }
