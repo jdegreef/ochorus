@@ -1918,6 +1918,19 @@
  "model": "library.seriestranslation",
  "fields": {
   "series": [
+   "the-lamplighters-of-gloamhaven"
+  ],
+  "language": "vi",
+  "title": "Những Người Thắp Đèn xứ Gloamhaven",
+  "description": "Một bộ truyện phiêu lưu dành cho độc giả nhỏ tuổi, lấy bối cảnh một vùng đất dưới một mặt trời bị nguyền rủa. Hai đứa trẻ, một ngọn đèn không thể mua cũng không thể đánh cắp, và con đường dài đến ngọn núi nơi Ngọn Lửa bắt đầu: một câu chuyện về ánh sáng, lòng can đảm và ân điển không ai có thể tự giành lấy.",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
    "they-were-young"
   ],
   "language": "am",

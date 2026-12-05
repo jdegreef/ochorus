@@ -1,0 +1,28 @@
+{
+ "kind": "book",
+ "slug": "the-black-stair",
+ "language": "vi",
+ "job_issue": 10488,
+ "note": [
+  "House fiction (The Lamplighters of Gloamhaven, Book Two). It quotes no Scripture directly. The Lamplighters' Psalm (ch01, recited again on the Stair in ch10 and in the ch10 figcaption) is an in-world psalm that echoes Psalm 23:4; it is the series' own fixed text, rendered once and kept word-for-word identical everywhere ('Dù đường tôi đi qua chốn chạng vạng, tôi sẽ không sợ bóng tối nào, vì Ngọn Lửa ở đó với tôi...'). It is deliberately not conformed to OWB, because it is not a quotation; any real verse added later quotes OWB-vi (Balanced) per the founder decision of 2026-11-21.",
+  "Series terms carried from Book One unchanged (Người Thắp Đèn, Kẻ Rỗng, Hiệp Sĩ Rỗng, Hoang Địa Xám, Núi Sáng, Đài Lửa, Vòng Đèn, Ngõ Bồ Hóng, cáo than hồng, Dinh / Dinh Trấn Thủ, Nữ Hoàng; the law 'Điều được ban cho thì lớn lên'; the gift formula 'Đây. Nó là của ... . ... chẳng phải làm gì cả.'). New Book Two terms: Delver(s) = người Đào Hầm, Deeps = Vực Sâu, Deepholm (kept), mothwing(s) = bướm cánh kính, waystone = cột đá dẫn đường, Roof (the surface) = Mái Trời, Hall of Answers = Sảnh Giải Đáp, Speaker = Người Phát Ngôn, Elders = Hội Trưởng lão, Silent Pit = Hố Câm, Hour-Stones = Đá Điểm Giờ, singing-stone = đá hát, Whispering Galleries = Hành Lang Thì Thầm, Cleft = Khe Nứt, Story-Wall = Bức Tường Kể Chuyện, Warm Man = Người Ấm, Waking Song = Bài Ca Thức Dậy ('— và bóng tối sẽ chẳng giữ được chúng ta'), Gloam River = Sông Gloam, Ferryman = Ông Lái Đò.",
+  "Voices: Wren, Tobin and Mira use tớ/cậu among themselves; Old Ash ta/cháu with 'Hừm'; Speaker Gorrim ta/ngươi (ta/cháu with Mira once he relents) with his slow 'Hừừm'; Varrick ta/cháu; the Ferryman ta/con. Nettle's lisp (s/x -> th) as in Book One. The Delver click is 'cạch' (the softer 'tk' is 'tắc'). Illustration alt text stays English; figcaptions are translated.",
+  "The Ferryman (ch12) is never named, and the Vietnamese keeps that restraint; he calls the children 'con' rather than 'cháu', to carry the warmth of the English 'child' without naming who he is."
+ ],
+ "references": [
+  {
+   "reference": "Psalm 23:4",
+   "status": "self_rendered",
+   "why": "the Lamplighters' Psalm, an in-world psalm that echoes Psalm 23:4 in the series' own fixed wording; not a quotation, so not conformed to OWB",
+   "chapter_order": 1,
+   "block_index": 49
+  },
+  {
+   "reference": "Psalm 23:4",
+   "status": "self_rendered",
+   "why": "the Lamplighters' Psalm recited on the Stair, in the series' fixed wording from ch01; not a quotation, so not conformed to OWB",
+   "chapter_order": 10,
+   "block_index": 87
+  }
+ ]
+}
