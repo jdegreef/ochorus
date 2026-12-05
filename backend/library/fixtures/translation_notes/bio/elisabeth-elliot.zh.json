@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "elisabeth-elliot",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Deuteronomy 33:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}

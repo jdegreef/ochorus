@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "catherine-booth",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "2 Corinthians 6:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "2 Corinthians 12:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}
