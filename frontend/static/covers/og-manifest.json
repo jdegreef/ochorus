@@ -12352,6 +12352,40 @@
 				532
 			]
 		},
+		"es/interior-castle": {
+			"ground": "307145fa5183a11ca47f615c27b1dc3defef3ad046203bdd6f3dc58acc7ce1dc",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[147, 102, 453, 131]
+				],
+				"title": [
+					[111, 199, 489, 272],
+					[122, 258, 478, 331]
+				],
+				"subtitle": [
+					[207, 384, 393, 405]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				405
+			]
+		},
 		"es/isaiah": {
 			"ground": "873ed1740cb5c9be866c3f92f8cb1523da242941b21e69f0131979cdf480637e",
 			"style": "devotional",
@@ -38850,6 +38884,21 @@
 				278,
 				517
 			]
+		},
+		"pt/freedom-of-the-will": {
+			"ground": "f98d98db3b4377c32d111286fad0602911f968a45d78f6e3e039f2669614b3c2",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/slate",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"pt/galatians": {
 			"ground": "9d00792ce352ce3fe8ddc2233433d77b7017daacc210245ce8d8b41e8e014521",
