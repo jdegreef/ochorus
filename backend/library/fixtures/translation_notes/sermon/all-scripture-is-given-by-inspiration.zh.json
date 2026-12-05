@@ -1,0 +1,33 @@
+{
+ "kind": "sermon",
+ "slug": "all-scripture-is-given-by-inspiration",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "2 Timothy 3:16-17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "2 Timothy 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "1 Peter 4:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Titus 2:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "1 Corinthians 14:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}
