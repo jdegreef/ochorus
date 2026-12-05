@@ -1881,11 +1881,50 @@
   "series": [
    "the-lamplighters-of-gloamhaven"
   ],
+  "language": "hi",
+  "title": "ग्लोमहेवन के दीपवाले",
+  "description": "युवा पाठकों के लिए एक साहसिक श्रृंखला, जो शापित सूरज के नीचे बसे एक देश में घटती है। दो बच्चे, एक ऐसा दीपक जिसे न खरीदा जा सकता है न चुराया जा सकता है, और उस पहाड़ तक की लंबी राह जहाँ लौ की शुरुआत हुई थी: प्रकाश, साहस और उस अनुग्रह की कहानी जिसे कोई कमा नहीं सकता।",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-lamplighters-of-gloamhaven"
+  ],
   "language": "pt",
   "title": "Os Acendedores de Lampiões de Gloamhaven",
   "description": "Uma série de aventuras para jovens leitores, numa terra sob um sol amaldiçoado. Duas crianças, uma lamparina que não se pode comprar nem roubar, e o longo caminho até a montanha onde a Chama começou: uma história de luz, de coragem e da graça que ninguém pode merecer.",
   "created_at": "2026-11-13T00:00:00Z",
   "updated_at": "2026-11-13T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-lamplighters-of-gloamhaven"
+  ],
+  "language": "sw",
+  "title": "Wawashaji Taa wa Gloamhaven",
+  "description": "Mfululizo wa visa vya kusisimua kwa wasomaji vijana, katika nchi iliyo chini ya jua lililolaaniwa. Watoto wawili, taa isiyoweza kununuliwa wala kuibwa, na safari ndefu kuelekea mlima ambako Mwali ulianzia: hadithi ya nuru, ya ujasiri na ya neema ambayo hakuna mtu anayeweza kuistahili.",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-lamplighters-of-gloamhaven"
+  ],
+  "language": "uk",
+  "title": "Ліхтарники Ґлоумгейвена",
+  "description": "Пригодницька серія для юних читачів, дія якої відбувається в краю під проклятим сонцем. Двоє дітей, ліхтар, якого не можна ні купити, ні вкрасти, і довга дорога до гори, де зародилося Полум’я: історія про світло, мужність і благодать, якої ніхто не може заслужити.",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
  }
 },
 {
