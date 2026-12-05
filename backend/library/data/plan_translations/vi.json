@@ -169,6 +169,20 @@
   "title": "Tuần cầu nguyện cho sự hiệp nhất Cơ Đốc",
   "description": "Tám ngày cầu nguyện cùng Andrew Murray, cho tuần từ 18 đến 25 tháng 1, khi Cơ Đốc nhân khắp nơi cầu nguyện cho sự hiệp nhất mà Đấng Christ đã xin, từ cuốn Cùng Đấng Christ trong trường cầu nguyện: lời cầu nguyện Ngài dạy chúng ta cùng cầu nguyện, sự cầu nguyện và tình yêu, quyền năng của sự cầu nguyện hiệp một, cầu nguyện cho thợ gặt, Thánh Linh cầu nguyện trong chúng ta, Đấng Christ là Đấng cầu thay và thầy tế lễ thượng phẩm của chúng ta, và chức vụ cầu thay. Khoảng mười phút mỗi ngày."
  },
+ "key-teachings-four-teachers": {
+  "title": "Những Lời Dạy Cốt Lõi: Bốn người thầy",
+  "description": "Mười hai tuần cùng bốn người thầy, mỗi ngày một chương ngắn, mỗi chương kết thúc bằng những câu hỏi và một lời cầu nguyện: Richard Baxter về sự yên nghỉ đời đời của các thánh đồ, Jonathan Edwards về vẻ đẹp của Đức Chúa Trời và tôn giáo chân thật, A. B. Simpson về Đấng Christ là Đấng Cứu Rỗi, Đấng Thánh Hóa, Đấng Chữa Lành và Vua Sắp Đến, và Watchman Nee về đời sống Cơ Đốc nhân bình thường.",
+  "note": [
+   "AI-drafted (2026-12-04); awaiting native review. Prose-ahead: written with key-teachings-of-watchman-nee.vi (jobs #10434/#10435/#10486/#10491). key-teachings-of-richard-baxter and key-teachings-of-a-b-simpson are already in Vietnamese, key-teachings-of-jonathan-edwards is not yet, so seed_plans creates the vi row only once it ships. Series name and titles as on the vi book pages (Những Lời Dạy Cốt Lõi); the fourfold names follow the Simpson vi edition (Phúc Âm Tứ Giác); Đời Sống Cơ Đốc Nhân Bình Thường as watchman-nee-a-life.vi has it."
+  ]
+ },
+ "they-were-young-two-weeks": {
+  "title": "Khi Họ Còn Trẻ: Hai tuần với những câu chuyện có thật",
+  "description": "Hai tuần với những câu chuyện có thật dành cho bạn đọc từ 13 đến 17 tuổi: cả hai quyển của bộ Khi Họ Còn Trẻ — Được Kêu Gọi và Được Thử Thách — mỗi ngày một cuộc đời, từ Spurgeon giữa trận bão tuyết và Richard Allen ở Delaware đến Patrick, Perpetua và các thánh tử đạo Uganda, mỗi chuyện kết thúc bằng những câu hỏi để suy nghĩ.",
+  "note": [
+   "AI-drafted (2026-12-04); awaiting native review. Prose-ahead: written with they-were-young-1.vi (Khi Họ Còn Trẻ – Quyển 1: Được Kêu Gọi, job #10435). they-were-young-2 has no vi edition yet, so seed_plans creates the vi row only once it ships; its book name «Được Thử Thách» (Tested) is coined here — the book job should reuse it or fix both."
+  ]
+ },
  "john-in-21-days": {
   "title": "Phúc Âm Giăng trong 21 ngày",
   "description": "Ba tuần với sách Phúc Âm thứ tư theo bản Open Word Bible, mỗi ngày một chương: Ngôi Lời trở nên xác thịt, bảy dấu lạ, các lời “Ta là”, lời từ biệt dài trong phòng cao, thập tự giá như giờ vinh quang, và bữa ăn sáng bên bờ biển hồ.",
