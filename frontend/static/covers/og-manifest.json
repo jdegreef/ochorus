@@ -26901,6 +26901,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/selected-sermons-whitefield": {
+			"ground": "403b096143cafc86a532d4ce6144b1b1863a2e4a50894e2ff28cb7caf4e4f9c8",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "5cacb1d93faa307b72e4ab0dabdab8c2f339986cdefcd714483a5b039c24349e",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[93, 106, 507, 135]
+				],
+				"title": [
+					[53, 286, 547, 349],
+					[200, 354, 400, 417]
+				],
+				"subtitle": [
+					[233, 485, 322, 513],
+					[322, 485, 367, 513]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				284,
+				516
+			]
+		},
 		"ja/stepping-stones-2": {
 			"ground": "e05a4e444918070009cf1be20893c33439f2a096f70d3184af53cc6c4a21677f",
 			"style": "devotional",
