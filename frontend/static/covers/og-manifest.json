@@ -46224,6 +46224,41 @@
 				460
 			]
 		},
+		"sw/key-teachings-of-r-a-torrey": {
+			"ground": "71cad83d875c2435a853ec20e78d5e05d9bbda97b9b136322bf3feccb0156f2c",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[54, 169, 546, 232],
+					[114, 225, 486, 288]
+				],
+				"subtitle": [
+					[138, 348, 462, 376],
+					[128, 376, 472, 404]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				404
+			]
+		},
 		"sw/key-teachings-of-richard-baxter": {
 			"ground": "6ad0966d84a8b96afe6cb398cd7f7113303a7251da9fa4b471395c4fb4add1c3",
 			"style": "originals",
@@ -48125,6 +48160,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"sw/they-were-young-1": {
+			"ground": "a73bd4c0ee01b5d8aa5bdb887e7a2fd66345ff4d09056d1877df08517f50177c",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -51774,6 +51824,40 @@
 				377
 			]
 		},
+		"uk/key-teachings-of-r-a-torrey": {
+			"ground": "9e5e47e1ee00b8be034c9ce165b5af852cb8065edad37cd05b291aa27366bca1",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[95, 169, 505, 232],
+					[170, 225, 430, 288]
+				],
+				"subtitle": [
+					[65, 349, 535, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
+		},
 		"uk/key-teachings-of-richard-baxter": {
 			"ground": "30a2d018bdff1340faebd39a42e1cd662e85b6c5b37873a54f16e8929cef5769",
 			"style": "originals",
@@ -53173,6 +53257,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"uk/they-were-young-1": {
+			"ground": "d5aa5bcd59ee545a7115082c691a60163298d2a46e82aa0d23fef23455dd2faa",
+			"style": "originals",
+			"volume": "1",
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
