@@ -811,6 +811,12 @@ EXPORT_PILOT = frozenset({
     ("gospel-of-mark", "vi"),
     ("gospel-of-luke", "vi"),
     ("gospel-of-john", "vi"),
+    # The Hindi Bible: OWB's Hindi Balanced text
+    # (build_owb_book --language hi), beginning with three Gospels and Genesis.
+    ("genesis", "hi"),
+    ("gospel-of-mark", "hi"),
+    ("gospel-of-luke", "hi"),
+    ("gospel-of-john", "hi"),
 })
 
 
