@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "william-carey",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Psalms 46:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Isaiah 54:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}

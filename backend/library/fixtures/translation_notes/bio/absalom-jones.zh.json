@@ -1,0 +1,31 @@
+{
+ "kind": "bio",
+ "slug": "absalom-jones",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Exodus 3:7-8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Hebrews 13:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Acts 10:34",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 17:26",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Timothy 3:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}
