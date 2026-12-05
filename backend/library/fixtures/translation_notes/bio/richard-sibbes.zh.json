@@ -1,0 +1,23 @@
+{
+ "kind": "bio",
+ "slug": "richard-sibbes",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Matthew 12:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Psalm 42:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "John 14:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}

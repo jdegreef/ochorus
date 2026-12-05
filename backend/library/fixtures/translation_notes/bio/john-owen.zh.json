@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "john-owen",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Matthew 8:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}
