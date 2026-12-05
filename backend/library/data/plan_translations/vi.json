@@ -182,5 +182,12 @@
   "note": [
    "AI-drafted (2026-12-04); awaiting native review. Prose-ahead: written with they-were-young-1.vi (Khi Họ Còn Trẻ – Quyển 1: Được Kêu Gọi, job #10435). they-were-young-2 has no vi edition yet, so seed_plans creates the vi row only once it ships; its book name «Được Thử Thách» (Tested) is coined here — the book job should reuse it or fix both."
   ]
+ },
+ "john-in-21-days": {
+  "title": "Phúc Âm Giăng trong 21 ngày",
+  "description": "Ba tuần với sách Phúc Âm thứ tư theo bản Open Word Bible, mỗi ngày một chương: Ngôi Lời trở nên xác thịt, bảy dấu lạ, các lời “Ta là”, lời từ biệt dài trong phòng cao, thập tự giá như giờ vinh quang, và bữa ăn sáng bên bờ biển hồ.",
+  "note": [
+   "Vietnamese Bible reading plans (Open Word Bible, build_owb_book --language vi, Mark, Luke, John and Genesis 2026-12-04). AI-drafted; awaiting native review."
+  ]
  }
 }

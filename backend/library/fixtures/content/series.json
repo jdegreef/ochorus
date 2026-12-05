@@ -1803,6 +1803,19 @@
   "series": [
    "the-bible"
   ],
+  "language": "vi",
+  "title": "Kinh Thánh",
+  "description": "Các sách trong Kinh Thánh theo bản Open Word Bible, một bản dịch mới từ tiếng Hê-bơ-rơ và tiếng Hy Lạp được hiến tặng tự do vào phạm vi công cộng, theo thứ tự từ Sáng Thế Ký đến Khải Huyền. Mỗi sách có một lời giới thiệu về cấu trúc và ý nghĩa của sách, và một lời kết gợi ý nên đọc gì tiếp theo.",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
   "language": "zh",
   "title": "圣经",
   "description": "Open Word Bible 中的圣经书卷。这是一个从希伯来文和希腊文翻译、无偿贡献给公共领域的新译本，按照从创世记到启示录的次序排列。每一卷都有一篇介绍全书结构和意义的导言，以及一篇指引你接下来读什么的结语。",
