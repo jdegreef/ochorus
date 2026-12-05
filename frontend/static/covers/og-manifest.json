@@ -22884,6 +22884,21 @@
 			"caps": true,
 			"sitemark": null
 		},
+		"hi/fire-against-the-dark": {
+			"ground": "16ccd0546ef91ccdb14af06f2a532f0cdb03868af4bd27a4d9f372166ccc82db",
+			"style": "young",
+			"volume": "1",
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fantasy/ochre",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"hi/first-epistle-of-clement": {
 			"ground": "85375449ae45e79b89af79801c69a44ad6fa0db77dfbd87f8f30cf6b749878ee",
 			"style": "inscriptional",
@@ -46732,6 +46747,21 @@
 			"caps": true,
 			"sitemark": null
 		},
+		"sw/fire-against-the-dark": {
+			"ground": "449312784c0a58d41e6784715f767a64f1d71fdb819bace6a8f0d2d42c9f02d8",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fantasy/ochre",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"sw/first-epistle-of-clement": {
 			"ground": "9e6c831f58a66b4f6b8f3208934d8cc04117262a99c127e442ee934f51d6d779",
 			"style": "inscriptional",
@@ -48841,6 +48871,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"sw/the-black-stair": {
+			"ground": "b2e449868666b62d9dd0e3b4e59f8e10c71b3b41d84f3b7b622e3f90fe9c27ff",
+			"style": "young",
+			"volume": "2",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fantasy/mauve",
+			"bar": 0.08,
+			"caps": false,
+			"sitemark": null
+		},
 		"sw/the-bruised-reed": {
 			"ground": "b427f6e4081efca7ae1b61811e89d1494813d521e66fda44e3d3951632955105",
 			"style": "press",
@@ -49239,6 +49284,21 @@
 				290,
 				504
 			]
+		},
+		"sw/the-prayers-jesus-learned": {
+			"ground": "2645692d5b3aff19e26e1becf91b0fb4fd69f7bdb312c0c04d9f7c0c1c407519",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "woodcut/oxblood",
+			"bar": 0.11,
+			"caps": false,
+			"sitemark": null
 		},
 		"sw/the-pursuit-of-god": {
 			"ground": "672c0d0c853145d57b1f78406c7eb8e7eb8d3bbf10c16049f911d3ef7a09fb3a",
@@ -52687,6 +52747,21 @@
 			"layout": "framed-light",
 			"bar": 0,
 			"caps": true,
+			"sitemark": null
+		},
+		"uk/fire-against-the-dark": {
+			"ground": "4142098fd7eb82992878c81f31eb4af0f2cbc668758e99f84b872ade55614893",
+			"style": "young",
+			"volume": "1",
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fantasy/ochre",
+			"bar": 0.04,
+			"caps": false,
 			"sitemark": null
 		},
 		"uk/first-epistle-of-clement": {
@@ -58560,6 +58635,51 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/gleanings-among-the-sheaves": {
+			"ground": "df089b11af75ada3f8fa2ccaefa8590cad9220e8148fff178b29f687a2413960",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "7b785f042b613e2c7a9e3a3145c94bf719703494815936af9f510b746acead10",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/godliness": {
+			"ground": "6efa0a1c36ce8f87de8835bd75fdf3533a2779c99e61b7c5bc2eaaecf05cd896",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "78a8326d8eb85b99a8896c704c738baeffde5871230d893eabcedcf9ecb9f9eb",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[134, 102, 466, 131]
+				],
+				"title": [
+					[217, 342, 383, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				510
+			]
+		},
 		"zh/gospel-of-john": {
 			"ground": "72b41961a6bae61f77a88d1aa82bfacccea0b8fa87ee2dd5d8ca9d99d9bfda13",
 			"style": "devotional",
@@ -58712,6 +58832,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/holy-in-christ": {
+			"ground": "2c7193c5d1eddfbe5beba4acdca74917d79a9683c15d21721f65b5e0ad9b8fa4",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "cde4a264798006145bf9953079d62e7cfc271df9af8476b539e89c7213bc4cfd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/hosea": {
 			"ground": "95e1ab681910aa5bc6e88c940e8b357484114a4eba1af7d68fd126478b8ddf4c",
@@ -59206,6 +59341,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/ministry-of-intercession": {
+			"ground": "915efb2c7983950de9546312c692407b41f9eac2057ac11d597dbcd11354e051",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "f94651c28c047ec7f7c406afc325e4f6c8eb432a253b4efd76514f842d3877d3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/nahum": {
 			"ground": "27386f3968b90697c9957c65a146f64b3f4ab5e046a5233392ab0e4ebfc3a59a",
 			"style": "devotional",
@@ -59634,6 +59784,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/soar-like-the-eagle-3": {
+			"ground": "5a8ce2c8c31c2e052b93d074727d9b35e3484f45ba44d1f571a06239a9b7c483",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "5b5d108cf0b7e5d87c10df64ba4fa8ef0aaa5b67433bf655e8f02eb5d5d5992e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
+		},
 		"zh/song-of-songs": {
 			"ground": "8946323c55646194f44607dd0820feb42b55f56aece8c8cf84767a5614a26d54",
 			"style": "devotional",
@@ -59648,6 +59813,54 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/stepping-stones-2": {
+			"ground": "5bba9747c993f9b41b707b7c51cb65eff2acb4459039e50abe56cec96c82fa50",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "b47946c5ed3cb299c59148b76f22e80085a282d8be55019f1986defb20a84f55",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": true,
+			"sitemark": null
+		},
+		"zh/susanna-wesley-clarke": {
+			"ground": "b917b4fed680cc409f35b01c0209558718bc5a2a41188050174cdd9b4b6f3d5b",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "8ef3e5f7ba9da5c059e0d2db62861413e90c64836f677dd04a295852c9f59113",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[145, 102, 455, 131]
+				],
+				"title": [
+					[109, 328, 491, 406]
+				],
+				"subtitle": [
+					[186, 470, 414, 498]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				293,
+				502
+			]
 		},
 		"zh/talks-to-the-farmer-children": {
 			"ground": "c9d0be2740adf2647e1f8b4f4e29ac1df9a1c0090ed4ac389321febb995cf2f6",
@@ -59681,6 +59894,21 @@
 				313,
 				482
 			]
+		},
+		"zh/the-fundamental-doctrines-of-the-christian-faith": {
+			"ground": "f81c8a0b9d6280f99770fb78f38b1f46d4ec97b7d6aa68d7f8840e6be3663a1f",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "05f18d50058df8b8ca87c0fe7f6d1111c9b72bb1a75a656d6866d6b2e02a93b6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/the-god-of-all-comfort": {
 			"ground": "2d34cc9fb6a1e07d7b559add950eede25b1594e7c4e4a16a02fbda7f7e9a8ca1",
@@ -59759,6 +59987,36 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"zh/the-masters-indwelling": {
+			"ground": "4b2026d8ba52ae68e5b74eb3ddcef06208bbf226243bb592c8f57925969b1164",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "9bbb28308b83018192cdcfe493cd4d3e836e987dda70c81dc5b723a857dc1e36",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[149, 102, 451, 131]
+				],
+				"title": [
+					[118, 307, 482, 426]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				306,
+				489
+			]
 		},
 		"zh/the-person-and-work-of-the-holy-spirit": {
 			"ground": "da707a79333ed73b7c97f62ff18cecc28f21a57c5ed651b815a79d51a69a41e4",
