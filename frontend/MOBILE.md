@@ -354,6 +354,17 @@ npm run app:android    # builds build-app/, syncs it into android/, opens Androi
 
 Press **Run** with an emulator or a USB-debugging phone selected.
 
+## Try a branch without building
+
+No Android Studio or emulator needed: every push to a `claude/**` branch that
+touches `frontend/` builds a debug APK on GitHub
+(`.github/workflows/android-apk.yml`; or run it by hand from Actions →
+Android APK). Open the run, download the artifact under **Artifacts**, unzip
+it, and either install the `.apk` on an Android phone (allow "install unknown
+apps") or upload it to a browser-based emulator such as Appetize.io, which
+streams a real Android device into a browser tab. A debug build is for
+testing only — never upload it to the Play Store.
+
 ## Day to day
 
 - After changing frontend code: `npm run app:build` (rebuilds and runs
