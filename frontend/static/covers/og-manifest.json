@@ -22884,6 +22884,21 @@
 			"caps": true,
 			"sitemark": null
 		},
+		"hi/fire-against-the-dark": {
+			"ground": "16ccd0546ef91ccdb14af06f2a532f0cdb03868af4bd27a4d9f372166ccc82db",
+			"style": "young",
+			"volume": "1",
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fantasy/ochre",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"hi/first-epistle-of-clement": {
 			"ground": "85375449ae45e79b89af79801c69a44ad6fa0db77dfbd87f8f30cf6b749878ee",
 			"style": "inscriptional",
@@ -46654,6 +46669,21 @@
 			"caps": true,
 			"sitemark": null
 		},
+		"sw/fire-against-the-dark": {
+			"ground": "449312784c0a58d41e6784715f767a64f1d71fdb819bace6a8f0d2d42c9f02d8",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fantasy/ochre",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"sw/first-epistle-of-clement": {
 			"ground": "9e6c831f58a66b4f6b8f3208934d8cc04117262a99c127e442ee934f51d6d779",
 			"style": "inscriptional",
@@ -48763,6 +48793,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"sw/the-black-stair": {
+			"ground": "b2e449868666b62d9dd0e3b4e59f8e10c71b3b41d84f3b7b622e3f90fe9c27ff",
+			"style": "young",
+			"volume": "2",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fantasy/mauve",
+			"bar": 0.08,
+			"caps": false,
+			"sitemark": null
+		},
 		"sw/the-bruised-reed": {
 			"ground": "b427f6e4081efca7ae1b61811e89d1494813d521e66fda44e3d3951632955105",
 			"style": "press",
@@ -49161,6 +49206,21 @@
 				290,
 				504
 			]
+		},
+		"sw/the-prayers-jesus-learned": {
+			"ground": "2645692d5b3aff19e26e1becf91b0fb4fd69f7bdb312c0c04d9f7c0c1c407519",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "woodcut/oxblood",
+			"bar": 0.11,
+			"caps": false,
+			"sitemark": null
 		},
 		"sw/the-pursuit-of-god": {
 			"ground": "672c0d0c853145d57b1f78406c7eb8e7eb8d3bbf10c16049f911d3ef7a09fb3a",
@@ -52609,6 +52669,21 @@
 			"layout": "framed-light",
 			"bar": 0,
 			"caps": true,
+			"sitemark": null
+		},
+		"uk/fire-against-the-dark": {
+			"ground": "4142098fd7eb82992878c81f31eb4af0f2cbc668758e99f84b872ade55614893",
+			"style": "young",
+			"volume": "1",
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fantasy/ochre",
+			"bar": 0.04,
+			"caps": false,
 			"sitemark": null
 		},
 		"uk/first-epistle-of-clement": {
