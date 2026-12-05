@@ -42245,6 +42245,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/confessions": {
+			"ground": "a216265ee089f848d179cd7d10f906667c75ef4e81e699c65a332e632d9b1118",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/daniel": {
 			"ground": "e50a8dc4ac11763267c9db89021cfd1529f39f6bd3f1981393547cae136290c6",
 			"style": "devotional",
@@ -42979,6 +42994,36 @@
 				449
 			]
 		},
+		"ru/men-of-prayer-2": {
+			"ground": "2d6d83403de23355968c2d9d080800da41f20aab3d65677442258ce45c38151b",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[71, 341, 529, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				346,
+				449
+			]
+		},
 		"ru/men-who-moved-heaven": {
 			"ground": "a04ec09b0920d54d64c788a7714716c25daddcfa152aea6ecbd5d1112ceba0d3",
 			"style": "originals",
@@ -43115,6 +43160,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/pilgrims-progress": {
+			"ground": "d9196fa50b0c67076948cc0634186fef416197cc00b9df0a02ef5fffa6c37f4a",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/pilgrims-progress-children": {
 			"ground": "e34ae309e7cc0178bbf097e2f7b22c5aad65334b3cf61f9cabc3d8e044efee15",
 			"style": "young",
@@ -43194,6 +43254,21 @@
 				311,
 				484
 			]
+		},
+		"ru/prevailing-prayer": {
+			"ground": "ff7026823fdde023d51834f41d9cfbf9e0fb9a41bbc38f631059edc73e00e73d",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/proverbs": {
 			"ground": "20ced68ee1bfa6218ead3d8c65b00098684561846e1502b1a502f35e1d435e61",
@@ -43444,6 +43519,40 @@
 			"middle": [
 				291,
 				506
+			]
+		},
+		"ru/the-imitation-of-christ": {
+			"ground": "e83ad6dd8d431dde9bf643225e8b5c0955317155b245c2be296246d8a5b958d7",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[139, 102, 461, 131]
+				],
+				"title": [
+					[90, 259, 510, 347],
+					[195, 337, 405, 425]
+				],
+				"subtitle": [
+					[50, 502, 550, 530]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				265,
+				530
 			]
 		},
 		"ru/the-inner-chamber": {
