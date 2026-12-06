@@ -34,6 +34,13 @@
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, New Testament 2026-11-30). AI-drafted; awaiting native review."
     ]
   },
+  "new-to-the-faith": {
+    "title": "初信之路",
+    "description": "给刚开始跟随基督的人，五个半星期的旅程。查尔斯·司布真在《在窄门前》中于门口迎接你，给出信靠耶稣最浅白的帮助；接着，为初信者写作的R·A·托雷在《如何在基督徒生活中得胜》中教你怎样起步：得救的确据、圣灵、教会、圣经、祷告和见证。沿途的短文回答每个新基督徒都会问的问题：福音是什么，耶稣为何受死，洗礼和主的晚餐有什么意义，以及怎样不断成长。",
+    "note": [
+      "Ships with the zh Level 1 articles (this PR and the next carry the plan's 15 articles); both books already ship in zh. Book titles quoted as shipped. AI-drafted; awaiting native review."
+    ]
+  },
   "new-testament-in-90-days": {
     "title": "90天读完新约",
     "description": "采用 Open Word Bible，从马太福音到启示录按次序读完整本新约：全部260章，分90天读完。大多数日子读两到四章，大约十分钟，分配得使每天的长度大致相同，并且不跨越两卷书；最短的书信各自占一天。走过四福音书，使徒行传中教会最初的日子，保罗和其他使徒的书信，一直到新天新地。",
