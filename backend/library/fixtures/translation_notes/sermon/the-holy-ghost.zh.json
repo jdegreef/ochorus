@@ -1,0 +1,67 @@
+{
+ "kind": "sermon",
+ "slug": "the-holy-ghost",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Luke 24:49",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Acts 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Luke 21:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Zechariah 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Philippians 3:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Mark 16:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Romans 1:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Matthew 25:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Matthew 25:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Luke 19:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Acts 26:19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 24:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}

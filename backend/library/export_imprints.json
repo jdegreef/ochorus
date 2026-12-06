@@ -66,6 +66,13 @@
         "html": "<p>Kinh Thánh trong sách này là Open Word Bible, một bản dịch Kinh Thánh mới được dịch trực tiếp từ tiếng Hê-bơ-rơ và tiếng Hy Lạp sang tiếng Việt ngày nay.</p><p>Mỗi câu của bản dịch được dịch theo ba cấp độ: <em>Sát nghĩa</em>, theo sát nguyên văn và đặt mọi chữ được thêm vào trong ngoặc; <em>Cân bằng</em>, chính xác và tự nhiên; và <em>Dễ đọc</em>, dùng ngôn ngữ hiện đại đơn giản, nói rõ ý ở những chỗ cần thiết. Sách này in cấp độ Cân bằng.</p><p>Đằng sau mỗi câu là một bản ghi gồm các chữ nguyên văn, phần dịch sát từng chữ, ba bản dịch, và mọi quyết định của các dịch giả kèm lý do. Ở những chỗ cách đọc chưa chắc chắn, bản ghi cũng nói rõ điều đó.</p><p>Đây là một ấn bản để đọc: chia chương và đoạn, số câu được in nhỏ, và thơ ca được in từng dòng. Chữ “CHÚA” viết hoa thay cho danh riêng của Đức Chúa Trời. Lời giới thiệu và lời kết được Ochorus viết cho ấn bản này.</p><p>Open Word Bible được hiến tặng vào phạm vi công cộng theo CC0 1.0. Bất cứ ai cũng có thể tự do đọc, sao chép, in ấn và chia sẻ.</p>",
         "more": "Đọc từng câu cùng lý do của nó, ở cả ba cấp độ, tại",
         "edition": "Ấn bản này do Ochorus biên soạn, một thư viện miễn phí các tác phẩm Cơ Đốc kinh điển."
+      },
+      "hi": {
+        "title": "अनुवाद के बारे में",
+        "name": "Open Word Bible",
+        "html": "<p>इस पुस्तक में पवित्रशास्त्र Open Word Bible है, बाइबल का एक नया अनुवाद जो सीधे इब्रानी और यूनानी से आज की हिन्दी में किया गया है।</p><p>इसके हर वाक्य का अनुवाद तीन स्तरों पर किया गया है: <em>शाब्दिक</em>, जो मूल पाठ के बहुत क़रीब चलता है और अपनी ओर से जोड़े गए हर शब्द को कोष्ठक में रखता है; <em>संतुलित</em>, सटीक और स्वाभाविक; और <em>सरल</em>, सीधी-सादी आधुनिक भाषा में, जो जहाँ सहायक हो वहाँ अर्थ खोलकर कहती है। यह पुस्तक संतुलित स्तर छापती है।</p><p>हर वाक्य के पीछे एक अभिलेख है: मूल शब्द, शब्दशः अनुवाद, तीनों अनुवाद, और अनुवादकों का हर निर्णय उसके कारण के साथ। जहाँ पाठ अनिश्चित है, वहाँ अभिलेख यह भी बताता है।</p><p>यह पढ़ने के लिए एक संस्करण है: अध्याय और अनुच्छेद, पद-संख्याएँ छोटे अक्षरों में, और कविता पंक्ति-दर-पंक्ति। परमेश्वर के व्यक्तिगत नाम के स्थान पर “प्रभु” लिखा गया है। भूमिका और उपसंहार इस संस्करण के लिए Ochorus ने लिखे हैं।</p><p>Open Word Bible को CC0 1.0 के अंतर्गत सार्वजनिक डोमेन को समर्पित किया गया है। कोई भी इसे मुक्त रूप से पढ़ सकता है, इसकी प्रतिलिपि बना सकता है, इसे छाप सकता है और बाँट सकता है।</p>",
+        "more": "हर वाक्य उसके कारण के साथ, तीनों स्तरों पर, यहाँ पढ़ें:",
+        "edition": "यह संस्करण Ochorus ने तैयार किया है, जो मसीही क्लासिक पुस्तकों का एक मुफ़्त पुस्तकालय है।"
       }
     }
   }
