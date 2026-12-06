@@ -291,6 +291,63 @@ class VietnameseEditionTests(SimpleTestCase):
         self.assertIn("<blockquote><p>[Một đoạn kết ngắn.]", html)
 
 
+class HindiEditionTests(SimpleTestCase):
+    """`--language hi`: OWB-hi's psalm titles, which end in the danda, and its notes."""
+
+    def source(self, code: str, records: list[dict], name: str) -> Source:
+        for r in records:
+            r["renderings"]["hi"] = {"B": r["renderings"].pop("en")["B"]}
+        chapter = records[0]["refs"][0].split(".")[1]
+        fake = FakeCheckout({code: {chapter: records}}, {})
+        self.addCleanup(fake.close)
+        (fake.root / "data" / "books.json").write_text(
+            json.dumps({"books": {code: {"en": code, "hi": name}}})
+        )
+        return Source(fake.root, code, "hi")
+
+    def test_a_fused_psalm_title_is_peeled(self):
+        source = self.source("PSA", [record(
+            "PSA.23.1.s1", ["PSA.23.1"],
+            "दाऊद का भजन। \\q {{divine_name:प्रभु|याहवे}} मेरे चरवाहे हैं; "
+            "\\q मुझे कभी किसी चीज़ की कमी नहीं होगी।",
+        )], "भजन संहिता")
+        self.assertEqual(
+            layout(source, 23, source.chapters()[23]),
+            "<p><em>दाऊद का भजन।</em></p>"
+            "<p>प्रभु मेरे चरवाहे हैं;<br>मुझे कभी किसी चीज़ की कमी नहीं होगी।</p>",
+        )
+
+    def test_a_title_of_several_sentences_is_peeled_whole(self):
+        source = self.source("PSA", [record(
+            "PSA.122.1.s1", ["PSA.122.1"],
+            "चढ़ाई का गीत। दाऊद का। \\q मेरा मन आनंद से भर गया।",
+        )], "भजन संहिता")
+        self.assertEqual(
+            layout(source, 122, source.chapters()[122]),
+            "<p><em>चढ़ाई का गीत। दाऊद का।</em></p><p>मेरा मन आनंद से भर गया।</p>",
+        )
+
+    def test_a_first_line_that_only_names_a_prayer_stays_in_the_psalm(self):
+        source = self.source("PSA", [record(
+            "PSA.143.1.s1", ["PSA.143.1"],
+            "दाऊद का भजन। \\q हे प्रभु, मेरी प्रार्थना सुन; \\q मेरी पुकार पर कान लगा।",
+        )], "भजन संहिता")
+        self.assertEqual(
+            layout(source, 143, source.chapters()[143]),
+            "<p><em>दाऊद का भजन।</em></p>"
+            "<p>हे प्रभु, मेरी प्रार्थना सुन;<br>मेरी पुकार पर कान लगा।</p>",
+        )
+
+    def test_marks_endings_take_their_hindi_note(self):
+        source = self.source("MRK", [
+            record("MRK.16.8.s1", ["MRK.16.8"], "वे डरी हुई थीं।"),
+            record("MRK.16.8.s2", ["MRK.16.8"], "[एक छोटा अंत।]"),
+        ], "मरकुस")
+        html = layout(source, 16, source.chapters()[16])
+        self.assertIn("<em>मरकुस की सबसे पुरानी पांडुलिपियाँ 16:8 पर समाप्त होती हैं।", html)
+        self.assertIn("<blockquote><p>[एक छोटा अंत।]", html)
+
+
 class ChineseEditionTests(SimpleTestCase):
     """`--language zh`: written without spaces, so nothing joins with one."""
 
