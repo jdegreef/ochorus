@@ -2877,6 +2877,15 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "before dawn, one upstairs window lit and the morning star low in the "
         "east: Bounds at prayer from four in the morning. No likeness.",
     ),
+    # Learning to Pray with Praying Hyde (Ochorus Original, 2026-12-06), Vol. 6
+    # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
+    # scripts/original_grounds/learning_to_pray_hyde.py.
+    "learning-to-pray-with-praying-hyde": Original(
+        "a6a7e404f7fa0915f3069a7793f196c86862fb1543a898a06ee3a51b0def7f2b",
+        "A Punjab village of flat-roofed mud houses among palms at the end of a "
+        "night, one doorway still lit and the sunrise coming up amber over the "
+        "plain: Hyde praying through the night until the dawn. No likeness.",
+    ),
     # Learning to Pray with Susanna Wesley (Ochorus Original, 2026-12-03), Vol. 4
     # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
     # scripts/original_grounds/learning_to_pray_wesley.py.

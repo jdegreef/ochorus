@@ -2,7 +2,8 @@
 manuscript: Volume 1 is *Learning to Pray with George Müller*, Volume 2
 *Learning to Pray with Hudson Taylor*, Volume 3 *Learning to Pray with
 Andrew Murray*, Volume 4 *Learning to Pray with Susanna Wesley*, Volume 5
-*Learning to Pray with E. M. Bounds*.
+*Learning to Pray with E. M. Bounds*, Volume 6 *Learning to Pray with Praying
+Hyde*.
 
 A series for adults in which each volume follows one great man or woman of
 prayer through their whole life and lets them speak in their own words. Volume 1
@@ -57,6 +58,14 @@ introductions (1920, 1921) and Claude Chilton's foreword (1929). Details
 known only from later biographers (California, Franklin, his sons' deaths)
 are told as later accounts, and his Confederate service is named plainly.
 
+Volume 6 follows John Hyde in five parts (named in its Introduction). His life
+and words come from Francis McGaw's *Praying Hyde* (1923), the reminiscences of
+Pengwern Jones and R. McCheyne Paterson collected by E. G. Carré (1923),
+Griswold's 1912 obituary and J. Wilbur Chapman (1917), cross-checked against the
+library's *Portraits of Courage* biography. The soul-a-day figures, the thirty
+days and the "moved heart" are told as memories, and he dies at Northampton,
+not Clifton Springs.
+
 Volume 7 follows the same shape in five parts (named in its Introduction) and
 quotes Mary Slessor from her letters as W. P. Livingstone printed them (*Mary
 Slessor of Calabar*, 1916), with Mary Kingsley's eyewitness account (*Travels
@@ -69,6 +78,7 @@ she did not end twin-killing on her own.
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 3
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 4
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 5
+    DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 6
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 7
 """
 
@@ -486,6 +496,80 @@ VOLUMES: dict[int, dict[str, object]] = {
                 {
                     "question": "Which Bible translation does it use?",
                     "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Bounds quotes Scripture in his own words, his wording is kept.",
+                },
+            ],
+        },
+    },
+    6: {
+        "slug": "learning-to-pray-with-praying-hyde",
+        "book": {
+            "publication_year": 2026,
+            "title": "Learning to Pray with Praying Hyde",
+            "subtitle": "Twenty lessons from a life of prayer in the Punjab",
+            "cover_url": "/covers/art/learning-to-pray-with-praying-hyde.jpg",
+            "cover_color": covers.ink_safe("#2a2418"),  # a lamp in a mud-walled room at night
+            "description": (
+                "Learn to pray by walking with John Hyde, the slow-spoken, half-deaf American "
+                "missionary whom his friends in India called Praying Hyde. Twenty chapters follow "
+                "his life from a minister's home in Illinois to the villages of the Punjab: a "
+                "settled call, a stinging letter, ten slow years, a prayer union, the prayer room "
+                "at Sialkot, souls named one by one, the garment of praise, and a death full of "
+                "thanksgiving. Each chapter ends with a practice, a prayer and questions."
+            ),
+            "about_html": (
+                "<p>At the conventions in Sialkot, in the Punjab, a tall American missionary "
+                "spent whole nights on his face in a room set apart for prayer. He was slow of "
+                "speech, partly deaf and shy, and for his first ten years in India his work "
+                "seemed to bear little fruit. Yet his friends came to call him Praying Hyde, and "
+                "his prayers for people by name changed lives across the Punjab. This book "
+                "invites you to learn to pray alongside him. It is Volume 6 of Learning to Pray "
+                "With, an Ochorus series in which each book walks with one great man or woman "
+                "of prayer.</p>"
+                "<p>Its twenty chapters move in five parts. Called on His Knees follows a "
+                "father's prayer for workers, a call settled in prayer, a letter on the ship and "
+                "a sin that had not been taken away. The Slow Years follows a decade of quiet "
+                "work and a small prayer union with a half-hour rule. The Prayer Room follows the "
+                "Sialkot conventions, where Hyde learned to put the Holy Spirit first and to "
+                "carry the burden of souls. Souls and Praise follows the years of fruit around "
+                "Moga: the one who was missing, a rebuke in the middle of a prayer, the garment "
+                "of praise and a prodigal's tears. Victory follows him to the cross, through "
+                "his last week of intercession in England and to a death full of praise.</p>"
+                "<p>Every chapter opens with a scene from Hyde's life, draws out three lessons, "
+                "brings them into the reader's own life, and ends with a practice for the week, a "
+                "written prayer and five questions for reflection or discussion. Hyde and his "
+                "friends speak in their own words from the memoirs of Francis McGaw, Pengwern "
+                "Jones and R. McCheyne Paterson, who knew him. A timeline and a list of sources "
+                "are at the back. Scripture is quoted from the Open Word Bible (OWB), Balanced "
+                "edition, which is dedicated to the public domain.</p>"
+            ),
+            "qa": [
+                {
+                    "question": "What is Learning to Pray with Praying Hyde about?",
+                    "answer": "How John Hyde learned to pray, and how we can learn from him. Twenty chapters follow his life from his birth in Illinois in 1865 to his death in Massachusetts in 1912 and draw lessons on praying for workers, settling a call in prayer, dealing with sin, slow years, the Holy Spirit's leading, intercession behind the scenes, praying for people by name, thanksgiving, the cross and dying well.",
+                },
+                {
+                    "question": "What is the Learning to Pray With series?",
+                    "answer": "A series of books on prayer, each built around one great man or woman of prayer. Each book follows one life from beginning to end, lets the person speak in their own words, and turns what they learned into practices for today. This sixth volume walks with John Hyde.",
+                },
+                {
+                    "question": "How is each chapter laid out?",
+                    "answer": "Each chapter opens with a scene from Hyde's life and its background, draws out three lessons under What Was Happening, brings them into the present in Then and Now, and ends with a practice for the week, a written prayer and five questions for reflection or discussion.",
+                },
+                {
+                    "question": "How should I read it?",
+                    "answer": "One chapter a week works best. Read the chapter early in the week, do the practice each day, and come back to the questions at the end of the week. A full biography of Hyde is free to read for anyone who wants to know more of his story.",
+                },
+                {
+                    "question": "Can I read it with a small group?",
+                    "answer": "Yes. The five questions at the end of every chapter are written to start a conversation, and the weekly practices can be shared and reported on when the group meets.",
+                },
+                {
+                    "question": "Are the stories about Praying Hyde true?",
+                    "answer": "They come from the memoirs of friends who knew him, Francis McGaw, Pengwern Jones and R. McCheyne Paterson, and from records of his church. Some famous details, such as the soul a day and the doctor who found his heart moved, rest on a single friend's memory, and the book says so plainly. It also corrects the common mistake that he died at Clifton Springs.",
+                },
+                {
+                    "question": "Which Bible translation does it use?",
+                    "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Hyde or his friends quote Scripture in their own words, their wording is kept.",
                 },
             ],
         },
