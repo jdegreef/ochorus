@@ -46,18 +46,15 @@ const COVERS_PY = readFileSync(
 /** The PLATE's scrim layer, read out of `covers.py` — bands, floor, strength,
  *  ceiling. Two bands: the byline and the mark, which never move. */
 function pythonCurve() {
-	const bands = [...COVERS_PY.matchAll(/\((0\.\d+), (0\.\d+), (0\.\d+)\)/g)].map(
-		([, c, h, p]) => [Number(c), Number(h), Number(p)] as [number, number, number]
-	);
+	const bands = [...COVERS_PY.matchAll(/\((0\.\d+), (0\.\d+), (0\.\d+)\)/g)]
+		.map(([, c, h, p]) => [Number(c), Number(h), Number(p)] as [number, number, number]);
 	expect(bands.length, 'covers.py no longer declares the byline and mark scrim bands').toBe(2);
 	const num = (name: string) => {
 		const m = new RegExp(`^${name} = ([\\d.]+)`, 'm').exec(COVERS_PY);
 		expect(m, `covers.py no longer declares ${name}`).not.toBeNull();
 		return Number(m![1]);
 	};
-	const floor = num('_SCRIM_FLOOR'),
-		strength = num('_SCRIM_STRENGTH'),
-		ceiling = num('_SCRIM_CEILING');
+	const floor = num('_SCRIM_FLOOR'), strength = num('_SCRIM_STRENGTH'), ceiling = num('_SCRIM_CEILING');
 	return (f: number) => {
 		let a = floor;
 		for (const [centre, half, peak] of bands) {
@@ -89,14 +86,10 @@ describe('the scrim over a painting', () => {
 		// every 2.5% keeps this under 0.02; a 5% sampling missed by 0.048, which
 		// is enough to cost a painting its contrast.
 		const curve = pythonCurve();
-		let worst = 0,
-			at = 0;
+		let worst = 0, at = 0;
 		for (const [pos, alpha] of cssStops()) {
 			const d = Math.abs(alpha - curve(pos));
-			if (d > worst) {
-				worst = d;
-				at = pos;
-			}
+			if (d > worst) { worst = d; at = pos; }
 		}
 		expect(
 			worst,
@@ -113,19 +106,11 @@ describe('the scrim over a painting', () => {
 		// above the type it would dim the title it exists to protect; unscaled it
 		// would ignore the painting's measured strength; under a layout's paper it
 		// would darken a composition that sets dark ink and has no scrim.
-		const rule = /\n\.cover-plate\.over-art \.cover-type \.middle::after \{([\s\S]*?)\n\}/.exec(
-			COVER_CSS
-		)![1];
+		const rule = /\n\.cover-plate\.over-art \.cover-type \.middle::after \{([\s\S]*?)\n\}/.exec(COVER_CSS)![1];
 		expect(rule).toMatch(/z-index: -1;/);
-		expect(rule).toMatch(
-			/opacity: calc\(var\(--scrim-strength, 1\) \* var\(--script-scrim, 1\)\);/
-		);
-		expect(COVER_CSS).toMatch(
-			/\.cover-plate\.over-art:not\(\.has-layout, \.ink-dark\) \.cover-type \.middle \{[^}]*isolation: isolate;/
-		);
-		expect(COVER_CSS).toMatch(
-			/\.cover-plate\.over-art\.ink-dark \.cover-type \.middle::after \{\s*display: none;/
-		);
+		expect(rule).toMatch(/opacity: calc\(var\(--scrim-strength, 1\) \* var\(--script-scrim, 1\)\);/);
+		expect(COVER_CSS).toMatch(/\.cover-plate\.over-art:not\(\.has-layout, \.ink-dark\) \.cover-type \.middle \{[^}]*isolation: isolate;/);
+		expect(COVER_CSS).toMatch(/\.cover-plate\.over-art\.ink-dark \.cover-type \.middle::after \{\s*display: none;/);
 		expect(COVER_CSS).toMatch(/\.cover-plate\.over-art\.has-layout \.cover-type \.middle::after,/);
 	});
 
@@ -134,12 +119,8 @@ describe('the scrim over a painting', () => {
 		// title block's darkness comes from the band above; flatten this back into
 		// an even ramp and the paintings go dark again.
 		const stops = cssStops();
-		const at = (f: number) =>
-			stops.reduce((b, s) => (Math.abs(s[0] - f) < Math.abs(b[0] - f) ? s : b))[1];
-		for (const [name, pos] of [
-			['byline', 0.13],
-			['mark', 0.91]
-		] as const) {
+		const at = (f: number) => stops.reduce((b, s) => (Math.abs(s[0] - f) < Math.abs(b[0] - f) ? s : b))[1];
+		for (const [name, pos] of [['byline', 0.13], ['mark', 0.91]] as const) {
 			expect(at(pos), `the scrim has no peak over the ${name}`).toBeGreaterThan(0.55);
 		}
 		for (const gap of [0.29, 0.49, 0.73]) {

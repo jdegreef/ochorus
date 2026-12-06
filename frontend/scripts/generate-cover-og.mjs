@@ -89,7 +89,14 @@
  * this whole script exists to repair.
  */
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import {
+	existsSync,
+	mkdirSync,
+	readFileSync,
+	readdirSync,
+	statSync,
+	writeFileSync
+} from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 
@@ -100,7 +107,13 @@ import sharp from 'sharp';
 // it, and nothing type-checks this file. Both modules are import-free at
 // runtime for exactly this reason — see `coverStyles.ts`'s header and
 // `nodeLoadable.test.ts`.
-import { TWIN_HEIGHT, TWIN_WIDTH, hasTwin, isArtCover, twinUrl } from '../src/lib/coverArt.ts';
+import {
+	TWIN_HEIGHT,
+	TWIN_WIDTH,
+	hasTwin,
+	isArtCover,
+	twinUrl
+} from '../src/lib/coverArt.ts';
 // The cover's type, as markup — the same tree `BookCover` renders, stated once
 // so `coverMarkupParity.test.ts` can hold the two renderers against each other.
 // It used to be hand-built below, and had drifted into a card with no
@@ -183,39 +196,22 @@ const SLICED = {
 // ~940 twins for no visible change. PRE_SPLIT is that order; an import it does
 // not name (a face added later) keeps its place after them.
 const PRE_SPLIT = [
-	'amiri/400',
-	'amiri/700',
-	'tiro-devanagari-hindi/400',
-	'martel/600',
-	'old-standard-tt/400',
-	'old-standard-tt/700',
-	'pt-serif/400',
-	'pt-serif/700',
-	'noto-serif-ethiopic/400',
-	'noto-serif-ethiopic/700',
-	'noto-sans-ethiopic/400',
-	'noto-sans-arabic/400',
-	'noto-sans-arabic/700',
-	'noto-sans-devanagari/400',
-	'noto-sans-devanagari/700',
-	'pt-sans/400',
-	'pt-sans/700'
+	'amiri/400', 'amiri/700', 'tiro-devanagari-hindi/400', 'martel/600',
+	'old-standard-tt/400', 'old-standard-tt/700', 'pt-serif/400', 'pt-serif/700',
+	'noto-serif-ethiopic/400', 'noto-serif-ethiopic/700', 'noto-sans-ethiopic/400',
+	'noto-sans-arabic/400', 'noto-sans-arabic/700', 'noto-sans-devanagari/400',
+	'noto-sans-devanagari/700', 'pt-sans/400', 'pt-sans/700'
 ];
 const rank = (spec) => {
 	const i = PRE_SPLIT.findIndex((p) => spec.endsWith(`/${p}.css`));
 	return i === -1 ? PRE_SPLIT.length : i;
 };
-const importsOf = (css) =>
-	[...css.matchAll(/@import '(@fontsource[^']+)'/g)].map(([, spec]) => spec);
+const importsOf = (css) => [...css.matchAll(/@import '(@fontsource[^']+)'/g)].map(([, spec]) => spec);
 const sheetCss = (f) => readFileSync(resolve(HERE, '../src/lib', f), 'utf8');
 const FACE_IMPORTS = [
 	...importsOf(APP_CSS),
 	...readdirSync(resolve(HERE, '../src/lib'))
-		.filter(
-			(f) =>
-				/^fonts-[a-z-]+\.css$/.test(f) &&
-				![...Object.values(SLICED).map((x) => x.sheet), 'fonts-reader.css'].includes(f)
-		)
+		.filter((f) => /^fonts-[a-z-]+\.css$/.test(f) && ![...Object.values(SLICED).map((x) => x.sheet), 'fonts-reader.css'].includes(f))
 		.flatMap((f) => importsOf(sheetCss(f)))
 		.sort((a, b) => rank(a) - rank(b)),
 	...importsOf(sheetCss('fonts-reader.css'))
@@ -281,96 +277,84 @@ function authors() {
  */
 function needTwins() {
 	const people = authors();
-	return (
-		readdirSync(resolve(CONTENT, 'books'))
-			.filter((f) => f.endsWith('.json'))
-			.sort()
-			.flatMap((file) => JSON.parse(readFileSync(resolve(CONTENT, 'books', file), 'utf8')))
-			.filter((row) => row.model === 'library.book')
-			.map(({ fields }) => {
-				const author = people.get(fields.author[0]) ?? {
-					slug: fields.author[0],
-					name: fields.author[0],
-					birth_year: null
-				};
-				const cover = fields.cover_url || '';
-				const script = scriptOf(fields.language || 'en');
-				const language = fields.language || 'en';
-				return {
-					slug: fields.slug,
-					// The title the cover SETS, as the component chooses it — and so the
-					// one the manifest digests, which `tests_fixture` recomputes.
-					title: coverTitle(fields),
-					subtitle: fields.subtitle || '',
-					// The byline the cover sets (`BookCover`): the person a book is
-					// about when it names one, else its author.
-					author: fields.cover_byline || coverName(author.slug, language) || author.name,
-					// The card is set in the style the cover is set in — one table, read
-					// from the app's own module rather than restated here.
-					style: coverStyleFor(eraOf(author.birth_year), author.slug, fields.slug),
-					// The address set where the mark goes, for a work with its own home.
-					sitemark: siteMarkFor(author.slug),
-					// Its series numeral, in the edition's digits — the same call the
-					// component makes, so a card and a page cannot number a book apart.
-					volume: coverVolume(
-						fields.series_position,
-						baseEdition(fields.language || 'en'),
-						author.slug
-					),
-					cover,
-					// The edition's language, and the script its type is set in — both
-					// through the app's own table. Only English books get a twin today,
-					// so these are `en`/null for every card this script currently draws;
-					// they are read rather than hardcoded so that the day a translated
-					// edition gets one, it is set in its own face rather than silently
-					// in Latin.
-					language,
-					script,
-					// And the FACES it needs, which is a different question: see
-					// `faceScriptOf`. Korean and Amharic need no correcting, so `script`
-					// is null for them, and still need a face that can draw their title.
-					face: faceScriptOf(language),
-					// Where this edition's card lives, and what names it in the manifest.
-					// English keeps the historic root path so cards already shared do not
-					// 404; every other language sits under its own directory. The same
-					// layout `covers.cover_path` gives a plate, for the same reason.
-					twin: twinPath(fields.slug, fields.language || 'en'),
-					// Which tier, through the app's own predicates rather than a fourth
-					// hand-written copy of "what is a painting".
-					art: isArtCover(cover),
-					// And how far its scrim is scaled — the same table the component
-					// reads. A card drawn without this wears the strength the palest
-					// painting in the library needs.
-					scrim: scrimStrength(fields.slug),
-					// And how far a dark painting is brightened, from the same table.
-					lift: isArtCover(cover) ? groundLift(fields.slug) : 1,
-					// A biography's medallion: the file under static/, inlined when drawn.
-					medallion: medallionFor(fields.slug),
-					// A painting's composition; a plate takes none.
-					layout: isArtCover(cover)
-						? coverLayoutFor(author.slug, script, fields.slug, fields.title)
-						: null
-				};
-			})
-			// How far a laid-out painting is cropped past its scan border — the
-			// component asks only for a layout, so this does too.
-			.map((b) => ({ ...b, bar: b.layout ? groundBar(b.cover) : b.art ? framedBar(b.cover) : 0 }))
-			// Framed type set from the top (the Key Teachings) — the component's call.
-			.map((b) => ({ ...b, top: b.art && typeTopFor(b.slug, b.layout) }))
-			// Dark ink over a pale ground (Sons and Daughters of the King).
-			.map((b) => ({ ...b, dark: b.art && inkDarkFor(b.slug, b.layout) }))
-			// A title in small capitals — the component's call.
-			.map((b) => ({ ...b, caps: smallCapsFor(b.slug) }))
-			// A scrim in the picture's own colour, and a paper matte — the component's calls.
-			.map((b) => ({
-				...b,
-				tint: b.art ? scrimTintFor(b.slug) : null,
-				matte: b.art && !b.layout && matteFor(b.slug)
-			}))
-			// A Japanese title set down the cover — the component's call.
-			.map((b) => ({ ...b, vertical: b.art && !b.layout && verticalTitleFor(b.slug, b.script) }))
-			.filter((b) => hasTwin(b.cover))
-	);
+	return readdirSync(resolve(CONTENT, 'books'))
+		.filter((f) => f.endsWith('.json'))
+		.sort()
+		.flatMap((file) => JSON.parse(readFileSync(resolve(CONTENT, 'books', file), 'utf8')))
+		.filter((row) => row.model === 'library.book')
+		.map(({ fields }) => {
+			const author = people.get(fields.author[0]) ?? {
+				slug: fields.author[0],
+				name: fields.author[0],
+				birth_year: null
+			};
+			const cover = fields.cover_url || '';
+			const script = scriptOf(fields.language || 'en');
+			const language = fields.language || 'en';
+			return {
+				slug: fields.slug,
+				// The title the cover SETS, as the component chooses it — and so the
+				// one the manifest digests, which `tests_fixture` recomputes.
+				title: coverTitle(fields),
+				subtitle: fields.subtitle || '',
+				// The byline the cover sets (`BookCover`): the person a book is
+				// about when it names one, else its author.
+				author: fields.cover_byline || coverName(author.slug, language) || author.name,
+				// The card is set in the style the cover is set in — one table, read
+				// from the app's own module rather than restated here.
+				style: coverStyleFor(eraOf(author.birth_year), author.slug, fields.slug),
+				// The address set where the mark goes, for a work with its own home.
+				sitemark: siteMarkFor(author.slug),
+				// Its series numeral, in the edition's digits — the same call the
+				// component makes, so a card and a page cannot number a book apart.
+				volume: coverVolume(fields.series_position, baseEdition(fields.language || 'en'), author.slug),
+				cover,
+				// The edition's language, and the script its type is set in — both
+				// through the app's own table. Only English books get a twin today,
+				// so these are `en`/null for every card this script currently draws;
+				// they are read rather than hardcoded so that the day a translated
+				// edition gets one, it is set in its own face rather than silently
+				// in Latin.
+				language,
+				script,
+				// And the FACES it needs, which is a different question: see
+				// `faceScriptOf`. Korean and Amharic need no correcting, so `script`
+				// is null for them, and still need a face that can draw their title.
+				face: faceScriptOf(language),
+				// Where this edition's card lives, and what names it in the manifest.
+				// English keeps the historic root path so cards already shared do not
+				// 404; every other language sits under its own directory. The same
+				// layout `covers.cover_path` gives a plate, for the same reason.
+				twin: twinPath(fields.slug, fields.language || 'en'),
+				// Which tier, through the app's own predicates rather than a fourth
+				// hand-written copy of "what is a painting".
+				art: isArtCover(cover),
+				// And how far its scrim is scaled — the same table the component
+				// reads. A card drawn without this wears the strength the palest
+				// painting in the library needs.
+				scrim: scrimStrength(fields.slug),
+				// And how far a dark painting is brightened, from the same table.
+				lift: isArtCover(cover) ? groundLift(fields.slug) : 1,
+				// A biography's medallion: the file under static/, inlined when drawn.
+				medallion: medallionFor(fields.slug),
+				// A painting's composition; a plate takes none.
+				layout: isArtCover(cover) ? coverLayoutFor(author.slug, script, fields.slug, fields.title) : null
+			};
+		})
+		// How far a laid-out painting is cropped past its scan border — the
+		// component asks only for a layout, so this does too.
+		.map((b) => ({ ...b, bar: b.layout ? groundBar(b.cover) : b.art ? framedBar(b.cover) : 0 }))
+		// Framed type set from the top (the Key Teachings) — the component's call.
+		.map((b) => ({ ...b, top: b.art && typeTopFor(b.slug, b.layout) }))
+		// Dark ink over a pale ground (Sons and Daughters of the King).
+		.map((b) => ({ ...b, dark: b.art && inkDarkFor(b.slug, b.layout) }))
+		// A title in small capitals — the component's call.
+		.map((b) => ({ ...b, caps: smallCapsFor(b.slug) }))
+		// A scrim in the picture's own colour, and a paper matte — the component's calls.
+		.map((b) => ({ ...b, tint: b.art ? scrimTintFor(b.slug) : null, matte: b.art && !b.layout && matteFor(b.slug) }))
+		// A Japanese title set down the cover — the component's call.
+		.map((b) => ({ ...b, vertical: b.art && !b.layout && verticalTitleFor(b.slug, b.script) }))
+		.filter((b) => hasTwin(b.cover));
 }
 
 /** (key, file) for one edition's twin, from the URL the app resolves — so the
@@ -489,31 +473,29 @@ function buildFontCss(face) {
 	const faces = FACE_IMPORTS.flatMap((spec) => {
 		const file = sheetFile(spec);
 		const dir = dirname(file);
-		return (
-			readFileSync(file, 'utf8')
-				.split('@font-face')
-				.slice(1)
-				.map((block) => `@font-face${block.slice(0, block.indexOf('}') + 1)}`)
-				// One block per subset, per style: the card's subsets, upright only,
-				// and only a family some cover can name.
-				.filter((block) => {
-					const hit = wantedSubset.exec(block);
-					if (hit) subsetsSeen.add(hit[1]);
-					return hit !== null;
-				})
-				.filter((block) => !/font-style:\s*italic/.test(block))
-				.filter((block) => wanted.has(/font-family:\s*'([^']+)'/.exec(block)?.[1] ?? ''))
-				.map((block) =>
-					block
-						// woff2 only, and inlined: Chromium is rendering a string here,
-						// with no directory for a relative url() to resolve against.
-						.replace(/,\s*url\(\.\/files\/[^)]+\)\s*format\('woff'\)/g, '')
-						.replace(
-							/url\(\.\/files\/([^)]+)\)/g,
-							(_m, name) => `url(${dataUri(resolve(dir, 'files', name), 'font/woff2')})`
-						)
-				)
-		);
+		return readFileSync(file, 'utf8')
+			.split('@font-face')
+			.slice(1)
+			.map((block) => `@font-face${block.slice(0, block.indexOf('}') + 1)}`)
+			// One block per subset, per style: the card's subsets, upright only,
+			// and only a family some cover can name.
+			.filter((block) => {
+				const hit = wantedSubset.exec(block);
+				if (hit) subsetsSeen.add(hit[1]);
+				return hit !== null;
+			})
+			.filter((block) => !/font-style:\s*italic/.test(block))
+			.filter((block) => wanted.has(/font-family:\s*'([^']+)'/.exec(block)?.[1] ?? ''))
+			.map((block) =>
+				block
+					// woff2 only, and inlined: Chromium is rendering a string here,
+					// with no directory for a relative url() to resolve against.
+					.replace(/,\s*url\(\.\/files\/[^)]+\)\s*format\('woff'\)/g, '')
+					.replace(
+						/url\(\.\/files\/([^)]+)\)/g,
+						(_m, name) => `url(${dataUri(resolve(dir, 'files', name), 'font/woff2')})`
+					)
+			);
 	});
 
 	// Compared as SETS, not counts: a family ships one block per subset, so
@@ -624,7 +606,8 @@ function slicesOf(face) {
 							.replace(/,\s*url\(\.\/files\/[^)]+\)\s*format\('woff'\)/g, '')
 							.replace(
 								/url\(\.\/files\/([^)]+)\)/g,
-								(_m, name) => `url(${dataUri(resolve(dirname(file), 'files', name), 'font/woff2')})`
+								(_m, name) =>
+									`url(${dataUri(resolve(dirname(file), 'files', name), 'font/woff2')})`
 							);
 						return css;
 					}
@@ -716,7 +699,10 @@ const LOCKUP = readFileSync(resolve(HERE, '../src/lib/brand/ochorus-lockup.svg')
  * half it can actually derive.
  */
 function inputs(book, ground) {
-	return Buffer.concat([ground, Buffer.from(`\0${book.title}\0${book.subtitle}\0${book.author}`)]);
+	return Buffer.concat([
+		ground,
+		Buffer.from(`\0${book.title}\0${book.subtitle}\0${book.author}`)
+	]);
 }
 
 /**
@@ -736,10 +722,7 @@ function inputs(book, ground) {
  */
 /** The ground's own custom properties, as `BookCover` writes them. */
 function groundStyle(book) {
-	const style = [
-		book.bar ? `--ground-bar: ${book.bar}` : '',
-		book.lift !== 1 ? `--ground-lift: ${book.lift}` : ''
-	]
+	const style = [book.bar ? `--ground-bar: ${book.bar}` : '', book.lift !== 1 ? `--ground-lift: ${book.lift}` : '']
 		.filter(Boolean)
 		.join('; ');
 	return style ? ` style="${style}"` : '';
@@ -1108,9 +1091,7 @@ async function main() {
 			continue;
 		}
 
-		browser ??= await chromium.launch(
-			process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {}
-		);
+		browser ??= await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
 		page ??= await browser.newPage({
 			viewport: { width: WIDTH, height: HEIGHT },
 			deviceScaleFactor: 1
@@ -1159,7 +1140,7 @@ async function main() {
 					'they were drawn with (both checked by coverOgManifest.test.ts). ' +
 					'`script`, `fonts`, `art`, `scrim`, `layout` are the rest of what a card is ' +
 					'made from, read back by the skip so a change to any of them redraws. ' +
-					"`rows` and `middle` (framed paintings only) are where each edition's white ink " +
+					'`rows` and `middle` (framed paintings only) are where each edition\'s white ink ' +
 					'landed and the block its scrim band hangs off, measured in the browser; ' +
 					'the scrim tuner and the contrast gate read them.',
 				// THE COMPOSITION, so a change to it cannot ship without a redraw.
