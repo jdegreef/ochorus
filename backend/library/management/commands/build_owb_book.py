@@ -507,6 +507,38 @@ LANGUAGES = {
         ),
         defaults={"deity_pronoun": 1},
     ),
+    # OWB's own Hindi notes (`i18n/hi.json` disputed_note, disputed_note_mark),
+    # with the book left to {book}. Hindi writes no capitals, so OWB-hi sets
+    # no pronoun for God apart; the default is kept to match the bundled text.
+    "hi": Language(
+        introduction="भूमिका",
+        conclusion="उपसंहार",
+        attribution=(
+            "पवित्रशास्त्र Open Word Bible ({site}) से, हिन्दी, संतुलित स्तर, "
+            "commit {commit}: CC0 1.0 के अंतर्गत सार्वजनिक डोमेन को समर्पित। "
+            "भूमिका और उपसंहार Ochorus ने लिखे हैं।"
+        ),
+        disputed_note=(
+            "{book} की सबसे पुरानी पांडुलिपियों में {ref} नहीं है। अधिकांश बाइबलें "
+            "इसे छापती हैं, जैसे यहाँ, कोष्ठक में अलग करके।"
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "मरकुस की सबसे पुरानी पांडुलिपियाँ 16:8 पर समाप्त होती हैं। उसके बाद के "
+            "दो अंत, एक छोटा और 16:9–20 वाला लंबा अंत, बाद में जोड़े गए। अधिकांश "
+            "बाइबलें इन्हें छापती हैं, जैसे यहाँ, कोष्ठक में अलग करके।"
+        )},
+        # "संगीत-निर्देशक के लिए।", "दाऊद का भजन।", "चढ़ाई का गीत।", "दाऊद का।",
+        # "कोरह के पुत्रों का मस्कील।", "दाऊद का भजन, जब …।": one sentence each,
+        # ending in the danda. No comma may come before the keyword, so a first
+        # line that only mentions one (Psalm 143's "हे प्रभु, मेरी प्रार्थना
+        # सुन; …") is left in the psalm.
+        psalm_title=re.compile(
+            r"(?:संगीत-निर्देशक के लिए"
+            r"|[^।!?\n,;]*(?:भजन|गीत|प्रार्थना|मस्कील|मिक्ताम|शिग्गायोन)(?:,[^।!?\n]*)?"
+            r"|[^।!?\n,;]* का(?:,[^।!?\n]*)?)।[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+    ),
     # OWB's own Chinese notes (`i18n/zh.json` disputed_note, disputed_note_mark),
     # with the book left to {ref}. The deity pronoun stays at OWB's first
     # option, 他/你: OWB-zh sets some pronouns for God outside that setting, so

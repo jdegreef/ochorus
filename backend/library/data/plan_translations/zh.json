@@ -152,5 +152,12 @@
     "note": [
       "Job #10654, batch 2026-12-04. Backed by the-god-of-all-comfort.zh (《赐一切安慰的神》, job #10445) and he-holds-my-tomorrows.zh (《他掌管我的明天》, job #10362), both in this PR. AI-drafted."
     ]
+  },
+  "cheque-book-year": {
+    "title": "与《信心银行的支票簿》同行一年",
+    "description": "司布真每日的应许：一年中每一天一个神的应许，并附一段短短的话，讲如何凭信心领受它。任何一天都可以开始：第一天读1月1日的内容，之后每天读下一篇。每天一两分钟。",
+    "note": [
+      "Batch 2026-12-05b. Backed by cheque-book.zh (《信心银行的支票簿》, job #10411, this PR). AI-drafted."
+    ]
   }
 }
