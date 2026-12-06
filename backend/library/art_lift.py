@@ -59,6 +59,7 @@ ART_LIFT: dict[str, float] = {
     "learning-to-pray-with-e-m-bounds": 1.45,
     "learning-to-pray-with-george-muller": 1.45,
     "learning-to-pray-with-hudson-taylor": 1.45,
+    "learning-to-pray-with-mary-slessor": 1.45,
     "learning-to-pray-with-praying-hyde": 1.45,
     "learning-to-pray-with-susanna-wesley": 1.45,
     "letters-of-jerome": 1.20,

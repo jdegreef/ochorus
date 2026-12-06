@@ -66,12 +66,20 @@ library's *Portraits of Courage* biography. The soul-a-day figures, the thirty
 days and the "moved heart" are told as memories, and he dies at Northampton,
 not Clifton Springs.
 
+Volume 7 follows the same shape in five parts (named in its Introduction) and
+quotes Mary Slessor from her letters as W. P. Livingstone printed them (*Mary
+Slessor of Calabar*, 1916), with Mary Kingsley's eyewitness account (*Travels
+in West Africa*, 1897). Sayings that later books put in her mouth ("God and one
+are always a majority") are not used as hers, and the book says plainly that
+she did not end twin-killing on her own.
+
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 1
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 2
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 3
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 4
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 5
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 6
+    DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 7
 """
 
 from __future__ import annotations
@@ -562,6 +570,82 @@ VOLUMES: dict[int, dict[str, object]] = {
                 {
                     "question": "Which Bible translation does it use?",
                     "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Hyde or his friends quote Scripture in their own words, their wording is kept.",
+                },
+            ],
+        },
+    },
+    7: {
+        "slug": "learning-to-pray-with-mary-slessor",
+        "book": {
+            "publication_year": 2026,
+            "title": "Learning to Pray with Mary Slessor",
+            "subtitle": "Twenty lessons from a life of answered prayer",
+            "cover_url": "/covers/art/learning-to-pray-with-mary-slessor.jpg",
+            "cover_color": covers.ink_safe("#22301f"),  # a lamp-lit mission house in the forest
+            "description": (
+                "Learn to pray by walking with Mary Slessor, the Dundee mill girl who became a "
+                "missionary in Calabar, in what is now Nigeria, and lived for forty years among "
+                "the people of Okoyong and the Enyong Creek. Twenty chapters follow her life from "
+                "a drunkard's home to a mud-walled house in the forest: a long prayer for her "
+                "father, grief, danger, empty years, twins saved and lost, and a faith she called "
+                "one long record of answered prayer. Each chapter ends with a practice, a prayer "
+                "and questions."
+            ),
+            "about_html": (
+                "<p>Sitting on a log in a forest clearing, with her rescued children working "
+                "around her and nothing in the house but breakfast, an old Scotswoman wrote that "
+                "her life was one long daily, hourly record of answered prayer. Mary Slessor had "
+                "been a mill girl in Dundee, the daughter of a drunken father. She spent nearly "
+                "forty years in Calabar, in what is now Nigeria, living among the people she "
+                "served, standing between them and the poison ordeal, sheltering twins and their "
+                "mothers, and talking to her Father in heaven about all of it. This book invites "
+                "you to learn alongside her. It is Volume 7 of Learning to Pray With, an Ochorus "
+                "series in which each book walks with one great man or woman of prayer.</p>"
+                "<p>Its twenty chapters move in five parts. A Weaver's Faith follows her "
+                "childhood in Dundee, her conversion, her years at the loom and her call to "
+                "Africa. Learning Calabar follows her first years on the coast, the people "
+                "praying to a God they did not know, the deaths of her mother and sisters, and "
+                "the prayer she asked of her friends. Into Okoyong follows her years alone in the "
+                "forest: courage, confrontation, peacemaking and a broken engagement laid on the "
+                "altar. Empty Fields follows the long years with little to show. The Pillar Leads "
+                "follows her last and most fruitful years along the Enyong Creek, her guidance, "
+                "her small prayers and her death.</p>"
+                "<p>Every chapter opens with a scene from her life, draws out three lessons, "
+                "brings them into the reader's own life, and ends with a practice for the week, a "
+                "written prayer and five questions for reflection or discussion. Mary Slessor "
+                "speaks in her own words from the letters W. P. Livingstone printed in 1916, "
+                "beside the eyewitness account of Mary Kingsley. A timeline and a list of sources "
+                "are at the back. Scripture is quoted from the Open Word Bible (OWB), Balanced "
+                "edition, which is dedicated to the public domain.</p>"
+            ),
+            "qa": [
+                {
+                    "question": "What is Learning to Pray with Mary Slessor about?",
+                    "answer": "How Mary Slessor learned to pray, and how we can learn from her. Twenty chapters follow her life from her birth in Aberdeen in 1848 to her death in Nigeria in 1915 and draw lessons on unanswered prayer, praying at work, asking for prayer, waiting, intercession, grief, courage, peacemaking, surrender, faithfulness in empty years, guidance, small things and finishing well.",
+                },
+                {
+                    "question": "What is the Learning to Pray With series?",
+                    "answer": "A series of books on prayer, each built around one great man or woman of prayer. Each book follows one life from beginning to end, lets the person speak in their own words, and turns what they learned into practices for today. This seventh volume walks with Mary Slessor.",
+                },
+                {
+                    "question": "How is each chapter laid out?",
+                    "answer": "Each chapter opens with a scene from Mary Slessor's life and its background, draws out three lessons under What Was Happening, brings them into the present in Then and Now, and ends with a practice for the week, a written prayer and five questions for reflection or discussion.",
+                },
+                {
+                    "question": "How should I read it?",
+                    "answer": "One chapter a week works best. Read the chapter early in the week, do the practice each day, and come back to the questions at the end of the week. A prayer journal helps, because many of the practices ask you to write down what you pray for and what happens.",
+                },
+                {
+                    "question": "Can I read it with a small group?",
+                    "answer": "Yes. The five questions at the end of every chapter are written to start a conversation, and the weekly practices can be shared and reported on when the group meets.",
+                },
+                {
+                    "question": "Are the stories about Mary Slessor true?",
+                    "answer": "Mary Slessor speaks for herself from her letters, as W. P. Livingstone printed them in 1916, and Mary Kingsley's account of her visit is an eyewitness record. Sayings that later books attribute to her without a source are not used as hers, and the book says plainly that the killing of twins was banned by the Efik rulers and British consuls before she arrived.",
+                },
+                {
+                    "question": "Which Bible translation does it use?",
+                    "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Mary Slessor quotes Scripture in her own words, her wording is kept.",
                 },
             ],
         },

@@ -2858,6 +2858,16 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "085d5f173671da00a075c78033f1e7e5a20e9f8b137ac230a7cf16d69144147a",
         "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
+    # Learning to Pray with Mary Slessor (Ochorus Original, 2026-12-06), Vol. 7
+    # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
+    # scripts/original_grounds/learning_to_pray_slessor.py.
+    "learning-to-pray-with-mary-slessor": Original(
+        "cb1f5c0dec835b43e0f3c080af5409769166d6877ef28ff26e4657d7d05517f2",
+        "A mud-walled mission house with an iron roof in a forest clearing on the "
+        "Enyong Creek at night, its doorway lit, oil palms round it, a young moon "
+        "above and a fallen log in the lamplight: the log she sat on to write that "
+        "her life was one long record of answered prayer. No likeness.",
+    ),
     # Learning to Pray with E. M. Bounds (Ochorus Original, 2026-12-06), Vol. 5
     # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
     # scripts/original_grounds/learning_to_pray_bounds.py.

@@ -34161,6 +34161,42 @@
 				590
 			]
 		},
+		"learning-to-pray-with-mary-slessor": {
+			"ground": "bce602bfc150239d05aa5e400e9907f0770fdf38f03548c9eccf428ab1e20d0c",
+			"style": "originals",
+			"volume": "7",
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[291, 217, 310, 261],
+					[127, 295, 473, 371],
+					[153, 361, 447, 437],
+					[105, 427, 495, 503]
+				],
+				"subtitle": [
+					[62, 562, 538, 590]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				205,
+				590
+			]
+		},
 		"learning-to-pray-with-praying-hyde": {
 			"ground": "0a2369b95a3bc87c4111c2804e495f5167c9e4bfc8b4a490d3ac572fb5386424",
 			"style": "originals",
