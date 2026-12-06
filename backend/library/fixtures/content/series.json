@@ -796,6 +796,19 @@
   "series": [
    "daughters-of-the-king"
   ],
+  "language": "ru",
+  "title": "Дочери Царя – 30 дней с Богом для девочек",
+  "description": "Тридцатидневные чтения для девочек от 9 до 12 лет: кто ты как дочь Царя, и отважные женщины Библии и истории, которые доверились Ему.",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "daughters-of-the-king"
+  ],
   "language": "sw",
   "title": "Binti za Mfalme – Siku 30 na Mungu kwa Wasichana",
   "description": "Tafakari za siku 30 kwa wasichana wenye umri wa miaka 9 hadi 12: wewe ni nani kama binti wa Mfalme, na wanawake jasiri wa Biblia na wa historia waliomtumaini Yeye.",
@@ -1556,6 +1569,19 @@
   "series": [
    "straight-talk"
   ],
+  "language": "ru",
+  "title": "Начистоту",
+  "description": "Христианская классика и подлинные жизни, пересказанные для подростков — честно и простыми словами: путник Беньяна на пути к Небесному Граду, прямые беседы Сперджена с фермы и мужчины и женщины, поставившие всё на Бога.",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "straight-talk"
+  ],
   "language": "uk",
   "title": "Відверта розмова",
   "description": "Християнська класика та правдиві життєві історії, переказані для підлітків — чесно й простими словами: Беньянів прочанин на шляху до Небесного міста, відверті бесіди Сперджена з ферми, а також чоловіки й жінки, які поставили все на Бога.",
@@ -1691,6 +1717,19 @@
   "description": "As histórias da própria Bíblia recontadas para crianças, em três partes: Histórias do Antigo Testamento, A vida de Jesus e Histórias do Novo Testamento. Cada história é curta o bastante para ser lida em voz alta na hora de dormir e termina com uma oração e perguntas para conversar juntos.",
   "created_at": "2026-11-08T00:00:00Z",
   "updated_at": "2026-11-08T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "tell-me-the-story"
+  ],
+  "language": "ru",
+  "title": "Расскажи мне историю",
+  "description": "Библейские истории, пересказанные для детей, в трёх частях: истории Ветхого Завета, жизнь Иисуса и истории Нового Завета. Каждая история достаточно короткая, чтобы прочитать её вслух перед сном, и заканчивается молитвой и вопросами для общего разговора.",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
  }
 },
 {

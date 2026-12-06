@@ -44507,6 +44507,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/daughters-of-the-king-1": {
+			"ground": "9c3ed44b7d3582cb9d6424c7eaf3efd73acc652b5ec38a72254fde363d4dca96",
+			"style": "young",
+			"volume": "1",
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/deuteronomy": {
 			"ground": "71627963ba2edc61b0cc15b789282690fdb0bc33873fc4a6054e138e3b6e5ec2",
 			"style": "devotional",
@@ -44660,6 +44675,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"ru/feasting-at-the-table": {
+			"ground": "d909868735fd225f1b1ffd8df79031a773843fee1f64ccd4f96f1a77bee4d053",
+			"style": "lettered",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[189, 103, 411, 132]
+				],
+				"title": [
+					[113, 164, 487, 270]
+				],
+				"subtitle": [
+					[135, 276, 465, 304]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				175,
+				304
+			]
 		},
 		"ru/first-epistle-of-clement": {
 			"ground": "897583e33aab590fa507b4e95aaa5572ddacc069256480379bb8dfb531c76257",
@@ -46058,6 +46106,51 @@
 				505
 			]
 		},
+		"ru/talks-to-the-farmer-teens": {
+			"ground": "93456cc4e081d3959e99f43f55bccaf513744ae256e6ea4c8d6f412e67c21865",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ru/tell-me-the-story-1": {
+			"ground": "02222f70f95cc5632ec3014093f23993e5c78733dc64c0b22023c23938975e4f",
+			"style": "young",
+			"volume": "1",
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "storybook/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ru/the-fourfold-gospel": {
+			"ground": "6f8da6fb2147b561bb4c9310b468a488f938b27296c303d8736505f1c07b8777",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/the-fundamental-doctrines-of-the-christian-faith": {
 			"ground": "129b4223f3a8453d3ceddbffca1cc5f9fd3aea2bae0d3fe3e85c8ac2ee4da427",
 			"style": "revival",
@@ -46152,6 +46245,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ru/the-key-in-my-hand": {
+			"ground": "abe277f187a638c37688f92201f2d0df661260da1d356d3cb680cfad88dcc593",
+			"style": "lettered",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[189, 103, 411, 132]
+				],
+				"title": [
+					[68, 164, 532, 270]
+				],
+				"subtitle": [
+					[211, 276, 389, 304]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				175,
+				304
+			]
 		},
 		"ru/the-life-of-trust-children": {
 			"ground": "654bbc6e6b24bc2fa29b07f555b72e6ac93fb99b882d86a3d75f86c4c96847d0",
@@ -46452,6 +46578,21 @@
 				318,
 				477
 			]
+		},
+		"ru/union-and-communion": {
+			"ground": "379452c34418c692b0783ff960348a710a905a4a87b8e3a2ba3de4c5bf7a1db4",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/waiting-on-god": {
 			"ground": "a68d748b93587b0ee6393037a32b2a59d409f6616c28892665a7e3115fd30da3",
