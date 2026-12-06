@@ -1580,6 +1580,19 @@
  "model": "library.seriestranslation",
  "fields": {
   "series": [
+   "straight-talk"
+  ],
+  "language": "zh",
+  "title": "直言不讳",
+  "description": "为青少年读者重述的基督教经典与真实人生，坦诚而浅白：班扬笔下奔向天城的天路客，司布真来自农庄的直白话语，以及那些把一切押在神身上的男男女女。",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
    "tell-me-the-story"
   ],
   "language": "am",
