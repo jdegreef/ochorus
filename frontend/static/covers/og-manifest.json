@@ -45499,6 +45499,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ru/mortification-of-sin": {
+			"ground": "c2e2ac145c32dfd07bf603a103ca69d519f7e7f49f9dfb85b7e3494fdbddc62c",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[196, 102, 404, 131]
+				],
+				"title": [
+					[129, 306, 471, 379],
+					[78, 366, 522, 439]
+				],
+				"subtitle": [
+					[118, 492, 482, 513]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				514
+			]
+		},
 		"ru/nahum": {
 			"ground": "1ef758e54775933ce03ec475256b2ef3452671eddd529a0fd6453bce3d07b3f4",
 			"style": "devotional",
@@ -45513,6 +45547,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"ru/necessity-of-prayer": {
+			"ground": "21ea715a8d4e6e12a4d2ea72b898e41ee34f5c28f25f4f873f9ea6394ab444b9",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/nehemiah": {
 			"ground": "ac314a842d40a1c1efa2fd776de05f60ccf0ca041d466c5069993235ef728084",
@@ -46058,6 +46107,38 @@
 				505
 			]
 		},
+		"ru/the-christians-secret-of-a-happy-life-4": {
+			"ground": "62f12178bb78d7a698b24c4c6e39e49770c6a517a9c8ca84e8b7aca12491abf6",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[107, 103, 493, 132]
+				],
+				"title": [
+					[52, 255, 548, 337],
+					[116, 327, 484, 409],
+					[212, 399, 388, 481]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				260,
+				537
+			]
+		},
 		"ru/the-fundamental-doctrines-of-the-christian-faith": {
 			"ground": "129b4223f3a8453d3ceddbffca1cc5f9fd3aea2bae0d3fe3e85c8ac2ee4da427",
 			"style": "revival",
@@ -46328,6 +46409,37 @@
 			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
+		},
+		"ru/the-secret-of-guidance": {
+			"ground": "634c363a86f83fd693c53b98141bf365728bea23a11d09332bf9794ae313da18",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[199, 284, 401, 372],
+					[116, 361, 484, 449]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				505
+			]
 		},
 		"ru/the-unselfishness-of-god": {
 			"ground": "ffcac0d345a06aeb63a3794b66457281686f401e046c3d62f926d5a20f88073d",
