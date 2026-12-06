@@ -19337,7 +19337,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.15,
+			"scrim": 0.2,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -29958,7 +29958,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.15,
+			"scrim": 0.2,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -39122,6 +39122,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pt/a-hidden-fire": {
+			"ground": "dfdcd3826756bb0f2b7e7e819627c89ac66d4d889fc8a8dcaff11a3872dede21",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[168, 281, 432, 357],
+					[143, 347, 457, 423]
+				],
+				"subtitle": [
+					[126, 481, 474, 509]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				509
+			]
+		},
 		"pt/a-retrospect": {
 			"ground": "01664f4222edb30c798a0e8c6d299ac6e09bb570950c197a3e0325363c009b38",
 			"style": "revival",
@@ -41021,6 +41055,41 @@
 					[84, 169, 516, 232],
 					[137, 225, 463, 288],
 					[131, 280, 469, 343]
+				],
+				"subtitle": [
+					[52, 404, 548, 432]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				432
+			]
+		},
+		"pt/key-teachings-of-george-whitefield": {
+			"ground": "1258f2df18ccbe1c5fa822d7fbef26597158f8b353d2d45093524b4c288f7fff",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.2,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[84, 169, 516, 232],
+					[137, 225, 463, 288],
+					[69, 280, 531, 343]
 				],
 				"subtitle": [
 					[52, 404, 548, 432]
@@ -43126,6 +43195,21 @@
 				454
 			]
 		},
+		"pt/the-pursuit-of-god-teens": {
+			"ground": "91bc903c5e8682c4dbc4e7702cf9f51a73c80254992f29b40589194109159c19",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"pt/the-reformed-pastor": {
 			"ground": "3ce79cb46cf8b28d9643e5289bee5f3c19c36e243c10b9e5675993702b23f66a",
 			"style": "press",
@@ -43291,6 +43375,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "linocut/navy",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pt/they-were-young-3": {
+			"ground": "6f46fe27ce31449df618ddd2df0b916954775df8b9a74ca55fc940e47b1f3c35",
+			"style": "originals",
+			"volume": "3",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/indigo",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
@@ -49501,6 +49600,42 @@
 			"middle": [
 				173,
 				404
+			]
+		},
+		"sw/key-teachings-of-george-whitefield": {
+			"ground": "261eed0f6061a7f0d1aa8eafd6ec56baa97374d9ccbd370a1e15b3e9d94f9091",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.2,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[147, 169, 453, 232],
+					[177, 225, 423, 288],
+					[69, 280, 531, 343]
+				],
+				"subtitle": [
+					[138, 404, 462, 432],
+					[128, 432, 472, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
 			]
 		},
 		"sw/key-teachings-of-jonathan-edwards": {

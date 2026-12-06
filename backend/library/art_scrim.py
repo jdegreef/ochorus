@@ -112,7 +112,7 @@ ART_SCRIM: dict[str, float] = {
     "key-teachings-of-g-k-chesterton": 0.10,
     "key-teachings-of-gareth-evans": 0.10,
     "key-teachings-of-george-macdonald": 0.35,
-    "key-teachings-of-george-whitefield": 0.15,
+    "key-teachings-of-george-whitefield": 0.20,
     "key-teachings-of-hannah-whitall-smith": 0.20,
     "key-teachings-of-hudson-taylor": 0.15,
     "key-teachings-of-ignatius-of-antioch": 0.20,
