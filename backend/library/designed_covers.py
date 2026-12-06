@@ -253,6 +253,13 @@ class Ground(NamedTuple):
     #: same tuple): a light from the top and foot edges as well as one behind the
     #: title lets the photograph show between them.
     glow: tuple[tuple[float, float, float, float, float], ...] = ()
+    #: A closer crop of the finished ground, as (scale, x, y): magnified
+    #: ``scale`` times and placed the way CSS's ``background-position`` places
+    #: an oversized image — x and y 0-1, 0 the left or top edge, 1 the right or
+    #: bottom. For a subject the band leaves small (Gareth Evans' walkers, his
+    #: open Bible) or one the type would sit on (Soar's eagle, moved below the
+    #: title). It magnifies a source only 420-500px wide, so keep it modest.
+    zoom: tuple[float, float, float] | None = None
     #: The ``DESIGNED`` digest of the cover this ground was actually cut from.
     #:
     #: WHY A GROUND RECORDS ITS SOURCE. Replacing a hand-made cover is meant to
@@ -351,9 +358,11 @@ DERIVED_GROUND: dict[str, Ground] = {
         Erase(0.90, 0.45, 0.94, 0.95, "light", thin=False),
         Erase(0.36, 0.79, 0.64, 0.885, "light"),
     ),
+        zoom=(1.5, 0.62, 1.0),
         source="75428579274b21090f44604464e1608fa54321307892f01791ac7b1f46a28713",
     ),
     "he-holds-my-tomorrows": Ground(0.40, 0.915, 0.02, 1.10, sky=0.20, foot=0.04,
+        zoom=(1.12, 0.5, 0.85),
         source="ecc94170eec003af3df0a6cd7de73321f752a18120abba82b96f6e77c8eaf433",
     ),
     # Below the rule at 0.594 there is only 18% of the cover left, which at the
@@ -390,6 +399,7 @@ DERIVED_GROUND: dict[str, Ground] = {
     # is 1.4x and still needs no extension. 0.03 clears the rounded corners.
     "stepping-stones-2": Ground(0.21, 0.92, 0.03, 1.15,
         erase=(Erase(0.18, 0.63, 0.80, 0.73, "light"),),
+        zoom=(1.15, 0.5, 0.75),
         source="f3564c524858961bbe55d4a7b900f70b88589a349ca8ad56f9b94ef92bce15da",
     ),
     "talks-to-the-farmer": Ground(0.48, 0.93, 0.09, 1.45,
@@ -415,6 +425,7 @@ DERIVED_GROUND: dict[str, Ground] = {
         Erase(0.375, 0.325, 0.62, 0.435),
         Erase(0.19, 0.56, 0.79, 0.63),
         ),
+        zoom=(1.6, 0.38, 0.0),
         source="2db8925dd6782464cd895d241508324b7955d9678acf8f6afd33d4c4a5d2c107",
     ),
     "the-god-of-all-comfort": Ground(0.51, 0.93, 0.15, 1.10,
@@ -428,6 +439,7 @@ DERIVED_GROUND: dict[str, Ground] = {
     # translated title. A pale photograph, so its top end comes down (`peak`).
     "the-key-in-my-hand": Ground(0.22, 0.915, 0.02, 1.05, foot=0.11, peak=240,
         erase=(Erase(0.25, 0.72, 0.80, 0.80),),
+        zoom=(1.25, 0.5, 0.0),
         source="3e1a5e8c26072334f96a3a1039808ab24d0e749aad148613c23948c987fb1b62",
     ),
     # A wooded river at dusk, from under "of Trust" to above the wordmark, the

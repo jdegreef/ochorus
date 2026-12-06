@@ -73,6 +73,10 @@ export interface CoverCardBook {
 	/** Framed type in dark ink over a pale ground, from `coverLayouts.inkDarkFor`.
 	 *  Painting only. */
 	dark?: boolean;
+	/** The scrim's colour, "r g b", from `coverStyles.scrimTintFor`; null is black. */
+	tint?: string | null;
+	/** Mounted in a paper matte, from `coverStyles.matteFor`. */
+	matte?: boolean;
 	/** A title set in small capitals, from `coverStyles.smallCapsFor`. */
 	caps?: boolean;
 	/** A Japanese title set vertically, from `coverStyles.verticalTitleFor`.
@@ -287,7 +291,13 @@ export function coverPlateMarkup(book: CoverCardBook, lockup: string): string {
 	// scale, so a plate's markup is unchanged and the parity gate compares like
 	// with like. A painting without a measured strength takes 1, which is what
 	// every painting carried before the table existed.
-	const style =
-		book.art && book.scrim != null ? ` style="--scrim-strength: ${Number(book.scrim)}"` : '';
+	// A paper matte in place of the hairline frame; framed paintings only, as in
+	// the component.
+	if (book.art && !book.layout && book.matte) classes.push('matte');
+	const props = [
+		book.scrim != null ? `--scrim-strength: ${Number(book.scrim)}` : '',
+		book.tint ? `--scrim-rgb: ${escapeHtml(book.tint)}` : ''
+	].filter(Boolean);
+	const style = book.art && props.length ? ` style="${props.join('; ')}"` : '';
 	return `<div class="${classes.join(' ')}"${style}>${coverTypeMarkup(book, lockup)}</div>`;
 }
