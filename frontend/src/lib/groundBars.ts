@@ -239,7 +239,6 @@ export const PALE_GROUNDS: ReadonlySet<string> = new Set([
 	'sons-of-the-king-3',
 	'tell-me-the-story-5',
 	'the-god-of-all-comfort',
-	'the-key-in-my-hand',
 	'the-person-and-work-of-the-holy-spirit',
 	'titus',
 	'zechariah',

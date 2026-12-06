@@ -2267,19 +2267,35 @@
 			"sitemark": null
 		},
 		"am/feasting-at-the-table": {
-			"ground": "1a9766c23bb2227395af114f5cc3afe9e292ee1ca8d037d64165efe292411930",
-			"style": "devotional",
+			"ground": "89b0c85ff9aed3023fe04650875d170e7432b79f045e5a38a09408da6717ec4b",
+			"style": "lettered",
 			"volume": null,
 			"script": "ethiopic",
 			"fonts": "1c4d8d96e5e6b85f8f1a0c26062849b96839cb28c5dc2bedf3104970df14f452",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[219, 104, 381, 133]
+				],
+				"title": [
+					[95, 179, 505, 285],
+					[162, 292, 438, 398]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				176,
+				403
+			]
 		},
 		"am/finney-memoirs": {
 			"ground": "899317ab9f799f42d3c44a38fe90b8149a67e3fed6d1b63fc93c7f58ef49aeff",
@@ -2643,19 +2659,35 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"am/he-holds-my-tomorrows": {
-			"ground": "9d2d1b8e3403f8caf3e8c43a97c18ed4df3b2b42bab166cbb44ea310a581eddd",
-			"style": "devotional",
+			"ground": "39887660d4281c529a1decef9ed8542d3737e4bfa5195cff92e01c7134bc3a3c",
+			"style": "lettered",
 			"volume": null,
 			"script": "ethiopic",
 			"fonts": "1c4d8d96e5e6b85f8f1a0c26062849b96839cb28c5dc2bedf3104970df14f452",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[219, 104, 381, 133]
+				],
+				"title": [
+					[163, 179, 437, 285],
+					[76, 292, 524, 398]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				176,
+				403
+			]
 		},
 		"am/hebrews": {
 			"ground": "c6067812c09a138d8a632de9193ea6353acb7b1332cbf790e85a503115936870",
@@ -4796,19 +4828,35 @@
 			"sitemark": null
 		},
 		"am/soar-like-the-eagle-3": {
-			"ground": "237965e625310e88b0336cefcf78e72a0d887d3520783d3fb2d93e3d0ae44781",
-			"style": "devotional",
+			"ground": "1345cd173484b5d0d84e5760a1223eb9826cbd8d08f546ff78c5b4730e7db0c5",
+			"style": "lettered",
 			"volume": null,
 			"script": "ethiopic",
 			"fonts": "1c4d8d96e5e6b85f8f1a0c26062849b96839cb28c5dc2bedf3104970df14f452",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[219, 104, 381, 133]
+				],
+				"title": [
+					[134, 179, 466, 285],
+					[98, 292, 502, 398]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				176,
+				403
+			]
 		},
 		"am/song-of-songs": {
 			"ground": "35d0352eb6cb854e6d7eeee03bb8883e096f8a9ad654eab4c651f863b3850606",
@@ -4886,19 +4934,35 @@
 			"sitemark": null
 		},
 		"am/stepping-stones-2": {
-			"ground": "d17af3324acb32b6b3a5aacd086e425983276680d0760b53e93c66c029ae6a43",
-			"style": "devotional",
+			"ground": "177269bfc23af6c02e79e6d7b6b32982f7399e51231d5540088acdc1d0ed451a",
+			"style": "lettered",
 			"volume": null,
 			"script": "ethiopic",
 			"fonts": "1c4d8d96e5e6b85f8f1a0c26062849b96839cb28c5dc2bedf3104970df14f452",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[219, 104, 381, 133]
+				],
+				"title": [
+					[126, 179, 474, 285],
+					[146, 292, 454, 398]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				176,
+				403
+			]
 		},
 		"am/susanna-wesley-clarke": {
 			"ground": "e19fe500fcde9e705a627720e43c5241b4748da8481a621f0e61e8e085efb486",
@@ -5279,19 +5343,35 @@
 			"sitemark": null
 		},
 		"am/the-key-in-my-hand": {
-			"ground": "c39b3a36262300949370b53035db720dd2fe58b82b240f8ed723d6afd82f0ad7",
-			"style": "devotional",
+			"ground": "b71dba726a88c856e9b3fb9eddb6436aafd2155a2747fe914f3b1f8c06213b7c",
+			"style": "lettered",
 			"volume": null,
 			"script": "ethiopic",
 			"fonts": "1c4d8d96e5e6b85f8f1a0c26062849b96839cb28c5dc2bedf3104970df14f452",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[219, 104, 381, 133]
+				],
+				"title": [
+					[102, 179, 498, 285],
+					[160, 292, 440, 398]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				176,
+				403
+			]
 		},
 		"am/the-life-of-trust": {
 			"ground": "b4e8bea6b9a8b6d097cebd52522e1e56561217b9a284938ca01758396677d81e",
@@ -6812,19 +6892,34 @@
 			"sitemark": null
 		},
 		"ar/feasting-at-the-table": {
-			"ground": "3334fa4136ab0d4b5859bdcc499917e4e366d9db091785a094032ad7bcbc5b69",
-			"style": "devotional",
+			"ground": "53a8bf00016ea5ad208a9c6b02b9c2ceef16b30866d8aeca1734812190fc45f3",
+			"style": "lettered",
 			"volume": null,
 			"script": "arabic",
 			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[250, 105, 350, 134]
+				],
+				"title": [
+					[159, 192, 441, 270]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				279
+			]
 		},
 		"ar/first-epistle-of-clement": {
 			"ground": "8b4fa92f6c7941a355ec3c69c8721e7d86835f9903f4a0d6c94617cd8dbbfe3c",
@@ -6954,19 +7049,37 @@
 			]
 		},
 		"ar/he-holds-my-tomorrows": {
-			"ground": "4f345f389abeb50f441c08b314af196b458970dec0dd542877d9f0529b0ad286",
-			"style": "devotional",
+			"ground": "9079f7e398785adc813b03d84f759feb2ab544c666144ff59d91219e98103617",
+			"style": "lettered",
 			"volume": null,
 			"script": "arabic",
 			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[250, 105, 350, 134]
+				],
+				"title": [
+					[178, 192, 422, 270]
+				],
+				"subtitle": [
+					[239, 291, 361, 330]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				328
+			]
 		},
 		"ar/holy-in-christ": {
 			"ground": "c90e353bc175fddd6e1d420c17f1a059cd58d5c98b53168106b0a3c6c242e98c",
@@ -8058,19 +8171,34 @@
 			"sitemark": null
 		},
 		"ar/soar-like-the-eagle-3": {
-			"ground": "9326dc594d4dbb2e22533e0d47df113f04e9cfb27aeec60272689e0a8376c996",
-			"style": "devotional",
+			"ground": "17666b0c8c34cadc02c3209d29c3ced6bb2dee36d0936eb849cdb83239d0d96d",
+			"style": "lettered",
 			"volume": null,
 			"script": "arabic",
 			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[250, 105, 350, 134]
+				],
+				"title": [
+					[181, 192, 419, 270]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				279
+			]
 		},
 		"ar/spurgeon-on-prayer": {
 			"ground": "555e1297955bba5879e763f3eaccd869ab37c2908210b0b165eac95c5c7b1086",
@@ -8088,19 +8216,37 @@
 			"sitemark": null
 		},
 		"ar/stepping-stones-2": {
-			"ground": "6514fe1664d481c5b596f133e5e040832d3db506314dc1790ff73cb7c69e143f",
-			"style": "devotional",
+			"ground": "c6e8eda9c26623e435750d798a0ec765c92a111776e3fc35a130a0ba58ab9886",
+			"style": "lettered",
 			"volume": null,
 			"script": "arabic",
 			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[250, 105, 350, 134]
+				],
+				"title": [
+					[191, 192, 409, 270]
+				],
+				"subtitle": [
+					[246, 291, 354, 330]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				328
+			]
 		},
 		"ar/susanna-wesley-clarke": {
 			"ground": "52b80efa7d0a453f20cda33534af7037e120714c4237f8f05fb3f6ba6b2afda4",
@@ -8400,19 +8546,37 @@
 			"sitemark": null
 		},
 		"ar/the-key-in-my-hand": {
-			"ground": "e8bb3c1156c2463a58d226fd0b48a2773de70c2203afda0f3649794ec207ead8",
-			"style": "devotional",
+			"ground": "15e0cce3c824a7bf3b7766623e10c38510ced4fa1f1e0117106fedf5c28487f2",
+			"style": "lettered",
 			"volume": null,
 			"script": "arabic",
 			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[250, 105, 350, 134]
+				],
+				"title": [
+					[101, 192, 499, 270]
+				],
+				"subtitle": [
+					[237, 291, 363, 330]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				185,
+				328
+			]
 		},
 		"ar/the-life-of-trust-children": {
 			"ground": "5efe59b20ffd07712581f5dbe3bd1b08c86574634339b0fe933ed22f8c78e212",
@@ -11767,19 +11931,34 @@
 			"sitemark": null
 		},
 		"es/feasting-at-the-table": {
-			"ground": "b9230a849049ce8972d34c680376da3125a06eb315cff29833011bc0a90b2a16",
-			"style": "devotional",
+			"ground": "7d8204d421b7f90211b1d174715689f95ecbd81d964a332b3f41a2e2605e92fa",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[49, 162, 552, 268]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				257
+			]
 		},
 		"es/finney-memoirs": {
 			"ground": "ec359b486ebc7d943d9740d5ee8abc29c16d7f315dc8e5614f74b5d87cbcfda4",
@@ -12197,19 +12376,38 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"es/he-holds-my-tomorrows": {
-			"ground": "af7ad3d3e53296e1ca312dcc32f42635abab269c54f9d312ce295d34b175b470",
-			"style": "devotional",
+			"ground": "24edaf7af3dbc0d5fe0c66fc1d2bb664ba517d2bdbe338079d8698ff230b1090",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[160, 162, 440, 268],
+					[128, 246, 472, 352]
+				],
+				"subtitle": [
+					[188, 357, 412, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"es/hebrews": {
 			"ground": "52fa5ca8d0725ef5f1ff1b5bac88d7eba7f751c0998e80ecb8534900d80ce8b0",
@@ -12359,7 +12557,7 @@
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 0.3,
+			"scrim": 0.35,
 			"lift": 1.3,
 			"medallion": null,
 			"layout": "framed-top",
@@ -14581,19 +14779,35 @@
 			"sitemark": null
 		},
 		"es/soar-like-the-eagle-3": {
-			"ground": "34228875589f0a71700b32209b93b8ee9ffa1d4b97a63b967351058ff86bdc50",
-			"style": "devotional",
+			"ground": "9a19adb5ee478096e05290f17e457269f21060c895f75e74db341d51ac5555bd",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[151, 162, 449, 268],
+					[109, 246, 491, 352]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				341
+			]
 		},
 		"es/song-of-songs": {
 			"ground": "84390d717416aecde7bb6e2c7adb9d3cf064f5a81be2d26924a75c64f81be331",
@@ -14671,19 +14885,37 @@
 			"sitemark": null
 		},
 		"es/stepping-stones-2": {
-			"ground": "8d5334b77d078277859f111084c5ba028c9b14d027e5987e89fb064f8e545be1",
-			"style": "devotional",
+			"ground": "749d6f5a833786c7e87f8fbbbf1356d49edf7cca167ce6770ae7855b20d99cb8",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[112, 162, 488, 268]
+				],
+				"subtitle": [
+					[207, 273, 393, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				301
+			]
 		},
 		"es/susanna-wesley-clarke": {
 			"ground": "21d3ae0a412fd7ad3a985da7d13a536bb5dc088fa8c308155954fa361019fb90",
@@ -15048,19 +15280,38 @@
 			"sitemark": null
 		},
 		"es/the-key-in-my-hand": {
-			"ground": "f03bb749008f5ef002705e1e3dab813acb5e8ec6164719803e488e76b27414b5",
-			"style": "devotional",
+			"ground": "7c455c0ae6f78bc5833e9d5984683c28f963cc2290a21bb2e15c147254d62771",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[159, 162, 442, 268],
+					[182, 246, 418, 352]
+				],
+				"subtitle": [
+					[213, 357, 387, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"es/the-life-of-trust": {
 			"ground": "6e2cf628c45a04422c16b151d29f0cfa8e4e3398fcffa7f529a9c3803cb906a8",
@@ -16047,19 +16298,38 @@
 			"sitemark": null
 		},
 		"feasting-at-the-table": {
-			"ground": "a0cee6a057e1b87fe559b2a330a915ca4753647cfef30c876d7576c37a8e3bfa",
-			"style": "devotional",
+			"ground": "47f4e603d709fed4cbbb46ae3486d3b0205c29852b5d38202db324a54c35faa6",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[159, 162, 441, 268],
+					[190, 246, 410, 352]
+				],
+				"subtitle": [
+					[129, 357, 471, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"finney-memoirs": {
 			"ground": "1d8fb87e64948879187d1e97389f94f5cd6e7e65b4ffe6913a471cc7988323ff",
@@ -17887,19 +18157,37 @@
 			"sitemark": null
 		},
 		"fr/feasting-at-the-table": {
-			"ground": "10396b6f4d90b13eaa1fc6c88c070101555ee82f949da70d457c1630f373a8ce",
-			"style": "devotional",
+			"ground": "45597afeb452f18ea3da33996503428e3a89ccb1e69bb57cdbee38f1185a0f24",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[62, 162, 538, 268]
+				],
+				"subtitle": [
+					[116, 273, 484, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				301
+			]
 		},
 		"fr/finney-memoirs": {
 			"ground": "a00850b09da1d595525618c81a9834fe095290b61075529fee2a1ed69d0988b3",
@@ -18311,19 +18599,38 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fr/he-holds-my-tomorrows": {
-			"ground": "d85edba24529df05258aa8fc7cdaec2463a9902f3ddf0c39545f7d6b9511cb41",
-			"style": "devotional",
+			"ground": "f7b25cd4b1acc6deed2b1b32e48e396682c9ff10d31edbb9dc7d1a8396333eb2",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[144, 162, 456, 268],
+					[146, 246, 454, 352]
+				],
+				"subtitle": [
+					[200, 357, 400, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"fr/hebrews": {
 			"ground": "8542ab6f468fb4455a93cc7f7488578ee5a1941bba59cb82939a0a4cbd98f4ed",
@@ -18452,7 +18759,7 @@
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 0.3,
+			"scrim": 0.35,
 			"lift": 1.3,
 			"medallion": null,
 			"layout": "framed-top",
@@ -20765,19 +21072,38 @@
 			"sitemark": null
 		},
 		"fr/soar-like-the-eagle-3": {
-			"ground": "322f45535c205c9db6a5334ceedb7559e7f1b2787b0690123a55e3b09ebf5ac2",
-			"style": "devotional",
+			"ground": "81cf330d71b519d81e9a664866b41cdbbcd8df84148e7e7f8f7440429d9b33fd",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[194, 162, 406, 268],
+					[112, 246, 488, 352]
+				],
+				"subtitle": [
+					[125, 357, 475, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"fr/song-of-songs": {
 			"ground": "5723e73268188b37215b4938641e51809e20b6b7a093f7ff190ec3ed1048d7d6",
@@ -20825,19 +21151,37 @@
 			"sitemark": null
 		},
 		"fr/stepping-stones-2": {
-			"ground": "f650ccaaecbcb1ffd3623e46243d02dee56bcf04bb4b5e3e73c53b68a8acbd2d",
-			"style": "devotional",
+			"ground": "eeff2f7a8a6c006168586944f625864372cd295d6475c920a8e11dace39945e3",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[81, 162, 519, 268]
+				],
+				"subtitle": [
+					[207, 273, 393, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				301
+			]
 		},
 		"fr/susanna-wesley-clarke": {
 			"ground": "28e211df10a3653543772e89a93b1d52b54e3e9a56098e007ed48ed36f0d733a",
@@ -21265,19 +21609,38 @@
 			"sitemark": null
 		},
 		"fr/the-key-in-my-hand": {
-			"ground": "a2d37ac40db717ca905ae0a672a0cee9e9b936f0fa72577d4cf579c00017f420",
-			"style": "devotional",
+			"ground": "4e5282f62e27419fcd43863c4611a219b502e5ffbf79c5d754fe9f92460a16e5",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[160, 162, 440, 268],
+					[185, 246, 415, 352]
+				],
+				"subtitle": [
+					[233, 357, 367, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"fr/the-life-of-trust": {
 			"ground": "487dbde88d4011bbe8deb7361c5744d74628035b15b662ce5988f33691293c99",
@@ -22428,19 +22791,38 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"he-holds-my-tomorrows": {
-			"ground": "a28de5ab04fe7ff645a3555584c15c8e4b124a991223ab6647f9a9dfa78e02c3",
-			"style": "devotional",
+			"ground": "4e8f06bc0a92adb195cb0bd96d282fddf4db5c47334294e7515327cbeb993905",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[154, 162, 446, 268],
+					[159, 246, 441, 352]
+				],
+				"subtitle": [
+					[215, 357, 385, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"hebrews": {
 			"ground": "7e79a7087d19aa83b575a4dc63d200e16ad1e95fa0993d5fa767afabf2133534",
@@ -23004,19 +23386,34 @@
 			"sitemark": null
 		},
 		"hi/feasting-at-the-table": {
-			"ground": "4325a1a686898da5041bce1dbd26fb4b0196b87c138161fd3295becaf7b1cf74",
-			"style": "devotional",
+			"ground": "7221cc60df751e7f49b750058dc98a85c709b14599d7cbf1251d5cc1c26a284d",
+			"style": "lettered",
 			"volume": null,
 			"script": "devanagari",
 			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[231, 102, 369, 131]
+				],
+				"title": [
+					[184, 184, 416, 251]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				177,
+				259
+			]
 		},
 		"hi/fire-against-the-dark": {
 			"ground": "16ccd0546ef91ccdb14af06f2a532f0cdb03868af4bd27a4d9f372166ccc82db",
@@ -23221,19 +23618,37 @@
 			]
 		},
 		"hi/he-holds-my-tomorrows": {
-			"ground": "575f12f9261c44c6f283f8ae2f8525fac1bb9fef7429d029b999aa347d521ff1",
-			"style": "devotional",
+			"ground": "0bf3c83ca459568ad07828b1679be36b9662450f41fe418a7d53d5b00b803712",
+			"style": "lettered",
 			"volume": null,
 			"script": "devanagari",
 			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[231, 102, 369, 131]
+				],
+				"title": [
+					[91, 184, 509, 251]
+				],
+				"subtitle": [
+					[206, 279, 394, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				177,
+				308
+			]
 		},
 		"hi/holy-in-christ": {
 			"ground": "9548306eb5b753d5761749d65f65005dc83983254c48a15f6445757b439f335c",
@@ -24288,19 +24703,37 @@
 			"sitemark": null
 		},
 		"hi/soar-like-the-eagle-3": {
-			"ground": "2eeac60148c2d2ee67280dd780c86f6d30a303be8f385fd0450a77376dec8cd1",
-			"style": "devotional",
+			"ground": "bce2d3ef6e3bd735dc9696d3a5e88fadcf7374fdae43260841a3e1e31b4259a3",
+			"style": "lettered",
 			"volume": null,
 			"script": "devanagari",
 			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[231, 102, 369, 131]
+				],
+				"title": [
+					[71, 184, 529, 251]
+				],
+				"subtitle": [
+					[163, 279, 437, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				177,
+				308
+			]
 		},
 		"hi/spurgeon-on-prayer": {
 			"ground": "58f7549c906381a2e671aa60a71f6c4c84c917d365a333296d45d36e708bbfbc",
@@ -24318,19 +24751,37 @@
 			"sitemark": null
 		},
 		"hi/stepping-stones-2": {
-			"ground": "c4e1f1e0910cc2e96eda6c1c63d25fc0624edfda7cb38edb7c355efd85aecfdf",
-			"style": "devotional",
+			"ground": "5c87a3a32a1bb2c1219d67df755c5101d661b3543482190d566b0ea1074b6bc7",
+			"style": "lettered",
 			"volume": null,
 			"script": "devanagari",
 			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[231, 102, 369, 131]
+				],
+				"title": [
+					[183, 184, 417, 251]
+				],
+				"subtitle": [
+					[234, 279, 366, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				177,
+				308
+			]
 		},
 		"hi/susanna-wesley-clarke": {
 			"ground": "57609f4bde7e4e5df5e4a5f99b51e6e849efaa388ec975c3f8797ffc42ceb5eb",
@@ -24632,19 +25083,37 @@
 			"sitemark": null
 		},
 		"hi/the-key-in-my-hand": {
-			"ground": "5dad439dc0fa4f4f13a1a857afc3137b4b4bedac9c11de4b45a9ab764b548295",
-			"style": "devotional",
+			"ground": "fea970fe7d7d1de3a7be4f12245df73fca12d63e03cfe8f832a41f276f130f18",
+			"style": "lettered",
 			"volume": null,
 			"script": "devanagari",
 			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[231, 102, 369, 131]
+				],
+				"title": [
+					[158, 184, 442, 251]
+				],
+				"subtitle": [
+					[223, 279, 377, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				177,
+				308
+			]
 		},
 		"hi/the-life-of-trust-children": {
 			"ground": "fceefc918695abb8a3aee8de026ac700fcdb779267819d442cc60c8f97df8d54",
@@ -25579,7 +26048,7 @@
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 0.3,
+			"scrim": 0.35,
 			"lift": 1.3,
 			"medallion": null,
 			"layout": "framed-top",
@@ -26201,19 +26670,35 @@
 			"sitemark": null
 		},
 		"ja/feasting-at-the-table": {
-			"ground": "1e23e52e45b6c957553133749e102b36f22a611f824ad6a721d50bed98bfc00c",
-			"style": "devotional",
+			"ground": "f5d755c041f994b1e3c77e2877178f5ee59071fda16dfab54c7a9c9ed57efae3",
+			"style": "lettered",
 			"volume": null,
 			"script": "japanese",
 			"fonts": "b316387ed31733129f8a378b7bc9bafa9afcbcae11fef469e1d751339f07d622",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[151, 106, 449, 135]
+				],
+				"title": [
+					[48, 181, 384, 287],
+					[384, 181, 552, 287]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				178,
+				291
+			]
 		},
 		"ja/first-epistle-of-clement": {
 			"ground": "54eb4cb3b25520e5bb8ae28642a747196c235299cba18035f204edcdd918d9ac",
@@ -26353,19 +26838,37 @@
 			]
 		},
 		"ja/he-holds-my-tomorrows": {
-			"ground": "2f63ae96d2b927af897fd6cac2bacb6a133ba58ffa43f5ad654193507d2b0ff4",
-			"style": "devotional",
+			"ground": "53d0f76149053bb18ad1ddaf61e295b813605976dec300c04f59ff257e4d11ec",
+			"style": "lettered",
 			"volume": null,
 			"script": "japanese",
 			"fonts": "20d18036e1a187c3377cc661e05b1fe837db033e5df62c7a371a499ad271214b",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[151, 106, 449, 135]
+				],
+				"title": [
+					[132, 181, 468, 287],
+					[174, 294, 426, 400],
+					[48, 408, 552, 514],
+					[216, 521, 384, 627]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				178,
+				632
+			]
 		},
 		"ja/holy-in-christ": {
 			"ground": "7aebcb7b74921ad433b212e21f70fd95c6041a19d7e37cb5c2eb7bb79516b402",
@@ -27321,19 +27824,36 @@
 			]
 		},
 		"ja/soar-like-the-eagle-3": {
-			"ground": "cd26ddc88e897a70edef4dbad1956dddebebd3a05b4e3ca3a391e21160f230eb",
-			"style": "devotional",
+			"ground": "00ea695143dfe9adadb5f5b063c1ee532294a66c4216f9d1767085b4b43bbcfe",
+			"style": "lettered",
 			"volume": null,
 			"script": "japanese",
 			"fonts": "1410bde96121e0e8ac7ff1543505b3a0bc2cabab887e8e736216bd0ca929bcb8",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[151, 106, 449, 135]
+				],
+				"title": [
+					[90, 181, 258, 287],
+					[258, 181, 510, 287],
+					[90, 294, 510, 400]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				178,
+				405
+			]
 		},
 		"ja/spurgeon-on-prayer": {
 			"ground": "eb29ba07d91c210aa0d6f09cbbf62c514e1a009a472ed2d954b29c4c9b49105e",
@@ -27351,19 +27871,37 @@
 			"sitemark": null
 		},
 		"ja/stepping-stones-2": {
-			"ground": "e05a4e444918070009cf1be20893c33439f2a096f70d3184af53cc6c4a21677f",
-			"style": "devotional",
+			"ground": "8ebdc0e93eff540a5f30bd74025c3c648f3865a8b0a1b6b994b51da93ac4689f",
+			"style": "lettered",
 			"volume": null,
 			"script": "japanese",
 			"fonts": "3883a364a307f0264438166ce7c30b67e84bb48034ed48e8dd6d22fd92d1b6f9",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[151, 106, 449, 135]
+				],
+				"title": [
+					[174, 181, 426, 287]
+				],
+				"subtitle": [
+					[211, 309, 389, 337]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				178,
+				340
+			]
 		},
 		"ja/susanna-wesley-clarke": {
 			"ground": "4167dced8d0c0617b2030b2b389bbe570e49b0c0fe1ccadab86be4e6ab6ede4e",
@@ -27630,19 +28168,37 @@
 			"sitemark": null
 		},
 		"ja/the-key-in-my-hand": {
-			"ground": "c79905dee8a2cd6e1ff76153aa9e0b9d9de07d870132f438f46a1e92e33ef806",
-			"style": "devotional",
+			"ground": "50a72407aeb637a8482c8650338206dfeed90c152896e5b19b6a576a217045a5",
+			"style": "lettered",
 			"volume": null,
 			"script": "japanese",
 			"fonts": "dbf079a569eaf550ae471bcd71c9269d46d5affaa34574804d65fce7c9d1413a",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[151, 106, 449, 135]
+				],
+				"title": [
+					[132, 181, 468, 287],
+					[90, 294, 258, 400],
+					[258, 294, 426, 400],
+					[426, 294, 510, 400]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				178,
+				405
+			]
 		},
 		"ja/the-life-of-trust-children": {
 			"ground": "d972902626a7fabf00cf87e24665ab0dbf5c5974937e19d44c591cf5da503ead",
@@ -30557,19 +31113,35 @@
 			"sitemark": null
 		},
 		"ko/feasting-at-the-table": {
-			"ground": "f6dae3f4600fbd87c73911ecdfa84f296a35566663084b7255a03292d8d88981",
-			"style": "devotional",
+			"ground": "02bec1125bbd0ce6f25eeaabba7521f207cc116e9afb48ef6522d4d37dc15915",
+			"style": "lettered",
 			"volume": null,
 			"script": "korean",
 			"fonts": "39d89386d53474761952826663df91826a5edaae7e6f1ea3501178ecd53c7eb4",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[207, 106, 393, 135]
+				],
+				"title": [
+					[138, 181, 462, 287],
+					[89, 294, 511, 400]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				178,
+				405
+			]
 		},
 		"ko/first-epistle-of-clement": {
 			"ground": "90f7e024623fb0d07ee40765eb295457b3953c2d1710c37c6de9cbacb5a17b31",
@@ -30699,19 +31271,35 @@
 			]
 		},
 		"ko/he-holds-my-tomorrows": {
-			"ground": "5ba3bc511808197f0c55ee9b91d382bf00b4117dcfb7f9324ac20c8b9af3b79f",
-			"style": "devotional",
+			"ground": "3f6d9f0d84396c27d8a343198dd5a876361297084e7207f78e9c929a9f155f7b",
+			"style": "lettered",
 			"volume": null,
 			"script": "korean",
 			"fonts": "07203d1f20af46820e5a36f34a9e3dde8868876b1423220308484791115026f2",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[207, 106, 393, 135]
+				],
+				"title": [
+					[89, 181, 511, 287],
+					[89, 294, 511, 400]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				178,
+				405
+			]
 		},
 		"ko/holy-in-christ": {
 			"ground": "e05a90312fb26864f0aecb44f8b751a3d3ed46cdeeb1efdc8b6affd0fcc61305",
@@ -32148,19 +32736,35 @@
 			"sitemark": null
 		},
 		"ko/soar-like-the-eagle-3": {
-			"ground": "e4afe4a75955324796f830d9b827f983ed4cec565c6855d9d03b88a5dbf0dea1",
-			"style": "devotional",
+			"ground": "1e76467f6dd3ccc233e2ef148656b3687630a3f5ef547381ca904583b662d891",
+			"style": "lettered",
 			"volume": null,
 			"script": "korean",
 			"fonts": "42f3cd2d6d217e64162b237a2f588c1b9e7c1cc56a8d5c2f9d13cb299edc90ed",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[207, 106, 393, 135]
+				],
+				"title": [
+					[97, 181, 503, 287],
+					[97, 294, 503, 400]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				178,
+				405
+			]
 		},
 		"ko/spurgeon-on-prayer": {
 			"ground": "4ae8087f3706fadeb19b228ed7930204d75877bff3efa91c45ccab5691ef3874",
@@ -32178,19 +32782,37 @@
 			"sitemark": null
 		},
 		"ko/stepping-stones-2": {
-			"ground": "266a3c3ff754a57f68a41af384884880d5f899c44e4174749a3e3370b4b8c87a",
-			"style": "devotional",
+			"ground": "377ae8b0700fc2429a8ab9954db9d945c6de970f07ce14226a6e43af8726395c",
+			"style": "lettered",
 			"volume": null,
 			"script": "korean",
 			"fonts": "fec542eb2eb7fdef28d68cb555ea57b579f90bf08285d67cf30b16206116c490",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[207, 106, 393, 135]
+				],
+				"title": [
+					[178, 181, 422, 287]
+				],
+				"subtitle": [
+					[220, 309, 380, 337]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				178,
+				340
+			]
 		},
 		"ko/susanna-wesley-clarke": {
 			"ground": "ffde1b4345a07fe1eb703dd2fbc8c3f248675ad19f96beee24585bf00a67966e",
@@ -32479,19 +33101,35 @@
 			"sitemark": null
 		},
 		"ko/the-key-in-my-hand": {
-			"ground": "ef6133b8b2986ff742d54a970ecd57f417f964c839da0a737465c4e875051717",
-			"style": "devotional",
+			"ground": "190f8bd5881c8d46aba6cd7a08fd476c13a741624895f5d5134a7d3fac068b08",
+			"style": "lettered",
 			"volume": null,
 			"script": "korean",
 			"fonts": "4ea2d4debbb52ba1b2e9d9338a56e8e440919ccb261f8b91d29477afc44ea6b7",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[207, 106, 393, 135]
+				],
+				"title": [
+					[211, 181, 389, 287],
+					[130, 294, 470, 400]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				178,
+				405
+			]
 		},
 		"ko/the-life-of-trust": {
 			"ground": "e1680c88dec8764d5dab2e82683ce5b94b01266c28c0d3189b0308bc41a41c64",
@@ -34051,19 +34689,37 @@
 			"sitemark": null
 		},
 		"lg/feasting-at-the-table": {
-			"ground": "069f82a909f129c9adb5253729df1406d89fbf0c248fec73d9f25321d930f918",
-			"style": "devotional",
+			"ground": "e9cff8152af04954d546ed5dea4895df172cef8804be7a4bdbb94c6fc4e685be",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[48, 162, 552, 268]
+				],
+				"subtitle": [
+					[136, 273, 464, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				301
+			]
 		},
 		"lg/first-epistle-of-clement": {
 			"ground": "d1439e05f23401e590671294be634596e785433addf980f6be3e5b8563edfdd2",
@@ -34198,19 +34854,39 @@
 			]
 		},
 		"lg/he-holds-my-tomorrows": {
-			"ground": "691605699e281d4d89ac17ef8cb5cd9a1e607ece3512ee8298a9c304d741d411",
-			"style": "devotional",
+			"ground": "ba9efcc0ff9fcf3bab82998ec1a9931bb40063e29260a92f64a68a8e169a2492",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[118, 162, 482, 268],
+					[69, 246, 531, 352],
+					[102, 330, 498, 436]
+				],
+				"subtitle": [
+					[187, 441, 413, 469]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				469
+			]
 		},
 		"lg/holy-in-christ": {
 			"ground": "a7053bde832951c943cb4340cefd74a00c2366f786e38901be4141b4e2f33998",
@@ -35270,19 +35946,37 @@
 			"sitemark": null
 		},
 		"lg/soar-like-the-eagle-3": {
-			"ground": "37e361a63d4a74b1804f495c8fc17ab72bf62984a24a2d7f75b29c0e7f0e2006",
-			"style": "devotional",
+			"ground": "519901f1e82386f038fbf7ba22867e4007905a4ea5f25f78b4d4a106ea0f1f61",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[49, 162, 551, 268]
+				],
+				"subtitle": [
+					[78, 273, 522, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				301
+			]
 		},
 		"lg/spurgeon-on-prayer": {
 			"ground": "cb75e1c2bde1ef550dcfb1ffead882d502005e2d34f37c5e3ee741ba63facde1",
@@ -35300,19 +35994,38 @@
 			"sitemark": null
 		},
 		"lg/stepping-stones-2": {
-			"ground": "8dbfb59a804f242819590f671fee1429c64afac21b2d2ced4958981a5f034d05",
-			"style": "devotional",
+			"ground": "debb33c2e054861dd0431082b3bcd60f2bafa76df4da01b2aa0ee9dbaef1ecf5",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[178, 162, 422, 268],
+					[89, 246, 511, 352]
+				],
+				"subtitle": [
+					[174, 357, 426, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"lg/susanna-wesley-clarke": {
 			"ground": "93ace83a85cfa1ce30d0618d03da95d39427f8f60bd97e9b45839415676dc394",
@@ -35638,19 +36351,36 @@
 			"sitemark": null
 		},
 		"lg/the-key-in-my-hand": {
-			"ground": "5aafa5dfd53827c769a386e3a7bcae8cceb52926343a3f3f9e27ba79f10a22ac",
-			"style": "devotional",
+			"ground": "0e0ed9e6ba243afa3a76939c32433318ee3a548f7410be9eae81ed5e66bdcc01",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[137, 162, 463, 268],
+					[189, 246, 411, 352],
+					[89, 330, 511, 436]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				425
+			]
 		},
 		"lg/the-life-of-trust-children": {
 			"ground": "6d65c57071cf9ea2adf8744854173047452ed1017bc684afc9972e2f87024a59",
@@ -39010,19 +39740,34 @@
 			"sitemark": null
 		},
 		"pt/feasting-at-the-table": {
-			"ground": "e7630001b4f77a6672f3dda7c4ef4c140afc45b86cf56714a4c2ba26452045da",
-			"style": "devotional",
+			"ground": "b1e5eb291732e33313063f4a02a692043203e25141929178ce94c866b8a764d9",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[44, 162, 556, 268]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				257
+			]
 		},
 		"pt/fire-against-the-dark": {
 			"ground": "ca20af86e4d9dfd6699d895ae9354e033eccc7d40698aad828c1deedadb4dcb0",
@@ -39321,19 +40066,38 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"pt/he-holds-my-tomorrows": {
-			"ground": "c3cc1389350026d3be93c4a05c526e0318c96a472e99bb27747624534bfdcafc",
-			"style": "devotional",
+			"ground": "1c8435f7eeba4cd7f8841e5bd680a0dbf348f227a43bf78950419fb0eb7f1dd5",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[129, 162, 471, 268],
+					[118, 246, 482, 352]
+				],
+				"subtitle": [
+					[188, 357, 412, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"pt/hebrews": {
 			"ground": "2450c51a64c46fe3ec75b46383ebe0c0c33aa3077f69d5779fd1a12c0df1d42a",
@@ -39447,7 +40211,7 @@
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 0.3,
+			"scrim": 0.35,
 			"lift": 1.3,
 			"medallion": null,
 			"layout": "framed-top",
@@ -41110,19 +41874,37 @@
 			"sitemark": null
 		},
 		"pt/soar-like-the-eagle-3": {
-			"ground": "90997d9612fdc36d51ee377e7e43fa60c9c7e4468af2bc96606d5b5755d16e3b",
-			"style": "devotional",
+			"ground": "60fe6c0c3323c162ea5ef08ad733f44f7020abbfc264599d42aeebd1ef46522e",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[75, 162, 525, 268]
+				],
+				"subtitle": [
+					[112, 273, 488, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				301
+			]
 		},
 		"pt/song-of-songs": {
 			"ground": "372d868c353b1b9a732f606a3ae4210ea3ad7dc3c1d075e8d959ad22a6697db0",
@@ -41155,19 +41937,37 @@
 			"sitemark": null
 		},
 		"pt/stepping-stones-2": {
-			"ground": "dda35c8b45531780a627f21a7255d81e087d6d26ee5bb7c4ee4b0d7d2beb38e3",
-			"style": "devotional",
+			"ground": "b0ee0420ec8fe0487b27924192738b7b4b5313b1963d17a0e6f3979363639f7d",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[62, 162, 538, 268]
+				],
+				"subtitle": [
+					[214, 273, 387, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				301
+			]
 		},
 		"pt/susanna-wesley-clarke": {
 			"ground": "9da72a6585ef49c782f5e152c88c35d0d08b5233fa06cfa0429d3a38b5a4dfae",
@@ -41537,19 +42337,38 @@
 			"sitemark": null
 		},
 		"pt/the-key-in-my-hand": {
-			"ground": "3296a1db929a413caacfde5c12fcf0b4a9aac416185d9fab216dd41220503a5f",
-			"style": "devotional",
+			"ground": "056334b16e3f90bf950cfc9e426e116c47e2bf87936403f01f02be03d584e263",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[162, 162, 438, 268],
+					[163, 246, 437, 352]
+				],
+				"subtitle": [
+					[225, 357, 375, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"pt/the-life-of-trust": {
 			"ground": "d63f7e346155f39e6ea127964eb73edf3f15ad95fe5a06c09b53d1a6650f049d",
@@ -43850,19 +44669,35 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"ru/he-holds-my-tomorrows": {
-			"ground": "7f861312dbebb4646d263edf8e2915c1d97b58582a8d26afeb3fdf5bb52784b5",
-			"style": "devotional",
+			"ground": "7cd772aa7f4609c778679c818c4e36626149fb8962ff2672c3b6b9cb585f6771",
+			"style": "lettered",
 			"volume": null,
 			"script": "cyrillic",
 			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[189, 103, 411, 132]
+				],
+				"title": [
+					[160, 164, 440, 270],
+					[162, 248, 438, 354]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				175,
+				343
+			]
 		},
 		"ru/hebrews": {
 			"ground": "9f5c188d67073b48726d806b987b75a2ade3fe799b1004a42f9c4366dcfe60c2",
@@ -44839,19 +45674,34 @@
 			"sitemark": null
 		},
 		"ru/soar-like-the-eagle-3": {
-			"ground": "dadc095788b040d7d793cb5677dc03fe094e5b78c607535001f9d4c248036d25",
-			"style": "devotional",
+			"ground": "d9aa44459fef82c951f8c954183c2c8a7561d30bd16e9cdc8dd44dd987475d49",
+			"style": "lettered",
 			"volume": null,
 			"script": "cyrillic",
 			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[189, 103, 411, 132]
+				],
+				"title": [
+					[85, 164, 515, 270]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				175,
+				259
+			]
 		},
 		"ru/song-of-songs": {
 			"ground": "daa138e77023200701cdfdd2dac6d7176f946f188553a64d0f0249ef75b51c0e",
@@ -44869,19 +45719,34 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"ru/stepping-stones-2": {
-			"ground": "028a51d2d8bbf013e23bc081ff55261f57c86370fc2028aac587a4fbd62ee023",
-			"style": "devotional",
+			"ground": "33f7d74e7f5a910de41222a28d92124754ed338d01a6937ce2ca02ddb392cd45",
+			"style": "lettered",
 			"volume": null,
 			"script": "cyrillic",
 			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[189, 103, 411, 132]
+				],
+				"title": [
+					[110, 164, 490, 270]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				175,
+				259
+			]
 		},
 		"ru/susanna-wesley-clarke": {
 			"ground": "d045425414f1761ea8438c46e99b3572b1a4f93be923272a9c9928951f002e61",
@@ -45666,19 +46531,37 @@
 			]
 		},
 		"soar-like-the-eagle-3": {
-			"ground": "d147055f06f25bfa4eefafc915b716759e26693debd5352ce13c8daf0859ffd7",
-			"style": "devotional",
+			"ground": "e317f8ffb9bcd337d4c963f3bcfa48bf760b7cb1aa63004212bd2668fda909c2",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[63, 162, 537, 268]
+				],
+				"subtitle": [
+					[134, 273, 466, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				301
+			]
 		},
 		"song-of-songs": {
 			"ground": "c7ce80471cccaef803069e329895cc88a31e2d00f03b7497adc8405cbd8f1b75",
@@ -45786,19 +46669,37 @@
 			"sitemark": null
 		},
 		"stepping-stones-2": {
-			"ground": "b90de3a7de9aa01721bbf91c7a30f03e260a7b7cfcc1a167949745e5a577908c",
-			"style": "devotional",
+			"ground": "9d2339c37d008b27a7c3e69b4aeb7e6a8785b739d21642f1e6194b98b6b16659",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[95, 162, 505, 268]
+				],
+				"subtitle": [
+					[213, 273, 387, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				301
+			]
 		},
 		"susanna-wesley-clarke": {
 			"ground": "6951faa8a60fc830729da35de67d522c9460432498c712a38726b10a132065c4",
@@ -47040,19 +47941,38 @@
 			"sitemark": null
 		},
 		"sw/feasting-at-the-table": {
-			"ground": "5302179337ffce791250f09247f009a80cf31ad5a7f7ec3093693395976a6122",
-			"style": "devotional",
+			"ground": "b5a0993936ae90888ec31c8a99d9ca8ab4f0c004eed1fe3d8e79596168d4fd87",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[105, 162, 495, 268],
+					[185, 246, 415, 352]
+				],
+				"subtitle": [
+					[130, 357, 470, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"sw/fire-against-the-dark": {
 			"ground": "449312784c0a58d41e6784715f767a64f1d71fdb819bace6a8f0d2d42c9f02d8",
@@ -47322,19 +48242,38 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"sw/he-holds-my-tomorrows": {
-			"ground": "67dd07a246d86473704909085f278238368bcb7eedde04b0a414c8f32807679f",
-			"style": "devotional",
+			"ground": "a5e08074c0c3961bbeb2e0fad9950269955549803e3fa32ecdbcb917e8ec27bd",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[161, 162, 439, 268],
+					[143, 246, 457, 352]
+				],
+				"subtitle": [
+					[194, 357, 406, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"sw/hebrews": {
 			"ground": "8efa6e4195c7c210c0b1e6d55e1506973a50dec5886076c30bd52a68a1a946ab",
@@ -48991,19 +49930,37 @@
 			"sitemark": null
 		},
 		"sw/soar-like-the-eagle-3": {
-			"ground": "c5e0f7674c522feb728fb346a7dd7e8f0a845f578caec64c427635bd900b953e",
-			"style": "devotional",
+			"ground": "2186cda718e530a2f9bc7d4e88e22f5c17d2f2a5e6fb0cca3dcc28d245c7769a",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[110, 162, 490, 268]
+				],
+				"subtitle": [
+					[107, 273, 493, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				301
+			]
 		},
 		"sw/song-of-songs": {
 			"ground": "770912bd093c08586a92a0a7473611668b4a8aa4e99ebf982ad5b2e81715d3f3",
@@ -49036,19 +49993,37 @@
 			"sitemark": null
 		},
 		"sw/stepping-stones-2": {
-			"ground": "c4e7feacef9de41df10f6e1daf697dd55a4c515755d11adff3d07097270fb49f",
-			"style": "devotional",
+			"ground": "127f1ecf4732c67f04f5493e944a456f4550e0842b0aa07b149606675d3b1367",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[45, 162, 555, 268]
+				],
+				"subtitle": [
+					[190, 273, 410, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				301
+			]
 		},
 		"sw/susanna-wesley-clarke": {
 			"ground": "74e9bdacceb5127ff5419da1c04a4ae2bf967efedb9a23276822e8c7e6b3d5f2",
@@ -49384,19 +50359,38 @@
 			"sitemark": null
 		},
 		"sw/the-key-in-my-hand": {
-			"ground": "ef93ef24d5def2eb5a05844d3107d2963a4d9be4f8e7522095495bf4237c59bf",
-			"style": "devotional",
+			"ground": "e69451fdae62a7aa5771c2bec54b3702967d1db6ac7fd1c26dcfcda09f2dd3b1",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[122, 162, 478, 268],
+					[67, 246, 533, 352]
+				],
+				"subtitle": [
+					[206, 357, 394, 385]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				385
+			]
 		},
 		"sw/the-life-of-trust": {
 			"ground": "241881e37eadc95bae908d63a9fddf27bac4bb058b60cca192b79e03997c334b",
@@ -51376,19 +52370,37 @@
 			"sitemark": null
 		},
 		"the-key-in-my-hand": {
-			"ground": "ff34d2f547ee3f934c1fab687fb17754da7de4921fe9c7c7ccaceb0cc76ac15f",
-			"style": "devotional",
+			"ground": "2dfe55fd60a8071160ab462cc643184e15ec5889ccf0bcdca0b9b8136edf0ff9",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[57, 162, 543, 268]
+				],
+				"subtitle": [
+					[213, 273, 387, 301]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				301
+			]
 		},
 		"the-life-of-god-in-the-soul-of-man": {
 			"ground": "8efcdcfa9a1fa59ec472dab0dbc6a9ee78a0392074dd9815d8e28b8b49cfa996",
@@ -53057,19 +54069,34 @@
 			"sitemark": null
 		},
 		"uk/feasting-at-the-table": {
-			"ground": "11de4f1e40e35b77223e78f8c9ad6e4a03639991abfa81cb25064cfd15f1dd7e",
-			"style": "devotional",
+			"ground": "086cbb3d6804fd86e413a02fa6d79bfec75bfe01294486266845dc3ba4280c13",
+			"style": "lettered",
 			"volume": null,
 			"script": "cyrillic",
 			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[188, 103, 412, 132]
+				],
+				"title": [
+					[81, 164, 519, 270]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				175,
+				259
+			]
 		},
 		"uk/fire-against-the-dark": {
 			"ground": "4142098fd7eb82992878c81f31eb4af0f2cbc668758e99f84b872ade55614893",
@@ -53218,19 +54245,38 @@
 			]
 		},
 		"uk/he-holds-my-tomorrows": {
-			"ground": "439429a09141e5a96f19be077b11e615b73ccb9a8ff8140a3474aed9b4914f8f",
-			"style": "devotional",
+			"ground": "e2540d006ca4602f8ce804a93cb172da244030d70b46a1fb2648e6bc8ec02a9a",
+			"style": "lettered",
 			"volume": null,
 			"script": "cyrillic",
 			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[188, 103, 412, 132]
+				],
+				"title": [
+					[158, 164, 442, 270],
+					[162, 248, 438, 354]
+				],
+				"subtitle": [
+					[208, 360, 392, 388]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				175,
+				388
+			]
 		},
 		"uk/holy-in-christ": {
 			"ground": "76fccd0a697007c1636e731847ea3207914b3bcf301df1294f512834cb46adc9",
@@ -54260,19 +55306,34 @@
 			]
 		},
 		"uk/soar-like-the-eagle-3": {
-			"ground": "0ab932386d18844969e8187c47f2f98e26238d8ae161fb4a36499e8beeb1fdd7",
-			"style": "devotional",
+			"ground": "b630e2c6ab3bd89b48100cc700b4af217186f84d7eb4e80984f0e4cea97dfb99",
+			"style": "lettered",
 			"volume": null,
 			"script": "cyrillic",
 			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[188, 103, 412, 132]
+				],
+				"title": [
+					[98, 164, 502, 270]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				175,
+				259
+			]
 		},
 		"uk/spurgeon-on-prayer": {
 			"ground": "92312176d50564e8c5b624867c9184d6ca70570a20bfb1a495b3f82da4af56a9",
@@ -54290,19 +55351,37 @@
 			"sitemark": null
 		},
 		"uk/stepping-stones-2": {
-			"ground": "bc2a4aded794af6bd43c0bfe5e1a8bd102b1400f0439604aa530ec92d297a60f",
-			"style": "devotional",
+			"ground": "8f0cbe5d6a3e31b62e12067462dad66a2815f9baa0ed60db8b8486bcd220ae10",
+			"style": "lettered",
 			"volume": null,
 			"script": "cyrillic",
 			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[188, 103, 412, 132]
+				],
+				"title": [
+					[48, 164, 552, 270]
+				],
+				"subtitle": [
+					[225, 276, 375, 304]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				175,
+				304
+			]
 		},
 		"uk/susanna-wesley-clarke": {
 			"ground": "1c1510157938eecf9e24398777311fd4393616a9488d66473bedded02357275b",
@@ -54624,19 +55703,37 @@
 			"sitemark": null
 		},
 		"uk/the-key-in-my-hand": {
-			"ground": "5d2cb8a1b5dd76569df4fa3a4a1a0c308a8fd6251c8ccb0218fcdf3e54a76d8c",
-			"style": "devotional",
+			"ground": "ec84eb2b78a4acf15ff753651f226347809bc3a27e73e5da832b3e995b9adff2",
+			"style": "lettered",
 			"volume": null,
 			"script": "cyrillic",
 			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[188, 103, 412, 132]
+				],
+				"title": [
+					[73, 164, 527, 270]
+				],
+				"subtitle": [
+					[209, 276, 391, 304]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				175,
+				304
+			]
 		},
 		"uk/the-life-of-trust-children": {
 			"ground": "5cde26e5a7bc97413f8061e8cd9ddb68f722cafdf04ac7418618e33dd802a494",
@@ -55815,19 +56912,34 @@
 			"sitemark": null
 		},
 		"vi/feasting-at-the-table": {
-			"ground": "08b99fcf065cbd5938a9c3f189414a32ddb16cc02bbd0e7b809150b29e72f981",
-			"style": "devotional",
+			"ground": "2e992e8970dda1685dcb7cbe9680092e82297eeb337d49db99ddf24794533ff2",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.3,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[81, 174, 519, 280]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				282
+			]
 		},
 		"vi/fire-against-the-dark": {
 			"ground": "3dc9d2cf8f7a90a8952fe1b8fdf07fa4b2b9e434155100931aab1f3c7b80a847",
@@ -56037,19 +57149,35 @@
 			]
 		},
 		"vi/he-holds-my-tomorrows": {
-			"ground": "c256ba17a4464c90a64bd742a3e3a9324e5a8789b41455e3a4e686db159f1b20",
-			"style": "devotional",
+			"ground": "b491ddab97f222411d1c1aafd594957e4f1a68df15f801f3309d50199691d999",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[89, 174, 511, 280],
+					[80, 283, 520, 389]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				391
+			]
 		},
 		"vi/holy-in-christ": {
 			"ground": "5f0b68ea99c835fbdb948baf1715c1acf6f3df59e9b3c92393c0c8dd7cde11a1",
@@ -57095,19 +58223,35 @@
 			"sitemark": null
 		},
 		"vi/soar-like-the-eagle-3": {
-			"ground": "54f5dbbb42f10363212e1ccbc7bdfafa1bd024f4a71e672d66e983e267aa09e0",
-			"style": "devotional",
+			"ground": "f786ce0c6267b90c54bd557eafea79a83d374d985a08768280f5ffb3b72c5ba1",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[148, 174, 452, 280],
+					[104, 283, 496, 389]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				391
+			]
 		},
 		"vi/spurgeon-on-prayer": {
 			"ground": "3eb99d258e45fbf68394ab2177bb33aca5ae9354614cd96da946a670a21bdde3",
@@ -57125,19 +58269,38 @@
 			"sitemark": null
 		},
 		"vi/stepping-stones-2": {
-			"ground": "817068f90b04c30057bb4af48dfaca6c54ad3f54306c9aa40b6eb27c38309246",
-			"style": "devotional",
+			"ground": "ab7006715545a5c32733b594d2ccc3d6a183b2b44a0cbefa3f1d9ad7f73a5b51",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[128, 174, 472, 280],
+					[158, 283, 442, 389]
+				],
+				"subtitle": [
+					[198, 407, 402, 435]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				435
+			]
 		},
 		"vi/susanna-wesley-clarke": {
 			"ground": "758de48c7d2dece3c14c18fd93f4d425a1d2c8232ad573315996396a5a6869a1",
@@ -57427,19 +58590,35 @@
 			"sitemark": null
 		},
 		"vi/the-key-in-my-hand": {
-			"ground": "014e5aea93fb80ac1852c720be234cbed45ccb486e2a81edb5e7d2eded9888f3",
-			"style": "devotional",
+			"ground": "3e6d6788639a1fd131f6d7a731713c782d4b57146de29b17fa775ea7f0abf86e",
+			"style": "lettered",
 			"volume": null,
 			"script": "latin",
 			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.7,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[178, 174, 422, 280],
+					[130, 283, 470, 389]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				391
+			]
 		},
 		"vi/the-life-of-trust": {
 			"ground": "39202ce9dcb0c630cfd8532e01c7fd5b477d6d84812065faa4d2d60540902132",
@@ -59141,19 +60320,34 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"zh/he-holds-my-tomorrows": {
-			"ground": "fb124878125939624ec0a0d25d28eee4898e94b184bc20d9a268a5a3c1096b5e",
-			"style": "devotional",
+			"ground": "83dbab948d27530b27a85dc2cf56c4d94ae92f1da43454a489450bca66409441",
+			"style": "lettered",
 			"volume": null,
 			"script": "chinese",
 			"fonts": "ab871de9a37da605ea45e314450626f1cfc5d6d5e4553adb65c626fc5d817d01",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.5,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[132, 174, 468, 235]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				238
+			]
 		},
 		"zh/hebrews": {
 			"ground": "4ce98bd4164b647a54d879eb99730fa7d551d9e9cc00e15f59220671aff18e8c",
@@ -60122,19 +61316,34 @@
 			"sitemark": null
 		},
 		"zh/soar-like-the-eagle-3": {
-			"ground": "5a8ce2c8c31c2e052b93d074727d9b35e3484f45ba44d1f571a06239a9b7c483",
-			"style": "devotional",
+			"ground": "e476078f63cf47f58c20509b5209ce06027d28a23bc2a73a1dfe1c6f197bf029",
+			"style": "lettered",
 			"volume": null,
 			"script": "chinese",
 			"fonts": "5b5d108cf0b7e5d87c10df64ba4fa8ef0aaa5b67433bf655e8f02eb5d5d5992e",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[48, 176, 552, 282]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				286
+			]
 		},
 		"zh/song-of-songs": {
 			"ground": "8946323c55646194f44607dd0820feb42b55f56aece8c8cf84767a5614a26d54",
@@ -60167,19 +61376,34 @@
 			"sitemark": null
 		},
 		"zh/stepping-stones-2": {
-			"ground": "5bba9747c993f9b41b707b7c51cb65eff2acb4459039e50abe56cec96c82fa50",
-			"style": "devotional",
+			"ground": "a44ade9c9dd4c107be516ae710584eea43cf980a85984dc3dcc955b2a53aeff1",
+			"style": "lettered",
 			"volume": null,
 			"script": "chinese",
 			"fonts": "b47946c5ed3cb299c59148b76f22e80085a282d8be55019f1986defb20a84f55",
 			"art": true,
-			"scrim": 1,
+			"scrim": 0.75,
 			"lift": 1,
 			"medallion": null,
-			"layout": "framed-light",
+			"layout": "framed-top",
 			"bar": 0,
-			"caps": true,
-			"sitemark": null
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[174, 176, 426, 282]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				286
+			]
 		},
 		"zh/susanna-wesley-clarke": {
 			"ground": "b917b4fed680cc409f35b01c0209558718bc5a2a41188050174cdd9b4b6f3d5b",
