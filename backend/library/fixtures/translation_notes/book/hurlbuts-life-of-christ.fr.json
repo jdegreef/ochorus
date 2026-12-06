@@ -1,0 +1,677 @@
+{
+ "kind": "book",
+ "slug": "hurlbuts-life-of-christ",
+ "language": "fr",
+ "job_issue": 10495,
+ "references": [
+  {
+   "reference": "Matthew 6:9",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Acts 10:38",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Psalm 137:5-6",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 1:46-55",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 1:20-21",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 1:63",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 1:76-78",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 2:14",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 2:29-32",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Malachi 4:5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 1:23",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 3:17",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 3:14",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 4:4",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Psalm 91:11-12",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 4:7",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 4:10",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 1:29",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 1:36",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 1:39",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 1:43",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 1:45",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 1:46",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 1:48",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 1:49",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 1:51",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 2:3-5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 2:7-8",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 2:19",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 3:7",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 4:18-19",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Exodus 20:8",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 5:3-10",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 5:13",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 5:14-16",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 5:43",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 6:19-21",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 6:24-25",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 7:24-27",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Mark 4:39",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 5:9",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 9:27",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 14:27",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 6:31",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 15:22",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 17:5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 9:23-24",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 11:21",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 11:25",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 11:28-30",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 9:58",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 9:60",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 9:62",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 17:13-14",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 10:27",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 6:9-13",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 11:9-10",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Psalm 82:6",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 13:35",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 18:20",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 11:9",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 11:10",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 19:40",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 21:13",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 21:16",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 11:22",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 21:42",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 22:14",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 22:21",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 22:32",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 12:29",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 12:30",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 12:31",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 12:34",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 22:44",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 12:32",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 26:26",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 22:19",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 26:27",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 26:28",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 22:20",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 14:6",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 15:1",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 15:25",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 26:42",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 22:48",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 26:52",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 14:61",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 18:33",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 18:38",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 19:5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 19:9",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 19:11",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 19:15",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 27:25",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 23:28-31",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 23:34",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 27:37",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 19:19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 19:22",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 19:24",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Psalm 22:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 27:42",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 27:43",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 23:42",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 23:43",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 19:26",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 19:27",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalm 22:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Mark 15:34",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 19:28",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Psalm 69:21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 19:30",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 23:46",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 16:3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 16:6",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Mark 16:7",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 20:13",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 20:15",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Matthew 28:9-10",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 24:29",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 24:34",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 24:36",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "Luke 24:41",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 20:21",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 20:25",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 20:29",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 21:3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 21:6",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 21:7",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 21:10",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 21:12",
+   "status": "mined",
+   "source_file": "Louis Segond (1910) Bible text"
+  },
+  {
+   "reference": "John 21:15-19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 21:22",
+   "status": "self_rendered"
+  }
+ ]
+}
