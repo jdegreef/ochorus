@@ -43383,6 +43383,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ru/cheque-book": {
+			"ground": "fa5850ab3ea576879b13b1faaeb9a5f692fcbdb66fabe2f3367f3969dffcb89b",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/clothed-with-strength-and-dignity": {
 			"ground": "0bdcbd484a93d6dc23a1a6c310a2d0c0295865d35e07f09c48ef944d98786ad1",
 			"style": "originals",
@@ -44868,6 +44883,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/spurgeon-on-prayer": {
+			"ground": "fc267637a9bfa0beb87359d16c0e113ff2b69c8e5b2f99a3dc1dce011aece242",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/stepping-stones-2": {
 			"ground": "028a51d2d8bbf013e23bc081ff55261f57c86370fc2028aac587a4fbd62ee023",
 			"style": "devotional",
@@ -45205,6 +45235,21 @@
 				173,
 				454
 			]
+		},
+		"ru/the-reformed-pastor": {
+			"ground": "ee228d8f98257f5473b8adfa6e05ed1f00dbd84e2377ec81fa8e904e2f9660c1",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/the-unselfishness-of-god": {
 			"ground": "ffcac0d345a06aeb63a3794b66457281686f401e046c3d62f926d5a20f88073d",
