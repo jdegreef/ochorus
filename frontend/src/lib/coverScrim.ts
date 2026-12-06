@@ -127,6 +127,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'learning-to-pray-with-e-m-bounds': 0.75,
 	'learning-to-pray-with-george-muller': 0.75,
 	'learning-to-pray-with-hudson-taylor': 0.75,
+	'learning-to-pray-with-praying-hyde': 0.50,
 	'learning-to-pray-with-susanna-wesley': 0.60,
 	'lectures-to-professing-christians': 0.90,
 	'letters-and-minor-works': 0.85,
