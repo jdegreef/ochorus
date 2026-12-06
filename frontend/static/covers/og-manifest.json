@@ -59913,6 +59913,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/amanda-smith-autobiography-children": {
+			"ground": "c3ef3508c1d54a65618a52835d34285225152e575d81e90034c1abf6ce9708c8",
+			"style": "young",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "18a3a1077732a434b1e1b0146e04de6c57975f31579a35baae54b36e588f87b6",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[103, 102, 497, 131]
+				],
+				"title": [
+					[101, 319, 499, 382]
+				],
+				"edition": [
+					[246, 394, 354, 438]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				319,
+				476
+			]
+		},
 		"zh/amos": {
 			"ground": "bcf011752b7d93d0052dd55e305e3ceb675079037c9373319bd4b0543f23d5a6",
 			"style": "devotional",
@@ -60017,6 +60050,51 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "poster/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/brave-for-god-2": {
+			"ground": "9aa36aec285f0dc726557a75d6f23d1b9fffcb325ec79b73c9554a1d17d5286d",
+			"style": "young",
+			"volume": "2",
+			"script": "chinese",
+			"fonts": "d011dfc76b8b159a23c34a77174441f8363595d0f9ad90787d8a72d70d6e93c7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/brave-for-god-3": {
+			"ground": "f85163e17558d11fbe52d131939e976cbb82b255db96aa8fd833d8cc7cce2b60",
+			"style": "young",
+			"volume": "3",
+			"script": "chinese",
+			"fonts": "d011dfc76b8b159a23c34a77174441f8363595d0f9ad90787d8a72d70d6e93c7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/brave-for-god-4": {
+			"ground": "9dbecb74c2c0b3d2fbc0230b7c381e766d6b94d332e581bcb543cb8231f8cc20",
+			"style": "young",
+			"volume": "4",
+			"script": "chinese",
+			"fonts": "d011dfc76b8b159a23c34a77174441f8363595d0f9ad90787d8a72d70d6e93c7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/slate",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
