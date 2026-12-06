@@ -9,6 +9,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "The heart of a great teacher, in one short book.",
   "created_at": "2026-09-23T00:00:00Z",
   "updated_at": "2026-09-23T00:00:00Z"
  }
@@ -23,6 +24,7 @@
   "audience": "young_readers",
   "min_age": 6,
   "max_age": 10,
+  "tagline": "The whole Bible story, one bedtime at a time.",
   "created_at": "2026-10-10T00:00:00Z",
   "updated_at": "2026-10-10T00:00:00Z"
  }
@@ -37,6 +39,7 @@
   "audience": "young_readers",
   "min_age": 8,
   "max_age": 12,
+  "tagline": "Real people, real danger, and a God who made them brave.",
   "created_at": "2026-09-23T00:00:00Z",
   "updated_at": "2026-09-23T00:00:00Z"
  }
@@ -94,6 +97,7 @@
   "audience": "young_readers",
   "min_age": 9,
   "max_age": 12,
+  "tagline": "Thirty days at a time: roots that go deep in God’s Word.",
   "days_per_book": 30,
   "created_at": "2026-09-23T00:00:00Z",
   "updated_at": "2026-09-23T00:00:00Z"
@@ -129,6 +133,7 @@
   "audience": "young_readers",
   "min_age": 9,
   "max_age": 12,
+  "tagline": "Thirty days at a time: strength under control.",
   "days_per_book": 30,
   "created_at": "2026-09-23T00:00:00Z",
   "updated_at": "2026-09-23T00:00:00Z"
@@ -144,6 +149,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "They counted the cost and followed Christ anyway.",
   "created_at": "2026-09-26T00:00:00Z",
   "updated_at": "2026-09-26T00:00:00Z"
  }
@@ -158,6 +164,7 @@
   "audience": "teens",
   "min_age": null,
   "max_age": null,
+  "tagline": "The great classics and the lives behind them, told straight.",
   "created_at": "2026-09-28T00:00:00Z",
   "updated_at": "2026-09-28T00:00:00Z"
  }
@@ -172,6 +179,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "The Holy Spirit, from Genesis to Revelation.",
   "created_at": "2026-10-02T00:00:00Z",
   "updated_at": "2026-10-02T00:00:00Z"
  }
@@ -186,6 +194,7 @@
   "audience": "teens",
   "min_age": 13,
   "max_age": 17,
+  "tagline": "Hard questions, honest answers, and a hope that holds.",
   "days_per_book": 30,
   "created_at": "2026-10-07T00:00:00Z",
   "updated_at": "2026-10-07T00:00:00Z"
@@ -220,6 +229,7 @@
   "audience": "teens",
   "min_age": 13,
   "max_age": 17,
+  "tagline": "The questions you actually ask about God, answered straight.",
   "created_at": "2026-10-07T00:00:00Z",
   "updated_at": "2026-10-07T00:00:00Z"
  }
@@ -234,6 +244,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "Plain talk and homespun wisdom from Spurgeon’s farmhand.",
   "created_at": "2026-10-10T00:00:00Z",
   "updated_at": "2026-10-10T00:00:00Z"
  }
@@ -248,6 +259,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "Spurgeon’s counsel to young preachers: warm, wise and blunt.",
   "created_at": "2026-10-10T00:00:00Z",
   "updated_at": "2026-10-10T00:00:00Z"
  }
@@ -262,6 +274,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "Learn to pray from those who prayed before you.",
   "created_at": "2026-11-04T00:00:00Z",
   "updated_at": "2026-11-04T00:00:00Z"
  }
@@ -276,6 +289,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "The whole Bible, freshly translated and free for everyone.",
   "created_at": "2026-11-11T00:00:00Z",
   "updated_at": "2026-11-11T00:00:00Z"
  }
@@ -290,6 +304,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "Every verse of the Gospels, opened by the Fathers.",
   "created_at": "2026-11-13T00:00:00Z",
   "updated_at": "2026-11-13T00:00:00Z"
  }
@@ -304,6 +319,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "Walk with one great praying life, and learn to pray.",
   "created_at": "2026-12-03T00:00:00Z",
   "updated_at": "2026-12-03T00:00:00Z"
  }
