@@ -21,7 +21,9 @@
 	import {
 		coverStyleFor,
 		coverVolume,
+		matteFor,
 		scriptOf,
+		scrimTintFor,
 		siteMarkFor,
 		smallCapsFor,
 		verticalTitleFor
@@ -244,9 +246,7 @@
 	/** The address set where the Ochorus mark goes, or null for the mark. */
 	const sitemark = $derived(siteMarkFor(book.author.slug));
 	/** The author's house style — a class name; `cover-type.css` holds the rest. */
-	const style = $derived(
-		coverStyleFor(eraOf(book.author.birth_year), book.author.slug, book.slug)
-	);
+	const style = $derived(coverStyleFor(eraOf(book.author.birth_year), book.author.slug, book.slug));
 	/** This edition's language as a browser will accept it. `en-modern` is
 	 *  Ochorus' own edition marker, not a BCP-47 subtag, so a browser drops it
 	 *  whole and shapes the title in the UI locale instead — which is the defect
@@ -268,21 +268,21 @@
 	const rtl = $derived(script === 'arabic');
 	/** The layout a painting is composed in (`coverLayouts.ts`); null for the
 	 *  framed composition, and always null off a painting. */
-	const layout = $derived(isArt ? coverLayoutFor(book.author.slug, script, book.slug, book.title) : null);
+	const layout = $derived(
+		isArt ? coverLayoutFor(book.author.slug, script, book.slug, book.title) : null
+	);
 	/** How far a painting is cropped to clear its scan border (`groundBars.ts`):
 	 *  a layout by its measured bar, a framed painting only past a thin strip
 	 *  (`framedBar`), which its scrim does not hide. */
-	const bar = $derived(
-		layout ? groundBar(book.cover_url) : isArt ? framedBar(book.cover_url) : 0
-	);
+	const bar = $derived(layout ? groundBar(book.cover_url) : isArt ? framedBar(book.cover_url) : 0);
 	/** A plate's face: the `portrait` a caller passes, on a coverless plate. */
 	const plateFace = $derived(!isArt && !book.cover_url ? (portrait ?? null) : null);
 	/** A biography's portrait medallion (`coverMedallions.ts`), over a framed
 	 *  painting only: a layout composes its own page. Else the plate's face. */
-	const medallion = $derived((isArt && !layout ? medallionFor(book.slug) : null) ?? plateFace?.src ?? null);
-	const medallionSource = $derived(
-		medallion ? { src: assetUrl(medallion) } : { src: '' }
+	const medallion = $derived(
+		(isArt && !layout ? medallionFor(book.slug) : null) ?? plateFace?.src ?? null
 	);
+	const medallionSource = $derived(medallion ? { src: assetUrl(medallion) } : { src: '' });
 	/** How far a dark painting is brightened (`coverLift.ts`); `cover-type.css`
 	 *  applies it under a scrim only. */
 	const lift = $derived(isArt ? groundLift(book.slug) : 1);
@@ -290,6 +290,17 @@
 		[bar ? `--ground-bar: ${bar}` : '', lift !== 1 ? `--ground-lift: ${lift}` : '']
 			.filter(Boolean)
 			.join('; ') || undefined
+	);
+	/** The plate's custom properties over a painting: its scrim's strength,
+	 *  and its colour where the picture asks for one (`scrimTintFor`). The
+	 *  order matches `coverPlateMarkup`, which the parity gate compares. */
+	const plateStyle = $derived(
+		[
+			`--scrim-strength: ${scrimStrength(book.slug)}`,
+			scrimTintFor(book.slug) && `--scrim-rgb: ${scrimTintFor(book.slug)}`
+		]
+			.filter(Boolean)
+			.join('; ')
 	);
 </script>
 
@@ -336,7 +347,13 @@
 			<!-- A biography's subject in a medallion above the title
 			     (`coverMedallions.ts`); its volume numeral rides on the rim. -->
 			{#if medallion}<div class="medallion" class:toned={!!plateFace}>
-					<img src={medallionSource.src} alt="" {loading} style:object-position={plateFace?.position} use:hydrateSrc={medallionSource} />{#if volume}<div class="volume" {lang}>{volume}</div>{/if}
+					<img
+						src={medallionSource.src}
+						alt=""
+						{loading}
+						style:object-position={plateFace?.position}
+						use:hydrateSrc={medallionSource}
+					/>{#if volume}<div class="volume" {lang}>{volume}</div>{/if}
 				</div>
 			{:else if volume}<div class="volume" {lang}>{volume}</div>{/if}
 			<!-- `lang` on the words themselves, not on the plate: it is what lets
@@ -351,11 +368,18 @@
 			<div class="title" {lang} dir="auto">
 				{#each titleParts as part, i (i)}{#if i}<wbr />{/if}{part}{/each}
 			</div>
-			{#if edition.edition}<div class="edition" data-audience={editionKind(book.slug)} {lang} dir="auto">{edition.edition}</div>{/if}
+			{#if edition.edition}<div
+					class="edition"
+					data-audience={editionKind(book.slug)}
+					{lang}
+					dir="auto"
+				>
+					{edition.edition}
+				</div>{/if}
 			<div class="rule"></div>
 			{#if subtitle}<div class="subtitle" {lang} dir="auto">
-				{#each subtitleParts as part, i (i)}{#if i}<wbr />{/if}{part}{/each}
-			</div>{/if}
+					{#each subtitleParts as part, i (i)}{#if i}<wbr />{/if}{part}{/each}
+				</div>{/if}
 		</div>
 		<!-- The band the plate file draws its topic emblem into. Reserved here
 		     rather than drawn here: which emblem a book wears is decided from its
@@ -375,7 +399,10 @@
 	</div>
 {/snippet}
 
-<div class="cover-edge relative aspect-[3/4] w-full overflow-hidden {rounded} shadow-sm" class:bright>
+<div
+	class="cover-edge relative aspect-[3/4] w-full overflow-hidden {rounded} shadow-sm"
+	class:bright
+>
 	{#if book.cover_url && !failed}
 		<!-- The placeholder sits UNDER the image, not instead of it: an image
 		     paints the moment it decodes and covers it, with no script involved.
@@ -447,9 +474,10 @@
 					isArt && 'over-art',
 					book.subtitle && 'has-subtitle',
 					isArt && inkDarkFor(book.slug, layout) && 'ink-dark',
-					layout && ['has-layout', `cover-layout-${layout.layout}`, `cover-hue-${layout.hue}`]
+					layout && ['has-layout', `cover-layout-${layout.layout}`, `cover-hue-${layout.hue}`],
+					isArt && !layout && matteFor(book.slug) && 'matte'
 				]}
-				style={isArt ? `--scrim-strength: ${scrimStrength(book.slug)}` : undefined}
+				style={isArt ? plateStyle : undefined}
 				role="img"
 				aria-label={label}
 			>
@@ -555,4 +583,3 @@
 		color: #12205a;
 	}
 </style>
-

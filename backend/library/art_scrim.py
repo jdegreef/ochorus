@@ -3,7 +3,7 @@
 The scrim's SHAPE is shared and lives in `covers.scrimmed`: bands over the
 byline and the mark, and one that follows each edition's title block. How
 much of it a picture needs is a property of the picture, and
-the span here is 0.10x to 0.90x — so one strength for all of
+the span here is 0.10x to 1.00x — so one strength for all of
 them has to be the maximum, and every other painting pays for the palest.
 
 Measured, not chosen: each value is the least strength at which white type
@@ -63,7 +63,7 @@ ART_SCRIM: dict[str, float] = {
     "ever-increasing-faith": 0.55,
     "exhortation-to-the-heathen": 0.70,
     "expository-thoughts-on-matthew": 0.70,
-    "feasting-at-the-table": 0.30,
+    "feasting-at-the-table": 0.45,
     "finney-memoirs": 0.40,
     "first-epistle-of-clement": 0.65,
     "first-principles-of-the-reformation": 0.75,
@@ -72,7 +72,7 @@ ART_SCRIM: dict[str, float] = {
     "godliness": 0.75,
     "gods-way-of-peace": 0.70,
     "growing-in-wisdom": 0.90,
-    "he-holds-my-tomorrows": 0.50,
+    "he-holds-my-tomorrows": 0.70,
     "heretics": 0.60,
     "holiness": 0.60,
     "holy-dying": 0.55,
@@ -190,8 +190,8 @@ ART_SCRIM: dict[str, float] = {
     "samuel-ajayi-crowther-a-life-children": 0.40,
     "selected-sermons-whitefield": 0.45,
     "small-catechism": 0.80,
-    "soar-like-the-eagle-3": 0.80,
-    "stepping-stones-2": 0.75,
+    "soar-like-the-eagle-3": 1.00,
+    "stepping-stones-2": 0.95,
     "susanna-wesley-clarke": 0.65,
     "table-talk": 0.70,
     "talks-to-the-farmer": 0.40,
@@ -220,7 +220,7 @@ ART_SCRIM: dict[str, float] = {
     "the-idea-of-a-university": 0.60,
     "the-imitation-of-christ": 0.65,
     "the-instructor": 0.35,
-    "the-key-in-my-hand": 0.70,
+    "the-key-in-my-hand": 0.90,
     "the-life-of-god-in-the-soul-of-man": 0.85,
     "the-life-of-trust-children": 0.35,
     "the-masters-indwelling": 0.35,

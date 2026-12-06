@@ -46,6 +46,10 @@
    (see `lettered` in coverStyles.ts). One weight — the 700 a thin face needs
    to hold up over a photograph. It ships Cyrillic of its own. */
 @import '@fontsource/amatic-sc/700.css';
+/* Caveat: the handwriting the subtitle is set in under that lettering (founder's
+   pick, 2026-12-06), so every word on those covers speaks in one hand. One
+   weight; it ships Cyrillic of its own. */
+@import '@fontsource/caveat/600.css';
 /* Anton: the condensed poster capitals of the two Originals series dressed as
    printed posters (Anchored's risograph, Brave for God's travel poster; the
    `riso` and `poster` layouts in cover-type.css). One weight; Latin only, so
@@ -123,7 +127,8 @@
 }
 @font-face {
 	font-family: 'Hanken Grotesk Fallback';
-	src: local('Arial'), local('Helvetica Neue'), local('Helvetica'), local('Roboto'), local('Noto Sans');
+	src:
+		local('Arial'), local('Helvetica Neue'), local('Helvetica'), local('Roboto'), local('Noto Sans');
 	size-adjust: 101.519%;
 	ascent-override: 98.5037%;
 	descent-override: 29.8466%;
@@ -244,10 +249,14 @@
    style (site-fonts.css) — only the ones that say var(--font-display) would.
    Plain, the utilities emit `var(--font-display)` and follow the token. */
 @theme {
-	--font-display: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'PT Serif', 'Fraunces Fallback', Georgia,
-		'Times New Roman', serif;
-	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC',
-		'PT Sans', 'Hanken Grotesk Fallback', ui-sans-serif, system-ui, -apple-system, sans-serif;
+	--font-display:
+		'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP',
+		'Noto Serif KR', 'Noto Serif SC', 'PT Serif', 'Fraunces Fallback', Georgia, 'Times New Roman',
+		serif;
+	--font-sans:
+		'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic',
+		'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'PT Sans', 'Hanken Grotesk Fallback',
+		ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
 /* The cover faces, named once — beside the @import that loads them, so adding
@@ -283,25 +292,47 @@
    no Arabic title ever reaches Amiri. */
 :root {
 	/*                       latin                    arabic               devanagari              cyrillic */
-	--cover-face-inscriptional: 'Cinzel Variable', 'Amiri', 'Martel', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
-	--cover-face-devotional: 'EB Garamond Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
-	--cover-face-press: 'IM Fell English', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
-	--cover-face-enlightenment: 'Libre Baskerville', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
-	--cover-face-revival: 'Playfair Display Variable', 'Amiri', 'Martel', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-inscriptional:
+		'Cinzel Variable', 'Amiri', 'Martel', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR',
+		'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-devotional:
+		'EB Garamond Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR',
+		'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-press:
+		'IM Fell English', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', 'Noto Serif JP',
+		'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-enlightenment:
+		'Libre Baskerville', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', 'Noto Serif JP',
+		'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-revival:
+		'Playfair Display Variable', 'Amiri', 'Martel', 'Noto Serif JP', 'Noto Serif KR',
+		'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
 	/* Amatic SC ships its own Cyrillic, so no fourth face. */
-	--cover-face-lettered: 'Amatic SC', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-lettered:
+		'Amatic SC', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR',
+		'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	/* The lettered recipe's subtitle: handwriting, falling back as the title does. */
+	--cover-face-script:
+		'Caveat', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC',
+		'Noto Serif Ethiopic', var(--font-display);
 	/* `devotional` and `revival` name no Cyrillic face because EB Garamond and
 	   Playfair ship one already. Fraunces does not, so Ukrainian's contemporary
 	   recipe is PT Serif — and this token names Fraunces itself rather than
 	   opening with var(--font-display), for the reason above. */
-	--cover-face-house: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-house:
+		'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif JP',
+		'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
 	/* The imprint is the house face set louder, so it names the same stack —
 	   its own token only because every recipe must have one to be checked. */
-	--cover-face-originals: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-originals:
+		'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif JP',
+		'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
 	/* The poster layouts' capitals (Anchored, Brave for God). The scripts it
 	   lacks fall to the sans faces --cover-face-young already fetches. Unlike that one, it
 	   costs a download (Anton). */
-	--cover-face-poster: 'Anton', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
+	--cover-face-poster:
+		'Anton', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP',
+		'Noto Sans KR', 'Noto Sans SC', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
 	/* The one sans on a cover, and the one token that costs no download: every
 	   family in it is already fetched for the interface, in --font-sans's own
 	   order. PT Sans is not optional: Hanken Grotesk ships Cyrillic EXTENDED
@@ -310,7 +341,9 @@
 	   script declares only the cover tokens and --font-display: a var() the
 	   card never declares invalidates the whole stack, and the title lands in
 	   Times with nothing to say so. */
-	--cover-face-young: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
+	--cover-face-young:
+		'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic',
+		'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
 }
 
 /* Runtime theme variables. Default = "lamplight" (dark); [data-theme='light']
@@ -388,7 +421,11 @@
 	   hue token clears 4.5:1 on it (libraryPalette.test.ts). Lamplight's grain
 	   is named (--grain-light-specks) because .night-band reuses it in every
 	   theme; paper and sepia override --grain, never this. */
-	--grain-light-specks: -webkit-image-set(url('/textures/grain-light.png') 1x, url('/textures/grain-light@2x.png') 2x, url('/textures/grain-light@3x.png') 3x);
+	--grain-light-specks: -webkit-image-set(
+		url('/textures/grain-light.png') 1x,
+		url('/textures/grain-light@2x.png') 2x,
+		url('/textures/grain-light@3x.png') 3x
+	);
 	--grain: var(--grain-light-specks);
 	--band: #1d1914;
 
@@ -438,10 +475,14 @@
 	   PT Serif above. Hanken was not even a partial answer for Cyrillic — it
 	   ships `cyrillic-ext` (U+0460-052F) and not the base block, so Б, і, ї and є
 	   all fell through it and only ґ did not. Latin still never leaves Hanken. */
-	--font-display: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'PT Serif', 'Fraunces Fallback', Georgia,
-		'Times New Roman', serif;
-	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC',
-		'PT Sans', 'Hanken Grotesk Fallback', ui-sans-serif, system-ui, -apple-system, sans-serif;
+	--font-display:
+		'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP',
+		'Noto Serif KR', 'Noto Serif SC', 'PT Serif', 'Fraunces Fallback', Georgia, 'Times New Roman',
+		serif;
+	--font-sans:
+		'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic',
+		'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'PT Sans', 'Hanken Grotesk Fallback',
+		ui-sans-serif, system-ui, -apple-system, sans-serif;
 	--reading-scale: 1;
 	/* Motion, per STYLE_GUIDE §7 (quiet and quick, 120-240ms). Eight distinct
 	   durations had accumulated across the app, including a 0.28s and a 0.3s
@@ -473,7 +514,11 @@
 	--shelf-back: #f1e8d8;
 	--shelf-wood: #b98a5c;
 	--shelf-wood-edge: #8a6440;
-	--grain: -webkit-image-set(url('/textures/grain-paper.png') 1x, url('/textures/grain-paper@2x.png') 2x, url('/textures/grain-paper@3x.png') 3x);
+	--grain: -webkit-image-set(
+		url('/textures/grain-paper.png') 1x,
+		url('/textures/grain-paper@2x.png') 2x,
+		url('/textures/grain-paper@3x.png') 3x
+	);
 	--band: #f1e8d8;
 	--hue-indigo: #3f3d9a;
 	--hue-indigo-soft: #ecebf7;
@@ -518,7 +563,11 @@
 	--shelf-back: #e8dbbf;
 	--shelf-wood: #a97b4d;
 	--shelf-wood-edge: #7a5634;
-	--grain: -webkit-image-set(url('/textures/grain-sepia.png') 1x, url('/textures/grain-sepia@2x.png') 2x, url('/textures/grain-sepia@3x.png') 3x);
+	--grain: -webkit-image-set(
+		url('/textures/grain-sepia.png') 1x,
+		url('/textures/grain-sepia@2x.png') 2x,
+		url('/textures/grain-sepia@3x.png') 3x
+	);
 	--band: #ece1c9;
 	--hue-indigo: #3f3d9a;
 	--hue-indigo-soft: #e9e5f3;
@@ -996,7 +1045,11 @@
 		font-size: var(--fs-body);
 		border: 1px solid transparent;
 		cursor: pointer;
-		transition: background var(--duration-fast) ease, border-color var(--duration-fast) ease, color var(--duration-fast) ease, transform var(--duration-fast) ease;
+		transition:
+			background var(--duration-fast) ease,
+			border-color var(--duration-fast) ease,
+			color var(--duration-fast) ease,
+			transform var(--duration-fast) ease;
 	}
 	/* A press you can feel: the button gives a little under the finger. */
 	@media (prefers-reduced-motion: no-preference) {
@@ -1444,7 +1497,10 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
    a gilt initial's raised edge in a printed devotional. (No RTL variant: no
    right-to-left text gets a floated initial — see above. Print drops the gilt
    with the colour; see the print block.) */
-:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-letter {
+:is(article .reading:not(.no-initial), .reading.bio, .has-initial)
+	> p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(
+		:lang(zh)
+	)::first-letter {
 	float: inline-start;
 	/* The house serif, not --font-display: that follows the site style
 	   (site-fonts.css), and an initial is part of the page, not the chrome. */
@@ -1463,7 +1519,10 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
    of verse gets neither: a three-line float over a hanging-indented stanza
    printed the cap across the second line's words (the Apology to Pilgrim's
    Progress), and a poem's first line is not a prose opening. */
-:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-line {
+:is(article .reading:not(.no-initial), .reading.bio, .has-initial)
+	> p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(
+		:lang(zh)
+	)::first-line {
 	font-variant-caps: small-caps;
 	letter-spacing: 0.02em;
 }
@@ -1490,14 +1549,24 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 }
 @media (prefers-reduced-motion: no-preference) {
 	@supports (color: color-mix(in srgb, red calc(1 * 50%), blue)) {
-		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh)) {
+		article:not(.paged)
+			.reading.ink-in:not(.no-initial)
+			> p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(
+				:lang(zh)
+			) {
 			animation: ink-in 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s backwards;
 		}
-		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-letter {
+		article:not(.paged)
+			.reading.ink-in:not(.no-initial)
+			> p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(
+				:lang(zh)
+			)::first-letter {
 			color: color-mix(in srgb, var(--initial) calc(var(--initial-ink) * 100%), transparent);
 			text-shadow:
-				0.035em 0.035em 0 color-mix(in srgb, var(--ornament) calc(var(--initial-ink) * 75%), transparent),
-				0 0 calc((1 - var(--initial-ink)) * 0.4em) color-mix(in srgb, var(--initial) calc((1 - var(--initial-ink)) * 90%), transparent);
+				0.035em 0.035em 0
+					color-mix(in srgb, var(--ornament) calc(var(--initial-ink) * 75%), transparent),
+				0 0 calc((1 - var(--initial-ink)) * 0.4em)
+					color-mix(in srgb, var(--initial) calc((1 - var(--initial-ink)) * 90%), transparent);
 		}
 	}
 }
@@ -2003,8 +2072,8 @@ nav.appnav .navlinks a.active {
 	color: var(--text);
 	font-weight: 600;
 	/* A 2px rule under the label, inset from the pill's rounded ends. */
-	background: linear-gradient(var(--section-hue, var(--accent)), var(--section-hue, var(--accent))) no-repeat
-		center bottom / calc(100% - 1.5rem) 2px;
+	background: linear-gradient(var(--section-hue, var(--accent)), var(--section-hue, var(--accent)))
+		no-repeat center bottom / calc(100% - 1.5rem) 2px;
 }
 /* The header is navigation, not content (design review 2026-11, #27): the
    icons rest muted, one colour across the bar, and take their section's hue
@@ -2883,7 +2952,11 @@ nav.appnav .navsearch.navsearch-away {
 .group-wash {
 	border: 1px solid color-mix(in srgb, var(--group) 22%, var(--color-border));
 	background:
-		radial-gradient(90% 130% at 0% 0%, color-mix(in srgb, var(--group) 16%, transparent), transparent 55%),
+		radial-gradient(
+			90% 130% at 0% 0%,
+			color-mix(in srgb, var(--group) 16%, transparent),
+			transparent 55%
+		),
 		color-mix(in srgb, var(--group) 7%, var(--color-surface));
 }
 .group-ink {
@@ -3410,7 +3483,8 @@ input[type='search'].field::-webkit-search-cancel-button {
 	width: 1.05rem;
 	cursor: pointer;
 	opacity: 0.55;
-	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E") center / contain no-repeat;
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E")
+		center / contain no-repeat;
 }
 input[type='search'].filter-field::-webkit-search-cancel-button:hover {
 	opacity: 1;

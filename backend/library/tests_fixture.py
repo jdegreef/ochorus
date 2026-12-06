@@ -2202,6 +2202,18 @@ class CoverAssetTests(SimpleTestCase):
             "in those rows, or move the dark detail into the margins",
         )
 
+    def test_scrim_tint_mirrors_the_frontend(self):
+        """`covers.SCRIM_TINT` is `coverStyles.SCRIM_TINT`: the gate measures a
+        tinted scrim only for the works Python believes are tinted, in the
+        colour it believes they are."""
+        from library.covers import SCRIM_TINT
+
+        ts = (STATIC_DIR.parent / "src" / "lib" / "coverStyles.ts").read_text()
+        block = re.search(r"export const SCRIM_TINT[^{]*\{(.*?)\n\};", ts, re.S)
+        self.assertIsNotNone(block, "coverStyles.SCRIM_TINT is gone")
+        frontend = dict(re.findall(r"'([a-z0-9-]+)': '(\d+ \d+ \d+)'", block.group(1)))
+        self.assertEqual(frontend, SCRIM_TINT, "covers.SCRIM_TINT and coverStyles.SCRIM_TINT disagree — change both")
+
     def test_type_top_mirrors_the_frontend(self):
         """`covers.TYPE_TOP` is `coverLayouts.TYPE_TOP`, copied for the scrim.
 

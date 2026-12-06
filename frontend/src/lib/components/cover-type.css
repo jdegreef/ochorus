@@ -48,8 +48,7 @@
 	   bar. The vignette carries most of the margin `ink_safe` floors the colour
 	   to earn. */
 	background:
-		radial-gradient(78% 78% at 50% 42%, transparent 55%, rgb(0 0 0 / 0.34) 100%),
-		var(--plate);
+		radial-gradient(78% 78% at 50% 42%, transparent 55%, rgb(0 0 0 / 0.34) 100%), var(--plate);
 }
 
 /* Over a committed ground, this layer paints no colour of its own — the file
@@ -135,47 +134,47 @@
 	opacity: calc(var(--scrim-strength, 1) * var(--script-scrim, 1));
 	background: linear-gradient(
 		180deg,
-			rgb(0 0 0 / 0.26) 0%,
-			rgb(0 0 0 / 0.36) 2.5%,
-			rgb(0 0 0 / 0.47) 5%,
-			rgb(0 0 0 / 0.56) 7.5%,
-			rgb(0 0 0 / 0.63) 10%,
-			rgb(0 0 0 / 0.66) 12.5%,
-			rgb(0 0 0 / 0.65) 15%,
-			rgb(0 0 0 / 0.59) 17.5%,
-			rgb(0 0 0 / 0.51) 20%,
-			rgb(0 0 0 / 0.41) 22.5%,
-			rgb(0 0 0 / 0.30) 25%,
-			rgb(0 0 0 / 0.21) 27.5%,
-			rgb(0 0 0 / 0.14) 30%,
-			rgb(0 0 0 / 0.11) 32.5%,
-			rgb(0 0 0 / 0.11) 35%,
-			rgb(0 0 0 / 0.11) 37.5%,
-			rgb(0 0 0 / 0.11) 40%,
-			rgb(0 0 0 / 0.11) 42.5%,
-			rgb(0 0 0 / 0.11) 45%,
-			rgb(0 0 0 / 0.11) 47.5%,
-			rgb(0 0 0 / 0.11) 50%,
-			rgb(0 0 0 / 0.11) 52.5%,
-			rgb(0 0 0 / 0.11) 55%,
-			rgb(0 0 0 / 0.11) 57.5%,
-			rgb(0 0 0 / 0.11) 60%,
-			rgb(0 0 0 / 0.11) 62.5%,
-			rgb(0 0 0 / 0.11) 65%,
-			rgb(0 0 0 / 0.11) 67.5%,
-			rgb(0 0 0 / 0.11) 70%,
-			rgb(0 0 0 / 0.12) 72.5%,
-			rgb(0 0 0 / 0.16) 75%,
-			rgb(0 0 0 / 0.24) 77.5%,
-			rgb(0 0 0 / 0.34) 80%,
-			rgb(0 0 0 / 0.45) 82.5%,
-			rgb(0 0 0 / 0.55) 85%,
-			rgb(0 0 0 / 0.62) 87.5%,
-			rgb(0 0 0 / 0.66) 90%,
-			rgb(0 0 0 / 0.65) 92.5%,
-			rgb(0 0 0 / 0.61) 95%,
-			rgb(0 0 0 / 0.53) 97.5%,
-			rgb(0 0 0 / 0.43) 100%
+		rgb(var(--scrim-rgb, 0 0 0) / 0.26) 0%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.36) 2.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.47) 5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.56) 7.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.63) 10%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.66) 12.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.65) 15%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.59) 17.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.51) 20%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.41) 22.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.3) 25%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.21) 27.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.14) 30%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 32.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 35%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 37.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 40%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 42.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 45%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 47.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 50%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 52.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 55%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 57.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 60%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 62.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 65%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 67.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.11) 70%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.12) 72.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.16) 75%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.24) 77.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.34) 80%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.45) 82.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.55) 85%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.62) 87.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.66) 90%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.65) 92.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.61) 95%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.53) 97.5%,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.43) 100%
 	);
 }
 
@@ -218,24 +217,24 @@
 	opacity: calc(var(--scrim-strength, 1) * var(--script-scrim, 1));
 	background: linear-gradient(
 		180deg,
-		rgb(0 0 0 / 0) 0,
-		rgb(0 0 0 / 0.015) 1.5cqw,
-		rgb(0 0 0 / 0.059) 3cqw,
-		rgb(0 0 0 / 0.123) 4.5cqw,
-		rgb(0 0 0 / 0.2) 6cqw,
-		rgb(0 0 0 / 0.277) 7.5cqw,
-		rgb(0 0 0 / 0.341) 9cqw,
-		rgb(0 0 0 / 0.385) 10.5cqw,
-		rgb(0 0 0 / 0.4) 12cqw,
-		rgb(0 0 0 / 0.4) calc(100% - 12cqw),
-		rgb(0 0 0 / 0.385) calc(100% - 10.5cqw),
-		rgb(0 0 0 / 0.341) calc(100% - 9cqw),
-		rgb(0 0 0 / 0.277) calc(100% - 7.5cqw),
-		rgb(0 0 0 / 0.2) calc(100% - 6cqw),
-		rgb(0 0 0 / 0.123) calc(100% - 4.5cqw),
-		rgb(0 0 0 / 0.059) calc(100% - 3cqw),
-		rgb(0 0 0 / 0.015) calc(100% - 1.5cqw),
-		rgb(0 0 0 / 0) 100%
+		rgb(var(--scrim-rgb, 0 0 0) / 0) 0,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.015) 1.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.059) 3cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.123) 4.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.2) 6cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.277) 7.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.341) 9cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.385) 10.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.4) 12cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.4) calc(100% - 12cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.385) calc(100% - 10.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.341) calc(100% - 9cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.277) calc(100% - 7.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.2) calc(100% - 6cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.123) calc(100% - 4.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.059) calc(100% - 3cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.015) calc(100% - 1.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0) 100%
 	);
 }
 
@@ -254,7 +253,9 @@
 
    Scrimmed covers only: a layout sets dark ink on paper, and a dark-ink ground
    sets dark ink on the picture — neither has white type to carry. */
-.cover-plate.over-art:not(.has-layout, .ink-dark) .cover-type :is(.byline, .volume, .title, .edition, .subtitle) {
+.cover-plate.over-art:not(.has-layout, .ink-dark)
+	.cover-type
+	:is(.byline, .volume, .title, .edition, .subtitle) {
 	text-shadow:
 		0 0 0.25cqw rgb(0 0 0 / 0.6),
 		0 0 0.8cqw rgb(0 0 0 / 0.55),
@@ -273,29 +274,29 @@
 .cover-plate.over-art.has-subtitle .cover-type .middle::after {
 	background: linear-gradient(
 		180deg,
-		rgb(0 0 0 / 0) 0,
-		rgb(0 0 0 / 0.015) 1.5cqw,
-		rgb(0 0 0 / 0.059) 3cqw,
-		rgb(0 0 0 / 0.123) 4.5cqw,
-		rgb(0 0 0 / 0.2) 6cqw,
-		rgb(0 0 0 / 0.277) 7.5cqw,
-		rgb(0 0 0 / 0.341) 9cqw,
-		rgb(0 0 0 / 0.385) 10.5cqw,
-		rgb(0 0 0 / 0.4) 12cqw,
-		rgb(0 0 0 / 0.4) calc(100% - 27.5cqw),
-		rgb(0 0 0 / 0.437) calc(100% - 26.5cqw),
-		rgb(0 0 0 / 0.525) calc(100% - 25.5cqw),
-		rgb(0 0 0 / 0.613) calc(100% - 24.5cqw),
-		rgb(0 0 0 / 0.65) calc(100% - 23.5cqw),
-		rgb(0 0 0 / 0.65) calc(100% - 12cqw),
-		rgb(0 0 0 / 0.625) calc(100% - 10.5cqw),
-		rgb(0 0 0 / 0.555) calc(100% - 9cqw),
-		rgb(0 0 0 / 0.449) calc(100% - 7.5cqw),
-		rgb(0 0 0 / 0.325) calc(100% - 6cqw),
-		rgb(0 0 0 / 0.201) calc(100% - 4.5cqw),
-		rgb(0 0 0 / 0.095) calc(100% - 3cqw),
-		rgb(0 0 0 / 0.025) calc(100% - 1.5cqw),
-		rgb(0 0 0 / 0) 100%
+		rgb(var(--scrim-rgb, 0 0 0) / 0) 0,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.015) 1.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.059) 3cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.123) 4.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.2) 6cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.277) 7.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.341) 9cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.385) 10.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.4) 12cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.4) calc(100% - 27.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.437) calc(100% - 26.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.525) calc(100% - 25.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.613) calc(100% - 24.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.65) calc(100% - 23.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.65) calc(100% - 12cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.625) calc(100% - 10.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.555) calc(100% - 9cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.449) calc(100% - 7.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.325) calc(100% - 6cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.201) calc(100% - 4.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.095) calc(100% - 3cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.025) calc(100% - 1.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0) 100%
 	);
 }
 
@@ -335,6 +336,22 @@
 .cover-plate.over-file .cover-type {
 	position: absolute;
 	inset: 0;
+}
+
+/* A PAPER MATTE (`coverStyles.matteFor`): the photograph mounted in a cream
+   border, the site's paper, in place of the hairline frame — above the scrim
+   and the picture, below nothing that matters: the type sits well inside it. */
+.cover-plate.matte::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	box-shadow:
+		inset 0 0 0 2.7cqw #f4eee2,
+		inset 0 0 0 calc(2.7cqw + 1px) rgb(60 40 20 / 0.18);
+}
+.cover-plate.matte .cover-type::before {
+	display: none;
 }
 
 /* The hairline frame. */
@@ -544,7 +561,8 @@
 	width: 22cqw;
 	height: 5cqw;
 	background:
-		url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-1 -1 26 26' fill='white' opacity='.8'><circle cx='19' cy='12' r='5.4'/><circle cx='5' cy='12' r='5.4'/><circle cx='12' cy='19' r='5.4'/><circle cx='12' cy='5' r='5.4'/></svg>") center / auto 100% no-repeat,
+		url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-1 -1 26 26' fill='white' opacity='.8'><circle cx='19' cy='12' r='5.4'/><circle cx='5' cy='12' r='5.4'/><circle cx='12' cy='19' r='5.4'/><circle cx='12' cy='5' r='5.4'/></svg>")
+			center / auto 100% no-repeat,
 		var(--hairline) left center / 5.5cqw 1px no-repeat,
 		var(--hairline) right center / 5.5cqw 1px no-repeat;
 }
@@ -561,7 +579,8 @@
 	width: 27cqw;
 	height: 4.4cqw;
 	background:
-		url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='16 0 40 14' fill='white' opacity='.8'><path d='M36 3.4l3.4 3.6-3.4 3.6-3.4-3.6z'/><path d='M31.4 6.55 C26 6.0 21 4.9 16 3.1 C21 5.5 26 5.75 31.4 5.2 Z'/><path d='M31.4 7.45 C26 8.0 21 9.1 16 10.9 C21 8.5 26 8.25 31.4 8.8 Z'/><path d='M40.6 6.55 C46 6.0 51 4.9 56 3.1 C51 5.5 46 5.75 40.6 5.2 Z'/><path d='M40.6 7.45 C46 8.0 51 9.1 56 10.9 C51 8.5 46 8.25 40.6 8.8 Z'/></svg>") center / auto 100% no-repeat,
+		url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='16 0 40 14' fill='white' opacity='.8'><path d='M36 3.4l3.4 3.6-3.4 3.6-3.4-3.6z'/><path d='M31.4 6.55 C26 6.0 21 4.9 16 3.1 C21 5.5 26 5.75 31.4 5.2 Z'/><path d='M31.4 7.45 C26 8.0 21 9.1 16 10.9 C21 8.5 26 8.25 31.4 8.8 Z'/><path d='M40.6 6.55 C46 6.0 51 4.9 56 3.1 C51 5.5 46 5.75 40.6 5.2 Z'/><path d='M40.6 7.45 C46 8.0 51 9.1 56 10.9 C51 8.5 46 8.25 40.6 8.8 Z'/></svg>")
+			center / auto 100% no-repeat,
 		var(--hairline) left center / 6cqw 1px no-repeat,
 		var(--hairline) right center / 6cqw 1px no-repeat;
 }
@@ -711,13 +730,17 @@
 }
 
 /* LETTERED — the arrangement of the covers it borrows its face from, which
-   draw no rule under the title and set the line beneath it upright. The
-   subtitle stays in the house serif like every other style's. */
+   draw no rule under the title and set the line beneath it upright. Every word
+   in one hand (founder's pick, 2026-12-06): the subtitle in handwriting
+   (`--cover-face-script`, behind its own container gate further down). The byline
+   stays in the house serif like every style, because its height is the edge
+   covers.ink_safe checks contrast against. */
 .cover-type.style-lettered .rule {
 	display: none;
 }
 .cover-type.style-lettered .subtitle {
 	margin-top: 2.6cqw;
+	line-height: 1.15;
 	font-style: normal;
 }
 
@@ -965,8 +988,8 @@
 	.cover-type.style-lettered .title {
 		font-family: var(--cover-face-lettered);
 		font-weight: 700;
-		font-size: 14cqw;
-		line-height: 1;
+		font-size: 18.5cqw;
+		line-height: 0.98;
 		letter-spacing: 0.02em;
 	}
 	/* The imprint in the house face, set heavier and tighter than the house
@@ -1047,7 +1070,6 @@
 		font-size: 8.6cqw;
 	}
 }
-
 
 /* ── The scripts the recipes were not written in ───────────────────────────
  * Ochorus reads in eight languages; every recipe above was evened out by eye
@@ -1131,7 +1153,6 @@
 	font-weight: 700;
 }
 
-
 /* JAPANESE, KOREAN, GE'EZ. Caseless, untracked, and drawn in two weights.
  *
  * WHERE A LINE MAY BREAK is the correction that shows. CSS lets CJK text break
@@ -1155,7 +1176,8 @@
  * Noto serifs are linked in 400 and 700 only (`fonts-ja.css` and its
  * neighbours), so a recipe asking 500 or 600 gets the one it would have been
  * rounded to anyway, said out loud. */
-.cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic) :is(.title, .edition, .subtitle, .volume) {
+.cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic)
+	:is(.title, .edition, .subtitle, .volume) {
 	letter-spacing: 0;
 	word-break: keep-all;
 	overflow-wrap: anywhere;
@@ -1194,10 +1216,25 @@
 .cover-type.script-ethiopic.style-young .title {
 	font-weight: 700;
 }
+/* The lettering's size is for Amatic, a face half as wide as a kana, Han,
+   Hangul or Ge'ez glyph: at 18.5cqw 「鷲のように舞い上がれ」 ran four lines onto
+   the mark. Those scripts keep the size they had before the lettering grew. */
+.cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic).style-lettered
+	.title {
+	font-size: 13cqw;
+}
 /* Italic is a Latin and Cyrillic title page's; 子ども向け, 儿童版, बच्चों के लिए and the
    Arabic are set upright (their faces carry no italic, and a browser's slanted
    fake reads as a mistake). */
-.cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic, .script-devanagari, .script-arabic) .edition {
+.cover-type:is(
+		.script-japanese,
+		.script-chinese,
+		.script-korean,
+		.script-ethiopic,
+		.script-devanagari,
+		.script-arabic
+	)
+	.edition {
 	font-style: normal;
 }
 
@@ -1208,7 +1245,9 @@
    strength already at 1 stays at 1 (opacity clamps), so the darkest grounds
    are untouched. On the plate, where both scrims read it; `:has` because the
    script is named on the type block inside. */
-.cover-plate.over-art:has(> .cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic)) {
+.cover-plate.over-art:has(
+		> .cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic)
+	) {
 	--script-scrim: 1.2;
 }
 
@@ -1393,17 +1432,24 @@
    diagonal — the framed order puts the byline first); the title block hung
    from the byline with the mark pushed to the foot (fade, duotone, wash); type
    ranged to the start edge (split, diagonal, duotone); no rule (box, rail). */
-.cover-plate.over-art:is(.cover-layout-band, .cover-layout-box, .cover-layout-diagonal) .cover-type .middle {
+.cover-plate.over-art:is(.cover-layout-band, .cover-layout-box, .cover-layout-diagonal)
+	.cover-type
+	.middle {
 	order: 1;
 	margin: 0;
 }
-.cover-plate.over-art:is(.cover-layout-band, .cover-layout-box, .cover-layout-diagonal) .cover-type .byline {
+.cover-plate.over-art:is(.cover-layout-band, .cover-layout-box, .cover-layout-diagonal)
+	.cover-type
+	.byline {
 	order: 2;
 }
-.cover-plate.over-art:is(.cover-layout-fade, .cover-layout-duotone, .cover-layout-wash) .cover-type .middle {
+.cover-plate.over-art:is(.cover-layout-fade, .cover-layout-duotone, .cover-layout-wash)
+	.cover-type
+	.middle {
 	margin: 4cqw 0 auto;
 }
-.cover-plate.over-art:is(.cover-layout-split, .cover-layout-diagonal, .cover-layout-duotone) .cover-type {
+.cover-plate.over-art:is(.cover-layout-split, .cover-layout-diagonal, .cover-layout-duotone)
+	.cover-type {
 	text-align: start;
 }
 .cover-plate.over-art:is(.cover-layout-split, .cover-layout-diagonal, .cover-layout-duotone)
@@ -1415,7 +1461,9 @@
 	   Chromium, and Chromium is what draws the share cards. */
 	text-align: right;
 }
-.cover-plate.over-art:is(.cover-layout-split, .cover-layout-diagonal, .cover-layout-duotone) .cover-type .rule {
+.cover-plate.over-art:is(.cover-layout-split, .cover-layout-diagonal, .cover-layout-duotone)
+	.cover-type
+	.rule {
 	margin: 4cqw 0 0;
 }
 .cover-plate.over-art:is(.cover-layout-box, .cover-layout-rail) .cover-type .rule {
@@ -1643,12 +1691,7 @@
    painting beside it at full brightness. Latin titles only —
    `coverLayoutFor` gives a non-Latin edition the box instead. */
 .cover-plate.over-art.cover-layout-rail::before {
-	background: linear-gradient(
-		90deg,
-		var(--c-paper) 0 23%,
-		var(--c-band) 23% 24%,
-		transparent 24%
-	);
+	background: linear-gradient(90deg, var(--c-paper) 0 23%, var(--c-band) 23% 24%, transparent 24%);
 }
 .cover-ground:has(~ .cover-plate.cover-layout-rail) {
 	left: 24%;
@@ -1668,10 +1711,14 @@
 /* Japanese, Chinese and Korean read a spine top to bottom with their characters
    upright — tategaki — so their rail is not turned to read upward as a Latin
    one is (cover ideas #49). The rotated rail set 告白 lying on its side. */
-.cover-plate.over-art.cover-layout-rail .cover-type:is(.script-japanese, .script-chinese, .script-korean) :is(.middle, .byline) {
+.cover-plate.over-art.cover-layout-rail
+	.cover-type:is(.script-japanese, .script-chinese, .script-korean)
+	:is(.middle, .byline) {
 	transform: none;
 }
-.cover-plate.over-art.cover-layout-rail .cover-type:is(.script-japanese, .script-chinese, .script-korean) .title {
+.cover-plate.over-art.cover-layout-rail
+	.cover-type:is(.script-japanese, .script-chinese, .script-korean)
+	.title {
 	text-orientation: upright;
 }
 .cover-plate.over-art.cover-layout-rail .cover-type .middle {
@@ -1744,6 +1791,23 @@
 .cover-type.long-title.long-title .title {
 	font-size: 8cqw;
 }
+/* Except the lettering, a face so narrow that a long title still holds the
+   plate at half again that size. */
+.cover-type.long-title.long-title.style-lettered .title {
+	font-size: 12cqw;
+}
+
+/* The lettered subtitle in handwriting. Its own container gate, not the one
+   above: that block holds faces only for titles, and a subtitle rule inside it
+   would read as an arrangement a thumbnail loses. Still gated, so a 48px
+   thumbnail never fetches Caveat. */
+@container (min-width: 140px) {
+	.cover-type.style-lettered .subtitle {
+		font-family: var(--cover-face-script);
+		font-weight: 600;
+		font-size: 5cqw;
+	}
+}
 
 /* A SHORT title set up from its recipe's size (`titleFit`, coverCardMarkup.ts):
    "Holiness" no longer sits at the size "The Saints' Everlasting Rest" needs,
@@ -1752,13 +1816,19 @@
    title wraps inside it). Framed paintings only: a layout sizes its own type,
    and the imprint's, the young readers' and the lettered recipes are already
    set large on purpose. */
-.cover-plate.over-art:not(.has-layout) .cover-type.fit-short:not(.style-originals, .style-young, .style-lettered) .title {
+.cover-plate.over-art:not(.has-layout)
+	.cover-type.fit-short:not(.style-originals, .style-young, .style-lettered)
+	.title {
 	zoom: 1.45;
 }
-.cover-plate.over-art:not(.has-layout) .cover-type.fit-mid:not(.style-originals, .style-young, .style-lettered) .title {
+.cover-plate.over-art:not(.has-layout)
+	.cover-type.fit-mid:not(.style-originals, .style-young, .style-lettered)
+	.title {
 	zoom: 1.28;
 }
-.cover-plate.over-art:not(.has-layout) .cover-type.fit-roomy:not(.style-originals, .style-young, .style-lettered) .title {
+.cover-plate.over-art:not(.has-layout)
+	.cover-type.fit-roomy:not(.style-originals, .style-young, .style-lettered)
+	.title {
 	zoom: 1.08;
 }
 
@@ -1799,12 +1869,16 @@
    title's WIDTH, and a vertical one has none to speak of — so the column is
    sized here, to stop well clear of the byline and the mark. Seven classes,
    at the foot of the file, to outrank the fit rules above. */
-.cover-plate.over-art:not(.has-layout) .cover-type.vertical.script-japanese:not(.long-title) .middle {
+.cover-plate.over-art:not(.has-layout)
+	.cover-type.vertical.script-japanese:not(.long-title)
+	.middle {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
 }
-.cover-plate.over-art:not(.has-layout) .cover-type.vertical.script-japanese:not(.long-title) .title {
+.cover-plate.over-art:not(.has-layout)
+	.cover-type.vertical.script-japanese:not(.long-title)
+	.title {
 	zoom: 1;
 	writing-mode: vertical-rl;
 	white-space: nowrap;
@@ -1844,42 +1918,92 @@
    BELOW 220px (an iPad's shelf draws a cover at ~140px) the subtitle and the
    mark go and the title and numeral grow, as the mockups were judged. */
 .cover-ground:has(
-		~ .cover-plate:is(
-				.cover-layout-storybook,
-				.cover-layout-riso,
-				.cover-layout-linocut,
-				.cover-layout-fantasy,
-				.cover-layout-poster,
-				.cover-layout-teenposter,
-				.cover-layout-notebook,
-				.cover-layout-chain,
-				.cover-layout-woodcut
-			)
-	) {
+	~ .cover-plate:is(
+			.cover-layout-storybook,
+			.cover-layout-riso,
+			.cover-layout-linocut,
+			.cover-layout-fantasy,
+			.cover-layout-poster,
+			.cover-layout-teenposter,
+			.cover-layout-notebook,
+			.cover-layout-chain,
+			.cover-layout-woodcut
+		)
+) {
 	scale: none;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+.cover-plate.over-art:is(
+		.cover-layout-storybook,
+		.cover-layout-riso,
+		.cover-layout-linocut,
+		.cover-layout-fantasy,
+		.cover-layout-poster,
+		.cover-layout-teenposter,
+		.cover-layout-notebook,
+		.cover-layout-chain,
+		.cover-layout-woodcut
+	)
 	.cover-type
 	.middle {
 	display: contents;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+.cover-plate.over-art:is(
+		.cover-layout-storybook,
+		.cover-layout-riso,
+		.cover-layout-linocut,
+		.cover-layout-fantasy,
+		.cover-layout-poster,
+		.cover-layout-teenposter,
+		.cover-layout-notebook,
+		.cover-layout-chain,
+		.cover-layout-woodcut
+	)
 	.cover-type
 	:is(.byline, .volume, .title, .subtitle, .brandmark) {
 	margin: 0;
 	opacity: 1;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+.cover-plate.over-art:is(
+		.cover-layout-storybook,
+		.cover-layout-riso,
+		.cover-layout-linocut,
+		.cover-layout-fantasy,
+		.cover-layout-poster,
+		.cover-layout-teenposter,
+		.cover-layout-notebook,
+		.cover-layout-chain,
+		.cover-layout-woodcut
+	)
 	.cover-type
 	.rule {
 	display: none;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+.cover-plate.over-art:is(
+		.cover-layout-storybook,
+		.cover-layout-riso,
+		.cover-layout-linocut,
+		.cover-layout-fantasy,
+		.cover-layout-poster,
+		.cover-layout-teenposter,
+		.cover-layout-notebook,
+		.cover-layout-chain,
+		.cover-layout-woodcut
+	)
 	.cover-type
 	.subtitle {
 	display: block;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+.cover-plate.over-art:is(
+		.cover-layout-storybook,
+		.cover-layout-riso,
+		.cover-layout-linocut,
+		.cover-layout-fantasy,
+		.cover-layout-poster,
+		.cover-layout-teenposter,
+		.cover-layout-notebook,
+		.cover-layout-chain,
+		.cover-layout-woodcut
+	)
 	.cover-type
 	.brandmark {
 	position: absolute;
@@ -1897,15 +2021,33 @@
 	color: var(--v);
 	--mark-h: 6.4cqw;
 }
-.cover-plate.over-art.cover-layout-storybook.cover-hue-oxblood { --v: #c94a5c; }
-.cover-plate.over-art.cover-layout-storybook.cover-hue-navy { --v: #1f6fb4; }
-.cover-plate.over-art.cover-layout-storybook.cover-hue-mauve { --v: #7c3a83; }
-.cover-plate.over-art.cover-layout-storybook.cover-hue-indigo { --v: #2b4592; }
-.cover-plate.over-art.cover-layout-storybook.cover-hue-teal { --v: #127d8c; }
-.cover-plate.over-art.cover-layout-storybook.cover-hue-slate { --v: #5b4aa8; }
-.cover-plate.over-art.cover-layout-storybook.cover-hue-rust { --v: #b8322f; }
-.cover-plate.over-art.cover-layout-storybook.cover-hue-ochre { --v: #1f5f9a; }
-.cover-plate.over-art.cover-layout-storybook.cover-hue-sage { --v: #1f6f6a; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-oxblood {
+	--v: #c94a5c;
+}
+.cover-plate.over-art.cover-layout-storybook.cover-hue-navy {
+	--v: #1f6fb4;
+}
+.cover-plate.over-art.cover-layout-storybook.cover-hue-mauve {
+	--v: #7c3a83;
+}
+.cover-plate.over-art.cover-layout-storybook.cover-hue-indigo {
+	--v: #2b4592;
+}
+.cover-plate.over-art.cover-layout-storybook.cover-hue-teal {
+	--v: #127d8c;
+}
+.cover-plate.over-art.cover-layout-storybook.cover-hue-slate {
+	--v: #5b4aa8;
+}
+.cover-plate.over-art.cover-layout-storybook.cover-hue-rust {
+	--v: #b8322f;
+}
+.cover-plate.over-art.cover-layout-storybook.cover-hue-ochre {
+	--v: #1f5f9a;
+}
+.cover-plate.over-art.cover-layout-storybook.cover-hue-sage {
+	--v: #1f6f6a;
+}
 .cover-plate.over-art.cover-layout-storybook .cover-type .byline {
 	position: absolute;
 	top: 5.2cqw;
@@ -1986,8 +2128,14 @@
    title, set huge in the second ink with the first misregistered under it, the
    series in a first-ink tab above. The subtitle is not set: it opens with the
    same question the title now is. */
-.cover-plate.over-art.cover-layout-riso.cover-hue-teal { --a: #ff4f8b; --b: #00828c; }
-.cover-plate.over-art.cover-layout-riso.cover-hue-navy { --a: #ff6b2c; --b: #2b4faa; }
+.cover-plate.over-art.cover-layout-riso.cover-hue-teal {
+	--a: #ff4f8b;
+	--b: #00828c;
+}
+.cover-plate.over-art.cover-layout-riso.cover-hue-navy {
+	--a: #ff6b2c;
+	--b: #2b4faa;
+}
 .cover-plate.over-art.cover-layout-riso .cover-type {
 	color: var(--b);
 	text-align: start;
@@ -2058,10 +2206,18 @@
    the book is named for in a display serif above the block. A wrapping row
    rather than fixed places, so the numeral follows the series however long a
    language makes it. */
-.cover-plate.over-art.cover-layout-linocut.cover-hue-rust { --v: #d9472b; }
-.cover-plate.over-art.cover-layout-linocut.cover-hue-navy { --v: #2f62b0; }
-.cover-plate.over-art.cover-layout-linocut.cover-hue-indigo { --v: #6a44a8; }
-.cover-plate.over-art.cover-layout-linocut.cover-hue-ochre { --v: #c9850f; }
+.cover-plate.over-art.cover-layout-linocut.cover-hue-rust {
+	--v: #d9472b;
+}
+.cover-plate.over-art.cover-layout-linocut.cover-hue-navy {
+	--v: #2f62b0;
+}
+.cover-plate.over-art.cover-layout-linocut.cover-hue-indigo {
+	--v: #6a44a8;
+}
+.cover-plate.over-art.cover-layout-linocut.cover-hue-ochre {
+	--v: #c9850f;
+}
 .cover-plate.over-art.cover-layout-linocut .cover-type {
 	flex-flow: row wrap;
 	justify-content: center;
@@ -2134,11 +2290,21 @@
 	--glow: 0 0.4cqw 2cqw rgb(0 0 0 / 0.6), 0 0 6cqw rgb(255 180 80 / 0.35);
 	--mark-h: 6.4cqw;
 }
-.cover-plate.over-art.cover-layout-fantasy.cover-hue-ochre { --v: #ffe7b5; }
-.cover-plate.over-art.cover-layout-fantasy.cover-hue-mauve { --v: #f6e3ff; }
-.cover-plate.over-art.cover-layout-fantasy.cover-hue-teal { --v: #e6f6ff; }
-.cover-plate.over-art.cover-layout-fantasy.cover-hue-rust { --v: #ffe0c8; }
-.cover-plate.over-art.cover-layout-fantasy.cover-hue-sage { --v: #fff1d6; }
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-ochre {
+	--v: #ffe7b5;
+}
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-mauve {
+	--v: #f6e3ff;
+}
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-teal {
+	--v: #e6f6ff;
+}
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-rust {
+	--v: #ffe0c8;
+}
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-sage {
+	--v: #fff1d6;
+}
 .cover-plate.over-art.cover-layout-fantasy.cover-hue-slate .cover-type {
 	--v: #3a1e14;
 	--accent: #8a3a1a;
@@ -2215,10 +2381,22 @@
    a sunburst, one destination per book: the title in condensed capitals on the
    sky, the numeral in a ringed disc, the subtitle on a ticket at the foot. The
    byline is not set: the series is the title. */
-.cover-plate.over-art.cover-layout-poster.cover-hue-teal { --p: #f4e3c3; --d: #173a52; }
-.cover-plate.over-art.cover-layout-poster.cover-hue-sage { --p: #f6e2b4; --d: #3b2416; }
-.cover-plate.over-art.cover-layout-poster.cover-hue-indigo { --p: #f3e6cc; --d: #26203a; }
-.cover-plate.over-art.cover-layout-poster.cover-hue-slate { --p: #f2ead2; --d: #173c44; }
+.cover-plate.over-art.cover-layout-poster.cover-hue-teal {
+	--p: #f4e3c3;
+	--d: #173a52;
+}
+.cover-plate.over-art.cover-layout-poster.cover-hue-sage {
+	--p: #f6e2b4;
+	--d: #3b2416;
+}
+.cover-plate.over-art.cover-layout-poster.cover-hue-indigo {
+	--p: #f3e6cc;
+	--d: #26203a;
+}
+.cover-plate.over-art.cover-layout-poster.cover-hue-slate {
+	--p: #f2ead2;
+	--d: #173c44;
+}
 .cover-plate.over-art.cover-layout-poster .cover-type {
 	color: var(--d);
 	text-align: start;
@@ -2620,15 +2798,25 @@
    Sans for Cyrillic, all ship a 700). Ethiopic's sans has only a 400, so it
    is set a step smaller instead, and its long words are never split. */
 .cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster, .cover-layout-teenposter)
-	.cover-type:is(.script-arabic, .script-devanagari, .script-cyrillic, .script-japanese, .script-korean)
+	.cover-type:is(
+		.script-arabic,
+		.script-devanagari,
+		.script-cyrillic,
+		.script-japanese,
+		.script-korean
+	)
 	.title {
 	font-weight: 700;
 }
 /* PT Sans is wider than Anton, and « ОТВАЖНЫЕ » ran into the poster's disc. */
-.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster, .cover-layout-teenposter) .cover-type.script-cyrillic .title {
+.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster, .cover-layout-teenposter)
+	.cover-type.script-cyrillic
+	.title {
 	font-size: 12cqw;
 }
-.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster, .cover-layout-teenposter) .cover-type.script-ethiopic .title {
+.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster, .cover-layout-teenposter)
+	.cover-type.script-ethiopic
+	.title {
 	font-size: 11cqw;
 	line-height: 1.2;
 	overflow-wrap: normal;
@@ -2636,8 +2824,20 @@
 
 /* ── at shelf size: the title and numeral, larger; no subtitle, no mark. */
 @container (max-width: 220px) {
-	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-linocut, .cover-layout-poster) .cover-type .subtitle,
-	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-linocut, .cover-layout-poster)
+		.cover-type
+		.subtitle,
+	.cover-plate.over-art:is(
+			.cover-layout-storybook,
+			.cover-layout-riso,
+			.cover-layout-linocut,
+			.cover-layout-fantasy,
+			.cover-layout-poster,
+			.cover-layout-teenposter,
+			.cover-layout-notebook,
+			.cover-layout-chain,
+			.cover-layout-woodcut
+		)
 		.cover-type
 		.brandmark {
 		display: none;
@@ -2711,7 +2911,9 @@
 	.cover-plate.over-art.cover-layout-poster .cover-type.long-title .title {
 		font-size: 13cqw;
 	}
-	.cover-plate.over-art:is(.cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut) .cover-type .subtitle {
+	.cover-plate.over-art:is(.cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+		.cover-type
+		.subtitle {
 		display: none;
 	}
 	.cover-plate.over-art.cover-layout-teenposter .cover-type .byline {

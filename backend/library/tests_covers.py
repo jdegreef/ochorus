@@ -943,7 +943,7 @@ class MiddleBandCssTests(SimpleTestCase):
 
     def _stops(self, rule):
         out = []
-        for alpha, pos in re.findall(r"rgb\(0 0 0 / ([\d.]+)\) ([^,\n]+?),?\n", rule):
+        for alpha, pos in re.findall(r"rgb\(var\(--scrim-rgb, 0 0 0\) / ([\d.]+)\) ([^,\n]+?),?\n", rule):
             if pos == "0":
                 out.append(("top", 0.0, float(alpha)))
             elif pos == "100%":
