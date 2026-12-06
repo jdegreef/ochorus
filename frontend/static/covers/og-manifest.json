@@ -8705,6 +8705,39 @@
 				526
 			]
 		},
+		"ar/the-practice-of-the-presence-of-god-children": {
+			"ground": "e6ae22b86af583c80386f1793cc53c74ca186a021ef29939f65782f523deace4",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[252, 105, 348, 134]
+				],
+				"title": [
+					[52, 317, 548, 398]
+				],
+				"edition": [
+					[253, 414, 347, 458]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				496
+			]
+		},
 		"ar/the-pursuit-of-god": {
 			"ground": "b02fc543ba166c036947efa2d0d60c684ad788a1bf91311abe1f7f2c382ff959",
 			"style": "revival",
@@ -25326,6 +25359,40 @@
 				544
 			]
 		},
+		"hi/the-practice-of-the-presence-of-god-children": {
+			"ground": "ebfd7935e55664d74e1627349e41c0bdfa3e1fa2f645474e547f1e76201360df",
+			"style": "young",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[233, 102, 367, 131]
+				],
+				"title": [
+					[87, 278, 513, 347],
+					[184, 360, 416, 429]
+				],
+				"edition": [
+					[217, 445, 383, 489]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				272,
+				527
+			]
+		},
 		"hi/the-pursuit-of-god": {
 			"ground": "adf11ad5217a1b5d29bcd8db31d11bce41ac92343cee82588dcd407c092b4a87",
 			"style": "revival",
@@ -36629,6 +36696,41 @@
 				554
 			]
 		},
+		"lg/the-practice-of-the-presence-of-god-children": {
+			"ground": "5f4fb0603762e8551ef3c12754462f22e3c9d2c886a4ca6bc2e37fd912b4c627",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[115, 253, 485, 328],
+					[137, 314, 463, 389],
+					[133, 375, 467, 450]
+				],
+				"edition": [
+					[204, 453, 396, 497]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				260,
+				535
+			]
+		},
 		"lg/the-pursuit-of-god": {
 			"ground": "274f24e3d4f1a122c56bc09ebab2781dc23f1093562a33182e563317e26830f0",
 			"style": "revival",
@@ -46281,6 +46383,41 @@
 			"middle": [
 				251,
 				544
+			]
+		},
+		"ru/the-practice-of-the-presence-of-god-children": {
+			"ground": "9e3ba36bab4707027c44612f37a1d3e26d57ab23f15c19b858024c3316b7efb7",
+			"style": "young",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[185, 253, 415, 328],
+					[151, 314, 449, 389],
+					[197, 375, 403, 450]
+				],
+				"edition": [
+					[216, 453, 384, 497]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				260,
+				535
 			]
 		},
 		"ru/the-pursuit-of-god": {
@@ -56152,6 +56289,40 @@
 			"middle": [
 				281,
 				515
+			]
+		},
+		"uk/the-practice-of-the-presence-of-god-children": {
+			"ground": "59bdbc6ab4923b486e9388c1af41bc1bcdbea6f8f7cac0a0d0f25fb8c3fb3e50",
+			"style": "young",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[159, 103, 441, 132]
+				],
+				"title": [
+					[185, 284, 415, 359],
+					[76, 346, 524, 421]
+				],
+				"edition": [
+					[218, 424, 382, 468]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				291,
+				505
 			]
 		},
 		"uk/the-pursuit-of-god": {
