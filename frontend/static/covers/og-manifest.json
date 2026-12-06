@@ -2273,7 +2273,7 @@
 			"script": "ethiopic",
 			"fonts": "96779dc24011d53744f840c3e23a34c74b5d1261e153d2f338dd1ea9a29f2aa9",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -6908,7 +6908,7 @@
 			"script": "arabic",
 			"fonts": "fb24f1dc2c2c15f46890f9ca7f3718bb45b3523829a74a26f3b9ba92ae354969",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -8730,7 +8730,7 @@
 			"style": "young",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "233c3c4b83f20d8e68ef030849f5764f020b7dac56aa529738cf83fe3aa720d6",
+			"fonts": "fb24f1dc2c2c15f46890f9ca7f3718bb45b3523829a74a26f3b9ba92ae354969",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1.45,
@@ -11990,7 +11990,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -16368,7 +16368,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -17951,7 +17951,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1.45,
@@ -18296,7 +18296,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -23589,7 +23589,7 @@
 			"script": "devanagari",
 			"fonts": "8e37c1f5d6ffd02796d2e3bbf541e217746169445ab4c2468fa263a04b92a19a",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -25455,7 +25455,7 @@
 			"style": "young",
 			"volume": null,
 			"script": "devanagari",
-			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"fonts": "8e37c1f5d6ffd02796d2e3bbf541e217746169445ab4c2468fa263a04b92a19a",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1.45,
@@ -26948,7 +26948,7 @@
 			"script": "japanese",
 			"fonts": "40a0306b71853b521c85fd5e2392279c72cf1580fd80d1f6b3a3183e4c499d9f",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -28272,7 +28272,7 @@
 			"style": "young",
 			"volume": "1",
 			"script": "japanese",
-			"fonts": "19a0635da7780e6d7c228a4ec9d51d99df052321fc97a8ea7bcc34ab6a95a548",
+			"fonts": "b012e3b05fb9fa2b12d99f8c0664cfefe9363572e31860d654b3a8710c7fc04c",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -28859,7 +28859,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "japanese",
-			"fonts": "69cee83add772f485e2d3d561b8125ef6766597a357fff9e645773b884f688ff",
+			"fonts": "9b33f1742698f95b69c0771dde83d1d92949bbf1f51399c11799a7331ceb786b",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -31431,7 +31431,7 @@
 			"script": "korean",
 			"fonts": "9f8fe02e835d2cf9aae3f6d4c458a96b09f34ed3b7216802e9a065fa0ae6bbe8",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -35053,7 +35053,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -36892,7 +36892,7 @@
 			"style": "young",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1.45,
@@ -39164,7 +39164,7 @@
 			"style": "originals",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 0.75,
 			"lift": 1.45,
@@ -39935,7 +39935,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1.45,
@@ -40221,7 +40221,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -41110,7 +41110,7 @@
 			"style": "originals",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 0.2,
 			"lift": 1,
@@ -43237,7 +43237,7 @@
 			"style": "originals",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -43421,7 +43421,7 @@
 			"style": "originals",
 			"volume": "3",
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -44946,6 +44946,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/daughters-of-the-king-1": {
+			"ground": "9c3ed44b7d3582cb9d6424c7eaf3efd73acc652b5ec38a72254fde363d4dca96",
+			"style": "young",
+			"volume": "1",
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/deuteronomy": {
 			"ground": "71627963ba2edc61b0cc15b789282690fdb0bc33873fc4a6054e138e3b6e5ec2",
 			"style": "devotional",
@@ -45099,6 +45114,41 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"ru/feasting-at-the-table": {
+			"ground": "1263c1e7e5c53a683a2576480870e2cbfd334e747192cdc3f3eab894962f9795",
+			"style": "lettered",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "60 42 28",
+			"matte": true,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[189, 103, 411, 132]
+				],
+				"title": [
+					[53, 159, 547, 299]
+				],
+				"subtitle": [
+					[133, 297, 467, 335]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				175,
+				334
+			]
 		},
 		"ru/first-epistle-of-clement": {
 			"ground": "897583e33aab590fa507b4e95aaa5572ddacc069256480379bb8dfb531c76257",
@@ -45945,7 +45995,7 @@
 			"style": "press",
 			"volume": null,
 			"script": "cyrillic",
-			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
 			"art": true,
 			"scrim": 0.3,
 			"lift": 1.05,
@@ -45994,7 +46044,7 @@
 			"style": "devotional",
 			"volume": null,
 			"script": "cyrillic",
-			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -46553,12 +46603,42 @@
 				505
 			]
 		},
+		"ru/talks-to-the-farmer-teens": {
+			"ground": "93456cc4e081d3959e99f43f55bccaf513744ae256e6ea4c8d6f412e67c21865",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ru/tell-me-the-story-1": {
+			"ground": "02222f70f95cc5632ec3014093f23993e5c78733dc64c0b22023c23938975e4f",
+			"style": "young",
+			"volume": "1",
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "storybook/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/the-christians-secret-of-a-happy-life-4": {
 			"ground": "62f12178bb78d7a698b24c4c6e39e49770c6a517a9c8ca84e8b7aca12491abf6",
 			"style": "devotional",
 			"volume": null,
 			"script": "cyrillic",
-			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
 			"art": true,
 			"scrim": 0.7,
 			"lift": 1.2,
@@ -46584,6 +46664,21 @@
 				260,
 				537
 			]
+		},
+		"ru/the-fourfold-gospel": {
+			"ground": "6f8da6fb2147b561bb4c9310b468a488f938b27296c303d8736505f1c07b8777",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/the-fundamental-doctrines-of-the-christian-faith": {
 			"ground": "129b4223f3a8453d3ceddbffca1cc5f9fd3aea2bae0d3fe3e85c8ac2ee4da427",
@@ -46679,6 +46774,42 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ru/the-key-in-my-hand": {
+			"ground": "613bf4433d4a8a43429db1a3a4408183e70df3631d9381c91bcbb5bc52549dce",
+			"style": "lettered",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "58 30 28",
+			"matte": true,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[189, 103, 411, 132]
+				],
+				"title": [
+					[182, 159, 418, 299],
+					[123, 268, 477, 408]
+				],
+				"subtitle": [
+					[210, 406, 390, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				175,
+				443
+			]
 		},
 		"ru/the-life-of-trust-children": {
 			"ground": "654bbc6e6b24bc2fa29b07f555b72e6ac93fb99b882d86a3d75f86c4c96847d0",
@@ -46815,7 +46946,7 @@
 			"style": "young",
 			"volume": null,
 			"script": "cyrillic",
-			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1.45,
@@ -46896,7 +47027,7 @@
 			"style": "devotional",
 			"volume": null,
 			"script": "cyrillic",
-			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
 			"art": true,
 			"scrim": 0.45,
 			"lift": 1,
@@ -47045,6 +47176,21 @@
 				318,
 				477
 			]
+		},
+		"ru/union-and-communion": {
+			"ground": "379452c34418c692b0783ff960348a710a905a4a87b8e3a2ba3de4c5bf7a1db4",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"ru/waiting-on-god": {
 			"ground": "a68d748b93587b0ee6393037a32b2a59d409f6616c28892665a7e3115fd30da3",
@@ -47866,7 +48012,7 @@
 			"style": "originals",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 0.75,
 			"lift": 1.45,
@@ -48549,7 +48695,7 @@
 			"style": "young",
 			"volume": "2",
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -48564,7 +48710,7 @@
 			"style": "young",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 0.1,
 			"lift": 1.1,
@@ -48627,7 +48773,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1.45,
@@ -48919,7 +49065,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -49644,7 +49790,7 @@
 			"style": "originals",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 0.2,
 			"lift": 1,
@@ -50343,7 +50489,7 @@
 			"style": "press",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 0.25,
 			"lift": 1,
@@ -50886,7 +51032,7 @@
 			"style": "young",
 			"volume": "4",
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 0.35,
 			"lift": 1.2,
@@ -51725,7 +51871,7 @@
 			"style": "originals",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -51863,7 +52009,7 @@
 			"style": "originals",
 			"volume": null,
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -51893,7 +52039,7 @@
 			"style": "originals",
 			"volume": "3",
 			"script": "latin",
-			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -55243,7 +55389,7 @@
 			"script": "cyrillic",
 			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -57051,7 +57197,7 @@
 			"style": "young",
 			"volume": null,
 			"script": "cyrillic",
-			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1.45,
@@ -58166,7 +58312,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.6,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -61375,7 +61521,7 @@
 			"style": "young",
 			"volume": "1",
 			"script": "chinese",
-			"fonts": "710de0d7c460994e12e22006987b3456caa2a5c1c46d752299ccb8f707beecc6",
+			"fonts": "ac04dec54ca046ce2ea2fc820a84a19951e237efe2b4616f6c621f3dfca78c46",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -61569,28 +61715,30 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"zh/feasting-at-the-table": {
-			"ground": "af5ef85635dc299491234bed3ca04574d1816f55f39da01fb6a97cdb961d4406",
+			"ground": "ef9d645b9fab389a30dddb0bcf7717bc1d63ac036064bd8dd551eed6cf8ef925",
 			"style": "lettered",
 			"volume": null,
 			"script": "chinese",
-			"fonts": "1ff93a59fb26616e80022adfd7b894fe318c23a90e96a5b0fa7fa0e26939a345",
+			"fonts": "738a6f014a733b30af72e546f1959102207e7862c0cdb556966b32183206af1e",
 			"art": true,
-			"scrim": 0.3,
+			"scrim": 0.8,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
+			"tint": "60 42 28",
+			"matte": true,
 			"sitemark": null,
 			"rows": {
 				"byline": [
 					[168, 102, 432, 131]
 				],
 				"title": [
-					[90, 176, 510, 282]
+					[105, 176, 495, 274]
 				],
 				"subtitle": [
-					[233, 304, 367, 332]
+					[210, 297, 390, 335]
 				],
 				"mark": [
 					[232, 664, 368, 746]
@@ -61598,7 +61746,7 @@
 			},
 			"middle": [
 				173,
-				335
+				339
 			]
 		},
 		"zh/first-epistle-of-clement": {
@@ -63217,7 +63365,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "chinese",
-			"fonts": "afb8f2bdbb66878c8e6727b33057d22f7cb1800da51191df71f6f863bba8bdbe",
+			"fonts": "03642c11058f29f24ce7e4216b126dad6232a068ff57d51d14b02b9cc105b721",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -63232,7 +63380,7 @@
 			"style": "young",
 			"volume": "1",
 			"script": "chinese",
-			"fonts": "1dbe709802d65117aafc5b30035b90d08f1f6597f2d0adb7b56e2046dd6034c3",
+			"fonts": "991fa5b745a0d104c3d6dfa2bdc343634f4d95b270ae45e255915a68322e0eb1",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -63400,28 +63548,30 @@
 			"sitemark": null
 		},
 		"zh/the-key-in-my-hand": {
-			"ground": "82a0bafc0edbbd379654747532294f9550ea2682571371a1b6d971fde6a75add",
+			"ground": "d27599444d3ccaee983ab87ffdce607e3023024e398a307dae10fa9b32be8b92",
 			"style": "lettered",
 			"volume": null,
 			"script": "chinese",
-			"fonts": "82d2e142afef1c99e656f9c0f3fa3945b2984202ba9813b588a1fecbbc9581fe",
+			"fonts": "095dc38fb2e5e0a8684822cf00d6b182091b3dff6f56dd421212eced8a32ba8a",
 			"art": true,
-			"scrim": 0.7,
+			"scrim": 0.85,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
 			"bar": 0,
 			"caps": false,
+			"tint": "58 30 28",
+			"matte": true,
 			"sitemark": null,
 			"rows": {
 				"byline": [
 					[168, 102, 432, 131]
 				],
 				"title": [
-					[48, 176, 552, 282]
+					[66, 176, 534, 274]
 				],
 				"subtitle": [
-					[256, 304, 344, 332]
+					[240, 297, 360, 335]
 				],
 				"mark": [
 					[232, 664, 368, 746]
@@ -63429,7 +63579,7 @@
 			},
 			"middle": [
 				173,
-				335
+				339
 			]
 		},
 		"zh/the-life-of-trust-children": {
@@ -63764,7 +63914,7 @@
 			"style": "revival",
 			"volume": null,
 			"script": "chinese",
-			"fonts": "d9e19ad615e381103cf031c8144d306055fc09ae39d59be123c6451b553c0a4c",
+			"fonts": "7fea26738f80e09dd2730a3ff3faf025c3b40898287049e38bd2171e9d8412c4",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
