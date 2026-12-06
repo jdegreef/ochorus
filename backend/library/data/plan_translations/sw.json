@@ -240,6 +240,11 @@
     "title": "Mwaka Mmoja na Kitabu cha Hundi cha Benki ya Imani",
     "description": "Ahadi za kila siku za Charles Spurgeon: ahadi moja ya Mungu kwa kila siku ya mwaka, pamoja na neno fupi la jinsi ya kuipokea kwa imani. Anza siku yoyote: siku ya kwanza ni somo la tarehe 1 Januari, na kila siku inayofuata huchukua somo linalofuata. Dakika moja au mbili kwa siku."
   },
+  "diary-of-an-old-soul-year": {
+    "title": "Mwaka Mmoja na Shajara ya Nafsi Kongwe",
+    "description": "Kitabu cha maombi ya kishairi cha George MacDonald: ubeti mmoja wa mistari saba kwa kila siku ya mwaka. Anza siku yoyote: siku ya kwanza ni somo la tarehe 1 Januari, na kila siku inayofuata huchukua somo linalofuata. Dakika moja ya kusoma, na siku nzima ya kuubeba.",
+    "note": ["Year plan backed by diary-of-an-old-soul.sw (Shajara ya Nafsi Kongwe, PQ batch 2026-12-06, job #10985). AI-drafted; awaiting native review."]
+  },
   "john-in-21-days": {
     "title": "Injili ya Yohana kwa Siku 21",
     "description": "Wiki tatu pamoja na Injili ya nne katika Open Word Bible, sura moja kila siku: Neno aliyefanyika mwili, ishara saba, maneno ya “Mimi ndimi”, maagano marefu katika chumba cha juu, msalaba kama saa ya utukufu, na kifungua kinywa kando ya ziwa.",

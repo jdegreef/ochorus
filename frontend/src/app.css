@@ -46,6 +46,10 @@
    (see `lettered` in coverStyles.ts). One weight — the 700 a thin face needs
    to hold up over a photograph. It ships Cyrillic of its own. */
 @import '@fontsource/amatic-sc/700.css';
+/* Caveat: the handwriting the subtitle is set in under that lettering (founder's
+   pick, 2026-12-06), so every word on those covers speaks in one hand. One
+   weight; it ships Cyrillic of its own. */
+@import '@fontsource/caveat/600.css';
 /* Anton: the condensed poster capitals of the two Originals series dressed as
    printed posters (Anchored's risograph, Brave for God's travel poster; the
    `riso` and `poster` layouts in cover-type.css). One weight; Latin only, so
@@ -290,6 +294,8 @@
 	--cover-face-revival: 'Playfair Display Variable', 'Amiri', 'Martel', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
 	/* Amatic SC ships its own Cyrillic, so no fourth face. */
 	--cover-face-lettered: 'Amatic SC', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	/* The lettered recipe's subtitle: handwriting, falling back as the title does. */
+	--cover-face-script: 'Caveat', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
 	/* `devotional` and `revival` name no Cyrillic face because EB Garamond and
 	   Playfair ship one already. Fraunces does not, so Ukrainian's contemporary
 	   recipe is PT Serif — and this token names Fraunces itself rather than

@@ -327,7 +327,27 @@ def _plate_column(strength: float) -> tuple[float, ...]:
     return tuple(scrim_alpha(y / (H - 1), strength) for y in range(H))
 
 
-def scrimmed(ground, strength: float, middle: tuple[int, int], subtitle: bool):
+#: Paintings whose scrim is a deep colour taken from the picture rather than
+#: black, as "r g b" (the CSS `--scrim-rgb` the plate sets). Gareth Evans' five
+#: photographs (founder's pick, 2026-12-06): a grey wash over a warm photo
+#: reads as mud. `coverStyles.SCRIM_TINT` is the same table for the renderers,
+#: and a fixture gate holds the two equal. A tint is lighter than black, so the
+#: tuner measures through it and asks for more strength where it must.
+SCRIM_TINT: dict[str, str] = {
+    "feasting-at-the-table": "60 42 28",
+    "he-holds-my-tomorrows": "20 50 74",
+    "soar-like-the-eagle-3": "62 28 6",
+    "stepping-stones-2": "16 30 36",
+    "the-key-in-my-hand": "58 30 28",
+}
+
+
+def scrim_rgb(slug: str) -> tuple[int, int, int]:
+    """The colour one painting's scrim is laid in: its `SCRIM_TINT`, or black."""
+    return tuple(int(c) for c in SCRIM_TINT.get(slug, "0 0 0").split())
+
+
+def scrimmed(ground, strength: float, middle: tuple[int, int], subtitle: bool, tint=(0, 0, 0)):
     """A painting as a reader sees one edition of it: the artwork under both
     scrim layers — the plate's, and the band over that edition's `.middle`
     (top, bottom). ``subtitle`` is whether THIS edition draws one; the band's
@@ -346,7 +366,7 @@ def scrimmed(ground, strength: float, middle: tuple[int, int], subtitle: bool):
     column = Image.new("L", (1, H))
     column.putdata(alphas)
     return Image.composite(
-        Image.new("RGB", (W, H), (0, 0, 0)),
+        Image.new("RGB", (W, H), tuple(tint)),
         ground.convert("RGB"),
         column.resize((W, H)),
     )
@@ -739,7 +759,7 @@ def painting_contrast(image, strength: float, slug: str, editions) -> dict:
     (its entry in `painting_editions`)."""
     out: dict[str, tuple[float, float, str]] = {}
     for ed in editions:
-        plate = scrimmed(image, strength, ed["middle"], ed["subtitle"])
+        plate = scrimmed(image, strength, ed["middle"], ed["subtitle"], scrim_rgb(slug))
         for name, (got, bar) in ink_contrast(plate, slug, ed["rows"]).items():
             if name not in out or got < out[name][0]:
                 out[name] = (got, bar, ed["key"])
