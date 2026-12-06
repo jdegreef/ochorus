@@ -58221,6 +58221,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/answers-to-prayer": {
+			"ground": "ae865eab704f16b6c5bac2657a5b829a355cbaa909cc63708f1f05f96e122dc3",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "a2027ef539c0d527522b57603d938bcbecc749595b9edad5b04dde5305dfe035",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/around-the-wicket-gate": {
 			"ground": "84243d954d7b2dc53da21dd615f1f2b436e9a88fd2be48b22187933131be4f7e",
 			"style": "revival",
@@ -58235,6 +58250,39 @@
 			"bar": 0.025,
 			"caps": false,
 			"sitemark": null
+		},
+		"zh/at-the-masters-feet": {
+			"ground": "4c48b8304ad16dfdd63a18ad234c8c0eeeed8bc44b9d8548dd34f002c9ccc0ef",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d6a635f69cada01df6e5134616c5f6256d7c687f1534e3b67e89a37bb444a0b5",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[104, 102, 496, 131]
+				],
+				"title": [
+					[135, 314, 465, 424]
+				],
+				"subtitle": [
+					[131, 506, 469, 534]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				258,
+				537
+			]
 		},
 		"zh/baptism-with-the-holy-spirit": {
 			"ground": "9698cc457c299c70a76b171918807ce6c6472e84aa5e2512cfe866154a30fe33",
@@ -59278,6 +59326,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/mortification-of-sin": {
+			"ground": "755872870f588f33c4839f37a69cf66d5f6a2aebb50dce2b9bfeff5c86d82638",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "8b8cd7b852a3d874ade9c99865033b54630681378dc299298438863791f44abe",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[196, 102, 404, 131]
+				],
+				"title": [
+					[176, 315, 424, 420]
+				],
+				"subtitle": [
+					[211, 485, 389, 513]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				279,
+				516
+			]
+		},
 		"zh/nahum": {
 			"ground": "27386f3968b90697c9957c65a146f64b3f4ab5e046a5233392ab0e4ebfc3a59a",
 			"style": "devotional",
@@ -59292,6 +59373,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/necessity-of-prayer": {
+			"ground": "4e6d5ab34dc48f9e3a212dd46ed7dcd61e8dab7f7dcf32958f7d7be34fc9bbce",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "06d6d47892431c3a5c97c0cb175af875d31cd6fd94e0df41975c6552be1485d0",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/nehemiah": {
 			"ground": "046b32893315954f9972ec087186322e7a7fd0559f00158e7c2c5e1a221e759b",
