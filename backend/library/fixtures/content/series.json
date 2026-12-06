@@ -839,6 +839,19 @@
  "model": "library.seriestranslation",
  "fields": {
   "series": [
+   "daughters-of-the-king"
+  ],
+  "language": "zh",
+  "title": "王的女儿——女孩与神同行30天",
+  "description": "为9至12岁女孩预备的三十天灵修：你作为王的女儿是谁，以及圣经和历史中那些信靠祂的勇敢女性。",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
    "key-teachings"
   ],
   "language": "am",
@@ -1660,6 +1673,19 @@
   "series": [
    "tell-me-the-story"
   ],
+  "language": "ja",
+  "title": "おはなしをきかせて",
+  "description": "子どものために語り直した聖書のおはなし。旧約のおはなし、イエスさまのご生涯、新約のおはなしの三部でできています。どのおはなしも寝る前に声に出して読めるほど短く、最後にお祈りと、いっしょに話し合うための質問があります。",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "tell-me-the-story"
+  ],
   "language": "ko",
   "title": "이야기를 들려주세요",
   "description": "어린이를 위해 다시 들려주는 성경 속 이야기로, 구약 이야기, 예수님의 생애, 신약 이야기의 세 부분으로 되어 있습니다. 한 편 한 편이 잠자리에서 소리 내어 읽어 주기 좋을 만큼 짧으며, 기도와 함께 이야기 나눌 질문으로 끝납니다.",
@@ -1730,6 +1756,19 @@
   "description": "Những câu chuyện của chính Kinh Thánh được kể lại cho trẻ em, gồm ba phần: Những Câu Chuyện Cựu Ước, Cuộc Đời Chúa Giê-xu và Những Câu Chuyện Tân Ước. Mỗi câu chuyện đủ ngắn để đọc to trước giờ đi ngủ và kết thúc bằng một lời cầu nguyện cùng những câu hỏi để cùng nhau trò chuyện.",
   "created_at": "2026-11-09T00:00:00Z",
   "updated_at": "2026-11-09T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "tell-me-the-story"
+  ],
+  "language": "zh",
+  "title": "给我讲故事",
+  "description": "为孩子重述的圣经故事，分为三部：旧约故事、耶稣的一生和新约故事。每个故事都很短，适合睡前朗读，结尾有一段祷告和几个一起讨论的问题。",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
  }
 },
 {

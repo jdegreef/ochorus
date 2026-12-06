@@ -28233,6 +28233,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/tell-me-the-story-1": {
+			"ground": "2186e67faf61e93576bd9cdb7cccc7c6bf3d607c19a7b22e980744ba70f5afb1",
+			"style": "young",
+			"volume": "1",
+			"script": "japanese",
+			"fonts": "19a0635da7780e6d7c228a4ec9d51d99df052321fc97a8ea7bcc34ab6a95a548",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "storybook/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/the-bruised-reed": {
 			"ground": "fbc82caa19f3df5870d89127495f63763e57ebfd6543a51408f11e37c3b662ca",
 			"style": "press",
@@ -28804,6 +28819,21 @@
 				308,
 				487
 			]
+		},
+		"ja/union-and-communion": {
+			"ground": "9855713501cd28f8219946f78d4b0f91af8b0f5c90a8fb033e4f34ad6b805852",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "69cee83add772f485e2d3d561b8125ef6766597a357fff9e645773b884f688ff",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"ja/waiting-on-god": {
 			"ground": "c171cb71cd49b448f91cfed801e2ac7080cc6bbd2b30fb909ddcdc1d207630b2",
@@ -60872,6 +60902,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/daughters-of-the-king-1": {
+			"ground": "98fcd174b8f1d97a496d90b3956ba5f77c39832a4c37c1053e1d7c3d02f0bf48",
+			"style": "young",
+			"volume": "1",
+			"script": "chinese",
+			"fonts": "710de0d7c460994e12e22006987b3456caa2a5c1c46d752299ccb8f707beecc6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/deuteronomy": {
 			"ground": "c2e242688ce28984f31f5c335218085585297d1b57f6357ae17064705ba3d0a7",
 			"style": "devotional",
@@ -61054,6 +61099,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/feasting-at-the-table": {
+			"ground": "af5ef85635dc299491234bed3ca04574d1816f55f39da01fb6a97cdb961d4406",
+			"style": "lettered",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "1ff93a59fb26616e80022adfd7b894fe318c23a90e96a5b0fa7fa0e26939a345",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[90, 176, 510, 282]
+				],
+				"subtitle": [
+					[233, 304, 367, 332]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				335
+			]
 		},
 		"zh/first-epistle-of-clement": {
 			"ground": "c66436ed9faf9ddc0f46f184201a5e0050889caf8132af8c028ad11e9defccfa",
@@ -62666,6 +62744,36 @@
 				482
 			]
 		},
+		"zh/talks-to-the-farmer-teens": {
+			"ground": "57140704def8b82c170a2c45a1e197dbd1014f191637c4c8192d203cda3f4b56",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "afb8f2bdbb66878c8e6727b33057d22f7cb1800da51191df71f6f863bba8bdbe",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/tell-me-the-story-1": {
+			"ground": "167f2b032e4d771ed78c320ddff6d89e1510fe9d47e428f2335a3d31a2362070",
+			"style": "young",
+			"volume": "1",
+			"script": "chinese",
+			"fonts": "1dbe709802d65117aafc5b30035b90d08f1f6597f2d0adb7b56e2046dd6034c3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "storybook/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/the-bruised-reed": {
 			"ground": "727d97d3eb8bf399bfab1a57609553cc8c52e09e9e774ba124dbdb08d5a5e699",
 			"style": "press",
@@ -62822,6 +62930,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"zh/the-key-in-my-hand": {
+			"ground": "82a0bafc0edbbd379654747532294f9550ea2682571371a1b6d971fde6a75add",
+			"style": "lettered",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "82d2e142afef1c99e656f9c0f3fa3945b2984202ba9813b588a1fecbbc9581fe",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[48, 176, 552, 282]
+				],
+				"subtitle": [
+					[256, 304, 344, 332]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				335
+			]
 		},
 		"zh/the-life-of-trust-children": {
 			"ground": "4f5f5dd27c5e4656c61060da42317f2c703671c846704542aabee134bc0a60d1",
@@ -63149,6 +63290,21 @@
 				317,
 				478
 			]
+		},
+		"zh/union-and-communion": {
+			"ground": "d27267650c4f1313f8ad63fa4cb832d8b40511a6fc7ff2664938914f8aa3e55f",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "d9e19ad615e381103cf031c8144d306055fc09ae39d59be123c6451b553c0a4c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/waiting-on-god": {
 			"ground": "bd495c55b3de2a403f74cb8e3eae819ed6711f18fffb2e34d36a30336ce0a766",
