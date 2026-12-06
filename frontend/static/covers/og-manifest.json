@@ -8725,6 +8725,39 @@
 				526
 			]
 		},
+		"ar/the-practice-of-the-presence-of-god-children": {
+			"ground": "e6ae22b86af583c80386f1793cc53c74ca186a021ef29939f65782f523deace4",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "fb24f1dc2c2c15f46890f9ca7f3718bb45b3523829a74a26f3b9ba92ae354969",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[252, 105, 348, 134]
+				],
+				"title": [
+					[52, 317, 548, 398]
+				],
+				"edition": [
+					[253, 414, 347, 458]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				496
+			]
+		},
 		"ar/the-pursuit-of-god": {
 			"ground": "b02fc543ba166c036947efa2d0d60c684ad788a1bf91311abe1f7f2c382ff959",
 			"style": "revival",
@@ -17913,6 +17946,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fr/diary-of-an-old-soul": {
+			"ground": "d462957aed478644f3a87d2cf6c4be201e6edff9d6c87e04ffb421ed07080f73",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[115, 102, 485, 131]
+				],
+				"title": [
+					[86, 305, 514, 381],
+					[161, 370, 439, 446]
+				],
+				"subtitle": [
+					[175, 520, 425, 541]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				254,
+				541
+			]
+		},
 		"fr/divine-healing": {
 			"ground": "fbd4f17761a2b74121dffa7efd286af3d76f8a379f07a743ddb56624fd0673e7",
 			"style": "devotional",
@@ -19270,7 +19337,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.15,
+			"scrim": 0.2,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -25383,6 +25450,40 @@
 				544
 			]
 		},
+		"hi/the-practice-of-the-presence-of-god-children": {
+			"ground": "ebfd7935e55664d74e1627349e41c0bdfa3e1fa2f645474e547f1e76201360df",
+			"style": "young",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "8e37c1f5d6ffd02796d2e3bbf541e217746169445ab4c2468fa263a04b92a19a",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[233, 102, 367, 131]
+				],
+				"title": [
+					[87, 278, 513, 347],
+					[184, 360, 416, 429]
+				],
+				"edition": [
+					[217, 445, 383, 489]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				272,
+				527
+			]
+		},
 		"hi/the-pursuit-of-god": {
 			"ground": "adf11ad5217a1b5d29bcd8db31d11bce41ac92343cee82588dcd407c092b4a87",
 			"style": "revival",
@@ -28166,6 +28267,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/tell-me-the-story-1": {
+			"ground": "2186e67faf61e93576bd9cdb7cccc7c6bf3d607c19a7b22e980744ba70f5afb1",
+			"style": "young",
+			"volume": "1",
+			"script": "japanese",
+			"fonts": "b012e3b05fb9fa2b12d99f8c0664cfefe9363572e31860d654b3a8710c7fc04c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "storybook/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/the-bruised-reed": {
 			"ground": "fbc82caa19f3df5870d89127495f63763e57ebfd6543a51408f11e37c3b662ca",
 			"style": "press",
@@ -28737,6 +28853,21 @@
 				308,
 				487
 			]
+		},
+		"ja/union-and-communion": {
+			"ground": "9855713501cd28f8219946f78d4b0f91af8b0f5c90a8fb033e4f34ad6b805852",
+			"style": "revival",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "9b33f1742698f95b69c0771dde83d1d92949bbf1f51399c11799a7331ceb786b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"ja/waiting-on-god": {
 			"ground": "c171cb71cd49b448f91cfed801e2ac7080cc6bbd2b30fb909ddcdc1d207630b2",
@@ -29827,7 +29958,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.15,
+			"scrim": 0.2,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -36719,6 +36850,41 @@
 				554
 			]
 		},
+		"lg/the-practice-of-the-presence-of-god-children": {
+			"ground": "5f4fb0603762e8551ef3c12754462f22e3c9d2c886a4ca6bc2e37fd912b4c627",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[115, 253, 485, 328],
+					[137, 314, 463, 389],
+					[133, 375, 467, 450]
+				],
+				"edition": [
+					[204, 453, 396, 497]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				260,
+				535
+			]
+		},
 		"lg/the-pursuit-of-god": {
 			"ground": "274f24e3d4f1a122c56bc09ebab2781dc23f1093562a33182e563317e26830f0",
 			"style": "revival",
@@ -38956,6 +39122,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pt/a-hidden-fire": {
+			"ground": "dfdcd3826756bb0f2b7e7e819627c89ac66d4d889fc8a8dcaff11a3872dede21",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[168, 281, 432, 357],
+					[143, 347, 457, 423]
+				],
+				"subtitle": [
+					[126, 481, 474, 509]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				509
+			]
+		},
 		"pt/a-retrospect": {
 			"ground": "01664f4222edb30c798a0e8c6d299ac6e09bb570950c197a3e0325363c009b38",
 			"style": "revival",
@@ -39692,6 +39892,40 @@
 			"bar": 0.11,
 			"caps": false,
 			"sitemark": null
+		},
+		"pt/diary-of-an-old-soul": {
+			"ground": "497ee154cfaf6fbd72c141f04dce065e4b48f970828f30ba9bfa42b81c91e9e7",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[115, 102, 485, 131]
+				],
+				"title": [
+					[86, 305, 514, 381],
+					[142, 370, 458, 446]
+				],
+				"subtitle": [
+					[191, 520, 409, 541]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				254,
+				541
+			]
 		},
 		"pt/divine-healing": {
 			"ground": "698dfb5eaa879941c66e889fe2e09d02e1b96cc0c47ce6d444e4aeb88abe0ab5",
@@ -40821,6 +41055,41 @@
 					[84, 169, 516, 232],
 					[137, 225, 463, 288],
 					[131, 280, 469, 343]
+				],
+				"subtitle": [
+					[52, 404, 548, 432]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				432
+			]
+		},
+		"pt/key-teachings-of-george-whitefield": {
+			"ground": "1258f2df18ccbe1c5fa822d7fbef26597158f8b353d2d45093524b4c288f7fff",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.2,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[84, 169, 516, 232],
+					[137, 225, 463, 288],
+					[69, 280, 531, 343]
 				],
 				"subtitle": [
 					[52, 404, 548, 432]
@@ -42926,6 +43195,21 @@
 				454
 			]
 		},
+		"pt/the-pursuit-of-god-teens": {
+			"ground": "91bc903c5e8682c4dbc4e7702cf9f51a73c80254992f29b40589194109159c19",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"pt/the-reformed-pastor": {
 			"ground": "3ce79cb46cf8b28d9643e5289bee5f3c19c36e243c10b9e5675993702b23f66a",
 			"style": "press",
@@ -43091,6 +43375,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "linocut/navy",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pt/they-were-young-3": {
+			"ground": "6f46fe27ce31449df618ddd2df0b916954775df8b9a74ca55fc940e47b1f3c35",
+			"style": "originals",
+			"volume": "3",
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/indigo",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
@@ -46605,6 +46904,41 @@
 				544
 			]
 		},
+		"ru/the-practice-of-the-presence-of-god-children": {
+			"ground": "9e3ba36bab4707027c44612f37a1d3e26d57ab23f15c19b858024c3316b7efb7",
+			"style": "young",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[185, 253, 415, 328],
+					[151, 314, 449, 389],
+					[197, 375, 403, 450]
+				],
+				"edition": [
+					[216, 453, 384, 497]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				260,
+				535
+			]
+		},
 		"ru/the-pursuit-of-god": {
 			"ground": "383fd70ec6c814e6c583a4bb1a295375bf80cc0fa712a626f4942edc507cf2d8",
 			"style": "revival",
@@ -47636,6 +47970,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"sw/a-hidden-fire": {
+			"ground": "e87593568026cdfca19e6b84f4ea9d598a04e094e71de93a634199d07f942ba2",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[50, 314, 550, 390]
+				],
+				"subtitle": [
+					[154, 448, 446, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				319,
+				476
+			]
+		},
 		"sw/a-retrospect": {
 			"ground": "43e5f6630703a436be821c55bc98cd0f07750c6e7501d6ff97c755f5199d1d04",
 			"style": "revival",
@@ -48286,6 +48653,54 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"sw/daughters-of-the-king-2": {
+			"ground": "2e6819fc276b02886138328a1d62bcc6df1320f6eef608748d4b13119daa6a45",
+			"style": "young",
+			"volume": "2",
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"sw/david-livingstone-a-life-children": {
+			"ground": "8717fe1246f5a881855c5a367ab9d463d29bda9359a72a2629d142c6a55e09c4",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1.1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[120, 102, 480, 131]
+				],
+				"title": [
+					[78, 314, 522, 389]
+				],
+				"edition": [
+					[194, 392, 406, 436]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				321,
+				474
+			]
+		},
 		"sw/days-of-heaven-upon-earth": {
 			"ground": "ce0c94b9e37f6cd7dc116c1e640202290b71f0033cd5a175a7711cd964749611",
 			"style": "revival",
@@ -48315,6 +48730,40 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"sw/diary-of-an-old-soul": {
+			"ground": "395b0ab3dcce44fe3d2ffd9c85fdcea759ab9c30bec2fc958ffd9728d6b76f6f",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[115, 102, 485, 131]
+				],
+				"title": [
+					[156, 299, 444, 381],
+					[109, 370, 491, 452]
+				],
+				"subtitle": [
+					[152, 525, 448, 546]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				249,
+				546
+			]
 		},
 		"sw/divine-healing": {
 			"ground": "687d09bde421adcf1dfc9bfcdd013ce6e4382989a21b4f68d648ca6247ce6f9b",
@@ -49299,6 +49748,42 @@
 				404
 			]
 		},
+		"sw/key-teachings-of-george-whitefield": {
+			"ground": "261eed0f6061a7f0d1aa8eafd6ec56baa97374d9ccbd370a1e15b3e9d94f9091",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.2,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[147, 169, 453, 232],
+					[177, 225, 423, 288],
+					[69, 280, 531, 343]
+				],
+				"subtitle": [
+					[138, 404, 462, 432],
+					[128, 432, 472, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
 		"sw/key-teachings-of-jonathan-edwards": {
 			"ground": "6c895636ee6a5bec05fc2a9bc7207c4f7ffa91ccec65af46ca1e5f62fed17872",
 			"style": "originals",
@@ -49962,6 +50447,40 @@
 				474
 			]
 		},
+		"sw/pensees": {
+			"ground": "20634a68c5bf7b35d96717a937bbdf79ab272403ffa3fce5a46eb048bfe5914c",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[156, 310, 444, 415]
+				],
+				"subtitle": [
+					[185, 466, 415, 487],
+					[122, 487, 478, 508]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				287,
+				508
+			]
+		},
 		"sw/philemon": {
 			"ground": "d83d007556399997cbfddd65ccf818d21a1bb6c886e34f84bc573464b43d3948",
 			"style": "devotional",
@@ -50469,6 +50988,40 @@
 			"middle": [
 				261,
 				534
+			]
+		},
+		"sw/rooted-4": {
+			"ground": "621d95393102641df390fc67357ffd35d09adea5a82cd0bcb4328462f3309b46",
+			"style": "young",
+			"volume": "4",
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 287, 311, 331],
+					[135, 362, 465, 437]
+				],
+				"subtitle": [
+					[183, 492, 417, 520]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				275,
+				520
 			]
 		},
 		"sw/ruth": {
@@ -51276,6 +51829,21 @@
 				454
 			]
 		},
+		"sw/the-pursuit-of-god-teens": {
+			"ground": "5008f0f048d5701a1086edada6e34d71a0dbc1bde74df8611554257e6eccef8f",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"sw/the-reformed-pastor": {
 			"ground": "cb23262b039dd47c44472ff5db40cd59b74c1bf8d3b94b196670ba240e95e305",
 			"style": "press",
@@ -51399,6 +51967,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"sw/the-way-to-god-teens": {
+			"ground": "5b610b2ff2a1b604ac469dfe7776d74b583517d1fc393bb41333d0b83f57e47d",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"sw/they-were-young-1": {
 			"ground": "a73bd4c0ee01b5d8aa5bdb887e7a2fd66345ff4d09056d1877df08517f50177c",
 			"style": "originals",
@@ -51410,6 +51993,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "linocut/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"sw/they-were-young-3": {
+			"ground": "1ba8eec3804947a26baef891d07c71100563af1158eb76286181aa222f05ff09",
+			"style": "originals",
+			"volume": "3",
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/indigo",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
@@ -56557,6 +57155,40 @@
 				515
 			]
 		},
+		"uk/the-practice-of-the-presence-of-god-children": {
+			"ground": "59bdbc6ab4923b486e9388c1af41bc1bcdbea6f8f7cac0a0d0f25fb8c3fb3e50",
+			"style": "young",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[159, 103, 441, 132]
+				],
+				"title": [
+					[185, 284, 415, 359],
+					[76, 346, 524, 421]
+				],
+				"edition": [
+					[218, 424, 382, 468]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				291,
+				505
+			]
+		},
 		"uk/the-pursuit-of-god": {
 			"ground": "857ba24a0d93b1ef1f477a188d1b4858608b63bd637b364a6292c021be18b3a8",
 			"style": "revival",
@@ -60847,6 +61479,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/daughters-of-the-king-1": {
+			"ground": "98fcd174b8f1d97a496d90b3956ba5f77c39832a4c37c1053e1d7c3d02f0bf48",
+			"style": "young",
+			"volume": "1",
+			"script": "chinese",
+			"fonts": "ac04dec54ca046ce2ea2fc820a84a19951e237efe2b4616f6c621f3dfca78c46",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/deuteronomy": {
 			"ground": "c2e242688ce28984f31f5c335218085585297d1b57f6357ae17064705ba3d0a7",
 			"style": "devotional",
@@ -61029,6 +61676,41 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"zh/feasting-at-the-table": {
+			"ground": "ef9d645b9fab389a30dddb0bcf7717bc1d63ac036064bd8dd551eed6cf8ef925",
+			"style": "lettered",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "738a6f014a733b30af72e546f1959102207e7862c0cdb556966b32183206af1e",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "60 42 28",
+			"matte": true,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[105, 176, 495, 274]
+				],
+				"subtitle": [
+					[210, 297, 390, 335]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				339
+			]
 		},
 		"zh/first-epistle-of-clement": {
 			"ground": "c66436ed9faf9ddc0f46f184201a5e0050889caf8132af8c028ad11e9defccfa",
@@ -62641,6 +63323,36 @@
 				482
 			]
 		},
+		"zh/talks-to-the-farmer-teens": {
+			"ground": "57140704def8b82c170a2c45a1e197dbd1014f191637c4c8192d203cda3f4b56",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "03642c11058f29f24ce7e4216b126dad6232a068ff57d51d14b02b9cc105b721",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/tell-me-the-story-1": {
+			"ground": "167f2b032e4d771ed78c320ddff6d89e1510fe9d47e428f2335a3d31a2362070",
+			"style": "young",
+			"volume": "1",
+			"script": "chinese",
+			"fonts": "991fa5b745a0d104c3d6dfa2bdc343634f4d95b270ae45e255915a68322e0eb1",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "storybook/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/the-bruised-reed": {
 			"ground": "727d97d3eb8bf399bfab1a57609553cc8c52e09e9e774ba124dbdb08d5a5e699",
 			"style": "press",
@@ -62797,6 +63509,41 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"zh/the-key-in-my-hand": {
+			"ground": "d27599444d3ccaee983ab87ffdce607e3023024e398a307dae10fa9b32be8b92",
+			"style": "lettered",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "095dc38fb2e5e0a8684822cf00d6b182091b3dff6f56dd421212eced8a32ba8a",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "58 30 28",
+			"matte": true,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[66, 176, 534, 274]
+				],
+				"subtitle": [
+					[240, 297, 360, 335]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				339
+			]
 		},
 		"zh/the-life-of-trust-children": {
 			"ground": "4f5f5dd27c5e4656c61060da42317f2c703671c846704542aabee134bc0a60d1",
@@ -63124,6 +63871,21 @@
 				317,
 				478
 			]
+		},
+		"zh/union-and-communion": {
+			"ground": "d27267650c4f1313f8ad63fa4cb832d8b40511a6fc7ff2664938914f8aa3e55f",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "7fea26738f80e09dd2730a3ff3faf025c3b40898287049e38bd2171e9d8412c4",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/waiting-on-god": {
 			"ground": "bd495c55b3de2a403f74cb8e3eae819ed6711f18fffb2e34d36a30336ce0a766",

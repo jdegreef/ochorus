@@ -1,0 +1,364 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "a-w-tozer"
+  ],
+  "slug": "the-pursuit-of-god-teens",
+  "language": "pt",
+  "title": "A Busca de Deus (Para Adolescentes)",
+  "subtitle": "",
+  "cover_title": "",
+  "description": "A. W. Tozer nunca fez o ensino médio, mas passava horas deitado com o rosto no chão do seu escritório em Chicago, simplesmente contemplando a Deus. Dessa fome nasceu A Busca de Deus (1948), um livro curto que os cristãos leem desde então. Seus dez capítulos chamam os crentes a ir além de saber coisas sobre Deus e realmente conhecê-lo, e cada um termina com uma oração: “Quero querer-Te.” Esta edição para adolescentes acompanha Tozer capítulo por capítulo, mantém as orações nas palavras dele e pergunta como é buscar a Deus numa vida cheia de barulho, comparação e telas.",
+  "hook": "",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Quem foi A. W. Tozer?",
+    "answer": "Aiden Wilson Tozer (1897–1963) foi um pastor americano, nascido perto de La Jose, no oeste da Pensilvânia. Ele nunca fez o ensino médio, faculdade ou seminário e aprendeu sozinho em bibliotecas e sebos. Tornou-se cristão por volta dos dezessete anos em Akron, Ohio, foi ordenado na Aliança Cristã e Missionária em 1920 e pastoreou a Igreja Southside Alliance, em Chicago, por trinta e um anos, antes de se mudar para Toronto, onde morreu em 1963."
+   },
+   {
+    "question": "O que significa “a busca de Deus”?",
+    "answer": "Significa seguir em frente para conhecer o próprio Deus, como uma pessoa, e não apenas crer nas coisas certas sobre ele. Tozer ensinava que se tornar cristão “não é um fim, mas um começo”: o início de uma amizade para a vida inteira. Deus começa a busca nos atraindo, e nós respondemos buscando-o, como diz um salmo: “A minha alma se apega a ti.”"
+   },
+   {
+    "question": "Qual é o livro original, e quando e por que foi escrito?",
+    "answer": "A Busca de Deus é um livro curto de dez capítulos, cada um terminando com uma oração, publicado em 1948, quando Tozer era pastor em Chicago. Ele o escreveu porque via muitos cristãos com crenças corretas, mas pouca experiência real de Deus, e um número cada vez maior de pessoas com fome do “próprio Deus”. Ele o chamou de “uma tentativa modesta de ajudar os filhos famintos de Deus a encontrá-lo”."
+   },
+   {
+    "question": "Esta edição é honesta sobre as partes difíceis?",
+    "answer": "Sim. Ela mantém as críticas diretas de Tozer às igrejas do seu tempo, o uso que ele faz da história perturbadora de Abraão e Isaque, e a sua insistência em que deixar Deus tratar do nosso egoísmo dói. Ela também diz claramente que, segundo os seus biógrafos, a sua absorção em Deus o deixou distante da esposa e dos sete filhos."
+   },
+   {
+    "question": "O que significa “Quero querer-Te”?",
+    "answer": "Vem da oração no fim do primeiro capítulo de Tozer. Ele admite que tem “vergonha da minha falta de desejo” por Deus e, em vez de fingir, pede a Deus que o faça querer mais. Significa que você não precisa se sentir em chamas por Deus para começar: pode começar pedindo a Deus que lhe dê o desejo."
+   },
+   {
+    "question": "Tozer realmente escreveu o livro em uma noite, num trem?",
+    "answer": "Seus biógrafos contam que ele escreveu boa parte do rascunho numa única noite, durante uma viagem de trem para o Texas. A introdução, de Samuel M. Zwemer, diz que o livro foi fruto de longa meditação e muita oração. As duas coisas podem ser verdade: a escrita pode ter vindo rápido porque o pensar e o orar já vinham de anos."
+   },
+   {
+    "question": "Como Tozer fala de outros cristãos?",
+    "answer": "Ele pode ser duro com a fé superficial, com o entretenimento na igreja e com líderes que promovem a si mesmos. Mas diz “espero falar com amor”, inclui a si mesmo na culpa (“Todos nós contribuímos”) e admite quando uma ideia é só opinião dele: “você pode ser um bom cristão e não aceitar a minha tese”."
+   },
+   {
+    "question": "O que um adolescente pode tirar deste livro?",
+    "answer": "Que ter fome de Deus é um bom sinal, não um problema; que Deus está sempre presente, mesmo quando não percebemos; que a fé é simplesmente olhar para Jesus, mesmo quando a mente se distrai; que você pode parar de fingir e de se comparar; e que coisas comuns, como lição de casa, tarefas domésticas e tempo com a família, podem ser feitas como adoração."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_unreviewed",
+  "source_url": "",
+  "attribution": "© Ochorus. Uma recontagem da Ochorus, para jovens leitores, de A Busca de Deus (The Pursuit of God, 1948), de A. W. Tozer, obra de domínio público nos Estados Unidos. A forma de contar é nossa, livre para ler e compartilhar. As citações bíblicas desta edição em português são da Bíblia Livre para o Mundo, que é de domínio público.",
+  "cover_url": "/covers/art/the-pursuit-of-god-teens.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "series": [
+   "straight-talk"
+  ],
+  "series_position": null,
+  "sort_order": 156,
+  "is_published": true,
+  "created_at": "2026-12-05T12:00:00Z",
+  "updated_at": "2026-12-05T12:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "pt"
+  ],
+  "order": 1,
+  "title": "Um fogo não muito grande, mas real",
+  "body_html": "<blockquote>“Vocês me buscarão e me encontrarão, quando me buscarem de todo o seu coração.” — Jeremias 29:13</blockquote> <p>Em 1948, um pastor de Chicago chamado A. W. Tozer publicou um livro curto com uma fome enorme dentro dele. Ele nasceu em 21 de abril de 1897, perto de La Jose, na zona rural do oeste da Pensilvânia. Nunca se sentou numa sala de aula do ensino médio nem de um seminário. Aprendeu sozinho, em bibliotecas e sebos.</p> <p>Quando tinha uns dezessete anos, voltando para casa a pé em Akron, Ohio, ouviu um pregador de rua insistindo para que as pessoas clamassem a Deus por misericórdia. Ele foi para casa, subiu ao sótão e entregou a vida a Cristo. Em 1918 casou-se com Ada Cecelia Pfautz e, em 1920, foi ordenado na Aliança Cristã e Missionária sem um único diploma. Em 1928 chegou à Igreja Southside Alliance, em Chicago, e ficou ali por trinta e um anos.</p> <p>Muitas vezes ele orava deitado com o rosto no chão do escritório, às vezes por horas, simplesmente contemplando a Deus e adorando. <em>A Busca de Deus</em> nasceu dessa fome. Seus biógrafos também não escondem algo mais difícil: essa mesma absorção o deixou distante da esposa e dos sete filhos. Vamos voltar a isso no final.</p> <p>Samuel M. Zwemer, que escreveu a introdução do livro, mal podia acreditar que um livro assim tivesse saído de “um pastor ocupado em Chicago”, num pequeno escritório naquele “imenso e plano tabuleiro de xadrez de ruas sem fim”. Ele tinha visitado a igreja de Tozer e encontrado “um erudito que se fez sozinho”, que “parecia queimar o óleo da meia-noite em busca de Deus”. Ele percebeu que todo capítulo termina com uma oração. Essas orações, disse ele, “são para o quarto fechado, não para o púlpito”, ou seja, são para orar a sós, não para apresentar em público. “Senti a proximidade de Deus enquanto as lia.”</p> <p>O próprio prefácio de Tozer explica por que ele escreveu. Entre os cristãos comuns havia “um número crescente de pessoas cuja vida religiosa é marcada por uma fome cada vez maior do próprio Deus”. Essas pessoas “não se contentam com palavras”. Nas palavras dele: “Elas têm sede de Deus e não ficarão satisfeitas enquanto não beberem profundamente da Fonte de Água Viva.”</p> <p>Ele também estava preocupado. Usou a história de Elias no monte Carmelo, quando Deus mandou fogo sobre o altar. Muitas igrejas, dizia ele, tinham construído o altar e arrumado o sacrifício, “mas agora parecem satisfeitas em contar as pedras e reorganizar os pedaços, sem se importar nem um pouco com o fato de não haver nenhum sinal de fogo no alto do elevado Carmelo”. É duro, mas ele acrescenta: “Espero falar com amor”, e o que ele sente é tristeza: “É uma coisa séria, e um escândalo nada pequeno no Reino, ver os filhos de Deus passando fome mesmo sentados à mesa do Pai.”</p> <p>A ideia principal dele é simples. “Pois não são meras palavras que nutrem a alma, mas o próprio Deus.” A Bíblia importa imensamente para ele, mas “não é um fim em si mesma, e sim um meio de levar as pessoas a um conhecimento íntimo e satisfatório de Deus”. Então ele termina com uma frase quase tímida:</p> <blockquote>“Este livro é uma tentativa modesta de ajudar os filhos famintos de Deus a encontrá-lo. Nada aqui é novo, a não ser no sentido de que é uma descoberta que o meu próprio coração fez de realidades espirituais extremamente agradáveis e maravilhosas para mim. Outros antes de mim foram muito mais longe nesses santos mistérios do que eu, mas, se o meu fogo não é grande, é real, e talvez haja quem possa acender a sua vela na sua chama.”</blockquote> <p>Este livro acompanha os dez capítulos de Tozer em ordem e mantém as orações dele nas palavras dele. Talvez você já saiba muito sobre Deus: versículos da Bíblia, igreja, grupo de jovens, as respostas certas. E talvez ainda sinta uma fome estranha. Tozer diria que essa fome é o melhor sinal que existe. Significa que Deus está atraindo você para ele mesmo, e não só para fatos sobre ele.</p> <p><strong>Uma coisa para fazer esta semana:</strong> complete esta frase com sinceridade, por escrito, e guarde-a num lugar onde você vai vê-la de novo: <em>O que eu realmente quero de Deus é...</em> Não tente fazer bonito. Faça verdadeiro. Você vai voltar a ela no final deste livro.</p>",
+  "study_questions": [
+   {
+    "question": "Como A. W. Tozer conseguiu sua formação?",
+    "answer": "Ele aprendeu sozinho. Nunca fez o ensino médio, faculdade ou seminário, mas lia tudo o que encontrava em bibliotecas e sebos."
+   },
+   {
+    "question": "O que Tozer quis dizer com cristãos “passando fome mesmo sentados à mesa do Pai”?",
+    "answer": "Que muitos cristãos tinham bastante ensino correto sobre Deus, mas não estavam de fato sendo alimentados pelo próprio Deus, porque só palavras não nutrem a alma."
+   },
+   {
+    "question": "Por que Tozer chama o seu fogo de “não muito grande”, mas “real”?",
+    "answer": "Ele estava sendo humilde: outros tinham ido mais longe com Deus do que ele. Mas o que ele tinha encontrado era real, e ele esperava que outros pudessem acender a sua própria vela nele."
+   }
+  ],
+  "word_count": 734
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "pt"
+  ],
+  "order": 2,
+  "title": "Quero querer-Te",
+  "body_html": "<blockquote>“A minha alma se apega a ti. A tua mão direita me sustenta.” — Salmos 63:8</blockquote> <p>O primeiro capítulo de Tozer começa com uma surpresa. Você pode pensar que a busca de Deus começa em nós. Não começa. “Antes que alguém possa buscar a Deus, Deus precisa primeiro ter buscado essa pessoa.” O próprio desejo de procurar a Deus é algo que Deus coloca em você. “Buscamos a Deus porque, e somente porque, ele primeiro colocou dentro de nós um impulso que nos leva a essa busca.” Como disse um escritor antigo, von Hügel: “Deus vem sempre antes.”</p> <p>Isso não nos torna passivos. Deus começa, mas nós precisamos responder. Tozer se preocupava porque tornar-se cristão tinha passado a parecer um item marcado numa lista. “Cristo pode ser ‘recebido’ sem criar nenhum amor especial por ele na alma de quem o recebe. A pessoa está ‘salva’, mas não tem fome nem sede de Deus.” Pior: diziam às pessoas para ficarem contentes com isso.</p> <p>A frase mais famosa dele neste capítulo é esta: “O cientista moderno perdeu Deus em meio às maravilhas do seu mundo; nós, cristãos, corremos o risco real de perder Deus em meio às maravilhas da sua Palavra.” Você pode conhecer bem a sua Bíblia e ainda tratar Deus como uma matéria de estudo, e não como uma pessoa. “Quase esquecemos que Deus é uma Pessoa e que, como tal, pode ser cultivado como qualquer pessoa pode.” Pense na amizade. Ninguém vira melhor amigo de alguém numa única conversa. Como diz Tozer, “o conhecimento completo de uma personalidade por outra não pode ser alcançado num único encontro”.</p> <p>Então encontrar a Deus não é o fim. “Não é, porém, um fim, mas um começo, pois agora começa a gloriosa busca.” Ele chama isso de “o paradoxo do amor da alma”: “Ter encontrado a Deus e ainda assim continuar a buscá-lo.” Moisés já conhecia a Deus, mas pediu mais: “Por favor, mostre-me a sua glória.”</p> <p>Então vem uma das frases mais afiadas de Tozer. Jesus, diz ele, quer ser desejado. “Ele espera ser desejado. Pena que, com muitos de nós, ele espera tanto, tanto tempo, em vão.” Em vez disso, nos mantemos ocupados. Ele via igrejas cheias de “programas, métodos, organizações e um mundo de atividades nervosas que ocupam tempo e atenção, mas nunca podem satisfazer o anseio do coração”.</p> <p>A resposta dele é simplificar. O problema é o hábito de buscar a Deus mais alguma outra coisa. “No ‘e’ está a nossa grande desgraça.” Ele cita um antigo livro inglês chamado <em>A Nuvem do Não-Saber</em>, que aconselha que, quando você orar, escolha uma palavra curta para se agarrar: “E uma palavra assim é esta palavra DEUS ou esta palavra AMOR.” Deus disse à tribo de Levi, que não recebeu terra: “Eu sou a sua porção e a sua herança.” “Quem tem Deus como seu tesouro tem todas as coisas em Um só.”</p> <p>Então Tozer ora. Repare como a oração é sincera. Ele não diz que está cheio de desejo por Deus. Admite que não está e pede a Deus que o faça querer mais:</p> <blockquote>“Ó Deus, provei a Tua bondade, e ela me satisfez e ao mesmo tempo me deixou com sede de mais. Tenho uma consciência dolorosa da minha necessidade de mais graça. Tenho vergonha da minha falta de desejo. Ó Deus, o Deus Triúno, quero querer-Te; anseio ser cheio de anseio; tenho sede de ter ainda mais sede. Mostra-me a Tua glória, eu Te peço, para que assim eu Te conheça de verdade.”</blockquote> <p>Esta é a boa notícia escondida nessa oração. Você não precisa se sentir em chamas por Deus para começar. Pode começar onde Tozer começou: “Quero querer-Te.” Se você consegue dizer com sinceridade pelo menos isso, Deus já está atraindo você, porque, lembre-se, ele vem sempre antes.</p> <p>E fique atento ao seu próprio “e”. Deus e notas boas. Deus e ser querido pelos outros. Deus e um futuro que saia exatamente como planejado. Nenhuma dessas coisas é ruim. O problema começa quando Deus é um item da lista, em vez de ser aquele que você realmente está procurando.</p> <p><strong>Uma coisa para fazer esta semana:</strong> toda manhã desta semana, antes de olhar o celular, ore a frase mais curta de Tozer com as suas próprias palavras: <em>Deus, eu quero querer você.</em> Só isso. Depois repare, até domingo, se alguma coisa mudou dentro de você.</p>",
+  "study_questions": [
+   {
+    "question": "O que Tozer quer dizer com “Deus vem sempre antes”?",
+    "answer": "Que Deus sempre dá o primeiro passo. Até o nosso desejo de procurar a Deus é algo que ele colocou em nós antes de começarmos a procurar."
+   },
+   {
+    "question": "O que é o “paradoxo do amor” neste capítulo?",
+    "answer": "Ter encontrado a Deus e ainda querer buscá-lo mais, do jeito que Moisés conhecia a Deus e ainda assim pediu para ver a sua glória."
+   },
+   {
+    "question": "Por que Tozer diz “No ‘e’ está a nossa grande desgraça”?",
+    "answer": "Porque o hábito de buscar a Deus mais alguma outra coisa nos impede de encontrar a Deus plenamente. Se largarmos a coisa extra que queremos junto com ele, nós o encontramos."
+   }
+  ],
+  "word_count": 728
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "pt"
+  ],
+  "order": 3,
+  "title": "Meu coração covarde",
+  "body_html": "<blockquote>“Bem-aventurados os pobres em espírito, pois deles é o Reino dos Céus.” — Mateus 5:3</blockquote> <p>O segundo capítulo de Tozer fala sobre coisas, e sobre algo mais profundo. Quando Deus fez as pessoas, ele as cercou de bons presentes, que Gênesis chama simplesmente de “coisas”. Essas coisas deviam ficar do lado de fora de nós. “No fundo do coração do homem havia um santuário onde ninguém além de Deus era digno de entrar.”</p> <p>O pecado mudou isso. Agora as coisas foram para dentro. Tozer diz que existe “uma raiz dura e fibrosa de vida caída, cuja natureza é possuir, sempre possuir”. Repare quantas vezes você diz duas palavrinhas: “Os pronomes ‘meu’ e ‘minha’ parecem bastante inocentes no papel, mas o seu uso constante e universal é significativo.” O resultado fica de cabeça para baixo: “Os presentes de Deus agora tomam o lugar de Deus.”</p> <p>Tozer chama esse inimigo agarrador dentro de nós de “a vida do eu” e diz que ele não é vencido lutando com mais força, mas pela entrega. Era isso que Jesus queria dizer com “os pobres em espírito”. A palavra “pobre”, explica Tozer, faz pensar no “mendigo comum das ruas de Jerusalém”: alguém que não se agarra a nada.</p> <p>Para mostrar como isso é na prática, Tozer conta uma das histórias mais difíceis da Bíblia. Abraão esperou até ficar velho para ter um filho, Isaque, e o amava tanto que o menino se tornou “a delícia e o ídolo do seu coração”. Então Deus mandou Abraão levar Isaque a um monte e oferecê-lo em sacrifício. É uma história perturbadora, e Tozer não finge que não é. Ele imagina o velho naquela noite, “o corpo curvado e a luta convulsiva, sozinho sob as estrelas”. De manhã, Abraão tinha decidido obedecer e confiar que Deus ressuscitaria o seu filho dentre os mortos.</p> <p>Deus o deteve antes que ele fizesse mal ao menino. Tozer imagina Deus dizendo a Abraão, “na prática”: “Eu nunca pretendi que você realmente matasse o menino. Só queria tirá-lo do templo do seu coração para que eu reinasse ali sem rival.” Abraão voltou para casa com Isaque vivo e bem, e o resumo de Tozer é uma das melhores frases do livro: “Ele tinha tudo, mas não possuía nada. Esse é o segredo espiritual.”</p> <p>Abraão não perdeu o filho. Perdeu o jeito de se agarrar. Tozer acrescenta uma promessa para quem tem medo de soltar as pessoas que ama: “Tudo o que confiamos a ele está seguro, e nada que não lhe seja confiado está realmente seguro.” O mesmo vale para os nossos talentos: “Não temos mais direito de reivindicar mérito por habilidades especiais do que por olhos azuis ou músculos fortes.”</p> <p>O que devemos fazer? Primeiro, parar de dar desculpas. “Quem defende a si mesmo terá a si mesmo como defesa, e não terá nenhuma outra.” Depois, ser específico: “Talvez seja preciso ser específico, chamar as coisas e as pessoas pelo nome, uma por uma.” Tozer é sincero ao dizer que isso dói, como arrancar um dente.</p> <p>A oração dele no fim do capítulo é a mais corajosa do livro, porque admite o medo:</p> <blockquote>“Pai, quero conhecer-Te, mas o meu coração covarde tem medo de abrir mão dos seus brinquedos. Não consigo me separar deles sem sangrar por dentro, e não tento esconder de Ti o terror dessa separação. Venho tremendo, mas venho. Por favor, arranca do meu coração todas aquelas coisas que tanto estimei e que se tornaram parte do meu próprio ser, para que Tu possas entrar e habitar ali sem rival.”</blockquote> <p>“Venho tremendo, mas venho.” Essa talvez seja a frase mais útil que você vai levar deste capítulo. Entregar coisas a Deus não significa jogá-las fora. Abraão ficou com Isaque. Você pode ficar com o seu celular, o seu esporte, a sua música, os seus amigos, os seus planos. A pergunta é se são eles que seguram você, ou se é Deus. Talvez exista uma coisa — uma pessoa, um sonho, a forma como as pessoas veem você — que você teria muita dificuldade de entregar. É dessa que Tozer está falando.</p> <p><strong>Uma coisa para fazer esta semana:</strong> escreva, pelo nome, a coisa que você teria mais dificuldade de entregar a Deus. Depois ore as palavras de Tozer sobre ela: “Venho tremendo, mas venho.” Você não precisa se sentir corajoso. Só precisa vir.</p>",
+  "study_questions": [
+   {
+    "question": "O que Tozer diz que as palavras “meu” e “minha” revelam?",
+    "answer": "O nosso impulso profundo de possuir. São palavras pequenas, mas mostram como as coisas tomaram, no nosso coração, o lugar que pertence a Deus."
+   },
+   {
+    "question": "O que Abraão perdeu no monte, e o que ele manteve?",
+    "answer": "Ele manteve Isaque e tudo o que tinha. O que perdeu foi o seu jeito possessivo de se agarrar: depois disso, ele tinha tudo, mas não possuía nada."
+   },
+   {
+    "question": "Por que Tozer diz que devemos “chamar as coisas e as pessoas pelo nome”?",
+    "answer": "Porque a entrega precisa ser específica. Promessas vagas não tocam nas coisas e nas pessoas reais às quais o nosso coração está agarrado."
+   }
+  ],
+  "word_count": 722
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "pt"
+  ],
+  "order": 4,
+  "title": "O véu opaco",
+  "body_html": "<blockquote>“Tendo, portanto, irmãos, ousadia para entrar no Santuário pelo sangue de Jesus” — Hebreus 10:19</blockquote> <p>Tozer abre este capítulo com uma frase escrita há uns mil e seiscentos anos por Agostinho: “Tu nos fizeste para Ti, e o nosso coração está inquieto enquanto não descansa em Ti.” Deus nos fez para ele, e nada mais se encaixa. Um antigo catecismo concorda: “O fim principal do homem é glorificar a Deus e gozá-lo para sempre.”</p> <p>Mas as pessoas fugiram de Deus, como Adão se escondendo entre as árvores. Deus está em toda parte, então não conseguimos de fato escapar dele. O que perdemos foi a sua presença sentida. A nossa vida se tornou “uma vida longe da Presença”, e essa perda é “a causa da nossa inquietação sem fim”.</p> <p>Para mostrar o caminho de volta, Tozer nos leva pelo tabernáculo, a grande tenda onde Israel adorava no deserto. Primeiro vinha um pátio externo com um altar. Depois, passando por uma cortina, o lugar santo, iluminado por um candelabro de ouro. Depois, atrás de uma segunda cortina, mais grossa, ou véu, o Santo dos Santos, onde habitava a presença de Deus. Só o sumo sacerdote podia entrar, uma vez por ano. Quando Jesus morreu, dizem os Evangelhos, aquele véu do Templo se rasgou de alto a baixo. O caminho para a presença de Deus agora está aberto para todos. É “mais do que uma doutrina para ser crida; é uma vida para ser desfrutada em cada momento de cada dia”.</p> <p>Então por que, pergunta Tozer, tantos cristãos ficam do lado de fora? “Sentimos que o chamado é para nós, mas ainda assim não nos aproximamos, e os anos passam, e envelhecemos e nos cansamos nos pátios externos do tabernáculo.” A resposta dele é que existe outro véu, dentro de nós. É “o véu bem tecido da vida do eu, que nunca reconhecemos de verdade”.</p> <p>Ele dá nome aos seus fios. “Para ser específico, os pecados do eu são estes: justiça própria, autopiedade, autoconfiança, autossuficiência, autoadmiração, amor-próprio e uma porção de outros parecidos.” E então a frase-chave: “Eles não são algo que fazemos; são algo que somos.”</p> <p>Esses pecados podem viver muito bem na igreja. Tozer tinha visto autopromoção em líderes cristãos e ficava triste por ela ser tão comum que quase ninguém notava. O eu, diz ele, “pode lutar pela fé dos Reformadores e pregar com eloquência o credo da salvação pela graça”. Ele “parece realmente se alimentar da ortodoxia e se sente mais em casa numa conferência bíblica do que numa taverna”. Ele está avisando que a boa atividade religiosa é o esconderijo perfeito para o orgulho. “O eu é o véu opaco que esconde de nós o Rosto de Deus.”</p> <p>Não dá para sair disso só estudando. Só Deus pode rasgar esse véu, e Tozer não vai fingir que é indolor. “Morrer nunca é divertido.” Deixar Deus tratar da sua autopiedade ou da sua necessidade de ser admirado dói, porque esse véu faz parte de você. Mas ele não para na dor: “Chega um momento em que a sua obra termina e a vítima que sofre morre. Depois disso vêm a glória e o poder da ressurreição.” Ele termina com uma oração:</p> <blockquote>“Senhor, como são excelentes os Teus caminhos, e como são tortuosos e escuros os caminhos do homem. Mostra-nos como morrer, para que possamos ressuscitar para uma vida nova. Rasga o véu da nossa vida do eu de alto a baixo, como rasgaste o véu do Templo. Queremos nos aproximar com plena certeza de fé.”</blockquote> <p>Leia aquela lista de novo. Autopiedade depois de um dia ruim. Autoadmiração quando as curtidas não param de chegar. Justiça própria quando você se compara com alguém que pisou na bola. Autossuficiência quando você acha que dá conta de tudo sozinho. Isso não é motivo para se desesperar. É motivo para ser sincero.</p> <p>E repare quem é que rasga. Tozer é claro: “Deus precisa fazer tudo por nós. A nossa parte é ceder e confiar.” A cortina do Templo foi rasgada “de alto a baixo”. O caminho até Deus foi aberto do lado de Deus. A sua parte é parar de defender a cortina.</p> <p><strong>Uma coisa para fazer esta semana:</strong> escolha, da lista de Tozer, a palavra com “auto” ou “próprio” que mais doeu. Toda noite desta semana, diga a Deus com franqueza onde ela apareceu naquele dia. Sem desculpas e sem se martirizar. Só dê nome a ela e entregue-a.</p>",
+  "study_questions": [
+   {
+    "question": "O que era o véu do tabernáculo, e o que aconteceu com ele?",
+    "answer": "Uma cortina grossa que fechava o Santo dos Santos, onde habitava a presença de Deus. Quando Jesus morreu, o véu do Templo se rasgou de alto a baixo, abrindo o caminho até Deus para todos."
+   },
+   {
+    "question": "O que é o “véu” dentro de nós, segundo Tozer?",
+    "answer": "A vida do eu: justiça própria, autopiedade, autoconfiança, autossuficiência, autoadmiração e amor-próprio. Eles escondem de nós o rosto de Deus."
+   },
+   {
+    "question": "Por que Tozer diz que o eu pode se sentir em casa na igreja?",
+    "answer": "Porque o orgulho pode se esconder dentro de boas atividades religiosas. O eu pode defender a fé e pregar a graça e ainda ser aquilo que está entre nós e Deus."
+   }
+  ],
+  "word_count": 737
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "pt"
+  ],
+  "order": 5,
+  "title": "Provem e vejam",
+  "body_html": "<blockquote>“Oh, provem e vejam que o SENHOR é bom. Bem-aventurado é o homem que nele se refugia.” — Salmos 34:8</blockquote> <p>O que Deus é para você, de verdade? Tozer diz que, para a maioria das pessoas, “Deus é uma dedução, não uma realidade”. Elas raciocinam que alguém deve ter feito o mundo: “Ele deve existir”, dizem, “portanto cremos que existe”. Outras só conhecem Deus “de ouvir falar”, pelos pais ou professores. Para outras ainda, Deus é uma ideia vaga, outra palavra para bondade ou beleza.</p> <p>E os cristãos, admite Tozer, muitas vezes não são muito diferentes. Eles oram “Pai nosso”, o que significa que Deus é uma pessoa que eles podem conhecer. Mesmo assim, “para milhões de cristãos, Deus não é mais real do que é para o não cristão. Eles passam a vida tentando amar um ideal e ser fiéis a um mero princípio”.</p> <p>A Bíblia fala de um jeito muito diferente. Ela usa a linguagem dos sentidos. “Oh, provem e vejam que o SENHOR é bom.” “As minhas ovelhas ouvem a minha voz.” “Bem-aventurados os puros de coração, pois eles verão a Deus.” A conclusão de Tozer é que temos sentidos espirituais, formas de conhecer a Deus que funcionam de verdade, assim como os olhos e os ouvidos funcionam com o mundo físico. Quando Deus dá vida nova, esses sentidos despertam. Então por que tantos crentes parecem anestesiados? “A resposta é a nossa incredulidade crônica.”</p> <p>Então vem uma das frases mais bonitas do livro: “Um reino espiritual está ao nosso redor, envolvendo-nos, abraçando-nos, totalmente ao alcance do nosso interior, esperando que o reconheçamos.” Deus não está longe. “O próprio Deus está aqui, esperando a nossa resposta à sua Presença.”</p> <p>Tozer tem o cuidado de explicar duas palavras. A primeira é “realidade”. Algo real existe quer alguém esteja pensando nele, quer não. Deus é real assim; mais real, na verdade, do que qualquer outra coisa. “O coração que adora não cria o seu Objeto.” A segunda palavra é “contar com”, que significa confiar que algo está lá e agir de acordo. E isso não é o mesmo que imaginar. “Imaginação não é fé.” A fé não inventa nada. “A fé não cria nada; ela simplesmente conta com aquilo que já está ali.” Ninguém está pedindo que você finja. Estão pedindo que você conte com o que é verdade.</p> <p>Ele se diverte com pensadores espertos que dizem que nada é realmente real e depois vivem como se tudo fosse. “As ideias deles vão até o cérebro, não até a vida.” A pessoa simples, ao contrário, sente o vento e a chuva no rosto e sabe que são reais.</p> <p>Então qual é o problema? O mundo visível é barulhento. “O mundo dos sentidos invade a nossa atenção dia e noite, a vida inteira. Ele é barulhento, insistente e se mostra sozinho.” Tozer escreveu isso em 1948. “O visível se torna inimigo do invisível; o temporal, do eterno.” Nós nos treinamos para achar que só conta o que vemos. Mas “o espiritual é real”. E o mundo espiritual não é só um lugar para onde vamos depois da morte: “Não é futuro, mas presente.” Ele termina com uma oração curta:</p> <blockquote>“Ó Deus, desperta para a vida cada força dentro de mim, para que eu possa me apoderar das coisas eternas. Abre os meus olhos para que eu veja; dá-me uma percepção espiritual aguçada; capacita-me a provar-Te e saber que Tu és bom. Faz o céu mais real para mim do que qualquer coisa terrena jamais foi. Amém.”</blockquote> <p>Pense em quanto do seu dia você passa respondendo a coisas que exigem atenção: notificações, feeds, grupos de conversa, o próximo vídeo. Nada disso é mau. Mas é, na palavra de Tozer, “barulhento”. Grita. Deus não grita. Ele espera.</p> <p>E repare no que Tozer não está pedindo. Ele não está pedindo que você produza um sentimento, nem que imagine Deus na sua cabeça até ele parecer real. Isso seria imaginação. Ele está pedindo que você conte com Deus: que aja com base no que já é verdade. Deus está aqui, agora, no seu quarto, no seu ônibus, na sala da prova. “Cada pessoa precisa escolher o seu mundo”, diz ele. Escolher não torna Deus real. Torna você desperto para ele.</p> <p><strong>Uma coisa para fazer esta semana:</strong> faça uma caminhada de quinze minutos esta semana sem fones de ouvido e com o celular no bolso. Enquanto caminha, agradeça a Deus por coisas reais que você consegue ver, ouvir e sentir. Depois diga, baixinho: <em>E você também está aqui.</em> Isso é contar com Deus.</p>",
+  "study_questions": [
+   {
+    "question": "O que Tozer quer dizer quando afirma que, para a maioria das pessoas, “Deus é uma dedução, não uma realidade”?",
+    "answer": "Que elas creem que Deus existe porque raciocinam que ele deve existir, mas não o conhecem pessoalmente."
+   },
+   {
+    "question": "Qual é a diferença entre imaginação e fé?",
+    "answer": "A imaginação inventa imagens e tenta torná-las reais. A fé “não cria nada”; ela conta com o que já está ali."
+   },
+   {
+    "question": "Por que Tozer chama o mundo visível de “barulhento”?",
+    "answer": "Porque ele exige o tempo todo a nossa atenção por meio dos sentidos, e assim começamos a tratar como real só o que vemos e esquecemos o mundo espiritual."
+   }
+  ],
+  "word_count": 757
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "pt"
+  ],
+  "order": 6,
+  "title": "E eu não sabia",
+  "body_html": "<blockquote>“Para onde eu poderia ir, fugindo do teu Espírito? Ou para onde eu poderia fugir da tua presença?” — Salmos 139:7</blockquote> <p>Este capítulo é construído sobre uma verdade simples e enorme. O que significa dizer que Deus está em toda parte? “Significa simplesmente que Deus está aqui. Onde quer que estejamos, Deus está aqui. Não há lugar, não pode haver lugar, onde ele não esteja.”</p> <p>Tozer não quer dizer que Deus e a natureza são a mesma coisa. Deus está no seu mundo, mas muito acima dele: ele é o Criador, não a criação. Mesmo assim, ele está perto: “Nenhum ponto está mais perto de Deus do que qualquer outro ponto.” O seu quarto está exatamente tão perto de Deus quanto uma catedral.</p> <p>Davi tentou imaginar fugir de Deus e não conseguiu: “Se eu subir aos céus, tu lá estás. Se eu fizer a minha cama no Seol, eis que tu lá estás!” Então, pergunta Tozer, por que nem todo mundo fica maravilhado com isso? Jacó deu a resposta. Sozinho no deserto, fugindo do irmão, ele teve um sonho com Deus, acordou e disse: “Certamente o SENHOR está neste lugar, e eu não sabia.” O comentário de Tozer: “Esse era o problema dele, e é o nosso. As pessoas não sabem que Deus está aqui. Que diferença faria se soubessem!”</p> <p>Então a presença de Deus e a nossa consciência dela são duas coisas diferentes. Chegar mais perto de Deus não é questão de distância. Tozer usa uma imagem da vida em família. Um pai pode dizer: “Sinto que meu filho está ficando mais próximo de mim à medida que cresce”, mesmo que o filho tenha morado na mesma casa a vida toda. Ele quer dizer que os dois se entendem melhor. Essa é a proximidade de que precisamos: “Nunca precisamos gritar através do espaço para um Deus ausente. Ele está mais perto do que a nossa própria alma, mais perto do que os nossos pensamentos mais secretos.”</p> <p>Depois, uma pergunta difícil: por que algumas pessoas parecem encontrar Deus de um jeito que outras não encontram? Deus não tem favoritos. “A diferença não está em Deus, mas em nós.” Os grandes santos eram muito diferentes uns dos outros, mas tinham uma coisa em comum, que ele chama de “receptividade espiritual”, uma abertura a Deus. “Eles se diferenciavam da pessoa comum porque, quando sentiam o anseio interior, faziam alguma coisa a respeito.”</p> <p>Essa abertura, diz ele, não é uma quantidade fixa. “Ela pode ser aumentada pelo exercício ou destruída pelo descuido.” E aqui Tozer fala com franqueza sobre os cristãos do seu tempo. Eles queriam resultados rápidos: “Lemos o nosso capítulo, fazemos o nosso devocional curtinho e saímos correndo.” Ele via vidas rasas e muito entretenimento na igreja. Mas não aponta o dedo só para os outros. “Nenhum cristão está totalmente livre de culpa. Todos nós contribuímos.” Isso inclui ele.</p> <p>Em vez de se enroscar em debates, ele faz uma promessa a quem se volta para Deus a sério: “os resultados vão superar tudo o que ele poderia ter esperado nos seus dias mais magros e mais fracos”. Então ele ora como um homem que acabou de acordar, como Jacó:</p> <blockquote>“Ó Deus e Pai, arrependo-me da minha preocupação pecaminosa com as coisas visíveis. O mundo tem estado comigo demais. Tu estavas aqui, e eu não sabia. Estive cego para a Tua Presença. Abre os meus olhos para que eu Te contemple em mim e ao meu redor. Por amor de Cristo, amém.”</blockquote> <p>Deus está tão presente no corredor da escola, na mesa do jantar e no vestiário quanto na igreja. Você não precisa ir a um lugar especial para estar perto dele. Só precisa despertar para ele onde você está.</p> <p>E repare no que Tozer diz sobre a prática. A abertura a Deus é parecida com um músculo, ou com aprender um instrumento. Um versículo de trinta segundos antes de sair correndo é melhor do que nada, mas o que a faz crescer é responder quando você sente aquele puxão: parar, virar-se, prestar atenção. Os santos não eram um tipo diferente de pessoa. Eles só fizeram alguma coisa a respeito do anseio.</p> <p><strong>Uma coisa para fazer esta semana:</strong> escolha três lugares comuns onde você vai estar esta semana, como um ponto de ônibus, a fila do almoço ou o seu quarto. Cada vez que estiver lá, pare um instante e diga em pensamento as palavras de Jacó, mudadas para terminarem do jeito certo: <em>Certamente o SENHOR está neste lugar, e eu sei disso.</em></p>",
+  "study_questions": [
+   {
+    "question": "O que Tozer diz que a presença de Deus significa “na experiência cristã direta”?",
+    "answer": "Simplesmente que Deus está aqui, onde quer que estejamos. Não existe lugar onde ele não esteja."
+   },
+   {
+    "question": "Qual era o problema de Jacó, segundo Tozer?",
+    "answer": "Deus estava com ele o tempo todo, mas ele não sabia. Ele disse: “Certamente o SENHOR está neste lugar, e eu não sabia.”"
+   },
+   {
+    "question": "O que é “receptividade espiritual”, e como ela cresce?",
+    "answer": "Uma abertura e uma sensibilidade a Deus. Ela cresce quando é exercitada, quando agimos de acordo com o anseio por Deus no momento em que o sentimos, e diminui quando é deixada de lado."
+   }
+  ],
+  "word_count": 751
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "pt"
+  ],
+  "order": 7,
+  "title": "Senhor, ensina-me a ouvir",
+  "body_html": "<blockquote>“No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.” — João 1:1</blockquote> <p>João chama Jesus de “o Verbo”, isto é, a Palavra. Por quê? Tozer diz que uma palavra é a forma de expressar o que você pensa; então, chamar o Filho de Deus de Verbo nos diz que Deus é o tipo de Deus que fala. E não só no passado. “Deus está falando. Não ‘Deus falou’, mas ‘Deus está falando’. Pela sua natureza, ele se expressa continuamente.”</p> <p>É assim, diz ele, que o mundo existe. “A cosmogonia mais breve e a única satisfatória é esta: ‘Ele falou, e tudo foi feito.’” (Cosmogonia é uma explicação de como o universo começou.) “No princípio ele falou ao nada, e o nada se tornou alguma coisa.” Em todo o capítulo 1 de Gênesis o padrão se repete: Deus disse, e assim foi.</p> <p>A Bíblia é a Palavra escrita de Deus, e Tozer a tem como um tesouro. Mas ela está viva porque Deus continua falando por meio dela: “É a Voz presente que torna a Palavra escrita todo-poderosa. Do contrário, ela ficaria trancada, adormecida, entre as capas de um livro.”</p> <p>Ele acha que a voz de Deus chega a todos, até a quem nunca abriu uma Bíblia. Em Provérbios, a sabedoria é retratada como uma mulher que clama nas ruas: “Eu clamo a vocês, homens!” Depois ele acrescenta uma frase triste: “A tragédia é que o nosso bem-estar eterno depende de ouvirmos, e nós treinamos os nossos ouvidos para não ouvir.”</p> <p>Quando Deus falou do céu a Jesus, alguns dos presentes deram outra explicação: disseram “que havia trovejado”. Tozer acha que fazemos o mesmo. “Temos mais tendência a explicar do que a adorar.” E, no entanto, diz ele, quase todo mundo já teve momentos difíceis de explicar: “uma súbita sensação de solidão, ou um sentimento de assombro ou de reverência diante da imensidão do universo”. Ele sugere que esses momentos podem ser Deus tentando chamar a nossa atenção.</p> <p>Ele chega a imaginar que toda coisa bonita que os seres humanos já fizeram — música, poesia, arte — é uma resposta imperfeita a essa voz. Depois admite que é só uma ideia dele. “É a minha própria opinião (e aqui não vou ficar chateado se ninguém me seguir).” E: “Mas você pode ser um bom cristão e não aceitar a minha tese.” Por mais direto que seja, Tozer sabe a diferença entre a Bíblia e as suas próprias opiniões.</p> <p>Do que ele tem certeza é disto: “A Voz de Deus é uma Voz amiga.” O problema é o barulho. “A religião aceitou a heresia monstruosa de que barulho, tamanho, atividade e alarde tornam alguém querido por Deus.” Mas Deus continua dizendo: “Aquietem-se, e saibam que eu sou Deus.” Então: fique quieto, fique sozinho, abra a sua Bíblia. Primeiro talvez você perceba só “um som como o de uma Presença andando no jardim”. Depois, uma voz. Então as palavras da página se tornam “calorosas, íntimas e claras como a palavra de um amigo querido”.</p> <p>Ele quer que leiamos a Bíblia “não só como um livro que um dia foi falado, mas como um livro que agora está falando”. “Venha logo à Bíblia aberta esperando que ela fale com você.” E ele ora, parecendo, em 1948, alguém que vive hoje:</p> <blockquote>“Senhor, ensina-me a ouvir. Os tempos são barulhentos, e os meus ouvidos estão cansados dos mil sons estridentes que os atacam sem parar. Dá-me o espírito do menino Samuel quando ele Te disse: ‘Fala, porque o teu servo ouve.’ Deixa-me ouvir-Te falando no meu coração. Deixa-me acostumar-me com o som da Tua Voz, para que o seu tom me seja familiar quando os sons da terra se calarem e o único som for a música da Tua Voz que fala. Amém.”</blockquote> <p>Se Tozer achava 1948 barulhento, imagine o que ele diria de um celular que vibra cem vezes por dia. “Os meus ouvidos estão cansados” talvez seja a frase do livro com que mais nos identificamos. E repare com quem ele quer se parecer: Samuel, um menino quando Deus o chamou pela primeira vez.</p> <p><strong>Uma coisa para fazer esta semana:</strong> deixe o celular em outro cômodo por dez minutos. Abra a Bíblia num trecho curto (1 Samuel 3 é uma boa escolha) e leia devagar, “esperando que ela fale com você”. Escreva uma frase que chamou a sua atenção e pergunte a Deus o que ele quer dizer com ela.</p>",
+  "study_questions": [
+   {
+    "question": "O que Tozer quer dizer com “Não ‘Deus falou’, mas ‘Deus está falando’”?",
+    "answer": "Que Deus não falou só uma vez, há muito tempo, e depois ficou em silêncio. É da natureza dele falar, e ele continua falando, inclusive por meio da Bíblia."
+   },
+   {
+    "question": "O que a multidão quis dizer quando disse “que havia trovejado”?",
+    "answer": "Eles explicaram a voz de Deus como um fenômeno natural. Tozer diz que muitas vezes fazemos o mesmo: somos mais rápidos para explicar do que para adorar."
+   },
+   {
+    "question": "Como Tozer sugere que comecemos a ouvir a Deus?",
+    "answer": "Ficando quietos e sozinhos, de preferência com a Bíblia aberta, e lendo-a esperando que Deus fale, como um amigo falaria."
+   }
+  ],
+  "word_count": 743
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "pt"
+  ],
+  "order": 8,
+  "title": "O olhar da alma",
+  "body_html": "<blockquote>“Olhando para Jesus, o autor e consumador da fé” — Hebreus 12:2</blockquote> <p>Imagine alguém lendo a Bíblia pela primeira vez. Tozer diz que uma coisa logo chamaria a atenção: a fé importa imensamente. A respeito de Deus, a Bíblia diz: “Sem fé é impossível agradar a ele.” Então é natural perguntar: “O que é fé?” E logo depois vem a pergunta assustadora: “Será que eu tenho fé?”</p> <p>A maioria das respostas não impressiona Tozer. Alguns mestres contam histórias de orações respondidas por saúde ou dinheiro. Outros empilham filosofia, “raspando o fino fio de cabelo da fé até ele ficar cada vez mais fino e desaparecer”. A Bíblia quase não define a fé; ela mostra a fé em ação. Como ele diz, usando um velho ditado: “Prefiro exercer a fé a saber a sua definição.”</p> <p>Então ele vai a uma história. Em Números 21, os israelitas reclamaram contra Deus no deserto, e serpentes venenosas vieram para o meio deles. “E elas morderam o povo. Muitas pessoas de Israel morreram.” Deus mandou Moisés fazer uma serpente de bronze e levantá-la numa haste: “todo aquele que for mordido, quando olhar para ela, viverá.” Séculos depois, Jesus apontou para essa mesma história: “E assim como Moisés levantou a serpente no deserto, assim também importa que o Filho do Homem seja levantado, para que todo aquele que nele crê não pereça, mas tenha a vida eterna.”</p> <p>A descoberta de Tozer é que olhar e crer são a mesma coisa. “‘Olhar’ para a serpente do Antigo Testamento é idêntico a ‘crer’ no Cristo do Novo Testamento.” A definição dele vem em seguida: “a fé é o olhar de uma alma fixo num Deus que salva”. E não é algo de uma vez só. “A fé não é um ato feito uma vez, mas um olhar contínuo do coração para o Deus Triúno.”</p> <p>E a distração? Tozer é realista. Depois que o seu coração se voltou para Jesus, mesmo quando a sua atenção se desvia, ela volta, “como um pássaro perdido que volta à sua janela”. Deus conhece a direção que você escolheu e “faz as concessões que precisa fazer pelas mil distrações que nos cercam”.</p> <p>Esta é a parte mais libertadora. “A fé é a menos preocupada consigo mesma de todas as virtudes.” Ela é como um olho, “que vê tudo o que está diante dele e nunca vê a si mesmo”. “Enquanto olhamos para Deus, não vemos a nós mesmos — que alívio abençoado!” Se você passou anos tentando consertar a si mesmo e falhando, há alívio nisso: pare de “ficar mexendo na própria alma” e olhe para Jesus. Enquanto você olha para ele, Deus está trabalhando em você.</p> <p>E, como a fé é olhar, qualquer um pode fazer isso, a qualquer hora, em qualquer lugar. Você não precisa de equipamento, nem de um dia especial, nem de um prédio especial. “Ninguém está mais perto de Cristo no domingo de Páscoa do que, digamos, no sábado, 3 de agosto, ou na segunda-feira, 4 de outubro.” Dá para fazer isso “num leito de vagão Pullman, numa fábrica ou numa cozinha” (um leito Pullman era uma cama de vagão-dormitório num trem). Isso é egoísmo? Não. Tozer diz que cem pianos afinados pelo mesmo diapasão acabam afinados entre si. Cristãos que olham, cada um, para Cristo também ficam mais próximos uns dos outros.</p> <p>“Quando os olhos da alma, olhando para fora, encontram os olhos de Deus, olhando para dentro, o céu já começou aqui mesmo nesta terra.” Então ele ora:</p> <blockquote>“Ó Senhor, ouvi uma boa palavra que me convida a desviar o olhar para Ti e ficar satisfeito. O meu coração anseia responder, mas o pecado embaçou a minha visão, e eu Te vejo apenas vagamente. Digna-Te purificar-me no Teu próprio sangue precioso e tornar-me puro por dentro, para que eu possa, com olhos sem véu, contemplar-Te todos os dias da minha peregrinação na terra.”</blockquote> <p>Se você já ficou acordado à noite se perguntando se tem fé “suficiente”, a resposta de Tozer é: pare de ficar olhando para a sua fé. Olhe para Jesus. Uma fé que vive conferindo a si mesma é como tentar ver o próprio olho. E se a sua mente se distrai a cada poucos segundos na oração, você não fracassou. Você é o pássaro. Volte voando para a janela.</p> <p><strong>Uma coisa para fazer esta semana:</strong> cada vez que desbloquear o celular hoje, antes de abrir qualquer coisa, respire uma vez e volte a sua atenção para Jesus. Só isso. Um olhar. À noite, você terá feito isso dezenas de vezes e terá entendido o capítulo de Tozer melhor do que qualquer definição conseguiria explicar.</p>",
+  "study_questions": [
+   {
+    "question": "O que a serpente de bronze de Números 21 ensina sobre a fé?",
+    "answer": "Que crer é como olhar. Os israelitas mordidos viviam ao olhar para a serpente na haste, e Jesus disse que quem crê nele, levantado na cruz, tem a vida eterna."
+   },
+   {
+    "question": "Por que Tozer compara a fé a um olho?",
+    "answer": "Porque um olho vê tudo o que está diante dele, mas nunca vê a si mesmo. A fé olha para Deus e presta pouca atenção a si mesma."
+   },
+   {
+    "question": "O que significa a imagem dos cem pianos?",
+    "answer": "Se cada um for afinado pelo mesmo diapasão, todos ficam afinados entre si. Cristãos que olham, cada um, para Cristo também são aproximados uns dos outros."
+   }
+  ],
+  "word_count": 771
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "pt"
+  ],
+  "order": 9,
+  "title": "Sê exaltado",
+  "body_html": "<blockquote>“Sê exaltado, ó Deus, acima dos céus! Que a tua glória esteja sobre toda a terra!” — Salmos 57:5</blockquote> <p>Tudo funciona quando está no lugar certo, e Tozer diz que o mesmo vale para as pessoas. O nosso problema mais profundo é “uma radical deslocação moral”, como um ombro fora do lugar. Estamos fora do lugar em relação a Deus. “Essencialmente, a salvação é a restauração de uma relação correta entre o homem e o seu Criador.”</p> <p>Para saber onde você está, precisa de um ponto fixo. Deus é esse ponto. Quando Deus deu o seu nome a Moisés, ele se chamou “EU SOU”. Tozer adora isso: “Quando ele fala na primeira pessoa, diz: ‘EU SOU’; quando falamos dele, dizemos: ‘Ele é’; quando falamos com ele, dizemos: ‘Tu és’.”</p> <p>Então ele propõe um teste. A maioria das pessoas diz que Deus vem primeiro. Mas coloque-as diante de uma escolha real, “entre Deus e o dinheiro, entre Deus e os homens, entre Deus e a ambição pessoal, Deus e o eu, Deus e o amor humano, e Deus ficará em segundo lugar todas as vezes”. Não é o que dizemos que mostra quem está no topo. É o que escolhemos, dia após dia.</p> <p>A resposta está em duas palavras dos Salmos: “Sê exaltado.” Tozer chama isso de “uma pequena chave para abrir a porta de grandes tesouros de graça”. Quando você realmente fala sério, “mil pequenos problemas se resolvem de uma vez”.</p> <p>Colocar Deus em primeiro lugar deixa você menor? Não. “Ao exaltar a Deus acima de tudo, ele vê a sua própria honra mais alta preservada.” Todo mundo serve alguma coisa. Jesus disse: “todo aquele que comete pecado é escravo do pecado.” A escolha é entre “um feitor cruel” e “um Senhor bondoso e gentil, cujo jugo é suave”.</p> <p>Certa vez Deus disse ao sacerdote Eli: “honrarei os que me honram.” Os filhos de Eli não o honraram, e a história terminou em tragédia: eles foram mortos em batalha, e Eli caiu e morreu. Em contraste com eles, Tozer coloca pessoas como Abraão e Davi, que tentaram honrar a Deus com todos os seus defeitos. “Não a perfeição, mas a santa intenção fez a diferença.”</p> <p>Jesus perguntou uma vez: “Como vocês podem crer, se recebem glória uns dos outros, e não buscam a glória que vem do Deus único?” Tozer acha que querer a aprovação das pessoas pode tornar a fé impossível. E ele admite um medo: “é que eu convença a mente antes que Deus possa conquistar o coração”. Você pode concordar com tudo isso e mesmo assim não fazer. “Deus quer a nós por inteiro, e não vai descansar enquanto não nos tiver por inteiro.” Então ele ora, frase por frase, sobre cada parte da sua vida:</p> <blockquote>“Ó Deus, sê Tu exaltado sobre os meus bens. Nenhum dos tesouros da terra me parecerá precioso, se apenas Tu fores glorificado na minha vida. Sê Tu exaltado sobre as minhas amizades. Estou decidido a que Tu estejas acima de tudo, ainda que eu tenha de ficar abandonado e sozinho no meio da terra. Sê Tu exaltado acima dos meus confortos. Ainda que isso signifique perder confortos do corpo e carregar cruzes pesadas, cumprirei o voto que fiz hoje diante de Ti. Sê Tu exaltado sobre a minha reputação. Faz-me ambicioso por agradar-Te, mesmo que, como resultado, eu tenha de afundar na obscuridade e o meu nome seja esquecido como um sonho. Levanta-Te, ó Senhor, ao Teu devido lugar de honra, acima das minhas ambições, acima dos meus gostos e desgostos, acima da minha família, da minha saúde e até da minha própria vida. Que eu diminua para que Tu cresças; que eu afunde para que Tu Te eleves.”</blockquote> <p>É uma oração cara, e Tozer quer que falemos sério em “tudo o que dizemos”. “Sobre as minhas amizades” talvez seja a frase mais difícil para você. Ou “a minha reputação”, ou “as minhas ambições”. Tudo bem. Ore as frases que você consegue dizer com sinceridade hoje e conte a Deus com franqueza quais você ainda não consegue orar. A santa intenção, diz Tozer, é o que Deus olha.</p> <p><strong>Uma coisa para fazer esta semana:</strong> pegue uma frase da oração de Tozer por dia nesta semana: bens, amizades, confortos, reputação, ambições, família. Toda manhã, ore essa frase e pergunte como seria Deus estar em primeiro lugar nessa área hoje.</p>",
+  "study_questions": [
+   {
+    "question": "O que Tozer acha que está errado com as pessoas no nível mais profundo?",
+    "answer": "Estamos fora do lugar na nossa relação com Deus, uma “deslocação moral”. A salvação coloca de novo em ordem essa relação entre Criador e criatura."
+   },
+   {
+    "question": "Que teste Tozer propõe para saber quem realmente vem primeiro na nossa vida?",
+    "answer": "As nossas escolhas reais. Quando precisamos escolher entre Deus e dinheiro, aprovação, ambição, o eu ou o amor humano, as nossas escolhas mostram se Deus está realmente em primeiro lugar."
+   },
+   {
+    "question": "Por que Tozer tem medo de “convencer a mente antes que Deus possa conquistar o coração”?",
+    "answer": "Porque você pode concordar que Deus deve vir primeiro sem que a sua vontade de fato se renda. Ele queria a pessoa inteira, não só a concordância."
+   }
+  ],
+  "word_count": 727
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "pt"
+  ],
+  "order": 10,
+  "title": "Coisa bem pequena",
+  "body_html": "<blockquote>“Bem-aventurados os mansos, pois eles herdarão a terra.” — Mateus 5:5</blockquote> <p>Quer uma descrição da raça humana? Tozer diz: pegue as bem-aventuranças, a lista de Jesus sobre quem é feliz de verdade, e vire-as do avesso. “Em vez de pobreza de espírito, encontramos o orgulho mais grosseiro; em vez de pessoas que choram, encontramos caçadores de prazer; em vez de mansidão, arrogância.” Em vez de pacificadores, pessoas “briguentas e ressentidas”. E isso nos deixa infelizes. “Orgulho, arrogância, ressentimento, imaginações más, malícia, ganância: essas são as fontes de mais dor humana do que todas as doenças que já afligiram a carne mortal.”</p> <p>Jesus não estava dando palpite. “Ele não está oferecendo uma opinião; Jesus nunca emitiu opiniões. Ele nunca adivinhou; ele sabia, e ele sabe.”</p> <p>Mais adiante em Mateus, Jesus explicou o que significava “manso”: “Venham a mim, todos vocês que estão cansados e sobrecarregados, e eu lhes darei descanso. Tomem sobre vocês o meu jugo e aprendam de mim, pois sou manso e humilde de coração.” O fardo de que Jesus fala, diz Tozer, está dentro de nós. E o descanso não é mais uma coisa a conquistar: “Não é algo que fazemos; é o que vem até nós quando paramos de fazer.”</p> <p>O primeiro fardo é o orgulho. “Pense você mesmo se boa parte da sua tristeza não surgiu de alguém ter falado de você com desprezo.” Tozer descreve pessoas “ardendo a cada desfeita imaginada, rolando na cama sem dormir se outro é preferido a elas”.</p> <p>A pessoa mansa lida com isso com bom humor, falando consigo mesma assim: “Ah, então você foi deixado de lado? Colocaram outra pessoa na sua frente? Cochicharam que, no fim das contas, você não passa de coisa bem pequena? E agora você se sente ofendido porque o mundo está dizendo sobre você exatamente o que você mesmo vinha dizendo sobre si?” E então: “Vamos, humilhe-se e pare de se importar com o que os outros pensam.”</p> <p>Mansidão não é fraqueza. “O homem manso não é um ratinho humano atormentado pela sensação da própria inferioridade.” Ele pode ser “ousado como um leão e forte como Sansão”. Sabe que é fraco por conta própria, mas também sabe que “aos olhos de Deus ele tem mais importância do que os anjos”. Tozer lhe dá um lema: “Em si mesmo, nada; em Deus, tudo.” Por isso ele para de se defender. “Ele ficará feliz em deixar que Deus o defenda.”</p> <p>O segundo fardo é o fingimento. “O medo de ser descoberto rói o coração deles como ratos.” O homem rico tem medo de que as suas roupas ou o seu carro pareçam baratos perto dos de outra pessoa. A propaganda, diz ele, toca “continuamente nesse desejo de parecer o que não somos”. As crianças pequenas, ao contrário, “não comparam; elas desfrutam diretamente do que têm”. A comparação vem depois, e a inveja também.</p> <p>Jesus oferece descanso de tudo isso, “o alívio abençoado que vem quando aceitamos a nós mesmos como somos e paramos de fingir”. E não carregamos isso sozinhos. “Ele o chama de ‘meu jugo’, e ele anda numa ponta enquanto nós andamos na outra.” A oração de Tozer é curta e simples como a de uma criança:</p> <blockquote>“Senhor, faz-me como uma criança. Livra-me da vontade de competir com outro por lugar, prestígio ou posição. Quero ser simples e sem artifícios como uma criancinha. Livra-me da pose e do fingimento. Perdoa-me por pensar em mim mesmo. Ajuda-me a esquecer de mim e a encontrar a minha verdadeira paz em contemplar-Te. Para que Tu possas responder a esta oração, eu me humilho diante de Ti. Põe sobre mim o Teu jugo suave do esquecimento de si, para que por meio dele eu encontre descanso. Amém.”</blockquote> <p>Você provavelmente conhece bem esses fardos. Não ser escolhido. Ficar de fora do grupo de conversa. Ver os melhores momentos de todo mundo na sua tela e, em silêncio, se classificar em comparação com eles. Editar a sua aparência antes que alguém veja você. Isso é exaustivo, e você nunca foi feito para carregar esse peso. Mansidão não significa odiar a si mesmo; significa que você importa tanto para Deus que pode parar de precisar que todo mundo concorde.</p> <p><strong>Uma coisa para fazer esta semana:</strong> da próxima vez que você se sentir deixado de lado ou excluído, experimente o truque de Tozer: responda a si mesmo com um pouco de bom humor gentil e depois diga a Deus: <em>Você pode me defender. Vou largar isto aqui.</em> E, durante uma semana, não poste nem envie nada cujo objetivo principal seja fazer você parecer melhor do que é.</p>",
+  "study_questions": [
+   {
+    "question": "Com o que Tozer diz que a raça humana se parece?",
+    "answer": "Com as bem-aventuranças viradas do avesso: orgulho em vez de pobreza de espírito, arrogância em vez de mansidão, briga em vez de pacificação."
+   },
+   {
+    "question": "Mansidão é a mesma coisa que fraqueza ou baixa autoestima?",
+    "answer": "Não. A pessoa mansa pode ser “ousada como um leão”. Ela sabe que em si mesma não é nada, mas em Deus é tudo, então para de se defender e deixa que Deus a defenda."
+   },
+   {
+    "question": "O que é o “fardo do fingimento”?",
+    "answer": "O esforço constante para parecer melhor do que somos e o medo de sermos descobertos. Jesus oferece descanso desse fardo quando aceitamos a nós mesmos como somos e paramos de fingir."
+   }
+  ],
+  "word_count": 764
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "pt"
+  ],
+  "order": 11,
+  "title": "O mundo inteiro, um santuário",
+  "body_html": "<blockquote>“Portanto, quer vocês comam, quer bebam, ou façam qualquer outra coisa, façam tudo para a glória de Deus.” — 1 Coríntios 10:31</blockquote> <p>O último capítulo de Tozer enfrenta um problema escondido. Dividimos a vida em duas caixas. Uma caixa é “sagrada”: orar, ler a Bíblia, cantar, ir à igreja. A outra caixa é “secular”: “comer, dormir, trabalhar, cuidar das necessidades do corpo”. A segunda nós fazemos “de má vontade”, às vezes “pedindo desculpas a Deus pelo que consideramos um desperdício de tempo e de força”. O resultado? As pessoas “tentam andar na corda bamba entre dois reinos e não encontram paz em nenhum deles”.</p> <p>Tozer acha que essa divisão é falsa. Jesus disse: “eu sempre faço as coisas que lhe agradam.” Paulo disse aos cristãos que fizessem tudo para a glória de Deus, e mencionou de propósito o comer e o beber, as coisas mais comuns que existem. “Se esses atos humildes e animais podem ser feitos de modo a honrar a Deus, então fica difícil imaginar algum que não possa.” (O pecado, Tozer deixa claro, nunca pode honrar a Deus; ele está falando das coisas comuns e boas.)</p> <p>Então, para quem entregou a vida a Deus, “cada ato da sua vida é, ou pode ser, tão verdadeiramente sagrado quanto a oração, o batismo ou a Ceia do Senhor”. Tudo é elevado. A resposta, quando os velhos hábitos insistem, é oferecer cada parte do dia a Deus e crer que ele a aceita, com “mil orações em pensamento enquanto cuidamos da tarefa de viver”.</p> <p>O mesmo vale para os lugares. Deus um dia ensinou santidade a Israel por meio de dias santos e de uma tenda santa, mas Jesus disse que os verdadeiros adoradores adorariam “em espírito e em verdade”. Tozer então critica a Igreja Católica Romana, e também os seus próprios círculos fundamentalistas, por tratarem certos dias e lugares como mais santos do que outros, como a “Quaresma” e a “semana santa”. Ele diz que fala “com todo o amor”. Muitos cristãos sinceros, católicos e protestantes, guardam essas épocas com alegria, e você não precisa concordar com ele nesse ponto para ficar com a ideia principal: Deus pode ser encontrado em qualquer lugar.</p> <p>Nem tudo tem a mesma importância. “Paulo costurando tendas não era igual a Paulo escrevendo uma Epístola aos Romanos, mas as duas coisas foram aceitas por Deus.” E: “plantar o jardim pode ser um ato tão santo quanto ganhar uma alma.” O que faz a diferença? “Não é o que a pessoa faz que determina se o seu trabalho é sagrado ou secular; é por que ela faz. O motivo é tudo.” Para uma pessoa assim, “o próprio viver será sacramental, e o mundo inteiro, um santuário”.</p> <p>A oração final dele reúne o livro inteiro: confiança, entrega, não possuir nada, a Presença, a Voz, o descanso e cada ato como adoração:</p> <blockquote>“Senhor, quero confiar em Ti completamente; quero ser inteiramente Teu; quero exaltar-Te acima de tudo. Desejo não sentir que possuo coisa alguma fora de Ti. Quero estar constantemente consciente da Tua Presença que me cobre com a sua sombra e ouvir a Tua Voz que fala. Anseio viver em sinceridade de coração, em descanso. Quero viver tão plenamente no Espírito que todos os meus pensamentos sejam como incenso suave subindo até Ti, e cada ato da minha vida seja um ato de adoração.”</blockquote> <p>Uma palavra sincera sobre o próprio Tozer. Seus biógrafos não escondem que a fome que ele tinha de Deus o deixou distante da esposa e dos sete filhos. O seu próprio último capítulo aponta o caminho melhor: o tempo com a família não é uma distração de Deus, mas parte da adoração a ele. Tozer morreu em Toronto em 12 de maio de 1963 e foi sepultado em Akron, Ohio, sob uma lápide simples que o chama de Um Homem de Deus. É uma coisa boa de ser chamado. Seja um também na mesa do jantar.</p> <p>A sua terça-feira conta. Lição de casa, treino, lavar a louça, ouvir um amigo que está passando por dificuldades: feito para Deus, isso é tão santo quanto qualquer coisa que você faz num domingo. Deus está esperando por você no meio da sua vida comum.</p> <p><strong>Uma coisa para fazer esta semana:</strong> escolha a tarefa mais chata que você tem esta semana, como uma tarefa de casa, uma sessão de revisão para a prova ou uma viagem longa. Antes de começar, diga a Deus: <em>Isto é para você.</em> Depois faça bem feito. Em seguida, volte à frase que você escreveu no começo deste livro e veja se ela mudou.</p>",
+  "study_questions": [
+   {
+    "question": "O que é a divisão entre “sagrado” e “secular”?",
+    "answer": "Dividir a vida entre atividades santas, como oração e igreja, e atividades comuns, como comer, trabalhar e dormir, e sentir que só o primeiro tipo agrada a Deus."
+   },
+   {
+    "question": "Segundo Tozer, o que torna sagrado o trabalho comum?",
+    "answer": "O motivo. “Não é o que a pessoa faz... é por que ela faz.” O trabalho feito para Deus é adoração."
+   },
+   {
+    "question": "O que a última oração de Tozer reúne?",
+    "answer": "O livro inteiro: confiar em Deus, ser inteiramente dele, exaltá-lo acima de tudo, não possuir nada fora dele, conhecer a sua Presença, ouvir a sua Voz, viver sem fingir e fazer de cada ato uma adoração."
+   }
+  ],
+  "word_count": 762
+ }
+}
+]

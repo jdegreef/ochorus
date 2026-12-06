@@ -140,6 +140,11 @@
       "Queue job #8433. Prose ahead: every article and around-the-wicket-gate.ar already ship, but how-to-succeed-in-the-christian-life.ar (job #8488) does not yet, so seed_plans creates the ar row once that book lands."
     ]
   },
+  "family-devotions-talking-with-god": {
+    "title": "عبادات عائلية: نتحدث مع الله طوال اليوم",
+    "description": "اثنتا عشرة ليلة من عبادات عائلية في خمس دقائق مع الأخ لورنس، مساعد المطبخ الأخرق الذي تعلّم أن يتحدث مع الله بين القدور والأواني. اقرأوا بصوت عالٍ فصلًا قصيرًا كل ليلة من «ممارسة حضور الله (للأطفال)»: كيف وجّهته شجرة عارية في الشتاء إلى الله، وكيف عمل كل عمل حبًّا لله، وماذا كان يفعل حين يخطئ. ينتهي كل فصل بصلاة وثلاثة أسئلة للحديث معًا.",
+    "note": ["Single-book family-devotions plan backed by the ar edition of the-practice-of-the-presence-of-god-children (PQ batch 2026-12-06). AI-drafted; awaiting native review."]
+  },
   "family-devotions-heroes-who-trusted-god": {
     "title": "عبادات عائلية: أبطال وثقوا بالله",
     "description": "خمسة أسابيع من عبادات عائلية في خمس دقائق: قصص حقيقية لثلاثة أشخاص وثقوا بالله في كل شيء، تُقرأ بصوت عالٍ فصلًا قصيرًا كل ليلة — جورج مولر وأيتامه، وهدسون تايلور في طريقه إلى الصين، وأماندا سميث التي وُلدت في العبودية وصلّت من أجل زوج من الأحذية. ينتهي كل فصل بصلاة وثلاثة أسئلة للحديث معًا.",
