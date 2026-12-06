@@ -2858,6 +2858,15 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "085d5f173671da00a075c78033f1e7e5a20e9f8b137ac230a7cf16d69144147a",
         "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
+    # Learning to Pray with E. M. Bounds (Ochorus Original, 2026-12-06), Vol. 5
+    # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
+    # scripts/original_grounds/learning_to_pray_bounds.py.
+    "learning-to-pray-with-e-m-bounds": Original(
+        "daf3661a468f8b51226faecf60cbae3d843732e56de75cc22d1117e1acb14c07",
+        "A white frame house among tall pines in Washington, Georgia, an hour "
+        "before dawn, one upstairs window lit and the morning star low in the "
+        "east: Bounds at prayer from four in the morning. No likeness.",
+    ),
     # Learning to Pray with Susanna Wesley (Ochorus Original, 2026-12-03), Vol. 4
     # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
     # scripts/original_grounds/learning_to_pray_wesley.py.
