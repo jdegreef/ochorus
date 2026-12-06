@@ -1,0 +1,117 @@
+{
+ "kind": "sermon",
+ "slug": "prevailing-prayer",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "James 5:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Mark 11:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Romans 8:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Romans 8:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Ephesians 5:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "2 Samuel 12:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "2 Samuel 12:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Genesis 32:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Deuteronomy 9:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Exodus 32:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Luke 22:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Psalms 119:53",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Jeremiah 4:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Esther 4:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Revelation 12:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Psalms 119:136",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Isaiah 66:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "1 Peter 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Galatians 4:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Colossians 1:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Hebrews 2:13",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ezekiel 36:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}
