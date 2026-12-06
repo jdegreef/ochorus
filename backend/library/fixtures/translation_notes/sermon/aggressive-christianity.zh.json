@@ -1,0 +1,73 @@
+{
+ "kind": "sermon",
+ "slug": "aggressive-christianity",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Mark 16:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Psalm 119:136",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Revelation 11:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Romans 7:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "1 John 3:7-8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Acts 26:17-18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "2 Corinthians 5:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Acts 8:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Luke 14:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Acts 26:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Matthew 10:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Mark 15:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}
