@@ -72,6 +72,7 @@ export const GROUND_BARS: Record<string, number> = {
 	'knots-untied': 0.015,
 	'large-catechism': 0.040,
 	'learning-to-pray-with-andrew-murray': 0.110,
+	'learning-to-pray-with-e-m-bounds': 0.110,
 	'learning-to-pray-with-george-muller': 0.110,
 	'learning-to-pray-with-hudson-taylor': 0.110,
 	'learning-to-pray-with-susanna-wesley': 0.110,

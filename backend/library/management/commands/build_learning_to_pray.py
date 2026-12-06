@@ -1,7 +1,8 @@
 """Build a volume of the house series *Learning to Pray With* from its
 manuscript: Volume 1 is *Learning to Pray with George Müller*, Volume 2
 *Learning to Pray with Hudson Taylor*, Volume 3 *Learning to Pray with
-Andrew Murray*, Volume 4 *Learning to Pray with Susanna Wesley*.
+Andrew Murray*, Volume 4 *Learning to Pray with Susanna Wesley*, Volume 5
+*Learning to Pray with E. M. Bounds*.
 
 A series for adults in which each volume follows one great man or woman of
 prayer through their whole life and lets them speak in their own words. Volume 1
@@ -48,10 +49,19 @@ Wesley* (1886) and from John Wesley's *Journal* (both in the library); family
 traditions (the apron, the 1702 separation, the Maxfield story) are told as
 such, and Clarke's misprinted date for the February 1725 letter is corrected.
 
+Volume 5 follows the same shape in five parts (named in its Introduction) and
+quotes Bounds from his own books in the library (*Power Through Prayer*,
+*Purpose in Prayer*, *Prayer and Praying Men*, *The Possibilities*, *Reality*,
+*Essentials* and *Necessity of Prayer*); his life comes from Homer W. Hodge's
+introductions (1920, 1921) and Claude Chilton's foreword (1929). Details
+known only from later biographers (California, Franklin, his sons' deaths)
+are told as later accounts, and his Confederate service is named plainly.
+
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 1
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 2
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 3
     DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 4
+    DJANGO_DEBUG=true uv run python manage.py build_learning_to_pray 5
 """
 
 from __future__ import annotations
@@ -388,6 +398,86 @@ VOLUMES: dict[int, dict[str, object]] = {
                 {
                     "question": "Which Bible translation does it use?",
                     "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Susanna or her sons quote Scripture in their own words, their wording is kept.",
+                },
+            ],
+        },
+    },
+    5: {
+        "slug": "learning-to-pray-with-e-m-bounds",
+        "book": {
+            "publication_year": 2026,
+            "title": "Learning to Pray with E. M. Bounds",
+            "subtitle": "Twenty lessons from a life given to the business of praying",
+            # Keeps the name on one line of the cover, which would otherwise break
+            # it between "E." and "M. Bounds" (a cover_title must be shorter than
+            # the title, so the initials close up).
+            "cover_title": "Learning to Pray with E.M.\u00a0Bounds",
+            "cover_url": "/covers/art/learning-to-pray-with-e-m-bounds.jpg",
+            "cover_color": covers.ink_safe("#1f2a36"),  # a lamp in a window before dawn
+            "description": (
+                "Learn to pray by walking with E. M. Bounds, the Missouri lawyer, prisoner of "
+                "war, chaplain, pastor and editor who spent his last years rising at four in the "
+                "morning to pray. Twenty chapters follow his life from the frontier to a quiet "
+                "house in Washington, Georgia: a call to preach, a refused oath, a ruined town, "
+                "grief, obscurity, much time with God, and books that were published only after "
+                "he died. Each chapter ends with a practice, a prayer and questions."
+            ),
+            "about_html": (
+                "<p>In a small town in Georgia, an old man rose at four o'clock every morning to "
+                "pray, and then sat down to write about prayer. Few people outside his church knew "
+                "his name. E. M. Bounds had been a lawyer, a prisoner of war, an army chaplain, a "
+                "city pastor and the editor of a church paper, and he gave his last seventeen "
+                "years to what he called the business of praying. Only one of his books on "
+                "prayer was published while he lived; today they are read all over the world. "
+                "This book invites you to learn alongside him. It is Volume 5 of Learning to "
+                "Pray With, an Ochorus series in which each book walks with one great man or "
+                "woman of prayer.</p>"
+                "<p>Its twenty chapters move in five parts. A Frontier and a War follows his "
+                "boyhood in Missouri, his years as a young lawyer, his call to preach, the oath "
+                "he would not take and his service as a chaplain. Rebuilding on Our Knees follows "
+                "a small prayer meeting in a ruined town, his city pulpits, his first marriage "
+                "and its grief, a second family and the editor's desk. The Business of Praying "
+                "follows his move into obscurity and the habits he built there: early rising, "
+                "much time with God, praying the promises and never giving up. A Voice for a "
+                "Praying Church follows the three great burdens of his books: prayer for those "
+                "who lead, prayer joined to a holy life, and tears for the lost. Ready When He Is "
+                "Ready follows his last years, his death and the books that outlived him.</p>"
+                "<p>Every chapter opens with a scene from Bounds's life, draws out three lessons, "
+                "brings them into the reader's own life, and ends with a practice for the week, a "
+                "written prayer and five questions for reflection or discussion. Bounds speaks in "
+                "his own words from his books, and his life is told from the memories of Homer W. "
+                "Hodge and Claude Chilton, who knew him. A timeline and a list of sources are at "
+                "the back. Scripture is quoted from the Open Word Bible (OWB), Balanced edition, "
+                "which is dedicated to the public domain.</p>"
+            ),
+            "qa": [
+                {
+                    "question": "What is Learning to Pray with E. M. Bounds about?",
+                    "answer": "How E. M. Bounds learned to pray, and how we can learn from him. Twenty chapters follow his life from his birth in Missouri in 1835 to his death in Georgia in 1913 and draw lessons on surrender, prayer in trouble, praying for those who lead, the family altar, early rising, much time with God, pleading the promises, persistence, holy living, praying for the lost and finishing well.",
+                },
+                {
+                    "question": "What is the Learning to Pray With series?",
+                    "answer": "A series of books on prayer, each built around one great man or woman of prayer. Each book follows one life from beginning to end, lets the person speak in their own words, and turns what they learned into practices for today. This fifth volume walks with E. M. Bounds.",
+                },
+                {
+                    "question": "How is each chapter laid out?",
+                    "answer": "Each chapter opens with a scene from Bounds's life and its background, draws out three lessons under What Was Happening, brings them into the present in Then and Now, and ends with a practice for the week, a written prayer and five questions for reflection or discussion.",
+                },
+                {
+                    "question": "How should I read it?",
+                    "answer": "One chapter a week works best. Read the chapter early in the week, do the practice each day, and come back to the questions at the end of the week. Bounds's own books on prayer are free to read for anyone who wants to go further.",
+                },
+                {
+                    "question": "Can I read it with a small group?",
+                    "answer": "Yes. The five questions at the end of every chapter are written to start a conversation, and the weekly practices can be shared and reported on when the group meets.",
+                },
+                {
+                    "question": "Are the stories about E. M. Bounds true?",
+                    "answer": "Bounds speaks for himself from his books, and the story of his life comes from Homer W. Hodge and Claude Chilton, who knew him and wrote about him soon after his death. A few details, such as his journey to California and his wound at Franklin, come only from later biographers, and the book says so plainly when it tells them.",
+                },
+                {
+                    "question": "Which Bible translation does it use?",
+                    "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, a new translation from the Hebrew and Greek that is dedicated to the public domain. Where Bounds quotes Scripture in his own words, his wording is kept.",
                 },
             ],
         },

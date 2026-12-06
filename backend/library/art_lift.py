@@ -56,6 +56,7 @@ ART_LIFT: dict[str, float] = {
     "knots-untied": 1.05,
     "large-catechism": 1.45,
     "learning-to-pray-with-andrew-murray": 1.45,
+    "learning-to-pray-with-e-m-bounds": 1.45,
     "learning-to-pray-with-george-muller": 1.45,
     "learning-to-pray-with-hudson-taylor": 1.45,
     "learning-to-pray-with-susanna-wesley": 1.45,
