@@ -1,0 +1,376 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "brother-lawrence"
+  ],
+  "slug": "the-practice-of-the-presence-of-god-children",
+  "language": "lg",
+  "title": "Okwemanyiiza Okubeerawo kwa Katonda (Eri Abaana)",
+  "subtitle": "",
+  "description": "Olugero olw’amazima olwa Brother Lawrence, omuvubuka ow’ekiriiriri eyali omuweereza, n’afuuka omufumbi mu ffumbiro eryali lijjudde emirimu, n’ayiga okwogera ne Katonda olunaku lwonna, ne bwe yabanga wakati mu nsaka n’ebibya. Enkyusa eno ey’abaana eddamu okunyumya obulamu bwe n’okuyigiriza kwe okwangu mu ssuula ennyimpi ezikoleddwa okusomebwa mu ddoboozi: olunyiriri lwa Bayibuli, ekitundu kimu eky’olugero lwe, ekintu kimu kye kitegeeza gy’oli, n’essaala ennyimpi, wamu n’ebibuuzo eby’okwogerako awamu.",
+  "qa": [
+   {
+    "question": "Ekitabo Okwemanyiiza Okubeerawo kwa Katonda (Eri Abaana) kyogera ku ki?",
+    "answer": "Kye kitabo eky’abaana ekiggiddwa mu katabo akatono akaagalwa ennyo akakwata ku Brother Lawrence. Kinyumya engeri omuvubuka ow’ekiriiriri gye yatandika okwagala Katonda, n’akola okumala emyaka mingi mu ffumbiro lye yali tayagala, n’ayiga okwogera ne Katonda olunaku lwonna: ng’afumba, ng’atambula, ng’alwadde, era ne bwe yakaddiwa."
+   },
+   {
+    "question": "Brother Lawrence yali ani?",
+    "answer": "Yali Mufalansa eyabeerawo emyaka egisoba mu bikumi bisatu emabega. Yali muweereza w’omu nnyumba y’omukungu, era yeeyita ow’ekiriiriri. Katonda bwe yakyusa omutima gwe ng’alina emyaka kkumi na munaana, yayingira mu kibiina ky’ab’oluganda abamonaki n’abafumbiranga. Abantu bajjanga gy’ali era ne bamuwandiikira okuyiga engeri gye yasigalanga nga ali kumpi nnyo ne Katonda."
+   },
+   {
+    "question": "Buli ssuula etegekeddwa etya?",
+    "answer": "Buli ssuula nnyimpi era ekoleddwa okusomebwa mu ddoboozi. Etandika n’olunyiriri lwa Bayibuli, n’enyumya ekitundu kimu eky’olugero lwa Brother Lawrence oba eky’okuyigiriza kwe, n’eraga ekintu kimu ekyangu kye kitegeeza gy’oli, n’ekomekkereza n’essaala ennyimpi. Oluvannyuma waliwo ebibuuzo bisatu eby’okwogerako."
+   },
+   {
+    "question": "Ekitabo kino kya baani?",
+    "answer": "Kya baana ab’emyaka nga munaana okutuuka ku kkumi n’ebiri, okusomerwa omukulu mu ddoboozi, oba okusomebwa omwana omukulu ku lulwe. Ekitabo ekijjuvu, Okwemanyiiza Okubeerawo kwa Katonda, omuli emboozi ezaawandiikibwa n’ebbaluwa, nakyo kiriwo eri abasomi abakulu."
+   },
+   {
+    "question": "“Okwemanyiiza okubeerawo kwa Katonda” kitegeeza ki?",
+    "answer": "Kitegeeza okujjukiranga nti Katonda abeera naffe bulijjo, n’okwogera naye olunaku lwonna, so si mu biseera by’okusaba eby’enjawulo byokka. Brother Lawrence yakikolanga n’essaala ennyimpi era ennyangu mu mutima gwe ng’akola emirimu gye."
+   },
+   {
+    "question": "Kikwetaagisa okubeera mu nnyumba y’abamonaki okusobola okusaba nga Brother Lawrence?",
+    "answer": "Nedda. Brother Lawrence yennyini yagamba nti tekikwetaagisa kubeera mu kkanisa okusobola okubeera ne Katonda, era nti buli muntu asobola okwogera naye: ku ssomero, awaka, ng’alya emmere, oba wakati mu lunaku olujjudde emirimu."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_unreviewed",
+  "source_url": "",
+  "attribution": "© Ochorus. Lugero lwa Ochorus oluddamu okunyumya abasomi abato ekitabo kya Brother Lawrence, Okwemanyiiza Okubeerawo kwa Katonda, ekiri mu ddembe lya bantu bonna (public domain). Ennyumya ya ffe ffennyini, ya bwereere okusoma n’okugabana. Ebyawandiikibwa bijulizibwa okuva mu Open Luganda Contemporary Bible (OLCB) © Biblica, Inc., ekozesebwa wansi w’olukusa lwa Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0).",
+  "cover_url": "/covers/art/the-practice-of-the-presence-of-god-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 136,
+  "is_published": true,
+  "created_at": "2026-12-05T12:00:00Z",
+  "updated_at": "2026-12-05T12:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "lg"
+  ],
+  "order": 1,
+  "title": "Omuvubuka Eyamenyanga Ebintu",
+  "body_html": "<blockquote>“Abantu batunuulira bya kungulu naye Mukama atunuulira bya mu mutima.” — okuva mu 1 Samwiri 16</blockquote> <p>Edda ennyo, emyaka egisoba mu bikumi bisatu nga tonnazaalibwa, waaliwo omusajja gwe kati tuyita Brother Lawrence. Nga tewannabaawo muntu yenna amuyita “Ow’oluganda,” yali muvubuka muweereza.</p> <p>Yakolanga ng’omuweereza w’omu nnyumba y’omusajja omukulu, omuwanika erinnya lye Monsieur Fieubert. Omulimu gw’omuweereza ng’oyo kwali kuweereza mukama we, okusitula ebintu, okuleeta ebintu, n’okukuuma buli kintu nga kirongoofu era nga kitegekeddwa bulungi.</p> <p>Naye waaliwo obuzibu. Lawrence yali munene, era yali wa kiriiriri. Ye yennyini yakyogera. Yeeyita “omusajja omunene ow’ekiriiriri eyamenyanga buli kintu.” Kuba akafaananyi ng’agezaako okusitula ssaniya eriko ebikopo ebirungi, n’akoona ku luggi. Pa! Kuba akafaananyi ng’agolola omukono okukwata essowaani, n’asuula ensuwa y’amazzi. Bwa!</p> <p>Abantu abasinga obungi tebandiraguze nti omuvubuka ono ow’ekiriiriri lumu yandijjukiddwa mu nsi yonna. Tebandiraguze nti abantu bandibadde bakyasoma ebimukwatako oluvannyuma lw’emyaka bikumi na bikumi. Naye Katonda teyali atunuulira mikono gye egy’ekiriiriri. Katonda yali atunuulira mutima gwe.</p> <p>Era waaliwo ekintu ekyali kigenda okutuuka ku mutima ogwo.</p> <p>Wali owulidde ng’oli wa kiriiriri, oba nga tolina ky’omanyi bulungi? Oboolyawo oyiwa eky’okunywa kyo, oba osuula omupiira, oba okola okubala n’onoonya. Ekyo tekiremesa Katonda kukwagala oba kukukozesa. Atunuulira mutima gwo.</p> <p><em>Katonda omwagalwa, weebale olw’okuba tonjagala lwa kuba mugezi oba mwegendereza, wabula lwa kuba ndi wuwo. Nkwegayiridde, kuuma omutima gwange. Amiina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Lawrence yakolanga mulimu ki bwe yali omuvubuka?",
+    "answer": "Yali muweereza w’omu nnyumba y’omusajja omukulu ayitibwa Monsieur Fieubert, omuwanika."
+   },
+   {
+    "question": "Lawrence yayogera ki ku ye yennyini?",
+    "answer": "Yagamba nti yali “omusajja omunene ow’ekiriiriri eyamenyanga buli kintu”, kwe kugamba nti yali wa kiriiriri nnyo."
+   },
+   {
+    "question": "Wali owulidde ng’oli wa kiriiriri oba nga tomala? Katonda atunuulira ki?",
+    "answer": "Essuula eno etuyigiriza nti: Katonda tatunuulira bukugu bwaffe obw’okungulu. Atunuulira omutima, era asobola okukozesa buli muntu."
+   }
+  ],
+  "word_count": 209
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "lg"
+  ],
+  "order": 2,
+  "title": "Omuti mu Biseera by’Obutiti",
+  "body_html": "<blockquote>“Okuviira ddala ku kutondebwa kw’ensi, ebintu bye ebitalabika, bwe buyinza bwe obutaggwaawo n’obwa Katonda bwe, bitegeerwa ne birabikira ddala mu by’obutonde bwe.” — okuva mu Abaruumi 1</blockquote> <p>Lawrence bwe yali ng’alina emyaka kkumi na munaana, kyali kiseera kya butiti. Buli kintu kyali kinnyogovu era nga kya kikuusikuusi.</p> <p>Lumu n’ayimirira n’atunuulira omuti. Gwali gukaze ebikoola byagwo byonna. Amatabi gaagwo gaali makalu era nga ga kitaka, ng’engalo ez’amagumba ezigoloddwa eri eggulu. Gwalabika ng’ogufudde.</p> <p>Naye Lawrence yalina ky’amanyi ku miti. Yali amanyi nti mu kaseera katono, ekiseera ky’ettoggo bwe kirituuka, ebikoola ebibisi ebipya biriddamu okumera ku matabi ago amakalu. Oluvannyuma waliba ebimuli. Era ebimuli bwe biriggwaako, waliba ebibala.</p> <p>Bwe yali ayimiridde awo ng’alowooza, endowooza ennene n’ejjula mu mutwe gwe. Ani azzaawo ebikoola? Ani aleeta ebimuli n’ebibala, buli mwaka? Katonda ye abireeta! Amangu ago Lawrence n’alaba Katonda bw’ali ow’amaanyi, n’engeri gy’alabiriramu n’obwegendereza buli kintu kye yatonda.</p> <p>Omuti ogwo gumu omukalu gwakyusa obulamu bwe bwonna. Yagamba nti endowooza eyo teyamuvangako. Yamuleetera okwagala Katonda ennyo, ne kiba nti, ng’emyaka egisoba mu ana giyiseewo, yali akyalemeddwa okumanya oba okwagala kwe kwali kweyongedde, kubanga kwali kunene nnyo okuva ku lubereberye.</p> <p>Katonda ye yatonda buli kintu ekikwetoolodde: emiti, ebinyonyi, enkuba n’emmunyeenye. Omulundi oguddako bw’onootunuulira omuti, jjukira Lawrence. Katonda oyo azzaawo ebikoola y’oyo akulabirira.</p> <p><em>Katonda omwagalwa, weebale olw’emiti n’ebintu byonna bye watonda. Nnyamba okulaba bw’oli omukulu era ow’ekisa. Amiina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Lawrence yalaba ki bwe yali ng’alina emyaka kkumi na munaana?",
+    "answer": "Mu kiseera eky’obutiti yalaba omuti ogutaaliko bikoola, n’alowooza ku ngeri ebikoola byagwo, ebimuli n’ebibala gye byandizzeeyo."
+   },
+   {
+    "question": "Omuti omukalu gwamuyigiriza ki ku Katonda?",
+    "answer": "Gwamulaga amaanyi amangi aga Katonda n’obwesigwa bw’alabiriramu buli kintu kye yatonda. Gwamuleetera okwagala Katonda obulamu bwe bwonna."
+   },
+   {
+    "question": "Kiki ky’oyinza okutunuulira wabweru wiiki eno ekikujjukiza Katonda?",
+    "answer": "Essuula eno etuyigiriza nti: buli kintu Katonda kye yatonda kiyinza okutujjukiza bw’ali ow’amaanyi era afaayo, nga omuti ogumu omukalu bwe gwakola eri Lawrence."
+   }
+  ],
+  "word_count": 219
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "lg"
+  ],
+  "order": 3,
+  "title": "Ekyewuunyo eky’Essanyu",
+  "body_html": "<blockquote>“W’oli we wanaabanga essanyu erijjuvu.” — okuva mu Zabbuli 16</blockquote> <p>Bwe yamala okulaba omuti, Lawrence n’ayagala okuwaayo obulamu bwe bwonna eri Katonda. N’asaba okuyingira mu nnyumba y’abamonaki. Ennyumba y’abamonaki yali nnyumba nnene abasajja mwe baabeeranga awamu okusaba n’okukola. Abasajja abaabeerangamu baayitibwanga “Ab’oluganda,” era bw’atyo bwe yafuuka Brother Lawrence.</p> <p>Naye Lawrence yalina ensonga ey’ekyewuunyo ey’okugendayo. Yalowooza nti mu nnyumba y’abamonaki yandifunye obuzibu olw’ekiriiriri kye. Yasuubira okunenyezebwa olwa buli nsobi gye yandikoze. Yali mwetegefu okulekawo ebintu byonna ebirungi eby’obulamu ku lwa Katonda, ne bwe kyandimuleetedde okunakuwala.</p> <p>Awo Katonda n’amwewuunyisa.</p> <p>Brother Lawrence yagamba nti Katonda “yamumalamu essuubi,” naye mu ngeri esinga obulungi! Mu kifo ky’okunakuwala, eyo teyasangayo kirala wabula essanyu. Yali yeetegekedde obulamu obuzibu era obw’ennaku. Mu kifo ky’ekyo, Katonda n’amujjuza essanyu.</p> <p>Brother Lawrence yayiga nti okugoberera Katonda tekitegeeza kubeera mu nnaku. Okubeera kumpi ne Katonda kye kifo ekisinga essanyu.</p> <p>Abantu abamu balowooza nti okwagala Katonda kitegeeza okulekayo ebisanyusa byonna. Naye Katonda si kabaka anyiigira buli kimu. Wa kisa, era gye tukoma okumusemberera, gy’akoma okutuwa essanyu.</p> <p><em>Katonda omwagalwa, weebale olw’okuba okubeera kumpi naawe kye kifo ekisinga obulungi n’essanyu. Nzijuza essanyu lyo. Amiina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Lwaki Brother Lawrence yalowooza nti yandibadde munakuwavu mu nnyumba y’abamonaki?",
+    "answer": "Yalowooza nti bandimubonereza olw’ekiriiriri kye n’ensobi ze, era nti yandibadde alekawo ebisanyusa byonna eby’obulamu."
+   },
+   {
+    "question": "Katonda yamwewuunyisa atya?",
+    "answer": "Mu kifo ky’okunakuwala, Brother Lawrence teyasangayo kirala wabula essanyu. Yasaaga nti Katonda “yamumalamu essuubi.”"
+   },
+   {
+    "question": "Olowooza okugoberera Katonda kuleetera abantu essanyu oba ennaku? Lwaki?",
+    "answer": "Essuula eno etuyigiriza nti: Katonda wa kisa, si wa ttima. Okumusemberera kuleeta essanyu ery’amazima, nga Brother Lawrence bwe yakizuula."
+   }
+  ],
+  "word_count": 179
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "lg"
+  ],
+  "order": 4,
+  "title": "Ebitabo Ebingi Ennyo",
+  "body_html": "<blockquote>“Yagalanga Mukama Katonda wo n’omutima gwo gwonna, n’obulamu bwo bwonna, n’amagezi go gonna.” — okuva mu Matayo 22</blockquote> <p>Brother Lawrence yayagala okumanya engeri y’okubeera kumpi ne Katonda. Kyeyava asoma ebitabo bingi ebikwata ku nsonga eyo. Naye buli kitabo kyayogeranga kirala. Kola kino! Nedda, kola kiri! Saba bw’oti! Nedda, saba mu ngeri endala! Mu kifo ky’okumuyamba, endowooza ezo zonna ez’enjawulo zaamutabula butabuzi.</p> <p>Bw’atyo n’asalawo okukikola mu ngeri ennyangu. Yeewaayo yenna eri Katonda, n’asaba Katonda amuggyeko ekibi kye. Awo n’atandika okubeera ng’alinga awali abantu babiri bokka mu nsi yonna: Katonda naye.</p> <p>Yagezaako okulowooza ku Katonda nga bw’asobola, olunaku lwonna. Ennaku ezimu yalowoozanga ku Katonda ng’omulamuzi, n’anakuwala olw’ebibi bye yali akoze. Ennaku endala yalowoozanga ku Katonda nga Kitaawe omwagazi, abeera mu mutima gwe ddala.</p> <p>Tekyali kyangu. Endowooza ze zaawugukanga buli kiseera. Era okumala emyaka mingi yeeraliikiriranga nti teyali ayagala Katonda nga bwe kyamugwanira, era ng’ajjukira buli kiseera ebibi bye yali akoze. Emirundi mingi yagwanga, n’ayimuka nate. Naye n’agenda mu maaso ng’eesiga Katonda.</p> <p>Awo lumu, amangu ago, emirembe emingi egy’akasirise ne gijjula mu mutima gwe, era ne gisigalawo. Okuva olwo yatambula ne Katonda mu ngeri ennyangu, n’obwesige n’okwagala.</p> <p>Okwagala Katonda tekwetaaga kuba kuzibu. Tekikwetaagisa kumanya mateeka mangi ag’amagezi. Osobola okutandika leero, ng’ojjukira bujjukizi nti Katonda ali naawe, era ng’omugamba nti omwagala.</p> <p><em>Katonda omwagalwa, njagala okukwagala n’omutima gwange gwonna. Nnyamba okujjukira nti oli nange, leero ne buli lunaku. Amiina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Lwaki ebitabo byonna byatabula Brother Lawrence?",
+    "answer": "Buli kitabo kyawa engeri yaakyo ey’okusemberera Katonda, era endowooza ezo zonna ez’enjawulo zaamutabula mu kifo ky’okumuyamba."
+   },
+   {
+    "question": "Kiki ekyangu kye yasalawo okukola mu kifo ky’ekyo?",
+    "answer": "Yeewaayo yenna eri Katonda, n’abeera ng’alinga awali Katonda naye bokka mu nsi, ng’alowooza ku Katonda emirundi mingi nga bw’asobola."
+   },
+   {
+    "question": "Ddi leero lw’oyinza okujjukira nti Katonda ali naawe?",
+    "answer": "Essuula eno etuyigiriza nti: okwagala Katonda tekwetaaga kuba kuzibu. Tusobola okujjukira bujjukizi nti ali naffe, ne tumugamba nti tumwagala."
+   }
+  ],
+  "word_count": 224
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "lg"
+  ],
+  "order": 5,
+  "title": "Effumbiro Lye Yali Tayagala",
+  "body_html": "<blockquote>“Buli kye mukola mukikole ng’abakolera Mukama waffe.” — okuva mu Abakkolosaayi 3</blockquote> <p>Mu nnyumba y’abamonaki, buli muntu yalina omulimu gwe. Era omanyi omulimu gwe baawa Brother Lawrence ow’ekiriiriri? Baamufuula omufumbi!</p> <p>Brother Lawrence teyayagalanga mulimu gwa mu ffumbiro. Yagamba nti gwali gukontana ne buli kintu kye yali ayagala mu butonde bwe. Kuba akafaananyi ku ffumbiro eddene: omuliro ogwaka ennyo, ensaka ez’ekyuma enzito, omukka buli wamu, n’Ab’oluganda bangi abalumwa enjala nga balindirira eky’eggulo.</p> <p>Naye Brother Lawrence yazuula ekyama. Nga tannatandika mulimu, yasookanga kulowooza ku bigwanidde okukolebwa, n’ekiseera kyabyo, n’engeri y’okubikola. Awo n’ayogera ne Katonda. Yagambanga ebigambo nga bino: “Katonda wange, oli wano nange. Kaakano nnina okulowooza ku mirimu gino gyonna. Nkwegayiridde, nnyamba okusigala kumpi naawe nga ngikola. Nnyamba, era otwale omulimu gwange gwonna ng’ekirabo gy’oli.”</p> <p>Awo, bwe yabanga afumba, n’agenda mu maaso ng’ayogera ne Katonda mpola mu mutima gwe. Yasabanga Katonda amuyambe okukola omulimu gwe obulungi, era byonna yabikolanga olw’okwagala Katonda.</p> <p>Era kino kye kyewuunyo. Omulimu gw’omu ffumbiro gwe yali tayagala ne gufuuka mwangu! Yagukola okumala emyaka kkumi na etaano, era n’akizuula nti okugukolera Katonda kye kyakyusa buli kimu.</p> <p>Waliwo omulimu gw’otoyagala, nga okulongoosa ekisenge kyo, okukola omulimu gw’essomero ogw’awaka oba okwoza ebintu? Gezaako okugukolera Katonda. Musabe akuyambe, era ogukole ng’ekirabo eky’okwagala gy’ali.</p> <p><em>Katonda omwagalwa, bwe mbanga n’omulimu gwe saagala, nnyamba okugukola ku lulwo, n’okujjukira nti oli wano ku lusegere lwange. Amiina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Lwaki kyali kya kwewuunya nti Brother Lawrence yafuuka omufumbi?",
+    "answer": "Yali tayagala n’akatono mulimu gwa mu ffumbiro. Gwali gukontana n’ebyo bye yali ayagala mu butonde bwe."
+   },
+   {
+    "question": "Ekyama kye eky’okukola omulimu ogwo kyali ki?",
+    "answer": "Yasabanga Katonda amuyambe, era buli kimu n’akikola olw’okwagala Katonda, ng’ayogera ne Katonda ng’akola. Awo omulimu ne gufuuka mwangu."
+   },
+   {
+    "question": "Mulimu ki gw’olaba nga muzibu okukola? Wandiyinzizza otya okugukolera Katonda?",
+    "answer": "Essuula eno etuyigiriza nti: buli mulimu, ne gwe tutayagala, guyinza okufuuka ekirabo eky’okwagala eri Katonda bwe tumusaba atuyambe ne tugukola ku lulwe."
+   }
+  ],
+  "word_count": 220
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "lg"
+  ],
+  "order": 6,
+  "title": "Akasubi ku Ttaka",
+  "body_html": "<blockquote>“Buli kye mukola, oba kulya oba kunywa, mukikole nga mugenderera kugulumiza Katonda.” — okuva mu 1 Abakkolinso 10</blockquote> <p>Abantu abamu balowooza nti ebintu ebinene era ebikulu byokka bye bikulu eri Katonda, ng’okubuulira ebibiina by’abantu oba okuzimba amakanisa amanene. Brother Lawrence teyalowooza bw’atyo.</p> <p>Yagamba nti yasanyukanga bwe yasobolanga okulonda akasubi akamu ku ttaka olw’okwagala Katonda. Akasubi kamu kokka akatono! Kabeera nga si kintu n’akatono. Naye bwe yakikolanga lwa kuba ayagala Katonda, kyabanga kirabo eri Katonda.</p> <p>Brother Lawrence yagamba nti Katonda tatunuulira bunene bwa mulimu. Atunuulira okwagala okugukoleddwamu. Omulimu omutono ennyo ogukoleddwa n’okwagala gwa muwendo nnyo eri Katonda.</p> <p>Kyeyava agamba abantu baleme kukoowa kukola bintu bitono olw’okwagala Katonda. Yagamba nti okweyongera okufaanana Katonda tekitegeeza kukola mirimu mirala. Kitegeeza okukola emirimu gye gimu egya buli lunaku gye tusanga tukola, naye nga tugikolera Katonda mu kifo ky’okugikolera ffekka.</p> <p>Ekyo kyategeeza nti okusamba mu nsaka kwali kuyinza okukolerwa Katonda. Okwera wansi kwali kuyinza okukolerwa Katonda. Ne okulonda akasubi kwali kuyinza okukolerwa Katonda.</p> <p>Tekikwetaagisa kulinda okutuusa lw’onookula okukolera Katonda ekintu. Osobola okukikola leero: bw’owola munno ku kyokuzannyisa kyo, bw’oyamba okuteekateeka emmeeza, oba bw’olonda ekintu omuntu ky’asudde, kikole ku lulwe.</p> <p><em>Katonda omwagalwa, nnyamba okukola ebintu ebitono leero kubanga nkwagala. Weebale olw’okuba n’ebintu ebitono bikulu gy’oli. Amiina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Kintu ki ekitono ennyo Brother Lawrence kye yasanyukanga okukolera Katonda?",
+    "answer": "Yasanyukanga okulonda akasubi akamu ku ttaka olw’okwagala Katonda."
+   },
+   {
+    "question": "Okusinziira ku Brother Lawrence, Katonda atunuulira ki?",
+    "answer": "Tatunuulira bunene bwa mulimu, wabula okwagala okugukoleddwamu."
+   },
+   {
+    "question": "Kintu ki ekimu ekitono ky’oyinza okukolera Katonda leero?",
+    "answer": "Essuula eno etuyigiriza nti: ebintu ebitono ebya buli lunaku ebikoleddwa olw’okwagala Katonda bya muwendo gy’ali. Tetwetaaga kulinda kukola kintu kinene."
+   }
+  ],
+  "word_count": 199
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "lg"
+  ],
+  "order": 7,
+  "title": "Ensaka, Ebibya n’Okusaba",
+  "body_html": "<blockquote>“Musanyukenga ennaku zonna. Musabenga obutayosa. Mwebazenga olwa buli kintu kyonna.” — okuva mu 1 Abasessaloniika 5</blockquote> <p>Osobola okukuba akafaananyi ku ffumbiro ly’ennyumba y’abamonaki mu kiseera ky’eky’eggulo? Ensaka nga zibugujja. Ebibya nga bikubagana. Ebijiiko nga bikonkona. Abantu bangi nga badduka eno n’eri, era abamu ku bo nga bakoowoola okusaba ebintu eby’enjawulo omulundi gumu.</p> <p>Abantu abasinga bandisoberwa mu ffumbiro ng’eryo. Naye abantu baalaba ekintu ku Brother Lawrence. Ne mu biseera ebisinga okuba eby’emirimu emingi n’oluyoogaano, yasigalanga mukkakkamu. Teyapapanga, era teyabanga mugayaavu. Buli kintu yakikolanga mu kiseera kyakyo, mu mirembe era mpola mpola.</p> <p>Yakisobola atya? Yali asaba buli kiseera, si na bigambo bya maloboozi waggulu, wabula mu mutima gwe. Yagamba nti ekiseera kye yabanga akola tekyali kya njawulo ku kiseera kye yabanga asaba.</p> <p>Mu bigambo bye ye, nga byogeddwa mu ngeri ennyangu: “Mu luyoogaano n’okukubagana kw’ebintu mu ffumbiro lyange, ng’abantu abawerako bankoowoola okusaba ebintu eby’enjawulo omulundi gumu, mbeera ne Katonda mu mirembe nga gye nnandibadde nagyo nga nfukamidde mu kusaba.”</p> <p>Eri Brother Lawrence, okusaba tekwali kwa biseera bya njawulo byokka. Yasobolanga okubeera kumpi ne Katonda buli wamu, ne bwe yabanga ng’emikono gye giri mu mazzi g’okwoza ebintu.</p> <p>Osobola okwogera ne Katonda ku ssomero, mu mmotoka, mu kisaawe ky’okuzannyiramu oba ng’oyoza amannyo go. Tekikwetaagisa kulinda kifo kya kasirise. Ali naawe ne mu biseera eby’emirimu emingi n’oluyoogaano.</p> <p><em>Katonda omwagalwa, weebale olw’okuba nsobola okwogera naawe buli wamu. Nnyamba okusigala kumpi naawe ng’emirimu mingi era nga waliwo oluyoogaano. Amiina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Effumbiro lyabanga litya mu biseera eby’emirimu emingi?",
+    "answer": "Lyabangamu oluyoogaano, ng’ensaka n’ebibya bikubagana, era ng’abantu abawerako bakoowoola okusaba ebintu eby’enjawulo omulundi gumu."
+   },
+   {
+    "question": "Brother Lawrence yasigalanga atya nga mukkakkamu?",
+    "answer": "Yagendanga mu maaso ng’asaba mu mutima gwe ng’akola. Yagamba nti ekiseera kye yakolerangamu tekyali kya njawulo ku kiseera kye yasaberangamu."
+   },
+   {
+    "question": "Kitundu ki eky’olunaku lwo ekisinga okubaamu emirimu emingi n’oluyoogaano? Wandisobodde okwogera ne Katonda mu kiseera ekyo?",
+    "answer": "Essuula eno etuyigiriza nti: okusaba si kwa biseera bya kasirise eby’enjawulo byokka. Tusobola okusigala kumpi ne Katonda wakati mu nnaku ezijjudde emirimu n’oluyoogaano."
+   }
+  ],
+  "word_count": 232
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "lg"
+  ],
+  "order": 8,
+  "title": "Okwogera ne Katonda ng’Omukwano",
+  "body_html": "<blockquote>“Musemberere Katonda, ne Katonda anaabasembereranga.” — okuva mu Yakobo 4</blockquote> <p>Brother Lawrence yawandiikiranga mikwano gye ebbaluwa, era mu zo emirundi mingi yabagambanga engeri y’okwogera ne Katonda. Yagamba nti kyangu nnyo okusinga abantu bwe balowooza.</p> <p>“Tekikwetaagisa kuleekaana,” bwe yawandiika. “Katonda ali kumpi naffe okusinga bwe tulowooza.” Era tekikwetaagisa kubeera mu kkanisa okwogera naye. Yagamba nti osobola okufuula omutima gwo akasenge akatono ak’okusabiramu, n’oyingira omwo mpola okwogera ne Katonda essaawa yonna.</p> <p>Essaala ze emirundi mingi zaabanga nnyimpi nnyo. Oluusi yagambanga bugambi nti, “Katonda wange, nzuuno, ndi wuwo ddala. Mukama wange, fuula omutima gwange ng’ogwo.” Oluusi yalowoozanga bulowooza ku Katonda n’okwagala, awatali bigambo n’akatono. Yagamba omukwano gwe omu okuyimusanga omutima gwe eri Katonda ne bw’abanga alya emmere, oba bw’abanga n’abantu abalala. Yagamba nti n’okulowooza okutono ennyo ku Katonda kumusanyusa.</p> <p>Era yawa mikwano gye ekifaananyi eky’okujjukira. Singa mukwano gwo azze okukukyalira, tewandimuvuddeko n’omuleka ng’atudde yekka. Ekyo kyandibadde kya bujoozi! Bwe kityo, Katonda abeera naffe bulijjo. Kale tomulekanga yekka. Mulowoozengako emirundi mingi.</p> <p>Ekyo kyokka kye kitegeeza okwemanyiiza okubeerawo kwa Katonda: okujjukira nti ali wano, n’okwogera naye.</p> <p>Osobola okwogera ne Katonda nga bw’oyogera ne mukwano gwo. Mugambe nti weebale. Mugambe nti weeraliikirira. Musabe akuyambe. Essaala yo eyinza okuba ennyimpi nga sentensi emu, era ayagala nnyo okugiwulira.</p> <p><em>Katonda omwagalwa, weebale olw’okuba bulijjo oli nange. Nnyamba obutakulekanga wekka, wabula okwogera naawe olunaku lwonna. Amiina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Brother Lawrence yagamba nti oyinza kugenda wa okwogera ne Katonda?",
+    "answer": "Buli wamu. Yagamba nti osobola okufuula omutima gwo akasenge akatono ak’okusabiramu n’oyogerera omwo ne Katonda, era nti tekikwetaagisa kuleekaana, kubanga Katonda ali kumpi nnyo."
+   },
+   {
+    "question": "Kifaananyi ki kye yakozesa ku mukwano azze okukyala?",
+    "answer": "Kyandibadde kya bujoozi okuleka mukwano gwo azze okukukyalira ng’atudde yekka, bwe kityo naffe tetusaanidde kuleka Katonda yekka. Tusaanidde okumulowoozaako emirundi mingi."
+   },
+   {
+    "question": "Ssaala ki ennyimpi gy’oyinza okugamba Katonda leero?",
+    "answer": "Essuula eno etuyigiriza nti: okwogera ne Katonda kuyinza okuba okwangu era okumpi, ng’okwogera ne mukwano gwaffe abeera naffe bulijjo."
+   }
+  ],
+  "word_count": 216
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "lg"
+  ],
+  "order": 9,
+  "title": "Eryato Erijjudde Amadebe",
+  "body_html": "<blockquote>“Mumutwalirenga byonna bye mweraliikirira kubanga abalumirwa era afaayo ku buli ekibatuukako.” — okuva mu 1 Peetero 5</blockquote> <p>Lumu abakulembeze b’ennyumba y’abamonaki baawa Brother Lawrence omulimu gwe yali tayagala n’akatono. Baamutuma olugendo oluwanvu mu kitundu ekiyitibwa Burgundy, okugula omwenge Ab’oluganda gwe bandyetaaze.</p> <p>Brother Lawrence yali alowooza nti tamanyi kugula na kutunda. Era waaliwo obuzibu obulala. Okugulu kwe kwali kulemadde, ne kiba nti kyamuzibuwaliranga okutambula. Mu lyato yali kumpi tasobola kutambula n’akatono. Engeri yokka gye yasobolanga okuva wano okudda wali yali kweyiringisiza waggulu ku madebe g’omwenge!</p> <p>Osobola okukuba akafaananyi? Omusajja omunene ow’okugulu okulwadde, ng’ayiringita okuva ku ddebe okudda ku ddebe, bu, bu, bu.</p> <p>Naye Brother Lawrence teyeeraliikirira. Yagamba Katonda nti omulimu gwe yali akola gwali gwa Katonda. Yeesiga Katonda okugulabirira. Era oluvannyuma n’akizuula nti omulimu gwonna gwali gugenze bulungi nnyo.</p> <p>Omwaka ogwali gusooka, baali bamutumye ku lugendo olw’engeri y’emu mu kifo ekirala, ekiyitibwa Auvergne. Yali tasobola na kunnyonnyola bwe gwatambula, naye ne mu kiseera ekyo gwaggwa bulungi.</p> <p>Oluusi tuba n’okukola ebintu ebiwulikika nga bizibu nnyo, ng’ekigezo, essomero eppya oba ekintu ekitiisa. Osobola okukola Brother Lawrence kye yakola: buulira Katonda ku nsonga eyo, era omwesige okukuyamba.</p> <p><em>Katonda omwagalwa, bwe mbanga n’okukola ekintu ekizibu, nnyamba okukutwalira byonna bye nneeraliikirira, n’okukwesiga okundabirira. Amiina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Lwaki olugendo lwe Burgundy lwali luzibu eri Brother Lawrence?",
+    "answer": "Teyali mukugu mu by’obusuubuzi, era yali mulema, ne kiba nti mu lyato yasobolanga kutambula nga yeeyiringisiza bweyiringisiza ku madebe g’omwenge."
+   },
+   {
+    "question": "Yakola ki mu kifo ky’okweraliikirira?",
+    "answer": "Yagamba Katonda nti omulimu gwe yali akola gwali gwa Katonda, n’amwesiga, era omulimu ne gugenda bulungi nnyo."
+   },
+   {
+    "question": "Kintu ki ekizibu ky’olina okukola mangu ddala? Wandisobodde otya okukiwa Katonda?",
+    "answer": "Essuula eno etuyigiriza nti: omulimu bwe guwulikika nga munene nnyo gye tuli, tusobola okutwalira Katonda byonna bye tweraliikirira ne tumwesiga okutuyamba."
+   }
+  ],
+  "word_count": 198
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "lg"
+  ],
+  "order": 10,
+  "title": "Bwe Yakolanga Ensobi",
+  "body_html": "<blockquote>“Bwe twatula ebibi byaffe, ye mwesigwa era mutuukirivu okutusonyiwa.” — okuva mu 1 Yokaana 1</blockquote> <p>Brother Lawrence yayagala nnyo Katonda. Naye teyali mutuukirivu atasobya. Yali akyakola ensobi. Oluusi yamalanga ekiseera kiwanvu ng’eerabidde Katonda. Oluusi yakolanga ebintu bye yali amanyi nti bibi.</p> <p>Kale yakolanga ki bwe yasobyanga? Teyeekaawanga. Teyaggwangamu maanyi. Era teyeekwasanga nsonga.</p> <p>Yabuuliranga bubuulizi Katonda. Yagambanga ebigambo nga bino: “Mukama wange, bwe ntyo bwe ndi. Bw’ondeka nzekka, bulijjo nja kukola bwe ntyo. Ggwe olina okunkuuma nneme kugwa, n’otereeza bye nsobezza.” Awo n’alekera awo okukyeraliikirira, n’addayo okwagala Katonda, nga bwe yakolanga edda.</p> <p>Brother Lawrence yali amanyi nti ebibi byaffe bisonyiyibwa ku lwa Yesu, eyatufiirira, so si lwa kuba ffe tuli balungi ekimala. Kyeyava yeesiga Yesu, era teyatambulanga n’ensobi ze ng’ensawo enzito.</p> <p>Era bwe yakolanga ekintu obulungi, yeebazanga Katonda, kubanga yali amanyi nti amaanyi gaava eri Katonda. Yagamba nti mu kuyimuka nate oluvannyuma lwa buli kugwa, mpola mpola, yayiga okulowooza ku Katonda buli kiseera.</p> <p>Buli muntu akola ensobi, n’abantu abakulu, era n’abo abaagala ennyo Katonda. Bw’okola ensobi, togikweka era teweeraliikirira okumala ennaku nnyingi. Gamba Katonda nti onenyezza, weesige Yesu akusonyiwe, era otandike buto.</p> <p><em>Katonda omwagalwa, nneenenya olw’ebibi bye nkoze. Weebale olw’okuba Yesu ansonyiwa. Nnyamba okuyimuka n’okugenda mu maaso naawe. Amiina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Brother Lawrence yakolanga ki bwe yakolanga ensobi?",
+    "answer": "Yabuuliranga Katonda mu mazima, n’amusaba amuyambe, oluvannyuma n’alekera awo okweraliikirira, n’addayo okwagala Katonda."
+   },
+   {
+    "question": "Lwaki kyali tekimwetaagisa kugenda mu maaso ng’eeraliikirira olw’ebibi bye?",
+    "answer": "Kubanga yali yeesiga nti ebibi bye bisonyiyibwa ku lwa Yesu, so si lwa kuba yali mulungi ekimala."
+   },
+   {
+    "question": "Oyinza kukola ki omulundi oguddako bw’onookola ensobi?",
+    "answer": "Essuula eno etuyigiriza nti: bwe tusobya, tusobola okubuulira Katonda, ne twesiga Yesu okutusonyiwa, ne tutandika buto nga tetwetisse nsobi zaffe."
+   }
+  ],
+  "word_count": 198
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "lg"
+  ],
+  "order": 11,
+  "title": "Ebbaluwa eri Mikwano gye Abaali mu Buzibu",
+  "body_html": "<blockquote>“Newaakubadde nga ntambulira mu kiwonvu eky’ekisiikirize eky’olumbe, siritya kabi konna; kubanga ggwe oli nange.” — okuva mu Zabbuli 23</blockquote> <p>Brother Lawrence bwe yagenda akaddiwa, abantu bangi baamuwandiikiranga, era naye n’abaddamu mu bbaluwa. Abamu ku mikwano gye baali mu biseera bizibu nnyo.</p> <p>Omukwano gwe omu yamubuulira ku muserikale omuvubuka eyali mu kabi. Brother Lawrence n’amuddamu nti omuserikale oyo teyali yeetaaga ssaala mpanvu. Ne bwe yabanga atambula mu lukungaana lw’abaserikale, ng’ekitala kye kiri mu ngalo, yasobolanga okuyimusa omutima gwe eri Katonda okumala akaseera. Yagamba nti okujjukira Katonda akatono kumala, era nti essaala ezo ennyimpi zandifudde omuserikale oyo omuvumu okusingawo, so si munafu.</p> <p>Omukwano omulala yali mulwadde nnyo, okumala ebbanga ddene, era eddagala lyali terikola. Brother Lawrence yamusaasira nnyo omukwano gwe oyo. Yamugamba nti emirundi mingi Katonda abeera kumpi naffe nnyo bwe tuba abalwadde okusinga bwe tuba abalamu obulungi. Yamugamba okugenda mu maaso ng’ayogera ne Katonda, okumwesiga, n’okumuwaayo obulumi bwe.</p> <p>Brother Lawrence era yawandiika ekintu eky’obuvumu. Yagamba nti teyali asaba bulumi kukoma kwokka, wabula Katonda awe omukwano gwe amaanyi n’obugumiikiriza okubugumira. Yali amanyi nti Katonda ye Kitaffe omwagazi, era asobola okwesigibwa ne bwe tuba nga tulumwa.</p> <p>Mikwano gye baali banakuwavu era nga balumwa, naye ebbaluwa ze zaabasongeranga ku Katonda eyali nabo ddala wano.</p> <p>Bw’oba omulwadde, omunakuwavu oba ng’otidde, Katonda tagenze. Ali kumpi. Osobola okusaba essaala ennyimpi, ne bw’eba “Katonda, nnyamba” bwokka, era n’omwesiga okubeera naawe.</p> <p><em>Katonda omwagalwa, bwe mbanga omulwadde oba nga ntidde, weebale olw’okuba oli kumpi nange. Nkwegayiridde mpa amaanyi era onnyambe okukwesiga. Amiina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Brother Lawrence yagamba nti omuserikale yali asobola kukola ki, ne bwe yabanga atambula n’ekitala kye?",
+    "answer": "Yali asobola okuyimusa omutima gwe eri Katonda okumala akaseera. Essaala ennyimpi ng’ezo zisanyusa Katonda era zifuula omuserikale omuvumu okusingawo."
+   },
+   {
+    "question": "Yagamba ki omukwano gwe eyali omulwadde ennyo?",
+    "answer": "Nti emirundi mingi Katonda abeera kumpi naffe nnyo mu bulwadde okusinga mu bulamu obulungi, era nti agende mu maaso ng’ayogera ne Katonda, ng’amwesiga, era ng’asaba amaanyi okugumira obulumi."
+   },
+   {
+    "question": "Wali obaddeko omulwadde, omunakuwavu oba ng’otidde? Wandigambye ki Katonda mu kiseera ekyo?",
+    "answer": "Essuula eno etuyigiriza nti: Katonda asigala kumpi mu biseera ebizibu. Ne ssaala ennyimpi ennyo, nga “Katonda, nnyamba,” agiwulira."
+   }
+  ],
+  "word_count": 242
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "lg"
+  ],
+  "order": 12,
+  "title": "Okuddayo Ewaka eri Katonda",
+  "body_html": "<blockquote>“Ŋŋenda okubateekerateekera ekifo.” — okuva mu Yokaana 14</blockquote> <p>Brother Lawrence yakula n’afuuka omusajja omukadde. Mu emu ku bbaluwa ze yawandiika nti, “Nnaatera okuweza emyaka kinaana.” Mu kiseera ekyo yali amaze emyaka egisoba mu ana ng’atambula ne Katonda, okuva ku lunaku luli olw’obutiti lwe yalaba omuti omukalu.</p> <p>Mu bukadde bwe emirundi mingi yalwalanga nnyo. Naye teyasaba Katonda kumuggyako bulumi. Wabula yasaba amaanyi okubugumira n’obuvumu n’okwagala. Yagamba nti bulijjo yabanga musanyufu, kubanga Katonda yali naye.</p> <p>Mu bbaluwa ze ezaasembayo ddala, yawandiika nti yali asuubira okulaba Katonda mangu. Ennaku bbiri zokka oluvannyuma lw’emu ku bbaluwa ezo, yagenda ku kitanda ng’alwadde, era wiiki nga tennaggwaako, n’afa, n’addayo ewaka okubeera ne Katonda gwe yayagala.</p> <p>Naye ebbaluwa ze n’ebigambo bye byaterekebwa, tusobole okubisoma. Era mu byo yagendanga mu maaso ng’awa okuyita kwe kumu. Lowoozanga ku Katonda emirundi mingi. Yogeranga naye. Mwesigenga. “Ka tutandike,” bwe yawandiika. Omuntu bwe yamugamba nti bulijjo ayogera kintu kye kimu, n’akikkiriza! Lye lyali ekkubo erisinga obulungi era erisinga obwangu lye yali amanyi, kyeyava alibuulira buli muntu.</p> <p>Omuweereza omuvubuka ow’ekiriiriri yali ayize okubeera ne Katonda buli lunaku, era yayagala buli muntu omulala amanye engeri y’okukikolamu.</p> <p>Okuyita kwa Brother Lawrence kukwata ne ku ggwe. Tekikwetaagisa kuba mukulu, oba mugezi, oba mwegendereza. Osobola okutandika leero: jjukira nti Katonda ali naawe, era oyogere naye olunaku lwonna.</p> <p><em>Katonda omwagalwa, weebale olw’okuba oli nange bulijjo. Nnyamba okutandika leero okwogera naawe n’okukwesiga, obulamu bwange bwonna. Amiina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Brother Lawrence yali na myaka emeka ng’obulamu bwe bunaatera okuggwaako, era yali asuubira ki?",
+    "answer": "Yawandiika nti yali anaatera okuweza emyaka kinaana, era mu bbaluwa ze ezaasembayo yagamba nti yali asuubira okulaba Katonda mangu."
+   },
+   {
+    "question": "Kuyita ki Brother Lawrence kwe yagendanga mu maaso ng’awa mu bbaluwa ze?",
+    "answer": "Okulowoozanga ku Katonda emirundi mingi, okwogera naye n’okumwesiga. “Ka tutandike,” bwe yawandiika, era yagamba nti lye kkubo erisinga obulungi era erisinga obwangu lye yali amanyi."
+   },
+   {
+    "question": "Wandisobodde otya okutandika okwemanyiiza okubeera ne Katonda wiiki eno?",
+    "answer": "Essuula eno etuyigiriza nti: okuyita kwa Brother Lawrence kwa baana nabo. Buli muntu asobola okutandika leero ng’ajjukira nti Katonda ali kumpi, era ng’ayogera naye."
+   }
+  ],
+  "word_count": 227
+ }
+}
+]
