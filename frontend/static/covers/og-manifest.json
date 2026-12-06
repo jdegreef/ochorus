@@ -60297,6 +60297,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/ever-increasing-faith": {
+			"ground": "22d05b38447f31a70b3750b4d596298dcbd1d9e6031ad2bc329d0d045314374e",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "9bbb28308b83018192cdcfe493cd4d3e836e987dda70c81dc5b723a857dc1e36",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[135, 229, 465, 339]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				397
+			]
+		},
 		"zh/exodus": {
 			"ground": "df35b1ff5c6c4d663e859fc05de8374e4cbf16e88f5e6d7146b115c15490de1c",
 			"style": "devotional",
@@ -61327,6 +61357,21 @@
 				477
 			]
 		},
+		"zh/on-the-incarnation": {
+			"ground": "3a021ca1c3d16b965d3596e073abc5f680c54b02d869a0fbadcf00b8e14b8b4e",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "0ec89b1ea5555989c43dc1cbc5593ef2e94799616adc94c98ae55e12c86d5030",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/orthodoxy": {
 			"ground": "2f32508decd36273351df17664702b7ab1c293213d285dd1f9bf4532fedd6cb5",
 			"style": "revival",
@@ -61355,6 +61400,39 @@
 			"middle": [
 				285,
 				510
+			]
+		},
+		"zh/pensees": {
+			"ground": "3b855691518d573d7df971922664475c354bfceb2481ec2f9cd573011ecd1a26",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "18a3a1077732a434b1e1b0146e04de6c57975f31579a35baae54b36e588f87b6",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[176, 315, 424, 420]
+				],
+				"subtitle": [
+					[218, 485, 382, 513]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				279,
+				516
 			]
 		},
 		"zh/philemon": {
@@ -61585,6 +61663,39 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"zh/religious-experience-and-journal": {
+			"ground": "2be8c9fa8e6d4baacb4ec8724e1c818d81e0d6a24ef4055ec359e26e1b3a60e9",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "346ee093778ab29874ee23066538b16922ace5c9f9c4a2ce423a2ada13511c6c",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[85, 175, 515, 252]
+				],
+				"subtitle": [
+					[167, 321, 433, 349]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				353
+			]
 		},
 		"zh/revelation": {
 			"ground": "21c521b26a11ffe19b67e608c8ea4ef50d8cac2d11456e751e50a3949156c833",
@@ -61864,6 +61975,39 @@
 			"middle": [
 				313,
 				482
+			]
+		},
+		"zh/the-bruised-reed": {
+			"ground": "727d97d3eb8bf399bfab1a57609553cc8c52e09e9e774ba124dbdb08d5a5e699",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "43e65df73aeb3eb9084422133a2bedda74f9138166d46ef6817312441976018e",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[153, 102, 447, 131]
+				],
+				"title": [
+					[118, 320, 482, 413]
+				],
+				"subtitle": [
+					[233, 478, 367, 506]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				509
 			]
 		},
 		"zh/the-christians-secret-of-a-happy-life-4": {

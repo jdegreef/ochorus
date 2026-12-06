@@ -62,6 +62,13 @@
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old Testament 2026-11-30): the quotes of Psalm 1:1, Psalm 150:6 and Proverbs 1:7 are owb-zh's words. AI-drafted; awaiting native review."
     ]
   },
+  "the-puritan-heart": {
+    "title": "清教徒之心",
+    "description": "与三位内在生命的大师同行八个星期。理查德·西布斯包扎压伤的芦苇，约翰·欧文向仍住在里面的罪开战，托马斯·华森则把整场争战安放在“万事都互相效力，叫爱神的人得益处”这一应许上。",
+    "note": [
+      "Completes once both the-bruised-reed.zh (this PR) and mortification-of-sin.zh (sibling PR) are on main; all-things-for-good.zh already ships. Shipped here so whichever merges second leaves main green. AI-drafted; awaiting native review."
+    ]
+  },
   "proverbs-in-a-month": {
     "title": "一个月读完箴言",
     "description": "一个月里每天读一章箴言，采用 Open Word Bible：三十一章给日常生活的智慧，从“知识从敬畏上主开始”一直到那位贤能的妻子。",
@@ -81,6 +88,13 @@
     "description": "从12月1日到圣诞节的二十五天，每天读一章 Open Word Bible。先是应许：蛇被踩碎，赐给亚伯拉罕的福，从雅各而出的星，大卫永远的王位，以赛亚书中的婴孩、仆人和光，还有耶利米书中的苗裔、弥迦书中的伯利恒和玛拉基书中的使者。然后是道成了肉身，加百列和马利亚，约瑟的梦，平安夜的降生，以及圣诞节那天来朝拜的博士。每天大约三分钟。",
     "note": [
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old and New Testaments 2026-11-30). AI-drafted; awaiting native review."
+    ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "圣诞十二日",
+    "description": "从圣诞节到主显节前夕的十二天，与亚他那修一同每天读几段，读完整本《论道成肉身》：道为何创造世界，我们怎样落入死亡，神自己为何必须亲自来，十字架与空坟墓，先知们预言了什么，以及对讥诮者的回答。从12月25日开始，每天约十分钟。",
+    "note": [
+      "Ships with on-the-incarnation.zh (《论道成肉身》, Chinese Level 1), the plan's only source. AI-drafted; awaiting native review."
     ]
   },
   "brave-for-god-24-true-stories": {
@@ -151,6 +165,13 @@
     "description": "养成每天祷告和读经的习惯：与慕安德烈一同度过三十六个清晨，每天一章。",
     "note": [
       "《内室》 is the zh title of the book itself (the-inner-chamber.zh, job #10351), which ships with it in this PR. AI-drafted."
+    ]
+  },
+  "voices-of-the-early-church": {
+    "title": "早期教会的声音",
+    "description": "用他们自己的话认识基督教最初的几个世纪。罗马的革利免在使徒那一代人还在世时从罗马教会写信，安提阿的伊格那丢在走向殉道的路上寄出书信，亚历山大的亚他那修则在《论道成肉身》中阐明信仰的核心——神自己为何成为人。约四个月，每天简短的阅读。",
+    "note": [
+      "Ships with on-the-incarnation.zh (《论道成肉身》, Chinese Level 1), which completes the plan's three zh sources (革利免, 伊格那丢 already ship). AI-drafted; awaiting native review."
     ]
   },
   "school-of-prayer-31-days": {
