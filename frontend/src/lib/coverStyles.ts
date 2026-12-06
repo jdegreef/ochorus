@@ -300,13 +300,8 @@ export function coverStyleFor(era: EraId, authorSlug: string, bookSlug: string):
  * unchanged. Both renderers read this, like the tables above.
  */
 export const TITLE_SMALL_CAPS: ReadonlySet<string> = new Set([
-	// The founder's pick of ten proofs, 2026-10-30 (with `BOOK_STYLE` above).
-	'soar-like-the-eagle-3',
-	// The other four Gareth Evans books follow it (picked by the founder, 2026-11-02).
-	'feasting-at-the-table',
-	'he-holds-my-tomorrows',
-	'stepping-stones-2',
-	'the-key-in-my-hand'
+	// Empty since 2026-12-06: the five Gareth Evans books, the only members, went
+	// back to his hand lettering at full strength (picked by the founder).
 ]);
 
 /** Is this book's title set in small capitals? */
@@ -487,15 +482,6 @@ export const BOOK_STYLE: Record<string, CoverStyleId> = {
 	'amy-carmichael-a-life': 'house',
 	'david-livingstone-a-life': 'house',
 	'c-t-studd-a-life': 'house',
-	// One of Gareth Evans' books leaves his lettered face: set over the bright
-	// sun of its photograph in dark ink (`coverLayouts.INK_DARK`), the humanist
-	// old-style reads where the thin hand-lettering could not (founder's pick of
-	// ten proofs, 2026-10-30).
-	'soar-like-the-eagle-3': 'devotional',
-	'feasting-at-the-table': 'devotional',
-	'he-holds-my-tomorrows': 'devotional',
-	'stepping-stones-2': 'devotional',
-	'the-key-in-my-hand': 'devotional',
 	'samuel-ajayi-crowther-a-life': 'house',
 	'pandita-ramabai-a-life': 'house',
 	'c-s-lewis-a-life': 'house',
