@@ -1,0 +1,364 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "a-w-tozer"
+  ],
+  "slug": "the-pursuit-of-god-teens",
+  "language": "sw",
+  "title": "Kumtafuta Mungu (Kwa Vijana)",
+  "subtitle": "",
+  "cover_title": "",
+  "description": "A. W. Tozer hakuwahi kusoma shule ya sekondari, lakini alitumia saa nyingi akiwa amelala kifudifudi sakafuni katika chumba chake cha kujisomea huko Chicago, akimtazama Mungu tu. Kutokana na njaa hiyo kilizaliwa kitabu Kumtafuta Mungu (1948), kitabu kifupi ambacho Wakristo wamekuwa wakikisoma tangu wakati huo. Sura zake kumi zinawaita waamini wasiishie kujua habari za Mungu, bali wamjue yeye mwenyewe kwa kweli, na kila sura inamalizika kwa sala: “Nataka kukutaka Wewe.” Toleo hili la vijana linamfuata Tozer sura kwa sura, linahifadhi sala zake kwa maneno yake mwenyewe, na linauliza maana ya kumtafuta Mungu katika maisha yaliyojaa kelele, kujilinganisha na wengine, na skrini.",
+  "hook": "",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "A. W. Tozer alikuwa nani?",
+    "answer": "Aiden Wilson Tozer (1897–1963) alikuwa mchungaji wa Kimarekani, aliyezaliwa karibu na La Jose, magharibi mwa jimbo la Pennsylvania. Hakuwahi kusoma shule ya sekondari, chuo wala seminari; alijifundisha mwenyewe kwa vitabu vya maktaba na vya maduka ya vitabu vilivyotumika. Alimpokea Kristo akiwa na umri wa takriban miaka kumi na saba huko Akron, Ohio, akawekwa wakfu katika Christian and Missionary Alliance mwaka 1920, na akachunga Kanisa la Southside Alliance huko Chicago kwa miaka thelathini na mmoja kabla ya kuhamia Toronto, alikofariki mwaka 1963."
+   },
+   {
+    "question": "“Kumtafuta Mungu” kunamaanisha nini?",
+    "answer": "Kunamaanisha kuendelea kumjua Mungu mwenyewe, kama nafsi hai, wala si kuamini tu mambo sahihi kumhusu. Tozer alifundisha kwamba kuwa Mkristo “si mwisho bali ni mwanzo”: mwanzo wa urafiki wa maisha yote. Mungu ndiye anayeanza kututafuta kwa kutuvuta, nasi tunaitikia kwa kumtafuta, kama zaburi moja isemavyo: “Ninashikamana Nawe kwa nguvu.”"
+   },
+   {
+    "question": "Kitabu cha asili ni kipi, na kiliandikwa lini na kwa nini?",
+    "answer": "Kumtafuta Mungu ni kitabu kifupi chenye sura kumi, kila moja ikimalizika kwa sala, kilichochapishwa mwaka 1948 wakati Tozer alipokuwa mchungaji huko Chicago. Alikiandika kwa sababu aliona Wakristo wengi wenye imani sahihi lakini wenye uzoefu mdogo sana wa Mungu mwenyewe, na idadi inayoongezeka ya watu wenye njaa ya “Mungu Mwenyewe.” Alikiita “jaribio dogo la kuwasaidia watoto wa Mungu wenye njaa wampate.”"
+   },
+   {
+    "question": "Je, toleo hili linasema ukweli kuhusu mambo magumu?",
+    "answer": "Ndiyo. Linahifadhi lawama kali za Tozer kwa makanisa ya siku zake, matumizi yake ya kisa cha kutisha cha Abrahamu na Isaka, na msisitizo wake kwamba kumruhusu Mungu ashughulikie ubinafsi wetu kunauma. Pia linasema waziwazi kwamba, kwa mujibu wa waandishi wa wasifu wake, kuzama kwake ndani ya Mungu kulimfanya awe mbali na mke wake na watoto wao saba."
+   },
+   {
+    "question": "“Nataka kukutaka Wewe” kunamaanisha nini?",
+    "answer": "Maneno haya yanatoka katika sala iliyo mwishoni mwa sura ya kwanza ya Tozer. Anakiri kwamba “naona haya kwa ukosefu wangu wa shauku” ya Mungu, na badala ya kujifanya, anamwomba Mungu amfanye atamani zaidi. Maana yake ni kwamba huhitaji kujisikia unawaka moto kwa ajili ya Mungu ndipo uanze: unaweza kuanza kwa kumwomba Mungu akupe shauku hiyo."
+   },
+   {
+    "question": "Je, ni kweli Tozer aliandika kitabu hiki kwa usiku mmoja ndani ya treni?",
+    "answer": "Waandishi wa wasifu wake wanasema aliandika rasimu ya sehemu kubwa yake kwa usiku mmoja, katika safari ya treni kwenda Texas. Utangulizi wake, ulioandikwa na Samuel M. Zwemer, unasema kilikuwa matunda ya tafakari ndefu na maombi mengi. Yote mawili yanaweza kuwa kweli: huenda uandishi ulikwenda haraka kwa sababu kufikiri na kuomba kulikuwa kumeendelea kwa miaka mingi."
+   },
+   {
+    "question": "Tozer anazungumzaje kuhusu Wakristo wengine?",
+    "answer": "Anaweza kuwa mkali kuhusu imani ya juujuu, burudani kanisani na viongozi wanaojitangaza wenyewe. Lakini anasema “natumaini ninasema kwa upendo,” anajihesabu mwenyewe miongoni mwa wenye lawama (“Sote tumechangia”), na anakiri pale wazo fulani linapokuwa maoni yake tu: “unaweza kuwa Mkristo mwema bila kukubali hoja yangu.”"
+   },
+   {
+    "question": "Kijana anaweza kupata nini katika kitabu hiki?",
+    "answer": "Kwamba kuwa na njaa ya Mungu ni dalili njema, si tatizo; kwamba Mungu yupo kila wakati, hata tusipogundua; kwamba imani ni kumtazama Yesu tu, hata akili yako inapotangatanga; kwamba unaweza kuacha kujifanya na kujilinganisha na wengine; na kwamba mambo ya kawaida kama kazi za shule, kazi za nyumbani na muda pamoja na familia yanaweza kufanywa kama ibada."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_unreviewed",
+  "source_url": "",
+  "attribution": "© Ochorus. Usimulizi mpya wa Ochorus, kwa ajili ya wasomaji vijana, wa kitabu cha A. W. Tozer, The Pursuit of God (1948), ambacho kiko katika uwanja wa umma nchini Marekani. Usimulizi huu ni wetu, uko huru kusomwa na kushirikiwa. Nukuu za Maandiko zimetoka katika Biblia ya Open Word (OWB) ya Kiswahili, toleo la uwiano, iliyowekwa katika uwanja wa umma (CC0).",
+  "cover_url": "/covers/art/the-pursuit-of-god-teens.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "series": [
+   "straight-talk"
+  ],
+  "series_position": null,
+  "sort_order": 156,
+  "is_published": true,
+  "created_at": "2026-12-05T12:00:00Z",
+  "updated_at": "2026-12-05T12:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "sw"
+  ],
+  "order": 1,
+  "title": "Moto Usio Mkubwa, Lakini Halisi",
+  "body_html": "<blockquote>“Mtanitafuta na kunipata, mtakaponitafuta kwa moyo wenu wote.” — Yeremia 29:13</blockquote> <p>Mwaka 1948 mchungaji mmoja wa Chicago aitwaye A. W. Tozer alichapisha kitabu kifupi chenye njaa kubwa ndani yake. Alizaliwa tarehe 21 Aprili 1897 karibu na La Jose, eneo la mashambani magharibi mwa jimbo la Pennsylvania. Hakuwahi kuketi darasani katika shule ya sekondari wala seminari. Alijifundisha mwenyewe kwa vitabu vya maktaba na vya maduka ya vitabu vilivyotumika.</p> <p>Alipokuwa na umri wa takriban miaka kumi na saba, akitembea kurudi nyumbani huko Akron, Ohio, alimsikia mhubiri wa mtaani akiwahimiza watu wamwite Mungu awarehemu. Alikwenda nyumbani, akapanda hadi chumba cha darini, akayakabidhi maisha yake kwa Kristo. Mwaka 1918 alimwoa Ada Cecelia Pfautz, na mwaka 1920 akawekwa wakfu katika Christian and Missionary Alliance bila hata cheti kimoja cha elimu rasmi. Mwaka 1928 alikuja katika Kanisa la Southside Alliance huko Chicago, akakaa huko kwa miaka thelathini na mmoja.</p> <p>Mara nyingi aliomba akiwa amelala kifudifudi sakafuni katika chumba chake cha kujisomea, wakati mwingine kwa saa nyingi, akimtazama Mungu tu na kumwabudu. <em>Kumtafuta Mungu</em> kilizaliwa kutokana na njaa hiyo. Waandishi wa wasifu wake hawafichi pia jambo gumu zaidi: kuzama huko huko ndani ya Mungu kulimfanya awe mbali na mke wake na watoto wao saba. Tutalirudia jambo hilo mwishoni.</p> <p>Samuel M. Zwemer, aliyeandika utangulizi wa kitabu hicho, hakuamini kwa urahisi kwamba kitabu kama hiki kilitoka kwa “mchungaji mwenye shughuli nyingi huko Chicago,” katika chumba kidogo cha kujisomea katikati ya “uwanda ule mpana na tambarare, uliopangwa kama ubao wa dama, wa mitaa isiyo na mwisho.” Alikuwa amelitembelea kanisa la Tozer na kumkuta “msomi aliyejifundisha mwenyewe” ambaye “alionekana kukesha usiku hadi usiku akimtafuta Mungu.” Aligundua kwamba kila sura inamalizika kwa sala. Sala hizo, alisema, “ni za chumba cha siri cha maombi, si za mimbari,” yaani ni za kuomba ukiwa peke yako, si za kuonyesha mbele za watu. “Niliuhisi ukaribu wa Mungu nilipokuwa nikizisoma.”</p> <p>Dibaji ya Tozer mwenyewe inaeleza kwa nini aliandika. Miongoni mwa Wakristo wa kawaida kulikuwa na “idadi inayoongezeka ya watu ambao maisha yao ya dini yana alama ya njaa inayokua ya kumtaka Mungu Mwenyewe.” Watu hao “hawatanyamazishwa kwa maneno matupu.” Kwa maneno yake: “Wana kiu ya Mungu, nao hawatatosheka mpaka wamekunywa kwa kina katika Chemchemi ya Maji ya Uzima.”</p> <p>Pia alikuwa na wasiwasi. Aliazima kisa cha Eliya juu ya Mlima Karmeli, ambapo Mungu alishusha moto juu ya madhabahu. Makanisa mengi, alisema, yalikuwa yameijenga madhabahu na kuipanga dhabihu, “lakini sasa yanaonekana kuridhika kuyahesabu mawe na kuvipanga upya vipande, bila kujali hata kidogo kwamba hakuna dalili yoyote ya moto juu ya kilele cha Karmeli kirefu.” Maneno hayo ni makali, lakini anaongeza, “Natumaini ninasema kwa upendo,” na anachokihisi ni huzuni: “Ni jambo zito, na si kashfa ndogo katika Ufalme, kuwaona watoto wa Mungu wakifa njaa huku wameketi hasa mezani pa Baba.”</p> <p>Hoja yake kuu ni rahisi. “Kwa maana si maneno matupu yanayolisha nafsi, bali Mungu Mwenyewe.” Biblia ina umuhimu mkubwa mno kwake, lakini “si mwisho wenyewe, bali ni njia ya kuwaleta wanadamu katika kumjua Mungu kwa ukaribu na kwa kutosheka.” Kisha anamalizia kwa sentensi yenye karibu haya:</p> <blockquote>“Kitabu hiki ni jaribio dogo la kuwasaidia watoto wa Mungu wenye njaa wampate hivyo. Hakuna jipya humu isipokuwa kwa maana kwamba ni ugunduzi ambao moyo wangu mwenyewe umeufanya wa mambo halisi ya kiroho yaliyo matamu na ya ajabu mno kwangu. Wengine kabla yangu wamekwenda mbali zaidi sana katika siri hizi takatifu kuliko nilivyokwenda mimi, lakini ikiwa moto wangu si mkubwa, hata hivyo ni halisi, na huenda wapo watakaoweza kuwasha mshumaa wao kwenye mwali wake.”</blockquote> <p>Kitabu hiki kinazifuata sura kumi za Tozer kwa mpangilio wake na kuhifadhi sala zake kwa maneno yake. Huenda tayari unajua mengi kuhusu Mungu: mistari ya Biblia, kanisa, kikundi cha vijana, majibu sahihi. Na huenda bado unahisi njaa ya ajabu ndani yako. Tozer angesema njaa hiyo ndiyo dalili bora kuliko zote. Inamaanisha kwamba Mungu anakuvuta kwake mwenyewe, wala si kwenye ukweli fulani tu kumhusu.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> malizia sentensi hii kwa uaminifu, kwa maandishi, na uiweke mahali utakapoiona tena: <em>Ninachokitaka kwa kweli kutoka kwa Mungu ni...</em> Usiifanye isikike vizuri. Ifanye iwe kweli. Utairudia mwishoni mwa kitabu hiki.</p>",
+  "study_questions": [
+   {
+    "question": "A. W. Tozer alipataje elimu yake?",
+    "answer": "Alijifundisha mwenyewe. Hakuwahi kusoma shule ya sekondari, chuo wala seminari, lakini alisoma kila kitu alichoweza kupata katika maktaba na maduka ya vitabu vilivyotumika."
+   },
+   {
+    "question": "Tozer alimaanisha nini aliposema Wakristo “wakifa njaa huku wameketi hasa mezani pa Baba”?",
+    "answer": "Kwamba Wakristo wengi walikuwa na mafundisho mengi sahihi kumhusu Mungu, lakini hawakuwa wakilishwa na Mungu mwenyewe kwa kweli, kwa sababu maneno peke yake hayailishi nafsi."
+   },
+   {
+    "question": "Kwa nini Tozer anauita moto wake “si mkubwa” lakini “halisi”?",
+    "answer": "Alikuwa mnyenyekevu: wengine walikuwa wamekwenda mbali zaidi na Mungu kuliko yeye. Lakini alichokipata kilikuwa halisi, naye alitumaini kwamba wengine wangeweza kuwasha mshumaa wao wenyewe kutoka humo."
+   }
+  ],
+  "word_count": 669
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "sw"
+  ],
+  "order": 2,
+  "title": "Nataka Kukutaka Wewe",
+  "body_html": "<blockquote>“Ninashikamana Nawe kwa nguvu; mkono Wako wa kuume unanilinda salama.” — Zaburi 63:8</blockquote> <p>Sura ya kwanza ya Tozer inaanza kwa jambo la kushangaza. Huenda ukadhani kwamba kumtafuta Mungu kunaanza na sisi. Sivyo. “Kabla mwanadamu hajaweza kumtafuta Mungu, Mungu lazima awe amekwisha kumtafuta mwanadamu kwanza.” Hata ile hamu yenyewe ya kumtafuta Mungu ni kitu ambacho Mungu ameweka ndani yako. “Tunamwandama Mungu kwa sababu, na kwa sababu hiyo tu, Yeye ametia kwanza ndani yetu msukumo unaotuchochea kumwandama.” Kama mwandishi mmoja wa zamani, von Hügel, alivyosema: “Mungu daima yu mtangulizi.”</p> <p>Hilo halitufanyi tukae tu bila kufanya kitu. Mungu ndiye anayeanza, lakini sisi lazima tuitikie. Tozer alikuwa na wasiwasi kwamba kuwa Mkristo kulikuwa kumefanywa kuonekane kama kuweka tu alama ya vema kwenye orodha. “Kristo aweza ‘kupokelewa’ bila kuzaa upendo wowote maalum kwake ndani ya nafsi ya yule anayempokea. Mtu ‘ameokolewa,’ lakini hana njaa wala kiu ya Mungu.” Baya zaidi, watu waliambiwa waridhike na hali hiyo.</p> <p>Maneno yake maarufu zaidi katika sura hii ni haya: “Mwanasayansi wa kisasa amempoteza Mungu katikati ya maajabu ya ulimwengu wake; sisi Wakristo tuko katika hatari halisi ya kumpoteza Mungu katikati ya maajabu ya Neno lake.” Unaweza kuijua Biblia yako vizuri na bado ukamchukulia Mungu kama somo badala ya nafsi hai. “Karibu tumesahau kwamba Mungu ni Nafsi, na kwa hiyo, aweza kuzoeleka na kujulikana kwa ukaribu kama nafsi nyingine yoyote.” Fikiria urafiki. Hakuna mtu anayekuwa rafiki yako wa karibu kabisa kwa mazungumzo mamoja. Kama Tozer asemavyo, “kujua kikamilifu kwa nafsi moja kuhusu nyingine hakuwezi kupatikana katika kukutana mara moja.”</p> <p>Kwa hiyo kumpata Mungu si mwisho. “Hata hivyo, huo si mwisho bali ni mwanzo, kwa maana sasa ndipo unapoanza ule msako mtukufu.” Anakuita hali hii “kitendawili cha upendo cha nafsi”: “Kumpata Mungu na bado kuendelea kumwandama.” Musa alikuwa tayari anamjua Mungu, lakini aliomba zaidi: “Tafadhali, niruhusu nione utukufu Wako.”</p> <p>Kisha inakuja mojawapo ya sentensi kali zaidi za Tozer. Yesu, anasema, anataka kutakwa. “Yeye anangoja kutakwa. Ni jambo la kusikitisha kwamba kwa wengi wetu Yeye anangoja muda mrefu hivyo, muda mrefu mno, bure.” Badala yake, tunajishughulisha tu. Aliona makanisa yaliyojaa “programu, mbinu, mashirika na ulimwengu wa shughuli za wasiwasi zinazotumia muda na usikivu lakini haziwezi kamwe kutosheleza shauku ya moyo.”</p> <p>Jibu lake ni kurahisisha. Tatizo ni tabia ya kumtafuta Mungu pamoja na kitu kingine. “Katika ule ‘na’ ndimo ilimo huzuni yetu kuu.” Ananukuu kitabu kimoja cha zamani cha Kiingereza kiitwacho <em>The Cloud of Unknowing</em> (Wingu la Kutojua), kinachoshauri kwamba unapoomba, uchague neno moja fupi la kulishikilia: “Na neno kama hilo ni neno hili MUNGU au neno hili UPENDO.” Mungu aliliambia kabila la Lawi, ambalo halikupewa nchi, “Mimi ndimi fungu lako na urithi wako.” “Mtu aliye na Mungu kuwa hazina yake ana vitu vyote katika Mmoja.”</p> <p>Kisha Tozer anaomba. Angalia jinsi sala yake ilivyo ya kweli. Hadai kwamba amejaa shauku ya Mungu. Anakiri kwamba hana, na anamwomba Mungu amfanye atamani zaidi:</p> <blockquote>“Ee Mungu, nimeuonja wema wako, nao umenitosheleza na kunifanya niwe na kiu ya zaidi. Natambua kwa uchungu hitaji langu la neema zaidi. Naona haya kwa ukosefu wangu wa shauku. Ee Mungu, Mungu wa Utatu, nataka kukutaka Wewe; natamani kujazwa na shauku; nina kiu ya kufanywa niwe na kiu zaidi bado. Nionyeshe utukufu wako, nakuomba, ili nipate kukujua kweli kweli.”</blockquote> <p>Hii ndiyo habari njema iliyofichwa katika sala hiyo. Huhitaji kujisikia unawaka moto kwa ajili ya Mungu ndipo uanze. Unaweza kuanzia pale Tozer alipoanzia: “Nataka kukutaka Wewe.” Ikiwa unaweza kusema hata hilo tu kwa uaminifu, Mungu tayari anakuvuta, kwa sababu, kumbuka, yeye daima yu mtangulizi.</p> <p>Na uwe macho kuhusu “na” yako mwenyewe. Mungu na alama nzuri shuleni. Mungu na kupendwa na watu. Mungu na maisha ya baadaye yanayokwenda sawasawa na mpango wako. Hakuna kati ya mambo hayo lililo baya. Shida inakuja pale Mungu anapokuwa kitu kimoja tu kwenye orodha badala ya kuwa yule unayemtafuta kwa kweli.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> kila asubuhi wiki hii, kabla hujaangalia simu yako, omba mstari mfupi kabisa wa Tozer kwa maneno yako mwenyewe: <em>Mungu, nataka kukutaka wewe.</em> Hilo tu. Kisha, ifikapo Jumapili, angalia kama kuna chochote ndani yako kimebadilika.</p>",
+  "study_questions": [
+   {
+    "question": "Tozer anamaanisha nini kwa kusema “Mungu daima yu mtangulizi”?",
+    "answer": "Kwamba Mungu daima ndiye anayechukua hatua ya kwanza. Hata hamu yetu ya kumtafuta Mungu ni kitu alichoweka ndani yetu kabla hatujaanza kumtafuta."
+   },
+   {
+    "question": "“Kitendawili cha upendo” katika sura hii ni nini?",
+    "answer": "Ni kumpata Mungu na bado kutaka kuendelea kumtafuta zaidi, kama vile Musa alivyomjua Mungu na bado akaomba kuuona utukufu wake."
+   },
+   {
+    "question": "Kwa nini Tozer anasema “Katika ule ‘na’ ndimo ilimo huzuni yetu kuu”?",
+    "answer": "Kwa sababu tabia ya kumtafuta Mungu pamoja na kitu kingine inatuzuia tusimpate Mungu kikamilifu. Tukiacha kile kitu cha ziada tunachokitaka pamoja naye, tunampata."
+   }
+  ],
+  "word_count": 662
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "sw"
+  ],
+  "order": 3,
+  "title": "Moyo Wangu Mwoga",
+  "body_html": "<blockquote>“Heri wale walio maskini rohoni: ufalme wa mbinguni ni mali yao.” — Mathayo 5:3</blockquote> <p>Sura ya pili ya Tozer inahusu vitu tunavyomiliki, na jambo lililo ndani zaidi. Mungu alipowaumba wanadamu, aliwazungushia vipawa vyema, ambavyo kitabu cha Mwanzo huviita kwa urahisi tu “vitu.” Vitu hivyo vilikusudiwa kubaki nje yetu. “Ndani ya kina cha moyo wa mwanadamu palikuwa na patakatifu ambapo hakuna aliyestahili kuingia ila Mungu peke yake.”</p> <p>Dhambi ilibadilisha hilo. Sasa vitu vimehamia ndani. Tozer anasema kuna “mzizi mgumu wenye nyuzinyuzi wa uhai ulioanguka ambao asili yake ni kumiliki, daima kumiliki.” Sikiliza ni mara ngapi unasema maneno mawili madogo: “Viwakilishi ‘changu’ na ‘yangu’ vinaonekana kuwa visivyo na hatia vikiwa vimeandikwa, lakini kutumika kwake daima na kila mahali kuna maana kubwa.” Matokeo yake ni mambo kupinduka juu chini: “Sasa vipawa vya Mungu vinashika nafasi ya Mungu.”</p> <p>Tozer anamwita adui huyu anayenyakua ndani yetu “maisha ya nafsi,” na anasema hashindwi kwa kupigana zaidi bali kwa kujisalimisha. Hiyo ndiyo maana ya maneno ya Yesu, “walio maskini rohoni.” Neno “maskini,” Tozer anaeleza, linachora picha ya “ombaomba wa kawaida katika mitaa ya Yerusalemu”: mtu asiyeshikilia kitu chochote.</p> <p>Ili kuonyesha jambo hili linavyokuwa, Tozer anasimulia mojawapo ya visa vigumu kabisa katika Biblia. Abrahamu alisubiri mpaka akawa mzee ndipo akapata mwana, Isaka, akampenda kiasi kwamba kijana huyo akawa “furaha na sanamu ya moyo wake.” Kisha Mungu akamwambia Abrahamu amchukue Isaka apande naye mlimani na kumtoa kuwa sadaka. Ni kisa kinachotisha, na Tozer hajifanyi kwamba sivyo. Anamwazia yule mzee usiku ule, “ile sura iliyoinama na kushindana kwa kutetemeka akiwa peke yake chini ya nyota.” Kufikia asubuhi Abrahamu alikuwa ameamua kutii na kumtumaini Mungu kwamba angemfufua mwanawe kutoka kwa wafu.</p> <p>Mungu alimzuia kabla hajamdhuru kijana. Tozer anamwazia Mungu akimwambia Abrahamu, “kwa maana yake”: “Sikukusudia kamwe umchinje kijana kweli. Nilitaka tu kumwondoa katika hekalu la moyo wako ili nipate kutawala humo bila mpinzani.” Abrahamu alirudi nyumbani na Isaka akiwa hai na mzima, na muhtasari wa Tozer ni mojawapo ya mistari bora kabisa katika kitabu: “Alikuwa na kila kitu, lakini hakumiliki kitu. Hapo ndipo ilipo siri ya kiroho.”</p> <p>Abrahamu hakumpoteza mwanawe. Alipoteza mshiko wake. Tozer anaongeza ahadi kwa yeyote anayeogopa kuwaachilia watu anaowapenda: “Kila kitu tunachomkabidhi Yeye kiko salama, na hakuna kitu kilicho salama kweli kisichokabidhiwa kwake hivyo.” Vivyo hivyo kwa talanta zetu: “Hatuna haki zaidi ya kujisifu kwa ajili ya uwezo wa pekee kuliko kwa ajili ya macho ya buluu au misuli yenye nguvu.”</p> <p>Tufanye nini basi? Kwanza, tuache kutoa visingizio. “Yeyote anayejitetea mwenyewe atakuwa na nafsi yake kuwa mtetezi wake, wala hatakuwa na mwingine.” Kisha tuwe mahususi: “Huenda itamlazimu kuwa mahususi, kutaja vitu na watu kwa majina yao mmoja mmoja.” Tozer anasema wazi kwamba jambo hili linauma, kama jino linapong’olewa.</p> <p>Sala yake mwishoni mwa sura hii ndiyo ya kijasiri zaidi katika kitabu, kwa sababu inakiri hofu:</p> <blockquote>“Baba, nataka kukujua Wewe, lakini moyo wangu mwoga unaogopa kuviacha vitu vyake vya kuchezea. Siwezi kuachana navyo bila kutokwa damu ndani, wala sijaribu kukuficha hofu ya kuachana huko. Naja nikitetemeka, lakini naja kweli. Tafadhali ng’oa moyoni mwangu vitu vyote hivyo ambavyo nimevithamini kwa muda mrefu, navyo vimekuwa sehemu hasa ya nafsi yangu iliyo hai, ili Wewe upate kuingia na kukaa humo bila mpinzani.”</blockquote> <p>“Naja nikitetemeka, lakini naja kweli.” Huenda hiyo ndiyo sentensi yenye manufaa zaidi utakayoichukua kutoka sura hii. Kumpa Mungu vitu haimaanishi kuvitupa. Abrahamu alibaki na Isaka. Unaweza kubaki na simu yako, mchezo wako, muziki wako, marafiki zako, mipango yako. Swali ni kama vitu hivyo ndivyo vinavyokushikilia, au Mungu ndiye anayekushikilia. Huenda kuna kitu kimoja, mtu fulani, ndoto fulani, jinsi watu wanavyokuona, ambacho kingekuwa kigumu kwako kweli kukikabidhi. Hicho ndicho Tozer anachokimaanisha.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> andika, kwa jina lake, kile kitu kimoja ambacho ingekuwa vigumu zaidi kwako kumkabidhi Mungu. Kisha omba maneno ya Tozer juu yake: “Naja nikitetemeka, lakini naja kweli.” Huhitaji kujisikia jasiri. Unahitaji tu kuja.</p>",
+  "study_questions": [
+   {
+    "question": "Tozer anasema maneno “changu” na “yangu” yanaonyesha nini?",
+    "answer": "Yanaonyesha msukumo wetu wa ndani wa kumiliki. Ni maneno madogo, lakini yanaonyesha jinsi vitu vilivyohamia mahali moyoni mwetu palipo pa Mungu."
+   },
+   {
+    "question": "Abrahamu alipoteza nini kule mlimani, na alibaki na nini?",
+    "answer": "Alibaki na Isaka na kila kitu alichokuwa nacho. Alichopoteza ni mshiko wake wa kumiliki: baadaye alikuwa na kila kitu, lakini hakumiliki kitu."
+   },
+   {
+    "question": "Kwa nini Tozer anasema tunapaswa “kutaja vitu na watu kwa majina yao”?",
+    "answer": "Kwa sababu kujisalimisha kunapaswa kuwa kwa mambo mahususi. Ahadi za jumla hazigusi vitu na watu halisi ambao mioyo yetu inawang’ang’ania."
+   }
+  ],
+  "word_count": 627
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "sw"
+  ],
+  "order": 4,
+  "title": "Pazia Lisilopenyeka Nuru",
+  "body_html": "<blockquote>“Basi, ndugu, damu ya Yesu imetupa ujasiri wa kuingia patakatifu.” — Waebrania 10:19</blockquote> <p>Tozer anaifungua sura hii kwa sentensi iliyoandikwa yapata miaka elfu moja na mia sita iliyopita na Augustino: “Umetuumba kwa ajili yako Mwenyewe, na mioyo yetu haina utulivu mpaka ipate pumziko ndani yako.” Mungu alituumba kwa ajili yake mwenyewe, na hakuna kitu kingine kinachotutosha. Katekisimu moja ya zamani inakubaliana na hilo: “Kusudi Kuu la Mwanadamu ni kumtukuza Mungu na kumfurahia milele.”</p> <p>Lakini wanadamu walimkimbia Mungu, kama Adamu alivyojificha kati ya miti. Mungu yuko kila mahali, kwa hiyo hatuwezi kumkwepa kwa kweli. Tulichopoteza ni kuuhisi uwepo wake. Maisha yetu yakawa “maisha yaliyo mbali na Uwepo,” na kupotea huko ndiko “chanzo cha kutotulia kwetu kusikokoma.”</p> <p>Ili kuonyesha njia ya kurudi, Tozer anatupitisha katika hema la kukutania, lile hema kubwa ambamo Israeli waliabudu jangwani. Kwanza kulikuwa na ua wa nje wenye madhabahu. Kisha, kupitia pazia, kulikuwa na Patakatifu, palipoangazwa na kinara cha taa cha dhahabu. Kisha, nyuma ya pazia la pili lililo zito zaidi, kulikuwa na Patakatifu pa Patakatifu, ambapo uwepo wa Mungu ulikaa. Ni kuhani mkuu peke yake aliyeweza kuingia humo, mara moja kwa mwaka. Yesu alipokufa, Injili zinasema, pazia lile la Hekalu lilipasuka kutoka juu hadi chini. Njia ya kuingia katika uwepo wa Mungu sasa iko wazi kwa kila mtu. “Ni zaidi ya fundisho la kushikwa; ni maisha ya kufurahiwa kila dakika ya kila siku.”</p> <p>Basi kwa nini, Tozer anauliza, Wakristo wengi hivi wanabaki nje? “Tunahisi kwamba mwito huo ni kwa ajili yetu, lakini bado tunashindwa kukaribia, na miaka inapita nasi tunazeeka na kuchoka katika nyua za nje za hema la kukutania.” Jibu lake ni kwamba kuna pazia jingine, lililo ndani yetu. Ni “pazia lililofumwa kwa kubana la maisha ya nafsi, ambalo hatujawahi kulikiri kwa kweli.”</p> <p>Anazitaja nyuzi zake. “Kwa kuwa mahususi, dhambi za nafsi ni hizi: kujiona mwenye haki, kujihurumia, kujitegemea, kujitosheleza, kujipendeza, kujipenda, na nyingine nyingi mfano wa hizo.” Kisha unakuja mstari muhimu: “Si kitu tunachokifanya; ni kitu tulicho.”</p> <p>Dhambi hizi zinaweza kuishi kwa raha kanisani. Tozer alikuwa ameona kujitangaza miongoni mwa viongozi wa Kikristo na alihuzunika kwamba jambo hilo lilikuwa la kawaida mno hata halikuonekana tena. Nafsi, anasema, “inaweza kupigania imani ya Wanamatengenezo na kuhubiri kwa ufasaha kanuni ya wokovu kwa neema.” Tena “inaonekana kwa kweli kujilisha kwa imani sahihi, na iko nyumbani zaidi katika Mkutano wa Biblia kuliko katika kilabu cha pombe.” Anatuonya kwamba shughuli njema za kidini ni mahali pazuri kabisa pa kiburi kujificha. “Nafsi ndiyo pazia lisilopenyeka nuru linalotuficha Uso wa Mungu.”</p> <p>Huwezi kujinasua kwa kujifunza tu. Ni Mungu peke yake anayeweza kulipasua pazia hili, na Tozer hajifanyi kwamba halina maumivu. “Kufa si jambo la kufurahisha kamwe.” Kumruhusu Mungu ashughulikie kujihurumia kwako au hitaji lako la kusifiwa kunauma, kwa sababu pazia hilo ni sehemu yako. Lakini haishii kwenye maumivu: “Huja wakati ambapo kazi yake imekamilika na mhanga anayeteseka anakufa. Baada ya hapo huja utukufu na nguvu za ufufuo.” Anamalizia kwa sala:</p> <blockquote>“Bwana, njia zako ni bora kama nini, na njia za mwanadamu ni za kupotoka na za giza kama nini. Utuonyeshe jinsi ya kufa, ili tupate kufufuka tena kwa upya wa uzima. Lipasue pazia la maisha yetu ya nafsi kutoka juu hata chini kama ulivyolipasua pazia la Hekalu. Tunataka kukaribia kwa utimilifu wa imani.”</blockquote> <p>Isome orodha ile tena. Kujihurumia baada ya siku mbaya. Kujipendeza pale “likes” zinapomiminika. Kujiona mwenye haki unapojilinganisha na mtu aliyekosea. Kujitosheleza unapodhani unaweza kumudu kila kitu peke yako. Hiyo si sababu ya kukata tamaa. Ni sababu ya kuwa mkweli.</p> <p>Na angalia ni nani anayepasua. Tozer yuko wazi: “Mungu lazima atufanyie kila kitu. Sehemu yetu ni kujitoa na kutumaini.” Pazia la Hekalu lilipasuka “kutoka juu hata chini.” Njia ya kumwendea Mungu ilifunguliwa kutoka upande wa Mungu. Sehemu yako ni kuacha kulitetea pazia.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> chagua lile neno moja la “kuji-” katika orodha ya Tozer lililokuchoma zaidi. Kila usiku wiki hii, mwambie Mungu waziwazi mahali lilipojitokeza siku hiyo. Bila visingizio, bila kujichapa. Litaje tu na umkabidhi.</p>",
+  "study_questions": [
+   {
+    "question": "Pazia katika hema la kukutania lilikuwa nini, na nini kililipata?",
+    "answer": "Lilikuwa pazia zito lililotenga Patakatifu pa Patakatifu, ambapo uwepo wa Mungu ulikaa. Yesu alipokufa, pazia la Hekalu lilipasuka kutoka juu hadi chini, likafungua njia ya kumwendea Mungu kwa kila mtu."
+   },
+   {
+    "question": "Kwa mujibu wa Tozer, “pazia” lililo ndani yetu ni nini?",
+    "answer": "Ni maisha ya nafsi: kujiona mwenye haki, kujihurumia, kujitegemea, kujitosheleza, kujipendeza na kujipenda. Hayo yanatuficha uso wa Mungu."
+   },
+   {
+    "question": "Kwa nini Tozer anasema nafsi inaweza kujisikia nyumbani kanisani?",
+    "answer": "Kwa sababu kiburi kinaweza kujificha ndani ya shughuli njema za kidini. Nafsi inaweza kuitetea imani na kuhubiri neema na bado ikawa ndicho kitu kinachosimama kati yetu na Mungu."
+   }
+  ],
+  "word_count": 649
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "sw"
+  ],
+  "order": 5,
+  "title": "Onjeni Mwone",
+  "body_html": "<blockquote>“Onjeni mwone jinsi BWANA alivyo mwema! Ana heri kweli mtu anayemfanya Yeye kuwa kimbilio lake!” — Zaburi 34:8</blockquote> <p>Mungu ni nini kwako, kwa kweli? Tozer anasema kwamba kwa watu wengi, “Mungu ni hitimisho la kimantiki, si uhalisi.” Wanafikiri kwamba lazima kuna mtu aliyeumba ulimwengu: “Lazima awepo,” wasema, “kwa hiyo tunaamini kwamba yupo.” Wengine wanamjua Mungu “kwa kusikia tu,” kutoka kwa wazazi au walimu. Kwa wengine Mungu ni wazo lisilo wazi, jina jingine la wema au uzuri.</p> <p>Na Wakristo, Tozer anakiri, mara nyingi hawatofautiani sana. Wanaomba “Baba yetu,” maana yake Mungu ni Nafsi wanayoweza kumjua. Lakini “hata hivyo kwa mamilioni ya Wakristo, Mungu si halisi zaidi kuliko alivyo kwa asiye Mkristo. Wanapitia maisha wakijaribu kupenda wazo bora na kuwa waaminifu kwa kanuni tupu.”</p> <p>Biblia inazungumza kwa namna tofauti kabisa. Inatumia lugha ya hisi. “Onjeni mwone jinsi BWANA alivyo mwema!” “Kondoo walio Wangu huisikiliza sauti Yangu.” “Heri wenye mioyo safi: watamwona Mungu.” Hitimisho la Tozer ni kwamba tuna hisi za kiroho, njia za kumjua Mungu zinazofanya kazi kwa kweli kama macho na masikio yanavyofanya kazi katika ulimwengu wa kimwili. Mungu anapotoa uzima mpya, hisi hizo zinaamka. Basi kwa nini waamini wengi hivi wanaonekana kuwa na ganzi? “Jibu ni kutoamini kwetu kulikokita mizizi.”</p> <p>Kisha inakuja mojawapo ya sentensi nzuri kabisa katika kitabu: “Ufalme wa kiroho uko pande zote kutuzunguka, ukitufunika, ukitukumbatia, ukiwa kabisa ndani ya kufikiwa na utu wetu wa ndani, ukitungoja tuutambue.” Mungu hayuko mbali. “Mungu Mwenyewe yuko hapa akingoja mwitikio wetu kwa Uwepo wake.”</p> <p>Tozer anajitahidi kueleza maneno mawili. La kwanza ni “uhalisi.” Kitu halisi kipo, kiwe mtu anakifikiria au hakifikirii. Mungu ni halisi namna hiyo; kwa kweli, ni halisi kuliko kitu kingine chochote. “Moyo unaoabudu haumuumbi Yule unaomwabudu.” Neno la pili ni “kutegemea,” maana yake kukihesabu kitu kuwa kweli na kukitumainia. Na hilo si sawa na kubuni. “Kubuni si imani.” Imani haibuni kitu chochote. “Imani haiumbi kitu; inategemea tu kile ambacho tayari kipo.” Huombwi kujifanya. Unaombwa kutegemea kile kilicho kweli.</p> <p>Anawacheka kidogo wanafikra werevu wanaosema hakuna kitu kilicho halisi kweli, kisha wanaishi kana kwamba kila kitu ni halisi. “Mawazo yao yana kina cha ubongo tu, si kina cha maisha.” Mtu wa kawaida, kinyume chake, anahisi upepo na mvua usoni mwake na anajua kwamba ni halisi.</p> <p>Basi tatizo ni nini? Ulimwengu unaoonekana una kelele. “Ulimwengu wa hisi unajiingiza katika usikivu wetu mchana na usiku katika maisha yetu yote. Una kelele, unashikilia, na unajithibitisha wenyewe.” Tozer aliandika hayo mwaka 1948. “Kinachoonekana kinakuwa adui wa kisichoonekana; cha muda, adui wa cha milele.” Tumejizoeza kufikiri kwamba kile tunachokiona peke yake ndicho chenye maana. Lakini “ya kiroho ni halisi.” Na ulimwengu wa kiroho si mahali tu tunapokwenda baada ya kufa: “Si wa wakati ujao, bali ni wa sasa.” Anamalizia kwa sala fupi:</p> <blockquote>“Ee Mungu, huisha kwa uzima kila nguvu iliyo ndani yangu, ili nipate kuyashika mambo ya milele. Fumbua macho yangu nipate kuona; nipe ufahamu mkali wa kiroho; uniwezeshe kukuonja Wewe na kujua kwamba Wewe u mwema. Zifanye mbingu ziwe halisi kwangu kuliko kitu chochote cha duniani kilivyowahi kuwa. Amina.”</blockquote> <p>Fikiria ni kiasi gani cha siku yako kinatumika kuitikia mambo yanayodai usikivu wako: arifa, mitandao ya kijamii, magrupu ya gumzo, video inayofuata. Hakuna kati ya hayo lililo ovu. Lakini, kwa neno la Tozer, yana “kelele.” Yanapiga kelele. Mungu hapigi kelele. Anangoja.</p> <p>Na angalia kile ambacho Tozer haombi. Hakuombi ujitengenezee hisia, au umchore Mungu kichwani mwako mpaka aonekane halisi. Huko kungekuwa kubuni. Anakuomba utegemee: utende kwa msingi wa kile ambacho tayari ni kweli. Mungu yuko hapa, sasa, chumbani mwako, ndani ya basi lako, katika ukumbi wa mtihani. “Kila mtu lazima auchague ulimwengu wake,” anasema. Kuchagua hakumfanyi Mungu kuwa halisi. Kunakufanya uwe macho kumwelekea.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> tembea matembezi moja ya dakika kumi na tano wiki hii bila vifaa vya masikioni, simu yako ikiwa mfukoni. Unapotembea, mwambie Mungu asante kwa vitu halisi unavyoweza kuona, kusikia na kuhisi. Kisha sema, kwa utulivu, <em>Nawe pia uko hapa.</em> Huko ndiko kutegemea.</p>",
+  "study_questions": [
+   {
+    "question": "Tozer anamaanisha nini anaposema kwamba kwa watu wengi “Mungu ni hitimisho la kimantiki, si uhalisi”?",
+    "answer": "Kwamba wanaamini Mungu yupo kwa sababu wanafikiri lazima awepo, lakini hawamjui yeye mwenyewe kibinafsi."
+   },
+   {
+    "question": "Kuna tofauti gani kati ya kubuni na imani?",
+    "answer": "Kubuni hutunga picha na kujaribu kuzifanya ziwe halisi. Imani “haiumbi kitu”; inategemea kile ambacho tayari kipo."
+   },
+   {
+    "question": "Kwa nini Tozer anasema ulimwengu unaoonekana “una kelele”?",
+    "answer": "Kwa sababu daima unadai usikivu wetu kupitia hisi zetu, hivyo tunaanza kuhesabu kuwa halisi kile tunachokiona peke yake na kuusahau ulimwengu wa kiroho."
+   }
+  ],
+  "word_count": 644
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "sw"
+  ],
+  "order": 6,
+  "title": "Nami Sikujua",
+  "body_html": "<blockquote>“Ningeweza kwenda wapi ili niepukane na Roho Wako? Ningekimbilia wapi ili nijiepushe na uwepo Wako?” — Zaburi 139:7</blockquote> <p>Sura hii imejengwa juu ya kweli moja rahisi lakini kubwa mno. Ina maana gani kwamba Mungu yuko kila mahali? “Kunamaanisha tu kwamba Mungu yuko hapa. Popote tulipo, Mungu yuko hapa. Hakuna mahali, wala hapawezi kuwa na mahali, ambapo Yeye hayupo.”</p> <p>Tozer hamaanishi kwamba Mungu na maumbile ni kitu kimoja. Mungu yumo katika ulimwengu wake lakini yuko juu sana kuliko huo, yeye ni Muumba wala si kiumbe. Hata hivyo yuko karibu: “Hakuna sehemu iliyo karibu zaidi na Mungu kuliko sehemu nyingine yoyote.” Chumba chako cha kulala kiko karibu na Mungu sawasawa kabisa na kanisa kuu.</p> <p>Daudi alijaribu kuwazia kumkimbia Mungu, lakini hakuweza: “Nikipanda juu mbinguni, Wewe uko huko; nikilala Kuzimu, Wewe uko huko pia.” Basi, Tozer anauliza, kwa nini kila mtu hajastaajabishwa na jambo hili? Yakobo alitoa jibu. Akiwa peke yake nyikani, akimkimbia ndugu yake, aliota ndoto ya Mungu, akaamka na kusema, “Kumbe BWANA yuko hapa kweli, mahali hapa, nami sikujua kabisa!” Maoni ya Tozer: “Hiyo ndiyo iliyokuwa shida yake, nayo ni shida yetu. Wanadamu hawajui kwamba Mungu yuko hapa. Ingeleta tofauti kubwa kama nini kama wangejua.”</p> <p>Kwa hiyo uwepo wa Mungu na kuutambua kwetu ni mambo mawili tofauti. Kumkaribia Mungu si suala la umbali. Tozer anatumia picha kutoka maisha ya familia. Baba anaweza kusema, “Nahisi kwamba mwanangu ananikaribia zaidi kadiri anavyokua,” ingawa mwana huyo ameishi katika nyumba ile ile maisha yake yote. Anamaanisha kwamba wanaelewana zaidi. Huo ndio ukaribu tunaouhitaji: “Hatuna haja kamwe ya kupaza sauti kuvuka anga kumwita Mungu asiyekuwapo. Yeye yu karibu kuliko nafsi zetu wenyewe, karibu zaidi kuliko mawazo yetu ya siri kabisa.”</p> <p>Kisha linakuja swali gumu: kwa nini watu fulani wanaonekana kumpata Mungu kwa namna ambayo wengine hawampati? Mungu hana vipenzi. “Tofauti haiko kwa Mungu bali kwetu.” Watakatifu wakuu walitofautiana sana wao kwa wao, lakini walishiriki jambo moja, ambalo anaiita “moyo wa kupokea mambo ya kiroho,” yaani uwazi kumwelekea Mungu. “Walitofautiana na mtu wa kawaida kwa kuwa walipohisi shauku ya ndani walichukua hatua.”</p> <p>Uwazi huo, anasema, si kiasi kisichobadilika. “Unaweza kuongezwa kwa mazoezi au kuangamizwa kwa kupuuzwa.” Na hapa Tozer anasema waziwazi kuhusu Wakristo wa siku zake. Walitaka matokeo ya haraka: “Tunasoma sura yetu, tunafanya ibada zetu fupi na kuondoka mbio.” Aliona maisha ya juujuu na burudani nyingi kanisani. Lakini hawanyooshei wengine kidole peke yao. “Hakuna Mkristo aliye huru kabisa na lawama. Sote tumechangia.” Hilo linamhusu yeye pia.</p> <p>Badala ya kujitumbukiza katika mabishano, anatoa ahadi kwa yeyote anayemgeukia Mungu kwa bidii: “matokeo yatazidi chochote alichoweza kutumaini katika siku zake za upungufu na udhaifu.” Kisha anaomba kama mtu aliyeamka sasa hivi, kama Yakobo:</p> <blockquote>“Ee Mungu na Baba, natubu kwa kujishughulisha kwangu kwa dhambi na mambo yanayoonekana. Ulimwengu umekuwa nami kupita kiasi. Wewe umekuwa hapa, nami sikujua. Nimekuwa kipofu kwa Uwepo wako. Fumbua macho yangu nipate kukuona ndani yangu na kunizunguka. Kwa ajili ya Kristo, Amina.”</blockquote> <p>Mungu yupo katika ukumbi wa shule, mezani wakati wa chakula na katika chumba cha kubadilishia nguo sawasawa kabisa kama alivyo kanisani. Huhitaji kwenda mahali maalum ili uwe karibu naye. Unahitaji tu kuamka na kumtambua pale ulipo.</p> <p>Na angalia kile Tozer anachosema kuhusu mazoezi. Uwazi kumwelekea Mungu ni kama msuli, au kama kujifunza kupiga ala ya muziki. Mstari mmoja wa sekunde thelathini kabla hujatoka mbio ni bora kuliko kutokuwa na kitu, lakini kinachoukuza ni kuitikia unapohisi mvuto ule: kusimama, kugeuka, kusikiliza kwa makini. Watakatifu hawakuwa watu wa aina tofauti. Walichukua hatua tu kuhusu ile shauku.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> chagua mahali patatu pa kawaida utakapokuwa wiki hii, kama kituo cha basi, foleni ya chakula cha mchana au chumba chako cha kulala. Kila mara unapokuwa hapo, simama kidogo na useme maneno ya Yakobo moyoni mwako, yakiwa yamebadilishwa ili yamalizike kwa namna sahihi: <em>Kumbe BWANA yuko hapa kweli, mahali hapa, nami najua.</em></p>",
+  "study_questions": [
+   {
+    "question": "Tozer anasema uwepo wa Mungu unamaanisha nini “katika uzoefu wa moja kwa moja wa Kikristo”?",
+    "answer": "Unamaanisha tu kwamba Mungu yuko hapa, popote tulipo. Hakuna mahali ambapo yeye hayupo."
+   },
+   {
+    "question": "Kwa mujibu wa Tozer, shida ya Yakobo ilikuwa nini?",
+    "answer": "Mungu alikuwa pamoja naye muda wote, lakini hakujua. Alisema, “Kumbe BWANA yuko hapa kweli, mahali hapa, nami sikujua kabisa!”"
+   },
+   {
+    "question": "“Moyo wa kupokea mambo ya kiroho” ni nini, na unakuaje?",
+    "answer": "Ni uwazi na utayari wa kumwitikia Mungu. Unakua kwa kutumiwa, kwa kuchukua hatua juu ya shauku ya kumtaka Mungu tunapoihisi, na unanywea unapopuuzwa."
+   }
+  ],
+  "word_count": 627
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "sw"
+  ],
+  "order": 7,
+  "title": "Bwana, Unifundishe Kusikiliza",
+  "body_html": "<blockquote>“Mwanzoni alikuwako Neno, na Neno alikuwa pamoja na Mungu, na Neno alikuwa Mungu.” — Yohana 1:1</blockquote> <p>Yohana anamwita Yesu “Neno.” Kwa nini? Tozer anasema kwamba neno ndilo njia unayoeleza unachokifikiri, kwa hiyo kumwita Mwana wa Mungu Neno kunatuambia kwamba Mungu ni Mungu wa aina inayonena. Wala si zamani tu. “Mungu ananena. Si kwamba Mungu alinena, bali Mungu ananena. Kwa asili yake Yeye hunena bila kukoma.”</p> <p>Hivi, anasema, ndivyo ulimwengu unavyoweza kuwepo kabisa. “Maelezo mafupi kabisa ya chanzo cha ulimwengu, na ya pekee yanayotosheleza, ni haya: ‘Alihitaji tu kusema, na ikawa.’” (Hayo ni maelezo ya jinsi ulimwengu ulivyoanza.) “Hapo mwanzo alinena na kisichokuwako, nacho kikawa kitu.” Katika Mwanzo 1 yote mtindo ule ule unajirudia: Mungu akasema, ikawa hivyo.</p> <p>Biblia ni Neno la Mungu lililoandikwa, na Tozer anaithamini sana. Lakini iko hai kwa sababu Mungu bado ananena kupitia kwayo: “Ni Sauti iliyopo sasa inayolifanya Neno lililoandikwa kuwa na uweza wote. La sivyo lingelala usingizini, limefungiwa ndani ya majalada ya kitabu.”</p> <p>Anadhani sauti ya Mungu inamfikia kila mtu, hata watu ambao hawajawahi kufungua Biblia. Katika Mithali, hekima inachorwa kama mwanamke anayepaza sauti mitaani: “Ninawaita ninyi, watu wote.” Kisha anaongeza mstari wa kusikitisha: “Msiba ni kwamba hali yetu ya milele inategemea kusikia kwetu, nasi tumeyazoeza masikio yetu yasisikie.”</p> <p>Mungu aliponena kutoka mbinguni kwa Yesu, baadhi ya watu waliosimama pale walilieleza kwa namna nyingine. Walisema kwamba “imenguruma.” Tozer anadhani nasi tunafanya vivyo hivyo. “Tuko tayari zaidi kueleza kuliko kuabudu.” Hata hivyo, anasema, karibu kila mtu amepata nyakati zilizo vigumu kuzieleza: “hisia ya ghafla ya upweke, au hisia ya kustaajabu au ya kicho mbele ya ukubwa wa ulimwengu.” Anapendekeza kwamba nyakati hizo huenda ni Mungu akijaribu kupata usikivu wetu.</p> <p>Anakisia hata kwamba kila kitu kizuri ambacho wanadamu wamekiumba, muziki, mashairi, sanaa, ni jibu lenye kasoro kwa sauti hiyo. Kisha anakiri kwamba ni wazo lake mwenyewe tu. “Ni imani yangu mwenyewe (na hapa sitajisikia vibaya kama hakuna atakayenifuata).” Na tena: “Lakini waweza kuwa Mkristo mzuri bila kukubali hoja yangu.” Pamoja na ukali wake wote, Tozer anajua tofauti kati ya Biblia na maoni yake mwenyewe.</p> <p>Analolijua kwa hakika ni hili: “Sauti ya Mungu ni Sauti ya kirafiki.” Tatizo ni kelele. “Dini imeukubali uzushi wa kutisha kwamba kelele, ukubwa, shughuli nyingi na majivuno humfanya mtu kuwa mpendwa kwa Mungu.” Lakini Mungu bado anasema, “Komeni, mkiri kwamba Mimi ni Mungu.” Kwa hiyo: tulia, kaa peke yako, fungua Biblia yako. Mwanzoni huenda ukahisi tu “mlio kama wa Uwepo ukitembea bustanini.” Kisha sauti. Kisha maneno yaliyo ukurasani yanakuwa “yenye joto na ya karibu na wazi kama neno la rafiki mpendwa.”</p> <p>Anataka tuisome Biblia si tu kama kitabu kilichonenwa zamani, bali kama kitabu kinachonena sasa. “Njoo mara moja kwa Biblia iliyo wazi ukitarajia ikunenee.” Naye anaomba, mwaka 1948, kana kwamba anaishi leo:</p> <blockquote>“Bwana, unifundishe kusikiliza. Nyakati hizi zimejaa kelele, na masikio yangu yamechoka kwa milio elfu ya kelele inayoyashambulia bila kukoma. Unipe roho ya yule kijana Samweli aliposema Kwako, ‘Sema, kwa maana mtumishi Wako anasikiliza.’ Nikusikie Wewe ukinena moyoni mwangu. Nizoee mlio wa Sauti yako, ili milio yake inijulikane milio ya dunia itakapofifia na mlio pekee utakuwa muziki wa Sauti yako inayonena. Amina.”</blockquote> <p>Ikiwa Tozer aliuona mwaka 1948 kuwa na kelele, fikiria angesemaje kuhusu simu inayolia mara mia kwa siku. “Masikio yangu yamechoka” huenda ndio mstari unaogusa maisha yetu zaidi katika kitabu chote. Na angalia ni nani anayetaka kufanana naye: Samweli, aliyekuwa kijana mdogo Mungu alipomwita kwa mara ya kwanza.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> weka simu yako katika chumba kingine kwa dakika kumi. Fungua Biblia yako kwenye sehemu fupi (1 Samweli 3 ni nzuri) na uisome polepole, “ukitarajia ikunenee.” Andika sentensi moja iliyokugusa, na umwulize Mungu anamaanisha nini kwayo.</p>",
+  "study_questions": [
+   {
+    "question": "Tozer anamaanisha nini kwa kusema “Si kwamba Mungu alinena, bali Mungu ananena”?",
+    "answer": "Kwamba Mungu hakunena mara moja tu zamani kisha akanyamaza. Ni asili yake kunena, naye bado ananena, ikiwa ni pamoja na kupitia Biblia."
+   },
+   {
+    "question": "Umati ulimaanisha nini uliposema kwamba “imenguruma”?",
+    "answer": "Waliieleza sauti ya Mungu kama tukio la kawaida la maumbile. Tozer anasema mara nyingi nasi tunafanya vivyo hivyo: tuko tayari zaidi kueleza kuliko kuabudu."
+   },
+   {
+    "question": "Tozer anapendekeza tuanzeje kumsikia Mungu?",
+    "answer": "Kwa kutulia na kukaa peke yetu, ikiwezekana Biblia ikiwa imefunguliwa, na kuisoma tukitarajia Mungu anene, kama rafiki angenena."
+   }
+  ],
+  "word_count": 598
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "sw"
+  ],
+  "order": 8,
+  "title": "Kutazama kwa Nafsi",
+  "body_html": "<blockquote>“Tumkazie macho Yesu, kiongozi aliyetutangulia katika imani na anayeikamilisha.” — Waebrania 12:2</blockquote> <p>Mwazie mtu anayesoma Biblia kwa mara ya kwanza. Tozer anasema jambo moja lingemrukia upesi: imani ni muhimu mno. “Hakuna anayeweza kumpendeza Mungu bila imani.” Kwa hiyo ni kawaida kuuliza, “Imani ni nini?” Na mara baada ya hapo linakuja swali la kutisha: “Je, mimi nina imani?”</p> <p>Majibu mengi hayamvutii Tozer. Walimu wengine wanasimulia hadithi za maombi yaliyojibiwa kuhusu afya au fedha. Wengine wanarundika falsafa, “wakiuchonga unywele mwembamba wa imani uwe mwembamba zaidi na zaidi hata mwishowe unatoweka.” Biblia haiifafanui imani kwa kiasi kikubwa; inaionyesha imani ikifanya kazi. Kama anavyosema, akiazima msemo wa zamani: “Ni afadhali niitumie imani kuliko kujua fasili yake.”</p> <p>Kwa hiyo anakwenda kwenye kisa. Katika Hesabu 21, Waisraeli walimnung’unikia Mungu jangwani, na nyoka wenye sumu wakaja kati yao. “Nyoka hao wakawauma watu, na Waisraeli wengi wakafa.” Mungu alimwambia Musa atengeneze nyoka wa shaba na kumtundika juu ya nguzo: “Mtu yeyote aliyeumwa anaweza kumtazama, naye ataishi.” Karne nyingi baadaye Yesu alikielekeza kisa hicho hicho: “Musa alimwinua nyoka nyikani, na vivyo hivyo Mwana wa Adamu lazima ainuliwe, ili kila anayeamini awe na uzima wa milele ndani Yake.”</p> <p>Ugunduzi wa Tozer ni kwamba kutazama na kuamini ni kitu kimoja. “‘Kumtazama’ nyoka wa Agano la Kale ni sawasawa na ‘kumwamini’ Kristo wa Agano Jipya.” Fasili yake inafuata: “imani ni kutazama kwa nafsi kumwelekea Mungu aokoaye.” Wala si jambo la mara moja tu. “Imani si tendo la mara moja, bali ni kutazama kwa moyo kusikokoma kumwelekea Mungu wa Utatu.”</p> <p>Je, vipi kuhusu mambo yanayotuvuruga? Tozer anazungumza kwa uhalisia. Moyo wako ukiisha kumgeukia Yesu, hata usikivu wako unapotangatanga, unarudi, “kama ndege aliyetangatanga anayerudi dirishani pake.” Mungu anajua mwelekeo uliouchagua, naye “hutoa nafasi inayopasa kwa ajili ya mambo elfu ya kutusumbua yanayotuzunguka.”</p> <p>Hii ndiyo sehemu inayoweka huru zaidi. “Imani ndiyo wema usiojitazama kuliko wema wote.” Ni kama jicho, “linaloona kila kitu kilicho mbele yake na kamwe halijioni lenyewe.” “Tunapomtazama Mungu hatujioni wenyewe—ni kuondolewa kwa heri.” Ikiwa umetumia miaka mingi ukijaribu kujirekebisha na kushindwa, kuna faraja katika jambo hili: acha “kuichezea nafsi yako” na umtazame Yesu. Unapomtazama yeye, Mungu anafanya kazi ndani yako.</p> <p>Na kwa kuwa imani ni kutazama, mtu yeyote anaweza kuitumia, wakati wowote, mahali popote. Huhitaji vifaa vyovyote, siku maalum wala jengo maalum. “Mtu hayuko karibu zaidi na Kristo Jumapili ya Pasaka kuliko alivyo, tuseme, Jumamosi, Agosti 3, au Jumatatu, Oktoba 4.” Unaweza kufanya hivyo ukiwa “kitandani katika behewa la Pullman au kiwandani au jikoni” (behewa la Pullman lilikuwa behewa la treni lenye vitanda vya kulalia). Je, huo ni ubinafsi? Hapana. Tozer anasema kwamba piano mia moja zote zikirekebishwa kwa uma mmoja wa kurekebishia sauti, mwishowe zinapatana sauti zenyewe kwa zenyewe. Wakristo ambao kila mmoja anamtazama Kristo wanakaribiana zaidi wao kwa wao pia.</p> <p>“Macho ya nafsi yanayotazama nje yanapokutana na macho ya Mungu yanayotazama ndani, mbingu imeanza papa hapa duniani.” Kisha anaomba:</p> <blockquote>“Ee Bwana, nimesikia neno jema linalonialika nitazame mbali Kwako na kutosheka. Moyo wangu unatamani kuitikia, lakini dhambi imeyatia giza macho yangu hata ninakuona Wewe kwa ufinyu tu. Upendezwe kunisafisha katika damu yako mwenyewe ya thamani, na kunifanya safi ndani, ili nipate kukutazama kwa macho yasiyofunikwa siku zote za safari yangu ya duniani.”</blockquote> <p>Ikiwa umewahi kulala macho wazi ukijiuliza kama una imani “ya kutosha,” jibu la Tozer ni hili: acha kuikodolea macho imani yako. Badala yake mtazame Yesu. Imani inayojikagua kila mara ni kama kujaribu kuliona jicho lako mwenyewe. Na ikiwa akili yako inatangatanga katika maombi kila baada ya sekunde chache, hujashindwa. Wewe ndiye yule ndege. Ruka urudi dirishani.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> kila mara unapofungua simu yako leo, kabla hujafungua chochote, vuta pumzi moja na uelekeze usikivu wako kwa Yesu. Basi. Mtazamo mmoja. Kufikia jioni utakuwa umefanya hivyo mara nyingi sana, nawe utakuwa umeielewa sura hii ya Tozer kuliko fasili yoyote ingeweza kukufundisha.</p>",
+  "study_questions": [
+   {
+    "question": "Nyoka wa shaba katika Hesabu 21 anatufundisha nini kuhusu imani?",
+    "answer": "Kwamba kuamini ni kama kutazama. Waisraeli walioumwa waliishi kwa kumtazama nyoka aliyetundikwa juu ya nguzo, na Yesu alisema kila anayemwamini yeye, aliyeinuliwa msalabani, ana uzima wa milele."
+   },
+   {
+    "question": "Kwa nini Tozer anaifananisha imani na jicho?",
+    "answer": "Kwa sababu jicho linaona kila kitu kilicho mbele yake lakini kamwe halijioni lenyewe. Imani inamtazama Mungu na haijishughulishi sana na nafsi yake."
+   },
+   {
+    "question": "Picha ya piano mia moja inamaanisha nini?",
+    "answer": "Ikiwa kila moja imerekebishwa kwa uma ule ule wa kurekebishia sauti, zote zinapatana sauti zenyewe kwa zenyewe. Wakristo ambao kila mmoja anamtazama Kristo nao wanavutwa kukaribiana."
+   }
+  ],
+  "word_count": 624
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "sw"
+  ],
+  "order": 9,
+  "title": "Uinuliwe Juu",
+  "body_html": "<blockquote>“Ee Mungu, uinuliwe juu ya mbingu; utukufu Wako na uenee juu ya dunia yote.” — Zaburi 57:5</blockquote> <p>Kila kitu hufanya kazi vizuri kikiwa mahali pake panapofaa, na Tozer anasema ndivyo ilivyo kwa wanadamu pia. Taabu yetu kubwa kuliko zote ni “kuteguka kwa kimaadili kwa kina,” kama bega lililotoka mahali pake. Hatuko mahali petu mbele za Mungu. “Kimsingi wokovu ni kurejeshwa kwa uhusiano ulio sawa kati ya mwanadamu na Muumba wake.”</p> <p>Ili ujue umesimama wapi, unahitaji kitovu kisichobadilika. Mungu ndiye kitovu hicho. Mungu alipomjulisha Musa jina lake, alijiita “NIKO.” Tozer analipenda jambo hili: “Anaponena katika nafsi ya kwanza husema, ‘NIKO’; tunaponena juu yake tunasema, ‘Yeye yuko’; tunaponena naye tunasema, ‘Wewe uko.’”</p> <p>Kisha anatoa jaribio. Watu wengi husema Mungu ni wa kwanza. Lakini waweke katika uchaguzi halisi, “kati ya Mungu na fedha, kati ya Mungu na watu, kati ya Mungu na tamaa ya kujiendeleza, Mungu na nafsi, Mungu na upendo wa kibinadamu, na Mungu atachukua nafasi ya pili kila mara.” Si yale tunayoyasema yanayoonyesha ni nani aliye juu. Ni yale tunayoyachagua, siku baada ya siku.</p> <p>Jibu limo katika neno moja la Zaburi: “uinuliwe.” Tozer analiita “ufunguo mdogo wa kufungua mlango wa hazina kubwa za neema.” Ukiisha kulimaanisha kwa kweli, “matatizo elfu madogo yatatatuliwa mara moja.”</p> <p>Je, kumweka Mungu wa kwanza kunakufanya uwe mdogo? Hapana. “Katika kumtukuza Mungu juu ya yote anaona heshima yake mwenyewe iliyo kuu kuliko zote ikitegemezwa.” Kila mtu anatumikia kitu fulani. Yesu alisema, “Kila anayeendelea kutenda dhambi ni mtumwa wa dhambi.” Uchaguzi ni kati ya “msimamizi katili wa watumwa” na “Bwana mwema na mpole ambaye nira yake haiumizi.”</p> <p>Wakati mmoja Mungu alimwambia kuhani Eli, “nitawaheshimu wanaoniheshimu.” Wana wa Eli hawakumheshimu, na kisa kile kiliishia katika msiba: waliuawa vitani, naye Eli akaanguka akafa. Kinyume chao Tozer anawaweka watu kama Abrahamu na Daudi, waliojaribu kumheshimu Mungu pamoja na kasoro zao zote. “Haukuwa ukamilifu, bali nia takatifu, iliyoleta tofauti.”</p> <p>Wakati mmoja Yesu aliuliza, “Mnawezaje kuamini? Mnapokea utukufu kutoka kwa kila mmoja wenu, lakini utukufu unaotoka kwa Mungu pekee hamuutafuti.” Tozer anadhani kwamba kutamani kukubalika na watu kunaweza kuifanya imani isiwezekane. Naye anakiri hofu moja: “ni kwamba huenda nikaishawishi akili kabla Mungu hajaweza kuupata moyo.” Unaweza kukubaliana na haya yote na bado usiyatende. “Mungu anatutaka sote kabisa, wala hatapumzika mpaka atupate wote.” Kwa hiyo anaomba, mstari kwa mstari, juu ya kila sehemu ya maisha yake:</p> <blockquote>“Ee Mungu, uinuliwe juu ya mali zangu. Hakuna kitu chochote cha hazina za dunia kitakachoonekana kuwa cha thamani kwangu ikiwa tu Wewe utatukuzwa katika maisha yangu. Uinuliwe juu ya urafiki wangu. Nimeazimia kwamba Wewe utakuwa juu ya yote, hata ikinilazimu kusimama nimeachwa na peke yangu katikati ya dunia. Uinuliwe juu ya starehe zangu. Hata ikimaanisha kupoteza starehe za mwili na kubeba misalaba mizito nitaishika nadhiri yangu niliyoiweka leo mbele zako. Uinuliwe juu ya sifa yangu. Unifanye niwe na shauku ya kukupendeza Wewe hata ikiwa kwa sababu hiyo nitazama gizani na jina langu kusahauliwa kama ndoto. Inuka, Ee Bwana, hadi mahali pako panapofaa pa heshima, juu ya matamanio yangu, juu ya ninayoyapenda na nisiyoyapenda, juu ya jamaa yangu, afya yangu na hata uhai wangu wenyewe. Nipungue ili Wewe uzidi, nishuke ili Wewe upande juu.”</blockquote> <p>Hiyo ni sala ya gharama kubwa, na Tozer anataka tumaanishe “kila kitu tunachosema.” “Juu ya urafiki wangu” huenda ukawa mstari mgumu zaidi kwako. Au “sifa yangu,” au “matamanio yangu.” Hiyo ni sawa. Omba mistari unayoweza kuimaanisha leo, na umwambie Mungu kwa uaminifu ni ipi ambayo bado huwezi kuiomba. Nia takatifu, Tozer anasema, ndiyo Mungu anayoitazama.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> chukua mstari mmoja wa sala ya Tozer kila siku wiki hii: mali, urafiki, starehe, sifa, matamanio, familia. Kila asubuhi, omba mstari huo mmoja na ujiulize ingekuwaje Mungu awe wa kwanza katika eneo hilo leo.</p>",
+  "study_questions": [
+   {
+    "question": "Tozer anadhani kuna nini kibaya kwa wanadamu katika kiwango cha ndani kabisa?",
+    "answer": "Hatuko mahali petu katika uhusiano wetu na Mungu, yaani “kuteguka kwa kimaadili.” Wokovu unaurudisha sawa uhusiano huo wa Muumba na kiumbe."
+   },
+   {
+    "question": "Tozer anatoa jaribio gani la kujua ni nani hasa aliye wa kwanza katika maisha yetu?",
+    "answer": "Machaguo yetu halisi. Tunapolazimika kuchagua kati ya Mungu na fedha, kukubalika na watu, tamaa ya kujiendeleza, nafsi au upendo wa kibinadamu, machaguo yetu yanaonyesha kama Mungu ni wa kwanza kweli."
+   },
+   {
+    "question": "Kwa nini Tozer anaogopa kwamba huenda “akaishawishi akili kabla Mungu hajaweza kuupata moyo”?",
+    "answer": "Kwa sababu unaweza kukubali kwamba Mungu anapaswa kuwa wa kwanza bila mapenzi yako kujisalimisha kwa kweli. Alitaka mtu mzima, si kukubali tu kwa akili."
+   }
+  ],
+  "word_count": 610
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "sw"
+  ],
+  "order": 10,
+  "title": "Si Kitu cha Maana Sana",
+  "body_html": "<blockquote>“Heri walio wapole: watairithi dunia.” — Mathayo 5:5</blockquote> <p>Unataka maelezo ya jamii ya wanadamu? Tozer anasema, chukua Heri, ile orodha ya Yesu ya wale waliobarikiwa, kisha uigeuze ndani nje. “Badala ya umaskini wa roho tunapata kiburi cha aina mbaya kuliko zote; badala ya wenye kuhuzunika tunapata wanaotafuta anasa; badala ya upole, majivuno.” Badala ya wapatanishi, watu “wagomvi wenye uchungu.” Na hilo linatufanya tuwe na huzuni. “Kiburi, majivuno, uchungu, mawazo mabaya, chuki, tamaa: hivi ndivyo vyanzo vya maumivu mengi zaidi ya kibinadamu kuliko magonjwa yote yaliyowahi kuutesa mwili wa kufa.”</p> <p>Yesu hakuwa akibahatisha. “Hatoi maoni; Yesu hakuwahi kutamka maoni. Hakuwahi kukisia; alijua, naye anajua.”</p> <p>Yesu alieleza maana ya “mpole” baadaye katika Mathayo: “Njooni Kwangu, nyote mliochoshwa na kazi ngumu na kuelemewa na mizigo mizito, Nami nitawapa pumziko. Vaeni nira Yangu shingoni mwenu, mjifunze kutoka Kwangu, kwa kuwa ni mpole na moyo Wangu ni mnyenyekevu.” Mzigo anaoumaanisha Yesu, Tozer anasema, uko ndani yetu. Na pumziko si jambo jingine la kujitahidi kulifikia: “Si kitu tunachokifanya, ni kile kinachotujia tunapoacha kufanya.”</p> <p>Mzigo wa kwanza ni kiburi. “Jifikirie mwenyewe kama sehemu kubwa ya huzuni yako haijatokana na mtu kukusema kwa dharau.” Tozer anawaeleza watu “wakiumia chini ya kila dharau wanayoidhania, wakigaagaa bila usingizi ikiwa mwingine amependelewa kuliko wao.”</p> <p>Mtu mpole analishughulikia jambo hili kwa ucheshi, akijisemea hivi: “Lo, kwa hiyo umepuuzwa? Wamemweka mtu mwingine mbele yako? Wamenong’ona kwamba kumbe wewe si kitu cha maana sana? Na sasa unajisikia kuumizwa kwa sababu ulimwengu unasema juu yako mambo yaleyale hasa uliyokuwa ukiyasema juu yako mwenyewe?” Kisha: “Haya, jinyenyekeze, na uache kujali watu wanafikiri nini.”</p> <p>Upole si udhaifu. “Mtu mpole si panya wa kibinadamu anayeteswa na hisia ya kuwa duni.” Anaweza kuwa “jasiri kama simba na hodari kama Samsoni.” Anajua kwamba ni dhaifu akiwa peke yake, lakini anajua pia kwamba “machoni pa Mungu yeye ni wa maana kuliko malaika.” Tozer anampa kauli mbiu: “Ndani yake mwenyewe, si kitu; ndani ya Mungu, kila kitu.” Kwa hiyo anaacha kujitetea. “Atafurahi kumwacha Mungu amtetee.”</p> <p>Mzigo wa pili ni kujifanya. “Hofu ya kugunduliwa inatafuna kama panya ndani ya mioyo yao.” Tajiri anaogopa kwamba mavazi yake au gari lake vitaonekana duni vikilinganishwa na vya mtu mwingine. Matangazo ya biashara, anasema, yanachezea “daima tamaa hii ya kuonekana vile tusivyo.” Watoto wadogo, kinyume chake, “hawajilinganishi; wanapata furaha ya moja kwa moja kutokana na walicho nacho.” Kujilinganisha kunakuja baadaye, na wivu pia.</p> <p>Yesu anatoa pumziko kutoka katika hayo yote, “faraja ya heri inayokuja tunapojikubali jinsi tulivyo na kuacha kujifanya.” Wala hatuubebi peke yetu. “Anaiita ‘nira yangu,’ naye hutembea upande mmoja wakati sisi tunatembea upande mwingine.” Sala ya Tozer ni fupi na ya kitoto:</p> <blockquote>“Bwana, unifanye kama mtoto. Uniokoe na msukumo wa kushindana na mwingine kwa ajili ya nafasi au hadhi au cheo. Ningependa kuwa mnyofu na asiye na hila kama mtoto mdogo. Uniokoe na kujionyesha na kujifanya. Unisamehe kwa kujifikiria mwenyewe. Unisaidie nijisahau na kupata amani yangu ya kweli katika kukutazama Wewe. Ili upate kuyajibu maombi haya najinyenyekeza mbele zako. Uweke juu yangu nira yako laini ya kujisahau ili kwa hiyo nipate pumziko. Amina.”</blockquote> <p>Huenda unaijua mizigo hii vizuri. Kutochaguliwa. Kuachwa nje ya grupu la gumzo. Kuona nyakati bora za kila mtu mwingine kwenye skrini yako na kimya kimya kujipima dhidi yao. Kurekebisha jinsi unavyoonekana kabla mtu yeyote hajakuona. Hilo linachosha, na hukukusudiwa kamwe kulibeba. Upole haimaanishi kujichukia; unamaanisha kwamba wewe ni wa thamani mno kwa Mungu kiasi kwamba unaweza kuacha kuhitaji kila mtu mwingine akubaliane na hilo.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> wakati ujao utakapojisikia umepuuzwa au umeachwa nje, jaribu mbinu ya Tozer: jijibu kwa ucheshi kidogo wa upole, kisha mwambie Mungu, <em>Wewe unaweza kunitetea. Ninaliweka chini jambo hili.</em> Na kwa wiki moja, usichapishe wala usitume kitu chochote ambacho kusudi lake kuu ni kukufanya uonekane bora kuliko ulivyo.</p>",
+  "study_questions": [
+   {
+    "question": "Tozer anasema jamii ya wanadamu inafananaje?",
+    "answer": "Kama Heri zilizogeuzwa ndani nje: kiburi badala ya umaskini wa roho, majivuno badala ya upole, ugomvi badala ya kuleta amani."
+   },
+   {
+    "question": "Je, upole ni sawa na udhaifu au kujiona duni?",
+    "answer": "Hapana. Mtu mpole anaweza kuwa “jasiri kama simba.” Anajua kwamba yeye si kitu ndani yake mwenyewe lakini ni kila kitu ndani ya Mungu, kwa hiyo anaacha kujitetea na kumwacha Mungu amtetee."
+   },
+   {
+    "question": "“Mzigo wa kujifanya” ni nini?",
+    "answer": "Ni juhudi isiyokoma ya kuonekana bora kuliko tulivyo na hofu ya kugunduliwa. Yesu anatoa pumziko kutoka kwake tunapojikubali jinsi tulivyo na kuacha kujifanya."
+   }
+  ],
+  "word_count": 614
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-pursuit-of-god-teens",
+   "sw"
+  ],
+  "order": 11,
+  "title": "Ulimwengu Wote Patakatifu",
+  "body_html": "<blockquote>“Basi, mnapokula, mnapokunywa, chochote mnachofanya, fanyeni kila kitu kwa ajili ya utukufu wa Mungu.” — 1 Wakorintho 10:31</blockquote> <p>Sura ya mwisho ya Tozer inashughulikia tatizo lililofichika. Tunayagawa maisha katika masanduku mawili. Sanduku moja ni “takatifu”: kuomba, kusoma Biblia, kuimba, kwenda kanisani. Sanduku lingine ni “la kidunia”: “kula, kulala, kufanya kazi, kushughulikia mahitaji ya mwili.” Haya ya pili tunayafanya “bila kupenda,” wakati mwingine “tukimwomba Mungu radhi kwa kile tunachokiona kuwa upotevu wa wakati na nguvu.” Matokeo yake? Watu “wanajaribu kutembea juu ya kamba iliyokazwa kati ya falme mbili na hawapati amani katika yoyote kati yake.”</p> <p>Tozer anadhani mgawanyo huo ni wa uongo. Yesu alisema, “wakati wote nafanya yale yanayompendeza.” Paulo aliwaambia Wakristo wafanye kila kitu kwa ajili ya utukufu wa Mungu, na kwa makusudi alitaja kula na kunywa, mambo ya kawaida kabisa yaliyopo. “Ikiwa matendo haya duni ya kinyama yanaweza kufanywa hata yamheshimu Mungu, basi inakuwa vigumu kuwaza tendo lolote lisiloweza.” (Dhambi, Tozer yuko wazi, haiwezi kamwe kumheshimu Mungu; anamaanisha mambo ya kawaida na mema.)</p> <p>Kwa hiyo kwa mtu aliyeyakabidhi maisha yake kwa Mungu, “kila tendo la maisha yake ni, au linaweza kuwa, takatifu kweli kama maombi au ubatizo au Meza ya Bwana.” Kila kitu kinainuliwa. Jibu, mazoea ya zamani yanapokusumbua, ni kumtolea Mungu kila sehemu ya siku na kuamini kwamba anaikubali, pamoja na “maombi elfu ya kimawazo tunapoendelea na kazi ya kuishi.”</p> <p>Ndivyo ilivyo pia kwa mahali. Zamani Mungu aliwafundisha Israeli utakatifu kupitia siku takatifu na hema takatifu, lakini Yesu alisema waabudu wa kweli wangeabudu “katika roho na kweli.” Kisha Tozer analikosoa Kanisa Katoliki la Roma, na hata duru zake mwenyewe za Wakristo wa kimsingi (Fundamentalists), kwa kuzihesabu siku na mahali fulani kuwa takatifu zaidi kuliko vingine, kama vile “Kwaresima” na “Wiki Takatifu.” Anasema ananena “kwa upendo wote.” Wakristo wengi wanyofu, Wakatoliki na Waprotestanti, huyashika majira hayo kwa furaha, na huhitaji kukubaliana naye katika jambo hilo ili kupokea hoja yake kuu: Mungu anaweza kukutana nawe mahali popote.</p> <p>Si kila kitu kina umuhimu sawa. “Kushona hema kwa Paulo hakukuwa sawa na kuandika kwake Waraka kwa Warumi, lakini vyote viwili vilikubaliwa na Mungu.” Na tena: “kupanda bustani kunaweza kuwa tendo takatifu kama kumvuta mtu kwa Kristo.” Ni nini kinacholeta tofauti? “Si kile mtu anachokifanya kinachoamua kama kazi yake ni takatifu au ya kidunia, ni kwa nini anakifanya. Nia ndiyo kila kitu.” Kwa mtu kama huyo, “kuishi kwenyewe kutakuwa sakramenti na ulimwengu wote patakatifu.”</p> <p>Sala yake ya mwisho inakusanya kitabu chote pamoja: kutumaini, kujisalimisha, kutomiliki kitu, Uwepo, Sauti, pumziko, na kila tendo kama ibada:</p> <blockquote>“Bwana, ningependa kukutumaini kabisa; ningependa kuwa wako kikamilifu; ningependa kukutukuza juu ya yote. Natamani nisiwe na hisia ya kumiliki kitu chochote nje yako. Nataka daima kuufahamu Uwepo wako unaonifunika na kuisikia Sauti yako inayonena. Natamani kuishi katika unyofu wa moyo wenye pumziko. Nataka kuishi kikamilifu katika Roho hata mawazo yangu yote yawe kama uvumba mtamu unaopanda Kwako na kila tendo la maisha yangu liwe tendo la ibada.”</blockquote> <p>Neno moja la kweli kuhusu Tozer mwenyewe. Waandishi wa wasifu wake hawafichi kwamba njaa yake ya Mungu ilimfanya awe mbali na mke wake na watoto wao saba. Sura yake mwenyewe ya mwisho inaonyesha njia iliyo bora zaidi: muda pamoja na familia yako si kitu kinachokuvuruga kutoka kwa Mungu, bali ni sehemu ya kumwabudu. Tozer alifariki huko Toronto tarehe 12 Mei 1963 na akazikwa huko Akron, Ohio, chini ya jiwe rahisi linalomwita Mtu wa Mungu. Hilo ni jina jema kuitwa. Uwe mmoja wao hata mezani wakati wa chakula.</p> <p>Jumanne yako ina maana. Kazi za shule, mazoezi, kuosha vyombo, kumsikiliza rafiki anayepitia magumu: yakifanywa kwa ajili ya Mungu, ni matakatifu kama chochote unachokifanya Jumapili. Mungu anangoja katikati ya maisha yako ya kawaida.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> chagua kazi inayochosha zaidi uliyo nayo wiki hii, kama kazi ya nyumbani, kipindi cha kujisomea au safari ndefu. Kabla hujaanza, mwambie Mungu, <em>Hii ni kwa ajili yako.</em> Kisha ifanye vizuri. Baadaye, rudi kwenye ile sentensi uliyoiandika mwanzoni mwa kitabu hiki na uone kama imebadilika.</p>",
+  "study_questions": [
+   {
+    "question": "Mgawanyo wa “takatifu na kidunia” ni nini?",
+    "answer": "Ni kuyagawa maisha katika shughuli takatifu kama maombi na kanisa, na shughuli za kawaida kama kula, kufanya kazi na kulala, na kuhisi kwamba aina ya kwanza peke yake ndiyo inayompendeza Mungu."
+   },
+   {
+    "question": "Kwa mujibu wa Tozer, ni nini kinachoifanya kazi ya kawaida kuwa takatifu?",
+    "answer": "Nia. “Si kile mtu anachokifanya... ni kwa nini anakifanya.” Kazi inayofanywa kwa ajili ya Mungu ni ibada."
+   },
+   {
+    "question": "Sala ya mwisho ya Tozer inakusanya nini pamoja?",
+    "answer": "Kitabu chote: kumtumaini Mungu, kuwa wake kabisa, kumtukuza juu ya yote, kutomiliki kitu nje yake, kuujua Uwepo wake, kuisikia Sauti yake, kuishi bila kujifanya, na kulifanya kila tendo kuwa ibada."
+   }
+  ],
+  "word_count": 648
+ }
+}
+]

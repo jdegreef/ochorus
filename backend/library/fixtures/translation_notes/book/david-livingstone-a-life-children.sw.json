@@ -1,0 +1,68 @@
+{
+ "kind": "book",
+ "slug": "david-livingstone-a-life-children",
+ "language": "sw",
+ "job_issue": 10989,
+ "references": [
+  {
+   "reference": "Ecclesiastes 9:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 19:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 4:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 8:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 35:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 15:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 61:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 34:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 11:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Proverbs 25:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 116:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  }
+ ]
+}

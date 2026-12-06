@@ -1,0 +1,377 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "david-livingstone-a-life-children",
+  "language": "sw",
+  "title": "David Livingstone (Kwa Watoto)",
+  "subtitle": "",
+  "cover_byline": "David Livingstone",
+  "description": "Hadithi ya kweli ya David, mvulana wa Uskoti aliyeanza kufanya kazi katika kiwanda cha pamba akiwa na miaka kumi, akawa daktari na mmisionari, akatembea kuvuka Afrika yote, na akatumia maisha yake kupigana na biashara ya watumwa; pia ni hadithi ya marafiki zake jasiri Waafrika waliosimama pamoja naye mpaka mwisho kabisa. Toleo hili la watoto linasimulia maisha yake katika sura fupi zilizoandaliwa kusomwa kwa sauti: mstari wa Biblia, sehemu moja ya hadithi yake, jambo moja linalokuhusu wewe, na sala fupi, pamoja na maswali ya kuzungumza pamoja.",
+  "qa": [
+   {
+    "question": "Kitabu David Livingstone (Kwa Watoto) kinahusu nini?",
+    "answer": "Ni toleo la watoto la wasifu kamili wa David Livingstone. Kinasimulia jinsi mvulana aliyefanya kazi katika kiwanda cha pamba huko Uskoti alivyokuwa daktari na mmisionari barani Afrika, akajifunza kusoma Biblia pamoja na chifu aitwaye Sechele, akatembea kutoka upande mmoja wa Afrika hadi mwingine, na akafanya kazi kwa bidii kukomesha watu kukamatwa na kuuzwa kama watumwa; tena kinasimulia jinsi marafiki zake Waafrika, Susi na Chuma, walivyombeba kumpeleka nyumbani mwishoni."
+   },
+   {
+    "question": "David Livingstone alikuwa nani?",
+    "answer": "Alikuwa daktari na mmisionari kutoka Uskoti aliyeishi kuanzia mwaka 1813 hadi 1873. Alikwenda kusini mwa Afrika mwaka 1841, akaishi kati ya watu wa Bakwena, naye alikuwa Mzungu wa kwanza anayejulikana kuvuka Afrika kutoka pwani moja hadi nyingine. Alitumia miaka yake ya mwisho akichunguza nchi na kuueleza ulimwengu ukweli kuhusu biashara ya watumwa. Alifariki katika nchi inayoitwa leo Zambia, naye amezikwa katika Westminster Abbey jijini London."
+   },
+   {
+    "question": "Kila sura imepangwaje?",
+    "answer": "Kila sura ni fupi na imeandaliwa kusomwa kwa sauti. Inaanza na mstari wa Biblia, inasimulia sehemu moja ya hadithi ya David, inaonyesha jambo moja rahisi linalokuhusu wewe, na inamalizika kwa sala fupi. Kisha yanafuata maswali matatu ya kuzungumza pamoja."
+   },
+   {
+    "question": "Je, kitabu hiki kina huzuni au kinatisha mno kwa watoto?",
+    "answer": "Sehemu nyingine zina huzuni au zinasisimua: simba anayemshambulia David, watu wanaokamatwa na kuuzwa kama watumwa, na vifo vya binti mchanga wa David, mke wake Mary, na David mwenyewe. Kitabu hakijifanyi kwamba mambo haya hayakutokea, lakini kinayasimulia kwa upole, bila maelezo ya kutisha. Zaidi ya yote, ni hadithi ya imani, ya ahadi zilizotimizwa, na ya marafiki wasiokata tamaa."
+   },
+   {
+    "question": "Je, hadithi hizi ni za kweli?",
+    "answer": "Ndiyo. Zinatoka katika vitabu na shajara za David Livingstone mwenyewe, kwa watu waliomfahamu, na katika simulizi walilotoa marafiki zake Susi na Chuma baada ya kifo chake. Mambo machache, kama yale maneno maarufu “Daktari Livingstone, nadhani?” na jinsi David alivyokutwa mwishoni, yanatoka katika kumbukumbu za mtu mmoja au wawili tu, na kitabu kinasema hivyo kinapoyasimulia. Pia kinasema wazi kwamba mahali alipo“gundua” palikuwa panajulikana vizuri tayari kwa Waafrika walioishi huko."
+   },
+   {
+    "question": "Kitabu hiki ni cha nani?",
+    "answer": "Ni cha watoto, kisomwe kwa sauti na mtu mzima au kisomwe na mtoto mkubwa peke yake. Pia kuna toleo la vijana, na wasifu kamili kwa wasomaji wakubwa zaidi."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_unreviewed",
+  "source_url": "",
+  "attribution": "© Ochorus. Usimuliaji upya wa Ochorus kwa ajili ya wasomaji wachanga wa wasifu wa Ochorus, David Livingstone, kutoka mfululizo wa Portraits of Courage. Usimuliaji huu ni wetu wenyewe; uko huru kusomwa na kushirikiwa. Nukuu za Maandiko zimetoka katika Biblia ya Open Word (OWB), toleo la uwiano, iliyowekwa katika uwanja wa umma (CC0).",
+  "cover_url": "/covers/art/david-livingstone-a-life-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 166,
+  "is_published": true,
+  "created_at": "2026-12-05T12:00:00Z",
+  "updated_at": "2026-12-05T12:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "david-livingstone-a-life-children",
+   "sw"
+  ],
+  "order": 1,
+  "title": "Kitabu Juu ya Mashine ya Kusokota",
+  "body_html": "<blockquote>“Lolote ambalo mkono wako unapata kufanya, lifanye kwa nguvu zako zote.” — kutoka Mhubiri 9</blockquote> <p>Zamani sana, tarehe 19 Machi 1813, mtoto wa kiume alizaliwa huko Uskoti, katika kijiji kiitwacho Blantyre, kando ya Mto Clyde. Jina lake lilikuwa David Livingstone. Karibu kila mtu kijijini hapo alifanya kazi katika kiwanda kikubwa cha pamba.</p> <p>Familia ya David iliishi katika chumba kimoja tu, ndani ya jengo refu lililoitwa Shuttle Row. Katika chumba hicho kimoja mama na baba yake walipika, walikula, walisoma, waliomba na kulala, na humo waliwalea watoto wao watano. Palikuwa na msongamano, lakini palikuwa safi na nadhifu, na Biblia ilisomwa humo kila siku.</p> <p>Baba yake, Neil, aliuza majani ya chai nyumba kwa nyumba, na kuacha vijitabu vidogo vya Kikristo katika nyumba alizotembelea. Mama yake, Agnes, alikuwa mfupi, nadhifu na mchangamfu. David alipenda sana hadithi moja ya zamani ya familia yao. Zamani sana, katika kisiwa cha Ulva, babu mmoja mwenye hekima aliwaita watoto wake pamoja mwishoni mwa maisha yake, akawapa sheria moja tu: kuweni waaminifu. David aliishika sheria hiyo maisha yake yote.</p> <p>David alipokuwa na miaka kumi, alianza kufanya kazi kiwandani kama mwunganishaji wa nyuzi, kwa sababu familia ilihitaji mshahara wake. Mwunganishaji wa nyuzi aliangalia mashine za kusokota, na nyuzi zilipokatika aliziunganisha haraka. Kazi iliendelea kuanzia saa kumi na mbili asubuhi hadi saa mbili usiku, katika chumba chenye joto, kilichojaa vumbi na kelele.</p> <p>Lakini David alipenda sana kujifunza. Kwa sehemu ya mshahara wa wiki yake ya kwanza alinunua kitabu cha kujifunza Kilatini. Baada ya kazi alikwenda kwenye shule ya jioni, kisha akasoma nyumbani hadi saa sita usiku, mpaka mama yake akaruka na kumnyang’anya vitabu mikononi ili aende kulala! Kiwandani aliweka kitabu juu ya mashine, akasoma sentensi moja kila alipopita.</p> <p>Biblia inatuambia tufanye kazi yetu kwa nguvu zetu zote. David alifanya kwa bidii kazi ndogo iliyochosha, na Mungu alikuwa akimtayarisha kwa kazi kubwa. Mungu anaweza kutumia kazi unayoifanya leo, wewe pia.</p> <p><em>Mungu mpendwa, asante kwa nyumba yangu na kwa watu wanaonipenda. Nisaidie kuwa mwaminifu, na kufanya kazi yangu vizuri, hata inapokuwa ngumu. Amina.</em></p>",
+  "study_questions": [
+   {
+    "question": "David alifanya kazi gani alipokuwa na umri wa miaka kumi?",
+    "answer": "Alifanya kazi katika kiwanda cha pamba kama mwunganishaji wa nyuzi, akiunganisha nyuzi za mashine za kusokota zilipokatika, kuanzia saa kumi na mbili asubuhi hadi saa mbili usiku."
+   },
+   {
+    "question": "David aliwezaje kusoma huku akifanya kazi?",
+    "answer": "Baada ya kazi alikwenda kwenye shule ya jioni, akasoma nyumbani hadi usiku sana, na akaweka kitabu juu ya mashine ili asome sentensi moja kila alipopita."
+   },
+   {
+    "question": "Je, kuna kazi ndogo unayoweza kuifanya kwa nguvu zako zote wiki hii?",
+    "answer": "Jibu lolote la kweli ni zuri hapa. Funzo la sura hii ni kwamba Mungu anaweza kutumia kazi yetu, hata kazi ndogo na zinazochosha, kututayarisha kwa yale aliyotupangia."
+   }
+  ],
+  "word_count": 329
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "david-livingstone-a-life-children",
+   "sw"
+  ],
+  "order": 2,
+  "title": "Kuona Rangi",
+  "body_html": "<blockquote>“Mbingu zinasema tena na tena jinsi Mungu alivyo mtukufu; kuba la anga linajulisha yale ambayo mikono Yake imeyafanya.” — kutoka Zaburi 19</blockquote> <p>Siku zake za mapumziko, David alikusanya mimea, mawe na makombe. Siku moja alimwuliza mchimba mawe jinsi makombe yalivyoingia ndani ya mawe. Mtu huyo alimtazama tu kwa huruma! Lakini David hakuacha kamwe kuuliza maswali.</p> <p>David alikuwa amekua akisikia habari za Yesu, naye alijua kwamba Yesu alikufa ili atuokoe. Lakini kwa muda fulani alikuwa na wasiwasi. Alipenda sayansi, na watu wengine walisema kwamba Mkristo hapaswi kujifunza kuhusu mawe na nyota. Kisha akasoma kitabu cha mchungaji mmoja wa Uskoti aitwaye Thomas Dick, aliyefundisha kwamba ulimwengu wote ni kazi ya mikono ya Mungu. David akaona kwamba hakulazimika kuchagua. Mungu wa Biblia alikuwa pia Mungu wa mawe na wa nyota.</p> <p>Alipokuwa kijana wa miaka kumi na saba hivi, David alianza kuhisi yeye mwenyewe jinsi alivyomhitaji Yesu, akamwamini. Baadaye alisema ilikuwa kama mtu asiyeweza kutofautisha rangi kuziona rangi ghafla. Hakuna kitu kipya kilichokuwepo, lakini kila kitu kilionekana tofauti. Akiwa amejaa upendo wa Mungu, aliamua kutumia maisha yake kuwasaidia watu walioteseka.</p> <p>Kisha mmisionari mmoja huko China akaomba madaktari waende kuwaponya wagonjwa huko. David akaamua: angekuwa daktari na kwenda China! Wakati wa kiangazi alifanya kazi kiwandani ili apate pesa, na wakati wa majira ya baridi alisomea udaktari huko Glasgow.</p> <p>Lakini vita vilizuka kati ya Uingereza na China, na njia ya kwenda China ikafungwa. Wakati huo huo David akakutana na Robert Moffat, mmisionari maarufu wa kusini mwa Afrika. Miaka mingi baadaye Moffat alikumbuka kwamba alimwambia aende kaskazini, katika nchi ambazo hakuna mmisionari aliyewahi kufika. David akakubali papo hapo. Mwaka 1840 akawa daktari, naye alikuwa tayari kwenda.</p> <p>Mungu aliumba nyota na mawe, naye alikuumba wewe. Unapojifunza kuhusu ulimwengu wake, unaweza kumshukuru kwa ajili yake. Na mlango unapofungwa, Mungu bado anaijua njia.</p> <p><em>Mungu mpendwa, asante kwa nyota, mawe, mimea na wanyama uliowaumba. Nisaidie kuuona upendo wako kila mahali, na kutumia maisha yangu kuwasaidia wengine. Amina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ni kitabu gani kilichomsaidia David kuona kwamba angeweza kupenda sayansi na kumpenda Mungu?",
+    "answer": "Kitabu cha mchungaji mmoja wa Uskoti aitwaye Thomas Dick, aliyefundisha kwamba ulimwengu wote ni kazi ya mikono ya Mungu."
+   },
+   {
+    "question": "Kwa nini David alikwenda Afrika badala ya China?",
+    "answer": "Vita vilifunga njia ya kwenda China. Kisha akakutana na Robert Moffat, aliyemwambia aende kaskazini mwa Afrika, katika nchi ambazo hakuna mmisionari aliyewahi kufika."
+   },
+   {
+    "question": "Ni kitu gani katika ulimwengu wa Mungu kinachokufanya utake kumshukuru?",
+    "answer": "Jibu lolote la kweli ni zuri hapa. Funzo la sura hii ni kwamba Mungu aliumba kila kitu, na kujifunza kuhusu ulimwengu wake kunaweza kutusaidia kumsifu."
+   }
+  ],
+  "word_count": 316
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "david-livingstone-a-life-children",
+   "sw"
+  ],
+  "order": 3,
+  "title": "Simba wa Mabotsa",
+  "body_html": "<blockquote>“Lakini Bwana alisimama pamoja nami akanipa nguvu … Nami niliokolewa kutoka kinywani mwa simba.” — kutoka 2 Timotheo 4</blockquote> <p>Asubuhi ya mwisho David alipokuwa nyumbani, familia iliamka saa kumi na moja alfajiri. David alisoma kwa sauti Zaburi 121, inayosema kwamba msaada wetu unatoka kwa Bwana, aliyeumba mbingu na nchi. Kisha baba yake akatembea pamoja naye mpaka Glasgow, nao wakaagana. Hawakuonana tena kamwe.</p> <p>Mwezi Desemba 1840 David alisafiri kwa meli kwenda Afrika. Safarini nahodha alimfundisha kutafuta njia kwa kutumia mwezi na nyota. Mwezi Julai 1841 alifika Kuruman, kituo cha misheni cha Robert Moffat.</p> <p>Ili ajifunze lugha ya Setswana, David alikwenda kuishi kwa takriban miezi sita kati ya watu wa Bakwena, asisikie wala kuongea lugha nyingine yoyote. Kisha, mwaka 1843, alisaidia kuanzisha misheni mpya mahali paitwapo Mabotsa.</p> <p>Mwezi Februari 1844, simba walipokuwa wakishambulia ng’ombe, David alikwenda pamoja na wanaume wa Mabotsa kuwawinda. Alimpiga risasi simba aliyekuwa ameketi juu ya mwamba. Alikuwa akijaza tena bunduki yake aliposikia kelele. “Nilishtuka, nikageuka kidogo kutazama,” aliandika, “nikamwona simba akiwa katika kuniruka.” Simba alimkamata begani akamwangusha chini. Ajabu ni kwamba hakuhisi maumivu wala hofu, ila kitu kama ndoto tu.</p> <p>Kisha mwalimu Mkristo jasiri aitwaye Mebalwe aliinua bunduki yake ili ampige simba risasi. Bunduki haikufyatuka! Simba akamwacha David, akamrukia Mebalwe, akamjeruhi mguu. Mtu mwingine akamkimbilia simba akiwa na mkuki, naye pia akaumia. Kisha, hatimaye, simba akaanguka akafa. Kwa kadiri tunavyojua, wanaume wote wawili jasiri walipona.</p> <p>Mkono wa David ulivunjika vibaya. Maisha yake yote yaliyobaki hakuweza kuinua mkono wake wa kushoto juu ya bega. Lakini alikuwa hai, kwa sababu wanaume wawili Waafrika walihatarisha maisha yao kwa ajili yake.</p> <p>Tunapokuwa hatarini, Mungu yuko pamoja nasi, na mara nyingi hutusaidia kupitia watu jasiri walio karibu nasi.</p> <p><em>Mungu mpendwa, asante kwa kunilinda salama. Asante kwa watu wanaonisaidia ninapokuwa na shida. Nisaidie kuwa jasiri na mwema kama Mebalwe. Amina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Kwa nini David alikwenda kuishi kati ya Bakwena kwa miezi sita?",
+    "answer": "Ili asisikie wala kuongea lugha nyingine yoyote isipokuwa Setswana, na ajifunze kuongea na watu kwa lugha yao wenyewe."
+   },
+   {
+    "question": "Ni nani waliomwokoa David kutoka kwa simba?",
+    "answer": "Mebalwe, mwalimu Mkristo, aliyejaribu kumpiga simba risasi, na mtu mwingine aliyemkimbilia simba akiwa na mkuki. Wote wawili waliumia, lakini kwa kadiri tunavyojua walipona."
+   },
+   {
+    "question": "Ni watu gani ambao Mungu amekupa ili wakusaidie?",
+    "answer": "Jibu lolote la kweli ni zuri hapa. Funzo la sura hii ni kwamba Mungu yuko pamoja nasi wakati wa hatari, na mara nyingi hutusaidia kupitia watu jasiri na wema."
+   }
+  ],
+  "word_count": 296
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "david-livingstone-a-life-children",
+   "sw"
+  ],
+  "order": 4,
+  "title": "Chifu Aliyependa Kusoma",
+  "body_html": "<blockquote>“Ningewezaje … kama hakuna mtu wa kuniongoza?” — kutoka Matendo 8</blockquote> <p>Mkono wake ulipokuwa ukipona, David alimfahamu Mary, binti wa Robert Moffat, aliyekuwa amekulia Afrika. Walioana tarehe 9 Januari 1845. Muda si mrefu walihamia mji wa chifu mmoja aitwaye Sechele, aliyekuwa amemwomba David aje.</p> <p>Sechele, chifu wa Bakwena, alikuwa karibu na umri sawa na David. David aliandika kwamba Sechele alijifunza herufi zote siku ile ile ya kwanza! Muda si mrefu alikuwa akisoma Biblia, na kitabu alichokipenda kuliko vyote kilikuwa Isaya. Isaya, alisema, alikuwa mtu mzuri aliyejua kuongea.</p> <p>Sechele aliuliza maswali magumu. Aliposikia kwamba siku moja Mungu atauhukumu ulimwengu, alisema, “Unanishtua: maneno haya yanaifanya mifupa yangu yote itetemeke.” Kisha akauliza kwa nini hakuna mtu aliyekuja mapema zaidi kuwaambia watu wake, kwa sababu babu zake mwenyewe walikufa bila kuwahi kusikia habari za Yesu.</p> <p>Sechele hata alijitolea kuwatuma wakuu wake wakiwa na viboko ili kuwafanya watu wake wote waamini! David akakataa. Hakuna mtu anayeweza kulazimishwa kumwamini Yesu.</p> <p>Siku hizo wamisionari hawakumbatiza mwanamume mwenye mke zaidi ya mmoja, na Sechele, kama machifu wengine, alikuwa na wake kadhaa. Ilikuwa ngumu sana, lakini alibaki na mke wake wa kwanza tu, akawarudisha wengine nyumbani kwao wakiwa na nguo mpya na mali zao wenyewe. Alibatizwa tarehe 1 Oktoba 1848. Miezi michache baadaye Sechele alikosea, na David kwa huzuni akamwambia kwamba hangeweza tena kushiriki Meza ya Bwana.</p> <p>Lakini Sechele hakumwacha Mungu. Maisha yake yote yaliyobaki alisoma Biblia, aliomba, na aliwafundisha watu wake habari za Yesu. Mwaka 1852 watu wenye silaha waliwashambulia watu wake na kuuchoma moto mji wake. Sechele akaanza safari ya kwenda kumwomba Malkia Victoria msaada. Msaada usipokuja, aliujenga mji wake upya, akawa chifu mwenye nguvu. Wengi wa Bakwena wakawa Wakristo kwa sababu yake.</p> <p>Sechele alikuwa shujaa wa kweli wa imani. Kila mtu hukosea wakati mwingine. Lakini Mungu hatuachi, nasi hatupaswi kumwacha yeye.</p> <p><em>Mungu mpendwa, asante kwa kunipa neno lako nilisome. Ninapokosea, nisaidie kukurudia, na kuendelea kukufuata maisha yangu yote, kama Sechele. Amina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Kitabu gani cha Biblia Sechele alikipenda kuliko vyote?",
+    "answer": "Isaya. Alisema Isaya alikuwa mtu mzuri aliyejua kuongea."
+   },
+   {
+    "question": "Kwa nini David alikataa Sechele alipojitolea kuwafanya watu wake waamini?",
+    "answer": "Kwa sababu hakuna mtu anayeweza kulazimishwa kumwamini Yesu. Imani lazima itolewe kwa hiari."
+   },
+   {
+    "question": "Unaweza kufanya nini unapokuwa umekosea?",
+    "answer": "Jibu lolote la kweli ni zuri hapa. Funzo la sura hii ni kwamba Mungu hatuachi; tunaweza kusema samahani, kumrudia, na kuendelea kumfuata, kama Sechele."
+   }
+  ],
+  "word_count": 315
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "david-livingstone-a-life-children",
+   "sw"
+  ],
+  "order": 5,
+  "title": "Siku Nne Bila Maji",
+  "body_html": "<blockquote>“Nyika na nchi yenye kiu zitafurahi; uwanda usiozaa utashangilia na kuchanua maua kama waridi-mwitu.” — kutoka Isaya 35</blockquote> <p>Kaskazini mwa mji wa Sechele kulikuwa na Kalahari, nchi kubwa kavu yenye mchanga na vichaka, na ziwa mahali fulani upande wa pili. Mwaka 1849 David alivuka jangwa hilo pamoja na wasafiri wawili Waingereza, wakiongozwa na Ramotobi, mtu aliyetumwa na Sechele kuwaonyesha njia. Tarehe 1 Agosti 1849 walifika Ziwa Ngami. Watu walioishi kando yake walikuwa wamelijua siku zote, lakini hakuna mtu kutoka Ulaya aliyewahi kuliona kabla.</p> <p>Mwaka uliofuata David aliwachukua Mary na watoto wao watatu wadogo, Robert, Agnes na Thomas. Sechele naye alikwenda. Lakini watoto walishikwa na homa, wakalazimika kurudi. Muda mfupi baadaye mtoto wa kike, Elizabeth, alizaliwa. Aliishi wiki sita hivi tu, na mama na baba yake walihuzunika sana.</p> <p>Mama yake Mary aliandika kwamba ilikuwa hatari mno, lakini mwaka 1851 David aliichukua familia yake tena. Safari hii kiongozi wao, mtu aitwaye Shobo, alipotea njia, na kwa siku nne hawakuwa na maji. Watoto walikuwa hatarini kufa kwa kiu. Mary hakusema hata neno moja la kulaumu, lakini David aliweza kuona machozi machoni pake. Siku ya tano baadhi ya wanaume walipata maji. Watoto waliishi!</p> <p>Hatimaye walifika kwa watu wa Makololo. Chifu wao mkuu Sebetwane aliwakaribisha kwa furaha, lakini muda si mrefu aliugua akafa, na David alimwombolezea. Kisha, kando ya mto mkubwa uitwao Zambezi, David aliona jambo baya sana: wafanyabiashara wakinunua watu, ili wauzwe kama watumwa, wakibadilishana na bunduki na vitambaa. Aliamua kusaidia kukomesha jambo hilo.</p> <p>David alitaka kutafuta njia kutoka katikati ya Afrika hadi baharini. Ilikuwa hatari mno kwa familia yake, kwa hiyo mwezi Aprili 1852 aliwapeleka Mary na watoto wao wanne Uingereza. Hakuwaona tena kwa miaka minne na nusu. Mara nyingi Mary alikuwa mpweke na maskini.</p> <p>David alikuwa jasiri sana, lakini hakufikiri vya kutosha kila wakati jinsi maamuzi yake yalivyoigharimu familia yake. Kuwa jasiri kwa ajili ya Mungu hakumaanishi kamwe kuwasahau watu tunaowapenda.</p> <p><em>Mungu mpendwa, asante kwa familia yangu. Nisaidie kuwa jasiri kwa ajili yako, na pia kuwa mwema na kuwajali watu walio karibu nami zaidi. Amina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Nini kilitokea Shobo alipopotea njia jangwani?",
+    "answer": "Familia ilikaa bila maji kwa siku nne, na watoto karibu wafe kwa kiu. Siku ya tano baadhi ya wanaume walipata maji."
+   },
+   {
+    "question": "David aliona jambo gani baya sana kando ya Mto Zambezi?",
+    "answer": "Wafanyabiashara wakinunua watu ili wawauze kama watumwa, wakibadilishana na bunduki na vitambaa. Aliamua kusaidia kukomesha jambo hilo."
+   },
+   {
+    "question": "Unawezaje kuionyesha familia yako upendo wiki hii?",
+    "answer": "Jibu lolote la kweli ni zuri hapa. Funzo la sura hii ni kwamba kuwa jasiri kwa ajili ya Mungu hakumaanishi kamwe kuwasahau watu tunaowapenda."
+   }
+  ],
+  "word_count": 333
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "david-livingstone-a-life-children",
+   "sw"
+  ],
+  "order": 6,
+  "title": "Wanaume Ishirini na Saba",
+  "body_html": "<blockquote>“Anayeshika kiapo chake hata kikimgharimu, bila kurudi nyuma.” — kutoka Zaburi 15</blockquote> <p>Mwezi Novemba 1853 David aliondoka katika mji wa Linyanti kutafuta njia ya kwenda magharibi, hadi Bahari ya Atlantiki. Pamoja naye walikwenda wanaume ishirini na saba waliochaguliwa na Sekeletu, mwana wa Sebetwane, chifu kijana wa Makololo. Kiongozi wao alikuwa mtu aitwaye Pitsane. Safari hiyo ilikuwa yao kama ilivyokuwa ya David. Bila wao asingeweza kwenda hata maili mia moja.</p> <p>David alichukua vitu vichache sana, lakini alichukua taa ya picha, iliyoonyesha picha za Biblia zilizochorwa juu ya vioo. Siku moja, alipoonyesha picha ya Abrahamu akiwa karibu kumtoa mwanawe Isaka kuwa dhabihu, wanawake waliokuwa wakitazama walidhani kisu kilikuwa kikitoka kwenye picha kuwaelekea, wakakimbia! Baadaye kila mtu alicheka sana kuhusu jambo hilo.</p> <p>Chifu mmoja kijana wa kike aitwaye Manenko aliwaongoza yeye mwenyewe hadi mji wa mjomba wake, akitembea mbele kabisa katika mvua kubwa, kwa kasi sana hata wanaume hawakuweza kumfuata kwa urahisi! Baadaye, watu fulani walidai wapewe mmoja wa watu wa David, ili wamwuze kama mtumwa. David aliketi akiwa ameweka bunduki yake magotini, akakataa. Hakukubali kumtoa hata mtu mmoja. Mwishowe aliwapa ng’ombe dume badala yake, na hakuna mtu aliyeumia.</p> <p>Tarehe 31 Mei 1854 walifika Luanda, mji ulio kando ya bahari. Wanaume hao hawakuwahi kuiona bahari. Siku zote walikuwa wameamini kwamba dunia haina mwisho, walisema, lakini sasa dunia ilikuwa imewaambia kwamba imekwisha!</p> <p>David alikuwa mgonjwa sana, na Mwingereza mmoja aitwaye Bwana Gabriel alimwuguza. Kisha maafisa fulani wa jeshi la wanamaji walijitolea kumpeleka David nyumbani Uingereza kwa meli yao. Lakini alikataa. Alikuwa amemwahidi Sekeletu kwamba atawarudisha wanaume nyumbani, nao hawakujua njia ya kurudi kupitia nchi yenye hatari. Kwa hiyo alibaki. Na meli hiyo ilizama ikiwa njiani kwenda Uingereza, pamoja na barua na ramani alizokuwa amezituma kwa meli hiyo!</p> <p>Mungu hutimiza ahadi zake siku zote, naye anataka tutimize zetu, hata zinapotugharimu kitu.</p> <p><em>Mungu mpendwa, asante kwamba wewe hutimiza ahadi zako siku zote. Nisaidie kutimiza zangu, hata inapokuwa ngumu. Amina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ni nani aliyewachagua wanaume ishirini na saba, na kiongozi wao alikuwa nani?",
+    "answer": "Sekeletu, chifu kijana wa Makololo, ndiye aliyewachagua, na kiongozi wao alikuwa mtu aitwaye Pitsane."
+   },
+   {
+    "question": "Kwa nini David alikataa kusafiri kwa meli kurudi nyumbani kutoka Luanda?",
+    "answer": "Alikuwa amemwahidi Sekeletu kwamba atawarudisha wanaume nyumbani, nao hawakujua njia ya kurudi kupitia nchi yenye hatari."
+   },
+   {
+    "question": "Je, kuna ahadi unayohitaji kuitimiza, hata kama ni ngumu?",
+    "answer": "Jibu lolote la kweli ni zuri hapa. Funzo la sura hii ni kwamba Mungu hutimiza ahadi zake siku zote, naye anataka tutimize zetu, hata zinapotugharimu kitu."
+   }
+  ],
+  "word_count": 313
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "david-livingstone-a-life-children",
+   "sw"
+  ],
+  "order": 7,
+  "title": "“Moshi Unaonguruma”",
+  "body_html": "<blockquote>“Mimi Mwenyewe niko pamoja nanyi kila siku, mpaka mwisho wa enzi.” — kutoka Mathayo 28</blockquote> <p>Baada ya safari ya mwaka mzima kwa miguu, mwezi Septemba 1855, wale wanaume ishirini na saba waliingia tena Linyanti. Walikuwa mashujaa! Kwa siku nyingi waliwasimulia watu wote habari za bahari na za meli.</p> <p>Sasa David alielekea mashariki, kuufuata Mto Zambezi hadi Bahari ya Hindi. Zaidi ya watu mia moja wa Sekeletu walikwenda pamoja naye, wakiwa na kiongozi wa njia aitwaye Sekwebu. David alikuwa amesikia habari za maporomoko makubwa ya maji ambayo watu waliyaita Mosi-oa-Tunya, “moshi unaonguruma,” kwa sababu ya mawingu yake ya manyunyu. Mwezi Novemba 1855 watu wa Sekeletu walimpeleka kwa mtumbwi hadi kisiwa kimoja kilicho ukingoni kabisa mwa maporomoko hayo. Alilala kifudifudi akachungulia ndani ya bonde refu ambamo mto wote unaporomoka kwa kishindo.</p> <p>David aliyapa maporomoko hayo jina la Malkia Victoria. Lakini watu walioishi huko walikuwa wameyajua kwa mamia ya miaka, nao ndio waliompeleka huko. Leo jina la zamani, Mosi-oa-Tunya, linatumika pamoja na lile jipya.</p> <p>Tarehe 14 Januari 1856 msafara ulifika kwenye mto uliowalazimu kuuvuka. Watu wengi wenye silaha walikuwa wamekusanyika upande wa pili, na watu wa David waliogopa kwamba wangeshambuliwa. Usiku ule David alikuwa na wasiwasi. Kisha akasoma ahadi ya Yesu: “Mimi Mwenyewe niko pamoja nanyi kila siku, mpaka mwisho wa enzi.” Aliandika kwamba hilo lilikuwa neno la mtu mwenye heshima kamili, ambaye asingevunja ahadi yake kamwe. Akatulia moyoni, akaamua kutotoroka gizani.</p> <p>Asubuhi iliyofuata aliwavusha watu wake kwa mtumbwi, wachache kwa wakati mmoja, naye mwenyewe akabaki ukingoni mpaka wa mwisho wao alipokuwa amevuka. Watu walitazama, na hakuna aliyeshambulia.</p> <p>Tarehe 20 Mei 1856 David alifika Bahari ya Hindi. Alikuwa Mzungu wa kwanza anayejulikana kuvuka Afrika kutoka upande mmoja hadi mwingine. Lakini Sekwebu, aliyeendelea na safari ya meli pamoja naye, alizama majini safarini, na David alimwombolezea kiongozi wake jasiri.</p> <p>Yesu aliahidi kuwa pamoja na rafiki zake siku zote. Unapoogopa, unaweza kuishikilia ahadi yake, kama David alivyofanya.</p> <p><em>Yesu mpendwa, asante kwa kuahidi kuwa pamoja nami siku zote. Ninapoogopa, nisaidie kuikumbuka ahadi yako na kukutumaini. Amina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Jina Mosi-oa-Tunya lina maana gani?",
+    "answer": "“Moshi unaonguruma,” kwa sababu ya mawingu makubwa ya manyunyu yanayopanda kutoka kwenye maporomoko hayo ya maji."
+   },
+   {
+    "question": "Ni nini kilichomsaidia David kutulia usiku ule kabla ya kuvuka mto?",
+    "answer": "Ahadi ya Yesu, “Mimi Mwenyewe niko pamoja nanyi kila siku, mpaka mwisho wa enzi.” David aliamini kwamba Yesu angetimiza neno lake."
+   },
+   {
+    "question": "Ungeweza kukumbuka nini unapoogopa?",
+    "answer": "Jibu lolote la kweli ni zuri hapa. Funzo la sura hii ni kwamba Yesu ameahidi kuwa pamoja nasi siku zote, nasi tunaweza kuishikilia ahadi hiyo."
+   }
+  ],
+  "word_count": 329
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "david-livingstone-a-life-children",
+   "sw"
+  ],
+  "order": 8,
+  "title": "Kuwaweka Huru Mateka",
+  "body_html": "<blockquote>“Amenituma … kutangaza uhuru kwa mateka.” — kutoka Isaya 61</blockquote> <p>Mwezi Desemba 1856 David alirudi nyumbani Uingereza. Watoto wake walikuwa karibu hawamjui, na baba yake alikuwa amefariki mwaka huo, kabla David hajapata nafasi ya kumsimulia habari za safari yake.</p> <p>Sasa David alikuwa maarufu. Katika Chuo Kikuu cha Cambridge mwaka 1857, aliwaambia wanafunzi kwamba watu walizungumza kuhusu dhabihu aliyokuwa ametoa. “Kwa hakika si dhabihu hata kidogo,” alisema. “Afadhali mseme ni pendeleo.” Tena akasema, “Sijawahi kutoa dhabihu yoyote.” Lakini Mary na watoto, waliokuwa wamesubiri kwa muda mrefu hivyo, walikuwa wameacha mambo mengi sana. David aliwaomba wanafunzi waendeleze kazi barani Afrika.</p> <p>Mwaka 1858 David alirudi kuongoza msafara mkubwa wa kupanda Mto Zambezi. Lakini maporomoko madogo ya maji, ambayo hapo awali aliyazunguka kwa miguu, yaliuziba mto, na hakuna mashua iliyoweza kupita. Kwa hiyo alipanda mto mwingine, na mwaka 1859 akafika kwenye ziwa kubwa sana, Ziwa Nyasa, ambalo sasa linaitwa Ziwa Malawi. Aligundua kwamba kulizunguka ziwa hilo kulipita mojawapo ya njia kuu za biashara ya watumwa.</p> <p>Siku moja mwezi Julai 1861, katika kijiji cha chifu mmoja aitwaye Mbame, msururu mrefu wa watu waliokamatwa uliingia kijijini ukitembea. Wanaume walikuwa wamefungwa shingoni magogo mazito yenye panda, na wanawake na watoto walikuwa wamefungwa pamoja kwa kamba. Wanaume waliokuwa wakiwaswaga walipomwona David na rafiki zake, walikimbia.</p> <p>David na rafiki zake walikata kamba na kuyakata kwa msumeno yale magogo mazito. Watu walipiga magoti na kupiga makofi kusema asante. Walikuwa themanini na wanne, wengi wao wakiwa wanawake na watoto, na sasa walikuwa huru! Miongoni mwa watoto waliowekwa huru katika wiki hizo, kama hadithi inavyosimuliwa kwa kawaida, alikuwa mvulana wa miaka kumi au kumi na moja hivi aitwaye Chuma. Atakuwa mmoja wa mashujaa wakubwa wa hadithi hii.</p> <p>Yesu alikuja kuwaweka watu huru. Mungu anawajali watu wanaotendewa ukatili, naye anataka sisi pia tuwajali, na tuwatetee.</p> <p><em>Yesu mpendwa, asante kwamba ulikuja kuwaweka watu huru. Tafadhali wasaidie wote wanaotendewa ukatili leo, na unionyeshe jinsi ninavyoweza kusaidia pia. Amina.</em></p>",
+  "study_questions": [
+   {
+    "question": "David alisema nini huko Cambridge kuhusu dhabihu aliyokuwa ametoa?",
+    "answer": "Alisema, “Kwa hakika si dhabihu hata kidogo. Afadhali mseme ni pendeleo,” na, “Sijawahi kutoa dhabihu yoyote.”"
+   },
+   {
+    "question": "Nini kilitokea katika kijiji cha Mbame mwezi Julai 1861?",
+    "answer": "Msururu wa watu waliokamatwa uliletwa kijijini. Wanaume waliokuwa wakiwaswaga walikimbia, na David na rafiki zake wakawaweka huru watu themanini na wanne, wengi wao wakiwa wanawake na watoto."
+   },
+   {
+    "question": "Unawezaje kumtetea mtu anayetendewa vibaya?",
+    "answer": "Jibu lolote la kweli ni zuri hapa. Funzo la sura hii ni kwamba Mungu anawajali watu wanaotendewa ukatili, naye anataka sisi tuwajali na kuwasaidia."
+   }
+  ],
+  "word_count": 313
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "david-livingstone-a-life-children",
+   "sw"
+  ],
+  "order": 9,
+  "title": "Kuagana Chini ya Mbuyu",
+  "body_html": "<blockquote>“BWANA hukaa karibu na wale ambao mioyo yao imevunjika.” — kutoka Zaburi 34</blockquote> <p>Mary Livingstone naye alikuwa mmisionari jasiri. Alikuwa amekulia Afrika na aliongea Setswana tangu utotoni. Aliendesha shule za watoto wadogo, alitengeneza sabuni, mishumaa na nguo, na aliwauguza wagonjwa. Watu walimwita Ma-Robert, maana yake “mama wa Robert,” kwa jina la mwanawe mkubwa.</p> <p>Lakini Mary alikuwa ameishi miaka mingi mbali na mume wake. Mwaka 1858 aliondoka pamoja naye kwenda Zambezi, lakini alikuwa mja mzito, akalazimika kubaki kwa wazazi wake huko Kuruman. Huko binti yake Anna Mary alizaliwa. Baadaye Mary alirudi Uskoti, ambako alikuwa mpweke na bila furaha akiwa mbali na David. Hatimaye aliamua kwamba lazima awe pamoja naye. Aliwaacha watoto kwa jamaa na marafiki, akasafiri kwa meli kwenda Afrika.</p> <p>Alifika mwishoni mwa Januari 1862. Kwa wiki chache, mahali paitwapo Shupanga kando ya Zambezi, Mary na David waliishi pamoja tena, huku wanaume wakijenga meli mpya ya mvuke. Baada ya miaka mingi hivyo ya kutengana, walipata muda kidogo wa kuwa bega kwa bega.</p> <p>Kisha, mwezi Aprili, Mary alishikwa na homa. Safari hii dawa haikusaidia. Jioni ya tarehe 27 Aprili 1862 alifariki, David akiwa kando yake. Alikuwa na miaka arobaini na mmoja. Siku iliyofuata alizikwa chini ya mbuyu mkubwa karibu na nyumba.</p> <p>Moyo wa David ulivunjika. Aliandika katika shajara yake kwamba hilo lilikuwa pigo zito la kwanza la maisha yake, na kwamba liliondoa nguvu zake zote. Alimpenda alipomwoa, aliandika, na kadiri alivyoishi naye muda mrefu zaidi, ndivyo alivyompenda zaidi. Alimlilia, akawaombea watoto wao. Aliamini kwamba Mary alikuwa amekwenda kuwa pamoja na Mungu, akimtangulia kidogo. Na akaanza kuona jinsi safari zake ndefu zilivyomgharimu.</p> <p>Mtu tunayempenda anapokufa, ni sawa kulia, na Mungu hatuharakishi. Yeye hukaa karibu sana na watu ambao mioyo yao imevunjika.</p> <p><em>Mungu mpendwa, asante kwa watu ninaowapenda. Ninapokuwa na huzuni, tafadhali uje karibu nami unifariji. Amina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Watu walimwita Mary jina gani, na lina maana gani?",
+    "answer": "Ma-Robert, maana yake “mama wa Robert,” kwa jina la mwanawe mkubwa."
+   },
+   {
+    "question": "Mary alizikwa wapi?",
+    "answer": "Chini ya mbuyu mkubwa karibu na nyumba ya Shupanga, kando ya Mto Zambezi."
+   },
+   {
+    "question": "Ungeweza kuzungumza na nani unapokuwa na huzuni nyingi?",
+    "answer": "Jibu lolote la kweli ni zuri hapa. Funzo la sura hii ni kwamba ni sawa kulia tunapompoteza mtu, na Mungu hukaa karibu na watu ambao mioyo yao imevunjika."
+   }
+  ],
+  "word_count": 293
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "david-livingstone-a-life-children",
+   "sw"
+  ],
+  "order": 10,
+  "title": "Susi na Chuma",
+  "body_html": "<blockquote>“Kwa imani Abrahamu alitii wito wa Mungu wa kuondoka … naye akaanza safari bila kujua alikokuwa akielekea.” — kutoka Waebrania 11</blockquote> <p>Mwaka 1863 serikali iliuita msafara urudi nyumbani, na David akarudi Uingereza. Huko alipata habari nyingine za huzuni. Mwanawe mkubwa, Robert, alikuwa amekwenda Marekani na kujiunga na jeshi katika vita vya huko, na mwaka 1864 Robert alifariki akiwa mfungwa.</p> <p>Mwezi Agosti 1865 David aliondoka Uingereza kwa mara ya mwisho. Alitaka kutafuta mahali Mto Naili mkubwa unapoanzia, na kujionea mwenyewe njia za biashara ya watumwa, ili auambie ulimwengu. Alisema angekwenda kama mmisionari, na kuchora ramani njiani.</p> <p>Pamoja naye walikwenda Chuma na Wikatani, ambao sasa walikuwa vijana wakubwa, na mtu mmoja aitwaye Susi, aliyekuwa amefanya kazi katika msafara wa Zambezi. Njia waliyoifuata ilikuwa njia ya watumwa, na kila mahali waliona dalili za kusikitisha za jinsi watu waliokamatwa walivyotendewa kwa ukatili. David aliandika yote, ili watu wa nyumbani wajue. Njiani, Wikatani aliipata familia yake mwenyewe, aliyodhani imepotea milele, na David akamruhusu abaki nao.</p> <p>Kisha, mwezi Januari 1867, wapagazi wawili walitoroka usiku wakachukua sanduku la dawa la David. Bila dawa zake, aliandika, alijiona kama mtu aliyehukumiwa kifo. Baada ya hapo mara nyingi aliugua sana. Lakini hakurudi nyuma.</p> <p>Mwezi Machi 1869, katika mji wa Ujiji, alikuwa karibu kufa, na Susi na Chuma walimwuguza mpaka akapona. Baadaye miguu yake iliuma mno hata hakuweza kutembea kwa miezi kadhaa. Wasaidizi wake wengi walikuwa wameondoka, lakini watatu walibaki naye: Susi, Chuma na kijana mmoja aitwaye Gardner. Walimtafutia chakula na kumtunza. Akiwa amelala ndani ya kibanda, bila kitu kingine cha kusoma, David aliisoma Biblia yote mara nne.</p> <p>Susi na Chuma walikuwa mashujaa wa kweli. Kubaki na rafiki aliye dhaifu na mgonjwa, wakati ingekuwa rahisi zaidi kuondoka, ni njia nzuri ya kumpenda Mungu na kuwapenda watu.</p> <p><em>Mungu mpendwa, asante kwa marafiki waaminifu kama Susi na Chuma. Nisaidie kuwa rafiki mwaminifu, na kukaa karibu na watu wanaohitaji msaada. Amina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ni kitu gani kiliibiwa kutoka kwa David mwezi Januari 1867, na kwa nini kilikuwa muhimu?",
+    "answer": "Sanduku lake la dawa. Bila dawa zake hakuwa na njia ya kupambana na homa zilizomfanya augue."
+   },
+   {
+    "question": "Ni nani waliobaki na David na kumtunza miguu yake ilipouma mno asiweze kutembea?",
+    "answer": "Susi, Chuma na kijana mmoja aitwaye Gardner. Walimtafutia chakula na kumtunza."
+   },
+   {
+    "question": "Ni nani ambaye ungeweza kuwa rafiki mwaminifu kwake?",
+    "answer": "Jibu lolote la kweli ni zuri hapa. Funzo la sura hii ni kwamba kubaki na mtu aliye dhaifu au mgonjwa ni njia nzuri ya kumpenda Mungu na watu."
+   }
+  ],
+  "word_count": 307
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "david-livingstone-a-life-children",
+   "sw"
+  ],
+  "order": 11,
+  "title": "“Daktari Livingstone, Nadhani?”",
+  "body_html": "<blockquote>“Kama maji baridi kwa mtu aliyechoka na mwenye kiu ndivyo ilivyo habari njema kutoka mbali.” — kutoka Mithali 25</blockquote> <p>Mwaka 1871 David alifika katika mji mkubwa wa soko uitwao Nyangwe, kando ya mto mpana. Siku za soko mamia ya watu, wengi wao wakiwa wanawake, walikuja kununua na kuuza. Tarehe 15 Julai 1871 jambo baya sana lilitokea huko. Wanaume waliofanya kazi kwa mfanyabiashara wa watumwa walianza kufyatua risasi katikati ya umati, na watu wengi waliuawa. Hilo ndilo jambo la kusikitisha zaidi ambalo David aliwahi kuliona.</p> <p>Hakuweza kulizuia. Alichoweza kufanya ni kuomba tu, na kuandika yale aliyoyaona, na kuyapeleka nyumbani. Watu wa Uingereza walishtuka walipoyasoma, na hilo lilisaidia kufunga soko kubwa la watumwa la Zanzibar.</p> <p>David alirudi Ujiji, akiwa mgonjwa na amekonda sana. Kisha siku moja Susi alikuja mbio kwa kasi kadiri alivyoweza. Alikuwa amemwona Mwingereza! Mwandishi kijana wa magazeti, Henry Morton Stanley, alikuwa ametembea kutoka pwani ili amtafute David, kwa sababu watu wengi walidhani amekufa.</p> <p>Baadaye Stanley alisimulia jinsi alivyomwendea yule mzee aliyekuwa amepauka, mwenye ndevu za kijivu, akavua kofia yake, akasema, “Daktari Livingstone, nadhani?” Naye David akasema ndiyo, akitabasamu kwa upole. Ni Stanley peke yake aliyeandika maneno hayo, naye aliyasimulia kwa njia tofauti kidogo, lakini watu hao wawili walikutana kweli huko Ujiji, mwishoni mwa mwaka 1871.</p> <p>Stanley alileta chakula, dawa na barua kutoka kwa watoto wa David, na David akaanza kupata nafuu. Stanley alisema yule mzee aliendelea kumwambia kwamba amemletea uzima mpya. Walikaa pamoja kwa miezi minne hivi, na Stanley aliona kwamba imani ya David ilikuwa ya utulivu na ya kweli.</p> <p>Stanley alimsihi David arudi nyumbani, lakini David hakukubali kuondoka mpaka kazi yake ikamilike. Walipoagana mwezi Machi 1872, Stanley aligeuka akiondoka huku akilia. Siku tano baadaye, siku yake ya kuzaliwa, David aliandika, “Yesu wangu, mfalme wangu, uzima wangu, kila kitu changu; ninajitoa tena nafsi yangu yote Kwako.”</p> <p>Mungu alituma msaada wakati ule ule uliofaa. Na David, akiwa mzee na amechoka, alijitoa mwenyewe wote kwa Yesu tena. Wewe pia unaweza kujitoa kwa Yesu tena kila siku.</p> <p><em>Yesu mpendwa, wewe ni mfalme wangu na kila kitu changu. Asante kwa kunitumia msaada ninapouhitaji. Leo ninajitoa mwenyewe wote kwako tena. Amina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ni nani aliyekuja mbio kumwambia David kwamba Mwingereza amefika?",
+    "answer": "Susi. Mgeni huyo alikuwa Henry Morton Stanley, aliyekuja kumtafuta David."
+   },
+   {
+    "question": "Kwa simulizi lake mwenyewe, Stanley alisema nini alipokutana na David?",
+    "answer": "“Daktari Livingstone, nadhani?” David akasema ndiyo, akitabasamu kwa upole."
+   },
+   {
+    "question": "Ungeweza kumwambia Yesu nini ili ujitoe kwake leo?",
+    "answer": "Jibu lolote la kweli ni zuri hapa. Funzo la sura hii ni kwamba, kama David siku yake ya kuzaliwa, tunaweza kujitoa wenyewe wote kwa Yesu tena, kila siku."
+   }
+  ],
+  "word_count": 347
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "david-livingstone-a-life-children",
+   "sw"
+  ],
+  "order": 12,
+  "title": "Alibebwa Nyumbani na Mikono Aminifu",
+  "body_html": "<blockquote>“Kifo cha watu Wake waaminifu ni jambo zito machoni pa BWANA.” — kutoka Zaburi 116</blockquote> <p>Mwezi Agosti 1872 David aliondoka tena pamoja na Susi, Chuma, mvulana aitwaye Majwara, na wasaidizi wapya kama Jacob Wainwright, aliyekuwa amewekwa huru kutoka utumwani alipokuwa mvulana. Kwa wiki nyingi walitembea ndani ya vinamasi, wakati mwingine maji yakiwafika vifuani. David alidhoofika sana hata rafiki zake wakambeba juu ya kitanda cha miti.</p> <p>Mwishoni mwa Aprili 1873 walifika katika kijiji cha Chitambo. Karibu saa sita usiku alimwita Susi, aliyemsaidia kutafuta dawa yake. Kisha, kama Susi alivyokumbuka, David alimwambia kwamba yote yalikuwa salama, na kwamba angeweza kwenda sasa.</p> <p>Kabla ya mapambazuko, mvulana Majwara, aliyekuwa akilala mlangoni pa David kila siku, alimwona akiwa amepiga magoti kando ya kitanda chake, kichwa chake kikiwa mikononi mwake, kana kwamba alikuwa akiomba. Baadaye aliona kwamba David hakuwa amesogea, akawaita wengine. David alikuwa amefariki usiku ule, labda tarehe 1 Mei 1873. Rafiki zake waliamini kwamba alikufa akiomba, kama alivyoomba kila siku ya maisha yake.</p> <p>Rafiki zake waliwachagua Susi na Chuma kuwa viongozi wao, wakaamua kumbeba David kumpeleka nyumbani ili watu wa nchi yake wenyewe wamzike. Walizika moyo wake Afrika, chini ya mti mkubwa, na Jacob akachonga jina la David juu ya mti huo. Kisha wakaubeba mwili wake, ukiwa umefungwa kwa uangalifu, umbali wa maili elfu moja hivi hadi pwani. Afisa mmoja Mwingereza alipowaambia wamzike pale pale walipokuwa, walikataa.</p> <p>Mwezi Aprili 1874 David alizikwa katika Westminster Abbey. Jacob Wainwright alisaidia kulibeba jeneza. Kaburi lake linasema kwamba David “Aliletwa na mikono aminifu kupita nchi kavu na bahari.” Mwaka 1886 Susi alibatizwa, akachukua jina la David.</p> <p>Mwezi mmoja baada ya David kufariki, soko kubwa la watumwa la Zanzibar lilifungwa, na kanisa likajengwa mahali ambapo zamani watu walinunuliwa na kuuzwa. Leo kuna makanisa makubwa, yanayoongozwa na Waafrika, katika nchi alizozitembea.</p> <p>Yesu alisema kwamba mbegu lazima ianguke ardhini kabla haijaweza kukua. David hakuishi kuona matunda ya maisha yake, lakini Mungu aliyaona.</p> <p><em>Mungu mpendwa, asante kwa David Livingstone na kwa rafiki zake wote waaminifu. Nisaidie kuwa mwaminifu kwako na kwa watu unaonipa, maisha yangu yote. Amina.</em></p>",
+  "study_questions": [
+   {
+    "question": "Majwara aliona nini kabla ya mapambazuko katika kijiji cha Chitambo?",
+    "answer": "Alimwona David akiwa amepiga magoti kando ya kitanda chake, kichwa chake kikiwa mikononi mwake, kana kwamba alikuwa akiomba. Baadaye aliona kwamba hakuwa amesogea, akawaita wengine."
+   },
+   {
+    "question": "Rafiki zake David waliamua kufanya nini baada ya kifo chake?",
+    "answer": "Wakiwa na Susi na Chuma kama viongozi wao, walizika moyo wake Afrika na kuubeba mwili wake umbali wa maili elfu moja hivi hadi pwani, ili watu wa nchi yake wenyewe wamzike."
+   },
+   {
+    "question": "Kuwa mwaminifu, kama Susi na Chuma, kunamaanisha nini?",
+    "answer": "Jibu lolote la kweli ni zuri hapa. Funzo la sura hii ni kwamba marafiki waaminifu huendelea mbele na kubaki waaminifu hata inapokuwa ngumu, na Mungu hutumia uaminifu wao kufanya mambo makubwa."
+   }
+  ],
+  "word_count": 335
+ }
+}
+]
