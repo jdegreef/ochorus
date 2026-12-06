@@ -48,6 +48,13 @@
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old Testament 2026-11-30): the quotes of Psalm 1:1, Psalm 150:6 and Proverbs 1:7 are owb-zh's words. AI-drafted; awaiting native review."
     ]
   },
+  "family-devotions-heroes-who-trusted-god": {
+    "title": "家庭灵修：信靠神的英雄",
+    "description": "五个星期、每晚五分钟的家庭灵修：三个凡事信靠神的人的真实故事，每晚大声读一小章——乔治·慕勒和他的孤儿们，戴德生前往中国的旅程，还有生来为奴、曾为一双鞋子祷告的阿曼达·史密斯。每章都以一段祷告和三个可以一起谈的问题结束。",
+    "note": [
+      "Completes once amanda-smith-autobiography-children.zh (this PR) and the-life-of-trust-children.zh + a-retrospect-children.zh (sibling PR) are on main. Shipped here so whichever merges second leaves main green. AI-drafted; awaiting native review."
+    ]
+  },
   "advent-in-scripture": {
     "title": "圣经中的将临期",
     "description": "从12月1日到圣诞节的二十五天，每天读一章 Open Word Bible。先是应许：蛇被踩碎，赐给亚伯拉罕的福，从雅各而出的星，大卫永远的王位，以赛亚书中的婴孩、仆人和光，还有耶利米书中的苗裔、弥迦书中的伯利恒和玛拉基书中的使者。然后是道成了肉身，加百列和马利亚，约瑟的梦，平安夜的降生，以及圣诞节那天来朝拜的博士。每天大约三分钟。",
