@@ -1,0 +1,67 @@
+{
+ "kind": "book",
+ "slug": "diary-of-an-old-soul",
+ "language": "pt",
+ "job_issue": 10962,
+ "references": [
+  {
+   "reference": "Luke 12:23",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "John 14:6",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "1 John 1:5",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Psalm 73:22",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Matthew 26:39",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Matthew 27:46",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Psalm 51:6",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Colossians 3:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Corinthians 5:7",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Galatians 3:24",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 15:28",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Ephesians 5:14",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  }
+ ]
+}

@@ -186,6 +186,11 @@
   "title": "Um ano com O Livro de Cheques do Banco da Fé",
   "description": "As promessas diárias de Charles Spurgeon: uma promessa de Deus para cada dia do ano, com uma breve palavra sobre como recebê-la pela fé. Comece em qualquer dia: o primeiro dia é a leitura de 1º de janeiro, e cada dia seguinte traz a próxima. Um ou dois minutos por dia."
  },
+ "diary-of-an-old-soul-year": {
+  "title": "Um ano com O Diário de uma Alma Antiga",
+  "description": "O livro de orações em verso de George MacDonald: uma estrofe de sete versos para cada dia do ano. Comece em qualquer dia: o primeiro dia é a leitura de 1º de janeiro, e cada dia seguinte traz a próxima. Um minuto para ler, e o dia inteiro para levá-la consigo.",
+  "note": ["Year plan backed by diary-of-an-old-soul.pt (O Di\u00e1rio de uma Alma Antiga, PQ batch 2026-12-06, job #10962). AI-drafted; awaiting native review."]
+ },
  "the-pilgrims-way": {
   "title": "O Caminho do Peregrino",
   "description": "O caminho de casa, em três clássicos. Charles Spurgeon vai ao encontro de quem busca junto à porta estreita, a alegoria imortal de John Bunyan acompanha o peregrino por todo o caminho até a Cidade Celestial, e o próprio testemunho de Bunyan mostra a graça que abundou para o principal dos pecadores.",

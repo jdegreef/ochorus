@@ -17880,6 +17880,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fr/diary-of-an-old-soul": {
+			"ground": "d462957aed478644f3a87d2cf6c4be201e6edff9d6c87e04ffb421ed07080f73",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[115, 102, 485, 131]
+				],
+				"title": [
+					[86, 305, 514, 381],
+					[161, 370, 439, 446]
+				],
+				"subtitle": [
+					[175, 520, 425, 541]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				254,
+				541
+			]
+		},
 		"fr/divine-healing": {
 			"ground": "fbd4f17761a2b74121dffa7efd286af3d76f8a379f07a743ddb56624fd0673e7",
 			"style": "devotional",
@@ -39603,6 +39637,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pt/diary-of-an-old-soul": {
+			"ground": "497ee154cfaf6fbd72c141f04dce065e4b48f970828f30ba9bfa42b81c91e9e7",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[115, 102, 485, 131]
+				],
+				"title": [
+					[86, 305, 514, 381],
+					[142, 370, 458, 446]
+				],
+				"subtitle": [
+					[191, 520, 409, 541]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				254,
+				541
+			]
+		},
 		"pt/divine-healing": {
 			"ground": "698dfb5eaa879941c66e889fe2e09d02e1b96cc0c47ce6d444e4aeb88abe0ab5",
 			"style": "devotional",
@@ -47942,6 +48010,40 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"sw/diary-of-an-old-soul": {
+			"ground": "395b0ab3dcce44fe3d2ffd9c85fdcea759ab9c30bec2fc958ffd9728d6b76f6f",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[115, 102, 485, 131]
+				],
+				"title": [
+					[156, 299, 444, 381],
+					[109, 370, 491, 452]
+				],
+				"subtitle": [
+					[152, 525, 448, 546]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				249,
+				546
+			]
+		},
 		"sw/divine-healing": {
 			"ground": "687d09bde421adcf1dfc9bfcdd013ce6e4382989a21b4f68d648ca6247ce6f9b",
 			"style": "devotional",
@@ -49582,6 +49684,40 @@
 			"middle": [
 				321,
 				474
+			]
+		},
+		"sw/pensees": {
+			"ground": "20634a68c5bf7b35d96717a937bbdf79ab272403ffa3fce5a46eb048bfe5914c",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[156, 310, 444, 415]
+				],
+				"subtitle": [
+					[185, 466, 415, 487],
+					[122, 487, 478, 508]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				287,
+				508
 			]
 		},
 		"sw/philemon": {
