@@ -133,6 +133,8 @@ import {
 	scriptOf,
 	siteMarkFor,
 	smallCapsFor,
+	matteFor,
+	scrimTintFor,
 	verticalTitleFor
 } from '../src/lib/coverStyles.ts';
 import { eraOf } from '../src/lib/eras.ts';
@@ -348,6 +350,8 @@ function needTwins() {
 		.map((b) => ({ ...b, dark: b.art && inkDarkFor(b.slug, b.layout) }))
 		// A title in small capitals — the component's call.
 		.map((b) => ({ ...b, caps: smallCapsFor(b.slug) }))
+		// A scrim in the picture's own colour, and a paper matte — the component's calls.
+		.map((b) => ({ ...b, tint: b.art ? scrimTintFor(b.slug) : null, matte: b.art && !b.layout && matteFor(b.slug) }))
 		// A Japanese title set down the cover — the component's call.
 		.map((b) => ({ ...b, vertical: b.art && !b.layout && verticalTitleFor(b.slug, b.script) }))
 		.filter((b) => hasTwin(b.cover));
@@ -770,6 +774,8 @@ html,body{margin:0}
 			layout: book.layout,
 			top: book.top,
 			dark: book.dark,
+			tint: book.tint,
+			matte: book.matte,
 			caps: book.caps,
 			vertical: book.vertical,
 			sitemark: book.sitemark
@@ -956,6 +962,9 @@ function made(book, groundBytes) {
 		// Recorded only where it is set, so the 2,400 twins that are not
 		// vertical keep the entry they had.
 		...(book.vertical ? { vertical: true } : {}),
+		// The same for a tinted scrim and a paper matte (`coverStyles`).
+		...(book.tint ? { tint: book.tint } : {}),
+		...(book.matte ? { matte: true } : {}),
 		sitemark: book.sitemark
 	};
 }

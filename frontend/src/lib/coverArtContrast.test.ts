@@ -72,9 +72,9 @@ function cssStops(): Array<[number, number]> {
 	// whole layer, which a gradient cannot do from a custom property.
 	const block = /\n\.cover-plate\.over-art::before \{([\s\S]*?)\n\}/.exec(COVER_CSS);
 	expect(block, 'the scrim rule is gone from cover-type.css').not.toBeNull();
-	const stops = [...block![1].matchAll(/rgb\(0 0 0 \/ ([\d.]+)\)\s+([\d.]+)%/g)].map(
-		([, alpha, pos]) => [Number(pos) / 100, Number(alpha)] as [number, number]
-	);
+	const stops = [
+		...block![1].matchAll(/rgb\(var\(--scrim-rgb, 0 0 0\) \/ ([\d.]+)\)\s+([\d.]+)%/g)
+	].map(([, alpha, pos]) => [Number(pos) / 100, Number(alpha)] as [number, number]);
 	expect(stops.length, 'no gradient stops found in the scrim').toBeGreaterThan(20);
 	return stops;
 }

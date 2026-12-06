@@ -21,7 +21,9 @@
 	import {
 		coverStyleFor,
 		coverVolume,
+		matteFor,
 		scriptOf,
+		scrimTintFor,
 		siteMarkFor,
 		smallCapsFor,
 		verticalTitleFor
@@ -291,6 +293,17 @@
 			.filter(Boolean)
 			.join('; ') || undefined
 	);
+	/** The plate's custom properties over a painting: its scrim's strength,
+	 *  and its colour where the picture asks for one (`scrimTintFor`). The
+	 *  order matches `coverPlateMarkup`, which the parity gate compares. */
+	const plateStyle = $derived(
+		[
+			`--scrim-strength: ${scrimStrength(book.slug)}`,
+			scrimTintFor(book.slug) && `--scrim-rgb: ${scrimTintFor(book.slug)}`
+		]
+			.filter(Boolean)
+			.join('; ')
+	);
 </script>
 
 <!-- The cover's type. Identical over a painting, over a plate file and over the
@@ -447,9 +460,10 @@
 					isArt && 'over-art',
 					book.subtitle && 'has-subtitle',
 					isArt && inkDarkFor(book.slug, layout) && 'ink-dark',
-					layout && ['has-layout', `cover-layout-${layout.layout}`, `cover-hue-${layout.hue}`]
+					layout && ['has-layout', `cover-layout-${layout.layout}`, `cover-hue-${layout.hue}`],
+					isArt && !layout && matteFor(book.slug) && 'matte'
 				]}
-				style={isArt ? `--scrim-strength: ${scrimStrength(book.slug)}` : undefined}
+				style={isArt ? plateStyle : undefined}
 				role="img"
 				aria-label={label}
 			>

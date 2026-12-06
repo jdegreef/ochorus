@@ -237,6 +237,11 @@ def derived_ground(source: Path, cut: Ground):
         ).filter(ImageFilter.GaussianBlur(radius=46))
         # Feathered in rather than pasted: the join has to read as depth of field.
         ground.paste(band, (0, seam), _feathered(bh, min(120, bh // 2), at_top=True))
+    if cut.zoom:
+        scale, x, y = cut.zoom
+        cw, ch = round(W / scale), round(H / scale)
+        left, top = round((W - cw) * x), round((H - ch) * y)
+        ground = ground.crop((left, top, left + cw, top + ch)).resize((W, H), Image.LANCZOS)
     for pool in cut.glow:
         ground = glowing(ground, *pool)
     return ground

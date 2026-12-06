@@ -135,47 +135,47 @@
 	opacity: calc(var(--scrim-strength, 1) * var(--script-scrim, 1));
 	background: linear-gradient(
 		180deg,
-			rgb(0 0 0 / 0.26) 0%,
-			rgb(0 0 0 / 0.36) 2.5%,
-			rgb(0 0 0 / 0.47) 5%,
-			rgb(0 0 0 / 0.56) 7.5%,
-			rgb(0 0 0 / 0.63) 10%,
-			rgb(0 0 0 / 0.66) 12.5%,
-			rgb(0 0 0 / 0.65) 15%,
-			rgb(0 0 0 / 0.59) 17.5%,
-			rgb(0 0 0 / 0.51) 20%,
-			rgb(0 0 0 / 0.41) 22.5%,
-			rgb(0 0 0 / 0.30) 25%,
-			rgb(0 0 0 / 0.21) 27.5%,
-			rgb(0 0 0 / 0.14) 30%,
-			rgb(0 0 0 / 0.11) 32.5%,
-			rgb(0 0 0 / 0.11) 35%,
-			rgb(0 0 0 / 0.11) 37.5%,
-			rgb(0 0 0 / 0.11) 40%,
-			rgb(0 0 0 / 0.11) 42.5%,
-			rgb(0 0 0 / 0.11) 45%,
-			rgb(0 0 0 / 0.11) 47.5%,
-			rgb(0 0 0 / 0.11) 50%,
-			rgb(0 0 0 / 0.11) 52.5%,
-			rgb(0 0 0 / 0.11) 55%,
-			rgb(0 0 0 / 0.11) 57.5%,
-			rgb(0 0 0 / 0.11) 60%,
-			rgb(0 0 0 / 0.11) 62.5%,
-			rgb(0 0 0 / 0.11) 65%,
-			rgb(0 0 0 / 0.11) 67.5%,
-			rgb(0 0 0 / 0.11) 70%,
-			rgb(0 0 0 / 0.12) 72.5%,
-			rgb(0 0 0 / 0.16) 75%,
-			rgb(0 0 0 / 0.24) 77.5%,
-			rgb(0 0 0 / 0.34) 80%,
-			rgb(0 0 0 / 0.45) 82.5%,
-			rgb(0 0 0 / 0.55) 85%,
-			rgb(0 0 0 / 0.62) 87.5%,
-			rgb(0 0 0 / 0.66) 90%,
-			rgb(0 0 0 / 0.65) 92.5%,
-			rgb(0 0 0 / 0.61) 95%,
-			rgb(0 0 0 / 0.53) 97.5%,
-			rgb(0 0 0 / 0.43) 100%
+			rgb(var(--scrim-rgb, 0 0 0) / 0.26) 0%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.36) 2.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.47) 5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.56) 7.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.63) 10%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.66) 12.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.65) 15%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.59) 17.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.51) 20%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.41) 22.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.30) 25%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.21) 27.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.14) 30%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 32.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 35%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 37.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 40%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 42.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 45%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 47.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 50%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 52.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 55%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 57.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 60%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 62.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 65%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 67.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 70%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.12) 72.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.16) 75%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.24) 77.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.34) 80%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.45) 82.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.55) 85%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.62) 87.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.66) 90%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.65) 92.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.61) 95%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.53) 97.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.43) 100%
 	);
 }
 
@@ -218,24 +218,24 @@
 	opacity: calc(var(--scrim-strength, 1) * var(--script-scrim, 1));
 	background: linear-gradient(
 		180deg,
-		rgb(0 0 0 / 0) 0,
-		rgb(0 0 0 / 0.015) 1.5cqw,
-		rgb(0 0 0 / 0.059) 3cqw,
-		rgb(0 0 0 / 0.123) 4.5cqw,
-		rgb(0 0 0 / 0.2) 6cqw,
-		rgb(0 0 0 / 0.277) 7.5cqw,
-		rgb(0 0 0 / 0.341) 9cqw,
-		rgb(0 0 0 / 0.385) 10.5cqw,
-		rgb(0 0 0 / 0.4) 12cqw,
-		rgb(0 0 0 / 0.4) calc(100% - 12cqw),
-		rgb(0 0 0 / 0.385) calc(100% - 10.5cqw),
-		rgb(0 0 0 / 0.341) calc(100% - 9cqw),
-		rgb(0 0 0 / 0.277) calc(100% - 7.5cqw),
-		rgb(0 0 0 / 0.2) calc(100% - 6cqw),
-		rgb(0 0 0 / 0.123) calc(100% - 4.5cqw),
-		rgb(0 0 0 / 0.059) calc(100% - 3cqw),
-		rgb(0 0 0 / 0.015) calc(100% - 1.5cqw),
-		rgb(0 0 0 / 0) 100%
+		rgb(var(--scrim-rgb, 0 0 0) / 0) 0,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.015) 1.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.059) 3cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.123) 4.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.2) 6cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.277) 7.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.341) 9cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.385) 10.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.4) 12cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.4) calc(100% - 12cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.385) calc(100% - 10.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.341) calc(100% - 9cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.277) calc(100% - 7.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.2) calc(100% - 6cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.123) calc(100% - 4.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.059) calc(100% - 3cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.015) calc(100% - 1.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0) 100%
 	);
 }
 
@@ -273,29 +273,29 @@
 .cover-plate.over-art.has-subtitle .cover-type .middle::after {
 	background: linear-gradient(
 		180deg,
-		rgb(0 0 0 / 0) 0,
-		rgb(0 0 0 / 0.015) 1.5cqw,
-		rgb(0 0 0 / 0.059) 3cqw,
-		rgb(0 0 0 / 0.123) 4.5cqw,
-		rgb(0 0 0 / 0.2) 6cqw,
-		rgb(0 0 0 / 0.277) 7.5cqw,
-		rgb(0 0 0 / 0.341) 9cqw,
-		rgb(0 0 0 / 0.385) 10.5cqw,
-		rgb(0 0 0 / 0.4) 12cqw,
-		rgb(0 0 0 / 0.4) calc(100% - 27.5cqw),
-		rgb(0 0 0 / 0.437) calc(100% - 26.5cqw),
-		rgb(0 0 0 / 0.525) calc(100% - 25.5cqw),
-		rgb(0 0 0 / 0.613) calc(100% - 24.5cqw),
-		rgb(0 0 0 / 0.65) calc(100% - 23.5cqw),
-		rgb(0 0 0 / 0.65) calc(100% - 12cqw),
-		rgb(0 0 0 / 0.625) calc(100% - 10.5cqw),
-		rgb(0 0 0 / 0.555) calc(100% - 9cqw),
-		rgb(0 0 0 / 0.449) calc(100% - 7.5cqw),
-		rgb(0 0 0 / 0.325) calc(100% - 6cqw),
-		rgb(0 0 0 / 0.201) calc(100% - 4.5cqw),
-		rgb(0 0 0 / 0.095) calc(100% - 3cqw),
-		rgb(0 0 0 / 0.025) calc(100% - 1.5cqw),
-		rgb(0 0 0 / 0) 100%
+		rgb(var(--scrim-rgb, 0 0 0) / 0) 0,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.015) 1.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.059) 3cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.123) 4.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.2) 6cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.277) 7.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.341) 9cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.385) 10.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.4) 12cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.4) calc(100% - 27.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.437) calc(100% - 26.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.525) calc(100% - 25.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.613) calc(100% - 24.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.65) calc(100% - 23.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.65) calc(100% - 12cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.625) calc(100% - 10.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.555) calc(100% - 9cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.449) calc(100% - 7.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.325) calc(100% - 6cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.201) calc(100% - 4.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.095) calc(100% - 3cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.025) calc(100% - 1.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0) 100%
 	);
 }
 
@@ -335,6 +335,22 @@
 .cover-plate.over-file .cover-type {
 	position: absolute;
 	inset: 0;
+}
+
+/* A PAPER MATTE (`coverStyles.matteFor`): the photograph mounted in a cream
+   border, the site's paper, in place of the hairline frame — above the scrim
+   and the picture, below nothing that matters: the type sits well inside it. */
+.cover-plate.matte::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	box-shadow:
+		inset 0 0 0 2.7cqw #f4eee2,
+		inset 0 0 0 calc(2.7cqw + 1px) rgb(60 40 20 / 0.18);
+}
+.cover-plate.matte .cover-type::before {
+	display: none;
 }
 
 /* The hairline frame. */
@@ -711,13 +727,17 @@
 }
 
 /* LETTERED — the arrangement of the covers it borrows its face from, which
-   draw no rule under the title and set the line beneath it upright. The
-   subtitle stays in the house serif like every other style's. */
+   draw no rule under the title and set the line beneath it upright. Every word
+   in one hand (founder's pick, 2026-12-06): the subtitle in handwriting
+   (`--cover-face-script`, behind its own container gate further down). The byline
+   stays in the house serif like every style, because its height is the edge
+   covers.ink_safe checks contrast against. */
 .cover-type.style-lettered .rule {
 	display: none;
 }
 .cover-type.style-lettered .subtitle {
 	margin-top: 2.6cqw;
+	line-height: 1.15;
 	font-style: normal;
 }
 
@@ -965,8 +985,8 @@
 	.cover-type.style-lettered .title {
 		font-family: var(--cover-face-lettered);
 		font-weight: 700;
-		font-size: 14cqw;
-		line-height: 1;
+		font-size: 18.5cqw;
+		line-height: 0.98;
 		letter-spacing: 0.02em;
 	}
 	/* The imprint in the house face, set heavier and tighter than the house
@@ -1193,6 +1213,13 @@
 .cover-type.script-ethiopic.style-originals .title,
 .cover-type.script-ethiopic.style-young .title {
 	font-weight: 700;
+}
+/* The lettering's size is for Amatic, a face half as wide as a kana, Han,
+   Hangul or Ge'ez glyph: at 18.5cqw 「鷲のように舞い上がれ」 ran four lines onto
+   the mark. Those scripts keep the size they had before the lettering grew. */
+.cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic).style-lettered
+	.title {
+	font-size: 13cqw;
 }
 /* Italic is a Latin and Cyrillic title page's; 子ども向け, 儿童版, बच्चों के लिए and the
    Arabic are set upright (their faces carry no italic, and a browser's slanted
@@ -1743,6 +1770,23 @@
    settles ties, and the container query adds no specificity. */
 .cover-type.long-title.long-title .title {
 	font-size: 8cqw;
+}
+/* Except the lettering, a face so narrow that a long title still holds the
+   plate at half again that size. */
+.cover-type.long-title.long-title.style-lettered .title {
+	font-size: 12cqw;
+}
+
+/* The lettered subtitle in handwriting. Its own container gate, not the one
+   above: that block holds faces only for titles, and a subtitle rule inside it
+   would read as an arrangement a thumbnail loses. Still gated, so a 48px
+   thumbnail never fetches Caveat. */
+@container (min-width: 140px) {
+	.cover-type.style-lettered .subtitle {
+		font-family: var(--cover-face-script);
+		font-weight: 600;
+		font-size: 5cqw;
+	}
 }
 
 /* A SHORT title set up from its recipe's size (`titleFit`, coverCardMarkup.ts):
