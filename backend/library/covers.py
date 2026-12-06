@@ -842,7 +842,13 @@ def ink_contrast(plate, slug: str, rows: dict) -> dict:
 #: name) and `cover_byline` (the series, in its language), so a new edition
 #: must set both — `translate_book` fills them with `volume_cover_fields`, and
 #: `tests_fixture` fails an edition that has neither.
-VOLUME_NAME_SERIES = frozenset({"tell-me-the-story", "they-were-young", "anchored"})
+VOLUME_NAME_SERIES = frozenset({"tell-me-the-story", "they-were-young", "anchored", "learning-to-pray-with"})
+
+#: Learning to Pray With (the `papercut` layout, 2026-12-06) names its volume by
+#: its subject: "Learning to Pray with George Müller" is "George Müller" under
+#: the series. Only the English title is read; another language's name is left
+#: empty for the translator to set.
+LEARNING_TO_PRAY_PREFIX = re.compile(r"^Learning to Pray [Ww]ith\s+")
 
 #: Series whose cover sets the series name as the kicker over the book's OWN
 #: title (the `woodcut` and `chain` layouts, 2026-12): each edition carries the
@@ -863,6 +869,9 @@ def volume_cover_fields(series_slug: str, title: str, subtitle: str, series_name
         return {"cover_byline": series_name}
     if series_slug not in VOLUME_NAME_SERIES:
         return {}
+    if series_slug == "learning-to-pray-with":
+        name = LEARNING_TO_PRAY_PREFIX.sub("", title, count=1).strip()
+        return {"cover_title": name if name != title.strip() else "", "cover_byline": series_name}
     if series_slug == "anchored":
         m = re.match(r"(.+?(?:[?？]|(?=\s*[:：])))", subtitle)
         name = m.group(1).strip() if m else ""

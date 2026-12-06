@@ -116,6 +116,10 @@ LESSONS = 3
 _H3_MARK = "§H3§ "
 _H3_PARA = re.compile(rf"<p>{_H3_MARK}(.+?)</p>")
 
+#: The cover's kicker over each volume's name (the `papercut` layout, 2026-12-06):
+#: the series, set small above "George Müller".
+SERIES_KICKER = "Learning to Pray with"
+
 VOLUMES: dict[int, dict[str, object]] = {
     1: {
         "slug": "learning-to-pray-with-george-muller",
@@ -123,6 +127,8 @@ VOLUMES: dict[int, dict[str, object]] = {
             "publication_year": 2026,
             "title": "Learning to Pray with George Müller",
             "subtitle": "Twenty lessons from a life of answered prayer",
+            "cover_title": "George Müller",
+            "cover_byline": SERIES_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-george-muller.jpg",
             "cover_color": covers.ink_safe("#3a2f24"),  # a Bristol stone brown
             "description": (
@@ -197,6 +203,8 @@ VOLUMES: dict[int, dict[str, object]] = {
             "publication_year": 2026,
             "title": "Learning to Pray with Hudson Taylor",
             "subtitle": "Twenty lessons from a life of faith in China",
+            "cover_title": "Hudson Taylor",
+            "cover_byline": SERIES_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-hudson-taylor.jpg",
             "cover_color": covers.ink_safe("#2a2433"),  # river water before dawn
             "description": (
@@ -273,6 +281,8 @@ VOLUMES: dict[int, dict[str, object]] = {
             "publication_year": 2026,
             "title": "Learning to Pray with Andrew Murray",
             "subtitle": "Twenty lessons from a lifetime in the school of prayer",
+            "cover_title": "Andrew Murray",
+            "cover_byline": SERIES_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-andrew-murray.jpg",
             "cover_color": covers.ink_safe("#24302a"),  # Wellington's mountains before sunrise
             "description": (
@@ -350,6 +360,8 @@ VOLUMES: dict[int, dict[str, object]] = {
             "publication_year": 2026,
             "title": "Learning to Pray with Susanna Wesley",
             "subtitle": "Twenty lessons from a life of prayer in a crowded house",
+            "cover_title": "Susanna Wesley",
+            "cover_byline": SERIES_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-susanna-wesley.jpg",
             "cover_color": covers.ink_safe("#2e2a33"),  # Epworth rectory at dusk, one window lit
             "description": (
@@ -426,10 +438,10 @@ VOLUMES: dict[int, dict[str, object]] = {
             "publication_year": 2026,
             "title": "Learning to Pray with E. M. Bounds",
             "subtitle": "Twenty lessons from a life given to the business of praying",
-            # Keeps the name on one line of the cover, which would otherwise break
-            # it between "E." and "M. Bounds" (a cover_title must be shorter than
-            # the title, so the initials close up).
-            "cover_title": "Learning to Pray with E.M.\u00a0Bounds",
+            # The papercut layout sets the name under the series; the no-break
+            # space keeps the initials together when the name wraps.
+            "cover_title": "E.\u00a0M. Bounds",
+            "cover_byline": SERIES_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-e-m-bounds.jpg",
             "cover_color": covers.ink_safe("#1f2a36"),  # a lamp in a window before dawn
             "description": (
@@ -506,6 +518,8 @@ VOLUMES: dict[int, dict[str, object]] = {
             "publication_year": 2026,
             "title": "Learning to Pray with Praying Hyde",
             "subtitle": "Twenty lessons from a life of prayer in the Punjab",
+            "cover_title": "Praying Hyde",
+            "cover_byline": SERIES_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-praying-hyde.jpg",
             "cover_color": covers.ink_safe("#2a2418"),  # a lamp in a mud-walled room at night
             "description": (
@@ -580,6 +594,8 @@ VOLUMES: dict[int, dict[str, object]] = {
             "publication_year": 2026,
             "title": "Learning to Pray with Mary Slessor",
             "subtitle": "Twenty lessons from a life of answered prayer",
+            "cover_title": "Mary Slessor",
+            "cover_byline": SERIES_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-mary-slessor.jpg",
             "cover_color": covers.ink_safe("#22301f"),  # a lamp-lit mission house in the forest
             "description": (

@@ -2858,71 +2858,52 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "085d5f173671da00a075c78033f1e7e5a20e9f8b137ac230a7cf16d69144147a",
         "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
-    # Learning to Pray with Mary Slessor (Ochorus Original, 2026-12-06), Vol. 7
-    # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
-    # scripts/original_grounds/learning_to_pray_slessor.py.
-    "learning-to-pray-with-mary-slessor": Original(
-        "cb1f5c0dec835b43e0f3c080af5409769166d6877ef28ff26e4657d7d05517f2",
-        "A mud-walled mission house with an iron roof in a forest clearing on the "
-        "Enyong Creek at night, its doorway lit, oil palms round it, a young moon "
-        "above and a fallen log in the lamplight: the log she sat on to write that "
-        "her life was one long record of answered prayer. No likeness.",
-    ),
-    # Learning to Pray with E. M. Bounds (Ochorus Original, 2026-12-06), Vol. 5
-    # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
-    # scripts/original_grounds/learning_to_pray_bounds.py.
-    "learning-to-pray-with-e-m-bounds": Original(
-        "daf3661a468f8b51226faecf60cbae3d843732e56de75cc22d1117e1acb14c07",
-        "A white frame house among tall pines in Washington, Georgia, an hour "
-        "before dawn, one upstairs window lit and the morning star low in the "
-        "east: Bounds at prayer from four in the morning. No likeness.",
-    ),
-    # Learning to Pray with Praying Hyde (Ochorus Original, 2026-12-06), Vol. 6
-    # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
-    # scripts/original_grounds/learning_to_pray_hyde.py.
-    "learning-to-pray-with-praying-hyde": Original(
-        "a6a7e404f7fa0915f3069a7793f196c86862fb1543a898a06ee3a51b0def7f2b",
-        "A Punjab village of flat-roofed mud houses among palms at the end of a "
-        "night, one doorway still lit and the sunrise coming up amber over the "
-        "plain: Hyde praying through the night until the dawn. No likeness.",
-    ),
-    # Learning to Pray with Susanna Wesley (Ochorus Original, 2026-12-03), Vol. 4
-    # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
-    # scripts/original_grounds/learning_to_pray_wesley.py.
-    "learning-to-pray-with-susanna-wesley": Original(
-        "84f07e55c86161516ba7501423e54648e88b711ae3b2daad811f078a5ddbdc34",
-        "The brick rectory at Epworth at dusk in the flat Lincolnshire country, its "
-        "kitchen windows lit along the ground floor, elms either side, a dyke in the "
-        "foreground holding the last of the sky and the evening star above: the "
-        "kitchen where the Sunday evening meetings gathered. No likeness.",
-    ),
-    # Learning to Pray with Andrew Murray (Ochorus Original, 2026-12-03), Vol. 3
-    # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
-    # scripts/original_grounds/learning_to_pray_murray.py.
-    "learning-to-pray-with-andrew-murray": Original(
-        "e724979a92d83d8c75d55e73d1b7e245588a1a3c272dfbe85770f7ac16f0819a",
-        "The mountains behind Wellington just before sunrise, a gabled Cape house "
-        "at their foot with one window lit and vines running down to the viewer: "
-        "Murray at his window before the sun cleared the mountain-tops. No likeness.",
-    ),
-    # Learning to Pray with George Müller (Ochorus Original, 2026-12-03), Vol. 1
-    # of Learning to Pray With. No museum host was reachable from the session
-    # that shipped it, so the ground is drawn. Generator:
-    # scripts/original_grounds/learning_to_pray.py.
+    # Learning to Pray With, Vols. 1-7 (Ochorus Originals): the series look the
+    # founder picked on 2026-12-06 (mockup Q15), a two-tone paper cut drawn for
+    # the `papercut` layout. Generator: scripts/original_grounds/series_covers/
+    # papercut.py (built by series_covers/build.py). Replaces the night scenes
+    # each volume first shipped with.
     "learning-to-pray-with-george-muller": Original(
-        "b144603b2e9629d939ecf8f5443fc1c0b4493e23d242d81f51089a066c14f31b",
-        "The orphan house on Ashley Down before dawn, every window dark but one: "
-        "Müller's first hour of the day, given to the Word and prayer before the "
-        "children's breakfast was in hand. No likeness.",
+        "170c03cb57759e9ba09e23769a7217ff2b46299110a02f18c8e2303b393d8ad5",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front Müller's orphan house on Ashley Down, its windows lit. "
+        "No likeness.",
     ),
-    # Learning to Pray with Hudson Taylor (Ochorus Original, 2026-12-03), Vol. 2
-    # of Learning to Pray With. Drawn for the same reason as Vol. 1. Generator:
-    # scripts/original_grounds/learning_to_pray_taylor.py.
     "learning-to-pray-with-hudson-taylor": Original(
-        "94c43e68b3b0663425f158d12c58b365c86a5e3885c7e84e9fa1307b7b58a379",
-        "A river junk on still water at first light, its sail half-lowered and "
-        "one lantern burning at the stern: Taylor travelling China's rivers by "
-        "boat, praying for the inland provinces. No likeness.",
+        "f4af12b7e1125970b18a74b3de35940a07b8232e5c4710bc985f8fd7f8356369",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front a junk on the water with one lantern burning. "
+        "No likeness.",
+    ),
+    "learning-to-pray-with-andrew-murray": Original(
+        "f4fbd73f33d89d8d9ddeac41130849da31ad55693de4cdc6d7b503157cb6fa94",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front the mountains behind Wellington and a Cape house with one window lit. "
+        "No likeness.",
+    ),
+    "learning-to-pray-with-susanna-wesley": Original(
+        "f4eaed62e30ef4df8ef040006d5bc4b6d0042d80bfd47cb2446b90227dc664d5",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front the Epworth rectory and church tower, two windows lit. "
+        "No likeness.",
+    ),
+    "learning-to-pray-with-e-m-bounds": Original(
+        "b45799f99c3bdc9be3e87ffba07014150fa6f556bcd2aa949e0e6edc8959b362",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front a house among Georgia pines, one window lit. "
+        "No likeness.",
+    ),
+    "learning-to-pray-with-praying-hyde": Original(
+        "418d1789a5034ddef34b8878e559afe7263d80b7402b7d61224d749988d22063",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front a Punjab village among palms, one doorway lit. "
+        "No likeness.",
+    ),
+    "learning-to-pray-with-mary-slessor": Original(
+        "eba06985f4c64014cb45bce2d7082bc3eb32979712561c426a97c3a338e0c9c8",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front a mission house among the palms of Calabar, its doorway lit. "
+        "No likeness.",
     ),
 }
 

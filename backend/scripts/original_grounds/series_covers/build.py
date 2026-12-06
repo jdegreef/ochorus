@@ -7,7 +7,8 @@ storybook (`tmts.py`), a two-ink risograph poster (`anchored.py`), a linocut
 (`bfg.py`); and, in a second set, poster type for Straight Talk
 (`straight.py`), a notebook page for Real Questions (`realq.py`), a gold chain
 for The Golden Chain (`chain.py`) and a woodcut sunburst for A Cloud of Praying
-Witnesses (`woodcut.py`). `kit.py` holds the shapes, filters and textures they share. Each
+Witnesses (`woodcut.py`); and a two-tone paper cut for Learning to Pray With
+(`papercut.py`). `kit.py` holds the shapes, filters and textures they share. Each
 module's `cover(k)` returns the wordless SVG ground and the mockup's type (HTML
 and `CSS`), kept as the reference the site's layouts were set from: the type the
 site draws lives in `frontend/src/lib/components/cover-type.css` (the
@@ -35,7 +36,8 @@ from PIL import Image
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-import straight  # noqa: E402  (the series modules sit beside this script)
+import papercut  # noqa: E402  (the series modules sit beside this script)
+import straight  # noqa: E402
 import woodcut  # noqa: E402
 
 SERIES = {
@@ -70,6 +72,8 @@ SERIES = {
         for k, g in enumerate(["matthew", "mark", "luke", "john"], 1)
     },
     "woodcut": woodcut.SLUGS,
+    # 2026-12-06: Learning to Pray With, a two-tone paper cut.
+    "papercut": papercut.SLUGS,
 }
 
 SHOOT = """
