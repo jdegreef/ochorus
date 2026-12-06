@@ -58593,6 +58593,54 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/a-retrospect": {
+			"ground": "dcab05d0029aff530744a119751cc3c914ad5dacbd4a0b333fcbe8fe75eb9357",
+			"style": "revival",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "fe5f9425578ac36f0c6e8a3dd67ae54febe586e31edb63e16ad8ad93973eef2e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"zh/a-retrospect-children": {
+			"ground": "aad5322956ae47499e78dcacc0cba23bac2b9564f814fb826cec42c720c674bf",
+			"style": "young",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "9bb2aecaf4b6abd94083038a0f66dd5b82bea4355dceb35a7d2b1f448be9d894",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[154, 102, 446, 131]
+				],
+				"title": [
+					[242, 314, 358, 389]
+				],
+				"edition": [
+					[246, 400, 354, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
+		},
 		"zh/a-short-and-easy-method-of-prayer": {
 			"ground": "15eb75b29cdffc3a0c884a474518bc0fa7dd7ff802ffeb918deedd401f1be4e6",
 			"style": "devotional",
@@ -60516,6 +60564,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"zh/the-life-of-trust-children": {
+			"ground": "4f5f5dd27c5e4656c61060da42317f2c703671c846704542aabee134bc0a60d1",
+			"style": "young",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "63dec7f02c05b091d8cae2b5e14fc2e390d083fa29b32556a32d6b11c2ab1025",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[155, 102, 445, 131]
+				],
+				"title": [
+					[156, 314, 444, 389]
+				],
+				"edition": [
+					[246, 400, 354, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
+		},
 		"zh/the-masters-indwelling": {
 			"ground": "4b2026d8ba52ae68e5b74eb3ddcef06208bbf226243bb592c8f57925969b1164",
 			"style": "devotional",
@@ -60609,6 +60690,39 @@
 				502
 			]
 		},
+		"zh/the-practice-of-the-presence-of-god-children": {
+			"ground": "8c5375f49f2ccb0cc8f1996101da63ebd3a507575627322cf376ca561103c259",
+			"style": "young",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "63dec7f02c05b091d8cae2b5e14fc2e390d083fa29b32556a32d6b11c2ab1025",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[132, 319, 468, 382]
+				],
+				"edition": [
+					[246, 394, 354, 438]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				319,
+				476
+			]
+		},
 		"zh/the-pursuit-of-god": {
 			"ground": "6edd379bd3b73ea9d8bf8b0ce7f490f4b326c0d21c81a1ab8f7f73d888cf2987",
 			"style": "revival",
@@ -60653,6 +60767,36 @@
 			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
+		},
+		"zh/the-secret-of-guidance": {
+			"ground": "5cec1b70e4bca4c120b50f5cfcc00e1892d370e585f18e4f0490b755efe34f85",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "3ea182a6b84d434616be72c77c53ef4f939607e7d38ce9c4ce68610dd77499bc",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[99, 314, 501, 419]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
 		},
 		"zh/the-way-to-god": {
 			"ground": "eedeeadf5b821db2e3ed04c57b03eb3277945e2b47841e4a24a45a605dbb103a",
