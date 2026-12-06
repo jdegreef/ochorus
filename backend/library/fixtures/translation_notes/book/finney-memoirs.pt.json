@@ -1,0 +1,350 @@
+{
+ "kind": "book",
+ "slug": "finney-memoirs",
+ "language": "pt",
+ "job_issue": 8701,
+ "references": [
+  {
+   "reference": "Matthew 7:7-8",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Jeremiah 29:12-13",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Romans 5:1",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Habakkuk 3:18",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Matthew 8:4",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Genesis 24:49",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Luke 19:14",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 3:10-11",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Job 36:2-3",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Psalm 40:2-3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 12:14",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "1 Peter 1:12",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Matthew 28:19-20",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "John 16:14",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "John 14:26",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "John 7:38-39",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 14:25",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 18:9-10",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Genesis 19:14",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Genesis 19:12-13",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Matthew 23:33",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Hebrews 4:16",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Genesis 27:33",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Psalm 51:12-13",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Matthew 18:19",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Acts 17:16",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Galatians 5:16",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Romans 8:7",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Ecclesiastes 9:18",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Jeremiah 20:7-12",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Mark 1:24",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 John 4:8",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Proverbs 3:33",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Ezekiel 18:31",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "1 Timothy 2:5-6",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "1 Samuel 3:18",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "James 3:5",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Acts 3:19",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Acts 18:17",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "John 8:44",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Matthew 18:3",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Matthew 6:9",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Matthew 6:10",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Romans 8:26",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 6:19-20",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Zechariah 14:20",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Galatians 5:22-23",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Ephesians 4:3",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Luke 17:23",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Isaiah 28:13",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Judges 10:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ephesians 3:20",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 12:9",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Isaiah 9:6",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Proverbs 11:24",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Acts 7:51",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 5:17",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Philippians 4:7",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Psalm 37:3",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Proverbs 28:13",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 4:2",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Acts 17:11",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Isaiah 28:17",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Isaiah 28:18",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "John 5:24",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Luke 3:7",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Matthew 6:33",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  },
+  {
+   "reference": "Acts 7:51",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Peter 2:5",
+   "status": "mined",
+   "source_file": "Bíblia Livre (porbrbsl) Bible text"
+  }
+ ]
+}

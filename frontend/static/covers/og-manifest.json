@@ -39804,6 +39804,40 @@
 				257
 			]
 		},
+		"pt/finney-memoirs": {
+			"ground": "07fdfddcd1023600be17c8ea7d629aefb6b0dcbb2e22a24fa3e64ed2e44f2316",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": "8fab40c9bf3cd2602da2031fadc8d56b5582272aa3582abb6ddff4d4524351f2",
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[126, 102, 474, 131]
+				],
+				"title": [
+					[131, 411, 469, 487],
+					[70, 477, 530, 553]
+				],
+				"subtitle": [
+					[148, 626, 452, 647]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				148,
+				647
+			]
+		},
 		"pt/fire-against-the-dark": {
 			"ground": "ca20af86e4d9dfd6699d895ae9354e033eccc7d40698aad828c1deedadb4dcb0",
 			"style": "young",
@@ -39899,6 +39933,41 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"pt/george-muller-of-bristol": {
+			"ground": "e8683f61945bd347e2397373866f38ff152aa782cee16d5284f32d93eb19c9ba",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1.45,
+			"medallion": "687e860d68c1f5af51f5b338b805ce18f6b2580aaa556aa5ed455f6817468127",
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[125, 102, 475, 131]
+				],
+				"title": [
+					[98, 395, 502, 477],
+					[164, 466, 436, 548]
+				],
+				"subtitle": [
+					[145, 621, 455, 642],
+					[145, 642, 455, 663]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				132,
+				663
+			]
 		},
 		"pt/gleanings-among-the-sheaves": {
 			"ground": "faff5c2c2ea1a2855af9a50f49b2cbfb760524820994711194fcdb57252c6b45",
@@ -41594,6 +41663,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pt/religious-affections": {
+			"ground": "da1adf9d5f517b38a053f14d7d9bed49baf69038bd4038476d40f99c19c84e9c",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/slate",
+			"bar": 0.035,
+			"caps": false,
+			"sitemark": null
+		},
 		"pt/religious-experience-and-journal": {
 			"ground": "0819cff871258f81c062c0fe1d6c0f5c32af02738e1d8e900181bd90236cc080",
 			"style": "enlightenment",
@@ -42162,6 +42246,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "storybook/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"pt/ten-commandments": {
+			"ground": "203d8df53f37168b3ed1177e39f100b861c05f0edb49c7f40a1cf2bbc183e35c",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
