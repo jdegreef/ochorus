@@ -27,6 +27,13 @@
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, New Testament 2026-11-30). AI-drafted; awaiting native review."
     ]
   },
+  "praying-men": {
+    "title": "祷告的人——与E·M·邦兹同上祷告学校",
+    "description": "与伟大的祷告使徒一同在代求的炉火中度过七个星期。E·M·邦兹先从传道人自己需要能力讲起，接着展开那使祷告得胜的目的，以及那使祷告成为基督徒一生全部事业的必要。",
+    "note": [
+      "Ships with necessity-of-prayer.zh (《祷告的必要》, Chinese Level 1), which completes the plan's three zh sources. Follows the English book by book (power, purpose, necessity). AI-drafted; awaiting native review."
+    ]
+  },
   "new-testament-gospels-woven": {
     "title": "一年读完新约：四福音穿插其间",
     "description": "采用 Open Word Bible，每天一章、每周五天读完整本新约：260章正好读满一年，周末留作补读。每卷福音书开启一年中的一段，书信紧随其后，耶稣的生平永远不会离你超过几个月。每天大约四分钟。",
