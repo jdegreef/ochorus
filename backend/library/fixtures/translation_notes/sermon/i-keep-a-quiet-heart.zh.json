@@ -1,0 +1,48 @@
+{
+ "kind": "sermon",
+ "slug": "i-keep-a-quiet-heart",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Mark 4:35-41",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Philippians 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Hebrews 13:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Deuteronomy 33:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Psalms 16:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Genesis 50:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Matthew 6:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}
