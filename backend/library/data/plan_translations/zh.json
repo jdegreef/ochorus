@@ -202,6 +202,11 @@
       "Batch 2026-12-04. Completes its zh sources with the-person-and-work-of-the-holy-spirit.zh (《圣灵的位格与工作》, job #10455, this PR); baptism-with-the-holy-spirit.zh (《圣灵的洗》) already ships. AI-drafted."
     ]
   },
+  "deeper-life-in-christ": {
+    "title": "更深的生命——基督在你们里面",
+    "description": "不是更多的努力，而是一位活的主：更深生命的秘诀，就是基督自己住在里面。慕安德烈先从《耶稣自己》的奇妙讲起，接着在《主的内住》中展开内住的生命，最后戴德生在《联合与相交》里，以与良人联合相交的安息作结。",
+    "note": ["Three-book plan backed by the zh editions of jesus-himself-2, the-masters-indwelling and union-and-communion (PQ batch 2026-12-06, job #10896). AI-drafted; awaiting native review."]
+  },
   "school-of-prayer": {
     "title": "祷告的根基",
     "description": "用四个星期，跟随三位向导打下祷告的根基：慕安德烈讲主自己如何教我们祷告，慕迪讲得胜的祷告，汉娜·布因扎讲祷告是基督徒生活每天的脉搏。",
