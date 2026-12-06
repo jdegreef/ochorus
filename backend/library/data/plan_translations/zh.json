@@ -55,6 +55,13 @@
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old and New Testaments 2026-11-30). AI-drafted; awaiting native review."
     ]
   },
+  "twelve-days-of-christmas": {
+    "title": "圣诞十二日",
+    "description": "从圣诞节到主显节前夕的十二天，与亚他那修一同每天读几段，读完整本《论道成肉身》：道为何创造世界，我们怎样落入死亡，神自己为何必须亲自来，十字架与空坟墓，先知们预言了什么，以及对讥诮者的回答。从12月25日开始，每天约十分钟。",
+    "note": [
+      "Ships with on-the-incarnation.zh (《论道成肉身》, Chinese Level 1), the plan's only source. AI-drafted; awaiting native review."
+    ]
+  },
   "lent-the-road-to-the-cross": {
     "title": "大斋期：走向十字架的路",
     "description": "为大斋期的四十天预备的四十段读经，采用 Open Word Bible。从圣灰星期三开始，星期一到星期六每天读一段，主日休息；受难日和圣星期六各有自己的一章。从呼召人一心归回开始，经过羔羊、逾越节和受苦的仆人，到耶稣定意面向耶路撒冷；然后是马太福音、马可福音和路加福音中的受难记；希伯来书、罗马书、腓立比书和彼得书信所说的十字架成就了什么；最后是约翰福音中一天一天的圣周。每天大约五分钟。",
@@ -109,6 +116,13 @@
     "description": "养成每天祷告和读经的习惯：与慕安德烈一同度过三十六个清晨，每天一章。",
     "note": [
       "《内室》 is the zh title of the book itself (the-inner-chamber.zh, job #10351), which ships with it in this PR. AI-drafted."
+    ]
+  },
+  "voices-of-the-early-church": {
+    "title": "早期教会的声音",
+    "description": "用他们自己的话认识基督教最初的几个世纪。罗马的革利免在使徒那一代人还在世时从罗马教会写信，安提阿的伊格那丢在走向殉道的路上寄出书信，亚历山大的亚他那修则在《论道成肉身》中阐明信仰的核心——神自己为何成为人。约四个月，每天简短的阅读。",
+    "note": [
+      "Ships with on-the-incarnation.zh (《论道成肉身》, Chinese Level 1), which completes the plan's three zh sources (革利免, 伊格那丢 already ship). AI-drafted; awaiting native review."
     ]
   },
   "school-of-prayer-31-days": {
