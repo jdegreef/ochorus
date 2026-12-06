@@ -57,7 +57,7 @@ PAPER = "#f4eee2"
 def mix(a, b, t):
     pa = [int(a[i : i + 2], 16) for i in (1, 3, 5)]
     pb = [int(b[i : i + 2], 16) for i in (1, 3, 5)]
-    return "#" + "".join(f"{round(x + (y - x) * t):02x}" for x, y in zip(pa, pb))
+    return "#" + "".join(f"{round(x + (y - x) * t):02x}" for x, y in zip(pa, pb, strict=True))
 
 
 def palm(x, y, h, f, lean=6):
@@ -177,7 +177,7 @@ def place(k, f, w, base):
 def hills(k, cols, ys):
     r = R(k * 9)
     out = ""
-    for c, y in zip(cols, ys):
+    for c, y in zip(cols, ys, strict=True):
         a, cc, d = y - r.random() * 30, y - r.random() * 40, y - r.random() * 20
         out += (
             f'<path d="M0 {y} C60 {a:.1f} 110 {cc:.1f} 160 {y - 10} S260 {d:.1f} 300 {y - 6} V400 H0Z" '

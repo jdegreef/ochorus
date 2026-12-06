@@ -18,7 +18,12 @@ import re
 
 from django.core.management.base import CommandError
 
-from library.covers import SERIES_KICKER, SUBJECT_NAMED_SERIES, cover_path, volume_cover_fields
+from library.covers import (
+    SERIES_KICKER,
+    SUBJECT_NAMED_SERIES,
+    cover_path,
+    volume_cover_fields,
+)
 from library.management.commands._translate_base import TranslateCommand
 from library.models import Book, Chapter, SeriesTranslation
 from library.sanitize import clean_fragment
