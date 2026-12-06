@@ -118,7 +118,7 @@ _H3_PARA = re.compile(rf"<p>{_H3_MARK}(.+?)</p>")
 
 #: The cover's kicker over each volume's name (the `papercut` layout, 2026-12-06):
 #: the series, set small above "George Müller".
-SERIES_KICKER = "Learning to Pray with"
+COVER_KICKER = "Learning to Pray with"
 
 VOLUMES: dict[int, dict[str, object]] = {
     1: {
@@ -128,9 +128,9 @@ VOLUMES: dict[int, dict[str, object]] = {
             "title": "Learning to Pray with George Müller",
             "subtitle": "Twenty lessons from a life of answered prayer",
             "cover_title": "George Müller",
-            "cover_byline": SERIES_KICKER,
+            "cover_byline": COVER_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-george-muller.jpg",
-            "cover_color": covers.ink_safe("#3a2f24"),  # a Bristol stone brown
+            "cover_color": covers.ink_safe("#2c4a72"),  # the paper cut's navy
             "description": (
                 "Learn to pray by walking with George Müller, who cared for more than ten "
                 "thousand orphans in Bristol without ever asking anyone but God for help. "
@@ -204,9 +204,9 @@ VOLUMES: dict[int, dict[str, object]] = {
             "title": "Learning to Pray with Hudson Taylor",
             "subtitle": "Twenty lessons from a life of faith in China",
             "cover_title": "Hudson Taylor",
-            "cover_byline": SERIES_KICKER,
+            "cover_byline": COVER_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-hudson-taylor.jpg",
-            "cover_color": covers.ink_safe("#2a2433"),  # river water before dawn
+            "cover_color": covers.ink_safe("#a33a2c"),  # the paper cut's red
             "description": (
                 "Learn to pray by walking with Hudson Taylor, who founded the China Inland "
                 "Mission and asked no one but God for its workers and its money. Twenty "
@@ -282,9 +282,9 @@ VOLUMES: dict[int, dict[str, object]] = {
             "title": "Learning to Pray with Andrew Murray",
             "subtitle": "Twenty lessons from a lifetime in the school of prayer",
             "cover_title": "Andrew Murray",
-            "cover_byline": SERIES_KICKER,
+            "cover_byline": COVER_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-andrew-murray.jpg",
-            "cover_color": covers.ink_safe("#24302a"),  # Wellington's mountains before sunrise
+            "cover_color": covers.ink_safe("#4b6e4e"),  # the paper cut's green
             "description": (
                 "Learn to pray by walking with Andrew Murray, the South African pastor who "
                 "wrote With Christ in the School of Prayer and Abide in Christ. Twenty chapters "
@@ -361,9 +361,9 @@ VOLUMES: dict[int, dict[str, object]] = {
             "title": "Learning to Pray with Susanna Wesley",
             "subtitle": "Twenty lessons from a life of prayer in a crowded house",
             "cover_title": "Susanna Wesley",
-            "cover_byline": SERIES_KICKER,
+            "cover_byline": COVER_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-susanna-wesley.jpg",
-            "cover_color": covers.ink_safe("#2e2a33"),  # Epworth rectory at dusk, one window lit
+            "cover_color": covers.ink_safe("#6b4675"),  # the paper cut's plum
             "description": (
                 "Learn to pray by walking with Susanna Wesley, the mother of John and Charles "
                 "Wesley, who found time for God in a crowded, poor and often troubled rectory. "
@@ -441,9 +441,9 @@ VOLUMES: dict[int, dict[str, object]] = {
             # The papercut layout sets the name under the series; the no-break
             # space keeps the initials together when the name wraps.
             "cover_title": "E.\u00a0M. Bounds",
-            "cover_byline": SERIES_KICKER,
+            "cover_byline": COVER_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-e-m-bounds.jpg",
-            "cover_color": covers.ink_safe("#1f2a36"),  # a lamp in a window before dawn
+            "cover_color": covers.ink_safe("#2d6470"),  # the paper cut's teal
             "description": (
                 "Learn to pray by walking with E. M. Bounds, the Missouri lawyer, prisoner of "
                 "war, chaplain, pastor and editor who spent his last years rising at four in the "
@@ -519,9 +519,9 @@ VOLUMES: dict[int, dict[str, object]] = {
             "title": "Learning to Pray with Praying Hyde",
             "subtitle": "Twenty lessons from a life of prayer in the Punjab",
             "cover_title": "Praying Hyde",
-            "cover_byline": SERIES_KICKER,
+            "cover_byline": COVER_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-praying-hyde.jpg",
-            "cover_color": covers.ink_safe("#2a2418"),  # a lamp in a mud-walled room at night
+            "cover_color": covers.ink_safe("#b8692a"),  # the paper cut's saffron
             "description": (
                 "Learn to pray by walking with John Hyde, the slow-spoken, half-deaf American "
                 "missionary whom his friends in India called Praying Hyde. Twenty chapters follow "
@@ -595,9 +595,9 @@ VOLUMES: dict[int, dict[str, object]] = {
             "title": "Learning to Pray with Mary Slessor",
             "subtitle": "Twenty lessons from a life of answered prayer",
             "cover_title": "Mary Slessor",
-            "cover_byline": SERIES_KICKER,
+            "cover_byline": COVER_KICKER,
             "cover_url": "/covers/art/learning-to-pray-with-mary-slessor.jpg",
-            "cover_color": covers.ink_safe("#22301f"),  # a lamp-lit mission house in the forest
+            "cover_color": covers.ink_safe("#5f6a2c"),  # the paper cut's olive
             "description": (
                 "Learn to pray by walking with Mary Slessor, the Dundee mill girl who became a "
                 "missionary in Calabar, in what is now Nigeria, and lived for forty years among "

@@ -1189,22 +1189,14 @@ class VolumeCoverFieldsTests(SimpleTestCase):
         self.assertEqual(name("Real Life: faith for the mind, the screen"), "Real Life")
         self.assertEqual(name("La vraie vie : la foi"), "La vraie vie")
 
-    def test_learning_to_pray_with_is_named_by_its_subject(self):
+    def test_a_subject_named_series_reads_nothing_from_the_title(self):
         from library.covers import volume_cover_fields
 
+        # The name is copied from the English edition by `translate_book`; only
+        # the series is the edition's own.
         self.assertEqual(
-            volume_cover_fields(
-                "learning-to-pray-with", "Learning to Pray with George Müller", "", "Learning to Pray with"
-            ),
-            {"cover_title": "George Müller", "cover_byline": "Learning to Pray with"},
-        )
-        # A title that does not open with the English series leaves the name
-        # for the translator, rather than setting the whole title as the name.
-        self.assertEqual(
-            volume_cover_fields("learning-to-pray-with", "Apprendre à prier avec George Müller", "", "Apprendre")[
-                "cover_title"
-            ],
-            "",
+            volume_cover_fields("learning-to-pray-with", "Apprendre à prier avec George Müller", "", "Apprendre à prier avec"),
+            {"cover_byline": "Apprendre à prier avec"},
         )
 
     def test_other_books_are_left_alone(self):

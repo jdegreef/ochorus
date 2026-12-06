@@ -844,11 +844,13 @@ def ink_contrast(plate, slug: str, rows: dict) -> dict:
 #: `tests_fixture` fails an edition that has neither.
 VOLUME_NAME_SERIES = frozenset({"tell-me-the-story", "they-were-young", "anchored", "learning-to-pray-with"})
 
-#: Learning to Pray With (the `papercut` layout, 2026-12-06) names its volume by
-#: its subject: "Learning to Pray with George Müller" is "George Müller" under
-#: the series. Only the English title is read; another language's name is left
-#: empty for the translator to set.
-LEARNING_TO_PRAY_PREFIX = re.compile(r"^Learning to Pray [Ww]ith\s+")
+#: Volume-name series whose volume is named by its SUBJECT (Learning to Pray
+#: With, the `papercut` layout, 2026-12-06): "George Müller" under the series.
+#: A person's name reads the same in every edition, so a translation copies the
+#: English `cover_title` (`translate_book`) and only the series, as
+#: `cover_byline`, is in its own language. Nothing is read from the title,
+#: which a translator may word around the name ("… avec George Müller").
+SUBJECT_NAMED_SERIES = frozenset({"learning-to-pray-with"})
 
 #: Series whose cover sets the series name as the kicker over the book's OWN
 #: title (the `woodcut` and `chain` layouts, 2026-12): each edition carries the
@@ -864,14 +866,15 @@ def volume_cover_fields(series_slug: str, title: str, subtitle: str, series_name
     The volume's name ends the title ("Tell Me the Story – Book 1: In the
     Beginning", fr "… – Livre 1 : Au commencement") — except Anchored's, whose
     title is "Anchored – 30 Days with God for Teens – Book 1" and whose name
-    opens the subtitle ("Is It True? Who Am I? …", "Real Life: faith for …")."""
+    opens the subtitle ("Is It True? Who Am I? …", "Real Life: faith for …").
+    One of ``SUBJECT_NAMED_SERIES`` gets only its ``cover_byline``: its name is
+    the English edition's ``cover_title``, which the caller copies."""
     if series_slug in SERIES_KICKER:
         return {"cover_byline": series_name}
     if series_slug not in VOLUME_NAME_SERIES:
         return {}
-    if series_slug == "learning-to-pray-with":
-        name = LEARNING_TO_PRAY_PREFIX.sub("", title, count=1).strip()
-        return {"cover_title": name if name != title.strip() else "", "cover_byline": series_name}
+    if series_slug in SUBJECT_NAMED_SERIES:
+        return {"cover_byline": series_name}
     if series_slug == "anchored":
         m = re.match(r"(.+?(?:[?？]|(?=\s*[:：])))", subtitle)
         name = m.group(1).strip() if m else ""

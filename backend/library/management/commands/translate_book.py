@@ -18,7 +18,7 @@ import re
 
 from django.core.management.base import CommandError
 
-from library.covers import SERIES_KICKER, cover_path, volume_cover_fields
+from library.covers import SERIES_KICKER, SUBJECT_NAMED_SERIES, cover_path, volume_cover_fields
 from library.management.commands._translate_base import TranslateCommand
 from library.models import Book, Chapter, SeriesTranslation
 from library.sanitize import clean_fragment
@@ -90,10 +90,14 @@ class Command(TranslateCommand):
                 # A volume-name series' title opens on the series; a kicker
                 # series' title is the book's own, so it has no fallback, and
                 # `tests_fixture` asks for the series row instead.
-                if not series_name and source.series.slug not in SERIES_KICKER:
+                # A subject-named series' title may word the series around the
+                # name, so it has none either.
+                if not series_name and source.series.slug not in SERIES_KICKER | SUBJECT_NAMED_SERIES:
                     series_name = re.split(r"\s+[–—-]\s+|\s*[:：፦]\s*", title)[0].strip()
                 if series_name:
                     volume = volume_cover_fields(source.series.slug, title, subtitle, series_name)
+                    if source.series.slug in SUBJECT_NAMED_SERIES:
+                        volume["cover_title"] = source.cover_title
             target, _ = Book.objects.update_or_create(
                 slug=slug,
                 language=language,

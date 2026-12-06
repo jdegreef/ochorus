@@ -12,8 +12,8 @@ mockups on 2026-12-06 (https://claude.ai/artifact/2gVG1QmnzLTmH9Zth8YwV7).
 The `papercut` layout in cover-type.css sets the series as a small italic
 kicker at the top left, the person's name large in the book's colour under it,
 the subtitle under that, the volume's numeral in the sun and the mark on the
-dark ground in front. Everything above y~390 (of 800) is plain cream, so the
-type has the top half to itself. No likeness.
+dark ground in front. Above the sun (y~356 of 800) the page is plain cream,
+so the type has the top of the cover to itself. No likeness.
 
 Drawn in 300x400 units and scaled by 2 to the 600x800 ground.
 """
@@ -31,7 +31,8 @@ SLUGS = {
 }
 KEYS = list(SLUGS)
 # The book's colour and its accent (the sun and the lit windows). The layout's
-# ink for each volume (`--v` in cover-type.css) is the colour itself.
+# ink for each volume (`--v` in cover-type.css) is this colour, darkened for
+# contrast on cream where it is too light (sage, ochre, slate): change both.
 COLOUR = {
     1: ("#2c4a72", "#e0a640"),
     2: ("#a33a2c", "#f0b25a"),
