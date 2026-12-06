@@ -288,6 +288,12 @@ export const BOOK_LAYOUT: Record<string, CoverLayout | null> = {
 	'talks-to-the-farmer': null,
 	'the-masters-indwelling': null,
 	'the-person-and-work-of-the-holy-spirit': null,
+	// Gareth Evans, his photographs with the type from the top (TYPE_TOP).
+	'feasting-at-the-table': null,
+	'he-holds-my-tomorrows': null,
+	'soar-like-the-eagle-3': null,
+	'stepping-stones-2': null,
+	'the-key-in-my-hand': null,
 	// Drawn storybook ground (2026-10-30, curated_art.ORIGINAL_GROUND): framed,
 	// not Spurgeon's band.
 	'talks-to-the-farmer-children': null,
@@ -442,6 +448,14 @@ export const TYPE_TOP: ReadonlySet<string> = new Set([
 	'the-normal-christian-life',
 	'the-pursuit-of-god',
 	'things-as-they-are',
+	// The covers of Gareth Evans: his photograph at full strength, no glow, and
+	// his hand lettering in white from the top over the sky (the founder picked it from
+	// ten mockups, 2026-12-06; it replaced the dark ink of 2026-11-02).
+	'soar-like-the-eagle-3',
+	'feasting-at-the-table',
+	'he-holds-my-tomorrows',
+	'stepping-stones-2',
+	'the-key-in-my-hand',
 	// The Open Word Bible books: the type above the name on their leaf.
 	...OPEN_WORD_BIBLE
 ]);
@@ -465,19 +479,9 @@ export const INK_DARK: ReadonlySet<string> = new Set([
 	'sons-of-the-king-1',
 	'sons-of-the-king-2',
 	'sons-of-the-king-3',
-	// A sunset photograph whose sun stands where the title goes: its ground is
-	// drawn with the sun at full strength and a glow over the words
-	// (`designed_covers.DERIVED_GROUND`), so the type reads dark against light.
-	'soar-like-the-eagle-3',
 	// Picked by the founder from ten warm proofs (2026-11-01): Van Gogh, a wheat field
 	// lit behind the title (`curated_art.Artwork.glow`) so the type reads dark.
 	'faithful-with-little',
-	// The other four Gareth Evans books follow Soar (picked by the founder, 2026-11-02), each lit
-	// from the top and foot and behind the title (`designed_covers.Ground.glow`).
-	'feasting-at-the-table',
-	'he-holds-my-tomorrows',
-	'stepping-stones-2',
-	'the-key-in-my-hand',
 	// The Open Word Bible books: a pale leaf with each book named low on it in
 	// Hebrew or Greek (scripts/original_grounds/scripture.py).
 	...OPEN_WORD_BIBLE

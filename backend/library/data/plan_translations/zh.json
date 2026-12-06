@@ -13,6 +13,20 @@
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Gospels and Acts 2026-11-30). AI-drafted; awaiting native review."
     ]
   },
+  "the-pilgrims-way": {
+    "title": "天路之旅",
+    "description": "三部经典，一条回家的路。查尔斯·司布真在窄门旁迎接寻求的人，约翰·班扬不朽的寓言陪伴天路客一路走到天城，班扬自己的见证则显明那向罪魁格外丰盛的恩典。",
+    "note": [
+      "Ships with grace-abounding.zh (《丰盛的恩典》, Chinese Level 1), which completes the plan's sources. Describes the books rather than quoting titles, like the English. AI-drafted; awaiting native review."
+    ]
+  },
+  "first-steps-for-teens": {
+    "title": "起步：给青少年的信仰",
+    "description": "给青少年读者的，与耶稣同行的第一步。查尔斯·司布真在《在窄门前》中于门口迎接你，把最浅白的帮助带给每一个正在寻找基督之路的人；接着，《献上一切的男男女女》用那些把一切献给祂的人的真实故事，让你看见这样的生命会变成什么样。两本短书，约三个星期读完。",
+    "note": [
+      "Ships with men-and-women-who-gave-everything-2.zh (《献上一切的男男女女》, Chinese Level 1); around-the-wicket-gate.zh (《在窄门前》) already ships, so this completes the plan. Both titles quoted as shipped. AI-drafted; awaiting native review."
+    ]
+  },
   "easter-the-risen-lord": {
     "title": "复活节：复活的主",
     "description": "从复活节主日到下一个主日的八天，采用 Open Word Bible，每天读一章关于复活的经文：空坟墓和园中的马利亚，以马忤斯的路上，大使命，坟墓旁的少年人，湖边的早餐，保罗论死人中初熟的果子，受洗进入新生命，以及灯台中间那位永活的。每天大约四分钟。",
@@ -25,6 +39,13 @@
     "description": "采用 Open Word Bible，从马太福音到启示录按次序读完整本新约：全部260章，分90天读完。大多数日子读两到四章，大约十分钟，分配得使每天的长度大致相同，并且不跨越两卷书；最短的书信各自占一天。走过四福音书，使徒行传中教会最初的日子，保罗和其他使徒的书信，一直到新天新地。",
     "note": [
       "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, New Testament 2026-11-30). AI-drafted; awaiting native review."
+    ]
+  },
+  "praying-men": {
+    "title": "祷告的人——与E·M·邦兹同上祷告学校",
+    "description": "与伟大的祷告使徒一同在代求的炉火中度过七个星期。E·M·邦兹先从传道人自己需要能力讲起，接着展开那使祷告得胜的目的，以及那使祷告成为基督徒一生全部事业的必要。",
+    "note": [
+      "Ships with necessity-of-prayer.zh (《祷告的必要》, Chinese Level 1), which completes the plan's three zh sources. Follows the English book by book (power, purpose, necessity). AI-drafted; awaiting native review."
     ]
   },
   "new-testament-gospels-woven": {
@@ -102,6 +123,13 @@
     "description": "给孩子们和陪他们一起读的大人预备的五分钟家庭灵修，大约三个半星期，每晚一章。每晚大声读一个短短的章节：先是班扬笔下的天路客走向天城的路，然后是司布真《给农夫的话（儿童版）》里农场的图画。每一章都以一段祷告和三个可以一起讨论的问题结束。",
     "note": [
       "Ships with pilgrims-progress-children.zh (《天路历程（儿童版）》) and talks-to-the-farmer-children.zh (《给农夫的话（儿童版）》), jobs #10447 and #10422, which complete this plan's sources in zh; without this prose seed_plans would publish an English-titled card in Chinese. The description quotes the shipped farm title exactly; 天路客 and 天城 are the words both Pilgrim's Progress zh editions use. Family devotions = 家庭灵修 (the zh UI's 灵修). AI-drafted; awaiting native review."
+    ]
+  },
+  "family-devotions-talking-with-god": {
+    "title": "家庭灵修：整天与神说话",
+    "description": "十二个晚上、每次五分钟的家庭灵修，与劳伦斯弟兄同读。他是厨房里笨手笨脚的帮工，却在锅碗瓢盆之间学会了与神说话。每晚大声读一小章：冬天光秃秃的树怎样使他转向神，他怎样为爱神的缘故做每一件工作，以及他做错事时怎么办。每章都以一段祷告和三个可以一起谈的问题结束。",
+    "note": [
+      "Ships with the-practice-of-the-presence-of-god-children.zh (Chinese Level 1), the plan's only source. Simple wording for families. AI-drafted; awaiting native review."
     ]
   },
   "growing-in-wisdom-18-days": {

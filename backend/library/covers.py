@@ -625,6 +625,12 @@ TYPE_TOP = frozenset({
     "the-normal-christian-life",
     "the-pursuit-of-god",
     "things-as-they-are",
+    # The covers of Gareth Evans, white lettering over the sky (2026-12-06).
+    "soar-like-the-eagle-3",
+    "feasting-at-the-table",
+    "he-holds-my-tomorrows",
+    "stepping-stones-2",
+    "the-key-in-my-hand",
 }) | OPEN_WORD_BIBLE
 
 #: The brandmark's own columns (`BookCover`'s centred lockup). Only a TYPE_TOP
@@ -857,12 +863,7 @@ INK_DARK = frozenset({
     "sons-of-the-king-1",
     "sons-of-the-king-2",
     "sons-of-the-king-3",
-    "soar-like-the-eagle-3",
     "faithful-with-little",
-    "feasting-at-the-table",
-    "he-holds-my-tomorrows",
-    "stepping-stones-2",
-    "the-key-in-my-hand",
 }) | OPEN_WORD_BIBLE
 
 #: The band a framed cover sets its title in, as fractions of the ground
@@ -884,6 +885,9 @@ DARK_INK_FLOOR = 0.70
 #: Moving one to `INK_DARK` needs its own `DARK_INK_BOXES_BY_SLUG` row.
 PALE_GROUND_WHITE_INK = frozenset({
     "catechetical-lectures",
+    # The sun sits behind the middle of the cover, but its type is set from the
+    # TOP (TYPE_TOP) in white over the sky, which its scrim is tuned to carry.
+    "soar-like-the-eagle-3",
     "the-god-of-all-comfort",
     "the-person-and-work-of-the-holy-spirit",
     "the-unselfishness-of-god",
@@ -930,16 +934,6 @@ DARK_INK_BOXES = (
 #: slug. Same shape and bars as `DARK_INK_BOXES`; the column is the union of
 #: every edition's glyphs, measured on the composed twins.
 DARK_INK_BOXES_BY_SLUG = {
-    # Measured 2026-10-30 over en, am, ar, es, fr, hi, lg, pt, sw. The title
-    # runs nearly frame to frame in English and Hindi; the subtitle (fr, lg,
-    # pt, sw, hi) crosses the pines, which `Ground.glow` pales to carry it.
-    "soar-like-the-eagle-3": (
-        ("byline", (165, 104, 428, 130), AUTHOR_INK_OPACITY, AUTHOR_MIN_CONTRAST),
-        ("title", (45, 265, 555, 446), 1.0, TITLE_MIN),
-        ("rule", (230, 435, 370, 508), 0.8, 3.0),
-        ("subtitle", (78, 462, 526, 548), 0.90, AUTHOR_MIN_CONTRAST),
-        ("mark", (230, 660, 370, 750), 0.95, 3.0),
-    ),
     # Measured 2026-11-02 over en, es, fr, pt, sw, and widened 2026-11-06 for
     # the second wave (am, ar, hi, ko, lg, uk, vi; the twins' rows, plus 4px).
     # Swahili's title wraps to three lines and starts highest; Ukrainian sets
@@ -950,39 +944,6 @@ DARK_INK_BOXES_BY_SLUG = {
         ("title", (43, 243, 557, 460), 1.0, TITLE_MIN),
         ("rule", (250, 415, 350, 520), 0.8, 3.0),
         ("subtitle", (57, 444, 543, 546), 0.90, AUTHOR_MIN_CONTRAST),
-        ("mark", (228, 660, 372, 750), 0.95, 3.0),
-    ),
-    # Gareth Evans' other four, set in dark ink like Soar (2026-11-02): the union
-    # of every edition's rows (en, am, ar, es, fr, hi, ko, lg, pt, sw, uk, vi),
-    # plus 4px, measured on their twins in the devotional small caps, and the
-    # ornament under the title. Luganda wraps He Holds My Tomorrows to four
-    # lines, which is why its subtitle row reaches 596.
-    "feasting-at-the-table": (
-        ("byline", (164, 98, 436, 135), AUTHOR_INK_OPACITY, AUTHOR_MIN_CONTRAST),
-        ("title", (65, 255, 535, 469), 1.0, TITLE_MIN),
-        ("rule", (230, 459, 370, 525), 0.8, 3.0),
-        ("subtitle", (112, 497, 488, 533), 0.90, AUTHOR_MIN_CONTRAST),
-        ("mark", (228, 660, 372, 750), 0.95, 3.0),
-    ),
-    "he-holds-my-tomorrows": (
-        ("byline", (164, 98, 436, 135), AUTHOR_INK_OPACITY, AUTHOR_MIN_CONTRAST),
-        ("title", (47, 190, 553, 496), 1.0, TITLE_MIN),
-        ("rule", (230, 486, 370, 552), 0.8, 3.0),
-        ("subtitle", (183, 466, 417, 600), 0.90, AUTHOR_MIN_CONTRAST),
-        ("mark", (228, 660, 372, 750), 0.95, 3.0),
-    ),
-    "stepping-stones-2": (
-        ("byline", (164, 98, 436, 135), AUTHOR_INK_OPACITY, AUTHOR_MIN_CONTRAST),
-        ("title", (45, 240, 555, 469), 1.0, TITLE_MIN),
-        ("rule", (230, 459, 370, 525), 0.8, 3.0),
-        ("subtitle", (170, 459, 430, 548), 0.90, AUTHOR_MIN_CONTRAST),
-        ("mark", (228, 660, 372, 750), 0.95, 3.0),
-    ),
-    "the-key-in-my-hand": (
-        ("byline", (164, 98, 436, 135), AUTHOR_INK_OPACITY, AUTHOR_MIN_CONTRAST),
-        ("title", (49, 239, 551, 484), 1.0, TITLE_MIN),
-        ("rule", (230, 474, 370, 540), 0.8, 3.0),
-        ("subtitle", (202, 464, 398, 548), 0.90, AUTHOR_MIN_CONTRAST),
         ("mark", (228, 660, 372, 750), 0.95, 3.0),
     ),
 }
