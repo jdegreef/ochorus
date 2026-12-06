@@ -179,7 +179,7 @@
 		<AdminGate resource={lifecycle} errorTitle="Couldn't load the onboarding emails">
 			{#snippet children(l)}
 				<div class="overflow-x-auto">
-					<table class="w-full text-small">
+					<table class="w-full min-w-[36rem] text-small">
 						<thead>
 							<tr class="border-b border-border text-left text-muted">
 								<th class="p-2 font-semibold">Email</th>

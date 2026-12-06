@@ -81,7 +81,7 @@
 			<section class="mb-8">
 				<h2 class="mb-3 text-heading">Open Word Bible languages</h2>
 				<div class="overflow-x-auto rounded-card border border-border bg-surface">
-					<table class="w-full text-small">
+					<table class="w-full min-w-[36rem] text-small">
 						<thead class="text-start text-muted">
 							<tr class="border-b border-border">
 								<th class="p-3 text-start">Language</th>

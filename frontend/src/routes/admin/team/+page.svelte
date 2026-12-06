@@ -214,7 +214,7 @@
 		<legend class="mb-2 text-small font-semibold text-text">
 			Role <a href="/admin/help#roles" class="ms-1 font-normal text-accent hover:underline">Compare roles</a>
 		</legend>
-		<div class="grid gap-2 sm:grid-cols-3">
+		<div class="grid grid-cols-1 gap-2 sm:grid-cols-3">
 			{#each team.role_info as r (r.code)}
 				<label class="flex cursor-pointer flex-col gap-1 rounded-card border p-3 text-small {pick.role === r.code ? 'border-accent bg-accent-soft' : 'border-border-strong hover:border-accent'}">
 					<span class="flex items-center gap-2 font-semibold text-text">
@@ -336,7 +336,7 @@
 
 								<details class="ms-11 mt-2 text-small">
 									<summary class="cursor-pointer text-muted hover:text-text">Permissions ({m.scopes.length}){#if shared}&nbsp;· {L.langs(shared)}{/if}</summary>
-									<ul class="mt-1 grid gap-0.5 sm:grid-cols-2">
+									<ul class="mt-1 grid grid-cols-1 gap-0.5 sm:grid-cols-2">
 										{#each m.scopes as s (s.capability)}
 											<li class="text-muted"><span class="text-text">{L.cap(s.capability)}</span> · {L.verb(s.verb)}{#if !shared}&nbsp;· {L.langs(s.languages)}{/if}</li>
 										{/each}
@@ -384,7 +384,7 @@
 											{#if m.history.length}
 												<ol class="grid gap-1.5">
 													{#each m.history as h (h.id)}
-														<li class="grid gap-x-3 sm:grid-cols-[7rem_1fr]">
+														<li class="grid grid-cols-1 gap-x-3 sm:grid-cols-[7rem_1fr]">
 															<span class="tabular-nums text-muted">{day(h.at)}</span>
 															<span class="text-text">{historyLine(h, L)}{#if h.actor}<span class="text-muted"> · by {h.actor}</span>{/if}</span>
 														</li>

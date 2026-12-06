@@ -272,7 +272,7 @@
 				</section>
 
 				<!-- By sign-in method + Recent sign-ups -->
-				<div class="mb-8 grid gap-6 lg:grid-cols-3">
+				<div class="mb-8 grid grid-cols-1 gap-6 lg:grid-cols-3">
 					<!-- By sign-in method -->
 					<section class="rounded-card border border-border bg-surface p-5">
 						<h2 class="text-h3 mb-3">By sign-in method</h2>
@@ -475,7 +475,7 @@
 					</section>
 				{/if}
 
-				<div class="grid gap-6 md:grid-cols-2">
+				<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
 					<!-- By locale -->
 					<section class="rounded-card border border-border bg-surface p-5">
 						<h2 class="text-h3 mb-3">Preferred language</h2>
@@ -508,7 +508,7 @@
 
 				<!-- Where readers are (approximate: from the browser timezone) -->
 				{#if d.by_country.length || d.by_timezone.length}
-					<div class="mt-6 grid gap-6 md:grid-cols-2">
+					<div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
 						<!-- By country -->
 						<section class="rounded-card border border-border bg-surface p-5">
 							<h2 class="text-h3 mb-1">By country</h2>

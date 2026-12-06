@@ -273,7 +273,7 @@
 					class="flex items-center gap-3 border-b border-border px-5 py-3 last:border-0 hover:bg-surface-2 hover:no-underline"
 				>
 					<span class="h-2 w-2 shrink-0 rounded-full {dotClass[r.tier]}"></span>
-					<span class="w-16 shrink-0 truncate text-right font-semibold tabular-nums text-text {r.big ? 'stat-number-sm' : 'text-body'}">{r.value}</span>
+					<span class="min-w-16 shrink-0 whitespace-nowrap text-right font-semibold tabular-nums text-text {r.big ? 'stat-number-sm' : 'text-body'}">{r.value}</span>
 					<span class="min-w-0 flex-1">
 						<span class="block font-semibold text-text">{r.label}</span>
 						<span class="block text-small text-muted">{r.why}</span>
@@ -340,10 +340,11 @@
 			<!-- Headline totals -->
 			<section class="mb-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
 				{#each cards as c, i (c.label)}
-					<div class="rounded-card border border-border bg-surface p-5">
+					<div class="min-w-0 rounded-card border border-border bg-surface p-4 sm:p-5">
 						<!-- The first four (Works / Books / Chapters / Words) are the library's
 						     scale and carry the large figure; the rest read as secondary. -->
-						<div class={i < 4 ? 'stat-number' : 'stat-number-sm'}>{fmt(c.value)}</div>
+						<!-- A phone's half-width tile can't hold "98,237,936" at headline size. -->
+						<div class={i < 4 ? 'stat-number max-sm:text-(length:--fs-h2)' : 'stat-number-sm'}>{fmt(c.value)}</div>
 						<div class="mt-2 text-small font-semibold text-text">{c.label}</div>
 						<div class="text-small text-muted">{c.sub}</div>
 					</div>
@@ -441,7 +442,7 @@
 				{/if}
 			</section>
 
-			<div class="grid gap-6 md:grid-cols-2">
+			<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
 				<!-- Books by source type -->
 				<section class="rounded-card border border-border bg-surface p-5">
 					<h2 class="text-h3 mb-3">Books by source</h2>
