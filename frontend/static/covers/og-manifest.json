@@ -47657,6 +47657,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"sw/a-hidden-fire": {
+			"ground": "e87593568026cdfca19e6b84f4ea9d598a04e094e71de93a634199d07f942ba2",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[50, 314, 550, 390]
+				],
+				"subtitle": [
+					[154, 448, 446, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				319,
+				476
+			]
+		},
 		"sw/a-retrospect": {
 			"ground": "43e5f6630703a436be821c55bc98cd0f07750c6e7501d6ff97c755f5199d1d04",
 			"style": "revival",
@@ -48306,6 +48339,54 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"sw/daughters-of-the-king-2": {
+			"ground": "2e6819fc276b02886138328a1d62bcc6df1320f6eef608748d4b13119daa6a45",
+			"style": "young",
+			"volume": "2",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"sw/david-livingstone-a-life-children": {
+			"ground": "8717fe1246f5a881855c5a367ab9d463d29bda9359a72a2629d142c6a55e09c4",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1.1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[120, 102, 480, 131]
+				],
+				"title": [
+					[78, 314, 522, 389]
+				],
+				"edition": [
+					[194, 392, 406, 436]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				321,
+				474
+			]
 		},
 		"sw/days-of-heaven-upon-earth": {
 			"ground": "ce0c94b9e37f6cd7dc116c1e640202290b71f0033cd5a175a7711cd964749611",
@@ -50492,6 +50573,40 @@
 				534
 			]
 		},
+		"sw/rooted-4": {
+			"ground": "621d95393102641df390fc67357ffd35d09adea5a82cd0bcb4328462f3309b46",
+			"style": "young",
+			"volume": "4",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 287, 311, 331],
+					[135, 362, 465, 437]
+				],
+				"subtitle": [
+					[183, 492, 417, 520]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				275,
+				520
+			]
+		},
 		"sw/ruth": {
 			"ground": "ae65d17d49137f30e1ee8383c0c65157c5528a28c27a62798635cc72419958e9",
 			"style": "devotional",
@@ -51297,6 +51412,21 @@
 				454
 			]
 		},
+		"sw/the-pursuit-of-god-teens": {
+			"ground": "5008f0f048d5701a1086edada6e34d71a0dbc1bde74df8611554257e6eccef8f",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"sw/the-reformed-pastor": {
 			"ground": "cb23262b039dd47c44472ff5db40cd59b74c1bf8d3b94b196670ba240e95e305",
 			"style": "press",
@@ -51420,6 +51550,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"sw/the-way-to-god-teens": {
+			"ground": "5b610b2ff2a1b604ac469dfe7776d74b583517d1fc393bb41333d0b83f57e47d",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"sw/they-were-young-1": {
 			"ground": "a73bd4c0ee01b5d8aa5bdb887e7a2fd66345ff4d09056d1877df08517f50177c",
 			"style": "originals",
@@ -51431,6 +51576,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "linocut/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"sw/they-were-young-3": {
+			"ground": "1ba8eec3804947a26baef891d07c71100563af1158eb76286181aa222f05ff09",
+			"style": "originals",
+			"volume": "3",
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/indigo",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null

@@ -1569,6 +1569,19 @@
   "series": [
    "straight-talk"
   ],
+  "language": "sw",
+  "title": "Mazungumzo ya Wazi",
+  "description": "Vitabu vya kale vya Kikristo na maisha ya kweli yaliyosimuliwa upya kwa ajili ya vijana, kwa uaminifu na kwa maneno rahisi: msafiri wa Bunyan njiani kuelekea Mji wa Mbinguni, maneno ya wazi ya Spurgeon kutoka shambani, na wanaume na wanawake waliohatarisha kila kitu kwa ajili ya Mungu.",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "straight-talk"
+  ],
   "language": "uk",
   "title": "Відверта розмова",
   "description": "Християнська класика та правдиві життєві історії, переказані для підлітків — чесно й простими словами: Беньянів прочанин на шляху до Небесного міста, відверті бесіди Сперджена з ферми, а також чоловіки й жінки, які поставили все на Бога.",
