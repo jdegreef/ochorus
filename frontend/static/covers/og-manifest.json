@@ -25323,6 +25323,37 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/the-rise-and-progress-of-religion-in-the-soul": {
+			"ground": "8b88479ef313b17b12a115b6ca27f454a5f03a7f9935d4b11622f66cb4b3ba4b",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "b07670178ba67965b118995279d8afc0633f1c66b4e5156fb194d09d631b1bd5",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[129, 102, 471, 131]
+				],
+				"title": [
+					[143, 305, 457, 370],
+					[150, 387, 450, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				297,
+				498
+			]
+		},
 		"hi/the-secret-of-guidance": {
 			"ground": "052ceac1d037679c1a495e997ab32a3dbd7aa495bfa272b2bc4bd62ad01b1518",
 			"style": "devotional",
@@ -50727,6 +50758,38 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"sw/the-rise-and-progress-of-religion-in-the-soul": {
+			"ground": "8529ce227559fe84dd60d3f7320ab32c38817272ec201b3f6c0dd7fe68626c00",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "f70072c84c66f992d9dcc47bfd859be66471e21d8d535d996a9d1860a4846d4e",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[129, 102, 471, 131]
+				],
+				"title": [
+					[150, 285, 450, 348],
+					[118, 347, 482, 410],
+					[142, 409, 458, 472]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				509
+			]
+		},
 		"sw/the-secret-of-guidance": {
 			"ground": "09361a66fd1589c9f38319df13c095ca1b66e66425fa7893f8b044e6cc50fdbf",
 			"style": "devotional",
@@ -55989,6 +56052,38 @@
 			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
+		},
+		"uk/the-rise-and-progress-of-religion-in-the-soul": {
+			"ground": "2d5c8537948c77d630f48c913fcc43cac198cd11a9bfb0bbb8dc1821cb6926b1",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "e0a204978f8403c0ecf82c6895cacebecc07aaa219d438bdd93ec854e258ae60",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[129, 102, 471, 131]
+				],
+				"title": [
+					[139, 273, 461, 343],
+					[154, 344, 446, 414],
+					[129, 414, 471, 484]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				273,
+				522
+			]
 		},
 		"uk/the-secret-of-guidance": {
 			"ground": "0485c970dcbb5a4d6c8a4495d69e6a73b548490215c3a1611c9c90adbc37f26a",
