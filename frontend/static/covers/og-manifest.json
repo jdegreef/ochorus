@@ -60432,6 +60432,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/grace-abounding": {
+			"ground": "a28599d13d17327fc6bd017140497e112d468155c4a7b9056fd0764e7f8ef85a",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "3dbffb0a9682779d35df4f27118b3b8514d7e84167e1ccdb080cf57f912e83c4",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"zh/growing-in-wisdom": {
 			"ground": "110d944deeb0f9b28f32c2287ad93188bf3705092f72bc048a0d9e128cab4aff",
 			"style": "originals",
@@ -60973,6 +60988,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/men-and-women-who-gave-everything-2": {
+			"ground": "731a3dae77665b98a169e6692b8dede23bb27b1c491b1bd51a485f86518214a9",
+			"style": "originals",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "c069b71f07219c2f6ba2e69e797944f9a40d12fd8e6da06211932f26bdb100ab",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[84, 348, 516, 407]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				346,
+				448
+			]
+		},
 		"zh/men-of-prayer-2": {
 			"ground": "7c059d03b843a2ce9c61287f7997e354cb2c4aae65f67068130eefe0db6ab621",
 			"style": "originals",
@@ -61171,6 +61216,39 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"zh/on-loving-god": {
+			"ground": "822913b2e671757a462626d7225204045a833c07aa4d7e551a342edc6c1a6f33",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "1a59ed06fbab5a2de494f7c6b6cf297d1ac29bda8b854451be083541b90c6896",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[85, 102, 515, 131]
+				],
+				"title": [
+					[201, 317, 399, 407]
+				],
+				"subtitle": [
+					[189, 445, 411, 473]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				318,
+				477
+			]
+		},
 		"zh/orthodoxy": {
 			"ground": "2f32508decd36273351df17664702b7ab1c293213d285dd1f9bf4532fedd6cb5",
 			"style": "revival",
@@ -61278,6 +61356,21 @@
 				313,
 				482
 			]
+		},
+		"zh/pilgrims-progress-teens": {
+			"ground": "607054b8f2ec330e011b782946143d2854a8d8f6e6478049c408b8a5de61963f",
+			"style": "press",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "1a59ed06fbab5a2de494f7c6b6cf297d1ac29bda8b854451be083541b90c6896",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"zh/power-through-prayer": {
 			"ground": "1a5c2df788f4c826b8b75f1938b011c2524a5883aa4be2af2ed9a906b344b8a8",
@@ -61693,6 +61786,37 @@
 			"middle": [
 				313,
 				482
+			]
+		},
+		"zh/the-christians-secret-of-a-happy-life-4": {
+			"ground": "d68256f639b920fcf3e43c7b96ea37b049a932958e3db5dbb721a1e838b9c7d9",
+			"style": "devotional",
+			"volume": null,
+			"script": "chinese",
+			"fonts": "299d3172404e211b0b83f49c4ad99ca9650237aa3abdedfc5010416df60da8cb",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[67, 298, 533, 365],
+					[274, 368, 326, 435]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				297,
+				497
 			]
 		},
 		"zh/the-fundamental-doctrines-of-the-christian-faith": {
