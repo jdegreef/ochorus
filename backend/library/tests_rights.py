@@ -63,7 +63,7 @@ class PublicDomainRuleTests(TestCase):
 
     def test_a_translation_follows_its_english_edition(self):
         self.book(self.old, attribution="© Someone.")
-        es = self.book(self.old, language="es", attribution="Traducción.", source_type="ai_unreviewed")
+        es = self.book(self.old, language="es", attribution="Traducción.", source_type="ai_translation")
         self.assertFalse(is_public_domain(es))
         Book.objects.filter(language="en").update(attribution="Public domain.")
         self.assertTrue(is_public_domain(es))

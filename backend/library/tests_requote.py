@@ -19,7 +19,6 @@ from pathlib import Path
 from django.test import SimpleTestCase
 
 from library import requote as rq
-from library.admin_views.quality import _blocks as admin_blocks
 from library.content_fixtures import render_rows
 from library.translation import USFM_ORDER
 
@@ -117,13 +116,15 @@ class ReferenceTests(SimpleTestCase):
 
 
 class BlockTests(SimpleTestCase):
-    def test_blocks_are_the_admin_views_blocks(self):
+    def test_blocks_are_the_rendered_text_of_each_block(self):
+        # The oracle was once the verse-review view's own splitter (removed with
+        # the review queue, 2026-12-07); the expectation is now written out.
         body = (
             "<h2>ርዕስ</h2><p>አንድ <i>ሁለት</i></p><blockquote><p>ሦስት</p></blockquote>"
             "<p> </p><ul><li>አራት</li></ul><p>አምስት</p>"
         )
         mine = [rq.render(body[s:e]) for s, e in rq.block_spans(body)]
-        self.assertEqual(mine, admin_blocks(body))
+        self.assertEqual(mine, ["ርዕስ", "አንድ ሁለት", "ሦስት", "አራት", "አምስት"])
 
     def test_a_bio_aside_is_one_block(self):
         body = '<p>a</p><aside class="prayer"><p>b</p><p><cite>c</cite></p></aside><p>d</p>'

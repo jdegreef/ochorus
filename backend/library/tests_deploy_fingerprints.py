@@ -92,7 +92,7 @@ class IncrementalDigestTests(TestCase):
         self.en = Book.objects.create(author=author, slug="humility", language="en", title="H")
         self.sw = Book.objects.create(
             author=author, slug="humility", language="sw", title="U",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         for book, body in ((self.en, "<p>Pride</p>"), (self.sw, "<p>Kiburi</p>")):
             Chapter.objects.create(book=book, order=1, title="One", body_html=body)

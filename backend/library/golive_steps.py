@@ -2,7 +2,7 @@
 
 Readiness (`readiness.py`) answers "is the content there". It can't answer the
 rest of a launch, because those steps live in other people's dashboards: the
-edge rule, Search Console, a native reader for the post-launch review, telling
+edge rule, Search Console, telling
 readers. They used to live in a chat thread or someone's head. Here each one is
 a row the language page shows, with where to do it, ticked by hand.
 
@@ -72,15 +72,6 @@ STEPS: tuple[Step, ...] = (
         why="Google finds the new /{code}/ pages days sooner when it is told the sitemap changed.",
         where="Search Console → ochorus.com → Sitemaps → resubmit sitemap.xml",
         copy="https://ochorus.com/sitemap.xml",
-    ),
-    Step(
-        id="native-reviewer",
-        title="Line up a native reader for the post-launch review",
-        why=(
-            "Translations launch unreviewed and are approved later through the review "
-            "queue. Someone fluent has to be asked, and asking takes time."
-        ),
-        where="Admin → Team, then grant them review access for this language",
     ),
     Step(
         id="announce",

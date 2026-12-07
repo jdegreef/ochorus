@@ -328,8 +328,10 @@ def _available_languages(model, slug: str) -> list[str]:
     return sorted(_published_languages(model, slug=slug))
 
 
-#: The editions whose chapters are offered to search besides English.
-_INDEXED_SOURCES = (Book.SourceType.AI_REVIEWED, Book.SourceType.PUBLIC_DOMAIN)
+#: The editions whose chapters are offered to search besides English: a work
+#: written in its language. An AI translation's chapters are not (Google's
+#: scaled-content policy; founder decision 2026-12-07 to keep this as it was).
+_INDEXED_SOURCES = (Book.SourceType.PUBLIC_DOMAIN,)
 
 #: The series the Bible's books are in (``build_owb_book.SERIES_SLUG``).
 _BIBLE_SERIES = "the-bible"
@@ -340,17 +342,16 @@ def _book_languages(slug: str) -> tuple[list[str], list[str]]:
 
     ``available`` is ``_available_languages(Book, slug)``. ``indexed`` is the
     subset whose CHAPTER pages are offered to search engines: English, plus any
-    edition a person stood behind — reviewed (``ai_reviewed``, set only by
-    ``approve_translation``) or written in its language (``public_domain``).
-    The chapter page's hreflang follows it, as the sitemap's chapter rule does
-    (frontend ``advertisesChapters``). Admin-only state, never shown to readers.
+    edition written in its language (``public_domain``) — not an AI
+    translation. The chapter page's hreflang follows it, as the sitemap's
+    chapter rule does (frontend ``advertisesChapters``).
 
     A book of the Bible is indexed in every language it has: past its
     introduction its text is the Open Word Bible's own published translation in
-    that language, not an AI rendering of ours, so the review gate doesn't apply
-    (the sitemap's ``bible`` section lists the same chapters). The set is per
-    book, so the book's introduction carries these alternates too, though the
-    sitemap still leaves an unreviewed introduction out: one page per book.
+    that language, not an AI rendering of ours, so the translation rule doesn't
+    apply (the sitemap's ``bible`` section lists the same chapters). The set is
+    per book, so the book's introduction carries these alternates too, though
+    the sitemap still leaves a translated introduction out: one page per book.
     """
     rows = set(
         Book.objects.filter(is_published=True, slug=slug)
@@ -1408,9 +1409,8 @@ class ArticleListSerializer(LocalizedMixin, serializers.ModelSerializer):
             "h1",
             "meta_title",
             "description",
-            # Review state, so the reader can badge an unreviewed AI translation
-            # (CLAUDE.md: never present one as an original). Shares Book's
-            # vocabulary; an English original is "public_domain" (no badge).
+            # An original ("public_domain") or an AI translation, in Book's
+            # vocabulary.
             "source_type",
             # The reading-time source, derived from body_html on save(); the
             # index defers the body but this column loads with the row.
@@ -1722,14 +1722,11 @@ class AuthorDetailSerializer(LocalizedNameMixin, serializers.ModelSerializer):
         ]
 
     def get_bio_source_type(self, obj):
-        """How the bio shown in the requested language got here, so the page can
-        badge an unreviewed AI translation (CLAUDE.md: never present one as an
-        original). Reuses Book.source_type's vocabulary so the frontend shares
-        SourceBadge unchanged: the source-language original is "public_domain"
-        (no badge); a translated bio is "ai_reviewed" once a native speaker signs
-        it off (AuthorTranslation.reviewed), "ai_unreviewed" until then. When the
-        requested language has no translated prose, get_bio_html serves nothing,
-        so there is nothing to badge either."""
+        """How the bio shown in the requested language got here, in
+        Book.source_type's vocabulary: the source-language original is
+        "public_domain"; a translated bio is "ai_translation". When the requested
+        language has no translated prose, get_bio_html serves nothing, so it
+        reads as the original."""
         language = self._language()
         if not language or language == obj.original_language:
             return "public_domain"
@@ -1738,7 +1735,7 @@ class AuthorDetailSerializer(LocalizedNameMixin, serializers.ModelSerializer):
         )
         if not tr or not (tr.bio_html or tr.bio):
             return "public_domain"
-        return "ai_reviewed" if tr.reviewed else "ai_unreviewed"
+        return Book.SourceType.AI_TRANSLATION
 
     def get_articles(self, obj) -> list[dict]:
         # No English-only gate, deliberately — translated article rows exist, so
@@ -2388,10 +2385,8 @@ class ChapterDetailSerializer(serializers.ModelSerializer):
     book_slug = serializers.CharField(source="book.slug", read_only=True)
     author_name = serializers.SerializerMethodField()
     author_slug = serializers.CharField(source="book.author.slug", read_only=True)
-    # The book's review state, so the reader can badge an unreviewed AI
-    # translation — a whole chapter of one would otherwise read as an original
-    # (CLAUDE.md). Chapters are per-language rows under a per-language Book, so
-    # book.source_type IS this edition's.
+    # Original or AI translation. Chapters are per-language rows under a
+    # per-language Book, so book.source_type IS this edition's.
     source_type = serializers.CharField(source="book.source_type", read_only=True)
     # Lets the reader show the Modern English ⇄ Original toggle in place.
     is_modern_edition = serializers.SerializerMethodField()

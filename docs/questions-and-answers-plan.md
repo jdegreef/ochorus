@@ -155,11 +155,10 @@ and ≥ 2, else derived), exactly as the bio page does today.
 
 ## 6. Translation (later — but design for it now)
 
-Route Q&A through the **existing** AI-translate → native-review pipeline, not a bespoke one:
+Route Q&A through the **existing** AI-translate pipeline, not a bespoke one:
 
 - Extend each translation worker to translate the Q&A field alongside body / bio, shipping
-  `source_type=ai_unreviewed`, promoted only when **the user** runs the `approve_*`
-  command. **Never auto-approve.**
+  `source_type=ai_translation` (there is no review state since 2026-12-07).
 - Store translated Q&A where each type's translations already live (per-language row for
   sermon / book; `*Translation` table for author / topic — `faq_for(lang)` is the pattern).
 - Reader shows translated Q&A only when reviewed. English is unaffected.

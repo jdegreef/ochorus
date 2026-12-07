@@ -192,7 +192,7 @@ class SubmitTests(TestCase):
 
     def test_language_admin_submitter_is_badged(self):
         AdminGrant.objects.create(
-            email="la@ochorus.com", capability=C.REVIEW, verb=V.APPROVE,
+            email="la@ochorus.com", capability=C.TRANSLATE, verb=V.APPROVE,
             languages="en,lg", role_label="language_admin",
         )
         self.client.force_authenticate(user=_reader("la@ochorus.com"), token=VERIFIED)
@@ -204,7 +204,7 @@ class SubmitTests(TestCase):
         # The badge is a trust signal on the queue: an account that merely CLAIMS
         # a granted address (unverified) must not wear it.
         AdminGrant.objects.create(
-            email="la@ochorus.com", capability=C.REVIEW, verb=V.APPROVE,
+            email="la@ochorus.com", capability=C.TRANSLATE, verb=V.APPROVE,
             languages="en", role_label="language_admin",
         )
         self.client.force_authenticate(user=_reader("la@ochorus.com"), token={"email_verified": False})

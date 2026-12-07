@@ -44,6 +44,7 @@ from library.content_fixtures import (
     ARTICLES_DIR,
     AUTHORS_FILE,
     BOOKS_DIR,
+    LEGACY_SOURCE_TYPES,
     PLANS_FILE,
     SERIES_FILE,
     SERMONS_DIR,
@@ -458,6 +459,22 @@ class FixtureIntegrityTests(SimpleTestCase):
                     f"{model} {r['fields'].get('slug', '?')}: missing required "
                     f"field(s) {missing}",
                 )
+
+    def test_no_legacy_source_types(self):
+        # The loader maps the pre-2026-12-07 review values to ``ai_translation``
+        # so an older in-flight PR still seeds; the files themselves must not
+        # carry them, or the dropped review concept creeps back into the repo.
+        legacy = [
+            p.name
+            for p in ordered_fixture_paths()
+            if any(f'"source_type": "{v}"' in p.read_text(encoding="utf-8")
+                   for v in LEGACY_SOURCE_TYPES)
+        ]
+        self.assertEqual(
+            legacy, [],
+            f"fixture file(s) still say ai_unreviewed/ai_reviewed: {legacy[:5]} — "
+            'write "source_type": "ai_translation".',
+        )
 
     def test_titles_not_blank(self):
         # Present isn't enough: a "" title seeds fine, then shows on the admin

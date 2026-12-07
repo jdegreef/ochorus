@@ -399,12 +399,11 @@ const JOB_STATUS: Record<JobStatus, JobStatusMeta> = {
 		tone: 'warning',
 		hint: 'The issue is closed, no PR is open, and the edition is not in the library: merged and awaiting a deploy — or closed as not planned.'
 	},
-	review: {
-		label: 'Shipped · awaiting approval',
-		tone: 'live',
-		hint: 'In the library as an AI translation (readers see it once its language is live); approve it once reviewed.'
+	done: {
+		label: 'Shipped',
+		tone: 'done',
+		hint: 'In the library (readers see it once its language is live).'
 	},
-	done: { label: 'Approved', tone: 'done', hint: 'Shipped and approved.' },
 	unknown: {
 		label: 'Status unknown',
 		tone: 'muted',
@@ -423,21 +422,14 @@ export const JOB_TONE_CLASS: Record<JobStatusMeta['tone'], string> = {
 	done: 'border-accent bg-accent text-accent-contrast'
 };
 
-/** Plans and topic shelves have no approval step: shipped is done. */
-const NO_APPROVAL = new Set(['plan', 'topic']);
-
-/** A job's stage label for its target — "Shipped" rather than "Approved" where nothing is approved. */
-export function jobStatusMeta(status: JobStatus, target: string): JobStatusMeta {
-	const meta = JOB_STATUS[status] ?? JOB_STATUS.unknown;
-	if (status === 'done' && NO_APPROVAL.has(target.split(':')[0]))
-		return { ...meta, label: 'Shipped', hint: 'In the library; nothing to approve.' };
-	return meta;
+/** A job's stage label. (`target` is kept for callers; every target reads alike.) */
+export function jobStatusMeta(status: JobStatus, _target?: string): JobStatusMeta {
+	return JOB_STATUS[status] ?? JOB_STATUS.unknown;
 }
 
 /** The stages in journey order — the order a progress bar and its legend use. */
 export const JOB_STAGES: readonly JobStatus[] = [
 	'done',
-	'review',
 	'closed',
 	'pr_open',
 	'stalled',

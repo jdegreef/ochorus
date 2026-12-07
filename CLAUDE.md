@@ -34,13 +34,14 @@ See also `backend/CLAUDE.md` and `frontend/CLAUDE.md`.
   from it (`serializers.sibling_editions`). So don't reuse one of those suffixes
   for an unrelated work, and don't drop the convention without checking who
   reads it.
-- AI translations ship `source_type=ai_unreviewed` and are promoted to reviewed
-  only when **the user** runs `approve_translation` / `approve_sermon_translation`.
-  Never auto-approve. This review state is **admin-only**: it drives the review
-  dashboard and readiness reports, and is deliberately **never shown to readers**
-  — there is no public "awaiting native review" / AI-translation badge. Do not
-  add one back (a founder product decision: native + AI QA happen through the
-  admin system, not by warning the reader).
+- AI translations ship `source_type=ai_translation` and that is final: there is
+  **no review state**. The founder trusts AI translation plus AI QA, so there is
+  no "unreviewed" stage, no approve command, no review queue, and no
+  "awaiting native review" / AI-translation badge anywhere — reader-facing or
+  admin. Don't add one back (founder decision, 2026-12-07). Search is separate:
+  an AI translation's chapters (past the opening) stay out of the sitemap and
+  hreflang, and the Modern English edition is `noindex` (`MODERN_EDITIONS_INDEXED`
+  in `$lib/seo`) — opening those up is an SEO decision of its own.
 
 ## Covers
 

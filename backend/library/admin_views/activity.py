@@ -109,7 +109,7 @@ def _titles(rows) -> dict[str, str]:
             k, _, rest = row.target.partition(":")
             if k != kind:
                 continue
-            # `kind:slug:lang`, or `kind:slug:lang:reference` for a review row.
+            # `kind:slug:lang`, or `kind:slug:lang:reference` for an older review row.
             slug, lang = (rest.split(":") + [""])[:2]
             titles = by_slug.get(slug)
             if titles:

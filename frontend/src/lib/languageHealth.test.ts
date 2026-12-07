@@ -15,9 +15,9 @@ import {
 } from './languageHealth';
 import type { AdminLanguageHealth, HealthWeights } from './library-admin';
 
-const WEIGHTS: HealthWeights = { readiness: 0.35, coverage: 0.3, review: 0.2, engagement: 0.15 };
+const WEIGHTS: HealthWeights = { readiness: 0.45, coverage: 0.35, engagement: 0.2 };
 
-// French as the live scoreboard showed it: 53 of 179 books, 50 unreviewed, 5 readers.
+// French as the live scoreboard showed it: 53 of 179 books, 5 readers.
 const french = (over: Partial<AdminLanguageHealth> = {}): AdminLanguageHealth => ({
 	code: 'fr',
 	name: 'French',
@@ -26,8 +26,8 @@ const french = (over: Partial<AdminLanguageHealth> = {}): AdminLanguageHealth =>
 	is_source: false,
 	is_live: true,
 	health: 49,
-	scores: { readiness: 1, coverage: 0.296, review: 0.057, engagement: 0.238 },
-	content: { published_books: 53, unreviewed_books: 50, sermons: 57, bios: 61, plans: 11, chapters: 0, words: 0 },
+	scores: { readiness: 1, coverage: 0.296, engagement: 0.238 },
+	content: { published_books: 53, sermons: 57, bios: 61, plans: 11, chapters: 0, words: 0 },
 	readiness: { ready: true, blocking: [] },
 	readers: 5,
 	reading_elsewhere: 0,
@@ -37,15 +37,15 @@ const french = (over: Partial<AdminLanguageHealth> = {}): AdminLanguageHealth =>
 describe('pointsBreakdown', () => {
 	it('splits 100 points by weight and composes the score', () => {
 		const pts = pointsBreakdown(french().scores, WEIGHTS);
-		expect(pts.map((p) => p.max)).toEqual([35, 30, 20, 15]);
+		expect(pts.map((p) => p.max)).toEqual([45, 35, 20]);
 		const earned = pts.reduce((s, p) => s + p.earned, 0);
-		expect(Math.round(earned)).toBe(49);
+		expect(Math.round(earned)).toBe(60);
 		for (const p of pts) expect(p.earned + p.lost).toBeCloseTo(p.max);
 	});
 
 	it('clamps out-of-range scores', () => {
-		const pts = pointsBreakdown({ readiness: 1.2, coverage: -0.1, review: 0, engagement: 0 }, WEIGHTS);
-		expect(pts[0].earned).toBe(35);
+		const pts = pointsBreakdown({ readiness: 1.2, coverage: -0.1, engagement: 0 }, WEIGHTS);
+		expect(pts[0].earned).toBe(45);
 		expect(pts[1].earned).toBe(0);
 	});
 });
@@ -61,14 +61,10 @@ describe('healthBand', () => {
 
 describe('nextActions', () => {
 	it('leads with the biggest actionable gain and prices one book', () => {
-		const [top, then] = nextActions(french(), 179, WEIGHTS);
+		const [top] = nextActions(french(), 179, WEIGHTS);
 		expect(top.key).toBe('coverage');
-		expect(top.gain).toBeCloseTo(21.1, 1);
-		expect(top.perUnit).toBeCloseTo(30 / 179);
-		expect(then.key).toBe('review');
-		expect(then.href).toBe('/languages/review?language=fr');
-		expect(then.label).toBe('Review 50 AI-translated books');
-		expect(then.perUnit).toBeCloseTo(20 / 53);
+		expect(top.gain).toBeCloseTo(24.6, 1);
+		expect(top.perUnit).toBeCloseTo(35 / 179);
 	});
 
 	it('never recommends engagement, and drops maxed levers', () => {
@@ -79,8 +75,8 @@ describe('nextActions', () => {
 
 	it('names the blocking checks when readiness leads', () => {
 		const l = french({
-			scores: { readiness: 0.5, coverage: 0.9, review: 1, engagement: 0 },
-			content: { ...french().content, unreviewed_books: 0 },
+			scores: { readiness: 0.5, coverage: 0.9, engagement: 0 },
+			content: french().content,
 			readiness: {
 				ready: false,
 				blocking: [
@@ -127,9 +123,8 @@ describe('countLine', () => {
 		expect(countLine('engagement', french(), 179)).toBe('5 readers');
 	});
 
-	it('gives the counts behind coverage and review', () => {
+	it('gives the counts behind coverage', () => {
 		expect(countLine('coverage', french(), 179)).toBe('53 of 179 books');
-		expect(countLine('review', french(), 179)).toBe('3 of 53 reviewed');
 	});
 });
 
@@ -150,7 +145,7 @@ describe('coverage across content kinds', () => {
 		const l = french({ scores: { ...french().scores, coverage: 0.343 } });
 		const cov = nextActions(l, 179, WEIGHTS, SHELF).find((a) => a.key === 'coverage')!;
 		expect(cov.label).toBe('Translate the missing content (126 books, 141 sermons, 38 bios, 25 plans)');
-		expect(cov.perUnit).toBeCloseTo((30 * 0.5) / 179);
+		expect(cov.perUnit).toBeCloseTo((35 * 0.5) / 179);
 		// Books cost the most points, so the button opens them.
 		expect(cov.href).toBe('/languages/fr#sec-books');
 	});
@@ -176,7 +171,7 @@ describe('coverage across content kinds', () => {
 		const noPlans = { ...SHELF, source: { ...SHELF.source, plans: 0 } };
 		expect(countLine('coverage', french(), 179, 25, noPlans)).toBe('books 30% · sermons 29% · bios 62%');
 		const cov = nextActions(french(), 179, WEIGHTS, noPlans).find((a) => a.key === 'coverage')!;
-		expect(cov.perUnit).toBeCloseTo((30 * 0.5) / 0.9 / 179);
+		expect(cov.perUnit).toBeCloseTo((35 * 0.5) / 0.9 / 179);
 	});
 });
 
@@ -249,13 +244,13 @@ describe('sparkPoints', () => {
 });
 
 describe('portfolio', () => {
-	const en = french({ code: 'en', is_source: true, health: 98, content: { ...french().content, unreviewed_books: 1 } });
-	const sw = french({ code: 'sw', health: 52, content: { ...french().content, unreviewed_books: 65 } });
+	const en = french({ code: 'en', is_source: true, health: 98, content: french().content });
+	const sw = french({ code: 'sw', health: 52, content: french().content });
 	const uk = french({
 		code: 'uk',
 		health: 27,
 		is_live: false,
-		content: { ...french().content, unreviewed_books: 0 },
+		content: french().content,
 		readiness: { ready: false, blocking: [{ key: 'glossary', label: 'Glossary' }] }
 	});
 
@@ -264,7 +259,6 @@ describe('portfolio', () => {
 		expect(p.translations).toBe(3);
 		expect(p.live).toBe(2);
 		expect(p.median).toBe(49);
-		expect(p.awaitingReview).toBe(1 + 50 + 65);
 		expect(p.blocked.map((l) => l.code)).toEqual(['uk']);
 	});
 

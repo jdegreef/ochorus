@@ -79,9 +79,8 @@ meaning, and the conclusion points into the library. `{{OWB:<record id>}}` in
 either is replaced with that sentence's text, so a quotation can't drift from
 the translation; any other quotation of the text must match OWB-B by hand.
 
-Every sentence of OWB is an AI-assisted draft until a reviewer approves it, so
-the edition is created `ai_unreviewed`; `approve_translation` promotes it. Like
-every book, `seed_books` creates it on deploy from the fixture. Idempotent.
+The edition is created `ai_translation` (OWB is an AI-assisted translation).
+Like every book, `seed_books` creates it on deploy from the fixture. Idempotent.
 """
 
 from __future__ import annotations
@@ -1015,7 +1014,7 @@ class Command(BaseCommand):
             defaults=content,
             create_defaults={
                 **content,
-                "source_type": Book.SourceType.AI_UNREVIEWED,
+                "source_type": Book.SourceType.AI_TRANSLATION,
                 "is_published": True,
                 "sort_order": book_sort_order(slug),
             },

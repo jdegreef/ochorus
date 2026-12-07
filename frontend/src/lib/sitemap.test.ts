@@ -29,9 +29,9 @@ import type { Entry, SitemapData } from './sitemap';
 // English books, empty unless a test fills it (most cases want the Swahili-only
 // library below); reset by each such test.
 const english = vi.hoisted(() => ({ books: [] as unknown[] }));
-// Whether the Swahili Humility is a REVIEWED translation; unreviewed unless a
-// test says so, reset by each such test.
-const swahili = vi.hoisted(() => ({ reviewed: false, bible: [] as unknown[] }));
+// Whether the Swahili Humility was WRITTEN in Swahili (public_domain); an AI
+// translation unless a test says so, reset by each such test.
+const swahili = vi.hoisted(() => ({ original: false, bible: [] as unknown[] }));
 // English sermons, empty unless a test fills it; reset by each such test.
 const englishSermons = vi.hoisted(() => ({ rows: [] as unknown[] }));
 
@@ -68,13 +68,12 @@ vi.mock('$lib/library-public', () => {
 		// they have something".
 		listAuthors: async (l = 'en') =>
 			l === 'en' ? [author('andrew-murray'), author('e-m-bounds')] : [],
-		// Humility also has a reviewed two-chapter Modern English edition; a
-		// second modern edition is still unreviewed.
+		// Two Modern English editions — never listed while MODERN_EDITIONS_INDEXED is off.
 		listBooks: async (l = 'en') =>
 			l === 'en-modern'
 				? [
-						{ slug: 'humility', chapter_count: 2, updated_at: '2026-09-10T10:00:00Z', source_type: 'ai_reviewed' },
-						{ slug: 'unreviewed', chapter_count: 3, updated_at: '2026-09-10T10:00:00Z', source_type: 'ai_unreviewed' }
+						{ slug: 'humility', chapter_count: 2, updated_at: '2026-09-10T10:00:00Z', source_type: 'ai_translation' },
+						{ slug: 'grace', chapter_count: 3, updated_at: '2026-09-10T10:00:00Z', source_type: 'ai_translation' }
 					]
 				: l === 'sw'
 				? [
@@ -83,7 +82,7 @@ vi.mock('$lib/library-public', () => {
 							chapter_count: 2,
 							author: author('andrew-murray'),
 							updated_at: '2026-08-25T10:00:00Z',
-							source_type: swahili.reviewed ? 'ai_reviewed' : 'ai_unreviewed',
+							source_type: swahili.original ? 'public_domain' : 'ai_translation',
 							topics: [{ slug: 'prayer', title: 'Maombi' }],
 							series: { slug: 'rooted', title: 'Rooted', position: 1, total: 2 }
 						},
@@ -392,31 +391,26 @@ describe('build() chapter entries', () => {
 		expect(openings).toEqual([]);
 	});
 
-	it('advertises a translated edition’s opening chapter once it is reviewed', async () => {
-		swahili.reviewed = true;
+	it('advertises a non-English edition’s chapters when it was written in that language', async () => {
+		swahili.original = true;
 		try {
 			const { chapters, openings } = await sitemapData();
 			expect(openings.map((e) => [...e.byLocale])).toEqual([[['sw', '/books/humility/1/']]]);
 			expect(openings[0].lastmods?.get('sw')).toBe('2026-08-25T10:00:00Z');
-			// Only that edition: the other Swahili book is still unreviewed.
+			// Only that edition: the other Swahili book is an AI translation.
 			expect(chapters.map((e) => [...e.byLocale])).toEqual([
 				[['sw', '/books/humility/1/']],
 				[['sw', '/books/humility/2/']]
 			]);
 		} finally {
-			swahili.reviewed = false;
+			swahili.original = false;
 		}
 	});
 
-	it('lists every chapter of a REVIEWED Modern English edition at its own address', async () => {
-		// The unreviewed edition is AI text no person has approved: like an
-		// unreviewed translation, it is never advertised.
+	it('lists no Modern English chapter while MODERN_EDITIONS_INDEXED is off', async () => {
+		// AI-rewritten text, held to the same rule as an AI translation's chapters.
 		const { modern } = await sitemapData();
-		expect(modern.map((e) => [...e.byLocale])).toEqual([
-			[['en', '/books/humility/modern/1/']],
-			[['en', '/books/humility/modern/2/']]
-		]);
-		expect(modern[0].lastmod).toBe('2026-09-10T10:00:00Z');
+		expect(modern).toEqual([]);
 	});
 
 	it('lists every chapter of a Bible book past its opening, and no other book’s', async () => {
@@ -441,14 +435,14 @@ describe('build() chapter entries', () => {
 		}
 	});
 
-	it('lists a translated Bible’s chapters though the edition is unreviewed, but not its introduction', async () => {
+	it('lists a translated Bible’s chapters though the edition is an AI translation, but not its introduction', async () => {
 		// Past the introduction a Bible chapter is the Open Word Bible's own text
 		// in that language, not an AI translation, so the review gate that keeps
 		// other translated chapters out doesn't apply. The AI-written introduction
 		// (chapter 1) stays gated.
 		const bible = { slug: 'the-bible', title: 'Biblia', position: 19, total: 66 };
 		swahili.bible = [
-			{ slug: 'psalms', chapter_count: 3, series: bible, source_type: 'ai_unreviewed', updated_at: '2026-11-02T00:00:00Z', topics: [], author: { slug: 'open-word-bible', name: 'Open Word Bible' } }
+			{ slug: 'psalms', chapter_count: 3, series: bible, source_type: 'ai_translation', updated_at: '2026-11-02T00:00:00Z', topics: [], author: { slug: 'open-word-bible', name: 'Open Word Bible' } }
 		];
 		resetSitemapData();
 		try {

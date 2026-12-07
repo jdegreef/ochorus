@@ -19,7 +19,7 @@ class TranslationStalenessTests(TestCase):
         self.en = Book.objects.create(author=author, slug="humility", language="en", title="Humility")
         self.sw = Book.objects.create(
             author=author, slug="humility", language="sw", title="Unyenyekevu",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         for book, body in ((self.en, "<p>Pride</p>"), (self.sw, "<p>Kiburi</p>")):
             Chapter.objects.create(book=book, order=1, title="One", body_html=body)
@@ -107,9 +107,9 @@ class TranslationStalenessTests(TestCase):
     def test_sermons_and_articles(self):
         author = Author.objects.get(slug="am")
         for lang, body in (("en", "<p>Grace</p>"), ("es", "<p>Gracia</p>")):
-            # A translation ships ai_unreviewed; the model's default,
+            # A translation ships ai_translation; the model's default,
             # public_domain, means an original-language edition.
-            kind = Book.SourceType.PUBLIC_DOMAIN if lang == "en" else Book.SourceType.AI_UNREVIEWED
+            kind = Book.SourceType.PUBLIC_DOMAIN if lang == "en" else Book.SourceType.AI_TRANSLATION
             Sermon.objects.create(
                 author=author, slug="grace", language=lang, title="G", body_html=body, source_type=kind
             )
@@ -149,60 +149,6 @@ class TranslationStalenessTests(TestCase):
         self.assertNotIn("stale", books["humility"])
 
 
-class ReviewedHydeTranslationMigrationTests(TestCase):
-    """0168: reviewed John Hyde translations take the corrected files, re-gated."""
-
-    def _run(self):
-        import importlib
-
-        from django.apps import apps as global_apps
-
-        mod = importlib.import_module("library.migrations.0168_correct_reviewed_hyde_translations")
-        mod.correct_reviewed(global_apps, None)
-        return mod
-
-    def setUp(self):
-        from .models import AuthorTranslation
-
-        self.AT = AuthorTranslation
-        self.hyde = Author.objects.create(slug="john-hyde", name="John Hyde")
-
-    def test_reviewed_row_takes_the_files_and_is_regated(self):
-        tr = self.AT.objects.create(
-            author=self.hyde, language="es", bio="viejo", bio_html="<p>Sialkot</p>",
-            faq=[{"q": "x", "a": "y"}], reviewed=True, source_stale=True,
-        )
-        mod = self._run()
-        tr.refresh_from_db()
-        want = mod.corrected_fields("es")
-        self.assertEqual(set(want), {"bio", "bio_html", "faq"})
-        for name, value in want.items():
-            self.assertEqual(getattr(tr, name), value)
-        self.assertFalse(tr.reviewed, "AI-written wording must be re-gated for review")
-        self.assertFalse(tr.source_stale)
-
-    def test_unreviewed_and_other_authors_are_left_to_the_seed(self):
-        other = Author.objects.create(slug="someone-else", name="Someone")
-        unreviewed = self.AT.objects.create(author=self.hyde, language="pt", bio="velho")
-        elsewhere = self.AT.objects.create(author=other, language="es", bio="otro", reviewed=True)
-        self._run()
-        unreviewed.refresh_from_db()
-        elsewhere.refresh_from_db()
-        self.assertEqual(unreviewed.bio, "velho")
-        self.assertEqual((elsewhere.bio, elsewhere.reviewed), ("otro", True))
-
-    def test_reviewed_row_already_matching_keeps_its_approval(self):
-        import importlib
-
-        mod = importlib.import_module("library.migrations.0168_correct_reviewed_hyde_translations")
-        tr = self.AT.objects.create(
-            author=self.hyde, language="sw", reviewed=True, **mod.corrected_fields("sw")
-        )
-        self._run()
-        tr.refresh_from_db()
-        self.assertTrue(tr.reviewed)
-
-
 class TypographyIsNotAChangeTests(TestCase):
     """A typography sweep of the English must not flag its translations."""
 
@@ -211,7 +157,7 @@ class TypographyIsNotAChangeTests(TestCase):
         self.en = Book.objects.create(author=author, slug="w", language="en", title="W")
         self.sw = Book.objects.create(
             author=author, slug="w", language="sw", title="W",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         Chapter.objects.create(
             book=self.en, order=1, title="One",
@@ -275,7 +221,7 @@ class RefingerprintMigrationTests(TestCase):
         def edition(slug, lang, body):
             b = Book.objects.create(
                 author=author, slug=slug, language=lang, title=slug,
-                source_type=Book.SourceType.AI_UNREVIEWED if lang != "en" else "",
+                source_type=Book.SourceType.AI_TRANSLATION if lang != "en" else "",
             )
             Chapter.objects.create(book=b, order=1, title="T", body_html=body)
             return b

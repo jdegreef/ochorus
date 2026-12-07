@@ -12,7 +12,7 @@ const reviewer: AdminScope[] = [
 		languages: ['es'],
 		role: 'reviewer'
 	},
-	{ capability: 'review', verb: 'act', languages: ['es'], role: 'reviewer' },
+	{ capability: 'feedback', verb: 'act', languages: ['es'], role: 'reviewer' },
 	{
 		capability: 'translate',
 		verb: 'suggest',
@@ -24,8 +24,8 @@ const ability = (label: string) => ABILITIES.find((a) => a.label.startsWith(labe
 
 describe('hasAbility', () => {
 	it('follows the verb ladder', () => {
-		expect(hasAbility(ability('Record review'), reviewer, false)).toBe(true);
-		expect(hasAbility(ability('Confirm other'), reviewer, false)).toBe(false);
+		expect(hasAbility(ability('Triage reader'), reviewer, false)).toBe(true);
+		expect(hasAbility(ability('Queue translation'), reviewer, false)).toBe(false);
 		expect(hasAbility(ability('File translation'), reviewer, false)).toBe(true);
 	});
 
@@ -47,7 +47,7 @@ describe('opensSection', () => {
 
 	it('opens what the grants open and never a super-only section', () => {
 		const sections = open(reviewer);
-		expect(sections).toContain('/languages/review');
+		expect(sections).toContain('/crm/feedback');
 		expect(sections).toContain('/admin/help');
 		expect(sections).not.toContain('/crm/users');
 		expect(sections).not.toContain('/admin/team');

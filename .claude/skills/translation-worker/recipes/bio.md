@@ -3,7 +3,7 @@
 Part of the `translation-worker` skill (`../SKILL.md`). Read the protocol there first; this file is step 5's how-to for one job of this type.
 
 **Bio** — a long-form author biography. `AuthorTranslation` is **not** a
-fixture model; translations ship as files, upserted (unreviewed) by
+fixture model; translations ship as files, upserted by
 `seed_author_translations` on every deploy.
 - Source: `Author.bio_html` (the long-form HTML) and `Author.bio` (the short
   one-paragraph summary) for `slug`.

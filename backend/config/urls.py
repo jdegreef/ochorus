@@ -250,21 +250,6 @@ urlpatterns = [
         name="admin-sermon-detail",
     ),
     path(
-        "api/admin/review-queue/",
-        lazy_view("library.admin_views.quality", "AdminReviewQueueView"),
-        name="admin-review-queue",
-    ),
-    path(
-        "api/admin/review-queue/detail/",
-        lazy_view("library.admin_views.quality", "AdminReviewDetailView"),
-        name="admin-review-detail",
-    ),
-    path(
-        "api/admin/review-queue/verse/",
-        lazy_view("library.admin_views.quality", "AdminVerseReviewView"),
-        name="admin-review-verse",
-    ),
-    path(
         "api/admin/jobs/",
         lazy_view("library.admin_views.jobs_board", "AdminJobsBoardView"),
         name="admin-jobs-board",

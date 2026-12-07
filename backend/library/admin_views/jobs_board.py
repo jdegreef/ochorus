@@ -71,7 +71,7 @@ def translation_rows(queue: job_status.Queue, now=None) -> list[dict]:
                 "title": titles.get((type_, slug), slug),
                 "number": job.get("number"),
                 "url": job.get("url", ""),
-                # queued / in_progress / stalled — or review / done when the
+                # queued / in_progress / stalled — or done when the
                 # edition already shipped and the issue was left open.
                 "status": status_of[key],
                 "pr_url": queue.pr_for(key),

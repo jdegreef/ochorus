@@ -156,7 +156,6 @@ class AdminCapability(models.TextChoices):
     REPORTING = "reporting", "Reporting & analytics"
     USERS = "users", "User analytics (PII)"
     AUDIT = "audit", "Content audit & quality"
-    REVIEW = "review", "Content review"
     PUBLISH = "publish", "Publishing & imports"
     TRANSLATE = "translate", "Translation queue"
     CONTENT_EDIT = "content_edit", "Content-edit queue"
@@ -201,7 +200,7 @@ class AdminGrant(models.Model):
     person has ever signed in (there is no local ``User``/``UserProfile`` row
     until then) and activates when that *verified* account authenticates. The
     unit is ``(email, capability) → verb`` over a language scope; a named role
-    (Contributor, Reviewer) is just a bundle of these rows applied together (see
+    (Contributor, Language admin) is just a bundle of these rows applied together (see
     the ``admin_grants`` command) — the rows are the truth, the role is a label.
     """
 

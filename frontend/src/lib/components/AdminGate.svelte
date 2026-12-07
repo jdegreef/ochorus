@@ -5,7 +5,7 @@
 	Unifying it fixes a divergence, not just a duplication. The dashboard's
 	denied panel distinguishes *signed out* from *signed in without access* and
 	offers a Sign in button; the eight pages copied from it kept only the second
-	half, so a signed-out admin who lands on /languages/review — a bookmark, a link
+	half, so a signed-out admin who lands on /languages/coverage — a bookmark, a link
 	from a colleague — is told they don't have access and given nothing to click.
 	The good branch now runs on every page, and it returns you to the page you
 	asked for rather than to /admin.

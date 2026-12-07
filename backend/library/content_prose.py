@@ -1,8 +1,6 @@
 """Render a content fixture as reviewable prose.
 
-The pipeline's central promise is that a human reads an AI translation before it
-ships (``source_type=ai_unreviewed`` until someone runs ``approve_translation``).
-Git makes that promise hard to keep: a chapter's ``body_html`` is a single JSON
+Reading a content change in a pull request should be easy. Git makes it hard: a chapter's ``body_html`` is a single JSON
 line — 12 KB in a small book, 190 KB in the largest — so changing one word
 prints tens of kilobytes of escaped HTML with the change buried inside it.
 Measured on ``humility-2.en.json``: a one-word fix is a 36 KB diff, and

@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { can, hasAnyAdminAccess, type AdminScope } from './adminAccess';
 
 const reviewerEs: AdminScope[] = [
-	{ capability: 'review', verb: 'act', languages: ['es'], role: 'reviewer' },
+	{ capability: 'feedback', verb: 'act', languages: ['es'], role: 'reviewer' },
 	{ capability: 'reporting', verb: 'view', languages: ['*'], role: 'reviewer' }
 ];
 
@@ -13,19 +13,19 @@ describe('can', () => {
 	});
 
 	it('honours the verb ladder', () => {
-		expect(can(reviewerEs, 'review', 'view', 'es')).toBe(true);
-		expect(can(reviewerEs, 'review', 'act', 'es')).toBe(true);
-		expect(can(reviewerEs, 'review', 'approve', 'es')).toBe(false); // act < approve
+		expect(can(reviewerEs, 'feedback', 'view', 'es')).toBe(true);
+		expect(can(reviewerEs, 'feedback', 'act', 'es')).toBe(true);
+		expect(can(reviewerEs, 'feedback', 'approve', 'es')).toBe(false); // act < approve
 	});
 
 	it('honours language scope', () => {
-		expect(can(reviewerEs, 'review', 'act', 'es')).toBe(true);
-		expect(can(reviewerEs, 'review', 'act', 'pt')).toBe(false); // not granted pt
+		expect(can(reviewerEs, 'feedback', 'act', 'es')).toBe(true);
+		expect(can(reviewerEs, 'feedback', 'act', 'pt')).toBe(false); // not granted pt
 		expect(can(reviewerEs, 'reporting', 'view', 'pt')).toBe(true); // '*' covers all
 	});
 
 	it('a non-language-scoped check passes on capability+verb alone', () => {
-		expect(can(reviewerEs, 'review', 'act')).toBe(true);
+		expect(can(reviewerEs, 'feedback', 'act')).toBe(true);
 	});
 
 	it('denies capabilities not granted', () => {

@@ -56,7 +56,7 @@ class GrantNoteTests(TestCase):
         self.send.assert_not_called()
 
     def test_a_change_of_role_says_so(self):
-        self._grant(role="reviewer", languages=["es"])
+        self._grant(role="contributor", languages=["es"])
         self._grant(notify=True)
         self.assertIn("now Content admin", self.send.call_args.kwargs["subject"])
 
@@ -77,7 +77,7 @@ class GrantNoteTests(TestCase):
                 "email": "y@example.com",
                 "restore": [],
                 "notify": True,
-                "role": "reviewer",
+                "role": "contributor",
             },
             format="json",
         )

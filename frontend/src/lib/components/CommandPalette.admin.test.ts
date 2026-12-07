@@ -77,18 +77,18 @@ describe('CommandPalette admin shortcuts', () => {
 		open();
 		// Empty: the reader's page list only.
 		expect(rows().some((r) => r.startsWith('Admin'))).toBe(false);
-		type('review');
-		expect(rows()).toContain('Admin Review queue');
+		type('jobs');
+		expect(rows()).toContain('Admin Jobs');
 		type('admin');
 		expect(rows().filter((r) => r.startsWith('Admin')).length).toBeGreaterThan(10);
 	});
 
 	it('offers a scoped grantee only the sections their grant opens', () => {
-		auth.scopes = [{ capability: 'review', verb: 'approve', languages: ['es'] }] as typeof auth.scopes;
+		auth.scopes = [{ capability: 'translate', verb: 'approve', languages: ['es'] }] as typeof auth.scopes;
 		open();
 		type('admin');
 		const admin = rows().filter((r) => r.startsWith('Admin'));
-		expect(admin).toContain('Admin Review queue');
+		expect(admin).toContain('Admin Jobs');
 		expect(admin).toContain('Admin Help & roles');
 		expect(admin).not.toContain('Admin Team & access');
 		expect(admin).not.toContain('Admin Coverage matrix');

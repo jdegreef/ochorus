@@ -117,9 +117,8 @@ Bounded-context apps: `library` (content), `accounts` (auth), `reading`
   corrected) as files under `library/migrations/data/author_bios_<lang>/`
   (`<slug>.short.txt` + `<slug>.html`, one file per author per field — the two
   surviving `short.json` are empty migration-0024 inputs, never written);
-  `seed_author_translations` upserts unreviewed
-  rows from them. Reviewed rows keep the approver's wording — only a
-  still-empty field lands there, re-gating review. No new migration per batch,
+  `seed_author_translations` upserts the
+  rows from them. No new migration per batch,
   and don't hand-edit prod rows: the files win on the next deploy.
 - **Three columns are derived from `body_html`, and `save()` keeps all three**:
   `body_text`, `word_count` (both `library/text.py`) and `search_vector`

@@ -58,7 +58,7 @@ import { locales } from '$lib/paraglide/runtime';
 import { ADVERTISED_LOCALES, UNADVERTISED_LOCALES } from '$lib/advertised-locales';
 import { ERAS, eraOf } from '$lib/eras';
 import { shareImage } from '$lib/coverArt';
-import { absUrl, hreflangTag } from '$lib/seo';
+import { absUrl, hreflangTag, MODERN_EDITIONS_INDEXED } from '$lib/seo';
 import { xmlEscape } from '$lib/xml';
 import { ORIGINALS_PATH, ORIGINALS_SLUG, hasBylinePage } from '$lib/originals';
 import { BIBLE_PATH, BIBLE_SERIES, BIBLE_STORY_PATH, bibleIn, isBibleBook } from '$lib/bible';
@@ -81,12 +81,12 @@ export const loc = (locale: string, path: string) =>
 
 /**
  * Whether a non-English edition's chapter pages are offered to search engines:
- * a reviewed translation or a work written in that language, never an
- * unreviewed AI translation (see `chapterSlices` in build()). Absent
- * `source_type` reads as unreviewed. English editions are always offered.
+ * a work written in that language, never an AI translation (see `chapterSlices`
+ * in build()). Absent `source_type` reads as a translation. English editions
+ * are always offered.
  */
 export const advertisesChapters = (b: { source_type?: string | null }): boolean =>
-	b.source_type === 'ai_reviewed' || b.source_type === 'public_domain';
+	b.source_type === 'public_domain';
 
 /**
  * The newest of `dates` (ISO strings sort chronologically), or undefined.
@@ -254,12 +254,13 @@ export interface SitemapData {
  * `updated_at`, so a corrected edition asks for a recrawl of its first page.
  * If Search Console shows these indexing well, widening the rule (chapter 2,
  * the longest chapters) is a change to `openings` alone. English editions, plus
- * a translated edition once it is reviewed (see `chapterSlices` in build()).
+ * an edition written in its own language (see `chapterSlices` in build()).
  *
- * THE MODERN ENGLISH EDITION IS LISTED WHOLE (`modern`), once reviewed. The
- * reasoning above is about public-domain text that older libraries already
- * serve, which Google reads as duplicates; the modern edition is Ochorus's own
- * wording, so every chapter of it is a page only this site has.
+ * THE MODERN ENGLISH EDITION CAN BE LISTED WHOLE (`modern`), behind
+ * `MODERN_EDITIONS_INDEXED`. The reasoning above is about public-domain text
+ * that older libraries already serve, which Google reads as duplicates; the
+ * modern edition is Ochorus's own wording, so every chapter of it is a page only
+ * this site has — but it is AI-rewritten, so it is off for now.
  *
  * THE BIBLE IS LISTED WHOLE TOO (`bible`): "Psalm 23", "John 3" and
  * "Romans 8" are searched for by the chapter, not the book, so a Bible
@@ -406,13 +407,8 @@ async function build(): Promise<SitemapData> {
 	const audienceLanguages = await hubLanguages();
 	// The Modern English edition's own rows — the list its route's entry
 	// generator builds from, so every advertised modern chapter is a built page.
-	// Only REVIEWED editions: a modern edition is AI-rewritten text, and an
-	// unreviewed one is offered to Google on the same terms as an unreviewed
-	// translation — not at all. `approve_translation <slug> --language
-	// en-modern` is what lists it. (Absent `source_type` reads as unreviewed.)
-	const modernBooks = (await listBooks(MODERN_EDITION).catch(() => [])).filter(
-		(b) => b.source_type === 'ai_reviewed'
-	);
+	// Only while `MODERN_EDITIONS_INDEXED` is on.
+	const modernBooks = MODERN_EDITIONS_INDEXED ? await listBooks(MODERN_EDITION).catch(() => []) : [];
 	// The leader's guides: each young-reader hub's `leader_guides`, in every
 	// advertised locale the hub has something in. The English ones are exactly
 	// the guide route's entries; a translated one is built because its book
@@ -977,15 +973,12 @@ async function build(): Promise<SitemapData> {
 		}))
 	];
 
-	// Chapter pages: English, plus every OTHER edition a person has stood
-	// behind — reviewed (`ai_reviewed`, set only by `approve_translation`) or
-	// written in its language (`public_domain`). An unreviewed AI translation's
-	// chapters are not promised: offering ~2,000 of them is what Google's
-	// scaled-content policy is written against, and the risk lands on the whole
-	// locale, book pages included. They still prerender, link and read. So each
-	// approval moves that one edition's chapters into the sitemap (and its
-	// chapter pages' hreflang) — gated per edition, not per locale. The review
-	// state stays admin-only: nothing here reaches a reader.
+	// Chapter pages: English, plus every OTHER edition written in its language
+	// (`public_domain`). An AI translation's chapters are not promised: offering
+	// tens of thousands of them is what Google's scaled-content policy is written
+	// against, and the risk lands on the whole locale, book pages included. They
+	// still prerender, link and read. (Founder decision 2026-12-07: keep this as
+	// it was when the review state went; opening it up is an SEO call of its own.)
 	const chapterSlices = advertisedSlices.map((x) =>
 		x.locale === 'en' ? x : { ...x, books: x.books.filter(advertisesChapters) }
 	);
@@ -1019,8 +1012,8 @@ async function build(): Promise<SitemapData> {
 
 	// The Bible's chapters (see sections()): its books by their series, past the
 	// opening chapter `openings` already lists. From `advertisedSlices`, NOT the
-	// review-gated `chapterSlices`: a translated Bible book is marked
-	// `ai_unreviewed` because its introduction (chapter 1, which stays gated in
+	// gated `chapterSlices`: a translated Bible book is marked
+	// `ai_translation` because its introduction (chapter 1, which stays gated in
 	// `openings`) was written with AI, but every chapter after it is the Open Word
 	// Bible's own published text in that language (CC0), not an AI translation of
 	// anything. So "Salmo 23" is advertised in every language whose Bible shipped.

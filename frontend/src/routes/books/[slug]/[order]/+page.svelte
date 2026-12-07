@@ -101,7 +101,8 @@
 		bookId,
 		authorNodeId,
 		toQa,
-		chapterHreflang
+		chapterHreflang,
+		MODERN_EDITIONS_INDEXED
 	} from '$lib/seo';
 	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH, coverVariants, isArtCover, landscapeUrl, shareImage } from '$lib/coverArt';
 	import { baseEdition, bookChapterPath, modernChapterPath } from '$lib/reading-schema';
@@ -170,9 +171,9 @@
 
 	// --- SEO head (this page prerenders — see +page.ts) -------------------------
 	// Self-referential canonical. hreflang only among the editions offered to
-	// search — English and reviewed or native ones (`indexed_languages`, the same
-	// rule as the sitemap's `advertisesChapters`): an unreviewed AI translation
-	// is neither an alternate nor given any. Not on a fallback page or the
+	// search — English and ones written in their language (`indexed_languages`,
+	// the same rule as the sitemap's `advertisesChapters`): an AI translation's
+	// chapter is neither an alternate nor given any. Not on a fallback page or the
 	// Modern edition, whose canonical is elsewhere.
 	// A missing edition renders the English one (see languageFallback). The
 	// canonical follows it always; the notice not in the Modern edition, where
@@ -2063,11 +2064,10 @@
 	});
 </script>
 
-<!-- An unreviewed Modern English edition is AI-rewritten text no person has
-     approved: kept out of the index as well as the sitemap ($lib/sitemap) until
-     `approve_translation <slug> --language en-modern`. Never shown to readers. -->
+<!-- A Modern English edition is AI-rewritten text: kept out of the index as well
+     as the sitemap while $lib/sitemap's MODERN_EDITIONS_INDEXED is off. -->
 <svelte:head>
-	{#if edition === 'modern' && chapter.source_type !== 'ai_reviewed'}
+	{#if edition === 'modern' && !MODERN_EDITIONS_INDEXED}
 		<meta name="robots" content="noindex" />
 	{/if}
 	<!-- The payload minus its body, for the hydration load: the body is read back

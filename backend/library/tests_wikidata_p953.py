@@ -80,7 +80,7 @@ class FixtureTests(SimpleTestCase):
                 "pilgrims-progress",
                 "sw",
                 "Safari ya Msafiri",
-                source_type="ai_unreviewed",
+                source_type="ai_translation",
             ),
             _book("pilgrims-progress", "fr", "Le Voyage du pèlerin", published=False),
             _book(

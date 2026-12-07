@@ -34,15 +34,12 @@ a single body. The simplest fixture type — like a sermon, but with no author, 
 - Ship: write **one new file** `backend/library/fixtures/content/articles/<slug>.<lang>.json`
   holding the single translated `library.article` row, natural-key format (**no
   `pk`**, no author FK — `natural_key` is just `(slug, language)`). Set
-  **`source_type: "ai_unreviewed"`**. Same canonical fixture formatting as the
+  **`source_type: "ai_translation"`**. Same canonical fixture formatting as the
   book/sermon files (`book.md`, `sermon.md`; records at column 0, `indent=1`, trailing newline);
   serialize with Django's serializer, never hand-write JSON. `seed_articles`
   upserts it on deploy.
-- Review state: the row ships `ai_unreviewed` and stays so until the founder
-  runs `manage.py approve_article_translation <slug> --language <lang>` (flips it
-  to `ai_reviewed` and persists into the fixture — `source_type` is create-only
-  in the seed). The state is **admin-only**: readers see no badge (repo
-  `CLAUDE.md`; an earlier version of this line said otherwise and was wrong).
+- There is no review state: the row ships `ai_translation` and that is final
+  (repo `CLAUDE.md`).
 - **A `<book>-guide` article whose book already has a `<book>.<lang>.json`
   edition must AGREE with that edition** (#3987, #4360–#4370). That means three
   things:
@@ -63,7 +60,7 @@ a single body. The simplest fixture type — like a sermon, but with no author, 
   by hand if you want the cross-work check.
 - Verify: `manage.py seed_articles` upserts the `(slug, <lang>)` row;
   `/api/library/articles/<slug>/?language=<lang>` returns 200 with
-  `source_type` `ai_unreviewed`; `manage.py test library.tests_articles
+  `source_type` `ai_translation`; `manage.py test library.tests_articles
   library.tests_fixture library.tests_sanitize`.
 - **Prerender refresh: none**, as for every type. Also note that the localized
   `/xx/articles` index is deliberately English-only for now (see

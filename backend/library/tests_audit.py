@@ -16,7 +16,7 @@ from rest_framework.test import APIClient
 from accounts.permissions import HasAnyAdminAccess, IsAdminEmail, RequireCapability
 
 from .audit import WRITE_METHODS, AdminAudited, AdminNotAudited
-from .models import AdminAction, Author, Book, Language, ReviewOutcome
+from .models import AdminAction, Language
 
 
 def _admin_write_views() -> list[tuple[str, type]]:
@@ -142,39 +142,6 @@ class AdminAuditRecordingTests(TestCase):
         # depend on what else is in the database.
         self.assertEqual(row.target, f"author:{res.data['slug']}")
         self.assertEqual(row.detail["name"], "Amy Carmichael")
-
-    def test_a_review_decision_and_its_undo_are_two_different_actions(self):
-        author = Author.objects.create(slug="am", name="Andrew Murray")
-        Book.objects.create(
-            author=author,
-            slug="humility",
-            language="sw",
-            title="Unyenyekevu",
-            source_type=Book.SourceType.AI_UNREVIEWED,
-        )
-        decide = self.client.post(
-            "/api/admin/review-queue/",
-            {"kind": "book", "slug": "humility", "language": "sw", "outcome": "approved"},
-            format="json",
-        )
-        self.assertEqual(decide.status_code, 200)
-        undo = self.client.delete(
-            "/api/admin/review-queue/?kind=book&slug=humility&language=sw"
-        )
-        self.assertEqual(undo.status_code, 200)
-
-        actions = list(AdminAction.objects.order_by("at").values_list("action", flat=True))
-        self.assertEqual(
-            actions,
-            [AdminAction.Action.REVIEW_DECIDE, AdminAction.Action.REVIEW_UNDO],
-        )
-        # ReviewOutcome keeps the decision; this keeps the fact that it happened
-        # AND that it was taken back — which the outcome row no longer shows.
-        self.assertFalse(ReviewOutcome.objects.exists())
-        decided = AdminAction.objects.get(action=AdminAction.Action.REVIEW_DECIDE)
-        self.assertEqual(decided.target, "book:humility:sw")
-        self.assertEqual(decided.detail["outcome"], "approved")
-        self.assertEqual(decided.detail["decided"], 1)
 
     def test_the_log_is_ordered_newest_first(self):
         self.client.post("/api/admin/authors/", {"name": "One"}, format="json")

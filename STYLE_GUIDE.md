@@ -68,12 +68,12 @@ spice, not a base.
 
 **Gold is ornament, never a message.** It measures 3.4–3.6:1 as text in the paper
 and sepia themes, i.e. under AA, so anything that *says something* — a warning, a
-status, "awaiting native review" — takes `--warning`, not `--gold`. Gold stays on
+status, a "stale" mark — takes `--warning`, not `--gold`. Gold stays on
 graphics and decoration: reading marks, the heatmap, the streak flame, the prefs
 gear, hairline rules, the pull-quote bar. In lamplight `--warning` coincides with
 gold, which already clears AA there; paper and sepia darken it until it does —
 far enough to clear 4.5:1 against a `bg-warning/10` wash as well as a flat
-surface, since the "awaiting native review" badge sets the ink on its own tint.
+surface, since a warning chip sets the ink on its own tint.
 
 **`--border` is a hairline; `--border-strong` is an edge.** `--border` sits at
 1.1–1.4:1 against its surfaces, which is right for a divider and far below the
@@ -783,9 +783,8 @@ snapshot is the newer word.
   array into `<Breadcrumb>` and the JSON-LD; no hand-rolled `<nav>`. (was A7.)
 - ✅ **Section-heading size follows role** — `<SectionHeader>` is `.text-h2`; no
   `<h2>` carries `.text-h1`; `typeScaleGuard` enforces it. (was D1.)
-- ✅ **`SourceBadge` on the chapter reader and the author bio** — an unreviewed
-  translation now reads with its warning in both (`books/[slug]/[order]`,
-  `authors/[slug]`). (was D11.)
+- ✅ **No translation-status badge anywhere** — the review state was removed
+  entirely (2026-12-07); `SourceBadge` (D11) is gone with it.
 - ✅ **Radii back to the sanctioned four** — only `rounded-card`, `rounded-sm`,
   `rounded-full` and the heatmap's `rounded-[2px]` are used; the dangling
   `--radius-chip` reference is gone. (was E2/E3.)
