@@ -229,13 +229,16 @@
 	{/if}
 	{#if next}
 		<a class="btn btn-sm btn-ghost max-w-full" href={localizeHref(`/books/${next.book.slug}`)}>
-			{#if continuing}
-				{t('plans.continue')}
-			{:else if nextTitle}
-				{t('author.startWith')}
-			{:else}
-				{t('book.beginReading')}
-			{/if}
+			<!-- The verb holds its line; the title gives way (truncates) on a phone. -->
+			<span class="shrink-0 whitespace-nowrap">
+				{#if continuing}
+					{t('plans.continue')}
+				{:else if nextTitle}
+					{t('author.startWith')}
+				{:else}
+					{t('book.beginReading')}
+				{/if}
+			</span>
 			{#if nextTitle}<span class="truncate" dir="auto">{nextTitle}</span>{/if}
 		</a>
 	{:else if hasAction}

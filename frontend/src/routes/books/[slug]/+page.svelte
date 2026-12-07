@@ -1405,7 +1405,7 @@
 						{:else}
 							<!-- A printed contents' dotted leader, title to minutes. -->
 							<span class="contents-leader" aria-hidden="true"></span>
-							<span class="text-small text-muted">{i18n.unit('common.min', readingMinutes(ch.word_count))}</span>
+							<span class="shrink-0 whitespace-nowrap text-small text-muted">{i18n.unit('common.min', readingMinutes(ch.word_count))}</span>
 						{/if}
 					</a>
 				</li>
