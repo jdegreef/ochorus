@@ -86,7 +86,11 @@ jobs:
           RENDER_SERVICE_ID_API: srv-d948c44vikkc73brci60 # ochorus-api
           RENDER_SERVICE_ID_WEB: srv-d948c44vikkc73brci5g # ochorus-web
           # Red when a deployable commit has waited longer than this on main.
-          MAX_WEB_LAG_HOURS: '6'
+          # Longer than the longest gap between trains (21:05 -> 06:05 UTC,
+          # 9 h) plus a web build, so a commit that merely waited for the next
+          # train never turns a healthy run red (it did on 5 of 12 runs,
+          # 2026-12-05..07, while every deploy went live).
+          MAX_WEB_LAG_HOURS: '11'
         run: |
           pip install --quiet pyyaml
           python3 .github/scripts/deploy_train.py
