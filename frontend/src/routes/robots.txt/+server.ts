@@ -1,5 +1,5 @@
 import { SITE_URL } from '$lib/config';
-import { appOnlyDisallows, userAgentLines } from '$lib/robots';
+import { appOnlyDisallows, blockedGroupLines, userAgentLines } from '$lib/robots';
 
 export const prerender = true;
 
@@ -27,6 +27,9 @@ export function GET() {
 		'Disallow: /wp-json/',
 		'Disallow: /*?p=',
 		'Disallow: /*/feed/',
+		'',
+		// Crawlers that send no reader back, shut out of everything — see $lib/robots.
+		...blockedGroupLines(),
 		'',
 		`Sitemap: ${SITE_URL}/sitemap.xml`,
 		// A plain-Markdown map of the site for AI assistants (llmstxt.org).

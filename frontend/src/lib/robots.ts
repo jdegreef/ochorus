@@ -76,3 +76,42 @@ export const userAgentLines = (): string[] => [
 	'User-agent: *',
 	...[...AI_SEARCH_AGENTS, ...AI_TRAINING_AGENTS].map((a) => `User-agent: ${a}`)
 ];
+
+/**
+ * Crawlers turned away from the whole site: they read every page and send no
+ * reader back. SEO-tool bots (backlink and keyword indexes sold to marketers)
+ * are among the heaviest crawlers on the web, and each page they fetch is
+ * bandwidth Render bills; the rest are scrapers for datasets that, unlike the
+ * training crawlers above, name no product a reader uses. Search engines in
+ * any of our languages (Google, Bing, DuckDuckGo, Yandex, Baidu, Naver, Seznam,
+ * Petal…) and the AI agents above are never here.
+ *
+ * Bytespider (ByteDance) is NOT here: it is a training crawler, and those are
+ * welcomed (founder, 2026-11-16), though it is notorious for volume. Blocking
+ * it is the founder's call (docs/bot-traffic.md).
+ *
+ * Their own group, so they read only `Disallow: /` — a bot named in a group
+ * ignores the `*` group (RFC 9309 §2.2.1). Polite bots obey; the rest are the
+ * edge's job (docs/bot-traffic.md).
+ */
+export const BLOCKED_AGENTS = [
+	'AhrefsBot',
+	'AhrefsSiteAudit',
+	'SemrushBot',
+	'MJ12bot',
+	'DotBot',
+	'BLEXBot',
+	'DataForSeoBot',
+	'Barkrowler',
+	'serpstatbot',
+	'SeekportBot',
+	'MegaIndex.ru',
+	'ZoominfoBot',
+	'ImagesiftBot'
+] as const;
+
+/** The blocked crawlers' group, to sit after a blank line ending the `*` group. */
+export const blockedGroupLines = (): string[] => [
+	...BLOCKED_AGENTS.map((a) => `User-agent: ${a}`),
+	'Disallow: /'
+];

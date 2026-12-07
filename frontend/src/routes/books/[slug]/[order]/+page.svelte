@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { isCrawler } from '$lib/crawler';
 	import EndOrnament from '$lib/components/EndOrnament.svelte';
 	import { glossaryHref, glossaryTermsIn, titleCase } from '$lib/glossary';
 	import { assetHtml } from '$lib/assetUrl';
@@ -609,6 +610,11 @@
 		const s2 = slug;
 		const lang = getLang();
 		bookForProgress = null;
+		// A crawler has no progress to show (see $lib/crawler) — except on a
+		// book's last chapter, where this fetch is what draws the links on to the
+		// next book in the series or the canon, which a crawler should follow.
+		// Untracked, so chapter turns still don't refetch.
+		if (isCrawler() && untrack(() => !!chapter.next)) return;
 		let cancelled = false;
 		getBook(s2, lang)
 			.then((b) => {
@@ -1688,7 +1694,8 @@
 		const next = chapter.next;
 		const s = slug;
 		const language = editionLang(edition);
-		if (!next) return;
+		// A crawler never taps Next: don't spend an API read on it ($lib/crawler).
+		if (!next || isCrawler()) return;
 		const url = `${API_BASE_URL}/api/library/books/${s}/chapters/${next.order}/?language=${language}`;
 		// timeout guarantees the prefetch even when idle never comes (busy or
 		// backgrounded tab); setTimeout covers browsers without rIC (Safari).
