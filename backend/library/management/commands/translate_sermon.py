@@ -2,7 +2,7 @@
 
 The sermon counterpart of ``translate_book``. Runs locally (needs
 ANTHROPIC_API_KEY); the result is an ordinary Sermon row with
-source_type="ai_unreviewed", shipped to prod as data like any other content
+source_type="ai_translation", shipped to prod as data like any other content
 change (see the ship-content-fix skill). Scripture is fetched authoritatively
 in the target language (Take Root Bible API) — see library.translation.
 
@@ -28,7 +28,7 @@ from library.translation import (
 
 
 class Command(TranslateCommand):
-    help = "AI-translate a sermon into a target language (ai_unreviewed)."
+    help = "AI-translate a sermon into a target language (ai_translation)."
 
     force_help = "Re-translate if it exists"
 
@@ -87,7 +87,7 @@ class Command(TranslateCommand):
                 "summary": summary,
                 "preached_on": source.preached_on,
                 "body_html": body_html,
-                "source_type": Book.SourceType.AI_UNREVIEWED,
+                "source_type": Book.SourceType.AI_TRANSLATION,
                 # source_url deliberately not copied: it points at the English edition.
                 "sort_order": source.sort_order,
                 "is_published": True,
@@ -96,8 +96,6 @@ class Command(TranslateCommand):
         self.stdout.write(
             self.style.SUCCESS(
                 f"✓ {title[:60]} [{ref}] "
-                f"({usage.input_tokens}in/{usage.output_tokens}out). "
-                f"Marked ai_unreviewed — run `manage.py approve_sermon_translation {slug} "
-                f"--language {language}` after native review."
+                f"({usage.input_tokens}in/{usage.output_tokens}out)."
             )
         )

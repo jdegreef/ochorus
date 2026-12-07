@@ -17,17 +17,7 @@
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 
-import {
-	BACKGROUND,
-	GOLD,
-	HEIGHT,
-	MUTED,
-	PAPER,
-	WIDTH,
-	alpha,
-	box,
-	renderCard
-} from './og-card.mjs';
+import { BACKGROUND, GOLD, HEIGHT, MUTED, PAPER, WIDTH, renderCard } from './og-card.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = resolve(HERE, '../static/og');
@@ -112,38 +102,5 @@ for (const [name, title, subtitle] of CARDS) {
 	await render(name, title, subtitle);
 }
 
-/** New to the Faith (/new/): the house card with the page's morning on it,
- *  a gold sun rising at the far side, the same drawing as the page's hero. */
-function dawnCard(title, subtitle) {
-	const ring = (size, a) =>
-		box({
-			position: 'absolute',
-			right: `${150 - size / 2}px`,
-			bottom: `${-size / 2 + 60}px`,
-			width: `${size}px`,
-			height: `${size}px`,
-			borderRadius: '50%',
-			border: `2px solid ${alpha(GOLD, a)}`
-		});
-	const plain = card(title, subtitle);
-	return box({ ...plain.props.style, position: 'relative', overflow: 'hidden' }, [
-		box({
-			position: 'absolute',
-			right: '30px',
-			bottom: '-60px',
-			width: '240px',
-			height: '240px',
-			borderRadius: '50%',
-			background: alpha(GOLD, 0.5)
-		}),
-		ring(370, 0.4),
-		ring(500, 0.22),
-		...plain.props.children
-	]);
-}
-await renderCard(
-	dawnCard('Welcome. You’ve just begun.', 'New to the Faith: your first weeks with Jesus'),
-	resolve(OUT_DIR, 'new.png')
-);
-console.log('  ✓ og/new.png  (New to the Faith)');
-console.log(`Wrote ${CARDS.length + 1} cards to ${OUT_DIR}`);
+// New to the Faith (/new/) draws its own card: generate-new-og.mjs.
+console.log(`Wrote ${CARDS.length} cards to ${OUT_DIR}`);

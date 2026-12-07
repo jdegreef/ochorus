@@ -350,7 +350,7 @@
 
 			<section class="rounded-card border border-border bg-surface p-5">
 				<h2 class="mb-3 text-h3">Content and reports</h2>
-				<dl class="grid gap-x-6 gap-y-2 text-small sm:grid-cols-[auto_1fr]">
+				<dl class="grid grid-cols-1 gap-x-6 gap-y-2 text-small sm:grid-cols-[auto_1fr]">
 					<dt class="text-muted">Waiting for a rebuild</dt>
 					<dd class="text-text">
 						{d.content.unbuilt_changes

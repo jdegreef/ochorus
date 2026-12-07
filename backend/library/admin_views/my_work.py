@@ -1,9 +1,8 @@
 """Admin dashboard API — "My work": what is waiting on the person looking.
 
 With one admin, the queues were the to-do list. With two or more, the useful
-question is "what is mine?": feedback assigned to me, review decisions waiting
-for my confirmation, my own proposals waiting for someone else's, and the
-emails I started and haven't sent. This gathers those from the tables that
+question is "what is mine?": feedback assigned to me and the emails I started
+and haven't sent. This gathers those from the tables that
 already hold them — nothing new is stored, and every item links to the page
 where it is worked.
 
@@ -18,10 +17,10 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from accounts.models import AdminCapability, AdminVerb
-from accounts.permissions import HasAnyAdminAccess, allowed_languages, has_capability
+from accounts.permissions import HasAnyAdminAccess, has_capability
 
 from ..audit import actor_email
-from ..models import AdminAction, ReviewOutcome
+from ..models import AdminAction
 
 #: Feedback still being worked: not done, declined or a duplicate.
 OPEN_FEEDBACK = ("new", "triaging", "planned", "in_progress")
@@ -36,8 +35,6 @@ class AdminMyWorkView(APIView):
         me = actor_email(request)
         sections = [
             self._feedback(request, me),
-            self._to_confirm(request, me),
-            self._my_proposals(request, me),
             self._my_emails(request, me),
         ]
         sections = [s for s in sections if s is not None]
@@ -82,63 +79,6 @@ class AdminMyWorkView(APIView):
                     "href": "/crm/feedback",
                 }
                 for f in rows
-            ],
-        }
-
-    @staticmethod
-    def _to_confirm(request, me):
-        """Provisional review decisions someone ELSE proposed, in languages the
-        viewer may approve: the maker-checker's second half."""
-        if not has_capability(request, AdminCapability.REVIEW, AdminVerb.APPROVE):
-            return None
-        langs = allowed_languages(request, AdminCapability.REVIEW, AdminVerb.APPROVE)
-        qs = ReviewOutcome.objects.filter(confirmed_at__isnull=True)
-        if langs is not None:
-            qs = qs.filter(language__in=langs)
-        if me:
-            qs = qs.exclude(reviewer__iexact=me)
-        rows = qs.order_by("decided_at")[:LIMIT]
-        return {
-            "key": "confirm",
-            "title": "Review decisions waiting for your confirmation",
-            "empty": "Nothing is waiting for you to confirm.",
-            "href": "/languages/review",
-            "items": [
-                {
-                    "id": f"review:{r.kind}:{r.slug}:{r.language}",
-                    "label": f"{r.slug} ({r.language}): {r.get_outcome_display().lower()}",
-                    "meta": f"proposed by {r.reviewer or 'a reviewer'}",
-                    "at": r.decided_at,
-                    "href": "/languages/review",
-                }
-                for r in rows
-            ],
-        }
-
-    @staticmethod
-    def _my_proposals(request, me):
-        """The viewer's own provisional decisions, still waiting on an approver."""
-        if not me or not has_capability(request, AdminCapability.REVIEW, AdminVerb.ACT):
-            return None
-        rows = ReviewOutcome.objects.filter(
-            confirmed_at__isnull=True, reviewer__iexact=me
-        ).order_by("decided_at")[:LIMIT]
-        if not rows:
-            return None
-        return {
-            "key": "proposed",
-            "title": "Your review decisions waiting on an approver",
-            "empty": "",
-            "href": "/languages/review",
-            "items": [
-                {
-                    "id": f"proposed:{r.kind}:{r.slug}:{r.language}",
-                    "label": f"{r.slug} ({r.language}): {r.get_outcome_display().lower()}",
-                    "meta": "waiting for confirmation",
-                    "at": r.decided_at,
-                    "href": "/languages/review",
-                }
-                for r in rows
             ],
         }
 

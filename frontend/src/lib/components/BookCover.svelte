@@ -10,7 +10,7 @@
 		isPlateCover,
 		relativeLuminance
 	} from '$lib/coverArt';
-	import { isLongTitle, titleFit } from '$lib/coverCardMarkup';
+	import { bylineEchoesTitle, isLongTitle, titleFit } from '$lib/coverCardMarkup';
 	import { coverSubtitle, coverTitle, editionOf, phrases } from '$lib/coverTitle';
 	import { editionKind } from '$lib/edition';
 	import { coverLayoutFor, inkDarkFor, typeTopFor } from '$lib/coverLayouts';
@@ -21,7 +21,9 @@
 	import {
 		coverStyleFor,
 		coverVolume,
+		matteFor,
 		scriptOf,
+		scrimTintFor,
 		siteMarkFor,
 		smallCapsFor,
 		verticalTitleFor
@@ -95,6 +97,7 @@
 		eager = false,
 		byline = false,
 		thumb = false,
+		full = false,
 		portrait = null
 	}: {
 		/** Any `CoverBook` fits; a tile or search hit carries just these fields. */
@@ -117,6 +120,12 @@
 		/** Drawn in a fixed slot no wider than 80px (a search row, a list fan):
 		 * ask for the 160px variant at 1x rather than the 320 (`coverThumbSrcset`). */
 		thumb?: boolean;
+		/** Drawn LARGE, to be read (the book page's full-cover view): ask for the
+		 *  cover file itself, the largest asset there is, rather than the srcset's
+		 *  320/640 variants, whose density descriptors pick by screen alone, so a
+		 *  1x desktop would get the 320 stretched across a 500px card. Fetched at
+		 *  once: the reader asked to see it. */
+		full?: boolean;
 		/** A face for a PLATE — a sermon's preacher, a writer's biography — worn
 		 *  in the biographies' medallion above the title (homepage beauty #5),
 		 *  toned sepia in CSS as `build_medallions.py` tones a cut one. A shelf of
@@ -193,7 +202,9 @@
 	 *  that keeps them on this book (see `$lib/hydrateSrc`). */
 	const source = $derived({
 		src: assetUrl(book.cover_url),
-		srcset: assetSrcset((thumb ? coverThumbSrcset : coverSrcset)(book.cover_url)) || undefined
+		srcset: full
+			? undefined
+			: assetSrcset((thumb ? coverThumbSrcset : coverSrcset)(book.cover_url)) || undefined
 	});
 	/** Checked here as well as where it is written: it lands in a `style`. */
 	const tone = $derived(/^#[0-9a-f]{6}$/i.test(book.cover_tone ?? '') ? book.cover_tone : null);
@@ -204,7 +215,7 @@
 	 *  Lamplight dims it a little (cover ideas #68). Measured from its tone. */
 	const bright = $derived(tone ? relativeLuminance(channels(tone)) > BRIGHT_GROUND : false);
 	/** Eager for the page's LCP image and a shelf's first row; lazy otherwise. */
-	const loading = $derived<'eager' | 'lazy'>(priority || eager ? 'eager' : 'lazy');
+	const loading = $derived<'eager' | 'lazy'>(priority || eager || full ? 'eager' : 'lazy');
 	const setTitle = $derived(coverTitle(book));
 	/** The words set large, and a young edition's edition line under them. */
 	const edition = $derived(editionOf(book.slug, setTitle));
@@ -291,6 +302,17 @@
 			.filter(Boolean)
 			.join('; ') || undefined
 	);
+	/** The plate's custom properties over a painting: its scrim's strength,
+	 *  and its colour where the picture asks for one (`scrimTintFor`). The
+	 *  order matches `coverPlateMarkup`, which the parity gate compares. */
+	const plateStyle = $derived(
+		[
+			`--scrim-strength: ${scrimStrength(book.slug)}`,
+			scrimTintFor(book.slug) && `--scrim-rgb: ${scrimTintFor(book.slug)}`
+		]
+			.filter(Boolean)
+			.join('; ')
+	);
 </script>
 
 <!-- The cover's type. Identical over a painting, over a plate file and over the
@@ -314,7 +336,8 @@
 			titleFit(edition.words),
 			isArt && typeTopFor(book.slug, layout) && 'type-top',
 			isArt && !layout && verticalTitleFor(book.slug, script) && 'vertical',
-			smallCapsFor(book.slug) && 'caps-small'
+			smallCapsFor(book.slug) && 'caps-small',
+			bylineEchoesTitle(book.cover_byline || book.author.name, edition.words) && 'byline-echo'
 		]}
 		{...blockDir}
 	>
@@ -446,9 +469,10 @@
 					isArt && 'over-art',
 					book.subtitle && 'has-subtitle',
 					isArt && inkDarkFor(book.slug, layout) && 'ink-dark',
-					layout && ['has-layout', `cover-layout-${layout.layout}`, `cover-hue-${layout.hue}`]
+					layout && ['has-layout', `cover-layout-${layout.layout}`, `cover-hue-${layout.hue}`],
+					isArt && !layout && matteFor(book.slug) && 'matte'
 				]}
-				style={isArt ? `--scrim-strength: ${scrimStrength(book.slug)}` : undefined}
+				style={isArt ? plateStyle : undefined}
 				role="img"
 				aria-label={label}
 			>

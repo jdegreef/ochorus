@@ -237,9 +237,8 @@ uv run python scripts/regen_fixture.py   # pinned 6-model natural-key regen; NEV
      existing book's *chapters* carry — still needs a **data migration** (runs
      on deploy via `manage.py release`; see `0003_clean_chapter_titles`).
    - `source_type` and `is_published` are **create-only** in both seeds: they're
-     owned by the review/unpublish workflow on the live DB, so the fixture never
-     re-asserts them. Changing one on prod still needs a migration (or the
-     `approve_translation` command).
+     owned by the live DB (an urgent unpublish happens there), so the fixture
+     never re-asserts them. Changing one on prod still needs a migration.
 
 2. **Only *declared* content paths refresh the prerendered pages.** The public
    `/books/<slug>` and `/authors/<slug>` pages are static HTML baked at *frontend

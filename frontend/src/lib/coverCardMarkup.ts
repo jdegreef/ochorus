@@ -73,6 +73,10 @@ export interface CoverCardBook {
 	/** Framed type in dark ink over a pale ground, from `coverLayouts.inkDarkFor`.
 	 *  Painting only. */
 	dark?: boolean;
+	/** The scrim's colour, "r g b", from `coverStyles.scrimTintFor`; null is black. */
+	tint?: string | null;
+	/** Mounted in a paper matte, from `coverStyles.matteFor`. */
+	matte?: boolean;
 	/** A title set in small capitals, from `coverStyles.smallCapsFor`. */
 	caps?: boolean;
 	/** A Japanese title set vertically, from `coverStyles.verticalTitleFor`.
@@ -151,6 +155,26 @@ export function titleFit(title: string): 'fit-short' | 'fit-mid' | 'fit-roomy' |
 	return n <= 9 ? 'fit-short' : n <= 16 ? 'fit-mid' : n <= 24 ? 'fit-roomy' : null;
 }
 
+// The words alone, as `titleEcho.ts` compares them ("C. S. Lewis" is
+// "C.S. Lewis"). Copied, not imported: Node loads this file on its own for
+// the og twins, so it imports nothing.
+const words = (s: string) =>
+	s
+		.normalize('NFKD')
+		.replace(/\p{M}/gu, '')
+		.toLowerCase()
+		.replace(/[^\p{L}\p{N}]/gu, '');
+
+/**
+ * Whether the byline only repeats the title: a Straight Talk life names its
+ * subject across the top (« C. S. Lewis ») over the same name as its title.
+ * A layout that sets the byline as a kicker hides it then (`.byline-echo`).
+ */
+export function bylineEchoesTitle(byline: string, title: string): boolean {
+	const b = words(byline);
+	return b !== '' && b === words(title);
+}
+
 /** Escape text for an HTML attribute or a text node. */
 /** Parts escaped and joined with `<wbr>`, the component's `{#each}`. */
 function joinParts(parts: string[] | undefined, whole: string): string {
@@ -190,6 +214,7 @@ export function coverTypeMarkup(book: CoverCardBook, lockup: string): string {
 	if (book.art && book.top) classes.push('type-top');
 	if (book.art && !book.layout && book.vertical) classes.push('vertical');
 	if (book.caps) classes.push('caps-small');
+	if (bylineEchoesTitle(book.author, book.title)) classes.push('byline-echo');
 	const lang = escapeHtml(book.lang);
 	// The byline takes NO `lang`, matching the component: an author's name is
 	// one row for every edition, so it is Latin on an Arabic cover too, and
@@ -266,7 +291,13 @@ export function coverPlateMarkup(book: CoverCardBook, lockup: string): string {
 	// scale, so a plate's markup is unchanged and the parity gate compares like
 	// with like. A painting without a measured strength takes 1, which is what
 	// every painting carried before the table existed.
-	const style =
-		book.art && book.scrim != null ? ` style="--scrim-strength: ${Number(book.scrim)}"` : '';
+	// A paper matte in place of the hairline frame; framed paintings only, as in
+	// the component.
+	if (book.art && !book.layout && book.matte) classes.push('matte');
+	const props = [
+		book.scrim != null ? `--scrim-strength: ${Number(book.scrim)}` : '',
+		book.tint ? `--scrim-rgb: ${escapeHtml(book.tint)}` : ''
+	].filter(Boolean);
+	const style = book.art && props.length ? ` style="${props.join('; ')}"` : '';
 	return `<div class="${classes.join(' ')}"${style}>${coverTypeMarkup(book, lockup)}</div>`;
 }

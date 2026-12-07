@@ -15,7 +15,7 @@ from django.test import TestCase, override_settings
 from rest_framework.test import APIClient
 
 from library import invalidation
-from library.models import Author, Book, ContentRevision
+from library.models import Author, ContentRevision
 
 HOOK = "https://hook.test/deploy"
 
@@ -122,18 +122,3 @@ class InvalidationWiringTests(TestCase):
         self.assertEqual(res.status_code, 201)
         self.assertEqual(ContentRevision.load().revision, before + 1)
 
-    def test_review_approval_bumps_the_revision(self):
-        Book.objects.create(
-            slug="humility", language="es", title="Humildad", is_published=True,
-            author=Author.objects.get(slug="e-writer"),
-            source_type=Book.SourceType.AI_UNREVIEWED,
-        )
-        before = ContentRevision.load().revision
-        # A single top-level item (no bulk gate); outcome defaults to approved.
-        res = self.client.post(
-            "/api/admin/review-queue/",
-            {"kind": "book", "slug": "humility", "language": "es", "outcome": "approved"},
-            format="json",
-        )
-        self.assertEqual(res.status_code, 200)
-        self.assertEqual(ContentRevision.load().revision, before + 1)

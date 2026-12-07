@@ -542,9 +542,9 @@ def upsert(meta: dict, chapters: list[tuple[str, str]], sort_order: int) -> tupl
         "pdf_url": meta["pdf_url"],
     }
     # Workflow-owned once the book exists, so CREATE-ONLY (backend/CLAUDE.md): a
-    # copyright pull sets is_published=False in prod, and review owns source_type
-    # — a re-import must not walk either back and silently republish a pulled or
-    # re-type a reviewed book. sort_order is likewise assigned once.
+    # copyright pull sets is_published=False in prod, and source_type is set
+    # once — a re-import must not walk either back and silently republish a
+    # pulled book. sort_order is likewise assigned once.
     create_only = {
         "source_type": Book.SourceType.PUBLIC_DOMAIN,
         "is_published": bool(chapters),

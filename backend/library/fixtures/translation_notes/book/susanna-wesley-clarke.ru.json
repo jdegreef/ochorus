@@ -1,0 +1,288 @@
+{
+ "kind": "book",
+ "slug": "susanna-wesley-clarke",
+ "language": "ru",
+ "job_issue": 10380,
+ "references": [
+  {
+   "reference": "Philippians 2:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 5:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "1 Corinthians 9:27",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Peter 1:10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalm 19:12",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 9:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Job 19:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Mark 10:21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 5:16",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Philippians 2:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "1 John 2:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Galatians 4:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "1 Corinthians 15:43",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 11:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 19:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Deuteronomy 29:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Ruth 1:16-17",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Corinthians 6:10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 16:8",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 13:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Romans 8:28",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Corinthians 10:13",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 13:5",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 11:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 139:6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 10:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "1 John 2:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Colossians 2:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Hebrews 3:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 10:16",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Exodus 3:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "2 Corinthians 5:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Hebrews 6:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 3:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Habakkuk 2:2",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Proverbs 18:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Romans 8:16",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ephesians 1:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 19:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 65:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "2 Samuel 12:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Romans 4:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Proverbs 27:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "James 1:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "1 Samuel 3:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Acts 11:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Hebrews 6:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 2:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ezra 10:2",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Peter 3:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Philippians 1:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Song of Songs 2:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "James 5:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Samuel 15:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 6:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Romans 12:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Corinthians 7:35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 122:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 13:46",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 27:52-53",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Proverbs 31:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  }
+ ]
+}

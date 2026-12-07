@@ -109,8 +109,8 @@ def reveals_pii(request) -> bool:
 def may_queue_translations(request) -> bool:
     """True if this request may file translation work (a worker session). A
     super admin always may; otherwise it takes ``translate:approve`` — held by
-    the Content admin role. Language admins (``translate:act``) review and
-    approve translations but do not queue them (founder decision, 2026-09-21)."""
+    the Content admin role. Language admins (``translate:act``) work
+    translations but do not queue them (founder decision, 2026-09-21)."""
     from .models import AdminCapability, AdminVerb
 
     return has_capability(request, AdminCapability.TRANSLATE, AdminVerb.APPROVE)
@@ -140,7 +140,7 @@ def allowed_languages(request, capability, verb):
 
     Returns ``None`` for "all" — a super admin, or a grant scoped to ``*`` — and
     otherwise the set of covered codes (possibly empty). This is how endpoints
-    whose language is *per row* rather than per request (a batch review decision,
+    whose language is *per row* rather than per request (a batch of per-row decisions,
     a multi-language list) enforce scope where the view-level
     :class:`RequireCapability` can't: filter reads to the set, and refuse writes
     to rows outside it. Callers treat ``None`` as "no restriction".
@@ -171,7 +171,7 @@ class RequireCapability(permissions.BasePermission):
     * ``admin_capability`` — an :class:`~accounts.models.AdminCapability` value.
     * ``admin_verb`` — the required :class:`~accounts.models.AdminVerb` for every
       method, OR ``admin_verbs`` — a ``{method: verb}`` map when a view reads at
-      one verb and writes at another (e.g. review-queue: GET ``view``, POST
+      one verb and writes at another (e.g. audit-dismiss: GET ``view``, POST
       ``act``).
     * ``admin_language_arg`` — for a language-scoped view, where the target
       language is: a URL kwarg name (``"code"``) or a request field (``"language"``).

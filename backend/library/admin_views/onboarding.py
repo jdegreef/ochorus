@@ -28,15 +28,6 @@ A = AdminAction.Action
 #: In the order a newcomer should take them.
 STEPS: list[tuple[str, str, str, str, str, str, tuple[str, ...]]] = [
     (
-        "review",
-        C.REVIEW,
-        V.ACT,
-        "Record your first review decision",
-        "Open the review queue, read a translation against its source, and approve it or mark what needs work.",
-        "/languages/review",
-        (A.REVIEW_DECIDE,),
-    ),
-    (
         "feedback",
         C.FEEDBACK,
         V.ACT,

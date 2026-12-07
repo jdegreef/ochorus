@@ -1,0 +1,2277 @@
+{
+ "why": "OCR slips and wrong Scripture citations in the CCEL text of The Rise and Progress of Religion in the Soul, found line by line while translating it into Vietnamese (#10489). Each was checked against the sense of the passage; the citations against the verse actually quoted.",
+ "replacements": [
+  [
+   "being able. to add",
+   "being able to add"
+  ],
+  [
+   "love to immortal soul;",
+   "love to immortal souls;"
+  ],
+  [
+   "for want oft being",
+   "for want of being"
+  ],
+  [
+   "can be ill danger",
+   "can be in danger"
+  ],
+  [
+   "into the hands or many",
+   "into the hands of many"
+  ],
+  [
+   "in views persons and things the light",
+   "views persons and things in the light"
+  ],
+  [
+   "who stare the entertainments",
+   "who share the entertainments"
+  ],
+  [
+   "For this be is willing",
+   "For this he is willing"
+  ],
+  [
+   "that be may",
+   "that he may"
+  ],
+  [
+   "which art here made",
+   "which are here made"
+  ],
+  [
+   "given. to proceed",
+   "given, to proceed"
+  ],
+  [
+   "wheresoever be came",
+   "wheresoever he came"
+  ],
+  [
+   "stopped she ears",
+   "stopped the ears"
+  ],
+  [
+   "not thing can be",
+   "nothing can be"
+  ],
+  [
+   "as sin this matter",
+   "as in this matter"
+  ],
+  [
+   "wilt he think",
+   "will he think"
+  ],
+  [
+   "the means of a relieving",
+   "the means of relieving"
+  ],
+  [
+   "wou1d",
+   "would"
+  ],
+  [
+   "capable or receiving",
+   "capable of receiving"
+  ],
+  [
+   "this world. which",
+   "this world, which"
+  ],
+  [
+   "Nature of Got",
+   "Nature of God"
+  ],
+  [
+   "danger Of this",
+   "danger of this"
+  ],
+  [
+   "unhappy ease",
+   "unhappy case"
+  ],
+  [
+   "cure I would make",
+   "cure. I would make"
+  ],
+  [
+   "whether you wilt or not",
+   "whether you will or not"
+  ],
+  [
+   "lay them aside side",
+   "lay them aside"
+  ],
+  [
+   "works or his hands",
+   "works of his hands"
+  ],
+  [
+   "(Isa. 2:22)These",
+   "(Isa. 2:22) These"
+  ],
+  [
+   "“is justified:” (Matt. 9:18)",
+   "“is justified:” (Matt. 11:19)"
+  ],
+  [
+   "sure place;’ (Eccl. 12:4)",
+   "sure place;’ (Eccl. 12:11)"
+  ],
+  [
+   "whatever ever the event",
+   "whatever the event"
+  ],
+  [
+   "—7. From. the danger",
+   "—7. From the danger"
+  ],
+  [
+   "Is not even as a vapor",
+   "It is even a vapor"
+  ],
+  [
+   "would it be miraculous. Or would",
+   "would it be miraculous, or would"
+  ],
+  [
+   "enfeebled arid debauched",
+   "enfeebled and debauched"
+  ],
+  [
+   "If; after such",
+   "If, after such"
+  ],
+  [
+   "slumber to tour eyelids",
+   "slumber to your eyelids"
+  ],
+  [
+   "towards me while longer",
+   "towards me a while longer"
+  ],
+  [
+   "Majesty or heaven",
+   "Majesty of heaven"
+  ],
+  [
+   "far front him",
+   "far from him"
+  ],
+  [
+   "in an many instances you hare done it",
+   "in so many instances you have done it"
+  ],
+  [
+   "thou host insulted",
+   "thou hast insulted"
+  ],
+  [
+   "affronted to his nice",
+   "affronted to his face"
+  ],
+  [
+   "thou want born",
+   "thou wast born"
+  ],
+  [
+   "without any instruction it all",
+   "without any instruction at all"
+  ],
+  [
+   "conviction or being accountable",
+   "conviction of being accountable"
+  ],
+  [
+   "consideration or it",
+   "consideration of it"
+  ],
+  [
+   "lined up thyself",
+   "lifted up thyself"
+  ],
+  [
+   "God hath spared there to read",
+   "God hath spared thee to read"
+  ],
+  [
+   "as humbly us thou canst",
+   "as humbly as thou canst"
+  ],
+  [
+   "to have, been",
+   "to have been"
+  ],
+  [
+   "from thee.’ Psal. 69:5)",
+   "from thee.’ (Psal. 69:5)"
+  ],
+  [
+   "(Hos.6:1)",
+   "(Hos. 6:1)"
+  ],
+  [
+   "become guilty of all,” (Jam. 2:19)",
+   "become guilty of all,” (Jam. 2:10)"
+  ],
+  [
+   "Hast thou not heard?” (Isa. 30:28)",
+   "Hast thou not heard?” (Isa. 40:28)"
+  ],
+  [
+   "pious us parents",
+   "pious parents"
+  ],
+  [
+   "sound notion..",
+   "sound notions."
+  ],
+  [
+   "otherwise then they did",
+   "otherwise than they did"
+  ],
+  [
+   "in arrest or judgment",
+   "in arrest of judgment"
+  ],
+  [
+   "You will not to be sure",
+   "You will not, to be sure,"
+  ],
+  [
+   "why did yen not",
+   "why did you not"
+  ],
+  [
+   "would have been their happiest plea",
+   "would have been the happiest plea"
+  ],
+  [
+   "But if; by your own",
+   "But if, by your own"
+  ],
+  [
+   "Perhaps be sees",
+   "Perhaps he sees"
+  ],
+  [
+   "al1owed",
+   "allowed"
+  ],
+  [
+   "instances or negligence",
+   "instances of negligence"
+  ],
+  [
+   "by suck a plea",
+   "by such a plea"
+  ],
+  [
+   "weight in. your mouth",
+   "weight in your mouth"
+  ],
+  [
+   "own principles. I might say",
+   "own principles, I might say"
+  ],
+  [
+   "most plausible or them",
+   "most plausible of them"
+  ],
+  [
+   "and can; in a moment",
+   "and can, in a moment"
+  ],
+  [
+   "I hare sinned",
+   "I have sinned"
+  ],
+  [
+   "that or condemnation",
+   "that of condemnation"
+  ],
+  [
+   "I know that be would have us",
+   "I know that he would have us"
+  ],
+  [
+   "language of effectual error",
+   "language of effectual terror"
+  ],
+  [
+   "prophecy smooth things",
+   "prophesy smooth things"
+  ],
+  [
+   "treat file with more",
+   "treat me with more"
+  ],
+  [
+   "justly obnoxious to it and",
+   "justly obnoxious to it; and"
+  ],
+  [
+   "‘tries the very reins,’ (Jer. 27:10)",
+   "‘tries the very reins,’ (Jer. 17:10)"
+  ],
+  [
+   "‘mark iniquity,’ (Psal. 130:8)",
+   "‘mark iniquity,’ (Psal. 130:3)"
+  ],
+  [
+   "1, 2.The sinner",
+   "1, 2. The sinner"
+  ],
+  [
+   "The execution wilt certainly",
+   "The execution will certainly"
+  ],
+  [
+   "(Job 42:4.)",
+   "(Job 42:4)"
+  ],
+  [
+   "whoever thou aft",
+   "whoever thou art"
+  ],
+  [
+   "a resurrection or the unjust",
+   "a resurrection of the unjust"
+  ],
+  [
+   "our Lard Jesus",
+   "our Lord Jesus"
+  ],
+  [
+   "he shall them appear",
+   "he shall then appear"
+  ],
+  [
+   "and fall of glory",
+   "and full of glory"
+  ],
+  [
+   "freeman” or inferior rank",
+   "freeman” of inferior rank"
+  ],
+  [
+   "Depart front me",
+   "Depart from me"
+  ],
+  [
+   "you are and shall he under",
+   "you are and shall be under"
+  ],
+  [
+   "immovable as iris throne",
+   "immovable as his throne"
+  ],
+  [
+   "advantages of religion tool",
+   "advantages of religion too!"
+  ],
+  [
+   "in cultivated Life",
+   "in cultivated life"
+  ],
+  [
+   "broken God's law. I rejected",
+   "broken God's law, I rejected"
+  ],
+  [
+   "with him., or to",
+   "with him, or to"
+  ],
+  [
+   "And. oh!",
+   "And, oh!"
+  ],
+  [
+   "rank, (Rev. 9:15)",
+   "rank, (Rev. 6:15)"
+  ],
+  [
+   "hr can do",
+   "he can do"
+  ],
+  [
+   "lie down under its in everlasting",
+   "lie down under it in everlasting"
+  ],
+  [
+   "who be thinks can help",
+   "who he thinks can help"
+  ],
+  [
+   "does be entreat! the interposition of that! friend?",
+   "does he entreat the interposition of that friend!"
+  ],
+  [
+   "before the judge. how difficult is it! often",
+   "before the judge, how difficult is it often"
+  ],
+  [
+   "can never he exerted",
+   "can never be exerted"
+  ],
+  [
+   "acknowledged already. shouldst",
+   "acknowledged already. Shouldst"
+  ],
+  [
+   "remainder or thy life",
+   "remainder of thy life"
+  ],
+  [
+   "passing away death presses",
+   "passing away, death presses"
+  ],
+  [
+   "thou alt sacrificing",
+   "thou art sacrificing"
+  ],
+  [
+   "they arc overwhelmed",
+   "they are overwhelmed"
+  ],
+  [
+   "will he far from",
+   "will be far from"
+  ],
+  [
+   "could he any thing",
+   "could be any thing"
+  ],
+  [
+   "idol deities. ‘whom",
+   "idol deities, ‘whom"
+  ],
+  [
+   "God bath touched",
+   "God hath touched"
+  ],
+  [
+   "a burnt-offering.” (Isa. 40:18)",
+   "a burnt-offering.” (Isa. 40:16)"
+  ],
+  [
+   "deliver at message",
+   "deliver a message"
+  ],
+  [
+   "—3.And some",
+   "—3. And some"
+  ],
+  [
+   "no spring or hope",
+   "no spring of hope"
+  ],
+  [
+   "This in the best news",
+   "This is the best news"
+  ],
+  [
+   "if you bad never",
+   "if you had never"
+  ],
+  [
+   "wilt hear it with",
+   "will hear it with"
+  ],
+  [
+   "yesterday. today",
+   "yesterday, today"
+  ],
+  [
+   "we might he healed",
+   "we might be healed"
+  ],
+  [
+   "should be, preached",
+   "should be preached"
+  ],
+  [
+   "“for; though he knew",
+   "“for us, though he knew"
+  ],
+  [
+   "sincerely rely offered",
+   "sincerely offered"
+  ],
+  [
+   "bring up the rear I know",
+   "bring up the rear. I know"
+  ],
+  [
+   "God himself nor can",
+   "God himself, nor can"
+  ],
+  [
+   "sin bath reigned",
+   "sin hath reigned"
+  ],
+  [
+   "joy. without one",
+   "joy, without one"
+  ],
+  [
+   "(1 Tim. l:15)",
+   "(1 Tim. 1:15)"
+  ],
+  [
+   "faith to tile stretch",
+   "faith to the stretch"
+  ],
+  [
+   "peril of his own souls",
+   "peril of his own soul"
+  ],
+  [
+   "(Rev. 4:10.)",
+   "(Rev. 4:10)"
+  ],
+  [
+   "Lamb or God",
+   "Lamb of God"
+  ],
+  [
+   "and say. “For this",
+   "and say, “For this"
+  ],
+  [
+   "at the foot or the cross",
+   "at the foot of the cross"
+  ],
+  [
+   "thou mayest. if possible",
+   "thou mayest, if possible"
+  ],
+  [
+   "sweet smelling savor?” (Eph. 5:2)",
+   "sweet smelling savor.” (Eph. 5:2)"
+  ],
+  [
+   "the perfections the blessed God",
+   "the perfections of the blessed God"
+  ],
+  [
+   "you must, confide in him",
+   "you must confide in him"
+  ],
+  [
+   "amiable as be will appear",
+   "amiable as he will appear"
+  ],
+  [
+   "King of Glory!!",
+   "King of Glory!"
+  ],
+  [
+   "will he aggravated",
+   "will be aggravated"
+  ],
+  [
+   "as well as or a Lord",
+   "as well as of a Lord"
+  ],
+  [
+   "subdue any heart",
+   "subdue my heart"
+  ],
+  [
+   "subdue my pride that lordly",
+   "subdue my pride, that lordly"
+  ],
+  [
+   "(John 4:28)",
+   "(John 6:28)"
+  ],
+  [
+   "dead.” (Rom. 6:15)",
+   "dead.” (Rom. 6:13)"
+  ],
+  [
+   "give you rest.’ (Matt. 12:28)",
+   "give you rest.’ (Matt. 11:28)"
+  ],
+  [
+   "cast out.’ (John 6:35)",
+   "cast out.’ (John 6:37)"
+  ],
+  [
+   "at my petition!’ (Esth. 8:3)",
+   "at my petition!’ (Esth. 7:3)"
+  ],
+  [
+   "Strongly as the ease speaks",
+   "Strongly as the case speaks"
+  ],
+  [
+   "astonishment. gratitude, and joy",
+   "astonishment, gratitude, and joy"
+  ],
+  [
+   "to a wretched mortal I entreat",
+   "to a wretched mortal! I entreat"
+  ],
+  [
+   "forsook hint and fled",
+   "forsook him and fled"
+  ],
+  [
+   "while his Spirit is this breathing",
+   "while his Spirit is thus breathing"
+  ],
+  [
+   "then one or the other of which",
+   "the one or the other of which"
+  ],
+  [
+   "till your have brought",
+   "till you have brought"
+  ],
+  [
+   "in the, bonds of",
+   "in the bonds of"
+  ],
+  [
+   "I have discharged embassy",
+   "I have discharged my embassy"
+  ],
+  [
+   "more endearing and mores awful",
+   "more endearing and more awful"
+  ],
+  [
+   "variety of arguments this importunity",
+   "variety of arguments, this importunity"
+  ],
+  [
+   "that thou will do me the honor",
+   "that thou wilt do me the honor"
+  ],
+  [
+   "salvation in no other’ (Acts 4:12) Permit",
+   "salvation in no other!’ (Acts 4:12) Permit"
+  ],
+  [
+   "“'I wait for the Lord",
+   "“‘I wait for the Lord"
+  ],
+  [
+   "I may stilt keep",
+   "I may still keep"
+  ],
+  [
+   "hardened,” (Heb. 3:25)",
+   "hardened,” (Heb. 3:13)"
+  ],
+  [
+   "slain before him,” (Luke 19:20)",
+   "slain before him,” (Luke 19:27)"
+  ],
+  [
+   "the author addresses thou who doubt",
+   "the author addresses those who doubt"
+  ],
+  [
+   "directing to prayer methods",
+   "directing to proper methods"
+  ],
+  [
+   "purpose.—5 Those",
+   "purpose.—5. Those"
+  ],
+  [
+   "wore favorable than the rest",
+   "more favorable than the rest"
+  ],
+  [
+   "give yourself up to thee service",
+   "give yourself up to the service"
+  ],
+  [
+   "“Why you will not do it?” is it owing",
+   "“Why you will not do it?” Is it owing"
+  ],
+  [
+   "If you area person",
+   "If you are a person"
+  ],
+  [
+   "informing you in thee main evidences",
+   "informing you in the main evidences"
+  ],
+  [
+   "such it mast have been",
+   "such it must have been"
+  ],
+  [
+   "you do not a “imprison",
+   "you do not “imprison"
+  ],
+  [
+   "yet greater danger. by what",
+   "yet greater danger, by what"
+  ],
+  [
+   "shall prove. as it certainly will",
+   "shall prove, as it certainly will"
+  ],
+  [
+   "the vengeance. threatened",
+   "the vengeance threatened"
+  ],
+  [
+   "be thought a deist. and endeavors",
+   "be thought a deist, and endeavors"
+  ],
+  [
+   "that, hold as you are",
+   "that, bold as you are"
+  ],
+  [
+   "which, when: you hear it",
+   "which, when you hear it"
+  ],
+  [
+   "In spite of all your scorn: you may",
+   "In spite of all your scorn, you may"
+  ],
+  [
+   "say to you. “Depart, accursed. into",
+   "say to you, “Depart, accursed, into"
+  ],
+  [
+   "their ignorance. their profaneness. and their malice",
+   "their ignorance, their profaneness, and their malice"
+  ],
+  [
+   "after all I have pleaded a disposition",
+   "after all I have pleaded, a disposition"
+  ],
+  [
+   "thou acknowledgst",
+   "thou acknowledgest"
+  ],
+  [
+   "or whether be should go on",
+   "or whether he should go on"
+  ],
+  [
+   "or neglect hint;",
+   "or neglect him;"
+  ],
+  [
+   "to the practice or it?",
+   "to the practice of it?"
+  ],
+  [
+   "after all big pretensions",
+   "after all his pretensions"
+  ],
+  [
+   "highest token or my friendship",
+   "highest token of my friendship"
+  ],
+  [
+   "then be inquiring; in a wild",
+   "then be inquiring, in a wild"
+  ],
+  [
+   "an interview; with him;",
+   "an interview with him;"
+  ],
+  [
+   "when the lord doth this",
+   "when the Lord doth this"
+  ],
+  [
+   "all things are possible.” (Matt.",
+   "all things are possible.’ (Matt."
+  ],
+  [
+   "terrible afflictions. nor",
+   "terrible afflictions, nor"
+  ],
+  [
+   "unrighteousness.” (Rom. 11:8)",
+   "unrighteousness.” (Rom. 1:18)"
+  ],
+  [
+   "eternal life.” (John 6:63)",
+   "eternal life.” (John 6:68)"
+  ],
+  [
+   "possible.’ (Matt. 10:26)",
+   "possible.’ (Matt. 19:26)"
+  ],
+  [
+   "as what shall he passed and executed",
+   "as what shall be passed and executed"
+  ],
+  [
+   "so many invitations or Gospel grace",
+   "so many invitations of Gospel grace"
+  ],
+  [
+   "every day and hour to call into it",
+   "every day and hour to fall into it"
+  ],
+  [
+   "out of these depths you he enabled",
+   "out of these depths you be enabled"
+  ],
+  [
+   "it is as the great source or reason",
+   "it is as the great source of reason"
+  ],
+  [
+   "than you know of the hearts or others",
+   "than you know of the hearts of others"
+  ],
+  [
+   "the very greatest sinners or all that",
+   "the very greatest sinners of all that"
+  ],
+  [
+   "whether that limitation he expressly added",
+   "whether that limitation be expressly added"
+  ],
+  [
+   "humbled before God tinder a sense",
+   "humbled before God under a sense"
+  ],
+  [
+   "arise, and go into him",
+   "arise, and go unto him"
+  ],
+  [
+   "thou host power and grace",
+   "thou hast power and grace"
+  ],
+  [
+   "as thy word declares able to save",
+   "as thy word declares, able to save"
+  ],
+  [
+   "and I hope! may say",
+   "and I hope I may say"
+  ],
+  [
+   "go in peace.'”",
+   "go in peace.’”"
+  ],
+  [
+   "cast out.” (John 4:37)",
+   "cast out.” (John 6:37)"
+  ],
+  [
+   "may not he the case with you",
+   "may not be the case with you"
+  ],
+  [
+   "better able to judge of your ease",
+   "better able to judge of your case"
+  ],
+  [
+   "and out eternal state",
+   "and our eternal state"
+  ],
+  [
+   "So far it is well it is thus",
+   "So far it is well; it is thus"
+  ],
+  [
+   "Yon have been brought",
+   "You have been brought"
+  ],
+  [
+   "before the most high God? (Mic. 6:6)",
+   "before the most high God?” (Mic. 6:6)"
+  ],
+  [
+   "the great support or your soul",
+   "the great support of your soul"
+  ],
+  [
+   "to feel a desire after bitterness as the appetite",
+   "to feel a desire after him, as the appetite"
+  ],
+  [
+   "that be may use it",
+   "that he may use it"
+  ],
+  [
+   "while it dwells wells here",
+   "while it dwells here"
+  ],
+  [
+   "renew your content!",
+   "renew your consent?"
+  ],
+  [
+   "as One who is delivered",
+   "as one who is delivered"
+  ],
+  [
+   "it is a small mall matter",
+   "it is a small matter"
+  ],
+  [
+   "unreserved deification of yourself",
+   "unreserved dedication of yourself"
+  ],
+  [
+   "in an respects",
+   "in all respects"
+  ],
+  [
+   "must ho thrown down",
+   "must be thrown down"
+  ],
+  [
+   "thou searchest all hearts. and triest",
+   "thou searchest all hearts, and triest"
+  ],
+  [
+   "willingness to exert that power I teach",
+   "willingness to exert that power! Teach"
+  ],
+  [
+   "to he dead to sin",
+   "to be dead to sin"
+  ],
+  [
+   "alive unto God. through Jesus Christ",
+   "alive unto God, through Jesus Christ"
+  ],
+  [
+   "the efficacy or his Gospel",
+   "the efficacy of his Gospel"
+  ],
+  [
+   "be that knowledge edge ever so",
+   "be that knowledge ever so"
+  ],
+  [
+   "which it thus laid in ruins",
+   "which is thus laid in ruins"
+  ],
+  [
+   "(l Thess. 3:10)",
+   "(1 Thess. 3:10)"
+  ],
+  [
+   "intended to prepare it Amen.",
+   "intended to prepare it. Amen."
+  ],
+  [
+   "against him: (Deut. 19:19,20)",
+   "against him: (Deut. 29:19,20)"
+  ],
+  [
+   "(John, 14:21,28)",
+   "(John 14:21,23)"
+  ],
+  [
+   "that you maybe assisted",
+   "that you may be assisted"
+  ],
+  [
+   "what manner of spirit you are of” (Luke 9:55) And",
+   "what manner of spirit you are of.” (Luke 9:55) And"
+  ],
+  [
+   "so to judge yourself;",
+   "so to judge yourself,"
+  ],
+  [
+   "new apprehensions or things",
+   "new apprehensions of things"
+  ],
+  [
+   "holiness and righteousness his goodness",
+   "holiness and righteousness, his goodness"
+  ],
+  [
+   "which was always in Christ",
+   "which was also in Christ"
+  ],
+  [
+   "another and a noble? interest",
+   "another and a nobler interest"
+  ],
+  [
+   "his providences his precepts",
+   "his providences, his precepts"
+  ],
+  [
+   "I entreat you. “the temper",
+   "I entreat you, “the temper"
+  ],
+  [
+   "agreeably to the word or God",
+   "agreeably to the word of God"
+  ],
+  [
+   "we are none of his. (Rom.",
+   "we are none of his.” (Rom."
+  ],
+  [
+   "in the strength or Christ",
+   "in the strength of Christ"
+  ],
+  [
+   "opposing, with a rigorous resolution",
+   "opposing, with a vigorous resolution"
+  ],
+  [
+   "a sensual disposition against whatever",
+   "a sensual disposition, against whatever"
+  ],
+  [
+   "behave you yourself",
+   "behave yourself"
+  ],
+  [
+   "that good badge, in which",
+   "that good cause, in which"
+  ],
+  [
+   "in every very place",
+   "in every place"
+  ],
+  [
+   "believe to he his disciples",
+   "believe to be his disciples"
+  ],
+  [
+   "bowels of mercy.” (Col. 3:12) the mercies",
+   "bowels of mercy.” (Col. 3:12) The mercies"
+  ],
+  [
+   "render them effectual </p>",
+   "render them effectual. </p>"
+  ],
+  [
+   "You will not, therefore. judge",
+   "You will not, therefore, judge"
+  ],
+  [
+   "nor uncharitably. putting",
+   "nor uncharitably, putting"
+  ],
+  [
+   "conclude the representation. with",
+   "conclude the representation, with"
+  ],
+  [
+   "charity, meekness, aid prudence",
+   "charity, meekness, and prudence"
+  ],
+  [
+   "the prudence which God bath given",
+   "the prudence which God hath given"
+  ],
+  [
+   "walk by faith and not by sight (2 Cor. 5:7) and",
+   "walk by faith and not by sight, (2 Cor. 5:7) and"
+  ],
+  [
+   "very courageous. (Josh. 1:7) and",
+   "very courageous, (Josh. 1:7) and"
+  ],
+  [
+   "(John 17:2)",
+   "(John 17:24)"
+  ],
+  [
+   "(Rom. 8:19)",
+   "(Rom. 8:9)"
+  ],
+  [
+   "renewed in the spirit of my mind. (Eph. 4:24)",
+   "renewed in the spirit of my mind. (Eph. 4:23)"
+  ],
+  [
+   "(Ezek. 34:26)",
+   "(Ezek. 36:26)"
+  ],
+  [
+   "(2 Tim. 1:17)",
+   "(2 Tim. 1:7)"
+  ],
+  [
+   "(1 Cor. 14:13)",
+   "(1 Cor. 16:13)"
+  ],
+  [
+   "(2 Kings 17:19)",
+   "(2 Kings 22:19)"
+  ],
+  [
+   "(1 Cor. 14:14)",
+   "(Rom. 10:2)"
+  ],
+  [
+   "my dear render",
+   "my dear reader"
+  ],
+  [
+   "flow to call your attention",
+   "now to call your attention"
+  ],
+  [
+   "agrees with this.*.’ The whole",
+   "agrees with this. The whole"
+  ],
+  [
+   "from him ever, the knowledge",
+   "from him even the knowledge"
+  ],
+  [
+   "is also spoken of as the word of God",
+   "is also spoken of as the work of God"
+  ],
+  [
+   "Inconsequence of all these views",
+   "In consequence of all these views"
+  ],
+  [
+   "those who bad long trifled",
+   "those who had long trifled"
+  ],
+  [
+   "pour out my Spirit upon you” (Prov 1:23) You hear",
+   "pour out my Spirit upon you.” (Prov. 1:23) You hear"
+  ],
+  [
+   "recommending to your pursuit!” May you",
+   "recommending to your pursuit! May you"
+  ],
+  [
+   "may they he your daily language",
+   "may they be your daily language"
+  ],
+  [
+   "in its won strength",
+   "in its own strength"
+  ],
+  [
+   "libera1ly",
+   "liberally"
+  ],
+  [
+   "wantonness or perverseness (Jude, ver. 4) or",
+   "wantonness or perverseness, (Jude, ver. 4) or"
+  ],
+  [
+   "Implant, I beseech thee; every grace",
+   "Implant, I beseech thee, every grace"
+  ],
+  [
+   "(2 Cor 6:16)",
+   "(2 Cor. 6:16)"
+  ],
+  [
+   "faint and he weary",
+   "faint and be weary"
+  ],
+  [
+   "“You cannot serve the Lord.” (Josh. 24:12)",
+   "“You cannot serve the Lord.” (Josh. 24:19)"
+  ],
+  [
+   "strengtheneth us,” (Phil. 4:15)",
+   "strengtheneth us,” (Phil. 4:13)"
+  ],
+  [
+   "temptations and suggest ions of Satan",
+   "temptations and suggestions of Satan"
+  ],
+  [
+   "alarmed by these view; is represented",
+   "alarmed by these views, is represented"
+  ],
+  [
+   "you must meet and: encounter them",
+   "you must meet and encounter them"
+  ],
+  [
+   "the devil; and; according",
+   "the devil; and, according"
+  ],
+  [
+   "secret alienation or heart from God",
+   "secret alienation of heart from God"
+  ],
+  [
+   "while many any or its friends",
+   "while many of its friends"
+  ],
+  [
+   "derided and insulted. by those",
+   "derided and insulted by those"
+  ],
+  [
+   "much more proprietary than you imagine",
+   "much more propriety than you imagine"
+  ],
+  [
+   "these host of enemies",
+   "these hosts of enemies"
+  ],
+  [
+   "you will he like Mount Zion",
+   "you will be like Mount Zion"
+  ],
+  [
+   "(2 Pet 2:21)",
+   "(2 Pet. 2:21)"
+  ],
+  [
+   "them.’ (Psa. 17:7) this day",
+   "them.’ (Psa. 17:7) This day"
+  ],
+  [
+   "but I hope! can truly say",
+   "but I hope I can truly say"
+  ],
+  [
+   "converted unto thee’ (Psa. 51:8,13)",
+   "converted unto thee.’ (Psa. 51:8,13)"
+  ],
+  [
+   "religion in my soul, So weak",
+   "religion in my soul, so weak"
+  ],
+  [
+   "O glorious Redeemer; ‘the Captain",
+   "O glorious Redeemer, ‘the Captain"
+  ],
+  [
+   "strait gate,” (Luke 13:23)",
+   "strait gate,” (Luke 13:24)"
+  ],
+  [
+   "cruel mockings,” (Heb. 9:36)",
+   "cruel mockings,” (Heb. 11:36)"
+  ],
+  [
+   "extraordinary devotion, reposed.",
+   "extraordinary devotion, proposed."
+  ],
+  [
+   "devote ourselves to him us our most gracious",
+   "devote ourselves to him as our most gracious"
+  ],
+  [
+   "employed entirety for him",
+   "employed entirely for him"
+  ],
+  [
+   "Yon must give yourself up",
+   "You must give yourself up"
+  ],
+  [
+   "eternal an immutable",
+   "eternal and immutable"
+  ],
+  [
+   "if you please draw up",
+   "if you please, draw up"
+  ],
+  [
+   "more than ordinary; religious retirement",
+   "more than ordinary religious retirement"
+  ],
+  [
+   "the recollection or it embolden",
+   "the recollection of it embolden"
+  ],
+  [
+   "penetrate 'my heart",
+   "penetrate my heart"
+  ],
+  [
+   "Trembling may justly take bold upon me",
+   "Trembling may justly take hold upon me"
+  ],
+  [
+   "‘smiting, upon my breast,’",
+   "‘smiting upon my breast,’"
+  ],
+  [
+   "thou hast graciously healed me to return",
+   "thou hast graciously called me to return"
+  ],
+  [
+   "desires nothing in the whole world: so much",
+   "desires nothing in the whole world so much"
+  ],
+  [
+   "'shall serve the Lord’ (Josh. 24:15) In this course",
+   "‘shall serve the Lord.’ (Josh. 24:15) In this course"
+  ],
+  [
+   "thy purifying. thy cheering",
+   "thy purifying, thy cheering"
+  ],
+  [
+   "lift up that 'light of thy countenance",
+   "lift up that ‘light of thy countenance"
+  ],
+  [
+   "when the last off thy promises",
+   "when the last of thy promises"
+  ],
+  [
+   "to live and to die, as. with mine hand",
+   "to live and to die, as with mine hand"
+  ],
+  [
+   "the part he bears “ in this illustrious work",
+   "the part he bears in this illustrious work"
+  ],
+  [
+   "that he may be thine </p>",
+   "that he may be thine. </p>"
+  ],
+  [
+   "upon me, (Job 20:6)",
+   "upon me, (Job 21:6)"
+  ],
+  [
+   "fruit unto death.’ (Rom. 8:5)",
+   "fruit unto death.’ (Rom. 7:5)"
+  ],
+  [
+   "book of thy remembrance,’ (Matt. 3:16)",
+   "book of thy remembrance,’ (Mal. 3:16)"
+  ],
+  [
+   "everlasting kingdom, (2 Pet. 1:12)",
+   "everlasting kingdom, (2 Pet. 1:11)"
+  ],
+  [
+   "Ordinance of Baptism, and; as above recommended",
+   "Ordinance of Baptism, and, as above recommended"
+  ],
+  [
+   "farther instruction and edification; give me leave",
+   "farther instruction and edification, give me leave"
+  ],
+  [
+   "eat the same bread; and drink",
+   "eat the same bread, and drink"
+  ],
+  [
+   "eleventh chapters or his first epistle",
+   "eleventh chapters of his first epistle"
+  ],
+  [
+   "“even until he come,” (1 Cor. 11:26) And",
+   "“even until he come.” (1 Cor. 11:26) And"
+  ],
+  [
+   "to press upon you: the observation or this precept",
+   "to press upon you the observation of this precept"
+  ],
+  [
+   "(1 Cor 6:19,20)",
+   "(1 Cor. 6:19,20)"
+  ],
+  [
+   "no room to think or a retreat",
+   "no room to think of a retreat"
+  ],
+  [
+   "than this which I flat recommending",
+   "than this which I am recommending"
+  ],
+  [
+   "slumber on the brink or destruction",
+   "slumber on the brink of destruction"
+  ],
+  [
+   "who earnestly desires ins to approach",
+   "who earnestly desires to approach"
+  ],
+  [
+   "that than wouldst graciously he pleased",
+   "that thou wouldst graciously be pleased"
+  ],
+  [
+   "the way which I should take ‘Examine me",
+   "the way which I should take. ‘Examine me"
+  ],
+  [
+   "thy providence. and thy Spirit",
+   "thy providence, and thy Spirit"
+  ],
+  [
+   "plain before me!” (Pro. 15:19)",
+   "plain before me!’ (Prov. 15:19)"
+  ],
+  [
+   "Scatter my remaining doubts. if thou seest",
+   "Scatter my remaining doubts, if thou seest"
+  ],
+  [
+   "give all diligence. If there be",
+   "give all diligence, if there be"
+  ],
+  [
+   "commemorate his death. Amen' </p>",
+   "commemorate his death. Amen.” </p>"
+  ],
+  [
+   "his concern flow is to inquire",
+   "his concern now is to inquire"
+  ],
+  [
+   "after he received it Yet I hope",
+   "after he received it. Yet I hope"
+  ],
+  [
+   "may be most happily maintained and secured “—I set",
+   "may be most happily maintained and secured?”—I set"
+  ],
+  [
+   "the beginning; the progress; and the close",
+   "the beginning, the progress, and the close"
+  ],
+  [
+   "a superstitions strictness",
+   "a superstitious strictness"
+  ],
+  [
+   "may furnish its with matter",
+   "may furnish us with matter"
+  ],
+  [
+   "The constituent pans of the service",
+   "The constituent parts of the service"
+  ],
+  [
+   "I suppose most may have, it should he this",
+   "I suppose most may have, it should be this"
+  ],
+  [
+   "which have led our beans to God",
+   "which have led our hearts to God"
+  ],
+  [
+   "improve unforeseen opportunities to resist",
+   "improve unforeseen opportunities, to resist"
+  ],
+  [
+   "the need we have or the divine blessing",
+   "the need we have of the divine blessing"
+  ],
+  [
+   "the facilities of human nature",
+   "the faculties of human nature"
+  ],
+  [
+   "who, calling lip reason",
+   "who, calling up reason"
+  ],
+  [
+   "become vain in our imaginations,” (Rom. 1:21,22) Let us",
+   "become vain in our imaginations.” (Rom. 1:21,22) Let us"
+  ],
+  [
+   "to repent the same scripture",
+   "to repeat the same scripture"
+  ],
+  [
+   "the mercy of al1 those",
+   "the mercy of all those"
+  ],
+  [
+   "it should be our desire. that it may be",
+   "it should be our desire that it may be"
+  ],
+  [
+   "a religious closing or the day",
+   "a religious closing of the day"
+  ],
+  [
+   "renew the dedication of myself to God. with becoming",
+   "renew the dedication of myself to God, with becoming"
+  ],
+  [
+   "<p>22. You will easily see",
+   "<p>23. You will easily see"
+  ],
+  [
+   "but as whit our wise Creator",
+   "but as what our wise Creator"
+  ],
+  [
+   "(now, I doubt not with, God)",
+   "(now, I doubt not, with God)"
+  ],
+  [
+   "established me in the. persuasion",
+   "established me in the persuasion"
+  ],
+  [
+   "whenever you compose. yourself to sleep",
+   "whenever you compose yourself to sleep"
+  ],
+  [
+   "if I am speedily removed </p>",
+   "if I am speedily removed. </p>"
+  ],
+  [
+   "repented of thy numerous offences? if thou",
+   "repented of thy numerous offences, if thou"
+  ],
+  [
+   "thy latter end, (Deut. 22:29)",
+   "thy latter end. (Deut. 32:29)"
+  ],
+  [
+   "blond of Christ",
+   "blood of Christ"
+  ],
+  [
+   "expressions of’ “walking",
+   "expressions of “walking"
+  ],
+  [
+   "can not",
+   "cannot"
+  ],
+  [
+   "which only suit to delight",
+   "which only serve to delight"
+  ],
+  [
+   "fickle and inconstant and",
+   "fickle and inconstant, and"
+  ],
+  [
+   "anti bring it",
+   "and bring it"
+  ],
+  [
+   "I wave it",
+   "I waive it"
+  ],
+  [
+   "Wou1d",
+   "Would"
+  ],
+  [
+   "approaches. would",
+   "approaches, would"
+  ],
+  [
+   "in some degree. though",
+   "in some degree, though"
+  ],
+  [
+   "in the eye or the blessed Jesus",
+   "in the eye of the blessed Jesus"
+  ],
+  [
+   "adding with strenuous",
+   "acting with strenuous"
+  ],
+  [
+   "may I every morning by renewing",
+   "may I every morning be renewing"
+  ],
+  [
+   "heart may he raised",
+   "heart may be raised"
+  ],
+  [
+   "fed the animating power",
+   "feel the animating power"
+  ],
+  [
+   "to an en earnest desire",
+   "to an earnest desire"
+  ],
+  [
+   "add ‘let the lifting",
+   "and ‘let the lifting"
+  ],
+  [
+   "Amen “ </p>",
+   "Amen.” </p>"
+  ],
+  [
+   "(Psa. 119:111)",
+   "(Psa. 119:11)"
+  ],
+  [
+   "(Isa. 37:10)",
+   "(Isa. 38:10)"
+  ],
+  [
+   "attempts or exemplary piety",
+   "attempts of exemplary piety"
+  ],
+  [
+   "runs them in into great",
+   "runs them into great"
+  ],
+  [
+   "which you proposed behave done",
+   "which you proposed to have done"
+  ],
+  [
+   "striped of the capacity",
+   "stripped of the capacity"
+  ],
+  [
+   "than to occasion it </p>",
+   "than to occasion it. </p>"
+  ],
+  [
+   "by little and litt1e",
+   "by little and little"
+  ],
+  [
+   "encounter and, surmount",
+   "encounter, and surmount"
+  ],
+  [
+   "on this bend",
+   "on this head"
+  ],
+  [
+   "view of eternity. is not",
+   "view of eternity, is not"
+  ],
+  [
+   "as much us they can",
+   "as much as they can"
+  ],
+  [
+   "in all probability. before",
+   "in all probability, before"
+  ],
+  [
+   "(Col. 3:1)",
+   "(Col. 3:16)"
+  ],
+  [
+   "The ease of declension and langour",
+   "The case of declension and languor"
+  ],
+  [
+   "for want or this",
+   "for want of this"
+  ],
+  [
+   "secret prayer itself wilt grow",
+   "secret prayer itself will grow"
+  ],
+  [
+   "the regular appointments or life",
+   "the regular appointments of life"
+  ],
+  [
+   "which wilt claim our consideration",
+   "which will claim our consideration"
+  ],
+  [
+   "I mean, in the closet, Take some time",
+   "I mean, in the closet. Take some time"
+  ],
+  [
+   "his Spirit and grace..",
+   "his Spirit and grace."
+  ],
+  [
+   "with all simplicity; to every lesson",
+   "with all simplicity, to every lesson"
+  ],
+  [
+   "in these circumstances, above all,",
+   "in these circumstances. Above all,"
+  ],
+  [
+   "till yon have made",
+   "till you have made"
+  ],
+  [
+   "filial lover as I once could",
+   "filial love, as I once could"
+  ],
+  [
+   "a bur den to me",
+   "a burden to me"
+  ],
+  [
+   "daily life, And even",
+   "daily life. And even"
+  ],
+  [
+   "rather worthy to be case out",
+   "rather worthy to be cast out"
+  ],
+  [
+   "and yet, after all. he fell",
+   "and yet, after all, he fell"
+  ],
+  [
+   "feel more and agony and distress",
+   "feel more agony and distress"
+  ],
+  [
+   "abused mercy and goodness which arise, not only",
+   "abused mercy and goodness; which arise, not only"
+  ],
+  [
+   "if he should “ deal thus",
+   "if he should “deal thus"
+  ],
+  [
+   "tender impressions which lie is making",
+   "tender impressions which he is making"
+  ],
+  [
+   "how he wilt be reconciled",
+   "how he will be reconciled"
+  ],
+  [
+   "your Redeemers sufferings",
+   "your Redeemer's sufferings"
+  ],
+  [
+   "enter into covenant anew, tinder a deeper sense",
+   "enter into covenant anew, under a deeper sense"
+  ],
+  [
+   "not by palliating a fault not by so making vain excuses",
+   "not by palliating a fault, not by making vain excuses"
+  ],
+  [
+   "a little grievance to a sour thoroughly humbled",
+   "a little grievance to a soul thoroughly humbled"
+  ],
+  [
+   "he inwardly knows that lie deserves",
+   "he inwardly knows that he deserves"
+  ],
+  [
+   "appears in its just light before him, therefore, prostrate",
+   "appears in its just light. Before him, therefore, prostrate"
+  ],
+  [
+   "his dying Son; And when",
+   "his dying Son; and when"
+  ],
+  [
+   "1 am full of confusion",
+   "I am full of confusion"
+  ],
+  [
+   "and fed a secret regret",
+   "and feel a secret regret"
+  ],
+  [
+   "but; ‘O Lord",
+   "but, ‘O Lord"
+  ],
+  [
+   "bring suck dishonor",
+   "bring such dishonor"
+  ],
+  [
+   "‘thy mercy,’ O Lord! is above the heavens.’",
+   "‘thy mercy,’ O Lord! ‘is above the heavens.’"
+  ],
+  [
+   "for! presume not",
+   "for I presume not"
+  ],
+  [
+   "depart from God no more where I shall",
+   "depart from God no more, where I shall"
+  ],
+  [
+   "(Deut. 4:21)",
+   "(Deut. 4:31)"
+  ],
+  [
+   "(Isa. 50:12)",
+   "(Isa. 1:18)"
+  ],
+  [
+   "—3 chiefly as to",
+   "—3. Chiefly as to"
+  ],
+  [
+   "those whom be loves",
+   "those whom he loves"
+  ],
+  [
+   "his favor find acceptance",
+   "his favor and acceptance"
+  ],
+  [
+   "his face from our sins?”",
+   "his face from our sins,”"
+  ],
+  [
+   "seem to he sunshine",
+   "seem to be sunshine"
+  ],
+  [
+   "you may he ready to imagine",
+   "you may be ready to imagine"
+  ],
+  [
+   "may he reflected upon",
+   "may be reflected upon"
+  ],
+  [
+   "more sensible, white you consider that you bad once",
+   "more sensible, while you consider that you had once"
+  ],
+  [
+   "ordinances maybe attended",
+   "ordinances may be attended"
+  ],
+  [
+   "imbittter the temper",
+   "imbitter the temper"
+  ],
+  [
+   "though it may seem severe, regard it not",
+   "though it may seem severe. Regard it not"
+  ],
+  [
+   "in the strength of a God",
+   "in the strength of God"
+  ],
+  [
+   "he shall bear thee",
+   "he shall hear thee"
+  ],
+  [
+   "one whom be will gather",
+   "one whom he will gather"
+  ],
+  [
+   "“'O that I knew",
+   "“‘O that I knew"
+  ],
+  [
+   "years to tome",
+   "years to come"
+  ],
+  [
+   "exceed them aim through",
+   "exceed them all through"
+  ],
+  [
+   "(Lam. 31:32)",
+   "(Lam. 3:31,32)"
+  ],
+  [
+   "(Psa 189:23,24)",
+   "(Psa. 139:23,24)"
+  ],
+  [
+   "(Isa. 1:10)",
+   "(Isa. 50:10)"
+  ],
+  [
+   "(Isa. 42:15)",
+   "(Isa. 42:16)"
+  ],
+  [
+   "reflect frequently, and deeply",
+   "reflect frequently and deeply"
+  ],
+  [
+   "character and conduct look upon it",
+   "character and conduct, look upon it"
+  ],
+  [
+   "skillful band",
+   "skillful hand"
+  ],
+  [
+   "if not in the very same terms be often",
+   "if not in the very same terms, be often"
+  ],
+  [
+   "createst darkness’ who",
+   "createst darkness,’ who"
+  ],
+  [
+   "thy right band them",
+   "thy right hand them"
+  ],
+  [
+   "wherefore thou, contendest",
+   "wherefore thou contendest"
+  ],
+  [
+   "which is to painful to me while I am passing through it?",
+   "which is so painful to me while I am passing through it!"
+  ],
+  [
+   "melted, thought with the intensest heat or the furnace",
+   "melted, though with the intensest heat of the furnace"
+  ],
+  [
+   "(Num. 11:25)",
+   "(Num. 11:23)"
+  ],
+  [
+   "contendest with me,’ (Job 19:2)",
+   "contendest with me,’ (Job 10:2)"
+  ],
+  [
+   "(Heb. 2:3)",
+   "(Hab. 2:3)"
+  ],
+  [
+   "toward Christ end the Holy Spirit",
+   "toward Christ and the Holy Spirit"
+  ],
+  [
+   "cannot be rational and it is",
+   "cannot be rational, and it is"
+  ],
+  [
+   "contradiction directly opposite",
+   "contradiction, directly opposite"
+  ],
+  [
+   "his rage before God!, in a fond conceit",
+   "his rage before God, in a fond conceit"
+  ],
+  [
+   "he is the pattern of those favorite doctrines",
+   "he is the patron of those favorite doctrines"
+  ],
+  [
+   "practical writers, arid, above all",
+   "practical writers, and, above all"
+  ],
+  [
+   "others perhaps may he ready",
+   "others perhaps may be ready"
+  ],
+  [
+   "but act for it act in such a manner",
+   "but act for it, act in such a manner"
+  ],
+  [
+   "your bonds so loosened to it; that",
+   "your bonds so loosened to it, that"
+  ],
+  [
+   "so for as you discover them",
+   "so far as you discover them"
+  ],
+  [
+   "(after thy great example of thine apostle)",
+   "(after the great example of thine apostle)"
+  ],
+  [
+   "both now and for ever’ (2 Pet. 3:18) Amen”",
+   "both now and for ever.’ (2 Pet. 3:18) Amen.”"
+  ],
+  [
+   "(1 Pet. 1:2,3)",
+   "(1 Pet. 1:23)"
+  ],
+  [
+   "our heavenly Fattier",
+   "our heavenly Father"
+  ],
+  [
+   "who are to spend end an eternity",
+   "who are to spend an eternity"
+  ],
+  [
+   "how ninny kind friends",
+   "how many kind friends"
+  ],
+  [
+   "more sensibly dear than your own God has given",
+   "more sensibly dear than your own, God has given"
+  ],
+  [
+   "think with yet deeper reflection. what would",
+   "think with yet deeper reflection, what would"
+  ],
+  [
+   "What can a say but this",
+   "What can I say but this"
+  ],
+  [
+   "‘My heart rejoiceth in thy salvation’ (Psa. 13:5) and",
+   "‘My heart rejoiceth in thy salvation;’ (Psa. 13:5) and"
+  ],
+  [
+   "I bless thee for that case and freedom",
+   "I bless thee for that ease and freedom"
+  ],
+  [
+   "the eternal enjoyment of thee! Amen' </p>",
+   "the eternal enjoyment of thee! Amen.” </p>"
+  ],
+  [
+   "Leaving it to thee to ‘choose my inheritance’ and",
+   "Leaving it to thee to ‘choose my inheritance,’ and"
+  ],
+  [
+   "(Isa. 1:1)",
+   "(Isa. 51:1)"
+  ],
+  [
+   "the frequent exercises or your soul",
+   "the frequent exercises of your soul"
+  ],
+  [
+   "and wilt produce, as its genuine fruit",
+   "and will produce, as its genuine fruit"
+  ],
+  [
+   "O what shall render to him",
+   "O what shall I render to him"
+  ],
+  [
+   "the means of heading both yourself",
+   "the means of leading both yourself"
+  ],
+  [
+   "recommend its practicer to deter men",
+   "recommend its practice; to deter men"
+  ],
+  [
+   "you shalt be “his minister for good.”",
+   "you shall be “his minister for good.”"
+  ],
+  [
+   "inculcating oil the powerful",
+   "inculcating on the powerful"
+  ],
+  [
+   "passing by be may bless them",
+   "passing by he may bless them"
+  ],
+  [
+   "suffer yourself to he interrupted",
+   "suffer yourself to be interrupted"
+  ],
+  [
+   "the little attacks or envy",
+   "the little attacks of envy"
+  ],
+  [
+   "inaccessible to that} greater",
+   "inaccessible to that) greater"
+  ],
+  [
+   "requires that yon should leave",
+   "requires that you should leave"
+  ],
+  [
+   "your proportion for the next always",
+   "your proportion for the next, always"
+  ],
+  [
+   "God Only knows",
+   "God only knows"
+  ],
+  [
+   "Thank how many honest",
+   "Think how many honest"
+  ],
+  [
+   "Gal's house",
+   "God's house"
+  ],
+  [
+   "Gospel which bath so long",
+   "Gospel which hath so long"
+  ],
+  [
+   "<p>18. Complain not",
+   "<p>13. Complain not"
+  ],
+  [
+   "what than mightest reasonably",
+   "what thou mightest reasonably"
+  ],
+  [
+   "—The mediation of a Christian",
+   "—The meditation of a Christian"
+  ],
+  [
+   "very quickly will become by death",
+   "very quickly will he come by death"
+  ],
+  [
+   "unmeasurable ages or a past and future",
+   "unmeasurable ages of a past and future"
+  ],
+  [
+   "part with along known abode",
+   "part with a long known abode"
+  ],
+  [
+   "the awful pomp or an expiring",
+   "the awful pomp of an expiring"
+  ],
+  [
+   "you wilt rather spring forward",
+   "you will rather spring forward"
+  ],
+  [
+   "The serpent shalt be seen",
+   "The serpent shall be seen"
+  ],
+  [
+   "you shall be acknowledged, by God",
+   "you shall be acknowledged by God"
+  ],
+  [
+   "put away all the wicked of the earth like dross, (Psa.",
+   "put away all the wicked of the earth like dross,” (Psa."
+  ],
+  [
+   "its sorrows, anti its snares",
+   "its sorrows, and its snares"
+  ],
+  [
+   "rivers of everlasting pleasure. (Psa. 16:11)",
+   "rivers of everlasting pleasure.’ (Psa. 16:11)"
+  ],
+  [
+   "thy final appearance, There shall I",
+   "thy final appearance. There shall I"
+  ],
+  [
+   "In the meantime. O my divine Master",
+   "In the meantime, O my divine Master"
+  ],
+  [
+   "glorious ambition whereas",
+   "glorious ambition; whereas"
+  ],
+  [
+   "jewels.” (Matt. 3:17)",
+   "jewels.” (Mal. 3:17)"
+  ],
+  [
+   "friends.—9. especially",
+   "friends.—9. Especially"
+  ],
+  [
+   "religion.—8 To give",
+   "religion.—8. To give"
+  ],
+  [
+   "the business or my own",
+   "the business of my own"
+  ],
+  [
+   "the way or life and peace",
+   "the way of life and peace"
+  ],
+  [
+   "enter into some sermons review",
+   "enter into some serious review"
+  ],
+  [
+   "most equitable. and which",
+   "most equitable, and which"
+  ],
+  [
+   "hours, he superseded by",
+   "hours, be superseded by"
+  ],
+  [
+   "the slaughter.'”",
+   "the slaughter.’”"
+  ],
+  [
+   "(Rom. 5: 3-5)",
+   "(Rom. 5:3-5)"
+  ],
+  [
+   "they must he down on a dying bed",
+   "they must lie down on a dying bed"
+  ],
+  [
+   "an act of bumble faith",
+   "an act of humble faith"
+  ],
+  [
+   "Thou wilt show we the path",
+   "Thou wilt show me the path"
+  ],
+  [
+   "pleasures for evermore,” (Psa. 16:11)",
+   "pleasures for evermore.” (Psa. 16:11)"
+  ],
+  [
+   "children in alt their adversities",
+   "children in all their adversities"
+  ],
+  [
+   "thy angels and taints in glory",
+   "thy angels and saints in glory"
+  ],
+  [
+   "hast redeemed it O Lord God",
+   "hast redeemed it, O Lord God"
+  ],
+  [
+   "make me happy’ (Psa. 119:94)",
+   "make me happy.’ (Psa. 119:94)"
+  ],
+  [
+   "I love it to the last I humbly",
+   "I love it to the last. I humbly"
+  ],
+  [
+   "‘the wilderness he turned",
+   "‘the wilderness be turned"
+  ],
+  [
+   "faltering tongue. to the world",
+   "faltering tongue, to the world"
+  ],
+  [
+   "Nor, shall I have reason",
+   "Nor shall I have reason"
+  ],
+  [
+   "(Rom. 6:28)",
+   "(Rom. 6:23)"
+  ],
+  [
+   "(1 Cor. 1:20)",
+   "(1 Cor. 1:30)"
+  ],
+  [
+   "(2 Cor. 7:9)",
+   "(2 Cor. 12:9)"
+  ],
+  [
+   "double danger or failing",
+   "double danger of failing"
+  ]
+ ]
+}

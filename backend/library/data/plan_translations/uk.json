@@ -41,7 +41,7 @@
     "description": "Не більше зусиль, а Особа: таємниця глибшого життя — це Сам Христос, що живе всередині. Ендрю Мюррей починає з дива Самого Ісуса, потім розкриває життя Учителя, що живе в нас, а Гадсон Тейлор завершує спочинком у єднанні та спілкуванні з Улюбленим.",
     "note": [
       "Job #804. Echoes the shipped uk book titles «Сам Ісус» (jesus-himself-2.uk) and «Учитель, що живе в нас» (the-masters-indwelling.uk) so the card and the books agree. «Христос у вас» is Col 1:27 as the uk Bible words it. Names follow the uk corpus: Ендрю Мюррей (32×), Гадсон Тейлор (15×).",
-      "union-and-communion has no uk edition yet, so seed_plans will not create this row until it ships; «єднання та спілкування з Улюбленим» is this entry's own rendering of that book's motif, not a quotation. Whoever translates union-and-communion → uk should harmonise its title with this card, or adjust this entry in the same PR. AI-drafted; awaiting native review."
+      "union-and-communion has no uk edition yet, so seed_plans will not create this row until it ships; «єднання та спілкування з Улюбленим» is this entry's own rendering of that book's motif, not a quotation. Whoever translates union-and-communion → uk should harmonise its title with this card, or adjust this entry in the same PR. AI-drafted."
     ]
   },
   "everything-for-christ": {
@@ -49,7 +49,7 @@
     "description": "Чого коштує віддання себе всім серцем — і що воно приносить? Проникливий місіонерський щоденник Девіда Брейнерда, а за ним — історії чоловіків і жінок, які віддали все заради Євангелія: заклик до посвяти, розказаний через життя тих, хто на нього відгукнувся.",
     "note": [
       "Job #1675. Брейнерд follows the shipped uk corpus (24×). «які віддали все» echoes the uk title of the second source book, «Чоловіки й жінки, які віддали все» (men-and-women-who-gave-everything-2.uk).",
-      "«віддання себе» is the glossary rendering of surrender. AI-drafted, awaiting native review.",
+      "«віддання себе» is the glossary rendering of surrender. AI-drafted.",
       "The row appears only once both source books exist in uk — life-and-diary-of-david-brainerd has no uk edition yet."
     ]
   },
@@ -58,7 +58,7 @@
     "description": "Чотири тижні з Р. А. Торрі про життя, сповнене Духом: спершу — хрещення Святим Духом і сила, яку воно дає для служіння, а потім — глибше дослідження Особи і діла Духа, що перебуває в кожному віруючому.",
     "note": [
       "Job #1676. Торрі follows the shipped uk corpus (24×, «Р. А. Торрі» 4×). «хрещення Святим Духом» quotes the uk title of the first source book, «Хрещення Святим Духом» (baptism-with-the-holy-spirit.uk); «Особи і діла» echoes «Особа і діло Святого Духа», the uk name that book gives the second. «сила згори» and «сповнений Духом» are the corpus's own phrasing.",
-      "AI-drafted, awaiting native review.",
+      "AI-drafted.",
       "The row appears only once both source books exist in uk — the-person-and-work-of-the-holy-spirit has no uk edition yet."
     ]
   },
@@ -68,7 +68,7 @@
     "note": [
       "Job #1677. «Бог усякої втіхи» is 2 Cor 1:3 as Kulish words it («Бог всякої утїхи»), in modern spelling — the verse that titles Smith's book. the-god-of-all-comfort has no uk edition yet: whoever translates it should title it to match this card, or adjust this entry in the same PR.",
       "«Того, Хто тримає наше завтра» echoes the shipped uk title of the second source book, «Він тримає моє завтра» (he-holds-my-tomorrows.uk). Names follow the uk corpus: Ганна Віталл Сміт (her uk bio), Гарет Еванс (15× against Ґарет Еванс 2×).",
-      "AI-drafted, awaiting native review. The row appears only once both source books exist in uk — the-god-of-all-comfort has none yet."
+      "AI-drafted. The row appears only once both source books exist in uk — the-god-of-all-comfort has none yet."
     ]
   },
   "grace-for-every-sinner": {
@@ -77,14 +77,14 @@
     "note": [
       "Job #1678. Spurgeon's book is «Усе з благодаті» and Baxter's «Заклик до ненавернених», as the uk bios already name them (charles-h-spurgeon.html/.faq.json, richard-baxter.faq.json); «до ненавернених» here echoes that title. Names follow the uk corpus: Бакстер (57×), Д. Л. Муді (17× against Моуді 5×), Чарлз Сперджен (his uk bio).",
       "None of the three source books has a uk edition yet, so seed_plans will not create this row today. The prose ships ahead so the book that completes the set cannot publish an English-titled plan (#819). Whoever translates the-way-to-god into uk should title it «Шлях до Бога» to match this card, or adjust this entry in the same PR.",
-      "AI-drafted, awaiting native review."
+      "AI-drafted."
     ]
   },
   "days-of-heaven-upon-earth-year": {
     "title": "Рік із книгою «Дні неба на землі»",
     "description": "Щоденні роздуми А. Б. Сімпсона на весь рік: вірш і короткий роздум про повноту Христа на кожен день. Почніть будь-якого дня: перший день — це читання на 1 січня, а кожен наступний день бере наступне. Одна-дві хвилини на день.",
     "note": [
-      "Job #7469 (book:days-of-heaven-upon-earth -> uk), shipped in the same PR as the uk edition, which is this plan's only source book. The title quotes that edition's own title «Дні неба на землі» (days-of-heaven-upon-earth.uk.json) and follows the shape of the sibling daily plans here (thoughts-for-the-quiet-hour-year, cheque-book-year). AI-drafted, awaiting native review."
+      "Job #7469 (book:days-of-heaven-upon-earth -> uk), shipped in the same PR as the uk edition, which is this plan's only source book. The title quotes that edition's own title «Дні неба на землі» (days-of-heaven-upon-earth.uk.json) and follows the shape of the sibling daily plans here (thoughts-for-the-quiet-hour-year, cheque-book-year). AI-drafted."
     ]
   },
   "thoughts-for-the-quiet-hour-year": {
@@ -100,14 +100,14 @@
     "description": "Початок дороги з Ісусом для читачів-підлітків. Чарлз Сперджен зустрічає вас біля Тісної Брами з найпростішою допомогою для кожного, хто шукає дороги до Христа; а правдиві історії чоловіків і жінок, які віддали Йому все, показують, яким стає таке життя, — дві невеликі книжки приблизно на три тижні.",
     "note": [
       "Job #7033 (the book job for around-the-wicket-gate → uk, which completes this plan's source set and so creates the (first-steps-for-teens, uk) row on deploy). Source books: around-the-wicket-gate (uk edition shipped in THIS PR, «Біля Тісної Брами») and men-and-women-who-gave-everything-2 (already in uk, «Чоловіки й жінки, які віддали все»). The description echoes both titles: «біля Тісної Брами» (the wicket gate as the uk Pilgrim's Progress names it, «Тісна Брама») and «чоловіків і жінок, які віддали Йому все».",
-      "Reader address «вас» follows the uk Spurgeon editions. AI-drafted, awaiting native review."
+      "Reader address «вас» follows the uk Spurgeon editions. AI-drafted."
     ]
   },
   "new-to-the-faith": {
     "title": "Новим у вірі",
     "description": "П'ять із половиною тижнів для кожного, хто лише починає життя з Христом. Чарлз Сперджен зустрічає вас біля Тісної Брами з найпростішою допомогою, щоб довіритися Ісусові; а тоді Р. А. Торрі, який писав для новонавернених, показує, як добре почати, — певність спасіння, Святий Дух, церква, Біблія, молитва і свідчення. Короткі статті дорогою відповідають на питання, які ставить кожен новий християнин: що таке Євангеліє, чому помер Ісус, що означають хрещення і Вечеря Господня і як далі зростати.",
     "note": [
-      "Job #8489 (how-to-succeed-in-the-christian-life → uk, «Як досягти успіху в християнському житті»), which backs this plan. AI-drafted, awaiting native review. «біля Тісної Брами» echoes the shipped uk title of around-the-wicket-gate («Біля Тісної Брами») as the first-steps-for-teens card does; «Що таке Євангеліє» echoes the shipped uk article title; reader address «вас» follows the uk Spurgeon editions.",
+      "Job #8489 (how-to-succeed-in-the-christian-life → uk, «Як досягти успіху в християнському житті»), which backs this plan. AI-drafted. «біля Тісної Брами» echoes the shipped uk title of around-the-wicket-gate («Біля Тісної Брами») as the first-steps-for-teens card does; «Що таке Євангеліє» echoes the shipped uk article title; reader address «вас» follows the uk Spurgeon editions.",
       "seed_plans creates the (new-to-the-faith, uk) row only once every source is published in uk."
     ]
   },
@@ -115,7 +115,7 @@
     "title": "Відважні для Бога: 24 правдиві історії",
     "description": "Три з половиною тижні правдивих історій для юних читачів, по одній щодня: усі чотири книжки «Відважні для Бога» — двадцять четверо звичайних людей з усіх куточків світу, які довіряли Богові й стали відважними.",
     "note": [
-      "AI-drafted (2026-11-28); awaiting native review. Queue batch of 2026-11-28: brave-for-god-3.uk and brave-for-god-4.uk (jobs #8448, #8450) complete the four-book set in Ukrainian, so seed_plans creates the uk row and this prose ships in the same PR.",
+      "AI-drafted (2026-11-28). Queue batch of 2026-11-28: brave-for-god-3.uk and brave-for-god-4.uk (jobs #8448, #8450) complete the four-book set in Ukrainian, so seed_plans creates the uk row and this prose ships in the same PR.",
       "The series name is quoted verbatim from the uk book titles and series row «Відважні для Бога» (Книжка друга/третя/четверта)."
     ]
   },
@@ -166,21 +166,26 @@
     "title": "Жінки віри",
     "description": "Довша подорож із трьома видатними жінками. Ганна Віталл Сміт відкриває таємницю щасливого християнського життя, а автобіографії Аманди Беррі Сміт і Джулії А. Дж. Фут — двох чорношкірих жінок, які проповідували Євангеліє в світі дев’ятнадцятого століття, — показують, як цю таємницю прожили дорогою ціною.",
     "note": [
-      "AI-drafted (2026-11-28), awaiting native review. Added with the book:the-christians-secret-of-a-happy-life-4 -> uk job (#8531). Prose-ahead: amanda-smith-autobiography and a-brand-plucked-from-the-fire have no uk edition yet, so the plan appears in uk once both ship."
+      "AI-drafted (2026-11-28). Added with the book:the-christians-secret-of-a-happy-life-4 -> uk job (#8531). Prose-ahead: amanda-smith-autobiography and a-brand-plucked-from-the-fire have no uk edition yet, so the plan appears in uk once both ship."
     ]
   },
   "voices-of-the-early-church": {
     "title": "Голоси ранньої Церкви",
     "description": "Перші християнські століття їхніми власними словами. Климент Римський пише від церкви в Римі, коли ще жило покоління самих апостолів, Ігнатій Антіохійський надсилає свої послання дорогою на мученицьку смерть, а Афанасій Олександрійський викладає серце віри — чому Сам Бог став людиною — у творі «Про втілення Слова». Короткі щоденні читання протягом приблизно чотирьох місяців.",
     "note": [
-      "AI-drafted (2026-11-28), awaiting native review. Added with the book:on-the-incarnation -> uk job (#8505), which completes the set (Clement and Ignatius already ship in uk) and makes this plan creatable in uk. Titles follow the uk editions."
+      "AI-drafted (2026-11-28). Added with the book:on-the-incarnation -> uk job (#8505), which completes the set (Clement and Ignatius already ship in uk) and makes this plan creatable in uk. Titles follow the uk editions."
     ]
+  },
+  "family-devotions-talking-with-god": {
+    "title": "Сімейні читання: весь день розмовляти з Богом",
+    "description": "Дванадцять вечорів п’ятихвилинних сімейних читань із братом Лаврентієм — незграбним помічником на кухні, який навчився розмовляти з Богом серед горщиків і каструль. Щовечора читайте вголос один короткий розділ із книжки «Практика присутності Божої (Для дітей)»: як голе зимове дерево навернуло його до Бога, як він робив кожну справу з любові до Бога і що робив, коли помилявся. Кожен розділ закінчується молитвою і трьома питаннями, щоб поговорити разом.",
+    "note": ["Single-book family-devotions plan backed by the uk edition of the-practice-of-the-presence-of-god-children (PQ batch 2026-12-06). AI-drafted."]
   },
   "family-devotions-heroes-who-trusted-god": {
     "title": "Сімейні читання: герої, які довіряли Богові",
     "description": "П’ять тижнів п’ятихвилинних сімейних читань: правдиві історії трьох людей, які в усьому довіряли Богові, — щовечора один короткий розділ уголос. Джордж Мюллер і його сироти («Життя довіри (Для дітей)»), Гадсон Тейлор на шляху до Китаю («Погляд назад (Для дітей)») та Аманда Сміт, народжена в рабстві, яка молилася про пару черевиків («Історія Аманди Сміт (Для дітей)»). Кожен розділ закінчується молитвою і трьома питаннями, щоб поговорити разом.",
     "note": [
-      "AI-drafted; awaiting native review. a-retrospect-children.uk (job #8437) completes the plan's three-book set in Ukrainian (the-life-of-trust-children.uk and amanda-smith-autobiography-children.uk already ship), so seed_plans creates the uk row and this prose ships in the same PR.",
+      "AI-drafted. a-retrospect-children.uk (job #8437) completes the plan's three-book set in Ukrainian (the-life-of-trust-children.uk and amanda-smith-autobiography-children.uk already ship), so seed_plans creates the uk row and this prose ships in the same PR.",
       "Book titles quoted verbatim from the uk editions; names as in their text (Джордж Мюллер, Гадсон Тейлор, Аманда Сміт). «Поговоріть разом» echoes the editions' own study-question opener."
     ]
   },

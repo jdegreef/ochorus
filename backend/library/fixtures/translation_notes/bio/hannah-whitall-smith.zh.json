@@ -1,0 +1,14 @@
+{
+    "kind": "bio",
+    "slug": "hannah-whitall-smith",
+    "language": "zh",
+    "job_issue": 10525,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "John 16:24b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        }
+    ]
+}

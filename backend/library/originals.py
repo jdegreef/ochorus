@@ -1,7 +1,7 @@
 """Original-language editions: non-English rows that are NOT translations.
 
 Every non-English book, sermon and article in the library is an AI translation
-of an English edition (``ai_unreviewed``, then ``ai_reviewed``) — except these,
+of an English edition (``ai_translation``) — except these,
 which are the author's own text: Pascal wrote in French, so his French is the
 original and the English is the translation. They carry ``public_domain``,
 the source type the model defines as "Public domain (original language)".

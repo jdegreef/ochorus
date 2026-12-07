@@ -6,7 +6,7 @@ The triage write is audited like every admin mutation — a new
 ``AdminAction.Action.FEEDBACK_TRIAGE`` value, recorded by the ``AdminAudited``
 mixin.
 
-The queue is **language-scoped**, the same per-row way the review queue is: a
+The queue is **language-scoped**, per row: a
 super admin (or a ``*`` grant) sees everything; a language admin sees only
 feedback in their languages, and language-less feedback (a general idea from the
 floating button, with no ``content_language``) stays with the super admins. The

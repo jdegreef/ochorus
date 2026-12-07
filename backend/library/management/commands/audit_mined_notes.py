@@ -3,9 +3,7 @@
     manage.py audit_mined_notes              # census + any contradicted claims
     manage.py audit_mined_notes --json out.json
 
-The review queue turns these rows into "N verses checked", and a reviewer skips
-what it says is checked — so a `mined` row that isn't verbatim hides work rather
-than doing it. ``library/mined_verification`` explains what is and is not
+A `mined` row that isn't verbatim hides work rather than doing it. ``library/mined_verification`` explains what is and is not
 checkable; the census this prints is half the answer, because most mined rows
 cite a Bible edition rather than a file and cannot be tested from the repo.
 

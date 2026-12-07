@@ -57,7 +57,7 @@ class AdminCatalogTests(TestCase):
             slug="humility",
             language="es",
             title="Humildad",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         Chapter.objects.create(book=es, order=1, title="Uno", body_html="<p>x</p>")
         Book.objects.create(
@@ -114,7 +114,7 @@ class AdminCatalogTests(TestCase):
 
     def test_search_matches_author_and_source_filter(self):
         self.assertEqual(self.get("books", q="ryle")["total"], 1)
-        d = self.get("books", source="ai_unreviewed")
+        d = self.get("books", source="ai_translation")
         self.assertEqual([r["title"] for r in d["results"]], ["Humildad"])
 
     def test_pagination_clamps(self):

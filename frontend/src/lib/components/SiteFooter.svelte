@@ -5,7 +5,8 @@
 	 * languages as chips with the About / Contact / Privacy links under them, and the
 	 * closing blessing as a centred sign-off. Above it, only a PERSONAL next step —
 	 * the sign-up invitation, or a signed-in reader's current book — and never
-	 * one that points at the page the reader is on. Its own component so footer
+	 * one that points at the page the reader is on. Under the band, the family
+	 * of sister sites (`FAMILY_SITES`). Its own component so footer
 	 * work stops colliding with the root layout's.
 	 */
 	import { page } from '$app/stores';
@@ -40,6 +41,7 @@
 	import { pageShowsBook } from '$lib/footerResume';
 	import { footerFeedback } from '$lib/footerFeedback.svelte';
 	import { LIVE_LOCALE_BOOKS } from '$lib/live-locales.generated';
+	import { FAMILY_SITES } from '$lib/familySites';
 	import type { Snippet } from 'svelte';
 
 	const t = i18n.t;
@@ -288,6 +290,23 @@
 		</div>
 	</div>
 
+	<!-- The family of sites: Ochorus's sister projects from the same studio,
+	     each named (a brand, so never translated) with one line on what it is
+	     for. The Open Word Bible first: it is the Bible Ochorus quotes. -->
+	<nav class="border-t border-border" aria-labelledby="footer-family-heading">
+		<div class="chrome-col px-5 py-6">
+			<h2 class="footer-heading" id="footer-family-heading">{t('footer.familyHeading')}</h2>
+			<ul class="footer-family">
+				{#each FAMILY_SITES as site (site.href)}
+					<li>
+						<a class="footer-family-name" href={site.href} rel="external noopener">{site.name}</a>
+						<p class="footer-family-about">{t(site.aboutKey)}</p>
+					</li>
+				{/each}
+			</ul>
+		</div>
+	</nav>
+
 	<!-- Bible credit. Renders only for a locale whose Bible is licensed rather
 	     than public domain — today that is Hindi alone (IRV, CC BY-SA 4.0). It
 	     sits in the footer because the verses it credits are quoted inside
@@ -343,21 +362,22 @@
 		   recalcs (every tap that changes state) don't pay for a footer nobody
 		   is looking at (INP). `auto` remembers the real height once rendered;
 		   the figure is the measured band (≈760px stacked on a phone, ≈620px
-		   stacked from sm, ≈420px in its one row from lg).
+		   stacked from sm, ≈420px in its one row from lg), plus the family of
+		   sites under it (≈410px / ≈250px / ≈180px).
 		   Nothing in it is sticky or overflows its box (paint containment would
 		   clip it), and its IntersectionObservers (the resume card's 600px
 		   prefetch, the feedback hand-off) fire as before. */
 		content-visibility: auto;
-		contain-intrinsic-block-size: auto 760px;
+		contain-intrinsic-block-size: auto 1170px;
 	}
 	@media (min-width: 640px) {
 		.site-footer {
-			contain-intrinsic-block-size: auto 620px;
+			contain-intrinsic-block-size: auto 870px;
 		}
 	}
 	@media (min-width: 1024px) {
 		.site-footer {
-			contain-intrinsic-block-size: auto 420px;
+			contain-intrinsic-block-size: auto 600px;
 		}
 	}
 	/* The footer's one colourful gesture: an indigo-to-gold hairline along the
@@ -447,6 +467,36 @@
 		flex-wrap: wrap;
 		gap: 0 1.1rem;
 		margin-block-start: 1rem;
+	}
+
+	/* The family of sites: one per row on a phone, two from sm, four from lg. */
+	.footer-family {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr);
+		gap: 1rem 2rem;
+	}
+	@media (min-width: 640px) {
+		.footer-family {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+	@media (min-width: 1024px) {
+		.footer-family {
+			grid-template-columns: repeat(4, minmax(0, 1fr));
+		}
+	}
+	.footer-family-name {
+		/* Padding grows the tap target without moving the text (as .footer-links). */
+		display: inline-block;
+		padding-block: 0.2rem;
+		font-family: var(--font-display);
+		font-weight: 600;
+		color: var(--text);
+	}
+	.footer-family-about {
+		margin-block-start: 0.15rem;
+		font-size: var(--fs-small);
+		color: var(--muted);
 	}
 
 	/* The sign-off: the blessing centred under its fleuron, © beneath. */

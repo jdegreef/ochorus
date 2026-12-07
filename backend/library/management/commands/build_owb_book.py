@@ -79,9 +79,8 @@ meaning, and the conclusion points into the library. `{{OWB:<record id>}}` in
 either is replaced with that sentence's text, so a quotation can't drift from
 the translation; any other quotation of the text must match OWB-B by hand.
 
-Every sentence of OWB is an AI-assisted draft until a reviewer approves it, so
-the edition is created `ai_unreviewed`; `approve_translation` promotes it. Like
-every book, `seed_books` creates it on deploy from the fixture. Idempotent.
+The edition is created `ai_translation` (OWB is an AI-assisted translation).
+Like every book, `seed_books` creates it on deploy from the fixture. Idempotent.
 """
 
 from __future__ import annotations
@@ -477,6 +476,67 @@ LANGUAGES = {
         ),
         defaults={"deity_pronoun": 1},
         outer_guillemets=True,
+    ),
+    # OWB's own Vietnamese notes (`i18n/vi.json` disputed_note, disputed_note_mark),
+    # with the book left to {book}. Quotation marks are “ ” as in English.
+    "vi": Language(
+        introduction="Lời Giới Thiệu",
+        conclusion="Lời Kết",
+        attribution=(
+            "Kinh Thánh trích từ Open Word Bible ({site}), tiếng Việt, cấp độ Cân bằng, "
+            "commit {commit}: được hiến tặng vào phạm vi công cộng theo CC0 1.0. "
+            "Lời giới thiệu và lời kết do Ochorus biên soạn."
+        ),
+        disputed_note=(
+            "Các bản chép tay sớm nhất của sách {book} không có {ref}. Phần lớn các bản "
+            "Kinh Thánh vẫn in đoạn này, như ở đây, tách riêng trong ngoặc vuông."
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "Các bản chép tay sớm nhất của sách Mác kết thúc ở 16:8. Hai đoạn kết theo "
+            "sau, một đoạn ngắn và đoạn dài hơn ở 16:9–20, được thêm vào về sau. Phần lớn "
+            "các bản Kinh Thánh vẫn in hai đoạn này, như ở đây, tách riêng trong ngoặc vuông."
+        )},
+        # "Cho nhạc trưởng.", "Thi thiên của Đa-vít.", "Lời cầu nguyện của
+        # Đa-vít.", "Bài ca đi lên.", "Của con cháu Cô-ra.", "Bài Mát-kin.": one
+        # sentence each.
+        psalm_title=re.compile(
+            r"(?:Cho nhạc trưởng|(?:Bài |Lời )?(?:[Tt]hi thiên|[Bb]ài ca|[Cc]ầu nguyện"
+            r"|[Mm]át-kin|[Mm]ích-tam|[Ss]i-ga-giôn)\b[^.!?\n]*"
+            r"|Của (?:con cháu Cô-ra|[A-ZĐ][^\s.,]*))\.[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+    ),
+    # OWB's own Hindi notes (`i18n/hi.json` disputed_note, disputed_note_mark),
+    # with the book left to {book}. Hindi writes no capitals, so OWB-hi sets
+    # no pronoun for God apart; the default is kept to match the bundled text.
+    "hi": Language(
+        introduction="भूमिका",
+        conclusion="उपसंहार",
+        attribution=(
+            "पवित्रशास्त्र Open Word Bible ({site}) से, हिन्दी, संतुलित स्तर, "
+            "commit {commit}: CC0 1.0 के अंतर्गत सार्वजनिक डोमेन को समर्पित। "
+            "भूमिका और उपसंहार Ochorus ने लिखे हैं।"
+        ),
+        disputed_note=(
+            "{book} की सबसे पुरानी पांडुलिपियों में {ref} नहीं है। अधिकांश बाइबलें "
+            "इसे छापती हैं, जैसे यहाँ, कोष्ठक में अलग करके।"
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "मरकुस की सबसे पुरानी पांडुलिपियाँ 16:8 पर समाप्त होती हैं। उसके बाद के "
+            "दो अंत, एक छोटा और 16:9–20 वाला लंबा अंत, बाद में जोड़े गए। अधिकांश "
+            "बाइबलें इन्हें छापती हैं, जैसे यहाँ, कोष्ठक में अलग करके।"
+        )},
+        # "संगीत-निर्देशक के लिए।", "दाऊद का भजन।", "चढ़ाई का गीत।", "दाऊद का।",
+        # "कोरह के पुत्रों का मस्कील।", "दाऊद का भजन, जब …।": one sentence each,
+        # ending in the danda. No comma may come before the keyword, so a first
+        # line that only mentions one (Psalm 143's "हे प्रभु, मेरी प्रार्थना
+        # सुन; …") is left in the psalm.
+        psalm_title=re.compile(
+            r"(?:संगीत-निर्देशक के लिए"
+            r"|[^।!?\n,;]*(?:भजन|गीत|प्रार्थना|मस्कील|मिक्ताम|शिग्गायोन)(?:,[^।!?\n]*)?"
+            r"|[^।!?\n,;]* का(?:,[^।!?\n]*)?)।[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
     ),
     # OWB's own Chinese notes (`i18n/zh.json` disputed_note, disputed_note_mark),
     # with the book left to {ref}. The deity pronoun stays at OWB's first
@@ -954,7 +1014,7 @@ class Command(BaseCommand):
             defaults=content,
             create_defaults={
                 **content,
-                "source_type": Book.SourceType.AI_UNREVIEWED,
+                "source_type": Book.SourceType.AI_TRANSLATION,
                 "is_published": True,
                 "sort_order": book_sort_order(slug),
             },

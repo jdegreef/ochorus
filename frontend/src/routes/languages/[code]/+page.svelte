@@ -366,10 +366,7 @@
 	];
 
 	/** "Needs attention" is the finishing worklist: a translated row that isn't
-	 *  live yet (unpublished) or is still an unreviewed AI draft. Sermons and
-	 *  plans carry no source_type, so only their publish state can flag them. */
-	const attnPublishable = (r: { is_published: boolean; source_type: SourceType }) =>
-		!r.is_published || r.source_type === 'ai_unreviewed';
+	 *  live yet (unpublished). */
 	const attnSimple = (r: { is_published: boolean }) => !r.is_published;
 
 	/** Books/sermons/plans to list: none under "suggested", published-only under
@@ -383,10 +380,10 @@
 					? rows.filter(attn)
 					: rows;
 	/** Bios have no publish flag — a translated biography either exists or doesn't,
-	 *  and if it exists it is live. So "live" and "all" show the same rows; under
-	 *  "attention" an unreviewed AI bio is what's left to check. */
+	 *  and if it exists it is live. So "live" and "all" show the same rows, and
+	 *  nothing is left to attend to. */
 	const presentBios = (rows: AdminLangBio[]): AdminLangBio[] =>
-		view === 'suggested' ? [] : view === 'attention' ? rows.filter((a) => !a.reviewed) : rows;
+		view === 'suggested' || view === 'attention' ? [] : rows;
 	/** Todo rows to list: hidden under "live" and "attention" (both are about
 	 *  finishing existing translations, not starting new ones). */
 	const suggested = <T,>(rows: T[]): T[] => (view === 'live' || view === 'attention' ? [] : rows);
@@ -394,18 +391,18 @@
 	// One derived view of the payload, so the template stays declarative —
 	// Svelte 5 won't allow {@const} as a direct child of <section>.
 	const shown = $derived({
-		books: present(detail?.books ?? [], attnPublishable),
+		books: present(detail?.books ?? [], attnSimple),
 		sermons: present(detail?.sermons ?? [], attnSimple),
 		plans: present(detail?.plans ?? [], attnSimple),
 		bios: presentBios(detail?.bios ?? []),
 		todoBooks: suggested(detail?.todo.books ?? []),
 		todoSermons: suggested(detail?.todo.sermons ?? []),
-		// Topics carry no publish/review state, so nothing to attend to there.
+		// Topics carry no publish state, so nothing to attend to there.
 		topics: view === 'suggested' || view === 'attention' ? [] : (detail?.topics ?? []),
 		todoPlans: suggested(detail?.todo.plans ?? []),
 		todoBios: suggested(detail?.todo.bios ?? []),
 		todoTopics: suggested(detail?.todo.topics ?? []),
-		articles: present(detail?.articles ?? [], attnPublishable),
+		articles: present(detail?.articles ?? [], attnSimple),
 		todoArticles: suggested(detail?.todo.articles ?? [])
 	});
 	// Under "suggested" an empty translated list is the point, not a gap; under
@@ -491,8 +488,7 @@
 
 	const SOURCE_BADGE: Record<SourceType, string> = {
 		public_domain: 'PD',
-		ai_reviewed: 'AI✓',
-		ai_unreviewed: 'AI·'
+		ai_translation: 'AI'
 	};
 </script>
 
@@ -623,7 +619,7 @@
 						<span class="text-small text-muted">
 							{#if view === 'live'}Published — reaches readers after the next site build.
 							{:else if view === 'suggested'}Ranked queue of what to translate next.
-							{:else if view === 'attention'}Translated but unpublished or awaiting review — the finishing list.
+							{:else if view === 'attention'}Translated but unpublished — the finishing list.
 							{:else}Everything — translated and suggested.{/if}
 						</span>
 					</div>
@@ -868,7 +864,7 @@
 							{#each wanted.works as w (`${w.type}:${w.slug}`)}
 								<li class="flex items-center justify-between gap-3 py-2.5">
 									<div class="min-w-0">
-										<p class="truncate text-body">
+										<p class="break-words text-body">
 											<a href={workPath(w.type, w.slug)} class="font-semibold text-text hover:text-accent">{w.title}</a>{#if w.author}<span class="text-small text-muted"
 													>{` · ${w.author}`}</span
 												>{/if}
@@ -934,9 +930,6 @@
 									<p class="mt-1 text-small text-text">
 										{k.label} <span class="tabular-nums text-muted">{fmt(k.done)}/{fmt(k.target)}</span>
 									</p>
-									{#if k.done && k.key !== 'plans'}
-										<p class="text-micro tabular-nums text-muted">{fmt(k.reviewed)} reviewed</p>
-									{/if}
 								</div>
 							{/each}
 							{#if targets.topics}
@@ -972,7 +965,7 @@
 										</summary>
 										<!-- Outside the summary, so pressing it doesn't fold the list. -->
 										<div class="flex justify-end">{@render bulkQueueControl(k.job_type, queueable(k.groups))}</div>
-										<div class="mb-3 mt-1 grid gap-x-8 gap-y-3 md:grid-cols-2">
+										<div class="mb-3 mt-1 grid grid-cols-1 gap-x-8 gap-y-3 md:grid-cols-2">
 											{#each groups as g (g.label)}
 												<div class="min-w-0">
 													{#if g.label}<p class="section-label mb-1">{g.label}</p>{/if}
@@ -980,7 +973,7 @@
 														{#each g.items as i (i.slug)}
 															<li class="flex items-center justify-between gap-3 text-body">
 																<span class="min-w-0">
-																	<a href={targetHref(k, i.slug)} class="block truncate text-accent hover:underline">{i.title}</a>
+																	<a href={targetHref(k, i.slug)} class="block break-words text-accent hover:underline">{i.title}</a>
 																	{#if i.author && k.key !== 'sermons'}<span class="text-small text-muted">{i.author}</span>{/if}
 																	{#if i.waiting_on?.length}
 																		<span class="block text-small text-muted" title={i.waiting_on.join(', ')}
@@ -1008,7 +1001,7 @@
 							{/each}
 						</div>
 						<p class="mt-3 text-micro text-muted">
-							An item counts once {d.language.name} has a published edition, reviewed or not. Edit the set in
+							An item counts once {d.language.name} has a published edition. Edit the set in
 							<code>backend/library/content_targets.py</code>.
 						</p>
 					{/if}
@@ -1040,7 +1033,7 @@
 				{/if}
 			{/snippet}
 
-			<div class="grid gap-6 md:grid-cols-2">
+			<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
 				<!-- Books -->
 				<section
 					id="sec-books"
@@ -1072,7 +1065,7 @@
 							<ul class="space-y-1.5">
 								{#each capTodo('books', shown.todoBooks) as b (b.slug)}
 									<li class="flex items-center justify-between gap-3 text-body">
-										<span class="min-w-0 truncate">
+										<span class="min-w-0 break-words">
 											<a href="/books/{b.slug}" class="text-accent hover:underline">{b.title}</a>
 											<span class="text-small text-muted">· {b.author}</span>
 										</span>
@@ -1095,7 +1088,6 @@
 							{#each shown.bios as a (a.slug)}
 								<li class="flex items-center justify-between gap-3">
 									<a href="/authors/{a.slug}" class="min-w-0 truncate font-medium text-text hover:text-accent">{a.name}</a>
-									{#if !a.reviewed}<span class="shrink-0 text-small text-warning" title="AI translation, unreviewed">unreviewed</span>{/if}
 								</li>
 							{/each}
 						</ul>
@@ -1115,7 +1107,7 @@
 							<ul class="space-y-1.5">
 								{#each capTodo('bios', shown.todoBios) as a (a.slug)}
 									<li class="flex items-center justify-between gap-3 text-body">
-										<span class="min-w-0 truncate">
+										<span class="min-w-0 break-words">
 											<a href="/authors/{a.slug}" class="text-accent hover:underline">{a.name}</a>
 											{#if worksLabel(a)}
 												<span class="text-small text-muted">· {worksLabel(a)}</span>
@@ -1160,7 +1152,7 @@
 							<ul class="space-y-1.5">
 								{#each capTodo('sermons', shown.todoSermons) as s (s.slug)}
 									<li class="flex items-center justify-between gap-3 text-body">
-										<span class="min-w-0 truncate">
+										<span class="min-w-0 break-words">
 											<a href="/sermons/{s.slug}" class="text-accent hover:underline">{s.title}</a>
 											<span class="text-small text-muted">· {s.author}</span>
 										</span>
@@ -1203,7 +1195,7 @@
 							<ul class="space-y-1.5">
 								{#each capTodo('plans', shown.todoPlans) as p (p.slug)}
 									<li class="flex items-center justify-between gap-3 text-body">
-										<span class="min-w-0 truncate">
+										<span class="min-w-0 break-words">
 											<a href="/plans/{p.slug}" class="text-accent hover:underline">{p.title}</a>
 										</span>
 										{@render queueControl('plan', p.slug)}
@@ -1252,7 +1244,7 @@
 							<ul class="space-y-1.5">
 								{#each capTodo('topics', shown.todoTopics) as t (t.slug)}
 									<li class="flex items-center justify-between gap-3 text-body">
-										<span class="min-w-0 truncate">
+										<span class="min-w-0 break-words">
 											<a href="/topics/{t.slug}" class="text-accent hover:underline">{t.title}</a>
 										</span>
 										{@render queueControl('topic', t.slug)}
@@ -1265,8 +1257,7 @@
 				</section>
 
 				<!-- Articles. Authorless SEO/devotional pages; like sermons, a single
-				     body per language. A translated row ships ai_unreviewed until a
-				     native speaker approves it. -->
+				     body per language. -->
 				<section
 					id="sec-articles"
 					class="scroll-mt-[calc(var(--appnav-h,0px)+4rem)] rounded-card border border-border bg-surface p-5"
@@ -1297,7 +1288,7 @@
 							<ul class="space-y-1.5">
 								{#each capTodo('articles', shown.todoArticles) as a (a.slug)}
 									<li class="flex items-center justify-between gap-3 text-body">
-										<span class="min-w-0 truncate">
+										<span class="min-w-0 break-words">
 											<a href="/articles/{a.slug}" class="text-accent hover:underline">{a.title}</a>
 										</span>
 										{@render queueControl('article', a.slug)}

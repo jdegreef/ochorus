@@ -1,0 +1,25 @@
+{
+ "why": "Five more speech-to-text mishearings in Tozer's I Am Crucified with Christ, found while translating it to Japanese (job #10620), each forced by its context: the natural I stands under God's just anger, and God cannot save it (not 'sin'), because it is the essence of all that is anti-God; Christ came either to end the self or to patch it up and cannot do both, for he does it alike in every confession; ugliness (not 'Church') always follows selfishness, as the next sentence says ('When it's I instead of Christ, ugly'); and the ugliness of Caligula is set against the beauty of the Lord our God from Psalm 90, not his 'dirtiness'. The es and ko editions already render these senses.",
+ "replacements": [
+  [
+   "stands in the just angle of God.",
+   "stands in the just anger of God."
+  ],
+  [
+   "God can't sin, because it is the essence",
+   "God can't save it, because it is the essence"
+  ],
+  [
+   "Now, he can come to do both.",
+   "Now, he can't come to do both."
+  ],
+  [
+   "Church always follows selfishness, always.",
+   "Ugliness always follows selfishness, always."
+  ],
+  [
+   "how dirty was the Lord our God.",
+   "how beautiful is the Lord our God."
+  ]
+ ]
+}

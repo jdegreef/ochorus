@@ -1,7 +1,7 @@
 """Translate a book into a target language via the AI-translate pipeline.
 
 Runs locally (needs ANTHROPIC_API_KEY); the result is ordinary Book/Chapter
-rows with source_type="ai_unreviewed", shipped to prod as data like any other
+rows with source_type="ai_translation", shipped to prod as data like any other
 content change (see the ship-content-fix skill).
 
 Idempotent/resumable: already-translated chapters are skipped unless --force,
@@ -18,7 +18,12 @@ import re
 
 from django.core.management.base import CommandError
 
-from library.covers import cover_path, volume_cover_fields
+from library.covers import (
+    SERIES_KICKER,
+    SUBJECT_NAMED_SERIES,
+    cover_path,
+    volume_cover_fields,
+)
 from library.management.commands._translate_base import TranslateCommand
 from library.models import Book, Chapter, SeriesTranslation
 from library.sanitize import clean_fragment
@@ -29,7 +34,7 @@ from library.translation import (
 
 
 class Command(TranslateCommand):
-    help = "AI-translate a book's chapters into a target language (ai_unreviewed)."
+    help = "AI-translate a book's chapters into a target language (ai_translation)."
 
     force_help = "Re-translate existing chapters"
 
@@ -86,8 +91,18 @@ class Command(TranslateCommand):
                     SeriesTranslation.objects.filter(series_id=source.series_id, language=language)
                     .values_list("title", flat=True)
                     .first()
-                ) or re.split(r"\s+[–—-]\s+|\s*[:：፦]\s*", title)[0].strip()
-                volume = volume_cover_fields(source.series.slug, title, subtitle, series_name)
+                )
+                # A volume-name series' title opens on the series; a kicker
+                # series' title is the book's own, so it has no fallback, and
+                # `tests_fixture` asks for the series row instead.
+                # A subject-named series' title may word the series around the
+                # name, so it has none either.
+                if not series_name and source.series.slug not in SERIES_KICKER | SUBJECT_NAMED_SERIES:
+                    series_name = re.split(r"\s+[–—-]\s+|\s*[:：፦]\s*", title)[0].strip()
+                if series_name:
+                    volume = volume_cover_fields(source.series.slug, title, subtitle, series_name)
+                    if source.series.slug in SUBJECT_NAMED_SERIES:
+                        volume["cover_title"] = source.cover_title
             target, _ = Book.objects.update_or_create(
                 slug=slug,
                 language=language,
@@ -97,7 +112,7 @@ class Command(TranslateCommand):
                     "subtitle": subtitle,
                     "description": meta["description"],
                     "hook": meta.get("hook", "")[:200],
-                    "source_type": Book.SourceType.AI_UNREVIEWED,
+                    "source_type": Book.SourceType.AI_TRANSLATION,
                     # NOT source.cover_url: that is the English plate, and it
                     # carries the English title over a translated card. Point at
                     # this language's own path — `scripts/localize_covers.py`
@@ -145,26 +160,10 @@ class Command(TranslateCommand):
                 )
             )
 
-        # If new/updated chapters landed in a book a native reviewer had already
-        # approved, that book now contains unreviewed AI text — re-gate it so the
-        # "awaiting native review" badge returns. (The metadata branch above only
-        # sets source_type when the book is first created or --force'd.)
-        if plan and target.source_type == Book.SourceType.AI_REVIEWED:
-            target.source_type = Book.SourceType.AI_UNREVIEWED
-            target.save(update_fields=["source_type"])
-            self.stdout.write(
-                self.style.WARNING(
-                    "  ⚠ chapters changed in an approved book — reset to "
-                    "ai_unreviewed; re-review required"
-                )
-            )
-
         # update_or_create goes through save(), so body_text derives; but make
         # sure any bulk path stays covered on future edits.
         self.stdout.write(
             self.style.SUCCESS(
-                f"Done: {len(plan)} chapters, {total_in} input / {total_out} output tokens. "
-                f"Book is marked ai_unreviewed — run `manage.py approve_translation {slug} "
-                f"--language {language}` after native review."
+                f"Done: {len(plan)} chapters, {total_in} input / {total_out} output tokens."
             )
         )

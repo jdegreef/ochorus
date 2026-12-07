@@ -1,0 +1,17 @@
+{
+ "why": "OCR slips in the English A Pattern of Prayer found while translating it to French (job #8592): a scanned \"has\" read as \"3 s\" (the sentence has no finite verb without it), a stray caret before \"hard\", and a full stop for the comma in Psalm 86:5 as the epigraph prints it.",
+ "replacements": [
+  [
+   "empty repetitions, 3 s enjoined upon us",
+   "empty repetitions, has enjoined upon us"
+  ],
+  [
+   "^hard though it be",
+   "hard though it be"
+  ],
+  [
+   "“For thou. Lord, art good",
+   "“For thou, Lord, art good"
+  ]
+ ]
+}

@@ -124,9 +124,8 @@ class AdminImportPublishView(AdminAudited, APIView):
 
     def audit_entry(self, request, response):
         # This is the endpoint that puts prose in front of readers, and
-        # `create_book` stamps every upload PUBLIC_DOMAIN — so it never passes
-        # through the review queue. The record of who published it is the only
-        # one there will be.
+        # `create_book` stamps every upload PUBLIC_DOMAIN. The record of who
+        # published it is the only one there will be.
         data = response.data
         target = f"{data['kind']}:{data['slug']}:{request.data.get('language') or 'en'}"
         return target, {
@@ -163,7 +162,7 @@ class AdminImportPublishView(AdminAudited, APIView):
         # Free text before this: a typo published content into a locale that
         # does not exist, where nothing lists it and no reader can reach it —
         # and create_book stamps every upload PUBLIC_DOMAIN, so it would be
-        # presented as an original rather than surfacing in the review queue.
+        # presented as an original.
         # The same check the translation-job endpoint already makes.
         if language not in known_codes():
             return Response(

@@ -12,11 +12,10 @@ per-book Modern English ⇄ Original toggle.**
 A "Modern English" edition is a **separate `Book` row sharing the work's slug**,
 in content language **`en-modern`**. The original English row is never touched,
 so a reader can always compare against the authentic classic. This reuses the
-exact `(slug, language)` shape and the `ai_unreviewed → ai_reviewed` review
-workflow the translation pipeline already uses.
+exact `(slug, language)` shape the translation pipeline already uses, and ships
+`source_type` `ai_translation` like any translation (there is no review step).
 
 Engine: `backend/library/contemporize.py`. Command: `contemporize_book`.
-Approval reuses `approve_translation ... --language en-modern`.
 
 ## Why an edition, not a replacement
 
@@ -52,9 +51,6 @@ manage.py contemporize_book <slug> --dry-run           # show the plan
 manage.py contemporize_book <slug> --mode careful --effort high
 
 # Idempotent/resumable: existing chapters are skipped unless --force.
-
-# After native review, drop the "unreviewed" badge:
-manage.py approve_translation <slug> --language en-modern
 ```
 
 Only public-domain English originals may be contemporized (the command refuses
@@ -80,10 +76,10 @@ How the reader surfaces it (PR, 2026-07-17):
 - The edition has **its own address**: `/books/<slug>/modern/<n>/`
   (route `books/[slug]/modern/[order]`, the same reader component), NOT the UI
   locale. It prerenders for every published `en-modern` row, canonicalizes to
-  itself, carries no hreflang, and — once REVIEWED (`approve_translation
-  <slug> --language en-modern`) — is listed whole in the `modern` sitemap
-  child. It is the one text no other library has, so it is indexable where the
-  public-domain originals mostly are not.
+  itself and carries no hreflang. It is `noindex` and out of the `modern`
+  sitemap child while `MODERN_EDITIONS_INDEXED` (`$lib/seo`) is off — one switch
+  lists every edition whole and drops the `noindex`, an SEO decision for the
+  founder (kept off on 2026-12-07 when the review state went).
 - **Ship the CAREFUL pass, not the light one.** Measured 2026-10-03: the light
   pass leaves 99.5–99.8% of the words identical to the original — a duplicate
   page of our own original, which hurts SEO rather than helping it. Without an

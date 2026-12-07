@@ -42,7 +42,6 @@
 		{ id: 'levels', label: 'Access levels' },
 		{ id: 'roles', label: 'The roles' },
 		{ id: 'where-things-live', label: 'Where things live' },
-		{ id: 'reviewing', label: 'Reviewing' },
 		{ id: 'going-live', label: 'Going live' },
 		{ id: 'good-to-know', label: 'Good to know' },
 		{ id: 'glossary', label: 'Glossary' }
@@ -61,21 +60,10 @@
 		return () => window.removeEventListener('scroll', atBottom);
 	});
 
-	// The review hand-off, step by step, with the queue's real button labels
-	// (routes/languages/review: "Submit for approval" without approve, then "Confirm").
-	const REVIEW_STEPS = [
-		{ who: 'Arrives', what: 'AI translation', note: 'Ships unreviewed. Readers can already read it.' },
-		{ who: 'Reviewer', what: 'Reads it', note: 'Presses “Submit for approval”.' },
-		{ who: 'Waiting', what: 'Provisional', note: 'Saved and flagged. Nothing changes yet.' },
-		{ who: 'Approver', what: 'Reviewed', note: 'Presses “Confirm”.' }
-	];
-
 	// The admin's own words, defined once.
 	const GLOSSARY = [
 		['Edition', 'One language’s copy of a work. Teen and children’s versions are separate books with their own editions.'],
 		['Job', 'A request for work, filed from the admin. It changes nothing until someone carries it out.'],
-		['Unreviewed', 'An AI translation no native speaker has approved yet. Readers can read it; only the admin sees the flag.'],
-		['Provisional', 'A review decision waiting for someone with approve to confirm it.'],
 		['Go-live', 'Turning a whole language on for readers. Super admin only.'],
 		['Next build', 'When a merged change reaches the public site, after the site is rebuilt.']
 	];
@@ -84,7 +72,7 @@
 	const LADDER = [
 		{ verb: 'View', what: 'See the reports and queues in an area.' },
 		{ verb: 'Suggest', what: 'File a job. Nothing goes live from it.' },
-		{ verb: 'Act', what: 'Make the change: record a review, publish an edition.' },
+		{ verb: 'Act', what: 'Make the change: publish an edition, work a queue.' },
 		{ verb: 'Approve', what: 'Confirm other people’s work; use the high-stakes controls.' }
 	];
 
@@ -166,7 +154,7 @@
 	<!-- Verbs -->
 	<section id="levels" class="mb-8 scroll-mt-24">
 		<h2 class="mb-3 text-h3">What "access" means</h2>
-		<p class="text-body text-muted">Access has two parts: <strong>which area</strong> (a capability, like reviewing or publishing), and <strong>how far you can go</strong> in it (a verb). Each grant is also scoped to one or more <strong>languages</strong>.</p>
+		<p class="text-body text-muted">Access has two parts: <strong>which area</strong> (a capability, like translating or publishing), and <strong>how far you can go</strong> in it (a verb). Each grant is also scoped to one or more <strong>languages</strong>.</p>
 		<!-- A staircase: each step is taller than the one below it, so "the higher
 		     level includes the lower ones" is the picture, not a footnote. -->
 		<ol class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:items-end">
@@ -272,28 +260,6 @@
 		</ul>
 	</section>
 
-	<!-- Reviewing: the hand-off as four steps, with the buttons people press -->
-	<section id="reviewing" class="mb-8 scroll-mt-24">
-		<h2 class="mb-2 text-h3">Reviewing — a reviewer proposes, an approver confirms</h2>
-		<p class="text-body text-muted">If you hold <em>review</em> at the <em>act</em> level, your approval is provisional: it is saved, but nothing changes until someone with <em>approve</em> confirms it.</p>
-		<ol class="mt-4 grid gap-2 sm:grid-cols-4">
-			{#each REVIEW_STEPS as step, i (step.who)}
-				<li
-					class="rounded-card border px-3 py-2.5 {i === 2
-						? 'border-warning bg-surface-2'
-						: i === 3
-							? 'border-accent bg-accent-soft'
-							: 'border-border bg-surface'}"
-				>
-					<span class="block text-micro font-semibold uppercase tracking-wide text-muted">{step.who}</span>
-					<span class="block text-small font-semibold text-text">{step.what}</span>
-					<span class="block text-micro text-muted">{step.note}</span>
-				</li>
-			{/each}
-		</ol>
-		<p class="mt-2 text-small text-muted">If you hold <em>approve</em>, your button says “Approve” and the decision applies at once.</p>
-	</section>
-
 	<!-- How changes reach readers: the two lanes a change can take -->
 	<section id="going-live" class="mb-8 scroll-mt-24">
 		<h2 class="mb-2 text-h3">How changes reach readers</h2>
@@ -302,7 +268,7 @@
 			<div class="flex flex-col gap-2 border-b border-border px-4 py-3 sm:flex-row sm:items-center sm:gap-4">
 				<span class="w-28 shrink-0 text-micro font-semibold uppercase tracking-wide text-danger">Instant</span>
 				<ul class="flex flex-wrap gap-2">
-					{#each ['Publish or unpublish an edition', 'Record a review decision'] as change (change)}
+					{#each ['Publish or unpublish an edition', 'Send an email'] as change (change)}
 						<li class="rounded-full border border-border px-2.5 py-0.5 text-micro font-semibold text-text">{change}</li>
 					{/each}
 				</ul>
@@ -333,10 +299,6 @@
 			</li>
 			<li class="flex gap-2">
 				<span class="text-accent" aria-hidden="true">·</span>
-				<span>Readers never see review state. "Awaiting review" and AI-translation flags are for the admin only, never shown on the public site.</span>
-			</li>
-			<li class="flex gap-2">
-				<span class="text-accent" aria-hidden="true">·</span>
 				<span>
 					You only see the sections your access opens. If something seems missing, that's your access, not a bug.
 					<a href="#where-things-live" class="font-semibold text-accent hover:underline">See what each section needs →</a>
@@ -352,7 +314,7 @@
 	<!-- Glossary: the admin's own words, defined once -->
 	<section id="glossary" class="scroll-mt-24">
 		<h2 class="mb-3 text-h3">Glossary</h2>
-		<dl class="grid gap-x-4 gap-y-2 text-small sm:grid-cols-[8rem_minmax(0,1fr)]">
+		<dl class="grid grid-cols-1 gap-x-4 gap-y-2 text-small sm:grid-cols-[8rem_minmax(0,1fr)]">
 			{#each GLOSSARY as [term, meaning] (term)}
 				<dt class="font-semibold text-text">{term}</dt>
 				<dd class="mb-1 text-muted sm:mb-0">{meaning}</dd>

@@ -189,7 +189,7 @@ three of them gives none of them one.
    file.
 6. **Close out:** comment the PR link(s) on the issue, remove `in-progress`,
    close the issue. Report to the user: what shipped, the caveats (scripture
-   register, `ai_unreviewed`), and that live verification needs their browser
+   register), and that live verification needs their browser
    (prod is egress-blocked).
 7. **On failure at any step:** comment on the issue what failed and where you
    stopped, REMOVE the `in-progress` label (so the next run can retry), leave
@@ -238,9 +238,9 @@ backend/library/fixtures/translation_notes/<kind>/<slug>.<language>.json
 }
 ```
 
-`seed_translation_notes` upserts it on every deploy, and the admin review queue
-renders it as the row's "N verses unverified" chip and its provenance line. Rules
-that matter:
+It is pipeline data, read by the re-quote tooling (`library/requote.py`,
+`bible_backlog.py`) and checked by `audit_mined_notes`; nothing seeds it into the
+database any more (the review queue that showed it is gone). Rules that matter:
 
 - **`mined` means the wording came verbatim out of a shipped `*.<lang>.json`, and
   `source_file` says which.** If you cannot name the file, it is not mined.
@@ -559,8 +559,9 @@ archaic spelling and period punctuation are the text, not defects in it.
   about briefs from this workflow, and both of its examples were confident
   statements of fact that a PR had falsified the same day. Tell the worker to
   re-measure the conventions you hand it, especially the ones you are surest of.
-- **Never** auto-promote: everything ships `ai_unreviewed`; only the user runs
-  `approve_translation`.
+- Everything ships `source_type` `ai_translation`. There is no review state, no
+  approve step and no "unreviewed" wording anywhere (repo `CLAUDE.md`, founder
+  decision 2026-12-07) — don't write any into PRs, notes or files either.
 - The double-ship guard is now structural: the target already existing means
   the job already shipped — before starting, check the type's delivery target
   on fresh `origin/main`: `content/books/<slug>.<lang>.json` (book) /

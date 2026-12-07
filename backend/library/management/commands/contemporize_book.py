@@ -1,10 +1,9 @@
 """Produce a "Modern English" edition of an English book.
 
 Creates a separate Book row sharing the work's slug, in content language
-``en-modern`` (see library/contemporize.py), with source_type="ai_unreviewed".
+``en-modern`` (see library/contemporize.py), with source_type="ai_translation".
 The original English row is never modified. Ship the result to prod as data
-like any content change (see the ship-content-fix skill), then, after review,
-run ``manage.py approve_translation <slug> --language en-modern``.
+like any content change (see the ship-content-fix skill).
 
 Two modes:
   --mode light    Deterministic; no model, no key. Ships today.
@@ -29,7 +28,7 @@ from library.sanitize import clean_fragment
 
 
 class Command(BaseCommand):
-    help = "Create a Modern English edition of a book (en-modern, ai_unreviewed)."
+    help = "Create a Modern English edition of a book (en-modern, ai_translation)."
 
     def add_arguments(self, parser):
         parser.add_argument("slug")
@@ -89,7 +88,7 @@ class Command(BaseCommand):
                     "cover_byline": source.cover_byline,
                     "description": source.description,
                     "hook": source.hook,
-                    "source_type": Book.SourceType.AI_UNREVIEWED,
+                    "source_type": Book.SourceType.AI_TRANSLATION,
                     "source_url": source.source_url,
                     "attribution": source.attribution,
                     "cover_url": source.cover_url,
@@ -127,26 +126,11 @@ class Command(BaseCommand):
             )
             self.stdout.write(self.style.SUCCESS(f"  ✓ {title[:60]}"))
 
-        # New/updated chapters in an already-approved edition mean it again holds
-        # unreviewed AI text — re-gate it so the "awaiting native review" badge
-        # returns. (The metadata branch only sets source_type on create/--force.)
-        if plan and target.source_type == Book.SourceType.AI_REVIEWED:
-            target.source_type = Book.SourceType.AI_UNREVIEWED
-            target.save(update_fields=["source_type"])
-            self.stdout.write(
-                self.style.WARNING(
-                    "  ⚠ chapters changed in an approved edition — reset to "
-                    "ai_unreviewed; re-review required"
-                )
-            )
-
         tail = (
             f" ({total_in} input / {total_out} output tokens)" if mode == "careful" else ""
         )
         self.stdout.write(
             self.style.SUCCESS(
-                f"Done: {len(plan)} chapters{tail}. Marked ai_unreviewed — run "
-                f"`manage.py approve_translation {slug} --language {MODERN_LANGUAGE}` "
-                "after review."
+                f"Done: {len(plan)} chapters{tail}."
             )
         )

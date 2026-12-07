@@ -1493,6 +1493,7 @@ _HOLY_IN_CHRIST_PSALM_99: list[str] = [
 # ch33's printer's colophon, per edition (`back_matter` seams).
 _HOLY_IN_CHRIST_COLOPHON: list[tuple[str, str]] = [
     ("own seal.’</p>", "<p>THE END.</p>"),
+    ("собственную печать».</p>", "<p>КОНЕЦ.</p>"),
     ("propio sello.»</p>", "<p>FIN.</p>"),
     ("sceau. »</p>", "<p>FIN.</p>"),
     ("próprio selo.’</p>", "<p>FIM.</p>"),
@@ -1505,6 +1506,7 @@ _HOLY_IN_CHRIST_COLOPHON: list[tuple[str, str]] = [
     ("않으실 것입니다.”</p>", "<p>끝.</p>"),
     ("của chính Ngài.”</p>", "<p>HẾT.</p>"),
     ("決して破られません」</p>", "<p>終わり。</p>"),
+    ("他自己的印。”</p>", "<p>完。</p>"),
 ]
 
 
@@ -2563,6 +2565,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # am
             ('<p>በዚህ ልብ የሚስብ ታሪክ ውስጥ ',
              '<blockquote><em>«…ያደረግሽውን ሁሉ ሰምቻለሁ፤ አባትሽንና እናትሽን የተወለድሽበትንም አገር ትተሽ ከዚህ በፊት ወደማታውቂው ሕዝብ እንዴት እንደ መጣሽ ተነግሮኛል። እግዚአብሔር ስላደረግሽው ነገር ብድራትሽን ይክፈልሽ። በክንፎቹ ሥር ለመጠለል ከመጣሽበት ከእስራኤል አምላክ ከእግዚአብሔር ሙሉ ዋጋሽን ተቀበዪ።» (ሩት 2:11-12)።</em></blockquote>'),
+            # zh
+            ("<p>在这段动人的记载中，我们又看到一个例子",
+             "<blockquote><em>“你丈夫去世以后你为婆婆所做的一切，我都听说了：你怎样离开了父母和出生的地方，来到一个你以前从不认识的民族中间。愿上主报答你所做的一切。愿你从上主以色列的神那里得到全部的报酬，你已经来到他的翅膀下寻求庇护。”（路得记 2:11–12）</em></blockquote>"),
         ],
     },
     "self-denial-versus-self-assertion": {
@@ -2588,6 +2593,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # vi
             ('<p>Có lẽ chúng ta sẽ tự nhiên ',
              '<blockquote><em>“Ai muốn đi theo Ta, người ấy phải từ bỏ chính mình, mỗi ngày vác thập tự giá của mình, và cứ theo Ta.</em>—Lu-ca 9:23.</blockquote>'),
+            # ja
+            ('<p>主イエス・キリストのご生涯の',
+             '<blockquote><em>「わたしの後から来たいと願う者は、だれであれ、自分を否み、日々自分の十字架を担って、わたしについて来なさい。」</em>——ルカ9:23。</blockquote>'),
         ],
     },
     "all-sufficiency": {
@@ -2834,6 +2842,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # ja
             ('<p>キリスト教の最良の証拠は、キリスト',
              '<p>「望む者は、命の水を代価なしに受けなさい」<br/> （黙示録22:17）</p>'),
+            # zh
+            ("<p>基督教最好的证据，是像基督的生命；神的",
+             "<p>“凡愿意的，都可以领受生命之水，不用付任何代价。”<br/>（启示录 22:17）</p>"),
         ],
     },
     "essentials-of-prayer": {
@@ -5225,9 +5236,11 @@ BODY_CORRECTIONS: dict[str, dict] = {
             ("복되신 주님의 이름에 영광을 돌립니다!</p>", "<p>끝</p>"),  # ko
             ("Ekitiibwa kibe eri erinnya lye ery’omukisa!</p>", "<p>ENKOMERERO</p>"),  # lg
             ("Glória ao seu bendito nome!</p>", "<p>FIM</p>"),  # pt
+            ("Слава Его благословенному имени!</p>", "<p>КОНЕЦ</p>"),  # ru
             ("Utukufu kwa jina Lake lililobarikiwa!</p>", "<p>MWISHO.</p>"),  # sw
             ("Слава Його благословенному імені!</p>", "<p>КІНЕЦЬ</p>"),  # uk
             ("Vinh hiển thay danh phước hạnh của Ngài!</p>", "<p>HẾT</p>"),  # vi
+            ("荣耀归于他可称颂的名！</p>", "<p>（完）</p>"),  # zh
         ],
     },
     "the-gospel-of-healing": {
@@ -6145,6 +6158,25 @@ BODY_CORRECTIONS: dict[str, dict] = {
              '<h3>さらに深い試練</h3>'),
             ('<p>しかも、神がご自分のしもべに与えら',
              '<h3>主のいつくしみ</h3>'),
+            # zh
+            ("<p>在默想第一篇诗篇时，我们已经详细思想过",
+             "<h3>引言</h3>"),
+            ("<p>在第1章第8节，神亲自为他的仆人作见证",
+             "<h3>神的见证与挑战</h3>"),
+            ("<p>在第1章第8节，神亲自为他的仆人作见证",
+             "<p><em>“上主赐予，上主收回；愿上主的名得着称颂</em>。”——约伯记 1:21</p>"),
+            ("<p>撒但的回答值得留意。他不必问：“哪个约",
+             "<h3>看不见的篱笆</h3>"),
+            ("<p>再回到约伯的历史：那大控告者在约伯的品",
+             "<h3>约伯受试验</h3>"),
+            ("<p>撒但很快就显出他本性的恶毒，把一场又一",
+             "<h3>撒但的恶毒</h3>"),
+            ("<p>但那降下试炼的，也赐下所需的恩典；约伯",
+             "<h3>恩典够用</h3>"),
+            ("<p>然而正如我们所看见的，约伯的财产被夺去",
+             "<h3>更深的试炼</h3>"),
+            ("<p>神赐给他仆人的祝福也绝不微小。在这段受",
+             "<h3>主的慈爱</h3>"),
         ],
     },
     # --- Drop caps that lost the space after them -----------------------------
@@ -8769,7 +8801,11 @@ BODY_CORRECTIONS.setdefault("how-to-bring-men-to-christ", {})["back_matter"] = [
      "<p>“<i>Few books of recent years are better adapted to instruct"),
     ("перш ніж Бог зможе їх використати.</p>",
      "<p>“<i>Few books of recent years are better adapted to instruct"),
+    ("それを受けなければならないのです。</p>",
+     "<p>“<i>Few books of recent years are better adapted to instruct"),
 ]
+BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
+    ("прежде чем Бог сможет их использовать.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # ru
 # Transcription slips the ko translators hit (#7659), each with one reading:
 # misread letters, a lost word, stray punctuation inside citations, and two
 # miscited references (2 John has one chapter and the words quoted are 1 John
@@ -8803,6 +8839,8 @@ BODY_CORRECTIONS["how-to-bring-men-to-christ"].setdefault("replacements", []).ex
     ("1ኛ ዮሐንስ 4:14፤ ዮሐንስ 2:1-2፤", "1ኛ ዮሐንስ 4:14፤ 1ኛ ዮሐንስ 2:1-2፤"),            # am
     ("። 2ኛ ዮሐንስ 5:10 እግዚአብሔር", "። 1ኛ ዮሐንስ 5:10 እግዚአብሔር"),                  # am
 ])
+BODY_CORRECTIONS.setdefault("how-to-bring-men-to-christ", {}).setdefault("back_matter", []).append(
+    ("神才能使用他们。</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # zh
 # Two stanzas of verse lost at import (Gutenberg #73032). Every chapter heading
 # sits in its own wrapper div, so `import_gutenberg.split_by_heading` takes its
 # fallback walk, and that walk dropped every div that was not hand-made poem
@@ -25009,6 +25047,9 @@ BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
 )
 BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
     ("실제로 보여 줍니다.</p> <p>끝</p>", "<p>필사자 주:<br/>"),
+)
+BODY_CORRECTIONS["separation-and-service"]["back_matter"].append(
+    ("crucificado por nós.</p> <p>FIM.</p>", "<p>Nota do transcritor:<br/>"),
 )
 
 # --- English defects found while translating (queue batch 5) ---

@@ -519,7 +519,7 @@
 					{/if}
 				</section>
 
-				<div class="grid gap-6 lg:grid-cols-2">
+				<div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
 					<!-- Top queries -->
 					<section class="rounded-card border border-border bg-surface p-5">
 						<h2 class="text-h3 mb-3">Top queries · 30d</h2>

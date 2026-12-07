@@ -18,16 +18,19 @@
 	 *   - either way, until the email is on: the calendar view, which makes the
 	 *     Google / .ics reminders with no account at all.
 	 * The end of each plan day still offers the email (PlanDayRemind) to a
-	 * reader who passed it by here.
+	 * reader who passed it by here. Once the plan is started the plan page
+	 * keeps this line for a signed-in reader, as where they see and change
+	 * the reminder time.
 	 */
 	let { slug }: { slug: string } = $props();
 
 	const t = i18n.t;
 	const prefs = $derived(planSchedules.get(slug));
-	// A time picked here is the reader's; until then it follows the plan's own
-	// (or Settings') reminder time, as PlanDayRemind's does.
+	// Once the email is on, the plan's saved time is the truth: it can also
+	// change in the calendar view on this same page. Before that, a time picked
+	// here is held for the switch, else the plan's own (or Settings') time.
 	let picked = $state<string | null>(null);
-	const time = $derived(picked ?? planRemindTime(slug));
+	const time = $derived(prefs.email ? planRemindTime(slug) : (picked ?? planRemindTime(slug)));
 
 	function setTime(value: string) {
 		// A cleared input isn't a time; keep the last one.

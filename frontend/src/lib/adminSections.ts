@@ -43,8 +43,7 @@ export type AdminSystemKey = (typeof ADMIN_SYSTEMS)[number]['key'];
 export const ADMIN_SECTIONS: AdminSection[] = [
 	// ── Admin: running the site ──
 	{ href: '/admin', label: 'Dashboard', system: 'admin', group: 'Overview', exact: true, capability: 'reporting' },
-	// What is waiting on the viewer (assigned feedback, reviews to confirm,
-	// unsent emails). Anyone with admin access; it shows only what they can open.
+	// What is waiting on the viewer (assigned feedback, unsent emails). Anyone with admin access; it shows only what they can open.
 	{ href: '/admin/my-work', label: 'My work', system: 'admin', group: 'Overview', anyAccess: true },
 	{ href: '/admin/activity', label: 'Activity', system: 'admin', group: 'Overview', capability: 'reporting' },
 	// Whether the jobs that run on their own (the email cron, the nightly
@@ -82,7 +81,6 @@ export const ADMIN_SECTIONS: AdminSection[] = [
 	// ── Languages: getting each work into each language ──
 	{ href: '/languages/health', label: 'Language health', system: 'languages', group: 'Overview', capability: 'reporting' },
 	{ href: '/languages/coverage', label: 'Coverage matrix', system: 'languages', group: 'Overview', capability: 'reporting' },
-	{ href: '/languages/review', label: 'Review queue', system: 'languages', group: 'Work', capability: 'review' },
 	// Every open translation and content-edit job, and where it is now.
 	{ href: '/languages/jobs', label: 'Jobs', system: 'languages', group: 'Work', capability: 'translate' },
 	// Each language's Bible, and the works still quoting the old one.
@@ -119,7 +117,9 @@ const MOVED: [from: string, to: string][] = [
 	['/admin/language-health', '/languages/health'],
 	['/admin/languages', '/languages'],
 	['/admin/coverage', '/languages/coverage'],
-	['/admin/review', '/languages/review'],
+	// The translation review queue is gone (2026-12-07); its old links land on coverage.
+	['/admin/review', '/languages/coverage'],
+	['/languages/review', '/languages/coverage'],
 	['/admin/jobs', '/languages/jobs'],
 	['/admin/bibles', '/languages/bibles'],
 	...['books', 'sermons', 'authors', 'series', 'plans', 'topics', 'articles', 'quotes', 'unpublished', 'authors-without-bio', 'audit', 'covers', 'import'].map(

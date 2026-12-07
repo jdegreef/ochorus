@@ -1,0 +1,32 @@
+{
+ "title": "Phúc Âm Giăng",
+ "cover_title": "Giăng",
+ "subtitle": "Kata Iōannēn, “Theo Giăng”",
+ "description": "Sách Phúc Âm thứ tư, bắt đầu từ trước cả khởi đầu: “Lúc khởi đầu, Ngôi Lời đã hiện hữu”, và nói thẳng vì sao sách được viết ra: để anh chị em tin rằng Đức Giê-xu là Đấng Christ, Con Đức Chúa Trời, và nhờ tin mà có sự sống trong danh Ngài. Bảy dấu lạ, từ nước hóa thành rượu đến La-xa-rơ được gọi ra khỏi mộ; bảy lời “Ta là”; Ni-cô-đem đến ban đêm và người phụ nữ Sa-ma-ri lúc giữa trưa; lời từ biệt trong phòng cao; thập tự giá như giờ vinh quang; và bữa ăn sáng bên bờ biển hồ. Theo bản Open Word Bible, một bản dịch mới từ tiếng Hy Lạp được hiến tặng tự do vào phạm vi công cộng, kèm một lời giới thiệu về cấu trúc và ý nghĩa của sách và một lời kết gợi ý nên đọc gì tiếp theo.",
+ "qa": [
+  {
+   "question": "Phúc Âm Giăng là sách gì?",
+   "answer": "Đây là sách thứ tư trong bốn sách Phúc Âm, những bản tường thuật trong Tân Ước về cuộc đời, sự chết và sự sống lại của Chúa Giê-xu. Khoảng chín phần mười nội dung của sách không có trong Ma-thi-ơ, Mác hay Lu-ca: chỉ có Giăng kể về tiệc cưới tại Ca-na, về Ni-cô-đem, người phụ nữ bên giếng, việc La-xa-rơ được sống lại, việc rửa chân cho các môn đồ và Thô-ma chạm vào các vết thương. Sách tự nêu mục đích của mình ở 20:31: để người đọc tin rằng Đức Giê-xu là Đấng Christ, Con Đức Chúa Trời, và nhờ tin mà có sự sống trong danh Ngài."
+  },
+  {
+   "question": "Ai viết Phúc Âm Giăng?",
+   "answer": "Sách Phúc Âm không ghi tên tác giả. Sách chỉ về “môn đồ mà Đức Giê-xu yêu thương” và nói rằng lời chứng của người ấy đứng đằng sau quyển sách (21:24). Từ thế kỷ thứ hai, Hội Thánh xem người ấy là Giăng con của Xê-bê-đê, một trong mười hai sứ đồ, viết vào cuối đời tại Ê-phê-sô, có lẽ vào khoảng cuối thế kỷ thứ nhất. Một số học giả nghĩ rằng môn đồ yêu dấu là một người theo Chúa Giê-xu nhưng không thuộc nhóm Mười Hai, hoặc chính các môn đồ của ông đã hoàn tất hình thức sau cùng của sách."
+  },
+  {
+   "question": "Bảy dấu lạ trong sách Giăng là gì?",
+   "answer": "Giăng gọi các phép lạ của Chúa Giê-xu là dấu lạ, những việc chỉ về điều lớn hơn chính nó. Bảy dấu lạ ấy là: nước hóa thành rượu tại Ca-na, con trai của một viên quan được chữa lành, một người đau ốm ba mươi tám năm được đứng dậy bước đi, năm nghìn người được cho ăn no, Chúa Giê-xu đi trên mặt nước, một người mù từ lúc mới sinh được sáng mắt, và La-xa-rơ được sống lại từ cõi chết. Mỗi dấu lạ đi kèm với những lời giải thích nó, như sau khi đoàn dân được cho ăn là lời: “Ta là bánh sự sống.”"
+  },
+  {
+   "question": "Các lời “Ta là” trong sách Giăng là gì?",
+   "answer": "Bảy lời trong đó Chúa Giê-xu mô tả chính mình: bánh sự sống, ánh sáng của thế gian, cửa, người chăn tốt lành, sự phục sinh và sự sống, con đường, chân lý và sự sống, và cây nho thật. Giăng cũng ghi lại những lời Chúa Giê-xu nói “Ta là” mà không có gì theo sau, như trong câu “trước khi có Áp-ra-ham, Ta Hằng Hữu” (8:58), vang vọng danh xưng Đức Chúa Trời đã bày tỏ cho Môi-se tại bụi gai cháy."
+  },
+  {
+   "question": "Đây là bản dịch Kinh Thánh nào?",
+   "answer": "Open Word Bible, một bản dịch mới được dịch trực tiếp từ tiếng Hy Lạp và được hiến tặng vào phạm vi công cộng, in ở đây theo cấp độ Cân bằng, nhằm vừa chính xác vừa đọc to lên một cách tự nhiên. Lý do đằng sau từng câu của bản dịch, với nguyên văn tiếng Hy Lạp bên cạnh, được công bố tại openwordbible.org. Lời giới thiệu và lời kết được viết riêng cho ấn bản này."
+  },
+  {
+   "question": "Vì sao câu chuyện người phụ nữ bị bắt quả tang ngoại tình được in tách riêng?",
+   "answer": "Phân đoạn này (7:53–8:11) không có trong các bản chép tay cổ nhất của sách Giăng, và các bản chép tay về sau đặt nó ở những chỗ khác nhau. Như phần lớn các bản Kinh Thánh, ấn bản này in phân đoạn ấy tách riêng và trong ngoặc vuông, kèm một ghi chú giải thích lý do."
+  }
+ ]
+}

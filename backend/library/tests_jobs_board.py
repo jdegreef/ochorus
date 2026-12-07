@@ -38,7 +38,7 @@ class JobsBoardTests(TestCase):
             slug="prayer",
             language="sw",
             title="Pamoja na Kristo",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
 
     def setUp(self):
@@ -82,6 +82,6 @@ class JobsBoardTests(TestCase):
         self.assertEqual(rows["humility"]["pr_url"], "https://github.com/o/r/pull/9")
         self.assertEqual(rows["humility"]["title"], "Humility")
         self.assertEqual(rows["abide"]["status"], "stalled")
-        self.assertEqual(rows["prayer"]["status"], "review")
-        self.assertEqual(res.data["counts"], {"queued": 1, "stalled": 1, "review": 1})
+        self.assertEqual(rows["prayer"]["status"], "done")
+        self.assertEqual(res.data["counts"], {"queued": 1, "stalled": 1, "done": 1})
         self.assertEqual(res.data["github"], "ok")

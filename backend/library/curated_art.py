@@ -1757,110 +1757,49 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "doorway standing on its own under a starry night, not set in any building, "
         "and a small figure on the path that bends toward it. No likeness.",
     ),
-    # A Cloud of Praying Witnesses, Vol. 2: Jesus, Teacher of Prayer (Ochorus
-    # Original). The series has no museum painting yet: the session that
-    # shipped this volume could reach no collection host (the museum APIs,
-    # Commons and Wikidata were all blocked), so the ground is our own, drawn
-    # as an inline SVG and rendered in headless Chromium at 2x. Generator:
-    # scripts/original_grounds/praying_witnesses.py. A public-domain painting
-    # (a Galilean dawn, or Gethsemane at night) would be the natural level-up:
-    # a two-line diff here plus a CURATED entry.
-    # A Cloud of Praying Witnesses, Vol. 1: The Prayers Jesus Learned. The series'
-    # scene before the light comes: stars over desert hills, a tent and Abram
-    # beside it (Genesis 15:5). Same generator as Vol. 2.
     "the-prayers-jesus-learned": Original(
-        "6ea31fff0d81a43960581c6c1fad456714067ca248cec42e0f32782a50bba058",
-        "Genesis 15:5, 'look up into the sky and try counting the stars': a night "
-        "thick with stars over low desert hills, and on the near ridge a tent with a "
-        "lamp at its door and one figure standing beside it, face lifted. No likeness.",
+        "6e3d4ee0c352435e30f9a937a45ae70bb59540b47ea028afae3e7ea9ed6f863d",
+        "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",
     ),
     "jesus-teacher-of-prayer": Original(
-        "2c2c6ebe41013aba35a6e16246b87f4970e103bdb9d1103f901a5f6d600a0c4e",
-        "Mark 1:35, 'a great while before day': the Galilean hills under a deep "
-        "night sky, first light low behind the far ridge, and one figure "
-        "kneeling in prayer on the near ridge. No likeness.",
+        "1ed7c14881c592a546274374de7b6ad6cc7d7aecfe14c945be3be42f1e6f1f01",
+        "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",
     ),
-    # A Cloud of Praying Witnesses, Vol. 3: Devoted to Prayer. The series' scene
-    # at sunrise: the morning of Pentecost over Jerusalem, the city in silhouette
-    # and one upper room's window lit (Acts 1:13-14, 2:1). Same generator.
     "devoted-to-prayer": Original(
-        "d01fbde9e49159ffe99441569f0788728be4a281fd8bbb3add83104fdd5275f7",
-        "Acts 1:13-14 and 2:1: sunrise over Jerusalem on the morning of Pentecost, "
-        "the sky still deep above, the city's flat roofs, walls and towers in "
-        "silhouette, and one upper room's window lit. No likeness.",
+        "5dad67dc18ec32d8d8b895cb56fc7d9696636a37a1b8043decf29abdc861e250",
+        "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",
     ),
-    # A Cloud of Praying Witnesses, Vol. 4, Faithful unto Death: the series ground
-    # at full morning: the Egyptian desert, a flat-topped mountain, a domed cell
-    # with a lit doorway and a palm (Hosea 2:14). Same generator.
     "faithful-unto-death": Original(
-        "752ef59eac2f2a0b252dabc8c7e1bbe1d76d54d2cde37fe9036a3bfd0d563c42",
-        "Hosea 2:14: full morning over the Egyptian desert where the monks went "
-        "out to pray, the sun just clear of the far dunes, a flat-topped mountain in "
-        "silhouette, and a domed mud-brick cell with a small cross, its doorway lit, "
-        "a palm beside it. No likeness.",
+        "039b053f1fbb337e9abe11f9523486365fced4b92c8be63f23e9ff01a556b2b3",
+        "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",
     ),
-    # A Cloud of Praying Witnesses, Vol. 5, Seven Times a Day: the series ground
-    # on a clear morning: a monastery church with its bell tower, a cloister wall
-    # and two cypresses, windows lit for the office (Psalm 119:164). Same generator.
     "seven-times-a-day": Original(
-        "7c487b7e75a44e0bef193fbfbd164fe054809e5a7180928c53fd48d961072877",
-        "Psalm 119:164: a clear morning over the hills, the sun risen low on the "
-        "left, and on the near ridge a monastery church with its bell tower and "
-        "cross, a cloister wall and two cypresses, its windows lit for the morning "
-        "office. No likeness.",
+        "957209ee80d23846b55c869fb9cc304df3f0e61dd0d1b6c9493a981b94a60c44",
+        "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",
     ),
-    # A Cloud of Praying Witnesses, Vol. 6, A Mighty Fortress: the series ground at
-    # full morning: a walled castle with its keep and corner tower on the near
-    # hill, one window lit (Psalm 46:1). No particular castle. Same generator.
     "a-mighty-fortress": Original(
-        "e6b5ea835e17a5b66f04923f465b227ec4e5971777d9e10bcbaba56c1062e328",
-        "Psalm 46:1: full morning over the hills, the sun clear of the far ridge on "
-        "the right, and on the near hill a walled castle with its keep and a corner "
-        "tower, one window lit in the keep. No particular castle, no likeness.",
+        "2d673440784e8caf5928374827a9519fa8347dd38212e24ca96d31086a91f165",
+        "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",
     ),
-    # A Cloud of Praying Witnesses, Vol. 7, The Fire on the Altar: the series ground
-    # on a bright morning: a village meeting hall with a bell turret and a row of
-    # houses, windows lit, and a small fire kept burning on the far hill
-    # (Leviticus 6:13). No particular village. Same generator.
     "the-fire-on-the-altar": Original(
-        "1cd218781e6c6ec9b89e59bef0caca38fe3b1699bc7a4c61f2a366fd8b269fc1",
-        "Leviticus 6:13: a bright morning over the hills, the sun clear of the far "
-        "hills on the left; on the near ridge a plain meeting hall with a small bell "
-        "turret and a row of houses with lit windows, and on the far hill a small "
-        "fire kept burning. No particular village, no likeness.",
+        "7f04abf146a8bfb795e3e4d5c5dd4227f23931f0c287919c22d1b6cc7f8277a2",
+        "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",
     ),
-    # A Cloud of Praying Witnesses, Vol. 8, Open Your Mouth Wide: the series ground
-    # at late morning over the sea: a sailing ship putting out, and a small chapel
-    # on the shore with a lit window (Psalm 81:10). No particular ship or place.
     "open-your-mouth-wide": Original(
-        "5a5f13ba1c908c8d120e32e325e6e0e96904cfbcfac0d923731ff0f541dae867",
-        "Psalm 81:10: late morning over the sea, the sun well up on the right and "
-        "its light on the water; a sailing ship putting out under its sails, and on "
-        "the shore a small chapel with a cross and a lit window. No likeness.",
+        "c56db9288c177be94b0a671b5cd2b8be5c523b7a6edf1291dc277173fd51dd6c",
+        "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",
     ),
-    # A Cloud of Praying Witnesses, Vol. 9, Revival Fires: the series ground at
-    # midday over a mining valley: a chapel with lit windows, a terrace of houses
-    # and a colliery's winding headframe (Ephesians 5:18). No particular valley.
     "revival-fires": Original(
-        "f9f765f0a5b32ca2d3491e09cc2f2f3aa06d019ff6950a71a5af4bf14ba3da41",
-        "Ephesians 5:18: midday over a valley of coal-mining hills, the sun high on "
-        "the right; a plain chapel with lit windows and a terrace of miners' houses "
-        "on the valley floor, and a colliery's winding headframe. No likeness.",
+        "7fac03563f09bd07a63acdfd69906f6d6da5112e84f7fb7cf22458bfe93aa6c4",
+        "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",
     ),
-    # A Cloud of Praying Witnesses, Vol. 10, Every Tribe and Tongue: the series
-    # ground in the afternoon: village homes, a small church with its cross and a
-    # city's towers in the haze (Revelation 7:9). No particular place.
     "every-tribe-and-tongue": Original(
-        "7bdb2f3d2aa21dce531a2721fbe7f8d112872ef9247ab02d17a54a2254f3bf2b",
-        "Revelation 7:9: afternoon, the sun on the left; village homes low on the "
-        "left, a small church with a cross and a lit door in the middle, and the "
-        "towers of a modern city in the haze on the right. No likeness.",
+        "62df467086abe79aa2ba4a0e23efde9b99f21d250491a7f8549e09620373131c",
+        "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",
     ),
     "golden-bowls": Original(
-        "c7e8581f2d2f4a9a6b126fc7512514b70e71c50e775d4140c613d534ff771df6",
-        "Psalm 141:2, Revelation 5:8: evening, the sun going down on the right and "
-        "the first stars out; low on the left a house with a lit window and smoke "
-        "rising like incense, and a figure kneeling beside it. No likeness.",
+        "212846c11841379101f884fc6c527952d582abd3ec824bcff45c44cb6f6c8882",
+        "A Cloud of Praying Witnesses (2026-12-07): a spine and ribbon on a cream page.",
     ),
     "the-hill-of-cinders": Original(
         "b66f04b46330fce07628e5fb37ade310bb5d4cf85b0647a5fc67ae3b2006984c",
@@ -2257,24 +2196,17 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "through the canopy onto a small thatched chapel: the Heart of "
         "Africa Mission he gave his last eighteen years to.",
     ),
-    # Portraits of Courage for teens, volumes 9-11: one symbolic object on a
-    # saturated field with a halftone grain, like the young-reader set above.
     "amy-carmichael-a-life-teens": Original(
-        "ba8e7de1df9397a2d904d9994be46e0695f32a6c161287a3c593e03ce149f6f5",
-        "A brass lamp shaped like a lotus, one flame at its heart, on deep "
-        "madder: the Lotus Buds of Dohnavur and the light she kept there.",
+        "5e75a2ffb4068d3d2d50e40dbe9c5262c33726761c67b859c175424684f9c926",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "david-livingstone-a-life-teens": Original(
-        "8649c64c271e2532d0e4f80a37bc779701a0924d4976b6fd6459f8c01e36f493",
-        "A brass pocket compass on deep teal, its needle pointing north, "
-        "with a broken chain lying open beside it: the explorer who "
-        "mapped the interior to end the slave trade.",
+        "608a420815a085e819951c2d87d25e3acc2ea020be9022cc19dea621ade476ca",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "c-t-studd-a-life-teens": Original(
-        "40b25d79219da9e24d35b7a8d73d1bec89ad9b8829565f7d5491c26803a22a9c",
-        "A cricket bat leaning on a brass-cornered travelling trunk on "
-        "red-earth rust: the England cricketer who gave his fortune away "
-        "and sailed.",
+        "86abb772e9049abe4f387fcfb2674d6ba4e0b75b4c4e5902b30c4e96ef3cbf83",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     # Portraits of Courage for children, volumes 9-11: one warm poster scene
     # from the story, Brave for God's family, every figure a small silhouette.
@@ -2351,64 +2283,52 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "flipping over the frying pan: turned for the love of God.",
     ),
     "corrie-ten-boom-a-life-teens": Original(
-        "6fd7f533c708b877c106985d9197dbd7eb597e907e6aacefe36af8a8a62e89b4",
-        "One watch face on deep plum; where the hands should be, a narrow "
-        "doorway glows gold. The watchmaker and the secret room.",
+        "0657ff7b8db53ee052e3529fc6c991b118f7809b14e06db4ad53961de72be5f1",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "elisabeth-elliot-a-life-teens": Original(
-        "428d4015f335e38f45dbf493ebc735a1feefc7acfd05d302abdb960175d67143",
-        "Palm Beach from the air: dense forest, one river, a pale sandbar and a "
-        "tiny yellow plane parked on it.",
+        "949bbf37129b12d7e6bafdaed562fb99151f88b66ea257287339b19a985478b2",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "watchman-nee-a-life-teens": Original(
-        "e62a1ca5b42054e6935cc3b1a7db589a92c87848f830ed4d7078ab19d034a2c3",
-        "A night-watchman's wooden clapper in black on vermilion, sound rings "
-        "spreading over the rooftops: the name he chose.",
+        "5009a1155b1a19750326215064f5148b706232d250ea2fe5fcf03da44f979b03",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "john-hyde-a-life-teens": Original(
-        "8f87089c91468ac0610801c600a93b227cbc9dedd749aed29401b870039717b5",
-        "A clock ring reading 3:00 on midnight blue with one oil-lamp flame at "
-        "its centre: the hour most of us never see.",
+        "bb365b5d4b1022618646750b3909db4dc28a6af672656147a454338c5e7d3c5d",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "mary-slessor-a-life-teens": Original(
-        "f7c46453e3cb2ab75a480ae6c77764f97f0face5d153c4abce36b2f304da6c90",
-        "Dundee loom threads run down from the beam and bend into the river "
-        "that carries her canoe.",
+        "d80f15bc2adfe6dea701e481d1abc856e31f766964ecd496aae50903a984cde1",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "samuel-ajayi-crowther-a-life-teens": Original(
-        "444ec986325b90654e1720ed3268221c9f003e4599987c0c7eadbdc031ff744e",
-        "A captive's rope, knotted once, turns into the red ribbon marker of an "
-        "open Bible: the boy led away who translated it into Yoruba.",
+        "7881d059ef1afca9cbff3d5c2ae95bc46d9281cb322963d26e8edbfb91f909b2",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "pandita-ramabai-a-life-teens": Original(
-        "0a77ccbec5327f6da3d0ab7939492f003cfc4513c5f89c00114eecc912731acd",
-        "Bare footprints winding up an ochre field crossed by faint contours, "
-        "toward a pale sun: the years of walking.",
+        "cbf94e17232181d9cb6aa04d0c736638fbf7334b1d7ff8d734cd568082281ba1",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "c-s-lewis-a-life-teens": Original(
-        "de1606a60da639a825e4e79f169a545908b33fb0a8d24edba65baf76528d059b",
-        "A moonlit avenue of trees, three small figures on the path, leaves "
-        "blowing past: Addison's Walk, 19 September 1931.",
+        "a9c033bd2394b4eb4f140a28fded65d95013ff1b3040d893a1cd6ff900936514",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "grace-abounding-teens": Original(
-        "115effd22715f7d553d2af2a8c09393a65a94c7fc0ca75ca88f26a0dcfbdb9fd",
-        "A great bronze bell over slate grey, a small figure in the steeple "
-        "doorway below: the bell Bunyan feared would fall on him.",
+        "7e242a5d053fd44548a6a79840c862bbcd7f7366a46ec4e60eb2bd8f7e815810",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "confessions-teens": Original(
-        "4f72bdf850b9a0f4f03f8b06b475e5f76b618a7e27e9e70dceb9416b2b732c30",
-        "A night garden, one tree heavy with golden pears, a single bitten pear "
-        "on the ground: the theft the book turns on.",
+        "f60f5267d0ff62729ed6bbff29058e13a3fb483ca2ac82f503381d1579f8630d",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "all-of-grace-teens": Original(
-        "2dc24b64acaaa70a953bb9270452fba2f634c89429b00cbf34d0e0e2278dd62b",
-        "A thread of light pouring into an empty bowl until it brims: grace "
-        "given to people sure they had nothing to bring.",
+        "49ef776cce72eee38524b15971bb3b86eab5bbf367bd48fe9c0fba7384607ea4",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "real-questions-1": Original(
-        "9b40cc0771a60e30714f71e4e9686c8365f5b12092ebbb282ce193f63fe68e8f",
-        "A great dim question mark under stars, with a small figure standing in "
-        "its glowing dot: the series mark for Real Questions.",
+        "5ae41d9d3897c1c341f64771dd6dc3ed80f945f077f35807fd50ab0375df3baa",
+        "Real Questions (2026-12): a ruled notebook page, tape and pen doodles.",
     ),
     # Anchored (2026-12): the series art direction the founder picked from
     # mockups. Wordless; the type is placed for it by its layout in
@@ -2473,93 +2393,69 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "Brother Lawrence to God at eighteen, knowing the leaves and fruit "
         "would come.",
     ),
-    # The retold classics for teens (2026-10-13): the object family the Portraits
-    # teen editions started — one true thing from the book, low on a deep ground.
     "absolute-surrender-teens": Original(
-        "5657232f7f844d9d52f3d1abea81e32ed3e7799e3cf4cdc50d185a84cf160b63",
-        "A ring of old keys, every one on it: the king who answers \"I am "
-        "thine, and all that I have\", which Murray makes the whole book.",
+        "910f6be7a5ea1b4ecc7a1c3d4782a2c8064404c729dc4594fef25078aed892a4",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "foxes-book-of-martyrs-teens": Original(
-        "dd85c106b94fa461e7802de0e1a101c3d8c9b7cee589fb64eb15fc31f9220a8b",
-        "One candle burning in the dark: Latimer at the stake, \"we shall "
-        "this day light such a candle\".",
+        "7013edfc17c77c1a57c0935f3494f3825f428a79f2016fd8dbb164f94abb958b",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "how-to-succeed-in-the-christian-life-teens": Original(
-        "66b996df8a026f21465393e6ba3728c57b156318e718604a9e9322ab311ae10b",
-        "A lantern on the first of a line of stepping stones, lighting only "
-        "the next: Torrey's student who knew what to do tomorrow, and was "
-        "told that was enough.",
+        "73298d0d7b5c119a545e5f8b66f6d520fe6026a32bfa4df2f1efe9086e9031e6",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "life-and-diary-of-david-brainerd-teens": Original(
-        "9de17ba15d8613a6ba2285445fe57b99acaca160a9e3ba823c050fff27d96a23",
-        "An open journal with a quill laid across it: the diary kept alone "
-        "in the forests of the Delaware.",
+        "3e18265aef1a6a00b7c280b8b080d222d4209ef3c4f86bdf78d35694f181a37b",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "life-of-antony-teens": Original(
-        "7bbd54778bcb3691c8389075b33f9c540436ec4dab27c9981cc4713c07852133",
-        "Gold scattered on a desert road and one set of footprints walking "
-        "straight past it: Antony passing it by \"as though he were going "
-        "over fire\".",
+        "117e38dee186df3730b4639f23fe1fdf8659d7e04e1b9678efc7f2fe0cde2770",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "mortification-of-sin-teens": Original(
-        "baa7641cbfaf474ad017246a46f5695f01bb1886fb274066cf1ec4be296ba45f",
-        "A weed pulled up with every root showing: Owen's \"be killing sin, "
-        "or it will be killing you\", root and all.",
+        "008db31bd9465d6476f2abaaa8d659a49ce45e58d067c171c5bb50e708148659",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "orthodoxy-teens": Original(
-        "6d15989d4fcb01892f3eae056b2da89b2a8b94470ccae977d2d285f124123d07",
-        "A single daisy under the stars: the God who makes every daisy "
-        "separately and says \"Do it again\".",
+        "689ec3e1086ec7d5e7db5d0d67ea4c10456ee22d5dabd5ae822995061a5c7f4d",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "pensees-teens": Original(
-        "5a6e96f7522def2bcdc85300b22733fd08135cb03fcd4b06643718273220b487",
-        "A coin spinning in the air above the table: Pascal's wager, before "
-        "it lands.",
+        "ca59c3f8b3911d89b232a1ca4d940ed05f43056f5b05355d3a56632048a5ff2e",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "the-bruised-reed-teens": Original(
-        "9625d29df1816444693bb85e9436b04ec55711459c4f75cc3dbd3c6a3026c47a",
-        "Reeds at the water's edge at dusk, one bent over but not broken: "
-        "\"a bruised reed shall he not break\".",
+        "f07143056a790920afedac4c7276d4ca2e030cb743b87481f4b80380ed0f1a22",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "the-imitation-of-christ-teens": Original(
-        "c8ad92923fd3c9b5b8613f6482743a7370ee86343017cb8449b0b18bf3f21606",
-        "A monk's cell door, shut, with warm light under it: \"when thou "
-        "hast shut thy door, pray\", the cell Thomas keeps coming back to.",
+        "8ccaec18305cd42f247dd5b72bee37cff5628cf9c6c80131c6ac614d62fddcff",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "the-practice-of-the-presence-of-god-teens": Original(
-        "dd1acf1e7b1b03016f5114da40eb61a533b55b11d339668946732ae3516713fa",
-        "A pot over a small fire, its steam rising straight up: God found "
-        "among the pots and pans of the monastery kitchen.",
+        "bd84f37651d17e89b74b1ae03c1b2b8f0d652552eb762990048af0af18934335",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "the-pursuit-of-god-teens": Original(
-        "a6c71ec036da36c42c441cf9d41fa3531be3f0e415839e1be1e9115903fd7db8",
-        "A red curtain torn from top to bottom with light pouring through: "
-        "Tozer's chapter on the veil removed.",
+        "fe10995284a9495385ace6b963ad16c8e2c6ef81f122bb370c12cbaab90cfa6b",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "the-secret-of-guidance-teens": Original(
-        "62ae80c207f5f9558dc302d36f4cbf31a80aa153a1c62ffe88365b139a5c54d2",
-        "Railway lines running toward a town's lights on a dark horizon: "
-        "Meyer's circumstances lining up like lights multiplying as a night "
-        "train nears a town.",
+        "bd59c47889e78db1ff6ed8b31d48ef10879e465a7336563336ec256534066703",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "the-way-to-god-teens": Original(
-        "5b8d723cf94e348f68419047ad6fa54cb89a771588f19b9491b19bd030d00a56",
-        "A road at night to a cottage with one lit window, a small figure "
-        "walking home: \"turn round, like the prodigal son, and come home\".",
+        "10b643f50e18d4022a1eea602e63bcd10a93da02718c97147cac03b7e8c52c30",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
-    # Later volumes of the teen series (2026-10-13): the same mark at Book 1's
-    # geometry, redrawn in SVG (Book 1's source was never committed), with the
-    # weather changing by volume as the series began.
     "real-questions-2": Original(
-        "f3c7d84aced2c926b29ad3db041bd2c21e527364289808767329e0f27b249bc2",
-        "The question mark under a crescent moon and thin cloud on deep "
-        "teal: Real Questions, Book 2.",
+        "169498229eecefabbeb3adfb4aaa324a3363586a6e533a5fc12c75f2e07d6119",
+        "Real Questions (2026-12): a ruled notebook page, tape and pen doodles.",
     ),
     "real-questions-3": Original(
-        "750c031b4443bb61dd0002f467bd81a4c9841b71a98cebe6497177d1173ab3c8",
-        "The question mark in falling snow on deep wine: Real Questions, "
-        "Book 3.",
+        "afc48f15d5fe168ae9644c4f62fa0d6d6b56d1b5795fe5f347639a7647032e6a",
+        "Real Questions (2026-12): a ruled notebook page, tape and pen doodles.",
     ),
     "they-were-young-3": Original(
         "6618cfa92f7ac0538b7c38a1df51efe4b2938be7e905c16020b77ca25cebb629",
@@ -2926,30 +2822,88 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "The catena family's chain of lamps, here seven, around David's lyre at dawn. "
         "Drawn as SVG and rendered with Chrome; generator scripts/original_grounds/catena.py.",
     ),
-    # The Golden Chain, Vols. 1-4 (Aquinas's Catena Aurea): one family, a heavy
-    # gold chain hung in a catenary across a dark foreground under a starry
-    # sky, each volume under its own sky (Matthew violet, Mark sea-green, Luke
-    # oxblood, John night-blue). The chain sits between the subtitle band and
-    # the mark zone. Generator: scripts/original_grounds/golden_chain.py.
     "catena-aurea-matthew": Original(
-        "64142ebbafae129ab42780a01b33813e9a26bc2269a8056dab002f1305c8242e",
-        "The series' own image, the Golden Chain, under a violet night. Drawn as SVG "
-        "and rendered with Chrome; generator scripts/original_grounds/golden_chain.py.",
+        "3ef345b918d552c73c7cfa7a518dd5975e42fbdc77e7e82470a422f05b235372",
+        "The Golden Chain (2026-12): a gold chain, the Fathers' names beside it.",
     ),
     "catena-aurea-mark": Original(
-        "f58494dea273acbeeae71c6e92a40f50a4724e28613eb8723c2222498b90db38",
-        "The series' own image, the Golden Chain, under a sea-green night. Drawn as SVG "
-        "and rendered with Chrome; generator scripts/original_grounds/golden_chain.py.",
+        "ba9bfff81e72b5c45cbb1d89a527dc582362e7554c08647289ec052ddddf9577",
+        "The Golden Chain (2026-12): a gold chain, the Fathers' names beside it.",
     ),
     "catena-aurea-luke": Original(
-        "782240b3e161f1702d4825a2376bbd5bf02af1ab564f71dba4d92ba13e778375",
-        "The series' own image, the Golden Chain, under an oxblood night. Drawn as SVG "
-        "and rendered with Chrome; generator scripts/original_grounds/golden_chain.py.",
+        "9dec6605104d6399ca28d6b6ba0b71b32a005b4448948785b27bfd143ab431b7",
+        "The Golden Chain (2026-12): a gold chain, the Fathers' names beside it.",
     ),
     "catena-aurea-john": Original(
-        "c393a59d6e0887ead1095c446c4ffc368707661995542c3de94418c58c1660a3",
-        "The series' own image, the Golden Chain, under a night-blue sky. Drawn as SVG "
-        "and rendered with Chrome; generator scripts/original_grounds/golden_chain.py.",
+        "f101d0fa510828c7222013fd30060ec3196ff5b585cebd8e9e88b75d22fc1e62",
+        "The Golden Chain (2026-12): a gold chain, the Fathers' names beside it.",
+    ),
+    "pilgrims-progress-teens": Original(
+        "7ccc091ee60f949acaa513144dcaf2549ec3c9311f042058991c61a81664ffb1",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
+    ),
+    "a-retrospect-teens": Original(
+        "51f68938359b0043addd98f6f7a51e044c0e398abf75f6837a9c4504695db3b3",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
+    ),
+    "amanda-smith-autobiography-teens": Original(
+        "72462161283270feefd087f72c70b39fd5a69737e648edc9a6cbee7ff34fe236",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
+    ),
+    "talks-to-the-farmer-teens": Original(
+        "e47d296f8eabc8eafd7574aeba42a333080dcf8328727770bfea69587a5b355f",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
+    ),
+    "the-life-of-trust-teens": Original(
+        "085d5f173671da00a075c78033f1e7e5a20e9f8b137ac230a7cf16d69144147a",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
+    ),
+    # Learning to Pray With, Vols. 1-7 (Ochorus Originals): the series look the
+    # founder picked on 2026-12-06 (mockup Q15), a two-tone paper cut drawn for
+    # the `papercut` layout. Generator: scripts/original_grounds/series_covers/
+    # papercut.py (built by series_covers/build.py). Replaces the night scenes
+    # each volume first shipped with.
+    "learning-to-pray-with-george-muller": Original(
+        "170c03cb57759e9ba09e23769a7217ff2b46299110a02f18c8e2303b393d8ad5",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front Müller's orphan house on Ashley Down, its windows lit. "
+        "No likeness.",
+    ),
+    "learning-to-pray-with-hudson-taylor": Original(
+        "f4af12b7e1125970b18a74b3de35940a07b8232e5c4710bc985f8fd7f8356369",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front a junk on the water with one lantern burning. "
+        "No likeness.",
+    ),
+    "learning-to-pray-with-andrew-murray": Original(
+        "f4fbd73f33d89d8d9ddeac41130849da31ad55693de4cdc6d7b503157cb6fa94",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front the mountains behind Wellington and a Cape house with one window lit. "
+        "No likeness.",
+    ),
+    "learning-to-pray-with-susanna-wesley": Original(
+        "f4eaed62e30ef4df8ef040006d5bc4b6d0042d80bfd47cb2446b90227dc664d5",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front the Epworth rectory and church tower, two windows lit. "
+        "No likeness.",
+    ),
+    "learning-to-pray-with-e-m-bounds": Original(
+        "b45799f99c3bdc9be3e87ffba07014150fa6f556bcd2aa949e0e6edc8959b362",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front a house among Georgia pines, one window lit. "
+        "No likeness.",
+    ),
+    "learning-to-pray-with-praying-hyde": Original(
+        "418d1789a5034ddef34b8878e559afe7263d80b7402b7d61224d749988d22063",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front a Punjab village among palms, one doorway lit. "
+        "No likeness.",
+    ),
+    "learning-to-pray-with-mary-slessor": Original(
+        "eba06985f4c64014cb45bce2d7082bc3eb32979712561c426a97c3a338e0c9c8",
+        "Learning to Pray With (2026-12): a two-tone paper cut, paper hills in "
+        "the book's colour under a paper sun, and in front a mission house among the palms of Calabar, its doorway lit. "
+        "No likeness.",
     ),
 }
 

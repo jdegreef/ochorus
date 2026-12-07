@@ -6,8 +6,7 @@ feedback button on any page and describes a suggestion about the language, the
 content, a feature, or a bug. The submit endpoint captures WHERE they were
 (page URL + the resolved work, when the page is a book/sermon/etc.) so a
 language note carries "which book, which chapter, which language" without the
-admin having to ask. From there it is a triage queue the admin works like the
-review queue: a status, an optional note, an assignee.
+admin having to ask. From there it is a triage queue the admin works: a status, an optional note, an assignee.
 
 Feedback is not reader-visible content — approving or triaging it changes no
 prerendered page — so nothing here touches the content-revision digest.

@@ -73,10 +73,6 @@ STRINGS = {
         "translation_edition": (
             "This translation was prepared by Ochorus, a free library of Christian classics."
         ),
-        "ai_unreviewed": (
-            "This is an AI translation that is awaiting review by a native "
-            "speaker. It is not the author's original text."
-        ),
         "read_online": "Read it online, free, at",
         # A young-reader chapter's questions (``Chapter.study_questions``), under
         # the reader's own headings (messages reader_questions_young/teens); the
@@ -145,8 +141,8 @@ STRINGS.update(
 #:                line before the link) and edition — the colophon's line after
 #:                the book's ``attribution``, which is then the rights statement
 #:                (it carries the translation's licence). Both replace the
-#:                generic public-domain / translation line and its review
-#:                notice, which describe Ochorus translating an author's book —
+#:                generic public-domain / translation line, which describes
+#:                Ochorus translating an author's book —
 #:                not what a translation imprint's edition is.
 #: No English fallback: a language with no page gets the generic back matter.
 IMPRINT_PAGES: dict = json.loads(
@@ -599,8 +595,6 @@ def _rights(ed: Edition) -> str:
             parts.append(f'<p dir="auto">{_e(ed.book.attribution.strip())}</p>')
         parts.append(f"<p>{_e(ed.imprint['edition'])}</p>")
         return "".join(parts)
-    if ed.book.source_type == Book.SourceType.AI_UNREVIEWED:
-        parts.append(f'<p class="notice">{_e(s["ai_unreviewed"])}</p>')
     if is_in_copyright(ed.book):
         # The © line IS the rights statement; the edition line follows it.
         # dir="auto": the © line is usually English inside an RTL edition,

@@ -1,0 +1,19 @@
+{
+    "kind": "bio",
+    "slug": "a-b-simpson",
+    "language": "zh",
+    "job_issue": 10575,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Matthew 28:18",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Matthew 28:19a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        }
+    ]
+}

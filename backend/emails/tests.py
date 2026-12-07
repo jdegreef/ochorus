@@ -439,8 +439,14 @@ class LifecycleStepTests(TestCase):
             )
 
     def test_fresh_account_is_due_welcome(self):
-        profile = self._profile(age_days=0)
+        profile = self._profile(age_days=1 / 1440)  # a minute old
         self.assertEqual(due_step(profile, timezone.now()).name, WELCOME_STEP)
+
+    def test_brand_new_account_waits_for_its_language(self):
+        # The site saves a new reader's language a moment after sign-up; the
+        # sweep must not greet them in the default English before it lands.
+        profile = self._profile(age_days=0)
+        self.assertIsNone(due_step(profile, timezone.now()))
 
     def test_plan_nudge_after_welcome_when_no_plan(self):
         profile = self._profile(age_days=3)

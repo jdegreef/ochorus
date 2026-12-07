@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { isCrawler } from '$lib/crawler';
 	import EndOrnament from '$lib/components/EndOrnament.svelte';
 	import { glossaryHref, glossaryTermsIn, titleCase } from '$lib/glossary';
 	import { assetHtml } from '$lib/assetUrl';
@@ -101,7 +102,8 @@
 		bookId,
 		authorNodeId,
 		toQa,
-		chapterHreflang
+		chapterHreflang,
+		MODERN_EDITIONS_INDEXED
 	} from '$lib/seo';
 	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH, coverVariants, isArtCover, landscapeUrl, shareImage } from '$lib/coverArt';
 	import { baseEdition, bookChapterPath, modernChapterPath } from '$lib/reading-schema';
@@ -170,9 +172,9 @@
 
 	// --- SEO head (this page prerenders — see +page.ts) -------------------------
 	// Self-referential canonical. hreflang only among the editions offered to
-	// search — English and reviewed or native ones (`indexed_languages`, the same
-	// rule as the sitemap's `advertisesChapters`): an unreviewed AI translation
-	// is neither an alternate nor given any. Not on a fallback page or the
+	// search — English and ones written in their language (`indexed_languages`,
+	// the same rule as the sitemap's `advertisesChapters`): an AI translation's
+	// chapter is neither an alternate nor given any. Not on a fallback page or the
 	// Modern edition, whose canonical is elsewhere.
 	// A missing edition renders the English one (see languageFallback). The
 	// canonical follows it always; the notice not in the Modern edition, where
@@ -609,6 +611,11 @@
 		const s2 = slug;
 		const lang = getLang();
 		bookForProgress = null;
+		// A crawler has no progress to show (see $lib/crawler) — except on a
+		// book's last chapter, where this fetch is what draws the links on to the
+		// next book in the series or the canon, which a crawler should follow.
+		// Untracked, so chapter turns still don't refetch.
+		if (isCrawler() && untrack(() => !!chapter.next)) return;
 		let cancelled = false;
 		getBook(s2, lang)
 			.then((b) => {
@@ -1688,7 +1695,8 @@
 		const next = chapter.next;
 		const s = slug;
 		const language = editionLang(edition);
-		if (!next) return;
+		// A crawler never taps Next: don't spend an API read on it ($lib/crawler).
+		if (!next || isCrawler()) return;
 		const url = `${API_BASE_URL}/api/library/books/${s}/chapters/${next.order}/?language=${language}`;
 		// timeout guarantees the prefetch even when idle never comes (busy or
 		// backgrounded tab); setTimeout covers browsers without rIC (Safari).
@@ -2063,11 +2071,10 @@
 	});
 </script>
 
-<!-- An unreviewed Modern English edition is AI-rewritten text no person has
-     approved: kept out of the index as well as the sitemap ($lib/sitemap) until
-     `approve_translation <slug> --language en-modern`. Never shown to readers. -->
+<!-- A Modern English edition is AI-rewritten text: kept out of the index as well
+     as the sitemap while $lib/sitemap's MODERN_EDITIONS_INDEXED is off. -->
 <svelte:head>
-	{#if edition === 'modern' && chapter.source_type !== 'ai_reviewed'}
+	{#if edition === 'modern' && !MODERN_EDITIONS_INDEXED}
 		<meta name="robots" content="noindex" />
 	{/if}
 	<!-- The payload minus its body, for the hydration load: the body is read back

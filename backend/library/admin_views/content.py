@@ -150,8 +150,7 @@ class AdminStatsView(APIView):
                         "words": 0,
                         "source_types": {
                             "public_domain": 0,
-                            "ai_reviewed": 0,
-                            "ai_unreviewed": 0,
+                            "ai_translation": 0,
                         },
                     }
                 )
@@ -226,24 +225,17 @@ class AdminStatsView(APIView):
         }
         return {
             "public_domain": counts.get("public_domain", 0),
-            "ai_reviewed": counts.get("ai_reviewed", 0),
-            "ai_unreviewed": counts.get("ai_unreviewed", 0),
+            "ai_translation": counts.get("ai_translation", 0),
         }
 
     def _author_translations(self) -> dict:
         agg = AuthorTranslation.objects.aggregate(
             total=Count("id"),
-            reviewed=Count("id", filter=Q(reviewed=True)),
-            # Translated from English that has since been replaced. Independent
-            # of `reviewed` — an approved translation can still go stale.
+            # Translated from English that has since been replaced.
             stale=Count("id", filter=Q(source_stale=True)),
         )
-        total = agg["total"] or 0
-        reviewed = agg["reviewed"] or 0
         return {
-            "total": total,
-            "reviewed": reviewed,
-            "unreviewed": total - reviewed,
+            "total": agg["total"] or 0,
             "stale": agg["stale"] or 0,
         }
 
@@ -255,9 +247,6 @@ class AdminStatsView(APIView):
             .exclude(slug__in=RETIRED_BOOKS)
             .count(),
             "unpublished_sermons": Sermon.objects.filter(is_published=False).count(),
-            "unreviewed_translations": Book.objects.filter(
-                source_type=Book.SourceType.AI_UNREVIEWED
-            ).exclude(slug__in=RETIRED_BOOKS).count(),
             # Imprints are bylines, not people — they never get a bio, so
             # counting them would leave this to-do permanently unfinishable.
             "authors_without_bio": Author.objects.filter(bio="", is_imprint=False).count(),
@@ -389,7 +378,7 @@ class AdminLanguageDetailView(APIView):
         if code == "en":
             authors = Author.objects.exclude(bio_html="").order_by("name")
             return [
-                {"slug": a.slug, "name": a.name, "reviewed": True} for a in authors
+                {"slug": a.slug, "name": a.name} for a in authors
             ]
         trs = (
             AuthorTranslation.objects.filter(language=code)
@@ -398,14 +387,14 @@ class AdminLanguageDetailView(APIView):
             .order_by("author__name")
         )
         return [
-            {"slug": t.author.slug, "name": t.author.name, "reviewed": t.reviewed}
+            {"slug": t.author.slug, "name": t.author.name}
             for t in trs
         ]
 
     def _articles(self, code) -> list[dict]:
         """Articles that exist in this language. Like a sermon, an article is a
-        single body with no author; it carries ``source_type`` so the page can
-        badge an unreviewed AI translation."""
+        single body with no author; it carries ``source_type`` (an original or
+        an AI translation)."""
         articles = (
             Article.objects.filter(language=code)
             # The list needs none of the heavy text columns — defer them so the
@@ -595,15 +584,12 @@ class AdminLanguageDetailView(APIView):
         }
 
 
-_AI_STATES = {Book.SourceType.AI_REVIEWED, Book.SourceType.AI_UNREVIEWED}
-
-
-def _review_state_or_present(record: dict) -> str:
+def _translation_or_present(record: dict) -> str:
     """A coverage cell for a type whose original isn't a public-domain edition
-    (sermons, articles): an AI translation shows its review state, anything
+    (sermons, articles): an AI translation reads "ai_translation", anything
     else is simply "present"."""
     st = record["source_type"]
-    return st if st in _AI_STATES else "present"
+    return st if st == Book.SourceType.AI_TRANSLATION else "present"
 
 
 def _with_asking(rows: list[dict], kind: str, wanted: dict) -> list[dict]:
@@ -646,10 +632,9 @@ class AdminCoverageView(APIView):
     Books, sermons, plans, biographies and articles each get their own matrix but
     share one column set (every language present in any of them, English first). A
     book cell carries its ``source_type``; an article's translated cells do too, its
-    English original shown as "present" (see ``_article_rows``); a biography's translated cells carry
-    ai_reviewed / ai_unreviewed (from ``AuthorTranslation.reviewed``) with the
-    English original shown as "present"; a sermon's translated cells carry its
-    review state the same way; plan cells are simply "present" (no source_type). A missing language is absent from the
+    English original shown as "present" (see ``_article_rows``); a biography's
+    and a sermon's translated cells carry ai_translation with the English
+    original shown as "present"; plan cells are simply "present" (no source_type). A missing language is absent from the
     row's ``cells``.
     """
 
@@ -816,14 +801,12 @@ class AdminCoverageView(APIView):
         return rows
 
     def _sermon_rows(self) -> list[dict]:
-        """A translated sermon carries its review state (ai_reviewed /
-        ai_unreviewed) like an article, so an unreviewed one is visible — and
-        linkable to the review queue — from the matrix; anything else (the
-        original, whatever its provenance) reads "present"."""
+        """A translated sermon reads ai_translation like an article; anything
+        else (the original, whatever its provenance) reads "present"."""
         records = Sermon.objects.select_related("author").values(
             "slug", "language", "source_type", "title", "author__name", "sort_order"
         )
-        return self._rows(records, _review_state_or_present, with_author=True)
+        return self._rows(records, _translation_or_present, with_author=True)
 
     def _plan_rows(self) -> list[dict]:
         records = Plan.objects.values("slug", "language", "title", "sort_order")
@@ -833,23 +816,22 @@ class AdminCoverageView(APIView):
         """Articles (row = slug) × language. Authorless, like a plan; the display
         title is the ``h1`` headline (an article has no ``title`` field).
 
-        A translated cell carries its ``source_type`` (ai_reviewed / ai_unreviewed)
-        like a book. The English original is site writing, not a public-domain
+        A translated cell carries its ``source_type`` (ai_translation) like a
+        book. The English original is site writing, not a public-domain
         work — it only carries ``public_domain`` as the model default — so it
         reads "present" rather than "PD".
         """
         records = Article.objects.annotate(title=F("h1")).values(
             "slug", "language", "source_type", "title", "sort_order"
         )
-        return self._rows(records, _review_state_or_present, with_author=False)
+        return self._rows(records, _translation_or_present, with_author=False)
 
     def _bio_rows(self) -> list[dict]:
         """Author long-form biographies (row = author) × language.
 
         The English biography lives on ``Author.bio_html``; each translation is
-        an ``AuthorTranslation`` with its own ``bio_html`` and a ``reviewed``
-        flag, so a translated cell reads ai_reviewed / ai_unreviewed like a book
-        does and the English original shows as "present". A bio counts only when
+        an ``AuthorTranslation`` with its own ``bio_html``, so a translated cell
+        reads ai_translation like a book does and the English original shows as "present". A bio counts only when
         its long-form body is non-empty — the same test the language pages use.
         Doesn't go through ``_rows``: the English source and the translations
         live in two different models, not one per-(slug, language) table.
@@ -858,7 +840,7 @@ class AdminCoverageView(APIView):
         for a in Author.objects.exclude(bio_html="").values("slug", "name"):
             rows[a["slug"]] = {"slug": a["slug"], "title": a["name"], "cells": {"en": "present"}}
         translations = AuthorTranslation.objects.exclude(bio_html="").values(
-            "author__slug", "author__name", "language", "reviewed", "source_stale"
+            "author__slug", "author__name", "language", "source_stale"
         )
         for t in translations:
             slug = t["author__slug"]
@@ -867,9 +849,9 @@ class AdminCoverageView(APIView):
                 # A translated bio whose English original is blank — unusual, but
                 # show it rather than silently drop the work.
                 row = rows[slug] = {"slug": slug, "title": t["author__name"], "cells": {}}
-            row["cells"][t["language"]] = "ai_reviewed" if t["reviewed"] else "ai_unreviewed"
+            row["cells"][t["language"]] = Book.SourceType.AI_TRANSLATION.value
             # The English was replaced after this was translated (author_sync
-            # sets it; a re-translation or approval clears it) — the wording may
+            # sets it; a re-translation or mark-current clears it) — the wording may
             # describe text that no longer exists. Only languages that ARE stale
             # are listed, and only bios track this today.
             if t["source_stale"]:
@@ -877,12 +859,12 @@ class AdminCoverageView(APIView):
         return sorted(rows.values(), key=lambda r: r["title"].lower())
 
 
-@requires(AdminCapability.REVIEW, verb=AdminVerb.ACT, language_arg="language")
+@requires(AdminCapability.TRANSLATE, verb=AdminVerb.ACT, language_arg="language")
 class AdminTranslationMarkCurrentView(AdminAudited, APIView):
     """POST {kind, slug, language}: someone checked a stale translation against
     the current English and it still holds — the English change was a typo fix,
-    say — so re-baseline it and clear its ↻ in the coverage matrix. A review
-    act in that language, like a review decision."""
+    say — so re-baseline it and clear its ↻ in the coverage matrix. A
+    translation act in that language."""
 
     audit_action = AdminAction.Action.TRANSLATION_MARK_CURRENT
 

@@ -172,9 +172,17 @@ export function hreflangExact(path: string, available: string[]): Hreflang | nul
 }
 
 /**
+ * Whether the Modern English edition's chapters are offered to search engines
+ * (the `modern` section, and no `noindex` on its chapter pages). Off: it is
+ * AI-rewritten text, held to the same rule as an AI translation's chapters
+ * (founder decision 2026-12-07 to keep search as it was). One switch for both.
+ */
+export const MODERN_EDITIONS_INDEXED = false;
+
+/**
  * A chapter page's hreflang: the editions whose chapters are offered to search
- * (`indexed`, the API's English + reviewed/native editions) — or `null`. Null
- * when THIS page's edition is not among them (an unreviewed translation must
+ * (`indexed`, the API's English + native-language editions) — or `null`. Null
+ * when THIS page's edition is not among them (an AI translation's chapter must
  * not claim, or be claimed by, an alternate set), and when it would name only
  * itself.
  */
@@ -393,18 +401,6 @@ export function breadcrumb(items: { name: string; url: string }[]) {
 export function breadcrumbLd(items: { name: string; href: string }[]): string {
 	return jsonLd(breadcrumb(items.map((c) => ({ name: c.name, url: c.href }))));
 }
-
-/**
- * Locales whose supplementary UI copy — FAQ headings, reflection-question
- * headings — has been translated AND native-reviewed. Every advertised locale
- * carries the KEYS (catalogue parity is enforced), but the un-reviewed ones hold
- * the English source as a gated-off placeholder; a page renders these extras
- * only for the locales in this set, so nothing unreviewed reaches a reader. The
- * one copy: the book page (FAQ) and the sermon page (reflection questions) both
- * gate on it, so adding a reviewed locale is one edit, not two that drift. Add a
- * locale here once a native speaker has checked its keys.
- */
-export const REVIEWED_UI_LOCALES = new Set(['en', 'es', 'pt', 'fr']);
 
 /**
  * A schema.org FAQPage as a ready-to-inject JSON-LD script, built from the same

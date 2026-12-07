@@ -223,7 +223,9 @@ describe('young-reader editions are framed in every language', () => {
 	// work (the sibling-editions convention). Its English wears a designed or
 	// drawn cover, framed with its edition line; its translations may wear a
 	// painted ground, and without a BOOK_LAYOUT pin they took the adult author's
-	// layout, so one work came out in two looks (2026-11-01).
+	// layout, so one work came out in two looks (2026-11-01). A series look
+	// keyed by slug in BOOK_LAYOUT (Straight Talk's `teenposter`, 2026-12) is
+	// the same in every language, so it passes too.
 	const rows = allBookRows();
 	const works = new Set(rows.map((b) => b.slug));
 	const young = rows.filter((b) => {
@@ -236,6 +238,7 @@ describe('young-reader editions are framed in every language', () => {
 	});
 
 	it.each(young.map((b) => [`${b.slug}.${b.language}`, b] as const))('%s is framed', (_key, b) => {
+		if (BOOK_LAYOUT[b.slug]?.layout === 'teenposter') return;
 		expect(
 			coverLayoutFor(b.author[0], null, b.slug, b.title),
 			`${b.slug}: pin it to null in coverLayouts.BOOK_LAYOUT`

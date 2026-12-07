@@ -586,7 +586,7 @@ The boy who prayed at a shrine against Christianity ended as one of the best-kno
 
 ### Read More on Ochorus
 
-There are not yet any of Kanzo Uchimura's own books in the library, but his full biography on his author page tells the rest of his story in more depth: his lonely years in America, the night he finally understood the cross at Amherst, the death of his daughter Ruth, and how an American friend's thirty years of daily prayer opened his eyes to the hope of Christ's return.
+Kanzo Uchimura's own account of how he became a Christian, which this chapter quotes, is in the library, and his full biography on his author page tells the rest of his story in more depth: his lonely years in America, the night he finally understood the cross at Amherst, the death of his daughter Ruth, and how an American friend's thirty years of daily prayer opened his eyes to the hope of Christ's return.
 
 ## Richard Allen: The Night the Dungeon Shook
 

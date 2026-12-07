@@ -20,11 +20,10 @@
 		stalled: { label: 'Stalled', tone: 'text-danger' },
 		in_progress: { label: 'Claimed', tone: 'text-text' },
 		queued: { label: 'Queued', tone: 'text-muted' },
-		review: { label: 'Shipped, issue open', tone: 'text-accent' },
 		done: { label: 'Shipped, issue open', tone: 'text-accent' },
 		unknown: { label: 'Unknown', tone: 'text-warning' }
 	};
-	const ORDER: JobBoardStatus[] = ['stalled', 'in_progress', 'queued', 'review', 'done', 'unknown'];
+	const ORDER: JobBoardStatus[] = ['stalled', 'in_progress', 'queued', 'done', 'unknown'];
 
 	let status = $state<'' | JobBoardStatus | 'pr'>('');
 	let language = $state('');
@@ -42,9 +41,7 @@
 					? true
 					: status === 'pr'
 						? !!j.pr_url
-						: status === 'review'
-							? j.status === 'review' || j.status === 'done'
-							: j.status === status
+						: j.status === status
 			)
 			.sort(
 				(a, b) =>
@@ -83,8 +80,8 @@
 			tone: 'text-warning'
 		},
 		{
-			key: 'review' as const,
-			value: count('review') + count('done'),
+			key: 'done' as const,
+			value: count('done'),
 			label: 'Shipped, issue open',
 			sub: 'safe to close',
 			tone: 'text-accent'

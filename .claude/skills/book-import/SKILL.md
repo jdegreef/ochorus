@@ -286,7 +286,7 @@ dropped; chapters under 120 words are dropped as stubs.
   hreflang assumes `/books/<slug>/<N>/` resolves in every locale a chapter
   exists in. So adding/removing/reordering an English chapter of a translated
   book breaks parity unless you make the same change in every language
-  (translating any new chapter — which ships unreviewed) or register the gap in
+  (translating any new chapter) or register the gap in
   `tests_translation_markup.KNOWN_CHAPTER_GAPS`. This is why the on-site
   `talks-to-the-farmer` was left one chapter short of the Gutenberg edition
   rather than "completed" with `Meal-Time in the Cornfields`). Pattern:
@@ -1785,8 +1785,8 @@ for Pascal (`build_letters_and_minor_works`, `build_pascal_french`). Traps:
 
 **An ORIGINAL-LANGUAGE edition (e.g. Pascal's own French) is `public_domain`,
 not a translation.** Book/Sermon `source_type` `public_domain` means "Public
-domain (original language)"; every translation ships `ai_unreviewed`. So a
-non-English `public_domain` row wears no review badge, and
+domain (original language)"; every translation ships `ai_translation`. So a
+non-English `public_domain` row is an original, and
 `library.originals` (consulted by the markup gate, `translation_staleness`
 and the translation-notes gate) skips it (its
 markup follows its own edition; the English is the translation). Keep the same

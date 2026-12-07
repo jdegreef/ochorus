@@ -44,6 +44,7 @@ from library.content_fixtures import (
     ARTICLES_DIR,
     AUTHORS_FILE,
     BOOKS_DIR,
+    LEGACY_SOURCE_TYPES,
     PLANS_FILE,
     SERIES_FILE,
     SERMONS_DIR,
@@ -458,6 +459,22 @@ class FixtureIntegrityTests(SimpleTestCase):
                     f"{model} {r['fields'].get('slug', '?')}: missing required "
                     f"field(s) {missing}",
                 )
+
+    def test_no_legacy_source_types(self):
+        # The loader maps the pre-2026-12-07 review values to ``ai_translation``
+        # so an older in-flight PR still seeds; the files themselves must not
+        # carry them, or the dropped review concept creeps back into the repo.
+        legacy = [
+            p.name
+            for p in ordered_fixture_paths()
+            if any(f'"source_type": "{v}"' in p.read_text(encoding="utf-8")
+                   for v in LEGACY_SOURCE_TYPES)
+        ]
+        self.assertEqual(
+            legacy, [],
+            f"fixture file(s) still say ai_unreviewed/ai_reviewed: {legacy[:5]} — "
+            'write "source_type": "ai_translation".',
+        )
 
     def test_titles_not_blank(self):
         # Present isn't enough: a "" title seeds fine, then shows on the admin
@@ -1680,19 +1697,21 @@ class CoverAssetTests(SimpleTestCase):
     def test_volume_name_series_set_the_volume_and_the_series(self):
         """Every edition of a series whose cover sets the volume's own name
         under the series (`covers.VOLUME_NAME_SERIES`) carries both: the name
-        as `cover_title` and the series as `cover_byline`. Without them its
+        as `cover_title` and the series as `cover_byline` (a `SERIES_KICKER`
+        series, the series alone). Without them its
         cover falls back to the whole long title under "Ochorus Originals" —
         the look the 2026-12 redesign retired — and a translation copied from
         English would set the English series name over its own words."""
-        from library.covers import VOLUME_NAME_SERIES
+        from library.covers import SERIES_KICKER, VOLUME_NAME_SERIES
 
         english = {f["slug"]: f for f in self.books if f["language"] == "en"}
+        series = lambda f: (f.get("series") or [None])[0]  # noqa: E731
         bad = sorted(
             f"{f['slug']}.{f['language']}"
             for f in self.books
-            if (f.get("series") or [None])[0] in VOLUME_NAME_SERIES
+            if series(f) in VOLUME_NAME_SERIES | SERIES_KICKER
             and (
-                not f.get("cover_title")
+                (series(f) in VOLUME_NAME_SERIES and not f.get("cover_title"))
                 or not f.get("cover_byline")
                 or (
                     not is_english_edition(f["language"])
@@ -2200,6 +2219,18 @@ class CoverAssetTests(SimpleTestCase):
             "in those rows, or move the dark detail into the margins",
         )
 
+    def test_scrim_tint_mirrors_the_frontend(self):
+        """`covers.SCRIM_TINT` is `coverStyles.SCRIM_TINT`: the gate measures a
+        tinted scrim only for the works Python believes are tinted, in the
+        colour it believes they are."""
+        from library.covers import SCRIM_TINT
+
+        ts = (STATIC_DIR.parent / "src" / "lib" / "coverStyles.ts").read_text()
+        block = re.search(r"export const SCRIM_TINT[^{]*\{(.*?)\n\};", ts, re.S)
+        self.assertIsNotNone(block, "coverStyles.SCRIM_TINT is gone")
+        frontend = dict(re.findall(r"'([a-z0-9-]+)': '(\d+ \d+ \d+)'", block.group(1)))
+        self.assertEqual(frontend, SCRIM_TINT, "covers.SCRIM_TINT and coverStyles.SCRIM_TINT disagree — change both")
+
     def test_type_top_mirrors_the_frontend(self):
         """`covers.TYPE_TOP` is `coverLayouts.TYPE_TOP`, copied for the scrim.
 
@@ -2457,9 +2488,10 @@ class CoverAssetTests(SimpleTestCase):
         # a wordless ground EXISTS for the translations, not that it was cut
         # from the cover: `CURATED_GROUND` is the tier for a designed cover with
         # no croppable picture in it, and a work there is as covered as one in
-        # `DERIVED_GROUND`.
+        # `DERIVED_GROUND`. So is one whose series drew it a ground of its own
+        # (`ORIGINAL_GROUND`: the Straight Talk teens, 2026-12).
         self.assertEqual(
-            sorted(translated - set(DERIVED_GROUND) - set(CURATED_GROUND)), [],
+            sorted(translated - set(DERIVED_GROUND) - set(CURATED_GROUND) - set(ORIGINAL_GROUND)), [],
             "a work with a designed English cover now has a translation, and "
             "no wordless ground for it to wear — that edition would fall back "
             "to a flat plate. Add it to DERIVED_GROUND with its crop, then run "

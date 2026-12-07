@@ -1849,10 +1849,11 @@ Part of the `translation-worker` skill (`SKILL.md`). Moved out of SKILL.md so th
   `waiting-on-god.uk`: drop `R.V.` where the words shown are Kulish (mined), and
   where the rendering follows the R.V. against Kulish (self_rendered) write
   `за англійським Переглянутим перекладом`.
-- **Articles: a translated row MUST carry `"source_type": "ai_unreviewed"`**
-  (after `related`, like every es/fr/ar file). `source_type` is create-only and
+- **Articles: a translated row MUST carry `"source_type": "ai_translation"`**
+  (after `related`, like every es/fr/ar file; `ai_unreviewed` before 2026-12-07,
+  and `tests_fixture` now fails that old value). `source_type` is create-only and
   the model default is `public_domain`, so #4724's 23 hi guides went live as
-  ORIGINALS with no review badge; migration 0186 re-gated them and
+  ORIGINALS; migration 0186 fixed them and
   `TranslatedArticleSourceTypeTests` now fails any translated article without it.
   Articles have no `translation_notes` kind — put the scripture tally in the PR.
 - **pt Bible on disk: ebible mirror `por_bpm` = `porbrbsl`** (public, USFM —
@@ -2201,3 +2202,4 @@ Part of the `translation-worker` skill (`SKILL.md`). Moved out of SKILL.md so th
   (4) A per-chapter crib (OWB text of every cited verse, the matching block of any quoted classic from its shipped edition, published read-more titles) is worth building; but match read-more books by SLUG, not by exact English title — the title match missed Foxe, Ignatius, Bunyan and others ("no edition" when one existed).
   (5) OWB-fr/es keep em dashes and use « » for inner speech; a validator that rejects em dashes or a notes checker that compares quote marks literally produces false failures. Compare OWB wording with quote marks stripped and case folded (a verse quoted from its first word is capitalised).
   (6) `og:covers` in a cloud session: the project's pinned Playwright wants a browser build that is not installed; run it with `CHROMIUM_PATH=/opt/pw-browsers/chromium`. It drew only the 16 new cards and added only their manifest entries.
+- **vi article Q&A answers overflow the 25–80 word gate** (`tests_fixture.ArticleQaShapeTests`; vi new-believer batch, #10667, 2026-12-04). The gate splits on spaces, and Vietnamese writes one syllable per "word", so a faithful translation of a 50-word English answer lands at 81–98 (bodies ran 1.37–1.54× the English). Translate the answers tighter from the start, aiming for ≤78 syllables. The OWB quotation stays whole; trim the prose around it. Count with `len(answer.split())` before running the gate.

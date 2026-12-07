@@ -1,4 +1,5 @@
 import { readJSON, writeJSON } from './persisted';
+import { PLAN_EMAIL_HELD_KEY as HELD_KEY } from './planEmailHeld';
 import { planSchedules } from './planSchedules.svelte';
 import { readReminderTime } from './reminder';
 import { signInSheet } from './signInSheet.svelte';
@@ -20,7 +21,6 @@ import type { SignupSource } from './signupSource';
  * a shared browser) doesn't switch on email nobody remembers asking for.
  */
 
-const HELD_KEY = 'ochorus:plan-email-held';
 export const HOLD_MS = 15 * 60 * 1000;
 
 /**

@@ -10,7 +10,7 @@
   "title": "Siete veces al día",
   "subtitle": "Monjes, místicos y misioneros",
   "cover_title": "",
-  "cover_byline": "",
+  "cover_byline": "Una nube de testigos en oración",
   "description": "Diecisiete capítulos breves sobre cómo oró la iglesia desde alrededor del año 500 hasta el 1500 d. C.: las horas de oración de Benito, la iglesia de Etiopía en oración, la Iglesia del Oriente en China, la Iona de Columba, Gregorio de Narek, Anselmo, Bernardo, Francisco y Clara de Asís, Tomás de Aquino, La nube del no saber, los monjes del monte Athos, Juliana de Norwich, Catalina de Siena, Wiclef, Hus y Tomás de Kempis.",
   "hook": "",
   "about_html": "<p>Este libro abarca mil años, desde la caída del antiguo mundo romano en Occidente hasta la víspera de la Reforma. A veces la gente imagina aquellos siglos como un tiempo oscuro y vacío, pero para la vida de oración fueron cualquier cosa menos vacíos. En monasterios y aldeas, en islas y montañas, en grandes ciudades y a lo largo de las rutas comerciales de Asia, los creyentes siguieron orando y enseñaron a orar a la generación siguiente. Es el volumen 5 de Una nube de testigos en oración, una serie de Ochorus que sigue al pueblo de Dios en oración desde el Antiguo Testamento hasta la iglesia de todo el mundo hoy.</p><p>Sus diecisiete capítulos avanzan en cuatro partes. Con los monjes y los misioneros guardamos las siete horas de oración de Benito, encontramos a la antigua iglesia de Etiopía, seguimos a la Iglesia del Oriente hasta China y desembarcamos en Iona con Columba. Luego buscamos el rostro de Dios con Gregorio de Narek, Anselmo, Bernardo, Francisco y Clara; aprendemos de maestros y místicos como Tomás de Aquino, los monjes del monte Athos, Juliana de Norwich y Catalina de Siena; y volvemos a la Palabra con Wiclef, Hus y Tomás de Kempis.</p><p>Cada capítulo cuenta su historia a partir de las fuentes más antiguas, y dice con claridad dónde empieza la leyenda y cuándo una oración famosa no es en realidad de la persona cuyo nombre lleva. Cita a los testigos palabra por palabra, de sus libros en la biblioteca, siempre que puede, y termina con tres ideas clave, una palabra para hoy, una práctica para probar, una oración final y preguntas para reflexionar. Dos apéndices reúnen todas las ideas por temas y todos los pasajes de la Escritura en el orden de la Biblia. La Escritura se cita de la Open Word Bible (OWB), edición Balanced en español, que está dedicada al dominio público.</p>",
@@ -41,7 +41,7 @@
    }
   ],
   "publication_year": 2026,
-  "source_type": "ai_unreviewed",
+  "source_type": "ai_translation",
   "source_url": "",
   "attribution": "© Ochorus. Un original de Ochorus, gratuito para leer y compartir. Las citas bíblicas son de la Open Word Bible (OWB), edición Balanced, que está dedicada al dominio público (CC0).",
   "cover_url": "/covers/art/seven-times-a-day.jpg",

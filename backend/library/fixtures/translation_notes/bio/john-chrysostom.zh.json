@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "john-chrysostom",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Psalms 24:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Job 1:21",
+   "status": "self_rendered"
+  }
+ ]
+}

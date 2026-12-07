@@ -10,6 +10,10 @@ the one-click ``List-Unsubscribe`` headers to every message.
 from __future__ import annotations
 
 import logging
+from collections.abc import Iterator
+from contextlib import contextmanager
+from contextvars import ContextVar
+from dataclasses import dataclass, field
 
 from django.conf import settings
 from django.utils import timezone
@@ -20,6 +24,64 @@ from .rendering import RenderedEmail
 from .resend_client import ResendError, send_email
 
 logger = logging.getLogger(__name__)
+
+
+@dataclass
+class SendTally:
+    """What :func:`deliver` attempted inside one :func:`tally_sends` block.
+
+    Only real attempts count: a send skipped (sending off, allowlist) or already
+    sent is not one, and nor is a retry of one that failed before. The steps
+    retry a failed send every run, so counting retries would raise the same
+    alarm every 15 minutes for one address that never works. ``errors`` keeps the first few provider errors, so a
+    report names the cause without carrying every address.
+    """
+
+    attempted: int = 0
+    failed: int = 0
+    errors: list[str] = field(default_factory=list)
+
+    # A failure on its own stays a warning (one bad address is routine). An
+    # outage shows as every attempt failing, or as a tenth or more of them
+    # failing in a run that tried enough sends for a share to mean something.
+    MANY = 5
+    SHARE = 0.1
+    KEEP_ERRORS = 3
+
+    def record(self, error: str | None) -> None:
+        self.attempted += 1
+        if error is not None:
+            self.failed += 1
+            if len(self.errors) < self.KEEP_ERRORS:
+                self.errors.append(error)
+
+    @property
+    def many_failed(self) -> bool:
+        if self.failed >= 2 and self.failed == self.attempted:
+            return True
+        return self.failed >= self.MANY and self.failed >= self.SHARE * self.attempted
+
+
+_tally: ContextVar[SendTally | None] = ContextVar("send_tally", default=None)
+
+
+def _record(error: str | None) -> None:
+    if (tally := _tally.get()) is not None:
+        tally.record(error)
+
+
+@contextmanager
+def tally_sends() -> Iterator[SendTally]:
+    """Count :func:`deliver`'s attempts and failures inside the block.
+
+    Nothing is counted outside one (an API request, the shell).
+    """
+    tally = SendTally()
+    token = _tally.set(tally)
+    try:
+        yield tally
+    finally:
+        _tally.reset(token)
 
 
 def emails_enabled() -> bool:
@@ -107,6 +169,7 @@ def deliver(
     )
     if not created and message.status == SendStatus.SENT:
         return message
+    retry = not created and message.status == SendStatus.FAILED
 
     if not emails_enabled():
         message.status = SendStatus.SKIPPED
@@ -131,11 +194,16 @@ def deliver(
         )
     except ResendError as exc:
         logger.warning("send failed for %s: %s", idempotency_key, exc)
+        error = str(exc)[:300]
+        if not retry:
+            _record(error)
         message.status = SendStatus.FAILED
-        message.error = str(exc)[:300]
+        message.error = error
         message.save(update_fields=["status", "error"])
         return message
 
+    if not retry:
+        _record(None)
     message.provider_message_id = provider_id
     message.status = SendStatus.SENT
     message.sent_at = timezone.now()

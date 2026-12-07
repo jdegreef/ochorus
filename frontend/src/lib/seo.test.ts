@@ -307,7 +307,7 @@ describe('chapterHreflang', () => {
 		expect(chapterHreflang(path, [], 'en')).toBeNull();
 	});
 
-	it('gives an unreviewed edition (not in the indexed set) no alternates', () => {
+	it('gives an AI-translated edition (not in the indexed set) no alternates', () => {
 		expect(chapterHreflang(path, ['en', 'es'], 'sw')).toBeNull();
 	});
 

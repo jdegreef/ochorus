@@ -60,22 +60,14 @@ describe('AboutThisText', () => {
 		expect(el.textContent).not.toContain('public domain');
 	});
 
-	it('names a translation the same whatever its review state', () => {
-		const shown = (['ai_unreviewed', 'ai_reviewed'] as const).map((source_type) => {
-			const el = render(book({ language: 'es', source_type, attribution: '', source_url: '' }));
-			const html = el.innerHTML;
-			unmount(app!);
-			app = null;
-			target.remove();
-			return html;
-		});
-		expect(shown[0]).toBe(shown[1]);
-		expect(shown[0]).toContain('Translated from the English edition');
-		expect(shown[0]).not.toMatch(/review|AI/);
+	it('names a translation plainly, with no review or AI wording', () => {
+		const el = render(book({ language: 'es', source_type: 'ai_translation', attribution: '', source_url: '' }));
+		expect(el.innerHTML).toContain('Translated from the English edition');
+		expect(el.innerHTML).not.toMatch(/review|AI/);
 	});
 
 	it('links no English edition that is not published', () => {
-		const el = render(book({ language: 'es', source_type: 'ai_reviewed', available_languages: ['es'] }));
+		const el = render(book({ language: 'es', source_type: 'ai_translation', available_languages: ['es'] }));
 		expect(labels(el)).not.toContain('Translation');
 	});
 });

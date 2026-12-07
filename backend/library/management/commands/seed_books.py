@@ -91,9 +91,9 @@ CHAPTER_FIELDS = ("order", "title", "body_html", "study_questions", "summary")
 # "changed to empty".
 CHAPTER_EXTRA_FIELDS = ("study_questions", "summary")
 
-# Seeded on create, then owned by workflows that act on the live DB:
-# approve_translation flips source_type (37 fixture books still say
-# ai_unreviewed), and an urgent copyright unpublish clears is_published there.
+# Seeded on create, then owned by the live DB: an urgent copyright unpublish
+# clears is_published there, and source_type has been corrected in place by
+# data migrations (0036, 0186) where a fixture once said public_domain.
 # Same set and same reasoning as seed_sermons.CREATE_ONLY_FIELDS, which spells
 # it out; a fixture that re-asserted either would walk the decision back.
 CREATE_ONLY_FIELDS = frozenset({"source_type", "is_published"})

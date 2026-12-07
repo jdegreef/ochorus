@@ -78,14 +78,14 @@ _TITLE_RE = re.compile(
 # How each translated type is delivered — appended to the issue body so the
 # worker session knows which pipeline ships it.
 _JOB_GUIDANCE = {
-    "book": "Produces an `ai_unreviewed` book translation shipped via the normal PR flow.",
-    "sermon": "Produces an `ai_unreviewed` sermon translation shipped via the normal PR flow.",
+    "book": "Produces an `ai_translation` book translation shipped via the normal PR flow.",
+    "sermon": "Produces an `ai_translation` sermon translation shipped via the normal PR flow.",
     "plan": (
         "Ships as a localized `Plan` + `PlanDay` rows for this language "
         "(the `seed_plans` release step upserts them from the plan definition)."
     ),
     "bio": (
-        "Ships as an `ai_unreviewed` long-form biography under "
+        "Ships as an `ai_translation` long-form biography under "
         "`library/migrations/data/author_bios_<language>/` (`<slug>.short.txt` + "
         "`<slug>.html`); the `seed_author_translations` release step upserts it."
     ),
@@ -97,7 +97,7 @@ _JOB_GUIDANCE = {
         "language rather than shown in English — so every topic must be covered."
     ),
     "article": (
-        "Produces an `ai_unreviewed` article translation shipped as one new file "
+        "Produces an `ai_translation` article translation shipped as one new file "
         "`library/fixtures/content/articles/<slug>.<language>.json` (a single "
         "`library.article` row, natural-key format); the `seed_articles` release "
         "step upserts it. No author byline, no chapters."
@@ -377,7 +377,7 @@ class AdminTranslationJobsView(AdminAudited, APIView):
     def post(self, request):
         # Filing a translation job is a high-privilege lever: it spins up a
         # worker session and shapes the pipeline. It takes translate:approve
-        # (super admins and Content admins). Language admins review and approve
+        # (super admins and Content admins). Language admins work
         # translations but do NOT queue them — a founder product decision
         # (2026-09-21). GET stays open to a TRANSLATE/view grant, so language
         # admins still SEE queued state; only the enqueue is reserved.

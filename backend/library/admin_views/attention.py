@@ -66,17 +66,6 @@ def queue_ages(request) -> list[dict]:
         if agg["n"]:
             out.append({"key": "feedback", "label": "Feedback waiting for triage", "href": "/crm/feedback", "count": agg["n"], **_age(agg["oldest"], now)})
 
-    if has_capability(request, AdminCapability.REVIEW, AdminVerb.VIEW):
-        allowed = allowed_languages(request, AdminCapability.REVIEW, AdminVerb.VIEW)
-        qs = Book.objects.filter(source_type=Book.SourceType.AI_UNREVIEWED).exclude(slug__in=RETIRED_BOOKS)
-        if allowed is not None:
-            qs = qs.filter(language__in=allowed)
-        # A translation's age in the queue is the age of its row: it lands
-        # unreviewed and leaves the queue when approved.
-        agg = qs.aggregate(n=Count("id"), oldest=Min("created_at"))
-        if agg["n"]:
-            out.append({"key": "review", "label": "AI translations waiting for review", "href": "/languages/review", "count": agg["n"], **_age(agg["oldest"], now)})
-
     if has_capability(request, AdminCapability.EMAIL, AdminVerb.VIEW):
         soon = Broadcast.objects.filter(
             status=BroadcastStatus.SCHEDULED, scheduled_at__lte=now + timedelta(hours=24)
@@ -107,9 +96,6 @@ class AdminAttentionView(APIView):
         return Response(
             {
                 "scope": None if langs is None else sorted(langs),
-                "unreviewed_translations": books.filter(
-                    source_type=Book.SourceType.AI_UNREVIEWED
-                ).count(),
                 # A retired duplicate is unpublished for good — not a to-do.
                 "unpublished_books": books.filter(is_published=False).count(),
                 "unpublished_sermons": scoped(

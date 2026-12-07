@@ -56,14 +56,14 @@
     "title": "متأصّلون: ثلاثة أشهر مع الله — الكتب 1–3",
     "description": "ثلاثة أشهر مع الله للقرّاء من سنّ التاسعة إلى الثانية عشرة: الكتب الثلاثة الأولى من «متأصّلون» — «مغروسون» و«اتّباع يسوع» و«ثمر ينمو» — تأمّل قصير كل يوم عن مَن هو الله والخبر السار عن يسوع، والسير معه من المذود إلى القبر الفارغ، ونموّ ثمر الروح.",
     "note": [
-      "AI-drafted; awaiting native review. Three-book plan backed by the ar editions of rooted-1 … rooted-3; replaces the per-book rooted-book-1/2/3-30-days cards and the first half of rooted-six-months-with-god. Book names are the ar subtitles' lead words (مغروسون / اتّباع يسوع / ثمر ينمو); «تأمّل قصير كل يوم» as in the six-month card it replaces."
+      "AI-drafted. Three-book plan backed by the ar editions of rooted-1 … rooted-3; replaces the per-book rooted-book-1/2/3-30-days cards and the first half of rooted-six-months-with-god. Book names are the ar subtitles' lead words (مغروسون / اتّباع يسوع / ثمر ينمو); «تأمّل قصير كل يوم» as in the six-month card it replaces."
     ]
   },
   "rooted-three-months-books-4-6": {
     "title": "متأصّلون: ثلاثة أشهر مع الله — الكتب 4–6",
     "description": "ثلاثة أشهر أخرى مع الله للقرّاء من سنّ التاسعة إلى الثانية عشرة: الكتب الثلاثة الأخيرة من «متأصّلون» — «أقوياء في العاصفة» و«أغصان ممتدّة» و«حاملون ثمرًا» — تأمّل قصير كل يوم عن الثبات حين تصعب الحياة، ومحبة مَن حولك، وقصد الله لحياتك.",
     "note": [
-      "AI-drafted; awaiting native review. Three-book plan backed by the ar editions of rooted-4 … rooted-6; replaces the per-book rooted-book-4/5/6-30-days cards and the second half of rooted-six-months-with-god. Book names are the ar subtitles' lead words (أقوياء في العاصفة / أغصان ممتدّة / حاملون ثمرًا); wording mirrors rooted-three-months-books-1-3."
+      "AI-drafted. Three-book plan backed by the ar editions of rooted-4 … rooted-6; replaces the per-book rooted-book-4/5/6-30-days cards and the second half of rooted-six-months-with-god. Book names are the ar subtitles' lead words (أقوياء في العاصفة / أغصان ممتدّة / حاملون ثمرًا); wording mirrors rooted-three-months-books-1-3."
     ]
   },
   "school-of-prayer": {
@@ -94,7 +94,7 @@
     "title": "البداية: إيمانٌ للمراهقين",
     "description": "أوّل مسيرة مع يسوع، للقرّاء المراهقين. يلقاك تشارلز سبرجن «عند الباب الضيق» بأبسط عونٍ لكل من يتلمّس طريقه إلى المسيح؛ ثم تُريك القصص الحقيقية في «رجال ونساء بذلوا كل شيء» إلامَ تصير تلك الحياة — كتابان قصيران في نحو ثلاثة أسابيع.",
     "note": [
-      "Written in the same PR as around-the-wicket-gate.ar (job #7052): that book completes this plan's book set in Arabic (men-and-women-who-gave-everything-2.ar already shipped), so seed_plans would otherwise create the ar row with English prose. The two books are named by their shipped Arabic titles verbatim («عند الباب الضيق», «رجال ونساء بذلوا كل شيء»). «البداية» renders 'Starting Out'; singular «ك» address, as the plan speaks to one reader. AI-drafted; awaiting native review."
+      "Written in the same PR as around-the-wicket-gate.ar (job #7052): that book completes this plan's book set in Arabic (men-and-women-who-gave-everything-2.ar already shipped), so seed_plans would otherwise create the ar row with English prose. The two books are named by their shipped Arabic titles verbatim («عند الباب الضيق», «رجال ونساء بذلوا كل شيء»). «البداية» renders 'Starting Out'; singular «ك» address, as the plan speaks to one reader. AI-drafted."
     ]
   },
   "faithful-with-little": {
@@ -108,7 +108,7 @@
     "title": "تأمّلات عائلية: سياحة المسيحي",
     "description": "تأمّلات عائلية من خمس دقائق، للأطفال وللكبار الذين يقرأون معهم، لنحو ثلاثة أسابيع ونصف من الليالي. اقرأوا كل ليلة فصلًا قصيرًا بصوت عالٍ: أولًا سائح بنيان في طريقه إلى المدينة السماوية، ثم صور سبرجن من المزرعة. وينتهي كل فصل بصلاة وثلاثة أسئلة للحديث عنها معًا.",
     "note": [
-      "AI-drafted (2026-11-12); awaiting native review. Job #7647 (talks-to-the-farmer-children → ar) ships one of this plan's two source books; pilgrims-progress-children has no ar edition yet, so this is prose-ahead, as hi did in #7740: seed_plans creates the ar row only once both are published. Like the English it describes the books rather than quoting their titles; the title echoes pilgrims-progress.ar «سياحة المسيحي», and السائح / بنيان / المدينة السماوية are that edition's own words; سبرجن as in talks-to-the-farmer.ar. Plural address (اقرأوا) because the plan speaks to a family. It promises the prayer and three talk-about-it questions: talks-to-the-farmer-children.ar ships study_questions (3 per chapter)."
+      "AI-drafted (2026-11-12). Job #7647 (talks-to-the-farmer-children → ar) ships one of this plan's two source books; pilgrims-progress-children has no ar edition yet, so this is prose-ahead, as hi did in #7740: seed_plans creates the ar row only once both are published. Like the English it describes the books rather than quoting their titles; the title echoes pilgrims-progress.ar «سياحة المسيحي», and السائح / بنيان / المدينة السماوية are that edition's own words; سبرجن as in talks-to-the-farmer.ar. Plural address (اقرأوا) because the plan speaks to a family. It promises the prayer and three talk-about-it questions: talks-to-the-farmer-children.ar ships study_questions (3 per chapter)."
     ]
   },
   "praying-men": {
@@ -123,7 +123,7 @@
     "title": "أصوات الكنيسة الأولى",
     "description": "القرون المسيحية الأولى بكلماتها هي. يكتب إكليمندس الروماني من كنيسة روما والجيل الذي عاصر الرسل ما زال حيًّا، ويرسل إغناطيوس الأنطاكي رسائله وهو في طريقه إلى الاستشهاد، ويعرض أثناسيوس الإسكندري قلب الإيمان — لماذا صار الله نفسه إنسانًا — في «في تجسد الكلمة». قراءات يومية قصيرة على مدى نحو أربعة أشهر.",
     "note": [
-      "AI-drafted (2026-11-28), awaiting native review. Added with the book:on-the-incarnation -> ar job (#8504), which completes the set (Clement and Ignatius already ship in ar) and makes this plan creatable in ar. Titles follow the ar editions."
+      "AI-drafted (2026-11-28). Added with the book:on-the-incarnation -> ar job (#8504), which completes the set (Clement and Ignatius already ship in ar) and makes this plan creatable in ar. Titles follow the ar editions."
     ]
   },
   "the-pilgrims-way": {
@@ -139,6 +139,11 @@
     "note": [
       "Queue job #8433. Prose ahead: every article and around-the-wicket-gate.ar already ship, but how-to-succeed-in-the-christian-life.ar (job #8488) does not yet, so seed_plans creates the ar row once that book lands."
     ]
+  },
+  "family-devotions-talking-with-god": {
+    "title": "عبادات عائلية: نتحدث مع الله طوال اليوم",
+    "description": "اثنتا عشرة ليلة من عبادات عائلية في خمس دقائق مع الأخ لورنس، مساعد المطبخ الأخرق الذي تعلّم أن يتحدث مع الله بين القدور والأواني. اقرأوا بصوت عالٍ فصلًا قصيرًا كل ليلة من «ممارسة حضور الله (للأطفال)»: كيف وجّهته شجرة عارية في الشتاء إلى الله، وكيف عمل كل عمل حبًّا لله، وماذا كان يفعل حين يخطئ. ينتهي كل فصل بصلاة وثلاثة أسئلة للحديث معًا.",
+    "note": ["Single-book family-devotions plan backed by the ar edition of the-practice-of-the-presence-of-god-children (PQ batch 2026-12-06). AI-drafted."]
   },
   "family-devotions-heroes-who-trusted-god": {
     "title": "عبادات عائلية: أبطال وثقوا بالله",

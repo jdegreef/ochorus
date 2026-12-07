@@ -1,0 +1,34 @@
+{
+    "kind": "bio",
+    "slug": "john-bunyan",
+    "language": "zh",
+    "job_issue": 10518,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Hebrews 12:16b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Hebrews 12:17b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Jeremiah 49:11a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Jeremiah 15:11a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        },
+        {
+            "reference": "Job 1:9b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        }
+    ]
+}

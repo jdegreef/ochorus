@@ -16,8 +16,7 @@
 		type AdminCoverageRow,
 		type AdminCoverageLanguage,
 		type AdminTranslationJob,
-		type TranslationJobType,
-		type ReviewKind
+		type TranslationJobType
 	} from '$lib/library-admin';
 
 	// Load the open translation queue right after coverage — via onLoad, so it
@@ -55,9 +54,8 @@
 	// row of the All matrix, its translation-job type (the queue's singular
 	// names), and where its rows link — books to their admin detail page, the
 	// rest (no admin detail yet) to their live pages; a biography row is an
-	// author. `review`: its review-queue kind (articles and plans aren't in the
-	// queue, so their cells stay plain). `stale`: whether "still current" can
-	// clear its ↻ — a stale bio clears through its own review/re-translation.
+	// author. `stale`: whether "still current" can clear its ↻ — a stale bio
+	// clears through its own re-translation.
 	const KIND: Record<
 		Kind,
 		{
@@ -65,14 +63,13 @@
 			one: string;
 			job: TranslationJobType;
 			href: string;
-			review?: ReviewKind;
 			stale?: 'book' | 'sermon' | 'article';
 		}
 	> = {
-		books: { label: 'Books', one: 'Book', job: 'book', href: '/content/books', review: 'book', stale: 'book' },
-		sermons: { label: 'Sermons', one: 'Sermon', job: 'sermon', href: '/sermons', review: 'sermon', stale: 'sermon' },
+		books: { label: 'Books', one: 'Book', job: 'book', href: '/content/books', stale: 'book' },
+		sermons: { label: 'Sermons', one: 'Sermon', job: 'sermon', href: '/sermons', stale: 'sermon' },
 		plans: { label: 'Plans', one: 'Plan', job: 'plan', href: '/plans' },
-		bios: { label: 'Biographies', one: 'Biography', job: 'bio', href: '/authors', review: 'bio' },
+		bios: { label: 'Biographies', one: 'Biography', job: 'bio', href: '/authors' },
 		articles: { label: 'Articles', one: 'Article', job: 'article', href: '/articles', stale: 'article' }
 	};
 	const TABS: { key: Tab; label: string }[] = [
@@ -84,7 +81,7 @@
 	// API's payload does: a missing `cov[kind]` must render empty, not throw.
 	const kindRows = (k: Kind): AdminCoverageRow[] => cov?.[k] ?? [];
 	const rows = $derived<AdminCoverageRow[]>(tab === 'all' ? KINDS.flatMap(kindRows) : kindRows(tab));
-	// Every rule that differs by kind (its link, job type, review queue) reads the
+	// Every rule that differs by kind (its link, job type) reads the
 	// ROW's kind, not the tab's, so the All matrix acts on each work as its own tab
 	// would. Rows are the resource's stable proxies, so they key the map.
 	const kindIndex = $derived(new Map(KINDS.flatMap((k) => kindRows(k).map((r) => [r, k] as const))));
@@ -147,15 +144,6 @@
 	// count as nothing); the trim() is only for the deploy window before it does.
 	const untitled = (r: AdminCoverageRow) => r.untitled ?? !r.title?.trim();
 	const workName = (r: AdminCoverageRow) => (untitled(r) ? r.slug : r.title.trim());
-	// An unreviewed cell opens that translation in the review queue, panel open.
-	// A link rather than an approve button here: approving means reading the
-	// text beside its English and settling its flagged verses, which lives there.
-	const reviewHref = (r: AdminCoverageRow, lang: string) => {
-		const kind = KIND[kindOf(r)].review;
-		return kind
-			? `/languages/review?${new URLSearchParams({ kind, language: lang, slug: r.slug })}`
-			: null;
-	};
 
 	// --- Planner controls: narrow and order the matrix to what you're working on.
 	// All of them act on the same derived row list, so totals, the "+N" column
@@ -163,7 +151,6 @@
 	let q = $state(init.get('q') ?? '');
 	const SORTS = ['default', 'priority', 'least', 'most'] as const;
 	let sortMode = $state<(typeof SORTS)[number]>(pick('sort', SORTS, 'default'));
-	let unreviewedOnly = $state(init.get('unreviewed') === '1');
 	// Books only: narrow the matrix to one series, in volume order. With a series
 	// chosen, a column's "queue all" files every missing volume of it in that
 	// language — "translate the whole series into Swahili" is one press.
@@ -180,11 +167,6 @@
 	// sort key and the coverage figure on its row.
 	const completeness = (r: AdminCoverageRow) =>
 		targetLangs.reduce((n, l) => n + (isTranslated(r, l.code) ? 1 : 0), 0);
-	// An AI translation awaiting review — the backlog. A copyright-blocked work's
-	// editions stay unpublished, so there is nothing of it to review.
-	const isUnreviewed = (r: AdminCoverageRow, code: string) =>
-		r.cells[code] === 'ai_unreviewed' && !r.blocked;
-	const hasUnreviewed = (r: AdminCoverageRow) => langs.some((l) => isUnreviewed(r, l.code));
 	// "Gaps in <language>": only the works missing there, so the matrix reads as
 	// that language's to-do list. Queued ones stay listed (their ◷ shows it) — the
 	// job list loads after coverage, so hiding them would make rows flicker away.
@@ -192,7 +174,7 @@
 	// Translations made from English that has since changed.
 	let staleOnly = $state(init.get('stale') === '1');
 	const isStale = (r: AdminCoverageRow, code: string) => !!r.stale?.includes(code);
-	// "Still current": a reviewer checked a stale translation against the new
+	// "Still current": someone checked a stale translation against the new
 	// English and it holds (the change was a typo fix, say). See KIND[].stale.
 	let markingCurrent = $state<string | null>(null);
 	async function markCurrent(r: AdminCoverageRow, l: AdminCoverageLanguage) {
@@ -293,7 +275,6 @@
 		if (q.trim()) p.set('q', q.trim());
 		if (sortMode !== 'default') p.set('sort', sortMode);
 		if (gapLang) p.set('gaps', gapLang);
-		if (unreviewedOnly) p.set('unreviewed', '1');
 		if (staleOnly) p.set('stale', '1');
 		if (seriesFilter) p.set('series', seriesFilter);
 		if (groupBy !== 'none') p.set('group', groupBy);
@@ -327,8 +308,7 @@
 	// one column per language, each cell the state the matrix shows.
 	const CSV_LABEL: Record<CellState, string> = {
 		source: 'original',
-		ai_reviewed: 'AI reviewed',
-		ai_unreviewed: 'AI unreviewed',
+		ai_translation: 'AI translation',
 		present: 'present',
 		queued: 'queued',
 		translating: 'translating',
@@ -401,7 +381,6 @@
 				(r) =>
 					workName(r).toLowerCase().includes(term) || (r.author ?? '').toLowerCase().includes(term)
 			);
-		if (unreviewedOnly) out = out.filter(hasUnreviewed);
 		// Only a translation column can have gaps — a link carrying ?gaps=en (or a
 		// hidden language) mustn't filter invisibly.
 		if (gapLang && targetLangs.some((l) => l.code === gapLang))
@@ -441,8 +420,8 @@
 	);
 
 	// Every cell is the same fixed tile, and each state differs in FILL and
-	// border, not just a glyph — so "everything awaiting review in sw" reads as a
-	// run of gold down a column, and the states survive greyscale. The legend
+	// border, not just a glyph — so "everything translated into sw" reads as a
+	// run of colour down a column, and the states survive greyscale. The legend
 	// draws its swatches from these same classes.
 	const TILE =
 		'inline-flex h-6 min-w-[2.2rem] items-center align-middle justify-center rounded-md px-1.5 text-micro font-semibold leading-none';
@@ -454,8 +433,7 @@
 	const CELL = {
 		public_domain: { label: 'PD', cls: 'bg-surface-2 text-muted' },
 		present: { label: '●', cls: 'bg-surface-2 text-text' },
-		ai_reviewed: { label: 'AI✓', cls: 'bg-accent text-accent-contrast' },
-		ai_unreviewed: { label: 'AI', cls: 'border border-warning bg-warning/10 text-warning' },
+		ai_translation: { label: 'AI', cls: 'bg-accent text-accent-contrast' },
 		queued: { label: '◷', cls: 'border border-accent-soft-border bg-accent-soft text-accent' },
 		translating: { label: '◐', cls: 'border border-accent bg-surface text-accent' },
 		missing: { label: '', cls: 'border border-dashed border-border-strong/60' },
@@ -480,8 +458,7 @@
 	// source column has no state here (it isn't a translation).
 	type CellState =
 		| 'source'
-		| 'ai_reviewed'
-		| 'ai_unreviewed'
+		| 'ai_translation'
 		| 'present'
 		| 'queued'
 		| 'translating'
@@ -491,7 +468,7 @@
 		const v = r.cells[l.code];
 		if (v) {
 			if (isOriginal(r, l.code)) return 'source';
-			return v === 'ai_reviewed' || v === 'ai_unreviewed' ? v : 'present';
+			return v === 'ai_translation' ? v : 'present';
 		}
 		const job = jobFor(r, l.code);
 		if (job) return job.state === 'in_progress' ? 'translating' : 'queued';
@@ -570,17 +547,16 @@
 
 	// --- Today's view: the tab's backlog in four numbers, and its gaps ranked.
 	// Both read the whole tab (not the filtered rows) — they answer "what's
-	// waiting?". The review and out-of-date tiles count WORKS, the unit of the
+	// waiting?". The out-of-date tile counts WORKS, the unit of the
 	// filter they toggle, so a tile's number is the rows it shows; "Open gaps"
 	// counts cells and toggles the Priority order.
 	const summary = $derived.by(() => {
 		let gaps = 0;
 		for (const r of rows) for (const l of langs) if (isGap(l, r)) gaps++;
-		const unreviewed = rows.filter(hasUnreviewed).length;
 		const stale = rows.filter((r) => r.stale?.length).length;
 		const tabJobs = jobs.filter((j) => tabJobTypes.has(j.type) && langs.some((l) => l.code === j.language));
 		const translating = tabJobs.filter((j) => j.state === 'in_progress').length;
-		return { gaps, unreviewed, stale, inFlight: tabJobs.length, translating };
+		return { gaps, stale, inFlight: tabJobs.length, translating };
 	});
 	// "Translate next": every open gap, scored like the Priority sort scores a
 	// row — the work's readers × how much that language searches in vain × (1 +
@@ -634,8 +610,7 @@
 	// Each chip's swatch is its state's tile; "stale" draws an AI tile with the ↻.
 	const LENSES: { k: Lens; label: string }[] = [
 		{ k: 'source', label: 'Original text' },
-		{ k: 'ai_reviewed', label: 'Reviewed' },
-		{ k: 'ai_unreviewed', label: 'Unreviewed AI' },
+		{ k: 'ai_translation', label: 'AI translation' },
 		{ k: 'present', label: 'Present' },
 		{ k: 'missing', label: 'Missing' },
 		{ k: 'queued', label: 'Queued' },
@@ -857,8 +832,7 @@
 			</div>
 
 			<!-- What's waiting, before the detail. "Open gaps" toggles the Priority
-			     order; the review and out-of-date tiles toggle their filters. -->
-			{@const reviewKind = tab === 'all' ? null : KIND[tab].review}
+			     order; the out-of-date tile toggles its filter. -->
 			{#snippet tile(
 				label: string,
 				value: number,
@@ -888,7 +862,7 @@
 					<div class="{box} border-border" {title}>{@render body()}</div>
 				{/if}
 			{/snippet}
-			<div class="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
+			<div class="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
 				{@render tile(
 					'Open gaps',
 					summary.gaps,
@@ -897,15 +871,6 @@
 					sortMode === 'priority',
 					() => (sortMode = sortMode === 'priority' ? 'default' : 'priority'),
 					'Order the works by readers × open gaps'
-				)}
-				{@render tile(
-					'Works awaiting review',
-					summary.unreviewed,
-					unreviewedOnly ? 'Showing only these' : 'Show only these',
-					'warning',
-					unreviewedOnly,
-					() => (unreviewedOnly = !unreviewedOnly),
-					'Show only works with an AI translation awaiting review'
 				)}
 				{@render tile(
 					'Works out of date',
@@ -923,11 +888,6 @@
 					'none'
 				)}
 			</div>
-			{#if (reviewKind || tab === 'all') && summary.unreviewed}
-				<p class="-mt-2 mb-4 text-small">
-					<a href="/languages/review{reviewKind ? `?${new URLSearchParams({ kind: reviewKind })}` : ''}">Open the review queue →</a>
-				</p>
-			{/if}
 
 			{#if queueOn && nextGaps.length}
 				<section class="mb-4 rounded-card border border-border bg-surface" aria-labelledby="translate-next">
@@ -972,8 +932,8 @@
 			{/if}
 
 			<!-- Planner controls: search and "Gaps in" on the surface; the settings you
-			     set once live under View, export under More. The review and out-of-date
-			     filters are the tiles above. -->
+			     set once live under View, export under More. The out-of-date
+			     filter is the tile above. -->
 			<div class="mb-3 flex flex-wrap items-center gap-2">
 				<input
 					type="text"
@@ -1085,13 +1045,13 @@
 
 			<!-- Legend as a lens: each state is a chip with its count over the works on
 			     screen; picking one fades every other cell (rows stay put). -->
-			<div class="mb-3 flex flex-wrap items-center gap-1.5 text-small">
+			<div class="relative mb-3 flex flex-wrap items-center gap-1.5 text-small">
 				{#each LENSES as o (o.k)}
 					{#if legendCounts[o.k]}
 						{@const cell =
 							o.k === 'source'
 								? { label: SOURCE.toUpperCase(), cls: CELL.public_domain.cls }
-								: CELL[o.k === 'stale' ? 'ai_unreviewed' : o.k]}
+								: CELL[o.k === 'stale' ? 'ai_translation' : o.k]}
 						<button
 							type="button"
 							class="chip inline-flex items-center gap-1.5 !py-0.5 !ps-1"
@@ -1117,15 +1077,17 @@
 						><span class="{TILE} {CELL.asking.cls}">n</span>readers asking<span class="count">{askingGaps}</span></span
 					>
 				{/if}
+				<!-- Relative only from sm up: on a phone the "?" can sit anywhere in the
+				     wrapped legend, so the panel spans the legend row instead of hanging
+				     off the "?" past the screen's edge. -->
 				<details
-					class="relative"
+					class="sm:relative"
 					bind:open={helpOpen}
 					use:dismissable={{ open: helpOpen, onDismiss: () => (helpOpen = false) }}
 				>
 					<summary class="cursor-pointer list-none rounded-full border border-border px-2 py-0.5 text-muted hover:text-text" aria-label="How to use the matrix">?</summary>
-					<div class="absolute left-0 z-40 mt-1 grid w-80 gap-1.5 rounded-card border border-border bg-surface p-3 text-small text-muted shadow-lg">
+					<div class="absolute inset-x-0 z-40 mt-1 grid gap-1.5 sm:inset-x-auto sm:left-0 sm:w-80 rounded-card border border-border bg-surface p-3 text-small text-muted shadow-lg">
 						<p>Click a chip to highlight those cells; click it again to clear.</p>
-						{#if tab === 'all'}<p>Click a gold <strong>AI</strong> cell on a book, sermon or biography to review that translation.</p>{:else if KIND[tab].review}<p>Click a gold <strong>AI</strong> cell to review that translation.</p>{/if}
 						{#if queueOn}
 							<p>Click an empty cell to queue one translation, or a column's or row's “+N” to queue them all.</p>
 							<p>⇧-click two empty cells to select every gap between them; ⌘/Ctrl-click toggles one.</p>
@@ -1385,22 +1347,11 @@
 			<span class="{TILE} {CELL.public_domain.cls}" title={`${name}: the original ${l.name} text`}
 				>{l.code.toUpperCase()}</span
 			>
-		{:else if st === 'ai_reviewed' || st === 'ai_unreviewed' || st === 'present'}
+		{:else if st === 'ai_translation' || st === 'present'}
 			{@const m = cellMeta(r.cells[l.code]!)}
-			{@const review = isUnreviewed(r, l.code) ? reviewHref(r, l.code) : null}
-			<!-- The stale mark is the tile's sibling (a button can't nest in the review
-			     link), pinned to its corner by this wrapper. -->
+			<!-- The stale mark is the tile's sibling, pinned to its corner by this wrapper. -->
 			<span class="relative inline-flex align-middle">
-				{#if review}
-					<a
-						href={review}
-						class="{TILE} {m.cls} transition-colors hover:bg-warning/20 hover:no-underline"
-						title={`Review ${name} → ${l.name}`}
-						aria-label={`Review the ${l.name} translation of ${name}`}
-					>{m.label}</a>
-				{:else}
-					<span class="{TILE} {m.cls}">{m.label}</span>
-				{/if}
+				<span class="{TILE} {m.cls}">{m.label}</span>
 				{#if isStale(r, l.code)}{@render staleMark(r, l, name)}{/if}
 			</span>
 		{:else if st === 'queued' || st === 'translating'}
@@ -1472,7 +1423,7 @@
 <!-- The stale mark sits ON the tile's corner, absolutely positioned, so a stale
      cell stays centred in its column instead of being shoved aside by a glyph. -->
 {#snippet staleMark(r: AdminCoverageRow, l: AdminCoverageLanguage, name: string)}
-	{#if KIND[kindOf(r)].stale && auth.can('review', 'act', l.code)}
+	{#if KIND[kindOf(r)].stale && auth.can('translate', 'act', l.code)}
 		<button
 			type="button"
 			class="{STALE} hover:bg-accent disabled:opacity-50"
@@ -1484,7 +1435,7 @@
 	{:else}
 		<span
 			class={STALE}
-			title={`The English changed after this ${l.name} translation was made — re-translate or re-review`}
+			title={`The English changed after this ${l.name} translation was made — re-translate or mark it still current`}
 			aria-label="English changed since translated">↻</span
 		>
 	{/if}

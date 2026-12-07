@@ -300,13 +300,8 @@ export function coverStyleFor(era: EraId, authorSlug: string, bookSlug: string):
  * unchanged. Both renderers read this, like the tables above.
  */
 export const TITLE_SMALL_CAPS: ReadonlySet<string> = new Set([
-	// The founder's pick of ten proofs, 2026-10-30 (with `BOOK_STYLE` above).
-	'soar-like-the-eagle-3',
-	// The other four Gareth Evans books follow it (picked by the founder, 2026-11-02).
-	'feasting-at-the-table',
-	'he-holds-my-tomorrows',
-	'stepping-stones-2',
-	'the-key-in-my-hand'
+	// Empty since 2026-12-06: the five Gareth Evans books, the only members, went
+	// back to his hand lettering at full strength (picked by the founder).
 ]);
 
 /** Is this book's title set in small capitals? */
@@ -487,15 +482,6 @@ export const BOOK_STYLE: Record<string, CoverStyleId> = {
 	'amy-carmichael-a-life': 'house',
 	'david-livingstone-a-life': 'house',
 	'c-t-studd-a-life': 'house',
-	// One of Gareth Evans' books leaves his lettered face: set over the bright
-	// sun of its photograph in dark ink (`coverLayouts.INK_DARK`), the humanist
-	// old-style reads where the thin hand-lettering could not (founder's pick of
-	// ten proofs, 2026-10-30).
-	'soar-like-the-eagle-3': 'devotional',
-	'feasting-at-the-table': 'devotional',
-	'he-holds-my-tomorrows': 'devotional',
-	'stepping-stones-2': 'devotional',
-	'the-key-in-my-hand': 'devotional',
 	'samuel-ajayi-crowther-a-life': 'house',
 	'pandita-ramabai-a-life': 'house',
 	'c-s-lewis-a-life': 'house',
@@ -573,4 +559,43 @@ export const VERTICAL_TITLES: ReadonlySet<string> = new Set([
 /** Is this edition's title set vertically? Japanese only: Hangul is set across. */
 export function verticalTitleFor(bookSlug: string, script: string | null): boolean {
 	return script === 'japanese' && VERTICAL_TITLES.has(bookSlug);
+}
+
+/**
+ * Paintings whose scrim is a deep colour from the picture rather than black,
+ * as the "r g b" of `--scrim-rgb` (`cover-type.css`). Gareth Evans' five
+ * photographs, picked by the founder on 2026-12-06: a grey wash over a warm
+ * photograph reads as mud. `covers.SCRIM_TINT` is the same table for the
+ * contrast gate and the tuner, which measure through the tint; a fixture test
+ * holds the two equal. Both renderers read this.
+ */
+export const SCRIM_TINT: Record<string, string> = {
+	'feasting-at-the-table': '60 42 28',
+	'he-holds-my-tomorrows': '20 50 74',
+	'soar-like-the-eagle-3': '62 28 6',
+	'stepping-stones-2': '16 30 36',
+	'the-key-in-my-hand': '58 30 28'
+};
+
+/** The colour of a painting's scrim, or null for the shared black. */
+export function scrimTintFor(bookSlug: string): string | null {
+	return SCRIM_TINT[bookSlug] ?? null;
+}
+
+/**
+ * Covers mounted in a paper matte: a cream border in place of the hairline
+ * frame, like a photograph in a mount (`.cover-plate.matte`). Gareth Evans'
+ * photographs, picked with the tint above. Both renderers read this.
+ */
+export const COVER_MATTE: ReadonlySet<string> = new Set([
+	'feasting-at-the-table',
+	'he-holds-my-tomorrows',
+	'soar-like-the-eagle-3',
+	'stepping-stones-2',
+	'the-key-in-my-hand'
+]);
+
+/** Is this book's painting mounted in a paper matte? */
+export function matteFor(bookSlug: string): boolean {
+	return COVER_MATTE.has(bookSlug);
 }

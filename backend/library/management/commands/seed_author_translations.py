@@ -11,15 +11,11 @@ from the same data files the migrations read
 (``migrations/data/author_bios_<lang>/``). Runs on every deploy (see the
 release command).
 
-Ownership follows the seed_sermons split: the repo files are the single source
-of truth for **unreviewed** rows — new bios are created and corrected ones
-updated on the next deploy — while a row an approver has flipped to
-``reviewed=True`` belongs to the review workflow: its wording is never
-rewritten, and only a still-EMPTY field may land (e.g. a long-form bio_html
-batch arriving after the short bio was approved), which re-gates the row to
-``reviewed=False`` exactly as migrations 0023/0024 did. Fields are only ever
-written, never blanked: a missing .short.txt or .html file leaves the
-stored value alone.
+The repo files are the single source of truth: new bios are created and
+corrected ones updated on the next deploy. (Until 2026-12-07 a row an approver
+had marked reviewed kept its wording; the review state is gone, so every row
+follows its file.) Fields are only ever written, never blanked: a missing
+.short.txt or .html file leaves the stored value alone.
 
 Future bio translations (or corrections) ship by writing ``<slug>.short.txt``
 and/or ``<slug>.html`` under a ``data/author_bios_<lang>/`` directory — one
@@ -27,7 +23,7 @@ file per author per field, no shared file, no new migration per batch. NOTE:
 migrations 0021/0024 embed or read immutable copies of the old short bios;
 the per-slug files supersede them — edit only the data files. Corrections must
 land here, not in the prod DB: this seed re-asserts the files over hand-edited
-unreviewed rows on the next deploy.
+rows on the next deploy.
 """
 
 from __future__ import annotations
@@ -86,7 +82,7 @@ def read_bios(d: Path) -> dict[str, dict]:
 
 
 class Command(BaseCommand):
-    help = "Upsert unreviewed translated author bios from migrations/data (deploy step)."
+    help = "Upsert translated author bios from migrations/data (deploy step)."
 
     def handle(self, *args, **opts):
         per_lang = {lang: read_bios(d) for lang, d in language_dirs()}
@@ -114,17 +110,11 @@ class Command(BaseCommand):
                 tr = existing.get((author.id, lang))
                 if tr is None:
                     tr = AuthorTranslation(author=author, language=lang)
-                if tr.pk and tr.reviewed:
-                    # Approver-owned wording: only a still-empty field may land
-                    # (a later-shipped bio_html), re-gating the row for review.
-                    changed = [n for n in fields if not getattr(tr, n)]
-                else:
-                    changed = [n for n, v in fields.items() if getattr(tr, n) != v]
+                changed = [n for n, v in fields.items() if getattr(tr, n) != v]
                 if not changed:
                     continue
                 for name in changed:
                     setattr(tr, name, fields[name])
-                tr.reviewed = False
                 # Clear staleness only when the SHORT bio itself was rewritten —
                 # that is the field the flag tracks. Merely filling an empty
                 # bio_html leaves the short bio still describing the superseded

@@ -1,0 +1,84 @@
+{
+ "kind": "sermon",
+ "slug": "be-filled-with-the-spirit",
+ "language": "lg",
+ "job_issue": 8580,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Ephesians 5:18",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 0
+  },
+  {
+   "reference": "Luke 11:13",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 9
+  },
+  {
+   "reference": "Proverbs 28:13",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 25
+  },
+  {
+   "reference": "Romans 9:1",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 41
+  },
+  {
+   "reference": "Romans 9:2",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 41
+  },
+  {
+   "reference": "Romans 9:3",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 41
+  },
+  {
+   "reference": "2 Timothy 3:12",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 43
+  },
+  {
+   "reference": "Galatians 5:17",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 45
+  },
+  {
+   "reference": "Psalms 25:14",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 49
+  },
+  {
+   "reference": "2 Corinthians 13:5",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 55
+  },
+  {
+   "reference": "Romans 8:9",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 55
+  },
+  {
+   "reference": "Luke 18:8",
+   "status": "mined",
+   "source_file": "OLCB (lug_bib) Bible text",
+   "block_index": 76
+  }
+ ],
+ "note": [
+  "Body ported from revival-lectures.lg chapter order 9 (Lecture VII, the same text; the English bodies differ only in the chapter heading/Text line and one verb), so the site carries one Luganda rendering of this lecture. Scripture rows carried over from that book's notes with block indices shifted to the sermon's blocks (the chapter's h2/h3/Text-line become the sermon's blockquote)."
+ ]
+}

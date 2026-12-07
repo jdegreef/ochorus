@@ -1,6 +1,6 @@
 """Work the broadcast send queue: start due schedules, then send in batches.
 
-The email cron runs this after the lifecycle sweep. A scheduled broadcast whose
+The email cron runs this right after plan reminders (``send_email_cron.STEPS``). A scheduled broadcast whose
 time has come is moved into the queue (SENDING); every queued broadcast is then
 sent in batches (emails/broadcasts.py) until it finishes or this run's time
 budget (``EMAIL_SEND_BUDGET_SECONDS``) is spent — a large send simply continues

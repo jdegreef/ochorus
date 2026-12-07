@@ -50,13 +50,7 @@ from .languages import (
     AdminLanguageThresholdsView,
 )
 from .manual import AdminLanguageManualView, AdminManualView
-from .quality import (
-    AdminAuditDismissView,
-    AdminAuditView,
-    AdminReviewDetailView,
-    AdminReviewQueueView,
-    AdminVerseReviewView,
-)
+from .quality import AdminAuditDismissView, AdminAuditView
 from .targets import AdminLanguageTargetsView
 from .team import AdminRolesView, AdminTeamView
 from .user_delete import AdminUserDeleteView
@@ -95,11 +89,8 @@ __all__ = [
     "AdminLanguageSettingsView",
     "AdminLanguageTargetsView",
     "AdminLanguageThresholdsView",
-    "AdminReviewDetailView",
-    "AdminReviewQueueView",
     "AdminSermonDetailView",
     "AdminSermonPublishView",
-    "AdminVerseReviewView",
     "AdminStatsView",
     "AdminRolesView",
     "AdminTeamView",

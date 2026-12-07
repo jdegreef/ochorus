@@ -39,6 +39,7 @@
 	import PlanTogetherBanner from '$lib/components/PlanTogetherBanner.svelte';
 	import PlanTogetherShare from '$lib/components/PlanTogetherShare.svelte';
 	import PlanStartRemind from '$lib/components/PlanStartRemind.svelte';
+	import { auth } from '$lib/auth.svelte';
 	import Portrait from '$lib/components/Portrait.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
@@ -52,7 +53,7 @@
 	import PlanRibbon from '$lib/components/PlanRibbon.svelte';
 	import Emblem from '$lib/components/Emblem.svelte';
 	import { leadKeys, planMovements } from '$lib/planMovements';
-	import { OWB_PATH, OWB_SLUG } from '$lib/openWordBible';
+	import { OWB_SLUG } from '$lib/openWordBible';
 	import QandA from '$lib/components/QandA.svelte';
 	import { planNote } from '$lib/planNotes';
 	import { PLAN_QUESTIONS, QUESTION_PLANS } from '$lib/journal';
@@ -547,7 +548,7 @@
 								<span class="plan-writer text-body">
 									<Icon name="book" size={18} class="shrink-0 text-muted" />
 									<span
-										><a href={localizeHref(OWB_PATH)} class="text-accent hover:underline">{a.name}</a><span
+										><a href={localizeHref(authorPath(OWB_SLUG))} class="text-accent hover:underline">{a.name}</a><span
 											class="text-muted">{' · '}{t('plans.owbNote')}</span
 										></span
 									>
@@ -692,7 +693,13 @@
 							</button>
 						{/if}
 					</div>
-					{#if !started}
+					<!-- The daily reminder: offered beside Start, and kept beside Continue
+					     for a signed-in reader once the plan is under way, so the time
+					     they chose stays in view and can be changed where they set it.
+					     Signed out, a started plan doesn't repeat the sign-in ask here:
+					     the end of each day makes it, and this one counts as
+					     `plan_start` in the sign-up figures. -->
+					{#if !started || auth.user}
 						<div class="read-card-remind">
 							<PlanStartRemind slug={plan.slug} />
 						</div>
@@ -1416,8 +1423,10 @@
 		align-items: start;
 		padding-block: 0.5rem 2rem;
 	}
+	/* On a phone the art shares the row with the title: narrow enough that a
+	   long title word ("Foundations") still fits beside it at 360px. */
 	.plan-hero-art {
-		width: 9.5rem;
+		width: 6rem;
 	}
 	.plan-hero-art.solo {
 		width: 6.5rem;

@@ -327,7 +327,27 @@ def _plate_column(strength: float) -> tuple[float, ...]:
     return tuple(scrim_alpha(y / (H - 1), strength) for y in range(H))
 
 
-def scrimmed(ground, strength: float, middle: tuple[int, int], subtitle: bool):
+#: Paintings whose scrim is a deep colour taken from the picture rather than
+#: black, as "r g b" (the CSS `--scrim-rgb` the plate sets). Gareth Evans' five
+#: photographs (founder's pick, 2026-12-06): a grey wash over a warm photo
+#: reads as mud. `coverStyles.SCRIM_TINT` is the same table for the renderers,
+#: and a fixture gate holds the two equal. A tint is lighter than black, so the
+#: tuner measures through it and asks for more strength where it must.
+SCRIM_TINT: dict[str, str] = {
+    "feasting-at-the-table": "60 42 28",
+    "he-holds-my-tomorrows": "20 50 74",
+    "soar-like-the-eagle-3": "62 28 6",
+    "stepping-stones-2": "16 30 36",
+    "the-key-in-my-hand": "58 30 28",
+}
+
+
+def scrim_rgb(slug: str) -> tuple[int, int, int]:
+    """The colour one painting's scrim is laid in: its `SCRIM_TINT`, or black."""
+    return tuple(int(c) for c in SCRIM_TINT.get(slug, "0 0 0").split())
+
+
+def scrimmed(ground, strength: float, middle: tuple[int, int], subtitle: bool, tint=(0, 0, 0)):
     """A painting as a reader sees one edition of it: the artwork under both
     scrim layers — the plate's, and the band over that edition's `.middle`
     (top, bottom). ``subtitle`` is whether THIS edition draws one; the band's
@@ -346,7 +366,7 @@ def scrimmed(ground, strength: float, middle: tuple[int, int], subtitle: bool):
     column = Image.new("L", (1, H))
     column.putdata(alphas)
     return Image.composite(
-        Image.new("RGB", (W, H), (0, 0, 0)),
+        Image.new("RGB", (W, H), tuple(tint)),
         ground.convert("RGB"),
         column.resize((W, H)),
     )
@@ -625,6 +645,12 @@ TYPE_TOP = frozenset({
     "the-normal-christian-life",
     "the-pursuit-of-god",
     "things-as-they-are",
+    # The covers of Gareth Evans, white lettering over the sky (2026-12-06).
+    "soar-like-the-eagle-3",
+    "feasting-at-the-table",
+    "he-holds-my-tomorrows",
+    "stepping-stones-2",
+    "the-key-in-my-hand",
 }) | OPEN_WORD_BIBLE
 
 #: The brandmark's own columns (`BookCover`'s centred lockup). Only a TYPE_TOP
@@ -733,7 +759,7 @@ def painting_contrast(image, strength: float, slug: str, editions) -> dict:
     (its entry in `painting_editions`)."""
     out: dict[str, tuple[float, float, str]] = {}
     for ed in editions:
-        plate = scrimmed(image, strength, ed["middle"], ed["subtitle"])
+        plate = scrimmed(image, strength, ed["middle"], ed["subtitle"], scrim_rgb(slug))
         for name, (got, bar) in ink_contrast(plate, slug, ed["rows"]).items():
             if name not in out or got < out[name][0]:
                 out[name] = (got, bar, ed["key"])
@@ -816,20 +842,39 @@ def ink_contrast(plate, slug: str, rows: dict) -> dict:
 #: name) and `cover_byline` (the series, in its language), so a new edition
 #: must set both — `translate_book` fills them with `volume_cover_fields`, and
 #: `tests_fixture` fails an edition that has neither.
-VOLUME_NAME_SERIES = frozenset({"tell-me-the-story", "they-were-young", "anchored"})
+VOLUME_NAME_SERIES = frozenset({"tell-me-the-story", "they-were-young", "anchored", "learning-to-pray-with"})
+
+#: Volume-name series whose volume is named by its SUBJECT (Learning to Pray
+#: With, the `papercut` layout, 2026-12-06): "George Müller" under the series.
+#: A person's name reads the same in every edition, so a translation copies the
+#: English `cover_title` (`translate_book`) and only the series, as
+#: `cover_byline`, is in its own language. Nothing is read from the title,
+#: which a translator may word around the name ("… avec George Müller").
+SUBJECT_NAMED_SERIES = frozenset({"learning-to-pray-with"})
+
+#: Series whose cover sets the series name as the kicker over the book's OWN
+#: title (the `spine` and `chain` layouts, 2026-12): each edition carries the
+#: series, in its language, as `cover_byline`.
+SERIES_KICKER = frozenset({"a-cloud-of-praying-witnesses", "the-golden-chain"})
 
 
 def volume_cover_fields(series_slug: str, title: str, subtitle: str, series_name: str) -> dict[str, str]:
     """``cover_title`` and ``cover_byline`` for an edition of one of
-    ``VOLUME_NAME_SERIES``, read from its own title and subtitle; ``{}`` for
-    any other book. A field that cannot be read is left empty.
+    ``VOLUME_NAME_SERIES``, read from its own title and subtitle; only the
+    ``cover_byline`` for one of ``SERIES_KICKER``; ``{}`` for any other book. A field that cannot be read is left empty.
 
     The volume's name ends the title ("Tell Me the Story – Book 1: In the
     Beginning", fr "… – Livre 1 : Au commencement") — except Anchored's, whose
     title is "Anchored – 30 Days with God for Teens – Book 1" and whose name
-    opens the subtitle ("Is It True? Who Am I? …", "Real Life: faith for …")."""
+    opens the subtitle ("Is It True? Who Am I? …", "Real Life: faith for …").
+    One of ``SUBJECT_NAMED_SERIES`` gets only its ``cover_byline``: its name is
+    the English edition's ``cover_title``, which the caller copies."""
+    if series_slug in SERIES_KICKER:
+        return {"cover_byline": series_name}
     if series_slug not in VOLUME_NAME_SERIES:
         return {}
+    if series_slug in SUBJECT_NAMED_SERIES:
+        return {"cover_byline": series_name}
     if series_slug == "anchored":
         m = re.match(r"(.+?(?:[?？]|(?=\s*[:：])))", subtitle)
         name = m.group(1).strip() if m else ""
@@ -850,12 +895,7 @@ INK_DARK = frozenset({
     "sons-of-the-king-1",
     "sons-of-the-king-2",
     "sons-of-the-king-3",
-    "soar-like-the-eagle-3",
     "faithful-with-little",
-    "feasting-at-the-table",
-    "he-holds-my-tomorrows",
-    "stepping-stones-2",
-    "the-key-in-my-hand",
 }) | OPEN_WORD_BIBLE
 
 #: The band a framed cover sets its title in, as fractions of the ground
@@ -877,6 +917,9 @@ DARK_INK_FLOOR = 0.70
 #: Moving one to `INK_DARK` needs its own `DARK_INK_BOXES_BY_SLUG` row.
 PALE_GROUND_WHITE_INK = frozenset({
     "catechetical-lectures",
+    # The sun sits behind the middle of the cover, but its type is set from the
+    # TOP (TYPE_TOP) in white over the sky, which its scrim is tuned to carry.
+    "soar-like-the-eagle-3",
     "the-god-of-all-comfort",
     "the-person-and-work-of-the-holy-spirit",
     "the-unselfishness-of-god",
@@ -923,16 +966,6 @@ DARK_INK_BOXES = (
 #: slug. Same shape and bars as `DARK_INK_BOXES`; the column is the union of
 #: every edition's glyphs, measured on the composed twins.
 DARK_INK_BOXES_BY_SLUG = {
-    # Measured 2026-10-30 over en, am, ar, es, fr, hi, lg, pt, sw. The title
-    # runs nearly frame to frame in English and Hindi; the subtitle (fr, lg,
-    # pt, sw, hi) crosses the pines, which `Ground.glow` pales to carry it.
-    "soar-like-the-eagle-3": (
-        ("byline", (165, 104, 428, 130), AUTHOR_INK_OPACITY, AUTHOR_MIN_CONTRAST),
-        ("title", (45, 265, 555, 446), 1.0, TITLE_MIN),
-        ("rule", (230, 435, 370, 508), 0.8, 3.0),
-        ("subtitle", (78, 462, 526, 548), 0.90, AUTHOR_MIN_CONTRAST),
-        ("mark", (230, 660, 370, 750), 0.95, 3.0),
-    ),
     # Measured 2026-11-02 over en, es, fr, pt, sw, and widened 2026-11-06 for
     # the second wave (am, ar, hi, ko, lg, uk, vi; the twins' rows, plus 4px).
     # Swahili's title wraps to three lines and starts highest; Ukrainian sets
@@ -943,39 +976,6 @@ DARK_INK_BOXES_BY_SLUG = {
         ("title", (43, 243, 557, 460), 1.0, TITLE_MIN),
         ("rule", (250, 415, 350, 520), 0.8, 3.0),
         ("subtitle", (57, 444, 543, 546), 0.90, AUTHOR_MIN_CONTRAST),
-        ("mark", (228, 660, 372, 750), 0.95, 3.0),
-    ),
-    # Gareth Evans' other four, set in dark ink like Soar (2026-11-02): the union
-    # of every edition's rows (en, am, ar, es, fr, hi, ko, lg, pt, sw, uk, vi),
-    # plus 4px, measured on their twins in the devotional small caps, and the
-    # ornament under the title. Luganda wraps He Holds My Tomorrows to four
-    # lines, which is why its subtitle row reaches 596.
-    "feasting-at-the-table": (
-        ("byline", (164, 98, 436, 135), AUTHOR_INK_OPACITY, AUTHOR_MIN_CONTRAST),
-        ("title", (65, 255, 535, 469), 1.0, TITLE_MIN),
-        ("rule", (230, 459, 370, 525), 0.8, 3.0),
-        ("subtitle", (112, 497, 488, 533), 0.90, AUTHOR_MIN_CONTRAST),
-        ("mark", (228, 660, 372, 750), 0.95, 3.0),
-    ),
-    "he-holds-my-tomorrows": (
-        ("byline", (164, 98, 436, 135), AUTHOR_INK_OPACITY, AUTHOR_MIN_CONTRAST),
-        ("title", (47, 190, 553, 496), 1.0, TITLE_MIN),
-        ("rule", (230, 486, 370, 552), 0.8, 3.0),
-        ("subtitle", (183, 466, 417, 600), 0.90, AUTHOR_MIN_CONTRAST),
-        ("mark", (228, 660, 372, 750), 0.95, 3.0),
-    ),
-    "stepping-stones-2": (
-        ("byline", (164, 98, 436, 135), AUTHOR_INK_OPACITY, AUTHOR_MIN_CONTRAST),
-        ("title", (45, 240, 555, 469), 1.0, TITLE_MIN),
-        ("rule", (230, 459, 370, 525), 0.8, 3.0),
-        ("subtitle", (170, 459, 430, 548), 0.90, AUTHOR_MIN_CONTRAST),
-        ("mark", (228, 660, 372, 750), 0.95, 3.0),
-    ),
-    "the-key-in-my-hand": (
-        ("byline", (164, 98, 436, 135), AUTHOR_INK_OPACITY, AUTHOR_MIN_CONTRAST),
-        ("title", (49, 239, 551, 484), 1.0, TITLE_MIN),
-        ("rule", (230, 474, 370, 540), 0.8, 3.0),
-        ("subtitle", (202, 464, 398, 548), 0.90, AUTHOR_MIN_CONTRAST),
         ("mark", (228, 660, 372, 750), 0.95, 3.0),
     ),
 }

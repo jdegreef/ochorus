@@ -314,8 +314,8 @@ describe('groupBursts: reviews', () => {
 });
 
 describe('jobStatusMeta', () => {
-	it('says Shipped, not Approved, where nothing is approved', () => {
-		expect(jobStatusMeta('done', 'book:grace:es').label).toBe('Approved');
+	it('says Shipped for every shipped job — nothing is approved', () => {
+		expect(jobStatusMeta('done', 'book:grace:es').label).toBe('Shipped');
 		expect(jobStatusMeta('done', 'plan:advent:es').label).toBe('Shipped');
 		expect(jobStatusMeta('closed', 'book:grace:es').hint).toMatch(/not planned/);
 	});
