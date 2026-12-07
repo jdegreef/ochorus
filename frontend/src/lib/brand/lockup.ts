@@ -27,3 +27,17 @@ const inner = lockup
 /** The `<symbol>` markup, injected once by BrandSprite. `fill="currentColor"`
  *  so each `<use>` takes the surrounding text colour. */
 export const LOCKUP_SYMBOL = `<symbol id="${LOCKUP_SYMBOL_ID}" viewBox="${LOCKUP_VIEWBOX}" fill="currentColor">${inner}</symbol>`;
+
+import mark from './ochorus-mark.svg?raw';
+
+/** The book-and-quill alone (no name), for BrandGlyph's small bold cut. */
+export const MARK_SYMBOL_ID = 'ochorus-mark';
+
+const markInner = mark
+	.replace(/<!--[\s\S]*?-->/g, '')
+	.replace(/<svg\b[^>]*>/, '')
+	.replace(/<\/svg>\s*$/, '')
+	.trim();
+
+/** Defined once per document beside the lockup (BrandSprite). */
+export const MARK_SYMBOL = `<symbol id="${MARK_SYMBOL_ID}" viewBox="0 0 612.7 616.3" overflow="visible">${markInner}</symbol>`;
