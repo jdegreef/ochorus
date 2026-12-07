@@ -762,11 +762,12 @@
 					<!-- Tap the cover to see it whole, large enough to read its small
 					     type: the byline, the subtitle. A painted cover offers its
 					     painting from there (cover ideas #34), which this tap used to
-					     open directly. -->
+					     open directly. Named by the cover it opens; aria-haspopup says
+					     it opens a dialog. -->
 					<button
 						type="button"
 						class="cover-open"
-						aria-label={t('book.seeCover')}
+						aria-label="{t('a11y.coverOf')} {book.title}"
 						aria-haspopup="dialog"
 						onclick={() => (coverView = 'cover')}
 					></button>
