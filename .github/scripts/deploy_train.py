@@ -72,8 +72,8 @@ too) first checks production, read-only, and goes RED if either:
     (build_failed, update_failed, canceled, pre_deploy_failed), or
   * the live web commit (LAST) lags TARGET: the oldest deployable
     first-parent commit in LAST..TARGET reached main more than
-    MAX_WEB_LAG_HOURS ago (env, default 6: three trains, room for a busy
-    skip and a 70-minute build).
+    MAX_WEB_LAG_HOURS ago (env, default 11: the longest gap between the
+    three trains is 9 h, plus room for a 70-minute build).
 Each finding is one line at the top of the summary (deploy id, commit,
 status), also printed as an ::error:: annotation. Red here does NOT mean
 frozen: the run still deploys exactly as it otherwise would, which is
@@ -143,7 +143,7 @@ BUSY_CHECK_ATTEMPTS = 5
 # A finished web deploy in one of these failed (see "WHY THE TRAIN CHECKS").
 FAILED = DONE - {"live", "deactivated"}
 # How long a deployable commit may wait on main before the run goes red.
-DEFAULT_MAX_WEB_LAG_HOURS = 6.0
+DEFAULT_MAX_WEB_LAG_HOURS = 11.0
 
 
 # The workflows check out with `filter: blob:none` and a sparse `.github`
