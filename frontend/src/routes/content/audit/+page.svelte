@@ -492,7 +492,7 @@
 			     are different kinds of thing, so each gets its own tile rather than
 			     a share of one bar. -->
 			<div class={lastUndo || actionError || lastFiled ? 'mb-2' : 'mb-8'}>
-				<div class="grid gap-3 sm:grid-cols-2">
+				<div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
 					<div class="rounded-card border border-border bg-surface p-4">
 						<p class="eyebrow mb-2 text-muted">Data integrity</p>
 						{#if integrityTotal}
@@ -636,7 +636,7 @@
 								{#if f.ends}
 									<!-- Both sides of the chapter break, with the break marked
 									     between them: the reader turns the page at the marker. -->
-									<div class="grid gap-2 sm:grid-cols-[1fr_auto_1fr] sm:gap-3">
+									<div class="grid grid-cols-1 gap-2 sm:grid-cols-[1fr_auto_1fr] sm:gap-3">
 										<p class="text-text"><span class="block text-micro text-muted">end of ch. {f.order}</span>…{f.ends}</p>
 										<div class="flex items-center gap-2 text-micro text-warning sm:flex-col" role="separator" aria-label="Chapter break">
 											<span class="h-px flex-1 border-t border-dashed border-warning/60 sm:h-auto sm:w-px sm:border-t-0 sm:border-s"></span>

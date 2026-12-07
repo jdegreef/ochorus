@@ -776,7 +776,7 @@
 
 				<!-- Hearts: most loved + saved by kind -->
 				{#if d.overview.hearts}
-					<div id="loved" class="anchor mt-6 grid gap-6 lg:grid-cols-2">
+					<div id="loved" class="anchor mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
 						<section class="rounded-card border border-border bg-surface p-5">
 							<h2 class="text-h3 mb-1">Most loved</h2>
 							<p class="mb-3 text-small text-muted">The works readers hearted most — books, sermons and authors.</p>
@@ -862,7 +862,7 @@
 							<h2 class="text-h3">Young readers</h2>
 							<span class="text-small text-muted">Signed-in readers of the books each hub shows, all time.</span>
 						</div>
-						<div class="grid gap-6 sm:grid-cols-2">
+						<div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
 							{#each d.young_readers.filter((h) => hubFor(h.audience)) as hub (hub.audience)}
 								<div>
 									<h3 class="text-body font-semibold text-text">
