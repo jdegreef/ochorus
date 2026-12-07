@@ -42,6 +42,14 @@ class SendTally:
     # A failure on its own stays a warning (one bad address is routine). An
     # outage shows as several failures in one run, or as every attempt failing.
     MANY = 5
+    KEEP_ERRORS = 3
+
+    def record(self, error: str | None) -> None:
+        self.attempted += 1
+        if error is not None:
+            self.failed += 1
+            if len(self.errors) < self.KEEP_ERRORS:
+                self.errors.append(error)
 
     @property
     def many_failed(self) -> bool:
@@ -53,15 +61,16 @@ class SendTally:
 _tally: ContextVar[SendTally | None] = ContextVar("send_tally", default=None)
 
 
+def _record(error: str | None) -> None:
+    if (tally := _tally.get()) is not None:
+        tally.record(error)
+
+
 @contextmanager
 def tally_sends() -> Iterator[SendTally]:
     """Count :func:`deliver`'s attempts and failures inside the block.
 
-    ``deliver()`` logs a failed send as a WARNING, which Sentry does not report
-    by default, so a run in which Resend rejects everything would otherwise go
-    unnoticed. The email cron wraps its run in this and logs one ERROR when
-    :attr:`SendTally.many_failed`. Outside such a block (an API request, the
-    shell) nothing is counted.
+    Nothing is counted outside one (an API request, the shell).
     """
     tally = SendTally()
     token = _tally.set(tally)
@@ -69,17 +78,6 @@ def tally_sends() -> Iterator[SendTally]:
         yield tally
     finally:
         _tally.reset(token)
-
-
-def _count(error: str | None) -> None:
-    tally = _tally.get()
-    if tally is None:
-        return
-    tally.attempted += 1
-    if error is not None:
-        tally.failed += 1
-        if len(tally.errors) < 3:
-            tally.errors.append(error)
 
 
 def emails_enabled() -> bool:
@@ -191,13 +189,14 @@ def deliver(
         )
     except ResendError as exc:
         logger.warning("send failed for %s: %s", idempotency_key, exc)
-        _count(str(exc)[:300])
+        error = str(exc)[:300]
+        _record(error)
         message.status = SendStatus.FAILED
-        message.error = str(exc)[:300]
+        message.error = error
         message.save(update_fields=["status", "error"])
         return message
 
-    _count(None)
+    _record(None)
     message.provider_message_id = provider_id
     message.status = SendStatus.SENT
     message.sent_at = timezone.now()

@@ -80,10 +80,7 @@ STEPS = [
 
 
 class Command(BaseCommand):
-    help = (
-        "Run plan reminders, announcements, then the lifecycle emails, each on its "
-        "own; then the nightly content audit if due."
-    )
+    help = "Run every email step (see STEPS), then the nightly content audit if due."
 
     def handle(self, *args, **options):
         # Ends "error" when a step failed (run_steps raises CommandError after
@@ -105,6 +102,8 @@ class Command(BaseCommand):
                 except Exception:
                     logger.exception("%s failed", name)
                     failed.append(name)
+        # deliver() logs each failed send as a WARNING, which Sentry ignores; an
+        # outage is reported here instead, as one ERROR for the run.
         if tally.many_failed:
             logger.error(
                 "%d of %d email sends failed this run (first errors: %s)",

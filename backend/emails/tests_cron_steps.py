@@ -41,7 +41,8 @@ class StepIsolationTests(TestCase):
         ran = [c.args[0] for c in cc.call_args_list]
         self.assertEqual(ran, [*send_email_cron.STEPS, "audit_scan"])
 
-    def test_steps_after_a_failure_still_run(self):
+    @mock.patch("sentry_sdk.crons.decorator.capture_checkin")
+    def test_a_failing_step_does_not_stop_the_others_and_fails_the_run(self, capture):
         ran = []
 
         def fake(name, *args, **kwargs):
@@ -53,49 +54,29 @@ class StepIsolationTests(TestCase):
             with self.assertLogs(CRON_LOGGER, "ERROR") as logs:
                 with self.assertRaisesMessage(CommandError, "send_plan_reminders"):
                     call_command("send_email_cron")
-        # Every later step still ran, and the crash was logged with its step.
         self.assertEqual(ran, [*send_email_cron.STEPS, "audit_scan"])
         self.assertIn("send_plan_reminders failed", logs.output[0])
-
-    @mock.patch("sentry_sdk.crons.decorator.capture_checkin")
-    def test_a_failed_step_checks_in_error(self, capture):
-        def fake(name, *args, **kwargs):
-            if name == "send_lifecycle_emails":
-                raise RuntimeError("boom")
-
-        with mock.patch.object(send_email_cron, "call_command", side_effect=fake):
-            with self.assertLogs(CRON_LOGGER, "ERROR"):
-                with self.assertRaises(CommandError):
-                    call_command("send_email_cron")
         self.assertEqual(capture.call_args.kwargs["status"], MonitorStatus.ERROR)
 
 
 class FailedSendAlarmTests(TestCase):
-    def _run_with(self, tally):
+    def test_many_failures_log_one_error(self):
+        tally = SendTally(attempted=40, failed=6, errors=["rate limited"])
         with mock.patch.object(send_email_cron, "call_command"):
             with mock.patch.object(send_email_cron, "tally_sends") as ts:
                 ts.return_value.__enter__.return_value = tally
-                call_command("send_email_cron")
-
-    def test_many_failures_log_one_error(self):
-        tally = SendTally(attempted=40, failed=6, errors=["rate limited"])
-        with self.assertLogs(CRON_LOGGER, "ERROR") as logs:
-            self._run_with(tally)
+                with self.assertLogs(CRON_LOGGER, "ERROR") as logs:
+                    call_command("send_email_cron")
         self.assertEqual(len(logs.output), 1)
         self.assertIn("6 of 40 email sends failed", logs.output[0])
         self.assertIn("rate limited", logs.output[0])
-
-    def test_a_single_failure_stays_quiet(self):
-        with self.assertNoLogs(CRON_LOGGER, "ERROR"):
-            self._run_with(SendTally(attempted=40, failed=1))
 
 
 class SendTallyTests(SimpleTestCase):
     def test_threshold(self):
         self.assertFalse(SendTally(attempted=0, failed=0).many_failed)
-        self.assertFalse(
-            SendTally(attempted=1, failed=1).many_failed
-        )  # one bad address
+        # one bad address
+        self.assertFalse(SendTally(attempted=1, failed=1).many_failed)
         self.assertFalse(SendTally(attempted=100, failed=4).many_failed)
         self.assertTrue(SendTally(attempted=100, failed=5).many_failed)
         self.assertTrue(SendTally(attempted=2, failed=2).many_failed)  # every attempt
