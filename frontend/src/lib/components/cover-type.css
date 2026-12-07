@@ -1811,7 +1811,13 @@
    (96px) — the byline, subtitle, ornament and wordmark are each a few pixels
    tall: they cannot be read and only crowd the one word that can. So a
    thumbnail is the painting and its title, set a step larger. Every share card
-   and the downloads are drawn at 600px and never reach this rule. */
+   and the downloads are drawn at 600px and never reach this rule.
+
+   NOT A TITLE PINNED NEAR THE FOOT. `woodcut` and `chain` set their title at
+   a `top` of 84–92cqw, and `zoom` scales that offset with the type, so the
+   title sat a quarter lower and ran off the bottom of the cover: a crop, on
+   those series pages' volume rows (80px on a phone, 104px on a desktop). The
+   layouts that letter from the top keep the larger thumbnail title. */
 @container (max-width: 110px) {
 	.cover-type .byline,
 	.cover-type .subtitle,
@@ -1820,7 +1826,7 @@
 	.cover-type .sitemark {
 		display: none;
 	}
-	.cover-type:not(.long-title) .title {
+	.cover-plate:not(.cover-layout-woodcut, .cover-layout-chain) .cover-type:not(.long-title) .title {
 		zoom: 1.25;
 	}
 }
