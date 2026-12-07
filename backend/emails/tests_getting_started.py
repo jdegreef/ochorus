@@ -46,6 +46,11 @@ class CandidateTests(TestCase):
         _sent_email(profile, gs.PICK_ONE, key=GS_KEY.format(profile.pk))
         self.assertEqual(list(gs.candidates()), [])
 
+    def test_readers_who_got_the_old_day_2_or_3_email_are_left_out(self):
+        for step in (gs.PICK_ONE, gs.FINISH_IT):
+            _sent_email(_welcomed(8), step, ago=timedelta(days=5))
+        self.assertEqual(list(gs.candidates()), [])
+
     def test_one_query_whoever_is_in_the_window(self):
         for _ in range(3):
             _welcomed(8)

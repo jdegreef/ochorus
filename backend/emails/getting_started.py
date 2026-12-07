@@ -72,7 +72,13 @@ def _due(profiles: QuerySet) -> QuerySet:
             gs_has_finished=Exists(books.filter(finished_at__isnull=False)),
             gs_has_plan=Exists(PlanProgress.objects.filter(profile=OuterRef("pk"))),
         )
-        .filter(_sent(WELCOME_STEP), ~_sent(GETTING_STARTED))
+        # Not to a reader who got these words already, from the old day 2/3 drip.
+        .filter(
+            _sent(WELCOME_STEP),
+            ~_sent(GETTING_STARTED),
+            ~_sent(PICK_ONE),
+            ~_sent(FINISH_IT),
+        )
         .filter(
             Q(gs_has_book=False, gs_has_plan=False)
             | Q(gs_has_book=True, gs_has_finished=False)

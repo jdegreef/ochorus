@@ -50,10 +50,10 @@ class Step:
 #: The automated emails an admin can edit, in the order a reader meets them.
 STEPS: list[Step] = [
     Step("welcome", "Welcome", "Right after sign-up"),
+    Step("classic", "A classic worth your time", "Day 4"),
     # Getting started's two versions (emails/getting_started.py).
     Step("pick_plan", "Getting started: pick one", "Day 7, if they haven’t started a book or a plan"),
     Step("finish_first_book", "Getting started: finish it", "Day 7, if they opened a book but finished none"),
-    Step("classic", "A classic worth your time", "Day 4"),
     Step("comeback", "Come back", "Seen before, then quiet for 7 days"),
     Step("winback", "Win back", "Quiet for 30 days"),
     Step(
