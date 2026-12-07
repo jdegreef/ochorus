@@ -1,7 +1,7 @@
 """The switched-off emails (emails/retired.py) send nothing, and the admin says so.
 
 Their own behaviour, for the day one is switched back on, is tested where it
-always was, with the off list emptied (``mock.patch("emails.retired.RETIRED")``).
+always was, under ``ALL_SWITCHED_ON``.
 """
 
 from __future__ import annotations
@@ -14,8 +14,6 @@ from django.core.management import call_command
 from django.test import TestCase, override_settings
 from django.utils import timezone
 
-from accounts.models import UserProfile
-
 from . import auto_emails, milestones, series_nudge
 from .lifecycle import due_step
 from .models import (
@@ -25,62 +23,34 @@ from .models import (
     EmailMessage,
     EmailSubscription,
 )
-from .retired import RETIRED, is_retired
-from .tests import SENDING, _make_profile
-
-
-def _aged(days: float, **kw) -> UserProfile:
-    profile = _make_profile(**kw)
-    UserProfile.objects.filter(pk=profile.pk).update(
-        created_at=timezone.now() - timedelta(days=days)
-    )
-    profile.refresh_from_db()
-    return profile
+from .retired import RETIRED, RETIRED_STREAMS
+from .streams import STEP_STREAM
+from .tests import SENDING, _aged_profile, _make_profile, _sent_email
 
 
 class RetiredListTests(TestCase):
-    def test_the_handoffs_turned_off_emails_are_all_off(self):
-        self.assertEqual(
-            RETIRED,
-            {
-                "pick_plan",
-                "finish_first_book",
-                "classic",
-                "comeback",
-                "winback",
-                "plan_paused",
-                "finish_series",
-                "milestone",
-                "digest",
-                "new_in_language",
-            },
-        )
-
-    def test_the_four_kept_emails_are_on(self):
-        for email in ("welcome", "plan_reminder"):
-            self.assertFalse(is_retired(email))
+    def test_a_stream_is_hidden_exactly_when_all_its_emails_are_off(self):
+        # Every email that belongs to a stream: lifecycle steps with their own
+        # stream, and the system-built campaigns, whose stream is their key.
+        emails_by_stream: dict[str, set[str]] = {}
+        for step, stream in STEP_STREAM.items():
+            emails_by_stream.setdefault(stream, set()).add(step)
+        for key in AutoEmail.values:
+            emails_by_stream.setdefault(key, set()).add(key)
+        all_off = {
+            stream for stream, emails in emails_by_stream.items() if emails <= RETIRED
+        }
+        self.assertEqual(RETIRED_STREAMS, all_off)
 
 
 @SENDING
 class RetiredSendersTests(TestCase):
     def test_the_drip_only_has_the_welcome_left(self):
-        # Day 40, quiet for 35 days, no plan, a book opened: every old step's
-        # predicate is true, and none is due once the welcome has gone.
-        profile = _aged(40)
-        UserProfile.objects.filter(pk=profile.pk).update(
-            last_seen_at=timezone.now() - timedelta(days=35)
-        )
-        profile.refresh_from_db()
+        # Day 40 and quiet for 35 days: classic, comeback and win-back would
+        # all be due; none is once the welcome has gone.
+        profile = _aged_profile(40, seen_days_ago=35)
         self.assertEqual(due_step(profile, timezone.now()).name, "welcome")
-        EmailMessage.objects.create(
-            recipient=profile,
-            to_email="x@example.com",
-            kind="lifecycle",
-            lifecycle_step="welcome",
-            idempotency_key=f"lifecycle:welcome:{profile.pk}",
-            status="sent",
-            sent_at=timezone.now() - timedelta(days=39),
-        )
+        _sent_email(profile, "welcome", ago=timedelta(days=39))
         self.assertIsNone(due_step(profile, timezone.now()))
 
     @mock.patch("emails.sending.send_email")
@@ -112,22 +82,27 @@ class RetiredSendersTests(TestCase):
 
 
 @SENDING
+@override_settings(EMAIL_WELCOME_START="2020-01-01")
 class WelcomeFallbackWindowTests(TestCase):
     @mock.patch("emails.sending.send_email", return_value="rid")
-    @override_settings(EMAIL_WELCOME_START="2020-01-01")
     def test_the_scheduled_run_looks_back_a_week_at_most(self, send):
-        recent = _aged(3, email="recent@example.com")
-        old = _aged(10, email="old@example.com")
+        recent = _aged_profile(3, email="recent@example.com")
+        _aged_profile(10, email="old@example.com")
         call_command("send_lifecycle_emails")
         sent_to = set(EmailMessage.objects.values_list("recipient_id", flat=True))
         self.assertEqual(sent_to, {recent.pk})
-        self.assertNotIn(old.pk, sent_to)
 
     @mock.patch("emails.sending.send_email", return_value="rid")
-    @override_settings(EMAIL_WELCOME_START="2020-01-01")
     def test_days_still_reaches_further_back_on_purpose(self, send):
-        old = _aged(10)
+        old = _aged_profile(10)
         call_command("send_lifecycle_emails", "--days", "30")
+        self.assertTrue(EmailMessage.objects.filter(recipient=old).exists())
+
+    @mock.patch("emails.sending.send_email", return_value="rid")
+    @mock.patch("emails.retired.RETIRED", RETIRED - {"comeback", "winback"})
+    def test_switching_re_engagement_back_on_widens_it_again(self, send):
+        old = _aged_profile(10)
+        call_command("send_lifecycle_emails")
         self.assertTrue(EmailMessage.objects.filter(recipient=old).exists())
 
 
@@ -178,8 +153,8 @@ class RetiredAdminTests(TestCase):
 
 class EmailSubscriptionKeepsRetiredChoicesTests(TestCase):
     def test_a_retired_stream_is_still_readable(self):
-        # The weekly recap (3b) reads this to leave new-in-your-language out of
-        # a quiet week for a reader who turned it off.
+        # The weekly recap reads this to leave new-in-your-language out of a
+        # quiet week for a reader who turned it off.
         sub = EmailSubscription.objects.create(
             profile=_make_profile(), stream_prefs={"new_in_language": False}
         )

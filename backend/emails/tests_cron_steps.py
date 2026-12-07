@@ -34,9 +34,11 @@ class StepOrderTests(SimpleTestCase):
             ],
         )
 
-    def test_the_switched_off_emails_commands_are_not_run(self):
-        for name in ("build_auto_emails", "send_series_nudges", "send_milestone_cards"):
-            self.assertNotIn(name, send_email_cron.STEPS)
+    def test_the_status_page_watches_exactly_the_steps_that_run(self):
+        from library.admin_views.status import CRON, JOBS
+
+        watched = {name for name, _label, group, _late in JOBS if group == CRON}
+        self.assertEqual(watched, {*send_email_cron.STEPS, "audit_scan"})
 
 
 class StepIsolationTests(TestCase):

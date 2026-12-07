@@ -11,31 +11,20 @@ from django.core.management import call_command
 from django.test import TestCase
 from django.utils import timezone
 
-from accounts.models import UserProfile
-from reading.models import PlanProgress, ReadingProgress, WorkKind
+from reading.models import PlanProgress, ReadingProgress
 
 from . import getting_started as gs
 from .models import EmailKind, EmailMessage, EmailSubscription, SendStatus
-from .tests import SENDING, _make_profile
+from .tests import SENDING, _aged_profile, _make_profile, _sent_email, _start_book
+
+GS_KEY = "lifecycle:getting_started:{}"
 
 
-def _aged(days: float, **kw) -> UserProfile:
-    profile = _make_profile(**kw)
-    UserProfile.objects.filter(pk=profile.pk).update(
-        created_at=timezone.now() - timedelta(days=days)
-    )
-    profile.refresh_from_db()
+def _welcomed(age_days: float, **kw):
+    """A reader signed up ``age_days`` ago whose welcome went out then."""
+    profile = _aged_profile(age_days, **kw)
+    _sent_email(profile, "welcome", ago=timedelta(days=age_days))
     return profile
-
-
-def _book(profile, *, finished=False, slug="b1"):
-    ReadingProgress.objects.create(
-        profile=profile,
-        kind=WorkKind.BOOK,
-        book_slug=slug,
-        language="en",
-        finished_at=timezone.now() if finished else None,
-    )
 
 
 def _plan(profile):
@@ -45,26 +34,38 @@ def _plan(profile):
 
 
 class CandidateTests(TestCase):
-    def test_only_readers_who_signed_up_seven_to_nine_days_ago(self):
-        due = [_aged(8.99), _aged(8), _aged(7.01)]  # oldest first
+    def test_only_welcomed_readers_who_signed_up_seven_to_nine_days_ago(self):
+        due = [_welcomed(8.99), _welcomed(8), _welcomed(7.01)]  # oldest first
         for days in (0, 6.9, 9.01, 30):
-            _aged(days)
+            _welcomed(days)
+        _aged_profile(8)  # never welcomed (no confirmed address)
         self.assertEqual(list(gs.candidates()), due)
+
+    def test_already_sent_readers_are_left_out(self):
+        profile = _welcomed(8)
+        _sent_email(profile, gs.PICK_ONE, key=GS_KEY.format(profile.pk))
+        self.assertEqual(list(gs.candidates()), [])
+
+    def test_one_query_whoever_is_in_the_window(self):
+        for _ in range(3):
+            _welcomed(8)
+        with self.assertNumQueries(1):
+            [gs.variant(p) for p in gs.candidates()]
 
 
 class VariantTests(TestCase):
     def setUp(self):
-        self.profile = _aged(7.5)
+        self.profile = _welcomed(7.5)
 
     def test_nothing_started_is_asked_to_pick_one(self):
         self.assertEqual(gs.variant(self.profile), gs.PICK_ONE)
 
     def test_a_started_book_is_asked_to_finish_it(self):
-        _book(self.profile)
+        _start_book(self.profile)
         self.assertEqual(gs.variant(self.profile), gs.FINISH_IT)
 
     def test_a_started_book_and_a_plan_is_still_asked_to_finish_it(self):
-        _book(self.profile)
+        _start_book(self.profile)
         _plan(self.profile)
         self.assertEqual(gs.variant(self.profile), gs.FINISH_IT)
 
@@ -73,8 +74,8 @@ class VariantTests(TestCase):
         self.assertIsNone(gs.variant(self.profile))
 
     def test_a_finished_book_gets_nothing(self):
-        _book(self.profile, finished=True)
-        _book(self.profile, slug="b2")
+        _start_book(self.profile, finished=True)
+        _start_book(self.profile, slug="b2")
         self.assertIsNone(gs.variant(self.profile))
 
 
@@ -82,15 +83,13 @@ class VariantTests(TestCase):
 class SendTests(TestCase):
     @mock.patch("emails.sending.send_email", return_value="rid-gs")
     def test_sends_the_right_words_once(self, send):
-        profile = _aged(7.5)
-        _book(profile)
+        profile = _welcomed(7.5)
+        _start_book(profile)
         message = gs.send_due(profile)
         self.assertEqual(message.status, SendStatus.SENT)
         self.assertEqual(message.kind, EmailKind.LIFECYCLE)
         self.assertEqual(message.lifecycle_step, gs.FINISH_IT)
-        self.assertEqual(
-            message.idempotency_key, f"lifecycle:getting_started:{profile.pk}"
-        )
+        self.assertEqual(message.idempotency_key, GS_KEY.format(profile.pk))
         self.assertEqual(message.subject, "Pick up where you left off")
         # Once ever, whichever version — even after the 20h gap, and even if
         # the reader's situation changes.
@@ -103,7 +102,7 @@ class SendTests(TestCase):
 
     @mock.patch("emails.sending.send_email", return_value="rid")
     def test_pick_one_in_the_readers_language(self, send):
-        profile = _aged(7.5, locale="es")
+        profile = _welcomed(7.5, locale="es")
         message = gs.send_due(profile)
         self.assertEqual(message.lifecycle_step, gs.PICK_ONE)
         self.assertEqual(message.locale, "es")
@@ -111,7 +110,7 @@ class SendTests(TestCase):
 
     @mock.patch("emails.sending.send_email", return_value="rid")
     def test_onboarding_opt_out_blocks_it(self, send):
-        profile = _aged(7.5)
+        profile = _welcomed(7.5)
         EmailSubscription.objects.create(
             profile=profile, stream_prefs={"onboarding": False}
         )
@@ -120,59 +119,44 @@ class SendTests(TestCase):
 
     @mock.patch("emails.sending.send_email", return_value="rid")
     def test_waits_for_the_shared_20h_gap(self, send):
-        profile = _aged(7.5)
-        EmailMessage.objects.create(
-            recipient=profile,
-            to_email="x@example.com",
-            kind=EmailKind.LIFECYCLE,
-            lifecycle_step="welcome",
-            idempotency_key=f"lifecycle:welcome:{profile.pk}",
-            status=SendStatus.SENT,
-            sent_at=timezone.now() - timedelta(hours=2),
-        )
+        profile = _welcomed(7.5)
+        _sent_email(profile, "something_else", ago=timedelta(hours=2))
         self.assertIsNone(gs.send_due(profile))
         send.assert_not_called()
 
     @mock.patch("emails.sending.send_email", return_value="rid")
     def test_the_command_sends_to_the_window_only(self, send):
-        due = _aged(7.5, email="due@example.com")
-        _aged(3, email="early@example.com")
-        _aged(12, email="late@example.com")
+        due = _welcomed(7.5, email="due@example.com")
+        _welcomed(3, email="early@example.com")
+        _welcomed(12, email="late@example.com")
         call_command("send_getting_started")
-        self.assertEqual(
-            list(EmailMessage.objects.values_list("recipient_id", flat=True)), [due.pk]
+        sent = EmailMessage.objects.filter(
+            idempotency_key__startswith="lifecycle:getting_started:"
         )
+        self.assertEqual(list(sent.values_list("recipient_id", flat=True)), [due.pk])
 
     def test_the_command_is_one_query_when_nobody_is_due(self):
-        _aged(3)
-        _aged(30)
+        _welcomed(3)
+        _welcomed(30)
         with self.assertNumQueries(1):
             call_command("send_getting_started")
 
 
 class SettledTests(TestCase):
-    """The weekly recap (3b) waits for this."""
+    """The weekly recap waits for this."""
 
     def test_not_settled_inside_the_window_until_sent(self):
-        profile = _aged(7.5)
+        profile = _aged_profile(7.5)
         self.assertFalse(gs.settled(profile))
-        EmailMessage.objects.create(
-            recipient=profile,
-            to_email="x@example.com",
-            kind=EmailKind.LIFECYCLE,
-            lifecycle_step=gs.PICK_ONE,
-            idempotency_key=f"lifecycle:getting_started:{profile.pk}",
-            status=SendStatus.SENT,
-            sent_at=timezone.now(),
-        )
+        _sent_email(profile, gs.PICK_ONE, key=GS_KEY.format(profile.pk))
         self.assertTrue(gs.settled(profile))
 
     def test_a_new_reader_is_not_settled(self):
-        self.assertFalse(gs.settled(_aged(2)))
+        self.assertFalse(gs.settled(_aged_profile(2)))
 
     def test_settled_once_the_window_has_passed_without_one(self):
         # A reader neither version fitted never gets one; the recap mustn't wait forever.
-        self.assertTrue(gs.settled(_aged(9.5)))
+        self.assertTrue(gs.settled(_aged_profile(9.5)))
 
 
 class RecapMigrationTests(TestCase):

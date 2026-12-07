@@ -11,13 +11,13 @@ _FOLDED_INTO_RECAP = ("digest", "milestones")
 
 def recap_off_for_old_opt_outs(apps, schema_editor):
     EmailSubscription = apps.get_model("emails", "EmailSubscription")
-    for sub in EmailSubscription.objects.exclude(stream_prefs={}).iterator():
-        prefs = sub.stream_prefs or {}
-        if "weekly_recap" in prefs:
-            continue
-        if any(prefs.get(k) is False for k in _FOLDED_INTO_RECAP):
-            sub.stream_prefs = {**prefs, "weekly_recap": False}
-            sub.save(update_fields=["stream_prefs"])
+    opted_out = models.Q()
+    for key in _FOLDED_INTO_RECAP:
+        opted_out |= models.Q(**{f"stream_prefs__{key}": False})
+    subs = EmailSubscription.objects.filter(opted_out).exclude(stream_prefs__has_key="weekly_recap")
+    for sub in subs.iterator():
+        sub.stream_prefs = {**sub.stream_prefs, "weekly_recap": False}
+        sub.save(update_fields=["stream_prefs"])
 
 
 def drop_recap_choice(apps, schema_editor):
