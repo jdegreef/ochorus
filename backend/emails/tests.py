@@ -408,6 +408,9 @@ class CutoffParsingTests(TestCase):
         self.assertIsNone(_parse_cutoff("not-a-date"))
 
 
+# These test the switched-off emails themselves, for the day one is switched
+# back on (emails/retired.py): the off list is emptied while they run.
+@mock.patch("emails.retired.RETIRED", frozenset())
 class LifecycleStepTests(TestCase):
     """The drip step registry: which step is due given account age and state."""
 
@@ -1039,8 +1042,10 @@ class EmailPreferencesViewTests(TestCase):
         res = self.client.get(self.url)
         self.assertEqual(res.status_code, 200)
         body = res.json()
-        keys = {s["key"] for s in body["streams"]}
-        self.assertEqual(keys, set(STREAM_KEYS))
+        # Only the four streams that still have emails; the retired ones stay
+        # valid keys but aren't shown.
+        keys = [s["key"] for s in body["streams"]]
+        self.assertEqual(keys, ["onboarding", "plan_reminders", "weekly_recap", "announcements"])
         self.assertTrue(all(s["enabled"] for s in body["streams"]))
         self.assertFalse(body["unsubscribed_all"])
         self.assertIn("pt", {loc["code"] for loc in body["locales"]})
@@ -1048,14 +1053,15 @@ class EmailPreferencesViewTests(TestCase):
     def test_post_saves_stream_choices(self):
         res = self.client.post(
             self.url,
-            data=json.dumps({"streams": {"digest": False, "bogus": True}}),
+            data=json.dumps({"streams": {"weekly_recap": False, "digest": False, "bogus": True}}),
             content_type="application/json",
         )
         self.assertEqual(res.status_code, 200)
         self.sub.refresh_from_db()
-        self.assertFalse(self.sub.stream_prefs["digest"])
-        # An unknown stream key is ignored, never stored.
+        self.assertFalse(self.sub.stream_prefs["weekly_recap"])
+        # An unknown or retired stream key is ignored, never stored.
         self.assertNotIn("bogus", self.sub.stream_prefs)
+        self.assertNotIn("digest", self.sub.stream_prefs)
 
     def test_post_sets_and_clears_locale_override(self):
         self.client.post(
@@ -1256,6 +1262,9 @@ class SeriesCandidateProfilesTests(TestCase):
 
 
 @SENDING
+# These test the switched-off emails themselves, for the day one is switched
+# back on (emails/retired.py): the off list is emptied while they run.
+@mock.patch("emails.retired.RETIRED", frozenset())
 class SeriesNudgeSendTests(TestCase):
     def setUp(self):
         self.profile = _make_profile()
@@ -1435,6 +1444,9 @@ class MilestoneDueTests(TestCase):
 
 
 @SENDING
+# These test the switched-off emails themselves, for the day one is switched
+# back on (emails/retired.py): the off list is emptied while they run.
+@mock.patch("emails.retired.RETIRED", frozenset())
 class MilestoneSendTests(TestCase):
     def setUp(self):
         self.profile = _make_profile()

@@ -10,6 +10,14 @@ reader can pre-set.
 ``legacy`` names the old boolean a stream inherits its default from, so an
 existing opt-out (there was only ever the master switch, but be safe) is honored
 until the reader sets the stream explicitly.
+
+A ``retired`` stream's emails are switched off (emails/retired.py). It stays a
+valid key — old broadcasts and automations still name it, and readers' choices
+are kept, so switching the emails back on restores them — but the preference
+center no longer shows it. The weekly recap (step 3b) still reads one:
+``wants_stream("new_in_language")`` says whether a reader's quiet-week recap
+may suggest what's new in their language. Migration 0012 started
+``weekly_recap`` off for readers who had turned off the digest or milestones.
 """
 
 from __future__ import annotations
@@ -26,6 +34,7 @@ STREAMS: list[dict] = [
         "label": "Monthly digest",
         "description": "A short “for you” each month — picks from what you’ve read and loved.",
         "legacy": None,
+        "retired": True,
     },
     {
         "key": "plan_reminders",
@@ -34,22 +43,31 @@ STREAMS: list[dict] = [
         "legacy": None,
     },
     {
+        "key": "weekly_recap",
+        "label": "Weekly recap",
+        "description": "Sunday evening: your week of reading, and something to read next.",
+        "legacy": None,
+    },
+    {
         "key": "series",
         "label": "Continue the series",
         "description": "When you finish a book in a series, a nudge toward the next one.",
         "legacy": None,
+        "retired": True,
     },
     {
         "key": "milestones",
         "label": "Reading milestones",
         "description": "A small celebration each time you reach a reading milestone.",
         "legacy": None,
+        "retired": True,
     },
     {
         "key": "new_in_language",
         "label": "New in your language",
         "description": "When a book you’d want is newly translated.",
         "legacy": None,
+        "retired": True,
     },
     {
         "key": "announcements",
@@ -60,6 +78,11 @@ STREAMS: list[dict] = [
 ]
 
 STREAM_KEYS = frozenset(s["key"] for s in STREAMS)
+
+#: The streams a reader sees and sets in the preference center, and an admin
+#: can pick for a new automation: the four that still have emails.
+LIVE_STREAMS: list[dict] = [s for s in STREAMS if not s.get("retired")]
+LIVE_STREAM_KEYS = frozenset(s["key"] for s in LIVE_STREAMS)
 LEGACY_FIELD: dict[str, str | None] = {s["key"]: s["legacy"] for s in STREAMS}
 
 #: A lifecycle step whose own stream differs from the default "onboarding" one.

@@ -21,15 +21,24 @@ from library.models import AdminAction
 from . import auto_emails
 from .admin_views import _serialize_broadcast
 from .models import AutoEmail, AutoEmailConfig, Broadcast
+from .retired import is_retired
 
 #: How many built campaigns the page lists.
 RECENT_LIMIT = 24
+
+_RETIRED_DETAIL = (
+    "This email is switched off: its useful parts moved into the weekly recap. "
+    "Write an announcement in Compose instead."
+)
 
 
 def _serialize_config(config: AutoEmailConfig) -> dict:
     data = {
         "key": config.key,
         "label": AutoEmail(config.key).label,
+        # Switched off in code (emails/retired.py): builds nothing, whatever
+        # ``enabled`` says, and can't be switched on here.
+        "retired": is_retired(config.key),
         "enabled": config.enabled,
         "enabled_at": config.enabled_at.isoformat() if config.enabled_at else None,
         "require_approval": config.require_approval,
@@ -81,6 +90,8 @@ class AdminAutoEmailsView(AdminAudited, APIView):
                     {"detail": f"{flag} must be true or false"},
                     status=http_status.HTTP_400_BAD_REQUEST,
                 )
+        if request.data.get("enabled") is True and is_retired(key):
+            return Response({"detail": _RETIRED_DETAIL}, status=http_status.HTTP_400_BAD_REQUEST)
         config = AutoEmailConfig.get(key)
         if "enabled" in request.data:
             auto_emails.set_enabled(config, bool(request.data["enabled"]))
@@ -108,6 +119,8 @@ class AdminAutoEmailBuildView(AdminAudited, APIView):
         return (f"auto-email:{request.data.get('key', '')}", {"built": response.data.get("built")})
 
     def post(self, request):
+        if is_retired(AutoEmail.DIGEST):
+            return Response({"detail": _RETIRED_DETAIL}, status=http_status.HTTP_400_BAD_REQUEST)
         if str(request.data.get("key", "")) != AutoEmail.DIGEST:
             return Response(
                 {"detail": "only the digest can be built by hand"},

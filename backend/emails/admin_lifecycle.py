@@ -21,8 +21,9 @@ from library.languages import entry as language_entry
 from library.models import AdminAction
 
 from . import blocks as blocks_mod
+from . import getting_started, translation_jobs
 from . import lifecycle_copy as lc
-from . import translation_jobs
+from .retired import is_retired
 
 
 def _step(step: lc.Step) -> dict:
@@ -31,6 +32,9 @@ def _step(step: lc.Step) -> dict:
         "label": step.label,
         "when": step.when,
         "stream": lc.stream_of(step.key),
+        # Switched off (emails/retired.py): its words can still be edited, but
+        # nothing sends them. Getting started sends two of the old drip's.
+        "retired": is_retired(step.key) and step.key not in getting_started.VARIANTS,
         "placeholders": step.placeholders,
         "link": step.link,
     }

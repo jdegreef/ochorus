@@ -193,7 +193,10 @@
 							{#each l.steps as s (s.key)}
 								<tr class="border-b border-border/50">
 									<td class="p-2 font-medium text-text">{s.label}</td>
-									<td class="p-2 text-muted">{s.when}</td>
+									<td class="p-2 text-muted">
+										{#if s.retired}<span class="rounded-full bg-surface-2 px-2 py-0.5 text-micro text-muted">Switched off</span>
+										{:else}{s.when}{/if}
+									</td>
 									<td class="p-2 text-text">{s.subject}</td>
 									<td class="p-2 text-muted">
 										{s.languages}
@@ -217,6 +220,18 @@
 		{#snippet children(d)}
 			<div class="mb-6 grid grid-cols-1 gap-4 lg:grid-cols-2">
 				{#each d.configs as c (c.key)}
+					{#if c.retired}
+						<section class="rounded-card border border-border bg-surface p-4">
+							<h2 class="mb-2 text-h3">{c.label}</h2>
+							<p class="mb-2 text-small">
+								<span class="rounded-full bg-surface-2 px-2 py-0.5 text-micro text-muted">Switched off</span>
+							</p>
+							<p class="text-small text-muted">
+								Its useful parts moved into the weekly recap. To announce something, write an announcement in
+								Compose.
+							</p>
+						</section>
+					{:else}
 					<section class="rounded-card border border-border bg-surface p-4">
 						<div class="mb-2 flex items-start justify-between gap-3">
 							<h2 class="text-h3">{c.label}</h2>
@@ -272,6 +287,7 @@
 							</p>
 						{/if}
 					</section>
+					{/if}
 				{/each}
 			</div>
 

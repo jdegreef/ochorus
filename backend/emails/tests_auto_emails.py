@@ -91,6 +91,9 @@ class IssueDateTests(TestCase):
         )
 
 
+# These test the switched-off emails themselves, for the day one is switched
+# back on (emails/retired.py): the off list is emptied while they run.
+@mock.patch("emails.retired.RETIRED", frozenset())
 class DigestBuildTests(TestCase):
     def setUp(self):
         _live("en", "fr")
@@ -169,6 +172,9 @@ class DigestBuildTests(TestCase):
         self.assertEqual(b.auto_key, "digest:2026-11")
 
 
+# These test the switched-off emails themselves, for the day one is switched
+# back on (emails/retired.py): the off list is emptied while they run.
+@mock.patch("emails.retired.RETIRED", frozenset())
 class NewInLanguageTests(TestCase):
     def setUp(self):
         _live("en", "fr")
@@ -330,6 +336,9 @@ class SendingTests(TestCase):
 
 
 @override_settings(DEBUG=True)  # loopback test client → admin gate bypassed
+# These test the switched-off emails themselves, for the day one is switched
+# back on (emails/retired.py): the off list is emptied while they run.
+@mock.patch("emails.retired.RETIRED", frozenset())
 class AdminApiTests(TestCase):
     def setUp(self):
         _live("en")
@@ -382,6 +391,9 @@ class SermonWorksTests(TestCase):
         self.assertEqual([w["type"] for w in works], ["book", "sermon"])
 
 
+# These test the switched-off emails themselves, for the day one is switched
+# back on (emails/retired.py): the off list is emptied while they run.
+@mock.patch("emails.retired.RETIRED", frozenset())
 class ReviewFixTests(TestCase):
     """The edges a review found: windows that must not leave gaps, a skipped
     campaign that must stay skipped, and test sends of single-language mail."""

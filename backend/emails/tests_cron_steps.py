@@ -21,18 +21,22 @@ CRON_LOGGER = "emails.management.commands.send_email_cron"
 
 class StepOrderTests(SimpleTestCase):
     def test_reminders_first_then_announcements_then_lifecycle(self):
-        steps = send_email_cron.STEPS
-        self.assertEqual(steps[0], "send_plan_reminders")
-        # Building the auto broadcasts before sending them, so one built
-        # without approval goes out on the same pass.
-        self.assertLess(
-            steps.index("build_auto_emails"), steps.index("send_due_broadcasts")
+        self.assertEqual(
+            send_email_cron.STEPS,
+            [
+                "send_plan_reminders",
+                "send_due_broadcasts",
+                "send_lifecycle_emails",
+                # After the lifecycle emails; admin automations wait until the
+                # built-in emails have had their turn.
+                "send_getting_started",
+                "run_automations",
+            ],
         )
-        self.assertLess(
-            steps.index("send_due_broadcasts"), steps.index("send_lifecycle_emails")
-        )
-        # Admin automations wait until the built-in emails have had their turn.
-        self.assertEqual(steps[-1], "run_automations")
+
+    def test_the_switched_off_emails_commands_are_not_run(self):
+        for name in ("build_auto_emails", "send_series_nudges", "send_milestone_cards"):
+            self.assertNotIn(name, send_email_cron.STEPS)
 
 
 class StepIsolationTests(TestCase):

@@ -6,8 +6,9 @@ reader per run.
 
 The ``cutoff`` gate is a guard against a first run mailing the whole back
 catalogue: only accounts created on/after it are in scope. It defaults to
-``EMAIL_WELCOME_START`` (a setting), or, unset, to a short recent window. Reach
-further back deliberately with ``--since`` or ``--days``.
+``EMAIL_WELCOME_START`` (a setting), but never more than a week back, or, unset,
+to a short recent window. Reach further back deliberately with ``--since`` or
+``--days``.
 """
 
 from __future__ import annotations
@@ -26,6 +27,11 @@ from emails.models import SendStatus
 logger = logging.getLogger(__name__)
 
 _DEFAULT_WINDOW_DAYS = 2
+#: The furthest back the scheduled run looks. Only the welcome is switched on
+#: (emails/retired.py), and its fallback is for a send that failed at sign-in,
+#: so a week covers it and keeps each run quick. A switched-back-on re-engagement
+#: step would need this wider.
+_MAX_WINDOW_DAYS = 7
 
 
 def _parse_cutoff(value: str):
@@ -46,7 +52,7 @@ def _parse_cutoff(value: str):
 
 
 class Command(BaseCommand):
-    help = "Send due lifecycle emails (welcome, plan nudge, classic, re-engagement)."
+    help = "Send due lifecycle emails (the welcome; the other steps are switched off)."
 
     def add_arguments(self, parser):
         parser.add_argument(
@@ -116,7 +122,7 @@ class Command(BaseCommand):
         if configured:
             parsed = _parse_cutoff(configured)
             if parsed is not None:
-                return parsed
+                return max(parsed, timezone.now() - timedelta(days=_MAX_WINDOW_DAYS))
             logger.warning(
                 "EMAIL_WELCOME_START=%r is not a valid date/datetime; "
                 "using the default %d-day window.",

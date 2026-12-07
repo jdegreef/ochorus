@@ -10,7 +10,8 @@ Sending is kept out of the sign-in request path: the sweep runs from
 ``manage.py send_lifecycle_emails`` (Phase 1's Render cron), so nothing adds
 latency to authentication and a failed send simply retries next pass.
 
-The sequence:
+The sequence (all but the welcome are switched off, see ``emails/retired.py``;
+day 7's "getting started" is its own sweep, ``emails/getting_started.py``):
 
 * ``welcome``          — on the reader's first sign-in (:func:`send_welcome_soon`),
   with the sweep as the fallback when that send didn't go out.
@@ -44,6 +45,7 @@ from .models import (
 )
 from .recipient import verified_email
 from .rendering import render_step
+from .retired import is_retired
 from .sending import deliver
 
 logger = logging.getLogger(__name__)
@@ -185,11 +187,12 @@ def last_lifecycle_sent_at(profile):
 
 
 def due_step(profile, now: datetime) -> LifecycleStep | None:
-    """The earliest unsent step whose predicate is true for ``profile``."""
+    """The earliest unsent, switched-on step whose predicate is true for
+    ``profile``. Only the welcome is on now (emails/retired.py)."""
     ctx = _build_context(profile, now)
     sent = _sent_steps(profile)
     for step in STEPS:
-        if step.name in sent:
+        if step.name in sent or is_retired(step.name):
             continue
         if step.due(ctx):
             return step
