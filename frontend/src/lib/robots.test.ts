@@ -69,8 +69,7 @@ describe('blockedGroupLines', () => {
 			'Baiduspider',
 			'Yeti',
 			'SeznamBot',
-			'PetalBot',
-			'Bytespider'
+			'PetalBot'
 		].map((a) => a.toLowerCase());
 		for (const a of BLOCKED_AGENTS) expect(welcome).not.toContain(a.toLowerCase());
 	});

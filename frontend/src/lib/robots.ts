@@ -86,9 +86,10 @@ export const userAgentLines = (): string[] => [
  * any of our languages (Google, Bing, DuckDuckGo, Yandex, Baidu, Naver, Seznam,
  * Petal…) and the AI agents above are never here.
  *
- * Bytespider (ByteDance) is NOT here: it is a training crawler, and those are
- * welcomed (founder, 2026-11-16), though it is notorious for volume. Blocking
- * it is the founder's call (docs/bot-traffic.md).
+ * Bytespider (ByteDance's training crawler) is the one exception to welcoming
+ * training crawlers (2026-11-16): the founder decided on 2026-12-07 that it
+ * should not be allowed. It often ignores robots.txt, so the Cloudflare WAF
+ * rule in docs/bot-traffic.md names it too.
  *
  * Their own group, so they read only `Disallow: /` — a bot named in a group
  * ignores the `*` group (RFC 9309 §2.2.1). Polite bots obey; the rest are the
@@ -107,7 +108,8 @@ export const BLOCKED_AGENTS = [
 	'SeekportBot',
 	'MegaIndex.ru',
 	'ZoominfoBot',
-	'ImagesiftBot'
+	'ImagesiftBot',
+	'Bytespider'
 ] as const;
 
 /** The blocked crawlers' group, to sit after a blank line ending the `*` group. */
