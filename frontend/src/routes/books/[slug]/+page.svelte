@@ -70,6 +70,7 @@
 	import { sermonsOnHref } from '$lib/sermonsOn';
 	import Portrait from '$lib/components/Portrait.svelte';
 	import BookCover from '$lib/components/BookCover.svelte';
+	import CoverViewer from '$lib/components/CoverViewer.svelte';
 	import PaintingSheet from '$lib/components/PaintingSheet.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import { listen } from '$lib/listen.svelte';
@@ -385,7 +386,8 @@
 			? { src: book.cover_url, credit: book.artwork_credit }
 			: null
 	);
-	let paintingOpen = $state(false);
+	/** The cover viewer, or the painting under it, while one is open. */
+	let coverView = $state<'cover' | 'painting' | null>(null);
 	// Watson's *All Things for Good* carries "A Divine Cordial" as its SUBTITLE
 	// and as an alternate title, so the page printed it twice, two lines apart.
 	// Dropped from the visible line, NOT from `alternateName`: a subtitle does
@@ -757,21 +759,30 @@
 				<!-- data-cover-landing: where a tapped shelf cover flies to ($lib/coverFlight). -->
 				<div class="hero-cover" data-cover-landing>
 					<BookCover {book} priority />
-					{#if painting}
-						<!-- Tap the cover to see the painting under it (cover ideas #34). -->
-						<button
-							type="button"
-							class="painting-open"
-							aria-label={t('book.seePainting')}
-							onclick={() => (paintingOpen = true)}
-						></button>
-					{/if}
+					<!-- Tap the cover to see it whole, large enough to read its small
+					     type: the byline, the subtitle. A painted cover offers its
+					     painting from there (cover ideas #34), which this tap used to
+					     open directly. Named by the cover it opens; aria-haspopup says
+					     it opens a dialog. -->
+					<button
+						type="button"
+						class="cover-open"
+						aria-label="{t('a11y.coverOf')} {book.title}"
+						aria-haspopup="dialog"
+						onclick={() => (coverView = 'cover')}
+					></button>
 				</div>
-				{#if paintingOpen && painting}
+				{#if coverView === 'cover'}
+					<CoverViewer
+						{book}
+						onClose={() => (coverView = null)}
+						onSeePainting={painting ? () => (coverView = 'painting') : undefined}
+					/>
+				{:else if coverView === 'painting' && painting}
 					<PaintingSheet
 						src={painting.src}
 						credit={painting.credit}
-						onClose={() => (paintingOpen = false)}
+						onClose={() => (coverView = null)}
 					/>
 				{/if}
 			</div>
@@ -1726,7 +1737,7 @@
 	   be a rectangle behind it — so it reads for a painting, a plate and a
 	   designed raster alike, with no fake spine drawn over the artwork. A slim
 	   page-edge on the fore-edge, from theme tokens, implies the book's depth. */
-	.painting-open {
+	.cover-open {
 		position: absolute;
 		inset: 0;
 		z-index: 1;
@@ -1734,7 +1745,7 @@
 		background: transparent;
 		cursor: zoom-in;
 	}
-	.painting-open:focus-visible {
+	.cover-open:focus-visible {
 		outline: 2px solid var(--accent);
 		outline-offset: 3px;
 	}
