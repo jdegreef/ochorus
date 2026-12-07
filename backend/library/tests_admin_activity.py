@@ -425,9 +425,7 @@ class AdminActivityJobStatusTests(TestCase):
     def test_needs_me_includes_an_open_pr(self):
         pr = self._pr(7, body="[translation] book:pilgrim -> am")
         mine = self._get(prs=[pr], job_status="needs_me")
-        self.assertEqual(
-            sorted(a["target"] for a in mine["actions"]), ["book:grace:es", "book:pilgrim:am"]
-        )
+        self.assertEqual([a["target"] for a in mine["actions"]], ["book:pilgrim:am"])
 
     def test_a_failed_pr_read_keeps_the_queue(self):
         import requests

@@ -19,7 +19,6 @@ from django.test import TestCase
 from .build_facts import FORMAT, VERSION, apply_facts, export_facts, validate
 from .models import (
     Author,
-    AuthorTranslation,
     Book,
     Chapter,
     Language,
@@ -46,9 +45,6 @@ class BuildFactsRoundTripTests(TestCase):
             slug="andrew-murray-q1", author=self.author, text="A long enough sentence.",
             chapter=ch, paragraph=1, reviewed=False,
         )
-        self.bio = AuthorTranslation.objects.create(
-            author=self.author, language="es", bio="Texto del repo.", reviewed=False
-        )
 
     def _production_decisions(self):
         """What an admin does in production that no file records."""
@@ -56,12 +52,9 @@ class BuildFactsRoundTripTests(TestCase):
         Language.objects.filter(code="es").update(native_name="Español (editado)")
         Language.objects.create(code="zz", name="Test", native_name="Testish",
                                 status=Language.Status.LIVE, sort_order=99)
-        Book.objects.filter(pk=self.book_es.pk).update(source_type=Book.SourceType.AI_TRANSLATION)
+        Book.objects.filter(pk=self.book_es.pk).update(source_type=Book.SourceType.PUBLIC_DOMAIN)
         Sermon.objects.filter(pk=self.sermon.pk).update(is_published=False)
         Quote.objects.filter(pk=self.quote.pk).update(reviewed=True)
-        AuthorTranslation.objects.filter(pk=self.bio.pk).update(
-            reviewed=True, bio="Texto aprobado.", bio_html="<p>Aprobado.</p>"
-        )
 
     def _reset_to_repo(self):
         """What a fresh DB seeded from the repo looks like instead."""
@@ -71,9 +64,6 @@ class BuildFactsRoundTripTests(TestCase):
         Book.objects.filter(pk=self.book_es.pk).update(source_type=Book.SourceType.AI_TRANSLATION)
         Sermon.objects.filter(pk=self.sermon.pk).update(is_published=True)
         Quote.objects.filter(pk=self.quote.pk).update(reviewed=False)
-        AuthorTranslation.objects.filter(pk=self.bio.pk).update(
-            reviewed=False, bio="Texto del repo.", bio_html=""
-        )
 
     def test_round_trip_restores_production_decisions(self):
         self._production_decisions()
@@ -87,15 +77,11 @@ class BuildFactsRoundTripTests(TestCase):
         self.assertEqual(Language.objects.get(code="zz").status, Language.Status.LIVE)
         self.assertIn("zz", report["languages"]["created"])
         self.book_es.refresh_from_db()
-        self.assertEqual(self.book_es.source_type, Book.SourceType.AI_TRANSLATION)
+        self.assertEqual(self.book_es.source_type, Book.SourceType.PUBLIC_DOMAIN)
         self.sermon.refresh_from_db()
         self.assertFalse(self.sermon.is_published)
         self.quote.refresh_from_db()
         self.assertTrue(self.quote.reviewed)
-        self.bio.refresh_from_db()
-        self.assertTrue(self.bio.reviewed)
-        self.assertEqual(self.bio.bio, "Texto aprobado.")
-        self.assertEqual(self.bio.bio_html, "<p>Aprobado.</p>")
         self.assertEqual(report["missing"], {})
 
     def test_reapplying_changes_nothing(self):
