@@ -10,6 +10,10 @@ the one-click ``List-Unsubscribe`` headers to every message.
 from __future__ import annotations
 
 import logging
+from collections.abc import Iterator
+from contextlib import contextmanager
+from contextvars import ContextVar
+from dataclasses import dataclass, field
 
 from django.conf import settings
 from django.utils import timezone
@@ -20,6 +24,62 @@ from .rendering import RenderedEmail
 from .resend_client import ResendError, send_email
 
 logger = logging.getLogger(__name__)
+
+
+@dataclass
+class SendTally:
+    """What :func:`deliver` attempted inside one :func:`tally_sends` block.
+
+    Only real attempts count: a send skipped (sending off, allowlist) or already
+    sent is not one. ``errors`` keeps the first few provider errors, so a
+    report names the cause without carrying every address.
+    """
+
+    attempted: int = 0
+    failed: int = 0
+    errors: list[str] = field(default_factory=list)
+
+    # A failure on its own stays a warning (one bad address is routine). An
+    # outage shows as several failures in one run, or as every attempt failing.
+    MANY = 5
+
+    @property
+    def many_failed(self) -> bool:
+        return self.failed >= self.MANY or (
+            self.failed >= 2 and self.failed == self.attempted
+        )
+
+
+_tally: ContextVar[SendTally | None] = ContextVar("send_tally", default=None)
+
+
+@contextmanager
+def tally_sends() -> Iterator[SendTally]:
+    """Count :func:`deliver`'s attempts and failures inside the block.
+
+    ``deliver()`` logs a failed send as a WARNING, which Sentry does not report
+    by default, so a run in which Resend rejects everything would otherwise go
+    unnoticed. The email cron wraps its run in this and logs one ERROR when
+    :attr:`SendTally.many_failed`. Outside such a block (an API request, the
+    shell) nothing is counted.
+    """
+    tally = SendTally()
+    token = _tally.set(tally)
+    try:
+        yield tally
+    finally:
+        _tally.reset(token)
+
+
+def _count(error: str | None) -> None:
+    tally = _tally.get()
+    if tally is None:
+        return
+    tally.attempted += 1
+    if error is not None:
+        tally.failed += 1
+        if len(tally.errors) < 3:
+            tally.errors.append(error)
 
 
 def emails_enabled() -> bool:
@@ -131,11 +191,13 @@ def deliver(
         )
     except ResendError as exc:
         logger.warning("send failed for %s: %s", idempotency_key, exc)
+        _count(str(exc)[:300])
         message.status = SendStatus.FAILED
         message.error = str(exc)[:300]
         message.save(update_fields=["status", "error"])
         return message
 
+    _count(None)
     message.provider_message_id = provider_id
     message.status = SendStatus.SENT
     message.sent_at = timezone.now()

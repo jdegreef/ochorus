@@ -1,6 +1,6 @@
-"""Run the whole email cron in one process: lifecycle sweep, series nudges,
-milestone cards, the auto-built campaigns, then due broadcasts — and, once a day, the nightly content
-audit (``audit_scan``).
+"""Run the whole email cron in one process: plan reminders, then announcements
+(scheduled broadcasts), then the lifecycle emails — and, once a day, the nightly
+content audit (``audit_scan``). :data:`STEPS` is the order.
 
 A single command exists so the cron's ``dockerCommand`` needs **no shell** —
 Render runs a cron command argv-style (it does not wrap it in a shell), and it
@@ -24,8 +24,9 @@ import math
 import sentry_sdk
 from django.conf import settings
 from django.core.management import call_command
-from django.core.management.base import BaseCommand
+from django.core.management.base import BaseCommand, CommandError
 
+from emails.sending import tally_sends
 from library.heartbeat import beat
 
 logger = logging.getLogger(__name__)
@@ -55,52 +56,71 @@ MONITOR_CONFIG = {
 }
 
 
+# Each step is one management command, run in this order. Order is priority:
+# a step's sends are not delayed by anything after it.
+STEPS = [
+    # First, so nothing delays them: a reminder is due at the reader's chosen
+    # time. They don't take the lifecycle emails' shared 20h slot
+    # (lifecycle.UNGATED_STEPS), so going first costs the others nothing.
+    "send_plan_reminders",
+    # Announcements. The digest and "new in your language" are built as
+    # broadcasts, so building comes first: one built without approval is then
+    # sent on this same pass. Broadcasts take no lifecycle slot either.
+    "build_auto_emails",
+    "send_due_broadcasts",
+    # The lifecycle emails. These share the 20h min-gap, so whichever runs first
+    # claims a reader's slot for the day: onboarding, then the "keep reading"
+    # series nudge, then the milestone celebration, then admin-built
+    # automations, which wait until the built-in emails have had their turn.
+    "send_lifecycle_emails",
+    "send_series_nudges",
+    "send_milestone_cards",
+    "run_automations",
+]
+
+
 class Command(BaseCommand):
     help = (
-        "Run the lifecycle sweep, event sweeps (series, milestones), then broadcasts, "
-        "then the nightly content audit if due."
+        "Run plan reminders, announcements, then the lifecycle emails, each on its "
+        "own; then the nightly content audit if due."
     )
 
     def handle(self, *args, **options):
-        # A step that raises propagates out of this block, so the check-in is
-        # "error" and the uncaught exception itself is reported as an issue.
-        # A step that catches its own error (audit_scan below) leaves the run
-        # "ok": if steps are isolated later, re-raise once after the last one.
+        # Ends "error" when a step failed (run_steps raises CommandError after
+        # the last one), so Sentry's cron monitor sees it; each failure's own
+        # traceback was already reported when the step logged it.
         with sentry_sdk.monitor(
             monitor_slug=MONITOR_SLUG, monitor_config=MONITOR_CONFIG
         ):
             self.run_steps()
 
     def run_steps(self):
-        # Order is priority: every lifecycle-kind sweep shares the 20h min-gap, so
-        # whichever runs first claims a reader's slot for the day. Onboarding, then
-        # the "keep reading" series nudge, then the milestone celebration.
-        with beat("send_lifecycle_emails"):
-            call_command("send_lifecycle_emails")
-        # Plan reminders keep their own time and don't take the shared slot
-        # (lifecycle.UNGATED_STEPS), so their place in the order doesn't matter.
-        with beat("send_plan_reminders"):
-            call_command("send_plan_reminders")
-        with beat("send_series_nudges"):
-            call_command("send_series_nudges")
-        with beat("send_milestone_cards"):
-            call_command("send_milestone_cards")
-        # Admin-built automations share the 20h gap too, so they come after the
-        # built-in emails have had their turn.
-        with beat("run_automations"):
-            call_command("run_automations")
-        # The digest and "new in your language" are built as broadcasts, so they
-        # go first: one built without approval is then sent on this same pass.
-        with beat("build_auto_emails"):
-            call_command("build_auto_emails")
-        with beat("send_due_broadcasts"):
-            call_command("send_due_broadcasts")
+        failed = []
+        with tally_sends() as tally:
+            for name in STEPS:
+                # One step's crash must not cost readers the others' emails.
+                try:
+                    with beat(name):
+                        call_command(name)
+                except Exception:
+                    logger.exception("%s failed", name)
+                    failed.append(name)
+        if tally.many_failed:
+            logger.error(
+                "%d of %d email sends failed this run (first errors: %s)",
+                tally.failed,
+                tally.attempted,
+                "; ".join(tally.errors),
+            )
         # The nightly content audit rides this cron rather than a second paid
         # Render cron service: `--if-due` makes it a no-op on all but one tick a
-        # day. Isolated so an audit failure can never fail the email sweep (and
-        # the next tick simply retries — "due" holds until a scan is recorded).
+        # day. Its failure is logged (and so reported) but doesn't mark the email
+        # run failed, and the next tick simply retries ("due" holds until a scan
+        # is recorded).
         try:
             with beat("audit_scan"):
                 call_command("audit_scan", "--if-due")
         except Exception:
             logger.exception("audit_scan failed")
+        if failed:
+            raise CommandError(f"email steps failed: {', '.join(failed)}")
