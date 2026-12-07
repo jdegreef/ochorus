@@ -81,6 +81,10 @@ MIDDLEWARE = [
     "config.compression.ApiGZipMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "corsheaders.middleware.CorsMiddleware",  # must come before CommonMiddleware
+    # Counts /api/ callers by client family and caps each address's rate
+    # (common/traffic.py). After CORS so a 429 is readable; before the guard so
+    # the census counts what the guard refuses too.
+    "common.traffic.TrafficMiddleware",
     # After CORS, so a refusal still carries the headers a browser needs to read
     # it. Keeps /api/ for Ochorus's own clients (common/api_guard.py).
     "common.api_guard.ApiGuardMiddleware",
@@ -466,6 +470,17 @@ API_SERVICE_KEYS = [
     k.strip() for k in os.getenv("API_SERVICE_KEYS", "").split(",") if k.strip()
 ]
 
+# Per-address cap on /api/ (common/traffic.py): requests per minute, 0 = off.
+# Follows API_GUARD_MODE (report logs, enforce answers 429). Sized well above a
+# church or school Wi-Fi with a room of readers behind one address; a mobile
+# carrier's NAT can put far more behind one, so check the "rate cap would
+# refuse" lines during the report phase before enforcing (docs/bot-traffic.md).
+API_RATE_LIMIT = int(os.getenv("API_RATE_LIMIT", "600") or 0)
+if API_RATE_LIMIT < 0:
+    raise ImproperlyConfigured(
+        f"API_RATE_LIMIT must be 0 (off) or a positive number, not {API_RATE_LIMIT}"
+    )
+
 
 # --- Internationalization -----------------------------------------------------
 
@@ -700,5 +715,8 @@ LOGGING = {
         # 4xx/5xx are recorded; per-query DEBUG chatter stays off unless asked.
         "django.request": {"level": "WARNING"},
         "django.db.backends": {"level": os.getenv("DB_LOG_LEVEL", "WARNING")},
+        # The API's traffic census (common/traffic.py): one INFO line per few
+        # hundred requests, the only record of who calls the API.
+        "ochorus.traffic": {"level": "WARNING" if _TESTING else "INFO"},
     },
 }
