@@ -52,7 +52,8 @@ export const COVER_LAYOUT_IDS = [
 	'teenposter', // Straight Talk: poster type on the book's own colour
 	'notebook', // Real Questions: a ruled notebook page with tape
 	'chain', // The Golden Chain: a gold chain down a leather-dark ground
-	'woodcut' // A Cloud of Praying Witnesses: a woodcut sunburst
+	'woodcut', // A Cloud of Praying Witnesses: a woodcut sunburst
+	'papercut' // Learning to Pray With: a two-tone paper cut (2026-12-06)
 ] as const;
 
 export type CoverLayoutId = (typeof COVER_LAYOUT_IDS)[number];
@@ -379,7 +380,16 @@ export const BOOK_LAYOUT: Record<string, CoverLayout | null> = {
 	'open-your-mouth-wide': { layout: 'woodcut', hue: 'rust' },
 	'revival-fires': { layout: 'woodcut', hue: 'slate' },
 	'every-tribe-and-tongue': { layout: 'woodcut', hue: 'oxblood' },
-	'golden-bowls': { layout: 'woodcut', hue: 'mauve' }
+	'golden-bowls': { layout: 'woodcut', hue: 'mauve' },
+	// Learning to Pray With (2026-12-06): each volume's colour is in its ground;
+	// its slot picks the matching ink in cover-type.css.
+	'learning-to-pray-with-george-muller': { layout: 'papercut', hue: 'navy' },
+	'learning-to-pray-with-hudson-taylor': { layout: 'papercut', hue: 'rust' },
+	'learning-to-pray-with-andrew-murray': { layout: 'papercut', hue: 'sage' },
+	'learning-to-pray-with-susanna-wesley': { layout: 'papercut', hue: 'mauve' },
+	'learning-to-pray-with-e-m-bounds': { layout: 'papercut', hue: 'teal' },
+	'learning-to-pray-with-praying-hyde': { layout: 'papercut', hue: 'ochre' },
+	'learning-to-pray-with-mary-slessor': { layout: 'papercut', hue: 'slate' }
 };
 
 /**
