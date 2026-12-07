@@ -354,7 +354,7 @@ class WebLagTest(unittest.TestCase):
                 ps.assert_not_called()
 
     def test_env_limit(self):
-        for raw, want in (("", 6.0), ("2.5", 2.5), ("junk", 6.0), ("0", 6.0)):
+        for raw, want in (("", 11.0), ("2.5", 2.5), ("junk", 11.0), ("0", 11.0)):
             with (
                 self.subTest(raw=raw),
                 mock.patch.dict(os.environ, {"MAX_WEB_LAG_HOURS": raw}),
