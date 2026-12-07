@@ -42,8 +42,10 @@ The census added in this change (below) fills the gap from now on.
    biggest load cut, and it also stops bots inflating the prompt funnel.
 2. **robots.txt turns away crawlers that send no readers** (`BLOCKED_AGENTS` in
    `frontend/src/lib/robots.ts`): SEO-tool bots (Ahrefs, Semrush, Majestic,
-   DotBot, BLEXBot, DataForSeo…) and a few dataset scrapers. Every search
-   engine and every AI agent the founder welcomed (2026-11-16) stays in.
+   DotBot, BLEXBot, DataForSeo…), a few dataset scrapers, and Bytespider
+   (ByteDance's training crawler: blocked by founder decision, 2026-12-07).
+   Every search engine and every other AI agent the founder welcomed
+   (2026-11-16) stays in.
 3. **A traffic census in the API logs** (`backend/common/traffic.py`). Every 200
    requests or 10 minutes the API logs one line counting callers by family
    (browser, googlebot, openai, seo-tool, script:python…) and the five busiest
@@ -61,11 +63,6 @@ The census added in this change (below) fills the gap from now on.
 5. **Read the census after a day.** Search the API logs for `traffic census`
    and `rate cap would refuse`, and paste a few lines into a thread. That tells
    us whether anything beyond the above is worth blocking.
-   - **Your call: Bytespider** (ByteDance's training crawler). It is allowed
-     today under the 2026-11-16 decision to welcome training crawlers, but it
-     is known for heavy volume. If the census or Cloudflare shows it high, add
-     it to `BLOCKED_AGENTS` in `frontend/src/lib/robots.ts` (and the WAF rule
-     below, since it often ignores robots.txt).
 6. **Switch the API guard to enforce** (docs/api-access.md): set the key on both
    services, deploy, check the logs, set `API_GUARD_MODE=enforce`. That turns
    away scripts calling the API directly AND switches the cap on.
@@ -76,9 +73,9 @@ The census added in this change (below) fills the gap from now on.
    cut), and a WAF rule for the bots that ignore robots.txt. When it's on:
    - Security → Bots: turn on **Bot Fight Mode**, but leave **"Block AI
      bots"** OFF (the founder welcomed them), and don't challenge verified bots.
-   - Security → WAF → custom rule: `http.user_agent contains "AhrefsBot" or
-     http.user_agent contains "SemrushBot" or http.user_agent contains
-     "MJ12bot"` → Block. Add any name the census or
+   - Security → WAF → custom rule: `http.user_agent contains "Bytespider" or
+     http.user_agent contains "AhrefsBot" or http.user_agent contains
+     "SemrushBot" or http.user_agent contains "MJ12bot"` → Block. Add any name the census or
      Cloudflare's analytics shows hammering the site.
 8. **Put api.ochorus.com behind the same zone** (docs/egress-cloudflare.md):
    the cache rule makes the bot reads that remain edge hits, and the rate-limit
