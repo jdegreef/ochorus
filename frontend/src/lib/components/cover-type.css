@@ -1903,33 +1903,34 @@
 				.cover-layout-teenposter,
 				.cover-layout-notebook,
 				.cover-layout-chain,
-				.cover-layout-woodcut
+				.cover-layout-woodcut,
+				.cover-layout-papercut
 			)
 	) {
 	scale: none;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut)
 	.cover-type
 	.middle {
 	display: contents;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut)
 	.cover-type
 	:is(.byline, .volume, .title, .subtitle, .brandmark) {
 	margin: 0;
 	opacity: 1;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut)
 	.cover-type
 	.rule {
 	display: none;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut)
 	.cover-type
 	.subtitle {
 	display: block;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut)
 	.cover-type
 	.brandmark {
 	position: absolute;
@@ -2665,6 +2666,89 @@
 	color: #efe5cf;
 }
 
+/* ── papercut: Learning to Pray With (2026-12-06, mockup Q15). A cream page
+   with paper hills cut in the book's colour, a paper sun and the place the
+   person prayed in front; the series as a small italic kicker at the top
+   left, the person's name large in the book's colour under it, the subtitle
+   under that, the numeral in the sun and the mark on the dark ground. */
+.cover-plate.over-art.cover-layout-papercut .cover-type {
+	color: var(--v);
+	text-align: start;
+	--mark-h: 5cqw;
+}
+.cover-plate.over-art.cover-layout-papercut.cover-hue-navy { --v: #2c4a72; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-rust { --v: #a33a2c; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-sage { --v: #3f5e42; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-mauve { --v: #6b4675; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-teal { --v: #2d6470; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-ochre { --v: #95521c; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-slate { --v: #535c25; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-oxblood { --v: #7a2434; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-indigo { --v: #33407a; }
+.cover-plate.over-art.cover-layout-papercut .cover-type .byline {
+	position: absolute;
+	top: 10.4cqw;
+	left: 7.4cqw;
+	right: 7cqw;
+	font-family: var(--cover-face-originals);
+	font-style: italic;
+	font-weight: 400;
+	font-size: 5cqw;
+	line-height: 1.1;
+	letter-spacing: 0;
+	text-transform: none;
+}
+.cover-plate.over-art.cover-layout-papercut .cover-type .title {
+	position: absolute;
+	top: 18.6cqw;
+	left: 7cqw;
+	right: 7cqw;
+	font-family: var(--cover-face-originals);
+	font-weight: 800;
+	font-size: 15.4cqw;
+	line-height: 1;
+	letter-spacing: -0.01em;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-papercut .cover-type.long-title .title {
+	font-size: 12cqw;
+}
+.cover-plate.over-art.cover-layout-papercut .cover-type .subtitle {
+	position: absolute;
+	top: 50.8cqw;
+	left: 7.4cqw;
+	right: 12cqw;
+	font-family: var(--cover-face-originals);
+	font-style: italic;
+	font-size: 3.6cqw;
+	line-height: 1.2;
+	color: #4a4238;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	line-clamp: 2;
+	overflow: hidden;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-papercut .cover-type .volume {
+	position: absolute;
+	top: 59.3cqw;
+	left: 15.3cqw;
+	width: 20cqw;
+	height: 20cqw;
+	border: 0;
+	border-radius: 50%;
+	background: none;
+	color: var(--v);
+	font-family: var(--cover-face-originals);
+	font-weight: 800;
+	font-size: 8cqw;
+}
+.cover-plate.over-art.cover-layout-papercut .cover-type .brandmark {
+	bottom: 2.2cqw;
+	color: #f4eee2;
+}
+
 /* Anton is Latin only, and its scripts' sans faces read thin at its size,
    so they take their bold (Noto Sans Arabic, Devanagari, JP and KR, and PT
    Sans for Cyrillic, all ship a 700). Ethiopic's sans has only a 400, so it
@@ -2687,7 +2771,7 @@
 /* ── at shelf size: the title and numeral, larger; no subtitle, no mark. */
 @container (max-width: 220px) {
 	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-linocut, .cover-layout-poster) .cover-type .subtitle,
-	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut)
+	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut)
 		.cover-type
 		.brandmark {
 		display: none;
@@ -2708,6 +2792,20 @@
 	}
 	.cover-plate.over-art.cover-layout-storybook .cover-type.long-title .title {
 		font-size: 10cqw;
+	}
+	.cover-plate.over-art.cover-layout-papercut .cover-type .subtitle {
+		display: none;
+	}
+	.cover-plate.over-art.cover-layout-papercut .cover-type .byline {
+		top: 8cqw;
+		font-size: 6.6cqw;
+	}
+	.cover-plate.over-art.cover-layout-papercut .cover-type .title {
+		top: 18cqw;
+		font-size: 17cqw;
+	}
+	.cover-plate.over-art.cover-layout-papercut .cover-type.long-title .title {
+		font-size: 13.4cqw;
 	}
 	.cover-plate.over-art.cover-layout-riso .cover-type .byline {
 		font-size: 6cqw;
@@ -2761,7 +2859,7 @@
 	.cover-plate.over-art.cover-layout-poster .cover-type.long-title .title {
 		font-size: 13cqw;
 	}
-	.cover-plate.over-art:is(.cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut) .cover-type .subtitle {
+	.cover-plate.over-art:is(.cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut) .cover-type .subtitle {
 		display: none;
 	}
 	.cover-plate.over-art.cover-layout-teenposter .cover-type .byline {

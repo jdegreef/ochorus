@@ -205,14 +205,16 @@
 									     audit's drop-off list) lands on: the row with the fix buttons. -->
 									<li
 										id={adminChapterId(l.code, c.order)}
-										class="flex scroll-mt-[calc(var(--appnav-h,0px)+4rem)] items-baseline justify-between gap-3 px-3 py-2"
+										class="flex scroll-mt-[calc(var(--appnav-h,0px)+4rem)] flex-wrap items-baseline justify-between gap-x-3 gap-y-1 px-3 py-2 sm:flex-nowrap"
 										class:bg-accent-soft={targetId === adminChapterId(l.code, c.order)}
 									>
 										<!-- This edition's chapter, not the English one. -->
-										<a href={siteHref(l.code, bookChapterPath(b.slug, c.order, false)) ?? bookChapterPath(b.slug, c.order, false)} class="min-w-0 truncate text-body text-text hover:text-accent">
+										<a href={siteHref(l.code, bookChapterPath(b.slug, c.order, false)) ?? bookChapterPath(b.slug, c.order, false)} class="min-w-0 basis-full truncate text-body text-text hover:text-accent sm:basis-auto">
 											<span class="text-muted tabular-nums">{c.order}.</span> {c.title || '(untitled)'}
 										</a>
-										<span class="flex shrink-0 items-center gap-2">
+										<!-- On a phone the controls drop under the title rather than
+										     squeezing it to a word or two. -->
+										<span class="ms-auto flex shrink-0 flex-wrap items-center justify-end gap-2">
 											{#each c.flags as f (f)}
 												<span class="rounded-full border border-warning/40 px-2 py-0.5 text-micro text-warning">{chapterFlagLabel(f)}</span>
 											{/each}

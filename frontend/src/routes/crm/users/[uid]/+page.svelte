@@ -241,7 +241,7 @@
 			</section>
 
 			<!-- Finished + Favorites -->
-			<div class="mb-8 grid gap-6 md:grid-cols-2">
+			<div class="mb-8 grid grid-cols-1 gap-6 md:grid-cols-2">
 				<section class="rounded-card border border-border bg-surface p-5">
 					<h2 class="text-h3 mb-3">Finished <span class="text-muted">· {fmt(d.reading.finished.length)}</span></h2>
 					{#if d.reading.finished.length}

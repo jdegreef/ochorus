@@ -276,7 +276,7 @@
 	<section id="reviewing" class="mb-8 scroll-mt-24">
 		<h2 class="mb-2 text-h3">Reviewing — a reviewer proposes, an approver confirms</h2>
 		<p class="text-body text-muted">If you hold <em>review</em> at the <em>act</em> level, your approval is provisional: it is saved, but nothing changes until someone with <em>approve</em> confirms it.</p>
-		<ol class="mt-4 grid gap-2 sm:grid-cols-4">
+		<ol class="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-4">
 			{#each REVIEW_STEPS as step, i (step.who)}
 				<li
 					class="rounded-card border px-3 py-2.5 {i === 2
@@ -352,7 +352,7 @@
 	<!-- Glossary: the admin's own words, defined once -->
 	<section id="glossary" class="scroll-mt-24">
 		<h2 class="mb-3 text-h3">Glossary</h2>
-		<dl class="grid gap-x-4 gap-y-2 text-small sm:grid-cols-[8rem_minmax(0,1fr)]">
+		<dl class="grid grid-cols-1 gap-x-4 gap-y-2 text-small sm:grid-cols-[8rem_minmax(0,1fr)]">
 			{#each GLOSSARY as [term, meaning] (term)}
 				<dt class="font-semibold text-text">{term}</dt>
 				<dd class="mb-1 text-muted sm:mb-0">{meaning}</dd>

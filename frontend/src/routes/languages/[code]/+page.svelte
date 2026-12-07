@@ -868,7 +868,7 @@
 							{#each wanted.works as w (`${w.type}:${w.slug}`)}
 								<li class="flex items-center justify-between gap-3 py-2.5">
 									<div class="min-w-0">
-										<p class="truncate text-body">
+										<p class="break-words text-body">
 											<a href={workPath(w.type, w.slug)} class="font-semibold text-text hover:text-accent">{w.title}</a>{#if w.author}<span class="text-small text-muted"
 													>{` · ${w.author}`}</span
 												>{/if}
@@ -972,7 +972,7 @@
 										</summary>
 										<!-- Outside the summary, so pressing it doesn't fold the list. -->
 										<div class="flex justify-end">{@render bulkQueueControl(k.job_type, queueable(k.groups))}</div>
-										<div class="mb-3 mt-1 grid gap-x-8 gap-y-3 md:grid-cols-2">
+										<div class="mb-3 mt-1 grid grid-cols-1 gap-x-8 gap-y-3 md:grid-cols-2">
 											{#each groups as g (g.label)}
 												<div class="min-w-0">
 													{#if g.label}<p class="section-label mb-1">{g.label}</p>{/if}
@@ -980,7 +980,7 @@
 														{#each g.items as i (i.slug)}
 															<li class="flex items-center justify-between gap-3 text-body">
 																<span class="min-w-0">
-																	<a href={targetHref(k, i.slug)} class="block truncate text-accent hover:underline">{i.title}</a>
+																	<a href={targetHref(k, i.slug)} class="block break-words text-accent hover:underline">{i.title}</a>
 																	{#if i.author && k.key !== 'sermons'}<span class="text-small text-muted">{i.author}</span>{/if}
 																	{#if i.waiting_on?.length}
 																		<span class="block text-small text-muted" title={i.waiting_on.join(', ')}
@@ -1040,7 +1040,7 @@
 				{/if}
 			{/snippet}
 
-			<div class="grid gap-6 md:grid-cols-2">
+			<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
 				<!-- Books -->
 				<section
 					id="sec-books"
@@ -1072,7 +1072,7 @@
 							<ul class="space-y-1.5">
 								{#each capTodo('books', shown.todoBooks) as b (b.slug)}
 									<li class="flex items-center justify-between gap-3 text-body">
-										<span class="min-w-0 truncate">
+										<span class="min-w-0 break-words">
 											<a href="/books/{b.slug}" class="text-accent hover:underline">{b.title}</a>
 											<span class="text-small text-muted">· {b.author}</span>
 										</span>
@@ -1115,7 +1115,7 @@
 							<ul class="space-y-1.5">
 								{#each capTodo('bios', shown.todoBios) as a (a.slug)}
 									<li class="flex items-center justify-between gap-3 text-body">
-										<span class="min-w-0 truncate">
+										<span class="min-w-0 break-words">
 											<a href="/authors/{a.slug}" class="text-accent hover:underline">{a.name}</a>
 											{#if worksLabel(a)}
 												<span class="text-small text-muted">· {worksLabel(a)}</span>
@@ -1160,7 +1160,7 @@
 							<ul class="space-y-1.5">
 								{#each capTodo('sermons', shown.todoSermons) as s (s.slug)}
 									<li class="flex items-center justify-between gap-3 text-body">
-										<span class="min-w-0 truncate">
+										<span class="min-w-0 break-words">
 											<a href="/sermons/{s.slug}" class="text-accent hover:underline">{s.title}</a>
 											<span class="text-small text-muted">· {s.author}</span>
 										</span>
@@ -1203,7 +1203,7 @@
 							<ul class="space-y-1.5">
 								{#each capTodo('plans', shown.todoPlans) as p (p.slug)}
 									<li class="flex items-center justify-between gap-3 text-body">
-										<span class="min-w-0 truncate">
+										<span class="min-w-0 break-words">
 											<a href="/plans/{p.slug}" class="text-accent hover:underline">{p.title}</a>
 										</span>
 										{@render queueControl('plan', p.slug)}
@@ -1252,7 +1252,7 @@
 							<ul class="space-y-1.5">
 								{#each capTodo('topics', shown.todoTopics) as t (t.slug)}
 									<li class="flex items-center justify-between gap-3 text-body">
-										<span class="min-w-0 truncate">
+										<span class="min-w-0 break-words">
 											<a href="/topics/{t.slug}" class="text-accent hover:underline">{t.title}</a>
 										</span>
 										{@render queueControl('topic', t.slug)}
@@ -1297,7 +1297,7 @@
 							<ul class="space-y-1.5">
 								{#each capTodo('articles', shown.todoArticles) as a (a.slug)}
 									<li class="flex items-center justify-between gap-3 text-body">
-										<span class="min-w-0 truncate">
+										<span class="min-w-0 break-words">
 											<a href="/articles/{a.slug}" class="text-accent hover:underline">{a.title}</a>
 										</span>
 										{@render queueControl('article', a.slug)}

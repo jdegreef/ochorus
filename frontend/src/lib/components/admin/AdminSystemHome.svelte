@@ -45,7 +45,7 @@
 	{:else}
 		{#each groups as g (g.name)}
 			<h2 class="mt-8 text-micro font-semibold uppercase tracking-wide text-muted">{g.name}</h2>
-			<ul class="mt-2 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+			<ul class="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
 				{#each g.sections as s (s.href)}
 					<li>
 						<a

@@ -1085,7 +1085,7 @@
 
 			<!-- Legend as a lens: each state is a chip with its count over the works on
 			     screen; picking one fades every other cell (rows stay put). -->
-			<div class="mb-3 flex flex-wrap items-center gap-1.5 text-small">
+			<div class="relative mb-3 flex flex-wrap items-center gap-1.5 text-small">
 				{#each LENSES as o (o.k)}
 					{#if legendCounts[o.k]}
 						{@const cell =
@@ -1117,13 +1117,16 @@
 						><span class="{TILE} {CELL.asking.cls}">n</span>readers asking<span class="count">{askingGaps}</span></span
 					>
 				{/if}
+				<!-- Relative only from sm up: on a phone the "?" can sit anywhere in the
+				     wrapped legend, so the panel spans the legend row instead of hanging
+				     off the "?" past the screen's edge. -->
 				<details
-					class="relative"
+					class="sm:relative"
 					bind:open={helpOpen}
 					use:dismissable={{ open: helpOpen, onDismiss: () => (helpOpen = false) }}
 				>
 					<summary class="cursor-pointer list-none rounded-full border border-border px-2 py-0.5 text-muted hover:text-text" aria-label="How to use the matrix">?</summary>
-					<div class="absolute left-0 z-40 mt-1 grid w-80 gap-1.5 rounded-card border border-border bg-surface p-3 text-small text-muted shadow-lg">
+					<div class="absolute inset-x-0 z-40 mt-1 grid gap-1.5 sm:inset-x-auto sm:left-0 sm:w-80 rounded-card border border-border bg-surface p-3 text-small text-muted shadow-lg">
 						<p>Click a chip to highlight those cells; click it again to clear.</p>
 						{#if tab === 'all'}<p>Click a gold <strong>AI</strong> cell on a book, sermon or biography to review that translation.</p>{:else if KIND[tab].review}<p>Click a gold <strong>AI</strong> cell to review that translation.</p>{/if}
 						{#if queueOn}
