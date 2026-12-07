@@ -209,7 +209,7 @@ services:
         - backend/**/tests*.py
         - backend/**/tests/**
         - backend/CLAUDE.md
-    # A SINGLE management command that runs both steps in-process. Render runs a
+    # A SINGLE management command that runs every step in-process. Render runs a
     # cron dockerCommand argv-style (no shell) AND keeps literal quotes, so both a
     # bare `&&` ("unrecognized arguments: &&") and an `sh -c '…'` wrapper (status
     # 127: the quoted string treated as one command name) fail. No operators, no

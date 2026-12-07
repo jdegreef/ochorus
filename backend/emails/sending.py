@@ -31,7 +31,9 @@ class SendTally:
     """What :func:`deliver` attempted inside one :func:`tally_sends` block.
 
     Only real attempts count: a send skipped (sending off, allowlist) or already
-    sent is not one. ``errors`` keeps the first few provider errors, so a
+    sent is not one, and nor is a retry of one that failed before. The steps
+    retry a failed send every run, so counting retries would raise the same
+    alarm every 15 minutes for one address that never works. ``errors`` keeps the first few provider errors, so a
     report names the cause without carrying every address.
     """
 
@@ -40,8 +42,10 @@ class SendTally:
     errors: list[str] = field(default_factory=list)
 
     # A failure on its own stays a warning (one bad address is routine). An
-    # outage shows as several failures in one run, or as every attempt failing.
+    # outage shows as every attempt failing, or as a tenth or more of them
+    # failing in a run that tried enough sends for a share to mean something.
     MANY = 5
+    SHARE = 0.1
     KEEP_ERRORS = 3
 
     def record(self, error: str | None) -> None:
@@ -53,9 +57,9 @@ class SendTally:
 
     @property
     def many_failed(self) -> bool:
-        return self.failed >= self.MANY or (
-            self.failed >= 2 and self.failed == self.attempted
-        )
+        if self.failed >= 2 and self.failed == self.attempted:
+            return True
+        return self.failed >= self.MANY and self.failed >= self.SHARE * self.attempted
 
 
 _tally: ContextVar[SendTally | None] = ContextVar("send_tally", default=None)
@@ -165,6 +169,7 @@ def deliver(
     )
     if not created and message.status == SendStatus.SENT:
         return message
+    retry = not created and message.status == SendStatus.FAILED
 
     if not emails_enabled():
         message.status = SendStatus.SKIPPED
@@ -190,13 +195,15 @@ def deliver(
     except ResendError as exc:
         logger.warning("send failed for %s: %s", idempotency_key, exc)
         error = str(exc)[:300]
-        _record(error)
+        if not retry:
+            _record(error)
         message.status = SendStatus.FAILED
         message.error = error
         message.save(update_fields=["status", "error"])
         return message
 
-    _record(None)
+    if not retry:
+        _record(None)
     message.provider_message_id = provider_id
     message.status = SendStatus.SENT
     message.sent_at = timezone.now()

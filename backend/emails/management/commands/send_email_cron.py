@@ -25,6 +25,7 @@ import sentry_sdk
 from django.conf import settings
 from django.core.management import call_command
 from django.core.management.base import BaseCommand, CommandError
+from django.db import DatabaseError, close_old_connections
 
 from emails.sending import tally_sends
 from library.heartbeat import beat
@@ -45,7 +46,7 @@ MONITOR_CONFIG = {
     # Minutes before a run still in progress counts as SLOW (a timeout). A run
     # with a large broadcast queued sends for the whole EMAIL_SEND_BUDGET_SECONDS
     # (12 minutes by default) by design, so allow that plus a couple of minutes
-    # for the sweeps before it: past this, a run is crowding the next tick.
+    # for the steps around it: past this, a run is crowding the next tick.
     "max_runtime": math.ceil(settings.EMAIL_SEND_BUDGET_SECONDS / 60) + 2,
     # Open an issue on the third bad run in a row, not the first: runs can fail
     # by design while the cron's image is ahead of the API's migrations (see
@@ -99,9 +100,13 @@ class Command(BaseCommand):
                 try:
                     with beat(name):
                         call_command(name)
-                except Exception:
+                except Exception as exc:
                     logger.exception("%s failed", name)
                     failed.append(name)
+                    # A dropped connection would fail every later step too: a
+                    # management command never closes it, so open a fresh one.
+                    if isinstance(exc, DatabaseError):
+                        close_old_connections()
         # deliver() logs each failed send as a WARNING, which Sentry ignores; an
         # outage is reported here instead, as one ERROR for the run.
         if tally.many_failed:

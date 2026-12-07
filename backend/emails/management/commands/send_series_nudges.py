@@ -1,7 +1,7 @@
 """Send due finish-the-series nudges.
 
-The Render cron runs this each pass (chained after the lifecycle sweep and
-broadcasts, in ``send_email_cron``). Safe to run repeatedly — each nudge is
+The Render cron runs this each pass (after the lifecycle sweep, in
+``send_email_cron.STEPS``). Safe to run repeatedly — each nudge is
 send-once per (reader, next volume) via its idempotency key, and the 20h min-gap
 keeps a reader from getting a nudge and a drip email in the same window.
 

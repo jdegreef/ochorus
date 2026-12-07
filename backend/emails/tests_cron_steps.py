@@ -6,6 +6,7 @@ from unittest import mock
 
 from django.core.management import call_command
 from django.core.management.base import CommandError
+from django.db import OperationalError
 from django.test import SimpleTestCase, TestCase
 from sentry_sdk.crons.consts import MonitorStatus
 
@@ -59,6 +60,23 @@ class StepIsolationTests(TestCase):
         self.assertEqual(capture.call_args.kwargs["status"], MonitorStatus.ERROR)
 
 
+class DroppedConnectionTests(SimpleTestCase):
+    def test_a_database_error_reopens_the_connection_for_the_next_step(self):
+        def fake(name, *args, **kwargs):
+            if name == "send_plan_reminders":
+                raise OperationalError("server closed the connection")
+
+        with (
+            mock.patch.object(send_email_cron, "call_command", side_effect=fake),
+            mock.patch.object(send_email_cron, "beat"),
+            mock.patch.object(send_email_cron, "close_old_connections") as close,
+            self.assertLogs(CRON_LOGGER, "ERROR"),
+            self.assertRaises(CommandError),
+        ):
+            call_command("send_email_cron")
+        close.assert_called_once_with()
+
+
 class FailedSendAlarmTests(TestCase):
     def test_many_failures_log_one_error(self):
         tally = SendTally(attempted=40, failed=6, errors=["rate limited"])
@@ -77,8 +95,10 @@ class SendTallyTests(SimpleTestCase):
         self.assertFalse(SendTally(attempted=0, failed=0).many_failed)
         # one bad address
         self.assertFalse(SendTally(attempted=1, failed=1).many_failed)
-        self.assertFalse(SendTally(attempted=100, failed=4).many_failed)
-        self.assertTrue(SendTally(attempted=100, failed=5).many_failed)
+        self.assertFalse(SendTally(attempted=40, failed=4).many_failed)
+        self.assertTrue(SendTally(attempted=40, failed=5).many_failed)
+        # Five bad addresses in a 1,440-send broadcast run are not an outage.
+        self.assertFalse(SendTally(attempted=1440, failed=5).many_failed)
         self.assertTrue(SendTally(attempted=2, failed=2).many_failed)  # every attempt
 
 
@@ -104,6 +124,18 @@ class DeliverCountsTests(TestCase):
 
         self.assertEqual((tally.attempted, tally.failed), (2, 1))
         self.assertEqual(tally.errors, ["422 invalid address"])
+
+    def test_a_retry_of_a_failed_send_is_not_counted_again(self):
+        # The steps retry a failed send every run: one address that never works
+        # must not keep the alarm going.
+        profile = _make_profile(email="bad@example.com")
+        rejected = ResendError("422 invalid address")
+        with mock.patch("emails.sending.send_email", side_effect=rejected):
+            with self.assertLogs("emails.sending", "WARNING"):
+                send_welcome(profile)
+                with tally_sends() as tally:
+                    send_welcome(profile)
+        self.assertEqual(tally.attempted, 0)
 
     def test_skipped_sends_are_not_attempts(self):
         with self.settings(EMAIL_ENABLED=False), tally_sends() as tally:
