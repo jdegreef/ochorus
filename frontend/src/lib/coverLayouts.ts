@@ -52,7 +52,7 @@ export const COVER_LAYOUT_IDS = [
 	'teenposter', // Straight Talk: poster type on the book's own colour
 	'notebook', // Real Questions: a ruled notebook page with tape
 	'chain', // The Golden Chain: a gold chain down a leather-dark ground
-	'woodcut', // A Cloud of Praying Witnesses: a woodcut sunburst
+	'spine', // A Cloud of Praying Witnesses: a coloured spine and ribbon (2026-12-07)
 	'papercut' // Learning to Pray With: a two-tone paper cut (2026-12-06)
 ] as const;
 
@@ -370,17 +370,17 @@ export const BOOK_LAYOUT: Record<string, CoverLayout | null> = {
 	'catena-aurea-mark': { layout: 'chain', hue: 'sage' },
 	'catena-aurea-luke': { layout: 'chain', hue: 'rust' },
 	'catena-aurea-john': { layout: 'chain', hue: 'navy' },
-	'the-prayers-jesus-learned': { layout: 'woodcut', hue: 'oxblood' },
-	'jesus-teacher-of-prayer': { layout: 'woodcut', hue: 'mauve' },
-	'devoted-to-prayer': { layout: 'woodcut', hue: 'teal' },
-	'faithful-unto-death': { layout: 'woodcut', hue: 'navy' },
-	'seven-times-a-day': { layout: 'woodcut', hue: 'ochre' },
-	'a-mighty-fortress': { layout: 'woodcut', hue: 'sage' },
-	'the-fire-on-the-altar': { layout: 'woodcut', hue: 'indigo' },
-	'open-your-mouth-wide': { layout: 'woodcut', hue: 'rust' },
-	'revival-fires': { layout: 'woodcut', hue: 'slate' },
-	'every-tribe-and-tongue': { layout: 'woodcut', hue: 'oxblood' },
-	'golden-bowls': { layout: 'woodcut', hue: 'mauve' },
+	'the-prayers-jesus-learned': { layout: 'spine', hue: 'oxblood' },
+	'jesus-teacher-of-prayer': { layout: 'spine', hue: 'mauve' },
+	'devoted-to-prayer': { layout: 'spine', hue: 'teal' },
+	'faithful-unto-death': { layout: 'spine', hue: 'navy' },
+	'seven-times-a-day': { layout: 'spine', hue: 'ochre' },
+	'a-mighty-fortress': { layout: 'spine', hue: 'sage' },
+	'the-fire-on-the-altar': { layout: 'spine', hue: 'indigo' },
+	'open-your-mouth-wide': { layout: 'spine', hue: 'rust' },
+	'revival-fires': { layout: 'spine', hue: 'slate' },
+	'every-tribe-and-tongue': { layout: 'spine', hue: 'oxblood' },
+	'golden-bowls': { layout: 'spine', hue: 'mauve' },
 	// Learning to Pray With (2026-12-06): each volume's colour is in its ground;
 	// its slot picks the matching ink in cover-type.css.
 	'learning-to-pray-with-george-muller': { layout: 'papercut', hue: 'navy' },

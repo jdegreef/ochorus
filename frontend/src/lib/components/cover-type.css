@@ -1813,11 +1813,12 @@
    thumbnail is the painting and its title, set a step larger. Every share card
    and the downloads are drawn at 600px and never reach this rule.
 
-   NOT A TITLE PINNED NEAR THE FOOT. `woodcut` and `chain` set their title at
-   a `top` of 84–92cqw, and `zoom` scales that offset with the type, so the
-   title sat a quarter lower and ran off the bottom of the cover: a crop, on
-   those series pages' volume rows (80px on a phone, 104px on a desktop). The
-   layouts that letter from the top keep the larger thumbnail title. */
+   NOT A TITLE PINNED LOW OR BY ITS FOOT. `chain` sets its title at a `top`
+   of 84–92cqw and `spine` hangs its title from a `bottom`, and `zoom` scales
+   that offset with the type, so the chain's (and the woodcut's before it)
+   ran off the bottom of the cover: a crop, on those series pages' volume
+   rows (80px on a phone, 104px on a desktop). The layouts that letter from
+   the top keep the larger thumbnail title. */
 @container (max-width: 110px) {
 	.cover-type .byline,
 	.cover-type .subtitle,
@@ -1826,7 +1827,7 @@
 	.cover-type .sitemark {
 		display: none;
 	}
-	.cover-plate:not(.cover-layout-woodcut, .cover-layout-chain) .cover-type:not(.long-title) .title {
+	.cover-plate:not(.cover-layout-spine, .cover-layout-chain) .cover-type:not(.long-title) .title {
 		zoom: 1.25;
 	}
 }
@@ -1903,34 +1904,34 @@
 				.cover-layout-teenposter,
 				.cover-layout-notebook,
 				.cover-layout-chain,
-				.cover-layout-woodcut,
+				.cover-layout-spine,
 				.cover-layout-papercut
 			)
 	) {
 	scale: none;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut)
 	.cover-type
 	.middle {
 	display: contents;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut)
 	.cover-type
 	:is(.byline, .volume, .title, .subtitle, .brandmark) {
 	margin: 0;
 	opacity: 1;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut)
 	.cover-type
 	.rule {
 	display: none;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut)
 	.cover-type
 	.subtitle {
 	display: block;
 }
-.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut)
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut)
 	.cover-type
 	.brandmark {
 	position: absolute;
@@ -2343,9 +2344,10 @@
    Straight Talk, Real Questions, The Golden Chain and A Cloud of Praying
    Witnesses, laid out like the five above (the ground drawn for the type, no
    crop, scrim or lift), in the directions the founder picked from mockups:
-   poster type on a flat colour, a notebook page, a gold chain and a woodcut.
+   poster type on a flat colour, a notebook page, a gold chain and a woodcut
+   (since 2026-12-07 a spine and ribbon).
    Grounds: `scripts/original_grounds/series_covers/` (`straight`, `realq`,
-   `chain`, `woodcut`). */
+   `chain`, `spine`). */
 
 /* ── teenposter: Straight Talk. The book's own colour is the ground; the
    title is set huge in condensed capitals, the author small above it (hidden
@@ -2594,76 +2596,97 @@
 	color: var(--v);
 }
 
-/* ── woodcut: A Cloud of Praying Witnesses. Rays over a horizon on rough
-   paper and a black block below; the series on a paper banner at the top,
-   the numeral in the sun, the title and subtitle in paper on the block. */
-.cover-plate.over-art.cover-layout-woodcut .cover-type {
-	color: #efe5cf;
-	--mark-h: 5cqw;
-}
-.cover-plate.over-art.cover-layout-woodcut .cover-type .byline {
-	position: absolute;
-	top: 5cqw;
-	inset-inline: 0;
-	width: fit-content;
-	max-width: 84cqw;
-	margin-inline: auto;
-	padding: 1.6cqw 3cqw 1.3cqw;
-	border: 0.5cqw solid #1d1a17;
-	background: #efe5cf;
+/* ── spine: A Cloud of Praying Witnesses (2026-12-07, mockup C20, replacing
+   the woodcut). A cream page with a band of the book's colour down the left
+   edge, a ribbon hanging from the top and the era's emblem at the foot, all
+   in the ground. The numeral sits at the top of the band with the series
+   running up it; the title and subtitle are in dark ink on the page. The
+   title hangs from its FOOT, just under the middle, so a longer title grows
+   upward into the empty page (clear of the ribbon) and never into the
+   subtitle, which starts under it. */
+.cover-plate.over-art.cover-layout-spine .cover-type {
 	color: #1d1a17;
-	font-family: var(--cover-face-press);
-	font-size: 3.9cqw;
-	line-height: 1.15;
-	letter-spacing: 0.06em;
-	text-transform: uppercase;
-	text-wrap: balance;
+	text-align: start;
+	--mark-h: 4.4cqw;
 }
-.cover-plate.over-art.cover-layout-woodcut .cover-type .volume {
+.cover-plate.over-art.cover-layout-spine .cover-type .volume {
 	position: absolute;
-	top: 66.5cqw;
-	left: 40cqw;
-	width: 20cqw;
-	height: 11cqw;
+	top: 6cqw;
+	left: 0;
+	width: 22cqw;
+	height: 16cqw;
 	border: 0;
 	border-radius: 0;
 	background: none;
-	color: #efe5cf;
-	font-family: var(--cover-face-press);
-	font-size: 8cqw;
+	color: #faf6ee;
+	font-family: var(--cover-face-originals);
+	font-weight: 800;
+	font-size: 12.6cqw;
 }
-.cover-plate.over-art.cover-layout-woodcut .cover-type .title {
+.cover-plate.over-art.cover-layout-spine .cover-type .byline {
 	position: absolute;
-	top: 84cqw;
-	left: 7cqw;
-	right: 7cqw;
-	font-family: var(--cover-face-press);
-	font-size: 10.6cqw;
-	line-height: 1.02;
+	top: 34cqw;
+	bottom: 6cqw;
+	left: 0;
+	width: 22cqw;
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	writing-mode: vertical-rl;
+	transform: rotate(180deg);
+	font-family: var(--cover-face-young);
+	font-weight: 700;
+	font-size: 3.4cqw;
+	line-height: 1.25;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	color: rgb(255 255 255 / 0.75);
+}
+/* Japanese, Chinese and Korean read a spine top to bottom, upright, as the
+   rail layout sets them. */
+.cover-plate.over-art.cover-layout-spine .cover-type:is(.script-japanese, .script-chinese, .script-korean) .byline {
+	transform: none;
+	text-orientation: upright;
+	letter-spacing: 0.06em;
+}
+.cover-plate.over-art.cover-layout-spine .cover-type .title {
+	position: absolute;
+	bottom: 42%;
+	left: 28cqw;
+	right: 12cqw;
+	font-family: var(--cover-face-originals);
+	font-weight: 700;
+	font-size: 10.4cqw;
+	line-height: 1.06;
 	text-wrap: balance;
 }
-.cover-plate.over-art.cover-layout-woodcut .cover-type.long-title .title {
-	font-size: 8cqw;
+.cover-plate.over-art.cover-layout-spine .cover-type.long-title .title {
+	font-size: 8.4cqw;
 }
-.cover-plate.over-art.cover-layout-woodcut .cover-type .subtitle {
+.cover-plate.over-art.cover-layout-spine .cover-type .subtitle {
 	position: absolute;
-	left: 9cqw;
-	right: 9cqw;
-	bottom: 12cqw;
-	font-family: var(--cover-face-press);
+	top: 61%;
+	left: 28cqw;
+	right: 14cqw;
+	font-family: var(--cover-face-originals);
 	font-style: italic;
-	font-size: 4cqw;
-	line-height: 1.25;
+	font-size: 4.3cqw;
+	line-height: 1.3;
+	color: #6b655b;
 	display: -webkit-box;
 	-webkit-box-orient: vertical;
-	-webkit-line-clamp: 2;
-	line-clamp: 2;
+	-webkit-line-clamp: 3;
+	line-clamp: 3;
 	overflow: hidden;
 	text-wrap: balance;
 }
-.cover-plate.over-art.cover-layout-woodcut .cover-type .brandmark {
-	bottom: 2.6cqw;
-	color: #efe5cf;
+.cover-plate.over-art.cover-layout-spine .cover-type .brandmark {
+	bottom: 4.6cqw;
+	left: 28cqw;
+	right: auto;
+	justify-content: flex-start;
+	color: #1d1a17;
+	opacity: 0.7;
 }
 
 /* ── papercut: Learning to Pray With (2026-12-06, mockup Q15). A cream page
@@ -2771,7 +2794,7 @@
 /* ── at shelf size: the title and numeral, larger; no subtitle, no mark. */
 @container (max-width: 220px) {
 	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-linocut, .cover-layout-poster) .cover-type .subtitle,
-	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut)
+	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut)
 		.cover-type
 		.brandmark {
 		display: none;
@@ -2859,7 +2882,7 @@
 	.cover-plate.over-art.cover-layout-poster .cover-type.long-title .title {
 		font-size: 13cqw;
 	}
-	.cover-plate.over-art:is(.cover-layout-notebook, .cover-layout-chain, .cover-layout-woodcut, .cover-layout-papercut) .cover-type .subtitle {
+	.cover-plate.over-art:is(.cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut) .cover-type .subtitle {
 		display: none;
 	}
 	.cover-plate.over-art.cover-layout-teenposter .cover-type .byline {
@@ -2882,15 +2905,17 @@
 		top: 92cqw;
 		font-size: 17cqw;
 	}
-	.cover-plate.over-art.cover-layout-woodcut .cover-type .byline {
-		font-size: 5.4cqw;
-		letter-spacing: 0.02em;
+	.cover-plate.over-art.cover-layout-spine .cover-type .byline {
+		font-size: 4.6cqw;
+		letter-spacing: 0.1em;
 	}
-	.cover-plate.over-art.cover-layout-woodcut .cover-type .title {
-		top: 86cqw;
-		font-size: 13cqw;
+	.cover-plate.over-art.cover-layout-spine .cover-type .volume {
+		font-size: 14cqw;
 	}
-	.cover-plate.over-art.cover-layout-woodcut .cover-type.long-title .title {
-		font-size: 10cqw;
+	.cover-plate.over-art.cover-layout-spine .cover-type .title {
+		font-size: 12.4cqw;
+	}
+	.cover-plate.over-art.cover-layout-spine .cover-type.long-title .title {
+		font-size: 10.4cqw;
 	}
 }
