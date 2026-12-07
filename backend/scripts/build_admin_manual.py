@@ -158,7 +158,7 @@ TOC = [
     (
         "Reviewing & quality",
         [
-            ("The review queue", "Lanes, verse checks and maker–checker"),
+            ("Translation quality", "How AI translations are checked"),
             ("Content audit", "Integrity, quality, the nightly scan and the fix queue"),
             ("Reader feedback", "Triage what readers and language admins send in"),
             (
@@ -262,7 +262,7 @@ which languages are ready to advertise, what to say to readers — lives in the 
 <p>This manual walks through every screen and every workflow, in the order you are likely to need
 them. Each chapter stands on its own, opens with a screenshot of the screen it describes, and ends
 with the access it needs.</p>
-{callout("gold", "The core idea", "The public site is built ahead of time from the project's source files, not edited live. So most changes to what a reader <em>reads</em> are not instant database edits — you file a job, and it ships as a reviewed change on the next build. A few things are immediate: publishing or unpublishing an edition, recording a review decision, search synonyms and pins, and sending email. Those are the levers gated most tightly.")}
+{callout("gold", "The core idea", "The public site is built ahead of time from the project's source files, not edited live. So most changes to what a reader <em>reads</em> are not instant database edits — you file a job, and it ships as a reviewed change on the next build. A few things are immediate: publishing or unpublishing an edition, search synonyms and pins, and sending email. Those are the levers gated most tightly.")}
 <h3>What changed since version 1.0</h3>
 <p>The admin has grown a great deal since September. The headline changes:</p>
 <ul>
@@ -276,9 +276,6 @@ with the access it needs.</p>
     email are reserved for super admins and, since November (version 2.1), the new
     <strong>Content admin</strong> role. Team management stays with super admins alone. Language
     admins do reader-facing content QA in their languages (a founder decision, 21 September).</li>
-  <li><strong>A richer review queue</strong> — lanes, per-verse checks, mechanical checks, bulk
-    approval of the clean lane, and an approve button that waits until you have scrolled to the end
-    (Chapter 14).</li>
   <li><strong>The content audit</strong> now runs nightly, emails the super admins when a new
     integrity defect appears, sends quality findings straight to the fix queue, and shows where
     readers stop (Chapter 15).</li>
@@ -323,8 +320,6 @@ be trusted to file one without being able to alter the live site.</p>
 <table><tr><th>Lever</th><th>Effect</th></tr>
 <tr><td>Publish / unpublish an edition</td><td>Shows or hides it in the reader's API at once; the
 pre-built pages catch up on the next (throttled) rebuild.</td></tr>
-<tr><td>Confirm a review decision</td><td>Promotes an AI translation to reviewed in every admin
-report. (Readers never see review state.)</td></tr>
 <tr><td>Search synonyms and pinned results</td><td>Change what a search returns straight away.</td></tr>
 <tr><td>Send an email</td><td>A direct email goes immediately; a broadcast starts on the next email
 run (every 15 minutes).</td></tr>
@@ -334,10 +329,10 @@ once the build has shipped.</td></tr>
 </table>
 {callout("gold", "Why it's built this way", "Every prose change becoming a reviewable job is a feature, not friction: nothing reaches a reader without a record of who changed what and why. The production site holds no content-authoring credentials, so there is no way to quietly rewrite a live page.")}
 <h3>A word on AI translations</h3>
-<p>Ochorus uses AI to draft translations but never treats one as finished on its own. A fresh AI
-translation ships <em>unreviewed</em> and waits in the review queue (Chapter 14) until a person
-approves it. This review state is <strong>admin-only</strong>: there is no public "awaiting review"
-or AI-translation badge, by design. Quality is handled here, not by warning the reader.</p>
+<p>Ochorus translates with AI and checks the result with AI too. A translation ships as finished —
+there is no "unreviewed" stage, no approval step and no badge (a founder decision, December 2026).
+Quality is kept by the pipeline's checks, the content audit (Chapter 15) and reader feedback
+(Chapter 16).</p>
 """,
         ),
         ch(
@@ -348,12 +343,12 @@ or AI-translation badge, by design. Quality is handled here, not by warning the 
 over the keys. Every grant pairs an <em>area</em> with <em>how far</em> you can go in it, and is scoped
 to one or more languages.</p>
 <h3>The two dimensions</h3>
-<p>A grant pairs a <strong>capability</strong> (an area of the admin, such as review or publishing)
+<p>A grant pairs a <strong>capability</strong> (an area of the admin, such as translation or publishing)
 with a <strong>verb</strong>. The verbs form a ladder — each includes the ones below it:</p>
 <table><tr><th>Verb</th><th>What it lets you do</th></tr>
 <tr><td><strong>View</strong></td><td>See the reports and queues in an area.</td></tr>
 <tr><td><strong>Suggest</strong></td><td>File a job; apply nothing to the live site yourself.</td></tr>
-<tr><td><strong>Act</strong></td><td>Apply changes: record a review decision, publish an edition,
+<tr><td><strong>Act</strong></td><td>Apply changes: publish an edition,
 triage feedback.</td></tr>
 <tr><td><strong>Approve</strong></td><td>Confirm other people's work, and pull the high-privilege
 levers.</td></tr></table>
@@ -363,10 +358,8 @@ You choose the languages when you grant it.</p>
 <table class="cando"><tr><th>Role</th><th>Can</th></tr>
 <tr><td>Contributor</td><td>Views the library and its queues; files fixes to titles and text
 (content-edit jobs). Applies nothing live.</td></tr>
-<tr><td>Reviewer</td><td>Everything a contributor can, plus records review decisions in their
-languages — provisionally, until an approver confirms (Chapter 14).</td></tr>
-<tr><td>Language admin</td><td>Runs their languages: publishes and unpublishes editions, confirms
-reviews, triages feedback, accepts audit findings, files fixes. Sees a language's readiness but
+<tr><td>Language admin</td><td>Runs their languages: publishes and unpublishes editions,
+triages feedback, accepts audit findings, files fixes. Sees a language's readiness but
 cannot change its bar, its settings, or take it live. No user data, no email.</td></tr>
 <tr><td>Content admin</td><td>Runs the whole library and outreach, usually in every language:
 everything a language admin can, plus importing documents, queuing translations, adding languages and
@@ -375,7 +368,7 @@ readers' emails in the clear. Cannot grant access, take a language live, or dele
 account.</td></tr>
 <tr><td>Super admin</td><td>Everything, in every language — including importing, queuing
 translations, email, user analytics, granting access and taking a language live.</td></tr></table>
-{callout("indigo", "Language scope", "Every grant below super admin names its languages (or “all languages, including ones added later”). A reviewer for Swahili sees only Swahili in their queues and has no reach into Spanish unless separately granted. Reader feedback with no language goes to super admins only.")}
+{callout("indigo", "Language scope", "Every grant below super admin names its languages (or “all languages, including ones added later”). A language admin for Swahili sees only Swahili in their queues and has no reach into Spanish unless separately granted. Reader feedback with no language goes to super admins only.")}
 {callout("gold", "Where super admins come from", "Super admins are defined by the <code>ADMIN_EMAILS</code> allowlist in the deploy environment, outside the grant system — so nobody can accidentally revoke the last one. A grant (and the allowlist) only counts for a signed-in account whose email is verified.")}
 <p>The exact bundles are in Appendix A.</p>
 """,
@@ -393,7 +386,6 @@ for everyone else. In order:</p>
 <table><tr><th>Section</th><th>Needs</th></tr>
 <tr><td>Dashboard · Coverage matrix · Language health · Activity · Engagement · Search</td><td>Reporting</td></tr>
 <tr><td>Import document</td><td>Publishing · Approve (super and content admins)</td></tr>
-<tr><td>Review queue</td><td>Content review</td></tr>
 <tr><td>Feedback</td><td>Reader feedback</td></tr>
 <tr><td>Content audit</td><td>Content audit</td></tr>
 <tr><td>Emails · Compose email · Automated emails · WhatsApp post</td><td>Email (super and content admins)</td></tr>
@@ -422,7 +414,7 @@ breaks down by language, and what needs you now.</p>
 <ul>
   <li><strong>Needs attention</strong> — a ranked hub of what to act on (Chapter 6).</li>
   <li><strong>Chips</strong> — amber shortcuts to the worklists behind the biggest signals:
-    unpublished books and sermons, unreviewed AI translations, authors without a bio, empty
+    unpublished books and sermons, authors without a bio, empty
     chapters.</li>
   <li><strong>Headline totals</strong> — works, books (and how many are published), chapters, words
     (with reading hours), sermons, plans, authors (and how many have a bio), languages with
@@ -432,7 +424,7 @@ breaks down by language, and what needs you now.</p>
     Super admins get <strong>+ Add a language</strong> beneath it (Chapter 21).</li>
   <li><strong>Books by source</strong> and <strong>Recently added books</strong>.</li>
 </ul>
-{callout("indigo", "Reading the source column", "<strong>PD</strong> is public domain (the originals). <strong>AI·</strong> marks AI translations not yet reviewed; <strong>AI✓</strong> those a person has confirmed; a gold <strong>+N</strong> is work queued to translate. A language sitting on a pile of AI· is your cue to open the review queue for it.")}
+{callout("indigo", "Reading the source column", "<strong>PD</strong> is public domain (the originals). <strong>AI</strong> counts AI translations; a gold <strong>+N</strong> is work queued to translate.")}
 <h3>Exporting</h3>
 <p><strong>Export CSV</strong> downloads an inventory of every book, sermon and plan edition (slug,
 language, title, author, source, published, chapters or days, words, source URL);
@@ -452,7 +444,6 @@ a worklist you can act on.</p>
   <li><strong>Empty chapters</strong> and <strong>books with no chapters</strong> — integrity
     defects readers hit (→ content audit). When both are zero, a single line says
     <em>Data integrity is clean</em>.</li>
-  <li><strong>AI translations awaiting review</strong> (→ review queue).</li>
   <li><strong>Searches that found nothing</strong> in the last 30 days, with their share of all
     searches (→ search).</li>
   <li><strong>A live language with no books</strong> (→ that language's page).</li>
@@ -482,14 +473,13 @@ and which translations have fallen behind their English — and lets a super adm
 cell shows the state of that work in that language:</p>
 <table><tr><th>Mark</th><th>Means</th></tr>
 <tr><td>PD · ●</td><td>Original / present.</td></tr>
-<tr><td>AI✓ · AI (gold)</td><td>AI translation, reviewed · still unreviewed. Clicking a gold cell opens
-that item in the review queue.</td></tr>
+<tr><td>AI</td><td>An AI translation.</td></tr>
 <tr><td>◷ · ◐</td><td>Queued · being translated.</td></tr>
 <tr><td>Dashed, empty</td><td>Missing. A number inside is readers asking for it.</td></tr>
 <tr><td>Red ↻</td><td>The English has changed since this translation was made.</td></tr>
 <tr><td>⊘ · © under copyright</td><td>Blocked — the work cannot be translated or published.</td></tr></table>
-<p>Lens chips (Original text, Reviewed, Unreviewed AI, Missing, Queued, English changed, Under
-copyright…) highlight one state. The summary cards — <em>Open gaps</em>, <em>Works awaiting review</em>,
+<p>Lens chips (Original text, AI translation, Missing, Queued, English changed, Under
+copyright…) highlight one state. The summary cards — <em>Open gaps</em>,
 <em>Works out of date</em>, <em>In flight</em> — each filter the grid. You can order by priority or
 completeness, group by type, author or series, choose which languages show, compact the rows, copy a
 link to the current view, and <strong>Download CSV</strong> of it.</p>
@@ -498,7 +488,7 @@ link to the current view, and <strong>Download CSV</strong> of it.</p>
 <strong>Queue</strong> button. Super admins and content admins can also click an empty cell to queue it, use
 <strong>+N</strong> on a row or column to queue all its gaps, or ⇧-click / ⌘-click to select a range
 and <strong>Queue N</strong>. A bulk queue confirms first and shows progress you can stop.</p>
-{callout("indigo", "Out-of-date translations (↻)", "When an English text moves on, its translations are marked ↻. If you have checked that the translation still matches — the change was a typo fix, say — <strong>mark still current</strong> re-baselines it and clears the mark (needs Review · Act in that language).")}
+{callout("indigo", "Out-of-date translations (↻)", "When an English text moves on, its translations are marked ↻. If you have checked that the translation still matches — the change was a typo fix, say — <strong>mark still current</strong> re-baselines it and clears the mark (needs Translation queue · Act in that language).")}
 {access("viewing, <strong>Reporting · View</strong>; queuing, <strong>Translation queue · Approve</strong> (super and content admins).")}
 """,
             new=False,
@@ -512,18 +502,17 @@ them, so you can see where an hour of work does the most good.</p>
 {figure("language-health", "Figure 8.1 — Each language scored and ranked, with its components, its trend and its next best action.")}
 <h3>What the score is made of</h3>
 <table><tr><th>Component</th><th>Measures</th><th>Weight</th></tr>
-<tr><td>Readiness</td><td>How much of the go-live bar is met (partial credit toward each count).</td><td>35%</td></tr>
+<tr><td>Readiness</td><td>How much of the go-live bar is met (partial credit toward each count).</td><td>45%</td></tr>
 <tr><td>Coverage</td><td>The share of the English shelf present — books 50%, sermons 25%, bios 15%,
-plans 10%.</td><td>30%</td></tr>
-<tr><td>Review</td><td>The share of its translations a person has confirmed.</td><td>20%</td></tr>
-<tr><td>Engagement</td><td>Readers in the last 90 days, against a target of 25.</td><td>15%</td></tr></table>
+plans 10%.</td><td>35%</td></tr>
+<tr><td>Engagement</td><td>Readers in the last 90 days, against a target of 25.</td><td>20%</td></tr></table>
 <p>Scores band as <strong>Strong</strong> (75+), <strong>Fair</strong> (45–74) and
 <strong>Weak</strong> (under 45). English is shown as the source reference row, not ranked. Summary
-tiles count live languages, the median score, items awaiting review and languages blocked from going
+tiles count live languages, the median score and languages blocked from going
 live. Each row shows its status (<em>Live</em>, <em>Live · failing…</em>, <em>Ready to launch →</em>, <em>Not
 live</em>), an eight-week sparkline with the week's change, and a <strong>Biggest gain</strong> next
 action. <em>How the score works</em> expands the detail.</p>
-{callout("gold", "How to use it", "A language high on coverage but low on review is a backlog of drafts waiting for a native speaker — a reviewer grant will unlock it. A language with one blocking check is often one push from going live. (The Bible check is skipped here for speed; the language page runs the real one.)")}
+{callout("gold", "How to use it", "A language high on coverage but low on readiness usually lacks one check, not content. A language with one blocking check is often one push from going live. (The Bible check is skipped here for speed; the language page runs the real one.)")}
 {access("<strong>Reporting · View</strong>.")}
 """,
         ),
@@ -558,8 +547,8 @@ parsed, previewed, edited, then published.</p>
 control, a chart of where readers stop, and the fix controls for each chapter.</p>
 {figure("book", "Figure 10.1 — A book's admin page: each edition with its source, size, state and publish control, then its chapters.")}
 <h3>Each edition</h3>
-<p>Each language card shows the edition's title, its source (<em>Public domain</em>, <em>AI ·
-reviewed</em>, <em>AI · unreviewed</em>), chapters and words, whether it is <em>live on site</em>, and
+<p>Each language card shows the edition's title, its source (<em>Public domain</em> or <em>AI
+translation</em>), chapters and words, whether it is <em>live on site</em>, and
 links to its source and original PDF.</p>
 <h3>Publishing an edition</h3>
 <p><strong>Publish</strong> acts in one click. <strong>Unpublish</strong> asks <em>Hide from the
@@ -631,45 +620,28 @@ missing one and files the work to write it.</p>
     <strong>Request</strong>.</li>
 </ol>
 <p>This files a biography job in the content-edit queue. Biography <em>translations</em> are queued
-like any other work — from the Biographies tab of the coverage matrix — and reviewed in the review
-queue alongside books and sermons. New author records are created from the import screen.</p>
+like any other work — from the Biographies tab of the coverage matrix. New author records are created from the import screen.</p>
 {access("<strong>Reporting · View</strong> to see the list; <strong>Content-edit · Suggest</strong> to request.")}
 """,
         ),
         ch(
             14,
-            "The review queue",
-            f"""
-<p class="lead">The review queue is where AI translations become trustworthy. It sorts the work into
-lanes, checks the scripture a translator rendered, and runs on a maker–checker principle: one person
-proposes, another confirms.</p>
-{figure("review", "Figure 14.1 — The review queue: lanes across the top, language tabs, type and sort, then the items.")}
-<h3>Lanes and filters</h3>
-<table><tr><th>Lane</th><th>Means</th></tr>
-<tr><td>Ready to read</td><td>Examined, nothing flagged. Can be bulk-approved.</td></tr>
-<tr><td>Verses to check</td><td>Settle each verse the translator rendered.</td></tr>
-<tr><td>Not examined</td><td>No scripture notes — read it in full.</td></tr>
-<tr><td>Needs work</td><td>Sent back for re-translation.</td></tr></table>
-<p>Language tabs, a type filter (book, sermon, author bio) and a sort (waiting longest, fewest verses
-left, most unverified, largest first) narrow the queue. Each row shows its verse progress, mechanical
-checks (runs short or long, tag sequence, mixed quotes) and how long it has waited.</p>
-<h3>Reviewing an item</h3>
-<p><strong>Review</strong> opens the text side by side, chapter by chapter, with a <em>Verses to
-check</em> list: mark each <strong>Rendering is right</strong> or <strong>Needs work</strong>. The
-approve button stays disabled until you have <strong>scrolled to the end of the text</strong>.
-<strong>Needs work</strong> asks what needs work and sends the item back.</p>
-<h3>Maker–checker</h3>
-<p>If you hold review at <em>act</em> (a reviewer), your button reads <strong>Submit for
-approval</strong>: the decision is recorded as provisional and nothing changes until someone with
-<em>approve</em> (a language admin or super admin) presses <strong>Confirm</strong>. An approver's own
-<strong>Approve</strong> applies at once. Only an approver can change a confirmed decision; a reviewer
-can still undo their own unconfirmed proposal.</p>
-<h3>Bulk approval</h3>
-<p><strong>Select N ready on this page</strong> ticks the clean items; <strong>Approve N
-selected</strong> applies them. Only the <em>Ready to read</em> lane qualifies — the server re-checks
-and holds back anything with unverified verses, with a reason.</p>
-{callout("gold", "Readers never see this", "Confirming promotes a translation from AI-unreviewed to reviewed in the coverage, health and readiness reports. It does not change what readers see — there is no public review badge.")}
-{access("<strong>Review · View</strong> to see; <strong>Act</strong> to propose; <strong>Approve</strong> to confirm — each in the item's language.")}
+            "Translation quality",
+            """
+<p class="lead">Every translation on Ochorus is made with AI and checked with AI. It ships as
+finished: there is no review queue, no "unreviewed" stage and no approval step (a founder decision,
+December 2026).</p>
+<h3>Where quality comes from</h3>
+<ul>
+  <li><strong>The pipeline's own checks</strong> — each translation job verifies its Scripture against
+    the language's Bible, its markup against the English, and its length and structure, before its pull
+    request can merge.</li>
+  <li><strong>The content audit</strong> (Chapter 15) — the standing report of structural and textual
+    defects, scanned nightly.</li>
+  <li><strong>Reader feedback</strong> (Chapter 16) — what readers and language admins send in.</li>
+  <li><strong>Out-of-date marks</strong> in the coverage matrix (Chapter 7) — when the English changes,
+    re-translate or mark the translation still current.</li>
+</ul>
 """,
         ),
         ch(
@@ -799,8 +771,7 @@ you are looking at. Appendix B lists every action recorded.</p>
 <h3>Translation jobs</h3>
 <p>The jobs panel tracks every translation filed: <em>Open</em>, <em>Stalled</em> (claimed but idle 6
 hours or more), <em>PR open</em> (the worker's PR is up, waiting on CI or a merge — the row links
-it), <em>Closed not shipped</em> (no open PR: a deploy pending, or closed as not planned) and
-<em>Need your approval</em> (shipped, awaiting review). The <em>Job status</em> filter narrows the log to any of
+it), and <em>Closed not shipped</em> (no open PR: a deploy pending, or closed as not planned). The <em>Job status</em> filter narrows the log to any of
 them.</p>
 {callout("gold", "Why it exists", "The log is append-only on purpose — nothing edits or deletes a row — which is what makes it worth trusting. It records the actor as plain text so the record survives the account. Non-super admins see other admins' emails masked.")}
 {access("<strong>Reporting · View</strong>.")}
@@ -818,7 +789,7 @@ readiness, its bar, its settings, and the go-live switch.</p>
 verified live), <strong>Bible attribution</strong> (a licensed Bible needs a credit line),
 <strong>Glossary</strong> (every theological term defined), <strong>Interface strings</strong>, and
 enough <strong>Books</strong>, <strong>Sermons</strong>, <strong>Biographies</strong>, <strong>Reading
-plans</strong> and <strong>Topic shelves</strong>. Review state is deliberately not a check.</p>
+plans</strong> and <strong>Topic shelves</strong>.</p>
 <h3>The bar for this language</h3>
 <p>The counts each language must reach — books, sermons, biographies, plans — plus whether every topic
 shelf and the whole interface must be translated. Set 0 to drop a requirement; saving re-checks at
@@ -859,7 +830,6 @@ It suggests likely next languages, and asks for:</p>
 coverage matrix with honest zeros. Then:</p>
 <ol class="steps">
   <li><strong>Queue translations</strong> from its page, the coverage matrix or search demand.</li>
-  <li><strong>Review the drafts</strong> as they arrive (Chapter 14).</li>
   <li><strong>Add the credit line</strong> and the interface catalogue.</li>
   <li><strong>Tune the bar</strong> and watch the checks clear (Chapter 20).</li>
   <li><strong>Go live.</strong></li>
@@ -989,7 +959,7 @@ access. It is the only place grants are managed.</p>
 <ol class="steps">
   <li><strong>Enter the person's email.</strong> Access is tied to it; it works once they sign in with
     that email verified.</li>
-  <li><strong>Choose a role</strong> — Contributor, Reviewer, Language admin or Content admin. <em>Compare roles</em>
+  <li><strong>Choose a role</strong> — Contributor, Language admin or Content admin. <em>Compare roles</em>
     opens the table on the Help page.</li>
   <li><strong>Choose the languages</strong> — at least one, or <em>All languages, including ones added
     later</em>.</li>
@@ -1003,7 +973,7 @@ tell the person yourself. <strong>Manage</strong> opens the same role and langua
 history, a link to all their activity, and <strong>Remove all access…</strong>. A removal can be
 <strong>Undone</strong> from the bar that follows. When a role has gained abilities since someone was
 granted it, their card says <em>Out of date</em> with <strong>Update to current role</strong>.</p>
-{callout("gold", "Start small, widen deliberately", "Grant Contributor first so a helper can learn the library and file suggestions; upgrade to Reviewer for their language once you have seen their judgement. Reviewer approvals are provisional, so you keep the final say while they do the volume.")}
+{callout("gold", "Start small, widen deliberately", "Grant Contributor first so a helper can learn the library and file suggestions; upgrade to Language admin for their language once you have seen their judgement.")}
 {callout("indigo", "Why this is super-admin only", "The power to grant access is the power to grant any access, so it is never delegated. Super admins themselves are listed read-only — they come from <code>ADMIN_EMAILS</code> in the deploy environment, by design.")}
 {access("super admin only. Every grant and removal is logged.")}
 """,
@@ -1023,7 +993,7 @@ most usefully — of the viewer's own access. Anyone with admin access can open 
     own role marked.</li>
   <li><strong>Where things live</strong> — every section, marked <em>You have this</em> or with what it
     needs.</li>
-  <li><strong>Reviewing</strong>, <strong>How changes reach readers</strong>, <strong>Good to
+  <li><strong>How changes reach readers</strong>, <strong>Good to
     know</strong> and a short glossary.</li>
 </ul>
 {callout("gold", "The fastest answer to “why can't I…?”", "Point a teammate here first. Because it reads their access live, it is always right for the person looking — and nine times in ten it answers the question without this manual.")}
@@ -1041,23 +1011,21 @@ most usefully — of the viewer's own access. Anyone with admin access can open 
 <tr><td>Reporting &amp; analytics</td><td>Dashboard, coverage, language health, engagement, search statistics, activity.</td></tr>
 <tr><td>User analytics (PII)</td><td>The Users directory and reader pages (view, emails masked); emails in the clear (approve).</td></tr>
 <tr><td>Content audit &amp; quality</td><td>The audit report; accepting findings.</td></tr>
-<tr><td>Content review</td><td>The review queue; marking a translation still current.</td></tr>
 <tr><td>Publishing &amp; imports</td><td>The publish toggles (act); document import and the full Admin Manual (approve).</td></tr>
-<tr><td>Translation queue</td><td>Search triage (suggest/act); queuing translation work (approve).</td></tr>
+<tr><td>Translation queue</td><td>Search triage (suggest/act); marking a translation still current (act); queuing translation work (approve).</td></tr>
 <tr><td>Content-edit queue</td><td>Title, text, audit and biography fixes.</td></tr>
 <tr><td>Author records</td><td>Creating authors.</td></tr>
 <tr><td>Language administration</td><td>Readiness (view), the bar and settings (act), go-live (approve).</td></tr>
 <tr><td>Email campaigns</td><td>The Emails section: reading (view), drafting and editing (act), sending, testing and switching automations live (approve).</td></tr>
 <tr><td>Reader feedback queue</td><td>Reading (view) and triaging (act) feedback.</td></tr></table>
 <h3>Roles as bundles</h3>
-<table><tr><th>Area</th><th>Contributor</th><th>Reviewer</th><th>Language admin</th><th>Content admin</th></tr>
-<tr><td>Reporting</td><td>View</td><td>View</td><td>View</td><td>View</td></tr>
-<tr><td>Content audit</td><td>View</td><td>View</td><td>Act</td><td>Act</td></tr>
-<tr><td>Content review</td><td>View</td><td>Act</td><td>Approve</td><td>Approve</td></tr>
-<tr><td>Translation queue</td><td>Suggest</td><td>Suggest</td><td>Act</td><td>Approve</td></tr>
-<tr><td>Content-edit queue</td><td>Suggest</td><td>Suggest</td><td>Act</td><td>Act</td></tr>
-<tr><td>Publishing</td><td>—</td><td>—</td><td>Act</td><td>Approve</td></tr>
-<tr><td>Author records</td><td>—</td><td>—</td><td>Act</td><td>Act</td></tr>
+<table><tr><th>Area</th><th>Contributor</th><th>Language admin</th><th>Content admin</th></tr>
+<tr><td>Reporting</td><td>View</td><td>View</td><td>View</td></tr>
+<tr><td>Content audit</td><td>View</td><td>Act</td><td>Act</td></tr>
+<tr><td>Translation queue</td><td>Suggest</td><td>Act</td><td>Approve</td></tr>
+<tr><td>Content-edit queue</td><td>Suggest</td><td>Act</td><td>Act</td></tr>
+<tr><td>Publishing</td><td>—</td><td>Act</td><td>Approve</td></tr>
+<tr><td>Author records</td><td>—</td><td>Act</td><td>Act</td></tr>
 <tr><td>Reader feedback</td><td>—</td><td>—</td><td>Act</td><td>Act</td></tr>
 <tr><td>Language administration</td><td>—</td><td>—</td><td>View</td><td>Act</td></tr>
 <tr><td>User analytics</td><td>—</td><td>—</td><td>—</td><td>Approve</td></tr>
@@ -1074,7 +1042,7 @@ administration · Approve) is held by no role.</p>
 <table><tr><th>Area</th><th>Actions</th></tr>
 <tr><td>Languages</td><td>Language created · settings changed · readiness thresholds changed · taken live</td></tr>
 <tr><td>Content</td><td>Document published · unpublished · content-edit job filed · author created</td></tr>
-<tr><td>Review</td><td>Review decision recorded · undone · translation confirmed current with its English</td></tr>
+<tr><td>Review</td><td>Translation confirmed current with its English (and, before December 2026, review decisions)</td></tr>
 <tr><td>Translation</td><td>Translation job filed</td></tr>
 <tr><td>Audit</td><td>Finding accepted as known · acceptance undone</td></tr>
 <tr><td>Search</td><td>Unanswered search triaged · triage undone</td></tr>
@@ -1098,10 +1066,7 @@ are made here, via jobs.</dd>
 <dt>Job</dt><dd>A tracked GitHub issue asking for a source change — a translation, a title, a text fix,
 an audit fix, a biography. Filing one changes nothing live.</dd>
 <dt>Publish state</dt><dd>Whether an edition is visible to readers. An immediate switch.</dd>
-<dt>Source type</dt><dd>Public domain, AI-reviewed or AI-unreviewed.</dd>
-<dt>Unreviewed</dt><dd>An AI translation not yet confirmed by a person. Admin-only; never shown to
-readers.</dd>
-<dt>Provisional</dt><dd>A reviewer's approval recorded but not yet confirmed by an approver.</dd>
+<dt>Source type</dt><dd>Public domain (an original) or AI translation.</dd>
 <dt>Out of date (↻)</dt><dd>A translation whose English has changed since it was made.</dd>
 <dt>Copyright-blocked</dt><dd>A work on the blocklist: it cannot be published or translated.</dd>
 <dt>Readiness / the bar</dt><dd>The checklist a language must pass to go live, and the per-language
@@ -1127,11 +1092,6 @@ section needs.</p>
 <h4>I filed a fix but the site hasn't changed.</h4>
 <p>Expected. A job queues a reviewed change that ships on the next build (Chapter 2). The control links
 to the job; the activity log tracks it.</p>
-<h4>My approval says “Submitted for approval”.</h4>
-<p>You hold review at Act, so your approvals are provisional until a language admin or super admin
-confirms them (Chapter 14).</p>
-<h4>The Approve button is greyed out.</h4>
-<p>Scroll to the end of the text — approval unlocks once you have read it all.</p>
 <h4>A language admin can't change the bar or go live.</h4>
 <p>By design: the role holds Language administration at View only. Those levers stay with the super
 admin (Chapter 20).</p>
@@ -1164,7 +1124,7 @@ yet</em> until they do.</p>
   <div class="eyebrow">Ochorus · Operators' Handbook</div>
   <h1>The Admin System&nbsp;Manual</h1>
   <div class="rule"></div>
-  <p class="tagline">A complete guide to running the Ochorus library — reviewing translations,
+  <p class="tagline">A complete guide to running the Ochorus library — translating and
     publishing editions, writing to readers, managing your team, and keeping every language
     healthy.</p>
   <div class="cover-foot"><span class="m">Ochorus</span>

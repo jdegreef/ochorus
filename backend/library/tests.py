@@ -447,16 +447,16 @@ class SermonTranslationLabelTests(TestCase):
         original = self._sermon("okusaba", "lg")
         # An already-approved translation must never be downgraded.
         self._sermon("rest", "en")
-        approved = self._sermon("rest", "lg", source_type=Book.SourceType.AI_REVIEWED)
+        approved = self._sermon("rest", "lg", source_type=Book.SourceType.AI_TRANSLATION)
 
         self._relabel()
         for s in (en, translated, original, approved):
             s.refresh_from_db()
 
-        self.assertEqual(translated.source_type, Book.SourceType.AI_UNREVIEWED)
+        self.assertEqual(translated.source_type, Book.SourceType.AI_TRANSLATION)
         self.assertEqual(en.source_type, Book.SourceType.PUBLIC_DOMAIN)
         self.assertEqual(original.source_type, Book.SourceType.PUBLIC_DOMAIN)
-        self.assertEqual(approved.source_type, Book.SourceType.AI_REVIEWED)
+        self.assertEqual(approved.source_type, Book.SourceType.AI_TRANSLATION)
 
     def test_is_idempotent(self):
         self._sermon("himself", "en")
@@ -464,7 +464,7 @@ class SermonTranslationLabelTests(TestCase):
         self._relabel()
         self._relabel()
         t.refresh_from_db()
-        self.assertEqual(t.source_type, Book.SourceType.AI_UNREVIEWED)
+        self.assertEqual(t.source_type, Book.SourceType.AI_TRANSLATION)
 
     def test_slug_collision_across_authors_is_not_a_translation(self):
         # slug is unique per language, not per author: a native-language
@@ -1746,7 +1746,7 @@ class TranslationBadgeSourceTypeTests(TestCase):
     def setUp(self):
         self.client = APIClient()
         self.author = Author.objects.create(slug="w", name="Writer", bio="EN bio.")
-        for lang, st in (("en", "public_domain"), ("es", "ai_unreviewed")):
+        for lang, st in (("en", "public_domain"), ("es", "ai_translation")):
             book = Book.objects.create(
                 author=self.author, slug="bk", language=lang, title="Book",
                 source_type=st,
@@ -1757,7 +1757,7 @@ class TranslationBadgeSourceTypeTests(TestCase):
         en = self.client.get("/api/library/books/bk/chapters/1/?language=en")
         self.assertEqual(en.data["source_type"], "public_domain")
         es = self.client.get("/api/library/books/bk/chapters/1/?language=es")
-        self.assertEqual(es.data["source_type"], "ai_unreviewed")
+        self.assertEqual(es.data["source_type"], "ai_translation")
 
     def test_bio_source_type_tracks_the_translation_review_state(self):
         url = "/api/library/authors/w/"
@@ -1766,20 +1766,13 @@ class TranslationBadgeSourceTypeTests(TestCase):
             self.client.get(url + "?language=en").data["bio_source_type"],
             "public_domain",
         )
-        # A translated bio, not yet signed off by a native speaker.
-        tr = AuthorTranslation.objects.create(
-            author=self.author, language="es", bio_html="<p>ES</p>", reviewed=False
+        # A translated bio.
+        AuthorTranslation.objects.create(
+            author=self.author, language="es", bio_html="<p>ES</p>"
         )
         self.assertEqual(
             self.client.get(url + "?language=es").data["bio_source_type"],
-            "ai_unreviewed",
-        )
-        # Approved.
-        tr.reviewed = True
-        tr.save()
-        self.assertEqual(
-            self.client.get(url + "?language=es").data["bio_source_type"],
-            "ai_reviewed",
+            "ai_translation",
         )
         # A language with no translated prose serves nothing to badge.
         self.assertEqual(

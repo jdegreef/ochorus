@@ -31,7 +31,7 @@ class OnboardingTests(TestCase):
             action=AdminAction.Action.FEEDBACK_TRIAGE, actor="maika@example.com"
         )
         steps = self._steps("maika@example.com", "content_admin")
-        self.assertEqual(set(steps), {"review", "feedback", "fix", "email", "audit"})
+        self.assertEqual(set(steps), {"feedback", "fix", "email", "audit"})
         self.assertTrue(steps["feedback"])
         self.assertFalse(steps["email"])
 
@@ -41,9 +41,9 @@ class OnboardingTests(TestCase):
 
     def test_someone_elses_work_does_not_tick_mine(self):
         AdminAction.objects.create(
-            action=AdminAction.Action.REVIEW_DECIDE, actor="james@example.com"
+            action=AdminAction.Action.FEEDBACK_TRIAGE, actor="james@example.com"
         )
-        self.assertFalse(self._steps("lang@example.com", "language_admin")["review"])
+        self.assertFalse(self._steps("lang@example.com", "language_admin")["feedback"])
 
     @override_settings(DEBUG=True)
     def test_a_super_admin_gets_no_steps(self):

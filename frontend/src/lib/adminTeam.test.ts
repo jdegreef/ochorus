@@ -33,7 +33,7 @@ describe('memberLanguages', () => {
 	it('unions every scope, once each, sorted', () => {
 		const m = member([
 			{
-				capability: 'review',
+				capability: 'feedback',
 				verb: 'act',
 				languages: ['lg', 'en'],
 				role: 'reviewer'
@@ -49,7 +49,7 @@ describe('memberLanguages', () => {
 describe('sharedLanguages', () => {
 	it('names the scope once when every grant agrees, else null', () => {
 		const a = { capability: 'audit', verb: 'act', languages: ['lg', 'en'], role: 'reviewer' };
-		const b = { capability: 'review', verb: 'act', languages: ['en', 'lg'], role: 'reviewer' };
+		const b = { capability: 'feedback', verb: 'act', languages: ['en', 'lg'], role: 'reviewer' };
 		expect(sharedLanguages(member([a, b]))).toEqual(['en', 'lg']);
 		expect(sharedLanguages(member([a, { ...b, languages: ['*'] }]))).toBeNull();
 		expect(sharedLanguages(member([]))).toBeNull();

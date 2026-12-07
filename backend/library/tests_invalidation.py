@@ -126,7 +126,7 @@ class InvalidationWiringTests(TestCase):
         Book.objects.create(
             slug="humility", language="es", title="Humildad", is_published=True,
             author=Author.objects.get(slug="e-writer"),
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         before = ContentRevision.load().revision
         # A single top-level item (no bulk gate); outcome defaults to approved.

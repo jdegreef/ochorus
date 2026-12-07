@@ -323,7 +323,7 @@ def qa_report(chapters: list[dict]) -> list[dict]:
 
 # --- Translation-pair checks -------------------------------------------------
 # Mechanical comparisons between an English source and one translation of it.
-# Kept here beside chapter_flags for the same reason: the review queue, CI and
+# Kept here beside chapter_flags for the same reason: the pipeline, CI and
 # any future import path must apply identical rules or they drift apart.
 #
 # These are CHECKS, not quality. A file can pass every one of them and still be

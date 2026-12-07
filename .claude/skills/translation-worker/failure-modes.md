@@ -1849,10 +1849,11 @@ Part of the `translation-worker` skill (`SKILL.md`). Moved out of SKILL.md so th
   `waiting-on-god.uk`: drop `R.V.` where the words shown are Kulish (mined), and
   where the rendering follows the R.V. against Kulish (self_rendered) write
   `за англійським Переглянутим перекладом`.
-- **Articles: a translated row MUST carry `"source_type": "ai_unreviewed"`**
-  (after `related`, like every es/fr/ar file). `source_type` is create-only and
+- **Articles: a translated row MUST carry `"source_type": "ai_translation"`**
+  (after `related`, like every es/fr/ar file; `ai_unreviewed` before 2026-12-07,
+  and `tests_fixture` now fails that old value). `source_type` is create-only and
   the model default is `public_domain`, so #4724's 23 hi guides went live as
-  ORIGINALS with no review badge; migration 0186 re-gated them and
+  ORIGINALS; migration 0186 fixed them and
   `TranslatedArticleSourceTypeTests` now fails any translated article without it.
   Articles have no `translation_notes` kind — put the scripture tally in the PR.
 - **pt Bible on disk: ebible mirror `por_bpm` = `porbrbsl`** (public, USFM —

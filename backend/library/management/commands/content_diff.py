@@ -1,8 +1,7 @@
 """Show what actually changed in a content fixture, as prose.
 
-The review promise this serves: an AI translation ships ``ai_unreviewed`` until
-a human approves it. Reading a fixture diff in git is how that review is
-supposed to happen, and raw it is unreadable — a chapter body is one JSON line,
+Reading a fixture diff in git is how a content change gets checked, and raw
+it is unreadable — a chapter body is one JSON line,
 so a one-word fix prints 36 KB of escaped HTML with the change hidden inside
 (measured on ``humility-2.en.json``). Through here the same change is 1.3 KB and
 says "chapter 12, paragraph 2".

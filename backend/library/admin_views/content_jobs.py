@@ -504,7 +504,7 @@ class AdminContentEditJobsView(AdminAudited, APIView):
                 else "- Translated — an `AuthorTranslation` ships as files under "
                 f"`library/migrations/data/author_bios_{language}/` "
                 "(`<slug>.short.txt` + `<slug>.html`); `seed_author_translations` "
-                "upserts unreviewed rows from them on deploy. No new migration per "
+                "upserts the rows from them on deploy. No new migration per "
                 "batch — the files win.\n"
             )
             + "Filed from the Ochorus admin dashboard; ship via the normal PR flow."

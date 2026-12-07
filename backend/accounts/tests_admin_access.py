@@ -26,17 +26,17 @@ VERIFIED = {"email_verified": True}
 
 class AdminGrantModelTests(TestCase):
     def test_verb_ladder_and_language_scope(self):
-        g = AdminGrant.objects.create(email="a@b.com", capability=C.REVIEW, verb=V.ACT, languages="es")
+        g = AdminGrant.objects.create(email="a@b.com", capability=C.TRANSLATE, verb=V.ACT, languages="es")
         # act satisfies act / suggest / view; not approve.
-        self.assertTrue(AdminGrant.allows("a@b.com", C.REVIEW, V.VIEW, "es"))
-        self.assertTrue(AdminGrant.allows("a@b.com", C.REVIEW, V.ACT, "es"))
-        self.assertFalse(AdminGrant.allows("a@b.com", C.REVIEW, V.APPROVE, "es"))
+        self.assertTrue(AdminGrant.allows("a@b.com", C.TRANSLATE, V.VIEW, "es"))
+        self.assertTrue(AdminGrant.allows("a@b.com", C.TRANSLATE, V.ACT, "es"))
+        self.assertFalse(AdminGrant.allows("a@b.com", C.TRANSLATE, V.APPROVE, "es"))
         # wrong language, wrong capability, blank email.
-        self.assertFalse(AdminGrant.allows("a@b.com", C.REVIEW, V.ACT, "pt"))
+        self.assertFalse(AdminGrant.allows("a@b.com", C.TRANSLATE, V.ACT, "pt"))
         self.assertFalse(AdminGrant.allows("a@b.com", C.PUBLISH, V.ACT, "es"))
-        self.assertFalse(AdminGrant.allows("", C.REVIEW, V.VIEW, "es"))
+        self.assertFalse(AdminGrant.allows("", C.TRANSLATE, V.VIEW, "es"))
         # a non-language-scoped action (language=None) is covered by any grant.
-        self.assertTrue(AdminGrant.allows("a@b.com", C.REVIEW, V.ACT, None))
+        self.assertTrue(AdminGrant.allows("a@b.com", C.TRANSLATE, V.ACT, None))
         _ = g
 
     def test_all_languages_sentinel(self):
@@ -103,14 +103,14 @@ class MeRolesTests(TestCase):
     def test_granted_user_me_reports_scopes(self):
         u = User.objects.create(username="22222222-2222-2222-2222-222222222222", email="helper@ochorus.com")
         AdminGrant.objects.create(
-            email="helper@ochorus.com", capability=C.REVIEW, verb=V.ACT,
-            languages="es,pt", role_label="reviewer",
+            email="helper@ochorus.com", capability=C.TRANSLATE, verb=V.ACT,
+            languages="es,pt", role_label="translator",
         )
         self.client.force_authenticate(user=u, token=VERIFIED)
         data = self.client.get("/api/auth/me/").data
         self.assertTrue(data["is_admin"] is False)
-        self.assertEqual(data["roles"], ["reviewer"])
-        scope = next(s for s in data["scopes"] if s["capability"] == C.REVIEW)
+        self.assertEqual(data["roles"], ["translator"])
+        scope = next(s for s in data["scopes"] if s["capability"] == C.TRANSLATE)
         self.assertEqual(scope["verb"], V.ACT)
         self.assertEqual(scope["languages"], ["es", "pt"])
 
@@ -118,8 +118,8 @@ class MeRolesTests(TestCase):
 @override_settings(DEBUG=False, ADMIN_EMAILS={"super@ochorus.com"})
 class ScopeEnforcementTests(TestCase):
     """Regression guards for the fail-open the security review caught: a
-    language-scoped reviewer must not act on — or even see — another language,
-    including via the batch review POST that carries language per item."""
+    language-scoped admin must not act on another language, including through
+    a query string or a body naming a different language from the one acted on."""
 
     def setUp(self):
         from library.models import Author, Book, Chapter
@@ -129,51 +129,19 @@ class ScopeEnforcementTests(TestCase):
         self.helper = User.objects.create(
             username="33333333-3333-3333-3333-333333333333", email="es@ochorus.com"
         )
-        AdminGrant.objects.create(email="es@ochorus.com", capability=C.REVIEW, verb=V.ACT, languages="es")
+        AdminGrant.objects.create(email="es@ochorus.com", capability=C.AUDIT, verb=V.ACT, languages="es")
         author = Author.objects.create(slug="am", name="Andrew Murray")
         self.es = Book.objects.create(
             author=author, slug="humility", language="es", title="Humildad",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         Chapter.objects.create(book=self.es, order=1, title="Uno", body_html="<p>x</p>")
         self.pt = Book.objects.create(
             author=author, slug="humility", language="pt", title="Humildade",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         Chapter.objects.create(book=self.pt, order=1, title="Um", body_html="<p>x</p>")
         self.client.force_authenticate(user=self.helper, token=VERIFIED)
-
-    def test_batch_decision_cannot_touch_an_out_of_scope_language(self):
-        # The exact CRITICAL: a batch item in pt, no top-level language field.
-        self.client.post(
-            "/api/admin/review-queue/",
-            {"items": [{"kind": "book", "slug": "humility", "language": "pt"}], "outcome": "approved"},
-            format="json",
-        )
-        self.pt.refresh_from_db()
-        self.assertEqual(self.pt.source_type, self.Book.SourceType.AI_UNREVIEWED)  # NOT flipped
-
-    def test_in_scope_language_is_recorded(self):
-        from library.models import ReviewOutcome
-
-        self.client.post(
-            "/api/admin/review-queue/",
-            {"items": [{"kind": "book", "slug": "humility", "language": "es"}], "outcome": "approved"},
-            format="json",
-        )
-        # In scope → the decision is recorded. This reviewer holds review:act (not
-        # approve), so it's PROVISIONAL: recorded but not yet flipped — an approver
-        # confirms the flip (see tests_provisional_review).
-        outcome = ReviewOutcome.objects.get(kind="book", slug="humility", language="es")
-        self.assertTrue(outcome.is_provisional)
-        self.es.refresh_from_db()
-        self.assertEqual(self.es.source_type, self.Book.SourceType.AI_UNREVIEWED)
-
-    def test_get_queue_is_filtered_to_the_reviewers_languages(self):
-        res = self.client.get("/api/admin/review-queue/")
-        langs = {r["language"] for r in res.data["results"]}
-        self.assertIn("es", langs)
-        self.assertNotIn("pt", langs)
 
     def test_publish_without_a_resolvable_language_fails_closed(self):
         # HIGH: a language-scoped publish endpoint must deny when no language is
@@ -187,13 +155,13 @@ class ScopeEnforcementTests(TestCase):
         # in-scope language must not smuggle a DELETE on another language past
         # the gate.
         res = self.client.delete(
-            "/api/admin/review-queue/verse/?language=pt&kind=book&slug=humility&reference=John+3:16",
+            "/api/admin/audit/dismiss/?check=giant_chapters&book=humility&language=pt&ref=1",
             {"language": "es"},
             format="json",
         )
         self.assertEqual(res.status_code, 403)
         res = self.client.delete(
-            "/api/admin/review-queue/verse/?language=es&kind=book&slug=humility&reference=John+3:16",
+            "/api/admin/audit/dismiss/?check=giant_chapters&book=humility&language=es&ref=1",
         )
         self.assertNotEqual(res.status_code, 403)
 
@@ -205,13 +173,13 @@ class AdminGrantsCommandTests(TestCase):
         return out.getvalue()
 
     def test_grant_role_creates_the_preset_rows(self):
-        self._run("grant", "--email", "r@ochorus.com", "--role", "reviewer", "--languages", "es,pt")
+        self._run("grant", "--email", "r@ochorus.com", "--role", "contributor", "--languages", "es,pt")
         rows = AdminGrant.objects.filter(email="r@ochorus.com")
         self.assertTrue(rows.exists())
-        self.assertTrue(all(r.role_label == "reviewer" for r in rows))
-        review = rows.get(capability=C.REVIEW)
-        self.assertEqual(review.verb, V.ACT)
-        self.assertEqual(review.languages, "es,pt")
+        self.assertTrue(all(r.role_label == "contributor" for r in rows))
+        translate = rows.get(capability=C.TRANSLATE)
+        self.assertEqual(translate.verb, V.SUGGEST)
+        self.assertEqual(translate.languages, "es,pt")
 
     def test_language_admin_gets_a_read_only_language_cockpit(self):
         # The language_admin preset grants LANGUAGE_ADMIN at VIEW — so a language
@@ -229,7 +197,7 @@ class AdminGrantsCommandTests(TestCase):
         self.assertFalse(grant.covers_language("es"))
 
     def test_revoke_removes_grants(self):
-        AdminGrant.objects.create(email="r@ochorus.com", capability=C.REVIEW, verb=V.ACT)
+        AdminGrant.objects.create(email="r@ochorus.com", capability=C.TRANSLATE, verb=V.ACT)
         self._run("revoke", "--email", "r@ochorus.com")
         self.assertFalse(AdminGrant.objects.filter(email="r@ochorus.com").exists())
 
@@ -238,13 +206,13 @@ class AdminGrantsCommandTests(TestCase):
         from django.core.management.base import CommandError
 
         with self.assertRaises(CommandError):
-            self._run("grant", "--email", "super@ochorus.com", "--role", "reviewer")
+            self._run("grant", "--email", "super@ochorus.com", "--role", "contributor")
 
 
 @override_settings(DEBUG=False, ADMIN_EMAILS={"super@ochorus.com"})
 class LanguageAdminRestrictionTests(TestCase):
     """The founder decision (2026-09-21): a language admin (any non-super admin)
-    reviews content but does not queue translations, import documents, run the
+    checks content but does not queue translations, import documents, run the
     reader-email section, or see reader emails in the clear. Each lever is gated
     server-side, not merely hidden in the SPA — this exercises the gate."""
 

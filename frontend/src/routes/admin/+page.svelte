@@ -100,12 +100,6 @@
 			rows.push({ tier: 'critical', value: fmt(att.empty_chapters), big: true, label: 'Empty chapters', why: 'Published chapters with no body text.', href: '/content/audit' });
 		if (att.empty_books)
 			rows.push({ tier: 'critical', value: fmt(att.empty_books), big: true, label: 'Books with no chapters', why: 'A published book that opens to nothing.', href: '/content/audit' });
-		if (att.unreviewed_translations) {
-			// The review queue's age rides on its own row rather than repeating it.
-			const review = att.queues?.find((q) => q.key === 'review');
-			const age = review && review.oldest_days >= 1 ? ` The oldest has waited ${review.oldest_days} day${review.oldest_days === 1 ? '' : 's'}.` : '';
-			rows.push({ tier: 'backlog', value: fmt(att.unreviewed_translations), big: true, label: 'AI translations awaiting review', why: `AI translations a native speaker has not yet checked. Readers never see this state.${age}`, href: '/languages/review' });
-		}
 		if (att.searches.zero_30d)
 			rows.push({ tier: 'demand', value: fmt(att.searches.zero_30d), big: true, label: 'Searches that found nothing · 30d', why: `Readers asked; the library had no answer — ${Math.round(att.searches.zero_rate * 100)}% of searches.`, href: '/crm/search' });
 		for (const l of att.languages_missing_books)
@@ -125,7 +119,7 @@
 			: q.oldest_days < 1
 				? 'oldest from today'
 				: `oldest waiting ${q.oldest_days} day${q.oldest_days === 1 ? '' : 's'}`;
-	const stripQueues = $derived((att?.queues ?? []).filter((q) => q.key !== 'review'));
+	const stripQueues = $derived(att?.queues ?? []);
 	const scopeLabel = $derived(
 		att?.scope ? `In your languages: ${att.scope.map((c) => localeName(c)).join(', ') || 'none'}` : ''
 	);
@@ -193,11 +187,6 @@
 			? [
 					{ label: 'unpublished books', n: stats.attention.unpublished_books, href: '/content/unpublished' },
 					{ label: 'unpublished sermons', n: stats.attention.unpublished_sermons, href: '/content/unpublished' },
-					{
-						label: 'unreviewed AI translations',
-						n: stats.attention.unreviewed_translations,
-						href: '/languages/review'
-					},
 					{ label: 'authors without a bio', n: stats.attention.authors_without_bio, href: '/content/authors-without-bio' },
 					// The audit lists the empty chapters themselves (integrity check).
 					{ label: 'empty chapters', n: stats.attention.empty_chapters, href: '/content/audit' }
@@ -417,8 +406,7 @@
 									<td class="px-4 py-3 text-right tabular-nums">{fmt(l.words)}</td>
 									<td class="px-4 py-3 text-small text-muted">
 										{#if l.source_types.public_domain}<span title="Public domain">PD {l.source_types.public_domain}</span>{/if}
-										{#if l.source_types.ai_reviewed}<span class="ml-2" title="AI reviewed">AI✓ {l.source_types.ai_reviewed}</span>{/if}
-										{#if l.source_types.ai_unreviewed}<span class="ml-2 text-warning" title="AI unreviewed">AI· {l.source_types.ai_unreviewed}</span>{/if}
+										{#if l.source_types.ai_translation}<span class="ml-2" title="AI translation">AI {l.source_types.ai_translation}</span>{/if}
 									</td>
 								</tr>
 							{/each}
@@ -429,8 +417,7 @@
 				     per-cell hover titles, matching the coverage matrix. -->
 				<p class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-micro text-muted">
 					<span><span class="text-text">PD</span> public domain</span>
-					<span><span class="text-accent">AI✓</span> AI reviewed</span>
-					<span><span class="text-warning">AI·</span> AI unreviewed</span>
+					<span><span class="text-text">AI</span> AI translation</span>
 					<span><span class="text-warning">+N</span> queued to translate</span>
 				</p>
 				<!-- Starting a language begins here: the row is what the translate_*
@@ -459,9 +446,6 @@
 							<span class="text-muted">Author bio translations</span>
 							<span class="font-semibold tabular-nums text-text">
 								{fmt(s.author_translations.total)}
-								<span class="text-small font-normal text-muted"
-									>({fmt(s.author_translations.reviewed)} reviewed)</span
-								>
 							</span>
 						</li>
 					</ul>

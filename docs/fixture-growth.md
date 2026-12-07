@@ -111,9 +111,7 @@ Neither is size, and neither needs the fixture restructured.
 as that entire line removed and re-added. Measured on `humility-2.en.json`: a
 one-word fix printed **36 KB** of escaped HTML with the change buried in it
 (`--word-diff` only got it to 24 KB). Nobody reviews that, which is the wrong
-outcome for a pipeline whose whole premise is that a human approves AI
-translations before they ship (`source_type=ai_unreviewed` until someone runs
-`approve_translation`).
+outcome for content a person should be able to read in a pull request.
 
 Fixed by rendering fixtures as prose rather than by moving them:
 `library/content_prose.py` emits one numbered line per paragraph. The same

@@ -84,8 +84,7 @@ const BASIC_SORTS = { title: 'Title', newest: 'Newest', updated: 'Recently chang
 
 export const SOURCE_LABELS: Record<SourceType, string> = {
 	public_domain: 'Public domain',
-	ai_reviewed: 'AI · reviewed',
-	ai_unreviewed: 'AI · unreviewed'
+	ai_translation: 'AI translation'
 };
 
 const enc = encodeURIComponent;

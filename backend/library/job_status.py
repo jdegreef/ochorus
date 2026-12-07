@@ -15,9 +15,9 @@ recorded in two places, and this module reads both:
   in the PR title.
 * **This database**: the translated edition existing is the only proof the job
   shipped — a closed issue is not, since the merge (and the deploy) come after
-  it. ``source_type`` / ``reviewed`` then say whether the founder approved it.
+  it.
 
-So the database wins: an edition that exists is *review* or *done* whatever
+So the database wins: an edition that exists is *done* whatever
 GitHub says (a worker has left an issue open after shipping). "Exists" means
 shipped — merged and deployed — not necessarily visible: a language that isn't
 live yet still hides it from readers. An issue that is closed with no edition is
@@ -48,12 +48,11 @@ IN_PROGRESS = "in_progress"
 STALLED = "stalled"
 PR_OPEN = "pr_open"  # issue closed, its PR open: waiting on CI or a merge
 CLOSED = "closed"  # issue closed, no open PR, edition not live: a deploy pending, or not planned
-REVIEW = "review"  # live as an AI translation, awaiting approval
-DONE = "done"  # approved — or live, for a type with no approval step
+DONE = "done"  # the translated edition exists
 UNKNOWN = "unknown"  # no edition, and GitHub couldn't be read
-STATUSES = (QUEUED, IN_PROGRESS, STALLED, PR_OPEN, CLOSED, REVIEW, DONE, UNKNOWN)
-#: What waits on a person: a merge, a job that closed without shipping, an approval.
-NEEDS_ME = (PR_OPEN, CLOSED, REVIEW)
+STATUSES = (QUEUED, IN_PROGRESS, STALLED, PR_OPEN, CLOSED, DONE, UNKNOWN)
+#: What waits on a person: a merge, or a job that closed without shipping.
+NEEDS_ME = (PR_OPEN, CLOSED)
 
 #: How long one read of the open queue is reused. The page is reloaded on every
 #: filter change; the queue moves on the scale of minutes. When GitHub fails, the
@@ -155,40 +154,37 @@ def forget_queue() -> None:
 
 
 def _editions(keys: set[Key]) -> dict[Key, str]:
-    """REVIEW or DONE for each key whose translated edition exists."""
+    """DONE for each key whose translated edition exists."""
     by_type: dict[str, set[str]] = {}
     for type_, slug, _ in keys:
         by_type.setdefault(type_, set()).add(slug)
     found: dict[Key, str] = {}
 
     def mark(type_, rows):
-        for slug, lang, reviewed in rows:
+        for slug, lang in rows:
             if (type_, slug, lang) in keys:
-                found[(type_, slug, lang)] = DONE if reviewed else REVIEW
+                found[(type_, slug, lang)] = DONE
 
     for type_, model in (("book", Book), ("sermon", Sermon), ("article", Article)):
         if slugs := by_type.get(type_):
-            rows = model.objects.filter(slug__in=slugs).values_list("slug", "language", "source_type")
-            unreviewed = Book.SourceType.AI_UNREVIEWED
-            mark(type_, ((s, lang, st != unreviewed) for s, lang, st in rows))
+            mark(type_, model.objects.filter(slug__in=slugs).values_list("slug", "language"))
     if slugs := by_type.get("plan"):
-        rows = Plan.objects.filter(slug__in=slugs).values_list("slug", "language")
-        mark("plan", ((s, lang, True) for s, lang in rows))
+        mark("plan", Plan.objects.filter(slug__in=slugs).values_list("slug", "language"))
     if slugs := by_type.get("bio"):
         rows = (
             AuthorTranslation.objects.filter(author__slug__in=slugs)
             .exclude(bio_html="")
-            .values_list("author__slug", "language", "reviewed")
+            .values_list("author__slug", "language")
         )
         mark("bio", rows)
     if slugs := by_type.get("topic"):
         # A shelf is live in a language once it has a title (jobs.py says why).
-        rows = (
+        mark(
+            "topic",
             TopicTranslation.objects.filter(topic__slug__in=slugs)
             .exclude(title="")
-            .values_list("topic__slug", "language")
+            .values_list("topic__slug", "language"),
         )
-        mark("topic", ((s, lang, True) for s, lang in rows))
     return found
 
 

@@ -71,14 +71,7 @@ def mark_translations_stale(author) -> list[str]:
     translation of it describes text that no longer exists, and nothing else
     records that.
 
-    Sets `source_stale`, NOT `reviewed=False`. Clearing `reviewed` is the
-    obvious-looking move and it destroys data: `seed_author_translations` treats
-    `reviewed` as "an approver owns this wording, don't overwrite it", and it
-    runs LATER in the same release (`release.py`: seed_books → seed_sermons →
-    seed_author_translations). So a re-gated row loses its protection and the
-    approver's wording is replaced by the repo's AI text, in the same deploy,
-    silently. Verified before this was written. The two facts are independent:
-    a translation can be both approved and stale.
+    Sets `source_stale`, a flag of its own, and leaves the wording alone.
 
     Only rows with a non-empty `bio` are flagged, and already-flagged rows are
     skipped, so re-runs write nothing. Readers see no change; the flag surfaces

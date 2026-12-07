@@ -42,7 +42,7 @@ class ChapterBatchTests(TestCase):
             )
         Book.objects.create(
             author=author, slug="w", language="es", title="Una obra",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         Book.objects.create(
             author=author, slug="w", language=MODERN_LANGUAGE, title="A Work"
@@ -161,14 +161,14 @@ class IndexedLanguagesTests(TestCase):
         en = Book.objects.create(author=author, slug="x", language="en", title="X")
         Chapter.objects.create(book=en, order=1, title="One", body_html="<p>a</p>")
         for lang, source in [
-            ("es", Book.SourceType.AI_REVIEWED),
+            ("es", Book.SourceType.AI_TRANSLATION),
             ("fr", Book.SourceType.PUBLIC_DOMAIN),
-            ("sw", Book.SourceType.AI_UNREVIEWED),
+            ("sw", Book.SourceType.AI_TRANSLATION),
         ]:
             Book.objects.create(author=author, slug="x", language=lang, title="X", source_type=source)
         Book.objects.create(
             author=author, slug="x", language="pt", title="X",
-            source_type=Book.SourceType.AI_REVIEWED, is_published=False,
+            source_type=Book.SourceType.AI_TRANSLATION, is_published=False,
         )
         res = APIClient().get("/api/library/books/x/chapters/1/?language=en")
         self.assertEqual(res.status_code, 200)
@@ -186,7 +186,7 @@ class IndexedLanguagesTests(TestCase):
         Chapter.objects.create(book=en, order=2, title="Psalm 1", body_html="<p>a</p>")
         Book.objects.create(
             author=owb, slug="psalms", language="es", title="Salmos", series=bible,
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         res = APIClient().get("/api/library/books/psalms/chapters/2/?language=en")
         self.assertEqual(res.status_code, 200)

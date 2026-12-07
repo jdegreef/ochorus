@@ -133,8 +133,7 @@ EXPORT_PILOT = frozenset({
     ("samuel-ajayi-crowther-a-life-teens", "en"),
     # Their translations. Still imprint-authored (the parent author is kept), so
     # still no About the Author page and no export bio in any language; each
-    # attribution opens "© Ochorus" in its own language, and each is
-    # ai_unreviewed, so its colophon carries the awaiting-review notice.
+    # attribution opens "© Ochorus" in its own language.
     ("c-s-lewis-a-life-children", "es"),
     ("c-s-lewis-a-life-children", "fr"),
     ("c-s-lewis-a-life-children", "pt"),

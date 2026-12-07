@@ -39,7 +39,6 @@
 	const COMPONENTS: Record<HealthScoreKey, { label: string; hint: string }> = {
 		readiness: { label: 'Readiness', hint: 'share of the go-live checks met' },
 		coverage: { label: 'Coverage', hint: 'share of the English shelf that exists here' },
-		review: { label: 'Review', hint: 'share of translations a human has confirmed' },
 		engagement: { label: 'Engagement', hint: 'readers' }
 	};
 
@@ -122,7 +121,7 @@
 			</header>
 
 			<!-- The whole portfolio at a glance, before the per-language detail. -->
-			<section aria-label="Summary" class="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
+			<section aria-label="Summary" class="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
 				<div class="rounded-card border border-border bg-surface px-3 py-2">
 					<p class="text-micro text-muted">Live</p>
 					<p class="text-h3 tabular-nums">{sum.live} <span class="text-small text-muted">of {sum.translations}</span></p>
@@ -131,13 +130,6 @@
 					<p class="text-micro text-muted">Median score</p>
 					<p class="text-h3 tabular-nums">{sum.median ?? '—'}</p>
 				</div>
-				<a
-					href="/languages/review"
-					class="rounded-card border border-border bg-surface px-3 py-2 hover:border-accent"
-				>
-					<p class="text-micro text-muted">Awaiting review</p>
-					<p class="text-h3 tabular-nums {sum.awaitingReview ? 'text-warning' : ''}">{fmt(sum.awaitingReview)}</p>
-				</a>
 				<div class="rounded-card border border-border bg-surface px-3 py-2">
 					<p class="text-micro text-muted">Blocked from go-live</p>
 					<p class="text-h3 tabular-nums {sum.blocked.length ? 'text-warning' : ''}">{sum.blocked.length}</p>
@@ -155,9 +147,6 @@
 					<span class="rounded-full bg-accent-soft px-2 py-0.5 text-micro text-accent">source</span>
 					<a href="/languages/{s.code}" class="font-semibold text-text hover:text-accent">{s.name}</a>
 					<span class="text-small tabular-nums text-muted">{@render contentLine(s, data.reader_window_days)}</span>
-					{#if s.content.unreviewed_books}
-						<span class="text-small text-warning">{fmt(s.content.unreviewed_books)} awaiting review</span>
-					{/if}
 				</div>
 			{/each}
 

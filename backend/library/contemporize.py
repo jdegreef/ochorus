@@ -7,8 +7,7 @@ Design (see also .claude/skills/contemporize-book/SKILL.md):
   a distinct content language ``en-modern``. The original English row is never
   touched, so a reader can always fall back to the authentic text. This reuses
   the exact ``(slug, language)`` shape the translation pipeline already uses.
-- Two passes share one review workflow (``source_type`` ai_unreviewed →
-  ai_reviewed via ``manage.py approve_translation``):
+- Two passes, both shipping ``source_type`` ai_translation:
 
     * LIGHT — deterministic, no model, no API key. A high-precision map of
       archaic pronouns, verb forms and obsolete spellings. Precision over

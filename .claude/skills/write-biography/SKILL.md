@@ -179,14 +179,6 @@ force if every paragraph is a box.
    re-translates on its own — the wording is untouched and `translate_author`
    still needs `--force` — so treat that log line as a to-do.
 
-   **Never signal this by clearing `reviewed`.** That field also tells
-   `seed_author_translations` "an approver owns this wording, don't overwrite
-   it", and it runs LATER in the same release (`seed_books` → `seed_sermons` →
-   `seed_author_translations`). Clearing it drops the protection, so the same
-   deploy replaces the native reviewer's text with the repo's AI translation —
-   silently. That bug was written, measured doing exactly this, and replaced
-   with the separate `source_stale` flag; the two facts are independent.
-
    To REPLACE a non-empty `photo_url`, write a data migration anchored on the
    exact previous value (`Author.objects.filter(slug=SLUG,
    photo_url=OLD).update(photo_url=NEW)`), and set it in `authors.json` too.

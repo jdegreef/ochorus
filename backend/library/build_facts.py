@@ -13,13 +13,9 @@ nowhere in the repo:
   admin at all (``seed_languages`` never touches those).
 * ``is_published`` on books, sermons, articles — an admin publish toggle or an
   urgent copyright unpublish.
-* ``source_type`` on the same — review approval (``approve_translation``, the
-  review queue). Never shown to readers, but it decides which translated
+* ``source_type`` on the same — create-only in the seeds, and it decides which
   chapters the sitemap and hreflang offer to search engines.
 * ``Quote.reviewed`` — ``approve_quotes`` and takedowns in the live DB.
-* ``AuthorTranslation`` rows a native reviewer approved: ``seed_author_translations``
-  never rewrites their wording, so production keeps the approved text while the
-  repo's file may have moved on.
 * ``is_published`` on plans and topics, for completeness (create-only in their
   seeds too).
 
@@ -39,7 +35,6 @@ from django.utils import timezone
 
 from .models import (
     Article,
-    AuthorTranslation,
     Book,
     Language,
     Plan,
@@ -47,7 +42,6 @@ from .models import (
     Sermon,
     Topic,
 )
-from .sanitize import clean_bio_html
 
 FORMAT = "ochorus-build-facts"
 VERSION = 1
@@ -104,22 +98,6 @@ def export_facts() -> dict:
     ]
     facts["quotes"] = [
         list(row) for row in Quote.objects.order_by("slug").values_list("slug", "reviewed")
-    ]
-    # Only REVIEWED rows: an unreviewed row's text is whatever the repo's file
-    # says, which the local seed reproduces by itself. A reviewed row's text is
-    # the approver's, and the seed deliberately never rewrites it.
-    facts["reviewed_author_translations"] = [
-        {
-            "author": tr.author.slug,
-            "language": tr.language,
-            "bio": tr.bio,
-            "bio_html": tr.bio_html,
-            "faq": tr.faq,
-            "source_stale": tr.source_stale,
-        }
-        for tr in AuthorTranslation.objects.filter(reviewed=True)
-        .select_related("author")
-        .order_by("author__slug", "language")
     ]
     return facts
 
@@ -217,26 +195,4 @@ def apply_facts(facts: dict) -> dict:
     _apply_flags(Topic, facts.get("topics") or [], ("slug",), ("is_published",), report, "topics")
     _apply_flags(Quote, facts.get("quotes") or [], ("slug",), ("reviewed",), report, "quotes")
 
-    changed = 0
-    missing = []
-    for row in facts.get("reviewed_author_translations") or []:
-        n = AuthorTranslation.objects.filter(
-            author__slug=row["author"], language=row["language"]
-        ).update(
-            reviewed=True,
-            bio=row.get("bio", ""),
-            # Sanitized at this write path like every other (backend/CLAUDE.md);
-            # the export came from a DB that already holds clean HTML, so this
-            # changes entity spelling at most, never what renders.
-            bio_html=clean_bio_html(row.get("bio_html") or ""),
-            faq=row.get("faq") or [],
-            source_stale=bool(row.get("source_stale")),
-        )
-        if n:
-            changed += n
-        else:
-            missing.append(f"{row['author']}:{row['language']}")
-    report["changed"]["reviewed_author_translations"] = changed
-    if missing:
-        report["missing"]["reviewed_author_translations"] = missing
     return report

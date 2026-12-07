@@ -89,7 +89,7 @@ describe('old /admin links', () => {
 		expect(legacyAdminPath('/admin/authors-without-bio')).toBe('/content/authors-without-bio');
 		expect(legacyAdminPath('/admin/language-health')).toBe('/languages/health');
 		expect(legacyAdminPath('/admin/languages/sw')).toBe('/languages/sw');
-		expect(legacyAdminPath('/admin/review')).toBe('/languages/review');
+		expect(legacyAdminPath('/admin/review')).toBe('/languages/coverage');
 		expect(legacyAdminPath('/admin/users/abc')).toBe('/crm/users/abc');
 		expect(legacyAdminPath('/admin/emails/flows/3')).toBe('/crm/emails/flows/3');
 	});

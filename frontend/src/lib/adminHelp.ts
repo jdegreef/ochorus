@@ -39,18 +39,6 @@ export const ABILITIES: Ability[] = [
 	},
 	{ label: 'File title-fix jobs', capability: 'content_edit', verb: 'suggest' },
 	{
-		label: 'Record review decisions',
-		capability: 'review',
-		verb: 'act',
-		href: '/languages/review'
-	},
-	{
-		label: 'Confirm other people’s reviews',
-		capability: 'review',
-		verb: 'approve',
-		href: '/languages/review'
-	},
-	{
 		label: 'Publish or unpublish editions',
 		capability: 'publish',
 		verb: 'act'

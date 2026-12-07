@@ -36,7 +36,7 @@ class BuildFactsRoundTripTests(TestCase):
         )
         self.book_es = Book.objects.create(
             author=self.author, slug="with-christ", language="es", title="Con Cristo",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         self.sermon = Sermon.objects.create(
             author=self.author, slug="a-sermon", language="en", title="A sermon"
@@ -56,7 +56,7 @@ class BuildFactsRoundTripTests(TestCase):
         Language.objects.filter(code="es").update(native_name="Español (editado)")
         Language.objects.create(code="zz", name="Test", native_name="Testish",
                                 status=Language.Status.LIVE, sort_order=99)
-        Book.objects.filter(pk=self.book_es.pk).update(source_type=Book.SourceType.AI_REVIEWED)
+        Book.objects.filter(pk=self.book_es.pk).update(source_type=Book.SourceType.AI_TRANSLATION)
         Sermon.objects.filter(pk=self.sermon.pk).update(is_published=False)
         Quote.objects.filter(pk=self.quote.pk).update(reviewed=True)
         AuthorTranslation.objects.filter(pk=self.bio.pk).update(
@@ -68,7 +68,7 @@ class BuildFactsRoundTripTests(TestCase):
         Language.objects.filter(code="ar").update(status=Language.Status.DRAFT)
         Language.objects.filter(code="es").update(native_name="Español")
         Language.objects.filter(code="zz").delete()
-        Book.objects.filter(pk=self.book_es.pk).update(source_type=Book.SourceType.AI_UNREVIEWED)
+        Book.objects.filter(pk=self.book_es.pk).update(source_type=Book.SourceType.AI_TRANSLATION)
         Sermon.objects.filter(pk=self.sermon.pk).update(is_published=True)
         Quote.objects.filter(pk=self.quote.pk).update(reviewed=False)
         AuthorTranslation.objects.filter(pk=self.bio.pk).update(
@@ -87,7 +87,7 @@ class BuildFactsRoundTripTests(TestCase):
         self.assertEqual(Language.objects.get(code="zz").status, Language.Status.LIVE)
         self.assertIn("zz", report["languages"]["created"])
         self.book_es.refresh_from_db()
-        self.assertEqual(self.book_es.source_type, Book.SourceType.AI_REVIEWED)
+        self.assertEqual(self.book_es.source_type, Book.SourceType.AI_TRANSLATION)
         self.sermon.refresh_from_db()
         self.assertFalse(self.sermon.is_published)
         self.quote.refresh_from_db()

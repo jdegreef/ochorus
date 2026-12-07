@@ -15,9 +15,7 @@ existing `<slug>.<lang>.json` in the same PR:
   existing file, keeping its formatting (`content_fixtures.render_rows` if the
   file round-trips through it, else match what's there) with
   `body_text`/`word_count` derived as in `book.md`.
-- Don't touch the book row, existing chapters, `source_type` or the cover. If an
-  edition is already reviewed, say in the PR that it now holds unreviewed
-  chapters.
+- Don't touch the book row, existing chapters, `source_type` or the cover.
 - Open `book:<slug> -> <lang>` jobs for languages WITHOUT an edition are
   unaffected — they translate from the English fixture as it stands.
 - The ordinary double-ship guard still holds for queue jobs: an existing

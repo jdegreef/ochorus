@@ -61,8 +61,8 @@ class AdminAudited:
     audit_action: str = ""
 
     def audit_action_for(self, request) -> str:
-        """Which action this request is. Overridden where one view has two —
-        the review queue decides on POST and undoes on DELETE."""
+        """Which action this request is. Overridden where one view has two
+        (one action on POST, its undo on DELETE)."""
         return self.audit_action
 
     def audit_entry(self, request, response) -> tuple[str, dict]:

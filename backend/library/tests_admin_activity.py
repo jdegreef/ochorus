@@ -348,11 +348,11 @@ class AdminActivityJobStatusTests(TestCase):
         Book.objects.create(author=self.author, slug="grace", title="Grace Abounding")
         # Live, unreviewed / approved editions.
         Book.objects.create(
-            author=self.author, slug="grace", language="es", title="Gracia", source_type="ai_unreviewed"
+            author=self.author, slug="grace", language="es", title="Gracia", source_type="ai_translation"
         )
         Book.objects.create(
             author=self.author, slug="holy-war", language="fr", title="La guerre sainte",
-            source_type="ai_reviewed",
+            source_type="ai_translation",
         )
         for target in (
             "book:grace:es",  # live, unreviewed
@@ -449,7 +449,7 @@ class AdminActivityJobStatusTests(TestCase):
         self.assertEqual(
             status,
             {
-                "book:grace:es": "review",
+                "book:grace:es": "done",
                 "book:holy-war:fr": "done",
                 "book:pilgrim:de": "queued",
                 "book:pilgrim:fr": "in_progress",
@@ -466,7 +466,7 @@ class AdminActivityJobStatusTests(TestCase):
             jobs["by_status"],
             {
                 "queued": 1, "in_progress": 1, "stalled": 1, "pr_open": 0, "closed": 1,
-                "review": 1, "done": 1, "unknown": 0,
+                "done": 2, "unknown": 0,
             },
         )
 
@@ -474,10 +474,8 @@ class AdminActivityJobStatusTests(TestCase):
         stalled = self._get(job_status="stalled")
         self.assertEqual([a["target"] for a in stalled["actions"]], ["book:pilgrim:sw"])
         mine = self._get(job_status="needs_me")
-        self.assertEqual(
-            sorted(a["target"] for a in mine["actions"]), ["book:grace:es", "book:pilgrim:am"]
-        )
-        self.assertEqual(mine["total"], 2)
+        self.assertEqual([a["target"] for a in mine["actions"]], ["book:pilgrim:am"])
+        self.assertEqual(mine["total"], 1)
 
     def test_github_down_marks_unshipped_jobs_unknown(self):
         import requests
@@ -488,7 +486,7 @@ class AdminActivityJobStatusTests(TestCase):
             data = self.client.get("/api/admin/activity/").data
         status = {a["target"]: a.get("job_status") for a in data["actions"]}
         # The database still knows what shipped; the rest isn't guessed at.
-        self.assertEqual(status["book:grace:es"], "review")
+        self.assertEqual(status["book:grace:es"], "done")
         self.assertEqual(status["book:holy-war:fr"], "done")
         self.assertEqual(status["book:pilgrim:de"], "unknown")
         self.assertEqual(data["summary"]["jobs"]["github"], "down")

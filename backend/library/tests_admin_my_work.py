@@ -6,7 +6,6 @@ import uuid
 
 from django.contrib.auth import get_user_model
 from django.test import TestCase
-from django.utils import timezone
 from rest_framework.test import APIClient
 
 from accounts.admin_roles import apply_grant
@@ -14,19 +13,19 @@ from accounts.models import UserProfile
 from emails.models import Broadcast, BroadcastStatus
 from feedback.models import Feedback
 
-from .models import AdminAction, ReviewOutcome
+from .models import AdminAction
 
 User = get_user_model()
 VERIFIED = {"email_verified": True}
 MAIKA = "maika@example.com"
-REV = "rev@example.com"
+REV = "contrib@example.com"
 
 
 class MyWorkTests(TestCase):
     def setUp(self):
         self.client = APIClient()
         apply_grant(MAIKA, role="content_admin")
-        apply_grant(REV, role="reviewer", languages="es")
+        apply_grant(REV, role="contributor", languages="es")
         self.maika = User.objects.create(username="m", email=MAIKA)
         self.rev = User.objects.create(username="r", email=REV)
         reader = UserProfile.objects.create(
@@ -46,22 +45,6 @@ class MyWorkTests(TestCase):
             status="done",
         )
         Feedback.objects.create(submitter=reader, category="language", body="Not mine")
-        ReviewOutcome.objects.create(
-            kind="book",
-            slug="humility",
-            language="es",
-            outcome="approved",
-            reviewer=REV,
-        )
-        ReviewOutcome.objects.create(
-            kind="book",
-            slug="prayer",
-            language="es",
-            outcome="approved",
-            reviewer=REV,
-            confirmed_by=MAIKA,
-            confirmed_at=timezone.now(),
-        )
         draft = Broadcast.objects.create(
             name="Advent letter", status=BroadcastStatus.DRAFT
         )
@@ -81,17 +64,15 @@ class MyWorkTests(TestCase):
             s["key"]: [i["label"] for i in s["items"]] for s in res.data["sections"]
         }
 
-    def test_a_content_admin_sees_their_feedback_confirmations_and_emails(self):
+    def test_a_content_admin_sees_their_feedback_and_emails(self):
         s = self._sections(self.maika)
         self.assertEqual(s["feedback"], ["Typo in ch 3"])
-        self.assertEqual(s["confirm"], ["humility (es): approved"])
         self.assertEqual(s["emails"], ["Advent letter"])
-        self.assertNotIn("proposed", s)  # Maika proposed nothing
+        self.assertNotIn("confirm", s)  # no review queue any more
+        self.assertNotIn("proposed", s)
 
-    def test_a_reviewer_sees_their_own_proposal_waiting_and_nothing_to_confirm(self):
+    def test_a_contributor_without_those_grants_sees_neither(self):
         s = self._sections(self.rev)
-        self.assertEqual(s["proposed"], ["humility (es): approved"])
-        self.assertNotIn("confirm", s)  # review:act can't confirm
         self.assertNotIn("emails", s)  # no email grant
         self.assertNotIn("feedback", s)  # no feedback grant
 

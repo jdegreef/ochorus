@@ -38,7 +38,7 @@ class JobsBoardTests(TestCase):
             slug="prayer",
             language="sw",
             title="Pamoja na Kristo",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
 
     def setUp(self):

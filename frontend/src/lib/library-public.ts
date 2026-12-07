@@ -33,14 +33,12 @@ export interface Author {
  *  endpoint (BookDetail.author, AuthorDetail, AuthorBio). */
 export type CardAuthor = Omit<Author, 'bio'>;
 
-export type SourceType = 'public_domain' | 'ai_reviewed' | 'ai_unreviewed';
+export type SourceType = 'public_domain' | 'ai_translation';
 
 /**
  * Whether a work reached this language by translation rather than being written
- * in it. Both AI states count. The review state (`ai_unreviewed` vs
- * `ai_reviewed`) is not surfaced to readers — it drives the admin review
- * dashboard only — so this predicate now feeds just the shelf's source filter,
- * which segments a mixed shelf into "Original" and "Translated".
+ * in it. It feeds the shelf's source filter, which segments a mixed shelf into
+ * "Original" and "Translated".
  */
 export const isTranslated = (sourceType: SourceType): boolean =>
 	sourceType !== 'public_domain';
@@ -462,8 +460,8 @@ export interface Chapter {
 	book_slug: string;
 	author_name: string;
 	author_slug: string;
-	/** This edition's review state, so the reader can badge an unreviewed AI
-	 * translation (chapters are per-language rows under a per-language Book).
+	/** This edition's source: an original or an AI translation (chapters are
+	 * per-language rows under a per-language Book).
 	 * Optional: a chapter page prerendered before the API served the field
 	 * bakes it absent, and an absent value must read as "not translated". */
 	source_type?: SourceType;
@@ -956,8 +954,8 @@ export interface AuthorDetail extends AuthorBio {
 	 *  only of them), for the page's "a day at a time" card. Optional: a
 	 *  prerender against an older API omits it. */
 	plan?: { slug: string; title: string; day_count: number } | null;
-	/** How the bio in the requested language got here — badge an unreviewed AI
-	 * translation. "public_domain" for the source-language original (no badge).
+	/** How the bio in the requested language got here: "public_domain" for the
+	 * source-language original, "ai_translation" otherwise.
 	 * Optional for the same prerender-before-API reason as Chapter.source_type. */
 	bio_source_type?: SourceType;
 	books: BookSummary[];
@@ -1343,9 +1341,8 @@ export interface ArticleSummary {
 	meta_title: string;
 	/** Standfirst — shown under the H1 and used as the meta description. */
 	description: string;
-	/** Review state — an English original is `public_domain` (no badge); an AI
-	 *  translation is `ai_unreviewed` until a native speaker approves it. Shared
-	 *  vocabulary with Book/Sermon; the detail page badges it. */
+	/** An English original is `public_domain`; a translation is
+	 *  `ai_translation`. Shared vocabulary with Book/Sermon. */
 	source_type: SourceType;
 	/** Words in the body, derived server-side — feeds `readingTime()`. */
 	word_count: number;

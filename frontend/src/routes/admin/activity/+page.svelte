@@ -209,8 +209,7 @@
 			{ key: 'stalled' as const, value: c.stalled, label: 'Stalled', sub: 'claim idle 6h+', tone: 'text-danger' },
 			// `?? 0`: a backend from before the pr_open stage sends no such count.
 			{ key: 'pr_open' as const, value: c.pr_open ?? 0, label: 'PR open', sub: 'waiting on CI or a merge', tone: 'text-warning' },
-			{ key: 'closed' as const, value: c.closed, label: 'Closed, not shipped', sub: 'deploy pending, or not planned', tone: 'text-warning' },
-			{ key: 'review' as const, value: c.review, label: 'Need your approval', sub: 'shipped as AI translations', tone: 'text-accent' }
+			{ key: 'closed' as const, value: c.closed, label: 'Closed, not shipped', sub: 'deploy pending, or not planned', tone: 'text-warning' }
 		];
 	});
 	const JOB_TONE = JOB_TONE_CLASS;
@@ -226,7 +225,7 @@
 		{ key: '', label: 'Any' },
 		{ key: 'needs_me', label: 'Needs me' },
 		// Problems first, then work in flight, then what's finished.
-		...(['stalled', 'pr_open', 'closed', 'review', 'in_progress', 'queued', 'done'] as const).map((s) => ({
+		...(['stalled', 'pr_open', 'closed', 'in_progress', 'queued', 'done'] as const).map((s) => ({
 			key: s,
 			label: jobStatusMeta(s, 'book').label
 		}))
@@ -235,7 +234,7 @@
 		!jobCounts
 			? 0
 			: key === 'needs_me'
-				? (jobCounts.pr_open ?? 0) + jobCounts.closed + jobCounts.review
+				? (jobCounts.pr_open ?? 0) + jobCounts.closed
 				: (jobCounts[key] ?? 0);
 
 	// ---- the header figures: counted server-side over the whole log ----

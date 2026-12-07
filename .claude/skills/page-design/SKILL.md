@@ -233,8 +233,6 @@ build it with `breadcrumbLd(crumbs)` (§ leaf-page step 9).
      the *served* language, so a fallback edition is announced correctly;
    - **byline** as a link to `/authors/<slug>` (the quotes page currently has
      the name only in the h1 and no link);
-   - **`<SourceBadge>` directly under the byline** whenever
-     `source_type === 'ai_unreviewed'` — the reading surfaces must show it too;
    - **hero visual** on the start side, as the book page hangs its cover:
      cover, portrait, plate or `CoverStrip`. On a phone it sits small BESIDE
      the h1, never above it alone.
@@ -393,7 +391,7 @@ Swahili — showing the English edition"), and no page 404s instead.
 
 The chapter reader and the sermon page are governed by `--reading-measure`
 and their own chrome (STYLE_GUIDE §3, §5). What they still share with leaf
-pages: the eyebrow (3), `SourceBadge`, prev/next as a `.btn` pair (ghost
+pages: the eyebrow (3), prev/next as a `.btn` pair (ghost
 previous, soft-primary next — except the chapter reader, whose end card
 has one solid Next since design #18), and one shared `.focus-exit` pill rather than
 three pasted copies.
@@ -1269,7 +1267,7 @@ relevant group.
 - [x] **D10** _(shipped 2026-11-05 — the sermon page's bespoke bordered cards are now the reader's pair: `.end-next btn-primary` (next title in the display face, first and full-width on a phone) + `.btn-ghost` Previous; `.end-next`/`.end-next-title` moved from the reader's scoped CSS into app.css. The focus-exit pill was already one `FocusExit` component)_ Prev/next: a `.btn` pair in the reader, bespoke bordered cards on
   the sermon page. The exit-focus pill is pasted verbatim into Author, Sermon
   and Reader. → the reader's pair; one `.focus-exit` class.
-- [x] **D11** _(shipped #1427 — `SourceBadge` in the chapter reader and on author bios)_ `SourceBadge` sits under the byline on Book, after the text card on
+- [x] **D11** _(superseded 2026-12-07: the review state and every translation badge are gone — CLAUDE.md)_ `SourceBadge` sits under the byline on Book, after the text card on
   Sermon, and is **absent from the chapter reader and the author bio** — an
   `ai_unreviewed` chapter never shows "awaiting native review" (CLAUDE.md
   rule). → under the byline everywhere; add to the reader eyebrow line.

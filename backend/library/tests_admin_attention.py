@@ -30,24 +30,24 @@ class AdminAttentionTests(TestCase):
         Book.objects.create(
             author=author, slug="secret", language="en", title="Draft", is_published=False
         )
-        # A published, unreviewed AI translation (with a chapter, so not "empty").
+        # A published AI translation (with a chapter, so not "empty").
         sw = Book.objects.create(
             author=author,
             slug="humility",
             language="sw",
             title="Unyenyekevu",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         Chapter.objects.create(book=sw, order=1, title="Moja", body_html="<p>x</p>", word_count=2)
         # A retired duplicate (corrections.RETIRED_BOOKS): unpublished and
-        # unreviewed for good, so it is neither to-do — the counts stay 1 and 1.
+        # retired for good, so it is not a to-do — the count stays 1.
         old = Book.objects.create(
             author=author,
             slug="lord-teach-us-to-pray-2",
             language="sw",
             title="Retired",
             is_published=False,
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         Chapter.objects.create(book=old, order=1, title="Moja", body_html="<p>x</p>", word_count=2)
         # A published book with no chapters — the one empty_books defect.
@@ -73,7 +73,7 @@ class AdminAttentionTests(TestCase):
         self.assertEqual(res.status_code, 200)
         d = res.data
 
-        self.assertEqual(d["unreviewed_translations"], 1)
+        self.assertNotIn("unreviewed_translations", d)
         self.assertEqual(d["unpublished_books"], 1)
         self.assertEqual(d["unpublished_sermons"], 0)
         # Two authors have no bio, but one of them is an imprint and is excluded.
@@ -196,7 +196,7 @@ class AttentionScopeAndQueueTests(TestCase):
                 slug="humility",
                 language=lang,
                 title=f"H {lang}",
-                source_type=Book.SourceType.AI_UNREVIEWED,
+                source_type=Book.SourceType.AI_TRANSLATION,
             )
             Chapter.objects.create(book=b, order=1, title="x", body_html="", word_count=0)
         import uuid
@@ -220,7 +220,6 @@ class AttentionScopeAndQueueTests(TestCase):
         self.client.force_authenticate(user=self.es, token={"email_verified": True})
         d = self.client.get("/api/admin/attention/").json()
         self.assertEqual(d["scope"], ["es"])
-        self.assertEqual(d["unreviewed_translations"], 1)
         self.assertEqual(d["empty_chapters"], 1)
         queues = {q["key"]: q for q in d["queues"]}
         self.assertEqual(queues["feedback"]["count"], 1)
@@ -233,5 +232,4 @@ class AttentionScopeAndQueueTests(TestCase):
     def test_a_super_admin_sees_everything(self):
         d = self.client.get("/api/admin/attention/").json()
         self.assertIsNone(d["scope"])
-        self.assertEqual(d["unreviewed_translations"], 2)
         self.assertEqual({q["key"]: q["count"] for q in d["queues"]}["feedback"], 2)

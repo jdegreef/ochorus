@@ -18,7 +18,7 @@ in `backend/library/book_export.py`, in this order:
    TRANSLATION imprint (the Open Word Bible), which prints its own page here
    ("About the Translation", `export_imprints.json`).
 5. **Contents** (PDF page; EPUB uses the reader's nav) → About this work →
-   chapters → colophon (rights, AI-review notice for `ai_unreviewed`).
+   chapters → colophon (rights).
 
 **The two formats ship differently — this is the thing to remember:**
 
@@ -88,8 +88,6 @@ Re-run everything by hand from the Actions tab (Book PDFs → Run workflow).
   ESV / NIV / NLT needs that publisher's notice in its `attribution` (the teen
   retellings of #5340 carry Crossway's); the ASV and KJV need none. Books whose
   Scripture accidentally reads as the ESV are held out in `HELD_ESV`.
-- A translation still `ai_unreviewed` exports with the "awaiting review" notice
-  in its colophon. That's correct; don't strip it.
 
 ## 2. Code changes
 
@@ -97,7 +95,7 @@ Re-run everything by hand from the Actions tab (Book PDFs → Run workflow).
    (It's a prerender content root, already in `render.yaml`'s buildFilter — the
    book page's download row appears on the next web build.)
 2. A new **language** needs every key of `STRINGS["en"]` in `STRINGS[lang]`
-   (contents, about, chapter, published, rights, ai_unreviewed, read_online,
+   (contents, about, chapter, published, rights, read_online,
    more, author_title, full_bio, ochorus_title, ochorus_html) — Ochorus's own
    prose, no English fallback. `PilotTests` fails otherwise.
 3. Set the edition's fixture `pdf_url` to the bucket file:

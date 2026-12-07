@@ -366,10 +366,7 @@
 	];
 
 	/** "Needs attention" is the finishing worklist: a translated row that isn't
-	 *  live yet (unpublished) or is still an unreviewed AI draft. Sermons and
-	 *  plans carry no source_type, so only their publish state can flag them. */
-	const attnPublishable = (r: { is_published: boolean; source_type: SourceType }) =>
-		!r.is_published || r.source_type === 'ai_unreviewed';
+	 *  live yet (unpublished). */
 	const attnSimple = (r: { is_published: boolean }) => !r.is_published;
 
 	/** Books/sermons/plans to list: none under "suggested", published-only under
@@ -383,10 +380,10 @@
 					? rows.filter(attn)
 					: rows;
 	/** Bios have no publish flag — a translated biography either exists or doesn't,
-	 *  and if it exists it is live. So "live" and "all" show the same rows; under
-	 *  "attention" an unreviewed AI bio is what's left to check. */
+	 *  and if it exists it is live. So "live" and "all" show the same rows, and
+	 *  nothing is left to attend to. */
 	const presentBios = (rows: AdminLangBio[]): AdminLangBio[] =>
-		view === 'suggested' ? [] : view === 'attention' ? rows.filter((a) => !a.reviewed) : rows;
+		view === 'suggested' || view === 'attention' ? [] : rows;
 	/** Todo rows to list: hidden under "live" and "attention" (both are about
 	 *  finishing existing translations, not starting new ones). */
 	const suggested = <T,>(rows: T[]): T[] => (view === 'live' || view === 'attention' ? [] : rows);
@@ -394,18 +391,18 @@
 	// One derived view of the payload, so the template stays declarative —
 	// Svelte 5 won't allow {@const} as a direct child of <section>.
 	const shown = $derived({
-		books: present(detail?.books ?? [], attnPublishable),
+		books: present(detail?.books ?? [], attnSimple),
 		sermons: present(detail?.sermons ?? [], attnSimple),
 		plans: present(detail?.plans ?? [], attnSimple),
 		bios: presentBios(detail?.bios ?? []),
 		todoBooks: suggested(detail?.todo.books ?? []),
 		todoSermons: suggested(detail?.todo.sermons ?? []),
-		// Topics carry no publish/review state, so nothing to attend to there.
+		// Topics carry no publish state, so nothing to attend to there.
 		topics: view === 'suggested' || view === 'attention' ? [] : (detail?.topics ?? []),
 		todoPlans: suggested(detail?.todo.plans ?? []),
 		todoBios: suggested(detail?.todo.bios ?? []),
 		todoTopics: suggested(detail?.todo.topics ?? []),
-		articles: present(detail?.articles ?? [], attnPublishable),
+		articles: present(detail?.articles ?? [], attnSimple),
 		todoArticles: suggested(detail?.todo.articles ?? [])
 	});
 	// Under "suggested" an empty translated list is the point, not a gap; under
@@ -491,8 +488,7 @@
 
 	const SOURCE_BADGE: Record<SourceType, string> = {
 		public_domain: 'PD',
-		ai_reviewed: 'AI✓',
-		ai_unreviewed: 'AI·'
+		ai_translation: 'AI'
 	};
 </script>
 
@@ -623,7 +619,7 @@
 						<span class="text-small text-muted">
 							{#if view === 'live'}Published — reaches readers after the next site build.
 							{:else if view === 'suggested'}Ranked queue of what to translate next.
-							{:else if view === 'attention'}Translated but unpublished or awaiting review — the finishing list.
+							{:else if view === 'attention'}Translated but unpublished — the finishing list.
 							{:else}Everything — translated and suggested.{/if}
 						</span>
 					</div>
@@ -934,9 +930,6 @@
 									<p class="mt-1 text-small text-text">
 										{k.label} <span class="tabular-nums text-muted">{fmt(k.done)}/{fmt(k.target)}</span>
 									</p>
-									{#if k.done && k.key !== 'plans'}
-										<p class="text-micro tabular-nums text-muted">{fmt(k.reviewed)} reviewed</p>
-									{/if}
 								</div>
 							{/each}
 							{#if targets.topics}
@@ -1008,7 +1001,7 @@
 							{/each}
 						</div>
 						<p class="mt-3 text-micro text-muted">
-							An item counts once {d.language.name} has a published edition, reviewed or not. Edit the set in
+							An item counts once {d.language.name} has a published edition. Edit the set in
 							<code>backend/library/content_targets.py</code>.
 						</p>
 					{/if}
@@ -1095,7 +1088,6 @@
 							{#each shown.bios as a (a.slug)}
 								<li class="flex items-center justify-between gap-3">
 									<a href="/authors/{a.slug}" class="min-w-0 truncate font-medium text-text hover:text-accent">{a.name}</a>
-									{#if !a.reviewed}<span class="shrink-0 text-small text-warning" title="AI translation, unreviewed">unreviewed</span>{/if}
 								</li>
 							{/each}
 						</ul>
@@ -1265,8 +1257,7 @@
 				</section>
 
 				<!-- Articles. Authorless SEO/devotional pages; like sermons, a single
-				     body per language. A translated row ships ai_unreviewed until a
-				     native speaker approves it. -->
+				     body per language. -->
 				<section
 					id="sec-articles"
 					class="scroll-mt-[calc(var(--appnav-h,0px)+4rem)] rounded-card border border-border bg-surface p-5"

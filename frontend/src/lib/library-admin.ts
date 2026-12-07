@@ -22,8 +22,7 @@ export function maskEmail(email: string): string {
 
 export interface AdminSourceTypeCounts {
 	public_domain: number;
-	ai_reviewed: number;
-	ai_unreviewed: number;
+	ai_translation: number;
 }
 
 export interface AdminTotals {
@@ -62,7 +61,6 @@ export interface AdminLanguageStat {
 export interface AdminAttention {
 	unpublished_books: number;
 	unpublished_sermons: number;
-	unreviewed_translations: number;
 	authors_without_bio: number;
 	empty_chapters: number;
 }
@@ -81,7 +79,7 @@ export interface AdminStats {
 	totals: AdminTotals;
 	languages: AdminLanguageStat[];
 	source_types: AdminSourceTypeCounts;
-	author_translations: { total: number; reviewed: number; unreviewed: number };
+	author_translations: { total: number; stale: number };
 	attention: AdminAttention;
 	recent_books: AdminRecentBook[];
 	/** When the server computed these figures — they are memoised until content
@@ -99,7 +97,6 @@ export const getAdminStats = (refresh = false) =>
 // aggregated across pages. The API returns raw numbers; the page ranks them and
 // owns the labels and links (admin is English-only).
 export interface AdminAttentionSignals {
-	unreviewed_translations: number;
 	unpublished_books: number;
 	unpublished_sermons: number;
 	authors_without_bio: number;
@@ -115,7 +112,7 @@ export interface AdminAttentionSignals {
 
 /** `fresh` under a week, `aging` from 7 days, `stale` from 14 (or paused sends). */
 export interface AttentionQueue {
-	key: 'feedback' | 'review' | 'scheduled' | 'paused';
+	key: 'feedback' | 'scheduled' | 'paused';
 	label: string;
 	href: string;
 	count: number;
@@ -339,7 +336,6 @@ export type JobBoardStatus =
 	| 'queued'
 	| 'in_progress'
 	| 'stalled'
-	| 'review'
 	| 'done'
 	| 'unknown';
 
@@ -521,10 +517,10 @@ export interface AdminCover {
 }
 export const getAdminCovers = () => apiFetch<AdminCover[]>('/api/admin/covers/');
 
-// Per-language health: one composite score (readiness + coverage + review +
-// engagement) per language, ranked, so the dashboard can lead with where the
+// Per-language health: one composite score (readiness + coverage + engagement)
+// per language, ranked, so the dashboard can lead with where the
 // next hour of work should go. Read-only and derived — see the backend view.
-export type HealthScoreKey = 'readiness' | 'coverage' | 'review' | 'engagement';
+export type HealthScoreKey = 'readiness' | 'coverage' | 'engagement';
 /** What each component weighs in the composite (sums to 1). */
 export type HealthWeights = Record<HealthScoreKey, number>;
 /** The kinds of content coverage blends. */
@@ -542,7 +538,6 @@ export interface AdminLanguageHealth {
 	scores: Record<HealthScoreKey, number>;
 	content: {
 		published_books: number;
-		unreviewed_books: number;
 		sermons: number;
 		bios: number;
 		plans: number;
@@ -612,11 +607,9 @@ export interface AdminLangPlan {
 export interface AdminLangBio {
 	slug: string;
 	name: string;
-	reviewed: boolean;
 }
 
-/** Like a sermon, but authorless; carries source_type so the row can badge an
- *  unreviewed AI translation. */
+/** Like a sermon, but authorless; carries source_type (original or AI translation). */
 export interface AdminLangArticle {
 	slug: string;
 	title: string;
@@ -802,7 +795,6 @@ export interface AdminTargetItem {
 	done: boolean;
 	/** An edition exists but is unpublished. */
 	drafted: boolean;
-	reviewed: boolean;
 	/** Under copyright: no translation job can be filed. */
 	blocked: boolean;
 	/** Plans only: source books/articles this language still lacks. */
@@ -815,7 +807,6 @@ export interface AdminTargetKind {
 	label: string;
 	target: number;
 	done: number;
-	reviewed: number;
 	groups: { label: string; items: AdminTargetItem[] }[];
 }
 
@@ -1050,10 +1041,10 @@ export interface AdminCoverage {
 	sermons: AdminCoverageRow[];
 	plans: AdminCoverageRow[];
 	// Row = author; the English cell is the original Author.bio_html, translated
-	// cells carry ai_reviewed / ai_unreviewed.
+	// cells carry ai_translation.
 	bios: AdminCoverageRow[];
 	// Row = article slug, titled by its h1; no author. The English original is
-	// "present", translated cells carry ai_reviewed / ai_unreviewed. Optional
+	// "present", translated cells carry ai_translation. Optional
 	// across the deploy window (an SPA ahead of the API).
 	articles?: AdminCoverageRow[];
 	// The series the Books matrix can be narrowed to. Optional across the
@@ -1064,7 +1055,7 @@ export interface AdminCoverage {
 export const getAdminCoverage = () => apiFetch<AdminCoverage>('/api/admin/coverage/');
 
 /** A stale translation still matches its (changed) English — e.g. the English
- * fix was a typo — so re-baseline it and clear its ↻. Review act in that language. */
+ * fix was a typo — so re-baseline it and clear its ↻. A translate act in that language. */
 export const markTranslationCurrent = (body: {
 	kind: 'book' | 'sermon' | 'article';
 	slug: string;
@@ -1074,240 +1065,6 @@ export const markTranslationCurrent = (body: {
 		method: 'POST',
 		body: JSON.stringify(body)
 	});
-
-// AI-translation review queue: books, sermons and author bios awaiting a
-// native-speaker check — filtered, faceted and paged, with mechanical checks
-// attached to the visible page.
-
-export interface ReviewFlags {
-	tags_match: boolean;
-	tag_counts: [number, number];
-	ratio: number | null;
-	band: [number, number] | null;
-	ratio_in_band: boolean | null;
-	quote_style: string;
-	quote_style_consistent: boolean;
-}
-
-export interface ReviewNoteRef {
-	reference: string;
-	block_index: number | null;
-	status: string;
-}
-
-export interface ReviewOutcome {
-	outcome: 'approved' | 'needs_work';
-	note: string;
-	reviewer: string;
-	decided_at: string;
-	// Maker-checker: an approval recorded by a reviewer who lacks review:approve
-	// is provisional (not applied) until an approver confirms it.
-	provisional?: boolean;
-	confirmed_by?: string;
-}
-
-export type ReviewKind = 'book' | 'sermon' | 'bio';
-
-export interface ReviewItem {
-	kind: ReviewKind;
-	slug: string;
-	language: string;
-	title: string;
-	author: string;
-	chapters: number | null;
-	words: number | null;
-	scripture_ref: string;
-	has_short?: boolean;
-	has_long?: boolean;
-	created_at: string;
-	flagged: boolean;
-	/** Whether the pipeline recorded ANY scripture notes. Absence is not safety. */
-	notes_recorded: boolean;
-	notes: {
-		mined: number;
-		self_rendered: number;
-		/** How many of this translation's verses already carry a decision. */
-		settled: number;
-		references: ReviewNoteRef[];
-	};
-	provenance: { job_issue: number | null; pull_request: number | null } | null;
-	outcome: ReviewOutcome | null;
-	flags?: ReviewFlags | null;
-	/** Which kind of review it needs — see `ReviewLane`. */
-	lane: ReviewLane;
-	/** Reader impact — the default order (backend library/review_impact.py). */
-	impact: ReviewImpact;
-	/** Exposure × likelihood of a mistake — the `risk` sort (backend library/review_risk.py). */
-	risk?: { score: number; likelihood: number; exposure: number; reasons: string[] };
-}
-
-/**
- * How much readers read an edition awaiting review. `readers`: measured on this
- * edition (signed-in readers with progress in the window, the recent ones
- * counted twice). `estimate`: nobody has read it yet, so the English edition's
- * score × the language's share of readers. `none`: no signal at all.
- */
-export interface ReviewImpact {
-	score: number;
-	basis: 'readers' | 'estimate' | 'none';
-	readers: number;
-	readers_recent: number;
-	en_score: number;
-}
-
-/**
- * The four lanes of the queue. `ready`: examined, nothing flagged — the only
- * bulk-approvable lane. `verses`: the translator rendered scripture itself, so
- * each verse needs settling. `unexamined`: no scripture notes at all, so it must
- * be read in full. `needs_work`: sent back.
- */
-export type ReviewLane = 'ready' | 'verses' | 'unexamined' | 'needs_work';
-
-export interface ReviewQueue {
-	results: ReviewItem[];
-	total: number;
-	filtered: number;
-	/** Lane counts for the language / type in view. */
-	lanes: Record<ReviewLane, number>;
-	/** When the longest-waiting item in view arrived ("" when none). */
-	oldest_created_at: string;
-	page: number;
-	pages: number;
-	page_size: number;
-	facets: { language: Record<string, number>; kind: Record<string, number> };
-	/**
-	 * Language code → its English name, from the `Language` registry.
-	 *
-	 * Served rather than held as a map here because an admin can add a language
-	 * without a deploy, and its first translations arrive in this very queue —
-	 * a frontend map has no way to know that language's name and rendered a bare
-	 * code instead. Covers every language present in the queue; a code with no
-	 * registry row maps to itself.
-	 */
-	language_names: Record<string, string>;
-	/** `?next=N` echoed back: the list is the top N by impact (0 = normal paging). */
-	next: number;
-	impact: {
-		window_days: number;
-		recent_days: number;
-		explanation: string;
-		/** Language → its share of active readers (the estimate's multiplier). */
-		language_share: Record<string, number>;
-	};
-}
-
-export interface ReviewQueueParams {
-	kind?: string;
-	language?: string;
-	lane?: string;
-	sort?: string;
-	page?: number;
-	/** One work (the coverage matrix's deep link) — shown whatever its outcome. */
-	slug?: string;
-	/** Only the top N by reader impact: "next N to review". */
-	next?: number;
-}
-
-export const getReviewQueue = (p: ReviewQueueParams = {}) => {
-	const q = new URLSearchParams();
-	if (p.kind) q.set('kind', p.kind);
-	if (p.language) q.set('language', p.language);
-	if (p.lane) q.set('lane', p.lane);
-	if (p.sort) q.set('sort', p.sort);
-	if (p.slug) q.set('slug', p.slug);
-	if (p.next) q.set('next', String(p.next));
-	if (p.page && p.page > 1) q.set('page', String(p.page));
-	const qs = q.toString();
-	return apiFetch<ReviewQueue>(`/api/admin/review-queue/${qs ? `?${qs}` : ''}`);
-};
-
-export interface ReviewTarget {
-	kind: ReviewKind;
-	slug: string;
-	language: string;
-}
-
-/** Record a decision for one item or a batch. 207 = some rows were held back. */
-export const decideReview = (body: {
-	items: ReviewTarget[];
-	outcome: 'approved' | 'needs_work';
-	note?: string;
-}) =>
-	apiFetch<{
-		ok: boolean;
-		// `status`: 'confirmed' (the field flipped — live on the next rebuild),
-		// 'provisional' (recorded, NOT applied: the actor lacks review:approve and
-		// an approver must confirm it), or the outcome ('needs_work').
-		decided: (ReviewTarget & { status?: 'confirmed' | 'provisional' | 'needs_work' })[];
-		skipped: (ReviewTarget & { reason: string })[];
-	}>('/api/admin/review-queue/', { method: 'POST', body: JSON.stringify(body) });
-
-/** Undo a decision, returning the item to the queue. */
-export const undoReview = (t: ReviewTarget) => {
-	const q = new URLSearchParams({ kind: t.kind, slug: t.slug, language: t.language });
-	return apiFetch<{ ok: boolean }>(`/api/admin/review-queue/?${q}`, { method: 'DELETE' });
-};
-
-/** One flagged verse: what it says, where, and whether anyone has settled it. */
-export interface ReviewVerse {
-	reference: string;
-	status: string;
-	block_index: number | null;
-	source_file: string;
-	/** The rendered wording, resolved from `block_index`. Null when the text has
-	 *  been edited since the note was written and the index no longer lands. */
-	text: string | null;
-	/** Which chapter it sits in, so the reviewer can open the right one. */
-	chapter: number | null;
-	review: {
-		outcome: VerseOutcome;
-		note: string;
-		reviewer: string;
-		decided_at: string;
-	} | null;
-}
-
-export type VerseOutcome = 'approved' | 'needs_work';
-
-export interface ReviewDetail {
-	kind: ReviewKind;
-	slug: string;
-	language: string;
-	chapter: number | null;
-	chapters: { order: number; title: string }[];
-	source: { language: string; blocks: string[] };
-	target: { language: string; blocks: string[] };
-	aligned: boolean;
-	block_counts: [number, number];
-	notes: ReviewVerse[];
-}
-
-/** Settle ONE flagged verse — the unit the review backlog actually moves in. */
-export const decideVerse = (
-	body: ReviewTarget & { reference: string; outcome: VerseOutcome; note?: string }
-) =>
-	apiFetch<ReviewVerse['review']>('/api/admin/review-queue/verse/', {
-		method: 'POST',
-		body: JSON.stringify(body)
-	});
-
-/** Undo one verse decision. */
-export const undoVerse = (t: ReviewTarget & { reference: string }) => {
-	const q = new URLSearchParams({
-		kind: t.kind,
-		slug: t.slug,
-		language: t.language,
-		reference: t.reference
-	});
-	return apiFetch<unknown>(`/api/admin/review-queue/verse/?${q}`, { method: 'DELETE' });
-};
-
-export const getReviewDetail = (t: ReviewTarget & { chapter?: number }) => {
-	const q = new URLSearchParams({ kind: t.kind, slug: t.slug, language: t.language });
-	if (t.chapter) q.set('chapter', String(t.chapter));
-	return apiFetch<ReviewDetail>(`/api/admin/review-queue/detail/?${q}`);
-};
-
 
 // Content audit: quality (book-qa heuristics) + integrity findings. Each check
 // is a capped list with a total.
@@ -3178,7 +2935,6 @@ export type JobStatus =
 	| 'stalled'
 	| 'pr_open'
 	| 'closed'
-	| 'review'
 	| 'done'
 	| 'unknown';
 
@@ -3220,7 +2976,7 @@ export interface AdminActivityFilters {
 	q?: string;
 	category?: string;
 	actor?: string;
-	/** A JobStatus, or 'needs_me' (pr_open + closed + review: what waits on a person). */
+	/** A JobStatus, or 'needs_me' (pr_open + closed: what waits on a person). */
 	job_status?: string;
 }
 

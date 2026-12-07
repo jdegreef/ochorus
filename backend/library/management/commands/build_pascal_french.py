@@ -1,9 +1,9 @@
 """Build Pascal's works in French — the originals, not translations.
 
 Every other non-English book in the library is an AI translation of an English
-edition (``ai_unreviewed`` until approved). These are Pascal's own French, so
-they are ``public_domain`` — the source type the model defines as "Public domain
-(original language)" — and carry no review badge. Three works:
+edition (``ai_translation``). These are Pascal's own French, so they are
+``public_domain`` — the source type the model defines as "Public domain
+(original language)". Three works:
 
 * ``pensees`` (fr) — Brunschvicg's text (Hachette, *Œuvres de Blaise Pascal*,
   1904–1921) from French Wikisource, section by section. The fourteen sections
