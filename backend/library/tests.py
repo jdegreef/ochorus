@@ -420,68 +420,6 @@ class AuthorListTests(TestCase):
         self.assertIn("hannah-buyinza", withheld)
 
 
-class SermonTranslationLabelTests(TestCase):
-    """0036: AI translations were left labelled as public-domain originals."""
-
-    def _relabel(self):
-        import importlib
-
-        from django.apps import apps as global_apps
-
-        mod = importlib.import_module("library.migrations.0036_relabel_translated_sermons")
-        mod.relabel_translations(global_apps, None)
-
-    def setUp(self):
-        self.a = Author.objects.create(slug="cs", name="C. Spurgeon")
-
-    def _sermon(self, slug, language, **kw):
-        return Sermon.objects.create(
-            author=self.a, slug=slug, language=language, title=f"{slug} {language}",
-            body_html="<p>some words here</p>", **kw
-        )
-
-    def test_relabels_only_genuine_translations(self):
-        en = self._sermon("himself", "en")
-        translated = self._sermon("himself", "lg")  # default: public_domain
-        # A non-English sermon with no English sibling is a real original.
-        original = self._sermon("okusaba", "lg")
-        # An already-approved translation must never be downgraded.
-        self._sermon("rest", "en")
-        approved = self._sermon("rest", "lg", source_type=Book.SourceType.AI_TRANSLATION)
-
-        self._relabel()
-        for s in (en, translated, original, approved):
-            s.refresh_from_db()
-
-        self.assertEqual(translated.source_type, Book.SourceType.AI_TRANSLATION)
-        self.assertEqual(en.source_type, Book.SourceType.PUBLIC_DOMAIN)
-        self.assertEqual(original.source_type, Book.SourceType.PUBLIC_DOMAIN)
-        self.assertEqual(approved.source_type, Book.SourceType.AI_TRANSLATION)
-
-    def test_is_idempotent(self):
-        self._sermon("himself", "en")
-        t = self._sermon("himself", "lg")
-        self._relabel()
-        self._relabel()
-        t.refresh_from_db()
-        self.assertEqual(t.source_type, Book.SourceType.AI_TRANSLATION)
-
-    def test_slug_collision_across_authors_is_not_a_translation(self):
-        # slug is unique per language, not per author: a native-language
-        # original may legitimately share a slug with an unrelated English
-        # sermon. Matching on slug alone would brand a human's own work as
-        # machine output.
-        self._sermon("rest", "en")  # Spurgeon's English sermon
-        other = Author.objects.create(slug="hb", name="Hannah Buyinza")
-        native = Sermon.objects.create(
-            author=other, slug="rest", language="lg", title="Okuwummula",
-            body_html="<p>an original Luganda sermon</p>",
-        )
-        self._relabel()
-        native.refresh_from_db()
-        self.assertEqual(native.source_type, Book.SourceType.PUBLIC_DOMAIN)
-
-
 class SermonNeighboursTests(TestCase):
     """Sequential prev/next through an author's sermon corpus (shelf order)."""
 

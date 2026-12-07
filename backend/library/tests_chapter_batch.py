@@ -156,7 +156,7 @@ class ChapterBatchTests(TestCase):
 class IndexedLanguagesTests(TestCase):
     """`indexed_languages`: English plus the reviewed or native editions."""
 
-    def test_a_reviewed_or_native_edition_is_indexed_an_unreviewed_one_is_not(self):
+    def test_a_native_edition_is_indexed_an_ai_translation_is_not(self):
         author = Author.objects.create(slug="p", name="Pascal")
         en = Book.objects.create(author=author, slug="x", language="en", title="X")
         Chapter.objects.create(book=en, order=1, title="One", body_html="<p>a</p>")
@@ -172,12 +172,12 @@ class IndexedLanguagesTests(TestCase):
         )
         res = APIClient().get("/api/library/books/x/chapters/1/?language=en")
         self.assertEqual(res.status_code, 200)
-        self.assertEqual(res.data["indexed_languages"], ["en", "es", "fr"])
+        self.assertEqual(res.data["indexed_languages"], ["en", "fr"])
         self.assertEqual(res.data["available_languages"], ["en", "es", "fr", "sw"])
 
-    def test_every_edition_of_a_bible_book_is_indexed_reviewed_or_not(self):
+    def test_every_edition_of_a_bible_book_is_indexed(self):
         # Past its introduction a Bible book is the Open Word Bible's own text in
-        # that language, not an AI translation, so the review gate doesn't apply.
+        # that language, not an AI translation, so the AI-translation rule doesn't apply.
         from .models import Series
 
         owb = Author.objects.create(slug="open-word-bible", name="Open Word Bible")
