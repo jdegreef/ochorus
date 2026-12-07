@@ -41,6 +41,7 @@ from .models import (
 )
 from .recipient import verified_email
 from .rendering import email_language, render_series_nudge
+from .retired import is_retired
 from .sending import deliver
 from .sweeps import eligible_subscription
 
@@ -170,8 +171,11 @@ def send_due(profile) -> EmailMessage | None:
     """Send the finish-the-series nudge this reader is due, if any.
 
     ``None`` when the reader is opted out / suppressed, was mailed too recently,
-    has no next volume to recommend, or has no deliverable address.
+    has no next volume to recommend, or has no deliverable address — and always
+    while the nudge is switched off (emails/retired.py).
     """
+    if is_retired(FINISH_SERIES_STEP):
+        return None
     subscription = eligible_subscription(profile, FINISH_SERIES_STEP)
     if subscription is None:
         return None

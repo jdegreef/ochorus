@@ -40,7 +40,7 @@ from .models import (
 from .recipient import verified_email
 from .rendering import email_language, render_blocks
 from .sending import deliver
-from .streams import STREAM_KEYS
+from .streams import LIVE_STREAM_KEYS
 
 
 def _email(e: AutomationEmail) -> dict:
@@ -167,7 +167,8 @@ class AdminAutomationDetailView(AdminAudited, APIView):
             a.trigger = trigger
         if "exit" in data:
             a.exit = auto.clean_exit(data["exit"])
-        if "stream" in data and data["stream"] in STREAM_KEYS:
+        # A new choice must be a live stream; a flow already on a retired one keeps it.
+        if "stream" in data and data["stream"] in LIVE_STREAM_KEYS:
             a.stream = data["stream"]
         if a.enabled:
             # A live flow must stay one that could have been switched on.

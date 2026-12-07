@@ -126,12 +126,12 @@ def vocabulary() -> dict:
             for k in table.values()
         ]
 
-    from .streams import STREAMS
+    from .streams import LIVE_STREAMS
 
     return {
         "triggers": kinds(TRIGGERS),
         "checks": kinds(CHECKS),
-        "streams": [{"key": s["key"], "label": s["label"]} for s in STREAMS],
+        "streams": [{"key": s["key"], "label": s["label"]} for s in LIVE_STREAMS],
     }
 
 

@@ -91,11 +91,26 @@ class PlanReminderDueTests(TestCase):
         self.profile.save(update_fields=["locale"])
         self.assertIsNone(self.due())
 
+    @mock.patch("emails.retired.RETIRED", frozenset())
     def test_pauses_after_three_idle_days(self):
         later = NOW + timedelta(days=3)  # last read 6 Oct → 9 Oct is 3 days on
         due = self.due(later)
         self.assertEqual(due.step, PLAN_PAUSED_STEP)
         self.assertEqual(due.anchor, date(2026, 10, 6))
+
+    def test_after_three_quiet_days_reminders_pause_without_an_email(self):
+        # Last read 6 Oct: the 8th still gets a reminder, the 9th is quiet.
+        self.assertEqual(self.due(NOW + timedelta(days=1)).step, PLAN_REMINDER_STEP)
+        self.assertIsNone(self.due(NOW + timedelta(days=2)))
+        self.assertIsNone(self.due(NOW + timedelta(days=5)))
+
+    def test_reading_again_restarts_the_reminders(self):
+        later = NOW + timedelta(days=5)  # 12 Oct: paused
+        self.assertIsNone(self.due(later))
+        ReadingDay.objects.create(profile=self.profile, day=date(2026, 10, 12))
+        # Read on the 12th: no reminder that day, and they're back the next.
+        self.assertIsNone(self.due(later))
+        self.assertEqual(self.due(later + timedelta(days=1)).step, PLAN_REMINDER_STEP)
 
     def test_reads_on_rules(self):
         sunday = date(2026, 10, 11)
@@ -173,6 +188,14 @@ class PlanReminderSendTests(TestCase):
         send.assert_not_called()
 
     @mock.patch("emails.sending.send_email", return_value="rid")
+    def test_a_quiet_reader_gets_no_paused_email(self, send):
+        for days in (3, 4, 10):
+            self.assertIsNone(send_due(self.profile, NOW + timedelta(days=days)))
+        send.assert_not_called()
+        self.assertFalse(EmailMessage.objects.filter(lifecycle_step=PLAN_PAUSED_STEP).exists())
+
+    @mock.patch("emails.sending.send_email", return_value="rid")
+    @mock.patch("emails.retired.RETIRED", frozenset())
     def test_paused_email_is_sent_once_per_idle_stretch(self, send):
         later = NOW + timedelta(days=3)
         first = send_due(self.profile, later)

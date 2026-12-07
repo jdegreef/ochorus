@@ -32,7 +32,7 @@ from .models import (
     EventType,
 )
 from .resend_client import verify_webhook
-from .streams import STREAM_KEYS, STREAMS
+from .streams import LIVE_STREAM_KEYS, LIVE_STREAMS
 
 logger = logging.getLogger(__name__)
 
@@ -222,7 +222,7 @@ class EmailPreferencesView(View):
         if isinstance(streams, dict):
             prefs = dict(subscription.stream_prefs or {})
             for key, value in streams.items():
-                if key in STREAM_KEYS:
+                if key in LIVE_STREAM_KEYS:
                     prefs[key] = bool(value)
             subscription.stream_prefs = prefs
             fields.append("stream_prefs")
@@ -252,7 +252,7 @@ class EmailPreferencesView(View):
                     s["key"], subscription.stream_default(s["key"])
                 ),
             }
-            for s in STREAMS
+            for s in LIVE_STREAMS
         ]
         locales = [
             {"code": code, "name": language_entry(code).get("native_name", code)}
