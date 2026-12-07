@@ -744,6 +744,9 @@
 		/* Even line lengths on every heading, so a title never ends on a lone
 		   word ("The Author's Apology for His / Book"). */
 		text-wrap: balance;
+		/* A long word beside a cover on a phone ("Foundations", a German or
+		   Luganda compound) breaks rather than pushing the page sideways. */
+		overflow-wrap: break-word;
 	}
 	h1 {
 		font-size: var(--fs-h1);

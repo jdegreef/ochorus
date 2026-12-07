@@ -1423,8 +1423,10 @@
 		align-items: start;
 		padding-block: 0.5rem 2rem;
 	}
+	/* On a phone the art shares the row with the title: narrow enough that a
+	   long title word ("Foundations") still fits beside it at 360px. */
 	.plan-hero-art {
-		width: 9.5rem;
+		width: 6rem;
 	}
 	.plan-hero-art.solo {
 		width: 6.5rem;
