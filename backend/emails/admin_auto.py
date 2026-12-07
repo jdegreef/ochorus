@@ -90,7 +90,10 @@ class AdminAutoEmailsView(AdminAudited, APIView):
                     {"detail": f"{flag} must be true or false"},
                     status=http_status.HTTP_400_BAD_REQUEST,
                 )
-        if request.data.get("enabled") is True and is_retired(key):
+        # A switched-off email takes only "switch off": a setting changed now
+        # would apply unseen the day it comes back.
+        changes = {k: v for k, v in request.data.items() if k != "key"}
+        if is_retired(key) and changes != {"enabled": False}:
             return Response({"detail": _RETIRED_DETAIL}, status=http_status.HTTP_400_BAD_REQUEST)
         config = AutoEmailConfig.get(key)
         if "enabled" in request.data:

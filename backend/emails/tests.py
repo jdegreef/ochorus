@@ -119,7 +119,9 @@ def _start_book(profile, *, slug="b1", finished=False):
 
 #: For the switched-off emails' own tests, for the day one is switched back on
 #: (emails/retired.py): the off list is emptied while they run.
-ALL_SWITCHED_ON = mock.patch("emails.retired.RETIRED", frozenset())
+ALL_SWITCHED_ON = mock.patch.multiple(
+    "emails.retired", RETIRED=frozenset(), RETIRED_STREAMS=frozenset()
+)
 
 
 @SENDING

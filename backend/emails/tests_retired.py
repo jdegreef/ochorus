@@ -14,18 +14,23 @@ from django.core.management import call_command
 from django.test import TestCase, override_settings
 from django.utils import timezone
 
-from . import auto_emails, milestones, series_nudge
+from . import auto_emails, milestones, preflight, series_nudge
+from . import automations as auto
+from .broadcasts import promote_due
 from .lifecycle import due_step
 from .models import (
     AutoEmail,
     AutoEmailConfig,
+    AutomationRun,
     Broadcast,
+    BroadcastStatus,
     EmailMessage,
     EmailSubscription,
 )
 from .retired import RETIRED, RETIRED_STREAMS
 from .streams import STEP_STREAM
-from .tests import SENDING, _aged_profile, _make_profile, _sent_email
+from .tests import SENDING, _aged_profile, _broadcast, _make_profile, _sent_email
+from .tests_automations import _finish, _flow
 
 
 class RetiredListTests(TestCase):
@@ -81,6 +86,42 @@ class RetiredSendersTests(TestCase):
         self.assertFalse(Broadcast.objects.exists())
 
 
+class HiddenStreamTests(TestCase):
+    """Readers can't opt out of a hidden stream, so nothing goes out on one."""
+
+    def test_a_broadcast_on_a_hidden_stream_cant_be_sent(self):
+        # e.g. a digest built before the switch, still scheduled.
+        built = _broadcast(
+            stream="digest",
+            auto_key="digest:2027-01",
+            status=BroadcastStatus.SCHEDULED,
+            scheduled_at=timezone.now() - timedelta(minutes=1),
+        )
+        self.assertEqual(
+            [c["code"] for c in preflight.content_errors(built)], ["stream"]
+        )
+        promote_due()
+        built.refresh_from_db()
+        self.assertEqual(built.status, BroadcastStatus.DRAFT)
+        self.assertEqual(
+            preflight.content_errors(_broadcast(stream="announcements")), []
+        )
+
+    def test_an_automation_on_a_hidden_stream_waits(self):
+        flow, _email = _flow(
+            {"type": "finished_book", "author": "", "book": ""},
+            lambda e: [{"id": "e", "type": "email", "email": e.pk}],
+        )
+        flow.stream = "milestones"
+        flow.save()
+        self.assertIn("Choose which email preference it obeys.", auto.problems(flow))
+        _finish(_make_profile(), "surrender", timezone.now() - timedelta(hours=1))
+        self.assertEqual(
+            auto.run_due(timezone.now() + timedelta(minutes=1))["enrolled"], 0
+        )
+        self.assertFalse(AutomationRun.objects.exists())
+
+
 @SENDING
 @override_settings(EMAIL_WELCOME_START="2020-01-01")
 class WelcomeFallbackWindowTests(TestCase):
@@ -128,6 +169,14 @@ class RetiredAdminTests(TestCase):
         self.assertEqual(res.status_code, 200)
         res = self._call("post", "/api/admin/emails/auto/build/", {"key": "digest"})
         self.assertEqual(res.status_code, 400)
+        # Nor can its settings change unseen, to apply the day it comes back.
+        res = self._call(
+            "patch",
+            "/api/admin/emails/auto/",
+            {"key": "digest", "require_approval": False},
+        )
+        self.assertEqual(res.status_code, 400)
+        self.assertTrue(AutoEmailConfig.get("digest").require_approval)
 
     def test_the_editable_emails_list_marks_the_switched_off_ones(self):
         steps = {

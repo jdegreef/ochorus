@@ -35,8 +35,9 @@ logger = logging.getLogger(__name__)
 
 _DEFAULT_WINDOW_DAYS = 2
 #: While re-engagement is switched off, the scheduled run looks back at most
-#: this far: the welcome fallback only retries a send that failed at sign-in.
-_WELCOME_ONLY_WINDOW_DAYS = 7
+#: this far: the welcome fallback only retries a send that failed at sign-in,
+#: until getting started's window closes (it needs a sent welcome).
+_WELCOME_ONLY_WINDOW_DAYS = 9
 
 
 def _parse_cutoff(value: str):
