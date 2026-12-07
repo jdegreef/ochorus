@@ -97,6 +97,7 @@
 		eager = false,
 		byline = false,
 		thumb = false,
+		full = false,
 		portrait = null
 	}: {
 		/** Any `CoverBook` fits; a tile or search hit carries just these fields. */
@@ -119,6 +120,12 @@
 		/** Drawn in a fixed slot no wider than 80px (a search row, a list fan):
 		 * ask for the 160px variant at 1x rather than the 320 (`coverThumbSrcset`). */
 		thumb?: boolean;
+		/** Drawn LARGE, to be read (the book page's full-cover view): ask for the
+		 *  cover file itself, the largest asset there is, rather than the srcset's
+		 *  320/640 variants, whose density descriptors pick by screen alone, so a
+		 *  1x desktop would get the 320 stretched across a 500px card. Fetched at
+		 *  once: the reader asked to see it. */
+		full?: boolean;
 		/** A face for a PLATE — a sermon's preacher, a writer's biography — worn
 		 *  in the biographies' medallion above the title (homepage beauty #5),
 		 *  toned sepia in CSS as `build_medallions.py` tones a cut one. A shelf of
@@ -195,7 +202,9 @@
 	 *  that keeps them on this book (see `$lib/hydrateSrc`). */
 	const source = $derived({
 		src: assetUrl(book.cover_url),
-		srcset: assetSrcset((thumb ? coverThumbSrcset : coverSrcset)(book.cover_url)) || undefined
+		srcset: full
+			? undefined
+			: assetSrcset((thumb ? coverThumbSrcset : coverSrcset)(book.cover_url)) || undefined
 	});
 	/** Checked here as well as where it is written: it lands in a `style`. */
 	const tone = $derived(/^#[0-9a-f]{6}$/i.test(book.cover_tone ?? '') ? book.cover_tone : null);
@@ -206,7 +215,7 @@
 	 *  Lamplight dims it a little (cover ideas #68). Measured from its tone. */
 	const bright = $derived(tone ? relativeLuminance(channels(tone)) > BRIGHT_GROUND : false);
 	/** Eager for the page's LCP image and a shelf's first row; lazy otherwise. */
-	const loading = $derived<'eager' | 'lazy'>(priority || eager ? 'eager' : 'lazy');
+	const loading = $derived<'eager' | 'lazy'>(priority || eager || full ? 'eager' : 'lazy');
 	const setTitle = $derived(coverTitle(book));
 	/** The words set large, and a young edition's edition line under them. */
 	const edition = $derived(editionOf(book.slug, setTitle));
