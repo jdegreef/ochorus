@@ -26,7 +26,9 @@ const book = (over: Partial<BookSummary> = {}): BookSummary =>
 
 let component: Record<string, unknown> | undefined;
 
-const render = (props: Parameters<typeof mount<typeof CoverViewer>>[1]['props']) => {
+type Props = { book: BookSummary; onClose: () => void; onSeePainting?: () => void };
+
+const render = (props: Props) => {
 	component = mount(CoverViewer, { target: document.body, props }) as Record<string, unknown>;
 	flushSync();
 	return document.querySelector<HTMLElement>('.cover-viewer')!;
