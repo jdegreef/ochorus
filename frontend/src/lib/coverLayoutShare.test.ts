@@ -17,7 +17,7 @@ const manifest = JSON.parse(
 ) as { twins: Record<string, { layout?: string | null }> };
 
 /** An author layout (`wash/sage`, …) is the accent the cap rations. A series
- *  look (`teenposter`, `woodcut`, … in `BOOK_LAYOUT`) is a series' own cover
+ *  look (`teenposter`, `spine`, … in `BOOK_LAYOUT`) is a series' own cover
  *  in every edition, not an accent on the shelf, so it is not counted. */
 const AUTHOR_LAYOUT_IDS = new Set<string>(Object.values(AUTHOR_LAYOUT).map((l) => l.layout));
 const isLaidOut = (layout: string | null | undefined) =>

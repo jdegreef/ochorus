@@ -7,13 +7,14 @@ storybook (`tmts.py`), a two-ink risograph poster (`anchored.py`), a linocut
 (`bfg.py`); and, in a second set, poster type for Straight Talk
 (`straight.py`), a notebook page for Real Questions (`realq.py`), a gold chain
 for The Golden Chain (`chain.py`) and a woodcut sunburst for A Cloud of Praying
-Witnesses (`woodcut.py`); and a two-tone paper cut for Learning to Pray With
+Witnesses (`woodcut.py`, since replaced by `spine.py`, a coloured spine and
+ribbon on a cream page); and a two-tone paper cut for Learning to Pray With
 (`papercut.py`). `kit.py` holds the shapes, filters and textures they share. Each
 module's `cover(k)` returns the wordless SVG ground and the mockup's type (HTML
 and `CSS`), kept as the reference the site's layouts were set from: the type the
 site draws lives in `frontend/src/lib/components/cover-type.css` (the
 `storybook`, `riso`, `linocut`, `fantasy`, `poster`, `teenposter`, `notebook`,
-`chain` and `woodcut` layouts).
+`chain`, `spine` and `papercut` layouts).
 
     python3 backend/scripts/original_grounds/series_covers/build.py OUTDIR [slug ...]
 
@@ -37,8 +38,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 import papercut  # noqa: E402  (the series modules sit beside this script)
+import spine  # noqa: E402
 import straight  # noqa: E402
-import woodcut  # noqa: E402
 
 SERIES = {
     "tmts": {k: f"tell-me-the-story-{k}" for k in range(1, 10)},
@@ -71,7 +72,8 @@ SERIES = {
         k: f"catena-aurea-{g}"
         for k, g in enumerate(["matthew", "mark", "luke", "john"], 1)
     },
-    "woodcut": woodcut.SLUGS,
+    # 2026-12-07: A Cloud of Praying Witnesses moves to a spine and ribbon.
+    "spine": spine.SLUGS,
     # 2026-12-06: Learning to Pray With, a two-tone paper cut.
     "papercut": papercut.SLUGS,
 }

@@ -853,7 +853,7 @@ VOLUME_NAME_SERIES = frozenset({"tell-me-the-story", "they-were-young", "anchore
 SUBJECT_NAMED_SERIES = frozenset({"learning-to-pray-with"})
 
 #: Series whose cover sets the series name as the kicker over the book's OWN
-#: title (the `woodcut` and `chain` layouts, 2026-12): each edition carries the
+#: title (the `spine` and `chain` layouts, 2026-12): each edition carries the
 #: series, in its language, as `cover_byline`.
 SERIES_KICKER = frozenset({"a-cloud-of-praying-witnesses", "the-golden-chain"})
 
