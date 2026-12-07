@@ -24,8 +24,6 @@ from reading.models import PlanProgress, ReadingProgress, WorkKind
 from .lifecycle import (
     CLASSIC_STEP,
     COMEBACK_STEP,
-    FIRST_BOOK_STEP,
-    PLAN_STEP,
     WELCOME_STEP,
     WINBACK_STEP,
     due_step,
@@ -80,6 +78,48 @@ def _make_profile(email="reader@example.com", locale="en", name="James Reader"):
         display_name=name,
         locale=locale,
     )
+
+
+def _aged_profile(age_days: float, seen_days_ago: float | None = None, **kw) -> UserProfile:
+    """A profile signed up ``age_days`` ago (and last seen ``seen_days_ago``)."""
+    profile = _make_profile(**kw)
+    now = timezone.now()
+    # created_at is auto_now_add; bypass it with an UPDATE.
+    UserProfile.objects.filter(pk=profile.pk).update(
+        created_at=now - timedelta(days=age_days),
+        last_seen_at=now - timedelta(days=seen_days_ago) if seen_days_ago is not None else None,
+    )
+    profile.refresh_from_db()
+    return profile
+
+
+def _sent_email(profile, step: str, *, key: str = "", ago: timedelta = timedelta(0)) -> EmailMessage:
+    """A SENT lifecycle email ``step`` to ``profile``, ``ago`` in the past;
+    ``key`` defaults to the step's own idempotency key."""
+    return EmailMessage.objects.create(
+        recipient=profile,
+        to_email="x@example.com",
+        kind=EmailKind.LIFECYCLE,
+        lifecycle_step=step,
+        idempotency_key=key or f"lifecycle:{step}:{profile.pk}",
+        status=SendStatus.SENT,
+        sent_at=timezone.now() - ago,
+    )
+
+
+def _start_book(profile, *, slug="b1", finished=False):
+    ReadingProgress.objects.create(
+        profile=profile,
+        kind=WorkKind.BOOK,
+        book_slug=slug,
+        language="en",
+        finished_at=timezone.now() if finished else None,
+    )
+
+
+#: For the switched-off emails' own tests, for the day one is switched back on
+#: (emails/retired.py): the off list is emptied while they run.
+ALL_SWITCHED_ON = mock.patch("emails.retired.RETIRED", frozenset())
 
 
 @SENDING
@@ -424,26 +464,12 @@ class CutoffParsingTests(TestCase):
         self.assertIsNone(_parse_cutoff("not-a-date"))
 
 
-# These test the switched-off emails themselves, for the day one is switched
-# back on (emails/retired.py): the off list is emptied while they run.
-@mock.patch("emails.retired.RETIRED", frozenset())
+@ALL_SWITCHED_ON
 class LifecycleStepTests(TestCase):
     """The drip step registry: which step is due given account age and state."""
 
     def _profile(self, *, age_days=0, seen_days_ago=None, **kw):
-        profile = _make_profile(**kw)
-        created = timezone.now() - timedelta(days=age_days)
-        last_seen = (
-            timezone.now() - timedelta(days=seen_days_ago)
-            if seen_days_ago is not None
-            else None
-        )
-        # created_at is auto_now_add; bypass it with an UPDATE.
-        UserProfile.objects.filter(pk=profile.pk).update(
-            created_at=created, last_seen_at=last_seen
-        )
-        profile.refresh_from_db()
-        return profile
+        return _aged_profile(age_days, seen_days_ago, **kw)
 
     def _mark_sent(self, profile, *steps):
         for step in steps:
@@ -467,102 +493,37 @@ class LifecycleStepTests(TestCase):
         profile = self._profile(age_days=0)
         self.assertIsNone(due_step(profile, timezone.now()))
 
-    def test_plan_nudge_after_welcome_when_no_plan(self):
-        profile = self._profile(age_days=3)
-        self._mark_sent(profile, WELCOME_STEP)
-        self.assertEqual(due_step(profile, timezone.now()).name, PLAN_STEP)
-
-    def test_plan_nudge_skipped_when_reader_has_a_plan(self):
-        profile = self._profile(age_days=3)
-        self._mark_sent(profile, WELCOME_STEP)
-        PlanProgress.objects.create(
-            profile=profile, plan_slug="humility-plan", started_at=timezone.now(), done=[]
-        )
-        # Day 3 with a plan: welcome sent, plan skipped, classic needs day 4+,
-        # no last_seen for comeback → nothing due yet.
-        self.assertIsNone(due_step(profile, timezone.now()))
-
-    def _start_book(self, profile, *, slug="b1", finished=False):
-        ReadingProgress.objects.create(
-            profile=profile,
-            kind=WorkKind.BOOK,
-            book_slug=slug,
-            language="en",
-            finished_at=timezone.now() if finished else None,
-        )
-
-    def test_finish_first_book_due_when_started_but_unfinished(self):
-        profile = self._profile(age_days=3)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP)
-        self._start_book(profile)  # opened, not finished
-        self.assertEqual(due_step(profile, timezone.now()).name, FIRST_BOOK_STEP)
-
-    def test_finish_first_book_skipped_without_a_started_book(self):
-        profile = self._profile(age_days=3)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP)
-        # Nothing opened yet — the finish nudge doesn't apply; classic waits day 4.
-        self.assertIsNone(due_step(profile, timezone.now()))
-
-    def test_finish_first_book_skipped_after_a_finish(self):
-        profile = self._profile(age_days=3)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP)
-        self._start_book(profile, slug="done", finished=True)
-        self.assertIsNone(due_step(profile, timezone.now()))
-
-    def test_finish_first_book_precedes_classic(self):
-        # A reader with a book in hand is pointed back to it, not at a new classic.
-        profile = self._profile(age_days=5)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP)
-        self._start_book(profile)
-        self.assertEqual(due_step(profile, timezone.now()).name, FIRST_BOOK_STEP)
-
-    @SENDING
-    @mock.patch("emails.sending.send_email", return_value="rid")
-    def test_finish_first_book_sends_end_to_end(self, send):
-        # Exercises the render path (copy + CTA), not just the due predicate.
-        profile = self._profile(age_days=3)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP)
-        # Back-date the earlier steps past the 20h gap so this one can send now.
-        EmailMessage.objects.filter(recipient=profile).update(
-            sent_at=timezone.now() - timedelta(hours=48)
-        )
-        self._start_book(profile)
-        message = send_due(profile)
-        self.assertEqual(message.lifecycle_step, FIRST_BOOK_STEP)
-        self.assertEqual(message.status, SendStatus.SENT)
-        self.assertEqual(send.call_count, 1)
-
     def test_classic_due_on_day_four(self):
         profile = self._profile(age_days=5)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP)
+        self._mark_sent(profile, WELCOME_STEP)
         self.assertEqual(due_step(profile, timezone.now()).name, CLASSIC_STEP)
 
     def test_comeback_when_reader_has_lapsed(self):
         profile = self._profile(age_days=30, seen_days_ago=10)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP, CLASSIC_STEP)
+        self._mark_sent(profile, WELCOME_STEP, CLASSIC_STEP)
         self.assertEqual(due_step(profile, timezone.now()).name, COMEBACK_STEP)
 
     def test_recently_active_reader_gets_no_comeback(self):
         profile = self._profile(age_days=30, seen_days_ago=1)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP, CLASSIC_STEP)
+        self._mark_sent(profile, WELCOME_STEP, CLASSIC_STEP)
         self.assertIsNone(due_step(profile, timezone.now()))
 
     def test_winback_when_deeply_dormant(self):
         profile = self._profile(age_days=90, seen_days_ago=35)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP, CLASSIC_STEP, COMEBACK_STEP)
+        self._mark_sent(profile, WELCOME_STEP, CLASSIC_STEP, COMEBACK_STEP)
         self.assertEqual(due_step(profile, timezone.now()).name, WINBACK_STEP)
 
     def test_winback_not_due_before_thirty_days(self):
         # 20 days quiet: comeback already sent, winback needs 30 → nothing due.
         profile = self._profile(age_days=90, seen_days_ago=20)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP, CLASSIC_STEP, COMEBACK_STEP)
+        self._mark_sent(profile, WELCOME_STEP, CLASSIC_STEP, COMEBACK_STEP)
         self.assertIsNone(due_step(profile, timezone.now()))
 
     @SENDING
     @mock.patch("emails.sending.send_email", return_value="rid")
     def test_winback_sends_end_to_end(self, send):
         profile = self._profile(age_days=90, seen_days_ago=35)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP, CLASSIC_STEP, COMEBACK_STEP)
+        self._mark_sent(profile, WELCOME_STEP, CLASSIC_STEP, COMEBACK_STEP)
         # Back-date the earlier steps past the 20h gap so winback can send now.
         EmailMessage.objects.filter(recipient=profile).update(
             sent_at=timezone.now() - timedelta(hours=48)
@@ -623,7 +584,7 @@ class LifecycleStepTests(TestCase):
             sent_at=timezone.now() - timedelta(days=2),
         )
         message = send_due(profile)
-        self.assertEqual(message.lifecycle_step, PLAN_STEP)
+        self.assertEqual(message.lifecycle_step, CLASSIC_STEP)
         send.assert_called_once()
 
 
@@ -1278,9 +1239,7 @@ class SeriesCandidateProfilesTests(TestCase):
 
 
 @SENDING
-# These test the switched-off emails themselves, for the day one is switched
-# back on (emails/retired.py): the off list is emptied while they run.
-@mock.patch("emails.retired.RETIRED", frozenset())
+@ALL_SWITCHED_ON
 class SeriesNudgeSendTests(TestCase):
     def setUp(self):
         self.profile = _make_profile()
@@ -1460,9 +1419,7 @@ class MilestoneDueTests(TestCase):
 
 
 @SENDING
-# These test the switched-off emails themselves, for the day one is switched
-# back on (emails/retired.py): the off list is emptied while they run.
-@mock.patch("emails.retired.RETIRED", frozenset())
+@ALL_SWITCHED_ON
 class MilestoneSendTests(TestCase):
     def setUp(self):
         self.profile = _make_profile()

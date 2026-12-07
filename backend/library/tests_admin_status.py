@@ -88,7 +88,7 @@ class StatusViewTests(TestCase):
         self.assertEqual(jobs["send_lifecycle_emails"]["state"], "ok")
         self.assertEqual(jobs["send_due_broadcasts"]["state"], "late")
         self.assertEqual(jobs["run_automations"]["state"], "failing")
-        self.assertEqual(jobs["send_series_nudges"]["state"], "never")
+        self.assertEqual(jobs["send_getting_started"]["state"], "never")
         self.assertEqual(data["worst"], "failing")
 
     def test_it_never_shows_a_secret(self):

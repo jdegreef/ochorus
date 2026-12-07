@@ -20,7 +20,7 @@ from emails.plan_reminders import (
     reads_on,
     send_due,
 )
-from emails.tests import SENDING, _make_profile
+from emails.tests import ALL_SWITCHED_ON, SENDING, _make_profile
 from library.models import Author, Book, Chapter, Plan, PlanDay
 from reading.models import PlanProgress, PlanSchedule, ReadingDay
 
@@ -91,7 +91,7 @@ class PlanReminderDueTests(TestCase):
         self.profile.save(update_fields=["locale"])
         self.assertIsNone(self.due())
 
-    @mock.patch("emails.retired.RETIRED", frozenset())
+    @ALL_SWITCHED_ON
     def test_pauses_after_three_idle_days(self):
         later = NOW + timedelta(days=3)  # last read 6 Oct → 9 Oct is 3 days on
         due = self.due(later)
@@ -195,7 +195,7 @@ class PlanReminderSendTests(TestCase):
         self.assertFalse(EmailMessage.objects.filter(lifecycle_step=PLAN_PAUSED_STEP).exists())
 
     @mock.patch("emails.sending.send_email", return_value="rid")
-    @mock.patch("emails.retired.RETIRED", frozenset())
+    @ALL_SWITCHED_ON
     def test_paused_email_is_sent_once_per_idle_stretch(self, send):
         later = NOW + timedelta(days=3)
         first = send_due(self.profile, later)

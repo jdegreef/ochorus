@@ -2,14 +2,14 @@
 
 ``send_email_cron`` runs this each pass, after the lifecycle emails. Safe to run
 repeatedly: one email per reader ever (its idempotency key), and only readers
-who signed up 7-9 days ago are looked at.
+due it — signed up 7-9 days ago, welcomed, not sent it — are looked at.
 """
 
 from __future__ import annotations
 
 from django.core.management.base import BaseCommand
 
-from emails.getting_started import candidates, send_due, variant, was_sent
+from emails.getting_started import candidates, send_due, variant
 from emails.sweeps import run_sweep
 
 
@@ -26,15 +26,11 @@ class Command(BaseCommand):
     def handle(self, *args, **opts):
         profiles = candidates()
         if opts["dry_run"]:
-            due = 0
             for profile in profiles:
-                step = None if was_sent(profile) else variant(profile)
-                if step is not None:
-                    due += 1
-                    self.stdout.write(
-                        f"would send {step}: {profile.pk} ({profile.locale})"
-                    )
-            self.stdout.write(self.style.SUCCESS(f"dry run: {due} due"))
+                self.stdout.write(
+                    f"would send {variant(profile)}: {profile.pk} ({profile.locale})"
+                )
+            self.stdout.write(self.style.SUCCESS(f"dry run: {len(profiles)} due"))
             return
         sent, skipped, failed = run_sweep(profiles, send_due)
         self.stdout.write(
