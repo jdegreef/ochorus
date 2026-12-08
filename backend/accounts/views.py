@@ -103,6 +103,7 @@ class MeView(APIView):
             "tts_rate": profile.tts_rate,
             "tts_voice_uri": profile.tts_voice_uri,
             "timezone": profile.timezone,
+            "weekly_goal": profile.weekly_goal,
         }
 
     def get(self, request):
@@ -168,6 +169,13 @@ class MeView(APIView):
         if isinstance(data.get("timezone"), str):
             profile.timezone = data["timezone"].strip()[:40]
             updated.append("timezone")
+
+        # The weekly reading goal, days a week: clamped like the dashboard's
+        # own setter. Not a whole number (or a bool) is ignored.
+        goal = data.get("weekly_goal")
+        if isinstance(goal, int) and not isinstance(goal, bool):
+            profile.weekly_goal = max(1, min(7, goal))
+            updated.append("weekly_goal")
 
         if updated:
             profile.save(update_fields=[*updated, "updated_at"])

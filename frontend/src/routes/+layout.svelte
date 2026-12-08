@@ -13,6 +13,7 @@
 	import { readerPrefs } from '$lib/readerPrefs.svelte';
 	import { siteFont } from '$lib/siteFont.svelte';
 	import { palette } from '$lib/palette.svelte';
+	import { readingGoal } from '$lib/readingGoal.svelte';
 	import { listen } from '$lib/listen.svelte';
 	import { browser } from '$app/environment';
 	import { API_BASE_URL, SITE_URL } from '$lib/config';
@@ -308,6 +309,7 @@
 		// touch the values so the effect tracks them
 		void theme.current;
 		void palette.current;
+		void readingGoal.perWeek;
 		void readerPrefs.own.scale;
 		void listen.ownRate;
 		void listen.voiceURI;
