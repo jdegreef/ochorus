@@ -96,10 +96,25 @@ class CandidateTests(TestCase):
         due = _reader(tz="Not/AZone")
         self.assertEqual(recap.candidates(NOW), [due])
 
-    def test_nobody_when_it_is_nobodys_sunday_evening(self):
+    def test_no_query_when_it_cannot_be_sunday_evening_anywhere(self):
         _reader()
-        with self.assertNumQueries(1):
+        with self.assertNumQueries(0):
             self.assertEqual(recap.candidates(NOW - timedelta(days=2)), [])
+
+    def test_one_query_when_no_reader_is_in_the_window(self):
+        _reader(tz="Asia/Tokyo")
+        with self.assertNumQueries(1):
+            self.assertEqual(recap.candidates(NOW), [])
+
+    def test_readers_who_turned_the_recap_off_are_left_out(self):
+        off = _reader()
+        subscription, _ = EmailSubscription.objects.get_or_create(profile=off)
+        subscription.stream_prefs = {"weekly_recap": False}
+        subscription.save()
+        on = _reader()
+        EmailSubscription.objects.get_or_create(profile=on)
+        no_row_yet = _reader()
+        self.assertEqual(recap.candidates(NOW), [on, no_row_yet])
 
     def test_new_readers_and_readers_already_sent_this_week_are_left_out(self):
         _reader(age_days=5)
@@ -211,7 +226,7 @@ class ActiveWeekTests(TestCase):
                 book_slug=slug,
                 language="en",
             )
-        read = recap._read_this_week(self.profile, recap._start(MONDAY, UTC))
+        read = recap._read_this_week(self.profile, datetime.combine(MONDAY, datetime.min.time(), tzinfo=UTC))
         self.assertEqual(
             [(b["type"], b["slug"]) for b in read],
             [
@@ -337,7 +352,7 @@ class LanguageTests(TestCase):
                     profile=profile,
                     subscription=subscription,
                     lang=lang,
-                    cards=built["cards"],
+                    cards={},
                 )
                 self.assertIn("brand/email-lamp-lit.png", rendered.html)
                 self.assertEqual(rendered.html.count("email-lamp-"), 7)

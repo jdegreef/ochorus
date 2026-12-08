@@ -33,15 +33,15 @@ email language (``emails/copy.py`` ``weekly_recap``).
 
 from __future__ import annotations
 
-from datetime import date, datetime, time, timedelta
+from datetime import UTC, date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
-from django.db.models import CharField, Exists, OuterRef, Sum, Value
-from django.db.models.functions import Cast, Concat
+from django.db.models import Exists, OuterRef, Sum
 from django.utils import timezone
 
+from accounts.geo import zone_for
 from accounts.models import UserProfile
-from library.models import Book, Plan
+from library.models import Book, Plan, PlanDay
 from reading.models import (
     PlanProgress,
     ReadingDay,
@@ -53,9 +53,9 @@ from reading.streaks import reading_streaks
 
 from . import copy as copy_mod
 from . import getting_started
-from .auto_emails import language_name, published_after
+from .auto_emails import closing, language_name, new_works
 from .blocks import BlockType, prefetch_progress
-from .milestones import MILESTONES
+from .milestones import MILESTONES, finished_book_count
 from .models import (
     EmailEvent,
     EmailKind,
@@ -64,10 +64,10 @@ from .models import (
     EventType,
     SendStatus,
     idempotency_key,
+    idempotency_key_of_outer_profile,
 )
-from .plan_reminders import _zone
 from .recipient import verified_email
-from .rendering import email_language, render_blocks
+from .rendering import email_language, fill_placeholders, render_blocks
 from .sending import deliver
 from .series_nudge import next_series_volume
 
@@ -78,10 +78,17 @@ SEND_DAY = 6
 SEND_FROM = time(18, 0)
 #: ...until this one; a recap not sent by then waits for next week.
 SEND_BY = time(22, 0)
+#: When, in UTC, it can be Sunday evening anywhere: from 18:00 at UTC+14
+#: (Sunday 04:00 UTC) to 22:00 at UTC-12 (Monday 10:00 UTC), as hours after
+#: Sunday 00:00 UTC. Outside it a pass doesn't query at all.
+_ANYWHERE_FROM, _ANYWHERE_BY = 4, 24 + 10
 #: The goal the dashboard shows a reader who never set one (readingGoal.svelte.ts).
 DEFAULT_GOAL = 4
 #: No recap until getting started is this old, so they never share a week.
 AFTER_GETTING_STARTED = timedelta(days=5)
+#: Signed up this long ago, getting started is behind any reader: its window
+#: closed, or it went out at least AFTER_GETTING_STARTED ago.
+_SURELY_SETTLED = getting_started.AFTER + getting_started.WINDOW + AFTER_GETTING_STARTED
 #: Recaps in a row with no reading and no opens before they stop.
 STOP_AFTER = 4
 #: Most works "what you read" lists.
@@ -92,6 +99,27 @@ SUGGEST_LIMIT = 3
 SUGGEST_POOL = 24
 
 
+def _zone(name: str) -> ZoneInfo:
+    return zone_for(name) or ZoneInfo("UTC")
+
+
+def _work(kind: str, slug: str, label: str = "") -> dict:
+    return {"type": kind, "slug": slug, "label": label}
+
+
+def _text(text: str) -> dict:
+    return {"type": BlockType.TEXT, "text": text}
+
+
+def _heading(text: str) -> dict:
+    return {"type": BlockType.HEADING, "text": text}
+
+
+def _continue(words: dict) -> dict:
+    """The reader's book in progress, as a card (left out when there is none)."""
+    return {"type": BlockType.CONTINUE, "heading": "", "label": words["continue_label"]}
+
+
 # --- When -------------------------------------------------------------------------
 
 
@@ -99,20 +127,22 @@ def _in_window(local_now: datetime) -> bool:
     return local_now.weekday() == SEND_DAY and SEND_FROM <= local_now.time() < SEND_BY
 
 
-def _sent_key(sunday: date) -> Concat:
-    """The idempotency key of the reader's (the outer row's) recap for the week
-    ending ``sunday``, exactly as :func:`idempotency_key` writes it."""
-    return Concat(
-        Value(f"{EmailKind.LIFECYCLE}:{STEP}:{sunday.isoformat()}:"),
-        Cast(OuterRef("pk"), CharField()),
-    )
+def _week_key(sunday: date) -> str:
+    """The idempotency discriminator of the recap for the week ending ``sunday``."""
+    return f"{STEP}:{sunday.isoformat()}"
 
 
 def candidates(now: datetime | None = None) -> list[UserProfile]:
-    """Readers whose Sunday evening it is now and who haven't had this week's
-    recap. Cheap when nobody is due: the time zones in the window are worked out
-    first (one row per zone), and readers are queried only for those."""
+    """Readers whose Sunday evening it is now, who want the recap and haven't
+    had this week's. Cheap when nobody is due: outside the hours when it can be
+    Sunday evening anywhere there is no query at all; inside them, the time zones
+    in the window are worked out first (one row per zone), and readers are
+    queried only for those."""
     now = now or timezone.now()
+    utc = now.astimezone(UTC)
+    hours = ((utc.weekday() - SEND_DAY) % 7) * 24 + utc.hour
+    if not _ANYWHERE_FROM <= hours < _ANYWHERE_BY:
+        return []
     zones = [
         name
         for name in UserProfile.objects.values_list("timezone", flat=True).distinct()
@@ -122,7 +152,15 @@ def candidates(now: datetime | None = None) -> list[UserProfile]:
         return []
     # Every zone in the window is on the same Sunday: two Sundays are a week apart.
     sunday = now.astimezone(_zone(zones[0])).date()
-    sent = EmailMessage.objects.filter(idempotency_key=_sent_key(sunday))
+    sent = EmailMessage.objects.filter(
+        idempotency_key=idempotency_key_of_outer_profile(
+            EmailKind.LIFECYCLE, _week_key(sunday)
+        )
+    )
+    # A reader with no subscription row yet has every default, the recap on.
+    unwanted = EmailSubscription.objects.filter(profile=OuterRef("pk")).exclude(
+        EmailSubscription.wants_stream_q(STEP)
+    )
     return list(
         UserProfile.objects.filter(
             timezone__in=zones,
@@ -130,6 +168,7 @@ def candidates(now: datetime | None = None) -> list[UserProfile]:
             created_at__lte=now - getting_started.AFTER - getting_started.WINDOW,
         )
         .exclude(Exists(sent))
+        .exclude(Exists(unwanted))
         .order_by("pk")
     )
 
@@ -138,10 +177,10 @@ def candidates(now: datetime | None = None) -> list[UserProfile]:
 
 
 def _getting_started_behind(profile, now: datetime) -> bool:
-    """Getting started settled, and if it went out, at least
-    :data:`AFTER_GETTING_STARTED` ago."""
-    if not getting_started.settled(profile, now):
-        return False
+    """Getting started is settled (sent, or its window passed) and, if it went
+    out, at least :data:`AFTER_GETTING_STARTED` ago."""
+    if now - profile.created_at >= _SURELY_SETTLED:
+        return True
     sent_at = (
         EmailMessage.objects.filter(
             idempotency_key=idempotency_key(
@@ -152,14 +191,14 @@ def _getting_started_behind(profile, now: datetime) -> bool:
         .values_list("sent_at", flat=True)
         .first()
     )
-    return sent_at is None or now - sent_at >= AFTER_GETTING_STARTED
+    if sent_at is None:
+        return getting_started.settled(profile, now)
+    return now - sent_at >= AFTER_GETTING_STARTED
 
 
-def stopped(profile) -> bool:
-    """Whether the recap has stopped for this reader: the last
-    :data:`STOP_AFTER` recaps went out and, since the first of them, they
-    neither read nor opened (or clicked) any email."""
-    recent = list(
+def _recent_recaps(profile) -> list[datetime]:
+    """When the reader's last :data:`STOP_AFTER` recaps went out, newest first."""
+    return list(
         EmailMessage.objects.filter(
             recipient=profile,
             lifecycle_step=STEP,
@@ -169,6 +208,13 @@ def stopped(profile) -> bool:
         .order_by("-sent_at")
         .values_list("sent_at", flat=True)[:STOP_AFTER]
     )
+
+
+def stopped(profile, recent: list[datetime] | None = None) -> bool:
+    """Whether the recap has stopped for this reader: the last
+    :data:`STOP_AFTER` recaps went out (``recent``, :func:`_recent_recaps`) and,
+    since the first of them, they neither read nor opened (or clicked) any email."""
+    recent = _recent_recaps(profile) if recent is None else recent
     if len(recent) < STOP_AFTER:
         return False
     since = recent[-1]
@@ -182,16 +228,6 @@ def stopped(profile) -> bool:
 
 
 # --- What ---------------------------------------------------------------------------
-
-
-def _week(local_now: datetime) -> tuple[date, date]:
-    """The week ending on the local date of ``local_now``: its Monday and Sunday."""
-    sunday = local_now.date()
-    return sunday - timedelta(days=6), sunday
-
-
-def _start(day: date, zone: ZoneInfo) -> datetime:
-    return datetime.combine(day, time.min, tzinfo=zone)
 
 
 def _read_this_week(profile, since: datetime) -> list[dict]:
@@ -209,9 +245,7 @@ def _read_this_week(profile, since: datetime) -> list[dict]:
         .annotate(total=Sum("seconds"))
         .order_by("-total", "book_slug")[:READ_LIMIT]
     )
-    blocks = [
-        {"type": row["kind"], "slug": row["book_slug"], "label": ""} for row in rows
-    ]
+    blocks = [_work(row["kind"], row["book_slug"]) for row in rows]
     if blocks:
         return blocks
     # Readers whose device sends no sessions still move their place in a book.
@@ -222,7 +256,7 @@ def _read_this_week(profile, since: datetime) -> list[dict]:
         .order_by("-updated_at")
         .values_list("book_slug", flat=True)[:READ_LIMIT]
     )
-    return [{"type": BlockType.BOOK, "slug": slug, "label": ""} for slug in slugs]
+    return [_work(BlockType.BOOK, slug) for slug in slugs]
 
 
 def _finished_this_week(profile, since: datetime) -> list[str]:
@@ -240,9 +274,7 @@ def _milestone(profile, finished_this_week: int) -> int | None:
     this week, if any: the highest, as the milestone email chose."""
     if not finished_this_week:
         return None
-    total = ReadingProgress.objects.filter(
-        profile=profile, kind=WorkKind.BOOK, finished_at__isnull=False
-    ).count()
+    total = finished_book_count(profile)
     crossed = [m for m in MILESTONES if total - finished_this_week < m <= total]
     return max(crossed) if crossed else None
 
@@ -250,14 +282,25 @@ def _milestone(profile, finished_this_week: int) -> int | None:
 def _plan_in_progress(profile, lang: str) -> str | None:
     """The slug of the plan the reader started most recently and hasn't
     finished, when it is published in ``lang``."""
-    for progress in PlanProgress.objects.filter(profile=profile).order_by(
-        "-started_at"
+    progress = list(
+        PlanProgress.objects.filter(profile=profile).order_by("-started_at")
+    )
+    if not progress:
+        return None
+    plans = dict(
+        Plan.objects.filter(
+            slug__in=[p.plan_slug for p in progress], language=lang, is_published=True
+        ).values_list("slug", "pk")
+    )
+    days: dict[int, set[int]] = {}
+    for plan_id, day in PlanDay.objects.filter(plan_id__in=plans.values()).values_list(
+        "plan_id", "day"
     ):
-        plan = Plan.objects.filter(
-            slug=progress.plan_slug, language=lang, is_published=True
-        ).first()
-        if plan is not None and plan.days.exclude(day__in=progress.done or []).exists():
-            return plan.slug
+        days.setdefault(plan_id, set()).add(day)
+    for p in progress:
+        plan_id = plans.get(p.plan_slug)
+        if plan_id is not None and days.get(plan_id, set()) - set(p.done or []):
+            return p.plan_slug
     return None
 
 
@@ -273,182 +316,182 @@ def _suggestions(profile, lang: str, turn: int) -> list[dict]:
         .order_by("sort_order", "slug")
         .values_list("slug", flat=True)[:SUGGEST_POOL]
     )
-    if not pool:
-        return []
-    picks = [
-        pool[(turn * SUGGEST_LIMIT + i) % len(pool)]
-        for i in range(min(SUGGEST_LIMIT, len(pool)))
-    ]
+    count = min(SUGGEST_LIMIT, len(pool))
     return [
-        {"type": BlockType.BOOK, "slug": slug, "label": ""}
-        for slug in dict.fromkeys(picks)
+        _work(BlockType.BOOK, pool[(turn * SUGGEST_LIMIT + i) % len(pool)])
+        for i in range(count)
     ]
-
-
-def _new_in_language(profile, lang: str, since: datetime, now: datetime) -> list[dict]:
-    """The works published in ``lang`` since the reader's last recap (or this
-    week), unless they switched off "new in your language"."""
-    last = (
-        EmailMessage.objects.filter(
-            recipient=profile, lifecycle_step=STEP, status=SendStatus.SENT
-        )
-        .order_by("-sent_at")
-        .values_list("sent_at", flat=True)
-        .first()
-    )
-    rows = published_after(lang, last or since, now, SUGGEST_LIMIT)
-    return [{"type": kind, "slug": slug, "label": ""} for _, kind, slug in rows]
-
-
-def _fill(text: str, **values) -> str:
-    for key, value in values.items():
-        text = text.replace("{" + key + "}", str(value))
-    return text
-
-
-def _text(text: str) -> dict:
-    return {"type": BlockType.TEXT, "text": text}
-
-
-def _heading(text: str) -> dict:
-    return {"type": BlockType.HEADING, "text": text}
 
 
 def _next_step(
-    profile, words: dict, lang: str, cards: dict, turn: int, finished: list[str]
+    profile, words: dict, lang: str, has_progress: bool, turn: int, finished: list[str]
 ) -> list[dict]:
     """The one thing to read next, as blocks under the "next step" heading."""
     series = next_series_volume(profile) if finished else None
     if series is not None and series[0].slug in finished:
-        step = {
-            "type": BlockType.BOOK,
-            "slug": series[1].slug,
-            "label": words["series_label"],
-        }
-    elif cards.get(("progress", profile.pk)):
-        step = {
-            "type": BlockType.CONTINUE,
-            "heading": "",
-            "label": words["continue_label"],
-        }
+        step = _work(BlockType.BOOK, series[1].slug, words["series_label"])
+    elif has_progress:
+        step = _continue(words)
     elif plan := _plan_in_progress(profile, lang):
-        step = {"type": BlockType.PLAN, "slug": plan, "label": words["plan_label"]}
-    else:
-        picks = _suggestions(profile, lang, turn)
-        if not picks:
-            return []
+        step = _work(BlockType.PLAN, plan, words["plan_label"])
+    elif picks := _suggestions(profile, lang, turn):
         step = {**picks[0], "label": words["suggest_label"]}
+    else:
+        return []
     return [_heading(words["next_heading"]), step]
 
 
-def content(profile, subscription, now: datetime | None = None) -> dict | None:
+def _active(
+    profile, words, lang, *, week, read_days, since, has_progress, turn
+) -> list[dict]:
+    """The blocks of a week with reading, after the greeting."""
+    sunday = week[-1]
+    count = sum(day in read_days for day in week)
+    goal = profile.weekly_goal or DEFAULT_GOAL
+    caption = (
+        words["goal_met"]
+        if count >= goal
+        else fill_placeholders(
+            words["goal_line"], {"{count}": str(count), "{goal}": str(goal)}
+        )
+    )
+    blocks = [
+        *[_text(p) for p in words["paragraphs"]],
+        {
+            "type": BlockType.LAMPS,
+            "days": "".join("1" if day in read_days else "0" for day in week),
+            "labels": words["weekdays"],
+            "caption": caption,
+        },
+    ]
+    # The streak needs the days before this week too.
+    history = ReadingDay.objects.filter(profile=profile, day__lte=sunday).values_list(
+        "day", flat=True
+    )
+    streak, _ = reading_streaks(history, today=sunday)
+    if streak >= 2:
+        blocks.append(
+            _text(fill_placeholders(words["streak_line"], {"{streak}": str(streak)}))
+        )
+    if read := _read_this_week(profile, since):
+        blocks += [_heading(words["read_heading"]), *read]
+    finished = _finished_this_week(profile, since)
+    titles = dict(
+        Book.objects.filter(slug__in=finished, language=lang).values_list(
+            "slug", "title"
+        )
+    )
+    lines = [
+        fill_placeholders(words["finished_line"], {"{title}": titles[s]})
+        for s in finished
+        if s in titles
+    ]
+    if milestone := _milestone(profile, len(finished)):
+        lines.append(
+            fill_placeholders(words["milestone_line"], {"{count}": str(milestone)})
+        )
+    if lines:
+        blocks.append(_text("\n\n".join(lines)))
+    return blocks + _next_step(profile, words, lang, has_progress, turn, finished)
+
+
+def _quiet(
+    profile, subscription, words, lang, *, since, last_recap, now, has_progress, turn
+) -> list[dict]:
+    """The blocks of a week without reading, after the greeting."""
+    blocks = [_text(words["quiet_text"])]
+    if has_progress:
+        blocks.append(_continue(words))
+    # What's new since the last recap (or this week), unless they turned it off.
+    new = (
+        new_works(lang, last_recap or since, now, SUGGEST_LIMIT)
+        if subscription.wants_stream("new_in_language")
+        else []
+    )
+    if new:
+        heading = fill_placeholders(
+            words["new_heading"], {"{language}": language_name(lang)}
+        )
+        return blocks + [_heading(heading), *new]
+    if picks := _suggestions(profile, lang, turn):
+        blocks += [_heading(words["suggest_heading"]), *picks]
+    return blocks
+
+
+def content(
+    profile,
+    subscription,
+    now: datetime | None = None,
+    *,
+    cards: dict | None = None,
+    last_recap: datetime | None = None,
+) -> dict | None:
     """The reader's recap for the week ending now — ``{"subject", "content",
-    "lang"}`` with ``content`` in the designer's block format — or ``None`` when
-    the email language has no words for it."""
+    "lang", "sunday"}``, ``content`` in the designer's block format — or
+    ``None`` when the email language has no words for it.
+
+    ``cards`` is the sweep's library-card cache (see ``blocks.resolve``), so a
+    book many readers are shown is looked up once; ``last_recap`` is when the
+    reader's last recap went out, where "new in your language" starts."""
     now = now or timezone.now()
     lang = email_language(profile, subscription)
     words = copy_mod.LIFECYCLE[STEP].get(lang)
     if words is None:
         return None
     zone = _zone(profile.timezone)
-    local_now = now.astimezone(zone)
-    monday, sunday = _week(local_now)
-    since = _start(monday, zone)
+    sunday = now.astimezone(zone).date()
+    week = [sunday - timedelta(days=6 - i) for i in range(7)]
+    since = datetime.combine(week[0], time.min, tzinfo=zone)
     turn = sunday.toordinal() // 7
+    cards = {} if cards is None else cards
+    if ("progress", profile.pk) not in cards:
+        prefetch_progress([profile.pk], cards)
+    has_progress = cards[("progress", profile.pk)] is not None
 
     read_days = set(
-        ReadingDay.objects.filter(profile=profile, day__lte=sunday).values_list(
-            "day", flat=True
-        )
+        ReadingDay.objects.filter(
+            profile=profile, day__range=(week[0], sunday)
+        ).values_list("day", flat=True)
     )
-    week = [monday + timedelta(days=i) for i in range(7)]
-    lit = [day in read_days for day in week]
-    count = sum(lit)
-
-    cards: dict = {}
-    prefetch_progress([profile.pk], cards)
-    greeting = _text(str(words["greeting"]).replace("{name}", "{first_name}"))
-    blocks: list[dict]
-    if count:
-        goal = profile.weekly_goal or DEFAULT_GOAL
-        caption = (
-            words["goal_met"]
-            if count >= goal
-            else _fill(words["goal_line"], count=count, goal=goal)
+    # {name} is the merge tag for the reader's name (merge_tags.ALIASES).
+    if read_days:
+        body = _active(
+            profile,
+            words,
+            lang,
+            week=week,
+            read_days=read_days,
+            since=since,
+            has_progress=has_progress,
+            turn=turn,
         )
-        blocks = [
-            _heading(words["heading"]),
-            greeting,
-            *[_text(p) for p in words["paragraphs"]],
-            {
-                "type": BlockType.LAMPS,
-                "days": "".join("1" if x else "0" for x in lit),
-                "labels": words["weekdays"],
-                "caption": caption,
-            },
-        ]
-        streak, _ = reading_streaks(read_days, today=sunday)
-        if streak >= 2:
-            blocks.append(_text(_fill(words["streak_line"], streak=streak)))
-        read = _read_this_week(profile, since)
-        if read:
-            blocks += [_heading(words["read_heading"]), *read]
-        finished = _finished_this_week(profile, since)
-        titles = dict(
-            Book.objects.filter(slug__in=finished, language=lang).values_list(
-                "slug", "title"
-            )
+        heading, subject, preheader = (
+            words["heading"],
+            words["subject"],
+            words["preheader"],
         )
-        lines = [
-            _fill(words["finished_line"], title=titles[s])
-            for s in finished
-            if s in titles
-        ]
-        if milestone := _milestone(profile, len(finished)):
-            lines.append(_fill(words["milestone_line"], count=milestone))
-        if lines:
-            blocks.append(_text("\n\n".join(lines)))
-        blocks += _next_step(profile, words, lang, cards, turn, finished)
-        subject, preheader = words["subject"], words["preheader"]
     else:
-        blocks = [
-            _heading(words["quiet_heading"]),
-            greeting,
-            _text(words["quiet_text"]),
-        ]
-        if cards.get(("progress", profile.pk)):
-            blocks.append(
-                {
-                    "type": BlockType.CONTINUE,
-                    "heading": "",
-                    "label": words["continue_label"],
-                }
-            )
-        new = []
-        if subscription.wants_stream("new_in_language"):
-            new = _new_in_language(profile, lang, since, now)
-        if new:
-            blocks += [
-                _heading(_fill(words["new_heading"], language=language_name(lang))),
-                *new,
-            ]
-        elif picks := _suggestions(profile, lang, turn):
-            blocks += [_heading(words["suggest_heading"]), *picks]
-        subject, preheader = words["quiet_subject"], words["quiet_preheader"]
-
-    blocks += [
-        {
-            "type": BlockType.BUTTON,
-            "label": words["cta_label"],
-            "path": words["cta_path"],
-        },
-        _text(f"{words['signoff']}\n{words['signature']}"),
-    ]
+        body = _quiet(
+            profile,
+            subscription,
+            words,
+            lang,
+            since=since,
+            last_recap=last_recap,
+            now=now,
+            has_progress=has_progress,
+            turn=turn,
+        )
+        heading, subject, preheader = (
+            words["quiet_heading"],
+            words["quiet_subject"],
+            words["quiet_preheader"],
+        )
+    blocks = [_heading(heading), _text(words["greeting"]), *body, *closing(words)]
     return {
         "subject": subject,
         "content": {"preheader": preheader, "blocks": blocks},
         "lang": lang,
-        "cards": cards,
         "sunday": sunday,
     }
 
@@ -456,34 +499,46 @@ def content(profile, subscription, now: datetime | None = None) -> dict | None:
 # --- Sending ------------------------------------------------------------------------
 
 
-def send_due(profile, now: datetime | None = None) -> EmailMessage | None:
+def send_due(
+    profile, now: datetime | None = None, *, cards: dict | None = None
+) -> EmailMessage | None:
     """Send this reader's recap for the week, if it is due.
 
     ``None`` when it isn't their Sunday evening, they switched the recap off (or
     are suppressed), getting started isn't behind them, the recap has stopped,
     there are no words in their email language, or they have no deliverable
-    address."""
+    address. ``cards`` is the sweep's shared card cache (:func:`content`)."""
     now = now or timezone.now()
     if not _in_window(now.astimezone(_zone(profile.timezone))):
         return None
     subscription, _ = EmailSubscription.objects.get_or_create(profile=profile)
     if not subscription.wants(EmailKind.LIFECYCLE, STEP):
         return None
-    if not _getting_started_behind(profile, now) or stopped(profile):
+    if not _getting_started_behind(profile, now):
+        return None
+    recent = _recent_recaps(profile)
+    if stopped(profile, recent):
+        return None
+    if email_language(profile, subscription) not in copy_mod.LIFECYCLE[STEP]:
         return None
     to_email = verified_email(profile)
     if not to_email:
         return None
-    built = content(profile, subscription, now)
-    if built is None:
-        return None
+    cards = {} if cards is None else cards
+    built = content(
+        profile,
+        subscription,
+        now,
+        cards=cards,
+        last_recap=recent[0] if recent else None,
+    )
     rendered = render_blocks(
         subject=built["subject"],
         content=built["content"],
         profile=profile,
         subscription=subscription,
         lang=built["lang"],
-        cards=built["cards"],
+        cards=cards,
     )
     return deliver(
         profile=profile,
@@ -491,7 +546,7 @@ def send_due(profile, now: datetime | None = None) -> EmailMessage | None:
         kind=EmailKind.LIFECYCLE,
         rendered=rendered,
         idempotency_key=idempotency_key(
-            EmailKind.LIFECYCLE, f"{STEP}:{built['sunday'].isoformat()}", profile
+            EmailKind.LIFECYCLE, _week_key(built["sunday"]), profile
         ),
         to_email=to_email,
         locale=built["lang"],

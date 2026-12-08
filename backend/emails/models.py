@@ -352,6 +352,16 @@ def idempotency_key(kind: str, discriminator: str, profile) -> str:
     return f"{kind}:{discriminator}:{profile.pk}"
 
 
+def idempotency_key_of_outer_profile(kind: str, discriminator: str):
+    """:func:`idempotency_key` as a query expression, for the reader of the
+    outer query (``OuterRef("pk")`` on a ``UserProfile`` queryset): which of a
+    batch of readers already has a message, in one query. Same format, one owner."""
+    from django.db.models import CharField, OuterRef, Value
+    from django.db.models.functions import Cast, Concat
+
+    return Concat(Value(f"{kind}:{discriminator}:"), Cast(OuterRef("pk"), CharField()))
+
+
 class EmailMessage(models.Model):
     """One email sent (or attempted) to one recipient.
 

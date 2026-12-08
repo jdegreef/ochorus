@@ -10,6 +10,7 @@ from __future__ import annotations
 
 from django.core.management.base import BaseCommand
 
+from emails.blocks import prefetch_progress
 from emails.sweeps import run_sweep
 from emails.weekly_recap import candidates, send_due
 
@@ -35,7 +36,11 @@ class Command(BaseCommand):
                 self.style.SUCCESS(f"dry run: {len(profiles)} in the window")
             )
             return
-        sent, skipped, failed = run_sweep(profiles, send_due)
+        # One card cache for the sweep: a book many readers are shown, and
+        # everyone's book in progress, is looked up once, not per reader.
+        cards: dict = {}
+        prefetch_progress([p.pk for p in profiles], cards)
+        sent, skipped, failed = run_sweep(profiles, lambda p: send_due(p, cards=cards))
         self.stdout.write(
             self.style.SUCCESS(
                 f"weekly recap: sent={sent} skipped={skipped} failed={failed}"

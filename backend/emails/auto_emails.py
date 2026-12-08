@@ -124,7 +124,7 @@ def published_after(code: str, since: datetime, until: datetime, limit: int) -> 
     return sorted(rows)[:limit]
 
 
-def _new_works(code: str, since: datetime, until: datetime, limit: int) -> list[dict]:
+def new_works(code: str, since: datetime, until: datetime, limit: int) -> list[dict]:
     """Library blocks for the works published in ``code`` after ``since``, books
     first, oldest first."""
     rows = published_after(code, since, until, limit)
@@ -183,7 +183,7 @@ def _opening(text: dict) -> list[dict]:
     ]
 
 
-def _closing(text: dict) -> list[dict]:
+def closing(text: dict) -> list[dict]:
     return [
         {"type": BlockType.BUTTON, "label": text["cta_label"], "path": text["cta_path"]},
         {"type": BlockType.TEXT, "text": f"{text['signoff']}\n{text['signature']}"},
@@ -205,7 +205,7 @@ def digest_content(
 
     picks: list[dict] = []
     if on("new"):
-        new = _new_works(code, since, until, NEW_LIMIT)
+        new = new_works(code, since, until, NEW_LIMIT)
         if new:
             picks += [{"type": BlockType.HEADING, "text": text["new_heading"]}, *new]
     if on("quote") and (quote := _quote(code, turn)):
@@ -229,7 +229,7 @@ def digest_content(
                 "label": text["continue_label"],
             }
         )
-    blocks += [*picks, *_closing(text)]
+    blocks += [*picks, *closing(text)]
     return {
         "subject": text["subject"],
         "content": {"preheader": text["preheader"], "blocks": blocks},
@@ -257,7 +257,7 @@ def new_in_language_content(code: str, works: list[dict]) -> dict | None:
         "subject": text["subject"],
         "content": {
             "preheader": text["preheader"],
-            "blocks": [*_opening(text), *works, *_closing(text)],
+            "blocks": [*_opening(text), *works, *closing(text)],
         },
     }
 
