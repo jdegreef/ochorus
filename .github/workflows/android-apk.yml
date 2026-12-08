@@ -1,0 +1,50 @@
+# A downloadable Android debug build of any branch, built on GitHub's machines
+# — for trying the app without building it locally (no Android Studio, no
+# emulator): download the APK from the run's "Artifacts" and install it on a
+# phone, or upload it to a browser-based emulator such as Appetize.io. See
+# frontend/MOBILE.md, "Try a branch without building".
+#
+# Manual only (Actions → Android APK → Run workflow, then pick the branch):
+# ci.yml's `native-android` job already proves the build compiles on every PR
+# and on main, and building an APK on every push of every parallel session
+# would only crowd the runners that PR checks wait for.
+# A debug build: signed with a throwaway debug key, for testing only — never
+# for the Play Store.
+name: Android APK
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: android-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    name: Build a debug APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Build the app and assemble a debug APK
+        uses: ./.github/actions/android-debug-build
+
+      - name: Name it after the branch and commit
+        id: name
+        run: |
+          branch="${GITHUB_REF_NAME//\//-}"
+          echo "file=ochorus-${branch}-${GITHUB_SHA::7}-debug" >> "$GITHUB_OUTPUT"
+          echo "### APK ready" >> "$GITHUB_STEP_SUMMARY"
+          echo "Download **ochorus-${branch}-${GITHUB_SHA::7}-debug** under Artifacts below, unzip it, and install the \`.apk\`." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload the APK
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ steps.name.outputs.file }}
+          path: frontend/android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 14

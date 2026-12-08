@@ -1,11 +1,9 @@
 import { browser } from '$app/environment';
 import type { ReaderFont } from './readerPrefs.svelte';
 import amFonts from './fonts-am.css?url';
+import cjkSheets from './cjkFontSheets';
 import arFonts from './fonts-ar.css?url';
 import hiFonts from './fonts-hi.css?url';
-import jaFonts from './fonts-ja.css?url';
-import zhFonts from './fonts-zh.css?url';
-import koFonts from './fonts-ko.css?url';
 import ukFonts from './fonts-uk.css?url';
 import ruFonts from './fonts-ru.css?url';
 import readerFonts from './fonts-reader.css?url';
@@ -24,10 +22,10 @@ export const SCRIPT_FONTS: Readonly<Record<string, string>> = {
 	hi: hiFonts,
 	uk: ukFonts,
 	am: amFonts,
-	ko: koFonts,
-	ja: jaFonts,
-	zh: zhFonts,
-	ru: ruFonts
+	ru: ruFonts,
+	// Korean, Japanese, Chinese — absent from the app's build, which downloads
+	// those faces on demand ($lib/cjkFontSheets, $lib/cjkFonts).
+	...cjkSheets
 };
 
 /** The reader's optional faces (fonts-reader.css). */
@@ -65,7 +63,11 @@ export function linkSheet(href: string): void {
 
 /** Link a content language's script faces when it has its own sheet — for a
  *  page that draws covers in other scripts than its own (/for's languages
- *  band; admin takes them all). A Latin language is a no-op. */
+ *  band; admin takes them all). A Latin language is a no-op. So, in the app,
+ *  is Chinese, Japanese or Korean: a pack is ~12 MB, too much to fetch for a
+ *  cover or a name in a script the reader does not read, so that text draws
+ *  in the phone's own CJK font, unless the pack is already on the phone for
+ *  the reader's own use ($lib/cjkFonts). */
 export function linkScriptFonts(language: string): void {
 	const href = SCRIPT_FONTS[language];
 	if (href) linkSheet(href);

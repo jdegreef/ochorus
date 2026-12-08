@@ -32,3 +32,7 @@ export function imageFile(path: string): string | null {
  *  from `offlineFileBase`) plus the file's path, each segment URL-encoded. */
 export const offlineFileUrl = (base: string, file: string): string =>
 	`${base.replace(/\/+$/, '')}/${file.split('/').map(encodeURIComponent).join('/')}`;
+
+/** A downloaded font slice (`noto-sans-jp-12-400-normal.woff2`, $lib/cjkFonts):
+ *  its @fontsource file name under `fonts/`. The web view loads it by URL. */
+export const fontFile = (file: string): string => `fonts/${file}`;

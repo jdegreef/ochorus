@@ -161,6 +161,19 @@
 		});
 	}
 
+	// Chinese, Japanese and Korean fonts are not in the app's bundle: fetch the
+	// packs this phone needs ($lib/cjkFonts) — the locale's, the phone's own
+	// language's, every downloaded book's — at launch and as the locale changes
+	// (it does nothing for a navigation that keeps the locale). App only; the
+	// website links fonts-<lang>.css instead.
+	if (IS_APP) {
+		$effect(() => {
+			const locale = getLocale();
+			void $page.url.pathname;
+			void import('$lib/cjkFonts').then((m) => m.startCjkFonts(locale));
+		});
+	}
+
 	// ⌘K / Ctrl+K toggles the palette from anywhere. It lives here rather than
 	// in CommandPalette so the very first press works before the palette's code
 	// has loaded; flipping the flag is what loads it.
