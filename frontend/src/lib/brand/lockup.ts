@@ -28,23 +28,11 @@ const inner = lockup
  *  so each `<use>` takes the surrounding text colour. */
 export const LOCKUP_SYMBOL = `<symbol id="${LOCKUP_SYMBOL_ID}" viewBox="${LOCKUP_VIEWBOX}" fill="currentColor">${inner}</symbol>`;
 
-import mark from './ochorus-mark.svg?raw';
-
-/** The book-and-quill alone (no name), for BrandGlyph's small bold cut. */
+/** The book-and-quill alone (no name), for BrandGlyph's small bold cut. Its
+ *  <symbol> lives in $lib/brand/markSymbol, which BrandSprite loads after
+ *  mount: only a few small, late-drawn marks use it, so its ~2.7 KB of path
+ *  stays out of what every page downloads first. */
 export const MARK_SYMBOL_ID = 'ochorus-mark';
-
-const markInner = mark
-	.replace(/<!--[\s\S]*?-->/g, '')
-	.replace(/<svg\b[^>]*>/, '')
-	.replace(/<\/svg>\s*$/, '')
-	.trim();
-
-/** Defined once per document beside the lockup (BrandSprite). */
-/** The mark's viewBox, read from the file (boldCut.js's MARK_W/MARK_H must
- *  match it; brandAssets.test.ts checks). */
-export const MARK_VIEWBOX = /viewBox="([^"]+)"/.exec(mark)?.[1] ?? '0 0 612.7 616.3';
-
-export const MARK_SYMBOL = `<symbol id="${MARK_SYMBOL_ID}" viewBox="${MARK_VIEWBOX}" overflow="visible">${markInner}</symbol>`;
 
 /** The clip-paths QuillLoader splits the mark with (BrandSprite defines them). */
 export const QUILL_CLIP_ID = 'ochorus-quill-clip';
