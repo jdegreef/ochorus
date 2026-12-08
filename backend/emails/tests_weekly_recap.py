@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import UTC, date, datetime, timedelta
 from unittest import mock
 
-from django.core.management import call_command
+from django.core.management import CommandError, call_command
 from django.test import TestCase
 from django.utils import timezone
 
@@ -458,3 +458,107 @@ class SendTests(TestCase):
         with mock.patch.object(timezone, "now", return_value=NOW):
             message = recap.send_due(profile, NOW)
         self.assertEqual(message.status, SendStatus.SENT)
+
+
+#: Wednesday of the week ending :data:`SUNDAY`, 15:00 UTC.
+WEDNESDAY = NOW - timedelta(days=4, hours=4)
+
+
+class MidweekContentTests(TestCase):
+    def test_the_week_so_far_with_the_days_to_come_unlit(self):
+        profile = _reader()
+        _read_on(
+            profile, MONDAY - timedelta(days=1), MONDAY, MONDAY + timedelta(days=2)
+        )
+        subscription, _ = EmailSubscription.objects.get_or_create(profile=profile)
+        built = recap.content(profile, subscription, WEDNESDAY)
+        lamps = next(
+            b for b in built["content"]["blocks"] if b["type"] == BlockType.LAMPS
+        )
+        self.assertEqual(built["sunday"], SUNDAY)
+        self.assertEqual(lamps["days"], "1010000")
+        # The streak runs to today (Sunday, Monday, then a gap): none of 2+.
+        self.assertNotIn("Days in a row", _texts(built))
+
+
+@SENDING
+class SendTestTests(TestCase):
+    def setUp(self):
+        # A new reader who turned the recap off: the test sends all the same.
+        self.profile = _reader(age_days=1, email="admin@example.com")
+        subscription, _ = EmailSubscription.objects.get_or_create(profile=self.profile)
+        subscription.stream_prefs = {"weekly_recap": False}
+        subscription.save()
+        _read_on(self.profile, MONDAY)
+
+    def _run(self, email="Admin@Example.com"):
+        out = mock.MagicMock()
+        with mock.patch.object(timezone, "now", return_value=WEDNESDAY):
+            call_command("send_weekly_recaps", test_to=email, stdout=out)
+        return out
+
+    @mock.patch("emails.sending.send_email", return_value="rid-test")
+    def test_sends_now_as_a_test_and_can_be_repeated(self, send):
+        self._run()
+        self._run()
+        self.assertEqual(send.call_count, 2)
+        tests = EmailMessage.objects.filter(recipient=self.profile)
+        self.assertEqual(tests.count(), 2)
+        for message in tests:
+            self.assertTrue(message.is_test)
+            self.assertEqual(message.lifecycle_step, recap.STEP)
+            self.assertEqual(message.label, "Weekly recap (test)")
+            self.assertEqual(message.status, SendStatus.SENT)
+
+    @mock.patch("emails.sending.send_email", return_value="rid-test")
+    def test_takes_nothing_from_the_real_recap(self, send):
+        self._run()
+        self.assertEqual(recap._recent_recaps(self.profile), [])
+        # This Sunday's real recap is still a candidate once the reader turns it
+        # back on (and is old enough).
+        UserProfile.objects.filter(pk=self.profile.pk).update(
+            created_at=NOW - timedelta(days=30)
+        )
+        EmailSubscription.objects.filter(profile=self.profile).update(stream_prefs={})
+        self.assertEqual(recap.candidates(NOW), [self.profile])
+
+    def test_an_unknown_email_is_an_error(self):
+        with self.assertRaisesMessage(CommandError, "no account"):
+            self._run("nobody@example.com")
+
+    @mock.patch("emails.sending.send_email")
+    def test_says_why_when_the_allowlist_holds_it_back(self, send):
+        with self.settings(EMAIL_ALLOWLIST=["someone-else@example.com"]):
+            with self.assertRaisesMessage(CommandError, "EMAIL_ALLOWLIST"):
+                self._run()
+        send.assert_not_called()
+
+    def test_an_email_two_accounts_share_is_an_error(self):
+        _reader(email="ADMIN@example.com")
+        with self.assertRaisesMessage(CommandError, "more than one account"):
+            self._run()
+
+    def test_refuses_dry_run(self):
+        with self.assertRaisesMessage(CommandError, "--dry-run"):
+            call_command(
+                "send_weekly_recaps",
+                test_to="admin@example.com",
+                dry_run=True,
+                stdout=mock.MagicMock(),
+            )
+
+    @mock.patch("emails.sending.send_email", return_value="rid-test")
+    def test_opening_a_test_does_not_keep_the_recap_going(self, send):
+        for weeks in range(recap.STOP_AFTER, 0, -1):
+            _recap_sent(
+                self.profile,
+                SUNDAY - timedelta(weeks=weeks),
+                at=NOW - timedelta(weeks=weeks),
+            )
+        ReadingDay.objects.filter(profile=self.profile).delete()
+        self._run()
+        test = EmailMessage.objects.get(recipient=self.profile, is_test=True)
+        EmailEvent.objects.create(
+            message=test, type=EventType.OPENED, occurred_at=NOW - timedelta(days=1)
+        )
+        self.assertTrue(recap.stopped(self.profile))

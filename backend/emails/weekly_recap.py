@@ -33,6 +33,7 @@ email language (``emails/copy.py`` ``weekly_recap``).
 
 from __future__ import annotations
 
+import uuid
 from datetime import UTC, date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
@@ -226,6 +227,7 @@ def stopped(profile) -> bool:
     read = ReadingDay.objects.filter(profile=profile, day__gte=first_monday).exists()
     engaged = EmailEvent.objects.filter(
         message__recipient=profile,
+        message__is_test=False,
         type__in=(EventType.OPENED, EventType.CLICKED),
         occurred_at__gte=first,
     ).exists()
@@ -350,10 +352,9 @@ def _next_step(
 
 
 def _active(
-    profile, words, lang, *, week, read_days, since, turn, renders
+    profile, words, lang, *, today, week, read_days, since, turn, renders
 ) -> list[dict]:
     """The blocks of a week with reading, after the greeting."""
-    sunday = week[-1]
     count = len(read_days)
     goal = profile.weekly_goal or DEFAULT_GOAL
     caption = (
@@ -373,10 +374,10 @@ def _active(
         },
     ]
     # The streak needs the days before this week too.
-    history = ReadingDay.objects.filter(profile=profile, day__lte=sunday).values_list(
+    history = ReadingDay.objects.filter(profile=profile, day__lte=today).values_list(
         "day", flat=True
     )
-    streak, _ = reading_streaks(history, today=sunday)
+    streak, _ = reading_streaks(history, today=today)
     if streak >= 2:
         blocks.append(
             _text(fill_placeholders(words["streak_line"], {"{streak}": str(streak)}))
@@ -426,7 +427,7 @@ def _quiet(
 def content(
     profile, subscription, now: datetime | None = None, *, cards: dict | None = None
 ) -> dict | None:
-    """The reader's recap for the week ending now — ``{"subject", "content",
+    """The reader's recap for this Monday-to-Sunday week, so far — ``{"subject", "content",
     "lang", "sunday"}``, ``content`` in the designer's block format — or
     ``None`` when the email language has no words for it.
 
@@ -440,7 +441,10 @@ def content(
     if words is None:
         return None
     zone = _zone(profile.timezone)
-    sunday = now.astimezone(zone).date()
+    today = now.astimezone(zone).date()
+    # The Sunday this Monday-to-Sunday week ends on: today, on a real send.
+    # Earlier in the week it is the week so far, the days to come unlit.
+    sunday = today + timedelta(days=6 - today.weekday())
     week = [sunday - timedelta(days=6 - i) for i in range(7)]
     since = datetime.combine(week[0], time.min, tzinfo=zone)
     turn = sunday.toordinal() // 7
@@ -451,7 +455,7 @@ def content(
 
     read_days = set(
         ReadingDay.objects.filter(
-            profile=profile, day__range=(week[0], sunday)
+            profile=profile, day__range=(week[0], today)
         ).values_list("day", flat=True)
     )
     if read_days:
@@ -459,6 +463,7 @@ def content(
             profile,
             words,
             lang,
+            today=today,
             week=week,
             read_days=read_days,
             since=since,
@@ -523,6 +528,20 @@ def send_due(
     to_email = verified_email(profile)
     if not to_email:
         return None
+    return _send(profile, subscription, to_email, now, cards=cards)
+
+
+def _send(
+    profile,
+    subscription,
+    to_email: str,
+    now: datetime | None = None,
+    *,
+    cards: dict | None = None,
+    test: bool = False,
+) -> EmailMessage:
+    """Build, render and deliver the recap: the week's, or a ``test`` one,
+    which gets a fresh key so it can be repeated and never takes the week's."""
     cards = {} if cards is None else cards
     built = content(profile, subscription, now, cards=cards)
     rendered = render_blocks(
@@ -533,15 +552,38 @@ def send_due(
         lang=built["lang"],
         cards=cards,
     )
+    week = _week_key(built["sunday"])
     return deliver(
         profile=profile,
         subscription=subscription,
         kind=EmailKind.LIFECYCLE,
         rendered=rendered,
         idempotency_key=idempotency_key(
-            EmailKind.LIFECYCLE, _week_key(built["sunday"]), profile
+            EmailKind.LIFECYCLE,
+            f"{week}:test-{uuid.uuid4().hex}" if test else week,
+            profile,
         ),
         to_email=to_email,
         locale=built["lang"],
         lifecycle_step=STEP,
+        is_test=test,
     )
+
+
+def send_test(profile) -> EmailMessage | None:
+    """Send ``profile`` their recap now, as a test (``send_weekly_recaps --test-to``).
+
+    The recap of the week so far, whatever the day, with none of the rules for
+    the real send: not the Sunday-evening window, the recap preference, the
+    wait after getting started, or the stop. A test (``is_test``) under a fresh
+    key, so it can be repeated and never takes the week's real recap, counts
+    towards the stop, or joins the metrics. Sending itself is unchanged: off
+    when sending is off, and the allowlist applies. ``None`` when there are no
+    words in the email language or no confirmed address."""
+    subscription, _ = EmailSubscription.objects.get_or_create(profile=profile)
+    if email_language(profile, subscription) not in copy_mod.LIFECYCLE[STEP]:
+        return None
+    to_email = verified_email(profile)
+    if not to_email:
+        return None
+    return _send(profile, subscription, to_email, test=True)

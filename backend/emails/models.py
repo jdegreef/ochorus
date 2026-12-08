@@ -398,8 +398,8 @@ class EmailMessage(models.Model):
         max_length=20, choices=SendStatus.choices, default=SendStatus.QUEUED
     )
     error = models.CharField(max_length=300, blank=True)
-    # A test send of a broadcast to an admin: kept out of the broadcast's
-    # results, its guardrail and the metrics.
+    # A test send to an admin (a broadcast, an automation, the weekly recap):
+    # kept out of results, guardrails and the metrics, and labelled "(test)".
     is_test = models.BooleanField(default=False)
     # Direct emails only: the admin who wrote it, and the plain text of what was
     # said, so the reader's email history shows the conversation, not just a subject.
@@ -427,10 +427,11 @@ class EmailMessage(models.Model):
         direct email."""
         if self.kind == EmailKind.BROADCAST:
             name = self.broadcast.name if self.broadcast_id else "Broadcast"
-            return f"{name} (test)" if self.is_test else name
-        if self.kind == EmailKind.LIFECYCLE:
-            return self.lifecycle_step.replace("_", " ").capitalize()
-        return "Direct email"
+        elif self.kind == EmailKind.LIFECYCLE:
+            name = self.lifecycle_step.replace("_", " ").capitalize()
+        else:
+            name = "Direct email"
+        return f"{name} (test)" if self.is_test else name
 
 
 class EmailEvent(models.Model):
