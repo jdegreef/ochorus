@@ -116,6 +116,12 @@ class CandidateTests(TestCase):
         no_row_yet = _reader()
         self.assertEqual(recap.candidates(NOW), [on, no_row_yet])
 
+    def test_a_failed_send_is_tried_again(self):
+        profile = _reader()
+        message = _recap_sent(profile, SUNDAY)
+        EmailMessage.objects.filter(pk=message.pk).update(status=SendStatus.FAILED)
+        self.assertEqual(recap.candidates(NOW), [profile])
+
     def test_new_readers_and_readers_already_sent_this_week_are_left_out(self):
         _reader(age_days=5)
         sent = _reader()
@@ -157,6 +163,20 @@ class WhoTests(TestCase):
         event.delete()
         # ...and so does reading.
         _read_on(profile, SUNDAY - timedelta(days=10))
+        self.assertFalse(recap.stopped(profile))
+
+    def test_the_four_weeks_are_the_readers_own(self):
+        # Far east of UTC, the oldest recap went out on Sunday morning UTC; a
+        # day read in the week that recap covered still counts as reading.
+        profile = _reader(age_days=60, tz="Pacific/Kiritimati")  # UTC+14
+        for i in range(1, recap.STOP_AFTER + 1):
+            sunday = SUNDAY - timedelta(days=7 * i)
+            at = datetime(sunday.year, sunday.month, sunday.day, 5, tzinfo=UTC)
+            _recap_sent(profile, sunday, at=at)
+        oldest = SUNDAY - timedelta(days=7 * recap.STOP_AFTER)
+        _read_on(profile, oldest - timedelta(days=7))  # the week before: doesn't count
+        self.assertTrue(recap.stopped(profile))
+        _read_on(profile, oldest - timedelta(days=6))  # Monday of the first quiet week
         self.assertFalse(recap.stopped(profile))
 
     def test_fewer_than_four_recaps_never_stop(self):
@@ -226,7 +246,9 @@ class ActiveWeekTests(TestCase):
                 book_slug=slug,
                 language="en",
             )
-        read = recap._read_this_week(self.profile, datetime.combine(MONDAY, datetime.min.time(), tzinfo=UTC))
+        read = recap._read_this_week(
+            self.profile, datetime.combine(MONDAY, datetime.min.time(), tzinfo=UTC)
+        )
         self.assertEqual(
             [(b["type"], b["slug"]) for b in read],
             [
@@ -234,6 +256,38 @@ class ActiveWeekTests(TestCase):
                 ("sermon", "sermon-x"),
                 ("book", "short"),
             ],
+        )
+
+    def test_no_heading_over_works_with_no_edition_in_the_email_language(self):
+        _read_on(self.profile, SUNDAY)
+        _book("solo-es", language="es")
+        ReadingSession.objects.create(
+            profile=self.profile,
+            client_id="s",
+            started_at=NOW - timedelta(days=1),
+            last_seen_at=NOW - timedelta(days=1),
+            seconds=600,
+            kind=WorkKind.BOOK,
+            book_slug="solo-es",
+            language="es",
+        )
+        _book("to-try")
+        built = self._built()
+        self.assertNotIn("What you read", _texts(built))
+
+    def test_a_continue_card_with_no_edition_falls_through_to_a_book_to_try(self):
+        _read_on(self.profile, SUNDAY)
+        _book("unpublished", is_published=False)
+        ReadingProgress.objects.create(
+            profile=self.profile,
+            kind=WorkKind.BOOK,
+            book_slug="unpublished",
+            language="en",
+        )
+        _book("to-try")
+        self.assertEqual(
+            self._built()["content"]["blocks"][-3],
+            {"type": BlockType.BOOK, "slug": "to-try", "label": "Start reading"},
         )
 
     def test_a_book_finished_this_week_and_the_milestone_it_reached(self):
@@ -309,10 +363,7 @@ class QuietWeekTests(TestCase):
         self.assertEqual(built["subject"], "Something to read this week")
         self.assertIn("Books to try", _texts(built))
 
-    def test_new_in_their_language_since_the_last_recap(self):
-        _recap_sent(
-            self.profile, SUNDAY - timedelta(days=7), at=NOW - timedelta(days=7)
-        )
+    def test_new_in_their_language_this_week(self):
         new = _book("just-published")
         Book.objects.filter(pk=new.pk).update(created_at=NOW - timedelta(days=2))
         built = recap.content(self.profile, self.subscription, NOW)

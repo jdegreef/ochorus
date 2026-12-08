@@ -9,6 +9,7 @@ week (its idempotency key).
 from __future__ import annotations
 
 from django.core.management.base import BaseCommand
+from django.utils import timezone
 
 from emails.blocks import prefetch_progress
 from emails.sweeps import run_sweep
@@ -26,7 +27,10 @@ class Command(BaseCommand):
         )
 
     def handle(self, *args, **opts):
-        profiles = candidates()
+        # One moment for the whole sweep: a slow one that runs past 22:00 must
+        # not drop the readers it reaches late for the week.
+        now = timezone.now()
+        profiles = candidates(now)
         if opts["dry_run"]:
             for profile in profiles:
                 self.stdout.write(
@@ -40,7 +44,9 @@ class Command(BaseCommand):
         # everyone's book in progress, is looked up once, not per reader.
         cards: dict = {}
         prefetch_progress([p.pk for p in profiles], cards)
-        sent, skipped, failed = run_sweep(profiles, lambda p: send_due(p, cards=cards))
+        sent, skipped, failed = run_sweep(
+            profiles, lambda p: send_due(p, now, cards=cards)
+        )
         self.stdout.write(
             self.style.SUCCESS(
                 f"weekly recap: sent={sent} skipped={skipped} failed={failed}"
