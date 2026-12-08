@@ -37,10 +37,26 @@ def _display_name(profile, lang: str) -> str:
     return copy_mod.FRIEND.get(copy_mod.base_lang(lang), copy_mod.FRIEND["en"])
 
 
+def brand_images() -> dict:
+    """Absolute URLs of the email logo images, or nothing without a site URL
+    (a relative ``src`` would be broken in every inbox)."""
+    if not links.site_base():
+        return {}
+    return {
+        "brand_home_url": links.site_url(),
+        "brand_lockup_url": links.site_url("brand/email-lockup.png"),
+        "brand_mark_url": links.site_url("brand/email-mark.png"),
+    }
+
+
 def _base_context(subscription, lang: str) -> dict:
     """What every email's frame needs: footer links and text direction."""
     return {
         "unsubscribe_url": links.unsubscribe_url(subscription.unsubscribe_token),
+        # The logo, masthead and sign-off (logo ideas #18): PNGs the reader site
+        # serves (frontend scripts/generate-icons.mjs → static/brand/). No site
+        # URL configured → no images; the masthead falls back to the name.
+        **brand_images(),
         "preferences_url": links.preferences_url(subscription.unsubscribe_token),
         "lang": lang,
         "dir": "rtl" if language_entry(lang).get("rtl") else "ltr",
