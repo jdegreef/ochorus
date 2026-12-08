@@ -41,6 +41,34 @@ describe('describeViolation', () => {
 		expect(v({ effectiveDirective: 'script-src', blockedURI: 'inline', sourceFile: '' })).toBeNull();
 	});
 
+	it("ignores the browser's own page translator (OCHORUS-WEB-1)", () => {
+		expect(
+			v({ effectiveDirective: 'connect-src', blockedURI: 'https://translate.googleapis.com/' })
+		).toBeNull();
+		expect(
+			v({ effectiveDirective: 'connect-src', blockedURI: 'https://translate-pa.googleapis.com/v1/x' })
+		).toBeNull();
+		expect(v({ effectiveDirective: 'img-src', blockedURI: 'https://translate.google.com/' })).toBeNull();
+		expect(v({ effectiveDirective: 'img-src', blockedURI: 'https://fonts.gstatic.com/' })).toBeNull();
+	});
+
+	it('still reports fonts.gstatic.com blocked as a font: that would be ours', () => {
+		expect(v({ effectiveDirective: 'font-src', blockedURI: 'https://fonts.gstatic.com/s/x.woff2' })).toEqual({
+			directive: 'font-src',
+			blocked: 'https://fonts.gstatic.com'
+		});
+	});
+
+	it('matches translator hosts exactly, not as a suffix', () => {
+		expect(
+			v({ effectiveDirective: 'connect-src', blockedURI: 'https://evil.translate.googleapis.com.example/' })
+		).toEqual({ directive: 'connect-src', blocked: 'https://evil.translate.googleapis.com.example' });
+		expect(v({ effectiveDirective: 'connect-src', blockedURI: 'https://constructor/' })).toEqual({
+			directive: 'connect-src',
+			blocked: 'https://constructor'
+		});
+	});
+
 	it('ignores schemes with nothing to fix, and report-only policies', () => {
 		expect(v({ effectiveDirective: 'img-src', blockedURI: 'data' })).toBeNull();
 		expect(v({ effectiveDirective: 'img-src', blockedURI: 'blob:https://ochorus.com/1' })).toBeNull();
@@ -59,6 +87,17 @@ describe('armCspReports', () => {
 		const load = vi.fn();
 		armCspReports({ load, origin: ORIGIN, target: t as never });
 		t.fire({ effectiveDirective: 'script-src', blockedURI: 'chrome-extension://abc/x.js' });
+		await flush();
+		expect(load).not.toHaveBeenCalled();
+	});
+
+	it('does not load the SDK for a translated page', async () => {
+		const t = fakeTarget();
+		const load = vi.fn();
+		armCspReports({ load, origin: ORIGIN, target: t as never });
+		t.fire({ effectiveDirective: 'connect-src', blockedURI: 'https://translate.googleapis.com/' });
+		t.fire({ effectiveDirective: 'img-src', blockedURI: 'https://translate.google.com/' });
+		t.fire({ effectiveDirective: 'img-src', blockedURI: 'https://fonts.gstatic.com/' });
 		await flush();
 		expect(load).not.toHaveBeenCalled();
 	});
