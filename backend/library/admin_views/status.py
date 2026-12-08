@@ -32,20 +32,13 @@ DEPLOY = "deploy"
 JOBS: list[tuple[str, str, str, timedelta | None]] = [
     (
         "send_lifecycle_emails",
-        "Welcome and onboarding emails",
+        "Welcome emails (fallback)",
         CRON,
         timedelta(hours=1),
     ),
     ("send_plan_reminders", "Reading-plan reminders", CRON, timedelta(hours=1)),
-    ("send_series_nudges", "Keep-reading nudges", CRON, timedelta(hours=1)),
-    ("send_milestone_cards", "Milestone cards", CRON, timedelta(hours=1)),
+    ("send_getting_started", "Getting started (day 7)", CRON, timedelta(hours=1)),
     ("run_automations", "Automations", CRON, timedelta(hours=1)),
-    (
-        "build_auto_emails",
-        "Digest and new-in-your-language builds",
-        CRON,
-        timedelta(hours=1),
-    ),
     ("send_due_broadcasts", "Scheduled broadcasts", CRON, timedelta(hours=1)),
     ("audit_scan", "Nightly content audit check", CRON, timedelta(hours=1)),
     # A deploy runs when the train does, so it is never "late" — just shown.

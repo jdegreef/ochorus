@@ -34,7 +34,7 @@ from django.utils import timezone
 from accounts.models import UserProfile
 from reading.models import PlanProgress, ReadingProgress, WorkKind
 
-from . import translation_jobs
+from . import retired, translation_jobs
 from .lifecycle import MIN_GAP, last_lifecycle_sent_at
 from .models import (
     Automation,
@@ -126,12 +126,12 @@ def vocabulary() -> dict:
             for k in table.values()
         ]
 
-    from .streams import STREAMS
+    from .streams import LIVE_STREAMS
 
     return {
         "triggers": kinds(TRIGGERS),
         "checks": kinds(CHECKS),
-        "streams": [{"key": s["key"], "label": s["label"]} for s in STREAMS],
+        "streams": [{"key": s["key"], "label": s["label"]} for s in LIVE_STREAMS],
     }
 
 
@@ -197,7 +197,9 @@ def problems(automation: Automation) -> list[str]:
             out += _param_problems(check, cond, f"Leaves early {i + 1}")
     if not sends:
         out.append("Add at least one email.")
-    if automation.stream not in STREAM_KEYS:
+    if automation.stream not in STREAM_KEYS or automation.stream in retired.RETIRED_STREAMS:
+        # A switched-off stream (emails/retired.py) is hidden from readers, so
+        # they couldn't opt out; run_due also skips such a flow until it moves.
         out.append("Choose which email preference it obeys.")
     return out
 
@@ -480,13 +482,17 @@ def run_due(now: datetime | None = None) -> dict[str, int]:
     """One cron pass: enrol, then advance what is due. Returns a tally."""
     now = now or timezone.now()
     tally = {"enrolled": 0, "advanced": 0}
-    automations = list(Automation.objects.filter(enabled=True))
+    # A flow on a switched-off stream waits: readers can't opt out of it.
+    automations = list(
+        Automation.objects.filter(enabled=True).exclude(stream__in=retired.RETIRED_STREAMS)
+    )
     for automation in automations:
         tally["enrolled"] += enroll(automation, now)
     emails: dict[int, dict] = {}
     cache: dict = {}
     due = (
         AutomationRun.objects.filter(status=RunStatus.ACTIVE, next_at__lte=now, automation__enabled=True)
+        .exclude(automation__stream__in=retired.RETIRED_STREAMS)
         .select_related("automation", "profile")
         .order_by("next_at")[:BATCH]
     )

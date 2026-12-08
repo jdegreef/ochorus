@@ -16,7 +16,7 @@ from django.conf import settings
 from library.languages import entry as language_entry
 
 from . import blocks as blocks_mod
-from . import health, merge_tags, translation_jobs
+from . import health, merge_tags, retired, translation_jobs
 from .audience import by_email_language
 from .rendering import resolve_broadcast_locale, sendable_locales
 from .sending import emails_enabled
@@ -470,9 +470,26 @@ def _delivery_checks() -> list[dict]:
     return out
 
 
+def _stream_checks(broadcast) -> list[dict]:
+    """A broadcast on a switched-off stream (emails/retired.py) can't go out:
+    readers can no longer turn that stream off, and its emails are retired —
+    a digest or "new in your language" built before the switch included."""
+    if broadcast.stream not in retired.RETIRED_STREAMS:
+        return []
+    return [
+        _check(
+            "stream",
+            ERROR,
+            "This email's preference is switched off, so readers couldn't opt out of it. "
+            "Send it as an announcement instead.",
+        )
+    ]
+
+
 def run(broadcast) -> list[dict]:
     """Every check for ``broadcast``, errors first, then warnings, then passes."""
     checks = [
+        *_stream_checks(broadcast),
         *_content_checks(broadcast),
         *_audience_checks(broadcast),
         *_translation_checks(broadcast),
@@ -487,7 +504,9 @@ def content_errors(broadcast) -> list[dict]:
     """Only the checks that can block, which are all about the copy (plus one
     library query per block type, to know the works still exist). What a due
     schedule re-checks before it starts."""
-    return blocking([*_content_checks(broadcast), *_translation_checks(broadcast)])
+    return blocking(
+        [*_stream_checks(broadcast), *_content_checks(broadcast), *_translation_checks(broadcast)]
+    )
 
 
 def blocking(checks: list[dict]) -> list[dict]:

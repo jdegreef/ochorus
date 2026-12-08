@@ -10,9 +10,15 @@ reader can pre-set.
 ``legacy`` names the old boolean a stream inherits its default from, so an
 existing opt-out (there was only ever the master switch, but be safe) is honored
 until the reader sets the stream explicitly.
+
+A stream in ``retired.RETIRED_STREAMS`` stays a valid key but isn't shown. The
+weekly recap still reads one: ``wants_stream("new_in_language")`` says whether a
+reader's quiet-week recap may suggest what's new in their language.
 """
 
 from __future__ import annotations
+
+from .retired import RETIRED_STREAMS
 
 STREAMS: list[dict] = [
     {
@@ -31,6 +37,12 @@ STREAMS: list[dict] = [
         "key": "plan_reminders",
         "label": "Reading-plan reminders",
         "description": "Today’s reading from a plan you’ve started.",
+        "legacy": None,
+    },
+    {
+        "key": "weekly_recap",
+        "label": "Weekly recap",
+        "description": "Sunday evening: your week of reading, and something to read next.",
         "legacy": None,
     },
     {
@@ -60,6 +72,11 @@ STREAMS: list[dict] = [
 ]
 
 STREAM_KEYS = frozenset(s["key"] for s in STREAMS)
+
+#: The streams a reader sees and sets in the preference center, and an admin
+#: can pick for a new automation: those that still have emails.
+LIVE_STREAMS: list[dict] = [s for s in STREAMS if s["key"] not in RETIRED_STREAMS]
+LIVE_STREAM_KEYS = frozenset(s["key"] for s in LIVE_STREAMS)
 LEGACY_FIELD: dict[str, str | None] = {s["key"]: s["legacy"] for s in STREAMS}
 
 #: A lifecycle step whose own stream differs from the default "onboarding" one.
