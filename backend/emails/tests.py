@@ -218,6 +218,22 @@ class RenderingTests(TestCase):
             sub = EmailSubscription.objects.create(profile=profile)
             self.assertIn(f'href="{site_url("welcome")}"', render_welcome(profile, sub).html)
 
+    @override_settings(PUBLIC_SITE_URL="https://ochorus.test")
+    def test_the_logo_heads_and_signs_off_every_email(self):
+        profile = _make_profile()
+        html = render_welcome(profile, EmailSubscription.objects.create(profile=profile)).html
+        self.assertIn('src="https://ochorus.test/brand/email-lockup.png"', html)
+        self.assertIn('alt="Ochorus"', html)
+        self.assertIn('src="https://ochorus.test/brand/email-mark.png"', html)
+
+    @override_settings(PUBLIC_SITE_URL="")
+    def test_no_site_url_keeps_the_typed_name_and_no_broken_images(self):
+        profile = _make_profile()
+        html = render_welcome(profile, EmailSubscription.objects.create(profile=profile)).html
+        self.assertNotIn("email-lockup.png", html)
+        self.assertNotIn("email-mark.png", html)
+        self.assertIn(">Ochorus</span>", html)
+
     def test_unknown_locale_falls_back_to_english(self):
         profile = _make_profile(locale="xx")
         sub = EmailSubscription.objects.create(profile=profile)
