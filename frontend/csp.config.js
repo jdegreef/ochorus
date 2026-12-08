@@ -52,7 +52,7 @@ export const cspDirectives = {
 		// build-invariant) and guarded by csp.test.ts, which fails the build if
 		// app.html changes and this is not updated — rather than silently blocking
 		// the theme boot in production.
-		'sha256-WC4J9IhYYznrtyfjLesG6hNvvTJMOBprCDCrl2slMCg=',
+		'sha256-nBtO3LwShXjLGlY0QXnpCXgwfs/LZJ8R5R3UQ66WlMY=',
 		// The chapter reader's early-resume script (src/lib/earlyResume.ts): puts
 		// a returning reader at their paragraph before first paint. Fixed text,
 		// pinned the same way and guarded by csp.test.ts. Matches both chapter routes

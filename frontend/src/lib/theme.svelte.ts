@@ -9,8 +9,11 @@ import { setStatusBar } from './platform';
  *
  * `preference` is what the reader chose and what we persist: `system` follows
  * the OS (`prefers-color-scheme`, live), while `light` / `dark` / `sepia` pin a
- * fixed look. A reader who has chosen nothing gets `light` (DEFAULT_PREF) —
- * the house look is paper, even on a dark-mode device; System is opt-in. `current` is the resolved theme actually written to
+ * fixed look. A reader who has chosen nothing gets `system` (DEFAULT_PREF):
+ * paper on a light device, the dark theme on a dark one — much devotional
+ * reading happens at night, and a bright page in a dark room is jarring
+ * (founder decision, 2026-12-07, reversing "paper whatever the OS says").
+ * Anyone who picked a look keeps it. `current` is the resolved theme actually written to
  * `data-theme` — always one of light / dark / sepia. The boot script in
  * app.html applies the same resolution before hydration to avoid a flash; keep
  * the two in step.
@@ -24,7 +27,7 @@ export type ThemeApplied = 'light' | 'dark' | 'sepia';
 
 const PREFS: readonly ThemePref[] = ['system', 'light', 'dark', 'sepia'];
 /** What a reader who has chosen nothing gets. Mirrored in the app.html boot script. */
-export const DEFAULT_PREF: ThemePref = 'light';
+export const DEFAULT_PREF: ThemePref = 'system';
 
 /** Every theme choice with its label key and icon, in display order
  *  (lightest to darkest after System) — Settings, the header's quick

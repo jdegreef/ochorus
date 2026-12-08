@@ -6,11 +6,12 @@
 		     notched devices; without it the reader's fixed bottom bars sit in the
 		     home-indicator strip. -->
 		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-		<!-- The default theme is light whatever the OS says (theme.svelte.ts
-		     DEFAULT_PREF), so the browser chrome before any JS runs is the light
-		     --bg. The boot script below repaints it for a reader who chose
-		     another theme or palette. -->
-		<meta name="theme-color" content="#faf6ef" />
+		<!-- The default theme follows the OS (theme.svelte.ts DEFAULT_PREF), so
+		     the browser chrome before any JS runs is the --bg of the theme that
+		     device will get. The boot script below drops the media scoping and
+		     repaints both for a reader who chose a theme or palette. -->
+		<meta name="theme-color" content="#faf6ef" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#16130f" media="(prefers-color-scheme: dark)" />
 		<!-- Lets Google show a page's image large (Discover, image results): a
 		     book's share card is 1200x630 for exactly that, and without this the
 		     default is a thumbnail. `googlebot` rather than `robots`, because a
@@ -31,10 +32,10 @@
 		     static ones here or they will collide with (and duplicate) those. -->
 		<script>
 			// Resolve the theme before hydration to avoid a flash. Mirrors
-			// $lib/theme.svelte.ts: no choice = light (DEFAULT_PREF); 'system'
+			// $lib/theme.svelte.ts: no choice = system (DEFAULT_PREF), which
 			// follows the OS; 'paper' is legacy light.
 			try {
-				var pref = localStorage.getItem('theme') || 'light';
+				var pref = localStorage.getItem('theme') || 'system';
 				if (pref === 'paper') pref = 'light';
 				var applied =
 					pref === 'dark' || pref === 'sepia' || pref === 'light'
