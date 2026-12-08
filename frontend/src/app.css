@@ -2038,6 +2038,35 @@ nav.appnav .brand {
 	display: inline-flex;
 	align-items: center;
 	margin-inline-end: 0.4rem;
+	/* The lockup's scale against its old 42px: 44px on a phone, 52px from
+	   1024px, where the name inside the artwork reads at the menu's size (logo
+	   ideas #5, 2026-12-07). The seasonal marks over it (PentecostFlames,
+	   LogoSeasonMark) are placed in rem × this, so they ride the same spot. */
+	--brand-k: 1.0476;
+}
+@media (min-width: 1024px) {
+	nav.appnav .brand {
+		--brand-k: 1.238;
+	}
+	nav.appnav .appnav-inner {
+		padding-block: 0.4rem;
+	}
+}
+/* A first-ever visit (app.html sets data-ink): the logo inks itself in once,
+   left to right, as if written. The artwork never mirrors, so neither does the
+   stroke's direction. */
+@media (prefers-reduced-motion: no-preference) {
+	:root[data-ink] nav.appnav .brand .brandmark {
+		animation: brand-ink 1.9s cubic-bezier(0.55, 0, 0.3, 1) 0.2s both;
+	}
+}
+@keyframes brand-ink {
+	from {
+		clip-path: inset(0 100% 0 0); /* rtl-ok: unmirrored logo artwork */
+	}
+	to {
+		clip-path: inset(0 0 0 0);
+	}
 }
 nav.appnav .brand:hover {
 	text-decoration: none;

@@ -1126,7 +1126,8 @@ def _darken(hex_color: str, factor: float = 0.55) -> str:
 # it, like the rest of the cover's furniture — so this module reads only the
 # emblems. `backend/library/data/brand/` stays the canonical copy of the
 # artwork (`brandAssets.test.ts` mirrors it into the frontend and fails on
-# drift); nothing in the API image draws from it any more.
+# drift); the API image reads only the bare mark from it, for the colophon
+# that closes a downloaded book (`book_export.colophon_mark`).
 _EMBLEM_DIR = Path(__file__).resolve().parent / "data" / "emblems"
 
 #: The emblem's band, in plate units.

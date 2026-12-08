@@ -1,4 +1,5 @@
 <script lang="ts">
+	import QuillLoader from '$lib/components/QuillLoader.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
 	import { page } from '$app/stores';
 	import { goto } from '$app/navigation';
@@ -354,7 +355,7 @@
 					disabled={busy || !auth.enabled}
 					aria-busy={busy ? 'true' : undefined}
 				>
-					{#if busy}<span class="btn-spinner" aria-hidden="true"></span>{/if}
+					{#if busy}<QuillLoader />{/if}
 					{mode === 'signin'
 						? t('account.signIn')
 						: mode === 'signup'

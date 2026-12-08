@@ -41,9 +41,9 @@
 	   artwork and never mirrors, so neither does this spot. */
 	.flames {
 		position: absolute;
-		left: 2.15rem; /* rtl-ok: placed on the unmirrored logo artwork */
-		top: 0.1rem;
-		width: 2rem;
+		left: calc(2.15rem * var(--brand-k, 1)); /* rtl-ok: placed on the unmirrored logo artwork */
+		top: calc(0.1rem * var(--brand-k, 1));
+		width: calc(2rem * var(--brand-k, 1));
 		pointer-events: none;
 		overflow: visible;
 		/* On the svg, not its paths: WebKit draws no CSS filter on SVG children. */

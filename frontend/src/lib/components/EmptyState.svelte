@@ -3,6 +3,7 @@
 	import { invalidateAll } from '$app/navigation';
 	import { i18n } from '$lib/i18n.svelte';
 	import EmptyArt, { type EmptyArtName } from '$lib/components/EmptyArt.svelte';
+	import BrandGlyph from '$lib/components/BrandGlyph.svelte';
 
 	/**
 	 * The one "nothing here" panel for a browse surface.
@@ -45,7 +46,10 @@
 	const t = i18n.t;
 </script>
 
-<div class="rounded-card border border-border bg-surface p-8 text-center">
+<!-- The logo, very large and faint behind the message (logo ideas #11): an
+     empty page reads as finished rather than broken. Decorative. -->
+<div class="empty-state rounded-card border border-border bg-surface p-8 text-center">
+	<BrandGlyph size={260} weightAt={64} class="watermark" />
 	<EmptyArt name={onRetry ? 'failed' : (art ?? 'book')} class="mb-4" />
 	<p class="text-body text-text">{message}</p>
 	{#if onRetry}
@@ -54,3 +58,20 @@
 		<div class="mt-4">{@render action()}</div>
 	{/if}
 </div>
+
+<style>
+	.empty-state {
+		position: relative;
+		overflow: hidden;
+		isolation: isolate;
+	}
+	.empty-state :global(.watermark) {
+		position: absolute;
+		inset-inline-end: -2.5rem;
+		bottom: -3.5rem;
+		z-index: -1;
+		color: var(--accent);
+		opacity: 0.06;
+		pointer-events: none;
+	}
+</style>

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { isCrawler } from '$lib/crawler';
 	import EndOrnament from '$lib/components/EndOrnament.svelte';
+	import BrandGlyph from '$lib/components/BrandGlyph.svelte';
 	import { glossaryHref, glossaryTermsIn, titleCase } from '$lib/glossary';
 	import { assetHtml } from '$lib/assetUrl';
 	import { hasVerseNumbers, markVerse } from '$lib/verse';
@@ -2515,7 +2516,9 @@
 			<!-- The text is over: the same gold rule-and-lozenge that opened it, its
 			     lozenge the season's device through the church year. -->
 			<div class="end-ornament" aria-hidden="true">
-				<EndOrnament />
+				<!-- The book's last chapter closes on the house mark instead, a
+				     colophon (logo ideas #12): the book and quill, in the same gold. -->
+				{#if chapter.next}<EndOrnament />{:else}<BrandGlyph size={44} />{/if}
 			</div>
 			<!-- The chapter's questions, first in the ending so a family reading
 			     aloud meets them before anything else (questionsCopy picks the voice

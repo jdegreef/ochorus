@@ -1,4 +1,5 @@
 <script lang="ts">
+	import QuillLoader from '$lib/components/QuillLoader.svelte';
 	import { assetSrcset, assetUrl } from '$lib/assetUrl';
 	import ForPromo from '$lib/components/ForPromo.svelte';
 	import { searchFor } from '$lib/forPromos';
@@ -1286,7 +1287,7 @@
 										<!-- Keep the label; never swap it for "…", which leaves the
 										     button announcing as "…, dimmed, button" (STYLE_GUIDE §6).
 										     Spinner + aria-busy, the login/reset pattern. -->
-										{#if typeLoading}<span class="btn-spinner" aria-hidden="true"></span>{/if}
+										{#if typeLoading}<QuillLoader />{/if}
 										{t('search.showMore')}
 									</button>
 								{/if}

@@ -467,7 +467,7 @@
 	]}; --pw: {pageWidth.rem}rem; {appnavH}padding-bottom: var(--tabbar-h, 0px)"
 >
 	<a href="#main" class="skip-link">{t('a11y.skipToContent')}</a>
-	<!-- Defines the Ochorus wordmark <symbol> once; every BrandMark <use>s it. -->
+	<!-- Defines the logo <symbol>s once; every BrandMark / BrandGlyph <use>s one. -->
 	<BrandSprite />
 	{#if siteChrome}
 		<nav
@@ -481,7 +481,7 @@
 			<!-- The installed app's Back (AppBackButton; none in a browser tab). -->
 			{#if chrome}<chrome.BackButton />{/if}
 			<!-- No separate wordmark: the logo carries "Ochorus" in the artwork. -->
-			<a class="brand" href={localizeHref('/')}><BrandMark height={42} />{#if logoMarks.component}<logoMarks.component />{/if}</a>
+			<a class="brand" href={localizeHref('/')}><BrandMark height="calc(42px * var(--brand-k, 1))" />{#if logoMarks.component}<logoMarks.component />{/if}</a>
 			</div>
 			<button
 				class="navtoggle"
