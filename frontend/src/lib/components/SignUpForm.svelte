@@ -1,4 +1,5 @@
 <script lang="ts">
+	import QuillLoader from '$lib/components/QuillLoader.svelte';
 	import { auth } from '$lib/auth.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { authErrorKey } from '$lib/authErrors';
@@ -154,7 +155,7 @@
 		<p id="{uid}-rule" class="text-micro text-muted">{t('login.passwordRule')}</p>
 		<p id="{uid}-err" role="alert" class="text-small text-danger">{error ?? ''}</p>
 		<button class="btn btn-primary w-full" type="submit" disabled={busy || !auth.enabled} aria-busy={busy ? 'true' : undefined}>
-			{#if busy}<span class="btn-spinner" aria-hidden="true"></span>{/if}
+			{#if busy}<QuillLoader />{/if}
 			{t('login.createAccountBtn')}
 		</button>
 		{#if onSignIn}

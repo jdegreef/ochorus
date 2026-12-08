@@ -26,10 +26,10 @@
 	   neither does this spot. */
 	.mark {
 		position: absolute;
-		left: 2.6rem; /* rtl-ok: placed on the unmirrored logo artwork */
-		top: 0.15rem;
-		width: 0.95rem;
-		height: 0.95rem;
+		left: calc(2.6rem * var(--brand-k, 1)); /* rtl-ok: placed on the unmirrored logo artwork */
+		top: calc(0.15rem * var(--brand-k, 1));
+		width: calc(0.95rem * var(--brand-k, 1));
+		height: calc(0.95rem * var(--brand-k, 1));
 		pointer-events: none;
 		fill: var(--gold);
 		filter: drop-shadow(0 0 2px color-mix(in srgb, var(--gold) 50%, transparent));

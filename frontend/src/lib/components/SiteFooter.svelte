@@ -167,11 +167,10 @@
 		</nav>
 	{/snippet}
 	<div class="footer-band chrome-col px-5 py-8 sm:py-10" bind:this={band}>
+		<!-- The logo itself signs off at the very bottom (.footer-signoff), not
+		     here: one logo per footer, at a size its name can be read. -->
 		<div class="footer-brand">
-			<a class="inline-block text-text" href={localizeHref('/')} aria-label={t('common.home')}>
-				<BrandMark height={30} />
-			</a>
-			<p class="mt-2 text-small text-muted">{t('footer.tagline')}</p>
+			<p class="text-small text-muted">{t('footer.tagline')}</p>
 			<p class="mt-1 text-small text-muted">{t('footer.ministry')}</p>
 		</div>
 
@@ -324,7 +323,7 @@
 		</p>
 	{/if}
 
-	<!-- The closing word, set as a sign-off under a gold fleuron (nav/footer
+	<!-- The closing word, set as a sign-off under the logo (nav/footer
 	     review #8) rather than fine print beside the copyright: it is the one
 	     part of the footer only Ochorus would have. Verbatim from this
 	     locale's own Bible ($lib/benediction; none where that Bible lacks it).
@@ -332,9 +331,14 @@
 	     verse span's own order inside an RTL line. © sits under it, quiet. -->
 	<div class="border-t border-border">
 		<div class="footer-foot chrome-col px-5 py-6 text-small text-muted">
+			<!-- The logo as the sign-off (logo ideas #10, 2026-12-07): centred and
+			     large enough to read its name, like the last page of a printed book,
+			     with the blessing beneath it. It took the fleuron's place. -->
+			<a class="footer-signoff" href={localizeHref('/')} aria-label={t('common.home')}>
+				<BrandMark height={60} />
+			</a>
 			{#if blessing}
 				<p class="footer-blessing" lang={lang.current} dir={getTextDirection(lang.current)}>
-					<span class="footer-fleuron" aria-hidden="true">❦</span>
 					<span class="footer-blessing-text">{blessing.text}</span>
 					<span class="footer-blessing-ref">{blessing.book} <bdi dir="ltr">{blessing.passage}</bdi></span>
 				</p>
@@ -499,7 +503,7 @@
 		color: var(--muted);
 	}
 
-	/* The sign-off: the blessing centred under its fleuron, © beneath. */
+	/* The sign-off: the logo centred, the blessing under it, © beneath. */
 	.footer-foot {
 		display: flex;
 		flex-direction: column;
@@ -510,12 +514,11 @@
 	.footer-blessing {
 		max-inline-size: 40rem;
 	}
-	.footer-fleuron {
-		display: block;
-		margin-block-end: 0.35rem;
-		color: var(--ornament);
-		font-size: var(--fs-h3);
-		line-height: 1;
+	.footer-signoff {
+		color: var(--text);
+	}
+	.footer-signoff:hover {
+		color: var(--accent);
 	}
 	.footer-blessing-text {
 		font-family: var(--font-display);

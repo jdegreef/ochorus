@@ -26,6 +26,7 @@ on:
       - 'backend/library/fixtures/content/authors.json'
       - 'backend/library/book_export.py'
       - 'backend/library/export_policy.py'
+      - 'backend/library/data/brand/ochorus-mark.svg' # the colophon's mark
       - 'backend/library/export_strings.json'
       - 'backend/library/export_imprints.json'
       - 'backend/library/export_bios/**'
@@ -67,6 +68,7 @@ jobs:
               - 'backend/library/fixtures/content/authors.json'
               - 'backend/library/book_export.py'
               - 'backend/library/export_policy.py'
+              - 'backend/library/data/brand/ochorus-mark.svg'
               - 'backend/library/export_strings.json'
               - 'backend/library/export_imprints.json'
               - 'backend/library/export_bios/**'
