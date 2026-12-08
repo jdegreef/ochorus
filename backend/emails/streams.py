@@ -88,6 +88,7 @@ STEP_STREAM: dict[str, str] = {
     "milestone": "milestones",
     "plan_reminder": "plan_reminders",
     "plan_paused": "plan_reminders",
+    "weekly_recap": "weekly_recap",
 }
 
 def require_stream(stream: str) -> str:

@@ -102,7 +102,7 @@ def digest_key(send_at: datetime) -> str:
 _WORK_MODELS = ((BlockType.BOOK, "Book"), (BlockType.SERMON, "Sermon"))
 
 
-def _published_after(code: str, since: datetime, until: datetime, limit: int) -> list[tuple]:
+def published_after(code: str, since: datetime, until: datetime, limit: int) -> list[tuple]:
     """``(created_at, kind, slug)`` for the books and sermons published in
     ``code`` after ``since`` and up to ``until``, oldest first, at most ``limit``.
 
@@ -127,7 +127,7 @@ def _published_after(code: str, since: datetime, until: datetime, limit: int) ->
 def _new_works(code: str, since: datetime, until: datetime, limit: int) -> list[dict]:
     """Library blocks for the works published in ``code`` after ``since``, books
     first, oldest first."""
-    rows = _published_after(code, since, until, limit)
+    rows = published_after(code, since, until, limit)
     order = {kind: i for i, (kind, _) in enumerate(_WORK_MODELS)}
     rows.sort(key=lambda r: (order[r[1]], r[0], r[2]))
     return [{"type": kind, "slug": slug, "label": ""} for _, kind, slug in rows]
@@ -236,7 +236,7 @@ def digest_content(
     }
 
 
-def _language_name(code: str) -> str:
+def language_name(code: str) -> str:
     name = language_entry(code).get("native_name") or code
     return name.lower() if code in _LOWERCASE_LANGUAGE_NAMES else name
 
@@ -246,7 +246,7 @@ def new_in_language_content(code: str, works: list[dict]) -> dict | None:
     text = _copy(AutoEmail.NEW_IN_LANGUAGE, code)
     if text is None or not works:
         return None
-    language = _language_name(code)
+    language = language_name(code)
     text = {
         k: [p.replace("{language}", language) for p in v]
         if isinstance(v, list)
@@ -367,7 +367,7 @@ def build_new_in_language(now: datetime | None = None) -> list[Broadcast]:
         since = config.enabled_at
         if code in cursor:
             since = max(since, datetime.fromisoformat(cursor[code]))
-        rows = _published_after(code, since, now, NEW_IN_LANGUAGE_LIMIT)
+        rows = published_after(code, since, now, NEW_IN_LANGUAGE_LIMIT)
         if not rows or now - rows[0][0] < NEW_BATCH_WAIT:
             continue
         works = [{"type": kind, "slug": slug, "label": ""} for _, kind, slug in rows]
