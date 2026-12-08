@@ -123,40 +123,18 @@ describe('ensureCjkFonts', () => {
 		expect(fonts.size).toBe(0);
 	});
 
-	it('keeps what arrived, fetches only the rest later, and does not hammer a failing server', async () => {
+	it('keeps what arrived, and the next attempt fetches only the rest', async () => {
 		p.saveFile.mockImplementation(async (file: string) => !file.includes('-700-'));
 		await m.ensureCjkFonts('ja');
 		expect(installed().ja).toHaveLength(JA_FILES / 2);
 		expect(fonts.size).toBe(JA_FILES / 2);
 
-		// Right away (the layout asks on every navigation): no new attempt.
 		p.saveFile.mockClear().mockResolvedValue(true);
 		await m.ensureCjkFonts('ja');
-		expect(p.saveFile).not.toHaveBeenCalled();
-
-		// Later: only the missing half.
-		vi.useFakeTimers({ toFake: ['Date'] });
-		vi.setSystemTime(Date.now() + 6 * 60_000);
-		await m.ensureCjkFonts('ja');
-		vi.useRealTimers();
 		expect(p.saveFile).toHaveBeenCalledTimes(JA_FILES / 2);
 		expect(p.saveFile.mock.calls.every(([file]) => file.includes('-700-'))).toBe(true);
 		expect(installed().ja).toHaveLength(JA_FILES);
-	});
-
-	it('saves the first file alone, so the folders exist before the parallel downloads', async () => {
-		let running = 0;
-		const overlap: number[] = [];
-		p.saveFile.mockImplementation(async () => {
-			overlap.push(++running);
-			await new Promise((r) => setTimeout(r, 1));
-			running--;
-			return true;
-		});
-		await m.ensureCjkFonts('ja');
-		expect(overlap[0]).toBe(1);
-		expect(overlap[1]).toBe(1);
-		expect(Math.max(...overlap)).toBe(6);
+		expect(fonts.size).toBe(JA_FILES);
 	});
 
 	it('ignores every other language', async () => {
@@ -166,9 +144,9 @@ describe('ensureCjkFonts', () => {
 	});
 });
 
-describe('cjkFontsFor (launch and locale changes)', () => {
+describe('startCjkFonts (launch, locale changes, reconnecting)', () => {
 	it("fetches the phone's own language and downloaded books' — nothing for an English reader", async () => {
-		m.cjkFontsFor('en');
+		m.startCjkFonts('en');
 		await new Promise((r) => setTimeout(r, 20));
 		expect(p.saveFile).not.toHaveBeenCalled();
 
@@ -176,6 +154,27 @@ describe('cjkFontsFor (launch and locale changes)', () => {
 		books('ko');
 		m.cjkFontsFor('en');
 		await vi.waitFor(() => expect(Object.keys(installed()).sort()).toEqual(['ja', 'ko']));
+	});
+
+	it('asks again on a switch of language, not on every navigation', async () => {
+		m.startCjkFonts('en');
+		m.startCjkFonts('en');
+		await new Promise((r) => setTimeout(r, 20));
+		expect(p.saveFile).not.toHaveBeenCalled();
+
+		m.startCjkFonts('zh');
+		await vi.waitFor(() => expect(installed().zh).toBeDefined());
+	});
+
+	it('fetches what is missing when the connection comes back', async () => {
+		online(false);
+		m.startCjkFonts('ko');
+		await new Promise((r) => setTimeout(r, 20));
+		expect(p.saveFile).not.toHaveBeenCalled();
+
+		online(true);
+		window.dispatchEvent(new Event('online'));
+		await vi.waitFor(() => expect(installed().ko).toBeDefined());
 	});
 
 	it("leaves out the phone's language when it asks to save data", async () => {

@@ -163,13 +163,14 @@
 
 	// Chinese, Japanese and Korean fonts are not in the app's bundle: fetch the
 	// packs this phone needs ($lib/cjkFonts) — the locale's, the phone's own
-	// language's, every downloaded book's — at launch and as the locale changes.
-	// App only; the website links fonts-<lang>.css instead.
+	// language's, every downloaded book's — at launch and as the locale changes
+	// (it does nothing for a navigation that keeps the locale). App only; the
+	// website links fonts-<lang>.css instead.
 	if (IS_APP) {
 		$effect(() => {
 			const locale = getLocale();
 			void $page.url.pathname;
-			void import('$lib/cjkFonts').then((m) => m.cjkFontsFor(locale));
+			void import('$lib/cjkFonts').then((m) => m.startCjkFonts(locale));
 		});
 	}
 

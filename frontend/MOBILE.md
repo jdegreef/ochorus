@@ -88,8 +88,9 @@ needs it:
 
 - **What decides.** `neededCjk` (`$lib/cjkFonts`): the app's locale, the
   phone's own first language (skipped when the phone asks to save data), and
-  the language of every downloaded book. The root layout asks at launch and on
-  every navigation (`cjkFontsFor`); a download of a book in one of the three
+  the language of every downloaded book. The root layout asks at launch, when
+  the app's language changes and when the connection comes back
+  (`startCjkFonts`); a download of a book in one of the three
   languages asks too (`$lib/offlineBooks`), alongside its chapters. Removing a
   downloaded book deletes a pack nothing needs any more (`pruneCjkFonts`).
 - **Where from.** The website's build copies every slice to
@@ -98,20 +99,23 @@ needs it:
   (`offlineSaveFile`, like a downloaded book's images: no CORS needed) into
   `fonts/` in its offline folder, six at a time, and records what arrived in
   localStorage (`ochorus:cjk-fonts`). A pack that came in short is completed
-  on a later ask, at most every five minutes.
+  on the next ask: the next launch, or as the connection comes back. The
+  shared save makes each folder once before the downloads land in it, so six
+  at a time cannot trip over each other creating it.
 - **How they draw.** Each slice is registered with the CSS Font Loading API
   (`new FontFace(…, { unicodeRange })`, `document.fonts.add`) under the family
   names app.css's stacks already list, from the app's own origin (CSP
   `font-src 'self'`). As on the website, the web view then loads only the
   slices a page draws. Until a pack has arrived, that script draws in the
   phone's own CJK font: never blank, only a different face.
-- **What builds it.** `cjk-fonts.js` is the one list: which @fontsource
-  packages and weights make each pack, and the parser that reads their
+- **What builds it.** `cjk-font-packs.js` is the one list, read by the build
+  and the app alike: which @fontsource packages and weights make each pack,
+  and what each file is called. `cjk-fonts.js` (build only) parses their
   sheets. Its Vite plugin (`cjkFontsPlugin`) serves each pack's slice list to
   the app as `virtual:cjk-fonts/<lang>` (~60–80 KB, its own chunk) and, in the
-  app build only, resolves `fonts-ja.css` / `fonts-ko.css` / `fonts-zh.css` to
-  nothing, so their woff2 never enter `build-app/` and `SCRIPT_FONTS` links no
-  sheet for those locales. The website is unchanged. `cjkFontPacks.test.ts`
+  app build only, loads `$lib/cjkFontSheets` (the links to `fonts-ja.css` /
+  `fonts-ko.css` / `fonts-zh.css`) as an empty map, so their woff2 never enter
+  `build-app/` and `SCRIPT_FONTS` links no sheet for those locales. The website is unchanged. `cjkFontPacks.test.ts`
   holds the list to those sheets and the files on disk.
 - **Keep `/fonts/cjk/`.** An installed app asks for those names for as long as
   it is kept (the rule below). A new CJK language is a new entry in

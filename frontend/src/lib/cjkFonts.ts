@@ -6,13 +6,14 @@
  * The six Noto faces (serif + sans, 400 + 700, per language) are ~37 MB of
  * woff2 — most of what the app once weighed — and a reader of any other
  * language never draws a glyph of them. So the app build leaves them out
- * (vite.config.ts, `cjkFonts`), the website publishes their slices at
+ * (cjk-fonts.js, `cjkFontsPlugin`), the website publishes their slices at
  * `/fonts/cjk/<file>` (scripts/build-cjk-fonts.mjs), and this module fetches
  * a language's pack onto the phone the first time it is needed:
  *
  * - **at launch**, for the app's locale, the phone's own language (unless the
- *   reader asked the phone to save data), and every downloaded book's;
- * - **on a switch** to Chinese, Japanese or Korean (the root layout);
+ *   reader asked the phone to save data), and every downloaded book's — and
+ *   again on a switch of language and when the connection comes back
+ *   (`startCjkFonts`, the root layout);
  * - **with a download** of a book in one ($lib/offlineBooks).
  *
  * Removing a downloaded book drops a pack nothing needs any more
@@ -29,6 +30,13 @@
  * page draws. The website never runs this: every entry checks `IS_APP`.
  */
 import { getLocale } from '$lib/paraglide/runtime';
+import {
+	CJK_FONT_DIR,
+	CJK_LANGS,
+	packFiles,
+	type CjkLang,
+	type CjkPack
+} from '../../cjk-font-packs.js';
 import { inPool } from './inPool';
 import { readOfflineList } from './offlineList';
 import { readJSON, writeJSON } from './persisted';
@@ -41,39 +49,16 @@ import {
 } from './platform';
 import { fontFile, offlineFileUrl } from './platform/offlineFiles';
 
-export const CJK_LANGS = ['ja', 'ko', 'zh'] as const;
-export type CjkLang = (typeof CJK_LANGS)[number];
-
-/** A language's pack (cjk-fonts.js `cjkPack`): its faces, and the slices
- *  every face is cut into — `<prefix>-<id>-<weight>-normal.woff2` covers
- *  `range`. */
-export interface CjkPack {
-	families: { family: string; prefix: string }[];
-	weights: number[];
-	slices: { id: string; range: string }[];
-}
-
-/** One woff2 of a pack, as registered. */
-export interface CjkFontFile {
-	file: string;
-	family: string;
-	weight: number;
-	range: string;
-}
+export { CJK_LANGS, type CjkLang, type CjkPack };
+type CjkFontFile = ReturnType<typeof packFiles>[number];
 
 /** What is on the phone: each language's files that arrived. localStorage,
  *  like the downloaded books' list — a few hundred names per language. */
 export const CJK_FONTS_KEY = 'ochorus:cjk-fonts';
 type Installed = Partial<Record<CjkLang, string[]>>;
 
-/** The website folder the slices are published under (cjk-fonts.js `CJK_FONT_DIR`). */
-const SITE_DIR = '/fonts/cjk/';
 /** Downloads at a time: a pack is ~500 small files. */
 const PARALLEL = 6;
-/** After an attempt that left files missing, how long before another — the
- *  layout asks on every navigation, and a failing server should not be asked
- *  for hundreds of files on each. */
-const RETRY_MS = 5 * 60_000;
 
 export const isCjk = (lang: string): lang is CjkLang =>
 	(CJK_LANGS as readonly string[]).includes(lang);
@@ -101,30 +86,22 @@ export function neededCjk(
 	return out;
 }
 
-/** Every woff2 of a pack: each face, at each weight, in each slice. */
-export function packFiles(pack: CjkPack): CjkFontFile[] {
-	return pack.families.flatMap(({ family, prefix }) =>
-		pack.weights.flatMap((weight) =>
-			pack.slices.map(({ id, range }) => ({
-				file: `${prefix}-${id}-${weight}-normal.woff2`,
-				family,
-				weight,
-				range
-			}))
-		)
-	);
-}
-
-/** A language's pack: its own chunk, fetched from the bundle on first use. */
-function loadPack(lang: CjkLang): Promise<CjkPack> {
-	const mod =
-		lang === 'ja'
-			? import('virtual:cjk-fonts/ja')
-			: lang === 'ko'
-				? import('virtual:cjk-fonts/ko')
-				: import('virtual:cjk-fonts/zh');
-	return mod.then((m) => m.default);
-}
+/** Each language's pack: its own chunk, fetched from the bundle on first use. */
+const PACKS: Record<CjkLang, () => Promise<{ default: CjkPack }>> = {
+	ja: () => import('virtual:cjk-fonts/ja'),
+	ko: () => import('virtual:cjk-fonts/ko'),
+	zh: () => import('virtual:cjk-fonts/zh')
+};
+/** Each pack's files, read once a launch. */
+const filesOf = new Map<CjkLang, Promise<CjkFontFile[]>>();
+const packFilesOf = (lang: CjkLang): Promise<CjkFontFile[]> => {
+	let files = filesOf.get(lang);
+	if (!files) {
+		files = PACKS[lang]().then((m) => packFiles(m.default));
+		filesOf.set(lang, files);
+	}
+	return files;
+};
 
 const readInstalled = (): Installed => {
 	const raw = readJSON<Installed>(CJK_FONTS_KEY, {});
@@ -144,8 +121,6 @@ const faces = new Map<string, FontFace>();
 /** Languages whose whole pack is registered this launch: nothing left to do. */
 const ready = new Set<CjkLang>();
 const inflight = new Map<CjkLang, Promise<void>>();
-/** When each language's last download attempt ended short. */
-const triedAt = new Map<CjkLang, number>();
 
 function register(files: CjkFontFile[], base: string): void {
 	for (const f of files) {
@@ -166,41 +141,27 @@ function register(files: CjkFontFile[], base: string): void {
 }
 
 async function install(lang: CjkLang): Promise<void> {
-	const all = packFiles(await loadPack(lang));
+	const all = await packFilesOf(lang);
 	const have = new Set(readInstalled()[lang] ?? []);
+	const present = () => all.filter((f) => have.has(f.file));
 	const base = await offlineFileBase();
-	if (base)
-		register(
-			all.filter((f) => have.has(f.file)),
-			base
-		);
+	if (!base) return;
+	register(present(), base);
 	const missing = all.filter((f) => !have.has(f.file));
-	const resting = Date.now() - (triedAt.get(lang) ?? -Infinity) < RETRY_MS;
-	if (missing.length && navigator.onLine && !resting) {
-		const save = async (f: CjkFontFile) => {
-			if (await offlineSaveFile(fontFile(f.file), `${APP_ASSET_ORIGIN}${SITE_DIR}${f.file}`))
-				have.add(f.file);
-		};
-		// The first file alone: it creates the folders the rest land in, and
-		// several downloads creating the same folder at once can fail on it (seen
-		// with Capacitor's web Filesystem: the first parallel batch lost a few).
-		const [first, ...rest] = missing;
-		await save(first);
-		await inPool(rest, PARALLEL, save);
+	if (missing.length && navigator.onLine) {
+		await inPool(missing, PARALLEL, async (f) => {
+			const url = `${APP_ASSET_ORIGIN}/${CJK_FONT_DIR}/${f.file}`;
+			if (await offlineSaveFile(fontFile(f.file), url)) have.add(f.file);
+		});
 		recordInstalled(
 			lang,
-			all.filter((f) => have.has(f.file)).map((f) => f.file)
+			present().map((f) => f.file)
 		);
 		// Registered once the attempt is over, not slice by slice, so a page
 		// changes face once rather than glyph range by glyph range.
-		if (base)
-			register(
-				all.filter((f) => have.has(f.file)),
-				base
-			);
-		if (all.some((f) => !have.has(f.file))) triedAt.set(lang, Date.now());
+		register(present(), base);
 	}
-	if (base && all.every((f) => faces.has(f.file))) ready.add(lang);
+	if (all.every((f) => faces.has(f.file))) ready.add(lang);
 }
 
 /**
@@ -227,11 +188,22 @@ function deviceLangs(): readonly string[] {
 	return conn?.saveData ? [] : navigator.languages;
 }
 
-/** Every pack this phone should hold for `locale` (the root layout, at launch
- *  and as the locale changes). */
+/** Every pack this phone should hold for `locale`. */
 export function cjkFontsFor(locale: string): void {
 	if (!IS_APP) return;
 	for (const lang of neededCjk(locale, deviceLangs(), readOfflineList())) void ensureCjkFonts(lang);
+}
+
+let lastLocale: string | undefined;
+/** The root layout, at launch and on each navigation: every pack this phone
+ *  should hold, asked again only when the app's language changes, and when
+ *  the connection comes back (what a short attempt left missing). */
+export function startCjkFonts(locale: string): void {
+	if (!IS_APP || locale === lastLocale) return;
+	if (lastLocale === undefined)
+		window.addEventListener('online', () => cjkFontsFor(lastLocale ?? getLocale()));
+	lastLocale = locale;
+	cjkFontsFor(locale);
 }
 
 /**

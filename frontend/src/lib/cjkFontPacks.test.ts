@@ -7,10 +7,9 @@ import {
 	allSliceFiles,
 	cjkPack,
 	packageDir,
-	parseFaces,
-	sliceFile
+	parseFaces
 } from '../../cjk-fonts.js';
-import { CJK_LANGS, packFiles } from './cjkFonts';
+import { CJK_LANGS } from '../../cjk-font-packs.js';
 
 const face = (pkg: string, id: string, weight: number, range: string, family = 'Noto Sans JP') => `
 /* ${pkg}-[${id}]-${weight}-normal */
@@ -56,7 +55,6 @@ describe('cjkPack', () => {
 				{ family: 'Noto Serif JP', prefix: 'noto-serif-jp' },
 				{ family: 'Noto Sans JP', prefix: 'noto-sans-jp' }
 			],
-			weights: CJK_WEIGHTS,
 			slices: [
 				{ id: '0', range: 'U+4e00' },
 				{ id: 'latin-ext', range: 'U+0100-02af' }
@@ -94,14 +92,5 @@ describe('the installed packs', () => {
 		expect(files.length).toBeGreaterThan(1000);
 		for (const [pkg, file] of files)
 			expect(existsSync(join(packageDir(pkg), 'files', file)), file).toBe(true);
-	});
-
-	it('name files the same way on both sides ($lib/cjkFonts packFiles, cjk-fonts.js sliceFile)', () => {
-		const pack = cjkPack('ko');
-		const app = packFiles(pack).map((f) => f.file);
-		const site = pack.families.flatMap(({ prefix }) =>
-			pack.weights.flatMap((w) => pack.slices.map(({ id }) => sliceFile(prefix, id, w)))
-		);
-		expect(app).toEqual(site);
 	});
 });

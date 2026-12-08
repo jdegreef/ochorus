@@ -1,14 +1,14 @@
 /**
- * The Chinese, Japanese and Korean webfonts the native app downloads on demand
- * instead of bundling (MOBILE.md, "CJK fonts in the app"). Plain data plus a
- * parser, read by both halves of that promise so they cannot disagree:
+ * Build-time side of the Chinese, Japanese and Korean fonts the native app
+ * downloads on demand (MOBILE.md, "CJK fonts in the app"). Which faces make
+ * each pack, and what their files are called, is cjk-font-packs.js; this
+ * reads them from the installed @fontsource sheets, for:
  *
- *   * scripts/build-cjk-fonts.mjs copies these packages' woff2 slices into the
- *     website's build, at `/fonts/cjk/<file>`, where the app fetches them;
- *   * `cjkFontsPlugin` (vite.config.ts) serves each language's slice list to
- *     the app as `virtual:cjk-fonts/<lang>` ($lib/cjkFonts), and stubs the
- *     three `fonts-<lang>.css` sheets out of the app build so their ~37 MB of
- *     woff2 never enter build-app/.
+ *   * scripts/build-cjk-fonts.mjs, which copies every slice into the website's
+ *     build at `/fonts/cjk/<file>`, where the app fetches them;
+ *   * `cjkFontsPlugin` (vite.config.ts), which serves each language's slice
+ *     list to the app as `virtual:cjk-fonts/<lang>` ($lib/cjkFonts) and keeps
+ *     the CJK stylesheets (~37 MB of woff2) out of the app build.
  *
  * The website is unchanged: it still links `fonts-<lang>.css` on that
  * language's pages and the browser fetches only the slices a page draws.
@@ -23,18 +23,9 @@ import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
 
-/** Locale → the @fontsource packages its `fonts-<locale>.css` imports. */
-export const CJK_FONT_PACKAGES = {
-	ja: ['noto-serif-jp', 'noto-sans-jp'],
-	ko: ['noto-serif-kr', 'noto-sans-kr'],
-	zh: ['noto-serif-sc', 'noto-sans-sc']
-};
+import { CJK_FONT_PACKAGES, CJK_LANGS, CJK_WEIGHTS, packFiles } from './cjk-font-packs.js';
 
-/** The weights `fonts-<locale>.css` imports for each package. */
-export const CJK_WEIGHTS = [400, 700];
-
-/** Where the website serves the slices (under build/), and the app asks. */
-export const CJK_FONT_DIR = 'fonts/cjk';
+export { CJK_FONT_DIR, CJK_FONT_PACKAGES, CJK_WEIGHTS } from './cjk-font-packs.js';
 
 const require = createRequire(import.meta.url);
 
@@ -61,12 +52,13 @@ export function parseFaces(css) {
 }
 
 /**
- * One language's pack, as the app needs it: each face's family and file
- * prefix, and the slices every face shares (`<prefix>-<id>-<weight>-normal.woff2`
- * covers `range`). Throws if the faces are not cut alike — the app would then
- * declare a slice for glyphs its file does not hold.
+ * One language's pack (cjk-font-packs.js `CjkPack`): each face's family and
+ * file prefix, and the slices every face shares. Throws if the faces are not
+ * cut alike — the app would then declare a slice for glyphs its file does not
+ * hold.
  * @param {string} lang a key of CJK_FONT_PACKAGES
  * @param {(pkg: string, weight: number) => string} [readSheet]
+ * @returns {import('./cjk-font-packs.js').CjkPack}
  */
 export function cjkPack(
 	lang,
@@ -89,8 +81,7 @@ export function cjkPack(
 					throw new Error(`cjk-fonts: unexpected file ${f.file} in ${pkg}/${weight}.css`);
 				these.set(m[1], f.range);
 			}
-			if (!families.some((x) => x.prefix === pkg))
-				families.push({ family: faces[0].family, prefix: pkg });
+			if (weight === CJK_WEIGHTS[0]) families.push({ family: faces[0].family, prefix: pkg });
 			if (!slices) slices = these;
 			else if (
 				these.size !== slices.size ||
@@ -101,35 +92,16 @@ export function cjkPack(
 				);
 		}
 	}
-	return {
-		families,
-		weights: CJK_WEIGHTS,
-		slices: [...(slices ?? [])].map(([id, range]) => ({ id, range }))
-	};
+	return { families, slices: [...(slices ?? [])].map(([id, range]) => ({ id, range })) };
 }
-
-/**
- * The woff2 file of one face's slice — the same name on the website and on
- * the phone.
- * @param {string} prefix @param {string} id @param {number} weight
- */
-export const sliceFile = (prefix, id, weight) => `${prefix}-${id}-${weight}-normal.woff2`;
 
 /** Every woff2 the website must serve, as [package, file] pairs. */
-export function allSliceFiles() {
-	return Object.keys(CJK_FONT_PACKAGES).flatMap((lang) => {
-		const pack = cjkPack(lang);
-		return pack.families.flatMap(({ prefix }) =>
-			pack.weights.flatMap((w) => pack.slices.map(({ id }) => [prefix, sliceFile(prefix, id, w)]))
-		);
-	});
-}
+export const allSliceFiles = () =>
+	CJK_LANGS.flatMap((lang) => packFiles(cjkPack(lang)).map((f) => [f.prefix, f.file]));
 
 const VIRTUAL = 'virtual:cjk-fonts/';
-const NO_SHEET = '\0app-no-cjk-sheet';
-const CJK_SHEET = new RegExp(
-	`(^|/)fonts-(${Object.keys(CJK_FONT_PACKAGES).join('|')})\\.css\\?url$`
-);
+/** The module that imports the three CJK stylesheets (`?url`). */
+const SHEETS_MODULE = /[\\/]src[\\/]lib[\\/]cjkFontSheets\.ts$/;
 
 /**
  * The Vite plugin (vite.config.ts; vitest.config.ts, so tests read the real
@@ -137,10 +109,10 @@ const CJK_SHEET = new RegExp(
  *
  * - `virtual:cjk-fonts/<lang>`: that language's pack (`cjkPack`) — its own
  *   chunk, imported by the app only, only for a language it downloads.
- * - `app` builds only: `fonts-ja.css`, `fonts-ko.css` and `fonts-zh.css`
- *   (`?url`) resolve to '', so their woff2 never enter build-app/ and
- *   `SCRIPT_FONTS` ($lib/fontSheets) links nothing for those locales. The
- *   website build is untouched.
+ * - `app` builds only: `$lib/cjkFontSheets` — the one module that imports
+ *   `fonts-ja.css`, `fonts-ko.css` and `fonts-zh.css` — loads as an empty map,
+ *   so their woff2 never enter build-app/ and `SCRIPT_FONTS` ($lib/fontSheets)
+ *   has no sheet for those locales. The website build is untouched.
  * @param {{ app: boolean }} opts
  * @returns {import('vite').Plugin}
  */
@@ -148,12 +120,10 @@ export const cjkFontsPlugin = ({ app }) => ({
 	name: 'cjk-fonts',
 	enforce: 'pre',
 	resolveId(source) {
-		if (source.startsWith(VIRTUAL)) return `\0${source}`;
-		if (app && CJK_SHEET.test(source)) return NO_SHEET;
-		return null;
+		return source.startsWith(VIRTUAL) ? `\0${source}` : null;
 	},
 	load(id) {
-		if (id === NO_SHEET) return 'export default "";';
+		if (app && SHEETS_MODULE.test(id)) return 'export default {};';
 		if (!id.startsWith(`\0${VIRTUAL}`)) return null;
 		return `export default ${JSON.stringify(cjkPack(id.slice(VIRTUAL.length + 1)))};`;
 	}

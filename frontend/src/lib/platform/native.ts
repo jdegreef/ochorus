@@ -148,9 +148,32 @@ export async function offlineWriteText(file: string, text: string): Promise<bool
 let downloads = 0;
 
 /** Download `url` into `file`; whether it arrived. */
+/** Folders this launch has made, each asked for once: many downloads at a
+ *  time (a book's images, a font pack's slices) creating the same folder at
+ *  once can fail on it. `mkdir` rejects a folder that is already there, so a
+ *  rejection counts as made; the move below is the real test. */
+const madeDirs = new Map<string, Promise<void>>();
+function ensureDir(path: string, directory: Directory): Promise<void> {
+	const key = `${directory}:${path}`;
+	let made = madeDirs.get(key);
+	if (!made) {
+		made = Filesystem.mkdir({ path, directory, recursive: true }).then(
+			() => {},
+			() => {}
+		);
+		madeDirs.set(key, made);
+	}
+	return made;
+}
+
 export async function offlineSaveFile(file: string, url: string): Promise<boolean> {
 	const tmp = `offline-incoming/${Date.now()}-${downloads++}`;
 	try {
+		const dest = at(file);
+		await Promise.all([
+			ensureDir('offline-incoming', Directory.Cache),
+			ensureDir(dest.split('/').slice(0, -1).join('/'), OFFLINE)
+		]);
 		// Timeouts (ms), so one silent server cannot hold a download open.
 		await Filesystem.downloadFile({
 			url,
@@ -160,11 +183,6 @@ export async function offlineSaveFile(file: string, url: string): Promise<boolea
 			connectTimeout: 15_000,
 			readTimeout: 30_000
 		});
-		const dest = at(file);
-		// mkdir rejects a folder that is already there; the move below is the test.
-		await Filesystem.mkdir({ path: dest.split('/').slice(0, -1).join('/'), directory: OFFLINE, recursive: true }).catch(
-			() => {}
-		);
 		// A move does not overwrite, and a file already here (the same cover,
 		// saved by another edition) may be one a kept download still shows: set
 		// it aside, and put it back if the new one cannot take its place.

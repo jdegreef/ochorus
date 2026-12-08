@@ -5,7 +5,6 @@ import { apiFetchText } from './api';
 import { remoteAsset } from './assetUrl';
 import { API_BASE_URL } from './config';
 import { coverFiles } from './coverArt';
-import { ensureCjkFonts, pruneCjkFonts } from './cjkFonts';
 import { illustrationSrcs } from './illustrations';
 import { inPool } from './inPool';
 import { bookApiPath, chapterApiPath } from './library-public';
@@ -199,7 +198,7 @@ class OfflineBooks {
 		this.active = { slug: book.slug, language: book.language, done: 0, total: paths.length };
 		// A Chinese, Japanese or Korean book reads offline in its own face, which
 		// the app does not bundle: fetch that language's fonts alongside, once.
-		if (IS_APP) void ensureCjkFonts(book.language);
+		if (IS_APP) void import('./cjkFonts').then((m) => m.ensureCjkFonts(book.language));
 		try {
 			const old = this.#load().find((b) => sameEdition(b, book.slug, book.language));
 			// No `preloadCode` in the app: its code is all in the bundle.
@@ -310,7 +309,7 @@ class OfflineBooks {
 			if (meta) await this.#deleteFiles(meta, rest);
 			this.#save(rest);
 			// Its language's fonts too, once nothing else needs them.
-			void pruneCjkFonts();
+			void import('./cjkFonts').then((m) => m.pruneCjkFonts());
 			return;
 		}
 		try {

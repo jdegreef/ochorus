@@ -1,12 +1,9 @@
 import { browser } from '$app/environment';
-import { IS_APP } from './platform';
 import type { ReaderFont } from './readerPrefs.svelte';
 import amFonts from './fonts-am.css?url';
+import cjkSheets from './cjkFontSheets';
 import arFonts from './fonts-ar.css?url';
 import hiFonts from './fonts-hi.css?url';
-import jaFonts from './fonts-ja.css?url';
-import zhFonts from './fonts-zh.css?url';
-import koFonts from './fonts-ko.css?url';
 import ukFonts from './fonts-uk.css?url';
 import ruFonts from './fonts-ru.css?url';
 import readerFonts from './fonts-reader.css?url';
@@ -20,22 +17,16 @@ import readerFonts from './fonts-reader.css?url';
  * <svelte:head>, so a prerendered Arabic page has Amiri before first paint, as
  * it did when app.css carried it. The Latin locales need none.
  */
-const SHEETS: Readonly<Record<string, string>> = {
+export const SCRIPT_FONTS: Readonly<Record<string, string>> = {
 	ar: arFonts,
 	hi: hiFonts,
 	uk: ukFonts,
 	am: amFonts,
-	ko: koFonts,
-	ja: jaFonts,
-	zh: zhFonts,
-	ru: ruFonts
+	ru: ruFonts,
+	// Korean, Japanese, Chinese — absent from the app's build, which downloads
+	// those faces on demand ($lib/cjkFontSheets, $lib/cjkFonts).
+	...cjkSheets
 };
-/** The app build resolves the Korean, Japanese and Chinese sheets to ''
- *  (cjk-fonts.js, `cjkFontsPlugin`): it downloads those faces on demand
- *  ($lib/cjkFonts) instead of bundling them, so it links no sheet for them. */
-export const SCRIPT_FONTS: Readonly<Record<string, string>> = IS_APP
-	? Object.fromEntries(Object.entries(SHEETS).filter(([, href]) => href))
-	: SHEETS;
 
 /** The reader's optional faces (fonts-reader.css). */
 export const READER_FONTS_SHEET = readerFonts;
