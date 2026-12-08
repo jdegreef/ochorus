@@ -13,7 +13,7 @@
 	import { bylineEchoesTitle, isLongTitle, titleFit } from '$lib/coverCardMarkup';
 	import { coverSubtitle, coverTitle, editionOf, phrases } from '$lib/coverTitle';
 	import { editionKind } from '$lib/edition';
-	import { coverLayoutFor, inkDarkFor, typeTopFor } from '$lib/coverLayouts';
+	import { coverLayoutFor, groundQuery, inkDarkFor, typeTopFor } from '$lib/coverLayouts';
 	import { framedBar, groundBar } from '$lib/groundBars';
 	import { scrimStrength } from '$lib/coverScrim';
 	import { groundLift } from '$lib/coverLift';
@@ -198,14 +198,6 @@
 	const needsMat = $derived(
 		isDesigned && ratioUrl === book.cover_url && Math.abs(ratio - 3 / 4) > 0.01
 	);
-	/** The cover's `src`/`srcset`, stated once for the markup and the action
-	 *  that keeps them on this book (see `$lib/hydrateSrc`). */
-	const source = $derived({
-		src: assetUrl(book.cover_url),
-		srcset: full
-			? undefined
-			: assetSrcset((thumb ? coverThumbSrcset : coverSrcset)(book.cover_url)) || undefined
-	});
 	/** Checked here as well as where it is written: it lands in a `style`. */
 	const tone = $derived(/^#[0-9a-f]{6}$/i.test(book.cover_tone ?? '') ? book.cover_tone : null);
 	/** The brightest fifth of the library's grounds, by their measured tones
@@ -280,6 +272,21 @@
 	/** The layout a painting is composed in (`coverLayouts.ts`); null for the
 	 *  framed composition, and always null off a painting. */
 	const layout = $derived(isArt ? coverLayoutFor(book.author.slug, script, book.slug, book.title) : null);
+	/** `groundQuery`: a ground drawn for its layout is asked for under that
+	 *  layout's key, so a cached ground from an earlier design can never sit
+	 *  under this type. */
+	const groundKey = $derived(groundQuery(layout));
+	const keyedSrcset = (srcset: string) =>
+		groundKey ? srcset.replace(/ (\d+x)/g, `${groundKey} $1`) : srcset;
+	/** The cover's `src`/`srcset`, stated once for the markup and the action
+	 *  that keeps them on this book (see `$lib/hydrateSrc`). */
+	const source = $derived({
+		src: assetUrl(book.cover_url && book.cover_url + groundKey),
+		srcset:
+			assetSrcset(
+				full ? '' : keyedSrcset((thumb ? coverThumbSrcset : coverSrcset)(book.cover_url))
+			) || undefined
+	});
 	/** How far a painting is cropped to clear its scan border (`groundBars.ts`):
 	 *  a layout by its measured bar, a framed painting only past a thin strip
 	 *  (`framedBar`), which its scrim does not hide. */

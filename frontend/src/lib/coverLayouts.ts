@@ -556,3 +556,47 @@ export function layoutKey(layout: CoverLayout | null, top = false, dark = false)
 	// (the Open Word Bible books are dark AND set from the top).
 	return dark ? 'framed-light' : top ? 'framed-top' : 'framed';
 }
+
+/**
+ * The layouts whose ground is DRAWN for its type — the Originals series looks,
+ * where the type sits at fixed places on a picture made for it — as against
+ * the painting layouts above them in COVER_LAYOUT_IDS, which set type over a
+ * painting nobody drew for it.
+ */
+export const DRAWN_GROUND_LAYOUTS: ReadonlySet<CoverLayoutId> = new Set<CoverLayoutId>([
+	'storybook',
+	'riso',
+	'linocut',
+	'fantasy',
+	'poster',
+	'teenposter',
+	'notebook',
+	'chain',
+	'spine',
+	'papercut'
+]);
+
+/**
+ * The query a drawn ground is requested with, so a ground and the type set
+ * over it can never come from two different designs; '' for any other cover.
+ *
+ * WHY: the type is CSS in a hashed bundle, live for every reader on the next
+ * page load, while the ground keeps its slug-named URL and is cached for up to
+ * an hour by the browser and the service worker, and served stale past that
+ * (render.yaml's `stale-while-revalidate`; in the app a web view can hold it
+ * for days). A painting redrawn under the same URL only shows old art for a
+ * while. A drawn ground cannot: when A Cloud of Praying Witnesses moved from
+ * the woodcut to the spine (#11017), readers got the spine's title set across
+ * the woodcut's sunburst, unreadable, a day after the deploy. Keyed by layout
+ * and hue (the hue is drawn into these grounds too), a new design asks for a
+ * URL no cache holds. `render.yaml` rejected `?v=` for `immutable`; this one
+ * changes only the cache key, so a fetch without it is still served fresh.
+ *
+ * Redrawing a series' grounds in the SAME layout and hue, with its type moved,
+ * needs a new key: rename the layout, or give it a revision here.
+ */
+export function groundQuery(layout: CoverLayout | null): string {
+	return layout && DRAWN_GROUND_LAYOUTS.has(layout.layout)
+		? `?v=${layout.layout}-${layout.hue}`
+		: '';
+}

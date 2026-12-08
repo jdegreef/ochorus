@@ -7,7 +7,9 @@ import {
 	COVER_HUE_IDS,
 	TYPE_TOP,
 	COVER_LAYOUT_IDS,
+	DRAWN_GROUND_LAYOUTS,
 	coverLayoutFor,
+	groundQuery,
 	layoutKey
 } from './coverLayouts';
 import { BOOK_STYLE } from './coverStyles';
@@ -243,5 +245,29 @@ describe('young-reader editions are framed in every language', () => {
 			coverLayoutFor(b.author[0], null, b.slug, b.title),
 			`${b.slug}: pin it to null in coverLayouts.BOOK_LAYOUT`
 		).toBeNull();
+	});
+});
+
+describe('groundQuery', () => {
+	it('keys a drawn ground by its layout and hue', () => {
+		expect(groundQuery(BOOK_LAYOUT['devoted-to-prayer'])).toBe('?v=spine-teal');
+		expect(groundQuery({ layout: 'papercut', hue: 'ochre' })).toBe('?v=papercut-ochre');
+	});
+
+	it('leaves a painting and the framed composition alone', () => {
+		expect(groundQuery(null)).toBe('');
+		expect(groundQuery(AUTHOR_LAYOUT['andrew-murray'])).toBe('');
+		expect(groundQuery({ layout: 'rail', hue: 'indigo' })).toBe('');
+	});
+
+	// Every BOOK_LAYOUT entry that is not a painting's layout is a series
+	// whose ground is drawn for its type: a new series look must be keyed, or
+	// its next redesign shows the new type over a cached old ground.
+	it('covers every layout a book wears that no author wears', () => {
+		const painting = new Set(Object.values(AUTHOR_LAYOUT).map((l) => l.layout));
+		for (const l of Object.values(BOOK_LAYOUT)) {
+			if (l && !painting.has(l.layout)) expect(DRAWN_GROUND_LAYOUTS.has(l.layout), l.layout).toBe(true);
+		}
+		for (const id of DRAWN_GROUND_LAYOUTS) expect(painting.has(id), id).toBe(false);
 	});
 });
