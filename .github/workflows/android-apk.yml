@@ -1,22 +1,18 @@
-# A downloadable Android debug build of a work-in-progress branch, built on
-# GitHub's machines — for trying the app without building it locally (no
-# Android Studio, no emulator): download the APK from the run's "Artifacts"
-# and install it on a phone, or upload it to a browser-based emulator such as
-# Appetize.io. See frontend/MOBILE.md, "Try a branch without building".
+# A downloadable Android debug build of any branch, built on GitHub's machines
+# — for trying the app without building it locally (no Android Studio, no
+# emulator): download the APK from the run's "Artifacts" and install it on a
+# phone, or upload it to a browser-based emulator such as Appetize.io. See
+# frontend/MOBILE.md, "Try a branch without building".
 #
+# Manual only (Actions → Android APK → Run workflow, then pick the branch):
 # ci.yml's `native-android` job already proves the build compiles on every PR
-# and on main; this only adds the APK as a file, and runs on a `claude/**`
-# branch push (no PR needed) or by hand (Actions → Android APK → Run workflow).
+# and on main, and building an APK on every push of every parallel session
+# would only crowd the runners that PR checks wait for.
 # A debug build: signed with a throwaway debug key, for testing only — never
 # for the Play Store.
 name: Android APK
 
 on:
-  push:
-    branches: ['claude/**']
-    paths:
-      - 'frontend/**'
-      - '.github/workflows/android-apk.yml'
   workflow_dispatch:
 
 concurrency:

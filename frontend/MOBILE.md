@@ -356,10 +356,10 @@ Press **Run** with an emulator or a USB-debugging phone selected.
 
 ## Try a branch without building
 
-No Android Studio or emulator needed: every push to a `claude/**` branch that
-touches `frontend/` builds a debug APK on GitHub
-(`.github/workflows/android-apk.yml`; or run it by hand from Actions →
-Android APK). Open the run, download the artifact under **Artifacts**, unzip
+No Android Studio or emulator needed: GitHub builds a debug APK of any branch
+on request (`.github/workflows/android-apk.yml`). In the repo's **Actions**
+tab pick **Android APK** → **Run workflow**, choose the branch, and about
+three minutes later download the artifact under the run's **Artifacts**, unzip
 it, and either install the `.apk` on an Android phone (allow "install unknown
 apps") or upload it to a browser-based emulator such as Appetize.io, which
 streams a real Android device into a browser tab. A debug build is for
