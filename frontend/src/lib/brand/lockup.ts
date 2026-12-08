@@ -40,15 +40,12 @@ const markInner = mark
 	.trim();
 
 /** Defined once per document beside the lockup (BrandSprite). */
-export const MARK_SYMBOL = `<symbol id="${MARK_SYMBOL_ID}" viewBox="0 0 612.7 616.3" overflow="visible">${markInner}</symbol>`;
+/** The mark's viewBox, read from the file (boldCut.js's MARK_W/MARK_H must
+ *  match it; brandAssets.test.ts checks). */
+export const MARK_VIEWBOX = /viewBox="([^"]+)"/.exec(mark)?.[1] ?? '0 0 612.7 616.3';
 
-/**
- * The mark split into its two parts, for QuillLoader: the book stays still and
- * the quill (everything up-right of the nib, in the mark's own units) lifts and
- * dips like a pen. Defined once beside the symbols.
- */
+export const MARK_SYMBOL = `<symbol id="${MARK_SYMBOL_ID}" viewBox="${MARK_VIEWBOX}" overflow="visible">${markInner}</symbol>`;
+
+/** The clip-paths QuillLoader splits the mark with (BrandSprite defines them). */
 export const QUILL_CLIP_ID = 'ochorus-quill-clip';
 export const BOOK_CLIP_ID = 'ochorus-book-clip';
-export const MARK_CLIPS =
-	`<clipPath id="${QUILL_CLIP_ID}" clipPathUnits="userSpaceOnUse"><rect x="300" y="-80" width="420" height="425"/></clipPath>` +
-	`<clipPath id="${BOOK_CLIP_ID}" clipPathUnits="userSpaceOnUse"><path d="M-80-80H300V345H720V720H-80Z"/></clipPath>`;

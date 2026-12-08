@@ -174,6 +174,18 @@
 	}
 
 	onMount(() => {
+		// The first visit's logo ink-in (app.html sets data-ink): once it has
+		// played, drop the flag, or the nav re-inks every time it mounts again
+		// (back from a chapter, out of focus mode).
+		const de = document.documentElement;
+		if (de.hasAttribute('data-ink')) {
+			const inked = (e: AnimationEvent) => {
+				if (e.animationName !== 'brand-ink') return;
+				de.removeAttribute('data-ink');
+				document.removeEventListener('animationend', inked);
+			};
+			document.addEventListener('animationend', inked);
+		}
 		theme.init(embedded ? embedTheme($page.url.searchParams.get('theme')) : undefined);
 		siteFont.init();
 		palette.init();

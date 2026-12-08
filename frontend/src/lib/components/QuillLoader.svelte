@@ -37,8 +37,14 @@
 	stroke-width={stroke}
 	stroke-linejoin="round"
 >
-	<g clip-path="url(#{BOOK_CLIP_ID})"><use href="#{MARK_SYMBOL_ID}" width={MARK_W} height={MARK_H} /></g>
-	<g class="quill"><g clip-path="url(#{QUILL_CLIP_ID})"><use href="#{MARK_SYMBOL_ID}" width={MARK_W} height={MARK_H} /></g></g>
+	<g clip-path="url(#{BOOK_CLIP_ID})">
+		<use href="#{MARK_SYMBOL_ID}" width={MARK_W} height={MARK_H} />
+	</g>
+	<g class="quill">
+		<g clip-path="url(#{QUILL_CLIP_ID})">
+			<use href="#{MARK_SYMBOL_ID}" width={MARK_W} height={MARK_H} />
+		</g>
+	</g>
 </svg>
 
 <style>

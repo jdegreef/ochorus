@@ -1864,11 +1864,17 @@ nav.appnav {
 /* The nav's height until the layout measures it and publishes the real figure
    inline as --appnav-h (on `.app-root`, its own element): what a prerendered
    page's sticky bars and a cold `/page/#id` jump clear before hydration.
-   One row at every width (56px) — the 768–1023px band used to wrap the links
+   One row at every width (~63-65px) — the 768–1023px band used to wrap the links
    onto a second row (105px), which with a pinned filter bar under it took a
    quarter of a portrait iPad and half of a landscape phone. */
 .app-root {
-	--appnav-h: 3.5rem;
+	/* 44px logo + 0.6rem padding a side on phones; 52px + 0.4rem from 1024px. */
+	--appnav-h: 4rem;
+}
+@media (min-width: 1024px) {
+	.app-root {
+		--appnav-h: 4.1rem;
+	}
 }
 @media print {
 	.app-root {
@@ -1924,7 +1930,7 @@ nav.appnav {
 	padding-top: var(--safe-top);
 }
 :root[data-app] .app-root {
-	--appnav-h: calc(3.5rem + var(--safe-top));
+	--appnav-h: calc(4rem + var(--safe-top));
 }
 /* No nav (a reading surface, focus mode): the page itself starts below the
    strip. */
@@ -2058,6 +2064,18 @@ nav.appnav .brand {
 @media (prefers-reduced-motion: no-preference) {
 	:root[data-ink] nav.appnav .brand .brandmark {
 		animation: brand-ink 1.9s cubic-bezier(0.55, 0, 0.3, 1) 0.2s both;
+	}
+	/* The seasonal star / flames over the logo wait until it is drawn. */
+	:root[data-ink] nav.appnav .brand > :not(.brandmark) {
+		animation: brand-ink-after 2.1s step-end both;
+	}
+}
+@keyframes brand-ink-after {
+	from {
+		visibility: hidden;
+	}
+	to {
+		visibility: visible;
 	}
 }
 @keyframes brand-ink {
