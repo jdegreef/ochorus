@@ -243,7 +243,14 @@ async function offlineThenImage(event: FetchEvent): Promise<Response> {
 			return Response.error();
 		}
 	}
-	return imageSWR(event);
+	const res = await imageSWR(event);
+	// A drawn ground is asked for under its layout's key (`groundQuery`), but a
+	// download saved it under its plain path: offline, that copy is the cover.
+	if (res.type === 'error' && new URL(request.url).search) {
+		const saved = await (await caches.open(OFFLINE)).match(request, { ignoreSearch: true });
+		return saved ?? res;
+	}
+	return res;
 }
 
 /**

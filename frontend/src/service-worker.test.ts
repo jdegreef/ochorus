@@ -46,8 +46,12 @@ function fakeCache(name: string): Cache {
 	if (!stores.has(name)) stores.set(name, new Map());
 	const entries = stores.get(name)!;
 	return {
-		async match(req: RequestInfo | URL) {
-			return entries.get(abs(String(req instanceof Request ? req.url : req)))?.clone();
+		async match(req: RequestInfo | URL, opts?: CacheQueryOptions) {
+			const key = abs(String(req instanceof Request ? req.url : req));
+			if (!opts?.ignoreSearch) return entries.get(key)?.clone();
+			const bare = (u: string) => u.replace(/\?.*$/, '');
+			for (const [k, v] of entries) if (bare(k) === bare(key)) return v.clone();
+			return undefined;
 		},
 		async put(req: RequestInfo | URL, res: Response) {
 			const key = abs(String(req instanceof Request ? req.url : req));
@@ -268,6 +272,32 @@ describe('images', () => {
 		const kept = names('ochorus-images');
 		expect(kept).toHaveLength(300);
 		expect(kept[0]).toBe(abs('/covers/5.webp'));
+	});
+
+	// A drawn ground is asked for under its layout's key (coverLayouts.groundQuery);
+	// a download saved it under its plain path, perhaps from an earlier design.
+	const KEYED = '/covers/art/devoted-to-prayer-320.webp?v=spine-teal';
+	it('fetches a keyed ground online rather than a download saved under its plain path', async () => {
+		await fakeCache('ochorus-offline').put(
+			'/covers/art/devoted-to-prayer-320.webp',
+			new BasicResponse('woodcut')
+		);
+		fetchMock.mockImplementation(async () => new BasicResponse('spine'));
+		expect(await (await dispatch(KEYED).response!).text()).toBe('spine');
+	});
+
+	it('offline, answers a keyed ground from the download saved under its plain path', async () => {
+		await fakeCache('ochorus-offline').put(
+			'/covers/art/devoted-to-prayer-320.webp',
+			new BasicResponse('saved')
+		);
+		fetchMock.mockRejectedValue(new TypeError('offline'));
+		expect(await (await dispatch(KEYED).response!).text()).toBe('saved');
+	});
+
+	it('offline, with no download either, still answers an error', async () => {
+		fetchMock.mockRejectedValue(new TypeError('offline'));
+		expect((await dispatch(KEYED).response!).type).toBe('error');
 	});
 
 	it('leaves hashed build images to the versioned cache', async () => {
