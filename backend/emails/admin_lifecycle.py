@@ -23,6 +23,7 @@ from library.models import AdminAction
 from . import blocks as blocks_mod
 from . import lifecycle_copy as lc
 from . import translation_jobs
+from .retired import is_retired
 
 
 def _step(step: lc.Step) -> dict:
@@ -31,6 +32,8 @@ def _step(step: lc.Step) -> dict:
         "label": step.label,
         "when": step.when,
         "stream": lc.stream_of(step.key),
+        # Switched off (emails/retired.py): its words can be edited, but nothing sends them.
+        "retired": is_retired(step.key),
         "placeholders": step.placeholders,
         "link": step.link,
     }

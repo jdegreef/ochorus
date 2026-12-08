@@ -1,6 +1,6 @@
 """Run the whole email cron in one process: plan reminders, then announcements
-(scheduled broadcasts), then the lifecycle emails — and, once a day, the nightly
-content audit (``audit_scan``). :data:`STEPS` is the order.
+(scheduled broadcasts), then the lifecycle emails and getting started — and,
+once a day, the nightly content audit (``audit_scan``). :data:`STEPS` is the order.
 
 A single command exists so the cron's ``dockerCommand`` needs **no shell** —
 Render runs a cron command argv-style (it does not wrap it in a shell), and it
@@ -59,23 +59,25 @@ MONITOR_CONFIG = {
 
 # Each step is one management command, run in this order. Order is priority:
 # a step's sends are not delayed by anything after it.
+#
+# The old emails' commands are left out — build_auto_emails (monthly digest,
+# "new in your language"), send_series_nudges, send_milestone_cards — and their
+# emails are switched off in emails/retired.py. To bring one back, delete its
+# line there and put its command back here.
 STEPS = [
     # First, so nothing delays them: a reminder is due at the reader's chosen
     # time. They don't take the lifecycle emails' shared 20h slot
     # (lifecycle.UNGATED_STEPS), so going first costs the others nothing.
     "send_plan_reminders",
-    # Announcements. The digest and "new in your language" are built as
-    # broadcasts, so building comes first: one built without approval is then
-    # sent on this same pass. Broadcasts take no lifecycle slot either.
-    "build_auto_emails",
+    # Announcements: broadcasts an admin scheduled. They take no lifecycle slot.
     "send_due_broadcasts",
     # The lifecycle emails. These share the 20h min-gap, so whichever runs first
-    # claims a reader's slot for the day: onboarding, then the "keep reading"
-    # series nudge, then the milestone celebration, then admin-built
-    # automations, which wait until the built-in emails have had their turn.
+    # claims a reader's slot for the day: the welcome fallback, then day 7's
+    # getting started (a week after sign-up, so the two never compete), then
+    # admin-built automations, which wait until the built-in emails have had
+    # their turn.
     "send_lifecycle_emails",
-    "send_series_nudges",
-    "send_milestone_cards",
+    "send_getting_started",
     "run_automations",
 ]
 

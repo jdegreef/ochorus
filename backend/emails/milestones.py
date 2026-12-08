@@ -29,6 +29,7 @@ from .models import (
 )
 from .recipient import verified_email
 from .rendering import email_language, render_milestone
+from .retired import is_retired
 from .sending import deliver
 from .sweeps import eligible_subscription
 
@@ -105,8 +106,11 @@ def send_due(profile) -> EmailMessage | None:
 
     ``None`` when opted out / suppressed, mailed too recently, below the first
     milestone (or already congratulated for the highest reached), or has no
-    deliverable address.
+    deliverable address — and always while milestones are switched off
+    (emails/retired.py).
     """
+    if is_retired(MILESTONE_STEP):
+        return None
     subscription = eligible_subscription(profile, MILESTONE_STEP)
     if subscription is None:
         return None

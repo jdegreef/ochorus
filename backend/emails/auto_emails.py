@@ -20,7 +20,8 @@ unique, so a build that runs twice makes one).
   published after it was switched on are announced, so turning it on doesn't
   mail the back catalogue.
 
-Each is off until an admin switches it on (:class:`AutoEmailConfig`). With
+Both are switched off for now (``emails/retired.py``): nothing is built, whatever
+the admin switch says. Otherwise each is off until an admin switches it on (:class:`AutoEmailConfig`). With
 ``require_approval`` (the default) a build is a DRAFT carrying the time it is
 meant for, and goes out only when an admin schedules it; without, it is
 SCHEDULED at once. The words around the library picks are app copy, one block
@@ -41,6 +42,7 @@ from library.languages import live_codes
 from . import copy as copy_mod
 from .blocks import BlockType
 from .models import AutoEmail, AutoEmailConfig, Broadcast, BroadcastStatus
+from .retired import is_retired
 
 #: The digest's sections, in the order they appear. Each can be switched off.
 SECTIONS = ("letter", "continue", "new", "quote", "plan")
@@ -296,7 +298,10 @@ def build_digest(now: datetime | None = None, *, force: bool = False) -> Broadca
     """Build the next digest if it is due and not built yet.
 
     ``force`` builds it now whatever the date or switch — the admin's "build a
-    draft now", which always waits for approval."""
+    draft now", which always waits for approval. Never while the digest is
+    switched off (emails/retired.py)."""
+    if is_retired(AutoEmail.DIGEST):
+        return None
     now = now or timezone.now()
     config = AutoEmailConfig.get(AutoEmail.DIGEST)
     if not (config.enabled or force):
@@ -343,7 +348,10 @@ def _last_new_in_language(code: str) -> Broadcast | None:
 
 
 def build_new_in_language(now: datetime | None = None) -> list[Broadcast]:
-    """Build each language's "new in your language" email that is due."""
+    """Build each language's "new in your language" email that is due (none
+    while it is switched off, emails/retired.py)."""
+    if is_retired(AutoEmail.NEW_IN_LANGUAGE):
+        return []
     now = now or timezone.now()
     config = AutoEmailConfig.get(AutoEmail.NEW_IN_LANGUAGE)
     if not config.enabled or config.enabled_at is None:

@@ -2003,6 +2003,8 @@ export type DigestSection = 'letter' | 'continue' | 'new' | 'quote' | 'plan';
 export interface AutoEmailConfig {
 	key: AutoEmailKey;
 	label: string;
+	/** Switched off in code (backend `emails/retired.py`): it builds nothing and can't be turned on. */
+	retired: boolean;
 	enabled: boolean;
 	enabled_at: string | null;
 	require_approval: boolean;
@@ -2028,6 +2030,8 @@ export interface LifecycleStep {
 	/** When it goes out, in words. */
 	when: string;
 	stream: string;
+	/** Switched off (backend `emails/retired.py`): editable, but nothing sends it. */
+	retired: boolean;
 	/** The step's own per-reader words, e.g. {next: 'the next volume'}. */
 	placeholders: Record<string, string>;
 	/** Where its per-reader button goes ('' when its button is fixed). */

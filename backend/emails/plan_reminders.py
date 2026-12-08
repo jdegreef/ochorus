@@ -15,9 +15,11 @@ Rules, in the order they're checked:
 * not on a day the reader has already read (a ``ReadingDay`` for their local
   date) — the reminder is for the day they'd otherwise miss;
 * not once the plan is finished;
-* after ``IDLE_DAYS`` days with no reading, one gentle "your place is saved"
-  email instead, then nothing until they read again — a reminder nobody acts on
-  turns into noise, and noise is how a reader unsubscribes from everything.
+* after ``IDLE_DAYS`` days with no reading, reminders pause until they read
+  again — a reminder nobody acts on turns into noise, and noise is how a reader
+  unsubscribes from everything. The pause sends nothing: the gentle "your
+  place is saved" email (``plan_paused``) is switched off (emails/retired.py),
+  and comes back with it.
 
 At most one plan email a day per reader (the idempotency key is the local
 date), for the plan started most recently. It is the reader's own request, so
@@ -47,6 +49,7 @@ from .models import (
 )
 from .recipient import verified_email
 from .rendering import email_language, render_plan_reminder
+from .retired import is_retired
 from .sending import deliver
 
 PLAN_REMINDER_STEP = "plan_reminder"
@@ -54,7 +57,7 @@ PLAN_PAUSED_STEP = "plan_paused"
 
 #: A reminder later than this after its time is dropped, not sent late.
 SEND_WINDOW = timedelta(hours=3)
-#: Days without reading after which reminders pause (one "paused" email).
+#: Days without reading after which reminders pause.
 IDLE_DAYS = 3
 
 
@@ -139,6 +142,9 @@ def due_plan_email(profile, subscription, now: datetime) -> Due | None:
         started = timezone.localtime(p.started_at, zone).date()
         anchor = max(d for d in (last_read, started) if d is not None)
         if (local_date - anchor).days >= IDLE_DAYS:
+            # Paused: silent, unless the "paused" email is switched back on.
+            if is_retired(PLAN_PAUSED_STEP):
+                return None
             return Due(PLAN_PAUSED_STEP, plan, day, local_date, anchor)
         return Due(PLAN_REMINDER_STEP, plan, day, local_date)
     return None
