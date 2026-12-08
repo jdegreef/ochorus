@@ -10,7 +10,9 @@
  * whose slices Vite hashes under /_app/immutable/. Those names change with a
  * build and are not what an installed app was built against, so the app gets
  * its own unhashed copy whose names follow @fontsource's alone. Keep these
- * paths: an app installed today asks for them for as long as it is kept.
+ * paths: an app installed today asks for them for as long as it is kept
+ * (cjkFontPacks.test.ts fingerprints them, so a @fontsource bump that renames
+ * or re-cuts a slice fails the build instead of breaking installed apps).
  */
 
 import { copyFileSync, existsSync, mkdirSync } from 'node:fs';

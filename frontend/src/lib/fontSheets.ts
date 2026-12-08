@@ -63,7 +63,11 @@ export function linkSheet(href: string): void {
 
 /** Link a content language's script faces when it has its own sheet — for a
  *  page that draws covers in other scripts than its own (/for's languages
- *  band; admin takes them all). A Latin language is a no-op. */
+ *  band; admin takes them all). A Latin language is a no-op. So, in the app,
+ *  is Chinese, Japanese or Korean: a pack is ~12 MB, too much to fetch for a
+ *  cover or a name in a script the reader does not read, so that text draws
+ *  in the phone's own CJK font, unless the pack is already on the phone for
+ *  the reader's own use ($lib/cjkFonts). */
 export function linkScriptFonts(language: string): void {
 	const href = SCRIPT_FONTS[language];
 	if (href) linkSheet(href);

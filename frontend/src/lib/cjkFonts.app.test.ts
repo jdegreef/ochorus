@@ -63,7 +63,19 @@ beforeEach(async () => {
 	Object.defineProperty(document, 'fonts', { value: fonts, configurable: true });
 	await relaunch();
 });
-afterEach(() => vi.unstubAllGlobals());
+// startCjkFonts listens for the rest of a launch; each test is a launch.
+const listeners: [EventTarget, string, EventListenerOrEventListenerObject][] = [];
+for (const target of [window, document]) {
+	const add = target.addEventListener.bind(target);
+	target.addEventListener = ((type: string, fn: EventListenerOrEventListenerObject) => {
+		listeners.push([target, type, fn]);
+		add(type, fn);
+	}) as typeof target.addEventListener;
+}
+afterEach(() => {
+	vi.unstubAllGlobals();
+	for (const [target, type, fn] of listeners.splice(0)) target.removeEventListener(type, fn);
+});
 
 describe('which languages a phone needs', () => {
 	it('maps any tag of the three languages to its pack', () => {
@@ -137,6 +149,17 @@ describe('ensureCjkFonts', () => {
 		expect(fonts.size).toBe(JA_FILES);
 	});
 
+	it('records what arrived as it goes, so an app closed mid-pack keeps it', async () => {
+		let saved = 0;
+		let seen = 0;
+		p.saveFile.mockImplementation(async () => {
+			if (++saved === 120) seen = installed().ja?.length ?? 0;
+			return true;
+		});
+		await m.ensureCjkFonts('ja');
+		expect(seen).toBeGreaterThanOrEqual(100);
+	});
+
 	it('ignores every other language', async () => {
 		await m.ensureCjkFonts('en');
 		await m.ensureCjkFonts('ar');
@@ -177,6 +200,25 @@ describe('startCjkFonts (launch, locale changes, reconnecting)', () => {
 		await vi.waitFor(() => expect(installed().ko).toBeDefined());
 	});
 
+	it('fetches what is missing when the app comes back to the foreground', async () => {
+		p.saveFile.mockResolvedValue(false);
+		m.startCjkFonts('ja');
+		await vi.waitFor(() => expect(p.saveFile).toHaveBeenCalledTimes(JA_FILES));
+
+		p.saveFile.mockClear().mockResolvedValue(true);
+		Object.defineProperty(document, 'visibilityState', { value: 'visible', configurable: true });
+		document.dispatchEvent(new Event('visibilitychange'));
+		await vi.waitFor(() => expect(installed().ja).toHaveLength(JA_FILES));
+	});
+
+	it('drops at launch a pack the reader left behind', async () => {
+		await m.ensureCjkFonts('ja');
+		await relaunch();
+		m.startCjkFonts('en');
+		await vi.waitFor(() => expect(installed().ja).toBeUndefined());
+		expect(p.del).toHaveBeenCalled();
+	});
+
 	it("leaves out the phone's language when it asks to save data", async () => {
 		languages(['ja-JP']);
 		Object.defineProperty(navigator, 'connection', {
@@ -215,6 +257,14 @@ describe('pruneCjkFonts (after a downloaded book is removed)', () => {
 
 		await m.pruneCjkFonts();
 		expect(Object.keys(installed()).sort()).toEqual(['ja', 'ko', 'zh']);
+		expect(p.del).not.toHaveBeenCalled();
+	});
+
+	it('keeps the pack of a book still downloading', async () => {
+		await m.ensureCjkFonts('ja');
+		books('es');
+		await m.pruneCjkFonts('ja');
+		expect(installed().ja).toHaveLength(JA_FILES);
 		expect(p.del).not.toHaveBeenCalled();
 	});
 });

@@ -15,7 +15,8 @@ const m = vi.hoisted(() => ({
 		mkdir: vi.fn(),
 		deleteFile: vi.fn(),
 		rename: vi.fn(),
-		getUri: vi.fn()
+		getUri: vi.fn(),
+		stat: vi.fn()
 	},
 	browserOpen: vi.fn(),
 	prefs: { get: vi.fn(), set: vi.fn(), remove: vi.fn() },
@@ -159,6 +160,15 @@ describe('native offline files', () => {
 		expect(made.filter((d) => d === 'CACHE:offline-incoming').length).toBeLessThanOrEqual(1);
 		const firstDownload = m.fs.downloadFile.mock.invocationCallOrder[0];
 		expect(Math.max(...m.fs.mkdir.mock.invocationCallOrder)).toBeLessThan(firstDownload);
+	});
+	it('asks again for a folder it could not make', async () => {
+		m.fs.mkdir.mockRejectedValueOnce(new Error('already exists')); // offline-incoming, say
+		m.fs.mkdir.mockRejectedValueOnce(new Error('disk busy'));
+		m.fs.stat.mockRejectedValue(new Error('no such folder'));
+		await offlineSaveFile('retry/a.webp', 'https://ochorus.com/a.webp');
+		await offlineSaveFile('retry/b.webp', 'https://ochorus.com/b.webp');
+		const asked = m.fs.mkdir.mock.calls.filter(([o]) => o.path === 'offline/retry');
+		expect(asked).toHaveLength(2);
 	});
 	it('puts back the file already there when the new one cannot take its place', async () => {
 		// The same cover saved by another edition: a kept download still shows it.

@@ -309,7 +309,9 @@ class OfflineBooks {
 			if (meta) await this.#deleteFiles(meta, rest);
 			this.#save(rest);
 			// Its language's fonts too, once nothing else needs them.
-			void import('./cjkFonts').then((m) => m.pruneCjkFonts());
+			// (A book still downloading needs its language's too.)
+			const downloading = this.active?.language;
+			void import('./cjkFonts').then((m) => m.pruneCjkFonts(downloading));
 			return;
 		}
 		try {

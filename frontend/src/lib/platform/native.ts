@@ -147,25 +147,30 @@ export async function offlineWriteText(file: string, text: string): Promise<bool
 
 let downloads = 0;
 
-/** Download `url` into `file`; whether it arrived. */
 /** Folders this launch has made, each asked for once: many downloads at a
  *  time (a book's images, a font pack's slices) creating the same folder at
- *  once can fail on it. `mkdir` rejects a folder that is already there, so a
- *  rejection counts as made; the move below is the real test. */
+ *  once can fail on it. The move below is the real test of a save. */
 const madeDirs = new Map<string, Promise<void>>();
 function ensureDir(path: string, directory: Directory): Promise<void> {
 	const key = `${directory}:${path}`;
 	let made = madeDirs.get(key);
 	if (!made) {
+		// A rejection is usually "already there"; if the folder truly is not,
+		// forget the attempt so the next save asks again.
 		made = Filesystem.mkdir({ path, directory, recursive: true }).then(
 			() => {},
-			() => {}
+			() =>
+				Filesystem.stat({ path, directory }).then(
+					() => {},
+					() => void madeDirs.delete(key)
+				)
 		);
 		madeDirs.set(key, made);
 	}
 	return made;
 }
 
+/** Download `url` into `file`; whether it arrived. */
 export async function offlineSaveFile(file: string, url: string): Promise<boolean> {
 	const tmp = `offline-incoming/${Date.now()}-${downloads++}`;
 	try {

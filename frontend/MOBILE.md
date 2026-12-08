@@ -89,17 +89,21 @@ needs it:
 - **What decides.** `neededCjk` (`$lib/cjkFonts`): the app's locale, the
   phone's own first language (skipped when the phone asks to save data), and
   the language of every downloaded book. The root layout asks at launch, when
-  the app's language changes and when the connection comes back
-  (`startCjkFonts`); a download of a book in one of the three
-  languages asks too (`$lib/offlineBooks`), alongside its chapters. Removing a
-  downloaded book deletes a pack nothing needs any more (`pruneCjkFonts`).
+  the app's language changes, when the connection comes back and when the app
+  returns to the foreground (`startCjkFonts`); a download of a book in one of
+  the three languages asks too (`$lib/offlineBooks`), alongside its chapters.
+  At launch, and when a downloaded book is removed, a pack nothing needs any
+  more is deleted (`pruneCjkFonts`; a book still downloading keeps its own).
+  Chinese, Japanese or Korean text outside the reader's own languages (a
+  bookplate name, `/for`'s languages band) fetches nothing: it draws in the
+  phone's own CJK font.
 - **Where from.** The website's build copies every slice to
   `/fonts/cjk/<file>` (`scripts/build-cjk-fonts.mjs`, a `postbuild` step),
   under @fontsource's own unhashed names. The app fetches them natively
   (`offlineSaveFile`, like a downloaded book's images: no CORS needed) into
   `fonts/` in its offline folder, six at a time, and records what arrived in
-  localStorage (`ochorus:cjk-fonts`). A pack that came in short is completed
-  on the next ask: the next launch, or as the connection comes back. The
+  localStorage (`ochorus:cjk-fonts`) as it goes. A pack that came in short is
+  completed on the next ask. The
   shared save makes each folder once before the downloads land in it, so six
   at a time cannot trip over each other creating it.
 - **How they draw.** Each slice is registered with the CSS Font Loading API
@@ -115,11 +119,15 @@ needs it:
   the app as `virtual:cjk-fonts/<lang>` (~60–80 KB, its own chunk) and, in the
   app build only, loads `$lib/cjkFontSheets` (the links to `fonts-ja.css` /
   `fonts-ko.css` / `fonts-zh.css`) as an empty map, so their woff2 never enter
-  `build-app/` and `SCRIPT_FONTS` links no sheet for those locales. The website is unchanged. `cjkFontPacks.test.ts`
-  holds the list to those sheets and the files on disk.
-- **Keep `/fonts/cjk/`.** An installed app asks for those names for as long as
-  it is kept (the rule below). A new CJK language is a new entry in
-  `cjk-fonts.js` (and `CJK_LANGS`), not a bigger bundle.
+  `build-app/` and `SCRIPT_FONTS` links no sheet for those locales. The
+  website is unchanged. `cjkFontPacks.test.ts` holds the list to those sheets
+  and the files on disk.
+- **Keep `/fonts/cjk/`.** An installed app asks for those names, with those
+  ranges, for as long as it is kept (the rule below), so
+  `cjkFontPacks.test.ts` fingerprints them: a @fontsource bump that renames or
+  re-cuts a slice fails the build. Ship one only with the old files still
+  published beside the new. A new CJK language is a new entry in
+  `cjk-font-packs.js`, not a bigger bundle.
 
 **Never rename or delete a public asset path that a shipped app might still
 ask for.** An installed app keeps asking for the paths it was built with — the

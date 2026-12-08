@@ -59,6 +59,9 @@ type Installed = Partial<Record<CjkLang, string[]>>;
 
 /** Downloads at a time: a pack is ~500 small files. */
 const PARALLEL = 6;
+/** Arrivals between progress records, so an app closed mid-pack keeps (and
+ *  can later prune) what it already saved. */
+const RECORD_EVERY = 50;
 
 export const isCjk = (lang: string): lang is CjkLang =>
 	(CJK_LANGS as readonly string[]).includes(lang);
@@ -98,6 +101,8 @@ const packFilesOf = (lang: CjkLang): Promise<CjkFontFile[]> => {
 	let files = filesOf.get(lang);
 	if (!files) {
 		files = PACKS[lang]().then((m) => packFiles(m.default));
+		// A chunk that failed to load is asked for again next time.
+		files.catch(() => filesOf.delete(lang));
 		filesOf.set(lang, files);
 	}
 	return files;
@@ -149,14 +154,19 @@ async function install(lang: CjkLang): Promise<void> {
 	register(present(), base);
 	const missing = all.filter((f) => !have.has(f.file));
 	if (missing.length && navigator.onLine) {
+		const record = () =>
+			recordInstalled(
+				lang,
+				present().map((f) => f.file)
+			);
+		let arrived = 0;
 		await inPool(missing, PARALLEL, async (f) => {
 			const url = `${APP_ASSET_ORIGIN}/${CJK_FONT_DIR}/${f.file}`;
-			if (await offlineSaveFile(fontFile(f.file), url)) have.add(f.file);
+			if (!(await offlineSaveFile(fontFile(f.file), url))) return;
+			have.add(f.file);
+			if (++arrived % RECORD_EVERY === 0) record();
 		});
-		recordInstalled(
-			lang,
-			present().map((f) => f.file)
-		);
+		record();
 		// Registered once the attempt is over, not slice by slice, so a page
 		// changes face once rather than glyph range by glyph range.
 		register(present(), base);
@@ -195,25 +205,39 @@ export function cjkFontsFor(locale: string): void {
 }
 
 let lastLocale: string | undefined;
-/** The root layout, at launch and on each navigation: every pack this phone
- *  should hold, asked again only when the app's language changes, and when
- *  the connection comes back (what a short attempt left missing). */
+/**
+ * The root layout, at launch and on each navigation: every pack this phone
+ * should hold, asked again only when the app's language changes, when the
+ * connection comes back and when the app returns to the foreground (what a
+ * short attempt left missing; a complete pack is a no-op). At launch it also
+ * drops the packs nothing needs any more — a language the reader left.
+ */
 export function startCjkFonts(locale: string): void {
 	if (!IS_APP || locale === lastLocale) return;
-	if (lastLocale === undefined)
-		window.addEventListener('online', () => cjkFontsFor(lastLocale ?? getLocale()));
+	const first = lastLocale === undefined;
 	lastLocale = locale;
 	cjkFontsFor(locale);
+	if (!first) return;
+	void pruneCjkFonts();
+	const again = () => cjkFontsFor(lastLocale ?? getLocale());
+	window.addEventListener('online', again);
+	document.addEventListener('visibilitychange', () => {
+		if (document.visibilityState === 'visible') again();
+	});
 }
 
 /**
- * Delete the packs nothing needs any more — after a downloaded book is
- * removed. A pack still downloading is left alone (its next need would only
- * fetch it again).
+ * Delete the packs nothing needs any more — at launch, and after a downloaded
+ * book is removed. `downloading` is the language of a book still on its way
+ * (not yet in the downloaded list), whose pack it keeps. A pack still
+ * downloading is left alone too (its next need would only fetch it again).
  */
-export async function pruneCjkFonts(): Promise<void> {
+export async function pruneCjkFonts(downloading?: string): Promise<void> {
 	if (!IS_APP) return;
-	const keep = neededCjk(getLocale(), navigator.languages, readOfflineList());
+	const keep = neededCjk(getLocale(), navigator.languages, [
+		...readOfflineList(),
+		...(downloading ? [{ language: downloading }] : [])
+	]);
 	const installed = readInstalled();
 	for (const lang of CJK_LANGS) {
 		const files = installed[lang];

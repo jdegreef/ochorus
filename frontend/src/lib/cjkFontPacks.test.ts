@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { existsSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import {
 	CJK_FONT_PACKAGES,
@@ -9,7 +10,7 @@ import {
 	packageDir,
 	parseFaces
 } from '../../cjk-fonts.js';
-import { CJK_LANGS } from '../../cjk-font-packs.js';
+import { CJK_LANGS, packFiles } from '../../cjk-font-packs.js';
 
 const face = (pkg: string, id: string, weight: number, range: string, family = 'Noto Sans JP') => `
 /* ${pkg}-[${id}]-${weight}-normal */
@@ -92,5 +93,29 @@ describe('the installed packs', () => {
 		expect(files.length).toBeGreaterThan(1000);
 		for (const [pkg, file] of files)
 			expect(existsSync(join(packageDir(pkg), 'files', file)), file).toBe(true);
+	});
+
+	// An app installed today asks the website for these exact files, with these
+	// ranges, for as long as it is kept. A @fontsource bump (Dependabot's weekly
+	// group) that renames or re-cuts a slice would leave every installed app
+	// asking for files the website no longer publishes. So a change here is a
+	// release decision, not a routine bump: keep the old files published beside
+	// the new ones (build-cjk-fonts.mjs) until no installed app asks for them,
+	// then update the fingerprint.
+	it('stay the files every installed app asks for', () => {
+		const fingerprint = Object.fromEntries(
+			CJK_LANGS.map((lang) => {
+				const files = packFiles(cjkPack(lang)).map((f) => [f.file, f.family, f.weight, f.range]);
+				return [
+					lang,
+					createHash('sha256').update(JSON.stringify(files)).digest('hex').slice(0, 16)
+				];
+			})
+		);
+		expect(fingerprint).toEqual({
+			ja: '962f50ec98a9d6c3',
+			ko: 'd98ad5302495d53d',
+			zh: '3554d2188fe7cc03'
+		});
 	});
 });
