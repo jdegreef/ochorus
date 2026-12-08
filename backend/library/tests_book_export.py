@@ -131,6 +131,12 @@ class EpubTests(TestCase):
         self.assertIn("public domain", colophon)
         self.assertIn("https://ochorus.test/books/pilot-book/", colophon)
         self.assertNotIn("AI translation", colophon)
+        # The book closes on the house mark, inline, and the manifest says so
+        # (EPUB 3 wants properties="svg" on a document holding inline SVG).
+        self.assertIn('<p class="mark"><svg xmlns="http://www.w3.org/2000/svg"', colophon)
+        opf = z.read("OEBPS/content.opf").decode()
+        self.assertIn('href="colophon.xhtml" media-type="application/xhtml+xml" properties="svg"', opf)
+        self.assertNotIn('href="title.xhtml" media-type="application/xhtml+xml" properties="svg"', opf)
         self.assertIn("Pilot &amp; Book", z.read("OEBPS/content.opf").decode())
         ochorus = z.read("OEBPS/about-ochorus.xhtml").decode()
         self.assertIn("About Ochorus", ochorus)

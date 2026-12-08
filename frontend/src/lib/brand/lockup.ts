@@ -40,4 +40,12 @@ const markInner = mark
 	.trim();
 
 /** Defined once per document beside the lockup (BrandSprite). */
-export const MARK_SYMBOL = `<symbol id="${MARK_SYMBOL_ID}" viewBox="0 0 612.7 616.3" overflow="visible">${markInner}</symbol>`;
+/** The mark's viewBox, read from the file (boldCut.js's MARK_W/MARK_H must
+ *  match it; brandAssets.test.ts checks). */
+export const MARK_VIEWBOX = /viewBox="([^"]+)"/.exec(mark)?.[1] ?? '0 0 612.7 616.3';
+
+export const MARK_SYMBOL = `<symbol id="${MARK_SYMBOL_ID}" viewBox="${MARK_VIEWBOX}" overflow="visible">${markInner}</symbol>`;
+
+/** The clip-paths QuillLoader splits the mark with (BrandSprite defines them). */
+export const QUILL_CLIP_ID = 'ochorus-quill-clip';
+export const BOOK_CLIP_ID = 'ochorus-book-clip';

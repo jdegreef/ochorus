@@ -90,6 +90,18 @@
 					document.documentElement.setAttribute('data-site-font', sf);
 			} catch (e) {}
 			try {
+				// A first-ever visit (nothing in storage yet): the header logo inks
+				// itself in once, left to right (app.css, :root[data-ink]). Decided
+				// here so the logo is hidden from the very first paint rather than
+				// shown, hidden, then drawn. Never again on this device, and never
+				// for a reader who asks for less motion.
+				if (!localStorage.length) {
+					localStorage.setItem('ochorus:inked', '1');
+					if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+						document.documentElement.setAttribute('data-ink', '');
+				}
+			} catch (e) {}
+			try {
 				// Whose home page this is, before first paint. The home page is
 				// prerendered for a newcomer; a signed-in reader (a Supabase session
 				// in storage) is swapped to their dashboard, and a returning one gets

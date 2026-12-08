@@ -17,6 +17,7 @@
 	import SermonCard from '$lib/components/SermonCard.svelte';
 	import { LISTEN_ENABLED } from '$lib/listenFlag';
 	import EmptyArt from '$lib/components/EmptyArt.svelte';
+	import BrandGlyph from '$lib/components/BrandGlyph.svelte';
 
 	const t = i18n.t;
 
@@ -114,7 +115,9 @@
 
 <div class="page-col px-5 pb-24">
 	<!-- Hero -->
-	<section class="mx-auto flex max-w-xl flex-col items-center pt-20 pb-4 text-center">
+	<section class="error-hero mx-auto flex max-w-xl flex-col items-center pt-20 pb-4 text-center">
+		<!-- The logo, huge and faint behind the message (logo ideas #11). -->
+		<BrandGlyph size={420} weightAt={64} class="watermark" />
 		<!-- A spot drawing, as every empty state wears (beauty review #93): a
 		     dotted way to a signpost for a lost address, a snuffed candle for a
 		     failure. -->
@@ -227,6 +230,22 @@
 </div>
 
 <style>
+	.error-hero {
+		position: relative;
+		isolation: isolate;
+	}
+	.error-hero :global(.watermark) {
+		position: absolute;
+		top: 2rem;
+		left: 50%; /* rtl-ok: centred */
+		translate: -50% 0;
+		width: min(26rem, 88vw);
+		height: auto;
+		z-index: -1;
+		color: var(--accent);
+		opacity: 0.05;
+		pointer-events: none;
+	}
 	.guess {
 		display: block;
 		padding: 0.75rem 1rem;

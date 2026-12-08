@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { MARK_H, MARK_W } from './brand/boldCut.js';
 
 /**
  * The logo exists twice on purpose, and must never diverge.
@@ -57,6 +58,13 @@ describe('brand assets stay in sync', () => {
 		expect(svg, 'a literal black fill would be invisible on the dark theme').not.toMatch(
 			/fill="#(000|000000)"/
 		);
+	});
+
+	it("boldCut.js's mark size matches the artwork's viewBox", () => {
+		// BrandGlyph, QuillLoader and the icon generator scale by these; a
+		// re-traced mark with a new extent would otherwise crop silently.
+		const svg = readFileSync(join(CANONICAL, 'ochorus-mark.svg'), 'utf-8');
+		expect(/viewBox="([^"]+)"/.exec(svg)?.[1]).toBe(`0 0 ${MARK_W} ${MARK_H}`);
 	});
 
 	it('the retired hand-drawn mark is gone from every source file', () => {

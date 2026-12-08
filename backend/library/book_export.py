@@ -627,10 +627,33 @@ def bible_credit(language: str) -> str:
     return (row or "").strip() or SEED_LANGUAGES.get(language, {}).get("bible_attribution", "").strip()
 
 
+_BRAND_MARK = Path(__file__).resolve().parent / "data" / "brand" / "ochorus-mark.svg"
+
+
+@lru_cache(maxsize=1)
+def colophon_mark() -> str:
+    """The house mark that closes every downloaded book (logo ideas #12): the
+    book and quill, small and gold, in its bold cut — the same traced drawing
+    with an outline in its own colour so the hairlines hold at 14mm
+    (frontend ``$lib/brand/boldCut.js``; 24 units ≈ its weight at ~30px).
+    Inline SVG, so the EPUB carries no extra file (its manifest item says
+    ``properties="svg"``) and the print HTML needs nothing fetched."""
+    src = _BRAND_MARK.read_text(encoding="utf-8")
+    box = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', src)
+    w, h = (float(box.group(1)), float(box.group(2))) if box else (612.7, 616.3)
+    paths = "".join(re.findall(r"<path\b[^>]*/>", src))
+    pad = 14
+    return (
+        f'<p class="mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="{-pad} {-pad} {w + 2 * pad:g} {h + 2 * pad:g}" '
+        'width="14mm" height="14mm" fill="#b07d22" stroke="#b07d22" stroke-width="24" stroke-linejoin="round" '
+        f'role="img" aria-label="Ochorus">{paths}</svg></p>'
+    )
+
+
 def _colophon(ed: Edition) -> str:
     s = ed.strings
     site = _site_url()
-    parts = [_rights(ed)]
+    parts = [colophon_mark(), _rights(ed)]
     if ed.url:
         parts.append(f'<p>{_e(s["read_online"])} <a dir="ltr" href="{_e(ed.url)}">{_e(ed.url)}</a></p>')
     if site:
@@ -721,6 +744,7 @@ p.lines { text-indent: 0; text-align: left; margin-bottom: 0.6em; }
 .year { margin-top: 1em; font-size: 0.9em; }
 .imprint { margin-top: 30%; letter-spacing: 0.15em; text-transform: uppercase; font-size: 0.8em; }
 .back p { text-indent: 0; text-align: left; margin-bottom: 1em; }
+.back p.mark { text-align: center; margin: 0 0 2em; }
 .notice { font-weight: bold; }
 .ochorus p { text-indent: 0; text-align: left; margin-bottom: 0.8em; }
 .ochorus .vision, .ochorus .verse { font-style: italic; text-align: center; }
@@ -822,7 +846,12 @@ def render_epub(ed: Edition) -> bytes:
         f'<item id="img{n}" href="{href}" media-type="{img.media_type}"/>'
         for n, (href, img) in enumerate(sorted(ed.images.items()), 1)
     ]
-    manifest += [f'<item id="{i}" href="{h}" media-type="application/xhtml+xml"/>' for i, h, _, _ in docs]
+    manifest += [
+        f'<item id="{i}" href="{h}" media-type="application/xhtml+xml"'
+        + (' properties="svg"' if i == "colophon" else "")  # inline SVG: the house mark
+        + "/>"
+        for i, h, _, _ in docs
+    ]
     spine = "".join(f'<itemref idref="{i}"/>' for i, _, _, _ in docs)
     direction = ' page-progression-direction="rtl"' if ed.rtl else ""
     opf = (
@@ -946,6 +975,7 @@ section.part.run-on.opens { break-before: page; }
 .run-on h1.part-title { font-size: 14pt; margin: 9mm 0 4mm; break-after: avoid; }
 .back { padding-top: 60mm; }
 .back p { text-indent: 0; text-align: left; margin-bottom: 3mm; font-size: 10pt; }
+.back p.mark { text-align: center; margin-bottom: 10mm; }
 .back a { color: inherit; }
 .notice { font-weight: 600; }
 .talk { margin-top: 7mm; padding-top: 3mm; border-top: 0.5pt solid #999; break-inside: avoid-page; }

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import QuillLoader from '$lib/components/QuillLoader.svelte';
 	import { auth } from '$lib/auth.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/paraglide/runtime';
@@ -83,7 +84,7 @@
 				disabled={busy}
 				aria-busy={busy ? 'true' : undefined}
 			>
-				{#if busy}<span class="btn-spinner" aria-hidden="true"></span>{/if}
+				{#if busy}<QuillLoader />{/if}
 				{t('reset.updateBtn')}
 			</button>
 		</form>
