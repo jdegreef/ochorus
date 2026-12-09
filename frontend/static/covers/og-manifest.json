@@ -31536,6 +31536,21 @@
 				512
 			]
 		},
+		"ko/gospel-of-john": {
+			"ground": "793caec43d81293c888f1c8cdd1e435e91953de7a0b0364c4b89a158bbc8f062",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "94f4622ff3a6d33aee0258bdfb603e26b0b6b671c7a32b7b601500032eb50ffe",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/grace-abounding": {
 			"ground": "545fd74a0d302a4b7b7bbfbd2a3125b9d008401779678ff47f18ffd728057064",
 			"style": "press",
@@ -33701,6 +33716,37 @@
 			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
+		},
+		"ko/the-rise-and-progress-of-religion-in-the-soul": {
+			"ground": "441ee6463f1648d606fe4e2b723d90872b50dd86027a8990b634b00bee2e067e",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "korean",
+			"fonts": "3068ffa5fbeba64b1fce6a39e9fb73d17f8fdfdd2556a95da5e48f557d4aa230",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[129, 102, 471, 131]
+				],
+				"title": [
+					[140, 313, 460, 376],
+					[172, 381, 428, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
 		},
 		"ko/the-secret-of-guidance": {
 			"ground": "68401c9a8d75e4cc0c414e90565640a66fb9d1eaa63d935033b41b56c484bc26",
@@ -39696,6 +39742,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pt/coram-deo": {
+			"ground": "fe4f3109f59c480e16d039442a8884f0cdfbe12094a1ea09f7faf94aafd5cffc",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[160, 102, 440, 131]
+				],
+				"title": [
+					[132, 314, 468, 390]
+				],
+				"subtitle": [
+					[94, 448, 506, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				319,
+				476
+			]
+		},
 		"pt/corrie-ten-boom-a-life-children": {
 			"ground": "271bc831651b08bd2a2a1a8632b932f3b6719c1462c591ce9e5818da30344972",
 			"style": "young",
@@ -41084,6 +41163,41 @@
 					[84, 169, 516, 232],
 					[137, 225, 463, 288],
 					[63, 280, 537, 343]
+				],
+				"subtitle": [
+					[52, 404, 548, 432]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				432
+			]
+		},
+		"pt/key-teachings-of-martin-luther": {
+			"ground": "72c45e812b06d0ccaec978bc6ffc33ec3b5a4566248f7d76e9a88ba3b1a70a7a",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[157, 102, 443, 131]
+				],
+				"title": [
+					[84, 169, 516, 232],
+					[137, 225, 463, 288],
+					[90, 280, 510, 343]
 				],
 				"subtitle": [
 					[52, 404, 548, 432]
@@ -49779,6 +49893,71 @@
 				460
 			]
 		},
+		"sw/key-teachings-of-martin-luther": {
+			"ground": "a5d1dda39dc73c549532db0850c92100480cffb671955fd0db7c80883c9e3059",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[
+						157,
+						102,
+						443,
+						131
+					]
+				],
+				"title": [
+					[
+						54,
+						169,
+						546,
+						232
+					],
+					[
+						86,
+						225,
+						514,
+						288
+					]
+				],
+				"subtitle": [
+					[
+						138,
+						348,
+						462,
+						376
+					],
+					[
+						128,
+						376,
+						472,
+						404
+					]
+				],
+				"mark": [
+					[
+						232,
+						664,
+						368,
+						746
+					]
+				]
+			},
+			"middle": [
+				173,
+				404
+			]
+		},
 		"sw/key-teachings-of-r-a-torrey": {
 			"ground": "71cad83d875c2435a853ec20e78d5e05d9bbda97b9b136322bf3feccb0156f2c",
 			"style": "originals",
@@ -50745,6 +50924,21 @@
 			"medallion": null,
 			"layout": "split/navy",
 			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"sw/real-questions-1": {
+			"ground": "191ccc1b461e83cae6a880a7ae7e2a0c764d7b39935798782fd1632855a987fc",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "notebook/ochre",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -58451,6 +58645,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"vi/gospel-of-matthew": {
+			"ground": "14641ddafdefb01fe44c40b40af835fbfa02124fcf22ce3d50e8cfa9e6c8f5f7",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/grace-abounding": {
 			"ground": "c4678112e1d05163c2ade2f96ff6d0251b8ac71f363e463f7c0063b75c69107f",
 			"style": "press",
@@ -59422,6 +59631,21 @@
 			"medallion": null,
 			"layout": "split/navy",
 			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"vi/real-questions-1": {
+			"ground": "e112346094e1e1c56de861d49e13782cb3fb5d5af5f7234283cda95e513ae4b0",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "notebook/ochre",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},

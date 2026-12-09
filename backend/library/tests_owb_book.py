@@ -348,6 +348,59 @@ class HindiEditionTests(SimpleTestCase):
         self.assertIn("<blockquote><p>[एक छोटा अंत।]", html)
 
 
+class KoreanEditionTests(SimpleTestCase):
+    """`--language ko`: OWB-ko's psalm titles and its notes."""
+
+    def source(self, code: str, records: list[dict], name: str) -> Source:
+        for r in records:
+            r["renderings"]["ko"] = {"B": r["renderings"].pop("en")["B"]}
+        chapter = records[0]["refs"][0].split(".")[1]
+        fake = FakeCheckout({code: {chapter: records}}, {})
+        self.addCleanup(fake.close)
+        (fake.root / "data" / "books.json").write_text(
+            json.dumps({"books": {code: {"en": code, "ko": name}}})
+        )
+        return Source(fake.root, code, "ko")
+
+    def test_a_fused_psalm_title_is_peeled(self):
+        source = self.source("PSA", [record(
+            "PSA.23.1.s1", ["PSA.23.1"],
+            "다윗의 시. \\q {{divine_name:주|야훼}}께서 나의 목자이시니, "
+            "\\q 나는 아쉬울 것이 하나도 없다.",
+        )], "시편")
+        self.assertEqual(
+            layout(source, 23, source.chapters()[23]),
+            "<p><em>다윗의 시.</em></p>"
+            "<p>주께서 나의 목자이시니,<br>나는 아쉬울 것이 하나도 없다.</p>",
+        )
+
+    def test_a_title_of_several_sentences_is_peeled_whole(self):
+        source = self.source("PSA", [record(
+            "PSA.109.1.s1", ["PSA.109.1"],
+            "음악 지휘자를 위하여. 다윗의 시. \\q 제가 찬양하는 하나님, 잠잠히 계시지 마십시오.",
+        )], "시편")
+        self.assertEqual(
+            layout(source, 109, source.chapters()[109]),
+            "<p><em>음악 지휘자를 위하여. 다윗의 시.</em></p>"
+            "<p>제가 찬양하는 하나님, 잠잠히 계시지 마십시오.</p>",
+        )
+
+    def test_a_first_line_that_is_not_a_title_stays(self):
+        source = self.source("PSA", [record(
+            "PSA.1.1.s1", ["PSA.1.1"], "복 있는 사람은 악인들의 꾀를 따르지 않는다.",
+        )], "시편")
+        self.assertNotIn("<em>", layout(source, 1, source.chapters()[1]))
+
+    def test_marks_endings_take_their_korean_note(self):
+        source = self.source("MRK", [
+            record("MRK.16.8.s1", ["MRK.16.8"], "여자들은 두려워했다."),
+            record("MRK.16.8.s2", ["MRK.16.8"], "[짧은 결말.]"),
+        ], "마가복음")
+        html = layout(source, 16, source.chapters()[16])
+        self.assertIn("<em>마가복음의 가장 오래된 사본들은 16:8에서 끝납니다.", html)
+        self.assertIn("<blockquote><p>[짧은 결말.]", html)
+
+
 class ChineseEditionTests(SimpleTestCase):
     """`--language zh`: written without spaces, so nothing joins with one."""
 

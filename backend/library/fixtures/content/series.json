@@ -1271,6 +1271,32 @@
  "model": "library.seriestranslation",
  "fields": {
   "series": [
+   "real-questions"
+  ],
+  "language": "sw",
+  "title": "Maswali Halisi",
+  "description": "Majibu mafupi na ya kweli, kwa wasomaji wenye umri wa miaka 13 hadi 17, kwa maswali ambayo vijana huuliza hasa kuhusu Mungu, Biblia, Yesu na maisha — wazi pale Wakristo wanapokubaliana, ya haki pale wanapotofautiana, na yanayoelekeza kwenye vitabu vya zamani maarufu.",
+  "created_at": "2026-12-09T00:00:00Z",
+  "updated_at": "2026-12-09T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "real-questions"
+  ],
+  "language": "vi",
+  "title": "Những Câu Hỏi Thật",
+  "description": "Những câu trả lời ngắn và thẳng thắn, dành cho bạn đọc từ 13 đến 17 tuổi, cho những câu hỏi mà tuổi teen thật sự đặt ra về Đức Chúa Trời, Kinh Thánh, Chúa Giê-xu và cuộc sống: rõ ràng ở chỗ Cơ Đốc nhân đồng thuận, công bằng ở chỗ họ khác nhau, và dẫn đường đến các tác phẩm kinh điển.",
+  "created_at": "2026-12-09T00:00:00Z",
+  "updated_at": "2026-12-09T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
    "rooted"
   ],
   "language": "am",
@@ -1889,6 +1915,19 @@
   "description": "Open Word Bible में बाइबल की पुस्तकें, जो इब्रानी और यूनानी से किया गया एक नया अनुवाद है और मुक्त रूप से सार्वजनिक डोमेन को दिया गया है, उत्पत्ति से प्रकाशितवाक्य तक के क्रम में। हर पुस्तक के साथ उसकी बनावट और अर्थ पर एक भूमिका, और आगे क्या पढ़ें, इस पर एक उपसंहार है।",
   "created_at": "2026-12-05T00:00:00Z",
   "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
+  "language": "ko",
+  "title": "성경",
+  "description": "Open Word Bible로 읽는 성경의 책들입니다. Open Word Bible은 히브리어와 그리스어에서 새로 옮겨 퍼블릭 도메인에 아무 조건 없이 내놓은 번역이며, 창세기부터 요한계시록까지 정경 순서대로 실었습니다. 책마다 그 책의 짜임새와 의미를 안내하는 서론과, 다음에 읽을 책을 소개하는 결론이 붙어 있습니다.",
+  "created_at": "2026-12-09T00:00:00Z",
+  "updated_at": "2026-12-09T00:00:00Z"
  }
 },
 {

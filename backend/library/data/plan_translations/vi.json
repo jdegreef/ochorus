@@ -196,5 +196,12 @@
   "note": [
    "Vietnamese Bible reading plans (Open Word Bible, build_owb_book --language vi, Mark, Luke, John and Genesis 2026-12-04). AI-drafted."
   ]
+ },
+ "holy-week-day-by-day": {
+  "title": "Tuần Thánh, từng ngày một",
+  "description": "Bảy ngày từ Chúa Nhật Lễ Lá đến Thứ Bảy Tuần Thánh, mỗi ngày một chương Phúc Âm theo bản Open Word Bible, mỗi chương vào đúng ngày sự việc xảy ra: Vua cưỡi lừa vào Giê-ru-sa-lem, đền thờ được thanh tẩy và cây vả khô héo, những câu hỏi trong sân đền thờ, việc xức dầu tại Bê-tha-ni và cái giá của sự phản bội, việc rửa chân cho các môn đồ, thập tự giá, và ngày Sa-bát dài trong mộ. Hãy bắt đầu vào Chúa Nhật Lễ Lá. Khoảng năm phút mỗi ngày.",
+  "note": [
+   "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi): opens in vi with gospel-of-matthew.vi (queue job #10801), shipped in the same PR. AI-drafted."
+  ]
  }
 }

@@ -506,6 +506,35 @@ LANGUAGES = {
         ),
         defaults={"deity_pronoun": 1},
     ),
+    # OWB's own Korean notes (`i18n/ko.json` disputed_note, disputed_note_mark),
+    # with the book left to {book}. Quotation marks are “ ” as in English.
+    # Korean writes no capitals, so the pronoun setting changes nothing; the
+    # default is kept to match the bundled text (`scripts/build_owb_bible.py`).
+    "ko": Language(
+        introduction="서론",
+        conclusion="결론",
+        attribution=(
+            "성경 본문은 Open Word Bible({site}), 한국어, 균형 수준, "
+            "commit {commit}: CC0 1.0에 따라 퍼블릭 도메인에 헌정됨. "
+            "서론과 결론은 Ochorus가 썼습니다."
+        ),
+        disputed_note=(
+            "{book}의 가장 오래된 사본들에는 {ref}이 없습니다. 대부분의 성경은 "
+            "여기처럼 이 부분을 대괄호로 구분해 싣습니다."
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "마가복음의 가장 오래된 사본들은 16:8에서 끝납니다. 그 뒤에 이어지는 두 "
+            "결말, 곧 짧은 결말과 16:9–20의 긴 결말은 나중에 덧붙여졌습니다. 대부분의 "
+            "성경은 여기처럼 이 부분을 대괄호로 구분해 싣습니다."
+        )},
+        # "음악 지휘자를 위하여.", "현악기에 맞추어.", "다윗의 시.", "고라 자손의
+        # 마스길.", "올라가며 부르는 노래.", "하나님의 사람 모세의 기도.": one
+        # sentence each, ending in its keyword.
+        psalm_title=re.compile(
+            r"[^.!?\n\"“”]{0,30}(?:시|노래|기도|마스길|믹담|식가욘|위하여|맞추어)\.[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+    ),
     # OWB's own Hindi notes (`i18n/hi.json` disputed_note, disputed_note_mark),
     # with the book left to {book}. Hindi writes no capitals, so OWB-hi sets
     # no pronoun for God apart; the default is kept to match the bundled text.
