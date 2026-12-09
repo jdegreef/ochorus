@@ -1,0 +1,577 @@
+{
+ "why": "English clean-up of Booth's Godliness from the defects the ja translators listed in PR #10310, carried into every edition that rendered them: the modern editor's ESV version tags (en ch3/ch4/ch6, fr ch6); grammar slips from the modernised KJV ('now command' -> 'commands', 'shutters up' -> 'shuts up' for 1 John 3:17's 'shutteth', 'dare trusts', 'hatred of, sin', 'holy. we', 'everywhere— now'); Galatians 2:11-15 cited over a quotation that ends at v.14 (13 editions; ru already reads 2:11-14); Matthew 16:26 split mid-quotation across two paragraphs (ch4, all 15 editions); and seven citations printed at the head of the paragraph after the quotation they belong to (ch5 Rom 9:2-3 x2, ch6 Jer 15:10 and Mal 4:1, ch7 Matt 23:31, Gal 6:7, Eph 2:3; all 15 editions).",
+ "replacements": [
+  [
+   "(ገላትያ 2:11–15",
+   "(ገላትያ 2:11–14"
+  ],
+  [
+   "ንበል። ይህ ምን ይጠቅመዋል?</p><p>ወይስ ሰው ሕይወቱን መ",
+   "ንበል። ይህ ምን ይጠቅመዋል? ወይስ ሰው ሕይወቱን መ"
+  ],
+  [
+   "ንኳ እመኝ ነበር።»</p><p>(ሮሜ 9:2–3) በእውነት ይህ ፍቅር",
+   "ንኳ እመኝ ነበር።» (ሮሜ 9:2–3)</p><p>በእውነት ይህ ፍቅር"
+  ],
+  [
+   "ንኳ እመኝ ነበር።»</p><p>(ሮሜ 9:2–3) እንዴት ያለ ልዩነት",
+   "ንኳ እመኝ ነበር።» (ሮሜ 9:2–3)</p><p>እንዴት ያለ ልዩነት"
+  ],
+  [
+   "ገሽ ወልደሽኛልና!»</p><p>(ኤርምያስ 15:10) በዙሪያቸው ያሉ ወፎ",
+   "ገሽ ወልደሽኛልና!» (ኤርምያስ 15:10)</p><p>በዙሪያቸው ያሉ ወፎ"
+  ],
+  [
+   "ላክ እግዚአብሔር።»</p><p>(ሚልክያስ 4:1) እግዚአብሔር ዛሬም ",
+   "ላክ እግዚአብሔር።» (ሚልክያስ 4:1)</p><p>እግዚአብሔር ዛሬም "
+  ],
+  [
+   "ዮች ልጆች ናችሁ።»</p><p>(ማቴዎስ 23:31) የሚያሳዝነው፣ ያው ",
+   "ዮች ልጆች ናችሁ።» (ማቴዎስ 23:31)</p><p>የሚያሳዝነው፣ ያው "
+  ],
+  [
+   "ን ያንኑ ያጭዳሉ።»</p><p>(ገላትያ 6:7) ከዚያ መርሕ የሚያመ",
+   "ን ያንኑ ያጭዳሉ።» (ገላትያ 6:7)</p><p>ከዚያ መርሕ የሚያመ"
+  ],
+  [
+   "ጣ ይገባን ነበር።»</p><p>(ኤፌሶን 2:3) እንደ ራስ ወዳድ ፍ",
+   "ጣ ይገባን ነበር።» (ኤፌሶን 2:3)</p><p>እንደ ራስ ወዳድ ፍ"
+  ],
+  [
+   "غلاطية 2:11-15",
+   "غلاطية 2:11-14"
+  ],
+  [
+   "الم كله وخسر نفسه.</p><p>او ماذا يعطي ا",
+   "الم كله وخسر نفسه. او ماذا يعطي ا"
+  ],
+  [
+   "ي حسب الجسد»</p><p>رومية 9:2-3 تلك هي المحب",
+   "ي حسب الجسد» رومية 9:2-3</p><p>تلك هي المحب"
+  ],
+  [
+   "ي حسب الجسد»</p><p>رومية 9:2-3 يا له من تنا",
+   "ي حسب الجسد» رومية 9:2-3</p><p>يا له من تنا"
+  ],
+  [
+   " لكل الارض.»</p><p>إرميا 15:10 ويشعرون أنهم",
+   " لكل الارض.» إرميا 15:10</p><p>ويشعرون أنهم"
+  ],
+  [
+   " رب الجنود».</p><p>ملاخي 4:1 وما زال الله",
+   " رب الجنود». ملاخي 4:1</p><p>وما زال الله"
+  ],
+  [
+   "ة الانبياء.»</p><p>(متى 23:31) ومن المؤسف أ",
+   "ة الانبياء.» (متى 23:31)</p><p>ومن المؤسف أ"
+  ],
+  [
+   " يحصد ايضا.»</p><p>(غلاطية 6:7) ما من أحد يف",
+   " يحصد ايضا.» (غلاطية 6:7)</p><p>ما من أحد يف"
+  ],
+  [
+   "باقين ايضا».</p><p>(أفسس 2:3) كنا نحب ونبغ",
+   "باقين ايضا». (أفسس 2:3)</p><p>كنا نحب ونبغ"
+  ],
+  [
+   ", ESV)",
+   ")"
+  ],
+  [
+   "Luke 9:59 (ESV, adapted from the account) This",
+   "Luke 9:59 This"
+  ],
+  [
+   "God “now command all men",
+   "God “now commands all men"
+  ],
+  [
+   "hatred of, sin.",
+   "hatred of sin."
+  ],
+  [
+   "everywhere— now!",
+   "everywhere—now!"
+  ],
+  [
+   "and shutters up his bowels",
+   "and shuts up his bowels"
+  ],
+  [
+   "the person who dare trusts me",
+   "the person who dare trust me"
+  ],
+  [
+   "when it is holy. we cannot",
+   "when it is holy. We cannot"
+  ],
+  [
+   "Galatians 2:11–15",
+   "Galatians 2:11–14"
+  ],
+  [
+   "forfeits his soul?</p><p>Or what shall ",
+   "forfeits his soul? Or what shall "
+  ],
+  [
+   " the flesh.”</p><p>Romans 9:2–3 There is lov",
+   " the flesh.” Romans 9:2–3</p><p>There is lov"
+  ],
+  [
+   " the flesh.”</p><p>Romans 9:2–3 What a contr",
+   " the flesh.” Romans 9:2–3</p><p>What a contr"
+  ],
+  [
+   "whole land!”</p><p>Jeremiah 15:10 They feel li",
+   "whole land!” Jeremiah 15:10</p><p>They feel li"
+  ],
+  [
+   "d of hosts.”</p><p>Malachi 4:1 God is still",
+   "d of hosts.” Malachi 4:1</p><p>God is still"
+  ],
+  [
+   "e prophets.”</p><p>Matthew 23:31 Sadly, much ",
+   "e prophets.” Matthew 23:31</p><p>Sadly, much "
+  ],
+  [
+   " also reap.”</p><p>Galatians 6:7 No one escap",
+   " also reap.” Galatians 6:7</p><p>No one escap"
+  ],
+  [
+   "of mankind.”</p><p>Ephesians 2:3 We loved and",
+   "of mankind.” Ephesians 2:3</p><p>We loved and"
+  ],
+  [
+   "Gálatas 2:11-15",
+   "Gálatas 2:11-14"
+  ],
+  [
+   " perdiere su alma?</p><p>¿O qué dará el",
+   " perdiere su alma? ¿O qué dará el"
+  ],
+  [
+   "n la carne.»</p><p>Romanos 9:2-3 ¡Eso sí que ",
+   "n la carne.» Romanos 9:2-3</p><p>¡Eso sí que "
+  ],
+  [
+   "n la carne.»</p><p>Romanos 9:2-3 ¡Qué contras",
+   "n la carne.» Romanos 9:2-3</p><p>¡Qué contras"
+  ],
+  [
+   "la tierra!».</p><p>Jeremías 15:10 Se sienten c",
+   "la tierra!». Jeremías 15:10</p><p>Se sienten c"
+  ],
+  [
+   " ejércitos».</p><p>Malaquías 4:1 Dios sigue s",
+   " ejércitos». Malaquías 4:1</p><p>Dios sigue s"
+  ],
+  [
+   "s profetas.»</p><p>Mateo 23:31 Tristemente,",
+   "s profetas.» Mateo 23:31</p><p>Tristemente,"
+  ],
+  [
+   "ién segará.»</p><p>Gálatas 6:7 Nadie escapa",
+   "ién segará.» Gálatas 6:7</p><p>Nadie escapa"
+  ],
+  [
+   " los demás.»</p><p>Efesios 2:3 Amábamos y a",
+   " los demás.» Efesios 2:3</p><p>Amábamos y a"
+  ],
+  [
+   "Luc 9:59 (ESV, adapté du récit) Voilà",
+   "Luc 9:59 Voilà"
+  ],
+  [
+   "Galates 2:11-15",
+   "Galates 2:11-14"
+  ],
+  [
+   " perdait son âme ?</p><p>Ou, que donner",
+   " perdait son âme ? Ou, que donner"
+  ],
+  [
+   " la chair. »</p><p>Romains 9:2-3 Voilà de l’a",
+   " la chair. » Romains 9:2-3</p><p>Voilà de l’a"
+  ],
+  [
+   " la chair. »</p><p>Romains 9:2-3 Quel contras",
+   " la chair. » Romains 9:2-3</p><p>Quel contras"
+  ],
+  [
+   " le pays ! »</p><p>Jérémie 15:10 Ils se sente",
+   " le pays ! » Jérémie 15:10</p><p>Ils se sente"
+  ],
+  [
+   "es armées. »</p><p>Malachie 4:1 Dieu est tou",
+   "es armées. » Malachie 4:1</p><p>Dieu est tou"
+  ],
+  [
+   "prophètes. »</p><p>Matthieu 23:31 Hélas, une g",
+   "prophètes. » Matthieu 23:31</p><p>Hélas, une g"
+  ],
+  [
+   "era aussi. »</p><p>Galates 6:7 Personne n’é",
+   "era aussi. » Galates 6:7</p><p>Personne n’é"
+  ],
+  [
+   "es autres. »</p><p>Éphésiens 2:3 Nous aimions",
+   "es autres. » Éphésiens 2:3</p><p>Nous aimions"
+  ],
+  [
+   "गलातियों 2:11–15",
+   "गलातियों 2:11–14"
+  ],
+  [
+   "उसे क्या लाभ होगा?</p><p>या मनुष्य अपने",
+   "उसे क्या लाभ होगा? या मनुष्य अपने"
+  ],
+  [
+   "लग हो जाता।”</p><p>रोमियों 9:2–3 यह है सच्चा ",
+   "लग हो जाता।” रोमियों 9:2–3</p><p>यह है सच्चा "
+  ],
+  [
+   "लग हो जाता।”</p><p>रोमियों 9:2–3 कैसा अन्तर!",
+   "लग हो जाता।” रोमियों 9:2–3</p><p>कैसा अन्तर!"
+  ],
+  [
+   "ला ठहरा है!”</p><p>यिर्मयाह 15:10 वे अपने को ऐ",
+   "ला ठहरा है!” यिर्मयाह 15:10</p><p>वे अपने को ऐ"
+  ],
+  [
+   "यही वचन है।”</p><p>मलाकी 4:1 परमेश्वर आज ",
+   "यही वचन है।” मलाकी 4:1</p><p>परमेश्वर आज "
+  ],
+  [
+   " सन्तान हो।”</p><p>मत्ती 23:31 दुःख की बात ",
+   " सन्तान हो।” मत्ती 23:31</p><p>दुःख की बात "
+  ],
+  [
+   "वही काटेगा।”</p><p>गलातियों 6:7 इस नियम से क",
+   "वही काटेगा।” गलातियों 6:7</p><p>इस नियम से क"
+  ],
+  [
+   " सन्तान थे।”</p><p>इफिसियों 2:3 हम स्वार्थ क",
+   " सन्तान थे।” इफिसियों 2:3</p><p>हम स्वार्थ क"
+  ],
+  [
+   "いるのか？』」（ガラテヤ2:11-15",
+   "いるのか？』」（ガラテヤ2:11-14"
+  ],
+  [
+   "なら、その人に何の得があるだろうか？</p><p>人は、自分の命を買い戻すため",
+   "なら、その人に何の得があるだろうか？人は、自分の命を買い戻すため"
+  ],
+  [
+   "もよいと思うほどです。」</p><p>（ローマ9:2-3）これこそ、まさしく愛です",
+   "もよいと思うほどです。」（ローマ9:2-3）</p><p>これこそ、まさしく愛です"
+  ],
+  [
+   "もよいと思うほどです。」</p><p>（ローマ9:2-3）なんという対照でしょう！",
+   "もよいと思うほどです。」（ローマ9:2-3）</p><p>なんという対照でしょう！"
+  ],
+  [
+   "、いさかう相手として。」</p><p>（エレミヤ15:10）彼らは自分が「周りの鳥と",
+   "、いさかう相手として。」（エレミヤ15:10）</p><p>彼らは自分が「周りの鳥と"
+  ],
+  [
+   "る、と万軍の主は言う。」</p><p>（マラキ4:1）神は今も同じ神であられま",
+   "る、と万軍の主は言う。」（マラキ4:1）</p><p>神は今も同じ神であられま"
+  ],
+  [
+   "自ら証ししているのだ。」</p><p>（マタイ23:31）悲しいことに、同じ精神の",
+   "自ら証ししているのだ。」（マタイ23:31）</p><p>悲しいことに、同じ精神の"
+  ],
+  [
+   "取ることになるのです。」</p><p>（ガラテヤ6:7）この原則を逃れる人は、一",
+   "取ることになるのです。」（ガラテヤ6:7）</p><p>この原則を逃れる人は、一"
+  ],
+  [
+   "受けて当然の者でした。」</p><p>（エペソ2:3）わたしたちは、利己的な損",
+   "受けて当然の者でした。」（エペソ2:3）</p><p>わたしたちは、利己的な損"
+  ],
+  [
+   "(갈라디아서 2:11–15",
+   "(갈라디아서 2:11–14"
+  ],
+  [
+   " 목숨을 잃으면 무엇이 유익하리요</p><p>사람이 무엇을 주고 제 목",
+   " 목숨을 잃으면 무엇이 유익하리요 사람이 무엇을 주고 제 목"
+  ],
+  [
+   "지라도 원하는 바로라”</p><p>(로마서 9:2–3) 이것이야말로 사랑입니다",
+   "지라도 원하는 바로라” (로마서 9:2–3)</p><p>이것이야말로 사랑입니다"
+  ],
+  [
+   "지라도 원하는 바로라”</p><p>(로마서 9:2–3) 얼마나 큰 대조입니까!",
+   "지라도 원하는 바로라” (로마서 9:2–3)</p><p>얼마나 큰 대조입니까!"
+  ],
+  [
+   "당할 자로 낳으셨도다”</p><p>(예레미야 15:10) 그들은 자신이 “무늬 ",
+   "당할 자로 낳으셨도다” (예레미야 15:10)</p><p>그들은 자신이 “무늬 "
+  ],
+  [
+   " 날이 그들을 살라…”</p><p>(말라기 4:1) 하나님은 여전히 같은 ",
+   " 날이 그들을 살라…” (말라기 4:1)</p><p>하나님은 여전히 같은 "
+  ],
+  [
+   " 스스로 증거함이로다”</p><p>(마태복음 23:31) 슬프게도 그와 같은 정",
+   " 스스로 증거함이로다” (마태복음 23:31)</p><p>슬프게도 그와 같은 정"
+  ],
+  [
+   "든지 그대로 거두리라”</p><p>(갈라디아서 6:7) 아무도 그 원리를 피할",
+   "든지 그대로 거두리라” (갈라디아서 6:7)</p><p>아무도 그 원리를 피할"
+  ],
+  [
+   " 진노의 자녀이었더니”</p><p>(에베소서 2:3) 우리는 이기적인 이익에",
+   " 진노의 자녀이었더니” (에베소서 2:3)</p><p>우리는 이기적인 이익에"
+  ],
+  [
+   "Abaggalatiya 2:11–15",
+   "Abaggalatiya 2:11–14"
+  ],
+  [
+   "fiirwa emmeeme ye?</p><p>Oba omuntu ali",
+   "fiirwa emmeeme ye? Oba omuntu ali"
+  ],
+  [
+   " mu mubiri.”</p><p>Abaruumi 9:2–3 Okwo kwe kwa",
+   " mu mubiri.” Abaruumi 9:2–3</p><p>Okwo kwe kwa"
+  ],
+  [
+   " mu mubiri.”</p><p>Abaruumi 9:2–3 Enjawulo nne",
+   " mu mubiri.” Abaruumi 9:2–3</p><p>Enjawulo nne"
+  ],
+  [
+   "ensi yonna!”</p><p>Yeremiya 15:10 Beewulira ng",
+   "ensi yonna!” Yeremiya 15:10</p><p>Beewulira ng"
+  ],
+  [
+   "a ow’eggye.”</p><p>Malaki 4:1 Katonda akya",
+   "a ow’eggye.” Malaki 4:1</p><p>Katonda akya"
+  ],
+  [
+   "a bannabbi.”</p><p>Matayo 23:31 Eky’ennaku, ",
+   "a bannabbi.” Matayo 23:31</p><p>Eky’ennaku, "
+  ],
+  [
+   "alikungula.”</p><p>Abaggalatiya 6:7 Tewali n’omu",
+   "alikungula.” Abaggalatiya 6:7</p><p>Tewali n’omu"
+  ],
+  [
+   "lala bonna.”</p><p>Abaefeso 2:3 Twayagalanga",
+   "lala bonna.” Abaefeso 2:3</p><p>Twayagalanga"
+  ],
+  [
+   "Gálatas 2:11–15",
+   "Gálatas 2:11–14"
+  ],
+  [
+   "perder a sua alma?</p><p>Ou que dará o ",
+   "perder a sua alma? Ou que dará o "
+  ],
+  [
+   "do a carne.”</p><p>Romanos 9:2–3 Isto sim é a",
+   "do a carne.” Romanos 9:2–3</p><p>Isto sim é a"
+  ],
+  [
+   "do a carne.”</p><p>Romanos 9:2–3 Que contrast",
+   "do a carne.” Romanos 9:2–3</p><p>Que contrast"
+  ],
+  [
+   "da a terra!”</p><p>Jeremias 15:10 Sentem-se co",
+   "da a terra!” Jeremias 15:10</p><p>Sentem-se co"
+  ],
+  [
+   " Exércitos.”</p><p>Malaquias 4:1 Deus continu",
+   " Exércitos.” Malaquias 4:1</p><p>Deus continu"
+  ],
+  [
+   "s profetas.”</p><p>Mateus 23:31 Tristemente,",
+   "s profetas.” Mateus 23:31</p><p>Tristemente,"
+  ],
+  [
+   "ém ceifará.”</p><p>Gálatas 6:7 Ninguém esca",
+   "ém ceifará.” Gálatas 6:7</p><p>Ninguém esca"
+  ],
+  [
+   " os demais.”</p><p>Efésios 2:3 Amávamos e o",
+   " os demais.” Efésios 2:3</p><p>Amávamos e o"
+  ],
+  [
+   "у от этого пользы?</p><p>Или что может ",
+   "у от этого пользы? Или что может "
+  ],
+  [
+   "исхождению».</p><p>Римлянам 9:2–3 Вот это поис",
+   "исхождению». Римлянам 9:2–3</p><p>Вот это поис"
+  ],
+  [
+   "исхождению».</p><p>Римлянам 9:2–3 Какая против",
+   "исхождению». Римлянам 9:2–3</p><p>Какая против"
+  ],
+  [
+   "вся страна!»</p><p>Иеремия 15:10 Они чувствую",
+   "вся страна!» Иеремия 15:10</p><p>Они чувствую"
+  ],
+  [
+   "ОДЬ Саваоф».</p><p>Малахия 4:1 Бог — всё то",
+   "ОДЬ Саваоф». Малахия 4:1</p><p>Бог — всё то"
+  ],
+  [
+   "ц пророков.»</p><p>Матфея 23:31 К сожалению,",
+   "ц пророков.» Матфея 23:31</p><p>К сожалению,"
+  ],
+  [
+   "о и пожнут.»</p><p>Галатам 6:7 Никто не изб",
+   "о и пожнут.» Галатам 6:7</p><p>Никто не изб"
+  ],
+  [
+   "льные люди.»</p><p>Ефесянам 2:3 Мы любили и ",
+   "льные люди.» Ефесянам 2:3</p><p>Мы любили и "
+  ],
+  [
+   "Wagalatia 2:11–15",
+   "Wagalatia 2:11–14"
+  ],
+  [
+   "ara ya nafsi yake?</p><p>Au mtu atatoa ",
+   "ara ya nafsi yake? Au mtu atatoa "
+  ],
+  [
+   "i ya mwili.”</p><p>Warumi 9:2–3 Huo ndio upe",
+   "i ya mwili.” Warumi 9:2–3</p><p>Huo ndio upe"
+  ],
+  [
+   "i ya mwili.”</p><p>Warumi 9:2–3 Tofauti iliy",
+   "i ya mwili.” Warumi 9:2–3</p><p>Tofauti iliy"
+  ],
+  [
+   "unia nzima!”</p><p>Yeremia 15:10 Wanajihisi k",
+   "unia nzima!” Yeremia 15:10</p><p>Wanajihisi k"
+  ],
+  [
+   "wa majeshi.”</p><p>Malaki 4:1 Mungu bado n",
+   "wa majeshi.” Malaki 4:1</p><p>Mungu bado n"
+  ],
+  [
+   "ua manabii.”</p><p>Mathayo 23:31 Kwa masikiti",
+   "ua manabii.” Mathayo 23:31</p><p>Kwa masikiti"
+  ],
+  [
+   "akachovuna.”</p><p>Wagalatia 6:7 Hakuna anaye",
+   "akachovuna.” Wagalatia 6:7</p><p>Hakuna anaye"
+  ],
+  [
+   "ao wengine.”</p><p>Waefeso 2:3 Tulipenda na",
+   "ao wengine.” Waefeso 2:3</p><p>Tulipenda na"
+  ],
+  [
+   "Галат 2:11–15",
+   "Галат 2:11–14"
+  ],
+  [
+   "у свою занапастив?</p><p>або що дасть ч",
+   "у свою занапастив? або що дасть ч"
+  ],
+  [
+   "нї по тїлу.»</p><p>Римлян 9:2–3 Оце справді ",
+   "нї по тїлу.» Римлян 9:2–3</p><p>Оце справді "
+  ],
+  [
+   "нї по тїлу.»</p><p>Римлян 9:2–3 Яка ж різниц",
+   "нї по тїлу.» Римлян 9:2–3</p><p>Яка ж різниц"
+  ],
+  [
+   "їлій землї!»</p><p>Еремії 15:10 Вони почуваю",
+   "їлій землї!» Еремії 15:10</p><p>Вони почуваю"
+  ],
+  [
+   " нї галузя.»</p><p>Малахія 4:1 Бог і досі т",
+   " нї галузя.» Малахія 4:1</p><p>Бог і досі т"
+  ],
+  [
+   "и пророків.»</p><p>Маттея 23:31 На жаль, баг",
+   "и пророків.» Маттея 23:31</p><p>На жаль, баг"
+  ],
+  [
+   " й жати ме.»</p><p>Галат 6:7 Ніхто не уни",
+   " й жати ме.» Галат 6:7</p><p>Ніхто не уни"
+  ],
+  [
+   " як і инші.»</p><p>Єфесян 2:3 Ми любили й ",
+   " як і инші.» Єфесян 2:3</p><p>Ми любили й "
+  ],
+  [
+   "Ga-la-ti 2:11-15",
+   "Ga-la-ti 2:11-14"
+  ],
+  [
+   "nh, thì có ích gì?</p><p>Vậy thì người ",
+   "nh, thì có ích gì? Vậy thì người "
+  ],
+  [
+   "o phần xác.”</p><p>Rô-ma 9:2-3 Đó thật là t",
+   "o phần xác.” Rô-ma 9:2-3</p><p>Đó thật là t"
+  ],
+  [
+   "o phần xác.”</p><p>Rô-ma 9:2-3 Thật là một ",
+   "o phần xác.” Rô-ma 9:2-3</p><p>Thật là một "
+  ],
+  [
+   "ong cả đất!”</p><p>Giê-rê-mi 15:10 Họ cảm thấy ",
+   "ong cả đất!” Giê-rê-mi 15:10</p><p>Họ cảm thấy "
+  ],
+  [
+   "t chúng nó.”</p><p>Ma-la-chi 4:1 Đức Chúa Trờ",
+   "t chúng nó.” Ma-la-chi 4:1</p><p>Đức Chúa Trờ"
+  ],
+  [
+   "g tiên tri.”</p><p>Ma-thi-ơ 23:31 Đáng buồn th",
+   "g tiên tri.” Ma-thi-ơ 23:31</p><p>Đáng buồn th"
+  ],
+  [
+   "t giống ấy.”</p><p>Ga-la-ti 6:7 Không ai tho",
+   "t giống ấy.” Ga-la-ti 6:7</p><p>Không ai tho"
+  ],
+  [
+   "người khác.”</p><p>Ê-phê-sô 2:3 Chúng ta đã ",
+   "người khác.” Ê-phê-sô 2:3</p><p>Chúng ta đã "
+  ],
+  [
+   "一样生活呢？’”加拉太书 2:11–15",
+   "一样生活呢？’”加拉太书 2:11–14"
+  ],
+  [
+   "去了自己的生命，那对自己有什么用呢？</p><p>或者，人能拿什么把自己的生命",
+   "去了自己的生命，那对自己有什么用呢？或者，人能拿什么把自己的生命"
+  ],
+  [
+   "己受诅咒，与基督隔绝。”</p><p>罗马书 9:2–3 这才是真正的爱。",
+   "己受诅咒，与基督隔绝。”罗马书 9:2–3</p><p>这才是真正的爱。"
+  ],
+  [
+   "己受诅咒，与基督隔绝。”</p><p>罗马书 9:2–3 多么鲜明的对比！",
+   "己受诅咒，与基督隔绝。”罗马书 9:2–3</p><p>多么鲜明的对比！"
+  ],
+  [
+   "都与之争吵、争斗的人！”</p><p>耶利米书 15:10 他们觉得自己像“斑点的猛",
+   "都与之争吵、争斗的人！”耶利米书 15:10</p><p>他们觉得自己像“斑点的猛"
+  ],
+  [
+   "烧起来，万军之上主说。”</p><p>玛拉基书 4:1 神仍然是同一位神。",
+   "烧起来，万军之上主说。”玛拉基书 4:1</p><p>神仍然是同一位神。"
+  ],
+  [
+   "是杀害先知的人的后代。”</p><p>马太福音 23:31 可悲的是，同样的灵今天在",
+   "是杀害先知的人的后代。”马太福音 23:31</p><p>可悲的是，同样的灵今天在"
+  ],
+  [
+   "么种，收割的就是什么。”</p><p>加拉太书 6:7 没有人能逃脱这个原则。",
+   "么种，收割的就是什么。”加拉太书 6:7</p><p>没有人能逃脱这个原则。"
+  ],
+  [
+   "怒，跟其余的人类一样。”</p><p>以弗所书 2:3 我们按着自私的利益去爱、",
+   "怒，跟其余的人类一样。”以弗所书 2:3</p><p>我们按着自私的利益去爱、"
+  ]
+ ]
+}
