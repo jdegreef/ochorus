@@ -169,5 +169,36 @@
     "cta_path": "books",
     "signoff": "恵みと平安がありますように。",
     "signature": "Ochorus一同"
+  },
+  "weekly_recap": {
+    "subject": "Ochorusでの今週",
+    "preheader": "今週の読書と、次に読む一冊。",
+    "heading": "今週の読書",
+    "greeting": "{name}様、",
+    "paragraphs": [
+      "今週の読書をふり返ります。"
+    ],
+    "cta_label": "図書館を見てみる",
+    "cta_path": "books",
+    "signoff": "恵みと平安がありますように。",
+    "signature": "Ochorus一同",
+    "quiet_subject": "今週読みたい本",
+    "quiet_preheader": "静かなひとときに読める本をいくつか。",
+    "quiet_heading": "これからの一週間に",
+    "quiet_text": "今週は静かな一週間でしたね。それで大丈夫です。時間ができたときに読める本をご紹介します。",
+    "weekdays": "月|火|水|木|金|土|日",
+    "goal_line": "読んだ日：{goal}日中{count}日",
+    "goal_met": "今週の目標を達成しました。",
+    "streak_line": "連続：{streak}日",
+    "read_heading": "今週読んだもの",
+    "finished_line": "『{title}』を読み終えました。",
+    "milestone_line": "節目です — 読み終えた本：{count}冊",
+    "next_heading": "次の一歩",
+    "continue_label": "第{chapter}章から続きを読む",
+    "series_label": "次の巻を読む",
+    "plan_label": "プランを続ける",
+    "suggest_label": "読み始める",
+    "new_heading": "{language}の新刊",
+    "suggest_heading": "読んでみたい本"
   }
 }

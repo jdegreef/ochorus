@@ -26,6 +26,8 @@ class StepOrderTests(SimpleTestCase):
             [
                 "send_plan_reminders",
                 "send_due_broadcasts",
+                # The handoff's order: recap before getting started.
+                "send_weekly_recaps",
                 "send_lifecycle_emails",
                 # After the lifecycle emails; admin automations wait until the
                 # built-in emails have had their turn.

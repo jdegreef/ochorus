@@ -169,5 +169,36 @@
   "cta_path": "books",
   "signoff": "Grâce et paix,",
   "signature": "L’équipe Ochorus"
+ },
+ "weekly_recap": {
+  "subject": "Votre semaine sur Ochorus",
+  "preheader": "Votre semaine de lecture, et de quoi lire ensuite.",
+  "heading": "Votre semaine sur Ochorus",
+  "greeting": "Bonjour {name},",
+  "paragraphs": [
+   "Voici votre semaine de lecture."
+  ],
+  "cta_label": "Explorer la bibliothèque",
+  "cta_path": "books",
+  "signoff": "Grâce et paix,",
+  "signature": "L’équipe Ochorus",
+  "quiet_subject": "De quoi lire cette semaine",
+  "quiet_preheader": "Quelques livres pour un moment de calme.",
+  "quiet_heading": "Pour la semaine qui vient",
+  "quiet_text": "Cette semaine a été calme, et c’est très bien ainsi. Voici de quoi lire dès que vous aurez un moment.",
+  "weekdays": "L|M|M|J|V|S|D",
+  "goal_line": "Jours de lecture : {count} sur {goal}",
+  "goal_met": "Vous avez atteint votre objectif de la semaine.",
+  "streak_line": "Jours d’affilée : {streak}",
+  "read_heading": "Ce que vous avez lu",
+  "finished_line": "Vous avez terminé *{title}*.",
+  "milestone_line": "Une étape — livres terminés : {count}",
+  "next_heading": "Votre prochaine étape",
+  "continue_label": "Reprendre au chapitre {chapter}",
+  "series_label": "Lire le volume suivant",
+  "plan_label": "Poursuivre le plan",
+  "suggest_label": "Commencer la lecture",
+  "new_heading": "Nouveau en {language}",
+  "suggest_heading": "Des livres à découvrir"
  }
 }

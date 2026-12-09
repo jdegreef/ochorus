@@ -107,12 +107,12 @@ def _render_step(
         )
     if edited is not None:
         blocks = [
-            {k: _fill(v, mapping) if k in blocks_mod.WORD_FIELDS else v for k, v in b.items()}
+            {k: fill_placeholders(v, mapping) if k in blocks_mod.WORD_FIELDS else v for k, v in b.items()}
             for b in edited["blocks"]
         ]
         return render_blocks(
-            subject=_fill(edited["subject"], mapping),
-            content={"preheader": _fill(edited["preheader"], mapping), "blocks": blocks},
+            subject=fill_placeholders(edited["subject"], mapping),
+            content={"preheader": fill_placeholders(edited["preheader"], mapping), "blocks": blocks},
             profile=profile,
             subscription=subscription,
             lang=lang,
@@ -120,7 +120,7 @@ def _render_step(
             # Like the original: its fixed paths were written for every language.
             localize_buttons=False,
         )
-    text = {key: _fill(value, mapping) for key, value in copy_mod.step_copy(step, lang).items()}
+    text = {key: fill_placeholders(value, mapping) for key, value in copy_mod.step_copy(step, lang).items()}
     if cta_path is not None:
         text["cta_path"] = cta_path
     return _render(text, profile, subscription, lang)
@@ -136,13 +136,13 @@ def render_welcome(profile, subscription) -> RenderedEmail:
     return render_step("welcome", profile, subscription)
 
 
-def _fill(value, mapping: dict[str, str]):
+def fill_placeholders(value, mapping: dict[str, str]):
     """Substitute ``{placeholder}`` tokens in a string or list of strings.
 
     A literal replace, NOT str.format (same reason as the greeting in _render):
     a stray brace in a book title must never raise mid-send."""
     if isinstance(value, list):
-        return [_fill(item, mapping) for item in value]
+        return [fill_placeholders(item, mapping) for item in value]
     if isinstance(value, str):
         for token, replacement in mapping.items():
             value = value.replace(token, replacement)
