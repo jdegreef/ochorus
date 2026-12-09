@@ -3,7 +3,7 @@
  "slug": "our-daily-walk",
  "language": "sw",
  "job_issue": 10789,
- "pull_request": null,
+ "pull_request": 11117,
  "note": [
   "Scripture authority is the Open Word Bible (OWB), Swahili, Balanced edition (CC0), bundled as library/data/bible/owb-sw-b.json.gz and read offline (owb-sw); Swahili quotes OWB for every work (founder decision 2026-11-19).",
   "A `mined` row is a quotation whose every piece (pieces joined by an ellipsis allowed) is a verbatim span of the cited OWB verse(s), checked mechanically against the bundle with punctuation folded. A `self_rendered` row did not pass that check: the quotation was recast to fit the sentence (often re-personed by Meyer) or rendered by the translator; compare it with OWB."
