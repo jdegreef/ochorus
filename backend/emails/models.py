@@ -165,13 +165,16 @@ class EmailSubscription(models.Model):
     def wants_stream(self, stream: str) -> bool:
         """Whether the reader will receive mail of ``stream`` right now.
 
-        Suppression and the master off switch block everything; otherwise the
+        Suppression and the master off switch block everything, and so does an
+        email language that isn't open yet (``EMAIL_LANGUAGES``); otherwise the
         reader's per-stream choice applies, defaulting to the stream's default
-        (opt-out posture)."""
+        (opt-out posture). Every automated sender asks this; test sends and
+        direct emails don't."""
+        from .sending import language_open
         from .streams import require_stream
 
         require_stream(stream)
-        if self.block_reason():
+        if self.block_reason() or not language_open(self):
             return False
         return bool((self.stream_prefs or {}).get(stream, self.stream_default(stream)))
 
@@ -188,6 +191,7 @@ class EmailSubscription(models.Model):
         choice, its legacy-boolean fallback, and the suppression/off-switch
         blockers stay defined once. Use it to count or filter a subscription
         queryset by stream consent (e.g. admin metrics)."""
+        from .sending import language_q
         from .streams import LEGACY_FIELD, require_stream
 
         require_stream(stream)
@@ -195,8 +199,10 @@ class EmailSubscription(models.Model):
         no_choice = ~models.Q(stream_prefs__has_key=stream)
         legacy = LEGACY_FIELD.get(stream)
         default_on = no_choice & models.Q(**{legacy: True}) if legacy else no_choice
-        return (explicit_on | default_on) & models.Q(
-            unsubscribed_all=False, suppressed_at__isnull=True
+        return (
+            (explicit_on | default_on)
+            & models.Q(unsubscribed_all=False, suppressed_at__isnull=True)
+            & language_q()
         )
 
     def suppress(self, reason: str) -> None:

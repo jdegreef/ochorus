@@ -24,7 +24,6 @@ from reading.models import ReadingProgress, WorkKind
 
 from .lifecycle import MIN_GAP, last_lifecycle_sent_at
 from .models import EmailKind, EmailMessage, EmailSubscription, SendStatus
-from .sending import language_open
 
 
 def recent_book_finishers(cutoff):
@@ -55,8 +54,6 @@ def eligible_subscription(profile, lifecycle_step: str) -> EmailSubscription | N
     else ``None``. The shared front gate of every event sweep's ``send_due``."""
     subscription, _ = EmailSubscription.objects.get_or_create(profile=profile)
     if not subscription.wants(EmailKind.LIFECYCLE, lifecycle_step):
-        return None
-    if not language_open(profile, subscription):
         return None
     if blocked_by_min_gap(profile, timezone.now()):
         return None

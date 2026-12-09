@@ -390,13 +390,8 @@ EMAIL_ALLOWLIST = {
     for e in os.getenv("EMAIL_ALLOWLIST", "").split(",")
     if e.strip()
 }
-# The email languages that get email (emails/sending.py ``language_open``):
-# when NON-EMPTY, only readers whose email language is listed get the automated
-# emails (welcome, getting started, plan reminders, the weekly recap,
-# automations, broadcasts); everyone else is passed over, and nothing is
-# recorded, so they start getting them once their language is listed. Test
-# sends and direct emails go regardless. Comma-separated codes, e.g. "en,es".
-# Empty = every language.
+# The email languages that get the automated emails, comma-separated (e.g.
+# "en,es"); empty = every language. See emails/sending.py ``language_open``.
 EMAIL_LANGUAGES = {
     code.strip().lower()
     for code in os.getenv("EMAIL_LANGUAGES", "").split(",")

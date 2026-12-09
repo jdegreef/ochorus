@@ -31,14 +31,14 @@ class LanguageOpenTests(TestCase):
     def test_every_language_when_unset(self):
         reader = _make_profile(locale="sw")
         with override_settings(EMAIL_LANGUAGES=set()):
-            self.assertTrue(language_open(reader, _subscription(reader)))
+            self.assertTrue(language_open(_subscription(reader)))
 
     @ENGLISH_ONLY
     def test_only_the_listed_email_languages(self):
         english = _make_profile(locale="en", email="en@example.com")
         spanish = _make_profile(locale="es", email="es@example.com")
-        self.assertTrue(language_open(english, _subscription(english)))
-        self.assertFalse(language_open(spanish, _subscription(spanish)))
+        self.assertTrue(language_open(_subscription(english)))
+        self.assertFalse(language_open(_subscription(spanish)))
 
     @ENGLISH_ONLY
     def test_the_email_language_choice_wins_over_the_reading_language(self):
@@ -46,7 +46,47 @@ class LanguageOpenTests(TestCase):
         subscription = _subscription(reader)
         subscription.email_locale = "en"
         subscription.save()
-        self.assertTrue(language_open(reader, subscription))
+        self.assertTrue(language_open(subscription))
+
+    @override_settings(EMAIL_LANGUAGES={"pt-BR"})
+    def test_a_regional_code_opens_its_language(self):
+        reader = _make_profile(locale="pt")
+        self.assertTrue(language_open(_subscription(reader)))
+
+    @ENGLISH_ONLY
+    def test_wants_stream_and_its_mirror_agree(self):
+        """Every automated sender asks ``wants_stream``; its ORM mirror must
+        pick out the same readers (the recap's candidates, admin counts)."""
+        readers = {
+            "en": _make_profile(locale="en", email="1@example.com"),
+            "en-GB": _make_profile(locale="en-GB", email="2@example.com"),
+            "blank": _make_profile(locale="", email="3@example.com"),
+            "es": _make_profile(locale="es", email="4@example.com"),
+            "es, email in en": _make_profile(locale="es", email="5@example.com"),
+            "en, email in es": _make_profile(locale="en", email="6@example.com"),
+        }
+        for reader in readers.values():
+            _subscription(reader)
+        EmailSubscription.objects.filter(profile=readers["es, email in en"]).update(
+            email_locale="en"
+        )
+        EmailSubscription.objects.filter(profile=readers["en, email in es"]).update(
+            email_locale="es"
+        )
+        wanted = {
+            name
+            for name, reader in readers.items()
+            if EmailSubscription.objects.get(profile=reader).wants_stream(
+                "announcements"
+            )
+        }
+        self.assertEqual(wanted, {"en", "en-GB", "blank", "es, email in en"})
+        mirrored = set(
+            EmailSubscription.objects.filter(
+                EmailSubscription.wants_stream_q("announcements")
+            ).values_list("profile_id", flat=True)
+        )
+        self.assertEqual(mirrored, {readers[name].pk for name in wanted})
 
     @ENGLISH_ONLY
     def test_the_status_page_names_them(self):
@@ -124,3 +164,13 @@ class SendersTests(TestCase):
         message = recap.send_test(spanish)
         self.assertIsNotNone(message)
         self.assertTrue(message.is_test)
+
+
+class NoCostWhenOffTests(TestCase):
+    @override_settings(EMAIL_LANGUAGES=set())
+    def test_wants_stream_reads_no_profile_when_the_switch_is_off(self):
+        reader = _make_profile()
+        _subscription(reader)
+        subscription = EmailSubscription.objects.get(profile=reader)
+        with self.assertNumQueries(0):
+            subscription.wants_stream("announcements")

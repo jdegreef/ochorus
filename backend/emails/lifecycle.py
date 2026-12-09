@@ -46,7 +46,7 @@ from .models import (
 from .recipient import verified_email
 from .rendering import render_step
 from .retired import is_retired
-from .sending import deliver, language_open
+from .sending import deliver
 
 logger = logging.getLogger(__name__)
 
@@ -193,8 +193,6 @@ def send_due(profile) -> EmailMessage | None:
     subscription, _ = EmailSubscription.objects.get_or_create(profile=profile)
     if not subscription.wants(EmailKind.LIFECYCLE):
         return None
-    if not language_open(profile, subscription):
-        return None
     now = timezone.now()
     last_sent = last_lifecycle_sent_at(profile)
     if last_sent is not None and now - last_sent < MIN_GAP:
@@ -213,8 +211,6 @@ def send_welcome(profile) -> EmailMessage | None:
     if existing and existing.status == SendStatus.SENT:
         return existing
     if not subscription.wants(EmailKind.LIFECYCLE):
-        return None
-    if not language_open(profile, subscription):
         return None
     return send_step(profile, subscription, WELCOME_STEP)
 

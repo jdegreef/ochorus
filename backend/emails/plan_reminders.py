@@ -50,7 +50,7 @@ from .models import (
 from .recipient import verified_email
 from .rendering import email_language, render_plan_reminder
 from .retired import is_retired
-from .sending import deliver, language_open
+from .sending import deliver
 
 PLAN_REMINDER_STEP = "plan_reminder"
 PLAN_PAUSED_STEP = "plan_paused"
@@ -246,8 +246,6 @@ def send_due(profile, now: datetime | None = None) -> EmailMessage | None:
     """Send the plan email this reader is due now, if any."""
     subscription, _ = EmailSubscription.objects.get_or_create(profile=profile)
     if not subscription.wants(EmailKind.LIFECYCLE, PLAN_REMINDER_STEP):
-        return None
-    if not language_open(profile, subscription):
         return None
     due = due_plan_email(profile, subscription, now or timezone.now())
     if due is None:
