@@ -3,7 +3,7 @@
  "slug": "coram-deo",
  "language": "pt",
  "job_issue": 10788,
- "pull_request": null,
+ "pull_request": 11114,
  "note": [
   "Scripture authority is the Open Word Bible (OWB), Portuguese, Balanced edition (CC0), bundled as library/data/bible/owb-pt-b.json.gz and read offline (owb-pt). This is an Ochorus Original, so quotations were taken from OWB verbatim (as for after-his-heart.pt).",
   "A `mined` row is a quotation whose every piece (pieces joined by an ellipsis allowed) is a verbatim span of the cited OWB verse(s), checked mechanically against the bundle with punctuation and case folded. A `self_rendered` row did not pass that check; compare it with OWB."
