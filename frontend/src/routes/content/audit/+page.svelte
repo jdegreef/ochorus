@@ -448,7 +448,7 @@
 
 <svelte:head><title>Admin · Audit — Ochorus</title><meta name="robots" content="noindex" /></svelte:head>
 
-<div class="mx-auto max-w-4xl px-5 py-10">
+<div class="mx-auto max-w-admin px-5 py-10 lg:px-8">
 	<header class="mb-6 flex flex-wrap items-end justify-between gap-3">
 		<div>
 			<p class="eyebrow mb-2 text-accent">Admin</p>

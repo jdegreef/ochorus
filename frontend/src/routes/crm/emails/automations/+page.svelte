@@ -104,7 +104,7 @@
 
 <svelte:head><title>Admin · Automated emails — Ochorus</title><meta name="robots" content="noindex" /></svelte:head>
 
-<div class="mx-auto max-w-5xl px-5 py-10">
+<div class="mx-auto max-w-admin px-5 py-10 lg:px-8">
 	<header class="mb-6">
 		<p class="eyebrow mb-2 text-accent">Admin</p>
 		<h1 class="text-h1">Automated emails</h1>

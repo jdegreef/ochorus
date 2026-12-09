@@ -254,6 +254,15 @@
 		'PT Sans', 'Hanken Grotesk Fallback', ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
+/* The admin's wide page width: `max-w-admin`. Table- and list-heavy admin
+   pages (coverage matrix, catalogs, users, engagement, jobs…) stretch to it so
+   a wide monitor shows more columns instead of a narrow centred strip; forms,
+   editors and prose-like admin pages keep their narrower max-w-3xl/4xl.
+   Capped so rows stay scannable on a 2560px+ screen. */
+@theme {
+	--container-admin: 110rem;
+}
+
 /* The cover faces, named once — beside the @import that loads them, so adding
    or dropping a face is one file rather than a hunt. `coverStyles.ts` names
    these tokens and never a family, the same way a component names --accent and
