@@ -2618,6 +2618,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # vi
             ('<p>Lòng một người con thật vui',
              '<blockquote><em>“CHÚA Đức Chúa Trời vừa là mặt trời vừa là cái khiên;<br/> CHÚA ban ơn và vinh dự;<br/> Ngài chẳng tiếc điều tốt lành nào<br/> với những người sống trọn vẹn.”<br/></em>—THI-THIÊN 84:11.</blockquote>'),
+            # ja
+            ('<p>本当の子どもにとって',
+             '<blockquote><em>「主なる神は、太陽であり、盾である。<br/>主は恵みと誉れをお与えになり、<br/>非の打ちどころなく歩む者たちに、<br/>良いものを何一つ惜しむことはなさらない。」<br/></em>——詩篇84:11。</blockquote>'),
         ],
     },
     "under-the-shepherds-care": {
