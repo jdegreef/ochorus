@@ -203,5 +203,12 @@
   "note": [
    "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi): opens in vi with gospel-of-matthew.vi (queue job #10801), shipped in the same PR. AI-drafted."
   ]
+ },
+ "our-daily-walk-year": {
+  "title": "Một năm với Bước Đi Hằng Ngày",
+  "description": "Những bài đọc của F. B. Meyer cho mỗi ngày trong năm: một bài suy gẫm ngắn có tựa đề, cùng câu Kinh Thánh của bài, về việc bước đi với Đức Chúa Trời qua những ngày bình thường. Bạn có thể bắt đầu vào bất cứ ngày nào: ngày thứ nhất là bài đọc của ngày 1 tháng Một, và mỗi ngày sau đó đọc bài kế tiếp. Mỗi ngày hai ba phút.",
+  "note": [
+   "Single-book LAUNCH plan backed by the vi edition of our-daily-walk (queue job #10797; book title «Bước Đi Hằng Ngày»), shipped in the same PR so seed_plans does not publish a vi plan row with no prose. The title quotes the edition title so the plan card and the book agree; the description mirrors the English _BEGIN line with the day markers' own form (ngày 1 tháng Một). AI-drafted."
+  ]
  }
 }
