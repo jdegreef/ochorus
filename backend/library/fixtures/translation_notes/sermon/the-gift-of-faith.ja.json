@@ -1,0 +1,185 @@
+{
+    "kind": "sermon",
+    "slug": "the-gift-of-faith",
+    "language": "ja",
+    "job_issue": 11034,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Ephesians 1:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 10
+        },
+        {
+            "reference": "Ephesians 1:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 10
+        },
+        {
+            "reference": "Ephesians 1:17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 10
+        },
+        {
+            "reference": "Ephesians 1:18",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 10
+        },
+        {
+            "reference": "James 2:17",
+            "status": "self_rendered",
+            "block_index": 16
+        },
+        {
+            "reference": "John 3:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 19
+        },
+        {
+            "reference": "Mark 16:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 19
+        },
+        {
+            "reference": "Mark 16:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 19
+        },
+        {
+            "reference": "Romans 10:9",
+            "status": "self_rendered",
+            "block_index": 19
+        },
+        {
+            "reference": "Acts 16:31",
+            "status": "self_rendered",
+            "block_index": 19
+        },
+        {
+            "reference": "Hebrews 10:23",
+            "status": "self_rendered",
+            "block_index": 23
+        },
+        {
+            "reference": "1 Thessalonians 5:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 36
+        },
+        {
+            "reference": "Ephesians 2:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 40
+        },
+        {
+            "reference": "Galatians 5:22",
+            "status": "self_rendered",
+            "block_index": 42
+        },
+        {
+            "reference": "1 Corinthians 12:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 47
+        },
+        {
+            "reference": "1 Corinthians 12:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 47
+        },
+        {
+            "reference": "1 Corinthians 12:9",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 47
+        },
+        {
+            "reference": "Hebrews 11:1",
+            "status": "self_rendered",
+            "block_index": 56
+        },
+        {
+            "reference": "Matthew 8:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 61
+        },
+        {
+            "reference": "Mark 5:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 62
+        },
+        {
+            "reference": "Mark 5:34",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 62
+        },
+        {
+            "reference": "Matthew 15:26",
+            "status": "self_rendered",
+            "block_index": 63
+        },
+        {
+            "reference": "Matthew 15:27",
+            "status": "self_rendered",
+            "block_index": 63
+        },
+        {
+            "reference": "Mark 10:47",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 64
+        },
+        {
+            "reference": "Matthew 16:13",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 67
+        },
+        {
+            "reference": "Matthew 16:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 67
+        },
+        {
+            "reference": "Matthew 16:17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 67
+        },
+        {
+            "reference": "Matthew 16:18",
+            "status": "self_rendered",
+            "block_index": 68
+        },
+        {
+            "reference": "Matthew 5:5",
+            "status": "self_rendered",
+            "block_index": 72
+        },
+        {
+            "reference": "Galatians 2:19",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 79
+        },
+        {
+            "reference": "Galatians 2:20",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 79
+        }
+    ]
+}
