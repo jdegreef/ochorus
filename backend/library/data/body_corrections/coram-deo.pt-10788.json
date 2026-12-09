@@ -1,0 +1,17 @@
+{
+ "why": "Slips in the English Coram Deo found while translating it to Portuguese (job #10788): \"God is love\" is three words, not four; a sentence dropped before \"But it became one.\" leaves \"one\" with nothing to refer to (Luther's marriage was not at first a love match); and Luther's evening prayer capitalises \"Your holy angels\" but not the \"your\" before it.",
+ "replacements": [
+  [
+   "John puts it in four short words: “God is love”",
+   "John puts it in three short words: “God is love”"
+  ],
+  [
+   "<p>But it became one. The couple moved",
+   "<p>It was not, at first, a love match. But it became one. The couple moved"
+  ],
+  [
+   "“I put myself in your care, body and soul",
+   "“I put myself in Your care, body and soul"
+  ]
+ ]
+}
