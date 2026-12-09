@@ -241,13 +241,6 @@
    "block_index": 29
   },
   {
-   "reference": "1 John 4:8",
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
-   "chapter_order": 2,
-   "block_index": 30
-  },
-  {
    "reference": "Exodus 34:7",
    "status": "mined",
    "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
@@ -302,13 +295,6 @@
    "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
    "chapter_order": 2,
    "block_index": 49
-  },
-  {
-   "reference": "1 John 4:8",
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
-   "chapter_order": 2,
-   "block_index": 51
   },
   {
    "reference": "John 17:24",
@@ -428,13 +414,6 @@
    "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
    "chapter_order": 3,
    "block_index": 9
-  },
-  {
-   "reference": "Genesis 3:9",
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
-   "chapter_order": 3,
-   "block_index": 10
   },
   {
    "reference": "Genesis 3:10",
@@ -571,13 +550,6 @@
   },
   {
    "reference": "Mark 4:41",
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
-   "chapter_order": 3,
-   "block_index": 43
-  },
-  {
-   "reference": "John 2:11",
    "status": "mined",
    "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
    "chapter_order": 3,
@@ -2159,13 +2131,6 @@
    "block_index": 27
   },
   {
-   "reference": "Exodus 20:13",
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
-   "chapter_order": 12,
-   "block_index": 28
-  },
-  {
    "reference": "Matthew 5:21-22",
    "status": "mined",
    "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
@@ -3643,28 +3608,7 @@
    "block_index": 11
   },
   {
-   "reference": "Ephesians 6:5-9",
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
-   "chapter_order": 20,
-   "block_index": 18
-  },
-  {
-   "reference": "Colossians 3:22-4:1",
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
-   "chapter_order": 20,
-   "block_index": 18
-  },
-  {
    "reference": "Galatians 3:28",
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
-   "chapter_order": 20,
-   "block_index": 20
-  },
-  {
-   "reference": "1 Corinthians 7:21",
    "status": "mined",
    "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
    "chapter_order": 20,

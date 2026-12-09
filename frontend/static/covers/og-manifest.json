@@ -39696,6 +39696,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"pt/coram-deo": {
+			"ground": "fe4f3109f59c480e16d039442a8884f0cdfbe12094a1ea09f7faf94aafd5cffc",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[160, 102, 440, 131]
+				],
+				"title": [
+					[132, 314, 468, 390]
+				],
+				"subtitle": [
+					[94, 448, 506, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				319,
+				476
+			]
+		},
 		"pt/corrie-ten-boom-a-life-children": {
 			"ground": "271bc831651b08bd2a2a1a8632b932f3b6719c1462c591ce9e5818da30344972",
 			"style": "young",
