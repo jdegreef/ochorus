@@ -1,0 +1,74 @@
+{
+ "kind": "sermon",
+ "slug": "burdens-and-gifts",
+ "language": "ar",
+ "job_issue": 11065,
+ "references": [
+  {
+   "reference": "Isaiah 40:28-31",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 6
+  },
+  {
+   "reference": "Matthew 11:29-30",
+   "status": "self_rendered",
+   "block_index": 9
+  },
+  {
+   "reference": "Romans 8:9",
+   "status": "self_rendered",
+   "block_index": 15
+  },
+  {
+   "reference": "1 Corinthians 12:11",
+   "status": "self_rendered",
+   "block_index": 15
+  },
+  {
+   "reference": "Ephesians 4:12",
+   "status": "self_rendered",
+   "block_index": 19
+  },
+  {
+   "reference": "1 Samuel 4:9",
+   "status": "self_rendered",
+   "block_index": 30
+  },
+  {
+   "reference": "1 Samuel 4:21",
+   "status": "self_rendered",
+   "block_index": 30
+  },
+  {
+   "reference": "Judges 21:25",
+   "status": "self_rendered",
+   "block_index": 40
+  },
+  {
+   "reference": "Numbers 4:15",
+   "status": "self_rendered",
+   "block_index": 48
+  },
+  {
+   "reference": "John 17:15",
+   "status": "self_rendered",
+   "block_index": 54
+  },
+  {
+   "reference": "John 17:20-21",
+   "status": "self_rendered",
+   "block_index": 55
+  },
+  {
+   "reference": "Hebrews 12:1",
+   "status": "self_rendered",
+   "block_index": 60
+  },
+  {
+   "reference": "1 John 1:9",
+   "status": "self_rendered",
+   "block_index": 62
+  }
+ ]
+}
