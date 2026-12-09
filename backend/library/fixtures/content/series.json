@@ -1273,6 +1273,19 @@
   "series": [
    "real-questions"
   ],
+  "language": "sw",
+  "title": "Maswali Halisi",
+  "description": "Majibu mafupi na ya kweli, kwa wasomaji wenye umri wa miaka 13 hadi 17, kwa maswali ambayo vijana huuliza hasa kuhusu Mungu, Biblia, Yesu na maisha — wazi pale Wakristo wanapokubaliana, ya haki pale wanapotofautiana, na yanayoelekeza kwenye vitabu vya zamani maarufu.",
+  "created_at": "2026-12-09T00:00:00Z",
+  "updated_at": "2026-12-09T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "real-questions"
+  ],
   "language": "vi",
   "title": "Những Câu Hỏi Thật",
   "description": "Những câu trả lời ngắn và thẳng thắn, dành cho bạn đọc từ 13 đến 17 tuổi, cho những câu hỏi mà tuổi teen thật sự đặt ra về Đức Chúa Trời, Kinh Thánh, Chúa Giê-xu và cuộc sống: rõ ràng ở chỗ Cơ Đốc nhân đồng thuận, công bằng ở chỗ họ khác nhau, và dẫn đường đến các tác phẩm kinh điển.",

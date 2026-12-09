@@ -50862,6 +50862,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"sw/real-questions-1": {
+			"ground": "191ccc1b461e83cae6a880a7ae7e2a0c764d7b39935798782fd1632855a987fc",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "notebook/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"sw/religious-experience-and-journal": {
 			"ground": "4512b4c125b07c509dc2b80b9d409d1c8f9457cc63b786f5f1d3977602381b4d",
 			"style": "enlightenment",
