@@ -1,0 +1,101 @@
+{
+    "kind": "sermon",
+    "slug": "no-one-can-harm-the-man-who-does-not-injure-himself",
+    "language": "ja",
+    "job_issue": 11040,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Job 11:6",
+            "status": "self_rendered",
+            "block_index": 4
+        },
+        {
+            "reference": "Job 1:21",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 5
+        },
+        {
+            "reference": "1 Timothy 6:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 5
+        },
+        {
+            "reference": "Luke 6:26",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 5
+        },
+        {
+            "reference": "Luke 6:22-23",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 5
+        },
+        {
+            "reference": "2 Corinthians 4:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 5
+        },
+        {
+            "reference": "Colossians 1:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 6
+        },
+        {
+            "reference": "Romans 5:3",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 6
+        },
+        {
+            "reference": "Proverbs 27:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 10
+        },
+        {
+            "reference": "Psalm 81:16",
+            "status": "self_rendered",
+            "block_index": 10
+        },
+        {
+            "reference": "Psalm 105:37",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 17
+        },
+        {
+            "reference": "Jonah 3:4",
+            "status": "self_rendered",
+            "block_index": 18
+        },
+        {
+            "reference": "Jonah 3:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 18
+        },
+        {
+            "reference": "Jonah 1:2",
+            "status": "self_rendered",
+            "block_index": 18
+        },
+        {
+            "reference": "Daniel 1:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 19
+        },
+        {
+            "reference": "Daniel 3:16-18",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 22
+        }
+    ]
+}
