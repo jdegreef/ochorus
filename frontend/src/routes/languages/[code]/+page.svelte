@@ -494,7 +494,7 @@
 
 <svelte:head><title>Admin · {detail?.language.name ?? data.code} — Ochorus</title><meta name="robots" content="noindex" /></svelte:head>
 
-<div class="mx-auto max-w-6xl px-5 py-10">
+<div class="mx-auto max-w-admin px-5 py-10 lg:px-8">
 	<a href="/admin" class="text-small text-accent hover:underline">← Back to dashboard</a>
 
 	<AdminGate resource={language} errorTitle="Couldn't load this language" loadingText="Loading…" panelClass="mt-6">

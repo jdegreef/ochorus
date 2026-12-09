@@ -207,7 +207,7 @@
 
 <svelte:head><title>{auth.adminLabel} — Ochorus</title><meta name="robots" content="noindex" /></svelte:head>
 
-<div class="mx-auto max-w-6xl px-5 py-10">
+<div class="mx-auto max-w-admin px-5 py-10 lg:px-8">
 	<header class="mb-10 flex flex-wrap items-end justify-between gap-4">
 		<div>
 			<p class="eyebrow mb-2 text-accent">{auth.adminLabel}</p>
