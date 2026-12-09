@@ -28,15 +28,20 @@ from __future__ import annotations
 
 from datetime import datetime, timedelta
 
-from django.db.models import CharField, Exists, OuterRef, Q, QuerySet, Value
-from django.db.models.functions import Cast, Concat
+from django.db.models import Exists, OuterRef, Q, QuerySet
 from django.utils import timezone
 
 from accounts.models import UserProfile
 from reading.models import PlanProgress, ReadingProgress, WorkKind
 
 from .lifecycle import WELCOME_STEP, send_step
-from .models import EmailKind, EmailMessage, SendStatus, idempotency_key
+from .models import (
+    EmailKind,
+    EmailMessage,
+    SendStatus,
+    idempotency_key,
+    idempotency_key_of_outer_profile,
+)
 from .sweeps import eligible_subscription
 
 #: The idempotency discriminator: one getting-started email per reader, ever.
@@ -54,9 +59,7 @@ WINDOW = timedelta(days=2)
 def _sent(step: str) -> Exists:
     """Whether the reader (the outer row) has a SENT ``step`` email, matched on
     the idempotency key exactly as :func:`idempotency_key` writes it."""
-    key = Concat(
-        Value(f"{EmailKind.LIFECYCLE}:{step}:"), Cast(OuterRef("pk"), CharField())
-    )
+    key = idempotency_key_of_outer_profile(EmailKind.LIFECYCLE, step)
     return Exists(
         EmailMessage.objects.filter(idempotency_key=key, status=SendStatus.SENT)
     )

@@ -169,5 +169,36 @@
   "cta_path": "books",
   "signoff": "نعمة وسلام،",
   "signature": "فريق Ochorus"
+ },
+ "weekly_recap": {
+  "subject": "أسبوعك على Ochorus",
+  "preheader": "أسبوعك في القراءة، وشيء تقرؤه بعد ذلك.",
+  "heading": "أسبوعك على Ochorus",
+  "greeting": "مرحبًا {name}،",
+  "paragraphs": [
+   "إليك أسبوعك في القراءة."
+  ],
+  "cta_label": "استكشف المكتبة",
+  "cta_path": "books",
+  "signoff": "نعمة وسلام،",
+  "signature": "فريق Ochorus",
+  "quiet_subject": "شيء تقرؤه هذا الأسبوع",
+  "quiet_preheader": "بعض الكتب لوقتٍ هادئ تجده.",
+  "quiet_heading": "للأسبوع القادم",
+  "quiet_text": "كان هذا الأسبوع هادئًا، ولا بأس بذلك. إليك شيئًا تقرؤه حين تجد وقتًا.",
+  "weekdays": "ن|ث|ر|خ|ج|س|ح",
+  "goal_line": "أيام القراءة: {count} من {goal}",
+  "goal_met": "لقد بلغت هدفك الأسبوعي.",
+  "streak_line": "أيام متتالية: {streak}",
+  "read_heading": "ما قرأته",
+  "finished_line": "أنهيت *{title}*.",
+  "milestone_line": "علامة فارقة — الكتب التي أنهيتها: {count}",
+  "next_heading": "خطوتك التالية",
+  "continue_label": "تابع من الفصل {chapter}",
+  "series_label": "اقرأ المجلد التالي",
+  "plan_label": "تابع الخطة",
+  "suggest_label": "ابدأ القراءة",
+  "new_heading": "جديد باللغة {language}",
+  "suggest_heading": "كتب لتجربتها"
  }
 }

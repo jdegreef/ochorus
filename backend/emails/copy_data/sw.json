@@ -169,5 +169,36 @@
   "cta_path": "books",
   "signoff": "Neema na amani,",
   "signature": "Timu ya Ochorus"
+ },
+ "weekly_recap": {
+  "subject": "Wiki yako kwenye Ochorus",
+  "preheader": "Wiki yako ya kusoma, na kitu cha kusoma baadaye.",
+  "heading": "Wiki yako kwenye Ochorus",
+  "greeting": "Habari {name},",
+  "paragraphs": [
+   "Hii ndiyo wiki yako ya kusoma."
+  ],
+  "cta_label": "Gundua maktaba",
+  "cta_path": "books",
+  "signoff": "Neema na amani,",
+  "signature": "Timu ya Ochorus",
+  "quiet_subject": "Kitu cha kusoma wiki hii",
+  "quiet_preheader": "Vitabu vichache kwa wakati utakapopata nafasi tulivu.",
+  "quiet_heading": "Kwa wiki inayokuja",
+  "quiet_text": "Wiki hii ilikuwa tulivu, na hiyo ni sawa. Hiki hapa kitu cha kusoma utakapopata nafasi.",
+  "weekdays": "M|T|W|T|F|S|S",
+  "goal_line": "Siku za kusoma: {count} kati ya {goal}",
+  "goal_met": "Umefikia lengo lako la wiki.",
+  "streak_line": "Siku mfululizo: {streak}",
+  "read_heading": "Ulichosoma",
+  "finished_line": "Umemaliza *{title}*.",
+  "milestone_line": "Hatua muhimu — vitabu ulivyomaliza: {count}",
+  "next_heading": "Hatua yako inayofuata",
+  "continue_label": "Endelea kwenye sura ya {chapter}",
+  "series_label": "Soma juzuu inayofuata",
+  "plan_label": "Endelea na mpango",
+  "suggest_label": "Anza kusoma",
+  "new_heading": "Mapya kwa {language}",
+  "suggest_heading": "Vitabu vya kujaribu"
  }
 }

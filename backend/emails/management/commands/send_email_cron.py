@@ -1,6 +1,6 @@
 """Run the whole email cron in one process: plan reminders, then announcements
-(scheduled broadcasts), then the lifecycle emails and getting started — and,
-once a day, the nightly content audit (``audit_scan``). :data:`STEPS` is the order.
+(scheduled broadcasts), the weekly recap, then the lifecycle emails and getting
+started — and, once a day, the nightly content audit (``audit_scan``). :data:`STEPS` is the order.
 
 A single command exists so the cron's ``dockerCommand`` needs **no shell** —
 Render runs a cron command argv-style (it does not wrap it in a shell), and it
@@ -71,6 +71,10 @@ STEPS = [
     "send_plan_reminders",
     # Announcements: broadcasts an admin scheduled. They take no lifecycle slot.
     "send_due_broadcasts",
+    # The weekly recap, Sunday evening in each reader's time zone. On its own
+    # clock like the reminders (lifecycle.UNGATED_STEPS), and a no-op on every
+    # pass where it is nobody's Sunday evening.
+    "send_weekly_recaps",
     # The lifecycle emails. These share the 20h min-gap, so whichever runs first
     # claims a reader's slot for the day: the welcome fallback, then day 7's
     # getting started (a week after sign-up, so the two never compete), then

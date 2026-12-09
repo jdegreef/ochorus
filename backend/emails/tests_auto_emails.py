@@ -381,7 +381,7 @@ class SermonWorksTests(TestCase):
         now = timezone.now()
         _book("all-of-grace", "en", author=author, created=now)
         Sermon.objects.create(author=author, slug="a-sermon", language="en", title="A sermon")
-        works = auto_emails._new_works("en", now - timedelta(days=1), now + timedelta(days=1), 6)
+        works = auto_emails.new_works("en", now - timedelta(days=1), now + timedelta(days=1), 6)
         self.assertEqual([w["type"] for w in works], ["book", "sermon"])
 
 
