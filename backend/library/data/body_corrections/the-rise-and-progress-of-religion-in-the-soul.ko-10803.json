@@ -1,5 +1,5 @@
 {
- "why": "OCR and typographic slips in the CCEL text of The Rise and Progress of Religion in the Soul, found while translating it into Korean (#10803): a word that reverses the sense (incorruptions), or/of, maybe/may be, wilt/will, Then/Thou, a doubled comma, a missing semicolon, and straight or missing quote marks. Each checked against the sense of the passage.",
+ "why": "OCR and typographic slips in the CCEL text of The Rise and Progress of Religion in the Soul, found while translating it into Korean (#10803): a word that reverses the sense (incorruptions), or/of, maybe/may be (twice), flowers/powers, a dropped \"and\", wilt/will, Then/Thou, a doubled comma, a missing semicolon, and straight or missing quote marks. Each checked against the sense of the passage.",
  "replacements": [
   [
    "remaining incorruptions of my heart",
@@ -40,6 +40,18 @@
   [
    "hungers after righteousness, (Matt. 5:6)",
    "hungers after righteousness,’ (Matt. 5:6)"
+  ],
+  [
+   "your pride maybe unwilling to own it",
+   "your pride may be unwilling to own it"
+  ],
+  [
+   "the dead to the flowers of action",
+   "the dead to the powers of action"
+  ],
+  [
+   "every faithful minister to every real Christian",
+   "every faithful minister and to every real Christian"
   ]
  ]
 }

@@ -33702,6 +33702,37 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/the-rise-and-progress-of-religion-in-the-soul": {
+			"ground": "441ee6463f1648d606fe4e2b723d90872b50dd86027a8990b634b00bee2e067e",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "korean",
+			"fonts": "3068ffa5fbeba64b1fce6a39e9fb73d17f8fdfdd2556a95da5e48f557d4aa230",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[129, 102, 471, 131]
+				],
+				"title": [
+					[140, 313, 460, 376],
+					[172, 381, 428, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				311,
+				484
+			]
+		},
 		"ko/the-secret-of-guidance": {
 			"ground": "68401c9a8d75e4cc0c414e90565640a66fb9d1eaa63d935033b41b56c484bc26",
 			"style": "devotional",
