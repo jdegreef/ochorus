@@ -1,0 +1,13 @@
+{
+ "why": "English clean-up of the Cheque Book from the list the Japanese translators left on PR #10329. The Feb 12 headline verse quotes Gen. 13:14 from the KJV, which reads \"unto Abram\" (the name changes only in Gen. 17), and the meditation under it says Abram too; \"Abraham\" is a transcription slip. The Spanish edition rendered the slip (\"dijo a Abraham\") where the other thirteen editions already give Abram. The rest of the list (\"like Dan\", the unbalanced quotations, the apparent dropped words) is left as printed: each repair would be a guess, and no scan of the 1888 edition was reachable to check it against.",
+ "replacements": [
+  [
+   "And the Lord said unto Abraham, after that Lot",
+   "And the Lord said unto Abram, after that Lot"
+  ],
+  [
+   "Y el Señor dijo a Abraham, después que Lot",
+   "Y el Señor dijo a Abram, después que Lot"
+  ]
+ ]
+}
