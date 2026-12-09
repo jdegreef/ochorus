@@ -169,5 +169,36 @@
   "cta_path": "books",
   "signoff": "ጸጋና ሰላም ይብዛላችሁ፣",
   "signature": "የOchorus ቡድን"
+ },
+ "weekly_recap": {
+  "subject": "በOchorus ላይ ያሳለፉት ሳምንት",
+  "preheader": "የንባብ ሳምንትዎ፣ እና በቀጣይ የሚያነቡት።",
+  "heading": "በOchorus ላይ ያሳለፉት ሳምንት",
+  "greeting": "ሰላም {name}፣",
+  "paragraphs": [
+   "የዚህ ሳምንት ንባብዎ ይኸውና።"
+  ],
+  "cta_label": "ቤተ መጻሕፍቱን ያስሱ",
+  "cta_path": "books",
+  "signoff": "ጸጋና ሰላም ይብዛላችሁ፣",
+  "signature": "የOchorus ቡድን",
+  "quiet_subject": "በዚህ ሳምንት የሚያነቡት",
+  "quiet_preheader": "ጸጥ ያለ ጊዜ ሲያገኙ የሚያነቧቸው ጥቂት መጻሕፍት።",
+  "quiet_heading": "ለሚመጣው ሳምንት",
+  "quiet_text": "ይህ ሳምንት ጸጥ ያለ ነበር፤ ይህ ምንም አይደለም። ጊዜ ሲያገኙ የሚያነቡት ይኸውና።",
+  "weekdays": "ሰ|ማ|ረ|ሐ|ዓ|ቅ|እ",
+  "goal_line": "ያነበቡባቸው ቀናት፦ ከ{goal} ውስጥ {count}",
+  "goal_met": "የሳምንቱን ግብዎን አሳክተዋል።",
+  "streak_line": "ተከታታይ ቀናት፦ {streak}",
+  "read_heading": "ያነበቡት",
+  "finished_line": "*{title}*ን አንብበው ጨርሰዋል።",
+  "milestone_line": "ትልቅ እርምጃ — የጨረሷቸው መጻሕፍት፦ {count}",
+  "next_heading": "ቀጣዩ እርምጃዎ",
+  "continue_label": "ከምዕራፍ {chapter} ይቀጥሉ",
+  "series_label": "ቀጣዩን ቅጽ ያንብቡ",
+  "plan_label": "እቅዱን ይቀጥሉ",
+  "suggest_label": "ማንበብ ይጀምሩ",
+  "new_heading": "በ{language} አዲስ",
+  "suggest_heading": "ሊሞክሯቸው የሚገቡ መጻሕፍት"
  }
 }

@@ -66,6 +66,9 @@ class BlockType(models.TextChoices):
     AUTHOR = "author", "Author"
     TOPIC = "topic", "Topic"
     ARTICLE = "article", "Article"
+    #: The weekly recap's week of reading lamps (emails/weekly_recap.py). Built
+    #: by code per reader; the designer doesn't offer it.
+    LAMPS = "lamps", "Week of lamps"
 
 
 #: The fields each block type keeps (all strings); anything else is dropped.
@@ -87,6 +90,9 @@ FIELDS: dict[str, tuple[str, ...]] = {
     BlockType.AUTHOR: ("slug", "label"),
     BlockType.TOPIC: ("slug", "label"),
     BlockType.ARTICLE: ("slug", "label"),
+    # ``days``: seven "1"/"0" (read or not), the week's first day first;
+    # ``labels``: seven day initials joined by "|".
+    BlockType.LAMPS: ("days", "labels", "caption"),
 }
 
 #: Per-language rows sharing a slug: a block renders the email language's own
@@ -108,6 +114,8 @@ HERO_COLORS = {
 }
 #: A spacer's heights, in pixels.
 SPACER_SIZES = {"small": 12, "medium": 28, "large": 48}
+#: A lamp block's two pictures (frontend/static/brand), by whether the day was read.
+LAMP_IMAGES = {True: "brand/email-lamp-lit.png", False: "brand/email-lamp-rest.png"}
 #: Most books a book row shows.
 BOOK_ROW_MAX = 3
 
@@ -638,6 +646,14 @@ def resolve(
                 )
         elif kind == BlockType.SPACER:
             out.append({"type": kind, "height": SPACER_SIZES.get(b.get("size", ""), SPACER_SIZES["medium"])})
+        elif kind == BlockType.LAMPS:
+            days, labels = b.get("days", ""), b.get("labels", "").split("|")
+            if len(days) == 7 and len(labels) == 7:
+                lamps = [
+                    {"src": links.site_url(LAMP_IMAGES[day == "1"]), "label": label}
+                    for day, label in zip(days, labels, strict=True)
+                ]
+                out.append({"type": kind, "lamps": lamps, "caption": line(b.get("caption", "")) or ""})
         elif kind == BlockType.SCRIPTURE:
             if b.get("text"):
                 out.append(b)

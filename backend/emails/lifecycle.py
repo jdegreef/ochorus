@@ -137,8 +137,9 @@ def _sent_steps(profile) -> set[str]:
 #: LIFECYCLE steps the reader asked for at a time of their choosing (a plan's
 #: daily reminder). They neither wait for nor take the shared 20h slot: a
 #: reminder is due when the reader said, and a daily one would otherwise starve
-#: every other lifecycle email.
-UNGATED_STEPS = frozenset({"plan_reminder", "plan_paused"})
+#: every other lifecycle email. The weekly recap is likewise on its own
+#: clock (Sunday evening), so a welcome sent that morning doesn't cancel it.
+UNGATED_STEPS = frozenset({"plan_reminder", "plan_paused", "weekly_recap"})
 
 
 def last_lifecycle_sent_at(profile):
