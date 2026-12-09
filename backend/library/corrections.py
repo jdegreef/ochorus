@@ -7581,7 +7581,7 @@ BODY_CORRECTIONS: dict[str, dict] = {
             ('Then turning back to Alan and added', 'Then, turning back to Alan, I added'),
             ('Mr. Price, my headmaster was supportive', 'Mr. Price, my headmaster, was supportive'),
             ('were said, however, we were not going alone', 'were said; however, we were not going alone'),
-            ('author of, “The Cross', 'author of “The Cross'),
+            ('author of, “The Cross', 'whose story is told in “The Cross'),  # final text: see body_corrections/stepping-stones-2.en-qa-2026-12-09.json
             ('“I’m Don Anderson” he replied', '“I’m Don Anderson,” he replied'),
             ('certificate to you.” It&#x27;s obvious', 'certificate to you. It&#x27;s obvious'),
             ('isn’t all about.” I started', 'isn’t all about,” I started'),
