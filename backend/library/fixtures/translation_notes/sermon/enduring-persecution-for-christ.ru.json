@@ -1,0 +1,108 @@
+{
+ "kind": "sermon",
+ "slug": "enduring-persecution-for-christ",
+ "language": "ru",
+ "job_issue": 11197,
+ "references": [
+  {
+   "reference": "Hebrews 13:13",
+   "status": "self_rendered",
+   "block_index": 11
+  },
+  {
+   "reference": "Acts 5:41",
+   "status": "self_rendered",
+   "block_index": 13
+  },
+  {
+   "reference": "1 Peter 4:15-16",
+   "status": "self_rendered",
+   "block_index": 16
+  },
+  {
+   "reference": "1 Peter 1:7",
+   "status": "self_rendered",
+   "block_index": 17
+  },
+  {
+   "reference": "John 21:18",
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 5:10",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 129:1",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 129:3",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 44:22",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 129:4",
+   "status": "mined",
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 125:3",
+   "status": "mined",
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 7:15",
+   "status": "self_rendered",
+   "block_index": 27
+  },
+  {
+   "reference": "2 Corinthians 4:8-10",
+   "status": "self_rendered",
+   "block_index": 27
+  },
+  {
+   "reference": "Hebrews 12:1",
+   "status": "mined",
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Hebrews 11:35-38",
+   "status": "self_rendered",
+   "block_index": 28
+  },
+  {
+   "reference": "Luke 21:15",
+   "status": "mined",
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 116:15",
+   "status": "self_rendered",
+   "block_index": 40
+  },
+  {
+   "reference": "Zechariah 2:8",
+   "status": "mined",
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  }
+ ]
+}

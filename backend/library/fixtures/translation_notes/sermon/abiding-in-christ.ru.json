@@ -1,0 +1,98 @@
+{
+ "kind": "sermon",
+ "slug": "abiding-in-christ",
+ "language": "ru",
+ "job_issue": 11194,
+ "references": [
+  {
+   "reference": "Genesis 15:1",
+   "status": "self_rendered",
+   "block_index": 5
+  },
+  {
+   "reference": "John 20:22",
+   "status": "mined",
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 15:1-4",
+   "status": "mined",
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 15:5-7",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 15:8-11",
+   "status": "mined",
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 80:8-11",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 80:12-13",
+   "status": "mined",
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 80:14-16",
+   "status": "mined",
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 80:17-19",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 15:1",
+   "status": "mined",
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Galatians 5:22-23",
+   "status": "self_rendered",
+   "block_index": 38
+  },
+  {
+   "reference": "John 15:5",
+   "status": "self_rendered",
+   "block_index": 42
+  },
+  {
+   "reference": "John 15:7",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 5:16",
+   "status": "self_rendered",
+   "block_index": 60
+  },
+  {
+   "reference": "John 15:9",
+   "status": "self_rendered",
+   "block_index": 60
+  },
+  {
+   "reference": "John 15:11",
+   "status": "self_rendered",
+   "block_index": 60
+  }
+ ]
+}
