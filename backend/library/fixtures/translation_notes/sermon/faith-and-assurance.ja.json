@@ -1,0 +1,107 @@
+{
+    "kind": "sermon",
+    "slug": "faith-and-assurance",
+    "language": "ja",
+    "job_issue": 11042,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "John 6:37",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 11
+        },
+        {
+            "reference": "Romans 10:11",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 13
+        },
+        {
+            "reference": "Mark 5:25",
+            "status": "self_rendered",
+            "block_index": 17
+        },
+        {
+            "reference": "Acts 7:56",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 17
+        },
+        {
+            "reference": "Luke 23:42",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 19
+        },
+        {
+            "reference": "Job 19:25",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 20
+        },
+        {
+            "reference": "Job 13:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 20
+        },
+        {
+            "reference": "Matthew 14:30",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 21
+        },
+        {
+            "reference": "Acts 4:11-12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 22
+        },
+        {
+            "reference": "Mark 9:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 23
+        },
+        {
+            "reference": "Romans 8:33-34",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 24
+        },
+        {
+            "reference": "Acts 9:11",
+            "status": "self_rendered",
+            "block_index": 25
+        },
+        {
+            "reference": "2 Timothy 1:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 26
+        },
+        {
+            "reference": "2 Timothy 4:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 26
+        },
+        {
+            "reference": "Deuteronomy 11:21",
+            "status": "self_rendered",
+            "block_index": 31
+        },
+        {
+            "reference": "Acts 16:31",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+            "block_index": 33
+        },
+        {
+            "reference": "Isaiah 42:3",
+            "status": "self_rendered",
+            "block_index": 11
+        }
+    ]
+}
