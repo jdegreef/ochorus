@@ -1,0 +1,533 @@
+{
+ "why": "English clean-up of the defects the Japanese translators reported in PR #10309 (\"Found, not fixed here\"), settling only the certain ones: an inverted sense (\"never been baptized\", \"anything extraordinary\", \"am I sure\"), a dropped word (\"mother-in-law\", \"he used to\", \"Many a Christian has\"), words or marks that break the sentence, three citations stranded at the head of the next paragraph (Matthew 16:16, Philippians 4:13, 1 Peter 5:5) and Exodus 19:16 for the words of 19:17. Pairs after the English ones repair the editions that carried a defect, each in its own wording; editions that had already rendered the sense are untouched.",
+ "replacements": [
+  [
+   "Won’t you come in humble confession? Alas! the carnal life",
+   "Won’t you come in humble confession that, alas! the carnal life"
+  ],
+  [
+   "Do not think that that was anything extraordinary.",
+   "Do not think that that was nothing extraordinary."
+  ],
+  [
+   "as those who have never been baptized into His death",
+   "as those who have been baptized into His death"
+  ],
+  [
+   "“I can do nothing for myself.”",
+   "“I can do nothing of myself.”"
+  ],
+  [
+   "we also must say deny self",
+   "we also must deny self"
+  ],
+  [
+   "anything can come between my God and I?”",
+   "anything can come between my God and me”?"
+  ],
+  [
+   "were afraid (Exodus 19:16).",
+   "were afraid (Exodus 19:17)."
+  ],
+  [
+   "“Lord, up to this time I have never had it?”",
+   "“Lord, up to this time I have never had it”?"
+  ],
+  [
+   "had military glory as of the ideal",
+   "had military glory as its ideal"
+  ],
+  [
+   "even though you have not been commanded”.",
+   "even though you have not been commanded.”"
+  ],
+  [
+   "and its strength and its glory”.",
+   "and its strength and its glory.”"
+  ],
+  [
+   "It is pride seeking to be something?",
+   "It is pride seeking to be something."
+  ],
+  [
+   "give you and I a vision",
+   "give you and me a vision"
+  ],
+  [
+   "must be your servant” Matthew 20:26.",
+   "must be your servant.” Matthew 20:26."
+  ],
+  [
+   "Many Christians have used Christ for his own advancement",
+   "Many a Christian has used Christ for his own advancement"
+  ],
+  [
+   "Jesus, am I sure God will bless all that I have?”",
+   "Jesus, I am sure God will bless all that I have”?"
+  ],
+  [
+   "with whom God is to entrust one&#x27;s business.",
+   "with whom God is, to entrust one&#x27;s business to."
+  ],
+  [
+   "“Consider yourselves dead to sin”.",
+   "“Consider yourselves dead to sin.”"
+  ],
+  [
+   "advice of her mother, just cast",
+   "advice of her mother-in-law, just cast"
+  ],
+  [
+   "and he hung him upon the cross",
+   "and He hung him upon the cross"
+  ],
+  [
+   "to lead the soul into His rest?",
+   "to lead the soul into His rest!"
+  ],
+  [
+   "for the brothers.”? 1 John 3:16.",
+   "for the brothers”? 1 John 3:16."
+  ],
+  [
+   "that you the Almighty One does work in me",
+   "that you the Almighty One do work in me"
+  ],
+  [
+   "He believed in his whole house.",
+   "He believed with his whole house."
+  ],
+  [
+   "“Your son will live,” John 4:50. So, Christ comes",
+   "“Your son will live” (John 4:50), so Christ comes"
+  ],
+  [
+   "protection” Isaiah 27:5 and again,",
+   "protection” (Isaiah 27:5); and again,"
+  ],
+  [
+   "six shillings a week, used to go home",
+   "six shillings a week, he used to go home"
+  ],
+  [
+   "It is “the God of peace,” according to another passage, “equip you",
+   "It is “the God of peace” who, according to another passage, will “equip you"
+  ],
+  [
+   "is certainly the heritage of every child of God, as that the sun shines",
+   "is as certainly the heritage of every child of God as that the sun shines"
+  ],
+  [
+   "given to God to fill”.",
+   "given to God to fill.”"
+  ],
+  [
+   "to God the Father”. 1 Corinthians 15:24.",
+   "to God the Father.” 1 Corinthians 15:24."
+  ],
+  [
+   "Would we Christians realize in connection with what a grand cause",
+   "Would that we Christians realized in connection with what a grand cause"
+  ],
+  [
+   "what a manifestation of God we are preparing for?</p>",
+   "what a manifestation of God we are preparing for!</p>"
+  ],
+  [
+   " of the living God.”</p><p>Matthew 16:16. However, the",
+   " of the living God.” Matthew 16:16.</p><p>However, the"
+  ],
+  [
+   "toward one another.”</p><p>1 Peter 5:5. He understoo",
+   "toward one another.” 1 Peter 5:5.</p><p>He understoo"
+  ],
+  [
+   "strengthens me.” “In all",
+   "strengthens me.” Philippians 4:13. “In all"
+  ],
+  [
+   "o loved us.”</p><p>Philippians 4:13. May God help",
+   "o loved us.”</p><p>May God help"
+  ],
+  [
+   "ያ የተለየ ነገር የነበረ አይምሰላችሁ።",
+   "ያ ተራ ነገር የነበረ አይምሰላችሁ።"
+  ],
+  [
+   "(ዘጸአት 19:16)",
+   "(ዘጸአት 19:17)"
+  ],
+  [
+   "የሕያው እግዚአብሔር ልጅ ነህ»።</p><p>(ማቴዎስ 16:16)። ነገር ግን ስለ መስ",
+   "የሕያው እግዚአብሔር ልጅ ነህ»። (ማቴዎስ 16:16)።</p><p>ነገር ግን ስለ መስ"
+  ],
+  [
+   "እንደ ልብስ አጥብቃችሁ ታጠቁ።»</p><p>(1ኛ ጴጥሮስ 5:5)። አስተዋለ፤ ለሁሉም ",
+   "እንደ ልብስ አጥብቃችሁ ታጠቁ።» (1ኛ ጴጥሮስ 5:5)።</p><p>አስተዋለ፤ ለሁሉም "
+  ],
+  [
+   "ብርቱ ነኝ።» ሊል",
+   "ብርቱ ነኝ።» (ፊልጵስዩስ 4:13) ሊል"
+  ],
+  [
+   "ጥፍ እናሸንፋለን።»</p><p>(ፊልጵስዩስ 4:13)። እግዚአብሔር እያንዳ",
+   "ጥፍ እናሸንፋለን።»</p><p>እግዚአብሔር እያንዳ"
+  ],
+  [
+   "لا تظن أن ذلك كان أمرًا خارقًا.",
+   "لا تظن أن ذلك لم يكن أمرًا خارقًا."
+  ],
+  [
+   "كأناس لم يعتمدوا قط لموته",
+   "كأناس اعتمدوا لموته"
+  ],
+  [
+   "(خروج 19:16)",
+   "(خروج 19:17)"
+  ],
+  [
+   "أفأكون واثقًا أن الله سيبارك كل ما لي؟»",
+   "فإني واثق أن الله سيبارك كل ما لي»؟"
+  ],
+  [
+   "طاعةً لنصيحة أمها",
+   "طاعةً لنصيحة حماتها"
+  ],
+  [
+   "ْنُ ٱللهِ ٱلْحَيِّ!»</p><p>(متى 16:16). غير أنه كان ",
+   "ْنُ ٱللهِ ٱلْحَيِّ!» (متى 16:16).</p><p>غير أنه كان "
+  ],
+  [
+   "ُوا بِٱلتَّوَاضُعِ».</p><p>بطرس الأولى 5:5. لقد فهم، وتج",
+   "ُوا بِٱلتَّوَاضُعِ». بطرس الأولى 5:5.</p><p>لقد فهم، وتج"
+  ],
+  [
+   "». «فِي هَذِهِ",
+   "» (فيلبي 4:13). «فِي هَذِهِ"
+  ],
+  [
+   "أَحَبَّنَا».</p><p>فيلبي 4:13. ليُعِن الله ",
+   "أَحَبَّنَا».</p><p>ليُعِن الله "
+  ],
+  [
+   "No pienses que eso fuera algo extraordinario.",
+   "No pienses que eso no tuviera nada de extraordinario."
+  ],
+  [
+   "como quienes nunca han sido bautizados en su muerte",
+   "como quienes han sido bautizados en su muerte"
+  ],
+  [
+   "(Éxodo 19:16)",
+   "(Éxodo 19:17)"
+  ],
+  [
+   "Jesús, ¿tengo la seguridad de que Dios bendecirá todo lo que tengo?».",
+   "Jesús, tengo la seguridad de que Dios bendecirá todo lo que tengo»?"
+  ],
+  [
+   " del Dios viviente».</p><p>Mateo 16:16. Sin embargo,",
+   " del Dios viviente». Mateo 16:16.</p><p>Sin embargo,"
+  ],
+  [
+   "estíos de humildad».</p><p>1 Pedro 5:5. Él lo entend",
+   "estíos de humildad». 1 Pedro 5:5.</p><p>Él lo entend"
+  ],
+  [
+   "me fortalece». «En",
+   "me fortalece». Filipenses 4:13. «En"
+  ],
+  [
+   "ue nos amó».</p><p>Filipenses 4:13. Que Dios ayu",
+   "ue nos amó».</p><p>Que Dios ayu"
+  ],
+  [
+   "Ne pensez pas que ce fût là quelque chose d’extraordinaire.",
+   "Ne pensez pas que ce ne fût là rien d’extraordinaire."
+  ],
+  [
+   "comme ceux qui n’ont jamais été baptisés en sa mort",
+   "comme ceux qui ont été baptisés en sa mort"
+  ],
+  [
+   "(Exode 19:16)",
+   "(Exode 19:17)"
+  ],
+  [
+   "suis-je assuré que Dieu bénira tout ce que j’ai ? »",
+   "je suis assuré que Dieu bénira tout ce que j’ai » ?"
+  ],
+  [
+   "obéissant au conseil de sa mère",
+   "obéissant au conseil de sa belle-mère"
+  ],
+  [
+   "ls du Dieu vivant. »</p><p>Matthieu 16:16. Cependant, i",
+   "ls du Dieu vivant. » Matthieu 16:16.</p><p>Cependant, i"
+  ],
+  [
+   "z-vous d’humilité. »</p><p>1 Pierre 5:5. Il l’avait c",
+   "z-vous d’humilité. » 1 Pierre 5:5.</p><p>Il l’avait c"
+  ],
+  [
+   "me fortifie. » « Dans",
+   "me fortifie. » Philippiens 4:13. « Dans"
+  ],
+  [
+   "s a aimés. »</p><p>Philippiens 4:13. Que Dieu aid",
+   "s a aimés. »</p><p>Que Dieu aid"
+  ],
+  [
+   "यह मत सोचो कि वह कोई असाधारण बात थी।",
+   "यह मत सोचो कि वह कोई असाधारण बात नहीं थी।"
+  ],
+  [
+   "हमें उसके साथ ऐसे जीना है जैसे हम उसकी मृत्यु में कभी बपतिस्मा पाए ही न हों।",
+   "हमें उसके साथ उन लोगों के समान जीना है जिन्होंने उसकी मृत्यु में बपतिस्मा पाया है।"
+  ],
+  [
+   "(निर्गमन 19:16)",
+   "(निर्गमन 19:17)"
+  ],
+  [
+   "तो क्या मैं निश्चय जानूँ कि परमेश्वर मेरी सारी वस्तुओं को आशीष देगा?”",
+   "तो मैं निश्चय जानता हूँ कि परमेश्वर मेरी सारी वस्तुओं को आशीष देगा”?"
+  ],
+  [
+   "र का पुत्र मसीह है।”</p><p>मत्ती 16:16। तौभी क्रूस औ",
+   "र का पुत्र मसीह है।” मत्ती 16:16।</p><p>तौभी क्रूस औ"
+  ],
+  [
+   "ा से कमर बाँधे रहो।”</p><p>1 पतरस 5:5। उसने समझा, औ",
+   "ा से कमर बाँधे रहो।” 1 पतरस 5:5।</p><p>उसने समझा, औ"
+  ],
+  [
+   "कर सकता हूँ।” “इन",
+   "कर सकता हूँ।” फिलिप्पियों 4:13। “इन"
+  ],
+  [
+   " बढ़कर हैं।”</p><p>फिलिप्पियों 4:13। परमेश्वर हर ",
+   " बढ़कर हैं।”</p><p>परमेश्वर हर "
+  ],
+  [
+   "（出エジプト記19:16）",
+   "（出エジプト記19:17）"
+  ],
+  [
+   "はキリスト、生きておられる神の子です。」</p><p>（マタイ16:16）けれども、十字架と死につ",
+   "はキリスト、生きておられる神の子です。」（マタイ16:16）</p><p>けれども、十字架と死につ"
+  ],
+  [
+   "(출애굽기 19:16)",
+   "(출애굽기 19:17)"
+  ],
+  [
+   " 살아계신 하나님의 아들이시니이다.”</p><p>마태복음 16:16. 그러나 십자가와 죽음에",
+   " 살아계신 하나님의 아들이시니이다.” 마태복음 16:16.</p><p>그러나 십자가와 죽음에"
+  ],
+  [
+   " 서로 대하여 겸손으로 옷 입으라.”</p><p>베드로전서 5:5. 그는 겸손을 깨달았고,",
+   " 서로 대하여 겸손으로 옷 입으라.” 베드로전서 5:5.</p><p>그는 겸손을 깨달았고,"
+  ],
+  [
+   "할 수 있느니라.” “이 모든",
+   "할 수 있느니라.” 빌립보서 4:13. “이 모든"
+  ],
+  [
+   " 넉넉히 이기느니라.”</p><p>빌립보서 4:13. 하나님께서 모든 마음이",
+   " 넉넉히 이기느니라.”</p><p>하나님께서 모든 마음이"
+  ],
+  [
+   "Temulowooza nti ekyo kyali kintu kya kitalo.",
+   "Temulowooza nti ekyo tekyali kintu kya kitalo."
+  ],
+  [
+   "(Okuva 19:16)",
+   "(Okuva 19:17)"
+  ],
+  [
+   "wa Katonda omulamu.”</p><p>Matayo 16:16. Naye waliwo ",
+   "wa Katonda omulamu.” Matayo 16:16.</p><p>Naye waliwo "
+  ],
+  [
+   "ekka n’obuwombeefu.”</p><p>1 Peetero 5:5. Yategeera, e",
+   "ekka n’obuwombeefu.” 1 Peetero 5:5.</p><p>Yategeera, e"
+  ],
+  [
+   "ampa amaanyi.” “Naye",
+   "ampa amaanyi.” Abafiripi 4:13. “Naye"
+  ],
+  [
+   "eyatwagala.”</p><p>Abafiripi 4:13. Katonda ayam",
+   "eyatwagala.”</p><p>Katonda ayam"
+  ],
+  [
+   "Não pense que isso foi algo extraordinário.",
+   "Não pense que isso não foi nada extraordinário."
+  ],
+  [
+   "como aqueles que nunca foram batizados na sua morte",
+   "como aqueles que foram batizados na sua morte"
+  ],
+  [
+   "(Êxodo 19:16)",
+   "(Êxodo 19:17)"
+  ],
+  [
+   "tenho certeza de que Deus abençoará tudo o que tenho?”",
+   "tenho certeza de que Deus abençoará tudo o que tenho”?"
+  ],
+  [
+   "ao conselho de sua mãe",
+   "ao conselho de sua sogra"
+  ],
+  [
+   "ter um homem a quem Deus confie os próprios negócios.",
+   "ter um homem com quem Deus está, para lhe confiar os próprios negócios."
+  ],
+  [
+   "Filho do Deus vivo.”</p><p>Mateus 16:16. Contudo, há ",
+   "Filho do Deus vivo.” Mateus 16:16.</p><p>Contudo, há "
+  ],
+  [
+   "para com os outros.”</p><p>1 Pedro 5:5. Ele compreen",
+   "para com os outros.” 1 Pedro 5:5.</p><p>Ele compreen"
+  ],
+  [
+   "me fortalece.” “Em todas",
+   "me fortalece.” Filipenses 4:13. “Em todas"
+  ],
+  [
+   "e nos amou.”</p><p>Filipenses 4:13. Que Deus aju",
+   "e nos amou.”</p><p>Que Deus aju"
+  ],
+  [
+   "как те, кто никогда не был крещён в Его смерть",
+   "как те, кто крещён в Его смерть"
+  ],
+  [
+   "(Исход 19:16)",
+   "(Исход 19:17)"
+  ],
+  [
+   "с, Сын живого Бога».</p><p>Матфея 16:16. Однако в кре",
+   "с, Сын живого Бога». Матфея 16:16.</p><p>Однако в кре"
+  ],
+  [
+   "ение, как в одежду».</p><p>1 Петра 5:5. Он понял сми",
+   "ение, как в одежду». 1 Петра 5:5.</p><p>Он понял сми"
+  ],
+  [
+   "даёт мне силу». «Но",
+   "даёт мне силу». Филиппийцам 4:13. «Но"
+  ],
+  [
+   "с возлюбил».</p><p>Филиппийцам 4:13. Да поможет Б",
+   "с возлюбил».</p><p>Да поможет Б"
+  ],
+  [
+   "kama wale ambao hawajapata kamwe kubatizwa katika kifo chake",
+   "kama wale waliobatizwa katika kifo chake"
+  ],
+  [
+   "(Kutoka 19:16)",
+   "(Kutoka 19:17)"
+  ],
+  [
+   "je, nina hakika Mungu atavibariki vyote nilivyo navyo?”",
+   "nina hakika Mungu atavibariki vyote nilivyo navyo”?"
+  ],
+  [
+   "kuwa na mtu ambaye Mungu yu tayari kumkabidhi shughuli za mtu.",
+   "kuwa na mtu ambaye Mungu yu pamoja naye, wa kumkabidhi shughuli za mtu."
+  ],
+  [
+   "wa Mungu aliye hai.”</p><p>Mathayo 16:16. Lakini, kuna",
+   "wa Mungu aliye hai.” Mathayo 16:16.</p><p>Lakini, kuna"
+  ],
+  [
+   " mpate kuhudumiana.”</p><p>1 Petro 5:5. Alielewa, na",
+   " mpate kuhudumiana.” 1 Petro 5:5.</p><p>Alielewa, na"
+  ],
+  [
+   "anitiaye nguvu.” “Katika",
+   "anitiaye nguvu.” Wafilipi 4:13. “Katika"
+  ],
+  [
+   "iyetupenda.”</p><p>Wafilipi 4:13. Mungu na ams",
+   "iyetupenda.”</p><p>Mungu na ams"
+  ],
+  [
+   "(2 Мойсея 19:16)",
+   "(2 Мойсея 19:17)"
+  ],
+  [
+   "то чи певен я, що Бог благословить усе, що я маю?»",
+   "то я певен, що Бог благословить усе, що я маю»?"
+  ],
+  [
+   "с, Син Бога живого.»</p><p>Маттея 16:16. Однак було щ",
+   "с, Син Бога живого.» Маттея 16:16.</p><p>Однак було щ"
+  ],
+  [
+   "стю підпережіть ся».</p><p>1 Петра 5:5. Він зрозумів",
+   "стю підпережіть ся». 1 Петра 5:5.</p><p>Він зрозумів"
+  ],
+  [
+   "мене покрепляє». «У всьому",
+   "мене покрепляє». Филипян 4:13. «У всьому"
+  ],
+  [
+   "ившого нас.»</p><p>Филипян 4:13. Нехай Бог до",
+   "ившого нас.»</p><p>Нехай Бог до"
+  ],
+  [
+   "như những người chưa bao giờ chịu báp-têm vào trong sự chết của Ngài",
+   "như những người đã chịu báp-têm vào trong sự chết của Ngài"
+  ],
+  [
+   "(Xuất Ê-díp-tô Ký 19:16)",
+   "(Xuất Ê-díp-tô Ký 19:17)"
+  ],
+  [
+   "tôi có chắc rằng Đức Chúa Trời sẽ ban phước cho mọi sự tôi có không?”",
+   "tôi chắc chắn rằng Đức Chúa Trời sẽ ban phước cho mọi sự tôi có”?"
+  ],
+  [
+   "húa Trời hằng sống.”</p><p>Ma-thi-ơ 16:16. Tuy vậy, có ",
+   "húa Trời hằng sống.” Ma-thi-ơ 16:16.</p><p>Tuy vậy, có "
+  ],
+  [
+   " bằng khiêm nhường;”</p><p>1 Phi-e-rơ 5:5. Ông đã hiểu,",
+   " bằng khiêm nhường;” 1 Phi-e-rơ 5:5.</p><p>Ông đã hiểu,"
+  ],
+  [
+   "sức cho tôi.” “Trong mọi",
+   "sức cho tôi.” Phi-líp 4:13. “Trong mọi"
+  ],
+  [
+   "n bội phần.”</p><p>Phi-líp 4:13. Nguyện Đức C",
+   "n bội phần.”</p><p>Nguyện Đức C"
+  ],
+  [
+   "（出埃及记 19:16）",
+   "（出埃及记 19:17）"
+  ],
+  [
+   "够明白：“你就是基督，永活的神的儿子。”</p><p>（马太福音 16:16）然而，关于十字架和死亡，",
+   "够明白：“你就是基督，永活的神的儿子。”（马太福音 16:16）</p><p>然而，关于十字架和死亡，"
+  ],
+  [
+   "彼此相处时，都要像穿衣服一样系上谦卑。”</p><p>（彼得前书 5:5）他明白了，并且敢于向所有",
+   "彼此相处时，都要像穿衣服一样系上谦卑。”（彼得前书 5:5）</p><p>他明白了，并且敢于向所有"
+  ],
+  [
+   "面对每一种处境。”“但在",
+   "面对每一种处境。”（腓立比书 4:13）“但在"
+  ],
+  [
+   "胜，而且是远远地得胜。”</p><p>（腓立比书 4:13）愿神帮助每一颗心都这样说",
+   "胜，而且是远远地得胜。”</p><p>愿神帮助每一颗心都这样说"
+  ]
+ ]
+}
