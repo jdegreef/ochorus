@@ -2015,6 +2015,32 @@ class AdminSermonDetailTests(TestCase):
         self.assertFalse(es["is_published"])
 
     @override_settings(DEBUG=True)
+    def test_carries_study_material_topics_and_gaps(self):
+        from .models import Quote, Topic, TopicSermon
+
+        en = Sermon.objects.get(slug="grace", language="en")
+        en.summary = "Grace alone."
+        en.main_points = ["Grace is free", "Grace is enough"]
+        en.study_questions = [{"question": "What is grace?", "answer": "A gift."}]
+        en.save()
+        topic = Topic.objects.create(slug="grace", title="Grace")
+        TopicSermon.objects.create(topic=topic, sermon_slug="grace")
+        Quote.objects.create(slug="q1", author=self.author, text="By grace.", sermon=en, paragraph=1)
+
+        data = self.client.get("/api/admin/sermons/grace/").data
+        langs = {row["code"]: row for row in data["languages"]}
+        self.assertEqual(langs["en"]["summary"], "Grace alone.")
+        self.assertEqual(len(langs["en"]["main_points"]), 2)
+        self.assertEqual(langs["en"]["study_questions"][0]["answer"], "A gift.")
+        self.assertEqual(langs["en"]["excerpt"], "one two three")
+        self.assertEqual((langs["en"]["quotes"], langs["es"]["quotes"]), (1, 0))
+        self.assertEqual(data["topics"], [{"slug": "grace", "title": "Grace"}])
+        # The languages it is still missing, for the Translate buttons.
+        missing = {row["code"] for row in data["untranslated"]["languages"]}
+        self.assertNotIn("es", missing)
+        self.assertNotIn("en", missing)
+
+    @override_settings(DEBUG=True)
     def test_unknown_slug_404(self):
         res = self.client.get("/api/admin/sermons/nope/")
         self.assertEqual(res.status_code, 404)
@@ -2167,6 +2193,84 @@ class AdminContentEditJobsTests(TestCase):
         self.assertEqual(act.action, AdminAction.Action.CONTENT_EDIT_JOB)
         self.assertEqual(act.target, "book:humility:en")
         self.assertEqual(act.detail["chapter"], 2)
+
+    @override_settings(DEBUG=True, GITHUB_TRANSLATION_TOKEN="t")
+    def test_field_job_files_a_one_edit_fixture_issue(self):
+        from unittest.mock import MagicMock, patch
+
+        Sermon.objects.create(
+            author=self.book.author, slug="humility", language="en", title="Humility (sermon)",
+            body_html="<p>x</p>", summary="Old summary.",
+        )
+        created = self._issue("[edit] edit-field sermon:humility/en field:summary")
+        with patch("library.admin_views.content_jobs.requests") as gh:
+            # An open BOOK job on the same slug must not read as a duplicate.
+            book_job = self._issue("[edit] edit-field book:humility/en field:description", 3)
+            gh.get.return_value = MagicMock(json=lambda: [book_job], raise_for_status=lambda: None)
+            gh.post.return_value = MagicMock(json=lambda: created, raise_for_status=lambda: None)
+            res = self.client.post(
+                "/api/admin/content-edit-jobs/",
+                {"kind": "field", "entity": "sermon", "slug": "humility", "language": "en",
+                 "field": "summary", "value": "A clearer summary."},
+                format="json",
+            )
+        self.assertEqual(res.status_code, 201, res.content)
+        self.assertEqual((res.data["job"]["entity"], res.data["job"]["field"]), ("sermon", "summary"))
+        payload = gh.post.call_args.kwargs["json"]
+        self.assertEqual(payload["title"], "[edit] edit-field sermon:humility/en field:summary")
+        self.assertIn("A clearer summary.", payload["body"])
+        self.assertIn("fixtures/content/sermons/humility.en.json", payload["body"])
+        act = AdminAction.objects.latest("id")
+        self.assertEqual((act.target, act.detail["field"]), ("sermon:humility:en", "summary"))
+
+    @override_settings(DEBUG=True, GITHUB_TRANSLATION_TOKEN="t")
+    def test_field_job_refuses_other_fields_and_no_change(self):
+        def post(**body):
+            return self.client.post(
+                "/api/admin/content-edit-jobs/",
+                {"kind": "field", "entity": "book", "slug": "humility", "language": "en", **body},
+                format="json",
+            )
+
+        self.assertEqual(post(field="about_html", value="<p>x</p>").status_code, 400)
+        self.assertEqual(post(field="title", value="Humility").status_code, 400)  # unchanged
+        self.assertEqual(post(field="title", value="").status_code, 400)
+        self.assertEqual(post(field="description", value="x" * 3001).status_code, 400)
+        # The column's own limit, not the generic one: a hook is 200, and a
+        # longer proposal would fail the deploy's seed. One-line fields take no
+        # line breaks.
+        self.assertEqual(post(field="hook", value="x" * 201).status_code, 400)
+        self.assertEqual(post(field="subtitle", value="Two\nlines").status_code, 400)
+        missing = self.client.post(
+            "/api/admin/content-edit-jobs/",
+            {"kind": "field", "entity": "book", "slug": "nope", "language": "en",
+             "field": "description", "value": "New."},
+            format="json",
+        )
+        self.assertEqual(missing.status_code, 404)
+
+    def test_editable_fields_are_ones_the_seeds_carry_live(self):
+        # A field job is ONE fixture edit only because the seed re-syncs that
+        # field on every deploy. A field outside UPDATE_FIELDS would ship to the
+        # fixture and never reach an existing row.
+        from .admin_views.content_jobs import FIELD_EDITS
+        from .management.commands import seed_books, seed_sermons
+
+        self.assertLessEqual(set(FIELD_EDITS["book"]), set(seed_books.UPDATE_FIELDS))
+        self.assertLessEqual(set(FIELD_EDITS["sermon"]), set(seed_sermons.UPDATE_FIELDS))
+
+    def test_a_field_title_must_name_an_allowed_field(self):
+        from .admin_views.content_jobs import _issue_to_job
+
+        ok = self._issue("[edit] edit-field book:humility/en field:description")
+        self.assertEqual(_issue_to_job(ok)["field"], "description")
+        for bad in (
+            "[edit] edit-field book:humility/en field:about_html",
+            "[edit] edit-field book:humility/en",
+            "[edit] retitle sermon:humility/en#2",
+            "[edit] retitle book:humility/en#2 field:title",
+        ):
+            self.assertIsNone(_issue_to_job(self._issue(bad)), bad)
 
     @override_settings(DEBUG=True, GITHUB_TRANSLATION_TOKEN="t")
     def test_post_duplicate_returns_existing(self):

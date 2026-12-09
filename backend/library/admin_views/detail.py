@@ -2,18 +2,26 @@
 
 from __future__ import annotations
 
-from django.db.models import Count, Sum
+from django.db.models import Count, Q, Sum
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from accounts.models import AdminCapability, AdminVerb
-from accounts.permissions import requires
+from accounts.permissions import allowed_languages, requires
 
 from .. import dropoff, invalidation, job_status
 from ..audit import AdminAudited
 from ..corrections import COPYRIGHT_BLOCKED_SLUGS, RETIRED_BOOKS
 from ..languages import target_codes
-from ..models import AdminAction, Author, Book, Plan, Sermon
+from ..models import (
+    AdminAction,
+    Author,
+    Book,
+    Plan,
+    Quote,
+    Sermon,
+    TopicSermon,
+)
 from ..qa import chapter_flags
 from ..views import _language_entry
 
@@ -67,6 +75,7 @@ class AdminBookDetailView(APIView):
                     "title": b.title,
                     "subtitle": b.subtitle,
                     "description": b.description,
+                    "hook": b.hook,
                     "source_type": b.source_type,
                     "is_published": b.is_published,
                     "sort_order": b.sort_order,
@@ -160,6 +169,26 @@ def _untranslated(type_: str, slug: str, present: set[str]) -> dict:
     return {"blocked": translation_blocked(type_, slug), "languages": rows}
 
 
+def publish_refusal(model, slug: str, published: bool) -> str | None:
+    """Why ``slug`` may not be published, or None. Only publishing is ever
+    refused — unpublishing stays open (it is the takedown lever).
+
+    A publish grant is not a rights clearance (``COPYRIGHT_BLOCKED_SLUGS``), and
+    a retired duplicate's URLs forward to its successor (``RETIRED_BOOKS``), so
+    a published edition of one would be unreachable. Books only: neither list
+    names a sermon. Shared by the one-edition toggle and the bulk endpoint."""
+    if not published or model is not Book:
+        return None
+    if slug in COPYRIGHT_BLOCKED_SLUGS:
+        return f"“{slug}” is under copyright and cannot be published."
+    if slug in RETIRED_BOOKS:
+        return (
+            f"“{slug}” is retired as a duplicate of “{RETIRED_BOOKS[slug][0]}” "
+            "and cannot be published."
+        )
+    return None
+
+
 @requires(AdminCapability.PUBLISH, verb=AdminVerb.ACT, language_arg="language")
 class _EditionPublishView(AdminAudited, APIView):
     """Publish or unpublish one language edition of a per-language work.
@@ -182,13 +211,6 @@ class _EditionPublishView(AdminAudited, APIView):
 
     model = None
     target_kind = ""
-    #: Slugs that may never be published in any language, whoever asks — a
-    #: publish grant is not a rights clearance (see
-    #: ``corrections.COPYRIGHT_BLOCKED_SLUGS``). Unpublishing stays open.
-    blocked_slugs: frozenset[str] = frozenset()
-    #: Retired duplicates, by successor (``corrections.RETIRED_BOOKS``): the
-    #: reader forwards their URLs, so a published edition would be unreachable.
-    retired: dict[str, tuple[str, int]] = {}
 
     def audit_action_for(self, request):
         return (
@@ -218,17 +240,9 @@ class _EditionPublishView(AdminAudited, APIView):
         language, published = self._parse(request.data)
         if not language:
             return Response({"detail": "A language is required."}, status=400)
-        if published and slug in self.blocked_slugs:
-            return Response(
-                {"detail": f"“{slug}” is under copyright and cannot be published."},
-                status=409,
-            )
-        if published and slug in self.retired:
-            return Response(
-                {"detail": f"“{slug}” is retired as a duplicate of "
-                           f"“{self.retired[slug][0]}” and cannot be published."},
-                status=409,
-            )
+        refusal = publish_refusal(self.model, slug, published)
+        if refusal:
+            return Response({"detail": refusal}, status=409)
         obj = self.model.objects.filter(slug=slug, language=language).first()
         if obj is None:
             return Response(
@@ -250,8 +264,6 @@ class AdminBookPublishView(_EditionPublishView):
 
     model = Book
     target_kind = "book"
-    blocked_slugs = COPYRIGHT_BLOCKED_SLUGS
-    retired = RETIRED_BOOKS
 
 
 class AdminSermonPublishView(_EditionPublishView):
@@ -261,14 +273,127 @@ class AdminSermonPublishView(_EditionPublishView):
     target_kind = "sermon"
 
 
+#: How many editions one bulk request may touch — a page of a list, not the library.
+BULK_PUBLISH_MAX = 200
+_BULK_MODELS = {"book": Book, "sermon": Sermon}
+
+
+@requires(AdminCapability.PUBLISH, verb=AdminVerb.ACT)
+class AdminBulkPublishView(AdminAudited, APIView):
+    """Publish or unpublish many editions at once, from the admin lists.
+
+    ``POST /api/admin/publish/bulk/`` with ``{kind: book|sermon, published,
+    items: [{slug, language}]}``. Each item is held to the same rules as the
+    one-edition toggle (:class:`_EditionPublishView`): the caller's publish
+    grant must cover its language, and :func:`publish_refusal` applies. An item
+    that fails one is skipped with its reason rather than failing the batch —
+    the answer is 207 when any was. One ``mark_content_changed`` for the lot,
+    and one audit row per edition that actually changed (``audit_entries``), so
+    each edition's History shows it.
+    """
+
+    def audit_action_for(self, request):
+        return (
+            AdminAction.Action.CONTENT_PUBLISH
+            if _EditionPublishView._parse(request.data)[1]
+            else AdminAction.Action.CONTENT_UNPUBLISH
+        )
+
+    def audit_entries(self, request, response):
+        kind = response.data["kind"]
+        published = response.data["published"]
+        return [
+            (f"{kind}:{i['slug']}:{i['language']}", {"is_published": published, "bulk": True})
+            for i in response.data["changed"]
+        ]
+
+    def post(self, request):
+        kind = str(request.data.get("kind", "")).strip()
+        model = _BULK_MODELS.get(kind)
+        if model is None:
+            return Response({"detail": "kind must be book or sermon."}, status=400)
+        items = request.data.get("items")
+        if not isinstance(items, list) or not items:
+            return Response({"detail": "items must be a non-empty list."}, status=400)
+        if len(items) > BULK_PUBLISH_MAX:
+            return Response(
+                {"detail": f"At most {BULK_PUBLISH_MAX} editions at a time."}, status=400
+            )
+        published = _EditionPublishView._parse(request.data)[1]
+        allowed = allowed_languages(request, AdminCapability.PUBLISH, AdminVerb.ACT)
+
+        if not all(isinstance(raw, dict) for raw in items):
+            return Response({"detail": "each item must be {slug, language}."}, status=400)
+
+        wanted: dict[tuple[str, str], dict] = {}
+        skipped = []
+        for raw in items:
+            slug = str(raw.get("slug") or "").strip()
+            language = str(raw.get("language") or "").strip()
+            item = {"slug": slug, "language": language}
+            if not slug or not language:
+                # Reported, not dropped: the caller's "N published" must add up.
+                skipped.append({**item, "reason": "Needs both a slug and a language."})
+                continue
+            if (slug, language) in wanted:
+                continue  # the same edition twice is one edition
+            if allowed is not None and language not in allowed:
+                skipped.append({**item, "reason": "Your publish access doesn't cover this language."})
+            elif refusal := publish_refusal(model, slug, published):
+                skipped.append({**item, "reason": refusal})
+            else:
+                wanted[(slug, language)] = item
+
+        # One read for every edition asked about, one write for those that flip.
+        # update(), not save(): is_published derives nothing, and a Sermon's
+        # save() re-parses its whole body — 200 of them was seconds of work.
+        match = Q(pk__in=[])
+        for slug, language in wanted:
+            match |= Q(slug=slug, language=language)
+        rows = {
+            (r["slug"], r["language"]): r
+            for r in model.objects.filter(match).values("pk", "slug", "language", "is_published")
+        }
+        changed, unchanged, flip = [], [], []
+        for key, item in wanted.items():
+            row = rows.get(key)
+            if row is None:
+                skipped.append({**item, "reason": "No such edition."})
+            elif row["is_published"] == published:
+                unchanged.append(item)
+            else:
+                changed.append(item)
+                flip.append(row["pk"])
+        if flip:
+            model.objects.filter(pk__in=flip).update(is_published=published)
+        if changed:
+            invalidation.mark_content_changed()
+        return Response(
+            {
+                "kind": kind,
+                "published": published,
+                "changed": changed,
+                "unchanged": unchanged,
+                "skipped": skipped,
+            },
+            status=207 if skipped else 200,
+        )
+
+
 @requires(AdminCapability.REPORTING, verb=AdminVerb.VIEW)
 class AdminSermonDetailView(APIView):
     """A single canonical sermon across all its languages, for the admin.
 
     The sermon counterpart to :class:`AdminBookDetailView`, minus chapters — a
-    sermon is a single body, so each language row carries just its metadata and
-    the publish state the toggle acts on. English is listed first.
+    sermon is a single body, so each language row carries its metadata, its
+    study material (summary, main points, Q&A), an opening excerpt, its quotes,
+    and the publish state the toggle acts on. The work as a
+    whole carries its topics and the languages it is still missing. English is
+    listed first.
     """
+
+    #: How much of the body a row previews — enough to recognise the text.
+    EXCERPT_CHARS = 600
 
 
     def get(self, request, slug):
@@ -277,17 +402,46 @@ class AdminSermonDetailView(APIView):
             return Response({"detail": "No such sermon."}, status=404)
         canonical = next((s for s in sermons if s.language == "en"), sermons[0])
 
+        quotes = dict(
+            Quote.objects.filter(sermon__slug=slug)
+            .values("sermon__language")
+            .annotate(n=Count("pk"))
+            .values_list("sermon__language", "n")
+        )
+        def excerpt(text: str) -> str:
+            from ..search import to_word_end
+
+            text = " ".join((text or "").split())
+            if len(text) <= self.EXCERPT_CHARS:
+                return text
+            return f"{to_word_end(text, self.EXCERPT_CHARS, 0)}…"
+
         languages = [
             {
                 **_language_entry(s.language),
                 "title": s.title,
                 "scripture_ref": s.scripture_ref,
+                "preached_on": s.preached_on.isoformat() if s.preached_on else None,
                 "source_type": s.source_type,
                 "is_published": s.is_published,
                 "word_count": s.word_count,
                 "source_url": s.source_url,
+                "attribution": s.attribution,
+                "summary": s.summary,
+                "main_points": s.main_points or [],
+                "study_questions": s.study_questions or [],
+                "excerpt": excerpt(s.body_text),
+                "quotes": quotes.get(s.language, 0),
+                "created_at": s.created_at.isoformat(),
+                "updated_at": s.updated_at.isoformat() if s.updated_at else None,
             }
             for s in sorted(sermons, key=lambda x: (x.language != "en", x.language))
+        ]
+        topics = [
+            {"slug": t.topic.slug, "title": t.topic.title}
+            for t in TopicSermon.objects.filter(sermon_slug=slug)
+            .select_related("topic")
+            .order_by("topic__title")
         ]
         return Response(
             {
@@ -295,6 +449,8 @@ class AdminSermonDetailView(APIView):
                 "title": canonical.title,
                 "author": {"name": canonical.author.name, "slug": canonical.author.slug},
                 "languages": languages,
+                "topics": topics,
+                "untranslated": _untranslated("sermon", slug, {s.language for s in sermons}),
             }
         )
 

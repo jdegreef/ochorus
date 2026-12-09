@@ -93,6 +93,42 @@ export interface AdminStats {
 export const getAdminStats = (refresh = false) =>
 	apiFetch<AdminStats>(`/api/admin/stats/${refresh ? '?refresh=1' : ''}`);
 
+// The dashboard's "how things are moving": the reader pulse, each language's
+// progress toward Level 1, and the review backlog (backend admin_views/trends.py).
+export interface AdminPulseSeries {
+	d7: number;
+	d7_prev: number;
+	d30: number;
+	d30_prev: number;
+	/** One per week of `weeks`, oldest first, this (partial) week last. */
+	weekly: number[];
+}
+
+export interface AdminTrendLanguage {
+	code: string;
+	name: string;
+	is_live: boolean;
+	level1: { done: number; total: number };
+	/** Daily health scores, oldest first (the Language health page's snapshots). */
+	health: { date: string; health: number }[];
+}
+
+export interface AdminTrends {
+	pulse: {
+		readers: AdminPulseSeries;
+		signups: AdminPulseSeries;
+		reading_seconds: AdminPulseSeries;
+		zero_searches: AdminPulseSeries;
+		weeks: string[];
+	};
+	languages: AdminTrendLanguage[];
+	computed_at: string;
+}
+
+/** `refresh` recomputes rather than taking the server's five-minute memo. */
+export const getAdminTrends = (refresh = false) =>
+	apiFetch<AdminTrends>(`/api/admin/trends/${refresh ? '?refresh=1' : ''}`);
+
 // The dashboard's "needs attention" hub: cheap content-health + demand signals
 // aggregated across pages. The API returns raw numbers; the page ranks them and
 // owns the labels and links (admin is English-only).
@@ -2606,6 +2642,7 @@ export interface AdminBookLang extends Language {
 	title: string;
 	subtitle: string;
 	description: string;
+	hook: string;
 	source_type: SourceType;
 	is_published: boolean;
 	sort_order: number;
@@ -2690,15 +2727,17 @@ export const getAdminBook = (slug: string) =>
 // PR (a title, a chapter body and an author bio are all fixture-owned prose, not
 // live DB writes). Four kinds share the one endpoint — a chapter title/body
 // carries an `order`; an author bio does not; an audit fix carries a `check`.
-export type ContentEditKind = 'title' | 'body' | 'bio' | 'audit_fix';
+export type ContentEditKind = 'title' | 'body' | 'bio' | 'audit_fix' | 'field';
 export interface ContentEditJob {
 	kind: ContentEditKind;
-	entity: 'book' | 'author';
+	entity: 'book' | 'author' | 'sermon';
 	slug: string;
 	language: string;
 	order: number | null;
 	/** The audit check an `audit_fix` job repairs; null for every other kind. */
 	check: string | null;
+	/** The field a `field` job changes; null for every other kind. */
+	field: string | null;
 	url: string;
 	number: number | null;
 	state: 'queued' | 'in_progress';
@@ -2736,6 +2775,39 @@ export const fileBioJob = (slug: string, note: string, language = 'en') =>
 export const fileAuditFixJob = (slug: string, language: string, check: string) =>
 	fileContentEdit({ kind: 'audit_fix', slug, language, check });
 
+/** The plain-text work fields a "Suggest edit" may change — the backend's
+ *  `content_jobs.FIELD_EDITS`, which a test holds to the fields the seeds
+ *  re-sync (so the fix is one fixture edit). `multiline` picks the editor;
+ *  only a title may not be emptied. */
+export const EDITABLE_FIELDS = {
+	book: [
+		{ field: 'title', label: 'Edit title', multiline: false },
+		{ field: 'subtitle', label: 'Edit subtitle', multiline: false },
+		{ field: 'description', label: 'Edit description', multiline: true },
+		{ field: 'hook', label: 'Edit hook', multiline: false }
+	],
+	sermon: [
+		{ field: 'title', label: 'Edit title', multiline: false },
+		{ field: 'scripture_ref', label: 'Edit Scripture', multiline: false },
+		{ field: 'summary', label: 'Edit summary', multiline: true }
+	]
+} as const;
+type FieldsOf<E extends keyof typeof EDITABLE_FIELDS> = (typeof EDITABLE_FIELDS)[E][number]['field'];
+export type EditableField =
+	| { entity: 'book'; field: FieldsOf<'book'> }
+	| { entity: 'sermon'; field: FieldsOf<'sermon'> };
+
+/** File a "change this field" job for one book or sermon edition, proposing
+ *  `value`. `null` when the proposal is what it already says (nothing to file). */
+export const fileFieldEditJob = (
+	target: EditableField & { slug: string; language: string },
+	current: string,
+	value: string
+) =>
+	value.trim() === current.trim()
+		? Promise.resolve(null)
+		: fileContentEdit({ kind: 'field', ...target, value });
+
 /**
  * Publish or unpublish one language edition of a book. `is_published` is the
  * reader-visibility switch (the public API filters on it), so unpublishing
@@ -2753,20 +2825,55 @@ export const setBookPublished = (slug: string, language: string, published: bool
 export interface AdminSermonLang extends Language {
 	title: string;
 	scripture_ref: string;
+	preached_on: string | null;
 	source_type: SourceType;
 	is_published: boolean;
 	word_count: number;
 	source_url: string;
+	attribution: string;
+	summary: string;
+	main_points: string[];
+	study_questions: { question: string; answer: string }[];
+	/** The body's opening, as plain text. */
+	excerpt: string;
+	/** Quotes taken from this edition. */
+	quotes: number;
+	created_at: string;
+	updated_at: string | null;
 }
 export interface AdminSermonDetail {
 	slug: string;
 	title: string;
 	author: { name: string; slug: string };
 	languages: AdminSermonLang[];
+	topics: { slug: string; title: string }[];
+	untranslated: AdminUntranslated;
 }
 
 export const getAdminSermon = (slug: string) =>
 	apiFetch<AdminSermonDetail>(`/api/admin/sermons/${encodeURIComponent(slug)}/`);
+
+/** What a bulk publish did: `changed` were flipped, `unchanged` already were,
+ *  `skipped` were refused (out of the caller's languages, copyright, retired,
+ *  missing) — each with its reason. */
+export interface BulkPublishResult {
+	kind: 'book' | 'sermon';
+	published: boolean;
+	changed: { slug: string; language: string }[];
+	unchanged: { slug: string; language: string }[];
+	skipped: { slug: string; language: string; reason: string }[];
+}
+
+/** Publish or unpublish many editions at once (the admin lists' bulk bar). */
+export const setBulkPublished = (
+	kind: 'book' | 'sermon',
+	items: { slug: string; language: string }[],
+	published: boolean
+) =>
+	apiFetch<BulkPublishResult>('/api/admin/publish/bulk/', {
+		method: 'POST',
+		body: JSON.stringify({ kind, items, published })
+	});
 
 /** Publish/unpublish one sermon edition — the sibling of setBookPublished. */
 export const setSermonPublished = (slug: string, language: string, published: boolean) =>
