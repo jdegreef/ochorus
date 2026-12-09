@@ -31536,6 +31536,21 @@
 				512
 			]
 		},
+		"ko/gospel-of-john": {
+			"ground": "633500944538730f312bffb25a7ba17bee879bdddf1f876b520d777f92eb935d",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "361ade38b72c564f383264511ba86aeb08836a2a93edc076a3ac13ffbbefd1c6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/grace-abounding": {
 			"ground": "545fd74a0d302a4b7b7bbfbd2a3125b9d008401779678ff47f18ffd728057064",
 			"style": "press",
