@@ -1,0 +1,457 @@
+{
+ "why": "English clean-up of Gareth Evans's Stepping Stones from the list the Japanese translators left on PR #10332. Clear slips only, per the founder (2026-12-09): Hillel's counterpart is Shammai (ch16); Nicky Cruz is the subject, not the author, of The Cross and the Switchblade (David Wilkerson wrote it) (ch11); the plane turned back over Iceland and waited at Heathrow, not 'over to Iceland' (ch11); the Rio statue is Cristo Redentor, Christ the Redeemer (ch28); the international date line lies east of Australia (ch30); a hiatus-hernia repair is laparoscopic, not arthroscopic (ch32); the lizard eaten in the Australian outback is a goanna (ch32); the island Haiti shares with the Dominican Republic is Hispaniola (ch33); the school the book everywhere else calls the Toronto Hebrew Academy is 'the Hebrew School' once (ch40). Each pair is scoped to one edition's wording; editions that already rendered the right sense are left alone (zh Shammai, Hispaniola, and minimally invasive surgery; ja Hebrew Academy; am/ar/vi/zh generic keyhole surgery; vi monitor lizard; every edition's 'over Iceland').",
+ "replacements": [
+  [
+   "Nicky Cruz, author of “The Cross and the Switchblade,”",
+   "Nicky Cruz, whose story is told in “The Cross and the Switchblade,”"
+  ],
+  [
+   "turn back over to Iceland",
+   "turn back over Iceland"
+  ],
+  [
+   "Hillel and Shimei",
+   "Hillel and Shammai"
+  ],
+  [
+   "statue Christo Rey (Christ the King)",
+   "statue Cristo Redentor (Christ the Redeemer)"
+  ],
+  [
+   "dateline is just to the west of Australia",
+   "dateline is just to the east of Australia"
+  ],
+  [
+   "straightforward arthroscopic operation",
+   "straightforward laparoscopic operation"
+  ],
+  [
+   "eat an iguana, a large lizard",
+   "eat a goanna, a large lizard"
+  ],
+  [
+   "same island of Dominica where Haiti",
+   "same island of Hispaniola where Haiti"
+  ],
+  [
+   "the door into the Hebrew School",
+   "the door into the Hebrew Academy"
+  ],
+  [
+   "«መስቀሉና የኪስ ቢላዋው» የተሰኘውን መጽሐፍ የጻፈውን ኒኪ ክሩዝን",
+   "«መስቀሉና የኪስ ቢላዋው» በተሰኘው መጽሐፍ ታሪኩ የተጻፈውን ኒኪ ክሩዝን"
+  ],
+  [
+   "ሂሌልና ሺሜኢ",
+   "ሂሌልና ሻማይ"
+  ],
+  [
+   "«ክሪስቶ ሬይ» (ንጉሡ ክርስቶስ)",
+   "«ክሪስቶ ሬደንቶር» (አዳኙ ክርስቶስ)"
+  ],
+  [
+   "ከአውስትራሊያ በስተ ምዕራብ በቅርብ",
+   "ከአውስትራሊያ በስተ ምሥራቅ በቅርብ"
+  ],
+  [
+   "ኢጉዋና የተባለ ትልቅ እንሽላሊት",
+   "ጎአና የተባለ ትልቅ እንሽላሊት"
+  ],
+  [
+   "በዚያው በዶሚኒካ ደሴት",
+   "በዚያው በሂስፓኒዮላ ደሴት"
+  ],
+  [
+   "ወደ ዕብራይስጡ ትምህርት ቤት ካስገባኝ",
+   "ወደ ዕብራይስጡ አካዳሚ ካስገባኝ"
+  ],
+  [
+   "ونيكي كروز، مؤلف كتاب «الصليب والخنجر»،",
+   "ونيكي كروز، الذي تُروى قصته في كتاب «الصليب والخنجر»،"
+  ],
+  [
+   "هليل وشمعي",
+   "هليل وشمّاي"
+  ],
+  [
+   "«كريستو ري» (المسيح الملك)",
+   "«كريستو ريدينتور» (المسيح الفادي)"
+  ],
+  [
+   "يقع إلى الغرب من أستراليا",
+   "يقع إلى الشرق من أستراليا"
+  ],
+  [
+   "وجدنا إغوانا، وهي سحلية",
+   "وجدنا غوانا، وهي سحلية"
+  ],
+  [
+   "في جزيرة دومينيكا نفسها",
+   "في جزيرة هيسبانيولا نفسها"
+  ],
+  [
+   "باب المدرسة العبرية",
+   "باب الأكاديمية العبرية"
+  ],
+  [
+   "a Nicky Cruz, autor de «La cruz y el puñal»,",
+   "a Nicky Cruz, cuya historia se cuenta en «La cruz y el puñal»,"
+  ],
+  [
+   "Hillel y Shimei",
+   "Hillel y Shammai"
+  ],
+  [
+   "estatua del Christo Rey (Cristo Rey)",
+   "estatua del Cristo Redentor"
+  ],
+  [
+   "justo al oeste de Australia",
+   "justo al este de Australia"
+  ],
+  [
+   "la operación artroscópica",
+   "la operación laparoscópica"
+  ],
+  [
+   "comimos una iguana, un lagarto grande",
+   "comimos un goanna, un lagarto grande"
+  ],
+  [
+   "la misma isla de Dominica,",
+   "la misma isla de La Española,"
+  ],
+  [
+   "la puerta de la Escuela Hebrea",
+   "la puerta de la Academia Hebrea"
+  ],
+  [
+   "Nicky Cruz, auteur de « La Croix et le Poignard »,",
+   "Nicky Cruz, dont l’histoire est racontée dans « La Croix et le Poignard »,"
+  ],
+  [
+   "Hillel et Shimeï",
+   "Hillel et Shammaï"
+  ],
+  [
+   "statue du Christo Rey (le Christ Roi)",
+   "statue du Cristo Redentor (le Christ Rédempteur)"
+  ],
+  [
+   "juste à l’ouest de l’Australie",
+   "juste à l’est de l’Australie"
+  ],
+  [
+   "cette opération arthroscopique",
+   "cette opération laparoscopique"
+  ],
+  [
+   "mangeâmes un iguane, un grand lézard",
+   "mangeâmes un goanna, un grand lézard"
+  ],
+  [
+   "cette même île de la Dominique,",
+   "cette même île d’Hispaniola,"
+  ],
+  [
+   "la porte de l’école hébraïque",
+   "la porte de la Hebrew Academy"
+  ],
+  [
+   "डॉ. ऑस्वाल्ड स्मिथ और “द क्रॉस एंड द स्विचब्लेड” के लेखक निकी क्रूज़ को",
+   "डॉ. ऑस्वाल्ड स्मिथ और निकी क्रूज़ (जिनकी कहानी “द क्रॉस एंड द स्विचब्लेड” में बताई गई है) को"
+  ],
+  [
+   "हिल्लेल और शिमी",
+   "हिल्लेल और शम्मै"
+  ],
+  [
+   "क्रिस्तो रेय (मसीह राजा)",
+   "क्रिस्तो रेदेंतोर (उद्धारकर्ता मसीह)"
+  ],
+  [
+   "ऑस्ट्रेलिया के ठीक पश्चिम में",
+   "ऑस्ट्रेलिया के ठीक पूर्व में"
+  ],
+  [
+   "सीधे-सादे आर्थ्रोस्कोपिक ऑपरेशन",
+   "सीधे-सादे लैप्रोस्कोपिक ऑपरेशन"
+  ],
+  [
+   "एक इगुआना — एक बड़ी छिपकली",
+   "एक गोआना — एक बड़ी छिपकली"
+  ],
+  [
+   "उसी डोमिनिका द्वीप पर",
+   "उसी हिस्पानिओला द्वीप पर"
+  ],
+  [
+   "हिब्रू स्कूल के उस द्वार",
+   "हिब्रू अकैडमी के उस द्वार"
+  ],
+  [
+   "『十字架と飛び出しナイフ』の著者ニッキー・クルーズ",
+   "『十字架と飛び出しナイフ』にその半生が描かれたニッキー・クルーズ"
+  ],
+  [
+   "ヒレルとシムイ",
+   "ヒレルとシャンマイ"
+  ],
+  [
+   "クリスト・レイ（王なるキリスト）",
+   "クリスト・レデントール（贖い主キリスト）"
+  ],
+  [
+   "オーストラリアのすぐ西にある",
+   "オーストラリアのすぐ東にある"
+  ],
+  [
+   "関節鏡を使う簡単な手術",
+   "腹腔鏡を使う簡単な手術"
+  ],
+  [
+   "イグアナという大きなトカゲ",
+   "ゴアナという大きなトカゲ"
+  ],
+  [
+   "あの同じドミニカ島で",
+   "あの同じイスパニョーラ島で"
+  ],
+  [
+   "“십자가와 칼”의 저자 니키 크루즈",
+   "“십자가와 칼”에 그 이야기가 실린 니키 크루즈"
+  ],
+  [
+   "힐렐과 시메이",
+   "힐렐과 샴마이"
+  ],
+  [
+   "크리스토 레이 상(왕이신 그리스도)",
+   "크리스투 헤덴토르 상(구세주 그리스도)"
+  ],
+  [
+   "호주 바로 서쪽에",
+   "호주 바로 동쪽에"
+  ],
+  [
+   "간단한 관절경 수술",
+   "간단한 복강경 수술"
+  ],
+  [
+   "큰 도마뱀인 이구아나를",
+   "큰 도마뱀인 고아나를"
+  ],
+  [
+   "그 섬 도미니카에서",
+   "그 섬 히스파니올라에서"
+  ],
+  [
+   "히브리 학교의 문",
+   "히브리 아카데미의 문"
+  ],
+  [
+   "Nicky Cruz, eyawandiika ekitabo “The Cross and the Switchblade,”",
+   "Nicky Cruz, eyayogerwako mu kitabo “The Cross and the Switchblade,”"
+  ],
+  [
+   "Hillel ne Shimei",
+   "Hillel ne Shammai"
+  ],
+  [
+   "Christo Rey (Kristo Kabaka)",
+   "Cristo Redentor (Kristo Omununuzi)"
+  ],
+  [
+   "luli mu bugwanjuba obw’okumpi ne Australia",
+   "luli mu buvanjuba obw’okumpi ne Australia"
+  ],
+  [
+   "okulongoosebwa okwa arthroscopic",
+   "okulongoosebwa okwa laparoscopic"
+  ],
+  [
+   "ne tulya iguana, omunya",
+   "ne tulya goanna, omunya"
+  ],
+  [
+   "kye kimu ekya Dominica,",
+   "kye kimu ekya Hispaniola,"
+  ],
+  [
+   "mu Ssomero ly’Abayudaaya (Hebrew School)",
+   "mu Hebrew Academy"
+  ],
+  [
+   "Nicky Cruz, autor de, “A Cruz e o Punhal,”",
+   "Nicky Cruz, cuja história é contada em “A Cruz e o Punhal,”"
+  ],
+  [
+   "Hillel e Shimei",
+   "Hillel e Shammai"
+  ],
+  [
+   "estátua Christo Rey (Cristo Rei)",
+   "estátua do Cristo Redentor"
+  ],
+  [
+   "logo a oeste da Austrália",
+   "logo a leste da Austrália"
+  ],
+  [
+   "simples operação artroscópica",
+   "simples operação laparoscópica"
+  ],
+  [
+   "comemos uma iguana, um grande lagarto. Tinha gosto de frango, mas era mais ‘borrachuda.’",
+   "comemos um goanna, um grande lagarto. Tinha gosto de frango, mas era mais ‘borrachudo.’"
+  ],
+  [
+   "mesma ilha de Dominica,",
+   "mesma ilha de Hispaniola,"
+  ],
+  [
+   "porta da Escola Hebraica",
+   "porta da Academia Hebraica"
+  ],
+  [
+   "Никки Круза, автора книги «Крест и нож»,",
+   "Никки Круза, чья история рассказана в книге «Крест и нож»,"
+  ],
+  [
+   "Гиллель и Шимей",
+   "Гиллель и Шаммай"
+  ],
+  [
+   "статуя Кристо Рей (Христос-Царь)",
+   "статуя Кристо Редентор (Христос-Искупитель)"
+  ],
+  [
+   "рядом к западу от Австралии",
+   "рядом к востоку от Австралии"
+  ],
+  [
+   "несложную артроскопическую операцию",
+   "несложную лапароскопическую операцию"
+  ],
+  [
+   "съели игуану — большую ящерицу",
+   "съели гоанну — большую ящерицу"
+  ],
+  [
+   "на том же острове Доминика,",
+   "на том же острове Эспаньола,"
+  ],
+  [
+   "с дверью в Еврейскую школу",
+   "с дверью в Еврейскую академию"
+  ],
+  [
+   "Nicky Cruz, mwandishi wa, “The Cross and the Switchblade,”",
+   "Nicky Cruz, ambaye habari zake zimesimuliwa katika “The Cross and the Switchblade,”"
+  ],
+  [
+   "Hillel na Shimei",
+   "Hillel na Shammai"
+  ],
+  [
+   "Christo Rey (Kristo Mfalme)",
+   "Cristo Redentor (Kristo Mkombozi)"
+  ],
+  [
+   "upo magharibi kidogo ya Australia",
+   "upo mashariki kidogo ya Australia"
+  ],
+  [
+   "upasuaji rahisi wa athroskopi",
+   "upasuaji rahisi wa laparoskopi"
+  ],
+  [
+   "na kumla iguana, mjusi",
+   "na kumla goanna, mjusi"
+  ],
+  [
+   "kisiwa kilekile cha Dominica",
+   "kisiwa kilekile cha Hispaniola"
+  ],
+  [
+   "kuingia Shule ya Kiebrania",
+   "kuingia Hebrew Academy"
+  ],
+  [
+   "Ніккі Круза, автора книжки «The Cross and the Switchblade»,",
+   "Ніккі Круза, чию історію розказано в книжці «The Cross and the Switchblade»,"
+  ],
+  [
+   "Гіллель і Шімей",
+   "Гіллель і Шаммай"
+  ],
+  [
+   "статуя Христо Рей (Христос Цар)",
+   "статуя Кристо Редентор (Христос-Спаситель)"
+  ],
+  [
+   "трохи на захід від Австралії",
+   "трохи на схід від Австралії"
+  ],
+  [
+   "нескладну артроскопічну операцію",
+   "нескладну лапароскопічну операцію"
+  ],
+  [
+   "з’їли ігуану — велику ящірку",
+   "з’їли гоанну — велику ящірку"
+  ],
+  [
+   "на тому самому острові Домініка,",
+   "на тому самому острові Еспаньйола,"
+  ],
+  [
+   "з дверима до єврейської школи",
+   "з дверима до Hebrew Academy"
+  ],
+  [
+   "Nicky Cruz, tác giả cuốn “The Cross and the Switchblade,”",
+   "Nicky Cruz, người có câu chuyện được kể trong cuốn “The Cross and the Switchblade,”"
+  ],
+  [
+   "Hillel và Shimei",
+   "Hillel và Shammai"
+  ],
+  [
+   "Christo Rey (Chúa Cứu Thế Là Vua)",
+   "Cristo Redentor (Chúa Cứu Thế)"
+  ],
+  [
+   "ngay phía tây nước Úc",
+   "ngay phía đông nước Úc"
+  ],
+  [
+   "chính hòn đảo Dominica,",
+   "chính hòn đảo Hispaniola,"
+  ],
+  [
+   "dẫn vào Trường Hê-bơ-rơ",
+   "dẫn vào Học viện Hê-bơ-rơ"
+  ],
+  [
+   "《十字架与弹簧刀》的作者尼基·克鲁兹",
+   "《十字架与弹簧刀》一书的主人公尼基·克鲁兹"
+  ],
+  [
+   "“基督君王”雕像",
+   "“救世基督”雕像"
+  ],
+  [
+   "就在澳大利亚以西不远",
+   "就在澳大利亚以东不远"
+  ],
+  [
+   "找到了一只鬣蜥",
+   "找到了一只巨蜥"
+  ],
+  [
+   "通往希伯来学校的门",
+   "通往希伯来学院的门"
+  ]
+ ]
+}
