@@ -157,7 +157,7 @@ export function bookTimeLeft(minutes: number): string {
  * "140 min left in chapter" next to "15 hr 44 min left in book").
  */
 export function chapterTimeLeft(minutes: number): string {
-	if (minutes < 60) return `${minutes} ${i18n.t('progress.minLeft')}`;
+	if (minutes < 60) return i18n.unit('progress.minLeft', minutes);
 	return durationLabel(minutes, {
 		min: 'progress.minLeft',
 		hr: 'progress.chapterHr',
@@ -220,7 +220,7 @@ export function chapterNameIn(
 
 /** "9 chapters" / "1 chapter". */
 export function chapterCount(n: number): string {
-	return `${n} ${i18n.tn(n, 'book.chapterOne', 'book.chaptersMany')}`;
+	return i18n.count(n, 'book.chapterOne', 'book.chaptersMany');
 }
 
 /**
@@ -264,6 +264,14 @@ export const HEADER_OFFSET = 64;
  */
 export function prefersReducedMotion(): boolean {
 	return window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
+}
+
+/** The `behavior` for a scroll the app starts itself: smooth, unless the reader
+ *  asked for less motion. The CSS kill switch in app.css cannot reach these —
+ *  a `behavior` passed to scrollTo/scrollIntoView overrides `scroll-behavior`
+ *  — so every one asks here (`reducedMotion.test.ts` holds them to it). */
+export function scrollBehavior(): ScrollBehavior {
+	return prefersReducedMotion() ? 'auto' : 'smooth';
 }
 
 /**

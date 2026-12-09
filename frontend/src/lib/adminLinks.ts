@@ -12,18 +12,10 @@ import type { CatalogKind } from './adminCatalog';
 export type AdminWorkKind = 'book' | 'sermon';
 
 export const adminWorkHref = (kind: AdminWorkKind, slug: string): string =>
-	`/admin/${kind}s/${encodeURIComponent(slug)}`;
+	`/content/${kind}s/${encodeURIComponent(slug)}`;
 
-/** One admin inventory list (`/admin/books`, `/admin/authors`, …), searched
+/** One admin inventory list (`/content/books`, `/content/authors`, …), searched
  *  for `q` — the palette's way to an item whose kind has no admin page of its
  *  own. (A type-only import: erased at build, so the bundle point above holds.) */
 export const adminListHref = (kind: CatalogKind, q: string): string =>
-	`/admin/${kind}?q=${encodeURIComponent(q)}`;
-
-/** One translation open in the review queue, its side-by-side panel showing
- *  (the queue opens the item `slug` names). */
-export const adminReviewHref = (
-	kind: 'book' | 'sermon' | 'bio',
-	slug: string,
-	language: string
-): string => `/admin/review?${new URLSearchParams({ kind, language, slug })}`;
+	`/content/${kind}?q=${encodeURIComponent(q)}`;

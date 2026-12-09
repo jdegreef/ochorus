@@ -9,7 +9,8 @@
   "language": "fr",
   "title": "Ils étaient jeunes – Livre 1 : Appelés",
   "subtitle": "Six personnes qui ont rencontré Dieu à l’adolescence",
-  "cover_title": "Ils étaient jeunes",
+  "cover_title": "Appelés",
+  "cover_byline": "Ils étaient jeunes",
   "description": "Six histoires vraies, pour les lecteurs de 13 à 17 ans, de personnes qui ont rencontré Dieu avant d’être adultes : un garçon de quinze ans qui, en pleine tempête de neige, entra par hasard dans la mauvaise chapelle ; un adolescent mohegan au temps du Grand Réveil ; un étudiant populaire d’Édimbourg bouleversé par la mort de son frère ; un garçon de ferme laitière à une réunion sous chapiteau ; un étudiant japonais poussé à signer un engagement auquel il ne croyait pas ; et un esclave de dix-sept ans dans le Delaware. Le premier livre d’Ils étaient jeunes.",
   "about_html": "<p>Ils étaient jeunes est une série originale d’Ochorus, faite d’histoires vraies pour les lecteurs de 13 à 17 ans. Chaque personne qu’on y rencontre a été un jour un adolescent qui n’était pas sûr de Dieu. Son verset est 1 Timothée 4:12 : « Que personne ne méprise ta jeunesse. » Chaque chapitre raconte une vie en entier, en s’attardant sur les années d’adolescence, quand l’histoire a basculé, puis la suit jusqu’à la fin.</p><p>Le Livre 1, « Appelés », réunit six personnes venues à la foi à l’adolescence. Charles Spurgeon, à quinze ans, entendit un prédicateur de remplacement dans une chapelle bloquée par la neige à Colchester. Samson Occom, un adolescent mohegan, entendit les prédicateurs du Grand Réveil dans le Connecticut, et devint ensuite pasteur auprès de son propre peuple. Robert Murray M’Cheyne, un étudiant populaire d’Édimbourg, se tourna vers Dieu après la mort de son frère aîné. Billy Graham, un garçon de ferme plus intéressé par le base-ball, alla à une réunion sous chapiteau en 1934. Kanzo Uchimura fut poussé à signer un engagement de foi dans un collège de Sapporo, puis découvrit que c’était vrai. Richard Allen, esclave dans le Delaware, rencontra Christ à dix-sept ans, et fonda plus tard l’Église épiscopale méthodiste africaine.</p><p>Les histoires sont vraies, et nous avons essayé de ne rien y ajouter. Chacune se termine par les propres mots de la personne, quatre questions pour réfléchir, et une piste pour continuer à lire : ses propres livres et sermons quand la bibliothèque les a, et sa biographie sinon. Elles parlent avec honnêteté de l’esclavage, du racisme, du deuil et de la pression, et elles se prêtent bien à une lecture et une discussion en groupe de jeunes.</p>",
   "qa": [
@@ -39,7 +40,7 @@
    }
   ],
   "publication_year": 2026,
-  "source_type": "ai_unreviewed",
+  "source_type": "ai_translation",
   "source_url": "",
   "attribution": "© Ochorus. Un original Ochorus, écrit pour les adolescents, libre à lire et à partager. Les histoires sont vraies ; la manière de les raconter est la nôtre. Les citations bibliques de cette édition française sont tirées de la version Louis Segond (1910), qui est dans le domaine public, sauf quand une histoire donne les mots qu’une personne a entendus ou lus à son époque.",
   "cover_url": "/covers/art/they-were-young-1.jpg",

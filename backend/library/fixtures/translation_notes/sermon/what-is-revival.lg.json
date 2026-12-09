@@ -1,0 +1,33 @@
+{
+ "kind": "sermon",
+ "slug": "what-is-revival",
+ "language": "lg",
+ "job_issue": 8596,
+ "references": [
+  {
+   "reference": "Isaiah 6:5",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Acts 2:12",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  },
+  {
+   "reference": "Acts 2:2",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  }
+ ]
+}

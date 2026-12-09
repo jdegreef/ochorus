@@ -26,24 +26,24 @@ class AdminTeamTests(TestCase):
         # GET options
         res = self.client.get("/api/admin/team/")
         self.assertEqual(res.status_code, 200)
-        self.assertIn("reviewer", res.data["roles"])
+        self.assertIn("contributor", res.data["roles"])
         self.assertEqual(
             [r["code"] for r in res.data["role_info"]], list(res.data["roles"])
         )
         self.assertTrue(all(r["label"] and r["summary"] for r in res.data["role_info"]))
         self.assertEqual(res.data["members"], [])
 
-        # Grant the reviewer preset scoped to Spanish.
+        # Grant the contributor preset scoped to Spanish.
         res = self.client.post(
             "/api/admin/team/",
-            {"email": "Rev@Ochorus.com", "role": "reviewer", "languages": ["es"]},
+            {"email": "Rev@Ochorus.com", "role": "contributor", "languages": ["es"]},
             format="json",
         )
         self.assertEqual(res.status_code, 201)
         self.assertEqual(res.data["email"], "rev@ochorus.com")  # normalised
-        review = next(s for s in res.data["scopes"] if s["capability"] == "review")
-        self.assertEqual(review["verb"], AdminVerb.ACT)
-        self.assertEqual(review["languages"], ["es"])
+        translate = next(s for s in res.data["scopes"] if s["capability"] == "translate")
+        self.assertEqual(translate["verb"], AdminVerb.SUGGEST)
+        self.assertEqual(translate["languages"], ["es"])
         self.assertEqual(AdminAction.objects.latest("id").action, AdminAction.Action.ROLE_GRANT)
 
         # It shows up as a member, then revoke removes it.
@@ -66,7 +66,7 @@ class AdminTeamTests(TestCase):
     @override_settings(DEBUG=True, ADMIN_EMAILS={"super@ochorus.com"})
     def test_cannot_grant_to_a_super_admin(self):
         res = self.client.post(
-            "/api/admin/team/", {"email": "super@ochorus.com", "role": "reviewer"}, format="json"
+            "/api/admin/team/", {"email": "super@ochorus.com", "role": "contributor"}, format="json"
         )
         self.assertEqual(res.status_code, 409)
 
@@ -80,7 +80,7 @@ class AdminTeamTests(TestCase):
         # "Restrict, but pick nothing" must deny — never silently widen to all.
         res = self.client.post(
             "/api/admin/team/",
-            {"email": "a@b.com", "role": "reviewer", "languages": []},
+            {"email": "a@b.com", "role": "contributor", "languages": []},
             format="json",
         )
         self.assertEqual(res.status_code, 400)
@@ -104,12 +104,12 @@ class AdminTeamTests(TestCase):
             username="66666666-6666-6666-6666-666666666666", email="helper@ochorus.com"
         )
         AdminGrant.objects.create(
-            email="helper@ochorus.com", capability=AdminCapability.REVIEW, verb=AdminVerb.APPROVE
+            email="helper@ochorus.com", capability=AdminCapability.TRANSLATE, verb=AdminVerb.APPROVE
         )
         self.client.force_authenticate(user=user, token=VERIFIED)
         self.assertIn(self.client.get("/api/admin/team/").status_code, (401, 403))
         self.assertIn(
-            self.client.post("/api/admin/team/", {"email": "x@y.com", "role": "reviewer"}, format="json").status_code,
+            self.client.post("/api/admin/team/", {"email": "x@y.com", "role": "contributor"}, format="json").status_code,
             (401, 403),
         )
 
@@ -131,12 +131,12 @@ class AdminTeamRoleLifecycleTests(TestCase):
             "/api/admin/team/", {"email": "a@b.com", "role": "language_admin", "languages": ["lg"]}, format="json"
         )
         AdminGrant.objects.create(email="a@b.com", capability=AdminCapability.USERS, verb=AdminVerb.VIEW)
-        self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "reviewer", "languages": ["es"]}, format="json")
+        self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "contributor", "languages": ["es"]}, format="json")
         caps = set(AdminGrant.objects.filter(email="a@b.com").values_list("capability", flat=True))
         self.assertNotIn(AdminCapability.PUBLISH, caps)
         self.assertNotIn(AdminCapability.FEEDBACK, caps)
         self.assertIn(AdminCapability.USERS, caps)  # a single-capability grant survives
-        self.assertEqual(self._member("a@b.com")["roles"], ["reviewer"])
+        self.assertEqual(self._member("a@b.com")["roles"], ["contributor"])
 
     @override_settings(DEBUG=True)
     def test_a_grant_older_than_its_preset_is_reported_and_regrant_fixes_it(self):
@@ -158,9 +158,9 @@ class AdminTeamRoleLifecycleTests(TestCase):
 
     @override_settings(DEBUG=True)
     def test_mixed_languages_give_no_single_regrant(self):
-        self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "reviewer", "languages": ["es"]}, format="json")
+        self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "contributor", "languages": ["es"]}, format="json")
         AdminGrant.objects.filter(email="a@b.com", capability=AdminCapability.AUDIT).update(languages="fr")
-        AdminGrant.objects.filter(email="a@b.com", capability=AdminCapability.REVIEW).delete()
+        AdminGrant.objects.filter(email="a@b.com", capability=AdminCapability.TRANSLATE).delete()
         self.assertEqual(self._member("a@b.com")["outdated"][0]["languages"], None)
 
     @override_settings(DEBUG=True)
@@ -168,8 +168,8 @@ class AdminTeamRoleLifecycleTests(TestCase):
         # Mixed languages, a stale role, two roles and a single grant: re-applying
         # roles would change every one of these; a restore must not.
         scopes = [
-            {"capability": "audit", "verb": "view", "languages": ["*"], "role": "reviewer"},
-            {"capability": "review", "verb": "act", "languages": ["es"], "role": "reviewer"},
+            {"capability": "audit", "verb": "view", "languages": ["*"], "role": "contributor"},
+            {"capability": "translate", "verb": "suggest", "languages": ["es"], "role": "contributor"},
             {"capability": "publish", "verb": "act", "languages": ["lg"], "role": "language_admin"},
             {"capability": "users", "verb": "view", "languages": ["*"], "role": ""},
         ]
@@ -181,7 +181,7 @@ class AdminTeamRoleLifecycleTests(TestCase):
 
     @override_settings(DEBUG=True)
     def test_bad_restore_changes_nothing(self):
-        self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "reviewer", "languages": ["es"]}, format="json")
+        self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "contributor", "languages": ["es"]}, format="json")
         before = list(AdminGrant.objects.filter(email="a@b.com").values_list("capability", "verb"))
         for bad in ([], "x", [{"capability": "bogus", "verb": "act", "languages": ["es"], "role": ""}]):
             res = self.client.post("/api/admin/team/", {"email": "a@b.com", "restore": bad}, format="json")
@@ -191,14 +191,14 @@ class AdminTeamRoleLifecycleTests(TestCase):
     @override_settings(DEBUG=True)
     def test_a_role_change_records_what_it_removed(self):
         self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "language_admin", "languages": ["lg"]}, format="json")
-        res = self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "reviewer", "languages": ["lg"]}, format="json")
+        res = self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "contributor", "languages": ["lg"]}, format="json")
         self.assertIn("publish", res.data["removed"])
         self.assertIn("publish", AdminAction.objects.latest("id").detail["removed"])
 
     @override_settings(DEBUG=True)
     def test_a_single_grant_over_a_role_capability_is_not_drift(self):
-        self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "reviewer", "languages": ["es"]}, format="json")
-        self.client.post("/api/admin/team/", {"email": "a@b.com", "capability": "review", "verb": "approve"}, format="json")
+        self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "contributor", "languages": ["es"]}, format="json")
+        self.client.post("/api/admin/team/", {"email": "a@b.com", "capability": "translate", "verb": "approve"}, format="json")
         self.assertEqual(self._member("a@b.com")["outdated"], [])
 
 
@@ -259,7 +259,7 @@ class AdminTeamActivityTests(TestCase):
 
         from accounts.models import UserProfile
 
-        self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "reviewer", "languages": ["es"]}, format="json")
+        self.client.post("/api/admin/team/", {"email": "a@b.com", "role": "contributor", "languages": ["es"]}, format="json")
         m = self._member("a@b.com")
         self.assertIsNone(m["last_seen_at"])
         self.assertIsNotNone(m["granted_at"])
@@ -274,13 +274,13 @@ class AdminTeamActivityTests(TestCase):
         post = lambda data: self.client.post("/api/admin/team/", data, format="json")  # noqa: E731
         post({"email": "a@b.com", "role": "language_admin", "languages": ["lg"]})
         scopes = self._member("a@b.com")["scopes"]
-        post({"email": "a@b.com", "role": "reviewer", "languages": ["lg"]})
+        post({"email": "a@b.com", "role": "contributor", "languages": ["lg"]})
         self.client.delete("/api/admin/team/?email=a@b.com")
         post({"email": "a@b.com", "restore": scopes})
 
         history = self._member("a@b.com")["history"]
         self.assertEqual([h["kind"] for h in history], ["restore", "revoke", "grant", "grant"])
-        self.assertEqual(history[2]["role"], "reviewer")
+        self.assertEqual(history[2]["role"], "contributor")
         self.assertIn("publish", history[2]["removed"])
 
     @override_settings(DEBUG=True)
@@ -290,7 +290,7 @@ class AdminTeamActivityTests(TestCase):
         from django.utils import timezone
 
         post = lambda data: self.client.post("/api/admin/team/", data, format="json")  # noqa: E731
-        post({"email": "a@b.com", "role": "reviewer", "languages": ["es"]})
+        post({"email": "a@b.com", "role": "contributor", "languages": ["es"]})
         long_ago = timezone.now() - datetime.timedelta(days=200)
         AdminAction.objects.filter(target="user:a@b.com").update(at=long_ago)
         scopes = self._member("a@b.com")["scopes"]
@@ -299,7 +299,7 @@ class AdminTeamActivityTests(TestCase):
         self.assertEqual(self._member("a@b.com")["granted_at"], long_ago)
 
         for _ in range(12):
-            post({"email": "a@b.com", "role": "reviewer", "languages": ["es"]})
+            post({"email": "a@b.com", "role": "contributor", "languages": ["es"]})
         history = self._member("a@b.com")["history"]
         self.assertEqual(len(history), 10)
         self.assertEqual(len({h["id"] for h in history}), 10)

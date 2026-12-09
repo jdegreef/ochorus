@@ -9,7 +9,8 @@
   "language": "fr",
   "title": "Ancré – 30 jours avec Dieu pour les ados – Livre 2",
   "subtitle": "La vraie vie : la foi pour l’esprit, l’écran, le cœur et la maison",
-  "cover_title": "Ancré",
+  "cover_title": "La vraie vie",
+  "cover_byline": "Ancré",
   "description": "Trente méditations quotidiennes pour les lecteurs de 13 à 17 ans sur la vraie vie : l’inquiétude, la peur, la colère et la pression d’être parfait ; le téléphone, les jeux, la cruauté en ligne, les crushs et les relations amoureuses ; et les conflits à la maison, le divorce, le deuil, l’échec et les secrets qu’on porte. Chaque jour propose un passage de la Bible, un enseignement honnête, une question, une chose à faire, une prière, et un renvoi vers un classique de la bibliothèque pour aller plus loin. Le deuxième livre de la série Ancré.",
   "about_html": "<p>Ancré est une série originale de méditations d’Ochorus pour les lecteurs de 13 à 17 ans, et voici son deuxième livre. Le Livre 1 se demandait si la foi est vraie et qui nous sommes en Christ. Le Livre 2 emmène cette foi dans les lieux où un adolescent vit vraiment : sa propre tête, son téléphone, ses amitiés et sa maison.</p><p>Il comporte trois parties de dix jours. « Mon esprit » parle de l’inquiétude, de la peur, des pensées qui ne partent pas, du perfectionnisme, de la colère, de la jalousie, de l’ennui, de l’image du corps et du repos. « Mes écrans et mon cœur » parle de qui commande le téléphone, de ce qui remplit l’esprit, des jeux, de la cruauté en ligne, des influenceurs, des crushs, des relations amoureuses, des ruptures et des histoires entre amis. « Mes proches et ma douleur » parle des conflits à la maison, des parents qui se séparent, des frères et sœurs, du pardon donné et demandé, du deuil, de l’échec, des secrets qu’on porte et de l’envie d’avoir toujours plus.</p><p>Les jours difficiles parlent franchement et invitent les lecteurs à se tourner vers un parent ou un adulte de confiance. Chaque jour se termine par « Pour aller plus loin » : un chapitre d’un classique de la bibliothèque Ochorus. Dans cette édition française, les citations bibliques sont tirées de la version Louis Segond (1910), et le Livre 2 peut se lire sans le Livre 1.</p>",
   "qa": [
@@ -39,7 +40,7 @@
    }
   ],
   "publication_year": 2026,
-  "source_type": "ai_unreviewed",
+  "source_type": "ai_translation",
   "source_url": "",
   "attribution": "© Ochorus. Un original Ochorus, écrit pour les adolescents, libre à lire et à partager. Les citations bibliques de cette édition française sont tirées de la version Louis Segond (1910), qui est dans le domaine public.",
   "cover_url": "/covers/art/anchored-2.jpg",

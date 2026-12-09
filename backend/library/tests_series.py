@@ -11,7 +11,7 @@ from __future__ import annotations
 
 from django.test import TestCase
 
-from .cover_face import COVER_AUTHOR_FIELDS, COVER_FACE_FIELDS
+from .cover_face import COVER_AUTHOR_FIELDS, COVER_FACE_DERIVED, COVER_FACE_FIELDS
 from .models import Author, Book, BookPerson, Chapter, Series, SeriesTranslation
 from .serializers import BookDetailSerializer, series_block
 
@@ -185,7 +185,7 @@ class SeriesViewTests(TestCase):
         self.assertEqual([c["slug"] for c in bfg["covers"]], ["bfg-1", "bfg-2", "bfg-3", "bfg-4"])
         # A tile carries what its thumbnail's type needs (cover_face), not the card.
         self.assertEqual(
-            set(bfg["covers"][0]), {"kind", "author", *COVER_FACE_FIELDS}
+            set(bfg["covers"][0]), {"kind", "author", *COVER_FACE_FIELDS, *COVER_FACE_DERIVED}
         )
         self.assertEqual(set(bfg["covers"][0]["author"]), set(COVER_AUTHOR_FIELDS))
         self.assertEqual(kt_row["book_count"], 1)

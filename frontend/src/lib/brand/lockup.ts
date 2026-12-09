@@ -27,3 +27,13 @@ const inner = lockup
 /** The `<symbol>` markup, injected once by BrandSprite. `fill="currentColor"`
  *  so each `<use>` takes the surrounding text colour. */
 export const LOCKUP_SYMBOL = `<symbol id="${LOCKUP_SYMBOL_ID}" viewBox="${LOCKUP_VIEWBOX}" fill="currentColor">${inner}</symbol>`;
+
+/** The book-and-quill alone (no name), for BrandGlyph's small bold cut. Its
+ *  <symbol> lives in $lib/brand/markSymbol, which BrandSprite loads after
+ *  mount: only a few small, late-drawn marks use it, so its ~2.7 KB of path
+ *  stays out of what every page downloads first. */
+export const MARK_SYMBOL_ID = 'ochorus-mark';
+
+/** The clip-paths QuillLoader splits the mark with (BrandSprite defines them). */
+export const QUILL_CLIP_ID = 'ochorus-quill-clip';
+export const BOOK_CLIP_ID = 'ochorus-book-clip';

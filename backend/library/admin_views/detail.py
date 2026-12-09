@@ -19,7 +19,6 @@ from ..models import (
     Book,
     Plan,
     Quote,
-    ReviewOutcome,
     Sermon,
     TopicSermon,
 )
@@ -387,8 +386,8 @@ class AdminSermonDetailView(APIView):
 
     The sermon counterpart to :class:`AdminBookDetailView`, minus chapters — a
     sermon is a single body, so each language row carries its metadata, its
-    study material (summary, main points, Q&A), an opening excerpt, its quotes
-    and review state, and the publish state the toggle acts on. The work as a
+    study material (summary, main points, Q&A), an opening excerpt, its quotes,
+    and the publish state the toggle acts on. The work as a
     whole carries its topics and the languages it is still missing. English is
     listed first.
     """
@@ -409,11 +408,6 @@ class AdminSermonDetailView(APIView):
             .annotate(n=Count("pk"))
             .values_list("sermon__language", "n")
         )
-        reviews = {
-            r.language: r
-            for r in ReviewOutcome.objects.filter(kind=ReviewOutcome.Kind.SERMON, slug=slug)
-        }
-
         def excerpt(text: str) -> str:
             from ..search import to_word_end
 
@@ -421,17 +415,6 @@ class AdminSermonDetailView(APIView):
             if len(text) <= self.EXCERPT_CHARS:
                 return text
             return f"{to_word_end(text, self.EXCERPT_CHARS, 0)}…"
-
-        def review(language: str) -> dict | None:
-            r = reviews.get(language)
-            if r is None:
-                return None
-            return {
-                "outcome": r.outcome,
-                "confirmed": r.confirmed_at is not None,
-                "note": r.note,
-                "decided_at": r.decided_at.isoformat(),
-            }
 
         languages = [
             {
@@ -449,7 +432,6 @@ class AdminSermonDetailView(APIView):
                 "study_questions": s.study_questions or [],
                 "excerpt": excerpt(s.body_text),
                 "quotes": quotes.get(s.language, 0),
-                "review": review(s.language),
                 "created_at": s.created_at.isoformat(),
                 "updated_at": s.updated_at.isoformat() if s.updated_at else None,
             }

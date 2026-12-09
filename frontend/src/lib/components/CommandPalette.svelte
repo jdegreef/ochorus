@@ -8,6 +8,7 @@
 		SERIES_DEST,
 		AUDIENCE_DESTS,
 		ORIGINALS_DEST,
+		newFaithDests,
 		AZ_INDEX_DEST,
 		hubDests
 	} from '$lib/contentNav';
@@ -52,6 +53,7 @@
 		...primaryNav(getLang()).map((d) => ({ href: d.href, label: t(d.labelKey) })),
 		{ href: SERIES_DEST.href, label: t(SERIES_DEST.labelKey) },
 		...AUDIENCE_DESTS.map((d) => ({ href: d.href, label: t(d.labelKey) })),
+		...newFaithDests(getLang()).map((d) => ({ href: d.href, label: t(d.labelKey) })),
 		{ href: AZ_INDEX_DEST.href, label: t(AZ_INDEX_DEST.labelKey) },
 		// The English-only hubs.
 		...hubDests(getLang()).map((d) => ({ href: d.href, label: t(d.labelKey) })),
@@ -155,7 +157,7 @@
 				? lang.available
 						.map((l) => ({ code: l.code, names: [nameOfLanguage(l.code, 'en') ?? l.name, l.name] }))
 						.filter((l) => l.code === term || l.names.some((n) => n.toLowerCase().includes(term)))
-						.map((l) => ({ key: 'admin:lang:' + l.code, kind: 'cmd', label: 'Admin', title: `Language: ${l.names[0]}`, meta: l.code, href: `/admin/languages/${l.code}` }))
+						.map((l) => ({ key: 'admin:lang:' + l.code, kind: 'cmd', label: 'Admin', title: `Language: ${l.names[0]}`, meta: l.code, href: `/languages/${l.code}` }))
 				: [];
 		return [...sections, ...languages];
 	});

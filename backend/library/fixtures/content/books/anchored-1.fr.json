@@ -9,7 +9,8 @@
   "language": "fr",
   "title": "Ancré – 30 jours avec Dieu pour les ados – Livre 1",
   "subtitle": "Est-ce vrai ? Qui suis-je ? Des questions honnêtes, et le Dieu qui y répond",
-  "cover_title": "Ancré",
+  "cover_title": "Est-ce vrai ?",
+  "cover_byline": "Ancré",
   "description": "Trente méditations quotidiennes pour les lecteurs de 13 à 17 ans, qui prennent au sérieux les grandes questions : Dieu existe-t-il ? Puis-je faire confiance à la Bible ? Jésus est-il vraiment ressuscité ? Qui suis-je quand mon fil d’actualité dit le contraire ? Et que coûte le fait de le suivre pour de vrai ? Chaque jour propose un passage de la Bible, un court enseignement honnête, une question, une chose à faire, une prière, et un classique de la bibliothèque pour aller plus loin. Le premier livre de la série Ancré.",
   "about_html": "<p>Ancré est une série originale de méditations d’Ochorus pour les lecteurs de 13 à 17 ans, l’étape suivante pour ceux qui ont passé l’âge d’Enracinés. Son image vient d’Hébreux 6:19 : « Cette espérance, nous la possédons comme une ancre de l’âme, sûre et solide ». Une ancre n’arrête pas la tempête. Elle tient le bateau pendant que la tempête passe, et l’adolescence apporte son lot de mauvais temps.</p><p>Le Livre 1 compte trois parties de dix jours. « Est-ce vrai ? » donne de vraies raisons de croire : le doute et Thomas, les arguments en faveur de Dieu, la Bible, l’histoire de Jésus et sa résurrection, la souffrance, la science, et l’affirmation que Jésus est le seul chemin. « Qui suis-je ? » se tourne vers l’identité : créé à l’image de Dieu, entièrement connu, l’écart entre le vrai toi et ton fil d’actualité, la comparaison, l’échec, l’anxiété, la solitude et l’appartenance. « Suivre Jésus pour de vrai » calcule le prix : tenir seul, la tentation, la pureté, ce que tu publies, les amis, les parents, la prière et entendre Dieu.</p><p>Chaque jour se termine par « Pour aller plus loin » : un chapitre d’un classique de la bibliothèque Ochorus, où des chrétiens qui se posaient les mêmes questions il y a longtemps ont trouvé leurs réponses, d’Augustin et Pascal jusqu’à Chesterton et Lewis. Les citations bibliques sont tirées de la version Louis Segond.</p>",
   "qa": [
@@ -39,7 +40,7 @@
    }
   ],
   "publication_year": 2026,
-  "source_type": "ai_unreviewed",
+  "source_type": "ai_translation",
   "source_url": "",
   "attribution": "© Ochorus. Un original Ochorus, écrit pour les adolescents, libre à lire et à partager. Les citations bibliques de cette édition française sont tirées de la version Louis Segond (1910), qui est dans le domaine public.",
   "cover_url": "/covers/art/anchored-1.jpg",

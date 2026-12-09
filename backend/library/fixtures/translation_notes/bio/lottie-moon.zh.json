@@ -1,0 +1,14 @@
+{
+    "kind": "bio",
+    "slug": "lottie-moon",
+    "language": "zh",
+    "job_issue": null,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Matthew 9:37-38",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        }
+    ]
+}

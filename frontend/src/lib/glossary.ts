@@ -114,5 +114,66 @@ const cut = CURATED.indexOf(FAITH_FROM);
 export const OLD_WORDS: string[] = cut > 0 ? CURATED.slice(0, cut) : [];
 export const FAITH_WORDS: string[] = cut > 0 ? CURATED.slice(cut) : [];
 
+/**
+ * "Ten words every new Christian should know": the great words of the gospel in
+ * the order they tell it (God's covenant, the Mediator, the atonement, and what
+ * it gives the believer). Editorial, so a list in code; a word dropped from the
+ * glossary is skipped rather than shown as a dead link.
+ */
+const TEN_WORDS = [
+	'covenant',
+	'mediator',
+	'atonement',
+	'propitiation',
+	'regeneration',
+	'justification',
+	'adoption',
+	'sanctification',
+	'intercession',
+	'providence'
+];
+export const KEY_WORDS: string[] = TEN_WORDS.filter(isGlossaryTerm);
+
+/**
+ * The index's find-as-you-type: words that begin with the query first, then
+ * words that contain it, then words whose definition uses it. Case-insensitive;
+ * an empty query matches nothing (the page shows the full A–Z instead).
+ */
+export function findTerms(query: string): string[] {
+	const q = query.trim().toLowerCase();
+	if (!q) return [];
+	const starts = GLOSSARY_TERMS.filter((t) => t.startsWith(q));
+	const contains = GLOSSARY_TERMS.filter((t) => !t.startsWith(q) && t.includes(q));
+	const seen = new Set([...starts, ...contains]);
+	const inDefinition = GLOSSARY_TERMS.filter(
+		(t) => !seen.has(t) && definitionOf(t).toLowerCase().includes(q)
+	);
+	return [...starts, ...contains, ...inDefinition];
+}
+
 /** The word of the day, the same for every reader on a date (`dayIndex`). */
 export const wordOfTheDay = (index: number): string => GLOSSARY_TERMS[index % GLOSSARY_TERMS.length];
+
+/**
+ * The glossary words a chapter uses, for the "Words in this chapter" links at
+ * its end — the crawlable path to the term pages, which the reader otherwise
+ * reaches only by tapping a word (`define.svelte.ts`). Doctrine first (the
+ * words people search the meaning of: "sanctification", "propitiation"), then
+ * the old English that fills a slot left over; each group by how often the
+ * chapter uses it. `text` is plain text, or HTML (tags are dropped).
+ */
+export function glossaryTermsIn(text: string, max = 5): string[] {
+	const counts = new Map<string, number>();
+	const plain = text.replace(/<[^>]*>/g, ' ').toLowerCase();
+	for (const word of plain.match(/[a-z][a-z'’-]*[a-z]|[a-z]/g) ?? []) {
+		const term = glossaryTermFor(word);
+		if (term) counts.set(term, (counts.get(term) ?? 0) + 1);
+	}
+	const faith = new Set(FAITH_WORDS);
+	const ranked = (inFaith: boolean) =>
+		[...counts.entries()]
+			.filter(([term]) => faith.has(term) === inFaith)
+			.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'en'))
+			.map(([term]) => term);
+	return [...ranked(true), ...ranked(false)].slice(0, max);
+}

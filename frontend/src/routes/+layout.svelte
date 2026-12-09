@@ -4,6 +4,7 @@
 	import { page } from '$app/stores';
 	import { afterNavigate, beforeNavigate, goto, onNavigate } from '$app/navigation';
 	import { flyCover, noteCoverTap } from '$lib/coverFlight';
+	import { turnChapter } from '$lib/chapterTurn';
 	import { midBook } from '$lib/midBook.svelte';
 	import { crossesLocale } from '$lib/localeNavigation';
 	import { theme } from '$lib/theme.svelte';
@@ -12,6 +13,7 @@
 	import { readerPrefs } from '$lib/readerPrefs.svelte';
 	import { siteFont } from '$lib/siteFont.svelte';
 	import { palette } from '$lib/palette.svelte';
+	import { readingGoal } from '$lib/readingGoal.svelte';
 	import { listen } from '$lib/listen.svelte';
 	import { browser } from '$app/environment';
 	import { API_BASE_URL, SITE_URL } from '$lib/config';
@@ -25,6 +27,7 @@
 	import { reportAiReferral } from '$lib/aiReferral';
 	import { initWebVitals, notePageView } from '$lib/webVitals';
 	import { install } from '$lib/install.svelte';
+	import { appNav } from '$lib/appNav.svelte';
 	import { localizeHref, getLocale, getTextDirection } from '$lib/paraglide/runtime';
 	import AccountMenu from '$lib/components/AccountMenu.svelte';
 	import QuickSettings from '$lib/components/QuickSettings.svelte';
@@ -36,7 +39,7 @@
 	import { lazyComponent, onIdle } from '$lib/lazyComponent.svelte';
 	import { signInSheet } from '$lib/signInSheet.svelte';
 	import { ONE_TAP_ENABLED } from '$lib/oneTap';
-	import { applyHeldPlanEmail } from '$lib/planEmail';
+	import { hasHeldPlanEmail } from '$lib/planEmailHeld';
 	import TabBar from '$lib/components/TabBar.svelte';
 	import Icon from '$lib/components/Icon.svelte';
 	import type { IconName } from '$lib/components/Icon.svelte';
@@ -52,7 +55,6 @@
 	import { BIBLE_PATH, isBibleBook } from '$lib/bible';
 	import BrandMark from '$lib/components/BrandMark.svelte';
 	import BrandSprite from '$lib/components/BrandSprite.svelte';
-	import PentecostFlames from '$lib/components/PentecostFlames.svelte';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
 	import { dismissable } from '$lib/actions/dismissable';
 	// Preload the primary Latin subsets of the two brand fonts (display + body).
@@ -103,6 +105,29 @@
 	// and One Tap (which waits seconds before asking anyway) — on idle after load.
 	const pwaToasts = lazyComponent(() => import('$lib/components/PwaToasts.svelte'));
 	const oneTap = lazyComponent(() => import('$lib/components/OneTap.svelte'));
+	// The logo's feast marks (Pentecost's flames, the Christmas star, the Easter
+	// lily) burn a few days a year, so their code, and the church calendar's,
+	// comes on idle, not with every page.
+	const logoMarks = lazyComponent(() => import('$lib/components/LogoMarks.svelte'));
+	// The installed app's own way around (no browser chrome there): the "•••"
+	// page menu and the edge swipe — never loaded on the website in a tab.
+	// The swipe is the home-screen web app's only: the native app's web view
+	// does it itself (iOS's back-forward gesture, Android's system Back).
+	let chrome = $state<typeof import('$lib/appChrome')>();
+	$effect(() => {
+		if (appNav.enabled && !embedded && !chrome) void import('$lib/appChrome').then((m) => (chrome = m));
+	});
+	// iOS only: there an installed web app has no back gesture at all; the
+	// native app's web view has its own, and Android's system Back already
+	// goes back (a page-level swipe beside the browser's own would step twice).
+	const withSwipe = $derived(!!chrome && !IS_APP && chrome.appleTouch && !embedded);
+	// "Back to reading" — on the website too: a detour out of a chapter loses
+	// the place in a browser tab just as easily. What notices the detour (and
+	// draws the pill) loads with the first reading surface.
+	let detour = $state<typeof import('$lib/readingDetour')>();
+	$effect(() => {
+		if (inReader && !detour) void import('$lib/readingDetour').then((m) => (detour = m));
+	});
 	$effect(() => {
 		if (paletteUi.open) commandPalette.load();
 	});
@@ -113,6 +138,7 @@
 		onIdle(() => {
 			if (embedded) return;
 			pwaToasts.load();
+			logoMarks.load();
 			if (auth.enabled && ONE_TAP_ENABLED) oneTap.load();
 		})
 	);
@@ -136,6 +162,19 @@
 		});
 	}
 
+	// Chinese, Japanese and Korean fonts are not in the app's bundle: fetch the
+	// packs this phone needs ($lib/cjkFonts) — the locale's, the phone's own
+	// language's, every downloaded book's — at launch and as the locale changes
+	// (it does nothing for a navigation that keeps the locale). App only; the
+	// website links fonts-<lang>.css instead.
+	if (IS_APP) {
+		$effect(() => {
+			const locale = getLocale();
+			void $page.url.pathname;
+			void import('$lib/cjkFonts').then((m) => m.startCjkFonts(locale));
+		});
+	}
+
 	// ⌘K / Ctrl+K toggles the palette from anywhere. It lives here rather than
 	// in CommandPalette so the very first press works before the palette's code
 	// has loaded; flipping the flag is what loads it.
@@ -149,6 +188,18 @@
 	}
 
 	onMount(() => {
+		// The first visit's logo ink-in (app.html sets data-ink): once it has
+		// played, drop the flag, or the nav re-inks every time it mounts again
+		// (back from a chapter, out of focus mode).
+		const de = document.documentElement;
+		if (de.hasAttribute('data-ink')) {
+			const inked = (e: AnimationEvent) => {
+				if (e.animationName !== 'brand-ink') return;
+				de.removeAttribute('data-ink');
+				document.removeEventListener('animationend', inked);
+			};
+			document.addEventListener('animationend', inked);
+		}
 		theme.init(embedded ? embedTheme($page.url.searchParams.get('theme')) : undefined);
 		siteFont.init();
 		palette.init();
@@ -167,13 +218,16 @@
 		// LCP + TTFB (`Page load`); loads after idle, off with analytics — see $lib/webVitals.
 		initWebVitals(getLocale());
 		if (!embedded) install.init();
+		if (!embedded) appNav.init();
 	});
 
 	// A plan's daily email asked for while signed out is turned on here, the
-	// moment an account exists, however it arrived ($lib/planEmail).
+	// moment an account exists, however it arrived ($lib/planEmail). Loaded only
+	// when a choice is held, so the plan schedules stay out of every page's bundle.
 	$effect(() => {
 		// untrack: applying writes the plan schedules, which this shouldn't depend on.
-		if (auth.user) untrack(applyHeldPlanEmail);
+		if (auth.user && untrack(hasHeldPlanEmail))
+			void import('$lib/planEmail').then((m) => m.applyHeldPlanEmail());
 	});
 
 	// A navigation into another locale must be a full document load: the
@@ -185,6 +239,11 @@
 	// stops a hover preload running the target's load in the wrong locale.
 	beforeNavigate(({ from, to, type, cancel }) => {
 		midBook.navigated();
+		// The page being left, named for the Back button that will return to it.
+		appNav.leaving(
+			document.querySelector('main h1')?.textContent || document.title
+		);
+		detour?.noteDetour(from, to, type, $page.data);
 		// The church widget's document may sit in any site's frame (render.yaml
 		// lets only [/<lang>]/embed/* be framed). A client-side hop out of it —
 		// an error page's link, say — would bring the full site, sign-in
@@ -210,10 +269,14 @@
 	// A tapped cover flies into the book page it opens ($lib/coverFlight;
 	// the tap is noted by <svelte:document> below).
 	onNavigate(flyCover);
+	onNavigate(turnChapter);
 
 	// Leaving a chapter is the safe moment to take a waiting app update.
-	afterNavigate(({ from, to }) => {
+	afterNavigate(({ from, to, type }) => {
 		pwa.navigated();
+		appNav.arrived(type);
+		rememberSection(to?.url);
+		if (isReaderRoute(to?.route.id ?? null)) appNav.detour = null;
 		notePageView(to?.route.id);
 		// Focus mode hides this layout's nav and footer, and only the reading
 		// surfaces carry a way out of it (FocusExit, Escape). It was never reset,
@@ -246,6 +309,7 @@
 		// touch the values so the effect tracks them
 		void theme.current;
 		void palette.current;
+		void readingGoal.perWeek;
 		void readerPrefs.own.scale;
 		void listen.ownRate;
 		void listen.voiceURI;
@@ -309,6 +373,26 @@
 		].map((d) => ({ ...d, active: isActive(d.path) }))
 	);
 	const navMoreActive = $derived(navMore.some((d) => d.active));
+
+	// Sections remember the page you left them on: in the app, tapping Books
+	// from Sermons returns to the book you were on; tapping Books while in
+	// Books goes to its front page (the link's own href).
+	function rememberSection(url: URL | undefined) {
+		// Not a chapter or sermon: a section returns to a shelf page, not into
+		// the text (the reader keeps its own place, and Continue offers it).
+		if (!url || isReaderRoute($page.route.id)) return;
+		for (const item of NAV) {
+			if (item.href !== '/' && isActive(item.href)) appNav.rememberSection(item.href, url.pathname + url.search);
+		}
+	}
+	function onSectionClick(e: MouseEvent, href: string) {
+		navOpen = false;
+		if (href === '/' || e.metaKey || e.ctrlKey || e.shiftKey) return;
+		const target = appNav.sectionTarget(href, isActive(href));
+		if (!target) return;
+		e.preventDefault();
+		void goto(target);
+	}
 
 	// Mobile nav drawer (collapsed behind a hamburger on small screens).
 	let navOpen = $state(false);
@@ -410,7 +494,7 @@
 	]}; --pw: {pageWidth.rem}rem; {appnavH}padding-bottom: var(--tabbar-h, 0px)"
 >
 	<a href="#main" class="skip-link">{t('a11y.skipToContent')}</a>
-	<!-- Defines the Ochorus wordmark <symbol> once; every BrandMark <use>s it. -->
+	<!-- Defines the logo <symbol>s once; every BrandMark / BrandGlyph <use>s one. -->
 	<BrandSprite />
 	{#if siteChrome}
 		<nav
@@ -420,8 +504,12 @@
 			use:dismissable={{ open: navOpen, onDismiss: () => (navOpen = false) }}
 		>
 			<div class="appnav-inner chrome-col">
+			<div class="navstart">
+			<!-- The installed app's Back (AppBackButton; none in a browser tab). -->
+			{#if chrome}<chrome.BackButton />{/if}
 			<!-- No separate wordmark: the logo carries "Ochorus" in the artwork. -->
-			<a class="brand" href={localizeHref('/')}><BrandMark height={42} /><PentecostFlames /></a>
+			<a class="brand" href={localizeHref('/')}><BrandMark height="calc(42px * var(--brand-k, 1))" />{#if logoMarks.component}<logoMarks.component />{/if}</a>
+			</div>
 			<button
 				class="navtoggle"
 				aria-label={t('a11y.menu')}
@@ -447,7 +535,7 @@
 							aria-current={isActive(item.href) ? 'page' : undefined}
 							data-section={item.section}
 							data-home={item.href === '/' ? '' : undefined}
-							onclick={() => (navOpen = false)}><Icon name={item.icon} />{item.label}</a
+							onclick={(e) => onSectionClick(e, item.href)}><Icon name={item.icon} />{item.label}</a
 						>
 					{/each}
 				</div>
@@ -487,6 +575,7 @@
 						title={t('nav.search')}
 					>
 						<Icon name="search" size={18} />
+						<span class="navsearch-label" aria-hidden="true">{t('nav.search')}</span>
 						<kbd class="navsearch-kbd" aria-hidden="true">{searchKbd}</kbd>
 					</button>
 					<!-- No language control here, deliberately. Switching locale lives in
@@ -505,6 +594,7 @@
 					<!-- Quick settings: gear opens a theme + reading-width popover (the
 					     full Settings page is still linked from the account menu). -->
 					<QuickSettings />
+					{#if chrome}<chrome.PageMenu />{/if}
 					<AccountMenu />
 			</div>
 			</div>
@@ -523,6 +613,8 @@
 {#if withTabBar}
 	<TabBar />
 {/if}
+{#if siteChrome && appNav.detour && detour}<detour.ReadingReturn />{/if}
+{#if chrome && withSwipe}<chrome.EdgeSwipe disabled={inReader} />{/if}
 {#if commandPalette.component}<commandPalette.component />{/if}
 {#if pwaToasts.component}<pwaToasts.component />{/if}
 {#if auth.enabled && signInSheetUi.component}<signInSheetUi.component />{/if}

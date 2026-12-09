@@ -2,7 +2,7 @@
 	import Arrow from '$lib/components/Arrow.svelte';
 	import { toBookTile, type BookSummary } from '$lib/library-public';
 	import { SITE_URL } from '$lib/config';
-	import { jsonLd, breadcrumbLd, hreflangFor, absUrl, publisherLd } from '$lib/seo';
+	import { jsonLd, breadcrumbLd, hreflangFor, hreflangTag, absUrl, publisherLd } from '$lib/seo';
 	import { localizeHref } from '$lib/href';
 	import { i18n } from '$lib/i18n.svelte';
 	import { lang, localeName } from '$lib/lang.svelte';
@@ -58,7 +58,7 @@
 	const visibleBooks = (books: BookSummary[]) =>
 		books.length > SERIES_ROW_COVERS ? books.slice(0, SERIES_ROW_COVERS - 1) : books;
 	const totalWords = $derived(shelf.books.reduce((n, b) => n + (b.word_count ?? 0), 0));
-	const count = (n: number, one: string, many: string) => `${n} ${i18n.tn(n, one, many)}`;
+	const count = i18n.count;
 
 	// Three covers fanned in the hero: one from each kind of Original, falling
 	// back to whatever this language has.
@@ -364,7 +364,7 @@
 								<a
 									class="tag"
 									href={l.href}
-									hreflang={l.loc}
+									hreflang={hreflangTag(l.loc)}
 									lang={l.loc}
 									data-sveltekit-reload
 								>

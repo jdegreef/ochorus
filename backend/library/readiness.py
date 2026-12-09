@@ -4,9 +4,9 @@ One place that answers the question, so the admin report, the go-live action and
 anyone asking on the command line all agree. Every check is derived from data;
 nothing here is a stored verdict that could drift from reality.
 
-**No review gate.** Translations go live wearing their "awaiting native review"
-badge, so review state is deliberately not a check — that was an explicit
-product decision, not an oversight.
+**No review gate.** AI translation is trusted (founder decision; the review
+state was removed entirely on 2026-12-07). The steps outside the app live in
+`golive_steps`.
 
 **Thresholds are per-language** and admin-editable (``Language.min_books`` and
 friends). A language with a big catalogue behind it should clear a higher bar

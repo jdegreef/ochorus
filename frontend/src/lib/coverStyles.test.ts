@@ -263,10 +263,16 @@ describe('cover scripts', () => {
 	 *  Matched against a known vocabulary rather than parsed positionally: a
 	 *  family name can itself contain the separator, and `im-fell-english-latin
 	 *  -400-normal.woff2` read positionally says its subset is "fell". */
-	const SUBSETS = ['latin', 'cyrillic', 'arabic', 'devanagari', 'greek', 'vietnamese'];
+	const SUBSETS = ['latin', 'cyrillic', 'arabic', 'devanagari', 'greek', 'vietnamese', 'ethiopic'];
+	/** fontsource cuts CJK faces into numbered unicode-range slices rather than
+	 *  named subsets, so a Japanese or Korean family is known by its package. */
+	const CJK_PACKAGE: Record<string, string> = { jp: 'japanese', kr: 'korean', sc: 'chinese' };
 	const subsetsOf = (family: string) => {
 		const dir = packageDir(family);
 		if (!dir) return new Set<string>();
+		// By the Noto package name: Amatic SC also ends in "-sc" and is Latin.
+		const cjk = CJK_PACKAGE[/^noto-(?:serif|sans)-([a-z]+)$/.exec(pkgSlug(family))?.[1] ?? ''];
+		if (cjk) return new Set(['latin', cjk]);
 		const files = readdirSync(join(dir, 'files')).join('\n');
 		// `-latin-` would also match inside `-latin-ext-`, and a family can ship
 		// the extension without the base; the negative lookahead keeps them apart.
@@ -387,7 +393,7 @@ describe('cover scripts', () => {
 				subsets.has('latin'),
 				`--cover-face-${style} leads with ${first}, which ships no latin subset`
 			).toBe(true);
-			for (const script of ['arabic', 'devanagari']) {
+			for (const script of ['arabic', 'devanagari', 'japanese', 'korean', 'ethiopic', 'chinese']) {
 				expect(
 					subsets.has(script),
 					`--cover-face-${style} leads with ${first}, a ${script} face — an English ` +
@@ -456,7 +462,7 @@ describe('cover scripts', () => {
 		// the browser obliges by slanting the upright, which is a synthesis
 		// nobody drew. Cyrillic is absent on purpose: both its faces ship a real
 		// italic.
-		for (const script of ['arabic', 'devanagari']) {
+		for (const script of ['arabic', 'devanagari', 'japanese', 'korean', 'ethiopic', 'chinese']) {
 			expect(
 				COVER_CSS,
 				`.script-${script} .subtitle still asks for an italic that does not exist`
@@ -509,8 +515,11 @@ describe('cover scripts', () => {
 			sr: 'cyrillic',
 			// a script with no recipe corrections is left exactly as it is today,
 			// rather than corrected by numbers measured against another font
+			ja: 'japanese',
+			ko: 'korean',
+			am: 'ethiopic',
+			ti: 'ethiopic',
 			he: null,
-			ja: null,
 			ta: null
 		};
 		for (const [code, script] of Object.entries(expected)) {
@@ -536,9 +545,14 @@ describe('cover scripts', () => {
 	});
 
 	it('leaves no script correction unreachable', () => {
-		// A `.script-*` block no language can ever wear is CSS nobody reads.
+		// A `.script-*` block no language can ever wear is CSS nobody reads. A
+		// site locale counts before its first book lands (Chinese joined the
+		// interface first, as Vietnamese did): its covers are on the way.
+		const locales = JSON.parse(
+			readFileSync(join(process.cwd(), 'project.inlang', 'settings.json'), 'utf8')
+		).locales as string[];
 		const reachable = new Set(
-			[...new Set(readdirSync(join(CONTENT, 'books')).map((f) => f.split('.')[1]))]
+			[...new Set([...readdirSync(join(CONTENT, 'books')).map((f) => f.split('.')[1]), ...locales])]
 				.map((code) => scriptOf(code))
 				.filter((s) => s !== null)
 		);

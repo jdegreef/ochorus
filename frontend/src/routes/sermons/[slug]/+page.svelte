@@ -35,7 +35,7 @@
 	import { wantsListen, withoutListen } from '$lib/listenOnArrival';
 	import { buildOutline, type OutlineEntry } from '$lib/sermonOutline';
 	import { scrollSpy, jumpToSection } from '$lib/scrollSpy.svelte';
-	import { absUrl, jsonLd, breadcrumbLd, truncateMeta, stripHtml, faqPage, toQa, REVIEWED_UI_LOCALES, publisherLd, authorNodeId } from '$lib/seo';
+	import { absUrl, jsonLd, breadcrumbLd, truncateMeta, stripHtml, faqPage, toQa, publisherLd, authorNodeId } from '$lib/seo';
 	import { focusTrap } from '$lib/actions/focusTrap';
 	import { dismissable } from '$lib/actions/dismissable';
 	import { hasNativeShare, nativeShare, shareLinks } from '$lib/share';
@@ -451,17 +451,11 @@
 	// Answered study questions — a "Questions for reflection" section and the
 	// matching FAQPage JSON-LD, both from the one `study_questions` array so the
 	// markup can never assert a question the page doesn't show. The question/answer
-	// TEXT is per-sermon content (already in the sermon's language); only the
-	// section HEADING is catalogue copy, so — like the book page's FAQ — the
-	// section is gated to locales whose heading is native-reviewed. English-only
-	// content today, so in practice this renders for en. (Google restricted FAQ
+	// TEXT is per-sermon content (already in the sermon's language); the
+	// section HEADING is catalogue copy, translated in every locale. (Google restricted FAQ
 	// rich results to authoritative sites in 2023; the value here is the unique
 	// content and the clean entity signal, not a SERP accordion.)
-	const faqItems = $derived(
-		REVIEWED_UI_LOCALES.has(getLang())
-			? toQa(sermon.study_questions)
-			: []
-	);
+	const faqItems = $derived(toQa(sermon.study_questions));
 	const faqLd = $derived(faqItems.length ? faqPage(faqItems) : '');
 
 	// Each study question can be answered into the reader's Notebook. The box
@@ -835,9 +829,9 @@
 					     listening, as the pill: the Listen bar owns progress then. -->
 					{#if listen.status === 'idle'}
 						<div class="rail-progress">
-							<ProgressBar percent={frac * 100} label="{minsLeft} {t('sermon.minLeft')}" />
+							<ProgressBar percent={frac * 100} label="{i18n.unit('sermon.minLeft', minsLeft)}" />
 						</div>
-						<p class="rail-left count" aria-hidden="true">{minsLeft} {t('sermon.minLeft')}</p>
+						<p class="rail-left count" aria-hidden="true">{i18n.unit('sermon.minLeft', minsLeft)}</p>
 					{/if}
 				</nav>
 			</div>
@@ -861,8 +855,7 @@
 	<!-- Questions for reflection: answered study questions grounded in the sermon.
 	     Renders from the same `study_questions` array as the FAQPage JSON-LD, so
 	     the markup never asserts a question the reader can't see. Plain text, so
-	     no {@html}. Gated to reviewed-heading locales (faqItems) — see the note by
-	     the derivation. -->
+	     no {@html}. -->
 	{#if faqItems.length}
 		<section class="mt-12 border-t border-border pt-6" aria-labelledby="questions-heading">
 			<h2 id="questions-heading" class="section-heading">{t('sermon.questionsTitle')}</h2>
@@ -1038,7 +1031,7 @@
      the pill steps aside rather than show the same number twice (design #29). -->
 {#if !isPhone && besideText.matches && !showRail && !readerUi.focus && listen.status === 'idle' && frac < 0.99}
 	<div class="min-left beside-text" style={readerPrefs.style} aria-hidden="true">
-		{minsLeft} {t('sermon.minLeft')}
+		{i18n.unit('sermon.minLeft', minsLeft)}
 	</div>
 {/if}
 
@@ -1059,9 +1052,9 @@
 			value={frac}
 			oninput={(e) => scrubTo(Number(e.currentTarget.value))}
 			aria-label={t('progress.scrub')}
-			aria-valuetext="{minsLeft} {t('sermon.minLeft')}"
+			aria-valuetext="{i18n.unit('sermon.minLeft', minsLeft)}"
 		/>
-		<p class="sermon-foot-meta" aria-hidden="true">{minsLeft} {t('sermon.minLeft')}</p>
+		<p class="sermon-foot-meta" aria-hidden="true">{i18n.unit('sermon.minLeft', minsLeft)}</p>
 		<div class="foot-actions" class:folded={foldActions}>
 			{#if sermon.prev}
 				<a href={localizeHref(`/sermons/${sermon.prev.slug}`)} class="foot-btn"

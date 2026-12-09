@@ -37,10 +37,26 @@ def _display_name(profile, lang: str) -> str:
     return copy_mod.FRIEND.get(copy_mod.base_lang(lang), copy_mod.FRIEND["en"])
 
 
+def brand_images() -> dict:
+    """Absolute URLs of the email logo images, or nothing without a site URL
+    (a relative ``src`` would be broken in every inbox)."""
+    if not links.site_base():
+        return {}
+    return {
+        "brand_home_url": links.site_url(),
+        "brand_lockup_url": links.site_url("brand/email-lockup.png"),
+        "brand_mark_url": links.site_url("brand/email-mark.png"),
+    }
+
+
 def _base_context(subscription, lang: str) -> dict:
     """What every email's frame needs: footer links and text direction."""
     return {
         "unsubscribe_url": links.unsubscribe_url(subscription.unsubscribe_token),
+        # The logo, masthead and sign-off (logo ideas #18): PNGs the reader site
+        # serves (frontend scripts/generate-icons.mjs → static/brand/). No site
+        # URL configured → no images; the masthead falls back to the name.
+        **brand_images(),
         "preferences_url": links.preferences_url(subscription.unsubscribe_token),
         "lang": lang,
         "dir": "rtl" if language_entry(lang).get("rtl") else "ltr",
@@ -82,14 +98,21 @@ def _render_step(
         # A language with no words of its own gets the English — the edited
         # English when there is one, as it would get the original.
         edited = lifecycle_copy.live_email(step, copy_mod.DEFAULT_LOCALE)
+    if edited is None and blocks_mod.is_blocks(copy_mod.step_copy(step, lang)):
+        # The code's words are written as blocks: render them exactly as the
+        # designer shows them, through the same path as a published edit
+        # (step_copy fell back to English the same way).
+        edited = lifecycle_copy.original(step, lang) or lifecycle_copy.original(
+            step, copy_mod.DEFAULT_LOCALE
+        )
     if edited is not None:
         blocks = [
-            {k: _fill(v, mapping) if k in blocks_mod.WORD_FIELDS else v for k, v in b.items()}
+            {k: fill_placeholders(v, mapping) if k in blocks_mod.WORD_FIELDS else v for k, v in b.items()}
             for b in edited["blocks"]
         ]
         return render_blocks(
-            subject=_fill(edited["subject"], mapping),
-            content={"preheader": _fill(edited["preheader"], mapping), "blocks": blocks},
+            subject=fill_placeholders(edited["subject"], mapping),
+            content={"preheader": fill_placeholders(edited["preheader"], mapping), "blocks": blocks},
             profile=profile,
             subscription=subscription,
             lang=lang,
@@ -97,7 +120,7 @@ def _render_step(
             # Like the original: its fixed paths were written for every language.
             localize_buttons=False,
         )
-    text = {key: _fill(value, mapping) for key, value in copy_mod.step_copy(step, lang).items()}
+    text = {key: fill_placeholders(value, mapping) for key, value in copy_mod.step_copy(step, lang).items()}
     if cta_path is not None:
         text["cta_path"] = cta_path
     return _render(text, profile, subscription, lang)
@@ -113,13 +136,13 @@ def render_welcome(profile, subscription) -> RenderedEmail:
     return render_step("welcome", profile, subscription)
 
 
-def _fill(value, mapping: dict[str, str]):
+def fill_placeholders(value, mapping: dict[str, str]):
     """Substitute ``{placeholder}`` tokens in a string or list of strings.
 
     A literal replace, NOT str.format (same reason as the greeting in _render):
     a stray brace in a book title must never raise mid-send."""
     if isinstance(value, list):
-        return [_fill(item, mapping) for item in value]
+        return [fill_placeholders(item, mapping) for item in value]
     if isinstance(value, str):
         for token, replacement in mapping.items():
             value = value.replace(token, replacement)

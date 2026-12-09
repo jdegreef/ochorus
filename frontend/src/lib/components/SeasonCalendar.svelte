@@ -6,7 +6,8 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
 	import { lookupScripture } from '$lib/scripture.svelte';
-	import { doorPath, loadCalendar, type Calendar, type Door } from '$lib/seasonCalendar';
+	import { churchCalendar } from '$lib/churchCalendar.svelte';
+	import { calendarKeys, doorPath, loadCalendar, type Calendar, type Door } from '$lib/seasonCalendar';
 	import SectionHeader from '$lib/components/SectionHeader.svelte';
 
 	/**
@@ -30,7 +31,7 @@
 		const key = dateKey(now);
 		if (key === shownFor) return;
 		shownFor = key;
-		const next = await loadCalendar(now, lang);
+		const next = await loadCalendar(now, lang, churchCalendar.tradition);
 		if (key !== shownFor) return;
 		// No calendar costs no fetch to ask again (out of season, or a cached
 		// shelf), and a failed fetch must be asked again — so look next time.
@@ -60,7 +61,7 @@
 	const longDate = (d: Door) => LONG.format(d.day * DAY_MS);
 	const dayNum = (d: Door) => NUM.format(d.day * DAY_MS);
 
-	const isAdvent = $derived(cal?.window.season === 'advent');
+	const keys = $derived(calendarKeys(cal?.window.season ?? 'advent', churchCalendar.tradition));
 	const href = (d: Door) => localizeHref(doorPath(d));
 	/** The reference, tagged with the Bible its words are read in when the
 	 *  house Bible's words are shown under it (English only). */
@@ -68,10 +69,10 @@
 </script>
 
 {#if cal}
-	<section id="calendar" class="calendar mt-8" aria-label={t(isAdvent ? 'calendar.adventTitle' : 'calendar.lentTitle')}>
+	<section id="calendar" class="calendar mt-8" aria-label={t(keys.title)}>
 		<SectionHeader
-			title={t(isAdvent ? 'calendar.adventTitle' : 'calendar.lentTitle')}
-			subtitle={t(isAdvent ? 'calendar.adventTagline' : 'calendar.lentTagline')}
+			title={t(keys.title)}
+			subtitle={t(keys.tagline)}
 		/>
 
 		{#if cal.today}

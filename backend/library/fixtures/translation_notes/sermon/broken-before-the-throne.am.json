@@ -5,262 +5,496 @@
  "job_issue": 3668,
  "pull_request": null,
  "note": [
-  "Amharic (am) is new to the library and not yet in language_seed.py (added from the admin). Scripture authority is the 1962 Amharic Bible (United Bible Societies; NT revised 2003) — the text Amharic churches of every tradition quote. Its New Testament was fetched whole from the ebible mirror (gracious-tech/fetch_collection, bibles/amh_amh, USFM; ebible id `amh`). The mirror carries the NT only, so every Old Testament quotation is necessarily self_rendered in the 1962 register.",
-  "Licence: the mirror records the 1962/2003 text as © UBS, attribution required, non-commercial, no derivatives. Verbatim quotation in this free library is neither commercial nor a derivative, but the credit line is owed wherever these verses render — see the PR; a founder decision before Amharic goes live.",
-  "A `mined` row means an exact byte substring of the 1962 NT of at least 20 characters, measured against the finished text — not a translator's claim; its source_file names the edition, not a corpus file (no Amharic corpus exists yet). Shorter or adapted quotations are self_rendered."
+  "Scripture authority is the Open Word Bible (OWB), Amharic, Balanced edition (CC0), read offline from the bundled owb-am text, per the founder decision of 2026-11-18 that every Amharic work quotes OWB. Every quotation was re-quoted to it verbatim, replacing the 1962 UBS wording and the Old Testament renderings made in its register. That includes the passages Gareth Evans reads aloud without quote marks: 2 Chronicles 7:13-14 (block 6) and Exodus 32:15-35 and 33:1-17 (blocks 19-22, 32, 40, 41 and 78), which now stand in OWB's words, with OWB's own speech marks.",
+  "A `mined` row is a verbatim OWB span in that block: the whole verse or range, or the shortest span carrying the quoted clause (Psalm 24:4 'clean hands and a pure heart' is OWB «እጆቻቸው ከበደል ንጹሕ፣ ልባቸውም የጠራ»; Luke 24:49 joins its two OWB clauses in the order the preacher gives them). The preacher's spoken asides inside a reading are kept where they stand as sentences of their own ('these are the ten commandments', 'he said unto them some terrible words', the remark about Moses' long stay on the mountain, now set between dashes outside Aaron's words); the small glosses he works into a verse ('I, God', 'a proud people', 'lest I get so sick of your stiff-necked pride') give way to OWB's text, and he repeats them in his own words in blocks 36 and 38.",
+  "`self_rendered` rows (each with a `why`) are this speaker's many loose paraphrases, spoken in his own words inside quote marks, and his allusions in prayer. Moses' cry is kept as he words it («ክብርህን አሳየኝ», also in the summary), not OWB Exodus 33:18. This file's block indexes were re-counted against the shipped text: the earlier rows had drifted by one to four blocks."
  ],
  "references": [
   {
    "reference": "2 Chronicles 7:13",
-   "status": "self_rendered",
-   "block_index": 6
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Chronicles 7:14",
-   "status": "self_rendered",
-   "block_index": 6
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 1:18",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 8
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 1:28",
    "status": "self_rendered",
-   "block_index": 8
+   "block_index": 7,
+   "why": "an allusion ('God has given them up') in the preacher's own words; not a quotation"
+  },
+  {
+   "reference": "2 Chronicles 7:14",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "a fragment the preacher breaks off ('then — if my people —'); not a quotation"
   },
   {
    "reference": "Luke 24:49",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 10
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Acts 1:14",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 11
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 17:11",
    "status": "self_rendered",
-   "block_index": 11
+   "block_index": 10,
+   "why": "the preacher's own loose paraphrase, spoken in his words; not a quotation"
   },
   {
    "reference": "John 17:12",
-   "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 11
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "the preacher's own paraphrase ('I thank you that I've lost none of them'); only the verse's clause follows OWB's words"
   },
   {
    "reference": "John 17:15",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 12
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "John 17:21",
    "status": "self_rendered",
-   "block_index": 12
+   "block_index": 11,
+   "why": "the preacher's own loose paraphrase, spoken in his words; not a quotation"
   },
   {
    "reference": "John 17:23",
    "status": "self_rendered",
-   "block_index": 12
+   "block_index": 11,
+   "why": "the preacher's own loose paraphrase, spoken in his words; not a quotation"
   },
   {
    "reference": "Ephesians 1:15",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 13
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Ephesians 1:17",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 13
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 64:1",
    "status": "self_rendered",
-   "block_index": 15
+   "block_index": 14,
+   "why": "the preacher's own prayer, put as a question ('will you not rend the heavens and come down?'); OWB's verse is a wish"
   },
   {
    "reference": "Psalm 42:1",
-   "status": "self_rendered",
-   "block_index": 15
+   "status": "mined",
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 32:15",
-   "status": "self_rendered",
-   "block_index": 20
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:16",
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:17",
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:18",
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:19",
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:20",
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 32:21",
-   "status": "self_rendered",
-   "block_index": 21
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:22",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:23",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:24",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 32:25",
-   "status": "self_rendered",
-   "block_index": 22
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:26",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:27",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:28",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:29",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 32:30",
-   "status": "self_rendered",
-   "block_index": 23
+   "status": "mined",
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:31",
+   "status": "mined",
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:32",
+   "status": "mined",
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:33",
+   "status": "mined",
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:34",
+   "status": "mined",
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 32:35",
+   "status": "mined",
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 32:27",
    "status": "self_rendered",
-   "block_index": 26
+   "block_index": 24,
+   "why": "the preacher's condensed recap of the command ('take every man his sword … and slay everyone'); it borrows OWB's opening words but is not the verse"
   },
   {
    "reference": "Exodus 32:34",
-   "status": "self_rendered",
-   "block_index": 29
+   "status": "mined",
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "1 John 1:8",
    "status": "self_rendered",
-   "block_index": 31
+   "block_index": 29,
+   "why": "the preacher's own loose paraphrase, spoken in his words; not a quotation"
   },
   {
    "reference": "Exodus 32:32",
    "status": "self_rendered",
-   "block_index": 31
+   "block_index": 29,
+   "why": "the preacher's own paraphrase ('if you will not forgive their sin, blot me also out of your book'); not the verse as OWB or the reading in block 22 has it"
   },
   {
    "reference": "Exodus 33:1",
-   "status": "self_rendered",
-   "block_index": 34
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:2",
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:3",
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 23:21",
-   "status": "self_rendered",
-   "block_index": 35
+   "status": "mined",
+   "block_index": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 33:3",
    "status": "self_rendered",
-   "block_index": 38
+   "block_index": 36,
+   "why": "the preacher's own loose paraphrase, spoken in his words; not a quotation"
+  },
+  {
+   "reference": "Exodus 33:4",
+   "status": "mined",
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:5",
+   "status": "mined",
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:6",
+   "status": "mined",
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:7",
+   "status": "mined",
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:8",
+   "status": "mined",
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:9",
+   "status": "mined",
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:10",
+   "status": "mined",
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 33:4",
    "status": "self_rendered",
-   "block_index": 42
+   "block_index": 42,
+   "why": "an allusion ('the people mourned'); not a quotation"
   },
   {
    "reference": "Exodus 33:7",
    "status": "self_rendered",
-   "block_index": 43
+   "block_index": 43,
+   "why": "an allusion (Moses taking the tent outside the camp); not a quotation"
   },
   {
    "reference": "John 14:9",
-   "status": "self_rendered",
-   "block_index": 74
+   "status": "mined",
+   "block_index": 71,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 18:20",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 78
+   "block_index": 75,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:12",
+   "status": "mined",
+   "block_index": 78,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:13",
+   "status": "mined",
+   "block_index": 78,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:14",
+   "status": "mined",
+   "block_index": 78,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:15",
+   "status": "mined",
+   "block_index": 78,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:16",
+   "status": "mined",
+   "block_index": 78,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:17",
+   "status": "mined",
+   "block_index": 78,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 33:12",
    "status": "self_rendered",
-   "block_index": 81
+   "block_index": 79,
+   "why": "Moses' prayer retold at length in the preacher's own words; not a quotation"
+  },
+  {
+   "reference": "Exodus 33:16",
+   "status": "self_rendered",
+   "block_index": 81,
+   "why": "the preacher's own loose paraphrase, spoken in his words; not a quotation"
   },
   {
    "reference": "Exodus 33:18",
    "status": "self_rendered",
-   "block_index": 79
-  },
-  {
-   "reference": "Exodus 33:18",
-   "status": "self_rendered",
-   "block_index": 89
+   "block_index": 85,
+   "why": "the preacher's own wording of Moses' cry ('oh God, oh God, show me your glory'), which the sermon and its summary repeat; OWB reads 'please, let me see your glory'"
   },
   {
    "reference": "Luke 18:5",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 90
+   "block_index": 86,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 33:20",
    "status": "self_rendered",
-   "block_index": 94
+   "block_index": 90,
+   "why": "the preacher's own loose paraphrase, spoken in his words; not a quotation"
   },
   {
    "reference": "Exodus 33:21",
-   "status": "self_rendered",
-   "block_index": 99
+   "status": "mined",
+   "block_index": 95,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 17:6",
    "status": "self_rendered",
-   "block_index": 100
+   "block_index": 96,
+   "why": "the preacher's own loose paraphrase, spoken in his words; not a quotation"
   },
   {
    "reference": "Numbers 20:8",
    "status": "self_rendered",
-   "block_index": 101
+   "block_index": 97,
+   "why": "the preacher's own loose paraphrase, spoken in his words; not a quotation"
   },
   {
    "reference": "Numbers 20:12",
    "status": "self_rendered",
-   "block_index": 102
+   "block_index": 98,
+   "why": "the preacher's own loose paraphrase, spoken in his words; not a quotation"
   },
   {
-   "reference": "Exodus 34:2",
-   "status": "self_rendered",
-   "block_index": 106
+   "reference": "Exodus 34:2-3",
+   "status": "mined",
+   "block_index": 102,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Exodus 33:22",
    "status": "self_rendered",
-   "block_index": 107
+   "block_index": 103,
+   "why": "the preacher's own loose paraphrase, spoken in his words; not a quotation"
   },
   {
    "reference": "Psalm 24:4",
-   "status": "self_rendered",
-   "block_index": 109
+   "status": "mined",
+   "block_index": 105,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 5:8",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 112
+   "block_index": 108,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Isaiah 64:1",
    "status": "self_rendered",
-   "block_index": 112
+   "block_index": 108,
+   "why": "the preacher's own prayer, put as a question ('will you not rend the heavens and come down?'); OWB's verse is a wish"
   },
   {
    "reference": "Matthew 16:18",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 116
+   "block_index": 112,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 12:48",
    "status": "mined",
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-   "block_index": 119
+   "block_index": 115,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Titus 1:2",
    "status": "self_rendered",
-   "block_index": 121
+   "block_index": 117,
+   "why": "an allusion in prayer ('you who cannot lie'); not a quotation"
   },
   {
    "reference": "Lamentations 5:21",
    "status": "self_rendered",
-   "block_index": 121
+   "block_index": 117,
+   "why": "an allusion in prayer ('cause us to return unto you'); not a quotation"
   }
  ]
 }

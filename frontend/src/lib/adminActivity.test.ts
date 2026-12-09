@@ -75,7 +75,7 @@ describe('parseTarget', () => {
 		expect(parseTarget('language:sw')).toEqual({
 			kind: 'language',
 			slug: 'sw',
-			href: '/admin/languages/sw'
+			href: '/languages/sw'
 		});
 	});
 
@@ -84,7 +84,7 @@ describe('parseTarget', () => {
 			kind: 'document',
 			slug: 'humility',
 			lang: 'es',
-			href: '/admin/books/humility'
+			href: '/content/books/humility'
 		});
 	});
 
@@ -93,7 +93,7 @@ describe('parseTarget', () => {
 			kind: 'document',
 			slug: 'all-of-grace',
 			lang: 'en',
-			href: '/admin/sermons/all-of-grace'
+			href: '/content/sermons/all-of-grace'
 		});
 	});
 
@@ -103,6 +103,15 @@ describe('parseTarget', () => {
 			slug: 'andrew-murray',
 			href: '/authors/andrew-murray'
 		});
+	});
+
+	it('links a reader and the reader list to their admin pages', () => {
+		expect(parseTarget('user:0b9e')).toEqual({
+			kind: 'other',
+			slug: 'A reader',
+			href: '/crm/users/0b9e'
+		});
+		expect(parseTarget('users').href).toBe('/crm/users');
 	});
 
 	it('leaves an off-shape target as an unlinked label', () => {
@@ -305,8 +314,8 @@ describe('groupBursts: reviews', () => {
 });
 
 describe('jobStatusMeta', () => {
-	it('says Shipped, not Approved, where nothing is approved', () => {
-		expect(jobStatusMeta('done', 'book:grace:es').label).toBe('Approved');
+	it('says Shipped for every shipped job — nothing is approved', () => {
+		expect(jobStatusMeta('done', 'book:grace:es').label).toBe('Shipped');
 		expect(jobStatusMeta('done', 'plan:advent:es').label).toBe('Shipped');
 		expect(jobStatusMeta('closed', 'book:grace:es').hint).toMatch(/not planned/);
 	});

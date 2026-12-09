@@ -1,0 +1,37 @@
+{
+    "kind": "sermon",
+    "slug": "in-money-matters",
+    "language": "fr",
+    "job_issue": 8601,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "1 Timothy 5:8",
+            "status": "self_rendered",
+            "block_index": 0
+        },
+        {
+            "reference": "Ephesians 4:28",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 0
+        },
+        {
+            "reference": "Matthew 6:25",
+            "status": "self_rendered",
+            "block_index": 1
+        },
+        {
+            "reference": "Philippians 4:6",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 1
+        },
+        {
+            "reference": "1 Corinthians 16:1-2",
+            "status": "mined",
+            "source_file": "Louis Segond (1910)",
+            "block_index": 2
+        }
+    ]
+}

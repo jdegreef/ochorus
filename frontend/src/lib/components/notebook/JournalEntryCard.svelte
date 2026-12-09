@@ -145,7 +145,7 @@
 		{#if entry.source}
 			<!-- The passage this was written from, linked back into its own edition. -->
 			<a class="source" href={sourceHref(entry.source)}>
-				{#if entry.source.quote}<span class="source-quote">“{entry.source.quote}”</span>{/if}
+				{#if entry.source.quote}<span class="source-quote"><q>{entry.source.quote}</q></span>{/if}
 				<span class="source-title text-micro">{entry.source.title} <Arrow /></span>
 			</a>
 		{/if}

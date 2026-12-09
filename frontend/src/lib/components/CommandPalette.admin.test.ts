@@ -77,18 +77,18 @@ describe('CommandPalette admin shortcuts', () => {
 		open();
 		// Empty: the reader's page list only.
 		expect(rows().some((r) => r.startsWith('Admin'))).toBe(false);
-		type('review');
-		expect(rows()).toContain('Admin Review queue');
+		type('jobs');
+		expect(rows()).toContain('Admin Jobs');
 		type('admin');
 		expect(rows().filter((r) => r.startsWith('Admin')).length).toBeGreaterThan(10);
 	});
 
 	it('offers a scoped grantee only the sections their grant opens', () => {
-		auth.scopes = [{ capability: 'review', verb: 'approve', languages: ['es'] }] as typeof auth.scopes;
+		auth.scopes = [{ capability: 'translate', verb: 'approve', languages: ['es'] }] as typeof auth.scopes;
 		open();
 		type('admin');
 		const admin = rows().filter((r) => r.startsWith('Admin'));
-		expect(admin).toContain('Admin Review queue');
+		expect(admin).toContain('Admin Jobs');
 		expect(admin).toContain('Admin Help & roles');
 		expect(admin).not.toContain('Admin Team & access');
 		expect(admin).not.toContain('Admin Coverage matrix');
@@ -102,7 +102,7 @@ describe('CommandPalette admin shortcuts', () => {
 		await vi.advanceTimersByTimeAsync(250);
 		flushSync();
 		const link = document.querySelector<HTMLAnchorElement>('[aria-label="Open Humility in admin"]');
-		expect(link?.getAttribute('href')).toMatch(/\/admin\/books\/humility\/?$/);
+		expect(link?.getAttribute('href')).toMatch(/\/content\/books\/humility\/?$/);
 		expect(document.querySelector('[aria-label="Open Do You Pray? in admin"]')).not.toBeNull();
 		// Down past "Show all results" to the book hit, then ⌘↵.
 		const key = (k: string, extra: KeyboardEventInit = {}) =>
@@ -111,11 +111,11 @@ describe('CommandPalette admin shortcuts', () => {
 		for (let i = 0; i < at; i++) key('ArrowDown');
 		flushSync();
 		key('Enter', { metaKey: true });
-		expect(gotoSpy).toHaveBeenLastCalledWith(expect.stringMatching(/\/admin\/books\/humility\/?$/));
+		expect(gotoSpy).toHaveBeenLastCalledWith(expect.stringMatching(/\/content\/books\/humility\/?$/));
 		// Plain ↵ still opens the reader page.
 		key('Enter');
 		expect(gotoSpy).toHaveBeenLastCalledWith(expect.stringMatching(/\/books\/humility\/?$/));
-		expect(gotoSpy.mock.lastCall![0]).not.toContain('/admin/');
+		expect(gotoSpy.mock.lastCall![0]).not.toContain('/content/');
 	});
 
 	it('sends an author hit to the admin author list, searched for them', async () => {
@@ -129,7 +129,7 @@ describe('CommandPalette admin shortcuts', () => {
 		await vi.advanceTimersByTimeAsync(250);
 		flushSync();
 		const link = document.querySelector<HTMLAnchorElement>('[aria-label="Open Andrew Murray in admin"]');
-		expect(link?.getAttribute('href')).toMatch(/\/admin\/authors\/?\?q=Andrew%20Murray$/);
+		expect(link?.getAttribute('href')).toMatch(/\/content\/authors\/?\?q=Andrew%20Murray$/);
 	});
 
 	it("opens a language's admin page by its English name or code", () => {

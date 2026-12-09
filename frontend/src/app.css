@@ -46,6 +46,15 @@
    (see `lettered` in coverStyles.ts). One weight — the 700 a thin face needs
    to hold up over a photograph. It ships Cyrillic of its own. */
 @import '@fontsource/amatic-sc/700.css';
+/* Caveat: the handwriting the subtitle is set in under that lettering (founder's
+   pick, 2026-12-06), so every word on those covers speaks in one hand. One
+   weight; it ships Cyrillic of its own. */
+@import '@fontsource/caveat/600.css';
+/* Anton: the condensed poster capitals of the two Originals series dressed as
+   printed posters (Anchored's risograph, Brave for God's travel poster; the
+   `riso` and `poster` layouts in cover-type.css). One weight; Latin only, so
+   a Cyrillic title takes PT Sans from the stack. */
+@import '@fontsource/anton/400.css';
 
 /* The same recipes in the scripts the Latin faces do not cover. Ochorus reads
    in eight languages and five of them are Latin; the other three had NO cover
@@ -239,9 +248,9 @@
    style (site-fonts.css) — only the ones that say var(--font-display) would.
    Plain, the utilities emit `var(--font-display)` and follow the token. */
 @theme {
-	--font-display: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'PT Serif', 'Fraunces Fallback', Georgia,
+	--font-display: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'PT Serif', 'Fraunces Fallback', Georgia,
 		'Times New Roman', serif;
-	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR',
+	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC',
 		'PT Sans', 'Hanken Grotesk Fallback', ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
@@ -278,21 +287,27 @@
    no Arabic title ever reaches Amiri. */
 :root {
 	/*                       latin                    arabic               devanagari              cyrillic */
-	--cover-face-inscriptional: 'Cinzel Variable', 'Amiri', 'Martel', 'Old Standard TT', var(--font-display);
-	--cover-face-devotional: 'EB Garamond Variable', 'Amiri', 'Tiro Devanagari Hindi', var(--font-display);
-	--cover-face-press: 'IM Fell English', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', var(--font-display);
-	--cover-face-enlightenment: 'Libre Baskerville', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', var(--font-display);
-	--cover-face-revival: 'Playfair Display Variable', 'Amiri', 'Martel', var(--font-display);
+	--cover-face-inscriptional: 'Cinzel Variable', 'Amiri', 'Martel', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-devotional: 'EB Garamond Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-press: 'IM Fell English', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-enlightenment: 'Libre Baskerville', 'Amiri', 'Tiro Devanagari Hindi', 'Old Standard TT', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	--cover-face-revival: 'Playfair Display Variable', 'Amiri', 'Martel', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
 	/* Amatic SC ships its own Cyrillic, so no fourth face. */
-	--cover-face-lettered: 'Amatic SC', 'Amiri', 'Tiro Devanagari Hindi', var(--font-display);
+	--cover-face-lettered: 'Amatic SC', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	/* The lettered recipe's subtitle: handwriting, falling back as the title does. */
+	--cover-face-script: 'Caveat', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
 	/* `devotional` and `revival` name no Cyrillic face because EB Garamond and
 	   Playfair ship one already. Fraunces does not, so Ukrainian's contemporary
 	   recipe is PT Serif — and this token names Fraunces itself rather than
 	   opening with var(--font-display), for the reason above. */
-	--cover-face-house: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', var(--font-display);
+	--cover-face-house: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
 	/* The imprint is the house face set louder, so it names the same stack —
 	   its own token only because every recipe must have one to be checked. */
-	--cover-face-originals: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', var(--font-display);
+	--cover-face-originals: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'PT Serif', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'Noto Serif Ethiopic', var(--font-display);
+	/* The poster layouts' capitals (Anchored, Brave for God). The scripts it
+	   lacks fall to the sans faces --cover-face-young already fetches. Unlike that one, it
+	   costs a download (Anton). */
+	--cover-face-poster: 'Anton', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
 	/* The one sans on a cover, and the one token that costs no download: every
 	   family in it is already fetched for the interface, in --font-sans's own
 	   order. PT Sans is not optional: Hanken Grotesk ships Cyrillic EXTENDED
@@ -301,7 +316,7 @@
 	   script declares only the cover tokens and --font-display: a var() the
 	   card never declares invalidates the whole stack, and the title lands in
 	   Times with nothing to say so. */
-	--cover-face-young: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
+	--cover-face-young: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'PT Sans', ui-sans-serif, system-ui, sans-serif;
 }
 
 /* Runtime theme variables. Default = "lamplight" (dark); [data-theme='light']
@@ -429,9 +444,9 @@
 	   PT Serif above. Hanken was not even a partial answer for Cyrillic — it
 	   ships `cyrillic-ext` (U+0460-052F) and not the base block, so Б, і, ї and є
 	   all fell through it and only ґ did not. Latin still never leaves Hanken. */
-	--font-display: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'PT Serif', 'Fraunces Fallback', Georgia,
+	--font-display: 'Fraunces Variable', 'Amiri', 'Tiro Devanagari Hindi', 'Noto Serif Ethiopic', 'Noto Serif JP', 'Noto Serif KR', 'Noto Serif SC', 'PT Serif', 'Fraunces Fallback', Georgia,
 		'Times New Roman', serif;
-	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR',
+	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans Ethiopic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC',
 		'PT Sans', 'Hanken Grotesk Fallback', ui-sans-serif, system-ui, -apple-system, sans-serif;
 	--reading-scale: 1;
 	/* Motion, per STYLE_GUIDE §7 (quiet and quick, 120-240ms). Eight distinct
@@ -583,6 +598,10 @@
 	--season-white: #f6ecd2;
 	--season-red: #e0625a;
 	--season-green: #86c08f;
+	/* A Christmas gift's ribbon and bow (routes/gift): decoration on the card's
+	   edge, never under text, so one deep red holds in every theme. */
+	--ribbon: #9c2a2a;
+	--ribbon-bow: #b8362f;
 	/* The sky over the hero by the hour of prayer ($lib/prayerHours): washed
 	   in along the band's top, under the scrim, so the text's contrast never
 	   rests on it (palettes.test.ts measures the scrim over a WHITE painting,
@@ -722,6 +741,12 @@
 	h3 {
 		font-family: var(--font-display);
 		color: var(--text);
+		/* Even line lengths on every heading, so a title never ends on a lone
+		   word ("The Author's Apology for His / Book"). */
+		text-wrap: balance;
+		/* A long word beside a cover on a phone ("Foundations", a German or
+		   Luganda compound) breaks rather than pushing the page sideways. */
+		overflow-wrap: break-word;
 	}
 	h1 {
 		font-size: var(--fs-h1);
@@ -980,7 +1005,13 @@
 		font-size: var(--fs-body);
 		border: 1px solid transparent;
 		cursor: pointer;
-		transition: background var(--duration-fast) ease, border-color var(--duration-fast) ease, color var(--duration-fast) ease;
+		transition: background var(--duration-fast) ease, border-color var(--duration-fast) ease, color var(--duration-fast) ease, transform var(--duration-fast) ease;
+	}
+	/* A press you can feel: the button gives a little under the finger. */
+	@media (prefers-reduced-motion: no-preference) {
+		.btn:active:not(:disabled) {
+			transform: scale(0.98);
+		}
 	}
 	/* A disabled button must LOOK disabled. There was no :disabled rule, so a
 	   Save/Sync/Export or resend button sat at full opacity with a normal cursor
@@ -1246,6 +1277,59 @@
 	animation-timing-function: cubic-bezier(0.3, 0.7, 0.2, 1);
 }
 
+/* A turn to the next or previous chapter ($lib/chapterTurn): the chapter
+   alone slides a short way and fades, toward the reading start for Next and
+   from it for Previous, while the bar and the page around it hold still. In
+   RTL "toward the start" is rightward, so the distance flips. */
+:root {
+	--turn-shift: 2.5rem;
+}
+[dir='rtl'] {
+	--turn-shift: -2.5rem;
+}
+::view-transition-old(chapter),
+::view-transition-new(chapter) {
+	animation-duration: 300ms;
+	animation-timing-function: cubic-bezier(0.3, 0.7, 0.2, 1);
+	animation-fill-mode: both;
+}
+:root[data-turn='next']::view-transition-old(chapter) {
+	animation-name: turn-out-start;
+}
+:root[data-turn='next']::view-transition-new(chapter) {
+	animation-name: turn-in-end;
+}
+:root[data-turn='prev']::view-transition-old(chapter) {
+	animation-name: turn-out-end;
+}
+:root[data-turn='prev']::view-transition-new(chapter) {
+	animation-name: turn-in-start;
+}
+@keyframes turn-out-start {
+	to {
+		opacity: 0;
+		transform: translateX(calc(-1 * var(--turn-shift)));
+	}
+}
+@keyframes turn-in-end {
+	from {
+		opacity: 0;
+		transform: translateX(var(--turn-shift));
+	}
+}
+@keyframes turn-out-end {
+	to {
+		opacity: 0;
+		transform: translateX(var(--turn-shift));
+	}
+}
+@keyframes turn-in-start {
+	from {
+		opacity: 0;
+		transform: translateX(calc(-1 * var(--turn-shift)));
+	}
+}
+
 /* A loading placeholder: a block of parchment (the band's ground, warmed
    with a breath of gold) that a slow band of light crosses, like a page
    turning under a lamp — not the grey pulse of a generic skeleton. Wear it on
@@ -1318,6 +1402,10 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	font-size: calc(1.18rem * var(--reading-scale, 1));
 	line-height: var(--reading-leading, 1.85);
 	color: var(--text);
+	/* Old-style figures in running text ("in 1678", "chapter 12"), as a book
+	   sets them; a face without them falls back to its lining figures. Verse
+	   numbers ask for lining figures back (`.reading sup.v`). */
+	font-variant-numeric: oldstyle-nums;
 	/* Type inside the prose is sized in `em`, i.e. relative to this. Set here
 	   rather than on each rule so the whole block scales as one. */
 	--prose-h2: 1.42em;
@@ -1365,7 +1453,7 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
    a gilt initial's raised edge in a printed devotional. (No RTL variant: no
    right-to-left text gets a floated initial — see above. Print drops the gilt
    with the colour; see the print block.) */
-:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-letter {
+:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-letter {
 	float: inline-start;
 	/* The house serif, not --font-display: that follows the site style
 	   (site-fonts.css), and an initial is part of the page, not the chrome. */
@@ -1377,6 +1465,16 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	padding-top: 0.06em;
 	color: var(--initial);
 	text-shadow: 0.035em 0.035em 0 color-mix(in srgb, var(--ornament) 75%, transparent);
+}
+
+/* The rest of the capped paragraph's first line in small caps, the printed
+   book's way out of an initial. Same gates as the initial. A first paragraph
+   of verse gets neither: a three-line float over a hanging-indented stanza
+   printed the cap across the second line's words (the Apology to Pilgrim's
+   Progress), and a poem's first line is not a prose opening. */
+:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-line {
+	font-variant-caps: small-caps;
+	letter-spacing: 0.02em;
 }
 
 /* INK-IN: the first time a reader reaches a chapter (the chapter route sets
@@ -1401,10 +1499,10 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 }
 @media (prefers-reduced-motion: no-preference) {
 	@supports (color: color-mix(in srgb, red calc(1 * 50%), blue)) {
-		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)) {
+		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh)) {
 			animation: ink-in 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s backwards;
 		}
-		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja))::first-letter {
+		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-letter {
 			color: color-mix(in srgb, var(--initial) calc(var(--initial-ink) * 100%), transparent);
 			text-shadow:
 				0.035em 0.035em 0 color-mix(in srgb, var(--ornament) calc(var(--initial-ink) * 75%), transparent),
@@ -1493,7 +1591,7 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	color: var(--accent);
 }
 .reading p {
-	margin: 0 0 1.15em;
+	margin: 0 0 var(--reading-para-gap, 1.15em);
 	hanging-punctuation: first;
 	/* Reader-controlled text alignment; justified prose enables hyphenation so
 	   the ragged spacing stays tight (uses the element's inherited lang). */
@@ -1505,12 +1603,23 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 	orphans: 2;
 	widows: 2;
 }
+/* A chapter body's opening that repeats its own title ($lib/titleEcho marks
+   it): the reader's <h1> already says it. */
+.reading .title-echo {
+	display: none;
+}
 /* Verse quoted in prose — a stanza the body sets one `<p>` per line, marked by
    $lib/verse at render time. Set as a stanza: no paragraph gap between its
    lines (only after the last), a little tighter than the prose, ragged rather
    than justified, and indented off the reading edge with a hanging indent, so a
    line too long for the measure wraps visibly as one line. A source-indented
    line (`.indent`, alternate lines of a hymn) steps in once more. */
+/* Book-style paragraphs (justified text, readerPrefs.styleFor): a prose
+   paragraph that follows another opens on an indent instead of a gap. Not the
+   first after a heading, a quote or a stanza, which a book leaves flush. */
+.reading p:not(.verse) + p:not(.verse) {
+	text-indent: var(--reading-para-indent, 0);
+}
 .reading p.verse {
 	margin: 0;
 	padding-inline-start: 4em;
@@ -1563,11 +1672,35 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 .reading i {
 	font-style: italic;
 }
+/* A section break, set as a printer's ornament rather than a plain rule: two
+   gold hairlines and a lozenge — the same mark the chapter route sets under a
+   chapter's head (.chapter-ornament), so a book's breaks all speak one way. */
 .reading hr {
+	position: relative;
+	overflow: visible;
 	border: none;
-	border-top: 1px solid var(--border);
+	width: 6rem;
+	height: 0.75rem;
 	margin: 2em auto;
-	width: 40%;
+	color: var(--ornament);
+	background:
+		linear-gradient(currentColor, currentColor) left center / 40% 1px no-repeat,
+		linear-gradient(currentColor, currentColor) right center / 40% 1px no-repeat;
+}
+.reading hr::after {
+	content: '';
+	position: absolute;
+	inset-inline-start: 50%;
+	top: 50%;
+	width: 0.42rem;
+	height: 0.42rem;
+	background: currentColor;
+	/* tilt-ok: a lozenge ornament, not a book */
+	transform: translate(-50%, -50%) rotate(45deg);
+}
+[dir='rtl'] .reading hr::after {
+	/* tilt-ok: the same lozenge, RTL */
+	transform: translate(50%, -50%) rotate(45deg);
 }
 /* In-book illustrations (`<figure><img><figcaption>`, allowlisted by the
    sanitizer, self-hosted under /illustrations/). The <img> carries its own
@@ -1731,11 +1864,17 @@ nav.appnav {
 /* The nav's height until the layout measures it and publishes the real figure
    inline as --appnav-h (on `.app-root`, its own element): what a prerendered
    page's sticky bars and a cold `/page/#id` jump clear before hydration.
-   One row at every width (56px) — the 768–1023px band used to wrap the links
+   One row at every width (~63-65px) — the 768–1023px band used to wrap the links
    onto a second row (105px), which with a pinned filter bar under it took a
    quarter of a portrait iPad and half of a landscape phone. */
 .app-root {
-	--appnav-h: 3.5rem;
+	/* 44px logo + 0.6rem padding a side on phones; 52px + 0.4rem from 1024px. */
+	--appnav-h: 4rem;
+}
+@media (min-width: 1024px) {
+	.app-root {
+		--appnav-h: 4.1rem;
+	}
 }
 @media print {
 	.app-root {
@@ -1791,7 +1930,7 @@ nav.appnav {
 	padding-top: var(--safe-top);
 }
 :root[data-app] .app-root {
-	--appnav-h: calc(3.5rem + var(--safe-top));
+	--appnav-h: calc(4rem + var(--safe-top));
 }
 /* No nav (a reading surface, focus mode): the page itself starts below the
    strip. */
@@ -1905,9 +2044,91 @@ nav.appnav .brand {
 	display: inline-flex;
 	align-items: center;
 	margin-inline-end: 0.4rem;
+	/* The lockup's scale against its old 42px: 44px on a phone, 52px from
+	   1024px, where the name inside the artwork reads at the menu's size (logo
+	   ideas #5, 2026-12-07). The seasonal marks over it (PentecostFlames,
+	   LogoSeasonMark) are placed in rem × this, so they ride the same spot. */
+	--brand-k: 1.0476;
+}
+@media (min-width: 1024px) {
+	nav.appnav .brand {
+		--brand-k: 1.238;
+	}
+	nav.appnav .appnav-inner {
+		padding-block: 0.4rem;
+	}
+}
+/* A first-ever visit (app.html sets data-ink): the logo inks itself in once,
+   left to right, as if written. The artwork never mirrors, so neither does the
+   stroke's direction. */
+@media (prefers-reduced-motion: no-preference) {
+	:root[data-ink] nav.appnav .brand .brandmark {
+		animation: brand-ink 1.9s cubic-bezier(0.55, 0, 0.3, 1) 0.2s both;
+	}
+	/* The seasonal star / flames over the logo wait until it is drawn. */
+	:root[data-ink] nav.appnav .brand > :not(.brandmark) {
+		animation: brand-ink-after 2.1s step-end both;
+	}
+}
+@keyframes brand-ink-after {
+	from {
+		visibility: hidden;
+	}
+	to {
+		visibility: visible;
+	}
+}
+@keyframes brand-ink {
+	from {
+		clip-path: inset(0 100% 0 0); /* rtl-ok: unmirrored logo artwork */
+	}
+	to {
+		clip-path: inset(0 0 0 0);
+	}
 }
 nav.appnav .brand:hover {
 	text-decoration: none;
+}
+/* The brand and, in the installed app, the Back button before it (appNav):
+   one grid cell, so the bar's three-track grid is unchanged. */
+nav.appnav .navstart {
+	display: flex;
+	align-items: center;
+	gap: 0.25rem;
+	min-width: 0;
+}
+nav.appnav .appback {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.1rem;
+	min-height: 2.75rem;
+	padding-block: 0;
+	padding-inline: 0.15rem 0.5rem;
+	margin-inline-start: -0.4rem;
+	background: none;
+	border: 0;
+	border-radius: var(--radius-pill);
+	color: var(--accent);
+	font-size: var(--fs-body);
+	font-weight: 600;
+	cursor: pointer;
+	min-width: 0;
+}
+nav.appnav .appback:hover {
+	background: var(--surface);
+}
+nav.appnav .appback-label {
+	max-width: 11rem;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+/* A phone's bar has room for the chevron only; its label is the button's
+   aria-label and title. */
+@media (max-width: 519.98px) {
+	nav.appnav .appback-label {
+		display: none;
+	}
 }
 /* On desktop the menu is the grid's auto middle track — it shrinks to the
    links it wraps and rides the bar's centre (see .appnav-inner / .navlinks).
@@ -1987,9 +2208,7 @@ nav.appnav .navmore {
    1024px, and the search pill's ⌘K and "Sign in" wrapped onto a second line
    (they already did at 1024–1110px with six). So here the rails take what the
    brand and the controls need (auto) and the links centre in what is left,
-   and Home goes as on a tablet (the logo beside it goes home) — but only
-   where the Bible's link is there to make room for (English today); a bar of
-   six keeps Home. As on a tablet, a longer-label locale scrolls the links
+   and Home goes (as at every width with the links in the bar, below). As on a tablet, a longer-label locale scrolls the links
    inside their own track rather than spilling over the controls. From 1280px
    the symmetric 1fr | auto | 1fr grid has room again. */
 @media (min-width: 1024px) and (max-width: 1279.98px) {
@@ -2011,7 +2230,12 @@ nav.appnav .navmore {
 	nav.appnav .navlinks a {
 		padding-inline: 0.6rem;
 	}
-	nav.appnav .navlinks:has(a[data-section='bible']) a[data-home] {
+}
+/* Home is in the drawer only (phones): wherever the links sit in the bar the
+   logo beside them already goes home, and a "Home" pill was one more link
+   competing for the eye (nav/footer review #1). Tablets already did this. */
+@media (min-width: 768px) {
+	nav.appnav .navlinks a[data-home] {
 		display: none;
 	}
 }
@@ -2145,6 +2369,20 @@ nav.appnav .navsearch.navsearch-away {
 	opacity: 0;
 	visibility: hidden;
 }
+/* The word "Search" in the pill (nav/footer review #2): a bare magnifier plus
+   "⌘K" only spoke to power users, and search is how most readers move around
+   a library this size. Shown from 1280px, where the bar's symmetric rails have
+   room for it; below that the pill stays an icon (+ hint). */
+.navsearch-label {
+	display: none;
+	font-size: var(--fs-small);
+	padding-inline-end: 1.5rem;
+}
+@media (min-width: 1280px) {
+	.navsearch-label {
+		display: inline;
+	}
+}
 .navsearch-kbd {
 	display: none;
 	font-family: var(--font-sans);
@@ -2252,6 +2490,15 @@ nav.appnav .navsearch.navsearch-away {
 .prefs-btn:hover {
 	background: var(--surface);
 	color: var(--ornament);
+}
+/* The "Aa" glyph: the display face, set to sit optically level with the
+   bar's other 18–19px icons. */
+.prefs-aa {
+	font-family: var(--font-display);
+	font-size: var(--fs-body);
+	font-weight: 600;
+	line-height: 1;
+	letter-spacing: -0.01em;
 }
 .prefs-menu {
 	min-width: 16.5rem;
@@ -2382,8 +2629,11 @@ nav.appnav .navsearch.navsearch-away {
    not interactive, and in accent it reads as a link sitting above real links.
    The eyebrow above a page title keeps accent — there it IS the page's
    identity, and there is only one per page. */
+/* The family is stated, as .eyebrow's is: on an <h2> the base heading rule
+   would otherwise set it in the display serif (beauty review #9). */
 .section-label {
 	margin-bottom: 0.75rem;
+	font-family: var(--font-sans);
 	font-size: var(--fs-small);
 	line-height: 1.5;
 	font-weight: 600;
@@ -2455,8 +2705,14 @@ nav.appnav .navsearch.navsearch-away {
    Colour is deliberately NOT set here. These component classes are unlayered,
    so a `text-accent` beside the class would silently lose — and an eyebrow is
    accent above a page title (there it is the page's identity), muted in a
-   popover, and white on a cover scrim. Every call site states its own colour. */
+   popover, and white on a cover scrim. Every call site states its own colour.
+
+   The family IS set: 15 eyebrows are headings (<h2 class="eyebrow">), and the
+   base h1-h3 rule gave those the display serif, so "WHERE TO START READING"
+   sat in serif caps a few lines under "THE MISSIONARY CENTURY" in sans caps
+   (beauty review #9). One recipe, one family. */
 .eyebrow {
+	font-family: var(--font-sans);
 	font-size: var(--fs-eyebrow);
 	line-height: 1.4;
 	font-weight: 600;
@@ -3597,7 +3853,10 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
 	inset-inline: 0;
 	height: 2px;
 	z-index: var(--z-chrome);
-	background: var(--accent);
+	/* The ornament metal (gold; silver in a silver palette), not the link
+	   accent: the line is a book's gilt edge filling as you read, not
+	   something to press (beauty review #66). */
+	background: var(--ornament);
 	/* transform-origin takes no logical keyword, so RTL is flipped explicitly
 	   below — otherwise the bar fills from the left while the text runs
 	   right-to-left. */
@@ -3783,15 +4042,64 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
    italic (Noto Serif/Sans JP ship none), so emphasis keeps its weight rather
    than taking a synthesised slant — the rules below, for both — and Japanese
    takes no dropped initial.
-   The faces load from $lib/fonts-ja.css, on Japanese pages only. */
-:lang(ja) {
+   The faces load from $lib/fonts-ja.css, on Japanese pages only.
+   Simplified Chinese is the same: no spaces, a break between any two
+   characters, strict keeping 。，、 and closing marks off a line's start,
+   upright emphasis, no dropped initial; its faces are $lib/fonts-zh.css. */
+:lang(ja),
+:lang(zh) {
 	line-break: strict;
 	overflow-wrap: break-word;
 }
-:is(em, i, cite):is(:lang(ko), :lang(ja)) {
+:is(em, i, cite):is(:lang(ko), :lang(ja), :lang(zh)) {
 	font-style: normal;
 	font-weight: 600;
 }
-:is(blockquote, .italic):is(:lang(ko), :lang(ja)) {
+:is(blockquote, .italic):is(:lang(ko), :lang(ja), :lang(zh)) {
 	font-style: normal;
+}
+
+/* Japanese headings break at phrase boundaries (bunsetsu) where the browser
+   can find them, so a title never strands one kana or splits a word across
+   its two lines (beauty review #85). Headings only: in running prose the
+   character-level break above is right, and auto-phrase would leave ragged
+   lines. A browser without it keeps line-break: strict. */
+:is(h1, h2, h3, .text-h1, .text-h2, .text-h3):lang(ja) {
+	word-break: auto-phrase;
+}
+
+/* Arabic is never tracked (beauty review #82). Letter-spacing pulls apart
+   the joins a cursive script depends on, and the tracked uppercase eyebrow it
+   comes from has no meaning in a script without capitals: the eyebrow keeps
+   its weight and colour to set it apart instead. On the element itself (not
+   an Arabic ancestor), so a Latin island (lang="en") keeps its tracking;
+   !important because every tracked label is a class or a utility that would
+   otherwise win. A cover is left alone: cover-type.css sets each script's
+   tracking itself, and a Latin byline on an Arabic edition keeps its caps. */
+:lang(ar):not(.cover-type, .cover-plate, :is(.cover-type, .cover-plate) *) {
+	letter-spacing: 0 !important;
+}
+/* The Arabic display headings (beauty review #81). Amiri, a tall Naskh, ships
+   400 and 700 only, so the house 600 resolved to 700 and the long ascenders
+   and descenders met at the Latin heading's 1.15 leading: heavy and tight.
+   The page title asks for 500: the font matcher takes Amiri's 400 for that
+   (nothing heavier is tried below 500), while a Latin name in the heading,
+   still in variable Fraunces, sets at a real 500 rather than thinning to
+   400. Every heading takes a Naskh's line height. */
+:is(h1, .text-h1, .text-display):lang(ar) {
+	font-weight: 500;
+}
+:is(h1, h2, h3, .text-h1, .text-h2, .text-h3, .text-display):lang(ar) {
+	line-height: 1.5;
+}
+
+/* Amharic, Hindi and Korean read one step larger with more leading than the
+   Latin page (beauty review #84). Ethiopic syllables, Devanagari's
+   headstroke and its matras, and Hangul's stacked blocks are all denser per
+   character than Latin at the same font size, so the reading size the Latin
+   was set to is small for them. One step (~8%) larger, ~10% more leading,
+   on top of whatever size and spacing the reader has chosen. */
+.reading:is(:lang(am), :lang(hi), :lang(ko)) {
+	font-size: calc(1.18rem * 1.08 * var(--reading-scale, 1));
+	line-height: calc(var(--reading-leading, 1.85) * 1.1);
 }

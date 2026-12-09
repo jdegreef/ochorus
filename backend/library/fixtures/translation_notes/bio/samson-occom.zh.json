@@ -1,0 +1,22 @@
+{
+ "kind": "bio",
+ "slug": "samson-occom",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Romans 6:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Matthew 24:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Genesis 2:23",
+   "status": "self_rendered"
+  }
+ ]
+}

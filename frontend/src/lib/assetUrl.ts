@@ -66,8 +66,20 @@ export function remoteHtml(html: string, origin: string): string {
 	return mapHtml(html, (src) => remoteAsset(src, origin));
 }
 
-/** In the app: the downloaded copy when there is one, else the website's. */
-const appAsset = (path: string) => localAsset(path) ?? remoteAsset(path, APP_ASSET_ORIGIN);
+/** In the app: the downloaded copy when there is one, else the website's.
+ *
+ *  A drawn ground asked for under its layout's key (`groundQuery`) was saved
+ *  under its plain path, and may have been saved under an EARLIER design: the
+ *  saved file is never refreshed. So online it comes from the website, where
+ *  the key is what keeps ground and type in step, and only offline from the
+ *  phone. The pattern is `groundQuery`'s shape, written out here rather than
+ *  imported: this module is in every page's closure and coverLayouts is not. */
+const appAsset = (path: string) =>
+	localAsset(path) ??
+	(globalThis.navigator?.onLine === false
+		? localAsset(path.replace(/\?v=[a-z]+-[a-z]+$/, ''))
+		: undefined) ??
+	remoteAsset(path, APP_ASSET_ORIGIN);
 
 /** An image path as this build should fetch it (see the header). */
 export function assetUrl<T extends string | null | undefined>(path: T): T {

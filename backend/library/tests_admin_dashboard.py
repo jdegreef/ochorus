@@ -47,7 +47,7 @@ class AdminStatsTests(TestCase):
             slug="humility",
             language="sw",
             title="Unyenyekevu",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         Book.objects.create(
             author=author, slug="secret", language="en", title="Draft", is_published=False
@@ -75,7 +75,7 @@ class AdminStatsTests(TestCase):
         langs = {row["code"]: row for row in res.data["languages"]}
         self.assertEqual(langs["en"]["books"], 2)
         self.assertEqual(langs["en"]["chapters"], 2)
-        self.assertEqual(langs["sw"]["source_types"]["ai_unreviewed"], 1)
+        self.assertEqual(langs["sw"]["source_types"]["ai_translation"], 1)
         # English comes first (owner language), then by book count.
         self.assertEqual(res.data["languages"][0]["code"], "en")
 
@@ -84,7 +84,7 @@ class AdminStatsTests(TestCase):
         res = self.client.get("/api/admin/stats/")
         attn = res.data["attention"]
         self.assertEqual(attn["unpublished_books"], 1)
-        self.assertEqual(attn["unreviewed_translations"], 1)
+        self.assertNotIn("unreviewed_translations", attn)
         self.assertEqual(attn["authors_without_bio"], 1)
 
     @override_settings(DEBUG=False, ADMIN_EMAILS={"admin@example.com"})
@@ -102,7 +102,7 @@ class AdminStatsTests(TestCase):
         murray.bio_html = "<p>Long English bio.</p>"
         murray.save(update_fields=["bio_html"])
         AuthorTranslation.objects.create(
-            author=murray, language="sw", bio_html="<p>Wasifu.</p>", reviewed=True
+            author=murray, language="sw", bio_html="<p>Wasifu.</p>"
         )
         langs = {row["code"]: row for row in self.client.get("/api/admin/stats/").data["languages"]}
         self.assertEqual(langs["en"]["bios"], 1)
@@ -118,7 +118,7 @@ class AdminStatsTests(TestCase):
             slug="what-is-grace",
             language="sw",
             h1="Neema ni nini?",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         langs = {row["code"]: row for row in self.client.get("/api/admin/stats/").data["languages"]}
         self.assertEqual(langs["en"]["articles"], 2)
@@ -140,7 +140,7 @@ class AdminLanguageDetailTests(TestCase):
             Chapter.objects.create(book=b, order=1, title="One", body_html="<p>x</p>")
         Book.objects.create(
             author=self.murray, slug="humility", language="sw", title="Unyenyekevu",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         Sermon.objects.create(
             author=self.murray, slug="grace", language="en", title="Grace",
@@ -172,7 +172,7 @@ class AdminLanguageDetailTests(TestCase):
 
     @override_settings(DEBUG=True)
     def test_articles_present_and_todo(self):
-        # Two published English articles; one translated to Swahili (unreviewed).
+        # Two published English articles; one translated to Swahili.
         for i, slug in enumerate(("what-is-grace", "what-is-faith")):
             Article.objects.create(
                 slug=slug, language="en", h1=slug.replace("-", " ").title(),
@@ -181,14 +181,14 @@ class AdminLanguageDetailTests(TestCase):
         Article.objects.create(
             slug="what-is-grace", language="sw", h1="Neema Ni Nini?",
             body_html="<p>x</p>", is_published=True,
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         res = self.client.get("/api/admin/languages/sw/")
         self.assertEqual(res.status_code, 200)
-        # Present: the one translated article, carrying its review state so the
+        # Present: the one translated article, carrying its source type so the
         # admin row can badge it.
         self.assertEqual([a["slug"] for a in res.data["articles"]], ["what-is-grace"])
-        self.assertEqual(res.data["articles"][0]["source_type"], "ai_unreviewed")
+        self.assertEqual(res.data["articles"][0]["source_type"], "ai_translation")
         # Todo: the still-untranslated English article only.
         self.assertEqual(
             [a["slug"] for a in res.data["todo"]["articles"]], ["what-is-faith"]
@@ -268,7 +268,7 @@ class AdminCoverageTests(TestCase):
         Book.objects.create(author=author, slug="humility", language="en", title="Humility", sort_order=0)
         Book.objects.create(
             author=author, slug="humility", language="sw", title="Unyenyekevu",
-            source_type=Book.SourceType.AI_UNREVIEWED, sort_order=0,
+            source_type=Book.SourceType.AI_TRANSLATION, sort_order=0,
         )
         Book.objects.create(author=author, slug="abide", language="en", title="Abide", sort_order=1)
         Sermon.objects.create(author=author, slug="grace", language="en", title="Grace", body_html="<p>g</p>")
@@ -291,7 +291,7 @@ class AdminCoverageTests(TestCase):
         # Canonical title comes from the English row; cells carry source_type.
         self.assertEqual(books["humility"]["title"], "Humility")
         self.assertEqual(books["humility"]["cells"]["en"], "public_domain")
-        self.assertEqual(books["humility"]["cells"]["sw"], "ai_unreviewed")
+        self.assertEqual(books["humility"]["cells"]["sw"], "ai_translation")
         self.assertNotIn("es", books["humility"]["cells"])  # missing → absent
         # Rows ordered by sort_order.
         self.assertEqual([b["slug"] for b in res.data["books"]], ["humility", "abide"])
@@ -327,22 +327,22 @@ class AdminCoverageTests(TestCase):
     @override_settings(DEBUG=True)
     def test_bios_matrix(self):
         # Row = author. English cell is the original Author.bio_html; a translated
-        # cell carries the review state; a bio counts only when its LONG-form body
+        # cell reads ai_translation; a bio counts only when its LONG-form body
         # is present (a short-bio-only translation is not a bio in the matrix).
         author = Author.objects.get(slug="am")
         author.bio_html = "<p>Life of Andrew Murray.</p>"
         author.save()
-        AuthorTranslation.objects.create(author=author, language="sw", bio_html="<p>Maisha.</p>", reviewed=True)
-        AuthorTranslation.objects.create(author=author, language="es", bio_html="<p>Vida.</p>", reviewed=False)
+        AuthorTranslation.objects.create(author=author, language="sw", bio_html="<p>Maisha.</p>")
+        AuthorTranslation.objects.create(author=author, language="es", bio_html="<p>Vida.</p>")
         booth = Author.objects.create(slug="cb", name="Catherine Booth", bio_html="<p>Booth.</p>")
-        AuthorTranslation.objects.create(author=booth, language="sw", bio="short only", reviewed=True)
+        AuthorTranslation.objects.create(author=booth, language="sw", bio="short only")
 
         res = self.client.get("/api/admin/coverage/")
         bios = {b["slug"]: b for b in res.data["bios"]}
         self.assertEqual(bios["am"]["title"], "Andrew Murray")
         self.assertEqual(bios["am"]["cells"]["en"], "present")
-        self.assertEqual(bios["am"]["cells"]["sw"], "ai_reviewed")
-        self.assertEqual(bios["am"]["cells"]["es"], "ai_unreviewed")
+        self.assertEqual(bios["am"]["cells"]["sw"], "ai_translation")
+        self.assertEqual(bios["am"]["cells"]["es"], "ai_translation")
         # Booth has only an English bio; the short-only sw translation isn't present.
         self.assertEqual(bios["cb"]["cells"], {"en": "present"})
         # Rows sorted by author name.
@@ -373,19 +373,19 @@ class AdminCoverageTests(TestCase):
     @override_settings(DEBUG=True)
     def test_articles_matrix(self):
         # Row = article slug, titled by the English h1. The English original is
-        # site writing, so it reads "present" (not PD); a translated cell carries
-        # its review state. An article-only language still becomes a column.
+        # site writing, so it reads "present" (not PD); a translated cell reads
+        # ai_translation. An article-only language still becomes a column.
         Article.objects.create(slug="trust", language="en", h1="How to Trust God", body_html="<p>t</p>", sort_order=1)
         Article.objects.create(
             slug="trust", language="fr", h1="Comment faire confiance", body_html="<p>t</p>",
-            source_type=Book.SourceType.AI_UNREVIEWED, sort_order=1,
+            source_type=Book.SourceType.AI_TRANSLATION, sort_order=1,
         )
         Article.objects.create(
             slug="abide", language="en", h1="Abiding in Christ", body_html="<p>a</p>", sort_order=0,
         )
         Article.objects.create(
             slug="abide", language="es", h1="Permanecer", body_html="<p>a</p>",
-            source_type=Book.SourceType.AI_REVIEWED, sort_order=0,
+            source_type=Book.SourceType.AI_TRANSLATION, sort_order=0,
         )
 
         res = self.client.get("/api/admin/coverage/")
@@ -395,8 +395,8 @@ class AdminCoverageTests(TestCase):
         by_slug = {a["slug"]: a for a in articles}
         self.assertEqual(by_slug["trust"]["title"], "How to Trust God")
         self.assertNotIn("author", by_slug["trust"])
-        self.assertEqual(by_slug["trust"]["cells"], {"en": "present", "fr": "ai_unreviewed"})
-        self.assertEqual(by_slug["abide"]["cells"], {"en": "present", "es": "ai_reviewed"})
+        self.assertEqual(by_slug["trust"]["cells"], {"en": "present", "fr": "ai_translation"})
+        self.assertEqual(by_slug["abide"]["cells"], {"en": "present", "es": "ai_translation"})
 
     @override_settings(DEBUG=True)
     def test_bio_rows_list_stale_languages(self):
@@ -404,13 +404,13 @@ class AdminCoverageTests(TestCase):
         under `stale`; a current one isn't, and a row with none has no key."""
         author = Author.objects.create(slug="spurgeon", name="C. H. Spurgeon", bio_html="<p>b</p>")
         AuthorTranslation.objects.create(
-            author=author, language="es", bio_html="<p>b</p>", reviewed=True, source_stale=True
+            author=author, language="es", bio_html="<p>b</p>", source_stale=True
         )
         AuthorTranslation.objects.create(author=author, language="sw", bio_html="<p>b</p>")
         res = self.client.get("/api/admin/coverage/")
         bios = {b["slug"]: b for b in res.data["bios"]}
         self.assertEqual(bios["spurgeon"]["stale"], ["es"])
-        self.assertEqual(bios["spurgeon"]["cells"]["es"], "ai_reviewed")
+        self.assertEqual(bios["spurgeon"]["cells"]["es"], "ai_translation")
 
     @override_settings(DEBUG=True)
     def test_copyright_blocked_books_are_flagged(self):
@@ -423,16 +423,16 @@ class AdminCoverageTests(TestCase):
         self.assertNotIn("blocked", books["humility"])
 
     @override_settings(DEBUG=True)
-    def test_sermon_cells_carry_review_state(self):
-        """A translated sermon shows ai_unreviewed like a book, so the matrix can
-        link it to the review queue; the original stays "present"."""
+    def test_sermon_cells_carry_source_type(self):
+        """A translated sermon shows ai_translation like a book; the original
+        stays "present"."""
         author = Author.objects.get(slug="am")
         Sermon.objects.create(
             author=author, slug="grace", language="sw", title="Neema", body_html="<p>n</p>",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         res = self.client.get("/api/admin/coverage/")
-        self.assertEqual(res.data["sermons"][0]["cells"], {"en": "present", "sw": "ai_unreviewed"})
+        self.assertEqual(res.data["sermons"][0]["cells"], {"en": "present", "sw": "ai_translation"})
 
     @override_settings(DEBUG=True)
     def test_rows_carry_distinct_readers(self):
@@ -471,90 +471,6 @@ class AdminCoverageTests(TestCase):
     @override_settings(DEBUG=False, ADMIN_EMAILS={"admin@example.com"})
     def test_requires_admin(self):
         res = self.client.get("/api/admin/coverage/")
-        self.assertIn(res.status_code, (401, 403))
-
-
-class AdminReviewQueueTests(TestCase):
-    def setUp(self):
-
-        self.client = APIClient()
-        self.author = Author.objects.create(slug="am", name="Andrew Murray")
-        self.book = Book.objects.create(
-            author=self.author, slug="humility", language="sw", title="Unyenyekevu",
-            source_type=Book.SourceType.AI_UNREVIEWED,
-        )
-        # A reviewed book and a public-domain original should NOT appear.
-        Book.objects.create(
-            author=self.author, slug="abide", language="es", title="Permaneced",
-            source_type=Book.SourceType.AI_REVIEWED,
-        )
-        Book.objects.create(author=self.author, slug="humility", language="en", title="Humility")
-        self.tr = AuthorTranslation.objects.create(
-            author=self.author, language="sw", bio_html="<p>Wasifu.</p>", reviewed=False
-        )
-        AuthorTranslation.objects.create(
-            author=self.author, language="es", bio="Bio.", reviewed=True
-        )  # reviewed → excluded
-
-    @override_settings(DEBUG=True)
-    def test_lists_only_unreviewed(self):
-        # The payload is a single filtered/paged `results` list across all three
-        # content types, not per-type arrays — sermons were invisible while the
-        # shape was {books, bios}. See tests_review_queue for the full contract.
-        res = self.client.get("/api/admin/review-queue/")
-        self.assertEqual(res.status_code, 200)
-        rows = res.data["results"]
-        books = [r for r in rows if r["kind"] == "book"]
-        bios = [r for r in rows if r["kind"] == "bio"]
-        self.assertEqual([b["slug"] for b in books], ["humility"])
-        self.assertEqual(books[0]["language"], "sw")
-        self.assertEqual([b["language"] for b in bios], ["sw"])
-        self.assertTrue(bios[0]["has_long"])
-
-    @override_settings(DEBUG=True)
-    def test_approve_book_flips_source_type(self):
-        res = self.client.post(
-            "/api/admin/review-queue/",
-            {"kind": "book", "slug": "humility", "language": "sw"},
-            format="json",
-        )
-        self.assertEqual(res.status_code, 200)
-        self.book.refresh_from_db()
-        self.assertEqual(self.book.source_type, Book.SourceType.AI_REVIEWED)
-        # It drops out of the queue afterwards.
-        follow = self.client.get("/api/admin/review-queue/")
-        self.assertEqual([r for r in follow.data["results"] if r["kind"] == "book"], [])
-
-    @override_settings(DEBUG=True)
-    def test_approve_bio_marks_reviewed(self):
-        res = self.client.post(
-            "/api/admin/review-queue/",
-            {"kind": "bio", "slug": "am", "language": "sw"},
-            format="json",
-        )
-        self.assertEqual(res.status_code, 200)
-        self.tr.refresh_from_db()
-        self.assertTrue(self.tr.reviewed)
-
-    @override_settings(DEBUG=True)
-    def test_approve_public_domain_book_rejected(self):
-        res = self.client.post(
-            "/api/admin/review-queue/",
-            {"kind": "book", "slug": "humility", "language": "en"},
-            format="json",
-        )
-        self.assertEqual(res.status_code, 400)
-
-    @override_settings(DEBUG=True)
-    def test_bad_payload_rejected(self):
-        res = self.client.post(
-            "/api/admin/review-queue/", {"kind": "book"}, format="json"
-        )
-        self.assertEqual(res.status_code, 400)
-
-    @override_settings(DEBUG=False, ADMIN_EMAILS={"admin@example.com"})
-    def test_requires_admin(self):
-        res = self.client.get("/api/admin/review-queue/")
         self.assertIn(res.status_code, (401, 403))
 
 
@@ -824,7 +740,7 @@ class AdminAuditDismissTests(TestCase):
         body = {"check": "giant_chapters", "book": "humility", "language": "en", "ref": "1"}
         self.client.post("/api/admin/audit/dismiss/", body, format="json")
         self.assertEqual(self._giants()["total"], 1)
-        # Undo carries its target in the query string (like undoReview).
+        # Undo carries its target in the query string (the query string, not the body).
         res = self.client.delete(
             "/api/admin/audit/dismiss/?check=giant_chapters&book=humility&language=en&ref=1"
         )
@@ -1795,7 +1711,7 @@ class AdminBookDetailTests(TestCase):
         Chapter.objects.create(book=en, order=2, title="Chapter II", body_html=body_of(200, end="."))
         Book.objects.create(
             author=author, slug="humility", language="sw", title="Unyenyekevu",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
 
     @override_settings(DEBUG=True)
@@ -1812,7 +1728,7 @@ class AdminBookDetailTests(TestCase):
         self.assertIn("mid-split", chapters[1]["flags"])
         self.assertIn("generic-title", chapters[2]["flags"])
         self.assertNotIn("mid-split", chapters[2]["flags"])  # last chapter, no next
-        self.assertEqual(langs["sw"]["source_type"], "ai_unreviewed")
+        self.assertEqual(langs["sw"]["source_type"], "ai_translation")
 
     @override_settings(DEBUG=True)
     def test_unknown_slug_404(self):
@@ -1944,7 +1860,7 @@ class AdminBookPublishTests(TestCase):
         # An unpublished AI edition, ready to be made live.
         self.sw = Book.objects.create(
             author=self.author, slug="humility", language="sw", title="Unyenyekevu",
-            source_type=Book.SourceType.AI_UNREVIEWED, is_published=False,
+            source_type=Book.SourceType.AI_TRANSLATION, is_published=False,
         )
 
     @override_settings(DEBUG=True)
@@ -2081,7 +1997,7 @@ class AdminSermonDetailTests(TestCase):
         )
         Sermon.objects.create(
             author=self.author, slug="grace", language="es", title="Toda la gracia",
-            body_html="<p>uno dos</p>", source_type=Book.SourceType.AI_UNREVIEWED,
+            body_html="<p>uno dos</p>", source_type=Book.SourceType.AI_TRANSLATION,
             is_published=False,
         )
 
@@ -2095,12 +2011,12 @@ class AdminSermonDetailTests(TestCase):
         self.assertEqual(langs[0]["code"], "en")
         self.assertEqual(langs[0]["scripture_ref"], "Eph 2:8")
         es = next(row for row in langs if row["code"] == "es")
-        self.assertEqual(es["source_type"], "ai_unreviewed")
+        self.assertEqual(es["source_type"], "ai_translation")
         self.assertFalse(es["is_published"])
 
     @override_settings(DEBUG=True)
-    def test_carries_study_material_topics_review_and_gaps(self):
-        from .models import Quote, ReviewOutcome, Topic, TopicSermon
+    def test_carries_study_material_topics_and_gaps(self):
+        from .models import Quote, Topic, TopicSermon
 
         en = Sermon.objects.get(slug="grace", language="en")
         en.summary = "Grace alone."
@@ -2110,10 +2026,6 @@ class AdminSermonDetailTests(TestCase):
         topic = Topic.objects.create(slug="grace", title="Grace")
         TopicSermon.objects.create(topic=topic, sermon_slug="grace")
         Quote.objects.create(slug="q1", author=self.author, text="By grace.", sermon=en, paragraph=1)
-        ReviewOutcome.objects.create(
-            kind="sermon", slug="grace", language="es",
-            outcome=ReviewOutcome.Outcome.NEEDS_WORK, note="Verse 8 is off.",
-        )
 
         data = self.client.get("/api/admin/sermons/grace/").data
         langs = {row["code"]: row for row in data["languages"]}
@@ -2122,11 +2034,6 @@ class AdminSermonDetailTests(TestCase):
         self.assertEqual(langs["en"]["study_questions"][0]["answer"], "A gift.")
         self.assertEqual(langs["en"]["excerpt"], "one two three")
         self.assertEqual((langs["en"]["quotes"], langs["es"]["quotes"]), (1, 0))
-        self.assertIsNone(langs["en"]["review"])
-        self.assertEqual(
-            (langs["es"]["review"]["outcome"], langs["es"]["review"]["note"]),
-            ("needs_work", "Verse 8 is off."),
-        )
         self.assertEqual(data["topics"], [{"slug": "grace", "title": "Grace"}])
         # The languages it is still missing, for the Translate buttons.
         missing = {row["code"] for row in data["untranslated"]["languages"]}
@@ -2714,7 +2621,7 @@ class AdminAuditFixJobTests(TestCase):
 
 class AdminLanguageHealthTests(TestCase):
     """The per-language health score — a composite of readiness, coverage,
-    review and engagement, ranked healthiest-first."""
+    and engagement, ranked healthiest-first."""
 
     def setUp(self):
         self.client = APIClient()
@@ -2722,7 +2629,7 @@ class AdminLanguageHealthTests(TestCase):
         self.author = Author.objects.create(slug="am", name="Andrew Murray", bio="")
 
         # A small, deterministic library: English is the source shelf (the
-        # coverage ceiling); Spanish has half of it, one edition still unreviewed.
+        # coverage ceiling); Spanish has half of it.
         for i in range(4):
             Book.objects.create(
                 author=self.author, slug=f"b{i}", language="en", title=f"B{i}",
@@ -2730,11 +2637,11 @@ class AdminLanguageHealthTests(TestCase):
             )
         Book.objects.create(
             author=self.author, slug="b0", language="es", title="B0",
-            is_published=True, source_type=Book.SourceType.AI_REVIEWED,
+            is_published=True, source_type=Book.SourceType.AI_TRANSLATION,
         )
         Book.objects.create(
             author=self.author, slug="b1", language="es", title="B1",
-            is_published=True, source_type=Book.SourceType.AI_UNREVIEWED,
+            is_published=True, source_type=Book.SourceType.AI_TRANSLATION,
         )
         # No Bible mock is needed: the scoreboard scores with verify_bible=False,
         # so it never makes the live Take Root call (see test_makes_no_bible_call).
@@ -2745,13 +2652,13 @@ class AdminLanguageHealthTests(TestCase):
         self.assertEqual(res.status_code, 200)
         return res.data
 
-    def test_source_language_scores_full_on_coverage_and_review(self):
+    def test_source_language_scores_full_on_coverage(self):
         data = self._get()
         by_code = {r["code"]: r for r in data["languages"]}
         self.assertEqual(data["source_published_books"], 4)
         en = by_code["en"]
         self.assertEqual(en["scores"]["coverage"], 1.0)
-        self.assertEqual(en["scores"]["review"], 1.0)
+        self.assertNotIn("review", en["scores"])
         self.assertTrue(en["is_source"])
 
     def test_coverage_is_measured_against_the_source_shelf(self):
@@ -2782,13 +2689,6 @@ class AdminLanguageHealthTests(TestCase):
         self.assertAlmostEqual(
             es["scores"]["coverage"], (b * 0.5 + s * 1.0) / (b + s), places=3
         )
-
-    def test_review_score_reflects_the_unreviewed_share(self):
-        by_code = {r["code"]: r for r in self._get()["languages"]}
-        es = by_code["es"]
-        # 1 of 2 published Spanish books is unreviewed → review score 0.5.
-        self.assertEqual(es["content"]["unreviewed_books"], 1)
-        self.assertAlmostEqual(es["scores"]["review"], 0.5, places=3)
 
     def test_ranked_healthiest_first(self):
         codes = [r["health"] for r in self._get()["languages"]]
@@ -2846,7 +2746,7 @@ class AdminLanguageHealthTests(TestCase):
         today = timezone.localdate()
         LanguageHealthSnapshot.objects.create(
             language="es", date=today - timedelta(days=8), score_version=SCORE_VERSION,
-            health=10, readiness=0, coverage=0, review=0, engagement=0,
+            health=10, readiness=0, coverage=0, engagement=0,
         )
         es = {r["code"]: r for r in self._get()["languages"]}["es"]
         self.assertEqual(es["week_change"], es["health"] - 10)
@@ -2861,7 +2761,7 @@ class AdminLanguageHealthTests(TestCase):
         LanguageHealthSnapshot.objects.create(
             language="es", date=timezone.localdate() - timedelta(days=22),
             score_version=SCORE_VERSION,
-            health=10, readiness=0, coverage=0, review=0, engagement=0,
+            health=10, readiness=0, coverage=0, engagement=0,
         )
         es = {r["code"]: r for r in self._get()["languages"]}["es"]
         self.assertIsNone(es["week_change"])
@@ -2882,8 +2782,8 @@ class AdminLanguageHealthTests(TestCase):
                 health._READER_WINDOW_DAYS,
             ),
             (
-                3,
-                {"readiness": 0.35, "coverage": 0.30, "review": 0.20, "engagement": 0.15},
+                4,
+                {"readiness": 0.45, "coverage": 0.35, "engagement": 0.20},
                 {"books": 0.50, "sermons": 0.25, "bios": 0.15, "plans": 0.10},
                 25,
                 90,
@@ -2899,7 +2799,7 @@ class AdminLanguageHealthTests(TestCase):
         LanguageHealthSnapshot.objects.create(
             language="es", date=timezone.localdate() - timedelta(days=8),
             score_version=SCORE_VERSION - 1,
-            health=10, readiness=0, coverage=0, review=0, engagement=0,
+            health=10, readiness=0, coverage=0, engagement=0,
         )
         data = self._get()
         es = {r["code"]: r for r in data["languages"]}["es"]

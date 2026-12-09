@@ -1,0 +1,167 @@
+{
+ "kind": "sermon",
+ "slug": "what-have-i-to-do-any-more-with-idols",
+ "language": "ar",
+ "job_issue": 8824,
+ "references": [
+  {
+   "reference": "Hosea 14:8",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Hosea 14:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 4:5",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 53:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hosea 14:8",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 54:5",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Hosea 14:5",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "John 14:16",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "John 16:7",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Isaiah 27:3",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Exodus 20:5",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "John 2:14-15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 10:37",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Chronicles 31:1",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Matthew 5:30",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 6:14",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 7:39",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Corinthians 7:29",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "1 Thessalonians 5:13",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 13:17",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Galatians 4:19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Corinthians 12:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Corinthians 4:15",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "2 Timothy 3:4",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Revelation 18:2",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Proverbs 3:16-17",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Proverbs 19:17",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Matthew 25:40",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "2 Corinthians 9:8",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Isaiah 51:12",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Isaiah 41:14",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Psalms 118:27",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Peter 4:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hosea 14:5",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Corinthians 6:14",
+   "status": "self_rendered"
+  }
+ ]
+}

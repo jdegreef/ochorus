@@ -1,22 +1,25 @@
 import { building } from '$app/environment';
+import { IS_APP } from '$lib/platform';
 import {
 	listBooks,
 	listAuthors,
 	listTopics,
 	listSermons,
 	listPlans,
+	getQuotePage,
+	listQuoteAuthors,
 	AUTHOR_TILE_KEYS,
 	pick,
 	toCoverBook,
 	toCoverFace,
 	TOPIC_COUNT_KEYS,
 	type AuthorBio,
-	type AuthorTileData,
 	type BookSummary,
 	type CoverBook,
 	type CoverFace,
 	type HubAudience,
 	type PlanSummary,
+	type Quote,
 	type SermonSummary,
 	type TopicCount,
 	type TopicSummary
@@ -33,6 +36,7 @@ import { availableNeeds } from '$lib/needFinder';
 import { startWith } from '$lib/sermonPicks';
 import { lengthBucket } from '$lib/sermonLength';
 import { DEFAULT_WPM } from '$lib/readingPace.svelte';
+import { seasonShelves, type ShelfSeason } from '$lib/seasonShelf';
 
 /**
  * The home page's public shelves — the hero's covers, Discover, the authors grid, the topic chips
@@ -71,7 +75,7 @@ export interface HomeShelves {
 	/** The logged-out home's Discover shelf, right under the hero: `featured`'s
 	 *  pick with the hero's books left out and its authors avoided. */
 	discover: CoverBook[];
-	authors: AuthorTileData[];
+	authors: HomeAuthor[];
 	topics: TopicCount[];
 	/** The library's totals in this language — /about's stats band reads them. */
 	counts: { books: number; sermons: number };
@@ -87,6 +91,11 @@ export interface HomeShelves {
 	 *  a snapshot from before the finder reads as none, and the home falls back
 	 *  to the topic chips. */
 	needs?: string[];
+	/** "A book for this week" (homepage beauty #18): one painted full text
+	 *  with a selling line of its own (`hook`), the same all week, leading the
+	 *  Discover row. Optional: a language whose books carry no hook has none,
+	 *  and the row stands alone. */
+	weekBook?: { book: CoverBook; hook: string };
 	/** Reading plans on the logged-out home (design review 2026-11, #21):
 	 *  three, rotated per deploy like the shelves, and how many this language
 	 *  has for the "See all" link. Optional: an older snapshot has none, and
@@ -97,7 +106,48 @@ export interface HomeShelves {
 	 *  these", three under 10 minutes, the three newest — and the shelf's size.
 	 *  Optional: an older snapshot has none, and the section hides. */
 	sermons?: HomeSermons;
+	/** "For this season": each season's row this language can fill
+	 *  ($lib/seasonShelf); the browser shows today's. Optional: an older
+	 *  snapshot has none, and the row hides. */
+	seasons?: Partial<Record<ShelfSeason, CoverBook[]>>;
+	/** Three covers for each young-reader hub's door on the home page
+	 *  (`HomeAudienceHubs`, homepage beauty #6): the curated `HUB_COVER_SLUGS`
+	 *  this language has, filled from its other painted editions for that
+	 *  audience. Optional: an older snapshot has none, and the doors keep
+	 *  their icon. */
+	hubCovers?: Partial<Record<HubAudience, CoverFace[]>>;
 }
+
+/** The covers each hub's door fans out, in their places: the young-reader
+ *  classics and series that stand for each shelf best. */
+export const HUB_COVER_SLUGS: Record<HubAudience, readonly string[]> = {
+	young_readers: ['pilgrims-progress-children', 'brave-for-god', 'tell-me-the-story-1'],
+	teens: ['rooted-1', 'pilgrims-progress-teens', 'real-questions-1']
+};
+const HUB_COVER_COUNT = 3;
+
+/** Each hub's three door covers (`HomeShelves.hubCovers`): the curated slugs
+ *  this language has, the rest filled from its painted editions for that
+ *  audience. A hub with fewer than two to show gets none, and keeps its icon. */
+export function hubCovers(
+	painted: BookSummary[],
+	audiences: HubAudience[]
+): Partial<Record<HubAudience, CoverFace[]>> {
+	const bySlug = new Map(painted.map((b) => [b.slug, b]));
+	const out: Partial<Record<HubAudience, CoverFace[]>> = {};
+	for (const audience of audiences) {
+		const curated = HUB_COVER_SLUGS[audience]
+			.map((slug) => bySlug.get(slug))
+			.filter((b): b is BookSummary => !!b);
+		const kind = audience === 'teens' ? 'teens' : 'children';
+		const fill = painted.filter((b) => editionKind(b.slug) === kind && !curated.includes(b));
+		const picks = [...curated, ...fill].slice(0, HUB_COVER_COUNT);
+		if (picks.length >= 2) out[audience] = picks.map(toCoverFace);
+	}
+	return out;
+}
+
+
 
 /** A sermon row's fields — no topics, no dates: the row needs only these. */
 export type SermonTile = Pick<
@@ -111,6 +161,55 @@ export interface HomeSermons {
 	short: SermonTile[];
 	recent: SermonTile[];
 	total: number;
+	/** One reviewed sentence from a sermon, in its preacher's own words
+	 *  (homepage beauty #9): that sermon leads "Start with these" as a card
+	 *  with the line. English only — the quotations are drawn from the English
+	 *  texts. Optional: none found, and the list stands as it was. */
+	quote?: SermonQuote;
+}
+
+export interface SermonQuote {
+	/** The sermon the line is from, as a row draws it. */
+	sermon: SermonTile;
+	text: string;
+	/** The reader's `?p=` index of the paragraph it stands in. */
+	paragraph: number;
+}
+
+/** A quotation fits the card at two or three lines of the display face. */
+const QUOTE_MAX = 160;
+
+/**
+ * Every reviewed sermon quotation short enough for the card. The featured
+ * pool (`/quotes/featured/`) holds about one sermon line, so this lists the
+ * quoted authors and reads each one's page. Tolerant: a failed request only
+ * means fewer lines. (A `kind=sermon` filter on the API would make it one
+ * request.)
+ */
+async function sermonQuotePool(): Promise<Quote[]> {
+	const authors = await listQuoteAuthors().catch(() => []);
+	const pages = await Promise.all(
+		authors.map((a) => getQuotePage(a.slug).then((p) => p.quotes, () => []))
+	);
+	return pages.flat().filter((q) => q.source.kind === 'sermon' && q.text.length <= QUOTE_MAX);
+}
+
+/**
+ * The line the sermons section leads with: one quotation from the pool drawn
+ * from a sermon this language has, chosen per deploy like the shelves.
+ */
+export function sermonQuote(
+	pool: Quote[],
+	sermons: SermonSummary[],
+	day: number
+): SermonQuote | undefined {
+	const bySlug = new Map(sermons.map((s) => [s.slug, s]));
+	const fits = pool
+		.filter((q) => bySlug.has(q.source.slug))
+		.sort((x, y) => x.slug.localeCompare(y.slug));
+	const [q] = pickByDay(fits, 1, day, (x) => x.source.slug);
+	if (!q) return undefined;
+	return { sermon: sermonTile(bySlug.get(q.source.slug)!), text: q.text, paragraph: q.paragraph };
 }
 
 /**
@@ -226,7 +325,11 @@ function startablePlans(plans: PlanSummary[]): PlanSummary[] {
 const shelf = <T>(pending: Promise<T[]>): Promise<T[]> =>
 	building ? pending : pending.catch(() => []);
 
-const authorTile = (a: AuthorBio): AuthorTileData => pick(a, AUTHOR_TILE_KEYS);
+/** What the home roster draws: an author tile, and the years under the name
+ *  on the night band (homepage beauty #10). */
+const HOME_AUTHOR_KEYS = [...AUTHOR_TILE_KEYS, 'birth_year', 'death_year'] as const;
+export type HomeAuthor = Pick<AuthorBio, (typeof HOME_AUTHOR_KEYS)[number]>;
+const authorTile = (a: AuthorBio): HomeAuthor => pick(a, HOME_AUTHOR_KEYS);
 const topicCount = (t: TopicSummary): TopicCount => pick(t, TOPIC_COUNT_KEYS);
 
 /**
@@ -270,13 +373,21 @@ export function deriveHomeShelves(
 	// only, filtered BEFORE `pickByDay`, so the six still favour six authors.
 	const pickSix = (pool: BookSummary[], avoid: string[] = []) =>
 		pickByDay(pool, 6, day, (b) => b.author.slug, avoid).map(toCoverBook);
+	// Chosen before the row, from the week number alone, so it holds all week
+	// (the row is picked per day); the row then leaves it out.
+	const week = weekBook(painted, hero.map((b) => b.slug), day);
+	const discover = pickSix(
+		discoverPool(painted, hero).filter((b) => b.slug !== week?.book.slug),
+		hero.map((b) => b.author.slug)
+	);
 	return {
 		hero: hero.map(toCoverFace),
 		// The classics on the dashboard's shelf too, as on the logged-out one (#12).
 		featured: pickSix(discoverPool(painted, [])),
 		// Under the hero: none of the books it fans out, and other writers
 		// first, so the first two blocks of the page never repeat each other.
-		discover: pickSix(discoverPool(painted, hero), hero.map((b) => b.author.slug)),
+		discover,
+		weekBook: week,
 		// Most-published first (name breaks ties, so the cap is stable across
 		// builds) — if only eight authors fit, they should be the substantial ones.
 		authors: authors
@@ -300,11 +411,29 @@ export function deriveHomeShelves(
 		audiences,
 		tonight: tonightPool({ books, sermons, authors }, language, day),
 		sermons: homeSermons(sermons, day),
+		seasons: seasonShelves(books),
+		hubCovers: hubCovers(painted, audiences),
 		needs: availableNeeds(topics),
 		plans: { picks: pickByDay(startablePlans(plans), HOME_PLAN_COUNT, day, (p) => p.slug), total: plans.length }
 	};
 }
 
+/** The week's book: of the painted full texts with a hook (not a young-
+ *  reader edition, not one the hero shows — its curated classics hold still),
+ *  one chosen by the week number, so every deploy in a week leads with the
+ *  same book. The Discover row is picked after it and leaves it out. */
+export function weekBook(
+	painted: BookSummary[],
+	shown: string[],
+	day: number
+): HomeShelves['weekBook'] {
+	const pool = painted
+		.filter((b) => b.hook?.trim() && !editionKind(b.slug) && !shown.includes(b.slug))
+		.sort((a, b) => a.slug.localeCompare(b.slug));
+	if (!pool.length) return undefined;
+	const b = pool[Math.floor(day / 7) % pool.length];
+	return { book: toCoverBook(b), hook: b.hook!.trim() };
+}
 /** The hero's three: the curated classics this language has, in their places,
  *  each missing one filled by another painted full-text book (never a
  *  young-reader edition) — by an author the fan does not have yet where it
@@ -325,6 +454,11 @@ function heroBooks(painted: BookSummary[], day: number): BookSummary[] {
 
 /** Fetch the four lists for `lang` and derive the snapshot, seeded with today. */
 export async function homeShelves(lang: string): Promise<HomeShelves> {
+	// At build only, and started beside the lists rather than after them: the
+	// phone app derives this snapshot on the device at each launch
+	// (`readHomeSnapshot`), where a dozen quote requests for one line would
+	// cost the first screen.
+	const quotes = lang === 'en' && !IS_APP ? sermonQuotePool() : null;
 	const [books, authors, topics, sermons, audiences, plans] = await Promise.all([
 		shelf(listBooks(lang)),
 		// The endpoint defaults to `en`, so calling it bare gave EVERY locale's
@@ -349,5 +483,10 @@ export async function homeShelves(lang: string): Promise<HomeShelves> {
 		// Tolerant even while building, like topics: a section that hides.
 		listPlans(lang).catch(() => [] as PlanSummary[])
 	]);
-	return deriveHomeShelves({ books, authors, topics, sermons, audiences, plans }, dayNumber(), lang);
+	const shelves = deriveHomeShelves({ books, authors, topics, sermons, audiences, plans }, dayNumber(), lang);
+	if (quotes && shelves.sermons) {
+		const quote = sermonQuote(await quotes, sermons, dayNumber());
+		if (quote) shelves.sermons.quote = quote;
+	}
+	return shelves;
 }

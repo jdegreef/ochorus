@@ -30,5 +30,5 @@ API: `GET /api/library/books/`, `/api/library/books/<slug>/`,
 
 A canonical work is identified by `Book.slug`. Each *language* of that work is a
 separate `Book` row sharing the slug, unique by `(slug, language)`. The
-`source_type` field distinguishes public-domain originals from AI translations
-(reviewed / unreviewed).
+`source_type` field distinguishes public-domain originals (`public_domain`) from
+AI translations (`ai_translation`).

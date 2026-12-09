@@ -1,7 +1,6 @@
 {
  "am": {
   "about": "ስለዚህ ሥራ",
-  "ai_unreviewed": "ይህ በAI የተሠራና በቋንቋው አፍ መፍቻ ተናጋሪ እንዲገመገም የሚጠብቅ ትርጉም ነው። የደራሲው የመጀመሪያ ጽሑፍ አይደለም።",
   "author_title": "ስለ ደራሲው",
   "chapter": "ምዕራፍ {n}",
   "contents": "ማውጫ",
@@ -23,7 +22,6 @@
  },
  "ar": {
   "about": "عن هذا الكتاب",
-  "ai_unreviewed": "هذه ترجمة أُعدّت بالذكاء الاصطناعي وهي بانتظار مراجعة متحدث أصلي باللغة. وليست النص الأصلي للمؤلف.",
   "author_title": "عن المؤلف",
   "chapter": "الفصل {n}",
   "contents": "جدول المحتويات",
@@ -45,7 +43,6 @@
  },
  "es": {
   "about": "Acerca de este libro",
-  "ai_unreviewed": "Esta es una traducción hecha con IA que está pendiente de revisión por un hablante nativo. No es el texto original del autor.",
   "author_title": "Acerca del autor",
   "chapter": "Capítulo {n}",
   "contents": "Índice",
@@ -67,7 +64,6 @@
  },
  "fr": {
   "about": "À propos de ce livre",
-  "ai_unreviewed": "Ceci est une traduction réalisée par IA, en attente de relecture par un locuteur natif. Ce n’est pas le texte original de l’auteur.",
   "author_title": "À propos de l’auteur",
   "chapter": "Chapitre {n}",
   "contents": "Table des matières",
@@ -89,7 +85,6 @@
  },
  "hi": {
   "about": "इस पुस्तक के बारे में",
-  "ai_unreviewed": "यह AI द्वारा किया गया अनुवाद है, जिसकी किसी मूल भाषी द्वारा समीक्षा होना अभी बाकी है। यह लेखक का मूल पाठ नहीं है।",
   "author_title": "लेखक के बारे में",
   "chapter": "अध्याय {n}",
   "contents": "विषय-सूची",
@@ -111,7 +106,6 @@
  },
  "ja": {
   "about": "この作品について",
-  "ai_unreviewed": "これはAIによる翻訳で、ネイティブスピーカーによる確認を待っています。著者自身の原文ではありません。",
   "author_title": "著者について",
   "chapter": "第{n}章",
   "contents": "目次",
@@ -133,7 +127,6 @@
  },
  "ko": {
   "about": "이 책에 대하여",
-  "ai_unreviewed": "이 책은 AI로 번역되었으며 원어민의 검토를 기다리고 있습니다. 저자가 쓴 원문이 아닙니다.",
   "author_title": "저자 소개",
   "chapter": "{n}장",
   "contents": "목차",
@@ -155,7 +148,6 @@
  },
  "lg": {
   "about": "Ku kitabo kino",
-  "ai_unreviewed": "Kuno kuvvuunula okwakolebwa AI, okulindiridde okwekenneenyezebwa omwogezi w'olulimi luno ow'enzaalwa. Si bigambo by'omuwandiisi ebyasooka.",
   "author_title": "Ku Muwandiisi",
   "chapter": "Essuula {n}",
   "contents": "Ebirimu",
@@ -177,7 +169,6 @@
  },
  "pt": {
   "about": "Sobre este livro",
-  "ai_unreviewed": "Esta é uma tradução feita por IA que aguarda revisão por um falante nativo. Não é o texto original do autor.",
   "author_title": "Sobre o autor",
   "chapter": "Capítulo {n}",
   "contents": "Índice",
@@ -199,7 +190,6 @@
  },
  "ru": {
   "about": "Об этой книге",
-  "ai_unreviewed": "Это перевод, выполненный искусственным интеллектом и ещё ожидающий проверки носителем языка. Это не оригинальный текст автора.",
   "author_title": "Об авторе",
   "chapter": "Глава {n}",
   "contents": "Содержание",
@@ -221,7 +211,6 @@
  },
  "sw": {
   "about": "Kuhusu kitabu hiki",
-  "ai_unreviewed": "Hii ni tafsiri iliyofanywa na AI inayosubiri kupitiwa na mzungumzaji mzawa. Si maandishi asilia ya mwandishi.",
   "author_title": "Kuhusu Mwandishi",
   "chapter": "Sura ya {n}",
   "contents": "Yaliyomo",
@@ -243,7 +232,6 @@
  },
  "uk": {
   "about": "Про цю книгу",
-  "ai_unreviewed": "Це переклад, зроблений штучним інтелектом, який ще очікує перевірки носієм мови. Це не оригінальний текст автора.",
   "author_title": "Про автора",
   "chapter": "Розділ {n}",
   "contents": "Зміст",
@@ -265,7 +253,6 @@
  },
  "vi": {
   "about": "Về tác phẩm này",
-  "ai_unreviewed": "Đây là bản dịch bằng AI đang chờ người bản ngữ duyệt lại. Đây không phải là văn bản gốc của tác giả.",
   "author_title": "Về tác giả",
   "chapter": "Chương {n}",
   "contents": "Mục lục",
@@ -284,5 +271,26 @@
   "answers_young": "Ghi chú cho người lớn",
   "answers_teens": "Một cách trả lời",
   "questions_reflect": "Câu hỏi suy ngẫm"
+ },
+ "zh": {
+  "about": "关于本书",
+  "author_title": "关于作者",
+  "chapter": "第{n}章",
+  "contents": "目录",
+  "edition": "本版由 Ochorus——一座免费的基督教经典图书馆——预备。",
+  "full_bio": "完整传记请见：",
+  "more": "更多免费经典请见：",
+  "ochorus_html": "<p class=\"vision\">“让基督教信仰的伟大经典免费供应给世界各地的教会——用他们自己的语言，为了神的荣耀。”</p><p>Ochorus 是一个以加拿大维多利亚和乌干达坎帕拉为基地的基督教事工。自 2021 年起，我们寻找过去伟大的基督教书籍，为今天的读者悉心编辑，然后免费送出——免费阅读，免费保存。</p><p>我们不只是一个网站。我们把在乌干达印刷的书直接送到东非各地人们的手中——在牧者大会上，也在邀请我们服事的教会、学校和监狱里。</p><h2>在 {site} 继续阅读</h2><ul><li>数百部经典、讲道和传记——全部免费，没有广告，无需账户。</li><li>多种语言的书——从英语和斯瓦希里语到阿拉伯语和印地语。</li><li>读经计划、标记和笔记，在你的每台设备上同步。</li><li>可以收听，也可以保存书籍离线阅读。</li><li>像这本一样的免费下载。欢迎自由分享。</li></ul><p class=\"verse\">“你们得到的时候没有付代价，所以给的时候也不要收代价。” <span>马太福音 10:8</span></p>",
+  "ochorus_title": "关于 Ochorus",
+  "public_domain": "本书的文本属于公有领域。本版由 Ochorus——一座免费的基督教经典图书馆——预备。",
+  "published": "首次出版于 {year} 年。",
+  "read_online": "免费在线阅读：",
+  "translation_edition": "本译本由 Ochorus——一座免费的基督教经典图书馆——预备。",
+  "translation_rights": "本书的原文属于公有领域。本译本由 Ochorus——一座免费的基督教经典图书馆——预备。",
+  "questions_young": "一起聊一聊",
+  "questions_teens": "值得思考的问题",
+  "answers_young": "给大人的提示",
+  "answers_teens": "一种回答方式",
+  "questions_reflect": "思考题"
  }
 }

@@ -14,7 +14,7 @@ import type {
 } from './library-admin';
 
 /** The composite's ingredients, in the order the backend weights them. */
-export const HEALTH_KEYS: HealthScoreKey[] = ['readiness', 'coverage', 'review', 'engagement'];
+export const HEALTH_KEYS: HealthScoreKey[] = ['readiness', 'coverage', 'engagement'];
 
 export interface SignalPoints {
 	key: HealthScoreKey;
@@ -114,12 +114,6 @@ export function countLine(
 			return shelfKinds(shelf)
 				.map((k) => `${k} ${Math.round(100 * Math.min(1, have(l, k) / shelf.source[k]))}%`)
 				.join(' · ');
-		case 'review': {
-			const total = l.content.published_books;
-			return total
-				? `${nf.format(total - l.content.unreviewed_books)} of ${nf.format(total)} reviewed`
-				: 'nothing to review';
-		}
 		case 'engagement':
 			if (!engagementTarget) return plural(l.readers, 'reader');
 			// Past the target the bar is full; "30 of 25" would read as a bug.
@@ -174,7 +168,7 @@ export function nextActions(
 			? `Clear the go-live ${blocking.length === 1 ? 'blocker' : 'blockers'}: ${blocking.map((c) => c.label).join(', ')}`
 			: 'Close the remaining go-live gaps',
 		perUnit: null,
-		href: `/admin/languages/${code}#sec-readiness`,
+		href: `/languages/${code}#sec-readiness`,
 		cta: 'Open readiness'
 	});
 
@@ -201,7 +195,7 @@ export function nextActions(
 				missingBooks && mixTotal
 					? (pts.coverage.max * shelf.mix.books) / mixTotal / shelf.source.books
 					: null,
-			href: `/admin/languages/${code}#sec-${worst?.k ?? 'books'}`,
+			href: `/languages/${code}#sec-${worst?.k ?? 'books'}`,
 			cta: `Open ${worst?.k ?? 'books'}`
 		});
 	} else {
@@ -211,20 +205,8 @@ export function nextActions(
 			gain: pts.coverage.lost,
 			label: `Translate more books (${missing} of ${sourceBooks} not here yet)`,
 			perUnit: sourceBooks ? pts.coverage.max / sourceBooks : null,
-			href: `/admin/languages/${code}#sec-books`,
+			href: `/languages/${code}#sec-books`,
 			cta: 'Open books'
-		});
-	}
-
-	const unreviewed = l.content.unreviewed_books;
-	if (unreviewed > 0) {
-		out.push({
-			key: 'review',
-			gain: pts.review.lost,
-			label: `Review ${plural(unreviewed, 'AI-translated book')}`,
-			perUnit: l.content.published_books ? pts.review.max / l.content.published_books : null,
-			href: `/admin/review?language=${code}`,
-			cta: 'Open review queue'
 		});
 	}
 
@@ -280,8 +262,6 @@ export interface Portfolio {
 	live: number;
 	/** Median translation score, or null with no translations. */
 	median: number | null;
-	/** Books awaiting human review, across every language. */
-	awaitingReview: number;
 	/** Translations failing a go-live check, live or not. */
 	blocked: AdminLanguageHealth[];
 }
@@ -299,7 +279,6 @@ export function portfolio(languages: AdminLanguageHealth[]): Portfolio {
 			: scores.length % 2
 				? scores[mid]
 				: Math.round((scores[mid - 1] + scores[mid]) / 2),
-		awaitingReview: languages.reduce((s, l) => s + l.content.unreviewed_books, 0),
 		blocked: translations.filter((l) => !l.readiness.ready)
 	};
 }

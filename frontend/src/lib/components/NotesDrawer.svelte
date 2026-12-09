@@ -110,7 +110,7 @@
 									onclick={close}
 								>
 									{#if hl.text}
-										<span class="block text-small italic text-text">“{hl.text}”</span>
+										<span class="block text-small italic text-text"><q>{hl.text}</q></span>
 										{#if hl.detached}
 											<span class="mt-1 block text-micro text-muted">{t('marks.detached')}</span>
 										{/if}

@@ -12,7 +12,7 @@ const reviewer: AdminScope[] = [
 		languages: ['es'],
 		role: 'reviewer'
 	},
-	{ capability: 'review', verb: 'act', languages: ['es'], role: 'reviewer' },
+	{ capability: 'feedback', verb: 'act', languages: ['es'], role: 'reviewer' },
 	{
 		capability: 'translate',
 		verb: 'suggest',
@@ -24,8 +24,8 @@ const ability = (label: string) => ABILITIES.find((a) => a.label.startsWith(labe
 
 describe('hasAbility', () => {
 	it('follows the verb ladder', () => {
-		expect(hasAbility(ability('Record review'), reviewer, false)).toBe(true);
-		expect(hasAbility(ability('Confirm other'), reviewer, false)).toBe(false);
+		expect(hasAbility(ability('Triage reader'), reviewer, false)).toBe(true);
+		expect(hasAbility(ability('Queue translation'), reviewer, false)).toBe(false);
 		expect(hasAbility(ability('File translation'), reviewer, false)).toBe(true);
 	});
 
@@ -47,9 +47,9 @@ describe('opensSection', () => {
 
 	it('opens what the grants open and never a super-only section', () => {
 		const sections = open(reviewer);
-		expect(sections).toContain('/admin/review');
+		expect(sections).toContain('/crm/feedback');
 		expect(sections).toContain('/admin/help');
-		expect(sections).not.toContain('/admin/users');
+		expect(sections).not.toContain('/crm/users');
 		expect(sections).not.toContain('/admin/team');
 	});
 });
@@ -61,12 +61,12 @@ describe('sectionRequirement', () => {
 		const words = (href: string) =>
 			sectionRequirement(ADMIN_SECTIONS.find((s) => s.href === href)!, label);
 		expect(words('/admin/team')).toBe('Super admin only');
-		expect(words('/admin/users')).toBe('Needs <users>');
+		expect(words('/crm/users')).toBe('Needs <users>');
 		expect(words('/admin/help')).toBe('Needs any admin access');
 	});
 
 	it('never names an undefined capability', () => {
-		expect(sectionRequirement({ href: '/x', label: 'X', group: 'Settings' }, label)).toBe('Needs any admin access');
+		expect(sectionRequirement({ href: '/x', label: 'X', system: 'admin', group: 'Access' }, label)).toBe('Needs any admin access');
 	});
 });
 

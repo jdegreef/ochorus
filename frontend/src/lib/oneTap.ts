@@ -4,6 +4,7 @@ import { auth } from '$lib/auth.svelte';
 import { noteSignupSourceUndoable } from '$lib/signupSource';
 import { signInSheet } from '$lib/signInSheet.svelte';
 import { IS_APP } from '$lib/platform';
+import { ADMIN_ROOTS } from '$lib/adminRoutes';
 
 /**
  * Google One Tap: the "Continue as Grace" prompt Google shows a reader who is
@@ -41,7 +42,7 @@ const GSI_SRC = 'https://accounts.google.com/gsi/client';
  * account offer for whichever Google account the device holds is not
  * something to put in front of a child.
  */
-const QUIET_PREFIXES = ['/login', '/reset-password', '/welcome', '/admin', '/email', '/young-readers', '/teens'];
+const QUIET_PREFIXES = ['/login', '/reset-password', '/welcome', ...ADMIN_ROOTS, '/email', '/young-readers', '/teens'];
 const YOUNG_EDITION = /^\/books\/[^/]+-(children|teens)(\/|$)/;
 
 /** Would we ask on this page? (Signed-in state is the caller's to check.) */

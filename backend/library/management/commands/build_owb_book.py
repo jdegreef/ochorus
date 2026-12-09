@@ -79,9 +79,8 @@ meaning, and the conclusion points into the library. `{{OWB:<record id>}}` in
 either is replaced with that sentence's text, so a quotation can't drift from
 the translation; any other quotation of the text must match OWB-B by hand.
 
-Every sentence of OWB is an AI-assisted draft until a reviewer approves it, so
-the edition is created `ai_unreviewed`; `approve_translation` promotes it. Like
-every book, `seed_books` creates it on deploy from the fixture. Idempotent.
+The edition is created `ai_translation` (OWB is an AI-assisted translation).
+Like every book, `seed_books` creates it on deploy from the fixture. Idempotent.
 """
 
 from __future__ import annotations
@@ -192,9 +191,11 @@ def split_psalm_title(text: str, language: str = "en") -> tuple[str, str]:
     end = 0
     while m := LANGUAGES[language].psalm_title.match(text, end):
         end = m.end()
-    return " ".join(text[:end].split()), text[end:]
+    return LANGUAGES[language].tidy(" ".join(text[:end].split())), text[end:]
 
 _SPAN = re.compile(r"\{\{([a-z_]+):([^{}]*)\}\}")
+#: A space with no Latin letter or digit beside it (see `Language.unspaced`).
+_UNSPACED_JOIN = re.compile(r"(?<![A-Za-z0-9]) (?![A-Za-z0-9])")
 _VERSE = re.compile(r"\\v (\d+) ?")
 _LINE = re.compile(r" ?\\q ?")
 _EMBED = re.compile(r"\{\{OWB:([A-Z0-9]+\.\d+\.\d+\.s\d+)\}\}")
@@ -245,9 +246,10 @@ def plain(text: str, lines: bool = False, language: str = "en") -> str:
     """A rendering with every setting at its default. Its poetry lines run
     together, or with `lines` are kept apart by a newline."""
     text = _SPAN.sub(lambda m: choose(m, language), text)
+    tidy = LANGUAGES[language].tidy
     if not lines:
-        return curl_singles(" ".join(_LINE.sub(" ", text).split()))
-    return "\n".join(curl_singles(" ".join(line.split())) for line in _LINE.split(text))
+        return tidy(curl_singles(" ".join(_LINE.sub(" ", text).split())))
+    return "\n".join(tidy(curl_singles(" ".join(line.split()))) for line in _LINE.split(text))
 
 
 def heading_text(heading: str, language: str = "en") -> str:
@@ -291,6 +293,19 @@ class Language:
     defaults: dict = field(default_factory=dict)
     #: Whether the language quotes « » outside (`quote_marks.convert`).
     outer_guillemets: bool = False
+    #: Written without spaces between words (Chinese): sentences and verses
+    #: join bare, and OWB's layout space around a poetry break is dropped
+    #: wherever no Latin letter or digit stands beside it — the rule the
+    #: bundled popover text follows (`scripts/build_owb_bible.py`).
+    unspaced: bool = False
+
+    @property
+    def space(self) -> str:
+        """What stands between two sentences or verses run together."""
+        return "" if self.unspaced else " "
+
+    def tidy(self, text: str) -> str:
+        return _UNSPACED_JOIN.sub("", text) if self.unspaced else text
 
 
 LANGUAGES = {
@@ -410,6 +425,143 @@ LANGUAGES = {
             r"|D(?:os filhos de Corá|e [A-ZÁÉ][a-záéã]+))\.[ \n]*"
         ),
         defaults={"deity_pronoun": 1},
+    ),
+    "sw": Language(
+        introduction="Utangulizi",
+        conclusion="Hitimisho",
+        attribution=(
+            "Maandiko kutoka Open Word Bible ({site}), kwa Kiswahili, kiwango cha Uwiano, "
+            "commit {commit}: imetolewa kwa umma chini ya CC0 1.0. "
+            "Utangulizi na hitimisho vimeandikwa na Ochorus."
+        ),
+        disputed_note=(
+            "Nakala za zamani zaidi za {book} hazina {ref}. Biblia nyingi huichapisha, "
+            "kama hapa, peke yake na ndani ya mabano."
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "Nakala za zamani zaidi za Marko zinaishia 16:8. Miisho miwili inayofuata, "
+            "mmoja mfupi na mrefu zaidi katika 16:9–20, iliongezwa baadaye. Biblia "
+            "nyingi huichapisha, kama hapa, peke yake na ndani ya mabano."
+        )},
+        psalm_title=re.compile(
+            r"(?:Kwa kiongozi wa kwaya|(?:[Zz]aburi|[Ww]imbo|[Mm]aombi|[Mm]askili|[Mm]ikitamu"
+            r"|[Ss]higaioni)\b[^.!?\n]*"
+            r"|(?:Ya|Wa) (?:wana wa Kora|[A-Z][a-z]+))\.[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+    ),
+    # OWB's own Amharic notes (`i18n/am.json` disputed_note, disputed_note_mark).
+    "am": Language(
+        introduction="መግቢያ",
+        conclusion="ማጠቃለያ",
+        attribution=(
+            "ቅዱሳት መጻሕፍት ከOpen Word Bible ({site})፣ በአማርኛ፣ «ሚዛናዊ» ደረጃ፣ "
+            "commit {commit}፦ በCC0 1.0 ለሕዝብ ይዞታ የተሰጠ። "
+            "መግቢያውና ማጠቃለያው በOchorus የተጻፉ ናቸው።"
+        ),
+        disputed_note=(
+            "የ{book} ቀደምት የእጅ ጽሑፎች {ref} የላቸውም። "
+            "አብዛኞቹ መጽሐፍ ቅዱሶች እንደዚህ በቅንፍ ለይተው ያትሙታል።"
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "የማርቆስ ወንጌል ቀደምት የእጅ ጽሑፎች በ16:8 ያበቃሉ። ቀጥለው የሚመጡት ሁለት "
+            "መደምደሚያዎች፣ አጭሩና በ16:9–20 ያለው ረጅሙ፣ በኋላ የተጨመሩ ናቸው። "
+            "አብዛኞቹ መጽሐፍ ቅዱሶች እንደዚህ በቅንፍ ለይተው ያትሟቸዋል።"
+        )},
+        # "ለመዘምራን አለቃ።", "የዳዊት መዝሙር።", "የመውጣት መዝሙር።", "የዳዊት።",
+        # "በሸሚኒት።": one Ethiopic sentence each, ending in ።.
+        psalm_title=re.compile(
+            r"(?:ለመዘምራን አለቃ|[^።!?\n]*(?:መዝሙር|ጸሎት|ማስኪል|ሚክታም|ቅኔ)"
+            r"|የ\S+(?: ልጆች)?|በ\S+)።[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+        outer_guillemets=True,
+    ),
+    # OWB's own Vietnamese notes (`i18n/vi.json` disputed_note, disputed_note_mark),
+    # with the book left to {book}. Quotation marks are “ ” as in English.
+    "vi": Language(
+        introduction="Lời Giới Thiệu",
+        conclusion="Lời Kết",
+        attribution=(
+            "Kinh Thánh trích từ Open Word Bible ({site}), tiếng Việt, cấp độ Cân bằng, "
+            "commit {commit}: được hiến tặng vào phạm vi công cộng theo CC0 1.0. "
+            "Lời giới thiệu và lời kết do Ochorus biên soạn."
+        ),
+        disputed_note=(
+            "Các bản chép tay sớm nhất của sách {book} không có {ref}. Phần lớn các bản "
+            "Kinh Thánh vẫn in đoạn này, như ở đây, tách riêng trong ngoặc vuông."
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "Các bản chép tay sớm nhất của sách Mác kết thúc ở 16:8. Hai đoạn kết theo "
+            "sau, một đoạn ngắn và đoạn dài hơn ở 16:9–20, được thêm vào về sau. Phần lớn "
+            "các bản Kinh Thánh vẫn in hai đoạn này, như ở đây, tách riêng trong ngoặc vuông."
+        )},
+        # "Cho nhạc trưởng.", "Thi thiên của Đa-vít.", "Lời cầu nguyện của
+        # Đa-vít.", "Bài ca đi lên.", "Của con cháu Cô-ra.", "Bài Mát-kin.": one
+        # sentence each.
+        psalm_title=re.compile(
+            r"(?:Cho nhạc trưởng|(?:Bài |Lời )?(?:[Tt]hi thiên|[Bb]ài ca|[Cc]ầu nguyện"
+            r"|[Mm]át-kin|[Mm]ích-tam|[Ss]i-ga-giôn)\b[^.!?\n]*"
+            r"|Của (?:con cháu Cô-ra|[A-ZĐ][^\s.,]*))\.[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+    ),
+    # OWB's own Hindi notes (`i18n/hi.json` disputed_note, disputed_note_mark),
+    # with the book left to {book}. Hindi writes no capitals, so OWB-hi sets
+    # no pronoun for God apart; the default is kept to match the bundled text.
+    "hi": Language(
+        introduction="भूमिका",
+        conclusion="उपसंहार",
+        attribution=(
+            "पवित्रशास्त्र Open Word Bible ({site}) से, हिन्दी, संतुलित स्तर, "
+            "commit {commit}: CC0 1.0 के अंतर्गत सार्वजनिक डोमेन को समर्पित। "
+            "भूमिका और उपसंहार Ochorus ने लिखे हैं।"
+        ),
+        disputed_note=(
+            "{book} की सबसे पुरानी पांडुलिपियों में {ref} नहीं है। अधिकांश बाइबलें "
+            "इसे छापती हैं, जैसे यहाँ, कोष्ठक में अलग करके।"
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "मरकुस की सबसे पुरानी पांडुलिपियाँ 16:8 पर समाप्त होती हैं। उसके बाद के "
+            "दो अंत, एक छोटा और 16:9–20 वाला लंबा अंत, बाद में जोड़े गए। अधिकांश "
+            "बाइबलें इन्हें छापती हैं, जैसे यहाँ, कोष्ठक में अलग करके।"
+        )},
+        # "संगीत-निर्देशक के लिए।", "दाऊद का भजन।", "चढ़ाई का गीत।", "दाऊद का।",
+        # "कोरह के पुत्रों का मस्कील।", "दाऊद का भजन, जब …।": one sentence each,
+        # ending in the danda. No comma may come before the keyword, so a first
+        # line that only mentions one (Psalm 143's "हे प्रभु, मेरी प्रार्थना
+        # सुन; …") is left in the psalm.
+        psalm_title=re.compile(
+            r"(?:संगीत-निर्देशक के लिए"
+            r"|[^।!?\n,;]*(?:भजन|गीत|प्रार्थना|मस्कील|मिक्ताम|शिग्गायोन)(?:,[^।!?\n]*)?"
+            r"|[^।!?\n,;]* का(?:,[^।!?\n]*)?)।[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+    ),
+    # OWB's own Chinese notes (`i18n/zh.json` disputed_note, disputed_note_mark),
+    # with the book left to {ref}. The deity pronoun stays at OWB's first
+    # option, 他/你: OWB-zh sets some pronouns for God outside that setting, so
+    # 祂/祢 would switch forms mid-verse (as `scripts/build_owb_bible.py` says).
+    "zh": Language(
+        introduction="导言",
+        conclusion="结语",
+        attribution=(
+            "经文出自 Open Word Bible（{site}），简体中文，“均衡”级别，"
+            "commit {commit}：以 CC0 1.0 贡献给公共领域。导言和结语由 Ochorus 撰写。"
+        ),
+        disputed_note="最早的抄本没有{ref}。大多数圣经都像这里一样印出这段，并用括号隔开。",
+        own_notes={"MRK.16.8.s2": (
+            "马可福音最早的抄本到16:8结束。后面的两个结尾，一个短的和16:9–20较长的"
+            "一个，是后来加上的。大多数圣经都像这里一样印出它们，并用括号隔开。"
+        )},
+        # "交给指挥。", "大卫的诗。", "大卫的。", "一首诗。", "上行之诗。",
+        # "按“不要毁坏”的曲调。", "用弦乐器。": one sentence each, ending in 。.
+        psalm_title=re.compile(
+            r"(?:交给指挥|用(?:弦乐器|笛)|作记念用|给耶杜顿|按[^。！？\n]*"
+            r"|[^。！？\n，“”]{0,12}(?:诗|歌|祷告|马斯基勒|米克坦|示迦约)"
+            r"|[^。！？\n，“”]{1,10}的)(?:，[^。！？\n]*)?。[ \n]*"
+        ),
+        unspaced=True,
     ),
 }
 
@@ -579,7 +731,7 @@ class Source:
             whole = sorted(s for s in sources if s != main and spread[s] == {english})
             parts = [self.summaries[s] for s in sorted([main, *whole]) if s in self.summaries]
             if parts:
-                out[english] = " ".join(parts)
+                out[english] = LANGUAGES[self.language].space.join(parts)
         return out
 
     def _words(self, chapter: int) -> list[dict]:
@@ -624,6 +776,7 @@ class Source:
         para: list[tuple[str, bool]] | None = None
         in_disputed = False
         every_line = self.code in VERSE
+        space = LANGUAGES[self.language].space
 
         title: list[str] = []
         #: English (chapter, verse)s already numbered — see `verse_number`.
@@ -636,13 +789,13 @@ class Source:
             if para:
                 parts = [para[0][0]]
                 for (_, before), (text, line) in zip(para, para[1:], strict=False):
-                    parts += ["<br>" if every_line or before or line else " ", text]
+                    parts += ["<br>" if every_line or before or line else space, text]
                 out.append("<p>" + "".join(parts) + "</p>")
             para = None
 
         def close_title():
             if title:
-                out.append("<p><em>" + " ".join(title) + "</em></p>")
+                out.append("<p><em>" + space.join(title) + "</em></p>")
                 title.clear()
 
         # A psalm whose title shares its first verse (see PSALM_TITLE).
@@ -758,7 +911,9 @@ class Source:
 
         def text(m: re.Match) -> str:
             return escape(
-                " ".join(t for _, t in verses_of(self.sentence(m[1]), language=self.language)),
+                LANGUAGES[self.language].space.join(
+                    t for _, t in verses_of(self.sentence(m[1]), language=self.language)
+                ),
                 quote=False,
             )
 
@@ -859,7 +1014,7 @@ class Command(BaseCommand):
             defaults=content,
             create_defaults={
                 **content,
-                "source_type": Book.SourceType.AI_UNREVIEWED,
+                "source_type": Book.SourceType.AI_TRANSLATION,
                 "is_published": True,
                 "sort_order": book_sort_order(slug),
             },

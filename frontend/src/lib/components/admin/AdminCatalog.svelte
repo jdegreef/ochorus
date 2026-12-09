@@ -327,21 +327,27 @@
 											/>
 										</th>
 									{/if}
-									<th class="py-2 text-start font-semibold">
+									<!-- min-w: on a phone the table scrolls in its box rather than
+									     squeezing titles to a word a line. -->
+									<th class="min-w-[11rem] py-2 pe-3 text-start font-semibold">
 										{cfg.titleLabel}
 									</th>
-									{#if d.facets.languages.length}<th class="py-2 text-start font-semibold">
+									{#if d.facets.languages.length}<th class="py-2 pe-3 text-start font-semibold">
 											Lang
 										</th>{/if}
 									{#if d.facets.sources.length}<th
-											class="hidden py-2 text-start font-semibold md:table-cell"
+											class="hidden py-2 pe-3 text-start font-semibold md:table-cell"
 										>
 											Source
 										</th>{/if}
-									{#each cfg.columns as c (c.field)}<th class="py-2 text-end font-semibold">
+									{#each cfg.columns as c (c.field)}<th
+											class="whitespace-nowrap py-2 ps-3 text-end font-semibold"
+										>
 											{c.label}
 										</th>{/each}
-									<th class="hidden py-2 text-end font-semibold sm:table-cell">
+									<th
+										class="hidden whitespace-nowrap py-2 ps-3 text-end font-semibold sm:table-cell"
+									>
 										{d.sort === 'updated' ? 'Changed' : 'Added'}
 									</th>
 									<th class="py-2"><span class="sr-only">Links</span></th>

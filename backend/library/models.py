@@ -336,10 +336,8 @@ class AuthorTranslation(models.Model):
     Author rows so the Author FK graph (books, sermons) stays intact — the
     English Author is canonical and every language points at the same row.
 
-    Populated by the AI-translate pipeline (``manage.py translate_author``).
-    ``reviewed`` tracks whether a native speaker has approved the wording
-    (flipped by ``approve_author_translation``); it records review state but is
-    not yet surfaced in the UI, so a bio is served whether or not it's reviewed.
+    Populated by the AI-translate pipeline (``manage.py translate_author``);
+    the repo is its source of truth (``seed_author_translations``).
     """
 
     author = models.ForeignKey(
@@ -355,14 +353,8 @@ class AuthorTranslation(models.Model):
     # set is translated, and — like every prose field here — served only in its
     # own language, never falling back to the English original.
     faq = models.JSONField(default=list, blank=True)
-    reviewed = models.BooleanField(default=False)
     # The English this was translated from has since been replaced, so the
-    # wording may describe text that no longer exists. Deliberately NOT modelled
-    # by clearing `reviewed`: that field also tells `seed_author_translations`
-    # "an approver owns this wording, don't overwrite it", so flipping it to
-    # signal staleness drops that protection and the next deploy replaces the
-    # approved translation with the repo's AI text. The two facts are
-    # independent — a translation can be both approved and stale.
+    # wording may describe text that no longer exists.
     source_stale = models.BooleanField(default=False)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
@@ -696,8 +688,7 @@ class BookManager(_DeferredVectorManager):
 class Book(models.Model):
     class SourceType(models.TextChoices):
         PUBLIC_DOMAIN = "public_domain", "Public domain (original language)"
-        AI_REVIEWED = "ai_reviewed", "AI translation — reviewed"
-        AI_UNREVIEWED = "ai_unreviewed", "AI translation — unreviewed"
+        AI_TRANSLATION = "ai_translation", "AI translation"
 
     author = models.ForeignKey(Author, on_delete=models.CASCADE, related_name="books")
     # Canonical, language-agnostic identifier shared across all languages of the
@@ -1058,8 +1049,7 @@ class Sermon(models.Model):
     title = models.CharField(max_length=300)
     # The sermon's text — e.g. "John 3:16" or "Isaiah 45:22".
     scripture_ref = models.CharField(max_length=160, blank=True)
-    # Provenance / translation status — shares Book's vocabulary so a machine
-    # translation carries the same "awaiting native review" trust badge.
+    # Provenance — shares Book's vocabulary: an original, or an AI translation.
     source_type = models.CharField(
         max_length=20,
         choices=Book.SourceType.choices,
@@ -1168,7 +1158,7 @@ class Sermon(models.Model):
             ]
         super().save(*args, **kwargs)
         # Skip the vector rebuild when a scoped save touches no indexed field
-        # (e.g. approve_sermon_translation flips only source_type).
+        # (e.g. a save that flips only is_published).
         # Both the FK name and its attname: update_fields accepts either.
         if update_fields is None or not {
             "title", "body_html", "body_text", "scripture_ref",
@@ -1238,12 +1228,8 @@ class Article(models.Model):
     # none. Empty list = nothing shown.
     qa = models.JSONField(default=list, blank=True)
 
-    # Provenance / translation status — shares Book's vocabulary (as Sermon does)
-    # so a machine translation carries the same "awaiting native review" trust
-    # badge and the approve command can flip it. English originals stay
-    # public_domain by default; a translated row ships ai_unreviewed until a
-    # native speaker signs it off. See backend/CLAUDE.md on never presenting an
-    # unreviewed translation as an original.
+    # Provenance — shares Book's vocabulary (as Sermon does). English originals
+    # stay public_domain by default; a translated row ships ai_translation.
     source_type = models.CharField(
         max_length=20,
         choices=Book.SourceType.choices,
@@ -2076,8 +2062,7 @@ class Language(models.Model):
 
     There is deliberately no ``retired`` state and no review gate: taking a
     language back down is a status change to ``DRAFT`` (the next build stops
-    advertising it), and translations go live wearing their "awaiting native
-    review" badge rather than waiting on an approval step.
+    advertising it), and translations go live without an approval step.
     """
 
     class Status(models.TextChoices):
@@ -2188,7 +2173,6 @@ class LanguageHealthSnapshot(models.Model):
     health = models.PositiveSmallIntegerField()
     readiness = models.FloatField()
     coverage = models.FloatField()
-    review = models.FloatField()
     engagement = models.FloatField()
 
     class Meta:
@@ -2201,71 +2185,6 @@ class LanguageHealthSnapshot(models.Model):
 
     def __str__(self) -> str:
         return f"{self.language} {self.date}: {self.health}"
-
-
-class ReviewOutcome(models.Model):
-    """A reviewer's decision about one AI translation, and who made it.
-
-    Deliberately a side-table rather than new values on ``Book.source_type`` /
-    ``AuthorTranslation.reviewed``. Those two fields are load-bearing elsewhere:
-    ``source_type`` drives the reader's "awaiting native review" badge and is
-    create-only in ``seed_books`` / ``seed_sermons`` (so a deploy cannot walk an
-    approval backwards), and ``reviewed`` tells ``seed_author_translations`` that
-    an approver owns the wording. Neither can express "a human read this and it
-    needs work" without breaking what already depends on them.
-
-    So the approve path still flips the original field — nothing downstream
-    changes — and this table records the decision *around* it: the outcome, the
-    reason, the reviewer, the timestamp. That is what makes an approval
-    undoable and auditable, and what gives a rejection somewhere to live
-    instead of looking identical to "nobody has opened it yet".
-    """
-
-    class Kind(models.TextChoices):
-        BOOK = "book", "Book"
-        SERMON = "sermon", "Sermon"
-        BIO = "bio", "Author bio"
-
-    class Outcome(models.TextChoices):
-        APPROVED = "approved", "Approved"
-        NEEDS_WORK = "needs_work", "Needs work"
-
-    kind = models.CharField(max_length=10, choices=Kind.choices)
-    # Natural key of the reviewed row, matching the fixture convention: a book
-    # and a sermon may legitimately share a slug, which is why `kind` is part of
-    # the uniqueness constraint rather than the slug alone.
-    slug = models.SlugField(max_length=200)
-    language = models.CharField(max_length=10)
-    outcome = models.CharField(max_length=12, choices=Outcome.choices)
-    note = models.TextField(blank=True)
-    reviewer = models.EmailField(blank=True)
-    decided_at = models.DateTimeField(auto_now_add=True)
-    # Maker-checker: a reviewer who only holds ``review:act`` records a
-    # *provisional* decision that does NOT flip ``source_type`` — the item stays
-    # in the queue until someone with ``review:approve`` (or a super admin)
-    # confirms it, which does the flip. ``confirmed_at`` unset ⇒ provisional;
-    # ``reviewer`` stays the original proposer, ``confirmed_by`` is the approver
-    # (they may differ — the two-person value of the workflow). A decision made
-    # directly by an approver is confirmed on the spot (both set to them).
-    confirmed_by = models.EmailField(blank=True)
-    confirmed_at = models.DateTimeField(null=True, blank=True)
-
-    class Meta:
-        ordering = ["-decided_at"]
-        constraints = [
-            models.UniqueConstraint(
-                fields=["kind", "slug", "language"], name="uniq_review_outcome"
-            ),
-        ]
-        indexes = [models.Index(fields=["outcome", "language"])]
-
-    @property
-    def is_provisional(self) -> bool:
-        """Recorded but not yet confirmed by an approver (so not applied)."""
-        return self.confirmed_at is None
-
-    def __str__(self) -> str:
-        return f"{self.kind}:{self.slug} [{self.language}] {self.outcome}"
 
 
 class AuditDismissal(models.Model):
@@ -2383,150 +2302,6 @@ class AuditScan(models.Model):
         return f"audit scan {self.started_at:%Y-%m-%d %H:%M} ({self.trigger})"
 
 
-class TranslationNote(models.Model):
-    """One scripture reference in one translation, and where its wording came from.
-
-    The translation pipeline already works this out and writes it into a pull
-    request body, where it is invisible to the person who has to act on it. A
-    verse recovered verbatim from our own shipped corpus needs no review; a verse
-    the translator had to render itself is the actual review task, and there is
-    currently no field anywhere that says which is which.
-
-    Not a fixture model, and deliberately not part of the content file: content
-    ships as one file per work so parallel translation jobs cannot collide, and
-    threading review metadata into those files would reintroduce exactly that
-    conflict. Upserted by the pipeline instead, like ``AuthorTranslation``.
-    """
-
-    class Status(models.TextChoices):
-        MINED = "mined", "Mined verbatim from our corpus"
-        SELF_RENDERED = "self_rendered", "Rendered by the translator — unverified"
-
-    kind = models.CharField(max_length=10, choices=ReviewOutcome.Kind.choices)
-    slug = models.SlugField(max_length=200)
-    language = models.CharField(max_length=10)
-    reference = models.CharField(max_length=64)
-    status = models.CharField(max_length=16, choices=Status.choices)
-    # Which shipped file the wording was taken from, for a mined verse. Free of
-    # a FK on purpose: the source may be a book in another language's fixture,
-    # and a dangling reference must never block a translation from shipping.
-    source_file = models.CharField(max_length=200, blank=True)
-    # Where in the body it appears, so the reviewer can be taken straight there.
-    block_index = models.PositiveIntegerField(null=True, blank=True)
-    # Provenance for the whole translation, repeated per row so a single query
-    # answers "which job produced this, and how".
-    job_issue = models.PositiveIntegerField(null=True, blank=True)
-    pull_request = models.PositiveIntegerField(null=True, blank=True)
-    created_at = models.DateTimeField(auto_now_add=True)
-
-    class Meta:
-        ordering = ["kind", "slug", "language", "block_index", "reference"]
-        indexes = [models.Index(fields=["kind", "slug", "language"])]
-
-    def __str__(self) -> str:
-        return f"{self.reference} [{self.language}] {self.status}"
-
-
-class VerseReview(models.Model):
-    """A reviewer's decision about ONE flagged scripture quotation.
-
-    `ReviewOutcome` records the same thing for a whole work, and that is the
-    granularity that made the backlog immovable: 187 translations are
-    `ai_unreviewed` and none is approved, because approving one means answering
-    "is this 35-chapter book right, yes or no" with no way to work the specific
-    lines. `TranslationNote` already says WHICH lines — a verse the translator
-    rendered itself, rather than recovered verbatim from our corpus, is the
-    actual review task — but nothing could record that a reviewer had settled
-    one, so the list was read-only advice.
-
-    A SEPARATE TABLE, and not a field on `TranslationNote`, for a reason that is
-    not stylistic: `seed_translation_notes` re-seeds by `delete()` then
-    `bulk_create()`, so a decision stored there would not merely be walked back
-    on the next deploy — it would be destroyed. Keyed by the same natural key so
-    the two join at read time, and the notes can be rebuilt from the repo as
-    often as the pipeline likes without touching a human judgement.
-
-    Keyed per TRANSLATION — (kind, slug, language, reference) — not per
-    (language, reference) across the corpus. #972 proposed the latter, on the
-    grounds that one verse is re-flagged in every book so one decision should
-    settle them all. The shipped notes do not bear that out: 1,570 flagged
-    quotations span 1,517 distinct (language, reference) pairs and only 48 pairs
-    recur at all, so grouping would collapse 3% of the work — and a rendering
-    right in one book can still be wrong in another.
-
-    Nor is it keyed per SITE, which would be the ideal: 33 rows across three
-    files flag the same reference twice in one work at genuinely different
-    blocks (`the-way-to-god.pt` quotes Ephesians 3:19b at block 0 and again at
-    block 22), and one decision covers both. There is no key that would separate
-    them — 984 of the 1,570 flagged notes carry no `block_index` at all, so for
-    two thirds of the corpus the site is simply not recorded. The reviewer is
-    shown each occurrence and its wording, so nothing is hidden; the judgement
-    is one per verse per translation, and the counts are computed over DISTINCT
-    references so a work can actually reach "settled".
-    """
-
-    class Outcome(models.TextChoices):
-        APPROVED = "approved", "Rendering is right"
-        NEEDS_WORK = "needs_work", "Needs work"
-
-    kind = models.CharField(max_length=10, choices=ReviewOutcome.Kind.choices)
-    slug = models.SlugField(max_length=200)
-    language = models.CharField(max_length=10)
-    reference = models.CharField(max_length=64)
-    outcome = models.CharField(max_length=12, choices=Outcome.choices)
-    note = models.TextField(blank=True)
-    reviewer = models.EmailField(blank=True)
-    decided_at = models.DateTimeField(auto_now=True)
-
-    class Meta:
-        ordering = ["kind", "slug", "language", "reference"]
-        constraints = [
-            models.UniqueConstraint(
-                fields=["kind", "slug", "language", "reference"],
-                name="uniq_verse_review",
-            ),
-        ]
-        # The review screen asks "which of THIS translation's verses are
-        # settled", once per item it lists.
-        indexes = [models.Index(fields=["kind", "slug", "language"])]
-
-    def __str__(self) -> str:
-        return f"{self.reference} [{self.language}] {self.outcome}"
-
-
-class ReviewNote(models.Model):
-    """A reviewer's free note on one CHAPTER of a translation under review.
-
-    The review queue already keeps a note per WORK (``ReviewOutcome.note``, the
-    "needs work" reason) and per flagged VERSE (``VerseReview``). Neither holds
-    what a reviewer actually notices while reading the side-by-side: "chapter 4
-    drops the second half of paragraph 3", "the hymn in chapter 7 should stay in
-    English". This is that — several per chapter if need be, kept in order, so
-    a second reviewer (or the next session) picks up where the first stopped.
-
-    Advisory: it gates nothing. A separate table, like ``VerseReview``, so no
-    reseed can touch it. ``chapter`` is the chapter's ``order``; a sermon, a
-    single body, uses 0.
-    """
-
-    kind = models.CharField(max_length=10, choices=ReviewOutcome.Kind.choices)
-    slug = models.SlugField(max_length=200)
-    language = models.CharField(max_length=10)
-    chapter = models.PositiveIntegerField(default=0)
-    note = models.TextField()
-    author = models.EmailField(blank=True)
-    created_at = models.DateTimeField(auto_now_add=True)
-
-    class Meta:
-        ordering = ["kind", "slug", "language", "chapter", "created_at"]
-        # The side-by-side asks "what has been noted on THIS translation" once
-        # per open, and the queue counts notes per item.
-        indexes = [models.Index(fields=["kind", "slug", "language"])]
-
-    def __str__(self) -> str:
-        return f"{self.kind}:{self.slug}:{self.language} ch{self.chapter}"
-
-
 class AdminAction(models.Model):
     """Who changed what, from the admin dashboard.
 
@@ -2538,12 +2313,9 @@ class AdminAction(models.Model):
     row itself.
     "Who took Hindi live, and when?" had no answer.
 
-    Not a replacement for ``ReviewOutcome``, which already records a review
-    decision far better than this could: the outcome, the reason, the reviewer,
-    and enough to undo it. That is workflow STATE, and the review screen reads
-    it. This is the flat, append-only record of every admin write including
-    those, so that one table answers "what has been done here" without a reader
-    having to know which workflow owned which decision.
+    This is the flat, append-only record of every admin write, so that one
+    table answers "what has been done here" without a reader having to know
+    which workflow owned which decision.
 
     Append-only by intent — nothing updates or deletes a row — which is what
     makes it worth reading. It is also why it stores the actor's email as text
@@ -2560,10 +2332,10 @@ class AdminAction(models.Model):
         AUTHOR_CREATE = "author.create", "Author created"
         CONTENT_PUBLISH = "content.publish", "Document published"
         CONTENT_UNPUBLISH = "content.unpublish", "Document unpublished"
+        # The translation review queue is gone (2026-12-07); these two stay so
+        # the log's older rows still read.
         REVIEW_DECIDE = "review.decide", "Review decision recorded"
         REVIEW_UNDO = "review.undo", "Review decision undone"
-        REVIEW_NOTE = "review.note", "Reviewer note added"
-        REVIEW_NOTE_DELETE = "review.note_delete", "Reviewer note removed"
         TRANSLATION_MARK_CURRENT = (
             "translation.mark_current",
             "Translation confirmed current with its English",
@@ -2601,6 +2373,13 @@ class AdminAction(models.Model):
         SEARCH_DECIDE = "search.decide", "Unanswered search triaged"
         SEARCH_UNDO = "search.undo", "Search triage undone"
         USER_DELETE = "user.delete", "Reader account deleted"
+        # Privacy-sensitive READS — the only GETs this log records (see
+        # ``audit.record_read``). A reader's email in the clear, or the reader
+        # list leaving the building, is worth a row; a dashboard refresh is not.
+        USER_VIEW = "user.view", "Reader's record opened with their email shown"
+        USER_EXPORT = "user.export", "Reader list exported"
+        DEPLOY_NOW = "deploy.now", "Deploy train started by hand"
+        CHORE_MARK = "chore.mark", "Owed chore ticked or unticked"
 
     action = models.CharField(max_length=32, choices=Action.choices)
     #: Who, by email — the identity `IsAdminEmail` gates on. Blank only when a
@@ -2629,6 +2408,33 @@ class AdminAction(models.Model):
 
     def __str__(self) -> str:
         return f"{self.action} {self.target} by {self.actor or 'unknown'}"
+
+
+class JobHeartbeat(models.Model):
+    """When each scheduled job last ran, and whether it worked.
+
+    The email cron (``send_email_cron`` and the steps it chains), the nightly
+    content audit and the deploy's ``release`` chain run outside any request,
+    so nothing recorded them: a cron that stopped, or a step that started
+    failing every tick, was invisible until a reader noticed the missing
+    email. One row per job, updated in place — this table never grows — and
+    read by the admin's System status page (``admin_views.status``).
+
+    Written through :func:`library.heartbeat.beat`, never directly.
+    """
+
+    #: The job's stable name, e.g. ``"send_lifecycle_emails"`` or ``"release"``.
+    name = models.CharField(max_length=60, unique=True)
+    last_started_at = models.DateTimeField(null=True, blank=True)
+    last_finished_at = models.DateTimeField(null=True, blank=True)
+    #: The last run that finished without raising.
+    last_ok_at = models.DateTimeField(null=True, blank=True)
+    #: The last run's outcome: blank when it succeeded, else the error's text.
+    last_error = models.TextField(blank=True)
+    runs = models.PositiveIntegerField(default=0)
+
+    def __str__(self) -> str:
+        return f"{self.name} (last ok {self.last_ok_at})"
 
 
 class ContentRevision(models.Model):

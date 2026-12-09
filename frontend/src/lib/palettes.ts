@@ -3,7 +3,7 @@
 // a swatch shows a palette that is not the one applied. Each value equals the
 // palette's --bg / --accent in app.css (palettes.test.ts checks it).
 
-import { liturgicalSeason, SEASON_COLOUR, type SeasonColour } from './liturgical';
+import { liturgicalSeason, SEASON_COLOUR, type SeasonColour, type Tradition } from './liturgical';
 
 /**
  * Library palettes — the reader's choice of colours, layered over the theme
@@ -67,8 +67,8 @@ const SEASON_PALETTE: Record<SeasonColour, AppliedPalette> = {
 
 /** The palette a choice applies on `date` — itself, except for the Church
  *  year, which applies its season's. */
-export function appliedPalette(p: Palette, date: Date = new Date()): AppliedPalette {
-	return p === 'liturgical' ? SEASON_PALETTE[SEASON_COLOUR[liturgicalSeason(date)]] : p;
+export function appliedPalette(p: Palette, date: Date = new Date(), t: Tradition = 'western'): AppliedPalette {
+	return p === 'liturgical' ? SEASON_PALETTE[SEASON_COLOUR[liturgicalSeason(date, t)]] : p;
 }
 
 /** Per applied palette, the light and dark --bg (browser chrome) and the

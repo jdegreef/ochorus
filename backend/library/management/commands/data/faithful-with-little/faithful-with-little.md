@@ -55,7 +55,7 @@ There are twenty chapters, and each one takes about ten minutes to read. Every c
 - **The teaching**, usually two or three clear points.
 - **A voice from the past**, a short quotation from one of the classic writers.
 - **Practice this week**, one small, concrete thing to do.
-- **For groups**, a few questions to talk through with others.
+- **Questions for reflection**, a few questions to talk through with others.
 
 You can read the book alone, but it was written with small groups in mind. Two chapters a week will carry a group through it in ten weeks. At the back you will find a thirty-day reading plan built on the thirty key verses, a one-page money plan, and a guide for group leaders.
 
@@ -144,13 +144,6 @@ George Müller never asked anyone for money. He believed that the orphan houses 
 
 Write a short list of everything you think of as "mine": your home, your car, your phone, your savings, your income, your skills. Then at the top of the page write the words of Psalm 24:1. Take a few minutes to go through the list in prayer, giving each thing back to God by name. You might pray something like this: "Lord, this is Yours. Thank You for trusting me with it. Show me how You want it used."
 
-### For groups
-
-- What is something you own that you would find hardest to think of as God's rather than yours? Why?
-- How would your spending change this week if you really believed you were managing someone else's money?
-- Read Deuteronomy 8:17-18 together. Why do you think prosperity makes us forget God more easily than hardship does?
-- Is the idea of being a manager rather than an owner a relief to you, or a burden? Why?
-
 ---
 
 ## Made to Work, Called to Keep
@@ -220,13 +213,6 @@ The eighteenth-century writer William Law asked his readers to look honestly at 
 
 Before you start work each day this week, whatever your work is, pray Colossians 3:23 over it: "Lord, I'm doing this for You." At the end of the week, notice whether it changed how you worked, or how you felt about your work.
 
-### For groups
-
-- Did you grow up thinking of work as a blessing or a curse? Where did that idea come from?
-- What would it look like to do your particular job "for the Lord" this week?
-- Read Ephesians 4:28. What does it tell us about the purpose of earning money?
-- Are you more likely to make an idol of work, or to avoid it? What would balance look like for you?
-
 ---
 
 ## Two Masters
@@ -295,13 +281,6 @@ And the Puritan Thomas Watson put the whole matter into a single sentence:
 
 Get out your last month's bank statement or spending record. Read it slowly, as if it belonged to someone else. Ask, "What does this person love? What does this person trust?" Then talk to God honestly about what you see.
 
-### For groups
-
-- Why do you think Jesus said "cannot" rather than "should not"?
-- Which of the questions under "How do I know who I'm serving?" was hardest for you to answer? Why?
-- Can you remember a time when you had to choose between God and money? What happened?
-- Read Hebrews 13:5. How does God's promise in the second half of the verse make the command in the first half possible?
-
 ---
 
 ## The Riches of Christ
@@ -364,13 +343,6 @@ Charles Spurgeon, meditating on the love of Christ, marvelled at how much He gav
 ### Practice this week
 
 Read Philippians 2:5-11 slowly each day this week. Each time, list one thing Jesus gave up for you, and one thing He has given you. At the end of the week, give a gift, of money, time or help, as a simple way of saying thank you for His.
-
-### For groups
-
-- Why do you think Paul pointed the Corinthians to Jesus rather than simply telling them to keep their promise?
-- What is the difference between giving out of guilt and giving out of gratitude? Have you experienced both?
-- Read 2 Corinthians 8:1-5. What do you find most surprising about the Macedonians?
-- What does it mean to you, practically, to be "rich toward God"?
 
 ---
 
@@ -453,13 +425,6 @@ Thomas Watson had a gift for pictures. Here is one of his best:
 
 For one week, notice every time you feel the "if only" of covetousness: when you see someone else's house, car, holiday, phone or salary and feel a pang. Each time, stop and name one specific thing God has already given you, and thank Him for it. If a certain shop, website or app keeps stirring up discontent, take a break from it for the week.
 
-### For groups
-
-- What is the difference between wanting something and coveting it?
-- Watson's definition is "to desire more than enough." What does "enough" look like for you?
-- Read Luke 12:13-15. Why do you think Jesus refused to settle the inheritance dispute?
-- Which of the four weapons against covetousness do you most need right now?
-
 ---
 
 ## The Learned Secret of Contentment
@@ -526,13 +491,6 @@ In *The Pilgrim's Progress*, John Bunyan has his pilgrims pass through the Valle
 ### Practice this week
 
 Take Proverbs 30:8-9 and pray it every day this week, slowly, meaning it. Then, at the end of each day, write down three things God gave you that day that you would not want to lose. By the end of the week you will have twenty-one.
-
-### For groups
-
-- Paul says he "learned" contentment. What experiences in your life have taught you contentment, or failed to?
-- Is it harder for you to be content with little or with much? Why?
-- Read Proverbs 30:8-9. Could you honestly pray "Give me neither poverty nor wealth"? What makes it hard?
-- What is one thing you could simplify in your life to need less?
 
 ---
 
@@ -603,13 +561,6 @@ Charles Spurgeon, writing on God's promises, put the choice in a single sentence
 
 Write down your three biggest money worries right now. Each morning this week, pray over each one, using Matthew 6:33 and Philippians 4:6-7. Then for each worry, write one small, practical thing you can do about it, do it, and leave the rest with God.
 
-### For groups
-
-- Why do you think Jesus put the teaching on worry right after "You cannot serve both God and money"?
-- What is the difference between planning and worrying? Where is the line for you?
-- Can you share a time when God provided for you in a way you didn't expect?
-- What would it look like for you to "seek first the kingdom" with your money this month?
-
 ---
 
 ## The Danger of Riches
@@ -678,13 +629,6 @@ And elsewhere, plainly:
 ### Practice this week
 
 Pray Tozer's prayer from *The Pursuit of God* each day this week, naming specific possessions: "O God, be Thou exalted over my possessions." Then choose one possession you hold too tightly and decide what it would mean to hold it with an open hand: lend it, share it, or give it away.
-
-### For groups
-
-- Why were the disciples so surprised by what Jesus said about the rich?
-- Read Tozer's idea that the problem is "possessing." What is the difference between having things and possessing them?
-- By world standards, are you rich? How does that change how you read 1 Timothy 6:17-19?
-- What is one thing you hold too tightly? What would holding it loosely look like?
 
 ---
 
@@ -768,13 +712,6 @@ And Wesley, in "The Use of Money":
 
 Do an honesty check on your work and your finances. Is there anything you are doing at work that you would be ashamed for Jesus to see? Any tax you have avoided paying, any expense claim you have stretched, any customer you have overcharged? If so, put it right this week, even if it costs you. If you can, pay it back, as Zacchaeus did.
 
-### For groups
-
-- Why do you think Wesley started his three rules with "Gain all you can" rather than "Give all you can"?
-- What are some modern forms of "dishonest scales"?
-- Read Proverbs 13:11 and 28:20. Why is the Bible so wary of getting rich quickly?
-- How has someone's honesty in business, or lack of it, affected your view of their faith?
-
 ---
 
 ## Count the Cost
@@ -855,13 +792,6 @@ John Wesley taught that once you have gained all you can, "by honest wisdom and 
 
 Track every penny you spend this week. Write it all down, even the coffee. At the end of the week, sort it into categories and look at it honestly. Then fill in the one-page money plan in Appendix 2. If you are married, do it together.
 
-### For groups
-
-- Do you find budgeting freeing or restrictive? Why?
-- Read Proverbs 27:23-24. What would "knowing the state of your flocks" look like in your life?
-- Where is the line between wise saving and hoarding? How can you tell which side of it you are on?
-- What is one area of your spending that needs a plan?
-
 ---
 
 ## The Borrower's Chains
@@ -933,13 +863,6 @@ Spurgeon's John Ploughman gave this advice about lending and guaranteeing:
 
 Make a complete list of every debt you have. Pray over it. Then decide on one concrete step toward freedom you can take this week, and take it. If you have no debt, thank God, and ask whether there's someone you could help, perhaps by giving rather than lending.
 
-### For groups
-
-- Why does Proverbs compare the borrower to a slave? Have you experienced that?
-- Read Romans 13:8. What is "the debt of love"?
-- Why do you think Proverbs warns so strongly against guaranteeing other people's loans?
-- What is one thing that keeps people from getting help with debt? How can a church help?
-
 ---
 
 ## Provide for Your Own
@@ -1009,13 +932,6 @@ William Seymour, after warning against careless teaching, gave this balanced wor
 ### Practice this week
 
 Sit down, alone or with your spouse, and ask: are there any gaps in how we provide for our family? Do we have an emergency fund? A will? Do our ageing parents need help? Choose one gap and take a first step toward closing it this month.
-
-### For groups
-
-- Why do you think Paul uses such strong language in 1 Timothy 5:8?
-- What does the Proverbs 31 woman teach us about balancing providing and giving?
-- How can "providing for my family" become an excuse not to give?
-- How can a church help those who are struggling to provide for their families?
 
 ---
 
@@ -1107,13 +1023,6 @@ And F. B. Meyer saw that giving a fixed proportion protects the heart:
 
 Decide what percentage of your income you will give to God, starting with your next pay. Set it up so it happens first. If you already give, pray about whether God is asking you to take a step up.
 
-### For groups
-
-- What is the difference between giving firstfruits and giving leftovers? Which have you mostly done?
-- Do you think Christians are required to tithe? Why or why not?
-- Read 1 Corinthians 16:2. What does "in proportion" mean in your situation?
-- How would you answer someone who says, "I can't afford to give"?
-
 ---
 
 ## Cheerful, Regular, Quiet Giving
@@ -1186,13 +1095,6 @@ And A. B. Simpson saw the deepest reason of all:
 ### Practice this week
 
 Do one act of secret giving this week. Give something, money, a meal, a gift card, a bag of groceries, to someone in need, and tell no one. Don't mention it to your friends, don't post about it. Let it be just between you and your Father.
-
-### For groups
-
-- What is the difference between giving cheerfully and giving under pressure? How can churches avoid manipulating people to give?
-- Read Proverbs 11:24-25. How have you seen this principle at work?
-- Why do you think Jesus put such emphasis on giving secretly?
-- What does it mean that God gives to us so that we can give to others?
 
 ---
 
@@ -1273,13 +1175,6 @@ Elsewhere he put it more sharply:
 
 Find one practical way to help someone poor this week: buy groceries for a food bank, pay a bill for a struggling family, take a meal to a neighbour, or give to a church fund for those in need. If possible, do it in person, and learn the name of someone you help.
 
-### For groups
-
-- What does it mean that giving to the poor is "lending to the LORD"?
-- Read Matthew 25:31-40. How does this passage change the way you see poor people?
-- What are some wise and unwise ways to help people in need?
-- What injustices in your community might God be calling Christians to address?
-
 ---
 
 ## Give All You Can
@@ -1353,13 +1248,6 @@ Amy Carmichael, missionary to India, wrote a little book of searching questions 
 ### Practice this week
 
 Work out roughly what you and your family need to live on, simply but not miserably. Write it down. Then pray about this question: if my income goes up next year, could I let my giving rise instead of my spending?
-
-### For groups
-
-- Why did Jesus say the widow gave more than all the others?
-- Is it possible to give a large amount and still give from surplus? How would you know?
-- What do you think of Wesley's practice of capping his living costs? Could you do something similar?
-- What is the difference between giving sacrificially and giving irresponsibly?
 
 ---
 
@@ -1443,13 +1331,6 @@ Charles Spurgeon put this principle in two memorable sentences:
 
 Look for one "little thing" each day this week where you can be faithful with money: returning extra change, paying a small debt you had forgotten, giving a small gift, keeping careful track of a purchase. At the end of the week, reflect on how these small choices shaped you.
 
-### For groups
-
-- Why do you think Jesus calls money "the smallest matter"?
-- What are the "real wealth" or "true riches" Jesus talks about in Luke 16:11?
-- In the parable of the talents, why did the servants with five and two bags receive the same praise?
-- Where is it most tempting for you to be unfaithful in little things?
-
 ---
 
 ## Money and the Mission
@@ -1521,13 +1402,6 @@ Andrew Murray, the South African pastor and writer on prayer, described what Geo
 ### Practice this week
 
 Find out about one missionary, mission organisation or church in another part of the world. Learn their names and their needs. Then begin to pray for them regularly, and if you can, give to support them. If you already support someone, write to them this week and tell them you are praying.
-
-### For groups
-
-- Read Philippians 4:14-19. What do you notice about Paul's attitude to the Philippians' gift?
-- Why do you think Paul called giving "a sweet-smelling offering"?
-- How do prayer and giving belong together?
-- If money became tight for you, what would you cut first? What would you protect?
 
 ---
 
@@ -1608,13 +1482,6 @@ Out of that struggling home came John and Charles Wesley, who helped change a na
 
 If you have children at home, introduce the Give, Save, Spend jars or envelopes this week, and talk about why you give. If you don't, think of one young person you could encourage or mentor in handling money, and look for a natural opportunity to share something you have learned.
 
-### For groups
-
-- What did you learn about money from your parents, for good or bad?
-- Which lessons in this chapter do you most wish you had learned as a child?
-- How can parents show their children their giving without breaking Jesus' teaching about giving secretly?
-- What is the most valuable inheritance you could leave the next generation?
-
 ---
 
 ## Well Done
@@ -1683,13 +1550,6 @@ And Thomas à Kempis, centuries earlier, pointed beyond all gifts to the Giver:
 ### Practice this week
 
 Take an hour this week to think and pray about this question: "If I gave an account of my stewardship today, what would I be glad of? What would I wish I had done differently?" Write down one change you want to make, and make it.
-
-### For groups
-
-- How do you feel about the idea of giving an account of your money to God? Why?
-- What is the difference between being saved by works and being rewarded for works?
-- Read Matthew 25:21. What would it mean to you to hear those words?
-- What is one decision you face right now that would look different "with the end in view"?
 
 ---
 
@@ -1881,7 +1741,7 @@ Ask everyone to read the two chapters before the meeting. When you meet:
 
 - **Open** with prayer and a quick check-in: How did last week's "Practice this week" go?
 - **Read** the key verse from each chapter aloud.
-- **Discuss** the "For groups" questions. You don't have to cover them all. Choose the ones that spark the most conversation.
+- **Discuss** the "Questions for reflection". You don't have to cover them all. Choose the ones that spark the most conversation.
 - **Commit** to one "Practice this week" for the coming week, and pray for one another by name.
 
 ### The plan

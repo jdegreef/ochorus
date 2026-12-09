@@ -26,6 +26,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { isAdminSource } from './adminSource';
 
 const SRC = join(process.cwd(), 'src');
 
@@ -109,7 +110,7 @@ describe('colour tokens', () => {
 		const offenders: string[] = [];
 		for (const file of sourceFiles(SRC)) {
 			const rel = file.replace(SRC, 'src');
-			if (rel.endsWith('app.css') || rel.includes('/admin/')) continue;
+			if (rel.endsWith('app.css') || isAdminSource(rel)) continue;
 			const source = readFileSync(file, 'utf-8');
 			if (OPT_OUT_FILE.test(source)) continue;
 			const lines = source.split('\n');

@@ -39,7 +39,21 @@ export const COVER_LAYOUT_IDS = [
 	'diagonal', // a slanted paper panel over the painting
 	'duotone', // the painting reprinted pale, in the book's colour
 	'wash', // the painting full bleed, fading to paper behind the title
-	'rail' // a paper rail up the left edge, the title running up it
+	'rail', // a paper rail up the left edge, the title running up it
+	// The Originals series' own art directions (2026-12, picked by the founder
+	// from mockups): each ground is drawn for its type, so the type sits at
+	// fixed places on it, in the series' face. Keyed by book in BOOK_LAYOUT.
+	'storybook', // Tell Me the Story: a cut-paper window in a cream page
+	'riso', // Anchored: a two-ink risograph poster
+	'linocut', // They Were Young: a block print, black and one colour
+	'fantasy', // The Lamplighters of Gloamhaven: a painted novel cover
+	'poster', // Brave for God: a 1930s travel poster
+	// The second set (2026-12), the same way.
+	'teenposter', // Straight Talk: poster type on the book's own colour
+	'notebook', // Real Questions: a ruled notebook page with tape
+	'chain', // The Golden Chain: a gold chain down a leather-dark ground
+	'spine', // A Cloud of Praying Witnesses: a coloured spine and ribbon (2026-12-07)
+	'papercut' // Learning to Pray With: a two-tone paper cut (2026-12-06)
 ] as const;
 
 export type CoverLayoutId = (typeof COVER_LAYOUT_IDS)[number];
@@ -241,38 +255,14 @@ export const BOOK_LAYOUT: Record<string, CoverLayout | null> = {
 	'key-teachings-of-george-macdonald': null,
 	'key-teachings-of-g-k-chesterton': null,
 	'key-teachings-of-elisabeth-elliot': null,
-	// The retold classics for teens wear the teen family's object ground, which
-	// is drawn for the framed composition; the adult author's layout would crop
-	// it to a strip.
-	'grace-abounding-teens': null,
-	'confessions-teens': null,
-	'all-of-grace-teens': null,
-	'absolute-surrender-teens': null,
-	'foxes-book-of-martyrs-teens': null,
-	'how-to-succeed-in-the-christian-life-teens': null,
-	'life-and-diary-of-david-brainerd-teens': null,
-	'life-of-antony-teens': null,
-	'mortification-of-sin-teens': null,
-	'orthodoxy-teens': null,
-	'pensees-teens': null,
-	'the-bruised-reed-teens': null,
-	'the-imitation-of-christ-teens': null,
-	'the-practice-of-the-presence-of-god-teens': null,
-	'the-pursuit-of-god-teens': null,
-	'the-secret-of-guidance-teens': null,
-	'the-way-to-god-teens': null,
 	// Young-reader editions whose TRANSLATIONS wear a ground cropped from the
 	// English designed cover (designed_covers.DERIVED_GROUND): framed with their
 	// edition line like the English, not the adult author's band, panel or rail
 	// (es « El progreso del peregrino (para jóvenes) » on Bunyan's band, am
 	// « ወደ ኋላ መለስ ብሎ ማየት (ለወጣቶች) » up Hudson Taylor's rail, 2026-11-01).
 	'a-retrospect-children': null,
-	'a-retrospect-teens': null,
 	'pilgrims-progress-children': null,
-	'pilgrims-progress-teens': null,
-	'talks-to-the-farmer-teens': null,
 	'the-life-of-trust-children': null,
-	'the-life-of-trust-teens': null,
 	// TYPE_TOP paintings (2026-10-29): held framed, so their type is set from
 	// the top, whatever layout their author may wear later.
 	'christ-the-healer': null,
@@ -299,9 +289,107 @@ export const BOOK_LAYOUT: Record<string, CoverLayout | null> = {
 	'talks-to-the-farmer': null,
 	'the-masters-indwelling': null,
 	'the-person-and-work-of-the-holy-spirit': null,
+	// Gareth Evans, his photographs with the type from the top (TYPE_TOP).
+	'feasting-at-the-table': null,
+	'he-holds-my-tomorrows': null,
+	'soar-like-the-eagle-3': null,
+	'stepping-stones-2': null,
+	'the-key-in-my-hand': null,
 	// Drawn storybook ground (2026-10-30, curated_art.ORIGINAL_GROUND): framed,
 	// not Spurgeon's band.
-	'talks-to-the-farmer-children': null
+	'talks-to-the-farmer-children': null,
+	// The Originals series looks (see COVER_LAYOUT_IDS). The hue is a SLOT, not
+	// a colour here: each layout gives its volumes their own inks per hue in
+	// cover-type.css, so a series can tell its books apart by colour.
+	'tell-me-the-story-1': { layout: 'storybook', hue: 'oxblood' },
+	'tell-me-the-story-2': { layout: 'storybook', hue: 'navy' },
+	'tell-me-the-story-3': { layout: 'storybook', hue: 'mauve' },
+	'tell-me-the-story-4': { layout: 'storybook', hue: 'indigo' },
+	'tell-me-the-story-5': { layout: 'storybook', hue: 'teal' },
+	'tell-me-the-story-6': { layout: 'storybook', hue: 'slate' },
+	'tell-me-the-story-7': { layout: 'storybook', hue: 'rust' },
+	'tell-me-the-story-8': { layout: 'storybook', hue: 'ochre' },
+	'tell-me-the-story-9': { layout: 'storybook', hue: 'sage' },
+	'anchored-1': { layout: 'riso', hue: 'teal' },
+	'anchored-2': { layout: 'riso', hue: 'navy' },
+	'they-were-young-1': { layout: 'linocut', hue: 'rust' },
+	'they-were-young-2': { layout: 'linocut', hue: 'navy' },
+	'they-were-young-3': { layout: 'linocut', hue: 'indigo' },
+	'they-were-young-4': { layout: 'linocut', hue: 'ochre' },
+	// Morning Comes is the one daylit book: its slot sets dark ink.
+	'fire-against-the-dark': { layout: 'fantasy', hue: 'ochre' },
+	'the-black-stair': { layout: 'fantasy', hue: 'mauve' },
+	'the-glowstone-bargain': { layout: 'fantasy', hue: 'teal' },
+	'the-hill-of-cinders': { layout: 'fantasy', hue: 'rust' },
+	'the-midsummer-flame': { layout: 'fantasy', hue: 'sage' },
+	'morning-comes': { layout: 'fantasy', hue: 'slate' },
+	'brave-for-god': { layout: 'poster', hue: 'teal' },
+	'brave-for-god-2': { layout: 'poster', hue: 'sage' },
+	'brave-for-god-3': { layout: 'poster', hue: 'indigo' },
+	'brave-for-god-4': { layout: 'poster', hue: 'slate' },
+	// The second set (2026-12). Each series' colour is in its ground and its
+	// inks are fixed in cover-type.css, so the hue slot only keeps neighbours
+	// apart for the fallback plate.
+	'pilgrims-progress-teens': { layout: 'teenposter', hue: 'oxblood' },
+	'confessions-teens': { layout: 'teenposter', hue: 'mauve' },
+	'c-s-lewis-a-life-teens': { layout: 'teenposter', hue: 'teal' },
+	'all-of-grace-teens': { layout: 'teenposter', hue: 'navy' },
+	'corrie-ten-boom-a-life-teens': { layout: 'teenposter', hue: 'ochre' },
+	'the-practice-of-the-presence-of-god-teens': { layout: 'teenposter', hue: 'sage' },
+	'a-retrospect-teens': { layout: 'teenposter', hue: 'indigo' },
+	'absolute-surrender-teens': { layout: 'teenposter', hue: 'rust' },
+	'amanda-smith-autobiography-teens': { layout: 'teenposter', hue: 'slate' },
+	'amy-carmichael-a-life-teens': { layout: 'teenposter', hue: 'oxblood' },
+	'c-t-studd-a-life-teens': { layout: 'teenposter', hue: 'mauve' },
+	'david-livingstone-a-life-teens': { layout: 'teenposter', hue: 'teal' },
+	'elisabeth-elliot-a-life-teens': { layout: 'teenposter', hue: 'navy' },
+	'foxes-book-of-martyrs-teens': { layout: 'teenposter', hue: 'ochre' },
+	'grace-abounding-teens': { layout: 'teenposter', hue: 'sage' },
+	'how-to-succeed-in-the-christian-life-teens': { layout: 'teenposter', hue: 'indigo' },
+	'john-hyde-a-life-teens': { layout: 'teenposter', hue: 'rust' },
+	'life-and-diary-of-david-brainerd-teens': { layout: 'teenposter', hue: 'slate' },
+	'life-of-antony-teens': { layout: 'teenposter', hue: 'oxblood' },
+	'mary-slessor-a-life-teens': { layout: 'teenposter', hue: 'mauve' },
+	'mortification-of-sin-teens': { layout: 'teenposter', hue: 'teal' },
+	'orthodoxy-teens': { layout: 'teenposter', hue: 'navy' },
+	'pandita-ramabai-a-life-teens': { layout: 'teenposter', hue: 'ochre' },
+	'pensees-teens': { layout: 'teenposter', hue: 'sage' },
+	'samuel-ajayi-crowther-a-life-teens': { layout: 'teenposter', hue: 'indigo' },
+	'talks-to-the-farmer-teens': { layout: 'teenposter', hue: 'rust' },
+	'the-bruised-reed-teens': { layout: 'teenposter', hue: 'slate' },
+	'the-imitation-of-christ-teens': { layout: 'teenposter', hue: 'oxblood' },
+	'the-life-of-trust-teens': { layout: 'teenposter', hue: 'mauve' },
+	'the-pursuit-of-god-teens': { layout: 'teenposter', hue: 'teal' },
+	'the-secret-of-guidance-teens': { layout: 'teenposter', hue: 'navy' },
+	'the-way-to-god-teens': { layout: 'teenposter', hue: 'ochre' },
+	'watchman-nee-a-life-teens': { layout: 'teenposter', hue: 'sage' },
+	'real-questions-1': { layout: 'notebook', hue: 'ochre' },
+	'real-questions-2': { layout: 'notebook', hue: 'mauve' },
+	'real-questions-3': { layout: 'notebook', hue: 'teal' },
+	'catena-aurea-matthew': { layout: 'chain', hue: 'oxblood' },
+	'catena-aurea-mark': { layout: 'chain', hue: 'sage' },
+	'catena-aurea-luke': { layout: 'chain', hue: 'rust' },
+	'catena-aurea-john': { layout: 'chain', hue: 'navy' },
+	'the-prayers-jesus-learned': { layout: 'spine', hue: 'oxblood' },
+	'jesus-teacher-of-prayer': { layout: 'spine', hue: 'mauve' },
+	'devoted-to-prayer': { layout: 'spine', hue: 'teal' },
+	'faithful-unto-death': { layout: 'spine', hue: 'navy' },
+	'seven-times-a-day': { layout: 'spine', hue: 'ochre' },
+	'a-mighty-fortress': { layout: 'spine', hue: 'sage' },
+	'the-fire-on-the-altar': { layout: 'spine', hue: 'indigo' },
+	'open-your-mouth-wide': { layout: 'spine', hue: 'rust' },
+	'revival-fires': { layout: 'spine', hue: 'slate' },
+	'every-tribe-and-tongue': { layout: 'spine', hue: 'oxblood' },
+	'golden-bowls': { layout: 'spine', hue: 'mauve' },
+	// Learning to Pray With (2026-12-06): each volume's colour is in its ground;
+	// its slot picks the matching ink in cover-type.css.
+	'learning-to-pray-with-george-muller': { layout: 'papercut', hue: 'navy' },
+	'learning-to-pray-with-hudson-taylor': { layout: 'papercut', hue: 'rust' },
+	'learning-to-pray-with-andrew-murray': { layout: 'papercut', hue: 'sage' },
+	'learning-to-pray-with-susanna-wesley': { layout: 'papercut', hue: 'mauve' },
+	'learning-to-pray-with-e-m-bounds': { layout: 'papercut', hue: 'teal' },
+	'learning-to-pray-with-praying-hyde': { layout: 'papercut', hue: 'ochre' },
+	'learning-to-pray-with-mary-slessor': { layout: 'papercut', hue: 'slate' }
 };
 
 /**
@@ -370,6 +458,14 @@ export const TYPE_TOP: ReadonlySet<string> = new Set([
 	'the-normal-christian-life',
 	'the-pursuit-of-god',
 	'things-as-they-are',
+	// The covers of Gareth Evans: his photograph at full strength, no glow, and
+	// his hand lettering in white from the top over the sky (the founder picked it from
+	// ten mockups, 2026-12-06; it replaced the dark ink of 2026-11-02).
+	'soar-like-the-eagle-3',
+	'feasting-at-the-table',
+	'he-holds-my-tomorrows',
+	'stepping-stones-2',
+	'the-key-in-my-hand',
 	// The Open Word Bible books: the type above the name on their leaf.
 	...OPEN_WORD_BIBLE
 ]);
@@ -393,19 +489,9 @@ export const INK_DARK: ReadonlySet<string> = new Set([
 	'sons-of-the-king-1',
 	'sons-of-the-king-2',
 	'sons-of-the-king-3',
-	// A sunset photograph whose sun stands where the title goes: its ground is
-	// drawn with the sun at full strength and a glow over the words
-	// (`designed_covers.DERIVED_GROUND`), so the type reads dark against light.
-	'soar-like-the-eagle-3',
 	// Picked by the founder from ten warm proofs (2026-11-01): Van Gogh, a wheat field
 	// lit behind the title (`curated_art.Artwork.glow`) so the type reads dark.
 	'faithful-with-little',
-	// The other four Gareth Evans books follow Soar (picked by the founder, 2026-11-02), each lit
-	// from the top and foot and behind the title (`designed_covers.Ground.glow`).
-	'feasting-at-the-table',
-	'he-holds-my-tomorrows',
-	'stepping-stones-2',
-	'the-key-in-my-hand',
 	// The Open Word Bible books: a pale leaf with each book named low on it in
 	// Hebrew or Greek (scripts/original_grounds/scripture.py).
 	...OPEN_WORD_BIBLE
@@ -421,8 +507,9 @@ export function typeTopFor(bookSlug: string, layout: CoverLayout | null): boolea
 	return !layout && TYPE_TOP.has(bookSlug);
 }
 
-/** The scripts a title cannot be turned sideways in. */
-const SIDEWAYS_UNSAFE = new Set(['arabic', 'devanagari']);
+/** The scripts a title cannot be turned sideways in. Japanese and Korean
+ *  stay on the rail, set upright down it (`cover-type.css`). */
+const SIDEWAYS_UNSAFE = new Set(['arabic', 'devanagari', 'ethiopic']);
 
 /**
  * An elided article or particle — French « d’Antoine », « l’incarnation »,
@@ -468,4 +555,48 @@ export function layoutKey(layout: CoverLayout | null, top = false, dark = false)
 	// Dark ink first: a dark-ink ground has no scrim wherever its type sits
 	// (the Open Word Bible books are dark AND set from the top).
 	return dark ? 'framed-light' : top ? 'framed-top' : 'framed';
+}
+
+/**
+ * The layouts whose ground is DRAWN for its type — the Originals series looks,
+ * where the type sits at fixed places on a picture made for it — as against
+ * the painting layouts above them in COVER_LAYOUT_IDS, which set type over a
+ * painting nobody drew for it.
+ */
+export const DRAWN_GROUND_LAYOUTS: ReadonlySet<CoverLayoutId> = new Set<CoverLayoutId>([
+	'storybook',
+	'riso',
+	'linocut',
+	'fantasy',
+	'poster',
+	'teenposter',
+	'notebook',
+	'chain',
+	'spine',
+	'papercut'
+]);
+
+/**
+ * The query a drawn ground is requested with, so a ground and the type set
+ * over it can never come from two different designs; '' for any other cover.
+ *
+ * WHY: the type is CSS in a hashed bundle, live for every reader on the next
+ * page load, while the ground keeps its slug-named URL and is cached for up to
+ * an hour by the browser and the service worker, and served stale past that
+ * (render.yaml's `stale-while-revalidate`; in the app a web view can hold it
+ * for days). A painting redrawn under the same URL only shows old art for a
+ * while. A drawn ground cannot: when A Cloud of Praying Witnesses moved from
+ * the woodcut to the spine (#11017), readers got the spine's title set across
+ * the woodcut's sunburst, unreadable, a day after the deploy. Keyed by layout
+ * and hue (the hue is drawn into these grounds too), a new design asks for a
+ * URL no cache holds. `render.yaml` rejected `?v=` for `immutable`; this one
+ * changes only the cache key, so a fetch without it is still served fresh.
+ *
+ * Redrawing a series' grounds in the SAME layout and hue, with its type moved,
+ * needs a new key: rename the layout, or give it a revision here.
+ */
+export function groundQuery(layout: CoverLayout | null): string {
+	return layout && DRAWN_GROUND_LAYOUTS.has(layout.layout)
+		? `?v=${layout.layout}-${layout.hue}`
+		: '';
 }

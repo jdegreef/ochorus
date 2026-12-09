@@ -63,11 +63,11 @@ coexist). Five kinds share the queue:
     on deploy (since 2026-09-23); no migration.
   - **Translated:** an `AuthorTranslation` ships as files under
     `migrations/data/author_bios_<lang>/` (`<slug>.short.txt` + `<slug>.html`);
-    `seed_author_translations` upserts unreviewed rows on deploy — no per-batch migration,
-    the files win. Never hand-edit a reviewed row (see `backend/CLAUDE.md`).
+    `seed_author_translations` upserts the rows on deploy — no per-batch migration,
+    the files win (see `backend/CLAUDE.md`).
 
 - **`audit-fix`** — one book edition's open findings for one **content-audit** check,
-  filed by the audit page's (`/admin/audit`) "Send to fix queue". Title
+  filed by the audit page's (`/content/audit`) "Send to fix queue". Title
   `[edit] audit-fix book:<slug>/<lang> check:<check>` (no `#order`); JSON
   `{"job": "audit-fix", "type": "book", "slug": …, "language": …, "check": …, "orders": [N, …]}`.
   The body lists each chapter (order, current title, the scan's evidence: `ends` /

@@ -18,6 +18,8 @@
 	} from '$lib/readerPrefs.svelte';
 	import { siteFont, SITE_FONTS, SITE_FONT_LABEL_KEY } from '$lib/siteFont.svelte';
 	import { palette } from '$lib/palette.svelte';
+	import { CALENDAR_CHOICES, CALENDAR_LABEL_KEY, churchCalendar, normalizeCalendar } from '$lib/churchCalendar.svelte';
+	import { defaultTradition } from '$lib/liturgical';
 	import PalettePicker from '$lib/components/PalettePicker.svelte';
 	import ThemePicker from '$lib/components/ThemePicker.svelte';
 	import FontPicker from '$lib/components/FontPicker.svelte';
@@ -387,7 +389,7 @@
 				</div>
 			{:else if section === 'reading'}
 				<h2 class="text-h2 mb-1">{t('settings.navReading')}</h2>
-				<p class="mb-6 text-small text-muted">{t('settings.readingSubtitle')}</p>
+				<p class="mb-6 text-small text-muted">{listen.offered ? t('settings.readingSubtitle') : t('settings.readingSubtitleNoListen')}</p>
 
 				<!-- The width and size chosen below, drawn as a real page as they change. -->
 				<ReadingPreview />
@@ -506,7 +508,8 @@
 					</div>
 				</div>
 
-				<!-- Listen: voice + speed -->
+				<!-- Listen: voice + speed (hidden while LISTEN_ENABLED is off) -->
+				{#if listen.offered}
 				<div class="setting-row">
 					<div>
 						<div class="setting-label">{t('settings.voice')}</div>
@@ -560,6 +563,7 @@
 						</div>
 					</div>
 				{/if}
+				{/if}
 			{:else if section === 'appearance'}
 				<h2 class="text-h2 mb-1">{t('settings.navAppearance')}</h2>
 				<p class="mb-6 text-small text-muted">{t('settings.appearanceSubtitle')}</p>
@@ -607,6 +611,29 @@
 						<div class="setting-sub">{t('settings.paletteSub')}</div>
 					</div>
 					<PalettePicker label={t('settings.palette')} />
+				</div>
+
+				<!-- Church calendar — which dates the seasons and feasts keep
+				     ($lib/churchCalendar): the language's usual one, or the reader's. -->
+				<div class="setting-row">
+					<div>
+						<div class="setting-label">{t('settings.calendar')}</div>
+						<div class="setting-sub">{t('settings.calendarSub')}</div>
+					</div>
+					<select
+						class="field max-w-64"
+						aria-label={t('settings.calendar')}
+						value={churchCalendar.choice}
+						onchange={(e) => churchCalendar.set(normalizeCalendar(e.currentTarget.value))}
+					>
+						{#each CALENDAR_CHOICES as c (c)}
+							<option value={c}
+								>{c === 'auto'
+									? `${t('settings.calendarAuto')} (${t(CALENDAR_LABEL_KEY[defaultTradition(lang.current)])})`
+									: t(CALENDAR_LABEL_KEY[c])}</option
+							>
+						{/each}
+					</select>
 				</div>
 
 				<!-- Site style — the interface's typeface, not the book text's. -->
@@ -661,7 +688,7 @@
 									<div class="text-body text-text">{t('settings.streakNone')}</div>
 								{/if}
 								<div class="mt-0.5 text-small text-muted">
-									{t('settings.streakLongest')} {longest} · {activityDays.length} {t('settings.streakDaysRead')}
+									{t('settings.streakLongest')} {longest} · {i18n.unit('settings.streakDaysRead', activityDays.length)}
 								</div>
 							</div>
 						</div>
@@ -675,7 +702,7 @@
 										{#if goalMet}
 											{t('settings.goalMet')}
 										{:else}
-											{weekCount} {t('settings.goalOf')} {goal} {t('settings.goalDaysThisWeek')}
+											{i18n.unit('settings.goalDaysThisWeek', `${weekCount} ${t('settings.goalOf')} ${goal}`)}
 										{/if}
 									</div>
 								</div>

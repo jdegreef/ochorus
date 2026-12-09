@@ -18,8 +18,10 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from accounts.models import AdminCapability, AdminVerb
-from accounts.permissions import is_admin_user, requires
+from accounts.permissions import requires, reveals_pii
 
+from ..audit import record_read
+from ..models import AdminAction
 from ..views import _language_entry
 from .analytics import _profile_summary, mask_email
 from .csv_export import csv_response, csv_safe
@@ -48,19 +50,30 @@ class AdminUserDirectoryView(APIView):
 
 
     def get(self, request):
-        # Reader emails are PII: only a super admin sees them in the clear; a
-        # scoped USERS grantee (a language admin) gets them masked at the source.
+        # Reader emails are PII: only a super admin or a users:approve grantee (a
+        # Content admin) sees them in the clear; a users:view grantee gets them
+        # masked at the source.
         # Computed first because `_queryset` also uses it — a non-super caller must
         # not be able to search or sort on the cleartext column (an oracle that
         # would defeat the display masking), so the email filter/sort is theirs only.
-        reveal = is_admin_user(request.user, request)
+        reveal = reveals_pii(request)
         qs, sort, q = self._queryset(request, reveal=reveal)
 
         # ``?fmt=csv`` downloads every matching row (the whole filtered/sorted
         # set, no pagination) — see AdminExportView for the same convention and
         # why it isn't the DRF-reserved ``format`` param.
         if request.query_params.get("fmt", "").lower() == "csv":
-            return self._csv(qs, reveal=reveal)
+            response = self._csv(qs, reveal=reveal)
+            # Every export is logged, masked or not: it is the reader list
+            # leaving the console. Who, how many, with what filter.
+            record_read(
+                request,
+                AdminAction.Action.USER_EXPORT,
+                "users",
+                {"rows": qs.count(), "emails": "clear" if reveal else "masked", "q": q, "sort": sort},
+                dedupe=False,
+            )
+            return response
 
         total = qs.count()
         pages = max(1, (total + PAGE_SIZE - 1) // PAGE_SIZE)

@@ -33,14 +33,12 @@ export interface Author {
  *  endpoint (BookDetail.author, AuthorDetail, AuthorBio). */
 export type CardAuthor = Omit<Author, 'bio'>;
 
-export type SourceType = 'public_domain' | 'ai_reviewed' | 'ai_unreviewed';
+export type SourceType = 'public_domain' | 'ai_translation';
 
 /**
  * Whether a work reached this language by translation rather than being written
- * in it. Both AI states count. The review state (`ai_unreviewed` vs
- * `ai_reviewed`) is not surfaced to readers — it drives the admin review
- * dashboard only — so this predicate now feeds just the shelf's source filter,
- * which segments a mixed shelf into "Original" and "Translated".
+ * in it. It feeds the shelf's source filter, which segments a mixed shelf into
+ * "Original" and "Translated".
  */
 export const isTranslated = (sourceType: SourceType): boolean =>
 	sourceType !== 'public_domain';
@@ -72,6 +70,9 @@ export interface BookSummary {
 	author: CardAuthor;
 	source_type: SourceType;
 	cover_color: string;
+	/** A painting's average colour (#rrggbb), the placeholder while it loads;
+	 *  "" or absent for any other cover. */
+	cover_tone?: string;
 	cover_url: string;
 	/**
 	 * This edition's volume in its series — the numeral its cover sets over the
@@ -126,6 +127,7 @@ export const COVER_BOOK_KEYS = [
 	'cover_byline',
 	'source_type',
 	'cover_color',
+	'cover_tone',
 	'cover_url',
 	'series_position',
 	'series',
@@ -166,6 +168,7 @@ export const COVER_FACE_KEYS = [
 	'cover_title',
 	'cover_byline',
 	'cover_color',
+	'cover_tone',
 	'cover_url',
 	'series_position'
 ] as const;
@@ -457,8 +460,8 @@ export interface Chapter {
 	book_slug: string;
 	author_name: string;
 	author_slug: string;
-	/** This edition's review state, so the reader can badge an unreviewed AI
-	 * translation (chapters are per-language rows under a per-language Book).
+	/** This edition's source: an original or an AI translation (chapters are
+	 * per-language rows under a per-language Book).
 	 * Optional: a chapter page prerendered before the API served the field
 	 * bakes it absent, and an absent value must read as "not translated". */
 	source_type?: SourceType;
@@ -951,8 +954,8 @@ export interface AuthorDetail extends AuthorBio {
 	 *  only of them), for the page's "a day at a time" card. Optional: a
 	 *  prerender against an older API omits it. */
 	plan?: { slug: string; title: string; day_count: number } | null;
-	/** How the bio in the requested language got here — badge an unreviewed AI
-	 * translation. "public_domain" for the source-language original (no badge).
+	/** How the bio in the requested language got here: "public_domain" for the
+	 * source-language original, "ai_translation" otherwise.
 	 * Optional for the same prerender-before-API reason as Chapter.source_type. */
 	bio_source_type?: SourceType;
 	books: BookSummary[];
@@ -1263,6 +1266,13 @@ export const listSermons = (language = 'en', f?: Fetch) =>
 export const listSermonPicks = (language = 'en') =>
 	apiFetch<SermonPick[]>(`/api/library/sermons/?language=${language}&fields=pick`);
 
+/** One sermon's outline (its main points), for the shelf's Sermon of the day
+ *  band — `?fields=outline`, so the body never comes with it. */
+export const getSermonOutline = (slug: string, language = 'en') =>
+	apiFetch<{ slug: string; main_points: string[] }>(
+		`/api/library/sermons/${encodeURIComponent(slug)}/?language=${language}&fields=outline`
+	);
+
 // Every language the library supports publishing in — not just ones that
 // already have content — so the admin import picker can start a new language.
 export const listImportLanguages = () =>
@@ -1331,9 +1341,8 @@ export interface ArticleSummary {
 	meta_title: string;
 	/** Standfirst — shown under the H1 and used as the meta description. */
 	description: string;
-	/** Review state — an English original is `public_domain` (no badge); an AI
-	 *  translation is `ai_unreviewed` until a native speaker approves it. Shared
-	 *  vocabulary with Book/Sermon; the detail page badges it. */
+	/** An English original is `public_domain`; a translation is
+	 *  `ai_translation`. Shared vocabulary with Book/Sermon. */
 	source_type: SourceType;
 	/** Words in the body, derived server-side — feeds `readingTime()`. */
 	word_count: number;
@@ -1539,6 +1548,10 @@ export interface PlanDay {
 	entry_date?: string;
 	book_title: string;
 	chapter_title: string;
+	/** A Bible chapter's first section heading ("The Sermon on the Mount"): what
+	 *  the day is about, where the title is only a number. "" for other books;
+	 *  absent from an API behind this build. */
+	heading?: string;
 	word_count: number;
 	/** The book has a published Modern English edition — so a day's link can
 	 *  honour "Prefer Modern English". Optional: a plan page prerendered before
@@ -1560,6 +1573,9 @@ export interface PlanDetail extends PlanSummary {
 	 * no byline (rolling-deploy skew). `photo_url` is the hero byline's small
 	 * portrait — optional too, so an older API draws initials. */
 	authors?: { slug: string; name: string; photo_url?: string }[];
+	/** A verse for each week (the day whose chapter holds it), quoted in the
+	 *  plan's language. Only plans that carry them; absent from an older API. */
+	verses?: { day: number; reference: string; text: string }[];
 }
 
 /**
@@ -1945,6 +1961,13 @@ export interface HubChallenge {
 	days: number;
 }
 
+/** The reading age a hub card carries (backend `book_ages`); absent from an
+ *  API behind this build, and null for a book with none. */
+export interface AgeRange {
+	min_age?: number | null;
+	max_age?: number | null;
+}
+
 export interface AudienceShelf {
 	series: SeriesSummary[];
 	/** The series' anthologies as faces, each opening its chapter. Optional: an
@@ -1953,10 +1976,11 @@ export interface AudienceShelf {
 	/** A few short quotations by those people, one each — English only, like
 	 *  every quote. Optional for the same reason as `people`. */
 	quotes?: SavedQuote[];
-	/** The "(For Children)" / "(For Teens)" retellings no series above holds. */
-	editions: BookSummary[];
+	/** The "(For Children)" / "(For Teens)" retellings no series above holds,
+	 *  each with its reading age (`min_age` / `max_age`, as on a series). */
+	editions: (BookSummary & AgeRange)[];
 	/** The rest of the audience's topic shelf, in its curator's order. */
-	more: BookSummary[];
+	more: (BookSummary & AgeRange)[];
 	plans: PlanSummary[];
 	/** That topic, when it has a title in this language — the "whole shelf" link. */
 	topic: { slug: string; title: string } | null;
@@ -2039,6 +2063,11 @@ export interface DailyEntry {
 	heading: string;
 	/** The opening line — usually the day's verse. */
 	excerpt: string;
+	/** Outside English, where the language has an Open Word Bible: the OWB's
+	 *  words for the verse the excerpt opens on (null when it has none). The
+	 *  excerpt itself quotes the language's older Bible. Absent in English and
+	 *  in a language with no OWB. */
+	verse?: string | null;
 	/** Where the entry sits in the book: its month chapter and the reader's
 	 *  `?p=` index of its date line. */
 	chapter: number;
@@ -2197,6 +2226,18 @@ export interface ScriptureNeighbour {
 
 export const listScripturePages = (f?: Fetch) =>
 	apiFetch<ScripturePageEntry[]>('/api/library/scripture/pages/', {}, f);
+
+/** What the /scripture/ hub draws: every chapter page, each book's most-cited
+ *  verse pages (`scriptureIndex.TOP_VERSES_PER_BOOK`), and how many verse pages
+ *  there are. The full list rode inside the prerendered hub as 866 KB of
+ *  inlined JSON; this is the part the page shows. */
+export interface ScriptureHubList {
+	pages: ScripturePageEntry[];
+	verse_count: number;
+}
+
+export const listScriptureHub = (f?: Fetch) =>
+	apiFetch<ScriptureHubList>('/api/library/scripture/pages/?hub=1', {}, f);
 
 /** One Bible book across the library — the /scripture/<book>/ page. */
 export interface ScriptureBookPage {
@@ -2387,6 +2428,14 @@ export interface SavedQuote extends Quote {
 export const listFeaturedQuotes = (f?: Fetch) =>
 	apiFetch<SavedQuote[]>('/api/library/quotes/featured/', {}, f);
 
+/** The featured pool's sermon quotations only — the lines the Sermons shelf
+ *  hangs between its rows. Filtered here as well, so an API from before
+ *  `?kind=sermon` still yields only sermons. */
+export const listSermonQuotes = async (f?: Fetch) =>
+	(await apiFetch<SavedQuote[]>('/api/library/quotes/featured/?kind=sermon', {}, f)).filter(
+		(q) => q.source.kind === 'sermon'
+	);
+
 // --- Glossary examples -----------------------------------------------------------
 
 /** A real sentence from the English library that uses a glossary word, split
@@ -2405,14 +2454,17 @@ export interface WordPassage {
 	href: string;
 }
 
-/** An Open Word Bible verse that uses a glossary word, split like a passage;
- *  `href` opens its chapter in the library's Bible ("" when it isn't printed). */
+/** A Bible verse that uses a glossary word, split like a passage; `href`
+ *  opens its chapter in the library's Bible ("" when it isn't printed).
+ *  `bible` names the translation quoted: the Open Word Bible, or the ASV for
+ *  an old word OWB doesn't use (optional from an API behind this build). */
 export interface WordVerse {
 	ref: string;
 	before: string;
 	match: string;
 	after: string;
 	href: string;
+	bible?: string;
 }
 
 /** Up to three passages using `word` (backend `library.word_passages`), and

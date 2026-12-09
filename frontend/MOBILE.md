@@ -8,7 +8,7 @@ The phone apps are the same SvelteKit reader as the website, wrapped by
 | Output | `build/` — every public page prerendered for SEO, plus a `200.html` shell | `build-app/` — one `index.html` shell, nothing prerendered |
 | Content | baked in at build + live API | live API (`https://api.ochorus.com`) |
 | Images | served by the site itself | loaded from `https://ochorus.com`, not bundled (see below) |
-| Size | everything under `static/` | ~20 MB, capped at 24 MB (`bundle-budget.json` `appBundle`) |
+| Size | everything under `static/` | ~12 MB, capped at 14 MB (`bundle-budget.json` `appBundle`); Chinese, Japanese and Korean fonts download when needed (see "CJK fonts in the app") |
 | Offline | service worker + Cache API | downloaded books on the phone's own storage (see "Offline books in the app") |
 | Sign-in | Supabase: password, magic link, Google | Supabase: password and emailed one-time codes (see "Sign-in in the app") |
 | Needs the API to build | yes (prerender) | no |
@@ -77,6 +77,57 @@ heavy stays on the website:
 - `bundle-budget.json`'s `appBundle` caps the whole `build-app/` folder, and
   the app build fails above it. A new heavy folder under `static/` belongs in
   `REMOTE_DIRS`, not in a bigger budget.
+
+## CJK fonts in the app
+
+The Chinese, Japanese and Korean faces (Noto Serif + Sans, 400 + 700, per
+language) are ~37 MB of woff2, three times the rest of the app, and a reader
+of any other language never draws a glyph of them. So the app does not bundle
+them; it downloads a language's pack (~12–14 MB) the first time that reader
+needs it:
+
+- **What decides.** `neededCjk` (`$lib/cjkFonts`): the app's locale, the
+  phone's own first language (skipped when the phone asks to save data), and
+  the language of every downloaded book. The root layout asks at launch, when
+  the app's language changes, when the connection comes back and when the app
+  returns to the foreground (`startCjkFonts`); a download of a book in one of
+  the three languages asks too (`$lib/offlineBooks`), alongside its chapters.
+  At launch, and when a downloaded book is removed, a pack nothing needs any
+  more is deleted (`pruneCjkFonts`; a book still downloading keeps its own).
+  Chinese, Japanese or Korean text outside the reader's own languages (a
+  bookplate name, `/for`'s languages band) fetches nothing: it draws in the
+  phone's own CJK font.
+- **Where from.** The website's build copies every slice to
+  `/fonts/cjk/<file>` (`scripts/build-cjk-fonts.mjs`, a `postbuild` step),
+  under @fontsource's own unhashed names. The app fetches them natively
+  (`offlineSaveFile`, like a downloaded book's images: no CORS needed) into
+  `fonts/` in its offline folder, six at a time, and records what arrived in
+  localStorage (`ochorus:cjk-fonts`) as it goes. A pack that came in short is
+  completed on the next ask. The
+  shared save makes each folder once before the downloads land in it, so six
+  at a time cannot trip over each other creating it.
+- **How they draw.** Each slice is registered with the CSS Font Loading API
+  (`new FontFace(…, { unicodeRange })`, `document.fonts.add`) under the family
+  names app.css's stacks already list, from the app's own origin (CSP
+  `font-src 'self'`). As on the website, the web view then loads only the
+  slices a page draws. Until a pack has arrived, that script draws in the
+  phone's own CJK font: never blank, only a different face.
+- **What builds it.** `cjk-font-packs.js` is the one list, read by the build
+  and the app alike: which @fontsource packages and weights make each pack,
+  and what each file is called. `cjk-fonts.js` (build only) parses their
+  sheets. Its Vite plugin (`cjkFontsPlugin`) serves each pack's slice list to
+  the app as `virtual:cjk-fonts/<lang>` (~60–80 KB, its own chunk) and, in the
+  app build only, loads `$lib/cjkFontSheets` (the links to `fonts-ja.css` /
+  `fonts-ko.css` / `fonts-zh.css`) as an empty map, so their woff2 never enter
+  `build-app/` and `SCRIPT_FONTS` links no sheet for those locales. The
+  website is unchanged. `cjkFontPacks.test.ts` holds the list to those sheets
+  and the files on disk.
+- **Keep `/fonts/cjk/`.** An installed app asks for those names, with those
+  ranges, for as long as it is kept (the rule below), so
+  `cjkFontPacks.test.ts` fingerprints them: a @fontsource bump that renames or
+  re-cuts a slice fails the build. Ship one only with the old files still
+  published beside the new. A new CJK language is a new entry in
+  `cjk-font-packs.js`, not a bigger bundle.
 
 **Never rename or delete a public asset path that a shipped app might still
 ask for.** An installed app keeps asking for the paths it was built with — the
@@ -315,6 +366,17 @@ npm run app:android    # builds build-app/, syncs it into android/, opens Androi
 
 Press **Run** with an emulator or a USB-debugging phone selected.
 
+## Try a branch without building
+
+No Android Studio or emulator needed: GitHub builds a debug APK of any branch
+on request (`.github/workflows/android-apk.yml`). In the repo's **Actions**
+tab pick **Android APK** → **Run workflow**, choose the branch, and about
+three minutes later download the artifact under the run's **Artifacts**, unzip
+it, and either install the `.apk` on an Android phone (allow "install unknown
+apps") or upload it to a browser-based emulator such as Appetize.io, which
+streams a real Android device into a browser tab. A debug build is for
+testing only — never upload it to the Play Store.
+
 ## Day to day
 
 - After changing frontend code: `npm run app:build` (rebuilds and runs
@@ -369,6 +431,14 @@ versions are their own, the core packages stay on one version) do:
   scripture/define popovers) and `dismissable` (menus, the hamburger nav,
   the Aa panel) do it for every user, and the selection bar does its own. A
   new kind of overlay built on neither should call `onBack` too.
+- **Finding your way without browser chrome** (`$lib/appNav.svelte.ts`, on in
+  the app and in the website added to a home screen): the top bar grows a Back
+  button named for where it goes (history first, else the page's breadcrumb
+  parent, else Home, so it never exits) and a "•••" page menu (Forward,
+  Reload, Copy link with the website's address, Share); the section links
+  return to the page each section was left on. iOS swipes back/forward from
+  the screen edges (`OchorusBridgeViewController` in `SceneDelegate.swift`);
+  the home-screen web app gets the same from `EdgeSwipe.svelte`.
 - **Links.** A tap on another origin opens the system's in-app browser
   (Safari View Controller / Chrome Custom Tab). A link to a file the website
   serves (`feed.xml`, sitemaps, `robots.txt`, a PDF) or any `download` link —
@@ -447,7 +517,8 @@ Making them visible needs one of (follow-ups, each needing device testing):
      plus the app's associated-domains entitlement. Then the magic link and
      the password reset can finish in the app.
 4. ~~**Lighter bundle**~~ — done (Oct 2026): `build-app/` went from 245 MB
-   to ~20 MB. Covers, portraits and illustrations load from ochorus.com; see
+   to ~20 MB, and to ~12 MB once the CJK fonts became a download (Dec 2026).
+   Covers, portraits and illustrations load from ochorus.com; see
    "How the app loads images".
 5. **Store release:** TestFlight and Play internal testing uploads from CI
    (fastlane), privacy labels, store listings, screenshots, and the iOS

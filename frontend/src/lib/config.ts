@@ -27,7 +27,7 @@ export const CONTACT_EMAIL = env.PUBLIC_CONTACT_EMAIL || 'support@ochorus.com';
 // EMPTY until the founder creates the channel: then set PUBLIC_WHATSAPP_CHANNEL_URL
 // on ochorus-web (render.yaml) and redeploy, and a "Follow on WhatsApp" link
 // appears on /today and in the footer. Unset, or anything but an https URL,
-// shows nothing. The day's post is composed at /admin/whatsapp.
+// shows nothing. The day's post is composed at /crm/whatsapp.
 export const WHATSAPP_CHANNEL_URL = /^https:\/\/\S+$/.test(env.PUBLIC_WHATSAPP_CHANNEL_URL ?? '')
 	? env.PUBLIC_WHATSAPP_CHANNEL_URL!
 	: '';

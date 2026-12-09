@@ -169,5 +169,36 @@
   "cta_path": "books",
   "signoff": "अनुग्रह और शांति,",
   "signature": "Ochorus टीम"
+ },
+ "weekly_recap": {
+  "subject": "Ochorus पर आपका सप्ताह",
+  "preheader": "आपके पढ़ने का सप्ताह, और आगे पढ़ने के लिए कुछ।",
+  "heading": "Ochorus पर आपका सप्ताह",
+  "greeting": "नमस्ते {name},",
+  "paragraphs": [
+   "यह रहा आपके पढ़ने का सप्ताह।"
+  ],
+  "cta_label": "पुस्तकालय देखें",
+  "cta_path": "books",
+  "signoff": "अनुग्रह और शांति,",
+  "signature": "Ochorus टीम",
+  "quiet_subject": "इस सप्ताह पढ़ने के लिए कुछ",
+  "quiet_preheader": "जब भी आपको शांत समय मिले, उसके लिए कुछ पुस्तकें।",
+  "quiet_heading": "आने वाले सप्ताह के लिए",
+  "quiet_text": "यह सप्ताह शांत रहा, और यह ठीक है। जब भी आपको समय मिले, उसके लिए यह रहा कुछ।",
+  "weekdays": "सो|मं|बु|गु|शु|श|र",
+  "goal_line": "पढ़ने के दिन: {goal} में से {count}",
+  "goal_met": "आपने अपना साप्ताहिक लक्ष्य पूरा कर लिया।",
+  "streak_line": "लगातार दिन: {streak}",
+  "read_heading": "आपने क्या पढ़ा",
+  "finished_line": "आपने *{title}* पूरी की।",
+  "milestone_line": "एक पड़ाव — पूरी की गई पुस्तकें: {count}",
+  "next_heading": "आपका अगला कदम",
+  "continue_label": "अध्याय {chapter} से आगे पढ़ें",
+  "series_label": "अगला खंड पढ़ें",
+  "plan_label": "योजना जारी रखें",
+  "suggest_label": "पढ़ना शुरू करें",
+  "new_heading": "{language} में नया",
+  "suggest_heading": "आज़माने के लिए पुस्तकें"
  }
 }

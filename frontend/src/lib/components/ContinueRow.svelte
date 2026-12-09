@@ -45,7 +45,7 @@
 			<span class="emblem-chip continue-chip"><Emblem name={emblem} /></span>
 		{/if}
 		<span class="flex min-w-0 flex-1 flex-col gap-1.5">
-			<span class="continue-title truncate" {lang} dir="auto">{title}</span>
+			<span class="continue-title line-clamp-2" {lang} dir="auto">{title}</span>
 			{@render progress()}
 			<span class="text-small text-muted">{caption}</span>
 		</span>

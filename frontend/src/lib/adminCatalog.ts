@@ -1,6 +1,6 @@
 /**
- * The admin's inventory lists: one page per kind of content (`/admin/books`,
- * `/admin/authors`, …), all drawn by `AdminCatalog.svelte` from the config
+ * The admin's inventory lists: one page per kind of content (`/content/books`,
+ * `/content/authors`, …), all drawn by `AdminCatalog.svelte` from the config
  * below over `GET /api/admin/catalog/<kind>/` (backend
  * `library/admin_views/catalog.py`, whose `KINDS` must offer the same kinds,
  * sorts and statuses).
@@ -86,8 +86,7 @@ const BASIC_SORTS = { title: 'Title', newest: 'Newest', updated: 'Recently chang
 
 export const SOURCE_LABELS: Record<SourceType, string> = {
 	public_domain: 'Public domain',
-	ai_reviewed: 'AI · reviewed',
-	ai_unreviewed: 'AI · unreviewed'
+	ai_translation: 'AI translation'
 };
 
 const enc = encodeURIComponent;

@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "william-carey",
+ "language": "sw",
+ "job_issue": 8648,
+ "references": [
+  {
+   "reference": "Psalms 46:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 54:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  }
+ ]
+}

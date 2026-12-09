@@ -87,7 +87,7 @@ list of editions, a voice's "edition" in book.json may reword Logia's
 catalogue note (scan identifiers, a translator's apology).
 
 An English original, like the house's other compiled books, so it is created
-`public_domain` (the review state is for translations). Idempotent.
+`public_domain`. Idempotent.
 """
 
 from __future__ import annotations

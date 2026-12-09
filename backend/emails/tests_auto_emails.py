@@ -36,7 +36,7 @@ from .models import (
     EmailSubscription,
 )
 from .rendering import render_broadcast
-from .tests import SENDING, _make_profile
+from .tests import ALL_SWITCHED_ON, SENDING, _make_profile
 
 # The first Monday of November 2026 is the 2nd.
 NOV_ISSUE = datetime(2026, 11, 2, 9, tzinfo=UTC)
@@ -91,6 +91,7 @@ class IssueDateTests(TestCase):
         )
 
 
+@ALL_SWITCHED_ON
 class DigestBuildTests(TestCase):
     def setUp(self):
         _live("en", "fr")
@@ -169,6 +170,7 @@ class DigestBuildTests(TestCase):
         self.assertEqual(b.auto_key, "digest:2026-11")
 
 
+@ALL_SWITCHED_ON
 class NewInLanguageTests(TestCase):
     def setUp(self):
         _live("en", "fr")
@@ -330,6 +332,7 @@ class SendingTests(TestCase):
 
 
 @override_settings(DEBUG=True)  # loopback test client → admin gate bypassed
+@ALL_SWITCHED_ON
 class AdminApiTests(TestCase):
     def setUp(self):
         _live("en")
@@ -378,10 +381,11 @@ class SermonWorksTests(TestCase):
         now = timezone.now()
         _book("all-of-grace", "en", author=author, created=now)
         Sermon.objects.create(author=author, slug="a-sermon", language="en", title="A sermon")
-        works = auto_emails._new_works("en", now - timedelta(days=1), now + timedelta(days=1), 6)
+        works = auto_emails.new_works("en", now - timedelta(days=1), now + timedelta(days=1), 6)
         self.assertEqual([w["type"] for w in works], ["book", "sermon"])
 
 
+@ALL_SWITCHED_ON
 class ReviewFixTests(TestCase):
     """The edges a review found: windows that must not leave gaps, a skipped
     campaign that must stay skipped, and test sends of single-language mail."""

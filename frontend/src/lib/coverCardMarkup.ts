@@ -39,6 +39,9 @@ export interface CoverCardBook {
 	subtitle?: string | null;
 	/** A young edition's edition line (`coverTitle.editionOf`), set under the title. */
 	edition?: string | null;
+	/** Which young audience that line names (`edition.editionKind`): it picks
+	 *  the line's ink, gold for children and mint for teens. */
+	audience?: 'teens' | 'children' | null;
 	/** A `coverStyles` id — `devotional`, `press`, … */
 	style: string;
 	/** A biography's medallion image (`coverMedallions.ts`): a URL in the
@@ -52,6 +55,10 @@ export interface CoverCardBook {
 	script?: string | null;
 	/** The edition's language tag, for shaping. */
 	lang: string;
+	/** The title and subtitle cut where a line may break (`coverTitle.phrases`),
+	 *  joined with `<wbr>`; absent = one part. Japanese only, today. */
+	titleParts?: string[];
+	subtitleParts?: string[];
 	/** Is the ground a painting? A painting has no emblem beneath it to leave
 	 *  room for; a plate does. */
 	art: boolean;
@@ -66,8 +73,15 @@ export interface CoverCardBook {
 	/** Framed type in dark ink over a pale ground, from `coverLayouts.inkDarkFor`.
 	 *  Painting only. */
 	dark?: boolean;
+	/** The scrim's colour, "r g b", from `coverStyles.scrimTintFor`; null is black. */
+	tint?: string | null;
+	/** Mounted in a paper matte, from `coverStyles.matteFor`. */
+	matte?: boolean;
 	/** A title set in small capitals, from `coverStyles.smallCapsFor`. */
 	caps?: boolean;
+	/** A Japanese title set vertically, from `coverStyles.verticalTitleFor`.
+	 *  Framed painting only. */
+	vertical?: boolean;
 	/** The address set in place of the Ochorus mark (`coverStyles.siteMarkFor`);
 	 *  null for the mark. */
 	sitemark?: string | null;
@@ -85,8 +99,44 @@ export interface CoverCardBook {
  */
 export const LONG_TITLE_CHARS = 48;
 
-export function isLongTitle(title: string): boolean {
-	return title.length > LONG_TITLE_CHARS;
+/** A Chinese title this many glyphs long or more steps down too. Han sets
+ *  wider than kana at the same size, and 帖撒罗尼迦前书 at the `fit-mid` zoom
+ *  broke as 帖撒罗尼迦前|书 and pushed its subtitle into the painting's own
+ *  lettering. Chinese only, so no Japanese cover moves. */
+export const LONG_CHINESE_TITLE_GLYPHS = 7;
+
+export function isLongTitle(title: string, lang = ''): boolean {
+	return (
+		titleWidth(title) > LONG_TITLE_CHARS ||
+		(lang.split('-')[0] === 'zh' && [...title].length >= LONG_CHINESE_TITLE_GLYPHS)
+	);
+}
+
+/**
+ * How wide a title sets, in Latin-letter widths: a full-width glyph — kana,
+ * Hangul, a Han character, a full-width bracket — counts two, everything else
+ * one. The size classes below were tuned by counting characters, which is a
+ * width only in a script whose letters are about one em-half wide; 神による癒やし
+ * is seven characters and as wide as fourteen Latin letters, so it was being
+ * set up as a SHORT title and broke onto a second line. Code points, not UTF-16
+ * units, so a surrogate pair is one glyph. No layout pass: both renderers must
+ * decide it identically from the string.
+ */
+export function titleWidth(title: string): number {
+	let n = 0;
+	for (const ch of title) {
+		const cp = ch.codePointAt(0) ?? 0;
+		n +=
+			(cp >= 0x1100 && cp <= 0x115f) || // Hangul Jamo initials
+			(cp >= 0x2e80 && cp <= 0xa4cf) || // CJK radicals … kana … Han … Yi
+			(cp >= 0xac00 && cp <= 0xd7a3) || // Hangul syllables
+			(cp >= 0xf900 && cp <= 0xfaff) || // CJK compatibility ideographs
+			(cp >= 0xff00 && cp <= 0xff60) || // full-width forms
+			(cp >= 0x20000 && cp <= 0x3fffd) // Han extensions
+				? 2
+				: 1;
+	}
+	return n;
 }
 
 /**
@@ -97,15 +147,40 @@ export function isLongTitle(title: string): boolean {
  * which left a one-word title like "Holiness" set as small as "The Saints'
  * Everlasting Rest" in a field of empty painting. The class scales the title
  * (`zoom` in `cover-type.css`, so the recipe's own size is what grows) on a
- * framed painting only. Counted in characters, like `isLongTitle`, so both
- * renderers decide it without a layout pass.
+ * framed painting only. Counted in Latin-letter widths (`titleWidth`), like
+ * `isLongTitle`, so both renderers decide it without a layout pass.
  */
 export function titleFit(title: string): 'fit-short' | 'fit-mid' | 'fit-roomy' | null {
-	const n = title.length;
+	const n = titleWidth(title);
 	return n <= 9 ? 'fit-short' : n <= 16 ? 'fit-mid' : n <= 24 ? 'fit-roomy' : null;
 }
 
+// The words alone, as `titleEcho.ts` compares them ("C. S. Lewis" is
+// "C.S. Lewis"). Copied, not imported: Node loads this file on its own for
+// the og twins, so it imports nothing.
+const words = (s: string) =>
+	s
+		.normalize('NFKD')
+		.replace(/\p{M}/gu, '')
+		.toLowerCase()
+		.replace(/[^\p{L}\p{N}]/gu, '');
+
+/**
+ * Whether the byline only repeats the title: a Straight Talk life names its
+ * subject across the top (« C. S. Lewis ») over the same name as its title.
+ * A layout that sets the byline as a kicker hides it then (`.byline-echo`).
+ */
+export function bylineEchoesTitle(byline: string, title: string): boolean {
+	const b = words(byline);
+	return b !== '' && b === words(title);
+}
+
 /** Escape text for an HTML attribute or a text node. */
+/** Parts escaped and joined with `<wbr>`, the component's `{#each}`. */
+function joinParts(parts: string[] | undefined, whole: string): string {
+	return (parts ?? [whole]).map(escapeHtml).join('<wbr>');
+}
+
 export function escapeHtml(value: string): string {
 	return value
 		.replace(/&/g, '&amp;')
@@ -133,11 +208,13 @@ export function coverTypeMarkup(book: CoverCardBook, lockup: string): string {
 	// being the exception is how the exception stops being noticed.
 	const classes = ['cover-type', `style-${escapeHtml(book.style)}`];
 	if (book.script) classes.push(`script-${escapeHtml(book.script)}`);
-	if (isLongTitle(book.title)) classes.push('long-title');
+	if (isLongTitle(book.title, book.lang)) classes.push('long-title');
 	const fit = titleFit(book.title);
 	if (fit) classes.push(fit);
 	if (book.art && book.top) classes.push('type-top');
+	if (book.art && !book.layout && book.vertical) classes.push('vertical');
 	if (book.caps) classes.push('caps-small');
+	if (bylineEchoesTitle(book.author, book.title)) classes.push('byline-echo');
 	const lang = escapeHtml(book.lang);
 	// The byline takes NO `lang`, matching the component: an author's name is
 	// one row for every edition, so it is Latin on an Arabic cover too, and
@@ -158,12 +235,12 @@ export function coverTypeMarkup(book: CoverCardBook, lockup: string): string {
 					? `<div class="volume" lang="${lang}">${escapeHtml(book.volume)}</div>`
 					: ''
 		}
-		<div class="title" lang="${lang}" dir="auto">${escapeHtml(book.title)}</div>
-		${book.edition ? `<div class="edition" lang="${lang}" dir="auto">${escapeHtml(book.edition)}</div>` : ''}
+		<div class="title" lang="${lang}" dir="auto">${joinParts(book.titleParts, book.title)}</div>
+		${book.edition ? `<div class="edition"${book.audience ? ` data-audience="${book.audience}"` : ''} lang="${lang}" dir="auto">${escapeHtml(book.edition)}</div>` : ''}
 		<div class="rule"></div>
 		${
 			book.subtitle
-				? `<div class="subtitle" lang="${lang}" dir="auto">${escapeHtml(book.subtitle)}</div>`
+				? `<div class="subtitle" lang="${lang}" dir="auto">${joinParts(book.subtitleParts, book.subtitle)}</div>`
 				: ''
 		}
 	</div>
@@ -214,7 +291,13 @@ export function coverPlateMarkup(book: CoverCardBook, lockup: string): string {
 	// scale, so a plate's markup is unchanged and the parity gate compares like
 	// with like. A painting without a measured strength takes 1, which is what
 	// every painting carried before the table existed.
-	const style =
-		book.art && book.scrim != null ? ` style="--scrim-strength: ${Number(book.scrim)}"` : '';
+	// A paper matte in place of the hairline frame; framed paintings only, as in
+	// the component.
+	if (book.art && !book.layout && book.matte) classes.push('matte');
+	const props = [
+		book.scrim != null ? `--scrim-strength: ${Number(book.scrim)}` : '',
+		book.tint ? `--scrim-rgb: ${escapeHtml(book.tint)}` : ''
+	].filter(Boolean);
+	const style = book.art && props.length ? ` style="${props.join('; ')}"` : '';
 	return `<div class="${classes.join(' ')}"${style}>${coverTypeMarkup(book, lockup)}</div>`;
 }

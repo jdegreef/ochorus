@@ -285,15 +285,13 @@ test('switching language from the footer serves that language', async ({ page })
 	await page.goto('/');
 	await hydrated(page);
 
-	// The footer's language switcher is a disclosure (<details>) of real links:
-	// open it first, as a reader does.
-	await page.locator('details.footer-lang > summary').click();
-
-	// By its autonym, which is what the list renders: a reader who needs this
+	// The footer's language switcher is a row of real links, one per language,
+	// shown open (no disclosure to open first).
+	// By its autonym, which is what the chip renders: a reader who needs this
 	// control cannot read "Spanish". The link's name also carries the book
 	// count ("Español 120 books"), so match the autonym at the start. Scoped to
 	// the switcher's list: the home hero names the languages too (HomeIntro).
-	const spanish = page.locator('.footer-lang-list').getByRole('link', { name: /^Español\b/ });
+	const spanish = page.locator('.footer-lang-chips').getByRole('link', { name: /^Español\b/ });
 	await expect(spanish).toBeVisible();
 	await spanish.click();
 

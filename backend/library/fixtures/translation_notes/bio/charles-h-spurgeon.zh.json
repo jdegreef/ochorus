@@ -1,0 +1,14 @@
+{
+    "kind": "bio",
+    "slug": "charles-h-spurgeon",
+    "language": "zh",
+    "job_issue": 10514,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Isaiah 45:22",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+        }
+    ]
+}

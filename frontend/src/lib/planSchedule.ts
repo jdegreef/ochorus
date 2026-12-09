@@ -49,6 +49,63 @@ export function schedulePlan<T>(items: T[], start: Date, rule: ReadingDays): { i
 }
 
 /**
+ * Plans written for a pace other than every day: the church's New Testament
+ * year is 260 chapters, five a week for 52 weeks, with the weekend to catch
+ * up. The plan page (and its prerender) lays such a plan out at its own pace
+ * until the reader chooses another.
+ */
+const PLAN_DEFAULT_RULE: Readonly<Record<string, ReadingDays>> = {
+	'new-testament-gospels-woven': 'weekdays'
+};
+
+/** How many readings a week each rule makes: the size of a "week" of the plan. */
+export const READS_PER_WEEK: Readonly<Record<ReadingDays, number>> = { daily: 7, weekdays: 5, monsat: 6 };
+
+/** The days a plan is read on: its group's, else the reader's choice, else
+ *  the pace it was written for, else every day. */
+export const planRule = (
+	slug: string,
+	chosen?: ReadingDays | null,
+	group?: { rule: ReadingDays } | null
+): ReadingDays => group?.rule ?? chosen ?? PLAN_DEFAULT_RULE[slug] ?? 'daily';
+
+/**
+ * A plan's readings on their dates, as the plan page and its calendar both
+ * show them. In a group every day keeps the group's date, read or not, and
+ * only the ones still ahead are listed. Otherwise the days still to read run
+ * from today (a started plan) or from the start the reader chose, on `rule`.
+ */
+export function planDates<T extends { day: number }>(
+	days: T[],
+	o: {
+		today: Date;
+		started: boolean;
+		done: ReadonlySet<number>;
+		rule: ReadingDays;
+		/** A chosen `YYYY-MM-DD` start for a plan not yet started; a past one gives way to today. */
+		start?: string | null;
+		group?: { start: string; rule: ReadingDays } | null;
+	}
+): { item: T; date: Date }[] {
+	const todayIso = localToday(o.today);
+	const groupStart = o.group ? parseIsoDay(o.group.start) : null;
+	if (o.group && groupStart)
+		return schedulePlan(days, groupStart, o.group.rule).filter((s) => localToday(s.date) >= todayIso);
+	const chosen = !o.started && o.start && o.start >= todayIso ? parseIsoDay(o.start) : null;
+	return schedulePlan(
+		days.filter((d) => !o.done.has(d.day)),
+		chosen ?? o.today,
+		o.rule
+	);
+}
+
+/** The date a plan of `dayCount` readings ends on, from `start` on `rule`. */
+export function planEndDate(dayCount: number, start: Date, rule: ReadingDays): Date {
+	const days = schedulePlan(Array.from({ length: Math.max(1, dayCount) }), start, rule);
+	return days[days.length - 1].date;
+}
+
+/**
  * The first day of the week where the browser can't say (no Intl week info:
  * Firefox, older WebKit), for the site's own languages — what Intl gives
  * where it can (planSchedule.test checks they agree), so every engine starts

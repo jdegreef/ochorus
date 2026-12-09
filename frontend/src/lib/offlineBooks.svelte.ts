@@ -4,8 +4,9 @@ import { reindexOffline } from './appOffline.svelte';
 import { apiFetchText } from './api';
 import { remoteAsset } from './assetUrl';
 import { API_BASE_URL } from './config';
-import { coverVariants } from './coverArt';
+import { coverFiles } from './coverArt';
 import { illustrationSrcs } from './illustrations';
+import { inPool } from './inPool';
 import { bookApiPath, chapterApiPath } from './library-public';
 import { newestFirst, OFFLINE_BOOKS_KEY, readOfflineList, type OfflineBook } from './offlineList';
 import { writeJSON } from './persisted';
@@ -91,14 +92,6 @@ const appSavesImage = (path: string) =>
  */
 const chapterPath = (slug: string, order: number) => `/books/${slug}/${chapterSegment(slug, order)}/`;
 
-/** `fn` over `items`, `n` at a time. */
-async function inPool<T>(items: T[], n: number, fn: (item: T) => Promise<void>): Promise<void> {
-	const queue = [...items];
-	const worker = async () => {
-		while (queue.length) await fn(queue.shift()!);
-	};
-	await Promise.all(Array.from({ length: Math.min(n, queue.length) }, worker));
-}
 
 class OfflineBooks {
 	/** Bumped on any change so `list()` / `has()` re-derive. */
@@ -147,7 +140,7 @@ class OfflineBooks {
 			}
 			this.#progress(book, paths.length);
 		});
-		const wanted = [...new Set([book.cover_url, ...coverVariants(book.cover_url), ...pictures])].filter(
+		const wanted = [...new Set([book.cover_url, ...coverFiles(book.cover_url), ...pictures])].filter(
 			appSavesImage
 		);
 		const saved = new Set<string>();
@@ -203,6 +196,9 @@ class OfflineBooks {
 			...orders.map((o) => chapterApiPath(book.slug, o, book.language))
 		];
 		this.active = { slug: book.slug, language: book.language, done: 0, total: paths.length };
+		// A Chinese, Japanese or Korean book reads offline in its own face, which
+		// the app does not bundle: fetch that language's fonts alongside, once.
+		if (IS_APP) void import('./cjkFonts').then((m) => m.ensureCjkFonts(book.language));
 		try {
 			const old = this.#load().find((b) => sameEdition(b, book.slug, book.language));
 			// No `preloadCode` in the app: its code is all in the bundle.
@@ -284,7 +280,7 @@ class OfflineBooks {
 		// caching that alone downloaded a file nothing then fetched: the variant
 		// landed in the versioned cache instead, which `activate` drops on the
 		// next deploy, and a downloaded book quietly lost its cover.
-		const covers = [book.cover_url, ...coverVariants(book.cover_url)].filter(Boolean);
+		const covers = [book.cover_url, ...coverFiles(book.cover_url)].filter(Boolean);
 		for (const url of covers) {
 			try {
 				const res = await fetch(url, { mode: 'no-cors' });
@@ -312,6 +308,10 @@ class OfflineBooks {
 		if (IS_APP) {
 			if (meta) await this.#deleteFiles(meta, rest);
 			this.#save(rest);
+			// Its language's fonts too, once nothing else needs them.
+			// (A book still downloading needs its language's too.)
+			const downloading = this.active?.language;
+			void import('./cjkFonts').then((m) => m.pruneCjkFonts(downloading));
 			return;
 		}
 		try {
@@ -352,7 +352,7 @@ class OfflineBooks {
 			}
 			const stillUsed = new Set(rest.map((b) => b.coverUrl));
 			if (meta?.coverUrl && !stillUsed.has(meta.coverUrl)) {
-				for (const url of [meta.coverUrl, ...coverVariants(meta.coverUrl)]) {
+				for (const url of [meta.coverUrl, ...coverFiles(meta.coverUrl)]) {
 					await cache.delete(url);
 				}
 			}

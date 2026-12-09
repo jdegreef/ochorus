@@ -56,7 +56,7 @@
     "title": "Abavumu ku lwa Katonda: Emboozi 24 Ez'amazima",
     "description": "Wiiki ssatu n'ekitundu ez'emboozi ez'amazima eri abasomi abato, emu buli lunaku: ebitabo byonna ebina eby'Abavumu ku lwa Katonda — abantu abaabulijjo amakumi abiri mu bana okuva mu buli nsonda y'ensi abeesiga Katonda ne bafuulibwa abavumu.",
     "note": [
-      "AI-drafted; awaiting native review. All four Luganda volumes now use the series name in series.json (\"Abavumu ku lwa Katonda\"), and this plan follows it so the plan agrees with the book pages' series line. If a native reviewer changes the series name, change the books, series.json and this plan together."
+      "AI-drafted. All four Luganda volumes now use the series name in series.json (\"Abavumu ku lwa Katonda\"), and this plan follows it so the plan agrees with the book pages' series line. If a native reviewer changes the series name, change the books, series.json and this plan together."
     ]
   },
   "pursuit-of-holiness": {
@@ -64,7 +64,7 @@
     "description": "Wiiki mwenda ez’okubeera aba Mukama mu bujjuvu. Andrew Murray alaga nti obutukuvu bwaffe busibuka mu kwegatta kwaffe n’Omutukuvu, William Law atuyita mu bulamu obwewaddeyo eri Katonda mu buli ssaawa ey’abulijjo, ne John Wesley annyonnyola mu lwatu okutuukirira okw’Ekikristaayo kye kuli — ne kye kutali.",
     "note": [
       "Job #1337: ships with holy-in-christ.lg («Omutukuvu mu Kristo»), the plan's first source book, so the card never appears English-titled. «obutukuvu» / «Omutukuvu» follow that edition and the OLCB (1 Peter 1:15-16). Names follow the lg corpus: John Wesley (27×), William Law (4×).",
-      "The row cannot appear yet: a-serious-call and plain-account-christian-perfection have no lg edition, and seed_plans creates a plan only where every source book is published. AI-drafted; awaiting native review."
+      "The row cannot appear yet: a-serious-call and plain-account-christian-perfection have no lg edition, and seed_plans creates a plan only where every source book is published. AI-drafted."
     ]
   },
   "christ-our-healer": {
@@ -72,56 +72,64 @@
     "description": "Wiiki mukaaga ku Kristo nga Omulokozi, Omutukuza, Omuwonya, era Kabaka Ajja. A. B. Simpson annyonnyola enjiri ey’ebitundu ebina n’obuweereza bwayo obw’okuwonya, ne Andrew Murray afundikira n’omwezi gw’okufumiitiriza ku Mukama akyawonya omubiri ng’omusingo gw’obulamu obugenda okujja.",
     "note": [
       "Job #3047, shipped with #1691 (the-gospel-of-healing.lg, «Enjiri y’Okuwonya»): that book completes the curated christ-our-healer set in lg, so seed_plans creates the (christ-our-healer, lg) row on this deploy. The other two source books were already Luganda: the-fourfold-gospel.lg («Enjiri ey’Ebitundu Ebina») and divine-healing.lg («Okuwonya kwa Katonda»).",
-      "«Kristo Omuwonya Waffe» is the-fourfold-gospel.lg's own chapter 3 title, and «Omulokozi, Omutukuza, Omuwonya, era Kabaka Ajja» is that edition's subtitle, so the card quotes the book it opens. AI-drafted; awaiting native review."
+      "«Kristo Omuwonya Waffe» is the-fourfold-gospel.lg's own chapter 3 title, and «Omulokozi, Omutukuza, Omuwonya, era Kabaka Ajja» is that edition's subtitle, so the card quotes the book it opens. AI-drafted."
     ]
   },
   "school-of-prayer-31-days": {
     "title": "Ennaku 31 mu Ssomero ly’Okusaba",
     "description": "Omwezi gumu ne Andrew Murray ku bigere by’Omuyigiriza yekka. Buli lunaku lubikkula ekimu ku bigambo bya Yesu yennyini ku kusaba, okuva ku “Mukama, tuyigirize okusaba” okutuuka ku bisuubizo by’ekiro ekyasembayo, era lukomekkerezebwa n’okusaba kwalwo. Essomo limu buli lunaku, nga eddakiika kkumi, nga lizimba okutuuka ku kwegayiririra abalala n’obulamu obw’okusaba.",
     "note": [
-      "Job #3149 (book:school-of-prayer -> lg) adds the plan's only source book, so its prose ships in the same PR (PlanTranslationCoverageTests); this also covers job #5291. The title quotes the shipped book title «Wamu ne Kristo mu Ssomero ly’Okusaba» (as cited in ministry-of-intercession.lg) and the lessons' refrain ‘Mukama, tuyigirize okusaba’. AI-drafted, unreviewed."
+      "Job #3149 (book:school-of-prayer -> lg) adds the plan's only source book, so its prose ships in the same PR (PlanTranslationCoverageTests); this also covers job #5291. The title quotes the shipped book title «Wamu ne Kristo mu Ssomero ly’Okusaba» (as cited in ministry-of-intercession.lg) and the lessons' refrain ‘Mukama, tuyigirize okusaba’. AI-drafted."
     ]
   },
   "voices-of-the-early-church": {
     "title": "Amaloboozi g'Ekkanisa ey'Edda",
     "description": "Ebyasa ebisooka eby'Obukristaayo mu bigambo byabwe bennyini. Clement ow'e Ruumi awandiika ng'ali mu kkanisa ey'e Ruumi ng'omulembe gw'abatume bennyini gukyaliwo, Ignatius ow'e Antiyokiya aweereza ebbaluwa ze ng'ali mu kkubo erimutwala okuttibwa olw'okukkiriza, ne Athanasius ow'e Alegezanderiya annyonnyola omutima gw'okukkiriza — lwaki Katonda yennyini yafuuka omuntu — mu kitabo kye ku Kufuuka Omuntu kw'Omwana wa Katonda. Ebisomwa ebimpi buli lunaku okumala emyezi nga ena.",
     "note": [
-      "Job #3049. AI-drafted ahead of the books; awaiting native review. None of first-epistle-of-clement, epistles-of-ignatius or on-the-incarnation is in Luganda yet, so seed_plans creates the (voices-of-the-early-church, lg) row only once all three are published here; their lg book jobs never need to write this shared file. Place names follow the OLCB (Ruumi, Antiyokiya, Alegezanderiya; Acts 28:16, 11:26, 18:24); Athanasius and Ignatius follow the lg corpus. «On the Incarnation» is described, not quoted as a title — align it with the lg edition's title when that ships."
+      "Job #3049. AI-drafted ahead of the books. None of first-epistle-of-clement, epistles-of-ignatius or on-the-incarnation is in Luganda yet, so seed_plans creates the (voices-of-the-early-church, lg) row only once all three are published here; their lg book jobs never need to write this shared file. Place names follow the OLCB (Ruumi, Antiyokiya, Alegezanderiya; Acts 28:16, 11:26, 18:24); Athanasius and Ignatius follow the lg corpus. «On the Incarnation» is described, not quoted as a title — align it with the lg edition's title when that ships."
     ]
   },
   "send-the-fire": {
     "title": "Weereza Omuliro: Okusabira Okuzuukusibwa",
     "description": "Engeri okuzuukusibwa gye kujja, n'engeri y'okukusaba kukke. Charles Finney mu misomo gye ku ebyo okuzuukusibwa bye kwetaaga, R. A. Torrey ku kubatizibwa n'Omwoyo Omutukuvu okukuwa amaanyi, n'obubaka Katonda bwe yakozesa okukankanya New England mu biseera bya Jonathan Edwards.",
     "note": [
-      "Job #3052. AI-drafted ahead of the books; awaiting native review. Only baptism-with-the-holy-spirit is in Luganda («Okubatizibwa n'Omwoyo Omutukuvu», whose wording the description follows); revival-lectures and selected-sermons-edwards are not, so seed_plans creates the (send-the-fire, lg) row only once both are published here. «okuzuukusibwa» for revival is the commoner of the two lg corpus terms (41× against 38× «okudda obuggya»); Finney, Jonathan Edwards and New England follow the lg corpus."
+      "Job #3052. AI-drafted ahead of the books. Only baptism-with-the-holy-spirit is in Luganda («Okubatizibwa n'Omwoyo Omutukuvu», whose wording the description follows); revival-lectures and selected-sermons-edwards are not, so seed_plans creates the (send-the-fire, lg) row only once both are published here. «okuzuukusibwa» for revival is the commoner of the two lg corpus terms (41× against 38× «okudda obuggya»); Finney, Jonathan Edwards and New England follow the lg corpus."
     ]
   },
   "the-pilgrims-way": {
     "title": "Ekkubo ly'Omutambuze",
     "description": "Ekkubo eriddayo ewaka, mu bitabo bisatu eby'edda. Charles Spurgeon asisinkana omunoonyi ku mulyango omufunda, olugero lwa John Bunyan olutaggwaawo — «Olugendo lw'Omutambuze» — lugoberera omutambuze olugendo lwonna okutuuka mu Kibuga eky'Omu Ggulu, n'obujulirwa bwa Bunyan bwennyini bulaga ekisa ekyayitirira eri asinga aboonoonyi bonna.",
     "note": [
-      "Queue job #3053. AI-drafted; awaiting native review. «Olugendo lw'Omutambuze» quotes the shipped lg title of pilgrims-progress, and the plan title echoes it. around-the-wicket-gate and grace-abounding have no lg edition yet, so seed_plans will not create the (the-pilgrims-way, lg) row until both ship; their translators should check this prose against those titles."
+      "Queue job #3053. AI-drafted. «Olugendo lw'Omutambuze» quotes the shipped lg title of pilgrims-progress, and the plan title echoes it. around-the-wicket-gate and grace-abounding have no lg edition yet, so seed_plans will not create the (the-pilgrims-way, lg) row until both ship; their translators should check this prose against those titles."
     ]
   },
   "the-puritan-heart": {
     "title": "Omutima gw'Abapuritani",
     "description": "Wiiki munaana n'abayigiriza basatu ab'obulamu obw'omunda. Richard Sibbes asiba olumuli olubetense, John Owen alwanyisa ekibi ekikyabeera mu ffe, ne Thomas Watson ateeka olutalo lwonna ku kisuubizo nti ebintu byonna bikolera wamu olw'obulungi.",
     "note": [
-      "Queue job #3050. AI-drafted; awaiting native review. «olumuli olubetense» echoes Isaiah 42:3 / Matthew 12:20, and «ebintu byonna bikolera wamu olw'obulungi» Romans 8:28. None of the three source books (the-bruised-reed, mortification-of-sin, all-things-for-good) has an lg edition yet, so seed_plans will not create the (the-puritan-heart, lg) row until all three ship; their translators should check this prose against those titles."
+      "Queue job #3050. AI-drafted. «olumuli olubetense» echoes Isaiah 42:3 / Matthew 12:20, and «ebintu byonna bikolera wamu olw'obulungi» Romans 8:28. None of the three source books (the-bruised-reed, mortification-of-sin, all-things-for-good) has an lg edition yet, so seed_plans will not create the (the-puritan-heart, lg) row until all three ship; their translators should check this prose against those titles."
     ]
   },
   "praying-men": {
     "title": "Abasajja Abasaba: Essomero ly'Okusaba ne E. M. Bounds",
     "description": "Wiiki musanvu mu kyokero ky'okwegayirira wamu n'omutume omukulu ow'okusaba. E. M. Bounds atandika n'obwetaavu bw'omubuulizi bwennyini obw'amaanyi, oluvannyuma n'annyonnyola ekigendererwa ekifuula okusaba okuwangula, n'obwetaavu obukufuula omulimu gwonna ogw'obulamu obw'Ekikristaayo.",
     "note": [
-      "Queue job #3048. AI-drafted; awaiting native review. «amaanyi» echoes the shipped lg title of power-through-prayer («Amaanyi Agava mu Kusaba»). purpose-in-prayer and necessity-of-prayer have no lg edition yet, so seed_plans will not create the (praying-men, lg) row until both ship; their translators should check this prose against those titles."
+      "Queue job #3048. AI-drafted. «amaanyi» echoes the shipped lg title of power-through-prayer («Amaanyi Agava mu Kusaba»). purpose-in-prayer and necessity-of-prayer have no lg edition yet, so seed_plans will not create the (praying-men, lg) row until both ship; their translators should check this prose against those titles."
     ]
   },
   "first-steps-for-teens": {
     "title": "Okutandika: Okukkiriza eri Abavubuka",
     "description": "Olugendo olusooka ne Yesu, eri abasomi abavubuka. Charles Spurgeon akusisinkana ku mulyango n'obuyambi obusingayo obwangu eri buli anoonya ekkubo erigenda eri Kristo; oluvannyuma emboozi ez'amazima ez'abasajja n'abakazi abaamuwaayo byonna ziraga obulamu obwo kye bufuuka — ebitabo bibiri ebimpi mu wiiki nga ssatu.",
     "note": [
-      "Queue job #2852. AI-drafted; awaiting native review. Neither source book (around-the-wicket-gate, men-and-women-who-gave-everything-2) has an lg edition yet, so seed_plans will not create the (first-steps-for-teens, lg) row until both ship; their translators should check this prose against those titles."
+      "Queue job #2852. AI-drafted. Neither source book (around-the-wicket-gate, men-and-women-who-gave-everything-2) has an lg edition yet, so seed_plans will not create the (first-steps-for-teens, lg) row until both ship; their translators should check this prose against those titles."
+    ]
+  },
+  "new-to-the-faith": {
+    "title": "Omupya mu Kukkiriza",
+    "description": "Wiiki ttaano n'ekitundu eri buli muntu akyatandika obulamu ne Kristo. Charles Spurgeon akusisinkana ku Mulyango Omufunda n'obuyambi obusingayo obwangu obw'okwesiga Yesu; oluvannyuma R. A. Torrey, ng'awandiikira abakkiriza abapya, alaga engeri y'okutandika obulungi — okukakasa obulokozi, Omwoyo Omutukuvu, ekkanisa, Bayibuli, okusaba n'okujulira. Ebiwandiiko ebimpi mu kkubo biddamu ebibuuzo buli Mukristaayo omupya by'abuuza: enjiri kye ki, lwaki Yesu yafa, okubatizibwa n'Ekyeggulo kya Mukama bitegeeza ki, n'engeri y'okweyongera okukula.",
+    "note": [
+      "Job #8487 (how-to-succeed-in-the-christian-life → lg), which backs this plan. AI-drafted. «Ku Mulyango Omufunda» is the shipped lg title of around-the-wicket-gate, the plan's opening book; «Ekyeggulo kya Mukama» and «Bayibuli» are the terms the lg starter articles in this batch use.",
+      "seed_plans creates the (new-to-the-faith, lg) row only once every source is published in lg: the twelve lg starter articles ship in this batch's two article PRs, and the-morning-watch is already in lg."
     ]
   },
   "days-of-heaven-upon-earth-year": {
@@ -142,5 +150,35 @@
     "note": [
       "The title quotes the shipped lg edition faithful-with-little.lg.json verbatim (Omwesigwa mu Bintu Ebitono), and the themes reuse its part and chapter titles, so the card and the book agree. Written with the translation (Ochorus Original, 2026-11)."
     ]
+  },
+  "family-devotions-pilgrims-journey": {
+    "title": "Okusinza kw’Amaka: Olugendo lw’Omutambuze",
+    "description": "Okusinza kw’amaka okw’eddakiika ttaano eri abaana n’abakulu abasoma nabo, okumala ebiro nga wiiki ssatu n’ekitundu. Musome mu ddoboozi essuula emu entono: okusooka omutambuze wa Bunyan ku luguudo olugenda mu Kibuga eky’Eggulu (“Olugendo lw’Omutambuze (Eri Abaana)”), oluvannyuma ebifaananyi bya Spurgeon okuva mu nnimiro (“Ebigambo eri Omulimi (Eri Abaana)”). Buli ssuula ekomekkerezebwa n’okusaba n’ebibuuzo bisatu eby’okwogerako wamu.",
+    "note": [
+      "AI-drafted (2026-11-28). pilgrims-progress-children.lg (job #8444) completes the plan's two lg source books (talks-to-the-farmer-children.lg ships), so seed_plans creates the lg row and this prose ships in the same PR.",
+      "Series name «Okusinza kw’Amaka» as in the lg heroes plan; titles quoted verbatim from the two lg editions; «Ekibuga eky’Eggulu» as in pilgrims-progress.lg; Bunyan / Spurgeon as in the lg corpus."
+    ]
+  },
+  "family-devotions-talking-with-god": {
+    "title": "Okusinza kw’Amaka: Okwogera ne Katonda Olunaku Lwonna",
+    "description": "Ebiro kkumi na bibiri eby’okusinza kw’amaka okw’eddakiika ttaano ne Brother Lawrence, omuyambi ow’omu ffumbiro ow’ekiriiriri eyayiga okwogera ne Katonda wakati mu nsaka n’entamu. Musome mu ddoboozi essuula emu entono buli kiro okuva mu “Okwemanyiiza Okubeerawo kwa Katonda (Eri Abaana)”: engeri omuti omwereere mu biseera by’obutiti gye gwamukyusa okudda eri Katonda, engeri gye yakolanga buli mulimu olw’okwagala Katonda, n’ekyo kye yakolanga bwe yasobyanga. Buli ssuula ekomekkerezebwa n’okusaba n’ebibuuzo bisatu eby’okwogerako wamu.",
+    "note": ["Single-book family-devotions plan backed by the lg edition of the-practice-of-the-presence-of-god-children (PQ batch 2026-12-06). AI-drafted."]
+  },
+  "family-devotions-heroes-who-trusted-god": {
+    "title": "Okusinza kw’Amaka: Abazira Abeesiga Katonda",
+    "description": "Wiiki ttaano ez’okusinza kw’amaka okw’eddakiika ttaano: emboozi ez’amazima ez’abantu basatu abeesiga Katonda mu buli kintu, nga musoma mu ddoboozi essuula emu entono buli kiro — George Müller n’abaana be bamulekwa (“Obulamu obw’Okwesiga (Eri Abaana)”), Hudson Taylor ku lugendo lwe okugenda e China (“Okutunula Emabega (Eri Abaana)”), ne Amanda Smith, eyazaalibwa mu buddu, eyasaba Katonda engatto (“Emboozi ya Amanda Smith (Eri Abaana)”). Buli ssuula ekomekkerezebwa n’okusaba n’ebibuuzo bisatu eby’okwogerako wamu.",
+    "note": [
+      "AI-drafted. Ships with a-retrospect-children.lg (job #8434) and the-life-of-trust-children.lg (job #8438); their titles are quoted verbatim. amanda-smith-autobiography-children has no lg edition yet (job #8441 queued), so seed_plans will not create the lg row until it ships; that job should check this prose against its title.",
+      "Names as in the lg editions (George Müller, Hudson Taylor, China); «Mwogere wamu» is the editions' own study-question opener.",
+      "2026-11-28: amanda-smith-autobiography-children.lg (job #8441) ships, completing the set; its title is now quoted like the other two."
+    ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "Ennaku Kkumi n’Ebbiri eza Ssekukkulu",
+    "description": "Ennaku kkumi n’ebbiri, okuva ku lunaku lwa Ssekukkulu okutuuka ku lunaku olusooka Epifania, wamu ne Atanasiyo, ng’osoma ekitabo kyonna Ku Kufuuka Omuntu, ebitundu bitono buli lunaku: lwaki Kigambo yatonda ensi, engeri gye twagwa mu kufa, lwaki Katonda yennyini yalina okujja, omusaalaba n’entaana enkalu, bannabbi bye baalagula, n’okuddamu abo abasekerera. Tandika nga 25 Desemba. Eddakiika nga kkumi buli lunaku."
+  },
+  "week-of-prayer-for-unity": {
+    "title": "Wiiki ey’Okusaba olw’Obumu bw’Abakristaayo",
+    "description": "Ennaku munaana ez’okusaba wamu ne Andrew Murray, olwa wiiki okuva nga 18 okutuuka nga 25 Janwali Abakristaayo wonna mwe basabira obumu Kristo bwe yasaba, okuva mu Wamu ne Kristo mu Ssomero ly’Okusaba: essaala gye yatuyigiriza okusaba awamu, okusaba n’okwagala, amaanyi g’okusaba awamu, okusabira abakozi, Omwoyo asaba mu ffe, Kristo omuwolereza waffe era kabona asinga obukulu, n’obuweereza bw’okwegayirira. Eddakiika nga kkumi buli lunaku."
   }
 }

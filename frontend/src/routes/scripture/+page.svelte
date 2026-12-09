@@ -33,7 +33,8 @@
 	// The sticky section bar, when there are sections to jump between.
 	const showSubnav = $derived(sections.length >= 2);
 	const books = $derived(sections.flatMap((s) => s.books));
-	const verseCount = $derived(pages.filter((p) => p.verse !== null).length);
+	// Every verse page, not only the few per book the hub's list carries.
+	const verseCount = $derived(data.verseCount);
 
 	// Every chapter chip is shaded by how many passages cite it, cut by rank
 	// (see heatScale) so the scale holds as the library grows. The count used
@@ -119,7 +120,7 @@
 	});
 	const openBooks = new SvelteSet<string>();
 	const toggleBook = (slug: string) => (openBooks.has(slug) ? openBooks.delete(slug) : openBooks.add(slug));
-	const chapterCount = (n: number) => `${n} ${i18n.tn(n, 'book.chapterOne', 'book.chaptersMany')}`;
+	const chapterCount = (n: number) => i18n.count(n, 'book.chapterOne', 'book.chaptersMany');
 
 	// Keep the open books across Back from a chapter page, so the scroll position
 	// SvelteKit restores still matches the layout it was saved against.
@@ -143,7 +144,8 @@
 	const path = '/scripture/';
 	const canonical = `${SITE_URL}${path}`;
 	const hreflang = hreflangFor(path, ['en']);
-	const title = 'Scripture in the Christian classics — Ochorus';
+	// Named for the query ("bible commentary"), not the section's own label.
+	const title = 'Bible Commentary from the Christian Classics — Ochorus';
 	const description = $derived(
 		`Browse ${pages.length - verseCount} chapters of the Bible and see which passages ` +
 			'in the classics treat them — every citation quoted and linked to its source.'

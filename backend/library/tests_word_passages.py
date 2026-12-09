@@ -97,7 +97,7 @@ class WordPassagesApiTests(TestCase):
 
     def test_no_match_is_an_empty_list(self):
         self.assertEqual(
-            self.get("peradventure").data, {"word": "peradventure", "passages": [], "bible": []}
+            self.get("zorbled").data, {"word": "zorbled", "passages": [], "bible": []}
         )
 
     def test_not_a_word(self):
@@ -124,7 +124,23 @@ class BibleVersesTests(TestCase):
             # No Bible book printed in this test DB: no chapter to link.
             self.assertEqual(v["href"], "")
 
-    def test_an_archaic_word_has_none_in_a_modern_translation(self):
+    def test_owb_verses_say_so(self):
         from .word_passages import bible_verses_for
 
-        self.assertEqual(bible_verses_for("peradventure"), [])
+        self.assertEqual({v["bible"] for v in bible_verses_for("atonement")}, {"Open Word Bible"})
+
+    def test_an_archaic_word_falls_back_to_the_asv(self):
+        """OWB is modern, so "peradventure" is not in it: the ASV answers,
+        labelled as the ASV."""
+        from .word_passages import bible_verses_for
+
+        verses = bible_verses_for("peradventure")
+        self.assertTrue(verses)
+        for v in verses:
+            self.assertEqual(v["bible"], "American Standard Version")
+            self.assertEqual(v["match"].lower(), "peradventure")
+
+    def test_a_word_in_neither_bible_is_empty(self):
+        from .word_passages import bible_verses_for
+
+        self.assertEqual(bible_verses_for("zorbled"), [])

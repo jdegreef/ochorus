@@ -876,7 +876,7 @@ class ReimportCreateOnlyTests(TestCase):
         # Simulate what prod does after the first import: a copyright pull and a
         # review/sort decision the seed/import must not overwrite.
         book.is_published = False
-        book.source_type = Book.SourceType.AI_REVIEWED
+        book.source_type = Book.SourceType.AI_TRANSLATION
         book.sort_order = 99
         book.save(update_fields=["is_published", "source_type", "sort_order"])
 
@@ -886,7 +886,7 @@ class ReimportCreateOnlyTests(TestCase):
         self.assertFalse(created)
         self.assertEqual(again.pk, book.pk)
         self.assertFalse(again.is_published)  # not republished
-        self.assertEqual(again.source_type, Book.SourceType.AI_REVIEWED)  # not re-typed
+        self.assertEqual(again.source_type, Book.SourceType.AI_TRANSLATION)  # not re-typed
         self.assertEqual(again.sort_order, 99)  # not reshuffled
         self.assertEqual(again.title, "Humility (revised)")  # content DID refresh
         self.assertEqual(again.chapters.count(), 1)

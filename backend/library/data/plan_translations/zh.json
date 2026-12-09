@@ -1,0 +1,231 @@
+{
+  "john-in-21-days": {
+    "title": "21天读约翰福音",
+    "description": "用三个星期读第四卷福音书，采用 Open Word Bible，每天一章：成了肉身的道，七个神迹，“我是”的话，楼上漫长的告别，作为荣耀时刻的十字架，以及湖边的早餐。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Gospels and Acts 2026-11-30). AI-drafted."
+    ]
+  },
+  "holy-week-day-by-day": {
+    "title": "圣周，一天一天地读",
+    "description": "从棕枝主日到圣周六的七天，每天读一章福音书，采用 Open Word Bible，每一章都在它所记之事发生的那一天读：君王骑驴进耶路撒冷，圣殿被洁净、无花果树枯干，圣殿院子里的问答，伯大尼的膏抹和出卖的价钱，为门徒洗脚，十字架，以及在坟墓里漫长的安息日。从棕枝主日开始。每天大约五分钟。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Gospels and Acts 2026-11-30). AI-drafted."
+    ]
+  },
+  "the-pilgrims-way": {
+    "title": "天路之旅",
+    "description": "三部经典，一条回家的路。查尔斯·司布真在窄门旁迎接寻求的人，约翰·班扬不朽的寓言陪伴天路客一路走到天城，班扬自己的见证则显明那向罪魁格外丰盛的恩典。",
+    "note": [
+      "Ships with grace-abounding.zh (《丰盛的恩典》, Chinese Level 1), which completes the plan's sources. Describes the books rather than quoting titles, like the English. AI-drafted."
+    ]
+  },
+  "first-steps-for-teens": {
+    "title": "起步：给青少年的信仰",
+    "description": "给青少年读者的，与耶稣同行的第一步。查尔斯·司布真在《在窄门前》中于门口迎接你，把最浅白的帮助带给每一个正在寻找基督之路的人；接着，《献上一切的男男女女》用那些把一切献给祂的人的真实故事，让你看见这样的生命会变成什么样。两本短书，约三个星期读完。",
+    "note": [
+      "Ships with men-and-women-who-gave-everything-2.zh (《献上一切的男男女女》, Chinese Level 1); around-the-wicket-gate.zh (《在窄门前》) already ships, so this completes the plan. Both titles quoted as shipped. AI-drafted."
+    ]
+  },
+  "easter-the-risen-lord": {
+    "title": "复活节：复活的主",
+    "description": "从复活节主日到下一个主日的八天，采用 Open Word Bible，每天读一章关于复活的经文：空坟墓和园中的马利亚，以马忤斯的路上，大使命，坟墓旁的少年人，湖边的早餐，保罗论死人中初熟的果子，受洗进入新生命，以及灯台中间那位永活的。每天大约四分钟。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, New Testament 2026-11-30). AI-drafted."
+    ]
+  },
+  "new-to-the-faith": {
+    "title": "初信之路",
+    "description": "给刚开始跟随基督的人，五个半星期的旅程。查尔斯·司布真在《在窄门前》中于门口迎接你，给出信靠耶稣最浅白的帮助；接着，为初信者写作的R·A·托雷在《如何在基督徒生活中得胜》中教你怎样起步：得救的确据、圣灵、教会、圣经、祷告和见证。沿途的短文回答每个新基督徒都会问的问题：福音是什么，耶稣为何受死，洗礼和主的晚餐有什么意义，以及怎样不断成长。",
+    "note": [
+      "Ships with the zh Level 1 articles (this PR and the next carry the plan's 15 articles); both books already ship in zh. Book titles quoted as shipped. AI-drafted."
+    ]
+  },
+  "new-testament-in-90-days": {
+    "title": "90天读完新约",
+    "description": "采用 Open Word Bible，从马太福音到启示录按次序读完整本新约：全部260章，分90天读完。大多数日子读两到四章，大约十分钟，分配得使每天的长度大致相同，并且不跨越两卷书；最短的书信各自占一天。走过四福音书，使徒行传中教会最初的日子，保罗和其他使徒的书信，一直到新天新地。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, New Testament 2026-11-30). AI-drafted."
+    ]
+  },
+  "praying-men": {
+    "title": "祷告的人——与E·M·邦兹同上祷告学校",
+    "description": "与伟大的祷告使徒一同在代求的炉火中度过七个星期。E·M·邦兹先从传道人自己需要能力讲起，接着展开那使祷告得胜的目的，以及那使祷告成为基督徒一生全部事业的必要。",
+    "note": [
+      "Ships with necessity-of-prayer.zh (《祷告的必要》, Chinese Level 1), which completes the plan's three zh sources. Follows the English book by book (power, purpose, necessity). AI-drafted."
+    ]
+  },
+  "new-testament-gospels-woven": {
+    "title": "一年读完新约：四福音穿插其间",
+    "description": "采用 Open Word Bible，每天一章、每周五天读完整本新约：260章正好读满一年，周末留作补读。每卷福音书开启一年中的一段，书信紧随其后，耶稣的生平永远不会离你超过几个月。每天大约四分钟。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh): book names as the owb-zh editions name them. AI-drafted."
+    ]
+  },
+  "psalms-in-150-days": {
+    "title": "150天读完诗篇",
+    "description": "五个月里每天读一篇诗篇，采用 Open Word Bible，逐行排印：这是圣经自己的祷告书，有赞美也有哀歌，有信靠也有感谢，从“何等有福啊”一直到“愿每一个有呼吸的生物都赞美上主！”",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old Testament 2026-11-30): the quotes of Psalm 1:1, Psalm 150:6 and Proverbs 1:7 are owb-zh's words. AI-drafted."
+    ]
+  },
+  "the-puritan-heart": {
+    "title": "清教徒之心",
+    "description": "与三位内在生命的大师同行八个星期。理查德·西布斯包扎压伤的芦苇，约翰·欧文向仍住在里面的罪开战，托马斯·华森则把整场争战安放在“万事都互相效力，叫爱神的人得益处”这一应许上。",
+    "note": [
+      "Completes once both the-bruised-reed.zh (this PR) and mortification-of-sin.zh (sibling PR) are on main; all-things-for-good.zh already ships. Shipped here so whichever merges second leaves main green. AI-drafted."
+    ]
+  },
+  "proverbs-in-a-month": {
+    "title": "一个月读完箴言",
+    "description": "一个月里每天读一章箴言，采用 Open Word Bible：三十一章给日常生活的智慧，从“知识从敬畏上主开始”一直到那位贤能的妻子。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old Testament 2026-11-30): the quotes of Psalm 1:1, Psalm 150:6 and Proverbs 1:7 are owb-zh's words. AI-drafted."
+    ]
+  },
+  "family-devotions-heroes-who-trusted-god": {
+    "title": "家庭灵修：信靠神的英雄",
+    "description": "五个星期、每晚五分钟的家庭灵修：三个凡事信靠神的人的真实故事，每晚大声读一小章——乔治·慕勒和他的孤儿们，戴德生前往中国的旅程，还有生来为奴、曾为一双鞋子祷告的阿曼达·史密斯。每章都以一段祷告和三个可以一起谈的问题结束。",
+    "note": [
+      "Completes once amanda-smith-autobiography-children.zh (this PR) and the-life-of-trust-children.zh + a-retrospect-children.zh (sibling PR) are on main. Shipped here so whichever merges second leaves main green. AI-drafted."
+    ]
+  },
+  "advent-in-scripture": {
+    "title": "圣经中的将临期",
+    "description": "从12月1日到圣诞节的二十五天，每天读一章 Open Word Bible。先是应许：蛇被踩碎，赐给亚伯拉罕的福，从雅各而出的星，大卫永远的王位，以赛亚书中的婴孩、仆人和光，还有耶利米书中的苗裔、弥迦书中的伯利恒和玛拉基书中的使者。然后是道成了肉身，加百列和马利亚，约瑟的梦，平安夜的降生，以及圣诞节那天来朝拜的博士。每天大约三分钟。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old and New Testaments 2026-11-30). AI-drafted."
+    ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "圣诞十二日",
+    "description": "从圣诞节到主显节前夕的十二天，与亚他那修一同每天读几段，读完整本《论道成肉身》：道为何创造世界，我们怎样落入死亡，神自己为何必须亲自来，十字架与空坟墓，先知们预言了什么，以及对讥诮者的回答。从12月25日开始，每天约十分钟。",
+    "note": [
+      "Ships with on-the-incarnation.zh (《论道成肉身》, Chinese Level 1), the plan's only source. AI-drafted."
+    ]
+  },
+  "brave-for-god-24-true-stories": {
+    "title": "为神勇敢：24个真实的故事",
+    "description": "给小读者的三个半星期真实故事，每天一个：《为神勇敢》全部四册，二十四个来自世界各地的普通人，他们信靠神，就被神变得勇敢。",
+    "note": [
+      "Ships with brave-for-god-2/3/4.zh (Chinese Level 1), which complete the plan's sources. Opens with the shipped zh series title 为神勇敢. AI-drafted."
+    ]
+  },
+  "lent-the-road-to-the-cross": {
+    "title": "大斋期：走向十字架的路",
+    "description": "为大斋期的四十天预备的四十段读经，采用 Open Word Bible。从圣灰星期三开始，星期一到星期六每天读一段，主日休息；受难日和圣星期六各有自己的一章。从呼召人一心归回开始，经过羔羊、逾越节和受苦的仆人，到耶稣定意面向耶路撒冷；然后是马太福音、马可福音和路加福音中的受难记；希伯来书、罗马书、腓立比书和彼得书信所说的十字架成就了什么；最后是约翰福音中一天一天的圣周。每天大约五分钟。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old and New Testaments 2026-11-30). AI-drafted."
+    ]
+  },
+  "the-story-of-the-bible": {
+    "title": "圣经的故事",
+    "description": "用两个月读完整本圣经所讲的那一个故事，每天读一章 Open Word Bible：创造和堕落，给亚伯拉罕的应许，逾越节和过红海，律法和应许之地，大卫和对一位君王的应许，众先知，被掳和归回；然后是耶稣的降生、教导、钉十字架和复活，圣灵浇灌在教会身上，以及神与他的子民同住的新创造。六十个关键章节，每章大约四分钟。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old and New Testaments 2026-11-30). AI-drafted."
+    ]
+  },
+  "bible-in-a-year": {
+    "title": "一年读完圣经",
+    "description": "用 Open Word Bible 读完整本圣经，从创世记到启示录依次读：365天读完全部1,189章。大多数日子读两到四章，大约十分钟，每天长度相近，并且不跨卷；诗篇一次读几篇，最短的书信各占一天。走过律法和历史，诗歌和先知，福音书、书信和新的创造。",
+    "note": [
+      "Chinese Bible reading plans (Open Word Bible, build_owb_book --language zh, Old and New Testaments 2026-11-30). AI-drafted."
+    ]
+  },
+  "grace-for-every-sinner": {
+    "title": "通往神的路：给每一个罪人的恩典",
+    "description": "用一个月的时间，读那最古老的好消息：巴克斯特向未归正的人发出的温柔呼召，慕迪讲通往神的路，还有司布真的《全是恩典》。这是关于罪人怎样得救、又怎样确知自己得救的最朴实的指南。",
+    "note": [
+      "Shipping with the-way-to-god.zh, a-call-to-the-unconverted.zh and all-of-grace.zh (step 4 of the zh launch). The title opens with the zh edition's own title (通往神的路); 《全是恩典》 is the shipped zh title of all-of-grace. AI-written."
+    ]
+  },
+  "family-devotions-pilgrims-journey": {
+    "title": "家庭灵修：天路客的旅程",
+    "description": "给孩子们和陪他们一起读的大人预备的五分钟家庭灵修，大约三个半星期，每晚一章。每晚大声读一个短短的章节：先是班扬笔下的天路客走向天城的路，然后是司布真《给农夫的话（儿童版）》里农场的图画。每一章都以一段祷告和三个可以一起讨论的问题结束。",
+    "note": [
+      "Ships with pilgrims-progress-children.zh (《天路历程（儿童版）》) and talks-to-the-farmer-children.zh (《给农夫的话（儿童版）》), jobs #10447 and #10422, which complete this plan's sources in zh; without this prose seed_plans would publish an English-titled card in Chinese. The description quotes the shipped farm title exactly; 天路客 and 天城 are the words both Pilgrim's Progress zh editions use. Family devotions = 家庭灵修 (the zh UI's 灵修). AI-drafted."
+    ]
+  },
+  "family-devotions-talking-with-god": {
+    "title": "家庭灵修：整天与神说话",
+    "description": "十二个晚上、每次五分钟的家庭灵修，与劳伦斯弟兄同读。他是厨房里笨手笨脚的帮工，却在锅碗瓢盆之间学会了与神说话。每晚大声读一小章：冬天光秃秃的树怎样使他转向神，他怎样为爱神的缘故做每一件工作，以及他做错事时怎么办。每章都以一段祷告和三个可以一起谈的问题结束。",
+    "note": [
+      "Ships with the-practice-of-the-presence-of-god-children.zh (Chinese Level 1), the plan's only source. Simple wording for families. AI-drafted."
+    ]
+  },
+  "growing-in-wisdom-18-days": {
+    "title": "18天读《在智慧中成长》",
+    "description": "James DeGreef写给学生的指南，每天读一个短短的章节，共十八天。从发现你的人生目的，一直到建立对将来的异象，每一天都把实际的劝勉与一段经文、一段反思和一篇祷告结合在一起。",
+    "note": [
+      "Single-book plan backed by growing-in-wisdom.zh (《在智慧中成长》, job #10388), which ships with it; without this prose seed_plans would publish an English-titled card in Chinese and PlanTranslationCoverageTests would fail. The title follows 21天读约翰福音; James DeGreef is kept in Latin letters as in the edition's about_html; 反思 is the edition's word for each chapter's Reflection. AI-drafted."
+    ]
+  },
+  "humility-12-days": {
+    "title": "12天读《谦卑》",
+    "description": "慕安德烈论一切美德之根的经典之作——十二天里每天读一个短章。",
+    "note": [
+      "Single-book plan backed by humility-2.zh (《谦卑》, job #10349), which ships with it in this PR (batch 2026-12-04). AI-drafted."
+    ]
+  },
+  "the-inner-chamber-month": {
+    "title": "在内室的一个月",
+    "description": "养成每天祷告和读经的习惯：与慕安德烈一同度过三十六个清晨，每天一章。",
+    "note": [
+      "《内室》 is the zh title of the book itself (the-inner-chamber.zh, job #10351), which ships with it in this PR. AI-drafted."
+    ]
+  },
+  "voices-of-the-early-church": {
+    "title": "早期教会的声音",
+    "description": "用他们自己的话认识基督教最初的几个世纪。罗马的革利免在使徒那一代人还在世时从罗马教会写信，安提阿的伊格那丢在走向殉道的路上寄出书信，亚历山大的亚他那修则在《论道成肉身》中阐明信仰的核心——神自己为何成为人。约四个月，每天简短的阅读。",
+    "note": [
+      "Ships with on-the-incarnation.zh (《论道成肉身》, Chinese Level 1), which completes the plan's three zh sources (革利免, 伊格那丢 already ship). AI-drafted."
+    ]
+  },
+  "school-of-prayer-31-days": {
+    "title": "祷告学校三十一天",
+    "description": "用一个月坐在唯一的老师脚前，与慕安德烈一同学习。每天打开耶稣亲口论祷告的一句话，从“主啊，请教我们怎样祷告”到最后一夜的应许，并以一段祷告结束。每天一课，约十分钟，一步步走向代求和祷告的生活。",
+    "note": [
+      "Job #10577, batch 2026-12-04. Backed by school-of-prayer.zh (《与基督同在祷告的学校》, job #10350) in this PR; quotes its OWB-zh Luke 11:1 wording “主啊，请教我们怎样祷告”. AI-drafted."
+    ]
+  },
+  "week-of-prayer-for-unity": {
+    "title": "基督徒合一祷告周",
+    "description": "与慕安德烈一同祷告八天，适用于每年1月18日至25日、世界各地基督徒为基督所求的合一而祷告的那一周，读《与基督同在祷告的学校》：他教导我们一同祷告的祷文、祷告与爱、同心祷告的能力、为工人祷告、在我们里面祷告的圣灵、基督我们的代求者和大祭司，以及代求的服事。每天约十分钟。",
+    "note": [
+      "Backed by school-of-prayer.zh (job #10350), which completes this plan's sources in zh in this PR (batch 2026-12-04). AI-drafted."
+    ]
+  },
+  "power-from-on-high": {
+    "title": "从上头来的能力：圣灵",
+    "description": "与托雷一同用四个星期认识被圣灵充满的生活：先读圣灵的洗和它为服事带来的能力，再更全面地研读住在每个信徒里面的圣灵的位格与工作。",
+    "note": [
+      "Batch 2026-12-04. Completes its zh sources with the-person-and-work-of-the-holy-spirit.zh (《圣灵的位格与工作》, job #10455, this PR); baptism-with-the-holy-spirit.zh (《圣灵的洗》) already ships. AI-drafted."
+    ]
+  },
+  "deeper-life-in-christ": {
+    "title": "更深的生命——基督在你们里面",
+    "description": "不是更多的努力，而是一位活的主：更深生命的秘诀，就是基督自己住在里面。慕安德烈先从《耶稣自己》的奇妙讲起，接着在《主的内住》中展开内住的生命，最后戴德生在《联合与相交》里，以与良人联合相交的安息作结。",
+    "note": ["Three-book plan backed by the zh editions of jesus-himself-2, the-masters-indwelling and union-and-communion (PQ batch 2026-12-06, job #10896). AI-drafted."]
+  },
+  "school-of-prayer": {
+    "title": "祷告的根基",
+    "description": "用四个星期，跟随三位向导打下祷告的根基：慕安德烈讲主自己如何教我们祷告，慕迪讲得胜的祷告，汉娜·布因扎讲祷告是基督徒生活每天的脉搏。",
+    "note": [
+      "Batch 2026-12-04. Sources in zh: school-of-prayer.zh (《与基督同在祷告的学校》, PR for job #10350), prevailing-prayer.zh (《得胜的祷告》, job #10418, this PR) and prayer-the-pulse-of-life.zh (《祷告——生命的脉搏》, PR #10682). Shipped ahead so the plan has prose whichever of those merges last. AI-drafted."
+    ]
+  },
+  "faith-in-the-fire": {
+    "title": "赐一切安慰的神：烈火中的信心",
+    "description": "写给那些难以祷告的日子。汉娜·怀特尔·史密斯讲赐一切安慰的神，加雷斯·埃文斯讲信靠那掌管我们明天的主——用五个星期，在生活不确定时走进安稳的平安。",
+    "note": [
+      "Job #10654, batch 2026-12-04. Backed by the-god-of-all-comfort.zh (《赐一切安慰的神》, job #10445) and he-holds-my-tomorrows.zh (《他掌管我的明天》, job #10362), both in this PR. AI-drafted."
+    ]
+  },
+  "cheque-book-year": {
+    "title": "与《信心银行的支票簿》同行一年",
+    "description": "司布真每日的应许：一年中每一天一个神的应许，并附一段短短的话，讲如何凭信心领受它。任何一天都可以开始：第一天读1月1日的内容，之后每天读下一篇。每天一两分钟。",
+    "note": [
+      "Batch 2026-12-05b. Backed by cheque-book.zh (《信心银行的支票簿》, job #10411, this PR). AI-drafted."
+    ]
+  }
+}

@@ -1,11 +1,12 @@
 <script lang="ts">
+	import QuillLoader from '$lib/components/QuillLoader.svelte';
 	import { assetSrcset, assetUrl } from '$lib/assetUrl';
 	import ForPromo from '$lib/components/ForPromo.svelte';
 	import { searchFor } from '$lib/forPromos';
 	import Arrow from '$lib/components/Arrow.svelte';
 	import { hydrateSrc } from '$lib/hydrateSrc';
 	import Icon from '$lib/components/Icon.svelte';
-	import { coverSrcset } from '$lib/coverArt';
+	import { coverThumbSrcset } from '$lib/coverArt';
 	import BookCover from '$lib/components/BookCover.svelte';
 	import SermonMonogram from '$lib/components/SermonMonogram.svelte';
 	import { onMount } from 'svelte';
@@ -54,6 +55,8 @@
 	import { page } from '$app/stores';
 	import PageHeader from '$lib/components/PageHeader.svelte';
 	import GroupHeading from '$lib/components/GroupHeading.svelte';
+	import { churchCalendar } from '$lib/churchCalendar.svelte';
+	import { seasonSearchKey, seasonTerms } from '$lib/seasonSearch';
 
 	const t = i18n.t;
 
@@ -625,6 +628,9 @@
 	// What other readers search most (aggregate, server-side). Empty when the
 	// log is too sparse — the section simply doesn't render.
 	let popular = $state<string[]>([]);
+	// What the church year puts first ($lib/seasonSearch): read on mount, as
+	// the page is prerendered on the build's own day.
+	let season = $state<string[]>([]);
 
 	/** The search box, so arriving on this page can put the caret in it. */
 	let input = $state<HTMLInputElement | null>(null);
@@ -654,6 +660,8 @@
 		}
 
 		recent = readJSON<string[]>(RECENT_KEY, []).filter((s) => typeof s === 'string');
+		const seasonKey = seasonSearchKey(new Date(), churchCalendar.tradition);
+		season = seasonKey ? seasonTerms(t(seasonKey)) : [];
 		listTopics(getLang())
 			.then((all) => (topics = all.slice(0, 10)))
 			.catch(() => (topics = []));
@@ -750,10 +758,10 @@
 		     cover's "Cover of …" label would read it twice (the old thumb was
 		     alt=""). -->
 		<div class="flex-none {large ? 'w-16' : 'w-9'}" aria-hidden="true">
-			<BookCover book={row.face} rounded="rounded-sm" />
+			<BookCover book={row.face} rounded="rounded-sm" thumb />
 		</div>
 	{:else if row.image}
-		{@const source = { src: assetUrl(row.image), srcset: assetSrcset(coverSrcset(row.image)) || undefined }}
+		{@const source = { src: assetUrl(row.image), srcset: assetSrcset(coverThumbSrcset(row.image)) || undefined }}
 		{@const boxStyle = [
 			row.color ? `background-color:${row.color}` : '',
 			row.focus ? `object-position:${row.focus}` : ''
@@ -807,6 +815,16 @@
 			</div>
 		</section>
 	{/if}
+	{#if season.length}
+		<section class="mb-8">
+			<h2 class="section-label">
+				{t('search.season')}
+			</h2>
+			<div class="flex flex-wrap gap-2">
+				{#each season as term (term)}{@render queryChip(term)}{/each}
+			</div>
+		</section>
+	{/if}
 	{#if popular.length}
 		<section class="mb-8">
 			<h2 class="section-label">
@@ -834,7 +852,7 @@
 			</div>
 		</section>
 	{/if}
-	{#if showRecent && !recent.length && !topics.length && !popular.length}
+	{#if showRecent && !recent.length && !topics.length && !popular.length && !season.length}
 		<p class="text-small text-muted">{t('search.prompt')}</p>
 	{/if}
 {/snippet}
@@ -950,7 +968,7 @@
 	     count; the second is what ↑/↓ landed on. Merged into one, each arrow key
 	     would re-announce the count as well. -->
 	<p id="search-help" class="sr-only" aria-live="polite">
-		{ran ? `${shownCount} ${t('search.resultsMany')}` : ''}
+		{ran ? i18n.count(shownCount, 'search.resultsOne', 'search.resultsMany') : ''}
 	</p>
 	<p class="sr-only" aria-live="polite">{activeAnnouncement}</p>
 
@@ -976,7 +994,9 @@
 			     is the whole point of the card; a whole chapter printed in full pushed
 			     every search result below the fold — the reader asked a question and
 			     got a wall instead of an answer plus their results. -->
-			<p class="scripture-answer-body mt-2">
+			<!-- A verse or two in italics, as a quotation; a longer passage in roman
+			     type, as the Bible reader sets it — italic tires the eye over thirteen. -->
+			<p class="scripture-answer-body mt-2" class:passage={verses.length > 2}>
 				{#each clamped ? verses.slice(0, SCRIPTURE_PREVIEW) : verses as v (v.number)}<sup
 						class="scripture-answer-num">{v.number}</sup
 					>{v.text}{' '}{/each}{#if clamped}<span class="text-muted">…</span>{/if}
@@ -1054,7 +1074,7 @@
 			     matcher had something, a "did you mean" — a dead end for every other
 			     query. The same routes out the blank page offers work here, and this
 			     is where a reader actually needs them. -->
-			<p class="text-body text-text">{t('search.noResults')} “{ran}”.</p>
+			<p class="text-body text-text">{t('search.noResults')} <q>{ran}</q>.</p>
 			{#if suggestion}
 				<p class="mt-2 text-small text-muted">
 					{t('search.didYouMean')}
@@ -1091,22 +1111,17 @@
 					{#if hasFacets}
 						<p class="text-small text-muted">
 							{#if typeFilter !== 'all' && remaining > 0}
-								{shownCount}
-								{t('search.of')}
-								{totalFor(typeFilter as SearchType, shownCount)}{isCapped(
-									typeFilter as SearchType
-								)
-									? '+'
-									: ''}
-								{t('search.resultsMany')}
+								{i18n.unit(
+									'search.resultsMany',
+									`${shownCount} ${t('search.of')} ${totalFor(typeFilter as SearchType, shownCount)}${isCapped(typeFilter as SearchType) ? '+' : ''}`
+								)}
 							{:else if typeFilter === 'all' && grandTotal > shownCount}
-								{shownCount}
-								{t('search.of')}
-								{grandTotal}{anyCapped ? '+' : ''}
-								{t('search.resultsMany')}
+								{i18n.unit(
+									'search.resultsMany',
+									`${shownCount} ${t('search.of')} ${grandTotal}${anyCapped ? '+' : ''}`
+								)}
 							{:else}
-								{shownCount}
-								{i18n.tn(shownCount, 'search.resultsOne', 'search.resultsMany')}
+								{i18n.count(shownCount, 'search.resultsOne', 'search.resultsMany')}
 							{/if}
 						</p>
 					{/if}
@@ -1272,7 +1287,7 @@
 										<!-- Keep the label; never swap it for "…", which leaves the
 										     button announcing as "…, dimmed, button" (STYLE_GUIDE §6).
 										     Spinner + aria-busy, the login/reset pattern. -->
-										{#if typeLoading}<span class="btn-spinner" aria-hidden="true"></span>{/if}
+										{#if typeLoading}<QuillLoader />{/if}
 										{t('search.showMore')}
 									</button>
 								{/if}
@@ -1303,6 +1318,9 @@
 		font-style: italic;
 		line-height: 1.6;
 		color: var(--text);
+	}
+	.scripture-answer-body.passage {
+		font-style: normal;
 	}
 	/* One measure per context, following the reader's Width control the way the
 	   page shells do — a hardcoded ch cap would have been the one thing on the

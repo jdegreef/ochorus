@@ -5,6 +5,7 @@
  "job_issue": 4074,
  "pull_request": null,
  "note": [
+  "Re-quoted 2026-12-01 to the Open Word Bible (OWB), Amharic, Balanced edition (CC0; library/data/bible/owb-am-b.json.gz, read offline as owb-am), per the founder decision of 2026-11-18 (Amharic quotes OWB everywhere). This supersedes what the notes below say about the 1962 UBS Bible and about wording borrowed from other Amharic works: every `mined` row is now a verbatim OWB span in its block (exact OWB pieces may be joined with '…'); `self_rendered` rows are allusions and paraphrases left as the translator's prose.",
   "Scripture authority is the 1962 Amharic Bible (UBS; NT revised 2003). Its New Testament is on disk whole (ebible mirror gracious-tech/fetch_collection, bibles/amh_amh); the mirror has no Old Testament, so OT quotations reuse a shipped Amharic work's wording where one quotes the same verse (source_file names it) and are otherwise self_rendered in the 1962 register.",
   "A `mined` row was re-measured against the finished text: an exact byte substring of at least 20 characters of the 1962 NT verse (or 25 of the cited shipped work) inside that block. Shorter, re-personed, or bridged-range verses (the mirror merges some verse ranges into one entry holding only part of the text) are self_rendered."
  ],
@@ -13,7 +14,7 @@
    "reference": "Revelation 2:12",
    "status": "mined",
    "block_index": 4,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Samuel 1:21",
@@ -22,19 +23,28 @@
   },
   {
    "reference": "1 John 5:20",
-   "status": "mined",
-   "block_index": 12,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Evans's own covenant prayer addresses Jesus with the verse's titles (re-personed); not a quotation"
   },
   {
    "reference": "Acts 3:19",
    "status": "self_rendered",
-   "block_index": 14
+   "block_index": 12,
+   "why": "Evans's own phrase 'a remarkable refreshing from the presence of the Lord', an echo of the verse (OWB Acts 3:20), not a quotation"
   },
   {
    "reference": "1 Timothy 6:8",
-   "status": "self_rendered",
-   "block_index": 16
+   "status": "mined",
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 2:12",
+   "status": "mined",
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "why": "the Q&A answer repeats the phrase without marks"
   }
  ]
 }

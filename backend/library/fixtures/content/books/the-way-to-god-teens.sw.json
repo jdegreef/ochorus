@@ -1,0 +1,360 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "dwight-l-moody"
+  ],
+  "slug": "the-way-to-god-teens",
+  "language": "sw",
+  "title": "Njia ya Kumwendea Mungu (Kwa Vijana)",
+  "subtitle": "",
+  "cover_title": "",
+  "description": "D. L. Moody alisoma shule kwa miaka mitano hivi tu, naye alikuwa akiuza viatu huko Boston mwalimu wake wa shule ya Jumapili alipomweleza habari za upendo wa Kristo. Baadaye alihubiri kwa mamilioni ya watu katika mabara mawili. Njia ya Kumwendea Mungu ni maelezo yake rahisi, yaliyojaa hadithi, ya jinsi mtu anavyomjia Mungu. Toleo hili la vijana linayasimulia upya kwa maneno ya kila siku: kwamba Mungu anakupenda kweli, maana ya kuzaliwa mara ya pili, Yesu ni nani, toba ni nini hasa, jinsi ya kurekebisha mambo, jinsi unavyoweza kujua kwamba wewe ni wa Mungu, na jinsi ya kurudi kama umeteleza mbali. Sentensi za Moody mwenyewe zimebaki pale zinaposema jambo vizuri kuliko zote.",
+  "hook": "Muuza viatu aliyekuja kuwa mhubiri maarufu duniani anaeleza, kwa hadithi za kweli, jinsi mtu yeyote anavyoweza kuipata njia ya kumwendea Mungu.",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "D. L. Moody alikuwa nani?",
+    "answer": "Dwight Lyman Moody alikuwa mwinjilisti wa Marekani, aliyezaliwa mwaka 1837 katika shamba moja huko Northfield, Massachusetts. Baba yake alikufa alipokuwa na miaka minne, naye alisoma shule kwa miaka mitano hivi tu. Akawa Mkristo akiwa na miaka kumi na minane alipokuwa akifanya kazi katika duka la viatu la mjomba wake huko Boston. Alianzisha shule kubwa ya Jumapili huko Chicago, kisha akahubiri kwa mamilioni ya watu nchini Marekani na Uingereza. Alianzisha shule na Taasisi ya Biblia ya Moody (Moody Bible Institute), akafariki mwaka 1899."
+   },
+   {
+    "question": "“Kuzaliwa mara ya pili” maana yake ni nini?",
+    "answer": "Neno hili linatoka katika maneno ya Yesu kwa Nikodemo katika Yohana 3: “Mtu asipozaliwa kutoka juu, hawezi kuuona ufalme wa Mungu.” Moody anaeleza kwamba maana yake ni uzima mpya kutoka kwa Roho wa Mungu, si kwenda kanisani tu, wala kujitahidi zaidi, wala kuanza ukurasa mpya. Ni jambo ambalo Mungu hulifanya ndani yetu tunapomgeukia na kumwamini Yesu."
+   },
+   {
+    "question": "Je, ni lazima niwe na hadithi ya kuokoka yenye mambo makubwa ndipo niwe Mkristo wa kweli?",
+    "answer": "Hapana. Moody anasema ni hatari kusubiri uzoefu wa mtu mwingine. Watu wengine humjia Mungu ghafla, wengine polepole sana hata hawawezi kujua lilianza lini, kama mapambazuko. Jambo la maana si hadithi yenyewe, bali kama kweli wewe ni mali ya Kristo."
+   },
+   {
+    "question": "Toba ni nini?",
+    "answer": "Moody anaiita “geuka kabisa upande wa nyuma”: kugeuka kutoka kwenda njia yako mwenyewe na kuanza kwenda njia ya Mungu. Si kujisikia vibaya tu, wala kuogopa, wala kuacha dhambi moja tu. Ni badiliko la nia linalojionyesha katika badiliko la mwelekeo."
+   },
+   {
+    "question": "Je, kweli ninaweza kujua kwamba nitakwenda mbinguni?",
+    "answer": "Moody anasema ndiyo: Yohana aliandika barua yake ya kwanza ili waaminio “wajue” kwamba wana uzima wa milele. Uhakika huu haujengwi juu ya hisia zako, bali juu ya kile ambacho Yesu amefanya na kile ambacho Mungu ameahidi."
+   },
+   {
+    "question": "Itakuwaje kama najisikia kwamba hakuna mtu anayenipenda?",
+    "answer": "Sura ya kwanza ya Moody inahusu upendo wa Mungu, ambao haubadiliki tunapoanguka. Kama unajisikia kwamba hupendwi, au umevunjika moyo sana, au una mawazo ya kujiumiza au ya kutotaka kuishi, tafadhali mwambie mtu mzima unayemwamini mara moja, au wasiliana na huduma ya msaada wa dharura iliyo karibu nawe. Wewe ni wa thamani, na msaada upo."
+   },
+   {
+    "question": "Je, hiki ndicho kitabu kizima?",
+    "answer": "Hapana. Ni usimulizi mpya kwa ajili ya vijana kwa maneno rahisi ya leo, uliotolewa katika sura zote tisa za Moody, ukibakiza sentensi na hadithi zake mwenyewe pale zinaposema jambo vizuri kuliko zote. Kitabu kizima, Njia ya Kumwendea Mungu, kinapatikana pia."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Usimulizi mpya wa Ochorus, kwa ajili ya wasomaji vijana, wa kitabu cha D. L. Moody, Njia ya Kumwendea Mungu (1884), ambacho kiko katika uwanja wa umma. Usimulizi huu ni wetu, uko huru kusomwa na kushirikiwa. Nukuu za Maandiko zimetoka katika Biblia ya Open Word (OWB), toleo la uwiano, iliyowekwa katika uwanja wa umma (CC0).",
+  "cover_url": "/covers/art/the-way-to-god-teens.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "series": [
+   "straight-talk"
+  ],
+  "series_position": null,
+  "sort_order": 163,
+  "is_published": true,
+  "created_at": "2026-12-05T12:00:00Z",
+  "updated_at": "2026-12-05T12:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-way-to-god-teens",
+   "sw"
+  ],
+  "order": 1,
+  "title": "Kijana wa Dukani mwa Viatu",
+  "body_html": "<blockquote>“Wajumbe wa Baraza Kuu waliona jinsi Petro na Yohana walivyozungumza kwa ujasiri, wakatambua kwamba hawa walikuwa watu wasiosoma, watu wa kawaida tu. Jambo hilo liliwashangaza, nao wakatambua kwamba hao wawili walikuwa wameandamana na Yesu.” — Matendo 4:13</blockquote> <p>Dwight Lyman Moody alizaliwa mwaka 1837 katika shamba dogo huko Northfield, Massachusetts. Alikuwa mtoto wa sita kati ya watoto tisa. Alipokuwa na miaka minne, baba yake alikufa, na familia ikabaki katika umaskini mkubwa. Dwight alisoma shule kwa miaka mitano hivi tu.</p> <p>Akiwa na miaka kumi na saba alihamia Boston kufanya kazi katika duka la viatu la mjomba wake. Alikuwa mchangamfu, mwenye ndoto kubwa, na kwa kiasi fulani mkorofi.</p> <p>Mwalimu wake wa shule ya Jumapili, mtu aitwaye Edward Kimball, aliamua kwenda kumtembelea. Tarehe 21 Aprili 1855 alimkuta Dwight upande wa nyuma wa duka akifunga viatu, akamweleza habari za upendo wa Kristo. Papo hapo, katikati ya rafu zile, Moody alimpa Yesu moyo wake.</p> <p>Muda si mrefu Moody alihamia Chicago. Alianzisha shule ya Jumapili katika mojawapo ya sehemu korofi kabisa za mji huo, eneo ambalo watu walikuwa wakiliita “Kuzimu Ndogo”, nayo ikakua hadi watoto elfu moja na mia tano wakawa wanakuja. Hatimaye aliacha biashara iliyokuwa ikimwendea vizuri ili atumie muda wake wote kwa ajili ya Mungu.</p> <p>Mwaka 1873 alisafiri kwa meli kwenda Uingereza pamoja na mwimbaji aitwaye Ira Sankey. Walifanya mikutano iliyojaza kumbi kubwa sana, na Moody akarudi nyumbani akiwa mwinjilisti anayejulikana kuliko wote duniani. Hakuwahi kuwekwa wakfu kuwa mchungaji. Watu wanakadiria kwamba katika maisha yake alihubiri kwa watu wapatao milioni mia moja.</p> <p>Yule kijana aliyesoma shule kwa miaka mitano tu alianzisha pia shule za vijana, Taasisi ya Biblia ya Moody huko Chicago, na mradi wa kuchapisha vitabu vya Kikristo kwa bei nafuu kiasi kwamba mtu yeyote angeweza kuvinunua.</p> <p>Moody alizungumza kwa maneno rahisi na alipenda kusimulia hadithi za kweli. Njia ya Kumwendea Mungu ni maelezo yake kuhusu swali muhimu kuliko yote: mtu anawezaje kumjia Mungu? Kitabu hiki kimejaa hadithi za watu halisi aliokutana nao: mtu aliyepita karibu na kanisa usiku, mfanyabiashara aliyejiona mwenye haki, mtu aliyeteswa na kumbukumbu ya uhalifu aliokuwa ameufanya, na mfungwa aliyependa maua.</p> <p>Katika kitabu hiki utazisikia hadithi hizo, pamoja na majibu rahisi ya Moody. Kama wale wanafunzi wa kwanza, hakuwa msomi, lakini watu waliweza kutambua kwamba alikuwa ameandamana na Yesu.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> fikiria ni nani aliyekueleza habari za Yesu kwa mara ya kwanza: mzazi, mwalimu, rafiki, au kiongozi wa vijana. Wiki hii, mshukuru Mungu kwa ajili yake, na kama unaweza, mtumie ujumbe kumwambia asante.</p>",
+  "study_questions": [
+   {
+    "question": "Moody alikuwa wapi alipokuwa Mkristo?",
+    "answer": "Katika duka la viatu la mjomba wake huko Boston, ambako mwalimu wake wa shule ya Jumapili, Edward Kimball, alimkuta akifunga viatu."
+   },
+   {
+    "question": "Moody alianzisha nini huko Chicago?",
+    "answer": "Shule ya Jumapili katika mtaa wa mabanda uliojulikana kama “Kuzimu Ndogo”, iliyokua hadi kufikia watoto elfu moja na mia tano."
+   },
+   {
+    "question": "Kwa nini Matendo 4:13 ni mstari unaofaa maisha ya Moody?",
+    "answer": "Kwa sababu, kama Petro na Yohana, Moody hakuwa na elimu kubwa, lakini watu waliweza kuona kwamba alikuwa ameandamana na Yesu."
+   }
+  ],
+  "word_count": 407
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-way-to-god-teens",
+   "sw"
+  ],
+  "order": 2,
+  "title": "Mungu Ni Upendo",
+  "body_html": "<blockquote>“Upendo unaonekana hapa: si katika sisi kumpenda Mungu, bali katika Yeye kutupenda na kumtuma Mwana Wake kuwa dhabihu inayofanya upatanisho kwa ajili ya dhambi zetu.” — 1 Yohana 4:10</blockquote> <p>Moody anaanza kitabu chake kwa ukweli muhimu kuliko yote:</p> <blockquote>“Laiti ningeweza kuwafanya watu waelewe maana halisi ya maneno ya mtume Yohana, ‘Mungu ni upendo,’ ningechukua andiko hilo moja tu, nikaenda huku na huko ulimwenguni kote nikiutangaza ukweli huu mtukufu.”</blockquote> <p>Moody anasema shida ni kwamba watu wanadhani Mungu anawachukia, na kwa hiyo wanaendelea kumkimbia.</p> <p>Anasimulia hadithi. Kanisa lake huko Chicago liliweka maneno “Mungu ni Upendo” juu ya mimbari, yakiwa yameandikwa kwa taa za gesi. Usiku mmoja mtu mmoja aliyekuwa akipita aliangalia ndani kupitia mlangoni akayaona. Akawaza, “Mungu ni Upendo! Hapana! Yeye hanipendi mimi; kwa maana mimi ni mwenye dhambi maskini na mnyonge.” Alijaribu kuyasahau maneno hayo, lakini yalionekana kana kwamba yamesimama mbele yake kwa herufi za moto. Akageuka, akaingia ndani, na baada ya mkutano akabaki nyuma akilia. Moody alipomwonyesha kutoka katika Biblia jinsi Mungu alivyokuwa amempenda tangu zamani, aliondoka akishangilia.</p> <p>Wazo kwamba Mungu hatupendi linatoka wapi? Moody anasema mara nyingi linatokana na kufundishwa kwamba Mungu anatupenda tu tunapokuwa wema. Lakini hivyo sivyo Biblia inavyosema. Wazazi wema hawaachi kuwapenda watoto wao wanapokosea. Moody anasema: “Ni dhambi ndiyo anayoichukia,” si mtu mwenyewe.</p> <p>Ili kuona jinsi upendo wa Mungu ulivyo mkubwa, Moody anasema, tazama msalaba. Yesu aliutoa uhai wake si kwa ajili ya rafiki zake tu, bali hata kwa ajili ya adui zake, kwa ajili ya watu waliomdhihaki na kumwua. Akiwa msalabani aliomba, “Baba, wasamehe. Hawajui wanachofanya.”</p> <p>Tena upendo wa Mungu haubadiliki. Watu waliokupenda zamani huenda wamepoa. Lakini Yesu, usiku ule kabla ya kufa kwake, “Alikuwa amewapenda walio Wake waliokuwa ulimwenguni, Naye aliwapenda mpaka mwisho.” Alimpenda Petro, ingawa alijua kwamba Petro angemkana. Alimpenda hata Yuda.</p> <p>Moody anajibu pia swali ambalo watu wengi huuliza: kama Mungu ananipenda, kwa nini hanifanyi tu niwe mwema? Kwa sababu, anasema, “Mungu anataka wana na binti mbinguni; hataki mashine wala watumwa.” Anatuvuta kwa upendo.</p> <p>Moody alijua kwamba kujisikia kutopendwa kunaweza kumlemea mtu sana. Kama unajisikia kwamba hakuna mtu anayekupenda, au kama una mawazo ya kujiumiza au ya kutotaka kuishi, tafadhali mwambie mtu mzima unayemwamini leo, au wasiliana na huduma ya msaada wa dharura. Mungu anakupenda, na watu walio karibu nawe wanataka kukusaidia.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> andika “Mungu ni upendo” mahali utakapoyaona kila siku wiki hii: kwenye kioo chako, kwenye skrini ya simu yako, au kwenye shajara yako. Kila mara unapoyaona, mwambie Mungu, “Asante kwa sababu unanipenda, hata leo.”</p>",
+  "study_questions": [
+   {
+    "question": "Kwa nini Moody alifikiri kwamba watu humkimbia Mungu?",
+    "answer": "Kwa sababu wanadhani Mungu anawachukia."
+   },
+   {
+    "question": "Nini kilimtokea yule mtu aliyeyaona maneno “Mungu ni Upendo” yaliyoandikwa kwa taa za gesi?",
+    "answer": "Hakuweza kuyasahau maneno hayo, akaingia mkutanoni, na kupitia Maandiko akagundua kwamba Mungu alikuwa amempenda tangu zamani."
+   },
+   {
+    "question": "Kwa mujibu wa Moody, kwa nini Mungu hatufanyi tu kuwa wema?",
+    "answer": "Kwa sababu Mungu anataka wana na binti, si mashine wala watumwa; anatuvuta kwa upendo."
+   }
+  ],
+  "word_count": 410
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-way-to-god-teens",
+   "sw"
+  ],
+  "order": 3,
+  "title": "Kuzaliwa Mara ya Pili",
+  "body_html": "<blockquote>“Yesu akamjibu, ‘Kweli kweli nakuambia, mtu asipozaliwa kutoka juu, hawezi kuuona ufalme wa Mungu.’” — Yohana 3:3</blockquote> <p>Sura inayofuata ya Moody inahusu mazungumzo ya Yesu na mtu mmoja aitwaye Nikodemo. Nikodemo alikuwa mwalimu wa dini aliyeheshimiwa, huenda alikuwa mmoja wa watu wema kabisa huko Yerusalemu. Alimjia Yesu usiku, na Yesu akamwambia: “Mtu asipozaliwa kutoka juu, hawezi kuuona ufalme wa Mungu.”</p> <p>Moody anasema anafurahi kwamba Yesu alimwambia hivyo mtu anayeheshimika kama Nikodemo, wala si watoza ushuru au watu waliotengwa peke yao. La sivyo watu wangewaza, “Hao ndio wanaohitaji kuzaliwa mara ya pili, lakini mimi ni mtu mwema.” Kila mtu anahitaji jambo hili.</p> <p>Moody anakuita kuzaliwa mara ya pili “A B C ya dini ya Kikristo.” Kisha anaeleza kile ambacho sicho.</p> <p>Si kwenda kanisani. Si kujitahidi kutenda yaliyo mema. Si “kuanza ukurasa mpya” kwa kuweka azimio jipya. Si kusali sala zako kwa utaratibu. Moody anasema pia kwamba si jambo linalotokea kwa sababu tu umebatizwa au umeshiriki Meza ya Bwana. Anayaita mambo hayo kuwa mema na muhimu, lakini anaonya tusiyaweke mahali pa kuzaliwa kwa Roho.</p> <p>Wakristo wa mapokeo mbalimbali huuelewa ubatizo kwa njia tofauti. Lakini wote wanakubaliana na hoja kuu ya Moody: kupitia taratibu za kidini hakuwezi kuchukua nafasi ya kumwamini Yesu kweli na kupokea uzima mpya kutoka kwa Mungu.</p> <p>Basi kuzaliwa mara ya pili ni nini? Ni Roho wa Mungu kutupa uzima mpya kutoka juu. Ni jambo ambalo Mungu hulifanya, si jambo tunaloweza kulifanikisha sisi wenyewe. Hatuwezi kujizaa wenyewe, iwe kimwili au kiroho.</p> <p>Moody anasimulia habari za mtu mmoja aliyempelekea rafiki yake orodha ndefu ya maswali, akasema, “Ukiweza kunijibu maswali haya kwa kuniridhisha, nimeamua kuwa Mkristo.” Rafiki yake alimshauri amjie Kristo kwanza, kisha ayaangalie maswali hayo baadaye. Mtu yule akafanya hivyo, na alipoiangalia orodha yake baadaye, ilionekana kana kwamba maswali yote yalikuwa yamejibiwa.</p> <p>Maswali ni mazuri, nawe unapaswa kuyauliza. Lakini wakati mwingine tunatumia maswali ili kumweka Mungu mbali nasi. Moody anasema usiku ule ulikuwa “usiku uliobarikiwa kuliko yote” katika maisha ya Nikodemo, kwa sababu alikutana na Yule aliyeweza kumpa mwanzo mpya.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> soma Yohana 3:1-17 polepole wiki hii. Jiulize kwa uaminifu swali la Moody: “Je, nimezaliwa mara ya pili?” Kama huna uhakika, mwambie Mungu hivyo, na umwombe akupe uzima mpya kwa Roho wake.</p>",
+  "study_questions": [
+   {
+    "question": "Kwa nini Moody alifurahi kwamba Yesu alizungumza na Nikodemo kuhusu kuzaliwa upya?",
+    "answer": "Kwa sababu Nikodemo alikuwa mtu wa dini anayeheshimika, na hilo linaonyesha kwamba kila mtu anahitaji kuzaliwa mara ya pili, si wale wenye dhambi zilizo wazi tu."
+   },
+   {
+    "question": "Ni mambo gani matatu ambayo Moody anasema kuzaliwa mara ya pili sicho?",
+    "answer": "Mambo yoyote matatu kati ya haya: kwenda kanisani, kujitahidi kutenda mema, kuanza ukurasa mpya, kusali sala zako, kubatizwa, au kushiriki Meza ya Bwana."
+   },
+   {
+    "question": "Nini kilimtokea yule mtu aliyekuwa na orodha ya maswali?",
+    "answer": "Alimjia Kristo kwanza, na baadaye akaona kwamba maswali yake yalionekana kuwa yamejibiwa."
+   }
+  ],
+  "word_count": 366
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-way-to-god-teens",
+   "sw"
+  ],
+  "order": 4,
+  "title": "Mtu Mwenye Kiburi na Mtu Mnyoofu",
+  "body_html": "<blockquote>“Lakini yule mtoza ushuru alibaki amesimama kwa mbali, wala hakutaka hata kutazama juu mbinguni. Badala yake aliendelea kujipiga kifua, akisema, ‘Mungu, nihurumie mimi, mwenye dhambi!’” — Luka 18:13</blockquote> <p>Siku moja Yesu alisimulia hadithi ya watu wawili waliokwenda hekaluni kuomba. Mmoja alikuwa Mfarisayo, mtu wa dini sana, aliyemshukuru Mungu kwamba hakuwa kama watu wengine. Mwingine alikuwa mtoza ushuru, aliyejua kwamba ni mwenye dhambi na aliweza kusema tu, “Mungu, nihurumie mimi, mwenye dhambi!” Yesu alisema kwamba ni yule wa pili aliyerudi nyumbani akiwa amekubaliwa na Mungu.</p> <p>Moody anasema kila mtu anayeuchunguza Ukristo ana roho ya mmoja wa watu hawa wawili. Ama hajisikii kwamba anamhitaji Mwokozi, ama anajua kwamba anamhitaji.</p> <p>Kwa wale wenye kiburi, Moody anaonyesha mistari kama Warumi 3:23: “Wote wametenda dhambi, na wote wanaukosa utukufu wa Mungu.” Si baadhi ya watu. Wote.</p> <p>Kisha anasimulia hadithi. Wakati wa mikutano katika mji mmoja huko Vermont, mwanamke mmoja alimwomba amwombee mume wake. Moody anasema mtu huyo alijiona mwenye haki kiasi kwamba “hukuweza kupenyeza ncha ya sindano ya kumhakikishia dhambi popote.” Moody alimwambia yule mke kwamba hakudhani wangeweza kumkaribia. Akasema, “Lazima mweze! Moyo wangu utavunjika mikutano hii ikiisha bila yeye kuokoka.”</p> <p>Aliendelea kumleta. Karibu na mwisho wa siku thelathini za mikutano, mtu yule alimjia Moody, akaweka mkono uliokuwa ukitetemeka begani mwake, akaomba kuzungumza naye katika chumba cha pembeni. Moody alidhani alikuwa akitetemeka kwa baridi. Lakini mtu yule akasema:</p> <blockquote>“Mimi ndiye mtu mbaya kuliko wote katika jimbo la Vermont. Nataka uniombee.”</blockquote> <p>Moody alidhani lazima alikuwa amefanya uhalifu wa kutisha, akamwuliza kama kulikuwa na dhambi fulani iliyokuwa ikimsumbua. Mtu yule akasema: “Maisha yangu yote yamekuwa dhambi. Nimekuwa Mfarisayo mwenye majivuno, anayejiona mwenye haki.”</p> <p>Usiku ule, yapata saa nane usiku, nuru iliingia katika nafsi yake. Alipita huku na huko katika barabara kuu akiwaeleza watu kile ambacho Mungu alikuwa amemtendea, na tangu hapo akawa Mkristo mwenye bidii.</p> <p>Angalia mambo mawili. Kwanza, mtu aliye mgumu kufikiwa mara nyingi si yule aliye mbaya waziwazi, bali yule anayedhani kwamba yuko sawa. Pili, usiache kamwe kumwombea mtu. Maombi ya kudumu na upendo wa yule mke yalileta tofauti.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> soma Luka 18:9-14 wiki hii, na ujiulize kwa uaminifu unafanana zaidi na yupi kati ya wale watu wawili. Kisha omba sala ya yule mtoza ushuru: “Mungu, nihurumie mimi, mwenye dhambi!” Na umchague mtu mmoja utakayeendelea kumwombea, kama yule mwanamke wa Vermont.</p>",
+  "study_questions": [
+   {
+    "question": "“Makundi mawili” ya watu kwa mujibu wa Moody ni yapi?",
+    "answer": "Wale wenye roho ya Mfarisayo, wasiojisikia kwamba wanamhitaji Mwokozi, na wale wenye roho ya mtoza ushuru, wanaojua kwamba ni wenye dhambi."
+   },
+   {
+    "question": "Yule mtu aliyejiona mwenye haki huko Vermont alisema nini mwishowe?",
+    "answer": "“Mimi ndiye mtu mbaya kuliko wote katika jimbo la Vermont. Nataka uniombee.”"
+   },
+   {
+    "question": "Mke wake alishiriki vipi katika kuokoka kwake?",
+    "answer": "Aliendelea kumwombea na kumleta mikutanoni, hata ilipoonekana kwamba hakuna tumaini."
+   }
+  ],
+  "word_count": 381
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-way-to-god-teens",
+   "sw"
+  ],
+  "order": 5,
+  "title": "Hadithi Yako Mwenyewe",
+  "body_html": "<blockquote>“Ujira ambao dhambi hulipa ni kifo, lakini zawadi ya bure ya Mungu ni uzima wa milele katika Kristo Yesu Bwana wetu.” — Warumi 6:23</blockquote> <p>Moody alikuwa na neno la ushauri kwa watu waliotaka kumjia Mungu lakini walikuwa wamekwama: usisubiri uzoefu wa mtu mwingine.</p> <p>Anasema watu wengine husubiri jambo lile lile hasa liwatokee kama lilivyowatokea babu na bibi zao. Alikuwa na rafiki aliyeokoka shambani, “naye anadhani mji wote unapaswa kwenda kwenye mbuga ile na kuokoka huko.” Mwingine aliokoka chini ya daraja, akadhani kila mtu mwingine anapaswa kwenda huko pia.</p> <p>Mungu hafanyi kazi hivyo. Hadithi yako haihitaji kufanana na ya mtu mwingine yeyote. Jambo bora kuliko yote, Moody anasema, ni kwenda moja kwa moja kwenye Biblia. Ukisema, “Sina nguvu,” Biblia inasema Kristo alikufa kwa ajili yetu “tulipokuwa bado hatuna nguvu”. Ukisema, “Siwezi kuona,” Yesu anasema, “Mimi ni nuru ya ulimwengu.”</p> <p>Moody anazungumza pia kuhusu muda unaohitajika ili mtu awe Mkristo. Warumi 6:23 unauita uzima wa milele “zawadi ya bure ya Mungu”. Moody anauliza: “Inachukua muda gani kupokea zawadi?” Kuna wakati ambapo si yako, na wakati unaofuata ni yako.</p> <p>Wakati huo huo, anasema, watu wengine humjia Mungu polepole kiasi kwamba, “kama nuru ya asubuhi, haiwezekani kujua mapambazuko yalianza lini.” Wengine huja ghafla, kama mmweko wa nuru. Moody anasema: “Nisingevuka hata barabara ili kuthibitisha ni lini niliokoka; lakini jambo la maana ni mimi kujua kwamba kweli nimeokoka.”</p> <p>Jambo hili linaweka huru sana, hasa kama ulikulia katika familia ya Kikristo na huwezi kukumbuka wakati fulani ambapo “ulikuwa” Mkristo. Hiyo ni sawa kabisa. Jambo la maana si kama unaweza kutaja siku ile, bali kama unamwamini Yesu sasa.</p> <p>Moody anatoa mfano wa kufurahisha wa mtu aliyeokoka ghafla: Zakayo, yule mtoza ushuru mfupi aliyepanda mti ili amwone Yesu. Yesu alimwambia ashuke, na Moody anasema, “Kuokoka kwake lazima kulitokea mahali fulani kati ya tawi na ardhi.” Zakayo alishuka akiwa mtu aliyebadilika.</p> <p>Moody analinganisha injili na dawa. Kama rafiki unayemwamini angeponywa ugonjwa wa kuua kisha akakupa dawa ile ile bure, ungekuwa mpumbavu kutoitumia. Yesu anakupa uzima mpya kama zawadi. Huhitaji kuelewa kila kitu, wala kuwa na hadithi sawa na ya mtu mwingine yeyote. Unahitaji tu kuipokea.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> kama wewe ni Mkristo, andika hadithi yako kwa sentensi chache, hata kama inaonekana ya kawaida sana. Kama huna uhakika, soma Warumi 6:23 ujiulize: “Je, nimeipokea zawadi hii?” Kama bado, unaweza kuipokea leo kwa kumwambia Mungu kwamba unataka kumwamini Yesu.</p>",
+  "study_questions": [
+   {
+    "question": "Kwa nini Moody anaonya tusisubiri uzoefu wa mtu mwingine?",
+    "answer": "Kwa sababu Mungu hafanyi kazi kwa njia moja na kila mtu; tunapaswa kwenda kwenye Biblia badala ya kuiga hadithi ya mtu mwingine."
+   },
+   {
+    "question": "Moody anaelezaje watu wanaookoka polepole?",
+    "answer": "Ni kama nuru ya asubuhi, ambapo haiwezekani kujua mapambazuko yalianza lini."
+   },
+   {
+    "question": "Moody anasema kuokoka kwa Zakayo kulitokea wapi?",
+    "answer": "Mahali fulani kati ya tawi na ardhi."
+   }
+  ],
+  "word_count": 391
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-way-to-god-teens",
+   "sw"
+  ],
+  "order": 6,
+  "title": "Yesu Ni Nani?",
+  "body_html": "<blockquote>“Kisha akawauliza, ‘Na ninyi je, mnasema Mimi ni nani?’ Simoni Petro alijibu, ‘Wewe ni Kristo, Mwana wa Mungu aliye hai.’” — Mathayo 16:15-16</blockquote> <p>Moody alikutana na watu fulani waliompenda Yesu lakini hawakuamini kwamba yeye ni Mungu. Walidhani alikuwa mwalimu mkuu au mtu mwema sana. Moody mwenyewe aliwahi kufikiri hivyo hivyo.</p> <p>Anasema kwamba alipokuwa mvulana, alidhani Yesu alikuwa mtu mwema kama Musa, Yusufu au Abrahamu, huenda mtu mwema kuliko wote waliowahi kuishi. Lakini kisha akagundua kwamba Yesu alidai mambo makubwa zaidi sana. Yesu alisema maneno kama, “Kabla Abrahamu hajakuwepo, Mimi niko.” Alidai kwamba alitoka mbinguni na kwamba yeye na Mungu ni mmoja.</p> <p>Jambo hilo lilimwachia Moody tatizo:</p> <blockquote>“Sikujua nimweke Kristo mahali gani, wala nimfanye nini, kama hakuwa Mungu.”</blockquote> <p>Alifikia uamuzi kwamba Yesu ama ni mdanganyifu, ama ni Mungu aliyekuja katika mwili wa kibinadamu. Moody alihoji kwamba kama Yesu alikuwa mwanadamu tu, hata asingeweza kuitwa mtu mwema, kwa sababu alidai heshima isiyokuwa yake. Na kama aliamini kweli kwamba yeye ni Mungu lakini hakuwa, basi angekuwa amedanganyika. Moody hakuweza kukubali lolote kati ya hayo. Kila kitu kuhusu maisha ya Yesu, mafundisho yake na tabia yake kinaonyesha kwamba hakuwa mwongo wala mtu aliyechanganyikiwa.</p> <p>Moody anaonyesha pia kwamba Wakristo ulimwenguni kote humwabudu Yesu. Kama yeye si Mungu, hiyo ingekuwa ni kuivunja amri ya kwanza: “Hutakuwa na mungu mwingine yeyote kando Yangu.” Lakini kama yeye ni Mungu, kumwabudu ndilo jambo sahihi kabisa.</p> <p>Anaitazama pia kesi ya Yesu. Kuhani mkuu alipomwuliza moja kwa moja, “Je, Wewe ndiwe Kristo, Mwana wa Yule Mbarikiwa?” Yesu akajibu, “Mimi ndiye.” Hiyo ndiyo sababu walimhukumu kifo. Yesu alikufa kwa sababu alidai kuwa Mungu.</p> <p>Hili ndilo swali muhimu kuliko yote utakaloweza kulijibu. Yesu aliwauliza wanafunzi wake, “Na ninyi je, mnasema Mimi ni nani?” Petro akajibu, “Wewe ni Kristo, Mwana wa Mungu aliye hai.” Kila mtu anapaswa kulijibu swali hilo yeye mwenyewe.</p> <p>Huenda bado huna jibu kamili, na hiyo ni sawa. Endelea kumtazama Yesu katika Injili. Soma aliyoyasema na aliyoyafanya. Moody aliamini kwamba yeyote atakayetazama kwa uaminifu atagundua kwamba Yesu ndiye yule aliyesema kwamba yeye ni.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> soma Injili ya Marko mwezi huu, sura moja kila siku. Unaposoma, andika kila mara Yesu anaposema au kufanya jambo ambalo Mungu peke yake angeweza kulisema au kulifanya. Mwishoni, jibu swali la Yesu wewe mwenyewe: “Mnasema Mimi ni nani?”</p>",
+  "study_questions": [
+   {
+    "question": "Moody alipokuwa mvulana alimfikiriaje Yesu?",
+    "answer": "Kwamba alikuwa mtu mwema kama Musa, Yusufu au Abrahamu, huenda mtu mwema kuliko wote waliowahi kuishi."
+   },
+   {
+    "question": "Kwa nini Moody alifikia uamuzi kwamba Yesu hawezi kuwa mtu mwema tu?",
+    "answer": "Kwa sababu Yesu alidai kuwa Mungu; kama dai hilo lingekuwa la uongo, angekuwa mdanganyifu au aliyedanganyika, wala si mtu mwema tu."
+   },
+   {
+    "question": "Yesu alimpa kuhani mkuu jibu gani alipoulizwa kama yeye ndiye Kristo?",
+    "answer": "“Mimi ndiye.”"
+   }
+  ],
+  "word_count": 376
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-way-to-god-teens",
+   "sw"
+  ],
+  "order": 7,
+  "title": "Geuka Kabisa!",
+  "body_html": "<blockquote>“Basi tubuni na kugeuka, ili dhambi zenu zifutwe kabisa, ili nyakati za nafuu zije kutoka mbele za Bwana.” — Matendo 3:19</blockquote> <p>Toba ni mojawapo ya maneno muhimu kuliko yote katika Biblia, na Moody anasema ni mojawapo ya maneno yasiyoeleweka vizuri kuliko yote. Kwa hiyo anaanza kwa kueleza toba sicho.</p> <p>Si hofu. Anazungumza kuhusu mabaharia wanaotukana kila wakati lakini wanaomba kwa sauti kubwa wakati wa dhoruba, kisha wanarudi moja kwa moja kwenye matusi yao dhoruba ikishapita. Waliogopa, lakini hawakutubu.</p> <p>Si kujisikia vibaya tu. Moody alikuwa akihubiri katika gereza moja huko Baltimore. Anasema karibu kila mfungwa alijisikia vibaya sana mwanzoni na wengi walilia kwa siku kadhaa, lakini walipotoka, wengi wao walirudi moja kwa moja kwenye njia zao za zamani. “Walijisikia vibaya sana kwa sababu walikuwa wamekamatwa; hilo tu.”</p> <p>Si kujiadhibu. Moody anasema kufunga au kuutesa mwili wako hakukufanyi utubu hata dhambi moja. Hilo silo ambalo Mungu anadai kamwe.</p> <p>Si kuacha dhambi moja tu. Moody anasema kuacha dhambi moja ni kama kukata tawi moja la mti, “wakati mti mzima unapaswa kuangushwa.” Au ni kama kuziba tundu moja katika meli yenye matundu matatu au manne.</p> <p>Basi toba ni nini? Moody anatoa maelezo rahisi:</p> <blockquote>“Nitakupa maelezo mazuri: ni ‘geuka kabisa upande wa nyuma!’”</blockquote> <p>Hiyo ni amri ya kijeshi inayomwambia askari ageuke na kutazama upande ulio kinyume kabisa. Toba maana yake ni kwamba ulikuwa ukitembea upande mmoja, mbali na Mungu, nawe unageuka na kutembea upande ule mwingine, kuelekea kwake.</p> <p>Moody anaonyesha hadithi ya Yesu kuhusu wana wawili. Baba mmoja alimwomba mwana wa kwanza akafanye kazi katika shamba la mizabibu, naye akajibu, “Sitaki.” Lakini baadaye alibadili nia yake, akaenda. Hiyo, Moody anasema, ndiyo toba: si kuwaza tu “Nilikosea”, bali kwenda kweli.</p> <p>Wala haichukui miezi. “Haichukui muda mrefu kugeuka.” Moody anasimulia habari ya meli iliyokuwa ikielekea kwenye miamba karibu na pwani ya Newfoundland. Kulikuwa na wakati ambapo nahodha angeweza kurudisha injini nyuma na kuiokoa. Kisha wakati huo ukapita. Moody anasema kuna wakati katika maisha ya kila mtu ambapo anaweza kusema, “Kwa neema ya Mungu sitaendelea mbele zaidi.” Anawasihi wasomaji wake wasisubiri.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> fikiria eneo moja la maisha yako ambapo unajua unatembea upande usio sahihi. Wiki hii, “geuka kabisa”: mwambie Mungu kwamba unageuka, na uchukue hatua moja halisi kuelekea upande ulio kinyume.</p>",
+  "study_questions": [
+   {
+    "question": "Ni mambo gani matatu ambayo Moody anasema toba sicho?",
+    "answer": "Mambo yoyote matatu kati ya haya: hofu, kujisikia vibaya tu, kujiadhibu, kuhakikishwa dhambi peke yake, kuomba peke yake, au kuacha dhambi moja tu."
+   },
+   {
+    "question": "Moody anaelezaje maana ya toba?",
+    "answer": "“Geuka kabisa upande wa nyuma”: kugeuka kutoka kwenda mbali na Mungu na kuanza kwenda kuelekea kwake."
+   },
+   {
+    "question": "Hadithi ya wana wawili inafundisha nini kuhusu toba?",
+    "answer": "Toba si kukiri tu kwamba ulikosea, bali ni kubadili mwelekeo kweli na kufanya yaliyo sahihi."
+   }
+  ],
+  "word_count": 368
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-way-to-god-teens",
+   "sw"
+  ],
+  "order": 8,
+  "title": "Kurekebisha Mambo",
+  "body_html": "<blockquote>“Lakini Zakayo alisimama, akamwambia Bwana, ‘Bwana, tazama: nusu ya mali yangu ninawapa maskini. Na kama nimemdhulumu mtu yeyote kitu, ninamlipa mara nne.’” — Luka 19:8</blockquote> <p>Moody anasema toba ya kweli mara nyingi hujionyesha katika hamu ya kurekebisha mambo na watu tuliowakosea. Neno la zamani kwa jambo hili ni “kurudisha”. Zakayo alipokutana na Yesu, mara moja aliahidi kumlipa mara nne kila mtu aliyekuwa amemdanganya.</p> <p>Moody anasimulia hadithi yenye nguvu. Mtu mmoja alimjia akiwa na dhiki kubwa. Alisema kwamba alipokuwa kijana, mama yake mjane alikuwa akizama katika umaskini. Walikuwa na jengo lenye bima ya dola elfu moja, na alipokuwa na miaka ishirini, aliliteketeza kwa moto, akampa mama yake fedha za bima.</p> <p>Kwa miaka kumi na miwili dhambi hiyo ilimwandama. “Nimejaribu kuizamisha kwa kujitosa katika anasa na dhambi,” alimwambia Moody. “Nimemlaani Mungu; nimeingia katika ukafiri; nimejaribu kujihakikishia kwamba Biblia si kweli.” Hakuna kilichofaulu. Aliteseka sana.</p> <p>Moody alimwambia kwamba kulikuwa na njia ya kutoka: kurudisha. Ahesabu kiasi chake pamoja na riba, kisha airudishie kampuni ya bima.</p> <blockquote>“Ingekufurahisha kuona uso wa mtu yule uking'aa alipogundua kwamba kulikuwa na rehema kwa ajili yake.”</blockquote> <p>Angalia kwamba mtu yule hakusamehewa kwa sababu alirudisha fedha. Yesu husamehe bure. Lakini moyo uliomgeukia Mungu kweli hutaka kurekebisha kile unachoweza kukirekebisha.</p> <p>Moody anasema watu wengine hubaki “gizani na utumwani” kwa sababu hawako tayari kuziacha dhambi zao na kuziungama. Kuwa mkweli, kuomba msamaha, kurudisha ulichochukua, au kusema ukweli kuhusu uongo fulani kunaweza kutisha. Lakini mara nyingi huleta uhuru mkubwa sana.</p> <p>Neno la hekima hapa: kurekebisha mambo kunapaswa kufanywa kwa busara. Kama jambo lenyewe ni zito, lizungumze kwanza na mtu mzima unayemwamini. Na kurekebisha mambo hakumaanishi kamwe kujiweka hatarini, au kumrudia mtu aliyekuumiza. Wakati mwingine jambo sahihi ni kuwa mkweli mbele za Mungu tu na kupata ushauri mzuri.</p> <p>Moody anamaliza sehemu hii kwa hadithi kutoka gereza moja huko Colorado. Gavana mmoja aliyetembelea gereza hilo alimkuta mfungwa kijana ambaye dirisha la chumba chake lilikuwa limejaa maua yaliyotunzwa kwa uangalifu. Kijana yule alisema mama yake alipenda maua, nayo yalimkumbusha mama yake. Gavana aliguswa sana kiasi kwamba alimsamehe papo hapo. Moody anasema kwamba Mungu anapoona “ua lile zuri la toba ya kweli” moyoni mwa mtu, wokovu humjia mtu huyo.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> mwombe Mungu akukumbushe mtu yeyote unayehitaji kurekebisha mambo naye: kuomba msamaha, kurudisha kitu, au kukiri uongo. Chagua mmoja, zungumza na mtu mzima mwenye hekima kama unahitaji, na ulifanye wiki hii.</p>",
+  "study_questions": [
+   {
+    "question": "Kurudisha (au kulipa fidia) ni nini?",
+    "answer": "Ni kurekebisha mambo na watu tuliowakosea, kwa mfano kwa kurudisha kile tulichochukua."
+   },
+   {
+    "question": "Yule mtu katika hadithi ya Moody alikuwa amefanya nini, na alipataje amani?",
+    "answer": "Alikuwa ameichoma moto nyumba iliyokuwa na bima ili apate fedha; alipata amani alipojua kwamba kuna rehema kwa ajili yake, akaamua kurudisha fedha zile pamoja na riba."
+   },
+   {
+    "question": "Unapaswa kufanya nini kabla ya kurekebisha mambo katika hali nzito?",
+    "answer": "Zungumza jambo hilo na mtu mzima unayemwamini, na usijiweke hatarini kamwe wala kumrudia mtu aliyekuumiza."
+   }
+  ],
+  "word_count": 388
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-way-to-god-teens",
+   "sw"
+  ],
+  "order": 9,
+  "title": "Unaweza Kujua",
+  "body_html": "<blockquote>“Nimewaandikia mambo haya ili mjue kwamba mna uzima wa milele, ninyi mnaoamini katika jina la Mwana wa Mungu.” — 1 Yohana 5:13</blockquote> <p>Je, Mkristo anaweza kujua kweli kwamba yeye ni wa Mungu na kwamba anakwenda mbinguni? Watu wengine hudhani kwamba kuwa na uhakika ni kiburi. Moody hakukubaliana nao. Anasema ni “fursa ya kila mtoto wa Mungu” kujua.</p> <p>Anaonyesha kwamba Yohana aliandika Injili yake ili watu waamini, na barua yake ya kwanza ili waaminio wajue. Moody anasema kwamba katika barua ile fupi yenye sura tano, neno “kujua” linatokea zaidi ya mara arobaini. “Ni ‘Jueni! Jueni!! JUENI!!!’”</p> <p>Moody anasema mashaka hayatufanyi tu tuwe na huzuni; yanatuzuia kuwasaidia watu wengine. “Kama ninaonekana niko hatarini kuzama na sijui kama nitawahi kufika ufukweni, siwezi kumsaidia mwingine.” Unahitaji kusimama juu ya mwamba imara kabla ya kumtoa mtu mwingine majini.</p> <p>Moody ananukuu mhubiri mwingine maarufu, Charles Spurgeon, kuhusu wanyama. Korongo hajiulizi kamwe kama ana haki ya kujenga kiota chake katika mti wa msonobari. Mbuzi wa mwituni hajiulizi kamwe kama anaruhusiwa kukaa kwenye jabali la miamba linalomfaa. Wanatumia tu kile ambacho Mungu amewapa. Spurgeon anasema:</p> <blockquote>“Lakini, ingawa viumbe hawa wasioweza kusema wanajua riziki ya Mungu wao, mwenye dhambi hatambui riziki ya Mwokozi wake.”</blockquote> <p>Tunasema, “Naogopa kwamba si kwa ajili yangu,” au “Ni jambo zuri mno lisiloweza kuwa kweli.” Lakini hakuna aliyewahi kumwahidi korongo kwamba kiota chake hakitabomolewa kamwe. Yesu ameahidi: “Sitamfukuza kamwe yeyote anayekuja Kwangu.”</p> <p>Moody anasimulia jinsi alivyosafiri katika Mto Mississippi na kuwatazama watu wakiwasha taa za kuongoza kando ya kingo zake kila jioni, ili manahodha waweze kuongoza vyombo vyao salama. Anasema Mungu ametupa “taa” katika Biblia zinazoonyesha kama sisi ni watoto wake. Katika 1 Yohana 3 anapata taa kadhaa: Yesu alikuja kuziondoa dhambi zetu; tunawapenda Wakristo wenzetu; na nyingine zaidi.</p> <p>Uhakika wa wokovu haujengwi juu ya jinsi unavyojisikia leo. Umejengwa juu ya kile ambacho Yesu amefanya na kile ambacho Mungu amesema. Hisia hupanda na kushuka. Ahadi za Mungu hazibadiliki.</p> <p>Kama mara nyingi unapambana na mashaka kuhusu kama kweli umeokoka, hauko peke yako. Zungumza na mchungaji au kiongozi wa vijana unayemwamini. Wakati mwingine husaidia kuwa na mtu wa kukukumbusha ahadi za Mungu.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> soma 1 Yohana wiki hii, sura moja kila siku. Kila mara unapoliona neno “kujua” au “jua”, lipigie mstari au uliandike. Mwishoni mwa wiki, andika orodha fupi: “Mambo ambayo Mungu anasema ninaweza kuyajua.”</p>",
+  "study_questions": [
+   {
+    "question": "Kwa mujibu wa 1 Yohana 5:13, kwa nini Yohana aliandika barua yake ya kwanza?",
+    "answer": "Ili wale wanaoamini katika jina la Mwana wa Mungu wajue kwamba wana uzima wa milele."
+   },
+   {
+    "question": "Kwa nini Moody anasema mashaka yanatuzuia kuwasaidia wengine?",
+    "answer": "Kwa sababu, kama mtu anayezama asiyeweza kumwokoa mtu mwingine, tunahitaji kusimama sisi wenyewe juu ya ardhi imara kabla ya kuwasaidia wengine."
+   },
+   {
+    "question": "Uhakika wa wokovu umejengwa juu ya nini?",
+    "answer": "Si juu ya hisia zinazobadilika, bali juu ya kile ambacho Yesu amefanya na kile ambacho Mungu ameahidi."
+   }
+  ],
+  "word_count": 383
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-way-to-god-teens",
+   "sw"
+  ],
+  "order": 10,
+  "title": "Kumjua Yesu Zaidi",
+  "body_html": "<blockquote>“Katika ubinadamu huu mpya haijalishi tena kama mtu ni Mgiriki au Myahudi, ametahiriwa au hajatahiriwa, mtu wa lugha ngeni au Mskithi, mtumwa au mtu huru. Kristo ndiye kila kitu, na Yeye yumo ndani ya wote.” — Wakolosai 3:11</blockquote> <p>Sura inayofuata ya Moody inahusu jinsi Yesu anavyotamani kuwa mengi kwetu. Anaanza kwa sentensi inayogusa sana: “Kristo ni kwetu kila kitu tunachomruhusu kuwa.” Wakristo wengine, anasema, “wana Mwokozi mdogo sana”, kwa sababu hawamruhusu kufanya mambo makubwa katika maisha yao.</p> <p>Kwanza kabisa, na muhimu kuliko yote, Yesu ni Mwokozi wetu kutoka katika dhambi. Malaika alimwambia Yusufu amwite jina Yesu, “kwa sababu ni Yeye atakayewaokoa watu Wake kutoka katika dhambi zao.” Moody analitazama neno hilo kwa makini: “Hakuja kutuokoa tukiwa ndani ya dhambi zetu, bali kutoka katika dhambi zetu.”</p> <p>Kisha Moody anasema kuna njia tatu za kumjua mtu. Wengine unawajua kwa kusikia habari zao tu. Wengine umekutana nao mara moja na unawajua kidogo. Wengine umewajua kwa miaka mingi na unawajua vizuri. Watu humjua Yesu kwa njia hizi tatu pia: wengine wanajua habari zake kutoka katika historia tu, wengine wanamfahamu kidogo wao wenyewe, na wengine wanatamani, kama Paulo, “kumjua Yeye, kujua nguvu ya ufufuo Wake”.</p> <p>Moody anasema: “Kadiri tunavyozidi kumjua Kristo, ndivyo tutakavyozidi kumpenda, na ndivyo tutakavyomtumikia vizuri zaidi.”</p> <p>Anasema pia kwamba Yesu ni zaidi ya mtu wa kutuokoa tu. “Ningeweza kumwokoa mtu asizame,” anasema, lakini baadaye nisiweze kumfanyia jambo lingine lolote. Yesu ni tofauti. Mungu alipowaokoa Israeli kutoka Misri, hakuwaokoa tu kutoka katika kifo usiku ule wa Pasaka; aliwaongoza pia kutoka katika utumwa. Vivyo hivyo, Yesu hatusamehe tu kisha kutuacha tumekwama katika tabia zetu mbaya.</p> <blockquote>“Hapana; amekuja kutuweka huru, na kutupa ushindi juu ya hasira zetu mbaya, tamaa zetu kali, na tamaa zetu mbaya za mwili.”</blockquote> <p>Ushauri wa Moody kwa yeyote aliyekwama katika dhambi fulani ni rahisi: “endelea kumjua Kristo kwa ukaribu zaidi.” Jibu la dhambi zinazotuzinga kwa urahisi si kujitahidi zaidi tu. Ni kumjua Yesu zaidi.</p> <p>Wewe uko wapi katika viwango hivi vitatu vya Moody? Je, unamjua Yesu kwa kusikia habari zake tu, kidogo, au vizuri? Popote ulipo, unaweza kumjua zaidi.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> chagua njia moja ya kumjua Yesu zaidi wiki hii: soma sehemu ya Injili kila siku, tumia dakika kumi katika maombi, au zungumza na Mkristo mzima zaidi kuhusu jinsi anavyomjua. Mwishoni mwa wiki, andika jambo moja jipya ulilojifunza kuhusu Yesu.</p>",
+  "study_questions": [
+   {
+    "question": "Moody anamaanisha nini anaposema “Mwokozi mdogo sana”?",
+    "answer": "Mwokozi tusiyemruhusu kufanya mambo makubwa katika maisha yetu, kwa sababu hatumpokei kikamilifu."
+   },
+   {
+    "question": "Njia tatu za Moody za kumjua mtu ni zipi?",
+    "answer": "Kwa kusikia habari zake tu, kwa kufahamiana naye kidogo, na kwa kumjua vizuri kwa miaka mingi."
+   },
+   {
+    "question": "Moody anamshauri nini mtu aliyekwama katika dhambi fulani?",
+    "answer": "Aendelee kumjua Kristo kwa ukaribu zaidi."
+   }
+  ],
+  "word_count": 383
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-way-to-god-teens",
+   "sw"
+  ],
+  "order": 11,
+  "title": "Kurudi Nyumbani",
+  "body_html": "<blockquote>“Nitaponya kutokuwa kwao waaminifu; nitawapenda kwa ukarimu, kwa maana hasira Yangu imegeuka mbali nao.” — Hosea 14:4</blockquote> <p>Sura ya mwisho ya Moody ni kwa ajili ya watu walioteleza mbali na Mungu. Neno la zamani kwa jambo hili ni “kurudi nyuma”. Huenda zamani ulijisikia karibu na Mungu, ulisali na kusoma Biblia yako, na ulipenda kwenda kanisani, lakini sasa anaonekana yuko mbali. Moody ana habari njema kwa ajili yako.</p> <p>Anaonyesha jambo muhimu kutoka kwa nabii Yeremia: Mungu hakuwaacha watu wake; wao ndio waliomwacha. Mungu anauliza, “Babu zenu waliona kosa gani kwangu, hata wakaenda mbali nami hivyo?” Moody anawauliza wasomaji wake swali hilo hilo: je, Mungu amebadilika? “Watu huelekea kudhani kwamba Mungu amebadilika; lakini kosa ni lao.”</p> <p>Yeremia anatumia pia picha ya “mabirika yenye nyufa yasiyoweza kuweka maji.” Birika lilikuwa tangi la kuhifadhia maji. Mungu ndiye “chemchemi ya maji yaliyo hai”, lakini watu wake walijichimbia matangi yao wenyewe yanayovuja badala yake. Moody anasema anasa za dunia, fedha na umaarufu ni kama hayo. Haviwezi kumtosheleza mtu ambaye ameonja wema wa Mungu.</p> <p>Anatoa mfano wenye utani kidogo. Alikuwa akiwaambia wanawake vijana, “Rafiki yangu, unazithamini hereni zako kuliko Bwana.” Wangekana. Kisha angewauliza: kama ungepoteza hereni moja, je, usingesikitika na kwenda kuitafuta? Walikubali kwamba wangefanya hivyo. Lakini walikuwa wameteleza mbali na Mungu bila jambo hilo kuwasumbua hata kidogo.</p> <p>Leo inaweza kuwa simu zetu, au mchezo fulani, au timu ya michezo. Ungetafuta nini kama ungekipoteza? Na je, unamtafuta Mungu namna hiyo?</p> <p>Moody anasema Mungu huwasihi wale waliorudi nyuma kama mzazi anayemtamani mtoto aliyeondoka na asiyeandika barua nyumbani kamwe. Ananukuu mstari ambao anasema umewarudisha watu waliopotea kuliko mstari mwingine wowote: “jua na uone jinsi lilivyo jambo baya na chungu wewe kumwacha BWANA Mungu wako.” Moody anasema ameona mamia wakirudi, na kila mmoja wao alikiri kwamba kumwacha Mungu kulikuwa uchungu.</p> <p>Lakini mstari ulio juu ya sura hii ni ahadi ya Mungu: “Nitaponya kutokuwa kwao waaminifu; nitawapenda kwa ukarimu.” Huhitaji kujipatia njia ya kurudi kwa matendo yako. Unahitaji tu kugeuka, kama yule mwana mpotevu, na kurudi nyumbani.</p> <p>Moody alikufa mwaka 1899, katika chumba kile kile huko Northfield alimozaliwa. Miezi kadhaa kabla ya hapo alikuwa amesema:</p> <blockquote>“Siku moja mtasoma magazetini kwamba D. L. Moody, wa East Northfield, amekufa. Msiamini hata neno moja! Wakati huo nitakuwa hai kuliko nilivyo sasa.”</blockquote> <p>Hiyo ndiyo njia ya kumwendea Mungu: si kwa kuwa mwema vya kutosha, bali kupitia Yesu, anayetoa uzima mpya ambao hata kifo hakiwezi kuukomesha. Ikiwa unamjia kwa mara ya kwanza au unarudi kwake baada ya kuteleza mbali, mlango uko wazi.</p> <p><strong>Jambo moja la kufanya wiki hii:</strong> kama umeteleza mbali na Mungu, rudi kwake wiki hii. Soma Luka 15:11-24, kisha umwambie Mungu kwa uaminifu ulikokuwa. Kama uko karibu na Mungu, mwombee rafiki mmoja aliyeteleza mbali, na ufikirie njia moja ya kumwonyesha kwamba unamjali.</p>",
+  "study_questions": [
+   {
+    "question": "Kwa mujibu wa Moody, mtu anaporudi nyuma, ni nani anayemwacha mwenzake?",
+    "answer": "Sisi ndio tunaomwacha Mungu; Mungu hatuachi kamwe, wala hajabadilika."
+   },
+   {
+    "question": "“Mabirika yenye nyufa” katika kitabu cha Yeremia ni nini?",
+    "answer": "Matangi ya maji yanayovuja yasiyoweza kuweka maji, picha ya mambo ambayo watu huyakimbilia badala ya Mungu, yasiyoweza kuwatosheleza."
+   },
+   {
+    "question": "Moody alisema watu wanapaswa kuamini nini watakaposoma kwamba amekufa?",
+    "answer": "Wasiamini hata neno moja; wakati huo atakuwa hai kuliko wakati mwingine wowote."
+   }
+  ],
+  "word_count": 448
+ }
+}
+]

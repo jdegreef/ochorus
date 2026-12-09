@@ -136,6 +136,24 @@ describe('BookCover falls back to a plate', () => {
 		expect(el.querySelector('.title')?.textContent).toBe('Waiting on God');
 	});
 
+	it('asks for a ground drawn for its layout under that layout, and a painting plainly', () => {
+		// The spine's type over a cached woodcut ground was unreadable (#11017):
+		// the key is what makes a new design a URL no cache holds.
+		const drawn = render({
+			book: book({
+				slug: 'devoted-to-prayer',
+				title: 'Devoted to Prayer',
+				cover_url: '/covers/art/devoted-to-prayer.jpg'
+			})
+		}).querySelector('img');
+		expect(drawn?.getAttribute('src')).toBe('/covers/art/devoted-to-prayer.jpg?v=spine-teal');
+		expect(drawn?.getAttribute('srcset')).toBe(
+			'/covers/art/devoted-to-prayer-320.webp?v=spine-teal 1x, /covers/art/devoted-to-prayer-640.webp?v=spine-teal 2x'
+		);
+		const painted = render({ book: book({ cover_url: '/covers/art/waiting-on-god.jpg' }) });
+		expect(painted.querySelector('img')?.getAttribute('src')).toBe('/covers/art/waiting-on-god.jpg');
+	});
+
 	it('asks for variants of a designed cover, and none of an svg', () => {
 		const raster = render({ book: book({ cover_url: '/covers/humility-2.jpg' }) });
 		expect(raster.querySelector('img')?.getAttribute('srcset')).toContain(

@@ -11,6 +11,12 @@ translation to the English shape: the same keys and paragraph count, the same
 
 Each block is a flat dict of strings; ``{name}`` is filled at render time.
 ``cta_path`` is a path on the reader site the button points to ("" = home).
+
+A block may instead be written as blocks — ``{"subject", "preheader",
+"blocks": [...]}`` in the designer's own format (emails/blocks.py) — for an
+email that needs more than paragraphs (a second heading, a divider). The
+designer then opens on exactly that layout. A language can keep the flat shape
+while the English is in blocks: it sends its own words until it is rolled out.
 """
 
 from __future__ import annotations
@@ -50,6 +56,8 @@ FRIEND: dict[str, str] = {
     "ja": "読者",
     # "Здравствуйте, {name}!" — an unnamed reader is addressed as a reader.
     "ru": "дорогой читатель",
+    # "{name}，你好" — an unnamed reader is addressed as 读者.
+    "zh": "读者",
 }
 
 
@@ -57,23 +65,45 @@ LIFECYCLE: dict[str, dict[str, dict[str, object]]] = {
     "welcome": {
         "en": {
             "subject": "Welcome to Ochorus",
-            "preheader": "A quiet library of Christian classics — free, forever.",
-            "heading": "Welcome to Ochorus",
-            "greeting": "Hello {name},",
-            "paragraphs": [
-                "Thank you for joining Ochorus — a free, ad-free library of "
-                "public-domain Christian classics, in your language.",
-                "Everything here is yours to read: the great works of prayer, "
-                "devotion, and the deeper life, from Andrew Murray to Thomas à "
-                "Kempis. Nothing to buy, nothing to unlock.",
-                "The best way to begin is simply to start reading. Pick a book "
-                "that draws you, or let a short reading plan carry you a few "
-                "minutes a day.",
+            "preheader": "A free library of Christian classics, in your language.",
+            "blocks": [
+                {"type": "heading", "text": "Welcome to Ochorus"},
+                {"type": "text", "text": "Hello {first_name},"},
+                {"type": "text", "text": "Thank you for joining Ochorus. We're so glad you're here."},
+                {
+                    "type": "text",
+                    "text": "Ochorus is a free online library of classic Christian books, "
+                    "sermons and biographies, in many languages. We are a ministry "
+                    "founded in 2021, based in Victoria, Canada and Kampala, Uganda, "
+                    "with one mission: *to put the great Christian classics in the "
+                    "hands of readers everywhere, at no cost.*",
+                },
+                {
+                    "type": "text",
+                    "text": "We find great Christian books in the public domain, edit them "
+                    "carefully for easy reading, and publish them here: **free to read, "
+                    "free to keep, with no ads and nothing to unlock.**",
+                },
+                {"type": "divider"},
+                {"type": "heading", "text": "What you'll find"},
+                {
+                    "type": "text",
+                    "text": "BOOKS: the great works of prayer, devotion and the deeper "
+                    "life, from Andrew Murray to Thomas à Kempis.\n\n"
+                    "SERMONS: timeless preaching from Charles Spurgeon and others.\n\n"
+                    "READING PLANS: a few minutes a day, one chapter at a time.\n\n"
+                    "BIOGRAPHIES: the lives of the men and women behind the books.",
+                },
+                {"type": "divider"},
+                {
+                    "type": "text",
+                    "text": "The best way to begin is simply to start reading. Pick a book "
+                    "that draws you, or let a short reading plan carry you a few "
+                    "minutes a day.",
+                },
+                {"type": "button", "label": "Start reading", "path": "welcome"},
+                {"type": "text", "text": "Grace and peace,\nThe Ochorus team"},
             ],
-            "cta_label": "Start reading",
-            "cta_path": "welcome",
-            "signoff": "Grace and peace,",
-            "signature": "The Ochorus team",
         },
         "es": {
             "subject": "Bienvenido a Ochorus",
@@ -690,6 +720,105 @@ LIFECYCLE: dict[str, dict[str, dict[str, object]]] = {
             "cta_path": "books",
             "signoff": "Graça e paz,",
             "signature": "A equipa do Ochorus",
+        },
+    },
+    # The weekly recap (emails/weekly_recap.py): Sunday evening, the reader's
+    # week. Not a fixed email: the code builds it per reader from these words.
+    # The counts are written as labels ("Days read: 3 of 4"), not sentences,
+    # so no language needs a plural form per number.
+    "weekly_recap": {
+        "en": {
+            "subject": "Your week on Ochorus",
+            "preheader": "Your week of reading, and something to read next.",
+            "heading": "Your week on Ochorus",
+            "greeting": "Hello {name},",
+            "paragraphs": [
+                "Here is your week of reading.",
+            ],
+            "cta_label": "Explore the library",
+            "cta_path": "books",
+            "signoff": "Grace and peace,",
+            "signature": "The Ochorus team",
+            "quiet_subject": "Something to read this week",
+            "quiet_preheader": "A few books for whenever you have a quiet moment.",
+            "quiet_heading": "For the week ahead",
+            "quiet_text": "This week was a quiet one, and that’s all right. Here is something for whenever you have a moment.",
+            "weekdays": "M|T|W|T|F|S|S",
+            "goal_line": "Days read: {count} of {goal}",
+            "goal_met": "You reached your weekly goal.",
+            "streak_line": "Days in a row: {streak}",
+            "read_heading": "What you read",
+            "finished_line": "You finished *{title}*.",
+            "milestone_line": "A milestone — books finished: {count}",
+            "next_heading": "Your next step",
+            "continue_label": "Pick up at chapter {chapter}",
+            "series_label": "Read the next volume",
+            "plan_label": "Continue the plan",
+            "suggest_label": "Start reading",
+            "new_heading": "New in {language}",
+            "suggest_heading": "Books to try",
+        },
+        "es": {
+            "subject": "Tu semana en Ochorus",
+            "preheader": "Tu semana de lectura y algo para leer a continuación.",
+            "heading": "Tu semana en Ochorus",
+            "greeting": "Hola {name}:",
+            "paragraphs": [
+                "Este es el resumen de tu semana de lectura.",
+            ],
+            "cta_label": "Explora la biblioteca",
+            "cta_path": "books",
+            "signoff": "Gracia y paz,",
+            "signature": "El equipo de Ochorus",
+            "quiet_subject": "Algo para leer esta semana",
+            "quiet_preheader": "Algunos libros para cuando tengas un momento de calma.",
+            "quiet_heading": "Para la semana que empieza",
+            "quiet_text": "Esta semana fue tranquila, y está bien. Aquí tienes algo para cuando tengas un momento.",
+            "weekdays": "L|M|X|J|V|S|D",
+            "goal_line": "Días de lectura: {count} de {goal}",
+            "goal_met": "Alcanzaste tu meta semanal.",
+            "streak_line": "Días seguidos: {streak}",
+            "read_heading": "Lo que leíste",
+            "finished_line": "Terminaste *{title}*.",
+            "milestone_line": "Un hito — libros terminados: {count}",
+            "next_heading": "Tu próximo paso",
+            "continue_label": "Retoma en el capítulo {chapter}",
+            "series_label": "Lee el siguiente volumen",
+            "plan_label": "Continúa el plan",
+            "suggest_label": "Empieza a leer",
+            "new_heading": "Nuevo en {language}",
+            "suggest_heading": "Libros para probar",
+        },
+        "pt": {
+            "subject": "A sua semana no Ochorus",
+            "preheader": "A sua semana de leitura e algo para ler a seguir.",
+            "heading": "A sua semana no Ochorus",
+            "greeting": "Olá {name},",
+            "paragraphs": [
+                "Eis a sua semana de leitura.",
+            ],
+            "cta_label": "Explore a biblioteca",
+            "cta_path": "books",
+            "signoff": "Graça e paz,",
+            "signature": "A equipa do Ochorus",
+            "quiet_subject": "Algo para ler esta semana",
+            "quiet_preheader": "Alguns livros para quando tiver um momento de calma.",
+            "quiet_heading": "Para a semana que começa",
+            "quiet_text": "Esta semana foi tranquila, e não faz mal. Eis algo para quando tiver um momento.",
+            "weekdays": "S|T|Q|Q|S|S|D",
+            "goal_line": "Dias de leitura: {count} de {goal}",
+            "goal_met": "Atingiu a sua meta semanal.",
+            "streak_line": "Dias seguidos: {streak}",
+            "read_heading": "O que leu",
+            "finished_line": "Terminou *{title}*.",
+            "milestone_line": "Um marco — livros terminados: {count}",
+            "next_heading": "O seu próximo passo",
+            "continue_label": "Retome no capítulo {chapter}",
+            "series_label": "Leia o volume seguinte",
+            "plan_label": "Continue o plano",
+            "suggest_label": "Comece a ler",
+            "new_heading": "Novo em {language}",
+            "suggest_heading": "Livros para experimentar",
         },
     },
 }

@@ -168,7 +168,7 @@
 		{:else if query.trim().length < 2}
 			<p class="px-5 py-4 text-small text-muted">{t('search.prompt')}</p>
 		{:else if results.length === 0}
-			<p class="px-5 py-4 text-small text-muted">{t('search.noResults')} “{query.trim()}”</p>
+			<p class="px-5 py-4 text-small text-muted">{t('search.noResults')} <q>{query.trim()}</q></p>
 		{:else}
 			<ul>
 				{#each results as hit (hit.order + '-' + hit.p)}

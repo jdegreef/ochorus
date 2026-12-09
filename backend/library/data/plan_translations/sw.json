@@ -78,7 +78,7 @@
     "title": "Jasiri kwa ajili ya Mungu: Hadithi 24 za Kweli",
     "description": "Majuma matatu na nusu ya hadithi za kweli kwa wasomaji wadogo, moja kila siku: vitabu vyote vinne vya Jasiri kwa ajili ya Mungu — watu ishirini na wanne wa kawaida kutoka kila pembe ya dunia waliomtumaini Mungu wakafanywa jasiri.",
     "note": [
-      "AI-drafted; awaiting native review. The series name is quoted verbatim from the shipped Swahili book titles (\"Jasiri kwa ajili ya Mungu\", Kitabu cha Pili/Tatu/Nne)."
+      "AI-drafted. The series name is quoted verbatim from the shipped Swahili book titles (\"Jasiri kwa ajili ya Mungu\", Kitabu cha Pili/Tatu/Nne)."
     ]
   },
   "waiting-on-god-trust": {
@@ -107,35 +107,35 @@
     "title": "Ibada ya Familia: Safari ya Msafiri",
     "description": "Ibada za familia za dakika tano kwa watoto na watu wazima wanaosoma pamoja nao, kwa takriban usiku wa wiki tatu na nusu. Someni kwa sauti sura moja fupi: kwanza msafiri wa Bunyan katika njia ya kwenda mji wa mbinguni, kisha picha za shambani za Spurgeon. Kila sura inamalizika kwa sala na maswali matatu ya kuzungumza pamoja.",
     "note": [
-      "AI-drafted ahead of the books; awaiting native review. Shipped before the five children's editions are translated into this language so their translation jobs never write this shared file: seed_plans creates the row only once every source book is published here. Like the English, it describes the books rather than quoting their titles, so it cannot disagree with whatever title each edition ships under."
+      "AI-drafted ahead of the books. Shipped before the five children's editions are translated into this language so their translation jobs never write this shared file: seed_plans creates the row only once every source book is published here. Like the English, it describes the books rather than quoting their titles, so it cannot disagree with whatever title each edition ships under."
     ]
   },
   "family-devotions-heroes-who-trusted-god": {
     "title": "Ibada ya Familia: Mashujaa Waliomtumaini Mungu",
     "description": "Wiki tano za ibada za familia za dakika tano: hadithi za kweli za watu watatu waliomtumaini Mungu kwa kila kitu, zikisomwa kwa sauti sura moja fupi kila usiku — George Müller na yatima wake, Hudson Taylor akiwa njiani kwenda China, na Amanda Smith, aliyezaliwa utumwani, aliyeomba apate jozi ya viatu. Kila sura inamalizika kwa sala na maswali matatu ya kuzungumza pamoja.",
     "note": [
-      "AI-drafted ahead of the books; awaiting native review. Shipped before the five children's editions are translated into this language so their translation jobs never write this shared file: seed_plans creates the row only once every source book is published here. Like the English, it describes the books rather than quoting their titles, so it cannot disagree with whatever title each edition ships under."
+      "AI-drafted ahead of the books. Shipped before the five children's editions are translated into this language so their translation jobs never write this shared file: seed_plans creates the row only once every source book is published here. Like the English, it describes the books rather than quoting their titles, so it cannot disagree with whatever title each edition ships under."
     ]
   },
   "family-devotions-talking-with-god": {
     "title": "Ibada ya Familia: Kuzungumza na Mungu Mchana Kutwa",
     "description": "Usiku kumi na mbili wa ibada za familia za dakika tano pamoja na Ndugu Lorenzo, msaidizi wa jikoni asiye na ustadi aliyejifunza kuzungumza na Mungu katikati ya vyungu na sufuria. Someni kwa sauti sura moja fupi: jinsi mti usio na majani wakati wa baridi ulivyomgeuza kwa Mungu, jinsi alivyofanya kila kazi kwa ajili ya upendo wa Mungu, na alichofanya alipokosea. Kila sura inamalizika kwa sala na maswali matatu ya kuzungumza pamoja.",
     "note": [
-      "AI-drafted ahead of the book; awaiting native review. Shipped before the children's Practice of the Presence of God is translated into this language, so that job never writes this shared file: seed_plans creates the row only once the book is published here. Like the English, it describes the book rather than quoting a title that does not exist yet."
+      "AI-drafted ahead of the book. Shipped before the children's Practice of the Presence of God is translated into this language, so that job never writes this shared file: seed_plans creates the row only once the book is published here. Like the English, it describes the book rather than quoting a title that does not exist yet."
     ]
   },
   "family-devotions-brave-and-faithful": {
     "title": "Ibada za familia: jasiri na waaminifu",
     "description": "Wiki tano za ibada fupi za familia za dakika tano: hadithi za kweli za wanawake watatu jasiri, zinazosomwa kwa sauti sura moja fupi kila usiku — Mary Slessor, msichana wa viwandani kutoka Scotland aliyewaokoa watoto mapacha nchini Nigeria; Pandita Ramabai, aliyejenga makao kwa ajili ya wajane na wasichana wa India; na Corrie ten Boom, aliyewaficha majirani zake Wayahudi wakati wa vita na akajifunza kusamehe. Kila sura inaishia kwa sala na maswali matatu ya kuzungumza pamoja.",
     "note": [
-      "AI-drafted ahead of the books; awaiting native review. Shipped before the three children's editions are translated into this language, so those jobs never write this shared file: seed_plans creates the row only once all three books are published here. Like the English, it describes the books rather than quoting titles that do not exist yet."
+      "AI-drafted ahead of the books. Shipped before the three children's editions are translated into this language, so those jobs never write this shared file: seed_plans creates the row only once all three books are published here. Like the English, it describes the books rather than quoting titles that do not exist yet."
     ]
   },
   "family-devotions-boy-from-osogun": {
     "title": "Ibada ya Familia: Mvulana wa Osogun",
     "description": "Usiku kumi na mbili wa ibada za familia za dakika tano pamoja na Samuel Ajayi Crowther, mvulana Myoruba aliyeuzwa kama mtumwa, naye alikua akawapa watu wake Biblia katika lugha yao wenyewe. Someni kwa sauti sura moja fupi: meli ya watumwa iliyosimamishwa baharini, siku alipompata tena mama yake, Sala ya Bwana kwa Kiyoruba mbele ya Malkia, na watumwa wema waliomlisha alipokuwa mateka. Kila sura inamalizika kwa sala na maswali matatu ya kuzungumza pamoja.",
     "note": [
-      "AI-drafted with the book, job #5421; awaiting native review. The title quotes the Swahili edition's first chapter, «Mvulana wa Osogun» (samuel-ajayi-crowther-a-life-children.sw, chapter 1), as the English plan quotes “The Boy from Osogun”; the description's framing (“Usiku kumi na mbili wa ibada za familia za dakika tano… Kila sura inamalizika kwa sala na maswali matatu ya kuzungumza pamoja”) matches family-devotions-talking-with-god so the family-devotions shelf reads as one voice. «Sala ya Bwana» and «Malkia» follow the edition's chapter 8."
+      "AI-drafted with the book, job #5421. The title quotes the Swahili edition's first chapter, «Mvulana wa Osogun» (samuel-ajayi-crowther-a-life-children.sw, chapter 1), as the English plan quotes “The Boy from Osogun”; the description's framing (“Usiku kumi na mbili wa ibada za familia za dakika tano… Kila sura inamalizika kwa sala na maswali matatu ya kuzungumza pamoja”) matches family-devotions-talking-with-god so the family-devotions shelf reads as one voice. «Sala ya Bwana» and «Malkia» follow the edition's chapter 8."
     ]
   },
   "new-to-the-faith": {
@@ -239,5 +239,92 @@
   "cheque-book-year": {
     "title": "Mwaka Mmoja na Kitabu cha Hundi cha Benki ya Imani",
     "description": "Ahadi za kila siku za Charles Spurgeon: ahadi moja ya Mungu kwa kila siku ya mwaka, pamoja na neno fupi la jinsi ya kuipokea kwa imani. Anza siku yoyote: siku ya kwanza ni somo la tarehe 1 Januari, na kila siku inayofuata huchukua somo linalofuata. Dakika moja au mbili kwa siku."
+  },
+  "diary-of-an-old-soul-year": {
+    "title": "Mwaka Mmoja na Shajara ya Nafsi Kongwe",
+    "description": "Kitabu cha maombi ya kishairi cha George MacDonald: ubeti mmoja wa mistari saba kwa kila siku ya mwaka. Anza siku yoyote: siku ya kwanza ni somo la tarehe 1 Januari, na kila siku inayofuata huchukua somo linalofuata. Dakika moja ya kusoma, na siku nzima ya kuubeba.",
+    "note": ["Year plan backed by diary-of-an-old-soul.sw (Shajara ya Nafsi Kongwe, PQ batch 2026-12-06, job #10985). AI-drafted."]
+  },
+  "john-in-21-days": {
+    "title": "Injili ya Yohana kwa Siku 21",
+    "description": "Wiki tatu pamoja na Injili ya nne katika Open Word Bible, sura moja kila siku: Neno aliyefanyika mwili, ishara saba, maneno ya “Mimi ndimi”, maagano marefu katika chumba cha juu, msalaba kama saa ya utukufu, na kifungua kinywa kando ya ziwa.",
+    "note": [
+      "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible, build_owb_book --language sw): nukuu za Zaburi 1:1 na 150:6 ni maneno ya owb-sw."
+    ]
+  },
+  "psalms-in-150-days": {
+    "title": "Zaburi kwa Siku 150",
+    "description": "Zaburi moja kila siku kwa miezi mitano katika Open Word Bible, zikiwa zimepangwa mstari kwa mstari: kitabu cha sala cha Biblia yenyewe, cha sifa na maombolezo, cha kutumaini na kushukuru, kuanzia “Ana heri kweli mtu” hadi “Kila kiumbe kinachopumua na kimsifu BWANA!”",
+    "note": [
+      "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible, build_owb_book --language sw): nukuu za Zaburi 1:1 na 150:6 ni maneno ya owb-sw."
+    ]
+  },
+  "proverbs-in-a-month": {
+    "title": "Mithali kwa Mwezi Mmoja",
+    "description": "Sura moja ya Mithali kwa kila siku ya mwezi katika Open Word Bible: sura thelathini na moja za hekima kwa maisha ya kila siku, kuanzia kumcha BWANA kama mwanzo wa maarifa hadi mwanamke mwema.",
+    "note": [
+      "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible, build_owb_book --language sw): nukuu za Zaburi 1:1 na 150:6 ni maneno ya owb-sw."
+    ]
+  },
+  "advent-in-scripture": {
+    "title": "Majilio katika Maandiko",
+    "description": "Siku ishirini na tano kuanzia tarehe 1 Desemba hadi Siku ya Krismasi, sura moja kila siku katika Open Word Bible. Kwanza zinakuja ahadi: nyoka aliyepondwa, baraka kwa Abrahamu, nyota itokayo kwa Yakobo, kiti cha enzi cha milele cha Daudi, na mtoto, mtumishi na nuru ya Isaya, pamoja na Chipukizi la Yeremia, Bethlehemu ya Mika na mjumbe wa Malaki. Kisha Neno aliyefanyika mwili, Gabrieli na Mariamu, ndoto ya Yusufu, kuzaliwa usiku wa kuamkia Krismasi na wenye hekima Siku ya Krismasi. Takriban dakika tatu kwa siku.",
+    "note": [
+      "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible, build_owb_book --language sw): nukuu za Zaburi 1:1 na 150:6 ni maneno ya owb-sw."
+    ]
+  },
+  "lent-the-road-to-the-cross": {
+    "title": "Kwaresima: Njia ya Msalaba",
+    "description": "Masomo arobaini kwa siku arobaini za Kwaresima katika Open Word Bible. Kuanzia Jumatano ya Majivu, kusoma Jumatatu hadi Jumamosi na kupumzika Jumapili; Ijumaa Kuu na Jumamosi Kuu zina sura zake. Kuanzia mwito wa kurudi kwa moyo wote, kupitia mwanakondoo, Pasaka na mtumishi anayeteseka, hadi Yesu akielekeza uso wake Yerusalemu; Mateso katika Mathayo, Marko na Luka; kile ambacho msalaba ulitimiza, katika Waebrania, Warumi, Wafilipi na Petro; na Wiki Takatifu siku kwa siku katika Yohana. Takriban dakika tano kwa siku.",
+    "note": [
+      "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible, build_owb_book --language sw): nukuu za Zaburi 1:1 na 150:6 ni maneno ya owb-sw."
+    ]
+  },
+  "easter-the-risen-lord": {
+    "title": "Pasaka: Bwana Aliyefufuka",
+    "description": "Siku nane kuanzia Jumapili ya Pasaka hadi Jumapili inayofuata, sura moja ya ufufuo kila siku katika Open Word Bible: kaburi tupu na Mariamu bustanini, njia ya Emau, agizo kuu, kijana kaburini, kifungua kinywa kando ya ziwa, Paulo kuhusu malimbuko ya wafu, ubatizo katika uzima mpya, na Aliye hai kati ya vinara. Takriban dakika nne kwa siku.",
+    "note": [
+      "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible, build_owb_book --language sw): nukuu za Zaburi 1:1 na 150:6 ni maneno ya owb-sw."
+    ]
+  },
+  "the-story-of-the-bible": {
+    "title": "Hadithi ya Biblia",
+    "description": "Miezi miwili katika hadithi moja ambayo Biblia nzima inaisimulia, sura moja kila siku katika Open Word Bible: uumbaji na anguko, ahadi kwa Abrahamu, Pasaka na bahari, sheria na nchi, Daudi na ahadi ya mfalme, manabii, uhamisho na kurudi; kisha Yesu akizaliwa, akifundisha, akisulubiwa na kufufuka, Roho akimiminwa juu ya kanisa, na uumbaji mpya ambapo Mungu anakaa na watu wake. Sura sitini muhimu, takriban dakika nne kila moja.",
+    "note": [
+      "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible, build_owb_book --language sw): nukuu za Zaburi 1:1 na 150:6 ni maneno ya owb-sw."
+    ]
+  },
+  "bible-in-a-year": {
+    "title": "Biblia kwa Mwaka Mmoja",
+    "description": "Biblia nzima katika Open Word Bible, kuanzia Mwanzo hadi Ufunuo kwa mpangilio: sura zote 1,189 kwa siku 365. Siku nyingi ni sura mbili hadi nne, takriban dakika kumi, zimegawanywa ili kila siku iwe na urefu unaofanana na ibaki katika kitabu kimoja; Zaburi huja kadhaa kwa pamoja na nyaraka fupi zaidi zina siku yake. Kupitia sheria na historia, washairi na manabii, Injili, nyaraka na uumbaji mpya.",
+    "note": [
+      "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible, build_owb_book --language sw): nukuu za Zaburi 1:1 na 150:6 ni maneno ya owb-sw."
+    ]
+  },
+  "new-testament-in-90-days": {
+    "title": "Agano Jipya kwa Siku 90",
+    "description": "Agano Jipya lote katika Open Word Bible, kuanzia Mathayo hadi Ufunuo kwa mpangilio: sura zote 260 kwa siku 90. Siku nyingi ni sura mbili hadi nne, takriban dakika kumi, zimegawanywa ili kila siku iwe na urefu unaofanana na ibaki katika kitabu kimoja; nyaraka fupi zaidi zina siku yake. Kupitia Injili nne, siku za kwanza za kanisa katika Matendo, nyaraka za Paulo na mitume, na mbingu mpya na nchi mpya.",
+    "note": [
+      "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible, build_owb_book --language sw): nukuu za Zaburi 1:1 na 150:6 ni maneno ya owb-sw."
+    ]
+  },
+  "new-testament-gospels-woven": {
+    "title": "Agano Jipya kwa Mwaka Mmoja: Injili Zikienea Mwaka Mzima",
+    "description": "Agano Jipya lote katika Open Word Bible, sura moja kwa siku, siku tano kwa wiki: sura 260 zinajaza mwaka mzima na kuacha mwisho wa wiki kwa kufidia siku zilizopita. Kila Injili inafungua sehemu ya mwaka na nyaraka zinaifuata, hivyo maisha ya Yesu hayako mbali zaidi ya miezi michache. Takriban dakika nne kwa siku.",
+    "note": [
+      "Mipango ya kusoma Biblia kwa Kiswahili (Open Word Bible): majina ya vitabu kama matoleo ya owb-sw yanavyoyaita. AI-drafted."
+    ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "Siku Kumi na Mbili za Krismasi",
+    "description": "Siku kumi na mbili, kuanzia siku ya Krismasi hadi mkesha wa Epifania, pamoja na Athanasius, ukisoma kitabu kizima cha Kuhusu Kufanyika Mwili sehemu chache kila siku: kwa nini Neno aliuumba ulimwengu, jinsi tulivyoanguka katika mauti, kwa nini Mungu mwenyewe alipaswa kuja, msalaba na kaburi tupu, yale manabii waliyotabiri, na jibu kwa wanaodhihaki. Anza tarehe 25 Desemba. Takriban dakika kumi kwa siku."
+  },
+  "week-of-prayer-for-unity": {
+    "title": "Juma la Maombi kwa ajili ya Umoja wa Wakristo",
+    "description": "Siku nane za maombi pamoja na Andrew Murray, kwa ajili ya juma la tarehe 18 hadi 25 Januari ambapo Wakristo kila mahali huomba kwa ajili ya umoja ambao Kristo aliuomba, kutoka Pamoja na Kristo katika Shule ya Maombi: sala aliyotufundisha kuomba pamoja, maombi na upendo, nguvu ya maombi ya pamoja, kuombea watenda kazi, Roho anayeomba ndani yetu, Kristo mwombezi wetu na kuhani mkuu, na huduma ya maombezi. Takriban dakika kumi kwa siku."
+  },
+  "holy-week-day-by-day": {
+    "title": "Juma Kuu, Siku kwa Siku",
+    "description": "Siku saba, kuanzia Jumapili ya Matawi hadi Jumamosi Kuu, sura moja ya Injili kila siku katika Open Word Bible, kila moja siku ile ilipotukia: Mfalme anaingia Yerusalemu, hekalu linatakaswa na mtini unanyauka, maswali katika nyua za hekalu, kupakwa mafuta huko Bethania na bei ya usaliti, kuoshwa miguu kwa wanafunzi, msalaba, na Sabato ndefu kaburini. Anza Jumapili ya Matawi. Takriban dakika tano kwa siku."
   }
 }

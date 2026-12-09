@@ -20,7 +20,8 @@ unique, so a build that runs twice makes one).
   published after it was switched on are announced, so turning it on doesn't
   mail the back catalogue.
 
-Each is off until an admin switches it on (:class:`AutoEmailConfig`). With
+Both are switched off for now (``emails/retired.py``): nothing is built, whatever
+the admin switch says. Otherwise each is off until an admin switches it on (:class:`AutoEmailConfig`). With
 ``require_approval`` (the default) a build is a DRAFT carrying the time it is
 meant for, and goes out only when an admin schedules it; without, it is
 SCHEDULED at once. The words around the library picks are app copy, one block
@@ -41,6 +42,7 @@ from library.languages import live_codes
 from . import copy as copy_mod
 from .blocks import BlockType
 from .models import AutoEmail, AutoEmailConfig, Broadcast, BroadcastStatus
+from .retired import is_retired
 
 #: The digest's sections, in the order they appear. Each can be switched off.
 SECTIONS = ("letter", "continue", "new", "quote", "plan")
@@ -100,7 +102,7 @@ def digest_key(send_at: datetime) -> str:
 _WORK_MODELS = ((BlockType.BOOK, "Book"), (BlockType.SERMON, "Sermon"))
 
 
-def _published_after(code: str, since: datetime, until: datetime, limit: int) -> list[tuple]:
+def published_after(code: str, since: datetime, until: datetime, limit: int) -> list[tuple]:
     """``(created_at, kind, slug)`` for the books and sermons published in
     ``code`` after ``since`` and up to ``until``, oldest first, at most ``limit``.
 
@@ -122,10 +124,10 @@ def _published_after(code: str, since: datetime, until: datetime, limit: int) ->
     return sorted(rows)[:limit]
 
 
-def _new_works(code: str, since: datetime, until: datetime, limit: int) -> list[dict]:
+def new_works(code: str, since: datetime, until: datetime, limit: int) -> list[dict]:
     """Library blocks for the works published in ``code`` after ``since``, books
     first, oldest first."""
-    rows = _published_after(code, since, until, limit)
+    rows = published_after(code, since, until, limit)
     order = {kind: i for i, (kind, _) in enumerate(_WORK_MODELS)}
     rows.sort(key=lambda r: (order[r[1]], r[0], r[2]))
     return [{"type": kind, "slug": slug, "label": ""} for _, kind, slug in rows]
@@ -181,7 +183,7 @@ def _opening(text: dict) -> list[dict]:
     ]
 
 
-def _closing(text: dict) -> list[dict]:
+def closing(text: dict) -> list[dict]:
     return [
         {"type": BlockType.BUTTON, "label": text["cta_label"], "path": text["cta_path"]},
         {"type": BlockType.TEXT, "text": f"{text['signoff']}\n{text['signature']}"},
@@ -203,7 +205,7 @@ def digest_content(
 
     picks: list[dict] = []
     if on("new"):
-        new = _new_works(code, since, until, NEW_LIMIT)
+        new = new_works(code, since, until, NEW_LIMIT)
         if new:
             picks += [{"type": BlockType.HEADING, "text": text["new_heading"]}, *new]
     if on("quote") and (quote := _quote(code, turn)):
@@ -227,14 +229,14 @@ def digest_content(
                 "label": text["continue_label"],
             }
         )
-    blocks += [*picks, *_closing(text)]
+    blocks += [*picks, *closing(text)]
     return {
         "subject": text["subject"],
         "content": {"preheader": text["preheader"], "blocks": blocks},
     }
 
 
-def _language_name(code: str) -> str:
+def language_name(code: str) -> str:
     name = language_entry(code).get("native_name") or code
     return name.lower() if code in _LOWERCASE_LANGUAGE_NAMES else name
 
@@ -244,7 +246,7 @@ def new_in_language_content(code: str, works: list[dict]) -> dict | None:
     text = _copy(AutoEmail.NEW_IN_LANGUAGE, code)
     if text is None or not works:
         return None
-    language = _language_name(code)
+    language = language_name(code)
     text = {
         k: [p.replace("{language}", language) for p in v]
         if isinstance(v, list)
@@ -255,7 +257,7 @@ def new_in_language_content(code: str, works: list[dict]) -> dict | None:
         "subject": text["subject"],
         "content": {
             "preheader": text["preheader"],
-            "blocks": [*_opening(text), *works, *_closing(text)],
+            "blocks": [*_opening(text), *works, *closing(text)],
         },
     }
 
@@ -296,7 +298,10 @@ def build_digest(now: datetime | None = None, *, force: bool = False) -> Broadca
     """Build the next digest if it is due and not built yet.
 
     ``force`` builds it now whatever the date or switch — the admin's "build a
-    draft now", which always waits for approval."""
+    draft now", which always waits for approval. Never while the digest is
+    switched off (emails/retired.py)."""
+    if is_retired(AutoEmail.DIGEST):
+        return None
     now = now or timezone.now()
     config = AutoEmailConfig.get(AutoEmail.DIGEST)
     if not (config.enabled or force):
@@ -343,7 +348,10 @@ def _last_new_in_language(code: str) -> Broadcast | None:
 
 
 def build_new_in_language(now: datetime | None = None) -> list[Broadcast]:
-    """Build each language's "new in your language" email that is due."""
+    """Build each language's "new in your language" email that is due (none
+    while it is switched off, emails/retired.py)."""
+    if is_retired(AutoEmail.NEW_IN_LANGUAGE):
+        return []
     now = now or timezone.now()
     config = AutoEmailConfig.get(AutoEmail.NEW_IN_LANGUAGE)
     if not config.enabled or config.enabled_at is None:
@@ -359,7 +367,7 @@ def build_new_in_language(now: datetime | None = None) -> list[Broadcast]:
         since = config.enabled_at
         if code in cursor:
             since = max(since, datetime.fromisoformat(cursor[code]))
-        rows = _published_after(code, since, now, NEW_IN_LANGUAGE_LIMIT)
+        rows = published_after(code, since, now, NEW_IN_LANGUAGE_LIMIT)
         if not rows or now - rows[0][0] < NEW_BATCH_WAIT:
             continue
         works = [{"type": kind, "slug": slug, "label": ""} for _, kind, slug in rows]

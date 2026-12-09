@@ -97,10 +97,9 @@
 				{#if item.status === 'reading'}
 					<span class="ribbon" aria-hidden="true"></span>
 				{:else if item.status === 'finished'}
-					<span
-						class="absolute bottom-1.5 end-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-gold text-accent-contrast shadow"
-						aria-hidden="true"
-					>
+					<!-- Finished: a wax seal pressed on the cover's corner, the same wax
+					     as the reading seals (cover ideas #30), with the check struck in it. -->
+					<span class="finished-seal" aria-hidden="true">
 						<Icon name="check" size={14} />
 					</span>
 				{/if}
@@ -156,8 +155,7 @@
 					</div>
 				{:else}
 					<div class="text-micro text-muted">
-						{book.chapter_count}
-						{i18n.tn(book.chapter_count, 'book.chapterOne', 'book.chaptersMany')}{#if book.word_count}<span
+						{i18n.count(book.chapter_count, 'book.chapterOne', 'book.chaptersMany')}{#if book.word_count}<span
 								class="opacity-50"
 							>
 								· </span
@@ -274,5 +272,24 @@
 	}
 	.label {
 		padding: 0.6rem clamp(0.4rem, 1.4vw, 0.9rem) 0;
+	}
+	.finished-seal {
+		position: absolute;
+		inset-block-end: 0.375rem;
+		inset-inline-end: 0.375rem;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 1.75rem;
+		height: 1.75rem;
+		/* Not a perfect disc: wax spreads unevenly under the seal. */
+		border-radius: 52% 48% 50% 46% / 47% 53% 47% 53%;
+		background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--wax-oxblood) 70%, white), var(--wax-oxblood) 62%);
+		color: var(--wax-ink);
+		box-shadow:
+			inset 0 -2px 3px rgb(0 0 0 / 0.35),
+			0 1px 3px rgb(0 0 0 / 0.35);
+		/* tilt-ok: a wax seal pressed on by hand, not a book. */
+		rotate: -8deg;
 	}
 </style>

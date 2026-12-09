@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { coverTitle, editionOf } from './coverTitle';
+import { coverTitle, editionOf, phrases } from './coverTitle';
 
 describe('coverTitle', () => {
 	const title = 'Rooted – 30 Days with God for Youth – Book 1';
@@ -44,5 +44,19 @@ describe('editionOf', () => {
 			words: 'Faith (and Works) for Today',
 			edition: null
 		});
+	});
+});
+
+describe('phrases', () => {
+	it('cuts a Japanese title after its particles, never inside a word', () => {
+		expect(phrases('キリストにとどまれ', 'ja')).toEqual(['キリストに', 'とどまれ']);
+		expect(phrases('アマンダ・スミスの物語', 'ja')).toEqual(['アマンダ・', 'スミスの', '物語']);
+	});
+	it('keeps a particle with the word before it', () => {
+		expect(phrases('神の御子との交わり', 'ja')).toEqual(['神の', '御子との', '交わり']);
+	});
+	it('leaves every other language whole', () => {
+		expect(phrases('식탁에서 누리는 잔치', 'ko')).toEqual(['식탁에서 누리는 잔치']);
+		expect(phrases('Holiness', 'en')).toEqual(['Holiness']);
 	});
 });

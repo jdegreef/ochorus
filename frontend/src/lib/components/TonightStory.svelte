@@ -7,6 +7,8 @@
 	import { dayIndex } from '$lib/quoteText';
 	import type { HubPerson } from '$lib/library-public';
 	import Portrait from '$lib/components/Portrait.svelte';
+	import { tableQuestion } from '$lib/tableQuestions';
+	import { lang } from '$lib/lang.svelte';
 
 	/**
 	 * "Tonight's story": one true story a day from the people strip, for a
@@ -25,6 +27,20 @@
 		at = dayIndex(new Date(), people.length);
 	});
 	const p = $derived(people[at % Math.max(people.length, 1)]);
+	// The story's question for the table, where this language has one. Its
+	// language file loads on demand, so the question fills in after mount.
+	let ask = $state<string | null>(null);
+	$effect(() => {
+		const book = p?.book;
+		const chapter = p?.chapter;
+		const language = lang.current;
+		let live = true;
+		ask = null;
+		if (book && chapter) tableQuestion(book, chapter, language).then((q) => live && (ask = q));
+		return () => {
+			live = false;
+		};
+	});
 </script>
 
 {#if p}
@@ -40,10 +56,11 @@
 			class="size-20 shrink-0 sm:size-24"
 			initialsClass="text-h3"
 		/>
-		<div class="min-w-0 flex-1">
+		<div class="body">
 			<h2 id="tonight-heading" class="eyebrow label">{t('audience.tonightStory')}</h2>
 			<p class="name font-display" dir="auto">{p.name}</p>
 			<p class="hook" dir="auto">{p.hook}</p>
+			{#if ask}<p class="ask" dir="auto"><span class="ask-label">{t('reader.tableQuestion')}:</span> {ask}</p>{/if}
 		</div>
 		<div class="cta">
 			<a href={localizeHref(bookChapterPath(p.book, p.chapter, false))} class="btn btn-solid">{t('audience.readTonight')}</a>
@@ -83,6 +100,13 @@
 		box-shadow: 0 0 40px rgb(243 226 169 / 0.35);
 		opacity: 0.85;
 	}
+	/* The words take a line of their own on a phone. With a bare flex-1 (basis
+	   0) the row never wraps, so the portrait and the button squeezed the
+	   title into a one-word column. */
+	.body {
+		flex: 1 1 100%;
+		min-width: 0;
+	}
 	.label {
 		color: #f3e2a9;
 	}
@@ -95,6 +119,15 @@
 	.hook {
 		margin-top: 0.15rem;
 		color: rgb(245 241 230 / 0.82);
+	}
+	.ask {
+		margin-top: 0.5rem;
+		font-size: var(--fs-small);
+		color: rgb(245 241 230 / 0.82);
+	}
+	.ask-label {
+		color: #f3e2a9;
+		font-weight: 600;
 	}
 	.cta {
 		position: relative;
@@ -113,8 +146,17 @@
 	}
 	@media (min-width: 640px) {
 		.tonight {
-			flex-wrap: nowrap;
 			padding: 1.5rem 2rem;
+		}
+	}
+	/* Side by side only once the row has room for a readable measure beside
+	   the portrait and the button. */
+	@media (min-width: 900px) {
+		.tonight {
+			flex-wrap: nowrap;
+		}
+		.body {
+			flex-basis: 0;
 		}
 	}
 </style>

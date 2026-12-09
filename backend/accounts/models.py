@@ -122,6 +122,12 @@ class UserProfile(models.Model):
     # created before this existed stays blank until its owner signs in again.
     timezone = models.CharField(max_length=40, blank=True, default="")
 
+    # The weekly reading goal: "read on N days a week" (1–7), set on the
+    # dashboard. Null until the reader's device first sends one — then that
+    # device's goal is uploaded rather than replaced by a default (the same
+    # "never saved" rule as ``palette``). Range 1–7, as readingGoal.svelte.ts.
+    weekly_goal = models.PositiveSmallIntegerField(null=True, blank=True)
+
     # Which logged-out sign-up band drove this account — the home page's A/B +
     # targeted sign-up prompt (see SIGNUP_VARIANTS). Captured from the JWT's
     # ``user_metadata.signup_variant`` at profile CREATION only (a create-only
@@ -135,6 +141,17 @@ class UserProfile(models.Model):
     # range counts (signups_7d/30d) filter on it.
     created_at = models.DateTimeField(auto_now_add=True, db_index=True)
     updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        constraints = [
+            # The SQL editor and scripts write here too, so the range lives in
+            # the DB, not only in the profile API's clamp.
+            models.CheckConstraint(
+                condition=models.Q(weekly_goal__isnull=True)
+                | models.Q(weekly_goal__gte=1, weekly_goal__lte=7),
+                name="userprofile_weekly_goal_1_to_7",
+            ),
+        ]
 
     def __str__(self) -> str:
         return self.display_name or self.email or str(self.supabase_uid)
@@ -156,7 +173,6 @@ class AdminCapability(models.TextChoices):
     REPORTING = "reporting", "Reporting & analytics"
     USERS = "users", "User analytics (PII)"
     AUDIT = "audit", "Content audit & quality"
-    REVIEW = "review", "Content review"
     PUBLISH = "publish", "Publishing & imports"
     TRANSLATE = "translate", "Translation queue"
     CONTENT_EDIT = "content_edit", "Content-edit queue"
@@ -201,7 +217,7 @@ class AdminGrant(models.Model):
     person has ever signed in (there is no local ``User``/``UserProfile`` row
     until then) and activates when that *verified* account authenticates. The
     unit is ``(email, capability) → verb`` over a language scope; a named role
-    (Contributor, Reviewer) is just a bundle of these rows applied together (see
+    (Contributor, Language admin) is just a bundle of these rows applied together (see
     the ``admin_grants`` command) — the rows are the truth, the role is a label.
     """
 

@@ -29,9 +29,11 @@ import type { Entry, SitemapData } from './sitemap';
 // English books, empty unless a test fills it (most cases want the Swahili-only
 // library below); reset by each such test.
 const english = vi.hoisted(() => ({ books: [] as unknown[] }));
-// Whether the Swahili Humility is a REVIEWED translation; unreviewed unless a
-// test says so, reset by each such test.
-const swahili = vi.hoisted(() => ({ reviewed: false }));
+// Whether the Swahili Humility was WRITTEN in Swahili (public_domain); an AI
+// translation unless a test says so, reset by each such test.
+const swahili = vi.hoisted(() => ({ original: false, bible: [] as unknown[] }));
+// English sermons, empty unless a test fills it; reset by each such test.
+const englishSermons = vi.hoisted(() => ({ rows: [] as unknown[] }));
 
 vi.mock('$lib/advertised-locales', () => ({
 	ADVERTISED_LOCALES: ['en', 'es', 'sw'],
@@ -66,13 +68,12 @@ vi.mock('$lib/library-public', () => {
 		// they have something".
 		listAuthors: async (l = 'en') =>
 			l === 'en' ? [author('andrew-murray'), author('e-m-bounds')] : [],
-		// Humility also has a reviewed two-chapter Modern English edition; a
-		// second modern edition is still unreviewed.
+		// Two Modern English editions — never listed while MODERN_EDITIONS_INDEXED is off.
 		listBooks: async (l = 'en') =>
 			l === 'en-modern'
 				? [
-						{ slug: 'humility', chapter_count: 2, updated_at: '2026-09-10T10:00:00Z', source_type: 'ai_reviewed' },
-						{ slug: 'unreviewed', chapter_count: 3, updated_at: '2026-09-10T10:00:00Z', source_type: 'ai_unreviewed' }
+						{ slug: 'humility', chapter_count: 2, updated_at: '2026-09-10T10:00:00Z', source_type: 'ai_translation' },
+						{ slug: 'grace', chapter_count: 3, updated_at: '2026-09-10T10:00:00Z', source_type: 'ai_translation' }
 					]
 				: l === 'sw'
 				? [
@@ -81,7 +82,7 @@ vi.mock('$lib/library-public', () => {
 							chapter_count: 2,
 							author: author('andrew-murray'),
 							updated_at: '2026-08-25T10:00:00Z',
-							source_type: swahili.reviewed ? 'ai_reviewed' : 'ai_unreviewed',
+							source_type: swahili.original ? 'public_domain' : 'ai_translation',
 							topics: [{ slug: 'prayer', title: 'Maombi' }],
 							series: { slug: 'rooted', title: 'Rooted', position: 1, total: 2 }
 						},
@@ -91,7 +92,8 @@ vi.mock('$lib/library-public', () => {
 							updated_at: '2026-09-02T10:00:00Z',
 							topics: [],
 							series: null
-						}
+						},
+						...swahili.bible
 					]
 				: l === 'en'
 					? english.books
@@ -106,9 +108,9 @@ vi.mock('$lib/library-public', () => {
 		listQuoteAuthors: empty,
 		listQuoteTopics: empty,
 		listQuoteTopicPages: empty,
-		// Swahili has the Bible series; English and Spanish have none.
+		// Swahili has the Bible series (and the hub); English and Spanish have none.
 		listSeries: async (l = 'en') => (l === 'sw' ? [{ slug: 'rooted' }, { slug: 'the-bible' }] : []),
-		listSermons: empty,
+		listSermons: async (l = 'en') => (l === 'en' ? englishSermons.rows : []),
 		// Indexable in Swahili; on the Spanish shelf but below the API's works
 		// floor, so served there yet not advertised.
 		listTopics: async (l = 'en') =>
@@ -257,7 +259,7 @@ describe('sections', () => {
 	// still selects the chapters that locale has — so the reversal stays cheap.
 	it('still resolves a chapter section to that locale, and a type section to none', () => {
 		expect(sectionLocale('chapters-sw')).toBe('sw');
-		expect(sectionLocale('books')).toBeUndefined();
+		expect(sectionLocale('modern')).toBeUndefined();
 	});
 
 	it('still selects only the chapters a locale actually has', () => {
@@ -280,11 +282,32 @@ describe('sections', () => {
 		expect(sectionLocale('modern')).toBeUndefined();
 	});
 
-	it('gives the Bible’s chapters their own section, carrying only English', () => {
-		const d = data({ bible: [entry({ en: '/books/psalms/24/' })] });
-		expect(sections()).toContain('bible');
-		expect(sectionEntries(d, 'bible')).toHaveLength(1);
-		expect(sectionLocale('bible')).toBeUndefined();
+	it('splits books, the Bible, sermons and authors into one child per language', () => {
+		// Search Console reports indexing per sitemap: a mixed-language child
+		// can't say whether the Spanish shelf is indexing.
+		for (const type of ['books', 'bible', 'sermons', 'authors']) {
+			expect(sections()).not.toContain(type);
+			for (const l of ['en', 'es', 'sw']) expect(sections()).toContain(`${type}-${l}`);
+		}
+		const both = entry({ en: '/books/psalms/23/', sw: '/books/psalms/23/' });
+		const d = data({ bible: [both, entry({ en: '/books/psalms/24/' })] });
+		expect(sectionEntries(d, 'bible-en')).toHaveLength(2);
+		expect(sectionEntries(d, 'bible-sw')).toEqual([both]);
+		expect(sectionEntries(d, 'bible-es')).toEqual([]);
+		expect(sectionLocale('bible-sw')).toBe('sw');
+		expect(sectionLocale('books-es')).toBe('es');
+	});
+
+	it('claims only its own language’s URLs but keeps every alternate', () => {
+		const both = entry({ en: '/books/humility/', sw: '/books/humility/' });
+		const xml = urlsetXml([both], sectionLocale('books-sw'));
+		expect([...xml.matchAll(/<loc>/g)]).toHaveLength(1);
+		expect(xml).toContain(`<loc>${loc('sw', '/books/humility/')}</loc>`);
+		expect(xml).toContain('hreflang="en"');
+	});
+
+	it('refuses a per-language child for a language that is not advertised', () => {
+		expect(sectionEntries(data(), 'books-zz')).toBeNull();
 	});
 
 	it('gives the leader’s guides their own section', () => {
@@ -368,31 +391,26 @@ describe('build() chapter entries', () => {
 		expect(openings).toEqual([]);
 	});
 
-	it('advertises a translated edition’s opening chapter once it is reviewed', async () => {
-		swahili.reviewed = true;
+	it('advertises a non-English edition’s chapters when it was written in that language', async () => {
+		swahili.original = true;
 		try {
 			const { chapters, openings } = await sitemapData();
 			expect(openings.map((e) => [...e.byLocale])).toEqual([[['sw', '/books/humility/1/']]]);
 			expect(openings[0].lastmods?.get('sw')).toBe('2026-08-25T10:00:00Z');
-			// Only that edition: the other Swahili book is still unreviewed.
+			// Only that edition: the other Swahili book is an AI translation.
 			expect(chapters.map((e) => [...e.byLocale])).toEqual([
 				[['sw', '/books/humility/1/']],
 				[['sw', '/books/humility/2/']]
 			]);
 		} finally {
-			swahili.reviewed = false;
+			swahili.original = false;
 		}
 	});
 
-	it('lists every chapter of a REVIEWED Modern English edition at its own address', async () => {
-		// The unreviewed edition is AI text no person has approved: like an
-		// unreviewed translation, it is never advertised.
+	it('lists no Modern English chapter while MODERN_EDITIONS_INDEXED is off', async () => {
+		// AI-rewritten text, held to the same rule as an AI translation's chapters.
 		const { modern } = await sitemapData();
-		expect(modern.map((e) => [...e.byLocale])).toEqual([
-			[['en', '/books/humility/modern/1/']],
-			[['en', '/books/humility/modern/2/']]
-		]);
-		expect(modern[0].lastmod).toBe('2026-09-10T10:00:00Z');
+		expect(modern).toEqual([]);
 	});
 
 	it('lists every chapter of a Bible book past its opening, and no other book’s', async () => {
@@ -413,6 +431,30 @@ describe('build() chapter entries', () => {
 			expect(openings.map((e) => e.byLocale.get('en'))).toContain('/books/psalms/introduction/');
 		} finally {
 			english.books = [];
+			resetSitemapData();
+		}
+	});
+
+	it('lists a translated Bible’s chapters though the edition is an AI translation, but not its introduction', async () => {
+		// Past the introduction a Bible chapter is the Open Word Bible's own text
+		// in that language, not an AI translation, so the review gate that keeps
+		// other translated chapters out doesn't apply. The AI-written introduction
+		// (chapter 1) stays gated.
+		const bible = { slug: 'the-bible', title: 'Biblia', position: 19, total: 66 };
+		swahili.bible = [
+			{ slug: 'psalms', chapter_count: 3, series: bible, source_type: 'ai_translation', updated_at: '2026-11-02T00:00:00Z', topics: [], author: { slug: 'open-word-bible', name: 'Open Word Bible' } }
+		];
+		resetSitemapData();
+		try {
+			const { bible: listed, openings } = await sitemapData();
+			expect(listed.map((e) => [...e.byLocale])).toEqual([
+				[['sw', '/books/psalms/1/']],
+				[['sw', '/books/psalms/2/']]
+			]);
+			expect(listed[0].lastmods?.get('sw')).toBe('2026-11-02T00:00:00Z');
+			expect(openings).toEqual([]);
+		} finally {
+			swahili.bible = [];
 			resetSitemapData();
 		}
 	});
@@ -577,18 +619,78 @@ describe('build() the Bible hub', () => {
 	beforeEach(() => resetSitemapData());
 
 	it('lists /bible/ only where the series has books AND the chrome links it', async () => {
-		// The mock gives the series to Swahili alone, which is not in
-		// BIBLE_LOCALES: nothing links /sw/bible/, so the crawl would never
-		// prerender it, and the sitemap must not advertise it.
-		const bible = (await sitemapData()).pages.find((e) =>
-			[...e.byLocale.values()].includes('/bible/')
-		);
-		expect(bible).toBeUndefined();
-		// Nor the story page the hub links, which lives where the hub does.
-		const story = (await sitemapData()).pages.find((e) =>
-			[...e.byLocale.values()].includes('/bible/story/')
-		);
-		expect(story).toBeUndefined();
+		// The mock gives the series to Swahili alone. Swahili is in
+		// BIBLE_LOCALES, so the hub and the pages it links are listed there;
+		// Spanish is too, but has no Bible books (the page 404s), and English
+		// has none in this mock either.
+		const { pages } = await sitemapData();
+		const at = (path: string) => pages.find((e) => [...e.byLocale.values()].includes(path));
+		for (const path of ['/bible/', '/bible/story/', '/open-word-bible/'])
+			expect([...at(path)!.byLocale.keys()], path).toEqual(['sw']);
 	});
 
+});
+
+describe('build() sermons on a book of the Bible', () => {
+	beforeEach(() => resetSitemapData());
+
+	const sermon = (slug: string, order: number, updated_at: string) => ({
+		slug,
+		scripture_book_order: order,
+		updated_at,
+		topics: [],
+		author: { slug: 'spurgeon', name: 'Spurgeon', photo_url: '' }
+	});
+
+	it('advertises a book’s page only where enough sermons preach from it, dated by the newest', async () => {
+		englishSermons.rows = [
+			sermon('a', 43, '2026-09-01T00:00:00Z'),
+			sermon('b', 43, '2026-09-03T00:00:00Z'),
+			sermon('c', 43, '2026-09-02T00:00:00Z'),
+			sermon('d', 1, '2026-09-04T00:00:00Z'),
+			sermon('e', 1, '2026-09-04T00:00:00Z')
+		];
+		try {
+			const { sermons } = await sitemapData();
+			const john = sermons.find((e) => e.byLocale.get('en') === '/sermons/on/john/');
+			expect([...john!.byLocale.keys()]).toEqual(['en']);
+			expect(john!.lastmods?.get('en')).toBe('2026-09-03T00:00:00Z');
+			// Genesis has two: below the floor, so the route builds no page for it.
+			expect(sermons.some((e) => e.byLocale.get('en') === '/sermons/on/genesis/')).toBe(false);
+		} finally {
+			englishSermons.rows = [];
+		}
+	});
+});
+
+describe('build() book hubs', () => {
+	beforeEach(() => resetSitemapData());
+
+	const book = (slug: string, author: string, birth: number) => ({
+		slug,
+		chapter_count: 1,
+		updated_at: `2026-09-0${slug.length % 9}T00:00:00Z`,
+		topics: [],
+		series: null,
+		author: { slug: author, name: author, photo_url: '', birth_year: birth }
+	});
+
+	it('advertises an era’s book page only where enough of its books, by two writers, are', async () => {
+		english.books = [
+			book('a', 'owen', 1616),
+			book('bb', 'owen', 1616),
+			book('ccc', 'baxter', 1615),
+			book('dddd', 'baxter', 1615),
+			book('e', 'murray', 1828)
+		];
+		try {
+			const { pages } = await sitemapData();
+			const find = (path: string) => pages.find((e) => [...e.byLocale.values()].includes(path));
+			expect([...find('/books/era/puritans/')!.byLocale.keys()]).toEqual(['en']);
+			expect(find('/books/era/puritans/')!.lastmods?.get('en')).toBe('2026-09-04T00:00:00Z');
+			expect(find('/books/era/missionary/')).toBeUndefined();
+		} finally {
+			english.books = [];
+		}
+	});
 });

@@ -5,9 +5,9 @@
  "job_issue": 3780,
  "pull_request": null,
  "note": [
-  "Scripture authority is the 1962 Amharic Bible (UBS; NT revised 2003). Its New Testament is on disk (ebible mirror gracious-tech/fetch_collection, bibles/amh_amh); it carries no Old Testament, so OT quotations (Psalm 137, Malachi 4) are self_rendered in the 1962 register.",
-  "Hurlbut retells the Gospel stories in his own words for young readers; those retellings (the parables, the angels' and Herod's words) are rendered as adapted or self_rendered, and only verbatim quotations are pasted from the 1962 text. The mirror lacks a few verses (e.g. Luke 1:54-55); those are self_rendered.",
-  "AI-translated (job #3780) in 104 chapters across parallel units with one shared name list; quotes converted to « » per the Amharic book convention; awaiting native review."
+  "Scripture authority is the Open Word Bible (OWB), Amharic, Balanced edition (CC0), read offline from the bundled owb-am text, per the founder decision of 2026-11-18 that every Amharic work quotes OWB. Every passage that was pasted from the 1962 UBS Bible was re-quoted to OWB verbatim: the verses Hurlbut quotes as Scripture (Luke 2:49, Matthew 4:4 and 4:6, Matthew 12:8 with Mark 2:27 and Matthew 12:6, Matthew 13:16 and 13:31, Mark 5:19, Luke 10:27, John 12:32) and the Sermon on the Mount chapter where he prints the text itself (Matthew 5:3-10, 5:13, 5:14-16, 6:19-21, 6:28-30, 7:24-27).",
+  "Hurlbut retells the Gospel stories in his own words for young readers: the sayings, parables and conversations are his own free rendering, not a Bible version (and in the Sermon on the Mount he works his own glosses into Matthew 5:43-48, 6:24-26 and 6:31-34). Those are `self_rendered`: the Amharic translates Hurlbut's sentences, as the author's paraphrase, and was not turned into OWB quotations. A `mined` row is a verbatim OWB span in that block.",
+  "Rows carry a work-level block index (no chapter_order), as first shipped. AI-translated (job #3780) in 104 chapters across parallel units with one shared name list; quotes converted to « » per the Amharic book convention."
  ],
  "references": [
   {
@@ -156,14 +156,14 @@
    "block_index": 183
   },
   {
-   "reference": "Luke 2:52",
-   "status": "self_rendered",
-   "block_index": 206
-  },
-  {
    "reference": "Matthew 11:16-17",
    "status": "self_rendered",
    "block_index": 204
+  },
+  {
+   "reference": "Luke 2:52",
+   "status": "self_rendered",
+   "block_index": 206
   },
   {
    "reference": "Luke 2:48",
@@ -174,7 +174,7 @@
    "reference": "Luke 2:49",
    "status": "mined",
    "block_index": 227,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Malachi 4:5",
@@ -232,9 +232,9 @@
    "block_index": 268
   },
   {
-   "reference": "Matthew 3:17",
+   "reference": "John 1:28",
    "status": "self_rendered",
-   "block_index": 279
+   "block_index": 269
   },
   {
    "reference": "Matthew 3:14-15",
@@ -247,21 +247,20 @@
    "block_index": 277
   },
   {
-   "reference": "John 1:28",
+   "reference": "Matthew 3:17",
    "status": "self_rendered",
-   "block_index": 269
+   "block_index": 279
+  },
+  {
+   "reference": "Matthew 4:3",
+   "status": "self_rendered",
+   "block_index": 285
   },
   {
    "reference": "Matthew 4:4",
    "status": "mined",
    "block_index": 287,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "Matthew 4:6",
-   "status": "mined",
-   "block_index": 290,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 91:11-12",
@@ -269,14 +268,15 @@
    "block_index": 290
   },
   {
+   "reference": "Matthew 4:6",
+   "status": "mined",
+   "block_index": 290,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
    "reference": "Matthew 4:7",
    "status": "self_rendered",
    "block_index": 292
-  },
-  {
-   "reference": "Matthew 4:10",
-   "status": "self_rendered",
-   "block_index": 299
   },
   {
    "reference": "Matthew 4:9",
@@ -284,9 +284,9 @@
    "block_index": 297
   },
   {
-   "reference": "Matthew 4:3",
+   "reference": "Matthew 4:10",
    "status": "self_rendered",
-   "block_index": 285
+   "block_index": 299
   },
   {
    "reference": "John 1:29",
@@ -729,20 +729,22 @@
    "block_index": 533
   },
   {
-   "reference": "Mark 2:27",
-   "status": "self_rendered",
-   "block_index": 533
-  },
-  {
-   "reference": "Matthew 12:6",
-   "status": "self_rendered",
-   "block_index": 533
-  },
-  {
    "reference": "Matthew 12:8",
    "status": "mined",
    "block_index": 533,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Mark 2:27",
+   "status": "mined",
+   "block_index": 533,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 12:6",
+   "status": "mined",
+   "block_index": 533,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Mark 3:3",
@@ -768,19 +770,19 @@
    "reference": "Matthew 5:3-10",
    "status": "mined",
    "block_index": 545,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 5:13",
    "status": "mined",
    "block_index": 547,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 5:14-16",
    "status": "mined",
    "block_index": 549,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 5:43-48",
@@ -789,8 +791,9 @@
   },
   {
    "reference": "Matthew 6:19-21",
-   "status": "self_rendered",
-   "block_index": 553
+   "status": "mined",
+   "block_index": 553,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 6:24-26",
@@ -799,8 +802,9 @@
   },
   {
    "reference": "Matthew 6:28-30",
-   "status": "self_rendered",
-   "block_index": 555
+   "status": "mined",
+   "block_index": 555,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 6:31-34",
@@ -811,13 +815,13 @@
    "reference": "Matthew 7:24-25",
    "status": "mined",
    "block_index": 558,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 7:26-27",
    "status": "mined",
    "block_index": 559,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 7:28-29",
@@ -1013,7 +1017,7 @@
    "reference": "Matthew 13:16",
    "status": "mined",
    "block_index": 635,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 13:18-23",
@@ -1051,15 +1055,15 @@
    "block_index": 648
   },
   {
-   "reference": "Matthew 13:31",
-   "status": "mined",
-   "block_index": 649,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
    "reference": "Matthew 13:32",
    "status": "self_rendered",
    "block_index": 649
+  },
+  {
+   "reference": "Matthew 13:31",
+   "status": "mined",
+   "block_index": 649,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 13:33",
@@ -1160,7 +1164,7 @@
    "reference": "Mark 5:19",
    "status": "mined",
    "block_index": 681,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Mark 5:20",
@@ -1631,7 +1635,7 @@
    "reference": "Luke 10:27",
    "status": "mined",
    "block_index": 974,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 10:28-29",
@@ -2557,7 +2561,7 @@
    "reference": "John 12:32",
    "status": "mined",
    "block_index": 1522,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Mark 13:9-13",
@@ -3395,6 +3399,11 @@
    "block_index": 1919
   },
   {
+   "reference": "John 20:26",
+   "status": "self_rendered",
+   "block_index": 1919
+  },
+  {
    "reference": "Luke 24:37",
    "status": "self_rendered",
    "block_index": 1920
@@ -3438,11 +3447,6 @@
    "reference": "John 20:25",
    "status": "self_rendered",
    "block_index": 1932
-  },
-  {
-   "reference": "John 20:26",
-   "status": "self_rendered",
-   "block_index": 1919
   },
   {
    "reference": "John 20:27",

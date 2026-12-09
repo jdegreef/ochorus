@@ -4,6 +4,9 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import BookCard from '$lib/components/BookCard.svelte';
 	import SectionHeader from '$lib/components/SectionHeader.svelte';
+	import BookCover from '$lib/components/BookCover.svelte';
+	import Arrow from '$lib/components/Arrow.svelte';
+	import { contentLang } from '$lib/reading';
 
 	/**
 	 * The "Discover your next book" six-book strip, shared by the logged-out home
@@ -28,8 +31,25 @@
 	let {
 		books,
 		band = 'night',
-		belowHero = false
-	}: { books: CoverBook[]; band?: 'night' | 'none'; belowHero?: boolean } = $props();
+		belowHero = false,
+		title = '',
+		href = '/books',
+		linkText = '',
+		lead
+	}: {
+		books: CoverBook[];
+		band?: 'night' | 'none';
+		belowHero?: boolean;
+		/** Another shelf in the same shape ("For this season"): its own heading and link. */
+		title?: string;
+		href?: string;
+		linkText?: string;
+		/** The week's book (homepage beauty #18), set large with its one line
+		 *  above the row on the logged-out home: six covers of one size gave
+		 *  the eye nowhere to land. Its own block over the row, not the row's
+		 *  first card made big — that read as a layout bug (design review #1). */
+		lead?: { book: CoverBook; hook: string };
+	} = $props();
 
 	const t = i18n.t;
 
@@ -61,10 +81,26 @@
 	<section class="page-col px-5 pt-14">
 		<SectionHeader
 			section={band === 'night' ? 'books' : undefined}
-			title={t('home.discoverNext')}
-			href={localizeHref('/books')}
-			linkText={t('home.allBooks')}
+			title={title || t('home.discoverNext')}
+			href={localizeHref(href)}
+			linkText={linkText || t('home.allBooks')}
 		/>
+		{#if lead}
+			<a class="week-lead" href={localizeHref(`/books/${lead.book.slug}`)}>
+				<span class="week-cover"><BookCover book={lead.book} /></span>
+				<span class="min-w-0">
+					<span class="eyebrow block text-accent">{t('originals.pathWeek')}</span>
+					<span class="week-title mt-1 block" lang={contentLang(lead.book.language) || undefined} dir="auto"
+						>{lead.book.title}</span
+					>
+					<span class="block text-small text-muted">{lead.book.author.name}</span>
+					<span class="week-hook mt-2 block" lang={contentLang(lead.book.language) || undefined} dir="auto"
+						>{lead.hook}</span
+					>
+					<span class="mt-3 inline-block text-small font-semibold text-accent">{t('book.beginReading')} <Arrow /></span>
+				</span>
+			</a>
+		{/if}
 		<!-- Its own layout rather than .book-grid (whose open-shelf ramp passes
 		     through five columns and would strand a sixth card):
 		       phone  — a rail that scrolls sideways, the third cover peeking
@@ -107,6 +143,59 @@
 {/if}
 
 <style>
+	/* The week's book: its cover twice a card's size, the words beside it, on
+	   the page's own ground, above the row it leads. */
+	.week-lead {
+		display: grid;
+		grid-template-columns: 7rem minmax(0, 1fr);
+		gap: 1.25rem;
+		align-items: center;
+		max-width: 44rem;
+		margin-block-end: 1.75rem;
+		color: var(--text);
+		text-decoration: none;
+	}
+	@media (min-width: 40rem) {
+		.week-lead {
+			grid-template-columns: 9.5rem minmax(0, 1fr);
+			gap: 1.75rem;
+		}
+	}
+	.week-cover {
+		display: block;
+		border-radius: var(--radius-sm);
+		box-shadow: var(--shadow-card);
+		transition: transform var(--duration-fast);
+	}
+	.week-lead:hover .week-cover {
+		transform: translateY(-2px);
+	}
+	.week-title {
+		font-family: var(--font-display);
+		font-size: var(--fs-h2);
+		font-weight: 600;
+		line-height: 1.15;
+		transition: color var(--duration-fast);
+	}
+	.week-lead:hover .week-title,
+	.week-lead:focus-visible .week-title {
+		color: var(--accent);
+	}
+	.week-hook {
+		font-family: var(--font-display);
+		font-size: var(--fs-body);
+		line-height: 1.5;
+		max-width: 52ch;
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.week-cover,
+		.week-title {
+			transition: none;
+		}
+		.week-lead:hover .week-cover {
+			transform: none;
+		}
+	}
 	.discover-rail {
 		display: grid;
 		grid-auto-flow: column;

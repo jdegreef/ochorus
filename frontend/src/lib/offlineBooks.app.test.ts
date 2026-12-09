@@ -107,6 +107,7 @@ describe('downloading in the app', () => {
 			'/covers/art/humility.jpg',
 			'/covers/art/humility-320.webp',
 			'/covers/art/humility-640.webp',
+			'/covers/art/humility-160.webp',
 			'/illustrations/humility/plate.jpg'
 		];
 		expect(p.saved.map((s) => s.url).sort()).toEqual(images.map((i) => `https://ochorus.com${i}`).sort());
@@ -175,6 +176,28 @@ describe('downloading in the app', () => {
 		expect(last).toContain('img/illustrations/humility/plate.jpg');
 		expect(p.files.size).toBe(0);
 		expect(offlineBooks.list()).toEqual([]);
+	});
+
+	it('fetches a Japanese book’s fonts with it, and drops them with the last such book', async () => {
+		stubApi();
+		vi.stubGlobal('FontFace', class {});
+		Object.defineProperty(document, 'fonts', { value: new Set(), configurable: true });
+		Object.defineProperty(navigator, 'languages', { value: ['en-US'], configurable: true });
+		const fontsSaved = () => p.saved.filter((s) => s.file.startsWith('fonts/'));
+
+		await offlineBooks.download(book('en'));
+		expect(fontsSaved()).toEqual([]);
+
+		await offlineBooks.download(book('ja'));
+		await vi.waitFor(() => expect(fontsSaved().length).toBe(2 * 2 * 124));
+		expect(fontsSaved()[0].url).toMatch(/^https:\/\/ochorus\.com\/fonts\/cjk\/noto-s/);
+
+		p.del.mockClear();
+		await offlineBooks.remove('humility', 'ja');
+		await vi.waitFor(() =>
+			expect(p.del.mock.calls.flat(2).filter((f: string) => f.startsWith('fonts/')).length).toBe(2 * 2 * 124)
+		);
+		await offlineBooks.remove('humility', 'en');
 	});
 });
 

@@ -236,7 +236,7 @@ def persist_fields(path: Path, values: dict[str, str]) -> bool:
     Textual, not load-modify-dump: the committed files aren't uniformly formatted
     (``regen_fixture`` uses records at column 0 / indent=1; a few are indent=2),
     and re-serialising would rewrite a whole file whose real change is one field,
-    making a review-state flip read as a content edit.
+    making a one-field flip read as a content edit.
 
     Safe as a whole-file substitution only for keys the row alone carries —
     ``source_type``, ``cover_url``, ``cover_color``; chapters have none of them —
@@ -262,18 +262,6 @@ def persist_fields(path: Path, values: dict[str, str]) -> bool:
 def persist_field(path: Path, key: str, value: str) -> bool:
     """One field of ``persist_fields``; True if the file changed."""
     return persist_fields(path, {key: value})
-
-
-def persist_source_type(path: Path, source_type: str) -> bool:
-    """Flip a work fixture's ``source_type`` in place; True if it changed.
-
-    This is what makes an approval DURABLE. ``seed_books`` keeps ``source_type``
-    create-only, so on an existing DB a live approval survives deploys — but a
-    fresh-DB rebuild (``seed_if_empty`` loaddata) loads the fixture verbatim, so
-    without writing the flip here the committed file would silently re-gate the
-    translation back to unreviewed.
-    """
-    return persist_field(path, "source_type", source_type)
 
 
 def ordered_fixture_paths() -> list[Path]:
@@ -309,9 +297,24 @@ def iter_work_files() -> Iterator[tuple[Path, list[dict]]]:
     """
     for path in ordered_fixture_paths():
         try:
-            yield path, json.loads(path.read_text())
+            rows = json.loads(path.read_text())
         except ValueError as exc:
             raise ValueError(f"corrupt content fixture {path}: {exc}") from exc
+        yield path, [_current_source_type(r) for r in rows] if isinstance(rows, list) else rows
+
+
+#: ``source_type`` values from before the review state was dropped (2026-12-07)
+#: → the one value that replaced them. A translation PR opened before then still
+#: writes ``ai_unreviewed``; the seeds read it as what it now means, and
+#: ``tests_fixture`` fails the file so it gets fixed at the source.
+LEGACY_SOURCE_TYPES = {"ai_unreviewed": "ai_translation", "ai_reviewed": "ai_translation"}
+
+
+def _current_source_type(row):
+    fields = row.get("fields") if isinstance(row, dict) else None
+    if isinstance(fields, dict) and fields.get("source_type") in LEGACY_SOURCE_TYPES:
+        fields["source_type"] = LEGACY_SOURCE_TYPES[fields["source_type"]]
+    return row
 
 
 def load_all_rows() -> list[dict]:

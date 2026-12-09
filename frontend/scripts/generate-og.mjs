@@ -101,4 +101,6 @@ const CARDS = [
 for (const [name, title, subtitle] of CARDS) {
 	await render(name, title, subtitle);
 }
+
+// New to the Faith (/new/) draws its own card: generate-new-og.mjs.
 console.log(`Wrote ${CARDS.length} cards to ${OUT_DIR}`);

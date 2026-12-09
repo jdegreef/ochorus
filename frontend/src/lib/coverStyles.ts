@@ -125,6 +125,10 @@ export const AUTHOR_STYLE: Record<string, CoverStyleId> = {
 	// house voice with every other living writer — and a publisher's imprint
 	// that looks like everyone else's books is not an imprint.
 	'ochorus-originals': 'originals',
+	// The founder's own house books (After His Heart, Coram Deo) are Originals
+	// too, and wore the generic house voice; one imprint for every Original
+	// (cover ideas #53). His Lamplighters novels keep `young` (`BOOK_STYLE`).
+	'james-degreef-and-ochorus': 'originals',
 	// The Open Word Bible: its books are set in the devotional hand, the
 	// Garamond of the printed Bibles, in dark ink on their leaf.
 	'open-word-bible': 'devotional',
@@ -165,7 +169,24 @@ export const AUTHOR_STYLE: Record<string, CoverStyleId> = {
  * Latin is deliberately absent: it is what the recipes are already written in,
  * so a Latin cover needs no correction and carries no class.
  */
-export const COVER_SCRIPTS = ['arabic', 'devanagari', 'cyrillic'] as const;
+export const COVER_SCRIPTS = [
+	'arabic',
+	'devanagari',
+	'cyrillic',
+	// The three caseless scripts with no italic and no tracking tradition. They
+	// were left out on the grounds that they "need no correction", and the live
+	// twins said otherwise: every Japanese, Korean and Amharic subtitle was set in
+	// a SLANT the browser synthesised (none of the three has an italic), and
+	// Hangul and kana wrapped at any character — 식탁에서 누 / 리는 잔치. The ids are
+	// the fontsource subset names, as for the three above.
+	'japanese',
+	'korean',
+	'ethiopic',
+	// Simplified Chinese takes the same three corrections as Japanese: no
+	// italic, no tracking, and a title that wraps between phrases, not mid-word,
+	// as Japanese does. Its face is Noto Serif SC (`fonts-zh.css`).
+	'chinese'
+] as const;
 
 /**
  * The scripts that letter-spacing DAMAGES rather than merely mistunes.
@@ -212,14 +233,18 @@ export type CoverScript = (typeof COVER_SCRIPTS)[number];
  *
  * Absent scripts are Latin's case, deliberately: Latn is what the recipes are
  * already written in and needs no entry, and a script with no entry — Hebrew,
- * Ge'ez, Han — is set exactly as it is today rather than corrected by numbers
+ * Thai, Georgian — is set exactly as it is today rather than corrected by numbers
  * measured against a font nobody chose for it. That is the same shape as
  * `coverStyleFor` dressing an author it has never heard of.
  */
 const SCRIPT_SUBTAG: Record<string, CoverScript> = {
 	Arab: 'arabic',
 	Deva: 'devanagari',
-	Cyrl: 'cyrillic'
+	Cyrl: 'cyrillic',
+	Jpan: 'japanese',
+	Kore: 'korean',
+	Ethi: 'ethiopic',
+	Hans: 'chinese'
 };
 
 /**
@@ -275,13 +300,8 @@ export function coverStyleFor(era: EraId, authorSlug: string, bookSlug: string):
  * unchanged. Both renderers read this, like the tables above.
  */
 export const TITLE_SMALL_CAPS: ReadonlySet<string> = new Set([
-	// The founder's pick of ten proofs, 2026-10-30 (with `BOOK_STYLE` above).
-	'soar-like-the-eagle-3',
-	// The other four Gareth Evans books follow it (picked by the founder, 2026-11-02).
-	'feasting-at-the-table',
-	'he-holds-my-tomorrows',
-	'stepping-stones-2',
-	'the-key-in-my-hand'
+	// Empty since 2026-12-06: the five Gareth Evans books, the only members, went
+	// back to his hand lettering at full strength (picked by the founder).
 ]);
 
 /** Is this book's title set in small capitals? */
@@ -402,6 +422,15 @@ export const BOOK_STYLE: Record<string, CoverStyleId> = {
 	'amy-carmichael-a-life-children': 'young',
 	'david-livingstone-a-life-children': 'young',
 	'c-t-studd-a-life-children': 'young',
+	// The four children's editions whose English wore a designed raster: their
+	// translations were set in their author's century (Hudson Taylor's in
+	// enlightenment Baskerville) like the full text, so nothing on a shelf said
+	// "for children". Now that the English wears its painted ground too, all of
+	// them take the children's recipe.
+	'a-retrospect-children': 'young',
+	'amanda-smith-autobiography-children': 'young',
+	'pilgrims-progress-children': 'young',
+	'the-life-of-trust-children': 'young',
 	// A series, not an audience: the Key Teachings are Ochorus' own companions,
 	// so every volume wears the imprint's face rather than its writer's century
 	// (see coverLayouts.BOOK_LAYOUT for the other half of the series look).
@@ -453,15 +482,6 @@ export const BOOK_STYLE: Record<string, CoverStyleId> = {
 	'amy-carmichael-a-life': 'house',
 	'david-livingstone-a-life': 'house',
 	'c-t-studd-a-life': 'house',
-	// One of Gareth Evans' books leaves his lettered face: set over the bright
-	// sun of its photograph in dark ink (`coverLayouts.INK_DARK`), the humanist
-	// old-style reads where the thin hand-lettering could not (founder's pick of
-	// ten proofs, 2026-10-30).
-	'soar-like-the-eagle-3': 'devotional',
-	'feasting-at-the-table': 'devotional',
-	'he-holds-my-tomorrows': 'devotional',
-	'stepping-stones-2': 'devotional',
-	'the-key-in-my-hand': 'devotional',
 	'samuel-ajayi-crowther-a-life': 'house',
 	'pandita-ramabai-a-life': 'house',
 	'c-s-lewis-a-life': 'house',
@@ -518,4 +538,64 @@ export function volumeNumeral(
 	} catch {
 		return String(position);
 	}
+}
+
+/**
+ * Japanese editions whose title is set DOWN the cover (tategaki), the way a
+ * Japanese book is lettered, rather than across it as a translated one. Opt-in
+ * per work because it suits only a short title on a framed painting with a
+ * quiet right-hand side; every one here was proofed at 128 and 300px. A layout
+ * composes its own page, so `BookCover` draws this on a framed painting only.
+ */
+export const VERTICAL_TITLES: ReadonlySet<string> = new Set([
+	'pilgrims-progress',
+	'confessions',
+	'pensees',
+	'orthodoxy',
+	'a-retrospect',
+	'divine-healing'
+]);
+
+/** Is this edition's title set vertically? Japanese only: Hangul is set across. */
+export function verticalTitleFor(bookSlug: string, script: string | null): boolean {
+	return script === 'japanese' && VERTICAL_TITLES.has(bookSlug);
+}
+
+/**
+ * Paintings whose scrim is a deep colour from the picture rather than black,
+ * as the "r g b" of `--scrim-rgb` (`cover-type.css`). Gareth Evans' five
+ * photographs, picked by the founder on 2026-12-06: a grey wash over a warm
+ * photograph reads as mud. `covers.SCRIM_TINT` is the same table for the
+ * contrast gate and the tuner, which measure through the tint; a fixture test
+ * holds the two equal. Both renderers read this.
+ */
+export const SCRIM_TINT: Record<string, string> = {
+	'feasting-at-the-table': '60 42 28',
+	'he-holds-my-tomorrows': '20 50 74',
+	'soar-like-the-eagle-3': '62 28 6',
+	'stepping-stones-2': '16 30 36',
+	'the-key-in-my-hand': '58 30 28'
+};
+
+/** The colour of a painting's scrim, or null for the shared black. */
+export function scrimTintFor(bookSlug: string): string | null {
+	return SCRIM_TINT[bookSlug] ?? null;
+}
+
+/**
+ * Covers mounted in a paper matte: a cream border in place of the hairline
+ * frame, like a photograph in a mount (`.cover-plate.matte`). Gareth Evans'
+ * photographs, picked with the tint above. Both renderers read this.
+ */
+export const COVER_MATTE: ReadonlySet<string> = new Set([
+	'feasting-at-the-table',
+	'he-holds-my-tomorrows',
+	'soar-like-the-eagle-3',
+	'stepping-stones-2',
+	'the-key-in-my-hand'
+]);
+
+/** Is this book's painting mounted in a paper matte? */
+export function matteFor(bookSlug: string): boolean {
+	return COVER_MATTE.has(bookSlug);
 }

@@ -17,7 +17,7 @@ const LOCALES: string[] = JSON.parse(
 ).locales;
 const ROUTES = join(FRONTEND, 'src', 'routes');
 
-/** Route ids (`/admin/users/[uid]`) whose +page.ts opts out of prerendering. */
+/** Route ids (`/crm/users/[uid]`) whose +page.ts opts out of prerendering. */
 function clientOnlyRoutes(dir = ROUTES, id = ''): string[] {
 	const out: string[] = [];
 	for (const name of readdirSync(dir)) {
@@ -57,7 +57,7 @@ describe('SPA shell routes', () => {
 		expect(isShellPath('/wp-content/uploads/x.pdf')).toBe(false);
 		expect(isShellPath('/administrator')).toBe(false);
 		expect(isShellPath('/admin')).toBe(true);
-		expect(isShellPath('/admin/users/42/')).toBe(true);
+		expect(isShellPath('/crm/users/42/')).toBe(true);
 		expect(isShellPath('/settings/')).toBe(true);
 	});
 

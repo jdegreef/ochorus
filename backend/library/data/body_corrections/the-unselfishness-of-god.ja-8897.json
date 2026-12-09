@@ -1,0 +1,29 @@
+{
+ "why": "Extraction slips in the English The Unselfishness of God found while translating it to Japanese (job #8897): words split by a stray space (\"inte rest\", \"a li ttle\", \"m embers\", \"t he prophet\"), spaces left before commas, stops and colons where italics were stripped, a split verse range in two citations, and a stray comma in \"I had, such an\". The quote-close after \"world,\" in chapter 3 is left as printed.",
+ "replacements": [
+  ["John 15:14– 15:", "John 15:14–15:"],
+  ["their Divine Guide , but", "their Divine Guide, but"],
+  ["received as t o our religious", "received as to our religious"],
+  ["people; that , out of all the world", "people; that, out of all the world"],
+  ["God’s inte rest in him", "God’s interest in him"],
+  ["feel for a li ttle while", "feel for a little while"],
+  ["look for it especial ly in", "look for it especially in"],
+  ["were consider ed “gay”", "were considered “gay”"],
+  ["He was a visit ing Friend", "He was a visiting Friend"],
+  ["Those m embers who indulge", "Those members who indulge"],
+  ["deep sense I have o f the infinite", "deep sense I have of the infinite"],
+  ["In short, I had, such an overwhelming", "In short, I had such an overwhelming"],
+  ["every doubt about God ’s love", "every doubt about God’s love"],
+  ["lest I b e tempted", "lest I be tempted"],
+  ["at last, t he prophet’s words", "at last, the prophet’s words"],
+  ["The Presbyteri ans preferred", "The Presbyterians preferred"],
+  ["deliverance from its power , and that", "deliverance from its power, and that"],
+  ["governing law of the universe . God spoke", "governing law of the universe. God spoke"],
+  ["the words in 1 John 5:14 – 15:", "the words in 1 John 5:14–15:"],
+  ["statements of a divine law : the law of faith", "statements of a divine law: the law of faith"],
+  ["possible to the one who believes . I had", "possible to the one who believes. I had"],
+  ["was a discovery , not an attainment . I did", "was a discovery, not an attainment. I did"],
+  ["grace is always open , and His supplies", "grace is always open, and His supplies"],
+  ["sanctification, and redemption .</p>", "sanctification, and redemption.</p>"]
+ ]
+}

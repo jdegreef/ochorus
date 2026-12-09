@@ -1,11 +1,15 @@
 <!--
 	A work's "Not yet translated" section: every target language with no edition,
-	where its translation job stands, and a Translate button where one can be
-	filed. Shared by the book and sermon admin pages (backend `detail._untranslated`).
+	where its translation job stands, a Translate button where one can be filed,
+	and — for someone who may queue translations — the batch controls and a
+	"Translate into all" press. Shared by the book and sermon admin pages
+	(backend `detail._untranslated`).
 -->
 <script lang="ts">
 	import { JOB_TONE_CLASS, jobStatusMeta } from '$lib/adminActivity';
 	import { auth } from '$lib/auth.svelte';
+	import JobBatchControls from '$lib/components/admin/JobBatchControls.svelte';
+	import { batchId, jobOptions, type BatchSettings } from '$lib/jobBatch';
 	import { createAdminTranslationJob, type AdminUntranslated } from '$lib/library-admin';
 
 	let {
@@ -29,15 +33,49 @@
 			auth.can('translate', 'suggest', m.code)
 		);
 	};
-	async function translate(m: Missing) {
+	const fileable = $derived(untranslated.languages.filter(canFile));
+	// How the next press ships. Into many languages, one PR per language is the
+	// usual shape, so this starts at 1 rather than the remembered size.
+	let batch = $state<BatchSettings>({ perPr: 1, urgent: false, note: '' });
+	let fillingAll = $state(false);
+
+	async function translate(m: Missing, batchOf = '') {
 		filing[m.code] = true;
 		try {
-			await createAdminTranslationJob({ type: kind, slug, language: m.code });
+			await createAdminTranslationJob({
+				type: kind,
+				slug,
+				language: m.code,
+				...jobOptions(batch, batchOf)
+			});
 			filed[m.code] = { stage: 'queued' };
 		} catch (e) {
 			filed[m.code] = { error: e instanceof Error ? e.message : 'Could not file the job.' };
 		} finally {
 			filing[m.code] = false;
+		}
+	}
+
+	/** File the work into every language still missing it, as one batch. */
+	async function translateAll() {
+		const todo = fileable;
+		if (!todo.length) return;
+		if (
+			!confirm(
+				`Queue ${slug} into ${todo.length} language${todo.length === 1 ? '' : 's'}` +
+					`${batch.urgent ? ', urgent' : ''}? This opens ${todo.length} GitHub issue` +
+					`${todo.length === 1 ? '' : 's'}.`
+			)
+		)
+			return;
+		fillingAll = true;
+		const id = batchId(`${slug}-all`);
+		try {
+			// Sequential, like the language page's "Queue all": gentle on GitHub,
+			// and each row shows its own result as it lands.
+			for (const m of todo) await translate(m, id);
+		} finally {
+			fillingAll = false;
 		}
 	}
 </script>
@@ -57,6 +95,22 @@
 				Where each language's translation job stands. Filing one opens a GitHub issue a worker picks
 				up.
 			</p>
+			{#if auth.canQueueTranslations && fileable.length > 1}
+				<div class="mt-3 flex flex-col gap-3">
+					<JobBatchControls bind:settings={batch} />
+					<div>
+						<button
+							class="btn btn-sm btn-primary"
+							disabled={fillingAll}
+							aria-busy={fillingAll ? 'true' : undefined}
+							onclick={translateAll}
+						>
+							{#if fillingAll}<span class="btn-spinner" aria-hidden="true"></span>{/if}
+							Translate into all {fileable.length} missing languages
+						</button>
+					</div>
+				</div>
+			{/if}
 		{/if}
 		<ul class="mt-3 divide-y divide-border rounded-card border border-border">
 			{#each untranslated.languages as m (m.code)}
@@ -79,22 +133,16 @@
 								{js.label}
 							</span>
 						{/if}
-						{#if m.pr_url}<a
-								href={m.pr_url}
-								class="text-muted hover:text-accent"
-								target="_blank"
-								rel="noopener"
+						{#if m.pr_url}
+							<a href={m.pr_url} class="text-muted hover:text-accent" target="_blank" rel="noopener"
+								>PR ↗</a
 							>
-								PR ↗
-							</a>{/if}
-						{#if m.issue_url}<a
-								href={m.issue_url}
-								class="text-muted hover:text-accent"
-								target="_blank"
-								rel="noopener"
+						{/if}
+						{#if m.issue_url}
+							<a href={m.issue_url} class="text-muted hover:text-accent" target="_blank" rel="noopener"
+								>issue ↗</a
 							>
-								issue ↗
-							</a>{/if}
+						{/if}
 						{#if filed[m.code]?.error}<span class="text-danger">{filed[m.code].error}</span>{/if}
 						{#if !untranslated.blocked && canFile(m)}
 							<button
@@ -103,8 +151,7 @@
 								disabled={filing[m.code]}
 								aria-busy={filing[m.code] ? 'true' : undefined}
 							>
-								{#if filing[m.code]}<span class="btn-spinner" aria-hidden="true"
-									></span>{/if}Translate
+								{#if filing[m.code]}<span class="btn-spinner" aria-hidden="true"></span>{/if}Translate
 							</button>
 						{/if}
 					</span>

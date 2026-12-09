@@ -1135,6 +1135,8 @@ class Command(BaseCommand):
             "series": series,
             "series_position": volume,
             **meta["book"],
+            # The spine cover sets the series up its band (2026-12-07).
+            **covers.volume_cover_fields(series.slug, "", "", series.title),
         }
         book, created = Book.objects.update_or_create(
             slug=slug,

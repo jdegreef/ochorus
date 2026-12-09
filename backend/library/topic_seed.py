@@ -276,6 +276,7 @@ TOPICS = [
             "ten-commandments",
             "key-teachings-of-catherine-booth",
             "key-teachings-of-john-wesley",
+            "coram-deo",
             "james",
             "hebrews",
             "leviticus",
@@ -363,6 +364,7 @@ TOPICS = [
             "working-for-god",
             "key-teachings-of-hudson-taylor",
             "the-saint-and-his-saviour",
+            "coram-deo",
             "1-john",
         ],
     ),
@@ -445,6 +447,14 @@ TOPICS = [
             "key-teachings-of-augustine-of-hippo",
             "key-teachings-of-athanasius-of-alexandria",
             "key-teachings-of-ignatius-of-antioch",
+            "catena-aurea-matthew",
+            "catena-aurea-mark",
+            "catena-aurea-luke",
+            "catena-aurea-john",
+            "catena-on-matthew",
+            "catena-on-john",
+            "catena-on-romans",
+            "catena-on-the-psalms",
         ],
     ),
     (
@@ -492,6 +502,7 @@ TOPICS = [
             "prayer-the-pulse-of-life",
             "key-teachings-of-derek-prince",
             "key-teachings-of-gareth-evans",
+            "coram-deo",
         ],
     ),
     (
@@ -629,6 +640,7 @@ TOPICS = [
             "key-teachings-of-g-k-chesterton",
             "the-everlasting-man",
             "what-the-bible-teaches",
+            "coram-deo",
             "genesis",
             "gospel-of-matthew",
             "exodus",
@@ -879,6 +891,10 @@ TOPICS = [
             "amy-carmichael-a-life-children",
             "david-livingstone-a-life-children",
             "c-t-studd-a-life-children",
+            "a-retrospect-children",
+            "amanda-smith-autobiography-children",
+            "pilgrims-progress-children",
+            "the-life-of-trust-children",
         ],
     ),
 ]
@@ -1366,6 +1382,7 @@ TOPIC_ARTICLES = {
         "jesus-himself-2-guide",
         "the-masters-indwelling-guide",
         "feasting-at-the-table-guide",
+        "do-i-have-to-go-to-church",
     ],
     "grace-and-comfort": [
         "how-to-trust-god-in-suffering",
@@ -1387,6 +1404,8 @@ TOPIC_ARTICLES = {
         "gleanings-among-the-sheaves-guide",
         "the-key-in-my-hand-guide",
         "why-do-we-long-for-something-more",
+        "what-if-i-sin-again-after-becoming-a-christian",
+        "is-it-normal-to-feel-this-way-as-a-new-christian",
     ],
     "revival-and-missions": [
         "what-is-revival-and-how-does-it-begin",
@@ -1404,6 +1423,7 @@ TOPIC_ARTICLES = {
         "a-retrospect-guide",
         "religious-experience-and-journal-guide",
         "life-experience-gospel-labours-guide",
+        "how-to-tell-your-family-you-became-a-christian",
     ],
     "faith-and-guidance": [
         "how-to-find-gods-will-for-your-life",
@@ -1421,6 +1441,7 @@ TOPIC_ARTICLES = {
         "the-secret-of-guidance-guide",
         "the-fundamental-doctrines-of-the-christian-faith-guide",
         "he-holds-my-tomorrows-guide",
+        "is-it-normal-to-feel-this-way-as-a-new-christian",
     ],
     "the-gospel-call": [
         "how-to-be-born-again",
@@ -1449,6 +1470,7 @@ TOPIC_ARTICLES = {
         "talks-to-the-farmer-guide",
         "a-call-to-the-unconverted-guide",
         "all-of-grace-guide",
+        "how-to-tell-your-family-you-became-a-christian",
     ],
     "the-way-of-holiness": [
         "what-is-sanctification",
@@ -1475,6 +1497,7 @@ TOPIC_ARTICLES = {
         "first-epistle-of-clement-guide",
         "godliness-guide",
         "purity-of-heart-guide",
+        "what-if-i-sin-again-after-becoming-a-christian",
     ],
     "enduring-classics": [
         "pilgrims-progress-guide",

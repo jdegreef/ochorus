@@ -67,7 +67,7 @@ from .models import (
 from .people import People, fold, strongest
 from .people import words as name_words
 from .scripture import quoted_reference, reference_verse_ids
-from .search_aliases import books_named, other_names
+from .search_aliases import books_named, display_name, other_names
 from .search_answers import ANSWER_CAP, answer_hits
 from .search_quotes import QUOTE_CAP, quote_hits
 
@@ -245,7 +245,7 @@ def parse_scope(raw: str) -> tuple[str, str] | None:
 
 #: How each scope kind names itself, given its row.
 _SCOPE_LABEL = {
-    "author": lambda row, language: row.name,
+    "author": lambda row, language: display_name(row.slug, row.name, language),
     "topic": lambda row, language: row.title_for(language),
     "book": lambda row, language: row.title,
 }
@@ -1278,7 +1278,7 @@ def _author_hit(a, ctx):
     hit = {
         "type": "author",
         "author_slug": a.slug,
-        "author_name": a.name,
+        "author_name": display_name(a.slug, a.name, ctx.language),
         # A face and a cover make a list of titles scannable. Both may be blank,
         # and the client renders text-only when they are — no placeholder, which
         # would only add noise to a row that reads fine without one.
@@ -1303,7 +1303,7 @@ def _book_hit(b, ctx):
         "type": "book",
         "book_slug": b.slug,
         "book_title": b.title,
-        "author_name": b.author.name,
+        "author_name": display_name(b.author.slug, b.author.name, ctx.language),
         "cover_url": b.cover_url,
         # The cover's dominant colour, so the reserved box is filled with
         # something of the book's own while the image loads — and stays filled
@@ -1357,7 +1357,7 @@ def _chapter_hit(c, snippet):
         "type": "chapter",
         "book_slug": c.book.slug,
         "book_title": c.book.title,
-        "author_name": c.book.author.name,
+        "author_name": display_name(c.book.author.slug, c.book.author.name, c.book.language),
         "chapter_order": c.order,
         "chapter_title": c.title,
         "cover_url": c.book.cover_url,
@@ -1373,7 +1373,7 @@ def _sermon_hit(s, snippet):
         "type": "sermon",
         "sermon_slug": s.slug,
         "sermon_title": s.title,
-        "author_name": s.author.name,
+        "author_name": display_name(s.author.slug, s.author.name, s.language),
         "scripture_ref": s.scripture_ref,
         "snippet": snippet,
         "date": _date(s.created_at),

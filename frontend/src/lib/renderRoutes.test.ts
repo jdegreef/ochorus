@@ -111,7 +111,10 @@ describe('render.yaml routing rules', () => {
 		// deleting it in the dashboard (ochorus-web → Redirects/Rewrites).
 		// 70 -> 71 for Russian's landing rewrite (/ru -> /ru.html): a locale's
 		// landing page is the one per-locale rule, and Render's cap is 200.
-		expect(all.length).toBeLessThanOrEqual(71);
+		// 71 -> 72 for Chinese's (/zh -> /zh.html), the same rule.
+		// 72 -> 84 for the admin's three new roots (/content, /languages, /crm),
+		// each bare and under /:lang, with and without a subtree.
+		expect(all.length).toBeLessThanOrEqual(84);
 	});
 
 	it('has no catch-all, so a missing page answers 404', () => {

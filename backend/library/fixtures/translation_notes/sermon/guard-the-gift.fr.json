@@ -1,0 +1,112 @@
+{
+ "kind": "sermon",
+ "slug": "guard-the-gift",
+ "language": "fr",
+ "job_issue": 8586,
+ "references": [
+  {
+   "reference": "Isaiah 40:28-31",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 4
+  },
+  {
+   "reference": "John 15:5a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 5
+  },
+  {
+   "reference": "Psalm 103:1-5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 7
+  },
+  {
+   "reference": "Philippians 1:6",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 19
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 30
+  },
+  {
+   "reference": "Romans 5:8",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 30
+  },
+  {
+   "reference": "Matthew 11:28a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 30
+  },
+  {
+   "reference": "Ephesians 4:12a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 38
+  },
+  {
+   "reference": "Numbers 4:15",
+   "status": "self_rendered",
+   "block_index": 45
+  },
+  {
+   "reference": "2 Kings 4:1-2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 48
+  },
+  {
+   "reference": "2 Kings 4:3-7",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 49
+  },
+  {
+   "reference": "Ephesians 4:9",
+   "status": "self_rendered",
+   "block_index": 59
+  },
+  {
+   "reference": "Ephesians 4:10-11",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 59
+  },
+  {
+   "reference": "Romans 12:3b",
+   "status": "self_rendered",
+   "block_index": 61
+  },
+  {
+   "reference": "Romans 12:4-6a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 62
+  },
+  {
+   "reference": "Romans 12:9a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 62
+  },
+  {
+   "reference": "1 Corinthians 12:4-7",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 63
+  },
+  {
+   "reference": "1 Corinthians 12:8-10",
+   "status": "self_rendered",
+   "block_index": 63
+  }
+ ]
+}

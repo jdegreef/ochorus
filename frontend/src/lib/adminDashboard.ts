@@ -29,14 +29,6 @@ export const shortDate = (iso: string): string =>
 /** "week of Nov 23" — what each sparkline point is, for screen readers. */
 export const weekLabel = (iso: string): string => `week of ${shortDate(iso)}`;
 
-/** Whole days since `iso`; null for a missing or unparseable time. Shared by
- *  the dashboard's backlog and the review queue's "oldest waiting". */
-export function daysSince(iso: string | null | undefined, now: number = Date.now()): number | null {
-	if (!iso) return null;
-	const t = Date.parse(iso);
-	return Number.isNaN(t) ? null : Math.max(0, Math.floor((now - t) / 86_400_000));
-}
-
 /** A rise where a rise is bad (searches that found nothing) reads red. */
 const inverted = (t: Trend): Trend => (t && t.dir !== 'flat' ? { ...t, bad: t.dir === 'up' } : t);
 
@@ -73,10 +65,4 @@ export function pulseTiles(p: AdminTrends['pulse']): PulseTile[] {
 export function levelProgress(l: { done: number; total: number }): { pct: number; text: string } {
 	const pct = l.total ? Math.round((l.done / l.total) * 100) : 0;
 	return { pct, text: `${num(l.done)} / ${num(l.total)}` };
-}
-
-/** How long the oldest item has waited, in days ("12 days"). */
-export function waitedFor(iso: string, now: Date = new Date()): string {
-	const days = daysSince(iso, now.getTime()) ?? 0;
-	return `${num(days)} day${days === 1 ? '' : 's'}`;
 }

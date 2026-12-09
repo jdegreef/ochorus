@@ -245,6 +245,152 @@ class SpanishEditionTests(SimpleTestCase):
             Source(fake.root, "PSA", "xx")
 
 
+class VietnameseEditionTests(SimpleTestCase):
+    """`--language vi`: OWB-vi's psalm titles, its pronoun for God, its notes."""
+
+    def source(self, code: str, records: list[dict], name: str) -> Source:
+        for r in records:
+            r["renderings"]["vi"] = {"B": r["renderings"].pop("en")["B"]}
+        chapter = records[0]["refs"][0].split(".")[1]
+        fake = FakeCheckout({code: {chapter: records}}, {})
+        self.addCleanup(fake.close)
+        (fake.root / "data" / "books.json").write_text(
+            json.dumps({"books": {code: {"en": code, "vi": name}}})
+        )
+        return Source(fake.root, code, "vi")
+
+    def test_a_fused_psalm_title_is_peeled_and_the_pronoun_is_capitalised(self):
+        source = self.source("PSA", [record(
+            "PSA.23.1.s1", ["PSA.23.1"],
+            "Thi thiên của Đa-vít. \\q {{divine_name:CHÚA|Gia-vê}} là Đấng chăn dắt tôi; "
+            "\\q tôi tin cậy {{deity_pronoun:ngài|Ngài}}.",
+        )], "Thi Thiên")
+        self.assertEqual(
+            layout(source, 23, source.chapters()[23]),
+            "<p><em>Thi thiên của Đa-vít.</em></p>"
+            "<p>CHÚA là Đấng chăn dắt tôi;<br>tôi tin cậy Ngài.</p>",
+        )
+
+    def test_a_title_of_several_sentences_is_peeled_whole(self):
+        source = self.source("PSA", [record(
+            "PSA.122.1.s1", ["PSA.122.1"],
+            "Bài ca đi lên. Của Đa-vít. \\q Tôi tràn đầy niềm vui.",
+        )], "Thi Thiên")
+        self.assertEqual(
+            layout(source, 122, source.chapters()[122]),
+            "<p><em>Bài ca đi lên. Của Đa-vít.</em></p><p>Tôi tràn đầy niềm vui.</p>",
+        )
+
+    def test_marks_endings_take_their_vietnamese_note(self):
+        source = self.source("MRK", [
+            record("MRK.16.8.s1", ["MRK.16.8"], "Các bà sợ hãi."),
+            record("MRK.16.8.s2", ["MRK.16.8"], "[Một đoạn kết ngắn.]"),
+        ], "Mác")
+        html = layout(source, 16, source.chapters()[16])
+        self.assertIn("<em>Các bản chép tay sớm nhất của sách Mác kết thúc ở 16:8.", html)
+        self.assertIn("<blockquote><p>[Một đoạn kết ngắn.]", html)
+
+
+class HindiEditionTests(SimpleTestCase):
+    """`--language hi`: OWB-hi's psalm titles, which end in the danda, and its notes."""
+
+    def source(self, code: str, records: list[dict], name: str) -> Source:
+        for r in records:
+            r["renderings"]["hi"] = {"B": r["renderings"].pop("en")["B"]}
+        chapter = records[0]["refs"][0].split(".")[1]
+        fake = FakeCheckout({code: {chapter: records}}, {})
+        self.addCleanup(fake.close)
+        (fake.root / "data" / "books.json").write_text(
+            json.dumps({"books": {code: {"en": code, "hi": name}}})
+        )
+        return Source(fake.root, code, "hi")
+
+    def test_a_fused_psalm_title_is_peeled(self):
+        source = self.source("PSA", [record(
+            "PSA.23.1.s1", ["PSA.23.1"],
+            "दाऊद का भजन। \\q {{divine_name:प्रभु|याहवे}} मेरे चरवाहे हैं; "
+            "\\q मुझे कभी किसी चीज़ की कमी नहीं होगी।",
+        )], "भजन संहिता")
+        self.assertEqual(
+            layout(source, 23, source.chapters()[23]),
+            "<p><em>दाऊद का भजन।</em></p>"
+            "<p>प्रभु मेरे चरवाहे हैं;<br>मुझे कभी किसी चीज़ की कमी नहीं होगी।</p>",
+        )
+
+    def test_a_title_of_several_sentences_is_peeled_whole(self):
+        source = self.source("PSA", [record(
+            "PSA.122.1.s1", ["PSA.122.1"],
+            "चढ़ाई का गीत। दाऊद का। \\q मेरा मन आनंद से भर गया।",
+        )], "भजन संहिता")
+        self.assertEqual(
+            layout(source, 122, source.chapters()[122]),
+            "<p><em>चढ़ाई का गीत। दाऊद का।</em></p><p>मेरा मन आनंद से भर गया।</p>",
+        )
+
+    def test_a_first_line_that_only_names_a_prayer_stays_in_the_psalm(self):
+        source = self.source("PSA", [record(
+            "PSA.143.1.s1", ["PSA.143.1"],
+            "दाऊद का भजन। \\q हे प्रभु, मेरी प्रार्थना सुन; \\q मेरी पुकार पर कान लगा।",
+        )], "भजन संहिता")
+        self.assertEqual(
+            layout(source, 143, source.chapters()[143]),
+            "<p><em>दाऊद का भजन।</em></p>"
+            "<p>हे प्रभु, मेरी प्रार्थना सुन;<br>मेरी पुकार पर कान लगा।</p>",
+        )
+
+    def test_marks_endings_take_their_hindi_note(self):
+        source = self.source("MRK", [
+            record("MRK.16.8.s1", ["MRK.16.8"], "वे डरी हुई थीं।"),
+            record("MRK.16.8.s2", ["MRK.16.8"], "[एक छोटा अंत।]"),
+        ], "मरकुस")
+        html = layout(source, 16, source.chapters()[16])
+        self.assertIn("<em>मरकुस की सबसे पुरानी पांडुलिपियाँ 16:8 पर समाप्त होती हैं।", html)
+        self.assertIn("<blockquote><p>[एक छोटा अंत।]", html)
+
+
+class ChineseEditionTests(SimpleTestCase):
+    """`--language zh`: written without spaces, so nothing joins with one."""
+
+    def source(self, code: str, records: list[dict], name: str) -> Source:
+        for r in records:
+            r["renderings"]["zh"] = {"B": r["renderings"].pop("en")["B"]}
+        chapter = records[0]["refs"][0].split(".")[1]
+        fake = FakeCheckout({code: {chapter: records}}, {})
+        self.addCleanup(fake.close)
+        (fake.root / "data" / "books.json").write_text(
+            json.dumps({"books": {code: {"en": code, "zh": name}}})
+        )
+        return Source(fake.root, code, "zh")
+
+    def test_sentences_and_verses_run_on_with_no_space(self):
+        source = self.source("MRK", [
+            record("MRK.4.39.s1", ["MRK.4.39"], "耶稣醒来。"),
+            record("MRK.4.40.s1", ["MRK.4.40"], "风停了。"),
+            record("MRK.4.41.s1", ["MRK.4.41"], "他问他们。"),
+        ], "马可福音")
+        self.assertEqual(
+            layout(source, 4, source.chapters()[4]), "<p>耶稣醒来。风停了。他问他们。</p>"
+        )
+
+    def test_a_poetry_break_drops_its_layout_space_and_the_title_is_peeled(self):
+        source = self.source("PSA", [record(
+            "PSA.23.1.s1", ["PSA.23.1"],
+            "大卫的诗。 \\q 牧养我的，是{{divine_name:上主|雅威}}； \\q 我永远不会有缺乏。",
+        )], "诗篇")
+        self.assertEqual(
+            layout(source, 23, source.chapters()[23]),
+            "<p><em>大卫的诗。</em></p><p>牧养我的，是上主；<br>我永远不会有缺乏。</p>",
+        )
+
+    def test_a_space_beside_latin_letters_is_kept(self):
+        source = self.source("MRK", [
+            record("MRK.1.1.s1", ["MRK.1.1"], "这是 Open Word Bible 的译文。"),
+        ], "马可福音")
+        self.assertEqual(
+            layout(source, 1, source.chapters()[1]), "<p>这是 Open Word Bible 的译文。</p>"
+        )
+
+
 class NewTestamentTests(SimpleTestCase):
     def test_revelation_12_18_opens_english_chapter_13(self):
         """OWB's hand-kept New Testament table: SBLGNT 12:18 is English 13:1."""

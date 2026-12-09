@@ -4,7 +4,9 @@ import {
 	AI_SEARCH_AGENTS,
 	AI_TRAINING_AGENTS,
 	APP_ONLY,
+	BLOCKED_AGENTS,
 	appOnlyDisallows,
+	blockedGroupLines,
 	userAgentLines
 } from './robots';
 
@@ -44,5 +46,31 @@ describe('userAgentLines', () => {
 	it('holds only User-agent lines, so no rule splits the group', () => {
 		expect(lines.every((l) => l.startsWith('User-agent: '))).toBe(true);
 		expect(new Set(lines).size).toBe(lines.length);
+	});
+});
+
+describe('blockedGroupLines', () => {
+	const lines = blockedGroupLines();
+
+	it('names each blocked crawler once and disallows the whole site', () => {
+		expect(lines.at(-1)).toBe('Disallow: /');
+		for (const a of BLOCKED_AGENTS) expect(lines).toContain(`User-agent: ${a}`);
+		expect(new Set(lines).size).toBe(lines.length);
+	});
+
+	it('never blocks a search engine or a welcomed AI agent', () => {
+		const welcome = [
+			...AI_SEARCH_AGENTS,
+			...AI_TRAINING_AGENTS,
+			'Googlebot',
+			'Bingbot',
+			'DuckDuckBot',
+			'YandexBot',
+			'Baiduspider',
+			'Yeti',
+			'SeznamBot',
+			'PetalBot'
+		].map((a) => a.toLowerCase());
+		for (const a of BLOCKED_AGENTS) expect(welcome).not.toContain(a.toLowerCase());
 	});
 });

@@ -40,6 +40,7 @@ from __future__ import annotations
 
 import argparse
 import io
+import json
 import sys
 from pathlib import Path
 from typing import NamedTuple
@@ -48,9 +49,11 @@ BACKEND = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BACKEND))
 
 from library.content_fixtures import book_editions, persist_field  # noqa: E402
+from library.cover_face import TONES_FILE  # noqa: E402
 from library.covers import (  # noqa: E402
     COVER_WIDTHS,
     RASTER_SUFFIXES,
+    THUMB_WIDTH,
     WASH_WIDTH,
     art_url,
     shares_a_ground,
@@ -80,7 +83,7 @@ def write_variants(source: Path, dry_run: bool, root: Path = COVERS) -> list[str
     # it stands in for. webp carries alpha.
     im = Image.open(source)
     im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") else "RGB")
-    for width in (*COVER_WIDTHS, WASH_WIDTH):
+    for width in (*COVER_WIDTHS, WASH_WIDTH, THUMB_WIDTH):
         # NEVER upscale. Every committed cover is 600px wide or less, so a
         # literal 640 would invent pixels — measured at 18% more bytes and a
         # third more encode time for no detail. The FILENAME keeps the nominal
@@ -97,6 +100,33 @@ def write_variants(source: Path, dry_run: bool, root: Path = COVERS) -> list[str
             dest.write_bytes(buf.getvalue())
         written.append(str(dest.relative_to(root)))
     return written
+
+
+def tone_of(source: Path) -> str:
+    """The painting's average colour as #rrggbb: what a cover shows while its
+    pixels are still on the way (`BookCover`'s placeholder). Averaged in the
+    file's own sRGB values, as a browser blends them; alpha is flattened."""
+    from PIL import Image
+
+    im = Image.open(source).convert("RGB").resize((1, 1), Image.BOX)
+    return "#{:02x}{:02x}{:02x}".format(*im.getpixel((0, 0)))
+
+
+def write_tones(sources: set[Path], dry_run: bool) -> bool:
+    """Write `cover_tones/tones.json` (url -> tone) for every PAINTING; say
+    whether it changed. Paintings only: a plate is a few KB of SVG and paints at once, and a
+    designed raster's placeholder already is its own `cover_color`."""
+    tones = {
+        "/" + str(s.relative_to(COVERS.parent)): tone_of(s)
+        for s in sorted(sources)
+        if s.parent.name == "art"
+    }
+    text = json.dumps(tones, indent=1, sort_keys=True) + "\n"
+    if TONES_FILE.is_file() and TONES_FILE.read_text() == text:
+        return False
+    if not dry_run:
+        TONES_FILE.write_text(text)
+    return True
 
 
 class Repoint(NamedTuple):
@@ -234,6 +264,8 @@ def main() -> int:
     wrote: list[str] = []
     for source in sorted(sources):
         wrote += write_variants(source, args.dry_run)
+    if write_tones(sources, args.dry_run):
+        wrote.append(str(TONES_FILE.relative_to(BACKEND)))
 
     verb = "would write" if args.dry_run else "wrote"
     moved = "would repoint" if args.dry_run else "repointed"

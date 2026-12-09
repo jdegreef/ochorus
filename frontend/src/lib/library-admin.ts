@@ -22,8 +22,7 @@ export function maskEmail(email: string): string {
 
 export interface AdminSourceTypeCounts {
 	public_domain: number;
-	ai_reviewed: number;
-	ai_unreviewed: number;
+	ai_translation: number;
 }
 
 export interface AdminTotals {
@@ -62,7 +61,6 @@ export interface AdminLanguageStat {
 export interface AdminAttention {
 	unpublished_books: number;
 	unpublished_sermons: number;
-	unreviewed_translations: number;
 	authors_without_bio: number;
 	empty_chapters: number;
 }
@@ -81,7 +79,7 @@ export interface AdminStats {
 	totals: AdminTotals;
 	languages: AdminLanguageStat[];
 	source_types: AdminSourceTypeCounts;
-	author_translations: { total: number; reviewed: number; unreviewed: number };
+	author_translations: { total: number; stale: number };
 	attention: AdminAttention;
 	recent_books: AdminRecentBook[];
 	/** When the server computed these figures — they are memoised until content
@@ -111,10 +109,6 @@ export interface AdminTrendLanguage {
 	name: string;
 	is_live: boolean;
 	level1: { done: number; total: number };
-	ai_translations: number;
-	unreviewed: number;
-	/** Share of its AI translations a person has approved; null with none. */
-	reviewed_share: number | null;
 	/** Daily health scores, oldest first (the Language health page's snapshots). */
 	health: { date: string; health: number }[];
 }
@@ -128,21 +122,6 @@ export interface AdminTrends {
 		weeks: string[];
 	};
 	languages: AdminTrendLanguage[];
-	review: {
-		waiting: number;
-		oldest: {
-			kind: 'book' | 'sermon';
-			slug: string;
-			language: string;
-			title: string;
-			created_at: string;
-		} | null;
-		weeks: string[];
-		arrived: number[];
-		approved: number[];
-		/** Whether the queue has recorded any decision at all yet. */
-		has_decisions: boolean;
-	};
 	computed_at: string;
 }
 
@@ -154,7 +133,6 @@ export const getAdminTrends = (refresh = false) =>
 // aggregated across pages. The API returns raw numbers; the page ranks them and
 // owns the labels and links (admin is English-only).
 export interface AdminAttentionSignals {
-	unreviewed_translations: number;
 	unpublished_books: number;
 	unpublished_sermons: number;
 	authors_without_bio: number;
@@ -162,6 +140,21 @@ export interface AdminAttentionSignals {
 	empty_books: number;
 	languages_missing_books: { code: string; name: string; sermons: number }[];
 	searches: { total_30d: number; zero_30d: number; zero_rate: number };
+	/** The viewer's language scope for these counts; null = every language. */
+	scope: string[] | null;
+	/** The work queues the viewer can open, with how long the oldest has waited. */
+	queues: AttentionQueue[];
+}
+
+/** `fresh` under a week, `aging` from 7 days, `stale` from 14 (or paused sends). */
+export interface AttentionQueue {
+	key: 'feedback' | 'scheduled' | 'paused';
+	label: string;
+	href: string;
+	count: number;
+	oldest_at: string | null;
+	oldest_days: number;
+	tone: 'fresh' | 'aging' | 'stale';
 }
 
 // The team / access console — super admin only. Grant/revoke scoped admin
@@ -246,8 +239,16 @@ export const grantAdminAccess = (payload: {
 	languages?: string[];
 	/** Put back exactly these rows (Undo after a revoke) instead of granting. */
 	restore?: AdminScope[];
+	/** Email the grantee about a role grant (the grant form's checkbox). */
+	notify?: boolean;
 }) =>
-	apiFetch<{ email: string; scopes: AdminScope[]; removed: string[] }>('/api/admin/team/', {
+	apiFetch<{
+		email: string;
+		scopes: AdminScope[];
+		removed: string[];
+		/** What happened to the note: '' when none was asked for. */
+		notified: '' | 'sent' | 'skipped' | 'failed';
+	}>('/api/admin/team/', {
 		method: 'POST',
 		body: JSON.stringify(payload)
 	});
@@ -290,7 +291,230 @@ export interface AdminUnpublished {
 /** Unpublished books and sermons — the worklist for the "unpublished" chips. */
 export const getAdminUnpublished = () => apiFetch<AdminUnpublished>('/api/admin/unpublished/');
 
-// --- Inventory lists (/admin/books, /admin/authors, …) ------------------------
+// --- Start here (the dashboard's first-steps card) ----------------------------
+export interface OnboardingStep {
+	key: string;
+	title: string;
+	why: string;
+	href: string;
+	/** Ticked from the admin log: the viewer has done this at least once. */
+	done: boolean;
+}
+export const getOnboarding = () =>
+	apiFetch<{ steps: OnboardingStep[] }>('/api/admin/onboarding/');
+
+// --- My work (/admin/my-work) -------------------------------------------------
+// What is waiting on the signed-in admin, gathered from the existing queues.
+export interface MyWorkItem {
+	id: string;
+	label: string;
+	meta: string;
+	at: string;
+	href: string;
+}
+export interface MyWorkSection {
+	key: 'feedback' | 'confirm' | 'proposed' | 'emails';
+	title: string;
+	/** What to say when the section has nothing in it. */
+	empty: string;
+	href: string;
+	items: MyWorkItem[];
+}
+export const getMyWork = () =>
+	apiFetch<{ me: string; sections: MyWorkSection[]; total: number }>('/api/admin/my-work/');
+
+// --- Bible versions (/languages/bibles) ---------------------------------------------
+
+/** A work whose translation notes quote Scripture and never name OWB. */
+export interface RequoteItem {
+	type: 'book' | 'sermon' | 'bio';
+	slug: string;
+	title: string;
+	quotations: number;
+	/** The Bible the notes name, or '' when they name none. */
+	source: string;
+	/** The open re-quote issue, if one is filed. */
+	job_url: string;
+}
+
+export interface BibleLanguage {
+	code: string;
+	name: string;
+	status: string;
+	bible_code: string;
+	bible_label: string;
+	bible_licence: string;
+	/** Quotes the Open Word Bible, by its settings or the founder's decision. */
+	owb: boolean;
+	/** Decided OWB, but the settings still name another Bible. */
+	settings_lag: boolean;
+	backlog: number;
+	queued: number;
+	/** Only for the language asked for with `?language=`. */
+	items?: RequoteItem[];
+}
+
+export const getBibles = (language = '') =>
+	apiFetch<{ languages: BibleLanguage[]; can_queue: boolean; github: boolean }>(
+		`/api/admin/bibles/${language ? `?language=${encodeURIComponent(language)}` : ''}`
+	);
+
+export const queueRequote = (type: RequoteItem['type'], slug: string, language: string) =>
+	apiFetch<{ url: string; created: boolean }>('/api/admin/bibles/requote/', {
+		method: 'POST',
+		body: JSON.stringify({ type, slug, language })
+	});
+
+// --- Jobs board (/languages/jobs) -------------------------------------------------
+
+/** Where one open job is now (backend `admin_views/jobs_board.py`). */
+export type JobBoardStatus =
+	| 'queued'
+	| 'in_progress'
+	| 'stalled'
+	| 'done'
+	| 'unknown';
+
+export interface JobBoardRow {
+	kind: 'translation' | 'content_edit';
+	/** book / sermon / plan / bio / topic / article, or a content-edit kind. */
+	type: string;
+	slug: string;
+	language: string;
+	title: string;
+	number: number | null;
+	url: string;
+	status: JobBoardStatus;
+	/** The open PR shipping it, when there is one. */
+	pr_url: string | null;
+	/** `urgent` jobs are taken before older ones. */
+	priority?: 'normal' | 'urgent';
+	/** The batch the job was filed in ('' when none). */
+	batch?: string;
+	created_at: string;
+	updated_at: string;
+}
+
+export interface JobsBoard {
+	configured: boolean;
+	/** ok, stale (last good read), partial (content-edit read failed), down, off. */
+	github: 'ok' | 'stale' | 'partial' | 'down' | 'off';
+	read_at?: string | null;
+	stale_after_hours?: number;
+	counts?: Partial<Record<JobBoardStatus, number>>;
+	jobs: JobBoardRow[];
+}
+
+/** Every open job; `refresh` skips the server's ~2-minute cached read. */
+export const getJobsBoard = (refresh = false) =>
+	apiFetch<JobsBoard>(`/api/admin/jobs/${refresh ? '?refresh=1' : ''}`);
+
+/** Release a worker's claim, or withdraw a job (closed as not planned). */
+export const actOnJob = (number: number, action: 'release' | 'withdraw') =>
+	apiFetch<{ number: number; action: string; ok: boolean }>('/api/admin/jobs/action/', {
+		method: 'POST',
+		body: JSON.stringify({ number, action })
+	});
+
+// --- System status (/admin/status) -------------------------------------------
+// When each scheduled job last ran (JobHeartbeat) and whether email goes out.
+export type JobState = 'ok' | 'late' | 'failing' | 'paused' | 'never';
+export interface StatusJob {
+	name: string;
+	label: string;
+	group: 'email_cron' | 'deploy';
+	state: JobState;
+	late_after_minutes: number | null;
+	last_started_at: string | null;
+	last_ok_at: string | null;
+	last_error: string;
+	runs: number;
+}
+export interface AdminStatus {
+	now: string;
+	sending: {
+		enabled: boolean;
+		switch_on: boolean;
+		provider_key_set: boolean;
+		base_urls_set: boolean;
+		allowlist_size: number;
+	};
+	jobs: StatusJob[];
+	content: {
+		unbuilt_changes: number;
+		deploy_fired_at: string | null;
+		last_audit_scan_at: string | null;
+		last_health_snapshot: string | null;
+	};
+	worst: 'ok' | 'late' | 'failing' | 'never';
+}
+export const getAdminStatus = () => apiFetch<AdminStatus>('/api/admin/status/');
+
+/** What is merged on main but not live yet, and when the deploy train leaves. */
+export interface PendingDeploy {
+	live_commit: string;
+	main_commit: string;
+	/** null when GitHub couldn't be asked (`github` says why). */
+	ahead_by: number | null;
+	commits: { sha: string; title: string; at: string; url: string }[];
+	next_train_at: string;
+	deploy_train: boolean;
+	/** A super admin with a deploy token set: the Deploy now button works. */
+	can_deploy: boolean;
+	github: 'ok' | 'stale' | 'down' | 'off';
+	read_at?: string;
+}
+export const getPendingDeploy = (refresh = false) =>
+	apiFetch<PendingDeploy>(`/api/admin/status/deploys/${refresh ? '?refresh=1' : ''}`);
+export const deployNow = (force = false) =>
+	apiFetch<{ started: boolean; detail: string }>('/api/admin/status/deploy-now/', {
+		method: 'POST',
+		body: JSON.stringify({ force })
+	});
+
+export type PrCheck = 'passing' | 'failing' | 'running' | 'none' | null;
+export interface OpenPr {
+	number: number;
+	title: string;
+	url: string;
+	author: string;
+	draft: boolean;
+	auto_merge: boolean;
+	created_at: string;
+	/** The required check on the head commit; null when it wasn't looked up. */
+	check: PrCheck;
+	/** How many queue jobs it ships. */
+	jobs: number;
+}
+export interface OpenPrs {
+	configured: boolean;
+	prs: OpenPr[];
+	read_at?: string;
+	stale?: boolean;
+	required_check?: string;
+}
+export const getOpenPrs = (refresh = false) =>
+	apiFetch<OpenPrs>(`/api/admin/status/prs/${refresh ? '?refresh=1' : ''}`);
+
+/** A setup step outside the code: `auto` ones are read from settings. */
+export interface Chore {
+	id: string;
+	title: string;
+	why: string;
+	where: string;
+	done: boolean;
+	how: 'auto' | 'manual';
+	by: string;
+	at: string | null;
+}
+export const getChores = () => apiFetch<{ chores: Chore[] }>('/api/admin/status/chores/');
+export const markChore = (id: string, done: boolean) =>
+	apiFetch<{ id: string; done: boolean }>('/api/admin/status/chores/', {
+		method: 'POST',
+		body: JSON.stringify({ id, done })
+	});
+
+// --- Inventory lists (/content/books, /content/authors, …) ------------------------
 // One page of one kind, filtered and sorted server-side; the per-kind columns
 // and links live in `$lib/adminCatalog`.
 export const getAdminCatalog = (kind: CatalogKind, query: CatalogQuery = {}) =>
@@ -329,10 +553,10 @@ export interface AdminCover {
 }
 export const getAdminCovers = () => apiFetch<AdminCover[]>('/api/admin/covers/');
 
-// Per-language health: one composite score (readiness + coverage + review +
-// engagement) per language, ranked, so the dashboard can lead with where the
+// Per-language health: one composite score (readiness + coverage + engagement)
+// per language, ranked, so the dashboard can lead with where the
 // next hour of work should go. Read-only and derived — see the backend view.
-export type HealthScoreKey = 'readiness' | 'coverage' | 'review' | 'engagement';
+export type HealthScoreKey = 'readiness' | 'coverage' | 'engagement';
 /** What each component weighs in the composite (sums to 1). */
 export type HealthWeights = Record<HealthScoreKey, number>;
 /** The kinds of content coverage blends. */
@@ -350,7 +574,6 @@ export interface AdminLanguageHealth {
 	scores: Record<HealthScoreKey, number>;
 	content: {
 		published_books: number;
-		unreviewed_books: number;
 		sermons: number;
 		bios: number;
 		plans: number;
@@ -420,11 +643,9 @@ export interface AdminLangPlan {
 export interface AdminLangBio {
 	slug: string;
 	name: string;
-	reviewed: boolean;
 }
 
-/** Like a sermon, but authorless; carries source_type so the row can badge an
- *  unreviewed AI translation. */
+/** Like a sermon, but authorless; carries source_type (original or AI translation). */
 export interface AdminLangArticle {
 	slug: string;
 	title: string;
@@ -555,6 +776,30 @@ export const checkAdminLanguageDeploy = (code: string) =>
 		`/api/admin/languages/${encodeURIComponent(code)}/deploy-check/`
 	);
 
+/** A launch step outside the app (edge rule, Search Console, …), ticked by hand. */
+export interface GoLiveStep {
+	id: string;
+	title: string;
+	why: string;
+	where: string;
+	/** Text to copy, already filled in for this language; may be empty. */
+	copy: string;
+	done: boolean;
+	by: string;
+	at: string | null;
+}
+
+export const getGoLiveSteps = (code: string) =>
+	apiFetch<{ code: string; steps: GoLiveStep[] }>(
+		`/api/admin/languages/${encodeURIComponent(code)}/golive-steps/`
+	);
+
+export const markGoLiveStep = (code: string, step: string, done: boolean) =>
+	apiFetch<{ code: string; step: string; done: boolean }>(
+		`/api/admin/languages/${encodeURIComponent(code)}/golive-steps/`,
+		{ method: 'POST', body: JSON.stringify({ step, done }) }
+	);
+
 export const getAdminLanguageDetail = (code: string) =>
 	apiFetch<AdminLanguageDetail>(`/api/admin/languages/${encodeURIComponent(code)}/`);
 
@@ -586,7 +831,6 @@ export interface AdminTargetItem {
 	done: boolean;
 	/** An edition exists but is unpublished. */
 	drafted: boolean;
-	reviewed: boolean;
 	/** Under copyright: no translation job can be filed. */
 	blocked: boolean;
 	/** Plans only: source books/articles this language still lacks. */
@@ -599,7 +843,6 @@ export interface AdminTargetKind {
 	label: string;
 	target: number;
 	done: number;
-	reviewed: number;
 	groups: { label: string; items: AdminTargetItem[] }[];
 }
 
@@ -725,6 +968,9 @@ export interface AdminTranslationJob {
 	url: string;
 	number: number;
 	state: 'queued' | 'in_progress';
+	priority?: 'normal' | 'urgent';
+	batch?: string;
+	per_pr?: number | null;
 	created_at: string;
 }
 
@@ -759,11 +1005,22 @@ export const countJobsByLanguageType = (
 	return counts;
 };
 
-export const createAdminTranslationJob = (body: {
-	type: TranslationJobType;
-	slug: string;
-	language: string;
-}) =>
+/** How a set of jobs filed together ships: ahead of older jobs or not, as one
+ *  batch of `per_pr` items per PR, with a note for the worker. */
+export interface JobBatchOptions {
+	priority?: 'normal' | 'urgent';
+	batch?: string;
+	per_pr?: number;
+	note?: string;
+}
+
+export const createAdminTranslationJob = (
+	body: {
+		type: TranslationJobType;
+		slug: string;
+		language: string;
+	} & JobBatchOptions
+) =>
 	apiFetch<{ job: AdminTranslationJob; created: boolean }>('/api/admin/translation-jobs/', {
 		method: 'POST',
 		body: JSON.stringify(body)
@@ -820,10 +1077,10 @@ export interface AdminCoverage {
 	sermons: AdminCoverageRow[];
 	plans: AdminCoverageRow[];
 	// Row = author; the English cell is the original Author.bio_html, translated
-	// cells carry ai_reviewed / ai_unreviewed.
+	// cells carry ai_translation.
 	bios: AdminCoverageRow[];
 	// Row = article slug, titled by its h1; no author. The English original is
-	// "present", translated cells carry ai_reviewed / ai_unreviewed. Optional
+	// "present", translated cells carry ai_translation. Optional
 	// across the deploy window (an SPA ahead of the API).
 	articles?: AdminCoverageRow[];
 	// The series the Books matrix can be narrowed to. Optional across the
@@ -834,7 +1091,7 @@ export interface AdminCoverage {
 export const getAdminCoverage = () => apiFetch<AdminCoverage>('/api/admin/coverage/');
 
 /** A stale translation still matches its (changed) English — e.g. the English
- * fix was a typo — so re-baseline it and clear its ↻. Review act in that language. */
+ * fix was a typo — so re-baseline it and clear its ↻. A translate act in that language. */
 export const markTranslationCurrent = (body: {
 	kind: 'book' | 'sermon' | 'article';
 	slug: string;
@@ -844,272 +1101,6 @@ export const markTranslationCurrent = (body: {
 		method: 'POST',
 		body: JSON.stringify(body)
 	});
-
-// AI-translation review queue: books, sermons and author bios awaiting a
-// native-speaker check — filtered, faceted and paged, with mechanical checks
-// attached to the visible page.
-
-export interface ReviewFlags {
-	tags_match: boolean;
-	tag_counts: [number, number];
-	ratio: number | null;
-	band: [number, number] | null;
-	ratio_in_band: boolean | null;
-	quote_style: string;
-	quote_style_consistent: boolean;
-}
-
-export interface ReviewNoteRef {
-	reference: string;
-	block_index: number | null;
-	status: string;
-}
-
-export interface ReviewOutcome {
-	outcome: 'approved' | 'needs_work';
-	note: string;
-	reviewer: string;
-	decided_at: string;
-	// Maker-checker: an approval recorded by a reviewer who lacks review:approve
-	// is provisional (not applied) until an approver confirms it.
-	provisional?: boolean;
-	confirmed_by?: string;
-}
-
-export type ReviewKind = 'book' | 'sermon' | 'bio';
-
-export interface ReviewItem {
-	kind: ReviewKind;
-	slug: string;
-	language: string;
-	title: string;
-	author: string;
-	chapters: number | null;
-	words: number | null;
-	scripture_ref: string;
-	has_short?: boolean;
-	has_long?: boolean;
-	created_at: string;
-	flagged: boolean;
-	/** Whether the pipeline recorded ANY scripture notes. Absence is not safety. */
-	notes_recorded: boolean;
-	notes: {
-		mined: number;
-		self_rendered: number;
-		/** How many of this translation's verses already carry a decision. */
-		settled: number;
-		references: ReviewNoteRef[];
-	};
-	provenance: { job_issue: number | null; pull_request: number | null } | null;
-	outcome: ReviewOutcome | null;
-	flags?: ReviewFlags | null;
-	/** Which kind of review it needs — see `ReviewLane`. */
-	lane: ReviewLane;
-	/** Reader impact — the default order (backend library/review_impact.py). */
-	impact: ReviewImpact;
-}
-
-/**
- * How much readers read an edition awaiting review. `readers`: measured on this
- * edition (signed-in readers with progress in the window, the recent ones
- * counted twice). `estimate`: nobody has read it yet, so the English edition's
- * score × the language's share of readers. `none`: no signal at all.
- */
-export interface ReviewImpact {
-	score: number;
-	basis: 'readers' | 'estimate' | 'none';
-	readers: number;
-	readers_recent: number;
-	en_score: number;
-}
-
-/**
- * The four lanes of the queue. `ready`: examined, nothing flagged — the only
- * bulk-approvable lane. `verses`: the translator rendered scripture itself, so
- * each verse needs settling. `unexamined`: no scripture notes at all, so it must
- * be read in full. `needs_work`: sent back.
- */
-export type ReviewLane = 'ready' | 'verses' | 'unexamined' | 'needs_work';
-
-export interface ReviewQueue {
-	results: ReviewItem[];
-	total: number;
-	filtered: number;
-	/** Lane counts for the language / type in view. */
-	lanes: Record<ReviewLane, number>;
-	/** When the longest-waiting item in view arrived ("" when none). */
-	oldest_created_at: string;
-	page: number;
-	pages: number;
-	page_size: number;
-	facets: { language: Record<string, number>; kind: Record<string, number> };
-	/**
-	 * Language code → its English name, from the `Language` registry.
-	 *
-	 * Served rather than held as a map here because an admin can add a language
-	 * without a deploy, and its first translations arrive in this very queue —
-	 * a frontend map has no way to know that language's name and rendered a bare
-	 * code instead. Covers every language present in the queue; a code with no
-	 * registry row maps to itself.
-	 */
-	language_names: Record<string, string>;
-	/** `?next=N` echoed back: the list is the top N by impact (0 = normal paging). */
-	next: number;
-	impact: {
-		window_days: number;
-		recent_days: number;
-		explanation: string;
-		/** Language → its share of active readers (the estimate's multiplier). */
-		language_share: Record<string, number>;
-	};
-}
-
-export interface ReviewQueueParams {
-	kind?: string;
-	language?: string;
-	lane?: string;
-	sort?: string;
-	page?: number;
-	/** One work (the coverage matrix's deep link) — shown whatever its outcome. */
-	slug?: string;
-	/** Only the top N by reader impact: "next N to review". */
-	next?: number;
-}
-
-export const getReviewQueue = (p: ReviewQueueParams = {}) => {
-	const q = new URLSearchParams();
-	if (p.kind) q.set('kind', p.kind);
-	if (p.language) q.set('language', p.language);
-	if (p.lane) q.set('lane', p.lane);
-	if (p.sort) q.set('sort', p.sort);
-	if (p.slug) q.set('slug', p.slug);
-	if (p.next) q.set('next', String(p.next));
-	if (p.page && p.page > 1) q.set('page', String(p.page));
-	const qs = q.toString();
-	return apiFetch<ReviewQueue>(`/api/admin/review-queue/${qs ? `?${qs}` : ''}`);
-};
-
-export interface ReviewTarget {
-	kind: ReviewKind;
-	slug: string;
-	language: string;
-}
-
-/** Record a decision for one item or a batch. 207 = some rows were held back. */
-export const decideReview = (body: {
-	items: ReviewTarget[];
-	outcome: 'approved' | 'needs_work';
-	note?: string;
-}) =>
-	apiFetch<{
-		ok: boolean;
-		// `status`: 'confirmed' (the field flipped — live on the next rebuild),
-		// 'provisional' (recorded, NOT applied: the actor lacks review:approve and
-		// an approver must confirm it), or the outcome ('needs_work').
-		decided: (ReviewTarget & { status?: 'confirmed' | 'provisional' | 'needs_work' })[];
-		skipped: (ReviewTarget & { reason: string })[];
-	}>('/api/admin/review-queue/', { method: 'POST', body: JSON.stringify(body) });
-
-/** Undo a decision, returning the item to the queue. */
-export const undoReview = (t: ReviewTarget) => {
-	const q = new URLSearchParams({ kind: t.kind, slug: t.slug, language: t.language });
-	return apiFetch<{ ok: boolean }>(`/api/admin/review-queue/?${q}`, { method: 'DELETE' });
-};
-
-/** One flagged verse: what it says, where, and whether anyone has settled it. */
-export interface ReviewVerse {
-	reference: string;
-	status: string;
-	block_index: number | null;
-	source_file: string;
-	/** The rendered wording, resolved from `block_index`. Null when the text has
-	 *  been edited since the note was written and the index no longer lands. */
-	text: string | null;
-	/** Which chapter it sits in, so the reviewer can open the right one. */
-	chapter: number | null;
-	review: {
-		outcome: VerseOutcome;
-		note: string;
-		reviewer: string;
-		decided_at: string;
-	} | null;
-}
-
-export type VerseOutcome = 'approved' | 'needs_work';
-
-export interface ReviewDetail {
-	kind: ReviewKind;
-	slug: string;
-	language: string;
-	chapter: number | null;
-	chapters: { order: number; title: string }[];
-	source: { language: string; blocks: string[] };
-	target: { language: string; blocks: string[] };
-	aligned: boolean;
-	block_counts: [number, number];
-	notes: ReviewVerse[];
-}
-
-/** A reviewer's note on one chapter of a translation (0 for a sermon or bio). */
-export interface ReviewNote {
-	id: number;
-	kind: ReviewKind;
-	slug: string;
-	language: string;
-	chapter: number;
-	note: string;
-	author: string;
-	created_at: string;
-	/** Written by the signed-in reviewer (so they may remove it). */
-	mine: boolean;
-}
-
-export const getReviewNotes = (t: ReviewTarget) =>
-	apiFetch<{ notes: ReviewNote[] }>(
-		`/api/admin/review-queue/notes/?${new URLSearchParams({ kind: t.kind, slug: t.slug, language: t.language })}`
-	);
-
-export const addReviewNote = (body: ReviewTarget & { chapter: number; note: string }) =>
-	apiFetch<ReviewNote>('/api/admin/review-queue/notes/', {
-		method: 'POST',
-		body: JSON.stringify(body)
-	});
-
-/** The longest note the API takes (backend `quality.REVIEW_NOTE_MAX`). */
-export const REVIEW_NOTE_MAX = 2000;
-
-export const deleteReviewNote = (note: { id: number; language: string }) =>
-	apiFetch<ReviewNote>(
-		`/api/admin/review-queue/notes/?${new URLSearchParams({ id: String(note.id), language: note.language })}`,
-		{ method: 'DELETE' }
-	);
-
-/** Settle ONE flagged verse — the unit the review backlog actually moves in. */
-export const decideVerse = (
-	body: ReviewTarget & { reference: string; outcome: VerseOutcome; note?: string }
-) =>
-	apiFetch<ReviewVerse['review']>('/api/admin/review-queue/verse/', {
-		method: 'POST',
-		body: JSON.stringify(body)
-	});
-
-/** Undo one verse decision. */
-export const undoVerse = (t: ReviewTarget & { reference: string }) => {
-	const q = new URLSearchParams({
-		kind: t.kind,
-		slug: t.slug,
-		language: t.language,
-		reference: t.reference
-	});
-	return apiFetch<unknown>(`/api/admin/review-queue/verse/?${q}`, { method: 'DELETE' });
-};
-
-export const getReviewDetail = (t: ReviewTarget & { chapter?: number }) => {
-	const q = new URLSearchParams({ kind: t.kind, slug: t.slug, language: t.language });
-	if (t.chapter) q.set('chapter', String(t.chapter));
-	return apiFetch<ReviewDetail>(`/api/admin/review-queue/detail/?${q}`);
-};
-
 
 // Content audit: quality (book-qa heuristics) + integrity findings. Each check
 // is a capped list with a total.
@@ -2048,6 +2039,8 @@ export type DigestSection = 'letter' | 'continue' | 'new' | 'quote' | 'plan';
 export interface AutoEmailConfig {
 	key: AutoEmailKey;
 	label: string;
+	/** Switched off in code (backend `emails/retired.py`): it builds nothing and can't be turned on. */
+	retired: boolean;
 	enabled: boolean;
 	enabled_at: string | null;
 	require_approval: boolean;
@@ -2073,6 +2066,8 @@ export interface LifecycleStep {
 	/** When it goes out, in words. */
 	when: string;
 	stream: string;
+	/** Switched off (backend `emails/retired.py`): editable, but nothing sends it. */
+	retired: boolean;
 	/** The step's own per-reader words, e.g. {next: 'the next volume'}. */
 	placeholders: Record<string, string>;
 	/** Where its per-reader button goes ('' when its button is fixed). */
@@ -2628,7 +2623,7 @@ export const formatRate = (rate: number) => `${Math.round(rate * 100)}%`;
 /** A chapter row's anchor on its admin book page, and the link to it: what
  *  "Open chapter" lands on (the row with the fix buttons). */
 export const adminChapterId = (language: string, order: number) => `ch-${language}-${order}`;
-export const adminBookHref = (slug: string) => `/admin/books/${encodeURIComponent(slug)}`;
+export const adminBookHref = (slug: string) => `/content/books/${encodeURIComponent(slug)}`;
 /** An edition's section on its admin book page, and the link to it. */
 export const adminEditionId = (language: string) => `ed-${language}`;
 export const adminEditionHref = (slug: string, language: string) =>
@@ -2843,14 +2838,6 @@ export interface AdminSermonLang extends Language {
 	excerpt: string;
 	/** Quotes taken from this edition. */
 	quotes: number;
-	/** The review queue's decision on this edition, when there is one. */
-	review: {
-		outcome: 'approved' | 'needs_work';
-		/** False while an approval is provisional (awaiting an approver). */
-		confirmed: boolean;
-		note: string;
-		decided_at: string;
-	} | null;
 	created_at: string;
 	updated_at: string | null;
 }
@@ -2992,6 +2979,8 @@ export interface AdminSearchStats {
 	top_queries: SearchTopQuery[];
 	unanswered_by_language: SearchUnanswered[];
 	daily: { day: string; searches: number; zero: number }[];
+	/** What the team did in those 14 days, keyed by `day` (Engagement's markers). Absent from an older API. */
+	events?: (Omit<EngagementEvent, 'week' | 'date' | 'recent'> & { day: string })[];
 	by_language: (Language & { searches: number; zero: number })[];
 }
 
@@ -3057,7 +3046,6 @@ export type JobStatus =
 	| 'stalled'
 	| 'pr_open'
 	| 'closed'
-	| 'review'
 	| 'done'
 	| 'unknown';
 
@@ -3099,7 +3087,7 @@ export interface AdminActivityFilters {
 	q?: string;
 	category?: string;
 	actor?: string;
-	/** A JobStatus, or 'needs_me' (pr_open + closed + review: what waits on a person). */
+	/** A JobStatus, or 'needs_me' (pr_open + closed: what waits on a person). */
 	job_status?: string;
 }
 

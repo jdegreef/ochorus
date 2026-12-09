@@ -71,6 +71,9 @@ INSTALLED_APPS = [
 MIDDLEWARE = [
     # Outermost, so its measurement covers every other layer (config/memory.py).
     "config.memory.MemoryLogMiddleware",
+    # Tags the request, its log lines and its Sentry event with one id
+    # (config/request_id.py), and returns it as X-Request-ID.
+    "config.request_id.RequestIdMiddleware",
     "django.middleware.security.SecurityMiddleware",
     # Gzip the API's JSON (not the admin's; config/compression.py says why).
     # Outside every layer that writes the body, so it sees the final bytes;
@@ -78,6 +81,10 @@ MIDDLEWARE = [
     "config.compression.ApiGZipMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "corsheaders.middleware.CorsMiddleware",  # must come before CommonMiddleware
+    # Counts /api/ callers by client family and caps each address's rate
+    # (common/traffic.py). After CORS so a 429 is readable; before the guard so
+    # the census counts what the guard refuses too.
+    "common.traffic.TrafficMiddleware",
     # After CORS, so a refusal still carries the headers a browser needs to read
     # it. Keeps /api/ for Ochorus's own clients (common/api_guard.py).
     "common.api_guard.ApiGuardMiddleware",
@@ -117,8 +124,18 @@ DATABASE_URL = os.getenv("DATABASE_URL", "")
 
 if DATABASE_URL:
     DATABASES = {
-        "default": dj_database_url.parse(DATABASE_URL, conn_max_age=600),
+        # conn_health_checks: a pooled connection the pooler (or a Supabase
+        # restart) has dropped is retried once instead of failing the request
+        # that drew it — the 500 burst after every database maintenance window.
+        "default": dj_database_url.parse(
+            DATABASE_URL, conn_max_age=600, conn_health_checks=True
+        ),
     }
+    # statement_timeout for the web process (config/db_session.py says why
+    # only there).
+    from config import db_session as _db_session
+
+    _db_session.install()
 else:
     DATABASES = {
         "default": {
@@ -453,6 +470,17 @@ API_SERVICE_KEYS = [
     k.strip() for k in os.getenv("API_SERVICE_KEYS", "").split(",") if k.strip()
 ]
 
+# Per-address cap on /api/ (common/traffic.py): requests per minute, 0 = off.
+# Follows API_GUARD_MODE (report logs, enforce answers 429). Sized well above a
+# church or school Wi-Fi with a room of readers behind one address; a mobile
+# carrier's NAT can put far more behind one, so check the "rate cap would
+# refuse" lines during the report phase before enforcing (docs/bot-traffic.md).
+API_RATE_LIMIT = int(os.getenv("API_RATE_LIMIT", "600") or 0)
+if API_RATE_LIMIT < 0:
+    raise ImproperlyConfigured(
+        f"API_RATE_LIMIT must be 0 (off) or a positive number, not {API_RATE_LIMIT}"
+    )
+
 
 # --- Internationalization -----------------------------------------------------
 
@@ -487,6 +515,12 @@ STORAGES = {
 #    someone adds a few more. The two tests that assert enforcement patch a real
 #    cache back in, so the behaviour is still proven, just not ambient.
 _TESTING = len(sys.argv) > 1 and sys.argv[1] == "test"
+
+# The merged search runs its list and its per-type counts at once, each on its
+# own database connection (library.views._side_by_side): about half the wait
+# on a cold query. Off under test, where a second connection can't see the
+# rows a TestCase wrote inside its open transaction.
+SEARCH_PARALLEL = not _TESTING
 
 CACHES = {
     # Dummy under test, for the same reason as "throttle" below: LocMemCache
@@ -529,6 +563,23 @@ CACHES = {
         ),
         "TIMEOUT": 7 * 24 * 3600,
         "OPTIONS": {"MAX_ENTRIES": 3000},
+    },
+    # Per-item bodies (``response_cache_alias = DETAIL_RESPONSE_CACHE``): one
+    # book detail per edition, ~17 KB each, so ~10,000 entries and ~200 MB at
+    # most. Apart from "responses" so a crawl over every edition culls only
+    # other details, never the lists.
+    "responses_detail": {
+        "BACKEND": (
+            "django.core.cache.backends.dummy.DummyCache"
+            if _TESTING
+            else "django.core.cache.backends.filebased.FileBasedCache"
+        ),
+        "LOCATION": os.getenv(
+            "DETAIL_RESPONSE_CACHE_DIR",
+            os.path.join(tempfile.gettempdir(), "ochorus-detail-cache"),
+        ),
+        "TIMEOUT": 7 * 24 * 3600,
+        "OPTIONS": {"MAX_ENTRIES": 15000},
     },
     # The admin's own memo (library.admin_cache): the dashboard stats, the
     # content audit's full-library scan and the GitHub job-queue reads. On disk
@@ -630,7 +681,42 @@ if SENTRY_DSN:
         # check; this is the same value, doing a second job. Empty (local, CI)
         # sends no release rather than a wrong one.
         release=RELEASE_COMMIT or None,
-        # Errors only by default; raise these later if you want tracing/profiling.
-        traces_sample_rate=float(os.getenv("SENTRY_TRACES_SAMPLE_RATE", "0")),
+        # 2% of requests traced by default: enough to see which endpoints are
+        # slow, well inside Sentry's free quota at Ochorus's traffic. "0" in the
+        # environment turns tracing off.
+        traces_sample_rate=float(os.getenv("SENTRY_TRACES_SAMPLE_RATE", "0.02")),
         send_default_pii=False,
     )
+
+
+# --- Logging --------------------------------------------------------------------
+# One line per record on stdout (Render keeps stdout), each carrying the
+# request id (config/request_id.py) so a 500 in the log can be matched to its
+# Sentry event and to the X-Request-ID the client saw.
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "filters": {"request_id": {"()": "config.request_id.RequestIdFilter"}},
+    "formatters": {
+        "line": {"format": "%(levelname)s [%(request_id)s] %(name)s: %(message)s"},
+    },
+    "handlers": {
+        "stdout": {
+            "class": "logging.StreamHandler",
+            "stream": "ext://sys.stdout",
+            "filters": ["request_id"],
+            "formatter": "line",
+        },
+    },
+    # WARNING by default, as before this block (Python's last-resort handler
+    # printed WARNING and up); LOG_LEVEL=INFO in the environment widens it.
+    "root": {"handlers": ["stdout"], "level": os.getenv("LOG_LEVEL", "WARNING")},
+    "loggers": {
+        # 4xx/5xx are recorded; per-query DEBUG chatter stays off unless asked.
+        "django.request": {"level": "WARNING"},
+        "django.db.backends": {"level": os.getenv("DB_LOG_LEVEL", "WARNING")},
+        # The API's traffic census (common/traffic.py): one INFO line per few
+        # hundred requests, the only record of who calls the API.
+        "ochorus.traffic": {"level": "WARNING" if _TESTING else "INFO"},
+    },
+}

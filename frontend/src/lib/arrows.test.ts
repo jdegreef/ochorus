@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { isAdminSource } from './adminSource';
 
 /**
  * No bare "→" / "←" in reader-facing markup.
@@ -37,9 +38,7 @@ describe('text arrows mirror in right-to-left locales', () => {
 		const offenders: string[] = [];
 		for (const file of svelteFiles(SRC)) {
 			const rel = relative(SRC, file);
-			// The admin console — its routes and its own components — is English-only.
-			const admin = rel.startsWith('routes/admin') || rel.startsWith('lib/components/admin/');
-			if (admin || rel.endsWith('Arrow.svelte')) continue;
+			if (isAdminSource(rel) || rel.endsWith('Arrow.svelte')) continue;
 			const markup = markupOf(readFileSync(file, 'utf8'));
 			markup.split('\n').forEach((line) => {
 				if (/[←→]/.test(line)) offenders.push(`${rel}: ${line.trim().slice(0, 80)}`);

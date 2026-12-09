@@ -132,50 +132,50 @@
 	position: absolute;
 	inset: 0;
 	pointer-events: none;
-	opacity: var(--scrim-strength, 1);
+	opacity: calc(var(--scrim-strength, 1) * var(--script-scrim, 1));
 	background: linear-gradient(
 		180deg,
-			rgb(0 0 0 / 0.26) 0%,
-			rgb(0 0 0 / 0.36) 2.5%,
-			rgb(0 0 0 / 0.47) 5%,
-			rgb(0 0 0 / 0.56) 7.5%,
-			rgb(0 0 0 / 0.63) 10%,
-			rgb(0 0 0 / 0.66) 12.5%,
-			rgb(0 0 0 / 0.65) 15%,
-			rgb(0 0 0 / 0.59) 17.5%,
-			rgb(0 0 0 / 0.51) 20%,
-			rgb(0 0 0 / 0.41) 22.5%,
-			rgb(0 0 0 / 0.30) 25%,
-			rgb(0 0 0 / 0.21) 27.5%,
-			rgb(0 0 0 / 0.14) 30%,
-			rgb(0 0 0 / 0.11) 32.5%,
-			rgb(0 0 0 / 0.11) 35%,
-			rgb(0 0 0 / 0.11) 37.5%,
-			rgb(0 0 0 / 0.11) 40%,
-			rgb(0 0 0 / 0.11) 42.5%,
-			rgb(0 0 0 / 0.11) 45%,
-			rgb(0 0 0 / 0.11) 47.5%,
-			rgb(0 0 0 / 0.11) 50%,
-			rgb(0 0 0 / 0.11) 52.5%,
-			rgb(0 0 0 / 0.11) 55%,
-			rgb(0 0 0 / 0.11) 57.5%,
-			rgb(0 0 0 / 0.11) 60%,
-			rgb(0 0 0 / 0.11) 62.5%,
-			rgb(0 0 0 / 0.11) 65%,
-			rgb(0 0 0 / 0.11) 67.5%,
-			rgb(0 0 0 / 0.11) 70%,
-			rgb(0 0 0 / 0.12) 72.5%,
-			rgb(0 0 0 / 0.16) 75%,
-			rgb(0 0 0 / 0.24) 77.5%,
-			rgb(0 0 0 / 0.34) 80%,
-			rgb(0 0 0 / 0.45) 82.5%,
-			rgb(0 0 0 / 0.55) 85%,
-			rgb(0 0 0 / 0.62) 87.5%,
-			rgb(0 0 0 / 0.66) 90%,
-			rgb(0 0 0 / 0.65) 92.5%,
-			rgb(0 0 0 / 0.61) 95%,
-			rgb(0 0 0 / 0.53) 97.5%,
-			rgb(0 0 0 / 0.43) 100%
+			rgb(var(--scrim-rgb, 0 0 0) / 0.26) 0%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.36) 2.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.47) 5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.56) 7.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.63) 10%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.66) 12.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.65) 15%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.59) 17.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.51) 20%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.41) 22.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.30) 25%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.21) 27.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.14) 30%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 32.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 35%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 37.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 40%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 42.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 45%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 47.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 50%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 52.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 55%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 57.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 60%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 62.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 65%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 67.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.11) 70%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.12) 72.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.16) 75%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.24) 77.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.34) 80%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.45) 82.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.55) 85%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.62) 87.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.66) 90%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.65) 92.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.61) 95%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.53) 97.5%,
+			rgb(var(--scrim-rgb, 0 0 0) / 0.43) 100%
 	);
 }
 
@@ -215,27 +215,27 @@
 	   padding, named there so the two cannot come apart. */
 	inset: -12cqw calc(-1 * var(--type-pad-x));
 	pointer-events: none;
-	opacity: var(--scrim-strength, 1);
+	opacity: calc(var(--scrim-strength, 1) * var(--script-scrim, 1));
 	background: linear-gradient(
 		180deg,
-		rgb(0 0 0 / 0) 0,
-		rgb(0 0 0 / 0.015) 1.5cqw,
-		rgb(0 0 0 / 0.059) 3cqw,
-		rgb(0 0 0 / 0.123) 4.5cqw,
-		rgb(0 0 0 / 0.2) 6cqw,
-		rgb(0 0 0 / 0.277) 7.5cqw,
-		rgb(0 0 0 / 0.341) 9cqw,
-		rgb(0 0 0 / 0.385) 10.5cqw,
-		rgb(0 0 0 / 0.4) 12cqw,
-		rgb(0 0 0 / 0.4) calc(100% - 12cqw),
-		rgb(0 0 0 / 0.385) calc(100% - 10.5cqw),
-		rgb(0 0 0 / 0.341) calc(100% - 9cqw),
-		rgb(0 0 0 / 0.277) calc(100% - 7.5cqw),
-		rgb(0 0 0 / 0.2) calc(100% - 6cqw),
-		rgb(0 0 0 / 0.123) calc(100% - 4.5cqw),
-		rgb(0 0 0 / 0.059) calc(100% - 3cqw),
-		rgb(0 0 0 / 0.015) calc(100% - 1.5cqw),
-		rgb(0 0 0 / 0) 100%
+		rgb(var(--scrim-rgb, 0 0 0) / 0) 0,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.015) 1.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.059) 3cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.123) 4.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.2) 6cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.277) 7.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.341) 9cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.385) 10.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.4) 12cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.4) calc(100% - 12cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.385) calc(100% - 10.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.341) calc(100% - 9cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.277) calc(100% - 7.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.2) calc(100% - 6cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.123) calc(100% - 4.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.059) calc(100% - 3cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.015) calc(100% - 1.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0) 100%
 	);
 }
 
@@ -273,29 +273,29 @@
 .cover-plate.over-art.has-subtitle .cover-type .middle::after {
 	background: linear-gradient(
 		180deg,
-		rgb(0 0 0 / 0) 0,
-		rgb(0 0 0 / 0.015) 1.5cqw,
-		rgb(0 0 0 / 0.059) 3cqw,
-		rgb(0 0 0 / 0.123) 4.5cqw,
-		rgb(0 0 0 / 0.2) 6cqw,
-		rgb(0 0 0 / 0.277) 7.5cqw,
-		rgb(0 0 0 / 0.341) 9cqw,
-		rgb(0 0 0 / 0.385) 10.5cqw,
-		rgb(0 0 0 / 0.4) 12cqw,
-		rgb(0 0 0 / 0.4) calc(100% - 27.5cqw),
-		rgb(0 0 0 / 0.437) calc(100% - 26.5cqw),
-		rgb(0 0 0 / 0.525) calc(100% - 25.5cqw),
-		rgb(0 0 0 / 0.613) calc(100% - 24.5cqw),
-		rgb(0 0 0 / 0.65) calc(100% - 23.5cqw),
-		rgb(0 0 0 / 0.65) calc(100% - 12cqw),
-		rgb(0 0 0 / 0.625) calc(100% - 10.5cqw),
-		rgb(0 0 0 / 0.555) calc(100% - 9cqw),
-		rgb(0 0 0 / 0.449) calc(100% - 7.5cqw),
-		rgb(0 0 0 / 0.325) calc(100% - 6cqw),
-		rgb(0 0 0 / 0.201) calc(100% - 4.5cqw),
-		rgb(0 0 0 / 0.095) calc(100% - 3cqw),
-		rgb(0 0 0 / 0.025) calc(100% - 1.5cqw),
-		rgb(0 0 0 / 0) 100%
+		rgb(var(--scrim-rgb, 0 0 0) / 0) 0,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.015) 1.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.059) 3cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.123) 4.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.2) 6cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.277) 7.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.341) 9cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.385) 10.5cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.4) 12cqw,
+		rgb(var(--scrim-rgb, 0 0 0) / 0.4) calc(100% - 27.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.437) calc(100% - 26.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.525) calc(100% - 25.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.613) calc(100% - 24.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.65) calc(100% - 23.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.65) calc(100% - 12cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.625) calc(100% - 10.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.555) calc(100% - 9cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.449) calc(100% - 7.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.325) calc(100% - 6cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.201) calc(100% - 4.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.095) calc(100% - 3cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0.025) calc(100% - 1.5cqw),
+		rgb(var(--scrim-rgb, 0 0 0) / 0) 100%
 	);
 }
 
@@ -335,6 +335,22 @@
 .cover-plate.over-file .cover-type {
 	position: absolute;
 	inset: 0;
+}
+
+/* A PAPER MATTE (`coverStyles.matteFor`): the photograph mounted in a cream
+   border, the site's paper, in place of the hairline frame — above the scrim
+   and the picture, below nothing that matters: the type sits well inside it. */
+.cover-plate.matte::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	box-shadow:
+		inset 0 0 0 2.7cqw #f4eee2,
+		inset 0 0 0 calc(2.7cqw + 1px) rgb(60 40 20 / 0.18);
+}
+.cover-plate.matte .cover-type::before {
+	display: none;
 }
 
 /* The hairline frame. */
@@ -711,13 +727,17 @@
 }
 
 /* LETTERED — the arrangement of the covers it borrows its face from, which
-   draw no rule under the title and set the line beneath it upright. The
-   subtitle stays in the house serif like every other style's. */
+   draw no rule under the title and set the line beneath it upright. Every word
+   in one hand (founder's pick, 2026-12-06): the subtitle in handwriting
+   (`--cover-face-script`, behind its own container gate further down). The byline
+   stays in the house serif like every style, because its height is the edge
+   covers.ink_safe checks contrast against. */
 .cover-type.style-lettered .rule {
 	display: none;
 }
 .cover-type.style-lettered .subtitle {
 	margin-top: 2.6cqw;
+	line-height: 1.15;
 	font-style: normal;
 }
 
@@ -779,19 +799,35 @@
 	background: rgb(24 18 13 / 0.92);
 }
 
-/* A YOUNG EDITION'S LINE — « For Teens », « para jóvenes », « ለወጣቶች » — taken
-   off the title (`coverTitle.editionOf`) and set under it in tracked capitals
-   between dashes, as the designed English young covers have always set
-   "— FOR TEENS —". Capitals also settle the four capitalisations the
-   translations carry. Over the title's own colour, a little quieter. */
+/* A YOUNG EDITION'S LINE — « For Children », « para jóvenes », « ለወጣቶች » — taken
+   off the title (`coverTitle.editionOf`) and set under it as the title's own
+   subtitle: italic, between dashes, as the book's words are written. It was
+   tracked capitals at 3.4cqw — about 6px on a shelf, so the line that says who
+   a book is for could not be read, and a sticker over the Ochorus mark said it
+   instead (founder, 2026-11-30: the sticker went in #10265, this line now
+   carries the audience alone). Over a painting it is inked in the audience's
+   colour, below; on a plate or a layout it keeps the title's ink. */
 .cover-type .edition {
-	margin-top: 2.6cqw;
+	margin-top: 2cqw;
 	font-family: var(--font-display);
-	font-size: 3.4cqw;
-	letter-spacing: 0.22em;
-	text-transform: uppercase;
-	opacity: 0.88;
+	font-size: 6cqw;
+	font-style: italic;
+	font-weight: 500;
+	line-height: 1.15;
+	letter-spacing: 0.01em;
 	white-space: nowrap;
+}
+/* Gold for children, mint for teens — the light tints of the audience hues
+   (`--audience-*` in app.css) that the shelf and the hubs wear. Each is at
+   least as light as the white-at-0.88 ink `covers.INK["edition"]` measures the
+   painting against (relative luminance 0.78 / 0.80 vs 0.75), so the contrast
+   gate's model stays the conservative one. Hex because this is artwork ink,
+   not a theme surface (the file's hex-ok note). */
+.cover-plate.over-art:not(.has-layout, .ink-dark) .cover-type .edition[data-audience='children'] {
+	color: #ffe2a0;
+}
+.cover-plate.over-art:not(.has-layout, .ink-dark) .cover-type .edition[data-audience='teens'] {
+	color: #c8f0da;
 }
 .cover-type .edition::before {
 	content: '— ';
@@ -949,8 +985,8 @@
 	.cover-type.style-lettered .title {
 		font-family: var(--cover-face-lettered);
 		font-weight: 700;
-		font-size: 14cqw;
-		line-height: 1;
+		font-size: 18.5cqw;
+		line-height: 0.98;
 		letter-spacing: 0.02em;
 	}
 	/* The imprint in the house face, set heavier and tighter than the house
@@ -1116,11 +1152,111 @@
 }
 
 
-/* NO ITALIC EXISTS in Arabic or Devanagari, so the subtitle's `font-style:
+/* JAPANESE, KOREAN, GE'EZ. Caseless, untracked, and drawn in two weights.
+ *
+ * WHERE A LINE MAY BREAK is the correction that shows. CSS lets CJK text break
+ * between ANY two characters, which is right for running text and wrong for a
+ * title: the live twins had 식탁에서 누 / 리는 잔치 and アマンダ・ス / ミスの物語,
+ * a word torn in half on the one line a reader reads first.
+ * * Korean is written with spaces between words, so `keep-all` is the whole
+ *   fix: it breaks at the spaces and nowhere else.
+ * * Japanese has no spaces. Its title and subtitle arrive cut into phrases
+ *   joined by <wbr> (`coverTitle.phrases`), and `keep-all` then breaks at
+ *   those and at punctuation (・, 、, an edition's bracket) only — where a
+ *   typesetter would. `word-break: auto-phrase` looked like the answer, but the
+ *   Chromium that draws the twins ships without its phrase model and broke
+ *   キリストにとど|まれ. `anywhere` is the last resort so a long run cannot
+ *   overflow.
+ * Ge'ez separates words with spaces too (and ፡ in older print), so it takes
+ * Korean's rule.
+ *
+ * TRACKING to zero: these recipes track Latin capitals, and tracked kana or
+ * Hangul reads as a row of separate stamps rather than a word. WEIGHTS: the
+ * Noto serifs are linked in 400 and 700 only (`fonts-ja.css` and its
+ * neighbours), so a recipe asking 500 or 600 gets the one it would have been
+ * rounded to anyway, said out loud. */
+.cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic) :is(.title, .edition, .subtitle, .volume) {
+	letter-spacing: 0;
+	word-break: keep-all;
+	overflow-wrap: anywhere;
+}
+.cover-type.script-japanese .title,
+.cover-type.script-chinese .title,
+.cover-type.script-korean .title,
+.cover-type.script-ethiopic .title {
+	font-weight: 400;
+	letter-spacing: 0;
+	line-height: 1.35;
+}
+.cover-type.script-japanese.style-inscriptional .title,
+.cover-type.script-japanese.style-revival .title,
+.cover-type.script-japanese.style-house .title,
+.cover-type.script-japanese.style-lettered .title,
+.cover-type.script-japanese.style-originals .title,
+.cover-type.script-japanese.style-young .title,
+.cover-type.script-chinese.style-inscriptional .title,
+.cover-type.script-chinese.style-revival .title,
+.cover-type.script-chinese.style-house .title,
+.cover-type.script-chinese.style-lettered .title,
+.cover-type.script-chinese.style-originals .title,
+.cover-type.script-chinese.style-young .title,
+.cover-type.script-korean.style-inscriptional .title,
+.cover-type.script-korean.style-revival .title,
+.cover-type.script-korean.style-house .title,
+.cover-type.script-korean.style-lettered .title,
+.cover-type.script-korean.style-originals .title,
+.cover-type.script-korean.style-young .title,
+.cover-type.script-ethiopic.style-inscriptional .title,
+.cover-type.script-ethiopic.style-revival .title,
+.cover-type.script-ethiopic.style-house .title,
+.cover-type.script-ethiopic.style-lettered .title,
+.cover-type.script-ethiopic.style-originals .title,
+.cover-type.script-ethiopic.style-young .title {
+	font-weight: 700;
+}
+/* The lettering's size is for Amatic, a face half as wide as a kana, Han,
+   Hangul or Ge'ez glyph: at 18.5cqw 「鷲のように舞い上がれ」 ran four lines onto
+   the mark. Those scripts keep the size they had before the lettering grew. */
+.cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic).style-lettered
+	.title {
+	font-size: 13cqw;
+}
+/* Italic is a Latin and Cyrillic title page's; 子ども向け, 儿童版, बच्चों के लिए and the
+   Arabic are set upright (their faces carry no italic, and a browser's slanted
+   fake reads as a mistake). */
+.cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic, .script-devanagari, .script-arabic) .edition {
+	font-style: normal;
+}
+
+/* MORE SCRIM UNDER A HAIRLINE SCRIPT. `--scrim-strength` is measured per
+   painting against a Latin title, whose stems are the heaviest thing on the
+   cover. A kana, Han, Hangul or Ge'ez title at the same size is mostly hairline and
+   loses contrast first, so the same painting darkens a fifth more under it. A
+   strength already at 1 stays at 1 (opacity clamps), so the darkest grounds
+   are untouched. On the plate, where both scrims read it; `:has` because the
+   script is named on the type block inside. */
+.cover-plate.over-art:has(> .cover-type:is(.script-japanese, .script-chinese, .script-korean, .script-ethiopic)) {
+	--script-scrim: 1.2;
+}
+
+/* VIETNAMESE stacks a tone mark over a circumflex (Ẩ, Ộ, Ễ), so a Latin
+   recipe's tight leading crashes the marks into the descenders of the line
+   above, worst in the capitals recipes. Keyed on the LANGUAGE, which `lang` on
+   the words carries, because the script is Latin and `scriptOf` rightly says
+   nothing. */
+.cover-type .title:lang(vi) {
+	line-height: 1.3;
+}
+
+/* NO ITALIC EXISTS in Arabic, Devanagari, Japanese, Chinese, Korean or Ge'ez, so the subtitle's `font-style:
    italic` was being satisfied by the browser SLANTING the upright — a fake
    nobody drew. Cyrillic is absent on purpose: both its faces ship a real one. */
 .cover-type.script-arabic .subtitle,
-.cover-type.script-devanagari .subtitle {
+.cover-type.script-devanagari .subtitle,
+.cover-type.script-japanese .subtitle,
+.cover-type.script-chinese .subtitle,
+.cover-type.script-korean .subtitle,
+.cover-type.script-ethiopic .subtitle {
 	font-style: normal;
 	/* THREE OF THE COMPOSITIONS TRACK THE SUBTITLE — the small-caps line a
 	   period title page sets under its title — and tracking is exactly what
@@ -1556,6 +1692,15 @@
 	writing-mode: vertical-rl;
 	transform: rotate(180deg);
 }
+/* Japanese, Chinese and Korean read a spine top to bottom with their characters
+   upright — tategaki — so their rail is not turned to read upward as a Latin
+   one is (cover ideas #49). The rotated rail set 告白 lying on its side. */
+.cover-plate.over-art.cover-layout-rail .cover-type:is(.script-japanese, .script-chinese, .script-korean) :is(.middle, .byline) {
+	transform: none;
+}
+.cover-plate.over-art.cover-layout-rail .cover-type:is(.script-japanese, .script-chinese, .script-korean) .title {
+	text-orientation: upright;
+}
 .cover-plate.over-art.cover-layout-rail .cover-type .middle {
 	flex: 1;
 	min-height: 0;
@@ -1626,6 +1771,23 @@
 .cover-type.long-title.long-title .title {
 	font-size: 8cqw;
 }
+/* Except the lettering, a face so narrow that a long title still holds the
+   plate at half again that size. */
+.cover-type.long-title.long-title.style-lettered .title {
+	font-size: 12cqw;
+}
+
+/* The lettered subtitle in handwriting. Its own container gate, not the one
+   above: that block holds faces only for titles, and a subtitle rule inside it
+   would read as an arrangement a thumbnail loses. Still gated, so a 48px
+   thumbnail never fetches Caveat. */
+@container (min-width: 140px) {
+	.cover-type.style-lettered .subtitle {
+		font-family: var(--cover-face-script);
+		font-weight: 600;
+		font-size: 5cqw;
+	}
+}
 
 /* A SHORT title set up from its recipe's size (`titleFit`, coverCardMarkup.ts):
    "Holiness" no longer sits at the size "The Saints' Everlasting Rest" needs,
@@ -1649,7 +1811,14 @@
    (96px) — the byline, subtitle, ornament and wordmark are each a few pixels
    tall: they cannot be read and only crowd the one word that can. So a
    thumbnail is the painting and its title, set a step larger. Every share card
-   and the downloads are drawn at 600px and never reach this rule. */
+   and the downloads are drawn at 600px and never reach this rule.
+
+   NOT A TITLE PINNED LOW OR BY ITS FOOT. `chain` sets its title at a `top`
+   of 84–92cqw and `spine` hangs its title from a `bottom`, and `zoom` scales
+   that offset with the type, so the chain's (and the woodcut's before it)
+   ran off the bottom of the cover: a crop, on those series pages' volume
+   rows (80px on a phone, 104px on a desktop). The layouts that letter from
+   the top keep the larger thumbnail title. */
 @container (max-width: 110px) {
 	.cover-type .byline,
 	.cover-type .subtitle,
@@ -1658,7 +1827,1095 @@
 	.cover-type .sitemark {
 		display: none;
 	}
-	.cover-type:not(.long-title) .title {
+	.cover-plate:not(.cover-layout-spine, .cover-layout-chain) .cover-type:not(.long-title) .title {
 		zoom: 1.25;
+	}
+}
+/* AND BELOW 56px, NOT EVEN THE TITLE. A list row's cover is 48px wide, where
+   the title sets at about five pixels — a grey smudge — and the row prints the
+   same title in full beside it. The painting alone reads as that book's cover;
+   a smudge over it reads as a broken one. */
+@container (max-width: 56px) {
+	.cover-type .middle {
+		visibility: hidden;
+	}
+}
+
+/* ═══ VERTICAL (`coverStyles.VERTICAL_TITLES`) ════════════════════════════════
+   A Japanese title set down the cover, as a Japanese book is lettered, on a
+   framed painting only. The words run top to bottom in one column (`nowrap`:
+   every title on the list is short enough to, which is why it is a list), the
+   byline and mark stay across the top and foot, and the edition line, rule and
+   subtitle sit under the column. The fit zoom is cancelled — it measures a
+   title's WIDTH, and a vertical one has none to speak of — so the column is
+   sized here, to stop well clear of the byline and the mark. Seven classes,
+   at the foot of the file, to outrank the fit rules above. */
+.cover-plate.over-art:not(.has-layout) .cover-type.vertical.script-japanese:not(.long-title) .middle {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.cover-plate.over-art:not(.has-layout) .cover-type.vertical.script-japanese:not(.long-title) .title {
+	zoom: 1;
+	writing-mode: vertical-rl;
+	white-space: nowrap;
+	font-size: 11cqw;
+	line-height: 1.1;
+	letter-spacing: 0.12em;
+	max-height: 66cqw;
+}
+
+/* ═══ THE ORIGINALS SERIES LAYOUTS (2026-12) ══════════════════════════════════
+   Five of the Ochorus Originals series wear an art direction of their own,
+   each borrowed from a printing tradition that suits its readers and picked by
+   the founder from mockups: a cut-paper storybook (Tell Me the Story), a
+   two-ink risograph poster (Anchored), a linocut (They Were Young), a painted
+   fantasy-novel cover (The Lamplighters of Gloamhaven) and a 1930s travel
+   poster (Brave for God).
+
+   THE GROUND IS DRAWN FOR THE TYPE. Unlike the layouts above, which lay paper
+   over a painting nobody composed for them, these grounds
+   (`scripts/original_grounds/series_covers/`) leave a place for every word: the
+   storybook's cream page and keystone, the riso's open stock above the anchor,
+   the linocut's paper above its block, the poster's sky. So the type sits at
+   fixed places, in the series' own face, and nothing is laid over the picture.
+   The ground is shown whole: no crop (`scale: none`), no scrim, no lift.
+
+   THE HUE IS A SLOT. Each volume of a series takes one of the nine hues in
+   `coverLayouts.BOOK_LAYOUT`, and each layout below gives that slot its own
+   inks (`--v`, or the riso's and poster's named inks), matched to that
+   volume's ground. `--c-*` from the hue are not used.
+
+   THE KICKER IS THE SERIES. The byline line sets `cover_byline`, which these
+   books set to the series name in their own language, and the title is the
+   volume's own name (`cover_title`): "In the Beginning", not a ninth "Tell Me
+   the Story". The Lamplighters' subtitle already names its series, so it is
+   lettered across the top and the byline keeps its author.
+
+   BELOW 220px (an iPad's shelf draws a cover at ~140px) the subtitle and the
+   mark go and the title and numeral grow, as the mockups were judged. */
+.cover-ground:has(
+		~ .cover-plate:is(
+				.cover-layout-storybook,
+				.cover-layout-riso,
+				.cover-layout-linocut,
+				.cover-layout-fantasy,
+				.cover-layout-poster,
+				.cover-layout-teenposter,
+				.cover-layout-notebook,
+				.cover-layout-chain,
+				.cover-layout-spine,
+				.cover-layout-papercut
+			)
+	) {
+	scale: none;
+}
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut)
+	.cover-type
+	.middle {
+	display: contents;
+}
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut)
+	.cover-type
+	:is(.byline, .volume, .title, .subtitle, .brandmark) {
+	margin: 0;
+	opacity: 1;
+}
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut)
+	.cover-type
+	.rule {
+	display: none;
+}
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut)
+	.cover-type
+	.subtitle {
+	display: block;
+}
+.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut)
+	.cover-type
+	.brandmark {
+	position: absolute;
+	left: 0;
+	right: 0;
+	display: flex;
+	justify-content: center;
+}
+
+/* ── storybook: Tell Me the Story. A cream page with an arched window cut in
+   it; the series across the top between two rules, the volume's name in the
+   house face in its own colour, the subtitle under it, and the numeral on the
+   arch's keystone. */
+.cover-plate.over-art.cover-layout-storybook .cover-type {
+	color: var(--v);
+	--mark-h: 6.4cqw;
+}
+.cover-plate.over-art.cover-layout-storybook.cover-hue-oxblood { --v: #c94a5c; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-navy { --v: #1f6fb4; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-mauve { --v: #7c3a83; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-indigo { --v: #2b4592; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-teal { --v: #127d8c; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-slate { --v: #5b4aa8; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-rust { --v: #b8322f; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-ochre { --v: #1f5f9a; }
+.cover-plate.over-art.cover-layout-storybook.cover-hue-sage { --v: #1f6f6a; }
+.cover-plate.over-art.cover-layout-storybook .cover-type .byline {
+	position: absolute;
+	top: 5.2cqw;
+	left: 6cqw;
+	right: 6cqw;
+	font-family: var(--cover-face-young);
+	font-weight: 800;
+	font-size: 3.6cqw;
+	line-height: 1;
+	letter-spacing: 0.22em;
+	color: var(--v);
+}
+.cover-plate.over-art.cover-layout-storybook .cover-type .byline::before,
+.cover-plate.over-art.cover-layout-storybook .cover-type .byline::after {
+	content: '';
+	display: inline-block;
+	width: 6cqw;
+	height: 0.35cqw;
+	margin: 0 2.2cqw;
+	vertical-align: 0.9cqw;
+	background: currentColor;
+	opacity: 0.6;
+}
+.cover-plate.over-art.cover-layout-storybook .cover-type .title {
+	position: absolute;
+	top: 11cqw;
+	left: 6cqw;
+	right: 6cqw;
+	height: 22cqw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-family: var(--cover-face-originals);
+	font-weight: 900;
+	font-size: 11.4cqw;
+	line-height: 0.98;
+	letter-spacing: -0.02em;
+}
+.cover-plate.over-art.cover-layout-storybook .cover-type.long-title .title {
+	font-size: 8.6cqw;
+}
+.cover-plate.over-art.cover-layout-storybook .cover-type .subtitle {
+	position: absolute;
+	top: 34cqw;
+	left: 7cqw;
+	right: 7cqw;
+	max-height: 8cqw;
+	overflow: hidden;
+	font-family: var(--cover-face-young);
+	font-weight: 600;
+	font-size: 3.3cqw;
+	line-height: 1.2;
+	color: #6a5236;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-storybook .cover-type .volume {
+	position: absolute;
+	top: 42.6cqw;
+	left: 44cqw;
+	width: 12cqw;
+	height: 12cqw;
+	border: 0;
+	background: #f6ecd6;
+	color: var(--v);
+	font-family: var(--cover-face-originals);
+	font-weight: 900;
+	font-size: 7cqw;
+	box-shadow:
+		0 0.8cqw 1.6cqw rgb(40 20 5 / 0.45),
+		inset 0 0 0 0.7cqw var(--v);
+}
+.cover-plate.over-art.cover-layout-storybook .cover-type .brandmark {
+	bottom: 0.4cqw;
+	color: #8a6d48;
+}
+
+/* ── riso: Anchored. Two inks overprinted on cream stock; the question is the
+   title, set huge in the second ink with the first misregistered under it, the
+   series in a first-ink tab above. The subtitle is not set: it opens with the
+   same question the title now is. */
+.cover-plate.over-art.cover-layout-riso.cover-hue-teal { --a: #ff4f8b; --b: #00828c; }
+.cover-plate.over-art.cover-layout-riso.cover-hue-navy { --a: #ff6b2c; --b: #2b4faa; }
+.cover-plate.over-art.cover-layout-riso .cover-type {
+	color: var(--b);
+	text-align: start;
+	--mark-h: 6cqw;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type .byline {
+	position: absolute;
+	top: 6cqw;
+	left: 7cqw;
+	max-width: 66cqw;
+	padding: 1.4cqw 2.4cqw 1.2cqw;
+	font-family: var(--cover-face-poster);
+	font-weight: 400;
+	font-size: 4.4cqw;
+	line-height: 1;
+	letter-spacing: 0.12em;
+	background: var(--a);
+	color: #f4ede0;
+	mix-blend-mode: multiply;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type .volume {
+	position: absolute;
+	top: 5cqw;
+	right: 7cqw;
+	width: 9cqw;
+	height: 9cqw;
+	border: 0.6cqw solid var(--b);
+	font-family: var(--cover-face-poster);
+	font-weight: 400;
+	font-size: 4.6cqw;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type .title {
+	position: absolute;
+	top: 16cqw;
+	left: 6.5cqw;
+	width: 72cqw;
+	font-family: var(--cover-face-poster);
+	font-weight: 400;
+	font-size: 20cqw;
+	line-height: 0.88;
+	text-transform: uppercase;
+	mix-blend-mode: multiply;
+	text-shadow: 1.1cqw 0.8cqw 0 color-mix(in srgb, var(--a) 70%, transparent);
+}
+.cover-plate.over-art.cover-layout-riso .cover-type.long-title .title {
+	font-size: 14cqw;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type[dir='rtl'] :is(.byline, .title) {
+	left: auto;
+	right: 7cqw;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type[dir='rtl'] .volume {
+	right: auto;
+	left: 7cqw;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type .subtitle {
+	display: none;
+}
+.cover-plate.over-art.cover-layout-riso .cover-type .brandmark {
+	bottom: 0.6cqw;
+	left: auto;
+	right: 6cqw;
+	color: #f4ede0;
+}
+
+/* ── linocut: They Were Young. Black ink and one colour on rough paper, the
+   print in a block below; the series and its numeral in the colour, the word
+   the book is named for in a display serif above the block. A wrapping row
+   rather than fixed places, so the numeral follows the series however long a
+   language makes it. */
+.cover-plate.over-art.cover-layout-linocut.cover-hue-rust { --v: #d9472b; }
+.cover-plate.over-art.cover-layout-linocut.cover-hue-navy { --v: #2f62b0; }
+.cover-plate.over-art.cover-layout-linocut.cover-hue-indigo { --v: #6a44a8; }
+.cover-plate.over-art.cover-layout-linocut.cover-hue-ochre { --v: #c9850f; }
+.cover-plate.over-art.cover-layout-linocut .cover-type {
+	flex-flow: row wrap;
+	justify-content: center;
+	align-items: center;
+	align-content: flex-start;
+	padding: 5.6cqw 8cqw 0;
+	color: #1e1a17;
+	--mark-h: 5.4cqw;
+}
+.cover-plate.over-art.cover-layout-linocut .cover-type .byline {
+	max-width: 70cqw;
+	font-family: var(--cover-face-young);
+	font-weight: 700;
+	font-size: 3.9cqw;
+	line-height: 1.2;
+	letter-spacing: 0.24em;
+	color: var(--v);
+}
+.cover-plate.over-art.cover-layout-linocut .cover-type .volume {
+	width: 7cqw;
+	height: 7cqw;
+	margin-inline-start: 1.2cqw;
+	border: 0;
+	background: var(--v);
+	color: #efe5d0;
+	font-family: var(--cover-face-young);
+	font-weight: 700;
+	font-size: 4cqw;
+}
+.cover-plate.over-art.cover-layout-linocut .cover-type .title {
+	flex-basis: 100%;
+	margin-top: 1.2cqw;
+	font-family: var(--cover-face-revival);
+	font-weight: 700;
+	font-size: 16cqw;
+	line-height: 1.02;
+	letter-spacing: -0.02em;
+}
+.cover-plate.over-art.cover-layout-linocut .cover-type.long-title .title {
+	font-size: 11cqw;
+}
+.cover-plate.over-art.cover-layout-linocut .cover-type .subtitle {
+	flex-basis: 100%;
+	margin-top: 1.4cqw;
+	padding: 0 3cqw;
+	font-family: var(--cover-face-revival);
+	font-weight: 500;
+	font-size: 3.8cqw;
+	line-height: 1.18;
+	color: #4a3f33;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-linocut .cover-type .brandmark {
+	bottom: 0.6cqw;
+	color: #6a5a48;
+}
+
+/* ── fantasy: The Lamplighters of Gloamhaven. A painted town where the
+   lamplight lights the fog; the series lettered across the top as a novel's
+   is with the author under it, then the title in glowing inscriptional
+   capitals and the book's number between two rules, all above the picture's
+   subject (the author once stood lower, and landed on The Black Stair's
+   moon). Morning Comes (`slate`) is the one book
+   in daylight, so its ink is dark. */
+.cover-plate.over-art.cover-layout-fantasy .cover-type {
+	align-items: center;
+	padding: 5cqw 5cqw 0;
+	color: var(--v);
+	--accent: #ffcf87;
+	--glow: 0 0.4cqw 2cqw rgb(0 0 0 / 0.6), 0 0 6cqw rgb(255 180 80 / 0.35);
+	--mark-h: 6.4cqw;
+}
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-ochre { --v: #ffe7b5; }
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-mauve { --v: #f6e3ff; }
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-teal { --v: #e6f6ff; }
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-rust { --v: #ffe0c8; }
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-sage { --v: #fff1d6; }
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-slate .cover-type {
+	--v: #3a1e14;
+	--accent: #8a3a1a;
+	--glow: 0 0 5cqw rgb(255 240 200 / 0.9);
+}
+/* Morning Comes' foot is dark water, so its mark stays pale. */
+.cover-plate.over-art.cover-layout-fantasy.cover-hue-slate .cover-type .brandmark {
+	color: #fff1d6;
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type .subtitle {
+	order: 1;
+	max-width: 84cqw;
+	font-family: var(--cover-face-inscriptional);
+	font-weight: 700;
+	font-size: 4.4cqw;
+	line-height: 1.25;
+	letter-spacing: 0.1em;
+	color: var(--accent);
+	text-shadow: var(--glow);
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type .title {
+	order: 3;
+	margin-top: 4cqw;
+	font-family: var(--cover-face-inscriptional);
+	font-weight: 800;
+	font-size: 10.6cqw;
+	line-height: 1.04;
+	letter-spacing: 0.01em;
+	text-shadow: var(--glow);
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type.long-title .title {
+	font-size: 8cqw;
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type .volume {
+	order: 4;
+	display: flex;
+	align-items: center;
+	gap: 2cqw;
+	width: auto;
+	height: auto;
+	margin-top: 2cqw;
+	border: 0;
+	font-family: var(--cover-face-inscriptional);
+	font-weight: 700;
+	font-size: 4.4cqw;
+	color: var(--accent);
+	text-shadow: var(--glow);
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type .volume::before,
+.cover-plate.over-art.cover-layout-fantasy .cover-type .volume::after {
+	content: '';
+	width: 7cqw;
+	height: 1px;
+	background: currentColor;
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type .byline {
+	order: 2;
+	max-width: 84cqw;
+	margin-top: 1.6cqw;
+	font-family: var(--cover-face-inscriptional);
+	font-weight: 600;
+	font-size: 3cqw;
+	letter-spacing: 0.3em;
+	color: var(--accent);
+	text-shadow: var(--glow);
+}
+.cover-plate.over-art.cover-layout-fantasy .cover-type .brandmark {
+	bottom: 1.6cqw;
+	color: var(--accent);
+}
+
+/* ── poster: Brave for God. A steamship-age travel poster in flat bands with
+   a sunburst, one destination per book: the title in condensed capitals on the
+   sky, the numeral in a ringed disc, the subtitle on a ticket at the foot. The
+   byline is not set: the series is the title. */
+.cover-plate.over-art.cover-layout-poster.cover-hue-teal { --p: #f4e3c3; --d: #173a52; }
+.cover-plate.over-art.cover-layout-poster.cover-hue-sage { --p: #f6e2b4; --d: #3b2416; }
+.cover-plate.over-art.cover-layout-poster.cover-hue-indigo { --p: #f3e6cc; --d: #26203a; }
+.cover-plate.over-art.cover-layout-poster.cover-hue-slate { --p: #f2ead2; --d: #173c44; }
+.cover-plate.over-art.cover-layout-poster .cover-type {
+	color: var(--d);
+	text-align: start;
+	--mark-h: 4.6cqw;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type .byline {
+	display: none;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type .title {
+	position: absolute;
+	top: 7cqw;
+	left: 7.5cqw;
+	right: 30cqw;
+	font-family: var(--cover-face-poster);
+	font-weight: 400;
+	font-size: 15cqw;
+	line-height: 0.92;
+	text-transform: uppercase;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type.long-title .title {
+	font-size: 11cqw;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type .volume {
+	position: absolute;
+	top: 7.5cqw;
+	right: 7.5cqw;
+	width: 17cqw;
+	height: 17cqw;
+	border: 0;
+	background: var(--d);
+	color: var(--p);
+	font-family: var(--cover-face-poster);
+	font-weight: 400;
+	font-size: 10cqw;
+	box-shadow:
+		0 0 0 1.2cqw var(--p),
+		0 0 0 1.6cqw var(--d);
+}
+.cover-plate.over-art.cover-layout-poster .cover-type[dir='rtl'] .title {
+	left: 30cqw;
+	right: 7.5cqw;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type[dir='rtl'] .volume {
+	right: auto;
+	left: 7.5cqw;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type .subtitle {
+	position: absolute;
+	bottom: 9.5cqw;
+	left: 8cqw;
+	right: 8cqw;
+	padding: 2.2cqw 3cqw;
+	border: 0.5cqw solid var(--d);
+	background: var(--p);
+	font-family: var(--cover-face-young);
+	font-weight: 700;
+	font-size: 3.3cqw;
+	line-height: 1.3;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	text-align: center;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-poster .cover-type .brandmark {
+	bottom: 4.4cqw;
+	color: var(--p);
+}
+
+/* ═══ THE SECOND SET (2026-12) ═══════════════════════════════════════════════
+   Straight Talk, Real Questions, The Golden Chain and A Cloud of Praying
+   Witnesses, laid out like the five above (the ground drawn for the type, no
+   crop, scrim or lift), in the directions the founder picked from mockups:
+   poster type on a flat colour, a notebook page, a gold chain and a woodcut
+   (since 2026-12-07 a spine and ribbon).
+   Grounds: `scripts/original_grounds/series_covers/` (`straight`, `realq`,
+   `chain`, `spine`). */
+
+/* ── teenposter: Straight Talk. The book's own colour is the ground; the
+   title is set huge in condensed capitals, the author small above it (hidden
+   for a life, whose byline only repeats its title: `.byline-echo`), and the
+   edition line on a yellow sticker. */
+.cover-plate.over-art.cover-layout-teenposter .cover-type {
+	color: #fff;
+	--mark-h: 6.6cqw;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type .byline {
+	position: absolute;
+	top: 8cqw;
+	left: 7cqw;
+	right: 33cqw;
+	font-family: var(--cover-face-young);
+	font-weight: 800;
+	font-size: 3.4cqw;
+	line-height: 1.2;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	text-align: start;
+	color: #fff;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type.byline-echo .byline {
+	display: none;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type .edition {
+	position: absolute;
+	top: 5cqw;
+	right: 5.5cqw;
+	width: 22cqw;
+	height: 22cqw;
+	display: grid;
+	place-items: center;
+	padding: 2.6cqw;
+	border-radius: 50%;
+	background: #ffd84a;
+	color: #151515;
+	font-family: var(--cover-face-poster);
+	font-style: normal;
+	font-weight: 400;
+	font-size: 4.8cqw;
+	line-height: 1;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	text-align: center;
+	white-space: normal;
+	/* tilt-ok: a sticker slapped on the cover, not the cover */
+	rotate: -12deg;
+	box-shadow: 0 0.6cqw 1.4cqw rgb(0 0 0 / 0.28);
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type .edition::before,
+.cover-plate.over-art.cover-layout-teenposter .cover-type .edition::after {
+	content: none;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type .title {
+	position: absolute;
+	top: 30cqw;
+	left: 6cqw;
+	right: 6cqw;
+	height: 76cqw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-family: var(--cover-face-poster);
+	font-weight: 400;
+	font-size: 15cqw;
+	line-height: 0.92;
+	text-transform: uppercase;
+	text-align: center;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type.fit-short .title {
+	font-size: 22cqw;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type.fit-mid .title {
+	font-size: 18cqw;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type.long-title .title {
+	font-size: 12cqw;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type[dir='rtl'] .byline {
+	left: 33cqw;
+	right: 7cqw;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type[dir='rtl'] .edition {
+	right: auto;
+	left: 5.5cqw;
+	/* tilt-ok: a sticker slapped on the cover, not the cover */
+	rotate: 12deg;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type :is(.subtitle, .volume) {
+	display: none;
+}
+.cover-plate.over-art.cover-layout-teenposter .cover-type .brandmark {
+	bottom: 3.6cqw;
+	color: #fff;
+}
+
+/* ── notebook: Real Questions. A ruled page; the series in marker on the
+   tape, the subtitle in blue pen on the lines, the numeral in the red ring
+   at the foot. The byline is not set: the series is the title. */
+.cover-plate.over-art.cover-layout-notebook .cover-type {
+	color: #1d1d1d;
+	text-align: start;
+	--mark-h: 5cqw;
+}
+.cover-plate.over-art.cover-layout-notebook .cover-type .byline {
+	display: none;
+}
+.cover-plate.over-art.cover-layout-notebook .cover-type .title {
+	position: absolute;
+	top: 7.6cqw;
+	left: 13cqw;
+	right: 13cqw;
+	height: 14.6cqw;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-family: var(--cover-face-lettered);
+	font-weight: 700;
+	font-size: 12.5cqw;
+	line-height: 1;
+	text-align: center;
+	/* tilt-ok: the words lie on a strip of tape stuck on askew */
+	rotate: -4deg;
+}
+.cover-plate.over-art.cover-layout-notebook .cover-type.long-title .title {
+	font-size: 9cqw;
+}
+.cover-plate.over-art.cover-layout-notebook .cover-type .subtitle {
+	position: absolute;
+	top: 26.9cqw;
+	left: 18cqw;
+	right: 8cqw;
+	font-family: var(--cover-face-lettered);
+	font-style: normal;
+	font-weight: 700;
+	font-size: 7cqw;
+	line-height: 7.333cqw;
+	color: #1f3a93;
+	/* tilt-ok: pen writing on the ruled lines, not the cover */
+	rotate: -1deg;
+}
+.cover-plate.over-art.cover-layout-notebook .cover-type .volume {
+	position: absolute;
+	top: 116cqw;
+	left: 69.3cqw;
+	width: 20cqw;
+	height: 12cqw;
+	border: 0;
+	border-radius: 0;
+	background: none;
+	color: #d2312b;
+	font-family: var(--cover-face-lettered);
+	font-weight: 700;
+	font-size: 10cqw;
+}
+.cover-plate.over-art.cover-layout-notebook .cover-type .brandmark {
+	bottom: 3cqw;
+	left: 17cqw;
+	right: auto;
+	color: #6f6a5e;
+}
+
+/* ── chain: The Golden Chain. A gold chain hangs down the right with the
+   Fathers' names beside it (drawn in the ground); the series in italic at the
+   top left, the Gospel's name large at the foot with the subtitle under it. */
+.cover-plate.over-art.cover-layout-chain {
+	--v: #e2b04a;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type {
+	color: #f4ead6;
+	text-align: start;
+	--mark-h: 5cqw;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type .byline {
+	position: absolute;
+	top: 8cqw;
+	left: 8cqw;
+	right: 38cqw;
+	font-family: var(--cover-face-devotional);
+	font-style: italic;
+	font-weight: 500;
+	font-size: 6.2cqw;
+	line-height: 1.05;
+	letter-spacing: 0;
+	text-transform: none;
+	white-space: normal;
+	overflow: visible;
+	text-overflow: clip;
+	color: #f4ead6;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type .volume {
+	position: absolute;
+	top: 19cqw;
+	left: 8cqw;
+	width: 8.5cqw;
+	height: 8.5cqw;
+	border: 0.5cqw solid var(--v);
+	color: var(--v);
+	font-family: var(--cover-face-originals);
+	font-weight: 600;
+	font-size: 4.4cqw;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type .title {
+	position: absolute;
+	left: 8cqw;
+	width: 56cqw;
+	top: 84cqw;
+	bottom: auto;
+	font-family: var(--cover-face-originals);
+	font-weight: 600;
+	font-size: 12cqw;
+	line-height: 0.95;
+	letter-spacing: -0.01em;
+	text-transform: none;
+	white-space: normal;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type.long-title .title {
+	font-size: 9cqw;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type .subtitle {
+	position: absolute;
+	left: 8cqw;
+	width: 54cqw;
+	top: 100cqw;
+	bottom: auto;
+	font-family: var(--cover-face-devotional);
+	font-style: italic;
+	font-weight: 400;
+	font-size: 3.5cqw;
+	line-height: 1.3;
+	letter-spacing: 0;
+	text-transform: none;
+	color: var(--v);
+	display: -webkit-box;
+	-webkit-line-clamp: 4;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+.cover-plate.over-art.cover-layout-chain .cover-type .brandmark {
+	bottom: 2.6cqw;
+	left: 8cqw;
+	right: auto;
+	color: var(--v);
+}
+
+/* ── spine: A Cloud of Praying Witnesses (2026-12-07, mockup C20, replacing
+   the woodcut). A cream page with a band of the book's colour down the left
+   edge, a ribbon hanging from the top and the era's emblem at the foot, all
+   in the ground. The numeral sits at the top of the band with the series
+   running up it; the title and subtitle are in dark ink on the page. The
+   title hangs from its FOOT, just under the middle, so a longer title grows
+   upward into the empty page (clear of the ribbon) and never into the
+   subtitle, which starts under it. */
+.cover-plate.over-art.cover-layout-spine .cover-type {
+	color: #1d1a17;
+	text-align: start;
+	--mark-h: 4.4cqw;
+}
+.cover-plate.over-art.cover-layout-spine .cover-type .volume {
+	position: absolute;
+	top: 6cqw;
+	left: 0;
+	width: 22cqw;
+	height: 16cqw;
+	border: 0;
+	border-radius: 0;
+	background: none;
+	color: #faf6ee;
+	font-family: var(--cover-face-originals);
+	font-weight: 800;
+	font-size: 12.6cqw;
+}
+.cover-plate.over-art.cover-layout-spine .cover-type .byline {
+	position: absolute;
+	top: 34cqw;
+	bottom: 6cqw;
+	left: 0;
+	width: 22cqw;
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	writing-mode: vertical-rl;
+	transform: rotate(180deg);
+	font-family: var(--cover-face-young);
+	font-weight: 700;
+	font-size: 3.4cqw;
+	line-height: 1.25;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	color: rgb(255 255 255 / 0.75);
+}
+/* Japanese, Chinese and Korean read a spine top to bottom, upright, as the
+   rail layout sets them. */
+.cover-plate.over-art.cover-layout-spine .cover-type:is(.script-japanese, .script-chinese, .script-korean) .byline {
+	transform: none;
+	text-orientation: upright;
+	letter-spacing: 0.06em;
+}
+.cover-plate.over-art.cover-layout-spine .cover-type .title {
+	position: absolute;
+	bottom: 42%;
+	left: 28cqw;
+	right: 12cqw;
+	font-family: var(--cover-face-originals);
+	font-weight: 700;
+	font-size: 10.4cqw;
+	line-height: 1.06;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-spine .cover-type.long-title .title {
+	font-size: 8.4cqw;
+}
+.cover-plate.over-art.cover-layout-spine .cover-type .subtitle {
+	position: absolute;
+	top: 61%;
+	left: 28cqw;
+	right: 14cqw;
+	font-family: var(--cover-face-originals);
+	font-style: italic;
+	font-size: 4.3cqw;
+	line-height: 1.3;
+	color: #6b655b;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 3;
+	line-clamp: 3;
+	overflow: hidden;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-spine .cover-type .brandmark {
+	bottom: 4.6cqw;
+	left: 28cqw;
+	right: auto;
+	justify-content: flex-start;
+	color: #1d1a17;
+	opacity: 0.7;
+}
+
+/* ── papercut: Learning to Pray With (2026-12-06, mockup Q15). A cream page
+   with paper hills cut in the book's colour, a paper sun and the place the
+   person prayed in front; the series as a small italic kicker at the top
+   left, the person's name large in the book's colour under it, the subtitle
+   under that, the numeral in the sun and the mark on the dark ground. */
+.cover-plate.over-art.cover-layout-papercut .cover-type {
+	color: var(--v);
+	text-align: start;
+	--mark-h: 5cqw;
+}
+.cover-plate.over-art.cover-layout-papercut.cover-hue-navy { --v: #2c4a72; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-rust { --v: #a33a2c; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-sage { --v: #3f5e42; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-mauve { --v: #6b4675; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-teal { --v: #2d6470; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-ochre { --v: #95521c; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-slate { --v: #535c25; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-oxblood { --v: #7a2434; }
+.cover-plate.over-art.cover-layout-papercut.cover-hue-indigo { --v: #33407a; }
+.cover-plate.over-art.cover-layout-papercut .cover-type .byline {
+	position: absolute;
+	top: 10.4cqw;
+	left: 7.4cqw;
+	right: 7cqw;
+	font-family: var(--cover-face-originals);
+	font-style: italic;
+	font-weight: 400;
+	font-size: 5cqw;
+	line-height: 1.1;
+	letter-spacing: 0;
+	text-transform: none;
+}
+.cover-plate.over-art.cover-layout-papercut .cover-type .title {
+	position: absolute;
+	top: 18.6cqw;
+	left: 7cqw;
+	right: 7cqw;
+	font-family: var(--cover-face-originals);
+	font-weight: 800;
+	font-size: 15.4cqw;
+	line-height: 1;
+	letter-spacing: -0.01em;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-papercut .cover-type.long-title .title {
+	font-size: 12cqw;
+}
+.cover-plate.over-art.cover-layout-papercut .cover-type .subtitle {
+	position: absolute;
+	top: 50.8cqw;
+	left: 7.4cqw;
+	right: 12cqw;
+	font-family: var(--cover-face-originals);
+	font-style: italic;
+	font-size: 3.6cqw;
+	line-height: 1.2;
+	color: #4a4238;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	line-clamp: 2;
+	overflow: hidden;
+	text-wrap: balance;
+}
+.cover-plate.over-art.cover-layout-papercut .cover-type .volume {
+	position: absolute;
+	top: 59.3cqw;
+	left: 15.3cqw;
+	width: 20cqw;
+	height: 20cqw;
+	border: 0;
+	border-radius: 50%;
+	background: none;
+	color: var(--v);
+	font-family: var(--cover-face-originals);
+	font-weight: 800;
+	font-size: 8cqw;
+}
+.cover-plate.over-art.cover-layout-papercut .cover-type .brandmark {
+	bottom: 2.2cqw;
+	color: #f4eee2;
+}
+
+/* Anton is Latin only, and its scripts' sans faces read thin at its size,
+   so they take their bold (Noto Sans Arabic, Devanagari, JP and KR, and PT
+   Sans for Cyrillic, all ship a 700). Ethiopic's sans has only a 400, so it
+   is set a step smaller instead, and its long words are never split. */
+.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster, .cover-layout-teenposter)
+	.cover-type:is(.script-arabic, .script-devanagari, .script-cyrillic, .script-japanese, .script-korean)
+	.title {
+	font-weight: 700;
+}
+/* PT Sans is wider than Anton, and « ОТВАЖНЫЕ » ran into the poster's disc. */
+.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster, .cover-layout-teenposter) .cover-type.script-cyrillic .title {
+	font-size: 12cqw;
+}
+.cover-plate.over-art:is(.cover-layout-riso, .cover-layout-poster, .cover-layout-teenposter) .cover-type.script-ethiopic .title {
+	font-size: 11cqw;
+	line-height: 1.2;
+	overflow-wrap: normal;
+}
+
+/* ── at shelf size: the title and numeral, larger; no subtitle, no mark. */
+@container (max-width: 220px) {
+	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-linocut, .cover-layout-poster) .cover-type .subtitle,
+	.cover-plate.over-art:is(.cover-layout-storybook, .cover-layout-riso, .cover-layout-linocut, .cover-layout-fantasy, .cover-layout-poster, .cover-layout-teenposter, .cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut)
+		.cover-type
+		.brandmark {
+		display: none;
+	}
+	.cover-plate.over-art.cover-layout-storybook .cover-type .byline {
+		top: 4cqw;
+		font-size: 5cqw;
+		letter-spacing: 0.06em;
+	}
+	.cover-plate.over-art.cover-layout-storybook .cover-type .byline::before,
+	.cover-plate.over-art.cover-layout-storybook .cover-type .byline::after {
+		display: none;
+	}
+	.cover-plate.over-art.cover-layout-storybook .cover-type .title {
+		top: 10cqw;
+		height: 30cqw;
+		font-size: 12.6cqw;
+	}
+	.cover-plate.over-art.cover-layout-storybook .cover-type.long-title .title {
+		font-size: 10cqw;
+	}
+	.cover-plate.over-art.cover-layout-papercut .cover-type .subtitle {
+		display: none;
+	}
+	.cover-plate.over-art.cover-layout-papercut .cover-type .byline {
+		top: 8cqw;
+		font-size: 6.6cqw;
+	}
+	.cover-plate.over-art.cover-layout-papercut .cover-type .title {
+		top: 18cqw;
+		font-size: 17cqw;
+	}
+	.cover-plate.over-art.cover-layout-papercut .cover-type.long-title .title {
+		font-size: 13.4cqw;
+	}
+	.cover-plate.over-art.cover-layout-riso .cover-type .byline {
+		font-size: 6cqw;
+		letter-spacing: 0.06em;
+	}
+	.cover-plate.over-art.cover-layout-riso .cover-type .volume {
+		width: 12cqw;
+		height: 12cqw;
+		font-size: 6.4cqw;
+	}
+	.cover-plate.over-art.cover-layout-riso .cover-type .title {
+		font-size: 22cqw;
+	}
+	.cover-plate.over-art.cover-layout-linocut .cover-type .byline {
+		font-size: 5.4cqw;
+		letter-spacing: 0.06em;
+	}
+	.cover-plate.over-art.cover-layout-linocut .cover-type .volume {
+		width: 9cqw;
+		height: 9cqw;
+		font-size: 5.4cqw;
+	}
+	.cover-plate.over-art.cover-layout-linocut .cover-type .title {
+		font-size: 18cqw;
+	}
+	.cover-plate.over-art.cover-layout-fantasy .cover-type .subtitle,
+	.cover-plate.over-art.cover-layout-fantasy .cover-type .byline {
+		display: none;
+	}
+	.cover-plate.over-art.cover-layout-fantasy .cover-type .title {
+		margin-top: 10cqw;
+		font-size: 12.4cqw;
+	}
+	.cover-plate.over-art.cover-layout-fantasy .cover-type .volume {
+		font-size: 6cqw;
+	}
+	.cover-plate.over-art.cover-layout-poster .cover-type .title {
+		font-size: 17cqw;
+	}
+	/* A long title grows too, a step less: the long-title rules above carry
+	   one class more than these and would otherwise keep it small. */
+	.cover-plate.over-art.cover-layout-riso .cover-type.long-title .title {
+		font-size: 17cqw;
+	}
+	.cover-plate.over-art.cover-layout-linocut .cover-type.long-title .title {
+		font-size: 14cqw;
+	}
+	.cover-plate.over-art.cover-layout-fantasy .cover-type.long-title .title {
+		font-size: 10cqw;
+	}
+	.cover-plate.over-art.cover-layout-poster .cover-type.long-title .title {
+		font-size: 13cqw;
+	}
+	.cover-plate.over-art:is(.cover-layout-notebook, .cover-layout-chain, .cover-layout-spine, .cover-layout-papercut) .cover-type .subtitle {
+		display: none;
+	}
+	.cover-plate.over-art.cover-layout-teenposter .cover-type .byline {
+		font-size: 5cqw;
+		right: 30cqw;
+		letter-spacing: 0.04em;
+	}
+	.cover-plate.over-art.cover-layout-teenposter .cover-type .edition {
+		font-size: 6cqw;
+		width: 25cqw;
+		height: 25cqw;
+	}
+	.cover-plate.over-art.cover-layout-notebook .cover-type .title {
+		font-size: 15cqw;
+	}
+	.cover-plate.over-art.cover-layout-notebook .cover-type .volume {
+		font-size: 14cqw;
+	}
+	.cover-plate.over-art.cover-layout-chain .cover-type .title {
+		top: 92cqw;
+		font-size: 17cqw;
+	}
+	.cover-plate.over-art.cover-layout-spine .cover-type .byline {
+		font-size: 4.6cqw;
+		letter-spacing: 0.1em;
+	}
+	.cover-plate.over-art.cover-layout-spine .cover-type .volume {
+		font-size: 14cqw;
+	}
+	.cover-plate.over-art.cover-layout-spine .cover-type .title {
+		font-size: 12.4cqw;
+	}
+	.cover-plate.over-art.cover-layout-spine .cover-type.long-title .title {
+		font-size: 10.4cqw;
 	}
 }

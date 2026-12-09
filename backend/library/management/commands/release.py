@@ -58,15 +58,10 @@ class Command(BaseCommand):
         # every content seed, so it sees what the site now serves.
         self.stdout.write("→ refresh_translation_digests")
         call_command("refresh_translation_digests")
-        # Upsert unreviewed translated author bios from the in-repo data files
-        # (AuthorTranslation has no fixture; reviewed rows are approver-owned).
+        # Upsert translated author bios from the in-repo data files
+        # (AuthorTranslation has no fixture).
         self.stdout.write("→ seed_author_translations")
         call_command("seed_author_translations")
-        # Review metadata for the admin queue: which verses each translation
-        # mined from our corpus and which it rendered itself. Not content, so a
-        # malformed note is skipped rather than failing the release.
-        self.stdout.write("→ seed_translation_notes")
-        call_command("seed_translation_notes")
         # Curated life milestones for the author-page timeline (code-owned, so
         # re-asserted every deploy; skips authors not in the library yet).
         self.stdout.write("→ seed_author_milestones")
@@ -107,3 +102,9 @@ class Command(BaseCommand):
             call_command("snapshot_language_health")
         except Exception as e:  # noqa: BLE001
             self.stderr.write(f"  snapshot_language_health skipped: {e}")
+        # Last: a deploy whose release chain reached here worked. The table is
+        # there by now (migrate ran first), and beat() never fails a deploy.
+        from library.heartbeat import beat
+
+        with beat("release"):
+            pass

@@ -85,6 +85,17 @@ export const authorNodeId = (authorUrl: string, type: 'Organization' | 'Person')
 /** The `@id` of the Book an edition page is about, from its absolute URL. */
 export const bookId = (bookUrl: string) => `${bookUrl}#book`;
 
+/** The BCP 47 tag an hreflang attribute names for a locale. Our URL code is
+ *  the bare language (`/zh/`), but "zh" alone does not say WHICH script, and
+ *  search engines serve Simplified to mainland/Singapore readers by the
+ *  `zh-Hans` tag. Every other locale's code is already its tag. `<html lang>`
+ *  stays the bare code (earlyResume compares it with the locale). */
+const HREFLANG_TAGS: Record<string, string> = { zh: 'zh-Hans' };
+
+export function hreflangTag(locale: string): string {
+	return HREFLANG_TAGS[locale] ?? locale;
+}
+
 /**
  * Open Graph locale codes (language_TERRITORY — what Facebook accepts) for the
  * UI locales. The territory is the edition's main readership, not a claim that
@@ -104,7 +115,8 @@ export const OG_LOCALES: Record<string, string> = {
 	vi: 'vi_VN',
 	ko: 'ko_KR',
 	ja: 'ja_JP',
-	ru: 'ru_RU'
+	ru: 'ru_RU',
+	zh: 'zh_CN'
 };
 
 export interface Hreflang {
@@ -160,9 +172,17 @@ export function hreflangExact(path: string, available: string[]): Hreflang | nul
 }
 
 /**
+ * Whether the Modern English edition's chapters are offered to search engines
+ * (the `modern` section, and no `noindex` on its chapter pages). Off: it is
+ * AI-rewritten text, held to the same rule as an AI translation's chapters
+ * (founder decision 2026-12-07 to keep search as it was). One switch for both.
+ */
+export const MODERN_EDITIONS_INDEXED = false;
+
+/**
  * A chapter page's hreflang: the editions whose chapters are offered to search
- * (`indexed`, the API's English + reviewed/native editions) — or `null`. Null
- * when THIS page's edition is not among them (an unreviewed translation must
+ * (`indexed`, the API's English + native-language editions) — or `null`. Null
+ * when THIS page's edition is not among them (an AI translation's chapter must
  * not claim, or be claimed by, an alternate set), and when it would name only
  * itself.
  */
@@ -381,18 +401,6 @@ export function breadcrumb(items: { name: string; url: string }[]) {
 export function breadcrumbLd(items: { name: string; href: string }[]): string {
 	return jsonLd(breadcrumb(items.map((c) => ({ name: c.name, url: c.href }))));
 }
-
-/**
- * Locales whose supplementary UI copy — FAQ headings, reflection-question
- * headings — has been translated AND native-reviewed. Every advertised locale
- * carries the KEYS (catalogue parity is enforced), but the un-reviewed ones hold
- * the English source as a gated-off placeholder; a page renders these extras
- * only for the locales in this set, so nothing unreviewed reaches a reader. The
- * one copy: the book page (FAQ) and the sermon page (reflection questions) both
- * gate on it, so adding a reviewed locale is one edit, not two that drift. Add a
- * locale here once a native speaker has checked its keys.
- */
-export const REVIEWED_UI_LOCALES = new Set(['en', 'es', 'pt', 'fr']);
 
 /**
  * A schema.org FAQPage as a ready-to-inject JSON-LD script, built from the same

@@ -50,9 +50,10 @@ class Step:
 #: The automated emails an admin can edit, in the order a reader meets them.
 STEPS: list[Step] = [
     Step("welcome", "Welcome", "Right after sign-up"),
-    Step("pick_plan", "Pick a plan", "Day 2, if they haven’t started a reading plan"),
-    Step("finish_first_book", "Finish your first book", "Day 3, if they opened a book but finished none"),
     Step("classic", "A classic worth your time", "Day 4"),
+    # Getting started's two versions (emails/getting_started.py).
+    Step("pick_plan", "Getting started: pick one", "Day 7, if they haven’t started a book or a plan"),
+    Step("finish_first_book", "Getting started: finish it", "Day 7, if they opened a book but finished none"),
     Step("comeback", "Come back", "Seen before, then quiet for 7 days"),
     Step("winback", "Win back", "Quiet for 30 days"),
     Step(
@@ -98,12 +99,13 @@ def original(step: str, lang: str) -> dict | None:
     text = copy_mod.LIFECYCLE[step].get(lang)
     if text is None:
         return None
-    blocks = blocks_mod.legacy_blocks(text)
+    # Either shape: flat fields read as blocks, or blocks as written.
+    blocks = blocks_mod.blocks_for(text)
     if STEP_BY_KEY[step].link:
         for b in blocks:
             if b["type"] == blocks_mod.BlockType.BUTTON:
                 b["path"] = LINK
-    return {"subject": str(text["subject"]), "preheader": str(text.get("preheader", "")), "blocks": blocks_mod.clean(blocks)}
+    return {"subject": str(text["subject"]), "preheader": str(text.get("preheader", "")), "blocks": blocks}
 
 
 def languages(step: str) -> list[str]:

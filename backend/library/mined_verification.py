@@ -2,17 +2,14 @@
 
 A translation's notes file marks each scripture reference `mined` (the wording
 came verbatim out of something we already ship) or `self_rendered` (the
-translator rendered it itself — the actual review task). The admin review queue
-turns that into "N verses checked", and a reviewer skips what it says is
-checked. So the number has to be true.
+translator rendered it itself). The re-quote tooling (``requote``) trusts what
+it says is mined. So the claim has to be true.
 
-Until now nothing checked it. ``seed_translation_notes`` requires a `mined` row
-to NAME a source, and ``tests_translation_notes`` requires that name to be
-non-empty — but nothing ever opened the file and looked. Job #426 is the
+Until now nothing checked it: a `mined` row had to NAME a source, but nothing
+ever opened the file and looked. Job #426 is the
 measured cost: its PR claimed five recovered verses and exactly one (John 20:13)
 was verbatim; the other four were pronoun adaptations of Rom 8:28, John 11:25,
-1 John 4:19 and Ps 41:3. A reviewer reading "5 verses checked" would have
-skipped four nobody had checked.
+1 John 4:19 and Ps 41:3.
 
 WHAT IS AND IS NOT CHECKABLE HERE
 
@@ -105,13 +102,14 @@ _REF_NUMBERS = re.compile(r"(\d{1,3})\s*:\s*(\d{1,3})")
 # this source, and a `mined` claim nothing checks is the gap this gate exists to
 # close.
 OWB_SOURCE = re.compile(r"^Open Word Bible \(OWB\), Balanced edition, (?P<name>.+)$")
-# Japanese resolves too, but its quotations are not extracted yet (「…」 and no
+# Japanese and Chinese resolve too, but their quotations are not extracted yet (「…」 / “…” and no
 # spaces defeat the «…» (Ref c:v) / word-count readers), so its rows count as
 # ``owb_not_quoted_in_translation``: visible in the census, not verified.
 OWB_LANGUAGE_NAMES = {
     "Amharic": "am", "Swahili": "sw", "Japanese": "ja", "English": "en",
     "Spanish": "es", "French": "fr", "Portuguese": "pt", "Hindi": "hi",
     "Ukrainian": "uk", "Vietnamese": "vi", "Korean": "ko", "Russian": "ru",
+    "Chinese": "zh",
 }
 _OWB_REF = re.compile(
     r"^(?P<book>(?:[1-3]\s)?[A-Za-z][A-Za-z ]*?)\s+(?P<ch>\d{1,3})\s*:\s*(?P<v1>\d{1,3})[ab]?"

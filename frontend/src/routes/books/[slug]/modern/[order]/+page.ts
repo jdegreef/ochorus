@@ -32,10 +32,10 @@ export const load: PageLoad = async ({ params, url, fetch }) => {
 	// Hydrating, from the page's own seed and prose, as the original route does
 	// ($lib/chapterSeed) — the build reads the chapter without inlining it.
 	const seeded = takeChapterSeed(url.pathname);
-	if (seeded) return { chapter: seeded.data, slug: params.slug, language: MODERN_EDITION, edition: 'modern' as const };
+	if (seeded) return { chapter: seeded.data, slug: params.slug, language: MODERN_EDITION, edition: 'modern' as const, tableQ: null };
 	try {
 		const chapter = await getChapterExact(params.slug, order, MODERN_EDITION, chapterFetch(fetch));
-		return { chapter, slug: params.slug, language: MODERN_EDITION, edition: 'modern' as const };
+		return { chapter, slug: params.slug, language: MODERN_EDITION, edition: 'modern' as const, tableQ: null };
 	} catch (e) {
 		if (!(e instanceof ApiError && e.status === 404)) throw e;
 		// No Modern English chapter here — an old `?edition=modern` link to a

@@ -8,6 +8,8 @@
 	import BookCover from '$lib/components/BookCover.svelte';
 	import Portrait from '$lib/components/Portrait.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
+	import { TOPIC_META } from '$lib/emblemNames';
+	import { hydrateSrc } from '$lib/hydrateSrc';
 
 	/**
 	 * "What do you need today?" — a row of situations ("I'm anxious", "Prayer
@@ -94,13 +96,27 @@
 			aria-label={t('home.need.title')}
 		>
 			{#each shown as need (need.id)}
+				<!-- A home tile wears its topic's emblem and a wash of its accent
+				     (beauty review #39), as TopicPill does: the static file, not
+				     <Emblem>, so the home does not pull every drawing. -->
+				{@const meta = place === 'home' ? TOPIC_META[need.topic] : undefined}
 				<button
 					type="button"
 					class={place === 'home' ? 'need-tile' : 'chip'}
+					class:has-emblem={!!meta}
 					class:active={selected === need.id}
+					style:--topic-accent={meta?.accent}
 					aria-pressed={selected === need.id}
 					aria-controls="need-finder-picks"
-					onclick={() => choose(need.id)}>{t(needLabelKey(need.id))}</button
+					onclick={() => choose(need.id)}
+					>{#if meta}<img
+							src="/emblems/{meta.emblem}.svg"
+							alt=""
+							width="40"
+							height="40"
+							loading="lazy"
+							use:hydrateSrc={{ src: `/emblems/${meta.emblem}.svg` }}
+						/>{/if}{t(needLabelKey(need.id))}</button
 				>
 			{/each}
 		</div>
@@ -203,6 +219,25 @@
 		transition:
 			border-color var(--duration-fast),
 			background-color var(--duration-fast);
+	}
+	/* The emblem shown at a size its drawing reads at (homepage beauty #11),
+	   over its label, centred, on a stronger wash of its topic's accent: at
+	   24px beside the words it read as an icon, and two-line labels left the
+	   row ragged. */
+	.need-tile.has-emblem {
+		flex-direction: column;
+		justify-content: center;
+		gap: 0.5rem;
+		padding: 0.875rem 0.625rem 0.75rem;
+		text-align: center;
+		text-wrap: balance;
+		background: color-mix(in srgb, var(--topic-accent) 11%, var(--surface));
+		border-color: color-mix(in srgb, var(--topic-accent) 26%, var(--border));
+	}
+	.need-tile img {
+		flex: none;
+		width: 2.5rem;
+		height: 2.5rem;
 	}
 	.need-tile:hover {
 		border-color: var(--accent);

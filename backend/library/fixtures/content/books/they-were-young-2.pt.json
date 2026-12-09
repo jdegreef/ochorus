@@ -9,7 +9,8 @@
   "language": "pt",
   "title": "Eles Eram Jovens – Livro 2: Provados",
   "subtitle": "Seis pessoas cuja fé foi provada antes de se tornarem adultas",
-  "cover_title": "Eles Eram Jovens",
+  "cover_title": "Provados",
+  "cover_byline": "Eles Eram Jovens",
   "description": "Seis histórias verdadeiras, para leitores de 13 a 17 anos, de pessoas cuja fé foi provada quando ainda eram jovens: um adolescente britânico sequestrado e levado para a Irlanda; uma menina sudanesa escravizada na infância que escolheu a liberdade diante das autoridades italianas; uma jovem mãe em Cartago que escreveu um diário na prisão; os pajens de um rei de Uganda que não quiseram negar a Cristo; um marinheiro rebelde salvo numa tempestade; e um menino sikh que queimou uma Bíblia e depois encontrou Jesus. O segundo livro de Eles Eram Jovens.",
   "about_html": "<p>They Were Young is an original Ochorus series of true stories for readers aged 13 to 17 about people whose faith began, or was tested, while they were young. Book 2, “Tested”, gathers six whose faith was tried by captivity, persecution, loss and their own rebellion.</p><p>Patrick was kidnapped from Britain at sixteen and learned to pray as a slave in Ireland, then went back to the people who had enslaved him. Josephine Bakhita was stolen from her home in Sudan as a child and later, before the Italian authorities, chose to stay free. Perpetua, a young mother in Carthage, kept a diary in prison before she was martyred in 203. The young pages of Kabaka Mwanga of Buganda refused to deny Christ and died at Namugongo in 1886. John Newton was forced into the navy at eighteen and cried out to God in a storm at twenty-two. Sundar Singh burned a Bible at fifteen and, days later, met Jesus.</p><p>The stories are true and told without graphic detail. Where a tradition is legend rather than history, they say so. Each ends with the person’s own words where we have them, four questions to think through, and a pointer to read on in the library. Book 1 is not required.</p>",
   "qa": [
@@ -39,7 +40,7 @@
    }
   ],
   "publication_year": 2026,
-  "source_type": "ai_unreviewed",
+  "source_type": "ai_translation",
   "source_url": "",
   "attribution": "© Ochorus. Um Original Ochorus, escrito para leitores adolescentes, livre para ler e compartilhar. As histórias são verdadeiras; a maneira de contá-las é nossa. As citações bíblicas desta edição em português são da Bíblia Livre para o Mundo, que é de domínio público, exceto quando uma história traz as palavras que uma pessoa ouviu ou leu em sua própria época.",
   "cover_url": "/covers/art/they-were-young-2.jpg",

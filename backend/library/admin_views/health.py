@@ -3,8 +3,7 @@
 One number per language that composes the three signals an admin otherwise reads
 off three separate pages — **readiness** (is the go-live bar met?), **coverage**
 (how much of the English library exists in this language?) and **engagement**
-(are readers actually using it?) — plus a **review** signal (what share of the
-translations a human has confirmed). It answers "where should the next hour go?"
+(are readers actually using it?). It answers "where should the next hour go?"
 at a glance, and links each row on to the page that acts on its weakest signal.
 
 The score is derived, not stored — but each load (and each deploy, via
@@ -14,7 +13,7 @@ It leans on the existing machinery
 rather than re-deriving it: ``readiness.report`` already counts a language's
 published books / sermons / biographies / plans and runs every go-live check, so
 this borrows those counts instead of issuing them again. Only the extra signals
-(reading-volume, unreviewed share, readers) are queried here, each grouped across
+(published books, reading-volume, readers) are queried here, each grouped across
 all languages in one query rather than per-language.
 """
 
@@ -38,10 +37,9 @@ from .targets import level_summary
 
 # What the composite weighs, and by how much (weights sum to 1). Readiness leads
 # — a language that fails its go-live bar isn't serving readers whatever else is
-# true — then breadth of content, then how much of it a human has confirmed, then
-# real usage. Engagement is real but modest: reader counts are still small and
+# true — then breadth of content, then real usage. Engagement is real but modest: reader counts are still small and
 # noisy, so a large weight would let a handful of readers swing the ranking.
-_WEIGHTS = {"readiness": 0.35, "coverage": 0.30, "review": 0.20, "engagement": 0.15}
+_WEIGHTS = {"readiness": 0.45, "coverage": 0.35, "engagement": 0.20}
 
 # Engagement is readers against this fixed target (capped at 1), not against the
 # busiest language: measured that way, every new English reader lowered every
@@ -65,8 +63,8 @@ _READER_WINDOW_DAYS = 90
 # trend only joins points of the same version, so a formula change starts a new
 # line instead of reading as a week of real movement. (1 = books-only coverage
 # against the busiest language; 2 = fixed engagement target; 3 = 90-day readers
-# and the blended shelf.)
-SCORE_VERSION = 3
+# and the blended shelf; 4 = the review signal dropped, 2026-12-07.)
+SCORE_VERSION = 4
 
 # How much history the page gets: eight weeks of daily points.
 _TREND_DAYS = 56
@@ -184,7 +182,7 @@ class AdminLanguageHealthView(APIView):
         rows = []
         for lang in languages:
             report = reports[lang.code]
-            pub = published.get(lang.code, {"total": 0, "unreviewed": 0})
+            pub = published.get(lang.code, {"total": 0})
             vol = volume.get(lang.code, {"chapters": 0, "words": 0})
             n_readers = readers.get(lang.code, 0)
             counts = {c.key: c for c in report.checks}
@@ -195,11 +193,6 @@ class AdminLanguageHealthView(APIView):
                     1.0
                     if lang.is_source
                     else cls._coverage(cls._shelf(counts, pub["total"]), source_shelf)
-                ),
-                "review": (
-                    1.0
-                    if lang.is_source or not pub["total"]
-                    else (pub["total"] - pub["unreviewed"]) / pub["total"]
                 ),
                 "engagement": min(1.0, n_readers / _ENGAGEMENT_TARGET),
             }
@@ -217,7 +210,6 @@ class AdminLanguageHealthView(APIView):
                     "scores": {k: round(v, 3) for k, v in scores.items()},
                     "content": {
                         "published_books": pub["total"],
-                        "unreviewed_books": pub["unreviewed"],
                         "sermons": cls._current(counts.get("sermons")),
                         "bios": cls._current(counts.get("bios")),
                         "plans": cls._current(counts.get("plans")),
@@ -303,19 +295,13 @@ class AdminLanguageHealthView(APIView):
 
     @staticmethod
     def _published_by_language() -> dict[str, dict]:
-        """Published book totals and the unreviewed (AI, not yet human-confirmed)
-        share, per language — one grouped query."""
-        out: dict[str, dict] = {}
-        for r in (
-            Book.objects.filter(is_published=True)
-            .values("language", "source_type")
+        """Published book totals per language — one grouped query."""
+        return {
+            r["language"]: {"total": r["n"]}
+            for r in Book.objects.filter(is_published=True)
+            .values("language")
             .annotate(n=Count("id"))
-        ):
-            row = out.setdefault(r["language"], {"total": 0, "unreviewed": 0})
-            row["total"] += r["n"]
-            if r["source_type"] == Book.SourceType.AI_UNREVIEWED:
-                row["unreviewed"] += r["n"]
-        return out
+        }
 
     @staticmethod
     def _volume_by_language() -> dict[str, dict]:

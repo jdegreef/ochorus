@@ -15,6 +15,7 @@ from .models import (
     Author,
     Book,
     Chapter,
+    ChapterCitation,
     Sermon,
 )
 from .search import search_library
@@ -67,6 +68,35 @@ class ScriptureTests(TestCase):
             res = self.client.get(f"/api/library/scripture/?ref={short}")
             self.assertEqual(res.status_code, 200, short)
             self.assertEqual(res.data["reference"], full)
+
+    def test_lookup_reads_a_roman_book_prefix_with_a_period(self):
+        # Victorian prose cites "I. John iv. 17". pythonbible dropped the "I."
+        # and answered with the Gospel (John 4:17); "III. John 2" opened the
+        # whole of John 2, and "II. Cor." found nothing at all (a 404).
+        for old, full in [
+            ("I. John iv. 17", "1 John 4:17"),
+            ("III. John 2", "3 John 2"),
+            ("II. Cor. v. 17", "2 Corinthians 5:17"),
+            ("II.Cor. ii. 14", "2 Corinthians 2:14"),
+            ("I. Sam. xv. 22", "1 Samuel 15:22"),
+            ("i. John 1:9", "1 John 1:9"),
+            ("Gen1:3", "Genesis 1:3"),
+            ("Ro15:5", "Romans 15:5"),
+            # An outline numeral before a verse 3 John lacks: the Gospel.
+            ("III. John 14:6", "John 14:6"),
+        ]:
+            res = self.client.get(f"/api/library/scripture/?ref={old}")
+            self.assertEqual(res.status_code, 200, old)
+            self.assertEqual(res.data["reference"], full, old)
+
+    def test_annotate_keeps_a_roman_book_prefix_in_the_reference(self):
+        from library.scripture import annotate_references
+
+        out = annotate_references("<p>As He is (I. Peter v. 7).</p>")
+        self.assertIn('data-ref="I. Peter v. 7"', out)
+        # No space after the period, as typeset in some editions.
+        out = annotate_references("<p>A new creature (II.Cor. v. 17).</p>")
+        self.assertIn('data-ref="II.Cor. v. 17"', out)
 
     def test_a_verse_no_bundled_bible_prints_is_flagged_omitted(self):
         res = self.client.get("/api/library/scripture/?ref=Matthew 17:21")
@@ -230,6 +260,42 @@ class CitationIndexTests(TestCase):
         call_command("index_citations")
         refs = list(ch.citations.values_list("ref_text", flat=True))
         self.assertEqual(refs, ["Romans 8:28"])
+
+    def test_index_command_walks_more_than_one_batch(self):
+        from library.management.commands import index_citations as cmd
+
+        book = self._book()
+        for order in range(1, 6):
+            Chapter.objects.create(
+                book=book, order=order, title=f"T{order}",
+                body_html="<p>As John 3:16 says.</p>",
+            )
+        with mock.patch.object(cmd, "BATCH", 2):
+            call_command("index_citations")
+        self.assertFalse(
+            Chapter.objects.filter(citations_indexed_at__isnull=True).exists()
+        )
+        self.assertEqual(ChapterCitation.objects.filter(chapter__book=book).count(), 5)
+
+    def test_rescan_migration_clears_every_stamp_in_batches(self):
+        import importlib
+
+        from django.apps import apps
+        from django.utils import timezone
+
+        m = importlib.import_module(
+            "library.migrations.0233_rescan_citations_for_roman_prefixes"
+        )
+        self.assertFalse(m.Migration.atomic)
+        book = self._book()
+        for order in range(1, 6):
+            Chapter.objects.create(book=book, order=order, title=f"T{order}")
+        Chapter.objects.update(citations_indexed_at=timezone.now())
+        with mock.patch.object(m, "BATCH", 2):
+            m.clear_stamps(apps, None)
+        self.assertFalse(
+            Chapter.objects.filter(citations_indexed_at__isnull=False).exists()
+        )
 
     def test_search_finds_citing_chapters_by_overlap(self):
 
@@ -612,7 +678,7 @@ class BundledOwbBibleTests(SimpleTestCase):
     def test_each_bundle_holds_the_whole_bible(self):
         from library import scripture
 
-        for lang in ("am", "sw", "ja", "es", "fr", "pt", "hi", "uk", "vi", "ko", "ru"):
+        for lang in ("am", "sw", "ja", "es", "fr", "pt", "hi", "uk", "vi", "ko", "ru", "zh"):
             with self.subTest(lang=lang):
                 self.assertIn(lang, scripture.owb_languages())
                 verses, _joined = scripture._owb(lang)
@@ -729,3 +795,29 @@ class SwahiliAndJapaneseQuoteOwbTests(SimpleTestCase):
         self.assertTrue(passage)
         self.assertNotIn(" ", passage)
         self.assertIn(" ", m.fetch_passage_text("owb-sw", "Lamentations 3:22-23"))
+
+
+class ChineseQuotesOwbTests(SimpleTestCase):
+    """Simplified Chinese quotes OWB from its first work (founder decision,
+    2026-11-30), offline from its bundle, with no ASCII space (as Japanese) and
+    with 他 for God: the bundle is built with the deity_pronoun default, since
+    OWB-zh leaves some of God's pronouns outside the setting (Psalm 23:2)."""
+
+    def test_the_seed_points_at_the_bundle(self):
+        from library import translation as m
+        from library.language_seed import SEED_LANGUAGES
+
+        self.assertEqual(SEED_LANGUAGES["zh"]["bible"], "owb-zh")
+        with mock.patch.object(m.requests, "get", side_effect=AssertionError("network")):
+            self.assertTrue(m.fetch_verse_text("owb-zh", "John 3:16").startswith("因为神对世界的爱"))
+
+    def test_no_ascii_space_and_one_pronoun_for_god(self):
+        from library import scripture
+
+        verses, _joined = scripture._owb("zh")
+        self.assertEqual([vid for vid, text in verses.items() if " " in text], [])
+        self.assertEqual([vid for vid, text in verses.items() if "祂" in text or "祢" in text], [])
+        self.assertEqual(
+            scripture.owb_verse(19023002, "zh")[1],
+            "他让我在一片青翠的草地上安然躺下；他温和地带我到水边，让我在那里歇息。",
+        )

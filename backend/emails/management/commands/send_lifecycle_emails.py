@@ -6,8 +6,9 @@ reader per run.
 
 The ``cutoff`` gate is a guard against a first run mailing the whole back
 catalogue: only accounts created on/after it are in scope. It defaults to
-``EMAIL_WELCOME_START`` (a setting), or, unset, to a short recent window. Reach
-further back deliberately with ``--since`` or ``--days``.
+``EMAIL_WELCOME_START`` (a setting) — no more than a week back while
+re-engagement is switched off — or, unset, to a short recent window. Reach further back deliberately with ``--since`` or
+``--days``.
 """
 
 from __future__ import annotations
@@ -20,12 +21,23 @@ from django.core.management.base import BaseCommand, CommandError
 from django.utils import timezone
 from django.utils.dateparse import parse_date, parse_datetime
 
-from emails.lifecycle import candidate_profiles, due_step, send_due
+from emails.lifecycle import (
+    COMEBACK_STEP,
+    WINBACK_STEP,
+    candidate_profiles,
+    due_step,
+    send_due,
+)
 from emails.models import SendStatus
+from emails.retired import is_retired
 
 logger = logging.getLogger(__name__)
 
 _DEFAULT_WINDOW_DAYS = 2
+#: While re-engagement is switched off, the scheduled run looks back at most
+#: this far: the welcome fallback only retries a send that failed at sign-in,
+#: until getting started's window closes (it needs a sent welcome).
+_WELCOME_ONLY_WINDOW_DAYS = 9
 
 
 def _parse_cutoff(value: str):
@@ -46,7 +58,7 @@ def _parse_cutoff(value: str):
 
 
 class Command(BaseCommand):
-    help = "Send due lifecycle emails (welcome, plan nudge, classic, re-engagement)."
+    help = "Send due lifecycle emails (the welcome; the other steps are switched off)."
 
     def add_arguments(self, parser):
         parser.add_argument(
@@ -116,6 +128,8 @@ class Command(BaseCommand):
         if configured:
             parsed = _parse_cutoff(configured)
             if parsed is not None:
+                if is_retired(COMEBACK_STEP) and is_retired(WINBACK_STEP):
+                    return max(parsed, timezone.now() - timedelta(days=_WELCOME_ONLY_WINDOW_DAYS))
                 return parsed
             logger.warning(
                 "EMAIL_WELCOME_START=%r is not a valid date/datetime; "

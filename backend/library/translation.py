@@ -9,9 +9,7 @@ Design decisions (see also .claude/skills/translate-book/SKILL.md):
   in the chapter are detected, the verses fetched in the target language from
   the Take Root Bible API (api.takeroot.bible — public-domain / openly licensed
   translations), and supplied to the model as the authoritative wording.
-- Every translated Book row is created with source_type="ai_unreviewed"; the
-  reader shows a badge until a native reviewer approves it
-  (``manage.py approve_translation``).
+- Every translated Book row is created with source_type="ai_translation".
 """
 
 from __future__ import annotations
@@ -90,7 +88,7 @@ USFM_ORDER: tuple[str, ...] = tuple(dict.fromkeys(BOOK_USFM.values()))
 #: ``owb-<language>`` reads ``library/data/bible/owb-<language>-b.json.gz``.
 OWB_PREFIX = "owb-"
 #: Bibles in a language written without spaces: their verses join with none.
-UNSPACED_BIBLES = frozenset({"owb-ja"})
+UNSPACED_BIBLES = frozenset({"owb-ja", "owb-zh"})
 
 
 @dataclass(frozen=True)

@@ -47,22 +47,22 @@ _WORK_MODELS = {"books": Book, "sermons": Sermon, "articles": Article, "plans": 
 
 
 def _editions(level: Level, codes: list[str]) -> dict[str, dict[str, dict[str, dict]]]:
-    """kind → code → slug → {published, reviewed} for every edition of a level
+    """kind → code → slug → {published} for every edition of a level
     item in ``codes``. One query per kind, whatever the number of languages."""
     out: dict[str, dict[str, dict[str, dict]]] = {k: defaultdict(dict) for k in KIND_META}
     for kind, model in _WORK_MODELS.items():
-        fields = ["language", "slug", "is_published"] + (["source_type"] if kind != "plans" else [])
-        for r in model.objects.filter(slug__in=level.slugs(kind), language__in=codes).values(*fields):
-            # A plan has no review state of its own: it is as reviewed as its text.
-            reviewed = r.get("source_type") != Book.SourceType.AI_UNREVIEWED
-            out[kind][r["language"]][r["slug"]] = {"published": r["is_published"], "reviewed": reviewed}
+        rows = model.objects.filter(slug__in=level.slugs(kind), language__in=codes).values(
+            "language", "slug", "is_published"
+        )
+        for r in rows:
+            out[kind][r["language"]][r["slug"]] = {"published": r["is_published"]}
     bios = (
         AuthorTranslation.objects.filter(author__slug__in=level.slugs("bios"), language__in=codes)
         .exclude(bio_html="")
-        .values("language", "author__slug", "reviewed")
+        .values("language", "author__slug")
     )
     for r in bios:
-        out["bios"][r["language"]][r["author__slug"]] = {"published": True, "reviewed": r["reviewed"]}
+        out["bios"][r["language"]][r["author__slug"]] = {"published": True}
     return out
 
 
@@ -142,7 +142,6 @@ class AdminLanguageTargetsView(APIView):
                         "author": author,
                         "done": bool(edition and edition["published"]),
                         "drafted": bool(edition and not edition["published"]),
-                        "reviewed": bool(edition and edition["reviewed"]),
                         "blocked": translation_blocked(job_type, slug),
                     }
                     if kind == "plans" and not item["done"]:
@@ -160,7 +159,6 @@ class AdminLanguageTargetsView(APIView):
                     "label": label,
                     "target": len(flat),
                     "done": sum(i["done"] for i in flat),
-                    "reviewed": sum(i["done"] and i["reviewed"] for i in flat),
                     "groups": out_groups,
                 }
             )

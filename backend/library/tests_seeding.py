@@ -199,26 +199,24 @@ class SeedBooksUpsertTests(NamedWorksSeedMixin, TestCase):
         book.refresh_from_db()
         self.assertGreater(book.updated_at, old)
 
-    def test_seed_never_reverts_an_approved_translation(self):
-        # source_type is create-only. It ships in the fixture as ai_unreviewed,
-        # but once a native speaker approves a translation the review workflow
-        # owns it — re-asserting the fixture value on the next deploy would
-        # silently restore the "awaiting native review" badge and make
-        # approve_translation useless.
+    def test_seed_never_reverts_a_live_source_type(self):
+        # source_type is create-only: a value set on the live row (say, a
+        # translation found to be a public-domain edition after all) must not be
+        # walked back by the fixture on the next deploy.
         from django.core.management import call_command
 
         translated = Book.objects.filter(
-            source_type=Book.SourceType.AI_UNREVIEWED
+            source_type=Book.SourceType.AI_TRANSLATION
         ).first()
         self.assertIsNotNone(translated, "fixture has no AI-translated book")
-        call_command(
-            "approve_translation", translated.slug, language=translated.language, no_fixture=True
+        Book.objects.filter(pk=translated.pk).update(
+            source_type=Book.SourceType.PUBLIC_DOMAIN
         )
 
         call_command("seed_books", verbosity=0)  # the next deploy
 
         translated.refresh_from_db()
-        self.assertEqual(translated.source_type, Book.SourceType.AI_REVIEWED)
+        self.assertEqual(translated.source_type, Book.SourceType.PUBLIC_DOMAIN)
 
     def test_seed_never_republishes_an_unpublished_book(self):
         # is_published is create-only for the same reason as source_type: an
@@ -324,7 +322,7 @@ class SeedBooksUpsertTests(NamedWorksSeedMixin, TestCase):
         for lang, text in (("es", "Una biografía aprobada."),
                            ("sw", "Wasifu ulioidhinishwa.")):
             AuthorTranslation.objects.create(
-                author=author, language=lang, bio=text, reviewed=True
+                author=author, language=lang, bio=text
             )
         return author
 
@@ -343,28 +341,22 @@ class SeedBooksUpsertTests(NamedWorksSeedMixin, TestCase):
             ),
             ["es", "sw"],
         )
-        # Marked, not re-translated: the wording is untouched, and approval is
-        # NOT cleared — see the release-order test below for why that matters.
+        # Marked, not re-translated: seed_books leaves the wording untouched.
         es = AuthorTranslation.objects.get(author=author, language="es")
         self.assertEqual(es.bio, "Una biografía aprobada.")
-        self.assertTrue(es.reviewed)
 
-    def test_the_full_release_order_preserves_approved_wording(self):
-        # THE regression. Signalling staleness by clearing `reviewed` looks
-        # right and destroys data: seed_author_translations reads `reviewed` as
-        # "an approver owns this wording", and it runs LATER in the same release
-        # (seed_books -> seed_sermons -> seed_author_translations). A re-gated
-        # row loses that protection and the approver's text is replaced by the
-        # repo's AI translation, in the same deploy, silently. Verified to
-        # happen before source_stale was introduced.
+    def test_the_full_release_order_answers_the_stale_flag(self):
+        # seed_books flags the translation stale; seed_author_translations runs
+        # later in the same release (seed_books -> seed_sermons ->
+        # seed_author_translations) and rewrites the bio from the repo files,
+        # which answers the flag in the same deploy.
         author = self._plant_stub_with_translations()
 
         call_command("seed_books", verbosity=0)
         # seed_sermons' part in this is its closing author sync, which reads
         # authors.json whatever it walks. Murray preached none of the ~750
         # sermon files, so walking only the class's works keeps that step (and
-        # the order) while skipping a full-corpus pass that was most of this
-        # test's time.
+        # the order) while skipping a full-corpus pass.
         with patch(
             "library.management.commands.seed_sermons.iter_work_files", named_works
         ):
@@ -372,23 +364,18 @@ class SeedBooksUpsertTests(NamedWorksSeedMixin, TestCase):
         call_command("seed_author_translations", verbosity=0)
 
         es = AuthorTranslation.objects.get(author=author, language="es")
-        # The property that matters: the approver's words are still there.
-        self.assertEqual(es.bio, "Una biografía aprobada.")
-        self.assertTrue(es.source_stale)
-        # `reviewed` may legitimately end up False here — seed_author_translations
-        # fills the row's still-empty bio_html from the repo and re-gates for
-        # review, which is its own pre-existing behaviour, not the sync's doing.
-        # What must never happen is the bio text being replaced.
+        self.assertNotEqual(es.bio, "Una biografía aprobada.")
+        self.assertFalse(es.source_stale)
 
     def test_syncing_a_field_other_than_bio_flags_nothing_stale(self):
         # Only a REPLACED English bio invalidates a translation. This exercises
         # the `if "bio" in changed` guard specifically: clearing photo_url makes
         # the deploy sync SOMETHING (so sync_author doesn't return early) while
-        # leaving the English bio alone, and approvals must survive that.
+        # leaving the English bio alone.
         author = self._author()
         Author.objects.filter(pk=author.pk).update(photo_url="")
         AuthorTranslation.objects.create(
-            author=author, language="es", bio="Aprobada.", reviewed=True
+            author=author, language="es", bio="Aprobada."
         )
 
         call_command("seed_books", verbosity=0)
@@ -397,21 +384,19 @@ class SeedBooksUpsertTests(NamedWorksSeedMixin, TestCase):
         self.assertTrue(author.photo_url, "photo_url should have been filled")
         es = AuthorTranslation.objects.get(author=author, language="es")
         self.assertFalse(es.source_stale)
-        self.assertTrue(es.reviewed)
 
     def test_the_stale_flag_is_cleared_when_the_translation_is_rewritten(self):
         # A flag nothing clears is a counter that only grows: the dashboard's
         # stale count would never come back down and would stop meaning
-        # anything. Every path that rewrites the wording, or approves it against
-        # the current English, answers the flag.
+        # anything. Every path that rewrites the wording answers the flag.
         from library.catalog import AUTHORS
 
         author = self._author()
         Author.objects.filter(pk=author.pk).update(bio=AUTHORS["andrew-murray"].bio)
-        # UNREVIEWED, so seed_author_translations owns the wording and will
-        # rewrite `bio` from the repo files — the path that answers the flag.
+        # seed_author_translations rewrites `bio` from the repo files — the
+        # path that answers the flag.
         AuthorTranslation.objects.create(
-            author=author, language="es", bio="Texto viejo.", reviewed=False
+            author=author, language="es", bio="Texto viejo."
         )
 
         call_command("seed_books", verbosity=0)
@@ -422,17 +407,6 @@ class SeedBooksUpsertTests(NamedWorksSeedMixin, TestCase):
         call_command("seed_author_translations", verbosity=0)
         es = AuthorTranslation.objects.get(author=author, language="es")
         self.assertNotEqual(es.bio, "Texto viejo.")  # it really was rewritten
-        self.assertFalse(es.source_stale)
-
-    def test_approving_a_translation_clears_the_stale_flag(self):
-        author = self._plant_stub_with_translations()
-        call_command("seed_books", verbosity=0)
-        AuthorTranslation.objects.filter(author=author).update(reviewed=False)
-
-        call_command("approve_author_translation", language="es", verbosity=0)
-
-        es = AuthorTranslation.objects.get(author=author, language="es")
-        self.assertTrue(es.reviewed)
         self.assertFalse(es.source_stale)
 
     def test_an_older_bio_is_replaced_by_the_fixture(self):
@@ -779,7 +753,7 @@ class SeedSermonsTests(TestCase):
 
     def test_seeds_the_translation_badge_on_create(self):
         lg = Sermon.objects.get(slug="the-immutability-of-god", language="lg")
-        self.assertEqual(lg.source_type, Book.SourceType.AI_UNREVIEWED)
+        self.assertEqual(lg.source_type, Book.SourceType.AI_TRANSLATION)
 
     def test_second_run_updates_nothing(self):
         """A no-op deploy must not touch a single row — updated_at is the tell.
@@ -796,16 +770,14 @@ class SeedSermonsTests(TestCase):
         call_command("seed_sermons", verbosity=0)
         self.assertEqual(dict(Sermon.objects.values_list("pk", "updated_at")), stamps)
 
-    def test_seed_never_reverts_an_approved_translation(self):
-        # source_type is create-only. It ships in the fixture as ai_unreviewed,
-        # but once a native speaker approves a translation the review workflow
-        # owns it — re-asserting the fixture value on the next deploy would
-        # silently restore the "awaiting native review" badge and make
-        # approve_sermon_translation useless.
-        call_command("approve_sermon_translation", "the-immutability-of-god", language="lg", no_fixture=True)
+    def test_seed_never_reverts_a_live_source_type(self):
+        # source_type is create-only (same rule as seed_books).
+        Sermon.objects.filter(slug="the-immutability-of-god", language="lg").update(
+            source_type=Book.SourceType.PUBLIC_DOMAIN
+        )
         call_command("seed_sermons", verbosity=0)  # the next deploy
         lg = Sermon.objects.get(slug="the-immutability-of-god", language="lg")
-        self.assertEqual(lg.source_type, Book.SourceType.AI_REVIEWED)
+        self.assertEqual(lg.source_type, Book.SourceType.PUBLIC_DOMAIN)
 
     def test_a_correction_survives_the_next_deploy(self):
         # The release corrects the stored prose and THEN runs this seed, which
@@ -912,7 +884,6 @@ class SeedAuthorTranslationsTests(TestCase):
                 # The translated Q&A rides the same seed (empty for an author with
                 # no <slug>.faq.json yet).
                 self.assertEqual(tr.faq, bios[tr.author.slug].get("faq", []))
-                self.assertFalse(tr.reviewed)
         # One literal oracle, independent of read_bios (which fed the seed too).
         murray_es = AuthorTranslation.objects.get(
             author__slug="andrew-murray", language="es"
@@ -923,9 +894,8 @@ class SeedAuthorTranslationsTests(TestCase):
         self.assertTrue(murray_es.faq)
         self.assertEqual(set(murray_es.faq[0]), {"q", "a"})
 
-    def test_upserts_corrections_to_unreviewed_rows(self):
-        # The repo data files are the source of truth while a row is
-        # unreviewed (same contract as seed_sermons): a corrected bio committed
+    def test_upserts_corrections_to_existing_rows(self):
+        # The repo data files are the source of truth: a corrected bio committed
         # to <slug>.short.txt/<slug>.html must reach prod on the next deploy.
         from django.core.management import call_command
 
@@ -940,44 +910,28 @@ class SeedAuthorTranslationsTests(TestCase):
         self.assertEqual(tr.bio, good_bio)
         self.assertEqual(tr.bio_html, good_html)
 
-    def test_idempotent_and_never_rewrites_an_approved_wording(self):
-        # Once approve_author_translation flips reviewed=True the review
-        # workflow owns the wording — the deploy step must not walk back the
-        # flag or the text (same rule as seed_sermons's create-only
-        # source_type).
+    def test_idempotent(self):
         from django.core.management import call_command
 
         self._create_authors()
         call_command("seed_author_translations", verbosity=0)
-        AuthorTranslation.objects.filter(language="es").update(
-            reviewed=True, bio="Approver's wording."
-        )
-        before = list(
-            AuthorTranslation.objects.values_list("bio", "bio_html", "reviewed")
-        )
+        before = list(AuthorTranslation.objects.values_list("bio", "bio_html", "updated_at"))
         call_command("seed_author_translations", verbosity=0)
-        after = list(
-            AuthorTranslation.objects.values_list("bio", "bio_html", "reviewed")
-        )
+        after = list(AuthorTranslation.objects.values_list("bio", "bio_html", "updated_at"))
         self.assertEqual(before, after)
 
-    def test_reviewed_row_still_receives_a_later_shipped_field(self):
-        # Migrations 0023/0024 filled still-empty fields even on reviewed rows
-        # and re-gated review; the seed must keep that delivery path — an
-        # approved short bio would otherwise block the long-form bio_html
-        # batch forever.
+    def test_a_later_shipped_field_is_delivered(self):
+        # An empty long-form bio_html is filled from the repo on the next deploy.
         from django.core.management import call_command
 
         self._create_authors()
         call_command("seed_author_translations", verbosity=0)
         tr = AuthorTranslation.objects.get(author__slug="andrew-murray", language="sw")
-        tr.bio, tr.bio_html, tr.reviewed = "Approved wording.", "", True
+        tr.bio_html = ""
         tr.save()
         call_command("seed_author_translations", verbosity=0)
         tr.refresh_from_db()
-        self.assertEqual(tr.bio, "Approved wording.")  # approver's text kept
-        self.assertTrue(tr.bio_html)  # the empty field was delivered
-        self.assertFalse(tr.reviewed)  # and the row re-gated for review
+        self.assertTrue(tr.bio_html)
 
     def test_missing_author_is_a_soft_skip(self):
         # Translation data may land ahead of its author (like seed_topics's
@@ -1099,31 +1053,25 @@ class SeedArticlesTests(TestCase):
     def test_seed_creates_the_translation_badge(self):
         with patch(
             "library.management.commands.seed_articles.iter_work_files",
-            return_value=[("what-is-grace.es.json", self._rows("ai_unreviewed"))],
+            return_value=[("what-is-grace.es.json", self._rows("ai_translation"))],
         ):
             call_command("seed_articles", verbosity=0)
         art = Article.objects.get(slug="what-is-grace", language="es")
-        self.assertEqual(art.source_type, Book.SourceType.AI_UNREVIEWED)
+        self.assertEqual(art.source_type, Book.SourceType.AI_TRANSLATION)
 
-    def test_seed_never_reverts_an_approved_article(self):
-        # source_type is create-only: once a native speaker approves a
-        # translation the review workflow owns it. Re-asserting the fixture's
-        # ai_unreviewed on the next deploy would silently restore the "awaiting
-        # native review" badge and make approve_article_translation useless.
+    def test_seed_never_reverts_a_live_source_type(self):
+        # source_type is create-only (same rule as seed_books).
         with patch(
             "library.management.commands.seed_articles.iter_work_files",
-            return_value=[("what-is-grace.es.json", self._rows("ai_unreviewed"))],
+            return_value=[("what-is-grace.es.json", self._rows("ai_translation"))],
         ):
             call_command("seed_articles", verbosity=0)
-            call_command(
-                "approve_article_translation",
-                "what-is-grace",
-                language="es",
-                no_fixture=True,
+            Article.objects.filter(slug="what-is-grace", language="es").update(
+                source_type=Book.SourceType.PUBLIC_DOMAIN
             )
             call_command("seed_articles", verbosity=0)  # the next deploy
         art = Article.objects.get(slug="what-is-grace", language="es")
-        self.assertEqual(art.source_type, Book.SourceType.AI_REVIEWED)
+        self.assertEqual(art.source_type, Book.SourceType.PUBLIC_DOMAIN)
 
 
 class SeedAuthorMilestonesTests(TestCase):

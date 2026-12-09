@@ -204,7 +204,7 @@
 				<div class="flex gap-4">
 					<a
 						class="text-body font-semibold text-accent hover:underline"
-						href="/admin/languages/{created.language.code}"
+						href="/languages/{created.language.code}"
 					>
 						Open {created.language.name} <Arrow />
 					</a>

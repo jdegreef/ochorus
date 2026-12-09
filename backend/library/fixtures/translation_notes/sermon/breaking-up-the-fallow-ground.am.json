@@ -4,17 +4,21 @@
     "language": "am",
     "job_issue": 7958,
     "pull_request": null,
+    "note": [
+        "Re-quoted 2026-12-01 to the Open Word Bible (OWB), Amharic, Balanced edition (CC0; library/data/bible/owb-am-b.json.gz, read offline as owb-am), per the founder decision of 2026-11-18 (Amharic quotes OWB everywhere). This supersedes what the notes below say about the 1962 UBS Bible and about wording borrowed from other Amharic works: every `mined` row is now a verbatim OWB span in its block (exact OWB pieces may be joined with '…'); `self_rendered` rows are allusions and paraphrases left as the translator's prose."
+    ],
     "references": [
         {
             "reference": "Hosea 10:12",
-            "status": "self_rendered",
-            "block_index": 0
+            "status": "mined",
+            "block_index": 0,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         },
         {
             "reference": "Matthew 7:12",
             "status": "mined",
-            "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh",
-            "block_index": 40
+            "block_index": 40,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
         }
     ]
 }

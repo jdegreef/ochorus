@@ -420,68 +420,6 @@ class AuthorListTests(TestCase):
         self.assertIn("hannah-buyinza", withheld)
 
 
-class SermonTranslationLabelTests(TestCase):
-    """0036: AI translations were left labelled as public-domain originals."""
-
-    def _relabel(self):
-        import importlib
-
-        from django.apps import apps as global_apps
-
-        mod = importlib.import_module("library.migrations.0036_relabel_translated_sermons")
-        mod.relabel_translations(global_apps, None)
-
-    def setUp(self):
-        self.a = Author.objects.create(slug="cs", name="C. Spurgeon")
-
-    def _sermon(self, slug, language, **kw):
-        return Sermon.objects.create(
-            author=self.a, slug=slug, language=language, title=f"{slug} {language}",
-            body_html="<p>some words here</p>", **kw
-        )
-
-    def test_relabels_only_genuine_translations(self):
-        en = self._sermon("himself", "en")
-        translated = self._sermon("himself", "lg")  # default: public_domain
-        # A non-English sermon with no English sibling is a real original.
-        original = self._sermon("okusaba", "lg")
-        # An already-approved translation must never be downgraded.
-        self._sermon("rest", "en")
-        approved = self._sermon("rest", "lg", source_type=Book.SourceType.AI_REVIEWED)
-
-        self._relabel()
-        for s in (en, translated, original, approved):
-            s.refresh_from_db()
-
-        self.assertEqual(translated.source_type, Book.SourceType.AI_UNREVIEWED)
-        self.assertEqual(en.source_type, Book.SourceType.PUBLIC_DOMAIN)
-        self.assertEqual(original.source_type, Book.SourceType.PUBLIC_DOMAIN)
-        self.assertEqual(approved.source_type, Book.SourceType.AI_REVIEWED)
-
-    def test_is_idempotent(self):
-        self._sermon("himself", "en")
-        t = self._sermon("himself", "lg")
-        self._relabel()
-        self._relabel()
-        t.refresh_from_db()
-        self.assertEqual(t.source_type, Book.SourceType.AI_UNREVIEWED)
-
-    def test_slug_collision_across_authors_is_not_a_translation(self):
-        # slug is unique per language, not per author: a native-language
-        # original may legitimately share a slug with an unrelated English
-        # sermon. Matching on slug alone would brand a human's own work as
-        # machine output.
-        self._sermon("rest", "en")  # Spurgeon's English sermon
-        other = Author.objects.create(slug="hb", name="Hannah Buyinza")
-        native = Sermon.objects.create(
-            author=other, slug="rest", language="lg", title="Okuwummula",
-            body_html="<p>an original Luganda sermon</p>",
-        )
-        self._relabel()
-        native.refresh_from_db()
-        self.assertEqual(native.source_type, Book.SourceType.PUBLIC_DOMAIN)
-
-
 class SermonNeighboursTests(TestCase):
     """Sequential prev/next through an author's sermon corpus (shelf order)."""
 
@@ -1068,6 +1006,18 @@ class LocalizedAuthorBioTests(TestCase):
         )
         self.assertEqual(row["author"]["name"], self.author.name)
         self.assertNotIn("bio", row["author"])
+
+    def test_sermon_outline_is_slim(self):
+        # The shelf's Sermon of the day band reads only the outline of the day's
+        # sermon, never its body.
+        Sermon.objects.filter(slug="a-sermon").update(main_points=["One", "Two"])
+        res = self.client.get("/api/library/sermons/a-sermon/?language=lg&fields=outline")
+        self.assertEqual(res.status_code, 200)
+        self.assertEqual(res.data, {"slug": "a-sermon", "main_points": ["One", "Two"]})
+        self.assertEqual(
+            self.client.get("/api/library/sermons/nope/?language=lg&fields=outline").status_code,
+            404,
+        )
 
     def test_english_is_unaffected(self):
         res = self.client.get("/api/library/books/tomorrows/?language=en")
@@ -1734,7 +1684,7 @@ class TranslationBadgeSourceTypeTests(TestCase):
     def setUp(self):
         self.client = APIClient()
         self.author = Author.objects.create(slug="w", name="Writer", bio="EN bio.")
-        for lang, st in (("en", "public_domain"), ("es", "ai_unreviewed")):
+        for lang, st in (("en", "public_domain"), ("es", "ai_translation")):
             book = Book.objects.create(
                 author=self.author, slug="bk", language=lang, title="Book",
                 source_type=st,
@@ -1745,7 +1695,7 @@ class TranslationBadgeSourceTypeTests(TestCase):
         en = self.client.get("/api/library/books/bk/chapters/1/?language=en")
         self.assertEqual(en.data["source_type"], "public_domain")
         es = self.client.get("/api/library/books/bk/chapters/1/?language=es")
-        self.assertEqual(es.data["source_type"], "ai_unreviewed")
+        self.assertEqual(es.data["source_type"], "ai_translation")
 
     def test_bio_source_type_tracks_the_translation_review_state(self):
         url = "/api/library/authors/w/"
@@ -1754,20 +1704,13 @@ class TranslationBadgeSourceTypeTests(TestCase):
             self.client.get(url + "?language=en").data["bio_source_type"],
             "public_domain",
         )
-        # A translated bio, not yet signed off by a native speaker.
-        tr = AuthorTranslation.objects.create(
-            author=self.author, language="es", bio_html="<p>ES</p>", reviewed=False
+        # A translated bio.
+        AuthorTranslation.objects.create(
+            author=self.author, language="es", bio_html="<p>ES</p>"
         )
         self.assertEqual(
             self.client.get(url + "?language=es").data["bio_source_type"],
-            "ai_unreviewed",
-        )
-        # Approved.
-        tr.reviewed = True
-        tr.save()
-        self.assertEqual(
-            self.client.get(url + "?language=es").data["bio_source_type"],
-            "ai_reviewed",
+            "ai_translation",
         )
         # A language with no translated prose serves nothing to badge.
         self.assertEqual(

@@ -337,7 +337,7 @@
 			{#each [['about.scripture1', 'about.scripture1Ref'], ['about.scripture2', 'about.scripture2Ref'], ['about.scripture3', 'about.scripture3Ref']] as [text, ref] (ref)}
 				<figure class="rounded-card border-s-2 border-gold bg-surface py-5 pe-4 ps-5 shadow-sm">
 					<blockquote class="font-display text-body italic text-text">
-						“{t(text)}”
+						<q>{t(text)}</q>
 					</blockquote>
 					<figcaption class="mt-3 text-small uppercase tracking-wider text-gold-ink">
 						{t(ref)}

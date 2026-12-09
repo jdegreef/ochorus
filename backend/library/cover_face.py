@@ -11,6 +11,27 @@ The author must be loaded with the book (``select_related("author")``); every
 caller's queryset already joins it.
 """
 
+import json
+from functools import cache
+from pathlib import Path
+
+from .search_aliases import cover_name
+
+#: A painting's average colour by its url, written by
+#: ``scripts/build_cover_assets.py``: the placeholder a cover shows while its
+#: pixels load, so a shelf fills in the painting's own colour, not grey.
+TONES_FILE = Path(__file__).parent / "data" / "cover_tones" / "tones.json"
+
+
+@cache
+def _tones() -> dict[str, str]:
+    return json.loads(TONES_FILE.read_text()) if TONES_FILE.is_file() else {}
+
+
+def cover_tone(cover_url: str | None) -> str:
+    """The painting's average colour, or "" for any other cover."""
+    return _tones().get(cover_url or "", "")
+
 
 # The author fields a cover draws; ``CoverAuthorSerializer`` uses the same list.
 COVER_AUTHOR_FIELDS = ("slug", "name", "birth_year")
@@ -20,10 +41,15 @@ COVER_FACE_FIELDS = (
     "slug", "language", "title", "subtitle", "cover_title", "cover_byline",
     "cover_url", "cover_color", "series_position",
 )
+# Derived rather than read off the row: the painting's tone (``cover_tone``).
+COVER_FACE_DERIVED = ("cover_tone",)
 
 
 def cover_face(book) -> dict:
     return {
         **{f: getattr(book, f) for f in COVER_FACE_FIELDS},
+        # The byline as the card sets it (`BookListSerializer.get_cover_byline`).
+        "cover_byline": book.cover_byline or cover_name(book.author.slug, book.language),
+        "cover_tone": cover_tone(book.cover_url),
         "author": {f: getattr(book.author, f) for f in COVER_AUTHOR_FIELDS},
     }

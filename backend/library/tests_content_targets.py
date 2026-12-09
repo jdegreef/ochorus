@@ -119,10 +119,10 @@ class TargetsProgressTests(TestCase):
             )
         Book.objects.create(
             author=author, slug=cls.second, language="sw", title="Second",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         Book.objects.create(author=author, slug="not-in-any-level", language="sw", title="Elsewhere")
-        AuthorTranslation.objects.create(author=author, language="sw", bio_html="<p>Wasifu</p>", reviewed=True)
+        AuthorTranslation.objects.create(author=author, language="sw", bio_html="<p>Wasifu</p>")
         # A blank bio is not a biography.
         AuthorTranslation.objects.create(author=author, language="lg", bio_html="")
 
@@ -145,7 +145,8 @@ class TargetsProgressTests(TestCase):
         self.assertEqual(items[self.first]["title"], "First")  # the English title
 
         books, _ = self._kind("sw", "books")
-        self.assertEqual((books["done"], books["reviewed"]), (2, 1))
+        self.assertEqual(books["done"], 2)
+        self.assertNotIn("reviewed", books)
 
     def test_a_missing_plan_names_what_it_waits_on(self):
         _, plans = self._kind("sw", "plans")

@@ -1725,6 +1725,10 @@
 				"content": "8d7fa95bcfd94a89ce89e1d84bdadb25b450c444aae1631b5961913ffe657d3f",
 				"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 			},
+			"a-pattern-of-prayer": {
+				"content": "cc9cdf61fd16ee5fa5be0696f71bdea5f3fbdf4764fb59e07920d8565c732250",
+				"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+			},
 			"a-ribband-of-blue": {
 				"content": "145d73259f52e070233fe67e330481b71bd70577e2063392e6abbc2f46325a0b",
 				"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
@@ -1909,6 +1913,10 @@
 				"content": "68c25c41ae53c58fb2ecf1746a1f978aa7a22ee93105cf4e74a7ed48c78355de",
 				"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 			},
+			"guard-the-gift": {
+				"content": "6d2c038623bcc07fabb99a2f6289dd87139e1929ed89b529654aad93de3c4cc2",
+				"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+			},
 			"hearts-set-on-pilgrimage": {
 				"content": "8dcb91ec85b07d5d5b7277deb86b5222a8298180c2cbb46f126c2d48ab8f69fa",
 				"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
@@ -1945,13 +1953,25 @@
 				"content": "959aa727eabf8883533563e7adecf2f4fad24be49b5618fc13a0c3bb8540475e",
 				"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 			},
+			"in-money-matters": {
+				"content": "919d388bb6eb17b8611a7e57e5ab99010312b19656bc895bedd0572c8d87ef96",
+				"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+			},
 			"intercession-every-christians-duty": {
 				"content": "4130787a35573769cd819dcf7ab7f0b9f20c78a6722f1f74b71a09eb9536a8d6",
 				"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 			},
+			"jehovah-jireh": {
+				"content": "780ed94ea05f15e40d5a1e7ac6bf8c187a0b883d9fff943a2db94f00ee750ce0",
+				"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+			},
 			"marks-of-a-true-conversion": {
 				"content": "f7367b2d92a1cb8fc1c57ba6c261c395e1bdad1f2228a8aeae08e10fc47c90fd",
 				"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+			},
+			"more-than-conquerors": {
+				"content": "174262c31086060782fcc1cdd7f4a5eb05c187638c3930685a50f849bdd4a2e8",
+				"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 			},
 			"no-one-can-harm-the-man-who-does-not-injure-himself": {
 				"content": "c4d752975529f0095246fe9186d43ccadd636ac55d0c99b7bf194c135e92a850",
@@ -2029,6 +2049,10 @@
 				"content": "7ab96cfec3ee1d48801f9ea74c495860adf7f26e2604f7e38818c861aabf0b56",
 				"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 			},
+			"the-bridge-that-was-too-short": {
+				"content": "b3f8c19ec7ec219c439e9989dcf4c8cc8e7ed1d866e88cca38aeeeb70da1aebc",
+				"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+			},
 			"the-christian-pilgrim": {
 				"content": "31b6347ea880433f7007cb4ec6c5a6b22eaba609fb988cdf17be953358043406",
 				"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
@@ -2036,6 +2060,10 @@
 			"the-circumcision-of-the-heart": {
 				"content": "5205396d6b3713c9ea18403490ebd31ffd2b2ca454af64ccc0e49c7166df22e2",
 				"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+			},
+			"the-day-of-golden-opportunity": {
+				"content": "8709b10033a9466b8662194796923fcdb5b8723886c3503b0270d516f8647551",
+				"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 			},
 			"the-death-of-self": {
 				"content": "46397f6c06a20aef4b2a832ebda53e60a494ef1c9eb676c601390dd057fef28f",
@@ -2139,6 +2167,10 @@
 			},
 			"the-scripture-way-of-salvation": {
 				"content": "f3552d07628ed5702fc4ccab6c92399d24ce8b147fa8f4818698aadc482eabc6",
+				"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+			},
+			"the-secret-of-tranquillity": {
+				"content": "c1109cc5c507197219d3a7798b67f047f0ebe11316c31547661a76bb9a39b034",
 				"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 			},
 			"the-sinners-friend": {

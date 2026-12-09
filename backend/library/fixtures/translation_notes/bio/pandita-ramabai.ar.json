@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "pandita-ramabai",
+ "language": "ar",
+ "job_issue": 8645,
+ "references": [
+  {
+   "reference": "Malachi 3:10",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  }
+ ]
+}

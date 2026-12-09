@@ -24,6 +24,10 @@ services:
     dockerfilePath: ./Dockerfile
     plan: starter # always-on; avoids cold-start spin-down
     healthCheckPath: /api/health/
+    # backend/start-web.sh keeps serving 10 s after SIGTERM, then gives
+    # gunicorn up to 25 s to finish in-flight requests: 35 s, past Render's
+    # 30 s default before SIGKILL.
+    maxShutdownDelaySeconds: 45
     # Off: the deploy train (.github/workflows/deploy-train.yml) ships main in
     # batches three times a day, moving this service and ochorus-web to the
     # same green commit together (the email cron below is not on the train).
@@ -182,6 +186,10 @@ services:
     # rebuilt this service's own Docker image outside the deploy train. So
     # the job is SUSPENDED in the dashboard (a Blueprint cannot suspend a
     # service) and auto-deploy is off here, so it stops paying for builds.
+    # Once it has run with SENTRY_DSN set, Sentry's cron monitor
+    # `ochorus-lifecycle-email` expects a check-in every 15 minutes: mute that
+    # monitor in Sentry (Crons) whenever you suspend the job here, or every
+    # skipped tick is reported as missed; unmute it when you resume.
     #
     # TO TURN EMAIL ON: set this back to `checksPass`, Blueprint → Sync, then
     # Render → ochorus-lifecycle-email → Manual Deploy → "Deploy latest
@@ -201,7 +209,7 @@ services:
         - backend/**/tests*.py
         - backend/**/tests/**
         - backend/CLAUDE.md
-    # A SINGLE management command that runs both steps in-process. Render runs a
+    # A SINGLE management command that runs every step in-process. Render runs a
     # cron dockerCommand argv-style (no shell) AND keeps literal quotes, so both a
     # bare `&&` ("unrecognized arguments: &&") and an `sh -c '…'` wrapper (status
     # 127: the quoted string treated as one command name) fail. No operators, no
@@ -266,6 +274,14 @@ services:
       # alert goes to settings' built-in default address only.
       - key: ADMIN_EMAILS
         sync: false
+      # Error monitoring for the cron: uncaught errors, plus the cron monitor's
+      # check-ins (send_email_cron: missed, failed and slow runs). The same DSN
+      # as the API; unset there, it is unset here and both are no-ops.
+      - key: SENTRY_DSN
+        fromService:
+          name: ochorus-api
+          type: web
+          envVarKey: SENTRY_DSN
       # The API's own public origin. The cron can't derive it (that comes from
       # the API service's RENDER_EXTERNAL_HOSTNAME), so set it to the API URL,
       # e.g. https://ochorus-api.onrender.com.
@@ -333,10 +349,20 @@ services:
         # and it touches no frontend path, so without this entry a book would
         # keep answering to one name until an unrelated commit rebuilt it.
         - backend/library/alternate_titles.py
+        # The Young Readers hub's book cards carry their reading ages from this
+        # module, and the prerendered hub inlines them for its age buttons.
+        - backend/library/book_ages.py
+        - backend/library/book_kinds.py
         # The fields every strip tile and search thumbnail carries so its cover
         # can set the title over a wordless ground (plan/topic/series fans are
         # prerendered): change what it emits and the reader must rebuild.
         - backend/library/cover_face.py
+        # How each author's name is written per language: a translated cover's
+        # byline (`search_aliases.cover_name`), so a fixed name must rebuild.
+        - backend/library/data/author_names/**
+        - backend/library/search_aliases.py
+        # Its painting tones (the colour a cover shows while it loads).
+        - backend/library/data/cover_tones/**
         # Computed at SERIALIZE time, not stored — so editing any of these
         # rewrites pages that are already on disk, with nothing else changing.
         # `annotate_references` wraps the Bible refs in every chapter and sermon
@@ -469,6 +495,9 @@ services:
         name: Content-Security-Policy
         value: "frame-ancestors *"
       - path: /ru/embed/*
+        name: Content-Security-Policy
+        value: "frame-ancestors *"
+      - path: /zh/embed/*
         name: Content-Security-Policy
         value: "frame-ancestors *"
       - path: /*
@@ -689,13 +718,31 @@ services:
       # this block, that list and the route tree in step.
       #
       # These come FIRST: the `:lang` index rules further down would otherwise
-      # catch the app's own two-segment routes (/admin/books, /admin/sermons,
-      # /admin/search) and rewrite them to a .html that does not exist.
+      # catch the app's own two-segment routes (/content/books, /content/sermons,
+      # /crm/search; the admin's four roots) and rewrite them to a .html that does not exist.
       - type: rewrite
         source: /admin
         destination: /200.html
       - type: rewrite
         source: /admin/*
+        destination: /200.html
+      - type: rewrite
+        source: /content
+        destination: /200.html
+      - type: rewrite
+        source: /content/*
+        destination: /200.html
+      - type: rewrite
+        source: /languages
+        destination: /200.html
+      - type: rewrite
+        source: /languages/*
+        destination: /200.html
+      - type: rewrite
+        source: /crm
+        destination: /200.html
+      - type: rewrite
+        source: /crm/*
         destination: /200.html
       - type: rewrite
         source: /settings
@@ -743,6 +790,24 @@ services:
         destination: /200.html
       - type: rewrite
         source: /:lang/admin/*
+        destination: /200.html
+      - type: rewrite
+        source: /:lang/content
+        destination: /200.html
+      - type: rewrite
+        source: /:lang/content/*
+        destination: /200.html
+      - type: rewrite
+        source: /:lang/languages
+        destination: /200.html
+      - type: rewrite
+        source: /:lang/languages/*
+        destination: /200.html
+      - type: rewrite
+        source: /:lang/crm
+        destination: /200.html
+      - type: rewrite
+        source: /:lang/crm/*
         destination: /200.html
       - type: rewrite
         source: /:lang/settings
@@ -864,6 +929,9 @@ services:
       - type: rewrite
         source: /ru
         destination: /ru.html
+      - type: rewrite
+        source: /zh
+        destination: /zh.html
       # Each UI locale's index pages: one `:lang` rule per page (Render
       # substitutes the placeholder into the destination). A `:lang` that is not
       # a locale (`/x/books`) rewrites to a .html that does not exist and gets a
@@ -951,7 +1019,7 @@ services:
       # (https://whatsapp.com/channel/...). Unset = no "Follow on WhatsApp" link
       # anywhere; set it once the channel exists and the next build shows one on
       # /today and in the footer ($lib/config). The day's post to paste into the
-      # channel is composed at /admin/whatsapp.
+      # channel is composed at /crm/whatsapp.
       - key: PUBLIC_WHATSAPP_CHANNEL_URL
         sync: false
       # How long the prebuild waits for ochorus-api to serve THIS commit's

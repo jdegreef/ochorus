@@ -4,6 +4,7 @@
 	import { EX_LIBRIS, PLATE_FACES, SCRIPT_SHEET, plateWords, textScripts } from '$lib/bookplate';
 	import { linkScriptFonts } from '$lib/fontSheets';
 	import { i18n } from '$lib/i18n.svelte';
+	import { getLocale } from '$lib/paraglide/runtime';
 	import Fleuron from '$lib/components/Fleuron.svelte';
 
 	/**
@@ -45,7 +46,8 @@
 	// A name or title in another script than the page's: link that script's
 	// faces, or the per-glyph fallback reaches a face nobody loaded.
 	$effect(() => {
-		for (const s of textScripts(`${name ?? ''} ${title}`)) linkScriptFonts(SCRIPT_SHEET[s]);
+		for (const s of [...textScripts(name ?? '', getLocale()), ...textScripts(title, lang)])
+			linkScriptFonts(SCRIPT_SHEET[s]);
 	});
 </script>
 

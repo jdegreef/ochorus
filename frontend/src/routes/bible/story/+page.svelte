@@ -19,6 +19,7 @@
 	} from '$lib/bibleStory';
 	import Seo from '$lib/components/Seo.svelte';
 	import PageHeader from '$lib/components/PageHeader.svelte';
+	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
 
 	/**
@@ -37,7 +38,7 @@
 	const t = i18n.t;
 	const lang = getLang();
 	const tagline = bibleText(STORY_TAGLINE, lang);
-	const ABOUT = { en: 'The Bible', es: 'La Biblia', fr: 'La Bible', pt: 'A Bíblia' };
+	const ABOUT = { en: 'The Bible', es: 'La Biblia', fr: 'La Bible', pt: 'A Bíblia', sw: 'Biblia', am: 'መጽሐፍ ቅዱስ' };
 
 	const eras = storyEras();
 	// Numbered through both testaments, so the New Testament list starts where
@@ -121,6 +122,13 @@
 {/snippet}
 
 <div class="page-col px-5 py-10">
+	<Breadcrumb
+		items={[
+			{ name: t('common.home'), href: '/' },
+			{ name: t('nav.bible'), href: `${BIBLE_PATH}/` },
+			{ name: t('bible.storyTitle'), href: path }
+		]}
+	/>
 	<PageHeader eyebrow={t('nav.bible')} title={t('bible.storyTitle')} {tagline} />
 
 	<section class="testament" aria-labelledby="story-old">

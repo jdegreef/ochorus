@@ -34,7 +34,7 @@ import { isUnmodifiedPrimaryClick } from '$lib/plainClick';
 import { spokenText, blankFootnoteMarkers } from '$lib/listenText';
 import { shouldFollow } from '$lib/listenFollow';
 import { saveScrollAnchor } from '$lib/progress';
-import { contentLang, HEADER_OFFSET, prefersReducedMotion } from '$lib/reading';
+import { contentLang, HEADER_OFFSET, prefersReducedMotion, scrollBehavior } from '$lib/reading';
 import { DEFAULT_HIGHLIGHT, workKey, type WorkKind } from '$lib/reading-schema';
 import { auth } from '$lib/auth.svelte';
 import { accountHref } from '$lib/accountNav';
@@ -58,6 +58,8 @@ export interface Cite {
 	 *  stamp and postmark; absent where the work has none (sermons, bios). */
 	color?: string;
 	year?: number | null;
+	/** The book's wordless cover painting, for the quote card's mount. */
+	ground?: string;
 }
 
 /**
@@ -418,7 +420,7 @@ export class ReaderText {
 					const hit = body.querySelector('mark.search-hit');
 					if (!hit) return;
 					if (this.#o.reveal) this.#o.reveal(hit);
-					else hit.scrollIntoView({ block: 'center', behavior: 'smooth' });
+					else hit.scrollIntoView({ block: 'center', behavior: scrollBehavior() });
 				});
 			}
 		});

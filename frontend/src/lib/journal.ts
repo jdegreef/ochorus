@@ -728,6 +728,16 @@ export function reflectionFor(
 	return found;
 }
 
+/**
+ * Plans that end each day with the same three questions rather than a turning
+ * prompt: the reflective reading a church printed on its plan (Canvas Church
+ * Oak Bay's 2027 booklet) — what the passage reveals about who God is, who we
+ * are, and how we are called to live — with the Lectio Divina question,
+ * "Where does my attention rest?", in the box.
+ */
+export const QUESTION_PLANS: ReadonlySet<string> = new Set(['new-testament-gospels-woven']);
+export const PLAN_QUESTIONS = ['notebook.reflectAskGod', 'notebook.reflectAskUs', 'notebook.reflectAskLive'] as const;
+
 /** Which of the plan reflection prompts a day asks — they take turns, day by day. */
 export const REFLECT_PROMPTS = 4;
 export function reflectPrompt(day: number): number {

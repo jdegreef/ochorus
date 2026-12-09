@@ -1,0 +1,155 @@
+{
+ "kind": "sermon",
+ "slug": "the-shameful-sufferer",
+ "language": "vi",
+ "job_issue": 10235,
+ "references": [
+  {
+   "reference": "Hebrews 12:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Ephesians 3:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Job 26:7",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 9:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Isaiah 53:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Judges 9:53-54",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Daniel 12:2",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 8:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 1:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Song of Solomon 8:6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 4:34",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 26:39",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Exodus 20:7",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 18:36",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 53:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 22:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Isaiah 53:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 22:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 27:40-42",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalms 72:8",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 26:68",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 23:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Matthew 27:42",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 1:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Isaiah 53:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Mark 15:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Mark 15:35-36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalms 22:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 53:10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 63:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 26:38",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 19:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Philippians 1:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  }
+ ]
+}

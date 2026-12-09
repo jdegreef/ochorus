@@ -253,6 +253,13 @@ class Ground(NamedTuple):
     #: same tuple): a light from the top and foot edges as well as one behind the
     #: title lets the photograph show between them.
     glow: tuple[tuple[float, float, float, float, float], ...] = ()
+    #: A closer crop of the finished ground, as (scale, x, y): magnified
+    #: ``scale`` times and placed the way CSS's ``background-position`` places
+    #: an oversized image — x and y 0-1, 0 the left or top edge, 1 the right or
+    #: bottom. For a subject the band leaves small (Gareth Evans' walkers, his
+    #: open Bible) or one the type would sit on (Soar's eagle, moved below the
+    #: title). It magnifies a source only 420-500px wide, so keep it modest.
+    zoom: tuple[float, float, float] | None = None
     #: The ``DESIGNED`` digest of the cover this ground was actually cut from.
     #:
     #: WHY A GROUND RECORDS ITS SOURCE. Replacing a hand-made cover is meant to
@@ -322,12 +329,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     ),
         source="df182354203c95fb652f66605aca61511ebf76b1c2f3a4f1dc4930249cfde4c7",
     ),
-    "a-retrospect-teens": Ground(0.502, 0.89, 0.14, 1.35, foot=0.10, erase=(
-        Erase(0.20, 0.555, 0.80, 0.575, "light"),
-        Erase(0.17, 0.598, 0.83, 0.638, "light"),
-    ),
-        source="4b6813f19ad8ca22775338f4ed812187306dd7e3b9a9f497a36f27aa6ea0f444",
-    ),
     # A night sea: the breaking wave and the moon's track on the water, from
     # under "Smith" to above the wordmark. Framed, so the 0.20 inset crops IN
     # (the edges are near-black sea) and the wave sits below the centred title;
@@ -338,12 +339,6 @@ DERIVED_GROUND: dict[str, Ground] = {
         Erase(0.10, 0.640, 0.90, 0.680, "light"),
     ),
         source="8a499dcd89376c202a5eaf63356f33b66b350eff6555b59f7992585a94ded811",
-    ),
-    "amanda-smith-autobiography-teens": Ground(0.567, 0.92, 0.20, 1.80, foot=0.08, erase=(
-        Erase(0.20, 0.598, 0.80, 0.618, "light"),
-        Erase(0.17, 0.640, 0.83, 0.680, "light"),
-    ),
-        source="e8edd6cb79044d4d6ee9d5552e641256c0b4f75a35c6e6c7488b43cb475cb5fc",
     ),
     "baptism-with-the-holy-spirit": Ground(0.41, 0.84, 0.11, 1.15, foot=0.40,
         source="d7a50b3b4aef331a353c928d60f5a0a4db8328429a9e024e80dab6f11a8d9667",
@@ -363,22 +358,11 @@ DERIVED_GROUND: dict[str, Ground] = {
         Erase(0.90, 0.45, 0.94, 0.95, "light", thin=False),
         Erase(0.36, 0.79, 0.64, 0.885, "light"),
     ),
-        # Set in dark ink like Soar (founder, 2026-11-02): light from the top
-        # and the foot, and a band behind the title, so the photograph shows between.
-        glow=((0.5, 0.0, 1.6, 0.49, 0.4), (0.5, 0.49, 1.25, 0.28, 0.48), (0.5, 1.0, 1.6, 0.26, 0.36)),
+        zoom=(1.5, 0.62, 1.0),
         source="75428579274b21090f44604464e1608fa54321307892f01791ac7b1f46a28713",
     ),
-    "godliness": Ground(0.36, 0.84, 0.09, 1.85, foot=0.08,
-        source="50b72ef83e3f24780d1274148d034ea55317bb5c2d36c1b339d2213c80593dd1",
-    ),
-    # Two walkers climbing a dune, from under the subtitle (~0.395) to their
-    # footprints above the URL (~0.925). The band used to stop at their feet,
-    # which put `BookCover`'s Ochorus mark on top of them; a small foot lifts
-    # them into the gap between the title and the mark.
     "he-holds-my-tomorrows": Ground(0.40, 0.915, 0.02, 1.10, sky=0.20, foot=0.04,
-        # Set in dark ink like Soar (founder, 2026-11-02): light from the top
-        # and the foot, and a band behind the title, so the photograph shows between.
-        glow=((0.5, 0.0, 1.6, 0.52, 0.55), (0.5, 0.52, 1.25, 0.36, 0.66), (0.5, 1.0, 1.6, 0.26, 0.495)),
+        zoom=(1.12, 0.5, 0.85),
         source="ecc94170eec003af3df0a6cd7de73321f752a18120abba82b96f6e77c8eaf433",
     ),
     # Below the rule at 0.594 there is only 18% of the cover left, which at the
@@ -398,42 +382,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     "lord-teach-us-to-pray-2": Ground(0.44, 0.84, 0.03, 2.50,
         source="d1a60e268eb163232e075407d5b3ca24ee2caf70b056dce1f02ad048117c6da0",
     ),
-    # A photograph of hands on an open Bible, a finger following the text. The
-    # title fills the upper third and the "Volume 2 …" subtitle ends by ~0.65;
-    # the words-free picture is the open page spread below it, taken past the
-    # Ochorus mark (erased) to the frame's foot so the spread is not a sliver.
-    # Two shepherds walking their flock through dust at sunset. The words-free
-    # band runs from under the "10 Mighty Christian Pastors" subtitle (~0.51)
-    # to the frame's foot (~0.935); the 0.09 inset crops inside the white
-    # hairline frame (x ~0.08 / ~0.92) instead of erasing it over pale sheep.
-    # The Ochorus lockup sits on the dust between the sheep, painted out.
-    "men-who-tended-the-flock-2": Ground(0.52, 0.93, 0.09, 1.10, sky=0.25, foot=0.05,
-        erase=(Erase(0.40, 0.82, 0.60, 0.90, "light"),),
-        source="e051d1a0e83eb33f8254ef9a68fbe79c2cc6f0ba3b271a0a10de15a77a5eb1b5",
-    ),
-    "men-and-women-who-gave-everything-2": Ground(0.62, 0.93, 0.08, 1.12, sky=0.22,
-        erase=(Erase(0.36, 0.82, 0.64, 0.935, "any", thin=False),),
-        source="40ae45aab2c1e92e509dc5b655d7ca07c53f42988a3a0907581f2e4591807bca",
-    ),
-    # Two men praying over an open Bible, from just under the subtitle (~0.485)
-    # to the frame's foot (~0.94), the subtitle's hairline rule (~0.53) erased; the 0.09 inset crops inside the
-    # hairline frame (x ~0.08 / ~0.92). The Ochorus mark sits on their hands
-    # and the page, painted out.
-    "men-of-prayer-2": Ground(0.49, 0.93, 0.09, 1.12, sky=0.12,
-        erase=(Erase(0.15, 0.515, 0.85, 0.55, "light"),
-               Erase(0.36, 0.82, 0.64, 0.935, "any", thin=False)),
-        source="3be5d85a8b6ab71b7b8d0d7d88a43e10d1d39dddbe52382c57eea5fa25db4ac1",
-    ),
-    # Hands open in prayer over a Bible on a dark table, from under the "10
-    # Mighty Christian Men of Prayer" subtitle (~0.558) to the frame's foot
-    # (~0.94); the 0.09 inset crops inside the white hairline frame (x ~0.08 /
-    # ~0.92). The Ochorus lockup sits on the Bible's edge and the lower hands,
-    # painted out. Near-black above the hands, so a heavier lift than the
-    # series' other covers.
-    "men-who-moved-heaven": Ground(0.57, 0.935, 0.09, 1.30, foot=0.05,
-        erase=(Erase(0.36, 0.82, 0.64, 0.935, "any", thin=False),),
-        source="46b871cd0fe570bf38f6f6fe628064d7643d5d5baee2f77777331c347fd4ab99",
-    ),
     # The stream, the path and the pilgrim resting on the bank, from under
     # "Progress" to above the wordmark, the rule and subtitle painted off the
     # white water. Bunyan's `band` shows only the middle ~44% of the ground, so
@@ -444,25 +392,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     ),
         source="9250c3a997cdeff08f92539bc745ab5ee7adb483788d16e610c2b924125c98fe",
     ),
-    "pilgrims-progress-teens": Ground(0.563, 0.92, 0.05, 1.80, foot=0.30, erase=(
-        Erase(0.20, 0.578, 0.80, 0.598, "light"),
-        Erase(0.17, 0.620, 0.83, 0.660, "light"),
-    ),
-        source="5e38bc71fc780ffdba0c2c3ee3df4276c2f47e5f6f6d9323667005641a3df66a",
-    ),
-    "purity-of-heart": Ground(0.54, 0.93, 0.09, 2.00,
-        erase=(Erase(0.36, 0.82, 0.64, 0.935, "any", thin=False),),
-        source="f3659ad885cb95c3bf8f0d954d45c078c709674407fd560fcc4cf96d1bd60554",
-    ),
-    # Four men in silhouette, arms raised against a sea sunset — the words-free
-    # band from just under the title (~0.46) to the frame's foot. A silhouette
-    # against a bright sky wants a low sky so the men don't blur upward into it,
-    # and a small foot lifts them clear of the Ochorus mark BookCover sets at the
-    # plate's foot. The ministry lockup sits at the lower right, painted out.
-    "rise-up-men-of-god-2": Ground(0.46, 0.93, 0.08, 1.10, sky=0.20, foot=0.05,
-        erase=(Erase(0.37, 0.865, 0.63, 0.96, "any", thin=False),),
-        source="183c80450cd76f8c3522bdae6a8ca1490896ba71656cefbd645b741387237d31",
-    ),
     # The whole stream between the title (~0.20) and the URL (~0.93), with the
     # "Walking by Faith" subtitle painted out of the water. The last recipe
     # cropped IN to the centre 40% to avoid a blurred extension, which cost a
@@ -470,9 +399,7 @@ DERIVED_GROUND: dict[str, Ground] = {
     # is 1.4x and still needs no extension. 0.03 clears the rounded corners.
     "stepping-stones-2": Ground(0.21, 0.92, 0.03, 1.15,
         erase=(Erase(0.18, 0.63, 0.80, 0.73, "light"),),
-        # Set in dark ink like Soar (founder, 2026-11-02): light from the top
-        # and the foot, and a band behind the title, so the photograph shows between.
-        glow=((0.5, 0.0, 1.6, 0.481, 0.4), (0.5, 0.481, 1.25, 0.32, 0.48), (0.5, 1.0, 1.6, 0.26, 0.36)),
+        zoom=(1.15, 0.5, 0.75),
         source="f3564c524858961bbe55d4a7b900f70b88589a349ca8ad56f9b94ef92bce15da",
     ),
     "talks-to-the-farmer": Ground(0.48, 0.93, 0.09, 1.45,
@@ -485,9 +412,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     # centres them in. (The children's edition wore a pixel-identical designed
     # cover and this same crop until 2026-10-30; it now has a drawn ground of
     # its own, `curated_art.ORIGINAL_GROUND`, so the two can be told apart.)
-    "talks-to-the-farmer-teens": Ground(0.602, 0.928, 0.10, 1.30, foot=0.25,
-        source="476d31c3de2cf2a401fe72bc31f1faa26b96128a0834610a7f7a9ea257591d2c",
-    ),
     # A golden sunset with an eagle. The bird flies between the lines of the
     # title, so the old crop settled for the sky below the subtitle — and the
     # translations of "Soar Like the Eagle" had no eagle. The ends of "LIKE
@@ -496,11 +420,12 @@ DERIVED_GROUND: dict[str, Ground] = {
     # it; the foot continues the haze under the mark. The sun sits where the
     # title goes, so its top end is brought down (`peak`).
     "soar-like-the-eagle-3": Ground(
-        0.217, 0.87, 0.07, 1.0, sky=0.4, foot=0.19, glow=((0.5, 0.56, 0.7, 0.3, 0.65),), erase=(
+        0.217, 0.87, 0.07, 1.0, sky=0.4, foot=0.19, erase=(
         Erase(0.33, 0.215, 0.66, 0.315),
         Erase(0.375, 0.325, 0.62, 0.435),
         Erase(0.19, 0.56, 0.79, 0.63),
         ),
+        zoom=(1.6, 0.38, 0.0),
         source="2db8925dd6782464cd895d241508324b7955d9678acf8f6afd33d4c4a5d2c107",
     ),
     "the-god-of-all-comfort": Ground(0.51, 0.93, 0.15, 1.10,
@@ -514,9 +439,7 @@ DERIVED_GROUND: dict[str, Ground] = {
     # translated title. A pale photograph, so its top end comes down (`peak`).
     "the-key-in-my-hand": Ground(0.22, 0.915, 0.02, 1.05, foot=0.11, peak=240,
         erase=(Erase(0.25, 0.72, 0.80, 0.80),),
-        # Set in dark ink like Soar (founder, 2026-11-02): light from the top
-        # and the foot, and a band behind the title, so the photograph shows between.
-        glow=((0.5, 0.0, 1.6, 0.489, 0.5), (0.5, 0.489, 1.25, 0.24, 0.6), (0.5, 1.0, 1.6, 0.26, 0.45)),
+        zoom=(1.25, 0.5, 0.0),
         source="3e1a5e8c26072334f96a3a1039808ab24d0e749aad148613c23948c987fb1b62",
     ),
     # A wooded river at dusk, from under "of Trust" to above the wordmark, the
@@ -530,12 +453,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     ),
         source="71984f6a7041ad1bd19388512f88044e57e62efc49823a2f38bc2c2c7e834ba1",
     ),
-    "the-life-of-trust-teens": Ground(0.57, 0.922, 0.22, 2.20, foot=0.10, erase=(
-        Erase(0.20, 0.605, 0.80, 0.625, "light"),
-        Erase(0.17, 0.646, 0.83, 0.687, "light"),
-    ),
-        source="65c2b20e3fa9bdd79b0ae99354579b4a81ade87f573cba9e7d9db495bbe892cf",
-    ),
     # A dusk seascape: the band between the lower title rule (~0.57) and the
     # Ochorus wordmark on the water (~0.88) is pure sunset over sea — sky
     # gradient into the sun's glow, no words. Full-bleed photo, so inset 0.02.
@@ -548,9 +465,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     # silhouettes. inset 0.05 clears the cover's white hairline frame; the band is
     # a silhouette against a sunset, so a shallow sky extension (0.22) keeps the
     # figures from blurring up into the sky, and a slight lift carries white type.
-    "the-christians-secret-of-a-happy-life-4": Ground(0.56, 0.82, 0.06, 1.15, sky=0.22,
-        source="d9b9836cb2eaa1cd8d669cb3f2fc880ed884c0ab020e13afb7fde2e6ea2685e5",
-    ),
     "the-person-and-work-of-the-holy-spirit": Ground(0.41, 0.82, 0.10, 1.00, foot=0.45,
         source="854342772afb4da0ac470fdc3b92b253794051942e82bde23a3681388c7bab60",
     ),
@@ -566,14 +480,6 @@ DERIVED_GROUND: dict[str, Ground] = {
     "the-unselfishness-of-god": Ground(0.44, 0.74, 0.09, 1.15, sky=0.15,
         erase=(Erase(0.15, 0.30, 0.85, 0.47),),
         source="da76ca7d2a047bac2463d0ab58af54f40d987ce0bf5127001d102d553f8f4078",
-    ),
-    # The title, byline and subtitle fill the top half over a darkened worship
-    # scene; the words-free picture is the band BELOW the subtitle (~0.58) and
-    # above the Ochorus wordmark at the foot (~0.88) — the praying women with
-    # hands raised. Indoor scene, so no sky extension.
-    "women-who-moved-heaven-2": Ground(0.59, 0.93, 0.10, 1.20,
-        erase=(Erase(0.36, 0.82, 0.64, 0.935, "any", thin=False),),
-        source="471f2e18290bd563bab4220c6664aea4adebbcc06e1c07749f9843ef805cad0f",
     ),
 }
 
@@ -622,9 +528,21 @@ DESIGNED_BY_SLUG: dict[str, str] = {
 #: ``prayer-the-pulse-of-life`` (their designed file IS the English twin path,
 #: ``/covers/<slug>.png``), ``the-inner-chamber`` (no croppable picture; its
 #: ground is a museum painting, which would change the book, not sharpen it),
-#: ``the-secret-of-guidance`` (568x852, effectively full size), and the ten
-#: young-reader covers, which are 600x800 already.
+#: ``the-secret-of-guidance`` (568x852, effectively full size).
+#:
+#: The nine English young-reader covers joined on 2026-11-29 (cover ideas #2
+#: and #23, approved by the founder): full-size, but an older generation, with
+#: an OCHORUS text wordmark where every other cover carries the lockup, while
+#: their own translations already wore the painting with live type and the
+#: edition ribbon. Their files stay frozen as the source of the crop. The five
+#: of them that are Straight Talk books (``*-teens``) left this tier on
+#: 2026-12 for the series' own drawn ground (`curated_art.ORIGINAL_GROUND`);
+#: their designed files stay frozen and unworn.
 ENGLISH_ON_GROUND: frozenset[str] = frozenset({
+    "a-retrospect-children",
+    "amanda-smith-autobiography-children",
+    "pilgrims-progress-children",
+    "the-life-of-trust-children",
     "clothed-with-strength-and-dignity",
     "feasting-at-the-table",
     "godliness",

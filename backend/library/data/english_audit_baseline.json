@@ -195,9 +195,6 @@
   "foxes-book-of-martyrs": {
    "hyphen-space": 1
   },
-  "free-grace": {
-   "orphan-close-quote": 1
-  },
   "freedom-of-the-will": {
    "orphan-close-quote": 5,
    "space-before-punct": 3
@@ -460,7 +457,7 @@
   },
   "prayer-the-pulse-of-life": {
    "hyphen-space": 1,
-   "space-before-punct": 4
+   "space-before-punct": 3
   },
   "proslogium-monologium-cur-deus-homo": {
    "orphan-close-quote": 1
@@ -712,9 +709,6 @@
   },
   "the-power-of-feeble-faith": {
    "space-before-punct": 2
-  },
-  "the-power-of-stillness": {
-   "space-before-punct": 1
   },
   "the-practical-hope-of-the-lords-coming": {
    "space-before-punct": 2

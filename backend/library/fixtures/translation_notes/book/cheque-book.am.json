@@ -5,210 +5,5238 @@
  "job_issue": 3690,
  "pull_request": null,
  "note": [
+  "Re-quoted 2026-12-01 to the Open Word Bible (OWB), Amharic, Balanced edition (CC0; library/data/bible/owb-am-b.json.gz, read offline as owb-am), per the founder decision of 2026-11-18 (Amharic quotes OWB everywhere). This supersedes what the notes below say about the 1962 UBS Bible and about wording borrowed from other Amharic works: every `mined` row is now a verbatim OWB span in its block (exact OWB pieces may be joined with '…'); `self_rendered` rows are allusions and paraphrases left as the translator's prose.",
   "Scripture authority is the 1962 Amharic Bible (UBS; NT revised 2003). Its New Testament is on disk (ebible mirror gracious-tech/fetch_collection, bibles/amh_amh); it carries no Old Testament, so OT quotations are self_rendered in the 1962 register.",
   "The mirror lacks some verses or holds them under a neighbouring number (e.g. 1 Peter 1:16, 2 Corinthians 6:17, Matthew 6:3-4, 28:20, 2 Peter 2:8-11); those quotations are self_rendered."
  ],
  "references": [
   {
    "reference": "Psalm 34:4",
-   "status": "self_rendered",
-   "block_index": 9
+   "status": "mined",
+   "block_index": 9,
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Psalm 34:6",
-   "status": "self_rendered",
-   "block_index": 9
+   "status": "mined",
+   "block_index": 9,
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Ezekiel 47:5",
-   "status": "self_rendered",
-   "block_index": 10
+   "status": "mined",
+   "block_index": 10,
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Genesis 3:15",
-   "status": "self_rendered",
-   "block_index": 19
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 16:20",
-   "status": "self_rendered",
-   "block_index": 23
+   "status": "mined",
+   "block_index": 6,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Romans 16:20",
-   "status": "self_rendered",
-   "block_index": 25
+   "status": "mined",
+   "block_index": 7,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 16:20",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Genesis 28:13",
+   "status": "mined",
+   "block_index": 11,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 28:11",
    "status": "self_rendered",
-   "block_index": 28
+   "block_index": 12,
+   "chapter_order": 2,
+   "why": "One-word echo «በደረሰበትና» ('lighted'), inflected into the author's sentence; not a quotation of OWB's clause."
+  },
+  {
+   "reference": "Hosea 2:18",
+   "status": "mined",
+   "block_index": 16,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 2:18",
+   "status": "mined",
+   "block_index": 17,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 127:2",
+   "status": "mined",
+   "block_index": 18,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 2:18",
+   "status": "self_rendered",
+   "block_index": 19,
+   "chapter_order": 2,
+   "why": "Infinitive echo of the day's text ('to lie down safely'), re-worded to OWB's በሰላም but not OWB's verb form."
+  },
+  {
+   "reference": "Psalm 23:2",
+   "status": "mined",
+   "block_index": 20,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 41:10",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 119:28",
+   "status": "mined",
+   "block_index": 25,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 41:10",
+   "status": "mined",
+   "block_index": 28,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 41:10",
+   "status": "mined",
+   "block_index": 29,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 13:6",
+   "status": "mined",
+   "block_index": 30,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 121:1-2",
+   "status": "mined",
+   "block_index": 31,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 30:10",
+   "status": "mined",
+   "block_index": 31,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 86:17",
+   "status": "mined",
+   "block_index": 31,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 8:26",
+   "status": "mined",
+   "block_index": 31,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 1:50",
+   "status": "mined",
+   "block_index": 34,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 5:8",
+   "status": "mined",
+   "block_index": 39,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 John 3:2",
+   "status": "mined",
+   "block_index": 41,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 John 3:3",
+   "status": "mined",
+   "block_index": 41,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:18",
+   "status": "mined",
+   "block_index": 41,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 25:15",
+   "status": "mined",
+   "block_index": 41,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 11:25",
+   "status": "mined",
+   "block_index": 44,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 11:24",
+   "status": "mined",
+   "block_index": 45,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 11:25",
+   "status": "self_rendered",
+   "block_index": 46,
+   "chapter_order": 2,
+   "why": "Bridging gloss, not a quotation: OWB's «ይበለጽጋል» ('will prosper') is glossed once as 'be made fat', the word Spurgeon's comment plays on."
+  },
+  {
+   "reference": "Proverbs 11:25",
+   "status": "mined",
+   "block_index": 50,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 9:14",
+   "status": "mined",
+   "block_index": 55,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Lamentations 3:31",
+   "status": "mined",
+   "block_index": 60,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 13:1",
+   "status": "mined",
+   "block_index": 61,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Malachi 2:16",
+   "status": "mined",
+   "block_index": 63,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 11:2",
+   "status": "mined",
+   "block_index": 63,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 6:37",
+   "status": "mined",
+   "block_index": 66,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Luke 15:2",
+   "status": "mined",
+   "block_index": 69,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "block_index": 72,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "self_rendered",
+   "block_index": 73,
+   "chapter_order": 2,
+   "why": "Re-personed echoes of the day's text ('laden', 'heavy laden'), aligned to OWB's በሸክም የተጫናችሁ but addressed to 'you' singular."
+  },
+  {
+   "reference": "Psalm 9:18",
+   "status": "mined",
+   "block_index": 77,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 40:17",
+   "status": "self_rendered",
+   "block_index": 79,
+   "chapter_order": 2,
+   "why": "OWB reads a wish (ጌታ ያስበኝ, 'may the Lord think of me'); Spurgeon argues from the AV statement 'yet the Lord thinketh upon me … and it is even so'. Translator's wording kept."
+  },
+  {
+   "reference": "Joel 2:32",
+   "status": "mined",
+   "block_index": 82,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Joel 2:32",
+   "status": "mined",
+   "block_index": 83,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Joel 2:32",
+   "status": "mined",
+   "block_index": 84,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 3:12",
+   "status": "mined",
+   "block_index": 88,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 3:12",
+   "status": "mined",
+   "block_index": 89,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 53:10",
+   "status": "mined",
+   "block_index": 93,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 2:13",
+   "status": "mined",
+   "block_index": 94,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 9:6",
+   "status": "mined",
+   "block_index": 94,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 10:9",
+   "status": "mined",
+   "block_index": 99,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 10:9",
+   "status": "mined",
+   "block_index": 102,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 10:9",
+   "status": "mined",
+   "block_index": 103,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 2:7",
+   "status": "mined",
+   "block_index": 106,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 2:7",
+   "status": "mined",
+   "block_index": 107,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 7:5",
+   "status": "mined",
+   "block_index": 111,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 5:2",
+   "status": "mined",
+   "block_index": 112,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 41:1",
+   "status": "mined",
+   "block_index": 117,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 12:8",
+   "status": "mined",
+   "block_index": 118,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 41:1",
+   "status": "self_rendered",
+   "block_index": 119,
+   "chapter_order": 2,
+   "why": "One-word inflected echo «ለሚያስቡ» of the day's text."
+  },
+  {
+   "reference": "Leviticus 1:4",
+   "status": "mined",
+   "block_index": 122,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ephesians 1:6",
+   "status": "mined",
+   "block_index": 128,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Leviticus 1:4",
+   "status": "self_rendered",
+   "block_index": 128,
+   "chapter_order": 2,
+   "why": "Author's own adaptation ('If a bullock could be accepted for him…'), re-worded with OWB's terms, not a quotation."
+  },
+  {
+   "reference": "1 Samuel 2:9",
+   "status": "mined",
+   "block_index": 132,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Samuel 2:9",
+   "status": "self_rendered",
+   "block_index": 133,
+   "chapter_order": 2,
+   "why": "Bridging gloss, not a quotation: OWB has 'the walk of his faithful ones'; the comment is built on the AV's 'feet of his saints'."
+  },
+  {
+   "reference": "Job 33:27-28",
+   "status": "self_rendered",
+   "block_index": 142,
+   "chapter_order": 2,
+   "why": "OWB reads a testimony ('they sing before others… I did not receive what I deserved. God redeemed them'); Spurgeon expounds the AV's promise form and its clause 'it profited me not'. Translator's wording kept."
+  },
+  {
+   "reference": "Numbers 23:23",
+   "status": "mined",
+   "block_index": 148,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 20:43",
+   "status": "mined",
+   "block_index": 153,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 16:31",
+   "status": "mined",
+   "block_index": 154,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 21:4",
+   "status": "mined",
+   "block_index": 157,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 30:5",
+   "status": "mined",
+   "block_index": 159,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 21:4",
+   "status": "self_rendered",
+   "block_index": 159,
+   "chapter_order": 2,
+   "why": "Recast into the author's own subordinate clause ('when there will be no more sorrow…'); an adaptation, not a quotation."
+  },
+  {
+   "reference": "Deuteronomy 12:28",
+   "status": "mined",
+   "block_index": 162,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 12:28",
+   "status": "mined",
+   "block_index": 164,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 28:15",
+   "status": "mined",
+   "block_index": 168,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 28:15",
+   "status": "mined",
+   "block_index": 169,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 14:31",
+   "status": "mined",
+   "block_index": 170,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Micah 7:7",
+   "status": "mined",
+   "block_index": 173,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Micah 7:5-6",
+   "status": "mined",
+   "block_index": 174,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Micah 7:8",
+   "status": "mined",
+   "block_index": 175,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Micah 7:7",
+   "status": "mined",
+   "block_index": 176,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Malachi 4:2",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Malachi 4:2",
+   "status": "self_rendered",
+   "block_index": 9,
+   "chapter_order": 3,
+   "why": "OWB reads 'you will go out leaping like calves released from the stall' — no 'grow up'. The whole day (title 'Grow up', the 'double promise' of going forth and growing) is built on the AV. Translator's wording kept."
+  },
+  {
+   "reference": "Malachi 4:2",
+   "status": "self_rendered",
+   "block_index": 11,
+   "chapter_order": 3,
+   "why": "Echo words «መውጣት» / «ማደግ» of the AV day text OWB cannot supply (see block 9)."
+  },
+  {
+   "reference": "Romans 8:32",
+   "status": "mined",
+   "block_index": 15,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 14:18",
+   "status": "mined",
+   "block_index": 20,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 14:18",
+   "status": "mined",
+   "block_index": 21,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 22:20",
+   "status": "mined",
+   "block_index": 21,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Song of Solomon 2:17",
+   "status": "self_rendered",
+   "block_index": 22,
+   "chapter_order": 3,
+   "why": "Allusion woven into the author's prayer ('be thou like a roe, or a young hart'), not a quotation."
+  },
+  {
+   "reference": "Exodus 12:13",
+   "status": "mined",
+   "block_index": 25,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 1:31",
+   "status": "self_rendered",
+   "block_index": 27,
+   "chapter_order": 3,
+   "why": "Spurgeon puts 'It is very good' in God's mouth; OWB narrates ('it was very good'). Author's adaptation."
+  },
+  {
+   "reference": "Deuteronomy 28:2-3",
+   "status": "mined",
+   "block_index": 31,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 19:11",
+   "status": "mined",
+   "block_index": 34,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Job 22:23",
+   "status": "mined",
+   "block_index": 37,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Job 22:23",
+   "status": "mined",
+   "block_index": 39,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 41:10",
+   "status": "mined",
+   "block_index": 42,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 41:10",
+   "status": "mined",
+   "block_index": 43,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zechariah 13:9",
+   "status": "mined",
+   "block_index": 47,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Acts 22:15",
+   "status": "mined",
+   "block_index": 53,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Acts 22:15",
+   "status": "mined",
+   "block_index": 55,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 43:10",
+   "status": "mined",
+   "block_index": 55,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 44:3",
+   "status": "mined",
+   "block_index": 59,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 17:18",
+   "status": "mined",
+   "block_index": 60,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 44:2",
+   "status": "mined",
+   "block_index": 60,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 44:5",
+   "status": "mined",
+   "block_index": 61,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 13:14-15",
+   "status": "mined",
+   "block_index": 65,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 13:8",
+   "status": "mined",
+   "block_index": 66,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 3:21-23",
+   "status": "self_rendered",
+   "block_index": 67,
+   "chapter_order": 3,
+   "why": "Re-personed recitation ('all are ours, and we are Christ's'), the author's own adaptation."
+  },
+  {
+   "reference": "Deuteronomy 28:3",
+   "status": "mined",
+   "block_index": 70,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 32:10",
+   "status": "mined",
+   "block_index": 79,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 32:10",
+   "status": "self_rendered",
+   "block_index": 80,
+   "chapter_order": 3,
+   "why": "Bridging gloss, not a quotation: OWB's ጽኑ ፍቅር ('steadfast love') is tied once to ምሕረት ('mercy'), the word the comment turns on."
+  },
+  {
+   "reference": "Psalm 32:11",
+   "status": "mined",
+   "block_index": 82,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 115:12",
+   "status": "mined",
+   "block_index": 85,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 115:12",
+   "status": "mined",
+   "block_index": 86,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 103:1",
+   "status": "mined",
+   "block_index": 87,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 115:12",
+   "status": "mined",
+   "block_index": 87,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 11:9",
+   "status": "mined",
+   "block_index": 90,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 55:9",
+   "status": "self_rendered",
+   "block_index": 91,
+   "chapter_order": 3,
+   "why": "Re-personed by the author ('so high are his ways above your ways'); OWB is first person. Translator's wording kept."
+  },
+  {
+   "reference": "2 Chronicles 15:7",
+   "status": "mined",
+   "block_index": 95,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 145:19",
+   "status": "mined",
+   "block_index": 100,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 145:19",
+   "status": "mined",
+   "block_index": 102,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 16:31",
+   "status": "mined",
+   "block_index": 104,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Nahum 1:12",
+   "status": "mined",
+   "block_index": 107,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 8:26",
+   "status": "self_rendered",
+   "block_index": 110,
+   "chapter_order": 3,
+   "why": "Two-word allusion ('a great calm'); OWB has a verb clause ('everything became completely calm')."
+  },
+  {
+   "reference": "Isaiah 58:11",
+   "status": "mined",
+   "block_index": 113,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 58:10",
+   "status": "mined",
+   "block_index": 116,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 115:13",
+   "status": "mined",
+   "block_index": 119,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 115:13",
+   "status": "mined",
+   "block_index": 121,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Samuel 17:37",
+   "status": "mined",
+   "block_index": 124,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 13:5",
+   "status": "mined",
+   "block_index": 126,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:7",
+   "status": "mined",
+   "block_index": 129,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:7",
+   "status": "mined",
+   "block_index": 130,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "mined",
+   "block_index": 131,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:7",
+   "status": "mined",
+   "block_index": 134,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 28:1",
+   "status": "self_rendered",
+   "block_index": 137,
+   "chapter_order": 3,
+   "why": "Allusive phrase «በትጋት መስማት» ('hearken diligently'), an infinitive in the author's sentence."
+  },
+  {
+   "reference": "Isaiah 61:6",
+   "status": "mined",
+   "block_index": 140,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 61:5",
+   "status": "mined",
+   "block_index": 142,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 8:22",
+   "status": "mined",
+   "block_index": 142,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 12:19",
+   "status": "mined",
+   "block_index": 146,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 12:19",
+   "status": "mined",
+   "block_index": 148,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 112:7",
+   "status": "mined",
+   "block_index": 152,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 10:34",
+   "status": "self_rendered",
+   "block_index": 157,
+   "chapter_order": 3,
+   "why": "Critical text: OWB lacks 'in yourselves' and 'in heaven', and Spurgeon argues from both ('in ourselves', 'real estate in heaven'). OWB's words kept, the two missing phrases rendered from the English."
+  },
+  {
+   "reference": "Hebrews 10:34",
+   "status": "self_rendered",
+   "block_index": 158,
+   "chapter_order": 3,
+   "why": "Echo words «አለን» / «በራሳችን» of the AV text ('we have', 'in ourselves'); 'in yourselves' is absent from OWB."
+  },
+  {
+   "reference": "Psalm 145:2",
+   "status": "mined",
+   "block_index": 159,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 23:6",
+   "status": "mined",
+   "block_index": 162,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 23:6",
+   "status": "self_rendered",
+   "block_index": 169,
+   "chapter_order": 3,
+   "why": "Bridging gloss, not a quotation: OWB's መልካምነትና ጽኑ ፍቅር tied once to 'goodness and mercy', the pair the comment personifies."
+  },
+  {
+   "reference": "Isaiah 66:5",
+   "status": "self_rendered",
+   "block_index": 2,
+   "chapter_order": 4,
+   "why": "OWB gives the mockers the words about joy ('let the LORD show his glory, and we will see how glad you are'); Spurgeon's promise and comment rest on the AV 'he shall appear to your joy'. Translator's wording kept."
+  },
+  {
+   "reference": "Matthew 6:3-4",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 16:10",
+   "status": "mined",
+   "block_index": 14,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Samuel 2:30",
+   "status": "mined",
+   "block_index": 19,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 3:33",
+   "status": "mined",
+   "block_index": 25,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 14:3",
+   "status": "mined",
+   "block_index": 31,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 146:7",
+   "status": "mined",
+   "block_index": 36,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 61:1",
+   "status": "self_rendered",
+   "block_index": 37,
+   "chapter_order": 4,
+   "why": "allusion woven into Spurgeon's own sentence"
+  },
+  {
+   "reference": "Psalm 146:7",
+   "status": "mined",
+   "block_index": 39,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 28:5",
+   "status": "mined",
+   "block_index": 42,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 29:7",
+   "status": "mined",
+   "block_index": 48,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 12:46",
+   "status": "mined",
+   "block_index": 54,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Samuel 17:47",
+   "status": "mined",
+   "block_index": 61,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 33:18",
+   "status": "mined",
+   "block_index": 66,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 33:18",
+   "status": "self_rendered",
+   "block_index": 67,
+   "chapter_order": 4,
+   "why": "one-word echo («መውጣቱን», his 'going out') in Spurgeon's own syntax"
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "block_index": 68,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 1:6-7",
+   "status": "mined",
+   "block_index": 72,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 1:7",
+   "status": "mined",
+   "block_index": 73,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 66:13",
+   "status": "mined",
+   "block_index": 77,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 11:16",
+   "status": "mined",
+   "block_index": 82,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 28:16",
+   "status": "mined",
+   "block_index": 84,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Philippians 4:9",
+   "status": "mined",
+   "block_index": 88,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 20:19",
+   "status": "mined",
+   "block_index": 90,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Philippians 4:7",
+   "status": "self_rendered",
+   "block_index": 90,
+   "chapter_order": 4,
+   "why": "unmarked echo inside Spurgeon's own sentence; wording aligned to OWB but case-inflected, so not verbatim"
+  },
+  {
+   "reference": "Jeremiah 1:8",
+   "status": "mined",
+   "block_index": 94,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 12:2",
+   "status": "mined",
+   "block_index": 97,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 15:8",
+   "status": "mined",
+   "block_index": 100,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 84:11",
+   "status": "mined",
+   "block_index": 105,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "James 1:5",
+   "status": "self_rendered",
+   "block_index": 106,
+   "chapter_order": 4,
+   "why": "allusion in Spurgeon's own third-person sentence"
+  },
+  {
+   "reference": "Psalm 84:11",
+   "status": "mined",
+   "block_index": 108,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 6:30",
+   "status": "mined",
+   "block_index": 111,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 3:23",
+   "status": "mined",
+   "block_index": 116,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 26:41",
+   "status": "mined",
+   "block_index": 119,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jude 1:24",
+   "status": "mined",
+   "block_index": 120,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "James 4:6",
+   "status": "mined",
+   "block_index": 123,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 42:16",
+   "status": "mined",
+   "block_index": 128,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Thessalonians 3:3",
+   "status": "mined",
+   "block_index": 133,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Thessalonians 3:2",
+   "status": "self_rendered",
+   "block_index": 134,
+   "chapter_order": 4,
+   "why": "Spurgeon argues from the AV 'unreasonable' (devoid of reason); OWB reads ጠማሞች ('crooked'), and the phrase is a case-adapted fragment in his own sentence"
+  },
+  {
+   "reference": "Proverbs 3:24",
+   "status": "mined",
+   "block_index": 138,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 3:24",
+   "status": "mined",
+   "block_index": 139,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 127:2",
+   "status": "mined",
+   "block_index": 141,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 41:3",
+   "status": "mined",
+   "block_index": 145,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "James 4:8",
+   "status": "mined",
+   "block_index": 151,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 58:9",
+   "status": "mined",
+   "block_index": 153,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 28:13",
+   "status": "mined",
+   "block_index": 156,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Acts 18:10",
+   "status": "mined",
+   "block_index": 162,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 15:16",
+   "status": "mined",
+   "block_index": 163,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Philippians 4:6-7",
+   "status": "mined",
+   "block_index": 167,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Philippians 4:6",
+   "status": "mined",
+   "block_index": 168,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 3:25-26",
+   "status": "mined",
+   "block_index": 173,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 35:8",
+   "status": "self_rendered",
+   "block_index": 2,
+   "chapter_order": 5,
+   "why": "OWB reverses the AV: 'fools will not stray onto it' (ሰነፎችም ወደ እርሱ ተሳስተው አይገቡም); Spurgeon's promise is that the simple cannot go astray on the way. Translator's wording kept."
+  },
+  {
+   "reference": "Psalm 27:11",
+   "status": "self_rendered",
+   "block_index": 5,
+   "chapter_order": 5,
+   "why": "Spurgeon's own prayer adapted from the verse (plural, third person)"
+  },
+  {
+   "reference": "1 Timothy 4:15",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 14:23",
+   "status": "mined",
+   "block_index": 9,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Kings 22:19",
+   "status": "mined",
+   "block_index": 14,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Kings 22:20",
+   "status": "mined",
+   "block_index": 15,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 23:28",
+   "status": "mined",
+   "block_index": 18,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 12:16",
+   "status": "mined",
+   "block_index": 19,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 14:14",
+   "status": "mined",
+   "block_index": 20,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 98:1",
+   "status": "mined",
+   "block_index": 20,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 44:21",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 44:21",
+   "status": "mined",
+   "block_index": 25,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zechariah 14:9",
+   "status": "mined",
+   "block_index": 28,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 6:10",
+   "status": "mined",
+   "block_index": 29,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 19:6",
+   "status": "self_rendered",
+   "block_index": 30,
+   "chapter_order": 5,
+   "why": "allusion in Spurgeon's own future-tense sentence"
+  },
+  {
+   "reference": "Deuteronomy 28:10",
+   "status": "mined",
+   "block_index": 33,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Acts 23:11",
+   "status": "mined",
+   "block_index": 38,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Acts 23:11",
+   "status": "self_rendered",
+   "block_index": 40,
+   "chapter_order": 5,
+   "why": "Spurgeon's own adaptation of the verse ('Thou must yet bear witness for me')"
+  },
+  {
+   "reference": "Psalm 119:165",
+   "status": "mined",
+   "block_index": 44,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 6:60",
+   "status": "mined",
+   "block_index": 46,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Numbers 21:8",
+   "status": "mined",
+   "block_index": 49,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Numbers 21:8",
+   "status": "mined",
+   "block_index": 50,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Numbers 21:8",
+   "status": "self_rendered",
+   "block_index": 51,
+   "chapter_order": 5,
+   "why": "one-word echo («ለተነደፉት», 'bitten') in Spurgeon's own syntax"
+  },
+  {
+   "reference": "Jeremiah 31:34",
+   "status": "mined",
+   "block_index": 54,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "block_index": 55,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 31:34",
+   "status": "mined",
+   "block_index": 59,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Philippians 3:21",
+   "status": "mined",
+   "block_index": 66,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Philippians 3:21",
+   "status": "self_rendered",
+   "block_index": 67,
+   "chapter_order": 5,
+   "why": "Spurgeon discusses the AV word 'vile' and the RV margin 'the body of our humiliation'; both stay as renderings of those versions, with a small bridge now that the text reads OWB's ዝቅተኛ"
+  },
+  {
+   "reference": "Philippians 3:21",
+   "status": "mined",
+   "block_index": 68,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 47:4",
+   "status": "self_rendered",
+   "block_index": 71,
+   "chapter_order": 5,
+   "why": "OWB is past tense ('he chose our inheritance for us'); Spurgeon's promise and his refrain 'He shall choose' need the future. Translator's own rendering from the English kept."
+  },
+  {
+   "reference": "Psalm 47:4",
+   "status": "self_rendered",
+   "block_index": 74,
+   "chapter_order": 5,
+   "why": "refrain 'He shall choose' / 'He shall choose for me' follows the day's text (future tense, see block 71)"
+  },
+  {
+   "reference": "Proverbs 10:24",
+   "status": "mined",
+   "block_index": 77,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 37:4",
+   "status": "mined",
+   "block_index": 81,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zechariah 14:20",
+   "status": "mined",
+   "block_index": 84,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 16:7",
+   "status": "mined",
+   "block_index": 89,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Joshua 1:5",
+   "status": "mined",
+   "block_index": 95,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 13:5",
+   "status": "mined",
+   "block_index": 96,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 34:11",
+   "status": "mined",
+   "block_index": 102,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 119:176",
+   "status": "mined",
+   "block_index": 104,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 1:17",
+   "status": "mined",
+   "block_index": 107,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 19:17",
+   "status": "mined",
+   "block_index": 116,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 146:8",
+   "status": "mined",
+   "block_index": 122,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 2:11",
+   "status": "mined",
+   "block_index": 128,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Malachi 3:10",
+   "status": "mined",
+   "block_index": 135,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 20:7",
+   "status": "mined",
+   "block_index": 141,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 15:18",
+   "status": "mined",
+   "block_index": 149,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 10:22",
+   "status": "self_rendered",
+   "block_index": 151,
+   "chapter_order": 5,
+   "why": "adapted echo of the AV ('addeth no sorrow'); OWB reads 'toil adds nothing to it', a different sense"
+  },
+  {
+   "reference": "Psalm 138:8",
+   "status": "mined",
+   "block_index": 154,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 138:8",
+   "status": "mined",
+   "block_index": 155,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Corinthians 6:16",
+   "status": "mined",
+   "block_index": 158,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 20:22",
+   "status": "mined",
+   "block_index": 165,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 20:22",
+   "status": "mined",
+   "block_index": 167,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 2:17",
+   "status": "mined",
+   "block_index": 170,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 2:17",
+   "status": "self_rendered",
+   "block_index": 171,
+   "chapter_order": 5,
+   "why": "adapted echo ('our hidden manna') in Spurgeon's own syntax"
+  },
+  {
+   "reference": "Isaiah 55:12",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Galatians 6:8",
+   "status": "mined",
+   "block_index": 7,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Samuel 5:24",
+   "status": "mined",
+   "block_index": 12,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Samuel 5:24",
+   "status": "mined",
+   "block_index": 14,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Micah 7:8",
+   "status": "mined",
+   "block_index": 17,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 30:3",
+   "status": "self_rendered",
+   "block_index": 22,
+   "chapter_order": 6,
+   "why": "Spurgeon's whole entry argues from the AV's 'turn thy captivity'; OWB reads 'restore your former blessing', so the AV sense is kept"
+  },
+  {
+   "reference": "Deuteronomy 30:2",
+   "status": "self_rendered",
+   "block_index": 24,
+   "chapter_order": 6,
+   "why": "the author's imperative adaptation of the verse ('Return unto the Lord thy God')"
+  },
+  {
+   "reference": "Proverbs 23:17-18",
+   "status": "mined",
+   "block_index": 28,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 13:17",
+   "status": "mined",
+   "block_index": 34,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 13:17",
+   "status": "mined",
+   "block_index": 36,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 20:4",
+   "status": "mined",
+   "block_index": 39,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic",
+   "why": "cited as Matthew 20:7 (kept); OWB's v7 follows the critical text and lacks 'whatsoever is right, that shall ye receive', so the quotation joins the same householder's words from v4"
+  },
+  {
+   "reference": "Psalm 33:21",
+   "status": "mined",
+   "block_index": 45,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 9:10",
+   "status": "self_rendered",
+   "block_index": 48,
+   "chapter_order": 6,
+   "why": "the author's own blend ('They that know thy name will trust thee; and they that trust thee will rejoice in thee')"
+  },
+  {
+   "reference": "Hebrews 13:6",
+   "status": "mined",
+   "block_index": 51,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 49:19",
+   "status": "self_rendered",
+   "block_index": 56,
+   "chapter_order": 6,
+   "why": "Spurgeon argues from the AV's 'he shall overcome at the last'; OWB reads 'he will raid at their heels', with neither 'overcome' nor 'at the last'"
+  },
+  {
+   "reference": "Genesis 49:19",
+   "status": "self_rendered",
+   "block_index": 57,
+   "chapter_order": 6,
+   "why": "Spurgeon argues from the AV's 'he shall overcome at the last'; OWB reads 'he will raid at their heels', with neither 'overcome' nor 'at the last'"
+  },
+  {
+   "reference": "Genesis 49:19",
+   "status": "self_rendered",
+   "block_index": 58,
+   "chapter_order": 6,
+   "why": "Spurgeon argues from the AV's 'he shall overcome at the last'; OWB reads 'he will raid at their heels', with neither 'overcome' nor 'at the last'"
+  },
+  {
+   "reference": "John 19:30",
+   "status": "mined",
+   "block_index": 58,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 27:18",
+   "status": "mined",
+   "block_index": 61,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 27:18",
+   "status": "mined",
+   "block_index": 63,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 2:28",
+   "status": "mined",
+   "block_index": 67,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 2:28",
+   "status": "mined",
+   "block_index": 68,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 6:1",
+   "status": "mined",
+   "block_index": 73,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 91:14",
+   "status": "mined",
+   "block_index": 78,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 5:7",
+   "status": "mined",
+   "block_index": 83,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "James 2:13",
+   "status": "mined",
+   "block_index": 84,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 18:32",
+   "status": "mined",
+   "block_index": 85,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 28:10",
+   "status": "mined",
+   "block_index": 88,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 3:22",
+   "status": "mined",
+   "block_index": 91,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Joel 2:25",
+   "status": "mined",
+   "block_index": 94,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 15:19",
+   "status": "mined",
+   "block_index": 99,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 15:19",
+   "status": "mined",
+   "block_index": 100,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 45:2",
+   "status": "mined",
+   "block_index": 105,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 45:2",
+   "status": "mined",
+   "block_index": 107,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ecclesiastes 11:3",
+   "status": "mined",
+   "block_index": 110,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 138:7",
+   "status": "mined",
+   "block_index": 116,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 138:7",
+   "status": "mined",
+   "block_index": 117,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 12:19",
+   "status": "mined",
+   "block_index": 118,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 72:12",
+   "status": "mined",
+   "block_index": 122,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Joshua 23:10",
+   "status": "mined",
+   "block_index": 128,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 28:12",
+   "status": "mined",
+   "block_index": 133,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 28:12",
+   "status": "mined",
+   "block_index": 135,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 23:25",
+   "status": "mined",
+   "block_index": 139,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 33:16",
+   "status": "self_rendered",
+   "block_index": 141,
+   "chapter_order": 6,
+   "why": "the author's second-person adaptation ('Thy bread shall be given thee')"
+  },
+  {
+   "reference": "2 Peter 1:8",
+   "status": "mined",
+   "block_index": 144,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 32:12",
+   "status": "self_rendered",
+   "block_index": 149,
+   "chapter_order": 6,
+   "why": "Spurgeon argues from the AV's 'I will surely do thee good' (real good, lasting good, He will make us good); OWB reads 'I will surely make your affairs succeed', with no 'good'"
+  },
+  {
+   "reference": "Genesis 32:12",
+   "status": "self_rendered",
+   "block_index": 150,
+   "chapter_order": 6,
+   "why": "Spurgeon argues from the AV's 'I will surely do thee good' (real good, lasting good, He will make us good); OWB reads 'I will surely make your affairs succeed', with no 'good'"
+  },
+  {
+   "reference": "Genesis 32:12",
+   "status": "self_rendered",
+   "block_index": 151,
+   "chapter_order": 6,
+   "why": "Spurgeon argues from the AV's 'I will surely do thee good' (real good, lasting good, He will make us good); OWB reads 'I will surely make your affairs succeed', with no 'good'"
+  },
+  {
+   "reference": "Mark 1:17",
+   "status": "mined",
+   "block_index": 154,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 26:64",
+   "status": "mined",
+   "block_index": 159,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 26:64",
+   "status": "mined",
+   "block_index": 160,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 26:64",
+   "status": "mined",
+   "block_index": 161,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 16:33",
+   "status": "mined",
+   "block_index": 163,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 16:33",
+   "status": "mined",
+   "block_index": 164,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 16:33",
+   "status": "mined",
+   "block_index": 166,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 16:33",
+   "status": "mined",
+   "block_index": 167,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ecclesiastes 11:1",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ecclesiastes 11:1",
+   "status": "mined",
+   "block_index": 4,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Nahum 1:13",
+   "status": "mined",
+   "block_index": 7,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Nahum 1:13",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Nahum 1:13",
+   "status": "mined",
+   "block_index": 9,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 8:36",
+   "status": "mined",
+   "block_index": 10,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Habakkuk 3:19",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Malachi 3:17",
+   "status": "mined",
+   "block_index": 20,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Malachi 3:17",
+   "status": "self_rendered",
+   "block_index": 21,
+   "chapter_order": 7,
+   "why": "two-word echo 'in that day'; OWB words the clause 'on the day when I make them my treasure'"
+  },
+  {
+   "reference": "Malachi 3:17",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 11:7",
+   "status": "mined",
+   "block_index": 26,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 6:9",
+   "status": "mined",
+   "block_index": 32,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 6:9",
+   "status": "mined",
+   "block_index": 34,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 10:28",
+   "status": "mined",
+   "block_index": 38,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 10:28",
+   "status": "mined",
+   "block_index": 41,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "James 1:5",
+   "status": "mined",
+   "block_index": 46,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "James 1:5",
+   "status": "mined",
+   "block_index": 47,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "James 1:5",
+   "status": "mined",
+   "block_index": 48,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "James 1:5",
+   "status": "mined",
+   "block_index": 49,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 73:24",
+   "status": "mined",
+   "block_index": 49,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zephaniah 3:12",
+   "status": "mined",
+   "block_index": 52,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zephaniah 3:13",
+   "status": "mined",
+   "block_index": 58,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zephaniah 3:13",
+   "status": "mined",
+   "block_index": 60,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 54:4",
+   "status": "mined",
+   "block_index": 63,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 33:28",
+   "status": "mined",
+   "block_index": 69,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Corinthians 6:17",
+   "status": "mined",
+   "block_index": 70,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 27:3",
+   "status": "mined",
+   "block_index": 76,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 27:3",
+   "status": "mined",
+   "block_index": 78,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 27:3",
+   "status": "mined",
+   "block_index": 79,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 27:3",
+   "status": "self_rendered",
+   "block_index": 80,
+   "chapter_order": 7,
+   "why": "the author's own 'I will' and his adaptation 'I will keep thee'"
+  },
+  {
+   "reference": "1 Samuel 12:22",
+   "status": "mined",
+   "block_index": 83,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 128:5",
+   "status": "mined",
+   "block_index": 88,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 128:5",
+   "status": "mined",
+   "block_index": 90,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 13:12",
+   "status": "mined",
+   "block_index": 94,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 20:4",
+   "status": "mined",
+   "block_index": 100,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Corinthians 10:4",
+   "status": "mined",
+   "block_index": 101,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 33:10",
+   "status": "mined",
+   "block_index": 106,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 119:80",
+   "status": "mined",
+   "block_index": 112,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 13:43",
+   "status": "mined",
+   "block_index": 115,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 23:4",
+   "status": "mined",
+   "block_index": 119,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 23:4",
+   "status": "self_rendered",
+   "block_index": 121,
+   "chapter_order": 7,
+   "why": "'the shadow of death' is tied to Bunyan's Valley of the Shadow of Death in the same paragraph; OWB reads 'a valley swallowed by deep darkness'"
+  },
+  {
+   "reference": "Judges 4:9",
+   "status": "mined",
+   "block_index": 125,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 10:27",
+   "status": "mined",
+   "block_index": 130,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Kings 19:32",
+   "status": "mined",
+   "block_index": 137,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 37:34",
+   "status": "self_rendered",
+   "block_index": 139,
+   "chapter_order": 7,
+   "why": "allusion woven into the author's exhortation ('Let us trust in the Lord and keep His way')"
+  },
+  {
+   "reference": "2 Chronicles 25:9",
+   "status": "mined",
+   "block_index": 142,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Chronicles 25:9",
+   "status": "mined",
+   "block_index": 143,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Chronicles 25:9",
+   "status": "mined",
+   "block_index": 145,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 1:51",
+   "status": "mined",
+   "block_index": 148,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "James 5:8",
+   "status": "mined",
+   "block_index": 154,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Song of Solomon 8:14",
+   "status": "mined",
+   "block_index": 155,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 22:17",
+   "status": "mined",
+   "block_index": 155,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 22:20",
+   "status": "mined",
+   "block_index": 155,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "James 5:8",
+   "status": "mined",
+   "block_index": 155,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 54:12",
+   "status": "self_rendered",
+   "block_index": 156,
+   "chapter_order": 7,
+   "why": "'window of agate' is the AV image; OWB's verse has no windows or agate"
+  },
+  {
+   "reference": "James 5:8",
+   "status": "mined",
+   "block_index": 156,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 15:58",
+   "status": "mined",
+   "block_index": 156,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 140:13",
+   "status": "mined",
+   "block_index": 159,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 140:13",
+   "status": "mined",
+   "block_index": 161,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Judges 6:14",
+   "status": "mined",
+   "block_index": 164,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Judges 6:14",
+   "status": "mined",
+   "block_index": 166,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Judges 6:14",
+   "status": "mined",
+   "block_index": 167,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 33:3",
+   "status": "mined",
+   "block_index": 170,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 94:9",
+   "status": "mined",
+   "block_index": 171,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 16:60",
+   "status": "mined",
+   "block_index": 175,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 16:60",
+   "status": "mined",
+   "block_index": 177,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 13:20",
+   "status": "self_rendered",
+   "block_index": 177,
+   "chapter_order": 7,
+   "why": "three-word echo 'the blood of the everlasting covenant'; OWB's phrase carries a case prefix that cannot be lifted as it stands"
+  },
+  {
+   "reference": "2 Timothy 2:13",
+   "status": "mined",
+   "block_index": 177,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 48:21",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 48:21",
+   "status": "mined",
+   "block_index": 3,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 127:2",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 48:14",
+   "status": "mined",
+   "block_index": 18,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 48:14",
+   "status": "mined",
+   "block_index": 21,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 4:4",
+   "status": "mined",
+   "block_index": 24,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 1:3",
+   "status": "mined",
+   "block_index": 25,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 6:34",
+   "status": "mined",
+   "block_index": 25,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 39:17",
+   "status": "mined",
+   "block_index": 28,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "block_index": 33,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "block_index": 35,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "block_index": 36,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 49:13",
+   "status": "mined",
+   "block_index": 39,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 49:13",
+   "status": "mined",
+   "block_index": 40,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 49:13",
+   "status": "mined",
+   "block_index": 41,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 34:7",
+   "status": "mined",
+   "block_index": 44,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 101:6",
+   "status": "mined",
+   "block_index": 48,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 101:6",
+   "status": "mined",
+   "block_index": 50,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 101:6",
+   "status": "mined",
+   "block_index": 51,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 102:13-14",
+   "status": "mined",
+   "block_index": 54,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 102:13",
+   "status": "self_rendered",
+   "block_index": 55,
+   "chapter_order": 8,
+   "why": "'The set time is come' echoed in the author's own sentence; OWB words it as an address to God (የወሰንከው ጊዜ)"
+  },
+  {
+   "reference": "Psalm 102:13",
+   "status": "self_rendered",
+   "block_index": 56,
+   "chapter_order": 8,
+   "why": "the author's own echo of 'the set time is come'; OWB words it as an address to God"
+  },
+  {
+   "reference": "John 11:26",
+   "status": "mined",
+   "block_index": 59,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 8:39",
+   "status": "self_rendered",
+   "block_index": 60,
+   "chapter_order": 8,
+   "why": "the author's own question blending Rom 8:35 and 8:39"
+  },
+  {
+   "reference": "2 Peter 2:9",
+   "status": "mined",
+   "block_index": 64,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 39:18",
+   "status": "mined",
+   "block_index": 70,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 39:18",
+   "status": "mined",
+   "block_index": 72,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 55:22",
+   "status": "mined",
+   "block_index": 75,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 55:22",
+   "status": "mined",
+   "block_index": 76,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 5:4",
+   "status": "mined",
+   "block_index": 81,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zephaniah 3:19",
+   "status": "mined",
+   "block_index": 86,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zephaniah 3:19",
+   "status": "mined",
+   "block_index": 87,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Daniel 11:32",
+   "status": "mined",
+   "block_index": 91,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 15:3",
+   "status": "mined",
+   "block_index": 92,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 2:14",
+   "status": "mined",
+   "block_index": 96,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 2:14",
+   "status": "self_rendered",
+   "block_index": 99,
+   "chapter_order": 8,
+   "why": "the author's own literal rendering 'as the original has it' (speaks to our heart)"
+  },
+  {
+   "reference": "Deuteronomy 33:25",
+   "status": "self_rendered",
+   "block_index": 102,
+   "chapter_order": 8,
+   "why": "OWB reads 'your bolts shall be iron and bronze; your strength shall last all your days'; the author's whole comment is on shoes and on strength proportioned 'as thy days'"
+  },
+  {
+   "reference": "Deuteronomy 33:25",
+   "status": "self_rendered",
+   "block_index": 105,
+   "chapter_order": 8,
+   "why": "AV 'as thy days thy strength' argued from; OWB words it differently"
+  },
+  {
+   "reference": "Hebrews 9:28",
+   "status": "mined",
+   "block_index": 108,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Daniel 12:3",
+   "status": "mined",
+   "block_index": 115,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 2:19-20",
+   "status": "mined",
+   "block_index": 120,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 2:19-20",
+   "status": "mined",
+   "block_index": 122,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 10:17",
+   "status": "mined",
+   "block_index": 126,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 3:5",
+   "status": "mined",
+   "block_index": 131,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Daniel 12:13",
+   "status": "mined",
+   "block_index": 140,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 2:16-17",
+   "status": "mined",
+   "block_index": 146,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 2:16-17",
+   "status": "self_rendered",
+   "block_index": 147,
+   "chapter_order": 8,
+   "why": "the author's 'Ishi' kept in his prose, glossed once with OWB's word (ባሌ)"
+  },
+  {
+   "reference": "Romans 6:14",
+   "status": "self_rendered",
+   "block_index": 147,
+   "chapter_order": 8,
+   "why": "allusion in the author's own first-person sentence (not under law, but under grace)"
+  },
+  {
+   "reference": "Acts 13:34",
+   "status": "mined",
+   "block_index": 151,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Samuel 23:5",
+   "status": "mined",
+   "block_index": 152,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 31:34",
+   "status": "self_rendered",
+   "block_index": 154,
+   "chapter_order": 8,
+   "why": "allusion (from the least of them unto the greatest)"
+  },
+  {
+   "reference": "1 Peter 5:6",
+   "status": "mined",
+   "block_index": 158,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Peter 5:6",
+   "status": "self_rendered",
+   "block_index": 159,
+   "chapter_order": 8,
+   "why": "unmarked echo of the text in the author's own sentence"
+  },
+  {
+   "reference": "1 Peter 5:6",
+   "status": "mined",
+   "block_index": 160,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zephaniah 3:15",
+   "status": "self_rendered",
+   "block_index": 163,
+   "chapter_order": 8,
+   "why": "OWB reads 'he has turned back your enemy'; the author's comment is built on 'cast out' (What a casting out was that! … Lord, cast him out)"
+  },
+  {
+   "reference": "John 16:22",
+   "status": "mined",
+   "block_index": 169,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 16:22",
+   "status": "mined",
+   "block_index": 171,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 20:19",
+   "status": "mined",
+   "block_index": 171,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 16:22",
+   "status": "mined",
+   "block_index": 172,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 50:15",
+   "status": "mined",
+   "block_index": 175,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 50:15",
+   "status": "mined",
+   "block_index": 177,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 50:15",
+   "status": "mined",
+   "block_index": 178,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 50:15",
+   "status": "mined",
+   "block_index": 179,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 50:15",
+   "status": "mined",
+   "block_index": 180,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 17:7",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 3:6",
+   "status": "mined",
+   "block_index": 3,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 31:1",
+   "status": "self_rendered",
+   "block_index": 5,
+   "chapter_order": 9,
+   "why": "the author's own prayer adapting the verse (Be the God of all the families of Israel)"
+  },
+  {
+   "reference": "Exodus 4:12",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Leviticus 22:11",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Leviticus 22:11",
+   "status": "mined",
+   "block_index": 15,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Mark 9:41",
+   "status": "mined",
+   "block_index": 15,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Numbers 6:24",
+   "status": "mined",
+   "block_index": 19,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Numbers 6:24",
+   "status": "mined",
+   "block_index": 21,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 37:31",
+   "status": "mined",
+   "block_index": 26,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 37:31",
+   "status": "mined",
+   "block_index": 28,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 1:21",
+   "status": "mined",
+   "block_index": 32,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Joshua 1:7",
+   "status": "mined",
+   "block_index": 37,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Joshua 1:7",
+   "status": "mined",
+   "block_index": 39,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 50:7",
+   "status": "mined",
+   "block_index": 42,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 22:1",
+   "status": "mined",
+   "block_index": 44,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 50:7",
+   "status": "mined",
+   "block_index": 45,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:2",
+   "status": "mined",
+   "block_index": 48,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Samuel 2:7",
+   "status": "mined",
+   "block_index": 54,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 62:1",
+   "status": "mined",
+   "block_index": 60,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Samuel 22:29",
+   "status": "mined",
+   "block_index": 65,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Samuel 22:29",
+   "status": "mined",
+   "block_index": 66,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Samuel 22:29",
+   "status": "self_rendered",
+   "block_index": 67,
+   "chapter_order": 9,
+   "why": "the verse's second half turned into direct address by the author; wording follows OWB's words"
+  },
+  {
+   "reference": "Psalm 118:17",
+   "status": "mined",
+   "block_index": 67,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 1:3",
+   "status": "mined",
+   "block_index": 67,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 65:24",
+   "status": "mined",
+   "block_index": 70,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Kings 11:39",
+   "status": "mined",
+   "block_index": 75,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Job 10:2",
+   "status": "mined",
+   "block_index": 76,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Kings 11:39",
+   "status": "mined",
+   "block_index": 77,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 6:14",
+   "status": "self_rendered",
+   "block_index": 77,
+   "chapter_order": 9,
+   "why": "allusion in the author's own sentence (not under law, but under grace)"
+  },
+  {
+   "reference": "John 14:13",
+   "status": "mined",
+   "block_index": 80,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 28:13",
+   "status": "mined",
+   "block_index": 85,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Kings 6:16",
+   "status": "mined",
+   "block_index": 91,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Kings 6:16",
+   "status": "mined",
+   "block_index": 93,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Chronicles 28:9",
+   "status": "mined",
+   "block_index": 96,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Chronicles 28:9",
+   "status": "mined",
+   "block_index": 97,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 7:8",
+   "status": "mined",
+   "block_index": 98,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 58:11",
+   "status": "mined",
+   "block_index": 101,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Job 5:19",
+   "status": "mined",
+   "block_index": 107,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Job 5:19",
+   "status": "mined",
+   "block_index": 109,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 30:5",
+   "status": "mined",
+   "block_index": 113,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 76:10",
+   "status": "self_rendered",
+   "block_index": 119,
+   "chapter_order": 9,
+   "why": "OWB's second half reads 'what is left of it you gird on like a belt'; the author's comment is built on the AV 'the remainder of wrath shalt thou restrain'"
+  },
+  {
+   "reference": "John 15:19",
+   "status": "self_rendered",
+   "block_index": 120,
+   "chapter_order": 9,
+   "why": "re-personed by the author (if we were of the world, the world would love its own)"
+  },
+  {
+   "reference": "Proverbs 8:17",
+   "status": "self_rendered",
+   "block_index": 125,
+   "chapter_order": 9,
+   "why": "OWB reads 'those who seek me diligently'; the author's comment is built on the AV 'seek me early' (early in life, early risers)"
+  },
+  {
+   "reference": "1 Corinthians 1:19",
+   "status": "mined",
+   "block_index": 132,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 1:19",
+   "status": "mined",
+   "block_index": 134,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 34:15",
+   "status": "mined",
+   "block_index": 138,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 34:22",
+   "status": "mined",
+   "block_index": 144,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 48:10",
+   "status": "mined",
+   "block_index": 151,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 55:16",
+   "status": "mined",
+   "block_index": 156,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 55:16",
+   "status": "mined",
+   "block_index": 159,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 31:12",
+   "status": "mined",
+   "block_index": 162,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Samuel 23:5",
+   "status": "self_rendered",
+   "block_index": 168,
+   "chapter_order": 9,
+   "why": "OWB reads the verse as questions (Is not my house so with God? … will he not make it grow?); the author's comment is built on the AV 'Although my house be not so … although he make it not to grow'. The covenant clause follows OWB's words"
+  },
+  {
+   "reference": "2 Samuel 23:5",
+   "status": "mined",
+   "block_index": 171,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Peter 1:25",
+   "status": "mined",
+   "block_index": 177,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 15:10",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 6:3",
+   "status": "self_rendered",
+   "block_index": 7,
+   "chapter_order": 10,
+   "why": "Spurgeon's promise is the AV future 'Then shall we know, if we follow on'; OWB reads an exhortation ('let us know … let us press on'), so the translator's AV-sense rendering stays."
+  },
+  {
+   "reference": "Ezekiel 37:13",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 1:7",
+   "status": "mined",
+   "block_index": 18,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Chronicles 20:17",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 27:14",
+   "status": "self_rendered",
+   "block_index": 30,
+   "chapter_order": 10,
+   "why": "The day's promise is the AV 'he shall strengthen thine heart'; OWB has an imperative ('be courageous in your heart') and no promise."
+  },
+  {
+   "reference": "Psalm 27:14",
+   "status": "self_rendered",
+   "block_index": 33,
+   "chapter_order": 10,
+   "why": "Argues from 'He shall strengthen thine heart', which OWB lacks."
+  },
+  {
+   "reference": "Psalm 27:14",
+   "status": "self_rendered",
+   "block_index": 35,
+   "chapter_order": 10,
+   "why": "'Wait, I say, on the Lord' kept identical with the day's text, which stays in the AV sense."
+  },
+  {
+   "reference": "Hosea 1:10",
+   "status": "mined",
+   "block_index": 38,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hosea 1:10",
+   "status": "mined",
+   "block_index": 40,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 42:3",
+   "status": "mined",
+   "block_index": 44,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 42:3",
+   "status": "mined",
+   "block_index": 46,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 28:14",
+   "status": "mined",
+   "block_index": 49,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 35:9",
+   "status": "mined",
+   "block_index": 52,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 28:14",
+   "status": "mined",
+   "block_index": 52,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 28:6",
+   "status": "mined",
+   "block_index": 55,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Lamentations 3:27",
+   "status": "mined",
+   "block_index": 62,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "block_index": 70,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "block_index": 72,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "block_index": 73,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 33:28",
+   "status": "mined",
+   "block_index": 76,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 33:28",
+   "status": "mined",
+   "block_index": 78,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "James 1:12",
+   "status": "mined",
+   "block_index": 81,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "James 1:12",
+   "status": "mined",
+   "block_index": 83,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Daniel 5:27",
+   "status": "self_rendered",
+   "block_index": 83,
+   "chapter_order": 10,
+   "why": "Spurgeon's own reversal of the verse ('he is not found wanting')."
+  },
+  {
+   "reference": "Isaiah 32:2",
+   "status": "self_rendered",
+   "block_index": 87,
+   "chapter_order": 10,
+   "why": "Spurgeon argues from 'a man' (Christ); OWB reads 'each of them'. Re-rendered from the English with OWB's vocabulary, singular subject kept."
+  },
+  {
+   "reference": "Matthew 10:42",
+   "status": "mined",
+   "block_index": 93,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 10:42",
+   "status": "mined",
+   "block_index": 95,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 10:42",
+   "status": "mined",
+   "block_index": 96,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 92:12",
+   "status": "mined",
+   "block_index": 99,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 104:16",
+   "status": "self_rendered",
+   "block_index": 100,
+   "chapter_order": 10,
+   "why": "Two-word phrase ('trees of the Lord'); coincides with OWB."
+  },
+  {
+   "reference": "Deuteronomy 33:12",
+   "status": "mined",
+   "block_index": 105,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zephaniah 3:17",
+   "status": "mined",
+   "block_index": 111,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zephaniah 3:17",
+   "status": "mined",
+   "block_index": 113,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 1:31",
+   "status": "self_rendered",
+   "block_index": 114,
+   "chapter_order": 10,
+   "why": "Author's adaptation into direct speech ('It is very good')."
+  },
+  {
+   "reference": "Psalm 110:3",
+   "status": "mined",
+   "block_index": 117,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 7:18",
+   "status": "mined",
+   "block_index": 119,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 5:3",
+   "status": "mined",
+   "block_index": 122,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 33:21",
+   "status": "mined",
+   "block_index": 128,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 33:21",
+   "status": "self_rendered",
+   "block_index": 130,
+   "chapter_order": 10,
+   "why": "Echo of the text's 'gallant ship' in OWB's words, without OWB's enclitic."
+  },
+  {
+   "reference": "Proverbs 10:22",
+   "status": "self_rendered",
+   "block_index": 130,
+   "chapter_order": 10,
+   "why": "Allusion adapted by the author ('nor addeth sin')."
+  },
+  {
+   "reference": "Amos 9:9",
+   "status": "self_rendered",
+   "block_index": 133,
+   "chapter_order": 10,
+   "why": "Spurgeon argues from 'not the least grain fall' (grain preserved); OWB reads 'not a pebble'. Translator's AV-sense rendering stays."
+  },
+  {
+   "reference": "Amos 9:9",
+   "status": "self_rendered",
+   "block_index": 134,
+   "chapter_order": 10,
+   "why": "Fragment kept identical with the day's text."
+  },
+  {
+   "reference": "Amos 9:9",
+   "status": "self_rendered",
+   "block_index": 135,
+   "chapter_order": 10,
+   "why": "Argues from 'not the least grain', which OWB lacks."
+  },
+  {
+   "reference": "Ezekiel 47:9",
+   "status": "mined",
+   "block_index": 138,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Judges 13:23",
+   "status": "mined",
+   "block_index": 142,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Numbers 23:9",
+   "status": "mined",
+   "block_index": 148,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 18:28",
+   "status": "mined",
+   "block_index": 154,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 10:21",
+   "status": "mined",
+   "block_index": 155,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 4:9",
+   "status": "mined",
+   "block_index": 160,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 4:10",
+   "status": "mined",
+   "block_index": 162,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 1:31",
+   "status": "self_rendered",
+   "block_index": 162,
+   "chapter_order": 10,
+   "why": "Author's adaptation ('They are very good')."
+  },
+  {
+   "reference": "John 16:14",
+   "status": "mined",
+   "block_index": 166,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 81:10",
+   "status": "mined",
+   "block_index": 172,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 81:10",
+   "status": "mined",
+   "block_index": 174,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 111:5",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 50:24",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Thessalonians 4:18",
+   "status": "mined",
+   "block_index": 11,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 17:15",
+   "status": "self_rendered",
+   "block_index": 14,
+   "chapter_order": 11,
+   "why": "Spurgeon argues from 'with thy likeness' (to be like Him); OWB reads 'seeing you will satisfy me'."
+  },
+  {
+   "reference": "2 Corinthians 4:6",
+   "status": "self_rendered",
+   "block_index": 16,
+   "chapter_order": 11,
+   "why": "Allusion woven into the author's sentence."
+  },
+  {
+   "reference": "John 12:32",
+   "status": "mined",
+   "block_index": 20,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Micah 5:7",
+   "status": "mined",
+   "block_index": 25,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 16:13",
+   "status": "mined",
+   "block_index": 31,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 16:13",
+   "status": "mined",
+   "block_index": 33,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Mark 16:7",
+   "status": "mined",
+   "block_index": 36,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 18:20",
+   "status": "self_rendered",
+   "block_index": 37,
+   "chapter_order": 11,
+   "why": "Spurgeon argues from the present tense 'there am I', not 'will be'; OWB's verb does not carry the contrast."
+  },
+  {
+   "reference": "Mark 16:7",
+   "status": "mined",
+   "block_index": 38,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Mark 16:7",
+   "status": "mined",
+   "block_index": 39,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 62:4",
+   "status": "mined",
+   "block_index": 42,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 27:46",
+   "status": "mined",
+   "block_index": 44,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 71:11",
+   "status": "mined",
+   "block_index": 44,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 62:4",
+   "status": "mined",
+   "block_index": 45,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 13:5",
+   "status": "mined",
+   "block_index": 45,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 30:11",
+   "status": "self_rendered",
+   "block_index": 45,
+   "chapter_order": 11,
+   "why": "Allusion."
+  },
+  {
+   "reference": "Leviticus 4:7",
+   "status": "mined",
+   "block_index": 48,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Leviticus 4:7",
+   "status": "mined",
+   "block_index": 50,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 3:8",
+   "status": "mined",
+   "block_index": 54,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zechariah 10:12",
+   "status": "mined",
+   "block_index": 62,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 30:6",
+   "status": "mined",
+   "block_index": 68,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 30:6",
+   "status": "mined",
+   "block_index": 70,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 30:6",
+   "status": "mined",
+   "block_index": 72,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Chronicles 7:14",
+   "status": "mined",
+   "block_index": 75,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 10:32",
+   "status": "mined",
+   "block_index": 84,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 40:10",
+   "status": "mined",
+   "block_index": 85,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 6:57",
+   "status": "mined",
+   "block_index": 89,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 14:19",
+   "status": "mined",
+   "block_index": 95,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Samuel 12:13",
+   "status": "mined",
+   "block_index": 96,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 13:13",
+   "status": "self_rendered",
+   "block_index": 100,
+   "chapter_order": 11,
+   "why": "Spurgeon argues from 'feareth the commandment' (holy fear); OWB reads 'respects'."
+  },
+  {
+   "reference": "Nehemiah 5:15",
+   "status": "mined",
+   "block_index": 101,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 126:5",
+   "status": "mined",
+   "block_index": 105,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 30:11",
+   "status": "self_rendered",
+   "block_index": 111,
+   "chapter_order": 11,
+   "why": "Spurgeon argues from 'in measure'; OWB reads 'with justice'."
+  },
+  {
+   "reference": "Hosea 4:17",
+   "status": "mined",
+   "block_index": 112,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Corinthians 11:24",
+   "status": "mined",
+   "block_index": 113,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 26:42",
+   "status": "mined",
+   "block_index": 113,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 30:11",
+   "status": "self_rendered",
+   "block_index": 113,
+   "chapter_order": 11,
+   "why": "Argues from 'in measure', which OWB lacks."
+  },
+  {
+   "reference": "Matthew 1:21",
+   "status": "mined",
+   "block_index": 116,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 119:133",
+   "status": "mined",
+   "block_index": 117,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 60:22",
+   "status": "mined",
+   "block_index": 121,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 60:22",
+   "status": "mined",
+   "block_index": 122,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 6:14",
+   "status": "self_rendered",
+   "block_index": 122,
+   "chapter_order": 11,
+   "why": "One-word echo ('I will multiply thee'); coincides with OWB."
+  },
+  {
+   "reference": "Isaiah 60:22",
+   "status": "mined",
+   "block_index": 123,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 60:22",
+   "status": "mined",
+   "block_index": 124,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Samuel 7:29",
+   "status": "mined",
+   "block_index": 127,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Samuel 7:25",
+   "status": "mined",
+   "block_index": 130,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Samuel 7:29",
+   "status": "mined",
+   "block_index": 130,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 97:11",
+   "status": "mined",
+   "block_index": 133,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 97:11",
+   "status": "mined",
+   "block_index": 134,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 15:20",
+   "status": "mined",
+   "block_index": 139,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 15:20",
+   "status": "mined",
+   "block_index": 142,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 6:33",
+   "status": "mined",
+   "block_index": 145,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 6:33",
+   "status": "mined",
+   "block_index": 146,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Genesis 1:1",
+   "status": "mined",
+   "block_index": 146,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 24:22",
+   "status": "mined",
+   "block_index": 150,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 22:3-4",
+   "status": "mined",
+   "block_index": 156,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 22:3",
+   "status": "mined",
+   "block_index": 158,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 22:4",
+   "status": "mined",
+   "block_index": 159,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:18",
+   "status": "self_rendered",
+   "block_index": 159,
+   "chapter_order": 11,
+   "why": "Author's adaptation ('Let me see thy face'); OWB reads 'your glory'."
+  },
+  {
+   "reference": "Revelation 22:4",
+   "status": "mined",
+   "block_index": 160,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Numbers 15:25",
+   "status": "mined",
+   "block_index": 164,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Numbers 15:25",
+   "status": "mined",
+   "block_index": 167,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 8:23",
+   "status": "mined",
+   "block_index": 171,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 36:25",
+   "status": "mined",
+   "block_index": 177,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 36:25",
+   "status": "mined",
+   "block_index": 178,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 118:17",
+   "status": "mined",
+   "block_index": 184,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 118:17",
+   "status": "mined",
+   "block_index": 186,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 118:18",
+   "status": "mined",
+   "block_index": 186,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Thessalonians 5:24",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Thessalonians 5:23",
+   "status": "mined",
+   "block_index": 3,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Thessalonians 5:24",
+   "status": "mined",
+   "block_index": 5,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 84:11",
+   "status": "mined",
+   "block_index": 9,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 84:11",
+   "status": "mined",
+   "block_index": 10,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 84:11",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Habakkuk 2:3",
+   "status": "mined",
+   "block_index": 17,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Habakkuk 2:3",
+   "status": "mined",
+   "block_index": 19,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Kings 3:16-17",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Kings 3:16",
+   "status": "self_rendered",
+   "block_index": 25,
+   "chapter_order": 12,
+   "why": "author's own adaptation ('Let us make the valley full of ditches')"
+  },
+  {
+   "reference": "Isaiah 57:16",
+   "status": "mined",
+   "block_index": 28,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 37:4",
+   "status": "mined",
+   "block_index": 33,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Luke 18:14",
+   "status": "mined",
+   "block_index": 38,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "block_index": 39,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Corinthians 12:9",
+   "status": "mined",
+   "block_index": 44,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 34:30",
+   "status": "mined",
+   "block_index": 50,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 121:3",
+   "status": "mined",
+   "block_index": 56,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 121:3",
+   "status": "self_rendered",
+   "block_index": 58,
+   "chapter_order": 12,
+   "why": "allusion woven into the author's sentence"
+  },
+  {
+   "reference": "Romans 6:14",
+   "status": "mined",
+   "block_index": 61,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 119:133",
+   "status": "mined",
+   "block_index": 62,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 6:14",
+   "status": "mined",
+   "block_index": 62,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 14:12",
+   "status": "self_rendered",
+   "block_index": 64,
+   "chapter_order": 12,
+   "why": "allusion ('content to serve the Egyptians'), the author's own phrase"
+  },
+  {
+   "reference": "Philippians 4:20",
+   "status": "mined",
+   "block_index": 64,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 15:57",
+   "status": "mined",
+   "block_index": 64,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 31:14",
+   "status": "mined",
+   "block_index": 67,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 31:14",
+   "status": "mined",
+   "block_index": 68,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 30:15",
+   "status": "self_rendered",
+   "block_index": 70,
+   "chapter_order": 12,
+   "why": "allusion to the horse-leech's cry; OWB makes 'Give' the daughters' name"
+  },
+  {
+   "reference": "Psalm 121:4",
+   "status": "mined",
+   "block_index": 75,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 121:4",
+   "status": "mined",
+   "block_index": 76,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 121:4",
+   "status": "mined",
+   "block_index": 77,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 14:14",
+   "status": "mined",
+   "block_index": 82,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 14:14",
+   "status": "mined",
+   "block_index": 83,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 81:10",
+   "status": "mined",
+   "block_index": 83,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Philippians 4:19",
+   "status": "mined",
+   "block_index": 89,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Philippians 4:19",
+   "status": "mined",
+   "block_index": 91,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Philippians 4:19",
+   "status": "self_rendered",
+   "block_index": 92,
+   "chapter_order": 12,
+   "why": "re-personed by the author ('all OUR need'); b91's second phrase ('riches of glory by Christ Jesus') is likewise his own rearrangement"
+  },
+  {
+   "reference": "Isaiah 54:17",
+   "status": "mined",
+   "block_index": 95,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 54:17",
+   "status": "mined",
+   "block_index": 96,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 63:11",
+   "status": "mined",
+   "block_index": 97,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 94:14",
+   "status": "mined",
+   "block_index": 100,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zechariah 12:8",
+   "status": "mined",
+   "block_index": 109,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Haggai 2:19",
+   "status": "mined",
+   "block_index": 116,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Haggai 2:19",
+   "status": "mined",
+   "block_index": 117,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Haggai 2:18-19",
+   "status": "mined",
+   "block_index": 118,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 107:9",
+   "status": "mined",
+   "block_index": 122,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 5:6",
+   "status": "mined",
+   "block_index": 124,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 107:8",
+   "status": "mined",
+   "block_index": 125,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 45:22",
+   "status": "mined",
+   "block_index": 128,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 45:21",
+   "status": "mined",
+   "block_index": 129,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 45:22",
+   "status": "mined",
+   "block_index": 129,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 50:20",
+   "status": "mined",
+   "block_index": 134,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 50:20",
+   "status": "mined",
+   "block_index": 136,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 7:22",
+   "status": "mined",
+   "block_index": 140,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 7:22",
+   "status": "self_rendered",
+   "block_index": 142,
+   "chapter_order": 12,
+   "why": "one-word echo ('put out') re-inflected to follow OWB's ያስወግዳቸዋል; not a verbatim OWB form"
+  },
+  {
+   "reference": "Deuteronomy 7:22",
+   "status": "mined",
+   "block_index": 143,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 103:9",
+   "status": "mined",
+   "block_index": 147,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 103:9",
+   "status": "mined",
+   "block_index": 149,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 12:1",
+   "status": "mined",
+   "block_index": 150,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zechariah 4:7",
+   "status": "mined",
+   "block_index": 153,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zechariah 4:6",
+   "status": "mined",
+   "block_index": 154,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zechariah 4:6",
+   "status": "mined",
+   "block_index": 155,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 16:20",
+   "status": "mined",
+   "block_index": 158,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 33:14",
+   "status": "mined",
+   "block_index": 164,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 28:8",
+   "status": "mined",
+   "block_index": 170,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 28:8",
+   "status": "mined",
+   "block_index": 172,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 28:16",
+   "status": "mined",
+   "block_index": 175,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 31:8",
+   "status": "mined",
+   "block_index": 183,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Proverbs 10:9",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 16:8",
+   "status": "mined",
+   "block_index": 7,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 16:8",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 34:25",
+   "status": "mined",
+   "block_index": 12,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ezekiel 34:25",
+   "status": "self_rendered",
+   "block_index": 13,
+   "chapter_order": 13,
+   "why": "author's adaptation in his own sentence ('the evil beasts shall cease out of the land')"
+  },
+  {
+   "reference": "Psalm 91:4",
+   "status": "mined",
+   "block_index": 17,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 33:16",
+   "status": "mined",
+   "block_index": 24,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 33:16",
+   "status": "mined",
+   "block_index": 26,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 33:16",
+   "status": "mined",
+   "block_index": 28,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 33:16",
+   "status": "mined",
+   "block_index": 29,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 43:2",
+   "status": "mined",
+   "block_index": 32,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 29:11",
+   "status": "mined",
+   "block_index": 38,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 12:26",
+   "status": "mined",
+   "block_index": 43,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Mark 9:23",
+   "status": "mined",
+   "block_index": 49,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Exodus 23:22",
+   "status": "mined",
+   "block_index": 56,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 37:3",
+   "status": "self_rendered",
+   "block_index": 62,
+   "chapter_order": 13,
+   "why": "day's text left in the translator's wording: OWB reads 'dwell in the land and feed on faithfulness' (imperatives); Spurgeon argues from the AV promise 'so shalt thou dwell … verily thou shalt be fed'"
+  },
+  {
+   "reference": "Psalm 37:3",
+   "status": "self_rendered",
+   "block_index": 65,
+   "chapter_order": 13,
+   "why": "«በእውነት» ('verily') — AV word OWB lacks; see b62"
+  },
+  {
+   "reference": "Isaiah 30:15",
+   "status": "mined",
+   "block_index": 68,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Zechariah 14:7",
+   "status": "mined",
+   "block_index": 75,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Revelation 21:5",
+   "status": "mined",
+   "block_index": 81,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 2:4",
+   "status": "mined",
+   "block_index": 86,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Joshua 17:18",
+   "status": "mined",
+   "block_index": 91,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 6:14",
+   "status": "mined",
+   "block_index": 93,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Thessalonians 4:17",
+   "status": "mined",
+   "block_index": 96,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 31:5",
+   "status": "mined",
+   "block_index": 102,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 34:20",
+   "status": "mined",
+   "block_index": 108,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 34:19",
+   "status": "mined",
+   "block_index": 109,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 34:20",
+   "status": "mined",
+   "block_index": 109,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 51:12-13",
+   "status": "mined",
+   "block_index": 114,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 51:13",
+   "status": "mined",
+   "block_index": 116,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Micah 7:19",
+   "status": "mined",
+   "block_index": 119,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Micah 7:19",
+   "status": "mined",
+   "block_index": 121,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Micah 7:19",
+   "status": "mined",
+   "block_index": 122,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 46:1",
+   "status": "mined",
+   "block_index": 125,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 46:1",
+   "status": "mined",
+   "block_index": 126,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 46:1",
+   "status": "mined",
+   "block_index": 127,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 46:7",
+   "status": "mined",
+   "block_index": 127,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 33:13",
+   "status": "mined",
+   "block_index": 130,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 33:13",
+   "status": "mined",
+   "block_index": 131,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 33:13",
+   "status": "mined",
+   "block_index": 132,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 33:13",
+   "status": "mined",
+   "block_index": 133,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Deuteronomy 33:29",
+   "status": "self_rendered",
+   "block_index": 136,
+   "chapter_order": 13,
+   "why": "day's text left in the translator's wording: OWB reads 'your enemies come cringing to you'; the whole comment argues from the AV 'shall be found liars'"
+  },
+  {
+   "reference": "Matthew 27:43",
+   "status": "mined",
+   "block_index": 139,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Jeremiah 12:5",
+   "status": "self_rendered",
+   "block_index": 140,
+   "chapter_order": 13,
+   "why": "OWB reads 'the dense thicket by the Jordan'; Spurgeon applies the AV 'swelling of Jordan' to crossing the river of death"
+  },
+  {
+   "reference": "Acts 1:11",
+   "status": "mined",
+   "block_index": 143,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 13:43",
+   "status": "mined",
+   "block_index": 145,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 26:33",
+   "status": "mined",
+   "block_index": 149,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 54:10",
+   "status": "mined",
+   "block_index": 158,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 13:5",
+   "status": "mined",
+   "block_index": 163,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Hebrews 13:5",
+   "status": "mined",
+   "block_index": 166,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 46:4",
+   "status": "mined",
+   "block_index": 169,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Isaiah 46:4",
+   "status": "mined",
+   "block_index": 171,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 13:1",
+   "status": "mined",
+   "block_index": 175,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 13:1",
+   "status": "mined",
+   "block_index": 177,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 13:1",
+   "status": "mined",
+   "block_index": 178,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 13:1",
+   "status": "mined",
+   "block_index": 179,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 73:24",
+   "status": "mined",
+   "block_index": 183,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "John 13:1",
+   "status": "mined",
+   "block_index": 186,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "2 Corinthians 1:20",
    "status": "self_rendered",
    "block_index": 30
-  },
-  {
-   "reference": "Hosea 2:18",
-   "status": "self_rendered",
-   "block_index": 33
-  },
-  {
-   "reference": "Hosea 2:18",
-   "status": "self_rendered",
-   "block_index": 35
-  },
-  {
-   "reference": "Psalm 127:2",
-   "status": "self_rendered",
-   "block_index": 33
-  },
-  {
-   "reference": "Psalm 23:2",
-   "status": "self_rendered",
-   "block_index": 38
-  },
-  {
-   "reference": "Isaiah 41:10",
-   "status": "self_rendered",
-   "block_index": 40
-  },
-  {
-   "reference": "Isaiah 41:10",
-   "status": "self_rendered",
-   "block_index": 45
-  },
-  {
-   "reference": "Hebrews 13:6",
-   "status": "self_rendered",
-   "block_index": 48
-  },
-  {
-   "reference": "Psalm 30:10",
-   "status": "self_rendered",
-   "block_index": 49
-  },
-  {
-   "reference": "Romans 8:26",
-   "status": "self_rendered",
-   "block_index": 49
-  },
-  {
-   "reference": "Psalm 121:1",
-   "status": "self_rendered",
-   "block_index": 49
-  },
-  {
-   "reference": "Psalm 86:17",
-   "status": "self_rendered",
-   "block_index": 49
-  },
-  {
-   "reference": "John 1:50",
-   "status": "self_rendered",
-   "block_index": 51
-  },
-  {
-   "reference": "Matthew 5:8",
-   "status": "self_rendered",
-   "block_index": 56
-  },
-  {
-   "reference": "Psalm 25:15",
-   "status": "self_rendered",
-   "block_index": 59
-  },
-  {
-   "reference": "Exodus 33:18",
-   "status": "self_rendered",
-   "block_index": 59
-  },
-  {
-   "reference": "1 John 3:2",
-   "status": "self_rendered",
-   "block_index": 59
-  },
-  {
-   "reference": "1 John 3:3",
-   "status": "mined",
-   "block_index": 59,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "Proverbs 11:25",
-   "status": "self_rendered",
-   "block_index": 61
-  },
-  {
-   "reference": "Proverbs 11:24",
-   "status": "self_rendered",
-   "block_index": 63
-  },
-  {
-   "reference": "Proverbs 11:25",
-   "status": "self_rendered",
-   "block_index": 67
-  },
-  {
-   "reference": "Genesis 9:14",
-   "status": "self_rendered",
-   "block_index": 72
-  },
-  {
-   "reference": "John 13:1",
-   "status": "self_rendered",
-   "block_index": 79
-  },
-  {
-   "reference": "John 6:37",
-   "status": "self_rendered",
-   "block_index": 83
-  },
-  {
-   "reference": "Luke 15:2",
-   "status": "self_rendered",
-   "block_index": 87
-  },
-  {
-   "reference": "Joel 2:32",
-   "status": "self_rendered",
-   "block_index": 99
-  },
-  {
-   "reference": "Job 33:27-28",
-   "status": "self_rendered",
-   "block_index": 159
-  },
-  {
-   "reference": "John 14:31",
-   "status": "self_rendered",
-   "block_index": 188
-  },
-  {
-   "reference": "Micah 7:7",
-   "status": "self_rendered",
-   "block_index": 190
-  },
-  {
-   "reference": "Micah 7:5-6",
-   "status": "self_rendered",
-   "block_index": 192
-  },
-  {
-   "reference": "Micah 7:8",
-   "status": "self_rendered",
-   "block_index": 193
-  },
-  {
-   "reference": "Malachi 4:2",
-   "status": "self_rendered",
-   "block_index": 196
-  },
-  {
-   "reference": "Malachi 4:2",
-   "status": "self_rendered",
-   "block_index": 203
   },
   {
    "reference": "John 10:9",
@@ -226,26 +5254,6 @@
    "block_index": 207
   },
   {
-   "reference": "Romans 8:32",
-   "status": "self_rendered",
-   "block_index": 209
-  },
-  {
-   "reference": "John 14:18",
-   "status": "self_rendered",
-   "block_index": 214
-  },
-  {
-   "reference": "Revelation 22:20",
-   "status": "self_rendered",
-   "block_index": 216
-  },
-  {
-   "reference": "John 14:18",
-   "status": "self_rendered",
-   "block_index": 216
-  },
-  {
    "reference": "1 Thessalonians 4:13",
    "status": "self_rendered",
    "block_index": 214
@@ -261,16 +5269,6 @@
    "block_index": 214
   },
   {
-   "reference": "Exodus 12:13",
-   "status": "self_rendered",
-   "block_index": 219
-  },
-  {
-   "reference": "Genesis 1:31",
-   "status": "self_rendered",
-   "block_index": 222
-  },
-  {
    "reference": "Philippians 2:8",
    "status": "self_rendered",
    "block_index": 222
@@ -281,110 +5279,9 @@
    "block_index": 222
   },
   {
-   "reference": "Deuteronomy 28:2",
-   "status": "self_rendered",
-   "block_index": 225
-  },
-  {
-   "reference": "Psalm 19:11",
-   "status": "self_rendered",
-   "block_index": 229
-  },
-  {
-   "reference": "Job 22:23",
-   "status": "self_rendered",
-   "block_index": 231
-  },
-  {
-   "reference": "Isaiah 41:10",
-   "status": "self_rendered",
-   "block_index": 236
-  },
-  {
-   "reference": "Zechariah 13:9",
-   "status": "self_rendered",
-   "block_index": 241
-  },
-  {
-   "reference": "Acts 22:15",
-   "status": "self_rendered",
-   "block_index": 247
-  },
-  {
-   "reference": "Isaiah 43:10",
-   "status": "self_rendered",
-   "block_index": 250
-  },
-  {
-   "reference": "Isaiah 44:3",
-   "status": "self_rendered",
-   "block_index": 253
-  },
-  {
-   "reference": "Genesis 17:18",
-   "status": "self_rendered",
-   "block_index": 255
-  },
-  {
-   "reference": "Isaiah 44:2",
-   "status": "self_rendered",
-   "block_index": 255
-  },
-  {
-   "reference": "Isaiah 44:5",
-   "status": "self_rendered",
-   "block_index": 256
-  },
-  {
-   "reference": "Genesis 13:14",
-   "status": "self_rendered",
-   "block_index": 259
-  },
-  {
-   "reference": "Genesis 13:8",
-   "status": "self_rendered",
-   "block_index": 261
-  },
-  {
-   "reference": "1 Corinthians 3:22-23",
-   "status": "self_rendered",
-   "block_index": 262
-  },
-  {
-   "reference": "Deuteronomy 28:3",
-   "status": "self_rendered",
-   "block_index": 264
-  },
-  {
-   "reference": "Psalm 32:10",
-   "status": "self_rendered",
-   "block_index": 273
-  },
-  {
-   "reference": "Psalm 32:11",
-   "status": "self_rendered",
-   "block_index": 277
-  },
-  {
-   "reference": "Psalm 115:12",
-   "status": "self_rendered",
-   "block_index": 279
-  },
-  {
    "reference": "Mark 4:28",
    "status": "self_rendered",
    "block_index": 297
-  },
-  {
-   "reference": "John 15:7",
-   "status": "self_rendered",
-   "block_index": 323
-  },
-  {
-   "reference": "John 15:7",
-   "status": "mined",
-   "block_index": 324,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
   },
   {
    "reference": "John 1:17",
@@ -392,74 +5289,9 @@
    "block_index": 344
   },
   {
-   "reference": "Isaiah 66:5",
-   "status": "self_rendered",
-   "block_index": 366
-  },
-  {
-   "reference": "Matthew 6:3-4",
-   "status": "self_rendered",
-   "block_index": 372
-  },
-  {
-   "reference": "Psalm 16:10",
-   "status": "self_rendered",
-   "block_index": 378
-  },
-  {
-   "reference": "1 Samuel 2:30",
-   "status": "self_rendered",
-   "block_index": 383
-  },
-  {
-   "reference": "Proverbs 3:33",
-   "status": "self_rendered",
-   "block_index": 389
-  },
-  {
-   "reference": "Hosea 14:3",
-   "status": "self_rendered",
-   "block_index": 395
-  },
-  {
-   "reference": "Psalm 146:7",
-   "status": "self_rendered",
-   "block_index": 400
-  },
-  {
-   "reference": "Psalm 146:7",
-   "status": "self_rendered",
-   "block_index": 404
-  },
-  {
-   "reference": "Deuteronomy 28:5",
-   "status": "self_rendered",
-   "block_index": 406
-  },
-  {
-   "reference": "Jeremiah 29:7",
-   "status": "self_rendered",
-   "block_index": 412
-  },
-  {
-   "reference": "John 12:46",
-   "status": "self_rendered",
-   "block_index": 418
-  },
-  {
-   "reference": "1 Samuel 17:47",
-   "status": "self_rendered",
-   "block_index": 425
-  },
-  {
    "reference": "Romans 8:31",
    "status": "self_rendered",
    "block_index": 428
-  },
-  {
-   "reference": "Deuteronomy 33:18",
-   "status": "self_rendered",
-   "block_index": 430
   },
   {
    "reference": "Philippians 3:3",
@@ -467,99 +5299,9 @@
    "block_index": 432
   },
   {
-   "reference": "Matthew 28:20",
-   "status": "self_rendered",
-   "block_index": 433
-  },
-  {
-   "reference": "Jeremiah 1:6-7",
-   "status": "self_rendered",
-   "block_index": 436
-  },
-  {
-   "reference": "Isaiah 66:13",
-   "status": "self_rendered",
-   "block_index": 441
-  },
-  {
-   "reference": "Genesis 28:16",
-   "status": "self_rendered",
-   "block_index": 449
-  },
-  {
-   "reference": "Ezekiel 11:16",
-   "status": "self_rendered",
-   "block_index": 446
-  },
-  {
-   "reference": "Philippians 4:9",
-   "status": "self_rendered",
-   "block_index": 452
-  },
-  {
-   "reference": "Philippians 4:7",
-   "status": "self_rendered",
-   "block_index": 455
-  },
-  {
-   "reference": "Jeremiah 1:8",
-   "status": "self_rendered",
-   "block_index": 458
-  },
-  {
    "reference": "Romans 8:37",
    "status": "self_rendered",
    "block_index": 458
-  },
-  {
-   "reference": "Isaiah 12:2",
-   "status": "self_rendered",
-   "block_index": 458
-  },
-  {
-   "reference": "Proverbs 15:8",
-   "status": "self_rendered",
-   "block_index": 464
-  },
-  {
-   "reference": "Psalm 84:11",
-   "status": "self_rendered",
-   "block_index": 469
-  },
-  {
-   "reference": "James 1:5",
-   "status": "self_rendered",
-   "block_index": 471
-  },
-  {
-   "reference": "Matthew 6:30",
-   "status": "self_rendered",
-   "block_index": 475
-  },
-  {
-   "reference": "Proverbs 3:23",
-   "status": "self_rendered",
-   "block_index": 480
-  },
-  {
-   "reference": "Jude 1:24",
-   "status": "self_rendered",
-   "block_index": 485
-  },
-  {
-   "reference": "James 4:6",
-   "status": "self_rendered",
-   "block_index": 487
-  },
-  {
-   "reference": "James 4:8",
-   "status": "self_rendered",
-   "block_index": 515
-  },
-  {
-   "reference": "Acts 18:10",
-   "status": "self_rendered",
-   "block_index": 526
   },
   {
    "reference": "Mark 9:24",
@@ -567,480 +5309,9 @@
    "block_index": 535
   },
   {
-   "reference": "2 Kings 22:19",
-   "status": "self_rendered",
-   "block_index": 556
-  },
-  {
-   "reference": "2 Kings 22:20",
-   "status": "self_rendered",
-   "block_index": 558
-  },
-  {
-   "reference": "Acts 23:11",
-   "status": "self_rendered",
-   "block_index": 580
-  },
-  {
-   "reference": "Acts 23:11",
-   "status": "self_rendered",
-   "block_index": 583
-  },
-  {
-   "reference": "John 6:60",
-   "status": "self_rendered",
-   "block_index": 589
-  },
-  {
-   "reference": "John 20:28",
-   "status": "self_rendered",
-   "block_index": 596
-  },
-  {
-   "reference": "Jeremiah 31:34",
-   "status": "self_rendered",
-   "block_index": 603
-  },
-  {
-   "reference": "Philippians 3:21",
-   "status": "self_rendered",
-   "block_index": 611
-  },
-  {
-   "reference": "Philippians 3:21",
-   "status": "self_rendered",
-   "block_index": 543
-  },
-  {
-   "reference": "Philippians 3:21",
-   "status": "self_rendered",
-   "block_index": 613
-  },
-  {
-   "reference": "Psalm 47:4",
-   "status": "self_rendered",
-   "block_index": 617
-  },
-  {
-   "reference": "Proverbs 10:24",
-   "status": "self_rendered",
-   "block_index": 624
-  },
-  {
-   "reference": "Psalm 37:4",
-   "status": "self_rendered",
-   "block_index": 629
-  },
-  {
-   "reference": "Zechariah 14:20",
-   "status": "self_rendered",
-   "block_index": 633
-  },
-  {
-   "reference": "Proverbs 16:7",
-   "status": "self_rendered",
-   "block_index": 639
-  },
-  {
-   "reference": "Joshua 1:5",
-   "status": "self_rendered",
-   "block_index": 646
-  },
-  {
-   "reference": "Hebrews 13:5",
-   "status": "self_rendered",
-   "block_index": 647
-  },
-  {
-   "reference": "Ezekiel 34:11",
-   "status": "self_rendered",
-   "block_index": 654
-  },
-  {
-   "reference": "Psalm 119:176",
-   "status": "self_rendered",
-   "block_index": 656
-  },
-  {
-   "reference": "Proverbs 19:17",
-   "status": "self_rendered",
-   "block_index": 660
-  },
-  {
-   "reference": "Psalm 146:8",
-   "status": "self_rendered",
-   "block_index": 667
-  },
-  {
-   "reference": "Revelation 2:11",
-   "status": "self_rendered",
-   "block_index": 674
-  },
-  {
-   "reference": "Malachi 3:10",
-   "status": "self_rendered",
-   "block_index": 549
-  },
-  {
-   "reference": "Proverbs 20:7",
-   "status": "self_rendered",
-   "block_index": 689
-  },
-  {
-   "reference": "Deuteronomy 15:18",
-   "status": "self_rendered",
-   "block_index": 549
-  },
-  {
-   "reference": "Proverbs 10:22",
-   "status": "self_rendered",
-   "block_index": 702
-  },
-  {
-   "reference": "Psalm 138:8",
-   "status": "self_rendered",
-   "block_index": 705
-  },
-  {
-   "reference": "Psalm 138:8",
-   "status": "self_rendered",
-   "block_index": 549
-  },
-  {
-   "reference": "2 Corinthians 6:16",
-   "status": "self_rendered",
-   "block_index": 710
-  },
-  {
-   "reference": "Isaiah 55:12",
-   "status": "self_rendered",
-   "block_index": 716
-  },
-  {
-   "reference": "Galatians 6:8",
-   "status": "self_rendered",
-   "block_index": 721
-  },
-  {
-   "reference": "2 Samuel 5:24",
-   "status": "self_rendered",
-   "block_index": 726
-  },
-  {
-   "reference": "2 Samuel 5:24",
-   "status": "self_rendered",
-   "block_index": 729
-  },
-  {
-   "reference": "Micah 7:8",
-   "status": "self_rendered",
-   "block_index": 731
-  },
-  {
-   "reference": "Deuteronomy 30:3",
-   "status": "self_rendered",
-   "block_index": 736
-  },
-  {
-   "reference": "Deuteronomy 30:2",
-   "status": "self_rendered",
-   "block_index": 739
-  },
-  {
-   "reference": "Proverbs 23:17-18",
-   "status": "self_rendered",
-   "block_index": 742
-  },
-  {
-   "reference": "Deuteronomy 13:17",
-   "status": "self_rendered",
-   "block_index": 748
-  },
-  {
-   "reference": "Deuteronomy 13:17",
-   "status": "self_rendered",
-   "block_index": 751
-  },
-  {
    "reference": "Matthew 20:7",
    "status": "self_rendered",
    "block_index": 753
-  },
-  {
-   "reference": "Psalm 33:21",
-   "status": "self_rendered",
-   "block_index": 759
-  },
-  {
-   "reference": "Hebrews 13:6",
-   "status": "self_rendered",
-   "block_index": 765
-  },
-  {
-   "reference": "Genesis 49:19",
-   "status": "self_rendered",
-   "block_index": 770
-  },
-  {
-   "reference": "Genesis 49:19",
-   "status": "self_rendered",
-   "block_index": 772
-  },
-  {
-   "reference": "John 19:30",
-   "status": "self_rendered",
-   "block_index": 773
-  },
-  {
-   "reference": "Genesis 49:19",
-   "status": "self_rendered",
-   "block_index": 773
-  },
-  {
-   "reference": "Proverbs 27:18",
-   "status": "self_rendered",
-   "block_index": 775
-  },
-  {
-   "reference": "Proverbs 27:18",
-   "status": "self_rendered",
-   "block_index": 778
-  },
-  {
-   "reference": "Revelation 2:28",
-   "status": "self_rendered",
-   "block_index": 781
-  },
-  {
-   "reference": "Revelation 2:28",
-   "status": "self_rendered",
-   "block_index": 783
-  },
-  {
-   "reference": "Hosea 6:1",
-   "status": "self_rendered",
-   "block_index": 787
-  },
-  {
-   "reference": "Psalm 91:14",
-   "status": "self_rendered",
-   "block_index": 792
-  },
-  {
-   "reference": "Matthew 5:7",
-   "status": "self_rendered",
-   "block_index": 797
-  },
-  {
-   "reference": "James 2:13",
-   "status": "self_rendered",
-   "block_index": 799
-  },
-  {
-   "reference": "Matthew 18:32",
-   "status": "self_rendered",
-   "block_index": 800
-  },
-  {
-   "reference": "1 Corinthians 3:22-23",
-   "status": "self_rendered",
-   "block_index": 806
-  },
-  {
-   "reference": "Joel 2:25",
-   "status": "self_rendered",
-   "block_index": 808
-  },
-  {
-   "reference": "Jeremiah 15:19",
-   "status": "self_rendered",
-   "block_index": 813
-  },
-  {
-   "reference": "Jeremiah 15:19",
-   "status": "self_rendered",
-   "block_index": 815
-  },
-  {
-   "reference": "Isaiah 45:2",
-   "status": "self_rendered",
-   "block_index": 819
-  },
-  {
-   "reference": "Ecclesiastes 11:3",
-   "status": "self_rendered",
-   "block_index": 824
-  },
-  {
-   "reference": "John 15:7",
-   "status": "self_rendered",
-   "block_index": 847
-  },
-  {
-   "reference": "Mark 1:17",
-   "status": "self_rendered",
-   "block_index": 868
-  },
-  {
-   "reference": "John 16:33",
-   "status": "self_rendered",
-   "block_index": 878
-  },
-  {
-   "reference": "John 16:33",
-   "status": "self_rendered",
-   "block_index": 881
-  },
-  {
-   "reference": "John 16:33",
-   "status": "self_rendered",
-   "block_index": 882
-  },
-  {
-   "reference": "Nahum 1:13",
-   "status": "self_rendered",
-   "block_index": 889
-  },
-  {
-   "reference": "John 8:36",
-   "status": "mined",
-   "block_index": 893,
-   "source_file": "Amharic Bible 1962/2003 (UBS), NT — ebible amh"
-  },
-  {
-   "reference": "John 10:28",
-   "status": "self_rendered",
-   "block_index": 920
-  },
-  {
-   "reference": "James 1:5",
-   "status": "self_rendered",
-   "block_index": 928
-  },
-  {
-   "reference": "John 13:1",
-   "status": "self_rendered",
-   "block_index": 968
-  },
-  {
-   "reference": "John 1:51",
-   "status": "self_rendered",
-   "block_index": 1041
-  },
-  {
-   "reference": "James 5:8",
-   "status": "self_rendered",
-   "block_index": 1049
-  },
-  {
-   "reference": "James 5:8",
-   "status": "self_rendered",
-   "block_index": 1050
-  },
-  {
-   "reference": "James 5:8",
-   "status": "self_rendered",
-   "block_index": 888
-  },
-  {
-   "reference": "John 3:16",
-   "status": "self_rendered",
-   "block_index": 1094
-  },
-  {
-   "reference": "John 11:26",
-   "status": "self_rendered",
-   "block_index": 1120
-  },
-  {
-   "reference": "Hosea 2:19-20",
-   "status": "self_rendered",
-   "block_index": 1181
-  },
-  {
-   "reference": "Hebrews 10:17",
-   "status": "self_rendered",
-   "block_index": 1187
-  },
-  {
-   "reference": "Revelation 3:5",
-   "status": "self_rendered",
-   "block_index": 1192
-  },
-  {
-   "reference": "Daniel 12:13",
-   "status": "self_rendered",
-   "block_index": 1201
-  },
-  {
-   "reference": "Hosea 2:16-17",
-   "status": "self_rendered",
-   "block_index": 1207
-  },
-  {
-   "reference": "Romans 6:14",
-   "status": "self_rendered",
-   "block_index": 1209
-  },
-  {
-   "reference": "Acts 13:34",
-   "status": "self_rendered",
-   "block_index": 1212
-  },
-  {
-   "reference": "2 Samuel 23:5",
-   "status": "self_rendered",
-   "block_index": 1214
-  },
-  {
-   "reference": "1 Peter 5:6",
-   "status": "self_rendered",
-   "block_index": 1219
-  },
-  {
-   "reference": "1 Peter 5:6",
-   "status": "self_rendered",
-   "block_index": 1222
-  },
-  {
-   "reference": "John 8:36",
-   "status": "self_rendered",
-   "block_index": 1226
-  },
-  {
-   "reference": "John 16:22",
-   "status": "self_rendered",
-   "block_index": 1230
-  },
-  {
-   "reference": "John 20:19",
-   "status": "self_rendered",
-   "block_index": 1233
-  },
-  {
-   "reference": "John 16:22",
-   "status": "self_rendered",
-   "block_index": 1234
-  },
-  {
-   "reference": "Psalm 50:15",
-   "status": "self_rendered",
-   "block_index": 1236
-  },
-  {
-   "reference": "Genesis 17:7",
-   "status": "self_rendered",
-   "block_index": 1244
-  },
-  {
-   "reference": "John 3:6",
-   "status": "self_rendered",
-   "block_index": 1246
-  },
-  {
-   "reference": "Exodus 4:12",
-   "status": "self_rendered",
-   "block_index": 1250
   },
   {
    "reference": "1 Corinthians 13:1",
@@ -1048,179 +5319,9 @@
    "block_index": 1253
   },
   {
-   "reference": "Leviticus 22:11",
-   "status": "self_rendered",
-   "block_index": 1255
-  },
-  {
-   "reference": "Mark 9:41",
-   "status": "self_rendered",
-   "block_index": 1258
-  },
-  {
-   "reference": "Numbers 6:24",
-   "status": "self_rendered",
-   "block_index": 1261
-  },
-  {
-   "reference": "Psalm 37:31",
-   "status": "self_rendered",
-   "block_index": 1268
-  },
-  {
-   "reference": "Deuteronomy 1:21",
-   "status": "self_rendered",
-   "block_index": 1274
-  },
-  {
-   "reference": "Joshua 1:7",
-   "status": "self_rendered",
-   "block_index": 1279
-  },
-  {
-   "reference": "Isaiah 50:7",
-   "status": "self_rendered",
-   "block_index": 1284
-  },
-  {
-   "reference": "Matthew 27:46",
-   "status": "self_rendered",
-   "block_index": 1287
-  },
-  {
-   "reference": "John 15:2",
-   "status": "self_rendered",
-   "block_index": 1290
-  },
-  {
-   "reference": "1 Samuel 2:7",
-   "status": "self_rendered",
-   "block_index": 1296
-  },
-  {
-   "reference": "Psalm 62:1",
-   "status": "self_rendered",
-   "block_index": 1302
-  },
-  {
-   "reference": "2 Samuel 22:29",
-   "status": "self_rendered",
-   "block_index": 1307
-  },
-  {
-   "reference": "Genesis 1:3",
-   "status": "self_rendered",
-   "block_index": 1310
-  },
-  {
-   "reference": "Isaiah 65:24",
-   "status": "self_rendered",
-   "block_index": 1312
-  },
-  {
-   "reference": "1 Kings 11:39",
-   "status": "self_rendered",
-   "block_index": 1317
-  },
-  {
-   "reference": "Job 10:2",
-   "status": "self_rendered",
-   "block_index": 1319
-  },
-  {
-   "reference": "1 Kings 11:39",
-   "status": "self_rendered",
-   "block_index": 1320
-  },
-  {
-   "reference": "Romans 6:14",
-   "status": "self_rendered",
-   "block_index": 1320
-  },
-  {
-   "reference": "John 14:13",
-   "status": "self_rendered",
-   "block_index": 1322
-  },
-  {
-   "reference": "Proverbs 28:13",
-   "status": "self_rendered",
-   "block_index": 1327
-  },
-  {
-   "reference": "2 Kings 6:16",
-   "status": "self_rendered",
-   "block_index": 1333
-  },
-  {
-   "reference": "2 Kings 6:16",
-   "status": "self_rendered",
-   "block_index": 1336
-  },
-  {
-   "reference": "1 Chronicles 28:9",
-   "status": "self_rendered",
-   "block_index": 1338
-  },
-  {
-   "reference": "1 Chronicles 28:9",
-   "status": "self_rendered",
-   "block_index": 1340
-  },
-  {
-   "reference": "Matthew 7:8",
-   "status": "self_rendered",
-   "block_index": 1341
-  },
-  {
    "reference": "Genesis 18:25",
    "status": "self_rendered",
    "block_index": 1347
-  },
-  {
-   "reference": "Psalm 58:11",
-   "status": "self_rendered",
-   "block_index": 1343
-  },
-  {
-   "reference": "Job 5:19",
-   "status": "self_rendered",
-   "block_index": 1349
-  },
-  {
-   "reference": "Job 5:19",
-   "status": "self_rendered",
-   "block_index": 1352
-  },
-  {
-   "reference": "Psalm 30:5",
-   "status": "self_rendered",
-   "block_index": 1355
-  },
-  {
-   "reference": "Psalm 76:10",
-   "status": "self_rendered",
-   "block_index": 1361
-  },
-  {
-   "reference": "John 15:19",
-   "status": "self_rendered",
-   "block_index": 1363
-  },
-  {
-   "reference": "Proverbs 8:17",
-   "status": "self_rendered",
-   "block_index": 1367
-  },
-  {
-   "reference": "1 Corinthians 1:19",
-   "status": "self_rendered",
-   "block_index": 1374
-  },
-  {
-   "reference": "1 Corinthians 1:19",
-   "status": "self_rendered",
-   "block_index": 1377
   },
   {
    "reference": "1 Corinthians 3:12",
@@ -1228,74 +5329,9 @@
    "block_index": 1378
   },
   {
-   "reference": "Ezekiel 34:15",
-   "status": "self_rendered",
-   "block_index": 1380
-  },
-  {
-   "reference": "Ezekiel 34:22",
-   "status": "self_rendered",
-   "block_index": 1386
-  },
-  {
-   "reference": "Isaiah 48:10",
-   "status": "self_rendered",
-   "block_index": 1393
-  },
-  {
-   "reference": "Psalm 55:16",
-   "status": "self_rendered",
-   "block_index": 1398
-  },
-  {
-   "reference": "Psalm 55:16",
-   "status": "self_rendered",
-   "block_index": 1402
-  },
-  {
-   "reference": "Jeremiah 31:12",
-   "status": "self_rendered",
-   "block_index": 1404
-  },
-  {
-   "reference": "2 Samuel 23:5",
-   "status": "self_rendered",
-   "block_index": 1410
-  },
-  {
-   "reference": "2 Samuel 23:5",
-   "status": "self_rendered",
-   "block_index": 1414
-  },
-  {
    "reference": "Isaiah 42:6",
    "status": "self_rendered",
    "block_index": 1417
-  },
-  {
-   "reference": "1 Peter 1:25",
-   "status": "self_rendered",
-   "block_index": 1419
-  },
-  {
-   "reference": "John 15:10",
-   "status": "self_rendered",
-   "block_index": 1427
-  },
-  {
-   "reference": "Hosea 6:3",
-   "status": "self_rendered",
-   "block_index": 1432
-  },
-  {
-   "reference": "Hosea 1:7",
-   "status": "self_rendered",
-   "block_index": 1443
-  },
-  {
-   "reference": "Hosea 1:10",
-   "status": "self_rendered",
-   "block_index": 1463
   },
   {
    "reference": "Luke 24:32",
@@ -1303,69 +5339,9 @@
    "block_index": 1485
   },
   {
-   "reference": "Acts 16:31",
-   "status": "self_rendered",
-   "block_index": 1495
-  },
-  {
-   "reference": "James 1:12",
-   "status": "self_rendered",
-   "block_index": 1506
-  },
-  {
-   "reference": "Amos 9:9",
-   "status": "self_rendered",
-   "block_index": 1558
-  },
-  {
-   "reference": "Judges 13:23",
-   "status": "self_rendered",
-   "block_index": 1567
-  },
-  {
-   "reference": "John 16:14",
-   "status": "self_rendered",
-   "block_index": 1591
-  },
-  {
-   "reference": "John 12:32",
-   "status": "self_rendered",
-   "block_index": 1621
-  },
-  {
-   "reference": "Micah 5:7",
-   "status": "self_rendered",
-   "block_index": 1626
-  },
-  {
-   "reference": "John 16:13",
-   "status": "self_rendered",
-   "block_index": 1632
-  },
-  {
-   "reference": "Mark 16:7",
-   "status": "self_rendered",
-   "block_index": 1637
-  },
-  {
-   "reference": "John 6:57",
-   "status": "self_rendered",
-   "block_index": 1690
-  },
-  {
-   "reference": "John 14:19",
-   "status": "self_rendered",
-   "block_index": 1696
-  },
-  {
    "reference": "Luke 21:19",
    "status": "self_rendered",
    "block_index": 1738
-  },
-  {
-   "reference": "1 John 3:2",
-   "status": "self_rendered",
-   "block_index": 1761
   },
   {
    "reference": "1 John 1:7",
@@ -1373,84 +5349,9 @@
    "block_index": 1768
   },
   {
-   "reference": "Luke 18:14",
-   "status": "self_rendered",
-   "block_index": 1826
-  },
-  {
-   "reference": "Luke 18:13",
-   "status": "self_rendered",
-   "block_index": 1828
-  },
-  {
-   "reference": "John 14:14",
-   "status": "self_rendered",
-   "block_index": 1870
-  },
-  {
-   "reference": "Haggai 2:19",
-   "status": "self_rendered",
-   "block_index": 1904
-  },
-  {
-   "reference": "John 16:20",
-   "status": "self_rendered",
-   "block_index": 1946
-  },
-  {
-   "reference": "Proverbs 10:9",
-   "status": "self_rendered",
-   "block_index": 1978
-  },
-  {
    "reference": "1 Peter 3:13",
    "status": "self_rendered",
    "block_index": 1981
-  },
-  {
-   "reference": "Psalm 16:8",
-   "status": "self_rendered",
-   "block_index": 1983
-  },
-  {
-   "reference": "Psalm 16:8",
-   "status": "self_rendered",
-   "block_index": 1985
-  },
-  {
-   "reference": "Ezekiel 34:25",
-   "status": "self_rendered",
-   "block_index": 1988
-  },
-  {
-   "reference": "Psalm 127:2",
-   "status": "self_rendered",
-   "block_index": 1991
-  },
-  {
-   "reference": "Psalm 91:4",
-   "status": "self_rendered",
-   "block_index": 1993
-  },
-  {
-   "reference": "Isaiah 33:16",
-   "status": "self_rendered",
-   "block_index": 2000
-  },
-  {
-   "reference": "Isaiah 33:16",
-   "status": "self_rendered",
-   "block_index": 2005
-  },
-  {
-   "reference": "Isaiah 33:16",
-   "status": "self_rendered",
-   "block_index": 2006
-  },
-  {
-   "reference": "Isaiah 43:2",
-   "status": "self_rendered",
-   "block_index": 2008
   },
   {
    "reference": "Daniel 3:27",
@@ -1458,79 +5359,9 @@
    "block_index": 2011
   },
   {
-   "reference": "Psalm 29:11",
-   "status": "self_rendered",
-   "block_index": 2014
-  },
-  {
-   "reference": "John 12:26",
-   "status": "self_rendered",
-   "block_index": 2019
-  },
-  {
-   "reference": "Mark 9:23",
-   "status": "self_rendered",
-   "block_index": 2025
-  },
-  {
-   "reference": "Exodus 23:22",
-   "status": "self_rendered",
-   "block_index": 2032
-  },
-  {
-   "reference": "Psalm 37:3",
-   "status": "self_rendered",
-   "block_index": 2038
-  },
-  {
-   "reference": "Psalm 37:3",
-   "status": "self_rendered",
-   "block_index": 2042
-  },
-  {
-   "reference": "Isaiah 30:15",
-   "status": "self_rendered",
-   "block_index": 2044
-  },
-  {
    "reference": "Psalm 46:10",
    "status": "self_rendered",
    "block_index": 2044
-  },
-  {
-   "reference": "Zechariah 14:7",
-   "status": "self_rendered",
-   "block_index": 2051
-  },
-  {
-   "reference": "Revelation 21:5",
-   "status": "self_rendered",
-   "block_index": 2057
-  },
-  {
-   "reference": "Revelation 21:5",
-   "status": "self_rendered",
-   "block_index": 2060
-  },
-  {
-   "reference": "Isaiah 2:4",
-   "status": "self_rendered",
-   "block_index": 2062
-  },
-  {
-   "reference": "Joshua 17:18",
-   "status": "self_rendered",
-   "block_index": 2067
-  },
-  {
-   "reference": "Romans 6:14",
-   "status": "self_rendered",
-   "block_index": 2070
-  },
-  {
-   "reference": "1 Thessalonians 4:17",
-   "status": "self_rendered",
-   "block_index": 2072
   },
   {
    "reference": "Romans 8:35",
@@ -1538,64 +5369,9 @@
    "block_index": 2074
   },
   {
-   "reference": "Isaiah 31:5",
-   "status": "self_rendered",
-   "block_index": 2078
-  },
-  {
-   "reference": "Psalm 34:20",
-   "status": "self_rendered",
-   "block_index": 2084
-  },
-  {
-   "reference": "Psalm 34:19",
-   "status": "self_rendered",
-   "block_index": 2086
-  },
-  {
-   "reference": "Psalm 34:20",
-   "status": "self_rendered",
-   "block_index": 2086
-  },
-  {
-   "reference": "Isaiah 51:12-13",
-   "status": "self_rendered",
-   "block_index": 2090
-  },
-  {
-   "reference": "Isaiah 51:13",
-   "status": "self_rendered",
-   "block_index": 2093
-  },
-  {
-   "reference": "Micah 7:19",
-   "status": "self_rendered",
-   "block_index": 2095
-  },
-  {
-   "reference": "Micah 7:19",
-   "status": "self_rendered",
-   "block_index": 2098
-  },
-  {
-   "reference": "Micah 7:19",
-   "status": "self_rendered",
-   "block_index": 2099
-  },
-  {
    "reference": "John 8:44",
    "status": "self_rendered",
    "block_index": 2117
-  },
-  {
-   "reference": "Acts 1:11",
-   "status": "self_rendered",
-   "block_index": 1982
-  },
-  {
-   "reference": "John 13:1",
-   "status": "self_rendered",
-   "block_index": 2162
   }
  ]
 }

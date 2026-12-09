@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
 	GIFT_NAME_MAX,
+	giftIsWrapped,
 	GIFT_NOTE_MAX,
 	cleanGiftName,
 	cleanGiftNote,
@@ -209,5 +210,22 @@ describe('the gift landing page (source guard)', () => {
 	it('keeps the name and note out of <title> and meta tags, and is noindex', () => {
 		expect(head).not.toMatch(/gift[!?]*\.(name|note)|fromLine|noteHeading/);
 		expect(head).toContain('<meta name="robots" content="noindex" />');
+	});
+});
+
+describe('giftIsWrapped', () => {
+	const on = (m: number, d: number, y = 2026) => new Date(y, m - 1, d, 12);
+	it('wraps a gift from Advent Sunday through Christmastide', () => {
+		expect(giftIsWrapped(on(11, 28), 'western')).toBe(false);
+		expect(giftIsWrapped(on(11, 29), 'western')).toBe(true);
+		expect(giftIsWrapped(on(12, 25), 'western')).toBe(true);
+		expect(giftIsWrapped(on(1, 5, 2027), 'western')).toBe(true);
+		expect(giftIsWrapped(on(1, 7, 2027), 'western')).toBe(false);
+		expect(giftIsWrapped(on(4, 1, 2027), 'western')).toBe(false);
+	});
+	it('keeps an Orthodox parcel wrapped until Theophany', () => {
+		expect(giftIsWrapped(on(11, 20), 'orthodox')).toBe(false);
+		expect(giftIsWrapped(on(1, 10, 2027), 'orthodox')).toBe(true);
+		expect(giftIsWrapped(on(1, 25, 2027), 'orthodox')).toBe(false);
 	});
 });

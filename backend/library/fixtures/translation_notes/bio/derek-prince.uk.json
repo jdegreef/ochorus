@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "derek-prince",
+ "language": "uk",
+ "job_issue": 8888,
+ "references": [
+  {
+   "reference": "Galatians 3:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Exodus 19:6",
+   "status": "self_rendered"
+  }
+ ]
+}

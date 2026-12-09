@@ -169,5 +169,36 @@
   "cta_path": "books",
   "signoff": "Благодать і мир вам,",
   "signature": "Команда Ochorus"
+ },
+ "weekly_recap": {
+  "subject": "Ваш тиждень на Ochorus",
+  "preheader": "Ваш тиждень читання і що почитати далі.",
+  "heading": "Ваш тиждень на Ochorus",
+  "greeting": "Вітаємо, {name}!",
+  "paragraphs": [
+   "Ось ваш тиждень читання."
+  ],
+  "cta_label": "Переглянути бібліотеку",
+  "cta_path": "books",
+  "signoff": "Благодать і мир вам,",
+  "signature": "Команда Ochorus",
+  "quiet_subject": "Що почитати цього тижня",
+  "quiet_preheader": "Кілька книжок для спокійної хвилини.",
+  "quiet_heading": "На тиждень, що настає",
+  "quiet_text": "Цей тиждень був тихим, і це нормально. Ось дещо для вас, коли знайдеться хвилинка.",
+  "weekdays": "П|В|С|Ч|П|С|Н",
+  "goal_line": "Днів читання: {count} із {goal}",
+  "goal_met": "Ви досягли своєї мети на тиждень.",
+  "streak_line": "Днів поспіль: {streak}",
+  "read_heading": "Що ви прочитали",
+  "finished_line": "Ви дочитали «{title}».",
+  "milestone_line": "Важлива віха — дочитаних книжок: {count}",
+  "next_heading": "Ваш наступний крок",
+  "continue_label": "Продовжити з розділу {chapter}",
+  "series_label": "Читати наступний том",
+  "plan_label": "Продовжити план",
+  "suggest_label": "Почати читати",
+  "new_heading": "Нове мовою «{language}»",
+  "suggest_heading": "Книжки, які варто спробувати"
  }
 }

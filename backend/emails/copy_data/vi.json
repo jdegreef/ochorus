@@ -169,5 +169,36 @@
   "cta_path": "books",
   "signoff": "Ân điển và bình an,",
   "signature": "Đội ngũ Ochorus"
+ },
+ "weekly_recap": {
+  "subject": "Tuần của bạn trên Ochorus",
+  "preheader": "Tuần đọc sách của bạn, và điều gì để đọc tiếp.",
+  "heading": "Tuần của bạn trên Ochorus",
+  "greeting": "Chào {name},",
+  "paragraphs": [
+   "Đây là tuần đọc sách của bạn."
+  ],
+  "cta_label": "Khám phá thư viện",
+  "cta_path": "books",
+  "signoff": "Ân điển và bình an,",
+  "signature": "Đội ngũ Ochorus",
+  "quiet_subject": "Điều gì đó để đọc tuần này",
+  "quiet_preheader": "Vài cuốn sách cho lúc bạn có chút thời gian yên tĩnh.",
+  "quiet_heading": "Cho tuần sắp tới",
+  "quiet_text": "Tuần này là một tuần yên ắng, và điều đó không sao cả. Đây là điều gì đó để bạn đọc khi có chút thời gian.",
+  "weekdays": "T2|T3|T4|T5|T6|T7|CN",
+  "goal_line": "Số ngày đã đọc: {count}/{goal}",
+  "goal_met": "Bạn đã đạt mục tiêu tuần này.",
+  "streak_line": "Số ngày liên tiếp: {streak}",
+  "read_heading": "Bạn đã đọc",
+  "finished_line": "Bạn đã đọc xong *{title}*.",
+  "milestone_line": "Một cột mốc — số sách đã đọc xong: {count}",
+  "next_heading": "Bước tiếp theo của bạn",
+  "continue_label": "Đọc tiếp từ chương {chapter}",
+  "series_label": "Đọc tập tiếp theo",
+  "plan_label": "Tiếp tục kế hoạch",
+  "suggest_label": "Bắt đầu đọc",
+  "new_heading": "Mới bằng {language}",
+  "suggest_heading": "Sách nên thử đọc"
  }
 }

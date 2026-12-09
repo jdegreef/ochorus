@@ -46,23 +46,34 @@ import {
 	type Hub
 } from '$lib/library-public';
 import { hubPath } from '$lib/hubs';
+import {
+	bookEraPath,
+	bookTraditionPath,
+	eraBooks,
+	erasWithBooks,
+	traditionBooks,
+	traditionsWithBooks
+} from '$lib/bookHubs';
 import { locales } from '$lib/paraglide/runtime';
 import { ADVERTISED_LOCALES, UNADVERTISED_LOCALES } from '$lib/advertised-locales';
 import { ERAS, eraOf } from '$lib/eras';
 import { shareImage } from '$lib/coverArt';
-import { absUrl } from '$lib/seo';
+import { absUrl, hreflangTag, MODERN_EDITIONS_INDEXED } from '$lib/seo';
 import { xmlEscape } from '$lib/xml';
 import { ORIGINALS_PATH, ORIGINALS_SLUG, hasBylinePage } from '$lib/originals';
 import { BIBLE_PATH, BIBLE_SERIES, BIBLE_STORY_PATH, bibleIn, isBibleBook } from '$lib/bible';
+import { BIBLE_PATHS, bibleStartPath } from '$lib/bibleHub';
 import { OWB_PATH } from '$lib/openWordBible';
 import { ADVENT_PLAN } from '$lib/advent';
 import { FOR_INDEX, FOR_LINKS, FOR_LOCALES, forPath } from '$lib/forLinks';
+import { NEW_FAITH_PATH, newFaithIn } from '$lib/newFaithLocales';
 import { AUDIENCE_HUBS } from '$lib/audienceHub';
 import { hubLanguages } from '$lib/audienceHubData';
 import { APP_ONLY } from '$lib/robots';
 import { withTrailingSlash } from '$lib/href';
 import { chapterSegment, modernChapterPath } from '$lib/reading-schema';
 import { GLOSSARY_TERMS, glossaryHref } from '$lib/glossary';
+import { sermonsOnBooks, sermonsOnPath } from '$lib/sermonsOn';
 
 /** Locale-prefixed absolute URL ('' prefix for the default locale, en). */
 export const loc = (locale: string, path: string) =>
@@ -70,12 +81,12 @@ export const loc = (locale: string, path: string) =>
 
 /**
  * Whether a non-English edition's chapter pages are offered to search engines:
- * a reviewed translation or a work written in that language, never an
- * unreviewed AI translation (see `chapterSlices` in build()). Absent
- * `source_type` reads as unreviewed. English editions are always offered.
+ * a work written in that language, never an AI translation (see `chapterSlices`
+ * in build()). Absent `source_type` reads as a translation. English editions
+ * are always offered.
  */
 export const advertisesChapters = (b: { source_type?: string | null }): boolean =>
-	b.source_type === 'ai_reviewed' || b.source_type === 'public_domain';
+	b.source_type === 'public_domain';
 
 /**
  * The newest of `dates` (ISO strings sort chronologically), or undefined.
@@ -136,7 +147,7 @@ export interface Entry {
  */
 export function urlXml(entry: Entry, only?: string): string {
 	const alts = [...entry.byLocale.entries()]
-		.map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${loc(l, p)}"/>`)
+		.map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${hreflangTag(l)}" href="${loc(l, p)}"/>`)
 		.join('\n');
 	// x-default follows the head-tag convention (PR #209): the English URL when
 	// the work exists in English, else the first available language.
@@ -243,38 +254,59 @@ export interface SitemapData {
  * `updated_at`, so a corrected edition asks for a recrawl of its first page.
  * If Search Console shows these indexing well, widening the rule (chapter 2,
  * the longest chapters) is a change to `openings` alone. English editions, plus
- * a translated edition once it is reviewed (see `chapterSlices` in build()).
+ * an edition written in its own language (see `chapterSlices` in build()).
  *
- * THE MODERN ENGLISH EDITION IS LISTED WHOLE (`modern`), once reviewed. The
- * reasoning above is about public-domain text that older libraries already
- * serve, which Google reads as duplicates; the modern edition is Ochorus's own
- * wording, so every chapter of it is a page only this site has.
+ * THE MODERN ENGLISH EDITION CAN BE LISTED WHOLE (`modern`), behind
+ * `MODERN_EDITIONS_INDEXED`. The reasoning above is about public-domain text
+ * that older libraries already serve, which Google reads as duplicates; the
+ * modern edition is Ochorus's own wording, so every chapter of it is a page only
+ * this site has — but it is AI-rewritten, so it is off for now.
  *
  * THE BIBLE IS LISTED WHOLE TOO (`bible`): "Psalm 23", "John 3" and
  * "Romans 8" are searched for by the chapter, not the book, so a Bible
  * chapter is the landing page — and the Open Word Bible's wording is a new
  * translation few other sites carry, not the duplicate pile above. Each
  * book's opening (its introduction) stays in `chapters`, so no URL is listed
- * twice. English only, like the books.
+ * twice. Every advertised language whose Bible has shipped, reviewed or not:
+ * past the introduction the text is the Open Word Bible's own translation, not
+ * an AI rendering of ours (see the `byBibleChapter` loop in build()).
  *
  * The remaining order is DELIBERATELY not the reader-facing nav order
  * (`$lib/contentNav`). It answers a crawl/coverage question, not "what order
  * does a reader meet these in", so it does not track nav/footer/palette (F2).
  */
 export const sections = (): string[] => [
-	'books',
+	...localeChildren('books'),
 	'chapters',
-	'bible',
+	...localeChildren('bible'),
 	'modern',
 	'guides',
-	'sermons',
-	'authors',
+	...localeChildren('sermons'),
+	...localeChildren('authors'),
 	'scripture',
 	'quotes',
 	'glossary',
 	'articles',
 	'pages'
 ];
+
+/**
+ * The sections split ONE CHILD PER LANGUAGE (`books-es`, `sermons-sw`, …).
+ *
+ * Search Console reports submitted-vs-indexed per sitemap, so a `books` child
+ * mixing every language can't say whether the Spanish shelf is indexing, or
+ * whether a go-live or a batch of reviews moved anything. These four are the
+ * types every advertised language carries in volume. Each URL still lists its
+ * full alternate set (see `urlXml`'s `only`), so the split narrows what a file
+ * CLAIMS, never the hreflang. A language with no rows of a type gets no child:
+ * the index lists only non-empty sections.
+ */
+export const PER_LOCALE_SECTIONS = ['books', 'bible', 'sermons', 'authors'] as const;
+type PerLocaleSection = (typeof PER_LOCALE_SECTIONS)[number];
+
+const localeChildren = (type: PerLocaleSection): string[] => ADVERTISED_LOCALES.map((l) => `${type}-${l}`);
+
+const PER_LOCALE_RE = new RegExp(`^(${PER_LOCALE_SECTIONS.join('|')})-(.+)$`);
 
 /**
  * How many citing passages a chapter-level scripture page needs before the
@@ -295,13 +327,15 @@ export function sectionEntries(data: SitemapData, section: string): Entry[] | nu
 		if (!(ADVERTISED_LOCALES as readonly string[]).includes(locale)) return null;
 		return data.chapters.filter((e) => e.byLocale.has(locale));
 	}
-	if (section === 'books') return data.books;
+	const split = section.match(PER_LOCALE_RE);
+	if (split) {
+		const [, type, locale] = split as unknown as [string, PerLocaleSection, string];
+		if (!(ADVERTISED_LOCALES as readonly string[]).includes(locale)) return null;
+		return data[type].filter((e) => e.byLocale.has(locale));
+	}
 	if (section === 'chapters') return data.openings;
-	if (section === 'bible') return data.bible;
 	if (section === 'modern') return data.modern;
 	if (section === 'guides') return data.guides;
-	if (section === 'sermons') return data.sermons;
-	if (section === 'authors') return data.authors;
 	if (section === 'scripture') return data.scripture;
 	if (section === 'quotes') return data.quotes;
 	if (section === 'glossary') return data.glossary;
@@ -312,7 +346,7 @@ export function sectionEntries(data: SitemapData, section: string): Entry[] | nu
 
 /** The locale a section's rows are restricted to, if it is a per-locale one. */
 export const sectionLocale = (section: string): string | undefined =>
-	section.match(/^chapters-(.+)$/)?.[1];
+	section.match(/^chapters-(.+)$/)?.[1] ?? section.match(PER_LOCALE_RE)?.[2];
 
 async function build(): Promise<SitemapData> {
 	// Per-locale content: a language with no row simply doesn't have the page
@@ -373,13 +407,8 @@ async function build(): Promise<SitemapData> {
 	const audienceLanguages = await hubLanguages();
 	// The Modern English edition's own rows — the list its route's entry
 	// generator builds from, so every advertised modern chapter is a built page.
-	// Only REVIEWED editions: a modern edition is AI-rewritten text, and an
-	// unreviewed one is offered to Google on the same terms as an unreviewed
-	// translation — not at all. `approve_translation <slug> --language
-	// en-modern` is what lists it. (Absent `source_type` reads as unreviewed.)
-	const modernBooks = (await listBooks(MODERN_EDITION).catch(() => [])).filter(
-		(b) => b.source_type === 'ai_reviewed'
-	);
+	// Only while `MODERN_EDITIONS_INDEXED` is on.
+	const modernBooks = MODERN_EDITIONS_INDEXED ? await listBooks(MODERN_EDITION).catch(() => []) : [];
 	// The leader's guides: each young-reader hub's `leader_guides`, in every
 	// advertised locale the hub has something in. The English ones are exactly
 	// the guide route's entries; a translated one is built because its book
@@ -555,6 +584,13 @@ async function build(): Promise<SitemapData> {
 	pages.push({ byLocale: new Map(FOR_LOCALES.map((l) => [l, FOR_INDEX])) });
 	for (const link of FOR_LINKS) pages.push({ byLocale: new Map(FOR_LOCALES.map((l) => [l, forPath(link.slug)])) });
 
+	// New to the Faith ($lib/newFaith), in each advertised language it is
+	// written in. Undated, like the "Ochorus for …" pages: its words live in the
+	// frontend, and the works it links to are dated on their own pages.
+	const newFaithLocales = ADVERTISED_LOCALES.filter(newFaithIn);
+	if (newFaithLocales.length)
+		pages.push({ byLocale: new Map(newFaithLocales.map((l) => [l, `${NEW_FAITH_PATH}/`])) });
+
 	// The house imprint's shelf, in each advertised locale that has one of its
 	// books (no English fallback, so an empty locale has no page to list).
 	const originalsIn = advertisedSlices
@@ -602,6 +638,11 @@ async function build(): Promise<SitemapData> {
 		// The Bible in story order ($lib/bibleStory), wherever the hub is: the
 		// hub links it. Undated, for the same reason: its prose is its own.
 		pages.push({ byLocale: new Map(bibleLocales.map(([l]) => [l, `${BIBLE_STORY_PATH}/`])) });
+		// Each "Where to start" path's own page ($lib/bibleHub), wherever the hub
+		// is: the hub's path chips link them. Undated, like the story.
+		for (const p of BIBLE_PATHS) {
+			pages.push({ byLocale: new Map(bibleLocales.map(([l]) => [l, bibleStartPath(p.slug)])) });
+		}
 	}
 
 	// The young-reader hubs, in each advertised locale where the hub has
@@ -741,6 +782,25 @@ async function build(): Promise<SitemapData> {
 		});
 	}
 
+	// Book hubs (/books/tradition/<slug>/, /books/era/<era>/): in each locale
+	// where the hub clears $lib/bookHubs' floor on that locale's own books — the
+	// rule the routes and every link to them apply. Dated by the newest book.
+	const bookHubs = new Map<string, Entry>();
+	const addBookHub = (path: string, locale: string, listed: { updated_at?: string }[]) => {
+		let e = bookHubs.get(path);
+		if (!e) bookHubs.set(path, (e = { byLocale: new Map() }));
+		e.byLocale.set(locale, path);
+		const lm = newest(listed.map((b) => b.updated_at));
+		if (lm) (e.lastmods ??= new Map()).set(locale, lm);
+	};
+	for (const x of advertisedSlices) {
+		for (const h of traditionsWithBooks(x.hubs, x.books))
+			addBookHub(bookTraditionPath(h.slug), x.locale, traditionBooks(h, x.books));
+		for (const era of erasWithBooks(x.books))
+			addBookHub(bookEraPath(era), x.locale, eraBooks(era, x.books));
+	}
+	pages.push(...bookHubs.values());
+
 	// Books / sermons / topics / plans: one entry per work, listing only the
 	// locales that actually have that work. Detail pages canonicalize to a
 	// trailing slash (prerendered as directory indexes; the static host serves
@@ -801,6 +861,22 @@ async function build(): Promise<SitemapData> {
 			return photo ? absUrl(photo) : null;
 		}
 	);
+	// "Sermons on <book>" (/sermons/on/<book>/): each locale where enough of its
+	// own sermons preach from the book — the route's floor, so every URL here
+	// is a page the build made. Dated by the newest sermon it lists.
+	const byBook = new Map<number, Entry>();
+	for (const slice of advertisedSlices) {
+		for (const position of sermonsOnBooks(slice.sermons)) {
+			let e = byBook.get(position);
+			if (!e) byBook.set(position, (e = { byLocale: new Map() }));
+			e.byLocale.set(slice.locale, sermonsOnPath(position)!);
+			const lm = newest(
+				slice.sermons.filter((s) => s.scripture_book_order === position).map((s) => s.updated_at)
+			);
+			if (lm) (e.lastmods ??= new Map()).set(slice.locale, lm);
+		}
+	}
+	sermons.push(...byBook.values());
 	// A shelf below the API's works floor in a locale is served but noindexed
 	// there (`indexable`, see the topic page), so it is not promised here.
 	pages.push(
@@ -897,15 +973,12 @@ async function build(): Promise<SitemapData> {
 		}))
 	];
 
-	// Chapter pages: English, plus every OTHER edition a person has stood
-	// behind — reviewed (`ai_reviewed`, set only by `approve_translation`) or
-	// written in its language (`public_domain`). An unreviewed AI translation's
-	// chapters are not promised: offering ~2,000 of them is what Google's
-	// scaled-content policy is written against, and the risk lands on the whole
-	// locale, book pages included. They still prerender, link and read. So each
-	// approval moves that one edition's chapters into the sitemap (and its
-	// chapter pages' hreflang) — gated per edition, not per locale. The review
-	// state stays admin-only: nothing here reaches a reader.
+	// Chapter pages: English, plus every OTHER edition written in its language
+	// (`public_domain`). An AI translation's chapters are not promised: offering
+	// tens of thousands of them is what Google's scaled-content policy is written
+	// against, and the risk lands on the whole locale, book pages included. They
+	// still prerender, link and read. (Founder decision 2026-12-07: keep this as
+	// it was when the review state went; opening it up is an SEO call of its own.)
 	const chapterSlices = advertisedSlices.map((x) =>
 		x.locale === 'en' ? x : { ...x, books: x.books.filter(advertisesChapters) }
 	);
@@ -938,9 +1011,16 @@ async function build(): Promise<SitemapData> {
 	}
 
 	// The Bible's chapters (see sections()): its books by their series, past the
-	// opening chapter `openings` already lists.
+	// opening chapter `openings` already lists. From `advertisedSlices`, NOT the
+	// gated `chapterSlices`: a translated Bible book is marked
+	// `ai_translation` because its introduction (chapter 1, which stays gated in
+	// `openings`) was written with AI, but every chapter after it is the Open Word
+	// Bible's own published text in that language (CC0), not an AI translation of
+	// anything. So "Salmo 23" is advertised in every language whose Bible shipped.
+	// The chapter page's hreflang follows the same rule (backend
+	// `serializers._book_languages`).
 	const byBibleChapter = new Map<string, Entry>();
-	for (const slice of chapterSlices) {
+	for (const slice of advertisedSlices) {
 		for (const b of slice.books) {
 			if (!isBibleBook(b)) continue;
 			for (let order = 2; order <= b.chapter_count; order++) {
@@ -981,7 +1061,7 @@ async function build(): Promise<SitemapData> {
 		chapters: [...byChapter.values()],
 		openings: [...byOpening.values()],
 		// Every chapter of the Bible's books after their opening, in each
-		// advertised locale whose Bible has it (English today), dated per edition.
+		// advertised locale whose Bible has it, dated per edition.
 		bible: [...byBibleChapter.values()],
 		// EVERY modern chapter, not just the opening: this is the text no other
 		// library carries, so it is not the duplicate pile the original chapters

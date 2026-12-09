@@ -25,7 +25,7 @@
 	 * A book series as a browse card — the Topics/Plans `ShelfCard`, so the
 	 * /series index reads as a sibling of those two shelves, and the Books page's
 	 * Book Series rail shows the same card a reader then meets on the index.
-	 * `compact` is the rail's form: no description, and an <h3> title because
+	 * `compact` is the rail's form: a shorter description, and an <h3> title because
 	 * the rail sits under its own "Book Series" <h2>; the index's cards sit
 	 * directly under the page <h1>.
 	 *
@@ -153,8 +153,7 @@
 	action={hasAction || (!compact && companion) ? footer : undefined}
 >
 	{#snippet aside()}
-		{series.book_count}
-		{i18n.tn(series.book_count, 'common.bookOne', 'common.bookMany')}
+		{i18n.count(series.book_count, 'common.bookOne', 'common.bookMany')}
 	{/snippet}
 	{#if series.tagline}
 		<!-- The series' promise, as its page leads with it. -->
@@ -176,8 +175,16 @@
 				>{/each}
 		</p>
 	{/if}
-	{#if !compact && series.description}
-		<p class="shelf-card-desc series-desc mt-1.5 text-small text-muted" dir="auto">
+	{#if series.description}
+		<!-- The rail's card keeps the opening of the blurb too (three lines, not
+		     five): with only a name and a promise line, a series with no
+		     subtitle or age range sat as a tall blank card beside its
+		     neighbours. -->
+		<p
+			class="shelf-card-desc series-desc mt-1.5 text-small text-muted"
+			class:compact
+			dir="auto"
+		>
 			{series.description}
 		</p>
 	{/if}
@@ -222,13 +229,16 @@
 	{/if}
 	{#if next}
 		<a class="btn btn-sm btn-ghost max-w-full" href={localizeHref(`/books/${next.book.slug}`)}>
-			{#if continuing}
-				{t('plans.continue')}
-			{:else if nextTitle}
-				{t('author.startWith')}
-			{:else}
-				{t('book.beginReading')}
-			{/if}
+			<!-- The verb holds its line; the title gives way (truncates) on a phone. -->
+			<span class="shrink-0 whitespace-nowrap">
+				{#if continuing}
+					{t('plans.continue')}
+				{:else if nextTitle}
+					{t('author.startWith')}
+				{:else}
+					{t('book.beginReading')}
+				{/if}
+			</span>
 			{#if nextTitle}<span class="truncate" dir="auto">{nextTitle}</span>{/if}
 		</a>
 	{:else if hasAction}
@@ -251,6 +261,10 @@
 	.series-desc {
 		-webkit-line-clamp: 5;
 		line-clamp: 5;
+	}
+	.series-desc.compact {
+		-webkit-line-clamp: 3;
+		line-clamp: 3;
 	}
 	/* The book list: a disclosure in the card's foot (outside the card's own
 	   link), each title its own link, with a dot for where the reader is. */

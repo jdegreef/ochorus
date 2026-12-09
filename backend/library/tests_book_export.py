@@ -131,17 +131,23 @@ class EpubTests(TestCase):
         self.assertIn("public domain", colophon)
         self.assertIn("https://ochorus.test/books/pilot-book/", colophon)
         self.assertNotIn("AI translation", colophon)
+        # The book closes on the house mark, inline, and the manifest says so
+        # (EPUB 3 wants properties="svg" on a document holding inline SVG).
+        self.assertIn('<p class="mark"><svg xmlns="http://www.w3.org/2000/svg"', colophon)
+        opf = z.read("OEBPS/content.opf").decode()
+        self.assertIn('href="colophon.xhtml" media-type="application/xhtml+xml" properties="svg"', opf)
+        self.assertNotIn('href="title.xhtml" media-type="application/xhtml+xml" properties="svg"', opf)
         self.assertIn("Pilot &amp; Book", z.read("OEBPS/content.opf").decode())
         ochorus = z.read("OEBPS/about-ochorus.xhtml").decode()
         self.assertIn("About Ochorus", ochorus)
         self.assertIn('href="https://ochorus.test/"', ochorus)
 
-    def test_an_unreviewed_translation_says_so(self):
-        self.book.source_type = Book.SourceType.AI_UNREVIEWED
+    def test_a_translation_is_credited_as_one(self):
+        self.book.source_type = Book.SourceType.AI_TRANSLATION
         self.book.save()
         z = self._zip(self._get())
         colophon = z.read("OEBPS/colophon.xhtml").decode()
-        self.assertIn("awaiting review", colophon)
+        self.assertNotIn("awaiting review", colophon)  # no review state any more
         # Its words are new: only the original is public domain.
         self.assertIn("original text of this book is in the public domain", colophon)
         self.assertNotIn("The text of this book is in the public domain", colophon)
@@ -161,7 +167,7 @@ class EpubTests(TestCase):
         self.assertIn("This edition was prepared by Ochorus", colophon)
         self.assertIn("<dc:rights>© A. Writer.", opf)
         # And its translation: new words, still not public domain.
-        self.book.source_type = Book.SourceType.AI_UNREVIEWED
+        self.book.source_type = Book.SourceType.AI_TRANSLATION
         self.book.save()
         colophon = self._zip(self._get()).read("OEBPS/colophon.xhtml").decode()
         self.assertNotIn("public domain", colophon)
@@ -282,11 +288,11 @@ class EpubTests(TestCase):
         # The Open Word Bible is a byline, not a person: no About the Author,
         # but a page about the translation in its place, and a colophon that
         # credits its licence rather than calling the edition Ochorus's
-        # translation awaiting a native speaker's review.
+        # translation.
         imprint = self.book.author
         imprint.slug, imprint.name, imprint.is_imprint = "open-word-bible", "Open Word Bible", True
         imprint.save()
-        self.book.source_type = Book.SourceType.AI_UNREVIEWED
+        self.book.source_type = Book.SourceType.AI_TRANSLATION
         self.book.attribution = "Scripture from the Open Word Bible: dedicated to the public domain under CC0 1.0."
         self.book.save()
         z = self._zip(self._get())

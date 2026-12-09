@@ -1,0 +1,9 @@
+{
+ "why": "A stray space inside a verse range in the English Key Teachings of Watchman Nee (chapter Authority and Submission, \"1 Timothy 5:19– 20\"), found while translating it to Japanese (job #10440); the Swahili edition carried it too.",
+ "replacements": [
+  [
+   "5:19– 20",
+   "5:19–20"
+  ]
+ ]
+}

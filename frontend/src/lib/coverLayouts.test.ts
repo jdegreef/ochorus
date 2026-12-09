@@ -7,7 +7,9 @@ import {
 	COVER_HUE_IDS,
 	TYPE_TOP,
 	COVER_LAYOUT_IDS,
+	DRAWN_GROUND_LAYOUTS,
 	coverLayoutFor,
+	groundQuery,
 	layoutKey
 } from './coverLayouts';
 import { BOOK_STYLE } from './coverStyles';
@@ -223,7 +225,9 @@ describe('young-reader editions are framed in every language', () => {
 	// work (the sibling-editions convention). Its English wears a designed or
 	// drawn cover, framed with its edition line; its translations may wear a
 	// painted ground, and without a BOOK_LAYOUT pin they took the adult author's
-	// layout, so one work came out in two looks (2026-11-01).
+	// layout, so one work came out in two looks (2026-11-01). A series look
+	// keyed by slug in BOOK_LAYOUT (Straight Talk's `teenposter`, 2026-12) is
+	// the same in every language, so it passes too.
 	const rows = allBookRows();
 	const works = new Set(rows.map((b) => b.slug));
 	const young = rows.filter((b) => {
@@ -236,9 +240,34 @@ describe('young-reader editions are framed in every language', () => {
 	});
 
 	it.each(young.map((b) => [`${b.slug}.${b.language}`, b] as const))('%s is framed', (_key, b) => {
+		if (BOOK_LAYOUT[b.slug]?.layout === 'teenposter') return;
 		expect(
 			coverLayoutFor(b.author[0], null, b.slug, b.title),
 			`${b.slug}: pin it to null in coverLayouts.BOOK_LAYOUT`
 		).toBeNull();
+	});
+});
+
+describe('groundQuery', () => {
+	it('keys a drawn ground by its layout and hue', () => {
+		expect(groundQuery(BOOK_LAYOUT['devoted-to-prayer'])).toBe('?v=spine-teal');
+		expect(groundQuery({ layout: 'papercut', hue: 'ochre' })).toBe('?v=papercut-ochre');
+	});
+
+	it('leaves a painting and the framed composition alone', () => {
+		expect(groundQuery(null)).toBe('');
+		expect(groundQuery(AUTHOR_LAYOUT['andrew-murray'])).toBe('');
+		expect(groundQuery({ layout: 'rail', hue: 'indigo' })).toBe('');
+	});
+
+	// Every BOOK_LAYOUT entry that is not a painting's layout is a series
+	// whose ground is drawn for its type: a new series look must be keyed, or
+	// its next redesign shows the new type over a cached old ground.
+	it('covers every layout a book wears that no author wears', () => {
+		const painting = new Set(Object.values(AUTHOR_LAYOUT).map((l) => l.layout));
+		for (const l of Object.values(BOOK_LAYOUT)) {
+			if (l && !painting.has(l.layout)) expect(DRAWN_GROUND_LAYOUTS.has(l.layout), l.layout).toBe(true);
+		}
+		for (const id of DRAWN_GROUND_LAYOUTS) expect(painting.has(id), id).toBe(false);
 	});
 });

@@ -18,6 +18,7 @@ without it GET reports ``configured: false`` and POST explains what's missing.
 
 from __future__ import annotations
 
+import json
 import os
 import re
 
@@ -28,8 +29,9 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from accounts.models import AdminCapability, AdminVerb
-from accounts.permissions import allowed_languages, is_admin_user, requires
+from accounts.permissions import allowed_languages, may_queue_translations, requires
 
+from ..admin_cache import forget
 from ..audit import AdminAudited
 from ..corrections import COPYRIGHT_BLOCKED_SLUGS, RETIRED_BOOKS
 from ..job_status import cached_translation_jobs, forget_queue
@@ -51,6 +53,17 @@ from ..models import (
 GITHUB_API = os.getenv("GITHUB_API_BASE", "https://api.github.com")
 LABEL = "translation-job"
 IN_PROGRESS_LABEL = "in-progress"
+#: A job the worker takes before older ones (translation-worker, step 1).
+URGENT_LABEL = "priority:urgent"
+#: A batch id groups jobs filed together, so a worker ships them as PRs of
+#: ``per_pr`` items instead of one PR each (the founder's standing batch sizes).
+_BATCH_RE = re.compile(r"[a-z0-9][a-z0-9-]{0,47}")
+#: The worker note is instructions for one job (Bible choice, verses kept on
+#: purpose) — short, and plain text in the issue body.
+NOTE_MAX = 500
+PER_PR_MAX = 30
+# The job's JSON block in the issue body — what the worker reads.
+_BODY_JSON_RE = re.compile(r"```json\n(\{.*?\})\n```", re.S)
 # Every content type the queue can enqueue. Each ships through its own delivery
 # vehicle once translated (see ``_JOB_GUIDANCE``); the worker skill picks the
 # right one from the job type.
@@ -65,14 +78,14 @@ _TITLE_RE = re.compile(
 # How each translated type is delivered — appended to the issue body so the
 # worker session knows which pipeline ships it.
 _JOB_GUIDANCE = {
-    "book": "Produces an `ai_unreviewed` book translation shipped via the normal PR flow.",
-    "sermon": "Produces an `ai_unreviewed` sermon translation shipped via the normal PR flow.",
+    "book": "Produces an `ai_translation` book translation shipped via the normal PR flow.",
+    "sermon": "Produces an `ai_translation` sermon translation shipped via the normal PR flow.",
     "plan": (
         "Ships as a localized `Plan` + `PlanDay` rows for this language "
         "(the `seed_plans` release step upserts them from the plan definition)."
     ),
     "bio": (
-        "Ships as an `ai_unreviewed` long-form biography under "
+        "Ships as an `ai_translation` long-form biography under "
         "`library/migrations/data/author_bios_<language>/` (`<slug>.short.txt` + "
         "`<slug>.html`); the `seed_author_translations` release step upserts it."
     ),
@@ -84,7 +97,7 @@ _JOB_GUIDANCE = {
         "language rather than shown in English — so every topic must be covered."
     ),
     "article": (
-        "Produces an `ai_unreviewed` article translation shipped as one new file "
+        "Produces an `ai_translation` article translation shipped as one new file "
         "`library/fixtures/content/articles/<slug>.<language>.json` (a single "
         "`library.article` row, natural-key format); the `seed_articles` release "
         "step upserts it. No author byline, no chapters."
@@ -159,13 +172,13 @@ def github_headers() -> dict:
     }
 
 
-def file_issue(title: str, body: str) -> dict:
-    """File one job issue (label ``translation-job``) and return GitHub's issue
-    JSON. Raises requests.RequestException upstream."""
+def file_issue(title: str, body: str, labels: tuple[str, ...] = ()) -> dict:
+    """File one job issue (label ``translation-job``, plus ``labels``) and return
+    GitHub's issue JSON. Raises requests.RequestException upstream."""
     r = requests.post(
         f"{GITHUB_API}/repos/{settings.GITHUB_TRANSLATION_REPO}/issues",
         headers=github_headers(),
-        json={"title": title, "body": body, "labels": [LABEL]},
+        json={"title": title, "body": body, "labels": [LABEL, *labels]},
         timeout=15,
     )
     r.raise_for_status()
@@ -178,6 +191,7 @@ def _issue_to_job(issue: dict) -> dict | None:
     if not m:
         return None
     labels = {lbl.get("name", "") for lbl in issue.get("labels", [])}
+    spec = body_spec(issue.get("body") or "")
     return {
         "type": m.group(1),
         "slug": m.group(2),
@@ -185,10 +199,51 @@ def _issue_to_job(issue: dict) -> dict | None:
         "url": issue.get("html_url", ""),
         "number": issue.get("number"),
         "state": "in_progress" if IN_PROGRESS_LABEL in labels else "queued",
+        "priority": "urgent" if URGENT_LABEL in labels else "normal",
+        "batch": spec.get("batch") or "",
+        "per_pr": spec.get("per_pr"),
         "created_at": issue.get("created_at", ""),
         # When the issue last moved — the claim's age, for the stalled rule.
         "updated_at": issue.get("updated_at", ""),
     }
+
+
+def body_spec(body: str) -> dict:
+    """The job's JSON block from an issue body; {} when it has none or it doesn't
+    parse (older issues carry only type/slug/language)."""
+    m = _BODY_JSON_RE.search(body)
+    if not m:
+        return {}
+    try:
+        spec = json.loads(m.group(1))
+    except ValueError:
+        return {}
+    return spec if isinstance(spec, dict) else {}
+
+
+def batch_options(data) -> tuple[dict, str | None]:
+    """The optional batch fields of a POST — ``priority``, ``batch``, ``per_pr``,
+    ``note`` — validated; returns (options, error)."""
+    priority = str(data.get("priority") or "normal").strip().lower()
+    if priority not in ("normal", "urgent"):
+        return {}, "priority must be 'normal' or 'urgent'."
+    batch = str(data.get("batch") or "").strip().lower()
+    if batch and not _BATCH_RE.fullmatch(batch):
+        return {}, "batch must be lowercase letters, digits and hyphens (48 at most)."
+    per_pr = data.get("per_pr")
+    if per_pr in (None, ""):
+        per_pr = None
+    else:
+        try:
+            per_pr = int(per_pr)
+        except (TypeError, ValueError):
+            return {}, "per_pr must be a whole number."
+        if not 1 <= per_pr <= PER_PR_MAX:
+            return {}, f"per_pr must be between 1 and {PER_PR_MAX}."
+    note = " ".join(str(data.get("note") or "").split())
+    if len(note) > NOTE_MAX:
+        return {}, f"note must be {NOTE_MAX} characters or fewer."
+    return {"priority": priority, "batch": batch, "per_pr": per_pr, "note": note}, None
 
 
 # GitHub caps an issues page at 100, so one request is one page of the queue.
@@ -320,14 +375,15 @@ class AdminTranslationJobsView(AdminAudited, APIView):
         return queue_response(request, cached_translation_jobs, AdminCapability.TRANSLATE)
 
     def post(self, request):
-        # Filing a translation job is a super-admin-only lever: it spins up a
-        # worker session and shapes the pipeline. Language admins (any non-super
-        # admin) review and approve translations but do NOT queue them — a founder
-        # product decision (2026-09-21). GET stays open to a TRANSLATE/view grant,
-        # so language admins still SEE queued state; only the enqueue is reserved.
-        if not is_admin_user(request.user, request):
+        # Filing a translation job is a high-privilege lever: it spins up a
+        # worker session and shapes the pipeline. It takes translate:approve
+        # (super admins and Content admins). Language admins work
+        # translations but do NOT queue them — a founder product decision
+        # (2026-09-21). GET stays open to a TRANSLATE/view grant, so language
+        # admins still SEE queued state; only the enqueue is reserved.
+        if not may_queue_translations(request):
             return Response(
-                {"detail": "Only a super admin can queue translation work."},
+                {"detail": "Only a super admin or content admin can queue translation work."},
                 status=status.HTTP_403_FORBIDDEN,
             )
         type_ = str(request.data.get("type", "")).strip().lower()
@@ -348,6 +404,9 @@ class AdminTranslationJobsView(AdminAudited, APIView):
             )
         if not re.fullmatch(r"[a-z0-9-]+", slug or ""):
             return Response({"detail": "invalid slug."}, status=status.HTTP_400_BAD_REQUEST)
+        options, error = batch_options(request.data)
+        if error:
+            return Response({"detail": error}, status=status.HTTP_400_BAD_REQUEST)
 
         if translation_blocked(type_, slug):
             if slug in RETIRED_BOOKS:
@@ -393,17 +452,36 @@ class AdminTranslationJobsView(AdminAudited, APIView):
                     return Response({"job": job, "created": False})
 
             what = f"**{source_title}**" + (f" by {byline}" if byline else "")
+            spec = {"type": type_, "slug": slug, "language": language}
+            if options["batch"]:
+                spec["batch"] = options["batch"]
+                if options["per_pr"]:
+                    spec["per_pr"] = options["per_pr"]
+            extra = ""
+            if options["priority"] == "urgent":
+                extra += "**Urgent:** take this before older jobs.\n\n"
+            if options["batch"]:
+                extra += (
+                    f"**Batch `{options['batch']}`:** ship the jobs of this batch together"
+                    + (f", {options['per_pr']} per PR" if options["per_pr"] else "")
+                    + ".\n\n"
+                )
+            if options["note"]:
+                extra += f"**Note from the admin:** {options['note']}\n\n"
             body = (
                 f"Translate the {type_} {what} into **{lang_name}** (`{language}`).\n\n"
                 "```json\n"
-                f'{{"type": "{type_}", "slug": "{slug}", "language": "{language}"}}\n'
+                f"{json.dumps(spec)}\n"
                 "```\n\n"
+                f"{extra}"
                 "Filed from the Ochorus admin dashboard. Processed one at a time by a "
                 "Claude Code worker session — start one and say “process the translation "
                 "queue” (see `.claude/skills/translation-worker`).\n\n"
                 f"{_JOB_GUIDANCE[type_]}"
             )
-            issue = file_issue(title, body)
+            issue = file_issue(
+                title, body, (URGENT_LABEL,) if options["priority"] == "urgent" else ()
+            )
         except requests.RequestException:
             return Response(
                 {"detail": "couldn't reach GitHub to file the job — try again shortly."},
@@ -414,3 +492,93 @@ class AdminTranslationJobsView(AdminAudited, APIView):
         # The Activity page caches the open queue; let it see this one at once.
         forget_queue()
         return Response({"job": job, "created": True}, status=status.HTTP_201_CREATED)
+
+
+#: The labels whose issues the Jobs board may act on: this queue's and the
+#: content-edit queue's (``content_jobs.LABEL``). Anything else in the repo is
+#: not a job, and the action refuses it.
+_JOB_LABELS = frozenset({LABEL, "content-edit"})
+
+
+@requires(AdminCapability.TRANSLATE, verb=AdminVerb.APPROVE)
+class AdminJobActionView(AdminAudited, APIView):
+    """POST ``{"number": N, "action": "release" | "withdraw"}`` on one open job issue.
+
+    * ``release`` — drop a worker's ``in-progress`` claim, so the next run takes
+      it (the translation-worker's crashed-run rule, done from the admin).
+    * ``withdraw`` — close a job nobody should do, as *not planned*.
+
+    Both leave a comment saying who did it from the admin. The issue is read
+    first and must be an OPEN job issue (one of ``_JOB_LABELS``), so this can't
+    close an arbitrary issue or PR in the repo.
+    """
+
+    audit_action = AdminAction.Action.TRANSLATION_JOB
+
+    def audit_entry(self, request, response):
+        return str(request.data.get("number", "")), {
+            "op": str(request.data.get("action", "")),
+            "ok": response.status_code < 400,
+        }
+
+    def post(self, request):
+        action = str(request.data.get("action", "")).strip().lower()
+        if action not in ("release", "withdraw"):
+            return Response(
+                {"detail": "action must be 'release' or 'withdraw'."},
+                status=status.HTTP_400_BAD_REQUEST,
+            )
+        try:
+            number = int(request.data.get("number"))
+        except (TypeError, ValueError):
+            return Response({"detail": "number must be an issue number."}, status=400)
+        if not settings.GITHUB_TRANSLATION_TOKEN:
+            return Response(
+                {"detail": "The job queue isn't configured here."},
+                status=status.HTTP_503_SERVICE_UNAVAILABLE,
+            )
+        base = f"{GITHUB_API}/repos/{settings.GITHUB_TRANSLATION_REPO}/issues/{number}"
+        who = getattr(request.user, "email", "") or "an admin"
+        try:
+            r = requests.get(base, headers=github_headers(), timeout=15)
+            if r.status_code == 404:
+                return Response({"detail": "no such issue."}, status=404)
+            r.raise_for_status()
+            issue = r.json()
+            labels = {lbl.get("name", "") for lbl in issue.get("labels", [])}
+            if "pull_request" in issue or not labels & _JOB_LABELS:
+                return Response({"detail": "that issue isn't a job."}, status=400)
+            if issue.get("state") != "open":
+                return Response({"detail": "that job is already closed."}, status=409)
+            if action == "release":
+                if IN_PROGRESS_LABEL not in labels:
+                    return Response({"detail": "nobody has claimed that job."}, status=409)
+                requests.delete(
+                    f"{base}/labels/{IN_PROGRESS_LABEL}", headers=github_headers(), timeout=15
+                ).raise_for_status()
+                comment = (
+                    f"Claim released from the Ochorus admin by {who}: the next worker "
+                    "run may take this job."
+                )
+            else:
+                comment = f"Withdrawn from the Ochorus admin by {who}: not planned."
+            requests.post(
+                f"{base}/comments", headers=github_headers(), json={"body": comment}, timeout=15
+            ).raise_for_status()
+            if action == "withdraw":
+                requests.patch(
+                    base,
+                    headers=github_headers(),
+                    json={"state": "closed", "state_reason": "not_planned"},
+                    timeout=15,
+                ).raise_for_status()
+        except requests.RequestException:
+            return Response(
+                {"detail": "couldn't reach GitHub — try again shortly."},
+                status=status.HTTP_502_BAD_GATEWAY,
+            )
+        forget_queue()
+        from .content_jobs import QUEUE_KEY  # content_jobs imports this module
+
+        forget(QUEUE_KEY)
+        return Response({"number": number, "action": action, "ok": True})

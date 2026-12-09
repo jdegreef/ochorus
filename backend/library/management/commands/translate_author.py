@@ -1,10 +1,9 @@
 """Translate author biographies into a target language via the AI pipeline.
 
-Runs locally (needs ANTHROPIC_API_KEY); the result is AuthorTranslation rows
-(reviewed=False). To SHIP them, export the text to
+Runs locally (needs ANTHROPIC_API_KEY); the result is AuthorTranslation rows. To SHIP them, export the text to
 ``migrations/data/author_bios_<lang>/`` (``<slug>.short.txt`` + ``<slug>.html``) —
 the ``seed_author_translations`` deploy step is the delivery path, survives a
-fresh-DB rebuild, and re-asserts those files over unreviewed DB rows on every
+fresh-DB rebuild, and re-asserts those files over the DB rows on every
 deploy, so rows shipped any other way don't stick. The short ``bio`` is
 translated by default; pass --long to also translate the long-form
 ``bio_html``.
@@ -30,7 +29,7 @@ from library.translation import translate_chapter
 
 
 class Command(TranslateCommand):
-    help = "AI-translate author bios into a target language (unreviewed)."
+    help = "AI-translate author bios into a target language."
 
     force_help = "Re-translate existing fields"
 
@@ -111,15 +110,13 @@ class Command(TranslateCommand):
                     # class="prayer"> callouts and <cite> attributions are
                     # legitimate markup the chapter allowlist would strip.
                     "bio": bio_out, "bio_html": clean_bio_html(html_out),
-                    "reviewed": False, "source_stale": False,
+                    "source_stale": False,
                 },
             )
             self.stdout.write(self.style.SUCCESS(f"  ✓ {a.name}"))
 
         self.stdout.write(
             self.style.SUCCESS(
-                f"Done: {len(plan)} author(s), {total_in} input / {total_out} output tokens. "
-                f"Bios are unreviewed — run `manage.py approve_author_translation "
-                f"--language {language}` after native review."
+                f"Done: {len(plan)} author(s), {total_in} input / {total_out} output tokens."
             )
         )

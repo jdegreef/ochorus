@@ -73,6 +73,17 @@ describe('PlanStartRemind', () => {
 		expect(calendar()).toBeNull();
 	});
 
+	it('signed in with the email on: shows the saved time, and a new time is saved', () => {
+		schedules.store.humility = { email: true, time: '07:00' };
+		render();
+		const time = target.querySelector<HTMLInputElement>('input[type=time]')!;
+		expect(time.value).toBe('07:00');
+		time.value = '08:30';
+		time.dispatchEvent(new Event('change', { bubbles: true }));
+		flushSync();
+		expect(schedules.store.humility).toMatchObject({ email: true, time: '08:30' });
+	});
+
 	it('signed out: asks for a free account and holds the choice', () => {
 		auth.user = null;
 		render();

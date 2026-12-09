@@ -20,7 +20,8 @@ export const REMOTE_DIRS = [
 	'illustrations', // in-chapter pictures
 	'about', // the About page's photographs
 	'og', // share cards: only link previews read them, never the app
-	'pdfs' // book downloads: opened from the site
+	'pdfs', // book downloads: opened from the site
+	'brand' // the social avatar and email logos: read by emails and people, never the app
 ];
 
 /**

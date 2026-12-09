@@ -1,0 +1,41 @@
+{
+ "why": "Slips in the English Walking with God found while translating it to Chinese (sermon:walking-with-god -> zh): \"a averseness\"/\"a enmity\", \"to say only for a night\" for \"stay\", Origen's quotation with a lost \"t\" and doubled marks, Luther's quotation missing its opening mark, \"Henceforth(says\", \"not honorable, but pleasant\" missing its \"only\", \"He is not entered into his rest\" for \"now\" (the next clause says we shall enter ours), and \"my god\" for \"my God\". The same slips stand in selected-sermons-whitefield (its chapter of this sermon), not repaired here.",
+ "replacements": [
+  [
+   "Hence that a averseness to prayer",
+   "Hence that averseness to prayer"
+  ],
+  [
+   "I mean a enmity of man's",
+   "I mean an enmity of man's"
+  ],
+  [
+   "not to be like wayfaring man, to say only for a night",
+   "not to be like wayfaring man, to stay only for a night"
+  ],
+  [
+   "Origen observed, '‘hat the day he offered incense to an idol, he went out of his closet without making use of secret prayer’'",
+   "Origen observed, ‘that the day he offered incense to an idol, he went out of his closet without making use of secret prayer’."
+  ],
+  [
+   "says Luther, make a minister.'",
+   "says Luther, ‘make a minister.’"
+  ],
+  [
+   "‘Henceforth(says the blessed Jesus)",
+   "‘Henceforth (says the blessed Jesus)"
+  ],
+  [
+   "walking with God is not honorable, but pleasant and profitable also",
+   "walking with God is not only honorable, but pleasant and profitable also"
+  ],
+  [
+   "He is not entered into his rest: yet a little while",
+   "He is now entered into his rest: yet a little while"
+  ],
+  [
+   "one moment's communion with my god,",
+   "one moment's communion with my God,"
+  ]
+ ]
+}

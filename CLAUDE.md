@@ -34,13 +34,14 @@ See also `backend/CLAUDE.md` and `frontend/CLAUDE.md`.
   from it (`serializers.sibling_editions`). So don't reuse one of those suffixes
   for an unrelated work, and don't drop the convention without checking who
   reads it.
-- AI translations ship `source_type=ai_unreviewed` and are promoted to reviewed
-  only when **the user** runs `approve_translation` / `approve_sermon_translation`.
-  Never auto-approve. This review state is **admin-only**: it drives the review
-  dashboard and readiness reports, and is deliberately **never shown to readers**
-  — there is no public "awaiting native review" / AI-translation badge. Do not
-  add one back (a founder product decision: native + AI QA happen through the
-  admin system, not by warning the reader).
+- AI translations ship `source_type=ai_translation` and that is final: there is
+  **no review state**. The founder trusts AI translation plus AI QA, so there is
+  no "unreviewed" stage, no approve command, no review queue, and no
+  "awaiting native review" / AI-translation badge anywhere — reader-facing or
+  admin. Don't add one back (founder decision, 2026-12-07). Search is separate:
+  an AI translation's chapters (past the opening) stay out of the sitemap and
+  hreflang, and the Modern English edition is `noindex` (`MODERN_EDITIONS_INDEXED`
+  in `$lib/seo`) — opening those up is an SEO decision of its own.
 
 ## Covers
 
@@ -81,20 +82,22 @@ See also `backend/CLAUDE.md` and `frontend/CLAUDE.md`.
   Questions, The Big Story, They Were Young) **keep the BSB on purpose**, and so
   does a further volume of one of those series: their teaching is written
   around the BSB's wording. Don't re-quote them. (Founder decision, 2026-10-25.)
-- **Amharic, Swahili, Japanese and Vietnamese quote OWB everywhere**: Originals and classics
+- **Amharic, Swahili, Japanese, Vietnamese, Russian and Simplified Chinese quote OWB everywhere**: Originals and classics
   alike, plus the site's own Scripture in those languages (footer blessings,
   About verses, topic-shelf verses; for Vietnamese the site's own Scripture is
-  not switched yet). The text is the language's **OWB
+  not switched yet; Russian's is). The text is the language's **OWB
   Balanced** (CC0), bundled as `backend/library/data/bible/owb-<lang>-b.json.gz`
   (`scripts/build_owb_bible.py --language <lang>`); the Bible codes are
-  `owb-am`, `owb-sw`, `owb-ja` and `owb-vi`, and `translation.fetch_verse_text("owb-sw",
+  `owb-am`, `owb-sw`, `owb-ja`, `owb-vi`, `owb-ru` and `owb-zh`, and `translation.fetch_verse_text("owb-sw",
   ref)` reads one offline. The works shipped before the switch (Amharic's 1962
   quotes, © UBS; Swahili's Union wording; Japanese's 口語訳) are being re-quoted
-  to OWB (Vietnamese's Cadman 1925 quotes too), and the Amharic credit line
+  to OWB (Vietnamese's Cadman 1925 quotes too, and Russian's Synodal ones — OWB-ru
+  uses English verse numbering, so a re-quote also moves Synodal's LXX Psalm numbers), and the Amharic credit line
   goes once the last Amharic book is.
   Swahili's earlier split (Originals OWB, classics Union, 33 Originals left on
   Union) is superseded. (Founder decisions: Amharic 2026-11-18; Swahili and
-  Japanese 2026-11-19; Vietnamese 2026-11-21.)
+  Japanese 2026-11-19; Vietnamese 2026-11-21; Russian 2026-11-28; Chinese,
+  from its launch, 2026-11-30.)
 
 ## The fixture (now a friendly edge)
 

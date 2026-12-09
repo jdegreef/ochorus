@@ -121,6 +121,8 @@ class _FakeModernClient:
     "library.management.commands._translate_base.anthropic.Anthropic",
     new=_FakeClient,
 )
+
+
 class SermonTranslationTests(TestCase):
     def setUp(self):
         from django.core.management import call_command  # noqa: F401
@@ -144,7 +146,7 @@ class SermonTranslationTests(TestCase):
     def test_creates_ai_unreviewed_translation(self, _fetch):
         self._translate("es")
         s = Sermon.objects.get(slug="the-new-birth", language="es")
-        self.assertEqual(s.source_type, "ai_unreviewed")
+        self.assertEqual(s.source_type, "ai_translation")
         self.assertEqual(s.title, "El Nuevo Nacimiento")
         self.assertIn("Debéis nacer de nuevo", s.body_html)
         self.assertEqual(s.scripture_ref, "Juan 3:3")
@@ -172,21 +174,6 @@ class SermonTranslationTests(TestCase):
         with self.assertRaises(CommandError):
             call_command("translate_sermon", "nope", language="es")
 
-    def test_approve_flips_to_reviewed(self, _fetch):
-        from django.core.management import call_command
-
-        self._translate("es")
-        call_command("approve_sermon_translation", "the-new-birth", language="es", no_fixture=True)
-        s = Sermon.objects.get(slug="the-new-birth", language="es")
-        self.assertEqual(s.source_type, "ai_reviewed")
-
-    def test_approve_rejects_public_domain_original(self, _fetch):
-        from django.core.management import call_command
-        from django.core.management.base import CommandError
-
-        with self.assertRaises(CommandError):
-            call_command("approve_sermon_translation", "the-new-birth", language="en", no_fixture=True)
-
 
 class AdminTranslationJobsTests(TestCase):
     """The admin translation queue: buttons → GitHub issues (mocked GitHub)."""
@@ -208,7 +195,7 @@ class AdminTranslationJobsTests(TestCase):
             slug="the-inner-chamber",
             language="lg",
             title="Ekisenge Eky'omunda",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         Sermon.objects.create(
             author=author, slug="himself", language="en", title="Himself",
@@ -492,7 +479,7 @@ class ContemporizeCommandTests(TestCase):
     def test_light_creates_modern_edition(self):
         self._run()  # default mode is light
         mb = Book.objects.get(slug="humility", language="en-modern")
-        self.assertEqual(mb.source_type, "ai_unreviewed")
+        self.assertEqual(mb.source_type, "ai_translation")
         self.assertEqual(mb.author, self.author)
         ch = mb.chapters.get(order=1)
         self.assertIn("You have been called", ch.body_html)
@@ -525,49 +512,10 @@ class ContemporizeCommandTests(TestCase):
     def test_rejects_non_public_domain_source(self):
         from django.core.management.base import CommandError
 
-        self.book.source_type = Book.SourceType.AI_UNREVIEWED
+        self.book.source_type = Book.SourceType.AI_TRANSLATION
         self.book.save(update_fields=["source_type"])
         with self.assertRaises(CommandError):
             self._run()
-
-    def test_approve_flips_modern_edition_to_reviewed(self):
-        from django.core.management import call_command
-
-        self._run()
-        call_command("approve_translation", "humility", language="en-modern", no_fixture=True)
-        mb = Book.objects.get(slug="humility", language="en-modern")
-        self.assertEqual(mb.source_type, "ai_reviewed")
-
-    def test_new_chapters_regate_an_approved_edition(self):
-        # Approve the modern edition, then add a chapter to the English source
-        # and re-run: the new chapter is unreviewed AI text, so the edition must
-        # drop back to ai_unreviewed rather than silently staying "approved".
-        from django.core.management import call_command
-
-        self._run()
-        call_command("approve_translation", "humility", language="en-modern", no_fixture=True)
-        Chapter.objects.create(
-            book=self.book,
-            order=2,
-            title="A Second Call",
-            body_html="<p>Thou shalt walk humbly still.</p>",
-        )
-
-        self._run()  # no --force; only the new chapter 2 is contemporized
-
-        mb = Book.objects.get(slug="humility", language="en-modern")
-        self.assertEqual(mb.source_type, "ai_unreviewed")
-        self.assertEqual(mb.chapters.count(), 2)
-
-    def test_no_regate_when_nothing_new_is_translated(self):
-        # Re-running with no new chapters must NOT walk back an approval.
-        from django.core.management import call_command
-
-        self._run()
-        call_command("approve_translation", "humility", language="en-modern", no_fixture=True)
-        self._run()  # nothing to do — chapter 1 already exists
-        mb = Book.objects.get(slug="humility", language="en-modern")
-        self.assertEqual(mb.source_type, "ai_reviewed")
 
     def test_api_exposes_modern_edition_flags(self):
         # Before an edition exists, the English book advertises none.
@@ -598,6 +546,8 @@ class ContemporizeCommandTests(TestCase):
     "library.management.commands.contemporize_book.anthropic.Anthropic",
     new=_FakeModernClient,
 )
+
+
 class ContemporizeCarefulTests(TestCase):
     """The model-backed careful mode, with a stubbed Anthropic client."""
 
@@ -623,7 +573,7 @@ class ContemporizeCarefulTests(TestCase):
         call_command("contemporize_book", "humility", mode="careful")
         ch = Book.objects.get(slug="humility", language="en-modern").chapters.get(order=1)
         self.assertIn("You must be born again", ch.body_html)
-        self.assertEqual(ch.book.source_type, "ai_unreviewed")
+        self.assertEqual(ch.book.source_type, "ai_translation")
 
 
 class TranslationPreflightTests(TestCase):
@@ -683,6 +633,13 @@ class TranslationPreflightTests(TestCase):
         for code in ("ko", "pt"):
             with self.subTest(language=code):
                 self.assertNotIn("TYPOGRAPHY", system_prompt(code))
+
+    def test_chinese_prompt_sets_mainland_marks(self):
+        call_command("seed_languages", verbosity=0)
+        zh = system_prompt("zh")
+        self.assertIn("TYPOGRAPHY:", zh)
+        self.assertIn("《 》", zh)
+        self.assertIn("never 「 」", zh)
 
 
 class TopicTranslationJobTests(TestCase):
@@ -782,7 +739,7 @@ class ArticleTranslationJobTests(TestCase):
             language="es",
             h1="¿Qué es la gracia?",
             body_html="<p>La gracia es el favor inmerecido.</p>",
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         _, _, exists = _resolve_source("article", "what-is-grace", "es")
         self.assertTrue(exists)
@@ -914,89 +871,4 @@ class TranslateTopicCommandTests(TestCase):
             meta.assert_called_once()
         self.assertEqual(
             TopicTranslation.objects.get(topic=self.topic, language="sw").title, "Mpya"
-        )
-
-
-class ApprovalDurabilityTests(TestCase):
-    """An approval must be written into the committed fixture, or a fresh-DB
-    rebuild (seed_if_empty loaddata) re-gates it to unreviewed (review #27)."""
-
-    def _fixture(self, tmp, source_type="ai_unreviewed"):
-        rows = [
-            {
-                "model": "library.book",
-                "fields": {
-                    "slug": "humility",
-                    "language": "sw",
-                    "source_type": source_type,
-                    "title": "Unyenyekevu",
-                },
-            }
-        ]
-        p = Path(tmp) / "humility.sw.json"
-        p.write_text(json.dumps(rows, indent=1), encoding="utf-8")
-        return p
-
-    def test_persist_source_type_flips_and_is_idempotent(self):
-        from library import content_fixtures as cf
-
-        with tempfile.TemporaryDirectory() as tmp:
-            p = self._fixture(tmp)
-            self.assertTrue(cf.persist_source_type(p, "ai_reviewed"))
-            self.assertIn('"source_type": "ai_reviewed"', p.read_text())
-            self.assertNotIn("ai_unreviewed", p.read_text())
-            self.assertFalse(cf.persist_source_type(p, "ai_reviewed"))  # no-op second time
-
-    def test_persist_source_type_requires_exactly_one_match(self):
-        from library import content_fixtures as cf
-
-        with tempfile.TemporaryDirectory() as tmp:
-            p = Path(tmp) / "x.json"
-            p.write_text('[{"model": "library.book", "fields": {"slug": "x"}}]', "utf-8")
-            with self.assertRaises(ValueError):
-                cf.persist_source_type(p, "ai_reviewed")
-
-    def test_approve_translation_updates_db_and_fixture(self):
-        from django.core.management import call_command
-
-        author = Author.objects.create(slug="am", name="Andrew Murray")
-        Book.objects.create(
-            author=author, slug="humility", language="sw", title="Unyenyekevu",
-            source_type=Book.SourceType.AI_UNREVIEWED,
-        )
-        with tempfile.TemporaryDirectory() as tmp:
-            p = self._fixture(tmp)
-            with mock.patch(
-                "library.content_fixtures.book_fixture_path", return_value=p
-            ):
-                call_command("approve_translation", "humility", language="sw")
-            self.assertIn('"source_type": "ai_reviewed"', p.read_text())
-        self.assertEqual(
-            Book.objects.get(slug="humility", language="sw").source_type,
-            Book.SourceType.AI_REVIEWED,
-        )
-
-    def test_approve_translation_survives_a_fixture_write_failure(self):
-        # The DB flip is the primary action; a fixture write error (here a
-        # read-only-FS style OSError) must warn, not raise — an automated caller
-        # would otherwise read the traceback as "approval failed" and retry.
-        from django.core.management import call_command
-
-        author = Author.objects.create(slug="am", name="Andrew Murray")
-        Book.objects.create(
-            author=author, slug="humility", language="sw", title="Unyenyekevu",
-            source_type=Book.SourceType.AI_UNREVIEWED,
-        )
-        with tempfile.TemporaryDirectory() as tmp:
-            p = self._fixture(tmp)
-            with mock.patch(
-                "library.content_fixtures.book_fixture_path", return_value=p
-            ), mock.patch(
-                "library.content_fixtures.persist_source_type",
-                side_effect=OSError("read-only file system"),
-            ):
-                call_command("approve_translation", "humility", language="sw")  # must not raise
-        self.assertEqual(
-            Book.objects.get(slug="humility", language="sw").source_type,
-            Book.SourceType.AI_REVIEWED,
         )

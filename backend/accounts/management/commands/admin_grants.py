@@ -2,8 +2,8 @@
 the ``/admin/team`` console (Phase 2) exists.
 
     manage.py admin_grants grant  --email a@b.com --role reviewer --languages es,pt
-    manage.py admin_grants grant  --email a@b.com --capability review --verb act --languages es
-    manage.py admin_grants revoke --email a@b.com [--capability review]
+    manage.py admin_grants grant  --email a@b.com --capability translate --verb act --languages es
+    manage.py admin_grants revoke --email a@b.com [--capability translate]
     manage.py admin_grants list   [--email a@b.com]
 
 The super admin is NOT managed here — it stays the ``ADMIN_EMAILS`` allowlist

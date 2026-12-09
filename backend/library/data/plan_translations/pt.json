@@ -72,28 +72,28 @@
   "title": "Devocionais em família: a jornada do peregrino",
   "description": "Devocionais em família de cinco minutos para crianças e para os adultos que leem com elas, por cerca de três semanas e meia de noites. Leiam em voz alta um capítulo curto: primeiro o peregrino de Bunyan no caminho para a cidade celestial, depois as imagens do campo de Spurgeon. Cada um termina com uma oração e três perguntas para conversarem juntos.",
   "note": [
-   "AI-drafted ahead of the books; awaiting native review. Shipped before the five children's editions are translated into this language so their translation jobs never write this shared file: seed_plans creates the row only once every source book is published here. Like the English, it describes the books rather than quoting their titles, so it cannot disagree with whatever title each edition ships under."
+   "AI-drafted ahead of the books. Shipped before the five children's editions are translated into this language so their translation jobs never write this shared file: seed_plans creates the row only once every source book is published here. Like the English, it describes the books rather than quoting their titles, so it cannot disagree with whatever title each edition ships under."
   ]
  },
  "family-devotions-heroes-who-trusted-god": {
   "title": "Devocionais em família: heróis que confiaram em Deus",
   "description": "Cinco semanas de devocionais em família de cinco minutos: histórias verdadeiras de três pessoas que confiaram em Deus para tudo, lidas em voz alta um capítulo curto por noite — George Müller e seus órfãos, Hudson Taylor a caminho da China e Amanda Smith, nascida na escravidão, que orou por um par de sapatos. Cada um termina com uma oração e três perguntas para conversarem juntos.",
   "note": [
-   "AI-drafted ahead of the books; awaiting native review. Shipped before the five children's editions are translated into this language so their translation jobs never write this shared file: seed_plans creates the row only once every source book is published here. Like the English, it describes the books rather than quoting their titles, so it cannot disagree with whatever title each edition ships under."
+   "AI-drafted ahead of the books. Shipped before the five children's editions are translated into this language so their translation jobs never write this shared file: seed_plans creates the row only once every source book is published here. Like the English, it describes the books rather than quoting their titles, so it cannot disagree with whatever title each edition ships under."
   ]
  },
  "family-devotions-talking-with-god": {
   "title": "Devocionais em família: falando com Deus o dia todo",
   "description": "Doze noites de devocionais em família de cinco minutos com o irmão Lourenço, o desajeitado ajudante de cozinha que aprendeu a falar com Deus entre panelas e frigideiras. Leiam em voz alta um capítulo curto: como uma árvore nua no inverno o levou a Deus, como ele fazia cada tarefa por amor a Deus e o que fazia quando errava. Cada um termina com uma oração e três perguntas para conversarem juntos.",
   "note": [
-   "AI-drafted ahead of the book; awaiting native review. Shipped before the children's Practice of the Presence of God is translated into this language, so that job never writes this shared file: seed_plans creates the row only once the book is published here. Like the English, it describes the book rather than quoting a title that does not exist yet."
+   "AI-drafted ahead of the book. Shipped before the children's Practice of the Presence of God is translated into this language, so that job never writes this shared file: seed_plans creates the row only once the book is published here. Like the English, it describes the book rather than quoting a title that does not exist yet."
   ]
  },
  "family-devotions-brave-and-faithful": {
   "title": "Devocionais em família: corajosas e fiéis",
   "description": "Cinco semanas de devocionais em família de cinco minutos: as histórias verdadeiras de três mulheres corajosas, lidas em voz alta, um capítulo curto por noite — Mary Slessor, a jovem escocesa das fábricas que resgatou bebês gêmeos na Nigéria; Pandita Ramabai, que construiu um lar para as viúvas e as meninas da Índia; e Corrie ten Boom, que escondeu seus vizinhos judeus durante a guerra e aprendeu a perdoar. Cada um termina com uma oração e três perguntas para conversar juntos.",
   "note": [
-   "AI-drafted ahead of the books; awaiting native review. Shipped before the three children's editions are translated into this language, so those jobs never write this shared file: seed_plans creates the row only once all three books are published here. Like the English, it describes the books rather than quoting titles that do not exist yet."
+   "AI-drafted ahead of the books. Shipped before the three children's editions are translated into this language, so those jobs never write this shared file: seed_plans creates the row only once all three books are published here. Like the English, it describes the books rather than quoting titles that do not exist yet."
   ]
  },
  "first-steps-for-teens": {
@@ -113,14 +113,14 @@
  "anchored-two-months": {
   "description": "Dois meses com Deus para leitores de 13 a 17 anos: os dois livros de Ancorados — «É verdade? Quem sou eu?» e «A vida real» —, uma devoção por dia sobre as perguntas sinceras da fé, quem você é em Cristo e como seguir Jesus em meio à preocupação, às telas, às amizades, à vida em casa e ao luto. Cada dia termina com a indicação de um capítulo de um clássico.",
   "note": [
-   "Job #5695. AI-drafted ahead of the books; awaiting native review. anchored-1 and anchored-2 are not yet in pt, so seed_plans creates the (anchored-two-months, pt) row only once both are published here; their pt book jobs never write this shared file. The series name «Ancorados» and the two book descriptions («É verdade? Quem sou eu?», «A vida real») are translated here, as in the fr prose — align them with the pt editions when those ship."
+   "Job #5695. AI-drafted ahead of the books. anchored-1 and anchored-2 are not yet in pt, so seed_plans creates the (anchored-two-months, pt) row only once both are published here; their pt book jobs never write this shared file. The series name «Ancorados» and the two book descriptions («É verdade? Quem sou eu?», «A vida real») are translated here, as in the fr prose — align them with the pt editions when those ship."
   ],
   "title": "Ancorados: Dois Meses com Deus para Adolescentes"
  },
  "brave-for-god-24-true-stories": {
   "description": "Três semanas e meia de histórias verdadeiras para jovens leitores, uma por dia: os quatro livros de Corajosos por Deus, vinte e quatro pessoas comuns de todas as partes do mundo que confiaram em Deus e foram feitas corajosas.",
   "note": [
-   "Job #5696. AI-drafted ahead of the books; awaiting native review. brave-for-god and brave-for-god-2 are in pt; brave-for-god-3 and brave-for-god-4 are not yet, so seed_plans creates the (brave-for-god-24-true-stories, pt) row only once all four are published here. The series name follows the shipped pt editions («Corajosos por Deus», «Corajosos por Deus: Livro Dois»)."
+   "Job #5696. AI-drafted ahead of the books. brave-for-god and brave-for-god-2 are in pt; brave-for-god-3 and brave-for-god-4 are not yet, so seed_plans creates the (brave-for-god-24-true-stories, pt) row only once all four are published here. The series name follows the shipped pt editions («Corajosos por Deus», «Corajosos por Deus: Livro Dois»)."
   ],
   "title": "Corajosos por Deus: 24 Histórias Verdadeiras"
  },
@@ -142,28 +142,28 @@
   "title": "Devocionais em família: o menino de Osogun",
   "description": "Doze noites de devocionais em família de cinco minutos com Samuel Ajayi Crowther, o menino iorubá vendido como escravo que cresceu e deu ao seu povo a Bíblia em sua própria língua. Leiam em voz alta um capítulo curto: o navio negreiro detido no mar, o dia em que ele reencontrou a mãe, o Pai-Nosso em iorubá para a Rainha e os escravos bondosos que o alimentaram quando ele era prisioneiro. Cada um termina com uma oração e três perguntas para conversarem juntos.",
   "note": [
-   "Job #5697. AI-drafted ahead of the book; awaiting native review. samuel-ajayi-crowther-a-life-children is not yet in Portuguese, so seed_plans creates the (family-devotions-boy-from-osogun, pt) row only once it is published here; its pt book job never needs to write this shared file. The title follows the house pattern of «Devocionais em família: a jornada do peregrino»; Osogun and «iorubá» follow the pt corpus. Like the English, it describes the book rather than quoting its title."
+   "Job #5697. AI-drafted ahead of the book. samuel-ajayi-crowther-a-life-children is not yet in Portuguese, so seed_plans creates the (family-devotions-boy-from-osogun, pt) row only once it is published here; its pt book job never needs to write this shared file. The title follows the house pattern of «Devocionais em família: a jornada do peregrino»; Osogun and «iorubá» follow the pt corpus. Like the English, it describes the book rather than quoting its title."
   ]
  },
  "they-were-young-two-weeks": {
   "title": "Eles Eram Jovens: Duas Semanas de Histórias Verdadeiras",
   "description": "Duas semanas de histórias verdadeiras para leitores de 13 a 17 anos: os dois livros de Eles Eram Jovens — Chamados e Provados —, uma vida por dia, de Spurgeon numa nevasca e Richard Allen em Delaware a Patrício, Perpétua e os Mártires de Uganda, cada uma terminando com perguntas para refletir.",
   "note": [
-   "Job #5703. AI-drafted ahead of the books; awaiting native review. they-were-young-1 and they-were-young-2 are not yet in Portuguese, so seed_plans creates the (they-were-young-two-weeks, pt) row only once both are published here. The series name «Eles Eram Jovens» and the book names «Chamados» / «Provados» are translated here from the English (Called / Tested) — align them with the pt editions' titles when those ship. Patrício, Perpétua, Richard Allen, «nevasca» and «Mártires de Uganda» follow the pt corpus."
+   "Job #5703. AI-drafted ahead of the books. they-were-young-1 and they-were-young-2 are not yet in Portuguese, so seed_plans creates the (they-were-young-two-weeks, pt) row only once both are published here. The series name «Eles Eram Jovens» and the book names «Chamados» / «Provados» are translated here from the English (Called / Tested) — align them with the pt editions' titles when those ship. Patrício, Perpétua, Richard Allen, «nevasca» and «Mártires de Uganda» follow the pt corpus."
   ]
  },
  "rooted-three-months-books-1-3": {
   "title": "Enraizados: Três Meses com Deus — Livros 1–3",
   "description": "Três meses com Deus para leitores de 9 a 12 anos: os três primeiros livros de Enraizados — Plantados, Seguindo Jesus e Dando Fruto —, uma devoção curta por dia sobre quem Deus é e as boas-novas de Jesus, caminhando com Ele da manjedoura ao túmulo vazio e cultivando o fruto do Espírito.",
   "note": [
-   "Job #5704. AI-drafted; awaiting native review. rooted-1 and rooted-2 are in Portuguese; rooted-3 is not, so seed_plans creates the (rooted-three-months-books-1-3, pt) row only once it is published here. «Enraizados», «Plantados» and «Seguindo Jesus» and the phrase «da manjedoura ao túmulo vazio» follow the shipped pt editions (rooted-1.pt, rooted-2.pt); «Dando Fruto» for Book 3 (Growing Fruit) is translated here — align it with rooted-3.pt's subtitle when that ships."
+   "Job #5704. AI-drafted. rooted-1 and rooted-2 are in Portuguese; rooted-3 is not, so seed_plans creates the (rooted-three-months-books-1-3, pt) row only once it is published here. «Enraizados», «Plantados» and «Seguindo Jesus» and the phrase «da manjedoura ao túmulo vazio» follow the shipped pt editions (rooted-1.pt, rooted-2.pt); «Dando Fruto» for Book 3 (Growing Fruit) is translated here — align it with rooted-3.pt's subtitle when that ships."
   ]
  },
  "new-to-the-faith": {
   "title": "Novo na Fé",
   "description": "Cinco semanas e meia para quem está apenas começando com Cristo. Charles Spurgeon vem ao seu encontro em «Junto à Porta Estreita» com a ajuda mais simples que existe para confiar em Jesus; depois R. A. Torrey, escrevendo para novos crentes, mostra como começar bem — a certeza da salvação, o Espírito Santo, a igreja, a Bíblia, a oração e o testemunho. Artigos curtos ao longo do caminho respondem às perguntas que todo novo cristão faz: o que é o evangelho, por que Jesus morreu, o que significam o batismo e a Ceia do Senhor, e como continuar crescendo.",
   "note": [
-   "Queue job #5698. AI-drafted; awaiting native review. «Junto à Porta Estreita» is the shipped pt title of around-the-wicket-gate. how-to-succeed-in-the-christian-life has no pt edition yet, so seed_plans will not create the (new-to-the-faith, pt) row until it ships; its translator should check this prose against that edition's title.",
+   "Queue job #5698. AI-drafted. «Junto à Porta Estreita» is the shipped pt title of around-the-wicket-gate. how-to-succeed-in-the-christian-life has no pt edition yet, so seed_plans will not create the (new-to-the-faith, pt) row until it ships; its translator should check this prose against that edition's title.",
    "Job #7749 shipped how-to-succeed-in-the-christian-life.pt (“Como Ter Sucesso na Vida Cristã”). Checked: this prose names Torrey but not the book's title, so it agrees with the edition as written. The (new-to-the-faith, pt) row still waits on three pt articles (what-is-baptism, how-to-share-your-faith, how-to-grow-in-your-faith)."
   ]
  },
@@ -185,6 +185,11 @@
  "cheque-book-year": {
   "title": "Um ano com O Livro de Cheques do Banco da Fé",
   "description": "As promessas diárias de Charles Spurgeon: uma promessa de Deus para cada dia do ano, com uma breve palavra sobre como recebê-la pela fé. Comece em qualquer dia: o primeiro dia é a leitura de 1º de janeiro, e cada dia seguinte traz a próxima. Um ou dois minutos por dia."
+ },
+ "diary-of-an-old-soul-year": {
+  "title": "Um ano com O Diário de uma Alma Antiga",
+  "description": "O livro de orações em verso de George MacDonald: uma estrofe de sete versos para cada dia do ano. Comece em qualquer dia: o primeiro dia é a leitura de 1º de janeiro, e cada dia seguinte traz a próxima. Um minuto para ler, e o dia inteiro para levá-la consigo.",
+  "note": ["Year plan backed by diary-of-an-old-soul.pt (O Di\u00e1rio de uma Alma Antiga, PQ batch 2026-12-06, job #10962). AI-drafted."]
  },
  "the-pilgrims-way": {
   "title": "O Caminho do Peregrino",
@@ -244,6 +249,13 @@
    "Planos de leitura da Bíblia em português (Open Word Bible, build_owb_book --language pt): as citações de Salmos 1:1 e 150:6 são as palavras de owb-pt."
   ]
  },
+ "new-testament-gospels-woven": {
+  "title": "O Novo Testamento em um ano: com os Evangelhos ao longo do ano",
+  "description": "O Novo Testamento inteiro na Open Word Bible, um capítulo por dia, cinco dias por semana: 260 capítulos preenchem um ano e deixam os fins de semana para pôr a leitura em dia. Cada Evangelho abre uma etapa do ano e as cartas vêm depois dele, de modo que a vida de Jesus nunca fica a mais de alguns meses de distância. Cerca de quatro minutos por dia.",
+  "note": [
+   "Planos de leitura da Bíblia em português (Open Word Bible): nomes dos livros como as edições owb-pt os chamam. AI-drafted."
+  ]
+ },
  "proverbs-in-a-month": {
   "title": "Provérbios em um mês",
   "description": "Um capítulo de Provérbios para cada dia do mês na Open Word Bible: trinta e um capítulos de sabedoria para a vida de todos os dias, desde o temor do SENHOR como o começo do conhecimento até a mulher virtuosa.",
@@ -263,6 +275,81 @@
   "description": "Dois meses pela única história que toda a Bíblia conta, um só capítulo por dia na Open Word Bible: a criação e a queda, a promessa a Abraão, a Páscoa e o mar, a lei e a terra, Davi e a promessa de um rei, os profetas, o exílio e o retorno; depois Jesus que nasce, ensina, é crucificado e ressuscita, o Espírito derramado sobre a igreja, e a nova criação onde Deus habita com o Seu povo. Sessenta capítulos-chave, de cerca de quatro minutos cada.",
   "note": [
    "Planos de leitura da Bíblia em português (Open Word Bible, build_owb_book --language pt): as citações de Salmos 1:1 e 150:6 são as palavras de owb-pt."
+  ]
+ },
+ "twelve-days-of-christmas": {
+  "title": "Os doze dias de Natal",
+  "description": "Doze dias, do dia de Natal à véspera da Epifania, com Atanásio, lendo por inteiro A Encarnação do Verbo, algumas secções de cada vez: porque o Verbo fez o mundo, como caímos na morte, porque o próprio Deus tinha de vir, a cruz e o túmulo vazio, o que os profetas anunciaram e a resposta aos que zombam. Comece a 25 de dezembro. Cerca de dez minutos por dia."
+ },
+ "week-of-prayer-for-unity": {
+  "title": "Uma semana de oração pela unidade dos cristãos",
+  "description": "Oito dias de oração com Andrew Murray, para a semana de 18 a 25 de janeiro em que os cristãos de todo o mundo oram pela unidade que Cristo pediu, com Com Cristo na Escola de Oração: a oração que Ele nos ensinou a orar juntos, a oração e o amor, o poder da oração unida, a oração por trabalhadores, o Espírito que ora em nós, Cristo nosso intercessor e sumo sacerdote, e o ministério da intercessão. Cerca de dez minutos por dia."
+ },
+ "holy-week-day-by-day": {
+  "title": "A Semana Santa, dia a dia",
+  "description": "Sete dias, do Domingo de Ramos ao Sábado Santo, um capítulo dos Evangelhos por dia na Open Word Bible, cada um no dia em que aconteceu: o Rei entra em Jerusalém, o templo é purificado e a figueira seca, as perguntas nos pátios do templo, a unção em Betânia e o preço da traição, o lava-pés dos discípulos, a cruz e o longo sábado no túmulo. Comece no Domingo de Ramos. Cerca de cinco minutos por dia."
+ },
+ "tell-me-the-christmas-story": {
+  "title": "Conte-me a história do Natal: um plano de Advento",
+  "description": "Um calendário de Advento de histórias da Bíblia para as crianças e os adultos que as leem com elas: uma história de cinco minutos por noite, de 1º a 25 de dezembro. Começa pelas promessas que Deus fez a Eva, a Abraão, a Moisés, a Davi e por meio de Isaías, e as acompanha até a visita do anjo, o sim de Maria, o nascimento em Belém na véspera de Natal e os pastores no dia de Natal. Comece em 1º de dezembro. Cada história termina com uma oração e três perguntas para conversar juntos.",
+  "note": [
+   "Job #8705. AI-drafted. «Conte-me a história» is the shipped pt series name and the head of tell-me-the-story-1.pt's title («Conte-me a história – Livro 1: No princípio»); «termina com uma oração e […] perguntas para conversar juntos» follows the pt series description. Prose ahead: tell-me-the-story-2, -3 and -4 are not yet in pt, so seed_plans creates the (tell-me-the-christmas-story, pt) row only once they are published."
+  ]
+ },
+ "tell-me-the-easter-story": {
+  "title": "Conte-me a história da Páscoa: um plano para a Páscoa",
+  "description": "Vinte e nove noites de histórias da Bíblia para as crianças e os adultos que as leem com elas, uma história de cinco minutos por noite. Começa pelas promessas que apontam para a cruz: o cordeiro que Deus provê, a Páscoa no Egito, a serpente no poste, os três dias de Jonas e o Bom Pastor. Depois caminha com Jesus até Jerusalém, passando pela Última Ceia, pelo jardim e pela cruz, até o túmulo vazio, e segue pela semana da Páscoa até a ascensão. Comece no domingo que fica três semanas antes da Páscoa, e a Sexta-feira Santa, o Sábado de Aleluia e o Domingo de Páscoa cairão cada um na sua própria história. Cada história termina com uma oração e três perguntas para conversar juntos.",
+  "note": [
+   "Job #8706. AI-drafted. «Conte-me a história» is the shipped pt series name (tell-me-the-story-1.pt); «túmulo vazio» follows rooted-2.pt. «a Páscoa no Egito» renders 'the Passover' so it is not confused with Easter (both are «Páscoa» in Portuguese). Prose ahead: tell-me-the-story-2, -3, -5, -6 and -9 are not yet in pt, so seed_plans creates the (tell-me-the-easter-story, pt) row only once they are published."
+  ]
+ },
+ "pursuit-of-holiness": {
+  "title": "Em busca da santidade",
+  "description": "Nove semanas sobre pertencer inteiramente ao Senhor. Andrew Murray mostra que a nossa santidade nasce da união com o Santo, William Law nos chama a uma vida devota em cada hora comum, e John Wesley expõe com clareza o que é a perfeição cristã — e o que ela não é.",
+  "note": [
+   "Job #8707. AI-drafted. Murray's book is the shipped «Santo em Cristo» (holy-in-christ.pt). Prose ahead: a-serious-call and plain-account-christian-perfection are not yet in pt, so seed_plans creates the (pursuit-of-holiness, pt) row only once both are published; align «perfeição cristã» with plain-account-christian-perfection.pt's title when it ships."
+  ]
+ },
+ "send-the-fire": {
+  "title": "Envia o fogo: orando por avivamento",
+  "description": "Como o avivamento vem, e como orar para que ele desça. As palestras de Charles Finney sobre as condições do avivamento, R. A. Torrey sobre o batismo com o Espírito Santo que lhe dá poder, e os sermões pelos quais Deus sacudiu a Nova Inglaterra sob Jonathan Edwards.",
+  "note": [
+   "Job #8708. AI-drafted. «palestras» and «avivamento» follow the shipped «Palestras sobre Avivamentos Religiosos» (revival-lectures.pt); «o batismo com o Espírito Santo» is the shipped title of baptism-with-the-holy-spirit.pt. The title's «Envia» is the imperative of a prayer addressed to God. Prose ahead: selected-sermons-edwards is not yet in pt, so seed_plans creates the (send-the-fire, pt) row only once it is published."
+  ]
+ },
+ "key-teachings-four-teachers": {
+  "title": "Os ensinamentos essenciais: quatro mestres",
+  "description": "Doze semanas com quatro mestres, um capítulo curto por dia, cada um terminando com perguntas e uma oração: Richard Baxter sobre o descanso eterno dos santos, Jonathan Edwards sobre a beleza de Deus e a verdadeira religião, A. B. Simpson sobre Cristo, nosso Salvador, Santificador, Curador e Rei que há de vir, e Watchman Nee sobre a vida cristã normal.",
+  "note": [
+   "Job #8709. AI-drafted. «Os ensinamentos essenciais» is the shipped pt series name and the title head of key-teachings-of-richard-baxter.pt, -a-b-simpson.pt and -watchman-nee.pt; «o descanso eterno dos santos», «Cristo, nosso Salvador, Santificador, Curador e Rei que há de vir», «a vida cristã normal» and «cada um terminando com perguntas e uma oração» are those companions' own wording. Prose ahead: key-teachings-of-jonathan-edwards is not yet in pt, so seed_plans creates the (key-teachings-four-teachers, pt) row only once it is published."
+  ]
+ },
+ "daughters-of-the-king-three-months": {
+  "title": "Filhas do Rei: três meses com Deus",
+  "description": "Três meses com Deus para meninas de 9 a 12 anos: os três livros de Filhas do Rei — Amada, Corajosa e Crescendo —, uma devoção curta por dia sobre quem você é em Cristo, coragem para falar e servir, e crescer com sabedoria.",
+  "note": [
+   "Job #8710. AI-drafted. «Filhas do Rei» is the shipped pt series name and title head of daughters-of-the-king-1.pt and -2.pt; «Amada» and «Corajosa» are the heads of their shipped subtitles («Amada: quem você é…», «Corajosa: coragem diante da preocupação, uma voz para falar e mãos para servir»), and «coragem para falar e servir» echoes Book 2's. Book 3 is not yet in pt, so «Crescendo» renders its English subtitle head 'Growing Up' — align it with daughters-of-the-king-3.pt's subtitle when that ships. «uma devoção curta por dia» mirrors the shipped rooted-three-months-books-1-3 entry. Prose ahead: seed_plans creates the (daughters-of-the-king-three-months, pt) row only once Book 3 is published."
+  ]
+ },
+ "rooted-three-months-books-4-6": {
+  "title": "Enraizados: Três Meses com Deus — Livros 4–6",
+  "description": "Mais três meses com Deus para leitores de 9 a 12 anos: os três últimos livros de Enraizados — Firme na Tempestade, Estendendo os Ramos e Produzindo Fruto —, uma devoção curta por dia sobre ficar firme quando a vida é difícil, amar as pessoas ao seu redor e o propósito de Deus para a sua vida.",
+  "note": [
+   "Job #8711. AI-drafted. Title mirrors the shipped «Enraizados: Três Meses com Deus — Livros 1–3» entry. «Enraizados» is the shipped pt series name; «Firme na Tempestade» is the head of rooted-4.pt's shipped subtitle («Firme na tempestade: coragem para quando…»), capitalised to match the 1–3 entry's book names, and «ficar firme» follows its description. rooted-5 (Branching Out) and rooted-6 (Bearing Fruit) are not yet in pt: «Estendendo os Ramos» and «Produzindo Fruto» are rendered here — Book 6 is deliberately not «Dando Fruto», which the 1–3 entry uses for Book 3 (Growing Fruit). Align both with the rooted-5.pt / rooted-6.pt subtitles when they ship. Prose ahead: the plan row appears only once rooted-5 and rooted-6 are published in pt."
+  ]
+ },
+ "sons-of-the-king-three-months": {
+  "title": "Filhos do Rei: três meses com Deus",
+  "description": "Três meses com Deus para meninos de 9 a 12 anos: os três livros de Filhos do Rei — Forte, Fiel e Crescendo —, uma devoção curta por dia sobre quem você é em Cristo, ser alguém digno de confiança, e crescer com sabedoria.",
+  "note": [
+   "Job #8712. AI-drafted. No Sons of the King book or series name is in pt yet: «Filhos do Rei» is chosen to pair with the shipped sister series «Filhas do Rei», and «Forte», «Fiel» and «Crescendo» render the English subtitle heads Strong, Faithful and Growing Up («Crescendo» as in the daughters-of-the-king-three-months entry). Align the series name and the three heads with sons-of-the-king-1…3.pt when they ship. Prose ahead: none of the three source books is in pt, so seed_plans creates the (sons-of-the-king-three-months, pt) row only once all three are published."
+  ]
+ },
+ "women-of-faith": {
+  "title": "Mulheres de fé",
+  "description": "Uma jornada mais longa com três mulheres notáveis. Hannah Whitall Smith revela o segredo de uma vida feliz, e as autobiografias de Amanda Berry Smith e Julia A. J. Foote — duas mulheres negras que pregaram o evangelho pelo mundo do século XIX — mostram esse segredo vivido a um alto preço.",
+  "note": [
+   "Job #8713. AI-drafted. «o segredo de uma vida feliz» follows the shipped title of the-christians-secret-of-a-happy-life-4.pt («O Segredo Cristão de uma Vida Feliz»). Prose ahead: amanda-smith-autobiography and a-brand-plucked-from-the-fire are not yet in pt, so seed_plans creates the (women-of-faith, pt) row only once both are published."
   ]
  }
 }

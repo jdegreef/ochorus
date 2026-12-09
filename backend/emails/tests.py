@@ -24,8 +24,6 @@ from reading.models import PlanProgress, ReadingProgress, WorkKind
 from .lifecycle import (
     CLASSIC_STEP,
     COMEBACK_STEP,
-    FIRST_BOOK_STEP,
-    PLAN_STEP,
     WELCOME_STEP,
     WINBACK_STEP,
     due_step,
@@ -80,6 +78,50 @@ def _make_profile(email="reader@example.com", locale="en", name="James Reader"):
         display_name=name,
         locale=locale,
     )
+
+
+def _aged_profile(age_days: float, seen_days_ago: float | None = None, **kw) -> UserProfile:
+    """A profile signed up ``age_days`` ago (and last seen ``seen_days_ago``)."""
+    profile = _make_profile(**kw)
+    now = timezone.now()
+    # created_at is auto_now_add; bypass it with an UPDATE.
+    UserProfile.objects.filter(pk=profile.pk).update(
+        created_at=now - timedelta(days=age_days),
+        last_seen_at=now - timedelta(days=seen_days_ago) if seen_days_ago is not None else None,
+    )
+    profile.refresh_from_db()
+    return profile
+
+
+def _sent_email(profile, step: str, *, key: str = "", ago: timedelta = timedelta(0)) -> EmailMessage:
+    """A SENT lifecycle email ``step`` to ``profile``, ``ago`` in the past;
+    ``key`` defaults to the step's own idempotency key."""
+    return EmailMessage.objects.create(
+        recipient=profile,
+        to_email="x@example.com",
+        kind=EmailKind.LIFECYCLE,
+        lifecycle_step=step,
+        idempotency_key=key or f"lifecycle:{step}:{profile.pk}",
+        status=SendStatus.SENT,
+        sent_at=timezone.now() - ago,
+    )
+
+
+def _start_book(profile, *, slug="b1", finished=False):
+    ReadingProgress.objects.create(
+        profile=profile,
+        kind=WorkKind.BOOK,
+        book_slug=slug,
+        language="en",
+        finished_at=timezone.now() if finished else None,
+    )
+
+
+#: For the switched-off emails' own tests, for the day one is switched back on
+#: (emails/retired.py): the off list is emptied while they run.
+ALL_SWITCHED_ON = mock.patch.multiple(
+    "emails.retired", RETIRED=frozenset(), RETIRED_STREAMS=frozenset()
+)
 
 
 @SENDING
@@ -217,6 +259,22 @@ class RenderingTests(TestCase):
             profile = _make_profile(email=f"{locale}@example.com", locale=locale, name="Ana")
             sub = EmailSubscription.objects.create(profile=profile)
             self.assertIn(f'href="{site_url("welcome")}"', render_welcome(profile, sub).html)
+
+    @override_settings(PUBLIC_SITE_URL="https://ochorus.test")
+    def test_the_logo_heads_and_signs_off_every_email(self):
+        profile = _make_profile()
+        html = render_welcome(profile, EmailSubscription.objects.create(profile=profile)).html
+        self.assertIn('src="https://ochorus.test/brand/email-lockup.png"', html)
+        self.assertIn('alt="Ochorus"', html)
+        self.assertIn('src="https://ochorus.test/brand/email-mark.png"', html)
+
+    @override_settings(PUBLIC_SITE_URL="")
+    def test_no_site_url_keeps_the_typed_name_and_no_broken_images(self):
+        profile = _make_profile()
+        html = render_welcome(profile, EmailSubscription.objects.create(profile=profile)).html
+        self.assertNotIn("email-lockup.png", html)
+        self.assertNotIn("email-mark.png", html)
+        self.assertIn(">Ochorus</span>", html)
 
     def test_unknown_locale_falls_back_to_english(self):
         profile = _make_profile(locale="xx")
@@ -408,23 +466,12 @@ class CutoffParsingTests(TestCase):
         self.assertIsNone(_parse_cutoff("not-a-date"))
 
 
+@ALL_SWITCHED_ON
 class LifecycleStepTests(TestCase):
     """The drip step registry: which step is due given account age and state."""
 
     def _profile(self, *, age_days=0, seen_days_ago=None, **kw):
-        profile = _make_profile(**kw)
-        created = timezone.now() - timedelta(days=age_days)
-        last_seen = (
-            timezone.now() - timedelta(days=seen_days_ago)
-            if seen_days_ago is not None
-            else None
-        )
-        # created_at is auto_now_add; bypass it with an UPDATE.
-        UserProfile.objects.filter(pk=profile.pk).update(
-            created_at=created, last_seen_at=last_seen
-        )
-        profile.refresh_from_db()
-        return profile
+        return _aged_profile(age_days, seen_days_ago, **kw)
 
     def _mark_sent(self, profile, *steps):
         for step in steps:
@@ -439,105 +486,46 @@ class LifecycleStepTests(TestCase):
             )
 
     def test_fresh_account_is_due_welcome(self):
-        profile = self._profile(age_days=0)
+        profile = self._profile(age_days=1 / 1440)  # a minute old
         self.assertEqual(due_step(profile, timezone.now()).name, WELCOME_STEP)
 
-    def test_plan_nudge_after_welcome_when_no_plan(self):
-        profile = self._profile(age_days=3)
-        self._mark_sent(profile, WELCOME_STEP)
-        self.assertEqual(due_step(profile, timezone.now()).name, PLAN_STEP)
-
-    def test_plan_nudge_skipped_when_reader_has_a_plan(self):
-        profile = self._profile(age_days=3)
-        self._mark_sent(profile, WELCOME_STEP)
-        PlanProgress.objects.create(
-            profile=profile, plan_slug="humility-plan", started_at=timezone.now(), done=[]
-        )
-        # Day 3 with a plan: welcome sent, plan skipped, classic needs day 4+,
-        # no last_seen for comeback → nothing due yet.
+    def test_brand_new_account_waits_for_its_language(self):
+        # The site saves a new reader's language a moment after sign-up; the
+        # sweep must not greet them in the default English before it lands.
+        profile = self._profile(age_days=0)
         self.assertIsNone(due_step(profile, timezone.now()))
-
-    def _start_book(self, profile, *, slug="b1", finished=False):
-        ReadingProgress.objects.create(
-            profile=profile,
-            kind=WorkKind.BOOK,
-            book_slug=slug,
-            language="en",
-            finished_at=timezone.now() if finished else None,
-        )
-
-    def test_finish_first_book_due_when_started_but_unfinished(self):
-        profile = self._profile(age_days=3)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP)
-        self._start_book(profile)  # opened, not finished
-        self.assertEqual(due_step(profile, timezone.now()).name, FIRST_BOOK_STEP)
-
-    def test_finish_first_book_skipped_without_a_started_book(self):
-        profile = self._profile(age_days=3)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP)
-        # Nothing opened yet — the finish nudge doesn't apply; classic waits day 4.
-        self.assertIsNone(due_step(profile, timezone.now()))
-
-    def test_finish_first_book_skipped_after_a_finish(self):
-        profile = self._profile(age_days=3)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP)
-        self._start_book(profile, slug="done", finished=True)
-        self.assertIsNone(due_step(profile, timezone.now()))
-
-    def test_finish_first_book_precedes_classic(self):
-        # A reader with a book in hand is pointed back to it, not at a new classic.
-        profile = self._profile(age_days=5)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP)
-        self._start_book(profile)
-        self.assertEqual(due_step(profile, timezone.now()).name, FIRST_BOOK_STEP)
-
-    @SENDING
-    @mock.patch("emails.sending.send_email", return_value="rid")
-    def test_finish_first_book_sends_end_to_end(self, send):
-        # Exercises the render path (copy + CTA), not just the due predicate.
-        profile = self._profile(age_days=3)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP)
-        # Back-date the earlier steps past the 20h gap so this one can send now.
-        EmailMessage.objects.filter(recipient=profile).update(
-            sent_at=timezone.now() - timedelta(hours=48)
-        )
-        self._start_book(profile)
-        message = send_due(profile)
-        self.assertEqual(message.lifecycle_step, FIRST_BOOK_STEP)
-        self.assertEqual(message.status, SendStatus.SENT)
-        self.assertEqual(send.call_count, 1)
 
     def test_classic_due_on_day_four(self):
         profile = self._profile(age_days=5)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP)
+        self._mark_sent(profile, WELCOME_STEP)
         self.assertEqual(due_step(profile, timezone.now()).name, CLASSIC_STEP)
 
     def test_comeback_when_reader_has_lapsed(self):
         profile = self._profile(age_days=30, seen_days_ago=10)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP, CLASSIC_STEP)
+        self._mark_sent(profile, WELCOME_STEP, CLASSIC_STEP)
         self.assertEqual(due_step(profile, timezone.now()).name, COMEBACK_STEP)
 
     def test_recently_active_reader_gets_no_comeback(self):
         profile = self._profile(age_days=30, seen_days_ago=1)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP, CLASSIC_STEP)
+        self._mark_sent(profile, WELCOME_STEP, CLASSIC_STEP)
         self.assertIsNone(due_step(profile, timezone.now()))
 
     def test_winback_when_deeply_dormant(self):
         profile = self._profile(age_days=90, seen_days_ago=35)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP, CLASSIC_STEP, COMEBACK_STEP)
+        self._mark_sent(profile, WELCOME_STEP, CLASSIC_STEP, COMEBACK_STEP)
         self.assertEqual(due_step(profile, timezone.now()).name, WINBACK_STEP)
 
     def test_winback_not_due_before_thirty_days(self):
         # 20 days quiet: comeback already sent, winback needs 30 → nothing due.
         profile = self._profile(age_days=90, seen_days_ago=20)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP, CLASSIC_STEP, COMEBACK_STEP)
+        self._mark_sent(profile, WELCOME_STEP, CLASSIC_STEP, COMEBACK_STEP)
         self.assertIsNone(due_step(profile, timezone.now()))
 
     @SENDING
     @mock.patch("emails.sending.send_email", return_value="rid")
     def test_winback_sends_end_to_end(self, send):
         profile = self._profile(age_days=90, seen_days_ago=35)
-        self._mark_sent(profile, WELCOME_STEP, PLAN_STEP, CLASSIC_STEP, COMEBACK_STEP)
+        self._mark_sent(profile, WELCOME_STEP, CLASSIC_STEP, COMEBACK_STEP)
         # Back-date the earlier steps past the 20h gap so winback can send now.
         EmailMessage.objects.filter(recipient=profile).update(
             sent_at=timezone.now() - timedelta(hours=48)
@@ -598,7 +586,7 @@ class LifecycleStepTests(TestCase):
             sent_at=timezone.now() - timedelta(days=2),
         )
         message = send_due(profile)
-        self.assertEqual(message.lifecycle_step, PLAN_STEP)
+        self.assertEqual(message.lifecycle_step, CLASSIC_STEP)
         send.assert_called_once()
 
 
@@ -840,6 +828,12 @@ class BroadcastAdminTests(TestCase):
     def test_send_action_queues_and_the_cron_sends(self, send):
         _make_profile()
         b = _broadcast()
+        # With sending on, an untested copy is refused (preflight "test")…
+        res = self._post(f"/api/admin/broadcasts/{b.pk}/action/", {"action": "send"})
+        self.assertEqual(res.status_code, 409)
+        self.assertIn("test", res.json()["detail"])
+        # …and goes once this exact version has been tested.
+        Broadcast.objects.filter(pk=b.pk).update(tested_digest=b.content_digest())
         res = self._post(f"/api/admin/broadcasts/{b.pk}/action/", {"action": "send"})
         self.assertEqual(res.status_code, 200)
         b.refresh_from_db()
@@ -1027,8 +1021,10 @@ class EmailPreferencesViewTests(TestCase):
         res = self.client.get(self.url)
         self.assertEqual(res.status_code, 200)
         body = res.json()
-        keys = {s["key"] for s in body["streams"]}
-        self.assertEqual(keys, set(STREAM_KEYS))
+        # Only the four streams that still have emails; the retired ones stay
+        # valid keys but aren't shown.
+        keys = [s["key"] for s in body["streams"]]
+        self.assertEqual(keys, ["onboarding", "plan_reminders", "weekly_recap", "announcements"])
         self.assertTrue(all(s["enabled"] for s in body["streams"]))
         self.assertFalse(body["unsubscribed_all"])
         self.assertIn("pt", {loc["code"] for loc in body["locales"]})
@@ -1036,14 +1032,15 @@ class EmailPreferencesViewTests(TestCase):
     def test_post_saves_stream_choices(self):
         res = self.client.post(
             self.url,
-            data=json.dumps({"streams": {"digest": False, "bogus": True}}),
+            data=json.dumps({"streams": {"weekly_recap": False, "digest": False, "bogus": True}}),
             content_type="application/json",
         )
         self.assertEqual(res.status_code, 200)
         self.sub.refresh_from_db()
-        self.assertFalse(self.sub.stream_prefs["digest"])
-        # An unknown stream key is ignored, never stored.
+        self.assertFalse(self.sub.stream_prefs["weekly_recap"])
+        # An unknown or retired stream key is ignored, never stored.
         self.assertNotIn("bogus", self.sub.stream_prefs)
+        self.assertNotIn("digest", self.sub.stream_prefs)
 
     def test_post_sets_and_clears_locale_override(self):
         self.client.post(
@@ -1244,6 +1241,7 @@ class SeriesCandidateProfilesTests(TestCase):
 
 
 @SENDING
+@ALL_SWITCHED_ON
 class SeriesNudgeSendTests(TestCase):
     def setUp(self):
         self.profile = _make_profile()
@@ -1423,6 +1421,7 @@ class MilestoneDueTests(TestCase):
 
 
 @SENDING
+@ALL_SWITCHED_ON
 class MilestoneSendTests(TestCase):
     def setUp(self):
         self.profile = _make_profile()

@@ -1,6 +1,6 @@
 import adapter from '@sveltejs/adapter-static';
 
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 
 import { APP, appAssetOrigin } from './app-target.js';
 import { cspDirectives } from './csp.config.js';
@@ -62,6 +62,11 @@ const LOCALES = JSON.parse(
 	readFileSync(new URL('./project.inlang/settings.json', import.meta.url), 'utf8')
 ).locales.filter((l) => l !== 'en');
 
+/** The languages New to the Faith (/new/) is written in: its copy files. */
+const NEW_FAITH_LOCALES = readdirSync(new URL('./src/lib/newFaithCopy/', import.meta.url))
+	.filter((f) => /^[a-z]{2,3}(-[a-z]+)?\.ts$/.test(f))
+	.map((f) => f.replace(/\.ts$/, ''));
+
 /**
  * The native app's build (scripts/build-app.mjs; `APP`) prerenders nothing.
  * The website prerenders every public page for search engines; the app ships
@@ -103,9 +108,9 @@ const config = {
 		// can surface an "update available" prompt instead of updating silently.
 		serviceWorker: { register: false },
 		prerender: APP ? APP_PRERENDER : {
-			// Pages rendered at once: 3 on Render, 1 elsewhere, unless the build
-			// sets PRERENDER_CONCURRENCY (CI uses 8 against its own API). Why 3 and
-			// what it costs the live API: prerender-concurrency.js. The build-time
+			// Pages rendered at once: 1, unless the build sets
+			// PRERENDER_CONCURRENCY (CI uses 8 against its own API). Why Render is
+			// back at 1: prerender-concurrency.js. The build-time
 			// fetch layer ($lib/buildFetch, $lib/chapterBatch) keys everything by
 			// URL, so a page built alongside others carries the same responses —
 			// only the ORDER of a page's inlined responses can differ, when its load
@@ -168,7 +173,11 @@ const config = {
 					`/${l}/rss/`,
 					// The gift landing shell (routes/gift/+page.ts): nothing links to it.
 					`/${l}/gift/`
-				])
+				]),
+				// New to the Faith, in each language it is written in (one copy file
+				// each, $lib/newFaithCopy). Seeded rather than left to the crawl: a
+				// language without a file has no page, so the list is the files.
+				...NEW_FAITH_LOCALES.map((l) => (l === 'en' ? '/new/' : `/${l}/new/`))
 			],
 			// Routes that are prerenderable but legitimately unreached at build:
 			// /sermons/[slug], /plans/[slug] and /topics/[slug] have no pages when
@@ -192,11 +201,18 @@ const config = {
 					// (or when the web build lags the backend deploy that adds it) —
 					// same case as /sermons/[slug]. The index still prerenders.
 					'/articles/[slug]',
+					// A book's sermons page needs SERMONS_ON_FLOOR sermons on it
+					// ($lib/sermonsOn): none against an empty or lagging sermons API.
+					'/sermons/on/[book]',
 					// Biography hubs exist only once the hubs API serves them (and a
 					// hub needs enough listed writers), so a build against an API that
 					// lags this deploy, or a fresh seed, can legitimately reach none.
 					'/biographies/tradition/[slug]',
 					'/biographies/place/[slug]',
+					// Book hubs need enough books by two or more writers ($lib/bookHubs):
+					// none against an empty or lagging books API.
+					'/books/tradition/[slug]',
+					'/books/era/[era]',
 					'/scripture/[book]',
 					'/scripture/[book]/[chapter]',
 					'/scripture/[book]/[chapter]/[verse]',

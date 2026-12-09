@@ -2,7 +2,7 @@
 
 A role is a *label over a set of grants*, not a table: applying a preset (via the
 ``admin_grants`` command) creates one grant per (capability, verb) below, stamped
-with the role's name so the team console and ``/api/auth/me`` can say "Reviewer"
+with the role's name so the team console and ``/api/auth/me`` can say "Contributor"
 rather than list nine rows. The
 grants are the truth; splitting a preset later is a data change, not a migration.
 
@@ -22,27 +22,16 @@ from .models import AdminVerb as V
 #: per assignment (``grant_admin --languages es,pt``), not baked into the preset.
 PRESETS: dict[str, list[tuple[str, str]]] = {
     # View the library and its queues; propose work (files jobs — applies nothing
-    # live). No PII, no publishing, no review decisions.
+    # live). No PII, no publishing.
     "contributor": [
         (C.REPORTING, V.VIEW),
         (C.AUDIT, V.VIEW),
-        (C.REVIEW, V.VIEW),
         (C.TRANSLATE, V.SUGGEST),
         (C.CONTENT_EDIT, V.SUGGEST),
     ],
-    # A contributor who also records review decisions on their language(s). Those
-    # decisions are provisional — a super admin confirms the reader-visible flip
-    # (the PR2 mechanic); the grant here is what lets them do the review work.
-    "reviewer": [
-        (C.REPORTING, V.VIEW),
-        (C.AUDIT, V.VIEW),
-        (C.REVIEW, V.ACT),
-        (C.TRANSLATE, V.SUGGEST),
-        (C.CONTENT_EDIT, V.SUGGEST),
-    ],
-    # Runs their language end to end — publish, confirm reviews, act on the
+    # Runs their language end to end — publish, act on the
     # queues and authors, triage the reader feedback for their languages, and
-    # VIEW their language's readiness cockpit (/admin/languages/<code>).
+    # VIEW their language's readiness cockpit (/languages/<code>).
     # Deliberately WITHOUT user/PII analytics, and the language-admin grant is
     # VIEW only: create/settings/thresholds (:act) and go-live (:approve) stay
     # super admin — the destructive, global levers a read grant can't reach on
@@ -51,13 +40,34 @@ PRESETS: dict[str, list[tuple[str, str]]] = {
     "language_admin": [
         (C.REPORTING, V.VIEW),
         (C.AUDIT, V.ACT),
-        (C.REVIEW, V.APPROVE),
         (C.PUBLISH, V.ACT),
         (C.TRANSLATE, V.ACT),
         (C.CONTENT_EDIT, V.ACT),
         (C.AUTHORS, V.ACT),
         (C.FEEDBACK, V.ACT),
         (C.LANGUAGE_ADMIN, V.VIEW),
+    ],
+    # The tier between a language admin and the super admin (added 2026-11-26
+    # for a staff hire). Everything a language admin does, meant to be granted
+    # over all languages, plus: the whole Emails section including sending
+    # (email:approve), readers' emails in the clear (users:approve), document
+    # import and the full Admin Manual (publish:approve), queuing translation
+    # work (translate:approve), and adding/editing languages and their readiness
+    # bar (language_admin:act). Still the super admin's alone: taking a
+    # language live (language_admin:approve, it fires a deploy), Team & access
+    # (granting anyone anything), deleting a reader's account, and everything
+    # outside the console (deploys, secrets, billing).
+    "content_admin": [
+        (C.REPORTING, V.VIEW),
+        (C.USERS, V.APPROVE),
+        (C.AUDIT, V.ACT),
+        (C.PUBLISH, V.APPROVE),
+        (C.TRANSLATE, V.APPROVE),
+        (C.CONTENT_EDIT, V.ACT),
+        (C.AUTHORS, V.ACT),
+        (C.FEEDBACK, V.ACT),
+        (C.LANGUAGE_ADMIN, V.ACT),
+        (C.EMAIL, V.APPROVE),
     ],
 }
 
@@ -72,13 +82,13 @@ ROLE_INFO: dict[str, tuple[str, str]] = {
         "Contributor",
         "Views the library and its queues; files translation and title-fix jobs. Applies nothing live.",
     ),
-    "reviewer": (
-        "Reviewer",
-        "Everything a contributor can, plus records review decisions in their languages.",
-    ),
     "language_admin": (
         "Language admin",
-        "Runs their languages: publishes, confirms reviews, triages feedback.",
+        "Runs their languages: publishes, works the queues, triages feedback.",
+    ),
+    "content_admin": (
+        "Content admin",
+        "Runs the whole library and email in every language: imports, queues translations, sends email, sees readers. Can't grant access or take a language live.",
     ),
     "super_admin": (
         "Super admin",
@@ -124,7 +134,7 @@ def apply_grant(email, *, role=None, capability=None, verb=None, languages=ALL_L
     with transaction.atomic():
         if role:
             # A role REPLACES the person's previous role: drop the rows another
-            # preset left behind (language_admin → reviewer must lose publish).
+            # preset left behind (language_admin → contributor must lose publish).
             # Single-capability grants (no role label) survive — unless the new
             # role covers the same capability, which it then overwrites.
             AdminGrant.objects.filter(email=email).exclude(role_label="").exclude(

@@ -2,10 +2,11 @@
 	/**
 	 * The site footer, under every page but a focus-mode reader. One band: the
 	 * logo and a one-line mission, two short link columns (Library · More), the
-	 * language switcher with the About / Contact / Privacy links under it, and the
-	 * closing blessing as one small line. Above it, only a PERSONAL next step —
+	 * languages as chips with the About / Contact / Privacy links under them, and the
+	 * closing blessing as a centred sign-off. Above it, only a PERSONAL next step —
 	 * the sign-up invitation, or a signed-in reader's current book — and never
-	 * one that points at the page the reader is on. Its own component so footer
+	 * one that points at the page the reader is on. Under the band, the family
+	 * of sister sites (`FAMILY_SITES`). Its own component so footer
 	 * work stops colliding with the root layout's.
 	 */
 	import { page } from '$app/stores';
@@ -26,19 +27,21 @@
 		SERIES_DEST,
 		AUDIENCE_DESTS,
 		ORIGINALS_DEST,
+		newFaithDests,
 		AZ_INDEX_DEST,
 		hubDests
 	} from '$lib/contentNav';
 	// The slash-correct builder: /originals prerenders to originals/index.html.
 	import { localizeHref as pageHref } from '$lib/href';
 	import BrandMark from '$lib/components/BrandMark.svelte';
-	import Icon from '$lib/components/Icon.svelte';
 	import type { currentBook as CurrentBookStore } from '$lib/currentBook.svelte';
 	import { blessingFor } from '$lib/benediction';
+	import { churchCalendar, resolveTradition } from '$lib/churchCalendar.svelte';
 	import { elementVisible } from '$lib/scrollSpy.svelte';
 	import { pageShowsBook } from '$lib/footerResume';
 	import { footerFeedback } from '$lib/footerFeedback.svelte';
 	import { LIVE_LOCALE_BOOKS } from '$lib/live-locales.generated';
+	import { FAMILY_SITES } from '$lib/familySites';
 	import type { Snippet } from 'svelte';
 
 	const t = i18n.t;
@@ -61,7 +64,12 @@
 	// the footer's card is chosen for the reader ($lib/footerSignup), so it
 	// isn't the band's pitch repeated (founder call, 2026-11-13, reversing
 	// design review #16).
-	const showInvite = $derived(auth.enabled && !auth.expectedUser && !path.startsWith('/login'));
+	// Never under search: a reader there hasn't found what they came for yet,
+	// and the card filled the space while results were still loading (site
+	// review, 2 Dec 2026) — on a site that says no account is needed.
+	const showInvite = $derived(
+		auth.enabled && !auth.expectedUser && !path.startsWith('/login') && !path.startsWith('/search')
+	);
 	// Signed in: their current book, unless this page already shows it (home's
 	// hero, their lists, the book itself — pageShowsBook). Home never resolves it.
 	const wantResume = $derived(!!auth.user && path !== '/');
@@ -91,7 +99,9 @@
 		return store.watch();
 	});
 
-	const blessing = $derived(blessingFor(lang.current));
+	const blessing = $derived(
+		blessingFor(lang.current, new Date(), resolveTradition(churchCalendar.choice, lang.current))
+	);
 
 	// Tell FeedbackFab once the band — which carries "Send feedback" — has
 	// scrolled into view, or past it, so the floating button steps aside
@@ -117,10 +127,6 @@
 	let feedbackOpen = $state(false);
 	const feedbackSignedOutHref = $derived(
 		withSource(localizeHref(loginHref($page.url.pathname, $page.url.search)), 'feedback')
-	);
-
-	const currentName = $derived(
-		footerLangs.find((l) => l.code === lang.current)?.native_name ?? lang.currentEntry.native_name
 	);
 </script>
 
@@ -161,11 +167,10 @@
 		</nav>
 	{/snippet}
 	<div class="footer-band chrome-col px-5 py-8 sm:py-10" bind:this={band}>
+		<!-- The logo itself signs off at the very bottom (.footer-signoff), not
+		     here: one logo per footer, at a size its name can be read. -->
 		<div class="footer-brand">
-			<a class="inline-block text-text" href={localizeHref('/')} aria-label={t('common.home')}>
-				<BrandMark height={30} />
-			</a>
-			<p class="mt-2 text-small text-muted">{t('footer.tagline')}</p>
+			<p class="text-small text-muted">{t('footer.tagline')}</p>
 			<p class="mt-1 text-small text-muted">{t('footer.ministry')}</p>
 		</div>
 
@@ -191,6 +196,12 @@
 		     of a language they are written in (English, French). -->
 		{#snippet moreList()}
 			<ul class="footer-links">
+				<!-- New to the Faith, first: the page a reader is most likely to be
+				     sending someone (`contentNav.newFaithDests`, in the languages it
+				     is written in). -->
+				{#each newFaithDests(lang.current) as d (d.href)}
+					<li><a href={pageHref(d.href)}>{t(d.labelKey)}</a></li>
+				{/each}
 				<li><a href={pageHref(SERIES_DEST.href)}>{t(SERIES_DEST.labelKey)}</a></li>
 				{#each AUDIENCE_DESTS as d (d.href)}
 					<li><a href={pageHref(d.href)}>{t(d.labelKey)}</a></li>
@@ -210,55 +221,50 @@
 		{@render linkColumn('footer-more-heading', t('nav.more'), moreList)}
 
 		<div class="footer-meta">
-			<!-- The language switcher: a select-shaped disclosure whose list is real
-			     links, not a <select>. A <select> that switches on `change` jumps
-			     language on the first arrow key (WCAG 3.2.2), does nothing before
-			     hydration, and drops the links to every locale's home that each
-			     page carries. Here a closed row shows the current language; open,
-			     each locale is named in its OWN language (the autonym a reader
-			     scans for), lang on the name so a screen reader voices it in that
-			     language, and how many books wait there (baked at build,
-			     $lib/live-locales.generated) worded in the reader's UI language.
-			     The list opens in flow, not as an overlay, so the footer's paint
-			     containment can't clip it.
+			<!-- The language switcher: real links, not a <select>. A <select> that
+			     switches on `change` jumps language on the first arrow key (WCAG
+			     3.2.2), does nothing before hydration, and drops the links to every
+			     locale's home that each page carries. Each locale is named in its
+			     OWN language (the autonym a reader scans for), lang on the name so a
+			     screen reader voices it in that language, with how many books wait
+			     there (baked at build, $lib/live-locales.generated).
 			     The click goes through lang.choose(), not set(): a reader-initiated
 			     switch MUST record the choice, or the next profile pull adopts the
 			     account's saved locale and bounces them back to English
 			     (langChoice.test.ts). Modified clicks go to the browser: the href
 			     is already that locale's home, so a new tab opens it right. -->
 			<h2 class="footer-heading" id="footer-lang-heading">{t('nav.language')}</h2>
-			<details class="footer-lang">
-				<summary class="field footer-lang-current" aria-describedby="footer-lang-heading">
-					<span lang={lang.current} dir={getTextDirection(lang.current)}>{currentName}</span>
-					<Icon name="chevron-right" size={16} mirror={false} class="footer-lang-chevron" />
-				</summary>
-				<ul class="footer-lang-list" aria-labelledby="footer-lang-heading">
-					{#each footerLangs as l (l.code)}
-						<li>
-							<a
-								href={localizeHref('/', { locale: l.code as (typeof locales)[number] })}
-								class="footer-lang-link"
-								aria-current={l.code === lang.current ? 'true' : undefined}
-								onclick={(e) => {
-									if (!isUnmodifiedPrimaryClick(e)) return;
-									e.preventDefault();
-									lang.choose(l.code);
-								}}
+			<!-- Shown, not folded away (nav/footer review #7): the footer's
+			     strongest promise is "available in your language", and behind a
+			     closed row a visitor had to open it to find theirs. -->
+			<ul class="footer-lang-chips" aria-labelledby="footer-lang-heading">
+				{#each footerLangs as l (l.code)}
+					<li>
+						<a
+							href={localizeHref('/', { locale: l.code as (typeof locales)[number] })}
+							class="footer-lang-link"
+							aria-current={l.code === lang.current ? 'true' : undefined}
+							onclick={(e) => {
+								if (!isUnmodifiedPrimaryClick(e)) return;
+								e.preventDefault();
+								lang.choose(l.code);
+							}}
+						>
+							<span class="footer-lang-name" lang={l.code} dir={getTextDirection(l.code)}
+								>{l.native_name}</span
 							>
-								<span class="footer-lang-name" lang={l.code} dir={getTextDirection(l.code)}
-									>{l.native_name}</span
-								>
-								{#if LIVE_LOCALE_BOOKS[l.code]}
-									<span class="footer-lang-count">
-										{LIVE_LOCALE_BOOKS[l.code]}
-										{i18n.tn(LIVE_LOCALE_BOOKS[l.code], 'common.bookOne', 'common.bookMany')}
+							{#if LIVE_LOCALE_BOOKS[l.code]}
+								<span class="footer-lang-count">
+									<span aria-hidden="true">{LIVE_LOCALE_BOOKS[l.code].toLocaleString(lang.current)}</span>
+									<span class="sr-only">
+										{i18n.count(LIVE_LOCALE_BOOKS[l.code], 'common.bookOne', 'common.bookMany')}
 									</span>
-								{/if}
-							</a>
-						</li>
-					{/each}
-				</ul>
-			</details>
+								</span>
+							{/if}
+						</a>
+					</li>
+				{/each}
+			</ul>
 			<!-- The utility links a reader looks for last. Feedback is a modal when
 			     signed in; signed out it needs an account first, so it links to
 			     /login. RSS serves every language. -->
@@ -283,6 +289,23 @@
 		</div>
 	</div>
 
+	<!-- The family of sites: Ochorus's sister projects from the same studio,
+	     each named (a brand, so never translated) with one line on what it is
+	     for. The Open Word Bible first: it is the Bible Ochorus quotes. -->
+	<nav class="border-t border-border" aria-labelledby="footer-family-heading">
+		<div class="chrome-col px-5 py-6">
+			<h2 class="footer-heading" id="footer-family-heading">{t('footer.familyHeading')}</h2>
+			<ul class="footer-family">
+				{#each FAMILY_SITES as site (site.href)}
+					<li>
+						<a class="footer-family-name" href={site.href} rel="external noopener">{site.name}</a>
+						<p class="footer-family-about">{t(site.aboutKey)}</p>
+					</li>
+				{/each}
+			</ul>
+		</div>
+	</nav>
+
 	<!-- Bible credit. Renders only for a locale whose Bible is licensed rather
 	     than public domain — today that is Hindi alone (IRV, CC BY-SA 4.0). It
 	     sits in the footer because the verses it credits are quoted inside
@@ -300,17 +323,24 @@
 		</p>
 	{/if}
 
-	<!-- The closing word as one small line, verbatim from this locale's own
-	     Bible ($lib/benediction; none where that Bible lacks it), beside the
-	     copyright. lang/dir so it is voiced and set in its own language; bdi
-	     keeps the verse span's own order inside an RTL line. Symbol, year and
-	     the product's own name need no translating. -->
+	<!-- The closing word, set as a sign-off under the logo (nav/footer
+	     review #8) rather than fine print beside the copyright: it is the one
+	     part of the footer only Ochorus would have. Verbatim from this
+	     locale's own Bible ($lib/benediction; none where that Bible lacks it).
+	     lang/dir so it is voiced and set in its own language; bdi keeps the
+	     verse span's own order inside an RTL line. © sits under it, quiet. -->
 	<div class="border-t border-border">
-		<div class="footer-foot chrome-col px-5 py-4 text-small text-muted">
+		<div class="footer-foot chrome-col px-5 py-6 text-small text-muted">
+			<!-- The logo as the sign-off (logo ideas #10, 2026-12-07): centred and
+			     large enough to read its name, like the last page of a printed book,
+			     with the blessing beneath it. It took the fleuron's place. -->
+			<a class="footer-signoff" href={localizeHref('/')} aria-label={t('common.home')}>
+				<BrandMark height={60} />
+			</a>
 			{#if blessing}
 				<p class="footer-blessing" lang={lang.current} dir={getTextDirection(lang.current)}>
 					<span class="footer-blessing-text">{blessing.text}</span>
-					<span class="whitespace-nowrap ms-1">{blessing.book} <bdi dir="ltr">{blessing.passage}</bdi></span>
+					<span class="footer-blessing-ref">{blessing.book} <bdi dir="ltr">{blessing.passage}</bdi></span>
 				</p>
 			{/if}
 			<p class="whitespace-nowrap">© {copyrightYear} Ochorus</p>
@@ -336,21 +366,22 @@
 		   recalcs (every tap that changes state) don't pay for a footer nobody
 		   is looking at (INP). `auto` remembers the real height once rendered;
 		   the figure is the measured band (≈760px stacked on a phone, ≈620px
-		   stacked from sm, ≈420px in its one row from lg).
+		   stacked from sm, ≈420px in its one row from lg), plus the family of
+		   sites under it (≈410px / ≈250px / ≈180px).
 		   Nothing in it is sticky or overflows its box (paint containment would
 		   clip it), and its IntersectionObservers (the resume card's 600px
 		   prefetch, the feedback hand-off) fire as before. */
 		content-visibility: auto;
-		contain-intrinsic-block-size: auto 760px;
+		contain-intrinsic-block-size: auto 1170px;
 	}
 	@media (min-width: 640px) {
 		.site-footer {
-			contain-intrinsic-block-size: auto 620px;
+			contain-intrinsic-block-size: auto 870px;
 		}
 	}
 	@media (min-width: 1024px) {
 		.site-footer {
-			contain-intrinsic-block-size: auto 420px;
+			contain-intrinsic-block-size: auto 600px;
 		}
 	}
 	/* The footer's one colourful gesture: an indigo-to-gold hairline along the
@@ -389,73 +420,47 @@
 		}
 	}
 
-	/* The switcher: a .field-shaped row with a chevron that turns as it opens,
-	   and under it the locales as touch rows (a mis-tap here doesn't scroll,
-	   it switches the whole site's language). */
-	.footer-lang {
-		max-inline-size: 18rem;
-	}
-	.footer-lang-current {
+	/* The languages as a wrap of chips: compact (twelve and growing), but each
+	   still a 36px target, past WCAG 2.2's 24px (a mis-tap here switches the
+	   whole site's language). */
+	.footer-lang-chips {
 		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		gap: 0.5rem;
-		min-block-size: 2.75rem;
-		cursor: pointer;
-		list-style: none;
-	}
-	.footer-lang-current::-webkit-details-marker {
-		display: none;
-	}
-	.footer-lang-current :global(.footer-lang-chevron) {
-		color: var(--muted);
-		rotate: 90deg;
-		transition: rotate var(--duration-fast) ease;
-	}
-	.footer-lang[open] .footer-lang-current :global(.footer-lang-chevron) {
-		rotate: -90deg;
-	}
-	.footer-lang-list {
-		margin-block-start: 0.25rem;
-		padding-block: 0.25rem;
-		border: 1px solid var(--border);
-		border-radius: var(--radius-sm);
-		background: var(--surface);
+		flex-wrap: wrap;
+		gap: 0.4rem;
 	}
 	.footer-lang-link {
-		display: flex;
+		display: inline-flex;
 		align-items: baseline;
-		justify-content: space-between;
-		gap: 0.75rem;
-		min-block-size: 2.75rem;
+		gap: 0.35rem;
+		min-block-size: 2.25rem;
 		align-content: center;
 		flex-wrap: wrap;
-		padding: 0.55rem 0.85rem;
+		padding: 0.3rem 0.75rem;
+		border: 1px solid var(--border);
+		border-radius: var(--radius-pill);
+		background: var(--surface);
 		color: var(--text);
 		text-decoration: none;
 	}
 	.footer-lang-link:hover {
-		background: var(--surface-2);
+		border-color: var(--accent);
 		text-decoration: none;
 	}
 	/* The reader's own language: an accent edge, never the fill alone (Q1). */
 	.footer-lang-link[aria-current] {
-		border-inline-start: 3px solid var(--accent);
-		padding-inline-start: calc(0.85rem - 3px);
+		border-color: var(--accent);
+		box-shadow: inset 0 0 0 1px var(--accent);
 	}
 	.footer-lang-name {
 		font-family: var(--font-display);
+		font-size: var(--fs-small);
 		font-weight: 600;
 		white-space: nowrap;
 	}
 	.footer-lang-count {
-		font-size: var(--fs-small);
+		font-size: var(--fs-micro);
 		color: var(--muted);
-	}
-	@media (prefers-reduced-motion: reduce) {
-		.footer-lang-current :global(.footer-lang-chevron) {
-			transition: none;
-		}
+		font-variant-numeric: tabular-nums;
 	}
 	/* About · Contact · Privacy · Feedback · RSS, wrapping under the select. */
 	/* The links wear app.css's .footer-links recipe (muted, tap padding, the
@@ -468,27 +473,69 @@
 		margin-block-start: 1rem;
 	}
 
-	/* The bottom line: the blessing at the start, the copyright at the end. */
+	/* The family of sites: one per row on a phone, two from sm, four from lg. */
+	.footer-family {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr);
+		gap: 1rem 2rem;
+	}
+	@media (min-width: 640px) {
+		.footer-family {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+	@media (min-width: 1024px) {
+		.footer-family {
+			grid-template-columns: repeat(4, minmax(0, 1fr));
+		}
+	}
+	.footer-family-name {
+		/* Padding grows the tap target without moving the text (as .footer-links). */
+		display: inline-block;
+		padding-block: 0.2rem;
+		font-family: var(--font-display);
+		font-weight: 600;
+		color: var(--text);
+	}
+	.footer-family-about {
+		margin-block-start: 0.15rem;
+		font-size: var(--fs-small);
+		color: var(--muted);
+	}
+
+	/* The sign-off: the logo centred, the blessing under it, © beneath. */
 	.footer-foot {
 		display: flex;
-		flex-wrap: wrap;
-		align-items: baseline;
-		justify-content: space-between;
-		gap: 0.5rem 2rem;
+		flex-direction: column;
+		align-items: center;
+		gap: 0.75rem;
+		text-align: center;
 	}
 	.footer-blessing {
-		flex: 1 1 32rem;
-		max-inline-size: 60rem;
+		max-inline-size: 40rem;
+	}
+	.footer-signoff {
+		color: var(--text);
+	}
+	.footer-signoff:hover {
+		color: var(--accent);
 	}
 	.footer-blessing-text {
 		font-family: var(--font-display);
 		font-style: italic;
+		font-size: var(--fs-body);
 		color: var(--text);
+	}
+	.footer-blessing-ref {
+		display: block;
+		margin-block-start: 0.3rem;
+		font-size: var(--fs-small);
+		white-space: nowrap;
 	}
 	/* These scripts' display faces have no italic, so the browser would fake
 	   a slant. (app.css keeps Korean upright site-wide, but this scoped italic
 	   outranks it, so Korean and Japanese are named here too.) */
-	.footer-blessing:is(:lang(ar), :lang(hi), :lang(am), :lang(ko), :lang(ja)) .footer-blessing-text {
+	.footer-blessing:is(:lang(ar), :lang(hi), :lang(am), :lang(ko), :lang(ja), :lang(zh)) .footer-blessing-text {
 		font-style: normal;
 	}
 

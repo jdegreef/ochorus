@@ -14,7 +14,12 @@
    app.css, so the coverage and weight gates hold for Japanese too.
 
    Noto Serif/Sans JP: the same superfamily as the Korean pair, with the 700 the
-   display stack's headings reach. */
+   display stack's headings reach.
+
+   The native app does not bundle this sheet's woff2 (~12 MB): its build
+   resolves the sheet to nothing and the app downloads the same slices from
+   /fonts/cjk/ the first time a reader needs them — cjk-fonts.js,
+   $lib/cjkFonts, MOBILE.md "CJK fonts in the app". */
 @import '@fontsource/noto-serif-jp/400.css';
 @import '@fontsource/noto-serif-jp/700.css';
 @import '@fontsource/noto-sans-jp/400.css';

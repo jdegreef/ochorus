@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "william-j-seymour",
+ "language": "zh",
+ "job_issue": null,
+ "references": [
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Luke 24:49",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}

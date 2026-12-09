@@ -70,10 +70,10 @@ class AdminUserDeleteTests(TestCase):
     @mock.patch("accounts.supabase_admin.requests.request", return_value=_resp(200))
     def test_revokes_admin_grants_on_the_email(self, _):
         AdminGrant.objects.create(
-            email="Test1@example.com", capability=AdminCapability.REVIEW, verb=AdminVerb.ACT
+            email="Test1@example.com", capability=AdminCapability.TRANSLATE, verb=AdminVerb.ACT
         )
         AdminGrant.objects.create(
-            email="other@example.com", capability=AdminCapability.REVIEW, verb=AdminVerb.ACT
+            email="other@example.com", capability=AdminCapability.TRANSLATE, verb=AdminVerb.ACT
         )
         res = self.client.delete(self.url)
         self.assertEqual(res.json()["grants_revoked"], 1)
@@ -82,7 +82,7 @@ class AdminUserDeleteTests(TestCase):
     @mock.patch("accounts.supabase_admin.requests.request", return_value=_resp(500))
     def test_supabase_failure_keeps_admin_grants(self, _):
         AdminGrant.objects.create(
-            email="test1@example.com", capability=AdminCapability.REVIEW, verb=AdminVerb.ACT
+            email="test1@example.com", capability=AdminCapability.TRANSLATE, verb=AdminVerb.ACT
         )
         self.assertEqual(self.client.delete(self.url).status_code, 502)
         self.assertTrue(AdminGrant.objects.exists())

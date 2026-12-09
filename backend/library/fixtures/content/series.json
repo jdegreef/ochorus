@@ -9,6 +9,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "The heart of a great teacher, in one short book.",
   "created_at": "2026-09-23T00:00:00Z",
   "updated_at": "2026-09-23T00:00:00Z"
  }
@@ -23,6 +24,7 @@
   "audience": "young_readers",
   "min_age": 6,
   "max_age": 10,
+  "tagline": "The whole Bible story, one bedtime at a time.",
   "created_at": "2026-10-10T00:00:00Z",
   "updated_at": "2026-10-10T00:00:00Z"
  }
@@ -37,6 +39,7 @@
   "audience": "young_readers",
   "min_age": 8,
   "max_age": 12,
+  "tagline": "Real people, real danger, and a God who made them brave.",
   "created_at": "2026-09-23T00:00:00Z",
   "updated_at": "2026-09-23T00:00:00Z"
  }
@@ -94,6 +97,7 @@
   "audience": "young_readers",
   "min_age": 9,
   "max_age": 12,
+  "tagline": "Thirty days at a time: roots that go deep in God’s Word.",
   "days_per_book": 30,
   "created_at": "2026-09-23T00:00:00Z",
   "updated_at": "2026-09-23T00:00:00Z"
@@ -129,6 +133,7 @@
   "audience": "young_readers",
   "min_age": 9,
   "max_age": 12,
+  "tagline": "Thirty days at a time: strength under control.",
   "days_per_book": 30,
   "created_at": "2026-09-23T00:00:00Z",
   "updated_at": "2026-09-23T00:00:00Z"
@@ -144,6 +149,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "They counted the cost and followed Christ anyway.",
   "created_at": "2026-09-26T00:00:00Z",
   "updated_at": "2026-09-26T00:00:00Z"
  }
@@ -158,6 +164,7 @@
   "audience": "teens",
   "min_age": null,
   "max_age": null,
+  "tagline": "The great classics and the lives behind them, told straight.",
   "created_at": "2026-09-28T00:00:00Z",
   "updated_at": "2026-09-28T00:00:00Z"
  }
@@ -172,6 +179,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "The Holy Spirit, from Genesis to Revelation.",
   "created_at": "2026-10-02T00:00:00Z",
   "updated_at": "2026-10-02T00:00:00Z"
  }
@@ -186,6 +194,7 @@
   "audience": "teens",
   "min_age": 13,
   "max_age": 17,
+  "tagline": "Hard questions, honest answers, and a hope that holds.",
   "days_per_book": 30,
   "created_at": "2026-10-07T00:00:00Z",
   "updated_at": "2026-10-07T00:00:00Z"
@@ -220,6 +229,7 @@
   "audience": "teens",
   "min_age": 13,
   "max_age": 17,
+  "tagline": "The questions you actually ask about God, answered straight.",
   "created_at": "2026-10-07T00:00:00Z",
   "updated_at": "2026-10-07T00:00:00Z"
  }
@@ -234,6 +244,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "Plain talk and homespun wisdom from Spurgeon’s farmhand.",
   "created_at": "2026-10-10T00:00:00Z",
   "updated_at": "2026-10-10T00:00:00Z"
  }
@@ -248,6 +259,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "Spurgeon’s counsel to young preachers: warm, wise and blunt.",
   "created_at": "2026-10-10T00:00:00Z",
   "updated_at": "2026-10-10T00:00:00Z"
  }
@@ -262,6 +274,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "Learn to pray from those who prayed before you.",
   "created_at": "2026-11-04T00:00:00Z",
   "updated_at": "2026-11-04T00:00:00Z"
  }
@@ -276,6 +289,7 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "The whole Bible, freshly translated and free for everyone.",
   "created_at": "2026-11-11T00:00:00Z",
   "updated_at": "2026-11-11T00:00:00Z"
  }
@@ -290,8 +304,24 @@
   "audience": "adults",
   "min_age": null,
   "max_age": null,
+  "tagline": "Every verse of the Gospels, opened by the Fathers.",
   "created_at": "2026-11-13T00:00:00Z",
   "updated_at": "2026-11-13T00:00:00Z"
+ }
+},
+{
+ "model": "library.series",
+ "fields": {
+  "slug": "learning-to-pray-with",
+  "title": "Learning to Pray With",
+  "description": "Learn to pray by walking with one great man or woman of prayer at a time. Each book follows one life from beginning to end and lets them speak in their own words, and every chapter ends with a practice for the week, a written prayer and questions for reflection or discussion.",
+  "sort_order": 160,
+  "audience": "adults",
+  "min_age": null,
+  "max_age": null,
+  "tagline": "Walk with one great praying life, and learn to pray.",
+  "created_at": "2026-12-03T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z"
  }
 },
 {
@@ -636,6 +666,19 @@
  "model": "library.seriestranslation",
  "fields": {
   "series": [
+   "brave-for-god"
+  ],
+  "language": "zh",
+  "title": "为神勇敢",
+  "description": "给小读者的信心真实故事：来自世界各地的普通人，他们信靠神，神就使他们变得勇敢。",
+  "created_at": "2026-12-03T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
    "daughters-of-the-king"
   ],
   "language": "am",
@@ -709,6 +752,21 @@
   "series": [
    "daughters-of-the-king"
   ],
+  "language": "ja",
+  "title": "王さまの娘たち——女の子のための神さまとすごす30日",
+  "description": "9歳から12歳の女の子のための、30日間のデボーション・シリーズ。王さまの娘であるあなたがだれなのか、そして神さまを信頼した聖書と歴史の中の勇敢な女性たちを伝えます。",
+  "verse_text": "わたしはあなたがたの父となり、あなたがたはわたしの息子、娘となる",
+  "verse_ref": "第二コリント6:18",
+  "created_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-02T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "daughters-of-the-king"
+  ],
   "language": "ko",
   "title": "왕의 딸들 – 소녀를 위한 하나님과 함께하는 30일",
   "description": "9세에서 12세 소녀들을 위한 30일 묵상집입니다. 왕의 딸로서 나는 누구인지, 그리고 하나님을 신뢰한 성경과 역사 속 용감한 여성들을 다룹니다.",
@@ -754,6 +812,19 @@
   "series": [
    "daughters-of-the-king"
   ],
+  "language": "ru",
+  "title": "Дочери Царя – 30 дней с Богом для девочек",
+  "description": "Тридцатидневные чтения для девочек от 9 до 12 лет: кто ты как дочь Царя, и отважные женщины Библии и истории, которые доверились Ему.",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "daughters-of-the-king"
+  ],
   "language": "sw",
   "title": "Binti za Mfalme – Siku 30 na Mungu kwa Wasichana",
   "description": "Tafakari za siku 30 kwa wasichana wenye umri wa miaka 9 hadi 12: wewe ni nani kama binti wa Mfalme, na wanawake jasiri wa Biblia na wa historia waliomtumaini Yeye.",
@@ -791,6 +862,19 @@
   "verse_ref": "2 Cô-rinh-tô 6:18",
   "created_at": "2026-11-09T00:00:00Z",
   "updated_at": "2026-11-09T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "daughters-of-the-king"
+  ],
+  "language": "zh",
+  "title": "王的女儿——女孩与神同行30天",
+  "description": "为9至12岁女孩预备的三十天灵修：你作为王的女儿是谁，以及圣经和历史中那些信靠祂的勇敢女性。",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
  }
 },
 {
@@ -864,6 +948,19 @@
   "series": [
    "key-teachings"
   ],
+  "language": "ja",
+  "title": "教えの核心",
+  "description": "一人の古典的著者の教えの核心へと導く、Ochorusによる短く忠実な手引きのシリーズです。各章は問いと祈りで結ばれ、読者を著者自身の書物へと案内します。",
+  "created_at": "2026-12-02T00:00:00Z",
+  "updated_at": "2026-12-02T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "key-teachings"
+  ],
   "language": "ko",
   "title": "핵심 가르침",
   "description": "Ochorus가 펴내는 짧고 충실한 안내서로, 고전 작가 한 사람의 가르침의 핵심으로 독자를 이끕니다. 각 장은 질문과 기도로 끝나며, 독자를 그 작가가 직접 쓴 책들로 안내합니다.",
@@ -903,6 +1000,19 @@
   "series": [
    "key-teachings"
   ],
+  "language": "ru",
+  "title": "Ключевые учения",
+  "description": "Краткие и верные путеводители от Ochorus к сердцевине учения одного классического автора — каждая глава завершается вопросами и молитвой и ведёт читателя к собственным книгам автора.",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "key-teachings"
+  ],
   "language": "sw",
   "title": "Mafundisho Makuu",
   "description": "Miongozo mifupi na yenye uaminifu ya Ochorus kuhusu kiini cha mafundisho ya mwandishi mmoja wa kale — kila sura inamalizika kwa maswali na sala, na kumwelekeza msomaji kwenye vitabu vya mwandishi mwenyewe.",
@@ -934,6 +1044,19 @@
   "description": "Những quyển hướng dẫn ngắn gọn và trung thực của Ochorus, đi vào cốt lõi sự dạy dỗ của một tác giả kinh điển — mỗi chương kết thúc bằng các câu hỏi và một lời cầu nguyện, rồi dẫn người đọc đến chính các sách của tác giả ấy.",
   "created_at": "2026-11-09T00:00:00Z",
   "updated_at": "2026-11-09T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "key-teachings"
+  ],
+  "language": "zh",
+  "title": "核心教导",
+  "description": "Ochorus 编写的简短而忠实的导读，带领读者进入一位经典作者教导的核心——每章以问题和祷告结束，并引导读者去读作者本人的著作。",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
  }
 },
 {
@@ -986,6 +1109,19 @@
   "description": "उन पुरुषों और स्त्रियों की पूर्ण मसीही जीवनियाँ जिन्होंने कीमत का हिसाब लगाया और फिर भी मसीह के पीछे चले — हर जीवन उसकी शिक्षा के साथ कहा गया, पवित्रशास्त्र की कसौटी पर परखा गया, और कृतज्ञता से लिखा गया, पर बिना अतिशय महिमामंडन के।",
   "created_at": "2026-09-27T00:00:00Z",
   "updated_at": "2026-09-27T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "portraits-of-courage"
+  ],
+  "language": "ja",
+  "title": "勇気の肖像",
+  "description": "代価を計算したうえで、それでもキリストに従った男女の、本格的なキリスト教伝記です。一人ひとりの生涯をその教えと共に語り、聖書に照らして吟味し、感謝をもって、しかし聖人伝として美化することなく書いています。",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
  }
 },
 {
@@ -1254,6 +1390,19 @@
   "series": [
    "rooted"
   ],
+  "language": "ru",
+  "title": "Укоренённые – 30 дней с Богом для юных",
+  "description": "Тридцатидневные размышления для читателей от 9 до 12 лет, книга за книгой: стих из Библии, что он значит, вопрос для размышления, одно дело, которое можно попробовать, и молитва.",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "rooted"
+  ],
   "language": "sw",
   "title": "Wenye Mizizi – Siku 30 na Mungu kwa Vijana",
   "description": "Tafakari za siku thelathini kwa wasomaji wenye umri wa miaka 9 hadi 12, kitabu kimoja baada ya kingine: mstari wa Biblia, maana yake, swali la kufikiria, jambo la kujaribu, na sala.",
@@ -1285,6 +1434,19 @@
   "description": "Sách tĩnh nguyện ba mươi ngày cho các em từ 9 đến 12 tuổi, mỗi lần một quyển: một câu Kinh Thánh, ý nghĩa của câu ấy, một câu hỏi để suy nghĩ, một việc để thực hành và một lời cầu nguyện.",
   "created_at": "2026-10-26T00:00:00Z",
   "updated_at": "2026-10-26T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "rooted"
+  ],
+  "language": "zh",
+  "title": "扎根——少年儿童与神同行30天",
+  "description": "写给9到12岁读者的三十天灵修，一次一本书：一节经文，它的意思，一个值得想一想的问题，一件可以试着去做的事，以及一段祷告。",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
  }
 },
 {
@@ -1436,6 +1598,32 @@
   "series": [
    "straight-talk"
   ],
+  "language": "ru",
+  "title": "Начистоту",
+  "description": "Христианская классика и подлинные жизни, пересказанные для подростков — честно и простыми словами: путник Беньяна на пути к Небесному Граду, прямые беседы Сперджена с фермы и мужчины и женщины, поставившие всё на Бога.",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "straight-talk"
+  ],
+  "language": "sw",
+  "title": "Mazungumzo ya Wazi",
+  "description": "Vitabu vya kale vya Kikristo na maisha ya kweli yaliyosimuliwa upya kwa ajili ya vijana, kwa uaminifu na kwa maneno rahisi: msafiri wa Bunyan njiani kuelekea Mji wa Mbinguni, maneno ya wazi ya Spurgeon kutoka shambani, na wanaume na wanawake waliohatarisha kila kitu kwa ajili ya Mungu.",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "straight-talk"
+  ],
   "language": "uk",
   "title": "Відверта розмова",
   "description": "Християнська класика та правдиві життєві історії, переказані для підлітків — чесно й простими словами: Беньянів прочанин на шляху до Небесного міста, відверті бесіди Сперджена з ферми, а також чоловіки й жінки, які поставили все на Бога.",
@@ -1454,6 +1642,19 @@
   "description": "Những tác phẩm kinh điển Cơ Đốc và những cuộc đời có thật được kể lại cho bạn đọc tuổi thiếu niên, thẳng thắn và bằng lời lẽ giản dị: người hành hương của Bunyan trên đường đến Thành Thiên Thượng, những lời nói thẳng của Spurgeon từ nông trại, và những người nam người nữ đã đặt cược tất cả nơi Đức Chúa Trời.",
   "created_at": "2026-10-24T00:00:00Z",
   "updated_at": "2026-10-24T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "straight-talk"
+  ],
+  "language": "zh",
+  "title": "直言不讳",
+  "description": "为青少年读者重述的基督教经典与真实人生，坦诚而浅白：班扬笔下奔向天城的天路客，司布真来自农庄的直白话语，以及那些把一切押在神身上的男男女女。",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
  }
 },
 {
@@ -1527,6 +1728,19 @@
   "series": [
    "tell-me-the-story"
   ],
+  "language": "ja",
+  "title": "おはなしをきかせて",
+  "description": "子どものために語り直した聖書のおはなし。旧約のおはなし、イエスさまのご生涯、新約のおはなしの三部でできています。どのおはなしも寝る前に声に出して読めるほど短く、最後にお祈りと、いっしょに話し合うための質問があります。",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "tell-me-the-story"
+  ],
   "language": "ko",
   "title": "이야기를 들려주세요",
   "description": "어린이를 위해 다시 들려주는 성경 속 이야기로, 구약 이야기, 예수님의 생애, 신약 이야기의 세 부분으로 되어 있습니다. 한 편 한 편이 잠자리에서 소리 내어 읽어 주기 좋을 만큼 짧으며, 기도와 함께 이야기 나눌 질문으로 끝납니다.",
@@ -1558,6 +1772,19 @@
   "description": "As histórias da própria Bíblia recontadas para crianças, em três partes: Histórias do Antigo Testamento, A vida de Jesus e Histórias do Novo Testamento. Cada história é curta o bastante para ser lida em voz alta na hora de dormir e termina com uma oração e perguntas para conversar juntos.",
   "created_at": "2026-11-08T00:00:00Z",
   "updated_at": "2026-11-08T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "tell-me-the-story"
+  ],
+  "language": "ru",
+  "title": "Расскажи мне историю",
+  "description": "Библейские истории, пересказанные для детей, в трёх частях: истории Ветхого Завета, жизнь Иисуса и истории Нового Завета. Каждая история достаточно короткая, чтобы прочитать её вслух перед сном, и заканчивается молитвой и вопросами для общего разговора.",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
  }
 },
 {
@@ -1603,6 +1830,32 @@
  "model": "library.seriestranslation",
  "fields": {
   "series": [
+   "tell-me-the-story"
+  ],
+  "language": "zh",
+  "title": "给我讲故事",
+  "description": "为孩子重述的圣经故事，分为三部：旧约故事、耶稣的一生和新约故事。每个故事都很短，适合睡前朗读，结尾有一段祷告和几个一起讨论的问题。",
+  "created_at": "2026-12-06T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
+  "language": "am",
+  "title": "መጽሐፍ ቅዱስ",
+  "description": "የመጽሐፍ ቅዱስ መጻሕፍት በOpen Word Bible፣ ከዕብራይስጥና ከግሪክኛ የተተረጎመና የሕዝብ ሀብት እንዲሆን በነጻ የተሰጠ አዲስ ትርጉም፣ ከዘፍጥረት እስከ ዮሐንስ ራእይ በቅደም ተከተላቸው። እያንዳንዱ መጽሐፍ ስለ አወቃቀሩና ስለ ትርጉሙ የሚናገር መግቢያ፣ እንዲሁም ቀጥሎ ምን ማንበብ እንደሚገባ የሚጠቁም ማጠቃለያ አለው።",
+  "created_at": "2026-11-26T00:00:00Z",
+  "updated_at": "2026-11-26T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
    "the-bible"
   ],
   "language": "es",
@@ -1631,6 +1884,19 @@
   "series": [
    "the-bible"
   ],
+  "language": "hi",
+  "title": "बाइबल",
+  "description": "Open Word Bible में बाइबल की पुस्तकें, जो इब्रानी और यूनानी से किया गया एक नया अनुवाद है और मुक्त रूप से सार्वजनिक डोमेन को दिया गया है, उत्पत्ति से प्रकाशितवाक्य तक के क्रम में। हर पुस्तक के साथ उसकी बनावट और अर्थ पर एक भूमिका, और आगे क्या पढ़ें, इस पर एक उपसंहार है।",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
   "language": "pt",
   "title": "A Bíblia",
   "description": "Os livros da Bíblia na Open Word Bible, uma nova tradução do hebraico e do grego dedicada livremente ao domínio público, na sua ordem, de Gênesis a Apocalipse. Cada livro tem uma introdução à sua forma e ao seu sentido, e uma conclusão sobre o que ler em seguida.",
@@ -1649,6 +1915,45 @@
   "description": "Книги Библии в переводе Open Word Bible, новом переводе с еврейского и греческого, свободно переданном в общественное достояние, в порядке от Бытия до Откровения. У каждой книги есть введение о её строении и смысле и заключение о том, что читать дальше.",
   "created_at": "2026-11-23T00:00:00Z",
   "updated_at": "2026-11-23T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
+  "language": "sw",
+  "title": "Biblia",
+  "description": "Vitabu vya Biblia katika Open Word Bible, tafsiri mpya kutoka Kiebrania na Kigiriki iliyotolewa bure kwa umma, kwa mpangilio wake kuanzia Mwanzo hadi Ufunuo. Kila kitabu kina utangulizi kuhusu muundo na maana yake, na hitimisho kuhusu kinachofaa kusomwa baadaye.",
+  "created_at": "2026-11-26T00:00:00Z",
+  "updated_at": "2026-11-26T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
+  "language": "vi",
+  "title": "Kinh Thánh",
+  "description": "Các sách trong Kinh Thánh theo bản Open Word Bible, một bản dịch mới từ tiếng Hê-bơ-rơ và tiếng Hy Lạp được hiến tặng tự do vào phạm vi công cộng, theo thứ tự từ Sáng Thế Ký đến Khải Huyền. Mỗi sách có một lời giới thiệu về cấu trúc và ý nghĩa của sách, và một lời kết gợi ý nên đọc gì tiếp theo.",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
+  "language": "zh",
+  "title": "圣经",
+  "description": "Open Word Bible 中的圣经书卷。这是一个从希伯来文和希腊文翻译、无偿贡献给公共领域的新译本，按照从创世记到启示录的次序排列。每一卷都有一篇介绍全书结构和意义的导言，以及一篇指引你接下来读什么的结语。",
+  "created_at": "2026-11-30T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z"
  }
 },
 {
@@ -1696,11 +2001,63 @@
   "series": [
    "the-lamplighters-of-gloamhaven"
   ],
+  "language": "hi",
+  "title": "ग्लोमहेवन के दीपवाले",
+  "description": "युवा पाठकों के लिए एक साहसिक श्रृंखला, जो शापित सूरज के नीचे बसे एक देश में घटती है। दो बच्चे, एक ऐसा दीपक जिसे न खरीदा जा सकता है न चुराया जा सकता है, और उस पहाड़ तक की लंबी राह जहाँ लौ की शुरुआत हुई थी: प्रकाश, साहस और उस अनुग्रह की कहानी जिसे कोई कमा नहीं सकता।",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-lamplighters-of-gloamhaven"
+  ],
   "language": "pt",
   "title": "Os Acendedores de Lampiões de Gloamhaven",
   "description": "Uma série de aventuras para jovens leitores, numa terra sob um sol amaldiçoado. Duas crianças, uma lamparina que não se pode comprar nem roubar, e o longo caminho até a montanha onde a Chama começou: uma história de luz, de coragem e da graça que ninguém pode merecer.",
   "created_at": "2026-11-13T00:00:00Z",
   "updated_at": "2026-11-13T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-lamplighters-of-gloamhaven"
+  ],
+  "language": "sw",
+  "title": "Wawashaji Taa wa Gloamhaven",
+  "description": "Mfululizo wa visa vya kusisimua kwa wasomaji vijana, katika nchi iliyo chini ya jua lililolaaniwa. Watoto wawili, taa isiyoweza kununuliwa wala kuibwa, na safari ndefu kuelekea mlima ambako Mwali ulianzia: hadithi ya nuru, ya ujasiri na ya neema ambayo hakuna mtu anayeweza kuistahili.",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-lamplighters-of-gloamhaven"
+  ],
+  "language": "uk",
+  "title": "Ліхтарники Ґлоумгейвена",
+  "description": "Пригодницька серія для юних читачів, дія якої відбувається в краю під проклятим сонцем. Двоє дітей, ліхтар, якого не можна ні купити, ні вкрасти, і довга дорога до гори, де зародилося Полум’я: історія про світло, мужність і благодать, якої ніхто не може заслужити.",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-lamplighters-of-gloamhaven"
+  ],
+  "language": "vi",
+  "title": "Những Người Thắp Đèn xứ Gloamhaven",
+  "description": "Một bộ truyện phiêu lưu dành cho độc giả nhỏ tuổi, lấy bối cảnh một vùng đất dưới một mặt trời bị nguyền rủa. Hai đứa trẻ, một ngọn đèn không thể mua cũng không thể đánh cắp, và con đường dài đến ngọn núi nơi Ngọn Lửa bắt đầu: một câu chuyện về ánh sáng, lòng can đảm và ân điển không ai có thể tự giành lấy.",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
  }
 },
 {
@@ -1716,6 +2073,21 @@
   "verse_ref": "1 ጢሞቴዎስ 4:12",
   "created_at": "2026-11-12T00:00:00Z",
   "updated_at": "2026-11-12T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "ar",
+  "title": "كانوا شبابًا",
+  "description": "قصص حقيقية للقرّاء من سن 13 إلى 17 عن أناس بدأ إيمانهم أو امتُحن قبل أن يكبروا، مرويّة كاملة، وبكلماتهم هم حيث وصلتنا، مع أسئلة للتفكير.",
+  "verse_text": "لَا يَسْتَهِنْ أَحَدٌ بِحَدَاثَتِكَ",
+  "verse_ref": "تيموثاوس الأولى 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
  }
 },
 {
@@ -1754,6 +2126,36 @@
   "series": [
    "they-were-young"
   ],
+  "language": "hi",
+  "title": "वे जवान थे",
+  "description": "13 से 17 वर्ष के पाठकों के लिए उन लोगों की सच्ची कहानियाँ जिनका विश्वास बड़े होने से पहले शुरू हुआ या परखा गया — पूरी सुनाई गईं, जहाँ उनके अपने शब्द मिलते हैं वहाँ उन्हीं के शब्दों में, और सोचने के लिए प्रश्नों के साथ।",
+  "verse_text": "कोई तेरी जवानी को तुच्छ न समझने पाए",
+  "verse_ref": "1 तीमुथियुस 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "ja",
+  "title": "彼らは若かった",
+  "description": "13歳から17歳の読者のための実話です。大人になる前に信仰が始まった人、あるいは信仰を試された人々の物語を、できるかぎり本人の言葉で、省かずに伝えます。考えるための問いも添えました。",
+  "verse_text": "あなたが若いからといって、だれにも軽く見られないようにしなさい",
+  "verse_ref": "第一テモテ4:12",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
   "language": "ko",
   "title": "그들이 젊었을 때",
   "description": "13세에서 17세 독자들을 위한 실화예요. 어른이 되기 전에 믿음이 시작되었거나 시험을 받은 사람들의 이야기를, 가능한 한 그들 자신의 말로 온전히 들려주고, 함께 생각해 볼 질문도 담았어요.",
@@ -1769,11 +2171,101 @@
   "series": [
    "they-were-young"
   ],
+  "language": "lg",
+  "title": "Baali Bavubuka",
+  "description": "Emboozi entuufu ez’abasomi ab’emyaka 13 okutuuka ku 17, ez’abantu okukkiriza kwabwe kwatandika oba kwagezesebwa nga tebannakula — zinyumizibwa zonna, mu bigambo byabwe bo bennyini we tubirina, n’ebibuuzo eby’okufumiitirizaako.",
+  "verse_text": "Waleme kubaawo muntu n’omu akunyooma olw’obuvubuka bwo",
+  "verse_ref": "1 Timoseewo 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
   "language": "pt",
   "title": "Eles Eram Jovens",
   "description": "Histórias verdadeiras, para leitores de 13 a 17 anos, de pessoas cuja fé começou, ou foi provada, antes de se tornarem adultas — contadas por inteiro, com as próprias palavras delas quando as temos, e com perguntas para refletir.",
   "created_at": "2026-11-01T00:00:00Z",
   "updated_at": "2026-11-01T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "ru",
+  "title": "Они были молоды",
+  "description": "Правдивые истории для читателей от 13 до 17 лет о людях, чья вера началась или прошла испытание ещё до того, как они выросли, — рассказанные целиком, их собственными словами там, где они сохранились, и с вопросами для размышления.",
+  "verse_text": "Не позволяй никому смотреть на тебя свысока из-за того, что ты молод",
+  "verse_ref": "1 Тимофею 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "sw",
+  "title": "Walikuwa Vijana",
+  "description": "Hadithi za kweli kwa wasomaji wa miaka 13 hadi 17 kuhusu watu ambao imani yao ilianza, au ilijaribiwa, kabla hawajakua — zimesimuliwa kwa ukamilifu, kwa maneno yao wenyewe pale tulipo nayo, pamoja na maswali ya kutafakari.",
+  "verse_text": "Usimwache mtu yeyote akudharau kwa sababu wewe ni kijana",
+  "verse_ref": "1 Timotheo 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "uk",
+  "title": "Вони були молоді",
+  "description": "Правдиві історії для читачів від 13 до 17 років про людей, чия віра почалася або була випробувана ще до того, як вони подорослішали, — розказані повністю, їхніми власними словами там, де вони збереглися, і з запитаннями для роздумів.",
+  "verse_text": "Нїхто ж нехай молодостю твоєю не гордує",
+  "verse_ref": "1 Тимотея 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "vi",
+  "title": "Khi Họ Còn Trẻ",
+  "description": "Những câu chuyện có thật dành cho bạn đọc từ 13 đến 17 tuổi, về những người mà đức tin bắt đầu, hoặc bị thử thách, trước khi họ trưởng thành — được kể trọn vẹn, bằng chính lời của họ khi chúng tôi có, cùng những câu hỏi để suy nghĩ.",
+  "verse_text": "Đừng để ai xem thường con vì con còn trẻ",
+  "verse_ref": "1 Ti-mô-thê 4:12",
+  "created_at": "2026-12-04T00:00:00Z",
+  "updated_at": "2026-12-04T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "zh",
+  "title": "他们曾经年轻",
+  "description": "写给十三到十七岁读者的真实故事，讲述那些在长大成人之前信仰就已开始或经受考验的人——完整地讲述，凡有他们自己的话之处就用他们自己的话，并附有供思考的问题。",
+  "verse_text": "不要让任何人因为你年轻就看不起你",
+  "verse_ref": "提摩太前书 4:12",
+  "created_at": "2026-12-05T00:00:00Z",
+  "updated_at": "2026-12-05T00:00:00Z"
  }
 }
 ]

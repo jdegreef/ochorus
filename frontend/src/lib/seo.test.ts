@@ -1,6 +1,9 @@
+import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
 	hreflangExact,
+	hreflangTag,
 	chapterHreflang,
 	absUrl,
 	jsonLd,
@@ -304,7 +307,7 @@ describe('chapterHreflang', () => {
 		expect(chapterHreflang(path, [], 'en')).toBeNull();
 	});
 
-	it('gives an unreviewed edition (not in the indexed set) no alternates', () => {
+	it('gives an AI-translated edition (not in the indexed set) no alternates', () => {
 		expect(chapterHreflang(path, ['en', 'es'], 'sw')).toBeNull();
 	});
 
@@ -319,5 +322,32 @@ describe('organizationLd', () => {
 		expect(organizationLd('About.', 'hi@example.org').publishingPrinciples).toBe(
 			absUrl('/editorial')
 		);
+	});
+});
+
+describe('hreflangTag', () => {
+	it('names the script for Chinese and leaves every other code as it is', () => {
+		expect(hreflangTag('zh')).toBe('zh-Hans');
+		expect(hreflangTag('ja')).toBe('ja');
+		expect(hreflangTag('en')).toBe('en');
+	});
+
+	it('is what every hreflang attribute in a component prints', () => {
+		// A bare `hreflang={a.loc}` would say "zh" where the sitemap says
+		// "zh-Hans": mixed signals for one URL set.
+		const walk = (dir: string): string[] =>
+			readdirSync(dir).flatMap((f) => {
+				const p = join(dir, f);
+				return statSync(p).isDirectory() ? walk(p) : p.endsWith('.svelte') ? [p] : [];
+			});
+		const bare = walk(join(__dirname, '..'))
+			.flatMap((f) =>
+				[...readFileSync(f, 'utf8').matchAll(/hreflang=\{([\w.]+)\}/g)]
+					// A bare name or member is a locale code; `null` and an Hreflang
+					// object (`headHreflang`, Seo's own prop) are not.
+					.filter((m) => !/^(null|\w*[hH]reflang)$/.test(m[1]))
+					.map((m) => `${f}: ${m[1]}`)
+			);
+		expect(bare).toEqual([]);
 	});
 });

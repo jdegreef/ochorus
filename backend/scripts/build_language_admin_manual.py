@@ -174,7 +174,7 @@ def build_html() -> str:
   <h1>Language Administrator's&nbsp;Manual</h1>
   <div class="rule"></div>
   <p class="tagline">A guide to tending Ochorus in the languages entrusted to you — reading with
-    care, vouching for the work, and passing the rest to the team.</p>
+    care, flagging what reads wrong, and passing the rest to the team.</p>
   <div class="cover-foot"><span class="m">Ochorus</span>
     <span>Free public-domain Christian classics · Edition 1 · 2026</span></div>
 </section>
@@ -187,7 +187,7 @@ def build_html() -> str:
     <li><span><span class="t">Getting started</span><div class="d">Signing in, finding your tools, your languages</div></span></li>
     <li><span><span class="t">What you can and cannot do</span><div class="d">Your access, spelled out plainly</div></span></li>
     <li><span><span class="t">A tour of your dashboard</span><div class="d">Every screen you can open, and what it's for</div></span></li>
-    <li><span><span class="t">Core workflows</span><div class="d">Approving translations, auditing, flagging, feedback</div></span></li>
+    <li><span><span class="t">Core workflows</span><div class="d">Auditing, flagging, feedback</div></span></li>
     <li><span><span class="t">How your changes reach readers</span><div class="d">The two paths — instant flags and pull requests</div></span></li>
     <li><span><span class="t">Ways of working well</span><div class="d">The habits that keep a language trustworthy</div></span></li>
     <li><span><span class="t">What stays with the founder</span><div class="d">The levers reserved for the super admin</div></span></li>
@@ -199,20 +199,19 @@ def build_html() -> str:
   <p class="lead">Ochorus is a free reader for the great public-domain Christian classics — on the web
     and on phones, in many languages. You have been trusted with something specific and precious: the
     care of Ochorus in a language you know from the inside.</p>
-  <p>Most of Ochorus's translations begin as careful machine drafts. They are honest, but they are not
-    yet vouched for. A machine can render a sentence; it cannot feel whether it lands the way a native
-    reader hears it, or whether a verse reads as Scripture rather than as prose. That judgement is
-    yours. As a <strong>language administrator</strong> you read the work in your languages, tell us
-    what is ready and what still needs a human hand, and — when you are satisfied — put your name to it
-    so a reader can trust it.</p>
+  <p>Most of Ochorus's translations are careful AI translations, checked again by AI. They are good, but not
+    perfect. A machine can render a sentence well and still miss, now and then, the way a native
+    reader hears it, or whether a verse reads as Scripture rather than as prose. As a
+    <strong>language administrator</strong> you read the work in your languages as a reader would, and
+    when something reads wrong you flag it so it is fixed properly for everyone.</p>
   <h3>The heart of the role</h3>
   <div class="cardgrid">
     <div class="card"><h4>Read</h4><p>Move through a book, a sermon, or a reader's suggestion in your
       language, the way a reader would.</p></div>
     <div class="card"><h4>Flag</h4><p>When something is off, you don't rewrite production. You file a
       precise note that becomes a proper fix.</p></div>
-    <div class="card"><h4>Approve</h4><p>When a translation genuinely reads well, you approve it — the
-      moment a draft becomes something a reader can trust.</p></div>
+    <div class="card"><h4>Check</h4><p>Audit a work's language and Scripture, and confirm a fix reads
+      right once it ships.</p></div>
     <div class="card"><h4>Repeat</h4><p>Work by work, the library grows more faithful and more
       beautiful in the tongues you serve.</p></div>
   </div>
@@ -220,17 +219,15 @@ def build_html() -> str:
     <p>You will notice you cannot type new text straight into a live book. That is by design — Ochorus's
       pages are built from committed source files so nothing changes under a reader unseen. Your edits
       travel a safe path (Chapter Seven). Think of yourself as the one who <em>catches</em> and
-      <em>vouches</em>, while the machinery does the writing-out.</p></div>
+      <em>flags</em>, while the machinery does the writing-out.</p></div>
 </section>
 
 <section class="chapter">{opener("Two", "Your role at a glance")}
   <p class="lead">Everything here serves one sentence: you keep the library trustworthy in your
-    languages, by reviewing what is drafted and flagging what is wrong — without ever having to touch
+    languages, by reading what readers read and flagging what is wrong — without ever having to touch
     production directly.</p>
   <h3>What you tend</h3>
   <ul>
-    <li><strong>Translations awaiting review</strong> — books, sermons and biographies drafted by the
-      AI pipeline, waiting for a native speaker to approve them or send them back.</li>
     <li><strong>Content quality</strong> — titles, paragraphs and text that read wrong, which you flag
       for a clean fix.</li>
     <li><strong>What's live</strong> — whether a particular edition is shown to readers.</li>
@@ -242,9 +239,9 @@ def build_html() -> str:
     screens show you only your languages, and the tools quietly refuse anything outside them. You never
     see readers' personal information, and you never touch another language's work.</p>
   <div class="callout gold"><span class="tag">The one rule above all others</span>
-    <p>Never approve a translation you have not truly read. The whole point of your approval is that a
-      <em>human who knows the language</em> has vouched for it. Rubber-stamping doesn't just pass a bad
-      sentence — it empties the promise your approval makes to every reader after you.</p></div>
+    <p>Flag what you have truly read. A specific note from a <em>human who knows the language</em> —
+      the sentence, what is wrong, what it should say — is worth more than a dozen vague ones, because
+      it can be fixed once and fixed right.</p></div>
 </section>
 
 <section class="chapter">{opener("Three", "Getting started")}
@@ -270,8 +267,6 @@ def build_html() -> str:
     unless it is naturally global (like viewing a report).</p>
   <h3>What you can do</h3>
   <table class="cando"><thead><tr><th>You can…</th><th>Which means</th></tr></thead><tbody>
-    <tr><td>Approve &amp; return translations</td><td>Work the review queue: mark a drafted book, sermon or bio as reviewed, or send it back as "needs work". Your signature task.</td></tr>
-    <tr><td>Confirm others' review work</td><td>Where a contributor proposed a decision, you can confirm it — a second pair of eyes before a reader sees it.</td></tr>
     <tr><td>Work the content audit</td><td>See the quality checker's findings for your languages and accept or dismiss each one.</td></tr>
     <tr><td>Flag content fixes</td><td>Ask for a title, a chapter's text, or a missing biography to be corrected — filed as a job that becomes a clean pull request.</td></tr>
     <tr><td>Request translations</td><td>Queue a work to be translated into one of your languages.</td></tr>
@@ -299,63 +294,47 @@ def build_html() -> str:
     see, and what it's for.</p>
   <h4>Dashboard</h4>
   <p>Your landing page — the state of the library at a glance, and chips pointing you to what needs
-    attention in your languages: unreviewed translations, unpublished works, authors without a bio.</p>
+    attention in your languages: unpublished works, authors without a bio.</p>
   <h4>Coverage matrix &amp; Language health</h4>
   <p>Coverage is a grid of every work against every language, so you can see where your languages are
-    complete and where the gaps are. Language health rolls interface, content, review and engagement
+    complete and where the gaps are. Language health rolls readiness, content and engagement
     into one ranked readiness score — your bird's-eye view.</p>
   {figure("language-health", "Language health — a ranked readiness score for every language.")}
   <h4>Your language cockpit</h4>
-  <p>Open your own language to see its readiness in detail: what's translated, what's reviewed, what's
+  <p>Open your own language to see its readiness in detail: what's translated, what's
     still outstanding, and the requirements it must meet. You can read everything here; the heavier
     levers — thresholds, going live — stay with the founder.</p>
   {figure("cockpit", "The language cockpit — Luganda's readiness, in detail (read-only for you).")}
-  <h4>Review queue, Content audit &amp; Feedback</h4>
-  <p>The three screens where most of your work happens — each has its own walkthrough in Chapter Six.</p>
+  <h4>Content audit &amp; Feedback</h4>
+  <p>The two screens where most of your work happens — each has its own walkthrough in Chapter Six.</p>
   <h4>Activity, Engagement &amp; Search</h4>
   <p>Read-only windows on what's happening — recent admin activity, how readers use the library, and
     what they search for. Useful context for where your attention is most needed.</p>
 </section>
 
 <section class="chapter">{opener("Six", "Core workflows")}
-  <p class="lead">The step-by-step of the everyday. Start with the first — it is the reason the role
-    exists.</p>
-  <h3>6.1 · Approving a translation</h3>
-  <p>When the pipeline translates a work, it ships marked <em>awaiting native review</em>, and a reader
-    sees that badge until a human clears it. Clearing it is your call.</p>
-  <ol class="steps">
-    <li>Open the <strong>Review queue</strong> and filter to one of your languages.</li>
-    <li>Pick a work and <strong>read it as a reader would</strong> — listening for whether it reads
-      naturally and whether Scripture reads as Scripture. The checks on each row only say the machine
-      found nothing, never that the prose is good.</li>
-    <li>If it reads well, <strong>approve</strong> it — the badge clears. If it doesn't, mark it
-      <strong>needs work</strong> and leave a note saying why.</li>
-  </ol>
-  {figure("review", "The review queue — translations awaiting a native-speaker check, grouped by language.")}
-  <div class="callout stop"><span class="tag">Do not rubber-stamp</span>
-    <p>Approving is not a queue to empty; it is a promise to keep. Approve only what you have truly read.
-      An unread approval is worse than no approval, because it looks exactly like a real one.</p></div>
-  <h3>6.2 · Working the content audit</h3>
+  <p class="lead">The step-by-step of the everyday.</p>
+  <h3>6.1 · Working the content audit</h3>
   <p>The audit flags likely quality problems automatically. Your job is judgement over each one: accept
-    a finding that is actually fine so it stops nagging, or flag a genuine problem for a fix (6.3).</p>
+    a finding that is actually fine so it stops nagging, or flag a genuine problem for a fix (6.2).</p>
   {figure("audit", "The content audit — automatic quality findings, to accept or flag.")}
-  <h3>6.3 · Flagging a content fix</h3>
+  <h3>6.2 · Flagging a content fix</h3>
   <p>When a title is wrong, a chapter reads badly, or an author has no biography, you file a precise
     job — <strong>Fix title</strong>, <strong>Flag text</strong>, or <strong>Request bio</strong>. You
     are not writing the fix; you are pointing at exactly what needs one, and a worker turns it into a
     proper, reviewable change (Chapter Seven).</p>
-  <h3>6.4 · Requesting a translation &amp; publishing</h3>
+  <h3>6.3 · Requesting a translation &amp; publishing</h3>
   <p>From a work not yet in one of your languages, queue a translation — the pipeline produces a fresh
-    draft that returns to you at 6.1. And <strong>publish / unpublish</strong> is the one instant, live
+    translation, final when it ships. And <strong>publish / unpublish</strong> is the one instant, live
     content change: hold back an edition that isn't ready, or bring one forward once it is.</p>
-  <h3>6.5 · The reader-feedback queue <em>(if granted)</em></h3>
+  <h3>6.4 · The reader-feedback queue <em>(if granted)</em></h3>
   <p>Readers can send suggestions from anywhere on the site, each tagged with where they were — which
     book, which chapter, which language.</p>
   <ol class="steps">
     <li>Open <strong>Feedback</strong> and filter by status or type.</li>
-    <li>Read the suggestion; a badge marks trusted submitters, so a native reviewer's note rises to the top.</li>
+    <li>Read the suggestion; a badge marks trusted submitters, so a native speaker's note rises to the top.</li>
     <li><strong>Set a status</strong>, <strong>assign it to yourself</strong>, and leave a note — every
-      change is recorded. Where a suggestion is really a content problem, flag it as a fix (6.3).</li>
+      change is recorded. Where a suggestion is really a content problem, flag it as a fix (6.2).</li>
   </ol>
   {figure("feedback", "The feedback queue — reader suggestions to triage, filter and assign.")}
 </section>
@@ -364,7 +343,7 @@ def build_html() -> str:
   <p class="lead">Understanding this makes the whole role click: your actions travel two different
     roads, and knowing which is which explains why you flag some things and simply toggle others.</p>
   <div class="cardgrid">
-    <div class="card"><h4>The instant road</h4><p>Approving a translation, accepting an audit finding,
+    <div class="card"><h4>The instant road</h4><p>Accepting an audit finding
       and publishing or unpublishing an edition change a live setting straight away. Safe to do
       directly; they take effect the moment you act.</p></div>
     <div class="card"><h4>The careful road</h4><p>Fixing a title, a chapter's text, or a biography
@@ -375,29 +354,22 @@ def build_html() -> str:
     Ochorus's reader pages are pre-built from committed source files, with no editing credentials in
     production at all. A change that skipped the source would vanish at the next rebuild — or reach one
     language and not its translations. The careful road keeps every language honest.</p>
-  <div class="callout indigo"><span class="tag">The badge you're clearing</span>
-    <p>An unreviewed translation wears an <em>"awaiting native review"</em> badge that readers can see.
-      Your approval is precisely what removes it. Never present an unreviewed translation as an
-      original, and never clear the badge for a language you don't truly read.</p></div>
 </section>
 
 <section class="chapter">{opener("Eight", "Ways of working well")}
   <p class="lead">A few habits separate a language readers can lean on from one that merely looks
     finished.</p>
-  <h4>Read before you approve — every time.</h4>
-  <p>The single habit the whole system rests on. If you haven't read it, it isn't reviewed.</p>
+  <h4>Read as a reader would.</h4>
+  <p>Translations ship as finished, so your eyes on the live text are what catch what the checks miss.</p>
   <h4>Flag precisely; don't fix in a hurry.</h4>
   <p>A clear, specific job travels the careful road and lands as a clean change in every affected
     language. A rushed in-place edit helps no one downstream.</p>
-  <h4>Lean on maker-checker as the team grows.</h4>
-  <p>Your ability to <em>confirm</em> another person's review decision lets a contributor do the first
-    pass and you the second — doubling the care without doubling the work.</p>
   <h4>Trust your scope.</h4>
   <p>You are meant to see only your languages and no reader data. That's not the tool holding you
     back — it's the tool keeping your responsibility clear and your conscience clean.</p>
-  <h4>When in doubt, send it back.</h4>
-  <p>"Needs work" with a kind, specific note is never the wrong call. A translation can always be
-    approved tomorrow; an approval is hard to unsay.</p>
+  <h4>When in doubt, flag it.</h4>
+  <p>A kind, specific note is never the wrong call. A fix that turns out unneeded costs a minute;
+    a slip a reader keeps meeting costs far more.</p>
 </section>
 
 <section class="chapter">{opener("Nine", "What stays with the founder")}
@@ -427,10 +399,7 @@ def build_html() -> str:
   </ul>
   <h3>The words we use</h3>
   <dl class="glossary">
-    <dt>Awaiting native review</dt><dd>A translation drafted by the AI pipeline that no human native
-      speaker has yet vouched for. Readers see a badge; your approval clears it.</dd>
-    <dt>Reviewed / approved</dt><dd>A translation a language admin has read and vouched for.</dd>
-    <dt>Review queue</dt><dd>The screen listing everything awaiting a native-speaker check.</dd>
+    <dt>AI translation</dt><dd>Every translated work: made and checked with AI, final when it ships.</dd>
     <dt>Content-edit job</dt><dd>A precise request to fix a title, a chapter's text, or a biography —
       the careful road that becomes a reviewable change rather than a live edit.</dd>
     <dt>Translation job</dt><dd>A request to translate a work into one of your languages.</dd>
@@ -457,6 +426,8 @@ def main() -> None:
                 "--headless",
                 "--disable-gpu",
                 "--no-pdf-header-footer",
+                # Chrome refuses to run as root without it (CI / cloud containers).
+                *(["--no-sandbox"] if os.geteuid() == 0 else []),
                 "--virtual-time-budget=12000",
                 f"--print-to-pdf={OUT}",
                 f"file://{hp}",

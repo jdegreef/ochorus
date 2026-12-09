@@ -311,8 +311,11 @@ describe('font stacks', () => {
 			const scripts = SHEET_FILES.filter((f) => f !== 'fonts-reader.css');
 			expect(new Set(scripts)).toEqual(new Set(Object.keys(SCRIPT_FONTS).map((l) => `fonts-${l}.css`)));
 			// The values are `?url` imports, which vitest resolves to '' — so the
-			// pairing is read from the module's source.
-			const src = readFileSync(join(process.cwd(), 'src/lib/fontSheets.ts'), 'utf-8');
+			// pairing is read from the modules' source (the CJK sheets live in
+			// cjkFontSheets.ts, which the app build replaces with an empty map).
+			const src = ['fontSheets.ts', 'cjkFontSheets.ts']
+				.map((f) => readFileSync(join(process.cwd(), 'src/lib', f), 'utf-8'))
+				.join('\n');
 			const fileOf = Object.fromEntries(
 				[...src.matchAll(/^import (\w+) from '\.\/(fonts-[a-z-]+\.css)\?url';$/gm)].map(([, id, f]) => [id, f])
 			);

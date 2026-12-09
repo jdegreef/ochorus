@@ -26,7 +26,8 @@
 		title,
 		headingClass = 'text-h3',
 		openFirst = true,
-		hint = ''
+		hint = '',
+		class: cls = 'mt-12'
 	}: {
 		items: { q: string; a: string }[];
 		title: string;
@@ -36,11 +37,13 @@
 		openFirst?: boolean;
 		/** One muted line under the heading (e.g. who the answers are for). */
 		hint?: string;
+		/** The section's own classes: its top margin, by default. */
+		class?: string;
 	} = $props();
 </script>
 
 {#if items.length}
-	<section id="questions" class="jump-anchor mt-12" aria-labelledby="qa-heading">
+	<section id="questions" class="jump-anchor {cls}" aria-labelledby="qa-heading">
 		<h2 id="qa-heading" class={headingClass}>{title}</h2>
 		{#if hint}
 			<p class="mt-1 text-small text-muted">{hint}</p>
@@ -98,6 +101,24 @@
 		font-size: var(--fs-body);
 		line-height: 1.7;
 		color: var(--muted);
+	}
+	/* The answer opens and closes smoothly where the browser can animate a
+	   <details> (::details-content + interpolate-size); elsewhere it snaps, as
+	   before. */
+	@media (prefers-reduced-motion: no-preference) {
+		.qa-item {
+			interpolate-size: allow-keywords;
+		}
+		.qa-item::details-content {
+			block-size: 0;
+			overflow: clip;
+			transition:
+				block-size var(--duration-fast) ease,
+				content-visibility var(--duration-fast) allow-discrete;
+		}
+		.qa-item[open]::details-content {
+			block-size: auto;
+		}
 	}
 	@media (prefers-reduced-motion: reduce) {
 		.qa-q :global(.qa-chevron) {

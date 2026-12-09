@@ -19,7 +19,6 @@ from pathlib import Path
 from django.test import SimpleTestCase
 
 from library import requote as rq
-from library.admin_views.quality import _blocks as admin_blocks
 from library.content_fixtures import render_rows
 from library.translation import USFM_ORDER
 
@@ -93,15 +92,39 @@ class ReferenceTests(SimpleTestCase):
             rq.local_citations("(Kumbukumbu la Torati 6:5)", "sw")[0].usfm, "DEU"
         )
 
+    def test_russian_citations_name_both_bibles(self):
+        # Synodal's "3 Царств" and OWB-ru's "1 Царей" are the same book.
+        self.assertEqual(rq.local_citations("(3 Царств 19:12)", "ru")[0].usfm, "1KI")
+        self.assertEqual(rq.local_citations("(1 Царей 19:12)", "ru")[0].usfm, "1KI")
+        self.assertEqual(
+            rq.local_citations("(Римлянам 8:28; Псалом 23:1)", "ru")[0].label,
+            "Romans 8:28",
+        )
+
+    def test_an_article_loads_like_a_sermon(self):
+        row = {
+            "model": "library.article",
+            "fields": {"slug": "t", "language": "ru", "body_html": "<p>а</p><p>б</p>"},
+        }
+        work = rq.load_work(
+            "article",
+            "t",
+            "ru",
+            lambda p: render_rows([row]) if "articles" in str(p) else None,
+        )
+        self.assertEqual(len(work.blocks), 2)
+
 
 class BlockTests(SimpleTestCase):
-    def test_blocks_are_the_admin_views_blocks(self):
+    def test_blocks_are_the_rendered_text_of_each_block(self):
+        # The oracle was once the verse-review view's own splitter (removed with
+        # the review queue, 2026-12-07); the expectation is now written out.
         body = (
             "<h2>ርዕስ</h2><p>አንድ <i>ሁለት</i></p><blockquote><p>ሦስት</p></blockquote>"
             "<p> </p><ul><li>አራት</li></ul><p>አምስት</p>"
         )
         mine = [rq.render(body[s:e]) for s, e in rq.block_spans(body)]
-        self.assertEqual(mine, admin_blocks(body))
+        self.assertEqual(mine, ["ርዕስ", "አንድ ሁለት", "ሦስት", "አራት", "አምስት"])
 
     def test_a_bio_aside_is_one_block(self):
         body = '<p>a</p><aside class="prayer"><p>b</p><p><cite>c</cite></p></aside><p>d</p>'

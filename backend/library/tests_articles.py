@@ -99,14 +99,14 @@ class ArticleApiTests(TestCase):
         Article.objects.create(
             slug="what-is-faith", language="sw", h1="Imani Ni Nini?",
             body_html=BODY, is_published=True,
-            source_type=Book.SourceType.AI_UNREVIEWED,
+            source_type=Book.SourceType.AI_TRANSLATION,
         )
         card = self.client.get(reverse("article-list"), {"language": "sw"})
-        self.assertEqual([a["source_type"] for a in card.data], ["ai_unreviewed"])
+        self.assertEqual([a["source_type"] for a in card.data], ["ai_translation"])
         detail = self.client.get(
             reverse("article-detail", args=["what-is-faith"]), {"language": "sw"}
         )
-        self.assertEqual(detail.data["source_type"], "ai_unreviewed")
+        self.assertEqual(detail.data["source_type"], "ai_translation")
         # The English original carries the neutral value — no badge.
         en = self.client.get(
             reverse("article-detail", args=["what-is-faith"]), {"language": "en"}
@@ -538,8 +538,8 @@ class TranslatedArticleSourceTypeTests(SimpleTestCase):
                 if fields.get("language", "en") == "en":
                     continue
                 if fields.get("source_type") not in {
-                    Book.SourceType.AI_UNREVIEWED,
-                    Book.SourceType.AI_REVIEWED,
+                    Book.SourceType.AI_TRANSLATION,
+                    Book.SourceType.AI_TRANSLATION,
                 }:
                     bad.append(path.name)
         self.assertEqual(bad, [], "translated articles missing source_type")

@@ -22,6 +22,19 @@
 <!-- A plain wrapper: QandA's own <section> is already the landmark, named by
      its heading. Labelling this one too gave screen readers two identical
      "Questions about Ochorus" regions (bug review 2026-11-22, #32). -->
-<div class="page-col px-5 pt-14">
-	<QandA {items} title={t('home.qa.title')} headingClass="section-heading" />
+<!-- At the reading width, the questions in the display face (homepage
+     beauty #19): across the full page the chevron sat a screen's width from
+     its words, and an open answer filled half the row. -->
+<div class="home-qa page-col px-5 pt-14">
+	<div class="max-w-3xl">
+		<QandA {items} title={t('home.qa.title')} headingClass="section-heading" />
+	</div>
 </div>
+
+<style>
+	.home-qa :global(.qa-q) {
+		font-family: var(--font-display);
+		font-size: var(--fs-h3);
+		font-weight: 500;
+	}
+</style>

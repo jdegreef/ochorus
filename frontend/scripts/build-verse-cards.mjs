@@ -86,7 +86,7 @@ function covers(build) {
 			try {
 				const ld = JSON.parse(json);
 				if (ld['@type'] !== 'Book' || !ld.image) continue;
-				const file = join(build, new URL(ld.image).pathname);
+				const file = join(build, new URL(ld.image.url ?? ld.image).pathname);
 				if (existsSync(file)) found.set(slug, file);
 			} catch {
 				/* not this block */

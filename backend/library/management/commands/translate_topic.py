@@ -1,7 +1,7 @@
 """Translate topical-shelf labels (title + description) into a target language.
 
-Runs locally (needs ANTHROPIC_API_KEY); the result is ``TopicTranslation`` rows
-(unreviewed). To SHIP them the command also writes
+Runs locally (needs ANTHROPIC_API_KEY); the result is ``TopicTranslation``
+rows. To SHIP them the command also writes
 ``library/data/topic_translations/<language>.json`` — that file is the delivery
 path (like the plan-prose and author-bio data files): it survives a fresh-DB
 rebuild and is re-upserted on every deploy, so rows written any other way don't

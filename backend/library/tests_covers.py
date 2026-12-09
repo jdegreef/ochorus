@@ -630,7 +630,7 @@ class CuratedArtTests(TestCase):
             for slug, shared, keeps in (
                 ("waiting-on-god", True, False),        # CURATED
                 ("the-secret-of-guidance", True, True),  # DERIVED_GROUND
-                ("godliness", True, False),             # ENGLISH_ON_GROUND
+                ("jesus-himself-2", True, False),       # ENGLISH_ON_GROUND
                 ("a-designed-work", True, True),        # CURATED_GROUND
                 ("a-work-in-no-tier-at-all", False, False),
             ):
@@ -746,10 +746,10 @@ class CuratedCoversSurviveForceTests(TestCase):
 
         from library.designed_covers import DERIVED_GROUND
 
-        slug = "godliness"
+        slug = "jesus-himself-2"
         self.assertIn(slug, DERIVED_GROUND, "fixture assumes this slug is derived")
         Book.objects.create(
-            slug=slug, language="sw", title="Utauwa",
+            slug=slug, language="sw", title="Yesu Mwenyewe",
             author=self.author, cover_url=f"/covers/sw/{slug}.svg", cover_color="#634836",
         )
         out = StringIO()
@@ -943,7 +943,7 @@ class MiddleBandCssTests(SimpleTestCase):
 
     def _stops(self, rule):
         out = []
-        for alpha, pos in re.findall(r"rgb\(0 0 0 / ([\d.]+)\) ([^,\n]+?),?\n", rule):
+        for alpha, pos in re.findall(r"rgb\(var\(--scrim-rgb, 0 0 0\) / ([\d.]+)\) ([^,\n]+?),?\n", rule):
             if pos == "0":
                 out.append(("top", 0.0, float(alpha)))
             elif pos == "100%":
@@ -1056,6 +1056,9 @@ class CoverAssetPlanTests(SimpleTestCase):
             ),
             mock.patch("sys.argv", ["build_cover_assets.py", "--works", "my-work"]),
             mock.patch("builtins.print"),
+            # `plan` is mocked to no sources, so the real write would replace the
+            # committed tones.json with `{}` on every test run.
+            mock.patch.object(module, "write_tones", return_value=False),
         ):
             module.main()
         persist.assert_called_once_with(Path("x.json"), "cover_url", "/covers/art/my-work.jpg")
@@ -1087,5 +1090,116 @@ class MedallionTests(SimpleTestCase):
         # Founder decision (2026-11): no photo of uncertain copyright on a cover.
         from library.medallions import MEDALLIONS
 
-        for slug in ("c-s-lewis-a-life", "corrie-ten-boom-a-life", "elisabeth-elliot-a-life"):
-            self.assertNotIn(slug, MEDALLIONS)
+        for base in ("c-s-lewis-a-life", "corrie-ten-boom-a-life", "elisabeth-elliot-a-life"):
+            for slug in (base, f"{base}-teens", f"{base}-children"):
+                self.assertNotIn(slug, MEDALLIONS)
+
+
+class InkMatchesGroundTests(SimpleTestCase):
+    """Dark or light ink on a framed painting is a hand list (`INK_DARK`);
+    this is the measurement that keeps the list honest (cover idea #27).
+
+    It picks nothing. It fails when the list and the picture disagree: a
+    dark-ink ground that is not pale where the title lands, or a pale ground
+    set in white ink that nobody chose (`PALE_GROUND_WHITE_INK`)."""
+
+    def _framed_grounds(self):
+        import json
+
+        from library.covers import OG_MANIFEST
+
+        twins = json.loads(OG_MANIFEST.read_text())["twins"]
+        art = OG_MANIFEST.parent / "art"
+        for slug, twin in sorted(twins.items()):
+            ground = art / f"{slug}.jpg"
+            if "/" in slug or not (twin.get("layout") or "").startswith("framed"):
+                continue
+            if ground.is_file():
+                yield slug, ground
+
+    def test_ink_agrees_with_the_ground(self):
+        from library.covers import (
+            DARK_INK_FLOOR,
+            INK_DARK,
+            PALE_GROUND,
+            PALE_GROUND_WHITE_INK,
+            title_band_luminance,
+        )
+
+        dim, unchosen, seen, checked = [], [], set(), 0
+        for slug, ground in self._framed_grounds():
+            seen.add(slug)
+            checked += slug in INK_DARK
+            lum = title_band_luminance(ground)
+            if slug in INK_DARK and lum < DARK_INK_FLOOR:
+                dim.append(f"{slug} ({lum:.2f})")
+            if (
+                slug not in INK_DARK
+                and lum >= PALE_GROUND
+                and slug not in PALE_GROUND_WHITE_INK
+            ):
+                unchosen.append(f"{slug} ({lum:.2f})")
+        self.assertGreater(checked, 10, "found no dark-ink grounds to measure")
+        self.assertEqual(
+            dim,
+            [],
+            f"set in dark ink but darker than {DARK_INK_FLOOR} behind the title — "
+            "take it out of INK_DARK (both copies) or lighten the ground",
+        )
+        self.assertEqual(
+            unchosen,
+            [],
+            f"paler than {PALE_GROUND} behind the title but set in white ink — "
+            "move it to INK_DARK, or add it to covers.PALE_GROUND_WHITE_INK",
+        )
+        self.assertEqual(
+            sorted(PALE_GROUND_WHITE_INK - seen),
+            [],
+            "PALE_GROUND_WHITE_INK names a work that is no longer a framed ground",
+        )
+
+
+class VolumeCoverFieldsTests(SimpleTestCase):
+    """`translate_book` reads a new edition's cover name and series from its own
+    words (`covers.volume_cover_fields`), so its cover is never the English
+    series name over a long translated title."""
+
+    def test_the_name_ends_the_title(self):
+        from library.covers import volume_cover_fields
+
+        self.assertEqual(
+            volume_cover_fields(
+                "tell-me-the-story", "Raconte-moi l’histoire – Livre 2 : Sortis d’Égypte", "", "Raconte-moi l’histoire"
+            ),
+            {"cover_title": "Sortis d’Égypte", "cover_byline": "Raconte-moi l’histoire"},
+        )
+        self.assertEqual(
+            volume_cover_fields("they-were-young", "ወጣቶች ነበሩ – መጽሐፍ 1፦ የተጠሩ", "", "ወጣቶች ነበሩ")["cover_title"],
+            "የተጠሩ",
+        )
+
+    def test_anchored_takes_the_subtitles_head(self):
+        from library.covers import volume_cover_fields
+
+        def name(subtitle):
+            return volume_cover_fields("anchored", "Anchored – Book 1", subtitle, "Anchored")["cover_title"]
+
+        self.assertEqual(name("Is It True? Who Am I? Honest questions"), "Is It True?")
+        self.assertEqual(name("Est-ce vrai ? Qui suis-je ?"), "Est-ce vrai ?")
+        self.assertEqual(name("Real Life: faith for the mind, the screen"), "Real Life")
+        self.assertEqual(name("La vraie vie : la foi"), "La vraie vie")
+
+    def test_a_subject_named_series_reads_nothing_from_the_title(self):
+        from library.covers import volume_cover_fields
+
+        # The name is copied from the English edition by `translate_book`; only
+        # the series is the edition's own.
+        self.assertEqual(
+            volume_cover_fields("learning-to-pray-with", "Apprendre à prier avec George Müller", "", "Apprendre à prier avec"),
+            {"cover_byline": "Apprendre à prier avec"},
+        )
+
+    def test_other_books_are_left_alone(self):
+        from library.covers import volume_cover_fields
+
+        self.assertEqual(volume_cover_fields("rooted", "Rooted – Book 1: Planted", "", "Rooted"), {})

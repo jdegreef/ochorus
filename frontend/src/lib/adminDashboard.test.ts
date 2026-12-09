@@ -1,10 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import {
-	daysSince,
 	levelProgress,
 	pulseTiles,
 	shortDate,
-	waitedFor,
 	weekLabel
 } from './adminDashboard';
 
@@ -48,29 +46,14 @@ describe('pulseTiles', () => {
 	});
 });
 
-describe('levelProgress / waitedFor', () => {
+describe('levelProgress', () => {
 	it('rounds the share and survives an empty target', () => {
 		expect(levelProgress({ done: 89, total: 255 })).toEqual({ pct: 35, text: '89 / 255' });
 		expect(levelProgress({ done: 0, total: 0 }).pct).toBe(0);
 	});
-
-	it('counts whole days waited', () => {
-		const now = new Date('2026-11-25T12:00:00Z');
-		expect(waitedFor('2026-11-24T13:00:00Z', now)).toBe('0 days');
-		expect(waitedFor('2026-11-24T11:00:00Z', now)).toBe('1 day');
-		expect(waitedFor('2026-07-06T02:25:11Z', now)).toBe('142 days');
-	});
 });
 
-describe('daysSince / shortDate', () => {
-	it('counts whole days and survives a missing or bad time', () => {
-		const now = Date.parse('2026-11-25T12:00:00Z');
-		expect(daysSince('2026-11-23T12:00:00Z', now)).toBe(2);
-		expect(daysSince('', now)).toBeNull();
-		expect(daysSince('not a date', now)).toBeNull();
-		expect(daysSince('2026-12-01T00:00:00Z', now)).toBe(0); // never negative
-	});
-
+describe('shortDate', () => {
 	it('formats a date or a moment as "Mon D"', () => {
 		expect(shortDate('2026-11-23')).toBe('Nov 23');
 		expect(shortDate('2026-11-23T15:00:00')).toBe('Nov 23');
