@@ -5241,13 +5241,6 @@
   },
   {
    "reference": "Luke 19:26",
-   "status": "self_rendered",
-   "chapter_order": 72,
-   "block_index": 21,
-   "why": "the king's first sentence is Hurlbut's addition"
-  },
-  {
-   "reference": "Luke 19:26",
    "status": "mined",
    "chapter_order": 72,
    "block_index": 21,
@@ -7393,14 +7386,28 @@
    "status": "self_rendered",
    "chapter_order": 97,
    "block_index": 12,
-   "why": "Hurlbut's own paraphrase; the Amharic translates his sentences, not a Bible version"
+   "why": "Opening clause is OWB Matthew 27:42a; the rest is Hurlbut's own paraphrase ('as he said, Christ, the King of Israel … in our sight'), translated from his sentences"
+  },
+  {
+   "reference": "Matthew 27:42a",
+   "status": "mined",
+   "chapter_order": 97,
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Matthew 27:43",
    "status": "self_rendered",
    "chapter_order": 97,
    "block_index": 13,
-   "why": "Hurlbut's own paraphrase; the Amharic translates his sentences, not a Bible version"
+   "why": "Opening clause is OWB Matthew 27:43a; the rest is Hurlbut's reordered paraphrase ('now let God help him, if he chooses'), translated from his sentences"
+  },
+  {
+   "reference": "Matthew 27:43a",
+   "status": "mined",
+   "chapter_order": 97,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
   },
   {
    "reference": "Luke 23:39",
@@ -7583,13 +7590,6 @@
    "chapter_order": 100,
    "block_index": 11,
    "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
-  },
-  {
-   "reference": "John 20:17",
-   "status": "self_rendered",
-   "chapter_order": 100,
-   "block_index": 11,
-   "why": "Hurlbut's expanded paraphrase ('I have yet to arise… my disciples… soon rise up from the earth'); only the 'my Father and your Father…' phrase is OWB"
   },
   {
    "reference": "John 20:18",
