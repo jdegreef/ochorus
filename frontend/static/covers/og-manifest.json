@@ -50373,6 +50373,40 @@
 				496
 			]
 		},
+		"sw/our-daily-walk": {
+			"ground": "aa4bd33d77a9369c6b5232f39e9059990ef7ae7ae2ab464f96864aa88034da98",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[85, 266, 515, 348],
+					[143, 338, 457, 420]
+				],
+				"subtitle": [
+					[64, 496, 536, 524]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				524
+			]
+		},
 		"sw/pandita-ramabai-a-life-children": {
 			"ground": "082a0ae07be505929fd1a78b8c106405d703880cf2dbcade8ceacc7b33ba9928",
 			"style": "young",

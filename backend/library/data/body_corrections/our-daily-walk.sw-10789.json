@@ -1,0 +1,597 @@
+{
+ "why": "OCR and typesetting slips in the English Our Daily Walk found while translating it to Swahili (job #10789): stray straight apostrophes beside curly quotes, letter-level misreadings (tips/lips, wondering/wandering, suffer-hag/suffering, fight/right, bum/burn, modem/modern, GOD/GOOD in 'Good Shepherd', the old Abraham/Adam), stray stops, hyphens and spacing. Each string occurs once in the book; citation numbers, quotations' wording and the author's own style are untouched.",
+ "replacements": [
+  [
+   "dashing the cup from thirsty tips",
+   "dashing the cup from thirsty lips"
+  ],
+  [
+   "as a promising-pupil",
+   "as a promising pupil"
+  ],
+  [
+   "(Isa42:16)",
+   "(Isa 42:16)"
+  ],
+  [
+   "in peace. AMEN</p>",
+   "in peace. AMEN.</p>"
+  ],
+  [
+   "“Be a neighbour to someone else.'”",
+   "“Be a neighbour to someone else.”"
+  ],
+  [
+   "don't wait for other men to succour him. but bind up",
+   "don't wait for other men to succour him, but bind up"
+  ],
+  [
+   "“as far as the east is from the west.'”",
+   "“as far as the east is from the west.”"
+  ],
+  [
+   "“'Glory to God in the Highest”",
+   "“Glory to God in the Highest”"
+  ],
+  [
+   "“'He that descended is the same",
+   "“He that descended is the same"
+  ],
+  [
+   "What are wet Whence came we!",
+   "What are we? Whence came we?"
+  ],
+  [
+   "“'Please do not ask me!”",
+   "“Please do not ask me!”"
+  ],
+  [
+   "there would be .little need",
+   "there would be little need"
+  ],
+  [
+   "“ Behold thy son,” and to John, “ Behold thy Mother.”",
+   "“Behold thy son,” and to John, “Behold thy Mother.”"
+  ],
+  [
+   "None of them that trust in Him shall be desolate.'”",
+   "None of them that trust in Him shall be desolate.”"
+  ],
+  [
+   "welcomes the cutting, off of the web",
+   "welcomes the cutting off of the web"
+  ],
+  [
+   "we are not wondering aimlessly upon the trackless desert",
+   "we are not wandering aimlessly upon the trackless desert"
+  ],
+  [
+   "He is faithful in the At. return of the seasons",
+   "He is faithful in the return of the seasons"
+  ],
+  [
+   "as He beheld sorrow and suffer-hag",
+   "as He beheld sorrow and suffering"
+  ],
+  [
+   "shall never thirst.'”",
+   "shall never thirst.”"
+  ],
+  [
+   "“Not withstanding, lest",
+   "“Notwithstanding, lest"
+  ],
+  [
+   "it is “'for Me and thee.”",
+   "it is “for Me and thee.”"
+  ],
+  [
+   "“Without Me ye can do nothing.'”",
+   "“Without Me ye can do nothing.”"
+  ],
+  [
+   "“'Enter into life maimed.”",
+   "“Enter into life maimed.”"
+  ],
+  [
+   "“He, there's the rub!",
+   "“Ah, there's the rub!"
+  ],
+  [
+   "think these-thoughts",
+   "think these thoughts"
+  ],
+  [
+   "—I will” But",
+   "—I will.” But"
+  ],
+  [
+   "he heard music and dancing And he was angry",
+   "he heard music and dancing. And he was angry"
+  ],
+  [
+   "and the shadows flee away. AMEN</p>",
+   "and the shadows flee away. AMEN.</p>"
+  ],
+  [
+   "and said, Verily! say unto you",
+   "and said, Verily I say unto you"
+  ],
+  [
+   "of our neigh-bouts,",
+   "of our neighbours,"
+  ],
+  [
+   "through the heart., like",
+   "through the heart, like"
+  ],
+  [
+   "in-its glorious passion",
+   "in its glorious passion"
+  ],
+  [
+   "“'Out of him shall flow",
+   "“Out of him shall flow"
+  ],
+  [
+   "thou shalt know hereafter.'”",
+   "thou shalt know hereafter.”"
+  ],
+  [
+   "What was His yoke.",
+   "What was His yoke?"
+  ],
+  [
+   "“Can two talk together except they be agreed?”",
+   "“Can two walk together except they be agreed?”"
+  ],
+  [
+   "the four-and-twenty elders. representing",
+   "the four-and-twenty elders, representing"
+  ],
+  [
+   "“'As the heaven is high above the earth.”",
+   "“As the heaven is high above the earth.”"
+  ],
+  [
+   "so we re, arise our errors",
+   "so we realise our errors"
+  ],
+  [
+   "He, that height of Weeping!",
+   "Ah, that night of Weeping!"
+  ],
+  [
+   "(Jos1:5)",
+   "(Jos 1:5)"
+  ],
+  [
+   "macrocosm of .the great universe",
+   "macrocosm of the great universe"
+  ],
+  [
+   "that “'Christ was the origin of his life.”",
+   "that “Christ was the origin of his life.”"
+  ],
+  [
+   "though the old Abraham cries out",
+   "though the old Adam cries out"
+  ],
+  [
+   "and the Gospel's but he shall receive",
+   "and the Gospel's, but he shall receive"
+  ],
+  [
+   "enter thou into the joy of thy Lord” AMEN.",
+   "enter thou into the joy of thy Lord.” AMEN."
+  ],
+  [
+   "no injunctions of “'observe to do”",
+   "no injunctions of “observe to do”"
+  ],
+  [
+   "“'Thou comfortest me”",
+   "“Thou comfortest me”"
+  ],
+  [
+   "The promise is made to “'My people”",
+   "The promise is made to “My people”"
+  ],
+  [
+   "It is freer The sinner need not",
+   "It is free. The sinner need not"
+  ],
+  [
+   "Is it sick? there is healing",
+   "Is it sick? There is healing"
+  ],
+  [
+   "“God was in Christ reconciling the world unto Himself.'”",
+   "“God was in Christ reconciling the world unto Himself.”"
+  ],
+  [
+   "“'Let us draw near with a true heart",
+   "“Let us draw near with a true heart"
+  ],
+  [
+   "so faith without works is. dead also.",
+   "so faith without works is dead also."
+  ],
+  [
+   "fear and dread James 2:19).",
+   "fear and dread (James 2:19)."
+  ],
+  [
+   "is “the God of Peace.'”",
+   "is “the God of Peace.”"
+  ],
+  [
+   "and behold,! am alive for evermore",
+   "and behold, I am alive for evermore"
+  ],
+  [
+   "“Thou art with me.'”",
+   "“Thou art with me.”"
+  ],
+  [
+   "I heard the voice of the Lord. saying, Whom shall I send, and who will go for us? Then said I Here am I; send me.",
+   "I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me."
+  ],
+  [
+   "incline thine ear forget also thine own people",
+   "incline thine ear; forget also thine own people"
+  ],
+  [
+   "“'He is thy Lord.”",
+   "“He is thy Lord.”"
+  ],
+  [
+   "“'And appointed you.'”",
+   "“And appointed you.”"
+  ],
+  [
+   "whatsoever is fight I will give you",
+   "whatsoever is right I will give you"
+  ],
+  [
+   "Whom will thou find to love ignoble thee",
+   "Whom wilt thou find to love ignoble thee"
+  ],
+  [
+   "— Luk17:10.",
+   "— Luk 17:10."
+  ],
+  [
+   "Then comet Offer thyself",
+   "Then come! Offer thyself"
+  ],
+  [
+   "—“ first be reconciled to thy brother.”",
+   "—“first be reconciled to thy brother.”"
+  ],
+  [
+   "“'First, be reconciled with thy brother”",
+   "“First, be reconciled with thy brother”"
+  ],
+  [
+   "The law of action and recreation",
+   "The law of action and reaction"
+  ],
+  [
+   "I Thy servant; give me understanding",
+   "I am Thy servant; give me understanding"
+  ],
+  [
+   "Second, there is our up-look against our foes",
+   "Second, there is our out-look against our foes"
+  ],
+  [
+   "there is our dawn-look towards the work",
+   "there is our down-look towards the work"
+  ],
+  [
+   "renounced all creative energy",
+   "renounced all creature energy"
+  ],
+  [
+   "that He might take him strong in His almighty power",
+   "that He might make him strong in His almighty power"
+  ],
+  [
+   "boasting of their wisdom-in having secured",
+   "boasting of their wisdom in having secured"
+  ],
+  [
+   "human counsellers",
+   "human counsellors"
+  ],
+  [
+   "our human fife",
+   "our human life"
+  ],
+  [
+   "our behaviour and Conversation",
+   "our behaviour and conversation"
+  ],
+  [
+   "“'The Lord is good!”",
+   "“The Lord is good!”"
+  ],
+  [
+   "but God says: “'To-night!'”",
+   "but God says: “To-night!”"
+  ],
+  [
+   "each reader of these fines",
+   "each reader of these lines"
+  ],
+  [
+   "absorbed. when the Holy Spirit completes his work",
+   "absorbed. When the Holy Spirit completes His work"
+  ],
+  [
+   "speak of God as “'my God.”",
+   "speak of God as “my God.”"
+  ],
+  [
+   "dearly defined",
+   "clearly defined"
+  ],
+  [
+   "as in modem days",
+   "as in modern days"
+  ],
+  [
+   "which is the transcript, of the mind and will of God",
+   "which is the transcript of the mind and will of God"
+  ],
+  [
+   "“Brother” or “'Sister,”",
+   "“Brother” or “Sister,”"
+  ],
+  [
+   "There is no harm in money It is",
+   "There is no harm in money. It is"
+  ],
+  [
+   "“Go out into the highways and hedges.'”",
+   "“Go out into the highways and hedges.”"
+  ],
+  [
+   "“'Every man that hath this hope",
+   "“Every man that hath this hope"
+  ],
+  [
+   "cries out at certain times for |rest and change",
+   "cries out at certain times for rest and change"
+  ],
+  [
+   "your hearts will bum within you",
+   "your hearts will burn within you"
+  ],
+  [
+   "so shalt thou dwell in the laud",
+   "so shalt thou dwell in the land"
+  ],
+  [
+   "exalted to the fight hand of power",
+   "exalted to the right hand of power"
+  ],
+  [
+   "with all power , according",
+   "with all power, according"
+  ],
+  [
+   "“Whatsoever He saith unto you, do it!'”",
+   "“Whatsoever He saith unto you, do it!”"
+  ],
+  [
+   "2Ti1:10 Isa 9:2",
+   "2Ti 1:10, Isa 9:2"
+  ],
+  [
+   "thou shalt find Me Lord, how often",
+   "thou shalt find Me. Lord, how often"
+  ],
+  [
+   "we shall he kept steadfast",
+   "we shall be kept steadfast"
+  ],
+  [
+   "to be bent double Lk 13:11, 12, 13, R.V.).",
+   "to be bent double (Lk 13:11, 12, 13, R.V.)."
+  ],
+  [
+   "piety, 'as the white ant",
+   "piety, as the white ant"
+  ],
+  [
+   "“'Into the patience of Christ.”",
+   "“Into the patience of Christ.”"
+  ],
+  [
+   "“seventy times seven!.”",
+   "“seventy times seven!”"
+  ],
+  [
+   "“'Little children, guard yourselves from idols.”",
+   "“Little children, guard yourselves from idols.”"
+  ],
+  [
+   "God. what wonder that they account themselves",
+   "God. What wonder that they account themselves"
+  ],
+  [
+   "“give me the portion of goods that falleth to me.'”",
+   "“give me the portion of goods that falleth to me.”"
+  ],
+  [
+   "and be carded along in the electric car",
+   "and be carried along in the electric car"
+  ],
+  [
+   "Thou givest power to the faint and to those that have no right",
+   "Thou givest power to the faint and to those that have no might"
+  ],
+  [
+   "GOD DOES not mean merely benevolent and kind",
+   "GOOD DOES not mean merely benevolent and kind"
+  ],
+  [
+   "He assuages, as no stranger, can, our heart's bitterness",
+   "He assuages, as no stranger can, our heart's bitterness"
+  ],
+  [
+   "tread the rough pathway of this worm",
+   "tread the rough pathway of this world"
+  ],
+  [
+   "when the last leaves are failing from the trees",
+   "when the last leaves are falling from the trees"
+  ],
+  [
+   "“kept for Jesus Christ.'”",
+   "“kept for Jesus Christ.”"
+  ],
+  [
+   "We are “'kept for Jesus Christ”",
+   "We are “kept for Jesus Christ”"
+  ],
+  [
+   "to do His Hill (Heb. 13:21)",
+   "to do His will (Heb. 13:21)"
+  ],
+  [
+   "How can we walk thus? it is not within our power",
+   "How can we walk thus? It is not within our power"
+  ],
+  [
+   "the works of the fleshly—i.e.,",
+   "the works of the flesh—i.e.,"
+  ],
+  [
+   "“'He shall teach you all things.”",
+   "“He shall teach you all things.”"
+  ],
+  [
+   "“'<b>Abide in Me</b>”",
+   "“<b>Abide in Me</b>”"
+  ],
+  [
+   "His own Body-on the Cross.",
+   "His own Body on the Cross."
+  ],
+  [
+   "“'such a son of Belial,",
+   "“such a son of Belial,"
+  ],
+  [
+   "to bum out all that is covetous",
+   "to burn out all that is covetous"
+  ],
+  [
+   "with all malice Make us meek",
+   "with all malice. Make us meek"
+  ],
+  [
+   "Fulfil in US the good pleasure",
+   "Fulfil in us the good pleasure"
+  ],
+  [
+   "“'As we have borne the image",
+   "“As we have borne the image"
+  ],
+  [
+   "looking down upon as amid household duty",
+   "looking down upon us amid household duty"
+  ],
+  [
+   "the wails of our soul become radiant with frescoes",
+   "the walls of our soul become radiant with frescoes"
+  ],
+  [
+   "“'Whosoever shall lose his life",
+   "“Whosoever shall lose his life"
+  ],
+  [
+   "the “Song of the Lord.'”",
+   "the “Song of the Lord.”"
+  ],
+  [
+   "the love thereof AMEN.",
+   "the love thereof. AMEN."
+  ],
+  [
+   "Ep 1:17) AMEN.",
+   "Ep 1:17). AMEN."
+  ],
+  [
+   "to God the Judge o fall,",
+   "to God the Judge of all,"
+  ],
+  [
+   "— Gen1:3.",
+   "— Gen 1:3."
+  ],
+  [
+   "his face was begrimed as to be almost unrecognizable",
+   "his face was so begrimed as to be almost unrecognizable"
+  ],
+  [
+   "“'For Thou wilt light my candle.”",
+   "“For Thou wilt light my candle.”"
+  ],
+  [
+   "dwell in the soul that Pangs to be Thy temple",
+   "dwell in the soul that longs to be Thy temple"
+  ],
+  [
+   "your whole body will be full of fight",
+   "your whole body will be full of light"
+  ],
+  [
+   "Lead us, O God, bypaths we have not known",
+   "Lead us, O God, by paths we have not known"
+  ],
+  [
+   "the “many” go in there, It is pre-eminently",
+   "the “many” go in there. It is pre-eminently"
+  ],
+  [
+   "“Who is on the Lord's side!”",
+   "“Who is on the Lord's side?”"
+  ],
+  [
+   "“How long halt ye between two opinions! If",
+   "“How long halt ye between two opinions? If"
+  ],
+  [
+   "as also by the Psalmist in the Psa 23:1",
+   "as also by the Psalmist in Psa 23:1"
+  ],
+  [
+   "wrought all our works in us. AMEN</p>",
+   "wrought all our works in us. AMEN.</p>"
+  ],
+  [
+   "every virtuous and gallant undertaking, Grant that",
+   "every virtuous and gallant undertaking. Grant that"
+  ],
+  [
+   "Be pitiful Oh, for the compassion",
+   "Be pitiful. Oh, for the compassion"
+  ],
+  [
+   "All the Babylon's which have menaced",
+   "All the Babylons which have menaced"
+  ],
+  [
+   "we shall find Our own peace",
+   "we shall find our own peace"
+  ],
+  [
+   "proclaiming and acclaim-hag Christ as King",
+   "proclaiming and acclaiming Christ as King"
+  ]
+ ]
+}
