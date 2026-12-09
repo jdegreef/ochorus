@@ -1,0 +1,293 @@
+{
+ "why": "The seven wrong verse citations fixed in the English by holy-in-christ.ja-8117 (2 Thess 2:12 -> 2:13 twice; Lev 22:21, 33 -> 22:31-33; 1 Cor 3:14 -> 3:16; 1 Cor 3:16 -> 3:17 in Day 23; Eph 1:4, 5, 27 -> 1:4; 5:27; 1 Thess 3:15 -> 3:13; Rom 16:3 -> 16:2), carried into the translated editions that still printed them, each in its own citation style. Language-scoped: every pair names the edition's own book name or punctuation and matches one place in one edition. Editions that already cite the right verse are untouched; ru, zh and ja needed nothing. Leviticus 'xxii. 31, 33' (es, fr, pt, am, ar) also becomes 31-33, matching the English, since the quotation runs through verse 32. The pt Day 15 citation '(1 Cor. iii. 14, vi. 19)' is in the English form, so the ja-8117 English pair already repairs it; only its fixture is settled here.",
+ "replacements": [
+  [
+   "(22፥31, 33)",
+   "(22፥31-33)"
+  ],
+  [
+   "ቆሮንቶስ 3፥14፤ 6፥19",
+   "ቆሮንቶስ 3፥16፤ 6፥19"
+  ],
+  [
+   "ቆሮንቶስ 3፥16፤ 6፥13, 19",
+   "ቆሮንቶስ 3፥17፤ 6፥13, 19"
+  ],
+  [
+   "ኤፌሶን 1፥4, 5, 27",
+   "ኤፌሶን 1፥4፤ 5፥27"
+  ],
+  [
+   "ተሰሎንቄ 3፥15",
+   "ተሰሎንቄ 3፥13"
+  ],
+  [
+   "ሮሜ 16፥3፤",
+   "ሮሜ 16፥2፤"
+  ],
+  [
+   "(22:31، 33)",
+   "(22:31-33)"
+  ],
+  [
+   "الأولى 3:14؛ 6:19",
+   "الأولى 3:16؛ 6:19"
+  ],
+  [
+   "الثانية 2:12)",
+   "الثانية 2:13)"
+  ],
+  [
+   "الأولى 3:16؛ 6:13",
+   "الأولى 3:17؛ 6:13"
+  ],
+  [
+   "الأولى 3:15؛",
+   "الأولى 3:13؛"
+  ],
+  [
+   "رومية 16:3؛",
+   "رومية 16:2؛"
+  ],
+  [
+   "Egipto» (22:31, 33)",
+   "Egipto» (22:31-33)"
+  ],
+  [
+   "Corintios 3:14; 6:19",
+   "Corintios 3:16; 6:19"
+  ],
+  [
+   "2 Tesalonicenses 2:12.",
+   "2 Tesalonicenses 2:13."
+  ],
+  [
+   "Corintios 3:16; 6:13",
+   "Corintios 3:17; 6:13"
+  ],
+  [
+   "Efesios 1:4, 5, 27",
+   "Efesios 1:4; 5:27"
+  ],
+  [
+   "1 Tesalonicenses 3:15;",
+   "1 Tesalonicenses 3:13;"
+  ],
+  [
+   "santos» (Romanos 16:3;",
+   "santos» (Romanos 16:2;"
+  ],
+  [
+   "Égypte » (22:31, 33)",
+   "Égypte » (22:31-33)"
+  ],
+  [
+   "Corinthiens 3:14, 6:19",
+   "Corinthiens 3:16, 6:19"
+  ],
+  [
+   "Corinthiens 3:16 ; 6:13",
+   "Corinthiens 3:17 ; 6:13"
+  ],
+  [
+   "Éphésiens 1:4, 5, 27",
+   "Éphésiens 1:4 ; 5:27"
+  ],
+  [
+   "Thessaloniciens 3:15 ;",
+   "Thessaloniciens 3:13 ;"
+  ],
+  [
+   "कुरिन्थियों 3:16, 6:13",
+   "कुरिन्थियों 3:17, 6:13"
+  ],
+  [
+   "데살로니가후서 2:12)",
+   "데살로니가후서 2:13)"
+  ],
+  [
+   "데살로니가후서 2:12.",
+   "데살로니가후서 2:13."
+  ],
+  [
+   "여호와니라”(22:21, 33)",
+   "여호와니라”(22:31-33)"
+  ],
+  [
+   "고린도전서 3:14, 6:19",
+   "고린도전서 3:16, 6:19"
+  ],
+  [
+   "고린도전서 3:16; 6:13",
+   "고린도전서 3:17; 6:13"
+  ],
+  [
+   "에베소서 1:4, 5, 27",
+   "에베소서 1:4, 5:27"
+  ],
+  [
+   "데살로니가전서 3:15;",
+   "데살로니가전서 3:13;"
+  ],
+  [
+   "로마서 16:3;",
+   "로마서 16:2;"
+  ],
+  [
+   " (2 Basessaloniika 2:12)",
+   " (2 Basessaloniika 2:13)"
+  ],
+  [
+   "—2 Basessaloniika 2:12.",
+   "—2 Basessaloniika 2:13."
+  ],
+  [
+   "Misiri’ (22:21, 33)",
+   "Misiri’ (22:31-33)"
+  ],
+  [
+   "Abakkolinso 3:14; 6:19",
+   "Abakkolinso 3:16; 6:19"
+  ],
+  [
+   "Abakkolinso 3:16; 6:13",
+   "Abakkolinso 3:17; 6:13"
+  ],
+  [
+   "Abaefeso 1:4, 5, 27",
+   "Abaefeso 1:4; 5:27"
+  ],
+  [
+   "Basessaloniika 3:15;",
+   "Basessaloniika 3:13;"
+  ],
+  [
+   "Abaruumi 16:3;",
+   "Abaruumi 16:2;"
+  ],
+  [
+   " (2 Tessalonicenses 2:12)",
+   " (2 Tessalonicenses 2:13)"
+  ],
+  [
+   "—2 Tessalonicenses 2:12.",
+   "—2 Tessalonicenses 2:13."
+  ],
+  [
+   "(Lev. 22:31, 33)",
+   "(Lev. 22:31-33)"
+  ],
+  [
+   "Coríntios 3:16; 6:13",
+   "Coríntios 3:17; 6:13"
+  ],
+  [
+   "Efésios 1:4,5,27",
+   "Efésios 1:4; 5:27"
+  ],
+  [
+   "Tessalonicenses 3:15;",
+   "Tessalonicenses 3:13;"
+  ],
+  [
+   "santos’ (Romanos 16:3;",
+   "santos’ (Romanos 16:2;"
+  ],
+  [
+   " (2 Wathesalonike 2:12)",
+   " (2 Wathesalonike 2:13)"
+  ],
+  [
+   "—2 Wathesalonike 2:12.",
+   "—2 Wathesalonike 2:13."
+  ],
+  [
+   "ya Misri’ (22:21, 33)",
+   "ya Misri’ (22:31-33)"
+  ],
+  [
+   "Kor. 3:14, 6:19",
+   "Kor. 3:16, 6:19"
+  ],
+  [
+   "Wakorintho 3:16, 6:13",
+   "Wakorintho 3:17, 6:13"
+  ],
+  [
+   "Waefeso 1:4, 5, 27",
+   "Waefeso 1:4, 5:27"
+  ],
+  [
+   "Wathesalonike 3:15;",
+   "Wathesalonike 3:13;"
+  ],
+  [
+   "Warumi xvi. 3;",
+   "Warumi xvi. 2;"
+  ],
+  [
+   " (2 Солунян 2:12)",
+   " (2 Солунян 2:13)"
+  ],
+  [
+   ".—2 Солунян 2:12.",
+   ".—2 Солунян 2:13."
+  ],
+  [
+   "землї» (22:21, 33)",
+   "землї» (22:31-33)"
+  ],
+  [
+   "Коринтян 3:14, 6:19",
+   "Коринтян 3:16, 6:19"
+  ],
+  [
+   "Коринтян 3:16, 6:13",
+   "Коринтян 3:17, 6:13"
+  ],
+  [
+   "Єфесян 1:4, 5, 27",
+   "Єфесян 1:4, 5:27"
+  ],
+  [
+   "Солунян 3:15;",
+   "Солунян 3:13;"
+  ],
+  [
+   "Римлян 16:3;",
+   "Римлян 16:2;"
+  ],
+  [
+   " (2 Tê-sa-lô-ni-ca 2:12)",
+   " (2 Tê-sa-lô-ni-ca 2:13)"
+  ],
+  [
+   "—2 Tê-sa-lô-ni-ca 2:12.",
+   "—2 Tê-sa-lô-ni-ca 2:13."
+  ],
+  [
+   "Ê-díp-tô” (22:21, 33)",
+   "Ê-díp-tô” (22:31-33)"
+  ],
+  [
+   "Cô-rinh-tô 3:14; 6:19",
+   "Cô-rinh-tô 3:16; 6:19"
+  ],
+  [
+   "Cô-rinh-tô 3:16; 6:13",
+   "Cô-rinh-tô 3:17; 6:13"
+  ],
+  [
+   "Ê-phê-sô 1:4, 5, 27",
+   "Ê-phê-sô 1:4; 5:27"
+  ],
+  [
+   "Tê-sa-lô-ni-ca 3:15;",
+   "Tê-sa-lô-ni-ca 3:13;"
+  ],
+  [
+   "Rô-ma 16:3;",
+   "Rô-ma 16:2;"
+  ]
+ ]
+}
