@@ -49779,6 +49779,71 @@
 				460
 			]
 		},
+		"sw/key-teachings-of-martin-luther": {
+			"ground": "a5d1dda39dc73c549532db0850c92100480cffb671955fd0db7c80883c9e3059",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[
+						157,
+						102,
+						443,
+						131
+					]
+				],
+				"title": [
+					[
+						54,
+						169,
+						546,
+						232
+					],
+					[
+						86,
+						225,
+						514,
+						288
+					]
+				],
+				"subtitle": [
+					[
+						138,
+						348,
+						462,
+						376
+					],
+					[
+						128,
+						376,
+						472,
+						404
+					]
+				],
+				"mark": [
+					[
+						232,
+						664,
+						368,
+						746
+					]
+				]
+			},
+			"middle": [
+				173,
+				404
+			]
+		},
 		"sw/key-teachings-of-r-a-torrey": {
 			"ground": "71cad83d875c2435a853ec20e78d5e05d9bbda97b9b136322bf3feccb0156f2c",
 			"style": "originals",
