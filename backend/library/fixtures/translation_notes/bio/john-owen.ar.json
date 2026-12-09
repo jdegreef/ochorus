@@ -1,0 +1,50 @@
+{
+ "kind": "bio",
+ "slug": "john-owen",
+ "language": "ar",
+ "job_issue": 11048,
+ "pull_request": null,
+ "note": [
+  "Scripture authority for Arabic is Smith–Van Dyck (1865), the language's Bible in language_seed.py, taken from the ebible mirror (gracious-tech/fetch_collection, bibles/arb_vdv) and pasted by script, never retyped.",
+  "Quotations the author adapts, alludes to or re-personalises are self_rendered and written without vowel marks; vowelled spans inside « » are verbatim Van Dyck."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 8:26",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 6
+  },
+  {
+   "reference": "Matthew 8:26",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 7
+  },
+  {
+   "reference": "2 Corinthians 13:14",
+   "status": "self_rendered",
+   "block_index": 14
+  },
+  {
+   "reference": "2 Corinthians 13:14",
+   "status": "self_rendered",
+   "block_index": 15
+  },
+  {
+   "reference": "Song of Solomon 3:1",
+   "status": "self_rendered",
+   "block_index": 23
+  },
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "self_rendered",
+   "block_index": 23
+  },
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "self_rendered",
+   "block_index": 26
+  }
+ ]
+}
