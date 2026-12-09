@@ -1,0 +1,45 @@
+{
+ "why": "OCR and typographic slips in the CCEL text of The Rise and Progress of Religion in the Soul, found while translating it into Korean (#10803): a word that reverses the sense (incorruptions), or/of, maybe/may be, wilt/will, Then/Thou, a doubled comma, a missing semicolon, and straight or missing quote marks. Each checked against the sense of the passage.",
+ "replacements": [
+  [
+   "remaining incorruptions of my heart",
+   "remaining corruptions of my heart"
+  ],
+  [
+   "the tokens or thy returning favor",
+   "the tokens of thy returning favor"
+  ],
+  [
+   "and it maybe falling into a delirium",
+   "and it may be falling into a delirium"
+  ],
+  [
+   "nor of love wilt make any deep",
+   "nor of love will make any deep"
+  ],
+  [
+   "warning: Then, O sinner! shalt",
+   "warning: Thou, O sinner! shalt"
+  ],
+  [
+   "to be sure,, in such a condition",
+   "to be sure, in such a condition"
+  ],
+  [
+   "flatter myself let me not be left",
+   "flatter myself; let me not be left"
+  ],
+  [
+   "“'O God, the God of the spirits",
+   "“‘O God, the God of the spirits"
+  ],
+  [
+   "the very dregs of it.'”",
+   "the very dregs of it.’”"
+  ],
+  [
+   "hungers after righteousness, (Matt. 5:6)",
+   "hungers after righteousness,’ (Matt. 5:6)"
+  ]
+ ]
+}
