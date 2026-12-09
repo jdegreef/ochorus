@@ -1,0 +1,14 @@
+{
+    "kind": "bio",
+    "slug": "gregory-of-nazianzus",
+    "language": "ja",
+    "job_issue": 11010,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "John 7:37",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+        }
+    ]
+}
