@@ -438,6 +438,8 @@ export interface AdminStatus {
 		provider_key_set: boolean;
 		base_urls_set: boolean;
 		allowlist_size: number;
+		/** EMAIL_LANGUAGES: the email languages that get email; empty = all. */
+		languages: string[];
 	};
 	jobs: StatusJob[];
 	content: {

@@ -58,6 +58,8 @@ def sending_state() -> dict:
         "base_urls_set": bool(settings.API_PUBLIC_URL and settings.PUBLIC_SITE_URL),
         # Review mode: only these addresses get mail. The count, not the list.
         "allowlist_size": len(settings.EMAIL_ALLOWLIST or []),
+        # EMAIL_LANGUAGES: the email languages that get email; empty = all.
+        "languages": sorted(settings.EMAIL_LANGUAGES or []),
     }
 
 

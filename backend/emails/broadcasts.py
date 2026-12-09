@@ -40,7 +40,7 @@ from .models import (
 )
 from .recipient import verified_email
 from .rendering import render_broadcast
-from .sending import deliver
+from .sending import deliver, language_open
 
 logger = logging.getLogger(__name__)
 
@@ -90,6 +90,8 @@ def _send_one(
 ) -> str:
     """Send the broadcast to one recipient. Returns a tally bucket name."""
     if not subscription.wants_stream(broadcast.stream):
+        return "skipped"
+    if not language_open(profile, subscription):
         return "skipped"
     to_email = verified_email(profile)
     if not to_email:

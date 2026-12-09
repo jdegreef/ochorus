@@ -69,7 +69,7 @@ from .models import (
 )
 from .recipient import verified_email
 from .rendering import email_language, fill_placeholders, render_blocks
-from .sending import deliver
+from .sending import deliver, language_open
 from .series_nudge import next_series_volume
 
 STEP = "weekly_recap"
@@ -518,6 +518,8 @@ def send_due(
         return None
     subscription, _ = EmailSubscription.objects.get_or_create(profile=profile)
     if not subscription.wants(EmailKind.LIFECYCLE, STEP):
+        return None
+    if not language_open(profile, subscription):
         return None
     if not _getting_started_behind(profile, now):
         return None

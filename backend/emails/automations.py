@@ -51,7 +51,7 @@ from .models import (
 )
 from .recipient import verified_email
 from .rendering import email_language, render_blocks, sendable_locales
-from .sending import deliver
+from .sending import deliver, language_open
 from .streams import STREAM_KEYS
 
 logger = logging.getLogger(__name__)
@@ -397,6 +397,8 @@ def _send(run: AutomationRun, email: AutomationEmail, now: datetime, cache: dict
     profile = run.profile
     subscription, _ = EmailSubscription.objects.get_or_create(profile=profile)
     if not subscription.wants_stream(run.automation.stream):
+        return "skipped"
+    if not language_open(profile, subscription):
         return "skipped"
     last = last_lifecycle_sent_at(profile)
     if last is not None and now - last < MIN_GAP:

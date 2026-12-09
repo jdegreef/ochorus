@@ -390,6 +390,18 @@ EMAIL_ALLOWLIST = {
     for e in os.getenv("EMAIL_ALLOWLIST", "").split(",")
     if e.strip()
 }
+# The email languages that get email (emails/sending.py ``language_open``):
+# when NON-EMPTY, only readers whose email language is listed get the automated
+# emails (welcome, getting started, plan reminders, the weekly recap,
+# automations, broadcasts); everyone else is passed over, and nothing is
+# recorded, so they start getting them once their language is listed. Test
+# sends and direct emails go regardless. Comma-separated codes, e.g. "en,es".
+# Empty = every language.
+EMAIL_LANGUAGES = {
+    code.strip().lower()
+    for code in os.getenv("EMAIL_LANGUAGES", "").split(",")
+    if code.strip()
+}
 # Broadcast send pacing (emails/broadcasts.py). A broadcast is sent by the email
 # cron in batches, at most EMAIL_SEND_RATE emails per second (Resend's default
 # account limit is 2/s; raise it with the plan), and for at most

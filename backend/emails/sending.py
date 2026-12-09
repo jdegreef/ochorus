@@ -20,7 +20,7 @@ from django.utils import timezone
 
 from . import links
 from .models import EmailMessage, SendStatus
-from .rendering import RenderedEmail
+from .rendering import RenderedEmail, email_language
 from .resend_client import ResendError, send_email
 
 logger = logging.getLogger(__name__)
@@ -101,6 +101,18 @@ def emails_enabled() -> bool:
         )
         return False
     return True
+
+
+def language_open(profile, subscription) -> bool:
+    """Whether the reader's email language gets the automated emails
+    (``EMAIL_LANGUAGES``; empty = every language).
+
+    Asked by each automated sender beside the reader's own preferences, before
+    anything is built or recorded — not by :func:`deliver`, so test sends and
+    direct emails go regardless, and a reader passed over leaves no row behind
+    to stand in their way once their language opens."""
+    allowed = settings.EMAIL_LANGUAGES
+    return not allowed or email_language(profile, subscription) in allowed
 
 
 def address_allowed(to_email: str) -> bool:
