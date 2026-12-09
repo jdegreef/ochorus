@@ -8804,6 +8804,30 @@ BODY_CORRECTIONS.setdefault("how-to-bring-men-to-christ", {})["back_matter"] = [
     ("それを受けなければならないのです。</p>",
      "<p>“<i>Few books of recent years are better adapted to instruct"),
 ]
+# The archive scan of Clarke's Susanna Wesley (W. H. Allen, 1886) runs on past
+# the book's last line into the publisher's pages: the imprint, the Eminent
+# Women Series list and its "Opinions of the Press", ending in OCR noise. All
+# fifteen editions shipped them as ch16's last 59 blocks (58-116), and every
+# translation translated them. The book ends on "so far from being worn out."
+# (found by the ja translators, #10320). One seam per edition: the close of
+# block 57 and the imprint line that opens the ads.
+BODY_CORRECTIONS["susanna-wesley-clarke"]["back_matter"] = [
+    ("which is still so far from being worn out.</p>", "<p>LONDON :"),  # en
+    ("ከማለቅ እጅግ የራቀውን የዚያን የመጀመሪያ ዘር ብርታት ያስመሰክራሉ።</p>", "<p>ለንደን፦"),  # am
+    ("الذي ما زال بعيدًا كل البعد عن أن يبلى.</p>", "<p>لندن:"),  # ar
+    ("que todavía está tan lejos de agotarse.</p>", "<p>LONDRES:"),  # es
+    ("qui est encore si loin d’être épuisée.</p>", "<p>LONDRES :"),  # fr
+    ("करते हैं जो आज भी चुकने से बहुत दूर है।</p>", "<p>लंदन:"),  # hi
+    ("ちの血筋を証明し、今もなお少しも衰えていない、あのもとの血統の力強さを証明しているのです。</p>", "<p>ロンドン"),  # ja
+    ("그리고 아직도 결코 쇠하지 않은 그 본래 혈통의 활력을 입증하고 있습니다.</p>", "<p>런던:"),  # ko
+    ("ekyali ewala ennyo okuggwaamu amaanyi.</p>", "<p>LONDON:"),  # lg
+    ("que ainda está tão longe de se esgotar.</p>", "<p>LONDRES :"),  # pt
+    ("которая всё ещё так далека от истощения.</p>", "<p>ЛОНДОН:"),  # ru
+    ("ambayo bado iko mbali sana na kuchakaa.</p>", "<p>LONDON :"),  # sw
+    ("кореня, який ще так далеко не вичерпався.</p>", "<p>ЛОНДОН:"),  # uk
+    ("dòng giống ban đầu vốn còn lâu mới cạn kiệt.</p>", "<p>LONDON:"),  # vi
+    ("来做事；正是在这些特点上，他们证明了自己的血统，也证明了那原始血脉的活力至今还远没有耗尽。</p>", "<p>伦敦："),  # zh
+]
 BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
     ("прежде чем Бог сможет их использовать.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # ru
 # Transcription slips the ko translators hit (#7659), each with one reading:
