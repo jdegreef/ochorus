@@ -1,0 +1,65 @@
+{
+ "why": "English defects in A Short and Easy Method of Prayer listed by the Japanese translation (PR #10308): the ALL-CAPS→Title-Case pass left the word after an em dash lowercased in two ch 7/ch 11 section heads (the same slip as the 'Mysteries—god' pair already in corrections.py), and ch 8 opens a paragraph with a stray space, which every edition but ja and lg copied.",
+ "replacements": [
+  [
+   "<h3>On Virtue—all Virtues Given",
+   "<h3>On Virtue—All Virtues Given"
+  ],
+  [
+   "<h3>On Reading—vocal Prayer—requests</h3>",
+   "<h3>On Reading—Vocal Prayer—Requests</h3>"
+  ],
+  [
+   "<p> ነገር ግን",
+   "<p>ነገር ግን"
+  ],
+  [
+   "<p> غير أن",
+   "<p>غير أن"
+  ],
+  [
+   "<p> But this",
+   "<p>But this"
+  ],
+  [
+   "<p> Pero esto",
+   "<p>Pero esto"
+  ],
+  [
+   "<p> Mais cela",
+   "<p>Mais cela"
+  ],
+  [
+   "<p> परन्तु यह",
+   "<p>परन्तु यह"
+  ],
+  [
+   "<p> 그러나 이",
+   "<p>그러나 이"
+  ],
+  [
+   "<p> Mas isso",
+   "<p>Mas isso"
+  ],
+  [
+   "<p> Но этого",
+   "<p>Но этого"
+  ],
+  [
+   "<p> Lakini jambo",
+   "<p>Lakini jambo"
+  ],
+  [
+   "<p> Але цього",
+   "<p>Але цього"
+  ],
+  [
+   "<p> Nhưng điều",
+   "<p>Nhưng điều"
+  ],
+  [
+   "<p> 但这不是受造者",
+   "<p>但这不是受造者"
+  ]
+ ]
+}
