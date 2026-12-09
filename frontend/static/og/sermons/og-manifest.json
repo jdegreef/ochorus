@@ -1733,6 +1733,10 @@
 				"content": "145d73259f52e070233fe67e330481b71bd70577e2063392e6abbc2f46325a0b",
 				"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 			},
+			"a-young-mans-best-counsellor": {
+				"content": "7299931506574d4625ffaddf1fd04e9cc8144ef986852313876c328a99903838",
+				"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+			},
 			"abiding-in-christ": {
 				"content": "f81317ca3538c70a6c1552f417da78a7e63e8024fd44f5331ca68baaf0abaec1",
 				"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
@@ -1905,6 +1909,10 @@
 				"content": "2d4c046ddf708c1e5418470165b0c6b321eb9ec0b311a2ce1dc53db329c5df31",
 				"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 			},
+			"grace-abounding": {
+				"content": "14587793cdf074081803cd2593498a76e67dd0e7d2c8a5a7dffac49ca7849e51",
+				"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+			},
 			"grace-and-truth": {
 				"content": "4d95933fa225754735d2ebb1feb9dd41d5ead7342d64ceb20d550f06b7f8a0f7",
 				"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
@@ -1991,6 +1999,10 @@
 			},
 			"pauls-praise-of-christian-love": {
 				"content": "20d188cb56fc1a2c2914c07a95eaa2326842bf7c02441271e0211511bfd1b1d7",
+				"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+			},
+			"peter-on-the-waves": {
+				"content": "fa768b3f93f1eaeb36c1dfe65b88ff85b67539293ca222811d43b8740ec6ec95",
 				"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 			},
 			"prevailing-prayer": {
@@ -2097,6 +2109,10 @@
 				"content": "120799637a478e93491681b4524114afff371e04fcd9e096bacd4d1e3b8bce3f",
 				"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 			},
+			"the-guiding-pillar": {
+				"content": "726c908e1e953fd37e394ed5e009abe9c0d4384c86fb721e6392526a74397ddd",
+				"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+			},
 			"the-holy-ghost": {
 				"content": "b2ef5b2d11f9cc6fa4d715388931dddc7ee4c36f11d249e943307c01dcf2c8e8",
 				"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
@@ -2120,6 +2136,10 @@
 			"the-lord-our-righteousness": {
 				"content": "4e758e34606a05bd67a76404e7b522cdeb94c9cc73a2a90ecf8c573adc59c464",
 				"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
+			},
+			"the-lords-dealings-with-his-people": {
+				"content": "b98083e3fba43444355eed3d1cf27d4f8477842b48a73f53accf62088b3930b9",
+				"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 			},
 			"the-meaning-of-the-cross": {
 				"content": "f534a167aefe9a61f7572cfae3039ef98da3db7eb353911efdde80ffa9d654aa",

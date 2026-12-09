@@ -1,0 +1,79 @@
+{
+ "kind": "sermon",
+ "slug": "a-young-mans-best-counsellor",
+ "language": "fr",
+ "job_issue": 11178,
+ "references": [
+  {
+   "reference": "Proverbs 1:1-19",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 0
+  },
+  {
+   "reference": "Proverbs 1:2",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 0
+  },
+  {
+   "reference": "Proverbs 1:3",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 0
+  },
+  {
+   "reference": "Proverbs 1:5",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 0
+  },
+  {
+   "reference": "1 Timothy 4:8",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 6
+  },
+  {
+   "reference": "Psalm 89:7",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 7
+  },
+  {
+   "reference": "James 1:5",
+   "status": "self_rendered",
+   "block_index": 8
+  },
+  {
+   "reference": "Luke 12:20",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 8
+  },
+  {
+   "reference": "Proverbs 1:13",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 12
+  },
+  {
+   "reference": "Proverbs 1:16",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 13
+  },
+  {
+   "reference": "Proverbs 1:19",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 15
+  },
+  {
+   "reference": "Psalm 49:13",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 15
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "kind": "sermon",
+ "slug": "the-guiding-pillar",
+ "language": "fr",
+ "job_issue": 11169,
+ "references": [
+  {
+   "reference": "Numbers 9:16",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 0
+  },
+  {
+   "reference": "Hebrews 11:40",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 1
+  },
+  {
+   "reference": "Habakkuk 3:4",
+   "status": "self_rendered",
+   "block_index": 5
+  },
+  {
+   "reference": "1 Timothy 1:17",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 5
+  },
+  {
+   "reference": "1 Timothy 6:16",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 5
+  },
+  {
+   "reference": "1 John 2:27",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 5
+  },
+  {
+   "reference": "Hebrews 10:20",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 6
+  },
+  {
+   "reference": "John 14:9",
+   "status": "self_rendered",
+   "block_index": 6
+  },
+  {
+   "reference": "Numbers 10:36",
+   "status": "self_rendered",
+   "block_index": 7
+  },
+  {
+   "reference": "Isaiah 4:5",
+   "status": "self_rendered",
+   "block_index": 7
+  },
+  {
+   "reference": "Numbers 9:21b-22",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 12
+  },
+  {
+   "reference": "John 8:12",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 13
+  },
+  {
+   "reference": "Psalm 48:14",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 13
+  },
+  {
+   "reference": "Psalm 23:4",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 13
+  },
+  {
+   "reference": "Revelation 14:4",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 13
+  },
+  {
+   "reference": "Numbers 9:18",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 16
+  },
+  {
+   "reference": "Numbers 9:19",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 16
+  },
+  {
+   "reference": "Numbers 9:20",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 16
+  },
+  {
+   "reference": "Numbers 9:21a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 16
+  },
+  {
+   "reference": "Numbers 9:22",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 16
+  },
+  {
+   "reference": "Numbers 9:23a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 16
+  },
+  {
+   "reference": "Joshua 3:4",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 17
+  },
+  {
+   "reference": "Micah 2:10",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 20
+  },
+  {
+   "reference": "Psalm 107:7",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 20
+  }
+ ]
+}
