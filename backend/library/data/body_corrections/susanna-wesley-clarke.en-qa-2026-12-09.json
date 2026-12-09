@@ -1,0 +1,553 @@
+{
+ "why": "Settles the English-source list the Japanese translation (PR #10320) logged against Eliza Clarke's Susanna Wesley (1886): OCR slips (Aunesley/Amiesley/Anuesley for Annesley, Duntoii/Duutons for Dunton, digit 1 for the pronoun I, llth for 11th, ray for my, '/' and '' for a closing quote), the printer's gathering signatures fused into the prose ('1 *' ... '15 *', three of them splitting a word), and the running heads fused at page breaks (TEACHING IN PUBLIC., SURVIVORS AND DESCENDANTS., 146 xrSANNA WESLEY.). Each slip is settled by the book itself (the right spelling stands elsewhere in it) or is a letter-for-digit/letter misread. Pairs that are pure names/marks match in every edition that copied them (pt, sw, lg, fr); the localized ones below them repair the running heads, signature marks and one stray full stop the pt, es, sw, lg, ru and hi editions translated or carried. Meaning-changing readings that need the scan (1735/1725, degree/decree, Gotham/Cotham, Travancore, a dropped 'God', sail/scale, feelings/failings) are left as printed.",
+ "replacements": [
+  [
+   "marks liis acquaintance",
+   "marks his acquaintance"
+  ],
+  [
+   "should stay at Clifie",
+   "should stay at Cliffe"
+  ],
+  [
+   "gave Aunesley the Lord's Day",
+   "gave Annesley the Lord's Day"
+  ],
+  [
+   "Dr. Amiesley had been",
+   "Dr. Annesley had been"
+  ],
+  [
+   "who married Duntoii,",
+   "who married Dunton,"
+  ],
+  [
+   "at the request of 1 * a saintly",
+   "at the request of a saintly"
+  ],
+  [
+   "horrid murder/' spoke",
+   "horrid murder,\" spoke"
+  ],
+  [
+   "pestered with/' and",
+   "pestered with,\" and"
+  ],
+  [
+   "English undetiled",
+   "English undefiled"
+  ],
+  [
+   "essential toa scholar",
+   "essential to a scholar"
+  ],
+  [
+   "his jeux (f esprit",
+   "his jeux d'esprit"
+  ],
+  [
+   "Mr. Charlea Morton",
+   "Mr. Charles Morton"
+  ],
+  [
+   "a e: reverend and worthy \"",
+   "a \" reverend and worthy \""
+  ],
+  [
+   "any •of them",
+   "any of them"
+  ],
+  [
+   "Daugan Castle",
+   "Dangan Castle"
+  ],
+  [
+   "just eightand-twenty",
+   "just eight-and-twenty"
+  ],
+  [
+   "I '11 ",
+   "I 'll "
+  ],
+  [
+   "you '11 ",
+   "you 'll "
+  ],
+  [
+   "while Heaven is mine/'",
+   "while Heaven is mine.\""
+  ],
+  [
+   "kept a \" lady '* at",
+   "kept a \" lady \" at"
+  ],
+  [
+   "over against 2 * St. Dunstan's",
+   "over against St. Dunstan's"
+  ],
+  [
+   "without reproach or grudge,. For",
+   "without reproach or grudge, For"
+  ],
+  [
+   "or charity.'' In 1694",
+   "or charity.\" In 1694"
+  ],
+  [
+   "a threestoried and",
+   "a three-storied and"
+  ],
+  [
+   "The Duutons",
+   "The Duntons"
+  ],
+  [
+   "have been proverbials in",
+   "have been proverbial in"
+  ],
+  [
+   "tomb in Buuhill Fields",
+   "tomb in Bunhill Fields"
+  ],
+  [
+   "wedding of the Duutons",
+   "wedding of the Duntons"
+  ],
+  [
+   "regarded as & sine qua non",
+   "regarded as a sine qua non"
+  ],
+  [
+   "Ep worth",
+   "Epworth"
+  ],
+  [
+   "lived with himr and",
+   "lived with him, and"
+  ],
+  [
+   "In, announcing the event",
+   "In announcing the event"
+  ],
+  [
+   "at your patience/' said",
+   "at your patience,\" said"
+  ],
+  [
+   "March llth, 1704",
+   "March 11th, 1704"
+  ],
+  [
+   "I think ray concern",
+   "I think my concern"
+  ],
+  [
+   "Indeed, L think I could",
+   "Indeed, I think I could"
+  ],
+  [
+   "SUSANNA WESLEY/'",
+   "SUSANNA WESLEY.\""
+  ],
+  [
+   "Sukey, aud Patty",
+   "Sukey, and Patty"
+  ],
+  [
+   "SUSANNA WESLEY.''",
+   "SUSANNA WESLEY.\""
+  ],
+  [
+   "in my own chainber",
+   "in my own chamber"
+  ],
+  [
+   "over the walL Now",
+   "over the wall. Now"
+  ],
+  [
+   "soon after y hearing",
+   "soon after, hearing"
+  ],
+  [
+   "I fell on. mother earth",
+   "I fell on mother earth"
+  ],
+  [
+   "* Are your books safe ?",
+   "' Are your books safe ?"
+  ],
+  [
+   "above half ray barley",
+   "above half my barley"
+  ],
+  [
+   "but 1 must,",
+   "but I must,"
+  ],
+  [
+   "with such Tiolence",
+   "with such violence"
+  ],
+  [
+   "neither could 1 get",
+   "neither could I get"
+  ],
+  [
+   "like \" muddle/r In fact",
+   "like \" muddle.\" In fact"
+  ],
+  [
+   "\"Sus. WESLEY.*' Truly",
+   "\"Sus. WESLEY.\" Truly"
+  ],
+  [
+   "from 6 * the very birth",
+   "from the very birth"
+  ],
+  [
+   "and before itr but",
+   "and before it, but"
+  ],
+  [
+   "\" DEAR SUKET,",
+   "\" DEAR SUKEY,"
+  ],
+  [
+   "nor shall they -ever enter",
+   "nor shall they ever enter"
+  ],
+  [
+   "A letter from Mr. Ininan",
+   "A letter from Mr. Inman"
+  ],
+  [
+   "of whom luman is the chief",
+   "of whom Inman is the chief"
+  ],
+  [
+   "because I judged it TEACHING IN PUBLIC.</p>",
+   "because I judged it</p>"
+  ],
+  [
+   "that they may love TEACHING IN PUBLIC.</p>",
+   "that they may love</p>"
+  ],
+  [
+   "as his father had been TEACHING IN PUBLIC. Ill before him",
+   "as his father had been before him"
+  ],
+  [
+   "how shall 1 answer unto Him",
+   "how shall I answer unto Him"
+  ],
+  [
+   "If 1 and my children",
+   "If I and my children"
+  ],
+  [
+   "the flock oraved for",
+   "the flock craved for"
+  ],
+  [
+   "Jeftery",
+   "Jeffery"
+  ],
+  [
+   "cunning me a were",
+   "cunning men were"
+  ],
+  [
+   "iuvariably",
+   "invariably"
+  ],
+  [
+   "\"1 believe in the Communion of Saints/'",
+   "\"I believe in the Communion of Saints.\""
+  ],
+  [
+   "February llth",
+   "February 11th"
+  ],
+  [
+   "your father and 1 went",
+   "your father and I went"
+  ],
+  [
+   "though 1 cannot acquiesce",
+   "though I cannot acquiesce"
+  ],
+  [
+   "too careful. 1 would not",
+   "too careful. I would not"
+  ],
+  [
+   "Sir, 1 just received",
+   "Sir, I just received"
+  ],
+  [
+   "no service. 1 never knew",
+   "no service. I never knew"
+  ],
+  [
+   "to beg a mouth or two",
+   "to beg a month or two"
+  ],
+  [
+   "Aime appears to have been married in 1725 to John, Lambert",
+   "Anne appears to have been married in 1725 to John Lambert"
+  ],
+  [
+   "Viscount Dunganuon",
+   "Viscount Dungannon"
+  ],
+  [
+   "\" The The Life of God",
+   "\" The Life of God"
+  ],
+  [
+   "SUSANXA WESLEY",
+   "SUSANNA WESLEY"
+  ],
+  [
+   "Mr. \"Wesley, or Westley Hall",
+   "Mr. Wesley, or Westley Hall"
+  ],
+  [
+   "the 1 AM,",
+   "the I AM,"
+  ],
+  [
+   "CKrist",
+   "Christ"
+  ],
+  [
+   "Hi& holy name",
+   "His holy name"
+  ],
+  [
+   "Tivertou",
+   "Tiverton"
+  ],
+  [
+   "CHAELES WESLEY",
+   "CHARLES WESLEY"
+  ],
+  [
+   "\" JefEery \"",
+   "\" Jeffery \""
+  ],
+  [
+   "the fecklessuess",
+   "the fecklessness"
+  ],
+  [
+   "Richard Anuesley Ellison",
+   "Richard Annesley Ellison"
+  ],
+  [
+   "the fever that immediately SURVIVORS AND DESCENDANTS.</p>",
+   "the fever that immediately</p>"
+  ],
+  [
+   "the believers T know",
+   "the believers I know"
+  ],
+  [
+   "all dear iriends at Bristol",
+   "all dear friends at Bristol"
+  ],
+  [
+   "for the peace or Jerusalem",
+   "for the peace of Jerusalem"
+  ],
+  [
+   "should please Grod",
+   "should please God"
+  ],
+  [
+   "had come to 15 * know",
+   "had come to know"
+  ],
+  [
+   "very diagreeable",
+   "very disagreeable"
+  ],
+  [
+   "December llth, 1757",
+   "December 11th, 1757"
+  ],
+  [
+   "the journals of tlie day",
+   "the journals of the day"
+  ],
+  [
+   "respect aiid friendship",
+   "respect and friendship"
+  ],
+  [
+   "since it is a.</p>",
+   "since it is a</p>"
+  ],
+  [
+   ": — 5 * \" Epworth,",
+   ": — \" Epworth,"
+  ],
+  [
+   "their own inclinations, 3 * should be",
+   "their own inclinations, should be"
+  ],
+  [
+   "but some8 * body did it",
+   "but somebody did it"
+  ],
+  [
+   "when the mind 9 * emerges",
+   "when the mind emerges"
+  ],
+  [
+   "should die plea10 * santly",
+   "should die pleasantly"
+  ],
+  [
+   "the waggon had gone 11 * over him",
+   "the waggon had gone over him"
+  ],
+  [
+   "to paper before 12 * her husband's",
+   "to paper before her husband's"
+  ],
+  [
+   "the peculiar bless13 * ing of",
+   "the peculiar blessing of"
+  ],
+  [
+   "but will with the 146 xrSANNA WESLEY.</p>",
+   "but will with the</p>"
+  ],
+  [
+   "a julguei ENSINANDO EM PÚBLICO.</p>",
+   "a julguei</p>"
+  ],
+  [
+   "que amem ENSINANDO EM PÚBLICO.</p>",
+   "que amem</p>"
+  ],
+  [
+   "pai fora ENSINANDO EM PÚBLICO. Ill antes dele,",
+   "pai fora antes dele,"
+  ],
+  [
+   "que imediatamente SOBREVIVENTES E DESCENDENTES.</p>",
+   "que imediatamente</p>"
+  ],
+  [
+   "defronte à 2 * igreja",
+   "defronte à igreja"
+  ],
+  [
+   "próprias inclinações, 3 * fosse",
+   "próprias inclinações, fosse"
+  ],
+  [
+   "visto que é uma.</p>",
+   "visto que é uma</p>"
+  ],
+  [
+   "ya que es una.</p>",
+   "ya que es una</p>"
+  ],
+  [
+   "kwa kuwa ni.</p>",
+   "kwa kuwa ni</p>"
+  ],
+  [
+   "mara moja WALIONUSURIKA NA WAZAO.</p>",
+   "mara moja</p>"
+  ],
+  [
+   "kanneetoolodde ABAASIGALAWO N'EZZADDE LYABWE.</p>",
+   "kanneetoolodde</p>"
+  ],
+  [
+   "Hall yali atuuse 15 * okumanya",
+   "Hall yali atuuse okumanya"
+  ],
+  [
+   "непосредственно ВЫЖИВШИЕ И ПОТОМКИ.</p>",
+   "непосредственно</p>"
+  ],
+  [
+   "मैंने समझा कि सार्वजनिक शिक्षण।</p>",
+   "मैंने समझा कि</p>"
+  ],
+  [
+   "ऐसे बदल जाएँ कि वे सार्वजनिक शिक्षण।</p>",
+   "ऐसे बदल जाएँ कि वे</p>"
+  ],
+  [
+   "उनके पिता को सार्वजनिक शिक्षण। उनसे पहले",
+   "उनके पिता को उनसे पहले"
+  ],
+  [
+   "देगी, वरन् 146 सुसन्ना वेस्ली।</p>",
+   "देगी, वरन्</p>"
+  ],
+  [
+   "वह ज्वर जो सीधे जीवित बचे लोग और वंशज।</p>",
+   "वह ज्वर जो सीधे</p>"
+  ],
+  [
+   "क्योंकि यह एक ऐसा.</p>",
+   "क्योंकि यह एक ऐसा</p>"
+  ],
+  [
+   "पहुँचा है, 1 * एक",
+   "पहुँचा है, एक"
+  ],
+  [
+   "स्ट्रीट में 2 * सेंट",
+   "स्ट्रीट में सेंट"
+  ],
+  [
+   "जाता हो, 3 * सदा",
+   "जाता हो, सदा"
+  ],
+  [
+   "उपयुक्त हैं: — 5 * \"एपवर्थ,",
+   "उपयुक्त हैं: — \"एपवर्थ,"
+  ],
+  [
+   "कामना वे 6 * अपने",
+   "कामना वे अपने"
+  ],
+  [
+   "कि कोई8 * व्यक्ति",
+   "कि कोई व्यक्ति"
+  ],
+  [
+   "जब मन 9 * उस",
+   "जब मन उस"
+  ],
+  [
+   "बड़े चैन 10 * से",
+   "बड़े चैन से"
+  ],
+  [
+   "कि गाड़ी 11 * उनके",
+   "कि गाड़ी उनके"
+  ],
+  [
+   "मृत्यु से पहले 12 * अंतिम",
+   "मृत्यु से पहले अंतिम"
+  ],
+  [
+   "विशेष आशीष 13 * मानते",
+   "विशेष आशीष मानते"
+  ],
+  [
+   "श्रीमती हॉल 15 * अपनी",
+   "श्रीमती हॉल अपनी"
+  ]
+ ]
+}

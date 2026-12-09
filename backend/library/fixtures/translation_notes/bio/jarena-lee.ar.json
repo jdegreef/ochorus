@@ -1,0 +1,48 @@
+{
+ "kind": "bio",
+ "slug": "jarena-lee",
+ "language": "ar",
+ "job_issue": 11050,
+ "pull_request": null,
+ "note": [
+  "Scripture authority for Arabic is Smith–Van Dyck (1865), the language's Bible in language_seed.py, taken from the ebible mirror (gracious-tech/fetch_collection, bibles/arb_vdv) and pasted by script, never retyped.",
+  "Quotations the author adapts, alludes to or re-personalises are self_rendered and written without vowel marks; vowelled spans inside « » are verbatim Van Dyck."
+ ],
+ "references": [
+  {
+   "reference": "Genesis 6:3",
+   "status": "self_rendered",
+   "block_index": 1
+  },
+  {
+   "reference": "Jonah 1:3",
+   "status": "self_rendered",
+   "block_index": 16
+  },
+  {
+   "reference": "Hebrews 2:18",
+   "status": "self_rendered",
+   "block_index": 22
+  },
+  {
+   "reference": "Isaiah 41:10",
+   "status": "self_rendered",
+   "block_index": 22
+  },
+  {
+   "reference": "Luke 4:18",
+   "status": "self_rendered",
+   "block_index": 23
+  },
+  {
+   "reference": "Acts 10:34",
+   "status": "self_rendered",
+   "block_index": 27
+  },
+  {
+   "reference": "Genesis 32:26",
+   "status": "self_rendered",
+   "block_index": 27
+  }
+ ]
+}
