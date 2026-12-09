@@ -229,5 +229,12 @@
   "note": [
    "Batch 2026-12-05b. Backed by thoughts-for-the-quiet-hour.ko (『고요한 시간을 위한 묵상』, job #9017, this PR). AI-drafted."
   ]
+ },
+ "john-in-21-days": {
+  "title": "21일 동안 읽는 요한복음",
+  "description": "Open Word Bible로 네 번째 복음서와 함께하는 세 주간, 하루에 한 장씩: 육신이 되신 말씀, 일곱 표적, “나는 ……이다” 말씀들, 다락방에서의 긴 작별, 영광의 때인 십자가, 그리고 호숫가의 아침 식사.",
+  "note": [
+   "Korean Bible reading plan (Open Word Bible, build_owb_book --language ko, gospel-of-john.ko, job #10804, 2026-12-09). AI-drafted."
+  ]
  }
 }
