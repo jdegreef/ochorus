@@ -1,0 +1,20 @@
+{
+ "kind": "bio",
+ "slug": "isaac-watts",
+ "language": "ja",
+ "job_issue": 11163,
+ "references": [
+  {
+   "reference": "Jeremiah 12:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "block_index": 35
+  },
+  {
+   "reference": "Hebrews 11:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese",
+   "block_index": 41
+  }
+ ]
+}
