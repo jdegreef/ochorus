@@ -1,0 +1,232 @@
+{
+ "kind": "sermon",
+ "slug": "god-glorified-in-mans-dependence",
+ "language": "ar",
+ "job_issue": 11072,
+ "references": [
+  {
+   "reference": "1 Corinthians 1:29-31",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 0
+  },
+  {
+   "reference": "1 Corinthians 1:22b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Corinthians 1:27-28",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Corinthians 1:29",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 0
+  },
+  {
+   "reference": "1 Corinthians 1:31",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "1 Corinthians 1:30b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 0
+  },
+  {
+   "reference": "1 Corinthians 1:30a",
+   "status": "self_rendered",
+   "block_index": 6
+  },
+  {
+   "reference": "Ephesians 2:8",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 13
+  },
+  {
+   "reference": "2 Corinthians 4:7",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 13
+  },
+  {
+   "reference": "Ephesians 1:19",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 19
+  },
+  {
+   "reference": "2 Corinthians 5:17a",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 20
+  },
+  {
+   "reference": "Ephesians 2:10",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text"
+  },
+  {
+   "reference": "Ephesians 4:24",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 20
+  },
+  {
+   "reference": "Colossians 2:12b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 20
+  },
+  {
+   "reference": "1 Peter 1:5",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 21
+  },
+  {
+   "reference": "Luke 11:21-22",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 22
+  },
+  {
+   "reference": "Hebrews 7:27b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 24
+  },
+  {
+   "reference": "Hebrews 9:26b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 24
+  },
+  {
+   "reference": "Jeremiah 23:6b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 25
+  },
+  {
+   "reference": "2 Corinthians 5:21b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 25
+  },
+  {
+   "reference": "1 Corinthians 8:6",
+   "status": "self_rendered",
+   "block_index": 25
+  },
+  {
+   "reference": "Revelation 22:1-2",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 2:7",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 4:14",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 29
+  },
+  {
+   "reference": "John 7:38-39",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 29
+  },
+  {
+   "reference": "Psalm 36:8",
+   "status": "self_rendered",
+   "block_index": 29
+  },
+  {
+   "reference": "2 Corinthians 1:22",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 29
+  },
+  {
+   "reference": "2 Corinthians 5:5",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 29
+  },
+  {
+   "reference": "Ephesians 1:13b-14a",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 29
+  },
+  {
+   "reference": "Matthew 7:11b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 30
+  },
+  {
+   "reference": "Luke 11:13b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 30
+  },
+  {
+   "reference": "Galatians 3:13-14",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 30
+  },
+  {
+   "reference": "Luke 24:49a",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 30
+  },
+  {
+   "reference": "Ephesians 1:13",
+   "status": "self_rendered",
+   "block_index": 29
+  },
+  {
+   "reference": "Acts 2:33",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 30
+  },
+  {
+   "reference": "Romans 11:36a",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 31
+  },
+  {
+   "reference": "Revelation 3:17b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 40
+  },
+  {
+   "reference": "Mark 10:15b",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 40
+  },
+  {
+   "reference": "Psalm 115:1a",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 40
+  }
+ ]
+}
