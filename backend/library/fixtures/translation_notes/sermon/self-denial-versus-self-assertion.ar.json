@@ -1,0 +1,55 @@
+{
+ "kind": "sermon",
+ "slug": "self-denial-versus-self-assertion",
+ "language": "ar",
+ "job_issue": 11068,
+ "references": [
+  {
+   "reference": "Luke 9:23",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 0
+  },
+  {
+   "reference": "2 Corinthians 11:23",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 4
+  },
+  {
+   "reference": "1 Corinthians 6:20",
+   "status": "self_rendered",
+   "block_index": 2
+  },
+  {
+   "reference": "Romans 12:1",
+   "status": "self_rendered",
+   "block_index": 2
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "self_rendered",
+   "block_index": 4
+  },
+  {
+   "reference": "1 Corinthians 15:31",
+   "status": "self_rendered",
+   "block_index": 4
+  },
+  {
+   "reference": "Matthew 18:23-35",
+   "status": "self_rendered",
+   "block_index": 6
+  },
+  {
+   "reference": "Matthew 6:14-15",
+   "status": "self_rendered",
+   "block_index": 6
+  },
+  {
+   "reference": "John 18:36",
+   "status": "self_rendered",
+   "block_index": 7
+  }
+ ]
+}
