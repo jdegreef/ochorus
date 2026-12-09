@@ -9,6 +9,10 @@ import { readJSON, writeJSON } from './persisted';
  * synced activity log via heatmap.weekReadCount, over the reader's own week
  * (planSchedule.weekStart: Monday in most locales) — the goal itself is just the
  * target number.
+ *
+ * When signed in it is also saved to the account (UserProfile.weekly_goal, via
+ * auth.pushPrefs), so the reader's other devices share it. An account that
+ * never saved one takes this device's.
  */
 
 const KEY = 'ochorus:reading-goal';

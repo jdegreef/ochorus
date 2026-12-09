@@ -40,6 +40,21 @@ class MeViewTests(TestCase):
         self.client.patch("/api/auth/me/", {"theme": "dark"}, format="json")
         self.assertEqual(self.client.get("/api/auth/me/").data["theme"], "dark")
 
+    def test_weekly_goal_is_unset_until_pushed_then_clamped(self):
+        self.assertIsNone(self.client.get("/api/auth/me/").data["weekly_goal"])
+        res = self.client.patch("/api/auth/me/", {"weekly_goal": 5}, format="json")
+        self.assertEqual(res.data["weekly_goal"], 5)
+        for sent, kept in ((12, 7), (0, 1)):
+            res = self.client.patch("/api/auth/me/", {"weekly_goal": sent}, format="json")
+            self.assertEqual(res.data["weekly_goal"], kept)
+
+    def test_weekly_goal_ignores_what_is_not_a_whole_number(self):
+        self.client.patch("/api/auth/me/", {"weekly_goal": 3}, format="json")
+        for junk in ("5", 4.5, True, None):
+            self.client.patch("/api/auth/me/", {"weekly_goal": junk}, format="json")
+        self.profile.refresh_from_db()
+        self.assertEqual(self.profile.weekly_goal, 3)
+
     def test_palette_is_blank_until_pushed_and_only_takes_known_palettes(self):
         # Blank = "never saved", like theme: the device's own choice is kept.
         self.assertEqual(self.client.get("/api/auth/me/").data["palette"], "")
@@ -477,3 +492,15 @@ class PromptEventViewTests(TestCase):
         self._post({"source": "header", "kind": "started"})
         fields = {f.name for f in PromptTally._meta.get_fields()}
         self.assertEqual(fields, {"id", "day", "source", "kind", "count"})
+
+
+class WeeklyGoalConstraintTests(TestCase):
+    def test_the_database_refuses_a_goal_outside_one_to_seven(self):
+        from django.db import IntegrityError, transaction
+
+        user = User.objects.create(username="33333333-3333-3333-3333-333333333333")
+        profile = UserProfile.objects.create(user=user, supabase_uid=user.username)
+        for bad in (0, 8):
+            with self.assertRaises(IntegrityError), transaction.atomic():
+                UserProfile.objects.filter(pk=profile.pk).update(weekly_goal=bad)
+        UserProfile.objects.filter(pk=profile.pk).update(weekly_goal=7)

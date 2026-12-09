@@ -9,6 +9,7 @@ import { listen } from './listen.svelte';
 import { theme, normalizePref } from './theme.svelte';
 import { welcome } from './welcome.svelte';
 import { palette } from './palette.svelte';
+import { readingGoal } from './readingGoal.svelte';
 import { normalizePalette } from './palettes';
 import { lang } from './lang.svelte';
 import { readingSync } from './readingSync';
@@ -26,6 +27,8 @@ export interface Profile {
 	tts_rate?: number;
 	tts_voice_uri?: string;
 	timezone?: string;
+	/** Weekly reading goal, days a week; null = never saved (see UserProfile.weekly_goal). */
+	weekly_goal?: number | null;
 	is_admin?: boolean;
 	is_super_admin?: boolean;
 	roles?: string[];
@@ -552,11 +555,17 @@ class Auth {
 			const fresh = !p.theme;
 			// A new account's first sign-in: offer the "choose your library" welcome.
 			if (fresh) welcome.offer();
+			// A pref this account never saved: keep this device's, then upload it.
+			let unsaved = false;
 			if (!fresh) {
 				theme.set(normalizePref(p.theme));
 				// Blank = this account never saved a palette (it predates them):
 				// keep this device's and upload it (below), as for a fresh account.
 				if (p.palette) palette.set(normalizePalette(p.palette));
+				else unsaved = true;
+				// The weekly goal the same way: null = never saved.
+				if (p.weekly_goal) readingGoal.set(p.weekly_goal);
+				else unsaved = true;
 				// The synced setters, not the user-intent ones: an account value is a
 				// choice only when it isn't the default (see applySyncedScale), so a
 				// children's edition still gets its layout and gentle speed.
@@ -570,7 +579,7 @@ class Auth {
 			// again. Set BEFORE the language reconcile below, which pushes
 			// deliberately. See #profileLoaded.
 			this.#profileLoaded = true;
-			if (!fresh && !p.palette) this.pushPrefs();
+			if (unsaved) this.pushPrefs();
 			// Record where this reader is signing in from (browser timezone →
 			// approximate country in the admin analytics). Independent of the
 			// prefs push, so it's safe regardless of #profileLoaded.
@@ -649,6 +658,7 @@ class Auth {
 				body: JSON.stringify({
 					theme: theme.preference,
 					palette: palette.current,
+					weekly_goal: readingGoal.perWeek,
 					// The reader's OWN values — never a children's edition's layout or
 					// gentle speed, which are this page's, not the account's.
 					font_scale: readerPrefs.own.scale,

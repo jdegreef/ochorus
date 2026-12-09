@@ -130,3 +130,25 @@ describe('#pullProfile and the reader’s theme', () => {
 		expect(theme.preference).toBe('sepia');
 	});
 });
+
+describe('#pullProfile and the weekly reading goal', () => {
+	it("adopts the account's saved goal", async () => {
+		localStorage.setItem('ochorus:reading-goal', '2');
+		profile = { email: 'r@example.com', theme: 'light', palette: 'dawn', weekly_goal: 6 };
+		await signIn();
+		const { readingGoal } = await import('./readingGoal.svelte');
+		expect(readingGoal.perWeek).toBe(6);
+	});
+
+	it("keeps and uploads this device's goal when the account never saved one", async () => {
+		localStorage.setItem('ochorus:reading-goal', '3');
+		profile = { email: 'r@example.com', theme: 'light', palette: 'dawn', weekly_goal: null };
+		await signIn();
+		const { readingGoal } = await import('./readingGoal.svelte');
+		expect(readingGoal.perWeek).toBe(3);
+		vi.advanceTimersByTime(1000);
+		const push = apiFetch.mock.calls.find((c) => c[1]?.method === 'PATCH' && c[1].body?.includes('weekly_goal'));
+		expect(push, 'expected the device goal to be pushed').toBeTruthy();
+		expect(JSON.parse(push![1]!.body!).weekly_goal).toBe(3);
+	});
+});
