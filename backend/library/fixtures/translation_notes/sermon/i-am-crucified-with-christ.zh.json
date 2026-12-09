@@ -1,0 +1,110 @@
+{
+ "kind": "sermon",
+ "slug": "i-am-crucified-with-christ",
+ "language": "zh",
+ "job_issue": 11126,
+ "references": [
+  {
+   "reference": "Galatians 2:19b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Galatians 2:20a",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Galatians 2:20b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Psalm 23:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 12:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "John 8:24b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Mark 16:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Romans 6:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Colossians 1:27b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Ephesians 1:6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Colossians 2:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "1 Corinthians 1:30b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Hebrews 13:21b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Hebrews 2:5",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hebrews 12:22-23",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 22:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 John 3:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "John 3:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "James 1:24",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalm 90:17a",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 22:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Matthew 6:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}

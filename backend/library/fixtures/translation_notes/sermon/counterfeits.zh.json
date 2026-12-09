@@ -1,0 +1,59 @@
+{
+ "kind": "sermon",
+ "slug": "counterfeits",
+ "language": "zh",
+ "job_issue": 11170,
+ "references": [
+  {
+   "reference": "Matthew 12:33",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Numbers 32:23b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "1 John 1:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Daniel 5:27",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Exodus 7:8-10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Exodus 7:11b-12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Matthew 15:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Mark 5:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Zechariah 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Luke 24:49b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Acts 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  }
+ ]
+}

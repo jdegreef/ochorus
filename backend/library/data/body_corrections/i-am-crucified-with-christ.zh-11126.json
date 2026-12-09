@@ -1,0 +1,17 @@
+{
+ "why": "Three more speech-to-text mishearings in Tozer's I Am Crucified with Christ, found while translating it to Simplified Chinese (job #11126), each forced by its context: the verse quoted as 'Christ ... the hope of glory' is Colossians 1:27 ('Christ in you, the hope of glory'), not 1:22; 'he has made unto us wisdom, righteousness, sanctification, and redemption' is 1 Corinthians 1:30, not 'Corinthians 1.13'; and the hermit who sat thirty years on a pillar is Simeon Stylites. The ko, ru and ja editions already render these senses (ja keeps the 1:22 and 1:13 numbers).",
+ "replacements": [
+  [
+   "it says in Colossians 1:22, Christ renewed the hope of glory.",
+   "it says in Colossians 1:27, Christ in you, the hope of glory."
+  ],
+  [
+   "In Corinthians 1.13, he has made unto us",
+   "In 1 Corinthians 1:30, he has made unto us"
+  ],
+  [
+   "Old Trillium Trilites, remember,",
+   "Old Simeon Stylites, remember,"
+  ]
+ ]
+}
