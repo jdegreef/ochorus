@@ -310,7 +310,10 @@
 								: 'es'} receive mail.{/if}
 						{#if d.sending.languages.length}
 							Only readers whose email language is {d.sending.languages.join(', ')} get the automated
-							emails (<code>EMAIL_LANGUAGES</code>).{/if}
+							emails (<code>EMAIL_LANGUAGES</code>).{:else}
+							Readers in every email language get the automated emails (<code>
+								EMAIL_LANGUAGES=*
+							</code>).{/if}
 					</p>
 				{:else}
 					<p class="text-body text-text">

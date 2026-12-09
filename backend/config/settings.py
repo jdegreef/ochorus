@@ -391,7 +391,9 @@ EMAIL_ALLOWLIST = {
     if e.strip()
 }
 # The email languages that get the automated emails, comma-separated (e.g.
-# "en,es"); empty = every language. See emails/sending.py ``language_open``.
+# "en,es"), or "*" for every language. Unset or empty = English only, so a
+# forgotten setting can't open every language. See emails/sending.py
+# ``open_languages``.
 EMAIL_LANGUAGES = {
     code.strip().lower()
     for code in os.getenv("EMAIL_LANGUAGES", "").split(",")

@@ -168,8 +168,9 @@ services:
       - key: EMAIL_ALLOWLIST
         sync: false
       # EMAIL_LANGUAGES: comma-separated email languages that get the automated
-      # emails (e.g. "en"); every other reader is passed over until theirs is
-      # listed. Empty = every language. Test sends and direct emails go anyway.
+      # emails (e.g. "en,es"), or "*" for every language; every other reader is
+      # passed over until theirs is listed. Unset or empty = English only.
+      # Test sends and direct emails go anyway.
       - key: EMAIL_LANGUAGES
         sync: false
 

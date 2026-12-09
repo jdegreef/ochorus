@@ -28,10 +28,24 @@ def _subscription(profile) -> EmailSubscription:
 
 
 class LanguageOpenTests(TestCase):
-    def test_every_language_when_unset(self):
-        reader = _make_profile(locale="sw")
+    def test_english_only_when_unset(self):
+        english = _make_profile(locale="en", email="en@example.com")
+        swahili = _make_profile(locale="sw", email="sw@example.com")
         with override_settings(EMAIL_LANGUAGES=set()):
+            self.assertTrue(language_open(_subscription(english)))
+            self.assertFalse(language_open(_subscription(swahili)))
+            self.assertEqual(sending_state()["languages"], ["en"])
+
+    def test_a_star_opens_every_language(self):
+        reader = _make_profile(locale="sw")
+        with override_settings(EMAIL_LANGUAGES={"*"}):
             self.assertTrue(language_open(_subscription(reader)))
+            self.assertTrue(
+                EmailSubscription.objects.filter(
+                    EmailSubscription.wants_stream_q("announcements")
+                ).exists()
+            )
+            self.assertEqual(sending_state()["languages"], [])
 
     @ENGLISH_ONLY
     def test_only_the_listed_email_languages(self):
@@ -166,9 +180,9 @@ class SendersTests(TestCase):
         self.assertTrue(message.is_test)
 
 
-class NoCostWhenOffTests(TestCase):
-    @override_settings(EMAIL_LANGUAGES=set())
-    def test_wants_stream_reads_no_profile_when_the_switch_is_off(self):
+class NoCostWhenAllOpenTests(TestCase):
+    @override_settings(EMAIL_LANGUAGES={"*"})
+    def test_wants_stream_reads_no_profile_when_every_language_is_open(self):
         reader = _make_profile()
         _subscription(reader)
         subscription = EmailSubscription.objects.get(profile=reader)
