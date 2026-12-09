@@ -41097,6 +41097,41 @@
 				432
 			]
 		},
+		"pt/key-teachings-of-martin-luther": {
+			"ground": "72c45e812b06d0ccaec978bc6ffc33ec3b5a4566248f7d76e9a88ba3b1a70a7a",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[157, 102, 443, 131]
+				],
+				"title": [
+					[84, 169, 516, 232],
+					[137, 225, 463, 288],
+					[90, 280, 510, 343]
+				],
+				"subtitle": [
+					[52, 404, 548, 432]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				432
+			]
+		},
 		"pt/key-teachings-of-r-a-torrey": {
 			"ground": "8a805153c12c7e584e62a810b0c6f56fd2bcc1fb9898f2fb7862cf27a89d2a43",
 			"style": "originals",
@@ -49779,6 +49814,71 @@
 				460
 			]
 		},
+		"sw/key-teachings-of-martin-luther": {
+			"ground": "a5d1dda39dc73c549532db0850c92100480cffb671955fd0db7c80883c9e3059",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[
+						157,
+						102,
+						443,
+						131
+					]
+				],
+				"title": [
+					[
+						54,
+						169,
+						546,
+						232
+					],
+					[
+						86,
+						225,
+						514,
+						288
+					]
+				],
+				"subtitle": [
+					[
+						138,
+						348,
+						462,
+						376
+					],
+					[
+						128,
+						376,
+						472,
+						404
+					]
+				],
+				"mark": [
+					[
+						232,
+						664,
+						368,
+						746
+					]
+				]
+			},
+			"middle": [
+				173,
+				404
+			]
+		},
 		"sw/key-teachings-of-r-a-torrey": {
 			"ground": "71cad83d875c2435a853ec20e78d5e05d9bbda97b9b136322bf3feccb0156f2c",
 			"style": "originals",
@@ -58432,6 +58532,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"vi/gospel-of-matthew": {
+			"ground": "14641ddafdefb01fe44c40b40af835fbfa02124fcf22ce3d50e8cfa9e6c8f5f7",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/grace-abounding": {
 			"ground": "c4678112e1d05163c2ade2f96ff6d0251b8ac71f363e463f7c0063b75c69107f",
 			"style": "press",
@@ -59403,6 +59518,21 @@
 			"medallion": null,
 			"layout": "split/navy",
 			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"vi/real-questions-1": {
+			"ground": "e112346094e1e1c56de861d49e13782cb3fb5d5af5f7234283cda95e513ae4b0",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "notebook/ochre",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},

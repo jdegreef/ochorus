@@ -256,6 +256,13 @@
    "Planos de leitura da Bíblia em português (Open Word Bible): nomes dos livros como as edições owb-pt os chamam. AI-drafted."
   ]
  },
+ "romans-with-luther": {
+  "description": "Quatro semanas pela carta de Paulo aos Romanos na Open Word Bible, com Martinho Lutero ao lado. A maioria dos capítulos de Romanos é seguida pela parte do ensino de Lutero que eles inflamaram: a justiça de Deus em Romanos 1, somente a fé com Abraão, o batismo em Romanos 6, justo e pecador ao mesmo tempo em Romanos 7, nenhuma condenação em Romanos 8, a vontade cativa, a Palavra ouvida, a vocação do cristão, os dois reinos e a liberdade do cristão, com um breve artigo sobre a justificação pela fé ao longo do caminho. Vinte e oito dias, cerca de cinco minutos cada.",
+  "note": [
+   "Coverage-gate entry: key-teachings-of-martin-luther.pt ships in this PR (Romanos pt and the justification article already exist), so seed_plans creates a Portuguese row. Title uses the Portuguese book name Romanos."
+  ],
+  "title": "Romanos com Lutero"
+ },
  "proverbs-in-a-month": {
   "title": "Provérbios em um mês",
   "description": "Um capítulo de Provérbios para cada dia do mês na Open Word Bible: trinta e um capítulos de sabedoria para a vida de todos os dias, desde o temor do SENHOR como o começo do conhecimento até a mulher virtuosa.",
