@@ -1,0 +1,25 @@
+{
+ "why": "Two dropped sentence stops in the English Ministry of Intercession, reported by the Japanese translators (PR #10316): ch3 runs \"the imperative calls of duty\" straight into the minister's quoted words, and ch14 runs \"count upon Him\" into the next sentence \"He who delights in hearing prayer\". The hi (ch3) and uk/sw (ch14) editions carried the same run-on; each gets its own pair in its own wording.",
+ "replacements": [
+  [
+   "the imperative calls of duty “There is the morning post",
+   "the imperative calls of duty. “There is the morning post"
+  ],
+  [
+   "we can count upon Him He who delights",
+   "we can count upon Him. He who delights"
+  ],
+  [
+   "की उपेक्षा हो जाएगी “सुबह",
+   "की उपेक्षा हो जाएगी। “सुबह"
+  ],
+  [
+   "можемо покладатися на Нього Той, Хто",
+   "можемо покладатися на Нього. Той, Хто"
+  ],
+  [
+   "twaweza kumtumainia Yeye afurahiaye",
+   "twaweza kumtumainia. Yeye afurahiaye"
+  ]
+ ]
+}
