@@ -1,0 +1,39 @@
+{
+ "kind": "bio",
+ "slug": "blaise-pascal",
+ "language": "ar",
+ "job_issue": 11047,
+ "pull_request": null,
+ "note": [
+  "Scripture authority for Arabic is Smith–Van Dyck (1865), the language's Bible in language_seed.py, taken from the ebible mirror (gracious-tech/fetch_collection, bibles/arb_vdv) and pasted by script, never retyped.",
+  "Quotations the author adapts, alludes to or re-personalises are self_rendered and written without vowel marks; vowelled spans inside « » are verbatim Van Dyck."
+ ],
+ "references": [
+  {
+   "reference": "Exodus 3:6",
+   "status": "self_rendered",
+   "block_index": 15
+  },
+  {
+   "reference": "Psalm 119:16",
+   "status": "mined",
+   "source_file": "Van Dyck (arb-vd) Bible text",
+   "block_index": 17
+  },
+  {
+   "reference": "Genesis 12:1",
+   "status": "self_rendered",
+   "block_index": 18
+  },
+  {
+   "reference": "2 Timothy 1:12",
+   "status": "self_rendered",
+   "block_index": 26
+  },
+  {
+   "reference": "Matthew 26:40",
+   "status": "self_rendered",
+   "block_index": 35
+  }
+ ]
+}
