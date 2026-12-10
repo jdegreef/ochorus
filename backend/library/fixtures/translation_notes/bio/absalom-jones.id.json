@@ -1,0 +1,47 @@
+{
+    "kind": "bio",
+    "slug": "absalom-jones",
+    "language": "id",
+    "job_issue": 11728,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Hebrews 13:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 2
+        },
+        {
+            "reference": "Daniel 3:17",
+            "status": "self_rendered",
+            "block_index": 20
+        },
+        {
+            "reference": "Exodus 3:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 28
+        },
+        {
+            "reference": "Acts 10:34",
+            "status": "self_rendered",
+            "block_index": 31
+        },
+        {
+            "reference": "Acts 17:26",
+            "status": "self_rendered",
+            "block_index": 31
+        },
+        {
+            "reference": "2 Timothy 3:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 32
+        },
+        {
+            "reference": "1 Corinthians 7:22",
+            "status": "self_rendered",
+            "block_index": 32
+        }
+    ]
+}

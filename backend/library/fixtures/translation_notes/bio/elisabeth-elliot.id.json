@@ -1,0 +1,19 @@
+{
+    "kind": "bio",
+    "slug": "elisabeth-elliot",
+    "language": "id",
+    "job_issue": 11726,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Jeremiah 31:3",
+            "status": "self_rendered",
+            "block_index": 7
+        },
+        {
+            "reference": "Deuteronomy 33:27",
+            "status": "self_rendered",
+            "block_index": 7
+        }
+    ]
+}
