@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "pandita-ramabai",
+ "language": "id",
+ "job_issue": 11734,
+ "note": [
+  "Ramabai's “Prove Me now” (Malachi 3:10) takes OWB-id's own words, “Ujilah Aku”, in the pull-quote (block 20), the closing paragraph (block 34) and the Q&A; OWB-id has no word for “now”."
+ ],
+ "references": [
+  {
+   "reference": "Malachi 3:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 20
+  }
+ ]
+}
