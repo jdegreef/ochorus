@@ -26367,6 +26367,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/answers-to-prayer": {
+			"ground": "d7dabdaec586148b2118e0763730d6bbf2748d94f3ef0fbfa9995743848ca638",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/around-the-wicket-gate": {
 			"ground": "607a489c08cb80f75f698d7ebec0dce1579a667eb9333253a328680c63ab0176",
 			"style": "revival",
@@ -26469,6 +26484,52 @@
 			"medallion": null,
 			"layout": "split/navy",
 			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/prayer-the-pulse-of-life": {
+			"ground": "0f3e23155d0ed3f43d844e71eab5ff0e4a3fb2da192c5301e9081231cd89e2ec",
+			"style": "house",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[143, 102, 457, 131]
+				],
+				"title": [
+					[115, 344, 485, 415],
+					[76, 410, 524, 481]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				316,
+				478
+			]
+		},
+		"id/prevailing-prayer": {
+			"ground": "a631744e03783affd2630cb8f852671fafa596cb61ad4ea99666474c1e3bb755",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},

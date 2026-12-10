@@ -1,0 +1,13 @@
+{
+ "why": "Slips in Prayer – The Pulse of Life found while translating it to Indonesian (job #11558): the colon missing from the Isaiah 28:11 citation (ch04) and a stray 'after' that left a sentence without a main clause (ch07).",
+ "replacements": [
+  [
+   "Isaiah 28 11.",
+   "Isaiah 28:11."
+  ],
+  [
+   "shows us that after the Lord spoke to them after they had prayed",
+   "shows us that the Lord spoke to them after they had prayed"
+  ]
+ ]
+}

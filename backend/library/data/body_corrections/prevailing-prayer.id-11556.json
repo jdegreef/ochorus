@@ -1,0 +1,37 @@
+{
+ "why": "Slips in Moody's Prevailing Prayer found while translating it to Indonesian (job #11556): a comma splice before 'Holiness belongs to God' (ch02) and between 1 John 3:20 and 3:21 (ch03), 'Mathew Henry' (ch03), a comma closing a sentence inside a quotation (ch05), missing 'to' (ch06, ch09), a semicolon for the colon before a quoted inscription (ch07), and a stray comma (ch09).",
+ "replacements": [
+  [
+   "that God spoke to him, Holiness belongs to God",
+   "that God spoke to him. Holiness belongs to God"
+  ],
+  [
+   "As Mathew Henry says",
+   "As Matthew Henry says"
+  ],
+  [
+   "and knoweth all things, Beloved,",
+   "and knoweth all things. Beloved,"
+  ],
+  [
+   "for His mercy endureth for ever,’ And when",
+   "for His mercy endureth for ever.’ And when"
+  ],
+  [
+   "hastily go the opposite end",
+   "hastily go to the opposite end"
+  ],
+  [
+   "The inscription was; “A new commandment",
+   "The inscription was: “A new commandment"
+  ],
+  [
+   "cannot be expected answer",
+   "cannot be expected to answer"
+  ],
+  [
+   "I went, aside with him",
+   "I went aside with him"
+  ]
+ ]
+}
