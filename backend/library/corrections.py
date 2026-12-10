@@ -2568,6 +2568,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # zh
             ("<p>在这段动人的记载中，我们又看到一个例子",
              "<blockquote><em>“你丈夫去世以后你为婆婆所做的一切，我都听说了：你怎样离开了父母和出生的地方，来到一个你以前从不认识的民族中间。愿上主报答你所做的一切。愿你从上主以色列的神那里得到全部的报酬，你已经来到他的翅膀下寻求庇护。”（路得记 2:11–12）</em></blockquote>"),
+            # id
+            ("<p>Dalam kisah yang menarik ini kita mendapati",
+             '<blockquote><em>“Aku sudah mendengar seluruh cerita tentang apa yang engkau lakukan ... bagaimana engkau meninggalkan ayah dan ibumu serta tanah tempat engkau dilahirkan, lalu datang kepada suatu bangsa yang sebelumnya tidak pernah engkau kenal. Kiranya TUHAN membalas apa yang telah engkau lakukan. Kiranya engkau menerima upah sepenuhnya dari TUHAN, Allah Israel, karena engkau telah datang berlindung di bawah sayap-Nya” (Rut 2:11, 12).</em></blockquote>'),
         ],
     },
     "self-denial-versus-self-assertion": {
