@@ -20,6 +20,13 @@
       "Three-book plan backed by the id editions of power-through-prayer (“Kuasa melalui Doa”, the title the id guide article uses), purpose-in-prayer (“Tujuan dalam Doa”) and necessity-of-prayer (“Pentingnya Doa”), as the id guide article names them. Ships with book jobs #11553/#11554/#11555 so seed_plans does not publish an English-titled card in Indonesian. The card echoes the three titles in lower case (kuasa, tujuan, pentingnya). AI-drafted."
     ]
   },
+  "school-of-prayer": {
+    "title": "Dasar-dasar Doa",
+    "description": "Empat minggu meletakkan dasar-dasar doa bersama tiga pembimbing: Andrew Murray tentang bagaimana Tuhan sendiri mengajar kita berdoa, D. L. Moody tentang doa yang menang, dan Hannah Buyinza tentang doa sebagai denyut nadi harian kehidupan Kristen.",
+    "note": [
+      "Curated plan backed by the id editions of school-of-prayer (Bersama Kristus di Sekolah Doa, #11837), prevailing-prayer (Doa yang Menang, #11556) and prayer-the-pulse-of-life (Doa – Denyut Nadi Kehidupan, #11558); ships with the last two so seed_plans does not publish an English-titled card in Indonesian. The wording echoes both id titles in lower case. AI-drafted."
+    ]
+  },
   "school-of-prayer-31-days": {
     "title": "31 Hari di Sekolah Doa",
     "description": "Sebulan bersama Andrew Murray di kaki satu-satunya Guru. Setiap hari membuka salah satu perkataan Yesus sendiri tentang doa, dari “Tuhan, ajarlah kami berdoa” sampai janji-janji pada malam terakhir, dan diakhiri dengan sebuah doa. Satu pelajaran sehari, sekitar sepuluh menit, menuju doa syafaat dan kehidupan yang penuh doa.",

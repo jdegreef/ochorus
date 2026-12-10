@@ -1,0 +1,9 @@
+{
+ "why": "A missing verb in Answers to Prayer ch03 (Oct. 21, 1868 entry: 'We have indeed ... been like the Burning Bush'), found while translating it to Indonesian (job #11557).",
+ "replacements": [
+  [
+   "We have indeed, as to the outward appearance, like the",
+   "We have indeed, as to the outward appearance, been like the"
+  ]
+ ]
+}
