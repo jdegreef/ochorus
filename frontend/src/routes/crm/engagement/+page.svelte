@@ -47,12 +47,24 @@
 	});
 	const updated = $derived(loadedAt ? relativeTime(loadedAt, 'en', 'just now', clock) : '');
 
+	// Refresh asks the server to recompute rather than reuse its five-minute
+	// copy; set only for refresh()'s synchronous span. `loadedAt` is when the
+	// server computed the figures, so "Updated" stays honest about a reused copy.
+	let fresh = false;
 	const engagement = adminResource(
-		() => getAdminEngagement(range),
+		() => getAdminEngagement(range, fresh),
 		'Something went wrong loading engagement.',
 		() => range,
-		() => (loadedAt = clock = Date.now())
+		(r) => {
+			clock = Date.now();
+			loadedAt = r.computed_at ? Date.parse(r.computed_at) : clock;
+		}
 	);
+	function refresh() {
+		fresh = true;
+		void engagement.load();
+		fresh = false;
+	}
 	const data = $derived(engagement.data);
 	// The figures' range is the one the LOADED data answers, not the button
 	// just pressed: until the new numbers land, the old labels stay with them.
@@ -325,7 +337,7 @@
 						{/each}
 					</div>
 					<span class="text-small text-muted" aria-live="polite">{engagement.loading ? 'Loading…' : `Updated ${updated}`}</span>
-					<button class="btn btn-ghost btn-sm" onclick={engagement.load} disabled={engagement.loading}>Refresh</button>
+					<button class="btn btn-ghost btn-sm" onclick={refresh} disabled={engagement.loading}>Refresh</button>
 				</div>
 				<label class="flex items-center gap-2 text-small text-muted">
 					<input
