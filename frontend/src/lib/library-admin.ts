@@ -2403,6 +2403,13 @@ export interface AdminUsers {
 	total: number;
 	with_activity: number;
 	dormant: number;
+	/** Signed in within the last 7 / 30 days (last_seen_at). */
+	active_7d?: number;
+	active_30d?: number;
+	/** Whether the team's own accounts are counted (`?team=1`), and, when they
+	 *  aren't, how many were left out. */
+	include_team?: boolean;
+	team_accounts?: number;
 	/** Sign-up to habit, each step a subset of the one before; the first two
 	 *  are `total` and `with_activity`. See analytics._activation_counts. */
 	activation: { step: 'signed_up' | 'started' | 'returned' | 'finished'; count: number }[];
@@ -2423,7 +2430,8 @@ export interface AdminUsers {
 	by_theme: { theme: string; label: string; count: number }[];
 }
 
-export const getAdminUsers = () => apiFetch<AdminUsers>('/api/admin/users/');
+export const getAdminUsers = (params: { team?: boolean } = {}) =>
+	apiFetch<AdminUsers>(`/api/admin/users/${params.team ? '?team=1' : ''}`);
 
 // The searchable user directory — every account, paginated, each row linking to
 // its per-user detail page. The companion to AdminUsers (which only names the 25
@@ -2442,6 +2450,31 @@ export interface AdminUserRow {
 	last_seen_at: string | null;
 	works: number;
 	reading_seconds: number;
+	/** The reader's furthest step: no reading yet, read once, or read on 2+ days. */
+	status?: 'dormant' | 'activated' | 'returning';
+	/** The sign-up prompt the account came through ('' when unknown). */
+	signup_source?: string;
+	signup_source_label?: string;
+}
+
+/** The directory's filters (AdminUserDirectoryView / user_segments). Each
+ *  status mirrors a tile or funnel step on the Users page. */
+export type AdminUserStatus =
+	| 'dormant'
+	| 'activated'
+	| 'returning'
+	| 'finished'
+	| 'active_7d'
+	| 'new_7d'
+	| 'new_30d';
+export interface AdminUserFilters {
+	status?: AdminUserStatus;
+	lang?: string;
+	method?: string;
+	source?: string;
+	country?: string;
+	/** Count the team's own accounts too. */
+	team?: boolean;
 }
 
 export type AdminUserSort = 'recent' | 'seen' | 'active' | 'name';
@@ -2454,28 +2487,34 @@ export interface AdminUserDirectory {
 	page_size: number;
 	sort: AdminUserSort;
 	q: string;
+	/** The filters the server applied (unknown values are dropped). */
+	filters?: Partial<Record<keyof AdminUserFilters, string>>;
 }
 
-export const getAdminUserDirectory = (
-	params: { q?: string; page?: number; sort?: AdminUserSort } = {}
-) => {
-	const qs = new URLSearchParams();
+type DirectoryParams = { q?: string; page?: number; sort?: AdminUserSort } & AdminUserFilters;
+
+/** The directory's query string: search, page, sort and every filter set. */
+const directoryQuery = (params: DirectoryParams, qs = new URLSearchParams()) => {
 	if (params.q) qs.set('q', params.q);
 	if (params.page && params.page > 1) qs.set('page', String(params.page));
 	if (params.sort && params.sort !== 'recent') qs.set('sort', params.sort);
-	const s = qs.toString();
+	for (const k of ['status', 'lang', 'method', 'source', 'country'] as const) {
+		if (params[k]) qs.set(k, params[k]);
+	}
+	if (params.team) qs.set('team', '1');
+	return qs;
+};
+
+export const getAdminUserDirectory = (params: DirectoryParams = {}) => {
+	const s = directoryQuery(params).toString();
 	return apiFetch<AdminUserDirectory>(`/api/admin/users/directory/${s ? `?${s}` : ''}`);
 };
 
-/** The CSV-export URL for the directory at the given search + sort (all matching
- *  rows). Fetch it with `apiFetchRaw` for the blob — the endpoint + param rules
- *  live here, not inline in the page. */
-export const adminUserDirectoryCsvUrl = (params: { q?: string; sort?: AdminUserSort } = {}) => {
-	const qs = new URLSearchParams({ fmt: 'csv' });
-	if (params.q) qs.set('q', params.q);
-	if (params.sort && params.sort !== 'recent') qs.set('sort', params.sort);
-	return `/api/admin/users/directory/?${qs}`;
-};
+/** The CSV-export URL for the directory at the given search, sort and filters
+ *  (all matching rows). Fetch it with `apiFetchRaw` for the blob — the endpoint
+ *  + param rules live here, not inline in the page. */
+export const adminUserDirectoryCsvUrl = (params: Omit<DirectoryParams, 'page'> = {}) =>
+	`/api/admin/users/directory/?${directoryQuery(params, new URLSearchParams({ fmt: 'csv' }))}`;
 
 // Per-user detail: one reader's profile and activity, keyed by Supabase UUID.
 // Admin-only; the companion to the aggregate AdminUsersView. Everything is

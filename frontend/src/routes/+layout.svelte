@@ -41,6 +41,7 @@
 	import { ONE_TAP_ENABLED } from '$lib/oneTap';
 	import { hasHeldPlanEmail } from '$lib/planEmailHeld';
 	import TabBar from '$lib/components/TabBar.svelte';
+	import { isAdminPath } from '$lib/adminSections';
 	import Icon from '$lib/components/Icon.svelte';
 	import type { IconName } from '$lib/components/Icon.svelte';
 	import {
@@ -423,7 +424,10 @@
 	// while the Listen bar holds it. Where it shows (TabBar publishes
 	// --tabbar-h), the top bar sheds its hamburger, gear and sign-in button —
 	// they live in its "More" sheet (app.css); a signed-in avatar stays.
-	const withTabBar = $derived(siteChrome && listen.status === 'idle');
+	// Not in the admin either: it's a working console, where the bar and its
+	// floating + only cover the tables (the top bar's menu comes back without it).
+	const inAdmin = $derived(isAdminPath($page.url.pathname));
+	const withTabBar = $derived(siteChrome && listen.status === 'idle' && !inAdmin);
 
 	// Publish the bar's RENDERED height so the handful of pages with their own
 	// sticky sub-bar (search filters, the biographies index) can sit below it
