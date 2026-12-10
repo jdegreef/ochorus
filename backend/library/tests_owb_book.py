@@ -401,6 +401,72 @@ class KoreanEditionTests(SimpleTestCase):
         self.assertIn("<blockquote><p>[짧은 결말.]", html)
 
 
+class UkrainianEditionTests(SimpleTestCase):
+    """`--language uk`: OWB-uk's psalm titles and its notes."""
+
+    def source(self, code: str, records: list[dict], name: str) -> Source:
+        for r in records:
+            r["renderings"]["uk"] = {"B": r["renderings"].pop("en")["B"]}
+        chapter = records[0]["refs"][0].split(".")[1]
+        fake = FakeCheckout({code: {chapter: records}}, {})
+        self.addCleanup(fake.close)
+        (fake.root / "data" / "books.json").write_text(
+            json.dumps({"books": {code: {"en": code, "uk": name}}})
+        )
+        return Source(fake.root, code, "uk")
+
+    def test_a_fused_psalm_title_is_peeled(self):
+        source = self.source("PSA", [record(
+            "PSA.23.1.s1", ["PSA.23.1"],
+            "Псалом Давида. \\q {{divine_name:ГОСПОДЬ|Ягве}} — мій пастух; "
+            "\\q я ні в чому не матиму нестачі.",
+        )], "Псалми")
+        self.assertEqual(
+            layout(source, 23, source.chapters()[23]),
+            "<p><em>Псалом Давида.</em></p>"
+            "<p>ГОСПОДЬ — мій пастух;<br>я ні в чому не матиму нестачі.</p>",
+        )
+
+    def test_a_title_of_several_sentences_is_peeled_whole(self):
+        source = self.source("PSA", [record(
+            "PSA.109.1.s1", ["PSA.109.1"],
+            "Для диригента хору. Давидів. Псалом. \\q Боже, якого я хвалю, не мовчи.",
+        )], "Псалми")
+        self.assertEqual(
+            layout(source, 109, source.chapters()[109]),
+            "<p><em>Для диригента хору. Давидів. Псалом.</em></p>"
+            "<p>Боже, якого я хвалю, не мовчи.</p>",
+        )
+
+    def test_a_tune_in_quotation_marks_ends_inside_them(self):
+        source = self.source("PSA", [record(
+            "PSA.57.1.s1", ["PSA.57.1"],
+            "На мелодію «Не знищ.» Давидів. \\q Будь милосердний до мене, Боже.",
+        )], "Псалми")
+        self.assertEqual(
+            layout(source, 57, source.chapters()[57]),
+            "<p><em>На мелодію «Не знищ.» Давидів.</em></p>"
+            "<p>Будь милосердний до мене, Боже.</p>",
+        )
+
+    def test_a_first_line_that_is_not_a_title_stays(self):
+        for text in (
+            "Блаженний той чоловік, що не живе за порадою нечестивих.",
+            "Хваліть {{divine_name:ГОСПОДА|Яг}}! Добре грати нашому Богові.",
+        ):
+            source = self.source("PSA", [record("PSA.147.1.s1", ["PSA.147.1"], text)], "Псалми")
+            self.assertNotIn("<em>", layout(source, 147, source.chapters()[147]))
+
+    def test_marks_endings_take_their_ukrainian_note(self):
+        source = self.source("MRK", [
+            record("MRK.16.8.s1", ["MRK.16.8"], "Жінки боялися."),
+            record("MRK.16.8.s2", ["MRK.16.8"], "[Коротке закінчення.]"),
+        ], "Від Марка")
+        html = layout(source, 16, source.chapters()[16])
+        self.assertIn("<em>Найдавніші рукописи Євангелія від Марка закінчуються на 16:8.", html)
+        self.assertIn("<blockquote><p>[Коротке закінчення.]", html)
+
+
 class ChineseEditionTests(SimpleTestCase):
     """`--language zh`: written without spaces, so nothing joins with one."""
 
