@@ -1,0 +1,24 @@
+{
+ "kind": "book",
+ "slug": "the-practice-of-the-presence-of-god",
+ "language": "id",
+ "job_issue": 11563,
+ "pull_request": null,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-id, CC0) verbatim, as Indonesian does for every work (founder decision 2026-12-10). A `mined` row is a quotation whose words are exact OWB-id; a `self_rendered` row is a verse the author adapts, re-persons or argues from the KJV wording, rendered by the translator."
+ ],
+ "references": [
+  {
+   "reference": "Mark 9:23",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  },
+  {
+   "reference": "2 Corinthians 1:3",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  }
+ ]
+}

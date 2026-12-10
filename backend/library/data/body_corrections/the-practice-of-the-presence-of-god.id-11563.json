@@ -1,0 +1,33 @@
+{
+ "why": "Slips in The Practice of the Presence of God, found while translating it to Indonesian (job #11563): a stray capital ('Fear'), a stray word ('but ask to please Him'), 'effect' for 'affect', a stray comma ('the bosom, of God'), a dropped subject ('Thus continued' for 'Thus I continued'), and two full stops for commas (a letter close running on to 'Yours, &c.', and 'For my part. I keep').",
+ "replacements": [
+  [
+   "without any Fear of being troublesome",
+   "without any fear of being troublesome"
+  ],
+  [
+   "no other design but ask to please Him",
+   "no other design but to please Him"
+  ],
+  [
+   "could not but effect the beholders",
+   "could not but affect the beholders"
+  ],
+  [
+   "call this state the bosom, of God",
+   "call this state the bosom of God"
+  ],
+  [
+   "Thus continued some years, applying",
+   "Thus I continued some years, applying"
+  ],
+  [
+   "who am, in our Lord.</p><p>Yours",
+   "who am, in our Lord,</p><p>Yours"
+  ],
+  [
+   "For my part. I keep myself",
+   "For my part, I keep myself"
+  ]
+ ]
+}

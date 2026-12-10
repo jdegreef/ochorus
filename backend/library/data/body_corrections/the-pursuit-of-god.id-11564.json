@@ -1,0 +1,13 @@
+{
+ "why": "Slips in The Pursuit of God, found while translating it to Indonesian (job #11564): a dropped article ('the application of term') and a comma splice before a new sentence ('day or place or person, \"The sacraments\" were').",
+ "replacements": [
+  [
+   "the application of term to the Eternal Son",
+   "the application of the term to the Eternal Son"
+  ],
+  [
+   "day or place or person, \"The sacraments\" were",
+   "day or place or person. \"The sacraments\" were"
+  ]
+ ]
+}
