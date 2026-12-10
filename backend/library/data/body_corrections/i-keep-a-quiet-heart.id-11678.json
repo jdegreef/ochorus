@@ -1,0 +1,9 @@
+{
+ "why": "A transcription slip in Elisabeth Elliot's talk found while translating it to Indonesian (job #11678): the tribe she names a moment earlier as \"the Auca Indians\" is transcribed \"the Alkas\" twice (the ja job's \"the Alka Indians\" fix missed the plural).",
+ "replacements": [
+  [
+   "to go to the Alkas",
+   "to go to the Aucas"
+  ]
+ ]
+}
