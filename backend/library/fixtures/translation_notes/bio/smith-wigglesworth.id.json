@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "smith-wigglesworth",
+ "language": "id",
+ "job_issue": 11698,
+ "note": [
+  "Wigglesworth's motto “only believe” is OWB-id's Mark 5:36b, “Percaya saja.”"
+ ],
+ "references": [
+  {
+   "reference": "Mark 5:36b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 0
+  }
+ ]
+}

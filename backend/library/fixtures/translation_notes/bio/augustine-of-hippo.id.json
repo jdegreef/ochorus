@@ -1,0 +1,20 @@
+{
+ "kind": "bio",
+ "slug": "augustine-of-hippo",
+ "language": "id",
+ "job_issue": 11701,
+ "references": [
+  {
+   "reference": "Romans 13:13b-14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 22
+  },
+  {
+   "reference": "Romans 14:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 22
+  }
+ ]
+}
