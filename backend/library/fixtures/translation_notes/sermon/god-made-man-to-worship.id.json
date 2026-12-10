@@ -1,0 +1,73 @@
+{
+    "kind": "sermon",
+    "slug": "god-made-man-to-worship",
+    "language": "id",
+    "job_issue": 11671,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Psalm 45:11",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 1
+        },
+        {
+            "reference": "John 4:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 1
+        },
+        {
+            "reference": "Genesis 3:9",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 7
+        },
+        {
+            "reference": "Matthew 4:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 7
+        },
+        {
+            "reference": "2 Thessalonians 1:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 8
+        },
+        {
+            "reference": "1 Corinthians 10:20-21",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 29
+        },
+        {
+            "reference": "Romans 1:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 111
+        },
+        {
+            "reference": "John 8:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 130
+        },
+        {
+            "reference": "John 3:3",
+            "status": "self_rendered",
+            "block_index": 130
+        },
+        {
+            "reference": "Luke 13:3",
+            "status": "self_rendered",
+            "block_index": 131
+        },
+        {
+            "reference": "Psalm 29:2",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 140
+        }
+    ]
+}
