@@ -652,9 +652,8 @@
    "orphan-close-quote": 1
   },
   "the-inner-chamber": {
-   "hyphen-space": 15,
-   "orphan-close-quote": 29,
-   "run-together": 4,
+   "hyphen-space": 13,
+   "orphan-close-quote": 3,
    "space-before-punct": 1
   },
   "the-instructor": {

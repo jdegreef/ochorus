@@ -16360,9 +16360,9 @@ BODY_CORRECTIONS.setdefault("the-immutability-of-god", {}).setdefault("replaceme
     ("está escrito ”<i>será</i>“.", "está escrito “<i>será</i>”."),
     ("hivyo inasema ”<i>atahukumiwa</i>“ ", "hivyo inasema “<i>atahukumiwa</i>” "),
 ])
-# the-inner-chamber: “to help him “; and a ‘…!' closer (en, hi).
+# the-inner-chamber: “to help him “; a ‘…!' closer (hi) and the ch09 epigraph’s closing marks (en).
 BODY_CORRECTIONS.setdefault("the-inner-chamber", {}).setdefault("replacements", []).extend([
-    ("and keep it!&#x27; ", "and keep it!’ "),
+    ("and keep it!&#x27; “Luke 11:28.", "and keep it!’” — Luke 11:28."),
     ("“to help him “;", "“to help him”;"),
     ("और मानते हैं!&#x27; ", "और मानते हैं!’ "),
 ])
