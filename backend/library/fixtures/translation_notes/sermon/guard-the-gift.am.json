@@ -1,0 +1,81 @@
+{
+ "kind": "sermon",
+ "slug": "guard-the-gift",
+ "language": "am",
+ "job_issue": 11140,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-am, CC0) verbatim, as Amharic does for every work (founder decision 2026-11-18). A `mined` row is a quotation whose words are exact OWB-am, checked against the bundled text; a `self_rendered` row is a verse the author adapts, re-persons or argues from another wording (KJV/Douay), or a book OWB lacks.",
+  "Evans speaks his references aloud; the passages he reads (Isa 40:28-31, Ps 103:1-5) are given in OWB-am. Isa 40:31 'wait upon the Lord' is OWB «እግዚአብሔርን በተስፋ የሚጠባበቁ»; his explanation of the Hebrew (qavah) stands in his own words."
+ ],
+ "references": [
+  {
+   "reference": "Isaiah 40:28-31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Psalm 103:1-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Philippians 1:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "2 Kings 4:1-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ephesians 4:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Ephesians 4:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 12:4-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 12:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "Romans 12:6b-8",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 12:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  },
+  {
+   "reference": "1 Corinthians 12:4-10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Amharic"
+  }
+ ]
+}

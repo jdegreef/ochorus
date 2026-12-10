@@ -1,0 +1,193 @@
+{
+ "why": "Slips in the English Interior Castle (Stanbrook, via CCEL) found while translating it to Amharic (job #10859), most of them first reported by the Vietnamese translators: OCR misreadings (expels/expects, hooks/books, deters/detects, direly/directly, coining/coming, defers/defects, effete/effect, respell/respect, mediate/meditate, 'at' for 'act', 'a Lion' for 'action', '1' for 'I', 'S.' for '5.'), joined or split words (lifewhich, Gospelwhen, Theefor, War fare, strata-gems), stray or wrong punctuation, a synopsis that numbers two items '3.', and opening quotation marks set as closing ones (’ for ‘). Only the unambiguous ones; the 'praise'/'practise' and 'way of king' readings and the run-together paragraphs are left for an editor.",
+ "replacements": [
+  [
+   "lifewhich symbolize",
+   "life which symbolize"
+  ],
+  [
+   "9. Self-knowledge 10.",
+   "9. Self-knowledge. 10."
+  ],
+  [
+   "<p>15 You must notice",
+   "<p>15. You must notice"
+  ],
+  [
+   "the devils’s arts",
+   "the devil’s arts"
+  ],
+  [
+   "11. War fare of the devil.",
+   "11. Warfare of the devil."
+  ],
+  [
+   "recall it: ’Blessed is the man",
+   "recall it: ‘Blessed is the man"
+  ],
+  [
+   "has obedience laid, upon me!",
+   "has obedience laid upon me!"
+  ],
+  [
+   "in the Gospelwhen He tells",
+   "in the Gospel when He tells"
+  ],
+  [
+   "He only expels us to manifest",
+   "He only expects us to manifest"
+  ],
+  [
+   "18. Obedience and direction, 19.",
+   "18. Obedience and direction. 19."
+  ],
+  [
+   "the ’prayer of quiet,’",
+   "the ‘prayer of quiet,’"
+  ],
+  [
+   "Him power to at freely",
+   "Him power to act freely"
+  ],
+  [
+   "entirely united to. God,",
+   "entirely united to God,"
+  ],
+  [
+   "because, at I said, nature",
+   "because, as I said, nature"
+  ],
+  [
+   "religious hooks, and sermons",
+   "religious books, and sermons"
+  ],
+  [
+   "as I told you, if; after the soul",
+   "as I told you, if, after the soul"
+  ],
+  [
+   "bestow on greater gift on us",
+   "bestow no greater gift on us"
+  ],
+  [
+   "call it ’drowsiness’",
+   "call it ‘drowsiness’"
+  ],
+  [
+   "’The King brought me into the cellar of wine,’",
+   "‘The King brought me into the cellar of wine,’"
+  ],
+  [
+   "’No, for My ardent love",
+   "‘No, for My ardent love"
+  ],
+  [
+   "Satan’s strata-gems",
+   "Satan’s stratagems"
+  ],
+  [
+   "1 beg Him to prevent",
+   "I beg Him to prevent"
+  ],
+  [
+   "can interrupt it, The sight",
+   "can interrupt it. The sight"
+  ],
+  [
+   "he deters any imperfection",
+   "he detects any imperfection"
+  ],
+  [
+   "nor do its effects is resemble",
+   "nor do its effects resemble"
+  ],
+  [
+   "not uttered direly by God",
+   "not uttered directly by God"
+  ],
+  [
+   "Locutions coining from the fancy",
+   "Locutions coming from the fancy"
+  ],
+  [
+   "benefit by our defers",
+   "benefit by our defects"
+  ],
+  [
+   "’But,’ you will ask me",
+   "‘But,’ you will ask me"
+  ],
+  [
+   "3. Fervour resulting from ecstasies.",
+   "4. Fervour resulting from ecstasies."
+  ],
+  [
+   "may praise Theefor it!",
+   "may praise Thee for it!"
+  ],
+  [
+   "in this respell",
+   "in this respect"
+  ],
+  [
+   "unable to mediate on it",
+   "unable to meditate on it"
+  ],
+  [
+   "Its physical effects. S. Torture",
+   "Its physical effects. 5. Torture"
+  ],
+  [
+   "verses to the effete that",
+   "verses to the effect that"
+  ],
+  [
+   "we should at with perfect truth",
+   "we should act with perfect truth"
+  ],
+  [
+   "where this, thunderbolt,",
+   "where this thunderbolt,"
+  ],
+  [
+   "Now you see. sisters,",
+   "Now you see, sisters,"
+  ],
+  [
+   "answer ’Yes’",
+   "answer ‘Yes’"
+  ],
+  [
+   "any defer in the Sun of Justice",
+   "any defect in the Sun of Justice"
+  ],
+  [
+   "they seem to at in a different",
+   "they seem to act in a different"
+  ],
+  [
+   "obstruct this light,so that",
+   "obstruct this light, so that"
+  ],
+  [
+   "done their work: ’that she",
+   "done their work: ‘that she"
+  ],
+  [
+   "by an at of love",
+   "by an act of love"
+  ],
+  [
+   "through no a Lion of its own",
+   "through no action of its own"
+  ],
+  [
+   "to itself, When the soul",
+   "to itself. When the soul"
+  ],
+  [
+   "Do you answer: ’This would not be",
+   "Do you answer: ‘This would not be"
+  ]
+ ]
+}
