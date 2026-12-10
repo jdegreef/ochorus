@@ -1273,6 +1273,19 @@
   "series": [
    "real-questions"
   ],
+  "language": "ru",
+  "title": "Настоящие вопросы",
+  "description": "Честные и короткие ответы для читателей от 13 до 17 лет на вопросы, которые подростки на самом деле задают о Боге, Библии, Иисусе и жизни: ясные там, где христиане согласны, честные там, где они расходятся, и ведущие к классическим книгам.",
+  "created_at": "2026-12-10T00:00:00Z",
+  "updated_at": "2026-12-10T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "real-questions"
+  ],
   "language": "sw",
   "title": "Maswali Halisi",
   "description": "Majibu mafupi na ya kweli, kwa wasomaji wenye umri wa miaka 13 hadi 17, kwa maswali ambayo vijana huuliza hasa kuhusu Mungu, Biblia, Yesu na maisha — wazi pale Wakristo wanapokubaliana, ya haki pale wanapotofautiana, na yanayoelekeza kwenye vitabu vya zamani maarufu.",
