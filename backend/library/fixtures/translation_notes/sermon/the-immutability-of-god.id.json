@@ -1,0 +1,186 @@
+{
+ "kind": "sermon",
+ "slug": "the-immutability-of-god",
+ "language": "id",
+ "job_issue": 11604,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-id, CC0) verbatim, as Indonesian does for every work from its launch (2026-12-10). A `mined` row is a quotation whose words are exact OWB-id, checked against the bundled text (joined pieces marked with …); a `self_rendered` row is a verse the preacher adapts, re-persons or recites loosely from the KJV, or one whose OWB wording would break the sermon's argument.",
+  "Spurgeon's own refrain “I am God / Jehovah, I change not” is given in the epigraph's OWB words where he quotes the verse, and as his paraphrase where he substitutes Jehovah."
+ ],
+ "references": [
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 0
+  },
+  {
+   "reference": "Job 8:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 1
+  },
+  {
+   "reference": "Job 11:12",
+   "status": "self_rendered",
+   "block_index": 1
+  },
+  {
+   "reference": "James 1:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 7
+  },
+  {
+   "reference": "Hebrews 6:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 14
+  },
+  {
+   "reference": "2 Corinthians 1:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 14
+  },
+  {
+   "reference": "2 Corinthians 1:20",
+   "status": "self_rendered",
+   "block_index": 14
+  },
+  {
+   "reference": "1 Corinthians 3:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 14
+  },
+  {
+   "reference": "Mark 16:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 15
+  },
+  {
+   "reference": "Romans 9:33",
+   "status": "self_rendered",
+   "block_index": 15
+  },
+  {
+   "reference": "Luke 16:28",
+   "status": "self_rendered",
+   "block_index": 15
+  },
+  {
+   "reference": "Hebrews 10:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 15
+  },
+  {
+   "reference": "Romans 8:30",
+   "status": "self_rendered",
+   "block_index": 24
+  },
+  {
+   "reference": "Numbers 23:19b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 28
+  },
+  {
+   "reference": "Isaiah 46:10",
+   "status": "self_rendered",
+   "block_index": 28
+  },
+  {
+   "reference": "Isaiah 14:31",
+   "status": "self_rendered",
+   "block_index": 28
+  },
+  {
+   "reference": "Isaiah 38:1",
+   "status": "self_rendered",
+   "block_index": 28
+  },
+  {
+   "reference": "Isaiah 38:5",
+   "status": "self_rendered",
+   "block_index": 28
+  },
+  {
+   "reference": "Romans 9:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 30
+  },
+  {
+   "reference": "Romans 9:11",
+   "status": "self_rendered",
+   "block_index": 30
+  },
+  {
+   "reference": "Romans 9:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 30
+  },
+  {
+   "reference": "John 1:12",
+   "status": "self_rendered",
+   "block_index": 36
+  },
+  {
+   "reference": "Revelation 22:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 36
+  },
+  {
+   "reference": "Exodus 33:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 38
+  },
+  {
+   "reference": "Genesis 42:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 39
+  },
+  {
+   "reference": "Lamentations 3:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 39
+  },
+  {
+   "reference": "Isaiah 53:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 39
+  },
+  {
+   "reference": "Ecclesiastes 3:1",
+   "status": "self_rendered",
+   "block_index": 41
+  },
+  {
+   "reference": "Revelation 21:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 41
+  },
+  {
+   "reference": "John 3:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 15
+  },
+  {
+   "reference": "Isaiah 25:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 43
+  }
+ ]
+}
