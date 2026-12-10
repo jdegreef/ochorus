@@ -3,146 +3,151 @@
  "slug": "the-guiding-pillar",
  "language": "fr",
  "job_issue": 11169,
+ "note": "Re-quoted 2026-12-10 from the Louis Segond (1910) to the Open Word Bible (OWB), Balanced, French (owner decision: these French sermons quote OWB). Mined rows are verbatim owb-fr at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
    "reference": "Numbers 9:16",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 0
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Hebrews 11:40",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 1
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Habakkuk 3:4",
    "status": "self_rendered",
-   "block_index": 5
+   "block_index": 5,
+   "why": "Maclaren's noun phrase 'the hiding of His power'; OWB has the clause 'là se cachait Sa puissance'."
   },
   {
    "reference": "1 Timothy 1:17",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 5
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "1 Timothy 6:16",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 5
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "1 John 2:27",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 5
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Hebrews 10:20",
-   "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 6
+   "status": "self_rendered",
+   "block_index": 6,
+   "why": "OWB reads 'à travers le rideau, c’est-à-dire à travers Sa chair'; Maclaren's apposition drops 'à travers'."
   },
   {
    "reference": "John 14:9",
    "status": "self_rendered",
-   "block_index": 6
+   "block_index": 6,
+   "why": "Maclaren's adaptation ('Qui a vu Christ'), from OWB's 'Qui M’a vu a vu le Père'."
   },
   {
    "reference": "Numbers 10:36",
    "status": "self_rendered",
-   "block_index": 7
+   "block_index": 7,
+   "why": "Adapted to narrative ('revenait auprès des milliers et des milliers d’Israël') from OWB's imperative."
   },
   {
    "reference": "Isaiah 4:5",
    "status": "self_rendered",
-   "block_index": 7
+   "block_index": 7,
+   "why": "Split around Maclaren's parenthesis ('au-dessus de toute la gloire' … 'un dais'), from OWB."
   },
   {
    "reference": "Numbers 9:21b-22",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 12
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "John 8:12",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 13
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Psalm 48:14",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 13
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Psalm 23:4",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 13
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Revelation 14:4",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 13
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Numbers 9:18",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 16
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Numbers 9:19",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 16
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Numbers 9:20",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 16
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Numbers 9:21a",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 16
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Numbers 9:22",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 16
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Numbers 9:23a",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 16
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Joshua 3:4",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 17
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Micah 2:10",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 20
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Psalm 107:7",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 20
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   }
  ]
 }
