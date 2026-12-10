@@ -203,7 +203,14 @@ export function parseWorkKey(
  * retries next read instead of destroying the only copy).
  */
 export function migrateLegacySermonState(): void {
-	if (typeof localStorage === 'undefined') return;
+	// `typeof localStorage` is no guard where storage is blocked: Chrome throws
+	// on merely reading the property ("Access is denied for this document"),
+	// typeof included (Sentry OCHORUS-WEB-13). So the reading is tried.
+	try {
+		if (!globalThis.localStorage) return;
+	} catch {
+		return;
+	}
 	try {
 		const rawMarks = localStorage.getItem(LEGACY_SERMON_MARKS_KEY);
 		if (rawMarks) {
