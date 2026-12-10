@@ -395,5 +395,12 @@
   "note": [
    "Coverage-gate entry: key-teachings-of-martin-luther.fr ships in this PR (Romans fr and the justification article already exist), so seed_plans creates a French row. Title uses the French book name Romains."
   ]
+ },
+ "advent-with-the-classics": {
+  "title": "L’Avent avec les classiques",
+  "description": "Quatre semaines pour l’Avent, une lecture par jour. Andrew Murray apprend au cœur qui attend à guetter la venue du Seigneur ; Justin Martyr montre comment les prophètes ont annoncé la manière et le lieu de sa naissance, et le précurseur qui devait marcher devant lui ; Athanase, Grégoire de Nysse et Sadhu Sundar Singh se demandent pourquoi Dieu s’est fait homme ; et Jesse Lyman Hurlbut raconte l’histoire de Noël, de l’ange près de l’autel d’or jusqu’à Siméon au Temple, avec le sermon de George Whitefield sur la vraie manière de garder Noël. Environ cinq minutes par jour.",
+  "note": [
+   "Job #11180. AI-drafted. «l’autel d’or» and «la vraie manière de garder Noël» echo the shipped fr chapter titles (hurlbuts-life-of-christ.fr ch. 4 «L’inconnu près de l’autel d’or»; selected-sermons-whitefield.fr ch. 16 «…ou la vraie manière de garder Noël»); «la venue du Seigneur» renders the English «the coming of the Lord» (waiting-on-god.fr is «S’attendre à Dieu»). Author names follow the fr bios (Justin Martyr, Athanase, Grégoire de Nysse). No Scripture quoted. Prose ahead: the-first-apology, dialogue-with-trypho, the-great-catechism and reality-and-religion have no fr edition yet, so seed_plans creates the (advent-with-the-classics, fr) row only once all eight source books are published in French."
+  ]
  }
 }

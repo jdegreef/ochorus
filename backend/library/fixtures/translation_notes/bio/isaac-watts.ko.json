@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "isaac-watts",
+ "language": "ko",
+ "job_issue": 11157,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Jeremiah 12:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 35
+  },
+  {
+   "reference": "Hebrews 11:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 41
+  }
+ ]
+}

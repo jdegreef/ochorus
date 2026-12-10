@@ -1,0 +1,193 @@
+{
+ "kind": "sermon",
+ "slug": "guard-the-gift",
+ "language": "ko",
+ "job_issue": 11174,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Isaiah 40:28-31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 4
+  },
+  {
+   "reference": "John 15:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 5
+  },
+  {
+   "reference": "Psalm 103:1-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 7
+  },
+  {
+   "reference": "Philippians 1:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 19
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 30
+  },
+  {
+   "reference": "Romans 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 30
+  },
+  {
+   "reference": "Matthew 11:28a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 30
+  },
+  {
+   "reference": "2 Corinthians 5:17",
+   "status": "self_rendered",
+   "block_index": 34
+  },
+  {
+   "reference": "Matthew 6:24",
+   "status": "self_rendered",
+   "block_index": 37
+  },
+  {
+   "reference": "2 Corinthians 6:14",
+   "status": "self_rendered",
+   "block_index": 37
+  },
+  {
+   "reference": "Ephesians 4:12",
+   "status": "self_rendered",
+   "block_index": 38
+  },
+  {
+   "reference": "Matthew 20:25-26",
+   "status": "self_rendered",
+   "block_index": 38
+  },
+  {
+   "reference": "1 Samuel 4:3",
+   "status": "self_rendered",
+   "block_index": 41
+  },
+  {
+   "reference": "1 Samuel 4:21",
+   "status": "self_rendered",
+   "block_index": 42
+  },
+  {
+   "reference": "1 Samuel 5:3-4",
+   "status": "self_rendered",
+   "block_index": 42
+  },
+  {
+   "reference": "1 Samuel 6:7-12",
+   "status": "self_rendered",
+   "block_index": 43
+  },
+  {
+   "reference": "2 Samuel 6:6-7",
+   "status": "self_rendered",
+   "block_index": 44
+  },
+  {
+   "reference": "Numbers 4:15",
+   "status": "self_rendered",
+   "block_index": 45
+  },
+  {
+   "reference": "2 Kings 4:1-2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 48
+  },
+  {
+   "reference": "2 Kings 4:3-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 49
+  },
+  {
+   "reference": "Ephesians 2:6",
+   "status": "self_rendered",
+   "block_index": 51
+  },
+  {
+   "reference": "Ephesians 1:5",
+   "status": "self_rendered",
+   "block_index": 52
+  },
+  {
+   "reference": "Isaiah 53:6",
+   "status": "self_rendered",
+   "block_index": 53
+  },
+  {
+   "reference": "Psalm 121:1",
+   "status": "self_rendered",
+   "block_index": 54
+  },
+  {
+   "reference": "Matthew 4:19",
+   "status": "self_rendered",
+   "block_index": 58
+  },
+  {
+   "reference": "Ephesians 4:9",
+   "status": "self_rendered",
+   "block_index": 59
+  },
+  {
+   "reference": "Ephesians 4:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 59
+  },
+  {
+   "reference": "Ephesians 4:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 59
+  },
+  {
+   "reference": "Romans 12:3",
+   "status": "self_rendered",
+   "block_index": 61
+  },
+  {
+   "reference": "Romans 12:4-6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 62
+  },
+  {
+   "reference": "Romans 12:6b-8",
+   "status": "self_rendered",
+   "block_index": 62
+  },
+  {
+   "reference": "Romans 12:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 62
+  },
+  {
+   "reference": "1 Corinthians 12:4-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 63
+  },
+  {
+   "reference": "1 Corinthians 12:8-10",
+   "status": "self_rendered",
+   "block_index": 63
+  }
+ ]
+}
