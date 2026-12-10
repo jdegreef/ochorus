@@ -26337,6 +26337,51 @@
 				503
 			]
 		},
+		"id/a-call-to-the-unconverted": {
+			"ground": "dcbddda34a106731ac668d1143ad11b778bbd7a92fd5b80f41a2efc9fd41565f",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/all-of-grace": {
+			"ground": "ea0c295836070ecff0a7affd2219a98db2ae4f81790eb5db427a2c857fd4e599",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/the-way-to-god": {
+			"ground": "c271ed2aa83ecc920ba950c6faf7cb99cf18dd323939df711346ff2b2a7999b8",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"if": {
 			"ground": "0c65bcb9120c231a9934c71eb12065665162accd56ddffed98cf593540cbb2b0",
 			"style": "devotional",

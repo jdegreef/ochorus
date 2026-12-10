@@ -1,0 +1,29 @@
+{
+ "why": "Slips in Moody's English found while translating The Way to God to Indonesian (job #11545): a stray comma in 'You, need not die' (ch02), a miscited verse (Levi the son of Alphaeus at the receipt of custom is Mark 2:14; Matthew 9:9 names Matthew, ch04), a dropped 'such' (ch05), the divine 'Father' printed lower-case in John 10:29 (ch07), 'Work' for 'Word' (ch09) and 'forget … and turned' (ch09). Each pair occurs once.",
+ "replacements": [
+  [
+   "“You, need not die.”",
+   "“You need not die.”"
+  ],
+  [
+   "(Matt. ix. 9)",
+   "(Mark ii. 14)"
+  ],
+  [
+   "a good man and use language as that?",
+   "a good man and use such language as that?"
+  ],
+  [
+   "My father which gave them",
+   "My Father which gave them"
+  ],
+  [
+   "the message of His Work",
+   "the message of His Word"
+  ],
+  [
+   "they forget Him and turned away",
+   "they forgot Him and turned away"
+  ]
+ ]
+}

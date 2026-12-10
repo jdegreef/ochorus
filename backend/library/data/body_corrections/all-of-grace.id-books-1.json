@@ -1,0 +1,21 @@
+{
+ "why": "Slips in Spurgeon's English found while translating All of Grace to Indonesian (job #11544): two punctuation slips in ch11 (a missing vocative comma; a comma standing for the full stop before a capitalised new sentence), a small-caps opener that left a capital on 'Of' in ch09, and a miscited verse in ch06 (the quoted 'A new spirit will I put within you … the stony heart out of your flesh' is Ezekiel 36:26, not 11:19, which reads 'their flesh'). Each pair occurs once.",
+ "replacements": [
+  [
+   "\"Oh, sir my want of strength",
+   "\"Oh, sir, my want of strength"
+  ],
+  [
+   "the right path in this case, The witness of God",
+   "the right path in this case. The witness of God"
+  ],
+  [
+   "TO MAKE THE MATTER Of faith",
+   "TO MAKE THE MATTER of faith"
+  ],
+  [
+   "(Ezekiel 11:19)",
+   "(Ezekiel 36:26)"
+  ]
+ ]
+}

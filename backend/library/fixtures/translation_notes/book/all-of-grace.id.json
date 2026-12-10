@@ -1,0 +1,923 @@
+{
+ "kind": "book",
+ "slug": "all-of-grace",
+ "language": "id",
+ "job_issue": 11544,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-id, CC0) verbatim, as Indonesian does for every work. A `mined` row is a quotation whose words are exact OWB-id; a `self_rendered` row is a verse Spurgeon re-persons, blends or argues from a KJV word OWB lacks (e.g. Romans 5:6 reordered, Isaiah 19:20 'a great one', Hebrews 7:25 'for us').",
+  "The ch06 citation of Ezekiel 11:19 for 'A new spirit will I put within you … out of your flesh' is corrected to Ezekiel 36:26 in the English (body_corrections/all-of-grace.id-books-1.json) and in this edition; the row records 36:26."
+ ],
+ "references": [
+  {
+   "reference": "Hebrews 3:7-8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Isaiah 1:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Romans 10:17a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Romans 4:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Romans 3:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Isaiah 64:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Ecclesiastes 7:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 3
+  },
+  {
+   "reference": "1 Timothy 1:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Matthew 9:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Matthew 3:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Romans 8:33",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Romans 8:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Psalm 51:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Isaiah 43:25b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Micah 7:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Psalm 103:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Hosea 14:2-4",
+   "status": "self_rendered",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Matthew 12:31a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Matthew 8:3",
+   "status": "self_rendered",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Luke 7:48, 50",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Job 5:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Isaiah 45:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 4
+  },
+  {
+   "reference": "John 3:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Philippians 4:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Romans 3:21-26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 5
+  },
+  {
+   "reference": "1 Peter 3:18",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Psalm 90:11a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Matthew 27:46b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 5
+  },
+  {
+   "reference": "John 19:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Romans 4:5",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Romans 8:33",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Romans 8:34a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Job 41:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 6
+  },
+  {
+   "reference": "1 John 3:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Matthew 1:21b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 6
+  },
+  {
+   "reference": "John 19:34b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Ezekiel 36:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Matthew 19:26b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Romans 11:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 6
+  },
+  {
+   "reference": "John 3:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Titus 2:11-12",
+   "status": "self_rendered",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Ephesians 2:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Revelation 22:1",
+   "status": "self_rendered",
+   "chapter_order": 7
+  },
+  {
+   "reference": "1 John 4:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Psalm 136:1b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Lamentations 3:22b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 7
+  },
+  {
+   "reference": "John 6:44a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Hebrews 12:2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Ephesians 2:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Romans 10:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Romans 10:17a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Psalm 9:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Isaiah 55:3a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Hebrews 11:6b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "2 Corinthians 5:19a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Galatians 3:13b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "2 Corinthians 5:21b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "1 John 1:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "1 John 5:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "John 20:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Hebrews 7:25b",
+   "status": "self_rendered",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Psalm 98:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Mark 9:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "John 4:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Mark 5:36b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "John 6:47b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Revelation 22:17b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Romans 10:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 9
+  },
+  {
+   "reference": "John 1:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Genesis 8:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 9
+  },
+  {
+   "reference": "2 Corinthians 5:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 9
+  },
+  {
+   "reference": "John 20:29b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 9
+  },
+  {
+   "reference": "1 Corinthians 1:30b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Ephesians 2:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Psalm 138:6b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Ephesians 2:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Luke 7:50b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Romans 10:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Mark 16:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Romans 7:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 11
+  },
+  {
+   "reference": "Luke 10:33a",
+   "status": "self_rendered",
+   "chapter_order": 11
+  },
+  {
+   "reference": "Psalm 76:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 11
+  },
+  {
+   "reference": "Romans 5:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 11
+  },
+  {
+   "reference": "John 15:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 11
+  },
+  {
+   "reference": "Ephesians 2:5a",
+   "status": "self_rendered",
+   "chapter_order": 11
+  },
+  {
+   "reference": "Zechariah 12:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 11
+  },
+  {
+   "reference": "Ephesians 2:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 11
+  },
+  {
+   "reference": "Matthew 12:31a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 11
+  },
+  {
+   "reference": "Isaiah 45:22a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 11
+  },
+  {
+   "reference": "Romans 5:6",
+   "status": "self_rendered",
+   "chapter_order": 11
+  },
+  {
+   "reference": "Acts 16:31a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 12
+  },
+  {
+   "reference": "Romans 10:17a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 12
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 12
+  },
+  {
+   "reference": "John 5:44a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 12
+  },
+  {
+   "reference": "John 3:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 13
+  },
+  {
+   "reference": "John 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 13
+  },
+  {
+   "reference": "John 3:14-15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 13
+  },
+  {
+   "reference": "John 3:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 13
+  },
+  {
+   "reference": "John 3:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Psalm 127:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Philippians 2:13",
+   "status": "self_rendered",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Hebrews 7:25a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Matthew 13:55a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Ephesians 1:21a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Acts 5:30-31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Isaiah 19:20",
+   "status": "self_rendered",
+   "chapter_order": 14
+  },
+  {
+   "reference": "John 5:21b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Revelation 3:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Acts 5:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 15
+  },
+  {
+   "reference": "Matthew 19:6b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 15
+  },
+  {
+   "reference": "1 John 1:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 15
+  },
+  {
+   "reference": "Psalm 103:3a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 15
+  },
+  {
+   "reference": "Romans 7:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 15
+  },
+  {
+   "reference": "2 Corinthians 5:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 15
+  },
+  {
+   "reference": "Romans 5:1",
+   "status": "self_rendered",
+   "chapter_order": 15
+  },
+  {
+   "reference": "Philippians 2:13",
+   "status": "self_rendered",
+   "chapter_order": 15
+  },
+  {
+   "reference": "Ephesians 2:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 15
+  },
+  {
+   "reference": "Acts 5:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 16
+  },
+  {
+   "reference": "Ezekiel 18:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 16
+  },
+  {
+   "reference": "Matthew 27:25b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 16
+  },
+  {
+   "reference": "Psalm 81:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 16
+  },
+  {
+   "reference": "John 1:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 16
+  },
+  {
+   "reference": "Luke 22:62",
+   "status": "self_rendered",
+   "chapter_order": 16
+  },
+  {
+   "reference": "Colossians 3:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 16
+  },
+  {
+   "reference": "Hosea 6:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 17
+  },
+  {
+   "reference": "1 Corinthians 1:8-9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 17
+  },
+  {
+   "reference": "1 Corinthians 1:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 17
+  },
+  {
+   "reference": "1 Corinthians 15:58",
+   "status": "self_rendered",
+   "chapter_order": 17
+  },
+  {
+   "reference": "Zechariah 3:8",
+   "status": "self_rendered",
+   "chapter_order": 17
+  },
+  {
+   "reference": "Numbers 22:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 17
+  },
+  {
+   "reference": "1 Corinthians 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Genesis 49:4",
+   "status": "self_rendered",
+   "chapter_order": 18
+  },
+  {
+   "reference": "John 14:19b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 18
+  },
+  {
+   "reference": "John 10:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Philippians 1:6",
+   "status": "self_rendered",
+   "chapter_order": 18
+  },
+  {
+   "reference": "1 Peter 1:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Job 17:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Jude 1:1",
+   "status": "self_rendered",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Hebrews 9:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 18
+  },
+  {
+   "reference": "1 Corinthians 1:8",
+   "status": "self_rendered",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Romans 6:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Hebrews 12:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Job 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Revelation 14:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 18
+  },
+  {
+   "reference": "1 John 5:18",
+   "status": "self_rendered",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Matthew 9:29",
+   "status": "self_rendered",
+   "chapter_order": 18
+  },
+  {
+   "reference": "1 Corinthians 1:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 19
+  },
+  {
+   "reference": "James 1:17b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 19
+  },
+  {
+   "reference": "1 Corinthians 1:9",
+   "status": "self_rendered",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Romans 11:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Romans 8:30b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Matthew 22:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Isaiah 41:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Song of Songs 8:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Romans 8:35, 39",
+   "status": "self_rendered",
+   "chapter_order": 19
+  },
+  {
+   "reference": "John 4:23c",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "chapter_order": 20
+  }
+ ]
+}
