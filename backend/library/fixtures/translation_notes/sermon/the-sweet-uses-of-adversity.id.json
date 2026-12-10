@@ -1,0 +1,148 @@
+{
+    "kind": "sermon",
+    "slug": "the-sweet-uses-of-adversity",
+    "language": "id",
+    "job_issue": 11612,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Job 10:2",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 0
+        },
+        {
+            "reference": "Job 10:1",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 3
+        },
+        {
+            "reference": "1 Samuel 24:14",
+            "status": "self_rendered",
+            "block_index": 1
+        },
+        {
+            "reference": "1 Samuel 26:20",
+            "status": "self_rendered",
+            "block_index": 1
+        },
+        {
+            "reference": "Isaiah 40:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 1
+        },
+        {
+            "reference": "Micah 7:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 4
+        },
+        {
+            "reference": "Genesis 32:28",
+            "status": "self_rendered",
+            "block_index": 9
+        },
+        {
+            "reference": "Hebrews 3:2",
+            "status": "self_rendered",
+            "block_index": 11
+        },
+        {
+            "reference": "Exodus 4:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 11
+        },
+        {
+            "reference": "Acts 27:34",
+            "status": "self_rendered",
+            "block_index": 11
+        },
+        {
+            "reference": "Psalm 107:30",
+            "status": "self_rendered",
+            "block_index": 11
+        },
+        {
+            "reference": "1 Corinthians 15:49",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 12
+        },
+        {
+            "reference": "Philippians 3:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 12
+        },
+        {
+            "reference": "Matthew 26:38",
+            "status": "self_rendered",
+            "block_index": 12
+        },
+        {
+            "reference": "Matthew 27:46",
+            "status": "self_rendered",
+            "block_index": 12
+        },
+        {
+            "reference": "1 John 3:2",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 15
+        },
+        {
+            "reference": "1 Timothy 1:15",
+            "status": "self_rendered",
+            "block_index": 19
+        },
+        {
+            "reference": "Matthew 2:18",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 19
+        },
+        {
+            "reference": "Job 13:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 20
+        },
+        {
+            "reference": "Isaiah 58:1",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 20
+        },
+        {
+            "reference": "Lamentations 2:19",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 20
+        },
+        {
+            "reference": "Psalm 37:4",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 20
+        },
+        {
+            "reference": "Luke 19:10",
+            "status": "self_rendered",
+            "block_index": 28
+        },
+        {
+            "reference": "2 Timothy 1:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 29
+        },
+        {
+            "reference": "2 Corinthians 13:14",
+            "status": "self_rendered",
+            "block_index": 30
+        }
+    ]
+}
