@@ -48,6 +48,10 @@ FTS_CONFIGS = {
     # was listed were built with `simple`; migration 0217 NULLs them so the
     # release chain's backfill_search_vectors rebuilds them with this config.
     "ar": "arabic",
+    # Indonesian has its own Snowball stemmer (Postgres 12+), so makan/makanan,
+    # berdoa/doa meet. Listed before the first Indonesian row was indexed, so
+    # nothing was ever built with `simple` and nothing needs re-indexing.
+    "id": "indonesian",
 }
 
 

@@ -562,4 +562,44 @@ SEED_LANGUAGES: dict[str, dict] = {
             "surrender": "降服 / 献上自己",
         },
     },
+    "id": {
+        "name": "Indonesian",
+        "native": "Bahasa Indonesia",
+        # The Open Word Bible, Indonesian Balanced (CC0), bundled as
+        # data/bible/owb-id-b.json.gz (scripts/build_owb_bible.py --language
+        # id) and served offline by translation.fetch_chapter: Indonesian
+        # quotes OWB from its first work, as Chinese did (the project rule:
+        # OWB only). OWB-id is complete (66 books, built from OWB commit
+        # f4ff809), uses English verse numbering and is CC0, so no credit line
+        # is owed and no bibleCredit.ts entry.
+        #
+        # OWB-id says Allah for God and TUHAN (small caps in print) for the
+        # divine name, as Indonesian Protestant Bibles do, and capitalises
+        # God's pronouns with a hyphen (Dia, -Nya, Aku, -Ku). It sets speech
+        # in straight quotes; smartQuotes.ts curls them on the page.
+        "bible": "owb-id",
+        # The NAME of the text, not a description: the translation prompt says
+        # "use the supplied {bible_label} wording", so this is what it quotes.
+        "bible_label": "Open Word Bible (OWB), Balanced",
+        # Protestant register in the shared church vocabulary: Allah, TUHAN,
+        # Tuhan, Roh Kudus. "abide" is OWB's own John 15:4 (Tinggallah di dalam
+        # Aku) and "the flesh" its Romans 8 daging; "justification" follows
+        # its Romans 5:1 (dinyatakan benar), "godliness" its 1 Timothy 4:7
+        # (kesalehan) and "intercession" its 1 Timothy 2:1 (syafaat). Prose
+        # addresses the reader as "Anda" and a congregation as "kalian"; a
+        # quoted verse keeps OWB's own wording. A draft for native review.
+        "glossary": {
+            "justification": "pembenaran (dinyatakan benar)",
+            "sanctification": "pengudusan",
+            "atonement": "pendamaian / penebusan",
+            "grace": "kasih karunia",
+            "the flesh": "daging",
+            "abide": "tinggal (di dalam Kristus)",
+            "the Holy Spirit": "Roh Kudus",
+            "the Lord": "Tuhan",
+            "godliness": "kesalehan",
+            "intercession": "syafaat",
+            "surrender": "penyerahan diri",
+        },
+    },
 }

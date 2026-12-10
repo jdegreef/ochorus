@@ -80,6 +80,7 @@ LANGUAGE_QIDS: dict[str, str] = {
     "ja": "Q5287",  # Japanese
     "ru": "Q7737",  # Russian
     "zh": "Q7850",  # Chinese
+    "id": "Q9240",  # Indonesian
 }
 
 #: Slug suffixes of the house's young-reader retellings (CLAUDE.md: the slug

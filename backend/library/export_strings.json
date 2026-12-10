@@ -292,5 +292,26 @@
   "answers_young": "给大人的提示",
   "answers_teens": "一种回答方式",
   "questions_reflect": "思考题"
+ },
+ "id": {
+  "about": "Tentang buku ini",
+  "author_title": "Tentang Penulis",
+  "chapter": "Bab {n}",
+  "contents": "Daftar Isi",
+  "edition": "Edisi ini disiapkan oleh Ochorus, sebuah perpustakaan gratis karya-karya klasik Kristen.",
+  "full_bio": "Baca biografi lengkapnya di",
+  "more": "Karya klasik gratis lainnya di",
+  "ochorus_html": "<p class=\"vision\">“Menyediakan karya-karya klasik agung iman Kristen secara gratis bagi Gereja di seluruh dunia — dalam bahasa mereka sendiri, bagi kemuliaan Allah.”</p><p>Ochorus adalah sebuah pelayanan Kristen yang berbasis di Victoria, Kanada, dan Kampala, Uganda. Sejak 2021 kami menemukan kembali buku-buku Kristen terbaik dari masa lalu, menyuntingnya dengan cermat bagi pembaca masa kini, lalu membagikannya — gratis untuk dibaca dan gratis untuk disimpan.</p><p>Kami bukan sekadar situs web. Buku-buku yang dicetak di Uganda diserahkan langsung ke tangan orang-orang di seluruh Afrika Timur — dalam konferensi para gembala, serta di gereja, sekolah, dan penjara tempat kami diundang untuk melayani.</p><h2>Teruslah membaca di {site}</h2><ul><li>Ratusan karya klasik, khotbah, dan biografi — gratis, tanpa iklan, dan tanpa perlu akun.</li><li>Buku dalam banyak bahasa, dari bahasa Inggris dan Swahili sampai bahasa Arab dan Hindi.</li><li>Rencana bacaan, sorotan, dan catatan yang mengikuti Anda dari satu perangkat ke perangkat lain.</li><li>Dengarkan dibacakan, atau simpan buku untuk dibaca secara luring.</li><li>Unduhan gratis seperti buku ini. Silakan bagikan dengan bebas.</li></ul><p class=\"verse\">“Kalian menerima tanpa membayar, jadi berikanlah tanpa meminta bayaran.” <span>Matius 10:8</span></p>",
+  "ochorus_title": "Tentang Ochorus",
+  "public_domain": "Teks buku ini berada dalam domain publik. Edisi ini disiapkan oleh Ochorus, sebuah perpustakaan gratis karya-karya klasik Kristen.",
+  "published": "Pertama kali diterbitkan tahun {year}.",
+  "read_online": "Baca secara daring, gratis, di",
+  "translation_edition": "Terjemahan ini disiapkan oleh Ochorus, sebuah perpustakaan gratis karya-karya klasik Kristen.",
+  "translation_rights": "Teks asli buku ini berada dalam domain publik. Terjemahan ini disiapkan oleh Ochorus, sebuah perpustakaan gratis karya-karya klasik Kristen.",
+  "questions_young": "Mari membicarakannya bersama",
+  "questions_teens": "Pertanyaan untuk dipikirkan",
+  "answers_young": "Catatan untuk orang dewasa",
+  "answers_teens": "Salah satu cara menjawab",
+  "questions_reflect": "Pertanyaan untuk direnungkan"
  }
 }
