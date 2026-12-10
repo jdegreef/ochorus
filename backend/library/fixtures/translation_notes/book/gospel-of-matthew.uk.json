@@ -1,0 +1,272 @@
+{
+ "kind": "book",
+ "slug": "gospel-of-matthew",
+ "language": "uk",
+ "job_issue": 10867,
+ "references": [
+  {
+   "reference": "Matthew 1:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 9:9",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 5:17",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 5:3-5",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 1:23",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 16:16",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 1:16",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 7:28",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 11:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 13:53",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 5:22",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 2:15",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 4:15",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 3:15",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 3:2",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 13:44",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 13:52",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 5:21",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 5:20",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 5:48",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 7:12",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 1:21",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 18:20",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 10:6",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 1:6",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 15:28",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 27:54",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 16:18",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 27:37",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 27:25",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 26:28",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 28:8",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 28:17",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 5:7",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 6:13",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 27:17",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 28:18-20",
+   "status": "mined",
+   "chapter_order": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 16:15",
+   "status": "mined",
+   "chapter_order": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "chapter_order": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 25:40",
+   "status": "mined",
+   "chapter_order": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "chapter_order": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Matthew 16:17",
+   "status": "mined",
+   "chapter_order": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  }
+ ]
+}

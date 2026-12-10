@@ -201,5 +201,10 @@
     "title": "Євангеліє від Івана за 21 день",
     "description": "Три тижні з четвертим Євангелієм у перекладі Open Word Bible, по розділу на день: Слово, що стало тілом, сім знаків, вислови «Я є», довге прощання у світлиці, хрест як година слави і сніданок біля озера.",
     "note": ["Ukrainian Bible reading plan (Open Word Bible, build_owb_book --language uk, gospel-of-john.uk, job #10836, 2026-12-10). AI-drafted."]
+  },
+  "psalms-in-150-days": {
+    "title": "Псалми за 150 днів",
+    "description": "По псалму на день протягом п’яти місяців у перекладі Open Word Bible, рядок за рядком: власний молитовник Біблії — хвала і плач, довіра і подяка, від «Блаженна та людина, що не живе за порадами нечестивих» до «Нехай кожне створіння, що дихає, хвалить ГОСПОДА!»",
+    "note": ["Ukrainian Bible reading plan (Open Word Bible, build_owb_book --language uk, psalms.uk, job #11192, 2026-12-10): the quotes of Psalm 1:1 and Psalm 150:6 are owb-uk's words. AI-drafted."]
   }
 }

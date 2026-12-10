@@ -1,0 +1,224 @@
+{
+ "kind": "book",
+ "slug": "psalms",
+ "language": "uk",
+ "job_issue": 11192,
+ "references": [
+  {
+   "reference": "Psalm 22:3",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 41:13",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 1:1-2",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 19:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 13:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 13:5-6",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 22:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 31:5",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 62:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 19:14",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 72:20",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 106:48",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 93:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 90:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 2:2",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 2:7",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 2:12",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 40:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 1:6",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 13:3",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 3:3",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 88:18",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 88:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 130:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 110:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 118:22",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 16:10",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 8:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 136:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 1:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 150:1",
+   "status": "mined",
+   "chapter_order": 152,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 150:6",
+   "status": "mined",
+   "chapter_order": 152,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 150:2",
+   "status": "mined",
+   "chapter_order": 152,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Psalm 13:1",
+   "status": "mined",
+   "chapter_order": 152,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 10:11",
+   "status": "mined",
+   "chapter_order": 152,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Ephesians 5:19",
+   "status": "mined",
+   "chapter_order": 152,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  }
+ ]
+}
