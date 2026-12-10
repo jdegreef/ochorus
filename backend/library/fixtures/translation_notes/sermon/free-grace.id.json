@@ -1,0 +1,185 @@
+{
+ "kind": "sermon",
+ "slug": "free-grace",
+ "language": "id",
+ "job_issue": 11606,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-id, CC0) verbatim, as Indonesian does for every work from its launch (2026-12-10). A `mined` row is a quotation whose words are exact OWB-id, checked against the bundled text (joined pieces marked with …); a `self_rendered` row is a verse the preacher adapts, re-persons or recites loosely from the KJV, or one whose OWB wording would break the sermon's argument.",
+  "The text, Ezekiel 36:32 (“bukan karena kalian Aku akan bertindak”), is quoted in OWB-id's words throughout; where Spurgeon repeats only its opening and its close, the pieces are joined with an ellipsis."
+ ],
+ "references": [
+  {
+   "reference": "Ezekiel 36:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 0
+  },
+  {
+   "reference": "Galatians 4:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 1
+  },
+  {
+   "reference": "Ezekiel 36:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 1
+  },
+  {
+   "reference": "Ezekiel 36:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 1
+  },
+  {
+   "reference": "Ezekiel 36:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 1
+  },
+  {
+   "reference": "Ezekiel 36:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 1
+  },
+  {
+   "reference": "Galatians 1:1",
+   "status": "self_rendered",
+   "block_index": 1
+  },
+  {
+   "reference": "Jude 1:6",
+   "status": "self_rendered",
+   "block_index": 4
+  },
+  {
+   "reference": "Isaiah 14:12",
+   "status": "self_rendered",
+   "block_index": 4
+  },
+  {
+   "reference": "Hebrews 2:16",
+   "status": "self_rendered",
+   "block_index": 4
+  },
+  {
+   "reference": "Matthew 11:26",
+   "status": "self_rendered",
+   "block_index": 8
+  },
+  {
+   "reference": "Hosea 8:7",
+   "status": "self_rendered",
+   "block_index": 10
+  },
+  {
+   "reference": "1 Peter 2:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 12
+  },
+  {
+   "reference": "Ezekiel 37:4-5",
+   "status": "self_rendered",
+   "block_index": 12
+  },
+  {
+   "reference": "1 Peter 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 13
+  },
+  {
+   "reference": "Romans 4:4",
+   "status": "self_rendered",
+   "block_index": 19
+  },
+  {
+   "reference": "Psalm 115:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 19
+  },
+  {
+   "reference": "Romans 3:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 20
+  },
+  {
+   "reference": "John 1:13",
+   "status": "self_rendered",
+   "block_index": 20
+  },
+  {
+   "reference": "Romans 13:4",
+   "status": "self_rendered",
+   "block_index": 22
+  },
+  {
+   "reference": "Isaiah 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 22
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 22
+  },
+  {
+   "reference": "Ezekiel 33:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 22
+  },
+  {
+   "reference": "Hebrews 10:29",
+   "status": "self_rendered",
+   "block_index": 22
+  },
+  {
+   "reference": "Song of Solomon 5:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 26
+  },
+  {
+   "reference": "1 Timothy 1:15a",
+   "status": "self_rendered",
+   "block_index": 27
+  },
+  {
+   "reference": "1 Timothy 1:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 28
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 29
+  },
+  {
+   "reference": "Luke 5:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 29
+  },
+  {
+   "reference": "Luke 5:31",
+   "status": "self_rendered",
+   "block_index": 29
+  },
+  {
+   "reference": "Revelation 1:5-6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 34
+  }
+ ]
+}
