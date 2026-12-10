@@ -3,232 +3,235 @@
  "slug": "grace-abounding",
  "language": "fr",
  "job_issue": 11167,
+ "note": "Re-quoted 2026-12-10 from the Louis Segond (1910) to the Open Word Bible (OWB), Balanced, French (owner decision: these French sermons quote OWB). Mined rows are verbatim owb-fr at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
    "reference": "Romans 5:20",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 0
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "1 Timothy 1:15",
    "status": "self_rendered",
-   "block_index": 5
+   "block_index": 5,
+   "why": "Quoted as 'le pire de tous', OWB's wording at 1:16; 1:15 itself reads 'le pire d’entre eux'."
   },
   {
    "reference": "1 Timothy 1:16",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 6
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "1 Timothy 1:14",
-   "status": "self_rendered",
-   "block_index": 6
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Isaiah 55:13",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 7
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Psalm 25:11",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 8
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "2 Corinthians 10:1",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 10
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Galatians 6:7",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 12
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Joel 2:25",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 14
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Revelation 19:6",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 15
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Revelation 5:12",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 15
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Ephesians 2:7",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 16
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "1 John 3:1-2",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 18
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "2 Peter 1:4",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 18
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Colossians 3:3-4",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 18
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Jeremiah 18:12",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 20
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Philippians 4:19",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 21
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Hebrews 6:17",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 22
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "1 Timothy 1:14",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 23
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Romans 5:17",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 23
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "John 10:10",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 23
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Ephesians 1:7-8",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 23
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Ephesians 2:7",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 16
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "2 Corinthians 4:15",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 24
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "2 Corinthians 1:5",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 24
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "2 Corinthians 9:8",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 24
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Ephesians 3:20-21",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 24
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Colossians 2:7",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Philippians 1:9",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "1 Thessalonians 3:12",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "1 Thessalonians 4:1",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Philippians 1:26",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Romans 15:13",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "2 Corinthians 8:2",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "2 Corinthians 8:7",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "2 Peter 1:5-8",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 26
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "2 Peter 1:11",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 26
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "John 1:16",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 27
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   }
  ]
 }

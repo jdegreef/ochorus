@@ -3,77 +3,79 @@
  "slug": "a-young-mans-best-counsellor",
  "language": "fr",
  "job_issue": 11178,
+ "note": "Re-quoted 2026-12-10 from the Louis Segond (1910) to the Open Word Bible (OWB), Balanced, French (owner decision: these French sermons quote OWB). Mined rows are verbatim owb-fr at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
    "reference": "Proverbs 1:1-19",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 0
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Proverbs 1:2",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 0
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Proverbs 1:3",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 0
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Proverbs 1:5",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 0
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "1 Timothy 4:8",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 6
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Psalm 89:7",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 7
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "James 1:5",
    "status": "self_rendered",
-   "block_index": 8
+   "block_index": 8,
+   "why": "Allusion ('demander à Dieu'); OWB 'qu’il la demande à Dieu'."
   },
   {
    "reference": "Luke 12:20",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 8
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Proverbs 1:13",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 12
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Proverbs 1:16",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 13
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Proverbs 1:19",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 15
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   },
   {
    "reference": "Psalm 49:13",
    "status": "mined",
-   "source_file": "Louis Segond (1910)",
-   "block_index": 15
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
   }
  ]
 }

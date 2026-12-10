@@ -98,6 +98,9 @@ See also `backend/CLAUDE.md` and `frontend/CLAUDE.md`.
   Union) is superseded. (Founder decisions: Amharic 2026-11-18; Swahili and
   Japanese 2026-11-19; Vietnamese 2026-11-21; Russian 2026-11-28; Chinese,
   from its launch, 2026-11-30; Indonesian, from its launch, 2026-12-10.)
+- **French sermons quote OWB** (`owb-fr`; owner decision 2026-12-10): the five
+  Segond-quoting sermons of #11371 were re-quoted. Other French works are
+  unchanged.
 
 ## The fixture (now a friendly edge)
 
