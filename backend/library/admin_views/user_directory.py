@@ -23,8 +23,9 @@ from accounts.permissions import requires, reveals_pii
 from ..audit import record_read
 from ..models import AdminAction
 from ..views import _language_entry
-from .analytics import _profile_summary, mask_email
+from .analytics import _profile_summary, _signup_variant_label, mask_email
 from .csv_export import csv_response, csv_safe
+from .user_segments import filter_segment, readers, wants_team
 
 # One page of the directory. Fixed (not client-controlled) so a caller can't ask
 # for an unbounded slice.
@@ -70,7 +71,13 @@ class AdminUserDirectoryView(APIView):
                 request,
                 AdminAction.Action.USER_EXPORT,
                 "users",
-                {"rows": qs.count(), "emails": "clear" if reveal else "masked", "q": q, "sort": sort},
+                {
+                    "rows": qs.count(),
+                    "emails": "clear" if reveal else "masked",
+                    "q": q,
+                    "sort": sort,
+                    "filters": self.filters,
+                },
                 dedupe=False,
             )
             return response
@@ -90,6 +97,7 @@ class AdminUserDirectoryView(APIView):
                 "page_size": PAGE_SIZE,
                 "sort": sort,
                 "q": q,
+                "filters": self.filters,
             }
         )
 
@@ -111,8 +119,7 @@ class AdminUserDirectoryView(APIView):
         )
         from django.db.models.functions import Coalesce
 
-        from accounts.models import UserProfile
-        from reading.models import ReadingProgress, ReadingSession
+        from reading.models import ReadingDay, ReadingProgress, ReadingSession
 
         # Per-profile rollups as correlated subqueries — NOT two annotate() joins,
         # which would multiply (each progress row × each session row) and inflate
@@ -131,10 +138,21 @@ class AdminUserDirectoryView(APIView):
             .values("s")[:1],
             output_field=IntegerField(),
         )
-        qs = UserProfile.objects.annotate(
+        days_sq = Subquery(
+            ReadingDay.objects.filter(profile=OuterRef("pk"))
+            .values("profile")
+            .annotate(n=Count("pk"))
+            .values("n")[:1],
+            output_field=IntegerField(),
+        )
+        # The same accounts the Users page counts (team left out unless
+        # ``?team=1``), so a tile and the list it opens agree.
+        qs = readers(include_team=wants_team(request)).annotate(
             works=Coalesce(works_sq, 0),
             reading_seconds=Coalesce(seconds_sq, 0),
+            days_read=Coalesce(days_sq, 0),
         )
+        qs, self.filters = filter_segment(qs, request.query_params)
 
         q = (request.query_params.get("q") or "").strip()
         if q:
@@ -213,4 +231,9 @@ class AdminUserDirectoryView(APIView):
             "locale_name": _language_entry(p.locale)["name"],
             "works": p.works,
             "reading_seconds": p.reading_seconds,
+            # The reader's furthest step, as the page's funnel names them:
+            # dormant → activated → returning (read on 2+ days).
+            "status": "dormant" if not p.works else ("returning" if p.days_read >= 2 else "activated"),
+            "signup_source": p.signup_variant,
+            "signup_source_label": _signup_variant_label(p.signup_variant) if p.signup_variant else "",
         }

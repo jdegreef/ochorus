@@ -122,13 +122,15 @@ def readers_per_work(now) -> tuple[dict, dict]:
     return this_week, prev_week
 
 
-def weekly_signups(starts) -> list[int]:
+def weekly_signups(starts, profiles=None) -> list[int]:
     """Accounts created in each week beginning ``starts``: the Users page's
-    sign-up chart and the Registered users tile's line."""
+    sign-up chart and the Registered users tile's line. ``profiles`` narrows
+    the accounts counted (the Users page leaves the team's own out)."""
     from accounts.models import UserProfile
 
+    base = UserProfile.objects.all() if profiles is None else profiles
     return weekly_counts(
-        UserProfile.objects.filter(created_at__gte=start_of(starts[0])).values_list(
+        base.filter(created_at__gte=start_of(starts[0])).values_list(
             "created_at", flat=True
         ),
         starts,
