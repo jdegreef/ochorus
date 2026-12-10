@@ -1,0 +1,20 @@
+{
+ "kind": "bio",
+ "slug": "hudson-taylor",
+ "language": "id",
+ "job_issue": 11708,
+ "note": [
+  "John 19:30b is quoted from OWB-id (“Sudah selesai”). The branch abiding in the vine (John 15:4-5) is an allusion in the bio's own prose, worded with OWB-id's vocabulary (ranting, tinggal, pokok anggur) but not a verbatim quotation."
+ ],
+ "references": [
+  {
+   "reference": "John 19:30b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  },
+  {
+   "reference": "John 15:4-5",
+   "status": "self_rendered"
+  }
+ ]
+}
