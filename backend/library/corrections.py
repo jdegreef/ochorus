@@ -2854,6 +2854,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # zh
             ("<p>基督教最好的证据，是像基督的生命；神的",
              "<p>“凡愿意的，都可以领受生命之水，不用付任何代价。”<br/>（启示录 22:17）</p>"),
+            # id
+            ("<p>BUKTI terbaik kekristenan",
+             "<p>“Siapa yang mau, hendaklah ia mengambil air kehidupan dengan cuma-cuma”<br/> (Wahyu 22:17)</p>"),
         ],
     },
     "essentials-of-prayer": {
@@ -6186,6 +6189,17 @@ BODY_CORRECTIONS: dict[str, dict] = {
              "<h3>更深的试炼</h3>"),
             ("<p>神赐给他仆人的祝福也绝不微小。在这段受",
              "<h3>主的慈爱</h3>"),
+            # id
+            ("<p>Dalam renungan kita tentang Ma", "<h3>PENDAHULUAN.</h3>"),
+            ("<p>Dalam ayat 8 pasal 1, Allah", "<h3>KESAKSIAN DAN TANTANGAN ALLAH.</h3>"),
+            ("<p>Dalam ayat 8 pasal 1, Allah",
+             "<p><em>“TUHAN yang memberi, TUHAN pula yang mengambil; terpujilah nama TUHAN</em>.”—Ayub 1:21.</p>"),
+            ("<p>Jawaban Iblis patut diperhatik", "<h3>PAGAR YANG TIDAK KELIHATAN.</h3>"),
+            ("<p>Kembali kepada riwayat Ayub:", "<h3>UJIAN ATAS AYUB</h3>"),
+            ("<p>Dan segera Iblis menunjukkan", "<h3>KEDENGKIAN IBLIS.</h3>"),
+            ("<p>Tetapi Dia yang mengirimkan", "<h3>KASIH KARUNIA YANG CUKUP.</h3>"),
+            ("<p>Namun, seperti telah kita lihat,", "<h3>PENCOBAAN YANG LEBIH DALAM.</h3>"),
+            ("<p>Berkat yang diberikan Allah", "<h3>KASIH SETIA TUHAN.</h3>"),
         ],
     },
     # --- Drop caps that lost the space after them -----------------------------
