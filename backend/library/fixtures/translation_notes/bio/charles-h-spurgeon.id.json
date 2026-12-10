@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "charles-h-spurgeon",
+ "language": "id",
+ "job_issue": 11684,
+ "note": [
+  "Isaiah 45:22 is quoted from OWB-id (“Berpalinglah kepada-Ku …”); the lay preacher's cry “Look! Look! Look!” follows the verse's verb as “Berpalinglah!”."
+ ],
+ "references": [
+  {
+   "reference": "Isaiah 45:22a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  }
+ ]
+}
