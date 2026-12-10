@@ -1,0 +1,13 @@
+{
+ "why": "Slips in The True Vine, found while translating it to Indonesian (job #11562): a full stop that cut the day-2 comparison into a fragment ('As dependent as a vine is on a husbandman … pruning. Christ felt Himself'), and in day 29 the reader's reply to 'You did not choose Me!' printed reversed as 'but I chose You!', against the day's whole argument ('If He had not chosen us, we had never chosen Him').",
+ "replacements": [
+  [
+   "for its fencing in and watering and pruning. Christ felt Himself",
+   "for its fencing in and watering and pruning, Christ felt Himself"
+  ],
+  [
+   "“Yea, Lord, but I chose You! Amen, Lord!”",
+   "“Yea, Lord, but You chose me! Amen, Lord!”"
+  ]
+ ]
+}

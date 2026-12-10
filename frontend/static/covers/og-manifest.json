@@ -26624,6 +26624,70 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/the-practice-of-the-presence-of-god": {
+			"ground": "17c985d23d8e200ea172b57288e49ea0f4ce6a19b297f194a394de101b2a2cfd",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[110, 307, 490, 380],
+					[139, 367, 461, 440]
+				],
+				"subtitle": [
+					[49, 492, 551, 513]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				513
+			]
+		},
+		"id/the-pursuit-of-god": {
+			"ground": "7401c87f9f3243e39c0e5e353546011ef55cb15be280c9495179ff2aab57a67f",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[193, 102, 407, 131]
+				],
+				"title": [
+					[50, 222, 550, 319]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				370
+			]
+		},
 		"id/the-way-to-god": {
 			"ground": "c271ed2aa83ecc920ba950c6faf7cb99cf18dd323939df711346ff2b2a7999b8",
 			"style": "revival",
@@ -26636,6 +26700,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/true-vine": {
+			"ground": "2016bf0f79c0c9234197167b856a6d0738d99d4257348ceefe67e2eb46605193",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
