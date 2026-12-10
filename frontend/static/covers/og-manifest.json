@@ -26352,6 +26352,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/absolute-surrender": {
+			"ground": "2e896274adf64e7ce44acbe94816482b6bb6bb77ec2e4f9c92aee1a5e8492f44",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/all-of-grace": {
 			"ground": "ea0c295836070ecff0a7affd2219a98db2ae4f81790eb5db427a2c857fd4e599",
 			"style": "revival",
@@ -26396,6 +26411,37 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/humility-2": {
+			"ground": "fc98ac6265ff7c0a7ae97f1aaba4363caceaf40ddf47e5d0de9a9c0e4e7274de",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[149, 102, 451, 131]
+				],
+				"title": [
+					[104, 268, 496, 373],
+					[226, 360, 374, 465]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				275,
+				520
+			]
 		},
 		"id/necessity-of-prayer": {
 			"ground": "58ab452fb05b45a4572719abae7c89f73204212adbe5746dee9a947423f2241f",
@@ -26529,6 +26575,21 @@
 			"medallion": null,
 			"layout": "wash/ochre",
 			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/waiting-on-god": {
+			"ground": "52cf45b74f3b33798722a04995fc4c979cec689e7a71ca39a05e4786915367e5",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
 		},

@@ -1,0 +1,13 @@
+{
+ "why": "Slips in Waiting on God, found while translating it to Indonesian (job #11561): Isaiah 63:17 misquoted ('my heart' for the A.V.'s 'our heart') and an object pronoun dropped ('separates from Him' for 'separates us from Him').",
+ "replacements": [
+  [
+   "Why hast Thou hardened my heart from Thy fear?",
+   "Why hast Thou hardened our heart from Thy fear?"
+  ],
+  [
+   "the very service we want to render the Master separates from Him",
+   "the very service we want to render the Master separates us from Him"
+  ]
+ ]
+}

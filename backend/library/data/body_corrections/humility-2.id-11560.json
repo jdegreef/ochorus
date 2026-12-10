@@ -1,0 +1,57 @@
+{
+ "why": "Typesetting and edit slips in Humility, found while translating it to Indonesian (job #11560): a missing colon (Luke 22 27), 'a base' for 'abase', the word 'sin' dropped from Romans 5:20, 'unworthiness' for 'unworthiest' (twice), 'sinners' for 'sinner', 'for too long' for 'to long', a stray full stop (James. 4:10), a stray capital (Men), a missing space after a full stop, and closing quotation marks set as opening or single marks (Isaiah 2:17, Matthew 15:27, 1 John 4:20).",
+ "replacements": [
+  [
+   "Luke 22 27.",
+   "Luke 22:27."
+  ],
+  [
+   "Look to it that you have a base and humble yourselves",
+   "Look to it that you abase and humble yourselves"
+  ],
+  [
+   "“Where,” even in the heart, “increased, grace abounded",
+   "“Where,” even in the heart, “sin increased, grace abounded"
+  ],
+  [
+   "the feeblest and unworthiness, child of God",
+   "the feeblest and unworthiest, child of God"
+  ],
+  [
+   "even the lowest and unworthiness.",
+   "even the lowest and unworthiest."
+  ],
+  [
+   "as the All of the sinners in his sinfulness",
+   "as the All of the sinner in his sinfulness"
+  ],
+  [
+   "will be exalted in that day. “Isaiah 2:17.",
+   "will be exalted in that day.” Isaiah 2:17."
+  ],
+  [
+   "and we have scarcely learnt even for too long or pray for humility",
+   "and we have scarcely learnt even to long or pray for humility"
+  ],
+  [
+   "yet even the dogs eat the crumbs&#x27;?",
+   "yet even the dogs eat the crumbs”?"
+  ],
+  [
+   "&#x27;I love God,” and hates",
+   "&#x27;I love God,&#x27; and hates"
+  ],
+  [
+   "James. 4:10.",
+   "James 4:10."
+  ],
+  [
+   "before God and Men.",
+   "before God and men."
+  ],
+  [
+   "hear nothing but with its ears.Whether you are",
+   "hear nothing but with its ears. Whether you are"
+  ]
+ ]
+}
