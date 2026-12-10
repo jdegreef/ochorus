@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "j-c-ryle",
+ "language": "id",
+ "job_issue": 11723,
+ "note": [
+  "Ephesians 2:8 is OWB-id throughout: the reader's slow reading joins OWB's clauses with the English's pauses (dashes) between them; the gravestone line and the FAQ quote use OWB pieces of the same verse."
+ ],
+ "references": [
+  {
+   "reference": "Ephesians 2:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  }
+ ]
+}
