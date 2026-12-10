@@ -24,8 +24,28 @@
  * surfaces as a raw API error string in the upload form.
  */
 import { untrack } from 'svelte';
-import { ApiError } from '$lib/api';
+import { ApiError, takeLastGetPath } from '$lib/api';
 import { auth } from '$lib/auth.svelte';
+
+/**
+ * The last response each admin GET returned, per signed-in admin, kept for the
+ * life of the tab. Only ever shown while the same request is fetched again, so
+ * it can be a few minutes old but never stands in for a fresh read. Bounded:
+ * the oldest entry goes once there are {@link REMEMBER_MAX}.
+ */
+const remembered = new Map<string, unknown>();
+const REMEMBER_MAX = 60;
+
+function remember(key: string, value: unknown): void {
+	remembered.delete(key); // re-inserting moves it to the newest end
+	remembered.set(key, value);
+	if (remembered.size > REMEMBER_MAX) remembered.delete(remembered.keys().next().value!);
+}
+
+/** Forget every remembered response (tests; a sign-out keys them away anyway). */
+export function forgetRemembered(): void {
+	remembered.clear();
+}
 
 /** The load state of one admin endpoint. */
 export class AdminResource<T> {
@@ -60,9 +80,23 @@ export class AdminResource<T> {
 		this.denied = false;
 		this.error = null;
 		try {
-			const result = await this.#fetcher();
+			takeLastGetPath();
+			const pending = this.#fetcher();
+			// The GET the fetcher just started (read before any await). On a
+			// page's first load, show what that same request returned last time
+			// while the fresh copy comes in: revisiting an admin page is then
+			// instant instead of a blank "Loading…" (see `remembered`).
+			const path = takeLastGetPath();
+			const cacheKey =
+				path && path.startsWith('/api/admin/') ? `${auth.user?.email ?? ''}\u0000${path}` : null;
+			if (cacheKey && this.data === null) {
+				const seen = remembered.get(cacheKey);
+				if (seen !== undefined) this.data = seen as T;
+			}
+			const result = await pending;
 			if (id !== this.#seq) return; // superseded by a newer load
 			this.data = result;
+			if (cacheKey) remember(cacheKey, result);
 			// After the supersession check, so a stale load can't kick off the
 			// follow-up requests a detail page chains off its payload.
 			this.#onLoad?.(result);

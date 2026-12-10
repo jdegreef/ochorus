@@ -350,7 +350,25 @@ function withTimeout(caller: AbortSignal | null | undefined): AbortSignal | unde
  */
 const inFlight = new Map<string, Promise<unknown>>();
 
+/**
+ * The path of the most recent plain GET `apiFetch` was asked for, set
+ * synchronously as the call starts. `AdminResource` reads it straight after
+ * calling its fetcher (before any `await`), which is how an admin page's last
+ * response can be shown again on the next visit without every one of the ~40
+ * call sites naming a cache key ($lib/adminResource.svelte).
+ */
+let lastGetPath: string | null = null;
+
+/** Read and clear {@link lastGetPath}: the GET the fetcher just started, or null
+ *  when it started none synchronously (or started a POST). */
+export function takeLastGetPath(): string | null {
+	const p = lastGetPath;
+	lastGetPath = null;
+	return p;
+}
+
 export function apiFetch<T = unknown>(path: string, init: RequestInit = {}, f?: Fetch): Promise<T> {
+	lastGetPath = null;
 	// A load()'s own `fetch` bypasses the in-flight map: each page's fetch has to
 	// SEE its own request to inline the response (see {@link Fetch}), and a
 	// promise borrowed from another page's load — concurrent prerendering shares
@@ -362,6 +380,7 @@ export function apiFetch<T = unknown>(path: string, init: RequestInit = {}, f?: 
 	if (method !== 'GET' || init.body || init.signal) {
 		return requestJSON<T>(path, init);
 	}
+	lastGetPath = path;
 	const key = `${path}\u0000${tokenProvider() ?? ''}`;
 	const existing = inFlight.get(key) as Promise<T> | undefined;
 	if (existing) return existing;

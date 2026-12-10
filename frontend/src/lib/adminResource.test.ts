@@ -165,3 +165,77 @@ describe('AdminResource', () => {
 		expect(r.data).toEqual({ n: 2 });
 	});
 });
+
+describe('AdminResource remembers the last admin response', () => {
+	it('shows the previous visit while the same request is fetched again', async () => {
+		const { apiFetch } = await import('./api');
+		const { forgetRemembered } = await import('./adminResource.svelte');
+		forgetRemembered();
+		let n = 0;
+		const fetchMock = vi.fn(
+			async () =>
+				new Response(JSON.stringify({ n: ++n }), {
+					status: 200,
+					headers: { 'Content-Type': 'application/json' }
+				})
+		);
+		vi.stubGlobal('fetch', fetchMock);
+		try {
+			const first = new AdminResource(
+				() => apiFetch<{ n: number }>('/api/admin/remember-test/'),
+				'fallback'
+			);
+			await first.load();
+			expect(first.data).toEqual({ n: 1 });
+
+			// A new page visit: the old payload is there before the new one lands.
+			const later = deferred<Response>();
+			fetchMock.mockImplementationOnce(() => later.promise);
+			const second = new AdminResource(
+				() => apiFetch<{ n: number }>('/api/admin/remember-test/'),
+				'fallback'
+			);
+			const loading = second.load();
+			expect(second.data).toEqual({ n: 1 });
+			expect(second.loading).toBe(true);
+			later.resolve(
+				new Response(JSON.stringify({ n: 2 }), {
+					status: 200,
+					headers: { 'Content-Type': 'application/json' }
+				})
+			);
+			await loading;
+			expect(second.data).toEqual({ n: 2 });
+			expect(second.loading).toBe(false);
+		} finally {
+			vi.unstubAllGlobals();
+			forgetRemembered();
+		}
+	});
+
+	it('remembers nothing outside the admin API', async () => {
+		const { apiFetch } = await import('./api');
+		const { forgetRemembered } = await import('./adminResource.svelte');
+		forgetRemembered();
+		vi.stubGlobal(
+			'fetch',
+			vi.fn(
+				async () =>
+					new Response('{"n":1}', { status: 200, headers: { 'Content-Type': 'application/json' } })
+			)
+		);
+		try {
+			await new AdminResource(() => apiFetch('/api/library/books/'), 'fallback').load();
+			const pending = new Promise<never>(() => {});
+			vi.stubGlobal(
+				'fetch',
+				vi.fn(() => pending)
+			);
+			const again = new AdminResource(() => apiFetch('/api/library/books/'), 'fallback');
+			void again.load();
+			expect(again.data).toBe(null);
+		} finally {
+			vi.unstubAllGlobals();
+		}
+	});
+});
