@@ -36,9 +36,24 @@ class ApiCompressionTests(SimpleTestCase):
     def test_the_admin_is_never_compressed(self):
         # BREACH: a CSRF token (Django admin) or readers' emails (admin API)
         # next to caller-chosen text.
-        for path in ("/admin/library/book/", "/api/admin/stats/"):
+        for path in ("/admin/library/book/", "/api/admin/users/", "/api/admin/search/"):
             with self.subTest(path=path):
                 self.assertFalse(respond(path).has_header("Content-Encoding"))
+
+    def test_the_admins_safe_bulk_endpoints_are_compressed(self):
+        # No secret and no caller-chosen text: see COMPRESSED_ADMIN_PATHS.
+        for path in (
+            "/api/admin/coverage/",
+            "/api/admin/stats/",
+            "/api/admin/engagement/",
+        ):
+            with self.subTest(path=path):
+                self.assertEqual(respond(path)["Content-Encoding"], "gzip")
+
+    def test_the_allowlist_is_exact_not_a_prefix(self):
+        self.assertFalse(
+            respond("/api/admin/coverage/mark-current/").has_header("Content-Encoding")
+        )
 
     def test_it_is_installed(self):
         from django.conf import settings

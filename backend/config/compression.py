@@ -17,6 +17,14 @@ admin is never compressed, and nor is the admin dashboard's API
 (/api/admin/...), whose JSON holds readers' email addresses next to search
 text the caller chose. Django's own middleware also randomises the gzip
 filename field to blunt the attack; this keeps that.
+
+Three admin endpoints ARE compressed (:data:`COMPRESSED_ADMIN_PATHS`): the
+coverage matrix, the dashboard stats and Engagement. They are the admin's
+largest bodies (the matrix is every work × every language, hundreds of KB),
+and they hold neither half of the attack: no secret and no reader data (titles,
+slugs and aggregate counts only, never an identity), and no caller-chosen text
+(their only parameters are validated against fixed choices). An endpoint joins
+that list only if both stay true.
 """
 
 from __future__ import annotations
@@ -27,9 +35,22 @@ from django.middleware.gzip import GZipMiddleware
 # or private reader data in the admin dashboard's API.
 UNCOMPRESSED_PREFIXES = ("/admin/", "/api/admin/")
 
+#: Admin API paths that carry neither a secret nor caller-chosen text, so are
+#: safe to compress (see the module docstring). Exact paths, not prefixes.
+COMPRESSED_ADMIN_PATHS = frozenset(
+    {
+        "/api/admin/coverage/",
+        "/api/admin/stats/",
+        "/api/admin/engagement/",
+    }
+)
+
 
 class ApiGZipMiddleware(GZipMiddleware):
     def process_response(self, request, response):
-        if request.path.startswith(UNCOMPRESSED_PREFIXES):
+        if (
+            request.path.startswith(UNCOMPRESSED_PREFIXES)
+            and request.path not in COMPRESSED_ADMIN_PATHS
+        ):
             return response
         return super().process_response(request, response)
