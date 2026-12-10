@@ -2835,6 +2835,40 @@
 				563
 			]
 		},
+		"am/interior-castle": {
+			"ground": "e552e5e3efd7befd2a5d3280e3c3620e66882c4c8bbce4894bd564c7c53416ea",
+			"style": "press",
+			"volume": null,
+			"script": "ethiopic",
+			"fonts": "96779dc24011d53744f840c3e23a34c74b5d1261e153d2f338dd1ea9a29f2aa9",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[147, 102, 453, 131]
+				],
+				"title": [
+					[124, 209, 476, 314],
+					[214, 321, 386, 426]
+				],
+				"subtitle": [
+					[227, 491, 373, 519]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				522
+			]
+		},
 		"am/isaiah": {
 			"ground": "75fb93c5ec57bb990af8332843f04dfff29b7cd37bc218dacafa652a15463832",
 			"style": "devotional",
@@ -3206,6 +3240,40 @@
 				"title": [
 					[91, 176, 509, 239],
 					[99, 246, 501, 309]
+				],
+				"subtitle": [
+					[94, 378, 506, 406]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				409
+			]
+		},
+		"am/key-teachings-of-martin-luther": {
+			"ground": "ea8174feb9ed4d7f527f217a0a539849d0a0c5534b0f7dff158f3c9980144f5e",
+			"style": "originals",
+			"volume": null,
+			"script": "ethiopic",
+			"fonts": "96779dc24011d53744f840c3e23a34c74b5d1261e153d2f338dd1ea9a29f2aa9",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[157, 102, 443, 131]
+				],
+				"title": [
+					[106, 176, 494, 239],
+					[141, 246, 459, 309]
 				],
 				"subtitle": [
 					[94, 378, 506, 406]

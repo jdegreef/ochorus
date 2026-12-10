@@ -346,5 +346,12 @@
  "holy-week-day-by-day": {
   "title": "የሕማማት ሳምንት፣ በየዕለቱ",
   "description": "ከሆሣዕና እሑድ እስከ ቀዳም ሥዑር ሰባት ቀናት፣ በOpen Word Bible በየቀኑ አንድ የወንጌል ምዕራፍ፣ እያንዳንዱም በተፈጸመበት ቀን፦ ንጉሡ ወደ ኢየሩሳሌም ገባ፣ ቤተ መቅደሱ ነጻ ወጣ በለሷም ደረቀች፣ በቤተ መቅደሱ አደባባይ የቀረቡት ጥያቄዎች፣ በቢታንያ የተቀባው ሽቱና የክህደቱ ዋጋ፣ የደቀ መዛሙርቱ እግር መታጠብ፣ መስቀሉ፣ እንዲሁም በመቃብር ውስጥ ያለፈው ረጅሙ ሰንበት። በሆሣዕና እሑድ ይጀምሩ። በቀን አምስት ደቂቃ ገደማ።"
+ },
+ "romans-with-luther": {
+  "title": "ሮሜን ከሉተር ጋር",
+  "description": "ከማርቲን ሉተር ጋር ጳውሎስ ወደ ሮሜ ሰዎች በጻፈው መልእክት በOpen Word Bible የሚደረግ የአራት ሳምንት ጉዞ። አብዛኞቹ የሮሜ ምዕራፎች ያቀጣጠሉት የሉተር ትምህርት ክፍል ይከተላቸዋል፦ በሮሜ 1 የእግዚአብሔር ጽድቅ፣ ከአብርሃም ጋር በእምነት ብቻ፣ በሮሜ 6 ጥምቀት፣ በሮሜ 7 በአንድ ጊዜ ጻድቅም ኃጢአተኛም፣ በሮሜ 8 ኩነኔ የለም፣ የፈቃድ ባርነት፣ የተሰማው ቃል፣ የክርስቲያን ጥሪ፣ ሁለቱ መንግሥታትና የክርስቲያን ነጻነት፤ በመንገዱም ላይ በእምነት ስለ መጽደቅ የሚናገር አጭር ጽሑፍ አለ። ሃያ ስምንት ቀናት፣ እያንዳንዳቸው አምስት ደቂቃ ያህል።",
+  "note": [
+   "Coverage-gate entry: key-teachings-of-martin-luther.am ships in this PR (#10855), and romans.am «ወደ ሮሜ ሰዎች የተጻፈ መልእክት» and the article what-is-justification-by-faith.am «በእምነት መጽደቅ ምንድን ነው?» already exist, so seed_plans creates an Amharic row. The Luther chapter names in the description match the edition's chapter titles; «በOpen Word Bible» follows the am plans already shipped (john-in-21-days, psalms-in-150-days). AI-drafted."
+  ]
  }
 }

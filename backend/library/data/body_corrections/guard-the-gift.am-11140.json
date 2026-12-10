@@ -1,0 +1,17 @@
+{
+ "why": "Transcription slips in the English Guard the Gift found while translating it to Amharic (job #11140): Evans reads Ps 103:5 'satisfieth thy mouth', not 'thy youth' (the transcript repeats the verse's next word); 'this is your child' heard as 'this is you, child'; and 'earrings' heard as 'hearings' in his description of Jimmy.",
+ "replacements": [
+  [
+   "He satisfies thy youth with good things",
+   "He satisfies thy mouth with good things"
+  ],
+  [
+   "God, this is you, child, he wants",
+   "God, this is your child, he wants"
+  ],
+  [
+   "hearings, hearings, hearings, tattoos",
+   "earrings, earrings, earrings, tattoos"
+  ]
+ ]
+}
