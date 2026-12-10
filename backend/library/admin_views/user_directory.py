@@ -17,6 +17,7 @@ from django.db.models import F
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
+from accounts.geo import country_for_timezone, country_name
 from accounts.models import AdminCapability, AdminVerb
 from accounts.permissions import requires, reveals_pii
 
@@ -180,9 +181,13 @@ class AdminUserDirectoryView(APIView):
                 "last_seen",
                 "works",
                 "reading_seconds",
+                "timezone",
+                "country",
+                "zone_city",
             ]
         )
         for p in qs.iterator():
+            place = _place(p)
             writer.writerow(
                 [
                     csv_safe(p.display_name),
@@ -193,6 +198,9 @@ class AdminUserDirectoryView(APIView):
                     p.last_seen_at.date().isoformat() if p.last_seen_at else "",
                     p.works,
                     p.reading_seconds,
+                    csv_safe(place["timezone"]),
+                    place["country"]["name"] if place["country"] else "",
+                    csv_safe(place["zone_city"]),
                 ]
             )
         stamp = timezone.now().date().isoformat()
@@ -213,4 +221,20 @@ class AdminUserDirectoryView(APIView):
             "locale_name": _language_entry(p.locale)["name"],
             "works": p.works,
             "reading_seconds": p.reading_seconds,
+            **_place(p),
         }
+
+
+def _place(p) -> dict:
+    """Where a reader roughly is, from the browser timezone alone (no IP is ever
+    stored, see accounts/geo.py): the raw zone, its derived country, and the
+    zone's own city ("Africa/Kampala" -> "Kampala"). The city names the zone,
+    not the reader's town: a reader in Entebbe reports Kampala too."""
+    tz = (p.timezone or "").strip()
+    code = country_for_timezone(tz)
+    city = tz.rsplit("/", 1)[-1].replace("_", " ") if "/" in tz else ""
+    return {
+        "timezone": tz,
+        "country": {"code": code, "name": country_name(code)} if code else None,
+        "zone_city": city,
+    }

@@ -597,6 +597,7 @@
 										<th class="py-2 text-start font-semibold">Reader</th>
 										<th class="py-2 text-start font-semibold">Sign-in</th>
 										<th class="py-2 text-start font-semibold">Lang</th>
+										<th class="py-2 text-start font-semibold" title="From the browser timezone: the zone's city, not the reader's town">Place</th>
 										<th class="py-2 text-end font-semibold">Works</th>
 										<th class="py-2 text-end font-semibold">Time</th>
 										<th class="py-2 text-end font-semibold">Joined</th>
@@ -612,6 +613,7 @@
 											</td>
 											<td class="py-2 pe-3 text-muted">{u.providers.map((p) => p.label).join(', ') || '—'}</td>
 											<td class="py-2 pe-3 text-muted">{u.locale}</td>
+											<td class="py-2 pe-3 text-muted" title={u.timezone || undefined}>{[u.zone_city, u.country?.name].filter(Boolean).join(', ') || '—'}</td>
 											<td class="py-2 ps-3 text-end tabular-nums text-text">{fmt(u.works)}</td>
 											<td class="py-2 ps-3 text-end tabular-nums text-text">{formatDuration(u.reading_seconds)}</td>
 											<td class="py-2 ps-3 text-end tabular-nums text-muted">{dayFmt(u.joined_at)}</td>
