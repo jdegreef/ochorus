@@ -1,0 +1,6249 @@
+{
+ "kind": "book",
+ "slug": "coram-deo",
+ "language": "sw",
+ "job_issue": 10812,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-sw, CC0) verbatim, as Swahili does for every work (founder decision 2026-11-19). A `mined` row is a quotation whose words are exact OWB-sw, checked against the bundled text; a `self_rendered` row is a verse the author adapts, re-persons or argues from another wording (KJV/Douay), or a book OWB lacks.",
+  "An Ochorus Original: its English quotes OWB too, so every cited verse is OWB-sw. Quotations from classics with a Swahili edition in the library (Bounds, Susanna Wesley, Hudson Taylor, Murray, The Imitation of Christ, Wesley's The Use of Money and Catholic Spirit) are pasted from those editions; others are translated."
+ ],
+ "references": [
+  {
+   "reference": "Psalm 27:8",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 27:8",
+   "status": "self_rendered",
+   "chapter_order": 1,
+   "block_index": 1
+  },
+  {
+   "reference": "Genesis 3:8",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 3:8b",
+   "status": "self_rendered",
+   "chapter_order": 1,
+   "block_index": 16
+  },
+  {
+   "reference": "Genesis 3:9",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 33:11a",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 33:18",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Numbers 6:24-26",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Numbers 6:25a",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 1:18",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 14:9",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 4:6",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 10:22a",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 3:18a",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 22:4",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 17:3",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Jeremiah 9:23-24",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 5:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "block_index": 86,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 40:28",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 1:1",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 90:2",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 3:14",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 17:1",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:15",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 6:3",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 6:5",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Daniel 4:35",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 50:20",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 18:14",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 139:1-2",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 55:8",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 11:33",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 139:7",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Lamentations 3:22-23",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 34:6",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 4:8",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 34:7",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 34:14",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 1:18",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Deuteronomy 6:4",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 1:1",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 3:16-17",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 47,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 47,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 2:18",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 13:14",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 17:24",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:9",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 5:5",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 15:20b",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 15:24a",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 103:13",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 68:5",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 27:10",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:26",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 19:1",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 1:20",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 1:27",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 1:1-2",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 65,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 1:18",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 66,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 14:9",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 66,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Jeremiah 9:24",
+   "status": "mined",
+   "chapter_order": 2,
+   "block_index": 87,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 3:8",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 3:9",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 3:10b",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 53:6a",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 3:15b",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 53:5",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 4:4a",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 1:1",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 1:14a",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 2:6-7",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 1:35",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 1:23a",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 5:19",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 15:45b",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 4:15b",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 3:21-22",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 4:1",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 4:14a",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 4:18",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 10:38",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 1:15a",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 13:44a",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 4:41",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 2:11",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 1:41",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 9:36",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 1:3a",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 4:6",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 19:10",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 47,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 5:21",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 50,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 15:3b",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 50,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 5:8",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 10:45b",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 2:15",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 59,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 2:14-15",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 59,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 15:20",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 15:3-6",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 50,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 24:5-6",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 64,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 4:13",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 64,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 15:17",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 65,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 11:25",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 65,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 2:9",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 66,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 7:25",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:34",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 69,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 4:15-16",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 1:11",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 70,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 22:20b",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 70,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 1:15b",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 10:9",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 74,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 2:8",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 74,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 3:7b",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 77,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 5:13",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 84,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 1:12",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 86,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 4:7",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 87,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 6:20",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 88,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 28:19-20",
+   "status": "mined",
+   "chapter_order": 3,
+   "block_index": 91,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 4:16",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 14:16",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 1:4",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 1:8",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 14:26",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:30",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 5:3",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 5:4",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 1:2",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 104:30",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 31:3",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Judges 6:34",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 51:11",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Numbers 11:29",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ezekiel 36:26-27",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ezekiel 36:27",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 16:8",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 3:5",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Titus 3:5",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:9",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 6:17",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 1:13-14",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:15-16",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:16",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 4:6",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 16:13-14",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 2:11-12",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:26",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 1:5",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 12:13",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 5:18",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 4:31",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 1:7",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 5:17",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 5:16",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:13",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 5:22-23a",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 63,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 2:2",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 65,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 2:4",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 65,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Joel 2:28",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 66,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 12:4",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 67,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 12:7",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 67,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 7:15-16a",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 69,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 7:23",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 69,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 4:1",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 70,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Thessalonians 5:20-21",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 70,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 4:2",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 72,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 12:3",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 72,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 17:11",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 73,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 5:25",
+   "status": "mined",
+   "chapter_order": 4,
+   "block_index": 78,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 13:34",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 22:37-40",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 13:2",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 13:13b",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 4:10",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 4:19",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 5:5b",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Deuteronomy 6:4-5",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 4:20",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 13:4-5",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 13:35",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:12b",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:14",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:13",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 12:18",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:44b-45",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:46a",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 23:34a",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 14:21b",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 47,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 14:23b",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 47,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 22:37b",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:13b",
+   "status": "mined",
+   "chapter_order": 5,
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 3:16-17",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 14:23b",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 1:3a",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 3:16a",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Peter 1:21",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 17:11b",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 4:12",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 24:27",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 24:44b",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 5:39-40",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 119:18",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ezra 7:10",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Joshua 1:8",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 1:2b-3a",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 119:97",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 55,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 119:11",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 4:4b",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 4:10b",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 1:22-24",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 1:25",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 63,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Peter 1:21b",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ezra 7:10a",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 1:2b",
+   "status": "mined",
+   "chapter_order": 6,
+   "block_index": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:6",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:5",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:7",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:8",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 62:8",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 4:6-7",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 11:1",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:9-13",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 103:1",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 51:10",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Thessalonians 5:18",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 5:16",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 10:27",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Samuel 3:10",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Kings 19:12",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Thessalonians 5:19-21",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Thessalonians 5:21",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 4:1",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 18:1",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 18:7",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 11:9",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 12:7",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 12:9",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 22:42",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 5:14",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:26",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 6:18",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Jude 1:20",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Nehemiah 2:4-5",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 64,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Thessalonians 5:17",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 64,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Daniel 6:10",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 65,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 6:12",
+   "status": "mined",
+   "chapter_order": 7,
+   "block_index": 66,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 5:3",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 1:35",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 5:16",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 50:4",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Lamentations 3:22-23",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Lamentations 3:23",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 16:21",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 143:8",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 90:14",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:6",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 46:10",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 100:1-3",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 100:4",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 12:1",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 63:1",
+   "status": "mined",
+   "chapter_order": 8,
+   "block_index": 48,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:4-5",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:9",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:7",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:1",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:10",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 14:23b",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:2",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:3",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:11",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:12",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 5:22-23",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:11",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:16b",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:8",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:5b",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:15",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:13",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:14",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:17",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 16:8",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Proverbs 3:5-6",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 26:3",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 2:6",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 63,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:4a",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:2b",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:11b",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:17a",
+   "status": "mined",
+   "chapter_order": 9,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Timothy 4:7b-8",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Timothy 4:7b",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 9:25",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Peter 1:5-6",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:11",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 19:21",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:34a",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ezra 8:21",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 4:2",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 13:3",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:16-18a",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 9:15",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 58:6-7",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 5:16",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 6:31",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 46:10a",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 5:21",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 95:1",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 10:25a",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 5:16a",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 15:28",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 63,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 4:4",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 64,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Nehemiah 8:10",
+   "status": "mined",
+   "chapter_order": 10,
+   "block_index": 64,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:18a",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 9:23",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 11:26",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 4:19",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 11:28-29",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 14:26-27",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 14:33",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 9:24",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 10:29-30",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 8:31-32",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 13:15",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 50,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 6:40",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 3:12",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 55,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 28:19-20",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 2:2",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 64,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 11:1",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 67,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 3:14",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 13:44",
+   "status": "mined",
+   "chapter_order": 11,
+   "block_index": 71,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:1-3",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:4",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:3-6",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:8",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:13-14",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:16",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:17",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 20:13",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:21-22",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 20:14",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:27-28",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Jeremiah 31:33",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ezekiel 36:26",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:43-45",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 12:21",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 20:11",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 2:27-28",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 4:9-10",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 2:17",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 54,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 14:5",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 55,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:1",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:6",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:19-21",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 65,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:24",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 67,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:26",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:33-34",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 69,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 7:1",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 73,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 7:7",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 74,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 7:12",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 75,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 7:13-14",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 77,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 7:24-25",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 81,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 7:28",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 84,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 4:9",
+   "status": "mined",
+   "chapter_order": 12,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 11:6",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 5:7",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 11:1",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 17:20",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 9:24",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 11:8",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 15:5",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 15:6",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 4:19-21",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 10:17",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 1:2-3",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 1:3",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 1:7",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 4:19",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Habakkuk 3:17-18",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 59,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Habakkuk 3:18",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Numbers 23:19",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 11:13",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Proverbs 3:5-6",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 70,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 2:17",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 75,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 2:10",
+   "status": "mined",
+   "chapter_order": 13,
+   "block_index": 76,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 1:15-16",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 1:15",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Leviticus 11:44",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 6:11",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:14",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 2:12-13",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 6:2",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 6:6",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 6:11",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 6:13",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 6:14",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 12:24",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 48,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 4:12",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:13",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 1:9",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Proverbs 28:13",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 5:16",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 59,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 5:16",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:10",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:11",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:1-2",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 64,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 2:1",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 66,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:1-2",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 67,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:3-4",
+   "status": "mined",
+   "chapter_order": 14,
+   "block_index": 69,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Thessalonians 5:23",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Thessalonians 5:23a",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 6:17",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 2:4-5",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 3:6",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ezekiel 36:26a",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 5:17",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:16",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 12:2a",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 147:3",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 61:1-3",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 23:3a",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:32b",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 6:2",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 5:6b",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:13-14",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 47,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 1:6",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 4:16b",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 15:42-43",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 3:20-21",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:23b",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:30b",
+   "status": "mined",
+   "chapter_order": 15,
+   "block_index": 59,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 6:10-12",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Kings 6:16-17",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 5:11b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 1:14",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 91:11",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Jude 1:6a",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 12:9a",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 10:18b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 8:44b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 3:1b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 12:10b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 6:12",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Daniel 10:12-13",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 3:8b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 2:15",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 2:14b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 10:17-19",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 10:20",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 4:4",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 4:4b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 46:1",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 6:14b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 6:15b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 6:16b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 6:17b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 6:18a",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 4:4b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 4:10",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 10:5b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 54,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 9:29b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 55,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 8:2a",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 2:9-10",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 12:11",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 4:7",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 59,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 4:7b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 59,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 5:8-9",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 59,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Job 1:10a",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 91:1",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 34:7",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 5:15",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 4:18",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 69,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 2:11b",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 75,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:2a",
+   "status": "mined",
+   "chapter_order": 16,
+   "block_index": 76,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:28",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 53:3",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 16:33",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:22",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 1:2-4",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 1:4",
+   "status": "self_rendered",
+   "chapter_order": 17
+  },
+  {
+   "reference": "Romans 5:3-4",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 4:12-13",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 3:10",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 50:20",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Job 1:20-21",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 12:7",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 12:9",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 12:10",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 13:1-2",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 13:1",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 13:5",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 22:1",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 1:3-4",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 34:18",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 47,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Job 2:13",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 47,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 12:15",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 48,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:18",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 4:17-18",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 21:4",
+   "status": "mined",
+   "chapter_order": 17,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 2:18",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 1:27",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 1:28",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 2:20",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 2:23",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 2:24",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 19:4",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 19:6",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Malachi 2:14",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 5:32",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 19:7",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 5:21",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 5:22",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 5:33",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 3:1",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 5:25",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:19",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 3:7",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 13:4",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Malachi 2:15",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:32",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ecclesiastes 4:12",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 2:19",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 48,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 7:7",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 7:32",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 7:35",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 68:6",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 10:30",
+   "status": "mined",
+   "chapter_order": 18,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Deuteronomy 6:6-7",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 127:3",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 127:4",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 10:14b",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Deuteronomy 6:4",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Deuteronomy 6:5",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Deuteronomy 6:6",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Deuteronomy 6:7a",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 18:19a",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Deuteronomy 6:7b",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Deuteronomy 6:20",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 78:4",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 78:6-7a",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Proverbs 22:6",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Proverbs 3:12",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 6:4",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:21",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:11",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 6:1",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Joshua 24:15b",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 1:5",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 3:15",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 4:15b",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 54,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Titus 2:4",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 54,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 71:18",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 54,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Deuteronomy 6:7",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Proverbs 3:12a",
+   "status": "mined",
+   "chapter_order": 19,
+   "block_index": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:23-24",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 2:15",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 2:2b",
+   "status": "mined",
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 3:17b",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 3:19a",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 6:3a",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Thessalonians 4:11a",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Proverbs 22:29",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:28b",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 3:28a",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 7:21b",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Timothy 1:10",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 6:9",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philemon 1:16a",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:22b",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:23",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Titus 2:10a",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Daniel 6:4",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:24b",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 4:1",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Leviticus 19:13b",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 5:4a",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:25b",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 47,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Thessalonians 4:12a",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:16",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 20:9-10a",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 127:2",
+   "status": "mined",
+   "chapter_order": 20,
+   "block_index": 54,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 2:42",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 2:47",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 12:27",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 1:22-23",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 5:32b",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 5:25b",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 21:2",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 12:21",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 10:24-25",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 12:26",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 18:20",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 6:2",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 12:10",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 12:50",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 2:44",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 2:46b",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 6:4",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 11:26",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 2:47a",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 7:9",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:2-3",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:4-6",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 2:10",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 2:9",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 12:4-5",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:16",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 15:7",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 10:25",
+   "status": "mined",
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:3",
+   "status": "mined",
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:5",
+   "status": "mined",
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 12:21a",
+   "status": "mined",
+   "chapter_order": 21,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:11-12",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 1:22",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 1:18",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 20:28b",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:11",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:12",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:13",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:16",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 2:20",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 13:2",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:3",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Thessalonians 5:20-21",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 21:8",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 4:5",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Jeremiah 3:15",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ezekiel 34:4",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ezekiel 34:16",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 147:3",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 14:23",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 20:28a",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 5:2-3",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Titus 1:9",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Timothy 3:2",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 13:17",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 6:1",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 6:2",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 6:3",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 6:4",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 6:7",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Timothy 3:8-9",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 1:27",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 3:28",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 11:3",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 16:1",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 16:2",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 18:26",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 16:6",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 10:43",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 2:5",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 2:9",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 1:6",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Timothy 2:1",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Timothy 2:4",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 5:2",
+   "status": "mined",
+   "chapter_order": 22,
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 4:10",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 4:10a",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 17:25",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 1:17",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 4:7",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 12:7",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 4:11",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 13:1-2",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:3",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 12:11",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 12:6a",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 12:8",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:2",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:4a",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:14-15",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:18",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Jude 1:20",
+   "status": "mined",
+   "chapter_order": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:26",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 12:30",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:13",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:5a",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:26",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:28",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:39b-40",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:1",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 1:6",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 59,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 2:10",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 64,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:23",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 66,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 16:10a",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 72,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 25:21",
+   "status": "mined",
+   "chapter_order": 23,
+   "block_index": 72,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 10:45",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 13:3",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 13:4-5a",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 13:14-15",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 13:15",
+   "status": "mined",
+   "chapter_order": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 13:17",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 10:42b",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 10:43-44",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 10:45a",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 2:7a",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 2:5",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Deuteronomy 10:18",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 58:7",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 58:10a",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Micah 6:8b",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 1:27",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 25:35",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 25:40b",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 10:41b-42a",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:5b",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 18:17b-18",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 18:18b",
+   "status": "mined",
+   "chapter_order": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Kings 19:5b",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 6:31",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 54,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 55,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 6:9",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 6:10",
+   "status": "mined",
+   "chapter_order": 24,
+   "block_index": 65,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 28:19-20",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 28:18",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 28:19a",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 12:2-3",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 96:3",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 49:6b",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 1:8",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 7:9",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 7:10",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 15:3-4",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 6:23a",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 6:23b",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 10:13",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 1:16a",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 5:19",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 4:39a",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 3:15",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 4:29b",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 4:31b",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 6:19",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 4:5-6",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 4:6",
+   "status": "mined",
+   "chapter_order": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 5:20a",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 10:14-15a",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 10:15b",
+   "status": "mined",
+   "chapter_order": 25,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "3 John 1:8",
+   "status": "mined",
+   "chapter_order": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 24:1",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Chronicles 29:14b",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 1:28",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Genesis 2:15",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 4:1b",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 4:10",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 25:14b",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 25:15",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 25:21",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 19:17",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 16:10",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 16:13b",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 25:19",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 14:12",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 4:2",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Leviticus 27:30",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Malachi 3:10",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Proverbs 3:9",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 12:1",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 8:9",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 9:7",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 9:8b",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Timothy 6:6-8",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Timothy 6:10",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Timothy 6:17b",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Timothy 6:18-19",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:19-20a",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 6:21",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 90:12",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 50,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 6:19-20",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 3:23-24",
+   "status": "mined",
+   "chapter_order": 26,
+   "block_index": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 4:7-8a",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:1",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:2a",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:3",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 20:24b",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 3:13b-14",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 2:10b",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 21:17",
+   "status": "mined",
+   "chapter_order": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 15:58",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 92:12-14",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 4:16b",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 46:4a",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 2:2",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 71:18a",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 4:8",
+   "status": "mined",
+   "chapter_order": 27,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 21:3b-4a",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 22:4a",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 23:43b",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 5:8",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 1:23b",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 1:11b",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Thessalonians 4:16-17",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 15:52b",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 5:28",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 9:27",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 20:11-12a",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 25:31-32a",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 3:25a",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 5:9",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:1",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 5:24",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 5:10",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 14:10c",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 14:12",
+   "status": "mined",
+   "chapter_order": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 3:12-15",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 4:8a",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "James 1:12b",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Peter 5:4b",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 4:10b",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 25:21",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 25:46",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Thessalonians 1:9",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 10:28b",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 20:14b",
+   "status": "mined",
+   "chapter_order": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ezekiel 33:11a",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Peter 3:9b",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 65:17a",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 65:21",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 65:25b",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:19",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:21",
+   "status": "mined",
+   "chapter_order": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Peter 3:13",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 21:1",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 21:5a",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 22:2b",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 22:3b-4",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Peter 3:11-12a",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 3:2b-3",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 21:4a",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 63,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 22:20b",
+   "status": "mined",
+   "chapter_order": 28,
+   "block_index": 65,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 1:6",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 27:8",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 17:3",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 4:6b",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Galatians 5:25",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 8:15b",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Corinthians 3:18a",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 1:35",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 2:42",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Micah 6:8b",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 2:38",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Joshua 24:15",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 2:2",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 3:12-14",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 92:14",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 47,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 1:8",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 15:16a",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 1:7",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 28:20b",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 4:14a",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 2:13",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 12:1b-2a",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 67,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Jude 1:24-25",
+   "status": "mined",
+   "chapter_order": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Numbers 6:24-26",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 77,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Revelation 22:4",
+   "status": "mined",
+   "chapter_order": 29,
+   "block_index": 79,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 4:3-6",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 14:1",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 28:19b",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 3:16",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 17:11b",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Jude 1:3b",
+   "status": "mined",
+   "chapter_order": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Luke 1:35b",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 15:3b-4",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 1:11b",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 14:5",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 14:13a",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Romans 14:19",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 16:18",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Ephesians 1:22b",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 1:18a",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 20:7a",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 4:9-10a",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Colossians 2:16-17",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:4a",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 12:7",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 69,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 13:2",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 69,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 14:26b",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 69,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Acts 15:2a",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 87,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 13:12a",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 88,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Philippians 2:3",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 90,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 2:14b",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 91,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "2 Timothy 2:24-25a",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 91,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 Corinthians 1:10b",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 93,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 17:21",
+   "status": "mined",
+   "chapter_order": 30,
+   "block_index": 93,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Matthew 5:3",
+   "status": "mined",
+   "chapter_order": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "John 3:7",
+   "status": "mined",
+   "chapter_order": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Mark 10:45",
+   "status": "mined",
+   "chapter_order": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 3:14",
+   "status": "mined",
+   "chapter_order": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  }
+ ]
+}

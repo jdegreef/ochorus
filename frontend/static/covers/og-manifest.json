@@ -49210,6 +49210,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"sw/coram-deo": {
+			"ground": "072e196d752161d7e38aa8d29652738050000d9387754318b4a1eb42bfe8ff72",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[160, 102, 440, 131]
+				],
+				"title": [
+					[132, 314, 468, 390]
+				],
+				"subtitle": [
+					[95, 448, 505, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				319,
+				476
+			]
+		},
 		"sw/corrie-ten-boom-a-life-children": {
 			"ground": "5306011c27cf4958f956d186192238229527644d4094baf20f0dbedeb58b6e7d",
 			"style": "young",
@@ -50085,6 +50118,40 @@
 			"middle": [
 				321,
 				474
+			]
+		},
+		"sw/interior-castle": {
+			"ground": "b4ccdfb9db718234e45216d4b464708a07362e5343a2389cc578d55dc6808869",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[147, 102, 453, 131]
+				],
+				"title": [
+					[185, 197, 415, 290],
+					[164, 273, 436, 366]
+				],
+				"subtitle": [
+					[239, 417, 361, 438]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				438
 			]
 		},
 		"sw/isaiah": {
