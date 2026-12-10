@@ -1072,6 +1072,9 @@ export interface AdminCoverageLanguage extends Language {
 }
 
 export interface AdminCoverage {
+	/** When the server built the matrix: it memoises it until content changes,
+	 *  and for at most five minutes (AdminCoverageView). */
+	computed_at?: string;
 	languages: AdminCoverageLanguage[];
 	books: AdminCoverageRow[];
 	sermons: AdminCoverageRow[];
@@ -1088,7 +1091,8 @@ export interface AdminCoverage {
 	series?: { slug: string; title: string }[];
 }
 
-export const getAdminCoverage = () => apiFetch<AdminCoverage>('/api/admin/coverage/');
+export const getAdminCoverage = (refresh = false) =>
+	apiFetch<AdminCoverage>(`/api/admin/coverage/${refresh ? '?refresh=1' : ''}`);
 
 /** A stale translation still matches its (changed) English — e.g. the English
  * fix was a typo — so re-baseline it and clear its ↻. A translate act in that language. */

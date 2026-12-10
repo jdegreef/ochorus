@@ -2927,3 +2927,48 @@ class AdminManualTests(TestCase):
         # A signed-out / non-allowlisted caller cannot reach it.
         res = self.client.get("/api/admin/manual/")
         self.assertIn(res.status_code, (401, 403))
+
+
+@override_settings(
+    DEBUG=True,
+    CACHES={
+        "default": {"BACKEND": "django.core.cache.backends.locmem.LocMemCache"},
+        "admin": {"BACKEND": "django.core.cache.backends.locmem.LocMemCache", "LOCATION": "c"},
+    },
+)
+class AdminCoverageCacheTests(TestCase):
+    """The matrix is memoised on the content revision; Refresh, a content change,
+    mark-current and a language write each rebuild it."""
+
+    def setUp(self):
+        cache.clear()
+        caches["admin"].clear()
+        self.client = APIClient()
+        author = Author.objects.create(slug="am", name="Andrew Murray")
+        Book.objects.create(author=author, slug="humility", language="en", title="Humility")
+
+    def tearDown(self):
+        cache.clear()
+        caches["admin"].clear()
+
+    def _built_at(self, url="/api/admin/coverage/"):
+        return self.client.get(url).data["computed_at"]
+
+    def test_a_second_request_reuses_the_matrix(self):
+        self.assertEqual(self._built_at(), self._built_at())
+
+    def test_refresh_rebuilds(self):
+        first = self._built_at()
+        self.assertNotEqual(first, self._built_at("/api/admin/coverage/?refresh=1"))
+
+    def test_a_content_change_rebuilds(self):
+        first = self._built_at()
+        ContentRevision.bump()
+        self.assertNotEqual(first, self._built_at())
+
+    def test_a_language_write_rebuilds(self):
+        from library.models import Language
+
+        first = self._built_at()
+        Language.objects.update_or_create(code="zz", defaults={"name": "Zed", "native_name": "Zed"})
+        self.assertNotEqual(first, self._built_at())

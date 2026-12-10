@@ -24,9 +24,22 @@
 	// way adminResource already sequences a page's dependent fetches. Firing it
 	// from a bare $effect instead would race the Supabase session restore: the
 	// pre-auth GET 403s and, with no auth dependency, never re-runs.
-	const coverage = adminResource(getAdminCoverage, 'Something went wrong loading coverage.', () =>
-		void loadJobs()
+	// Refresh asks the server to rebuild the matrix rather than answer from its
+	// memo (AdminCoverageView); set only for refresh()'s synchronous span, the
+	// way the dashboard's Refresh works.
+	let fresh = false;
+	const coverage = adminResource(
+		() => getAdminCoverage(fresh),
+		'Something went wrong loading coverage.',
+		undefined,
+		() => void loadJobs()
 	);
+	function refreshCoverage() {
+		fresh = true;
+		void coverage.load();
+		fresh = false;
+	}
+	const builtAt = $derived(coverage.data?.computed_at ? new Date(coverage.data.computed_at) : null);
 	const cov = $derived(coverage.data);
 
 	// Queueing translation work is super-admin-only: a language admin reads the
@@ -767,10 +780,24 @@
 <svelte:head><title>Admin · Coverage — Ochorus</title><meta name="robots" content="noindex" /></svelte:head>
 
 <div class="mx-auto max-w-admin px-5 py-10 lg:px-8">
-	<header class="mb-6">
-		<p class="eyebrow mb-2 text-accent">Admin</p>
-		<h1 class="text-display">Coverage matrix</h1>
-		<p class="mt-2 text-body text-muted">Every work × language — where each is translated, and where the gaps are.</p>
+	<header class="mb-6 flex flex-wrap items-end justify-between gap-4">
+		<div>
+			<p class="eyebrow mb-2 text-accent">Admin</p>
+			<h1 class="text-display">Coverage matrix</h1>
+			<p class="mt-2 text-body text-muted">Every work × language — where each is translated, and where the gaps are.</p>
+		</div>
+		{#if coverage.data}
+			<div class="flex items-center gap-2">
+				{#if builtAt}
+					<span class="text-small text-muted" title={builtAt.toLocaleString('en')}
+						>Updated {builtAt.toLocaleTimeString('en', { hour: 'numeric', minute: '2-digit' })}</span
+					>
+				{/if}
+				<button class="btn btn-ghost" onclick={refreshCoverage} disabled={coverage.loading} aria-busy={coverage.loading ? 'true' : undefined}>
+					{#if coverage.loading}<span class="btn-spinner" aria-hidden="true"></span>{/if}Refresh
+				</button>
+			</div>
+		{/if}
 	</header>
 
 	<AdminGate resource={coverage} errorTitle="Couldn't load coverage">
