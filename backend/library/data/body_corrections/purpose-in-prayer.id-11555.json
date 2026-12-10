@@ -1,0 +1,205 @@
+{
+ "why": "Extraction and OCR slips in Purpose in Prayer, found while translating it to Indonesian (job #11555): stray full stops, commas and question marks, apostrophes extracted as em dashes (o—clock), misread letters (front/from, stem/stern, dosed/closed, closet/close, might/mighty, lots/lost, con-elusive, Chicago l), misspellings (philospher, simplist, emphases), dropped or swapped words (an/and, as, of, than/that, unto/until, fail/fall), KJV words misprinted (turned to fight, the heaven for the heathen, shalt), lost capitals after a full stop, misplaced or stray quotation marks, Bishop Burt misprinted as Burr beside his correct name, and a miscitation of James 5:14-15 (anointing the sick) as James 1:14-18.",
+ "replacements": [
+  [
+   "in doing that for God’s. sake",
+   "in doing that for God’s sake"
+  ],
+  [
+   "what his plans, for the following day were",
+   "what his plans for the following day were"
+  ],
+  [
+   "the Baptist philospher, John Foster",
+   "the Baptist philosopher, John Foster"
+  ],
+  [
+   "just arrived front New York",
+   "just arrived from New York"
+  ],
+  [
+   "the extraordinary, cheerfulness, constancy",
+   "the extraordinary cheerfulness, constancy"
+  ],
+  [
+   "without a—minute’s petition",
+   "without a minute’s petition"
+  ],
+  [
+   "turned to fight the armies of the aliens",
+   "turned to flight the armies of the aliens"
+  ],
+  [
+   "with the Syrophenician women it was",
+   "with the Syrophenician woman it was"
+  ],
+  [
+   "as a matter of Course",
+   "as a matter of course"
+  ],
+  [
+   "Our Lord Jesus Christ is the. elder brother",
+   "Our Lord Jesus Christ is the elder brother"
+  ],
+  [
+   "I will give Thee the heaven for Thine inheritance",
+   "I will give Thee the heathen for Thine inheritance"
+  ],
+  [
+   "nor would the stem angel of death",
+   "nor would the stern angel of death"
+  ],
+  [
+   "lifts the subject into prominence and emphases its importance",
+   "lifts the subject into prominence and emphasizes its importance"
+  ],
+  [
+   "The simplist organization",
+   "The simplest organization"
+  ],
+  [
+   "read the Scriptures and hour or two every day",
+   "read the Scriptures an hour or two every day"
+  ],
+  [
+   "A foretime the crafty shuffler",
+   "Aforetime the crafty shuffler"
+  ],
+  [
+   "Storm the throne of. grace",
+   "Storm the throne of grace"
+  ],
+  [
+   "born in to the world",
+   "born into the world"
+  ],
+  [
+   "Prayer stands in closet connection",
+   "Prayer stands in close connection"
+  ],
+  [
+   "Paul was might for God",
+   "Paul was mighty for God"
+  ],
+  [
+   "A dosed chamber of prayer",
+   "A closed chamber of prayer"
+  ],
+  [
+   "The duty has lots its importance",
+   "The duty has lost its importance"
+  ],
+  [
+   "Men learn to. pray",
+   "Men learn to pray"
+  ],
+  [
+   "intense intercession..",
+   "intense intercession."
+  ],
+  [
+   "pleasing. praying",
+   "pleasing praying"
+  ],
+  [
+   "the Lord shalt answer",
+   "the Lord shall answer"
+  ],
+  [
+   "great at the more fruitful place",
+   "great as at the more fruitful place"
+  ],
+  [
+   "make another. appeal",
+   "make another appeal"
+  ],
+  [
+   "closed at eight o—clock",
+   "closed at eight o’clock"
+  ],
+  [
+   "It is six o—clock",
+   "It is six o’clock"
+  ],
+  [
+   "I believe He will.‘",
+   "I believe He will.’"
+  ],
+  [
+   "only begotten Son,’”and there",
+   "only begotten Son,’ and there"
+  ],
+  [
+   "according to James 1:14-18",
+   "according to James 5:14-15"
+  ],
+  [
+   "“But how is it,? Mr. Taylor asked",
+   "“But how is it,” Mr. Taylor asked"
+  ],
+  [
+   "“They .had just come",
+   "“They had just come"
+  ],
+  [
+   "most dominant States our Central West",
+   "most dominant States of our Central West"
+  ],
+  [
+   "the first lady socially? of that State",
+   "the first lady socially of that State"
+  ],
+  [
+   "a very different income that she would",
+   "a very different income than she would"
+  ],
+  [
+   "in her face, that that woman",
+   "in her face, than that woman"
+  ],
+  [
+   "Dr. William Burr, Bishop of Europe",
+   "Dr. William Burt, Bishop of Europe"
+  ],
+  [
+   "God’s time will. come",
+   "God’s time will come"
+  ],
+  [
+   "formed the con-elusive and crowning evidence",
+   "formed the conclusive and crowning evidence"
+  ],
+  [
+   "Mr. Moody from Chicago l I read",
+   "Mr. Moody from Chicago! I read"
+  ],
+  [
+   "asked the standing men an women to be seated",
+   "asked the standing men and women to be seated"
+  ],
+  [
+   "unto the membership was more than trebled",
+   "until the membership was more than trebled"
+  ],
+  [
+   "it is eleven or twelve o—clock",
+   "it is eleven or twelve o’clock"
+  ],
+  [
+   "impossible to industry, “said one",
+   "impossible to industry,” said one"
+  ],
+  [
+   "fountain of living. the closet force",
+   "fountain of living. The closet force"
+  ],
+  [
+   "upon your lusts.” the injunction of Christ",
+   "upon your lusts.” The injunction of Christ"
+  ],
+  [
+   "the blessing will be sure to fail.",
+   "the blessing will be sure to fall."
+  ]
+ ]
+}

@@ -12,5 +12,12 @@
     "note": [
       "Plan backed by the id editions of around-the-wicket-gate (Di Depan Pintu Gerbang Sempit, #11547) and how-to-succeed-in-the-christian-life (Cara Berhasil dalam Kehidupan Kristen, #11548), shipped in the same PR so seed_plans does not publish an English-titled card in Indonesian; its 13 articles are already on main in Indonesian. AI-drafted."
     ]
+  },
+  "praying-men": {
+    "title": "Orang-orang yang Berdoa: Sekolah Doa bersama E. M. Bounds",
+    "description": "Tujuh minggu dalam tungku syafaat bersama rasul doa yang agung. E. M. Bounds mulai dengan kebutuhan sang pengkhotbah sendiri akan kuasa, lalu menguraikan tujuan yang membuat doa menang, dan betapa pentingnya doa sebagai seluruh pekerjaan kehidupan Kristen.",
+    "note": [
+      "Three-book plan backed by the id editions of power-through-prayer (“Kuasa melalui Doa”, the title the id guide article uses), purpose-in-prayer (“Tujuan dalam Doa”) and necessity-of-prayer (“Pentingnya Doa”), as the id guide article names them. Ships with book jobs #11553/#11554/#11555 so seed_plans does not publish an English-titled card in Indonesian. The card echoes the three titles in lower case (kuasa, tujuan, pentingnya). AI-drafted."
+    ]
   }
 }
