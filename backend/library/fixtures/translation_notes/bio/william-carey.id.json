@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "william-carey",
+ "language": "id",
+ "job_issue": 11743,
+ "note": [
+  "Carey's sermon text “Enlarge the place of thy tent” (Isa 54:2) and his Sunday text Psalm 46:10 are quoted from OWB-id, in the bio and (Isa 54:2) its Q&A."
+ ],
+ "references": [
+  {
+   "reference": "Isaiah 54:2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  },
+  {
+   "reference": "Psalm 46:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  }
+ ]
+}

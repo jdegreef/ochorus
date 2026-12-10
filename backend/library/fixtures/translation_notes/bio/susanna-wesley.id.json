@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "susanna-wesley",
+ "language": "id",
+ "job_issue": 11739,
+ "note": [
+  "John Wesley's “a brand plucked from the burning” (Zech 3:2, echoed in Amos 4:11) takes OWB-id's Zechariah 3:2 wording, “puntung yang ditarik dari api”, in the bio and its Q&A."
+ ],
+ "references": [
+  {
+   "reference": "Zechariah 3:2c",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  }
+ ]
+}
