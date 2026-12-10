@@ -1,0 +1,178 @@
+{
+ "kind": "book",
+ "slug": "interior-castle",
+ "language": "vi",
+ "job_issue": 10861,
+ "references": [
+  {
+   "reference": "Matthew 6:21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalm 127:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 20:19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Sirach 3:26",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 14:6b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 14:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 13:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalm 112:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 11:16",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 17:10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalm 119:32b",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalm 119:32b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Matthew 22:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Song of Solomon 2:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Colossians 3:3-4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 22:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 6:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Song of Solomon 1:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 14:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 14:6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 8:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 14:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 6:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Matthew 25:41",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalm 116:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 18:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Matthew 20:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "1 Corinthians 6:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Philippians 1:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Luke 7:50",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 17:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "John 17:23a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Acts 22:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Song of Solomon 1:2",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalm 112:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese"
+  },
+  {
+   "reference": "Psalm 18:25",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Song of Solomon 2:4",
+   "status": "self_rendered"
+  }
+ ]
+}

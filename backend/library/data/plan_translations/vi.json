@@ -210,5 +210,12 @@
   "note": [
    "Single-book LAUNCH plan backed by the vi edition of our-daily-walk (queue job #10797; book title «Bước Đi Hằng Ngày»), shipped in the same PR so seed_plans does not publish a vi plan row with no prose. The title quotes the edition title so the plan card and the book agree; the description mirrors the English _BEGIN line with the day markers' own form (ngày 1 tháng Một). AI-drafted."
   ]
+ },
+ "psalms-in-150-days": {
+  "title": "Thi Thiên trong 150 ngày",
+  "description": "Mỗi ngày một thi thiên trong năm tháng theo bản Open Word Bible, được trình bày từng dòng một: chính sách cầu nguyện của Kinh Thánh, với những lời ca ngợi và than thở, tin cậy và cảm tạ, từ “Phước hạnh thay người” đến “Nguyện mọi sinh vật có hơi thở ca ngợi CHÚA!”",
+  "note": [
+   "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi, Psalms 2026-12-10): the quotes of Psalm 1:1 and Psalm 150:6 are owb-vi's words. AI-drafted."
+  ]
  }
 }
