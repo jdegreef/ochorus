@@ -31524,6 +31524,21 @@
 				496
 			]
 		},
+		"ko/genesis": {
+			"ground": "52501f8a600746e523257edb7dc7a14e3a40e5895bc79b54790554aa1558aa2f",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "b6a8fe6d4a595689d49d7df06e1dc6bd81f6b6b3e79851457b9302c649d46a8d",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/gleanings-among-the-sheaves": {
 			"ground": "9543ea9f85aa5d730eb1474d2a83ad073a540fe44797c608ee4b16eb2cf25c3b",
 			"style": "revival",
@@ -31575,6 +31590,36 @@
 			"volume": null,
 			"script": "korean",
 			"fonts": "94f4622ff3a6d33aee0258bdfb603e26b0b6b671c7a32b7b601500032eb50ffe",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ko/gospel-of-luke": {
+			"ground": "778af63dfe92d00faca9f4e7678d9783fca07b96ed13149233fe56203b00ee45",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "76fae7e6bca3d0ccf0fe638405b14a560bebb87416525d0629e0f4320c1ae205",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ko/gospel-of-matthew": {
+			"ground": "6adb69db968b42a8279d1363eaec8b9d3579b346f39efad53dd7447ebe7e386e",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "361ade38b72c564f383264511ba86aeb08836a2a93edc076a3ac13ffbbefd1c6",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -32669,6 +32714,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ko/psalms": {
+			"ground": "c4bbbe9b517b2162fb4160bdc7587d224037aa3a270d4fb8cb7e70e43bf7c86e",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "7d32471935f38e773debc65cb5520638475e57f58db8eb7e5d20b29bdbbbb663",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/purity-of-heart": {
 			"ground": "e23f640160a3021d9e318930c6d79d5cf285bbf27994f5a6b7331a1c30572541",
@@ -46184,6 +46244,69 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/orthodoxy": {
+			"ground": "bfeb7bfce7820803ee26393e3d8745f07e212682a80770c89e52dc74b9e67a9d",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[137, 102, 463, 131]
+				],
+				"title": [
+					[88, 348, 512, 445]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				299,
+				496
+			]
+		},
+		"ru/pensees": {
+			"ground": "ed9d213416738721d5aedc348c1b53ead961fee22432102afa1978057953305f",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[177, 320, 423, 425]
+				],
+				"subtitle": [
+					[48, 476, 552, 497]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				297,
+				498
+			]
+		},
 		"ru/philemon": {
 			"ground": "a9d5e60f77c56eb2f7ab3eb2c3dee9e368951c2a94a552d4b63471f936b24ee9",
 			"style": "devotional",
@@ -46719,6 +46842,40 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ru/the-bruised-reed": {
+			"ground": "2249c72d2684ab03f48d8815e282c95340e6690ffd2ecef38349c24f987b38d5",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[153, 102, 447, 131]
+				],
+				"title": [
+					[97, 302, 503, 380],
+					[177, 366, 423, 444]
+				],
+				"subtitle": [
+					[151, 497, 449, 518]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				276,
+				519
+			]
 		},
 		"ru/the-christians-secret-of-a-happy-life-4": {
 			"ground": "62f12178bb78d7a698b24c4c6e39e49770c6a517a9c8ca84e8b7aca12491abf6",
@@ -55692,6 +55849,21 @@
 				497
 			]
 		},
+		"uk/gospel-of-john": {
+			"ground": "b3575626a95853dcc46b6fcb24fbfdb04c1a7cf11bd76946ee26d5521b9d32ad",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/grace-abounding": {
 			"ground": "21ba817f41647a537b6d1cb735e221328ba2aac7673bc1cb7f093f3d6fe41862",
 			"style": "press",
@@ -56399,6 +56571,40 @@
 			"middle": [
 				300,
 				497
+			]
+		},
+		"uk/pensees": {
+			"ground": "cba9aaec9ddd9a6ee47e7ebd514ab811550cf04a3fc55cd21620c061242226b6",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[177, 103, 423, 132]
+				],
+				"title": [
+					[181, 309, 419, 414]
+				],
+				"subtitle": [
+					[203, 466, 397, 487],
+					[137, 489, 463, 510]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				511
 			]
 		},
 		"uk/pilgrims-progress": {

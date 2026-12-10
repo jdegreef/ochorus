@@ -203,11 +203,13 @@ def _subscriptions_for(profiles) -> dict:
     """``{profile_pk: EmailSubscription}`` for a batch, creating the missing
     ones — two queries a batch instead of one per reader."""
     pks = [p.pk for p in profiles]
-    found = EmailSubscription.objects.in_bulk(pks, field_name="profile_id")
+    # The profile rides along: wants_stream reads its language (EMAIL_LANGUAGES).
+    rows = EmailSubscription.objects.select_related("profile")
+    found = rows.in_bulk(pks, field_name="profile_id")
     missing = [EmailSubscription(profile=p) for p in profiles if p.pk not in found]
     if missing:
         EmailSubscription.objects.bulk_create(missing, ignore_conflicts=True)
-        found = EmailSubscription.objects.in_bulk(pks, field_name="profile_id")
+        found = rows.in_bulk(pks, field_name="profile_id")
     return found
 
 

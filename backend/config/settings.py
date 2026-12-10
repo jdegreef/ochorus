@@ -390,6 +390,15 @@ EMAIL_ALLOWLIST = {
     for e in os.getenv("EMAIL_ALLOWLIST", "").split(",")
     if e.strip()
 }
+# The email languages that get the automated emails, comma-separated (e.g.
+# "en,es"), or "*" for every language. Unset or empty = English only, so a
+# forgotten setting can't open every language. See emails/sending.py
+# ``open_languages``.
+EMAIL_LANGUAGES = {
+    code.strip().lower()
+    for code in os.getenv("EMAIL_LANGUAGES", "").split(",")
+    if code.strip()
+}
 # Broadcast send pacing (emails/broadcasts.py). A broadcast is sent by the email
 # cron in batches, at most EMAIL_SEND_RATE emails per second (Resend's default
 # account limit is 2/s; raise it with the plan), and for at most

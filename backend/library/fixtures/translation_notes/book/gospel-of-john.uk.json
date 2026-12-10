@@ -1,0 +1,225 @@
+{
+ "kind": "book",
+ "slug": "gospel-of-john",
+ "language": "uk",
+ "job_issue": 10836,
+ "references": [
+  {
+   "reference": "John 1:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 1:5",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 1:29",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 1:38",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 5:6",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 6:35",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 7:30",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 8:12",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 8:58",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 9:11",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 10:11",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 11:25",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 11:26",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 12:23",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 12:32",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 13:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 13:23",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 13:30",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 14:6",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 15:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 20:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 20:15",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 21:17",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 21:24",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Exodus 3:14",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 3:2",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "John 9:17",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "John 9:33",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "John 10:9",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "John 18:5",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "John 18:38",
+   "status": "mined",
+   "chapter_order": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "chapter_order": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 20:29",
+   "status": "mined",
+   "chapter_order": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 17:3",
+   "status": "mined",
+   "chapter_order": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 21:19",
+   "status": "mined",
+   "chapter_order": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "John 1:38",
+   "status": "mined",
+   "chapter_order": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  }
+ ]
+}

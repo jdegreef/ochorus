@@ -1,4 +1,5 @@
 import { browser } from '$app/environment';
+import { storageHealth } from './storageHealth.svelte';
 
 /**
  * Shared page-column width for the main browse surfaces (Home, Books, Topics,
@@ -31,7 +32,12 @@ class PageWidth {
 		// Only adopt a *stored* value — `Number(null)` is 0, so reading the key
 		// unconditionally would pin a first-time visitor to the narrowest step
 		// instead of DEFAULT_IDX.
-		const raw = localStorage.getItem(LS_KEY);
+		let raw: string | null;
+		try {
+			raw = localStorage.getItem(LS_KEY);
+		} catch {
+			return; // storage blocked (or `localStorage` is null): keep the default
+		}
 		if (raw === null) return;
 		const i = Number(raw);
 		if (Number.isInteger(i) && i >= 0 && i < WIDTH_STEPS.length) this.idx = i;
@@ -51,7 +57,12 @@ class PageWidth {
 	/** Step the width by ±1 and persist. */
 	step(delta: number) {
 		this.idx = Math.min(WIDTH_STEPS.length - 1, Math.max(0, this.idx + delta));
-		if (browser) localStorage.setItem(LS_KEY, String(this.idx));
+		if (!browser) return;
+		try {
+			localStorage.setItem(LS_KEY, String(this.idx));
+		} catch {
+			storageHealth.fail();
+		}
 	}
 }
 

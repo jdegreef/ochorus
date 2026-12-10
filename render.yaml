@@ -167,6 +167,12 @@ services:
       # fully live.
       - key: EMAIL_ALLOWLIST
         sync: false
+      # EMAIL_LANGUAGES: comma-separated email languages that get the automated
+      # emails (e.g. "en,es"), or "*" for every language; every other reader is
+      # passed over until theirs is listed. Unset or empty = English only.
+      # Test sends and direct emails go anyway.
+      - key: EMAIL_LANGUAGES
+        sync: false
 
   # --- Lifecycle email cron (Phase 1) --------------------------------------
   # Runs the drip sweep on a timer, reusing the API's Docker image (no new
@@ -262,6 +268,12 @@ services:
           name: ochorus-api
           type: web
           envVarKey: EMAIL_ALLOWLIST
+      # The same email languages as the API, so the cron's sends are limited too.
+      - key: EMAIL_LANGUAGES
+        fromService:
+          name: ochorus-api
+          type: web
+          envVarKey: EMAIL_LANGUAGES
       - key: PUBLIC_SITE_URL
         fromService:
           name: ochorus-api

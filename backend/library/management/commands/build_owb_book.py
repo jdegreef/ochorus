@@ -377,6 +377,40 @@ LANGUAGES = {
         defaults={"deity_pronoun": 1},
         outer_guillemets=True,
     ),
+    # OWB's own Ukrainian notes (`i18n/uk.json` disputed_note, disputed_note_mark).
+    # OWB's disputed note names John in the genitive (Євангелія від Івана), and
+    # a Ukrainian book name declines, so the passage is set apart as ru's is.
+    "uk": Language(
+        introduction="Вступ",
+        conclusion="Висновок",
+        attribution=(
+            "Святе Письмо за Open Word Bible ({site}), українською, рівень "
+            "«Збалансований», коміт {commit}: передано в суспільне надбання за "
+            "CC0 1.0. Вступ і висновок написав Ochorus."
+        ),
+        disputed_note=(
+            "{ref}: цього уривка немає в найдавніших рукописах. Більшість Біблій "
+            "друкують цей текст, як і тут, виокремлюючи його квадратними дужками."
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "Найдавніші рукописи Євангелія від Марка закінчуються на 16:8. Два "
+            "наступні закінчення, коротке і довше (16:9–20), додано пізніше. "
+            "Більшість Біблій друкують їх, як і тут, виокремлюючи квадратними дужками."
+        )},
+        # "Для диригента хору.", "Давидів.", "Псалом Давида.", "Пісня сходжень.",
+        # "Маскіл синів Корея.", "На ґіттіт.", "За Єдутуном.": one sentence
+        # each. A tune named in quotation marks (Psalm 57: На мелодію «Не
+        # знищ.») ends its sentence inside them.
+        psalm_title=re.compile(
+            r"(?:(?:Для (?:диригента хору|Єдутуна|сопілок)|За Єдутуном"
+            r"|Зі струнними інструментами|На (?!мелодію «)[^.!?\n]*"
+            r"|(?:[Пп]салом|[Пп]існя|[Мм]олитва|[Мм]аскіл|[Мм]іктам|[Шш]іґґайон)\b[^.!?\n]*"
+            r"|(?:[Сс]инів Корея|Давид(?:ів|ова|а)|Асаф(?:а|ів)|Соломонів))\."
+            r"|На мелодію «[^»\n]*»)[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+        outer_guillemets=True,
+    ),
     "fr": Language(
         introduction="Introduction",
         conclusion="Conclusion",

@@ -36,4 +36,14 @@ describe('crossfade', () => {
 		crossfade(change);
 		expect(change).toHaveBeenCalledOnce();
 	});
+
+	it('swallows the rejection of a transition the browser skipped', async () => {
+		reduce(false);
+		const ready = Promise.reject(new DOMException('Viewport size changed', 'InvalidStateError'));
+		const caught = vi.spyOn(ready, 'catch');
+		doc.startViewTransition = (cb: () => void) => (cb(), { ready });
+		crossfade(() => {});
+		expect(caught).toHaveBeenCalledOnce();
+		await expect(ready).rejects.toThrow('Viewport size changed');
+	});
 });
