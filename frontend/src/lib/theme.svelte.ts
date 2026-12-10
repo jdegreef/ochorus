@@ -3,6 +3,7 @@ import { normalizeApplied, PALETTE_COLORS } from './palettes';
 import type { IconName } from './components/Icon.svelte';
 import { crossfade } from './crossfade';
 import { setStatusBar } from './platform';
+import { storageHealth } from './storageHealth.svelte';
 
 /**
  * Theme preference and the concrete theme it resolves to.
@@ -54,6 +55,17 @@ export function normalizePref(v: string | null | undefined): ThemePref {
 	return (PREFS as readonly string[]).includes(v ?? '') ? (v as ThemePref) : DEFAULT_PREF;
 }
 
+/** The stored theme, or null where storage is blocked. Some in-app browsers
+ *  leave `localStorage` null outright, and this runs first in the root
+ *  layout's onMount: a throw here would skip every init after it. */
+function storedTheme(): string | null {
+	try {
+		return localStorage.getItem('theme');
+	} catch {
+		return null;
+	}
+}
+
 class Theme {
 	/** The reader's stored choice; 'system' tracks the OS. */
 	preference = $state<ThemePref>(DEFAULT_PREF);
@@ -66,7 +78,7 @@ class Theme {
 	 *  chooses it in the iframe's URL ($lib/embed). */
 	init(pinned?: ThemePref) {
 		if (!browser) return;
-		this.preference = pinned ?? normalizePref(localStorage.getItem('theme'));
+		this.preference = pinned ?? normalizePref(storedTheme());
 		// Live-follow the OS while on 'system'.
 		this.#mql = window.matchMedia('(prefers-color-scheme: dark)');
 		this.#mql.addEventListener('change', () => {
@@ -77,7 +89,13 @@ class Theme {
 
 	set(pref: ThemePref) {
 		this.preference = pref;
-		if (browser) localStorage.setItem('theme', pref);
+		if (browser) {
+			try {
+				localStorage.setItem('theme', pref);
+			} catch {
+				storageHealth.fail();
+			}
+		}
 		// A choice that changes what is painted crossfades; one that doesn't
 		// (System while the OS is already light, a profile sync of the same
 		// value) has nothing to fade.

@@ -1,0 +1,57 @@
+/**
+ * Some browsers leave `localStorage` null (WebKit in-app browsers with storage
+ * switched off) or make every call throw. The theme and page-width stores run
+ * in the root layout's onMount, theme first: a throw there skipped every init
+ * after it (fonts, palette, prefs, sign-in) for that page load (Sentry
+ * OCHORUS-WEB-N / -P). Each must fall back to its default instead.
+ */
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { theme } from './theme.svelte';
+import { pageWidth } from './pageWidth.svelte';
+import { storageHealth } from './storageHealth.svelte';
+
+const throwing = {
+	getItem: () => {
+		throw new DOMException('blocked', 'SecurityError');
+	},
+	setItem: () => {
+		throw new DOMException('blocked', 'SecurityError');
+	}
+};
+
+beforeEach(() => {
+	vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener() {} }));
+	storageHealth.acknowledge();
+});
+afterEach(() => vi.unstubAllGlobals());
+
+describe.each([
+	['null', null],
+	['throwing', throwing]
+])('with localStorage %s', (_, storage) => {
+	beforeEach(() => vi.stubGlobal('localStorage', storage));
+
+	it('theme.init falls back to following the system', () => {
+		expect(() => theme.init()).not.toThrow();
+		expect(theme.preference).toBe('system');
+	});
+
+	it('theme.set still applies the choice and flags the failed write', () => {
+		expect(() => theme.set('sepia')).not.toThrow();
+		expect(theme.preference).toBe('sepia');
+		expect(storageHealth.writeFailed).toBe(true);
+	});
+
+	it('pageWidth.init keeps the default width', () => {
+		const before = pageWidth.idx;
+		expect(() => pageWidth.init()).not.toThrow();
+		expect(pageWidth.idx).toBe(before);
+	});
+
+	it('pageWidth.step still moves and flags the failed write', () => {
+		pageWidth.idx = 1;
+		expect(() => pageWidth.step(1)).not.toThrow();
+		expect(pageWidth.idx).toBe(2);
+		expect(storageHealth.writeFailed).toBe(true);
+	});
+});
