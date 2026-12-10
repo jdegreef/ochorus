@@ -12627,7 +12627,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.35,
+			"scrim": 0.5,
 			"lift": 1.3,
 			"medallion": null,
 			"layout": "framed-top",
@@ -18950,7 +18950,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.35,
+			"scrim": 0.5,
 			"lift": 1.3,
 			"medallion": null,
 			"layout": "framed-top",
@@ -19427,7 +19427,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.1,
+			"scrim": 0.25,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -26347,7 +26347,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.35,
+			"scrim": 0.5,
 			"lift": 1.3,
 			"medallion": null,
 			"layout": "framed-top",
@@ -30443,7 +30443,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.1,
+			"scrim": 0.25,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -40940,7 +40940,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.35,
+			"scrim": 0.5,
 			"lift": 1.3,
 			"medallion": null,
 			"layout": "framed-top",
@@ -41362,7 +41362,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.1,
+			"scrim": 0.25,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -50252,7 +50252,7 @@
 			"script": "latin",
 			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
 			"art": true,
-			"scrim": 0.1,
+			"scrim": 0.25,
 			"lift": 1,
 			"medallion": null,
 			"layout": "framed-top",
@@ -59202,6 +59202,40 @@
 				532
 			]
 		},
+		"vi/interior-castle": {
+			"ground": "f82fd9063f1597976cea723b7e3d23e8770b940a67fe3bf38c5ef734d2406646",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[147, 102, 453, 131]
+				],
+				"title": [
+					[181, 206, 419, 299],
+					[163, 301, 437, 394]
+				],
+				"subtitle": [
+					[213, 455, 387, 476]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				477
+			]
+		},
 		"vi/jesus-himself-2": {
 			"ground": "bec6fd95d0936e2f01d3b4aa16dddca5c850db83d48859c47749c3723f2b993f",
 			"style": "devotional",
@@ -59339,6 +59373,42 @@
 					[119, 175, 481, 238],
 					[166, 242, 434, 305],
 					[131, 309, 469, 372]
+				],
+				"subtitle": [
+					[151, 438, 449, 466],
+					[139, 466, 461, 494]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				494
+			]
+		},
+		"vi/key-teachings-of-martin-luther": {
+			"ground": "6d930cce8a42d0b482645a7e177f6e04a5f89916b0c6ad4a9ab6868ea1506037",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[157, 102, 443, 131]
+				],
+				"title": [
+					[119, 175, 481, 238],
+					[166, 242, 434, 305],
+					[121, 309, 479, 372]
 				],
 				"subtitle": [
 					[151, 438, 449, 466],
@@ -60003,6 +60073,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"vi/psalms": {
+			"ground": "c71c4e2a4479299b9f16fcf329b837b08d66dc851e2f3b61a16255477e10c064",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "36fb004af50b3fe05ae0b0ab06d898def26165776212318f304a62404041d9b7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/purity-of-heart": {
 			"ground": "af6d608a2bfd3a0a6f2150989238c56099fda973fe9755c182bdc80d5ddb7241",
