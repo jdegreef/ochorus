@@ -447,6 +447,19 @@ export interface AdminStatus {
 		last_health_snapshot: string | null;
 	};
 	worst: 'ok' | 'late' | 'failing' | 'never';
+	/** The slowest admin endpoints since this release went live (config/timing.py). */
+	timings?: AdminTiming[];
+}
+export interface AdminTiming {
+	/** Method and URL pattern, e.g. `GET /api/admin/coverage/`. */
+	endpoint: string;
+	calls: number;
+	avg_ms: number;
+	max_ms: number;
+	/** Calls that took a second or more. */
+	slow: number;
+	avg_queries: number;
+	last_at: string | null;
 }
 export const getAdminStatus = () => apiFetch<AdminStatus>('/api/admin/status/');
 

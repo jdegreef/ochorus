@@ -78,6 +78,9 @@
 	}
 	const openChores = $derived((choreList.data?.chores ?? []).filter((c) => !c.done).length);
 
+	/** A duration for the timings table: 840 ms, 1.8 s. */
+	const ms = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(1)} s` : `${n} ms`);
+
 	const ago = (iso: string | null, now: string) =>
 		iso ? relativeTime(Date.parse(iso), 'en', 'just now', Date.parse(now)) : 'never';
 
@@ -347,6 +350,49 @@
 					{/each}
 				</ul>
 			</section>
+
+			{#if d.timings?.length}
+				<!-- The slowest admin endpoints since this release went live
+				     (config/timing.py): which page to speed up next. -->
+				<section class="mb-8">
+					<h2 class="mb-1 text-h3">Slowest admin requests</h2>
+					<p class="mb-3 text-small text-muted">
+						Since the last deploy, slowest first on average. A slow call takes a second or more.
+					</p>
+					<div class="overflow-x-auto rounded-card border border-border bg-surface">
+						<table class="w-full text-small">
+							<thead class="text-start text-muted">
+								<tr class="border-b border-border">
+									<th class="px-4 py-2 text-start font-semibold">Request</th>
+									<th class="px-3 py-2 text-end font-semibold">Calls</th>
+									<th class="px-3 py-2 text-end font-semibold">Average</th>
+									<th class="px-3 py-2 text-end font-semibold">Worst</th>
+									<th class="px-3 py-2 text-end font-semibold">Slow calls</th>
+									<th class="px-4 py-2 text-end font-semibold">Queries</th>
+								</tr>
+							</thead>
+							<tbody class="divide-y divide-border">
+								{#each d.timings as t (t.endpoint)}
+									<tr>
+										<td class="px-4 py-2 font-mono text-micro text-text">{t.endpoint}</td>
+										<td class="px-3 py-2 text-end tabular-nums">{t.calls}</td>
+										<td
+											class="px-3 py-2 text-end tabular-nums {t.avg_ms >= 1000
+												? 'font-semibold text-warning'
+												: ''}"
+										>
+											{ms(t.avg_ms)}
+										</td>
+										<td class="px-3 py-2 text-end tabular-nums">{ms(t.max_ms)}</td>
+										<td class="px-3 py-2 text-end tabular-nums">{t.slow || '–'}</td>
+										<td class="px-4 py-2 text-end tabular-nums">{t.avg_queries}</td>
+									</tr>
+								{/each}
+							</tbody>
+						</table>
+					</div>
+				</section>
+			{/if}
 
 			<section class="rounded-card border border-border bg-surface p-5">
 				<h2 class="mb-3 text-h3">Content and reports</h2>
