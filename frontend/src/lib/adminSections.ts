@@ -88,6 +88,8 @@ export const ADMIN_SECTIONS: AdminSection[] = [
 
 	// ── CRM: readers and outreach ──
 	{ href: '/crm/users', label: 'Users', system: 'crm', group: 'Readers', capability: 'users' },
+	// The sign-up prompts: where accounts come from, and each prompt's rate.
+	{ href: '/crm/signups', label: 'Sign-ups', system: 'crm', group: 'Readers', capability: 'users' },
 	{ href: '/crm/engagement', label: 'Engagement', system: 'crm', group: 'Readers', capability: 'reporting' },
 	{ href: '/crm/search', label: 'Search', system: 'crm', group: 'Readers', capability: 'reporting' },
 	{ href: '/crm/feedback', label: 'Feedback', system: 'crm', group: 'Readers', capability: 'feedback' },

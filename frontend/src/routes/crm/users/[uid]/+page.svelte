@@ -50,6 +50,16 @@
 		deleteError = '';
 	});
 
+	// The directory's "Email" action links to #email; the panel only exists once
+	// the reader has loaded, so the browser's own hash jump has nothing to hit.
+	// Once per visit, so a Refresh doesn't pull the page back down.
+	let landedOn = '';
+	$effect(() => {
+		if (!u || location.hash !== '#email' || landedOn === data.uid) return;
+		landedOn = data.uid;
+		requestAnimationFrame(() => document.getElementById('email')?.scrollIntoView());
+	});
+
 	// Deep-links into the reader. A work row carries a chapter; a favorite/plan/
 	// topic/article points at the item's landing page. Quotes have no page.
 	const favHref = (kind: FavoriteKind, slug: string): string | null => {
@@ -399,7 +409,10 @@
 			<!-- The reader's email history and a direct email: the Emails section's
 			     gate (email capability — super admins and content admins). -->
 			{#if auth.can('email')}
-				<ReaderEmailPanel uid={data.uid} name={d.profile.display_name || 'this reader'} />
+				<!-- #email: the directory's "Email" row action lands here. -->
+				<div id="email" class="scroll-mt-24">
+					<ReaderEmailPanel uid={data.uid} name={d.profile.display_name || 'this reader'} />
+				</div>
 			{/if}
 
 			<!-- Super admins only: deleting the account — the Supabase sign-in and

@@ -790,7 +790,7 @@ def _profile_summary(p, *, reveal: bool) -> dict:
 RECENT_SIGNUPS_LIMIT = 25
 
 
-def _activation_counts() -> dict[str, int]:
+def _activation_counts(profiles=None) -> dict[str, int]:
     """Sign-up to habit: how many accounts reach each step, where every step
     is a subset of the one before it, so the drop between two steps is real.
 
@@ -822,7 +822,8 @@ def _activation_counts() -> dict[str, int]:
         .values("n")
     )
     started, returned = Q(has_progress=True), Q(has_progress=True, days__gte=2)
-    return UserProfile.objects.annotate(
+    base = UserProfile.objects.all() if profiles is None else profiles
+    return base.annotate(
         has_progress=Exists(progress),
         days=Coalesce(Subquery(days), 0),
         has_finished=Exists(progress.filter(finished_at__isnull=False)),
@@ -853,17 +854,21 @@ class AdminUsersView(APIView):
         from django.db.models import Count
         from django.utils import timezone
 
-        from accounts.models import UserProfile
+        from .user_segments import readers, wants_team
 
         now = timezone.now()
+        # Every number on the page counts the same set: readers, minus the
+        # team's own accounts unless ``?team=1`` (see user_segments.readers).
+        include_team = wants_team(request)
+        self.base = readers(include_team=include_team)
         # Total and activated come from the same counts as the funnel, so the
         # tiles and the funnel's first two steps can never disagree.
-        activation = _activation_counts()
+        activation = _activation_counts(self.base)
         total = activation["signed_up"]
         with_activity = activation["started"]
 
         def signups_between(start_days, end_days=0):
-            qs = UserProfile.objects.filter(created_at__gte=now - timedelta(days=start_days))
+            qs = self.base.filter(created_at__gte=now - timedelta(days=start_days))
             if end_days:
                 qs = qs.filter(created_at__lt=now - timedelta(days=end_days))
             return qs.count()
@@ -873,6 +878,17 @@ class AdminUsersView(APIView):
                 "total": total,
                 "with_activity": with_activity,
                 "dormant": max(0, total - with_activity),
+                # Signed in recently (``last_seen_at``, touched on authentication).
+                "active_7d": self.base.filter(last_seen_at__gte=now - timedelta(days=7)).count(),
+                "active_30d": self.base.filter(last_seen_at__gte=now - timedelta(days=30)).count(),
+                "include_team": include_team,
+                # How many team accounts the default view leaves out.
+                # (Only told to a caller who may count them in: see wants_team.)
+                "team_accounts": (
+                    readers(include_team=True).count() - total
+                    if not include_team and reveals_pii(request)
+                    else 0
+                ),
                 "activation": [{"step": k, "count": n} for k, n in activation.items()],
                 "signups_7d": signups_between(7),
                 "signups_30d": signups_between(30),
@@ -893,7 +909,7 @@ class AdminUsersView(APIView):
                         "label": THEME_LABELS.get(r["theme"], r["theme"]),
                         "count": r["n"],
                     }
-                    for r in UserProfile.objects.values("theme")
+                    for r in self.base.values("theme")
                     .annotate(n=Count("id"))
                     .order_by("-n")
                 ],
@@ -911,11 +927,11 @@ class AdminUsersView(APIView):
         """
         from collections import Counter
 
-        from accounts.models import UserProfile, split_providers
+        from accounts.models import split_providers
 
         counter: Counter[str] = Counter()
         unknown = 0
-        for providers in UserProfile.objects.values_list("providers", flat=True):
+        for providers in self.base.values_list("providers", flat=True):
             codes = split_providers(providers)
             if codes:
                 counter.update(codes)
@@ -963,7 +979,7 @@ class AdminUsersView(APIView):
         from django.db.models import Min
         from django.utils import timezone
 
-        from accounts.models import PromptTally, UserProfile
+        from accounts.models import PromptTally
 
         today = timezone.localdate()
         starts = {d: today - timedelta(days=d - 1) for d in self.FUNNEL_WINDOWS}
@@ -992,6 +1008,11 @@ class AdminUsersView(APIView):
         counted_from = dict(
             PromptTally.objects.values_list("source").annotate(first=Min("day")).values_list("source", "first")
         )
+        # Every account, team included: the seen/started counters are
+        # anonymous and count the team's own visits too, so the accounts
+        # divided by them must cover the same people.
+        from accounts.models import UserProfile
+
         recent = UserProfile.objects.exclude(signup_variant="").filter(
             created_at__date__gte=earliest - timedelta(days=1)
         )
@@ -1025,12 +1046,11 @@ class AdminUsersView(APIView):
         from django.db.models import Count, Q
         from django.utils import timezone
 
-        from accounts.models import UserProfile
 
         since = timezone.now() - timedelta(days=30)
         rows = {
             r["signup_variant"]: (r["n"], r["n30"])
-            for r in UserProfile.objects.values("signup_variant").annotate(
+            for r in self.base.values("signup_variant").annotate(
                 n=Count("id"), n30=Count("id", filter=Q(created_at__gte=since))
             )
         }
@@ -1063,19 +1083,17 @@ class AdminUsersView(APIView):
         ``reveal`` is the requester's super-admin flag; it defaults to fail-closed
         (masked) so a caller that forgets it never leaks cleartext PII. Emails are
         masked for a scoped ``USERS`` grantee (see :func:`mask_email`)."""
-        from accounts.models import UserProfile
 
-        rows = UserProfile.objects.order_by("-created_at")[:RECENT_SIGNUPS_LIMIT]
+        rows = self.base.order_by("-created_at")[:RECENT_SIGNUPS_LIMIT]
         return [_profile_summary(p, reveal=reveal) for p in rows]
 
     def _by_locale(self):
         from django.db.models import Count
 
-        from accounts.models import UserProfile
 
         out = []
         for r in (
-            UserProfile.objects.values("locale")
+            self.base.values("locale")
             .annotate(n=Count("id"))
             .order_by("-n")
         ):
@@ -1102,9 +1120,8 @@ class AdminUsersView(APIView):
         from django.db.models import Count
 
         from accounts.geo import country_for_timezone, country_name
-        from accounts.models import UserProfile
 
-        rows = list(UserProfile.objects.values("timezone").annotate(n=Count("id")))
+        rows = list(self.base.values("timezone").annotate(n=Count("id")))
 
         # Country: fold the grouped zones through the derivation.
         counter: Counter[str | None] = Counter()
@@ -1136,7 +1153,7 @@ class AdminUsersView(APIView):
         starts = week_starts(now, weeks)
         return [
             {"week": wk.isoformat(), "count": n}
-            for wk, n in zip(starts, weekly_signups(starts), strict=True)
+            for wk, n in zip(starts, weekly_signups(starts, self.base), strict=True)
         ]
 
 
