@@ -1,0 +1,14 @@
+{
+    "kind": "bio",
+    "slug": "bernard-of-clairvaux",
+    "language": "id",
+    "job_issue": 11704,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Romans 1:14b",
+            "status": "self_rendered",
+            "block_index": 7
+        }
+    ]
+}
