@@ -16,11 +16,13 @@ from contextvars import ContextVar
 from dataclasses import dataclass, field
 
 from django.conf import settings
+from django.db.models import Q
 from django.utils import timezone
 
+from . import copy as copy_mod
 from . import links
 from .models import EmailMessage, SendStatus
-from .rendering import RenderedEmail
+from .rendering import RenderedEmail, email_language
 from .resend_client import ResendError, send_email
 
 logger = logging.getLogger(__name__)
@@ -101,6 +103,57 @@ def emails_enabled() -> bool:
         )
         return False
     return True
+
+
+#: ``EMAIL_LANGUAGES`` value that opens every language.
+EVERY_LANGUAGE = "*"
+
+
+def open_languages() -> frozenset[str]:
+    """The email languages that get the automated emails (``EMAIL_LANGUAGES``,
+    as base codes: ``pt-BR`` opens ``pt``), or an empty set for every language
+    (``*``). Unset or empty means English only: a setting forgotten on a
+    service fails safe, not open."""
+    codes = settings.EMAIL_LANGUAGES
+    if EVERY_LANGUAGE in codes:
+        return frozenset()
+    if not codes:
+        return frozenset({copy_mod.DEFAULT_LOCALE})
+    return frozenset(copy_mod.base_lang(code) for code in codes)
+
+
+def language_open(subscription) -> bool:
+    """Whether the reader's email language gets the automated emails.
+
+    Part of ``EmailSubscription.wants_stream`` — the check every automated
+    sender makes before anything is built or recorded — so a reader passed
+    over leaves no row behind and gets email once their language opens. Not
+    part of :func:`deliver`: test sends and direct emails go regardless. The
+    profile is read only when some language is closed: no query with ``*``."""
+    allowed = open_languages()
+    return not allowed or email_language(subscription.profile, subscription) in allowed
+
+
+def language_q() -> Q:
+    """The ORM mirror of :func:`language_open`, over ``EmailSubscription`` rows:
+    the email-language choice when set, else the reading language, else
+    English (``rendering.email_language``)."""
+    allowed = open_languages()
+    if not allowed:
+        return Q()
+
+    def names(field: str, code: str) -> Q:
+        return Q(**{f"{field}__iexact": code}) | Q(
+            **{f"{field}__istartswith": f"{code}-"}
+        )
+
+    q = Q()
+    for code in allowed:
+        reading = names("profile__locale", code)
+        if code == copy_mod.DEFAULT_LOCALE:
+            reading |= Q(profile__locale="")
+        q |= names("email_locale", code) | (Q(email_locale="") & reading)
+    return q
 
 
 def address_allowed(to_email: str) -> bool:

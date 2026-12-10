@@ -8,7 +8,7 @@ from unittest import mock
 
 from django.apps import apps
 from django.core.management import call_command
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.utils import timezone
 
 from reading.models import PlanProgress, ReadingProgress
@@ -105,6 +105,8 @@ class SendTests(TestCase):
         self.assertIsNone(gs.send_due(profile))
         self.assertEqual(send.call_count, 1)
 
+    # Every email language open: this test sends in another one (EMAIL_LANGUAGES).
+    @override_settings(EMAIL_LANGUAGES={"*"})
     @mock.patch("emails.sending.send_email", return_value="rid")
     def test_pick_one_in_the_readers_language(self, send):
         profile = _welcomed(7.5, locale="es")

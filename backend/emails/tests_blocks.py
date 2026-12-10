@@ -265,6 +265,8 @@ class DesignApiTests(TestCase):
         self.assertIn(AdminAction.Action.EMAIL_TEMPLATE_DELETE, actions)
 
     @SENDING
+    # Every email language open: this test sends in another one (EMAIL_LANGUAGES).
+    @override_settings(EMAIL_LANGUAGES={"*"})
     @mock.patch("emails.sending.send_email", return_value="rid")
     def test_a_block_broadcast_sends_per_language(self, send):
         _make_profile(email="es@example.com", locale="es")

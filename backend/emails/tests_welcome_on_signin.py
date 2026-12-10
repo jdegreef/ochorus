@@ -96,6 +96,8 @@ class WelcomeOnFirstSignInTests(TestCase):
         self.sign_in()
         self.assertEqual(background.call_args.kwargs["delay"], WELCOME_DELAY_SECONDS)
 
+    # Every email language open: this test sends in another one (EMAIL_LANGUAGES).
+    @override_settings(EMAIL_LANGUAGES={"*"})
     def test_language_saved_after_sign_up_is_the_one_used(self, send, background):
         # The site saves a new reader's language in a follow-up request, after
         # the profile was created with the default "en". The delayed send reads
