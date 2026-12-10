@@ -1,0 +1,68 @@
+{
+ "kind": "sermon",
+ "slug": "jehovah-jireh",
+ "language": "vi",
+ "job_issue": 11146,
+ "pull_request": 11435,
+ "references": [
+  {
+   "reference": "Genesis 22:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 0
+  },
+  {
+   "reference": "Genesis 22:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 1
+  },
+  {
+   "reference": "Genesis 22:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 1
+  },
+  {
+   "reference": "Genesis 22:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 4
+  },
+  {
+   "reference": "Genesis 22:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 9
+  },
+  {
+   "reference": "Genesis 22:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 11
+  },
+  {
+   "reference": "Psalm 94:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 12
+  },
+  {
+   "reference": "Psalm 94:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 12
+  },
+  {
+   "reference": "Psalm 46:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Vietnamese",
+   "block_index": 12
+  },
+  {
+   "reference": "Job 5:19",
+   "status": "self_rendered",
+   "block_index": 16
+  }
+ ]
+}
