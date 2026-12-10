@@ -1975,6 +1975,19 @@
   "series": [
    "the-bible"
   ],
+  "language": "uk",
+  "title": "Біблія",
+  "description": "Книги Біблії в перекладі Open Word Bible — новому перекладі з єврейської та грецької, вільно переданому в суспільне надбання, — у їхньому порядку від Буття до Об’явлення. Кожна книга має вступ про її будову і зміст та висновок про те, що читати далі.",
+  "created_at": "2026-12-10T00:00:00Z",
+  "updated_at": "2026-12-10T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
   "language": "vi",
   "title": "Kinh Thánh",
   "description": "Các sách trong Kinh Thánh theo bản Open Word Bible, một bản dịch mới từ tiếng Hê-bơ-rơ và tiếng Hy Lạp được hiến tặng tự do vào phạm vi công cộng, theo thứ tự từ Sáng Thế Ký đến Khải Huyền. Mỗi sách có một lời giới thiệu về cấu trúc và ý nghĩa của sách, và một lời kết gợi ý nên đọc gì tiếp theo.",

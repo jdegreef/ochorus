@@ -55661,6 +55661,21 @@
 				497
 			]
 		},
+		"uk/gospel-of-john": {
+			"ground": "b3575626a95853dcc46b6fcb24fbfdb04c1a7cf11bd76946ee26d5521b9d32ad",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/grace-abounding": {
 			"ground": "21ba817f41647a537b6d1cb735e221328ba2aac7673bc1cb7f093f3d6fe41862",
 			"style": "press",
@@ -56367,6 +56382,40 @@
 			"middle": [
 				300,
 				497
+			]
+		},
+		"uk/pensees": {
+			"ground": "cba9aaec9ddd9a6ee47e7ebd514ab811550cf04a3fc55cd21620c061242226b6",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[177, 103, 423, 132]
+				],
+				"title": [
+					[181, 309, 419, 414]
+				],
+				"subtitle": [
+					[203, 466, 397, 487],
+					[137, 489, 463, 510]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				511
 			]
 		},
 		"uk/pilgrims-progress": {
