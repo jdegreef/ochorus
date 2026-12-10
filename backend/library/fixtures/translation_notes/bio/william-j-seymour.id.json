@@ -1,0 +1,26 @@
+{
+    "kind": "bio",
+    "slug": "william-j-seymour",
+    "language": "id",
+    "job_issue": 11727,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Luke 24:49",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 8
+        },
+        {
+            "reference": "Philippians 4:6",
+            "status": "self_rendered",
+            "block_index": 22
+        },
+        {
+            "reference": "Matthew 28:19",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 27
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "kind": "bio",
+    "slug": "festo-kivengere",
+    "language": "id",
+    "job_issue": 11731,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Luke 23:34a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 18
+        }
+    ]
+}
