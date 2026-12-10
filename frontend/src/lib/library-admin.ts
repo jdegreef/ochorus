@@ -1545,6 +1545,9 @@ export interface AdminEngagement {
 	/** The figures that follow the page's date range, each with the period
 	 *  before it (`prev` null for all time). Absent from an older API. */
 	period?: EngagementPeriod;
+	/** When the server computed these figures: it reuses them for up to five
+	 *  minutes per range (AdminEngagementView); Refresh recomputes. */
+	computed_at?: string;
 }
 
 export interface EngagementPeriod {
@@ -1614,8 +1617,13 @@ export const EVENT_KINDS: Record<EngagementEventKind, { glyph: string; label: st
 };
 
 
-export const getAdminEngagement = (range?: EngagementRange) =>
-	apiFetch<AdminEngagement>(`/api/admin/engagement/${range ? `?range=${range}` : ''}`);
+export const getAdminEngagement = (range?: EngagementRange, refresh = false) => {
+	const q = new URLSearchParams();
+	if (range) q.set('range', range);
+	if (refresh) q.set('refresh', '1');
+	const qs = q.toString();
+	return apiFetch<AdminEngagement>(`/api/admin/engagement/${qs ? `?${qs}` : ''}`);
+};
 
 /** The Engagement page's date range, and how each reads in a sentence. */
 export const ENGAGEMENT_RANGES = { '7d': '7 days', '30d': '30 days', '90d': '90 days', all: 'all time' } as const;

@@ -67,7 +67,28 @@ class AdminEngagementView(APIView):
     """
 
 
+    #: How long one range's figures are reused. Some thirty aggregates over the
+    #: reading tables don't need to be live to the second; ``?refresh=1`` (the
+    #: page's Refresh) recomputes, and ``computed_at`` says how old they are.
+    CACHE_SECONDS = 300
+
     def get(self, request):
+        from django.core.cache import caches
+
+        range_key = request.query_params.get("range", "")
+        if range_key not in self.RANGES:
+            range_key = self.DEFAULT_RANGE
+        cache = caches["admin"]
+        key = f"admin-engagement:{range_key}"
+        payload = None
+        if request.query_params.get("refresh") not in ("1", "true", "yes"):
+            payload = cache.get(key)
+        if payload is None:
+            payload = self._compute(range_key)
+            cache.set(key, payload, self.CACHE_SECONDS)
+        return Response(payload)
+
+    def _compute(self, range_key: str) -> dict:
         from datetime import date, timedelta
 
         from django.utils import timezone
@@ -75,9 +96,6 @@ class AdminEngagementView(APIView):
         from reading.models import ChapterMarks, Favorite, ReadingProgress
 
         now = timezone.now()
-        range_key = request.query_params.get("range", "")
-        if range_key not in self.RANGES:
-            range_key = self.DEFAULT_RANGE
         days = self.RANGES[range_key]
 
         # Every active window in one query, from the reading-day log: the
@@ -125,37 +143,36 @@ class AdminEngagementView(APIView):
             "hearts_7d_prev": hearts(7, 7),
             "total_users": self._total_users(),
         }
-        return Response(
-            {
-                "overview": overview,
-                "period": self._period(
-                    now, range_key, days, active=(active["range"], active.get("range_prev"))
-                ),
-                "time": self._reading_time(now, days),
-                "top_content": self._top_content(),
-                "rising": self._rising(now),
-                "highlight_heatmap": self._highlight_heatmap(),
-                "most_loved": self._most_loved(),
-                "hearts_by_kind": self._hearts_by_kind(),
-                "plan_funnel": self._plan_funnel(),
-                # Nothing to count before anyone reads: skip the hubs' queries.
-                "young_readers": self._young_readers() if overview["readers"] else [],
-                "by_language": self._by_language(),
-                "weekly_active": weekly_active(now, self.WEEKS),
-                "events": self._events(now),
-                "cohorts": retention_cohorts(now),
-                "hours": reading_hours(now),
-                # The tiles' lines; none for the empty state, which shows no tiles.
-                "trends": pulse_trends(
-                    now,
-                    self.WEEKS,
-                    readers=overview["readers"],
-                    users=overview["total_users"],
-                )
-                if overview["readers"]
-                else None,
-            }
-        )
+        return {
+            "computed_at": now.isoformat(),
+            "overview": overview,
+            "period": self._period(
+                now, range_key, days, active=(active["range"], active.get("range_prev"))
+            ),
+            "time": self._reading_time(now, days),
+            "top_content": self._top_content(),
+            "rising": self._rising(now),
+            "highlight_heatmap": self._highlight_heatmap(),
+            "most_loved": self._most_loved(),
+            "hearts_by_kind": self._hearts_by_kind(),
+            "plan_funnel": self._plan_funnel(),
+            # Nothing to count before anyone reads: skip the hubs' queries.
+            "young_readers": self._young_readers() if overview["readers"] else [],
+            "by_language": self._by_language(),
+            "weekly_active": weekly_active(now, self.WEEKS),
+            "events": self._events(now),
+            "cohorts": retention_cohorts(now),
+            "hours": reading_hours(now),
+            # The tiles' lines; none for the empty state, which shows no tiles.
+            "trends": pulse_trends(
+                now,
+                self.WEEKS,
+                readers=overview["readers"],
+                users=overview["total_users"],
+            )
+            if overview["readers"]
+            else None,
+        }
 
     #: The page's date range (``?range=``): its days, None for all time. It
     #: drives the figures that are about a PERIOD (the pulse's period tiles and

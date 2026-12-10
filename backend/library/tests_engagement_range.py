@@ -91,3 +91,38 @@ class EngagementRangeTests(TestCase):
 
     def test_when_people_read_keeps_its_own_window(self):
         self.assertEqual(self._get("7d")["hours"]["days"], self._get("all")["hours"]["days"])
+
+
+@override_settings(
+    DEBUG=True,
+    CACHES={
+        "default": {"BACKEND": "django.core.cache.backends.locmem.LocMemCache"},
+        "admin": {"BACKEND": "django.core.cache.backends.locmem.LocMemCache", "LOCATION": "e"},
+    },
+)
+class EngagementCacheTests(TestCase):
+    """One range's figures are reused for a few minutes; Refresh recomputes, and
+    each range keeps its own copy."""
+
+    def setUp(self):
+        from django.core.cache import caches
+
+        caches["admin"].clear()
+        self.client = APIClient()
+
+    def _at(self, query=""):
+        res = self.client.get("/api/admin/engagement/" + query)
+        self.assertEqual(res.status_code, 200)
+        return res.data["computed_at"]
+
+    def test_a_second_request_reuses_the_figures(self):
+        self.assertEqual(self._at(), self._at())
+
+    def test_refresh_recomputes(self):
+        first = self._at()
+        self.assertNotEqual(first, self._at("?refresh=1"))
+
+    def test_each_range_has_its_own_copy(self):
+        week = self._at("?range=7d")
+        self.assertEqual(self._at("?range=7d"), week)
+        self.assertNotEqual(self._at("?range=all"), week)
