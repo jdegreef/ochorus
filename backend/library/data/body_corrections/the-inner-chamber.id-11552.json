@@ -1,0 +1,645 @@
+{
+ "why": "Extraction and editing slips in The Inner Chamber found while translating it to Indonesian (job #11552): the opening quotation mark lost from most chapter epigraphs (and the closing one lost or turned the wrong way on several), sentences printed twice (ch07, ch13, ch16) and phrases doubled (ch10, ch11, ch36), Ephesians labels one chapter out in ch31 (3. 22 / 4. 4-9 / 5. 4-6 for 2:22, 3:4-9, 4:4-6), garbled citations in ch05 ((17.4:11), Deuteronomy '19:26' for 9:26), OCR misreadings (carnal/cardinal, notation/notion, written/wrought, use/us, offer/officer, something/sometimes, though/through, to gain/again, world/Word), dropped or stray words, hyphens standing for dashes, missing spaces and full stops, closing marks printed as two apostrophes, lost capitals for God, and George Mueller's umlaut.",
+ "replacements": [
+  [
+   "<p>LORD, in the morning you hear my voice; ",
+   "<p>“LORD, in the morning you hear my voice; "
+  ],
+  [
+   "<p>But when you pray, go into your room and",
+   "<p>“But when you pray, go into your room and"
+  ],
+  [
+   "<p>But when you fast, anoint your head and ",
+   "<p>“But when you fast, anoint your head and "
+  ],
+  [
+   "<p>And we also thank God constantly for thi",
+   "<p>“And we also thank God constantly for thi"
+  ],
+  [
+   "<p>But Jesus said, ‘Blessed rather are thos",
+   "<p>“But Jesus said, ‘Blessed rather are thos"
+  ],
+  [
+   "<p>But be doers of the word, and not hearer",
+   "<p>“But be doers of the word, and not hearer"
+  ],
+  [
+   "<p>If you know these things, blessed are yo",
+   "<p>“If you know these things, blessed are yo"
+  ],
+  [
+   "<p>And out of the ground the LORD God made ",
+   "<p>“And out of the ground the LORD God made "
+  ],
+  [
+   "<p>Trust in the LORD with all your heart, a",
+   "<p>“Trust in the LORD with all your heart, a"
+  ],
+  [
+   "<p>For as the heavens are higher than the e",
+   "<p>“For as the heavens are higher than the e"
+  ],
+  [
+   "<p>Blessed is the man who walks not in the ",
+   "<p>“Blessed is the man who walks not in the "
+  ],
+  [
+   "<p>I thank you, Father, Lord of heaven and ",
+   "<p>“I thank you, Father, Lord of heaven and "
+  ],
+  [
+   "<p>Take my yoke upon you, and learn from me",
+   "<p>“Take my yoke upon you, and learn from me"
+  ],
+  [
+   "<p>In the beginning was the Word, and the W",
+   "<p>“In the beginning was the Word, and the W"
+  ],
+  [
+   "<p>But his delight is in the law of the LOR",
+   "<p>“But his delight is in the law of the LOR"
+  ],
+  [
+   "<p>Set your minds on things that are above,",
+   "<p>“Set your minds on things that are above,"
+  ],
+  [
+   "<p>Your kingdom come, Your will be done, on",
+   "<p>“Your kingdom come, Your will be done, on"
+  ],
+  [
+   "<p>Your words were found, and I ate them, a",
+   "<p>“Your words were found, and I ate them, a"
+  ],
+  [
+   "<p>But know this, that if the master of the",
+   "<p>“But know this, that if the master of the"
+  ],
+  [
+   "<p>You fools! Did not he who made the outsi",
+   "<p>“You fools! Did not he who made the outsi"
+  ],
+  [
+   "<p>So we do not lose heart. Though our oute",
+   "<p>“So we do not lose heart. Though our oute"
+  ],
+  [
+   "<p>Do not lie to one another, seeing that y",
+   "<p>“Do not lie to one another, seeing that y"
+  ],
+  [
+   "<p>Sanctify them in the truth; your word is",
+   "<p>“Sanctify them in the truth; your word is"
+  ],
+  [
+   "<p>Oh how I love your law! It is my meditat",
+   "<p>“Oh how I love your law! It is my meditat"
+  ],
+  [
+   "<p>For this reason I bow my knees before th",
+   "<p>“For this reason I bow my knees before th"
+  ],
+  [
+   "<p>Abide in me, and I in you. As the branch",
+   "<p>“Abide in me, and I in you. As the branch"
+  ],
+  [
+   "<p>Perceiving then that they were about to ",
+   "<p>“Perceiving then that they were about to "
+  ],
+  [
+   "<p>The fruit of the righteous is a tree of ",
+   "<p>“The fruit of the righteous is a tree of "
+  ],
+  [
+   "<p>So Delilah said to Samson, “Please tell ",
+   "<p>“So Delilah said to Samson, “Please tell "
+  ],
+  [
+   "<p>Therefore, confess your sins to one anot",
+   "<p>“Therefore, confess your sins to one anot"
+  ],
+  [
+   "<p>This is the blessing with which Moses the man of God blessed the people of Israel before his death _Deuteronomy 33:1 The man of God!",
+   "<p>“This is the blessing with which Moses the man of God blessed the people of Israel before his death.” — Deuteronomy 33:1. The man of God!"
+  ],
+  [
+   "make the inside also? ”Luke 11: 40.",
+   "make the inside also?” — Luke 11: 40."
+  ],
+  [
+   "being renewed day by day. 2 Corinthians 4:16.",
+   "being renewed day by day.” — 2 Corinthians 4:16."
+  ],
+  [
+   "being renewed day by day. 2 Corinthians 4: 16.",
+   "being renewed day by day.” — 2 Corinthians 4: 16."
+  ],
+  [
+   "my meditation all the day. “Psalms 119:97.",
+   "my meditation all the day.” — Psalms 119:97."
+  ],
+  [
+   "forever and ever. Amen. Ephesians 3: 14-21.",
+   "forever and ever. Amen.” — Ephesians 3: 14-21."
+  ],
+  [
+   "unless you abide in me. John 15: 4.",
+   "unless you abide in me.” — John 15: 4."
+  ],
+  [
+   "that one could subdue you. “Judges 16:6.",
+   "that one could subdue you.” — Judges 16:6."
+  ],
+  [
+   "to work every blessing of which it speaks What a change would come over our relation to God’s word and to the Morning watch if we really believed this simple truth. Let us begin our training for that ministry of the word which every believer must exercise, by proving its power in our own experience. Let us begin to seek this, quietly setting ourselves to learn the great faith lesson, the mighty power of God’s word.</p>",
+   "to work every blessing of which it speaks.</p>"
+  ],
+  [
+   "love God. It is only with the heart man believes. It is with all our hearts we are to seek, serve, and love God. It is only with the heart we can",
+   "love God. It is only with the heart we can"
+  ],
+  [
+   "reveals it to us. The first condition of obtaining this knowledge, is to accept the fact that God Himself reveals it to us.</p>",
+   "reveals it to us.</p>"
+  ],
+  [
+   "the delight of my heart” George Muller says",
+   "the delight of my heart.” George Müller says"
+  ],
+  [
+   "“The Renewing of the Mind.&#x27;&#x27;",
+   "“The Renewing of the Mind.”"
+  ],
+  [
+   "I will water it every moment These",
+   "I will water it every moment.” These"
+  ],
+  [
+   "between Christ and I",
+   "between Christ and me"
+  ],
+  [
+   "will find in the morning hour as the place",
+   "will find in the morning hour the place"
+  ],
+  [
+   "pleasing Him-this",
+   "pleasing Him—this"
+  ],
+  [
+   "Moses talked with them.Afterward, all the people of Israel came near, and he commanded them all that the LORD had spoken with him in Mount Sinai. 33. And when",
+   "Moses talked with them. Afterward, all the people of Israel came near, and he commanded them all that the LORD had spoken with him in Mount Sinai. And when"
+  ],
+  [
+   "or at least feel at ease in his company.",
+   "or at least feel ill at ease in his company."
+  ],
+  [
+   "company.When",
+   "company. When"
+  ],
+  [
+   "or has not the opportunity",
+   "or have not the opportunity"
+  ],
+  [
+   "get into the right disposition-the listening attitude",
+   "get into the right disposition—the listening attitude"
+  ],
+  [
+   "Moses’ prayers From his first call",
+   "Moses’ prayers. From his first call"
+  ],
+  [
+   "(17.4:11)",
+   "(17:4, 11)"
+  ],
+  [
+   "(9:18-20, 19:26)",
+   "(9:18-20, 26)"
+  ],
+  [
+   "the more natural and certainly becomes the assurance",
+   "the more natural and certain becomes the assurance"
+  ],
+  [
+   "This brings us to gain to the morning watch",
+   "This brings us again to the morning watch"
+  ],
+  [
+   "in the descent of God; the Holy Spirit into the hearts",
+   "in the descent of God the Holy Spirit into the hearts"
+  ],
+  [
+   "Moses the man of the world, and see",
+   "Moses the man of the Word, and see"
+  ],
+  [
+   "Moses; the man of prayer",
+   "Moses the man of prayer"
+  ],
+  [
+   "half of all i have",
+   "half of all I have"
+  ],
+  [
+   "through the Holy Spirit “It works",
+   "through the Holy Spirit. “It works"
+  ],
+  [
+   "slow, and seemingly feeble, and we do not believe",
+   "slow, and seemingly feeble, we do not believe"
+  ],
+  [
+   "As this carnal truth, each time is firmly grasped",
+   "As this cardinal truth is each time firmly grasped"
+  ],
+  [
+   "expresses his thought or purpose words",
+   "expresses his thought or purpose in words"
+  ],
+  [
+   "making God’s purpose His very own",
+   "making God’s purpose his very own"
+  ],
+  [
+   "And how terribly common, sight of multitudes",
+   "And how terribly common the sight of multitudes"
+  ],
+  [
+   "having special reference to private Bible reading-the hearing or reference to private Bible reading.The hearing or reading is regarded as a duty, and the performance of reading is regarded as a duty, the performance of which",
+   "having special reference to private Bible reading. The hearing or reading is regarded as a duty, the performance of which"
+  ],
+  [
+   "in the spirit in which I do my private Bible reading, in the determination with which I do my private Bible reading, in the determination with which I seek",
+   "in the spirit in which I do my private Bible reading, in the determination with which I seek"
+  ],
+  [
+   "abide in his love. (15:10)",
+   "abide in his love.” (15:10)"
+  ],
+  [
+   "the abode of the Father and the son in the heart",
+   "the abode of the Father and the Son in the heart"
+  ],
+  [
+   "that we shall learn to give to this truth, and learn to give it the same prominence",
+   "that we shall learn to give it the same prominence"
+  ],
+  [
+   "by notation or conception",
+   "by notion or conception"
+  ],
+  [
+   "If Adam had eaten the tree of life",
+   "If Adam had eaten of the tree of life"
+  ],
+  [
+   "knowledge— ”the fruit was to be desired to make one wise,”",
+   "knowledge—“the fruit was to be desired to make one wise,”"
+  ],
+  [
+   "the fear of the lord",
+   "the fear of the Lord"
+  ],
+  [
+   "in the two formers",
+   "in the two former"
+  ],
+  [
+   "except as it is written in him unceasingly",
+   "except as it is wrought in him unceasingly"
+  ],
+  [
+   "Trust not, wholly distrust, their own understanding.",
+   "Trust not, wholly distrust, your own understanding."
+  ],
+  [
+   "the words of God, as he understands them",
+   "the words of God, as He understands them"
+  ],
+  [
+   "not in what is brought into use",
+   "not in what is brought into us"
+  ],
+  [
+   "to hide the word we are engaged within the depth of the heart",
+   "to hide the word we are engaged with within the depth of the heart"
+  ],
+  [
+   "Let nothing less be your aim-that your meditation may be acceptable in His sight-part of the spiritual sacrifice",
+   "Let nothing less be your aim—that your meditation may be acceptable in His sight—part of the spiritual sacrifice"
+  ],
+  [
+   "those dispositions without teaching profits little",
+   "those dispositions without which teaching profits little"
+  ],
+  [
+   "in the right position-waiting for the father’s revelation",
+   "in the right position—waiting for the Father’s revelation"
+  ],
+  [
+   "“I am meek and lowly of heart is the one virtue",
+   "“I am meek and lowly of heart.” Meekness and lowliness of heart is the one virtue"
+  ],
+  [
+   "understand Scripture “Learn of Me",
+   "understand Scripture. “Learn of Me"
+  ],
+  [
+   "And how it is that",
+   "And how is it that"
+  ],
+  [
+   "following Him alone.They know",
+   "following Him alone. They know"
+  ],
+  [
+   "and you will find rest for your souls.</p>",
+   "and you will find rest for your souls.”</p>"
+  ],
+  [
+   "can make it live in you The next:",
+   "can make it live in you. The next:"
+  ],
+  [
+   "your joy-the life it brings",
+   "your joy—the life it brings"
+  ],
+  [
+   "And then, ask the father for the Holy Spirit",
+   "And then, ask the Father for the Holy Spirit"
+  ],
+  [
+   "a larger place? &#x27;&#x27;",
+   "a larger place?”"
+  ],
+  [
+   "to seek and expect nothing less-grace to live out",
+   "to seek and expect nothing less—grace to live out"
+  ],
+  [
+   "and yet say to God- I come to claim",
+   "and yet say to God—I come to claim"
+  ],
+  [
+   "what infinite importance it is if",
+   "of what infinite importance it is, if"
+  ],
+  [
+   "As that will form it",
+   "As that will formed it"
+  ],
+  [
+   "one way of conquering self-will-by death to it",
+   "one way of conquering self-will—by death to it"
+  ],
+  [
+   "how it the close union to Him",
+   "how it is the close union to Him"
+  ],
+  [
+   "I delight to do your will, O my God” The morning hour",
+   "I delight to do your will, O my God.” The morning hour"
+  ],
+  [
+   "Matthew 13:44 there we have the finding",
+   "Matthew 13:44. There we have the finding"
+  ],
+  [
+   "‘Your words were found” that was the first thing.",
+   "“Your words were found”—that was the first thing."
+  ],
+  [
+   "leaves nature very much unsanctified and spiritual",
+   "leaves nature very much unsanctified and unspiritual"
+  ],
+  [
+   "Leisure hours are the hinge on which true education turns” This great master",
+   "Leisure hours are the hinge on which true education turns.” This great master"
+  ],
+  [
+   "“the greatest difficulty with which we have to contend",
+   "“The greatest difficulty with which we have to contend"
+  ],
+  [
+   "throw many a young student back into his Christian life",
+   "throw many a young student back in his Christian life"
+  ],
+  [
+   "the danger, and safety from it, maybe put before the student",
+   "the danger, and safety from it, may be put before the student"
+  ],
+  [
+   "as unceasingly as though the sun He lightens the world",
+   "as unceasingly as through the sun He lightens the world"
+  ],
+  [
+   "Neither he, nor the world, nor you",
+   "Neither He, nor the world, nor you"
+  ],
+  [
+   "and a new spirit I will put within you.&#x27;&#x27;",
+   "and a new spirit I will put within you.”"
+  ],
+  [
+   "In all our religions the great danger",
+   "In all our religion the great danger"
+  ],
+  [
+   "after the Image of Him That Created Him Nothing less than the image",
+   "after the image of Him that created Him. Nothing less than the image"
+  ],
+  [
+   "after God in righteousness and holiness of truth.&#x27;&#x27;",
+   "after God in righteousness and holiness of truth."
+  ],
+  [
+   "“spiritual understanding&#x27;&#x27;",
+   "“spiritual understanding”"
+  ],
+  [
+   "‘Out of his heart will flow rivers of living water.”",
+   "‘Out of his heart will flow rivers of living water.’”"
+  ],
+  [
+   "“I am the truth.&#x27;&#x27;",
+   "“I am the truth.”"
+  ],
+  [
+   "are spirit and life.” giving the very substance",
+   "are spirit and life,” giving the very substance"
+  ],
+  [
+   "and is revealed in Him by the Spirit, and the Father would sanctify them",
+   "and is revealed in Him by the Spirit, the Father would sanctify them"
+  ],
+  [
+   "through His word which is truth-may be realized",
+   "through His word which is truth—may be realized"
+  ],
+  [
+   "It Is God, the Holy Father",
+   "It is God, the Holy Father"
+  ],
+  [
+   "or why not some free week, day, or hour? — In which you read it",
+   "or why not some free week, day, or hour?—in which you read it"
+  ],
+  [
+   "“according to your Word.&#x27;&#x27;",
+   "“according to your Word.”"
+  ],
+  [
+   "lead us To God",
+   "lead us to God"
+  ],
+  [
+   "3. 22. In him you also",
+   "2. 22. In him you also"
+  ],
+  [
+   "4. 4-9. when you read this",
+   "3. 4-9. When you read this"
+  ],
+  [
+   "5. 4-6. There is one body",
+   "4. 4-6. There is one body"
+  ],
+  [
+   "6. 10-18. finally, be strong",
+   "6. 10-18. Finally, be strong"
+  ],
+  [
+   "“according to the power at work within us&#x27;&#x27; So far, from",
+   "“according to the power at work within us.” So far from"
+  ],
+  [
+   "We need to combine the two truths-a deeply reverent",
+   "We need to combine the two truths—a deeply reverent"
+  ],
+  [
+   "the blessed work of being filled in with all the fullness of God",
+   "the blessed work of being filled with all the fullness of God"
+  ],
+  [
+   "walk-in newness of life",
+   "walk in newness of life"
+  ],
+  [
+   "The nature and character of Jesus Christ- His dispositions and affections, His power and glory-these",
+   "The nature and character of Jesus Christ—His dispositions and affections, His power and glory—these"
+  ],
+  [
+   "“Jesus withdrew again to the mountain by himself.” as Matthew also had written",
+   "“Jesus withdrew again to the mountain by himself,” as Matthew also had written"
+  ],
+  [
+   "When evening came, he was there alone” Christ felt",
+   "When evening came, he was there alone.” Christ felt"
+  ],
+  [
+   "Let us humble seek",
+   "Let us humbly seek"
+  ],
+  [
+   "of gathering all His powers or renewing the consciousness",
+   "of gathering all His powers, of renewing the consciousness"
+  ],
+  [
+   "His entire dependence on the father",
+   "His entire dependence on the Father"
+  ],
+  [
+   "It is something said that work is worship",
+   "It is sometimes said that work is worship"
+  ],
+  [
+   "bringing all His work, past and future, and put it before the Father",
+   "bringing all His work, past and future, and putting it before the Father"
+  ],
+  [
+   "When He said: “the Son can do nothing of Himself,” as I hear so I speak,”",
+   "When He said: “The Son can do nothing of Himself,” “As I hear, so I speak,”"
+  ],
+  [
+   "His going apart from a necessity",
+   "His going apart a necessity"
+  ],
+  [
+   "the secret of the life Christ on earth",
+   "the secret of the life of Christ on earth"
+  ],
+  [
+   "Of the life that He lives in us His Holy Spirit",
+   "Of the life that He lives in us by His Holy Spirit"
+  ],
+  [
+   "by H. W. Old-ham",
+   "by H. W. Oldham"
+  ],
+  [
+   "Involves close companionship",
+   "It involves close companionship"
+  ],
+  [
+   "may be borne in each of us",
+   "may be born in each of us"
+  ],
+  [
+   "efforts is put forth",
+   "efforts be put forth"
+  ],
+  [
+   "is-love seeking to save the lost",
+   "is—love seeking to save the lost"
+  ],
+  [
+   "cultivated in no other man by",
+   "cultivated in no other way than by"
+  ],
+  [
+   "with the Father and the son",
+   "with the Father and the Son"
+  ],
+  [
+   "an offer at the court of an earthly sovereign",
+   "an officer at the court of an earthly sovereign"
+  ],
+  [
+   "cease these complaints-he must know",
+   "cease these complaints—he must know"
+  ],
+  [
+   "the secret of his power in prayer in prayer the path",
+   "the secret of his power in prayer, the path"
+  ],
+  [
+   "Elijah lived with God Prayer is",
+   "Elijah lived with God. Prayer is"
+  ],
+  [
+   "He witnessed the people and their sins",
+   "He witnessed against the people and their sins"
+  ],
+  [
+   "will find in its new life in prayer",
+   "will find in it new life in prayer"
+  ],
+  [
+   "Redeeming Intercessor, whoever lives to pray",
+   "Redeeming Intercessor, who ever lives to pray"
+  ],
+  [
+   "We have ourselves to God",
+   "We have given ourselves to God"
+  ],
+  [
+   "Muller",
+   "Müller"
+  ]
+ ]
+}

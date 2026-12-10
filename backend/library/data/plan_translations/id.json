@@ -19,5 +19,26 @@
     "note": [
       "Three-book plan backed by the id editions of power-through-prayer (“Kuasa melalui Doa”, the title the id guide article uses), purpose-in-prayer (“Tujuan dalam Doa”) and necessity-of-prayer (“Pentingnya Doa”), as the id guide article names them. Ships with book jobs #11553/#11554/#11555 so seed_plans does not publish an English-titled card in Indonesian. The card echoes the three titles in lower case (kuasa, tujuan, pentingnya). AI-drafted."
     ]
+  },
+  "school-of-prayer-31-days": {
+    "title": "31 Hari di Sekolah Doa",
+    "description": "Sebulan bersama Andrew Murray di kaki satu-satunya Guru. Setiap hari membuka salah satu perkataan Yesus sendiri tentang doa, dari “Tuhan, ajarlah kami berdoa” sampai janji-janji pada malam terakhir, dan diakhiri dengan sebuah doa. Satu pelajaran sehari, sekitar sepuluh menit, menuju doa syafaat dan kehidupan yang penuh doa.",
+    "note": [
+      "Ships with book:school-of-prayer -> id (#11551). Quotes the id book title Bersama Kristus di Sekolah Doa (school-of-prayer.id) and OWB-id Luke 11:1 \"Tuhan, ajarlah kami berdoa\". AI-drafted."
+    ]
+  },
+  "the-inner-chamber-month": {
+    "title": "Sebulan di Kamar Doa",
+    "description": "Bangunlah kebiasaan harian berdoa dan membaca firman: tiga puluh enam pagi bersama Andrew Murray, satu bab setiap hari.",
+    "note": [
+      "Ships with book:the-inner-chamber -> id (#11552). Kamar Doa is the id title of the book itself (the-inner-chamber.id), already used by the waiting-on-god-guide.id link. AI-drafted."
+    ]
+  },
+  "week-of-prayer-for-unity": {
+    "title": "Pekan Doa untuk Kesatuan Umat Kristen",
+    "description": "Delapan hari berdoa bersama Andrew Murray, untuk pekan 18 sampai 25 Januari ketika umat Kristen di seluruh dunia berdoa bagi kesatuan yang dimohonkan Kristus: doa yang Dia ajarkan untuk kita doakan bersama, doa dan kasih, kuasa doa bersama, doa bagi para pekerja, Roh yang berdoa di dalam kita, Kristus Pengantara dan Imam Besar kita, dan pelayanan syafaat. Sekitar sepuluh menit sehari.",
+    "note": [
+      "Ships with book:school-of-prayer -> id (#11551): all eight days read Bersama Kristus di Sekolah Doa. AI-drafted."
+    ]
   }
 }

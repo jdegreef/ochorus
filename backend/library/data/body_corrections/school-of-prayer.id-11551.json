@@ -1,0 +1,85 @@
+{
+ "why": "Slips in Murray's With Christ in the School of Prayer found while translating it to Indonesian (job #11551): verb agreement (care/cares, hinder/hinders), a missing comma in Pearse's note and after 'No', 'with' for 'when' and 'these' for 'those' in the Blumhardt lesson, a question's word order, a missing 'that' and 'to', 'from' for 'with' death, pronouns capitalised for a child or for Mueller rather than God, the umlaut lost from George Mueller's name (the book's own spelling in Lesson 33's title), and miscitations: Matt. xxi. 20 for the image-and-superscription verse (xxii. 20), Luke xxi. 32 for 'I have prayed for thee' (xxii. 32), 2 Tim. ii. 7 for 'the man of God perfect' (iii. 17), John xvi. 23-26 for a quotation that ends in verse 27, 1 John iii. 18-21 for one that ends in verse 22, and a bare '(1 Peter)' for iii. 7.",
+ "replacements": [
+  [
+   "the love of such a Father care for all",
+   "the love of such a Father cares for all"
+  ],
+  [
+   "not because you are clever not because you are good",
+   "not because you are clever, not because you are good"
+  ],
+  [
+   "lawful though they be, still hinder the spirit",
+   "lawful though they be, still hinders the spirit"
+  ],
+  [
+   "(1 John iv. 20, iii. 18-21, 23.)",
+   "(1 John iv. 20, iii. 18-22, 23.)"
+  ],
+  [
+   "(1 Peter)",
+   "(1 Peter iii. 7)"
+  ],
+  [
+   "often, with letters came asking prayer",
+   "often, when letters came asking prayer"
+  ],
+  [
+   "There may be in these around us",
+   "There may be in those around us"
+  ],
+  [
+   "If so, how God can grant to prayer such mighty power?",
+   "If so, how can God grant to prayer such mighty power?"
+  ],
+  [
+   "Matt. xxi. 20",
+   "Matt. xxii. 20"
+  ],
+  [
+   "it is God’s word strengthens me",
+   "it is God’s word that strengthens me"
+  ],
+  [
+   "No Jesus Himself is with the Father",
+   "No, Jesus Himself is with the Father"
+  ],
+  [
+   "John xvi. 23-26",
+   "John xvi. 23-27"
+  ],
+  [
+   "Luke xxi. 32",
+   "Luke xxii. 32"
+  ],
+  [
+   "special circumstances in His life",
+   "special circumstances in his life"
+  ],
+  [
+   "the Holy Spirit should work this in Him",
+   "the Holy Spirit should work this in him"
+  ],
+  [
+   "2 Tim. ii. 7",
+   "2 Tim. iii. 17"
+  ],
+  [
+   "contact from death",
+   "contact with death"
+  ],
+  [
+   "besought His Heavenly Father",
+   "besought his Heavenly Father"
+  ],
+  [
+   "unfavourable appearances be shaken",
+   "unfavourable appearances to be shaken"
+  ],
+  [
+   "Muller",
+   "Müller"
+  ]
+ ]
+}

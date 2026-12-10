@@ -26412,6 +26412,36 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/orthodoxy": {
+			"ground": "cb836e5dacafbd230f6bddfecfaf45ab208db9c53a62631f6df02ee511f04c3d",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[137, 102, 463, 131]
+				],
+				"title": [
+					[109, 342, 491, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				294,
+				501
+			]
+		},
 		"id/pilgrims-progress": {
 			"ground": "5f3faef4904053dac43bc1854eb99606264b5c32d17ff247ac64e6b3c4c89011",
 			"style": "press",
@@ -26454,6 +26484,36 @@
 			"medallion": null,
 			"layout": "split/navy",
 			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/school-of-prayer": {
+			"ground": "cfd329d2e061fa11d0615c023e731a27cd2f00da988f5e1fdf589a399c33277c",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/the-inner-chamber": {
+			"ground": "660d63c29df5d625d3818b994594de6f3793f86913da7a239ad16bb4de848a5c",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
