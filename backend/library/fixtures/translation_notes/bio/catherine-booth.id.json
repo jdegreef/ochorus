@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "catherine-booth",
+ "language": "id",
+ "job_issue": 11717,
+ "references": [
+  {
+   "reference": "2 Corinthians 6:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  },
+  {
+   "reference": "2 Corinthians 12:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  }
+ ]
+}

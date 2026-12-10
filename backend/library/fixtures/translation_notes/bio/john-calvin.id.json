@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "john-calvin",
+ "language": "id",
+ "job_issue": 11719,
+ "note": [
+  "Calvin's dying “How long, O Lord” is uncited in the English; OWB-id's Psalm 13:1a “Berapa lama lagi, TUHAN?” is quoted (also the section heading)."
+ ],
+ "references": [
+  {
+   "reference": "Psalm 13:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  }
+ ]
+}

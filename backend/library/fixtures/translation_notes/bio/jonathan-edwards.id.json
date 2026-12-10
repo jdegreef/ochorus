@@ -1,0 +1,26 @@
+{
+ "kind": "bio",
+ "slug": "jonathan-edwards",
+ "language": "id",
+ "job_issue": 11714,
+ "note": [
+  "Edwards's sermon text (Deut 32:35, KJV 'Their foot shall slide in due time') takes OWB-id's clause “pada waktu kaki mereka tergelincir”; the Enfield cry (Acts 16:30) takes OWB-id's “apa yang harus saya lakukan supaya saya diselamatkan?”. 2 Corinthians 1:14 is named as the Farewell Sermon's text but not quoted."
+ ],
+ "references": [
+  {
+   "reference": "1 Timothy 1:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  },
+  {
+   "reference": "Deuteronomy 32:35b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  },
+  {
+   "reference": "Acts 16:30b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  }
+ ]
+}

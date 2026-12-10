@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "a-b-simpson",
+ "language": "id",
+ "job_issue": 11716,
+ "note": [
+  "The recited commission (KJV 'all power is given unto Me — go', no quote marks in the English) takes OWB-id's words: Matthew 28:18b then 28:19a's “pergilah”."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 28:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  },
+  {
+   "reference": "Matthew 28:19a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  }
+ ]
+}
