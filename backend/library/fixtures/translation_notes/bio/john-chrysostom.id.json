@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "john-chrysostom",
+ "language": "id",
+ "job_issue": 11720,
+ "note": [
+  "Chrysostom's letter to Cyriacus recites two verses inside his own sentences; both take OWB-id's words: “bumi adalah milik TUHAN” (Psalm 24:1a) and “Dengan telanjang aku keluar dari rahim ibuku” (Job 1:21a). The clause after it (“naked shall I leave this world”) is Chrysostom's own adaptation, not Job 1:21b, and is rendered as his prose. Isaiah (sawn asunder) and John the Baptist are allusions, not quotations."
+ ],
+ "references": [
+  {
+   "reference": "Psalm 24:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  },
+  {
+   "reference": "Job 1:21a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  }
+ ]
+}

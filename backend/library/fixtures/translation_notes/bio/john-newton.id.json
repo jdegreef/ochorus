@@ -1,0 +1,15 @@
+{
+ "kind": "bio",
+ "slug": "john-newton",
+ "language": "id",
+ "job_issue": 11721,
+ "note": [
+  "The saying attributed to Newton (“I am not what I ought to be, but by the grace of God I am what I am”) folds 1 Corinthians 15:10a into his own sentence. Its second half uses OWB-id's words (“kasih karunia Allahlah yang menjadikan aku seperti aku sekarang”), but the sentence as a whole is Newton's, so the row is self_rendered. “Amazing Grace” is the hymn's own wording, rendered fresh; its “was blind, but now I see” echoes John 9:25 but is not a quotation."
+ ],
+ "references": [
+  {
+   "reference": "1 Corinthians 15:10a",
+   "status": "self_rendered"
+  }
+ ]
+}
