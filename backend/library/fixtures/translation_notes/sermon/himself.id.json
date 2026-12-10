@@ -1,0 +1,87 @@
+{
+    "kind": "sermon",
+    "slug": "himself",
+    "language": "id",
+    "job_issue": 11638,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Matthew 8:17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 0
+        },
+        {
+            "reference": "1 Peter 2:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 0
+        },
+        {
+            "reference": "Matthew 13:43",
+            "status": "self_rendered",
+            "block_index": 1
+        },
+        {
+            "reference": "Ephesians 3:19",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 1
+        },
+        {
+            "reference": "Matthew 22:42",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 5
+        },
+        {
+            "reference": "1 Peter 5:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 5
+        },
+        {
+            "reference": "Mark 11:22",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 5
+        },
+        {
+            "reference": "Galatians 2:20",
+            "status": "self_rendered",
+            "block_index": 5
+        },
+        {
+            "reference": "Colossians 1:26",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 7
+        },
+        {
+            "reference": "Colossians 1:27",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 7
+        },
+        {
+            "reference": "1 Corinthians 1:30",
+            "status": "self_rendered",
+            "block_index": 10
+        },
+        {
+            "reference": "2 Corinthians 10:5",
+            "status": "self_rendered",
+            "block_index": 10
+        },
+        {
+            "reference": "Philippians 2:13",
+            "status": "self_rendered",
+            "block_index": 11
+        },
+        {
+            "reference": "Hebrews 6:19",
+            "status": "self_rendered",
+            "block_index": 32
+        }
+    ]
+}
