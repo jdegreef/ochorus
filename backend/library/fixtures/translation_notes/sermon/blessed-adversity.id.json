@@ -1,0 +1,155 @@
+{
+    "kind": "sermon",
+    "slug": "blessed-adversity",
+    "language": "id",
+    "job_issue": 11647,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Psalm 119:68",
+            "status": "self_rendered",
+            "block_index": 1
+        },
+        {
+            "reference": "Psalm 23:6",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 1
+        },
+        {
+            "reference": "Psalm 23:6",
+            "status": "self_rendered",
+            "block_index": 1
+        },
+        {
+            "reference": "Romans 8:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 2
+        },
+        {
+            "reference": "Romans 5:3-5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 2
+        },
+        {
+            "reference": "Job 1:21",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 5
+        },
+        {
+            "reference": "Job 1:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 6
+        },
+        {
+            "reference": "Job 2:3",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 6
+        },
+        {
+            "reference": "Philippians 4:4-7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 12
+        },
+        {
+            "reference": "Job 1:9",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 15
+        },
+        {
+            "reference": "Job 1:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 16
+        },
+        {
+            "reference": "Job 2:9",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 19
+        },
+        {
+            "reference": "Job 1:11",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 22
+        },
+        {
+            "reference": "Job 2:5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 22
+        },
+        {
+            "reference": "John 18:11",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 24
+        },
+        {
+            "reference": "Job 2:3a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 27
+        },
+        {
+            "reference": "Job 2:4",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 27
+        },
+        {
+            "reference": "Job 19:17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 29
+        },
+        {
+            "reference": "Job 42:5",
+            "status": "self_rendered",
+            "block_index": 32
+        },
+        {
+            "reference": "Job 42:6",
+            "status": "self_rendered",
+            "block_index": 32
+        },
+        {
+            "reference": "Psalm 30:5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 34
+        },
+        {
+            "reference": "Genesis 1:5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 34
+        },
+        {
+            "reference": "Ephesians 6:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 35
+        },
+        {
+            "reference": "Romans 8:31",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 36
+        },
+        {
+            "reference": "Romans 8:37",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 36
+        }
+    ]
+}
