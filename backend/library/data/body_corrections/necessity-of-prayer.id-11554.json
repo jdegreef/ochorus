@@ -1,0 +1,25 @@
+{
+ "why": "Typesetting slips in The Necessity of Prayer, found while translating it to Indonesian (job #11554): a dropped 'by', a comma for a full stop before a capital, KJV words misprinted in Matthew 21:20 ('alway' for 'away') and Psalm 119:103 ('taste' for 'mouth'), and a closing quotation mark set on the wrong side of a space.",
+ "replacements": [
+  [
+   "which election is rendered certain adding to faith",
+   "which election is rendered certain by adding to faith"
+  ],
+  [
+   "focussed upon the present, We must",
+   "focussed upon the present. We must"
+  ],
+  [
+   "How soon is the fig tree withered alway!",
+   "How soon is the fig tree withered away!"
+  ],
+  [
+   "sweeter than honey to my taste",
+   "sweeter than honey to my mouth"
+  ],
+  [
+   "\"To your tents, O Israel! \"The modern cry",
+   "\"To your tents, O Israel!\" The modern cry"
+  ]
+ ]
+}

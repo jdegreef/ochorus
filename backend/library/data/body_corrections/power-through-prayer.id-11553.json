@@ -1,0 +1,9 @@
+{
+ "why": "A dropped comma in Power Through Prayer ch14 ('to this, devout feeling'), found while translating it to Indonesian (job #11553).",
+ "replacements": [
+  [
+   "but to this devout feeling is indispensable in the speaker",
+   "but to this, devout feeling is indispensable in the speaker"
+  ]
+ ]
+}

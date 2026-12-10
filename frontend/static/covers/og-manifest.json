@@ -26397,6 +26397,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/necessity-of-prayer": {
+			"ground": "58ab452fb05b45a4572719abae7c89f73204212adbe5746dee9a947423f2241f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/pilgrims-progress": {
 			"ground": "5f3faef4904053dac43bc1854eb99606264b5c32d17ff247ac64e6b3c4c89011",
 			"style": "press",
@@ -26409,6 +26424,36 @@
 			"medallion": null,
 			"layout": "band/teal",
 			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/power-through-prayer": {
+			"ground": "3f4b2a5ba01ad518bad58b15866fbe0483fffd00cb2da08c75aa33377133cb10",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/purpose-in-prayer": {
+			"ground": "59f6892e6cf83bf8368cb917afa5b0dd7588aa36a68e241094df295c9cb482d7",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
 		},
