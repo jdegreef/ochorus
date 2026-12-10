@@ -1,0 +1,13 @@
+{
+ "why": "Slips in the English text of Calvin's sermon on 2 Timothy 3:16-17 found while translating it to Indonesian (job #11654): \"may he perfect\" for the verse's \"may be perfect\", and a full stop for the comma in \"he speaketh to us. and that we are bound to obey\".",
+ "replacements": [
+  [
+   "that the man of God may he perfect",
+   "that the man of God may be perfect"
+  ],
+  [
+   "he speaketh to us. and that we are bound",
+   "he speaketh to us, and that we are bound"
+  ]
+ ]
+}

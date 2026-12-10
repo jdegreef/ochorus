@@ -1,0 +1,17 @@
+{
+ "why": "Slips in the English text of Newton's sermon on Isaiah 9:6 found while translating it to Indonesian (job #11658): \"the He is\" for \"that He is\", \"of the themselves\" for \"of themselves\", and \"posses\" for \"possess\".",
+ "replacements": [
+  [
+   "if they did not know the He is the mighty God",
+   "if they did not know that He is the mighty God"
+  ],
+  [
+   "ignorant of God and of the themselves",
+   "ignorant of God and of themselves"
+  ],
+  [
+   "Can they be said to posses peace",
+   "Can they be said to possess peace"
+  ]
+ ]
+}
