@@ -564,17 +564,19 @@ export function verticalTitleFor(bookSlug: string, script: string | null): boole
 /**
  * Paintings whose scrim is a deep colour from the picture rather than black,
  * as the "r g b" of `--scrim-rgb` (`cover-type.css`). Gareth Evans' five
- * photographs, picked by the founder on 2026-12-06: a grey wash over a warm
- * photograph reads as mud. `covers.SCRIM_TINT` is the same table for the
- * contrast gate and the tuner, which measure through the tint; a fixture test
- * holds the two equal. Both renderers read this.
+ * photographs: a grey wash over a warm photograph reads as mud (founder,
+ * 2026-12-06), and since 2026-12-09 the colour is the rich one of his own
+ * photograph — the blue of the sky, the red of the hand — which his
+ * `PHOTO_FADE` below lays over the top of the picture. `covers.SCRIM_TINT` is
+ * the same table for the backend; a fixture test holds the two equal. Both
+ * renderers read this.
  */
 export const SCRIM_TINT: Record<string, string> = {
-	'feasting-at-the-table': '60 42 28',
-	'he-holds-my-tomorrows': '20 50 74',
-	'soar-like-the-eagle-3': '62 28 6',
-	'stepping-stones-2': '16 30 36',
-	'the-key-in-my-hand': '58 30 28'
+	'feasting-at-the-table': '92 52 22',
+	'he-holds-my-tomorrows': '16 70 118',
+	'soar-like-the-eagle-3': '150 62 8',
+	'stepping-stones-2': '22 74 88',
+	'the-key-in-my-hand': '128 52 50'
 };
 
 /** The colour of a painting's scrim, or null for the shared black. */
@@ -583,9 +585,9 @@ export function scrimTintFor(bookSlug: string): string | null {
 }
 
 /**
- * Covers mounted in a paper matte: a cream border in place of the hairline
- * frame, like a photograph in a mount (`.cover-plate.matte`). Gareth Evans'
- * photographs, picked with the tint above. Both renderers read this.
+ * Covers mounted in a matte: a white border in place of the hairline frame,
+ * like a photograph in a mount (`.cover-plate.matte`; cream until 2026-12-09).
+ * Gareth Evans' photographs, picked with the tint above. Both renderers read this.
  */
 export const COVER_MATTE: ReadonlySet<string> = new Set([
 	'feasting-at-the-table',
@@ -598,4 +600,32 @@ export const COVER_MATTE: ReadonlySet<string> = new Set([
 /** Is this book's painting mounted in a paper matte? */
 export function matteFor(bookSlug: string): boolean {
 	return COVER_MATTE.has(bookSlug);
+}
+
+/**
+ * Photographs worn bright: in place of the scrim and the band that follows the
+ * title, a fade in the scrim's colour (`SCRIM_TINT`) down from the top edge
+ * and a lighter one up from the foot, with the rest of the picture left clear;
+ * and a crisp offset shadow on the type in place of the wide halo
+ * (`.cover-plate.photo-fade` in `cover-type.css`). The number is how deep the
+ * fade is at the top edge — deeper over a pale picture.
+ *
+ * Gareth Evans' five photographs: style 30 of the 2026-12-09 mockups, picked by
+ * the founder over a version tuned to pass the contrast gate, which covered
+ * more of each photograph. KNOWINGLY EXEMPT from that gate
+ * (`covers.PHOTO_FADE`, the same table): white type here is not guaranteed
+ * AA on every pixel of every edition, and a longer translated title can run
+ * down over the bright part of the picture. Both renderers read this.
+ */
+export const PHOTO_FADE: Record<string, number> = {
+	'feasting-at-the-table': 0.55,
+	'he-holds-my-tomorrows': 0.55,
+	'soar-like-the-eagle-3': 0.8,
+	'stepping-stones-2': 0.55,
+	'the-key-in-my-hand': 0.74
+};
+
+/** How deep a bright photograph's top fade is, or null for the scrim. */
+export function photoFadeFor(bookSlug: string): number | null {
+	return PHOTO_FADE[bookSlug] ?? null;
 }

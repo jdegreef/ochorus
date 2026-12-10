@@ -77,6 +77,9 @@ export interface CoverCardBook {
 	tint?: string | null;
 	/** Mounted in a paper matte, from `coverStyles.matteFor`. */
 	matte?: boolean;
+	/** A bright photograph's top fade in place of the scrim, from
+	 *  `coverStyles.photoFadeFor`; null for the scrim. Framed paintings only. */
+	fade?: number | null;
 	/** A title set in small capitals, from `coverStyles.smallCapsFor`. */
 	caps?: boolean;
 	/** A Japanese title set vertically, from `coverStyles.verticalTitleFor`.
@@ -294,9 +297,13 @@ export function coverPlateMarkup(book: CoverCardBook, lockup: string): string {
 	// A paper matte in place of the hairline frame; framed paintings only, as in
 	// the component.
 	if (book.art && !book.layout && book.matte) classes.push('matte');
+	// A bright photograph's fade in place of the scrim; framed paintings only.
+	const fade = book.art && !book.layout && book.fade != null ? Number(book.fade) : null;
+	if (fade != null) classes.push('photo-fade');
 	const props = [
 		book.scrim != null ? `--scrim-strength: ${Number(book.scrim)}` : '',
-		book.tint ? `--scrim-rgb: ${escapeHtml(book.tint)}` : ''
+		book.tint ? `--scrim-rgb: ${escapeHtml(book.tint)}` : '',
+		fade != null ? `--fade: ${fade}` : ''
 	].filter(Boolean);
 	const style = book.art && props.length ? ` style="${props.join('; ')}"` : '';
 	return `<div class="${classes.join(' ')}"${style}>${coverTypeMarkup(book, lockup)}</div>`;

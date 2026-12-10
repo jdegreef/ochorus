@@ -55,6 +55,8 @@ let n = 0;
 for (const book of books) {
 	const groundBytes = readFileSync(resolve(STATIC, book.cover.replace(/^\//, '')));
 	if (!['framed', 'framed-top'].includes(made(book, groundBytes).layout)) continue;
+	// A bright photograph wears its own shadow, outside the gate (`PHOTO_FADE`).
+	if (book.fade != null) continue;
 	const html = coverPage(book, groundBytes);
 	const mask = await grey(page, MASK, html);
 	const { rows } = await measureInk(page);

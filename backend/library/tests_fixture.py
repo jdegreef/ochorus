@@ -2231,6 +2231,17 @@ class CoverAssetTests(SimpleTestCase):
         frontend = dict(re.findall(r"'([a-z0-9-]+)': '(\d+ \d+ \d+)'", block.group(1)))
         self.assertEqual(frontend, SCRIM_TINT, "covers.SCRIM_TINT and coverStyles.SCRIM_TINT disagree — change both")
 
+    def test_photo_fade_mirrors_the_frontend(self):
+        """`covers.PHOTO_FADE` is `coverStyles.PHOTO_FADE`: the gate and the
+        tuner skip exactly the paintings the page draws without a scrim."""
+        from library.covers import PHOTO_FADE
+
+        ts = (STATIC_DIR.parent / "src" / "lib" / "coverStyles.ts").read_text()
+        block = re.search(r"export const PHOTO_FADE[^{]*\{(.*?)\n\};", ts, re.S)
+        self.assertIsNotNone(block, "coverStyles.PHOTO_FADE is gone")
+        frontend = {k: float(v) for k, v in re.findall(r"'([a-z0-9-]+)': ([\d.]+)", block.group(1))}
+        self.assertEqual(frontend, PHOTO_FADE, "covers.PHOTO_FADE and coverStyles.PHOTO_FADE disagree — change both")
+
     def test_type_top_mirrors_the_frontend(self):
         """`covers.TYPE_TOP` is `coverLayouts.TYPE_TOP`, copied for the scrim.
 
@@ -2570,6 +2581,7 @@ class CoverAssetTests(SimpleTestCase):
         from library.art_lift import ART_LIFT
         from library.art_scrim import ART_SCRIM
         from library.covers import (
+            PHOTO_FADE,
             ground_lift,
             lifted,
             painting_contrast,
@@ -2590,6 +2602,17 @@ class CoverAssetTests(SimpleTestCase):
             # `test_dark_ink_grounds_carry_their_type` measures that ink).
             if path.stem not in editions:
                 continue
+            # AS THE PAGE DRAWS IT: brightened by its lift (`covers.ground_lift`),
+            # which is re-derived from the artwork here so a recrop cannot leave
+            # a painting lifted by a number measured on the picture it replaced.
+            image = Image.open(path).convert("RGB").resize((W, H), Image.LANCZOS)
+            lift = ART_LIFT.get(path.stem, 1.0)
+            if ground_lift(image) != lift:
+                stale_lift.append(f"{path.stem}: table {lift:.2f}, artwork {ground_lift(image):.2f}")
+            # A bright photograph wears a fade, not the scrim, and is outside
+            # this gate by the founder's choice (`covers.PHOTO_FADE`).
+            if path.stem in PHOTO_FADE:
+                continue
             # AT ITS OWN STRENGTH, which is the thing being checked. A painting
             # with no entry falls back to the full scrim — the safe end, and what
             # every painting carried before the table existed — but it is still
@@ -2602,13 +2625,6 @@ class CoverAssetTests(SimpleTestCase):
             # used to measure the byline and the title and stop; the subtitle
             # and the brandmark were not measured at all, and 36 of 38 paintings
             # were under 4.5:1 under the subtitle.
-            # AS THE PAGE DRAWS IT: brightened by its lift (`covers.ground_lift`),
-            # which is re-derived from the artwork here so a recrop cannot leave
-            # a painting lifted by a number measured on the picture it replaced.
-            image = Image.open(path).convert("RGB").resize((W, H), Image.LANCZOS)
-            lift = ART_LIFT.get(path.stem, 1.0)
-            if ground_lift(image) != lift:
-                stale_lift.append(f"{path.stem}: table {lift:.2f}, artwork {ground_lift(image):.2f}")
             bad = [
                 f"{name} {got:.2f}:1 on {key} (needs {bar})"
                 for name, (got, bar, key) in painting_contrast(
