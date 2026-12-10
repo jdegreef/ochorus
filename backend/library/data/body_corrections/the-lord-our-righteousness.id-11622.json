@@ -1,0 +1,9 @@
+{
+ "why": "Slip in the English The Lord Our Righteousness found while translating it to Indonesian (job #11622): \"as though he was sufficient\" drops its \"not\" — the argument (joining the saints' intercession to Christ's) and the next paragraph's parallel \"as though his intercession was not sufficient\" both need it.",
+ "replacements": [
+  [
+   "as though he was sufficient.",
+   "as though he was not sufficient."
+  ]
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "why": "Slips in the English Intercession Every Christian's Duty found while translating it to Indonesian (job #11623): adjacent italic runs with no space between them, so the headings read \"OurFriends\" and \"OurEnemies\".",
+ "replacements": [
+  [
+   "<i>Our</i><i>Friends</i>",
+   "<i>Our</i> <i>Friends</i>"
+  ],
+  [
+   "<i>Our</i><i>Enemies</i>",
+   "<i>Our</i> <i>Enemies</i>"
+  ]
+ ]
+}
