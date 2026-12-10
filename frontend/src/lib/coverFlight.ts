@@ -1,5 +1,5 @@
 import type { OnNavigate } from '@sveltejs/kit';
-import { canViewTransition } from './crossfade';
+import { canViewTransition, ignoreSkip } from './crossfade';
 import { isPlainPrimaryClick } from './plainClick';
 
 /**
@@ -91,6 +91,7 @@ export function flyCover(nav: OnNavigate): Promise<void> | void {
 			landing.style.viewTransitionName = COVER_NAME;
 			await ready(landing.querySelector('img'));
 		});
+		ignoreSkip(t);
 		t.finished.then(clear, clear);
 	});
 }

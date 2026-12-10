@@ -16,7 +16,20 @@ export function crossfade(change: () => void): void {
 		change();
 		return;
 	}
-	document.startViewTransition(change);
+	ignoreSkip(document.startViewTransition(change));
+}
+
+/**
+ * Keep a skipped transition from reaching Sentry. Chrome aborts a running
+ * transition when the viewport changes size (a phone's address bar sliding
+ * away, the keyboard opening, a rotation) and rejects its `ready` promise with
+ * "InvalidStateError: … Viewport size changed". The page change itself has
+ * already happened; only the animation is lost, so the rejection is noise —
+ * but left unhandled it fires `unhandledrejection` and is reported as an
+ * error. Every `startViewTransition` call on the site goes through this.
+ */
+export function ignoreSkip(t: ViewTransition | undefined): void {
+	t?.ready?.catch(() => {});
 }
 
 /** Whether a view transition may run now: the browser has the API, the tab is

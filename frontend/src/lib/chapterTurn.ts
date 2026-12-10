@@ -1,5 +1,5 @@
 import type { OnNavigate } from '@sveltejs/kit';
-import { canViewTransition } from './crossfade';
+import { canViewTransition, ignoreSkip } from './crossfade';
 
 /**
  * A gentle slide between neighbouring chapters (beauty review #53): Next
@@ -64,6 +64,7 @@ export function turnChapter(nav: OnNavigate): Promise<void> | void {
 				next.style.viewTransitionName = NAME;
 			}
 		});
+		ignoreSkip(t);
 		t.finished.then(clear, clear);
 	});
 }
