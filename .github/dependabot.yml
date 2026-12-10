@@ -44,6 +44,13 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "@sveltejs/adapter-static"
         update-types: ["version-update:semver-major"]
+      # Capacitor 9 is a native-app migration, not a bump: every @capacitor/*
+      # package must move together (android/ios peer core ^9.1), and it needs
+      # Node 24, AGP 9 + Gradle 9, Android minSdk 26 / compileSdk 37, Xcode 27,
+      # iOS 16 and a SwiftUI entry point. Held until an app release is planned
+      # around it (founder decision, 2026-12-10); v8 minor/patch still flow.
+      - dependency-name: "@capacitor/*"
+        update-types: ["version-update:semver-major"]
 
   # The CI / prerender-audit workflows' own action versions.
   # The API image's base and the pinned uv binary (backend/Dockerfile).
