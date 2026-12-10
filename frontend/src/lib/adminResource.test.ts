@@ -239,3 +239,37 @@ describe('AdminResource remembers the last admin response', () => {
 		}
 	});
 });
+
+describe('prefetchAdmin', () => {
+	it('warms the next visit: the page opens on the prefetched answer', async () => {
+		const { apiFetch } = await import('./api');
+		const { auth } = await import('./auth.svelte');
+		const { forgetRemembered, prefetchAdmin } = await import('./adminResource.svelte');
+		forgetRemembered();
+		const signedIn = auth.user;
+		auth.user = { email: 'admin@example.org' };
+		vi.stubGlobal(
+			'fetch',
+			vi.fn(
+				async () =>
+					new Response('{"n":7}', { status: 200, headers: { 'Content-Type': 'application/json' } })
+			)
+		);
+		try {
+			prefetchAdmin(() => apiFetch('/api/admin/prefetch-test/'));
+			await settle();
+			await settle();
+			vi.stubGlobal(
+				'fetch',
+				vi.fn(() => new Promise<never>(() => {}))
+			);
+			const page = new AdminResource(() => apiFetch('/api/admin/prefetch-test/'), 'fallback');
+			void page.load();
+			expect(page.data).toEqual({ n: 7 });
+		} finally {
+			vi.unstubAllGlobals();
+			auth.user = signedIn;
+			forgetRemembered();
+		}
+	});
+});
