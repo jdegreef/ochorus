@@ -1,0 +1,245 @@
+{
+ "kind": "book",
+ "slug": "gospel-of-matthew",
+ "language": "hi",
+ "job_issue": 10830,
+ "note": [
+  "The Bible text is OWB-hi, built by build_owb_book --language hi at OWB commit dd985639e184. These rows cover the Ochorus introduction (chapter 1) and conclusion (chapter 30): block quotations are {{OWB:...}} placeholders filled by the build, inline quotations are OWB-hi spans."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 1:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 7:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 11:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 13:53",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 5:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 1:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 4:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 2:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 3:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 4:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 13:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 13:52",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 5:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 5:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 5:48",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 7:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 1:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 18:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 10:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 1:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 15:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 27:54",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 16:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 27:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 27:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 26:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 28:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 26:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 12:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 5:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 5:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 6:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 27:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 25:40",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 30
+  },
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 30
+  },
+  {
+   "reference": "Matthew 16:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 30
+  },
+  {
+   "reference": "Matthew 28:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 30
+  }
+ ]
+}

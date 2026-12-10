@@ -23791,6 +23791,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"hi/gospel-of-matthew": {
+			"ground": "b9092f0b4e2b8b8917798821185882dc64cfe4f541af72648cb6cfc257ecb38a",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "8e37c1f5d6ffd02796d2e3bbf541e217746169445ab4c2468fa263a04b92a19a",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/grace-abounding": {
 			"ground": "969798198315903168d015f5a981175c0bae1071dad83934d3f59029c37b14a4",
 			"style": "press",
@@ -24743,6 +24758,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/real-questions-1": {
+			"ground": "6134e8057761d079d8dac91f398f71abe2f4b52ca483d8a3be84628dbdd5e8b5",
+			"style": "originals",
+			"volume": "1",
+			"script": "devanagari",
+			"fonts": "8e37c1f5d6ffd02796d2e3bbf541e217746169445ab4c2468fa263a04b92a19a",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "notebook/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"hi/religious-experience-and-journal": {
 			"ground": "22b96299a4ebf43205bd159fb6470a67a249186cecc126e2f6bd25e64356fe2f",
 			"style": "enlightenment",
@@ -25510,6 +25540,21 @@
 				272,
 				527
 			]
+		},
+		"hi/the-prayers-jesus-learned": {
+			"ground": "3950a7484c5b1cbc3c9dafe06307821da684b686f28504634e3efd20fc735da5",
+			"style": "originals",
+			"volume": "1",
+			"script": "devanagari",
+			"fonts": "8e37c1f5d6ffd02796d2e3bbf541e217746169445ab4c2468fa263a04b92a19a",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "spine/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"hi/the-pursuit-of-god": {
 			"ground": "adf11ad5217a1b5d29bcd8db31d11bce41ac92343cee82588dcd407c092b4a87",
