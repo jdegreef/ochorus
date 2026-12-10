@@ -27002,6 +27002,21 @@
 				283
 			]
 		},
+		"ja/fire-against-the-dark": {
+			"ground": "059856d60e832aa32bc11209a29010b06fd491a67ae589d1d7cdb363fe483439",
+			"style": "young",
+			"volume": "1",
+			"script": "japanese",
+			"fonts": "7477a46227e46496cb29891c27a82849e8acd9e55432d6056bf76fcfdb44c627",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fantasy/ochre",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/first-epistle-of-clement": {
 			"ground": "54eb4cb3b25520e5bb8ae28642a747196c235299cba18035f204edcdd918d9ac",
 			"style": "inscriptional",
@@ -27452,6 +27467,45 @@
 			"middle": [
 				173,
 				479
+			]
+		},
+		"ja/key-teachings-of-r-a-torrey": {
+			"ground": "169b5114ffcc97583667b8ff25c3f7256106fba5ee7e3af6855c8a3e883e6497",
+			"style": "originals",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1e4a56535eaca4b90007509bc0e66d48728243a9529293c155cd44c8a7913a03",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[80, 176, 172, 239],
+					[172, 176, 263, 239],
+					[263, 176, 520, 239],
+					[171, 246, 326, 309],
+					[326, 246, 429, 309]
+				],
+				"subtitle": [
+					[78, 378, 189, 406],
+					[189, 378, 299, 406],
+					[299, 378, 522, 406]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				409
 			]
 		},
 		"ja/key-teachings-of-richard-baxter": {
@@ -28008,6 +28062,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/real-questions-1": {
+			"ground": "4f492bf237db37dd48aa17e6a2cfc7d020cd0840c1b2c931865fa2c7faa0be9b",
+			"style": "originals",
+			"volume": "1",
+			"script": "japanese",
+			"fonts": "a57d008dc7ca4163a41a6c7a84b9d9f617a6d779d60dec77d199c9dba0404a77",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "notebook/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"ja/religious-experience-and-journal": {
 			"ground": "dd54e9cdc637d9a307cfc00de2f6c44bd2a8b18583aa4278d8f109cb784d5bde",
 			"style": "enlightenment",
@@ -28385,6 +28454,21 @@
 			"medallion": null,
 			"layout": "storybook/oxblood",
 			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"ja/the-black-stair": {
+			"ground": "f8ee098559a58272fd34d1cb39c8358163393bc77da7a71e2b54f9fced431109",
+			"style": "young",
+			"volume": "2",
+			"script": "japanese",
+			"fonts": "b52f60076523922b661bd2116d655fed0a9f48ef1236cc086f68848dd12d8897",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fantasy/mauve",
+			"bar": 0.08,
 			"caps": false,
 			"sitemark": null
 		},
