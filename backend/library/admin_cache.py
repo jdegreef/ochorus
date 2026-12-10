@@ -35,6 +35,8 @@ RETRY_AFTER_FAILURE = 60
 KEEP_LAST_GOOD = 24 * 3600
 #: The dashboard stats' memo (``AdminStatsView``).
 STATS_MEMO = "admin-stats"
+#: The coverage matrix's memo (``AdminCoverageView``).
+COVERAGE_MEMO = "admin-coverage"
 
 #: Held in place of a value when a fetch failed with nothing to fall back on.
 _FAILED = "__fetch_failed__"
@@ -102,7 +104,7 @@ def forget(key: str) -> None:
 @receiver(post_save, sender="library.Language")
 @receiver(post_delete, sender="library.Language")
 def _drop_stats_memo(**_kwargs) -> None:
-    """The dashboard stats list every registry row, and a language write doesn't
+    """The dashboard stats (and the coverage matrix's columns) list every registry row, and a language write doesn't
     move the content revision their memo is keyed on — so drop it on every
     write (the admin's add/rename, a shell, a seed). Connected from
     ``LibraryConfig.ready``; kept here, not in ``languages``, so the reader's
@@ -110,3 +112,4 @@ def _drop_stats_memo(**_kwargs) -> None:
     from .invalidation import forget_cached
 
     forget_cached(ALIAS, STATS_MEMO)
+    forget_cached(ALIAS, COVERAGE_MEMO)

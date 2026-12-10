@@ -18,11 +18,11 @@ from accounts.models import AdminCapability, AdminVerb
 from accounts.permissions import requires
 
 from .. import translation_staleness
-from ..admin_cache import STATS_MEMO
+from ..admin_cache import COVERAGE_MEMO, STATS_MEMO
 from ..audit import AdminAudited
 from ..corrections import RETIRED_BOOKS
 from ..demand import reading_elsewhere
-from ..invalidation import revision_cached
+from ..invalidation import forget_cached, revision_cached
 from ..languages import known_codes
 from ..models import (
     AdminAction,
@@ -639,7 +639,24 @@ class AdminCoverageView(APIView):
     """
 
 
+    #: The memo's bound: what the content revision can't see — reader counts,
+    #: zero-result searches, a raw edit — is at most this old. ``?refresh=1``
+    #: recomputes now.
+    CACHE_SECONDS = 300
+
     def get(self, request):
+        # Every work × every language plus reader and search aggregates: the
+        # same answer until content changes, so memoised on the content
+        # revision like the dashboard stats. Mark-current and a language write
+        # drop it (they don't move the revision).
+        refresh = request.query_params.get("refresh") in ("1", "true", "yes")
+        return Response(
+            revision_cached(
+                "admin", COVERAGE_MEMO, self._compute, timeout=self.CACHE_SECONDS, refresh=refresh
+            )
+        )
+
+    def _compute(self) -> dict:
         codes = self._language_codes()
         # A column is only a translation target when it's a registered language
         # (a Book/Sermon can carry a language code the translation registry never
@@ -652,41 +669,40 @@ class AdminCoverageView(APIView):
         # (library.demand): the per-cell demand behind a gap. The reading signal
         # only; the search one runs real searches, too slow for every column.
         wanted = reading_elsewhere([c for c in codes if c in registry])
-        return Response(
-            {
-                "languages": [
-                    {
-                        **_language_entry(c),
-                        "queueable": c != "en" and c in registry,
-                        # Reader demand this language isn't answering — a hint for
-                        # which column to translate into next.
-                        "unmet_searches": unmet.get(c, 0),
-                    }
-                    for c in codes
-                ],
-                "books": _with_asking(
-                    _with_stale(self._with_readers(self._book_rows(), "book"), "book"),
-                    "book",
-                    wanted,
-                ),
-                "sermons": _with_asking(
-                    _with_stale(self._with_readers(self._sermon_rows(), "sermon"), "sermon"),
-                    "sermon",
-                    wanted,
-                ),
-                "plans": self._with_readers(self._plan_rows(), "plan"),
-                # Bios carry `stale` from AuthorTranslation.source_stale (_bio_rows).
-                "bios": self._with_readers(self._bio_rows(), "bio"),
-                # Articles have no reading-layer rows, so no reader counts.
-                "articles": _with_asking(
-                    _with_stale(self._article_rows(), "article"), "article", wanted
-                ),
-                # The series the Books matrix can be narrowed to (each book row
-                # carries its `series`), so a whole series' gaps in one language
-                # queue as that column's "queue all".
-                "series": list(Series.objects.values("slug", "title")),
-            }
-        )
+        return {
+            "computed_at": timezone.now().isoformat(),
+            "languages": [
+                {
+                    **_language_entry(c),
+                    "queueable": c != "en" and c in registry,
+                    # Reader demand this language isn't answering — a hint for
+                    # which column to translate into next.
+                    "unmet_searches": unmet.get(c, 0),
+                }
+                for c in codes
+            ],
+            "books": _with_asking(
+                _with_stale(self._with_readers(self._book_rows(), "book"), "book"),
+                "book",
+                wanted,
+            ),
+            "sermons": _with_asking(
+                _with_stale(self._with_readers(self._sermon_rows(), "sermon"), "sermon"),
+                "sermon",
+                wanted,
+            ),
+            "plans": self._with_readers(self._plan_rows(), "plan"),
+            # Bios carry `stale` from AuthorTranslation.source_stale (_bio_rows).
+            "bios": self._with_readers(self._bio_rows(), "bio"),
+            # Articles have no reading-layer rows, so no reader counts.
+            "articles": _with_asking(
+                _with_stale(self._article_rows(), "article"), "article", wanted
+            ),
+            # The series the Books matrix can be narrowed to (each book row
+            # carries its `series`), so a whole series' gaps in one language
+            # queue as that column's "queue all".
+            "series": list(Series.objects.values("slug", "title")),
+        }
 
     def _with_readers(self, rows: list[dict], kind: str) -> list[dict]:
         """Stamp each row with ``readers`` — distinct signed-in readers of the work
@@ -884,5 +900,6 @@ class AdminTranslationMarkCurrentView(AdminAudited, APIView):
             )
         if not translation_staleness.mark_current(kind, slug, language):
             return Response({"detail": "No such translation of an English edition."}, status=404)
+        forget_cached("admin", COVERAGE_MEMO)  # its ↻ flags read the baseline just moved
         return Response({"ok": True})
 
