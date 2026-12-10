@@ -56,6 +56,7 @@ sys.path.insert(0, str(BACKEND))
 
 from library.content_fixtures import book_editions  # noqa: E402
 from library.covers import (  # noqa: E402
+    PHOTO_FADE,
     SCRIM_MAX,
     H,
     W,
@@ -148,6 +149,11 @@ def main() -> int:
             lifts[path.stem] = lift
         else:
             lifts.pop(path.stem, None)
+        # A bright photograph wears a fade, not the scrim (`covers.PHOTO_FADE`):
+        # there is no strength to tune, and the gate does not measure it.
+        if path.stem in PHOTO_FADE:
+            table.pop(path.stem, None)
+            continue
         strength, got = needed(image, path.stem, editions[path.stem])
         if strength is None:
             short = "; ".join(

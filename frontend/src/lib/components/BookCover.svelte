@@ -22,6 +22,7 @@
 		coverStyleFor,
 		coverVolume,
 		matteFor,
+		photoFadeFor,
 		scriptOf,
 		scrimTintFor,
 		siteMarkFor,
@@ -315,7 +316,8 @@
 	const plateStyle = $derived(
 		[
 			`--scrim-strength: ${scrimStrength(book.slug)}`,
-			scrimTintFor(book.slug) && `--scrim-rgb: ${scrimTintFor(book.slug)}`
+			scrimTintFor(book.slug) && `--scrim-rgb: ${scrimTintFor(book.slug)}`,
+			!layout && photoFadeFor(book.slug) != null && `--fade: ${photoFadeFor(book.slug)}`
 		]
 			.filter(Boolean)
 			.join('; ')
@@ -477,7 +479,8 @@
 					book.subtitle && 'has-subtitle',
 					isArt && inkDarkFor(book.slug, layout) && 'ink-dark',
 					layout && ['has-layout', `cover-layout-${layout.layout}`, `cover-hue-${layout.hue}`],
-					isArt && !layout && matteFor(book.slug) && 'matte'
+					isArt && !layout && matteFor(book.slug) && 'matte',
+					isArt && !layout && photoFadeFor(book.slug) != null && 'photo-fade'
 				]}
 				style={isArt ? plateStyle : undefined}
 				role="img"

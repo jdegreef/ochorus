@@ -134,6 +134,7 @@ import {
 	siteMarkFor,
 	smallCapsFor,
 	matteFor,
+	photoFadeFor,
 	scrimTintFor,
 	verticalTitleFor
 } from '../src/lib/coverStyles.ts';
@@ -352,6 +353,8 @@ function needTwins() {
 		.map((b) => ({ ...b, caps: smallCapsFor(b.slug) }))
 		// A scrim in the picture's own colour, and a paper matte — the component's calls.
 		.map((b) => ({ ...b, tint: b.art ? scrimTintFor(b.slug) : null, matte: b.art && !b.layout && matteFor(b.slug) }))
+		// A bright photograph's fade in place of the scrim — the component's call.
+		.map((b) => ({ ...b, fade: b.art && !b.layout ? photoFadeFor(b.slug) : null }))
 		// A Japanese title set down the cover — the component's call.
 		.map((b) => ({ ...b, vertical: b.art && !b.layout && verticalTitleFor(b.slug, b.script) }))
 		.filter((b) => hasTwin(b.cover));
@@ -776,6 +779,7 @@ html,body{margin:0}
 			dark: book.dark,
 			tint: book.tint,
 			matte: book.matte,
+			fade: book.fade,
 			caps: book.caps,
 			vertical: book.vertical,
 			sitemark: book.sitemark
@@ -965,6 +969,7 @@ function made(book, groundBytes) {
 		// The same for a tinted scrim and a paper matte (`coverStyles`).
 		...(book.tint ? { tint: book.tint } : {}),
 		...(book.matte ? { matte: true } : {}),
+		...(book.fade != null ? { fade: book.fade } : {}),
 		sitemark: book.sitemark
 	};
 }

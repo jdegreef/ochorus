@@ -82,7 +82,14 @@ from pathlib import Path
 BACKEND = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BACKEND))
 
-from PIL import Image, ImageChops, ImageFilter, ImageMath, ImageOps  # noqa: E402
+from PIL import (  # noqa: E402
+    Image,
+    ImageChops,
+    ImageEnhance,
+    ImageFilter,
+    ImageMath,
+    ImageOps,
+)
 
 # `H`/`W` are the plate's canvas — imported rather than restated, because every
 # other cover tool derives its geometry from that pair and a private copy here
@@ -244,6 +251,14 @@ def derived_ground(source: Path, cut: Ground):
         ground = ground.crop((left, top, left + cw, top + ch)).resize((W, H), Image.LANCZOS)
     for pool in cut.glow:
         ground = glowing(ground, *pool)
+    if cut.grade:
+        # Last, at the final size, so the sharpening is of the pixels a reader
+        # sees rather than of a band about to be enlarged again.
+        brightness, saturation, contrast = cut.grade
+        ground = ImageEnhance.Brightness(ground).enhance(brightness)
+        ground = ImageEnhance.Color(ground).enhance(saturation)
+        ground = ImageEnhance.Contrast(ground).enhance(contrast)
+        ground = ground.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
     return ground
 
 

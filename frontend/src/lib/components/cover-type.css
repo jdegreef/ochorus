@@ -337,17 +337,53 @@
 	inset: 0;
 }
 
-/* A PAPER MATTE (`coverStyles.matteFor`): the photograph mounted in a cream
-   border, the site's paper, in place of the hairline frame — above the scrim
-   and the picture, below nothing that matters: the type sits well inside it. */
+/* A MATTE (`coverStyles.matteFor`): the photograph mounted in a white border,
+   like a print, in place of the hairline frame — above the scrim and the
+   picture, below nothing that matters: the type sits well inside it. Cream
+   (the site's paper) until 2026-12-09; white reads cleaner around a bright
+   photograph on the cream shelf. */
 .cover-plate.matte::after {
 	content: '';
 	position: absolute;
 	inset: 0;
 	pointer-events: none;
 	box-shadow:
-		inset 0 0 0 2.7cqw #f4eee2,
-		inset 0 0 0 calc(2.7cqw + 1px) rgb(60 40 20 / 0.18);
+		inset 0 0 0 3.6cqw #fff,
+		inset 0 0 0 calc(3.6cqw + 1px) rgb(0 0 0 / 0.12);
+}
+
+/* A BRIGHT PHOTOGRAPH (`coverStyles.photoFadeFor`): no scrim over the picture
+   and no band behind the title. A fade in the photograph's own colour
+   (`--scrim-rgb`) comes down from the top edge, `--fade` deep there, and is gone
+   by just past the middle; a lighter one rises behind the mark. The type takes
+   a crisp offset shadow, like print, in place of the wide halo.
+
+   OUTSIDE THE CONTRAST GATE, knowingly (founder's pick, 2026-12-09, see
+   `PHOTO_FADE`): `covers.painting_contrast` does not model this layer and does
+   not measure these books. The selectors also stay out of `coverHalo.HALO_SCOPE`
+   on purpose — the halo floor is measured over the gated books only. */
+.cover-plate.over-art.photo-fade::before {
+	opacity: 1;
+	background: linear-gradient(
+		180deg,
+		rgb(var(--scrim-rgb) / var(--fade)) 0%,
+		rgb(var(--scrim-rgb) / calc(var(--fade) * 0.85)) 30.8%,
+		rgb(var(--scrim-rgb) / calc(var(--fade) * 0.4)) 44%,
+		rgb(var(--scrim-rgb) / 0) 56%,
+		rgb(var(--scrim-rgb) / 0) 80%,
+		rgb(var(--scrim-rgb) / 0.38) 100%
+	);
+}
+.cover-plate.over-art.photo-fade .cover-type .middle::after {
+	display: none;
+}
+.cover-plate.over-art.photo-fade:not(.has-layout) .cover-type :is(.byline, .volume, .title, .edition, .subtitle) {
+	text-shadow:
+		0.25cqw 0.35cqw 0 rgb(0 0 0 / 0.55),
+		0 0 1.2cqw rgb(0 0 0 / 0.35);
+}
+.cover-plate.over-art.photo-fade:not(.has-layout) .cover-type .brandmark svg {
+	filter: drop-shadow(0.2cqw 0.3cqw 0 rgb(0 0 0 / 0.5));
 }
 .cover-plate.matte .cover-type::before {
 	display: none;

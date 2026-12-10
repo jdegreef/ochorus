@@ -253,6 +253,14 @@ class Ground(NamedTuple):
     #: same tuple): a light from the top and foot edges as well as one behind the
     #: title lets the photograph show between them.
     glow: tuple[tuple[float, float, float, float, float], ...] = ()
+    #: A last grade on the finished ground, as (brightness, saturation,
+    #: contrast) — `ImageEnhance` factors, 1.0 leaving each alone — followed by
+    #: an unsharp mask. For a photograph the founder found soft and hazy: these
+    #: are crops of 420-500px designed covers, enlarged, and they come out of
+    #: the crop flatter than the covers they were cut from (Gareth Evans' five,
+    #: style 30 of the 2026-12-09 mockups). The contrast gate measures the
+    #: graded file, so a brighter ground asks the scrim for what it needs.
+    grade: tuple[float, float, float] | None = None
     #: A closer crop of the finished ground, as (scale, x, y): magnified
     #: ``scale`` times and placed the way CSS's ``background-position`` places
     #: an oversized image — x and y 0-1, 0 the left or top edge, 1 the right or
@@ -359,10 +367,12 @@ DERIVED_GROUND: dict[str, Ground] = {
         Erase(0.36, 0.79, 0.64, 0.885, "light"),
     ),
         zoom=(1.5, 0.62, 1.0),
+        grade=(1.14, 1.28, 1.14),
         source="75428579274b21090f44604464e1608fa54321307892f01791ac7b1f46a28713",
     ),
     "he-holds-my-tomorrows": Ground(0.40, 0.915, 0.02, 1.10, sky=0.20, foot=0.04,
         zoom=(1.12, 0.5, 0.85),
+        grade=(1.08, 1.28, 1.14),
         source="ecc94170eec003af3df0a6cd7de73321f752a18120abba82b96f6e77c8eaf433",
     ),
     # Below the rule at 0.594 there is only 18% of the cover left, which at the
@@ -400,6 +410,7 @@ DERIVED_GROUND: dict[str, Ground] = {
     "stepping-stones-2": Ground(0.21, 0.92, 0.03, 1.15,
         erase=(Erase(0.18, 0.63, 0.80, 0.73, "light"),),
         zoom=(1.15, 0.5, 0.75),
+        grade=(1.10, 1.28, 1.14),
         source="f3564c524858961bbe55d4a7b900f70b88589a349ca8ad56f9b94ef92bce15da",
     ),
     "talks-to-the-farmer": Ground(0.48, 0.93, 0.09, 1.45,
@@ -426,6 +437,7 @@ DERIVED_GROUND: dict[str, Ground] = {
         Erase(0.19, 0.56, 0.79, 0.63),
         ),
         zoom=(1.6, 0.38, 0.0),
+        grade=(1.00, 1.28, 1.05),
         source="2db8925dd6782464cd895d241508324b7955d9678acf8f6afd33d4c4a5d2c107",
     ),
     "the-god-of-all-comfort": Ground(0.51, 0.93, 0.15, 1.10,
@@ -440,6 +452,7 @@ DERIVED_GROUND: dict[str, Ground] = {
     "the-key-in-my-hand": Ground(0.22, 0.915, 0.02, 1.05, foot=0.11, peak=240,
         erase=(Erase(0.25, 0.72, 0.80, 0.80),),
         zoom=(1.25, 0.5, 0.0),
+        grade=(0.93, 1.28, 1.14),
         source="3e1a5e8c26072334f96a3a1039808ab24d0e749aad148613c23948c987fb1b62",
     ),
     # A wooded river at dusk, from under "of Trust" to above the wordmark, the

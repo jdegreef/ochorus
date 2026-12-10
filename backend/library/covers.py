@@ -334,11 +334,27 @@ def _plate_column(strength: float) -> tuple[float, ...]:
 #: and a fixture gate holds the two equal. A tint is lighter than black, so the
 #: tuner measures through it and asks for more strength where it must.
 SCRIM_TINT: dict[str, str] = {
-    "feasting-at-the-table": "60 42 28",
-    "he-holds-my-tomorrows": "20 50 74",
-    "soar-like-the-eagle-3": "62 28 6",
-    "stepping-stones-2": "16 30 36",
-    "the-key-in-my-hand": "58 30 28",
+    "feasting-at-the-table": "92 52 22",
+    "he-holds-my-tomorrows": "16 70 118",
+    "soar-like-the-eagle-3": "150 62 8",
+    "stepping-stones-2": "22 74 88",
+    "the-key-in-my-hand": "128 52 50",
+}
+
+#: Photographs worn bright, OUTSIDE THE CONTRAST GATE (`coverStyles.PHOTO_FADE`,
+#: the same table, held equal by a fixture test). In place of the scrim and the
+#: band, a fade in the `SCRIM_TINT` colour this deep at the top edge, and a crisp
+#: offset shadow on the type in place of the halo. `scrimmed` does not model
+#: that, so the gate and the tuner skip these paintings rather than measure a
+#: layer the page no longer draws: Gareth Evans' five, style 30 of the
+#: 2026-12-09 mockups, which the founder picked over a gate-passing version
+#: knowing a long translated title can run over the bright part of a photo.
+PHOTO_FADE: dict[str, float] = {
+    "feasting-at-the-table": 0.55,
+    "he-holds-my-tomorrows": 0.55,
+    "soar-like-the-eagle-3": 0.8,
+    "stepping-stones-2": 0.55,
+    "the-key-in-my-hand": 0.74,
 }
 
 
