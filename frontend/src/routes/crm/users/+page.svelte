@@ -73,6 +73,7 @@
 	function openSegment(status: AdminUserStatus | undefined) {
 		filters = { status };
 		dirPage = 1;
+		clearTimeout(searchTimer); // a search still in its debounce would come back
 		search = query = '';
 		dirEl?.scrollIntoView({ behavior: 'smooth' });
 	}
@@ -360,6 +361,12 @@
 				<div class="rounded-card border border-border bg-surface p-8 text-center">
 					<p class="text-h3">No accounts yet</p>
 					<p class="mt-1 text-body text-muted">Sign-ups will appear here once readers create accounts.</p>
+					{#if d.team_accounts}
+						<label class="mt-3 inline-flex items-center gap-1.5 text-small text-muted">
+							<input type="checkbox" bind:checked={includeTeam} />
+							Show the team's own {fmt(d.team_accounts)} account{d.team_accounts === 1 ? '' : 's'}
+						</label>
+					{/if}
 				</div>
 			{:else}
 				<!-- Overview: each tile opens the directory filtered to its accounts. -->

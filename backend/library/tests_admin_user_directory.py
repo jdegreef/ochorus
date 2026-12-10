@@ -116,7 +116,7 @@ class AdminUserDirectoryTests(TestCase):
         body = res.content.decode("utf-8-sig")  # tolerate the Excel BOM
         lines = [line for line in body.splitlines() if line]
         # Header + all three users (no pagination on export).
-        self.assertEqual(lines[0], "name,email,providers,language,joined,last_seen,works,reading_seconds")
+        self.assertEqual(lines[0], "name,email,providers,language,joined,last_seen,works,reading_seconds,status,signup_source")
         self.assertEqual(len(lines), 4)
         # Email is in the clear in the export (unlike the masked UI).
         self.assertIn("alice@example.com", body)

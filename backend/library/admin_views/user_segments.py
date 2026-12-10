@@ -44,8 +44,14 @@ def team_emails() -> set[str]:
 
 
 def wants_team(request) -> bool:
-    """``?team=1`` counts the team's own accounts too (off by default)."""
-    return request.query_params.get("team", "") in ("1", "true", "yes")
+    """``?team=1`` counts the team's own accounts too (off by default).
+
+    Only for a caller who may see readers' emails (a super admin or a
+    ``users:approve`` grantee): for anyone else the difference between the two
+    lists would name who holds admin grants, which only super admins see."""
+    from accounts.permissions import reveals_pii
+
+    return request.query_params.get("team", "") in ("1", "true", "yes") and reveals_pii(request)
 
 
 def readers(*, include_team: bool = False) -> QuerySet:

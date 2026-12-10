@@ -883,7 +883,12 @@ class AdminUsersView(APIView):
                 "active_30d": self.base.filter(last_seen_at__gte=now - timedelta(days=30)).count(),
                 "include_team": include_team,
                 # How many team accounts the default view leaves out.
-                "team_accounts": readers(include_team=True).count() - total if not include_team else 0,
+                # (Only told to a caller who may count them in: see wants_team.)
+                "team_accounts": (
+                    readers(include_team=True).count() - total
+                    if not include_team and reveals_pii(request)
+                    else 0
+                ),
                 "activation": [{"step": k, "count": n} for k, n in activation.items()],
                 "signups_7d": signups_between(7),
                 "signups_30d": signups_between(30),
@@ -1003,7 +1008,12 @@ class AdminUsersView(APIView):
         counted_from = dict(
             PromptTally.objects.values_list("source").annotate(first=Min("day")).values_list("source", "first")
         )
-        recent = self.base.exclude(signup_variant="").filter(
+        # Every account, team included: the seen/started counters are
+        # anonymous and count the team's own visits too, so the accounts
+        # divided by them must cover the same people.
+        from accounts.models import UserProfile
+
+        recent = UserProfile.objects.exclude(signup_variant="").filter(
             created_at__date__gte=earliest - timedelta(days=1)
         )
         for code, created in recent.values_list("signup_variant", "created_at"):

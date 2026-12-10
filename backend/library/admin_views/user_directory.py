@@ -45,6 +45,14 @@ SORTS = {
 DEFAULT_SORT = "recent"
 
 
+def _status(p) -> str:
+    """The reader's furthest step, as the Users page's funnel names them:
+    dormant → activated → returning (read on two or more days)."""
+    if not p.works:
+        return "dormant"
+    return "returning" if p.days_read >= 2 else "activated"
+
+
 @requires(AdminCapability.USERS, verb=AdminVerb.VIEW)
 class AdminUserDirectoryView(APIView):
     """A searchable, paginated index of every account, each linking to its page."""
@@ -198,6 +206,8 @@ class AdminUserDirectoryView(APIView):
                 "last_seen",
                 "works",
                 "reading_seconds",
+                "status",
+                "signup_source",
             ]
         )
         for p in qs.iterator():
@@ -211,6 +221,8 @@ class AdminUserDirectoryView(APIView):
                     p.last_seen_at.date().isoformat() if p.last_seen_at else "",
                     p.works,
                     p.reading_seconds,
+                    _status(p),
+                    csv_safe(p.signup_variant),
                 ]
             )
         stamp = timezone.now().date().isoformat()
@@ -231,9 +243,7 @@ class AdminUserDirectoryView(APIView):
             "locale_name": _language_entry(p.locale)["name"],
             "works": p.works,
             "reading_seconds": p.reading_seconds,
-            # The reader's furthest step, as the page's funnel names them:
-            # dormant → activated → returning (read on 2+ days).
-            "status": "dormant" if not p.works else ("returning" if p.days_read >= 2 else "activated"),
+            "status": _status(p),
             "signup_source": p.signup_variant,
             "signup_source_label": _signup_variant_label(p.signup_variant) if p.signup_variant else "",
         }

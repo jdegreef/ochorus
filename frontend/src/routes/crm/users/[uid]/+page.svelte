@@ -52,8 +52,11 @@
 
 	// The directory's "Email" action links to #email; the panel only exists once
 	// the reader has loaded, so the browser's own hash jump has nothing to hit.
+	// Once per visit, so a Refresh doesn't pull the page back down.
+	let landedOn = '';
 	$effect(() => {
-		if (!u || location.hash !== '#email') return;
+		if (!u || location.hash !== '#email' || landedOn === data.uid) return;
+		landedOn = data.uid;
 		requestAnimationFrame(() => document.getElementById('email')?.scrollIntoView());
 	});
 
