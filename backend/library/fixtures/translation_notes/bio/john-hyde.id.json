@@ -1,0 +1,22 @@
+{
+ "kind": "bio",
+ "slug": "john-hyde",
+ "language": "id",
+ "job_issue": 11735,
+ "note": [
+  "Zechariah 2:8 is re-personed in the English (“He that toucheth him”), so the Indonesian follows OWB-id's vocabulary (menyentuh biji mata) with “dia” and the first-person “-Ku” of the heard words: self-rendered. “Accuser of the brethren” (Revelation 12:10) is an allusion and takes OWB-id's noun, pendakwa saudara-saudara."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 9:38b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 2
+  },
+  {
+   "reference": "Zechariah 2:8b",
+   "status": "self_rendered",
+   "block_index": 17
+  }
+ ]
+}
