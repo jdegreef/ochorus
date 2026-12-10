@@ -21,6 +21,7 @@ from rest_framework.views import APIView
 
 from accounts.models import AdminCapability, AdminVerb
 from accounts.permissions import requires
+from config import timing
 
 from ..models import AuditScan, ContentRevision, JobHeartbeat, LanguageHealthSnapshot
 
@@ -133,6 +134,9 @@ class AdminStatusView(APIView):
                     "last_health_snapshot": snapshot,
                 },
                 "worst": _worst(jobs),
+                # The slowest admin endpoints since this release went live
+                # (config/timing.py).
+                "timings": timing.summary(),
             }
         )
 

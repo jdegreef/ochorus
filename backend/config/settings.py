@@ -74,6 +74,9 @@ MIDDLEWARE = [
     # Tags the request, its log lines and its Sentry event with one id
     # (config/request_id.py), and returns it as X-Request-ID.
     "config.request_id.RequestIdMiddleware",
+    # Times each /api/admin/ request (Server-Timing header, slow-request log,
+    # per-endpoint totals on the System status page; config/timing.py).
+    "config.timing.AdminTimingMiddleware",
     "django.middleware.security.SecurityMiddleware",
     # Gzip the API's JSON (not the admin's; config/compression.py says why).
     # Outside every layer that writes the body, so it sees the final bytes;
