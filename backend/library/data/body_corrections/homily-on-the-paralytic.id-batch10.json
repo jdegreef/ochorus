@@ -1,0 +1,17 @@
+{
+ "why": "Slips in the English text of Chrysostom's homily found while translating it to Indonesian (job #11656): a stray semicolon in \"thirty-eight; years\", \"the word\" for \"the world\" in \"the beginning and outset of the world\" (the sentence goes on to Cain), and the missing closing quotation mark after the imagined bitter reply that ends \"make a mock of my calamity?\".",
+ "replacements": [
+  [
+   "after thirty-eight; years",
+   "after thirty-eight years"
+  ],
+  [
+   "outset of the word disease",
+   "outset of the world disease"
+  ],
+  [
+   "make a mock of my calamity? He did not say",
+   "make a mock of my calamity?” He did not say"
+  ]
+ ]
+}
