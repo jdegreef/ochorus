@@ -1,0 +1,25 @@
+{
+    "kind": "bio",
+    "slug": "hannah-whitall-smith",
+    "language": "id",
+    "job_issue": 11695,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "John 16:24b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 5
+        },
+        {
+            "reference": "Galatians 2:20b",
+            "status": "self_rendered",
+            "block_index": 8
+        },
+        {
+            "reference": "Matthew 16:23",
+            "status": "self_rendered",
+            "block_index": 17
+        }
+    ]
+}

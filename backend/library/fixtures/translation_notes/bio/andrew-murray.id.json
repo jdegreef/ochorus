@@ -1,0 +1,15 @@
+{
+    "kind": "bio",
+    "slug": "andrew-murray",
+    "language": "id",
+    "job_issue": 11690,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Luke 11:1b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 30
+        }
+    ]
+}
