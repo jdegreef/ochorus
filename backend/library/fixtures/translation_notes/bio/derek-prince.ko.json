@@ -1,0 +1,19 @@
+{
+ "kind": "bio",
+ "slug": "derek-prince",
+ "language": "ko",
+ "job_issue": 11154,
+ "references": [
+  {
+   "reference": "Exodus 19:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Korean",
+   "block_index": 16
+  },
+  {
+   "reference": "Galatians 3:3",
+   "status": "self_rendered",
+   "block_index": 26
+  }
+ ]
+}
