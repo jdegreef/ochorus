@@ -1,0 +1,26 @@
+{
+ "kind": "bio",
+ "slug": "dora-yu",
+ "language": "fr",
+ "job_issue": 11181,
+ "references": [
+  {
+   "reference": "Jeremiah 29:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
+  },
+  {
+   "reference": "Mark 6:31",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 2:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Revelation 22:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, French"
+  }
+ ]
+}
