@@ -46135,6 +46135,69 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/orthodoxy": {
+			"ground": "bfeb7bfce7820803ee26393e3d8745f07e212682a80770c89e52dc74b9e67a9d",
+			"style": "revival",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[137, 102, 463, 131]
+				],
+				"title": [
+					[88, 348, 512, 445]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				299,
+				496
+			]
+		},
+		"ru/pensees": {
+			"ground": "ed9d213416738721d5aedc348c1b53ead961fee22432102afa1978057953305f",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[177, 320, 423, 425]
+				],
+				"subtitle": [
+					[48, 476, 552, 497]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				297,
+				498
+			]
+		},
 		"ru/philemon": {
 			"ground": "a9d5e60f77c56eb2f7ab3eb2c3dee9e368951c2a94a552d4b63471f936b24ee9",
 			"style": "devotional",
@@ -46668,6 +46731,40 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ru/the-bruised-reed": {
+			"ground": "2249c72d2684ab03f48d8815e282c95340e6690ffd2ecef38349c24f987b38d5",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[153, 102, 447, 131]
+				],
+				"title": [
+					[97, 302, 503, 380],
+					[177, 366, 423, 444]
+				],
+				"subtitle": [
+					[151, 497, 449, 518]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				276,
+				519
+			]
 		},
 		"ru/the-christians-secret-of-a-happy-life-4": {
 			"ground": "62f12178bb78d7a698b24c4c6e39e49770c6a517a9c8ca84e8b7aca12491abf6",

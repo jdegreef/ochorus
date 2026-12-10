@@ -1,0 +1,90 @@
+{
+ "kind": "book",
+ "slug": "orthodoxy",
+ "language": "ru",
+ "job_issue": 11188,
+ "references": [
+  {
+   "reference": "John 8:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Mark 9:47",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalm 85:10b",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 19:24b",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 19:23b",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 22:37a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Job 3:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Proverbs 23:26a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Song of Songs 6:10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Exodus 20:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Acts 26:28",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 9:24b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 18:22b",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 19:40",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Job 38:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 14:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Genesis 2:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 4:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  }
+ ]
+}
