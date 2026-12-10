@@ -250,5 +250,19 @@
    "Queue job #8919. daughters-of-the-king-1.ja ships; Books 2 and 3 have no ja edition yet. seed_plans does NOT create the ja row until every source book has a published ja edition; the prose ships ahead (as rooted-three-months-books-1-3 did).",
    "『王さまの娘たち』 and 神さまとすごす follow the shipped ja series title; 「愛されている」 is the head of daughters-of-the-king-1.ja's subtitle. PROVISIONAL: 「勇敢に」 (Brave) and 「大きくなる」 (Growing Up) are this card's own renderings; align to daughters-of-the-king-2/3.ja when they ship. AI-drafted."
   ]
+ },
+ "john-in-21-days": {
+  "title": "21日間で読むヨハネによる福音書",
+  "description": "Open Word Bibleで第四の福音書と共に過ごす三週間、一日一章ずつ。肉となった言、七つのしるし、「わたしは……である」という言葉、二階の部屋での長い別れ、栄光の時としての十字架、そして湖畔の朝の食事。",
+  "note": [
+   "Japanese Bible reading plan (Open Word Bible, build_owb_book --language ja, gospel-of-john.ja, job #10877, 2026-12-10). AI-drafted."
+  ]
+ },
+ "psalms-in-150-days": {
+  "title": "150日間で読む詩篇",
+  "description": "Open Word Bibleで、五か月にわたって一日一篇ずつ、一行ずつ組まれた詩篇を読みます。賛美と嘆き、信頼と感謝に満ちた聖書自身の祈りの書を、「なんと幸いなことか」から「息のあるものはすべて、主を賛美せよ！」まで。",
+  "note": [
+   "Japanese Bible reading plan (Open Word Bible, build_owb_book --language ja, psalms.ja, job #11176, 2026-12-10): the quotes of Psalm 1:1 and Psalm 150:6 are owb-ja's words. AI-drafted."
+  ]
  }
 }

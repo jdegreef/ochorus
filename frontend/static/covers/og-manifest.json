@@ -27040,6 +27040,21 @@
 				501
 			]
 		},
+		"ja/genesis": {
+			"ground": "ffd8d6bc1883f7ec7e425b8af00c26f401e6e4c6af9bdf2c5f7eb381cbbe7f05",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "cbcb318d4733158414a1f9ee827c278429d1b0cb519a7d10ddf7aa847ab14566",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/gleanings-among-the-sheaves": {
 			"ground": "4aa509903db2112f8e36ec001af8ab3a42d6b8ec9bd2e4ac08f74cb41c10af35",
 			"style": "revival",
@@ -27084,6 +27099,51 @@
 				288,
 				512
 			]
+		},
+		"ja/gospel-of-john": {
+			"ground": "b2a33414c99249b548fa35037424669d2a5a8c3d668417804f0d41a54db9417e",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "51a74e1a0d4ae670688672b14fe830b1b757f19b61ebac8ae5cabe66ad2522d4",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/gospel-of-luke": {
+			"ground": "4b49ebc274b8ebdd74fa7444b7e09feae0ce062d44ac138fee5bceffaf53b9a8",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "c199c73be19376507ca5509464f785bf1c33c4ae48edf347763a3ea23a5dd06d",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/gospel-of-matthew": {
+			"ground": "36341e385dcdce5b72c651c1d809ab54852f506292adc0665a6f60343e1965a5",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "c199c73be19376507ca5509464f785bf1c33c4ae48edf347763a3ea23a5dd06d",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ja/grace-abounding": {
 			"ground": "25bee3d9ac5d759fd0ac01bfda7215766bb65a5d335e289822816a53b3917d76",
@@ -27886,6 +27946,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ja/psalms": {
+			"ground": "aae512d4e7fa1b0dfa646431139a9db671f9760963626a139db5921b02a53551",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "3ac678b813f6a7dc0007f34da50978aa99fca167ef11d0e4bc43f632745eb790",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ja/purity-of-heart": {
 			"ground": "bf8cbf9f388e991599fdc2bdc8f80c620d5379ac679d7f1b9600b0154be5aa71",

@@ -569,6 +569,39 @@ LANGUAGES = {
         ),
         defaults={"deity_pronoun": 1},
     ),
+    # OWB's own Japanese notes (`i18n/ja.json` disputed_note, disputed_note_mark),
+    # with the book left to {ref}, which names it (as zh). OWB-ja quotes in 「 」 itself, so
+    # `quote_marks.convert` finds nothing to curl. Written without spaces, as
+    # the bundled text is (`scripts/build_owb_bible.NO_SPACE_LANGUAGES`).
+    # Japanese has no capitals, so the pronoun setting changes nothing; the
+    # default is kept to match the bundled text.
+    "ja": Language(
+        introduction="はじめに",
+        conclusion="おわりに",
+        attribution=(
+            "聖書本文はOpen Word Bible（{site}）、日本語、標準訳、"
+            "commit {commit}：CC0 1.0によりパブリックドメインに献呈されています。"
+            "「はじめに」と「おわりに」はOchorusが書いたものです。"
+        ),
+        disputed_note=(
+            "最も古い写本には{ref}がありません。多くの聖書はここと同じように、"
+            "かっこで区別して載せています。"
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "マルコによる福音書の最も古い写本は16:8で終わっています。そのあとに続く"
+            "二つの結び、短い結びと16:9–20の長い結びは、後から加えられたものです。"
+            "多くの聖書はここと同じように、かっこで区別して載せています。"
+        )},
+        # "音楽を導く者のために。", "ダビデの賛歌。", "ダビデによる。", "都に上る歌。",
+        # "アサフのマスキル。", "神の人モーセの祈り。", "歌、賛歌。", "賛美。": one
+        # sentence each, ending in its keyword. No quotation mark and no "よ"
+        # (a vocative) before it, so a first line like 「主よ、……歌え。」 stays.
+        psalm_title=re.compile(
+            r"[^。！？\n「」よ]{0,14}(?:のために|による|賛歌|歌|祈り|賛美|マスキル|ミクタム|シガヨン)。[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+        unspaced=True,
+    ),
     # OWB's own Hindi notes (`i18n/hi.json` disputed_note, disputed_note_mark),
     # with the book left to {book}. Hindi writes no capitals, so OWB-hi sets
     # no pronoun for God apart; the default is kept to match the bundled text.

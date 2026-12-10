@@ -467,6 +467,68 @@ class UkrainianEditionTests(SimpleTestCase):
         self.assertIn("<blockquote><p>[Коротке закінчення.]", html)
 
 
+class JapaneseEditionTests(SimpleTestCase):
+    """`--language ja`: OWB-ja's psalm titles, its notes, and no spaces."""
+
+    def source(self, code: str, records: list[dict], name: str) -> Source:
+        for r in records:
+            r["renderings"]["ja"] = {"B": r["renderings"].pop("en")["B"]}
+        chapter = records[0]["refs"][0].split(".")[1]
+        fake = FakeCheckout({code: {chapter: records}}, {})
+        self.addCleanup(fake.close)
+        (fake.root / "data" / "books.json").write_text(
+            json.dumps({"books": {code: {"en": code, "ja": name}}})
+        )
+        return Source(fake.root, code, "ja")
+
+    def test_a_fused_psalm_title_is_peeled_and_lines_join_with_no_space(self):
+        source = self.source("PSA", [record(
+            "PSA.23.1.s1", ["PSA.23.1"],
+            "ダビデの賛歌。 \\q {{divine_name:主|ヤハウェ}}はわたしの羊飼い。 "
+            "\\q わたしが乏しくなることは決してない。",
+        )], "詩編")
+        self.assertEqual(
+            layout(source, 23, source.chapters()[23]),
+            "<p><em>ダビデの賛歌。</em></p>"
+            "<p>主はわたしの羊飼い。<br>わたしが乏しくなることは決してない。</p>",
+        )
+
+    def test_a_title_of_several_sentences_is_peeled_whole(self):
+        source = self.source("PSA", [record(
+            "PSA.109.1.s1", ["PSA.109.1"],
+            "音楽を導く者のために。ダビデによる。賛歌。 \\q わたしが賛美する神よ、黙っていないでください。",
+        )], "詩編")
+        self.assertEqual(
+            layout(source, 109, source.chapters()[109]),
+            "<p><em>音楽を導く者のために。ダビデによる。賛歌。</em></p>"
+            "<p>わたしが賛美する神よ、黙っていないでください。</p>",
+        )
+
+    def test_a_first_line_ending_in_a_keyword_is_not_a_title(self):
+        # 「歌え。」 and a vocative 「よ」 are the psalm's own words, not a title.
+        source = self.source("PSA", [record(
+            "PSA.33.1.s1", ["PSA.33.1"], "正しい人たちよ、主にあって喜び歌え。",
+        )], "詩編")
+        self.assertNotIn("<em>", layout(source, 33, source.chapters()[33]))
+
+    def test_sentences_run_on_with_no_space(self):
+        source = self.source("MRK", [
+            record("MRK.4.39.s1", ["MRK.4.39"], "イエスは起き上がった。"),
+            record("MRK.4.40.s1", ["MRK.4.40"], "風はやんだ。"),
+        ], "マルコによる福音書")
+        self.assertEqual(
+            layout(source, 4, source.chapters()[4]), "<p>イエスは起き上がった。風はやんだ。</p>"
+        )
+
+    def test_marks_endings_take_their_japanese_note(self):
+        source = self.source("MRK", [
+            record("MRK.16.8.s1", ["MRK.16.8"], "女たちは恐ろしかった。"),
+            record("MRK.16.8.s2", ["MRK.16.8"], "[短い結び。]"),
+        ], "マルコによる福音書")
+        html = layout(source, 16, source.chapters()[16])
+        self.assertIn("<em>マルコによる福音書の最も古い写本は16:8で終わっています。", html)
+
+
 class ChineseEditionTests(SimpleTestCase):
     """`--language zh`: written without spaces, so nothing joins with one."""
 
