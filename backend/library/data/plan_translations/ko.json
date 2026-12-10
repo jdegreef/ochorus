@@ -236,5 +236,12 @@
   "note": [
    "Korean Bible reading plan (Open Word Bible, build_owb_book --language ko, gospel-of-john.ko, job #10804, 2026-12-09). AI-drafted."
   ]
+ },
+ "psalms-in-150-days": {
+  "title": "150일 동안 읽는 시편",
+  "description": "Open Word Bible로 다섯 달 동안 하루에 시편 한 편씩, 한 줄 한 줄 시답게 실었습니다. 찬양과 탄식, 신뢰와 감사가 담긴 성경 자신의 기도서를 “얼마나 복된가!”에서 “숨 쉬는 모든 피조물은 주를 찬양하여라!”까지 읽습니다.",
+  "note": [
+   "Korean Bible reading plan (Open Word Bible, build_owb_book --language ko, psalms.ko, job #11151, 2026-12-10): the quotes of Psalm 1:1 and Psalm 150:6 are owb-ko's words. AI-drafted."
+  ]
  }
 }

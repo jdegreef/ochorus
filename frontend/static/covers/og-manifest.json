@@ -31524,6 +31524,21 @@
 				496
 			]
 		},
+		"ko/genesis": {
+			"ground": "52501f8a600746e523257edb7dc7a14e3a40e5895bc79b54790554aa1558aa2f",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "b6a8fe6d4a595689d49d7df06e1dc6bd81f6b6b3e79851457b9302c649d46a8d",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/gleanings-among-the-sheaves": {
 			"ground": "9543ea9f85aa5d730eb1474d2a83ad073a540fe44797c608ee4b16eb2cf25c3b",
 			"style": "revival",
@@ -31575,6 +31590,36 @@
 			"volume": null,
 			"script": "korean",
 			"fonts": "94f4622ff3a6d33aee0258bdfb603e26b0b6b671c7a32b7b601500032eb50ffe",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ko/gospel-of-luke": {
+			"ground": "778af63dfe92d00faca9f4e7678d9783fca07b96ed13149233fe56203b00ee45",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "76fae7e6bca3d0ccf0fe638405b14a560bebb87416525d0629e0f4320c1ae205",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ko/gospel-of-matthew": {
+			"ground": "6adb69db968b42a8279d1363eaec8b9d3579b346f39efad53dd7447ebe7e386e",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "361ade38b72c564f383264511ba86aeb08836a2a93edc076a3ac13ffbbefd1c6",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -32669,6 +32714,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ko/psalms": {
+			"ground": "c4bbbe9b517b2162fb4160bdc7587d224037aa3a270d4fb8cb7e70e43bf7c86e",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "7d32471935f38e773debc65cb5520638475e57f58db8eb7e5d20b29bdbbbb663",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/purity-of-heart": {
 			"ground": "e23f640160a3021d9e318930c6d79d5cf285bbf27994f5a6b7331a1c30572541",
