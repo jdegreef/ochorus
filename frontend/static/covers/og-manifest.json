@@ -26609,6 +26609,72 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/the-christians-secret-of-a-happy-life-4": {
+			"ground": "4196c4f10edafd8f733b7600d98ac102a624504bd829ae76d8d36a6178b83cce",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[202, 254, 398, 336],
+					[111, 326, 489, 408],
+					[119, 398, 481, 480]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				259,
+				536
+			]
+		},
+		"id/the-imitation-of-christ": {
+			"ground": "7b9dbb0fb84bec27d4cd064558ba511a90fec2d7b0ceb44dc0fba18a58b6513a",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[139, 102, 461, 131]
+				],
+				"title": [
+					[157, 259, 443, 347],
+					[129, 337, 471, 425]
+				],
+				"subtitle": [
+					[78, 501, 522, 529]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				265,
+				529
+			]
+		},
 		"id/the-inner-chamber": {
 			"ground": "660d63c29df5d625d3818b994594de6f3793f86913da7a239ad16bb4de848a5c",
 			"style": "devotional",
@@ -26686,6 +26752,37 @@
 			"middle": [
 				173,
 				370
+			]
+		},
+		"id/the-secret-of-guidance": {
+			"ground": "43f1318dae663ec6ee96cf39189f66db40f4bef327840a0979b2fcb0c522d2c9",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[194, 284, 406, 372],
+					[79, 361, 521, 449]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				505
 			]
 		},
 		"id/the-way-to-god": {
