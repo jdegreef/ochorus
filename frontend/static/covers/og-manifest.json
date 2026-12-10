@@ -45901,6 +45901,40 @@
 				377
 			]
 		},
+		"ru/key-teachings-of-r-a-torrey": {
+			"ground": "07184ff5996b6d2d0a88beae4585ee43a6c6bbcde029ed36493ba0133491932b",
+			"style": "originals",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[70, 169, 530, 232],
+					[162, 225, 438, 288]
+				],
+				"subtitle": [
+					[86, 349, 514, 377]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				377
+			]
+		},
 		"ru/key-teachings-of-richard-baxter": {
 			"ground": "72fda240821ee81043e8f8f878326e1ae038f6198ddfc0dd8a3a45f61c3c9783",
 			"style": "originals",
@@ -46401,6 +46435,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ru/prayer-and-praying-men": {
+			"ground": "4ebef9a34cee279059596409edd30fc0923150fd170af78ed0335538d69787a4",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/prayer-the-pulse-of-life": {
 			"ground": "9ac638dfed6189bc597a1c0bc097b204aa4130e4f9c571501c1b1319748559bc",
 			"style": "house",
@@ -46520,6 +46569,21 @@
 			"medallion": null,
 			"layout": "split/navy",
 			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"ru/real-questions-1": {
+			"ground": "f4f0fef6023a7eeccabf1e7df8439766c13defd26e67b296d6dd12abd77ca556",
+			"style": "originals",
+			"volume": "1",
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "notebook/ochre",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
