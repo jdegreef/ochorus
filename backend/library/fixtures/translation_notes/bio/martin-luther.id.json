@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "martin-luther",
+ "language": "id",
+ "job_issue": 11718,
+ "references": [
+  {
+   "reference": "Romans 1:17b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  }
+ ]
+}
