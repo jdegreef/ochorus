@@ -29,6 +29,9 @@ export interface ArmOptions {
 	 *  extension's or an injected script's, does not load the SDK, since Sentry
 	 *  would drop it anyway. Omitted in dev, where modules come from /src/. */
 	allowUrls?: RegExp[];
+	/** Errors someone else will report, or decide not to ($lib/staleBuild
+	 *  holds a failed lazy import while it checks for a new build). */
+	ignore?: (error: unknown) => boolean;
 	/** The window to listen on (a test passes its own). */
 	target?: Pick<Window, 'addEventListener' | 'removeEventListener'>;
 }
@@ -50,11 +53,17 @@ export function isOwnError(event: Pick<ErrorEvent, 'filename'>, allowUrls?: RegE
  * Listen for the first error and load the SDK then. Returns a function that
  * removes the listeners (tests; nothing in the app needs to call it).
  */
-export function armSentryOnError({ load, allowUrls, target = window }: ArmOptions): () => void {
+export function armSentryOnError({
+	load,
+	allowUrls,
+	ignore,
+	target = window
+}: ArmOptions): () => void {
 	const held: unknown[] = [];
 	let loading = false;
 
 	const hold = (error: unknown) => {
+		if (ignore?.(error)) return;
 		if (held.length < BUFFER_LIMIT) held.push(error);
 		if (loading) return;
 		loading = true;

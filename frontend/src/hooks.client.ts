@@ -6,6 +6,8 @@ import { armCspReports } from '$lib/cspReport';
 import { SITE_URL } from '$lib/config';
 import { loadUiCatalog } from '$lib/i18n.svelte';
 import { armSentryOnError } from '$lib/sentryOnError';
+import { armStaleBuildReload, isHeldForStaleCheck } from '$lib/staleBuild';
+import { updated } from '$app/state';
 // Static, tiny (a regex list): lets the first-error listener ignore extension
 // errors without loading the SDK. The rest of sentryScrub stays lazy.
 import { ALLOW_URLS as ALLOW_URLS_FOR_ARM } from '$lib/sentryScrub';
@@ -63,7 +65,10 @@ function loadSentry(): Promise<SentryModule> {
 					ignoreErrors: IGNORE_ERRORS,
 					// Dev serves modules from /src/, which this would drop wholesale.
 					allowUrls: dev ? undefined : ALLOW_URLS,
-					beforeSend: (event) => (isOffline() ? null : scrubEvent(event)),
+					// A failed lazy import is $lib/staleBuild's to report (or not, when
+					// a reload onto the new build answers it).
+					beforeSend: (event, hint) =>
+						isOffline() || isHeldForStaleCheck(hint.originalException) ? null : scrubEvent(event),
 					beforeBreadcrumb: (crumb) => scrubBreadcrumb(crumb)
 				});
 				return module;
@@ -79,8 +84,30 @@ function loadSentry(): Promise<SentryModule> {
 // still had every new visitor download and parse it for code that runs on
 // almost no visits. An error in a load or render still reaches Sentry the same
 // way: handleError below loads the SDK on demand.
+// A tab opened before a deploy asks for files the deploy removed. Reload it
+// onto the new build rather than let the click fail ($lib/staleBuild). Armed
+// whether or not monitoring is on: the reload is for the reader.
+if (!dev) {
+	armStaleBuildReload({
+		check: () => updated.check(),
+		reload: () => location.reload(),
+		report: (error) => {
+			console.error('[ochorus] failed to load part of the page', error);
+			if (env.PUBLIC_SENTRY_DSN) {
+				loadSentry()
+					.then((sdk) => sdk.captureException(error))
+					.catch(() => {});
+			}
+		}
+	});
+}
+
 if (env.PUBLIC_SENTRY_DSN) {
-	armSentryOnError({ load: loadSentry, allowUrls: dev ? undefined : ALLOW_URLS_FOR_ARM });
+	armSentryOnError({
+		load: loadSentry,
+		allowUrls: dev ? undefined : ALLOW_URLS_FOR_ARM,
+		ignore: isHeldForStaleCheck
+	});
 	// The <meta> CSP cannot name a report endpoint, so refusals were silent.
 	// This sends the ones that look like ours ($lib/cspReport).
 	armCspReports({ load: loadSentry, origin: location.origin });
