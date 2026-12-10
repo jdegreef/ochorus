@@ -1,0 +1,113 @@
+{
+ "why": "Print and OCR slips in Baxter's English found while translating A Call to the Unconverted to Indonesian (job #11546): stops standing for commas before lower-case words, stray commas and spaces, dropped or doubled small words ('fearless of', 'belongs to me', 'calls you to', 'it is more ado', 'but be but', 'that go that which'), verb-form slips against Baxter's own thou-forms ('you shalt', 'are thou', 'will thou'), letter slips ('than' for 'shall', 'or' for 'of', 'found' for 'bound', 'shewth', 'an creature', 'all creature' in Mark 16:15, 'the away' for 'the turning away' in Proverbs 1:32), and two miscited verses whose quoted words fix the reference (Isaiah 27:5 'make peace with me'; 1 Corinthians 3:19 'the wisdom of this world is foolishness with God'). Archaic spelling is left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "while I was at London. who, approving",
+   "while I was at London, who, approving"
+  ],
+  [
+   "“almost well,” His joy",
+   "“almost well.” His joy"
+  ],
+  [
+   "how fearless threatnings",
+   "how fearless of threatnings"
+  ],
+  [
+   "which, openeth to you",
+   "which openeth to you"
+  ],
+  [
+   "Luke xii. 19, 20 , 21.",
+   "Luke xii. 19, 20, 21."
+  ],
+  [
+   "this year, than be barren",
+   "this year, shall be barren"
+  ],
+  [
+   "O wicked man, you shalt surely die",
+   "O wicked man, thou shalt surely die"
+  ],
+  [
+   "upon the accusation or falsehood",
+   "upon the accusation of falsehood"
+  ],
+  [
+   "but a little while, As soon",
+   "but a little while. As soon"
+  ],
+  [
+   "The word of God. delivered",
+   "The word of God, delivered"
+  ],
+  [
+   "preach the gospel to all creature",
+   "preach the gospel to every creature"
+  ],
+  [
+   "all that belongs me to do",
+   "all that belongs to me to do"
+  ],
+  [
+   "he is not found to do so by all",
+   "he is not bound to do so by all"
+  ],
+  [
+   "if thou wilt but be but cleansed",
+   "if thou wilt but be cleansed"
+  ],
+  [
+   "and yet are thou not ready to turn",
+   "and yet art thou not ready to turn"
+  ],
+  [
+   "promises, are thou not yet ready",
+   "promises, art thou not yet ready"
+  ],
+  [
+   "so glorious an creature",
+   "so glorious a creature"
+  ],
+  [
+   "as it were. unwillingly",
+   "as it were, unwillingly"
+  ],
+  [
+   "the firmament shewth his",
+   "the firmament sheweth his"
+  ],
+  [
+   "Isaiah xxvii. 4, 6.",
+   "Isaiah xxvii. 4, 5."
+  ],
+  [
+   "as theirs is them",
+   "as theirs is to them"
+  ],
+  [
+   "foolishness with God,” 1 Cor. i. 20 and",
+   "foolishness with God,” 1 Cor. iii. 19 and"
+  ],
+  [
+   "the work that Christ calls you,",
+   "the work that Christ calls you to,"
+  ],
+  [
+   "or to think that it more ado",
+   "or to think that it is more ado"
+  ],
+  [
+   "the away of the simple",
+   "the turning away of the simple"
+  ],
+  [
+   "When will thou let go all",
+   "When wilt thou let go all"
+  ],
+  [
+   "to let that go that which your flesh",
+   "to let that go which your flesh"
+  ]
+ ]
+}
