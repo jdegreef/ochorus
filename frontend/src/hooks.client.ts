@@ -6,7 +6,7 @@ import { armCspReports } from '$lib/cspReport';
 import { SITE_URL } from '$lib/config';
 import { loadUiCatalog } from '$lib/i18n.svelte';
 import { armSentryOnError } from '$lib/sentryOnError';
-import { armStaleBuildReload, isHeldForStaleCheck } from '$lib/staleBuild';
+import { armStaleBuildCheck, isHeldForStaleCheck } from '$lib/staleBuild';
 import { updated } from '$app/state';
 // Static, tiny (a regex list): lets the first-error listener ignore extension
 // errors without loading the SDK. The rest of sentryScrub stays lazy.
@@ -65,8 +65,8 @@ function loadSentry(): Promise<SentryModule> {
 					ignoreErrors: IGNORE_ERRORS,
 					// Dev serves modules from /src/, which this would drop wholesale.
 					allowUrls: dev ? undefined : ALLOW_URLS,
-					// A failed lazy import is $lib/staleBuild's to report (or not, when
-					// a reload onto the new build answers it).
+					// A failed lazy import is $lib/staleBuild's to report: it releases
+					// it once the build is known to be current.
 					beforeSend: (event, hint) =>
 						isOffline() || isHeldForStaleCheck(hint.originalException) ? null : scrubEvent(event),
 					beforeBreadcrumb: (crumb) => scrubBreadcrumb(crumb)
@@ -78,19 +78,13 @@ function loadSentry(): Promise<SentryModule> {
 	return sentry;
 }
 
-// When monitoring is on, load the SDK on the first error, not on every visit
-// ($lib/sentryOnError). It is ~430 KB of JavaScript (~145 KB gzipped), the
-// largest file in the build; loading it on idle kept it off the first tap but
-// still had every new visitor download and parse it for code that runs on
-// almost no visits. An error in a load or render still reaches Sentry the same
-// way: handleError below loads the SDK on demand.
-// A tab opened before a deploy asks for files the deploy removed. Reload it
-// onto the new build rather than let the click fail ($lib/staleBuild). Armed
-// whether or not monitoring is on: the reload is for the reader.
+// A tab opened before a deploy asks for files the deploy removed. Notice it,
+// so the next navigation loads the new build, and keep the old tab's errors
+// out of Sentry ($lib/staleBuild). Armed whether or not monitoring is on: the
+// fresh load is for the reader.
 if (!dev) {
-	armStaleBuildReload({
+	armStaleBuildCheck({
 		check: () => updated.check(),
-		reload: () => location.reload(),
 		report: (error) => {
 			console.error('[ochorus] failed to load part of the page', error);
 			if (env.PUBLIC_SENTRY_DSN) {
@@ -102,6 +96,12 @@ if (!dev) {
 	});
 }
 
+// When monitoring is on, load the SDK on the first error, not on every visit
+// ($lib/sentryOnError). It is ~430 KB of JavaScript (~145 KB gzipped), the
+// largest file in the build; loading it on idle kept it off the first tap but
+// still had every new visitor download and parse it for code that runs on
+// almost no visits. An error in a load or render still reaches Sentry the same
+// way: handleError below loads the SDK on demand.
 if (env.PUBLIC_SENTRY_DSN) {
 	armSentryOnError({
 		load: loadSentry,

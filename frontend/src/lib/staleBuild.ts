@@ -1,103 +1,88 @@
 /**
- * Move a reader onto the new build when a file from the old one has gone.
+ * Notice when a tab is running a build a deploy has replaced, and keep its
+ * missing-file errors out of Sentry.
  *
  * Every deploy replaces the hashed files under /_app/immutable/. A reader whose
  * tab was opened before it still runs the old build, and the first time that
- * build lazily imports a file it hadn't needed yet (a reader tool, a chapter's
- * extras, the Sentry SDK itself), the file is not there: "Failed to fetch
- * dynamically imported module" in Chrome, "Importing a module script failed"
- * in Safari (Sentry OCHORUS-WEB-G / -K). SvelteKit already reloads for a
- * missing ROUTE file (it checks `updated` before its error page); nothing did
- * for these.
+ * build lazily imports a file it hadn't needed yet (a route on hover or click,
+ * a reader tool, a homepage shelf's table), the file is not there: "Failed to
+ * fetch dynamically imported module" in Chrome, "Importing a module script
+ * failed" in Safari (Sentry OCHORUS-WEB-G / -K).
  *
  * Vite announces every failed lazy import with a `vite:preloadError` event on
  * the window, before the import rejects. On one, ask whether a new build is out
- * (`updated.check()`, which fetches /_app/version.json). If it is, load it: one
- * reload puts the reader on the build their click needed. If it isn't, the
- * failure is real (the CDN, the network) and is reported as before.
+ * (`updated.check()`, which fetches /_app/version.json and, when it is, sets
+ * `updated.current`). Nothing reloads here: a hover preload fails the same way,
+ * and reloading the page a reader is in the middle of, on a mouse movement, is
+ * worse than the error. Instead the root layout's `beforeNavigate` turns the
+ * reader's NEXT navigation into a full page load while `updated.current` is
+ * set, so it lands on the new build (SvelteKit's documented pattern). A click
+ * whose own route file is gone SvelteKit already recovers from the same way.
  *
- * The rejection itself is not cancelled (`preventDefault` would make the import
- * resolve to `undefined`, and its caller fail with a stranger error). It is
- * held instead: `isHeldForStaleCheck` tells the error reporters to drop it, and
- * the check reports it afterwards if the build turns out to be current.
+ * The error is HELD while the check runs: the reporters ask
+ * `isHeldForStaleCheck` and skip it, and the asking is remembered. If the build
+ * turns out to be current, the failure is real (the CDN, the network) and is
+ * released, and reported then if a reporter had wanted it. One the code caught
+ * on purpose (`import(…).catch(() => null)`) never reaches a reporter, so it
+ * stays unreported, as before. If the build is stale, the error is the old
+ * tab's and stays held.
  */
 
-/** sessionStorage key: when this tab last reloaded for a new build. */
-export const RELOADED_AT_KEY = 'ochorus:stale-build-reload';
-
-/** At most one reload a minute. A build that is genuinely missing a file
- *  (a broken deploy, a stale CDN edge) must not reload the tab forever. */
-export const RELOAD_COOLDOWN_MS = 60_000;
-
 const held = new WeakSet<object>();
+/** Held errors a reporter tried to send: the ones nobody else handled. */
+const wanted = new WeakSet<object>();
 
-/** Whether `error` is a failed lazy import the stale-build check owns: the
- *  error reporters skip it, and the check reports it if it was real. */
+const isObject = (e: unknown): e is object => typeof e === 'object' && e !== null;
+
+/** Whether `error` is a failed lazy import under the stale-build check. The
+ *  error reporters call this and skip the error when it says true; the check
+ *  reports it later if the build was current. */
 export function isHeldForStaleCheck(error: unknown): boolean {
-	return typeof error === 'object' && error !== null && held.has(error);
+	if (!isObject(error) || !held.has(error)) return false;
+	wanted.add(error);
+	return true;
 }
 
 export interface StaleBuildOptions {
 	/** Whether a newer build has been deployed (`updated.check` in the app). */
 	check: () => Promise<boolean>;
-	/** Load the new build. */
-	reload: () => void;
 	/** Report a failure that was not a stale build. */
 	report: (error: unknown) => void;
-	/** Where the reload is remembered; null when storage is blocked. */
-	storage?: () => Pick<Storage, 'getItem' | 'setItem'> | null;
-	now?: () => number;
 	isOnline?: () => boolean;
 	target?: Pick<Window, 'addEventListener' | 'removeEventListener'>;
 }
 
 /** Listen for failed lazy imports. Returns a function that stops listening
  *  (tests; the app never needs it). */
-export function armStaleBuildReload({
+export function armStaleBuildCheck({
 	check,
-	reload,
 	report,
-	storage = () => sessionStorage,
-	now = Date.now,
 	isOnline = () => navigator.onLine !== false,
 	target = window
 }: StaleBuildOptions): () => void {
 	// One check for a burst of failures (a page often imports several files).
 	let checking: Promise<boolean> | null = null;
-	let reloading = false;
-
-	/** Claim this tab's reload, unless it reloaded a moment ago or storage is
-	 *  blocked (then there is no way to tell, and a loop is worse than an error). */
-	const mayReload = (): boolean => {
-		try {
-			const store = storage();
-			if (!store) return false;
-			const last = Number(store.getItem(RELOADED_AT_KEY));
-			if (last && now() - last < RELOAD_COOLDOWN_MS) return false;
-			store.setItem(RELOADED_AT_KEY, String(now()));
-			return true;
-		} catch {
-			return false;
-		}
-	};
+	let stale = false;
 
 	const onPreloadError = (event: Event) => {
 		const error = (event as Event & { payload?: unknown }).payload;
 		// Offline: the file may be fine. The reporters already drop an offline
-		// reader's errors, and a reload would only show the browser's offline page.
-		if (!isOnline()) return;
-		if (typeof error === 'object' && error !== null) held.add(error);
-		if (reloading) return; // the tab is leaving; nothing to report
+		// reader's errors, so there is nothing to hold.
+		if (!isOnline() || !isObject(error)) return;
+		held.add(error);
+		if (stale) return; // the old build's noise: keep it out of Sentry
 		checking ??= check().catch(() => false);
-		checking.then((stale) => {
-			if (reloading) return;
-			if (stale && mayReload()) {
-				reloading = true;
-				reload();
+		checking.then((isStale) => {
+			if (isStale) {
+				stale = true;
 				return;
 			}
 			checking = null;
-			report(error);
+			held.delete(error);
+			if (wanted.has(error)) {
+				wanted.delete(error);
+				report(error);
+			}
 		});
 	};
 
