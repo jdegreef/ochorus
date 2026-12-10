@@ -1,0 +1,195 @@
+{
+ "kind": "sermon",
+ "slug": "intercession-every-christians-duty",
+ "language": "id",
+ "job_issue": 11623,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-id, CC0) verbatim, as Indonesian does for every work from its launch (2026-12-10). A `mined` row is a quotation whose words are exact OWB-id, checked against the bundled text (joined pieces with … and the preacher's bracketed glosses allowed); a `self_rendered` row is a verse the preacher adapts, re-persons, conflates or recites loosely from the KJV.",
+  "The text, 1 Thessalonians 5:25, has no epigraph in the English; it is quoted in OWB-id's words where Whitefield cites it (“Saudara-saudara, doakanlah kami”). Psalm 106:30 keeps Whitefield's “prayed” (the Prayer Book reading his argument needs), where OWB has Phinehas intervene."
+ ],
+ "references": [
+  {
+   "reference": "Acts 9:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 7
+  },
+  {
+   "reference": "Matthew 22:39",
+   "status": "self_rendered",
+   "block_index": 11
+  },
+  {
+   "reference": "1 John 3:16",
+   "status": "self_rendered",
+   "block_index": 11
+  },
+  {
+   "reference": "1 Peter 2:21",
+   "status": "self_rendered",
+   "block_index": 12
+  },
+  {
+   "reference": "1 Timothy 2:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 15
+  },
+  {
+   "reference": "1 Timothy 2:4",
+   "status": "self_rendered",
+   "block_index": 15
+  },
+  {
+   "reference": "Isaiah 11:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 15
+  },
+  {
+   "reference": "Psalm 67:2",
+   "status": "self_rendered",
+   "block_index": 15
+  },
+  {
+   "reference": "James 1:27",
+   "status": "self_rendered",
+   "block_index": 16
+  },
+  {
+   "reference": "Acts 20:28",
+   "status": "self_rendered",
+   "block_index": 17
+  },
+  {
+   "reference": "1 Thessalonians 5:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 17
+  },
+  {
+   "reference": "Ephesians 6:18-19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 17
+  },
+  {
+   "reference": "Romans 15:30",
+   "status": "self_rendered",
+   "block_index": 17
+  },
+  {
+   "reference": "1 Corinthians 3:6",
+   "status": "self_rendered",
+   "block_index": 19
+  },
+  {
+   "reference": "Numbers 12:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 21
+  },
+  {
+   "reference": "Mark 5:23",
+   "status": "self_rendered",
+   "block_index": 21
+  },
+  {
+   "reference": "Luke 6:28",
+   "status": "self_rendered",
+   "block_index": 24
+  },
+  {
+   "reference": "Luke 23:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 24
+  },
+  {
+   "reference": "Romans 12:15",
+   "status": "self_rendered",
+   "block_index": 29
+  },
+  {
+   "reference": "Psalm 106:30",
+   "status": "self_rendered",
+   "block_index": 31
+  },
+  {
+   "reference": "Daniel 10:12",
+   "status": "self_rendered",
+   "block_index": 31
+  },
+  {
+   "reference": "Exodus 32:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 31
+  },
+  {
+   "reference": "Hebrews 12:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 33
+  },
+  {
+   "reference": "Acts 20:24",
+   "status": "self_rendered",
+   "block_index": 37
+  },
+  {
+   "reference": "2 Corinthians 2:16",
+   "status": "self_rendered",
+   "block_index": 38
+  },
+  {
+   "reference": "2 Corinthians 5:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 38
+  },
+  {
+   "reference": "1 Corinthians 4:3",
+   "status": "self_rendered",
+   "block_index": 39
+  },
+  {
+   "reference": "Philippians 4:8",
+   "status": "self_rendered",
+   "block_index": 40
+  },
+  {
+   "reference": "Philippians 2:1",
+   "status": "self_rendered",
+   "block_index": 40
+  },
+  {
+   "reference": "Philippians 2:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 40
+  },
+  {
+   "reference": "Philippians 1:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 40
+  },
+  {
+   "reference": "Hebrews 13:17",
+   "status": "self_rendered",
+   "block_index": 41
+  },
+  {
+   "reference": "Acts 20:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+   "block_index": 42
+  },
+  {
+   "reference": "Psalm 16:11",
+   "status": "self_rendered",
+   "block_index": 42
+  }
+ ]
+}

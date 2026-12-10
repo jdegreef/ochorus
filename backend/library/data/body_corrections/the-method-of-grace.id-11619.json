@@ -1,0 +1,9 @@
+{
+ "why": "Slip in the English The Method of Grace found while translating it to Indonesian (job #11619): Romans 7:24 opens with a double curly quote and closes with a straight apostrophe; it sits inside no other quotation, so both marks become single curly quotes like the sermon's other inline verses.",
+ "replacements": [
+  [
+   "“O! who will deliver me from this body of death,'",
+   "‘O! who will deliver me from this body of death,’"
+  ]
+ ]
+}

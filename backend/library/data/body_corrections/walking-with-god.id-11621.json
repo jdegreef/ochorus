@@ -1,0 +1,25 @@
+{
+ "why": "Slips in the English Walking with God found while translating it to Indonesian (job #11621): adjacent italic runs with no space between them, so the page reads \"walkingwithGod\" (six times) and \"downrightinfidelity\".",
+ "replacements": [
+  [
+   "<i>walking</i><i>with</i><i>God</i>",
+   "<i>walking</i> <i>with</i> <i>God</i>"
+  ],
+  [
+   "<i>walking</i><i>with</i> <i>God</i>",
+   "<i>walking</i> <i>with</i> <i>God</i>"
+  ],
+  [
+   "<i>walked</i><i>with</i><i>God</i>",
+   "<i>walked</i> <i>with</i> <i>God</i>"
+  ],
+  [
+   "<i>walk</i><i>with</i><i>God</i>",
+   "<i>walk</i> <i>with</i> <i>God</i>"
+  ],
+  [
+   "<i>downright</i><i>infidelity</i>",
+   "<i>downright</i> <i>infidelity</i>"
+  ]
+ ]
+}
