@@ -1,0 +1,165 @@
+{
+ "kind": "sermon",
+ "slug": "peter-on-the-waves",
+ "language": "fr",
+ "job_issue": 11122,
+ "references": [
+  {
+   "reference": "Matthew 16:15",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 1
+  },
+  {
+   "reference": "Matthew 16:16",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 1
+  },
+  {
+   "reference": "Matthew 16:17",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 1
+  },
+  {
+   "reference": "Matthew 16:18",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Corinthians 1:12",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 2
+  },
+  {
+   "reference": "1 Corinthians 1:13",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 2
+  },
+  {
+   "reference": "Matthew 16:22",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 3
+  },
+  {
+   "reference": "Matthew 16:23",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 3
+  },
+  {
+   "reference": "Psalm 82:6",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 3
+  },
+  {
+   "reference": "Psalm 82:7a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 3
+  },
+  {
+   "reference": "John 16:15a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 3
+  },
+  {
+   "reference": "Romans 15:1a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 4
+  },
+  {
+   "reference": "Matthew 14:28",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 5
+  },
+  {
+   "reference": "Matthew 14:29a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 5
+  },
+  {
+   "reference": "Ephesians 5:8a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 5
+  },
+  {
+   "reference": "1 Corinthians 1:13b",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 5
+  },
+  {
+   "reference": "Psalm 68:9",
+   "status": "self_rendered",
+   "block_index": 6
+  },
+  {
+   "reference": "1 Corinthians 15:9",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 7
+  },
+  {
+   "reference": "1 Corinthians 15:10",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 7
+  },
+  {
+   "reference": "2 Corinthians 12:7-8",
+   "status": "self_rendered",
+   "block_index": 7
+  },
+  {
+   "reference": "2 Corinthians 12:9a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 7
+  },
+  {
+   "reference": "Matthew 14:30",
+   "status": "self_rendered",
+   "block_index": 8
+  },
+  {
+   "reference": "Psalm 94:18",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 8
+  },
+  {
+   "reference": "Sirach 2:10",
+   "status": "self_rendered",
+   "block_index": 8
+  },
+  {
+   "reference": "Joel 2:32a",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 8
+  },
+  {
+   "reference": "Matthew 14:31b",
+   "status": "mined",
+   "source_file": "Louis Segond (1910)",
+   "block_index": 8
+  },
+  {
+   "reference": "Psalm 94:18a",
+   "status": "self_rendered",
+   "block_index": 9
+  }
+ ]
+}
