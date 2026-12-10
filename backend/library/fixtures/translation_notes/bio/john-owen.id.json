@@ -1,0 +1,15 @@
+{
+    "kind": "bio",
+    "slug": "john-owen",
+    "language": "id",
+    "job_issue": 11706,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Matthew 8:26a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 6
+        }
+    ]
+}

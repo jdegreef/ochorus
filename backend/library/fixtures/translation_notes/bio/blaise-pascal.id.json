@@ -1,0 +1,27 @@
+{
+    "kind": "bio",
+    "slug": "blaise-pascal",
+    "language": "id",
+    "job_issue": 11705,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Exodus 3:6",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 15
+        },
+        {
+            "reference": "Psalm 119:16b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 17
+        },
+        {
+            "reference": "2 Timothy 1:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian",
+            "block_index": 26
+        }
+    ]
+}
