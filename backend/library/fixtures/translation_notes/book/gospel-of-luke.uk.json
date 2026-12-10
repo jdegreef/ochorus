@@ -1,0 +1,260 @@
+{
+ "kind": "book",
+ "slug": "gospel-of-luke",
+ "language": "uk",
+ "job_issue": 10868,
+ "references": [
+  {
+   "reference": "Luke 19:10",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 1:1-4",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 1:46-47",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 4:18-19",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 9:51-52",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 15:20",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 24:31",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 1:4",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Colossians 4:14",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "2 Timothy 4:11",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 2:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 2:2",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 3:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 2:14",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 2:32",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 1:52",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 24:53",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 4:21",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 6:20",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 7:13",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 19:9",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 8:3",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 12:15",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 18:23",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 15:2",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 11:1",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 2:10",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 24:52",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 23:34",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 23:43",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 23:46",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 24:27",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 2:7",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 18:14",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 2:11",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 24:50-53",
+   "status": "mined",
+   "chapter_order": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 15:31-32",
+   "status": "mined",
+   "chapter_order": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 23:43",
+   "status": "mined",
+   "chapter_order": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 24:47",
+   "status": "mined",
+   "chapter_order": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 9:23",
+   "status": "mined",
+   "chapter_order": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 2:10",
+   "status": "mined",
+   "chapter_order": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  },
+  {
+   "reference": "Luke 24:52",
+   "status": "mined",
+   "chapter_order": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian"
+  }
+ ]
+}

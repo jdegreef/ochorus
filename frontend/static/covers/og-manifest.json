@@ -55943,6 +55943,21 @@
 				531
 			]
 		},
+		"uk/genesis": {
+			"ground": "a86d67dd3e8765a803febc00377d79d71e3001a88eb62c397fa8dc6d80d9e0a2",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/gleanings-among-the-sheaves": {
 			"ground": "7aca1bf63871dd3350638242fdf673f4bc1c94f16c3be3ea3f84738bbd52b07d",
 			"style": "revival",
@@ -55990,6 +56005,36 @@
 		},
 		"uk/gospel-of-john": {
 			"ground": "b3575626a95853dcc46b6fcb24fbfdb04c1a7cf11bd76946ee26d5521b9d32ad",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/gospel-of-luke": {
+			"ground": "598f8f0dcdc044d3b2d4727394fdb9b171407c425d89f3c1a1edf9eeaa6cbb99",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/gospel-of-matthew": {
+			"ground": "85f273972726226f5bcf6bb80755020e9dafa5b55e4bbb0aab34bc5fda8b8d56",
 			"style": "devotional",
 			"volume": null,
 			"script": "cyrillic",
@@ -56884,6 +56929,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"uk/psalms": {
+			"ground": "e4c2dd8ac0dcae6a09627cf77114f9463d7a53517ee89cdcb41b62abb6b61384",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"uk/purity-of-heart": {
 			"ground": "9c09c6003b622e5507750f070656450a7f573750c06bdab8272058baad2ecd98",
