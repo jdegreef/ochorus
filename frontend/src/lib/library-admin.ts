@@ -2442,6 +2442,12 @@ export interface AdminUserRow {
 	last_seen_at: string | null;
 	works: number;
 	reading_seconds: number;
+	/** Browser IANA timezone ('' if never reported) — no IP is stored. */
+	timezone: string;
+	/** Country derived from the timezone, null when unmapped/blank. */
+	country: { code: string; name: string } | null;
+	/** The zone's own city ("Africa/Kampala" → "Kampala"), not the reader's town. */
+	zone_city: string;
 }
 
 export type AdminUserSort = 'recent' | 'seen' | 'active' | 'name';
