@@ -156,7 +156,7 @@ async function cover(src) {
  * cover alone, centred — satori draws text from these TTFs only, and a card of
  * tofu is worse than a card of cover.
  */
-const SET_LOCALES = new Set(['en', 'es', 'fr', 'pt', 'sw', 'lg', 'vi']);
+const SET_LOCALES = new Set(['en', 'es', 'fr', 'pt', 'sw', 'lg', 'vi', 'id']);
 const FONTS = resolve(dirname(fileURLToPath(import.meta.url)), 'fonts');
 let faces;
 const loadFaces = () =>

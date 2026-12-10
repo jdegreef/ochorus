@@ -678,7 +678,7 @@ class BundledOwbBibleTests(SimpleTestCase):
     def test_each_bundle_holds_the_whole_bible(self):
         from library import scripture
 
-        for lang in ("am", "sw", "ja", "es", "fr", "pt", "hi", "uk", "vi", "ko", "ru", "zh"):
+        for lang in ("am", "sw", "ja", "es", "fr", "pt", "hi", "uk", "vi", "ko", "ru", "zh", "id"):
             with self.subTest(lang=lang):
                 self.assertIn(lang, scripture.owb_languages())
                 verses, _joined = scripture._owb(lang)
@@ -821,3 +821,23 @@ class ChineseQuotesOwbTests(SimpleTestCase):
             scripture.owb_verse(19023002, "zh")[1],
             "他让我在一片青翠的草地上安然躺下；他温和地带我到水边，让我在那里歇息。",
         )
+
+
+class IndonesianQuotesOwbTests(SimpleTestCase):
+    """Indonesian quotes OWB from its first work, offline from its bundle
+    (owb-id-b.json.gz), with Allah for God and TUHAN for the divine name."""
+
+    def test_the_seed_points_at_the_bundle(self):
+        from library import translation as m
+        from library.language_seed import SEED_LANGUAGES
+
+        self.assertEqual(SEED_LANGUAGES["id"]["bible"], "owb-id")
+        with mock.patch.object(m.requests, "get", side_effect=AssertionError("network")):
+            self.assertTrue(
+                m.fetch_verse_text("owb-id", "John 3:16").startswith("Sebab beginilah kasih Allah")
+            )
+
+    def test_the_divine_name(self):
+        from library import scripture
+
+        self.assertTrue(scripture.owb_verse(19023001, "id")[1].startswith("Mazmur Daud. TUHAN"))

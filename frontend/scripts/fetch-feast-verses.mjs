@@ -41,7 +41,8 @@ const BIBLES = {
 	ko: 'korean',
 	ja: 'owb-ja',
 	ru: 'owb-ru',
-	zh: 'owb-zh'
+	zh: 'owb-zh',
+	id: 'owb-id'
 };
 
 /** The verses, in KJV numbering (which OWB-ru keeps too). */
@@ -164,6 +165,15 @@ const OWB_BOOK_NAMES = {
 		MAT: '马太福音',
 		ACT: '使徒行传',
 		ROM: '罗马书'
+	},
+	'owb-id': {
+		LUK: 'Lukas',
+		LAM: 'Ratapan',
+		ISA: 'Yesaya',
+		JHN: 'Yohanes',
+		MAT: 'Matius',
+		ACT: 'Kisah Para Rasul',
+		ROM: 'Roma'
 	}
 };
 const owbCache = {};

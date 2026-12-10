@@ -114,7 +114,8 @@ describe('render.yaml routing rules', () => {
 		// 71 -> 72 for Chinese's (/zh -> /zh.html), the same rule.
 		// 72 -> 84 for the admin's three new roots (/content, /languages, /crm),
 		// each bare and under /:lang, with and without a subtree.
-		expect(all.length).toBeLessThanOrEqual(84);
+		// 84 -> 85 for Indonesian's landing rewrite (/id -> /id.html).
+		expect(all.length).toBeLessThanOrEqual(85);
 	});
 
 	it('has no catch-all, so a missing page answers 404', () => {

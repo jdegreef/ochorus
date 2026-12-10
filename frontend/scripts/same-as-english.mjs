@@ -91,5 +91,10 @@ export const SAME_AS_ENGLISH_OK = new Set([
 	'settings_stat_notes', // Notes
 	'spacing_compact', // Compact
 	'topics_articles', // Articles
-	'topics_sermons' // Sermons
+	'topics_sermons', // Sermons
+	// Indonesian borrows these unchanged: "Modern" (the edition toggle), "Logo"
+	// and the "No." of a numbered daily game are the ordinary Indonesian words.
+	'reader_modern', // Modern
+	'plans_print_logo', // Logo
+	'game_number' // No. %n%
 ]);

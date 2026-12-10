@@ -118,6 +118,7 @@ export const WEEK_START_FALLBACK: Readonly<Record<string, number>> = {
 	hi: 0,
 	ko: 0,
 	ja: 0,
+	id: 0,
 	ar: 6
 };
 

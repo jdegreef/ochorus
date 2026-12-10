@@ -52,7 +52,8 @@ export const LOCALE_NAMES: Record<string, string> = {
 	ko: '한국어',
 	ja: '日本語',
 	ru: 'Русский',
-	zh: '简体中文'
+	zh: '简体中文',
+	id: 'Bahasa Indonesia'
 };
 
 /** The registry's autonym if it has one, else the map above, else the code. */

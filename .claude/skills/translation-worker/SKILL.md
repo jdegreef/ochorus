@@ -470,6 +470,15 @@ So when the English does not say what it should:
      the divine name 上主 and uses 神, not 上帝; inside a quotation OWB's words
      win, the glossary governs the prose. Book titles take 《 》, quotations
      “ ” / ‘ ’, never 「 」 (that is Traditional/Japanese practice).
+   - **Indonesian (`id`) quotes `owb-id` from its first work** (registered
+     2026-12-10; no other Bible is bundled for it). OWB-id says Allah for God,
+     TUHAN for the divine name and Tuhan for "the Lord", and capitalises God's
+     pronouns with a hyphen (Dia, -Nya, Aku, -Ku). Cite books by the names
+     Indonesian Bibles print (Yohanes 3:16, Roma 8:28, 2 Korintus 13:14,
+     Mazmur 23). Address the reader as "Anda" in adult prose and "kamu" in
+     children's and teens' editions; a quoted verse keeps OWB's own wording
+     ("kalian"). OWB-id sets speech in straight quotes; the prose uses “ ” and
+     ‘ ’. Names keep their English spelling (Spurgeon, Andrew Murray).
    - **Japanese wording and register follow OWB**, which mixes である and
      です・ます by book; the translator's own prose stays です・ます. The bundle
      already drops the space OWB's exporter puts between poetic lines.
