@@ -307,7 +307,19 @@ TOPICS = [
         "Christ & the Cross",
         "The person and work of the Saviour \u2014 the Lamb slain, the shame and "
         "triumph of the cross, the excellency of Christ, and the empty tomb.",
-        [],
+        [
+            "on-the-incarnation",
+            "the-death-of-death-in-the-death-of-christ",
+            "till-he-come",
+            "the-glory-of-christ",
+            "way-into-holiest",
+            "proslogium-monologium-cur-deus-homo",
+            "the-rent-veil",
+            "the-saint-and-his-saviour",
+            "jesus-himself-2",
+            "the-everlasting-man",
+            "key-teachings-of-athanasius-of-alexandria",
+        ],
     ),
     (
         "the-puritans",
