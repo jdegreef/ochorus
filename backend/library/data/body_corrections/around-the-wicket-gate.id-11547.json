@@ -1,0 +1,9 @@
+{
+ "why": "A lost opening quotation mark in Around the Wicket Gate ch03, found while translating it to Indonesian (job #11547): the missionary's question “Did you take my prescription?” closes a quotation that never opens.",
+ "replacements": [
+  [
+   "none the better. Did you take my prescription?",
+   "none the better. \"Did you take my prescription?"
+  ]
+ ]
+}

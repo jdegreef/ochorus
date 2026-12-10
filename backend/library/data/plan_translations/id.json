@@ -5,5 +5,12 @@
     "note": [
       "Ships with book:a-call-to-the-unconverted, book:the-way-to-god and book:all-of-grace -> id (#11546, #11545, #11544), which complete this plan's three source books in id. The title opens with the id edition's title of the-way-to-god (Jalan kepada Allah); Semuanya Kasih Karunia is the id title of all-of-grace (the id Spurgeon bio's gloss), and the Baxter phrase echoes Seruan kepada Orang yang Belum Bertobat. AI-written."
     ]
+  },
+  "new-to-the-faith": {
+    "title": "Baru dalam Iman",
+    "description": "Lima setengah minggu bagi siapa saja yang baru mulai mengikut Kristus. Charles Spurgeon menyambut Anda di depan pintu gerbang sempit dengan pertolongan yang paling sederhana untuk percaya kepada Yesus; lalu R. A. Torrey, yang menulis bagi orang-orang yang baru percaya, menunjukkan cara memulai dengan benar—kepastian keselamatan, Roh Kudus, gereja, Alkitab, doa, dan kesaksian. Artikel-artikel pendek di sepanjang jalan menjawab pertanyaan-pertanyaan yang diajukan setiap orang Kristen baru: apa itu Injil, mengapa Yesus mati, apa arti baptisan dan Perjamuan Kudus, dan bagaimana terus bertumbuh.",
+    "note": [
+      "Plan backed by the id editions of around-the-wicket-gate (Di Depan Pintu Gerbang Sempit, #11547) and how-to-succeed-in-the-christian-life (Cara Berhasil dalam Kehidupan Kristen, #11548), shipped in the same PR so seed_plans does not publish an English-titled card in Indonesian; its 13 articles are already on main in Indonesian. AI-drafted."
+    ]
   }
 }
