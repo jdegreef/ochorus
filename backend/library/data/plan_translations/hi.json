@@ -244,5 +244,12 @@
   "note": [
    "Hindi Bible reading plans (Open Word Bible, build_owb_book --language hi, Mark, Luke, John and Genesis 2026-12-05). AI-drafted."
   ]
+ },
+ "holy-week-day-by-day": {
+  "title": "पवित्र सप्ताह, दिन-प्रतिदिन",
+  "description": "खजूर रविवार से पवित्र शनिवार तक सात दिन, Open Word Bible में हर दिन सुसमाचार का एक अध्याय, हर अध्याय उसी दिन जिस दिन वह घटना हुई: राजा यरूशलेम में प्रवेश करते हैं, मन्दिर शुद्ध किया जाता है और अंजीर का पेड़ सूख जाता है, मन्दिर के आँगनों में सवाल, बैतनिय्याह में अभिषेक और विश्वासघात की कीमत, चेलों के पैर धोना, क्रूस, और क़ब्र में लंबा सब्त। खजूर रविवार से आरंभ कीजिए। हर दिन लगभग पाँच मिनट।",
+  "note": [
+   "Hindi Bible reading plan (Open Word Bible, build_owb_book --language hi): its four source books are gospel-of-matthew, gospel-of-mark, gospel-of-luke and gospel-of-john; gospel-of-matthew.hi (queue job #10830) is the last of them, shipped in the same PR. AI-drafted."
+  ]
  }
 }

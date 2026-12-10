@@ -1,0 +1,1471 @@
+{
+ "kind": "book",
+ "slug": "real-questions-1",
+ "language": "hi",
+ "job_issue": 10823,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-hi, CC0), as an Ochorus Original in Hindi does; the English quotes the BSB. Ch01's 'All Scripture is quoted from the Berean Standard Bible' is rendered as the OWB credit on purpose.",
+  "A `mined` row is a quotation (a verse, a span, or a short verbatim phrase) whose words are exact OWB-hi. A `self_rendered` row is a verse the book adapts or re-persons.",
+  "1 Peter 3:15: the English (BSB) cites “But respond with gentleness and respect” as 3:15; in OWB-hi those words open 3:16. The body keeps the English citation (1 पतरस 3:15); the notes record the OWB-hi numbering (3:16a, 3:15-16)."
+ ],
+ "references": [
+  {
+   "reference": "John 20:25b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "John 20:27a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "1 Peter 3:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "1 Peter 3:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Acts 26:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 2
+  },
+  {
+   "reference": "2 Peter 1:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Ecclesiastes 3:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Luke 9:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 2
+  },
+  {
+   "reference": "1 Corinthians 15:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Psalm 111:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Proverbs 25:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Colossians 1:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Romans 1:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Genesis 1:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Genesis 1:31a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 4
+  },
+  {
+   "reference": "2 Peter 3:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Romans 14:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Psalm 90:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 4
+  },
+  {
+   "reference": "2 Peter 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Proverbs 18:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Matthew 24:35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Luke 1:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Isaiah 40:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 6
+  },
+  {
+   "reference": "1 Peter 1:25a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Deuteronomy 12:31b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Genesis 15:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Deuteronomy 9:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Joshua 2:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Ezekiel 33:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Matthew 5:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Romans 11:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Romans 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Matthew 27:46b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 8
+  },
+  {
+   "reference": "John 11:35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Psalm 34:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 8
+  },
+  {
+   "reference": "John 11:25b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 8
+  },
+  {
+   "reference": "1 Thessalonians 4:13b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Revelation 21:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Psalm 56:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Matthew 28:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Matthew 11:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Matthew 11:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Jude 1:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Psalm 42:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 9
+  },
+  {
+   "reference": "Acts 17:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 9
+  },
+  {
+   "reference": "James 1:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 9
+  },
+  {
+   "reference": "James 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 9
+  },
+  {
+   "reference": "1 John 5:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Matthew 7:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 10
+  },
+  {
+   "reference": "2 Corinthians 12:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 10
+  },
+  {
+   "reference": "2 Corinthians 12:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 10
+  },
+  {
+   "reference": "2 Corinthians 12:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Luke 18:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 10
+  },
+  {
+   "reference": "James 4:3a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Isaiah 55:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Luke 22:42",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Romans 8:26b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 10
+  },
+  {
+   "reference": "Luke 24:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 11
+  },
+  {
+   "reference": "Acts 2:22b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 11
+  },
+  {
+   "reference": "1 Corinthians 15:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 11
+  },
+  {
+   "reference": "John 20:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 11
+  },
+  {
+   "reference": "Matthew 7:12a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 12
+  },
+  {
+   "reference": "Matthew 7:28b-29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 12
+  },
+  {
+   "reference": "Mark 2:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 12
+  },
+  {
+   "reference": "Mark 2:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 12
+  },
+  {
+   "reference": "John 8:58b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 12
+  },
+  {
+   "reference": "John 10:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 12
+  },
+  {
+   "reference": "John 14:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 12
+  },
+  {
+   "reference": "Mark 14:61b-62a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 12
+  },
+  {
+   "reference": "Deuteronomy 6:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 12
+  },
+  {
+   "reference": "Matthew 16:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 12
+  },
+  {
+   "reference": "John 20:28b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 12
+  },
+  {
+   "reference": "John 19:33b-34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Matthew 27:64b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Matthew 28:13b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 13
+  },
+  {
+   "reference": "John 20:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 13
+  },
+  {
+   "reference": "1 Corinthians 15:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Luke 24:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Luke 24:42",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 13
+  },
+  {
+   "reference": "1 Corinthians 15:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 13
+  },
+  {
+   "reference": "1 Corinthians 15:20a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 13
+  },
+  {
+   "reference": "Genesis 18:25b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Romans 2:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Luke 12:48a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Romans 1:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Romans 2:15a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Acts 17:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Acts 4:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Romans 10:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Deuteronomy 29:29a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Revelation 7:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 14
+  },
+  {
+   "reference": "Ephesians 2:8-9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 15
+  },
+  {
+   "reference": "Galatians 2:21b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 15
+  },
+  {
+   "reference": "John 14:6b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 15
+  },
+  {
+   "reference": "1 Peter 3:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 15
+  },
+  {
+   "reference": "Matthew 10:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 16
+  },
+  {
+   "reference": "Matthew 25:46",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 16
+  },
+  {
+   "reference": "2 Thessalonians 1:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 16
+  },
+  {
+   "reference": "Romans 2:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 16
+  },
+  {
+   "reference": "Matthew 23:37b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 16
+  },
+  {
+   "reference": "Ezekiel 33:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 16
+  },
+  {
+   "reference": "John 3:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 16
+  },
+  {
+   "reference": "Romans 8:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 16
+  },
+  {
+   "reference": "John 6:37b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 16
+  },
+  {
+   "reference": "1 Corinthians 13:12a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 17
+  },
+  {
+   "reference": "1 Corinthians 1:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 17
+  },
+  {
+   "reference": "1 Corinthians 1:13a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 17
+  },
+  {
+   "reference": "1 Corinthians 15:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 17
+  },
+  {
+   "reference": "John 17:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 17
+  },
+  {
+   "reference": "Ephesians 4:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 17
+  },
+  {
+   "reference": "Ephesians 4:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 17
+  },
+  {
+   "reference": "Romans 14:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 17
+  },
+  {
+   "reference": "John 13:35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 17
+  },
+  {
+   "reference": "1 Corinthians 12:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 18
+  },
+  {
+   "reference": "1 Corinthians 12:21a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Acts 2:42",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Hebrews 10:25a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Hebrews 10:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Ephesians 5:25b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 18
+  },
+  {
+   "reference": "Hebrews 9:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Luke 23:43b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 19
+  },
+  {
+   "reference": "2 Corinthians 5:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Philippians 1:23b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 19
+  },
+  {
+   "reference": "1 Thessalonians 4:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 19
+  },
+  {
+   "reference": "1 Corinthians 15:42-43",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Philippians 3:21a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Revelation 21:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Revelation 21:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Revelation 21:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 19
+  },
+  {
+   "reference": "John 11:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 19
+  },
+  {
+   "reference": "Philippians 1:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 19
+  },
+  {
+   "reference": "1 John 1:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 20
+  },
+  {
+   "reference": "John 10:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 20
+  },
+  {
+   "reference": "1 John 5:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 20
+  },
+  {
+   "reference": "Philippians 1:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 20
+  },
+  {
+   "reference": "Romans 8:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 20
+  },
+  {
+   "reference": "1 John 2:19a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 20
+  },
+  {
+   "reference": "Hebrews 3:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 20
+  },
+  {
+   "reference": "Colossians 1:23a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 20
+  },
+  {
+   "reference": "Philippians 2:12-13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 20
+  },
+  {
+   "reference": "John 6:37b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 20
+  },
+  {
+   "reference": "Jude 1:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 20
+  },
+  {
+   "reference": "Matthew 24:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "Acts 1:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "Acts 1:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "Revelation 1:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "1 Thessalonians 4:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "Revelation 20:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "1 Thessalonians 4:17a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "2 Peter 3:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "2 Peter 3:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "Matthew 24:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "Titus 2:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "1 John 3:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "Revelation 22:20b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 21
+  },
+  {
+   "reference": "Genesis 1:31a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 22
+  },
+  {
+   "reference": "Genesis 2:24-25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 22
+  },
+  {
+   "reference": "Matthew 19:4-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 22
+  },
+  {
+   "reference": "Hebrews 13:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 22
+  },
+  {
+   "reference": "1 Corinthians 6:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 22
+  },
+  {
+   "reference": "1 Corinthians 6:19-20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 22
+  },
+  {
+   "reference": "Song of Solomon 2:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 22
+  },
+  {
+   "reference": "1 Corinthians 13:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 22
+  },
+  {
+   "reference": "Romans 8:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 22
+  },
+  {
+   "reference": "1 John 1:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 22
+  },
+  {
+   "reference": "Matthew 11:28-29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 23
+  },
+  {
+   "reference": "Hebrews 4:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 23
+  },
+  {
+   "reference": "1 Corinthians 7:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 23
+  },
+  {
+   "reference": "Romans 15:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 23
+  },
+  {
+   "reference": "Galatians 6:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 23
+  },
+  {
+   "reference": "Genesis 1:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 24
+  },
+  {
+   "reference": "Romans 8:22-23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 24
+  },
+  {
+   "reference": "Psalm 139:13-14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 24
+  },
+  {
+   "reference": "Matthew 12:20a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 24
+  },
+  {
+   "reference": "Matthew 7:12a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 24
+  },
+  {
+   "reference": "Genesis 1:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 25
+  },
+  {
+   "reference": "Galatians 3:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 25
+  },
+  {
+   "reference": "Acts 2:17b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 25
+  },
+  {
+   "reference": "John 20:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 25
+  },
+  {
+   "reference": "1 Timothy 2:12a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 25
+  },
+  {
+   "reference": "Judges 4:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 25
+  },
+  {
+   "reference": "Acts 18:26b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 25
+  },
+  {
+   "reference": "Romans 16:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 25
+  },
+  {
+   "reference": "Romans 16:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 25
+  },
+  {
+   "reference": "Romans 13:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 26
+  },
+  {
+   "reference": "Ephesians 6:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 26
+  },
+  {
+   "reference": "1 Corinthians 6:19a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 26
+  },
+  {
+   "reference": "1 Corinthians 6:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 26
+  },
+  {
+   "reference": "Galatians 5:13b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 26
+  },
+  {
+   "reference": "Psalm 104:15a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 26
+  },
+  {
+   "reference": "Romans 14:21a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 26
+  },
+  {
+   "reference": "Ephesians 5:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 26
+  },
+  {
+   "reference": "1 Timothy 6:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 27
+  },
+  {
+   "reference": "Luke 12:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 27
+  },
+  {
+   "reference": "Matthew 6:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 27
+  },
+  {
+   "reference": "Mark 10:21a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 27
+  },
+  {
+   "reference": "Mark 10:22b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 27
+  },
+  {
+   "reference": "Mark 10:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 27
+  },
+  {
+   "reference": "Mark 10:27b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 27
+  },
+  {
+   "reference": "Matthew 6:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 27
+  },
+  {
+   "reference": "1 Timothy 6:17-18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 27
+  },
+  {
+   "reference": "Proverbs 30:8b-9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 27
+  },
+  {
+   "reference": "2 Corinthians 8:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 27
+  },
+  {
+   "reference": "2 Corinthians 6:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 28
+  },
+  {
+   "reference": "1 Corinthians 7:39b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 28
+  },
+  {
+   "reference": "Amos 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 28
+  },
+  {
+   "reference": "Proverbs 4:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 28
+  },
+  {
+   "reference": "Ephesians 6:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 28
+  },
+  {
+   "reference": "1 Kings 19:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 29
+  },
+  {
+   "reference": "1 Kings 19:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 29
+  },
+  {
+   "reference": "1 Kings 19:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 29
+  },
+  {
+   "reference": "Psalm 42:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 29
+  },
+  {
+   "reference": "Psalm 88:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 29
+  },
+  {
+   "reference": "2 Corinthians 1:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 29
+  },
+  {
+   "reference": "Matthew 26:38b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 29
+  },
+  {
+   "reference": "Psalm 103:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 29
+  },
+  {
+   "reference": "Psalm 34:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 29
+  },
+  {
+   "reference": "2 Corinthians 4:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 29
+  },
+  {
+   "reference": "1 Thessalonians 5:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 30
+  },
+  {
+   "reference": "1 Thessalonians 4:3a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 30
+  },
+  {
+   "reference": "Micah 6:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 30
+  },
+  {
+   "reference": "James 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 30
+  },
+  {
+   "reference": "Romans 12:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 30
+  },
+  {
+   "reference": "Psalm 119:105a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 30
+  },
+  {
+   "reference": "Proverbs 15:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 30
+  },
+  {
+   "reference": "Proverbs 3:5-6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 30
+  },
+  {
+   "reference": "1 Peter 3:15-16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 31
+  },
+  {
+   "reference": "1 Peter 3:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 31
+  },
+  {
+   "reference": "Matthew 5:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 31
+  },
+  {
+   "reference": "John 9:25b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 31
+  },
+  {
+   "reference": "John 1:46b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 31
+  },
+  {
+   "reference": "Romans 1:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 31
+  },
+  {
+   "reference": "Mark 9:24b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 32
+  },
+  {
+   "reference": "Matthew 7:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 32
+  },
+  {
+   "reference": "Jeremiah 29:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 32
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 32
+  },
+  {
+   "reference": "Romans 6:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 32
+  },
+  {
+   "reference": "Romans 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 32
+  },
+  {
+   "reference": "Ephesians 2:8-9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 32
+  },
+  {
+   "reference": "Romans 10:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 32
+  },
+  {
+   "reference": "John 6:68b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Hindi",
+   "chapter_order": 32
+  }
+ ]
+}
