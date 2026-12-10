@@ -82,6 +82,29 @@ _TAG = re.compile(r"<[^>]+>")
 _WS = re.compile(r"\s+")
 
 
+# Glossaries a translation re-sorts by its OWN headwords. Alphabetical order
+# in the target language moves entries between the letter sections, so the
+# ordered sequence cannot match; what must still hold is that the chapter has
+# the same blocks and the same list items, only reordered (`regrouped_list`).
+# Not a backlog: these stay, and an entry whose order matches again is stale.
+REORDERED_GLOSSARIES: set[tuple[str, str, int]] = {
+    ("sw", "coram-deo", 31),  # Faharasa, sorted A hadi K / M hadi P / R hadi U / W hadi Z
+}
+
+_LI = re.compile(r"<li\b[^>]*>.*?</li>", re.S)
+
+
+def regrouped_list(source: str, html: str) -> bool:
+    """`html` has `source`'s markup with only its (non-nested) <li> items reordered,
+    possibly across sibling lists: the skeleton without items matches in order,
+    and the items' own tag sequences match as a multiset."""
+
+    def split(h: str) -> tuple[list[str], list[list[str]]]:
+        return tag_sequence(_LI.sub("", h)), sorted(tag_sequence(m) for m in _LI.findall(h))
+
+    return split(source) == split(html)
+
+
 def tag_sequence(html: str) -> list[str]:
     """Every tag, in document order, with internal whitespace normalised.
 
@@ -155,6 +178,10 @@ def chapter_divergences() -> dict[tuple[str, str, int], tuple[int, int]]:
             for order in orders:
                 want = tag_sequence(source[order])
                 got = tag_sequence(chapters[order])
+                if (lang, slug, order) in REORDERED_GLOSSARIES and regrouped_list(
+                    source[order], chapters[order]
+                ):
+                    continue
                 if want != got:
                     out[(lang, slug, order)] = (len(want), len(got))
     return out
@@ -252,6 +279,18 @@ class TranslatedChapterMarkupTests(SimpleTestCase):
             fixed,
             "These chapters now match their English source — delete them from "
             f"KNOWN_CHAPTER_GAPS so the backlog can only shrink: {fixed}",
+        )
+
+    def test_reordered_glossaries_are_really_reordered(self):
+        books, _ = _corpus()
+        stale = sorted(
+            key
+            for key in REORDERED_GLOSSARIES
+            if tag_sequence(books.get(key[1], {}).get(key[0], {}).get(key[2], ""))
+            == tag_sequence(books.get(key[1], {}).get("en", {}).get(key[2], ""))
+        )
+        self.assertFalse(
+            stale, f"These keep the English order again — delete from REORDERED_GLOSSARIES: {stale}"
         )
 
     def test_no_translation_is_missing_whole_chapters(self):

@@ -1,0 +1,58 @@
+{
+ "kind": "sermon",
+ "slug": "the-precious-atonement",
+ "language": "sw",
+ "job_issue": 11138,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-sw, CC0) verbatim, as Swahili does for every work (founder decision 2026-11-19). A `mined` row is a quotation whose words are exact OWB-sw, checked against the bundled text; a `self_rendered` row is a verse the author adapts, re-persons or argues from another wording (KJV/Douay), or a book OWB lacks.",
+  "Seymour quotes the KJV without marks at times (Isa 53:4-5, 1 John 3:8b, Ps 103:1-3); each recitation is given in OWB-sw's words. His gloss 'griefs (sickness)' is kept, though OWB-sw already reads 'magonjwa'."
+ ],
+ "references": [
+  {
+   "reference": "Hebrews 13:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 2:11",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 53:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "1 John 3:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Exodus 15:26b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 103:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Psalm 103:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Isaiah 53:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  },
+  {
+   "reference": "Hebrews 2:3a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili"
+  }
+ ]
+}
