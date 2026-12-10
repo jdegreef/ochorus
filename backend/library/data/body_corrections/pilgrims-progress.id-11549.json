@@ -1,0 +1,129 @@
+{
+ "why": "Extraction and typesetting slips in The Pilgrim's Progress, found while translating it to Indonesian (job #11549): dropped or misread words (scouged, sufferet do, find for fine, Christana, knew for know, loth die, come be tried, the loss other things, the sight of at it first, the picture a very grave person), stray marks (King of’ the, pilgrim’s for pilgrims, ‘twas, a missing full stop and space), dashes flattened to hyphens, and small capitals lost in extraction (Part Two's salutation, the Objection/Answer headings of the Second Part's preface, three inscriptions and songs at the gate of the City). Bunyan's own marginal citations and period spelling are left as printed.",
+ "replacements": [
+  [
+   "Christian saw the picture a very grave person",
+   "Christian saw the picture of a very grave person"
+  ],
+  [
+   "They’re scouged to boot",
+   "They’re scourged to boot"
+  ],
+  [
+   "the sight of at it first",
+   "the sight of it at first"
+  ],
+  [
+   "if she be sufferet do go on",
+   "if she be suffered to go on"
+  ],
+  [
+   "to go neat and find;",
+   "to go neat and fine;"
+  ],
+  [
+   "for Christana stood",
+   "for Christiana stood"
+  ],
+  [
+   "these pilgrim’s had been",
+   "these pilgrims had been"
+  ],
+  [
+   "when we come be tried",
+   "when we come to be tried"
+  ],
+  [
+   "very loth die",
+   "very loth to die"
+  ],
+  [
+   "Let’s knew whereon",
+   "Let’s know whereon"
+  ],
+  [
+   "the loss other things",
+   "the loss of other things"
+  ],
+  [
+   "King of’ the Celestial",
+   "King of the Celestial"
+  ],
+  [
+   "before the throne.Rev. 5:8",
+   "before the throne. Rev. 5:8"
+  ],
+  [
+   "said Mr. Mnason So he",
+   "said Mr. Mnason. So he"
+  ],
+  [
+   "My end-thy good?",
+   "My end—thy good?"
+  ],
+  [
+   "a slander-a lot",
+   "a slander—a lot"
+  ],
+  [
+   "holiness-heart-holiness",
+   "holiness—heart-holiness"
+  ],
+  [
+   "I will add-in this place",
+   "I will add—in this place"
+  ],
+  [
+   "The Celestial City-he said",
+   "The Celestial City—he said"
+  ],
+  [
+   "ten thousand-else",
+   "ten thousand—else"
+  ],
+  [
+   "that ‘twas told you",
+   "that ’twas told you"
+  ],
+  [
+   "<p>courteous companions,</p>",
+   "<p>Courteous Companions,</p>"
+  ],
+  [
+   "<p>Objection i </p>",
+   "<p>Objection I </p>"
+  ],
+  [
+   "<p>Objection ii </p>",
+   "<p>Objection II </p>"
+  ],
+  [
+   "<p>Objection iii </p>",
+   "<p>Objection III </p>"
+  ],
+  [
+   "<p>objection iv </p>",
+   "<p>Objection IV </p>"
+  ],
+  [
+   "<p>answer </p>",
+   "<p>Answer </p>"
+  ],
+  [
+   "“blessed are they that do his commandments",
+   "“Blessed are they that do his commandments"
+  ],
+  [
+   "“enter ye into the joy of your lord.”",
+   "“Enter ye into the joy of your Lord.”"
+  ],
+  [
+   "“blessing, and honor, and glory, and power",
+   "“Blessing, and honor, and glory, and power"
+  ],
+  [
+   "and unto the lamb, for ever",
+   "and unto the Lamb, for ever"
+  ]
+ ]
+}
