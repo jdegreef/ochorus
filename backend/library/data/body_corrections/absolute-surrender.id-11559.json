@@ -1,0 +1,17 @@
+{
+ "why": "Slips in Absolute Surrender, found while translating it to Indonesian (job #11559): Romans 7:22 and 8:13 misquoted ('law of the Lord' for 'law of God', 'deeds of the flesh' for 'deeds of the body'; Murray quotes both verses correctly elsewhere in the same address), and 'learn that' for 'learn what'.",
+ "replacements": [
+  [
+   "I delight in the law of the Lord after the inward man",
+   "I delight in the law of God after the inward man"
+  ],
+  [
+   "If ye through the Spirit do mortify the deeds of the flesh, ye shall live",
+   "If ye through the Spirit do mortify the deeds of the body, ye shall live"
+  ],
+  [
+   "Now let us try to learn that this word to the Galatians teaches us",
+   "Now let us try to learn what this word to the Galatians teaches us"
+  ]
+ ]
+}
