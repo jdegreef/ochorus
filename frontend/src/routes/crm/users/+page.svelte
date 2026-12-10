@@ -659,6 +659,12 @@
 									</div>
 									{@render emailCell(u.email, u.uid, 'text-micro text-muted')}
 									<div class="mt-1 flex flex-wrap gap-x-3 text-micro text-muted">
+										{#if u.zone_city || u.country}
+											<span title={u.timezone || undefined}
+												><span aria-hidden="true">{flag(u.country?.code ?? '')}</span>
+												{[u.zone_city, u.country?.name].filter(Boolean).join(', ')}</span
+											>
+										{/if}
 										<span title={dayFmt(u.joined_at)}>Joined {ago(u.joined_at)}</span>
 										<span title={dayFmt(u.last_seen_at)}>Seen {ago(u.last_seen_at)}</span>
 										<span>{fmt(u.works)} works · {formatDuration(u.reading_seconds)}</span>
@@ -676,6 +682,7 @@
 										<th class="py-2 text-start font-semibold">Reader</th>
 										<th class="py-2 text-start font-semibold">Sign-in</th>
 										<th class="py-2 text-start font-semibold">Lang</th>
+										<th class="py-2 text-start font-semibold" title="From the browser timezone: the zone's city, not the reader's town">Place</th>
 										<th class="hidden py-2 text-start font-semibold lg:table-cell">Came via</th>
 										<th class="py-2 text-end font-semibold">Works</th>
 										<th class="py-2 text-end font-semibold">Time</th>
@@ -696,6 +703,7 @@
 											</td>
 											<td class="py-2 pe-3 text-muted">{u.providers.map((p) => p.label).join(', ') || '—'}</td>
 											<td class="py-2 pe-3 text-muted">{u.locale}</td>
+											<td class="py-2 pe-3 text-muted" title={u.timezone || undefined}>{[u.zone_city, u.country?.name].filter(Boolean).join(', ') || '—'}</td>
 											<td class="hidden py-2 pe-3 text-muted lg:table-cell">{u.signup_source_label || '—'}</td>
 											<td class="py-2 ps-3 text-end tabular-nums text-text">{fmt(u.works)}</td>
 											<td class="py-2 ps-3 text-end tabular-nums text-text">{formatDuration(u.reading_seconds)}</td>

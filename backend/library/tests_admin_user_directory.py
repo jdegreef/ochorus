@@ -116,11 +116,25 @@ class AdminUserDirectoryTests(TestCase):
         body = res.content.decode("utf-8-sig")  # tolerate the Excel BOM
         lines = [line for line in body.splitlines() if line]
         # Header + all three users (no pagination on export).
-        self.assertEqual(lines[0], "name,email,providers,language,joined,last_seen,works,reading_seconds,status,signup_source")
+        self.assertEqual(lines[0], "name,email,providers,language,joined,last_seen,works,reading_seconds,status,signup_source,timezone,country,zone_city")
         self.assertEqual(len(lines), 4)
         # Email is in the clear in the export (unlike the masked UI).
         self.assertIn("alice@example.com", body)
         self.assertIn("600", body)  # Alice's reading_seconds
+
+    def test_place_from_timezone(self):
+        UserProfile.objects.filter(pk=self.alice.pk).update(timezone="Africa/Kampala")
+        UserProfile.objects.filter(pk=self.bob.pk).update(timezone="America/Port_of_Spain")
+        by_name = {r["display_name"]: r for r in self.get().json()["results"]}
+        alice = by_name["Alice"]
+        self.assertEqual(alice["timezone"], "Africa/Kampala")
+        self.assertEqual(alice["country"], {"code": "UG", "name": "Uganda"})
+        self.assertEqual(alice["zone_city"], "Kampala")
+        self.assertEqual(by_name["Bob"]["zone_city"], "Port of Spain")
+        carol = by_name["Carol"]  # never reported a zone
+        self.assertEqual((carol["timezone"], carol["country"], carol["zone_city"]), ("", None, ""))
+        body = self.get(fmt="csv").content.decode("utf-8-sig")
+        self.assertIn("Africa/Kampala,Uganda,Kampala", body)
 
     def test_csv_escapes_formula_injection(self):
         u = User.objects.create(username="evil", email="e@x.com")
