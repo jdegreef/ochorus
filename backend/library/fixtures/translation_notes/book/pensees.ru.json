@@ -1,0 +1,645 @@
+{
+ "kind": "book",
+ "slug": "pensees",
+ "language": "ru",
+ "job_issue": 11186,
+ "references": [
+  {
+   "reference": "Luke 11:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Genesis 8:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 37:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 4:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 36:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ecclesiastes 4:13",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalm 35:10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Proverbs 25:21a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Ecclesiastes 9:14",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalm 41:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Psalm 78:39",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 John 2:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Romans 2:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Jonah 3:9",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 10:34",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 12:49",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 8:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 25:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Romans 3:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 26:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Luke 7:48",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 11:6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hosea 14:9",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 7:27",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 12:34",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 12:40a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Deuteronomy 8:19-20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 56:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 56:6-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 63:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Deuteronomy 10:17b",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Deuteronomy 10:16-17",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Jeremiah 4:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Deuteronomy 30:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Jeremiah 9:26b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Deuteronomy 30:19-20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Deuteronomy 32:20-21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Genesis 49:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 24:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Mark 13:32",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 17:21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 6:23b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Hebrews 8:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Hebrews 2:14",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 8:36b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 6:32",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Exodus 20:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Deuteronomy 30:6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hosea 14:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Daniel 12:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 42:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 43:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 43:18-19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 43:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 43:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 46:9-10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 65:17-19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 65:24-25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 56:1-2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Jeremiah 7:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 6:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 19:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Daniel 8:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Genesis 48:22",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Genesis 48:19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Jeremiah 11:11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 5:1-7",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 8:13-17",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 29:9-14",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 41:22-26",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 42:8-10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 43:8-9",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 43:12",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 43:14-17",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 43:21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 43:26",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 44:6-8",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 45:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 45:21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 48:3-8",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 65:1-16",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 56:3-6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 59:9-11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 66:18-20",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Jeremiah 7:12-16",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Jeremiah 7:21-23",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 48:5",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Daniel 2:27-46",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Daniel 8:5-12",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Daniel 8:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Daniel 8:20-22",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Daniel 8:23-25",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Daniel 9:20-27",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Daniel 11:2-21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 49:1-26",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 50:1-11",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 51:1-2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 51:2b-3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 51:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Amos 8:9-10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Amos 8:10b",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Amos 8:11-13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Amos 8:14",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Amos 3:2",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Daniel 12:7",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Haggai 2:3-9",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Deuteronomy 18:16-19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Genesis 49:8-10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Hosea 1:9-10",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Jeremiah 31:34",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Joel 2:28",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Jeremiah 32:40",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 22:40b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Genesis 12:3a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Genesis 22:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 9:25",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 9:24a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 5:17b",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 11:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Judges 13:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Luke 10:20",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Luke 16:31",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Kings 17:24",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 7:48-49",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 7:52",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 7:51",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 10:38",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 9:29",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 10:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 10:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Isaiah 1:18",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Acts 19:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 24:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Ecclesiastes 3:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "James 5:17a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "John 15:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Matthew 12:30a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Luke 9:50b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Jeremiah 6:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Jeremiah 18:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Ezekiel 20:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Luke 19:40",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian"
+  },
+  {
+   "reference": "Acts 5:29",
+   "status": "self_rendered"
+  }
+ ]
+}
