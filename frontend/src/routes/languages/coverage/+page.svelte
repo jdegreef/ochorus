@@ -317,6 +317,34 @@
 	// so a shift-click range never selects cells you can't see.
 	const shownRows = $derived(groups.flatMap((g) => (g.key && collapsed[g.key] ? [] : g.rows)));
 
+	// Draw the matrix a page at a time. All 1,272 works × every language is tens
+	// of thousands of cells, and building them all made the page slow to open
+	// and every filter change slow to apply. Rows are drawn top-down up to
+	// `rowLimit` (always a prefix of shownRows, so a shift-click range between
+	// two drawn rows is all drawn); scrolling near the end draws the next page.
+	// Totals, group counts, the CSV and "queue all" still read every row.
+	const ROW_PAGE = 150;
+	let rowLimit = $state(ROW_PAGE);
+	const drawnGroups = $derived.by(() => {
+		let left = rowLimit;
+		return groups.map((g) => {
+			const open = !g.key || !collapsed[g.key];
+			const rows = open ? g.rows.slice(0, Math.max(0, left)) : [];
+			if (open) left -= rows.length;
+			return { g, rows };
+		});
+	});
+	const undrawn = $derived(Math.max(0, shownRows.length - rowLimit));
+	const drawMore = () => (rowLimit += ROW_PAGE);
+	/** Draw the next page once the "more" row comes within a screen of view. */
+	function drawWhenNear(node: HTMLElement) {
+		const io = new IntersectionObserver((entries) => entries.some((e) => e.isIntersecting) && drawMore(), {
+			rootMargin: '800px 0px'
+		});
+		io.observe(node);
+		return { destroy: () => io.disconnect() };
+	}
+
 	// --- CSV of the current view: every filtered work (collapsed groups too),
 	// one column per language, each cell the state the matrix shows.
 	const CSV_LABEL: Record<CellState, string> = {
@@ -1222,7 +1250,7 @@
 								</td>
 							</tr>
 						{/if}
-						{#each groups as g (g.key)}
+						{#each drawnGroups as { g, rows: drawn } (g.key)}
 							{#if g.key}
 								{@const open = !collapsed[g.key]}
 								<tr class="border-b border-border bg-surface-2">
@@ -1254,12 +1282,24 @@
 									{/each}
 								</tr>
 								{#if open}
-									{#each g.rows as r (rowKey(r))}{@render workRow(r)}{/each}
+									{#each drawn as r (rowKey(r))}{@render workRow(r)}{/each}
 								{/if}
 							{:else}
-								{#each g.rows as r (rowKey(r))}{@render workRow(r)}{/each}
+								{#each drawn as r (rowKey(r))}{@render workRow(r)}{/each}
 							{/if}
 						{/each}
+						{#if undrawn > 0}
+							{#key rowLimit}
+								<tr use:drawWhenNear>
+									<td colspan={langs.length + 1} class="px-4 py-3 text-small">
+										<button type="button" class="btn btn-ghost btn-sm" onclick={drawMore}>
+											Show {Math.min(ROW_PAGE, undrawn)} more
+										</button>
+										<span class="ms-2 text-muted">{undrawn} not drawn yet</span>
+									</td>
+								</tr>
+							{/key}
+						{/if}
 					</tbody>
 					<tfoot>
 						<tr class="border-t border-border text-small text-muted">
