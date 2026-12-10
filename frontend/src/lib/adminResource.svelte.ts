@@ -42,6 +42,23 @@ function remember(key: string, value: unknown): void {
 	if (remembered.size > REMEMBER_MAX) remembered.delete(remembered.keys().next().value!);
 }
 
+/**
+ * Start an admin GET ahead of the visit and remember its answer, so the page it
+ * belongs to opens on it (the admin menu calls this on hover). Best-effort: a
+ * failure is dropped, and the page's own load still runs and replaces it.
+ * A request still in flight when the page asks is shared, not repeated
+ * (`apiFetch` collapses identical concurrent GETs).
+ */
+export function prefetchAdmin(fetcher: () => Promise<unknown>): void {
+	if (!auth.user) return;
+	takeLastGetPath();
+	const pending = fetcher();
+	const path = takeLastGetPath();
+	const key =
+		path && path.startsWith('/api/admin/') ? `${auth.user.email ?? ''}\u0000${path}` : null;
+	pending.then((v) => key && remember(key, v)).catch(() => {});
+}
+
 /** Forget every remembered response (tests; a sign-out keys them away anyway). */
 export function forgetRemembered(): void {
 	remembered.clear();

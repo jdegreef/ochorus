@@ -12,6 +12,15 @@
 	import { ADMIN_SECTIONS, ADMIN_SYSTEMS, opensSection, systemOfPath } from '$lib/adminSections';
 	import { SCRIPT_FONTS, linkSheet } from '$lib/fontSheets';
 	import { onMount } from 'svelte';
+	import { prefetchAdmin } from '$lib/adminResource.svelte';
+	import {
+		DEFAULT_ENGAGEMENT_RANGE,
+		getAdminCoverage,
+		getAdminEngagement,
+		getAdminLanguageHealth,
+		getAdminStats,
+		getAdminStatus
+	} from '$lib/library-admin';
 
 	let { children }: { children: Snippet } = $props();
 
@@ -49,6 +58,34 @@
 		}
 		return out;
 	});
+
+	// The heavier pages' first request, started when the pointer rests on (or
+	// focus reaches) their menu link, so the page opens on data instead of
+	// "Loading…" ($lib/adminResource prefetchAdmin). SvelteKit already preloads
+	// the page's code on hover; the data is fetched by the page itself, so it
+	// needs this. Each call must match the page's own first request exactly.
+	// At most once a minute per link, and only after a short rest, so sweeping
+	// the pointer down the menu fires nothing.
+	const PREFETCH: Record<string, () => Promise<unknown>> = {
+		'/admin': () => getAdminStats(),
+		'/admin/status': () => getAdminStatus(),
+		'/languages/coverage': () => getAdminCoverage(),
+		'/languages/health': () => getAdminLanguageHealth(),
+		'/crm/engagement': () => getAdminEngagement(DEFAULT_ENGAGEMENT_RANGE)
+	};
+	const prefetchedAt = new Map<string, number>();
+	let hoverTimer: ReturnType<typeof setTimeout> | undefined;
+	function warm(href: string) {
+		const fetcher = PREFETCH[href];
+		if (!fetcher || isActive(href, true)) return;
+		clearTimeout(hoverTimer);
+		hoverTimer = setTimeout(() => {
+			if (Date.now() - (prefetchedAt.get(href) ?? 0) < 60_000) return;
+			prefetchedAt.set(href, Date.now());
+			prefetchAdmin(fetcher);
+		}, 120);
+	}
+	const cool = () => clearTimeout(hoverTimer);
 
 	// Exact match for the dashboard root; prefix match for sections (so a future
 	// /languages/coverage/… detail page keeps its parent highlighted).
@@ -115,6 +152,9 @@
 					{@const active = isActive(s.href, s.exact)}
 					<a
 						href={s.href}
+						onpointerenter={() => warm(s.href)}
+						onpointerleave={cool}
+						onfocus={() => warm(s.href)}
 						aria-current={active ? 'page' : undefined}
 						class="shrink-0 whitespace-nowrap rounded-sm px-3 py-2 text-small font-semibold transition-colors hover:no-underline md:py-1.5 {active
 							? 'bg-accent-soft text-accent'
