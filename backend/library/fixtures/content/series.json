@@ -1923,6 +1923,19 @@
   "series": [
    "the-bible"
   ],
+  "language": "ja",
+  "title": "聖書",
+  "description": "Open Word Bibleで読む聖書の各書です。Open Word Bibleは、ヘブライ語とギリシア語から新しく訳され、パブリックドメインとして惜しみなく提供されている翻訳で、創世記からヨハネの黙示録まで正典の順に並んでいます。どの書にも、その書の組み立てと意味を案内する「はじめに」と、次に何を読むかを紹介する「おわりに」が添えられています。",
+  "created_at": "2026-12-10T00:00:00Z",
+  "updated_at": "2026-12-10T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
   "language": "ko",
   "title": "성경",
   "description": "Open Word Bible로 읽는 성경의 책들입니다. Open Word Bible은 히브리어와 그리스어에서 새로 옮겨 퍼블릭 도메인에 아무 조건 없이 내놓은 번역이며, 창세기부터 요한계시록까지 정경 순서대로 실었습니다. 책마다 그 책의 짜임새와 의미를 안내하는 서론과, 다음에 읽을 책을 소개하는 결론이 붙어 있습니다.",
