@@ -333,11 +333,12 @@ def _minutes_this_week(profile, since: datetime) -> int:
 
 
 def _works_this_week(profile, since: datetime, lang: str, cards: dict) -> list[_Work]:
-    """The books and sermons the reader spent the most time in this week, most
-    first, up to :data:`READ_LIMIT` that have a published edition. A sitting
-    is counted for the work it was opened on. A reader whose device sends no
-    sessions (or whose sittings name no published work) still moves their
-    place, so then it is those works, most recent first."""
+    """The books and sermons the reader read this week, up to
+    :data:`READ_LIMIT` that have a published edition: those they spent the
+    most time in first (a sitting is counted for the work it was opened on),
+    then any other whose place moved this week, most recent first. A place
+    can move with no time counted (a device that sends no sessions, a book
+    just opened), and it was still read."""
     by_time = (
         ReadingSession.objects.filter(
             profile=profile,
@@ -359,23 +360,22 @@ def _works_this_week(profile, since: datetime, lang: str, cards: dict) -> list[_
         .order_by("-client_updated_at")
         .values("kind", "book_slug", "language")
     )
-    for query in (by_time, by_place):
-        rows = list(query[:_CANDIDATES])
-        progress = {
-            (p["kind"], p["book_slug"]): p
-            for p in ReadingProgress.objects.filter(
-                profile=profile, book_slug__in=[r["book_slug"] for r in rows]
-            ).values(*_PROGRESS_FIELDS)
-        }
-        works = []
-        for row in rows:
-            p = progress.get((row["kind"], row["book_slug"]))
-            # The edition they read: their place in it, else the sitting's.
-            edition = p["language"] if p else row["language"] or lang
-            works.append(_Work(row["kind"], row["book_slug"], edition, p))
-        if works := _published(works, cards):
-            return works[:READ_LIMIT]
-    return []
+    rows = {}
+    for row in [*by_time[:_CANDIDATES], *by_place[:_CANDIDATES]]:
+        rows.setdefault((row["kind"], row["book_slug"]), row)
+    progress = {
+        (p["kind"], p["book_slug"]): p
+        for p in ReadingProgress.objects.filter(
+            profile=profile, book_slug__in=[slug for _, slug in rows]
+        ).values(*_PROGRESS_FIELDS)
+    }
+    works = []
+    for key, row in rows.items():
+        p = progress.get(key)
+        # The edition they read: their place in it, else the sitting's.
+        edition = p["language"] if p else row["language"] or lang
+        works.append(_Work(row["kind"], row["book_slug"], edition, p))
+    return _published(works, cards)[:READ_LIMIT]
 
 
 def _finished_this_week(profile, since: datetime) -> dict[str, dict]:
