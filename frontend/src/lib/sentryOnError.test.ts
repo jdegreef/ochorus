@@ -53,6 +53,19 @@ describe('armSentryOnError', () => {
 		expect(t.count('error')).toBe(1);
 	});
 
+	it('skips an error someone else reports, without loading the SDK', async () => {
+		// $lib/staleBuild holds a failed lazy import while it checks for a new
+		// build, and reports it itself if the build was current.
+		const t = fakeTarget();
+		const load = vi.fn();
+		const theirs = new Error('Failed to fetch dynamically imported module');
+		armSentryOnError({ load, ignore: (e) => e === theirs, target: t as never });
+		t.fire('unhandledrejection', { reason: theirs });
+		await flush();
+		expect(load).not.toHaveBeenCalled();
+		expect(t.count('unhandledrejection')).toBe(1);
+	});
+
 	it('holds at most BUFFER_LIMIT errors while the SDK downloads', async () => {
 		const t = fakeTarget();
 		const sdk = { captureException: vi.fn() };

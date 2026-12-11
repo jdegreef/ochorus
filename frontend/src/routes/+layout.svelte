@@ -3,6 +3,7 @@
 	import { onMount, untrack } from 'svelte';
 	import { page } from '$app/stores';
 	import { afterNavigate, beforeNavigate, goto, onNavigate } from '$app/navigation';
+	import { updated } from '$app/state';
 	import { flyCover, noteCoverTap } from '$lib/coverFlight';
 	import { turnChapter } from '$lib/chapterTurn';
 	import { midBook } from '$lib/midBook.svelte';
@@ -262,9 +263,14 @@
 			if (type !== 'popstate') window.open(to.url.href, '_blank', 'noopener');
 			return;
 		}
-		if (type === 'leave' || type === 'popstate' || !crossesLocale(from?.url, to?.url)) return;
+		if (type === 'leave' || type === 'popstate' || !to) return;
+		// A deploy since this tab opened ($lib/staleBuild noticed a missing file
+		// and `updated.check()` confirmed it): load the new build rather than
+		// ask the old one for files that are gone. Back/Forward are left to
+		// SvelteKit, which reloads by itself if the route file is missing.
+		if (!updated.current && !crossesLocale(from?.url, to.url)) return;
 		cancel();
-		location.assign(to!.url.href);
+		location.assign(to.url.href);
 	});
 
 	// A tapped cover flies into the book page it opens ($lib/coverFlight;

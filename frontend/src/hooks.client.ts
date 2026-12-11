@@ -6,6 +6,8 @@ import { armCspReports } from '$lib/cspReport';
 import { SITE_URL } from '$lib/config';
 import { loadUiCatalog } from '$lib/i18n.svelte';
 import { armSentryOnError } from '$lib/sentryOnError';
+import { armStaleBuildCheck, isHeldForStaleCheck } from '$lib/staleBuild';
+import { updated } from '$app/state';
 // Static, tiny (a regex list): lets the first-error listener ignore extension
 // errors without loading the SDK. The rest of sentryScrub stays lazy.
 import { ALLOW_URLS as ALLOW_URLS_FOR_ARM } from '$lib/sentryScrub';
@@ -63,7 +65,10 @@ function loadSentry(): Promise<SentryModule> {
 					ignoreErrors: IGNORE_ERRORS,
 					// Dev serves modules from /src/, which this would drop wholesale.
 					allowUrls: dev ? undefined : ALLOW_URLS,
-					beforeSend: (event) => (isOffline() ? null : scrubEvent(event)),
+					// A failed lazy import is $lib/staleBuild's to report: it releases
+					// it once the build is known to be current.
+					beforeSend: (event, hint) =>
+						isOffline() || isHeldForStaleCheck(hint.originalException) ? null : scrubEvent(event),
 					beforeBreadcrumb: (crumb) => scrubBreadcrumb(crumb)
 				});
 				return module;
@@ -73,6 +78,24 @@ function loadSentry(): Promise<SentryModule> {
 	return sentry;
 }
 
+// A tab opened before a deploy asks for files the deploy removed. Notice it,
+// so the next navigation loads the new build, and keep the old tab's errors
+// out of Sentry ($lib/staleBuild). Armed whether or not monitoring is on: the
+// fresh load is for the reader.
+if (!dev) {
+	armStaleBuildCheck({
+		check: () => updated.check(),
+		report: (error) => {
+			console.error('[ochorus] failed to load part of the page', error);
+			if (env.PUBLIC_SENTRY_DSN) {
+				loadSentry()
+					.then((sdk) => sdk.captureException(error))
+					.catch(() => {});
+			}
+		}
+	});
+}
+
 // When monitoring is on, load the SDK on the first error, not on every visit
 // ($lib/sentryOnError). It is ~430 KB of JavaScript (~145 KB gzipped), the
 // largest file in the build; loading it on idle kept it off the first tap but
@@ -80,7 +103,11 @@ function loadSentry(): Promise<SentryModule> {
 // almost no visits. An error in a load or render still reaches Sentry the same
 // way: handleError below loads the SDK on demand.
 if (env.PUBLIC_SENTRY_DSN) {
-	armSentryOnError({ load: loadSentry, allowUrls: dev ? undefined : ALLOW_URLS_FOR_ARM });
+	armSentryOnError({
+		load: loadSentry,
+		allowUrls: dev ? undefined : ALLOW_URLS_FOR_ARM,
+		ignore: isHeldForStaleCheck
+	});
 	// The <meta> CSP cannot name a report endpoint, so refusals were silent.
 	// This sends the ones that look like ours ($lib/cspReport).
 	armCspReports({ load: loadSentry, origin: location.origin });
