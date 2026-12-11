@@ -264,9 +264,9 @@ class RenderingTests(TestCase):
     def test_the_logo_heads_and_signs_off_every_email(self):
         profile = _make_profile()
         html = render_welcome(profile, EmailSubscription.objects.create(profile=profile)).html
-        self.assertIn('src="https://ochorus.test/brand/email-lockup.png"', html)
+        self.assertIn('src="https://ochorus.test/brand/email-lockup.png?v=2"', html)
         self.assertIn('alt="Ochorus"', html)
-        self.assertIn('src="https://ochorus.test/brand/email-mark.png"', html)
+        self.assertIn('src="https://ochorus.test/brand/email-mark.png?v=2"', html)
 
     @override_settings(PUBLIC_SITE_URL="")
     def test_no_site_url_keeps_the_typed_name_and_no_broken_images(self):

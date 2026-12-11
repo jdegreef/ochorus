@@ -99,10 +99,14 @@ const ICONS = [
 	// Email: the frame every email is sent in (backend
 	// emails/templates/emails/base.html) links these by URL, so they must stay
 	// at these paths: the whole logo for the masthead, shown
-	// 186 × 112 on the white card at 2x, and the small gold mark that signs off
-	// above the unsubscribe line, shown at 26px.
-	{ out: 'email-lockup.png', dir: AVATAR_DIR, size: 372, height: 225, glyph: 'ochorus-lockup.svg', fill: 1, plate: '#ffffff', ink: '#221c15' },
-	{ out: 'email-mark.png', dir: AVATAR_DIR, size: 52, glyph: MARK, fill: 0.9, seenAt: 26, plate: '#ffffff', ink: '#b07d22' }
+	// 186 × 112 at 2x, and the small mark that signs off above the unsubscribe
+	// line, shown at 26px. Both are gold on NOTHING: a mail app's dark mode
+	// darkens the card but leaves images alone, so a white plate showed as a
+	// white box, and dark ink would vanish on the dark card. Gold reads on both
+	// (as the recap's lamps do). Redrawn? Bump BRAND_VERSION in backend
+	// emails/rendering.py, or Gmail keeps showing its cached copy.
+	{ out: 'email-lockup.png', dir: AVATAR_DIR, size: 372, height: 225, glyph: 'ochorus-lockup.svg', fill: 1, plate: null, ink: '#b07d22' },
+	{ out: 'email-mark.png', dir: AVATAR_DIR, size: 52, glyph: MARK, fill: 0.9, seenAt: 26, plate: null, ink: '#b07d22' }
 ];
 
 /** Run after @capacitor/assets (it overwrites these): see the header. */

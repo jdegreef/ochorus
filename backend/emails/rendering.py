@@ -37,6 +37,12 @@ def _display_name(profile, lang: str) -> str:
     return copy_mod.FRIEND.get(copy_mod.base_lang(lang), copy_mod.FRIEND["en"])
 
 
+#: Bumped whenever the email logos are redrawn (frontend
+#: scripts/generate-icons.mjs). The files keep their paths; the new query string
+#: is what makes Gmail's image proxy, which caches by URL, fetch them again.
+BRAND_VERSION = "2"
+
+
 def brand_images() -> dict:
     """Absolute URLs of the email logo images, or nothing without a site URL
     (a relative ``src`` would be broken in every inbox)."""
@@ -44,8 +50,8 @@ def brand_images() -> dict:
         return {}
     return {
         "brand_home_url": links.site_url(),
-        "brand_lockup_url": links.site_url("brand/email-lockup.png"),
-        "brand_mark_url": links.site_url("brand/email-mark.png"),
+        "brand_lockup_url": links.site_url(f"brand/email-lockup.png?v={BRAND_VERSION}"),
+        "brand_mark_url": links.site_url(f"brand/email-mark.png?v={BRAND_VERSION}"),
     }
 
 
