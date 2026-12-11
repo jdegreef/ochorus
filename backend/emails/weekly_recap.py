@@ -269,6 +269,9 @@ _PROGRESS_FIELDS = (
     "chapter_order",
     "furthest_order",
     "pct",
+    "finished_at",
+    "last_finished_at",
+    "restarted_at",
 )
 
 
@@ -294,6 +297,19 @@ class _Work:
     def title(self) -> str:
         return self.card["title"]
 
+    @property
+    def in_progress(self) -> bool:
+        """A book with a place saved that isn't finished now (a reread is in
+        progress again: ``ReadingProgress.is_finished_now``)."""
+        if self.kind != WorkKind.BOOK or self.progress is None:
+            return False
+        p = self.progress
+        return not ReadingProgress(
+            finished_at=p.get("finished_at"),
+            last_finished_at=p.get("last_finished_at"),
+            restarted_at=p.get("restarted_at"),
+        ).is_finished_now
+
 
 def _published(works: list[_Work], cards: dict) -> list[_Work]:
     """The works with a published edition, their cards looked up together."""
@@ -315,8 +331,10 @@ def _minutes_this_week(profile, since: datetime) -> int:
 def _works_this_week(profile, since: datetime, lang: str, cards: dict) -> list[_Work]:
     """The books and sermons the reader spent the most time in this week, most
     first, up to :data:`READ_LIMIT` that have a published edition. A sitting
-    is counted for the work it was opened on."""
-    rows = list(
+    is counted for the work it was opened on. A reader whose device sends no
+    sessions (or whose sittings name no published work) still moves their
+    place, so then it is those works, most recent first."""
+    by_time = (
         ReadingSession.objects.filter(
             profile=profile,
             last_seen_at__gte=since,
@@ -325,33 +343,35 @@ def _works_this_week(profile, since: datetime, lang: str, cards: dict) -> list[_
         .exclude(book_slug="")
         .values("kind", "book_slug")
         .annotate(total=Sum("seconds"), language=Max("language"))
-        .order_by("-total", "book_slug")[:_CANDIDATES]
+        .order_by("-total", "book_slug")
     )
-    if not rows:
-        # Readers whose device sends no sessions still move their place.
-        rows = list(
-            # The reader's own clock: a sync from another device moves updated_at.
-            ReadingProgress.objects.filter(
-                profile=profile,
-                kind__in=(WorkKind.BOOK, WorkKind.SERMON),
-                client_updated_at__gte=since,
-            )
-            .order_by("-client_updated_at")
-            .values("kind", "book_slug", "language")[:_CANDIDATES]
+    # The reader's own clock: a sync from another device moves updated_at.
+    by_place = (
+        ReadingProgress.objects.filter(
+            profile=profile,
+            kind__in=(WorkKind.BOOK, WorkKind.SERMON),
+            client_updated_at__gte=since,
         )
-    progress = {
-        (p["kind"], p["book_slug"]): p
-        for p in ReadingProgress.objects.filter(
-            profile=profile, book_slug__in=[r["book_slug"] for r in rows]
-        ).values(*_PROGRESS_FIELDS)
-    }
-    works = []
-    for row in rows:
-        p = progress.get((row["kind"], row["book_slug"]))
-        # The edition they read: their place in it, else the sitting's language.
-        edition = p["language"] if p else row["language"] or lang
-        works.append(_Work(row["kind"], row["book_slug"], edition, p))
-    return _published(works, cards)[:READ_LIMIT]
+        .order_by("-client_updated_at")
+        .values("kind", "book_slug", "language")
+    )
+    for query in (by_time, by_place):
+        rows = list(query[:_CANDIDATES])
+        progress = {
+            (p["kind"], p["book_slug"]): p
+            for p in ReadingProgress.objects.filter(
+                profile=profile, book_slug__in=[r["book_slug"] for r in rows]
+            ).values(*_PROGRESS_FIELDS)
+        }
+        works = []
+        for row in rows:
+            p = progress.get((row["kind"], row["book_slug"]))
+            # The edition they read: their place in it, else the sitting's.
+            edition = p["language"] if p else row["language"] or lang
+            works.append(_Work(row["kind"], row["book_slug"], edition, p))
+        if works := _published(works, cards):
+            return works[:READ_LIMIT]
+    return []
 
 
 def _finished_this_week(profile, since: datetime) -> dict[str, dict]:
@@ -427,12 +447,15 @@ def _progress_card(
     *,
     finished: bool = False,
     quiet: bool = False,
+    started: bool = False,
 ) -> dict:
     """A work as a progress card. A book in progress gets its bar, "Chapter X
-    of Y · N%", the chapter its button opens, and Continue reading (or Start
-    reading, when no place was ever saved); on a ``quiet`` week, a cheer for
-    how far they are. A book ``finished`` this week is celebrated in place of
-    the progress lines; a sermon has no chapters, so its card is the work."""
+    of Y · N%", the chapter its button opens, and Continue reading, or Start
+    reading when no place was ever saved and they didn't read it this week
+    (``started``); on a ``quiet`` week, a cheer for how far they are. A book
+    ``finished`` this week is celebrated in place of the progress lines. A
+    sermon, or a book finished before, is the work alone; a book with no place
+    saved opens its own page."""
     block = {
         "type": BlockType.PROGRESS,
         "kind": work.kind,
@@ -441,15 +464,17 @@ def _progress_card(
     }
     if finished:
         return {**block, "note": _fill(words["finished_line"], title=work.title)}
-    if work.kind != WorkKind.BOOK:
+    if not work.in_progress:
+        if work.kind == WorkKind.BOOK and work.progress is None:
+            return {**block, "label": words["continue_label"]}
         return block
-    if work.progress is None:
-        return {**block, "label": words["continue_label"]}
     place = book_place(work.slug, work.edition, work.progress, cards)
     pct = place["pct"]
-    if place["chapters"]:
+    if place["number"] and place["chapters"]:
         key = "chapter_pct_line" if pct else "chapter_line"
-        block["status"] = _fill(words[key], **place)
+        block["status"] = _fill(
+            words[key], chapter=place["number"], chapters=place["chapters"], pct=pct
+        )
     if place["title"]:
         block["next"] = _fill(words["next_chapter"], title=place["title"])
     if quiet and pct:
@@ -457,15 +482,18 @@ def _progress_card(
     return {
         **block,
         "pct": str(pct) if pct else "",
-        "label": words["continue_label" if place["started"] else "start_label"],
+        "label": words[
+            "continue_label" if started or place["started"] else "start_label"
+        ],
         "path": place["path"],
     }
 
 
 def _intro(words: dict, *, days: int, minutes: int, streak: int) -> str:
-    """ "You read on 4 days this week! 🕯️ That's about 75 minutes of reading.
-    You're on a 3-day streak!" — the minutes only when there are some, the
-    streak only from 2 days (a broken one is never mentioned)."""
+    """The week in one sentence or three: "You read on 4 days this week! 🕯️
+    That's about 75 minutes of reading. You're on a 3-day streak!" — the
+    minutes only when there are some, the streak only from 2 days (a broken
+    one is never mentioned)."""
     parts = [_plural(words, "days", days, days=days)]
     if minutes:
         parts.append(_plural(words, "minutes", minutes, minutes=minutes))
@@ -484,13 +512,11 @@ def _caption(words: dict, goal: int | None, count: int) -> str:
     return _fill(words["goal_line"], count=count, goal=goal)
 
 
-def _next_step(profile, words, lang, turn, finished, cards, renders) -> list[dict]:
-    """ "Ready for your next one?" and one card — only once nothing is left in
+def _next_step(profile, words, lang, turn, finished, renders) -> list[dict]:
+    """Ready for your next one? One card for a reader with nothing left in
     progress, so the email never dead-ends: the next volume of a series
     finished this week, else the plan they are on, else a book to try; the
     first with an edition in the email's language (``renders``)."""
-    if latest_progress(profile, cards) is not None:
-        return []
 
     def options():
         series = next_series_volume(profile) if finished else None
@@ -536,15 +562,24 @@ def _active(
         return work.kind == WorkKind.BOOK and work.slug in finished
 
     works = _works_this_week(profile, since, lang, cards)
+    main = works[0] if works else None
+    # When the main card isn't a book in progress, the book they have in
+    # progress gets a card of its own, so it never drops out of sight.
+    open_ended = main is None or not main.in_progress
+    resume = None
+    if open_ended and (latest := latest_progress(profile, cards)) is not None:
+        waiting = _published([_Work.of({"kind": WorkKind.BOOK, **latest})], cards)
+        resume = waiting[0] if waiting else None
     lines = []
-    if works:
-        main, *others = works
+    if main is not None:
         blocks += [
             _heading(words["read_heading"]),
-            _progress_card(words, main, cards, finished=done(main)),
+            _progress_card(words, main, cards, finished=done(main), started=True),
         ]
-        for work in others:
-            pct = (work.progress or {}).get("pct") if work.kind == WorkKind.BOOK else 0
+        for work in works[1:]:
+            if resume is not None and work.slug == resume.slug:
+                continue  # it has its own card below
+            pct = work.progress["pct"] if work.in_progress else 0
             if done(work):
                 lines.append(_fill(words["finished_line"], title=work.title))
             elif pct:
@@ -560,7 +595,13 @@ def _active(
         lines.append(_fill(words["milestone_line"], count=milestone))
     if lines:
         blocks.append(_text("\n\n".join(lines)))
-    blocks += _next_step(profile, words, lang, turn, list(finished), cards, renders)
+    if resume is not None:
+        blocks += [
+            _heading(words["resume_heading"]),
+            _progress_card(words, resume, cards),
+        ]
+    elif open_ended:
+        blocks += _next_step(profile, words, lang, turn, list(finished), renders)
     return blocks + [
         {
             "type": BlockType.LINK,

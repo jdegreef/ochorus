@@ -208,6 +208,7 @@
   "also_line_pct": "Также на этой неделе: «{title}» · {pct}%",
   "milestone_line": "Дочитано книг на Ochorus: {count}! 📚",
   "next_heading": "Готовы к следующей?",
+  "resume_heading": "Ваша книга ждёт вас",
   "series_label": "Читать следующий том",
   "plan_label": "Продолжить план",
   "quiet_pct_line": "Вы уже прочитали {pct}%!",

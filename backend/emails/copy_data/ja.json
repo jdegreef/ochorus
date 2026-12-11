@@ -208,6 +208,7 @@
     "also_line_pct": "今週はほかにも：『{title}』・{pct}%",
     "milestone_line": "Ochorusで読み終えた本が{count}冊になりました！📚",
     "next_heading": "次の一冊へ進みませんか？",
+    "resume_heading": "読みかけの本が待っています",
     "series_label": "次の巻を読む",
     "plan_label": "プランを続ける",
     "quiet_pct_line": "もう{pct}%まで読み進めています！",

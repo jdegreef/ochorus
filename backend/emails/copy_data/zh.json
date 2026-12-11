@@ -208,6 +208,7 @@
     "also_line_pct": "本周还读了：《{title}》· {pct}%",
     "milestone_line": "你已在 Ochorus 读完 {count} 本书！📚",
     "next_heading": "准备好读下一本了吗？",
+    "resume_heading": "你的书在等着你",
     "series_label": "读下一卷",
     "plan_label": "继续这个计划",
     "quiet_pct_line": "你已经读了 {pct}%！",

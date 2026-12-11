@@ -208,6 +208,7 @@
   "also_line_pct": "በዚህ ሳምንት ደግሞ፦ *{title}* · {pct}%",
   "milestone_line": "በOchorus ላይ {count} መጻሕፍትን ጨርሰዋል! 📚",
   "next_heading": "ለቀጣዩ ዝግጁ ነዎት?",
+  "resume_heading": "መጽሐፍዎ ይጠብቅዎታል",
   "series_label": "ቀጣዩን ቅጽ ያንብቡ",
   "plan_label": "እቅዱን ይቀጥሉ",
   "quiet_pct_line": "ቀድሞውኑ {pct}% አንብበዋል!",

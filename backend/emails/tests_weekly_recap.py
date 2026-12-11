@@ -335,15 +335,66 @@ class ActiveWeekTests(TestCase):
         self.assertEqual(card["pct"], "")
         self.assertEqual(card["label"], "Continue reading")
 
-    def test_a_place_never_saved_says_start_reading(self):
+    def test_a_book_read_this_week_is_continued_even_in_chapter_one(self):
         _read_on(self.profile, SUNDAY)
         book = _book("humility")
         _chapters(book, "One", "Two")
         _progress(self.profile, "humility")  # chapter 1, pct never measured
         _session(self.profile, "humility", 300)
         card = _blocks(self._built(), BlockType.PROGRESS)[0]
-        self.assertEqual(card["label"], "Start reading")
+        self.assertEqual(card["label"], "Continue reading")
         self.assertEqual(card["path"], "books/humility/1/")
+
+    def test_a_bible_book_is_numbered_as_the_site_numbers_it(self):
+        # Stored: an introduction at 1, chapters 1-3 at 2-4, a conclusion at 5.
+        _read_on(self.profile, SUNDAY)
+        book = _book("genesis")
+        _chapters(book, "Introduction", "Genesis 1", "Genesis 2", "Genesis 3", "End")
+        _progress(self.profile, "genesis", chapter_order=3, pct=40)
+        _session(self.profile, "genesis", 300)
+        with (
+            mock.patch(
+                "emails.blocks.bible_chapter_counts", return_value={"genesis": 3}
+            ),
+            mock.patch(
+                "library.chapter_urls.bible_chapter_counts", return_value={"genesis": 3}
+            ),
+        ):
+            card = _blocks(self._built(), BlockType.PROGRESS)[0]
+            self.assertEqual(card["status"], "Chapter 2 of 3 · 40%")
+            self.assertEqual(card["path"], "books/genesis/2/")
+            _progress(self.profile, "genesis-intro", chapter_order=1)
+            ReadingProgress.objects.filter(book_slug="genesis").update(chapter_order=1)
+            card = _blocks(self._built(), BlockType.PROGRESS)[0]
+            # The introduction has no chapter number: its title alone.
+            self.assertNotIn("status", card)
+            self.assertEqual(card["next"], "Next: Introduction")
+
+    def test_a_book_finished_before_and_opened_again_shows_no_progress(self):
+        _read_on(self.profile, SUNDAY)
+        book = _book("humility")
+        _chapters(book, "One", "Two")
+        _progress(
+            self.profile,
+            "humility",
+            chapter_order=2,
+            pct=100,
+            finished_at=NOW - timedelta(days=30),
+        )
+        _session(self.profile, "humility", 300)
+        card = _blocks(self._built(), BlockType.PROGRESS)[0]
+        self.assertNotIn("status", card)
+        self.assertNotIn("label", card)
+        self.assertNotIn("note", card)
+
+    def test_sittings_on_unpublished_works_fall_back_to_places_that_moved(self):
+        _read_on(self.profile, SUNDAY)
+        _book("gone", is_published=False)
+        _session(self.profile, "gone", 900)
+        _book("moved")
+        _progress(self.profile, "moved", client_updated_at=NOW - timedelta(days=1))
+        cards = _blocks(self._built(), BlockType.PROGRESS)
+        self.assertEqual(cards[0]["slug"], "moved")
 
     def test_continue_goes_to_the_readers_own_edition_and_chapter(self):
         # A Spanish edition read by a reader whose email is in English.
@@ -390,6 +441,7 @@ class ActiveWeekTests(TestCase):
         for slug, seconds in (("a", 900), ("b", 600), ("c", 300), ("d", 100)):
             _book(slug, title=slug.upper())
             _session(self.profile, slug, seconds)
+        _progress(self.profile, "a", pct=10)
         _progress(self.profile, "b", pct=35)
         built = self._built()
         self.assertEqual(_blocks(built, BlockType.PROGRESS)[0]["slug"], "a")
@@ -470,6 +522,39 @@ class ActiveWeekTests(TestCase):
         self.assertNotIn("Ready for your next one?", _texts(built))
         self.assertEqual(_blocks(built, BlockType.BOOK), [])
 
+    def test_a_book_in_progress_not_read_this_week_still_has_its_card(self):
+        # They read only a sermon this week; their book waits for them.
+        _read_on(self.profile, SUNDAY)
+        Sermon.objects.create(
+            author=Author.objects.create(slug="preacher", name="Preacher"),
+            slug="a-sermon",
+            title="A Sermon",
+            body_html="<p>x</p>",
+        )
+        _session(self.profile, "a-sermon", 900, kind=WorkKind.SERMON)
+        book = _book("humility", title="Humility")
+        _chapters(book, "One", "Two", "Three")
+        _progress(self.profile, "humility", chapter_order=2, pct=50)
+        _session(self.profile, "humility", 100)  # also read, a little
+        _book("to-try")
+        built = self._built()
+        blocks = built["content"]["blocks"]
+        waiting = blocks.index(
+            {"type": BlockType.HEADING, "text": "Your book is waiting for you"}
+        )
+        self.assertEqual(blocks[waiting + 1]["slug"], "humility")
+        self.assertEqual(blocks[waiting + 1]["label"], "Continue reading")
+        # Not also a row above it, and no book to try.
+        self.assertNotIn("Humility", _texts(built))
+        self.assertNotIn("Ready for your next one?", _texts(built))
+
+    def test_an_unpublished_book_in_progress_leaves_the_next_step(self):
+        _read_on(self.profile, SUNDAY)
+        _book("gone", is_published=False)
+        _progress(self.profile, "gone", chapter_order=2)
+        _book("to-try")
+        self.assertIn("Ready for your next one?", _texts(self._built()))
+
     def test_next_step_once_nothing_is_in_progress(self):
         _read_on(self.profile, SUNDAY)
         _book("done")
@@ -536,6 +621,15 @@ class QuietWeekTests(TestCase):
         self.assertEqual(card["note"], "You’re already 40% of the way through!")
         self.assertEqual(card["label"], "Continue reading")
         self.assertNotIn("Here’s one to try", _texts(built))
+
+    def test_a_place_never_saved_says_start_reading(self):
+        book = _book("humility")
+        _chapters(book, "One", "Two")
+        _progress(self.profile, "humility")  # chapter 1, pct never measured
+        card = _blocks(self._built(), BlockType.PROGRESS)[0]
+        self.assertEqual(card["label"], "Start reading")
+        self.assertNotIn("note", card)
+        self.assertEqual(card["path"], "books/humility/1/")
 
     def test_with_nothing_in_progress_one_book_to_try(self):
         built = self._built()

@@ -208,6 +208,7 @@
   "also_line_pct": "Cũng trong tuần này: *{title}* · {pct}%",
   "milestone_line": "Bạn đã đọc xong {count} cuốn sách trên Ochorus! 📚",
   "next_heading": "Sẵn sàng cho cuốn tiếp theo?",
+  "resume_heading": "Cuốn sách của bạn đang chờ",
   "series_label": "Đọc tập tiếp theo",
   "plan_label": "Tiếp tục kế hoạch",
   "quiet_pct_line": "Bạn đã đọc được {pct}% rồi!",

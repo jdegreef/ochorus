@@ -43,7 +43,7 @@ from django.db import models
 from django.utils.html import escape
 from django.utils.safestring import SafeString, mark_safe
 
-from library.chapter_urls import chapter_segment
+from library.chapter_urls import bible_chapter_counts, chapter_segment
 
 from . import links
 
@@ -559,8 +559,10 @@ def chapter_path(slug: str, chapter: int, lang: str) -> str:
 
 def book_place(slug: str, lang: str, progress: dict, cards: dict) -> dict:
     """Where a reader is in the ``lang`` edition of book ``slug``, from their
-    progress row (``chapter_order``, ``furthest_order``, ``pct``): the chapter
-    (within the book), the number of chapters, the percent (0 when never
+    progress row (``chapter_order``, ``furthest_order``, ``pct``): the stored
+    chapter (within the book), the chapter ``number`` and count of
+    ``chapters`` as the site shows them (a Bible book's introduction and
+    conclusion have no number: ``chapter_urls``), the percent (0 when never
     measured), whether a place was ever saved, the chapter's title and its
     path. The edition's chapter titles are looked up once per send."""
     from library.models import Chapter
@@ -573,9 +575,16 @@ def book_place(slug: str, lang: str, progress: dict, cards: dict) -> dict:
     titles = cards[key]
     chapter = min(max(progress.get("chapter_order") or 1, 1), max(len(titles), 1))
     pct = progress.get("pct") or 0
+    bible = bible_chapter_counts().get(slug)
+    if bible is None:
+        number, chapters = chapter, len(titles)
+    else:
+        segment = chapter_segment(slug, chapter)
+        number, chapters = (int(segment) if segment.isdigit() else None), bible
     return {
         "chapter": chapter,
-        "chapters": len(titles),
+        "number": number,
+        "chapters": chapters,
         "pct": pct,
         "started": chapter > 1 or pct > 0 or (progress.get("furthest_order") or 0) > 1,
         "title": (titles.get(chapter) or "").strip(),

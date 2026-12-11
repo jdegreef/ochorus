@@ -208,6 +208,7 @@
   "also_line_pct": "इस सप्ताह यह भी: *{title}* · {pct}%",
   "milestone_line": "Ochorus पर आपने {count} पुस्तकें पूरी कर लीं! 📚",
   "next_heading": "अगली पुस्तक के लिए तैयार?",
+  "resume_heading": "आपकी पुस्तक आपकी प्रतीक्षा कर रही है",
   "series_label": "अगला खंड पढ़ें",
   "plan_label": "योजना जारी रखें",
   "quiet_pct_line": "आप पहले ही {pct}% पढ़ चुके हैं!",
