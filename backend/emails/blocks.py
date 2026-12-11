@@ -43,7 +43,7 @@ from django.db import models
 from django.utils.html import escape
 from django.utils.safestring import SafeString, mark_safe
 
-from library.chapter_urls import chapter_segment
+from library.chapter_urls import bible_chapter_counts, chapter_segment
 
 from . import links
 
@@ -69,6 +69,18 @@ class BlockType(models.TextChoices):
     #: The weekly recap's week of reading lamps (emails/weekly_recap.py). Built
     #: by code per reader; the designer doesn't offer it.
     LAMPS = "lamps", "Week of lamps"
+    #: A reader's place in one work: its card, a line of news, a progress bar
+    #: with "Chapter X of Y", what's next, and a button — as a full card, a
+    #: highlighted one (a book just finished) or a compact row. Built by code
+    #: per reader (the weekly recap); the designer doesn't offer it.
+    PROGRESS = "progress", "Reading progress"
+    #: A row of up to three figures, each with a label ("4 / days read"). Built
+    #: by code per reader (the weekly recap); the designer doesn't offer it.
+    STATS = "stats", "Figures"
+    #: A line of text ending in a small link ("Looking for something new?
+    #: Explore the library →"). Built by code, so a writer's text blocks still
+    #: can't carry links.
+    LINK = "link", "Text link"
 
 
 #: The fields each block type keeps (all strings); anything else is dropped.
@@ -93,6 +105,20 @@ FIELDS: dict[str, tuple[str, ...]] = {
     # ``days``: seven "1"/"0" (read or not), the week's first day first;
     # ``labels``: seven day initials joined by "|".
     BlockType.LAMPS: ("days", "labels", "caption"),
+    # ``kind`` (book or sermon), ``slug`` and ``edition`` (its language, which
+    # may not be the email's) pick the card; ``variant`` is "" (a card),
+    # "finished" (highlighted) or "row" (compact); ``heading`` is a small label
+    # above it, ``eyebrow`` replaces the author line; ``note``, ``status`` and
+    # ``next`` are lines of the code's own words (``note`` may use ``*italic*``
+    # and merge tags); ``pct`` is 0-100 for the bar ("" draws none); ``path``
+    # is where the button goes, already in the edition's pages ("" ⇒ the
+    # work's own page).
+    BlockType.PROGRESS: (
+        "kind", "slug", "edition", "variant", "heading", "eyebrow", "note", "status", "pct", "next", "label", "path",
+    ),
+    # ``values`` and ``labels``: up to three of each, joined by "|".
+    BlockType.STATS: ("values", "labels"),
+    BlockType.LINK: ("text", "label", "path"),
 }
 
 #: Per-language rows sharing a slug: a block renders the email language's own
@@ -495,7 +521,7 @@ def _latest_progress(profile_ids) -> dict:
             ReadingProgress.in_progress_q(), profile_id__in=profile_ids, kind=WorkKind.BOOK
         )
         .order_by("profile_id", "-updated_at")
-        .values("profile_id", "book_slug", "language", "chapter_order")
+        .values("profile_id", "book_slug", "language", "chapter_order", "furthest_order", "pct")
     )
     for row in rows:
         latest.setdefault(row["profile_id"], row)
@@ -510,6 +536,81 @@ def prefetch_progress(profile_ids, cards: dict) -> None:
         cards[("progress", pk)] = latest.get(pk)
 
 
+def latest_progress(profile, cards: dict) -> dict | None:
+    """The reader's most recent unfinished book (``_latest_progress``'s row),
+    from the batch :func:`prefetch_progress` loaded when there is one."""
+    key = ("progress", profile.pk)
+    return cards[key] if key in cards else _latest_progress([profile.pk]).get(profile.pk)
+
+
+def prefetch_cards(keys, cards: dict) -> None:
+    """Look up the cards of many ``(kind, lang, slug)`` at once — one query per
+    kind and language — into the send's ``cards`` cache."""
+    missing: dict[tuple[str, str], set[str]] = {}
+    for kind, lang, slug in keys:
+        if kind in (BlockType.BOOK, BlockType.SERMON) and lang and slug and (kind, lang, slug) not in cards:
+            missing.setdefault((kind, lang), set()).add(slug)
+    for (kind, lang), slugs in missing.items():
+        found = _cards(kind, slugs, lang)
+        for slug in slugs:
+            cards[(kind, lang, slug)] = found.get(slug)
+
+
+def edition_card(kind: str, lang: str, slug: str, cards: dict) -> dict | None:
+    """The card of ``slug``'s edition in ``lang`` (a book or sermon), through
+    the send's ``cards`` cache; ``None`` when that edition isn't published."""
+    prefetch_cards([(kind, lang, slug)], cards)
+    return cards.get((kind, lang, slug))
+
+
+def chapter_path(slug: str, chapter: int, lang: str) -> str:
+    """The site path of chapter ``chapter`` of the ``lang`` edition of ``slug``."""
+    return links.localized(f"books/{slug}/{chapter_segment(slug, chapter)}/", lang)
+
+
+def book_place(slug: str, lang: str, progress: dict, cards: dict) -> dict:
+    """Where a reader is in the ``lang`` edition of book ``slug``, from their
+    progress row (``chapter_order``, ``furthest_order``, ``pct``): the stored
+    chapter (within the book), the chapter ``number`` and count of
+    ``chapters`` as the site shows them (a Bible book's introduction and
+    conclusion have no number: ``chapter_urls``), the percent (0 when never
+    measured), whether a place was ever saved, the chapter's title and its
+    path. The edition's chapter titles are looked up once per send."""
+    from library.models import Chapter
+
+    key = ("chapters", lang, slug)
+    if key not in cards:
+        cards[key] = dict(
+            Chapter.objects.filter(book__slug=slug, book__language=lang).values_list("order", "title")
+        )
+    titles = cards[key]
+    chapter = min(max(progress.get("chapter_order") or 1, 1), max(len(titles), 1))
+    pct = progress.get("pct") or 0
+    bible = bible_chapter_counts().get(slug)
+    if bible is None:
+        number, chapters = chapter, len(titles)
+    else:
+        segment = chapter_segment(slug, chapter)
+        number, chapters = (int(segment) if segment.isdigit() else None), bible
+    return {
+        "chapter": chapter,
+        "number": number,
+        "chapters": chapters,
+        "pct": pct,
+        "started": chapter > 1 or pct > 0 or (progress.get("furthest_order") or 0) > 1,
+        "title": (titles.get(chapter) or "").strip(),
+        "path": chapter_path(slug, chapter, lang),
+    }
+
+
+def _percent(value: str) -> int:
+    """A progress block's ``pct`` as 0-100 (0 for none or nonsense)."""
+    try:
+        return min(max(int(value), 0), 100)
+    except (TypeError, ValueError):
+        return 0
+
+
 def _continue_card(profile, cards: dict) -> dict | None:
     """The reader's most recent unfinished book, as a card pointing at the
     chapter they reached — in the edition they are reading, which may not be the
@@ -517,24 +618,18 @@ def _continue_card(profile, cards: dict) -> dict | None:
     longer published)."""
     if profile is None or profile.pk is None:
         return None
-    key = ("progress", profile.pk)
-    progress = cards[key] if key in cards else _latest_progress([profile.pk]).get(profile.pk)
+    progress = latest_progress(profile, cards)
     if progress is None:
         return None
     lang, slug = progress["language"], progress["book_slug"]
-    key = (BlockType.BOOK, lang, slug)
-    if key not in cards:
-        cards[key] = _cards(BlockType.BOOK, {slug}, lang).get(slug)
-    card = cards[key]
+    card = edition_card(BlockType.BOOK, lang, slug, cards)
     if card is None:
         return None
     chapter = max(progress["chapter_order"] or 1, 1)
     return {
         **card,
         "chapter": chapter,
-        "url": links.site_url(
-            links.localized(f"books/{slug}/{chapter_segment(slug, chapter)}/", lang)
-        ),
+        "url": links.site_url(chapter_path(slug, chapter, lang)),
     }
 
 
@@ -654,6 +749,39 @@ def resolve(
                     for day, label in zip(days, labels, strict=True)
                 ]
                 out.append({"type": kind, "lamps": lamps, "caption": line(b.get("caption", "")) or ""})
+        elif kind == BlockType.PROGRESS:
+            card = edition_card(b.get("kind", ""), b.get("edition", ""), b.get("slug", ""), cards)
+            if card is not None:
+                fill = _percent(b.get("pct", ""))
+                path = b.get("path", "")
+                out.append(
+                    {
+                        **card,
+                        "type": kind,
+                        "variant": b.get("variant", ""),
+                        "heading": line(b.get("heading", "")) or "",
+                        "eyebrow": line(b.get("eyebrow", "")) or card["author"],
+                        "note": inline_html(paragraph(b["note"])) if b.get("note") else "",
+                        "status": b.get("status", ""),
+                        "fill": fill,
+                        "rest": 100 - fill,
+                        "next": b.get("next", ""),
+                        "label": line(b.get("label", "")) or "",
+                        # Built by code in the edition's own pages: never re-localized.
+                        "url": links.site_url(path) if path else card["url"],
+                    }
+                )
+        elif kind == BlockType.STATS:
+            figures, labels = b.get("values", "").split("|"), b.get("labels", "").split("|")
+            if b.get("values") and len(figures) == len(labels) <= 3:
+                stats = [{"value": v, "label": label} for v, label in zip(figures, labels, strict=True)]
+                out.append({"type": kind, "stats": stats, "width": 100 // len(stats)})
+        elif kind == BlockType.LINK:
+            label = line(b.get("label", ""))
+            if label:
+                out.append(
+                    {"type": kind, "text": line(b.get("text", "")) or "", "label": label, "url": link(b.get("path", ""))}
+                )
         elif kind == BlockType.SCRIPTURE:
             if b.get("text"):
                 out.append(b)
