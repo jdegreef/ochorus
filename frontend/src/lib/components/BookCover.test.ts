@@ -219,6 +219,44 @@ describe('BookCover falls back to a plate', () => {
 		expect(el.querySelector('.skeleton')).not.toBeNull();
 	});
 
+	it("ignores a load or error that lands after its shelf let go of the book", () => {
+		// Tap away from the homepage as a cover finishes: the shelf's item is
+		// gone, so reading `book` through the parent's getter throws (Sentry
+		// OCHORUS-WEB-D / -Z). The cover is leaving; it must not throw.
+		let gone = false;
+		const b = book({ cover_url: '/covers/lord-teach-us-to-pray-2.jpg' });
+		teardown();
+		target = document.createElement('div');
+		document.body.appendChild(target);
+		component = mount(BookCover, {
+			target,
+			props: {
+				get book() {
+					if (gone) throw new TypeError("Cannot read properties of undefined (reading 'book')");
+					return b;
+				}
+			}
+		}) as Record<string, unknown>;
+		const img = target.querySelector('img')!;
+		// A listener's throw never leaves dispatchEvent: the browser reports it
+		// on the window, which is where Sentry picked it up.
+		const reported: unknown[] = [];
+		const onError = (e: ErrorEvent) => {
+			reported.push(e.error);
+			e.preventDefault();
+		};
+		window.addEventListener('error', onError);
+		try {
+			gone = true;
+			loadWith(img, 443, 668);
+			img.dispatchEvent(new Event('error'));
+			flushSync();
+		} finally {
+			window.removeEventListener('error', onError);
+		}
+		expect(reported).toEqual([]);
+	});
+
 	it('recognises a cover that finished loading before it hydrated', () => {
 		// The prerendered <img> is fetched before the scripts arrive, so its
 		// `load` event can fire before `onload` is attached — and is never

@@ -151,14 +151,39 @@
 	const loaded = $derived(loadedUrl === book.cover_url);
 	const failed = $derived(failedUrl === book.cover_url);
 
+	/**
+	 * The book's cover url, or null when the book is no longer there to ask.
+	 *
+	 * An image's `load` / `error` event can arrive after the shelf that drew
+	 * this cover has let go of its book: the reader taps away from the homepage
+	 * as a cover finishes, and the parent's `book={c.book}` (Tonight's shelf) or
+	 * `book={lead.book}` (the week's book) now reads `undefined.book` and throws
+	 * (Sentry OCHORUS-WEB-D / -Z). The cover is on its way out, so there is
+	 * nothing to record.
+	 */
+	function liveUrl(): string | null {
+		try {
+			return book.cover_url;
+		} catch {
+			return null;
+		}
+	}
+
 	/** What a cover that has loaded tells us: that it is here (the placeholder
 	 *  can go), and its shape (whether a designed cover needs its mat). */
 	function onLoaded(img: HTMLImageElement) {
-		loadedUrl = book.cover_url;
+		const url = liveUrl();
+		if (url === null) return;
+		loadedUrl = url;
 		if (img.naturalHeight) {
 			ratio = img.naturalWidth / img.naturalHeight;
-			ratioUrl = book.cover_url;
+			ratioUrl = url;
 		}
+	}
+
+	function onFailed() {
+		const url = liveUrl();
+		if (url !== null) failedUrl = url;
 	}
 
 	/**
@@ -435,7 +460,7 @@
 			width={priority ? 300 : undefined}
 			height={priority ? 400 : undefined}
 			onload={(e) => onLoaded(e.currentTarget as HTMLImageElement)}
-			onerror={() => (failedUrl = book.cover_url)}
+			onerror={onFailed}
 			use:whenComplete={source}
 			style={groundStyle}
 			class="cover-ground absolute inset-0 h-full w-full {needsMat
