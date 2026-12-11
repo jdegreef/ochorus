@@ -578,9 +578,13 @@ def _active(
         },
     ]
     finished = _finished_this_week(profile, since)
-    # Each book finished this week, celebrated; the last carries a milestone.
+    # Each book finished this week gets its card; the cheer is said once, on
+    # the first, and the last carries a milestone (a single card: the
+    # milestone in place of the cheer).
     done = _published([_Work.of(p) for p in finished.values()], cards)
     cheers = [_progress_card(words, work, cards, finished=True) for work in done]
+    for card in cheers[1:]:
+        del card["note"]
     if milestone := _milestone(profile, len(finished)):
         line = _fill(words["milestone_line"], count=milestone)
         if cheers:

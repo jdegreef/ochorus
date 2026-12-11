@@ -612,6 +612,18 @@ class ActiveWeekTests(TestCase):
         self.assertEqual(second["slug"], "second")
         self.assertEqual(second["note"], "That’s 3 books finished on Ochorus! 📚")
 
+    def test_well_done_is_said_once_for_several_books(self):
+        _read_on(self.profile, SUNDAY)
+        for slug, days in (("one", 4), ("two", 3), ("three", 2)):
+            _book(slug)
+            _progress(self.profile, slug, finished_at=NOW - timedelta(days=days))
+        one, two, three = _blocks(self._built(), BlockType.PROGRESS)
+        self.assertEqual(one["note"], "Well done, {name}! 🎉")
+        # The 3rd book finished: the milestone, not the cheer again.
+        self.assertNotIn("note", two)
+        self.assertEqual(three["note"], "That’s 3 books finished on Ochorus! 📚")
+        self.assertEqual([b["eyebrow"] for b in (one, two, three)], ["Finished"] * 3)
+
     def test_the_milestone_alone_when_the_book_finished_is_not_published(self):
         _read_on(self.profile, SUNDAY)
         for slug in ("old-0", "old-1"):
