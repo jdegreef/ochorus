@@ -492,6 +492,43 @@ class ActiveWeekTests(TestCase):
         self.assertEqual(main["slug"], "timed")
         self.assertEqual((row["slug"], row["variant"]), ("started", "row"))
 
+    def test_two_books_and_a_sermon(self):
+        # Time counted on one book; the other book and the sermon only moved
+        # their place. The book read longest is the main card; the rows follow,
+        # the most recently opened first (here the sermon).
+        _read_on(self.profile, SUNDAY)
+        _book("first", title="First")
+        _progress(
+            self.profile, "first", pct=40, client_updated_at=NOW - timedelta(days=3)
+        )
+        _session(self.profile, "first", 1200)
+        _book("second", title="Second")
+        _progress(
+            self.profile, "second", pct=10, client_updated_at=NOW - timedelta(days=2)
+        )
+        Sermon.objects.create(
+            author=Author.objects.create(slug="preacher", name="Preacher"),
+            slug="a-sermon",
+            title="A Sermon",
+            body_html="<p>x</p>",
+        )
+        ReadingProgress.objects.create(
+            profile=self.profile,
+            kind=WorkKind.SERMON,
+            book_slug="a-sermon",
+            client_updated_at=NOW - timedelta(days=1),
+        )
+        main, sermon, book = _blocks(self._built(), BlockType.PROGRESS)
+        self.assertEqual(
+            (main["slug"], main["heading"]), ("first", "Pick up where you left off")
+        )
+        self.assertEqual(
+            (sermon["slug"], sermon["variant"], sermon["status"], sermon["heading"]),
+            ("a-sermon", "row", "Sermon", "Also this week"),
+        )
+        self.assertEqual((book["slug"], book["variant"]), ("second", "row"))
+        self.assertEqual(book["pct"], "10")
+
     def test_with_no_sessions_the_books_whose_place_moved(self):
         _read_on(self.profile, SUNDAY)
         _book("moved")
