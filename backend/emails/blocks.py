@@ -164,10 +164,14 @@ _ITALIC = re.compile(
 def inline_html(text: str) -> SafeString:
     """A text block's paragraph as HTML: escaped first — so nothing a writer
     types becomes markup — then ``***both***``, ``**bold**`` → ``<strong>`` and
-    ``*italic*`` → ``<em>``. The only markup a text block can carry."""
+    ``*italic*`` → ``<em>``. The only markup a text block can carry. A single
+    line break becomes ``<br>``: some mail apps drop the template's
+    ``white-space:pre-line`` and would run the lines together (the sign-off's
+    "Grace and peace," and "The Ochorus team")."""
     html = _BOTH.sub(r"<strong><em>\1</em></strong>", escape(text))
     html = _BOLD.sub(r"<strong>\1</strong>", html)
-    return mark_safe(_ITALIC.sub(r"<em>\1</em>", html))  # noqa: S308 — escaped above
+    html = _ITALIC.sub(r"<em>\1</em>", html).replace("\n", "<br>")
+    return mark_safe(html)  # noqa: S308 — escaped above
 
 
 def clean(blocks) -> list[dict]:
