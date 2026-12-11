@@ -1,0 +1,73 @@
+{
+ "why": "Extraction slips in The Baptism with the Holy Spirit, found while translating it to Indonesian (job #11568): stray spaces inside quotation marks and before punctuation, spaced colons in citations, Bible-website verse numbers left inside quotations (‘15 And if we know’, ‘39 The promise’), missing full stops, a spaced outline numeral, a stray capital and a verb-agreement slip.",
+ "replacements": [
+  [
+   "on any of them).”It is clear",
+   "on any of them).” It is clear"
+  ],
+  [
+   "their hands: “ I am going to send you",
+   "their hands: “I am going to send you"
+  ],
+  [
+   "but the Spirit gives life .”",
+   "but the Spirit gives life.”"
+  ],
+  [
+   "found in this same verse : “Be baptized",
+   "found in this same verse: “Be baptized"
+  ],
+  [
+   "a Whole burnt offering",
+   "a whole burnt offering"
+  ],
+  [
+   "7 . The seventh and last step is found in Mark 11:24 :",
+   "7. The seventh and last step is found in Mark 11:24:"
+  ],
+  [
+   "(Hebrews 4:6) There are many",
+   "(Hebrews 4:6). There are many"
+  ],
+  [
+   "just by this unbelief It should be added",
+   "just by this unbelief. It should be added"
+  ],
+  [
+   "he hears us. 15 And if we know that he hears us",
+   "he hears us. And if we know that he hears us"
+  ],
+  [
+   "the gift of the Holy Spirit. 39 The promise is for you",
+   "the gift of the Holy Spirit. The promise is for you"
+  ],
+  [
+   "there was no waiting. “ After they prayed",
+   "there was no waiting. “After they prayed"
+  ],
+  [
+   "“baptised with the Holy Spirit” (Acts 1: 5)",
+   "“baptised with the Holy Spirit” (Acts 1:5)"
+  ],
+  [
+   "the expression “ Filled with the Holy Ghost” is used",
+   "the expression “Filled with the Holy Ghost” is used"
+  ],
+  [
+   "<p>I . First of all",
+   "<p>I. First of all"
+  ],
+  [
+   "greed for money . It was",
+   "greed for money. It was"
+  ],
+  [
+   "Many men has not consciously gone back",
+   "Many men have not consciously gone back"
+  ],
+  [
+   "hence forth there is laid up",
+   "henceforth there is laid up"
+  ]
+ ]
+}

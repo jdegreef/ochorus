@@ -20,6 +20,13 @@
       "Plan backed by the id editions of around-the-wicket-gate (Di Depan Pintu Gerbang Sempit, #11547) and how-to-succeed-in-the-christian-life (Cara Berhasil dalam Kehidupan Kristen, #11548), shipped in the same PR so seed_plans does not publish an English-titled card in Indonesian; its 13 articles are already on main in Indonesian. AI-drafted."
     ]
   },
+  "power-from-on-high": {
+    "title": "Kuasa dari Tempat Tinggi: Roh Kudus",
+    "description": "Empat minggu bersama R. A. Torrey tentang hidup yang dipenuhi Roh: pertama baptisan dengan Roh Kudus dan kuasa yang dibawanya untuk pelayanan, lalu pembahasan yang lebih lengkap tentang Pribadi dan karya Roh yang tinggal di dalam setiap orang percaya.",
+    "note": [
+      "CURATED plan backed by baptism-with-the-holy-spirit and the-person-and-work-of-the-holy-spirit, whose id editions (Baptisan dengan Roh Kudus, Pribadi dan Karya Roh Kudus; book jobs #11568, #11569) complete it in id, so this prose ships in the same PR. 'Kuasa dari tempat tinggi' is OWB-id Luke 24:49's wording. AI-written."
+    ]
+  },
   "praying-men": {
     "title": "Orang-orang yang Berdoa: Sekolah Doa bersama E. M. Bounds",
     "description": "Tujuh minggu dalam tungku syafaat bersama rasul doa yang agung. E. M. Bounds mulai dengan kebutuhan sang pengkhotbah sendiri akan kuasa, lalu menguraikan tujuan yang membuat doa menang, dan betapa pentingnya doa sebagai seluruh pekerjaan kehidupan Kristen.",

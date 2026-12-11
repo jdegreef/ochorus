@@ -75,8 +75,7 @@
    "space-before-punct": 2
   },
   "baptism-with-the-holy-spirit": {
-   "orphan-close-quote": 1,
-   "space-before-punct": 5
+   "orphan-close-quote": 1
   },
   "blessed-trust": {
    "space-before-punct": 2
@@ -152,7 +151,7 @@
    "space-before-punct": 2
   },
   "divine-healing": {
-   "space-before-punct": 10
+   "space-before-punct": 9
   },
   "elijahs-weakness-and-its-cure": {
    "space-before-punct": 2

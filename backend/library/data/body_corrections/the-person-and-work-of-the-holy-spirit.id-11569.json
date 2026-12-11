@@ -1,0 +1,1393 @@
+{
+ "why": "Extraction slips in The Person and Work of the Holy Spirit, found while translating it to Indonesian (job #11569): OCR word splits (‘bec omes’, ‘Spi rit’), spaces before punctuation and inside quotation marks, spaced hyphens in verse ranges, Bible-website verse numbers and footnote markers left inside quotations (‘[a]’, ‘13 When’), running book and chapter headers spliced into sentences, a Bible-website section heading inside Acts 13:2-4, doubled full stops, and a handful of plain typos (‘know’ for ‘known’, ‘uncleareness’, ‘awaiting for’, ‘write me’ for KJV ‘write I’).",
+ "replacements": [
+  [
+   "Holy Spirit b ut wrongly",
+   "Holy Spirit but wrongly"
+  ],
+  [
+   "hostile to God, f or it does not",
+   "hostile to God, for it does not"
+  ],
+  [
+   "Ephesians 4:30: “30 And do not grieve",
+   "Ephesians 4:30: “And do not grieve"
+  ],
+  [
+   "turned his back upon that do or and gone",
+   "turned his back upon that door and gone"
+  ],
+  [
+   "“Grieve not t he Holy Spirit",
+   "“Grieve not the Holy Spirit"
+  ],
+  [
+   "“T he Holy Spirit sees",
+   "“The Holy Spirit sees"
+  ],
+  [
+   "Here, the Hol y Spirit",
+   "Here, the Holy Spirit"
+  ],
+  [
+   "the Spirit himself interc edes",
+   "the Spirit himself intercedes"
+  ],
+  [
+   "John 16:12 - 14",
+   "John 16:12-14"
+  ],
+  [
+   "withhold your m anna from their mouth",
+   "withhold your manna from their mouth"
+  ],
+  [
+   "in Asia. 7 And when they had come up to Mysia",
+   "in Asia. And when they had come up to Mysia"
+  ],
+  [
+   "to care for the church of God,[a] which he obtained",
+   "to care for the church of God, which he obtained"
+  ],
+  [
+   "another Helper,[a] to be with you forever",
+   "another Helper, to be with you forever"
+  ],
+  [
+   "So he turned an d became",
+   "So he turned and became"
+  ],
+  [
+   "You cannot grieve a me re influence",
+   "You cannot grieve a mere influence"
+  ],
+  [
+   "and to k eep back for yourself",
+   "and to keep back for yourself"
+  ],
+  [
+   "every sin and blasphemy will be forgi ven people",
+   "every sin and blasphemy will be forgiven people"
+  ],
+  [
+   "the Holy Spirit is a Person .</p>",
+   "the Holy Spirit is a Person.</p>"
+  ],
+  [
+   "most orthodox of our modern denominations , said",
+   "most orthodox of our modern denominations, said"
+  ],
+  [
+   "Praise Father, Son, and Holy Ghost. ” Doubtless",
+   "Praise Father, Son, and Holy Ghost.” Doubtless"
+  ],
+  [
+   "and the communion of the Holy Ghost be with you all ”",
+   "and the communion of the Holy Ghost be with you all”"
+  ],
+  [
+   "But it is not enough to believe the doctrine one must know",
+   "But it is not enough to believe the doctrine; one must know"
+  ],
+  [
+   "“ These things God has revealed to us through the Spirit",
+   "“These things God has revealed to us through the Spirit"
+  ],
+  [
+   "we read in John 16:12-1,",
+   "we read in John 16:12-13,"
+  ],
+  [
+   "bear them now. 13 When the Spirit of truth comes",
+   "bear them now. When the Spirit of truth comes"
+  ],
+  [
+   "the things that are to come .”",
+   "the things that are to come.”"
+  ],
+  [
+   "gives me life. ”",
+   "gives me life.”"
+  ],
+  [
+   "“Whe n you send forth",
+   "“When you send forth"
+  ],
+  [
+   "“ It is the Spirit who gives life",
+   "“It is the Spirit who gives life"
+  ],
+  [
+   "are spirit and life. ”",
+   "are spirit and life.”"
+  ],
+  [
+   "his Spirit who dwells in you .”",
+   "his Spirit who dwells in you.”"
+  ],
+  [
+   "became a living being .”",
+   "became a living being.”"
+  ],
+  [
+   "rules justly over m en, ruling in the fear of God,”",
+   "rules justly over men, ruling in the fear of God.”"
+  ],
+  [
+   "In v erse five,",
+   "In verse five,"
+  ],
+  [
+   "the whole earth i s full of his glory!”",
+   "the whole earth is full of his glory!”"
+  ],
+  [
+   "which in the Old Testament 20, The Person and Work of The Holy Spirit distinctly name Jehovah",
+   "which in the Old Testament distinctly name Jehovah"
+  ],
+  [
+   "found in Exodus 16:7, Here we read,",
+   "found in Exodus 16:7. Here we read,"
+  ],
+  [
+   "“Th erefore, as the Holy Spirit says,",
+   "“Therefore, as the Holy Spirit says,"
+  ],
+  [
+   "my works for forty years..”",
+   "my works for forty years.”"
+  ],
+  [
+   "“14 the grace of the Lord Jesus Christ",
+   "“The grace of the Lord Jesus Christ"
+  ],
+  [
+   "and when Je sus also had been baptized",
+   "and when Jesus also had been baptized"
+  ],
+  [
+   "and he w ill give you another Helper, to be with you forever,” Here",
+   "and he will give you another Helper, to be with you forever.” Here"
+  ],
+  [
+   "that you yourselves are se eing and hearing” In this passage",
+   "that you yourselves are seeing and hearing.” In this passage"
+  ],
+  [
+   "In John 15 :26, it is Jesus",
+   "In John 15:26, it is Jesus"
+  ],
+  [
+   "Just as we are elsewhere tau ght that",
+   "Just as we are elsewhere taught that"
+  ],
+  [
+   "Here we have two names of th e Spirit",
+   "Here we have two names of the Spirit"
+  ],
+  [
+   "This bec omes more evident",
+   "This becomes more evident"
+  ],
+  [
+   "John 3:6 - 8,",
+   "John 3:6-8,"
+  ],
+  [
+   "in one p art of this passage",
+   "in one part of this passage"
+  ],
+  [
+   "born of the ‘Wind.’ ”",
+   "born of the ‘Wind.’”"
+  ],
+  [
+   "(The w ord translated",
+   "(The word translated"
+  ],
+  [
+   "I asked different people whe ther they",
+   "I asked different people whether they"
+  ],
+  [
+   "(4) The Sp irit, like the wind",
+   "(4) The Spirit, like the wind"
+  ],
+  [
+   "cease to blow fo r a single hour",
+   "cease to blow for a single hour"
+  ],
+  [
+   "again and again in the Scrip tures",
+   "again and again in the Scriptures"
+  ],
+  [
+   "unless one i s born of water",
+   "unless one is born of water"
+  ],
+  [
+   "he cannot enter the kingdo m of God.” The thought",
+   "he cannot enter the kingdom of God.” The thought"
+  ],
+  [
+   "that you[a] are God&#x27;s temple",
+   "that you are God&#x27;s temple"
+  ],
+  [
+   "Isaiah 11:2, A. R. V ., “A nd the Spirit",
+   "Isaiah 11:2, A.R.V., “And the Spirit"
+  ],
+  [
+   "The Holy Spi rit is called “The Spirit of the living God” in 2 Corinthians 3:3 :",
+   "The Holy Spirit is called “The Spirit of the living God” in 2 Corinthians 3:3:"
+  ],
+  [
+   "the context. Apostle Paul is drawing a contrast",
+   "the context. The Apostle Paul is drawing a contrast"
+  ],
+  [
+   "who in this connectio n is called",
+   "who in this connection is called"
+  ],
+  [
+   "He is the Spirit of the living God , and it is His work",
+   "He is the Spirit of the living God, and it is His work"
+  ],
+  [
+   "the Spirit of the living God , to give us",
+   "the Spirit of the living God, to give us"
+  ],
+  [
+   "“Being therefore exalted a t the right hand",
+   "“Being therefore exalted at the right hand"
+  ],
+  [
+   "why the H oly Spirit is called",
+   "why the Holy Spirit is called"
+  ],
+  [
+   "In a similar w ay in John 15:26",
+   "In a similar way in John 15:26"
+  ],
+  [
+   "he will bear witness about me” This is the work",
+   "he will bear witness about me.” This is the work"
+  ],
+  [
+   "of that we all are witnesses. 33 Being therefore",
+   "of that we all are witnesses. Being therefore"
+  ],
+  [
+   "to speak the word in Asia. 7 And when they",
+   "to speak the word in Asia. And when they"
+  ],
+  [
+   "If you then, who are evil, kn ow how to give",
+   "If you then, who are evil, know how to give"
+  ],
+  [
+   "the same name a s that given above",
+   "the same name as that given above"
+  ],
+  [
+   "that is, the Holy Spirit (Acts 1:4 -5) The great promise",
+   "that is, the Holy Spirit (Acts 1:4-5). The great promise"
+  ],
+  [
+   "The Holy Spirit is cal led the Spirit of holiness",
+   "The Holy Spirit is called the Spirit of holiness"
+  ],
+  [
+   "two names of the Holy Spirit i n this passage",
+   "two names of the Holy Spirit in this passage"
+  ],
+  [
+   "first, the Spirit of judgment . The Holy Spirit",
+   "first, the Spirit of judgment. The Holy Spirit"
+  ],
+  [
+   "he will speak, a nd he will declare",
+   "he will speak, and he will declare"
+  ],
+  [
+   "the Spirit of wisdom and understan ding in Isaiah 11:2",
+   "the Spirit of wisdom and understanding in Isaiah 11:2"
+  ],
+  [
+   "“of power, love, and a sound mind ” o r sound sense",
+   "“of power, love, and a sound mind” or sound sense"
+  ],
+  [
+   "has set you[a] free in Christ Jesus",
+   "has set you free in Christ Jesus"
+  ],
+  [
+   "in Hebrews 1:9 : “ You have loved",
+   "in Hebrews 1:9: “You have loved"
+  ],
+  [
+   "how God anoin ted Jesus of Nazareth",
+   "how God anointed Jesus of Nazareth"
+  ],
+  [
+   "“ The Spirit of the Lord is upon me, because he has anointed me to proclaim good news to the poor ,”",
+   "“The Spirit of the Lord is upon me, because he has anointed me to proclaim good news to the poor,”"
+  ],
+  [
+   "that He was anointed ; so, of course",
+   "that He was anointed; so, of course"
+  ],
+  [
+   "“ the joy of the Holy Ghost ” (1 Thessalonians 1:6)",
+   "“the joy of the Holy Ghost” (1 Thessalonians 1:6)"
+  ],
+  [
+   "“the Spirit of grace and supplication” in, Zechariah 12:10",
+   "“the Spirit of grace and supplication” in Zechariah 12:10"
+  ],
+  [
+   "as one weeps over a firstborn..”",
+   "as one weeps over a firstborn.”"
+  ],
+  [
+   "because the Spirit of glory[a] and of God rests upon you",
+   "because the Spirit of glory and of God rests upon you"
+  ],
+  [
+   "and the infinite majest y of the Holy Spirit",
+   "and the infinite majesty of the Holy Spirit"
+  ],
+  [
+   "And in John 15:26 (KJV ),",
+   "And in John 15:26 (KJV),"
+  ],
+  [
+   "even the Spirit of truth, w hich proceedeth",
+   "even the Spirit of truth, which proceedeth"
+  ],
+  [
+   "It is a word difficult of adequate translate into any one word in English.",
+   "It is a word difficult of adequate translation into any one word in English."
+  ],
+  [
+   "these things write me unto you, that ye sin not.",
+   "these things write I unto you, that ye sin not."
+  ],
+  [
+   "Sometimes when we think of the Holy Spirit , He seems",
+   "Sometimes when we think of the Holy Spirit, He seems"
+  ],
+  [
+   "our “Stand - byer” or our “part - taker,”",
+   "our “Stand-byer” or our “part-taker,”"
+  ],
+  [
+   "the thought came to me, “Her e you are all alone.”",
+   "the thought came to me, “Here you are all alone.”"
+  ],
+  [
+   "sitting on the footboard of my bed , grinning",
+   "sitting on the footboard of my bed, grinning"
+  ],
+  [
+   "She hurried to me and s aid,",
+   "She hurried to me and said,"
+  ],
+  [
+   "A yea r and a half passed by.",
+   "A year and a half passed by."
+  ],
+  [
+   "the first thin g she said was",
+   "the first thing she said was"
+  ],
+  [
+   "“Why didn&#x27;t you say something to them ?”",
+   "“Why didn&#x27;t you say something to them?”"
+  ],
+  [
+   "creation was in and through the Son of God . For example",
+   "creation was in and through the Son of God. For example"
+  ],
+  [
+   "it is through the agen cy of the breath of God",
+   "it is through the agency of the breath of God"
+  ],
+  [
+   "concerning sin and righteousness a nd judgment:",
+   "concerning sin and righteousness and judgment:"
+  ],
+  [
+   "to convict men of sin . That is",
+   "to convict men of sin. That is"
+  ],
+  [
+   "On e night, one of the officers",
+   "One night, one of the officers"
+  ],
+  [
+   "I thought to myself , “That man",
+   "I thought to myself, “That man"
+  ],
+  [
+   "“Oh,” h e groaned, “I don&#x27;t know what the matter with me is . I never",
+   "“Oh,” he groaned, “I don&#x27;t know what the matter with me is. I never"
+  ],
+  [
+   "the Holy Spirit has no Way of getting at",
+   "the Holy Spirit has no way of getting at"
+  ],
+  [
+   "“ An angel ” appeared",
+   "“An angel” appeared"
+  ],
+  [
+   "“Send men to Joppa, and call for Simon , whose surname is Peter, He will tell you a message through which you and everyone in your household wil l be saved” (Acts 11:13 - 14)",
+   "“Send men to Joppa, and call for Simon, whose surname is Peter; he will tell you a message through which you and everyone in your household will be saved” (Acts 11:13-14)"
+  ],
+  [
+   "the sin of unbelief i n Jesus Christ, “Of sin because they believe not on Me ,” says",
+   "the sin of unbelief in Jesus Christ, “Of sin because they believe not on Me,” says"
+  ],
+  [
+   "they were pricked in their hearts. ” This",
+   "they were pricked in their hearts.” This"
+  ],
+  [
+   "“Oh, I wis h I could believe.",
+   "“Oh, I wish I could believe."
+  ],
+  [
+   "He convicts in respect of righteousness .</p>",
+   "He convicts in respect of righteousness.</p>"
+  ],
+  [
+   "convict the world concerning sin and righteousness and judgment. ” That is",
+   "convict the world concerning sin and righteousness and judgment.” That is"
+  ],
+  [
+   "he will bear witness abo ut me.",
+   "he will bear witness about me."
+  ],
+  [
+   "“A nd we are his witnesses of these things",
+   "“And we are his witnesses of these things"
+  ],
+  [
+   "his face lightens up and h e exclaims",
+   "his face lightens up and he exclaims"
+  ],
+  [
+   "“but th ese are written so that you may believe",
+   "“but these are written so that you may believe"
+  ],
+  [
+   "I have got them to sur render their will to God",
+   "I have got them to surrender their will to God"
+  ],
+  [
+   "It was a unique way of putting it , but",
+   "It was a unique way of putting it, but"
+  ],
+  [
+   "Not by works done in righteo usness",
+   "Not by works done in righteousness"
+  ],
+  [
+   "salvation c omes through",
+   "salvation comes through"
+  ],
+  [
+   "“ Since you have been born again",
+   "“Since you have been born again"
+  ],
+  [
+   "a kind of first fruits of his creatures. ”",
+   "a kind of first fruits of his creatures.”"
+  ],
+  [
+   "“ For the letter kills, but the Spirit gives life . ”",
+   "“For the letter kills, but the Spirit gives life.”"
+  ],
+  [
+   "(“The nat ural person",
+   "(“The natural person"
+  ],
+  [
+   "Galatians 5:22 -23",
+   "Galatians 5:22-23"
+  ],
+  [
+   "( Luke 8:11",
+   "(Luke 8:11"
+  ],
+  [
+   "affections in ha rmony with",
+   "affections in harmony with"
+  ],
+  [
+   "You must be bor n again",
+   "You must be born again"
+  ],
+  [
+   "in quittin g his meanness",
+   "in quitting his meanness"
+  ],
+  [
+   "You ma y become like Jesus Christ",
+   "You may become like Jesus Christ"
+  ],
+  [
+   "“Do you not know that you[a] are God&#x27;s temple",
+   "“Do you not know that you are God&#x27;s temple"
+  ],
+  [
+   "Th is passage refers",
+   "This passage refers"
+  ],
+  [
+   "the night before His cruci fixion, “ And I will ask",
+   "the night before His crucifixion, “And I will ask"
+  ],
+  [
+   "and will be in you ” ( John 14:16-17)",
+   "and will be in you” (John 14:16-17)"
+  ],
+  [
+   "She had s aid to Him",
+   "She had said to Him"
+  ],
+  [
+   "How true that is o f every earthly fountain",
+   "How true that is of every earthly fountain"
+  ],
+  [
+   "But then Jesus said , “ But whoever drinks",
+   "But then Jesus said, “But whoever drinks"
+  ],
+  [
+   "welling up to eternal life. ” The water",
+   "welling up to eternal life.” The water"
+  ],
+  [
+   "as a wellspringing up into everlasting life",
+   "as a well springing up into everlasting life"
+  ],
+  [
+   "“Yes, I go to t he theatre whenever I want to. I don&#x27;t want to.”",
+   "“Yes, I go to the theatre whenever I want to. I don&#x27;t want to.”"
+  ],
+  [
+   "In Romans 8:2 , Apostle Paul writes",
+   "In Romans 8:2, Apostle Paul writes"
+  ],
+  [
+   "While the law of God outside him s aid",
+   "While the law of God outside him said"
+  ],
+  [
+   "“when the commandm ent came”",
+   "“when the commandment came”"
+  ],
+  [
+   "The pronoun “I” occurs twenty -seven times",
+   "The pronoun “I” occurs twenty-seven times"
+  ],
+  [
+   "Satan took advantage of his self -confidence",
+   "Satan took advantage of his self-confidence"
+  ],
+  [
+   "that you may be filled w ith all the fullness of God",
+   "that you may be filled with all the fullness of God"
+  ],
+  [
+   "In Christ on the cross of Calva ry, made",
+   "In Christ on the cross of Calvary, made"
+  ],
+  [
+   "Herein lies the secret of a Christ like life.",
+   "Herein lies the secret of a Christlike life."
+  ],
+  [
+   "<p>Chapter 12. The Holy Spirit Forming Christ within Us. We hear a great deal",
+   "<p>We hear a great deal"
+  ],
+  [
+   "(1 Jo hn 2:6)",
+   "(1 John 2:6)"
+  ],
+  [
+   "taking fast hold. The Person and Work of the Holy Spirit upon it.",
+   "taking fast hold upon it."
+  ],
+  [
+   "Th e Authorized Version reads",
+   "The Authorized Version reads"
+  ],
+  [
+   "the translators Chapter 12. The Holy Spirit Forming Christ within Us. The Authorized Version staggered",
+   "the translators of the Authorized Version staggered"
+  ],
+  [
+   "undertakes to do for u s, to fill us",
+   "undertakes to do for us, to fill us"
+  ],
+  [
+   "joint - heirs with Jesus Christ” (Romans 8:17), I.e.,",
+   "joint-heirs with Jesus Christ” (Romans 8:17), i.e.,"
+  ],
+  [
+   "“The f ruit of the Spirit is love",
+   "“The fruit of the Spirit is love"
+  ],
+  [
+   "but the fruit, i.e. , if the Spirit",
+   "but the fruit, i.e., if the Spirit"
+  ],
+  [
+   "profound meditat ion",
+   "profound meditation"
+  ],
+  [
+   "who loved me and gave himself f or me.",
+   "who loved me and gave himself for me."
+  ],
+  [
+   "(1 Peter 1:2-2, 1 Thessalonians 2:13)",
+   "(1 Peter 1:2, 2 Thessalonians 2:13)"
+  ],
+  [
+   "in which cultivating graces of character is right., we look",
+   "in which cultivating graces of character is right: we look"
+  ],
+  [
+   "to make us this tha t we ought to be",
+   "to make us this that we ought to be"
+  ],
+  [
+   "Settle it, ho wever, clearly",
+   "Settle it, however, clearly"
+  ],
+  [
+   "that they are “ the fruit of the Spirit .”",
+   "that they are “the fruit of the Spirit.”"
+  ],
+  [
+   "A life governed by rules without one is a life of bondage .",
+   "A life governed by rules without one is a life of bondage."
+  ],
+  [
+   "the Spirit who gives us the p lace of sons",
+   "the Spirit who gives us the place of sons"
+  ],
+  [
+   "“Oh, but,” the man said, “ The Spirit of God is leading us",
+   "“Oh, but,” the man said, “the Spirit of God is leading us"
+  ],
+  [
+   "are “ sons of God,” that is",
+   "are “sons of God,” that is"
+  ],
+  [
+   "is found in Romans 8:15-16., “For you",
+   "is found in Romans 8:15-16: “For you"
+  ],
+  [
+   "but “ together with” it",
+   "but “together with” it"
+  ],
+  [
+   "and cry ing through our hearts",
+   "and crying through our hearts"
+  ],
+  [
+   "We trust Him as we never even trusted our earthly Father.",
+   "We trust Him as we never even trusted our earthly father."
+  ],
+  [
+   "call Him “Abba” ( papa), “Father,” no langua ge can describe",
+   "call Him “Abba” (papa), “Father,” no language can describe"
+  ],
+  [
+   "whatsoev er I have said unto you",
+   "whatsoever I have said unto you"
+  ],
+  [
+   "I am thirty - two years old",
+   "I am thirty-two years old"
+  ],
+  [
+   "when you need t hem.",
+   "when you need them."
+  ],
+  [
+   "This prom ise was made",
+   "This promise was made"
+  ],
+  [
+   "no amount of mere study of the Word, ev en, would",
+   "no amount of mere study of the Word, even, would"
+  ],
+  [
+   "We read in 1 Corinthians 2:9-13, “ What no eye",
+   "We read in 1 Corinthians 2:9-13, “What no eye"
+  ],
+  [
+   "in the wisdom of me n but in the power of God",
+   "in the wisdom of men but in the power of God"
+  ],
+  [
+   "What is needed is Hol y Ghost power",
+   "What is needed is Holy Ghost power"
+  ],
+  [
+   "building you rselves up",
+   "building yourselves up"
+  ],
+  [
+   "Ephesians 6:18, “ Praying at all times",
+   "Ephesians 6:18, “Praying at all times"
+  ],
+  [
+   "making supplication for all the saints .”",
+   "making supplication for all the saints.”"
+  ],
+  [
+   "guides the believer in prayer .",
+   "guides the believer in prayer."
+  ],
+  [
+   "Today do not know how to pray as we must",
+   "Today we do not know how to pray as we must"
+  ],
+  [
+   "always at hand to help ( John 14:16-17)",
+   "always at hand to help (John 14:16-17)"
+  ],
+  [
+   "True prayer is prayer in the Spirit ( i.e. , the prayer",
+   "True prayer is prayer in the Spirit (i.e., the prayer"
+  ],
+  [
+   "is not t rue prayer",
+   "is not true prayer"
+  ],
+  [
+   "True thanksgiving is “ to God, even the Father,” through , or",
+   "True thanksgiving is “to God, even the Father,” through, or"
+  ],
+  [
+   "in our wor ship, we are taken up with Him",
+   "in our worship, we are taken up with Him"
+  ],
+  [
+   "(John 4:23 -24)",
+   "(John 4:23-24)"
+  ],
+  [
+   "wor ship may not be “in the Spirit,” i.e. , inspired",
+   "worship may not be “in the Spirit,” i.e., inspired"
+  ],
+  [
+   "While they were wo rshiping the Lord",
+   "While they were worshiping the Lord"
+  ],
+  [
+   "sent them off. Barnabas and Saul in Cyprus. So, being sent out",
+   "sent them off. So, being sent out"
+  ],
+  [
+   "and sends them forth into the work . He",
+   "and sends them forth into the work. He"
+  ],
+  [
+   "He made His will know in any",
+   "He made His will known in any"
+  ],
+  [
+   "He made His will know, and He is willing to make His will know to us",
+   "He made His will known, and He is willing to make His will known to us"
+  ],
+  [
+   "Holy Spirit&#x27;s call ?",
+   "Holy Spirit&#x27;s call?"
+  ],
+  [
+   "The record r eads, “As they ministered to the Lord, and fasted .”",
+   "The record reads, “As they ministered to the Lord, and fasted.”"
+  ],
+  [
+   "what to do and what not to do .",
+   "what to do and what not to do."
+  ],
+  [
+   "“And he rose and we nt.",
+   "“And he rose and went."
+  ],
+  [
+   "James 1:5-7, “ If any of you",
+   "James 1:5-7, “If any of you"
+  ],
+  [
+   "This is implied in the word “ ask .”",
+   "This is implied in the word “ask.”"
+  ],
+  [
+   "how far al ong he was",
+   "how far along he was"
+  ],
+  [
+   "ought to do next year, b ut the year after",
+   "ought to do next year, but the year after"
+  ],
+  [
+   "(Numbers 9:17 -23)",
+   "(Numbers 9:17-23)"
+  ],
+  [
+   "God&#x27;s guidance is clear .",
+   "God&#x27;s guidance is clear."
+  ],
+  [
+   "The Holy Spir it divides to “each man severally as He will ”",
+   "The Holy Spirit divides to “each man severally as He will”"
+  ],
+  [
+   "We read in R omans 8:11",
+   "We read in Romans 8:11"
+  ],
+  [
+   "cast out demons by the Spirit o f God",
+   "cast out demons by the Spirit of God"
+  ],
+  [
+   "in other tongues a s the Spirit",
+   "in other tongues as the Spirit"
+  ],
+  [
+   "another expression, “ filled with the Holy Spirit, ” used",
+   "another expression, “filled with the Holy Spirit,” used"
+  ],
+  [
+   "not many days from now .” When",
+   "not many days from now.” When"
+  ],
+  [
+   "Then Peter d eclared,”",
+   "Then Peter declared,”"
+  ],
+  [
+   "(Acts 11:15 -17)",
+   "(Acts 11:15-17)"
+  ],
+  [
+   "being baptized with the Holy Ghost , so",
+   "being baptized with the Holy Ghost, so"
+  ],
+  [
+   "“receive the Holy Ghost” ( Acts 2:38; Acts 19:2 - 6)",
+   "“receive the Holy Ghost” (Acts 2:38; Acts 19:2-6)"
+  ],
+  [
+   "“the Holy Ghost came on them” (Acts 19:2 - 6)",
+   "“the Holy Ghost came on them” (Acts 19:2-6)"
+  ],
+  [
+   "whether one has received it or not . This",
+   "whether one has received it or not. This"
+  ],
+  [
+   "“ the Holy Spirit had not as yet fallen upon any of them .”",
+   "“the Holy Spirit had not as yet fallen upon any of them.”"
+  ],
+  [
+   "there is none of this uncleareness in the Bible",
+   "there is none of this unclearness in the Bible"
+  ],
+  [
+   "additional to His regenerating work . This is evident from A cts 1:5",
+   "additional to His regenerating work. This is evident from Acts 1:5"
+  ],
+  [
+   "what does clean through the word me an?",
+   "what does clean through the word mean?"
+  ],
+  [
+   "“ since you have been born again, not of perishable seed but of imperishable, through the living and abiding word of God .”",
+   "“since you have been born again, not of perishable seed but of imperishable, through the living and abiding word of God.”"
+  ],
+  [
+   "“The one who has bat hed does not need to wash, except for his feet,[a] but is completely clean.",
+   "“The one who has bathed does not need to wash, except for his feet, but is completely clean."
+  ],
+  [
+   "apostolic company clean I . e. , regenerate men",
+   "apostolic company clean, i.e., regenerate men"
+  ],
+  [
+   "the name of Jesus Christ , and “had been baptized into the name of the Lo rd Jesus” (v. 16). Certainly , in",
+   "the name of Jesus Christ, and “had been baptized into the name of the Lord Jesus” (v. 16). Certainly, in"
+  ],
+  [
+   "only they had been ba ptised into the name",
+   "only they had been baptised into the name"
+  ],
+  [
+   "the birthright of every believer . It was",
+   "the birthright of every believer. It was"
+  ],
+  [
+   "if any one today has not been baptism by the Holy Spirit",
+   "if any one today has not been baptised by the Holy Spirit"
+  ],
+  [
+   "primarily for, testimony and service . Our Lord",
+   "primarily for, testimony and service. Our Lord"
+  ],
+  [
+   "in Luke 24:49 said , “And behold",
+   "in Luke 24:49 said, “And behold"
+  ],
+  [
+   "that they “ spake the word of God with boldness ” and that “ with great power gave the Apostles their witness to the resurrection of the Lord Jesus .”",
+   "that they “spake the word of God with boldness” and that “with great power gave the Apostles their witness to the resurrection of the Lord Jesus.”"
+  ],
+  [
+   "And Ananias went h is way",
+   "And Ananias went his way"
+  ],
+  [
+   "in the twenty - second verse",
+   "in the twenty-second verse"
+  ],
+  [
+   "“He shall baptise y ou with the Holy Spirit and fire ”",
+   "“He shall baptise you with the Holy Spirit and fire”"
+  ],
+  [
+   "efficiency in testimony and service . It has",
+   "efficiency in testimony and service. It has"
+  ],
+  [
+   "a great variety of manifestatio ns of the power",
+   "a great variety of manifestations of the power"
+  ],
+  [
+   "spoke with tongues ( e.g. , Acts 2:4",
+   "spoke with tongues (e.g., Acts 2:4"
+  ],
+  [
+   "baptized with[a] the Holy Spirit",
+   "baptized with the Holy Spirit"
+  ],
+  [
+   "baptized with[b] the Holy Spirit",
+   "baptized with the Holy Spirit"
+  ],
+  [
+   "blessing you h ave been",
+   "blessing you have been"
+  ],
+  [
+   "boldness in testimony and service .",
+   "boldness in testimony and service."
+  ],
+  [
+   "speak the word of God w ith boldness",
+   "speak the word of God with boldness"
+  ],
+  [
+   "if w e are being examined",
+   "if we are being examined"
+  ],
+  [
+   "you must ju dge",
+   "you must judge"
+  ],
+  [
+   "(Acts 4:8 -12)",
+   "(Acts 4:8-12)"
+  ],
+  [
+   "We must obey God ra ther than men",
+   "We must obey God rather than men"
+  ],
+  [
+   "(Acts 5:29 -32)",
+   "(Acts 5:29-32)"
+  ],
+  [
+   "(Acts 2: 4, 7, 8, 11)",
+   "(Acts 2:4, 7, 8, 11)"
+  ],
+  [
+   "the place in wh ich they were gathered together was shaken, and they were all filled with the Holy Spirit and continued to speak the word of God with boldness. And with great power",
+   "the place in which they were gathered together was shaken, and they were all filled with the Holy Spirit and continued to speak the word of God with boldness. And with great power"
+  ],
+  [
+   "as so on as they were filled",
+   "as soon as they were filled"
+  ],
+  [
+   "making melody in their hearts to the Lord .",
+   "making melody in their hearts to the Lord."
+  ],
+  [
+   "filling his mind with a truths",
+   "filling his mind with truths"
+  ],
+  [
+   "beginning at Jerusalem ( verses. 47, 48)",
+   "beginning at Jerusalem (verses 47, 48)"
+  ],
+  [
+   "for the wor k of witnessing",
+   "for the work of witnessing"
+  ],
+  [
+   "In Acts 10:38, we r ead",
+   "In Acts 10:38, we read"
+  ],
+  [
+   "a voice came from heav en",
+   "a voice came from heaven"
+  ],
+  [
+   "“And Jesus, full of the Holy Spirit , returned from the Jordan, and was led by the Spirit in the wilder ness”",
+   "“And Jesus, full of the Holy Spirit, returned from the Jordan, and was led by the Spirit in the wilderness”"
+  ],
+  [
+   "did not v enture upon His ministry",
+   "did not venture upon His ministry"
+  ],
+  [
+   "while Apollos was at Corinth, Pa ul passed",
+   "while Apollos was at Corinth, Paul passed"
+  ],
+  [
+   "that Christ demands and expects of them .",
+   "that Christ demands and expects of them."
+  ],
+  [
+   "“Hav e you met God?”",
+   "“Have you met God?”"
+  ],
+  [
+   "the first pre achers of the Gospel",
+   "the first preachers of the Gospel"
+  ],
+  [
+   "during these ten da ys",
+   "during these ten days"
+  ],
+  [
+   "there is no need that spend days in waiting",
+   "there is no need that we spend days in waiting"
+  ],
+  [
+   "clothed with power fr om on high.” After that , it would",
+   "clothed with power from on high.” After that, it would"
+  ],
+  [
+   "in the thirty -ninth verse",
+   "in the thirty-ninth verse"
+  ],
+  [
+   "the law o f context",
+   "the law of context"
+  ],
+  [
+   "Turning back to Acts 1:4 - 5, we read",
+   "Turning back to Acts 1:4-5, we read"
+  ],
+  [
+   "went further and said , “And to your children,”",
+   "went further and said, “And to your children,”"
+  ],
+  [
+   "Peter adds, “ Even as many",
+   "Peter adds, “Even as many"
+  ],
+  [
+   "on the very day of P entecost",
+   "on the very day of Pentecost"
+  ],
+  [
+   "after a l ecture on the Baptism",
+   "after a lecture on the Baptism"
+  ],
+  [
+   "“Yes, He certainly h as.”",
+   "“Yes, He certainly has.”"
+  ],
+  [
+   "(1 Corinthians 2:4.). Preaching",
+   "(1 Corinthians 2:4). Preaching"
+  ],
+  [
+   "speak in other tongues as the Spirit gave them utterance .”",
+   "speak in other tongues as the Spirit gave them utterance.”"
+  ],
+  [
+   "on this occasion a nd who was filled",
+   "on this occasion and who was filled"
+  ],
+  [
+   "Peter was filled with the Holy Spirit . It is",
+   "Peter was filled with the Holy Spirit. It is"
+  ],
+  [
+   "We, need a new filling",
+   "We need a new filling"
+  ],
+  [
+   "(2 Timothy 1 -6)",
+   "(2 Timothy 1:6)"
+  ],
+  [
+   "On the other hand “ filled with the Holy Spirit”",
+   "On the other hand “filled with the Holy Spirit”"
+  ],
+  [
+   "lose sight of the truth that repeated fillings are needed, i. e. , I would",
+   "lose sight of the truth that repeated fillings are needed, i.e., I would"
+  ],
+  [
+   "“Have you received the second blessing ?”",
+   "“Have you received the second blessing?”"
+  ],
+  [
+   "and the fourth and th e fifth",
+   "and the fourth and the fifth"
+  ],
+  [
+   "The first step is to we accept Jesus Christ as our Saviour and Lord . We read",
+   "The first step is to accept Jesus Christ as our Saviour and Lord. We read"
+  ],
+  [
+   "“Repent and be baptiz ed every one",
+   "“Repent and be baptized every one"
+  ],
+  [
+   "the result will be, “Y ou will receive",
+   "the result will be, “You will receive"
+  ],
+  [
+   "“ You must repent ,” said Peter. What does it mean to rep ent?",
+   "“You must repent,” said Peter. What does it mean to repent?"
+  ],
+  [
+   "as the gr ound of your acceptance",
+   "as the ground of your acceptance"
+  ],
+  [
+   "W e are distinctly told in Romans 3:20",
+   "We are distinctly told in Romans 3:20"
+  ],
+  [
+   "“I am not resting upon anyth ing I ever did",
+   "“I am not resting upon anything I ever did"
+  ],
+  [
+   "“You received the Holy Spirit, didn’t you? ”",
+   "“You received the Holy Spirit, didn’t you?”"
+  ],
+  [
+   "we must renounce all sin . If we cling",
+   "we must renounce all sin. If we cling"
+  ],
+  [
+   "if I could look down into you r heart",
+   "if I could look down into your heart"
+  ],
+  [
+   "I found this man awaiting for me in the vestibule",
+   "I found this man waiting for me in the vestibule"
+  ],
+  [
+   "“I thought you said,” He continued",
+   "“I thought you said,” he continued"
+  ],
+  [
+   "“Th en you did perfectly right",
+   "“Then you did perfectly right"
+  ],
+  [
+   "from the north par t of the state",
+   "from the north part of the state"
+  ],
+  [
+   "our acceptance of Jesus Christ . After t elling his hearers",
+   "our acceptance of Jesus Christ. After telling his hearers"
+  ],
+  [
+   "Doubtless , many of them do",
+   "Doubtless, many of them do"
+  ],
+  [
+   "varieties of gifts, b ut the same Spirit",
+   "varieties of gifts, but the same Spirit"
+  ],
+  [
+   "first apostles , secondly prophets , thirdly",
+   "first apostles, secondly prophets, thirdly"
+  ],
+  [
+   "Have all the gifts of healing ?",
+   "Have all the gifts of healing?"
+  ],
+  [
+   "Ephesians 3:3-5, “ By revelation",
+   "Ephesians 3:3-5, “By revelation"
+  ],
+  [
+   "holy apostles and prophets by the Spirit. ”",
+   "holy apostles and prophets by the Spirit.”"
+  ],
+  [
+   "men had neve r discovered",
+   "men had never discovered"
+  ],
+  [
+   "the apostles and the prophets .",
+   "the apostles and the prophets."
+  ],
+  [
+   "bear in mind that t he revelation",
+   "bear in mind that the revelation"
+  ],
+  [
+   "things into which angels long to look. ”",
+   "things into which angels long to look.”"
+  ],
+  [
+   "Isaiah the prophet, etc.’ ”",
+   "Isaiah the prophet, etc.’”"
+  ],
+  [
+   "but I gi ve my judgment",
+   "but I give my judgment"
+  ],
+  [
+   "1 Thessalonians 4:17, “ Then we",
+   "1 Thessalonians 4:17, “Then we"
+  ],
+  [
+   "always be with the Lord .” A s he",
+   "always be with the Lord.” As he"
+  ],
+  [
+   "“ in words taught by the spirit .”",
+   "“in words taught by the Spirit.”"
+  ],
+  [
+   "Johannean language, et c.?",
+   "Johannean language, etc.?"
+  ],
+  [
+   "thus making voi d the word",
+   "thus making void the word"
+  ],
+  [
+   "given through Mo ses was “ the word of God .”",
+   "given through Moses was “the word of God.”"
+  ],
+  [
+   "Here again , we are told",
+   "Here again, we are told"
+  ],
+  [
+   "Similarly God says in1 Thessalonians 2:13 “And",
+   "Similarly God says in 1 Thessalonians 2:13, “And"
+  ],
+  [
+   "Here , Paul declares",
+   "Here, Paul declares"
+  ],
+  [
+   "was the very word of God .",
+   "was the very word of God."
+  ],
+  [
+   "We read in Luke 1:35. “And",
+   "We read in Luke 1:35, “And"
+  ],
+  [
+   "How much more wi ll the blood",
+   "How much more will the blood"
+  ],
+  [
+   "Isaiah 61:1 “ The Spirit",
+   "Isaiah 61:1, “The Spirit"
+  ],
+  [
+   "to those who are bound ” In",
+   "to those who are bound.” In"
+  ],
+  [
+   "in Nazareth, “ The Spirit",
+   "in Nazareth, “The Spirit"
+  ],
+  [
+   "like a dove upon H im,",
+   "like a dove upon Him,"
+  ],
+  [
+   "Isaiah 11:2-3, “ And the Spirit",
+   "Isaiah 11:2-3, “And the Spirit"
+  ],
+  [
+   "the fear of the Lord And his delight",
+   "the fear of the Lord. And his delight"
+  ],
+  [
+   "by what his ears hear .”",
+   "by what his ears hear.”"
+  ],
+  [
+   "justice to the nations. Etc .”",
+   "justice to the nations, etc.”"
+  ],
+  [
+   "Matthew 12:17 -18",
+   "Matthew 12:17-18"
+  ],
+  [
+   "the Spirit without measure .”",
+   "the Spirit without measure.”"
+  ],
+  [
+   "Acts 1:2, “ Until the day",
+   "Acts 1:2, “Until the day"
+  ],
+  [
+   "apostles whom he had chosen .”",
+   "apostles whom he had chosen.”"
+  ],
+  [
+   "quicken our mortal bodi es",
+   "quicken our mortal bodies"
+  ],
+  [
+   "“ The letter kills, but the Spirit gives life . ”",
+   "“The letter kills, but the Spirit gives life.”"
+  ],
+  [
+   "drunkenness, reveling , and such like",
+   "drunkenness, reveling, and such like"
+  ],
+  [
+   "And they were amazed , saying",
+   "And they were amazed, saying"
+  ],
+  [
+   "is surrendering to sin . Repentance",
+   "is surrendering to sin. Repentance"
+  ],
+  [
+   "1 Corinthians 12:4-11, 28, 29 , “Now",
+   "1 Corinthians 12:4-11, 28, 29, “Now"
+  ]
+ ]
+}
