@@ -406,6 +406,14 @@ class CodeBuiltBlockTests(TestCase):
         html = render_to_string("emails/blocks.html", {"blocks": [{**row, "cover_url": ""}], "dir": "ltr", "brand_mark_url": "https://ochorus.test/brand/email-mark.png"})
         self.assertIn('<img src="https://ochorus.test/brand/email-mark.png" width="20"', html)
 
+    def test_a_line_break_is_one_br_and_no_pre_line(self):
+        # A mail app that adds a newline after the <br> would show a blank line
+        # under white-space:pre-line (the sign-off a line apart).
+        [text] = blocks_mod.resolve(blocks_mod.clean([{"type": "text", "text": "Grace and peace,\nThe Ochorus team"}]), "en", name="Ana")
+        html = render_to_string("emails/blocks.html", {"blocks": [text], "dir": "ltr"})
+        self.assertIn("Grace and peace,<br>The Ochorus team", html)
+        self.assertNotIn("pre-line", html)
+
     def test_figures_side_by_side(self):
         [stats] = blocks_mod.resolve(blocks_mod.clean([{"type": "stats", "values": "4|75", "labels": "days read|minutes"}]), "en", name="Ana")
         self.assertEqual(stats, {"type": "stats", "stats": [{"value": "4", "label": "days read"}, {"value": "75", "label": "minutes"}], "width": 50, "row": 67})

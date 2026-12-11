@@ -165,9 +165,10 @@ def inline_html(text: str) -> SafeString:
     """A text block's paragraph as HTML: escaped first — so nothing a writer
     types becomes markup — then ``***both***``, ``**bold**`` → ``<strong>`` and
     ``*italic*`` → ``<em>``. The only markup a text block can carry. A single
-    line break becomes ``<br>``: some mail apps drop the template's
-    ``white-space:pre-line`` and would run the lines together (the sign-off's
-    "Grace and peace," and "The Ochorus team")."""
+    line break becomes ``<br>``, which every mail app keeps (the sign-off's
+    "Grace and peace," and "The Ochorus team" on two lines); the template
+    sets no ``white-space:pre-line``, so a newline a mail app adds after the
+    ``<br>`` can't turn into a blank line."""
     html = _BOTH.sub(r"<strong><em>\1</em></strong>", escape(text))
     html = _BOLD.sub(r"<strong>\1</strong>", html)
     html = _ITALIC.sub(r"<em>\1</em>", html).replace("\n", "<br>")

@@ -40,8 +40,8 @@ class InlineFormattingTests(SimpleTestCase):
                 self.assertNotIn("<", inline_html(text))
 
     def test_line_breaks_are_kept_as_br(self):
-        # A <br>, not a bare newline: some mail apps ignore white-space:pre-line
-        # and would run "Grace and peace," and the signature together.
+        # A <br>, which every mail app keeps: "Grace and peace," and the
+        # signature on two lines, never run together or a blank line apart.
         self.assertEqual(
             inline_html("Grace and peace,\n*The team*"),
             "Grace and peace,<br><em>The team</em>",
