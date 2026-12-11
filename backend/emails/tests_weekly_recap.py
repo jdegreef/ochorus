@@ -476,6 +476,22 @@ class ActiveWeekTests(TestCase):
         built = self._built()
         self.assertEqual(_blocks(built, BlockType.PROGRESS), [])
 
+    def test_a_book_just_started_shows_beside_one_with_reading_time(self):
+        # Time was counted on one book; the other's place moved, with no time yet.
+        _read_on(self.profile, SUNDAY)
+        _book("timed", title="Timed")
+        _progress(
+            self.profile, "timed", pct=13, client_updated_at=NOW - timedelta(days=2)
+        )
+        _session(self.profile, "timed", 20)
+        _book("started", title="Started")
+        _progress(
+            self.profile, "started", pct=5, client_updated_at=NOW - timedelta(hours=1)
+        )
+        main, row = _blocks(self._built(), BlockType.PROGRESS)
+        self.assertEqual(main["slug"], "timed")
+        self.assertEqual((row["slug"], row["variant"]), ("started", "row"))
+
     def test_with_no_sessions_the_books_whose_place_moved(self):
         _read_on(self.profile, SUNDAY)
         _book("moved")
