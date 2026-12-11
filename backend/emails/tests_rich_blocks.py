@@ -9,6 +9,7 @@ import json
 from unittest import mock
 
 from django.core.files.uploadedfile import SimpleUploadedFile
+from django.template.loader import render_to_string
 from django.test import SimpleTestCase, TestCase, override_settings
 from PIL import Image
 
@@ -390,3 +391,25 @@ class CodeBuiltBlockTests(TestCase):
         [link] = blocks_mod.resolve(blocks_mod.clean([{"type": "link", "text": "New?", "label": "Explore", "path": "books"}]), "es", name="Ana")
         self.assertEqual(link, {"type": "link", "text": "New?", "label": "Explore", "url": "https://ochorus.test/es/books"})
         self.assertEqual(blocks_mod.resolve([{"type": "link", "text": "New?", "label": ""}], "en", name="Ana"), [])
+
+    def test_a_finished_card_and_a_row(self):
+        [card] = self._progress(variant="finished", eyebrow="Finished", note="Well done, {name}!")
+        self.assertEqual((card["variant"], card["eyebrow"]), ("finished", "Finished"))
+        self.assertEqual(card["note"], "Well done, Ana!")
+        [row] = self._progress(variant="row", heading="Also this week", label="Open")
+        self.assertEqual((row["variant"], row["heading"], row["eyebrow"]), ("row", "Also this week", "Andrew Murray"))
+        html = render_to_string("emails/blocks.html", {"blocks": [card, row], "dir": "ltr"})
+        self.assertIn("border-left:4px solid #b07d22", html)
+        self.assertIn("ALSO THIS WEEK".lower(), html.lower())
+        self.assertIn("Open&nbsp;&rarr;", html)
+
+    def test_figures_side_by_side(self):
+        [stats] = blocks_mod.resolve(blocks_mod.clean([{"type": "stats", "values": "4|75", "labels": "days read|minutes"}]), "en", name="Ana")
+        self.assertEqual(stats, {"type": "stats", "stats": [{"value": "4", "label": "days read"}, {"value": "75", "label": "minutes"}], "width": 50})
+        html = render_to_string("emails/blocks.html", {"blocks": [stats], "dir": "ltr"})
+        self.assertIn('width="50%"', html)
+        self.assertIn("days read", html)
+
+    def test_figures_need_a_label_each_and_three_at_most(self):
+        for values, labels in (("", ""), ("4|75", "days read"), ("1|2|3|4", "a|b|c|d")):
+            self.assertEqual(blocks_mod.resolve([{"type": "stats", "values": values, "labels": labels}], "en", name="Ana"), [])

@@ -12,15 +12,17 @@ warm and cheerful: a reader who read should feel they did something, one who
 didn't should feel welcome back — never a broken streak, unlit lamps on a
 quiet week, or "you missed…".
 
-* **active** — one sentence of the week (the days, the minutes when the
-  sessions give some, the streak from 2 days), the seven reading lamps and the
-  goal (``UserProfile.weekly_goal``, when the reader set one), then the work
-  they spent the most time in as a progress card (its bar, chapter, what's
-  next and Continue reading; a book finished this week celebrated in place of
-  those), small rows for up to two more, any other book finished and a
-  milestone (``milestones.MILESTONES``). Only when nothing is left in progress,
-  one next step: the next volume of a series finished this week, else the plan
-  they are on, else a book to try. Then a small link to the library;
+* **active** — a cheerful line, the week in figures (days read, the minutes
+  when the sessions give some, the streak from 2 days), the seven reading
+  lamps and the goal (``UserProfile.weekly_goal``, when the reader set one);
+  a highlighted card for each book finished this week, the last carrying a
+  milestone (``milestones.MILESTONES``) when one was crossed; then "Pick up
+  where you left off": the book in progress they read most this week (else
+  the one they last had in progress) as a progress card (its bar, chapter,
+  what's next and Continue reading), and compact rows for up to two more works
+  read this week. Only when nothing is left in progress, one next step: the
+  next volume of a series finished this week, else the plan they are on, else
+  a book to try. Then a small link to the library;
 * **quiet** — a kind line, the book they are reading as a progress card (or,
   with nothing in progress, one book to try), and what is new in their
   language this week. A reader who switched off "new in your language" never
@@ -105,8 +107,10 @@ AFTER_GETTING_STARTED = timedelta(days=5)
 _SURELY_SETTLED = getting_started.AFTER + getting_started.WINDOW + AFTER_GETTING_STARTED
 #: Recaps in a row with no reading and no opens before they stop.
 STOP_AFTER = 4
-#: Most works "this week's reading" shows: one main card, then small rows.
-READ_LIMIT = 3
+#: Most works read this week looked at for the main card and the rows.
+READ_LIMIT = 5
+#: Most compact rows under the main card.
+ROW_LIMIT = 2
 #: Most rows looked at to find those with a published edition.
 _CANDIDATES = 10
 #: The books to try a next step or a quiet week picks from (it shows the first
@@ -448,6 +452,7 @@ def _progress_card(
     finished: bool = False,
     quiet: bool = False,
     started: bool = False,
+    row: bool = False,
 ) -> dict:
     """A work as a progress card. A book in progress gets its bar, "Chapter X
     of Y · N%", the chapter its button opens, and Continue reading, or Start
@@ -455,7 +460,8 @@ def _progress_card(
     (``started``); on a ``quiet`` week, a cheer for how far they are. A book
     ``finished`` this week is celebrated in place of the progress lines. A
     sermon, or a book finished before, is the work alone; a book with no place
-    saved opens its own page."""
+    saved opens its own page. A ``row`` is the compact form: its chapter and
+    bar, and Open."""
     block = {
         "type": BlockType.PROGRESS,
         "kind": work.kind,
@@ -463,7 +469,16 @@ def _progress_card(
         "edition": work.edition,
     }
     if finished:
-        return {**block, "note": _fill(words["finished_line"], title=work.title)}
+        return {
+            **block,
+            "variant": "finished",
+            "eyebrow": words["finished_eyebrow"],
+            "note": words["finished_cheer"],
+        }
+    if row:
+        card = _progress_card(words, work, cards, started=True)
+        card.pop("next", None)
+        return {**card, "variant": "row", "label": words["open_label"]}
     if not work.in_progress:
         if work.kind == WorkKind.BOOK and work.progress is None:
             return {**block, "label": words["continue_label"]}
@@ -489,17 +504,19 @@ def _progress_card(
     }
 
 
-def _intro(words: dict, *, days: int, minutes: int, streak: int) -> str:
-    """The week in one sentence or three: "You read on 4 days this week! 🕯️
-    That's about 75 minutes of reading. You're on a 3-day streak!" — the
-    minutes only when there are some, the streak only from 2 days (a broken
-    one is never mentioned)."""
-    parts = [_plural(words, "days", days, days=days)]
+def _stats(words: dict, *, days: int, minutes: int, streak: int) -> dict:
+    """The week in figures: the days read, the minutes when there are some,
+    and the streak only from 2 days (a broken one is never mentioned)."""
+    figures = [(days, _plural(words, "stat_days", days))]
     if minutes:
-        parts.append(_plural(words, "minutes", minutes, minutes=minutes))
+        figures.append((minutes, _plural(words, "stat_minutes", minutes)))
     if streak >= 2:
-        parts.append(_fill(words["streak_line"], streak=streak))
-    return " ".join(parts)
+        figures.append((streak, words["stat_streak"]))
+    return {
+        "type": BlockType.STATS,
+        "values": "|".join(str(value) for value, _ in figures),
+        "labels": "|".join(label for _, label in figures),
+    }
 
 
 def _caption(words: dict, goal: int | None, count: int) -> str:
@@ -541,13 +558,12 @@ def _active(
     )
     streak, _ = reading_streaks(history, today=today)
     blocks = [
-        _text(
-            _intro(
-                words,
-                days=len(read_days),
-                minutes=_minutes_this_week(profile, since),
-                streak=streak,
-            )
+        _text(words["active_text"]),
+        _stats(
+            words,
+            days=len(read_days),
+            minutes=_minutes_this_week(profile, since),
+            streak=streak,
         ),
         {
             "type": BlockType.LAMPS,
@@ -557,50 +573,36 @@ def _active(
         },
     ]
     finished = _finished_this_week(profile, since)
-
-    def done(work: _Work) -> bool:
-        return work.kind == WorkKind.BOOK and work.slug in finished
-
-    works = _works_this_week(profile, since, lang, cards)
-    main = works[0] if works else None
-    # When the main card isn't a book in progress, the book they have in
-    # progress gets a card of its own, so it never drops out of sight.
-    open_ended = main is None or not main.in_progress
-    resume = None
-    if open_ended and (latest := latest_progress(profile, cards)) is not None:
-        waiting = _published([_Work.of({"kind": WorkKind.BOOK, **latest})], cards)
-        resume = waiting[0] if waiting else None
-    lines = []
-    if main is not None:
-        blocks += [
-            _heading(words["read_heading"]),
-            _progress_card(words, main, cards, finished=done(main), started=True),
-        ]
-        for work in works[1:]:
-            if resume is not None and work.slug == resume.slug:
-                continue  # it has its own card below
-            pct = work.progress["pct"] if work.in_progress else 0
-            if done(work):
-                lines.append(_fill(words["finished_line"], title=work.title))
-            elif pct:
-                lines.append(_fill(words["also_line_pct"], title=work.title, pct=pct))
-            else:
-                lines.append(_fill(words["also_line"], title=work.title))
-    # A book finished this week that isn't among the works above still counts.
-    shown = {w.slug for w in works if w.kind == WorkKind.BOOK}
-    others = [_Work.of(p) for slug, p in finished.items() if slug not in shown]
-    for work in _published(others, cards):
-        lines.append(_fill(words["finished_line"], title=work.title))
+    # Each book finished this week, celebrated; the last carries a milestone.
+    done = _published([_Work.of(p) for p in finished.values()], cards)
+    cheers = [_progress_card(words, work, cards, finished=True) for work in done]
     if milestone := _milestone(profile, len(finished)):
-        lines.append(_fill(words["milestone_line"], count=milestone))
-    if lines:
-        blocks.append(_text("\n\n".join(lines)))
-    if resume is not None:
-        blocks += [
-            _heading(words["resume_heading"]),
-            _progress_card(words, resume, cards),
-        ]
-    elif open_ended:
+        line = _fill(words["milestone_line"], count=milestone)
+        if cheers:
+            cheers[-1]["note"] = line
+        else:
+            cheers.append(_text(line))
+    blocks += cheers
+
+    works = [
+        w
+        for w in _works_this_week(profile, since, lang, cards)
+        if w.slug not in finished
+    ]
+    # The main card: the book in progress they read most this week, else the
+    # one they last had in progress, so it never drops out of sight.
+    main = next((w for w in works if w.in_progress), None)
+    if main is None and (latest := latest_progress(profile, cards)) is not None:
+        waiting = _published([_Work.of({"kind": WorkKind.BOOK, **latest})], cards)
+        main = waiting[0] if waiting and waiting[0].slug not in finished else None
+    if main is not None:
+        card = _progress_card(words, main, cards, started=main in works)
+        blocks.append({**card, "heading": words["read_heading"]})
+    rows = [w for w in works if w is not main and w.slug != getattr(main, "slug", None)]
+    for i, work in enumerate(rows[:ROW_LIMIT]):
+        card = _progress_card(words, work, cards, row=True)
+        blocks.append({**card, "heading": words["also_heading"]} if i == 0 else card)
+    if main is None:
         blocks += _next_step(profile, words, lang, turn, list(finished), renders)
     return blocks + [
         {

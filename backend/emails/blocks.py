@@ -70,9 +70,13 @@ class BlockType(models.TextChoices):
     #: by code per reader; the designer doesn't offer it.
     LAMPS = "lamps", "Week of lamps"
     #: A reader's place in one work: its card, a line of news, a progress bar
-    #: with "Chapter X of Y", what's next, and a button. Built by code per
-    #: reader (the weekly recap); the designer doesn't offer it.
+    #: with "Chapter X of Y", what's next, and a button — as a full card, a
+    #: highlighted one (a book just finished) or a compact row. Built by code
+    #: per reader (the weekly recap); the designer doesn't offer it.
     PROGRESS = "progress", "Reading progress"
+    #: A row of up to three figures, each with a label ("4 / days read"). Built
+    #: by code per reader (the weekly recap); the designer doesn't offer it.
+    STATS = "stats", "Figures"
     #: A line of text ending in a small link ("Looking for something new?
     #: Explore the library →"). Built by code, so a writer's text blocks still
     #: can't carry links.
@@ -102,11 +106,18 @@ FIELDS: dict[str, tuple[str, ...]] = {
     # ``labels``: seven day initials joined by "|".
     BlockType.LAMPS: ("days", "labels", "caption"),
     # ``kind`` (book or sermon), ``slug`` and ``edition`` (its language, which
-    # may not be the email's) pick the card; ``note``, ``status`` and ``next``
-    # are lines of the code's own words (``note`` may use ``*italic*``);
-    # ``pct`` is 0-100 for the bar ("" draws none); ``path`` is where the
-    # button goes, already in the edition's pages ("" ⇒ the work's own page).
-    BlockType.PROGRESS: ("kind", "slug", "edition", "note", "status", "pct", "next", "label", "path"),
+    # may not be the email's) pick the card; ``variant`` is "" (a card),
+    # "finished" (highlighted) or "row" (compact); ``heading`` is a small label
+    # above it, ``eyebrow`` replaces the author line; ``note``, ``status`` and
+    # ``next`` are lines of the code's own words (``note`` may use ``*italic*``
+    # and merge tags); ``pct`` is 0-100 for the bar ("" draws none); ``path``
+    # is where the button goes, already in the edition's pages ("" ⇒ the
+    # work's own page).
+    BlockType.PROGRESS: (
+        "kind", "slug", "edition", "variant", "heading", "eyebrow", "note", "status", "pct", "next", "label", "path",
+    ),
+    # ``values`` and ``labels``: up to three of each, joined by "|".
+    BlockType.STATS: ("values", "labels"),
     BlockType.LINK: ("text", "label", "path"),
 }
 
@@ -747,7 +758,10 @@ def resolve(
                     {
                         **card,
                         "type": kind,
-                        "note": inline_html(b["note"]) if b.get("note") else "",
+                        "variant": b.get("variant", ""),
+                        "heading": line(b.get("heading", "")) or "",
+                        "eyebrow": line(b.get("eyebrow", "")) or card["author"],
+                        "note": inline_html(paragraph(b["note"])) if b.get("note") else "",
                         "status": b.get("status", ""),
                         "fill": fill,
                         "rest": 100 - fill,
@@ -757,6 +771,11 @@ def resolve(
                         "url": links.site_url(path) if path else card["url"],
                     }
                 )
+        elif kind == BlockType.STATS:
+            figures, labels = b.get("values", "").split("|"), b.get("labels", "").split("|")
+            if b.get("values") and len(figures) == len(labels) <= 3:
+                stats = [{"value": v, "label": label} for v, label in zip(figures, labels, strict=True)]
+                out.append({"type": kind, "stats": stats, "width": 100 // len(stats)})
         elif kind == BlockType.LINK:
             label = line(b.get("label", ""))
             if label:

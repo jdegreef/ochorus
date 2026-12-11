@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from datetime import UTC, date, datetime, timedelta
 from unittest import mock
 
@@ -228,9 +229,11 @@ class ActiveWeekTests(TestCase):
     def _built(self):
         return recap.content(self.profile, self.subscription, NOW)
 
-    def _intro(self) -> str:
-        # The first block after the heading and the greeting.
-        return self._built()["content"]["blocks"][2]["text"]
+    def _stats(self) -> list[tuple[str, str]]:
+        stats = _blocks(self._built(), BlockType.STATS)[0]
+        return list(
+            zip(stats["values"].split("|"), stats["labels"].split("|"), strict=True)
+        )
 
     def _caption(self) -> str:
         return _blocks(self._built(), BlockType.LAMPS)[0]["caption"]
@@ -249,35 +252,33 @@ class ActiveWeekTests(TestCase):
         self.assertEqual(lamps["days"], "1010001")
         self.assertEqual(lamps["labels"], "M|T|W|T|F|S|S")
         self.assertEqual(built["subject"], "Your week on Ochorus")
+        self.assertEqual(
+            built["content"]["blocks"][2]["text"],
+            "What a week! Here’s how your reading went. 🕯️",
+        )
 
     def test_the_days_and_the_minutes(self):
         _read_on(self.profile, MONDAY, SUNDAY - timedelta(days=2))
         _session(self.profile, "a", 1500)
         _session(self.profile, "b", 1300, kind="")  # time read is time read
-        self.assertEqual(
-            self._intro(),
-            "You read on 2 days this week! 🕯️ That’s about 47 minutes of reading.",
-        )
+        self.assertEqual(self._stats(), [("2", "days read"), ("47", "minutes")])
 
     def test_one_day_and_one_minute_are_singular(self):
         _read_on(self.profile, SUNDAY - timedelta(days=2))
         _session(self.profile, "a", 70)
-        self.assertEqual(
-            self._intro(),
-            "You read on 1 day this week! 🕯️ That’s about a minute of reading.",
-        )
+        self.assertEqual(self._stats(), [("1", "day read"), ("1", "minute")])
 
     def test_no_minutes_without_sessions_or_under_a_minute(self):
         _read_on(self.profile, SUNDAY - timedelta(days=2))
-        self.assertEqual(self._intro(), "You read on 1 day this week! 🕯️")
+        self.assertEqual(self._stats(), [("1", "day read")])
         _session(self.profile, "a", 25)
-        self.assertEqual(self._intro(), "You read on 1 day this week! 🕯️")
+        self.assertEqual(self._stats(), [("1", "day read")])
 
     def test_a_streak_only_from_two_days(self):
         _read_on(self.profile, SUNDAY)
-        self.assertNotIn("streak", self._intro())
+        self.assertEqual(self._stats(), [("1", "day read")])
         _read_on(self.profile, SUNDAY - timedelta(days=1), SUNDAY - timedelta(days=2))
-        self.assertTrue(self._intro().endswith("You’re on a 3-day streak!"))
+        self.assertEqual(self._stats(), [("3", "days read"), ("3", "day streak")])
 
     def test_a_broken_streak_is_never_mentioned(self):
         # Three in a row last week, then a gap: today's streak is 1.
@@ -288,7 +289,7 @@ class ActiveWeekTests(TestCase):
             MONDAY - timedelta(days=1),
             SUNDAY,
         )
-        self.assertNotIn("streak", self._intro())
+        self.assertEqual(self._stats(), [("1", "day read")])
 
     def test_the_readers_own_goal_on_its_way_and_reached(self):
         self.profile.weekly_goal = 3
@@ -309,12 +310,9 @@ class ActiveWeekTests(TestCase):
         _chapters(book, "Opening", "The Way Down", "Rest", "Ending")
         _progress(self.profile, "humility", chapter_order=2, furthest_order=2, pct=35)
         _session(self.profile, "humility", 900)
-        built = self._built()
-        self.assertIn(
-            {"type": BlockType.HEADING, "text": "This week’s reading"},
-            built["content"]["blocks"],
-        )
-        card = _blocks(built, BlockType.PROGRESS)[0]
+        card = _blocks(self._built(), BlockType.PROGRESS)[0]
+        self.assertEqual(card["heading"], "Pick up where you left off")
+        self.assertNotIn("variant", card)
         self.assertEqual(card["slug"], "humility")
         self.assertEqual(card["edition"], "en")
         self.assertEqual(card["status"], "Chapter 2 of 4 · 35%")
@@ -371,6 +369,7 @@ class ActiveWeekTests(TestCase):
             self.assertEqual(card["next"], "Next: Introduction")
 
     def test_a_book_finished_before_and_opened_again_shows_no_progress(self):
+        # Not a book in progress, so it is a row, not the main card.
         _read_on(self.profile, SUNDAY)
         book = _book("humility")
         _chapters(book, "One", "Two")
@@ -383,9 +382,11 @@ class ActiveWeekTests(TestCase):
         )
         _session(self.profile, "humility", 300)
         card = _blocks(self._built(), BlockType.PROGRESS)[0]
+        self.assertEqual(card["variant"], "row")
         self.assertNotIn("status", card)
-        self.assertNotIn("label", card)
+        self.assertNotIn("pct", card)
         self.assertNotIn("note", card)
+        self.assertEqual(card["label"], "Open")
 
     def test_sittings_on_unpublished_works_fall_back_to_places_that_moved(self):
         _read_on(self.profile, SUNDAY)
@@ -422,7 +423,7 @@ class ActiveWeekTests(TestCase):
         self.assertIn('width="60%"', rendered.html)
         self.assertIn('width="40%"', rendered.html)
 
-    def test_a_sermon_as_the_main_work_has_no_progress_lines(self):
+    def test_a_sermon_read_most_is_a_row_under_the_book_in_progress(self):
         _read_on(self.profile, SUNDAY)
         Sermon.objects.create(
             author=Author.objects.create(slug="preacher", name="Preacher"),
@@ -431,36 +432,41 @@ class ActiveWeekTests(TestCase):
             body_html="<p>x</p>",
         )
         _session(self.profile, "a-sermon", 900, kind=WorkKind.SERMON)
-        card = _blocks(self._built(), BlockType.PROGRESS)[0]
-        self.assertEqual(card["kind"], WorkKind.SERMON)
-        self.assertNotIn("status", card)
-        self.assertNotIn("label", card)
+        _book("a")
+        _progress(self.profile, "a", pct=10)
+        _session(self.profile, "a", 100)
+        main, row = _blocks(self._built(), BlockType.PROGRESS)
+        self.assertEqual(main["slug"], "a")
+        self.assertEqual(row["kind"], WorkKind.SERMON)
+        self.assertEqual(row["variant"], "row")
+        self.assertNotIn("status", row)
+        self.assertEqual(row["label"], "Open")
 
     def test_also_this_week_is_two_rows_at_most(self):
         _read_on(self.profile, SUNDAY)
         for slug, seconds in (("a", 900), ("b", 600), ("c", 300), ("d", 100)):
             _book(slug, title=slug.upper())
             _session(self.profile, slug, seconds)
+        _chapters(Book.objects.get(slug="b"), "One", "Two", "Three", "Four")
         _progress(self.profile, "a", pct=10)
-        _progress(self.profile, "b", pct=35)
-        built = self._built()
-        self.assertEqual(_blocks(built, BlockType.PROGRESS)[0]["slug"], "a")
-        text = _texts(built)
-        self.assertIn("Also this week: *B* · 35%\n\nAlso this week: *C*", text)
-        self.assertNotIn("*D*", text)
-
-    def test_a_sermon_row_is_its_title_alone(self):
-        _read_on(self.profile, SUNDAY)
-        _book("a")
-        _session(self.profile, "a", 900)
-        Sermon.objects.create(
-            author=Author.objects.create(slug="preacher", name="Preacher"),
-            slug="a-sermon",
-            title="A Sermon",
-            body_html="<p>x</p>",
+        _progress(self.profile, "b", chapter_order=2, pct=35)
+        main, b, c = _blocks(self._built(), BlockType.PROGRESS)
+        self.assertEqual(main["slug"], "a")
+        self.assertEqual(b["heading"], "Also this week")
+        self.assertEqual(
+            {k: b[k] for k in ("slug", "variant", "status", "pct", "label", "path")},
+            {
+                "slug": "b",
+                "variant": "row",
+                "status": "Chapter 2 of 4 · 35%",
+                "pct": "35",
+                "label": "Open",
+                "path": "books/b/2/",
+            },
         )
-        _session(self.profile, "a-sermon", 300, kind=WorkKind.SERMON)
-        self.assertIn("Also this week: *A Sermon*", _texts(self._built()))
+        self.assertNotIn("next", b)
+        self.assertEqual(c["slug"], "c")
+        self.assertNotIn("heading", c)
 
     def test_works_with_no_published_edition_are_left_out(self):
         _read_on(self.profile, SUNDAY)
@@ -468,7 +474,6 @@ class ActiveWeekTests(TestCase):
         _session(self.profile, "gone", 900)
         built = self._built()
         self.assertEqual(_blocks(built, BlockType.PROGRESS), [])
-        self.assertNotIn("This week’s reading", _texts(built))
 
     def test_with_no_sessions_the_books_whose_place_moved(self):
         _read_on(self.profile, SUNDAY)
@@ -480,7 +485,7 @@ class ActiveWeekTests(TestCase):
             [b["slug"] for b in _blocks(self._built(), BlockType.PROGRESS)], ["moved"]
         )
 
-    def test_the_main_book_finished_this_week_is_celebrated(self):
+    def test_a_book_finished_this_week_is_celebrated(self):
         _read_on(self.profile, SUNDAY)
         book = _book("humility", title="Humility")
         _chapters(book, "One", "Two")
@@ -492,21 +497,58 @@ class ActiveWeekTests(TestCase):
             finished_at=NOW - timedelta(days=1),
         )
         _session(self.profile, "humility", 900)
-        card = _blocks(self._built(), BlockType.PROGRESS)[0]
-        self.assertEqual(card["note"], "🎉 You finished *Humility*!")
-        self.assertNotIn("status", card)
-        self.assertNotIn("label", card)
+        _book("to-try")
+        built = self._built()
+        card = _blocks(built, BlockType.PROGRESS)[0]
+        self.assertEqual(
+            card,
+            {
+                "type": BlockType.PROGRESS,
+                "kind": WorkKind.BOOK,
+                "slug": "humility",
+                "edition": "en",
+                "variant": "finished",
+                "eyebrow": "Finished",
+                "note": "Well done, {name}! 🎉",
+            },
+        )
+        # Not also a row, and nothing else in progress: the next step.
+        self.assertEqual(len(_blocks(built, BlockType.PROGRESS)), 1)
+        self.assertIn("Ready for your next one?", _texts(built))
+        rendered = render_blocks(
+            subject=built["subject"],
+            content=built["content"],
+            profile=self.profile,
+            subscription=self.subscription,
+            lang="en",
+            cards={},
+        )
+        # The reader's name goes in, as in the greeting.
+        greeting = re.search(r"Hello ([^<,]+),", rendered.html).group(1)
+        self.assertIn(f"Well done, {greeting}! 🎉", rendered.html)
 
-    def test_another_book_finished_and_the_milestone_it_reached(self):
+    def test_the_last_book_finished_carries_the_milestone_it_reached(self):
         _read_on(self.profile, SUNDAY)
-        for i in range(2):
-            _book(f"old-{i}")
-            _progress(self.profile, f"old-{i}", finished_at=NOW - timedelta(days=30))
-        _book("humility", title="Humility")
-        _progress(self.profile, "humility", finished_at=NOW - timedelta(days=2))
-        text = _texts(self._built())
-        self.assertIn("🎉 You finished *Humility*!", text)
-        self.assertIn("That’s 3 books finished on Ochorus! 📚", text)
+        _book("old")
+        _progress(self.profile, "old", finished_at=NOW - timedelta(days=30))
+        for slug, days in (("first", 3), ("second", 2)):
+            _book(slug)
+            _progress(self.profile, slug, finished_at=NOW - timedelta(days=days))
+        first, second = _blocks(self._built(), BlockType.PROGRESS)
+        self.assertEqual(first["note"], "Well done, {name}! 🎉")
+        self.assertEqual(second["slug"], "second")
+        self.assertEqual(second["note"], "That’s 3 books finished on Ochorus! 📚")
+
+    def test_the_milestone_alone_when_the_book_finished_is_not_published(self):
+        _read_on(self.profile, SUNDAY)
+        for slug in ("old-0", "old-1"):
+            _book(slug)
+            _progress(self.profile, slug, finished_at=NOW - timedelta(days=30))
+        _book("gone", is_published=False)
+        _progress(self.profile, "gone", finished_at=NOW - timedelta(days=2))
+        built = self._built()
+        self.assertIn("That’s 3 books finished on Ochorus! 📚", _texts(built))
+        self.assertEqual(_blocks(built, BlockType.PROGRESS), [])
 
     def test_no_milestone_when_the_count_crossed_none(self):
         _book("humility")
@@ -534,18 +576,20 @@ class ActiveWeekTests(TestCase):
         _session(self.profile, "a-sermon", 900, kind=WorkKind.SERMON)
         book = _book("humility", title="Humility")
         _chapters(book, "One", "Two", "Three")
-        _progress(self.profile, "humility", chapter_order=2, pct=50)
-        _session(self.profile, "humility", 100)  # also read, a little
+        _progress(
+            self.profile,
+            "humility",
+            chapter_order=2,
+            pct=50,
+            client_updated_at=NOW - timedelta(days=20),
+        )
         _book("to-try")
         built = self._built()
-        blocks = built["content"]["blocks"]
-        waiting = blocks.index(
-            {"type": BlockType.HEADING, "text": "Your book is waiting for you"}
-        )
-        self.assertEqual(blocks[waiting + 1]["slug"], "humility")
-        self.assertEqual(blocks[waiting + 1]["label"], "Continue reading")
-        # Not also a row above it, and no book to try.
-        self.assertNotIn("Humility", _texts(built))
+        main, row = _blocks(built, BlockType.PROGRESS)
+        self.assertEqual(main["slug"], "humility")
+        self.assertEqual(main["heading"], "Pick up where you left off")
+        self.assertEqual(main["label"], "Continue reading")
+        self.assertEqual(row["slug"], "a-sermon")
         self.assertNotIn("Ready for your next one?", _texts(built))
 
     def test_an_unpublished_book_in_progress_leaves_the_next_step(self):
