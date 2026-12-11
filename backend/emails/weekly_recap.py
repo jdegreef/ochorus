@@ -7,16 +7,24 @@ it goes out on the first run in that window; a recap that can't go out before
 is Monday to that Sunday for everyone, whatever day the reader's calendar starts
 on (founder decision): it is the week that has just ended.
 
-Two versions, by whether the reader read on any day of the week:
+Two versions, by whether the reader read on any day of the week. Both are
+warm and cheerful: a reader who read should feel they did something, one who
+didn't should feel welcome back — never a broken streak, unlit lamps on a
+quiet week, or "you missed…".
 
-* **active** — the week's seven reading lamps and the weekly goal
-  (``UserProfile.weekly_goal``), the streak, what they read, any book finished
-  (and a milestone, at the counts in ``milestones.MILESTONES``), and one next
-  step: the next volume of a series they finished this week, else the book they
-  are reading, else the plan they are on, else a book to try;
-* **quiet** — a kind line, the book they are reading if there is one, and either
-  what is new in their language since their last recap or a few books to try.
-  A reader who switched off "new in your language" never gets the first.
+* **active** — one sentence of the week (the days, the minutes when the
+  sessions give some, the streak from 2 days), the seven reading lamps and the
+  goal (``UserProfile.weekly_goal``, when the reader set one), then the work
+  they spent the most time in as a progress card (its bar, chapter, what's
+  next and Continue reading; a book finished this week celebrated in place of
+  those), small rows for up to two more, any other book finished and a
+  milestone (``milestones.MILESTONES``). Only when nothing is left in progress,
+  one next step: the next volume of a series finished this week, else the plan
+  they are on, else a book to try. Then a small link to the library;
+* **quiet** — a kind line, the book they are reading as a progress card (or,
+  with nothing in progress, one book to try), and what is new in their
+  language this week. A reader who switched off "new in your language" never
+  gets that.
 
 Who gets it: readers with the ``weekly_recap`` stream on (a reader who had
 switched off the digest or milestones starts with it off, migration 0012) whose
@@ -34,15 +42,17 @@ email language (``emails/copy.py`` ``weekly_recap``).
 from __future__ import annotations
 
 import uuid
+from dataclasses import dataclass
 from datetime import UTC, date, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
-from django.db.models import Exists, OuterRef, Sum
+from django.db.models import Exists, Max, OuterRef, Sum
 from django.utils import timezone
 
 from accounts.geo import zone_for
 from accounts.models import UserProfile
-from library.models import Book, Plan, PlanDay
+from library.chapter_urls import chapter_segment
+from library.models import Book, Chapter, Plan, PlanDay
 from reading.models import (
     PlanProgress,
     ReadingDay,
@@ -53,9 +63,9 @@ from reading.models import (
 from reading.streaks import reading_streaks
 
 from . import copy as copy_mod
-from . import getting_started
-from .auto_emails import closing, language_name, new_works
-from .blocks import BlockType, resolve
+from . import getting_started, links
+from .auto_emails import language_name, new_works
+from .blocks import BlockType, edition_card, resolve
 from .milestones import MILESTONES, finished_book_count
 from .models import (
     EmailEvent,
@@ -83,8 +93,6 @@ SEND_BY = time(22, 0)
 #: (Sunday 04:00 UTC) to 22:00 at UTC-12 (Monday 10:00 UTC), as hours after
 #: Sunday 00:00 UTC. Outside it a pass doesn't query at all.
 _ANYWHERE_FROM, _ANYWHERE_BY = 4, 24 + 10
-#: The goal the dashboard shows a reader who never set one (readingGoal.svelte.ts).
-DEFAULT_GOAL = 4
 #: No recap until getting started is this old, so they never share a week.
 AFTER_GETTING_STARTED = timedelta(days=5)
 #: Signed up this long ago, getting started is behind any reader: its window
@@ -92,10 +100,13 @@ AFTER_GETTING_STARTED = timedelta(days=5)
 _SURELY_SETTLED = getting_started.AFTER + getting_started.WINDOW + AFTER_GETTING_STARTED
 #: Recaps in a row with no reading and no opens before they stop.
 STOP_AFTER = 4
-#: Most works "what you read" lists.
+#: Most works "this week's reading" shows: one main card, then small rows.
 READ_LIMIT = 3
-#: Books a quiet week suggests, and how many of the library's first books
-#: (in its own order) the suggestions rotate through, week to week.
+#: Most rows looked at to find those with a published edition.
+_CANDIDATES = 10
+#: The suggestions a next step or a quiet week picks from (it shows one), and
+#: how many of the library's first books (in its own order) they rotate
+#: through, week to week; also the most new works a quiet week shows.
 SUGGEST_LIMIT = 3
 SUGGEST_POOL = 24
 
@@ -116,9 +127,15 @@ def _heading(text: str) -> dict:
     return {"type": BlockType.HEADING, "text": text}
 
 
-def _continue(words: dict) -> dict:
-    """The reader's book in progress, as a card (left out when there is none)."""
-    return {"type": BlockType.CONTINUE, "heading": "", "label": words["continue_label"]}
+def _fill(text: str, **values) -> str:
+    return fill_placeholders(text, {f"{{{k}}}": str(v) for k, v in values.items()})
+
+
+def _plural(words: dict, key: str, count: int, **values) -> str:
+    """``key_one`` for 1, else ``key_other``. Two forms only: a language with
+    more (Russian, Ukrainian, Arabic) words its ``_other`` so the number never
+    changes the noun ("Дней чтения: {days}")."""
+    return _fill(words[f"{key}_{'one' if count == 1 else 'other'}"], **values)
 
 
 # --- When -------------------------------------------------------------------------
@@ -237,11 +254,34 @@ def stopped(profile) -> bool:
 # --- What ---------------------------------------------------------------------------
 
 
-def _read_this_week(profile, since: datetime) -> list[dict]:
-    """The books and sermons the reader spent the most time in this week, as
-    library blocks (in the email's language; one with no edition there is left
-    out when it renders)."""
-    rows = (
+@dataclass
+class _Work:
+    """A book or sermon read this week, in the edition the reader reads it in
+    (which may not be the email's language), with their place in it."""
+
+    kind: str
+    slug: str
+    edition: str
+    progress: ReadingProgress | None = None
+
+    def card(self, cards: dict) -> dict | None:
+        return edition_card(self.kind, self.edition, self.slug, cards)
+
+
+def _minutes_this_week(profile, since: datetime) -> int:
+    """The week's reading time in whole minutes (0 under half a minute, or
+    when the reader's devices send no sessions)."""
+    seconds = ReadingSession.objects.filter(
+        profile=profile, last_seen_at__gte=since
+    ).aggregate(total=Sum("seconds"))["total"]
+    return round((seconds or 0) / 60)
+
+
+def _works_this_week(profile, since: datetime, lang: str, cards: dict) -> list[_Work]:
+    """The books and sermons the reader spent the most time in this week, most
+    first, up to :data:`READ_LIMIT` that have a published edition. A sitting
+    is counted for the work it was opened on."""
+    rows = list(
         ReadingSession.objects.filter(
             profile=profile,
             last_seen_at__gte=since,
@@ -249,31 +289,44 @@ def _read_this_week(profile, since: datetime) -> list[dict]:
         )
         .exclude(book_slug="")
         .values("kind", "book_slug")
-        .annotate(total=Sum("seconds"))
-        .order_by("-total", "book_slug")[:READ_LIMIT]
+        .annotate(total=Sum("seconds"), language=Max("language"))
+        .order_by("-total", "book_slug")[:_CANDIDATES]
     )
-    blocks = [_work(row["kind"], row["book_slug"]) for row in rows]
-    if blocks:
-        return blocks
-    # Readers whose device sends no sessions still move their place in a book.
-    slugs = (
-        # The reader's own clock: a sync from another device moves updated_at.
-        ReadingProgress.objects.filter(
-            profile=profile, kind=WorkKind.BOOK, client_updated_at__gte=since
+    if not rows:
+        # Readers whose device sends no sessions still move their place.
+        rows = list(
+            # The reader's own clock: a sync from another device moves updated_at.
+            ReadingProgress.objects.filter(
+                profile=profile,
+                kind__in=(WorkKind.BOOK, WorkKind.SERMON),
+                client_updated_at__gte=since,
+            )
+            .order_by("-client_updated_at")
+            .values("kind", "book_slug", "language")[:_CANDIDATES]
         )
-        .order_by("-client_updated_at")
-        .values_list("book_slug", flat=True)[:READ_LIMIT]
-    )
-    return [_work(BlockType.BOOK, slug) for slug in slugs]
+    progress = {
+        (p.kind, p.book_slug): p
+        for p in ReadingProgress.objects.filter(
+            profile=profile, book_slug__in=[r["book_slug"] for r in rows]
+        )
+    }
+    works = []
+    for row in rows:
+        p = progress.get((row["kind"], row["book_slug"]))
+        # The edition they read: their place in it, else the sitting's language.
+        edition = p.language if p else row["language"] or lang
+        work = _Work(row["kind"], row["book_slug"], edition, p)
+        if work.card(cards) is not None:
+            works.append(work)
+    return works[:READ_LIMIT]
 
 
-def _finished_this_week(profile, since: datetime) -> list[str]:
+def _finished_this_week(profile, since: datetime) -> list[ReadingProgress]:
+    """The books the reader finished for the first time this week."""
     return list(
         ReadingProgress.objects.filter(
             profile=profile, kind=WorkKind.BOOK, finished_at__gte=since
-        )
-        .order_by("finished_at")
-        .values_list("book_slug", flat=True)
+        ).order_by("finished_at")
     )
 
 
@@ -285,6 +338,13 @@ def _milestone(profile, finished_this_week: int) -> int | None:
     total = finished_book_count(profile)
     crossed = [m for m in MILESTONES if total - finished_this_week < m <= total]
     return max(crossed) if crossed else None
+
+
+def _in_progress(profile):
+    """The reader's unfinished books (a reread counts), most recent first."""
+    return ReadingProgress.objects.filter(
+        ReadingProgress.in_progress_q(), profile=profile, kind=WorkKind.BOOK
+    ).order_by("-updated_at")
 
 
 def _plan_in_progress(profile, lang: str) -> str | None:
@@ -331,17 +391,83 @@ def _suggestions(profile, lang: str, turn: int) -> list[dict]:
     ]
 
 
-def _next_step(
-    profile, words: dict, lang: str, turn: int, finished: list[str], renders
-) -> list[dict]:
-    """The one thing to read next, as blocks under the "next step" heading: the
-    first of these that has an edition in the email's language (``renders``)."""
+def _progress_card(words: dict, work: _Work, *, note: str = "") -> dict:
+    """A work as a progress card. A book in progress gets its bar, "Chapter X
+    of Y · N%", the chapter its button opens, and Continue reading (or Start
+    reading, when no place was ever saved). With a ``note`` (a book finished)
+    the progress lines give way to it; a sermon has no chapters, so its card
+    is the work alone."""
+    block = {
+        "type": BlockType.PROGRESS,
+        "kind": work.kind,
+        "slug": work.slug,
+        "edition": work.edition,
+        "note": note,
+    }
+    p = work.progress
+    if note or work.kind != WorkKind.BOOK:
+        return block
+    if p is None:
+        return {**block, "label": words["continue_label"]}
+    titles = dict(
+        Chapter.objects.filter(
+            book__slug=work.slug, book__language=work.edition
+        ).values_list("order", "title")
+    )
+    chapter = min(max(p.chapter_order or 1, 1), max(len(titles), 1))
+    pct = p.pct or 0
+    started = chapter > 1 or pct > 0 or p.furthest_order > 1
+    if titles:
+        key = "chapter_pct_line" if pct else "chapter_line"
+        block["status"] = _fill(
+            words[key], chapter=chapter, chapters=len(titles), pct=pct
+        )
+    if title := (titles.get(chapter) or "").strip():
+        block["next"] = _fill(words["next_chapter"], title=title)
+    return {
+        **block,
+        "pct": str(pct) if pct else "",
+        "label": words["continue_label" if started else "start_label"],
+        "path": links.localized(
+            f"books/{work.slug}/{chapter_segment(work.slug, chapter)}/", work.edition
+        ),
+    }
+
+
+def _intro(words: dict, *, days: int, minutes: int, streak: int) -> str:
+    """ "You read on 4 days this week! 🕯️ That's about 75 minutes of reading.
+    You're on a 3-day streak!" — the minutes only when there are some, the
+    streak only from 2 days (a broken one is never mentioned)."""
+    parts = [_plural(words, "days", days, days=days)]
+    if minutes:
+        parts.append(_plural(words, "minutes", minutes, minutes=minutes))
+    if streak >= 2:
+        parts.append(_fill(words["streak_line"], streak=streak))
+    return " ".join(parts)
+
+
+def _caption(words: dict, goal: int | None, count: int) -> str:
+    """The line under the lamps: the reader's own goal, met or on its way; a
+    reader who never set one has no "planned days" to count against."""
+    if goal is None:
+        return words["lamps_caption"]
+    if count >= goal:
+        return _plural(words, "goal_met", goal, goal=goal)
+    return _fill(words["goal_line"], count=count, goal=goal)
+
+
+def _next_step(profile, words, lang, turn, finished, renders) -> list[dict]:
+    """ "Ready for your next one?" and one card — only once nothing is left in
+    progress, so the email never dead-ends: the next volume of a series
+    finished this week, else the plan they are on, else a book to try; the
+    first with an edition in the email's language (``renders``)."""
+    if _in_progress(profile).exists():
+        return []
 
     def options():
         series = next_series_volume(profile) if finished else None
         if series is not None and series[0].slug in finished:
             yield _work(BlockType.BOOK, series[1].slug, words["series_label"])
-        yield _continue(words)
         if plan := _plan_in_progress(profile, lang):
             yield _work(BlockType.PLAN, plan, words["plan_label"])
         for pick in _suggestions(profile, lang, turn):
@@ -352,75 +478,113 @@ def _next_step(
 
 
 def _active(
-    profile, words, lang, *, today, week, read_days, since, turn, renders
+    profile, words, lang, *, today, week, read_days, since, turn, cards, renders
 ) -> list[dict]:
     """The blocks of a week with reading, after the greeting."""
-    count = len(read_days)
-    goal = profile.weekly_goal or DEFAULT_GOAL
-    caption = (
-        words["goal_met"]
-        if count >= goal
-        else fill_placeholders(
-            words["goal_line"], {"{count}": str(count), "{goal}": str(goal)}
-        )
-    )
-    blocks = [
-        *[_text(p) for p in words["paragraphs"]],
-        {
-            "type": BlockType.LAMPS,
-            "days": "".join("1" if day in read_days else "0" for day in week),
-            "labels": words["weekdays"],
-            "caption": caption,
-        },
-    ]
     # The streak needs the days before this week too.
     history = ReadingDay.objects.filter(profile=profile, day__lte=today).values_list(
         "day", flat=True
     )
     streak, _ = reading_streaks(history, today=today)
-    if streak >= 2:
-        blocks.append(
-            _text(fill_placeholders(words["streak_line"], {"{streak}": str(streak)}))
-        )
-    if read := [b for b in _read_this_week(profile, since) if renders(b)]:
-        blocks += [_heading(words["read_heading"]), *read]
-    finished = _finished_this_week(profile, since)
-    titles = dict(
-        Book.objects.filter(slug__in=finished, language=lang).values_list(
-            "slug", "title"
-        )
-    )
-    lines = [
-        fill_placeholders(words["finished_line"], {"{title}": titles[s]})
-        for s in finished
-        if s in titles
+    blocks = [
+        _text(
+            _intro(
+                words,
+                days=len(read_days),
+                minutes=_minutes_this_week(profile, since),
+                streak=streak,
+            )
+        ),
+        {
+            "type": BlockType.LAMPS,
+            "days": "".join("1" if day in read_days else "0" for day in week),
+            "labels": words["weekdays"],
+            "caption": _caption(words, profile.weekly_goal, len(read_days)),
+        },
     ]
+    finished = _finished_this_week(profile, since)
+    finished_slugs = [p.book_slug for p in finished]
+
+    def finished_line(work: _Work) -> str:
+        return _fill(words["finished_line"], title=work.card(cards)["title"])
+
+    def done(work: _Work) -> bool:
+        return work.kind == WorkKind.BOOK and work.slug in finished_slugs
+
+    works = _works_this_week(profile, since, lang, cards)
+    lines = []
+    if works:
+        main, *others = works
+        note = finished_line(main) if done(main) else ""
+        blocks += [
+            _heading(words["read_heading"]),
+            _progress_card(words, main, note=note),
+        ]
+        for work in others:
+            title = work.card(cards)["title"]
+            if done(work):
+                lines.append(finished_line(work))
+            elif work.kind == WorkKind.BOOK and work.progress and work.progress.pct:
+                lines.append(
+                    _fill(words["also_line_pct"], title=title, pct=work.progress.pct)
+                )
+            else:
+                lines.append(_fill(words["also_line"], title=title))
+    # A book finished this week that isn't among the works above still counts.
+    shown = {w.slug for w in works if w.kind == WorkKind.BOOK}
+    for p in finished:
+        if p.book_slug not in shown:
+            work = _Work(WorkKind.BOOK, p.book_slug, p.language, p)
+            if work.card(cards) is not None:
+                lines.append(finished_line(work))
     if milestone := _milestone(profile, len(finished)):
-        lines.append(
-            fill_placeholders(words["milestone_line"], {"{count}": str(milestone)})
-        )
+        lines.append(_fill(words["milestone_line"], count=milestone))
     if lines:
         blocks.append(_text("\n\n".join(lines)))
-    return blocks + _next_step(profile, words, lang, turn, finished, renders)
+    blocks += _next_step(profile, words, lang, turn, finished_slugs, renders)
+    return blocks + [
+        {
+            "type": BlockType.LINK,
+            "text": words["paragraphs"][0],
+            "label": words["cta_label"],
+            "path": words["cta_path"],
+        }
+    ]
 
 
 def _quiet(
-    profile, subscription, words, lang, *, since, now, turn, renders
+    profile, subscription, words, lang, *, since, now, turn, cards, renders
 ) -> list[dict]:
-    """The blocks of a week without reading, after the greeting."""
-    blocks = [_text(words["quiet_text"])]
-    if renders(book := _continue(words)):
-        blocks.append(book)
+    """The blocks of a week without reading, after the greeting: no lamps and
+    no numbers about the week, only the book waiting for them (or one to
+    try) and what is new."""
+    book = next(
+        (
+            work
+            for p in _in_progress(profile)[:_CANDIDATES]
+            if (work := _Work(WorkKind.BOOK, p.book_slug, p.language, p)).card(cards)
+        ),
+        None,
+    )
+    if book is not None:
+        card = _progress_card(words, book)
+        if card.get("pct"):
+            card["note"] = _fill(words["quiet_pct_line"], pct=card["pct"])
+        blocks = [_text(words["quiet_text"]), card]
+    else:
+        blocks = [_text(words["quiet_text_none"])]
+        pick = next((b for b in _suggestions(profile, lang, turn) if renders(b)), None)
+        if pick is not None:
+            blocks += [
+                _heading(words["try_heading"]),
+                {**pick, "label": words["suggest_label"]},
+            ]
     # What's new this week, unless they turned "new in your language" off.
     if subscription.wants_stream("new_in_language"):
         new = [b for b in new_works(lang, since, now, SUGGEST_LIMIT) if renders(b)]
         if new:
-            heading = fill_placeholders(
-                words["new_heading"], {"{language}": language_name(lang)}
-            )
-            return blocks + [_heading(heading), *new]
-    if picks := [b for b in _suggestions(profile, lang, turn) if renders(b)]:
-        blocks += [_heading(words["suggest_heading"]), *picks]
+            heading = _fill(words["new_heading"], language=language_name(lang))
+            blocks += [_heading(heading), *new]
     return blocks
 
 
@@ -468,6 +632,7 @@ def content(
             read_days=read_days,
             since=since,
             turn=turn,
+            cards=cards,
             renders=renders,
         )
         heading, subject, preheader = (
@@ -484,6 +649,7 @@ def content(
             since=since,
             now=now,
             turn=turn,
+            cards=cards,
             renders=renders,
         )
         heading, subject, preheader = (
@@ -492,7 +658,8 @@ def content(
             words["quiet_preheader"],
         )
     # {name} in the greeting is the merge tag for the reader's name (merge_tags.ALIASES).
-    blocks = [_heading(heading), _text(words["greeting"]), *body, *closing(words)]
+    sign = _text(f"{words['signoff']}\n{words['signature']}")
+    blocks = [_heading(heading), _text(words["greeting"]), *body, sign]
     return {
         "subject": subject,
         "content": {"preheader": preheader, "blocks": blocks},
