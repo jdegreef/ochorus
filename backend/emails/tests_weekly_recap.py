@@ -651,7 +651,7 @@ class QuietWeekTests(TestCase):
         self.assertNotIn(BlockType.LAMPS, _types(built))
         self.assertEqual(built["subject"], "A fresh week is coming")
         self.assertEqual(
-            built["content"]["blocks"][0]["text"], "A fresh week starts tomorrow 🕯️"
+            built["content"]["blocks"][0]["text"], "A fresh week starts tomorrow"
         )
         self.assertNotIn("day", _texts(built).split("tomorrow")[-1].lower())
 
