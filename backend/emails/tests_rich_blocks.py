@@ -412,6 +412,14 @@ class CodeBuiltBlockTests(TestCase):
         html = render_to_string("emails/blocks.html", {"blocks": [stats], "dir": "ltr"})
         self.assertIn('width="50%"', html)
         self.assertIn("days read", html)
+        # The gap is padding inside the tiles' cells (no separate gap cell a
+        # mail app could squeeze out), on the inner side of each tile only.
+        self.assertNotIn('width="8"', html)
+        self.assertEqual(html.count("padding-right:4px;"), 1)
+        self.assertEqual(html.count("padding-left:4px;"), 1)
+        rtl = render_to_string("emails/blocks.html", {"blocks": [stats], "dir": "rtl"})
+        first = rtl.index("padding-left:4px;")
+        self.assertLess(first, rtl.index("padding-right:4px;"))
 
     def test_figures_need_a_label_each_and_three_at_most(self):
         for values, labels in (("", ""), ("4|75", "days read"), ("1|2|3|4", "a|b|c|d")):

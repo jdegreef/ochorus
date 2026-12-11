@@ -33,10 +33,15 @@
   </tr>
 </table>
 {% elif b.type == "stats" %}
-{% comment %}Up to three figures side by side, each on its own tinted tile.{% endcomment %}
+{% comment %}
+  Up to three figures side by side, each on its own tinted tile. The gap
+  between tiles is padding inside each tile's cell, not a cell of its own:
+  the tiles' widths already add up to 100%, and some mail apps squeeze a
+  separate gap cell out, leaving the tiles touching.
+{% endcomment %}
 <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="margin:4px 0 12px 0;">
   <tr>
-    {% for stat in b.stats %}{% if not forloop.first %}<td width="8" style="width:8px; font-size:1px;">&nbsp;</td>{% endif %}<td align="center" valign="top" width="{{ b.width }}%" style="background:#f6f1e7; border-radius:12px; padding:16px 8px;"><p style="margin:0; font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif; font-size:30px; line-height:1.1; font-weight:700; color:#3a3226;">{{ stat.value }}</p><p style="margin:4px 0 0 0; font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif; font-size:12px; color:#8a8175;">{{ stat.label }}</p></td>{% endfor %}
+    {% for stat in b.stats %}<td valign="top" width="{{ b.width }}%" style="{% if not forloop.first %}{% if dir == 'rtl' %}padding-right{% else %}padding-left{% endif %}:4px;{% endif %}{% if not forloop.last %}{% if dir == 'rtl' %}padding-left{% else %}padding-right{% endif %}:4px;{% endif %}"><table role="presentation" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" style="background:#f6f1e7; border-radius:12px; padding:16px 8px;"><p style="margin:0; font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif; font-size:30px; line-height:1.1; font-weight:700; color:#3a3226;">{{ stat.value }}</p><p style="margin:4px 0 0 0; font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif; font-size:12px; color:#8a8175;">{{ stat.label }}</p></td></tr></table></td>{% endfor %}
   </tr>
 </table>
 {% elif b.type == "progress" %}
