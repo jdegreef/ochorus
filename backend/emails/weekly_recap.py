@@ -51,8 +51,7 @@ from django.utils import timezone
 
 from accounts.geo import zone_for
 from accounts.models import UserProfile
-from library.chapter_urls import chapter_segment
-from library.models import Book, Chapter, Plan, PlanDay
+from library.models import Book, Plan, PlanDay
 from reading.models import (
     PlanProgress,
     ReadingDay,
@@ -63,9 +62,15 @@ from reading.models import (
 from reading.streaks import reading_streaks
 
 from . import copy as copy_mod
-from . import getting_started, links
-from .auto_emails import language_name, new_works
-from .blocks import BlockType, edition_card, resolve
+from . import getting_started
+from .auto_emails import language_name, new_works, signoff
+from .blocks import (
+    BlockType,
+    book_place,
+    latest_progress,
+    prefetch_cards,
+    resolve,
+)
 from .milestones import MILESTONES, finished_book_count
 from .models import (
     EmailEvent,
@@ -104,11 +109,13 @@ STOP_AFTER = 4
 READ_LIMIT = 3
 #: Most rows looked at to find those with a published edition.
 _CANDIDATES = 10
-#: The suggestions a next step or a quiet week picks from (it shows one), and
-#: how many of the library's first books (in its own order) they rotate
-#: through, week to week; also the most new works a quiet week shows.
+#: The books to try a next step or a quiet week picks from (it shows the first
+#: with an edition in the email's language), and how many of the library's
+#: first books (in its own order) they rotate through, week to week.
 SUGGEST_LIMIT = 3
 SUGGEST_POOL = 24
+#: Most new works a quiet week shows.
+NEW_LIMIT = 3
 
 
 def _zone(name: str) -> ZoneInfo:
@@ -254,18 +261,46 @@ def stopped(profile) -> bool:
 # --- What ---------------------------------------------------------------------------
 
 
+#: The progress-row columns a work carries (``blocks.book_place`` reads them).
+_PROGRESS_FIELDS = (
+    "kind",
+    "book_slug",
+    "language",
+    "chapter_order",
+    "furthest_order",
+    "pct",
+)
+
+
 @dataclass
 class _Work:
-    """A book or sermon read this week, in the edition the reader reads it in
-    (which may not be the email's language), with their place in it."""
+    """A book or sermon, in the edition the reader reads it in (which may not
+    be the email's language), with their progress row (``None`` for none) and,
+    once :func:`_published` has looked it up, its card."""
 
     kind: str
     slug: str
     edition: str
-    progress: ReadingProgress | None = None
+    progress: dict | None = None
+    card: dict | None = None
 
-    def card(self, cards: dict) -> dict | None:
-        return edition_card(self.kind, self.edition, self.slug, cards)
+    @classmethod
+    def of(cls, progress: dict) -> _Work:
+        return cls(
+            progress["kind"], progress["book_slug"], progress["language"], progress
+        )
+
+    @property
+    def title(self) -> str:
+        return self.card["title"]
+
+
+def _published(works: list[_Work], cards: dict) -> list[_Work]:
+    """The works with a published edition, their cards looked up together."""
+    prefetch_cards([(w.kind, w.edition, w.slug) for w in works], cards)
+    for work in works:
+        work.card = cards.get((work.kind, work.edition, work.slug))
+    return [w for w in works if w.card is not None]
 
 
 def _minutes_this_week(profile, since: datetime) -> int:
@@ -305,29 +340,30 @@ def _works_this_week(profile, since: datetime, lang: str, cards: dict) -> list[_
             .values("kind", "book_slug", "language")[:_CANDIDATES]
         )
     progress = {
-        (p.kind, p.book_slug): p
+        (p["kind"], p["book_slug"]): p
         for p in ReadingProgress.objects.filter(
             profile=profile, book_slug__in=[r["book_slug"] for r in rows]
-        )
+        ).values(*_PROGRESS_FIELDS)
     }
     works = []
     for row in rows:
         p = progress.get((row["kind"], row["book_slug"]))
         # The edition they read: their place in it, else the sitting's language.
-        edition = p.language if p else row["language"] or lang
-        work = _Work(row["kind"], row["book_slug"], edition, p)
-        if work.card(cards) is not None:
-            works.append(work)
-    return works[:READ_LIMIT]
+        edition = p["language"] if p else row["language"] or lang
+        works.append(_Work(row["kind"], row["book_slug"], edition, p))
+    return _published(works, cards)[:READ_LIMIT]
 
 
-def _finished_this_week(profile, since: datetime) -> list[ReadingProgress]:
-    """The books the reader finished for the first time this week."""
-    return list(
-        ReadingProgress.objects.filter(
+def _finished_this_week(profile, since: datetime) -> dict[str, dict]:
+    """The books the reader finished for the first time this week, by slug."""
+    return {
+        p["book_slug"]: p
+        for p in ReadingProgress.objects.filter(
             profile=profile, kind=WorkKind.BOOK, finished_at__gte=since
-        ).order_by("finished_at")
-    )
+        )
+        .order_by("finished_at")
+        .values(*_PROGRESS_FIELDS)
+    }
 
 
 def _milestone(profile, finished_this_week: int) -> int | None:
@@ -338,13 +374,6 @@ def _milestone(profile, finished_this_week: int) -> int | None:
     total = finished_book_count(profile)
     crossed = [m for m in MILESTONES if total - finished_this_week < m <= total]
     return max(crossed) if crossed else None
-
-
-def _in_progress(profile):
-    """The reader's unfinished books (a reread counts), most recent first."""
-    return ReadingProgress.objects.filter(
-        ReadingProgress.in_progress_q(), profile=profile, kind=WorkKind.BOOK
-    ).order_by("-updated_at")
 
 
 def _plan_in_progress(profile, lang: str) -> str | None:
@@ -391,46 +420,45 @@ def _suggestions(profile, lang: str, turn: int) -> list[dict]:
     ]
 
 
-def _progress_card(words: dict, work: _Work, *, note: str = "") -> dict:
+def _progress_card(
+    words: dict,
+    work: _Work,
+    cards: dict,
+    *,
+    finished: bool = False,
+    quiet: bool = False,
+) -> dict:
     """A work as a progress card. A book in progress gets its bar, "Chapter X
     of Y · N%", the chapter its button opens, and Continue reading (or Start
-    reading, when no place was ever saved). With a ``note`` (a book finished)
-    the progress lines give way to it; a sermon has no chapters, so its card
-    is the work alone."""
+    reading, when no place was ever saved); on a ``quiet`` week, a cheer for
+    how far they are. A book ``finished`` this week is celebrated in place of
+    the progress lines; a sermon has no chapters, so its card is the work."""
     block = {
         "type": BlockType.PROGRESS,
         "kind": work.kind,
         "slug": work.slug,
         "edition": work.edition,
-        "note": note,
     }
-    p = work.progress
-    if note or work.kind != WorkKind.BOOK:
+    if finished:
+        return {**block, "note": _fill(words["finished_line"], title=work.title)}
+    if work.kind != WorkKind.BOOK:
         return block
-    if p is None:
+    if work.progress is None:
         return {**block, "label": words["continue_label"]}
-    titles = dict(
-        Chapter.objects.filter(
-            book__slug=work.slug, book__language=work.edition
-        ).values_list("order", "title")
-    )
-    chapter = min(max(p.chapter_order or 1, 1), max(len(titles), 1))
-    pct = p.pct or 0
-    started = chapter > 1 or pct > 0 or p.furthest_order > 1
-    if titles:
+    place = book_place(work.slug, work.edition, work.progress, cards)
+    pct = place["pct"]
+    if place["chapters"]:
         key = "chapter_pct_line" if pct else "chapter_line"
-        block["status"] = _fill(
-            words[key], chapter=chapter, chapters=len(titles), pct=pct
-        )
-    if title := (titles.get(chapter) or "").strip():
-        block["next"] = _fill(words["next_chapter"], title=title)
+        block["status"] = _fill(words[key], **place)
+    if place["title"]:
+        block["next"] = _fill(words["next_chapter"], title=place["title"])
+    if quiet and pct:
+        block["note"] = _fill(words["quiet_pct_line"], pct=pct)
     return {
         **block,
         "pct": str(pct) if pct else "",
-        "label": words["continue_label" if started else "start_label"],
-        "path": links.localized(
-            f"books/{work.slug}/{chapter_segment(work.slug, chapter)}/", work.edition
-        ),
+        "label": words["continue_label" if place["started"] else "start_label"],
+        "path": place["path"],
     }
 
 
@@ -456,12 +484,12 @@ def _caption(words: dict, goal: int | None, count: int) -> str:
     return _fill(words["goal_line"], count=count, goal=goal)
 
 
-def _next_step(profile, words, lang, turn, finished, renders) -> list[dict]:
+def _next_step(profile, words, lang, turn, finished, cards, renders) -> list[dict]:
     """ "Ready for your next one?" and one card — only once nothing is left in
     progress, so the email never dead-ends: the next volume of a series
     finished this week, else the plan they are on, else a book to try; the
     first with an edition in the email's language (``renders``)."""
-    if _in_progress(profile).exists():
+    if latest_progress(profile, cards) is not None:
         return []
 
     def options():
@@ -471,7 +499,7 @@ def _next_step(profile, words, lang, turn, finished, renders) -> list[dict]:
         if plan := _plan_in_progress(profile, lang):
             yield _work(BlockType.PLAN, plan, words["plan_label"])
         for pick in _suggestions(profile, lang, turn):
-            yield {**pick, "label": words["suggest_label"]}
+            yield {**pick, "label": words["start_label"]}
 
     step = next((b for b in options() if renders(b)), None)
     return [] if step is None else [_heading(words["next_heading"]), step]
@@ -503,48 +531,41 @@ def _active(
         },
     ]
     finished = _finished_this_week(profile, since)
-    finished_slugs = [p.book_slug for p in finished]
-
-    def finished_line(work: _Work) -> str:
-        return _fill(words["finished_line"], title=work.card(cards)["title"])
 
     def done(work: _Work) -> bool:
-        return work.kind == WorkKind.BOOK and work.slug in finished_slugs
+        return work.kind == WorkKind.BOOK and work.slug in finished
 
     works = _works_this_week(profile, since, lang, cards)
     lines = []
     if works:
         main, *others = works
-        note = finished_line(main) if done(main) else ""
         blocks += [
             _heading(words["read_heading"]),
-            _progress_card(words, main, note=note),
+            _progress_card(words, main, cards, finished=done(main)),
         ]
         for work in others:
-            title = work.card(cards)["title"]
+            pct = (work.progress or {}).get("pct") if work.kind == WorkKind.BOOK else 0
             if done(work):
-                lines.append(finished_line(work))
-            elif work.kind == WorkKind.BOOK and work.progress and work.progress.pct:
-                lines.append(
-                    _fill(words["also_line_pct"], title=title, pct=work.progress.pct)
-                )
+                lines.append(_fill(words["finished_line"], title=work.title))
+            elif pct:
+                lines.append(_fill(words["also_line_pct"], title=work.title, pct=pct))
             else:
-                lines.append(_fill(words["also_line"], title=title))
+                lines.append(_fill(words["also_line"], title=work.title))
     # A book finished this week that isn't among the works above still counts.
     shown = {w.slug for w in works if w.kind == WorkKind.BOOK}
-    for p in finished:
-        if p.book_slug not in shown:
-            work = _Work(WorkKind.BOOK, p.book_slug, p.language, p)
-            if work.card(cards) is not None:
-                lines.append(finished_line(work))
+    others = [_Work.of(p) for slug, p in finished.items() if slug not in shown]
+    for work in _published(others, cards):
+        lines.append(_fill(words["finished_line"], title=work.title))
     if milestone := _milestone(profile, len(finished)):
         lines.append(_fill(words["milestone_line"], count=milestone))
     if lines:
         blocks.append(_text("\n\n".join(lines)))
-    blocks += _next_step(profile, words, lang, turn, finished_slugs, renders)
+    blocks += _next_step(profile, words, lang, turn, list(finished), cards, renders)
     return blocks + [
         {
             "type": BlockType.LINK,
+            # ``paragraphs`` is the one line before the link (tests_copy keeps
+            # that key for every flat email).
             "text": words["paragraphs"][0],
             "label": words["cta_label"],
             "path": words["cta_path"],
@@ -558,30 +579,28 @@ def _quiet(
     """The blocks of a week without reading, after the greeting: no lamps and
     no numbers about the week, only the book waiting for them (or one to
     try) and what is new."""
-    book = next(
-        (
-            work
-            for p in _in_progress(profile)[:_CANDIDATES]
-            if (work := _Work(WorkKind.BOOK, p.book_slug, p.language, p)).card(cards)
-        ),
-        None,
+    progress = latest_progress(profile, cards)
+    reading = (
+        _published([_Work.of({"kind": WorkKind.BOOK, **progress})], cards)
+        if progress
+        else []
     )
-    if book is not None:
-        card = _progress_card(words, book)
-        if card.get("pct"):
-            card["note"] = _fill(words["quiet_pct_line"], pct=card["pct"])
-        blocks = [_text(words["quiet_text"]), card]
+    if reading:
+        blocks = [
+            _text(words["quiet_text"]),
+            _progress_card(words, reading[0], cards, quiet=True),
+        ]
     else:
         blocks = [_text(words["quiet_text_none"])]
         pick = next((b for b in _suggestions(profile, lang, turn) if renders(b)), None)
         if pick is not None:
             blocks += [
                 _heading(words["try_heading"]),
-                {**pick, "label": words["suggest_label"]},
+                {**pick, "label": words["start_label"]},
             ]
     # What's new this week, unless they turned "new in your language" off.
     if subscription.wants_stream("new_in_language"):
-        new = [b for b in new_works(lang, since, now, SUGGEST_LIMIT) if renders(b)]
+        new = [b for b in new_works(lang, since, now, NEW_LIMIT) if renders(b)]
         if new:
             heading = _fill(words["new_heading"], language=language_name(lang))
             blocks += [_heading(heading), *new]
@@ -658,8 +677,7 @@ def content(
             words["quiet_preheader"],
         )
     # {name} in the greeting is the merge tag for the reader's name (merge_tags.ALIASES).
-    sign = _text(f"{words['signoff']}\n{words['signature']}")
-    blocks = [_heading(heading), _text(words["greeting"]), *body, sign]
+    blocks = [_heading(heading), _text(words["greeting"]), *body, signoff(words)]
     return {
         "subject": subject,
         "content": {"preheader": preheader, "blocks": blocks},

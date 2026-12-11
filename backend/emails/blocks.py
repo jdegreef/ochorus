@@ -510,7 +510,7 @@ def _latest_progress(profile_ids) -> dict:
             ReadingProgress.in_progress_q(), profile_id__in=profile_ids, kind=WorkKind.BOOK
         )
         .order_by("profile_id", "-updated_at")
-        .values("profile_id", "book_slug", "language", "chapter_order")
+        .values("profile_id", "book_slug", "language", "chapter_order", "furthest_order", "pct")
     )
     for row in rows:
         latest.setdefault(row["profile_id"], row)
@@ -525,15 +525,62 @@ def prefetch_progress(profile_ids, cards: dict) -> None:
         cards[("progress", pk)] = latest.get(pk)
 
 
+def latest_progress(profile, cards: dict) -> dict | None:
+    """The reader's most recent unfinished book (``_latest_progress``'s row),
+    from the batch :func:`prefetch_progress` loaded when there is one."""
+    key = ("progress", profile.pk)
+    return cards[key] if key in cards else _latest_progress([profile.pk]).get(profile.pk)
+
+
+def prefetch_cards(keys, cards: dict) -> None:
+    """Look up the cards of many ``(kind, lang, slug)`` at once — one query per
+    kind and language — into the send's ``cards`` cache."""
+    missing: dict[tuple[str, str], set[str]] = {}
+    for kind, lang, slug in keys:
+        if kind in (BlockType.BOOK, BlockType.SERMON) and lang and slug and (kind, lang, slug) not in cards:
+            missing.setdefault((kind, lang), set()).add(slug)
+    for (kind, lang), slugs in missing.items():
+        found = _cards(kind, slugs, lang)
+        for slug in slugs:
+            cards[(kind, lang, slug)] = found.get(slug)
+
+
 def edition_card(kind: str, lang: str, slug: str, cards: dict) -> dict | None:
     """The card of ``slug``'s edition in ``lang`` (a book or sermon), through
     the send's ``cards`` cache; ``None`` when that edition isn't published."""
-    if kind not in (BlockType.BOOK, BlockType.SERMON) or not lang or not slug:
-        return None
-    key = (kind, lang, slug)
+    prefetch_cards([(kind, lang, slug)], cards)
+    return cards.get((kind, lang, slug))
+
+
+def chapter_path(slug: str, chapter: int, lang: str) -> str:
+    """The site path of chapter ``chapter`` of the ``lang`` edition of ``slug``."""
+    return links.localized(f"books/{slug}/{chapter_segment(slug, chapter)}/", lang)
+
+
+def book_place(slug: str, lang: str, progress: dict, cards: dict) -> dict:
+    """Where a reader is in the ``lang`` edition of book ``slug``, from their
+    progress row (``chapter_order``, ``furthest_order``, ``pct``): the chapter
+    (within the book), the number of chapters, the percent (0 when never
+    measured), whether a place was ever saved, the chapter's title and its
+    path. The edition's chapter titles are looked up once per send."""
+    from library.models import Chapter
+
+    key = ("chapters", lang, slug)
     if key not in cards:
-        cards[key] = _cards(kind, {slug}, lang).get(slug)
-    return cards[key]
+        cards[key] = dict(
+            Chapter.objects.filter(book__slug=slug, book__language=lang).values_list("order", "title")
+        )
+    titles = cards[key]
+    chapter = min(max(progress.get("chapter_order") or 1, 1), max(len(titles), 1))
+    pct = progress.get("pct") or 0
+    return {
+        "chapter": chapter,
+        "chapters": len(titles),
+        "pct": pct,
+        "started": chapter > 1 or pct > 0 or (progress.get("furthest_order") or 0) > 1,
+        "title": (titles.get(chapter) or "").strip(),
+        "path": chapter_path(slug, chapter, lang),
+    }
 
 
 def _percent(value: str) -> int:
@@ -551,8 +598,7 @@ def _continue_card(profile, cards: dict) -> dict | None:
     longer published)."""
     if profile is None or profile.pk is None:
         return None
-    key = ("progress", profile.pk)
-    progress = cards[key] if key in cards else _latest_progress([profile.pk]).get(profile.pk)
+    progress = latest_progress(profile, cards)
     if progress is None:
         return None
     lang, slug = progress["language"], progress["book_slug"]
@@ -563,9 +609,7 @@ def _continue_card(profile, cards: dict) -> dict | None:
     return {
         **card,
         "chapter": chapter,
-        "url": links.site_url(
-            links.localized(f"books/{slug}/{chapter_segment(slug, chapter)}/", lang)
-        ),
+        "url": links.site_url(chapter_path(slug, chapter, lang)),
     }
 
 

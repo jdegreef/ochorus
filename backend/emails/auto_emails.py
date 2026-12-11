@@ -183,10 +183,14 @@ def _opening(text: dict) -> list[dict]:
     ]
 
 
+def signoff(text: dict) -> dict:
+    return {"type": BlockType.TEXT, "text": f"{text['signoff']}\n{text['signature']}"}
+
+
 def closing(text: dict) -> list[dict]:
     return [
         {"type": BlockType.BUTTON, "label": text["cta_label"], "path": text["cta_path"]},
-        {"type": BlockType.TEXT, "text": f"{text['signoff']}\n{text['signature']}"},
+        signoff(text),
     ]
 
 

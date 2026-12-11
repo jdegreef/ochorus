@@ -321,7 +321,7 @@ class ActiveWeekTests(TestCase):
         self.assertEqual(card["pct"], "35")
         self.assertEqual(card["next"], "Next: The Way Down")
         self.assertEqual(card["label"], "Continue reading")
-        self.assertEqual(card["note"], "")
+        self.assertNotIn("note", card)
         self.assertEqual(card["path"], "books/humility/2/")
 
     def test_no_percentage_and_no_bar_when_pct_was_never_measured(self):
