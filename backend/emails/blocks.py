@@ -164,10 +164,15 @@ _ITALIC = re.compile(
 def inline_html(text: str) -> SafeString:
     """A text block's paragraph as HTML: escaped first — so nothing a writer
     types becomes markup — then ``***both***``, ``**bold**`` → ``<strong>`` and
-    ``*italic*`` → ``<em>``. The only markup a text block can carry."""
+    ``*italic*`` → ``<em>``. The only markup a text block can carry. A single
+    line break becomes ``<br>``, which every mail app keeps (the sign-off's
+    "Grace and peace," and "The Ochorus team" on two lines); the template
+    sets no ``white-space:pre-line``, so a newline a mail app adds after the
+    ``<br>`` can't turn into a blank line."""
     html = _BOTH.sub(r"<strong><em>\1</em></strong>", escape(text))
     html = _BOLD.sub(r"<strong>\1</strong>", html)
-    return mark_safe(_ITALIC.sub(r"<em>\1</em>", html))  # noqa: S308 — escaped above
+    html = _ITALIC.sub(r"<em>\1</em>", html).replace("\n", "<br>")
+    return mark_safe(html)  # noqa: S308 — escaped above
 
 
 def clean(blocks) -> list[dict]:
@@ -775,7 +780,9 @@ def resolve(
             figures, labels = b.get("values", "").split("|"), b.get("labels", "").split("|")
             if b.get("values") and len(figures) == len(labels) <= 3:
                 stats = [{"value": v, "label": label} for v, label in zip(figures, labels, strict=True)]
-                out.append({"type": kind, "stats": stats, "width": 100 // len(stats)})
+                # Each tile a third of the row whatever their number, the row
+                # centred: one or two figures read as figures, not a banner.
+                out.append({"type": kind, "stats": stats, "width": 100 // len(stats), "row": round(100 * len(stats) / 3)})
         elif kind == BlockType.LINK:
             label = line(b.get("label", ""))
             if label:

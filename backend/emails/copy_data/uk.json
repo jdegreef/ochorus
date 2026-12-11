@@ -194,6 +194,8 @@
   "stat_minutes_one": "хвилина",
   "stat_minutes_other": "хв читання",
   "stat_streak": "дні поспіль",
+  "stat_works_one": "книга чи проповідь",
+  "stat_works_other": "книги й проповіді",
   "goal_line": "Днів читання: {count} із {goal} запланованих.",
   "goal_met_one": "Ви досягли своєї мети на тиждень! 🎉",
   "goal_met_other": "Ви досягли своєї мети на тиждень ({goal} дн.)! 🎉",

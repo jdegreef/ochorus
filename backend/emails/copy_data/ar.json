@@ -194,6 +194,8 @@
   "stat_minutes_one": "دقيقة",
   "stat_minutes_other": "الدقائق",
   "stat_streak": "أيام متتالية",
+  "stat_works_one": "كتاب أو عظة",
+  "stat_works_other": "كتب وعظات",
   "goal_line": "أيام القراءة: {count} من أصل {goal} في خطتك.",
   "goal_met_one": "بلغت هدفك الأسبوعي! 🎉",
   "goal_met_other": "بلغت هدفك الأسبوعي! عدد الأيام: {goal} 🎉",

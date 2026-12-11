@@ -39,10 +39,12 @@ class InlineFormattingTests(SimpleTestCase):
             with self.subTest(text=text):
                 self.assertNotIn("<", inline_html(text))
 
-    def test_line_breaks_are_kept(self):
+    def test_line_breaks_are_kept_as_br(self):
+        # A <br>, which every mail app keeps: "Grace and peace," and the
+        # signature on two lines, never run together or a blank line apart.
         self.assertEqual(
             inline_html("Grace and peace,\n*The team*"),
-            "Grace and peace,\n<em>The team</em>",
+            "Grace and peace,<br><em>The team</em>",
         )
 
     def test_italic_and_bold_work_against_cjk_text(self):
@@ -58,4 +60,4 @@ class InlineFormattingTests(SimpleTestCase):
         )
 
     def test_a_span_may_cross_a_line_break(self):
-        self.assertEqual(inline_html("**two\nlines**"), "<strong>two\nlines</strong>")
+        self.assertEqual(inline_html("**two\nlines**"), "<strong>two<br>lines</strong>")

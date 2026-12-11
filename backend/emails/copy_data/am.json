@@ -194,6 +194,8 @@
   "stat_minutes_one": "ደቂቃ",
   "stat_minutes_other": "ደቂቃዎች",
   "stat_streak": "ተከታታይ ቀናት",
+  "stat_works_one": "መጽሐፍ ወይም ስብከት",
+  "stat_works_other": "መጻሕፍትና ስብከቶች",
   "goal_line": "ካቀዱት {goal} ቀናት ውስጥ {count} ቀን አንብበዋል።",
   "goal_met_one": "የሳምንቱን ግብዎን አሳክተዋል! 🎉",
   "goal_met_other": "የ{goal} ቀናት ግብዎን አሳክተዋል! 🎉",

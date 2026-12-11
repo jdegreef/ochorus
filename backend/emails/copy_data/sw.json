@@ -194,6 +194,8 @@
   "stat_minutes_one": "dakika",
   "stat_minutes_other": "dakika",
   "stat_streak": "siku mfululizo",
+  "stat_works_one": "kitabu au mahubiri",
+  "stat_works_other": "vitabu na mahubiri",
   "goal_line": "Ulisoma siku {count} kati ya siku {goal} ulizopanga.",
   "goal_met_one": "Umefikia lengo lako la wiki! 🎉",
   "goal_met_other": "Umefikia lengo lako la siku {goal}! 🎉",

@@ -194,6 +194,8 @@
   "stat_minutes_one": "minute",
   "stat_minutes_other": "minutes",
   "stat_streak": "jours d’affilée",
+  "stat_works_one": "livre ou sermon",
+  "stat_works_other": "livres et sermons",
   "goal_line": "Vous avez lu {count} des {goal} jours prévus.",
   "goal_met_one": "Vous avez atteint votre objectif de la semaine ! 🎉",
   "goal_met_other": "Vous avez atteint votre objectif de {goal} jours ! 🎉",

@@ -406,12 +406,32 @@ class CodeBuiltBlockTests(TestCase):
         html = render_to_string("emails/blocks.html", {"blocks": [{**row, "cover_url": ""}], "dir": "ltr", "brand_mark_url": "https://ochorus.test/brand/email-mark.png"})
         self.assertIn('<img src="https://ochorus.test/brand/email-mark.png" width="20"', html)
 
+    def test_a_line_break_is_one_br_and_no_pre_line(self):
+        # A mail app that adds a newline after the <br> would show a blank line
+        # under white-space:pre-line (the sign-off a line apart).
+        [text] = blocks_mod.resolve(blocks_mod.clean([{"type": "text", "text": "Grace and peace,\nThe Ochorus team"}]), "en", name="Ana")
+        html = render_to_string("emails/blocks.html", {"blocks": [text], "dir": "ltr"})
+        self.assertIn("Grace and peace,<br>The Ochorus team", html)
+        self.assertNotIn("pre-line", html)
+
     def test_figures_side_by_side(self):
         [stats] = blocks_mod.resolve(blocks_mod.clean([{"type": "stats", "values": "4|75", "labels": "days read|minutes"}]), "en", name="Ana")
-        self.assertEqual(stats, {"type": "stats", "stats": [{"value": "4", "label": "days read"}, {"value": "75", "label": "minutes"}], "width": 50})
+        self.assertEqual(stats, {"type": "stats", "stats": [{"value": "4", "label": "days read"}, {"value": "75", "label": "minutes"}], "width": 50, "row": 67})
         html = render_to_string("emails/blocks.html", {"blocks": [stats], "dir": "ltr"})
         self.assertIn('width="50%"', html)
+        # Each tile a third of the row: two tiles are a centred row 67% wide.
+        self.assertIn('width="67%" align="center"', html)
+        [one] = blocks_mod.resolve([{"type": "stats", "values": "4", "labels": "days read"}], "en", name="Ana")
+        self.assertEqual((one["width"], one["row"]), (100, 33))
         self.assertIn("days read", html)
+        # The gap is padding inside the tiles' cells (no separate gap cell a
+        # mail app could squeeze out), on the inner side of each tile only.
+        self.assertNotIn('width="8"', html)
+        self.assertEqual(html.count("padding-right:4px;"), 1)
+        self.assertEqual(html.count("padding-left:4px;"), 1)
+        rtl = render_to_string("emails/blocks.html", {"blocks": [stats], "dir": "rtl"})
+        first = rtl.index("padding-left:4px;")
+        self.assertLess(first, rtl.index("padding-right:4px;"))
 
     def test_figures_need_a_label_each_and_three_at_most(self):
         for values, labels in (("", ""), ("4|75", "days read"), ("1|2|3|4", "a|b|c|d")):

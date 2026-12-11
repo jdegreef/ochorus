@@ -194,6 +194,8 @@
   "stat_minutes_one": "분",
   "stat_minutes_other": "분",
   "stat_streak": "일 연속",
+  "stat_works_one": "책·설교",
+  "stat_works_other": "책·설교",
   "goal_line": "계획한 {goal}일 중 {count}일 읽었어요.",
   "goal_met_one": "이번 주 목표를 달성했어요! 🎉",
   "goal_met_other": "{goal}일 목표를 달성했어요! 🎉",
