@@ -402,6 +402,9 @@ class CodeBuiltBlockTests(TestCase):
         self.assertIn("border-left:4px solid #b07d22", html)
         self.assertIn("ALSO THIS WEEK".lower(), html.lower())
         self.assertIn("Open&nbsp;&rarr;", html)
+        # A row with no cover (a sermon) keeps its place with the mark on a tile.
+        html = render_to_string("emails/blocks.html", {"blocks": [{**row, "cover_url": ""}], "dir": "ltr", "brand_mark_url": "https://ochorus.test/brand/email-mark.png"})
+        self.assertIn('<img src="https://ochorus.test/brand/email-mark.png" width="20"', html)
 
     def test_figures_side_by_side(self):
         [stats] = blocks_mod.resolve(blocks_mod.clean([{"type": "stats", "values": "4|75", "labels": "days read|minutes"}]), "en", name="Ana")

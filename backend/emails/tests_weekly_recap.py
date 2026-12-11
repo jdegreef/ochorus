@@ -439,7 +439,8 @@ class ActiveWeekTests(TestCase):
         self.assertEqual(main["slug"], "a")
         self.assertEqual(row["kind"], WorkKind.SERMON)
         self.assertEqual(row["variant"], "row")
-        self.assertNotIn("status", row)
+        self.assertEqual(row["status"], "Sermon")
+        self.assertNotIn("pct", row)
         self.assertEqual(row["label"], "Open")
 
     def test_also_this_week_is_two_rows_at_most(self):

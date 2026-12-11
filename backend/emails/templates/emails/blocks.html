@@ -55,6 +55,15 @@
     <td width="40" valign="middle" style="{% if dir == 'rtl' %}padding:12px 0 12px 14px;{% else %}padding:12px 14px 12px 0;{% endif %}">
       <a href="{{ b.url }}"><img src="{{ b.cover_url }}" width="40" height="60" alt="" style="display:block; width:40px; height:60px; object-fit:cover; border-radius:3px; border:0;"></a>
     </td>
+    {% else %}
+    {% comment %}A work with no cover (a sermon): a tinted tile with the mark, so the rows line up.{% endcomment %}
+    <td width="40" valign="middle" style="{% if dir == 'rtl' %}padding:12px 0 12px 14px;{% else %}padding:12px 14px 12px 0;{% endif %}">
+      <table role="presentation" cellpadding="0" cellspacing="0" width="40" style="width:40px;">
+        <tr>
+          <td width="40" height="60" align="center" valign="middle" style="width:40px; height:60px; background:#f6f1e7; border-radius:3px;">{% if brand_mark_url %}<a href="{{ b.url }}"><img src="{{ brand_mark_url }}" width="20" height="20" alt="" style="display:block; width:20px; height:20px; border:0; margin:0 auto;"></a>{% else %}&nbsp;{% endif %}</td>
+        </tr>
+      </table>
+    </td>
     {% endif %}
     <td valign="middle" style="padding:12px 0;">
       <p style="margin:0 0 3px 0; font-size:16px; line-height:1.3; font-weight:bold; color:#3a3226;"><a href="{{ b.url }}" style="color:#3a3226; text-decoration:none;">{{ b.title }}</a></p>

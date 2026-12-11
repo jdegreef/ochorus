@@ -461,7 +461,7 @@ def _progress_card(
     ``finished`` this week is celebrated in place of the progress lines. A
     sermon, or a book finished before, is the work alone; a book with no place
     saved opens its own page. A ``row`` is the compact form: its chapter and
-    bar, and Open."""
+    bar (a sermon: the word "Sermon"), and Open."""
     block = {
         "type": BlockType.PROGRESS,
         "kind": work.kind,
@@ -478,6 +478,8 @@ def _progress_card(
     if row:
         card = _progress_card(words, work, cards, started=True)
         card.pop("next", None)
+        if work.kind == WorkKind.SERMON:
+            card["status"] = words["sermon_label"]
         return {**card, "variant": "row", "label": words["open_label"]}
     if not work.in_progress:
         if work.kind == WorkKind.BOOK and work.progress is None:
