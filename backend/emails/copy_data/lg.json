@@ -194,6 +194,8 @@
   "stat_minutes_one": "eddakiika",
   "stat_minutes_other": "eddakiika",
   "stat_streak": "ennaku eziddiriŋŋana",
+  "stat_works_one": "ekitabo oba okubuulira",
+  "stat_works_other": "ebitabo n’okubuulira",
   "goal_line": "Wasoma ennaku {count} ku nnaku {goal} ze wateekateeka.",
   "goal_met_one": "Otuuse ku kigendererwa kyo eky’omu wiiki! 🎉",
   "goal_met_other": "Otuuse ku kigendererwa kyo eky’ennaku {goal}! 🎉",

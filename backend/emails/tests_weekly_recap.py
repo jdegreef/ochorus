@@ -280,6 +280,25 @@ class ActiveWeekTests(TestCase):
         _read_on(self.profile, SUNDAY - timedelta(days=1), SUNDAY - timedelta(days=2))
         self.assertEqual(self._stats(), [("3", "days read"), ("3", "day streak")])
 
+    def test_the_books_and_sermons_read_fill_a_missing_figure(self):
+        # No minutes and no streak: the works read stand in, so two tiles.
+        _read_on(self.profile, SUNDAY - timedelta(days=2), SUNDAY)
+        for slug in ("a", "b"):
+            _book(slug)
+            _progress(self.profile, slug, client_updated_at=NOW - timedelta(days=1))
+        self.assertEqual(self._stats(), [("2", "days read"), ("2", "books & sermons")])
+        ReadingProgress.objects.filter(book_slug="b").delete()
+        self.assertEqual(self._stats(), [("2", "days read"), ("1", "book or sermon")])
+
+    def test_a_full_week_needs_no_stand_in(self):
+        _read_on(self.profile, SUNDAY - timedelta(days=1), SUNDAY)
+        _book("a")
+        _session(self.profile, "a", 600)
+        self.assertEqual(
+            self._stats(),
+            [("2", "days read"), ("10", "minutes"), ("2", "day streak")],
+        )
+
     def test_a_broken_streak_is_never_mentioned(self):
         # Three in a row last week, then a gap: today's streak is 1.
         _read_on(

@@ -408,9 +408,13 @@ class CodeBuiltBlockTests(TestCase):
 
     def test_figures_side_by_side(self):
         [stats] = blocks_mod.resolve(blocks_mod.clean([{"type": "stats", "values": "4|75", "labels": "days read|minutes"}]), "en", name="Ana")
-        self.assertEqual(stats, {"type": "stats", "stats": [{"value": "4", "label": "days read"}, {"value": "75", "label": "minutes"}], "width": 50})
+        self.assertEqual(stats, {"type": "stats", "stats": [{"value": "4", "label": "days read"}, {"value": "75", "label": "minutes"}], "width": 50, "row": 67})
         html = render_to_string("emails/blocks.html", {"blocks": [stats], "dir": "ltr"})
         self.assertIn('width="50%"', html)
+        # Each tile a third of the row: two tiles are a centred row 67% wide.
+        self.assertIn('width="67%" align="center"', html)
+        [one] = blocks_mod.resolve([{"type": "stats", "values": "4", "labels": "days read"}], "en", name="Ana")
+        self.assertEqual((one["width"], one["row"]), (100, 33))
         self.assertIn("days read", html)
         # The gap is padding inside the tiles' cells (no separate gap cell a
         # mail app could squeeze out), on the inner side of each tile only.

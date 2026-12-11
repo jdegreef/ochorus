@@ -194,6 +194,8 @@
   "stat_minutes_one": "मिनट",
   "stat_minutes_other": "मिनट",
   "stat_streak": "दिन लगातार",
+  "stat_works_one": "किताब या उपदेश",
+  "stat_works_other": "किताबें और उपदेश",
   "goal_line": "आपने योजना के {goal} दिनों में से {count} दिन पढ़ा।",
   "goal_met_one": "आपने अपना साप्ताहिक लक्ष्य पूरा किया! 🎉",
   "goal_met_other": "आपने {goal} दिनों का अपना लक्ष्य पूरा किया! 🎉",

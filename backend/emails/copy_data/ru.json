@@ -194,6 +194,8 @@
   "stat_minutes_one": "минута",
   "stat_minutes_other": "мин чтения",
   "stat_streak": "дни подряд",
+  "stat_works_one": "книга или проповедь",
+  "stat_works_other": "книги и проповеди",
   "goal_line": "Дней чтения: {count} из {goal} запланированных.",
   "goal_met_one": "Вы достигли цели на неделю! 🎉",
   "goal_met_other": "Вы достигли цели на неделю ({goal} дн.)! 🎉",

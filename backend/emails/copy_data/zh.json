@@ -194,6 +194,8 @@
     "stat_minutes_one": "分钟",
     "stat_minutes_other": "分钟",
     "stat_streak": "连续天数",
+    "stat_works_one": "书籍或讲道",
+    "stat_works_other": "书籍和讲道",
     "goal_line": "计划的 {goal} 天中，你读了 {count} 天。",
     "goal_met_one": "你达成了本周目标！🎉",
     "goal_met_other": "你达成了 {goal} 天的目标！🎉",

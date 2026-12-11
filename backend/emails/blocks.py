@@ -779,7 +779,9 @@ def resolve(
             figures, labels = b.get("values", "").split("|"), b.get("labels", "").split("|")
             if b.get("values") and len(figures) == len(labels) <= 3:
                 stats = [{"value": v, "label": label} for v, label in zip(figures, labels, strict=True)]
-                out.append({"type": kind, "stats": stats, "width": 100 // len(stats)})
+                # Each tile a third of the row whatever their number, the row
+                # centred: one or two figures read as figures, not a banner.
+                out.append({"type": kind, "stats": stats, "width": 100 // len(stats), "row": round(100 * len(stats) / 3)})
         elif kind == BlockType.LINK:
             label = line(b.get("label", ""))
             if label:

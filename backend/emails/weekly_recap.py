@@ -107,8 +107,6 @@ AFTER_GETTING_STARTED = timedelta(days=5)
 _SURELY_SETTLED = getting_started.AFTER + getting_started.WINDOW + AFTER_GETTING_STARTED
 #: Recaps in a row with no reading and no opens before they stop.
 STOP_AFTER = 4
-#: Most works read this week looked at for the main card and the rows.
-READ_LIMIT = 5
 #: Most compact rows under the main card.
 ROW_LIMIT = 2
 #: Most rows looked at to find those with a published edition.
@@ -333,9 +331,8 @@ def _minutes_this_week(profile, since: datetime) -> int:
 
 
 def _works_this_week(profile, since: datetime, lang: str, cards: dict) -> list[_Work]:
-    """The books and sermons the reader read this week, up to
-    :data:`READ_LIMIT` that have a published edition: those they spent the
-    most time in first (a sitting is counted for the work it was opened on),
+    """The books and sermons the reader read this week that have a published
+    edition: those they spent the most time in first (a sitting is counted for the work it was opened on),
     then any other whose place moved this week, most recent first. A place
     can move with no time counted (a device that sends no sessions, a book
     just opened), and it was still read."""
@@ -375,7 +372,7 @@ def _works_this_week(profile, since: datetime, lang: str, cards: dict) -> list[_
         # The edition they read: their place in it, else the sitting's.
         edition = p["language"] if p else row["language"] or lang
         works.append(_Work(row["kind"], row["book_slug"], edition, p))
-    return _published(works, cards)[:READ_LIMIT]
+    return _published(works, cards)
 
 
 def _finished_this_week(profile, since: datetime) -> dict[str, dict]:
@@ -506,14 +503,18 @@ def _progress_card(
     }
 
 
-def _stats(words: dict, *, days: int, minutes: int, streak: int) -> dict:
+def _stats(words: dict, *, days: int, minutes: int, streak: int, works: int) -> dict:
     """The week in figures: the days read, the minutes when there are some,
-    and the streak only from 2 days (a broken one is never mentioned)."""
+    and the streak only from 2 days (a broken one is never mentioned). When
+    either is missing, the books and sermons read this week take its place,
+    so a thin week still has a figure to be glad of rather than a gap."""
     figures = [(days, _plural(words, "stat_days", days))]
     if minutes:
         figures.append((minutes, _plural(words, "stat_minutes", minutes)))
     if streak >= 2:
         figures.append((streak, words["stat_streak"]))
+    if len(figures) < 3 and works:
+        figures.append((works, _plural(words, "stat_works", works)))
     return {
         "type": BlockType.STATS,
         "values": "|".join(str(value) for value, _ in figures),
@@ -559,6 +560,7 @@ def _active(
         "day", flat=True
     )
     streak, _ = reading_streaks(history, today=today)
+    read = _works_this_week(profile, since, lang, cards)
     blocks = [
         _text(words["active_text"]),
         _stats(
@@ -566,6 +568,7 @@ def _active(
             days=len(read_days),
             minutes=_minutes_this_week(profile, since),
             streak=streak,
+            works=len(read),
         ),
         {
             "type": BlockType.LAMPS,
@@ -586,11 +589,7 @@ def _active(
             cheers.append(_text(line))
     blocks += cheers
 
-    works = [
-        w
-        for w in _works_this_week(profile, since, lang, cards)
-        if w.slug not in finished
-    ]
+    works = [w for w in read if w.slug not in finished]
     # The main card: the book in progress they read most this week, else the
     # one they last had in progress, so it never drops out of sight.
     main = next((w for w in works if w.in_progress), None)

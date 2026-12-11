@@ -194,6 +194,8 @@
   "stat_minutes_one": "phút",
   "stat_minutes_other": "phút",
   "stat_streak": "ngày liên tiếp",
+  "stat_works_one": "sách hoặc bài giảng",
+  "stat_works_other": "sách & bài giảng",
   "goal_line": "Bạn đã đọc {count} trên {goal} ngày dự định.",
   "goal_met_one": "Bạn đã đạt mục tiêu tuần này! 🎉",
   "goal_met_other": "Bạn đã đạt mục tiêu {goal} ngày! 🎉",
