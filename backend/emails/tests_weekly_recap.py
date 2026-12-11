@@ -254,7 +254,7 @@ class ActiveWeekTests(TestCase):
         self.assertEqual(built["subject"], "Your week on Ochorus")
         self.assertEqual(
             built["content"]["blocks"][2]["text"],
-            "What a week! Here’s how your reading went. 🕯️",
+            "What a week! Here’s how your reading went.",
         )
 
     def test_the_days_and_the_minutes(self):
