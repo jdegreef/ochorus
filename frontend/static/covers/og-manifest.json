@@ -26412,6 +26412,36 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/baptism-with-the-holy-spirit": {
+			"ground": "54520c62772df0c9813e29fb07e1d5a66c81209d89e554d2616755248242ca39",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.085,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/divine-healing": {
+			"ground": "f21144ba357d0bb75da5253b49951d41d603c43627b42d532337d915e4f319f4",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/how-to-succeed-in-the-christian-life": {
 			"ground": "059a4a261a7b3e9bcf024a7c0e4e937f9dd9f5d2a149c4467f48b71ed95ca4e8",
 			"style": "revival",
@@ -26689,6 +26719,37 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/the-person-and-work-of-the-holy-spirit": {
+			"ground": "251d4ee021b1d8d6ffe1792d90ec80b26295311e9a1689ebb6b78b644e69fe27",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[148, 326, 452, 402],
+					[75, 391, 525, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				275,
+				519
+			]
 		},
 		"id/the-practice-of-the-presence-of-god": {
 			"ground": "17c985d23d8e200ea172b57288e49ea0f4ce6a19b297f194a394de101b2a2cfd",

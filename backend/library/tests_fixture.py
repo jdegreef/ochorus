@@ -3582,20 +3582,13 @@ class CitationRangeTests(SimpleTestCase):
     KNOWN_CITATIONS: set[tuple[str, str]] = {
         ("grace-abounding.en.json", "12:22-4"),
         ("grace-abounding.en.json", "15.21-8"),
-        # The remaining five are REAL extraction defects in the English source,
+        # The remaining one is a REAL extraction defect in the English source,
         # reported and not repaired here: a body repair belongs in
         # corrections.BODY_CORRECTIONS via the english-qa channel, which reaches
-        # production on the next deploy and wants its own review. None has
-        # propagated — every one is English-only. See this PR's description.
+        # production on the next deploy and wants its own review. It has not
+        # propagated: it is English-only. (The Person and Work's "1 Peter 1:2-2"
+        # and "John 16:12-1" were repaired by the id job #11569.)
         #
-        # "(1 Peter 1:2-2, 1 Thessalonians 2:13)" beside the quoted phrase
-        # "sanctification of the Spirit", which is verbatim 1 Peter 1:2 and
-        # 2 Thessalonians 2:13; 1 Thessalonians 2:13 is about receiving the word
-        # of God and does not contain the phrase. The extractor appears to have
-        # welded the "2" of "2 Thessalonians" onto the previous reference.
-        ("the-person-and-work-of-the-holy-spirit.en.json", "1:2-2"),
-        # "John 16:12-1" — a truncated second verse.
-        ("the-person-and-work-of-the-holy-spirit.en.json", "16:12-1"),
         # "Mark 8:32-25", in the list "Matthew 10:34-39; Mark 8:32-25; Luke
         # 17:32-34". Plainly wrong and NOT plainly repairable — 8:32-35 and
         # 8:34-35 are both plausible — so it needs the English source, not a

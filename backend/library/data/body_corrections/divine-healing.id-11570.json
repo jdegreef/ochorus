@@ -1,0 +1,13 @@
+{
+ "why": "Slips in Divine Healing, found while translating it to Indonesian (job #11570): the German ‘Heilichung’ for ‘Heiligung’, and a stray space inside an ellipsis.",
+ "replacements": [
+  [
+   "he shall bear their iniquities... . He shall divide",
+   "he shall bear their iniquities.... He shall divide"
+  ],
+  [
+   "Heilichung, sanctification",
+   "Heiligung, sanctification"
+  ]
+ ]
+}
