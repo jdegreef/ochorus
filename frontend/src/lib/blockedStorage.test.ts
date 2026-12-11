@@ -12,6 +12,7 @@ import { storageHealth } from './storageHealth.svelte';
 import { marks } from './marks.svelte';
 import { migrateLegacySermonState } from './reading-schema';
 import { readSavedSummary } from './savedSummary';
+import { getScrollAnchor, saveScrollAnchor } from './progress';
 
 const throwing = {
 	getItem: () => {
@@ -88,6 +89,14 @@ describe('with reading localStorage itself throwing', () => {
 	it('marks.allByEdition reads as no highlights', () => {
 		expect(() => marks.allByEdition('en')).not.toThrow();
 		expect(marks.allByEdition('en')).toEqual([]);
+	});
+
+	it("a sermon's open highlights and saved place survive (OCHORUS-WEB-10 / -11)", () => {
+		// /sermons/the-christian-pilgrim/: the highlights load as the page opens
+		// (-10) and the reading place saves on a timer as the reader scrolls (-11).
+		// Both fold the legacy sermon keys first, which was the line that threw.
+		expect(() => saveScrollAnchor('the-christian-pilgrim', 1, 12, 'sermon', 'en')).not.toThrow();
+		expect(getScrollAnchor('the-christian-pilgrim', 1, 'sermon', 'en')).toBeNull();
 	});
 
 	it("the sign-up page's saved summary reads as nothing saved", () => {
