@@ -3,9 +3,11 @@ import {
 	ALLOW_URLS,
 	REDACTED,
 	isOffline,
+	requestFailure,
 	scrubBreadcrumb,
 	scrubEvent,
-	scrubUrl
+	scrubUrl,
+	triageRequestFailure
 } from './sentryScrub';
 
 describe('scrubUrl', () => {
@@ -16,7 +18,9 @@ describe('scrubUrl', () => {
 	});
 
 	it('redacts the codes Supabase sends back in the query', () => {
-		const out = scrubUrl('https://ochorus.com/auth/callback/?code=abc&token_hash=def&type=magiclink');
+		const out = scrubUrl(
+			'https://ochorus.com/auth/callback/?code=abc&token_hash=def&type=magiclink'
+		);
 		expect(out).not.toContain('abc');
 		expect(out).not.toContain('def');
 		expect(new URL(out).searchParams.get('type')).toBe('magiclink');
@@ -44,7 +48,10 @@ describe('scrubUrl', () => {
 describe('scrubEvent / scrubBreadcrumb', () => {
 	it('scrubs the page URL and every breadcrumb URL, and drops the copied query', () => {
 		const event = scrubEvent({
-			request: { url: 'https://ochorus.com/search/?q=secret#access_token=t', query_string: 'q=secret' },
+			request: {
+				url: 'https://ochorus.com/search/?q=secret#access_token=t',
+				query_string: 'q=secret'
+			},
 			exception: {
 				values: [
 					{
@@ -76,7 +83,10 @@ describe('scrubEvent / scrubBreadcrumb', () => {
 	it('scrubs URLs inside a console line, where the API retry logs them', () => {
 		const line =
 			'[api] TypeError: Failed to fetch from https://api.ochorus.com/api/library/search/?q=my+secret+prayer&language=am — retrying in 700ms';
-		const crumb = scrubBreadcrumb({ message: line, data: { arguments: [line, 42], logger: 'console' } });
+		const crumb = scrubBreadcrumb({
+			message: line,
+			data: { arguments: [line, 42], logger: 'console' }
+		});
 		expect(JSON.stringify(crumb)).not.toContain('secret');
 		expect(crumb.message).toContain('language=am');
 		expect(crumb.message).toContain('— retrying in 700ms');
@@ -85,7 +95,9 @@ describe('scrubEvent / scrubBreadcrumb', () => {
 
 	it('keeps the punctuation that closes a URL in prose', () => {
 		const crumb = scrubBreadcrumb({ message: 'failed (https://api.ochorus.com/x/?q=secret).' });
-		expect(crumb.message).toBe(`failed (https://api.ochorus.com/x/?q=${encodeURIComponent(REDACTED)}).`);
+		expect(crumb.message).toBe(
+			`failed (https://api.ochorus.com/x/?q=${encodeURIComponent(REDACTED)}).`
+		);
 	});
 
 	it('leaves a breadcrumb without data alone', () => {
@@ -109,5 +121,57 @@ describe('filters', () => {
 		expect(isOffline()).toBe(true);
 		vi.stubGlobal('navigator', { onLine: true });
 		expect(isOffline()).toBe(false);
+	});
+});
+
+describe('requestFailure / triageRequestFailure', () => {
+	const typeError = (message: string) => new TypeError(message);
+
+	it('tells a cancelled request from a timed-out or unreachable one', () => {
+		expect(requestFailure(new DOMException('The user aborted a request.', 'AbortError'))).toBe(
+			'cancelled'
+		);
+		expect(requestFailure(new DOMException('signal timed out', 'TimeoutError'))).toBe('timeout');
+		expect(requestFailure(typeError('Failed to fetch'))).toBe('network');
+		expect(requestFailure(typeError('Load failed'))).toBe('network');
+		expect(requestFailure(typeError('NetworkError when attempting to fetch resource.'))).toBe(
+			'network'
+		);
+		expect(requestFailure(typeError('Failed to fetch (api.ochorus.com)'))).toBe('network');
+	});
+
+	it('leaves every other error alone, a stale build and a real bug included', () => {
+		expect(
+			requestFailure(typeError('Failed to fetch dynamically imported module: /_app/x.js'))
+		).toBeNull();
+		expect(requestFailure(typeError('Object.hasOwn is not a function'))).toBeNull();
+		expect(requestFailure(new Error('Failed to fetch'))).toBeNull();
+		expect(requestFailure('Failed to fetch')).toBeNull();
+		expect(requestFailure(undefined)).toBeNull();
+	});
+
+	it('drops a cancelled request', () => {
+		const aborted = new DOMException('The user aborted a request.', 'AbortError');
+		expect(triageRequestFailure({}, aborted)).toBeNull();
+	});
+
+	it('groups a timeout or a network failure into one warning per kind, on any page', () => {
+		const timeout = triageRequestFailure(
+			{ tags: { page: 'authors' } },
+			new DOMException('signal timed out', 'TimeoutError')
+		);
+		expect(timeout).toEqual({
+			fingerprint: ['api-request-failed', 'timeout'],
+			level: 'warning',
+			tags: { page: 'authors', request_failure: 'timeout' }
+		});
+		expect(
+			triageRequestFailure<{ fingerprint?: string[] }>({}, typeError('Load failed'))?.fingerprint
+		).toEqual(['api-request-failed', 'network']);
+	});
+
+	it('passes any other event through unchanged', () => {
+		const event = { level: 'error' };
+		expect(triageRequestFailure(event, typeError('C.items.at is not a function'))).toBe(event);
 	});
 });

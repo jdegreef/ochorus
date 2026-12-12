@@ -131,3 +131,62 @@ export const ALLOW_URLS: RegExp[] = [/\/_app\/immutable\//];
 /** Whether to drop an event because the reader is offline: an offline reader's
  * failed fetches are their connection, not our bug. */
 export const isOffline = () => typeof navigator !== 'undefined' && navigator.onLine === false;
+
+/**
+ * How a request to the API (or any fetch) ended without an answer, read off the
+ * error the browser threw — or null when the error is something else.
+ *
+ * - `cancelled`: an AbortError. The request was called off on purpose: a newer
+ *   search replaced it, the reader left the page, a component unmounted. Never
+ *   a bug, so it is dropped. (A TIMEOUT is not reported this way: `$lib/api`
+ *   rethrows its own timeout as a TimeoutError, so the two stay apart.)
+ * - `timeout`: the API took longer than `$lib/api`'s 15s limit.
+ * - `network`: the request never reached the API, after `$lib/api`'s retries.
+ *
+ * Safari calls a network failure "Load failed", Chrome "Failed to fetch" and
+ * Firefox "NetworkError when attempting to fetch resource."; Sentry may add
+ * the host in brackets. "Failed to fetch dynamically imported module" is a
+ * stale build, not a network failure, so the message must match whole.
+ */
+export type RequestFailure = 'cancelled' | 'timeout' | 'network';
+
+const NETWORK_MESSAGE =
+	/^(Failed to fetch|Load failed|NetworkError when attempting to fetch resource\.?)( \(.+\))?$/;
+
+export function requestFailure(error: unknown): RequestFailure | null {
+	if (!error || typeof error !== 'object') return null;
+	const { name, message } = error as { name?: unknown; message?: unknown };
+	if (name === 'AbortError') return 'cancelled';
+	if (name === 'TimeoutError' || message === 'signal timed out') return 'timeout';
+	if (name === 'TypeError' && typeof message === 'string' && NETWORK_MESSAGE.test(message)) {
+		return 'network';
+	}
+	return null;
+}
+
+interface TriageableEvent {
+	fingerprint?: string[];
+	level?: string;
+	tags?: Record<string, unknown>;
+}
+
+/**
+ * What to send for an event whose error is a failed request: nothing for a
+ * cancelled one; otherwise the event as a WARNING grouped into one issue per
+ * kind ("the API timed out", "the API was unreachable") whatever page it
+ * happened on. Six issues for one cause became one each, and one issue is what
+ * Sentry's "archive until escalating" watches: a real outage shows as that
+ * issue spiking, not as a dozen new ones. Any other event passes untouched.
+ */
+export function triageRequestFailure<E extends TriageableEvent>(
+	event: E,
+	error: unknown
+): E | null {
+	const failure = requestFailure(error);
+	if (!failure) return event;
+	if (failure === 'cancelled') return null;
+	event.fingerprint = ['api-request-failed', failure];
+	event.level = 'warning';
+	event.tags = { ...event.tags, request_failure: failure };
+	return event;
+}

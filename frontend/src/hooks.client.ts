@@ -43,7 +43,10 @@ let sentry: Promise<SentryModule> | null = null;
 function loadSentry(): Promise<SentryModule> {
 	if (!sentry) {
 		sentry = Promise.all([import('@sentry/sveltekit'), import('$lib/sentryScrub')]).then(
-			([module, { ALLOW_URLS, IGNORE_ERRORS, isOffline, scrubBreadcrumb, scrubEvent }]) => {
+			([
+				module,
+				{ ALLOW_URLS, IGNORE_ERRORS, isOffline, scrubBreadcrumb, scrubEvent, triageRequestFailure }
+			]) => {
 				module.init({
 					dsn: env.PUBLIC_SENTRY_DSN,
 					environment: env.PUBLIC_SENTRY_ENVIRONMENT || 'production',
@@ -66,9 +69,15 @@ function loadSentry(): Promise<SentryModule> {
 					// Dev serves modules from /src/, which this would drop wholesale.
 					allowUrls: dev ? undefined : ALLOW_URLS,
 					// A failed lazy import is $lib/staleBuild's to report: it releases
-					// it once the build is known to be current.
-					beforeSend: (event, hint) =>
-						isOffline() || isHeldForStaleCheck(hint.originalException) ? null : scrubEvent(event),
+					// it once the build is known to be current. A cancelled request
+					// is dropped, and a timed-out or unreachable one is grouped into
+					// one warning per kind (see triageRequestFailure).
+					beforeSend: (event, hint) => {
+						const error = hint.originalException;
+						if (isOffline() || isHeldForStaleCheck(error)) return null;
+						const triaged = triageRequestFailure(event, error);
+						return triaged && scrubEvent(triaged);
+					},
 					beforeBreadcrumb: (crumb) => scrubBreadcrumb(crumb)
 				});
 				return module;

@@ -94,9 +94,55 @@ describe('apiFetch request timeout signal', () => {
 				// which fake timers can advance deterministically.
 				vi.advanceTimersByTime(20_000);
 				expect(captured?.aborted).toBe(true);
+				// Aborted as a timeout, not as a cancellation (see $lib/sentryScrub).
+				expect((captured?.reason as Error).name).toBe('TimeoutError');
 			} finally {
 				vi.useRealTimers();
 			}
+		});
+	});
+
+	describe('a request that outlasts the timeout', () => {
+		// An older engine's fetch rejects with a plain AbortError whatever the
+		// signal's reason. A timeout must still surface as a TimeoutError, since
+		// error monitoring drops AbortErrors as cancellations. The fallback timer
+		// stands in for the timeout: Node's native AbortSignal.timeout ignores
+		// fake timers, and the fallback is what such an older engine runs.
+		let realTimeout: typeof AbortSignal.timeout;
+		beforeEach(() => {
+			realTimeout = AbortSignal.timeout;
+			// @ts-expect-error — deleting a static to emulate an older engine.
+			delete AbortSignal.timeout;
+			fetchMock.mockImplementation(
+				(_url: string, init: RequestInit) =>
+					new Promise((_resolve, reject) => {
+						init.signal?.addEventListener('abort', () =>
+							reject(new DOMException('The user aborted a request.', 'AbortError'))
+						);
+					})
+			);
+		});
+		afterEach(() => {
+			AbortSignal.timeout = realTimeout;
+		});
+
+		it('rejects with a TimeoutError, not an AbortError', async () => {
+			vi.useFakeTimers();
+			try {
+				const request = apiFetch('/library/authors/hudson-taylor/');
+				const settled = expect(request).rejects.toMatchObject({ name: 'TimeoutError' });
+				await vi.advanceTimersByTimeAsync(20_000);
+				await settled;
+			} finally {
+				vi.useRealTimers();
+			}
+		});
+
+		it('still rejects with an AbortError when the caller cancelled it', async () => {
+			const caller = new AbortController();
+			const request = apiFetch('/library/define/', { signal: caller.signal });
+			caller.abort();
+			await expect(request).rejects.toMatchObject({ name: 'AbortError' });
 		});
 	});
 });

@@ -144,6 +144,18 @@ function withBuildKey(init: RequestInit): RequestInit {
 	return { ...init, headers };
 }
 
+/**
+ * The error to throw for a failed request: when its signal aborted because of
+ * the request timeout, the timeout's own TimeoutError. An engine whose fetch
+ * rejects with a plain AbortError whatever the reason would otherwise make
+ * every timeout look like a cancellation, and error monitoring drops those
+ * ($lib/sentryScrub). Any other error comes back as it was.
+ */
+function abortedBy(err: unknown, signal: AbortSignal | null | undefined): unknown {
+	const reason: unknown = signal?.aborted ? signal.reason : undefined;
+	return (reason as Error | undefined)?.name === 'TimeoutError' ? reason : err;
+}
+
 async function robustFetch(url: string, init: RequestInit, f: Fetch = fetch): Promise<Response> {
 	// The native app's build prerenders nothing, so nothing in it may ask the
 	// API (vite.config.ts un-exports the routes' `entries`). Say so at once,
@@ -154,7 +166,11 @@ async function robustFetch(url: string, init: RequestInit, f: Fetch = fetch): Pr
 		);
 	}
 	if (building && f === fetch) init = withBuildKey(init);
-	if (!isIdempotent(init)) return f(url, init);
+	if (!isIdempotent(init)) {
+		return f(url, init).catch((err) => {
+			throw abortedBy(err, init.signal);
+		});
+	}
 	const transient = (status: number) => (building ? status >= 500 : RUNTIME_TRANSIENT.has(status));
 	const ladder = (restartShaped: boolean) =>
 		!building
@@ -173,7 +189,7 @@ async function robustFetch(url: string, init: RequestInit, f: Fetch = fetch): Pr
 			failure = `${res.status}`;
 		} catch (err) {
 			delays = ladder(true);
-			if (attempt >= delays.length || init.signal?.aborted) throw err;
+			if (attempt >= delays.length || init.signal?.aborted) throw abortedBy(err, init.signal);
 			failure = String(err);
 		}
 		const delay = delays[attempt];
@@ -303,8 +319,11 @@ function timeoutSignal(ms: number): AbortSignal {
 	if (typeof AbortSignal.timeout === 'function') return AbortSignal.timeout(ms);
 	const controller = new AbortController();
 	// A browser timer; aborting an already-settled fetch is a no-op, so the worst
-	// case is one harmless fire `ms` after a request that finished sooner.
-	setTimeout(() => controller.abort(), ms);
+	// case is one harmless fire `ms` after a request that finished sooner. The
+	// reason is what the native timeout gives, so a timeout reads as one: a bare
+	// abort() would surface as an AbortError, which reads as a cancellation and
+	// is dropped from error monitoring ($lib/sentryScrub).
+	setTimeout(() => controller.abort(new DOMException('signal timed out', 'TimeoutError')), ms);
 	return controller.signal;
 }
 
