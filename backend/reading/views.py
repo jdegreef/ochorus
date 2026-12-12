@@ -227,8 +227,12 @@ def _upsert_plan_progress(profile, slug, done, started):
         locked = PlanProgress.objects.select_for_update().get(pk=obj.pk)
         merged_done = set(done) | set(locked.done)
         merged_started = min(started, locked.started_at)
-        if created and merged_done == set(locked.done) and merged_started == locked.started_at:
-            return locked  # nothing to add — the create already said it
+        if merged_done == set(locked.done) and merged_started == locked.started_at:
+            # Nothing to add — the create already said it, or the write repeats
+            # what the row holds (every sign-in merge resends each plan). No
+            # save, so ``updated_at`` stays the time of the last real change:
+            # the plan reminders read it as "this plan was read today".
+            return locked
         locked.done = sorted(merged_done)
         locked.started_at = merged_started
         locked.save(update_fields=["done", "started_at", "updated_at"])

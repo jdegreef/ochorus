@@ -12,8 +12,9 @@ Rules, in the order they're checked:
 
 * only on the plan's reading days (daily / weekdays / Monday–Saturday — the
   same rule the calendar view lays the plan out with, ``lib/planSchedule.ts``);
-* not on a day the reader has already read (a ``ReadingDay`` for their local
-  date) — the reminder is for the day they'd otherwise miss;
+* not on a day the reader has already read THIS plan (``plan_read_today``) —
+  the reminder is for the day they'd otherwise miss, and reading another book
+  doesn't stand in for the plan they asked to be reminded of;
 * not once the plan is finished;
 * after ``IDLE_DAYS`` days with no reading, reminders pause until they read
   again — a reminder nobody acts on turns into noise, and noise is how a reader
@@ -21,8 +22,10 @@ Rules, in the order they're checked:
   place is saved" email (``plan_paused``) is switched off (emails/retired.py),
   and comes back with it.
 
-At most one plan email a day per reader (the idempotency key is the local
-date), for the plan started most recently. It is the reader's own request, so
+At most one plan email a day per PLAN (the idempotency key is the plan and
+the local date), each at that plan's own time; when two are due in the same
+pass, the plan started most recently goes first and the other follows on the
+next pass. It is the reader's own request, so
 it does NOT take the shared 20h lifecycle slot (``lifecycle.UNGATED_STEPS``),
 and it has its own preference-centre stream, ``plan_reminders``.
 """
@@ -33,11 +36,18 @@ from datetime import date, datetime, time, timedelta
 from typing import NamedTuple
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
+from django.db.models import Q
 from django.utils import timezone
 
 from library.chapter_urls import chapter_segment
 from library.models import Article, Book, Chapter, Plan, PlanDay
-from reading.models import PlanProgress, PlanSchedule, ReadingDay
+from reading.models import (
+    PlanProgress,
+    PlanSchedule,
+    ReadingDay,
+    ReadingProgress,
+    WorkKind,
+)
 
 from . import links
 from .models import (
@@ -120,7 +130,6 @@ def due_plan_email(profile, subscription, now: datetime) -> Due | None:
     last_read = (
         ReadingDay.objects.filter(profile=profile).order_by("-day").values_list("day", flat=True).first()
     )
-    read_today = last_read == local_date
 
     for p in progress:
         schedule = schedules[p.plan_slug]
@@ -137,17 +146,51 @@ def due_plan_email(profile, subscription, now: datetime) -> Due | None:
         day = plan.days.exclude(day__in=done).order_by("day").first()
         if day is None:
             continue  # finished
-        if read_today:
-            return None
+        if plan_read_today(profile, p, plan, local_now, read_today=last_read == local_date):
+            continue
         started = timezone.localtime(p.started_at, zone).date()
         anchor = max(d for d in (last_read, started) if d is not None)
         if (local_date - anchor).days >= IDLE_DAYS:
             # Paused: silent, unless the "paused" email is switched back on.
+            # The pause still follows ANY reading: a reader who reads at all
+            # is not a reader the reminders have lost.
             if is_retired(PLAN_PAUSED_STEP):
-                return None
-            return Due(PLAN_PAUSED_STEP, plan, day, local_date, anchor)
-        return Due(PLAN_REMINDER_STEP, plan, day, local_date)
+                continue
+            due = Due(PLAN_PAUSED_STEP, plan, day, local_date, anchor)
+        else:
+            due = Due(PLAN_REMINDER_STEP, plan, day, local_date)
+        # Sent earlier in this plan's window: let the next plan have its turn.
+        if not _already_sent(profile, due):
+            return due
     return None
+
+
+def plan_read_today(profile, progress, plan: Plan, local_now: datetime, *, read_today: bool) -> bool:
+    """Whether the reader has already read THIS plan today, in their own time.
+
+    Reading is recorded per work, not per plan, so this asks the traces a plan
+    day leaves: a day marked done (or the plan started) today moves the plan's
+    own row; opening one of its chapters or articles moves that work's reading
+    place (``ReadingProgress.client_updated_at``, the reader's clock). A
+    devotional's dated day page (an "entry" day) leaves neither, only the day's
+    lamp, so a plan with entry days still counts any reading today
+    (``read_today``) as its own."""
+    start = datetime.combine(local_now.date(), time(), tzinfo=local_now.tzinfo)
+    end = start + timedelta(days=1)
+    if start <= progress.updated_at < end:
+        return True
+    rows = list(plan.days.values_list("book_slug", "article_slug", "entry_date"))
+    if read_today and any(entry for _, _, entry in rows):
+        return True
+    books = {book for book, article, entry in rows if book and not article and not entry}
+    articles = {article for _, article, _ in rows if article}
+    return (
+        ReadingProgress.objects.filter(
+            profile=profile, client_updated_at__gte=start, client_updated_at__lt=end
+        )
+        .filter(Q(kind=WorkKind.BOOK, book_slug__in=books) | Q(kind=WorkKind.ARTICLE, book_slug__in=articles))
+        .exists()
+    )
 
 
 def in_window(remind_at: str, local_now: datetime) -> bool:
@@ -204,17 +247,26 @@ def day_path(plan: Plan, day: PlanDay) -> str:
     return links.localized(f"books/{day.book_slug}/{segment}/{query}", plan.language)
 
 
-def _send(profile, subscription, due: Due) -> EmailMessage | None:
+def _key(profile, due: Due) -> str:
     discriminator = (
         # Once per idle stretch per reader, whichever plan noticed it.
         f"{PLAN_PAUSED_STEP}:{due.anchor.isoformat()}"
         if due.step == PLAN_PAUSED_STEP
-        else f"{PLAN_REMINDER_STEP}:{due.local_date.isoformat()}"
+        # Once a day per plan: each plan the reader asked about has its own.
+        else f"{PLAN_REMINDER_STEP}:{due.plan.slug}:{due.local_date.isoformat()}"
     )
-    key = idempotency_key(EmailKind.LIFECYCLE, discriminator, profile)
+    return idempotency_key(EmailKind.LIFECYCLE, discriminator, profile)
+
+
+def _already_sent(profile, due: Due) -> bool:
+    return EmailMessage.objects.filter(idempotency_key=_key(profile, due), status=SendStatus.SENT).exists()
+
+
+def _send(profile, subscription, due: Due) -> EmailMessage | None:
+    key = _key(profile, due)
     # Already sent this one: skip before rendering, so the passes in the rest
     # of the window cost nothing and aren't counted as sends.
-    if EmailMessage.objects.filter(idempotency_key=key, status=SendStatus.SENT).exists():
+    if _already_sent(profile, due):
         return None
     to_email = verified_email(profile)
     if not to_email:

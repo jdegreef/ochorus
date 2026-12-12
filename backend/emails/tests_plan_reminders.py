@@ -17,12 +17,19 @@ from emails.plan_reminders import (
     candidates,
     day_path,
     due_plan_email,
+    plan_read_today,
     reads_on,
     send_due,
 )
 from emails.tests import ALL_SWITCHED_ON, SENDING, _make_profile
 from library.models import Author, Book, Chapter, Plan, PlanDay
-from reading.models import PlanProgress, PlanSchedule, ReadingDay
+from reading.models import (
+    PlanProgress,
+    PlanSchedule,
+    ReadingDay,
+    ReadingProgress,
+    WorkKind,
+)
 
 LONDON = ZoneInfo("Europe/London")
 # A Wednesday, 07:10 in London (BST, UTC+1).
@@ -38,6 +45,30 @@ def _plan(language="en"):
     for d in (1, 2):
         PlanDay.objects.create(plan=plan, day=d, book_slug="humility", chapter_order=d)
     return plan
+
+
+def _second_plan(profile, remind_at="07:00", started_days_ago=2):
+    """A second plan the reader started EARLIER than humility-12 (so humility
+    goes first when both are due), with its own book and reminder."""
+    author = Author.objects.create(slug="crowther", name="Samuel Ajayi Crowther")
+    book = Book.objects.create(author=author, slug="osogun", language="en", title="The Boy from Osogun")
+    for order in (1, 2):
+        Chapter.objects.create(book=book, order=order, title=f"Chapter {order}", body_html="<p>Text.</p>")
+    plan = Plan.objects.create(slug="osogun-12", language="en", title="Family Devotions")
+    for d in (1, 2):
+        PlanDay.objects.create(plan=plan, day=d, book_slug="osogun", chapter_order=d)
+    PlanProgress.objects.create(
+        profile=profile, plan_slug="osogun-12", started_at=NOW - timedelta(days=started_days_ago), done=[1]
+    )
+    PlanSchedule.objects.create(
+        profile=profile, plan_slug="osogun-12", remind_at=remind_at, email_reminder=True, client_updated_at=NOW
+    )
+    return plan
+
+
+def _opened(profile, slug, at, kind=WorkKind.BOOK):
+    """The reader opened ``slug`` at ``at`` (their reading place moved)."""
+    ReadingProgress.objects.create(profile=profile, kind=kind, book_slug=slug, client_updated_at=at)
 
 
 @SENDING
@@ -71,9 +102,31 @@ class PlanReminderDueTests(TestCase):
         self.assertIsNone(self.due(NOW.replace(hour=6, minute=55)))
         self.assertIsNone(self.due(NOW.replace(hour=11, minute=0)))
 
-    def test_not_on_a_day_already_read(self):
+    def test_not_on_a_day_the_plan_was_already_read(self):
         ReadingDay.objects.create(profile=self.profile, day=date(2026, 10, 7))
+        _opened(self.profile, "humility", NOW.replace(hour=6))
         self.assertIsNone(self.due())
+
+    def test_reading_another_book_today_does_not_cancel_it(self):
+        ReadingDay.objects.create(profile=self.profile, day=date(2026, 10, 7))
+        _opened(self.profile, "some-other-book", NOW.replace(hour=6))
+        self.assertEqual(self.due().plan.slug, "humility-12")
+
+    def test_the_plan_book_opened_yesterday_does_not_cancel_today(self):
+        # 23:30 on the 6th in London — the reader's yesterday, though it is
+        # already the 7th in some places.
+        _opened(self.profile, "humility", datetime(2026, 10, 6, 23, 30, tzinfo=LONDON))
+        self.assertEqual(self.due().plan.slug, "humility-12")
+
+    def test_a_day_marked_done_today_cancels_it(self):
+        PlanProgress.objects.filter(pk=self.progress.pk).update(updated_at=NOW.replace(hour=6))
+        self.assertIsNone(self.due())
+
+    def test_each_plan_is_judged_by_its_own_reading(self):
+        _second_plan(self.profile)
+        _opened(self.profile, "humility", NOW.replace(hour=6))
+        # humility-12 was read today; Family Devotions wasn't, so it is due.
+        self.assertEqual(self.due().plan.slug, "osogun-12")
 
     def test_not_on_a_non_reading_day(self):
         self.schedule.reading_days = PlanSchedule.ReadingDays.WEEKDAYS
@@ -107,8 +160,12 @@ class PlanReminderDueTests(TestCase):
     def test_reading_again_restarts_the_reminders(self):
         later = NOW + timedelta(days=5)  # 12 Oct: paused
         self.assertIsNone(self.due(later))
+        # Reading anything ends the pause — another book that very day brings
+        # the plan's reminder back the same evening.
         ReadingDay.objects.create(profile=self.profile, day=date(2026, 10, 12))
-        # Read on the 12th: no reminder that day, and they're back the next.
+        self.assertEqual(self.due(later).step, PLAN_REMINDER_STEP)
+        # Reading the plan itself on the 12th: none that day, back the next.
+        _opened(self.profile, "humility", later.replace(hour=6))
         self.assertIsNone(self.due(later))
         self.assertEqual(self.due(later + timedelta(days=1)).step, PLAN_REMINDER_STEP)
 
@@ -132,6 +189,26 @@ class PlanReminderDueTests(TestCase):
         self.assertNotIn(self.profile, candidates(NOW.replace(hour=12)))
         PlanSchedule.objects.filter(profile=self.profile).update(remind_at="")
         self.assertNotIn(self.profile, candidates(NOW))
+
+    def test_an_article_day_counts_the_article_opened_today(self):
+        plan = Plan.objects.create(slug="essays-3", language="en", title="Three Essays")
+        PlanDay.objects.create(plan=plan, day=1, article_slug="on-prayer")
+        progress = PlanProgress.objects.create(profile=self.profile, plan_slug="essays-3", started_at=NOW, done=[])
+        PlanProgress.objects.filter(pk=progress.pk).update(updated_at=NOW - timedelta(days=1))
+        progress.refresh_from_db()
+        self.assertFalse(plan_read_today(self.profile, progress, plan, NOW, read_today=False))
+        _opened(self.profile, "on-prayer", NOW.replace(hour=6), kind=WorkKind.ARTICLE)
+        self.assertTrue(plan_read_today(self.profile, progress, plan, NOW, read_today=False))
+
+    def test_a_devotional_entry_day_counts_any_reading_today(self):
+        # A dated day page leaves no reading place, only the day's lamp.
+        plan = Plan.objects.create(slug="morning-31", language="en", title="Mornings")
+        PlanDay.objects.create(plan=plan, day=1, book_slug="morning-and-evening", chapter_order=10, entry_date="10-07")
+        progress = PlanProgress.objects.create(profile=self.profile, plan_slug="morning-31", started_at=NOW, done=[])
+        PlanProgress.objects.filter(pk=progress.pk).update(updated_at=NOW - timedelta(days=1))
+        progress.refresh_from_db()
+        self.assertFalse(plan_read_today(self.profile, progress, plan, NOW, read_today=False))
+        self.assertTrue(plan_read_today(self.profile, progress, plan, NOW, read_today=True))
 
     def test_plan_edition_follows_the_reading_locale_not_the_email_language(self):
         self.sub.email_locale = "es"
@@ -164,6 +241,26 @@ class PlanReminderSendTests(TestCase):
         # Same day, next cron pass: already sent, so nothing is re-rendered or sent.
         self.assertIsNone(send_due(self.profile, NOW + timedelta(minutes=15)))
         self.assertEqual(send.call_count, 1)
+
+    @mock.patch("emails.sending.send_email", return_value="rid")
+    def test_two_plans_due_together_each_get_their_email(self, send):
+        _second_plan(self.profile)  # also 07:00
+        first = send_due(self.profile, NOW)
+        second = send_due(self.profile, NOW + timedelta(minutes=15))
+        self.assertEqual(first.subject, "Day 2 · Humility in 12 Days")
+        self.assertEqual(second.subject, "Day 2 · Family Devotions")
+        # Both sent: the rest of the window sends nothing more.
+        self.assertIsNone(send_due(self.profile, NOW + timedelta(minutes=30)))
+        self.assertEqual(send.call_count, 2)
+
+    @mock.patch("emails.sending.send_email", return_value="rid")
+    def test_a_morning_reminder_does_not_block_an_evening_one(self, send):
+        _second_plan(self.profile, remind_at="17:45")
+        self.assertEqual(send_due(self.profile, NOW).subject, "Day 2 · Humility in 12 Days")
+        evening = NOW.replace(hour=17, minute=50)
+        self.assertEqual(send_due(self.profile, evening).subject, "Day 2 · Family Devotions")
+        self.assertIsNone(send_due(self.profile, evening + timedelta(minutes=15)))
+        self.assertEqual(send.call_count, 2)
 
     @mock.patch("emails.sending.send_email", return_value="rid")
     def test_does_not_take_or_wait_for_the_shared_slot(self, send):
