@@ -120,6 +120,25 @@ class PlanProgressSyncTests(TestCase):
         obj = PlanProgress.objects.get(plan_slug="school-of-prayer")
         self.assertLess(obj.started_at.timestamp(), self._ms() / 1000)
 
+    def test_a_write_with_nothing_new_leaves_updated_at_alone(self):
+        # Every sign-in merge resends each plan; only a real change may move
+        # `updated_at`, which the plan reminders read as "read this plan today".
+        from datetime import timedelta
+
+        from reading.models import PlanProgress
+
+        started = self._ms(days_ago=3)
+        self.client.put("/api/reading/plan/p/", {"started_at": started, "done": [1]}, format="json")
+        earlier = PlanProgress.objects.get().updated_at - timedelta(days=2)
+        PlanProgress.objects.update(updated_at=earlier)
+        payload = {"plan_progress": [{"plan_slug": "p", "started_at": started, "done": [1]}]}
+        self.client.post("/api/reading/merge/", payload, format="json")
+        self.client.put("/api/reading/plan/p/", {"started_at": started, "done": [1]}, format="json")
+        self.assertEqual(PlanProgress.objects.get().updated_at, earlier)
+        # A day marked done is a change, and moves it.
+        self.client.put("/api/reading/plan/p/", {"started_at": started, "done": [1, 2]}, format="json")
+        self.assertGreater(PlanProgress.objects.get().updated_at, earlier)
+
     def test_requires_auth(self):
         anon = APIClient()
         self.assertIn(
