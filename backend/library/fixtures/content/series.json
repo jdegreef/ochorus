@@ -1611,6 +1611,19 @@
   "series": [
    "straight-talk"
   ],
+  "language": "id",
+  "title": "Bicara Terus Terang",
+  "description": "Karya-karya klasik Kristen dan kisah hidup nyata yang diceritakan ulang untuk pembaca remaja, jujur dan dengan kata-kata sederhana: musafir Bunyan dalam perjalanan menuju Kota Surgawi, nasihat terus terang Spurgeon dari ladang, dan para pria dan wanita yang mempertaruhkan segalanya bagi Allah.",
+  "created_at": "2026-12-13T00:00:00Z",
+  "updated_at": "2026-12-13T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "straight-talk"
+  ],
   "language": "ja",
   "title": "まっすぐな話",
   "description": "十代の読者のために、正直に、わかりやすいことばで語り直したキリスト教の古典と本当の生涯です。天の都への道を進むバニヤンの巡礼者、農場から語るスポルジョンのまっすぐな話、そして神さまにすべてをかけた人々の物語です。",

@@ -26475,6 +26475,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/growing-in-wisdom": {
+			"ground": "58a677e386c6333f89900df7a6bd7eec63eec3a05c5ad042d9d612af5c440b52",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[126, 267, 474, 343],
+					[85, 333, 515, 409]
+				],
+				"subtitle": [
+					[137, 467, 463, 495],
+					[131, 495, 469, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				272,
+				523
+			]
+		},
 		"id/how-to-succeed-in-the-christian-life": {
 			"ground": "059a4a261a7b3e9bcf024a7c0e4e937f9dd9f5d2a149c4467f48b71ed95ca4e8",
 			"style": "revival",
@@ -26519,6 +26554,39 @@
 			"middle": [
 				275,
 				520
+			]
+		},
+		"id/men-and-women-who-gave-everything-2": {
+			"ground": "080a7ba87013c4898819110d5accf9877a0efa1a023fe6361ed99aad057b5a37",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[173, 242, 427, 318],
+					[113, 308, 487, 384],
+					[108, 374, 492, 450],
+					[147, 440, 453, 516]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				247,
+				548
 			]
 		},
 		"id/necessity-of-prayer": {
@@ -26578,6 +26646,21 @@
 			"medallion": null,
 			"layout": "band/teal",
 			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/pilgrims-progress-teens": {
+			"ground": "a82c42b6f4498b1f31572d3b5529746bf0aad6d761f7eca0d0e876b1f005ff91",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/oxblood",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
