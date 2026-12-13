@@ -564,6 +564,19 @@
   "series": [
    "brave-for-god"
   ],
+  "language": "id",
+  "title": "Berani bagi Allah",
+  "description": "Kisah-kisah nyata tentang iman untuk pembaca muda: orang-orang biasa dari seluruh penjuru dunia yang memercayai Allah dan dijadikan berani.",
+  "created_at": "2026-12-13T00:00:00Z",
+  "updated_at": "2026-12-13T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "brave-for-god"
+  ],
   "language": "ja",
   "title": "神さまのために勇敢に",
   "description": "若い読者のための、信仰の実話。神さまを信頼し、勇敢にされた、世界のあらゆる場所のふつうの人々の物語です。",

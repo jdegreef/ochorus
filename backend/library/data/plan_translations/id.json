@@ -61,5 +61,12 @@
     "note": [
       "Ships with book:school-of-prayer -> id (#11551): all eight days read Bersama Kristus di Sekolah Doa. AI-drafted."
     ]
+  },
+  "brave-for-god-24-true-stories": {
+    "title": "Berani bagi Allah: 24 Kisah Nyata",
+    "description": "Tiga setengah minggu kisah nyata untuk pembaca muda, satu kisah setiap hari: keempat buku Berani bagi Allah, dua puluh empat orang biasa dari seluruh penjuru dunia yang memercayai Allah dan dijadikan berani.",
+    "note": [
+      "Ships with book:brave-for-god, -2, -3, -4 -> id, which complete this plan's four source books in id. The title opens with the id series name Berani bagi Allah. AI-written."
+    ]
   }
 }
