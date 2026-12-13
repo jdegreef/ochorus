@@ -1403,6 +1403,19 @@
   "series": [
    "rooted"
   ],
+  "language": "id",
+  "title": "Berakar – 30 Hari bersama Allah untuk Kaum Muda",
+  "description": "Renungan tiga puluh hari untuk pembaca berusia 9 sampai 12 tahun, satu buku demi satu buku: sebuah ayat, apa artinya, sebuah pertanyaan untuk dipikirkan, sesuatu untuk dicoba, dan sebuah doa.",
+  "created_at": "2026-12-13T00:00:00Z",
+  "updated_at": "2026-12-13T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "rooted"
+  ],
   "language": "ja",
   "title": "根をはる——子どものための神さまとすごす30日",
   "description": "9歳から12歳の読者のための、30日間のデボーション・シリーズ。1冊ずつ、聖書のみことば、その意味、考える質問、やってみること、そしてお祈りがあります。",
