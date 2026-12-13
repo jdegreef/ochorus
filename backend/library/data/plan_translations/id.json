@@ -61,5 +61,12 @@
     "note": [
       "Ships with book:school-of-prayer -> id (#11551): all eight days read Bersama Kristus di Sekolah Doa. AI-drafted."
     ]
+  },
+  "family-devotions-heroes-who-trusted-god": {
+    "title": "Renungan Keluarga: Para Pahlawan yang Percaya kepada Allah",
+    "description": "Lima minggu renungan keluarga lima menit: kisah nyata tiga orang yang memercayai Allah untuk segala sesuatu, dibacakan satu bab pendek setiap malam — George Müller dan anak-anak yatim piatunya, Hudson Taylor dalam perjalanannya ke Tiongkok, dan Amanda Smith, yang lahir sebagai budak dan berdoa memohon sepasang sepatu. Setiap bab ditutup dengan doa dan tiga pertanyaan untuk dibicarakan bersama.",
+    "note": [
+      "Ships with book:the-life-of-trust-children, book:a-retrospect-children and book:amanda-smith-autobiography-children -> id, which complete this plan's source books in id. AI-written."
+    ]
   }
 }

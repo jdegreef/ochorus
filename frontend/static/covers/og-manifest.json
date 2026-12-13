@@ -26385,6 +26385,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/a-retrospect-children": {
+			"ground": "bf2c9afa0de94f2ddb2b458ad3ba476e748c1267b9f23c8d09d8610990216312",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[154, 102, 446, 131]
+				],
+				"title": [
+					[167, 283, 433, 358],
+					[146, 345, 454, 420]
+				],
+				"edition": [
+					[145, 423, 455, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
+		},
 		"id/absolute-surrender": {
 			"ground": "2e896274adf64e7ce44acbe94816482b6bb6bb77ec2e4f9c92aee1a5e8492f44",
 			"style": "devotional",
@@ -26414,6 +26448,40 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/amanda-smith-autobiography-children": {
+			"ground": "e53869ab83e9e97603fc058e20b3abba52fcbf4155d68ac2fddab479f4e1ed1a",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[103, 102, 497, 131]
+				],
+				"title": [
+					[117, 283, 483, 358],
+					[227, 345, 373, 420]
+				],
+				"edition": [
+					[145, 423, 455, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
 		},
 		"id/answers-to-prayer": {
 			"ground": "d7dabdaec586148b2118e0763730d6bbf2748d94f3ef0fbfa9995743848ca638",
@@ -26752,6 +26820,39 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/the-life-of-trust-children": {
+			"ground": "c9631892445fc80ff3e0bdba696e065019797a23b085078f5bbf0ed2a262e9f6",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[155, 102, 445, 131]
+				],
+				"title": [
+					[49, 314, 551, 389]
+				],
+				"edition": [
+					[145, 392, 455, 436]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				321,
+				474
+			]
 		},
 		"id/the-person-and-work-of-the-holy-spirit": {
 			"ground": "251d4ee021b1d8d6ffe1792d90ec80b26295311e9a1689ebb6b78b644e69fe27",
