@@ -26445,6 +26445,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/at-the-masters-feet": {
+			"ground": "8e03d505b96b362cf66be1dae8b7ab9d2e64cd4d2a629c8e9b4caa65edc30435",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[104, 102, 496, 131]
+				],
+				"title": [
+					[196, 289, 404, 371],
+					[151, 360, 449, 442]
+				],
+				"subtitle": [
+					[49, 514, 551, 535],
+					[74, 535, 526, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"id/baptism-with-the-holy-spirit": {
 			"ground": "54520c62772df0c9813e29fb07e1d5a66c81209d89e554d2616755248242ca39",
 			"style": "revival",
@@ -26587,6 +26622,37 @@
 			"middle": [
 				247,
 				548
+			]
+		},
+		"id/men-of-prayer-2": {
+			"ground": "06d9fb18f882defa3556f0110f8f06f71636c71d7dfa08dbd98814455a1bd592",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[159, 308, 441, 384],
+					[187, 374, 413, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
 			]
 		},
 		"id/necessity-of-prayer": {
@@ -27006,6 +27072,39 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/women-who-moved-heaven-2": {
+			"ground": "48115268f01abeaf9c60c56e465052b59c40bb8ef2fb426ea1df263e45354a83",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[180, 242, 420, 318],
+					[113, 308, 487, 384],
+					[74, 374, 526, 450],
+					[211, 440, 389, 516]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				247,
+				548
+			]
 		},
 		"if": {
 			"ground": "0c65bcb9120c231a9934c71eb12065665162accd56ddffed98cf593540cbb2b0",
