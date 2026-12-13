@@ -330,5 +330,12 @@
   "holy-week-day-by-day": {
     "title": "Juma Kuu, Siku kwa Siku",
     "description": "Siku saba, kuanzia Jumapili ya Matawi hadi Jumamosi Kuu, sura moja ya Injili kila siku katika Open Word Bible, kila moja siku ile ilipotukia: Mfalme anaingia Yerusalemu, hekalu linatakaswa na mtini unanyauka, maswali katika nyua za hekalu, kupakwa mafuta huko Bethania na bei ya usaliti, kuoshwa miguu kwa wanafunzi, msalaba, na Sabato ndefu kaburini. Anza Jumapili ya Matawi. Takriban dakika tano kwa siku."
+  },
+  "romans-with-luther": {
+    "title": "Warumi pamoja na Luther",
+    "description": "Wiki nne katika barua ya Paulo kwa Warumi katika Open Word Bible, pamoja na Martin Luther kando yake. Sura nyingi za Warumi zinafuatwa na sehemu ya mafundisho ya Luther ambayo ziliiwasha: haki ya Mungu katika Warumi 1, imani peke yake pamoja na Abrahamu, ubatizo katika Warumi 6, mwenye haki na mwenye dhambi kwa wakati mmoja katika Warumi 7, hakuna hukumu katika Warumi 8, utashi uliofungwa, Neno linalosikiwa, wito wa Mkristo, falme mbili na uhuru wa Mkristo, pamoja na makala fupi kuhusu kuhesabiwa haki kwa imani njiani. Siku ishirini na nane, karibu dakika tano kila moja.",
+    "note": [
+      "Coverage-gate entry: the sw article what-is-justification-by-faith ships in this PR (Warumi sw and key-teachings-of-martin-luther.sw already exist), so seed_plans creates a Swahili row. Title uses the sw book name Warumi."
+    ]
   }
 }
