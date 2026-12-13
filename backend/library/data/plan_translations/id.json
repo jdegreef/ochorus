@@ -62,6 +62,20 @@
       "Ships with book:school-of-prayer -> id (#11551): all eight days read Bersama Kristus di Sekolah Doa. AI-drafted."
     ]
   },
+  "growing-in-wisdom-18-days": {
+    "title": "Bertumbuh dalam Hikmat dalam 18 Hari",
+    "description": "Panduan James DeGreef bagi para pelajar — satu bacaan pendek setiap hari selama delapan belas hari. Dari menemukan tujuan hidupmu sampai membangun visi bagi masa depan, setiap hari memadukan nasihat praktis dengan ayat Alkitab, renungan, dan doa.",
+    "note": [
+      "Ships with book:growing-in-wisdom -> id (title Bertumbuh dalam Hikmat), its only source book. Reader addressed as kamu, as in the book. AI-written."
+    ]
+  },
+  "first-steps-for-teens": {
+    "title": "Memulai: Iman bagi Remaja",
+    "description": "Perjalanan pertama bersama Yesus, untuk pembaca remaja. Charles Spurgeon menyambutmu di gerbang dengan pertolongan yang paling sederhana bagi siapa saja yang sedang mencari jalan kepada Kristus; lalu kisah-kisah nyata para pria dan wanita yang memberikan segalanya kepada-Nya menunjukkan menjadi seperti apa hidup itu — dua buku pendek selama kira-kira tiga minggu.",
+    "note": [
+      "Ships with book:men-and-women-who-gave-everything-2 -> id (Pria dan Wanita yang Memberikan Segalanya), which with the shipped around-the-wicket-gate.id (Di Depan Pintu Gerbang Sempit) completes this plan in id. AI-written."
+    ]
+  },
   "brave-for-god-24-true-stories": {
     "title": "Berani bagi Allah: 24 Kisah Nyata",
     "description": "Tiga setengah minggu kisah nyata untuk pembaca muda, satu kisah setiap hari: keempat buku Berani bagi Allah, dua puluh empat orang biasa dari seluruh penjuru dunia yang memercayai Allah dan dijadikan berani.",

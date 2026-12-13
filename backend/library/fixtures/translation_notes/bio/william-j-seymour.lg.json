@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "william-j-seymour",
+ "language": "lg",
+ "job_issue": 11131,
+ "references": [
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "source_file": "OLCB (lug) Bible text"
+  }
+ ]
+}
