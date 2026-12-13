@@ -1,0 +1,376 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "brother-lawrence"
+  ],
+  "slug": "the-practice-of-the-presence-of-god-children",
+  "language": "id",
+  "title": "Mempraktikkan Hadirat Allah (Untuk Anak-anak)",
+  "subtitle": "",
+  "description": "Kisah nyata Bruder Lawrence, seorang pelayan muda yang kikuk yang kemudian menjadi juru masak di sebuah dapur yang sibuk dan belajar bercakap-cakap dengan Allah sepanjang hari, bahkan di tengah panci dan wajan. Edisi anak-anak ini menceritakan kembali kehidupannya dan ajarannya yang sederhana dalam pasal-pasal pendek yang dibuat untuk dibacakan dengan suara keras: satu ayat Alkitab, satu bagian dari kisahnya, satu hal yang artinya bagi kamu, dan satu doa pendek, disertai pertanyaan-pertanyaan untuk dibicarakan bersama.",
+  "qa": [
+   {
+    "question": "Buku Mempraktikkan Hadirat Allah (Untuk Anak-anak) bercerita tentang apa?",
+    "answer": "Buku ini adalah versi anak-anak dari sebuah buku kecil yang sangat disukai tentang Bruder Lawrence. Buku ini menceritakan bagaimana seorang pemuda yang kikuk menjadi mengasihi Allah, bekerja bertahun-tahun di dapur yang tidak ia sukai, dan belajar bercakap-cakap dengan Allah sepanjang hari: ketika memasak, ketika bepergian, ketika sakit, dan ketika menjadi tua."
+   },
+   {
+    "question": "Siapakah Bruder Lawrence?",
+    "answer": "Seorang Prancis yang hidup lebih dari tiga ratus tahun yang lalu. Dulu ia seorang pelayan rumah tangga, dan ia menyebut dirinya kikuk. Setelah Allah mengubah hatinya pada usia delapan belas tahun, ia bergabung dengan sebuah komunitas para Bruder dan bekerja sebagai juru masak mereka. Banyak orang datang kepadanya dan menulis surat kepadanya untuk belajar bagaimana ia bisa tetap begitu dekat dengan Allah."
+   },
+   {
+    "question": "Bagaimana setiap pasal disusun?",
+    "answer": "Setiap pasal pendek dan dibuat untuk dibacakan dengan suara keras. Pasal dimulai dengan sebuah ayat Alkitab, menceritakan satu bagian dari kisah atau ajaran Bruder Lawrence, menunjukkan satu hal sederhana yang artinya bagi kamu, dan diakhiri dengan doa pendek. Sesudahnya ada tiga pertanyaan untuk dibicarakan bersama."
+   },
+   {
+    "question": "Untuk siapa buku ini?",
+    "answer": "Buku ini untuk anak-anak berusia sekitar delapan sampai dua belas tahun, untuk dibacakan oleh orang dewasa atau dibaca sendiri oleh anak yang lebih besar. Buku Mempraktikkan Hadirat Allah yang lengkap, dengan catatan percakapan dan surat-suratnya, juga tersedia untuk pembaca yang lebih tua."
+   },
+   {
+    "question": "Apa artinya “mempraktikkan hadirat Allah”?",
+    "answer": "Artinya mengingat bahwa Allah selalu bersama kita, dan bercakap-cakap dengan Dia sepanjang hari, bukan hanya pada waktu-waktu doa yang khusus. Bruder Lawrence melakukannya dengan doa-doa pendek dan sederhana di dalam hatinya sambil bekerja."
+   },
+   {
+    "question": "Apakah kita harus tinggal di biara untuk berdoa seperti Bruder Lawrence?",
+    "answer": "Tidak. Bruder Lawrence sendiri berkata bahwa kita tidak perlu berada di gereja untuk bersama Allah, dan bahwa siapa saja bisa bercakap-cakap dengan Dia: di sekolah, di rumah, pada waktu makan, atau di tengah hari yang sibuk."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Sebuah penceritaan ulang oleh Ochorus untuk pembaca muda dari buku Bruder Lawrence, Mempraktikkan Hadirat Allah, yang merupakan domain publik. Penceritaan ini adalah karya kami sendiri, bebas untuk dibaca dan dibagikan. Kutipan Kitab Suci dalam edisi ini diambil dari Open Word Bible (OWB), edisi Balanced (domain publik, CC0).",
+  "cover_url": "/covers/art/the-practice-of-the-presence-of-god-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 136,
+  "is_published": true,
+  "created_at": "2026-12-05T12:00:00Z",
+  "updated_at": "2026-12-05T12:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "id"
+  ],
+  "order": 1,
+  "title": "Pemuda yang Suka Memecahkan Barang",
+  "body_html": "<blockquote>“Manusia melihat apa yang tampak di mata, tetapi TUHAN melihat hati.” — dari 1 Samuel 16</blockquote> <p>Dahulu kala, lebih dari tiga ratus tahun sebelum kamu lahir, hiduplah seorang laki-laki yang sekarang kita sebut Bruder Lawrence. Sebelum ada orang yang memanggilnya “Bruder,” ia adalah seorang pelayan muda.</p> <p>Ia bekerja sebagai pelayan pribadi bagi seorang tuan penting, seorang bendahara bernama Monsieur Fieubert. Tugas pelayan pribadi adalah melayani tuannya, membawakan barang, mengambilkan barang, dan menjaga semuanya tetap rapi dan bersih.</p> <p>Tetapi ada satu masalah. Lawrence bertubuh besar, dan ia kikuk. Ia sendiri mengakuinya. Ia menyebut dirinya “seorang yang besar dan kikuk, yang memecahkan segala sesuatu.” Bayangkan dia mencoba membawa nampan berisi cangkir-cangkir yang bagus, lalu menabrak pintu. Prang! Bayangkan dia mengulurkan tangan untuk mengambil piring, lalu menyenggol kendi air. Byur!</p> <p>Kebanyakan orang tidak akan menyangka bahwa pemuda yang kikuk ini suatu hari akan dikenang di seluruh dunia. Mereka tidak akan menyangka bahwa orang-orang masih akan membaca kisahnya ratusan tahun kemudian. Tetapi Allah tidak melihat tangannya yang kikuk. Allah melihat hatinya.</p> <p>Dan sesuatu akan segera terjadi pada hati itu.</p> <p>Pernahkah kamu merasa kikuk, atau tidak pandai dalam banyak hal? Mungkin kamu menumpahkan minumanmu, atau menjatuhkan bola, atau salah menjawab. Itu tidak membuat Allah berhenti mengasihimu atau memakaimu. Dia melihat hatimu.</p> <p><em>Allah yang baik, terima kasih karena Engkau mengasihiku bukan karena aku pintar atau berhati-hati, tetapi karena aku milik-Mu. Jagalah hatiku. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa pekerjaan Lawrence waktu ia masih muda?",
+    "answer": "Ia seorang pelayan pribadi, seorang pembantu, bagi seorang tuan penting bernama Monsieur Fieubert, sang bendahara."
+   },
+   {
+    "question": "Apa yang Lawrence katakan tentang dirinya sendiri?",
+    "answer": "Ia berkata bahwa ia “seorang yang besar dan kikuk, yang memecahkan segala sesuatu”, artinya sangat ceroboh."
+   },
+   {
+    "question": "Pernahkah kamu merasa kikuk atau tidak cukup baik? Apa yang Allah lihat?",
+    "answer": "Pokok pasal ini: Allah tidak melihat seberapa terampil kita dari luar. Dia melihat hati, dan Dia bisa memakai siapa saja."
+   }
+  ],
+  "word_count": 227
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "id"
+  ],
+  "order": 2,
+  "title": "Pohon di Musim Dingin",
+  "body_html": "<blockquote>“Sejak dunia dijadikan, apa yang tidak kelihatan dari Allah, yaitu kuasa-Nya yang kekal dan keilahian-Nya, sudah tampak dengan jelas, dapat dipahami dari apa yang telah Dia jadikan.” — dari Roma 1</blockquote> <p>Ketika Lawrence berusia delapan belas tahun, saat itu musim dingin. Segalanya dingin dan kelabu.</p> <p>Suatu hari ia berhenti dan memandangi sebatang pohon. Pohon itu sudah kehilangan semua daunnya. Cabang-cabangnya gundul dan cokelat, seperti jari-jari kurus yang mencakar langit. Pohon itu tampak mati.</p> <p>Tetapi Lawrence tahu sesuatu tentang pohon. Ia tahu bahwa sebentar lagi, ketika musim semi tiba, daun-daun hijau yang baru akan tumbuh kembali di cabang-cabang yang gundul itu. Sesudah itu akan muncul bunga. Dan sesudah bunga, akan muncul buah.</p> <p>Sementara ia berdiri di sana sambil berpikir, sebuah pikiran besar memenuhi benaknya. Siapa yang membuat daun-daun itu tumbuh kembali? Siapa yang mendatangkan bunga dan buah, tahun demi tahun? Allah! Tiba-tiba Lawrence melihat betapa kuatnya Allah, dan betapa telitinya Dia memelihara segala sesuatu yang telah Dia jadikan.</p> <p>Sebatang pohon gundul itu mengubah seluruh hidupnya. Ia berkata bahwa pikiran itu tidak pernah meninggalkannya. Pikiran itu membuatnya begitu mengasihi Allah sehingga, lebih dari empat puluh tahun kemudian, ia masih tidak bisa mengatakan apakah kasihnya sudah bertambah, karena kasih itu sudah begitu besar sejak awal.</p> <p>Allah menjadikan segala sesuatu di sekitarmu: pohon, burung, hujan, dan bintang. Lain kali kalau kamu memandang sebatang pohon, ingatlah Lawrence. Allah yang sama, yang membuat daun-daun tumbuh kembali, sedang memeliharamu.</p> <p><em>Allah yang baik, terima kasih untuk pohon-pohon dan segala sesuatu yang telah Engkau jadikan. Tolonglah aku melihat betapa besar dan baiknya Engkau. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa yang Lawrence lihat ketika ia berusia delapan belas tahun?",
+    "answer": "Di musim dingin ia melihat sebatang pohon tanpa daun, dan ia memikirkan bagaimana daun, bunga, dan buahnya akan muncul kembali."
+   },
+   {
+    "question": "Apa yang diajarkan pohon gundul itu kepadanya tentang Allah?",
+    "answer": "Pohon itu menunjukkan kepadanya kuasa Allah yang besar dan betapa setianya Allah memelihara segala sesuatu yang telah Dia jadikan. Pohon itu membuatnya mengasihi Allah seumur hidupnya."
+   },
+   {
+    "question": "Apa yang bisa kamu lihat di luar minggu ini yang mengingatkanmu kepada Allah?",
+    "answer": "Pokok pasal ini: segala sesuatu yang Allah jadikan bisa mengingatkan kita betapa kuat dan pedulinya Dia, sama seperti sebatang pohon gundul mengingatkan Lawrence."
+   }
+  ],
+  "word_count": 255
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "id"
+  ],
+  "order": 3,
+  "title": "Kejutan yang Menyenangkan",
+  "body_html": "<blockquote>“Di hadapan-Mu ada sukacita yang penuh.” — dari Mazmur 16</blockquote> <p>Sesudah melihat pohon itu, Lawrence ingin menyerahkan seluruh hidupnya kepada Allah. Maka ia meminta untuk bergabung dengan sebuah biara. Biara adalah sebuah rumah besar tempat para laki-laki tinggal bersama untuk berdoa dan bekerja. Orang-orang di sana disebut “Bruder,” dan begitulah ia menjadi Bruder Lawrence.</p> <p>Tetapi Lawrence punya alasan yang lucu untuk masuk ke sana. Ia mengira bahwa di biara ia akan sering kena masalah karena kikuk. Ia menyangka akan dimarahi untuk setiap kesalahan yang ia buat. Ia sudah siap melepaskan semua hal yang menyenangkan dalam hidup demi Allah, meskipun hal itu membuatnya sengsara.</p> <p>Lalu Allah memberinya kejutan.</p> <p>Bruder Lawrence berkata bahwa Allah sudah “mengecewakan” dia, tetapi dengan cara yang paling indah! Bukannya merasa sengsara, ia justru hanya menemukan kebahagiaan di sana. Ia sudah bersiap untuk hidup yang berat dan sedih. Tetapi Allah malah memenuhinya dengan sukacita.</p> <p>Bruder Lawrence belajar bahwa mengikut Allah bukanlah soal menjadi tidak bahagia. Dekat dengan Allah adalah tempat yang paling membahagiakan.</p> <p>Ada orang yang mengira bahwa mengasihi Allah berarti melepaskan semua hal yang seru. Tetapi Allah bukan raja yang pemarah. Dia baik hati, dan makin dekat kita datang kepada-Nya, makin banyak sukacita yang Dia berikan kepada kita.</p> <p><em>Allah yang baik, terima kasih karena dekat dengan-Mu adalah tempat yang terbaik dan paling membahagiakan. Penuhilah aku dengan sukacita-Mu. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa Bruder Lawrence mengira ia akan merasa tidak bahagia di biara?",
+    "answer": "Ia mengira ia akan dihukum karena kekikukannya dan kesalahan-kesalahannya, dan bahwa ia akan melepaskan semua kesenangan hidup."
+   },
+   {
+    "question": "Bagaimana Allah memberinya kejutan?",
+    "answer": "Bukannya merasa sengsara, Bruder Lawrence justru hanya menemukan kebahagiaan di sana. Ia bercanda bahwa Allah sudah “mengecewakan” dia."
+   },
+   {
+    "question": "Menurutmu, apakah mengikut Allah membuat orang bahagia atau sedih? Mengapa?",
+    "answer": "Pokok pasal ini: Allah itu baik, bukan pemarah. Datang dekat kepada-Nya membawa sukacita yang sejati, seperti yang dialami Bruder Lawrence."
+   }
+  ],
+  "word_count": 221
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "id"
+  ],
+  "order": 4,
+  "title": "Terlalu Banyak Buku",
+  "body_html": "<blockquote>“Kasihilah Tuhan, Allahmu, dengan segenap hatimu, dengan segenap jiwamu, dan dengan segenap akal budimu.” — dari Matius 22</blockquote> <p>Bruder Lawrence ingin tahu bagaimana caranya dekat dengan Allah. Maka ia membaca banyak buku tentang hal itu. Tetapi setiap buku mengatakan hal yang berbeda. Lakukan ini! Bukan, lakukan itu! Berdoalah begini! Bukan, begitu! Bukannya menolong dia, semua gagasan yang berbeda itu malah membuatnya bingung.</p> <p>Maka ia memutuskan untuk membuatnya sederhana saja. Ia menyerahkan seluruh dirinya kepada Allah, dan meminta Allah menghapus dosanya. Lalu ia mulai hidup seolah-olah di seluruh dunia hanya ada dua pribadi: Allah dan dirinya.</p> <p>Ia berusaha memikirkan Allah sebanyak mungkin, sepanjang hari. Pada hari-hari tertentu ia memikirkan Allah sebagai seorang hakim, dan merasa menyesal atas hal-hal salah yang telah ia lakukan. Pada hari-hari lain ia memikirkan Allah sebagai Bapanya yang penuh kasih, yang tinggal tepat di dalam hatinya.</p> <p>Itu tidak mudah. Pikirannya terus melayang ke mana-mana. Dan selama bertahun-tahun ia khawatir bahwa ia tidak mengasihi Allah sebanyak yang seharusnya, dan ia terus teringat akan hal-hal salah yang telah ia lakukan. Ia sering jatuh, lalu bangkit lagi. Tetapi ia terus percaya kepada Allah.</p> <p>Lalu suatu hari, tiba-tiba saja, damai yang dalam dan tenang memenuhi hatinya, dan damai itu tetap tinggal. Sejak itu ia berjalan bersama Allah dengan sederhana, dengan percaya dan dengan kasih.</p> <p>Mengasihi Allah tidak perlu rumit. Kamu tidak perlu tahu banyak aturan yang hebat-hebat. Kamu bisa mulai hari ini, cukup dengan mengingat bahwa Allah bersamamu dan mengatakan kepada-Nya bahwa kamu mengasihi Dia.</p> <p><em>Allah yang baik, aku ingin mengasihi-Mu dengan segenap hatiku. Tolonglah aku mengingat bahwa Engkau bersamaku, hari ini dan setiap hari. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa semua buku itu membuat Bruder Lawrence bingung?",
+    "answer": "Setiap buku memberikan cara yang berbeda untuk datang dekat kepada Allah, dan semua gagasan yang berbeda itu malah membuatnya bingung, bukannya menolong."
+   },
+   {
+    "question": "Hal sederhana apa yang ia putuskan untuk dilakukan sebagai gantinya?",
+    "answer": "Ia menyerahkan dirinya sepenuhnya kepada Allah dan hidup seolah-olah di dunia ini hanya ada Allah dan dirinya, sambil memikirkan Allah sesering mungkin."
+   },
+   {
+    "question": "Kapan hari ini kamu bisa mengingat bahwa Allah bersamamu?",
+    "answer": "Pokok pasal ini: mengasihi Allah tidak harus rumit. Kita cukup mengingat bahwa Dia bersama kita dan mengatakan kepada-Nya bahwa kita mengasihi Dia."
+   }
+  ],
+  "word_count": 265
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "id"
+  ],
+  "order": 5,
+  "title": "Dapur yang Tidak Ia Sukai",
+  "body_html": "<blockquote>“Apa pun yang sedang kalian kerjakan, kerjakanlah dengan sepenuh hati, seperti untuk Tuhan.” — dari Kolose 3</blockquote> <p>Di biara, setiap orang punya tugas. Dan tahukah kamu tugas apa yang mereka berikan kepada Bruder Lawrence yang kikuk itu? Mereka menjadikannya juru masak!</p> <p>Bruder Lawrence tidak suka pekerjaan dapur. Ia berkata bahwa pekerjaan itu bertentangan dengan semua hal yang secara alami ia sukai. Bayangkan dapur yang besar itu: api yang panas, panci-panci besi yang berat, uap di mana-mana, dan banyak Bruder yang lapar menunggu makan malam mereka.</p> <p>Tetapi Bruder Lawrence menemukan sebuah rahasia. Sebelum mulai bekerja, ia memikirkan dulu apa saja yang perlu dikerjakan, kapan, dan bagaimana caranya. Lalu ia berbicara kepada Allah. Kira-kira ia berkata begini: “Allahku, Engkau ada di sini bersamaku. Sekarang aku harus memikirkan semua pekerjaan ini. Tolonglah aku tetap dekat dengan-Mu selama aku mengerjakannya. Tolonglah aku, dan terimalah semua pekerjaanku sebagai hadiah bagi-Mu.”</p> <p>Lalu, sambil memasak, ia terus berbicara kepada Allah dengan pelan di dalam hatinya. Ia meminta Allah menolongnya mengerjakan tugasnya dengan baik, dan ia melakukan semuanya karena kasih kepada Allah.</p> <p>Dan inilah kejutannya. Pekerjaan dapur yang dulu tidak ia sukai menjadi mudah! Ia bekerja di sana selama lima belas tahun, dan ia mendapati bahwa melakukannya untuk Allah membuat segalanya berbeda.</p> <p>Adakah pekerjaan yang tidak kamu sukai, seperti merapikan kamar, mengerjakan PR, atau mencuci piring? Cobalah melakukannya untuk Allah. Mintalah Dia menolongmu, dan lakukanlah itu sebagai hadiah kasih bagi-Nya.</p> <p><em>Allah yang baik, kalau aku punya tugas yang tidak kusukai, tolonglah aku melakukannya untuk-Mu, dan mengingat bahwa Engkau ada tepat di sampingku. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa mengejutkan bahwa Bruder Lawrence menjadi juru masak?",
+    "answer": "Ia sama sekali tidak suka pekerjaan dapur. Pekerjaan itu bertentangan dengan apa yang secara alami ia sukai."
+   },
+   {
+    "question": "Apa rahasianya dalam mengerjakan pekerjaan itu?",
+    "answer": "Ia meminta Allah menolongnya dan melakukan segala sesuatu karena kasih kepada Allah, sambil bercakap-cakap dengan Allah selama bekerja. Lalu pekerjaan itu menjadi mudah."
+   },
+   {
+    "question": "Pekerjaan apa yang menurutmu sulit dilakukan? Bagaimana kamu bisa melakukannya untuk Allah?",
+    "answer": "Pokok pasal ini: pekerjaan apa pun, bahkan yang tidak kita sukai, bisa menjadi hadiah kasih bagi Allah kalau kita meminta pertolongan-Nya dan melakukannya untuk Dia."
+   }
+  ],
+  "word_count": 255
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "id"
+  ],
+  "order": 6,
+  "title": "Sehelai Jerami di Tanah",
+  "body_html": "<blockquote>“Jadi, ketika kalian makan, ketika kalian minum, apa pun yang kalian lakukan, lakukanlah semuanya untuk kemuliaan Allah.” — dari 1 Korintus 10</blockquote> <p>Ada orang yang mengira bahwa hanya hal-hal yang besar dan penting yang berarti bagi Allah, seperti berkhotbah di depan orang banyak atau membangun gereja-gereja yang megah. Bruder Lawrence tidak berpikir begitu.</p> <p>Ia berkata bahwa ia senang kalau ia bisa memungut sehelai jerami dari tanah karena kasih kepada Allah. Hanya sehelai jerami kecil! Itu hampir tidak ada artinya. Tetapi kalau ia melakukannya karena ia mengasihi Allah, itu menjadi hadiah bagi Allah.</p> <p>Bruder Lawrence berkata bahwa Allah tidak melihat seberapa besar pekerjaannya. Dia melihat seberapa besar kasih yang dipakai untuk mengerjakannya. Pekerjaan kecil yang dilakukan dengan kasih sangat berharga bagi Allah.</p> <p>Karena itu ia mengajak orang-orang supaya jangan pernah bosan melakukan hal-hal kecil karena kasih kepada Allah. Ia berkata bahwa menjadi makin serupa dengan Allah tidak berarti melakukan pekerjaan yang lain. Artinya melakukan pekerjaan sehari-hari yang sama yang sudah kita kerjakan, tetapi melakukannya untuk Allah, bukan hanya untuk diri kita sendiri.</p> <p>Itu berarti mengaduk panci bisa dilakukan untuk Allah. Menyapu lantai bisa dilakukan untuk Allah. Bahkan memungut sehelai jerami pun bisa dilakukan untuk Allah.</p> <p>Kamu tidak perlu menunggu sampai dewasa untuk melakukan sesuatu bagi Allah. Kamu bisa melakukannya hari ini: ketika kamu berbagi mainan, membantu menata meja makan, atau memungut barang yang dijatuhkan seseorang, lakukanlah itu untuk Dia.</p> <p><em>Allah yang baik, tolonglah aku melakukan hal-hal kecil hari ini karena aku mengasihi-Mu. Terima kasih karena hal-hal kecil pun berarti bagi-Mu. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Hal kecil apa yang dengan senang hati dilakukan Bruder Lawrence untuk Allah?",
+    "answer": "Ia senang memungut sehelai jerami dari tanah karena kasih kepada Allah."
+   },
+   {
+    "question": "Menurut Bruder Lawrence, apa yang Allah lihat?",
+    "answer": "Bukan seberapa besar pekerjaannya, tetapi seberapa besar kasih yang dipakai untuk mengerjakannya."
+   },
+   {
+    "question": "Apa satu hal kecil yang bisa kamu lakukan untuk Allah hari ini?",
+    "answer": "Pokok pasal ini: hal-hal kecil sehari-hari yang dilakukan karena kasih kepada Allah sangat berharga bagi-Nya. Kita tidak perlu menunggu untuk melakukan sesuatu yang besar."
+   }
+  ],
+  "word_count": 250
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "id"
+  ],
+  "order": 7,
+  "title": "Panci, Wajan, dan Doa",
+  "body_html": "<blockquote>“Bersukacitalah setiap waktu. Jangan pernah berhenti berdoa. Apa pun yang terjadi, mengucap syukurlah.” — dari 1 Tesalonika 5</blockquote> <p>Bisakah kamu membayangkan dapur biara pada waktu makan malam? Panci-panci menggelegak. Wajan-wajan berdentang. Sendok-sendok berbunyi keras. Banyak orang berlarian ke sana kemari, dan beberapa di antara mereka berseru meminta berbagai hal sekaligus.</p> <p>Kebanyakan orang akan menjadi gugup di dapur seperti itu. Tetapi orang-orang memperhatikan sesuatu tentang Bruder Lawrence. Bahkan pada saat-saat yang paling sibuk dan paling bising, ia tetap tenang. Ia tidak pernah tergesa-gesa, dan ia tidak pernah malas. Ia mengerjakan setiap hal pada waktunya, dengan damai dan mantap.</p> <p>Bagaimana ia bisa begitu? Ia berdoa sepanjang waktu, bukan dengan kata-kata yang keras, tetapi di dalam hatinya. Ia berkata bahwa waktu ketika ia bekerja tidak berbeda dengan waktu ketika ia berdoa.</p> <p>Dengan kata-katanya sendiri, secara sederhana: “Di tengah kebisingan dan dentang dapurku, sementara beberapa orang meminta berbagai hal pada saat yang sama, aku memiliki Allah dengan tenang, seolah-olah aku sedang berlutut dalam doa.”</p> <p>Bagi Bruder Lawrence, doa bukan hanya untuk waktu-waktu yang khusus. Ia bisa dekat dengan Allah di mana saja, bahkan ketika tangannya sedang berada di dalam air cucian piring.</p> <p>Kamu bisa berbicara kepada Allah di sekolah, di mobil, di taman bermain, atau sambil menggosok gigi. Kamu tidak perlu menunggu tempat yang sunyi. Dia bersamamu pada waktu-waktu yang sibuk dan bising juga.</p> <p><em>Allah yang baik, terima kasih karena aku bisa berbicara kepada-Mu di mana saja. Tolonglah aku tetap dekat dengan-Mu ketika keadaan sedang sibuk dan bising. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Seperti apa dapur itu pada waktu-waktu sibuk?",
+    "answer": "Dapur itu bising, dengan panci dan wajan yang berdentang dan beberapa orang yang meminta berbagai hal sekaligus."
+   },
+   {
+    "question": "Bagaimana Bruder Lawrence tetap tenang?",
+    "answer": "Ia terus berdoa di dalam hatinya sambil bekerja. Ia berkata bahwa waktu kerjanya tidak berbeda dengan waktu doanya."
+   },
+   {
+    "question": "Kapan bagian hari kamu yang paling sibuk dan paling bising? Bisakah kamu berbicara kepada Allah pada waktu itu?",
+    "answer": "Pokok pasal ini: doa bukan hanya untuk waktu-waktu yang tenang dan khusus. Kita bisa tetap dekat dengan Allah di tengah hari-hari yang sibuk dan bising."
+   }
+  ],
+  "word_count": 245
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "id"
+  ],
+  "order": 8,
+  "title": "Bercakap-cakap dengan Allah seperti dengan Seorang Sahabat",
+  "body_html": "<blockquote>“Mendekatlah kepada Allah, dan Dia akan mendekat kepada kalian.” — dari Yakobus 4</blockquote> <p>Bruder Lawrence menulis surat-surat kepada sahabat-sahabatnya, dan di dalamnya ia sering memberi tahu mereka bagaimana caranya bercakap-cakap dengan Allah. Ia berkata bahwa hal itu jauh lebih sederhana daripada yang dikira orang.</p> <p>“Kamu tidak perlu berteriak,” tulisnya. “Allah lebih dekat kepada kita daripada yang kita sadari.” Kamu juga tidak harus berada di gereja untuk berbicara kepada-Nya. Ia berkata bahwa kamu bisa menjadikan hatimu sebuah ruang doa kecil, lalu masuk diam-diam ke sana untuk bercakap-cakap dengan Allah kapan saja.</p> <p>Doa-doanya sering sangat pendek. Kadang-kadang ia hanya berkata, “Allahku, inilah aku, seluruhnya milik-Mu. Tuhan, jadikanlah hatiku seperti hati-Mu.” Kadang-kadang ia hanya memikirkan Allah dengan penuh kasih, tanpa kata-kata sama sekali. Ia menyuruh seorang sahabatnya untuk mengangkat hatinya kepada Allah bahkan pada waktu makan, atau ketika ia sedang bersama orang lain. Ia berkata bahwa pikiran yang paling kecil sekalipun tentang Allah menyenangkan hati-Nya.</p> <p>Ia juga memberi sahabat-sahabatnya sebuah gambaran untuk diingat. Kalau seorang sahabat datang mengunjungimu, kamu tidak akan pergi begitu saja dan membiarkannya duduk sendirian. Itu tidak sopan! Nah, Allah selalu bersama kita. Jadi jangan tinggalkan Dia sendirian. Sering-seringlah memikirkan Dia.</p> <p>Hanya itulah arti mempraktikkan hadirat Allah: mengingat bahwa Dia ada di sini, dan bercakap-cakap dengan Dia.</p> <p>Kamu bisa berbicara kepada Allah sama seperti kamu berbicara kepada seorang sahabat. Katakan terima kasih kepada-Nya. Katakan kepada-Nya bahwa kamu khawatir. Mintalah pertolongan. Doamu boleh sependek satu kalimat saja, dan Dia senang mendengarnya.</p> <p><em>Allah yang baik, terima kasih karena Engkau selalu bersamaku. Tolonglah aku untuk tidak meninggalkan-Mu sendirian, tetapi bercakap-cakap dengan-Mu sepanjang hari. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Menurut Bruder Lawrence, ke mana kamu bisa pergi untuk bercakap-cakap dengan Allah?",
+    "answer": "Ke mana saja. Ia berkata bahwa kamu bisa menjadikan hatimu sebuah ruang doa kecil dan bercakap-cakap dengan Allah di sana, dan kamu tidak perlu berteriak, karena Allah sangat dekat."
+   },
+   {
+    "question": "Gambaran apa yang ia pakai tentang seorang sahabat yang datang berkunjung?",
+    "answer": "Tidak sopan meninggalkan seorang sahabat yang datang mengunjungimu sendirian, jadi kita juga tidak boleh meninggalkan Allah sendirian. Kita harus sering memikirkan Dia."
+   },
+   {
+    "question": "Apa satu doa pendek yang bisa kamu ucapkan kepada Allah hari ini?",
+    "answer": "Pokok pasal ini: bercakap-cakap dengan Allah bisa sederhana dan singkat, seperti berbicara kepada seorang sahabat yang selalu bersama kita."
+   }
+  ],
+  "word_count": 261
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "id"
+  ],
+  "order": 9,
+  "title": "Perahu Penuh Tong",
+  "body_html": "<blockquote>“Serahkanlah segala kekhawatiran kalian kepada-Nya, sebab Dia peduli akan kalian.” — dari 1 Petrus 5</blockquote> <p>Suatu hari para pemimpin biara memberi Bruder Lawrence sebuah tugas yang sungguh tidak ia inginkan. Mereka mengutusnya dalam perjalanan jauh ke sebuah daerah bernama Burgundia, untuk membeli anggur yang dibutuhkan para Bruder.</p> <p>Bruder Lawrence merasa dirinya sama sekali tidak pandai berjual beli. Dan ada masalah lain. Kakinya pincang, sehingga ia sulit berjalan. Di atas perahu ia hampir tidak bisa berjalan sama sekali. Satu-satunya cara supaya ia bisa bergerak adalah dengan menggulingkan dirinya di atas tong-tong anggur!</p> <p>Bisakah kamu membayangkannya? Seorang laki-laki besar dengan kaki yang sakit, terguling-guling dari satu tong ke tong berikutnya, duk, duk, duk.</p> <p>Tetapi Bruder Lawrence tidak khawatir. Ia berkata kepada Allah bahwa urusan yang sedang ia kerjakan ini adalah urusan Allah. Ia percaya Allah akan mengurusnya. Dan sesudahnya ia mendapati bahwa seluruh tugas itu berjalan dengan sangat baik.</p> <p>Setahun sebelumnya, ia pernah diutus dalam perjalanan yang serupa ke tempat lain, yang bernama Auvergne. Ia bahkan tidak bisa menjelaskan bagaimana semuanya beres, tetapi waktu itu pun semuanya berjalan dengan baik.</p> <p>Kadang-kadang kita harus melakukan hal-hal yang terasa terlalu sulit, seperti ujian, sekolah baru, atau sesuatu yang menakutkan. Kamu bisa melakukan apa yang dilakukan Bruder Lawrence: ceritakan hal itu kepada Allah, dan percayalah bahwa Dia akan menolong.</p> <p><em>Allah yang baik, kalau aku harus melakukan sesuatu yang sulit, tolonglah aku menyerahkan kekhawatiranku kepada-Mu dan percaya bahwa Engkau akan memeliharaku. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa perjalanan ke Burgundia sulit bagi Bruder Lawrence?",
+    "answer": "Ia tidak pandai berdagang, dan kakinya pincang, sehingga di atas perahu ia hanya bisa bergerak dengan menggulingkan dirinya di atas tong-tong anggur."
+   },
+   {
+    "question": "Apa yang ia lakukan, bukannya khawatir?",
+    "answer": "Ia berkata kepada Allah bahwa urusan yang sedang ia kerjakan adalah urusan Allah dan menyerahkannya kepada-Nya dengan percaya, dan tugas itu berjalan dengan sangat baik."
+   },
+   {
+    "question": "Apa hal sulit yang harus segera kamu lakukan? Bagaimana kamu bisa menyerahkannya kepada Allah?",
+    "answer": "Pokok pasal ini: ketika sebuah tugas terasa terlalu berat bagi kita, kita bisa menyerahkan kekhawatiran kita kepada Allah dan percaya bahwa Dia akan menolong."
+   }
+  ],
+  "word_count": 236
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "id"
+  ],
+  "order": 10,
+  "title": "Ketika Ia Berbuat Salah",
+  "body_html": "<blockquote>“Jika kita mengaku dosa-dosa kita, Dia setia dan adil, sehingga Dia mengampuni dosa-dosa kita.” — dari 1 Yohanes 1</blockquote> <p>Bruder Lawrence sangat mengasihi Allah. Tetapi ia tidak sempurna. Ia masih berbuat kesalahan. Kadang-kadang ia lupa akan Allah untuk waktu yang cukup lama. Kadang-kadang ia melakukan hal-hal yang ia tahu salah.</p> <p>Jadi, apa yang ia lakukan ketika ia berbuat salah? Ia tidak merajuk. Ia tidak menyerah. Dan ia tidak mencari-cari alasan.</p> <p>Ia hanya menceritakannya kepada Allah. Kira-kira ia berkata begini: “Tuhan, beginilah aku. Kalau Engkau membiarkan aku sendiri, aku akan selalu berbuat begini. Engkaulah yang harus menjaga aku supaya tidak jatuh, dan memperbaiki apa yang sudah kubuat salah.” Lalu ia berhenti mengkhawatirkannya, dan kembali mengasihi Allah, sama seperti sebelumnya.</p> <p>Bruder Lawrence tahu bahwa dosa-dosa kita diampuni karena Yesus, yang sudah mati bagi kita, bukan karena kita cukup baik. Karena itu ia percaya kepada Yesus, dan ia tidak memikul kesalahan-kesalahannya ke mana-mana seperti tas yang berat.</p> <p>Dan ketika ia melakukan sesuatu dengan benar, ia berterima kasih kepada Allah, karena ia tahu kekuatannya datang dari Allah. Ia berkata bahwa dengan bangkit lagi setiap kali ia jatuh, sedikit demi sedikit, ia belajar memikirkan Allah sepanjang waktu.</p> <p>Semua orang pernah berbuat salah, bahkan orang dewasa, dan bahkan orang-orang yang sangat mengasihi Allah. Kalau kamu berbuat salah, jangan menyembunyikannya atau khawatir berhari-hari. Katakan kepada Allah bahwa kamu menyesal, percayalah bahwa Yesus mengampunimu, lalu mulailah lagi.</p> <p><em>Allah yang baik, aku menyesal atas hal-hal salah yang telah kulakukan. Terima kasih karena Yesus mengampuniku. Tolonglah aku bangkit dan terus berjalan bersama-Mu. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa yang dilakukan Bruder Lawrence ketika ia berbuat salah?",
+    "answer": "Ia menceritakannya kepada Allah dengan jujur, meminta Allah menolongnya, lalu berhenti khawatir dan kembali mengasihi Allah."
+   },
+   {
+    "question": "Mengapa ia tidak perlu terus-menerus khawatir tentang dosa-dosanya?",
+    "answer": "Karena ia percaya bahwa dosa-dosanya sudah diampuni melalui Yesus, bukan karena ia cukup baik."
+   },
+   {
+    "question": "Apa yang bisa kamu lakukan lain kali kalau kamu berbuat salah?",
+    "answer": "Pokok pasal ini: ketika kita berbuat salah, kita bisa menceritakannya kepada Allah, percaya bahwa Yesus mengampuni kita, dan mulai lagi tanpa memikul kesalahan-kesalahan kita ke mana-mana."
+   }
+  ],
+  "word_count": 253
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "id"
+  ],
+  "order": 11,
+  "title": "Surat-surat untuk Sahabat yang Sedang Kesusahan",
+  "body_html": "<blockquote>“Sekalipun jalanku melewati lembah yang paling gelap, aku tidak takut akan bahaya apa pun, sebab Engkau ada di sana bersamaku.” — dari Mazmur 23</blockquote> <p>Ketika Bruder Lawrence makin tua, banyak orang menulis surat kepadanya, dan ia membalas surat-surat itu. Beberapa sahabatnya sedang mengalami masa yang sangat sulit.</p> <p>Seorang sahabat bercerita kepadanya tentang seorang prajurit muda yang sedang dalam bahaya. Bruder Lawrence menulis balasan bahwa prajurit itu tidak membutuhkan doa-doa yang panjang. Bahkan ketika sedang berbaris, dengan pedang di tangannya, ia bisa mengangkat hatinya kepada Allah sejenak. Ia berkata bahwa sedikit mengingat Allah saja sudah cukup, dan doa-doa pendek itu akan membuat prajurit itu lebih berani, bukan lebih lemah.</p> <p>Seorang sahabat lain sakit parah, untuk waktu yang lama, dan obatnya tidak manjur. Bruder Lawrence merasa kasihan kepada sahabatnya ini. Ia berkata kepadanya bahwa Allah sering bahkan lebih dekat kepada kita ketika kita sakit daripada ketika kita sehat. Ia menyuruh sahabatnya itu terus bercakap-cakap dengan Allah, percaya kepada-Nya, dan mempersembahkan rasa sakitnya kepada-Nya.</p> <p>Bruder Lawrence juga menulis sesuatu yang berani. Ia berkata bahwa ia tidak hanya berdoa supaya rasa sakit itu berhenti, tetapi supaya Allah memberi sahabatnya kekuatan dan kesabaran untuk menanggungnya. Ia tahu bahwa Allah adalah Bapa kita yang penuh kasih, dan Dia bisa dipercaya bahkan ketika keadaan terasa menyakitkan.</p> <p>Sahabat-sahabatnya sedang sedih dan kesakitan, tetapi surat-suratnya mengarahkan mereka kepada Allah yang ada tepat di sana bersama mereka.</p> <p>Ketika kamu sakit, sedih, atau takut, Allah tidak pergi meninggalkanmu. Dia dekat. Kamu bisa mengucapkan doa pendek, bahkan hanya “Tolong aku, ya Allah,” dan percaya bahwa Dia ada bersamamu.</p> <p><em>Allah yang baik, ketika aku sakit atau takut, terima kasih karena Engkau dekat denganku. Berilah aku kekuatan dan tolonglah aku percaya kepada-Mu. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Menurut Bruder Lawrence, apa yang bisa dilakukan seorang prajurit, bahkan ketika ia sedang berbaris dengan pedangnya?",
+    "answer": "Ia bisa mengangkat hatinya kepada Allah sejenak. Doa-doa pendek seperti itu menyenangkan hati Allah dan membuat seorang prajurit lebih berani."
+   },
+   {
+    "question": "Apa yang ia katakan kepada sahabatnya yang sakit parah?",
+    "answer": "Bahwa Allah sering lebih dekat kepada kita ketika kita sakit daripada ketika kita sehat, dan supaya ia terus bercakap-cakap dengan Allah, percaya kepada-Nya, dan meminta kekuatan untuk menanggung rasa sakitnya."
+   },
+   {
+    "question": "Pernahkah kamu sakit, sedih, atau takut? Apa yang bisa kamu katakan kepada Allah pada saat itu?",
+    "answer": "Pokok pasal ini: Allah tetap dekat pada masa-masa sulit. Bahkan doa yang sangat pendek, seperti “Tolong aku, ya Allah,” didengar oleh-Nya."
+   }
+  ],
+  "word_count": 279
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "id"
+  ],
+  "order": 12,
+  "title": "Pulang kepada Allah",
+  "body_html": "<blockquote>“Aku pergi untuk menyiapkan tempat bagi kalian.” — dari Yohanes 14</blockquote> <p>Bruder Lawrence bertambah tua. Dalam salah satu suratnya ia menulis, “Usiaku hampir delapan puluh tahun.” Saat itu ia sudah berjalan bersama Allah selama lebih dari empat puluh tahun, sejak hari di musim dingin ketika ia melihat pohon yang gundul itu.</p> <p>Di masa tuanya ia sering sakit parah. Tetapi ia tidak meminta Allah menghilangkan rasa sakitnya. Sebaliknya, ia meminta kekuatan untuk menanggungnya dengan berani dan dengan kasih. Ia berkata bahwa ia selalu bahagia, karena Allah bersamanya.</p> <p>Dalam surat-suratnya yang paling akhir, ia menulis bahwa ia berharap segera melihat Allah. Hanya dua hari sesudah salah satu surat itu, ia jatuh sakit dan harus berbaring di tempat tidur, dan sebelum minggu itu berakhir, ia meninggal dunia, lalu pulang untuk bersama Allah yang dikasihinya.</p> <p>Tetapi surat-surat dan kata-katanya disimpan, supaya kita bisa membacanya. Dan di dalamnya ia terus memberikan ajakan yang sama. Seringlah memikirkan Allah. Bercakap-cakaplah dengan Dia. Percayalah kepada-Nya. “Marilah kita mulai,” tulisnya. Ketika seseorang berkata kepadanya bahwa ia selalu mengatakan hal yang sama, ia setuju! Itulah cara terbaik dan termudah yang ia ketahui, jadi ia memberitahukannya kepada semua orang.</p> <p>Pelayan muda yang kikuk itu telah belajar hidup setiap hari bersama Allah, dan ia ingin semua orang lain tahu caranya.</p> <p>Ajakan Bruder Lawrence juga untuk kamu. Kamu tidak harus sudah dewasa, atau pintar, atau berhati-hati. Kamu bisa mulai hari ini: ingatlah bahwa Allah bersamamu, dan bercakap-cakaplah dengan Dia sepanjang hari.</p> <p><em>Allah yang baik, terima kasih karena Engkau selalu bersamaku. Tolonglah aku mulai hari ini untuk bercakap-cakap dengan-Mu dan percaya kepada-Mu, sepanjang hidupku. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Berapa usia Bruder Lawrence menjelang akhir hidupnya, dan apa yang ia harapkan?",
+    "answer": "Ia menulis bahwa usianya hampir delapan puluh tahun, dan dalam surat-surat terakhirnya ia berkata bahwa ia berharap segera melihat Allah."
+   },
+   {
+    "question": "Ajakan apa yang terus diberikan Bruder Lawrence dalam surat-suratnya?",
+    "answer": "Untuk sering memikirkan Allah, bercakap-cakap dengan Dia, dan percaya kepada-Nya. “Marilah kita mulai,” tulisnya, dan ia berkata bahwa itulah cara terbaik dan termudah yang ia ketahui."
+   },
+   {
+    "question": "Bagaimana kamu bisa mulai berlatih hidup bersama Allah minggu ini?",
+    "answer": "Pokok pasal ini: ajakan Bruder Lawrence juga untuk anak-anak. Siapa saja bisa mulai hari ini dengan mengingat bahwa Allah dekat dan bercakap-cakap dengan Dia."
+   }
+  ],
+  "word_count": 261
+ }
+}
+]

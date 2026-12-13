@@ -26581,6 +26581,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/pilgrims-progress-children": {
+			"ground": "d186de05bbcf27037ec266fc576d1ee1e8b17a98373d8e6d7673be4875608b4d",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1.1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[177, 102, 423, 131]
+				],
+				"title": [
+					[165, 283, 435, 358],
+					[133, 345, 467, 420]
+				],
+				"edition": [
+					[145, 423, 455, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
+		},
 		"id/power-through-prayer": {
 			"ground": "3f4b2a5ba01ad518bad58b15866fbe0483fffd00cb2da08c75aa33377133cb10",
 			"style": "devotional",
@@ -26671,6 +26705,40 @@
 			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/talks-to-the-farmer-children": {
+			"ground": "2564724deb6428eb1465fc3205cb2f766a97f5a203f6969e120a6178459b0d74",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[97, 102, 503, 131]
+				],
+				"title": [
+					[150, 283, 450, 358],
+					[121, 345, 479, 420]
+				],
+				"edition": [
+					[145, 423, 455, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
 		},
 		"id/the-christians-secret-of-a-happy-life-4": {
 			"ground": "4196c4f10edafd8f733b7600d98ac102a624504bd829ae76d8d36a6178b83cce",
@@ -26816,6 +26884,40 @@
 			"middle": [
 				281,
 				513
+			]
+		},
+		"id/the-practice-of-the-presence-of-god-children": {
+			"ground": "5cf238da165c49ec9441860999fe8758be0ba7b6ac19620b4ba35b1bb5d06c28",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[97, 283, 503, 358],
+					[132, 345, 468, 420]
+				],
+				"edition": [
+					[145, 423, 455, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
 			]
 		},
 		"id/the-pursuit-of-god": {
