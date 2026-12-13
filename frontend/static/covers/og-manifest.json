@@ -26475,6 +26475,41 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/epistles-of-ignatius": {
+			"ground": "01301f069e43afcb9dceffe80f0928cd0beb673884585f2bfa351957577d5c47",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[101, 102, 499, 131]
+				],
+				"title": [
+					[113, 300, 487, 366],
+					[165, 349, 435, 415]
+				],
+				"subtitle": [
+					[149, 444, 451, 465],
+					[174, 465, 426, 486]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				309,
+				486
+			]
+		},
 		"id/how-to-succeed-in-the-christian-life": {
 			"ground": "059a4a261a7b3e9bcf024a7c0e4e937f9dd9f5d2a149c4467f48b71ed95ca4e8",
 			"style": "revival",
@@ -26535,6 +26570,41 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/on-loving-god": {
+			"ground": "2c9fe95b5da1a5a574d21c846e8e18ba4974836a416ef1ce383aceacfb9cc6f3",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[85, 102, 515, 131]
+				],
+				"title": [
+					[165, 286, 435, 352],
+					[138, 335, 462, 401],
+					[207, 385, 393, 451]
+				],
+				"subtitle": [
+					[188, 479, 412, 500]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				295,
+				500
+			]
 		},
 		"id/orthodoxy": {
 			"ground": "cb836e5dacafbd230f6bddfecfaf45ab208db9c53a62631f6df02ee511f04c3d",
@@ -26656,6 +26726,41 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/rooted-1": {
+			"ground": "c5e0a3ea595ecf17e62d8e288c1926b87941ef45daa7bf7ae8f583491d20f377",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[292, 273, 308, 317],
+					[197, 348, 403, 423]
+				],
+				"subtitle": [
+					[109, 478, 491, 506],
+					[146, 506, 454, 534]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				261,
+				534
+			]
 		},
 		"id/school-of-prayer": {
 			"ground": "cfd329d2e061fa11d0615c023e731a27cd2f00da988f5e1fdf589a399c33277c",
@@ -26908,6 +27013,40 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/tukutendereza": {
+			"ground": "e63aae3d25befada4b7389df5efebf72b810265029b07a43217280fc0310a0ee",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[72, 300, 528, 376]
+				],
+				"subtitle": [
+					[143, 434, 457, 462],
+					[192, 462, 408, 490]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				305,
+				490
+			]
 		},
 		"id/waiting-on-god": {
 			"ground": "52cf45b74f3b33798722a04995fc4c979cec689e7a71ca39a05e4786915367e5",
