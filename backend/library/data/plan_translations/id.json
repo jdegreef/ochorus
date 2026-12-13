@@ -76,6 +76,27 @@
       "Ships with book:men-and-women-who-gave-everything-2 -> id (Pria dan Wanita yang Memberikan Segalanya), which with the shipped around-the-wicket-gate.id (Di Depan Pintu Gerbang Sempit) completes this plan in id. AI-written."
     ]
   },
+  "faith-in-the-fire": {
+    "title": "Allah Sumber Segala Penghiburan: Iman di Tengah Api",
+    "description": "Untuk hari-hari ketika berdoa pun terasa berat. Hannah Whitall Smith tentang Allah sumber segala penghiburan, dan Gareth Evans tentang memercayai Dia yang memegang hari-hari esok kita — lima minggu berjalan menuju damai yang teguh ketika hidup tidak pasti.",
+    "note": [
+      "Prose only: the-god-of-all-comfort and he-holds-my-tomorrows are not in id yet, so seed_plans creates the row only once both ship. Title echoes the shipped id guide's gloss of The God of All Comfort. AI-written."
+    ]
+  },
+  "the-puritan-heart": {
+    "title": "Hati Kaum Puritan",
+    "description": "Delapan minggu bersama tiga guru kehidupan batin. Richard Sibbes membalut buluh yang patah, John Owen berperang melawan dosa yang masih tinggal di dalam diri, dan Thomas Watson menyandarkan seluruh pergumulan itu pada janji bahwa segala sesuatu bekerja bersama-sama untuk kebaikan.",
+    "note": [
+      "Prose only: the-bruised-reed, mortification-of-sin and all-things-for-good are not in id yet; seed_plans creates the row once all three ship. AI-written."
+    ]
+  },
+  "the-pilgrims-way": {
+    "title": "Jalan Sang Musafir",
+    "description": "Jalan pulang, dalam tiga karya klasik. Charles Spurgeon menyambut si pencari di pintu gerbang sempit, alegori abadi John Bunyan mengikuti sang musafir sepanjang jalan sampai ke Kota Surgawi, dan kesaksian Bunyan sendiri menunjukkan kasih karunia yang berlimpah bagi orang berdosa yang paling besar.",
+    "note": [
+      "Prose only: around-the-wicket-gate.id (Di Depan Pintu Gerbang Sempit) and pilgrims-progress.id (Perjalanan Sang Musafir) are shipped; grace-abounding is not in id yet, so the row waits for it. AI-written."
+    ]
+  },
   "family-devotions-pilgrims-journey": {
     "title": "Renungan Keluarga: Perjalanan Sang Musafir",
     "description": "Renungan keluarga lima menit untuk anak-anak dan orang dewasa yang membaca bersama mereka, selama kira-kira tiga setengah minggu. Bacakan satu bab pendek setiap malam: mula-mula perjalanan musafir Bunyan menuju Kota Surgawi, lalu gambaran-gambaran Spurgeon dari ladang. Setiap bab ditutup dengan doa dan tiga pertanyaan untuk dibicarakan bersama.",
