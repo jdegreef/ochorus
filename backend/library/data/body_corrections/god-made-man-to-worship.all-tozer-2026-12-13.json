@@ -1,0 +1,301 @@
+{
+ "why": "A. W. Tozer's 'God Made Man to Worship' is an audio transcript with mishearings that invert his meaning (\"impossible apart from Christ\", \"they should have believed\", \"Christianity without religion\", \"He'd studied Greek\", \"should have been said\") and garble the Watts hymn, Byron, 1 Cor 10:20-21 and the names Moody/Finney, Juno and Markham's 'The Man with the Hoe'. Logged by the Arabic translation (PR #11875); fixed in the English and in every edition that carried the same slip (James, 2026-12-13).",
+ "replacements": [
+  [
+   "authentic religious experience is impossible apart from Christ",
+   "authentic religious experience is possible apart from Christ"
+  ],
+  [
+   "the very reason that idolatry is God is that it is real",
+   "the very reason that God hates idolatry is that it is real"
+  ],
+  [
+   "they sacrifice to the devil God.",
+   "they sacrifice to devils, and not to God."
+  ],
+  [
+   "Ye cannot at the Lord's table",
+   "Ye cannot be partakers of the Lord's table"
+  ],
+  [
+   "They don't believe that God is easier to get on with",
+   "They believe that God is easier to get on with"
+  ],
+  [
+   "which they in fact occupy.",
+   "which they do not in fact occupy."
+  ],
+  [
+   "and they believed a lot of things they should have believed.",
+   "and they believed a lot of things they should not have believed."
+  ],
+  [
+   "We neglect what we want to believe and neglect",
+   "We select what we want to believe and neglect"
+  ],
+  [
+   "<p>Dogmatist ought to be selling insurance.",
+   "<p>A man who isn't a dogmatist ought to be selling insurance."
+  ],
+  [
+   "That's Christianity without religion",
+   "That's religion without Christianity"
+  ],
+  [
+   "than the man who has truth.",
+   "than the man who has rejected truth."
+  ],
+  [
+   "He'd studied Greek, but he had a Greek mind.",
+   "He'd never studied Greek, but he had a Greek mind."
+  ],
+  [
+   "maybe some things were said that should have been said. Expunge",
+   "maybe some things were said that should not have been said. Expunge"
+  ],
+  [
+   "The Man with the Hole",
+   "The Man with the Hoe"
+  ],
+  [
+   "Venus and June,",
+   "Venus and Juno,"
+  ],
+  [
+   "thin it links beyond the bounds where stars revolve their little rounds. Meanwhile the first archangel sings, he hides behind his wings,",
+   "infinite lengths beyond the bounds where stars revolve their little rounds. Thee while the first archangel sings, he hides his face behind his wings,"
+  ],
+  [
+   "We would adore our Maker too, from sin and die, the great,",
+   "We would adore our Maker too; from sin and dust to thee we cry, the great,"
+  ],
+  [
+   "On now deep and dark, blew out ocean roll,",
+   "Roll on, thou deep and dark blue Ocean, roll!"
+  ],
+  [
+   "Rudy and Penny and Beecher",
+   "Moody and Finney and Beecher"
+  ],
+  [
+   "They think that's not worshiping God, brother.",
+   "They think that's worshiping God. That's not worshiping God, brother."
+  ],
+  [
+   "ይህ ያለ ሃይማኖት፣ ያለ ደም፣ ያለ ማስተስረያ የሆነ ክርስትና ነው።",
+   "ይህ ያለ ክርስትና፣ ያለ ደም፣ ያለ ማስተስረያ የሆነ ሃይማኖት ነው።"
+  ],
+  [
+   "እውነትን ይዞ እንደ ነበረ ሰው",
+   "እውነትን እንደ ጣለ ሰው"
+  ],
+  [
+   "ግሪክኛን አጥንቶ ነበር፤ የግሪክ አእምሮም ነበረው",
+   "ግሪክኛን ፈጽሞ አላጠናም ነበር፤ ነገር ግን የግሪክ አእምሮ ነበረው"
+  ],
+  [
+   "الاختبار الديني الأصيل مستحيل بمعزل",
+   "الاختبار الديني الأصيل ممكن بمعزل"
+  ],
+  [
+   "في أن عبادة الأوثان هي الله هو",
+   "في أن الله يبغض عبادة الأوثان هو"
+  ],
+  [
+   "لا يؤمنون بأن التعامل مع الله أسهل",
+   "يؤمنون بأن التعامل مع الله أسهل"
+  ],
+  [
+   "علاقة بالله يشغلونها في الواقع",
+   "علاقة بالله لا يشغلونها في الواقع"
+  ],
+  [
+   "وآمنوا بأمور كثيرة كان ينبغي",
+   "وآمنوا بأمور كثيرة ما كان ينبغي"
+  ],
+  [
+   "نهمل ما نريد أن نؤمن به",
+   "ننتقي ما نريد أن نؤمن به"
+  ],
+  [
+   "الجازم ينبغي أن يبيع التأمين",
+   "مَن ليس جازمًا ينبغي أن يبيع التأمين"
+  ],
+  [
+   "هذه مسيحية بلا دين، بلا دم",
+   "هذا دين بلا مسيحية، بلا دم"
+  ],
+  [
+   "الإنسان الذي لديه الحق",
+   "الإنسان الذي رفض الحق"
+  ],
+  [
+   "كان قد درس اليونانية، لكن",
+   "لم يكن قد درس اليونانية قط، لكن"
+  ],
+  [
+   "ربما قيلت أمور كان ينبغي",
+   "ربما قيلت أمور ما كان ينبغي"
+  ],
+  [
+   "ممتدةً إلى ما وراء الحدود",
+   "ممتدةً امتدادًا لا نهاية له إلى ما وراء الحدود"
+  ],
+  [
+   "وفيما يرنّم رئيس الملائكة الأول، يستتر خلف جناحيه",
+   "وفيما يرنّم لك رئيس الملائكة الأول، يستر وجهه بجناحيه"
+  ],
+  [
+   "نحن الخطاة الفانين، للعظيم القدوس العليّ",
+   "ومن الخطية والتراب نصرخ إليك، أيها العظيم القدوس العليّ"
+  ],
+  [
+   "رودي وبيني",
+   "مودي وفيني"
+  ],
+  [
+   "يظنون أن هذا ليس عبادة لله يا أخي",
+   "يظنون أن هذا عبادة لله. هذا ليس عبادة لله يا أخي"
+  ],
+  [
+   "Enfatizamos lo que queremos",
+   "Escogemos lo que queremos"
+  ],
+  [
+   "Eso es cristianismo sin religión",
+   "Eso es religión sin cristianismo"
+  ],
+  [
+   "que ha tenido la verdad",
+   "que ha rechazado la verdad"
+  ],
+  [
+   "Había estudiado griego, y tenía",
+   "Nunca había estudiado griego, pero tenía"
+  ],
+  [
+   "Mientras el primer arcángel canta, se esconde tras sus alas",
+   "Mientras el primer arcángel te canta, oculta su rostro tras sus alas"
+  ],
+  [
+   "C’est le christianisme sans religion",
+   "C’est la religion sans christianisme"
+  ],
+  [
+   "qui a eu la vérité",
+   "qui a rejeté la vérité"
+  ],
+  [
+   "Il avait étudié le grec",
+   "Il n’avait jamais étudié le grec"
+  ],
+  [
+   "Tandis que le premier archange chante, il se cache derrière ses ailes",
+   "Tandis que le premier archange te chante, il cache sa face derrière ses ailes"
+  ],
+  [
+   "kekristenan tanpa agama",
+   "agama tanpa kekristenan"
+  ],
+  [
+   "Ia telah mempelajari bahasa Yunani, dan",
+   "Ia tidak pernah mempelajari bahasa Yunani, tetapi"
+  ],
+  [
+   "pertama bernyanyi, ia menyembunyikan diri",
+   "pertama bernyanyi bagi-Mu, ia menyembunyikan wajahnya"
+  ],
+  [
+   "seperti Penn dan Beecher",
+   "seperti Moody dan Finney dan Beecher"
+  ],
+  [
+   "彼はギリシア語を学んでいましたが、それだけでなく、ギリシア的な精神",
+   "彼はギリシア語を学んだことはありませんでしたが、ギリシア的な精神"
+  ],
+  [
+   "그리스도를 떠나서는 불가능하다고들 합니다. 그러나 그리스도께서",
+   "그리스도를 떠나서도 가능합니다. 그리스도께서"
+  ],
+  [
+   "그동안 으뜸 천사장은 노래하며",
+   "으뜸 천사장도 주를 노래하며"
+  ],
+  [
+   "종교 없는 기독교, 피 없는, 속죄 없는 기독교입니다",
+   "기독교 없는 종교, 피 없는, 속죄 없는 종교입니다"
+  ],
+  [
+   "그리스어를 공부했지만, 그것을 넘어 그리스적인",
+   "그리스어를 공부한 적이 없었지만, 그리스적인"
+  ],
+  [
+   "Isso é cristianismo sem religião",
+   "Isso é religião sem cristianismo"
+  ],
+  [
+   "Ele tinha estudado grego",
+   "Ele nunca tinha estudado grego"
+  ],
+  [
+   "infinita, para além dos limites",
+   "a distâncias infinitas, para além dos limites"
+  ],
+  [
+   "Enquanto isso o primeiro arcanjo canta, e se esconde atrás das suas asas",
+   "Enquanto o primeiro arcanjo te canta, ele esconde o rosto atrás das suas asas"
+  ],
+  [
+   "desde o pecado e a morte,",
+   "desde o pecado e o pó clamamos a ti,"
+  ],
+  [
+   "Rola, oceano profundo e escuro, azul-marinho, dez",
+   "Rola, profundo e escuro oceano azul, rola! Dez"
+  ],
+  [
+   "de Rudy e Penny e Beecher",
+   "de Moody e Finney e Beecher"
+  ],
+  [
+   "Huo ni Ukristo usio na dini, usio na damu, usio na upatanisho",
+   "Hiyo ni dini isiyo na Ukristo, isiyo na damu, isiyo na upatanisho"
+  ],
+  [
+   "Alikuwa amejifunza Kigiriki",
+   "Hakuwahi kujifunza Kigiriki"
+  ],
+  [
+   "malaika mkuu wa kwanza anapoimba, hujificha nyuma",
+   "malaika mkuu wa kwanza anapokuimbia, huficha uso wake nyuma"
+  ],
+  [
+   "Rudy na Penny",
+   "Moody na Finney"
+  ],
+  [
+   "Đó là Cơ Đốc giáo không có tôn giáo",
+   "Đó là tôn giáo không có Cơ Đốc giáo"
+  ],
+  [
+   "bằng người đã có lẽ thật",
+   "bằng người đã khước từ lẽ thật"
+  ],
+  [
+   "Ông đã học tiếng Hy Lạp, nhưng ông còn có",
+   "Ông chưa hề học tiếng Hy Lạp, nhưng ông lại có"
+  ],
+  [
+   "ca hát, người ẩn mình sau đôi cánh",
+   "ca hát dâng Ngài, người che mặt sau đôi cánh"
+  ],
+  [
+   "你们也许以为，离开基督就不可能有真实的宗教经验；但我要告诉你们：",
+   "我要告诉你们：离开基督也可能有真实的宗教经验。"
+  ],
+  [
+   "他学过希腊文",
+   "他从没学过希腊文"
+  ]
+ ]
+}
