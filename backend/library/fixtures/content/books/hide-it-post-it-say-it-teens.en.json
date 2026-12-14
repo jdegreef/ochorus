@@ -1,0 +1,276 @@
+[
+ {
+  "model": "library.book",
+  "fields": {
+   "author": [
+    "ochorus-originals"
+   ],
+   "slug": "hide-it-post-it-say-it-teens",
+   "language": "en",
+   "title": "Hide It, Post It, Say It (For Teens)",
+   "subtitle": "",
+   "cover_title": "",
+   "cover_byline": "Not One Failed",
+   "description": "How do you keep God’s promises with you when your phone is dead, your friends turn on you or temptation hits? This teen edition of Hide It, Post It, Say It shows three simple habits: hide God’s promises in your heart, post them where you will see them, and say them out loud. Fourteen short chapters, each with true stories, from Corrie ten Boom and Pastor Hsi to Dora Yu and Helen Berhane, and something to do this week.",
+   "hook": "",
+   "about_html": "<p>Christian had the key called Promise in his coat the whole time he sat in Doubting Castle. He had just forgotten it. This book helps teenagers keep God’s promises where they can reach them: learned by heart, posted on walls and lock screens, and spoken in prayer, in temptation, on bad mornings and to friends.</p><p>Each chapter has a promise to learn, true stories of people who found it true, three things to do this week (hide it, post it, say it) and questions to think through. It is the teen edition of Hide It, Post It, Say It, Book 3 of the Ochorus series Not One Failed. Scripture is quoted from the Open Word Bible (OWB).</p><p>The stories come from many countries and centuries: a Dutch woman in a prison camp who spoke God’s words to the women around her, a Chinese scholar freed from opium who answered his fears with God’s words, an Eritrean singer who sang Scripture in a shipping container, and students who carried promises into exams, hospitals and hard homes. Use it alone, with a friend or in a youth group, one chapter a week.</p>",
+   "qa": [
+    {
+     "question": "What is Hide It, Post It, Say It (For Teens) about?",
+     "answer": "It is about three habits for keeping God’s promises close: hiding them in the heart, posting them where we will see them, and saying them aloud."
+    },
+    {
+     "question": "What is a promise of God?",
+     "answer": "A promise is when someone says “I will”. God’s promises are the things He has said He will do, and the Bible shows that He always keeps His word: “Of all the good promises the LORD had made to the house of Israel, not one failed” (Joshua 21:45)."
+    },
+    {
+     "question": "What does it mean to hide God’s word in your heart?",
+     "answer": "It means learning a verse by heart, so that it goes with you everywhere. Psalm 119:11 says, “Deep in my heart I have kept your word safe.” No one can take away a promise you know by heart."
+    },
+    {
+     "question": "Why post a promise where you can see it?",
+     "answer": "God told His people to write His words on the doorposts of their houses (Deuteronomy 6:9). A promise on a card, a wall or a lock screen reminds you of it many times a day."
+    },
+    {
+     "question": "Why say a promise out loud?",
+     "answer": "Speaking a promise helps you remember it and believe it. Jesus answered temptation by saying “It is written”, and Christians speak God’s promises to Him in prayer, to their own hearts and to other people."
+    },
+    {
+     "question": "Is it part of a series?",
+     "answer": "It is a younger readers’ edition of Hide It, Post It, Say It, Book 3 of Not One Failed. The other books are Yes in Him, on God’s gracious promises, and Great Things, on His big, bold promises."
+    },
+    {
+     "question": "Which Bible translation does it use?",
+     "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, which is dedicated to the public domain."
+    }
+   ],
+   "parts": [],
+   "quiz": [],
+   "publication_year": 2026,
+   "source_type": "public_domain",
+   "source_url": "",
+   "attribution": "© Ochorus. An Ochorus Original for young readers, retold from Hide It, Post It, Say It, Book 3 of the Not One Failed series. Free to read and share. Scripture quotations are from the Open Word Bible (OWB), Balanced edition, which is dedicated to the public domain (CC0).",
+   "cover_url": "/covers/art/hide-it-post-it-say-it-teens.jpg",
+   "pdf_url": "",
+   "cover_color": "",
+   "series": [
+    "straight-talk"
+   ],
+   "series_position": null,
+   "sort_order": 148,
+   "is_published": true,
+   "created_at": "2026-12-14T00:00:00Z",
+   "updated_at": "2026-12-14T00:00:00Z"
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 1,
+   "title": "Introduction: The Key in Your Bosom",
+   "body_html": "<blockquote><p>“No, the word is very near you, in your mouth and in your heart, for you to do.”</p><p>— Deuteronomy 30:14 (OWB)</p></blockquote> <p>In John Bunyan’s story <em>The Pilgrim’s Progress</em>, two friends, Christian and Hopeful, take a shortcut and end up locked in the dungeon of Doubting Castle. The owner, Giant Despair, beats them, starves them and tells them they might as well give up. Days go by. Then, early one Sunday morning, after a night of prayer, Christian suddenly shouts out that he has been a fool. “I have a key in my bosom, called Promise, that will, I am persuaded, open any lock in Doubting Castle.”</p> <p>The key had been inside his coat the whole time. He did not need a new one. He needed to remember the one he had.</p> <p>That is what this book is about. God has given us hundreds of promises in the Bible. But a promise you cannot remember is like a key you left at home. It is real, it works, and it does you no good when the door is locked.</p> <h2>Three habits</h2> <p>Long ago, before Israel entered the promised land, Moses told them how to keep God’s words close. They were to keep the words in their hearts, talk about them at home and on the road, and even write them on the doorposts of their houses (Deuteronomy 6:6-9). That gives us three simple habits:</p> <ul><li><strong>Hide it.</strong> Learn God’s promises by heart, so they are inside you when you need them.</li> <li><strong>Post it.</strong> Put them where you will see them: your wall, your mirror, your phone.</li> <li><strong>Say it.</strong> Speak them out loud: to God in prayer, to yourself when you are down, and to your friends.</li></ul> <p>Hide it. Post it. Say it. That is the whole book in six words.</p> <h2>Why bother?</h2> <p>You might think, “I have a Bible app. Why learn anything by heart?” Here are three reasons.</p> <p>First, <strong>we forget.</strong> You read something encouraging on Sunday, and by Wednesday, when your friend group turns on you or the exam goes badly, it has gone. Christian did not throw his key away. He just forgot it was there.</p> <p>Second, <strong>crises do not book an appointment.</strong> Temptation, panic and bad news come when your phone is dead or out of reach, or when you are too upset to search for anything. You only have what is already in your head.</p> <p>Third, <strong>what you take in shapes who you become.</strong> Hours of videos, songs and messages are shaping your thoughts every day. A few promises from God, stored deep, can push back.</p> <p>One warning. A. W. Tozer, who loved Scripture, said that piling up verses will not automatically make your faith stronger. Faith rests on God Himself, not on a stack of texts. We learn the promises because they tell us who God is and what He has said. The point is not to win a memory contest. The point is to know the God who keeps His word.</p> <h2>Tried and proved</h2> <p>Around AD 270, a young man in Egypt named Antony walked into church just as the Gospel was being read. He heard Jesus say: “go, sell your property, and give the money to people who are poor, and treasure in heaven will be yours” (Matthew 19:21). He felt as if the words had been read just for him. He walked out of church and did it that same week. The word was near him, and he did it.</p> <h2>This week</h2> <p><strong>Hide it.</strong> Learn Deuteronomy 30:14. Say it three times every morning.</p> <p><strong>Post it.</strong> Make it your lock screen for the week.</p> <p><strong>Say it.</strong> Pray: “God, Your word is near me. Put it in my heart and in my mouth, and help me do it. Amen.”</p> <h2>Think it through</h2> <ul><li>When have you forgotten a promise of God just when you needed it?</li><li>Which habit sounds easiest to you: hiding, posting or saying? Which sounds hardest?</li><li>What do you take in most hours of the day? How is it shaping you?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 670
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 2,
+   "title": "Kept Safe Deep in My Heart",
+   "body_html": "<blockquote><p>“Deep in my heart I have kept your word safe, so that I will not sin against you.”</p><p>— Psalm 119:11 (OWB)</p></blockquote> <p>The writer of Psalm 119 asks a question every teenager has asked in some form: “How can the young keep their way of life clean? By taking care to live as your word directs” (Psalm 119:9). Two verses later comes his answer about how: keep God’s word safe, deep in the heart.</p> <p>Notice the words “kept safe.” It is the language of treasure. You do not leave something valuable lying on a bench. You put it somewhere safe. The psalmist hid God’s word where no one could steal it: inside himself.</p> <h2>A word that fights back</h2> <p>Why does this help with sin? Because temptation usually works by lying. It says: “Nobody will know.” “Everyone else does it.” “God does not care.” “You have already failed, so why stop now?” A promise stored in your heart answers back with the truth before the lie can settle in.</p> <p>In the 1890s a young American missionary named John Hyde arrived in India. He had a secret. There was one sin that kept tripping him up, and he had half made his peace with it. In his first days in India he was challenged at an open-air meeting, went to his room and shut the door. “I told the Lord that it must be one of two things,” he said later. “Either He must give me victory over all my sins, and especially over the sin that so easily beset me, or I must return to America and seek there for some other work.” He found the answer in a promise: “Sin will not be lord over you, for you do not live under the law but under grace” (Romans 6:14). Later he could say, “I can now stand up without hesitation to testify that He has given me victory.”</p> <h2>Like Mary</h2> <p>When the shepherds told what the angels had said about baby Jesus, “Mary kept all these things close and turned them over in her heart” (Luke 2:19). That is what hiding God’s word looks like. It is not just storing a sentence like a password. It is turning it over, thinking about it, coming back to it.</p> <h2>How to actually do it</h2> <ul><li><strong>Start with one verse.</strong> Not a chapter. One promise that speaks to you.</li> <li><strong>Learn the reference too.</strong> Say it at the start and the end, so you can find it again and show a friend.</li> <li><strong>Break it into chunks.</strong> Learn one phrase, then add the next.</li> <li><strong>Say it aloud.</strong> Your mouth and ears help your memory.</li> <li><strong>Use dead time.</strong> On the bus, walking to school, brushing your teeth, waiting for a game to load.</li> <li><strong>Review old verses.</strong> One new verse a week, plus a quick run through the old ones, adds up to fifty-two in a year.</li> <li><strong>Do it with a friend.</strong> Test each other.</li></ul> <h2>This week</h2> <p><strong>Hide it.</strong> Learn Psalm 119:11, chunk by chunk.</p> <p><strong>Post it.</strong> Write it on a sticky note and put it where temptation usually hits: by your bed, on your laptop, inside your phone case.</p> <p><strong>Say it.</strong> When a lie comes into your head this week, answer it out loud or in a whisper with a promise.</p> <h2>Think it through</h2> <ul><li>What lies does temptation most often tell you?</li><li>Which promise could answer that lie?</li><li>Where are the dead-time moments in your day when you could review a verse?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 575
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 3,
+   "title": "What They Cannot Take from You",
+   "body_html": "<blockquote><p>“Had I not taken delight in your instruction, I would have died in my trouble.”</p><p>— Psalm 119:92 (OWB)</p></blockquote> <p>In 1944 Corrie ten Boom and her sister Betsie were arrested in the Netherlands for hiding Jewish people from the Nazis. They ended up in Ravensbrück, a concentration camp for women. Bibles were forbidden. Anything you owned could be taken in a moment.</p> <p>But Corrie had something the guards could never search for. Years later she said, “There was one thing that people could not take away from me, and that was what I had learned by heart.”</p> <p>In the barracks, Corrie and Betsie read from a small Bible they had smuggled in and spoke God’s word to the women around them. When the Bible was not there, what they had learned was still there. Psalm 119:92 became their story. Without God’s word, they would have died in their trouble.</p> <h2>A bishop with no Bible</h2> <p>In 1867 Samuel Ajayi Crowther, the first African bishop of the Anglican Church, was kidnapped on the River Niger with his son Dandeson. They slept on the damp ground and were fed in secret by slaves of the household. On Sunday he had no Bible. “No Bible, no scraps of any book whatever in hand to read,” he wrote, “I felt what it was to be deprived of the means of grace.” So he and his son repeated passages of Scripture from memory, choosing ones that fitted their situation. What they had stored years before became their food in the dark.</p> <h2>Your famine</h2> <p>You may never be in prison. But you will face hard times: a hospital bed, a funeral, a breakup, a family falling apart, a season when you cannot focus to read anything. The prophet Amos warned of a famine, not of bread, but “for hearing the words of the LORD” (Amos 8:11). The way to prepare for a famine is to store food now, like Joseph storing grain in Egypt before the hungry years.</p> <p>Here is the good news. Paul wrote from prison, “I am suffering, even to the point of being chained like a criminal. But God’s word is not chained” (2 Timothy 2:9). People can take a Bible. They cannot take what is hidden in you.</p> <h2>Tried and proved</h2> <p>Samuel Lamb was a pastor in China who spent most of twenty-three years in prison and labour camps, much of it working in coal mines. Christians in China in those years often met in secret with no Bible at all, only the verses they had learned by heart. When Lamb came home in 1978, he opened his house for worship again, and soon thousands came every week.</p> <h2>This week</h2> <p><strong>Hide it.</strong> Learn Psalm 119:92.</p> <p><strong>Post it.</strong> Start a “famine list” in your notes app or a notebook: promises you want to have ready for hard times.</p> <p><strong>Say it.</strong> Tell a friend which chapter of the Bible you would keep if you could keep only one, and why.</p> <h2>Think it through</h2> <ul><li>If every Bible and app were taken tomorrow, how much of God’s word would you still have?</li><li>What hard time might be coming in your life or your family’s life?</li><li>Which three promises would you most want to carry into it?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 539
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 4,
+   "title": "Day and Night",
+   "body_html": "<blockquote><p>“Keep this book of the law always on your lips, and reflect on it by day and by night, so that you take care to do all that is written in it.”</p><p>— Joshua 1:8 (OWB)</p></blockquote> <p>Moses was dead. Joshua, his assistant, now had to lead about two million people into a land full of armies and walled cities. If anyone needed a pep talk, he did. God gave him one, and it included something surprising: keep My word on your lips, and think about it day and night.</p> <p>That is what the Bible means by meditation. It is not emptying your mind. It is filling it with God’s word and turning it over, like a sweet you let melt slowly instead of swallowing in one go.</p> <h2>Saying it quietly</h2> <p>Psalm 1 describes the person God blesses: “the instruction of the LORD is their delight, and they recite it quietly to themselves day and night” (Psalm 1:2). The Hebrew word has the idea of murmuring, saying it under your breath. Try it. Take one promise and say it slowly, quietly, putting the weight on a different word each time:</p> <p><em>“I</em> am with you.” “I <em>am</em> with you.” “I am with <em>you</em>.”</p> <p>Each time, you see something new.</p> <h2>From thinking to praying</h2> <p>George Müller, who cared for thousands of orphans in England in the 1800s, found that when he read the Bible slowly in the morning and thought about each verse, his thinking turned into praying almost by itself. A verse would lead to thanks, or to confession, or to asking God for something. Meditation is not a separate activity from prayer. It is where prayer starts.</p> <h2>Tried and proved</h2> <p>Patrick was about sixteen when raiders carried him off from Britain and sold him as a slave in Ireland. Alone on the hills, looking after another man’s animals, he began to pray. As an old man he wrote that his faith grew until in a single day he said “as many as a hundred prayers,” and almost as many at night, through snow, frost and rain. The slave boy who learned to turn to God day and night later escaped, and then chose to go back to Ireland with the gospel.</p> <h2>Small spaces</h2> <p>You do not need an hour. You need small spaces. The walk to class. The bus. The shower. The minute before you fall asleep. Fill one or two of them with one promise, and you are meditating day and night.</p> <h2>This week</h2> <p><strong>Hide it.</strong> Learn the first sentence of Joshua 1:8.</p> <p><strong>Post it.</strong> Set a phone reminder at a time you are usually scrolling, with the verse as the alert.</p> <p><strong>Say it.</strong> Each night this week, say the verse slowly before sleep, stressing a different word each time.</p> <h2>Think it through</h2> <ul><li>What do your thoughts usually drift to when you are not busy?</li><li>What is the difference between reading a verse and meditating on it?</li><li>Where are your small spaces?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 493
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 5,
+   "title": "Teach Them to Your Children",
+   "body_html": "<blockquote><p>“My Spirit who rests on you and my words that I have set in your mouth will never leave your lips, nor the lips of your children, nor the lips of their children after them.”</p><p>— Isaiah 59:21 (OWB)</p></blockquote> <p>You might think a chapter about teaching children is for parents. It is not only for them. You are someone’s child, and right now you are learning what you will one day pass on. And you are probably already older than someone who watches you: a younger brother or sister, a cousin, a kid at church who thinks you are cool.</p> <h2>Passed from mouth to mouth</h2> <p>God promised that His words would stay in the mouths of His people, from parents to children to grandchildren. Moses told parents to talk about God’s words “as you sit in your house and as you go on your way, as you lie down and as you rise” (Deuteronomy 6:7). Not in a lecture, but in ordinary life: at dinner, in the car, at bedtime.</p> <p>Timothy, Paul’s young helper, had been taught by his grandmother Lois and his mother Eunice. Paul reminded him “how from infancy you have known the sacred writings, which are able to make you wise for salvation through faith in Christ Jesus” (2 Timothy 3:15).</p> <h2>Tried and proved</h2> <p>In AD 202, in Alexandria in Egypt, a Christian father named Leonides was arrested for his faith. Every day he had taught his eldest son, Origen, the Scriptures. The old historian Eusebius says the father would stand by his sleeping boy and kiss his chest, as if the Holy Spirit lived there. Origen, not yet seventeen, wanted to die with his father, so his mother hid all his clothes to keep him at home. He wrote to his father in prison: “Take heed not to change your mind on our account.” Leonides was killed. But the words his father had put in his mouth stayed there, and Origen grew up to teach generations of believers.</p> <h2>Hidden for 250 years</h2> <p>In Japan, Christianity was banned in 1614. For more than two hundred years there was not a single priest. Yet farmers and fishermen in secret baptized their babies and taught their children to pray, and their children taught their children. In 1865, when a church opened in Nagasaki, some of them walked in and quietly told the priest that they shared his faith. God’s word had stayed on the lips of children’s children for about two hundred and fifty years.</p> <h2>Your turn</h2> <p>Was faith passed on to you? Thank God for whoever did it. If it was not, you can be the first in your family to start the chain. And whoever you are, you can pass on one promise this month to someone younger.</p> <h2>This week</h2> <p><strong>Hide it.</strong> Learn the start of Isaiah 59:21: “my words that I have set in your mouth will never leave your lips.”</p> <p><strong>Post it.</strong> Write a promise on a card for a younger child you know, and give it to them.</p> <p><strong>Say it.</strong> Ask an older Christian which promise they learned as a teenager, and why it still matters to them.</p> <h2>Think it through</h2> <ul><li>Who taught you about God? What did they teach?</li><li>Who younger than you is watching how you live?</li><li>What one promise would you most want to pass on?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 555
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 6,
+   "title": "On the Doorposts",
+   "body_html": "<blockquote><p>“Look, I have carved you into my palms; your walls are never out of my sight.”</p><p>— Isaiah 49:16 (OWB)</p></blockquote> <p>Look at your room. What is on the walls? Posters, photos, a flag, a schedule, a mirror covered in sticky notes? What you put on your walls says what matters to you. It also shapes what you think about, because you see it every day.</p> <p>God told Israel: “Write them on the doorposts of your house and on the gates of your town” (Deuteronomy 6:9). Not because God’s word is magic, but because what we see every day stays in our minds.</p> <h2>Scrolls over the fireplace</h2> <p>Hudson Taylor, the missionary who took the gospel deep into China, had two Hebrew words hung up in his home: Ebenezer, “to this point the LORD has helped us” (1 Samuel 7:12), and Jehovah Jireh, “the LORD will provide.” One looked back, one looked forward. Every time he walked past them, they reminded him not to doubt.</p> <p>The great preacher Charles Spurgeon kept a verse on his bedroom wall about God refining His people in the furnace of affliction. It was the first thing he saw every morning, including on days when he was sick and sad.</p> <h2>A home named after a promise</h2> <p>In 1897 Pandita Ramabai, an Indian Christian, took in hundreds of girls and young widows who were starving in a famine. She named the home after a promise in Isaiah: “You will give your walls the name Salvation and your gates the name Praise” (Isaiah 60:18). She called it Mukti, which means salvation. Every girl who walked through its gates was living inside a promise.</p> <h2>God posts you</h2> <p>Here is the best part. Before we ever post a promise, God has posted us. Israel felt forgotten, and God answered, “Could a woman forget the baby she is nursing, or stop feeling tender love for the son she carried? Women such as these may forget, but I will not forget you” (Isaiah 49:15). Then He said He had carved their names into His palms. Some people get a name tattooed to show it matters forever. God says your name is carved on His hands.</p> <h2>Ideas for posting</h2> <ul><li>Your lock screen or wallpaper.</li><li>A sticky note on the mirror.</li><li>A card inside your school bag or locker.</li><li>The first slide of a note on your phone.</li><li>A hand-lettered verse on your bedroom door.</li></ul> <h2>This week</h2> <p><strong>Hide it.</strong> Learn Isaiah 49:16.</p> <p><strong>Post it.</strong> Put it in two places you look at most.</p> <p><strong>Say it.</strong> Each time you see it, whisper: “I am not forgotten.”</p> <h2>Think it through</h2> <ul><li>What is on your walls, and what does it say about you?</li><li>When have you felt forgotten?</li><li>How does Isaiah 49:16 speak to that feeling?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 458
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 7,
+   "title": "Write It Down, Make It Plain",
+   "body_html": "<blockquote><p>“Then the LORD answered me: Write down the vision; make it plain on tablets, so that whoever reads it can run.”</p><p>— Habakkuk 2:2 (OWB)</p></blockquote> <p>The prophet Habakkuk was confused. Bad things were happening and God seemed slow. So God told him to write the promise down, big and clear, because it would take time: “For the vision still waits for its appointed time; it hurries toward the end and will not prove false. Though it lingers, wait for it; it will certainly come and will not be late” (Habakkuk 2:3).</p> <p>Writing it down did two things. It kept the promise from being forgotten while they waited. And later, when it came true, everyone could see that God had said it in advance.</p> <h2>Twenty-four names in a margin</h2> <p>In June 1865, Hudson Taylor was on a beach in Brighton, England, carrying a heavy burden for China’s inland provinces, where no missionary had ever gone. He finally surrendered to God and prayed a very specific prayer: twenty-four workers. Then he wrote the request in the margin of his Bible. Within a year he sailed for China with a party of missionaries on a ship called the Lammermuir. That was the start of the China Inland Mission.</p> <h2>T and P</h2> <p>Charles Spurgeon told of an old Christian woman who wrote two letters in the margin of her Bible next to promises: T and P. In his words, “An old Christian was in the habit of writing T and P in the margin of her Bible whenever she had tried and proved a promise.” Imagine her Bible after fifty years.</p> <h2>A Bible with a pen</h2> <p>Mary Slessor, a factory girl from Scotland who spent almost forty years as a missionary in Nigeria, read her Bible every morning with a pen in her hand. She underlined and filled the margins with notes. One of them says, “God is never behind time.”</p> <h2>Your promise notebook</h2> <p>You can do this too. Use a notebook or a notes app. Make two columns. On the left: the date, a promise, and what you are asking God for. On the right, later: the date and what God did. Some answers will be yes, some no, some “wait.” Over months the right-hand column fills up, and on bad days, reading it is like reading a list of times God came through for you.</p> <h2>This week</h2> <p><strong>Hide it.</strong> Learn Habakkuk 2:2.</p> <p><strong>Post it.</strong> Start your promise notebook with one entry.</p> <p><strong>Say it.</strong> Find one promise God has already kept for you, and mark it “T and P” in your Bible or app.</p> <h2>Think it through</h2> <ul><li>Why do you think specific prayers are easier to see answered than vague ones?</li><li>What would you write as your first entry?</li><li>Which promise could you already mark “T and P”?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 465
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 8,
+   "title": "I Believed, So I Spoke",
+   "body_html": "<blockquote><p>“It is written, ‘I believed; that is why I spoke.’ We have the same Spirit of faith as the one who wrote those words: we too believe, and that is why we too speak.”</p><p>— 2 Corinthians 4:13 (OWB)</p></blockquote> <p>When something amazing happens to you, you do not keep quiet about it. You post it, text it, tell everyone. Paul says faith works the same way. When you really believe something, it comes out of your mouth.</p> <h2>Three directions</h2> <p>We can speak God’s promises in three directions:</p> <ul><li><strong>Upward,</strong> to God, in praise and thanks. “I will bless the LORD in every season; praise of him will never leave my mouth” (Psalm 34:1).</li> <li><strong>Inward,</strong> to ourselves, when we are down or afraid. (Chapter 10 is about this.)</li> <li><strong>Outward,</strong> to other people, telling them what God has said and done.</li></ul> <p>Spurgeon, commenting on Psalm 107, put it like this: “Let them not only feel so but say so.” It is not enough to feel thankful. Say it.</p> <h2>A careful warning</h2> <p>Some teachers say your words have power to make things happen: say you are healed and you will be; say you are rich and you will be. That is not what Paul means. Speaking God’s promises is agreeing with what He has said and trusting Him with the outcome. It is not a magic spell, and God is not a vending machine. The power is in God, not in our mouths.</p> <h2>Tried and proved</h2> <p>In 1977 Uganda’s dictator, Idi Amin, had Archbishop Janani Luwum killed. Bishop Festo Kivengere, Luwum’s friend, had to escape on foot over the mountains. He had every reason to hate. Within the year he published a book with a shocking title: <em>I Love Idi Amin</em>. He did not pretend Amin’s crimes were not evil. But he believed that if he let hatred win, Amin would have beaten him on the inside too. So he said out loud what the gospel had done in his heart, in a sentence the whole world could hear. He believed, so he spoke.</p> <h2>Speaking at school</h2> <p>Speaking outward does not have to mean preaching in the cafeteria. It might mean telling a friend, “I prayed about that and God helped,” or sharing a verse with someone who is anxious, or simply not hiding that you are a Christian when people ask.</p> <h2>This week</h2> <p><strong>Hide it.</strong> Learn the last part of 2 Corinthians 4:13: “we too believe, and that is why we too speak.”</p> <p><strong>Post it.</strong> Write down three things God has done for you this year.</p> <p><strong>Say it.</strong> Tell one of them to one person this week.</p> <h2>Think it through</h2> <ul><li>Is it easier for you to feel thankful or to say thanks? Why?</li><li>What is the difference between speaking God’s promises and trying to use words like magic?</li><li>Who in your life needs to hear what God has done for you?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 479
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 9,
+   "title": "Plead the Promise",
+   "body_html": "<blockquote><p>“You who keep reminding the LORD, do not rest, and do not let him rest either, until he has made Jerusalem secure and made her a city the whole earth praises.”</p><p>— Isaiah 62:6-7 (OWB)</p></blockquote> <p>Have you ever reminded a parent of something they said? “But you said we could go!” That is not rude when they really did say it. It is holding them to their word.</p> <p>God invites us to pray like that. In Isaiah 62 He even appoints people whose job is to keep reminding Him of His promises, and tells them not to let Him rest. God does not forget. But He loves it when His children take Him at His word.</p> <h2>“You said”</h2> <p>Jacob was terrified. His brother Esau, whom he had cheated years before, was coming with four hundred men. Jacob prayed, and twice in his prayer he reminded God of what God had said: “Yet you yourself said, ‘I will surely make things go well for you, and I will make your descendants like the sand of the sea, beyond counting for their number’” (Genesis 32:12). Jacob had no good record to stand on. He had God’s word, and that was enough.</p> <p>Spurgeon said we may plead a promise with certainty, not with an “if.” When God has promised something, we do not have to beg as if He might not mean it.</p> <h2>Tried and proved</h2> <p>Around 1904, a young Chinese woman named Dora Yu was asked to lead three hours of meetings every morning for a week. She was terrified. “As a child I used to lisp and could not speak plainly,” she wrote. She begged God to send someone else. As she walked to the first meeting, she felt God telling her, “I will put my own words into your lips when the time comes.” So she held Him to it: “Lord, the time has come, the bell has rung, and the people are gathering.” God gave her words that day, and every day after. She became one of the greatest preachers in China.</p> <h2>Keep going</h2> <p>Jesus told a story “about their need to pray at all times and not lose heart” (Luke 18:1). Pleading a promise often means praying it again and again. That is not because God is deaf. It is because faith keeps standing on the same promise until God answers in His time.</p> <h2>This week</h2> <p><strong>Hide it.</strong> Learn the line “You who keep reminding the LORD, do not rest.”</p> <p><strong>Post it.</strong> Make a promise-and-plea card. On one side, write a promise. On the other, write your request and why you think it fits God’s promise.</p> <p><strong>Say it.</strong> Pray it every day this week, starting with the words “Lord, You said…”</p> <h2>Think it through</h2> <ul><li>Why do you think God wants us to remind Him of His promises?</li><li>What did Jacob have to stand on, and what did he not have?</li><li>What promise do you need to keep pleading?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 490
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 10,
+   "title": "It Is Written",
+   "body_html": "<blockquote><p>“People do not live on bread alone, but on every word that comes from the mouth of God.”</p><p>— Matthew 4:4 (OWB)</p></blockquote> <p>After forty days without food in the desert, Jesus was starving. Then the devil came with three temptations. Each one sounded reasonable. Turn these stones into bread. Throw yourself off the temple and let the angels catch you. Bow down to me and get all the kingdoms of the world.</p> <p>Jesus answered each one the same way: “It is written.” Then He quoted Scripture. All three answers came from the book of Deuteronomy, which tells us something: Jesus had spent His quiet years in Nazareth filling His heart with God’s word. When the battle came, He had the sword ready.</p> <p>Paul calls God’s word “the sword that the Spirit gives” (Ephesians 6:17). A sword in a cupboard at home is no use in a fight. It has to be in your hand.</p> <h2>A sword in the story</h2> <p>In <em>The Pilgrim’s Progress</em>, Christian fights a monster called Apollyon. He is knocked down and his sword flies out of his hand. Apollyon is about to finish him. Then Christian reaches out, grabs his sword, and shouts a verse from Micah: do not gloat over me, my enemy, for when I fall, I will rise. He strikes, and Apollyon flies away. Bunyan was picturing what happens when a struggling Christian remembers and speaks God’s word.</p> <h2>Tried and proved</h2> <p>Pastor Hsi was a proud Chinese scholar and a slave to opium. When he came to Christ around 1879, he knew the opium had to go. For about a week he could hardly eat or sleep. He believed a spiritual enemy was trying to drag him back, so he fought on his knees. “Devil, what can you do against me?” he cried. “My life is in the hand of God.” Then he read in his Bible about the Holy Spirit, the Helper Jesus promised, and asked for His help. Peace came. “He did what man and medicine could not do,” he said. He never smoked opium again.</p> <h2>When you feel accused</h2> <p>The devil does not only tempt. He accuses: “You call yourself a Christian?” Martin Luther, when he felt accused, used to answer, “Nevertheless I am baptized.” In other words: I belong to Christ, whatever you say. You can answer with God’s promises too: “There is no condemnation for those who are in Christ Jesus.”</p> <h2>This week</h2> <p><strong>Hide it.</strong> Learn Matthew 4:4.</p> <p><strong>Post it.</strong> Think of your most common temptation. Write a verse that answers it and keep it close.</p> <p><strong>Say it.</strong> When the temptation comes, say “It is written” and say the verse, even in a whisper.</p> <h2>Think it through</h2> <ul><li>Why do you think Jesus answered with Scripture instead of His own words?</li><li>What is your most common temptation, and what lie does it tell?</li><li>When has a remembered verse helped you stand?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 482
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 11,
+   "title": "Speak to Your Own Soul",
+   "body_html": "<blockquote><p>“Why are you bent so low, my soul? Why this unrest inside me? Wait for God in hope; I will give him thanks again, the one who saves me, my God.”</p><p>— Psalm 42:11 (OWB)</p></blockquote> <p>What is the first thing the voice in your head says when you wake up? “Ugh, school.” “Nobody likes you.” “You are going to fail.” “What is the point?” Most of us let that voice talk all day without ever answering it.</p> <p>The writer of Psalm 42 did something different. He was deeply down: far from home, mocked by people, missing the joy he used to have. But instead of just listening to his feelings, he talked back to them. “Why are you bent so low, my soul?” Then he told his soul what to do: hope in God, because I will praise Him again.</p> <p>The Ochorus book on the preacher Martyn Lloyd-Jones explains his famous point this way: a person in that state must “stop listening to himself and start talking to himself.” Not positive thinking, not pretending, but reminding yourself of what is true about God.</p> <h2>“Yet I bring this back to mind”</h2> <p>The book of Lamentations was written after Jerusalem was destroyed. The writer describes his misery in detail. Then comes a turn: “Yet I bring this back to mind, and because of it I will wait in hope” (Lamentations 3:21). What did he remember? That God’s loyal love never ends and His mercies are new every morning. His circumstances had not changed. What changed was what he was telling himself.</p> <h2>Tried and proved</h2> <p>Choi Ja-shil was a Korean woman who believed God wanted a bare hillside full of graves near the North Korean border to become a place of prayer. Church leaders said it was a bad idea. She was discouraged, but she kept going up the hill at night to pray. One night a verse lifted her heart: “Do not let your hearts be troubled. Believe in God” (John 14:1). She held onto it. Today that hill is a prayer mountain visited by people from all over the world.</p> <h2>An honest note</h2> <p>Feeling low sometimes is normal, and talking back to your soul with God’s promises really helps. But if the low feeling does not lift for weeks, or if you ever think about hurting yourself, please tell a trusted adult, a pastor or a doctor straight away. Getting help is not a lack of faith. God often uses other people to carry His promises to us.</p> <h2>This week</h2> <p><strong>Hide it.</strong> Learn Psalm 42:11.</p> <p><strong>Post it.</strong> Put it where you will see it first thing in the morning.</p> <p><strong>Say it.</strong> When the morning voice starts, answer it out loud with this verse.</p> <h2>Think it through</h2> <ul><li>What does the voice in your head usually say in the morning? Is it true?</li><li>What promise could you “bring back to mind” on a bad day?</li><li>Who could you ask to remind you of God’s promises when you cannot do it yourself?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 498
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 12,
+   "title": "Sing Them Together",
+   "body_html": "<blockquote><p>“Let the word of Christ make its home among you richly, in all wisdom. Teach and warn one another with psalms, hymns and Spirit-given songs, and sing to God, thankful from the heart.”</p><p>— Colossians 3:16 (OWB)</p></blockquote> <p>How many songs do you know every word of? Probably dozens, maybe hundreds, and you never sat down to memorize any of them. Music sticks. God knows that. That is why there is a whole book of songs in the middle of the Bible.</p> <p>Paul says one way God’s word makes its home in us is by singing it together. Songs teach. Songs warn. Songs carry promises into places a sermon cannot reach.</p> <h2>Singing at midnight</h2> <p>Paul and Silas were beaten and locked in the inner cell of a prison in Philippi, with their feet in stocks. “At midnight, as Paul and Silas prayed, they sang praises to God, and the prisoners listened” (Acts 16:25). Notice that last part. Somebody is always listening when God’s people sing in the dark.</p> <h2>Four lines from Uganda</h2> <p>In East Africa in the 1930s a revival began that spread through Uganda, Rwanda, Kenya and Tanzania. Its theme song was a short chorus in Luganda, <em>Tukutendereza Yesu</em>, “We praise You, Jesus.” Believers sang it everywhere: at meetings, on roads, in hospitals, in prison. The Ochorus book about the revival points out that when trouble comes, “a hymn is already in your mouth.” You do not have to look anything up.</p> <h2>Tried and proved</h2> <p>In 2004 Helen Berhane, a young gospel singer in Eritrea, was arrested for her faith and locked in a metal shipping container in a desert army camp. It was baking hot by day and freezing at night. She was told she could go home if she signed a paper giving up her faith. She refused. In the dark she told the other women that the one thing left to them was to sing. So they sang and thanked God. The guards beat them for it. Helen kept singing. She later said that when she sang, it was as if the Holy Spirit covered all her pain.</p> <h2>God sings too</h2> <p>Here is something amazing. We sing to God, but the prophet Zephaniah says God sings over His people: “he will rejoice over you with singing” (Zephaniah 3:17).</p> <h2>This week</h2> <p><strong>Hide it.</strong> Find a worship song that is mostly Scripture, and learn all the words.</p> <p><strong>Post it.</strong> Make a playlist of songs that carry God’s promises.</p> <p><strong>Say it.</strong> Sing one of them on purpose when you feel anxious this week.</p> <h2>Think it through</h2> <ul><li>Which songs do you know by heart? What do they teach you?</li><li>Why might a song be more useful than a written note in a hard moment?</li><li>Who might be listening when you sing?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 461
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 13,
+   "title": "The Word of Their Testimony",
+   "body_html": "<blockquote><p>“They have overcome him by the blood of the Lamb and by the word of their testimony; they did not hold their lives dear, even in the face of death.”</p><p>— Revelation 12:11 (OWB)</p></blockquote> <p>A testimony is just your story of what God has done. You do not need a dramatic story. You need a true one.</p> <p>Revelation 12:11 says God’s people defeat the devil with two things. The first is “the blood of the Lamb”: what Jesus did on the cross. The second is “the word of their testimony”: what they say about it. The first is the ground we stand on. The second is how others hear about it.</p> <h2>Go home and tell</h2> <p>Jesus once set free a man who had been tormented by evil spirits for years. The man wanted to travel with Jesus. But Jesus said, “Go home to your own people, and let them know all that the Lord has done for you, and the mercy he has shown you” (Mark 5:19). His mission field was his own family and town. Yours might be too.</p> <h2>“I do know one thing”</h2> <p>When Jesus healed a man born blind, the religious leaders grilled him with hard questions. He could not answer them all. But he said: “I do know one thing: I used to be blind, and now I can see” (John 9:25). You do not need to answer every question about God to tell what He has done for you.</p> <h2>Tried and proved</h2> <p>In 1964 Yona Kanamuzeyi, a pastor in Rwanda, was taken away at night by soldiers to be killed. The Ochorus book <em>Tukutendereza</em> tells his story under his last words, “We are going to heaven.” In 1977 Janani Luwum, Archbishop of Uganda, protested against the murders of Idi Amin’s regime, knowing it could cost his life. Days later he was dead. They did not hold their lives dear. Their testimony still speaks.</p> <h2>Build the habit now</h2> <p>The Ochorus book on the East African Revival says that you meet a crisis with the habits you already have. If you get used to telling small stories of God’s faithfulness now, you will be ready to tell big ones later.</p> <h2>Your story in three parts</h2> <ul><li><strong>Before:</strong> what life was like, or what you were facing.</li><li><strong>What God did:</strong> the promise you held onto, and how He came through.</li><li><strong>Now:</strong> what is different.</li></ul> <h2>This week</h2> <p><strong>Hide it.</strong> Learn Revelation 12:11.</p> <p><strong>Post it.</strong> Write your story in three short parts, in under a hundred words.</p> <p><strong>Say it.</strong> Tell it to one person this week.</p> <h2>Think it through</h2> <ul><li>Who are “your own people” who need to hear what God has done for you?</li><li>What is the “one thing” you know about what Jesus has done for you?</li><li>What habits are you building now that will help you in a crisis later?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 471
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-teens",
+    "en"
+   ],
+   "order": 14,
+   "title": "Every One Fulfilled",
+   "body_html": "<blockquote><p>“You know with your whole heart and your whole being that not a single word has fallen short of all the good words the LORD your God spoke about you. Every one has come to pass for you; not one word of it has fallen short.”</p><p>— Joshua 23:14 (OWB)</p></blockquote> <p>Joshua was now an old man. He had been a slave in Egypt as a young man. He had seen the Red Sea open, eaten manna in the desert, and led Israel into the promised land. Now, near the end of his life, he gathered the people and said something like: you know it yourselves. Not one of God’s good promises has failed. Every single one has come true.</p> <p>He was not saying life had been easy. It had been forty years in a desert and years of war. He was saying that through all of it, God had kept His word.</p> <h2>Eighty-six years</h2> <p>Around AD 155, an old bishop named Polycarp, who had learned from the apostle John, was arrested and brought into a stadium in Smyrna. The Roman governor told him to curse Christ and go free. Polycarp answered: “Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?” He died that day. Eighty-six years, and not one promise broken.</p> <h2>Your turn to start</h2> <p>You are near the beginning of your story. Joshua and Polycarp were near the end of theirs. But they both started where you are: learning God’s promises one at a time and finding them true.</p> <p>Imagine yourself at eighty. What do you want to be able to say? Maybe something like: “I learned His promises when I was young. I put them on my walls and on my phone. I said them when I was scared and when I was tempted. I told my friends. And not one of them failed.”</p> <h2>Faith in the Faithful One</h2> <p>One last thing. Hudson Taylor, the missionary to China, used to worry whether his faith was strong enough. Then he saw that he did not have to trust his faith. He had to trust the Faithful One. The Ochorus book on his life asks, “Do you trust your faith, or do you trust the Faithful One?” Your faith will sometimes be weak. God never will be.</p> <h2>A blessing to take with you</h2> <p>“Now to the one who is able to guard you from stumbling, and to bring you into the presence of his glory without blemish and rejoicing greatly, to God alone, our Savior, through Jesus Christ our Lord, be glory, majesty, might, and authority, before time began, now, and for all the ages to come. Amen” (Jude 1:24-25).</p> <h2>This week</h2> <p><strong>Hide it.</strong> Learn the last sentence of Joshua 23:14: “Every one has come to pass for you.”</p> <p><strong>Post it.</strong> Pick the promise from this book that meant the most to you, and post it somewhere permanent.</p> <p><strong>Say it.</strong> Ask an older Christian to tell you one promise God has kept in their life. Then tell them one He has kept in yours.</p> <h2>Think it through</h2> <ul><li>Which promises do you now know from your own experience?</li><li>Which of the three habits has helped you most?</li><li>What do you want to be able to say about God’s promises when you are old?</li></ul>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 558
+  }
+ }
+]

@@ -25,6 +25,7 @@ BOOK_AGES: dict[str, tuple[int, int]] = {
     "a-retrospect-children": (6, 10),
     "amanda-smith-autobiography-children": (6, 10),
     "the-practice-of-the-presence-of-god-children": (6, 10),
+    "hide-it-post-it-say-it-children": (6, 10),
     # The "A Life" stories: longer, for a reader who can go alone.
     "samuel-ajayi-crowther-a-life-children": (8, 12),
     "mary-slessor-a-life-children": (8, 12),

@@ -345,6 +345,7 @@ export const BOOK_LAYOUT: Record<string, CoverLayout | null> = {
 	'elisabeth-elliot-a-life-teens': { layout: 'teenposter', hue: 'navy' },
 	'foxes-book-of-martyrs-teens': { layout: 'teenposter', hue: 'ochre' },
 	'grace-abounding-teens': { layout: 'teenposter', hue: 'sage' },
+	'hide-it-post-it-say-it-teens': { layout: 'teenposter', hue: 'navy' },
 	'how-to-succeed-in-the-christian-life-teens': { layout: 'teenposter', hue: 'indigo' },
 	'john-hyde-a-life-teens': { layout: 'teenposter', hue: 'rust' },
 	'life-and-diary-of-david-brainerd-teens': { layout: 'teenposter', hue: 'slate' },

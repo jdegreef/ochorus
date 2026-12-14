@@ -415,6 +415,7 @@ export const BOOK_STYLE: Record<string, CoverStyleId> = {
 	'samuel-ajayi-crowther-a-life-children': 'young',
 	'mary-slessor-a-life-children': 'young',
 	'pandita-ramabai-a-life-children': 'young',
+	'hide-it-post-it-say-it-children': 'young',
 	'john-hyde-a-life-children': 'young',
 	'corrie-ten-boom-a-life-children': 'young',
 	'c-s-lewis-a-life-children': 'young',

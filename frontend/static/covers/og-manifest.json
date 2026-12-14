@@ -23043,6 +23043,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"great-things": {
+			"ground": "acf86b9c519b16a457751ff6c10fbc80e96468892184d5525e8e08616b32b79a",
+			"style": "originals",
+			"volume": "2",
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[154, 102, 446, 131]
+				],
+				"title": [
+					[289, 283, 311, 327],
+					[104, 361, 496, 437]
+				],
+				"subtitle": [
+					[143, 495, 457, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				523
+			]
+		},
 		"growing-in-wisdom": {
 			"ground": "9fad74782c966323521d80fbc545a8f9f105d45188f8ab1b180ea7a43515b585",
 			"style": "originals",
@@ -25979,6 +26013,90 @@
 				297,
 				498
 			]
+		},
+		"hide-it-post-it-say-it": {
+			"ground": "3358e8b392494f79663e9da630e20a38656a56777cd29e47a94b50017f9ece7c",
+			"style": "originals",
+			"volume": "3",
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[154, 102, 446, 131]
+				],
+				"title": [
+					[290, 250, 310, 294],
+					[114, 328, 486, 404],
+					[174, 394, 426, 470]
+				],
+				"subtitle": [
+					[143, 528, 457, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
+		"hide-it-post-it-say-it-children": {
+			"ground": "9e107b63645281cc5921f4bb69022704cd03c2279361ea7d7169bbd53f91a97d",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[154, 102, 446, 131]
+				],
+				"title": [
+					[150, 283, 450, 358],
+					[198, 345, 402, 420]
+				],
+				"edition": [
+					[189, 423, 411, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
+		},
+		"hide-it-post-it-say-it-teens": {
+			"ground": "fcc9632ff2773d52e877a35e5c59cfc50785c7c602fba869e5fd054e00954fdc",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/navy",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"holiness": {
 			"ground": "b29a57ee450237c38b2579e8f36454a772dff68c26630bdb3d18d3fd8aebe151",
@@ -62977,6 +63095,40 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"yes-in-him": {
+			"ground": "571413637447ad39fd42af4f21a4deb0bf4434d7750a607584499ce53f81ae94",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[154, 102, 446, 131]
+				],
+				"title": [
+					[292, 283, 308, 327],
+					[141, 361, 459, 437]
+				],
+				"subtitle": [
+					[143, 495, 457, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				523
+			]
 		},
 		"zechariah": {
 			"ground": "05be89abbdc33b3db42191912e1e635b957ca01d47af109f980414296c14fd93",
