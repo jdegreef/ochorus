@@ -59,6 +59,9 @@
   "an-all-round-ministry": {
    "space-before-punct": 2
   },
+  "an-easter-sermon-at-the-communion": {
+   "word-fusion": 4
+  },
   "are-you-forgiven": {
    "orphan-close-quote": 2
   },
@@ -79,6 +82,9 @@
   },
   "blessed-trust": {
    "space-before-punct": 2
+  },
+  "blind-bartimeus": {
+   "lost-paragraphing": 1
   },
   "bondage-of-the-will": {
    "orphan-close-quote": 2
@@ -137,6 +143,9 @@
   "daniel": {
    "lost-paragraphing": 3,
    "orphan-close-quote": 1
+  },
+  "deaths-duel": {
+   "lost-paragraphing": 1
   },
   "deuteronomy": {
    "lost-paragraphing": 3,
@@ -770,6 +779,9 @@
   "the-way-to-god": {
    "space-before-punct": 12
   },
+  "the-way-to-the-kingdom": {
+   "orphan-close-quote": 1
+  },
   "the-wearied-christ": {
    "space-before-punct": 2
   },
@@ -782,6 +794,9 @@
   },
   "the-writing-on-gods-hands": {
    "space-before-punct": 2
+  },
+  "thirst-satisfied": {
+   "lost-paragraphing": 1
   },
   "thought-and-action": {
    "lost-paragraphing": 1,

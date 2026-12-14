@@ -1,0 +1,21 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026, second batch of 25): misread letters, fused or split words, stray marks and footnote residue. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "there is no look that",
+   "there is no book that"
+  ],
+  [
+   "they-are poisonous",
+   "they are poisonous"
+  ],
+  [
+   "shadow I Oh",
+   "shadow! Oh"
+  ],
+  [
+   "the common cord",
+   "the common chord"
+  ]
+ ]
+}

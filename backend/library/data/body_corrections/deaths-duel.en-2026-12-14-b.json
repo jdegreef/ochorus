@@ -1,0 +1,37 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026, second batch of 25): misread letters, fused or split words, stray marks and footnote residue. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "feed sweetly[369] </i>upon",
+   "feed sweetly </i>upon"
+  ],
+  [
+   "cords of hestae",
+   "cords of flesh"
+  ],
+  [
+   "their hestae shall",
+   "their flesh shall"
+  ],
+  [
+   "examined and buffered",
+   "examined and buffeted"
+  ],
+  [
+   "his disease, of his death",
+   "his decease, of his death"
+  ],
+  [
+   "Deus ultimo Deus",
+   "Deus ultionum Deus"
+  ],
+  [
+   "scarce examples be found",
+   "scarce examples to be found"
+  ],
+  [
+   "drink of my cup</i>) , he",
+   "drink of my cup</i>), he"
+  ]
+ ]
+}
