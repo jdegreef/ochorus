@@ -143,3 +143,14 @@ class MyEmailPreferencesTests(TestCase):
 
         sub.suppress("bounce")
         self.assertEqual(self._blocked(), "suppressed")
+
+    def test_only_blocked_skips_the_rest(self):
+        body = self.client.get(URL, {"only": "blocked"}).json()
+        self.assertEqual(body, {"plan_reminders_blocked": None})
+
+    def test_form_body_is_refused_not_read_as_true(self):
+        res = self.client.post(URL, {"unsubscribed_all": "false"})  # multipart
+        self.assertEqual(res.status_code, 415)
+        self.assertFalse(
+            EmailSubscription.objects.filter(unsubscribed_all=True).exists()
+        )

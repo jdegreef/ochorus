@@ -127,7 +127,8 @@ def reminding_plans(profile, keep=lambda schedule: True):
     content model), and it isn't finished. ``keep`` filters on the schedule
     before any plan is looked up, so the send pass skips plans outside their
     window cheaply. Shared by the send pass and Settings → Email's list, so the
-    page names exactly the plans that mail."""
+    page names the plans that are set to mail. (The send pass's per-day rules
+    still apply on top: reading days, already read today, the idle pause.)"""
     schedules = {
         s.plan_slug: s
         for s in PlanSchedule.objects.filter(profile=profile, email_reminder=True).exclude(remind_at="")

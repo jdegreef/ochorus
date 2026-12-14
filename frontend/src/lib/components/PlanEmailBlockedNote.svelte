@@ -2,11 +2,7 @@
 	import { onMount } from 'svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref } from '$lib/href';
-	import {
-		getMyEmailPreferences,
-		saveMyEmailPreferences,
-		type EmailPreferences
-	} from '$lib/library-public';
+	import { getPlanRemindersBlocked, saveMyEmailPreferences } from '$lib/library-public';
 
 	/**
 	 * Says so when a plan's "Email me" switch is on but the reader's email
@@ -19,25 +15,24 @@
 	 */
 	const t = i18n.t;
 
-	let prefs = $state<EmailPreferences | null>(null);
+	// The server names the reason, from the same checks its sender makes.
+	let blocked = $state<'suppressed' | 'all' | 'language' | 'stream' | null>(null);
 	let busy = $state(false);
 
 	onMount(async () => {
 		try {
-			prefs = await getMyEmailPreferences();
+			blocked = (await getPlanRemindersBlocked()).plan_reminders_blocked ?? null;
 		} catch {
 			/* can't tell — say nothing */
 		}
 	});
 
-	// The server names the reason, the same checks its sender makes.
-	const blocked = $derived(prefs?.plan_reminders_blocked ?? null);
-
 	async function turnOn() {
 		if (busy) return;
 		busy = true;
 		try {
-			prefs = await saveMyEmailPreferences({ streams: { plan_reminders: true } });
+			const saved = await saveMyEmailPreferences({ streams: { plan_reminders: true } });
+			blocked = saved.plan_reminders_blocked ?? null;
 		} catch {
 			/* leave the note up; the reader can try again */
 		} finally {
@@ -50,8 +45,10 @@
 	<p class="basis-full text-small text-warning" role="status" data-testid="plan-email-blocked">
 		{#if blocked === 'suppressed'}
 			{t('plans.emailBlockedSuppressed')}
-		{:else if blocked === 'all' || blocked === 'language'}
-			{blocked === 'all' ? t('plans.emailBlockedAll') : t('plans.emailBlockedLanguage')}
+		{:else if blocked === 'language'}
+			{t('plans.emailBlockedLanguage')}
+		{:else if blocked === 'all'}
+			{t('plans.emailBlockedAll')}
 			<a
 				class="font-medium text-accent hover:underline"
 				href="{localizeHref('/settings')}?section=email"

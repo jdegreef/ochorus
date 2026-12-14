@@ -2796,6 +2796,12 @@ export const saveEmailPreferences = (token: string, update: EmailPreferencesUpda
 export const getMyEmailPreferences = () =>
 	apiFetch<EmailPreferences>('/api/emails/me/preferences/');
 
+/** Just why no plan reminder can reach the signed-in reader (the plan-page note). */
+export const getPlanRemindersBlocked = () =>
+	apiFetch<Pick<EmailPreferences, 'plan_reminders_blocked'>>(
+		'/api/emails/me/preferences/?only=blocked'
+	);
+
 export const saveMyEmailPreferences = (update: EmailPreferencesUpdate) =>
 	apiFetch<EmailPreferences>('/api/emails/me/preferences/', {
 		method: 'POST',

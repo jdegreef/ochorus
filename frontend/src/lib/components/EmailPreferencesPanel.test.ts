@@ -52,6 +52,15 @@ describe('EmailPreferencesPanel', () => {
 		expect(link.getAttribute('href')).toContain('/plans/psalms/');
 	});
 
+	it('hides the plan list while plan reminders are off', async () => {
+		await render({
+			...base,
+			streams: [{ ...base.streams[0], enabled: false }],
+			plans: [{ slug: 'psalms', title: 'Psalms in a Month', remind_at: '07:00' }]
+		});
+		expect(target.querySelector('[data-testid=reminder-plans]')).toBeNull();
+	});
+
 	it('shows no plan list without plans (the token page)', async () => {
 		await render(base);
 		expect(target.querySelector('[data-testid=reminder-plans]')).toBeNull();

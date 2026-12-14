@@ -405,7 +405,7 @@
   "plans_email_signin": "Terima setiap bacaan lewat email (akun gratis)",
   "plans_email_blocked_suppressed": "Kami tidak dapat mengirim email ke alamat Anda, jadi pengingat ini tidak akan sampai.",
   "plans_email_blocked_all": "Anda telah mematikan semua email Ochorus, jadi pengingat ini tidak akan sampai.",
-  "plans_email_blocked_language": "Ochorus belum mengirim email dalam bahasa Anda, jadi pengingat ini tidak akan sampai. Anda dapat memilih bahasa email lain.",
+  "plans_email_blocked_language": "Ochorus belum mengirim email dalam bahasa Anda, jadi pengingat ini tidak akan sampai.",
   "plans_email_blocked_settings": "Pengaturan email",
   "plans_email_blocked_stream": "Email pengingat rencana dimatikan di pengaturan email Anda.",
   "plans_email_blocked_turn_on": "Nyalakan",

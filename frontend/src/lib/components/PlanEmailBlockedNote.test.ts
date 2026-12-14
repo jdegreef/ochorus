@@ -9,7 +9,7 @@ import type { EmailPreferences } from '$lib/library-public';
  * settings can't be read.
  */
 const api = vi.hoisted(() => ({
-	getMyEmailPreferences: vi.fn(),
+	getPlanRemindersBlocked: vi.fn(),
 	saveMyEmailPreferences: vi.fn()
 }));
 vi.mock('$lib/library-public', () => api);
@@ -40,7 +40,7 @@ async function render() {
 const note = () => target.querySelector('[data-testid=plan-email-blocked]');
 
 beforeEach(() => {
-	api.getMyEmailPreferences.mockReset();
+	api.getPlanRemindersBlocked.mockReset();
 	api.saveMyEmailPreferences.mockReset();
 	target = document.body.appendChild(document.createElement('div'));
 });
@@ -52,19 +52,19 @@ afterEach(() => {
 
 describe('PlanEmailBlockedNote', () => {
 	it('says nothing when reminders can arrive', async () => {
-		api.getMyEmailPreferences.mockResolvedValue(prefs());
+		api.getPlanRemindersBlocked.mockResolvedValue(prefs());
 		await render();
 		expect(note()).toBeNull();
 	});
 
 	it('says nothing when the settings cannot be read', async () => {
-		api.getMyEmailPreferences.mockRejectedValue(new Error('offline'));
+		api.getPlanRemindersBlocked.mockRejectedValue(new Error('offline'));
 		await render();
 		expect(note()).toBeNull();
 	});
 
 	it('plan reminders off: offers to turn them back on, and hides once on', async () => {
-		api.getMyEmailPreferences.mockResolvedValue(prefs('stream'));
+		api.getPlanRemindersBlocked.mockResolvedValue(prefs('stream'));
 		api.saveMyEmailPreferences.mockResolvedValue(prefs());
 		await render();
 		const button = note()!.querySelector('button')!;
@@ -78,20 +78,21 @@ describe('PlanEmailBlockedNote', () => {
 	});
 
 	it('all email off: links to Settings → Email, with no button', async () => {
-		api.getMyEmailPreferences.mockResolvedValue(prefs('all'));
+		api.getPlanRemindersBlocked.mockResolvedValue(prefs('all'));
 		await render();
 		expect(note()!.querySelector('a')!.getAttribute('href')).toContain('section=email');
 		expect(note()!.querySelector('button')).toBeNull();
 	});
 
-	it('email language not open: links to Settings → Email to pick another', async () => {
-		api.getMyEmailPreferences.mockResolvedValue(prefs('language'));
+	it('email language not open: explains, and offers nothing to press', async () => {
+		api.getPlanRemindersBlocked.mockResolvedValue(prefs('language'));
 		await render();
-		expect(note()!.querySelector('a')!.getAttribute('href')).toContain('section=email');
+		expect(note()).not.toBeNull();
+		expect(note()!.querySelector('a, button')).toBeNull();
 	});
 
 	it('address blocked: explains, and offers nothing to press', async () => {
-		api.getMyEmailPreferences.mockResolvedValue(prefs('suppressed'));
+		api.getPlanRemindersBlocked.mockResolvedValue(prefs('suppressed'));
 		await render();
 		expect(note()).not.toBeNull();
 		expect(note()!.querySelector('a, button')).toBeNull();

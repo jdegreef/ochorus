@@ -19,6 +19,7 @@ from django.utils.decorators import method_decorator
 from django.views import View
 from django.views.decorators.csrf import csrf_exempt
 from rest_framework import status
+from rest_framework.parsers import JSONParser
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
@@ -34,10 +35,7 @@ from .models import (
     EventType,
 )
 from .resend_client import verify_webhook
-from .streams import LIVE_STREAM_KEYS, LIVE_STREAMS
-
-#: The stream a plan's reminder emails belong to (emails/streams.py).
-PLAN_REMINDERS = "plan_reminders"
+from .streams import LIVE_STREAM_KEYS, LIVE_STREAMS, STEP_STREAM
 
 logger = logging.getLogger(__name__)
 
@@ -291,10 +289,13 @@ def reminder_plans(profile) -> list[dict]:
 def plan_reminders_blocked(subscription: EmailSubscription) -> str | None:
     """Why no plan reminder can reach this reader, or ``None`` if one can.
 
-    The reasons ``wants_stream("plan_reminders")`` says no, in the order it
+    The reasons the plan stream's ``wants_stream`` says no, in the order it
     checks them, named for the warning under a plan's email switch: the address
     is suppressed, all email is off, email in their language isn't open yet, or
-    the plan-reminder stream itself is off."""
+    the plan-reminder stream itself is off. Not every reason a reminder can fail
+    to send: an unconfirmed address (``verified_email``, a Supabase call) isn't
+    checked here, so ``None`` means "settings allow it", not "it will arrive"."""
+    from .plan_reminders import PLAN_REMINDER_STEP
     from .sending import language_open
 
     if subscription.is_suppressed:
@@ -303,7 +304,7 @@ def plan_reminders_blocked(subscription: EmailSubscription) -> str | None:
         return "all"
     if not language_open(subscription):
         return "language"
-    if not subscription.wants_stream(PLAN_REMINDERS):
+    if not subscription.wants_stream(STEP_STREAM[PLAN_REMINDER_STEP]):
         return "stream"
     return None
 
@@ -316,10 +317,15 @@ class MyEmailPreferencesView(APIView):
     behind both, so a change in either shows in the other. Created with the
     opt-out defaults if the reader has never been emailed. Adds ``plans`` (the
     plans that send this reader reminders) and ``plan_reminders_blocked`` (why
-    none can arrive, for the warning under a plan's email switch).
+    none can arrive, for the warning under a plan's email switch). That warning
+    asks with ``?only=blocked``, which skips the plan list it doesn't show.
+
+    JSON only: a form body would reach ``apply_preferences`` as strings, and
+    ``bool("false")`` is True.
     """
 
     permission_classes = [IsAuthenticated]
+    parser_classes = [JSONParser]
 
     @staticmethod
     def _subscription(request) -> EmailSubscription:
@@ -340,7 +346,10 @@ class MyEmailPreferencesView(APIView):
         return Response(state)
 
     def get(self, request):
-        return self._respond(self._subscription(request), live_codes())
+        subscription = self._subscription(request)
+        if request.query_params.get("only") == "blocked":
+            return Response({"plan_reminders_blocked": plan_reminders_blocked(subscription)})
+        return self._respond(subscription, live_codes())
 
     def post(self, request):
         if not isinstance(request.data, dict):

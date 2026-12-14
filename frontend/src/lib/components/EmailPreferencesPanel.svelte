@@ -115,7 +115,7 @@
 							<span class="switch-knob"></span>
 						</button>
 					</div>
-					{#if stream.key === 'plan_reminders' && prefs.plans?.length}
+					{#if stream.key === 'plan_reminders' && stream.enabled && !disabled && prefs.plans?.length}
 						<!-- Which plans send them: each plan's own switch and time live on
 						     its page, so these are links there, not switches. -->
 						<div class="mt-2 text-small text-muted" data-testid="reminder-plans">
