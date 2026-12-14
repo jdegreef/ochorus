@@ -2494,4 +2494,79 @@ SERMONS: list[SermonEntry] = [
         text_starts="The light of the body is the eye: if, therefore", body_starts="Ir sometimes seems to me",
         ends_before="THE MAN OF MACEDONIA", scripture_ref="Matthew 6:22",
     ),
+    # Batch 10 (2026-12): 25 more well-known sermons, again for preachers the shelf
+    # had few or none of. Hand-extracted (no catalog row, see the fixtures):
+    # Lancelot Andrewes's Nativity sermons, from Project Canterbury's
+    # transcription of the LACT edition, whose Greek is set in a symbol font and
+    # was re-keyed by hand; and eight sermons from The World's Great Sermons
+    # (Morgan, Jowett, Whyte, Caird, Fenelon, Parker, Knox Little, Liddon).
+    # Screened out on tone (a closing on hell, or a section against other
+    # clergy or churches): Whitefield's Christ the Only Rest, Christ the Support
+    # of the Tempted, The Indwelling of the Spirit, Christ's Transfiguration and
+    # Christ the Believer's Husband; Wesley's Marks of the New Birth, The New
+    # Birth and The Means of Grace; Andrewes's Mercy and Truth; Newman's God's
+    # Will the End of Life. Rutherford's Quaint Sermons (1885) were dropped on
+    # text: the scans interleave a Scots glossary with the sermon on every page.
+    SermonEntry(
+        "on-the-title-of-the-song-of-songs", "On the Title of the Song of Songs", "bernard-of-clairvaux",
+        "archive", "stbernardssermon01bern",
+        text_starts="On the Meaning of the Title", body_starts="You, my brethren, require",
+        ends_before="On the Incarnation of Christ, announced", scripture_ref="Song of Solomon 1:1",
+    ),
+    SermonEntry(
+        "on-the-incarnation-of-christ", "On the Incarnation of Christ", "bernard-of-clairvaux",
+        "archive", "stbernardssermon01bern",
+        text_starts="Let Him kiss me with the kiss of His Mouth", body_starts="Whenever I reflect",
+        ends_before="On the Mystical Kiss of the Lord's Feet", scripture_ref="Song of Solomon 1:2",
+    ),
+    SermonEntry(
+        "the-kiss-of-the-lords-feet-hand-and-mouth", "The Kiss of the Lord's Feet, Hand and Mouth",
+        "bernard-of-clairvaux", "archive", "stbernardssermon01bern",
+        text_starts="Let Him kiss me with the kiss of His Mouth", body_starts="Our lesson for to-day",
+        ends_before="On the Three Stages of the Soul's Progress", scripture_ref="Song of Solomon 1:2",
+    ),
+    SermonEntry(
+        "an-easter-sermon-at-the-communion", "An Easter Sermon at the Communion", "john-donne", "ccel",
+        "https://ccel.org/ccel/donne/easter/easter.i.html", scripture_ref="Psalm 89:48",
+    ),
+    SermonEntry(
+        "deaths-duel", "Death's Duel", "john-donne", "ccel",
+        "https://ccel.org/ccel/donne/deaths_duel/deaths_duel.i.html", scripture_ref="Psalm 68:20",
+    ),
+    SermonEntry(
+        "bunyans-last-sermon", "Bunyan's Last Sermon", "john-bunyan", "ccel",
+        "https://ccel.org/ccel/bunyan/miscellaneous/miscellaneous.iv.html", scripture_ref="John 1:13",
+    ),
+    SermonEntry(
+        "blind-bartimeus", "Blind Bartimeus", "george-whitefield", "ccel",
+        _WHITEFIELD + "sermons.xxix.html",
+    ),
+    SermonEntry(
+        "the-conversion-of-zaccheus", "The Conversion of Zaccheus", "george-whitefield", "ccel",
+        _WHITEFIELD + "sermons.xxxvii.html",
+    ),
+    SermonEntry(
+        "the-true-way-of-keeping-christmas", "The True Way of Keeping Christmas", "george-whitefield", "ccel",
+        _WHITEFIELD + "sermons.xviii.html",
+    ),
+    SermonEntry(
+        "justification-by-faith", "Justification by Faith", "john-wesley", "ccel",
+        _WESLEY + "sermons.v.v.html",
+    ),
+    SermonEntry(
+        "the-way-to-the-kingdom", "The Way to the Kingdom", "john-wesley", "ccel",
+        _WESLEY + "sermons.v.vii.html",
+    ),
+    SermonEntry(
+        "the-good-steward", "The Good Steward", "john-wesley", "ccel",
+        _WESLEY + "sermons.v.li.html",
+    ),
+    SermonEntry(
+        "abrahams-offering-up-his-son-isaac", "Abraham's Offering Up His Son Isaac", "george-whitefield", "ccel",
+        _WHITEFIELD + "sermons.v.html",
+    ),
+    SermonEntry(
+        "the-duty-of-searching-the-scriptures", "The Duty of Searching the Scriptures", "george-whitefield", "ccel",
+        _WHITEFIELD + "sermons.xxxix.html",
+    ),
 ]

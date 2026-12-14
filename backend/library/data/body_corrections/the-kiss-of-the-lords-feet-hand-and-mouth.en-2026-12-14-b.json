@@ -1,0 +1,73 @@
+{
+ "why": "The 1920 scan's translator's footnotes came through as garbled OCR, one block of them in mid-sentence; they are cut, with their markers, and the sermon rejoined. Then the OCR slips the readers found. Each pair occurs once.",
+ "replacements": [
+  [
+   "<p>0 whosoever thou be that art such a soul, do not,</p><p>1 implore",
+   "<p>O whosoever thou be that art such a soul, do not, I implore"
+  ],
+  [
+   "ication and unto the praise and glory of His Name. Amen.</p><p>* This seems to contradict what has been said above of the restoration to whiteness. But the contradiction is only apparent. The justified soul, although given back her innocence, and so rendered white by grace, may still be regarded as sinful and black by reason of her former guiltiness. — (Translator.)</p><p>* Quoted thus with amplification from John v. 14. — (Translator.)</p><p>* \"Spiiitus ante faciem nostram Christus Dominus\" (Jer. Lament, iv. 20). In the Vulgate we have \"Spiritus oris nostri Christus Dominus,\" translated in the Douay Version, \"The Breath of our mouth, Christ the Lord,\" which is more in accord with the Greek, Uvcvfia TvpoaaiTvov rjpoiv Xpicrros avptos. St. Bernard's reading is found with other Fathers also, for instance with St. Ambrose. Very likely it is taken from the Itala or some other ancient version. — (Translator.)</p><p>* Reference to Matthew vi. 34: \"Sufficient for the day is the evil thereof\" (malitia sua). It is assumed in this sermon (see p. 24) that merits or good works are the gift of God. Such is St. Augustine's teaching: \"Merita tua, si bona sunt, Dei dona sunt.\" But if gifts, how merits? St. Bernard explains in chapter xiii. of his book on Grace and Free Will. What is a gift as the fruit of God's free grace, is merit as the fruit of our co-operation. — (Translator.)</p>",
+   "ication and unto the praise and glory of His Name. Amen.</p>"
+  ],
+  [
+   "It is a V hidden manna/' for",
+   "It is a \"hidden manna,\" for"
+  ],
+  [
+   "I am black * but",
+   "I am black but"
+  ],
+  [
+   "She \" wept bitterly/' she",
+   "She \"wept bitterly,\" she"
+  ],
+  [
+   "runneth quickly. \" Is not",
+   "runneth quickly.\" Is not"
+  ],
+  [
+   "the reins. \" As the",
+   "the reins.\" As the"
+  ],
+  [
+   "daughter of Si on!",
+   "daughter of Sion!"
+  ],
+  [
+   "happen thee.\" * But",
+   "happen thee.\" But"
+  ],
+  [
+   "without Wrhom",
+   "without Whom"
+  ],
+  [
+   "offends H'm.",
+   "offends Him."
+  ],
+  [
+   "thou Wilt not forget",
+   "thou wilt not forget"
+  ],
+  [
+   "not' alone",
+   "not alone"
+  ],
+  [
+   "before our face/' * with Whom We",
+   "before our face,\" with Whom we"
+  ],
+  [
+   "in the mid-day,J! My",
+   "in the mid-day.\" My"
+  ],
+  [
+   "of the day * summons",
+   "of the day summons"
+  ],
+  [
+   "it should be/ said",
+   "it should be said"
+  ]
+ ]
+}

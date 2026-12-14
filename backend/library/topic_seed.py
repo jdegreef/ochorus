@@ -991,6 +991,7 @@ TOPIC_SERMONS = {
         "the-search-that-always-finds",
         "the-great-deeds-of-prayer",
         "prayer-that-prevails",
+        "the-saints-converse-with-god",
     ],
     "holy-spirit": [
         "filled-with-the-spirit",
@@ -1004,6 +1005,7 @@ TOPIC_SERMONS = {
         "the-witness-of-the-spirit-maclaren",
         "our-ally",
         "the-holy-spirit-and-money",
+        "influences-of-the-holy-spirit",
     ],
     "deeper-life": [
         "himself",
@@ -1062,6 +1064,9 @@ TOPIC_SERMONS = {
         "how-many-loaves-have-ye",
         "a-homily-on-the-beatitudes",
         "martha-and-mary-the-one-thing-needful",
+        "the-perfect-ideal-of-life",
+        "thirst-satisfied",
+        "the-kiss-of-the-lords-feet-hand-and-mouth",
     ],
     "grace-and-comfort": [
         "free-grace",
@@ -1151,6 +1156,10 @@ TOPIC_SERMONS = {
         "pardon-for-the-greatest-sinners",
         "going-to-the-father",
         "the-loneliness-of-christ",
+        "apostolic-optimism",
+        "experience",
+        "a-word-to-the-weary",
+        "deaths-duel",
     ],
     "revival-and-missions": [
         "compel-them-to-come-in",
@@ -1215,6 +1224,9 @@ TOPIC_SERMONS = {
         "thought-and-action",
         "the-reality-of-which-jacobs-dream-was-the-shadow",
         "what-is-gods-will",
+        "wise-men-from-the-east",
+        "we-have-seen-his-star",
+        "abrahams-offering-up-his-son-isaac",
     ],
     "the-gospel-call": [
         "christ-crucified",
@@ -1273,6 +1285,11 @@ TOPIC_SERMONS = {
         "pardon-for-the-greatest-sinners",
         "the-pride-of-life",
         "to-me-to-live-is-christ",
+        "thirst-satisfied",
+        "bunyans-last-sermon",
+        "blind-bartimeus",
+        "the-conversion-of-zaccheus",
+        "the-way-to-the-kingdom",
     ],
     "the-way-of-holiness": [
         "aggressive-christianity",
@@ -1310,6 +1327,9 @@ TOPIC_SERMONS = {
         "christs-estimate-of-money",
         "the-holy-spirit-and-money",
         "ill-temper",
+        "the-perfect-ideal-of-life",
+        "religion-in-common-life",
+        "the-good-steward",
     ],
     "christ-and-the-cross": [
         "behold-the-lamb-of-god",
@@ -1356,6 +1376,11 @@ TOPIC_SERMONS = {
         "on-the-lords-resurrection",
         "the-second-sermon-on-the-ascension",
         "the-loneliness-of-christ",
+        "good-tidings-of-great-joy",
+        "on-the-incarnation-of-christ",
+        "an-easter-sermon-at-the-communion",
+        "deaths-duel",
+        "the-true-way-of-keeping-christmas",
     ],
     "soar-like-the-eagle": [
         "rest",
@@ -1363,6 +1388,7 @@ TOPIC_SERMONS = {
         "the-power-of-feeble-faith",
         "under-the-shepherds-care",
         "the-secret-of-immortal-youth",
+        "apostolic-optimism",
     ],
     "enduring-classics": [
         "sinners-in-the-hands-of-an-angry-god",
@@ -1377,6 +1403,11 @@ TOPIC_SERMONS = {
         "the-method-of-grace",
         "salvation-by-faith",
         "catholic-spirit",
+        "good-tidings-of-great-joy",
+        "wise-men-from-the-east",
+        "we-have-seen-his-star",
+        "on-the-title-of-the-song-of-songs",
+        "on-the-incarnation-of-christ",
     ],
     "the-preached-word": [
         "the-lord-our-righteousness",
@@ -1390,6 +1421,9 @@ TOPIC_SERMONS = {
         "compel-them-to-come-in",
         "sinners-in-the-hands-of-an-angry-god",
         "the-uplifted-christ",
+        "we-have-seen-his-star",
+        "an-easter-sermon-at-the-communion",
+        "deaths-duel",
     ],
     "the-puritans": [
         "sinners-in-the-hands-of-an-angry-god",
@@ -1400,6 +1434,7 @@ TOPIC_SERMONS = {
         "the-christian-pilgrim",
         "christian-charity",
         "pressing-into-the-kingdom-of-god",
+        "bunyans-last-sermon",
     ],
     "abiding-in-christ": [
         "abiding-in-christ",
@@ -1458,6 +1493,7 @@ TOPIC_SERMONS = {
         "the-dew-and-the-plants",
         "songs-in-the-night",
         "i-keep-a-quiet-heart",
+        "religion-in-common-life",
     ],
     "the-east-african-revival": [
         "broken-before-the-throne",
@@ -1494,6 +1530,10 @@ TOPIC_SERMONS = {
         "i-keep-a-quiet-heart",
         "the-eye-of-the-soul",
         "the-candle-of-the-lord",
+        "experience",
+        "the-saints-converse-with-god",
+        "on-the-title-of-the-song-of-songs",
+        "the-kiss-of-the-lords-feet-hand-and-mouth",
     ],
     "the-great-awakening": [
         "sinners-in-the-hands-of-an-angry-god",
@@ -1510,6 +1550,11 @@ TOPIC_SERMONS = {
         "what-a-revival-of-religion-is",
         "breaking-up-the-fallow-ground",
         "pardon-for-the-greatest-sinners",
+        "blind-bartimeus",
+        "the-conversion-of-zaccheus",
+        "the-true-way-of-keeping-christmas",
+        "abrahams-offering-up-his-son-isaac",
+        "the-duty-of-searching-the-scriptures",
     ],
     "the-body-of-christ": [
         "catholic-spirit",
@@ -1543,6 +1588,9 @@ TOPIC_SERMONS = {
         "the-witness-of-the-spirit",
         "the-use-of-money",
         "the-lord-our-righteousness",
+        "justification-by-faith",
+        "the-way-to-the-kingdom",
+        "the-good-steward",
     ],
     "foundations-of-the-faith": [
         "the-mystery-of-godliness",
@@ -1557,6 +1605,7 @@ TOPIC_SERMONS = {
         "the-office-of-the-holy-spirit",
         "the-scripture-way-of-salvation",
         "the-wrath-of-god",
+        "the-duty-of-searching-the-scriptures",
     ],
     "saints-of-the-african-diaspora": [
         "thanksgiving-sermon-abolition-of-the-slave-trade",
@@ -1583,6 +1632,7 @@ TOPIC_SERMONS = {
         "how-to-grow-in-grace",
         "electing-love",
         "sweet-comfort-for-feeble-saints",
+        "justification-by-faith",
     ],
     "victory-over-sin": [
         "victory",

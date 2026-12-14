@@ -10356,5 +10356,195 @@
         "https://en.wikipedia.org/wiki/Pope_Leo_I"
       ]
     }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "lancelot-andrewes",
+      "name": "Lancelot Andrewes",
+      "bio": "Lancelot Andrewes (1555–1626) was bishop of Winchester and one of the translators of the King James Bible, in charge of the company that rendered Genesis to Kings. For nearly twenty years he preached at court on Christmas Day, and his Nativity sermons, which turn a single text word by word until it opens, were loved by later readers from George Herbert to T. S. Eliot. His private book of prayers, the Preces Privatae, is still in use.",
+      "tagline": "Bishop, King James Bible translator and the great Christmas preacher of the Jacobean court.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1555,
+      "death_year": 1626,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Lancelot_Andrewes"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "john-donne",
+      "name": "John Donne",
+      "bio": "John Donne (1572–1631) was a poet before he was a priest. Ordained in 1615, he became dean of St Paul's Cathedral in London and its most famous preacher, drawing crowds with sermons as daring in thought and image as his poems. His last sermon, Death's Duel, was preached weeks before his own death, and his Devotions upon Emergent Occasions gave the language \"No man is an island\".",
+      "tagline": "Poet, dean of St Paul's and one of the great preachers of the English language.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1572,
+      "death_year": 1631,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/John_Donne"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "g-campbell-morgan",
+      "name": "G. Campbell Morgan",
+      "bio": "George Campbell Morgan (1863–1945) was an English preacher and Bible teacher who never went to theological college and was turned down for the Methodist ministry, then became one of the best-known expositors of his age. He twice served as minister of Westminster Chapel in London, taught at D. L. Moody's Northfield conferences, and wrote more than sixty books, most of them patient, chapter-by-chapter studies of Scripture.",
+      "tagline": "Self-taught Bible expositor and twice minister of Westminster Chapel.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1863,
+      "death_year": 1945,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/G._Campbell_Morgan"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "john-henry-jowett",
+      "name": "J. H. Jowett",
+      "bio": "John Henry Jowett (1863–1923) was an English Congregational minister who followed R. W. Dale at Carr's Lane, Birmingham, then crossed the Atlantic to Fifth Avenue Presbyterian Church in New York before returning to Westminster Chapel. He was among the most admired preachers of his day, known for sermons that were simple, warm and carefully made, and for devotional books such as My Daily Meditation.",
+      "tagline": "Congregational preacher of Carr's Lane, Fifth Avenue and Westminster Chapel.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1863,
+      "death_year": 1923,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/John_Henry_Jowett"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "alexander-whyte",
+      "name": "Alexander Whyte",
+      "bio": "Alexander Whyte (1836–1921) was a Scottish minister who preached at Free St George's in Edinburgh for over forty years and became principal of New College. Born in poverty, he was a tireless reader of the Puritans and the mystics, and his searching sermons and studies of Bible characters and of Bunyan made him one of Scotland's best-loved preachers.",
+      "tagline": "Edinburgh preacher, Puritan reader and searcher of the heart.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1836,
+      "death_year": 1921,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Alexander_Whyte"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "john-caird",
+      "name": "John Caird",
+      "bio": "John Caird (1820–1898) was a Scottish minister and theologian, later principal of the University of Glasgow. His sermon Religion in Common Life, preached before Queen Victoria at Crathie Church in 1855, was printed at her request and sold in great numbers, carrying its plea for faith in ordinary work far beyond Scotland.",
+      "tagline": "Scottish preacher of Religion in Common Life, later principal of Glasgow University.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1820,
+      "death_year": 1898,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/John_Caird"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "francois-fenelon",
+      "name": "François Fénelon",
+      "bio": "François de Salignac de la Mothe-Fénelon (1651–1715) was a French priest, tutor to the grandson of Louis XIV, and archbishop of Cambrai. A gentle and searching spiritual guide, he is best remembered for his letters of counsel to people living at court, gathered as Christian Perfection and Spiritual Letters, which have been read across the churches for three centuries.",
+      "tagline": "Archbishop of Cambrai and gentle guide of the inner life.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1651,
+      "death_year": 1715,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Fran%C3%A7ois_F%C3%A9nelon"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "joseph-parker",
+      "name": "Joseph Parker",
+      "bio": "Joseph Parker (1830–1902) was an English Congregational minister whose City Temple in London drew crowds for nearly thirty years. A vivid and unpredictable preacher, he preached through the whole Bible in seven years, published as The People's Bible in twenty-five volumes.",
+      "tagline": "City Temple preacher who preached through the whole Bible.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1830,
+      "death_year": 1902,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Joseph_Parker_(minister)"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "w-j-knox-little",
+      "name": "W. J. Knox Little",
+      "bio": "William John Knox Little (1839–1918) was an Anglican priest and canon of Worcester, famous in his day as a mission preacher in England and America. His sermons on Lent, the Passion and the Christian life were widely printed and admired for their fervour.",
+      "tagline": "Anglican mission preacher and canon of Worcester.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1839,
+      "death_year": 1918,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/William_John_Knox_Little"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "henry-parry-liddon",
+      "name": "H. P. Liddon",
+      "bio": "Henry Parry Liddon (1829–1890) was an Anglican priest and canon of St Paul's Cathedral, whose afternoon sermons there filled the great church for twenty years. His Bampton Lectures on the divinity of Christ were among the most influential books of Victorian theology.",
+      "tagline": "Canon of St Paul's and the great Victorian pulpit voice of the Church of England.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1829,
+      "death_year": 1890,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Henry_Parry_Liddon"
+      ]
+    }
   }
 ]

@@ -1,0 +1,45 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026, second batch of 25): misread letters, fused or split words, stray marks and footnote residue. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "and then shalt call",
+   "and thou shalt call"
+  ],
+  [
+   "get our of our souls",
+   "get out of our souls"
+  ],
+  [
+   "or hard hearts to be softened",
+   "our hard hearts to be softened"
+  ],
+  [
+   "you se it is",
+   "you see it is"
+  ],
+  [
+   "worst than the beasts",
+   "worse than the beasts"
+  ],
+  [
+   "will be to methodistically mad",
+   "will be so methodistically mad"
+  ],
+  [
+   "Lord Jesus Chris is",
+   "Lord Jesus Christ is"
+  ],
+  [
+   "will all moderation",
+   "with all moderation"
+  ],
+  [
+   "your business of the hurt",
+   "your business to the hurt"
+  ],
+  [
+   "do not thing it sinful",
+   "do not think it sinful"
+  ]
+ ]
+}

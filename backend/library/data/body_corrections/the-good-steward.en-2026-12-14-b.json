@@ -1,0 +1,49 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026, second batch of 25): misread letters, fused or split words, stray marks and footnote residue. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "all things. even our thoughts",
+   "all things. Even our thoughts"
+  ],
+  [
+   "bore us. our love",
+   "bore us. Our love"
+  ],
+  [
+   "common sensory. even the sonus",
+   "common sensory. Even the sonus"
+  ],
+  [
+   "yea, and earnest of it",
+   "yea, an earnest of it"
+  ],
+  [
+   "in deaths sleep",
+   "in death's sleep"
+  ],
+  [
+   "from Solomons words",
+   "from Solomon's words"
+  ],
+  [
+   "is past. our day",
+   "is past. Our day"
+  ],
+  [
+   "faculties. our memory",
+   "faculties. Our memory"
+  ],
+  [
+   "capacity. even the grace",
+   "capacity. Even the grace"
+  ],
+  [
+   "thy Lords goods",
+   "thy Lord's goods"
+  ],
+  [
+   "but me? once more",
+   "but me? Once more"
+  ]
+ ]
+}

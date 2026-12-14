@@ -58,6 +58,10 @@
 			"content": "486f984c060d31fc69871821b65e384fa65edf7bd37991dcb0c830c8090a25d7",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 		},
+		"a-word-to-the-weary": {
+			"content": "aa99f80f296db3e9a15498178f13cc92deba65b33c9e940b713bff7f92b5bcfb",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
 		"a-young-mans-best-counsellor": {
 			"content": "b4db4148d69f2e2403fff9f0e9e66317144e17da9e1ada479b990cea252df5c8",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
@@ -73,6 +77,10 @@
 		"abiding-in-love": {
 			"content": "f8c3048e168f8df50ae1600c495fa379187b51bfbc798af17e8ad9ca6ea7b3b4",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
+		"abrahams-offering-up-his-son-isaac": {
+			"content": "a995b7b6221c3a53abe39e2bcc1741945ebc9efabb0471e80c0abfd1ad95b5c9",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 		},
 		"adaptation-of-measures": {
 			"content": "c10658c5e8006c0b9be9841c4b54f3f51f0904da5651e8c75c2f76732b5fe44b",
@@ -101,6 +109,14 @@
 		"all-with-one-accord": {
 			"content": "191e7d0a1cec6c6a0e3f1a3cd02927994b68dade2731ffeb5bc18ba94406aacd",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
+		"an-easter-sermon-at-the-communion": {
+			"content": "0f4bfd9898e867a80d1178587541abb46ad045cd05a2a6aa7a58ee6a8cd93479",
+			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
+		"apostolic-optimism": {
+			"content": "3020fa01b630f61b6fc61c7389fc0bd159109033a7a7971c9b05f6cffdee9c4d",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 		},
 		"are-you-born-again": {
 			"content": "c1ad1e6faa3a6d54fe4a7e8415368c5aad52d638c781d869e4ab65c4553a8b47",
@@ -162,6 +178,10 @@
 			"content": "f9bf3290fe807529a89dbe92314e0fdbbd2fca6e7eba9fc9f538542192578bcc",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 		},
+		"blind-bartimeus": {
+			"content": "1afc93e1e48e650bf0e37075fe2b83604314fe258795c7386cebfff47c886c20",
+			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
 		"bochim-or-the-cause-of-spiritual-failure": {
 			"content": "5d3fedf587c6213022e56206565a31f3798b0eb24470a3b825697b1a3746108e",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
@@ -177,6 +197,10 @@
 		"broken-before-the-throne": {
 			"content": "1d0593f4b75c9143df393f4835d4eac9bdf5d197ae2cdd08c7bd4a05bed5319c",
 			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
+		},
+		"bunyans-last-sermon": {
+			"content": "dc5490b948521db1edad5531a1b386346090d1a1f50db06524d4db1a3dad5e57",
+			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 		},
 		"burdens-and-gifts": {
 			"content": "e4c71ce4d560b418d57499f5719641cd9838fae50bbc1e8661781403472e80d1",
@@ -338,6 +362,10 @@
 			"content": "378cd544da41e415311063569145bf5464344d460de96b3a40cf7bbb91365da0",
 			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 		},
+		"deaths-duel": {
+			"content": "73c820ca316e203380a3ec2fee4960ee476db66ae2df1e68ca09522d9209b6b3",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
+		},
 		"divine-calls": {
 			"content": "bdbf5830f6866880515ecb37db19025ac30d297c03972d51df9699afc8271784",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
@@ -368,6 +396,10 @@
 		},
 		"excuses": {
 			"content": "2e39b62b13468c52659f9f55cfccfc29f11af6fd8bcd5eab33ba268b57034a0d",
+			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
+		"experience": {
+			"content": "8959fba45b37b58e6dcf0f0fc6ba59576e2596d322e5d6119d3f1e1c86bb80fd",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 		},
 		"faith": {
@@ -465,6 +497,10 @@
 		"going-to-the-father": {
 			"content": "7b1566d65bfa74d430e1c5a7bbddd5a4ff8a7464f8f47477102d2f90a40469f3",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
+		"good-tidings-of-great-joy": {
+			"content": "187572073e2b112106b99935b614f4ba2d36ab0cb8cb48dcd419af62c1aee63c",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 		},
 		"grace-abounding": {
 			"content": "0545dd485a1bbaf9075d89780bbe2eb4e61ec5362918b4bcd46304e9d2d68d57",
@@ -614,6 +650,10 @@
 			"content": "45606cdbda08dfb4ba0fff3b88d2808ac918e2b57fa8649e64fd4bb392f43b1d",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 		},
+		"influences-of-the-holy-spirit": {
+			"content": "3b1d1a0107109dc791093e2daa900efb5f08cf9ed331310601da92fd4018d71c",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
 		"intercession-every-christians-duty": {
 			"content": "f511c07880dd784d09b3e1fd2dc8d4897d41a97199aee7b01c38e0787bdbd6ea",
 			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
@@ -644,6 +684,10 @@
 		},
 		"joy-and-peace-in-believing": {
 			"content": "048b34674718f86fbbd77162a44ac3914b7a79d2c7a059cec6540db95c4c98c8",
+			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
+		"justification-by-faith": {
+			"content": "abbcd84270c35c1050695c8b75fdd6b30b9f43b57e1d8c7b076eadfb2ee204f1",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 		},
 		"justification-by-grace": {
@@ -758,9 +802,17 @@
 			"content": "f538f1e61a0364814bc2860c260297d7ea148a9c0a97fdfd95fdd208660c2e61",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 		},
+		"on-the-incarnation-of-christ": {
+			"content": "a52fea661946e309f9632cbfec9f9465bb27b91e7af8a45330f8faa186a8fd91",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
+		},
 		"on-the-lords-resurrection": {
 			"content": "aa04e17cfce8595fb00d0e5dbd3f076cee7c959708e5be7a299e5476ee745476",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
+		"on-the-title-of-the-song-of-songs": {
+			"content": "3f56ed530b0ad61e4c1e589e9d3fd981c3f8e1a571e1ec6583767ba3811bafe7",
+			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 		},
 		"on-the-transfiguration": {
 			"content": "4322dac688df6c28d76a2b0c59f894c58f114a46b2af6c288d074f810a11aa00",
@@ -913,6 +965,10 @@
 		"rejoice-evermore": {
 			"content": "5ae9771cdc1604fcd33853dd8483a93615120841a567d863470924d202e617f9",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
+		"religion-in-common-life": {
+			"content": "9b01ed7b877c035abd643497cae4240ff27398779a047d58bb7b81253f8f9ef0",
+			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 		},
 		"religion-pleasant-to-the-religious": {
 			"content": "13418bba16b1b3fd0881d3f300a37ad7484082b521db4107c30df362788788ee",
@@ -1110,6 +1166,10 @@
 			"content": "3d60dfbca605a60ccc9944a2b063ab88be6cc6c227f74117452720cc063af534",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 		},
+		"the-conversion-of-zaccheus": {
+			"content": "0154e637ba1598396a3bdd8dea489695a8a730989a89b06ad601d02715e9fc92",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
 		"the-cross-is-a-radical-thing": {
 			"content": "641202d324e62f195b4618dbad3c15ce01d4a4e3a7f11107c72063b73a81935d",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
@@ -1149,6 +1209,10 @@
 		"the-drama-of-life-in-three-acts": {
 			"content": "c84929d9cbbafab2cb9c930b0619d9431ed3de346165db46a633b421b767c9d1",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
+		"the-duty-of-searching-the-scriptures": {
+			"content": "35b79326b5fedd689f909a7218fa51a54ebf33558a18b456ab78ae11c380a6b5",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 		},
 		"the-duty-of-the-christian-business-man": {
 			"content": "4cce3dd29f8bbce3fafd49bf5efc75cdd853ae4ea9012e730d5eaf70e2957989",
@@ -1201,6 +1265,10 @@
 		"the-golden-key-of-prayer": {
 			"content": "4d55494457453a857ff1572cab7c2938178ee25fe3d4a688abf655897c68e550",
 			"art": "1777884ca8dfee47414c57c3fd206a5c6bf73ea79e58a26416a16e25a939f8c7"
+		},
+		"the-good-steward": {
+			"content": "fc67b96e6206da78d4dbbaefdb5198654b6cf0992a10a716b0389641fd2dcd0f",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 		},
 		"the-good-way-of-coming-before-the-lord": {
 			"content": "60e150e6d4a8ee22a5be98ee37d617dfce2d34575a777a7daa77d6e52513a5b7",
@@ -1285,6 +1353,10 @@
 		"the-joy-of-the-lord-is-your-strength": {
 			"content": "bfe196e1d8577bd80171ef1dfcecbc87388197b328235bb45839577706388045",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
+		"the-kiss-of-the-lords-feet-hand-and-mouth": {
+			"content": "de08cab7c7eb57c0de5069d4d61b2029b9ddb085876dfee84f6065b1990734c0",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 		},
 		"the-lake-of-galilee": {
 			"content": "8506e1d74cb9a4eb118c83c4bcf7b3df714a003b635bb9291ce5480b89a766a8",
@@ -1382,6 +1454,10 @@
 			"content": "df20193cf93d942b7b79c333b743e3a293306f64b3cf679c781c202ddd622d6f",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 		},
+		"the-perfect-ideal-of-life": {
+			"content": "4df2e333cf20935d5cae286766701e172f06e6ef56c23644dd39a53f1a55696b",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
+		},
 		"the-pillar-in-gods-temple": {
 			"content": "404c5fb9edc79afaca33f452c1aada3e06682f1ec1ea26aebee2a11f59f328b6",
 			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
@@ -1457,6 +1533,10 @@
 		"the-rivers-of-god": {
 			"content": "41e5e6e8a6958543ad927999f551255c1b4360911f2b249ad526d38f1cb9f299",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
+		"the-saints-converse-with-god": {
+			"content": "60603ee3ad32d36526d81504be8b0886d5fa2dae8f2550ad80f57f411463c0fa",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 		},
 		"the-salt-of-the-earth": {
 			"content": "f1921ca96eb2df304bc7410957458f45f3cb6f6c696ec4d6688cc5856bece7ae",
@@ -1606,6 +1686,10 @@
 			"content": "70d479db868379a44e4105da71b21b26ede6b9eb7e410987ac88afa7ebb097c1",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 		},
+		"the-true-way-of-keeping-christmas": {
+			"content": "2ec3594bc84795c54c81f17b1e736b18bae3d783908faa273bfb59a22bdbc83e",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
 		"the-uplifted-christ": {
 			"content": "2f442d0f877e641809c4c46ac94a676dbfd6150658988dcbf364c5248ab7ea37",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
@@ -1629,6 +1713,10 @@
 		"the-way-of-salvation-made-plain": {
 			"content": "014c188816f0b7639aee8ec6874999325a3a9dcbc8cb6023612646014ed8ecc6",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
+		"the-way-to-the-kingdom": {
+			"content": "a72c93f29bd60126c6983e15ef9d6c629e2abacb388980de9f4f26547bf7cd60",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 		},
 		"the-weapons-of-our-warfare": {
 			"content": "2bfc397d2619f6f6691ff9cd8c5b9bc2d96071d723a9e778732f50dc66859d91",
@@ -1656,6 +1744,10 @@
 		},
 		"the-writing-on-gods-hands": {
 			"content": "4192d8c4f98df923ce1871d4331a6925b5e2348c9ac8fb222b52ee99bbea0063",
+			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
+		"thirst-satisfied": {
+			"content": "da30138312beaeffd5ae7b78a3ab9a83f3fc62ac548f9a0f12cd08e0418ecb33",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 		},
 		"thirsting-for-god": {
@@ -1738,6 +1830,10 @@
 			"content": "9ac560f6a17d950de4f15943d9b20e622d87dc589f658baca3e528a5acec4772",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 		},
+		"we-have-seen-his-star": {
+			"content": "c66afe0580490bb8c3ed4b41d78958f3b867e6a0aca96550c34d0dea59cb03c9",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
 		"what-a-revival-of-religion-is": {
 			"content": "78e163abf27bfdf87cb24adc53a22bd5f0db7d9fda0d9fb1df8099f8b6c6a22e",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
@@ -1785,6 +1881,10 @@
 		"why-is-god-a-stranger-in-the-land": {
 			"content": "272b9e7866483930649543a1fb11dc0275761012edccf461725c4d8ae8075a4f",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
+		"wise-men-from-the-east": {
+			"content": "b600c645e741fbcd92bfbb3491b6011f4817c354ea57e5608c89c0c54b6735f5",
+			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 		},
 		"without-clouds": {
 			"content": "d67d1fa06e6d692ee377569052cd61982a21128ffe54d255e4179e21ec6727a4",
