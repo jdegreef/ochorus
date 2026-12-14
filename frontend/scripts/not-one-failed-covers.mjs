@@ -28,10 +28,6 @@ import path from 'node:path';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const OUT = path.resolve(process.argv[2] ?? 'static/covers');
 
-const rnd = (seed) => {
-	let s = seed * 9301 + 49297;
-	return () => (s = (s * 9301 + 49297) % 233280) / 233280;
-};
 const sparkle = (x, y, s, fill) => {
 	const k = s * 0.12;
 	return `<path d="M${x} ${y - s}C${x + k} ${y - k} ${x + k} ${y - k} ${x + s} ${y}C${x + k} ${y + k} ${x + k} ${y + k} ${x} ${y + s}C${x - k} ${y + k} ${x - k} ${y + k} ${x - s} ${y}C${x - k} ${y - k} ${x - k} ${y - k} ${x} ${y - s}Z" fill="${fill}"/>`;
