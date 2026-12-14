@@ -1,0 +1,65 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026 batch of 25): misread letters, fused or split words, stray marks, missing stops and quotation marks. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "‘The spirit of man",
+   "“The spirit of man"
+  ],
+  [
+   "than / to say",
+   "than to say"
+  ],
+  [
+   "‘This is the truth of which",
+   "This is the truth of which"
+  ],
+  [
+   "lives in duty, Then ask",
+   "lives in duty. Then ask"
+  ],
+  [
+   "Perhaps they. only wonder",
+   "Perhaps they only wonder"
+  ],
+  [
+   "kindled from. below",
+   "kindled from below"
+  ],
+  [
+   "And so it is, [ think",
+   "And so it is, I think"
+  ],
+  [
+   "own. very candle of the Lord",
+   "own. Every candle of the Lord"
+  ],
+  [
+   "what it is to be aman",
+   "what it is to be a man"
+  ],
+  [
+   "seen the Father.””",
+   "seen the Father.”"
+  ],
+  [
+   "O,I think I need",
+   "O, I think I need"
+  ],
+  [
+   "“TI have glorified",
+   "“I have glorified"
+  ],
+  [
+   "untouched with fire, —so dark",
+   "untouched with fire, — so dark"
+  ],
+  [
+   "out of it, —there stands",
+   "out of it, — there stands"
+  ],
+  [
+   "—“TI have glorified",
+   "—“I have glorified"
+  ]
+ ]
+}

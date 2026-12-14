@@ -2416,4 +2416,82 @@ SERMONS: list[SermonEntry] = [
         "the-lake-of-galilee", 'The Lake of Galilee', "frederick-brotherton-meyer", "gutenberg", "22376",
         section='XXXIV', section_level="h2", scripture_ref="John 21:1",
     ),
+    # Batch 9 (2026-12): 25 well-known sermons for preachers with few or none
+    # on the shelf (Leo the Great is new to the library; Hippolytus gets his first).
+    # The entries below import from here. The rest ship as hand-extracted
+    # fixtures with no entry, because the importer can't slice their sources:
+    # Hippolytus's *Discourse on the Holy Theophany* (ANF 5) and seven of Leo's
+    # sermons (NPNF 2nd series vol. 12) carry no epigraph the CCEL parser can
+    # read, and their translator's italic section summaries are set as <h4>;
+    # Drummond's *The Programme of Christianity* spans four CCEL leaves, and
+    # four addresses come from *The Ideal Life* (CCEL); Robertson's *The
+    # Loneliness of Christ* and Brooks's *The Pride of Life* come from
+    # Kleiser's *The World's Great Sermons* (1908; PG 44439, 11693), whose
+    # volumes head the biographical note and the sermon with the same <h2>.
+    # Read in full and dropped on the tone rubric (central, or a demeaning
+    # aside): Gregory Nazianzen's Orations I, XXXVIII and XLV (Arians, "Jews",
+    # pagan festivals), 2 Clement (the oven and the worm), Gregory of Nyssa's
+    # *On the Baptism of Christ*, Chrysostom's *Excessive Grief* ("folly and
+    # stupidity of the heathen"), Bunyan's *The Heavenly Footman* (Quakers,
+    # Ranters), Luther's *Method and Fruits of Justification* (closes on the
+    # Pope), Finney's *Saviour Lifted Up*, *Christ Our Advocate* and *On
+    # Trusting in the Mercy of God* (Universalists, damnation close), Robert
+    # Hall's *Marks of Love to God*, Bushnell's *Unconscious Influence* (Spain's
+    # "bigotry"), Drummond's *City Without a Church* (anti-Roman barbs),
+    # Robertson's *Victory of Faith*, *Illusiveness of Life* and *Man's
+    # Greatness* ("rude, gross people"), Leo's first Ascension sermon, and
+    # Augustine's *Two Blind Men*, *Lord's Prayer*, *I Am the Way*, *Lovest
+    # Thou Me?* and *Peace Be unto You* (heretics, Jews). Edwards's *Christ's
+    # Agony* (18,800 words) and Brooks's *Joy of Self-Sacrifice* (the Google
+    # scan's stamps mid-sentence) were left out too.
+    SermonEntry(
+        "come-unto-me-and-i-will-give-you-rest", "Come unto Me, and I Will Give You Rest", "augustine-of-hippo", "ccel",
+        _NPNF106 + "npnf106.vii.xxii.html", scripture_ref="Matthew 11:28-30",
+    ),
+    SermonEntry(
+        "pardon-for-the-greatest-sinners", "Pardon for the Greatest Sinners", "jonathan-edwards", "ccel",
+        _EDWARDS + "sermons.pardon.html", scripture_ref="Psalm 25:11",
+    ),
+    SermonEntry(
+        "the-candle-of-the-lord", "The Candle of the Lord", "phillips-brooks", "archive",
+        "candleoflordothe0000phil", alt_scans=("candlelordandot01broogoog",),
+        text_starts="The spirit of man is the candle", body_starts="The essential connection",
+        ends_before="[When this sermon was preached", scripture_ref="Proverbs 20:27",
+    ),
+    SermonEntry(
+        "martha-and-mary-the-one-thing-needful", "Martha and Mary: The One Thing Needful", "augustine-of-hippo", "ccel",
+        _NPNF106 + "npnf106.vii.lvi.html", scripture_ref="Luke 10:38-42",
+    ),
+    SermonEntry(
+        "the-pillar-in-gods-temple", "The Pillar in God's Temple", "phillips-brooks", "archive",
+        "candleoflordothe0000phil", alt_scans=("candlelordandot01broogoog",),
+        text_starts="overcometh will I make a pillar", body_starts="Iv is very many years",
+        ends_before="THE EYE OF THE SOUL", scripture_ref="Revelation 3:12",
+    ),
+    SermonEntry(
+        "the-symmetry-of-life", "The Symmetry of Life", "phillips-brooks", "archive",
+        "candleoflordothe0000phil", alt_scans=("candlelordandot01broogoog",),
+        text_starts="The Length and the Breadth and the Height", body_starts="St. John in his great vision",
+        ends_before="How many loaves have ye", scripture_ref="Revelation 21:16",
+    ),
+    SermonEntry(
+        "the-marriage-at-cana", "The Marriage at Cana", "augustine-of-hippo", "ccel",
+        _NPNF106 + "npnf106.vii.lxxv.html", scripture_ref="John 2:1-11",
+    ),
+    SermonEntry(
+        "the-three-dead-whom-the-lord-raised", "The Three Dead Whom the Lord Raised", "augustine-of-hippo", "ccel",
+        _NPNF106 + "npnf106.vii.l.html", scripture_ref="Luke 7:11-17",
+    ),
+    SermonEntry(
+        "how-many-loaves-have-ye", "How Many Loaves Have Ye?", "phillips-brooks", "archive",
+        "candleoflordothe0000phil", alt_scans=("candlelordandot01broogoog",),
+        text_starts="And Jesus said unto them, How many loaves", body_starts="Ir was one of the miracles",
+        ends_before="THE NEED OF SELF-RESPECT", scripture_ref="Matthew 15:34",
+    ),
+    SermonEntry(
+        "the-eye-of-the-soul", "The Eye of the Soul", "phillips-brooks", "archive",
+        "candleoflordothe0000phil", alt_scans=("candlelordandot01broogoog",),
+        text_starts="The light of the body is the eye: if, therefore", body_starts="Ir sometimes seems to me",
+        ends_before="THE MAN OF MACEDONIA", scripture_ref="Matthew 6:22",
+    ),
 ]

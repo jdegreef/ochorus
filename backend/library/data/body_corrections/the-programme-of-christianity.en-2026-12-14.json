@@ -1,0 +1,49 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026 batch of 25): misread letters, fused or split words, stray marks, missing stops and quotation marks. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "Christ’s teach­ing",
+   "Christ’s teaching"
+  ],
+  [
+   "comrade­ship",
+   "comradeship"
+  ],
+  [
+   "Respect­fully of",
+   "Respectfully of"
+  ],
+  [
+   "“Save your life.“",
+   "“Save your life.”"
+  ],
+  [
+   "culture—”Of course",
+   "culture—“Of course"
+  ],
+  [
+   "Carlisle’s despair",
+   "Carlyle’s despair"
+  ],
+  [
+   "professional class; to step",
+   "professional class to step"
+  ],
+  [
+   "monopoly of Comfort Renan",
+   "monopoly of Comfort. Renan"
+  ],
+  [
+   "of low much even",
+   "of how much even"
+  ],
+  [
+   "all you have The Society",
+   "all you have. The Society"
+  ],
+  [
+   "well-shaped lamp-post </p>",
+   "well-shaped lamp-post. </p>"
+  ]
+ ]
+}

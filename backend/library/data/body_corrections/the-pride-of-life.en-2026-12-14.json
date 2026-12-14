@@ -1,0 +1,13 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026 batch of 25): misread letters, fused or split words, stray marks, missing stops and quotation marks. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "because he, sees no flame",
+   "because he sees no flame"
+  ],
+  [
+   "thou shall; know hereafter",
+   "thou shalt know hereafter"
+  ]
+ ]
+}

@@ -26,6 +26,10 @@
 			"content": "2cfa84b26f64678f0183c9d491af74877e39e9b12f40ac9dff0badacc6c3d086",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 		},
+		"a-homily-on-the-beatitudes": {
+			"content": "ae3fd471b3ef2387c08bcd8c50625e3e9a9c3d6496c321b8181a6c04889e9727",
+			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
 		"a-lecture-for-little-faith": {
 			"content": "a75472a50cbe92ddf4126264f9344b984fe4fe9b75233f4861cf69f7cd760a10",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
@@ -282,6 +286,10 @@
 			"content": "637ebbfbb6be2792ec9610f8e8193ce02ee72b29a33b00e299fc4aafce0a5fc0",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 		},
+		"come-unto-me-and-i-will-give-you-rest": {
+			"content": "5e07a3dc1fea719d6de7d826f59cea07312332a300c72227af68943ddf8ff7b8",
+			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
 		"comfort-for-the-desponding": {
 			"content": "00e76ef13f69a1b2efe6001c224723e6df0f464764f50f904ac106780cc815c8",
 			"art": "7e50abce91b95c8bbfc2bf7b8d5445acc939624b809fdda90508014248da9ff5"
@@ -454,6 +462,10 @@
 			"content": "334c42f4bf1ee8a8cee58b2ff70ba36a6b364b9cd529e5b6e5f65c975ea50d7d",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 		},
+		"going-to-the-father": {
+			"content": "7b1566d65bfa74d430e1c5a7bbddd5a4ff8a7464f8f47477102d2f90a40469f3",
+			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
 		"grace-abounding": {
 			"content": "0545dd485a1bbaf9075d89780bbe2eb4e61ec5362918b4bcd46304e9d2d68d57",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
@@ -530,6 +542,10 @@
 			"content": "0501d44c6e0f276ae4c7fbdee3a9d0ac4f704df79413e56991adfb974bb78376",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 		},
+		"how-many-loaves-have-ye": {
+			"content": "424276a296aee1b09c882c4e2d18b0c3832dc0d5e9e5b1c59da03bbadd5c224e",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
 		"how-to-abide": {
 			"content": "7ecdcb3e278f05b9e79ece4e1cac27fd6b731aef010213a74069336e23a54887",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
@@ -584,6 +600,10 @@
 		},
 		"if-god-be-for-us": {
 			"content": "ad602cda7043c4a405ecf89b627212116b84f69e66fa345285038a0fd24dbacb",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
+		"ill-temper": {
+			"content": "51146a03dd147631b826843425e0ecbe82f18145a7ac3dee44b1d84b70d4c119",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 		},
 		"in-everything-by-prayer": {
@@ -690,6 +710,10 @@
 			"content": "e9d72835d0776f2d62b641376a02fbcf86b29a8c7a4a42631fe412e9ac7d3b90",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 		},
+		"martha-and-mary-the-one-thing-needful": {
+			"content": "06e207c8fe2aec66f9bf4ebf1dfecfd4700bfdecd6a7428f0389edc1d4078995",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
 		"mary-of-bethany": {
 			"content": "5e71cdc6b3751ea484609f59b20aa806e68d55e8cbb664a3a966287dc0231db5",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
@@ -721,6 +745,26 @@
 		"of-christs-resurrection": {
 			"content": "56117ee288dba72941b20d9cc886d9a798deb99b0fcc2e10020a42335fc124a4",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
+		"on-the-feast-of-the-epiphany": {
+			"content": "426133e89909d46f0cdc60719a798920deda94daf6564bab9017fe2e976d37c8",
+			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
+		"on-the-feast-of-the-nativity": {
+			"content": "cec6e241d8def12fbcded1f58e4c2a1750e0e7bc0136dc53ea50dc85a6ecb5f3",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
+		},
+		"on-the-holy-theophany": {
+			"content": "f538f1e61a0364814bc2860c260297d7ea148a9c0a97fdfd95fdd208660c2e61",
+			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
+		"on-the-lords-resurrection": {
+			"content": "aa04e17cfce8595fb00d0e5dbd3f076cee7c959708e5be7a299e5476ee745476",
+			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
+		"on-the-transfiguration": {
+			"content": "4322dac688df6c28d76a2b0c59f894c58f114a46b2af6c288d074f810a11aa00",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 		},
 		"one-antidote-for-many-ills": {
 			"content": "149240d356e8c3cc009ab2d0a2b9f8627aaabba07c19695b8131dfb614fe1727",
@@ -785,6 +829,10 @@
 		"our-wills-kept-for-jesus": {
 			"content": "eea6db09335ac61d3b3c1484219644f7f4f6feec2e0cdf1f9557ccc0ca7932a2",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
+		"pardon-for-the-greatest-sinners": {
+			"content": "42b010669355e172db034ed36806c621913fe7ea00dba3cf5faba0d723684e80",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 		},
 		"partnership-with-god": {
 			"content": "970e6edc192dc3b10f1f59cca748c4a7f88001a253cf6a9b8eaa527a060e63c7",
@@ -1018,6 +1066,10 @@
 			"content": "4f4bbcf13f39f60da2097ccc76e1fd7c8a5c5b93d26329cba1787504932db549",
 			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 		},
+		"the-candle-of-the-lord": {
+			"content": "84350d271c91320f516d04260e835f8d404005de7c38ee216f12a71beee2d306",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
 		"the-changed-life": {
 			"content": "7fdedce40703c98de140d5c9ab1ba90054003825da59185cf4c239ac41f77a1f",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
@@ -1121,6 +1173,10 @@
 		"the-expulsive-power-of-a-new-affection": {
 			"content": "e283f5fc7d25c331a1977654b9a7cb705b5c5c6ae74a1880f9b5adc9ac8debbf",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
+		"the-eye-of-the-soul": {
+			"content": "ee778779d301dc0dae97ad9869ec27b46075cfdc6068f1049dd73607f1d83eb3",
+			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 		},
 		"the-first-beatitude": {
 			"content": "9be10acf665dc8e1bbe7bb8e41c85b0d4d4fce8a32364dc64ad72d6b2799f039",
@@ -1246,6 +1302,10 @@
 			"content": "c194468ed4d0ce883611f3cd71ec69062d1b2522b8938cfcfe7192050d2167aa",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 		},
+		"the-loneliness-of-christ": {
+			"content": "ff95d5a031dd45169abad64ca4489e97856f05d7061137fdbf5d165975803b10",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
+		},
 		"the-looks-of-jesus": {
 			"content": "62af2a4c65488622af69ebb23f0bf9a529c08cef65458c92a836d6a99f85c9f6",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
@@ -1273,6 +1333,10 @@
 		"the-love-that-constrains": {
 			"content": "36f8f7ddc59a3b25e437b1234f4106de81adb0067da7437c303351b824e3a3e9",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
+		"the-marriage-at-cana": {
+			"content": "3f913e8012e980df7a1593ace0a5f77c461dac6e467b62aad95d711f9e78bf9e",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 		},
 		"the-meaning-of-the-cross": {
 			"content": "79070e0892ab3de7c212d262e88b8e58fd99bf39885d428d743b12a757070bd7",
@@ -1318,6 +1382,10 @@
 			"content": "df20193cf93d942b7b79c333b743e3a293306f64b3cf679c781c202ddd622d6f",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
 		},
+		"the-pillar-in-gods-temple": {
+			"content": "404c5fb9edc79afaca33f452c1aada3e06682f1ec1ea26aebee2a11f59f328b6",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
+		},
 		"the-possibilities-of-faith": {
 			"content": "ff3fde67b2f1c52c92a42f87d9f39e3944f944be7696f11f6a441f9ec4369c78",
 			"art": "23dd58d89bd3b5df09e651325323c8581ec084af8bb2e93dc794884dbe800b64"
@@ -1350,12 +1418,20 @@
 			"content": "0043574a268646daff35d77b05c03c3f92d7853927be60465b787b3c5bff57df",
 			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 		},
+		"the-pride-of-life": {
+			"content": "56effd7bec759c3d16d3162819399d63136454b26d55ff890453f15dd38db3be",
+			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
 		"the-prodigal-and-his-brother": {
 			"content": "2198efd6773e1ac263dbccafaa8a7164f39af2ffbcb6287dde42677dc26b4b76",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 		},
 		"the-prodigal-and-his-father": {
 			"content": "d303e0da8a9d340e4b73a04398e859d80e30b7c4fa1061ed47277ed72b14ace5",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
+		},
+		"the-programme-of-christianity": {
+			"content": "4f307edb12164b3d36a7bedd86607d53a0c9027b5beab1ced4afef84a1abf76d",
 			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 		},
 		"the-ravens-cry": {
@@ -1408,6 +1484,14 @@
 		},
 		"the-second-beatitude": {
 			"content": "4a2ef611e12f695ae3c0711e231261e6d6fdc02171ea6ea418d34bfb5b36c00f",
+			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
+		"the-second-sermon-on-the-ascension": {
+			"content": "2974cb4fb3ff782777c3f50f96c61de8e16ba77e6eb0ce1ac481e2673a6205f6",
+			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
+		},
+		"the-second-sermon-on-the-nativity": {
+			"content": "b2cf1bc085074f4fced33e8ab421a1fe4d509a48113583faf03a019196c47c13",
 			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 		},
 		"the-secret-of-gladness": {
@@ -1485,6 +1569,14 @@
 		"the-sweet-uses-of-adversity": {
 			"content": "716df6ad29e427eccd4faf225930cee8e6674c7cb1dd6e9c14490ac12b60e400",
 			"art": "35179a56b2621ec03c2603b685f736e78ab9241c5e731a706eff9a103a633bf9"
+		},
+		"the-symmetry-of-life": {
+			"content": "f944d62b4e63eb9cae53dd1aeba84c25c19cf625a6a9a4a02ccb31e0582c2690",
+			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
+		"the-three-dead-whom-the-lord-raised": {
+			"content": "681821465e13a75e2edab6292f04a2503179055a1a356c02ea4cfd7bf85e60de",
+			"art": "b20016eb0ed2ae4661b039a3e25b0b9ef42db39f3fe7df5d4d0ba5aa7a708b52"
 		},
 		"the-toiling-christ": {
 			"content": "1162eb2b1d0037619d178a661654a69106f5d2b36a70681c6d318405f324b450",
@@ -1590,6 +1682,10 @@
 			"content": "54a3a81c5fadafdf5bcabb04986dd646802b47778d70f3237142db0f6af12c3a",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
 		},
+		"to-me-to-live-is-christ": {
+			"content": "6a392034e64748cbdb65e4152df306fa5802f5be952f0c103afa019ced8ba0c0",
+			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
+		},
 		"to-whom": {
 			"content": "f3610a43d3d112a3737438e254301fa0df47e480fb3cac6d9fec9596a05bcccf",
 			"art": "4bea036f0980c63e45d3b2196550f69a4ef6942d1e39343d297f0cd5f37b53fa"
@@ -1653,6 +1749,10 @@
 		"what-have-i-to-do-any-more-with-idols": {
 			"content": "09a26b1a3337bfd04eefc1cfca4c94dbbabd5462797a642a025e14295642e002",
 			"art": "70965144f0fd3f1c97fe8267b869fe97789eddfcdc57402189e54fc398ad6309"
+		},
+		"what-is-gods-will": {
+			"content": "66c255ad33c43a1e15974d5eec5de507904a0c859acc35af2ea74237a1be5d27",
+			"art": "42cea63793555ba46237d1496222b08e8c9445644c2c4ac5f41fe51c7e5d7d30"
 		},
 		"what-is-revival": {
 			"content": "9543cebacbb0db26c35bbf84d5c73ce9c18b6daac6732af6644f57dec3dad558",
