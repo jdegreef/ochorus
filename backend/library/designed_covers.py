@@ -103,8 +103,12 @@ DESIGNED: dict[str, str] = {
         "75428579274b21090f44604464e1608fa54321307892f01791ac7b1f46a28713",
     "/covers/godliness.jpg":
         "50b72ef83e3f24780d1274148d034ea55317bb5c2d36c1b339d2213c80593dd1",
+    "/covers/great-things.jpg":
+        "cf97b96d611e0a0d3b12b1574d70157f4157f78b44c31c05f8da0de26c5940dd",
     "/covers/he-holds-my-tomorrows.jpg":
         "ecc94170eec003af3df0a6cd7de73321f752a18120abba82b96f6e77c8eaf433",
+    "/covers/hide-it-post-it-say-it.jpg":
+        "08f4d112692f1b1eafbffc61562afec383dedc1763b29e8db32842797853f6b6",
     "/covers/humility-2.jpg":
         "d1a0e7653d874c4df65e1a37e4963724028584faa66ce51d69892acdfa6cc997",
     "/covers/jesus-himself-2.jpg":
@@ -133,10 +137,10 @@ DESIGNED: dict[str, str] = {
         "2db8925dd6782464cd895d241508324b7955d9678acf8f6afd33d4c4a5d2c107",
     "/covers/stepping-stones-2.jpg":
         "f3564c524858961bbe55d4a7b900f70b88589a349ca8ad56f9b94ef92bce15da",
-    "/covers/talks-to-the-farmer.jpg":
-        "120ca61d19bce6c692bc1bc8c9eecc38543224945496fbb427f0c1ecdbf6ed48",
     "/covers/talks-to-the-farmer-teens.jpg":
         "476d31c3de2cf2a401fe72bc31f1faa26b96128a0834610a7f7a9ea257591d2c",
+    "/covers/talks-to-the-farmer.jpg":
+        "120ca61d19bce6c692bc1bc8c9eecc38543224945496fbb427f0c1ecdbf6ed48",
     "/covers/the-christians-secret-of-a-happy-life-4.jpg":
         "d9b9836cb2eaa1cd8d669cb3f2fc880ed884c0ab020e13afb7fde2e6ea2685e5",
     "/covers/the-god-of-all-comfort.jpg":
@@ -159,6 +163,8 @@ DESIGNED: dict[str, str] = {
         "da76ca7d2a047bac2463d0ab58af54f40d987ce0bf5127001d102d553f8f4078",
     "/covers/women-who-moved-heaven-2.jpg":
         "471f2e18290bd563bab4220c6664aea4adebbcc06e1c07749f9843ef805cad0f",
+    "/covers/yes-in-him.jpg":
+        "d57f952e449776126472c5a0783da9528eba92e54ce2d48e1d0c4e51702ad26b",
 }
 
 
