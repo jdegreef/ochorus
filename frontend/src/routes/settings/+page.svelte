@@ -41,20 +41,27 @@
 	import { relativeTime } from '$lib/relativeTime';
 	import Icon, { type IconName } from '$lib/components/Icon.svelte';
 	import PageHeader from '$lib/components/PageHeader.svelte';
+	import EmailPreferencesPanel from '$lib/components/EmailPreferencesPanel.svelte';
+	import { getMyEmailPreferences, saveMyEmailPreferences } from '$lib/library-public';
 
 	const t = i18n.t;
 
-	type Section = 'profile' | 'reading' | 'appearance' | 'activity';
+	type Section = 'profile' | 'reading' | 'appearance' | 'activity' | 'email';
 	const SECTIONS: { id: Section; label: string; icon: IconName }[] = [
 		{ id: 'profile', label: t('settings.profileTitle'), icon: 'users' },
 		{ id: 'reading', label: t('settings.navReading'), icon: 'book' },
 		{ id: 'appearance', label: t('settings.navAppearance'), icon: 'sun' },
-		{ id: 'activity', label: t('settings.navActivity'), icon: 'compass' }
+		{ id: 'activity', label: t('settings.navActivity'), icon: 'compass' },
+		{ id: 'email', label: t('settings.navEmail'), icon: 'mail' }
 	];
 	// The active section lives in the URL (?section=…) so it survives the full
 	// reload a language change triggers, and so it's shareable/back-navigable.
 	const isSection = (s: string | null): s is Section =>
-		s === 'profile' || s === 'reading' || s === 'appearance' || s === 'activity';
+		s === 'profile' ||
+		s === 'reading' ||
+		s === 'appearance' ||
+		s === 'activity' ||
+		s === 'email';
 	const initial = $page.url.searchParams.get('section');
 	let section = $state<Section>(isSection(initial) ? initial : 'profile');
 
@@ -783,6 +790,23 @@
 							</li>
 						{/each}
 					</ol>
+				{/if}
+			{:else if section === 'email'}
+				<!-- The same choices as the email footer's "Manage preferences" page
+				     (/email/preferences/<token>), found by the account instead of
+				     the link's token: one subscription behind both. -->
+				<h2 class="text-h2 mb-1">{t('settings.navEmail')}</h2>
+				{#if auth.initialized && auth.user}
+					{#key auth.user.email}
+						<EmailPreferencesPanel load={getMyEmailPreferences} save={saveMyEmailPreferences} />
+					{/key}
+				{:else if auth.enabled && auth.initialized}
+					<p class="text-body text-muted">{t('settings.emailSignin')}</p>
+					<a
+						class="btn btn-primary mt-4"
+						href={localizeHref(loginHref($page.url.pathname, $page.url.search))}
+						>{t('account.signIn')}</a
+					>
 				{/if}
 			{/if}
 		</section>

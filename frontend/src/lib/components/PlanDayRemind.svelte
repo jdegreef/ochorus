@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import { auth } from '$lib/auth.svelte';
+	import PlanEmailBlockedNote from '$lib/components/PlanEmailBlockedNote.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { planCalendarHref } from '$lib/planView';
 	import { planSchedules } from '$lib/planSchedules.svelte';
@@ -88,6 +89,9 @@
 				<input type="time" value={time} onchange={(e) => setTime(e.currentTarget.value)} class="field" />
 			</label>
 		</div>
+		{#if prefs.email && auth.initialized}
+			<PlanEmailBlockedNote />
+		{/if}
 		{#if !prefs.email}
 			<!-- Or a calendar reminder: the plan page's calendar view makes them. -->
 			<div class="ask-row">
