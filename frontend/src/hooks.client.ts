@@ -1,3 +1,5 @@
+// First, before any module that might call them: built-ins old phones lack.
+import '$lib/polyfills';
 import type { ClientInit, HandleClientError } from '@sveltejs/kit';
 import { dev } from '$app/environment';
 import { env } from '$env/dynamic/public';
