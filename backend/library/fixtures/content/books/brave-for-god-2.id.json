@@ -1,0 +1,136 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "brave-for-god-2",
+  "language": "id",
+  "title": "Berani bagi Allah: Buku Kedua",
+  "subtitle": "Enam orang lagi yang mengikut Yesus ke seluruh dunia",
+  "cover_title": "Berani bagi Allah",
+  "description": "Enam kisah nyata lagi tentang iman, diceritakan dengan sederhana untuk pembaca muda: seorang tukang sepatu miskin yang memberikan Alkitab kepada India; seorang anak buruh pabrik yang berjalan kaki menjelajahi Afrika dan melawan perdagangan budak; seorang uskup Uganda yang mengasihi bahkan seorang penguasa yang kejam; seorang sarjana India yang cemerlang yang menyelamatkan para janda dan anak yatim piatu yang tidak mau ditolong orang lain; seorang tukang jam yang menyembunyikan orang-orang yang diburu; dan seorang pelari yang melepaskan perlombaannya. Orang-orang biasa yang dijadikan berani oleh Allah — buku kedua dari Berani bagi Allah.",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Apa itu Berani bagi Allah: Buku Kedua?",
+    "answer": "Ini adalah buku kedua dari Berani bagi Allah, serangkaian kisah nyata tentang iman yang diceritakan dengan sederhana untuk pembaca muda. Ada enam kisah di dalamnya: William Carey, David Livingstone, Festo Kivengere, Pandita Ramabai, Corrie ten Boom, dan Eric Liddell, orang-orang biasa yang dijadikan berani oleh Allah."
+   },
+   {
+    "question": "Siapakah William Carey?",
+    "answer": "William Carey adalah seorang tukang sepatu miskin di sebuah desa di Inggris yang belajar bahasa-bahasa asing sendiri dari buku-buku yang disandarkan di meja kerjanya, dengan peta dunia buatan tangannya sendiri tergantung di dinding. Ia berkata kepada orang-orang Kristen lain, Harapkanlah hal-hal besar dari Allah; usahakanlah hal-hal besar bagi Allah, lalu ia sendiri pergi ke India, dan di sana ia bekerja keras supaya orang-orang memiliki Alkitab dalam bahasa mereka sendiri."
+   },
+   {
+    "question": "Apa yang dilakukan David Livingstone?",
+    "answer": "David Livingstone berjalan kaki menjelajahi Afrika, lebih jauh daripada hampir semua penjelajah sebelum dia. Ke mana pun ia pergi, ia melihat para pedagang budak menculik orang dari rumah mereka dan menggiring mereka pergi dalam rantai. Ia menyebut perdagangan budak itu luka bernanah dunia, dan ia menjadikan usaha untuk mengakhirinya sebagai pekerjaan hidupnya."
+   },
+   {
+    "question": "Bagaimana Festo Kivengere mengasihi musuhnya?",
+    "answer": "Festo Kivengere adalah seorang pengkhotbah dan uskup Uganda yang sangat dikasihi. Ketika penguasa yang kejam, Idi Amin, merebut kekuasaan dan membunuh banyak orang, Festo harus melarikan diri untuk menyelamatkan nyawanya. Namun ia memilih untuk tidak membenci, karena ia ingat bahwa Yesus berdoa di kayu salib, Bapa, ampunilah mereka. Ia bahkan menulis sebuah buku berjudul Aku Mengasihi Idi Amin, untuk menunjukkan bahwa pengampunan lebih kuat daripada kebencian."
+   },
+   {
+    "question": "Siapakah Pandita Ramabai?",
+    "answer": "Pandita Ramabai adalah seorang sarjana India yang cemerlang yang memedulikan para janda dan anak yatim piatu yang tidak mau ditolong orang lain. Pada masa kelaparan, ia mengumpulkan ratusan gadis dan anak yatim piatu yang kelaparan dan membangun sebuah rumah bagi mereka di dekat kota Pune. Ia menamainya Mukti, yang berarti Keselamatan, dan di sana ribuan perempuan dan anak-anak yang diselamatkan diberi makan, diajar, dan dikasihi."
+   },
+   {
+    "question": "Bagaimana kisah Corrie ten Boom dan Eric Liddell?",
+    "answer": "Corrie ten Boom adalah seorang tukang jam dari Belanda yang keluarganya menyembunyikan orang-orang Yahudi dari mereka yang memburunya, di sebuah kamar rahasia di balik dinding kamar tidurnya. Setelah dikhianati, ia dan kakaknya, Betsie, dikirim ke sebuah kamp tahanan, dan di sana Betsie berkata bahwa tidak ada lubang yang begitu dalam sehingga kasih Allah tidak lebih dalam lagi. Eric Liddell adalah seorang pelari yang tidak mau berlomba lari seratus meter di Olimpiade karena perlombaan itu diadakan pada hari Minggu."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Sebuah Ochorus Original, ditulis untuk pembaca muda, bebas dibaca dan dibagikan. Kisah-kisahnya nyata; cara penuturannya milik kami sendiri. Kutipan Kitab Suci dalam edisi ini diambil dari Open Word Bible (OWB), edisi Balanced (domain publik, CC0).",
+  "cover_url": "/covers/art/brave-for-god-2.jpg",
+  "pdf_url": "",
+  "cover_color": "#2f6b5c",
+  "series": [
+   "brave-for-god"
+  ],
+  "series_position": 2,
+  "sort_order": 72,
+  "is_published": true,
+  "created_at": "2026-12-05T12:00:00Z",
+  "updated_at": "2026-12-05T12:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "id"
+  ],
+  "order": 1,
+  "title": "William Carey: Tukang Sepatu yang Pantang Menyerah",
+  "body_html": "<p>William Carey adalah seorang laki-laki miskin yang pekerjaannya memperbaiki sepatu di sebuah desa kecil di Inggris. Ia tidak pandai seperti orang-orang kaya yang pandai — ia sudah berhenti sekolah sejak muda untuk bekerja — tetapi pikirannya selalu lapar akan ilmu. Sementara tangannya menjahit kulit, ia belajar bahasa-bahasa asing sendiri, satu kata demi satu kata, dari buku-buku yang ia sandarkan di meja kerjanya.</p><p>Di dinding bengkelnya William menggantung sebuah peta seluruh dunia, yang ia gambar dengan tangannya sendiri, penuh dengan catatan yang ditulis di sana-sini. Sambil bekerja, ia memandangi negeri-negeri besar yang jauh — India, Tiongkok, Afrika, pulau-pulau di lautan — tempat jutaan orang belum pernah sekali pun mendengar nama Yesus. Dan hatinya hancur karenanya.</p><p>Pada masa itu banyak orang Kristen berpikir bahwa tidak ada yang bisa dilakukan tentang hal itu. Kalau Allah mau orang-orang yang jauh itu mendengar, kata mereka, Allah akan mengurusnya tanpa bantuan kita. Tetapi William tidak percaya bahwa Allah bekerja seperti itu. Ia berdiri di tengah orang-orang yang lebih tua dan lebih terpandang daripadanya, lalu mengucapkan sesuatu yang mengubah dunia: <em>Harapkanlah hal-hal besar dari Allah; usahakanlah hal-hal besar bagi Allah.</em></p><p>Lalu ia melakukan bagian yang sulit — ia pergi. William berlayar ke India, dan di sana ia tinggal seumur hidupnya, empat puluh tahun, dan tidak pernah pulang. Ia mengambil tugas yang sangat besar: menerjemahkan Alkitab ke dalam bahasa-bahasa India, supaya orang-orang bisa membaca firman Allah sendiri. Bersama sahabat-sahabatnya ia menerjemahkan Alkitab, seluruhnya atau sebagian, ke dalam puluhan bahasa India — lebih banyak daripada yang bisa dipelajari kebanyakan orang untuk sekadar diucapkan.</p><p>Ia melakukan lebih dari menerjemahkan. Ia mendirikan sekolah-sekolah. Ia menanam kebun dan mempelajari tumbuh-tumbuhan India. Dan ia berjuang keras, dan akhirnya berhasil, melawan sebuah kebiasaan kejam, yaitu membakar hidup-hidup para janda.</p><p>Orang mengenang William Carey sebagai bapak misi modern — orang yang membangunkan gereja supaya memperhatikan seluruh dunia yang luas. Tetapi ia tidak pernah menganggap dirinya istimewa. Kalau ada orang yang mengingatnya, katanya suatu kali, biarlah ia diingat hanya sebagai orang yang tekun melangkah — yang terus dan terus berjalan dan tidak mau menyerah. Dan ia memang terus melangkah, sampai negeri-negeri jauh di peta buatan tangannya itu dapat membaca kabar baik dalam bahasa mereka sendiri.</p>",
+  "word_count": 359
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "id"
+  ],
+  "order": 2,
+  "title": "David Livingstone: Laki-laki yang Berjalan Kaki Menjelajahi Afrika",
+  "body_html": "<p>Sama seperti Mary Slessor sesudahnya, David Livingstone tumbuh dalam kemiskinan di Skotlandia dan mulai bekerja di pabrik kapas ketika umurnya baru sepuluh tahun. Ia memasang sebuah buku dalam keadaan terbuka pada mesin pintal dan membacanya sambil bekerja, mencuri-curi waktu untuk belajar di tengah deru roda-roda mesin. Sedikit demi sedikit, ia belajar sendiri cukup banyak sampai bisa menjadi dokter.</p><p>David pergi ke Afrika untuk memberi tahu orang-orang tentang Yesus, tetapi ia segera sadar bahwa ia tidak bisa diam di satu tempat saja. Ada sebuah benua yang sangat luas yang di peta-peta pada zamannya masih kosong, penuh dengan suku-suku bangsa yang belum pernah dijumpai orang luar. Maka David berjalan kaki. Ia berjalan ribuan demi ribuan mil, melintasi gurun dan menembus hutan, mendaki gunung dan menyusuri sungai-sungai besar, lebih jauh daripada hampir semua penjelajah sebelum dia.</p><p>Tetapi makin jauh ia berjalan, makin jelas ia melihat sesuatu yang mengerikan. Ke mana pun ia pergi, para pedagang budak menculik orang dari rumah mereka — ibu-ibu, ayah-ayah, anak-anak — dan menggiring mereka pergi dalam rantai untuk dijual. David menyebut perdagangan budak itu “luka bernanah dunia”, dan ia menjadikan usaha untuk mengakhirinya sebagai pekerjaan hidupnya. Ia menulis, berbicara, dan bepergian untuk membuat orang-orang berkuasa malu sehingga mau menghentikannya.</p><p>David menjalin persahabatan yang erat dengan orang-orang Afrika yang hidup dan berjalan bersamanya, dan mereka mengasihinya. Ia sering sakit, sering sendirian, dan bertahun-tahun jauh dari rumah. Ia meninggal di Afrika, sambil berlutut di samping tempat tidurnya, seolah-olah ia tertidur ketika sedang berdoa.</p><p>Lalu sahabat-sahabatnya orang Afrika melakukan sesuatu yang luar biasa. Mereka tidak mau jenazahnya hilang di belantara. Maka mereka memikulnya — dengan tangan, bergantian — lebih dari seribu mil ke pantai, perjalanan selama berbulan-bulan, supaya ia bisa dikirim pulang dan dimakamkan dengan terhormat. Tetapi sebelumnya, karena mereka tahu betapa ia mencintai tanah mereka, mereka menguburkan jantungnya di tanah Afrika. Dan di sanalah jantung itu tetap tinggal.</p>",
+  "word_count": 308
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "id"
+  ],
+  "order": 3,
+  "title": "Festo Kivengere: Laki-laki yang Mengasihi Musuhnya",
+  "body_html": "<p>Festo Kivengere tumbuh besar sambil menggembalakan sapi di bukit-bukit hijau Uganda, di jantung Afrika. Ketika masih muda ia berjumpa dengan Yesus pada masa gelombang besar iman yang baru melanda Afrika Timur, dan sukacita begitu memenuhi hatinya sehingga ia tidak bisa menyimpannya sendiri. Ia menjadi salah satu pengkhotbah yang paling dikasihi di negerinya — ada yang menyebutnya “Billy Graham dari Afrika”.</p><p>Tetapi masa yang gelap datang ke Uganda. Seorang penguasa kejam bernama Idi Amin merebut kekuasaan, dan ia sangat takut kepada siapa saja yang tidak mau tunduk kepadanya. Tentara-tentaranya menangkap dan membunuh banyak orang, termasuk orang-orang Kristen yang berani mengatakan kebenaran. Salah satunya adalah sahabat karib Festo sendiri, Uskup Agung Janani Luwum, yang dibunuh karena berani melawan sang diktator.</p><p>Festo tahu bahwa mungkin dialah berikutnya. Tentara sedang mencarinya. Maka pada suatu malam ia dan istrinya melarikan diri, berjalan kaki mendaki pegunungan yang curam di perbatasan, menembus kegelapan, sampai mereka dengan selamat menyeberang ke negeri tetangga. Ia telah kehilangan rumahnya dan sahabatnya, dan hampir kehilangan nyawanya.</p><p>Nah, siapa pun akan mengerti seandainya Festo membenci Idi Amin. Tetapi Festo telah belajar sesuatu di kaki salib Yesus, tempat seorang Manusia yang sedang sekarat berdoa, <em>Bapa, ampunilah mereka.</em> Bukannya membenci, Festo memilih untuk mengasihi. Ia bahkan menulis sebuah buku dengan judul yang membuat orang tercengang: <em>Aku Mengasihi Idi Amin.</em> Maksudnya bukan bahwa perbuatan-perbuatan kejam itu baik — semua itu jahat, dan ia mengatakannya terus terang. Maksudnya, ia tidak mau membiarkan kebencian tumbuh di dalam hatinya sendiri, karena Yesus telah mengampuni dia, sehingga ia pun bisa mengampuni.</p><p>Festo Kivengere menghabiskan sisa hidupnya membawa pesan itu ke seluruh dunia: bahwa kasih Allah lebih kuat daripada kejahatan yang paling buruk sekalipun, dan bahwa bahkan seorang musuh pun dapat dikasihi.</p>",
+  "word_count": 281
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "id"
+  ],
+  "order": 4,
+  "title": "Pandita Ramabai: Sarjana yang Menyelamatkan Orang-orang yang Terlupakan",
+  "body_html": "<p>Di India pada zaman dahulu, kebanyakan anak perempuan sama sekali tidak diajar membaca. Tetapi ayah Ramabai percaya bahwa anak perempuan bisa belajar, dan ia mengajari putrinya kitab-kitab yang paling tua dan paling sulit di negeri itu. Ramabai belajar begitu banyak sehingga ketika ia dewasa, orang-orang bijak di India memberinya sebuah gelar istimewa: <em>Pandita</em>, yang berarti “orang yang terpelajar”. Hampir belum pernah ada perempuan yang diberi kehormatan seperti itu.</p><p>Tetapi Ramabai telah melihat betapa beratnya hidup bagi para perempuan dan anak perempuan di negerinya. Kalau suami seorang gadis meninggal, gadis itu sering diperlakukan seolah-olah kesedihan itu salahnya — para “janda” ini, ada yang masih anak-anak, dibuat menderita, dan banyak di antara mereka tidak punya siapa pun yang memedulikan mereka. Dan ketika bencana kelaparan datang dan panen gagal, anak-anak yatim piatu dan orang-orang miskinlah yang mati kelaparan.</p><p>Ramabai menjadi pengikut Yesus, dan ia percaya bahwa Yesus telah memberinya seluruh ilmunya untuk satu tujuan: menyelamatkan orang-orang yang telah dilupakan India. Maka itulah yang ia lakukan. Ia pergi ke daerah-daerah yang paling parah dilanda kelaparan, mengumpulkan ratusan gadis dan anak yatim piatu yang kelaparan, lalu membawa mereka pulang.</p><p>Ia membangun sebuah tempat bagi mereka di dekat kota Pune dan menamainya <em>Mukti</em>, yang berarti “Keselamatan”. Tempat itu bertumbuh menjadi sebuah rumah besar, tempat ribuan perempuan dan anak-anak yang diselamatkan diberi makan, diajar, dan dikasihi, serta mempelajari keterampilan supaya mereka bisa berdiri di atas kaki sendiri. Dan seperti William Carey, Ramabai memberikan Kitab Suci kepada bangsanya dalam bahasa mereka sendiri, dengan menerjemahkan seluruh Alkitab ke dalam bahasa Marathi, bahasanya sendiri — pekerjaan selama bertahun-tahun yang baru selesai tidak lama sebelum ia meninggal.</p><p>Ramabai menjadi terkenal, dan ia dihormati bahkan oleh orang-orang yang tidak seiman dengannya, karena ilmunya dan kasihnya yang tak kenal lelah kepada orang miskin. Tetapi ketenaran tidak pernah membuatnya sombong. Ia memakai pakaian sederhana, makan makanan sederhana, dan bekerja berdampingan dengan para perempuan yang telah ia selamatkan, sampai mereka bukan lagi pelayannya, melainkan keluarganya.</p><p>Pandita Ramabai mengambil ilmu yang semestinya membuatnya terkenal, lalu memakainya, sampai habis, untuk para janda dan anak yatim piatu yang tidak mau ditolong orang lain.</p>",
+  "word_count": 347
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "id"
+  ],
+  "order": 5,
+  "title": "Corrie ten Boom: Tukang Jam yang Menyembunyikan Orang-orang yang Diburu",
+  "body_html": "<p>Corrie ten Boom tinggal di atas toko jam milik keluarganya di Belanda. Di sana ayahnya memperbaiki jam dan mengajarinya keterampilan itu. Keluarga ten Boom adalah orang-orang yang pendiam dan baik hati, yang mengasihi Allah dan mengasihi sesama mereka — dan pada suatu hari kasih itu diuji dengan sangat berat.</p><p>Tentara-tentara telah menyerbu masuk ke Belanda, dipimpin oleh orang-orang yang memburu orang Yahudi untuk dipenjarakan dan dibunuh, hanya karena mereka orang Yahudi. Ketika keluarga-keluarga Yahudi yang ketakutan datang mengetuk pintu toko jam itu, keluarga ten Boom tidak mengusir mereka. Mereka menerima dan menyembunyikan mereka.</p><p>Para penolong Corrie yang berani membangun sebuah kamar rahasia di balik dinding kamar tidurnya sendiri — begitu cerdik sehingga tidak ada yang bisa tahu bahwa kamar itu ada di sana. Ketika tentara datang menggeledah, keluarga-keluarga yang bersembunyi itu menyelinap melalui sebuah pintu kecil dan berdiri diam di ruang sempit itu sampai bahaya berlalu. Dengan cara ini keluarga ten Boom menyelamatkan banyak nyawa.</p><p>Tetapi pada suatu hari mereka dikhianati. Tentara menangkap seluruh keluarga itu dan mengirim Corrie dan kakaknya, Betsie, ke sebuah kamp tahanan yang mengerikan, tempat yang dingin, penuh kelaparan dan kekejaman. Bahkan di sana kedua kakak-beradik itu menceritakan kasih Allah kepada para tahanan lain, dan Betsie terus berkata bahwa tidak ada lubang yang begitu dalam sehingga kasih Allah tidak lebih dalam lagi. Betsie meninggal di kamp itu. Corrie tetap hidup, dan dibebaskan.</p><p>Setelah perang, Corrie berkeliling dunia menceritakan kisahnya. Bagian yang paling sulit datang ketika ia bertemu muka dengan muka dengan salah seorang penjaga kejam dari kamp itu — yang sekarang menyesali perbuatannya dan mengulurkan tangannya. Seluruh dirinya ingin berpaling. Tetapi ia ingat bahwa Allah telah mengampuninya, dan ia berdoa memohon kekuatan untuk mengampuni orang itu — lalu ia menjabat tangannya. Corrie ten Boom menghabiskan sisa hidupnya yang panjang untuk mengajar dunia bahwa tidak ada seorang pun yang tidak dapat diampuni Allah, dan tidak ada luka yang tidak dapat disembuhkan oleh kasih-Nya.</p>",
+  "word_count": 316
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "id"
+  ],
+  "order": 6,
+  "title": "Eric Liddell: Pelari yang Tidak Mau Berlari pada Hari Minggu",
+  "body_html": "<p>Eric Liddell lahir di Tiongkok, tempat orang tuanya pergi untuk memberi tahu orang-orang tentang Yesus, dan ia tumbuh menjadi pelari tercepat di seluruh Skotlandia. Kata orang, kalau ia berlomba, ia berlari dengan kepala tertengadah dan wajah terangkat ke langit, seolah-olah ia berlari karena sukacita semata. Eric percaya bahwa kecepatannya adalah karunia dari Allah, dan ia senang memakainya.</p><p>Pada tahun 1924 Eric terpilih untuk mewakili negaranya di Olimpiade, dan semua orang yakin ia akan menang dalam lomba lari seratus meter. Lalu jadwal perlombaan diumumkan, dan hati Eric pun ciut: lombanya akan diadakan pada hari Minggu. Eric percaya bahwa hari Minggu adalah hari Tuhan, hari untuk beristirahat dan beribadah, dan ia memutuskan bahwa ia tidak akan berlari pada hari itu — bahkan demi medali emas Olimpiade sekalipun.</p><p>Orang-orang marah. Surat-surat kabar menyebutnya bodoh. Seluruh negeri mendesaknya untuk berubah pikiran. Tetapi Eric tidak mau. Maka ia malah berlatih untuk lomba lain yang lebih jauh, empat ratus meter, yang bukan keahliannya dan yang tidak diharapkan siapa pun akan ia menangkan.</p><p>Pada hari perlombaan itu, seseorang menyelipkan sepucuk surat ke tangan Eric. Isinya mengatakan bahwa Allah menghormati orang yang menghormati Dia. Eric berlari seolah-olah kakinya bersayap — dan ia bukan hanya memenangkan medali emas, ia juga mencetak rekor Olimpiade yang baru. Pemuda yang melepaskan lomba terbaiknya itu telah diberi lomba yang lebih baik.</p><p>Tetapi hal yang paling mengejutkan terjadi sesudahnya. Pada puncak ketenarannya, ketika ia bisa mendapatkan apa saja, Eric melepaskan semuanya dan kembali ke Tiongkok untuk melayani sebagai misionaris dan guru. Bertahun-tahun kemudian, pada masa sebuah perang besar, ia dikurung di sebuah kamp tahanan yang penuh sesak. Di sana ia menjadi sahabat dan penolong semua orang: ia mengajari anak-anak berbagai permainan dan pelajaran, menggendong orang-orang yang sakit, dan memberikan jatah makanannya sendiri yang sedikit itu. Ia meninggal di kamp itu, kelelahan karena merawat orang lain, dan seisi kamp berkabung untuknya. Eric Liddell telah berlari dalam perlombaannya yang terakhir dan terbaik — bukan demi medali, melainkan demi kasih kepada Allah dan kepada semua orang di sekitarnya.</p>",
+  "word_count": 331
+ }
+}
+]

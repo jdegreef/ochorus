@@ -1,0 +1,136 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "brave-for-god-3",
+  "language": "id",
+  "title": "Berani bagi Allah: Buku Ketiga",
+  "subtitle": "Enam orang lagi yang mengikut Yesus ke seluruh dunia",
+  "cover_title": "Berani bagi Allah",
+  "description": "Enam kisah nyata lagi tentang iman, diceritakan dengan sederhana untuk pembaca muda: seorang laki-laki yang menyembunyikan Alkitab di dalam bantal untuk menyelamatkannya; seorang istri dan seorang saudari yang pergi tinggal di tengah orang-orang yang telah membunuh laki-laki yang mereka kasihi; seorang pertapa bertelanjang kaki yang menyeberangi Himalaya demi Yesus; seorang wanita yang memenangkan hati anak-anak Tiongkok dengan kue-kue; seorang dokter yang memercayai Allah dalam kegelapan; dan seorang laki-laki yang menyalakan api di Afrika Timur. Buku ketiga dari Berani bagi Allah.",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Apa itu Berani bagi Allah: Buku Ketiga?",
+    "answer": "Ini adalah buku ketiga dari Berani bagi Allah, kisah-kisah nyata tentang iman yang diceritakan dengan sederhana untuk pembaca muda. Keenam kisahnya bercerita tentang Adoniram Judson, Jim dan Elisabeth Elliot, Sundar Singh, Lottie Moon, Helen Roseveare, dan Simeon Nsibambi, orang-orang yang memercayai Allah di tengah bahaya, kehilangan, dan kesulitan."
+   },
+   {
+    "question": "Bagaimana sebuah bantal menyelamatkan Alkitab?",
+    "answer": "Adoniram Judson berlayar dari Amerika ke Burma pada tahun 1812 dan bertahun-tahun menerjemahkan seluruh Alkitab ke dalam bahasa Burma. Ketika perang pecah, ia dijebloskan ke penjara, dan lembaran-lembaran yang sangat berharga itu terancam. Istrinya, Ann, menjahit lembaran-lembaran itu ke dalam sebuah bantal yang keras dan benjol-benjol, lalu membawanya kepadanya. Para penjaga tidak memedulikan bantal jelek itu, sehingga setiap malam ia tidur di atas Alkitab itu, dan Alkitab itu pun selamat."
+   },
+   {
+    "question": "Apa yang terjadi pada Jim dan Elisabeth Elliot?",
+    "answer": "Jim Elliot dan empat sahabatnya ingin agar suku Waorani di hutan-hutan Ekuador mendengar tentang Yesus. Pada tahun 1956 kelima laki-laki itu dibunuh dengan tombak di sebuah gosong pasir. Bagi dunia, itu tampak seperti kesia-siaan yang tragis. Tetapi Elisabeth Elliot, bersama saudari dari salah seorang laki-laki lainnya, kemudian pergi tinggal di tengah orang-orang yang telah membunuh mereka, dan banyak dari mereka menjadi pengikut Yesus."
+   },
+   {
+    "question": "Siapakah Sundar Singh?",
+    "answer": "Sundar Singh adalah seorang pertapa dari India yang mengikut Yesus setelah Kristus menampakkan diri kepadanya. Ia berjalan tanpa alas kaki menyeberangi Himalaya ke Tibet, negeri yang berbahaya bagi seorang Kristen, tempat ia dipukuli dan pernah ditinggalkan karena disangka sudah mati. Orang menyebutnya rasul berkaki berdarah. Pada tahun 1929 ia sekali lagi berangkat ke Tibet dan tidak pernah terlihat lagi."
+   },
+   {
+    "question": "Bagaimana kisah Lottie Moon dan Helen Roseveare?",
+    "answer": "Lottie Moon pergi ke Tiongkok dan memenangkan hati anak-anak dengan sepiring kue, dan ia memberikan segala yang dimilikinya bagi orang-orang yang ia kasihi; orang Kristen masih mengenangnya setiap Natal. Helen Roseveare adalah seorang dokter Inggris yang sangat cerdas yang pergi ke Kongo, ditawan dan diperlakukan dengan kejam selama sebuah pemberontakan yang penuh kekerasan, lalu, setelah dibebaskan dan beristirahat, memilih untuk kembali supaya dapat terus menyembuhkan orang dan melatih dokter-dokter Afrika."
+   },
+   {
+    "question": "Siapakah Simeon Nsibambi?",
+    "answer": "Simeon Nsibambi adalah seorang laki-laki Uganda yang api kasihnya kepada Allah menular kepada orang lain. Mereka tertular api itu darinya dan meneruskannya dari desa ke desa dan dari negeri ke negeri. Api itu menjadi Kebangunan Rohani Afrika Timur yang besar, yang melanda Uganda, Rwanda, Kenya, dan Tanzania serta mengubah ratusan ribu kehidupan."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Sebuah karya asli Ochorus (Ochorus Original), ditulis untuk pembaca muda, bebas dibaca dan dibagikan. Kisah-kisahnya benar; cara penceritaannya adalah milik kami sendiri. Kutipan Kitab Suci dalam edisi ini diambil dari Open Word Bible (OWB), edisi Balanced (domain publik, CC0).",
+  "cover_url": "/covers/art/brave-for-god-3.jpg",
+  "pdf_url": "",
+  "cover_color": "#5a3f7a",
+  "series": [
+   "brave-for-god"
+  ],
+  "series_position": 3,
+  "sort_order": 73,
+  "is_published": true,
+  "created_at": "2026-12-05T12:00:00Z",
+  "updated_at": "2026-12-05T12:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "id"
+  ],
+  "order": 1,
+  "title": "Adoniram Judson: Orang yang Menyembunyikan Alkitab di dalam Bantal",
+  "body_html": "<p>Adoniram Judson adalah salah satu orang Amerika yang paling pertama berlayar mengarungi dunia sebagai misionaris. Pada tahun 1812 ia dan istrinya yang masih muda, Ann, berangkat ke Burma, sebuah negeri jauh di Asia tempat hampir tidak ada orang yang pernah mendengar tentang Yesus. Itu tindakan yang berani dan sepi; tidak ada seorang pun yang pernah menunjukkan kepada mereka bagaimana caranya.</p><p>Hidup di Burma itu berat. Bahasanya sulit, cuacanya berat, dan selama enam tahun yang panjang Adoniram berkhotbah, mengajar, dan menunggu sebelum ada satu saja orang Burma yang percaya. Tetapi di atas segalanya, Adoniram sudah bertekad melakukan satu tugas yang sangat besar: menerjemahkan seluruh Alkitab ke dalam bahasa Burma, supaya orang-orang dapat membaca firman Allah sendiri. Tahun demi tahun ia mengerjakannya, halaman demi halaman.</p><p>Lalu pecahlah perang antara Burma dan Inggris, dan karena Adoniram orang asing, para penguasa yang ketakutan menjebloskannya ke dalam penjara yang mengerikan. Ia dirantai dan dikurung dalam panas dan gelap selama hampir dua tahun, tanpa tahu apakah ia akan pernah keluar hidup-hidup.</p><p>Di tengah semua penderitaan itu, ada satu kekhawatiran yang lebih menggerogoti hatinya daripada yang lain. Terjemahan Alkitabnya — hasil kerja keras bertahun-tahun yang sangat berharga — tersembunyi di rumah, dan kalau sampai ditemukan lalu dimusnahkan, terjemahan itu tidak akan pernah bisa diganti. Istrinya, Ann, mendapat sebuah rencana yang cerdik dan berani. Ia menjahit tumpukan besar kertas itu ke dalam sebuah bantal yang keras dan benjol-benjol, lalu membawanya ke penjara supaya Adoniram bisa meletakkan kepalanya di atasnya. Para penjaga yang kasar, yang menginginkan barang yang empuk dan bagus, mencibir bantal yang jelek dan tidak nyaman itu dan membiarkannya saja — maka malam demi malam Adoniram tidur di atas Alkitab itu, dan Alkitab itu pun selamat.</p><p>Akhirnya perang berakhir dan Adoniram dibebaskan. Meskipun lelah dan berduka — sebab Ann yang setia tidak lama kemudian meninggal — ia tetap menyelesaikan pekerjaan itu. Ia memberikan seluruh Alkitab kepada rakyat Burma dalam bahasa mereka sendiri, dan Alkitab itu masih dibaca di sana sampai hari ini. Adoniram Judson telah belajar bahwa pekerjaan Allah layak untuk ditunggu, layak untuk diperjuangkan dengan penderitaan, dan layak untuk dijaga — bahkan di dalam sebuah bantal yang jelek.</p>",
+  "word_count": 352
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "id"
+  ],
+  "order": 2,
+  "title": "Jim dan Elisabeth Elliot: Mereka yang Kembali",
+  "body_html": "<p>Jauh di dalam hutan-hutan Ekuador, di Amerika Selatan, hiduplah suku yang disebut Waorani. Mereka hampir tidak pernah berhubungan dengan dunia luar, dan mereka membunuh orang asing yang datang mendekat. Jim Elliot dan empat sahabatnya percaya bahwa orang-orang ini pun harus mendapat kesempatan untuk mendengar bahwa Allah mengasihi mereka. Jadi para pemuda itu mempelajari sebanyak mungkin, menjatuhkan hadiah-hadiah dari sebuah pesawat kecil untuk menjalin persahabatan, dan akhirnya mendarat di sebuah tepi sungai berpasir untuk bertemu muka dengan mereka.</p><p>Selama beberapa hari semuanya berjalan baik. Lalu, pada suatu sore di tahun 1956, kelima laki-laki itu diserang dan dibunuh dengan tombak di gosong pasir yang sepi itu. Bagi dunia yang menyaksikannya, itu tampak seperti kesia-siaan yang total dan tragis — lima pemuda yang baik mati, dan tidak ada hasil apa pun. Jim pernah menulis kata-kata yang tidak pernah dilupakan sahabat-sahabatnya: bukanlah orang bodoh dia yang memberikan apa yang tidak dapat ia pertahankan untuk memperoleh apa yang tidak dapat hilang darinya.</p><p>Lalu datanglah bagian yang tidak pernah terbayangkan oleh siapa pun. Bukannya menyerah dalam kemarahan dan duka, istri Jim, Elisabeth, bersama saudari dari salah seorang laki-laki lainnya, memutuskan untuk pergi dan tinggal di tengah orang-orang yang telah membunuh orang-orang yang mereka kasihi.</p><p>Mereka berjalan masuk ke hutan dan tinggal bersama suku Waorani. Mereka mempelajari bahasa mereka yang sulit. Mereka merawat orang sakit, menggendong bayi-bayi, dan hidup sebagai sahabat dan tetangga — setiap hari duduk di samping laki-laki yang dulu melemparkan tombak-tombak itu. Perlahan-lahan, ketika orang Waorani melihat kebaikan yang begitu menakjubkan ini, mereka mulai bertanya mengapa. Dan banyak dari mereka, termasuk beberapa dari para pembunuh itu sendiri, menjadi pengikut Yesus, dan menjadi saudara bagi keluarga-keluarga yang telah mereka lukai.</p><p>Orang-orang yang tampaknya paling sulit dijangkau akhirnya terjangkau — bukan dengan kekerasan, dan bukan dengan balas dendam, melainkan karena dua orang wanita memilih untuk kembali dengan pengampunan dan kasih. Itulah hal yang diyakini Jim layak dibayar dengan nyawanya.</p>",
+  "word_count": 313
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "id"
+  ],
+  "order": 3,
+  "title": "Sundar Singh: Pertapa yang Mengikut Yesus",
+  "body_html": "<p>Sundar Singh dibesarkan dalam sebuah keluarga Sikh di India bagian utara. Ia anak yang serius, yang terus-menerus mencari Allah tetapi tidak dapat menemukan damai. Ia menjadi begitu marah dan tidak bahagia sampai pada suatu hari ia melakukan hal yang mengejutkan — ia membakar sebuah Alkitab. Namun jauh di dalam hatinya, ia tetap sangat ingin mengenal Allah, begitu inginnya sampai ia memutuskan bahwa jika Allah tidak menyatakan diri-Nya, hidup ini tidak ada gunanya.</p><p>Pada suatu pagi buta, di tengah keputusasaannya, Sundar berdoa untuk terakhir kalinya — dan ia melihat Yesus, hidup, penuh kasih, berbicara kepadanya. Sejak saat itu Sundar menjadi milik Yesus, dan tidak ada yang dapat menggoyahkannya, bahkan ketika keluarganya sendiri mengusirnya dan, menurut keyakinannya, mencoba meracuninya karena hal itu.</p><p>Sundar memutuskan untuk melayani Yesus dengan cara yang dapat dipahami oleh bangsanya sendiri. Di India, seorang <em>sadhu</em> adalah pertapa suci yang meninggalkan uang dan kenyamanan lalu mengembara dari tempat ke tempat untuk mencari Allah. Maka Sundar menjadi seorang sadhu bagi Yesus. Ia mengenakan jubah sederhana berwarna kunyit, hampir tidak memiliki apa-apa, dan berjalan tanpa alas kaki dari ujung ke ujung India, menceritakan kepada setiap orang yang ditemuinya tentang Juruselamat yang telah dilihatnya.</p><p>Ia tidak berhenti di India. Sundar mendaki tinggi ke pegunungan Himalaya yang membekukan, pegunungan tertinggi di dunia, dan menyeberang ke Tibet, negeri yang tertutup dan berbahaya bagi seorang Kristen, tempat ia dipukuli dan pernah ditinggalkan karena disangka sudah mati. Kakinya sering luka dan berdarah karena jalan-jalan yang berbatu, dan orang-orang mulai menyebutnya “rasul berkaki berdarah.”</p><p>Pada tahun 1929, meskipun sedang sakit dan lelah, Sundar sekali lagi berangkat ke pegunungan Tibet untuk membawa kabar baik kepada orang-orang yang belum pernah mendengarnya. Ia mendaki ke celah-celah gunung yang tinggi — dan tidak pernah terlihat lagi. Tidak ada yang tahu pasti apa yang terjadi padanya. Tetapi di seluruh India dan di pegunungan itu, orang-orang mengenang pertapa bertelanjang kaki yang telah meninggalkan segalanya untuk mengikut Yesus, dan yang mau pergi ke mana saja, betapa pun sulitnya, untuk bercerita tentang Dia.</p>",
+  "word_count": 328
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "id"
+  ],
+  "order": 4,
+  "title": "Lottie Moon: Wanita Kue dari Tiongkok",
+  "body_html": "<p>Lottie Moon adalah seorang wanita yang mungil — tingginya hampir tidak sampai satu setengah meter — tetapi ia memiliki salah satu hati yang paling besar dan pikiran yang paling tajam pada zamannya. Ia termasuk wanita pertama di wilayah Selatan Amerika yang meraih gelar sarjana penuh, pada masa ketika kebanyakan orang menganggap anak perempuan tidak memerlukannya. Ia bisa saja melakukan apa pun yang ia mau. Ia memilih pergi ke Tiongkok.</p><p>Ketika Lottie tiba di kota kecilnya di Tiongkok, anak-anak malu-malu terhadap wanita asing yang aneh itu dan lari menjauh darinya. Maka Lottie mendapat sebuah gagasan yang lezat. Ia masuk ke dapurnya yang kecil dan memanggang berloyang-loyang kue teh yang manis dan kue kering, lalu menawarkannya kepada anak-anak. Tak lama kemudian anak-anak itu sama sekali tidak lari menjauh lagi — mereka malah berlari ke arahnya, dan ibu-ibu mereka pun ikut datang, dan sambil menikmati kue-kue itu Lottie menceritakan kepada mereka semua betapa Allah mengasihi mereka.</p><p>Lottie tinggal di Tiongkok hampir empat puluh tahun. Ia belajar berpakaian, berbicara, dan memasak seperti orang-orang di sekitarnya, sampai ia tidak lagi merasa seperti orang asing, melainkan seperti salah satu dari mereka. Ia mengasihi orang Tionghoa seperti keluarganya sendiri, dan mereka pun mengasihinya.</p><p>Lalu datanglah bencana kelaparan yang mengerikan, dan orang-orang di sekeliling Lottie mulai kelaparan. Lottie tidak tahan melihatnya. Ia memberikan makanannya. Ia memberikan uangnya. Ia terus memberi dan memberi sampai hampir tidak ada yang tersisa untuk dirinya sendiri. Ia menjadi makin kurus dan lemah, sebab ia tidak mau makan sementara tetangga-tetangganya tidak punya apa-apa.</p><p>Ketika orang lain menyadari betapa sedikitnya yang ia sisakan untuk dirinya sendiri, Lottie sudah sangat lemah. Ia meninggal pada tahun 1912 di atas kapal yang membawanya pulang untuk beristirahat, setelah benar-benar memberikan segala yang dimilikinya bagi orang-orang yang ia kasihi. Sampai hari ini orang Kristen mengenang Lottie Moon setiap Natal — wanita mungil dengan sepiring kue yang menyerahkan seluruh dirinya bagi Tiongkok.</p>",
+  "word_count": 311
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "id"
+  ],
+  "order": 5,
+  "title": "Helen Roseveare: Dokter yang Memercayai Allah dalam Kegelapan",
+  "body_html": "<p>Helen Roseveare adalah seorang dokter muda yang sangat cerdas dari Inggris. Ia bisa saja menjalani hidup yang nyaman dengan mengobati pasien di negerinya sendiri. Tetapi ia malah mengemasi tas dokternya dan pergi ke Kongo, jauh di jantung Afrika, tempat hampir tidak ada dokter sama sekali.</p><p>Di sana Helen bekerja lebih keras daripada yang pernah ia lakukan seumur hidupnya. Ia membangun sebuah rumah sakit dari hampir tidak ada apa-apa. Ia melatih para pemuda dan pemudi Afrika menjadi perawat dan dokter, supaya pelayanan penyembuhan itu terus berjalan lama setelah ia tiada. Ia merawat ribuan orang sakit yang belum pernah bertemu dokter sebelumnya. Pekerjaan itu sangat melelahkan, tetapi juga indah.</p><p>Lalu sebuah pemberontakan yang penuh kekerasan melanda negeri itu, dan para tentara merebut pos misi tersebut. Helen ditawan dan diperlakukan dengan sangat kejam, dan selama berbulan-bulan ia hidup dalam ketakutan dan kesakitan, tanpa tahu apakah ia akan hidup atau mati. Itulah masa paling gelap dalam hidupnya.</p><p>Namun di dalam kegelapan itu, kata Helen, ia merasa Allah mengajukan sebuah pertanyaan yang tidak pernah ia lupakan. Bukan <em>sanggupkah kamu menanggung penderitaan ini,</em> melainkan sesuatu yang lebih aneh dan lebih lembut: <em>maukah kamu berterima kasih kepada-Ku karena Aku memercayakan hal ini kepadamu, sekalipun Aku tidak pernah memberitahumu alasannya?</em> Pertanyaan itu tidak membuat rasa sakitnya hilang. Tetapi pertanyaan itu mengubah ketakutannya menjadi semacam keberanian yang tenang, karena ia tahu ia tidak sendirian dan tidak dilupakan.</p><p>Ketika akhirnya ia dibebaskan, semua orang mengira Helen akan pulang ke Inggris untuk selamanya, dan tidak seorang pun akan menyalahkannya. Tetapi setelah beristirahat, ia kembali — kembali ke Kongo, untuk terus membangun, menyembuhkan, dan mengajar. Pada tahun-tahun berikutnya ia ikut melatih satu generasi baru dokter dan perawat Afrika, supaya pelayanan penyembuhan itu terus berlangsung untuk seterusnya dan tidak pernah bergantung pada dirinya saja.</p><p>Helen Roseveare menghabiskan sisa hidupnya yang panjang untuk menceritakan kepada orang-orang apa yang telah ia pelajari dalam kegelapan: bahwa Allah menyertai kita pada saat-saat tersulit kita, dan bahwa Dia tidak pernah menyia-nyiakan penderitaan kita ketika kita menyerahkannya ke dalam tangan-Nya.</p>",
+  "word_count": 331
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "id"
+  ],
+  "order": 6,
+  "title": "Simeon Nsibambi: Orang yang Menyalakan Api",
+  "body_html": "<p>Simeon Nsibambi adalah seorang laki-laki yang berada dan terhormat di Uganda, di Afrika Timur. Ia punya pekerjaan yang baik di pemerintahan sebagai petugas kesehatan, pakaian yang bagus, dan rumah yang nyaman. Ia juga sudah rajin pergi ke gereja. Dilihat dari luar, ia memiliki segala sesuatu yang bisa diinginkan seseorang.</p><p>Tetapi Simeon tidak puas. Ada sesuatu di dalam dirinya yang lapar akan Allah, lebih daripada yang pernah ia kenal — iman yang nyata, hidup, dan penuh sukacita, bukan sekadar iman yang terhormat. Ia tidak bisa mengusir perasaan bahwa mengenal Yesus jauh lebih dalam daripada yang sudah ia temukan.</p><p>Pada suatu hari Simeon bertemu dengan seorang dokter muda dari Inggris bernama Joe Church, yang merasakan kelaparan yang persis sama. Kedua laki-laki itu mengasingkan diri selama satu akhir pekan penuh tanpa apa pun kecuali sebuah Alkitab. Mereka membaca, berdoa, dan memohon kepada Allah supaya memenuhi mereka dengan Roh-Nya dan menjadikan mereka sungguh-sungguh baru. Dan Allah menjumpai mereka. Ada sesuatu yang menyala di dalam hati Simeon dan tidak pernah padam lagi.</p><p>Ia tidak dapat menyimpan sukacita itu untuk dirinya sendiri. Simeon meninggalkan pekerjaannya yang bagus dan menyusuri jalan-jalan di Uganda. Ia menghentikan orang kaya dan orang miskin, orang asing dan sahabat, siapa saja yang mau mendengarkan, untuk memberi tahu mereka bahwa mereka pun dapat mengenal Yesus, dibasuh sampai bersih, dan dijadikan baru. Orang-orang menganggap aneh bahwa seseorang mau meninggalkan kedudukan yang baik untuk melakukan hal semacam itu — tetapi mereka tidak bisa membantah sukacita yang terpancar di wajahnya.</p><p>Orang lain tertular api itu dari Simeon, lalu orang-orang lain lagi tertular dari mereka, dan nyala api itu menyebar dari desa ke desa dan dari negeri ke negeri. Api itu menjadi Kebangunan Rohani Afrika Timur yang besar, gelombang kehidupan baru yang melanda Uganda, Rwanda, Kenya, dan Tanzania serta mengubah ratusan ribu kehidupan — dan api itu masih menyala sampai hari ini. Simeon Nsibambi dikenang, dengan sederhana, sebagai orang yang menyalakan api itu.</p>",
+  "word_count": 316
+ }
+}
+]
