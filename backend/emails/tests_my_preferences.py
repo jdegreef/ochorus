@@ -8,7 +8,7 @@ from __future__ import annotations
 import uuid
 
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.utils import timezone
 from rest_framework.test import APIClient
 
@@ -122,3 +122,24 @@ class MyEmailPreferencesTests(TestCase):
         self._remind("switched-off", email=False)
         self._remind("other-language")
         self.assertEqual(self.client.get(URL).json()["plans"], [])
+
+    def _blocked(self) -> str | None:
+        return self.client.get(URL).json()["plan_reminders_blocked"]
+
+    def test_blocked_reasons_in_the_senders_order(self):
+        self.assertIsNone(self._blocked())
+        sub = EmailSubscription.objects.get(profile=self.profile)
+
+        sub.stream_prefs = {"plan_reminders": False}
+        sub.save()
+        self.assertEqual(self._blocked(), "stream")
+
+        with override_settings(EMAIL_LANGUAGES=["fr"]):
+            self.assertEqual(self._blocked(), "language")
+
+        sub.unsubscribed_all = True
+        sub.save()
+        self.assertEqual(self._blocked(), "all")
+
+        sub.suppress("bounce")
+        self.assertEqual(self._blocked(), "suppressed")

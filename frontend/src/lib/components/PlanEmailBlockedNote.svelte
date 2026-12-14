@@ -18,7 +18,6 @@
 	 * purpose.
 	 */
 	const t = i18n.t;
-	const STREAM = 'plan_reminders';
 
 	let prefs = $state<EmailPreferences | null>(null);
 	let busy = $state(false);
@@ -31,19 +30,14 @@
 		}
 	});
 
-	const blocked = $derived.by((): 'suppressed' | 'all' | 'stream' | null => {
-		if (!prefs) return null;
-		if (prefs.suppressed) return 'suppressed';
-		if (prefs.unsubscribed_all) return 'all';
-		const stream = prefs.streams.find((s) => s.key === STREAM);
-		return stream && !stream.enabled ? 'stream' : null;
-	});
+	// The server names the reason, the same checks its sender makes.
+	const blocked = $derived(prefs?.plan_reminders_blocked ?? null);
 
 	async function turnOn() {
 		if (busy) return;
 		busy = true;
 		try {
-			prefs = await saveMyEmailPreferences({ streams: { [STREAM]: true } });
+			prefs = await saveMyEmailPreferences({ streams: { plan_reminders: true } });
 		} catch {
 			/* leave the note up; the reader can try again */
 		} finally {
@@ -56,8 +50,8 @@
 	<p class="basis-full text-small text-warning" role="status" data-testid="plan-email-blocked">
 		{#if blocked === 'suppressed'}
 			{t('plans.emailBlockedSuppressed')}
-		{:else if blocked === 'all'}
-			{t('plans.emailBlockedAll')}
+		{:else if blocked === 'all' || blocked === 'language'}
+			{blocked === 'all' ? t('plans.emailBlockedAll') : t('plans.emailBlockedLanguage')}
 			<a
 				class="font-medium text-accent hover:underline"
 				href="{localizeHref('/settings')}?section=email"

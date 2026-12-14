@@ -405,6 +405,7 @@
   "plans_email_signin": "毎回の読書分をメールで受け取る（無料アカウント）",
   "plans_email_blocked_suppressed": "お使いのアドレスにメールを届けられないため、このリマインダーは届きません。",
   "plans_email_blocked_all": "Ochorus のメールをすべてオフにしているため、このリマインダーは届きません。",
+  "plans_email_blocked_language": "Ochorus はまだお使いの言語でメールを送っていないため、このリマインダーは届きません。メールの言語は別のものを選べます。",
   "plans_email_blocked_settings": "メール設定",
   "plans_email_blocked_stream": "プランのリマインダーメールがメール設定でオフになっています。",
   "plans_email_blocked_turn_on": "オンにする",

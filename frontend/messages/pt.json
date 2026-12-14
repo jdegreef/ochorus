@@ -405,6 +405,7 @@
   "plans_email_signin": "Receba cada leitura por e-mail (conta gratuita)",
   "plans_email_blocked_suppressed": "Não conseguimos entregar e-mails no seu endereço, por isso estes lembretes não chegarão.",
   "plans_email_blocked_all": "Você desativou todos os e-mails da Ochorus, por isso estes lembretes não chegarão.",
+  "plans_email_blocked_language": "A Ochorus ainda não envia e-mails no seu idioma, por isso estes lembretes não chegarão. Você pode escolher outro idioma para os e-mails.",
   "plans_email_blocked_settings": "Configurações de e-mail",
   "plans_email_blocked_stream": "Os e-mails de lembrete de planos estão desativados nas suas configurações de e-mail.",
   "plans_email_blocked_turn_on": "Ativá-los",

@@ -405,6 +405,7 @@
   "plans_email_signin": "Get each reading by email (free account)",
   "plans_email_blocked_suppressed": "We can’t deliver email to your address, so these reminders won’t arrive.",
   "plans_email_blocked_all": "You’ve turned off all Ochorus email, so these reminders won’t arrive.",
+  "plans_email_blocked_language": "Ochorus doesn’t send email in your language yet, so these reminders won’t arrive. You can choose another email language.",
   "plans_email_blocked_settings": "Email settings",
   "plans_email_blocked_stream": "Plan reminder emails are turned off in your email settings.",
   "plans_email_blocked_turn_on": "Turn them on",

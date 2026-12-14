@@ -405,6 +405,7 @@
   "plans_email_signin": "Funa buli kusoma ku email (akawunti ey’obwereere)",
   "plans_email_blocked_suppressed": "Tetusobola kutuusa email ku ndagiriro yo, n’olwekyo ebijjukizo bino tebijja kutuuka.",
   "plans_email_blocked_all": "Oziise email zonna eza Ochorus, n’olwekyo ebijjukizo bino tebijja kutuuka.",
+  "plans_email_blocked_language": "Ochorus tennaba kuweereza email mu lulimi lwo, n’olwekyo ebijjukizo bino tebijja kutuuka. Osobola okulonda olulimi olulala olwa email.",
   "plans_email_blocked_settings": "Entegeka za email",
   "plans_email_blocked_stream": "Email z’ebijjukizo bya pulaani ziziikiddwa mu ntegeka zo eza email.",
   "plans_email_blocked_turn_on": "Ziyake",

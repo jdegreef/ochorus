@@ -405,6 +405,7 @@
   "plans_email_signin": "Recevoir chaque lecture par e-mail (compte gratuit)",
   "plans_email_blocked_suppressed": "Nous ne pouvons pas distribuer d’e-mails à votre adresse : ces rappels n’arriveront donc pas.",
   "plans_email_blocked_all": "Vous avez désactivé tous les e-mails d’Ochorus : ces rappels n’arriveront donc pas.",
+  "plans_email_blocked_language": "Ochorus n’envoie pas encore d’e-mails dans votre langue : ces rappels n’arriveront donc pas. Vous pouvez choisir une autre langue pour les e-mails.",
   "plans_email_blocked_settings": "Réglages des e-mails",
   "plans_email_blocked_stream": "Les e-mails de rappel des plans sont désactivés dans vos réglages d’e-mail.",
   "plans_email_blocked_turn_on": "Les activer",

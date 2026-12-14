@@ -2756,6 +2756,8 @@ export interface EmailPreferences {
 	suppressed: boolean;
 	/** Signed-in only: the plans that send this reader reminders, newest first. */
 	plans?: EmailReminderPlan[];
+	/** Signed-in only: why no plan reminder can reach this reader, or null. */
+	plan_reminders_blocked?: 'suppressed' | 'all' | 'language' | 'stream' | null;
 }
 
 export interface EmailReminderPlan {

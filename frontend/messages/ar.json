@@ -405,6 +405,7 @@
   "plans_email_signin": "استلم كل قراءة بالبريد (حساب مجاني)",
   "plans_email_blocked_suppressed": "لا يمكننا توصيل البريد إلى عنوانك، لذلك لن تصل هذه التذكيرات.",
   "plans_email_blocked_all": "لقد أوقفت كل رسائل Ochorus، لذلك لن تصل هذه التذكيرات.",
+  "plans_email_blocked_language": "لا يرسل Ochorus رسائل بلغتك بعد، لذلك لن تصل هذه التذكيرات. يمكنك اختيار لغة أخرى للبريد.",
   "plans_email_blocked_settings": "إعدادات البريد",
   "plans_email_blocked_stream": "رسائل تذكير الخطط متوقفة في إعدادات بريدك الإلكتروني.",
   "plans_email_blocked_turn_on": "تفعيلها",

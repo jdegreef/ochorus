@@ -89,10 +89,9 @@
 				<input type="time" value={time} onchange={(e) => setTime(e.currentTarget.value)} class="field" />
 			</label>
 		</div>
-		{#if prefs.email && auth.initialized}
-			<PlanEmailBlockedNote />
-		{/if}
-		{#if !prefs.email}
+		{#if prefs.email}
+			{#if auth.initialized}<PlanEmailBlockedNote />{/if}
+		{:else}
 			<!-- Or a calendar reminder: the plan page's calendar view makes them. -->
 			<div class="ask-row">
 				<a class="text-small" href={planCalendarHref(slug)}>{t('plans.remindCalendar')}</a>

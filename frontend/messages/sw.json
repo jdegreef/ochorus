@@ -405,6 +405,7 @@
   "plans_email_signin": "Pokea kila somo kwa barua pepe (akaunti ya bure)",
   "plans_email_blocked_suppressed": "Hatuwezi kufikisha barua pepe kwenye anwani yako, kwa hiyo vikumbusho hivi havitafika.",
   "plans_email_blocked_all": "Umezima barua pepe zote za Ochorus, kwa hiyo vikumbusho hivi havitafika.",
+  "plans_email_blocked_language": "Ochorus bado haitumi barua pepe kwa lugha yako, kwa hiyo vikumbusho hivi havitafika. Unaweza kuchagua lugha nyingine ya barua pepe.",
   "plans_email_blocked_settings": "Mipangilio ya barua pepe",
   "plans_email_blocked_stream": "Barua pepe za vikumbusho vya mpango zimezimwa katika mipangilio yako ya barua pepe.",
   "plans_email_blocked_turn_on": "Ziwashe",

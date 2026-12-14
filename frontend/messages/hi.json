@@ -405,6 +405,7 @@
   "plans_email_signin": "हर पाठ ईमेल से पाएँ (मुफ़्त खाता)",
   "plans_email_blocked_suppressed": "हम आपके पते पर ईमेल नहीं पहुँचा सकते, इसलिए ये अनुस्मारक नहीं पहुँचेंगे।",
   "plans_email_blocked_all": "आपने Ochorus के सभी ईमेल बंद कर दिए हैं, इसलिए ये अनुस्मारक नहीं पहुँचेंगे।",
+  "plans_email_blocked_language": "Ochorus अभी आपकी भाषा में ईमेल नहीं भेजता, इसलिए ये अनुस्मारक नहीं पहुँचेंगे। आप ईमेल के लिए कोई दूसरी भाषा चुन सकते हैं।",
   "plans_email_blocked_settings": "ईमेल सेटिंग्स",
   "plans_email_blocked_stream": "योजना अनुस्मारक ईमेल आपकी ईमेल सेटिंग्स में बंद हैं।",
   "plans_email_blocked_turn_on": "इन्हें चालू करें",

@@ -16,17 +16,14 @@ vi.mock('$lib/library-public', () => api);
 
 const { default: PlanEmailBlockedNote } = await import('./PlanEmailBlockedNote.svelte');
 
-function prefs(over: Partial<EmailPreferences> = {}, planReminders = true): EmailPreferences {
+function prefs(blocked: EmailPreferences['plan_reminders_blocked'] = null): EmailPreferences {
 	return {
-		streams: [
-			{ key: 'onboarding', label: 'Onboarding', description: '', enabled: true },
-			{ key: 'plan_reminders', label: 'Plan reminders', description: '', enabled: planReminders }
-		],
+		streams: [],
 		locales: [],
 		email_locale: '',
-		unsubscribed_all: false,
-		suppressed: false,
-		...over
+		unsubscribed_all: blocked === 'all',
+		suppressed: blocked === 'suppressed',
+		plan_reminders_blocked: blocked
 	};
 }
 
@@ -67,7 +64,7 @@ describe('PlanEmailBlockedNote', () => {
 	});
 
 	it('plan reminders off: offers to turn them back on, and hides once on', async () => {
-		api.getMyEmailPreferences.mockResolvedValue(prefs({}, false));
+		api.getMyEmailPreferences.mockResolvedValue(prefs('stream'));
 		api.saveMyEmailPreferences.mockResolvedValue(prefs());
 		await render();
 		const button = note()!.querySelector('button')!;
@@ -81,16 +78,20 @@ describe('PlanEmailBlockedNote', () => {
 	});
 
 	it('all email off: links to Settings → Email, with no button', async () => {
-		api.getMyEmailPreferences.mockResolvedValue(prefs({ unsubscribed_all: true }));
+		api.getMyEmailPreferences.mockResolvedValue(prefs('all'));
 		await render();
 		expect(note()!.querySelector('a')!.getAttribute('href')).toContain('section=email');
 		expect(note()!.querySelector('button')).toBeNull();
 	});
 
+	it('email language not open: links to Settings → Email to pick another', async () => {
+		api.getMyEmailPreferences.mockResolvedValue(prefs('language'));
+		await render();
+		expect(note()!.querySelector('a')!.getAttribute('href')).toContain('section=email');
+	});
+
 	it('address blocked: explains, and offers nothing to press', async () => {
-		api.getMyEmailPreferences.mockResolvedValue(
-			prefs({ suppressed: true, unsubscribed_all: true })
-		);
+		api.getMyEmailPreferences.mockResolvedValue(prefs('suppressed'));
 		await render();
 		expect(note()).not.toBeNull();
 		expect(note()!.querySelector('a, button')).toBeNull();

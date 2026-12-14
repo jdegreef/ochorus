@@ -405,6 +405,7 @@
   "plans_email_signin": "እያንዳንዱን ንባብ በኢሜይል ያግኙ (ነፃ መለያ)",
   "plans_email_blocked_suppressed": "ወደ አድራሻዎ ኢሜይል ማድረስ አንችልም፤ ስለዚህ እነዚህ ማስታወሻዎች አይደርሱም።",
   "plans_email_blocked_all": "ሁሉንም የOchorus ኢሜይሎች አጥፍተዋል፤ ስለዚህ እነዚህ ማስታወሻዎች አይደርሱም።",
+  "plans_email_blocked_language": "Ochorus በቋንቋዎ ገና ኢሜይል አይልክም፤ ስለዚህ እነዚህ ማስታወሻዎች አይደርሱም። ሌላ የኢሜይል ቋንቋ መምረጥ ይችላሉ።",
   "plans_email_blocked_settings": "የኢሜይል ቅንብሮች",
   "plans_email_blocked_stream": "የዕቅድ ማስታወሻ ኢሜይሎች በኢሜይል ቅንብሮችዎ ውስጥ ጠፍተዋል።",
   "plans_email_blocked_turn_on": "ያብሯቸው",

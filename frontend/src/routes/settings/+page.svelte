@@ -56,12 +56,7 @@
 	];
 	// The active section lives in the URL (?section=…) so it survives the full
 	// reload a language change triggers, and so it's shareable/back-navigable.
-	const isSection = (s: string | null): s is Section =>
-		s === 'profile' ||
-		s === 'reading' ||
-		s === 'appearance' ||
-		s === 'activity' ||
-		s === 'email';
+	const isSection = (s: string | null): s is Section => SECTIONS.some((x) => x.id === s);
 	const initial = $page.url.searchParams.get('section');
 	let section = $state<Section>(isSection(initial) ? initial : 'profile');
 

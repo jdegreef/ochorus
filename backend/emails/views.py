@@ -36,6 +36,9 @@ from .models import (
 from .resend_client import verify_webhook
 from .streams import LIVE_STREAM_KEYS, LIVE_STREAMS
 
+#: The stream a plan's reminder emails belong to (emails/streams.py).
+PLAN_REMINDERS = "plan_reminders"
+
 logger = logging.getLogger(__name__)
 
 _VALID_EVENTS = {e.value for e in EventType}
@@ -276,46 +279,33 @@ def preferences_state(subscription: EmailSubscription, live: list[str]) -> dict:
 
 
 def reminder_plans(profile) -> list[dict]:
-    """The plans this reader has asked to be emailed about, newest start first.
+    """The plans that send this reader reminders, as Settings → Email lists them."""
+    from .plan_reminders import reminding_plans
 
-    A plan counts when its email switch is on with a time, it has been started,
-    and it isn't finished — the same plans ``plan_reminders`` would mail. Each
-    is named in the reader's reading language; a plan with no edition there is
-    left out, as the reminder itself would be (no English fallback)."""
-    from library.models import Plan
-    from reading.models import PlanProgress, PlanSchedule
+    return [
+        {"slug": r.plan.slug, "title": r.plan.title, "remind_at": r.schedule.remind_at}
+        for r in reminding_plans(profile)
+    ]
 
-    times = dict(
-        PlanSchedule.objects.filter(profile=profile, email_reminder=True)
-        .exclude(remind_at="")
-        .values_list("plan_slug", "remind_at")
-    )
-    if not times:
-        return []
-    lang = (profile.locale or "en").split("-")[0]
-    progress = list(
-        PlanProgress.objects.filter(profile=profile, plan_slug__in=times).order_by(
-            "-started_at"
-        )
-    )
-    plans = {
-        p.slug: p
-        for p in Plan.objects.filter(
-            slug__in=[p.plan_slug for p in progress], language=lang, is_published=True
-        ).prefetch_related("days")
-    }
-    out = []
-    for p in progress:
-        plan = plans.get(p.plan_slug)
-        if plan is None:
-            continue
-        done = set(p.done or [])
-        if all(d.day in done for d in plan.days.all()):
-            continue  # finished: no more reminders
-        out.append(
-            {"slug": plan.slug, "title": plan.title, "remind_at": times[plan.slug]}
-        )
-    return out
+
+def plan_reminders_blocked(subscription: EmailSubscription) -> str | None:
+    """Why no plan reminder can reach this reader, or ``None`` if one can.
+
+    The reasons ``wants_stream("plan_reminders")`` says no, in the order it
+    checks them, named for the warning under a plan's email switch: the address
+    is suppressed, all email is off, email in their language isn't open yet, or
+    the plan-reminder stream itself is off."""
+    from .sending import language_open
+
+    if subscription.is_suppressed:
+        return "suppressed"
+    if subscription.unsubscribed_all:
+        return "all"
+    if not language_open(subscription):
+        return "language"
+    if not subscription.wants_stream(PLAN_REMINDERS):
+        return "stream"
+    return None
 
 
 class MyEmailPreferencesView(APIView):
@@ -324,8 +314,9 @@ class MyEmailPreferencesView(APIView):
     The same state and the same writes as :class:`EmailPreferencesView`, found
     by the reader's account instead of an email token — one subscription row
     behind both, so a change in either shows in the other. Created with the
-    opt-out defaults if the reader has never been emailed. Adds ``plans``: the
-    plans that send this reader reminders, so the page can say which.
+    opt-out defaults if the reader has never been emailed. Adds ``plans`` (the
+    plans that send this reader reminders) and ``plan_reminders_blocked`` (why
+    none can arrive, for the warning under a plan's email switch).
     """
 
     permission_classes = [IsAuthenticated]
@@ -336,17 +327,16 @@ class MyEmailPreferencesView(APIView):
 
         profile, _ = UserProfile.objects.get_or_create(
             user=request.user,
-            defaults={
-                "supabase_uid": request.user.username,
-                "email": request.user.email,
-            },
+            defaults={"supabase_uid": request.user.username, "email": request.user.email},
         )
         subscription, _ = EmailSubscription.objects.get_or_create(profile=profile)
+        subscription.profile = profile  # a get() doesn't cache the FK: save the query
         return subscription
 
     def _respond(self, subscription: EmailSubscription, live: list[str]) -> Response:
         state = preferences_state(subscription, live)
         state["plans"] = reminder_plans(subscription.profile)
+        state["plan_reminders_blocked"] = plan_reminders_blocked(subscription)
         return Response(state)
 
     def get(self, request):
@@ -354,9 +344,7 @@ class MyEmailPreferencesView(APIView):
 
     def post(self, request):
         if not isinstance(request.data, dict):
-            return Response(
-                {"detail": "bad payload"}, status=status.HTTP_400_BAD_REQUEST
-            )
+            return Response({"detail": "bad payload"}, status=status.HTTP_400_BAD_REQUEST)
         subscription = self._subscription(request)
         live = live_codes()
         apply_preferences(subscription, request.data, live)
