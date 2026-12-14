@@ -914,6 +914,39 @@ TOPICS = [
             "the-life-of-trust-children",
         ],
     ),
+    (
+        "humility",
+        "Humility",
+        "The lowly mind of Christ — the grace beneath every other grace, and "
+        "the way up that goes down.",
+        [
+            "humility-2",
+            "the-imitation-of-christ",
+            "the-beatitudes",
+            "a-serious-call",
+            "the-life-of-god-in-the-soul-of-man",
+            "philippians",
+            "james",
+            "1-peter",
+        ],
+    ),
+    (
+        "suffering-and-hard-times",
+        "Suffering & Hard Times",
+        "For the day the bottom falls out — the classics on trusting God in "
+        "loss, sorrow and the crook in the lot.",
+        [
+            "the-crook-in-the-lot",
+            "the-god-of-all-comfort",
+            "all-things-for-good",
+            "the-art-of-divine-contentment",
+            "the-consolation-of-philosophy",
+            "revelations-of-divine-love",
+            "job",
+            "lamentations",
+            "1-peter",
+        ],
+    ),
 ]
 
 # Shelves that ship LIVE IN ENGLISH while their translations are still being
@@ -959,6 +992,8 @@ TRANSLATION_PENDING: frozenset[str] = frozenset(
         "for-teens",
         "soar-like-the-eagle",
         "for-young-readers",
+        "humility",
+        "suffering-and-hard-times",
     }
 )
 
@@ -1704,6 +1739,25 @@ TOPIC_SERMONS = {
         "the-greatest-of-these-is-love",
         "the-training-of-children",
     ],
+    "humility": [
+        "humility",
+        "concerning-lowliness-of-mind",
+        "the-first-beatitude",
+        "the-pride-of-life",
+        "self-denial-versus-self-assertion",
+        "a-homily-on-the-beatitudes",
+    ],
+    "suffering-and-hard-times": [
+        "blessed-adversity",
+        "consolation-in-the-furnace",
+        "comfort-for-the-desponding",
+        "sorrow-turned-into-joy",
+        "the-peaceable-fruits-of-sorrows-rightly-borne",
+        "consolation-proportionate-to-spiritual-sufferings",
+        "sweet-comfort-for-feeble-saints",
+        "mr-fearing-comforted",
+        "comfort-ye-my-people",
+    ],
 }
 
 
@@ -1983,6 +2037,18 @@ TOPIC_ARTICLES = {
         "how-do-we-know-jesus-rose",
         "is-jesus-the-only-way",
     ],
+    "humility": [
+        "how-to-walk-in-humility",
+        "why-humility-matters",
+        "the-imitation-of-christ-guide",
+    ],
+    "suffering-and-hard-times": [
+        "how-to-trust-god-in-suffering",
+        "why-would-a-good-god-allow-suffering",
+        "how-to-find-comfort-in-grief-and-loss",
+        "how-to-be-content",
+        "the-god-of-all-comfort-guide",
+    ],
 }
 
 
@@ -2110,6 +2176,14 @@ TOPIC_SEO = {
     "men-of-valour": (
         "Christian Books for Men — Free to Read — Ochorus",
         "The best Christian books for men — a call to pray, to lead, to give everything, free to read on Ochorus.",
+    ),
+    "humility": (
+        "Christian Books on Humility — Free to Read — Ochorus",
+        "How to be humble: Andrew Murray, Thomas à Kempis and the classics on the lowly mind of Christ, free on Ochorus.",
+    ),
+    "suffering-and-hard-times": (
+        "Christian Books on Suffering — Free to Read — Ochorus",
+        "Trusting God in suffering, grief and loss: Boston, Hannah Whitall Smith and the classics of comfort, free on Ochorus.",
     ),
 }
 
@@ -2270,6 +2344,16 @@ TOPIC_SCRIPTURE = {
         "Matthew 19:14",
         "Suffer little children, and forbid them not, to come unto me: for of "
         "such is the kingdom of heaven.",
+    ),
+    "humility": (
+        "1 Peter 5:6",
+        "Humble yourselves therefore under the mighty hand of God, that he may "
+        "exalt you in due time.",
+    ),
+    "suffering-and-hard-times": (
+        "Psalm 34:18",
+        "The Lord is nigh unto them that are of a broken heart; and saveth such "
+        "as be of a contrite spirit.",
     ),
 }
 
@@ -3392,6 +3476,58 @@ TOPIC_QA = {
         {
             "question": "Why read the faith to the young?",
             "answer": "Because Christ Himself called the children to come, and the truths planted early go deepest. This shelf answers His welcome by putting the great story and the great truths of the faith into words a child can follow — so that the kingdom which belongs to such as these may be opened to them from the very start."
+        }
+    ],
+    "humility": [
+        {
+            "question": "What is the Humility collection?",
+            "answer": "It gathers the classics on the lowly mind of Christ: what humility is, why it lies beneath every other grace, and how it is learned. Its keynote is 1 Peter 5:6, \"Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time\": the way up, in the kingdom of God, goes down."
+        },
+        {
+            "question": "Which books are on the shelf?",
+            "answer": "Andrew Murray's \"Humility\" leads it, with Thomas à Kempis's \"The Imitation of Christ,\" Thomas Watson's \"The Beatitudes,\" William Law's \"A Serious Call to a Devout and Holy Life\" and Henry Scougal's \"The Life of God in the Soul of Man,\" which counts humility among the marks of true religion. Philippians, James and 1 Peter carry the apostles' own teaching on it."
+        },
+        {
+            "question": "Why does Andrew Murray put humility first?",
+            "answer": "Because he sees it as the creature's true place before God, not as one virtue among many. In twelve short chapters he traces it in the glory of the creature, in the life and teaching of Jesus and in the disciples, and argues that pride is the root of sin and humility the soil in which every other grace grows."
+        },
+        {
+            "question": "Is humility the same as thinking badly of yourself?",
+            "answer": "The writers here say no. Moody's sermon \"Humility\" puts it in not thinking of ourselves at all, rather than in thinking meanly of ourselves. Maclaren's \"The First Beatitude\" calls poverty of spirit a lowly and just estimate of ourselves, grounded in our dependence on God."
+        },
+        {
+            "question": "Which sermons are included?",
+            "answer": "Moody's \"Humility,\" Chrysostom's \"Concerning Lowliness of Mind,\" which calls humility the foundation without which every virtue falls, Maclaren's \"The First Beatitude,\" Phillips Brooks's \"The Pride of Life,\" Hudson Taylor's \"Self-Denial versus Self-Assertion\" and Leo the Great's homily on the Beatitudes."
+        },
+        {
+            "question": "Where should a reader begin?",
+            "answer": "Murray's \"Humility\" is short and can be read a chapter a day in under two weeks. Moody's sermon is the quickest way in. Philippians 2, where Christ \"humbled himself, and became obedient unto death,\" is the passage every book on the shelf comes back to."
+        }
+    ],
+    "suffering-and-hard-times": [
+        {
+            "question": "What is the Suffering and Hard Times collection?",
+            "answer": "It gathers the classics for the day the bottom falls out: loss, grief, long trials and hardships that will not lift. Its keynote is Psalm 34:18, \"The Lord is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\""
+        },
+        {
+            "question": "Which books are on the shelf?",
+            "answer": "Thomas Boston's \"The Crook in the Lot,\" Hannah Whitall Smith's \"The God of All Comfort,\" Thomas Watson's \"All Things for Good\" and \"The Art of Divine Contentment,\" Boethius's \"The Consolation of Philosophy,\" written in prison awaiting execution, and Julian of Norwich's \"Revelations of Divine Love.\" Job, Lamentations and 1 Peter give Scripture's own words for suffering."
+        },
+        {
+            "question": "What is \"the crook in the lot\"?",
+            "answer": "Thomas Boston's name for the hard place in a life that will not come straight. Preaching on Ecclesiastes 7:13, he shows that every crook is of God's making, that what God mars no one else can mend, and that it is borne by seeing it as his work, by a spirit humbled to the lot, and by waiting under his hand to be lifted up in due time."
+        },
+        {
+            "question": "Do these writers say suffering is good?",
+            "answer": "They do not call pain good, but they hold that God works good through it. Watson wrote \"All Things for Good,\" on Romans 8:28, in 1663, the year after he lost his pulpit for conscience' sake, and argues that even the worst things work for good to those who love God. Hudson Taylor's sermon \"Blessed Adversity\" reads Job's calamities the same way."
+        },
+        {
+            "question": "Which sermons are included?",
+            "answer": "Hudson Taylor's \"Blessed Adversity,\" Spurgeon's \"Consolation in the Furnace,\" \"Comfort for the Desponding,\" \"Consolation Proportionate to Spiritual Sufferings,\" \"Sweet Comfort for Feeble Saints\" and \"Mr. Fearing Comforted,\" Maclaren's \"Sorrow Turned into Joy\" and \"The Peaceable Fruits of Sorrows Rightly Borne,\" and John Newton's \"Comfort Ye My People.\""
+        },
+        {
+            "question": "Where should a reader begin?",
+            "answer": "In fresh grief, Hannah Whitall Smith's \"The God of All Comfort\" is the gentlest door. For a long trial that will not change, Boston's \"The Crook in the Lot\" is six short sermons. Spurgeon's \"Comfort for the Desponding\" is a single sitting. And Job and Lamentations show that lament itself belongs in the life of faith."
         }
     ]
 }

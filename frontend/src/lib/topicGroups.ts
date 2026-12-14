@@ -32,6 +32,8 @@ export const TOPIC_GROUPS = [
 			'victory-over-sin',
 			'faith-for-the-impossible',
 			'grace-and-comfort',
+			'suffering-and-hard-times',
+			'humility',
 			'the-body-of-christ',
 			'for-those-who-lead',
 			'men-of-valour'
