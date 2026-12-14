@@ -97,6 +97,13 @@
       "Prose only: around-the-wicket-gate.id (Di Depan Pintu Gerbang Sempit) and pilgrims-progress.id (Perjalanan Sang Musafir) are shipped; grace-abounding is not in id yet, so the row waits for it. AI-written."
     ]
   },
+  "family-devotions-heroes-who-trusted-god": {
+    "title": "Renungan Keluarga: Para Pahlawan yang Percaya kepada Allah",
+    "description": "Lima minggu renungan keluarga lima menit: kisah nyata tiga orang yang memercayai Allah untuk segala sesuatu, dibacakan satu bab pendek setiap malam — George Müller dan anak-anak yatim piatunya, Hudson Taylor dalam perjalanannya ke Tiongkok, dan Amanda Smith, yang lahir sebagai budak dan berdoa memohon sepasang sepatu. Setiap bab ditutup dengan doa dan tiga pertanyaan untuk dibicarakan bersama.",
+    "note": [
+      "Ships with book:the-life-of-trust-children, book:a-retrospect-children and book:amanda-smith-autobiography-children -> id, which complete this plan's source books in id. AI-written."
+    ]
+  },
   "brave-for-god-24-true-stories": {
     "title": "Berani bagi Allah: 24 Kisah Nyata",
     "description": "Tiga setengah minggu kisah nyata untuk pembaca muda, satu kisah setiap hari: keempat buku Berani bagi Allah, dua puluh empat orang biasa dari seluruh penjuru dunia yang memercayai Allah dan dijadikan berani.",
