@@ -325,6 +325,23 @@
  }
 },
 {
+ "model": "library.series",
+ "fields": {
+  "slug": "not-one-failed",
+  "title": "Not One Failed",
+  "description": "Three books on the promises of God. Yes in Him shows why God’s word can be trusted and opens His gentle promises for tired and frightened people. Great Things opens His big, bold promises: the nations, the Church, the Holy Spirit and the end of death. Hide It, Post It, Say It is about three old habits that keep the promises close: learning them by heart, putting them where we see them, and saying them out loud. Each chapter ends with a promise card, a true story of a promise tried and proved, and questions for groups.",
+  "sort_order": 170,
+  "audience": "adults",
+  "min_age": null,
+  "max_age": null,
+  "tagline": "God’s promises: trusted, prayed and kept close.",
+  "verse_text": "Of all the good promises the LORD had made to the house of Israel, not one failed",
+  "verse_ref": "Joshua 21:45",
+  "created_at": "2026-12-14T00:00:00Z",
+  "updated_at": "2026-12-14T00:00:00Z"
+ }
+},
+{
  "model": "library.seriestranslation",
  "fields": {
   "series": [

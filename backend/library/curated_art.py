@@ -1747,6 +1747,30 @@ ORIGINAL_GROUND: dict[str, Original] = {
         "ridge, and a robed shepherd with a crook walking ahead of his flock along "
         "the near ridge. No likeness.",
     ),
+    # Not One Failed (Ochorus Originals series on the promises of God,
+    # 2026-12-14): one night or dawn scene per book, the children's edition of
+    # Book 3 in the Young Readers storybook style. Generator:
+    # scripts/original_grounds/not_one_failed.py.
+    "yes-in-him": Original(
+        "414d8ee70c2a8849edc362fa618d70df52b95b8ebe7f801a7fd2fec25e6a61c6",
+        "Genesis 15:5, 'look up at the sky and count the stars': a robed man on a "
+        "hilltop, one hand lifted to a sky full of stars. No likeness.",
+    ),
+    "great-things": Original(
+        "97bc149208a98e617dd10de1de62a91271c8e8ab37d58a410e508a9091ec586c",
+        "Jeremiah 33:3, 'great and hidden things': first light low behind range "
+        "after range of far mountains, a road running out toward them.",
+    ),
+    "hide-it-post-it-say-it": Original(
+        "906953c03f0bb1f88daa4716c9e7f18e7443a5d9eb866282fd8032db2b69ac36",
+        "Deuteronomy 6:9, 'write them on the doorposts of your house': a small "
+        "house at night, its door open and lit, a scroll on the doorpost.",
+    ),
+    "hide-it-post-it-say-it-children": Original(
+        "d90fa0e7346c5063a56c507a2b5752d8de57f0377b1f0f1dec7a64ffc7182deb",
+        "Young Readers 'Storybook': a child with a lantern on the path to the "
+        "lit house of Book 3's cover, a big moon low behind the hill.",
+    ),
     # Coram Deo (Ochorus Original): a doorway of light standing alone under a
     # night sky, one figure on the path toward it. Chosen by the founder
     # 2026-11-16 from twenty open-door variations, replacing Gifford's Haverstraw
@@ -2308,6 +2332,10 @@ ORIGINAL_GROUND: dict[str, Original] = {
     ),
     "pandita-ramabai-a-life-teens": Original(
         "cbf94e17232181d9cb6aa04d0c736638fbf7334b1d7ff8d734cd568082281ba1",
+        "Straight Talk (2026-12): the book's own flat colour, for poster type.",
+    ),
+    "hide-it-post-it-say-it-teens": Original(
+        "6b66aa526d146575b033790e81f2ec8df203238050447e744b03286086cd882f",
         "Straight Talk (2026-12): the book's own flat colour, for poster type.",
     ),
     "c-s-lewis-a-life-teens": Original(

@@ -1,0 +1,274 @@
+[
+ {
+  "model": "library.book",
+  "fields": {
+   "author": [
+    "ochorus-originals"
+   ],
+   "slug": "hide-it-post-it-say-it-children",
+   "language": "en",
+   "title": "Hide It, Post It, Say It (For Children)",
+   "subtitle": "",
+   "cover_title": "",
+   "cover_byline": "Not One Failed",
+   "description": "A promise is when someone says “I will”, and God always keeps His promises. This children’s edition of Hide It, Post It, Say It shows how to keep God’s promises close, like a key in your pocket: hide them in your heart, post them where you can see them, and say them out loud. Fourteen short chapters to read aloud, each with a Bible promise, a true story, something to try and a prayer.",
+   "hook": "",
+   "about_html": "<p>Fourteen short chapters for children and the grown-ups who read with them, about keeping God’s promises close. Each one has a Bible promise, a story from the Bible or from Christians around the world, something to try together and a short prayer.</p><p>It is the children’s edition of <em>Hide It, Post It, Say It</em>, Book 3 of the Ochorus series <em>Not One Failed</em>. Scripture is quoted from the Open Word Bible (OWB).</p>",
+   "qa": [
+    {
+     "question": "What is Hide It, Post It, Say It (For Children) about?",
+     "answer": "It is about three habits for keeping God’s promises close: hiding them in the heart, posting them where we will see them, and saying them aloud."
+    },
+    {
+     "question": "What is a promise of God?",
+     "answer": "A promise is when someone says “I will”. God’s promises are the things He has said He will do, and the Bible shows that He always keeps His word: “Of all the good promises the LORD had made to the house of Israel, not one failed” (Joshua 21:45)."
+    },
+    {
+     "question": "What does it mean to hide God’s word in your heart?",
+     "answer": "It means learning a verse by heart, so that it goes with you everywhere. Psalm 119:11 says, “Deep in my heart I have kept your word safe.” No one can take away a promise you know by heart."
+    },
+    {
+     "question": "Why post a promise where you can see it?",
+     "answer": "God told His people to write His words on the doorposts of their houses (Deuteronomy 6:9). A promise on a card, a wall or a lock screen reminds you of it many times a day."
+    },
+    {
+     "question": "Why say a promise out loud?",
+     "answer": "Speaking a promise helps you remember it and believe it. Jesus answered temptation by saying “It is written”, and Christians speak God’s promises to Him in prayer, to their own hearts and to other people."
+    },
+    {
+     "question": "Is it part of a series?",
+     "answer": "It is a younger readers’ edition of Hide It, Post It, Say It, Book 3 of Not One Failed. The other books are Yes in Him, on God’s gracious promises, and Great Things, on His big, bold promises."
+    },
+    {
+     "question": "Which Bible translation does it use?",
+     "answer": "Every Scripture is quoted from the Open Word Bible (OWB), Balanced edition, which is dedicated to the public domain."
+    }
+   ],
+   "parts": [],
+   "quiz": [],
+   "publication_year": 2026,
+   "source_type": "public_domain",
+   "source_url": "",
+   "attribution": "© Ochorus. An Ochorus Original for young readers, retold from Hide It, Post It, Say It, Book 3 of the Not One Failed series. Free to read and share. Scripture quotations are from the Open Word Bible (OWB), Balanced edition, which is dedicated to the public domain (CC0).",
+   "cover_url": "/covers/art/hide-it-post-it-say-it-children.jpg",
+   "pdf_url": "",
+   "cover_color": "",
+   "series": null,
+   "series_position": null,
+   "sort_order": 151,
+   "is_published": true,
+   "created_at": "2026-12-14T00:00:00Z",
+   "updated_at": "2026-12-14T00:00:00Z"
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 1,
+   "title": "The Key in Your Pocket",
+   "body_html": "<blockquote><p>“The word is very near you, in your mouth and in your heart.”</p><p>— from Deuteronomy 30:14 (OWB)</p></blockquote> <p>There is an old story about two friends called Christian and Hopeful. They were walking to the Celestial City, which is a picture of heaven. But they took a wrong turn, and a grumpy giant called Giant Despair caught them and locked them in a dark dungeon in Doubting Castle.</p> <p>For days they sat there, sad and hungry. Then one morning Christian jumped up. “I have a key in my bosom, called Promise, that will, I am persuaded, open any lock in Doubting Castle.” He reached inside his coat, and there it was! He tried the key. Click! The door opened. Click! The next door opened. And off they ran.</p> <p>The key had been there all along. Christian had just forgotten it.</p> <p>God has given us lots of keys like that. They are His promises in the Bible. A promise is when someone says, “I will.” And God always keeps His promises.</p> <p>This book will help you keep God’s promises close, like a key in your pocket, with three easy habits:</p> <ul><li><strong>Hide it.</strong> Learn the promise by heart.</li> <li><strong>Post it.</strong> Put it where you can see it.</li> <li><strong>Say it.</strong> Say it out loud to God, to yourself and to other people.</li></ul> <p><strong>Try this:</strong> Draw a big key and write “Promise” on it. Every time you learn a promise from this book, write it on a little key and stick it next to the big one.</p> <p><em>Dear God, thank You for Your promises. Help me keep them close, like a key in my pocket. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 272
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 2,
+   "title": "Hidden Treasure",
+   "body_html": "<blockquote><p>“Deep in my heart I have kept your word safe, so that I will not sin against you.”</p><p>— Psalm 119:11 (OWB)</p></blockquote> <p>If you had a special treasure, where would you keep it? Under your bed? In a box with a lock? Somewhere safe, where nobody could take it?</p> <p>The man who wrote Psalm 119 kept God’s word somewhere even safer. He kept it in his heart. He learned it so well that it was inside him all the time.</p> <p>Why? So that he would not sin. Sin is when we do what God says is wrong. When we feel like being mean, or telling a lie, or taking something that is not ours, a verse we have learned can pop into our mind and remind us of the right way.</p> <p>When Mary heard what the angels had said about baby Jesus, the Bible says, “Mary kept all these things close and turned them over in her heart” (Luke 2:19). She did not forget. She kept thinking about them. That is what hiding God’s word means.</p> <p><strong>How to learn a verse:</strong></p> <ul><li>Say the first few words. Then add a few more.</li> <li>Say where it is in the Bible at the start and the end.</li> <li>Do actions with your hands to help you remember.</li> <li>Say it to a grown-up at bedtime.</li></ul> <p><strong>Try this:</strong> Learn Psalm 119:11 this week. Make up an action for “deep in my heart,” like putting your hand on your chest.</p> <p><em>Dear God, please help me hide Your words deep in my heart, like treasure. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 258
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 3,
+   "title": "Nobody Can Take It Away",
+   "body_html": "<blockquote><p>“Had I not taken delight in your instruction, I would have died in my trouble.”</p><p>— Psalm 119:92 (OWB)</p></blockquote> <p>Corrie ten Boom lived in the Netherlands a long time ago. During a terrible war, she and her family hid Jewish people in their house to keep them safe from soldiers. One day the soldiers found out, and Corrie and her sister Betsie were taken to a prison camp.</p> <p>In the camp, people were not allowed to have Bibles. Almost everything they owned was taken away. But Corrie had something no soldier could ever take. She said, “There was one thing that people could not take away from me, and that was what I had learned by heart.”</p> <p>The Bible verses she had learned were safe inside her. When things were very hard, she said them to herself, and she shared them with the other women. God’s words gave them hope.</p> <p>Another man, Bishop Samuel Crowther from Nigeria, was once captured by a chief who wanted money. He had no Bible with him. So he and his son said Bible verses from memory, and God comforted them. After some days, they were rescued.</p> <p>Someone can take a book. But nobody can take away what you have learned by heart.</p> <p><strong>Try this:</strong> Count how many Bible verses you know by heart already. Can you add one this week?</p> <p><em>Dear God, thank You that nobody can take Your words out of my heart. Help me learn more of them. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 247
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 4,
+   "title": "Thinking About It Day and Night",
+   "body_html": "<blockquote><p>“Reflect on it by day and by night.”</p><p>— from Joshua 1:8 (OWB)</p></blockquote> <p>Joshua had a big job. Moses had died, and now Joshua had to lead all of God’s people into a new land. He must have felt nervous.</p> <p>God told him to be strong and brave. And He told him to think about God’s word by day and by night. That means all the time: when he woke up, when he walked, when he ate and when he went to bed.</p> <p>Thinking about God’s word like that is called meditating. It is like sucking a sweet slowly instead of crunching it up. You keep it in your mind and enjoy it.</p> <p>A long time ago a boy called Patrick was taken away from his home in Britain and made to look after animals on the hills of Ireland. He was lonely and cold. But he began to talk to God, and he said he prayed many, many times every day and night, even in the snow and rain. God was with him. When he grew up, he went back to Ireland to tell people about Jesus.</p> <p><strong>Try this:</strong> Take a short promise, like “I am with you.” Say it three times, and each time make a different word loud: “<em>I</em> am with you.” “I <em>am</em> with you.” “I am with <em>you</em>.” What do you notice?</p> <p><em>Dear God, help me think about Your words in the morning, in the day and at night. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 247
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 5,
+   "title": "Passing It On",
+   "body_html": "<blockquote><p>“Teach them carefully to your children, and speak of them as you sit in your house and as you go on your way, as you lie down and as you rise.”</p><p>— Deuteronomy 6:7 (OWB)</p></blockquote> <p>God told moms and dads to talk about His words all the time: at home, when they go out, at bedtime and when they get up. That is how God’s promises get passed on from grown-ups to children, and from those children to their children.</p> <p>Timothy learned about God from his grandma Lois and his mum Eunice. Paul wrote to him, “from infancy you have known the sacred writings” (2 Timothy 3:15). Infancy means when you are a baby!</p> <p>In Japan, long ago, it was against the law to be a Christian. For more than two hundred years there were no churches and no pastors. But Christian moms and dads secretly taught their children to pray, and those children taught their children, and so on, for about two hundred and fifty years. When a church finally opened in the city of Nagasaki, some of them walked in and quietly told the priest that they had the same faith as he did. God’s word had been passed on all that time.</p> <p>You can pass on God’s promises too. You can teach a younger brother or sister, a cousin or a friend.</p> <p><strong>Try this:</strong> Ask a grown-up in your family which Bible promise they learned when they were little. Then teach your favourite promise to someone younger than you.</p> <p><em>Dear God, thank You for the people who teach me about You. Help me pass Your promises on. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 271
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 6,
+   "title": "Your Name on God’s Hands",
+   "body_html": "<blockquote><p>“Look, I have carved you into my palms.”</p><p>— from Isaiah 49:16 (OWB)</p></blockquote> <p>God told His people to write His words on the doorposts of their houses (Deuteronomy 6:9). Then every time they went in or out, they would see them and remember.</p> <p>Some people still do that. A missionary called Hudson Taylor hung up two Bible words in his house. One meant “God has helped us,” and the other meant “God will provide.” They reminded him to trust God every day.</p> <p>In India, a kind woman called Pandita Ramabai made a home for hundreds of hungry girls. She named it after a promise in Isaiah: “You will give your walls the name Salvation and your gates the name Praise” (Isaiah 60:18). She called the home Mukti, which means salvation. The girls lived inside a promise!</p> <p>But here is the most wonderful thing. God says He has written your name on His hands. When people want to remember something, they sometimes write it on their hand. God says, “I have carved you into my palms.” He will never, ever forget you.</p> <p><strong>Try this:</strong> Trace around your hand on a piece of paper. In the middle, write “I have carved you into my palms.” Put it on your bedroom wall or door.</p> <p><em>Dear God, thank You that You never forget me. My name is on Your hands. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 227
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 7,
+   "title": "Write It Down",
+   "body_html": "<blockquote><p>“Write down the vision; make it plain on tablets, so that whoever reads it can run.”</p><p>— from Habakkuk 2:2 (OWB)</p></blockquote> <p>Habakkuk was a prophet who had lots of questions for God. God gave him a promise and said: write it down, big and clear. Why? Because the promise would take a while to come true, and writing it down would help everyone remember while they waited.</p> <p>A long time ago, an old lady used to write two little letters next to promises in her Bible: T and P. Do you know what they meant? “Tried and Proved.” When she trusted a promise and God kept it, she wrote T and P beside it. After many years her Bible was full of T’s and P’s, showing again and again that God keeps His word.</p> <p>Mary Slessor, a missionary in Nigeria, wrote little notes in her Bible every morning. One of them said, “God is never behind time.” That means God is never late!</p> <p>Hudson Taylor once asked God for twenty-four helpers to go to China, and he wrote his prayer in his Bible. Within a year, he set sail for China with a group of missionaries.</p> <p><strong>Try this:</strong> Make a “Promise and Prayer Book.” On one side of a page, write a promise and something you are praying for. When God answers, write the answer and the date on the other side.</p> <p><em>Dear God, help me remember what I ask You and what You do. Thank You that You are never late. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 253
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 8,
+   "title": "Say It Out Loud",
+   "body_html": "<blockquote><p>“We too believe, and that is why we too speak.”</p><p>— from 2 Corinthians 4:13 (OWB)</p></blockquote> <p>When something exciting happens, what do you do? You run and tell someone! “Guess what!”</p> <p>Paul says that when we believe God’s promises, we want to say them out loud too. We can say them in three directions:</p> <ul><li><strong>Up to God,</strong> saying thank You and praising Him.</li> <li><strong>In to ourselves,</strong> when we feel sad or scared.</li> <li><strong>Out to other people,</strong> telling them what God has done.</li></ul> <p>The Bible says, “I will bless the LORD in every season; praise of him will never leave my mouth” (Psalm 34:1). That means praising God all the time, in happy times and sad times.</p> <p>A bishop in Uganda called Festo Kivengere had a very sad and frightening time when a cruel ruler hurt many people, including his friend. Festo could have been full of hate. Instead, he asked Jesus to help him forgive, and he told the whole world that he would love even his enemy. Jesus had changed his heart, and he said so out loud.</p> <p>Saying God’s promises out loud is not magic. It is telling the truth about what God has said and trusting Him to keep it.</p> <p><strong>Try this:</strong> At dinner tonight, tell your family one thing God has done for you.</p> <p><em>Dear God, I want to say thank You out loud! Help me tell others about You. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 235
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 9,
+   "title": "Lord, You Said",
+   "body_html": "<blockquote><p>“You who keep reminding the LORD, do not rest.”</p><p>— from Isaiah 62:6 (OWB)</p></blockquote> <p>Have you ever said to a grown-up, “But you said…”? When someone has promised something, it is fair to remind them.</p> <p>God is happy when we remind Him of His promises in our prayers. He never forgets. But He loves it when we trust what He has said.</p> <p>A long time ago, Jacob was very scared because his brother Esau was coming with four hundred men. Jacob prayed and said to God, “Yet you yourself said, ‘I will surely make things go well for you’” (Genesis 32:12). He reminded God of His promise. And God kept him safe.</p> <p>In China, a young woman called Dora Yu was asked to speak at some big meetings. She was very nervous, because when she was little she could not speak clearly. But God told her, “I will put my own words into your lips when the time comes.” When the church bell rang, she prayed, “Lord, the time has come, the bell has rung, and the people are gathering.” She reminded God of His promise, and He gave her the words to say.</p> <p><strong>Try this:</strong> Choose a promise and something you are praying for. Begin your prayer with “Lord, You said…” and finish it with the promise.</p> <p><em>Lord, You said You would always be with me. Thank You that You keep Your promises. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 235
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 10,
+   "title": "The Sword of the Spirit",
+   "body_html": "<blockquote><p>“People do not live on bread alone, but on every word that comes from the mouth of God.”</p><p>— Matthew 4:4 (OWB)</p></blockquote> <p>Jesus went into the desert and did not eat anything for forty days. He was very hungry. Then the devil came and tried to get Jesus to do wrong things.</p> <p>Each time, Jesus said, “It is written,” and then He said a verse from the Bible. The devil had no answer, and in the end he went away.</p> <p>The Bible calls God’s word “the sword that the Spirit gives” (Ephesians 6:17). A sword is for fighting. When we are tempted to do wrong, or when a voice in our head says unkind things about us, we can fight back with a Bible verse.</p> <p>In the story <em>The Pilgrim’s Progress</em>, Christian fights a scary monster. The monster knocks his sword out of his hand. But Christian grabs it again and says a verse from the Bible, and the monster runs away!</p> <p>In China, a man called Pastor Hsi had a very bad habit he could not stop by himself. When he became a Christian, he prayed and read in his Bible about the Holy Spirit, God’s Helper. He asked for help, and God set him free. “He did what man and medicine could not do,” he said.</p> <p><strong>Try this:</strong> Think of a time when you find it hard to do right. Choose a verse for that time. Practise saying “It is written!” and then your verse.</p> <p><em>Dear God, help me use Your word like a sword when I am tempted. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 263
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 11,
+   "title": "Talking to Your Heart",
+   "body_html": "<blockquote><p>“Why are you bent so low, my soul? ... Wait for God in hope.”</p><p>— from Psalm 42:11 (OWB)</p></blockquote> <p>Have you ever woken up feeling grumpy or sad, and you did not even know why?</p> <p>The person who wrote Psalm 42 felt very sad. But instead of just staying sad, he talked to his own heart. He asked his soul why it was so sad, and he told it to hope in God, because he would praise God again. He reminded himself of what was true about God.</p> <p>You can do that too. When you feel sad or scared, you can say a promise to yourself, like, “Do not be afraid, for I am with you” (Isaiah 41:10).</p> <p>In Korea, a lady called Choi Ja-shil believed God wanted a bare hill to become a special place where people could pray. Lots of people said it was a bad idea, and she felt discouraged. But one night a verse from the Bible made her heart feel brave again: “Do not let your hearts be troubled. Believe in God” (John 14:1). She kept praying, and today lots of people go to that hill to pray.</p> <p>And remember: when you feel sad, it is always good to tell a grown-up who loves you. God often uses other people to help us.</p> <p><strong>Try this:</strong> Draw a sad face on one side of a card and a smiling face on the other. On the smiling side write “Wait for God in hope.” When you feel sad, turn the card over and say the words.</p> <p><em>Dear God, when I feel sad, help me remember that You love me and that I can hope in You. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 280
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 12,
+   "title": "Sing It",
+   "body_html": "<blockquote><p>“Sing to God, thankful from the heart.”</p><p>— from Colossians 3:16 (OWB)</p></blockquote> <p>Do you have a favourite song? Songs are easy to remember. That is why it is good to sing God’s promises!</p> <p>Paul and Silas were put in prison for telling people about Jesus. Their feet were locked in wooden blocks. But in the middle of the night, they sang. The Bible says, “At midnight, as Paul and Silas prayed, they sang praises to God, and the prisoners listened” (Acts 16:25). Then God sent an earthquake that opened the prison doors!</p> <p>In Uganda, Christians love to sing a little song called <em>Tukutendereza Yesu</em>. It means “We praise You, Jesus.” They sing it at church, on the road, and when they are happy or sad.</p> <p>In Eritrea in Africa, a lady called Helen Berhane was locked up because she loved Jesus. It was very hot in the day and very cold at night. But she and the other ladies sang songs to God, even in the dark, and she said it felt as if God was covering all her pain.</p> <p>And here is something amazing: God sings too! The Bible says, “he will rejoice over you with singing” (Zephaniah 3:17). God sings over you because He loves you.</p> <p><strong>Try this:</strong> Choose a Bible verse and make up a tune for it. Sing it with your family.</p> <p><em>Dear God, thank You that You sing over me. I want to sing to You too! Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 244
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 13,
+   "title": "Tell What God Has Done",
+   "body_html": "<blockquote><p>“Go home to your own people, and let them know all that the Lord has done for you.”</p><p>— from Mark 5:19 (OWB)</p></blockquote> <p>Jesus once helped a man who had been very, very troubled for a long time. After Jesus made him well, the man wanted to go with Jesus everywhere. But Jesus told him to go home and tell his family what God had done for him. So he did, and everyone was amazed.</p> <p>Telling people what God has done for you is called a testimony. You do not need a big, exciting story. You just need a true one.</p> <p>When Jesus healed a man who had been born blind, people asked him lots of hard questions. He did not know all the answers. But he said, “I do know one thing: I used to be blind, and now I can see” (John 9:25).</p> <p>Your story might be: “I was scared, and I asked God to help me, and He did.” Or, “I was sorry for something I did, and God forgave me.” That is a testimony!</p> <p>All over the world, from Uganda to Korea to China, brave Christians have told their stories of what God has done, even when it was hard. Their stories helped many people to trust Jesus.</p> <p><strong>Try this:</strong> Draw three pictures in a row: what happened, how God helped, and how things are now. Then use your pictures to tell your story to someone.</p> <p><em>Dear God, thank You for everything You have done for me. Help me tell other people about it. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 259
+  }
+ },
+ {
+  "model": "library.chapter",
+  "fields": {
+   "book": [
+    "hide-it-post-it-say-it-children",
+    "en"
+   ],
+   "order": 14,
+   "title": "Not One Promise Broken",
+   "body_html": "<blockquote><p>“Not a single word has fallen short of all the good words the LORD your God spoke about you.”</p><p>— from Joshua 23:14 (OWB)</p></blockquote> <p>When Joshua was a very old man, he called all of God’s people together. He had seen so many things! He had seen God open the Red Sea. He had eaten bread that fell from the sky. He had walked into the land God promised.</p> <p>Joshua told them that they knew it for themselves: God had kept every single one of His good promises. Not one had failed!</p> <p>A long, long time ago, an old man called Polycarp was asked to say bad things about Jesus. He said, “Eighty and six years have I served Him, and He never did me any injury.” That means: “I have loved Jesus for eighty-six years, and He has never let me down.”</p> <p>Now it is your turn. You have learned lots of God’s promises in this book. You have hidden them in your heart, posted them on your wall and said them out loud. As you grow up, you will see God keep them again and again.</p> <p>And one day, when you are old, you will be able to say just like Joshua that not one of God’s promises failed. Not one!</p> <p><strong>Try this:</strong> Look at all the promise keys you have collected. Which one is your favourite? Say it to someone you love.</p> <p><em>Dear God, thank You that You always keep Your promises. Help me trust You my whole life long. Amen.</em></p>",
+   "study_questions": [],
+   "summary": "",
+   "word_count": 254
+  }
+ }
+]

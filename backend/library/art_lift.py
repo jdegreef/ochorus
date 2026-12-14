@@ -40,8 +40,11 @@ ART_LIFT: dict[str, float] = {
     "first-principles-of-the-reformation": 1.45,
     "foxes-book-of-martyrs": 1.25,
     "george-muller-of-bristol": 1.45,
+    "great-things": 1.45,
     "growing-in-wisdom": 1.45,
     "heretics": 1.45,
+    "hide-it-post-it-say-it": 1.45,
+    "hide-it-post-it-say-it-children": 1.45,
     "holy-dying": 1.30,
     "homilies-on-romans": 1.15,
     "homilies-on-the-first-epistle-of-john": 1.05,
@@ -97,4 +100,5 @@ ART_LIFT: dict[str, float] = {
     "the-spiritual-exercises": 1.15,
     "tukutendereza": 1.45,
     "who-is-the-rich-man-that-shall-be-saved": 1.10,
+    "yes-in-him": 1.45,
 }

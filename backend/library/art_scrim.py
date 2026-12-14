@@ -70,8 +70,11 @@ ART_SCRIM: dict[str, float] = {
     "george-muller-of-bristol": 0.10,
     "godliness": 0.75,
     "gods-way-of-peace": 0.70,
+    "great-things": 0.30,
     "growing-in-wisdom": 0.90,
     "heretics": 0.60,
+    "hide-it-post-it-say-it": 0.60,
+    "hide-it-post-it-say-it-children": 0.80,
     "holiness": 0.60,
     "holy-dying": 0.55,
     "holy-living": 0.70,
@@ -241,4 +244,5 @@ ART_SCRIM: dict[str, float] = {
     "who-is-the-rich-man-that-shall-be-saved": 0.60,
     "with-and-without-christ": 0.80,
     "women-who-moved-heaven-2": 0.60,
+    "yes-in-him": 0.45,
 }

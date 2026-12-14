@@ -26,6 +26,7 @@ BOOKS = {
     "elisabeth-elliot-a-life-teens": "#1f5c7a",
     "foxes-book-of-martyrs-teens": "#9e2a22",
     "grace-abounding-teens": "#6b2f8a",
+    "hide-it-post-it-say-it-teens": "#1d5f8a",
     "how-to-succeed-in-the-christian-life-teens": "#b0461a",
     "john-hyde-a-life-teens": "#26457a",
     "life-and-diary-of-david-brainerd-teens": "#35604a",
