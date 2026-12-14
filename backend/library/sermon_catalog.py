@@ -2569,4 +2569,204 @@ SERMONS: list[SermonEntry] = [
         "the-duty-of-searching-the-scriptures", "The Duty of Searching the Scriptures", "george-whitefield", "ccel",
         _WHITEFIELD + "sermons.xxxix.html",
     ),
+    # Batch 11 (2026-12): more sermons from authors already on the shelf.
+    # Screened out on tone (a closing or a whole section on wrath, or polemic
+    # against other churches or peoples): Newman's Reverence in Worship;
+    # Robertson's The Tongue, Unity and Peace, The Christian Aim and Motive, The
+    # Christian Church a Family; Evans's The Glory of the Gospel, The Living
+    # Redeemer, The Shield of Faith, The Purification of Conscience, The
+    # Paraclete (an association-meeting close); Meyer's The Story of the Vine;
+    # Brooks's The Man of Macedonia, The Law of Liberty; three of Davies;
+    # Chalmers's Christ the Wisdom of God (its body is another discourse) and
+    # The Union of Truth and Mercy; three of Bonar. Robertson's Man's Greatness
+    # and God's Greatness has a gap in the Gutenberg text. Bonar's The Divine
+    # Banquet is already a sermon here.
+    SermonEntry(
+        "inward-witness-to-the-truth-of-the-gospel", 'Inward Witness to the Truth of the Gospel', "john-henry-newman", "gutenberg", "24284",
+        section='SERMON VIII.', section_level="h2",
+        scripture_ref="Psalm 119:99-100",
+    ),
+    SermonEntry(
+        "doing-glory-to-god-in-pursuits-of-the-world", 'Doing Glory to God in Pursuits of the World', "john-henry-newman", "gutenberg", "24284",
+        section='SERMON XI.', section_level="h2",
+        scripture_ref="1 Corinthians 10:31",
+    ),
+    SermonEntry(
+        "obedience-to-god-the-way-to-faith-in-christ", 'Obedience to God the Way to Faith in Christ', "john-henry-newman", "gutenberg", "24284",
+        section='SERMON XIV.', section_level="h2",
+        scripture_ref="Mark 12:34",
+    ),
+    SermonEntry(
+        "endurance-of-the-worlds-censure", "Endurance of the World's Censure", "john-henry-newman", "gutenberg", "24284",
+        section='SERMON X.', section_level="h2",
+        scripture_ref="Ezekiel 2:6",
+    ),
+    SermonEntry(
+        "the-victory-of-faith", 'The Victory of Faith', "frederick-w-robertson", "gutenberg", "16645",
+        section='II. Preached May 5, 1850. THE VICTORY OF FAITH.', section_level="h2", preached_on="1850-05-05",
+        scripture_ref="1 John 5:4-5",
+    ),
+    SermonEntry(
+        "the-sacrifice-of-christ", 'The Sacrifice of Christ', "frederick-w-robertson", "gutenberg", "16645",
+        section='VII. Preached June 23, 1850. THE SACRIFICE OF CHRIST.', section_level="h2", preached_on="1850-06-23",
+        scripture_ref="2 Corinthians 5:14-15",
+    ),
+    SermonEntry(
+        "purity", 'Purity', "frederick-w-robertson", "gutenberg", "16645",
+        section='X. Preached August 11, 1850. PURITY.', section_level="h2", preached_on="1850-08-11",
+        scripture_ref="Titus 1:15",
+    ),
+    SermonEntry(
+        "the-sufferings-of-christ", 'The Sufferings of Christ', "christmas-evans", "gutenberg", "42340",
+        section='p. 153 SERMON VIII. THE SUFFERINGS OF CHRIST.', section_level="h3",
+        scripture_ref="1 Peter 2:24",
+    ),
+    SermonEntry(
+        "the-cedar-of-god", 'The Cedar of God', "christmas-evans", "gutenberg", "42340",
+        section='p. 172 SERMON X. THE CEDAR OF GOD.', section_level="h3",
+        scripture_ref="Ezekiel 17:22-24",
+    ),
+    SermonEntry(
+        "the-prince-of-salvation", 'The Prince of Salvation', "christmas-evans", "gutenberg", "42340",
+        section='p. 182 SERMON XI. THE PRINCE OF SALVATION.', section_level="h3",
+        scripture_ref="Hebrews 5:9",
+    ),
+    SermonEntry(
+        "finished-redemption", 'Finished Redemption', "christmas-evans", "gutenberg", "42340",
+        section='p. 189 SERMON XII. FINISHED REDEMPTION', section_level="h3",
+        scripture_ref="John 19:30",
+    ),
+    SermonEntry(
+        "the-ascension", 'The Ascension', "christmas-evans", "gutenberg", "42340",
+        section='p. 205 SERMON XIV. THE ASCENSION.', section_level="h3",
+        scripture_ref="Acts 3:21",
+    ),
+    SermonEntry(
+        "tribulation-conquered", 'Tribulation Conquered', "christmas-evans", "gutenberg", "42340",
+        section='p. 216 SERMON XV. TRIBULATION CONQUERED.', section_level="h3",
+        scripture_ref="John 16:33",
+    ),
+    SermonEntry(
+        "heaven-delayed-but-guaranteed", 'Heaven Delayed, but Guaranteed', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='III', section_level="h2",
+        scripture_ref="John 13:36",
+    ),
+    SermonEntry(
+        "christ-revealing-the-father", 'Christ Revealing the Father', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='VI', section_level="h2",
+        scripture_ref="John 14:8-9",
+    ),
+    SermonEntry(
+        "the-other-paraclete", 'The Other Paraclete', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='IX', section_level="h2",
+        scripture_ref="John 14:16",
+    ),
+    SermonEntry(
+        "the-love-that-bound-christ-to-the-cross", 'The Love that Bound Christ to the Cross', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='XXIII', section_level="h2",
+        scripture_ref="John 18:4",
+    ),
+    SermonEntry(
+        "the-seven-sayings-of-the-cross", 'The Seven Sayings of the Cross', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='XXXI', section_level="h2",
+        scripture_ref="John 19:16",
+    ),
+    SermonEntry(
+        "peters-love-and-work", "Peter's Love and Work", "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='XXXV', section_level="h2",
+        scripture_ref="John 21:15",
+    ),
+    SermonEntry(
+        "the-day-of-resurrection", 'The Day of Resurrection', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='XXXIII', section_level="h2",
+        scripture_ref="John 20:1",
+    ),
+    SermonEntry(
+        "the-call-of-david", "The Call of David", "john-henry-newman", "gutenberg", "24284",
+        section='SERMON IV.', section_level="h2",
+        scripture_ref="1 Samuel 17:50",
+    ),
+    SermonEntry(
+        "vanity-of-human-glory", "Vanity of Human Glory", "john-henry-newman", "gutenberg", "24284",
+        section='SERMON XII.', section_level="h2",
+        scripture_ref="1 John 3:1",
+    ),
+    SermonEntry(
+        "sudden-conversions", "Sudden Conversions", "john-henry-newman", "gutenberg", "24284",
+        section='SERMON XV.', section_level="h2",
+        scripture_ref="1 Corinthians 15:10",
+    ),
+    SermonEntry(
+        "ignorance-of-evil", "Ignorance of Evil", "john-henry-newman", "gutenberg", "24284",
+        section='SERMON XVIII.', section_level="h2",
+        scripture_ref="Genesis 3:22",
+    ),
+    SermonEntry(
+        "the-illusiveness-of-life", "The Illusiveness of Life", "frederick-w-robertson", "gutenberg", "16645",
+        section='VI. Preached June 9, 1850. THE ILLUSIVENESS OF LIFE.', section_level="h2",
+        scripture_ref="Hebrews 11:8-10",
+    ),
+    SermonEntry(
+        "the-dispensation-of-the-spirit", "The Dispensation of the Spirit", "frederick-w-robertson", "gutenberg", "16645",
+        section='III. Preached Whitsunday, May 19, 1850. THE DISPENSATION OF THE SPIRIT.', section_level="h2", scripture_ref="1 Corinthians 12:4-13",
+    ),
+    SermonEntry(
+        "first-an-address-to-boys", "First! An Address to Boys", "henry-drummond", "gutenberg", "16739",
+        section='"FIRST!" AN ADDRESS TO BOYS. ToC', section_level="h3", scripture_ref="Matthew 6:33",
+    ),
+    SermonEntry(
+        "the-young-and-old-christian", "The Young and Old Christian",
+        "phillips-brooks", "archive",
+        "candleoflordothe0000phil", alt_scans=("candlelordandot01broogoog",),
+        text_starts="good will of Him that dwelt in the bush", body_starts="Moses had been young",
+        ends_before="THE PILLAR IN GOD", scripture_ref="Deuteronomy 33:16",
+    ),
+    SermonEntry(
+        "the-need-of-self-respect", "The Need of Self-Respect",
+        "phillips-brooks", "archive",
+        "candleoflordothe0000phil", alt_scans=("candlelordandot01broogoog",),
+        text_starts="Son of Man, stand upon thy feet", body_starts="THERE are many passages",
+        ends_before="THE HEROISM OF FOREIGN MISSIONS", scripture_ref="Ezekiel 2:1",
+    ),
+    SermonEntry(
+        "a-whitsunday-sermon", "A Whitsunday Sermon",
+        "phillips-brooks", "archive",
+        "candleoflordothe0000phil", alt_scans=("candlelordandot01broogoog",),
+        text_starts="We have not so much as heard whether", body_starts="Ir is always strange to us",
+        ends_before="CHRIST THE FOOD OF MAN", scripture_ref="Acts 19:2",
+    ),
+    SermonEntry(
+        "christ-the-food-of-man", "Christ the Food of Man",
+        "phillips-brooks", "archive",
+        "candleoflordothe0000phil", alt_scans=("candlelordandot01broogoog",),
+        text_starts="The Jews therefore strove among themselves", body_starts="Any one who suddenly came",
+        ends_before="THE MANLINESS OF CHRIST", scripture_ref="John 6:52",
+    ),
+    SermonEntry(
+        "the-three-stages-of-the-souls-progress", "The Three Stages of the Soul's Progress",
+        "bernard-of-clairvaux",
+        "archive", "stbernardssermon01bern",
+        text_starts="Let Him kiss me with", body_starts="Yesterday, my brethren, if you recollect",
+        ends_before="On the Four Orders of Spirits", scripture_ref="Song of Solomon 1:2",
+    ),
+    SermonEntry(
+        "on-the-kiss-of-the-lords-feet", "On the Kiss of the Lord's Feet",
+        "bernard-of-clairvaux",
+        "archive", "stbernardssermon01bern",
+        text_starts="Let Him kiss me with", body_starts="In order to connect the present",
+        ends_before="On the Love of the Spouse, and on the Attention", scripture_ref="Song of Solomon 1:2",
+    ),
+    SermonEntry(
+        "on-the-love-of-the-spouse", "On the Love of the Spouse",
+        "bernard-of-clairvaux",
+        "archive", "stbernardssermon01bern",
+        text_starts="Let Him kiss me with", body_starts="I have brought trouble upon myself",
+        ends_before="On the Kiss of the Mouth interpreted", scripture_ref="Song of Solomon 1:2",
+    ),
+    SermonEntry(
+        "gratitude-not-a-sordid-affection", "Gratitude, Not a Sordid Affection",
+        "thomas-chalmers", "archive", "sermonsdiscourse02chal", alt_scans=("sermonsdiscoursesd02chal", "sermonsanddisco03chalgoog"),
+        text_starts="We love him, because he", body_starts="Some theologians have exacted",
+        ends_before="SERMON XI.", scripture_ref="1 John 4:19",
+    ),
 ]
