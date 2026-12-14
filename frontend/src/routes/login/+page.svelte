@@ -6,7 +6,7 @@
 	import { auth } from '$lib/auth.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { localizeHref, deLocalizeHref } from '$lib/paraglide/runtime';
-	import { authErrorKey } from '$lib/authErrors';
+	import { AUTH_CANCELLED, authErrorKey } from '$lib/authErrors';
 	import { safeRedirect } from '$lib/safeRedirect';
 	import BrandMark from '$lib/components/BrandMark.svelte';
 	import GoogleButton from '$lib/components/GoogleButton.svelte';
@@ -188,8 +188,10 @@
 		error = null;
 		if (mode === 'signup') signupStarted();
 		const err = await auth.signInWithGoogle();
-		// On success the browser navigates to Google; only reachable on error.
-		if (err) {
+		// On the website success navigates to Google; in the app the session
+		// arrives and the page moves on. A closed Google sheet says nothing.
+		if (err === AUTH_CANCELLED) busy = false;
+		else if (err) {
 			error = t(authErrorKey(err));
 			busy = false;
 		}

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/stores';
 	import { auth } from '$lib/auth.svelte';
+	import { AUTH_CANCELLED } from '$lib/authErrors';
 	import { i18n } from '$lib/i18n.svelte';
 	import { getLang } from '$lib/lang.svelte';
 	import { localizeHref } from '$lib/paraglide/runtime';
@@ -106,7 +107,7 @@
 		started = true;
 		const err = await auth.signInWithGoogle(returnTo);
 		busy = false;
-		if (err) signInSheet.show(source);
+		if (err && err !== AUTH_CANCELLED) signInSheet.show(source);
 	}
 </script>
 
@@ -150,7 +151,7 @@
 				<span>{cta}</span>
 				<Icon name="chevron-right" size={16} class="signup-arrow" mirror={false} />
 			</a>
-			{#if auth.enabled}
+			{#if auth.enabled && auth.googleEnabled}
 				<button type="button" class="btn btn-ghost signup-google" onclick={google} disabled={busy}>
 					<GoogleMark />
 					{t('login.google')}

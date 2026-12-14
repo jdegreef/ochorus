@@ -14,7 +14,8 @@ vi.mock('$env/dynamic/public', () => ({
 const auth = vi.hoisted(() => ({ signInWithGoogleIdToken: vi.fn().mockResolvedValue(null) }));
 vi.mock('$lib/auth.svelte', () => ({ auth }));
 
-const { ONE_TAP_ENABLED, makeNonce, oneTapAllowedOn, promptOneTap, signInWithCredential } =
+const { makeNonce } = await import('./nonce');
+const { ONE_TAP_ENABLED, oneTapAllowedOn, promptOneTap, signInWithCredential } =
 	await import('./oneTap');
 const { noteSignupSource, signupSource } = await import('./signupSource');
 const { signInSheet } = await import('./signInSheet.svelte');

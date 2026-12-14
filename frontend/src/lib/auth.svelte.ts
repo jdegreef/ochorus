@@ -1,8 +1,10 @@
 import { browser } from '$app/environment';
-import { AUTH_NOT_CONFIGURED } from './authErrors';
+import { env } from '$env/dynamic/public';
+import { AUTH_CANCELLED, AUTH_NOT_CONFIGURED } from './authErrors';
 import { apiFetch, setAuthTokenProvider } from './api';
 import { authEnabled, supabase } from './supabase';
-import { IS_APP } from './platform';
+import { APP_PLATFORM, IS_APP, googleIdToken } from './platform';
+import { makeNonce } from './nonce';
 import { SITE_URL } from './config';
 import { readerPrefs } from './readerPrefs.svelte';
 import { listen } from './listen.svelte';
@@ -47,6 +49,9 @@ function deviceTimezone(): string {
 
 // A CODE, not a sentence: the page localizes it (see $lib/authErrors).
 const NOT_CONFIGURED = AUTH_NOT_CONFIGURED;
+/** The OAuth web client ID (public, One Tap's too): the Android app hands it
+ *  to the phone's Google sign-in. */
+const GOOGLE_CLIENT_ID = env.PUBLIC_GOOGLE_CLIENT_ID?.trim() || '';
 
 /**
  * The web address an emailed link (or Google) brings the reader back to: this
@@ -149,13 +154,14 @@ export function signInPending(): boolean {
 class Auth {
 	enabled = authEnabled;
 	/**
-	 * Google sign-in (the button; One Tap is gated in $lib/oneTap). Not in the
-	 * phone app: Google refuses OAuth in an embedded web view, native Google
-	 * sign-in needs its own iOS / Android OAuth clients, and offering it there
-	 * obliges Sign in with Apple too (App Store guideline 4.8) — see
-	 * frontend/MOBILE.md, roadmap item 3.
+	 * Google sign-in (the button; One Tap is gated in $lib/oneTap). In the
+	 * phone app only on Android, and only when this build has the Google web
+	 * client ID: Google refuses OAuth in an embedded web view, so the app signs
+	 * in with the phone's own Google account instead (`#signInWithAppGoogle`).
+	 * Not on iOS: offering Google there obliges Sign in with Apple too (App
+	 * Store guideline 4.8) — see frontend/MOBILE.md, "Sign-in in the app".
 	 */
-	googleEnabled = !IS_APP;
+	googleEnabled = !IS_APP || (APP_PLATFORM === 'android' && GOOGLE_CLIENT_ID !== '');
 	/**
 	 * The app signs in by an emailed one-time CODE, typed in: a link in an
 	 * email cannot come back to the app (no Universal Links yet), so the magic
@@ -431,10 +437,15 @@ class Auth {
 		return error ? error.code || 'unexpected_failure' : null;
 	}
 
-	/** OAuth via Google. On success the browser navigates away to Google. */
+	/**
+	 * OAuth via Google. On the website the browser navigates away to Google on
+	 * success; in the app it resolves once signed in (the auth listener has the
+	 * session), or with AUTH_CANCELLED when the reader closed Google's sheet.
+	 */
 	async signInWithGoogle(returnTo?: string): Promise<string | null> {
 		const sb = await this.#client();
 		if (!sb) return NOT_CONFIGURED;
+		if (IS_APP) return this.#signInWithAppGoogle();
 		const { error } = await sb.auth.signInWithOAuth({
 			provider: 'google',
 			options: { redirectTo: returnUrl(returnTo) }
@@ -459,6 +470,21 @@ class Auth {
 		const { error } = await sb.auth.signInWithIdToken({ provider: 'google', token, nonce });
 		// `||`, not `??`: see signIn.
 		return error ? error.code || 'unexpected_failure' : null;
+	}
+
+	/**
+	 * The app's Google sign-in: the phone's Google account sheet hands back an
+	 * ID token carrying the nonce's hash, traded for a session exactly as One
+	 * Tap's credential is. A new account is credited to the prompt the reader
+	 * followed by the auth listener, as for Google on the website.
+	 */
+	async #signInWithAppGoogle(): Promise<string | null> {
+		if (!this.googleEnabled) return NOT_CONFIGURED;
+		const nonce = await makeNonce();
+		const got = await googleIdToken(GOOGLE_CLIENT_ID, nonce.hashed);
+		if (got === 'cancelled') return AUTH_CANCELLED;
+		if (got === 'failed') return 'unexpected_failure';
+		return this.signInWithGoogleIdToken(got.idToken, nonce.raw);
 	}
 
 	/**

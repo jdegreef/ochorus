@@ -21,6 +21,9 @@ import { IS_APP } from './platform';
 
 /** Our own codes, for failures that never reach Supabase. */
 export const AUTH_NOT_CONFIGURED = 'not_configured';
+/** The reader closed the app's Google account sheet: not a failure, so
+ *  callers show nothing and give the button back. */
+export const AUTH_CANCELLED = 'cancelled';
 
 const KEYS: Record<string, string> = {
 	// Nothing to sign in with — no Supabase project is wired up in this build.

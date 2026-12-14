@@ -10,7 +10,7 @@ The phone apps are the same SvelteKit reader as the website, wrapped by
 | Images | served by the site itself | loaded from `https://ochorus.com`, not bundled (see below) |
 | Size | everything under `static/` | ~12 MB, capped at 14 MB (`bundle-budget.json` `appBundle`); Chinese, Japanese and Korean fonts download when needed (see "CJK fonts in the app") |
 | Offline | service worker + Cache API | downloaded books on the phone's own storage (see "Offline books in the app") |
-| Sign-in | Supabase: password, magic link, Google | Supabase: password and emailed one-time codes (see "Sign-in in the app") |
+| Sign-in | Supabase: password, magic link, Google | Supabase: password, emailed one-time codes, and Google on Android (see "Sign-in in the app") |
 | Needs the API to build | yes (prerender) | no |
 
 The app bundle is copied into two native projects, which are committed:
@@ -31,7 +31,8 @@ The app bundle is copied into two native projects, which are committed:
 - `$lib/platform` today: `canShare` / `share` / `shareFile` (the OS share
   sheet — every share action, quote and testimony cards included),
   `setWidgetSnapshot` (the home-screen widgets, see "Home-screen widgets"), `authStorage`
-  (where supabase-js keeps the session, see "Sign-in in the app"), `onBack`
+  (where supabase-js keeps the session, see "Sign-in in the app"),
+  `googleIdToken` and `APP_PLATFORM` (Google sign-in on Android, same section), `onBack`
   (what Android's Back closes first), `openExternal` (the
   system browser), `setStatusBar` (called by `$lib/theme` beside
   `<meta name="theme-color">`) and `startAppShell` (once, from the root
@@ -221,13 +222,36 @@ one:
   page on **ochorus.com** (`SITE_URL`), never at the app's origin.
 - **Password reset** sends the website's link (`https://ochorus.com/reset-password`):
   the new password is chosen there and the reader signs in back in the app.
-- **No Google** (`auth.googleEnabled`, `ONE_TAP_ENABLED`): see the roadmap.
+- **Google, on Android only.** Google refuses its OAuth page in an embedded
+  web view and One Tap's script does not run there (`ONE_TAP_ENABLED` stays
+  off), so the app signs in with the phone's own Google account:
+  `googleIdToken` in `$lib/platform` opens Android's Credential Manager
+  sheet through `@capgo/capacitor-social-login` (8.x, the Capacitor 8 line)
+  and returns Google's ID token, which `auth.signInWithGoogle` trades with
+  `signInWithIdToken` and a nonce (`$lib/nonce`), exactly as One Tap does on
+  the website. A new account is credited to the prompt the reader followed
+  by the auth listener, as for Google on the website; a closed sheet is
+  `AUTH_CANCELLED` and shows nothing. `auth.googleEnabled` is true in the app
+  only when `APP_PLATFORM` is `android` and `app-env/.env` has
+  `PUBLIC_GOOGLE_CLIENT_ID`, the OAuth **web** client ID (the website's, which
+  Supabase's Google provider already lists, and the audience of the token
+  Android returns). `capacitor.config.ts` keeps the plugin's other providers
+  out of the build (Facebook's SDK would add the AD_ID permission).
+- **No Google on iOS.** Offering it there obliges Sign in with Apple too (App
+  Store guideline 4.8): see the roadmap.
 - **Account deletion** (App Store 5.1.1(v)) is Settings → Account → Delete my
   account, the same API call and sign-out as on the website.
 
 Founder setup (Supabase email templates must carry `{{ .Token }}`, the
 redirect allow-list, the anon key in `app-env/.env`):
-`docs/launch-checklist.md` §2.6.
+`docs/launch-checklist.md` §2.6. Google on Android additionally needs, in the
+same Google Cloud project as the web client, an **Android** OAuth client for
+package `com.ochorus.app` with the SHA-1 of every key that signs a build you
+test: the debug key (`cd android && ./gradlew signingReport`; the Android APK
+workflow's builds use CI's debug key), the upload key, and Play's app-signing
+key (Play Console → Test and release → App integrity). Without it the sheet
+fails with `[28444] Developer console is not set up correctly`. Then set
+`PUBLIC_GOOGLE_CLIENT_ID` in `app-env/.env`.
 
 ## Home-screen widgets
 
@@ -503,14 +527,13 @@ Making them visible needs one of (follow-ups, each needing device testing):
    "Offline books in the app".
 3. **Sign-in:** ~~email + password and emailed codes~~ — done (Oct 2026);
    see "Sign-in in the app". Still to do:
-   - **Google and Apple.** Native Google sign-in (Google refuses OAuth in an
-     embedded web view) needs Google Cloud OAuth clients for iOS and Android
-     and a plugin that hands Supabase an ID token (`signInWithIdToken`, as
-     One Tap already does on the website). Offering Google on iOS then
-     requires **Sign in with Apple** too (guideline 4.8), which needs the paid
-     Apple Developer account. The seam: `auth.googleEnabled` in
-     `$lib/auth.svelte` and `ONE_TAP_ENABLED` in `$lib/oneTap`, both off
-     in the app; a native sign-in gets a function in `$lib/platform`.
+   - ~~**Google on Android**~~ — done (Dec 2026); see "Sign-in in the app".
+   - **Google and Apple on iOS.** An iOS OAuth client (its reversed ID as a
+     URL scheme in `Info.plist`, `iOSClientId` in the plugin's `initialize`),
+     and **Sign in with Apple** alongside it (guideline 4.8), which needs the
+     paid Apple Developer account, the capability, Supabase's Apple provider,
+     and `apple: true` in `capacitor.config.ts`. The same plugin does both;
+     `auth.googleEnabled` gates on `APP_PLATFORM`.
    - **Universal Links / App Links**, so an email's link opens the app:
      `/.well-known/apple-app-site-association` (needs the Apple Team ID) and
      `assetlinks.json` (needs the Play signing key's SHA-256) on ochorus.com,
