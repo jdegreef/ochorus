@@ -1,0 +1,136 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "brave-for-god-4",
+  "language": "id",
+  "title": "Berani bagi Allah: Buku Keempat",
+  "subtitle": "Enam orang lagi yang mengikut Yesus ke seluruh dunia",
+  "cover_title": "Berani bagi Allah",
+  "description": "Enam kisah nyata lagi tentang iman, diceritakan dengan sederhana untuk pembaca muda: seorang laki-laki yang menguburkan keluarganya sendiri di sebuah pulau yang jauh, lalu tetap tinggal dan menggali sumur yang memenangkan pulau itu bagi Allah; seorang gadis Wales yang berjalan tanpa alas kaki melintasi bukit-bukit demi sebuah Alkitab; seorang mantan budak yang membawa Injil ke Jamaika sebelum Carey berlayar; seorang pemain kriket terkenal yang memberikan hartanya demi hutan-hutan Afrika; seorang pelukis yang menukar ketenaran dengan padang gurun; dan seorang dokter yang membuka pintu rumah sakit bagi kaum perempuan India. Buku keempat dari Berani bagi Allah.",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Apa itu Berani bagi Allah: Buku Keempat?",
+    "answer": "Ini adalah buku keempat dari Berani bagi Allah, kisah-kisah nyata tentang iman yang diceritakan dengan sederhana untuk pembaca muda. Keenam kisahnya bercerita tentang John Paton, Mary Jones, George Liele, C. T. Studd, Lilias Trotter, dan Ida Scudder, orang-orang yang meninggalkan kenyamanan, keamanan, atau ketenaran untuk mengikut Allah."
+   },
+   {
+    "question": "Bagaimana sebuah sumur memenangkan sebuah pulau bagi Allah?",
+    "answer": "John Paton dibesarkan dalam keluarga Skotlandia yang miskin dan rajin berdoa. Pada tahun 1858 ia berlayar ke Hebrides Baru, tempat orang asing kadang-kadang dibunuh. Setelah mengalami duka yang besar, ia menetap di pulau Aniwa dan menggali untuk mencari air tawar, hal yang dianggap mustahil oleh penduduknya. Ketika air memancar dari dalam tanah, mereka mulai berkata bahwa kalau ia benar tentang air yang tersembunyi, mungkin ia juga benar tentang Allah yang tersembunyi."
+   },
+   {
+    "question": "Mengapa Mary Jones berjalan kaki demi sebuah Alkitab?",
+    "answer": "Mary Jones adalah seorang gadis Wales yang menabung uang recehnya selama bertahun-tahun untuk membeli Alkitabnya sendiri. Satu-satunya orang yang menjual Alkitab berbahasa Wales, pendeta Thomas Charles, tinggal di Bala, sekitar empat puluh kilometer jauhnya di balik bukit-bukit. Ia berjalan kaki ke sana, sebagian besar tanpa alas kaki supaya sepatunya tidak rusak. Meskipun semua Alkitab sudah dijanjikan kepada orang lain, Pak Charles begitu tersentuh oleh perjalanannya sehingga ia memberikan satu kepadanya."
+   },
+   {
+    "question": "Siapakah George Liele?",
+    "answer": "George Liele lahir sebagai budak di Amerika dan mulai berkhotbah bahkan selagi ia masih diperbudak. Tuannya yang Kristen memerdekakannya supaya ia dapat berkhotbah. Kemudian, untuk mempertahankan kemerdekaannya, ia bekerja untuk melunasi ongkos pelayarannya dan berlayar ke Jamaika, tempat ia berkhotbah kepada para budak di perkebunan-perkebunan tebu. Ia melakukannya bertahun-tahun sebelum William Carey berlayar ke India, sehingga ia menjadi salah satu misionaris paling pertama yang diutus dari Amerika."
+   },
+   {
+    "question": "Apa yang diberikan oleh C. T. Studd?",
+    "answer": "C. T. Studd adalah seorang pemain kriket Inggris yang terkenal dari keluarga kaya. Ia bergabung dengan sekelompok pemuda yang disebut Cambridge Seven, yang pergi ke Tiongkok sebagai misionaris, dan ketika ia menerima harta warisannya yang besar, ia memberikannya. Bertahun-tahun kemudian, meskipun orang berkata ia sudah terlalu tua dan sakit, ia pergi ke hutan-hutan Kongo untuk berkhotbah di tempat yang tidak mau didatangi orang lain."
+   },
+   {
+    "question": "Bagaimana kisah Lilias Trotter dan Ida Scudder?",
+    "answer": "Lilias Trotter adalah seorang pelukis berbakat yang diberi tahu oleh guru seni terkenal John Ruskin bahwa ia dapat menjadi salah satu pelukis besar pada zamannya, tetapi ia memilih Allah dan pergi ke Aljazair untuk tinggal di tengah orang-orang yang jarang mendengar tentang Yesus. Ida Scudder pergi meninggalkan India ketika masih gadis, tetapi tiga ketukan di malam hari — dari tiga laki-laki yang istrinya berada dalam bahaya saat melahirkan dan, menurut adat, tidak boleh diperiksa oleh dokter laki-laki — membuatnya kembali untuk menjadi dokter dan membuka pintu rumah sakit bagi kaum perempuan India."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Sebuah karya asli Ochorus (Ochorus Original), ditulis untuk pembaca muda, bebas dibaca dan dibagikan. Kisah-kisahnya benar; cara penceritaannya adalah milik kami sendiri. Kutipan Kitab Suci dalam edisi ini diambil dari Open Word Bible (OWB), edisi Balanced (domain publik, CC0).",
+  "cover_url": "/covers/art/brave-for-god-4.jpg",
+  "pdf_url": "",
+  "cover_color": "#2f5a8a",
+  "series": [
+   "brave-for-god"
+  ],
+  "series_position": 4,
+  "sort_order": 74,
+  "is_published": true,
+  "created_at": "2026-12-05T12:00:00Z",
+  "updated_at": "2026-12-05T12:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "id"
+  ],
+  "order": 1,
+  "title": "John Paton: Orang yang Menggali Mencari Air",
+  "body_html": "<p>John Paton dibesarkan dalam sebuah keluarga miskin di Skotlandia, di sebuah pondok kecil tempat ayahnya begitu sering dan begitu hangat berdoa dengan suara keras sampai anak-anaknya setengah percaya bahwa surga ada tepat di balik dinding. Ketika John sudah dewasa, ia mendengar tentang penduduk Hebrides Baru — pulau-pulau jauh di Laut Selatan tempat belum pernah ada orang yang menceritakan tentang Yesus kepada penduduknya, dan tempat orang asing kadang-kadang dibunuh. John memutuskan untuk pergi. Ketika seorang laki-laki tua memperingatkannya bahwa ia akan dimakan oleh kanibal, John menjawab bahwa begitu ia mati, tidak ada bedanya apakah ia dimakan kanibal atau dimakan cacing — yang penting adalah melakukan apa yang Allah minta.</p><p>Pada tahun 1858 John dan istrinya yang masih muda, Mary, berlayar ke pulau Tanna dan membangun sebuah rumah kecil di tepi pantai. Tetapi hampir seketika itu juga, duka yang besar menimpa mereka. Mary dan bayi laki-laki mereka sama-sama jatuh sakit dan meninggal, hanya beberapa bulan setelah mereka tiba. John menggali kubur mereka dengan tangannya sendiri dan menguburkan mereka di pulau yang sepi itu. Belakangan ia berkata bahwa seandainya ia tidak yakin Yesus dekat dengannya, ia rasa duka itu pasti sudah membuatnya gila.</p><p>Ia tidak melarikan diri. John tetap tinggal di Tanna seorang diri di tengah orang-orang yang sering mengancam akan membunuhnya. Banyak malam ia berbaring terjaga, mendengarkan bunyi orang-orang yang mengendap-endap ke pintunya, dan berulang kali Allah melindunginya. Akhirnya, ketika bahayanya menjadi terlalu besar, ia melarikan diri ke pulau lain — tetapi tugasnya belum selesai.</p><p>Di pulau kecil Aniwa, John mencoba sesuatu yang dianggap gila oleh penduduk pulau itu: ia mulai menggali lubang yang dalam di tanah untuk mencari air tawar. Penduduk di sana hanya mengenal air yang turun sebagai hujan dari langit, dan mereka menertawakan misionaris aneh yang menggali ke bawah dan bukannya memandang ke atas. Lalu, jauh di bawah, John menemukan air yang sejuk dan jernih menggelegak keluar dari dalam bumi. Penduduk pulau itu tercengang — air dari dalam tanah, seperti hujan dari bawah! Kalau misionaris itu benar tentang air yang tersembunyi, mereka mulai berkata, mungkin ia juga benar tentang Allah yang tersembunyi.</p><p>Sedikit demi sedikit penduduk Aniwa berpaling dari ketakutan-ketakutan lama mereka untuk mengikut Yesus. John Paton memberikan Alkitab kepada mereka dalam bahasa mereka sendiri dan tinggal di tengah mereka selama bertahun-tahun — orang yang telah menguburkan keluarganya sendiri di pantai yang jauh, tetapi tetap tinggal. Ia telah belajar bahwa Allah layak dipercaya bahkan di dalam duka yang paling dalam, dan bahwa satu hati yang berani, yang ditanam di tempat yang sulit, dapat membuat seluruh pulau berpaling ke surga.</p>",
+  "word_count": 420
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "id"
+  ],
+  "order": 2,
+  "title": "Mary Jones: Gadis yang Berjalan Kaki demi Sebuah Alkitab",
+  "body_html": "<p>Mary Jones adalah putri seorang penenun miskin yang dibesarkan di sebuah pondok kecil di antara bukit-bukit hijau di Wales. Lebih dari apa pun di dunia ini, Mary merindukan satu hal — sebuah Alkitab miliknya sendiri, untuk dibaca dalam bahasanya sendiri, bahasa Wales. Tetapi pada masa itu Alkitab jarang ada dan mahal harganya, terlalu mahal bagi seorang gadis miskin, dan Alkitab terdekat yang bisa ia baca adalah milik seorang petani yang tinggal sekitar tiga kilometer jauhnya. Mary berjalan ke rumahnya berkali-kali, hanya untuk membalik-balik halamannya.</p><p>Maka Mary mulai menabung. Ia memelihara ayam dan menjual telurnya; ia mengumpulkan kayu bakar; ia mengerjakan berbagai pekerjaan kecil untuk tetangga-tetangganya; dan setiap keping uang kecil yang ia dapat ia simpan dengan hati-hati. Ia memerlukan enam tahun yang panjang. Ia masih gadis kecil ketika mulai menabung, dan sudah hampir menjadi gadis dewasa ketika akhirnya stoples uangnya cukup penuh.</p><p>Masih ada satu masalah: satu-satunya orang yang menjual Alkitab berbahasa Wales tinggal di kota Bala, sekitar empat puluh kilometer jauhnya di balik bukit-bukit. Maka pada suatu pagi Mary berangkat dengan berjalan kaki, sebagian besar perjalanan tanpa alas kaki supaya sepatunya tidak rusak, menempuh jarak sejauh itu melintasi pedesaan Wales sambil menggenggam erat uang yang ia kumpulkan dengan susah payah. Ketika ia tiba di Bala dan menemukan pendeta yang baik hati itu, Thomas Charles, ia meminta sebuah Alkitab kepadanya.</p><p>Mula-mula hatinya hampir hancur, sebab semua Alkitab sudah dijanjikan kepada orang lain — setiap satunya. Tetapi ketika Pak Charles melihat betapa jauhnya gadis itu berjalan, berapa tahun ia menabung, dan bagaimana ia menangis membayangkan harus pulang tanpa Alkitab, ia tidak tega. Ia tetap memberikan salah satu Alkitab yang sudah dijanjikan itu kepadanya, dan Mary berjalan kaki sepanjang jalan pulang, akhirnya memeluk firman Allah erat-erat di dadanya.</p><p>Tetapi perjalanan panjang Mary menghasilkan sesuatu yang jauh lebih besar daripada yang ia ketahui. Pak Charles tidak dapat melupakannya. Ia menceritakan kisah Mary kepada orang-orang Kristen lain dan bertanya: kalau seorang gadis miskin di Wales begitu menginginkan sebuah Alkitab, berapa ribu orang di seluruh dunia yang pasti juga merindukannya? Dari pertanyaan itu lahirlah sebuah pekerjaan besar — sebuah lembaga untuk mencetak Alkitab dengan harga murah dan membawanya ke setiap negeri dan setiap bahasa di bumi. Jutaan orang telah memegang sebuah Alkitab karena seorang gadis Wales pernah berjalan tanpa alas kaki melintasi bukit-bukit demi Alkitabnya sendiri. Mary Jones telah menunjukkan kepada seluruh dunia betapa berharganya firman Allah, dan betapa jauhnya hati yang berani mau pergi untuk memilikinya.</p>",
+  "word_count": 402
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "id"
+  ],
+  "order": 3,
+  "title": "George Liele: Mantan Budak yang Berlayar Lebih Dulu",
+  "body_html": "<p>George Liele lahir sebagai budak di Amerika, dahulu kala, sebelum lembaga-lembaga misi yang besar pada tahun-tahun kemudian dimulai. Ia bekerja di sebuah perkebunan dan tahu betapa pedihnya menjadi milik orang lain. Tetapi pada suatu hari George mendengar kabar baik bahwa Yesus mengasihinya dan telah mati untuk memerdekakannya — merdeka di dalam jiwanya, rantai apa pun yang membelenggu tubuhnya — dan seluruh hidupnya berubah. Ia menjadi seorang pengkhotbah, dan bahkan selagi masih menjadi budak, ia mulai bercerita kepada orang lain, kulit hitam maupun kulit putih, budak maupun orang merdeka, tentang Juruselamat itu.</p><p>George berkhotbah dengan begitu baik dan begitu setia sehingga tuannya, yang adalah orang Kristen, memerdekakannya supaya ia dapat melakukannya. Lalu tuannya meninggal, dan ada orang-orang yang mencoba memaksa George kembali menjadi budak. Untuk mempertahankan kemerdekaannya dan menjaga keluarganya tetap aman, George setuju untuk bekerja melunasi ongkos pelayarannya di sebuah kapal, dan dengan cara itulah ia berlayar jauh ke pulau Jamaika, di Laut Karibia yang hangat.</p><p>Nah, ada satu hal yang pada waktu itu tidak banyak diperhatikan orang. George Liele meninggalkan negerinya sendiri untuk membawa Injil ke negeri lain bertahun-tahun sebelum William Carey berlayar ke India. Seorang laki-laki yang dulu budak menjadi salah satu orang paling pertama yang pernah diutus dari Amerika sebagai misionaris.</p><p>Di Jamaika, George berkhotbah kepada para budak di perkebunan-perkebunan tebu, yang sangat menderita dan hampir tidak dipedulikan oleh siapa pun. Ia membaptis ratusan dari mereka dan mendirikan gereja Baptis pertama di seluruh pulau itu. Para penguasa tidak suka melihat seorang laki-laki kulit hitam mengumpulkan para budak untuk beribadah, dan mereka menjebloskan George ke penjara, bahkan merantainya. Tetapi ia tidak mau berhenti, dan gereja-gereja kecil yang telah ia dirikan malah terus bertumbuh.</p><p>George Liele tidak pernah menjadi terkenal seperti para misionaris yang datang sesudahnya. Ia tidak menulis buku-buku besar dan tidak ada lembaga yang mendukungnya — hanya hatinya yang telah dimerdekakan dan kasihnya kepada orang-orang yang telah dibuang oleh dunia. Namun pekerjaan yang ia mulai di Jamaika terus berlanjut lama sesudah ia tiada, dan beberapa gereja yang ia dirikan masih berdiri sampai hari ini. Ia telah menunjukkan bahwa tidak ada orang yang terlalu rendah, dan tidak ada masa lalu yang terlalu berat, untuk diutus oleh Allah — dan bahwa seorang laki-laki yang dulu budak dapat membawa kepada orang lain kemerdekaan yang paling besar dari semuanya.</p>",
+  "word_count": 378
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "id"
+  ],
+  "order": 4,
+  "title": "C.T. Studd: Pemain Kriket yang Memberikan Segalanya",
+  "body_html": "<p>Charles Studd — semua orang memanggilnya C.T. — adalah salah satu pemuda paling terkenal di Inggris. Ia seorang pemain kriket yang hebat, salah satu yang terbaik di seluruh negeri, yang bermain untuk tim nasional Inggris sementara orang banyak bersorak-sorai menyebut namanya. Ia juga kaya, sebab keluarganya memiliki harta yang suatu hari akan menjadi miliknya. Ia memiliki segala sesuatu yang menurut dunia seharusnya diinginkan seorang pemuda.</p><p>Tetapi C.T. telah menyerahkan hatinya kepada Yesus, dan ia mendapati bahwa ia tidak bisa bahagia hanya dengan bermain dan menghabiskan uang sementara jutaan orang belum pernah sekali pun mendengar tentang Juruselamatnya. Ketika masih muda, ia membuat pilihan yang mengejutkan: ia akan pergi ke Tiongkok sebagai misionaris. Ia bergabung dengan sekelompok pemuda dari keluarga terpandang yang bersama-sama meninggalkan masa depan yang cerah, dan yang dijuluki orang Cambridge Seven.</p><p>Lalu C.T. melakukan sesuatu yang membuat surat-surat kabar terperangah. Ketika ia cukup umur dan harta warisannya yang besar menjadi miliknya, ia memberikan hampir semuanya — ribuan demi ribuan pound — untuk memberi makan orang miskin dan menyebarkan Injil, dan hampir tidak menyisakan apa-apa untuk dirinya sendiri. Ia berkata bahwa jika Yesus Kristus sungguh-sungguh Allah, dan telah mati baginya, maka tidak ada pengorbanan yang terlalu besar untuk diberikan kepada Yesus sebagai balasannya.</p><p>C.T. melayani di Tiongkok, dan kemudian di India, tetapi bahkan ketika sudah tua dan sering sakit, ia tidak bisa tenang selama masih ada orang yang belum pernah mendengar. Ia membaca bahwa tepat di jantung Afrika tinggal suku-suku bangsa yang sama sekali tidak memiliki misionaris, dan ia tidak bisa melupakannya. Walaupun semua orang berkata bahwa ia sudah terlalu tua dan terlalu sakit, ia tetap pergi — masuk ke hutan-hutan Kongo — untuk berkhotbah di tempat yang tidak mau didatangi orang lain.</p><p>Di Afrika itulah C.T. Studd menghabiskan tahun-tahun terakhir hidupnya, mendirikan sebuah lembaga misi untuk membawa kabar baik ke tempat-tempat yang dilewati begitu saja oleh orang lain. Ia memulai hidupnya dengan ketenaran, harta, dan sebuah permainan yang dicintai seluruh negeri, dan ia telah menukar semuanya dengan sebuah gubuk di hutan dan sukacita menceritakan tentang Yesus kepada orang-orang yang terhilang. Ia telah memutuskan, dengan sederhana, bahwa Kristus lebih berharga daripada segala sesuatu yang lain digabungkan menjadi satu — dan ia hidup seperti orang yang sungguh-sungguh memercayainya.</p>",
+  "word_count": 367
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "id"
+  ],
+  "order": 5,
+  "title": "Lilias Trotter: Pelukis yang Memilih Padang Gurun",
+  "body_html": "<p>Lilias Trotter adalah seorang perempuan muda di Inggris yang memiliki karunia yang luar biasa: ia pandai melukis. Ia melihat warna dan cahaya dengan cara yang jarang dimiliki orang, dan salah satu guru seni terhebat di seluruh Inggris, seorang tokoh terkenal bernama John Ruskin, berkata kepadanya bahwa jika ia mengabdikan diri pada seni lukis, ia dapat menjadi salah satu pelukis terbesar yang pernah dimiliki negeri itu. Itu janji yang memukau, dan janji itu benar.</p><p>Tetapi Lilias lebih mengasihi Yesus daripada melukis. Ia sudah mulai menolong perempuan-perempuan dan gadis-gadis miskin di jalan-jalan London yang gelap, yang tidak punya siapa pun untuk memedulikan mereka, dan perlahan-lahan ia merasa Allah menarik hatinya ke arah kehidupan yang lebih sulit dan jauh dari gemerlap. Ia harus memilih antara ketenaran yang dijanjikan gurunya dan pekerjaan yang sunyi dan penuh pengorbanan yang ia yakini sedang Allah minta darinya.</p><p>Lilias memilih Allah. Ia melepaskan masa depan yang cemerlang di bidang seni yang menurut semua orang seharusnya ia raih, dan sebaliknya ia berlayar ke Afrika Utara, ke negeri Aljazair, untuk tinggal di tengah orang-orang yang menganut agama lain dan yang sangat jarang mendengar tentang Yesus. Bagi banyak orang, itu tampak seperti menyia-nyiakan karunia yang besar.</p><p>Di Aljazair, Lilias mendapati bahwa pekerjaan itu berjalan lambat dan terasa sepi. Hanya sedikit orang yang mau mendengarkan; sebagian dari mereka yang percaya diperlakukan dengan kejam karenanya; dan hasilnya datang hanya sedikit demi sedikit, seperti air yang meresap ke dalam tanah yang kering. Namun ia tidak menyerah. Ia mempelajari bahasanya, tinggal di tengah penduduk, mengasihi anak-anak, dan menetap di sana hampir empat puluh tahun — hampir sepanjang masa dewasanya.</p><p>Dan ternyata karunianya sama sekali tidak sia-sia. Lilias memakai kuasnya untuk membuat buku-buku kecil yang penuh gambar indah, yang menceritakan kisah Yesus dengan cara yang dapat dipahami dan dihargai oleh orang-orang di sekitarnya. Ia telah melepaskan ketenaran supaya dapat setia, dan ia telah belajar bahwa hidup yang paling kecil dan paling sulit yang dicurahkan bagi Allah lebih berharga daripada hidup yang paling megah yang disimpan untuk diri sendiri. Padang gurun yang ia pilih akhirnya berbunga, karena seorang pelukis besar memutuskan bahwa Yesuslah mahakaryanya.</p>",
+  "word_count": 347
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "id"
+  ],
+  "order": 6,
+  "title": "Ida Scudder: Dokter yang Menjawab Tiga Ketukan",
+  "body_html": "<p>Ida Scudder dibesarkan dalam sebuah keluarga misionaris di India, dan ia sangat yakin bahwa ia tidak menginginkan kehidupan seperti itu bagi dirinya sendiri. Ia sudah melihat betapa beratnya hidup itu, dan ketika menjadi gadis dewasa ia kembali ke Amerika, bertekad untuk menjalani hidup yang lebih mudah dan lebih bahagia, jauh dari semua itu. Tetapi Allah sudah menyiapkan sebuah kejutan baginya di India yang akan mengubah segalanya.</p><p>Pada suatu malam, ketika Ida sedang mengunjungi orang tuanya, tiga orang laki-laki datang mengetuk pintu, satu demi satu. Masing-masing mempunyai istri yang sakit parah dan berada dalam bahaya besar saat berjuang melahirkan bayinya. Ida menawarkan untuk segera mengutus ayahnya, seorang dokter — tetapi setiap laki-laki itu menolak dengan ngeri, sebab menurut adat mereka, tidak ada laki-laki yang bukan anggota keluarga, bahkan seorang dokter pun, yang boleh masuk ke kamar itu, dan sama sekali tidak ada dokter perempuan. Seorang perempuan hanya boleh ditolong oleh perempuan.</p><p>Ida tetap memanggil seorang dokter, tetapi dokter itu laki-laki, sehingga ketiga keluarga itu menolaknya. Pada satu malam yang mengerikan itu, ketiga perempuan muda itu meninggal — bukan karena tidak ada yang bisa menyelamatkan mereka, melainkan karena tidak ada perempuan yang memiliki keahlian untuk mencobanya. Ida tidak bisa tidur. Ia berbaring terjaga, terus-menerus teringat akan kisah mereka, dan pada pagi harinya ia tahu bahwa Allah ternyata memanggilnya untuk menyerahkan hidupnya bagi India — kali ini sebagai seorang dokter.</p><p>Maka Ida kembali ke Amerika, kali ini bukan untuk melarikan diri, melainkan untuk belajar, dan ia dididik menjadi salah satu dokter perempuan pertama pada zamannya. Lalu ia kembali ke India dengan tas dokternya dan sebuah tujuan yang membara: supaya kaum perempuan tidak pernah lagi mati hanya karena tidak ada perempuan yang dapat menolong mereka.</p><p>Ida memulai dari hal kecil, memeriksa beberapa pasien di beranda rumahnya, tetapi kebutuhannya begitu besar sehingga pekerjaan itu terus bertambah besar. Ia membangun sebuah rumah sakit, lalu sebuah sekolah kedokteran yang besar untuk melatih perempuan-perempuan India menjadi dokter dan perawat, supaya pelayanan penyembuhan itu menyebar jauh melampaui apa pun yang dapat ia lakukan seorang diri. Ribuan demi ribuan nyawa diselamatkan melalui pintu-pintu yang dibuka oleh Ida Scudder. Ketika masih gadis, ia pernah lari meninggalkan India, tetapi tiga ketukan di malam hari telah membuatnya berbalik — dan ia telah belajar bahwa Allah dapat mengambil hal yang paling ingin kita hindari dan menjadikannya pekerjaan yang paling berani dan paling indah dalam hidup kita.</p>",
+  "word_count": 392
+ }
+}
+]

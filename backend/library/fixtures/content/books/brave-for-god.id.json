@@ -1,0 +1,143 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "brave-for-god",
+  "language": "id",
+  "title": "Berani bagi Allah",
+  "subtitle": "Enam orang yang mengikut Yesus ke seluruh dunia",
+  "description": "Enam kisah nyata tentang iman, diceritakan dengan sederhana untuk pembaca muda: seorang anak laki-laki yang dibawa pergi dengan kapal budak, yang kemudian memberikan Alkitab kepada bangsanya dalam bahasa mereka sendiri; seorang gadis pekerja pabrik yang tidak takut apa pun; seorang pria yang berdoa untuk sarapan dan memberi makan sepuluh ribu anak yatim piatu; seorang pembantu rumah tangga yang memimpin seratus anak melintasi pegunungan; dan masih banyak lagi. Orang-orang biasa yang percaya kepada Allah dan dijadikan berani — dari Afrika dan Asia sampai ke ujung-ujung bumi.",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Tentang apakah buku Berani bagi Allah?",
+    "answer": "Buku ini adalah kumpulan enam kisah nyata tentang iman, diceritakan dengan sederhana untuk pembaca muda. Setiap kisah bercerita tentang orang biasa yang percaya kepada Allah dan dijadikan berani — seorang anak laki-laki yang dibawa pergi dengan kapal budak dan kelak memberikan Alkitab kepada bangsanya dalam bahasa mereka sendiri, seorang gadis pekerja pabrik yang tidak takut apa pun, seorang pria yang berdoa untuk sarapannya dan memberi makan sepuluh ribu anak yatim piatu, seorang pembantu rumah tangga yang memimpin seratus anak melintasi pegunungan, dan masih banyak lagi, yang dikumpulkan dari Afrika, Asia, dan ujung-ujung bumi."
+   },
+   {
+    "question": "Untuk siapakah buku ini ditulis?",
+    "answer": "Untuk pembaca muda. Kisah-kisahnya diceritakan dengan sederhana dan singkat supaya anak-anak dapat mengikutinya, dengan memakai kehidupan nyata orang-orang beriman untuk menunjukkan seperti apa percaya kepada Allah itu. Buku ini dimaksudkan untuk dibacakan kepada anak-anak atau dibaca sendiri oleh mereka, sehingga mereka mendapat pahlawan iman yang sungguh-sungguh ada, bukan pahlawan rekaan."
+   },
+   {
+    "question": "Apakah kisah-kisah dalam buku ini benar-benar terjadi?",
+    "answer": "Ya — keenamnya adalah kisah nyata tentang orang-orang sungguhan yang percaya kepada Allah dan dijadikan berani. Buku ini diambil dari kehidupan para misionaris, pelayan, dan orang percaya yang sungguh-sungguh ada dari seluruh dunia, dan menyajikan keberanian serta iman mereka dalam bentuk yang dapat dipahami pembaca muda dan memberi mereka semangat."
+   },
+   {
+    "question": "Siapa saja tokoh dalam kisah-kisah ini?",
+    "answer": "Di antaranya ada seorang anak laki-laki yang dibawa pergi dengan kapal budak dan setelah dewasa memberikan Kitab Suci kepada bangsanya dalam bahasa mereka sendiri, seorang gadis pekerja pabrik yang pemberani, seorang pria yang memberi makan sepuluh ribu anak yatim piatu lewat doa yang dijawab, dan seorang pembantu rumah tangga yang memimpin seratus anak ke tempat aman melintasi pegunungan. Mereka adalah orang-orang biasa dari banyak negeri yang dijadikan berani oleh Allah."
+   },
+   {
+    "question": "Apakah pelajaran utama buku ini?",
+    "answer": "Bahwa Allah mengambil orang-orang biasa yang percaya kepada-Nya dan menjadikan mereka berani. Kisah-kisah ini dipilih untuk menunjukkan kepada anak-anak bahwa keberanian dalam hidup Kristen tidak datang dari menjadi istimewa atau kuat dalam diri sendiri, tetapi dari percaya kepada Allah — dan bahwa Dia telah memakai segala macam orang, dari banyak tempat, untuk melakukan hal-hal besar bagi-Nya."
+   },
+   {
+    "question": "Mengapa kisah-kisahnya berasal dari begitu banyak negara?",
+    "answer": "Karena buku ini mengumpulkan pahlawan-pahlawannya dari Afrika, Asia, dan ujung-ujung bumi untuk menunjukkan kepada anak-anak bahwa iman dan keberanian tidak terikat pada satu tempat atau satu bangsa. Allah telah menjadikan orang-orang percaya biasa berani di seluruh dunia, dan beragamnya kisah ini menolong pembaca muda melihat jangkauan Injil yang mendunia dan Allah yang bekerja di mana-mana."
+   },
+   {
+    "question": "Bagaimana buku ini dapat dipakai bersama anak-anak?",
+    "answer": "Buku ini dapat dibacakan kepada anak-anak yang lebih kecil, satu kisah setiap kali, atau dibaca sendiri oleh anak-anak yang lebih besar. Kisah-kisahnya yang singkat dan nyata cocok untuk dibaca bersama keluarga, sebelum tidur, atau di kelas, sehingga orang tua dan guru mendapat contoh iman yang nyata untuk dibagikan, dan anak-anak mendapat pahlawan yang berani dan mudah diingat untuk dikagumi dan diteladani."
+   },
+   {
+    "question": "Dari mana sebaiknya pembaca mulai?",
+    "answer": "Dari kisah mana saja di antara keenamnya, karena setiap kisah berdiri sendiri — satu kisah setiap malam, atau satu kisah sekali duduk. Buku ini dibuat untuk dibaca sepotong-sepotong, jadi seorang anak atau sebuah keluarga dapat mulai dari kisah yang terdengar paling seru dan membiarkan kisah-kisah nyata tentang orang biasa yang dijadikan berani itu menuntun mereka ke kisah-kisah lainnya."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Sebuah Ochorus Original, ditulis untuk pembaca muda, bebas dibaca dan dibagikan. Kisah-kisahnya nyata; cara penuturannya milik kami sendiri. Kutipan Kitab Suci dalam edisi ini diambil dari Open Word Bible (OWB), edisi Balanced (domain publik, CC0).",
+  "cover_url": "/covers/art/brave-for-god.jpg",
+  "pdf_url": "",
+  "cover_color": "#8a3f4a",
+  "series": [
+   "brave-for-god"
+  ],
+  "series_position": 1,
+  "sort_order": 71,
+  "is_published": true,
+  "created_at": "2026-12-05T12:00:00Z",
+  "updated_at": "2026-12-05T12:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god",
+   "id"
+  ],
+  "order": 1,
+  "title": "Samuel Crowther: Anak dari Kapal Budak",
+  "body_html": "<p>Waktu Samuel Crowther masih kecil di Afrika, namanya sama sekali bukan Samuel. Namanya Ajayi, dan ia tinggal di sebuah kota bernama Osogun, di tanah suku Yoruba, di daerah yang sekarang menjadi negara Nigeria. Ia punya seorang ibu, kakak-adik, dan rumah yang ia cintai.</p><p>Pada suatu pagi yang mengerikan, ketika umurnya kira-kira dua belas tahun, para penyerbu menerjang masuk ke kota itu. Mereka membakar rumah-rumah dan menyeret orang-orang dengan tali untuk dijual sebagai budak. Ajayi direnggut dari ibunya. Ia dijual sekali, lalu dijual lagi, dan lagi, sampai akhirnya ia didorong naik ke sebuah kapal yang penuh sesak dan akan berlayar menyeberangi lautan. Di bawah geladak, keadaannya gelap dan panas dan penuh orang yang ketakutan. Ia mengira ia tidak akan pernah lagi melihat rumahnya, atau langit.</p><p>Tetapi Allah tidak melupakan anak yang berada dalam gelap itu. Di tengah laut, sebuah kapal Inggris datang mengejar mereka. Para pelautnya memburu kapal-kapal budak dan membebaskan para tawanan. Mereka menangkap kapal Ajayi, melepaskan rantai-rantainya, dan membawa orang-orang yang dibebaskan itu ke sebuah kota bernama Freetown, di Sierra Leone, tempat mereka bisa memulai hidup baru.</p><p>Di Freetown, Ajayi melakukan sesuatu yang belum pernah boleh ia lakukan: ia bersekolah. Ternyata ia murid yang luar biasa. Ia menyerap pelajaran membaca dan menulis seperti tanah kering menyerap hujan. Ketika ia dibaptis sebagai orang Kristen, ia memakai nama baru — Samuel Crowther — tetapi ia tidak pernah melupakan Ajayi, atau bangsanya, atau bahasa yang mereka pakai.</p><p>Hal terakhir itulah yang menjadi pekerjaan besar dalam hidupnya. Samuel mendengar kabar baik tentang Yesus dalam bahasa Inggris. Tetapi bangsanya sendiri, orang Yoruba, tidak bisa membaca bahasa Inggris. Maka Samuel duduk dan memulai pekerjaan yang panjang dan penuh kesabaran: menerjemahkan Alkitab ke dalam bahasa Yoruba, kata demi kata, supaya para ibu, anak-anak, dan orang-orang tua di kampung halamannya bisa membacanya sendiri. Ia ikut menuliskan bahasa Yoruba untuk pertama kalinya.</p><p>Setelah dewasa Samuel menjadi seorang pendeta, lalu, pada tahun 1864, terjadilah sesuatu yang belum pernah terjadi sebelumnya: ia diangkat menjadi uskup — uskup Afrika yang pertama di gerejanya. Anak yang dulu dijual dalam rantai itu sekarang memimpin orang lain untuk mengikut Yesus, dan ia melakukannya sebagai orang Afrika, yang bangga akan bangsa asalnya.</p><p>Samuel Crowther bisa saja tumbuh dengan hati yang pahit karena semua yang telah dilakukan orang kepadanya. Sebaliknya, ia memakai seluruh hidupnya untuk memberikan kepada bangsanya hadiah terbesar yang pernah ia terima: firman Allah, dalam bahasa kampung halaman mereka.</p>",
+  "word_count": 395
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god",
+   "id"
+  ],
+  "order": 2,
+  "title": "Mary Slessor: Gadis yang Tidak Takut Apa Pun",
+  "body_html": "<p>Mary Slessor tumbuh dalam kemiskinan di kota Dundee yang kelabu, di Skotlandia. Keluarganya begitu kekurangan uang sehingga Mary mulai bekerja di sebuah pabrik goni ketika umurnya baru sebelas tahun. Ia menjaga mesin-mesin besar yang berderak-derak sejak pagi-pagi sekali, dan hanya bersekolah setengah hari. Rambutnya merah, matanya biru cerah, dan ia punya sifat cepat marah yang harus belajar ia kendalikan.</p><p>Di pabrik, seseorang memberi Mary cerita-cerita tentang seorang misionaris bernama David Livingstone, yang telah menjelajahi Afrika. Mary membacanya terus sampai ia seakan-akan bisa melihat sungai-sungai dan hutan-hutannya. Ia pun membulatkan tekad: suatu hari nanti ia juga akan pergi ke sana.</p><p>Dan memang ia pergi. Setelah dewasa, Mary berlayar ke Calabar, di daerah yang sekarang menjadi negara Nigeria, untuk memberitakan Yesus kepada orang-orang di sana. Tetapi Mary tidak mau tinggal terpisah dari mereka di rumah yang nyaman. Ia ingin hidup bersama mereka. Ia belajar bahasa mereka, bahasa Efik, sampai ia bisa tertawa, berdebat, dan berdoa dalam bahasa itu. Ia makan makanan mereka, tidur di desa-desa mereka, dan berjalan tanpa alas kaki menembus hutan. Orang-orang tidak lagi menganggapnya orang asing. Mereka memanggilnya “Ma.”</p><p>Di tempat itu ada sebuah kebiasaan yang kejam dan menakutkan. Kalau ada anak kembar yang lahir, orang-orang percaya bahwa bayi-bayi itu terkutuk dan salah satunya pasti anak roh jahat. Jadi bayi kembar itu dibawa ke hutan dan ditinggalkan sampai mati, dan ibu mereka diusir.</p><p>Mary tahu bahwa itu kebohongan, kebohongan yang jahat. Jadi setiap kali ia mendengar ada bayi kembar, ia berlari — ke hutan, ke dalam gelap, ke tengah-tengah kerumunan orang yang marah — lalu ia meraih bayi-bayi itu dan menggendong mereka pulang. Banyak di antara mereka ia besarkan seperti anaknya sendiri. Sedikit demi sedikit, karena seorang perempuan kecil berambut merah tidak mau takut, pembunuhan anak kembar mulai berhenti.</p><p>Para kepala suku begitu percaya kepadanya sampai-sampai mereka memintanya menyelesaikan pertengkaran mereka. Seorang perempuan yang dulu terlalu miskin untuk menamatkan sekolah, sekarang duduk sebagai hakim pendamai di antara desa-desa.</p><p>Orang-orang berkata Mary Slessor tidak takut apa pun. Sebenarnya itu tidak sepenuhnya benar. Mary sering merasa takut. Tetapi sejak lama ia sudah memutuskan bahwa ia lebih suka takut tetapi pergi, daripada aman tetapi tinggal diam — karena ia percaya bahwa Allah pergi bersamanya.</p>",
+  "word_count": 362
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god",
+   "id"
+  ],
+  "order": 3,
+  "title": "Hudson Taylor: Orang yang Tidak Mau Menjadi Orang Asing",
+  "body_html": "<p>Hudson Taylor adalah seorang pemuda dari Inggris yang sangat rindu memberitakan Yesus kepada orang-orang di Tiongkok. Pada zamannya, Tiongkok adalah negeri terbesar di dunia, dan sebagian besar penduduknya belum pernah mendengar kabar baik itu satu kali pun.</p><p>Ketika Hudson tiba, ia melihat sesuatu yang membuatnya gelisah. Para misionaris di sana berpakaian ala Inggris, tinggal di rumah-rumah ala Inggris, dan makan makanan Inggris. Di mata orang Tionghoa mereka tampak seperti orang asing, dan sulit bagi orang asing untuk dipercaya atau didengarkan.</p><p>Maka Hudson melakukan sesuatu yang mengejutkan misionaris-misionaris lainnya. Ia menyimpan setelan jas Inggrisnya. Ia memakai pakaian yang dipakai orang Tionghoa. Ia memanjangkan rambut di bagian belakang kepalanya dan mengepangnya, seperti yang dilakukan laki-laki Tionghoa pada masa itu. Beberapa temannya sendiri menertawakan dia dan berkata ia sudah keterlaluan. Tetapi sekarang, kalau Hudson berjalan melewati sebuah kota, orang-orang tidak melihat seorang asing. Mereka melihat seseorang yang telah datang dekat, yang telah menjadikan dirinya salah satu dari mereka supaya mereka mau mendengarkan.</p><p>Hudson ingin menjangkau bukan hanya pesisir Tiongkok, tetapi juga daerah pedalamannya yang sangat luas, yang belum pernah didatangi seorang misionaris pun. Untuk itu ia akan membutuhkan banyak pekerja dan banyak sekali uang — padahal ia hampir tidak punya apa-apa. Maka Hudson membuat keputusan yang tenang tetapi berani. Ia tidak akan pernah meminta uang kepada siapa pun. Ia hanya akan meminta kepada Allah, dalam doa, dan percaya bahwa Allah akan mengirimkan apa yang dibutuhkan.</p><p>Itu cara hidup yang menakutkan. Ada kalanya hanya ada sedikit makanan di lemari dan tidak ada apa-apa di sakunya. Tetapi berulang kali uang itu datang — kadang-kadang tepat pada jam ketika uang itu dibutuhkan, dari orang-orang yang sama sekali tidak tahu betapa besar kebutuhannya.</p><p>Hudson Taylor memulai sebuah badan misi yang mengutus ratusan pekerja jauh ke pedalaman Tiongkok, ke tempat-tempat yang telah menunggu ratusan tahun untuk mendengar nama Yesus. Ia melakukannya selama lebih dari lima puluh tahun, dan tidak pernah bosan dengan negeri itu atau penduduknya.</p><p>Hudson telah mempelajari satu pelajaran yang tidak pernah ia lupakan: untuk menjangkau orang, kamu harus lebih dulu datang dekat kepada mereka. Ia tidak mau berdiri jauh-jauh dan berteriak. Ia mau datang dekat, menjadi seorang sahabat, dan tidak mau menjadi orang asing.</p>",
+  "word_count": 359
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god",
+   "id"
+  ],
+  "order": 4,
+  "title": "George Müller: Orang yang Berdoa untuk Sarapan",
+  "body_html": "<p>Waktu George Müller masih kecil di Jerman, ia sama sekali bukan anak yang baik. Ia suka berbohong dan mencuri, bahkan dari ayahnya sendiri, dan ia sampai masuk penjara sebelum umurnya enam belas tahun. Rasanya dialah orang terakhir di dunia yang akan menjadi pahlawan iman.</p><p>Tetapi George bertemu dengan Yesus, dan seluruh hidupnya berbalik. Ia pindah ke kota Bristol, di Inggris, dan di sana ia melihat sesuatu yang menghancurkan hatinya: anak-anak yang tidak punya ayah dan ibu, tidur di jalanan, lapar dan sendirian. George memutuskan untuk membangun sebuah rumah bagi mereka.</p><p>Lalu ia memutuskan sesuatu yang lebih mengejutkan lagi. Ia akan mengurus rumah itu dengan cara yang menunjukkan kepada semua orang betapa nyatanya Allah. Ia tidak akan pernah meminta uang kepada siapa pun. Ia tidak akan mengirim surat untuk meminta-minta, atau memberi isyarat bahwa ia kekurangan. Ia hanya akan memberitahukan kebutuhannya kepada Allah saja, lalu menunggu.</p><p>Pada suatu pagi yang terkenal, anak-anak duduk di meja-meja panjang dengan piring dan cangkir di depan mereka — padahal tidak ada makanan sedikit pun di rumah itu, dan tidak ada uang untuk membelinya. George berdiri dan bersyukur kepada Allah untuk sarapan yang akan mereka makan, walaupun tidak ada apa-apa di sana untuk dimakan.</p><p>Tepat ketika ia selesai berdoa, terdengar ketukan di pintu. Seorang tukang roti berdiri di luar. Katanya, semalam ia tidak bisa tidur, dan ia merasa harus bangun dan memanggang roti untuk anak-anak itu, dan inilah rotinya, masih hangat. Lalu terdengar ketukan lagi. Ternyata tukang susu: keretanya rusak tepat di depan rumah itu, dan ia tidak mau susunya basi — maukah anak-anak meminumnya? Jadi pagi itu anak-anak tetap mendapat sarapan.</p><p>Hal-hal seperti itu bukan hanya terjadi sekali. Sepanjang hidupnya yang panjang, George Müller merawat lebih dari sepuluh ribu anak yatim piatu, dan membangun rumah-rumah besar supaya mereka tetap hangat, cukup makan, dan bisa belajar. Dan dalam semua itu, ia tidak meminta kepada siapa pun selain kepada Allah.</p><p>George Müller ingin seluruh dunia melihat satu hal yang sederhana: bahwa Allah mendengar, dan Allah mencukupi. Ia membuktikannya bukan dengan kata-kata yang pintar, tetapi dengan sepuluh ribu anak yang setiap malam pergi tidur dengan perut kenyang karena seorang anak nakal dari Jerman telah belajar berdoa.</p>",
+  "word_count": 358
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god",
+   "id"
+  ],
+  "order": 5,
+  "title": "Gladys Aylward: Pembantu yang Memimpin Seratus Anak",
+  "body_html": "<p>Gladys Aylward adalah seorang perempuan bertubuh kecil dari London yang bekerja sebagai pembantu rumah tangga, membersihkan rumah orang lain. Ia yakin bahwa Allah ingin ia pergi ke Tiongkok. Tetapi ketika ia meminta sebuah lembaga misi untuk mengutusnya, mereka mengujinya lalu menolaknya — katanya ia kurang pintar, dan sudah terlalu tua untuk belajar bahasanya.</p><p>Gladys tidak menyerah. Ia menabung gajinya, sen demi sen, sampai uangnya cukup untuk cara bepergian yang paling murah, paling lama, dan paling berbahaya — naik kereta api melintasi seluruh Eropa dan Asia. Ia tiba di sebuah kota bernama Yangcheng, tinggi di pegunungan, dengan hampir tidak membawa apa-apa selain Alkitabnya dan kekeraskepalaannya.</p><p>Dan di sana orang-orang menjadi sayang kepadanya. Ternyata ia bisa juga belajar bahasa mereka. Ia membuka sebuah penginapan tempat para pelancong bisa beristirahat dan mendengar cerita-cerita tentang Yesus. Ia bahkan diangkat menjadi seorang petugas yang tugasnya berkeliling ke desa-desa, dan ke mana pun ia pergi, ia mengumpulkan anak-anak yang tidak punya siapa-siapa untuk merawat mereka, sampai rumahnya penuh dengan anak-anak.</p><p>Lalu datanglah perang. Tentara menyerbu negeri itu, dan tidak aman lagi untuk tinggal di sana. Gladys merawat hampir seratus anak, dan tidak ada tentara yang melindungi mereka — hanya dirinya sendiri. Maka ia melakukan satu-satunya hal yang bisa ia lakukan. Ia mengumpulkan anak-anak itu dan berangkat berjalan kaki, melintasi pegunungan, untuk membawa mereka ke tempat yang aman di seberang sana.</p><p>Perjalanan itu memakan waktu hampir dua minggu. Mereka mendaki jalan-jalan setapak yang curam dan menyeberangi sebuah sungai yang lebar dan deras. Makanan hanya sedikit, anak-anak yang kecil menjadi lelah, dan Gladys menggendong yang paling kecil dan bernyanyi supaya mereka tetap berjalan. Ketika mereka takut, ia mengingatkan mereka akan Allah yang dahulu kala telah membawa umat-Nya dengan selamat menyeberangi laut.</p><p>Setiap anak, tanpa terkecuali, berhasil melewati pegunungan itu dengan selamat.</p><p>Orang-orang pintar pernah berkata kepada Gladys Aylward bahwa ia tidak cukup baik. Allah mengambil pembantu rumah tangga yang mereka tolak itu dan membuatnya cukup kuat untuk membawa seratus anak melewati perang.</p>",
+  "word_count": 324
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god",
+   "id"
+  ],
+  "order": 6,
+  "title": "Amy Carmichael: Ibu bagi Anak-Anak yang Diselamatkan",
+  "body_html": "<p>Amy Carmichael lahir di Irlandia, dengan mata cokelat yang tidak ia sukai. Waktu masih kecil, ia berdoa supaya Allah mengubah matanya menjadi biru, dan pada pagi harinya ia berlari ke cermin — ternyata matanya masih cokelat. Waktu itu ia kecewa. Bertahun-tahun kemudian barulah ia mengerti: Allah punya alasan untuk mata cokelat itu, dan Dia akan memakainya.</p><p>Setelah dewasa Amy pergi jauh, ke India bagian selatan, untuk memberitakan Yesus kepada orang-orang di sana. Di sana ia menemukan sebuah rahasia yang membuatnya ngeri. Anak-anak kecil, sebagian masih bayi, diambil dari keluarga mereka dan diserahkan untuk tinggal di kuil-kuil, tempat hal-hal yang mengerikan dilakukan terhadap mereka, dan dari situ mereka tidak pernah diizinkan pergi.</p><p>Amy tidak bisa diam saja melihat hal itu. Ia mulai, dengan sangat diam-diam dan sangat berani, menyelamatkan anak-anak itu. Kadang-kadang seorang anak yang ketakutan diselundupkan kepadanya pada malam hari. Kadang-kadang Amy sendiri masuk ke tempat-tempat yang tidak boleh ia datangi. Supaya bisa melewati kerumunan orang tanpa ketahuan, ia memakai sari India yang sederhana dan menggelapkan kulitnya yang putih dengan kopi — dan sekarang mata cokelatnya, mata yang dulu ingin ia buang waktu masih kecil, menolongnya berbaur dan tidak terlihat. Allah sudah tahu.</p><p>Satu per satu, lalu berlusin-lusin, anak-anak yang diselamatkan datang untuk tinggal bersama Amy di sebuah tempat bernama Dohnavur. Ia menjadikannya rumah sungguhan, penuh dengan kebun, nyanyian, dan rasa aman, tempat seorang anak yang hanya pernah mengenal ketakutan bisa belajar tertawa. Anak-anak itu tidak memanggilnya “Nona” atau “Nyonya.” Mereka memanggilnya <em>Amma</em> — yang artinya “ibu.”</p><p>Amy tidak pernah menikah dan tidak pernah pulang ke Irlandia. Ia memberikan seluruh hidupnya bagi anak-anak yang diselamatkan di Dohnavur. Menjelang akhir hidupnya, setelah jatuh, ia menghabiskan dua puluh tahun tanpa bisa keluar dari kamarnya — dan bahkan saat itu pun ia terus menulis, mengirimkan kata-kata untuk menghibur dan menguatkan orang-orang di seluruh dunia.</p><p>Amy Carmichael dulu pernah menginginkan mata yang lain dan hidup yang lebih mudah. Sebaliknya, ia menjadi ibu bagi anak-anak yang tak seorang pun mau menyelamatkan — dan ia tidak akan menukar mereka dengan apa pun.</p>",
+  "word_count": 336
+ }
+}
+]
