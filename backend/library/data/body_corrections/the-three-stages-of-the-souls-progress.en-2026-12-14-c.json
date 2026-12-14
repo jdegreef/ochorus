@@ -1,0 +1,61 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026, third batch): misread letters, fused or split words, stray page marks, running heads and translator footnotes. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "until to-morrow.</p><p>f</p>",
+   "until to-morrow.</p>"
+  ],
+  [
+   "His Mouth/' Otherwise",
+   "His Mouth.\" Otherwise"
+  ],
+  [
+   "Traitor Was permitted",
+   "Traitor was permitted"
+  ],
+  [
+   "this ex-v perience",
+   "this experience"
+  ],
+  [
+   "If, then, We break",
+   "If, then, we break"
+  ],
+  [
+   "a certain: sweet",
+   "a certain sweet"
+  ],
+  [
+   "whereby We are enabled",
+   "whereby we are enabled"
+  ],
+  [
+   "then We may lift",
+   "then we may lift"
+  ],
+  [
+   "only when We seek",
+   "only when we seek"
+  ],
+  [
+   "Most High God/' Now",
+   "Most High God.\" Now"
+  ],
+  [
+   "Deity has and Feet",
+   "Deity has Hands and Feet"
+  ],
+  [
+   "be undei stood",
+   "be understood"
+  ],
+  [
+   "know and io act",
+   "know and to act"
+  ],
+  [
+   "the L;ght omnipresent",
+   "the Light omnipresent"
+  ]
+ ]
+}
