@@ -6,7 +6,8 @@
  * the site is otherwise usable there — the build's syntax parses for them.
  *
  * Each shim installs only when the built-in is missing, so a modern browser
- * runs none of it. Imported first in hooks.client.ts, before any page code.
+ * runs none of it. hooks.client.ts loads this file only on a browser that
+ * lacks one of them, in `init`, which the first render waits on.
  * `structuredClone` is deliberately absent: only the admin CRM uses it.
  */
 
