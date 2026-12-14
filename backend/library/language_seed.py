@@ -602,4 +602,43 @@ SEED_LANGUAGES: dict[str, dict] = {
             "surrender": "penyerahan diri",
         },
     },
+    "fa": {
+        "name": "Persian",
+        "native": "فارسی",
+        # The Open Word Bible, Persian Balanced (CC0), bundled as
+        # data/bible/owb-fa-b.json.gz (scripts/build_owb_bible.py --language
+        # fa) and served offline by translation.fetch_chapter. Persian quotes
+        # OWB from its first work, as Chinese and Indonesian did (the project
+        # rule: OWB only). OWB-fa is complete (66 books, built from OWB commit
+        # be3ba48), uses English verse numbering and is CC0, so no credit line
+        # is owed and no bibleCredit.ts entry.
+        #
+        # OWB-fa is standard written Persian of Iran (Dari readers read it
+        # too), right to left. It says خدا for God and خداوند for the divine
+        # name, مسیح for Christ, and addresses God and Jesus as تو. Its verse
+        # records keep ASCII digits; showing Persian digits is a display step.
+        "bible": "owb-fa",
+        # The NAME of the text, not a description: the translation prompt says
+        # "use the supplied {bible_label} wording", so this is what it quotes.
+        "bible_label": "Open Word Bible (OWB), Balanced",
+        # Each term follows OWB-fa's own Balanced wording: Romans 5:1 (پارسا
+        # اعلام شده‌ایم), Hebrews 10:10 (مقدس شده‌ایم), Ephesians 2:8 (فیض),
+        # Romans 8:9 (نفس for the flesh as a power), John 15:4 (بمانید),
+        # 1 Timothy 4:7 (دینداری) and 2:1 (شفاعت). Prose addresses the reader
+        # as شما; a quoted verse keeps OWB's own wording. A draft for native
+        # review.
+        "glossary": {
+            "justification": "پارسا اعلام شدن (پارسا شمرده شدن)",
+            "sanctification": "تقدیس",
+            "atonement": "کفاره",
+            "grace": "فیض",
+            "the flesh": "نفس (طبیعت گناه‌آلود)",
+            "abide": "ماندن (در مسیح)",
+            "the Holy Spirit": "روح‌القدس",
+            "the Lord": "خداوند",
+            "godliness": "دینداری",
+            "intercession": "شفاعت",
+            "surrender": "تسلیم",
+        },
+    },
 }
