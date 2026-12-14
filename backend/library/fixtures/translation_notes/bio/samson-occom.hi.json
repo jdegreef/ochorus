@@ -1,0 +1,41 @@
+{
+ "kind": "bio",
+ "slug": "samson-occom",
+ "language": "hi",
+ "job_issue": 11963,
+ "references": [
+  {
+   "reference": "Hebrews 6:18",
+   "status": "self_rendered",
+   "block_index": 2
+  },
+  {
+   "reference": "Romans 9:3",
+   "status": "self_rendered",
+   "block_index": 5
+  },
+  {
+   "reference": "Romans 6:23",
+   "status": "mined",
+   "source_file": "Indian Revised Version (IRV) Bible text",
+   "block_index": 22
+  },
+  {
+   "reference": "Genesis 2:23",
+   "status": "mined",
+   "source_file": "Indian Revised Version (IRV) Bible text",
+   "block_index": 22
+  },
+  {
+   "reference": "John 3:7",
+   "status": "self_rendered",
+   "block_index": 23
+  },
+  {
+   "reference": "Matthew 24:44a",
+   "status": "mined",
+   "source_file": "Indian Revised Version (IRV) Bible text",
+   "block_index": 29
+  }
+ ]
+}
