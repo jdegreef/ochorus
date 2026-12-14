@@ -1,0 +1,17 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026 batch of 25): misread letters, fused or split words, stray marks, missing stops and quotation marks. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "is Saul.” it was now",
+   "is Saul,” it was now"
+  ],
+  [
+   "our self ‘s centre",
+   "our self’s centre"
+  ],
+  [
+   "As if He had never died. </p>",
+   "As if He had never died.” </p>"
+  ]
+ ]
+}

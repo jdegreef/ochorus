@@ -10337,5 +10337,24 @@
         "https://en.wikipedia.org/wiki/Ida_S._Scudder"
       ]
     }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "leo-the-great",
+      "name": "Leo the Great",
+      "bio": "Leo I (c. 400–461), called Leo the Great, was bishop of Rome from 440 to 461. His letter to Flavian, the Tome, shaped the Council of Chalcedon's confession that Christ is one person in two natures, and in 452 he went out to meet Attila and turned him back from Rome. Ninety-six of his sermons survive, short and finely made, many of them preached on the great feasts of the Christian year.",
+      "tagline": "Fifth-century bishop of Rome, preacher of the Christian year and author of the Tome.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 400,
+      "death_year": 461,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Pope_Leo_I"
+      ]
+    }
   }
 ]

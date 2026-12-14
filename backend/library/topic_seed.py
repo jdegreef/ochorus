@@ -1056,6 +1056,12 @@ TOPIC_SERMONS = {
         "our-selves-kept-for-jesus",
         "thrice-bidden-to-love",
         "abide-in-me-and-i-in-you",
+        "the-candle-of-the-lord",
+        "the-symmetry-of-life",
+        "the-pillar-in-gods-temple",
+        "how-many-loaves-have-ye",
+        "a-homily-on-the-beatitudes",
+        "martha-and-mary-the-one-thing-needful",
     ],
     "grace-and-comfort": [
         "free-grace",
@@ -1141,6 +1147,10 @@ TOPIC_SERMONS = {
         "pax-vobiscum",
         "christs-legacy-and-gift-of-peace",
         "the-lake-of-galilee",
+        "come-unto-me-and-i-will-give-you-rest",
+        "pardon-for-the-greatest-sinners",
+        "going-to-the-father",
+        "the-loneliness-of-christ",
     ],
     "revival-and-missions": [
         "compel-them-to-come-in",
@@ -1204,6 +1214,7 @@ TOPIC_SERMONS = {
         "dealing-with-doubt",
         "thought-and-action",
         "the-reality-of-which-jacobs-dream-was-the-shadow",
+        "what-is-gods-will",
     ],
     "the-gospel-call": [
         "christ-crucified",
@@ -1259,6 +1270,9 @@ TOPIC_SERMONS = {
         "gods-requirements-and-gods-gift",
         "true-liberty",
         "the-christ-in-whom-christians-believe",
+        "pardon-for-the-greatest-sinners",
+        "the-pride-of-life",
+        "to-me-to-live-is-christ",
     ],
     "the-way-of-holiness": [
         "aggressive-christianity",
@@ -1295,6 +1309,7 @@ TOPIC_SERMONS = {
         "our-selves-kept-for-jesus",
         "christs-estimate-of-money",
         "the-holy-spirit-and-money",
+        "ill-temper",
     ],
     "christ-and-the-cross": [
         "behold-the-lamb-of-god",
@@ -1336,6 +1351,11 @@ TOPIC_SERMONS = {
         "the-love-of-christ",
         "the-mystery-of-godliness",
         "lord-remember-me",
+        "on-the-feast-of-the-nativity",
+        "on-the-transfiguration",
+        "on-the-lords-resurrection",
+        "the-second-sermon-on-the-ascension",
+        "the-loneliness-of-christ",
     ],
     "soar-like-the-eagle": [
         "rest",
@@ -1415,6 +1435,18 @@ TOPIC_SERMONS = {
         "martha-and-mary",
         "peter-on-the-waves",
         "asking-in-christs-name",
+        "on-the-holy-theophany",
+        "on-the-feast-of-the-nativity",
+        "the-second-sermon-on-the-nativity",
+        "on-the-feast-of-the-epiphany",
+        "on-the-transfiguration",
+        "on-the-lords-resurrection",
+        "the-second-sermon-on-the-ascension",
+        "a-homily-on-the-beatitudes",
+        "come-unto-me-and-i-will-give-you-rest",
+        "martha-and-mary-the-one-thing-needful",
+        "the-marriage-at-cana",
+        "the-three-dead-whom-the-lord-raised",
     ],
     "day-by-day": [
         "as-thy-days-so-shall-thy-strength-be",
@@ -1460,6 +1492,8 @@ TOPIC_SERMONS = {
         "god-made-man-to-worship",
         "martha-and-mary",
         "i-keep-a-quiet-heart",
+        "the-eye-of-the-soul",
+        "the-candle-of-the-lord",
     ],
     "the-great-awakening": [
         "sinners-in-the-hands-of-an-angry-god",
@@ -1475,6 +1509,7 @@ TOPIC_SERMONS = {
         "making-light-of-christ",
         "what-a-revival-of-religion-is",
         "breaking-up-the-fallow-ground",
+        "pardon-for-the-greatest-sinners",
     ],
     "the-body-of-christ": [
         "catholic-spirit",
@@ -1560,6 +1595,7 @@ TOPIC_SERMONS = {
         "i-am-crucified-with-christ",
         "the-weapons-of-our-warfare",
         "causes-of-backsliding",
+        "ill-temper",
     ],
     "to-the-ends-of-the-earth": [
         "the-logic-of-missions",
@@ -1571,6 +1607,7 @@ TOPIC_SERMONS = {
         "compel-them-to-come-in",
         "rope-wanted",
         "please-sir-save-me",
+        "the-programme-of-christianity",
     ],
     "faith-for-the-impossible": [
         "the-possibilities-of-faith",

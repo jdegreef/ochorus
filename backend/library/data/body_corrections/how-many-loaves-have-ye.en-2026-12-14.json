@@ -1,0 +1,85 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026 batch of 25): misread letters, fused or split words, stray marks, missing stops and quotation marks. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "** And Jesus said",
+   "“And Jesus said"
+  ],
+  [
+   "ye?”.= Mart. xy. 34.",
+   "ye?”—Matt. xv. 34."
+  ],
+  [
+   "Ir was one",
+   "It was one"
+  ],
+  [
+   "He said, “ because",
+   "He said, “because"
+  ],
+  [
+   "It.is hard",
+   "It is hard"
+  ],
+  [
+   "“ Feed me",
+   "“Feed me"
+  ],
+  [
+   "“ How many loaves have you? Give",
+   "“How many loaves have you? Give"
+  ],
+  [
+   "again, ‘and multiplies",
+   "again, and multiplies"
+  ],
+  [
+   "a nght to",
+   "a right to"
+  ],
+  [
+   "wellasof men",
+   "well as of men"
+  ],
+  [
+   "“ Him whom",
+   "“Him whom"
+  ],
+  [
+   "a poorcreature",
+   "a poor creature"
+  ],
+  [
+   "“ see greater",
+   "“see greater"
+  ],
+  [
+   "“ Poor soul, that too",
+   "“Poor soul, that too"
+  ],
+  [
+   "there isin them",
+   "there is in them"
+  ],
+  [
+   "you putit into",
+   "you put it into"
+  ],
+  [
+   "IfI could",
+   "If I could"
+  ],
+  [
+   "your - nature",
+   "your nature"
+  ],
+  [
+   "They are * the stone",
+   "They are the stone"
+  ],
+  [
+   "ought to be.</p><p>IX.",
+   "ought to be."
+  ]
+ ]
+}

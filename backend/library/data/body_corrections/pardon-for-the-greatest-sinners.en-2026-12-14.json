@@ -1,0 +1,53 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026 batch of 25): misread letters, fused or split words, stray marks, missing stops and quotation marks. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "not only cloth not say",
+   "not only doth not say"
+  ],
+  [
+   "overlook i': but",
+   "overlook it: but"
+  ],
+  [
+   "the enforces his prayer",
+   "he enforces his prayer"
+  ],
+  [
+   "he is angry' with",
+   "he is angry with"
+  ],
+  [
+   "They must he sensible",
+   "They must be sensible"
+  ],
+  [
+   "mere mercy. for sovereign",
+   "mere mercy, for sovereign"
+  ],
+  [
+   "supreme Govemor",
+   "supreme Governor"
+  ],
+  [
+   "Though God cloth more",
+   "Though God doth more"
+  ],
+  [
+   "Rom. 4:20.",
+   "Rom. v. 20."
+  ],
+  [
+   "for it is Great.",
+   "for it is great."
+  ],
+  [
+   "<i>will no! refuse</i>",
+   "<i>will not refuse</i>"
+  ],
+  [
+   "Herein cloth the",
+   "Herein doth the"
+  ]
+ ]
+}
