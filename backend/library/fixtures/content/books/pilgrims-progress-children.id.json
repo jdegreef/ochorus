@@ -1,0 +1,376 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "john-bunyan"
+  ],
+  "slug": "pilgrims-progress-children",
+  "language": "id",
+  "title": "Perjalanan Sang Musafir (Untuk Anak-anak)",
+  "subtitle": "",
+  "description": "Kisah terkenal karya John Bunyan tentang seorang pengembara bernama Kristen, yang meninggalkan kotanya dengan beban berat di punggungnya dan berjalan jauh sampai ke Kota Surgawi. Edisi anak-anak ini menceritakan kembali petualangannya dalam bab-bab pendek yang dibuat untuk dibacakan dengan suara keras: sebuah ayat Alkitab, satu adegan perjalanan, satu hal yang artinya bagi kamu, dan sebuah doa singkat.",
+  "qa": [
+   {
+    "question": "Tentang apakah Perjalanan Sang Musafir (Untuk Anak-anak)?",
+    "answer": "Buku ini adalah versi anak-anak dari kisah terkenal karya John Bunyan. Seorang pria bernama Kristen berangkat dari rumahnya dengan beban berat di punggungnya dan menempuh jalan panjang yang penuh petualangan menuju Kota Surgawi. Di sepanjang jalan ia bertemu raksasa, monster, sahabat, dan bahaya — dan setiap bagian perjalanannya diam-diam menggambarkan seperti apa rasanya mengikut Allah."
+   },
+   {
+    "question": "Siapakah John Bunyan?",
+    "answer": "Seorang pengkhotbah Inggris yang hidup lama sekali yang lalu dan bertahun-tahun dipenjara karena imannya. Di dalam penjara ia menulis Perjalanan Sang Musafir, yang kemudian menjadi salah satu kisah yang paling dicintai di dunia — sebuah petualangan yang mengajar tentang Allah melalui cerita seorang pengembara bernama Kristen."
+   },
+   {
+    "question": "Bagaimana setiap bab disusun?",
+    "answer": "Setiap bab pendek dan dibuat untuk dibacakan dengan suara keras. Bab dimulai dengan sebuah ayat Alkitab, menceritakan satu adegan perjalanan Kristen, menunjukkan satu hal sederhana yang artinya bagi kamu, dan diakhiri dengan sebuah doa singkat."
+   },
+   {
+    "question": "Untuk siapakah buku ini?",
+    "answer": "Buku ini untuk anak-anak — untuk dibacakan oleh orang dewasa, atau dibaca sendiri oleh anak yang lebih besar. Perjalanan Sang Musafir karya Bunyan yang lebih lengkap juga tersedia untuk pembaca yang lebih tua, bersama sebuah penceritaan ulang dalam bahasa yang sederhana."
+   },
+   {
+    "question": "Mengapa kisah ini penuh dengan monster dan raksasa?",
+    "answer": "Karena Bunyan membuatnya menjadi cerita bergambar. Jalan yang ditempuh Kristen melambangkan kehidupan mengikut Allah, dan bahaya-bahayanya — sebuah rawa, seorang raksasa, sebuah lembah yang gelap — melambangkan kesulitan dan godaan nyata yang kita hadapi. Karena diceritakan sebagai petualangan, pelajaran-pelajaran itu jadi mudah diingat oleh anak-anak."
+   },
+   {
+    "question": "Apakah nama-nama dalam kisah ini sengaja dibuat tidak biasa?",
+    "answer": "Ya. Bunyan memberi tokoh-tokoh dan tempat-tempatnya nama yang menggambarkan diri mereka — Kristen, Setia, Penuh Harapan, Rawa Keputusasaan, Bukit Kesulitan, Raksasa Putus Asa. Nama itu memberi tahu seperti apa masing-masing, sehingga pembaca muda lebih mudah mengikuti makna kisahnya."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Sebuah penceritaan ulang Ochorus untuk pembaca muda dari Perjalanan Sang Musafir karya John Bunyan, yang berada dalam domain publik. Cara penceritaannya adalah milik kami sendiri, bebas dibaca dan dibagikan. Kutipan Kitab Suci dalam edisi ini diambil dari Open Word Bible (OWB), edisi Balanced (domain publik, CC0).",
+  "cover_url": "/covers/art/pilgrims-progress-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 23,
+  "is_published": true,
+  "created_at": "2026-12-05T12:00:00Z",
+  "updated_at": "2026-12-05T12:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "id"
+  ],
+  "order": 1,
+  "title": "Orang yang Berseru, “Apa yang Harus Saya Lakukan?”",
+  "body_html": "<blockquote>“Apa yang harus saya lakukan supaya saya diselamatkan?” — dari Kisah Para Rasul 16</blockquote> <p>Di sebuah tempat bernama Kota Kebinasaan, tinggallah seorang pria bernama Kristen. Suatu hari ia sedang membaca sebuah buku, dan apa yang dibacanya membuatnya sangat ketakutan. Ia mengetahui bahwa kotanya akan dibinasakan — dan yang paling buruk, ia bisa merasakan sebuah beban yang besar dan berat di punggungnya, yang tidak bisa ia lepaskan, betapa pun ia berusaha.</p> <p>Ia mulai berseru, “Apa yang harus saya lakukan? Apa yang harus saya lakukan supaya saya diselamatkan?” Keluarganya mengira ia sudah gila. Tetapi Kristen tidak bisa berhenti memikirkan beban yang berat itu.</p> <p>Lalu seorang pria bernama Penginjil datang kepadanya dan bertanya mengapa ia menangis. Kristen menceritakan tentang bebannya dan ketakutannya. Penginjil menunjuk jauh ke seberang sebuah padang yang luas dan bertanya, “Apakah kamu melihat pintu gerbang kecil itu?” Kristen tidak bisa melihatnya. “Apakah kamu melihat cahaya yang bersinar itu?” tanya Penginjil. “Ya, sepertinya aku melihatnya,” kata Kristen. “Jangan lepaskan matamu dari cahaya itu, dan pergilah langsung ke sana.”</p> <p>Maka Kristen mulai berlari — berlari menuju pintu gerbang kecil dan cahaya yang bersinar itu — sambil menutup telinganya dengan jari supaya tidak ada yang bisa menghentikannya, dan ia berseru, “Hidup! Hidup! Hidup yang kekal!”</p> <p>Di situlah setiap perjalanan besar bersama Allah dimulai: menyadari bahwa ada sesuatu yang salah, lalu berlari menuju cahaya. Kalau kamu merasakan beratnya perbuatan salah, kamu tidak perlu memikulnya sendirian. Ada cahaya tempat kamu bisa berlari. Nama-Nya Yesus.</p> <p><em>Ya Allah, ketika aku merasakan beratnya kesalahan yang sudah kulakukan, tolonglah aku berlari kepada-Mu, Sang Terang yang sejati. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa Kristen berseru, “Apa yang harus saya lakukan?”",
+    "answer": "Ia membaca dalam sebuah buku bahwa kotanya akan dibinasakan, dan ia merasakan beban yang besar dan berat di punggungnya yang tidak bisa ia lepaskan."
+   },
+   {
+    "question": "Mengapa Kristen berlari sambil menutup telinganya dengan jari?",
+    "answer": "Supaya tidak ada yang bisa menghentikannya saat ia berlari menuju pintu gerbang kecil dan cahaya yang bersinar itu, sambil berseru, “Hidup! Hidup! Hidup yang kekal!”"
+   },
+   {
+    "question": "Pernahkah kamu merasa berat di dalam hati karena sesuatu yang salah yang kamu lakukan? Menurut cerita ini, ke mana kamu harus berlari?",
+    "answer": "Pesan bab ini: kamu tidak perlu memikul beratnya perbuatan salah sendirian — ada cahaya tempat kamu bisa berlari, dan nama-Nya Yesus."
+   }
+  ],
+  "word_count": 258
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "id"
+  ],
+  "order": 2,
+  "title": "Terjebak di Rawa",
+  "body_html": "<blockquote>“Dia menarik aku naik … keluar dari lumpur yang lengket; Dia menempatkan kakiku di atas bukit batu.” — dari Mazmur 40</blockquote> <p>Kristen bergegas menyeberangi padang menuju cahaya yang bersinar itu. Tetapi ia tidak memperhatikan ke mana ia melangkah — dan tiba-tiba, <em>byur!</em> — ia terjerembap langsung ke dalam rawa yang dalam dan berlumpur.</p> <p>Ini bukan genangan air biasa. Rawa ini punya nama: Rawa Keputusasaan, artinya Rawa Rasa Tak Berpengharapan. Makin keras Kristen meronta, makin dalam ia tenggelam, karena beban berat di punggungnya menariknya ke bawah, ke dalam lumpur.</p> <p>Seorang tetangga bernama Mudah Terbujuk tadinya ikut di belakangnya. Tetapi ketika Mudah Terbujuk terciprat lumpur, ia menggerutu, merangkak keluar di sisi yang dekat, lalu pulang sambil menghentak-hentakkan kaki. Kasihan Kristen, ia ditinggal sendirian, terus tenggelam, sambil berusaha dan terus berusaha mencapai seberang.</p> <p>Lalu datanglah seorang pria. Namanya Pertolongan. “Apa yang sedang kamu lakukan di bawah sana?” tanyanya. Ia mengulurkan tangannya dan berkata, “Berikan tanganmu.” Ia menarik Kristen keluar dari rawa itu dan menempatkannya lagi di atas tanah yang baik dan kokoh.</p> <p>Kadang-kadang, ketika kita baru mulai mengikut Allah, kita mengalami masa ketika segala sesuatu terasa tanpa harapan dan berat, dan kita mulai tenggelam. Itu hal yang biasa. Kristen pun mengalaminya. Tetapi kita tidak dimaksudkan untuk memanjat keluar sendirian.</p> <p>Kalau kamu merasa sedang tenggelam, lakukanlah apa yang dilakukan Kristen — raihlah tangan yang sedang terulur kepadamu. Allah mengirimkan pertolongan.</p> <p><em>Ya Allah, ketika aku merasa terjebak dan tanpa harapan, terima kasih karena Engkau mengulurkan tangan-Mu. Tolonglah aku untuk menggenggamnya. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa yang terjadi pada Kristen di Rawa Keputusasaan?",
+    "answer": "Ia jatuh ke dalam rawa yang dalam dan berlumpur, dan beban berat di punggungnya membuatnya makin dalam tenggelam setiap kali ia meronta."
+   },
+   {
+    "question": "Apa yang dilakukan Mudah Terbujuk, dan siapa yang datang menolong Kristen?",
+    "answer": "Mudah Terbujuk menggerutu, merangkak keluar di sisi yang dekat, lalu pulang. Kemudian seorang pria bernama Pertolongan mengulurkan tangannya dan menarik Kristen ke atas tanah yang kokoh."
+   },
+   {
+    "question": "Kapan kamu pernah merasa terjebak atau tanpa harapan? Apa yang bisa kamu lakukan ketika itu terjadi?",
+    "answer": "Pesan bab ini: merasa terjebak bisa dialami siapa saja, bahkan Kristen, dan kita tidak dimaksudkan untuk memanjat keluar sendirian — raihlah tangan yang sedang terulur kepadamu, karena Allah mengirimkan pertolongan."
+   }
+  ],
+  "word_count": 246
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "id"
+  ],
+  "order": 3,
+  "title": "Pintu Gerbang Kecil yang Terbuka",
+  "body_html": "<blockquote>“Teruslah mengetuk, dan pintu akan dibukakan bagi kalian.” — dari Matius 7</blockquote> <p>Akhirnya Kristen tiba di pintu gerbang kecil itu — pintu yang ditunjukkan oleh Penginjil. Di atasnya tertulis kata-kata ini: “Teruslah mengetuk, dan pintu akan dibukakan bagi kalian.”</p> <p>Maka Kristen mengetuk. Lalu mengetuk lagi. Ia tidak yakin apakah akan ada orang yang datang. Bagaimana kalau pintu itu tetap tertutup? Bagaimana kalau ia tidak cukup baik untuk diizinkan masuk?</p> <p>Tetapi pintu gerbang itu terbuka! Seorang pria yang ramah bernama Kehendak Baik berdiri di sana. “Siapa itu? Dari mana kamu datang, dan apa yang kamu inginkan?” tanyanya.</p> <p>“Aku seorang berdosa yang malang dengan beban yang berat,” kata Kristen. “Aku datang jauh-jauh dari Kota Kebinasaan, dan aku ingin pergi ke Kota yang indah di atas bukit.”</p> <p>“Aku bersedia dengan segenap hatiku!” kata Kehendak Baik — lalu ia membuka pintu gerbang itu lebar-lebar dan menarik Kristen masuk dengan selamat. Kristen bertanya apakah bebannya bisa dilepaskan sekarang. “Bersabarlah,” kata Kehendak Baik. “Teruslah berjalan, dan di tempat yang tepat beban itu akan jatuh dengan sendirinya.”</p> <p>Lalu Kehendak Baik menunjukkan kepadanya jalan yang sempit dan menyuruhnya melanjutkan perjalanan.</p> <p>Inilah sesuatu yang luar biasa tentang Allah: Dia tidak pernah menolak siapa pun yang datang kepada-Nya. Kamu tidak perlu menjadi cukup baik lebih dulu. Kamu hanya perlu mengetuk. Datanglah kepada Allah, dan Dia akan membuka pintu dan menyambutmu masuk dengan segenap hati-Nya.</p> <p><em>Ya Allah, terima kasih karena ketika aku datang kepada-Mu, Engkau tidak pernah menolakku. Aku sedang mengetuk — tolong izinkan aku masuk. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Kata-kata apa yang tertulis di atas pintu gerbang kecil itu?",
+    "answer": "“Teruslah mengetuk, dan pintu akan dibukakan bagi kalian.”"
+   },
+   {
+    "question": "Apa kata Kehendak Baik ketika Kristen bertanya apakah bebannya bisa dilepaskan sekarang?",
+    "answer": "“Bersabarlah” — teruslah berjalan, dan di tempat yang tepat beban itu akan jatuh dengan sendirinya."
+   },
+   {
+    "question": "Apakah menurutmu kamu harus cukup baik dulu sebelum Allah mengizinkanmu masuk?",
+    "answer": "Pesan bab ini: Allah tidak pernah menolak siapa pun yang datang kepada-Nya. Kamu tidak perlu menjadi cukup baik lebih dulu — kamu cukup mengetuk, dan Dia menyambutmu masuk dengan segenap hati-Nya."
+   }
+  ],
+  "word_count": 246
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "id"
+  ],
+  "order": 4,
+  "title": "Rumah dengan Ruangan-ruangan Ajaib",
+  "body_html": "<blockquote>“Angkatlah selubung dari mataku, supaya aku dapat melihat keajaiban-keajaiban dalam pengajaran-Mu.” — dari Mazmur 119</blockquote> <p>Di sepanjang jalan itu Kristen tiba di rumah seorang pria yang disebut Penafsir, yang tugasnya menolong orang memahami hal-hal yang penting. Penafsir menyalakan sebatang lilin dan berkata, “Mari, aku akan menunjukkan kepadamu beberapa keajaiban.” Lalu ia membawa Kristen dari satu ruangan ke ruangan lain.</p> <p>Di satu ruangan ada sebuah ruang tamu besar yang begitu penuh debu sampai tidak ada yang bisa bernapas. Seorang pria mulai menyapunya — tetapi debunya beterbangan seperti awan tebal dan membuat Kristen terbatuk-batuk dan tersedak! Lalu seorang gadis datang dan dengan lembut memercikkan air ke seluruh lantai, dan tiba-tiba ruangan itu bisa disapu sampai bersih dan indah.</p> <p>“Debu itu adalah dosa,” Penafsir menjelaskan. “Kalau orang hanya diberi tahu peraturan, dosa itu malah teraduk naik, seperti menyapu debu yang kering. Tetapi kabar baik tentang Yesus seperti air itu — ia membuat debu mengendap dan menjadikan hati benar-benar bersih.”</p> <p>Di ruangan lain ada api yang menyala di dekat sebuah dinding. Seorang pria terus menyiramkan air ke api itu untuk memadamkannya — tetapi apinya malah menyala makin tinggi dan makin panas! Kristen bingung. Lalu Penafsir membawanya ke balik dinding, dan di sana ada seorang pria lain yang diam-diam menuangkan minyak ke api itu supaya tetap menyala. “Itulah Yesus,” katanya, “yang menjaga api iman tetap menyala di dalam hatimu, bahkan ketika ada hal-hal yang berusaha memadamkannya.”</p> <p>Allah senang mengajar kita bagaimana segala sesuatu sebenarnya bekerja di bagian dalam. Mintalah Dia membuka matamu, dan Dia akan menunjukkan kepadamu hal-hal yang ajaib.</p> <p><em>Ya Allah, tolong bukalah mataku supaya aku mengenal Engkau. Jagalah api kasih-Mu tetap menyala di dalam diriku. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa yang terjadi ketika pria itu menyapu ruangan yang berdebu, dan apa yang membuatnya bersih?",
+    "answer": "Debunya beterbangan dan membuat Kristen tersedak. Ketika seorang gadis memercikkan air ke lantai, ruangan itu bisa disapu sampai bersih dan indah."
+   },
+   {
+    "question": "Mengapa api itu terus menyala walaupun seorang pria menyiramkan air ke atasnya?",
+    "answer": "Di balik dinding ada pria lain yang diam-diam menuangkan minyak ke api itu. Penafsir berkata bahwa itulah Yesus, yang menjaga api iman tetap menyala di dalam hatimu."
+   },
+   {
+    "question": "Adakah sesuatu tentang Allah yang ingin kamu pahami dengan lebih baik? Bagaimana kamu bisa meminta kepada-Nya?",
+    "answer": "Pesan bab ini: Allah senang mengajar kita bagaimana segala sesuatu sebenarnya bekerja di bagian dalam — mintalah Dia membuka matamu, dan Dia akan menunjukkan kepadamu hal-hal yang ajaib."
+   }
+  ],
+  "word_count": 273
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "id"
+  ],
+  "order": 5,
+  "title": "Beban Itu Terguling Pergi",
+  "body_html": "<blockquote>“Datanglah kepada-Ku, kalian semua yang letih karena bekerja keras dan yang terbebani beban berat, dan Aku akan memberi kalian kelegaan.” — dari Matius 11</blockquote> <p>Inilah bagian terbaik dari seluruh cerita.</p> <p>Kristen tiba di sebuah tempat yang di sana berdiri sebuah Salib, dan sedikit di bawahnya ada sebuah kubur yang terbuka. Ingatkah kamu beban berat yang sudah ia pikul sepanjang perjalanan — beban yang tidak pernah bisa ia lepaskan, betapa pun kerasnya ia berusaha?</p> <p>Tepat pada saat Kristen sampai di depan Salib itu, bebannya terlepas dari bahunya. Beban itu terguling dari punggungnya, lalu jatuh bergulir ke bawah, ke bawah, terus ke bawah bukit — langsung masuk ke dalam kubur yang terbuka itu — dan hilang. Hilang! Ia tidak pernah melihatnya lagi.</p> <p>Kristen begitu bahagia sampai hampir tidak tahu harus berbuat apa. Air mata sukacita mengalir di wajahnya, dan ia berkata, “Dia telah memberiku kelegaan melalui dukacita-Nya, dan hidup melalui kematian-Nya.” Lalu ia melompat tiga kali tinggi-tinggi karena gembira!</p> <p>Kemudian tiga Orang Bercahaya datang kepadanya. Yang pertama berkata, “Dosa-dosamu sudah diampuni.” Yang kedua melepaskan pakaiannya yang lama dan compang-camping, lalu mengenakan kepadanya pakaian baru yang indah. Dan yang ketiga memberi tanda di dahinya dan memberinya sepucuk surat yang tergulung, untuk dibaca di perjalanan dan diserahkan di pintu gerbang Kota yang agung itu.</p> <p>Beban berat itu adalah dosa, dan hanya Yesus, yang mati di kayu Salib, yang dapat mengangkatnya. Kamu tidak bisa mengangkat sendiri beban kesalahanmu dari punggungmu — tetapi Yesus bisa, dan Dia melakukannya. Itulah kabar paling baik yang ada.</p> <p><em>Tuhan Yesus, terima kasih karena Engkau sudah mengangkat beban dosaku yang berat di kayu Salib. Terima kasih karena Engkau memberiku kelegaan. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa yang terjadi pada beban Kristen ketika ia sampai di Salib?",
+    "answer": "Beban itu terlepas, bergulir ke bawah bukit masuk ke dalam kubur yang terbuka, dan hilang — ia tidak pernah melihatnya lagi."
+   },
+   {
+    "question": "Apa yang diberikan ketiga Orang Bercahaya kepada Kristen?",
+    "answer": "Yang satu berkata bahwa dosa-dosanya sudah diampuni, yang lain mengenakan kepadanya pakaian baru yang indah, dan yang lain lagi memberi tanda di dahinya dan memberinya sepucuk surat yang tergulung."
+   },
+   {
+    "question": "Bisakah kita menghapus kesalahan kita sendiri dengan berusaha keras? Menurut cerita ini, siapa yang bisa?",
+    "answer": "Pesan bab ini: beban itu adalah dosa, dan kita tidak bisa mengangkatnya sendiri — tetapi Yesus, yang mati di kayu Salib, bisa dan memang melakukannya. Itulah kabar paling baik yang ada."
+   }
+  ],
+  "word_count": 270
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "id"
+  ],
+  "order": 6,
+  "title": "Bukit yang Sulit dan Istana Indah",
+  "body_html": "<blockquote>“Kenakanlah seluruh perlengkapan senjata Allah.” — dari Efesus 6</blockquote> <p>Tidak lama kemudian jalan itu sampai di sebuah bukit yang curam bernama Kesulitan. Bukit itu begitu curam sampai Kristen harus memanjat dengan tangan dan lututnya! Di tengah jalan ke atas ada sebuah pondok kecil untuk beristirahat, dan Kristen duduk di situ — tetapi ia begitu lelah sampai tertidur lelap, dan surat yang berharga itu terlepas dari tangannya.</p> <p>Ketika ia bangun dan bergegas melanjutkan perjalanan, tiba-tiba ia sadar bahwa suratnya hilang! Aduh, betapa sedihnya ia. Ia harus berjalan kembali turun untuk mencarinya. Ternyata surat itu ada di sana, tepat di tempat ia tidur tadi. Ia memungutnya, bersyukur kepada Allah, lalu memanjat lagi.</p> <p>Di dekat puncak bukit berdiri dua ekor singa, dan mereka mengaum! Dua pengembara baru saja lari ketakutan. Tetapi seorang penjaga berseru, “Jangan takut kepada singa-singa itu — mereka dirantai! Tetaplah berjalan di tengah-tengah jalan.” Maka Kristen berjalan dengan berani di antara mereka, dan singa-singa itu tidak bisa menyentuhnya.</p> <p>Di puncak ada sebuah rumah megah bernama Istana Indah, yang dibangun untuk menolong para pengembara yang lelah. Perempuan-perempuan yang baik hati bernama Kebijaksanaan, Kehati-hatian, Kesalehan, dan Kasih menyambutnya, memberinya makan, dan membiarkannya beristirahat. Dan sebelum ia pergi, mereka mengenakan kepadanya baju zirah yang kuat dan berkilauan dari kepala sampai kaki — untuk perjalanan di depan.</p> <p>Mengikut Allah bisa seperti mendaki bukit yang curam dan melelahkan, dan kadang-kadang hal-hal yang menakutkan kita sebenarnya dirantai dan tidak bisa benar-benar menyakiti kita. Allah memberi kita istirahat, sahabat-sahabat yang baik, dan perlengkapan senjata untuk perjalanan. Teruslah mendaki — dan tetaplah di jalan itu.</p> <p><em>Ya Allah, ketika jalan terasa sulit dan curam, berilah aku istirahat, dan kenakanlah kepadaku perlengkapan senjata-Mu supaya aku terus berjalan. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Mengapa Kristen harus berjalan turun lagi dari Bukit Kesulitan?",
+    "answer": "Ia tertidur di pondok peristirahatan dan surat berharganya terlepas dari tangannya, jadi ia kembali untuk mencarinya."
+   },
+   {
+    "question": "Mengapa singa-singa yang mengaum itu tidak bisa menyakiti Kristen?",
+    "answer": "Singa-singa itu dirantai. Penjaga menyuruhnya tetap berjalan di tengah-tengah jalan, jadi ia berjalan dengan berani di antara mereka."
+   },
+   {
+    "question": "Apa yang menakutkanmu yang mungkin sebenarnya adalah “singa yang dirantai”? Siapa yang menolongmu ketika segala sesuatu terasa sulit?",
+    "answer": "Pesan bab ini: mengikut Allah bisa seperti mendaki yang curam, dan ada hal-hal menakutkan yang sebenarnya tidak bisa menyakiti kita. Allah memberi istirahat, sahabat yang baik, dan perlengkapan senjata — teruslah mendaki dan tetaplah di jalan itu."
+   }
+  ],
+  "word_count": 278
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "id"
+  ],
+  "order": 7,
+  "title": "Kristen Melawan Sang Naga",
+  "body_html": "<blockquote>“… lawanlah Iblis, dan ia akan lari dari kalian.” — dari Yakobus 4</blockquote> <p>Di bawah, di sebuah lembah yang rendah, seekor monster yang mengerikan datang mengentak-entak untuk menghadang Kristen. Namanya Apolion. Tubuhnya tertutup sisik seperti ikan, ia punya sayap seperti naga dan kaki seperti beruang, dan api serta asap keluar dari tubuhnya. Ia sungguh menakutkan!</p> <p>“Kamu milikku,” raung Apolion, “dan aku tidak akan membiarkanmu pergi ke Kota itu.” Kristen berkata tidak — sekarang ia melayani Sang Raja. Maka monster itu melemparkan sebuah panah berapi kepadanya, lalu satu lagi, dan satu lagi, sebanyak hujan es. Kristen mengangkat perisainya untuk menangkisnya, tetapi ia terluka di kepala, di tangan, dan di kakinya.</p> <p>Pertarungan itu berlangsung terus-menerus — sampai setengah hari! Akhirnya Kristen menjadi begitu lemah sampai pedangnya terlempar dari tangannya, dan Apolion menerjang untuk menghabisinya. Sepertinya inilah akhirnya.</p> <p>Tetapi Kristen menjulurkan tangannya dan meraih pedangnya lagi, lalu berseru, “Jangan bersorak dulu, hai musuhku — kalau aku jatuh, aku akan bangkit lagi!” Ia menusukkan pedangnya dengan sekuat tenaga, dan berteriak, “Dalam semua ini kita menang, bahkan menang jauh, melalui Dia yang telah mengasihi kita!” Maka Apolion membentangkan sayap naganya dan terbang pergi. Kristen menang — dan daun-daun dari pohon kehidupan menyembuhkan luka-lukanya.</p> <p>Iblis itu nyata, tetapi kamu tidak perlu mengalahkannya dengan kekuatanmu sendiri. Kristen menang dengan Firman Allah dan kemenangan Yesus. Ketika kamu berkata tidak kepada apa yang salah dan berpegang erat kepada Allah, musuh itu lari.</p> <p><em>Ya Allah, jadikanlah aku berani. Tolonglah aku berkata tidak kepada apa yang salah, dan menang dengan percaya kepada Yesus. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa yang diinginkan Apolion, dan apa jawaban Kristen kepadanya?",
+    "answer": "Apolion berkata bahwa Kristen adalah miliknya dan ia tidak akan membiarkannya pergi ke Kota itu. Kristen berkata tidak — sekarang ia melayani Sang Raja."
+   },
+   {
+    "question": "Apa yang dilakukan Kristen ketika pedangnya terlempar dari tangannya?",
+    "answer": "Ia meraih pedangnya lagi, berkata, “Kalau aku jatuh, aku akan bangkit lagi!”, lalu menusukkan pedangnya dengan sekuat tenaga — dan Apolion terbang pergi."
+   },
+   {
+    "question": "Apa yang menolongmu untuk berkata tidak kepada sesuatu yang kamu tahu salah?",
+    "answer": "Pesan bab ini: kita tidak mengalahkan musuh dengan kekuatan kita sendiri. Kristen menang dengan Firman Allah dan kemenangan Yesus — katakanlah tidak kepada yang salah, berpeganglah kepada Allah, dan musuh itu lari."
+   }
+  ],
+  "word_count": 253
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "id"
+  ],
+  "order": 8,
+  "title": "Melewati Lembah yang Gelap",
+  "body_html": "<blockquote>“Sekalipun jalanku melewati lembah yang paling gelap, aku tidak takut akan bahaya apa pun, sebab Engkau ada di sana bersamaku.” — dari Mazmur 23</blockquote> <p>Bagian perjalanan berikutnya adalah yang paling menakutkan dari semuanya: sebuah tempat bernama Lembah Bayang-bayang Maut. Tempat itu begitu gelap sampai Kristen sering tidak tahu di mana harus menapakkan kakinya. Di satu sisi ada parit yang dalam, dan di sisi lain ada rawa yang berbahaya, dan bunyi-bunyi yang menakutkan keluar dari kegelapan pekat itu.</p> <p>Pedangnya tidak berguna melawan kegelapan ini. Maka Kristen meraih senjata yang lain — senjata yang paling baik dari semuanya. Senjata itu bernama Segala Doa. Ia hanya berseru, “Ya TUHAN, selamatkanlah nyawaku!”</p> <p>Salah satu makhluk jahat merayap mendekat di belakangnya dan membisikkan pikiran-pikiran jahat ke telinganya, begitu pelan sampai Kristen takut bahwa pikiran-pikiran buruk itu datang dari benaknya sendiri. Hal itu membuatnya makin ketakutan.</p> <p>Tetapi kemudian — di tengah kegelapan — ia mendengar sebuah suara di depan. Ada orang lain yang juga sedang berjalan melewati lembah itu, dan ia berkata dengan suara keras: “Sekalipun jalanku melewati lembah yang paling gelap, aku tidak takut akan bahaya apa pun, sebab Engkau ada di sana bersamaku.” Hati Kristen menjadi lega. Ternyata ia tidak sendirian! Dan ketika pagi tiba, ia berjalan dengan selamat keluar di seberang.</p> <p>Kadang-kadang hidup terasa gelap dan menakutkan, dan kita tidak bisa melihat jalannya. Pada saat itulah hal terbaik yang bisa kita lakukan adalah hal yang paling sederhana: berdoa. Allah ada bersamamu dalam kegelapan, bahkan ketika kamu tidak bisa melihat-Nya, dan pagi selalu datang.</p> <p><em>Ya Allah, ketika segala sesuatu gelap dan menakutkan, tolonglah aku untuk berdoa. Terima kasih karena Engkau ada bersamaku dan aku tidak perlu takut. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Senjata apa yang dipakai Kristen di lembah yang gelap itu, karena pedangnya tidak berguna?",
+    "answer": "Senjata yang bernama Segala Doa. Ia hanya berseru, “Ya TUHAN, selamatkanlah nyawaku!”"
+   },
+   {
+    "question": "Mengapa hati Kristen menjadi lega di dalam kegelapan?",
+    "answer": "Ia mendengar seseorang di depannya berkata, “Aku tidak takut akan bahaya apa pun, sebab Engkau ada di sana bersamaku,” dan ia tahu bahwa ia tidak sendirian."
+   },
+   {
+    "question": "Apa yang membuatmu takut dalam gelap atau di masa-masa sulit? Apa yang bisa kamu lakukan pada saat itu?",
+    "answer": "Pesan bab ini: ketika segala sesuatu terasa gelap dan kita tidak bisa melihat jalan, hal terbaik adalah yang paling sederhana — berdoa. Allah ada bersamamu dalam kegelapan, dan pagi selalu datang."
+   }
+  ],
+  "word_count": 274
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "id"
+  ],
+  "order": 9,
+  "title": "Pekan Raya Kesia-siaan dan Sahabat yang Setia",
+  "body_html": "<blockquote>“Hendaklah engkau setia sampai mati, dan Aku akan memberikan kepadamu mahkota kehidupan.” — dari Wahyu 2</blockquote> <p>Sekarang Kristen sudah punya teman seperjalanan — seorang sahabat yang baik dan berani bernama Setia. Bersama-sama mereka tiba di sebuah kota yang ramai dengan pasar raya yang sangat besar bernama Pekan Raya Kesia-siaan. Di sana orang menjual segala macam barang berkilau yang bisa kamu bayangkan, dan mereka tidak peduli pada hal lain.</p> <p>Kedua musafir itu bahkan tidak mau melirik semua barang yang gemerlapan itu. “Mau beli apa?” teriak para pedagang. “Kami membeli kebenaran,” jawab mereka. Hanya itu yang mereka inginkan.</p> <p>Hal ini membuat orang banyak menjadi sangat marah. Mereka mengejek kedua sahabat itu, melumuri mereka dengan kotoran, dan mengurung mereka di dalam sebuah kandang. Lalu mereka mengadili Setia yang berani itu, dengan seorang hakim yang kejam dan saksi-saksi yang berbohong, dan memperlakukannya dengan sangat kejam — tetapi Setia tidak pernah berhenti percaya kepada Allah.</p> <p>Dan inilah rahasia indah yang ingin Bunyan sampaikan kepada anak-anak: pada saat hidup Setia di bumi berakhir, sebuah kereta dengan kuda-kudanya melayang turun dan membawanya naik menembus awan, langsung ke pintu gerbang Kota yang agung itu. Ia yang paling dulu sampai di sana! Kristen berhasil lolos dari kota itu — dan tidak lama kemudian seorang sahabat baru bernama Penuh Harapan bergabung dengannya, karena Penuh Harapan sudah melihat betapa beraninya Kristen dan Setia mengasihi Allah.</p> <p>Dunia tidak selalu menyukai orang-orang yang mengasihi Allah, dan tetap setia bisa ada harganya. Tetapi Allah melihat, Allah mengingat, dan upah dari-Nya lebih besar daripada apa pun yang bisa dijual di pasar raya itu.</p> <p><em>Ya Allah, tolonglah aku untuk lebih mencintai kebenaran daripada barang-barang yang berkilau, dan untuk tetap setia kepada-Mu apa pun yang terjadi. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa jawaban Kristen dan Setia ketika para pedagang berteriak, “Mau beli apa?”",
+    "answer": "“Kami membeli kebenaran.” Mereka bahkan tidak mau melirik barang-barang yang gemerlapan itu."
+   },
+   {
+    "question": "Apa yang terjadi pada Setia ketika hidupnya di bumi berakhir?",
+    "answer": "Sebuah kereta dengan kuda-kudanya melayang turun dan membawanya naik menembus awan ke pintu gerbang Kota yang agung itu — ia yang paling dulu sampai di sana."
+   },
+   {
+    "question": "Apakah kadang-kadang sulit melakukan apa yang benar ketika orang lain menertawakanmu atau menginginkan barang-barang yang berkilau? Apa yang menolongmu?",
+    "answer": "Pesan bab ini: dunia tidak selalu menyukai orang yang mengasihi Allah, dan tetap setia bisa ada harganya — tetapi Allah melihat dan mengingat, dan upah dari-Nya lebih besar daripada apa pun yang bisa dijual di pasar raya itu."
+   }
+  ],
+  "word_count": 280
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "id"
+  ],
+  "order": 10,
+  "title": "Lolos dari Raksasa Putus Asa",
+  "body_html": "<blockquote>“Dia telah memberikan kepada kita janji-janji-Nya yang berharga dan sangat besar.” — dari 2 Petrus 1</blockquote> <p>Suatu hari, supaya perjalanan terasa lebih mudah, Kristen dan Penuh Harapan keluar dari jalan yang sempit dan masuk ke sebuah padang rumput yang kelihatannya lebih nyaman. Itu kesalahan besar! Badai datang, mereka tersesat, dan mereka tertidur di padang yang salah.</p> <p>Saat fajar, seorang raksasa yang besar dan kejam menemukan mereka. Namanya Raksasa Putus Asa, dan padang itu milik rumahnya, Benteng Keraguan. Ia menyeret kedua sahabat itu dan melemparkan mereka ke dalam ruang bawah tanah yang gelap dan bau, tanpa makanan dan tanpa cahaya, berhari-hari lamanya. Raksasa itu sangat kejam kepada mereka dan menyuruh mereka melepaskan semua harapan.</p> <p>Kasihan Kristen dan Penuh Harapan, mereka sangat menderita. Tetapi Penuh Harapan terus berkata, “Kuatkan hatimu — bertahanlah — Allah akan menolong kita.” Dan pada hari Sabtu tengah malam, mereka mulai berdoa.</p> <p>Lalu, sesaat sebelum pagi, tiba-tiba Kristen berseru: “Alangkah bodohnya aku! Aku terbaring di penjara bawah tanah ini padahal aku bisa berjalan bebas! Aku punya sebuah kunci di sakuku, bernama Janji, yang bisa membuka kunci mana pun di Benteng Keraguan!”</p> <p>Ia mengeluarkan kunci itu. Kunci itu membuka pintu ruang bawah tanah. Kunci itu membuka pintu luar. Kunci itu bahkan membuka gerbang besi yang berat. Dan kedua sahabat itu berjalan bebas, kembali ke jalan Sang Raja yang baik.</p> <p>Kalau kamu merasa terkurung dan tanpa harapan, ingatlah kunci milik Kristen. Janji-janji Allah — hal-hal yang Dia katakan kepada kita di dalam Alkitab — bisa membuka penjara keputusasaan mana pun. Jangan lupa bahwa kunci itu ada di tanganmu.</p> <p><em>Ya Allah, ketika aku merasa terkurung dan sedih, tolonglah aku mengingat janji-janji-Mu. Terima kasih karena janji-janji itu membebaskan aku. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bagaimana Kristen dan Penuh Harapan bisa sampai di Benteng Keraguan?",
+    "answer": "Mereka meninggalkan jalan yang sempit untuk masuk ke padang rumput yang kelihatannya lebih mudah, tersesat karena badai, lalu tertidur di padang milik Raksasa Putus Asa."
+   },
+   {
+    "question": "Bagaimana akhirnya mereka keluar dari penjara bawah tanah itu?",
+    "answer": "Sesudah berdoa, Kristen teringat akan sebuah kunci di sakunya yang bernama Janji. Kunci itu membuka pintu penjara bawah tanah, pintu luar, dan gerbang besi."
+   },
+   {
+    "question": "Ketika kamu merasa sedih atau terkurung, “kunci” apa yang bisa kamu ingat?",
+    "answer": "Pesan bab ini: janji-janji Allah — hal-hal yang Dia katakan kepada kita di dalam Alkitab — bisa membuka penjara keputusasaan mana pun. Jangan lupa bahwa kunci itu ada di tanganmu."
+   }
+  ],
+  "word_count": 278
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "id"
+  ],
+  "order": 11,
+  "title": "Para Gembala yang Menunjukkan Keajaiban",
+  "body_html": "<blockquote>“TUHAN adalah gembalaku; aku tidak akan pernah berkekurangan.” — dari Mazmur 23</blockquote> <p>Sesudah semua itu, Kristen dan Penuh Harapan tiba di sebuah tempat yang indah: Pegunungan Permai, yang letaknya begitu dekat dengan Kota yang agung itu sampai kamu hampir bisa melihatnya. Ada bukit-bukit hijau, taman-taman, mata air — dan empat gembala yang baik hati sedang menjaga domba-domba. Nama mereka Pengetahuan, Pengalaman, Waspada, dan Tulus.</p> <p>Para gembala itu menyambut para pengembara yang lelah itu, memberi mereka makan, dan membiarkan mereka beristirahat. Lalu mereka berkata, “Mari, kami akan menunjukkan kepada kalian beberapa hal.” Mereka membawa keduanya naik ke bukit-bukit dan menunjukkan pemandangan-pemandangan yang sebagian menakjubkan dan sebagian lagi merupakan peringatan — tempat-tempat di mana para pengembara yang meninggalkan jalan yang benar telah celaka. Hal itu membuat Kristen dan Penuh Harapan sangat bersyukur karena mereka tetap berada di jalan itu.</p> <p>Yang terbaik dari semuanya, para gembala membawa mereka naik ke sebuah bukit tinggi bernama Terang dan memberi mereka sebuah teropong istimewa. Tangan kedua sahabat itu gemetar karena begitu bersemangat, tetapi melalui teropong itu mereka bisa melihat sekilas — jauh, jauh di depan — pintu gerbang Kota Surgawi itu sendiri. Akhir perjalanan mereka sudah kelihatan!</p> <p>Ketika para musafir itu berangkat lagi, para gembala memberi mereka peringatan yang ramah: tetaplah berjaga-jaga, dan jangan tertidur di sepanjang jalan.</p> <p>Allah itu seperti para gembala yang baik itu. Dia memberi kita makan, memberi kita istirahat, memperingatkan kita akan bahaya, dan membiarkan kita melihat sekilas rumah indah yang ke sana Dia sedang membawa kita. TUHAN adalah gembalamu — kamu bisa percaya bahwa Dia akan memimpinmu sampai akhir.</p> <p><em>Ya Allah, terima kasih karena Engkau adalah gembalaku, yang memberiku makan, membimbingku, dan menunjukkan kepadaku jalan pulang. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa yang dilakukan para gembala bagi Kristen dan Penuh Harapan?",
+    "answer": "Mereka menyambut keduanya, memberi mereka makan dan istirahat, menunjukkan peringatan-peringatan tentang bahayanya meninggalkan jalan, dan membiarkan mereka memandang melalui sebuah teropong."
+   },
+   {
+    "question": "Apa yang dilihat para musafir melalui teropong di bukit yang bernama Terang?",
+    "answer": "Sekilas pemandangan, jauh di depan, pintu gerbang Kota Surgawi — akhir perjalanan mereka sudah kelihatan."
+   },
+   {
+    "question": "Bagaimana Allah itu seperti para gembala yang baik dalam cerita ini?",
+    "answer": "Pesan bab ini: seperti para gembala itu, Allah memberi kita makan, memberi kita istirahat, memperingatkan kita akan bahaya, dan menunjukkan rumah yang ke sana Dia sedang membawa kita — kamu bisa percaya bahwa Dia akan memimpinmu sampai akhir."
+   }
+  ],
+  "word_count": 276
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "id"
+  ],
+  "order": 12,
+  "title": "Menyeberangi Sungai ke Kota Emas",
+  "body_html": "<blockquote>“Ketika engkau berjalan melalui air, Aku akan ada di sampingmu.” — dari Yesaya 43</blockquote> <p>Akhirnya Kristen dan Penuh Harapan hampir sampai di ujung perjalanan mereka yang panjang. Mereka bisa melihat Kota Surgawi bersinar di atas bukitnya, dengan tembok dan pintu gerbangnya yang berkilauan seperti emas. Tetapi di antara mereka dan pintu gerbang itu masih ada satu hal terakhir: sebuah sungai yang dalam, tanpa jembatan untuk menyeberanginya.</p> <p>“Kalian harus melewati sungai itu,” kata orang kepada mereka, “kalau tidak, kalian tidak bisa sampai ke pintu gerbang.” Maka kedua sahabat itu melangkah masuk — dan airnya dalam. Kristen mulai tenggelam, dan ketakutan memenuhi hatinya. “Aku tenggelam!” serunya. “Ombak-ombak menutupi kepalaku!” Semua kekhawatirannya yang lama datang kembali menyerbu.</p> <p>Tetapi Penuh Harapan menopang kepala Kristen dan berseru, “Bergembiralah, saudaraku — aku bisa merasakan dasarnya, dan dasarnya kokoh!” Lalu Kristen teringat akan janji Allah: “Ketika engkau berjalan melalui air, Aku akan ada di sampingmu.” Seketika itu juga kakinya menemukan pijakan, dan bersama-sama mereka menyeberang dengan selamat ke seberang.</p> <p>Di sana, dua orang bercahaya menyambut mereka dan membawa mereka naik ke pintu gerbang emas. Mereka menyerahkan surat-surat mereka, dan pintu gerbang itu terbuka lebar. Mereka diberi jubah yang berkilauan, kecapi, dan mahkota — dan ketika mereka masuk, semua lonceng di Kota itu berdentang penuh sukacita, dan sebuah suara berkata, “Masuklah dan turutlah bersukacita bersama tuanmu!”</p> <p>Kristen akhirnya sampai di rumah, aman dan penuh sukacita untuk selama-lamanya. Dan ke sanalah jalan mengikut Allah membawa setiap pengembara yang terus percaya kepada-Nya — sampai ke rumah.</p> <p><em>Ya Allah, terima kasih karena Engkau bersamaku sepanjang jalan, bahkan sampai akhir, dan karena Kota-Mu adalah rumahku. Tolonglah aku untuk terus berjalan bersama-Mu. Amin.</em></p>",
+  "study_questions": [
+   {
+    "question": "Apa hal terakhir yang ada di antara Kristen dan Kota Emas itu?",
+    "answer": "Sebuah sungai yang dalam tanpa jembatan. Mereka harus melewatinya untuk sampai ke pintu gerbang."
+   },
+   {
+    "question": "Bagaimana Penuh Harapan menolong Kristen di sungai itu?",
+    "answer": "Ia menopang kepala Kristen dan berseru, “Bergembiralah, saudaraku — aku bisa merasakan dasarnya, dan dasarnya kokoh!”"
+   },
+   {
+    "question": "Ketika kamu takut, janji apa dari cerita ini yang bisa kamu ingat?",
+    "answer": "Pesan bab ini: Allah berjanji, “Ketika engkau berjalan melalui air, Aku akan ada di sampingmu.” Dia bersama kita sepanjang jalan, dan Kota-Nya adalah rumah bagi setiap orang yang terus percaya kepada-Nya."
+   }
+  ],
+  "word_count": 270
+ }
+}
+]

@@ -110,5 +110,19 @@
     "note": [
       "Ships with book:brave-for-god, -2, -3, -4 -> id, which complete this plan's four source books in id. The title opens with the id series name Berani bagi Allah. AI-written."
     ]
+  },
+  "family-devotions-pilgrims-journey": {
+    "title": "Renungan Keluarga: Perjalanan Sang Musafir",
+    "description": "Renungan keluarga lima menit untuk anak-anak dan orang dewasa yang membaca bersama mereka, selama kira-kira tiga setengah minggu. Bacakan satu bab pendek setiap malam: mula-mula perjalanan musafir Bunyan menuju Kota Surgawi, lalu gambaran-gambaran Spurgeon dari ladang. Setiap bab ditutup dengan doa dan tiga pertanyaan untuk dibicarakan bersama.",
+    "note": [
+      "Ships with book:pilgrims-progress-children and book:talks-to-the-farmer-children -> id, which complete this plan's two source books in id. Book names echo the id titles Perjalanan Sang Musafir (Untuk Anak-anak) and Percakapan dengan Petani (Untuk Anak-anak); Kota Surgawi as in the shipped pilgrims-progress.id. AI-written."
+    ]
+  },
+  "family-devotions-talking-with-god": {
+    "title": "Renungan Keluarga: Berbicara dengan Allah Sepanjang Hari",
+    "description": "Dua belas malam renungan keluarga lima menit bersama Bruder Lawrence, pembantu dapur yang kikuk yang belajar berbicara dengan Allah di antara panci dan wajan. Bacakan satu bab pendek: bagaimana sebatang pohon gundul di musim dingin membawanya kepada Allah, bagaimana ia melakukan setiap pekerjaan karena kasih kepada Allah, dan apa yang ia lakukan ketika ia berbuat salah. Setiap bab ditutup dengan doa dan tiga pertanyaan untuk dibicarakan bersama.",
+    "note": [
+      "Ships with book:the-practice-of-the-presence-of-god-children -> id (Mempraktikkan Hadirat Allah (Untuk Anak-anak)), this plan's only source book. Bruder Lawrence as in the shipped id edition. AI-written."
+    ]
   }
 }

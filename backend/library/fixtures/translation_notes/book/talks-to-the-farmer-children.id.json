@@ -1,0 +1,23 @@
+{
+ "kind": "book",
+ "slug": "talks-to-the-farmer-children",
+ "language": "id",
+ "job_issue": 11593,
+ "references": [
+  {
+   "reference": "Luke 8:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  },
+  {
+   "reference": "Isaiah 28:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  },
+  {
+   "reference": "Matthew 13:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Indonesian"
+  }
+ ]
+}
