@@ -1,0 +1,384 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "amanda-berry-smith"
+  ],
+  "slug": "amanda-smith-autobiography-children",
+  "language": "id",
+  "title": "Kisah Amanda Smith (Untuk Anak-anak)",
+  "subtitle": "",
+  "description": "Kenalilah Amanda Berry Smith, yang lahir sebagai budak di Maryland pada zaman dahulu kala, lalu tumbuh menjadi seorang yang memercayakan segala sesuatu kepada Allah — bahkan sepasang sepatu. Dalam kisah-kisah nyatanya sendiri, yang dituturkan ulang dengan lembut untuk anak-anak, seorang ayah yang berani menebus kemerdekaan keluarganya, seorang pria yang bersembunyi dilindungi dengan aman, dan seorang tukang cuci membawa kabar baik tentang Yesus sampai ke Inggris, India, dan Afrika.",
+  "qa": [
+   {
+    "question": "Siapakah Amanda Berry Smith?",
+    "answer": "Ia seorang perempuan kulit hitam yang lahir sebagai budak di Maryland sekitar tahun 1837, lalu tumbuh menjadi seorang pengkhotbah keliling yang terkenal. Ia memercayakan segala sesuatu kepada Allah dan bercerita kepada banyak orang tentang Yesus di Amerika, Inggris, India, dan Afrika."
+   },
+   {
+    "question": "Apakah Amanda benar-benar lahir sebagai budak?",
+    "answer": "Ya, benar. Tetapi ayahnya, Samuel Berry, bekerja malam demi malam untuk mengumpulkan uang dan membeli kemerdekaan — mula-mula untuk dirinya sendiri, lalu untuk istri dan anak-anaknya. Amanda masih sangat kecil ketika ayahnya menebus kemerdekaannya."
+   },
+   {
+    "question": "Apa pekerjaan Amanda sebelum ia menjadi pengkhotbah?",
+    "answer": "Selama bertahun-tahun ia menjadi tukang cuci. Ia berdiri di depan bak cuciannya, menggosok pakaian orang lain, kadang-kadang semalam suntuk, untuk mendapatkan uang dan merawat keluarganya."
+   },
+   {
+    "question": "Apakah mukjizat dalam kisah-kisah ini hanya karangan?",
+    "answer": "Tidak. Setiap kisah diambil dari buku yang ditulis Amanda tentang hidupnya sendiri. Kami tidak menambahkan mukjizat khayalan apa pun — semua ini adalah hal-hal nyata yang menurut Amanda dilakukan Allah baginya."
+   },
+   {
+    "question": "Mengapa Amanda berbicara kepada Allah tentang hal-hal kecil, seperti sepatu?",
+    "answer": "Amanda percaya bahwa Allah peduli pada setiap bagian hidupnya, entah besar entah kecil. Ketika sepatunya sudah usang, ia cukup meminta kepada Allah, dan tidak lama kemudian seorang sahabat memberinya uang yang persis ia butuhkan."
+   },
+   {
+    "question": "Apakah hidup Amanda bahagia?",
+    "answer": "Ia mengenal sukacita yang besar di dalam Allah, tetapi ia juga mengenal dukacita yang dalam. Beberapa anaknya meninggal ketika masih sangat kecil, dan orang sering bersikap tidak baik kepadanya. Namun ia selalu berkata bahwa Allah menghiburnya dan tidak pernah meninggalkannya sendirian."
+   },
+   {
+    "question": "Siapakah Bob kecil?",
+    "answer": "Bob adalah seorang anak laki-laki kecil di Afrika. Ayahnya meminta Amanda membesarkannya dan mengajarinya tentang Allah. Amanda lemah dan uangnya sangat sedikit, tetapi ia percaya kepada Allah dan menerima Bob sebagai anaknya sendiri."
+   },
+   {
+    "question": "Apa yang bisa dipelajari anak-anak dari hidup Amanda?",
+    "answer": "Bahwa Allah bisa dipercaya dalam gelap maupun dalam terang, bahwa kejujuran dan kebaikan jauh lebih berharga daripada uang, dan bahwa Allah mendengar doa yang paling kecil sekalipun."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Kisah ulang Ochorus untuk pembaca muda dari otobiografi Amanda Berry Smith, yang berada dalam domain publik. Penuturannya adalah karya kami sendiri, bebas dibaca dan dibagikan. Kutipan Kitab Suci dalam edisi ini diambil dari Open Word Bible (OWB), edisi Balanced (domain publik, CC0).",
+  "cover_url": "/covers/art/amanda-smith-autobiography-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 25,
+  "is_published": true,
+  "created_at": "2026-12-05T12:00:00Z",
+  "updated_at": "2026-12-05T12:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "id"
+  ],
+  "order": 1,
+  "title": "Hari Ketika Ayah Menebus Kemerdekaan Kami",
+  "body_html": "<blockquote><p><em>“Kemerdekaan adalah tujuan Kristus ketika Dia memerdekakan kita. Karena itu berdirilah teguh…”</em> — Galatia 5:1</p></blockquote> <p>Dahulu kala, di sebuah tempat bernama Maryland, lahirlah seorang anak perempuan kecil bernama Amanda. Pada masa yang menyedihkan itu, keluarga kulit hitam seperti keluarganya tidak merdeka. Mereka bisa dibeli dan dijual, seperti seekor kuda atau sekarung gandum, dan mereka dipaksa bekerja tanpa dibayar.</p> <p>Tetapi Amanda punya seorang ayah yang luar biasa bernama Samuel Berry. Ia kuat, ia sabar, dan ia punya satu impian besar — membuat seluruh keluarganya merdeka.</p> <p>Jadi Samuel bekerja. Sepanjang hari ia bekerja untuk perempuan yang memilikinya. Lalu, ketika matahari terbenam dan orang lain tidur, ia bekerja lagi. Ia membuat sapu. Ia menganyam tikar dari kulit jagung. Ia membakar kapur. Pada musim panen ia berjalan lima atau enam kilometer setelah hari gelap untuk bekerja di ladang sampai pukul satu atau dua dini hari, lalu tidur hanya satu jam sebelum mulai bekerja lagi dari awal.</p> <p>Sen demi sen, tahun demi tahun, ia menabung. Mula-mula ia membeli kemerdekaannya sendiri. Lalu ia membeli istrinya. Lalu, satu per satu, ia membeli anak-anaknya — sampai akhirnya Amanda kecil pun merdeka.</p> <p>Amanda masih begitu kecil sehingga ia bahkan tidak ingat pernah menjadi budak. Tetapi seumur hidupnya ia senang berkata bahwa Allah telah memerdekakannya.</p> <p>Lihatkah kamu betapa keras ayah Amanda bekerja demi orang-orang yang dikasihinya? Bapamu di surga bekerja lebih keras lagi untuk memerdekakan kamu — Dia memberikan Anak-Nya sendiri, Yesus. Kamu tidak mendapatkannya karena usahamu; itu adalah pemberian-Nya bagimu.</p> <p>Ya Allah yang baik, terima kasih karena Engkau begitu mengasihiku sehingga Engkau membuka jalan untuk memerdekakan aku. Tolonglah aku mengasihi orang lain seperti ayah Amanda mengasihi keluarganya. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Apa yang dilakukan Samuel Berry, ayah Amanda, setelah pekerjaannya yang panjang sepanjang hari selesai?",
+    "answer": "Ia terus bekerja pada malam hari — membuat sapu, menganyam tikar dari kulit jagung, membakar kapur, dan berjalan berkilo-kilometer untuk bekerja di ladang sampai pukul satu atau dua dini hari."
+   },
+   {
+    "question": "Mengapa Samuel menabung uangnya sen demi sen selama bertahun-tahun?",
+    "answer": "Ia ingin membuat seluruh keluarganya merdeka. Mula-mula ia membeli kemerdekaannya sendiri, lalu istrinya, lalu anak-anaknya satu per satu, sampai Amanda pun merdeka."
+   },
+   {
+    "question": "Ayah Amanda bekerja begitu keras untuk memerdekakan keluarganya. Apa yang telah Allah lakukan untuk memerdekakan kamu?",
+    "answer": "Inti bab ini: Bapamu di surga memberikan Anak-Nya sendiri, Yesus, untuk memerdekakan kamu. Kamu tidak mendapatkannya karena usahamu; itu adalah pemberian-Nya bagimu."
+   }
+  ],
+  "word_count": 269
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "id"
+  ],
+  "order": 2,
+  "title": "Doa-doa Nenek di Dekat Rumah Susu",
+  "body_html": "<blockquote><p><em>“Doa orang benar, bila didoakan dengan sungguh-sungguh, sangat besar kuasanya.”</em> — Yakobus 5:16</p></blockquote> <p>Sebelum ayah Amanda bisa membeli keluarganya, ada sesuatu yang harus berubah. Dan hal itu berubah karena seorang perempuan tua yang tahu cara berdoa — nenek Amanda.</p> <p>Nenek mengasihi Allah dengan segenap hatinya. Berulang-ulang ia meminta kepada-Nya supaya membuka jalan agar cucu-cucunya bisa merdeka. Ketika ia punya masalah yang terlalu berat untuk ditanggungnya, ia akan menyelinap ke semak-semak dan, seperti kata Amanda, cukup “memberi tahu Yesus” tentang semuanya.</p> <p>Suatu hari, seorang perempuan muda bernama Nona Celie pergi ke sebuah kebaktian perkemahan hanya untuk menonton. Tetapi di sana ia mendengar tentang Yesus, dan ia menyerahkan hatinya kepada-Nya. Keluarganya sama sekali tidak menyukainya. Mereka mencoba segala cara untuk mengubah pikirannya.</p> <p>Lalu Nona Celie jatuh sakit keras karena demam. Ketika ia terbaring menjelang ajal, ia mengumpulkan keluarganya di dekatnya dan meminta mereka menjanjikan satu hal: bahwa mereka akan membiarkan Samuel membeli istri dan anak-anaknya. Tiga kali ia meminta, dan akhirnya mereka berjanji.</p> <p>Setiap kali Nona Celie berbicara, ibu Amanda berlari untuk memberi tahu Nenek, dan setiap kali pula Nenek bergegas keluar untuk bersyukur kepada Allah. Doa-doanya selama bertahun-tahun mulai dijawab.</p> <p>Ketika kamu mendoakan sesuatu dan jawabannya tidak langsung datang, jangan menyerah. Nenek Amanda berdoa selama bertahun-tahun, dan Allah mendengar setiap katanya. Dia juga mendengar kamu.</p> <p>Ya Allah yang baik, terima kasih karena Engkau tidak pernah lelah mendengarkan aku. Ajarlah aku untuk terus berdoa, bahkan ketika jawabannya lama datang. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Ketika Nenek punya masalah yang terlalu berat untuk ditanggungnya, apa yang ia lakukan?",
+    "answer": "Ia menyelinap ke semak-semak dan, seperti kata Amanda, cukup “memberi tahu Yesus” tentang semuanya. Ia berdoa berulang-ulang supaya cucu-cucunya merdeka."
+   },
+   {
+    "question": "Apa yang diminta Nona Celie supaya dijanjikan keluarganya sebelum ia meninggal?",
+    "answer": "Ia meminta mereka membiarkan Samuel membeli istri dan anak-anaknya. Ia meminta sampai tiga kali, dan akhirnya mereka berjanji."
+   },
+   {
+    "question": "Pernahkah kamu mendoakan sesuatu yang tidak langsung terjadi? Apa yang bisa kamu lakukan sambil menunggu?",
+    "answer": "Inti bab ini: jangan berhenti berdoa. Nenek berdoa selama bertahun-tahun, dan Allah mendengar setiap katanya — Dia juga mendengar kamu, Nak."
+   }
+  ],
+  "word_count": 238
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "id"
+  ],
+  "order": 3,
+  "title": "Pria yang Disembunyikan di Dalam Tempat Tidur",
+  "body_html": "<blockquote><p><em>“ketika Aku orang asing, kalian menerima Aku di rumah kalian”</em> — Matius 25:35</p></blockquote> <p>Setelah keluarga Amanda merdeka, mereka tinggal di sebuah pertanian di Pennsylvania. Rumah kecil mereka menjadi tempat persembunyian rahasia yang aman. Ketika orang-orang melarikan diri dari perbudakan, dalam keadaan lelah dan ketakutan, mereka datang kepada Samuel Berry, dan ia menolong mereka melanjutkan perjalanan menuju kemerdekaan, sering kali di tengah gelapnya malam.</p> <p>Ini pekerjaan yang berbahaya, dan orang-orang jahat mengawasi rumah itu dengan saksama, berharap bisa menangkap seseorang.</p> <p>Suatu pagi, ketika hari masih sangat awal, ayah Amanda sedang di luar memberi makan babi. Ketika ia menengadah, ia melihat empat pria berkuda menuju rumah. Tidak ada waktu untuk berlari ke dalam. Jadi ia berseru kepada istrinya, “Bu, aku melihat empat orang datang; lakukan yang terbaik yang kamu bisa.”</p> <p>Ibu Amanda cekatan dan berani. Seorang pria yang melarikan diri sedang bersembunyi di lantai atas. Secepat kilat ia membawanya turun dan menyembunyikannya di dalam tempat tidur, terselip di bawah kasur. Lalu ia membaringkan anak laki-lakinya sendiri yang berumur dua tahun di atasnya, sedang tidur.</p> <p>Orang-orang itu menggeledah ke mana-mana. Mereka mencari di lantai atas dan di dapur. Mereka bahkan mengintip anak yang sedang tidur di tempat tidur itu — tetapi mereka tidak pernah menemukan pria yang tersembunyi di bawahnya. Mereka pun pergi, dan tidak lama kemudian pria itu sudah aman dalam perjalanannya ke utara.</p> <p>Ibu Amanda memakai keberanian dan kecerdikannya untuk melindungi orang yang membutuhkan pertolongan. Ketika Allah memberimu kesempatan untuk berbuat baik kepada orang yang sedang kesusahan, kamu juga bisa berani dan suka menolong.</p> <p>Ya Allah yang baik, jadikanlah aku berani dan baik hati seperti ibu Amanda. Tolonglah aku untuk peduli kepada siapa saja yang membutuhkan sahabat yang aman dan lembut. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Apa yang dilakukan keluarga Amanda untuk menolong orang-orang yang melarikan diri dari perbudakan?",
+    "answer": "Rumah mereka menjadi tempat persembunyian rahasia yang aman. Samuel Berry menolong orang-orang yang lelah dan ketakutan melanjutkan perjalanan menuju kemerdekaan, sering kali di tengah gelapnya malam."
+   },
+   {
+    "question": "Ketika empat pria datang berkuda, bagaimana ibu Amanda menjaga pria yang bersembunyi itu tetap aman?",
+    "answer": "Ia menyembunyikannya di dalam tempat tidur, di bawah kasur, lalu membaringkan anak laki-lakinya yang berumur dua tahun dan sedang tidur di atasnya. Orang-orang itu menggeledah, tetapi tidak pernah menemukannya."
+   },
+   {
+    "question": "Bisakah kamu memikirkan seseorang yang mungkin membutuhkan sahabat yang baik dan berani? Bagaimana kamu bisa menolongnya?",
+    "answer": "Inti bab ini: ibu Amanda memakai keberanian dan kecerdikannya untuk melindungi orang yang membutuhkan pertolongan. Ketika Allah memberi kita kesempatan untuk berbuat baik kepada orang yang sedang kesusahan, kita pun bisa berani dan suka menolong."
+   }
+  ],
+  "word_count": 281
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "id"
+  ],
+  "order": 4,
+  "title": "Belajar Membaca di Dekat Jendela",
+  "body_html": "<blockquote><p><em>“Beginilah hikmat bermula: dapatkanlah hikmat.”</em> — Amsal 4:7</p></blockquote> <p>Amanda sangat ingin bersekolah. Tetapi ketika ia masih kecil, anak-anak kulit hitam hampir tidak diizinkan belajar. Sekolah terdekat letaknya jauh, dan bahkan di sana pun ia disuruh menunggu di belakang sementara semua anak lain diajar lebih dulu. Seumur hidupnya, Amanda bersekolah hanya sekitar tiga bulan.</p> <p>Pada suatu pagi musim dingin yang membekukan, ia memohon agar boleh berjalan kaki empat kilometer ke gedung sekolah. Saljunya tebal, dan ia menjadi begitu kedinginan sehingga ia bahkan tidak bisa berbicara ketika akhirnya sampai di pintu. Seorang anak laki-laki harus membukakan pintu untuknya, dan tangan-tangan yang baik menghangatkannya di dalam.</p> <p>Tetapi Amanda tidak mau menyerah untuk belajar. Ayahnya membawa pulang koran, dan Amanda mendapat ide yang cerdik. Ia menggunting huruf-huruf yang besar. Lalu ia menjajarkannya di ambang jendela dan meminta ibunya membantunya menyusun huruf-huruf itu menjadi kata-kata.</p> <p>Betapa hatinya melonjak gembira pada hari ia membaca kalimat pertamanya: “Rumah, pohon, anjing, sapi.” Ia sangat bangga! Ia mengumpulkan anak-anak lain di sekelilingnya untuk menunjukkan bahwa ia bisa membaca.</p> <p>Amanda ingin belajar, dan ia bekerja keras, bahkan ketika hal itu sulit. Belajar adalah pemberian dari Allah. Ketika sesuatu terasa sulit bagimu, teruslah mencoba — hati yang sabar bisa melakukan hal-hal yang luar biasa.</p> <p>Ya Allah yang baik, terima kasih untuk pikiranku dan untuk hal-hal baik yang boleh aku pelajari. Tolonglah aku untuk tidak menyerah ketika belajar terasa sulit. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Apa yang terjadi pada Amanda ketika ia berjalan ke sekolah pada pagi musim dingin yang membekukan itu?",
+    "answer": "Ia menjadi begitu kedinginan di tengah salju yang tebal sehingga ia tidak bisa berbicara ketika sampai di pintu. Seorang anak laki-laki membukakan pintu, dan tangan-tangan yang baik menghangatkannya."
+   },
+   {
+    "question": "Bagaimana Amanda memakai koran-koran ayahnya untuk belajar membaca?",
+    "answer": "Ia menggunting huruf-huruf yang besar, menjajarkannya di ambang jendela, dan meminta ibunya membantunya menyusun huruf-huruf itu menjadi kata-kata."
+   },
+   {
+    "question": "Apa sesuatu yang terasa sulit untuk kamu pelajari sekarang? Apa yang bisa menolongmu untuk terus mencoba?",
+    "answer": "Inti bab ini: belajar adalah pemberian dari Allah, dan ketika sesuatu terasa sulit, teruslah mencoba — hati yang sabar bisa melakukan hal-hal yang luar biasa."
+   }
+  ],
+  "word_count": 229
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "id"
+  ],
+  "order": 5,
+  "title": "Berdoa di Ruang Bawah Tanah",
+  "body_html": "<blockquote><p><em>“siapa pun yang datang kepada-Ku tidak akan pernah Aku usir.”</em> — Yohanes 6:37</p></blockquote> <p>Ketika Amanda sudah dewasa, ia sangat ingin menjadi milik Allah lebih dari apa pun. Tetapi ia punya kemauan yang keras dan sombong, dan untuk waktu yang lama ia ingin diselamatkan dengan caranya sendiri, diam-diam, tanpa keributan.</p> <p>Ia berdoa dan terus berdoa. Di dalam hatinya ia merasa dirinya tidak cukup baik, dan sebuah suara terus berbisik kepadanya, “Allah tidak akan mendengarkanmu.” Semakin keras ia berusaha, semakin jauh Allah terasa.</p> <p>Akhirnya, pada suatu sore ketika ia sedang bekerja di rumah sebuah keluarga Quaker yang baik hati, Amanda membulatkan tekadnya. Ia menata meja, menjerang air di ketel, lalu turun ke ruang bawah tanah untuk berdoa. “Aku harus memperoleh keselamatan sore ini,” katanya, “kalau tidak, aku akan terus berdoa sampai aku memperolehnya.”</p> <p>Ia mencurahkan seluruh isi hatinya kepada Allah. Lalu ia mengucapkan doa yang paling sederhana: “Ya Tuhan, jika Engkau mau menolongku, aku akan percaya kepada-Mu.” Dan tepat pada saat ia berkata bahwa ia akan percaya kepada-Nya — ia pun percaya.</p> <p>Sukacita membanjiri jiwanya seperti sinar matahari. Beban yang berat itu terguling lepas. Ia memandang tangannya dan merasa seluruh dirinya baru. Ia berlari menaiki tangga ruang bawah tanah, dan kemudian ia bercermin di cermin besar, yakin bahwa wajahnya pun pasti tampak berbeda.</p> <p>Amanda mengira ia harus membuat dirinya cukup baik bagi Allah. Tetapi Yesus menyambut siapa saja yang datang begitu saja kepada-Nya dan percaya kepada-Nya. Kamu tidak harus menjadi cukup baik dulu. Kamu hanya perlu datang.</p> <p>Tuhan Yesus yang baik, terima kasih karena Engkau tidak pernah menolak siapa pun. Inilah aku — aku datang kepada-Mu, dan aku percaya kepada-Mu. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Ke mana Amanda pergi untuk berdoa pada sore hari ketika ia sudah membulatkan tekad?",
+    "answer": "Ia menata meja, menjerang air di ketel, lalu turun ke ruang bawah tanah untuk berdoa, sambil berkata bahwa ia akan terus berdoa sampai ia memperoleh keselamatan."
+   },
+   {
+    "question": "Kata-kata sederhana apa yang Amanda ucapkan dalam doanya, dan apa yang terjadi ketika ia mengucapkannya?",
+    "answer": "Ia berdoa, “Ya Tuhan, jika Engkau mau menolongku, aku akan percaya kepada-Mu.” Pada saat ia percaya kepada-Nya, sukacita membanjiri jiwanya dan bebannya terguling lepas."
+   },
+   {
+    "question": "Apakah menurutmu kamu harus cukup baik dulu sebelum boleh datang kepada Yesus? Mengapa ya atau mengapa tidak?",
+    "answer": "Inti bab ini: Yesus menyambut siapa saja yang datang begitu saja kepada-Nya dan percaya kepada-Nya. Kamu tidak harus menjadi cukup baik dulu — kamu hanya perlu datang."
+   }
+  ],
+  "word_count": 269
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "id"
+  ],
+  "order": 6,
+  "title": "Uang di Lantai Dapur",
+  "body_html": "<blockquote><p><em>“Siapa yang setia dalam perkara kecil, ia juga setia dalam perkara besar.”</em> — Lukas 16:10</p></blockquote> <p>Amanda punya seorang adik perempuan bernama Frances, dan Amanda sangat menyayanginya. Untuk memerdekakannya, Amanda harus membayar banyak sekali uang — lebih banyak daripada yang ia punya. Jadi ia meminjam lima puluh dolar, dan sekarang ia punya utang. Utang itu membuatnya cemas siang dan malam.</p> <p>Suatu sore seorang pria kaya yang baik hati bernama Tuan Robert mengunjungi keluarga itu. Sesudah makan malam ia bermain di dapur, dan tanpa ia sadari, ia menjatuhkan segulung kecil kertas di lantai. Kelihatannya bukan apa-apa.</p> <p>Kemudian, ketika Amanda membungkuk untuk memungutnya, matanya terbelalak. Itu uang — tiga ratus dolar! Dan tidak ada orang lain di ruangan itu.</p> <p>Sebuah pikiran licik menyelinap masuk: “Simpan saja. Sekarang kamu bisa melunasi utangmu, dan tidak akan ada yang tahu.” Tetapi Amanda langsung menjawab, “Tidak. Aku sama sekali tidak mau mendapat masalah karena uang ini.”</p> <p>Ketika Tuan Robert pulang dan mencari ke mana-mana, Amanda diam-diam merogoh sakunya dan menyerahkan setiap dolarnya kepadanya. Tuan Robert begitu senang dan begitu berterima kasih sehingga ia memberi Amanda lima puluh dolar sebagai tanda terima kasih — persis jumlah yang ia butuhkan untuk melunasi utangnya!</p> <p>Amanda melakukan hal yang jujur, bahkan ketika tidak ada yang melihat dan bahkan ketika ia sangat membutuhkan uang itu. Allah melihat, dan Allah memeliharanya. Ketika kamu setia dalam hal-hal kecil, kamu bisa percaya bahwa Dia akan memeliharamu juga.</p> <p>Ya Allah yang baik, tolonglah aku untuk jujur bahkan ketika itu sulit, dan bahkan ketika tidak ada yang melihat. Terima kasih karena aku selalu bisa percaya kepada-Mu. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Mengapa Amanda berutang lima puluh dolar?",
+    "answer": "Ia meminjamnya untuk membantu membayar uang yang dibutuhkan untuk memerdekakan adik perempuannya, Frances, dan utang itu membuatnya cemas siang dan malam."
+   },
+   {
+    "question": "Apa yang dilakukan Amanda dengan uang tiga ratus dolar yang ditemukannya di lantai dapur?",
+    "answer": "Ia tidak mau menyimpannya dan mengembalikan setiap dolarnya kepada Tuan Robert. Tuan Robert begitu berterima kasih sehingga ia memberi Amanda lima puluh dolar — persis jumlah yang ia butuhkan untuk utangnya."
+   },
+   {
+    "question": "Apakah sulit untuk jujur ketika tidak ada yang melihat? Apa yang bisa menolongmu melakukan hal yang benar?",
+    "answer": "Inti bab ini: Amanda jujur bahkan ketika tidak ada yang melihat dan ketika ia sangat membutuhkan uang itu. Allah melihat, dan Allah memeliharanya — kita pun bisa percaya kepada-Nya."
+   }
+  ],
+  "word_count": 260
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "id"
+  ],
+  "order": 7,
+  "title": "Memercayakan Si Bayi kepada Allah",
+  "body_html": "<blockquote><p><em>“Pada hari ketakutan datang, aku akan mengandalkan Engkau.”</em> — Mazmur 56:3</p></blockquote> <p>Pada suatu Minggu pagi, Amanda sangat ingin pergi mendengarkan seorang pengkhotbah di seberang kota. Ia memandikan bayinya, Will, lalu membaringkannya dengan lembut di dalam buaiannya. Kemudian ia meminta anak perempuannya yang lebih besar, Mazie, untuk menjaganya. “Kalau ia menangis,” katanya, “jangan digendong; ayun-ayunkan saja buaiannya.”</p> <p>Berangkatlah ia ke gereja. Tetapi ketika pengkhotbah itu berbicara, perasaan yang menakutkan menyergapnya. Ia yakin bisa mendengar bayinya menjerit di kejauhan. Sebuah suara berbisik, “Mazie menjatuhkannya! Sesuatu yang mengerikan telah terjadi! Cepat lari pulang sekarang!”</p> <p>Jantung Amanda berdebar kencang. Ia hampir melompat berdiri untuk bergegas pulang. Tetapi kemudian ia teringat — ia sudah menyuruh orang lain percaya kepada Allah. Tidak bisakah ia sendiri percaya kepada-Nya?</p> <p>“Aku akan percaya kepada Tuhan,” katanya pelan, “bahkan soal bayiku.” Sekali lagi pikiran-pikiran menakutkan itu datang, dan sekali lagi ia menjawab, “Aku sudah berkata bahwa aku akan percaya kepada Tuhan, dan aku akan melakukannya.” Maka ia tetap tinggal, dan ia mendengarkan, dan Allah memenuhi hatinya dengan damai yang indah.</p> <p>Ketika akhirnya Amanda bergegas pulang dan membuka pintu, ia mendapati Will kecil sedang tidur nyenyak di dalam buaiannya. Ia bahkan tidak terbangun sama sekali. Ia sama sekali aman.</p> <p>Kadang-kadang pikiran kita dipenuhi oleh “bagaimana kalau…” yang menakutkan. Ketika kamu merasa takut, kamu bisa melakukan apa yang dilakukan Amanda: serahkanlah kekhawatiran itu kepada Allah dan percayalah kepada-Nya. Dia mengasihimu, dan Dia selalu memeliharamu.</p> <p>Ya Allah yang baik, ketika aku merasa takut, tolonglah aku mengingat bahwa Engkau dekat. Aku menyerahkan kekhawatiranku kepada-Mu, karena aku tahu Engkau memeliharaku dengan baik. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Ketika Amanda sedang di gereja, pikiran menakutkan apa yang muncul di benaknya?",
+    "answer": "Ia merasa yakin bisa mendengar bayinya menjerit, dan sebuah suara berbisik bahwa Mazie telah menjatuhkannya dan bahwa ia harus segera berlari pulang."
+   },
+   {
+    "question": "Apa yang diputuskan Amanda selain berlari pulang, dan apa yang ia dapati kemudian?",
+    "answer": "Ia berkata, “Aku akan percaya kepada Tuhan, bahkan soal bayiku,” lalu tetap tinggal. Ketika ia sampai di rumah, Will kecil sedang tidur nyenyak, sama sekali aman."
+   },
+   {
+    "question": "“Bagaimana kalau…” apa yang kadang-kadang membuatmu takut? Apa yang bisa kamu lakukan dengan kekhawatiran itu?",
+    "answer": "Inti bab ini: ketika kamu merasa takut, serahkanlah kekhawatiran itu kepada Allah dan percayalah kepada-Nya, seperti yang dilakukan Amanda. Dia mengasihimu dan selalu memeliharamu."
+   }
+  ],
+  "word_count": 258
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "id"
+  ],
+  "order": 8,
+  "title": "Sepatu yang Ia Doakan",
+  "body_html": "<blockquote><p><em>“apa pun yang kalian minta dalam doa, percayalah bahwa kalian telah menerimanya”</em> — Markus 11:24</p></blockquote> <p>Suatu hari Amanda merasa yakin bahwa Allah ingin ia pergi dan bercerita kepada orang-orang tentang Yesus di sebuah kota bernama Salem. Kota itu jauh, dan ia tidak mengenal seorang pun di sana. Tetapi ia percaya kepada Allah, dan ia mulai bersiap-siap untuk berangkat.</p> <p>Hanya ada satu masalah. Sepatunya sudah aus sampai tembus — solnya berlubang. Kalau kakinya basah dalam perjalanan, ia tahu ia akan jatuh sakit.</p> <p>Amanda tidak punya uang untuk membeli sepatu baru. Jadi ia melakukan apa yang selalu ia lakukan: ia menceritakannya kepada Allah. “Tuhan,” doanya, “jika itu kehendak-Mu, tolong berikan aku uang untuk membeli sepatu.” Dan ia percaya Dia akan melakukannya.</p> <p>Beberapa hari kemudian, dalam sebuah pertemuan, seorang bapak tua yang baik hati bernama Bapak Brummell menjabat tangannya ketika berpamitan. Sambil berjabat tangan, ia diam-diam menyelipkan sesuatu ke telapak tangan Amanda. Amanda berterima kasih kepadanya dan memasukkannya ke dalam saku tanpa melihatnya.</p> <p>Malam itu, di dekat perapian, ia teringat akan pemberian itu. Ia mengeluarkannya dan menghitung — satu, dua, tiga, empat, lima dolar! Jumlahnya persis cukup untuk sepasang sepatu baru. Ia begitu gembira sampai hampir tidak bisa tidur. Allah telah menjawab doanya.</p> <p>Allah tidak pernah terlalu sibuk untuk hal-hal kecil dalam hidupmu. Apa pun yang benar-benar kamu butuhkan, kamu bisa menceritakannya kepada-Nya dan percaya bahwa Dia akan menolong — bahkan untuk sesuatu yang sesederhana sepasang sepatu.</p> <p>Ya Allah yang baik, terima kasih karena Engkau peduli akan hal-hal kecil yang aku butuhkan. Tolonglah aku membawa segala sesuatu kepada-Mu dan percaya kepada-Mu untuk jawabannya. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Mengapa Amanda membutuhkan sepatu baru sebelum pergi ke Salem?",
+    "answer": "Sol sepatunya sudah berlubang karena aus, dan ia tahu bahwa kalau kakinya basah dalam perjalanan, ia akan jatuh sakit."
+   },
+   {
+    "question": "Bagaimana Allah menjawab doa Amanda untuk sepatu?",
+    "answer": "Dalam sebuah pertemuan, Bapak Brummell menyelipkan sesuatu ke tangannya. Malam itu ia menghitungnya: lima dolar, persis cukup untuk sepasang sepatu baru."
+   },
+   {
+    "question": "Adakah sesuatu yang kecil yang kamu butuhkan? Apakah menurutmu Allah peduli akan hal itu?",
+    "answer": "Inti bab ini: Allah tidak pernah terlalu sibuk untuk hal-hal kecil. Apa pun yang benar-benar kita butuhkan, kita bisa menceritakannya kepada-Nya dan percaya bahwa Dia akan menolong — bahkan untuk sepasang sepatu."
+   }
+  ],
+  "word_count": 261
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "id"
+  ],
+  "order": 9,
+  "title": "Takut akan Air yang Dalam",
+  "body_html": "<blockquote><p><em>“Ketika engkau berjalan melalui air, Aku akan ada di sampingmu”</em> — Yesaya 43:2</p></blockquote> <p>Pada waktu itu, semua orang mengenal Amanda sebagai perempuan yang selalu menyuruh orang lain percaya kepada Allah, apa pun yang terjadi. Lalu, suatu hari, beberapa sahabat berkata, “Amanda, kami percaya Allah ingin kamu berlayar menyeberangi samudra yang luas ke Inggris, untuk bercerita kepada orang-orang di sana tentang Yesus.”</p> <p>Tetapi ada sebuah rahasia di dalam hati Amanda. Ia takut akan laut yang dalam dan luas. Ia terus mencari-cari alasan. Ia bahkan menulis surat yang mengatakan bahwa ia tidak akan pergi.</p> <p>Malam itu kesedihan yang berat menimpanya, dan ia tidak mengerti mengapa. Ia berlutut dan berkata, “Tuhan, aku tidak akan tidur sampai aku tahu apa yang salah denganku.”</p> <p>Dan dengan lembut, Allah menunjukkan kebenaran kepadanya. Seolah-olah ada suara yang berkata, “Kamu ke mana-mana menyuruh orang lain percaya kepada Tuhan dalam kegelapan. Tetapi kamu menyuruh mereka melakukan apa yang kamu sendiri tidak mau lakukan. Kamu takut percaya kepada-Ku dan menyeberangi lautan.”</p> <p>Amanda merasa malu. “Tuhan, itu memang benar,” katanya. “Ampunilah aku, dan berilah aku kesempatan sekali lagi, maka aku akan pergi.” Dan ia benar-benar pergi — ia berlayar menyeberangi laut sampai ke Inggris, dan Allah menyertainya sepanjang perjalanan.</p> <p>Mudah menyuruh orang lain berani. Lebih sulit menjadi berani sendiri! Ketika Allah memintamu memercayakan sesuatu yang menakutkan kepada-Nya, ingatlah bahwa Dia menyeberangi air yang dalam itu bersamamu.</p> <p>Ya Allah yang baik, ketika aku takut akan sesuatu yang besar, tolonglah aku untuk percaya kepada-Mu bagi diriku sendiri. Terima kasih karena Engkau selalu ada di sampingku. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Ketika sahabat-sahabat Amanda berkata bahwa Allah ingin ia pergi ke Inggris, apa ketakutan rahasianya?",
+    "answer": "Ia takut akan laut yang dalam dan luas. Ia terus mencari-cari alasan dan bahkan menulis surat yang mengatakan bahwa ia tidak akan pergi."
+   },
+   {
+    "question": "Apa yang dengan lembut Allah tunjukkan kepada Amanda ketika ia berlutut untuk berdoa malam itu?",
+    "answer": "Bahwa ia menyuruh orang lain percaya kepada Tuhan dalam kegelapan, tetapi ia sendiri tidak mau melakukannya — ia takut percaya kepada-Nya dan menyeberangi lautan."
+   },
+   {
+    "question": "Pernahkah kamu menyuruh orang lain berani menghadapi sesuatu yang juga membuatmu takut? Apa yang bisa menolongmu menjadi berani?",
+    "answer": "Inti bab ini: lebih mudah menyuruh orang lain berani daripada berani sendiri. Ketika Allah memintamu memercayakan sesuatu yang menakutkan kepada-Nya, Dia menyeberangi air yang dalam itu bersamamu."
+   }
+  ],
+  "word_count": 253
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "id"
+  ],
+  "order": 10,
+  "title": "Peti yang Dicuri",
+  "body_html": "<blockquote><p><em>“Kesabaran lebih berharga daripada kekuatan seorang pahlawan, dan pengendalian diri lebih daripada menaklukkan kota.”</em> — Amsal 16:32</p></blockquote> <p>Allah menuntun Amanda dalam perjalanan panjang yang lain — kali ini dengan kapal sampai ke Afrika. Pakaian dan barang-barangnya dikemas dengan rapi di dalam petinya di bagian bawah kapal.</p> <p>Tetapi ketika kapal sedang dimuati, beberapa orang membongkar kunci petinya dan mencuri banyak barangnya — bahkan sepatunya. Ketika Amanda mengetahuinya, ia sangat sedih kehilangan barang-barang itu. Sebagian di antaranya tidak pernah ia dapatkan kembali sama sekali.</p> <p>Nah, semua orang mengira ia akan berteriak, mengentak-entakkan kaki, dan marah-marah. Bahkan kapten kapal memperhatikannya dengan heran dan berkata, “Nyonya Smith, saya tidak mengerti bagaimana Anda bisa menahan amarah!”</p> <p>Amanda tersenyum dan menjawab, “Kapten, saya memang sedih kehilangan barang-barang saya. Tetapi kalau marah-marah dan mengamuk bisa mengembalikannya, Anda pasti akan melihat saya mengamuk! Karena itu tidak akan mengembalikannya, untuk apa saya marah?” Dan Allah menjaga hatinya tetap tenang dan damai.</p> <p>Ketika sesuatu dicuri atau dirusak atau terasa tidak adil, mudah sekali meledak dalam amarah. Tetapi marah tidak memperbaiki apa pun — itu hanya membuat kita merasa lebih buruk. Allah bisa menolongmu tetap tenang dan lembut, bahkan ketika ada yang tidak beres. Itulah kekuatan yang sejati.</p> <p>Ya Allah yang baik, ketika ada yang tidak beres dan aku merasa marah, tolonglah aku tetap tenang seperti Amanda. Kuasailah hatiku dengan damai-Mu. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Apa yang terjadi pada peti Amanda di kapal yang menuju Afrika?",
+    "answer": "Beberapa orang membongkar kuncinya dan mencuri banyak barangnya, bahkan sepatunya. Sebagian barang itu tidak pernah ia dapatkan kembali."
+   },
+   {
+    "question": "Mengapa Amanda berkata kepada sang kapten bahwa ia tidak akan marah-marah?",
+    "answer": "Ia berkata bahwa kalau marah bisa mengembalikan barang-barangnya, sang kapten pasti akan melihatnya mengamuk — tetapi karena marah tidak akan mengembalikannya, untuk apa ia marah?"
+   },
+   {
+    "question": "Apa yang ingin kamu lakukan ketika barang milikmu rusak atau diambil orang? Apa yang bisa kamu lakukan sebagai gantinya?",
+    "answer": "Inti bab ini: marah tidak memperbaiki apa pun dan hanya membuat kita merasa lebih buruk. Allah bisa menolong kita tetap tenang dan lembut ketika ada yang tidak beres — itulah kekuatan yang sejati."
+   }
+  ],
+  "word_count": 221
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "id"
+  ],
+  "order": 11,
+  "title": "Pedati yang Tidak Mau Berjalan",
+  "body_html": "<blockquote><p><em>“Sebab Dia akan memberi perintah kepada malaikat-malaikat-Nya tentang engkau, untuk melindungi engkau ke mana pun engkau pergi.”</em> — Mazmur 91:11</p></blockquote> <p>Amanda bepergian lebih jauh lagi, sampai ke negeri India yang jauh, untuk bercerita kepada orang-orang tentang Yesus. Pada suatu malam ia dan sahabatnya, Nona Frow, sedang menumpang pedati yang ditarik oleh sapi-sapi jantan yang besar dan lamban di sebuah jalan desa yang berbatu-batu.</p> <p>Malam itu sangat, sangat gelap. Tidak ada lampu jalan dan tidak ada bulan yang menolong mereka melihat jalan di depan.</p> <p>Tiba-tiba, sapi-sapi itu berhenti. Mereka sama sekali tidak mau melangkah lagi. Kusirnya menyuruh mereka terus berjalan, tetapi hewan-hewan itu menolak. Amanda dan sahabatnya mulai kesal. “Mengapa pedati ini tidak mau bergerak?” pikir mereka.</p> <p>Akhirnya mereka turun untuk melihat sendiri. Mereka berjalan beberapa langkah saja ke depan dalam kegelapan — dan jantung mereka hampir berhenti berdetak. Tepat di depan mereka ada sebuah parit yang dalam dan berbahaya, melintang di seluruh lebar jalan! Kalau sapi-sapi itu terus berjalan, pedatinya pasti celaka, dan semua orang bisa terluka parah.</p> <p>Betapa mereka memuji Allah saat itu! Sapi-sapi yang keras kepala itu ternyata sama sekali tidak keras kepala. Allah telah memakai mereka untuk menghentikan pedati dan menjaga para pelancong-Nya tetap aman dari bahaya yang bahkan tidak bisa mereka lihat.</p> <p>Kadang-kadang Allah melindungimu dengan cara yang tidak kamu sadari, dan kadang-kadang kata “tidak” atau penundaan sebenarnya adalah cara-Nya menjaga kamu tetap aman. Kamu bisa percaya bahwa Dia menjagamu ke mana pun kamu pergi.</p> <p>Ya Allah yang baik, terima kasih karena Engkau menjagaku, bahkan ketika aku tidak bisa melihat bahayanya. Tolonglah aku percaya bahwa Engkau selalu menjagaku tetap aman. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Apa yang dilakukan sapi-sapi jantan itu di jalan yang gelap di India?",
+    "answer": "Tiba-tiba sapi-sapi itu berhenti dan tidak mau melangkah lagi, bahkan ketika kusirnya menyuruh mereka terus berjalan."
+   },
+   {
+    "question": "Apa yang ditemukan Amanda dan Nona Frow ketika mereka berjalan di depan dalam kegelapan?",
+    "answer": "Sebuah parit yang dalam dan berbahaya melintang di seluruh lebar jalan. Kalau sapi-sapi itu terus berjalan, pedatinya pasti akan celaka."
+   },
+   {
+    "question": "Bisakah kamu mengingat saat ketika menunggu atau mendengar kata “tidak” ternyata baik bagimu?",
+    "answer": "Inti bab ini: kadang-kadang Allah melindungi kita dengan cara yang tidak kita sadari, dan kata “tidak” atau penundaan sebenarnya bisa jadi cara-Nya menjaga kita tetap aman. Dia menjaga kita ke mana pun kita pergi."
+   }
+  ],
+  "word_count": 265
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "id"
+  ],
+  "order": 12,
+  "title": "Anak Laki-laki di Pintu Gerbang",
+  "body_html": "<blockquote><p><em>“Dan siapa pun yang menyambut seorang anak seperti ini karena Aku, ia menyambut Aku.”</em> — Matius 18:5</p></blockquote> <p>Ketika Amanda tinggal di Afrika, ada dua anak laki-laki kecil yang suka datang mengunjunginya. Salah seorang dari mereka bernama Bob. Kulitnya halus dan gelap, dan senyumnya paling cerah. Amanda sering menyisihkan sedikit makanan untuk anak-anak itu, dan mereka selalu sangat senang. Lama-kelamaan ia sangat menyayangi mereka.</p> <p>Suatu hari Jack, ayah Bob, datang kepada Amanda. Dengan sedih ia bercerita bahwa ia sendiri tidak pernah belajar tentang Allah. “Saya tidak mau anak saya yang kecil ini tumbuh besar tanpa mengenal Allah, seperti saya dulu,” katanya. “Maukah Ibu mengambilnya dan mengajarinya?”</p> <p>Amanda ingin menolong. Tetapi ia sering lemah dan sakit demam, dan uangnya sangat sedikit. “Bagaimana mungkin aku merawat seorang anak?” pikirnya. Jadi ia membawa pertanyaan itu kepada Allah dalam doa.</p> <p>Dan dengan lembut Allah menjawab hatinya: “Lakukanlah apa yang bisa kamu lakukan, dan di mana kamu berhenti, Allah akan membangkitkan orang lain untuk melakukan sisanya.”</p> <p>“Itu adil,” kata Amanda. “Aku akan percaya kepada Tuhan dan menerima anak ini, dan melakukan yang terbaik yang aku bisa.” Maka Bob kecil pun menjadi anaknya sendiri, untuk dibesarkan dan dikasihi.</p> <p>Allah tidak memintamu melakukan segala sesuatu sendirian. Dia hanya memintamu melakukan apa yang bisa kamu lakukan, lalu memercayakan sisanya kepada-Nya. Ketika kamu menyambut dan menolong seorang anak, Yesus berkata bahwa itu sama seperti menyambut Dia.</p> <p>Ya Allah yang baik, tolonglah aku melakukan kebaikan yang bisa aku lakukan, dan memercayakan kepada-Mu apa yang tidak bisa aku lakukan. Terima kasih karena Engkau begitu mengasihi anak-anak. Amin.</p>",
+  "study_questions": [
+   {
+    "question": "Apa yang diminta Jack, ayah Bob, kepada Amanda?",
+    "answer": "Ia sendiri tidak pernah belajar tentang Allah dan tidak ingin Bob tumbuh besar dengan cara yang sama, jadi ia meminta Amanda mengambil anak laki-lakinya yang kecil itu dan mengajarinya."
+   },
+   {
+    "question": "Mengapa Amanda awalnya ragu, dan apa yang Allah katakan kepadanya?",
+    "answer": "Ia sering sakit dan uangnya sedikit. Allah menjawab, “Lakukanlah apa yang bisa kamu lakukan, dan di mana kamu berhenti, Allah akan membangkitkan orang lain untuk melakukan sisanya.”"
+   },
+   {
+    "question": "Apa satu hal baik yang bisa kamu lakukan untuk menolong seseorang minggu ini, walaupun hal itu kecil?",
+    "answer": "Inti bab ini: Allah tidak meminta kita melakukan segala sesuatu sendirian — hanya apa yang bisa kita lakukan, sambil memercayakan sisanya kepada-Nya. Menyambut seorang anak sama seperti menyambut Yesus."
+   }
+  ],
+  "word_count": 255
+ }
+}
+]
