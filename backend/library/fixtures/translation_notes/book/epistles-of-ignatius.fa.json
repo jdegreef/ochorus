@@ -1,0 +1,43 @@
+{
+ "kind": "book",
+ "slug": "epistles-of-ignatius",
+ "language": "fa",
+ "job_issue": 12098,
+ "references": [
+  {
+   "reference": "James 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 12:33",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 1:20",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Corinthians 6:9",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Proverbs 18:17",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Isaiah 52:5",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 19:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 10:16",
+   "status": "self_rendered"
+  }
+ ]
+}
