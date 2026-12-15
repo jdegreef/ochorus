@@ -1,0 +1,9 @@
+{
+  "voices-of-the-early-church": {
+    "title": "صداهای کلیسای نخستین",
+    "description": "نخستین قرن‌های مسیحی با کلمات خودشان. کلمنت رومی از سوی کلیسای روم می‌نویسد، در روزگاری که نسل خودِ رسولان هنوز زنده بود؛ ایگناتیوس انطاکی نامه‌هایش را در راه شهادت می‌فرستد؛ و آتاناسیوس اسکندرانی در «دربارهٔ تجسم» قلب ایمان را شرح می‌دهد — این‌که چرا خودِ خدا انسان شد. خواندنی‌های کوتاه روزانه، در حدود چهار ماه.",
+    "note": [
+      "Prose-ahead: ships with book:epistles-of-ignatius -> fa (job #12098, title «نامه‌های ایگناتیوس و داستان زندگی او»). first-epistle-of-clement and on-the-incarnation have no fa edition yet, so seed_plans creates no fa row until both land; whoever ships the last of them should check that «دربارهٔ تجسم» (the fa Athanasius bio's name for the book) and کلمنت رومی match those editions. Names follow the fa bios (ایگناتیوس انطاکی, آتاناسیوس اسکندرانی). AI-written."
+    ]
+  }
+}
