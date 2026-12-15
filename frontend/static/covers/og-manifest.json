@@ -26978,6 +26978,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"id/confessions": {
+			"ground": "c2672d0f8497754e4d781705e2e1bbe95d07b9a7c1eb4fd4e8a6816575044290",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/divine-healing": {
 			"ground": "f21144ba357d0bb75da5253b49951d41d603c43627b42d532337d915e4f319f4",
 			"style": "devotional",
@@ -27521,6 +27536,41 @@
 				460
 			]
 		},
+		"id/life-and-diary-of-david-brainerd": {
+			"ground": "b32ce56851b3ac5eee477984ff2a3e172b9399076f1209c8ceaf88a6c1e658bd",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[150, 102, 450, 131]
+				],
+				"title": [
+					[105, 257, 495, 320],
+					[77, 320, 523, 383],
+					[99, 382, 501, 445]
+				],
+				"subtitle": [
+					[125, 508, 475, 536]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				258,
+				536
+			]
+		},
 		"id/men-and-women-who-gave-everything-2": {
 			"ground": "080a7ba87013c4898819110d5accf9877a0efa1a023fe6361ed99aad057b5a37",
 			"style": "originals",
@@ -27730,6 +27780,40 @@
 			"middle": [
 				257,
 				538
+			]
+		},
+		"id/pensees": {
+			"ground": "743d14f12ea2fbdaec79fd1924f56cf8fe94c84afb336f72150011190d5fd73e",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[169, 310, 431, 415]
+				],
+				"subtitle": [
+					[90, 466, 510, 487],
+					[129, 487, 471, 508]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				287,
+				508
 			]
 		},
 		"id/philemon": {
@@ -28413,6 +28497,21 @@
 				173,
 				441
 			]
+		},
+		"id/the-life-of-trust": {
+			"ground": "0f6ff8a74f8cc5414ff6a0d7d087e893a7306875222d393ee5752f0ae01be886",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"id/the-life-of-trust-children": {
 			"ground": "c9631892445fc80ff3e0bdba696e065019797a23b085078f5bbf0ed2a262e9f6",
