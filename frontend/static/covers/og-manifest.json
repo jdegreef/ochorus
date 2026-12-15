@@ -16447,6 +16447,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/how-to-succeed-in-the-christian-life": {
+			"ground": "63e894a0965e04fab1d31da350e95d6513ae50c710edd5ce4686a0f999a8e886",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/waiting-on-god": {
+			"ground": "db26e22d9b8afbbf43e6043f1df3ef00f5674d3c6ef0eca4364680900afdd6be",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"faithful-unto-death": {
 			"ground": "f2cbdec5e1316fe1b442ee8a8782e9538501c16ccbb131860ec0bd078ce8c635",
 			"style": "originals",
