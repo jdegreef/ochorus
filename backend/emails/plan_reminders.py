@@ -108,44 +108,74 @@ class Due(NamedTuple):
     anchor: date | None = None
 
 
+class Reminding(NamedTuple):
+    """A plan that emails this reader: its schedule, progress, edition, next day."""
+
+    schedule: PlanSchedule
+    progress: PlanProgress
+    plan: Plan
+    day: PlanDay
+
+
+def reminding_plans(profile, keep=lambda schedule: True):
+    """The plans that send ``profile`` reminders, newest start first.
+
+    A plan counts when its email switch is on with a time, it has been started,
+    it has a published edition in the reader's READING language (an email
+    language override doesn't change which edition they read; no English
+    fallback: content in another language isn't what they started, CLAUDE.md
+    content model), and it isn't finished. ``keep`` filters on the schedule
+    before any plan is looked up, so the send pass skips plans outside their
+    window cheaply. Shared by the send pass and Settings → Email's list, so the
+    page names the plans that are set to mail. (The send pass's per-day rules
+    still apply on top: reading days, already read today, the idle pause.)"""
+    schedules = {
+        s.plan_slug: s
+        for s in PlanSchedule.objects.filter(profile=profile, email_reminder=True).exclude(remind_at="")
+        if keep(s)
+    }
+    if not schedules:
+        return
+    progress = list(
+        PlanProgress.objects.filter(profile=profile, plan_slug__in=schedules).order_by("-started_at")
+    )
+    lang = (profile.locale or "en").split("-")[0]
+    plans = {
+        plan.slug: plan
+        for plan in Plan.objects.filter(
+            slug__in=[pr.plan_slug for pr in progress], language=lang, is_published=True
+        )
+    }
+    for pr in progress:
+        plan = plans.get(pr.plan_slug)
+        if plan is None:
+            continue
+        day = plan.days.exclude(day__in=set(pr.done or [])).order_by("day").first()
+        if day is None:
+            continue  # finished
+        yield Reminding(schedules[pr.plan_slug], pr, plan, day)
+
+
 def due_plan_email(profile, subscription, now: datetime) -> Due | None:
     """The plan email ``profile`` is due right now, or ``None``."""
     zone = _zone(profile.timezone)
     local_now = now.astimezone(zone)
     local_date = local_now.date()
-    # The plan edition is the one they READ (their reading locale), which an
-    # email-language override doesn't change.
-    lang = (profile.locale or "en").split("-")[0]
 
-    schedules = {
-        s.plan_slug: s
-        for s in PlanSchedule.objects.filter(profile=profile, email_reminder=True).exclude(remind_at="")
-    }
-    if not schedules:
+    reminding = list(
+        reminding_plans(
+            profile,
+            keep=lambda s: in_window(s.remind_at, local_now) and reads_on(local_date, s.reading_days),
+        )
+    )
+    if not reminding:
         return None
-    progress = PlanProgress.objects.filter(
-        profile=profile, plan_slug__in=schedules
-    ).order_by("-started_at")
 
     last_read = (
         ReadingDay.objects.filter(profile=profile).order_by("-day").values_list("day", flat=True).first()
     )
 
-    for p in progress:
-        schedule = schedules[p.plan_slug]
-        if not in_window(schedule.remind_at, local_now):
-            continue
-        if not reads_on(local_date, schedule.reading_days):
-            continue
-        # The plan in the reader's language. No English fallback: content in
-        # another language isn't what they started (CLAUDE.md, content model).
-        plan = Plan.objects.filter(slug=p.plan_slug, language=lang, is_published=True).first()
-        if plan is None:
-            continue
-        done = set(p.done or [])
-        day = plan.days.exclude(day__in=done).order_by("day").first()
-        if day is None:
-            continue  # finished
+    for _schedule, p, plan, day in reminding:
         if plan_read_today(profile, p, plan, local_now, read_today=last_read == local_date):
             continue
         started = timezone.localtime(p.started_at, zone).date()
