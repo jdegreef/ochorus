@@ -26930,6 +26930,21 @@
 				523
 			]
 		},
+		"id/how-to-bring-men-to-christ": {
+			"ground": "902944ccb13f3ba7863a320b5e22c5d0f2400c6cd0b46192b8d685a47d397c42",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.055,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/how-to-succeed-in-the-christian-life": {
 			"ground": "059a4a261a7b3e9bcf024a7c0e4e937f9dd9f5d2a149c4467f48b71ed95ca4e8",
 			"style": "revival",
@@ -27353,6 +27368,37 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/rise-up-men-of-god-2": {
+			"ground": "822a28adfcbe5878d0b5880d0eaadcc19d0bfdf6f4bdaec5c37c09624f99f6bc",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[64, 308, 536, 384],
+					[69, 374, 531, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
+		},
 		"id/rooted-1": {
 			"ground": "c5e0a3ea595ecf17e62d8e288c1926b87941ef45daa7bf7ae8f583491d20f377",
 			"style": "young",
@@ -27437,6 +27483,21 @@
 				504
 			]
 		},
+		"id/talks-to-the-farmer-teens": {
+			"ground": "1566f897a80d8ae87e4b648d846d9a7543b1574250d8f1b8d717df35fcdaa117",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/the-christians-secret-of-a-happy-life-4": {
 			"ground": "4196c4f10edafd8f733b7600d98ac102a624504bd829ae76d8d36a6178b83cce",
 			"style": "devotional",
@@ -27468,6 +27529,21 @@
 				259,
 				536
 			]
+		},
+		"id/the-fourfold-gospel": {
+			"ground": "f43bb03b7d9aa6309d5abd32d5e9cbd5ae23df272e6788718bd28d8db77b8c83",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"id/the-imitation-of-christ": {
 			"ground": "7b9dbb0fb84bec27d4cd064558ba511a90fec2d7b0ceb44dc0fba18a58b6513a",
@@ -27726,6 +27802,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/they-were-young-1": {
+			"ground": "82ac98a9837631c069f69213e9d0b28d7c2011a516a6711f45d1a0a0daec34b8",
+			"style": "originals",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "linocut/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/true-vine": {
 			"ground": "2016bf0f79c0c9234197167b856a6d0738d99d4257348ceefe67e2eb46605193",
 			"style": "devotional",
@@ -27774,6 +27865,21 @@
 				305,
 				490
 			]
+		},
+		"id/union-and-communion": {
+			"ground": "82e2f52edf4dc9a5abd281347f5fb75d769ad0559edfabef8205b7ced597abde",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"id/waiting-on-god": {
 			"ground": "52cf45b74f3b33798722a04995fc4c979cec689e7a71ca39a05e4786915367e5",
