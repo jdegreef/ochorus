@@ -1,0 +1,26 @@
+{
+ "kind": "bio",
+ "slug": "william-carey",
+ "language": "fa",
+ "job_issue": 12064,
+ "note": [
+  "Carey's sermon text “Enlarge the place of thy tent” (Isaiah 54:2a) is OWB-fa verbatim («در خیمه‌ات جا باز کن»), in the bio and its Q&A; his Sunday text Psalm 46:10a is OWB-fa verbatim («بازایستید، و اقرار کنید که من خدا هستم»), and the h2 «بازایستید» takes its first word.",
+  "The Great Commission (Matthew 28:19a) is paraphrased inside the narrator's sentence on OWB-fa's vocabulary (“شاگرد ساختن همهٔ قوم‌ها”), so it is self-rendered. Carey's “How unsearchable are the ways of God!” is his own exclamation, not a quotation, and is not tracked."
+ ],
+ "references": [
+  {
+   "reference": "Isaiah 54:2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 46:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 28:19a",
+   "status": "self_rendered"
+  }
+ ]
+}

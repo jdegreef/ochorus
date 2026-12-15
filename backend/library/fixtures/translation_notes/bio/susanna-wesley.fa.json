@@ -1,0 +1,15 @@
+{
+ "kind": "bio",
+ "slug": "susanna-wesley",
+ "language": "fa",
+ "job_issue": 12060,
+ "note": [
+  "John Wesley's “a brand plucked from the burning” (Zechariah 3:2c, echoed in Amos 4:11) is worded with OWB-fa's “نیم‌سوزی … که از آتش ربوده شده است”, but OWB asks it as a question (“آیا این مرد نیم‌سوزی نیست …؟”) and the bio and its Q&A use it as a noun phrase, so it is self-rendered (as in the fa John Wesley bio)."
+ ],
+ "references": [
+  {
+   "reference": "Zechariah 3:2c",
+   "status": "self_rendered"
+  }
+ ]
+}
