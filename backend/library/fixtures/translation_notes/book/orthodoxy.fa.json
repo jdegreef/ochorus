@@ -1,0 +1,290 @@
+{
+ "kind": "book",
+ "slug": "orthodoxy",
+ "language": "fa",
+ "job_issue": 12071,
+ "pull_request": null,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-fa, CC0) verbatim, as Persian does for every work (founder decision 2026-12-14). A `mined` row is a quotation whose words are exact OWB-fa (inner quotation marks re-nested as “ ” / ‘ ’ inside « », punctuation only); a `self_rendered` row is a verse the author adapts, re-persons or argues from the KJV wording, rendered by the translator, with the reason in `why`."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 5:29-30",
+   "status": "self_rendered",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Chesterton parodies the verse ('If thy head offend thee, cut it off… as an imbecile… into Hanwell'); rendered on the OWB wording of Matt 5:29-30 / 18:8-9 (به گناه می‌کشاند، آن را ببر … در جهنم افکنده شوی) but adapted to his parody."
+  },
+  {
+   "reference": "John 8:11",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 85:10",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 5:5",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 19:23",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 19:24",
+   "status": "self_rendered",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Chesterton re-persons the Psalm 22:18 citation in John 19:24 (\"They have parted His garments\"); OWB wording kept but first person changed to third (جامه‌هایش … لباسش) and tense to present perfect."
+  },
+  {
+   "reference": "Luke 1:52",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Deuteronomy 6:5",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 121:1",
+   "status": "self_rendered",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Chesterton's parody ('lift up our eyes to the stars from whence would come our ruin'); echoes OWB's چشم می‌دوزم … خواهد آمد but adapted."
+  },
+  {
+   "reference": "Job 3:16",
+   "status": "self_rendered",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Chesterton re-persons the verse into a statement about every man; the clause «مانند نوزادانی که هرگز روشنایی را نمی‌بینند» is verbatim OWB, the first clause rearranged from OWB's «مانند کودکی مرده‌زاده … که پنهانش کرده‌اند»."
+  },
+  {
+   "reference": "Proverbs 23:26a",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Song of Songs 6:10",
+   "status": "self_rendered",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Chesterton swaps sun and moon ('fair as the sun, clear as the moon'); OWB words kept (زیبا چون … روشن چون … پرهیبت چون لشکری با درفش‌هایش) in his order."
+  },
+  {
+   "reference": "Habakkuk 3:6",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 104:21",
+   "status": "self_rendered",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Allusion ('sought its meat from God') applied to one animal; OWB clause «خوراک خود را از خدا می‌خواهند» put in the singular."
+  },
+  {
+   "reference": "Acts 26:28",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Chesterton quotes the KJV 'Almost thou persuadest me'; OWB reads 'in this short time', so the 'almost' his joke depends on is rendered directly."
+  },
+  {
+   "reference": "Matthew 5:39",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Exodus 20:15",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 John 2:16",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 9:24",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Chesterton quotes without 'for my sake'; OWB clause kept with that phrase omitted as he does."
+  },
+  {
+   "reference": "1 Timothy 1:15",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "'chief of sinners' in Chesterton's first person; OWB «من بدترین ایشانم» made explicit as «بدترینِ گناهکارانم»."
+  },
+  {
+   "reference": "Ecclesiastes 3:19",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 18:3",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 18:22",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 11:6",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Chesterton uses the proverbial 'the lion shall lie down with the lamb' (OWB has wolf/lamb, leopard/kid); rendered «شیر کنارِ بره خفت/می‌خوابد»."
+  },
+  {
+   "reference": "Luke 19:40",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 85:10b",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Genesis 37:3",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Allusion only ('the many-coloured coat of Joseph'); rendered ردای رنگارنگِ یوسف in the traditional image, where OWB has ردایی آستین‌بلند."
+  },
+  {
+   "reference": "Job 38:11",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Chesterton adapts the verse to a nose ('here shall thy proud point be stayed'); OWB's «تا همین‌جا ... و نه فراتر؛ این‌جا ... مغرورت بازخواهند ایستاد» kept, waves replaced by نوکِ مغرورت."
+  },
+  {
+   "reference": "Psalm 146:3",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "KJV 'nor in the son of man' re-personed into Chesterton's sentence; first clause follows OWB «بر فرمانروایان تکیه مکنید», second clause («و نه بر هیچ فرزندِ آدمی») rendered from Chesterton since OWB reads «بر میرندگانی که توان رهانیدن ندارند»."
+  },
+  {
+   "reference": "Matthew 19:24",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Allusion only (camel, needle's eye); no verse text quoted."
+  },
+  {
+   "reference": "Luke 14:10",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 John 3:18",
+   "status": "self_rendered",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "'Little children, love one another' is the traditional saying of St John, not a verse; rendered with OWB 1 John's vocative «ای فرزندانِ عزیز» plus محبت کنید."
+  },
+  {
+   "reference": "Matthew 10:34",
+   "status": "self_rendered",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Chesterton paraphrases ('came not with peace but with a sundering sword'); built on OWB's «صلح ... شمشیر» but not a verbatim quote."
+  },
+  {
+   "reference": "Matthew 26:41",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Genesis 2:18",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 4:7",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Genesis 1:27",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 7:11",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 22:36",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Chesterton paraphrases ('told men to buy swords if they sold their coats for them'); rendered in prose using OWB's شمشیر … ردای خود را بفروشد."
+  },
+  {
+   "reference": "Luke 1:53",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Allusion ('others go empty away') re-applied to Irish peasants; echoes OWB's دست‌خالی."
+  },
+  {
+   "reference": "1 Corinthians 15:31",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Re-personed to 'We die daily' (ما هر روز می‌میریم) from OWB's هر روز می‌میرم."
+  },
+  {
+   "reference": "Matthew 23:33",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Indirect speech ('asked men how they expected to escape the damnation of Hell'); keeps OWB's از حکم جهنم بگریزند."
+  },
+  {
+   "reference": "John 14:2",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  }
+ ]
+}
