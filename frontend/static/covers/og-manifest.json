@@ -16495,6 +16495,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/a-retrospect": {
+			"ground": "20f1c381a8ad3dd69f68836cfffc1782923c9ac2bad38ae1e4a945a5777534a8",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/a-retrospect-children": {
 			"ground": "2fc67c57b23b49869b9d0d5cefa56d71c5b94201a361a93876360933f6a37f48",
 			"style": "young",
@@ -16868,6 +16883,21 @@
 				406
 			]
 		},
+		"fa/grace-abounding": {
+			"ground": "cfd5ae557e6d5146a7cb50076da343041036e18f338fd659567a510f4b6d5eda",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/growing-in-wisdom": {
 			"ground": "a89f1b52dec915a21015556c12a3c09d0e2f3511e7fc1cc0cb8074e09770bcfa",
 			"style": "originals",
@@ -17042,6 +17072,39 @@
 			"middle": [
 				332,
 				463
+			]
+		},
+		"fa/mortification-of-sin": {
+			"ground": "fb2fd89b813398f377d54206dc70147150bc7bdd721705e139f6e3d17472aabf",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[196, 102, 404, 131]
+				],
+				"title": [
+					[51, 328, 549, 407]
+				],
+				"subtitle": [
+					[183, 471, 417, 510]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				288,
+				507
 			]
 		},
 		"fa/necessity-of-prayer": {
@@ -17309,6 +17372,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/religious-experience-and-journal": {
+			"ground": "07938eeac65c8c723bf8a2ee0c302f819288445497421c552f45868485fa3380",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[173, 180, 427, 258],
+					[161, 274, 439, 352]
+				],
+				"subtitle": [
+					[186, 421, 414, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				457
+			]
+		},
 		"fa/rooted-1": {
 			"ground": "c62572e06588b4d59bafbc7a869b25127f113577f4ff2fee601cb752a6073549",
 			"style": "young",
@@ -17389,6 +17486,39 @@
 			"middle": [
 				305,
 				490
+			]
+		},
+		"fa/the-bruised-reed": {
+			"ground": "eb097c04da27fb71a3e3ad11a5c084523d40ab77a64d6395c13e702096d91ab6",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[153, 102, 447, 131]
+				],
+				"title": [
+					[140, 310, 460, 425]
+				],
+				"subtitle": [
+					[240, 492, 360, 531]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				267,
+				528
 			]
 		},
 		"fa/the-christians-secret-of-a-happy-life-4": {
