@@ -3,6 +3,7 @@ import type { ReaderFont } from './readerPrefs.svelte';
 import amFonts from './fonts-am.css?url';
 import cjkSheets from './cjkFontSheets';
 import arFonts from './fonts-ar.css?url';
+import faFonts from './fonts-fa.css?url';
 import hiFonts from './fonts-hi.css?url';
 import ukFonts from './fonts-uk.css?url';
 import ruFonts from './fonts-ru.css?url';
@@ -19,6 +20,7 @@ import readerFonts from './fonts-reader.css?url';
  */
 export const SCRIPT_FONTS: Readonly<Record<string, string>> = {
 	ar: arFonts,
+	fa: faFonts,
 	hi: hiFonts,
 	uk: ukFonts,
 	am: amFonts,

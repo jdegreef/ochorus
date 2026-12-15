@@ -42,7 +42,8 @@ const BIBLES = {
 	ja: 'owb-ja',
 	ru: 'owb-ru',
 	zh: 'owb-zh',
-	id: 'owb-id'
+	id: 'owb-id',
+	fa: 'owb-fa'
 };
 
 /** The verses, in KJV numbering (which OWB-ru keeps too). */
@@ -118,7 +119,8 @@ const OWB_BOOKS = {
  * 2026-11-28 (founder decisions: every work in those languages quotes OWB).
  * Swahili, Japanese and Russian keep the forms their earlier Bibles printed
  * here (Russian in the short forms its library cites: Иуды, 2 Коринфянам); Chinese
- * uses the full mainland names its translations cite (路加福音, 使徒行传).
+ * uses the full mainland names its translations cite (路加福音, 使徒行传);
+ * Persian cites OWB-fa's own book names (لوقا, اعمال رسولان).
  */
 const OWB_BOOK_NAMES = {
 	'owb-am': {
@@ -174,6 +176,15 @@ const OWB_BOOK_NAMES = {
 		MAT: 'Matius',
 		ACT: 'Kisah Para Rasul',
 		ROM: 'Roma'
+	},
+	'owb-fa': {
+		LUK: 'لوقا',
+		LAM: 'مراثی',
+		ISA: 'اشعیا',
+		JHN: 'یوحنا',
+		MAT: 'متی',
+		ACT: 'اعمال رسولان',
+		ROM: 'رومیان'
 	}
 };
 const owbCache = {};
