@@ -3,6 +3,7 @@
  "slug": "the-epistle-of-barnabas",
  "language": "ko",
  "job_issue": 12310,
+ "pull_request": 12328,
  "note": [
   "The English (Lightfoot and Harmer, 1891) quotes Scripture without printed citations, often from the Septuagint or loosely from memory, so this Korean edition renders most quotations afresh from the English in a reverent register that follows 개역 vocabulary (세례, never 침례; 하나님). Rows marked mined are verbatim substrings of the cited verse in 개역 (ebible kor_old, cleaned by scripts/bible_mirror.py); every other identified quotation is self_rendered because the work's wording departs from the Hebrew-based Korean text. Allusions and non-canonical quotations (Enoch, 4 Ezra, unknown sayings) carry no row.",
   "AI-translated (job #12310); prose in 합니다체, commandments in 하라체, book titles in 『』."
