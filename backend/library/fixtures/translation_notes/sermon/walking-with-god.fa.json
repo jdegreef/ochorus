@@ -1,0 +1,369 @@
+{
+ "kind": "sermon",
+ "slug": "walking-with-god",
+ "language": "fa",
+ "job_issue": 12142,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Genesis 5:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Matthew 25:24",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "Re-personed into the third person ('he is an hard master, reaping...'); OWB vocabulary adapted"
+  },
+  {
+   "reference": "Genesis 5:24a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Genesis 5:24b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Jude 1:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Jude 1:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Hebrews 11:5c",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Genesis 5:24a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Genesis 3:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Romans 7:21",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Reported in the third person ('when he would do good, evil was present with him'); OWB wording re-personed"
+  },
+  {
+   "reference": "Amos 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "2 Timothy 1:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "John 14:17",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Reported speech re-personed to 'them' ('would be in and with them'); OWB clause re-personed"
+  },
+  {
+   "reference": "1 John 2:6",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Whitefield paraphrases with his own gloss 'in Christ'; OWB vocabulary adapted"
+  },
+  {
+   "reference": "Genesis 5:24a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Psalms 84:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "2 Corinthians 3:18",
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "Recast into the third person ('they pass from glory to glory'); OWB vocabulary adapted"
+  },
+  {
+   "reference": "1 Timothy 4:15b",
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "Indirect speech ('to let his progress be made known'); OWB clause re-personed"
+  },
+  {
+   "reference": "2 Peter 3:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "Genesis 5:24a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "John 5:39",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Whitefield quotes the KJV imperative 'Search the scriptures' and argues from it; OWB reads it as indicative, so the imperative is rendered"
+  },
+  {
+   "reference": "Psalms 119:105",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Reported in the third person ('a light unto his feet'); OWB wording re-personed"
+  },
+  {
+   "reference": "Psalms 1:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "1 Timothy 4:13",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Whitefield quotes only 'Give thyself to reading'; OWB clause trimmed to that"
+  },
+  {
+   "reference": "Joshua 1:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 4:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Ephesians 6:17b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "1 Samuel 21:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "2 Peter 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "2 Peter 1:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Ephesians 6:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Matthew 26:41a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Psalms 39:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "1 Timothy 3:16",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "Whitefield quotes the KJV reading 'God manifest in the flesh'; OWB reads 'He', so the KJV reading is rendered"
+  },
+  {
+   "reference": "Matthew 10:30",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "Merged with Matt 10:29 and re-personed ('his disciples' heads') with Whitefield's parenthesis; rendered"
+  },
+  {
+   "reference": "Matthew 10:29",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "Part of the same merged, re-worded quotation"
+  },
+  {
+   "reference": "1 John 5:21",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "Whitefield adapts the address to 'My son, keep thyself'; OWB wording re-personed to the singular"
+  },
+  {
+   "reference": "Proverbs 23:26a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "Romans 8:14",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "Whitefield reverses subject and predicate ('As many as are the sons of God, are led by the Spirit'); rendered in his order"
+  },
+  {
+   "reference": "Luke 1:6b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Psalms 122:1b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Psalms 16:3",
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "Whitefield quotes the KJV 'My delight is in them that do excel'; OWB's wording does not fit his sentence, so it is rendered"
+  },
+  {
+   "reference": "Proverbs 27:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "Esther 5:11",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "Only the last clause, recast as a reported phrase to join 5:12"
+  },
+  {
+   "reference": "Esther 5:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Esther 6:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Esther 6:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Esther 6:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Psalms 25:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "John 15:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Psalms 84:10b",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "Reported in the third person ('he had rather be a door-keeper'); OWB vocabulary re-personed"
+  },
+  {
+   "reference": "Proverbs 3:17",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Whitefield names wisdom as subject ('wisdom's ways'); OWB's 'her ways' recast"
+  },
+  {
+   "reference": "John 3:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "Acts 28:22",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Echoed inside the objectors' speech ('every where spoken against'); OWB wording adapted"
+  },
+  {
+   "reference": "Matthew 5:11",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Paraphrased in the third person ('blessed, who are persecuted...'); OWB vocabulary re-personed"
+  },
+  {
+   "reference": "Matthew 5:12a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "Psalms 42:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "Isaiah 57:15",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "Whitefield blends Isa 57:15 and 66:2 into one first-person saying; OWB vocabulary used, syntax his"
+  },
+  {
+   "reference": "Isaiah 66:2",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "Part of the same blended quotation"
+  },
+  {
+   "reference": "Revelation 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 26
+  }
+ ]
+}
