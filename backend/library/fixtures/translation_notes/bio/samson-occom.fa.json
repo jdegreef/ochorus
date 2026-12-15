@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "samson-occom",
+ "language": "fa",
+ "job_issue": 12050,
+ "note": [
+  "Romans 6:23 (the Moses Paul sermon text) and the first half of Matthew 24:44 (the funeral sermon text) are quoted verbatim from OWB-fa in their own « » marks.",
+  "Genesis 2:23 (\"bone of my bone\", addressed to Moses Paul), Romans 9:3 (\"my brethren according to the flesh\") and Hebrews 6:18 (\"the hope set before you\") are woven into Occom's own sentences and adapted to them, so they are self-rendered.",
+  "Hymn and book titles are rendered in Persian: A Choice Collection of Hymns and Spiritual Songs = گزیده‌ای از سرودها و ترانه‌های روحانی; the Alma Mater / Alba Mater pun keeps the Latin."
+ ],
+ "references": [
+  {"reference": "Hebrews 6:18", "status": "self_rendered", "block_index": 2},
+  {"reference": "Romans 9:3", "status": "self_rendered", "block_index": 5},
+  {"reference": "Romans 6:23", "status": "mined", "source_file": "Open Word Bible (OWB), Balanced edition, Persian", "block_index": 22},
+  {"reference": "Genesis 2:23", "status": "self_rendered", "block_index": 22},
+  {"reference": "Matthew 24:44a", "status": "mined", "source_file": "Open Word Bible (OWB), Balanced edition, Persian", "block_index": 29}
+ ]
+}
