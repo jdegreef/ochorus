@@ -16495,6 +16495,21 @@
 				490
 			]
 		},
+		"fa/absolute-surrender": {
+			"ground": "484350aad60cbcf8dea4f4c8cc6e04995d8720843092de76b38e54c69d4277ad",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/all-of-grace": {
 			"ground": "1534990e7c5ff77645e23e5b0bb30f855a8aee81adcf2f4559a59302b999624e",
 			"style": "revival",
@@ -16506,6 +16521,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/all-things-for-good": {
+			"ground": "2be14d1e5f07f65169d0541ec32df2a4bf339143f6d376bfc43857c62089e07d",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
@@ -16543,6 +16573,21 @@
 				258,
 				537
 			]
+		},
+		"fa/answers-to-prayer": {
+			"ground": "c4d4cbf087182054eac0117bd6897db8d4f2a0ad1eae4e753744c432d4d323bb",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/around-the-wicket-gate": {
 			"ground": "b9fe0e475531314a89c7ac4f778fdc53eadd2d39737951c9ae1a5a254597f288",
@@ -16697,6 +16742,36 @@
 				463
 			]
 		},
+		"fa/confessions": {
+			"ground": "644c81646c0525d0952c3a7e29a25c88a21216b1384308e20895a157b001dc96",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/divine-healing": {
+			"ground": "242ce22503d2f6e31d41adb45c7c4872c8d51ac7f633e07e6fa4d30ab2b33454",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/epistles-of-ignatius": {
 			"ground": "e382c6fe6e9712396ccad0b084686c9830cfc843304d628f110460862c919c96",
 			"style": "inscriptional",
@@ -16730,6 +16805,36 @@
 				483
 			]
 		},
+		"fa/ever-increasing-faith": {
+			"ground": "d2e5f1ee3e959e9107611ce44f9ee860c22da4ba50d19251926bdf0dddc1677b",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[112, 235, 488, 341]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				406
+			]
+		},
 		"fa/growing-in-wisdom": {
 			"ground": "a89f1b52dec915a21015556c12a3c09d0e2f3511e7fc1cc0cb8074e09770bcfa",
 			"style": "originals",
@@ -16761,6 +16866,43 @@
 			"middle": [
 				302,
 				493
+			]
+		},
+		"fa/he-holds-my-tomorrows": {
+			"ground": "ea6ccd22828ee4a32319d4d7dbb2f841c8e5d3edcb4246576d8cd412bf382352",
+			"style": "lettered",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "16 70 118",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[151, 180, 449, 258],
+					[156, 274, 445, 352]
+				],
+				"subtitle": [
+					[202, 379, 398, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				421
 			]
 		},
 		"fa/how-to-succeed-in-the-christian-life": {
@@ -16869,6 +17011,21 @@
 				463
 			]
 		},
+		"fa/necessity-of-prayer": {
+			"ground": "f66a89670e4403e8fd5c28e5c8df318e419fbd0baf29b459c8ce756f5ea9f136",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/on-loving-god": {
 			"ground": "b31a45a9d332a1d265e88c29bfd2b73e94bba16a93857dcc77b575d82b5d8fd8",
 			"style": "inscriptional",
@@ -16903,6 +17060,21 @@
 				533
 			]
 		},
+		"fa/on-the-incarnation": {
+			"ground": "7e203091ceca1128f02dd89b3e065d8eadad3de6b4ba0332f7d53459b8cb65bc",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/orthodoxy": {
 			"ground": "84722bbbb266b52621e430a8baea4045520d70b3d20b3b8b7fb92695b8bbb968",
 			"style": "revival",
@@ -16931,6 +17103,39 @@
 			"middle": [
 				273,
 				522
+			]
+		},
+		"fa/pensees": {
+			"ground": "7c51e9d3f8657ad8ee41d5043e5916bf0f51fc327e48b19c644e695c08b28248",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[181, 310, 419, 425]
+				],
+				"subtitle": [
+					[192, 492, 408, 531]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				267,
+				528
 			]
 		},
 		"fa/pilgrims-progress": {
@@ -17041,6 +17246,36 @@
 				473
 			]
 		},
+		"fa/prevailing-prayer": {
+			"ground": "1632c75509dc9b6e610462efbc5176ef715725c4e53fafee4f158ebe570f30a2",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/purpose-in-prayer": {
+			"ground": "0cf9bfb8e7785e8a1ec45ec913a92231dd7f3ea9c61b2362999a5fe2a51419a1",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/rooted-1": {
 			"ground": "c62572e06588b4d59bafbc7a869b25127f113577f4ff2fee601cb752a6073549",
 			"style": "young",
@@ -17075,6 +17310,21 @@
 				539
 			]
 		},
+		"fa/school-of-prayer": {
+			"ground": "1a33ebca495cf05a457c710aa4b2a015ef58fee1e10ef29eb3f5595a706b4482",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/talks-to-the-farmer-children": {
 			"ground": "c8e34e56300425f576f3bb6740bbf89ef7164c84106f344d8ada1eb264fe952f",
 			"style": "young",
@@ -17108,6 +17358,114 @@
 				490
 			]
 		},
+		"fa/the-christians-secret-of-a-happy-life-4": {
+			"ground": "0c9cd5f4166d09edea685742d897e851b47e9455255d6b57cd75a6aaf0e97288",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[61, 323, 539, 411]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				317,
+				478
+			]
+		},
+		"fa/the-god-of-all-comfort": {
+			"ground": "48d69d0ad35652d04cdc59a45c19647282b2be306f02027317b4ab791f71ca4c",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[113, 323, 487, 411]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				317,
+				478
+			]
+		},
+		"fa/the-imitation-of-christ": {
+			"ground": "481b5de1cfc496a8165e6778055e01b6700db05cac5cc2f57d31eb21839d0fa5",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[139, 102, 461, 131]
+				],
+				"title": [
+					[130, 288, 470, 392]
+				],
+				"subtitle": [
+					[169, 478, 431, 517]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				514
+			]
+		},
+		"fa/the-inner-chamber": {
+			"ground": "5b3834ee81a2c04ecf9e9e8fe8db7b876d2dc58e449aa86518a28ebfcfb304c5",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/the-life-of-trust-children": {
 			"ground": "7ca318fa998d4b2d6d0b409621b9cf57ec3af717df7a7b0e000ae3d6790665e3",
 			"style": "young",
@@ -17139,6 +17497,37 @@
 			"middle": [
 				305,
 				490
+			]
+		},
+		"fa/the-person-and-work-of-the-holy-spirit": {
+			"ground": "12de38424e6ce325028cfe15f3f479fdccc2ced034de40c1c99862b510b8758d",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[168, 301, 432, 391],
+					[176, 402, 424, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				240,
+				555
 			]
 		},
 		"fa/the-practice-of-the-presence-of-god": {
@@ -17205,6 +17594,66 @@
 			"middle": [
 				305,
 				490
+			]
+		},
+		"fa/the-pursuit-of-god": {
+			"ground": "6492f01587429dc2e21a5f1aa06bebb737d8ae2800fc055b9c4e421dc581a412",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[193, 102, 407, 131]
+				],
+				"title": [
+					[69, 235, 531, 341]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				406
+			]
+		},
+		"fa/the-secret-of-guidance": {
+			"ground": "bf8d5db7d9889ceede8908eda013a98a40b61c11613cc1791c7562839bbe9aca",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[105, 315, 495, 419]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				308,
+				487
 			]
 		},
 		"fa/the-way-to-god": {
