@@ -1,0 +1,165 @@
+{
+ "kind": "sermon",
+ "slug": "the-new-birth",
+ "language": "fa",
+ "job_issue": 12155,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "John 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "John 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Mark 8:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "John 3:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "John 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "John 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "John 4:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 11:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "John 10:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Revelation 7:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "John 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "John 3:4",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "Moody puts Nicodemus’s question in the first person (“Now I am old, can I…”); OWB’s third-person wording is re-personed."
+  },
+  {
+   "reference": "John 3:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "John 3:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Jeremiah 13:23",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "Moody turns the verse’s question into a flat statement; OWB’s words kept, recast as a declarative."
+  },
+  {
+   "reference": "Luke 7:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 33
+  },
+  {
+   "reference": "Ephesians 2:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 33
+  },
+  {
+   "reference": "Isaiah 55:1",
+   "status": "self_rendered",
+   "block_index": 35,
+   "why": "Moody quotes the KJV phrase “without money and without price” as the price of salvation; OWB spreads it across clauses with no matching phrase."
+  },
+  {
+   "reference": "Romans 6:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 35
+  },
+  {
+   "reference": "John 3:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 37
+  },
+  {
+   "reference": "John 3:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 37
+  },
+  {
+   "reference": "John 1:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 37
+  },
+  {
+   "reference": "Luke 19:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 38
+  },
+  {
+   "reference": "John 3:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 38
+  },
+  {
+   "reference": "John 3:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 38
+  },
+  {
+   "reference": "John 1:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 39
+  }
+ ]
+}

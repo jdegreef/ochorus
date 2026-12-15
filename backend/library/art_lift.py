@@ -39,6 +39,7 @@ ART_LIFT: dict[str, float] = {
     "exhortation-to-the-heathen": 1.15,
     "first-principles-of-the-reformation": 1.45,
     "foxes-book-of-martyrs": 1.25,
+    "generals-of-the-faith": 1.15,
     "george-muller-of-bristol": 1.45,
     "growing-in-wisdom": 1.45,
     "heretics": 1.45,

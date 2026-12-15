@@ -1,0 +1,267 @@
+{
+ "kind": "sermon",
+ "slug": "marks-of-a-true-conversion",
+ "language": "fa",
+ "job_issue": 12141,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Matthew 18:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Hebrews 9:27",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "woven into Whitefield's own sentence (\"appointed for all men once to die... after death comes the judgment\"), not quoted"
+  },
+  {
+   "reference": "Matthew 7:20",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "re-personed from \"ye shall know them\" to \"we may know them\""
+  },
+  {
+   "reference": "Psalm 73:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Matthew 25:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "John 3:3",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "Whitefield fuses John 3:3 (\"born again, and from above\") with 3:5 in one paraphrase; only the closing clause follows OWB 3:5"
+  },
+  {
+   "reference": "John 3:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Matthew 18:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Matthew 18:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Matthew 18:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 6
+  },
+  {
+   "reference": "Matthew 18:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Psalm 51:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Jeremiah 17:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Romans 3:12",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "Whitefield's expanded paraphrase of Ps 14:3 / Rom 3:12 (\"abominable... gone out of the way of original righteousness... (by nature)\"), not the wording of either verse"
+  },
+  {
+   "reference": "Matthew 18:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Matthew 18:3",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Whitefield's imagined expansion of Christ's words with parenthetical glosses, \"as this little child\""
+  },
+  {
+   "reference": "Revelation 3:17a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Revelation 3:17b",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "re-personed from \"you are\" to \"we are\""
+  },
+  {
+   "reference": "Romans 8:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "1 John 2:12a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "Ephesians 3:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "John 1:47b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 18:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Psalm 139:23",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "adapted into a prayer for the hearers (\"Lord, search me and try me... let my conscience speak\")"
+  },
+  {
+   "reference": "Psalm 73:25a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Revelation 3:17b",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "re-personed as a question to the hearers"
+  },
+  {
+   "reference": "1 Thessalonians 2:12b",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "woven unquoted into an exhortation; tense shifted to \"has called you\""
+  },
+  {
+   "reference": "1 Peter 2:2",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "woven unquoted into an exhortation; KJV \"that ye may grow thereby\" kept without OWB's \"to salvation\""
+  },
+  {
+   "reference": "2 Peter 3:18a",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "woven unquoted into an exhortation, re-cast as a command"
+  },
+  {
+   "reference": "Philippians 3:14",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "woven unquoted into a rhetorical question"
+  },
+  {
+   "reference": "Psalm 103:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "Romans 8:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "Hebrews 12:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Hebrews 12:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Isaiah 63:9a",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "re-personed by Whitefield to \"he is afflicted in all our afflictions\""
+  },
+  {
+   "reference": "Isaiah 43:2",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "paraphrased inside the words Whitefield imagines God saying to Moses at the bush"
+  },
+  {
+   "reference": "1 John 4:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "Genesis 45:24b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "Matthew 7:6",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "re-personed into the first person (\"I must not give... I must not cast\")"
+  },
+  {
+   "reference": "Mark 9:48",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "paraphrased inside Whitefield's gloss on what Christ's words imply"
+  },
+  {
+   "reference": "Jeremiah 9:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "John 14:6",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "broken up by Whitefield into \"Jesus is the way, Jesus is the truth\""
+  },
+  {
+   "reference": "John 11:25a",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "re-cast into the third person"
+  }
+ ]
+}
