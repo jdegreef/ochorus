@@ -16447,6 +16447,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/a-call-to-the-unconverted": {
+			"ground": "c14a2d6e958818055fb75120ef321cab1ade89c56f77af39498bbc80de440169",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/a-retrospect": {
 			"ground": "20f1c381a8ad3dd69f68836cfffc1782923c9ac2bad38ae1e4a945a5777534a8",
 			"style": "revival",
@@ -16495,6 +16510,36 @@
 				490
 			]
 		},
+		"fa/absolute-surrender": {
+			"ground": "484350aad60cbcf8dea4f4c8cc6e04995d8720843092de76b38e54c69d4277ad",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/all-of-grace": {
+			"ground": "1534990e7c5ff77645e23e5b0bb30f855a8aee81adcf2f4559a59302b999624e",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/amanda-smith-autobiography-children": {
 			"ground": "fe016c7a2c709119e700c4f581d6749f23823675919305205390abc9427e47a1",
 			"style": "young",
@@ -16528,6 +16573,21 @@
 				258,
 				537
 			]
+		},
+		"fa/answers-to-prayer": {
+			"ground": "c4d4cbf087182054eac0117bd6897db8d4f2a0ad1eae4e753744c432d4d323bb",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/at-the-masters-feet": {
 			"ground": "2b6d63cb7b20e2949f79005eebbdf828641b090cc4ac14c69a2b0c7aa57b579b",
@@ -16574,6 +16634,66 @@
 			"medallion": null,
 			"layout": "diagonal/ochre",
 			"bar": 0.085,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/brave-for-god": {
+			"ground": "1b53eea1447cb8b4f9e43c6e0b26bf276bbda029687f4faa555835b7930a9f81",
+			"style": "young",
+			"volume": "۱",
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/brave-for-god-2": {
+			"ground": "b36d5888516aab07bccf6c8cdbf0e2d1dd6eedb3aa62cd27f1b7b572130ee6eb",
+			"style": "young",
+			"volume": "۲",
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/brave-for-god-3": {
+			"ground": "26b85d55e1c95d2ed053e6dbbe7d3acbc54c8308359929105797a0a796c5f35b",
+			"style": "young",
+			"volume": "۳",
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/brave-for-god-4": {
+			"ground": "ef37a248451e68e3aea1dd5044c55f633107cb088859d19d917904719f8b6eba",
+			"style": "young",
+			"volume": "۴",
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/slate",
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
@@ -16770,6 +16890,51 @@
 				533
 			]
 		},
+		"fa/orthodoxy": {
+			"ground": "84722bbbb266b52621e430a8baea4045520d70b3d20b3b8b7fb92695b8bbb968",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[137, 102, 463, 131]
+				],
+				"title": [
+					[171, 337, 429, 458]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				273,
+				522
+			]
+		},
+		"fa/pilgrims-progress": {
+			"ground": "2316b61afb1d84e812a451f015d14f093d5004171c168418258c0ce714883c49",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/pilgrims-progress-children": {
 			"ground": "4dddf8ea96d2c28834ef8dfcd1b5e2d264e2e9ae427c549ca57bd7beef921b2c",
 			"style": "young",
@@ -16802,6 +16967,21 @@
 				305,
 				490
 			]
+		},
+		"fa/pilgrims-progress-teens": {
+			"ground": "73b9b39d9577a77f5f7fc569e6cd81bba32f3adc648d53cb5c4f7d5d6644a306",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/power-through-prayer": {
 			"ground": "d9d40ee71285f4efc42840773e204a368fe8c2e4fb03e25c76db7f7f4b1ad413",
@@ -16882,6 +17062,40 @@
 				457
 			]
 		},
+		"fa/rooted-1": {
+			"ground": "c62572e06588b4d59bafbc7a869b25127f113577f4ff2fee601cb752a6073549",
+			"style": "young",
+			"volume": "۱",
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 268, 311, 312],
+					[190, 357, 410, 438]
+				],
+				"subtitle": [
+					[94, 502, 506, 541]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				256,
+				539
+			]
+		},
 		"fa/talks-to-the-farmer-children": {
 			"ground": "c8e34e56300425f576f3bb6740bbf89ef7164c84106f344d8ada1eb264fe952f",
 			"style": "young",
@@ -16946,6 +17160,69 @@
 			"middle": [
 				267,
 				528
+			]
+		},
+		"fa/the-christians-secret-of-a-happy-life-4": {
+			"ground": "0c9cd5f4166d09edea685742d897e851b47e9455255d6b57cd75a6aaf0e97288",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[61, 323, 539, 411]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				317,
+				478
+			]
+		},
+		"fa/the-imitation-of-christ": {
+			"ground": "481b5de1cfc496a8165e6778055e01b6700db05cac5cc2f57d31eb21839d0fa5",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[139, 102, 461, 131]
+				],
+				"title": [
+					[130, 288, 470, 392]
+				],
+				"subtitle": [
+					[169, 478, 431, 517]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				514
 			]
 		},
 		"fa/the-life-of-trust-children": {
@@ -17046,6 +17323,51 @@
 				305,
 				490
 			]
+		},
+		"fa/the-pursuit-of-god": {
+			"ground": "6492f01587429dc2e21a5f1aa06bebb737d8ae2800fc055b9c4e421dc581a412",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[193, 102, 407, 131]
+				],
+				"title": [
+					[69, 235, 531, 341]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				406
+			]
+		},
+		"fa/the-way-to-god": {
+			"ground": "768da2b47d2dd2ab6b110162a9a84b07e9ae2b7f4ddf3ea7d2e470fc84fa7719",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/true-vine": {
 			"ground": "eb5a93c48321cd43208afded445829fd54d2763658c1a10073860b75d3a702e7",

@@ -555,6 +555,19 @@
   "series": [
    "brave-for-god"
   ],
+  "language": "fa",
+  "title": "شجاع برای خدا",
+  "description": "داستان‌های واقعی ایمان برای خوانندگان جوان: آدم‌هایی معمولی از هر گوشهٔ دنیا که به خدا اعتماد کردند و خدا شجاعشان ساخت.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "brave-for-god"
+  ],
   "language": "fr",
   "title": "Courageux pour Dieu",
   "description": "Des histoires vraies de foi pour les jeunes lecteurs : des gens ordinaires, venus de tous les coins du monde, qui se confièrent en Dieu et furent rendus courageux.",
@@ -1433,6 +1446,19 @@
   "series": [
    "rooted"
   ],
+  "language": "fa",
+  "title": "ریشه‌دار – 30 روز با خدا برای نوجوانان",
+  "description": "تأملات سی‌روزه برای خوانندگان 9 تا 12 ساله، هر بار یک کتاب: یک آیه، معنای آن، پرسشی برای فکر کردن، کاری برای امتحان کردن، و یک دعا.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "rooted"
+  ],
   "language": "fr",
   "title": "Enracinés – 30 jours avec Dieu pour les jeunes",
   "description": "Des méditations sur trente jours pour les lecteurs de 9 à 12 ans, un livre à la fois: un verset, ce qu’il veut dire, une question pour réfléchir, une chose à faire et une prière.",
@@ -1646,6 +1672,19 @@
   "description": "Clásicos cristianos y vidas verdaderas contados de nuevo para lectores adolescentes, con honestidad y en palabras sencillas: el peregrino de Bunyan camino a la Ciudad Celestial, las charlas francas de Spurgeon desde la granja, y los hombres y mujeres que lo apostaron todo por Dios.",
   "created_at": "2026-11-08T00:00:00Z",
   "updated_at": "2026-11-08T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "straight-talk"
+  ],
+  "language": "fa",
+  "title": "رک و راست",
+  "description": "کلاسیک‌های مسیحی و زندگی‌های واقعی که برای خوانندگان نوجوان، صادقانه و با کلماتی ساده دوباره روایت شده‌اند: زائرِ بانیان در راه شهر آسمانی، حرف‌های رک و راستِ اسپرجن از مزرعه، و مردان و زنانی که همه چیزشان را به پای خدا گذاشتند.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
  }
 },
 {
