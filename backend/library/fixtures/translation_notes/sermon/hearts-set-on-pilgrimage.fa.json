@@ -1,0 +1,111 @@
+{
+ "kind": "sermon",
+ "slug": "hearts-set-on-pilgrimage",
+ "language": "fa",
+ "job_issue": 12200,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Psalm 84:5",
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "Elliot's theme phrase “the heart set on pilgrimage”, recast from OWB's “set their hearts on the highways of pilgrimage” to a singular noun phrase"
+  },
+  {
+   "reference": "Romans 8:28",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "Elliot paraphrases (\"fits into a pattern for good\"); only the closing clauses follow OWB"
+  },
+  {
+   "reference": "Romans 8:29",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "re-personed paraphrase (\"that we might be shaped to the image of his Son\"), after OWB wording"
+  },
+  {
+   "reference": "Hebrews 11:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "Job 10:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Job 10:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Psalm 77:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Psalm 77:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Ephesians 3:20",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "allusion re-personed to the first person past tense (\"above anything that I had asked or thought\")"
+  },
+  {
+   "reference": "1 Peter 4:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 40
+  },
+  {
+   "reference": "1 Peter 4:12",
+   "status": "self_rendered",
+   "block_index": 41,
+   "why": "Elliot's loose re-telling of the same verse (“Don't be surprised at the fiery trial”)"
+  },
+  {
+   "reference": "Psalm 84:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 50
+  },
+  {
+   "reference": "Psalm 29:3",
+   "status": "self_rendered",
+   "block_index": 64,
+   "why": "Jim Elliot's free echo (\"I have heard the voice of the Lord in the sound of many waters\"), not a verse OWB words that way"
+  },
+  {
+   "reference": "Hebrews 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 77
+  },
+  {
+   "reference": "Psalm 22:6",
+   "status": "self_rendered",
+   "block_index": 81,
+   "why": "inside Amy Carmichael's poem (“a worm and no man I”); kept to the poem's line"
+  },
+  {
+   "reference": "Psalm 126:5",
+   "status": "self_rendered",
+   "block_index": 93,
+   "why": "re-personed by Elliot (\"if we sow in tears, we shall reap in joy\")"
+  },
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 98
+  }
+ ]
+}
