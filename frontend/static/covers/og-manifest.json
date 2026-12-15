@@ -16514,6 +16514,84 @@
 				537
 			]
 		},
+		"fa/at-the-masters-feet": {
+			"ground": "2b6d63cb7b20e2949f79005eebbdf828641b090cc4ac14c69a2b0c7aa57b579b",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[104, 102, 496, 131]
+				],
+				"title": [
+					[132, 316, 468, 422]
+				],
+				"subtitle": [
+					[95, 505, 505, 544]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				254,
+				541
+			]
+		},
+		"fa/baptism-with-the-holy-spirit": {
+			"ground": "aa94fa7f0b30b857264e90eb6da32fae76449914ddef025310b1f3702a5dac3d",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.085,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/clothed-with-strength-and-dignity": {
+			"ground": "2b7c5c9211827085991cd73bc0dffacfbde7af524d3df1f655ffdedbef543f46",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[73, 340, 527, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				332,
+				463
+			]
+		},
 		"fa/epistles-of-ignatius": {
 			"ground": "e382c6fe6e9712396ccad0b084686c9830cfc843304d628f110460862c919c96",
 			"style": "inscriptional",
@@ -16646,6 +16724,21 @@
 				305,
 				490
 			]
+		},
+		"fa/power-through-prayer": {
+			"ground": "d9d40ee71285f4efc42840773e204a368fe8c2e4fb03e25c76db7f7f4b1ad413",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/prayer-the-pulse-of-life": {
 			"ground": "d145b893ed6c1967122f77271c32168528cd1e938327d6b14026db889f749ce5",
@@ -16808,6 +16901,21 @@
 				305,
 				490
 			]
+		},
+		"fa/true-vine": {
+			"ground": "eb5a93c48321cd43208afded445829fd54d2763658c1a10073860b75d3a702e7",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/tukutendereza": {
 			"ground": "b04e4322c2d4617aa9c645b8d6cd9243394741e0c842bb86ecee0cde138f2578",
