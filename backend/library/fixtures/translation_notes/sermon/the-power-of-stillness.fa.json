@@ -1,0 +1,117 @@
+{
+ "kind": "sermon",
+ "slug": "the-power-of-stillness",
+ "language": "fa",
+ "job_issue": 12160,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "1 Kings 19:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "1 Kings 19:12",
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "\"the sound of a gentle stillness\" is the margin reading of the KJV, which OWB lacks; rendered as آوای سکوتی لطیف"
+  },
+  {
+   "reference": "Philippians 4:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 3
+  },
+  {
+   "reference": "Isaiah 30:15",
+   "status": "self_rendered",
+   "block_index": 3,
+   "why": "allusion adapted into the sentence (\"a quietness and confidence, which is the source of all strength\"); built on OWB's آرام ماندن و اعتماد کردن"
+  },
+  {
+   "reference": "Psalm 119:165",
+   "status": "self_rendered",
+   "block_index": 3,
+   "why": "\"which nothing can offend\" applied to peace rather than to people; OWB's نمی‌لغزاند re-personed"
+  },
+  {
+   "reference": "1 Kings 19:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 3
+  },
+  {
+   "reference": "Psalm 46:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 6
+  },
+  {
+   "reference": "Psalm 46:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "1 Kings 19:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Psalm 91:1",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "unquoted allusion \"secret places of the Most High\""
+  },
+  {
+   "reference": "Isaiah 40:31",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "unquoted allusion re-personed to \"we\"; OWB wording kept"
+  },
+  {
+   "reference": "Hebrews 4:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Philippians 2:13",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "preacher re-persons \"in you\" to \"in us\"; OWB wording otherwise kept"
+  },
+  {
+   "reference": "Psalm 91:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "1 Kings 19:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "Romans 8:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "1 Kings 19:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "1 Kings 19:12",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "\"sound of gentle stillness\" is the KJV margin reading, absent from OWB"
+  }
+ ]
+}
