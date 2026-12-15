@@ -16514,6 +16514,39 @@
 				537
 			]
 		},
+		"fa/epistles-of-ignatius": {
+			"ground": "e382c6fe6e9712396ccad0b084686c9830cfc843304d628f110460862c919c96",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[101, 102, 499, 131]
+				],
+				"title": [
+					[93, 317, 507, 408]
+				],
+				"subtitle": [
+					[210, 446, 390, 485]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				312,
+				483
+			]
+		},
 		"fa/growing-in-wisdom": {
 			"ground": "a89f1b52dec915a21015556c12a3c09d0e2f3511e7fc1cc0cb8074e09770bcfa",
 			"style": "originals",
@@ -16547,6 +16580,40 @@
 				493
 			]
 		},
+		"fa/on-loving-god": {
+			"ground": "b31a45a9d332a1d265e88c29bfd2b73e94bba16a93857dcc77b575d82b5d8fd8",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[85, 102, 515, 131]
+				],
+				"title": [
+					[210, 267, 390, 358],
+					[147, 368, 453, 459]
+				],
+				"subtitle": [
+					[198, 497, 402, 536]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				262,
+				533
+			]
+		},
 		"fa/pilgrims-progress-children": {
 			"ground": "4dddf8ea96d2c28834ef8dfcd1b5e2d264e2e9ae427c549ca57bd7beef921b2c",
 			"style": "young",
@@ -16578,6 +16645,36 @@
 			"middle": [
 				305,
 				490
+			]
+		},
+		"fa/prayer-the-pulse-of-life": {
+			"ground": "d145b893ed6c1967122f77271c32168528cd1e938327d6b14026db889f749ce5",
+			"style": "house",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[143, 102, 457, 131]
+				],
+				"title": [
+					[72, 363, 528, 461]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				322,
+				473
 			]
 		},
 		"fa/talks-to-the-farmer-children": {
@@ -16646,6 +16743,39 @@
 				490
 			]
 		},
+		"fa/the-practice-of-the-presence-of-god": {
+			"ground": "2d512d3f806bc9dda88a4f798d3079ebd4c0765266c5630a4651c0e56a4ee15b",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[83, 317, 517, 418]
+				],
+				"subtitle": [
+					[186, 484, 414, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				275,
+				520
+			]
+		},
 		"fa/the-practice-of-the-presence-of-god-children": {
 			"ground": "6c89c2978298671955baf832f7f8fd6c5698d64129282f8467079e242bd9626e",
 			"style": "young",
@@ -16677,6 +16807,39 @@
 			"middle": [
 				305,
 				490
+			]
+		},
+		"fa/tukutendereza": {
+			"ground": "b04e4322c2d4617aa9c645b8d6cd9243394741e0c842bb86ecee0cde138f2578",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[195, 310, 405, 387]
+				],
+				"subtitle": [
+					[152, 456, 448, 495]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				302,
+				493
 			]
 		},
 		"faithful-unto-death": {
