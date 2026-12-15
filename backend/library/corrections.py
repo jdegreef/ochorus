@@ -1507,6 +1507,7 @@ _HOLY_IN_CHRIST_COLOPHON: list[tuple[str, str]] = [
     ("của chính Ngài.”</p>", "<p>HẾT.</p>"),
     ("決して破られません」</p>", "<p>終わり。</p>"),
     ("他自己的印。”</p>", "<p>完。</p>"),
+    ("tidak akan pernah mematahkan meterai-Nya sendiri.”</p>", "<p>TAMAT.</p>"),  # id
 ]
 
 
@@ -8782,6 +8783,8 @@ BODY_CORRECTIONS.setdefault("life-and-diary-of-david-brainerd", {})["back_matter
      "<p>The frequent dated quotations from Brainerd’s diaries"),
     ("істинної релігії! <i>Амінь.</i></p>",
      "<p>The frequent dated quotations from Brainerd’s diaries"),
+    ("kebangunan agama yang sejati! <i>Amin.</i></p>",
+     "<p>The frequent dated quotations from Brainerd’s diaries"),  # id
 ]
 # Edwards signs the preface `<div class="c012">JONATHAN EDWARDS.</div>`, the
 # last block of ch1: the half-title after it is front matter. The old walk
@@ -8851,6 +8854,7 @@ BODY_CORRECTIONS["susanna-wesley-clarke"]["back_matter"] = [
     ("кореня, який ще так далеко не вичерпався.</p>", "<p>ЛОНДОН:"),  # uk
     ("dòng giống ban đầu vốn còn lâu mới cạn kiệt.</p>", "<p>LONDON:"),  # vi
     ("来做事；正是在这些特点上，他们证明了自己的血统，也证明了那原始血脉的活力至今还远没有耗尽。</p>", "<p>伦敦："),  # zh
+    ("kekuatan darah asli yang sampai sekarang masih jauh dari pudar.</p>", "<p>LONDON:"),  # id
 ]
 BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
     ("прежде чем Бог сможет их использовать.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # ru
@@ -8889,6 +8893,8 @@ BODY_CORRECTIONS["how-to-bring-men-to-christ"].setdefault("replacements", []).ex
 ])
 BODY_CORRECTIONS.setdefault("how-to-bring-men-to-christ", {}).setdefault("back_matter", []).append(
     ("神才能使用他们。</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # zh
+BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
+    ("sebelum Allah dapat memakai mereka.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # id
 # Two stanzas of verse lost at import (Gutenberg #73032). Every chapter heading
 # sits in its own wrapper div, so `import_gutenberg.split_by_heading` takes its
 # fallback walk, and that walk dropped every div that was not hand-made poem

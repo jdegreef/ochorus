@@ -1,6 +1,7 @@
-"""Public email endpoints: the Resend webhook, and one-click unsubscribe.
+"""Email endpoints: the Resend webhook, one-click unsubscribe, the preference
+centre (by email token), and the signed-in reader's own preferences.
 
-Both are unauthenticated on purpose. The webhook is trusted by its Svix
+The token endpoints are unauthenticated on purpose. The webhook is trusted by its Svix
 signature, not a session; unsubscribe is trusted by an unguessable token in the
 link, so it works with no sign-in from any device — which is what compliance
 requires.
@@ -18,6 +19,8 @@ from django.utils.decorators import method_decorator
 from django.views import View
 from django.views.decorators.csrf import csrf_exempt
 from rest_framework import status
+from rest_framework.parsers import JSONParser
+from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
@@ -32,7 +35,7 @@ from .models import (
     EventType,
 )
 from .resend_client import verify_webhook
-from .streams import LIVE_STREAM_KEYS, LIVE_STREAMS
+from .streams import LIVE_STREAM_KEYS, LIVE_STREAMS, STEP_STREAM
 
 logger = logging.getLogger(__name__)
 
@@ -190,7 +193,7 @@ class EmailPreferencesView(View):
         subscription = self._find(token)
         if subscription is None:
             return JsonResponse({"detail": "unknown token"}, status=404)
-        return JsonResponse(self._state(subscription, live_codes()))
+        return JsonResponse(preferences_state(subscription, live_codes()))
 
     def post(self, request, token: str):
         subscription = self._find(token)
@@ -206,65 +209,155 @@ class EmailPreferencesView(View):
         # One registry read per request: both the locale check and the echoed
         # state use the same live-language list.
         live = live_codes()
-        self._apply(subscription, payload, live)
-        return JsonResponse(self._state(subscription, live))
+        apply_preferences(subscription, payload, live)
+        return JsonResponse(preferences_state(subscription, live))
 
     @staticmethod
     def _find(token: str) -> EmailSubscription | None:
         return EmailSubscription.objects.filter(unsubscribe_token=token).first()
 
-    def _apply(
-        self, subscription: EmailSubscription, payload: dict, live: list[str]
-    ) -> None:
-        fields: list[str] = []
 
-        streams = payload.get("streams")
-        if isinstance(streams, dict):
-            prefs = dict(subscription.stream_prefs or {})
-            for key, value in streams.items():
-                if key in LIVE_STREAM_KEYS:
-                    prefs[key] = bool(value)
-            subscription.stream_prefs = prefs
-            fields.append("stream_prefs")
+def apply_preferences(
+    subscription: EmailSubscription, payload: dict, live: list[str]
+) -> None:
+    """Save a preference-centre change: per-stream choices, the email language,
+    and the master off switch. Unknown streams and non-live languages are
+    ignored. Shared by the token page and the signed-in Settings section, so
+    the two can't drift."""
+    fields: list[str] = []
 
-        if "email_locale" in payload:
-            locale = str(payload.get("email_locale") or "").strip()
-            # Empty clears the override; any other value must be a live language.
-            if locale == "" or locale in live:
-                subscription.email_locale = locale
-                fields.append("email_locale")
+    streams = payload.get("streams")
+    if isinstance(streams, dict):
+        prefs = dict(subscription.stream_prefs or {})
+        for key, value in streams.items():
+            if key in LIVE_STREAM_KEYS:
+                prefs[key] = bool(value)
+        subscription.stream_prefs = prefs
+        fields.append("stream_prefs")
 
-        if "unsubscribed_all" in payload:
-            subscription.unsubscribed_all = bool(payload.get("unsubscribed_all"))
-            fields.append("unsubscribed_all")
+    if "email_locale" in payload:
+        locale = str(payload.get("email_locale") or "").strip()
+        # Empty clears the override; any other value must be a live language.
+        if locale == "" or locale in live:
+            subscription.email_locale = locale
+            fields.append("email_locale")
 
-        if fields:
-            subscription.save(update_fields=[*fields, "updated_at"])
+    if "unsubscribed_all" in payload:
+        subscription.unsubscribed_all = bool(payload.get("unsubscribed_all"))
+        fields.append("unsubscribed_all")
+
+    if fields:
+        subscription.save(update_fields=[*fields, "updated_at"])
+
+
+def preferences_state(subscription: EmailSubscription, live: list[str]) -> dict:
+    """The preference centre's full state, as both endpoints return it."""
+    streams = [
+        {
+            "key": s["key"],
+            "label": s["label"],
+            "description": s["description"],
+            "enabled": (subscription.stream_prefs or {}).get(
+                s["key"], subscription.stream_default(s["key"])
+            ),
+        }
+        for s in LIVE_STREAMS
+    ]
+    locales = [
+        {"code": code, "name": language_entry(code).get("native_name", code)}
+        for code in live
+    ]
+    return {
+        "streams": streams,
+        "locales": locales,
+        "email_locale": subscription.email_locale,
+        "unsubscribed_all": subscription.unsubscribed_all,
+        "suppressed": subscription.is_suppressed,
+    }
+
+
+def reminder_plans(profile) -> list[dict]:
+    """The plans that send this reader reminders, as Settings → Email lists them."""
+    from .plan_reminders import reminding_plans
+
+    return [
+        {"slug": r.plan.slug, "title": r.plan.title, "remind_at": r.schedule.remind_at}
+        for r in reminding_plans(profile)
+    ]
+
+
+def plan_reminders_blocked(subscription: EmailSubscription) -> str | None:
+    """Why no plan reminder can reach this reader, or ``None`` if one can.
+
+    The reasons the plan stream's ``wants_stream`` says no, in the order it
+    checks them, named for the warning under a plan's email switch: the address
+    is suppressed, all email is off, email in their language isn't open yet, or
+    the plan-reminder stream itself is off. Not every reason a reminder can fail
+    to send: an unconfirmed address (``verified_email``, a Supabase call) isn't
+    checked here, so ``None`` means "settings allow it", not "it will arrive"."""
+    from .plan_reminders import PLAN_REMINDER_STEP
+    from .sending import language_open
+
+    if subscription.is_suppressed:
+        return "suppressed"
+    if subscription.unsubscribed_all:
+        return "all"
+    if not language_open(subscription):
+        return "language"
+    if not subscription.wants_stream(STEP_STREAM[PLAN_REMINDER_STEP]):
+        return "stream"
+    return None
+
+
+class MyEmailPreferencesView(APIView):
+    """The signed-in reader's email preferences, for Settings → Email.
+
+    The same state and the same writes as :class:`EmailPreferencesView`, found
+    by the reader's account instead of an email token — one subscription row
+    behind both, so a change in either shows in the other. Created with the
+    opt-out defaults if the reader has never been emailed. Adds ``plans`` (the
+    plans that send this reader reminders) and ``plan_reminders_blocked`` (why
+    none can arrive, for the warning under a plan's email switch). That warning
+    asks with ``?only=blocked``, which skips the plan list it doesn't show.
+
+    JSON only: a form body would reach ``apply_preferences`` as strings, and
+    ``bool("false")`` is True.
+    """
+
+    permission_classes = [IsAuthenticated]
+    parser_classes = [JSONParser]
 
     @staticmethod
-    def _state(subscription: EmailSubscription, live: list[str]) -> dict:
-        streams = [
-            {
-                "key": s["key"],
-                "label": s["label"],
-                "description": s["description"],
-                "enabled": (subscription.stream_prefs or {}).get(
-                    s["key"], subscription.stream_default(s["key"])
-                ),
-            }
-            for s in LIVE_STREAMS
-        ]
-        locales = [
-            {"code": code, "name": language_entry(code).get("native_name", code)}
-            for code in live
-        ]
-        return {
-            "streams": streams,
-            "locales": locales,
-            "email_locale": subscription.email_locale,
-            "unsubscribed_all": subscription.unsubscribed_all,
-            "suppressed": subscription.is_suppressed,
-        }
+    def _subscription(request) -> EmailSubscription:
+        from accounts.models import UserProfile
+
+        profile, _ = UserProfile.objects.get_or_create(
+            user=request.user,
+            defaults={"supabase_uid": request.user.username, "email": request.user.email},
+        )
+        subscription, _ = EmailSubscription.objects.get_or_create(profile=profile)
+        subscription.profile = profile  # a get() doesn't cache the FK: save the query
+        return subscription
+
+    def _respond(self, subscription: EmailSubscription, live: list[str]) -> Response:
+        state = preferences_state(subscription, live)
+        state["plans"] = reminder_plans(subscription.profile)
+        state["plan_reminders_blocked"] = plan_reminders_blocked(subscription)
+        return Response(state)
+
+    def get(self, request):
+        subscription = self._subscription(request)
+        if request.query_params.get("only") == "blocked":
+            return Response({"plan_reminders_blocked": plan_reminders_blocked(subscription)})
+        return self._respond(subscription, live_codes())
+
+    def post(self, request):
+        if not isinstance(request.data, dict):
+            return Response({"detail": "bad payload"}, status=status.HTTP_400_BAD_REQUEST)
+        subscription = self._subscription(request)
+        live = live_codes()
+        apply_preferences(subscription, request.data, live)
+        return self._respond(subscription, live)
 
 
 def _page(body: str) -> str:
