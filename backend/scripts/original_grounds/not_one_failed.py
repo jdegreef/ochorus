@@ -15,6 +15,10 @@ promises of God, and one for the children's edition of Book 3.
 - hide-it-post-it-say-it-children: Young Readers "Storybook": a child with a
   lantern on the path to that lit door, a big moon low behind the hill.
 
+Since 2026-12-14 only the children's ground ships: the three main books wear
+designed travel-poster covers with their titles drawn in (the founder's pick;
+frontend/scripts/not-one-failed-covers.mjs, registered in designed_covers.py).
+
 The teens edition is a Straight Talk book and wears that series' flat colour
 (series_covers/straight.py), not a ground from here.
 
