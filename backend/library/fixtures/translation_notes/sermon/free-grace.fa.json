@@ -1,0 +1,201 @@
+{
+ "kind": "sermon",
+ "slug": "free-grace",
+ "language": "fa",
+ "job_issue": 12127,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Ezekiel 36:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Galatians 1:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Galatians 4:30b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Ezekiel 36:32a",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "OWB clause with an emphatic \"I\" (من) added to carry Spurgeon's italic emphasis"
+  },
+  {
+   "reference": "Ezekiel 36:24a",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "OWB clause with an emphatic \"I\" (من) added to carry Spurgeon's italic emphasis"
+  },
+  {
+   "reference": "Ezekiel 36:25a",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "OWB clause with an emphatic \"I\" (من) added to carry Spurgeon's italic emphasis"
+  },
+  {
+   "reference": "Ezekiel 36:26a",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "OWB clause with an emphatic \"I\" (من) added to carry Spurgeon's italic emphasis"
+  },
+  {
+   "reference": "Ezekiel 36:27a",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "OWB clause with an emphatic \"I\" (من) added to carry Spurgeon's italic emphasis"
+  },
+  {
+   "reference": "Ezekiel 36:32a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "Ezekiel 36:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "Matthew 11:26",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "hymn line (Joseph Hart) echoing the verse, rendered as verse"
+  },
+  {
+   "reference": "Ezekiel 36:32",
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "Spurgeon joins the opening clause to the vocative \"O house of Israel\""
+  },
+  {
+   "reference": "Ezekiel 36:32",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Spurgeon joins the opening clause to the vocative \"O house of Israel\""
+  },
+  {
+   "reference": "1 Peter 2:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "1 Peter 1:5",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "re-personed from \"you\" to \"they\""
+  },
+  {
+   "reference": "Psalm 115:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "Romans 3:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Galatians 1:1",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "Spurgeon fuses Gal 1:1 with John 1:13 into one statement about salvation"
+  },
+  {
+   "reference": "John 1:13",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "part of the same composite; only \"not of the will of the flesh, nor of blood\""
+  },
+  {
+   "reference": "Romans 13:4",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "woven into the crowd's cry (\"He who beareth not the sword in vain\")"
+  },
+  {
+   "reference": "Isaiah 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 22
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Spurgeon's form \"Believe on the Lord Jesus Christ and thou shalt be saved\", without \"and thy house\""
+  },
+  {
+   "reference": "Ezekiel 33:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 22
+  },
+  {
+   "reference": "Ezekiel 36:32",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "Spurgeon joins the opening clause to the vocative \"O house of Israel\""
+  },
+  {
+   "reference": "Song of Songs 5:2",
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "Spurgeon reorders the verse (\"My head is wet with dew... open to me, my beloved\")"
+  },
+  {
+   "reference": "Ezekiel 36:32a",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "given as Christ's reply to the sinner, also re-cast as \"Not for your sakes will I do this\""
+  },
+  {
+   "reference": "1 Timothy 1:15",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "hymn line (\"I the chief of sinners am\") echoing the verse, rendered as verse"
+  },
+  {
+   "reference": "Luke 18:13b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 29
+  },
+  {
+   "reference": "Matthew 9:13b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 29
+  },
+  {
+   "reference": "Matthew 9:12",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "re-personed to \"you need not a physician\""
+  },
+  {
+   "reference": "Revelation 1:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 34
+  },
+  {
+   "reference": "Revelation 1:6b",
+   "status": "self_rendered",
+   "block_index": 34,
+   "why": "Spurgeon gives only \"glory\" where OWB has \"glory and power\""
+  }
+ ]
+}
