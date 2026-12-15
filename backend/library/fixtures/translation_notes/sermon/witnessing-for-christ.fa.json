@@ -1,0 +1,171 @@
+{
+ "kind": "sermon",
+ "slug": "witnessing-for-christ",
+ "language": "fa",
+ "job_issue": 12165,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Mark 16:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Matthew 28:20b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Acts 14:17a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Revelation 3:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 3
+  },
+  {
+   "reference": "Acts 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 3
+  },
+  {
+   "reference": "1 Timothy 6:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "John 17:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 5
+  },
+  {
+   "reference": "Acts 26:29",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Booth quotes it as Paul's word to the judge's face, singular (\"I would that thou wert altogether such as I am\"); OWB addresses all the hearers"
+  },
+  {
+   "reference": "Acts 5:2",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "allusive phrase \"kept back part\" turned into Booth's own sentence"
+  },
+  {
+   "reference": "1 John 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Acts 26:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Acts 26:20a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Acts 26:20b",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Booth argues from KJV \"do works meet for repentance\" (\"you preach works\"); OWB's \"live so as to prove their repentance\" lacks the word \"works\""
+  },
+  {
+   "reference": "Acts 26:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 3:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Isaiah 43:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "Isaiah 30:21",
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Booth interleaves her own words (\"This is the truth and this is the way; we know, we see, we feel—walk ye in it\")"
+  },
+  {
+   "reference": "Ezekiel 33:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "1 Kings 18:21",
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Booth's expansion (\"follow Him, serve Him, speak for Him\") built on OWB's wording"
+  },
+  {
+   "reference": "Psalm 24:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "Luke 24:48",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Booth blends Luke 24:48 with Isaiah 43:10 (\"Ye are my witnesses of these things\")"
+  },
+  {
+   "reference": "Acts 26:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Isaiah 43:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 30
+  },
+  {
+   "reference": "Matthew 28:20b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 30
+  },
+  {
+   "reference": "Zechariah 4:6",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "Booth's expanded paraphrase (\"not by human power, wisdom, might, or strength\")"
+  },
+  {
+   "reference": "Revelation 12:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 31
+  },
+  {
+   "reference": "Isaiah 43:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 31
+  }
+ ]
+}
