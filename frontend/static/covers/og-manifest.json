@@ -16447,6 +16447,73 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/a-retrospect-children": {
+			"ground": "2fc67c57b23b49869b9d0d5cefa56d71c5b94201a361a93876360933f6a37f48",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[154, 102, 446, 131]
+				],
+				"title": [
+					[84, 311, 516, 392]
+				],
+				"edition": [
+					[223, 408, 377, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				305,
+				490
+			]
+		},
+		"fa/amanda-smith-autobiography-children": {
+			"ground": "fe016c7a2c709119e700c4f581d6749f23823675919305205390abc9427e47a1",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[103, 102, 497, 131]
+				],
+				"title": [
+					[119, 264, 481, 345],
+					[194, 358, 406, 439]
+				],
+				"edition": [
+					[223, 455, 377, 499]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				258,
+				537
+			]
+		},
 		"fa/around-the-wicket-gate": {
 			"ground": "b9fe0e475531314a89c7ac4f778fdc53eadd2d39737951c9ae1a5a254597f288",
 			"style": "revival",
@@ -16461,6 +16528,39 @@
 			"bar": 0.025,
 			"caps": false,
 			"sitemark": null
+		},
+		"fa/growing-in-wisdom": {
+			"ground": "a89f1b52dec915a21015556c12a3c09d0e2f3511e7fc1cc0cb8074e09770bcfa",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[145, 310, 455, 387]
+				],
+				"subtitle": [
+					[130, 456, 470, 495]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				302,
+				493
+			]
 		},
 		"fa/humility-2": {
 			"ground": "7a790178ae092692530135264800de1f8e5cf2b7593c82f2d385d70bc97e1376",
@@ -16551,6 +16651,138 @@
 			"middle": [
 				332,
 				463
+			]
+		},
+		"fa/pilgrims-progress-children": {
+			"ground": "4dddf8ea96d2c28834ef8dfcd1b5e2d264e2e9ae427c549ca57bd7beef921b2c",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1.1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[177, 102, 423, 131]
+				],
+				"title": [
+					[76, 311, 524, 392]
+				],
+				"edition": [
+					[223, 408, 377, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				305,
+				490
+			]
+		},
+		"fa/talks-to-the-farmer-children": {
+			"ground": "c8e34e56300425f576f3bb6740bbf89ef7164c84106f344d8ada1eb264fe952f",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[97, 102, 503, 131]
+				],
+				"title": [
+					[55, 311, 545, 392]
+				],
+				"edition": [
+					[223, 408, 377, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				305,
+				490
+			]
+		},
+		"fa/the-life-of-trust-children": {
+			"ground": "7ca318fa998d4b2d6d0b409621b9cf57ec3af717df7a7b0e000ae3d6790665e3",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[155, 102, 445, 131]
+				],
+				"title": [
+					[147, 311, 453, 392]
+				],
+				"edition": [
+					[223, 408, 377, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				305,
+				490
+			]
+		},
+		"fa/the-practice-of-the-presence-of-god-children": {
+			"ground": "6c89c2978298671955baf832f7f8fd6c5698d64129282f8467079e242bd9626e",
+			"style": "young",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[78, 311, 522, 392]
+				],
+				"edition": [
+					[223, 408, 377, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				305,
+				490
 			]
 		},
 		"fa/women-who-moved-heaven-2": {
