@@ -1,0 +1,19 @@
+{
+ "kind": "bio",
+ "slug": "john-chrysostom",
+ "language": "fa",
+ "job_issue": 12041,
+ "note": [
+  "Chrysostom's letter to Cyriacus recites two verses inside his own sentences, so both rows are self_rendered, though each follows OWB-fa's wording: «زمین ... از آنِ خداوند است» (Psalm 24:1a, shortened as he shortens it) and «برهنه از رحم مادرم آمدم» (Job 1:21a, verbatim OWB-fa). The clause after it (“naked shall I leave this world”) is Chrysostom's own adaptation, not Job 1:21b, and is rendered as his prose. Isaiah (sawn asunder) and John the Baptist are allusions, not quotations."
+ ],
+ "references": [
+  {
+   "reference": "Psalm 24:1a",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Job 1:21a",
+   "status": "self_rendered"
+  }
+ ]
+}

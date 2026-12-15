@@ -1,0 +1,19 @@
+{
+ "kind": "bio",
+ "slug": "athanasius-of-alexandria",
+ "language": "fa",
+ "job_issue": 12023,
+ "references": [
+  {
+   "reference": "Psalm 136:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "Romans 7:24a",
+   "status": "self_rendered",
+   "block_index": 19
+  }
+ ]
+}
