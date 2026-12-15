@@ -5243,6 +5243,7 @@ BODY_CORRECTIONS: dict[str, dict] = {
             ("ለተባረከው ስሙ ክብር ይሁን!</p>", "<p>ተፈጸመ</p>"),  # am
             ("المجد لاسمه المبارك!</p>", "<p>النهاية</p>"),  # ar
             ("¡Gloria a su bendito nombre!</p>", "<p>FIN</p>"),  # es
+            ("جلال بر نام مبارک او!</p>", "<p>پایان</p>"),  # fa
             ("Gloire soit à son nom béni !</p>", "<p>FIN</p>"),  # fr
             ("उसके धन्य नाम की महिमा हो!</p>", "<p>समाप्त</p>"),  # hi
             ("Kemuliaan bagi nama-Nya yang terberkati!</p>", "<p>TAMAT</p>"),  # id

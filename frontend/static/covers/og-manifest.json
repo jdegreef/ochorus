@@ -17330,6 +17330,36 @@
 				406
 			]
 		},
+		"fa/the-secret-of-guidance": {
+			"ground": "bf8d5db7d9889ceede8908eda013a98a40b61c11613cc1791c7562839bbe9aca",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[105, 315, 495, 419]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				308,
+				487
+			]
+		},
 		"fa/the-way-to-god": {
 			"ground": "768da2b47d2dd2ab6b110162a9a84b07e9ae2b7f4ddf3ea7d2e470fc84fa7719",
 			"style": "revival",
