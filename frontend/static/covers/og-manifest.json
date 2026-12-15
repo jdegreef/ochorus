@@ -16742,6 +16742,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/divine-healing": {
+			"ground": "242ce22503d2f6e31d41adb45c7c4872c8d51ac7f633e07e6fa4d30ab2b33454",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/epistles-of-ignatius": {
 			"ground": "e382c6fe6e9712396ccad0b084686c9830cfc843304d628f110460862c919c96",
 			"style": "inscriptional",
@@ -16773,6 +16788,36 @@
 			"middle": [
 				312,
 				483
+			]
+		},
+		"fa/ever-increasing-faith": {
+			"ground": "d2e5f1ee3e959e9107611ce44f9ee860c22da4ba50d19251926bdf0dddc1677b",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[112, 235, 488, 341]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				406
 			]
 		},
 		"fa/growing-in-wisdom": {
@@ -17237,6 +17282,36 @@
 				478
 			]
 		},
+		"fa/the-god-of-all-comfort": {
+			"ground": "48d69d0ad35652d04cdc59a45c19647282b2be306f02027317b4ab791f71ca4c",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[113, 323, 487, 411]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				317,
+				478
+			]
+		},
 		"fa/the-imitation-of-christ": {
 			"ground": "481b5de1cfc496a8165e6778055e01b6700db05cac5cc2f57d31eb21839d0fa5",
 			"style": "devotional",
@@ -17316,6 +17391,37 @@
 			"middle": [
 				305,
 				490
+			]
+		},
+		"fa/the-person-and-work-of-the-holy-spirit": {
+			"ground": "12de38424e6ce325028cfe15f3f479fdccc2ced034de40c1c99862b510b8758d",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[168, 301, 432, 391],
+					[176, 402, 424, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				240,
+				555
 			]
 		},
 		"fa/the-practice-of-the-presence-of-god": {
@@ -17412,6 +17518,36 @@
 			"middle": [
 				173,
 				406
+			]
+		},
+		"fa/the-secret-of-guidance": {
+			"ground": "bf8d5db7d9889ceede8908eda013a98a40b61c11613cc1791c7562839bbe9aca",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[105, 315, 495, 419]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				308,
+				487
 			]
 		},
 		"fa/the-way-to-god": {
