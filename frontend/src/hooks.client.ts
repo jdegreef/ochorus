@@ -1,12 +1,13 @@
 import type { ClientInit, HandleClientError } from '@sveltejs/kit';
-import { dev } from '$app/environment';
+import { dev, version } from '$app/environment';
+import { assets } from '$app/paths';
 import { env } from '$env/dynamic/public';
 import { canonicalRedirect } from '$lib/canonicalRedirect';
 import { armCspReports } from '$lib/cspReport';
 import { SITE_URL } from '$lib/config';
 import { loadUiCatalog } from '$lib/i18n.svelte';
 import { armSentryOnError } from '$lib/sentryOnError';
-import { armStaleBuildCheck, isHeldForStaleCheck } from '$lib/staleBuild';
+import { armStaleBuildCheck, isHeldForStaleCheck, probeBuild } from '$lib/staleBuild';
 import { updated } from '$app/state';
 // Static, tiny (a regex list): lets the first-error listener ignore extension
 // errors without loading the SDK. The rest of sentryScrub stays lazy.
@@ -91,7 +92,14 @@ function loadSentry(): Promise<SentryModule> {
 // fresh load is for the reader.
 if (!dev) {
 	armStaleBuildCheck({
-		check: () => updated.check(),
+		// probeBuild tells "couldn't reach the server" from "current"; a newer
+		// build is then confirmed through SvelteKit, which sets updated.current
+		// for the root layout's next-navigation reload.
+		check: async () => {
+			const found = await probeBuild(`${assets}/_app/version.json`, version);
+			if (found) await updated.check(); // stale either way: the probe saw it
+			return found;
+		},
 		report: (error) => {
 			console.error('[ochorus] failed to load part of the page', error);
 			if (env.PUBLIC_SENTRY_DSN) {
