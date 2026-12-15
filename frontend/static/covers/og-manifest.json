@@ -31429,6 +31429,46 @@
 				485
 			]
 		},
+		"ja/a-serious-call": {
+			"ground": "b4ef0115734c414738ac196ee8f1d91e20436d5886e7adc006fa4b2dee1b700a",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "e8dd7955e7fad1f0bac620ccd8e7337035e373edc039a85e09ab17827f9c8d49",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[180, 102, 420, 131]
+				],
+				"title": [
+					[50, 283, 200, 346],
+					[200, 283, 550, 346],
+					[125, 351, 275, 414],
+					[275, 351, 475, 414]
+				],
+				"subtitle": [
+					[58, 482, 212, 510],
+					[212, 482, 344, 510],
+					[344, 482, 410, 510],
+					[410, 482, 476, 510],
+					[476, 482, 542, 510]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				513
+			]
+		},
 		"ja/a-short-and-easy-method-of-prayer": {
 			"ground": "7c79f586579106bc0a7b0b8f49b451118777c0aae1279d376fb02b25962218ee",
 			"style": "devotional",
