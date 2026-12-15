@@ -27083,6 +27083,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/ecclesiastes": {
+			"ground": "bdb69119cf8d51035d5543a848b812f4135eac343e6b2c2932f981650b847995",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"id/ephesians": {
 			"ground": "052bd364ee92bc94497062c978793dfdd2f903df7c7e9cd7354884bd436adef0",
 			"style": "devotional",
@@ -27461,6 +27476,21 @@
 				321,
 				474
 			]
+		},
+		"id/job": {
+			"ground": "fc0a511d80d814abd6e2a9300e82747012057bffaadce88ca17e414b36a00640",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"id/joshua": {
 			"ground": "6acefd98b8cd169adeb5517d774d9d6d057e3cec37cfd1e06a22168bbeb40107",
@@ -27898,6 +27928,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/proverbs": {
+			"ground": "02792138b2d5d5f2530c43a3eb86ed06bd2abb5cfbf78c188b624dc7ba1237d5",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"id/psalms": {
 			"ground": "bc8fa046b38f61d7a9e394059a8538a9393a22c809fb3b6983584136a7302b2f",
 			"style": "devotional",
@@ -28091,6 +28136,21 @@
 				173,
 				549
 			]
+		},
+		"id/song-of-songs": {
+			"ground": "a6f1e2c0981057fb887d045cc209a6075dd3ba21d81ca521651c283331a5c09f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"id/talks-to-the-farmer-children": {
 			"ground": "2564724deb6428eb1465fc3205cb2f766a97f5a203f6969e120a6178459b0d74",

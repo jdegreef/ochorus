@@ -851,6 +851,10 @@ EXPORT_PILOT = frozenset({
     ("ezra", "id"),
     ("nehemiah", "id"),
     ("esther", "id"),
+    ("job", "id"),
+    ("proverbs", "id"),
+    ("ecclesiastes", "id"),
+    ("song-of-songs", "id"),
     # The Vietnamese Bible: OWB's Vietnamese Balanced text
     # (build_owb_book --language vi), beginning with the four Gospels and Genesis.
     ("genesis", "vi"),

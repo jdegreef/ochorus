@@ -166,5 +166,12 @@
     "note": [
       "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, Torah and Psalms 2026-12-15): the quotes of Psalm 1:1 and Psalm 150:6 are owb-id's words. AI-written."
     ]
+  },
+  "proverbs-in-a-month": {
+    "title": "Amsal dalam Sebulan",
+    "description": "Satu pasal Amsal untuk setiap hari dalam sebulan dalam Open Word Bible: tiga puluh satu pasal hikmat untuk hidup sehari-hari, dari takut akan TUHAN sebagai permulaan pengetahuan sampai istri yang cakap.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, wisdom books 2026-12-15). AI-written."
+    ]
   }
 }
