@@ -1,0 +1,93 @@
+{
+ "kind": "sermon",
+ "slug": "the-parable-of-the-prodigal-son",
+ "language": "fa",
+ "job_issue": 12196,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Luke 15:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Luke 15:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Luke 15:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Luke 15:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 26
+  },
+  {
+   "reference": "Luke 15:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 29
+  },
+  {
+   "reference": "Luke 15:16",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "preacher re-persons \"no man gave unto him\" to \"no man give unto us\""
+  },
+  {
+   "reference": "Luke 15:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 33
+  },
+  {
+   "reference": "Luke 15:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 34
+  },
+  {
+   "reference": "Luke 15:19",
+   "status": "self_rendered",
+   "block_index": 34,
+   "why": "preacher argues from the KJV word \"make me\"; OWB has مرا ... بدانید (\"consider me\"), which loses the give/make contrast"
+  },
+  {
+   "reference": "Luke 15:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 35
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 48
+  },
+  {
+   "reference": "Galatians 3:13",
+   "status": "self_rendered",
+   "block_index": 52,
+   "why": "unquoted allusion (\"became a curse in my place\"), re-personed to \"me\""
+  },
+  {
+   "reference": "Luke 15:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 55
+  },
+  {
+   "reference": "Luke 15:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 56
+  }
+ ]
+}
