@@ -26537,6 +26537,40 @@
 				504
 			]
 		},
+		"id/a-short-and-easy-method-of-prayer": {
+			"ground": "2d7851058b93afe863b0e35c33cc2b28c5a0f374bc97b906bc4596b8526f343e",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.3,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[80, 266, 520, 348],
+					[53, 338, 547, 420]
+				],
+				"subtitle": [
+					[121, 496, 479, 524]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				524
+			]
+		},
 		"id/absolute-surrender": {
 			"ground": "2e896274adf64e7ce44acbe94816482b6bb6bb77ec2e4f9c92aee1a5e8492f44",
 			"style": "devotional",
@@ -26741,6 +26775,38 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/clothed-with-strength-and-dignity": {
+			"ground": "c88a66b62a4415e771294f844e8ddddf59f3583be475f31bc61dcb8a7d72c92d",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[125, 275, 475, 351],
+					[90, 341, 510, 417],
+					[128, 407, 472, 483]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				515
+			]
+		},
 		"id/divine-healing": {
 			"ground": "f21144ba357d0bb75da5253b49951d41d603c43627b42d532337d915e4f319f4",
 			"style": "devotional",
@@ -26789,6 +26855,44 @@
 			"middle": [
 				309,
 				486
+			]
+		},
+		"id/feasting-at-the-table": {
+			"ground": "5f8e8c7cee003816bf183388cc8c6b2c6591f8f34cbeb8d69a1d77d10c29f285",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "92 52 22",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[166, 157, 434, 297],
+					[179, 266, 421, 406],
+					[117, 375, 483, 515]
+				],
+				"subtitle": [
+					[129, 513, 471, 551]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				549
 			]
 		},
 		"id/growing-in-wisdom": {
@@ -26872,6 +26976,36 @@
 				520
 			]
 		},
+		"id/jesus-himself-2": {
+			"ground": "6f1f03c9102d8a58c0affe4ebb81415184367e59785f5a934f9b8d6b55f4d240",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[149, 102, 451, 131]
+				],
+				"title": [
+					[90, 314, 510, 419]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				321,
+				474
+			]
+		},
 		"id/men-and-women-who-gave-everything-2": {
 			"ground": "080a7ba87013c4898819110d5accf9877a0efa1a023fe6361ed99aad057b5a37",
 			"style": "originals",
@@ -26934,6 +27068,38 @@
 			"middle": [
 				313,
 				482
+			]
+		},
+		"id/men-who-moved-heaven": {
+			"ground": "1af6d0a3a3f320fdffcc072748ec107b04ad17133d126a48031c75c81e940998",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[80, 275, 520, 351],
+					[74, 341, 526, 417],
+					[211, 407, 389, 483]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				515
 			]
 		},
 		"id/necessity-of-prayer": {
@@ -27140,6 +27306,37 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/purity-of-heart": {
+			"ground": "0b1063fb228b8068b377624ccf20faf2651716c902e5d0cdcfb68b3f2dd9075d",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[157, 102, 443, 131]
+				],
+				"title": [
+					[111, 307, 489, 404],
+					[229, 390, 371, 487]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				257,
+				538
+			]
 		},
 		"id/purpose-in-prayer": {
 			"ground": "59f6892e6cf83bf8368cb917afa5b0dd7588aa36a68e241094df295c9cb482d7",
