@@ -1,0 +1,30 @@
+{
+ "kind": "bio",
+ "slug": "samson-occom",
+ "language": "sw",
+ "job_issue": 11951,
+ "references": [
+  {
+   "reference": "Hebrews 6:18",
+   "status": "self_rendered",
+   "block_index": 2
+  },
+  {
+   "reference": "Romans 6:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+   "block_index": 22
+  },
+  {
+   "reference": "Genesis 2:23",
+   "status": "self_rendered",
+   "block_index": 22
+  },
+  {
+   "reference": "Matthew 24:44a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+   "block_index": 29
+  }
+ ]
+}

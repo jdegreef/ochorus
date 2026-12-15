@@ -1,0 +1,14 @@
+{
+  "kind": "bio",
+  "slug": "susanna-wesley",
+  "language": "hi",
+  "job_issue": 11966,
+  "references": [
+    {
+      "reference": "Zechariah 3:2b",
+      "status": "mined",
+      "source_file": "Indian Revised Version (IRV) Bible text",
+      "block_index": 12
+    }
+  ]
+}
