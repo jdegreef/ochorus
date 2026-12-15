@@ -1,0 +1,27 @@
+{
+ "kind": "bio",
+ "slug": "jonathan-edwards",
+ "language": "fa",
+ "job_issue": 12035,
+ "note": [
+  "1 Timothy 1:17 (the doxology of Edwards's conversion) is OWB-fa verbatim; OWB-fa has no counterpart of the KJV's \"only wise\", so the Persian follows OWB, not the English bio's KJV wording.",
+  "Deuteronomy 32:35b (the Enfield text, \"Their foot shall slide in due time\") is OWB-fa's clause «در زمانی که پایشان بلغزد», and the Enfield hearers' cry is Acts 16:30b verbatim. 2 Corinthians 1:14 (the Farewell Sermon text) is named, not quoted."
+ ],
+ "references": [
+  {
+   "reference": "1 Timothy 1:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Deuteronomy 32:35b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Acts 16:30b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  }
+ ]
+}
