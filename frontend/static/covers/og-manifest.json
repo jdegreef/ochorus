@@ -17155,6 +17155,21 @@
 				514
 			]
 		},
+		"fa/the-inner-chamber": {
+			"ground": "5b3834ee81a2c04ecf9e9e8fe8db7b876d2dc58e449aa86518a28ebfcfb304c5",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/the-life-of-trust-children": {
 			"ground": "7ca318fa998d4b2d6d0b409621b9cf57ec3af717df7a7b0e000ae3d6790665e3",
 			"style": "young",
