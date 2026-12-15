@@ -139,6 +139,63 @@
       "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, Gospels and Acts 2026-12-15). AI-written."
     ]
   },
+  "cheque-book-year": {
+    "title": "Setahun bersama Buku Cek Bank Iman",
+    "description": "Janji-janji harian Charles Spurgeon: satu janji Allah untuk setiap hari dalam setahun, disertai sepatah kata singkat tentang cara menerimanya dengan iman. Mulailah pada hari apa saja: hari pertama adalah bacaan tanggal 1 Januari, dan setiap hari berikutnya mengambil bacaan selanjutnya. Satu atau dua menit sehari.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): backed by cheque-book.id (Buku Cek Bank Iman), shipped in the same PR. AI-written."
+    ]
+  },
+  "our-daily-walk-year": {
+    "title": "Setahun bersama Perjalanan Kita Sehari-hari",
+    "description": "Bacaan F. B. Meyer untuk setiap hari dalam setahun: satu renungan singkat berjudul beserta nas Kitab Sucinya, tentang berjalan bersama Allah melalui hari-hari biasa. Mulailah pada hari apa saja: hari pertama adalah bacaan tanggal 1 Januari, dan setiap hari berikutnya mengambil bacaan selanjutnya. Dua atau tiga menit sehari.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): backed by our-daily-walk.id (Perjalanan Kita Sehari-hari), shipped in the same PR. AI-written."
+    ]
+  },
+  "romans-with-luther": {
+    "title": "Roma bersama Luther",
+    "description": "Empat minggu menyusuri surat Paulus kepada jemaat di Roma dalam Open Word Bible, dengan Martin Luther di sampingnya. Sebagian besar pasal Roma disusul bagian ajaran Luther yang dinyalakannya: kebenaran Allah dalam Roma 1, iman saja bersama Abraham, baptisan dalam Roma 6, orang benar sekaligus orang berdosa dalam Roma 7, tidak ada penghukuman dalam Roma 8, kehendak yang terbelenggu, Firman yang didengar, panggilan orang Kristen, dua kerajaan dan kemerdekaan orang Kristen, dengan sebuah artikel singkat tentang pembenaran oleh iman di tengah jalan. Dua puluh delapan hari, kira-kira lima menit sehari.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): key-teachings-of-martin-luther.id (Ajaran-Ajaran Pokok Martin Luther) plus the OWB-id Romans edition now on main make this plan creatable in id. AI-written."
+    ]
+  },
+  "everything-for-christ": {
+    "title": "Segalanya bagi Kristus: Hidup yang Dicurahkan",
+    "description": "Berapa harga penyerahan diri dengan segenap hati, dan apa buahnya? Buku harian misi David Brainerd yang menyelidiki hati, disusul kisah-kisah pria dan wanita yang memberikan segalanya demi Injil: sebuah panggilan untuk menguduskan diri, diceritakan lewat hidup orang-orang yang telah menjawabnya.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): life-and-diary-of-david-brainerd.id (Riwayat Hidup dan Buku Harian David Brainerd) completes the plan's id sources with Pria dan Wanita yang Memberikan Segalanya. AI-written."
+    ]
+  },
+  "waiting-on-god-trust": {
+    "title": "Menanti-nantikan Allah: Hidup yang Percaya",
+    "description": "Sepuluh minggu di sekolah kepercayaan. Andrew Murray mengajarkan disiplin harian menanti-nantikan Allah, F. B. Meyer membuka rahasia dituntun oleh-Nya, dan hidup iman George Müller yang menakjubkan menunjukkan apa yang diterima oleh kepercayaan seperti itu.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): the-life-of-trust.id (Hidup yang Percaya) completes the plan's id sources with Menanti-nantikan Allah and Rahasia Tuntunan Allah. AI-written."
+    ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "Dua Belas Hari Natal",
+    "description": "Dua belas hari, dari hari Natal sampai malam sebelum Epifani, bersama Athanasius, membaca seluruh Tentang Inkarnasi, beberapa bagian setiap hari: mengapa Firman menciptakan dunia, bagaimana kita jatuh ke dalam maut, mengapa Allah sendiri harus datang, salib dan kubur yang kosong, apa yang telah dinubuatkan para nabi, dan jawaban bagi para pengejek. Mulailah pada tanggal 25 Desember. Kira-kira sepuluh menit sehari.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): on-the-incarnation.id (Tentang Inkarnasi) completes this plan's single source in id. AI-written."
+    ]
+  },
+  "voices-of-the-early-church": {
+    "title": "Suara Gereja Mula-Mula",
+    "description": "Abad-abad Kristen yang pertama dalam kata-kata mereka sendiri. Klemens dari Roma menulis atas nama jemaat di Roma ketika angkatan para rasul masih hidup, Ignatius dari Antiokhia mengirim surat-suratnya dalam perjalanan menuju kematiannya sebagai martir, dan Athanasius dari Aleksandria menguraikan inti iman, yaitu mengapa Allah sendiri menjadi manusia, dalam Tentang Inkarnasi. Bacaan singkat setiap hari selama kira-kira empat bulan.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): first-epistle-of-clement.id (Surat Pertama Klemens kepada Jemaat di Korintus) and on-the-incarnation.id (Tentang Inkarnasi) complete the plan's three id sources with epistles-of-ignatius.id. AI-written."
+    ]
+  },
+  "deeper-life-in-christ": {
+    "title": "Hidup yang Lebih Dalam: Kristus di dalam Kalian",
+    "description": "Bukan usaha yang lebih keras, melainkan seorang Pribadi: rahasia hidup yang lebih dalam adalah Kristus sendiri yang hidup di dalam kita. Andrew Murray membuka dengan keajaiban Yesus Sendiri, lalu menguraikan hidup Sang Guru yang tinggal di dalam kita, dan Hudson Taylor menutup dengan perhentian dalam persatuan dan persekutuan dengan Sang Kekasih.",
+    "note": [
+      "«Kristus di dalam kalian» is Colossians 1:27 in OWB-id. «Yesus Sendiri», «Sang Guru Tinggal di Dalam Kita» and «Persatuan dan Persekutuan» echo the id titles of the three source books, so the card and the books agree.",
+      "Becomes creatable once the-masters-indwelling (this PR) joins jesus-himself-2 and union-and-communion in id."
+    ]
+  },
   "easter-the-risen-lord": {
     "title": "Paskah: Tuhan yang Bangkit",
     "description": "Delapan hari dari Minggu Paskah sampai Minggu berikutnya, satu pasal tentang kebangkitan setiap hari dalam Open Word Bible: kubur yang kosong dan Maria di taman, jalan ke Emaus, Amanat Agung, orang muda di kubur, sarapan di tepi danau, Paulus tentang yang sulung dari orang-orang mati, baptisan ke dalam hidup yang baru, dan Yang Hidup di antara kaki-kaki dian. Kira-kira empat menit sehari.",

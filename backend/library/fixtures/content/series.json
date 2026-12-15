@@ -978,6 +978,19 @@
   "series": [
    "key-teachings"
   ],
+  "language": "id",
+  "title": "Ajaran-Ajaran Pokok",
+  "description": "Panduan singkat dan setia dari Ochorus menuju inti ajaran seorang penulis klasik — setiap bab diakhiri dengan pertanyaan dan doa, dan mengarahkan pembaca kepada buku-buku karya penulis itu sendiri.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "key-teachings"
+  ],
   "language": "ja",
   "title": "教えの核心",
   "description": "一人の古典的著者の教えの核心へと導く、Ochorusによる短く忠実な手引きのシリーズです。各章は問いと祈りで結ばれ、読者を著者自身の書物へと案内します。",
@@ -1139,6 +1152,19 @@
   "description": "उन पुरुषों और स्त्रियों की पूर्ण मसीही जीवनियाँ जिन्होंने कीमत का हिसाब लगाया और फिर भी मसीह के पीछे चले — हर जीवन उसकी शिक्षा के साथ कहा गया, पवित्रशास्त्र की कसौटी पर परखा गया, और कृतज्ञता से लिखा गया, पर बिना अतिशय महिमामंडन के।",
   "created_at": "2026-09-27T00:00:00Z",
   "updated_at": "2026-09-27T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "portraits-of-courage"
+  ],
+  "language": "id",
+  "title": "Potret Keberanian",
+  "description": "Biografi Kristen lengkap tentang pria dan wanita yang telah memperhitungkan harganya dan tetap mengikut Kristus — setiap kehidupan diceritakan bersama ajarannya, ditimbang di bawah terang Kitab Suci, dan ditulis dengan rasa syukur tetapi tanpa pengultusan.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
  }
 },
 {
@@ -2319,6 +2345,21 @@
   "verse_ref": "1 तीमुथियुस 4:12",
   "created_at": "2026-12-05T00:00:00Z",
   "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "id",
+  "title": "Mereka Masih Muda",
+  "description": "Kisah-kisah nyata untuk pembaca berusia 13 sampai 17 tahun tentang orang-orang yang imannya bermula, atau diuji, sebelum mereka dewasa — diceritakan secara utuh, dengan kata-kata mereka sendiri bila ada, disertai pertanyaan untuk direnungkan.",
+  "verse_text": "Jangan biarkan siapa pun meremehkan engkau karena engkau masih muda",
+  "verse_ref": "1 Timotius 4:12",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
  }
 },
 {
