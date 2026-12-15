@@ -1147,6 +1147,19 @@
   "series": [
    "portraits-of-courage"
   ],
+  "language": "id",
+  "title": "Potret Keberanian",
+  "description": "Biografi Kristen lengkap tentang pria dan wanita yang telah memperhitungkan harganya dan tetap mengikut Kristus — setiap kehidupan diceritakan bersama ajarannya, ditimbang di bawah terang Kitab Suci, dan ditulis dengan rasa syukur tetapi tanpa pengultusan.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "portraits-of-courage"
+  ],
   "language": "ja",
   "title": "勇気の肖像",
   "description": "代価を計算したうえで、それでもキリストに従った男女の、本格的なキリスト教伝記です。一人ひとりの生涯をその教えと共に語り、聖書に照らして吟味し、感謝をもって、しかし聖人伝として美化することなく書いています。",
@@ -2010,6 +2023,19 @@
   "description": "Open Word Bible में बाइबल की पुस्तकें, जो इब्रानी और यूनानी से किया गया एक नया अनुवाद है और मुक्त रूप से सार्वजनिक डोमेन को दिया गया है, उत्पत्ति से प्रकाशितवाक्य तक के क्रम में। हर पुस्तक के साथ उसकी बनावट और अर्थ पर एक भूमिका, और आगे क्या पढ़ें, इस पर एक उपसंहार है।",
   "created_at": "2026-12-05T00:00:00Z",
   "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
+  "language": "id",
+  "title": "Alkitab",
+  "description": "Kitab-kitab Alkitab dalam Open Word Bible, sebuah terjemahan baru dari bahasa Ibrani dan Yunani yang diberikan dengan cuma-cuma ke domain publik, disusun menurut urutannya dari Kejadian sampai Wahyu. Setiap kitab disertai pendahuluan tentang bentuk dan makna kitab itu, dan penutup tentang apa yang dapat dibaca selanjutnya.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
  }
 },
 {

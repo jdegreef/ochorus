@@ -1,0 +1,45 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026, second batch of 25): misread letters, fused or split words, stray marks and footnote residue. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "Nut originally <i>Magus</i>",
+   "But originally <i>Magus</i>"
+  ],
+  [
+   "set out course by it",
+   "set our course by it"
+  ],
+  [
+   "Judahs's ‘sceptre’",
+   "Judah's ‘sceptre’"
+  ],
+  [
+   "when In Babylon",
+   "when in Babylon"
+  ],
+  [
+   "not nay one nation",
+   "not any one nation"
+  ],
+  [
+   "from Hirman's country",
+   "from Hiram's country"
+  ],
+  [
+   "as Simon Magnus was",
+   "as Simon Magus was"
+  ],
+  [
+   "less fir for coming",
+   "less fit for coming"
+  ],
+  [
+   "and a pp.243/244 sceptre",
+   "and a sceptre"
+  ],
+  [
+   "sort at Nerea",
+   "sort at Berea"
+  ]
+ ]
+}

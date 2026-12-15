@@ -841,3 +841,23 @@ class IndonesianQuotesOwbTests(SimpleTestCase):
         from library import scripture
 
         self.assertTrue(scripture.owb_verse(19023001, "id")[1].startswith("Mazmur Daud. TUHAN"))
+
+
+class PersianQuotesOwbTests(SimpleTestCase):
+    """Persian quotes OWB from its first work, offline from its bundle
+    (owb-fa-b.json.gz), with خدا for God and خداوند for the divine name."""
+
+    def test_the_seed_points_at_the_bundle(self):
+        from library import translation as m
+        from library.language_seed import SEED_LANGUAGES
+
+        self.assertEqual(SEED_LANGUAGES["fa"]["bible"], "owb-fa")
+        with mock.patch.object(m.requests, "get", side_effect=AssertionError("network")):
+            self.assertTrue(
+                m.fetch_verse_text("owb-fa", "John 3:16").startswith("زیرا محبت خدا به جهان")
+            )
+
+    def test_the_divine_name(self):
+        from library import scripture
+
+        self.assertTrue(scripture.owb_verse(19023001, "fa")[1].startswith("مزمور داود. خداوند"))

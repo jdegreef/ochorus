@@ -804,6 +804,26 @@ EXPORT_PILOT = frozenset({
     ("haggai", "zh"),
     ("zechariah", "zh"),
     ("malachi", "zh"),
+    # The Indonesian Bible: OWB's Indonesian Balanced text
+    # (build_owb_book --language id), New Testament first.
+    ("gospel-of-matthew", "id"),
+    ("gospel-of-mark", "id"),
+    ("gospel-of-luke", "id"),
+    ("gospel-of-john", "id"),
+    ("acts-of-the-apostles", "id"),
+    ("romans", "id"),
+    ("1-corinthians", "id"),
+    ("2-corinthians", "id"),
+    ("galatians", "id"),
+    ("ephesians", "id"),
+    ("philippians", "id"),
+    ("colossians", "id"),
+    ("1-thessalonians", "id"),
+    ("2-thessalonians", "id"),
+    ("1-timothy", "id"),
+    ("2-timothy", "id"),
+    ("titus", "id"),
+    ("philemon", "id"),
     # The Vietnamese Bible: OWB's Vietnamese Balanced text
     # (build_owb_book --language vi), beginning with the four Gospels and Genesis.
     ("genesis", "vi"),

@@ -914,6 +914,39 @@ TOPICS = [
             "the-life-of-trust-children",
         ],
     ),
+    (
+        "humility",
+        "Humility",
+        "The lowly mind of Christ — the grace beneath every other grace, and "
+        "the way up that goes down.",
+        [
+            "humility-2",
+            "the-imitation-of-christ",
+            "the-beatitudes",
+            "a-serious-call",
+            "the-life-of-god-in-the-soul-of-man",
+            "philippians",
+            "james",
+            "1-peter",
+        ],
+    ),
+    (
+        "suffering-and-hard-times",
+        "Suffering & Hard Times",
+        "For the day the bottom falls out — the classics on trusting God in "
+        "loss, sorrow and the crook in the lot.",
+        [
+            "the-crook-in-the-lot",
+            "the-god-of-all-comfort",
+            "all-things-for-good",
+            "the-art-of-divine-contentment",
+            "the-consolation-of-philosophy",
+            "revelations-of-divine-love",
+            "job",
+            "lamentations",
+            "1-peter",
+        ],
+    ),
 ]
 
 # Shelves that ship LIVE IN ENGLISH while their translations are still being
@@ -959,6 +992,8 @@ TRANSLATION_PENDING: frozenset[str] = frozenset(
         "for-teens",
         "soar-like-the-eagle",
         "for-young-readers",
+        "humility",
+        "suffering-and-hard-times",
     }
 )
 
@@ -991,6 +1026,9 @@ TOPIC_SERMONS = {
         "the-search-that-always-finds",
         "the-great-deeds-of-prayer",
         "prayer-that-prevails",
+        "the-saints-converse-with-god",
+        "on-the-love-of-the-spouse",
+        "how-to-secure-more-and-better-prayer",
     ],
     "holy-spirit": [
         "filled-with-the-spirit",
@@ -1004,6 +1042,12 @@ TOPIC_SERMONS = {
         "the-witness-of-the-spirit-maclaren",
         "our-ally",
         "the-holy-spirit-and-money",
+        "influences-of-the-holy-spirit",
+        "the-dispensation-of-the-spirit",
+        "the-other-paraclete",
+        "a-whitsunday-sermon",
+        "the-three-dispensations",
+        "the-work-of-the-holy-spirit-on-the-world",
     ],
     "deeper-life": [
         "himself",
@@ -1062,6 +1106,16 @@ TOPIC_SERMONS = {
         "how-many-loaves-have-ye",
         "a-homily-on-the-beatitudes",
         "martha-and-mary-the-one-thing-needful",
+        "the-perfect-ideal-of-life",
+        "thirst-satisfied",
+        "the-kiss-of-the-lords-feet-hand-and-mouth",
+        "doing-glory-to-god-in-pursuits-of-the-world",
+        "the-three-stages-of-the-souls-progress",
+        "on-the-kiss-of-the-lords-feet",
+        "on-the-love-of-the-spouse",
+        "christ-the-food-of-man",
+        "gratitude-not-a-sordid-affection",
+        "consecrated-to-consecrate",
     ],
     "grace-and-comfort": [
         "free-grace",
@@ -1151,6 +1205,17 @@ TOPIC_SERMONS = {
         "pardon-for-the-greatest-sinners",
         "going-to-the-father",
         "the-loneliness-of-christ",
+        "apostolic-optimism",
+        "experience",
+        "a-word-to-the-weary",
+        "deaths-duel",
+        "endurance-of-the-worlds-censure",
+        "the-illusiveness-of-life",
+        "tribulation-conquered",
+        "heaven-delayed-but-guaranteed",
+        "the-young-and-old-christian",
+        "three-paradoxes",
+        "the-conqueror-of-the-world",
     ],
     "revival-and-missions": [
         "compel-them-to-come-in",
@@ -1215,6 +1280,20 @@ TOPIC_SERMONS = {
         "thought-and-action",
         "the-reality-of-which-jacobs-dream-was-the-shadow",
         "what-is-gods-will",
+        "wise-men-from-the-east",
+        "we-have-seen-his-star",
+        "abrahams-offering-up-his-son-isaac",
+        "the-call-of-david",
+        "inward-witness-to-the-truth-of-the-gospel",
+        "obedience-to-god-the-way-to-faith-in-christ",
+        "the-victory-of-faith",
+        "the-illusiveness-of-life",
+        "the-day-of-resurrection",
+        "the-young-and-old-christian",
+        "the-life-plan-of-peter-and-john",
+        "the-trial-of-saul",
+        "miracles-no-remedy-for-unbelief",
+        "christian-casuistry",
     ],
     "the-gospel-call": [
         "christ-crucified",
@@ -1273,6 +1352,14 @@ TOPIC_SERMONS = {
         "pardon-for-the-greatest-sinners",
         "the-pride-of-life",
         "to-me-to-live-is-christ",
+        "thirst-satisfied",
+        "bunyans-last-sermon",
+        "blind-bartimeus",
+        "the-conversion-of-zaccheus",
+        "the-way-to-the-kingdom",
+        "sudden-conversions",
+        "the-prince-of-salvation",
+        "the-work-of-the-holy-spirit-on-the-world",
     ],
     "the-way-of-holiness": [
         "aggressive-christianity",
@@ -1310,6 +1397,19 @@ TOPIC_SERMONS = {
         "christs-estimate-of-money",
         "the-holy-spirit-and-money",
         "ill-temper",
+        "the-perfect-ideal-of-life",
+        "religion-in-common-life",
+        "the-good-steward",
+        "vanity-of-human-glory",
+        "ignorance-of-evil",
+        "doing-glory-to-god-in-pursuits-of-the-world",
+        "obedience-to-god-the-way-to-faith-in-christ",
+        "first-an-address-to-boys",
+        "purity",
+        "the-need-of-self-respect",
+        "consecrated-to-consecrate",
+        "curiosity-a-temptation-to-sin",
+        "josiah-a-pattern-for-the-ignorant",
     ],
     "christ-and-the-cross": [
         "behold-the-lamb-of-god",
@@ -1356,6 +1456,23 @@ TOPIC_SERMONS = {
         "on-the-lords-resurrection",
         "the-second-sermon-on-the-ascension",
         "the-loneliness-of-christ",
+        "good-tidings-of-great-joy",
+        "on-the-incarnation-of-christ",
+        "an-easter-sermon-at-the-communion",
+        "deaths-duel",
+        "the-true-way-of-keeping-christmas",
+        "the-sacrifice-of-christ",
+        "the-sufferings-of-christ",
+        "the-cedar-of-god",
+        "the-prince-of-salvation",
+        "finished-redemption",
+        "the-ascension",
+        "the-love-that-bound-christ-to-the-cross",
+        "the-seven-sayings-of-the-cross",
+        "the-day-of-resurrection",
+        "drinking-the-cup",
+        "how-it-fared-with-peter",
+        "christs-burial",
     ],
     "soar-like-the-eagle": [
         "rest",
@@ -1363,6 +1480,7 @@ TOPIC_SERMONS = {
         "the-power-of-feeble-faith",
         "under-the-shepherds-care",
         "the-secret-of-immortal-youth",
+        "apostolic-optimism",
     ],
     "enduring-classics": [
         "sinners-in-the-hands-of-an-angry-god",
@@ -1377,6 +1495,11 @@ TOPIC_SERMONS = {
         "the-method-of-grace",
         "salvation-by-faith",
         "catholic-spirit",
+        "good-tidings-of-great-joy",
+        "wise-men-from-the-east",
+        "we-have-seen-his-star",
+        "on-the-title-of-the-song-of-songs",
+        "on-the-incarnation-of-christ",
     ],
     "the-preached-word": [
         "the-lord-our-righteousness",
@@ -1390,6 +1513,9 @@ TOPIC_SERMONS = {
         "compel-them-to-come-in",
         "sinners-in-the-hands-of-an-angry-god",
         "the-uplifted-christ",
+        "we-have-seen-his-star",
+        "an-easter-sermon-at-the-communion",
+        "deaths-duel",
     ],
     "the-puritans": [
         "sinners-in-the-hands-of-an-angry-god",
@@ -1400,6 +1526,7 @@ TOPIC_SERMONS = {
         "the-christian-pilgrim",
         "christian-charity",
         "pressing-into-the-kingdom-of-god",
+        "bunyans-last-sermon",
     ],
     "abiding-in-christ": [
         "abiding-in-christ",
@@ -1412,6 +1539,11 @@ TOPIC_SERMONS = {
         "i-am-crucified-with-christ",
         "martha-and-mary",
         "mary-of-bethany",
+        "christ-revealing-the-father",
+        "peters-love-and-work",
+        "christ-the-food-of-man",
+        "three-paradoxes",
+        "the-life-plan-of-peter-and-john",
     ],
     "women-of-faith": [
         "women-that-make-a-difference",
@@ -1458,6 +1590,7 @@ TOPIC_SERMONS = {
         "the-dew-and-the-plants",
         "songs-in-the-night",
         "i-keep-a-quiet-heart",
+        "religion-in-common-life",
     ],
     "the-east-african-revival": [
         "broken-before-the-throne",
@@ -1494,6 +1627,14 @@ TOPIC_SERMONS = {
         "i-keep-a-quiet-heart",
         "the-eye-of-the-soul",
         "the-candle-of-the-lord",
+        "experience",
+        "the-saints-converse-with-god",
+        "on-the-title-of-the-song-of-songs",
+        "the-kiss-of-the-lords-feet-hand-and-mouth",
+        "vanity-of-human-glory",
+        "purity",
+        "the-three-stages-of-the-souls-progress",
+        "on-the-kiss-of-the-lords-feet",
     ],
     "the-great-awakening": [
         "sinners-in-the-hands-of-an-angry-god",
@@ -1510,6 +1651,11 @@ TOPIC_SERMONS = {
         "what-a-revival-of-religion-is",
         "breaking-up-the-fallow-ground",
         "pardon-for-the-greatest-sinners",
+        "blind-bartimeus",
+        "the-conversion-of-zaccheus",
+        "the-true-way-of-keeping-christmas",
+        "abrahams-offering-up-his-son-isaac",
+        "the-duty-of-searching-the-scriptures",
     ],
     "the-body-of-christ": [
         "catholic-spirit",
@@ -1521,6 +1667,8 @@ TOPIC_SERMONS = {
         "the-salt-of-the-earth",
         "christian-charity",
         "pauls-praise-of-christian-love",
+        "the-dispensation-of-the-spirit",
+        "christian-casuistry",
     ],
     "for-those-who-lead": [
         "how-to-work-for-god-with-success",
@@ -1533,6 +1681,7 @@ TOPIC_SERMONS = {
         "prepare-by-prayer",
         "the-worlds-need",
         "all-scripture-is-given-by-inspiration",
+        "peters-love-and-work",
     ],
     "the-wesleys-and-early-methodism": [
         "salvation-by-faith",
@@ -1543,6 +1692,9 @@ TOPIC_SERMONS = {
         "the-witness-of-the-spirit",
         "the-use-of-money",
         "the-lord-our-righteousness",
+        "justification-by-faith",
+        "the-way-to-the-kingdom",
+        "the-good-steward",
     ],
     "foundations-of-the-faith": [
         "the-mystery-of-godliness",
@@ -1557,6 +1709,12 @@ TOPIC_SERMONS = {
         "the-office-of-the-holy-spirit",
         "the-scripture-way-of-salvation",
         "the-wrath-of-god",
+        "the-duty-of-searching-the-scriptures",
+        "inward-witness-to-the-truth-of-the-gospel",
+        "the-ascension",
+        "christ-revealing-the-father",
+        "the-three-dispensations",
+        "miracles-no-remedy-for-unbelief",
     ],
     "saints-of-the-african-diaspora": [
         "thanksgiving-sermon-abolition-of-the-slave-trade",
@@ -1583,6 +1741,11 @@ TOPIC_SERMONS = {
         "how-to-grow-in-grace",
         "electing-love",
         "sweet-comfort-for-feeble-saints",
+        "justification-by-faith",
+        "sudden-conversions",
+        "the-cedar-of-god",
+        "finished-redemption",
+        "gratitude-not-a-sordid-affection",
     ],
     "victory-over-sin": [
         "victory",
@@ -1596,6 +1759,12 @@ TOPIC_SERMONS = {
         "the-weapons-of-our-warfare",
         "causes-of-backsliding",
         "ill-temper",
+        "ignorance-of-evil",
+        "the-victory-of-faith",
+        "tribulation-conquered",
+        "the-conqueror-of-the-world",
+        "how-it-fared-with-peter",
+        "curiosity-a-temptation-to-sin",
     ],
     "to-the-ends-of-the-earth": [
         "the-logic-of-missions",
@@ -1633,6 +1802,11 @@ TOPIC_SERMONS = {
         "brave-encouragements",
         "jephthah-or-the-faith-that-leads-to-faithfulness",
         "elijahs-weakness-and-its-cure",
+        "the-call-of-david",
+        "endurance-of-the-worlds-censure",
+        "the-need-of-self-respect",
+        "the-trial-of-saul",
+        "josiah-a-pattern-for-the-ignorant",
     ],
     "for-teens": [
         "a-young-mans-best-counsellor",
@@ -1645,6 +1819,7 @@ TOPIC_SERMONS = {
         "how-to-forgive",
         "total-surrender",
         "the-new-birth",
+        "first-an-address-to-boys",
     ],
     "for-young-readers": [
         "the-story-of-the-birth-of-jesus",
@@ -1653,6 +1828,25 @@ TOPIC_SERMONS = {
         "the-child-prophet",
         "the-greatest-of-these-is-love",
         "the-training-of-children",
+    ],
+    "humility": [
+        "humility",
+        "concerning-lowliness-of-mind",
+        "the-first-beatitude",
+        "the-pride-of-life",
+        "self-denial-versus-self-assertion",
+        "a-homily-on-the-beatitudes",
+    ],
+    "suffering-and-hard-times": [
+        "blessed-adversity",
+        "consolation-in-the-furnace",
+        "comfort-for-the-desponding",
+        "sorrow-turned-into-joy",
+        "the-peaceable-fruits-of-sorrows-rightly-borne",
+        "consolation-proportionate-to-spiritual-sufferings",
+        "sweet-comfort-for-feeble-saints",
+        "mr-fearing-comforted",
+        "comfort-ye-my-people",
     ],
 }
 
@@ -1933,6 +2127,18 @@ TOPIC_ARTICLES = {
         "how-do-we-know-jesus-rose",
         "is-jesus-the-only-way",
     ],
+    "humility": [
+        "how-to-walk-in-humility",
+        "why-humility-matters",
+        "the-imitation-of-christ-guide",
+    ],
+    "suffering-and-hard-times": [
+        "how-to-trust-god-in-suffering",
+        "why-would-a-good-god-allow-suffering",
+        "how-to-find-comfort-in-grief-and-loss",
+        "how-to-be-content",
+        "the-god-of-all-comfort-guide",
+    ],
 }
 
 
@@ -2060,6 +2266,14 @@ TOPIC_SEO = {
     "men-of-valour": (
         "Christian Books for Men — Free to Read — Ochorus",
         "The best Christian books for men — a call to pray, to lead, to give everything, free to read on Ochorus.",
+    ),
+    "humility": (
+        "Christian Books on Humility — Free to Read — Ochorus",
+        "How to be humble: Andrew Murray, Thomas à Kempis and the classics on the lowly mind of Christ, free on Ochorus.",
+    ),
+    "suffering-and-hard-times": (
+        "Christian Books on Suffering — Free to Read — Ochorus",
+        "Trusting God in suffering, grief and loss: Boston, Hannah Whitall Smith and the classics of comfort, free on Ochorus.",
     ),
 }
 
@@ -2220,6 +2434,16 @@ TOPIC_SCRIPTURE = {
         "Matthew 19:14",
         "Suffer little children, and forbid them not, to come unto me: for of "
         "such is the kingdom of heaven.",
+    ),
+    "humility": (
+        "1 Peter 5:6",
+        "Humble yourselves therefore under the mighty hand of God, that he may "
+        "exalt you in due time.",
+    ),
+    "suffering-and-hard-times": (
+        "Psalm 34:18",
+        "The Lord is nigh unto them that are of a broken heart; and saveth such "
+        "as be of a contrite spirit.",
     ),
 }
 
@@ -3342,6 +3566,58 @@ TOPIC_QA = {
         {
             "question": "Why read the faith to the young?",
             "answer": "Because Christ Himself called the children to come, and the truths planted early go deepest. This shelf answers His welcome by putting the great story and the great truths of the faith into words a child can follow — so that the kingdom which belongs to such as these may be opened to them from the very start."
+        }
+    ],
+    "humility": [
+        {
+            "question": "What is the Humility collection?",
+            "answer": "It gathers the classics on the lowly mind of Christ: what humility is, why it lies beneath every other grace, and how it is learned. Its keynote is 1 Peter 5:6, \"Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time\": the way up, in the kingdom of God, goes down."
+        },
+        {
+            "question": "Which books are on the shelf?",
+            "answer": "Andrew Murray's \"Humility\" leads it, with Thomas à Kempis's \"The Imitation of Christ,\" Thomas Watson's \"The Beatitudes,\" William Law's \"A Serious Call to a Devout and Holy Life\" and Henry Scougal's \"The Life of God in the Soul of Man,\" which counts humility among the marks of true religion. Philippians, James and 1 Peter carry the apostles' own teaching on it."
+        },
+        {
+            "question": "Why does Andrew Murray put humility first?",
+            "answer": "Because he sees it as the creature's true place before God, not as one virtue among many. In twelve short chapters he traces it in the glory of the creature, in the life and teaching of Jesus and in the disciples, and argues that pride is the root of sin and humility the soil in which every other grace grows."
+        },
+        {
+            "question": "Is humility the same as thinking badly of yourself?",
+            "answer": "The writers here say no. Moody's sermon \"Humility\" puts it in not thinking of ourselves at all, rather than in thinking meanly of ourselves. Maclaren's \"The First Beatitude\" calls poverty of spirit a lowly and just estimate of ourselves, grounded in our dependence on God."
+        },
+        {
+            "question": "Which sermons are included?",
+            "answer": "Moody's \"Humility,\" Chrysostom's \"Concerning Lowliness of Mind,\" which calls humility the foundation without which every virtue falls, Maclaren's \"The First Beatitude,\" Phillips Brooks's \"The Pride of Life,\" Hudson Taylor's \"Self-Denial versus Self-Assertion\" and Leo the Great's homily on the Beatitudes."
+        },
+        {
+            "question": "Where should a reader begin?",
+            "answer": "Murray's \"Humility\" is short and can be read a chapter a day in under two weeks. Moody's sermon is the quickest way in. Philippians 2, where Christ \"humbled himself, and became obedient unto death,\" is the passage every book on the shelf comes back to."
+        }
+    ],
+    "suffering-and-hard-times": [
+        {
+            "question": "What is the Suffering and Hard Times collection?",
+            "answer": "It gathers the classics for the day the bottom falls out: loss, grief, long trials and hardships that will not lift. Its keynote is Psalm 34:18, \"The Lord is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\""
+        },
+        {
+            "question": "Which books are on the shelf?",
+            "answer": "Thomas Boston's \"The Crook in the Lot,\" Hannah Whitall Smith's \"The God of All Comfort,\" Thomas Watson's \"All Things for Good\" and \"The Art of Divine Contentment,\" Boethius's \"The Consolation of Philosophy,\" written in prison awaiting execution, and Julian of Norwich's \"Revelations of Divine Love.\" Job, Lamentations and 1 Peter give Scripture's own words for suffering."
+        },
+        {
+            "question": "What is \"the crook in the lot\"?",
+            "answer": "Thomas Boston's name for the hard place in a life that will not come straight. Preaching on Ecclesiastes 7:13, he shows that every crook is of God's making, that what God mars no one else can mend, and that it is borne by seeing it as his work, by a spirit humbled to the lot, and by waiting under his hand to be lifted up in due time."
+        },
+        {
+            "question": "Do these writers say suffering is good?",
+            "answer": "They do not call pain good, but they hold that God works good through it. Watson wrote \"All Things for Good,\" on Romans 8:28, in 1663, the year after he lost his pulpit for conscience' sake, and argues that even the worst things work for good to those who love God. Hudson Taylor's sermon \"Blessed Adversity\" reads Job's calamities the same way."
+        },
+        {
+            "question": "Which sermons are included?",
+            "answer": "Hudson Taylor's \"Blessed Adversity,\" Spurgeon's \"Consolation in the Furnace,\" \"Comfort for the Desponding,\" \"Consolation Proportionate to Spiritual Sufferings,\" \"Sweet Comfort for Feeble Saints\" and \"Mr. Fearing Comforted,\" Maclaren's \"Sorrow Turned into Joy\" and \"The Peaceable Fruits of Sorrows Rightly Borne,\" and John Newton's \"Comfort Ye My People.\""
+        },
+        {
+            "question": "Where should a reader begin?",
+            "answer": "In fresh grief, Hannah Whitall Smith's \"The God of All Comfort\" is the gentlest door. For a long trial that will not change, Boston's \"The Crook in the Lot\" is six short sermons. Spurgeon's \"Comfort for the Desponding\" is a single sitting. And Job and Lamentations show that lament itself belongs in the life of faith."
         }
     ]
 }

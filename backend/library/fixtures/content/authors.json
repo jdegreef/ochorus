@@ -10356,5 +10356,378 @@
         "https://en.wikipedia.org/wiki/Pope_Leo_I"
       ]
     }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "lancelot-andrewes",
+      "name": "Lancelot Andrewes",
+      "bio": "Lancelot Andrewes (1555–1626) was bishop of Winchester and one of the translators of the King James Bible, in charge of the company that rendered Genesis to Kings. For nearly twenty years he preached at court on Christmas Day, and his Nativity sermons, which turn a single text word by word until it opens, were loved by later readers from George Herbert to T. S. Eliot. His private book of prayers, the Preces Privatae, is still in use.",
+      "tagline": "Bishop, King James Bible translator and the great Christmas preacher of the Jacobean court.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1555,
+      "death_year": 1626,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Lancelot_Andrewes"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "john-donne",
+      "name": "John Donne",
+      "bio": "John Donne (1572–1631) was a poet before he was a priest. Ordained in 1615, he became dean of St Paul's Cathedral in London and its most famous preacher, drawing crowds with sermons as daring in thought and image as his poems. His last sermon, Death's Duel, was preached weeks before his own death, and his Devotions upon Emergent Occasions gave the language \"No man is an island\".",
+      "tagline": "Poet, dean of St Paul's and one of the great preachers of the English language.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1572,
+      "death_year": 1631,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/John_Donne"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "g-campbell-morgan",
+      "name": "G. Campbell Morgan",
+      "bio": "George Campbell Morgan (1863–1945) was an English preacher and Bible teacher who never went to theological college and was turned down for the Methodist ministry, then became one of the best-known expositors of his age. He twice served as minister of Westminster Chapel in London, taught at D. L. Moody's Northfield conferences, and wrote more than sixty books, most of them patient, chapter-by-chapter studies of Scripture.",
+      "tagline": "Self-taught Bible expositor and twice minister of Westminster Chapel.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1863,
+      "death_year": 1945,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/G._Campbell_Morgan"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "john-henry-jowett",
+      "name": "J. H. Jowett",
+      "bio": "John Henry Jowett (1863–1923) was an English Congregational minister who followed R. W. Dale at Carr's Lane, Birmingham, then crossed the Atlantic to Fifth Avenue Presbyterian Church in New York before returning to Westminster Chapel. He was among the most admired preachers of his day, known for sermons that were simple, warm and carefully made, and for devotional books such as My Daily Meditation.",
+      "tagline": "Congregational preacher of Carr's Lane, Fifth Avenue and Westminster Chapel.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1863,
+      "death_year": 1923,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/John_Henry_Jowett"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "alexander-whyte",
+      "name": "Alexander Whyte",
+      "bio": "Alexander Whyte (1836–1921) was a Scottish minister who preached at Free St George's in Edinburgh for over forty years and became principal of New College. Born in poverty, he was a tireless reader of the Puritans and the mystics, and his searching sermons and studies of Bible characters and of Bunyan made him one of Scotland's best-loved preachers.",
+      "tagline": "Edinburgh preacher, Puritan reader and searcher of the heart.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1836,
+      "death_year": 1921,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Alexander_Whyte"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "john-caird",
+      "name": "John Caird",
+      "bio": "John Caird (1820–1898) was a Scottish minister and theologian, later principal of the University of Glasgow. His sermon Religion in Common Life, preached before Queen Victoria at Crathie Church in 1855, was printed at her request and sold in great numbers, carrying its plea for faith in ordinary work far beyond Scotland.",
+      "tagline": "Scottish preacher of Religion in Common Life, later principal of Glasgow University.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1820,
+      "death_year": 1898,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/John_Caird"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "francois-fenelon",
+      "name": "François Fénelon",
+      "bio": "François de Salignac de la Mothe-Fénelon (1651–1715) was a French priest, tutor to the grandson of Louis XIV, and archbishop of Cambrai. A gentle and searching spiritual guide, he is best remembered for his letters of counsel to people living at court, gathered as Christian Perfection and Spiritual Letters, which have been read across the churches for three centuries.",
+      "tagline": "Archbishop of Cambrai and gentle guide of the inner life.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1651,
+      "death_year": 1715,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Fran%C3%A7ois_F%C3%A9nelon"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "joseph-parker",
+      "name": "Joseph Parker",
+      "bio": "Joseph Parker (1830–1902) was an English Congregational minister whose City Temple in London drew crowds for nearly thirty years. A vivid and unpredictable preacher, he preached through the whole Bible in seven years, published as The People's Bible in twenty-five volumes.",
+      "tagline": "City Temple preacher who preached through the whole Bible.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1830,
+      "death_year": 1902,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Joseph_Parker_(minister)"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "w-j-knox-little",
+      "name": "W. J. Knox Little",
+      "bio": "William John Knox Little (1839–1918) was an Anglican priest and canon of Worcester, famous in his day as a mission preacher in England and America. His sermons on Lent, the Passion and the Christian life were widely printed and admired for their fervour.",
+      "tagline": "Anglican mission preacher and canon of Worcester.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1839,
+      "death_year": 1918,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/William_John_Knox_Little"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "henry-parry-liddon",
+      "name": "H. P. Liddon",
+      "bio": "Henry Parry Liddon (1829–1890) was an Anglican priest and canon of St Paul's Cathedral, whose afternoon sermons there filled the great church for twenty years. His Bampton Lectures on the divinity of Christ were among the most influential books of Victorian theology.",
+      "tagline": "Canon of St Paul's and the great Victorian pulpit voice of the Church of England.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1829,
+      "death_year": 1890,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-14T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Henry_Parry_Liddon"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "ludwig-nommensen",
+      "name": "Ludwig Nommensen",
+      "bio": "Ludwig Ingwer Nommensen (1834–1918) was a German Lutheran missionary of the Rhenish Mission, remembered as the apostle to the Batak of North Sumatra. Healed as a boy after a cart crushed his legs, he arrived in Sumatra in 1862, settled in the Silindung valley, baptised the first Batak converts in 1865 and translated the New Testament into Toba Batak. When he died at Sigumpar on Lake Toba the Batak church had some 180,000 members; today it is the HKBP, one of the largest Protestant churches in Asia.",
+      "tagline": "",
+      "bio_html": "<p>High above the Silindung valley in North Sumatra, on the hill the Batak call Siatas Barita, a great white cross looks down over the rice fields and the red roofs of Tarutung. Pilgrims climb to it every week. Near it stands a stone carved with the words of a young German who once stood on that ridge, looked out over a valley where no one yet believed in Jesus, and prayed that he might never leave it. He kept that prayer for fifty-six years. When Ingwer Ludwig Nommensen died in 1918, the valley below him belonged to the largest Protestant church in Asia.</p> <blockquote><p>Living or dying, let me stay among this people, to spread your Word and your Kingdom. Amen.</p><cite>— Ludwig Nommensen, his prayer over the Silindung valley, as carved on his memorial</cite></blockquote> <p>He was not an obvious choice for such a life. Nothing about his beginnings promised it, and for years nothing about his work seemed to succeed. The story of the Batak church is not, at its root, a story of a great man. It is the story of a poor, stubborn, praying man who believed that a promise of Jesus meant exactly what it said.</p> <h2>A shepherd boy on Nordstrand</h2> <p>Nommensen was born on 6 February 1834 on Nordstrand, a low, wind-scoured island-peninsula on the North Sea coast of Schleswig, then ruled by the king of Denmark. His family was very poor. As a boy he herded geese and sheep on the dikes, and later worked as an apprentice roofer and a farmhand to help keep food on the table. In the same year he was born, on the other side of the world, two young American missionaries, Henry Lyman and Samuel Munson, were killed in the Batak highlands of Sumatra. For a generation afterwards the Batak were spoken of in Europe as a people no missionary could reach.</p> <p>When he was twelve, in 1846, a horse and cart ran over him and crushed his legs. The doctors did not expect him to walk again, and for long months he lay in bed. It was there, with nothing to do but read, that he came upon the words of Jesus in John's Gospel: \"If you ask anything in my name, I will do it.\" He turned to his mother with the question that would shape the rest of his life.</p> <blockquote><p>\"Is it true?\" — \"It is true, because it is God's word.\"</p><cite>— the boy Nommensen and his mother, at his sickbed</cite></blockquote> <aside class=\"prayer\"><p>Lying crippled in bed, the twelve-year-old took Jesus at his word. He asked God to heal his legs, and promised that if he could walk again he would go and tell the gospel to people who had never heard it.</p></aside> <aside class=\"prayer answered\"><p>Slowly the legs mended. By about sixteen he was walking again, and he never forgot the vow he had made. \"Is it true?\" had been answered, and the answer would carry him to Sumatra.</p></aside> <p>Keeping the vow took years. His father died, and the young man had to work to support his mother and the family. Only in 1857, when he was twenty-three, could he enter the seminary of the Rhenish Missionary Society at Barmen in the Wupper valley. He was ordained on 13 October 1861, and before the year was out he was on his way.</p> <h2>To the Batak lands</h2> <p>He sailed from Amsterdam on Christmas Eve 1861 aboard the <em>Pertinax</em>, and after a voyage of 142 days he landed at Padang, on the west coast of Sumatra, in May 1862. He went first to Barus, on the coast, where he studied the Batak and Malay languages and began small schools. Then he joined the Rhenish missionaries at Sipirok. The Dutch colonial officials, who controlled travel into the interior, would not at first let him go further inland; the Batak heartland around Lake Toba was outside their rule, and they did not want a lone German killed on their watch.</p> <p>In November 1863 he finally received permission and walked up into the Silindung valley, reaching Tarutung on 11 November. He was alone, a stranger of twenty-nine with a borrowed language, among a people with strong clans, powerful chiefs, ancestral spirits and the memory of the Americans who had died there. He was not welcome. Chiefs threatened him. More than once there were attempts on his life, and the old stories tell of food that was poisoned and of crowds that gathered with weapons.</p> <p>He answered with patience and with plain kindness. One story told of him in many versions has Batak chiefs trying to wear him out by coming to his small house and demanding to be entertained, night after night, eating his food and keeping him awake. Nommensen fed them, and when they fell asleep on his floor, he covered them with his own blankets. They went away ashamed. Love, not argument, was his weapon.</p> <p>When he returned to Tarutung in May 1864 to stay, a local raja of the Lumbantobing clan at last allowed him to settle after the raja's own wife recovered from an illness, and Nommensen began building a village of his own for those who wanted to follow Christ. He called it Huta Dame, \"the village of peace.\" Its first great friend was Raja Pontas Lumbantobing, a chief of the valley, who gave the missionary his protection and, later, land.</p> <p>On 27 August 1865 Nommensen baptized his first Batak converts, Raja Pontas and his family among them. It was a small beginning. Becoming a Christian could cost a Batak his place in his clan and his share of its land and inheritance, and so converts often had to leave home altogether. Many of the first believers simply moved in with the missionary.</p> <h2>A church for the Batak people</h2> <p>In 1866 Nommensen married Margarethe Gutbrod, who came out from Germany to join him, and the same year the young congregation received its first church order. Their first two children, Benoni and Anna, died as babies in the hard climate of the highlands. Four more lived. In 1873, on land given by Raja Pontas at Pearaja, just outside Tarutung, he built a house, a school and a church. The place is still the headquarters of the Batak church today.</p> <p>Nommensen understood that the gospel would only take root if it became the Batak people's own. He learned the language until he could preach in it like a native and argue in the courts of the chiefs. He translated Luther's Small Catechism into Toba Batak in 1874, and by 1878 had finished the whole New Testament. He published Bible stories for schools. Instead of a mission run forever by foreigners, he planned what he called a people's church: Batak elders, Batak teacher-preachers in every village, and Batak pastors trained to lead their own congregations. In 1881 he was made Ephorus, the leader of the mission, and he drew up a church constitution on those lines.</p> <p>He was not a man without faults, and his record is not without shadows. In 1878, during the first Toba war between the Dutch and the Batak king Si Singamangaraja XII, Nommensen went with the colonial troops as an interpreter and guide. He said afterwards that he went to save lives and to keep villages from being punished, but many Batak and many historians have found that hard to accept, and the memory still divides opinion. It belongs in any honest telling of his life.</p> <h2>Grief, and going further</h2> <p>The work spread from Silindung up to the shores of Lake Toba, and in 1890 Nommensen moved again, to Sigumpar near Laguboti on the lake, so that he could be among the newest congregations. He was by then in his late fifties, with the weight of a growing church on him. His private life was marked by grief. In 1887 his wife Margarethe, who had gone home to Germany for her health, died there before he could reach her. He married again in 1892, to Christine Harder, and she too died, in 1909. His son Christian, who had come back to Sumatra, was murdered in 1901, and another son died during the First World War. Of all the children he fathered, he buried many.</p> <p>He kept going. He kept preaching in the villages, visiting the sick, settling disputes, and training the young men who would succeed him. He received honours late in life: the Dutch made him an officer of the Order of Orange-Nassau, and in 1904 the University of Bonn gave him an honorary doctorate in theology. To the Batak he was simply <em>Ompu i</em>, the revered grandfather.</p> <h2>The harvest</h2> <p>Nommensen died at Sigumpar on 23 May 1918, aged eighty-four. He was buried there by the lake, among the people he had prayed to stay with. When he first walked into the Silindung valley there had been no Batak Christians. At his death the church counted about 180,000 members, more than five hundred congregations, 788 teacher-preachers and 34 ordained Batak pastors. The historian Stephen Neill later called him one of the most powerful missionaries of whom we have record anywhere.</p> <p>That church is today the Huria Kristen Batak Protestan, the HKBP, with millions of members across Indonesia and beyond, and a university in Medan bears his name. The cross on Siatas Barita draws people from all over the country. But the root of it all lies further back than any church order or translation, in a crippled boy on Nordstrand asking his mother whether Jesus really meant what he said, and believing her when she told him that he did.</p>",
+      "photo_url": "",
+      "birth_year": 1834,
+      "death_year": 1918,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-15T00:30:00.000Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Ludwig_Ingwer_Nommensen"
+      ],
+      "faq": [
+        {
+          "q": "Where did Ludwig Nommensen come from?",
+          "a": "He was born on 6 February 1834 on Nordstrand, a low peninsula on the North Sea coast of Schleswig, then ruled by the king of Denmark. His family was very poor, and as a boy he herded geese and sheep and later worked as an apprentice roofer and a farmhand to help support them. Nothing in those beginnings suggested that he would one day found one of the largest churches in Asia."
+        },
+        {
+          "q": "How did a childhood accident lead him to become a missionary?",
+          "a": "In 1846, when he was twelve, a horse and cart crushed his legs and he was not expected to walk again. Bedridden, he read Jesus' promise in John's Gospel, \"If you ask anything in my name, I will do it,\" and asked his mother whether it was true. She told him it was true, because it was God's word. He prayed to be healed and vowed that if he walked again he would take the gospel to people who had never heard it. By about sixteen he was walking."
+        },
+        {
+          "q": "When did he reach Sumatra?",
+          "a": "After training at the Rhenish Missionary Society's seminary in Barmen and being ordained on 13 October 1861, he sailed from Amsterdam on Christmas Eve 1861 aboard the Pertinax. After 142 days at sea he landed at Padang in May 1862. He learned Batak and Malay in Barus and worked at Sipirok before the Dutch authorities let him go inland. On 11 November 1863 he reached Tarutung in the Silindung valley."
+        },
+        {
+          "q": "Why was the Batak mission considered so dangerous?",
+          "a": "In 1834, the year Nommensen was born, two American missionaries, Henry Lyman and Samuel Munson, were killed in the Batak highlands, and for a generation the Batak were thought unreachable. When Nommensen arrived in Silindung he was threatened by chiefs, and there were attempts on his life. He answered with patience and kindness, famously covering with his own blankets the chiefs who had come to wear him out by demanding hospitality night after night."
+        },
+        {
+          "q": "What prayer is he remembered for?",
+          "a": "On the hill of Siatas Barita above the Silindung valley he prayed that, living or dying, he might stay among the Batak people to spread God's Word and Kingdom. The prayer is carved on his memorial near the Salib Kasih, the great cross that now stands on that hill, and it describes the rest of his life: he stayed in the Batak lands for fifty-six years and died there."
+        },
+        {
+          "q": "When were the first Batak Christians baptised?",
+          "a": "Nommensen founded a village for believers called Huta Dame, \"village of peace,\" with the protection of Raja Pontas Lumbantobing, and on 27 August 1865 he baptised his first Batak converts, Raja Pontas and his family among them. Becoming a Christian could cost a Batak his clan standing and inheritance, so many early converts moved in with the missionary. In 1873 Pontas gave land at Pearaja where Nommensen built a church, school and house; it is still the headquarters of the Batak church."
+        },
+        {
+          "q": "What did he translate into Batak?",
+          "a": "He mastered the Toba Batak language and translated Luther's Small Catechism in 1874 and the whole New Testament by 1878, and published Bible stories for schools. He planned a people's church led by Batak elders, Batak teacher-preachers in every village and trained Batak pastors, and as Ephorus of the mission from 1881 he gave it a constitution on those lines."
+        },
+        {
+          "q": "Is there anything controversial in his story?",
+          "a": "Yes. In 1878, during the first Toba war between the Dutch and the Batak king Si Singamangaraja XII, Nommensen accompanied the colonial troops as an interpreter and guide. He said he went to save lives and spare villages from punishment, but many Batak and many historians have questioned his role, and it still divides opinion. An honest account of his life includes it alongside the great good he did."
+        },
+        {
+          "q": "What sorrows did he carry?",
+          "a": "His first two children died as babies in the highlands. His first wife, Margarethe, died in Germany in 1887 before he could reach her. His second wife, Christine, died in 1909. His son Christian was murdered in Sumatra in 1901, and another son died during the First World War. Through all of it he kept preaching, visiting the sick and training the young leaders who would succeed him, and in 1890 he moved further north to Sigumpar on Lake Toba to be among the newest congregations."
+        },
+        {
+          "q": "What did he leave behind?",
+          "a": "He died at Sigumpar on 23 May 1918, aged eighty-four. The church then counted about 180,000 members, more than five hundred congregations, 788 teacher-preachers and 34 Batak pastors. It is today the Huria Kristen Batak Protestan (HKBP), with millions of members, and a university in Medan bears his name. The historian Stephen Neill called him one of the most powerful missionaries of whom we have record anywhere."
+        }
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "kyai-sadrach",
+      "name": "Kyai Sadrach",
+      "bio": "Kyai Sadrach Surapranata (c. 1835–1924) was a Javanese evangelist who led one of the first great movements of Javanese people to Christ. Born Radin and trained in a pesantren, he was brought to faith through the Javanese evangelist Tunggul Wulung and baptised in Batavia in 1867. From Karangjasa near Purworejo he built a community of \"free Christians\" who worshipped in a Javanese way, independent of the colonial church. Some twenty thousand were baptised through his movement, which became one of the roots of the Javanese churches of Central Java.",
+      "tagline": "",
+      "bio_html": "<p>In the village of Karangjasa, in the hills south of Purworejo in Central Java, there once stood a house of worship that a passing traveller might have taken for a mosque. It had the shape of a Javanese prayer house. A bamboo drum, a <em>kentongan</em>, called people to gather. Where a church in Europe would have shown a cross, its sign was a <em>cakra</em>, the wheel-weapon of Javanese tradition. Inside, men and women in Javanese dress sat on mats and recited, in their own language, the Apostles' Creed, the Lord's Prayer and the Ten Commandments. Their leader was a former Muslim student called Kyai Sadrach, and by the end of his long life some twenty thousand Javanese had been baptised through the movement he led.</p> <p>He left no books, no letters to speak of, and hardly a sentence that we can be sure he said. What he left was a people. He was one of the first Javanese to show that a Javanese could follow Jesus Christ without ceasing to be Javanese, and that the gospel did not have to arrive dressed as a Dutchman.</p> <h2>Radin of the north coast</h2> <p>He was born around 1835, on the north coast of Java in the region of Jepara and Demak, and given the name Radin. His parents were poor farmers. As a boy he was taken in by a better-off Muslim family and raised in the Islam of Java, which mixed the mosque and the Qur'an with older Javanese ways of mysticism and inner knowledge, the <em>ngelmu</em> that teachers handed on to their disciples. At about seventeen he went east to study at a <em>pesantren</em>, an Islamic boarding school, at Jombang in East Java, and took the name Radin Abas.</p> <p>Jombang lies close to Mojowarno, one of the first Christian villages in East Java. During a holiday there the young student heard the Dutch missionary Jellesma teaching, and for the first time he met the Christian faith. It unsettled him. He began to search.</p> <p>The man who brought him to Christ was another Javanese: Kyai Ibrahim Tunggul Wulung, a wandering teacher from Bondo near Jepara, who had become a Christian himself and preached the gospel in the Javanese way, as a teacher of true <em>ngelmu</em>. Tunggul Wulung took the young man under his wing and brought him to Batavia, the colonial capital, to study with F. L. Anthing, a Dutch lawyer and lay evangelist who was training Javanese preachers to carry the gospel to their own people.</p> <p>On 14 April 1867, in the Zion Church in Batavia, Radin was baptised. He took the name Sadrach, the Shadrach of the book of Daniel, the young man who was thrown into the fiery furnace for refusing to bow to the king's image and found the Son of God walking with him in the fire. It was a fitting name for what lay ahead.</p> <h2>Karangjasa</h2> <p>In 1869 Sadrach went to Purworejo in Central Java, where he worked with the Stevens-Philips family, Christians who held meetings for Javanese in their home. He began to preach in the surrounding villages, and Javanese who had never listened to a European missionary listened to him. In 1870 he moved to Karangjasa, a village about twenty-five kilometres south of Purworejo, and made it his home and the centre of his work.</p> <p>He preached as a Javanese teacher would. Respected Muslim and mystical teachers were often challenged to public debates about the true knowledge of God, contests that could last for days in front of their followers. Sadrach took up those challenges, and he won many of them, and when he did, the teacher he had answered sometimes came over to Christ together with his disciples. Whole groups of families were baptised at once. Between 1871 and 1873 more than six hundred people were baptised, and by 1873 the community numbered close to two and a half thousand, gathered in five churches around Karangjasa.</p> <p>To understand why so many listened, it helps to see the world they lived in. In the villages of Java, religion was not only a matter of rules and rituals but of <em>ngelmu</em>, a deep, inward knowledge of God and of life that a seeker received from a teacher, often after long discipline. People moved from teacher to teacher looking for the true knowledge. Sadrach and Tunggul Wulung before him met them there. They did not ask the Javanese to stop seeking. They told them that the true knowledge they were seeking had a name and a face, that it was found in Jesus Christ, and that it was not earned by secret disciplines but given by grace. Their simple statements of faith, the Creed, the Lord's Prayer and the Commandments, were learned by heart in the way a disciple learns the sayings of his teacher.</p> <aside class=\"prayer\"><p>The believers around Tunggul Wulung, Anthing and Sadrach prayed in the name of the Father, the Son and the Holy Spirit over the sick and over the dangers of everyday village life, asking God to protect them from harm. Prayer to the triune God took the place of the charms and offerings they had once trusted.</p></aside> <p>The community called itself <em>Golongane Wong Kristen Kang Mardika</em>, \"the group of free Christians.\" They meant free in two senses: free to be Christian in a Javanese way, and free of the colonial church and the colonial government. They kept many Javanese customs, including circumcision and some of the communal meals of village life, while rejecting the feasts tied to other faiths. They did not wear European clothes or adopt European manners. Their leaders were called <em>imam</em>. In time Sadrach took the honoured name Surapranata.</p> <h2>Free, and suspected</h2> <p>All of this alarmed the Dutch. Missionaries complained that Sadrach's teaching mixed the gospel with Javanese mysticism, that his people looked to him more than to Christ, and that he, an unordained Javanese, had no right to lead a church. Colonial officials saw a fast-growing movement under a charismatic Javanese leader and feared it might turn political. Some of his followers did speak of Christ as the <em>Ratu Adil</em>, the Just King of Javanese hope, and the authorities did not like the sound of it.</p> <p>In 1882 Sadrach was arrested, accused of encouraging his people to resist the government's smallpox vaccination. He spent three weeks in prison in Kutoarjo and three months under house arrest before he was released for lack of evidence. His supporters have always believed the charge was a pretext.</p> <p>Through these years he still longed for fellowship with the wider church. Because he was not ordained, he could not himself baptise or celebrate the Lord's Supper, and he asked the Dutch missionaries to come and serve his congregations. One of them, Jacob Wilhelm, became his friend and worked alongside him, and for a time baptism and communion were given freely again. A photograph of the two men sitting side by side, as equals, caused a scandal among the missionaries when it was published. A European sitting level with a Javanese was not, to many of them, how things were done.</p> <p>Sadrach also cared for the minds of his people. In 1883 he opened his first school, and over the years the community ran nine. At Karangjasa thirty children were learning, five of them girls.</p> <h2>Standing alone</h2> <p>The break came in 1893. The Dutch mission refused to recognise Sadrach as a minister and pressed his congregations to come under its own missionaries. His people were made to choose. Out of more than six thousand members, about 150 chose the mission. The rest stayed with Sadrach. From then on he cut his ties with the Dutch missionaries altogether.</p> <p>In 1899 he was ordained at last, by the Apostolic Church, which recognised him as an apostle for Java, and the free Christians no longer depended on anyone else for the sacraments. He was by then in his sixties. He went on leading, teaching and baptising for another quarter of a century.</p> <p>Kyai Sadrach Surapranata died in Karangjasa, in the district of Purworejo, on 14 November 1924, at about the age of ninety. Some twenty thousand people had been baptised in his movement since its beginning.</p> <h2>A Javanese church</h2> <p>After his death the community he had held together weakened and divided. Many of its congregations later joined the Javanese churches that grew out of the Dutch Reformed missions, and especially the Gereja Kristen Jawa, the Javanese Christian Church, so that the free Christians of Karangjasa are among the roots of churches that still worship in Central Java today. His grave at Karangjasa is still visited.</p> <p>For a long time the missionaries' suspicion shaped how he was remembered. More recent historians, many of them Indonesian, have looked again and found a man who preached Christ, taught the Creed and the Commandments, prayed in the name of the Trinity, and insisted that Javanese believers should not have to become foreigners to belong to Christ. The questions he raised, about what it means for the gospel to take flesh in a culture and who has the right to lead a church, are still being asked across Indonesia. Like the young man whose name he took, he walked through his share of fire, and he was not alone in it.</p>",
+      "photo_url": "",
+      "birth_year": 1835,
+      "death_year": 1924,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-15T00:30:00.000Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Kyai_Sadrach"
+      ],
+      "faq": [
+        {
+          "q": "Who was Kyai Sadrach before he became a Christian?",
+          "a": "He was born around 1835 on the north coast of Java, in the region of Jepara and Demak, and named Radin. The son of poor farmers, he was raised by a better-off Muslim family in the Islam of Java, with its tradition of ngelmu, the inward knowledge of God passed from teacher to disciple. At about seventeen he went to study at a pesantren, an Islamic boarding school, at Jombang in East Java, where he took the name Radin Abas."
+        },
+        {
+          "q": "How did he first meet the Christian faith?",
+          "a": "Jombang is close to Mojowarno, one of the first Christian villages in East Java. During a holiday there the young student heard the Dutch missionary Jellesma teaching, and the encounter unsettled him and set him searching. The man who led him to Christ, though, was a fellow Javanese: Kyai Ibrahim Tunggul Wulung of Bondo near Jepara, a Christian teacher who preached the gospel in the Javanese way."
+        },
+        {
+          "q": "When and where was he baptised?",
+          "a": "Tunggul Wulung brought him to Batavia to study with F. L. Anthing, a Dutch lawyer and lay evangelist who trained Javanese preachers. On 14 April 1867, in the Zion Church in Batavia, he was baptised and took the name Sadrach, after the Shadrach of the book of Daniel, who refused to bow to the king's idol and was thrown into the fiery furnace."
+        },
+        {
+          "q": "What was Karangjasa?",
+          "a": "Karangjasa is a village about twenty-five kilometres south of Purworejo in Central Java. After working with the Stevens-Philips family in Purworejo from 1869, Sadrach moved there in 1870 and made it the centre of his ministry. Its house of worship looked like a Javanese prayer house, with a bamboo drum to call people together and a cakra rather than a cross as its sign."
+        },
+        {
+          "q": "How did he win so many Javanese to Christ?",
+          "a": "He preached as a Javanese teacher, meeting people in their search for the true ngelmu and telling them that the knowledge they sought was found in Jesus Christ and given by grace. He took up the public debates with Muslim and mystical teachers that were part of Javanese religious life, and when he won, teachers sometimes came to Christ with their disciples. Between 1871 and 1873 more than six hundred people were baptised, and the community grew to nearly 2,500 in five churches."
+        },
+        {
+          "q": "What does \"Kristen Kang Mardika\" mean?",
+          "a": "His followers called themselves Golongane Wong Kristen Kang Mardika, \"the group of free Christians.\" They meant free to follow Christ as Javanese, keeping customs such as circumcision and communal meals while rejecting feasts tied to other faiths, and free from the colonial church and government. They wore Javanese dress, called their leaders imam, and learned the Apostles' Creed, the Lord's Prayer and the Ten Commandments by heart."
+        },
+        {
+          "q": "Why was he arrested?",
+          "a": "The Dutch authorities and many missionaries were suspicious of a fast-growing movement led by an unordained Javanese. In 1882 Sadrach was accused of encouraging his people to resist the government's smallpox vaccination. He spent three weeks in prison in Kutoarjo and three months under house arrest, and was released for lack of evidence. His supporters have always believed the charge was a pretext."
+        },
+        {
+          "q": "What was his relationship with the Dutch missionaries?",
+          "a": "He wanted fellowship with them and, because he was not ordained, asked them to baptise and give communion in his congregations. The missionary Jacob Wilhelm became his friend and worked alongside him, and a published photograph of the two seated side by side as equals caused a scandal. In 1893 the mission refused to recognise him and pressed his congregations to choose; of more than six thousand members only about 150 left him, and he broke with the Dutch mission."
+        },
+        {
+          "q": "Was he ever ordained?",
+          "a": "Yes. In 1899 he was ordained by the Apostolic Church, which recognised him as an apostle for Java, so that his congregations no longer depended on others for the sacraments. He led the community for another twenty-five years, and also opened schools for its children from 1883, nine in all."
+        },
+        {
+          "q": "What is his legacy?",
+          "a": "He died in Karangjasa on 14 November 1924. Some twenty thousand people had been baptised through his movement. Many of its congregations later joined the Javanese churches, especially the Gereja Kristen Jawa, so that his free Christians are among the roots of churches still worshipping in Central Java. Indonesian historians now see him as a pioneer of a gospel that takes flesh in Javanese culture without ceasing to be the gospel of Christ."
+        }
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "john-sung",
+      "name": "John Sung",
+      "bio": "John Sung (Song Shangjie, 1901–1944) was a Chinese evangelist whose revival preaching swept China and Southeast Asia in the 1930s. A pastor's son from Fujian with a doctorate in chemistry from Ohio State, he was converted in New York in 1927, survived 193 days in a psychiatric hospital by reading the Bible forty times, and threw his diplomas into the sea on the way home. His campaigns in Singapore, Malaya, Thailand and the Dutch East Indies left behind evangelistic bands and churches that remember him still. He died in Beijing aged forty-two.",
+      "tagline": "",
+      "bio_html": "<p>In the meetings, the song came round again and again, about every five minutes: a simple chorus called \"Come Home,\" sung in Malay by crowds in Surabaya and Batavia, in Ambon and across the islands of the Dutch East Indies in the last years before the war. At the front stood a thin Chinese preacher in a plain gown, sometimes pacing, sometimes sitting because of the pain in his body, drawing on a blackboard, fanning a little coal stove to show how the Holy Spirit makes a cold heart burn. His name was John Sung, and for a few short years at the end of the 1930s he was the most talked-about evangelist in Asia.</p> <p>He had a doctorate in chemistry and had once been told he was mad. He spent himself so completely that he was dead at forty-two. Across Southeast Asia there are churches, and families, whose faith began in one of his meetings.</p> <h2>A pastor's son from Hinghwa</h2> <p>Song Shangjie, known to the world as John Sung, was born on 27 September 1901 in Hinghwa, now Putian, in Fujian province on the south-east coast of China. His father was a pastor of the Methodist church there. On Good Friday, 9 April 1909, when John was seven, a revival broke out in his father's church during a sermon by a local pastor, and the boy never forgot it. As he grew, he helped his father and often preached himself, and as a boy he was already known as the little pastor.</p> <p>He was very bright and very ambitious. In 1920 he went to the United States to study, first at Ohio Wesleyan University and then at Ohio State University, where he raced through to a doctorate in chemistry. It was a remarkable achievement for a young man from a poor Chinese parsonage, and offers came to him of a scientific career in America. Instead, in 1926, he enrolled at Union Theological Seminary in New York to study religion.</p> <h2>A spiritual birthday in a dark year</h2> <p>Union in those years was a centre of liberal theology, and Sung, who had come with an honest hunger for God, found his faith unravelling instead of deepening. He read widely in other religions and grew more confused and more miserable. He was searching for peace he could not find. Early in 1927, after hearing a young evangelist preach the plain gospel in New York, he was brought face to face with his own sin and with the cross of Christ.</p> <aside class=\"prayer\"><p>On 10 February 1927, alone in prayer, Sung confessed his sins before God, and he later said he saw the Lord Jesus bearing them on the cross. Peace flooded him. He felt himself filled with the Holy Spirit, and he rose from his knees a different man.</p></aside> <blockquote><p>This was my spiritual birthday!</p><cite>— John Sung, on 10 February 1927</cite></blockquote> <p>His new zeal was too much for the seminary. He began preaching to his fellow students and speaking openly against the unbelief he heard in the lectures. The seminary's president had him committed to a psychiatric hospital. He was kept there for 193 days. It could have broken him. Instead he used the time as a school of the Spirit, reading through the whole Bible forty times, slowly and with prayer, until the Scriptures were in his bones. He was eventually released, and late in 1927 he sailed for home.</p> <p>On the voyage back to China he did something that summed up the turn his life had taken. He threw his academic medals and diplomas into the sea, keeping only his doctoral certificate to show to his father. From now on, he said in effect, he would know nothing but Christ.</p> <h2>Preaching across China</h2> <p>Back in China he began to preach, first in his home district and then further and further afield. He was not polished. He was blunt, sometimes rude, often funny, always intense. He named sin specifically, the sins of church members and church leaders as well as of the world, and called on people to come to the front, confess and make things right. He sang constantly and taught simple songs that people carried home. He used vivid object lessons: a stove to show the fire of the Spirit, a flashlight stuffed with papers labelled with sins that could not shine until they were taken out.</p> <p>Behind the drama was the Bible he had read forty times in the asylum. His sermons were long, and they were full of Scripture, taken story by story and chapter by chapter, with the whole meeting turning pages together. He wanted people to go home not only moved but taught, able to open the Book for themselves and find Christ there. The songs did the same work: short, cheerful, full of Bible words, easy to remember on the walk home and to sing at work the next day. Long after the preacher had moved on, the songs stayed in the villages and the streets, and carried his message with them.</p> <p>In 1931 he joined Andrew Gih and others to form the Bethel Worldwide Evangelistic Band, based at the Bethel mission in Shanghai, and travelled thousands of miles with them before going on alone. Crowds came by the thousand. People confessed their sins publicly, paid back stolen money, gave up opium and idols. Many sick people were prayed for and were healed, though Sung never put healing at the centre and always pointed beyond it to the gospel.</p> <p>Faith, for him, was never a theory. He defined it as watching God work while on your knees. Before and after every campaign he prayed for long hours, and his diaries, discovered and translated long after his death, show a man of tender conscience who examined himself daily and repented daily, pursuing holiness with the same intensity he brought to the pulpit.</p> <h2>To the Indies</h2> <p>From 1935 Sung's ministry spread beyond China to the Chinese communities of Southeast Asia: Manila, Singapore, Malaya, Thailand and the Dutch East Indies, which he visited on several journeys between 1935 and 1940. His visa for Batavia was delayed for six months. When he finally came, the Chinese church on the Prinsenlaan was far too small for the crowds, and the meetings moved to the larger Portuguese church. In Surabaya, where he was first invited by the Pentecostal Christians of the city, a Dutch missionary woman who came sceptical went away an admirer, and described the blackboard cartoons of the lost sheep, the stove and the flashlight. His messages in Mandarin were translated into Malay and other languages as he spoke.</p> <aside class=\"prayer answered\"><p>On the island of Ambon, a missionary couple prayed for about six months that John Sung would come. He came, though local church leaders were suspicious and he received threatening letters. On the third day he stopped and rebuked the congregation for their hard hearts, and one observer wrote that the meeting came to life there and then. A Protestant minister paid for a large palm-thatched hall, and about four thousand people came to the last meeting.</p></aside> <p>He did not leave converts on their own. Everywhere he went he organised the new believers into small evangelistic bands, usually of three, who were to meet, pray, study the Bible and go out preaching every week. Many of those bands outlasted him, carried on through the hard years of the Japanese occupation, and became the seed of congregations, Bible schools and lifelong ministries. Indonesian Chinese churches in particular remember the songs he taught and the bands he started.</p> <h2>Burning out for Christ</h2> <p>The pace was punishing. He often preached three times a day for weeks on end, travelled constantly and gave himself no rest. He had long-standing illness in his body and sometimes preached sitting down, or even lying down, when he could no longer stand. His family paid a price too: his wife, Yu Jinhua, and their children saw him only rarely. He knew the cost, and did not pretend it was easy.</p> <blockquote><p>Without great tribulation, there is no great illumination.</p><cite>— John Sung</cite></blockquote> <p>He also saw further than many missionaries of his day. He warned the Chinese churches that they must learn to stand on their own feet and support their own work, because one day the money from the West would stop. The war proved him right.</p> <p>From about 1940 his health failed completely, and he spent his last years confined, in great pain, in Beijing. He died there of tuberculosis on 18 August 1944, at the age of forty-two. He had preached for barely thirteen years.</p> <h2>A short life, a long harvest</h2> <p>John Sung was not a gentle man, and he could be hard on those who worked with him. But he was utterly honest about sin, utterly sure of the cross, and utterly given to the work of calling people home to God. Tens of thousands, perhaps far more, professed faith through his preaching in China and Southeast Asia. Many of the next generation of pastors, evangelists and church leaders in Singapore, Malaysia, Taiwan, the Philippines and Indonesia traced their call to one of his meetings.</p> <p>The chorus he taught still says it best. The Father is waiting. The door is open. Come home.</p>",
+      "photo_url": "",
+      "birth_year": 1901,
+      "death_year": 1944,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-15T00:30:00.000Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/John_Sung"
+      ],
+      "faq": [
+        {
+          "q": "Where did John Sung grow up?",
+          "a": "He was born Song Shangjie on 27 September 1901 in Hinghwa, now Putian, in Fujian province, China, where his father was a Methodist pastor. On Good Friday, 9 April 1909, when he was seven, revival broke out in his father's church, and he never forgot it. As a boy he helped his father and preached so often that he was known as the little pastor."
+        },
+        {
+          "q": "What did he study in America?",
+          "a": "In 1920 he went to the United States and studied at Ohio Wesleyan University and then Ohio State University, where he earned a doctorate in chemistry in a remarkably short time. Instead of taking up a scientific career, in 1926 he enrolled at Union Theological Seminary in New York to study religion."
+        },
+        {
+          "q": "How was he converted?",
+          "a": "At Union, liberal teaching left him confused and miserable, and he searched without finding peace. Early in 1927, after hearing a young evangelist preach the plain gospel, he faced his own sin and the cross of Christ. On 10 February 1927, alone in prayer, he confessed his sins and was filled with peace and with the Holy Spirit. \"This was my spiritual birthday!\" he said of that day."
+        },
+        {
+          "q": "Why was he put in a psychiatric hospital?",
+          "a": "His new zeal, his preaching to fellow students and his open opposition to the unbelief taught in the seminary alarmed its president, who had him committed to a psychiatric hospital. He was held for 193 days. He used the time to read the whole Bible forty times, and came out with the Scriptures in his bones."
+        },
+        {
+          "q": "What did he do with his diplomas?",
+          "a": "On the voyage home to China late in 1927 he threw his academic medals and diplomas into the sea, keeping only his doctoral certificate to show his father. It was a sign that from then on he would give himself to nothing but preaching Christ."
+        },
+        {
+          "q": "What was his preaching like?",
+          "a": "Blunt, intense, often funny and full of Scripture. He named sins specifically, including those of church members and leaders, and called people to confess and make restitution. He used object lessons such as a stove to show the fire of the Holy Spirit and a flashlight stuffed with papers labelled with sins, taught simple songs that people carried home, and had whole congregations turning the pages of their Bibles with him."
+        },
+        {
+          "q": "What was the Bethel Worldwide Evangelistic Band?",
+          "a": "In 1931 Sung joined Andrew Gih and others in Shanghai to form the Bethel Worldwide Evangelistic Band, which travelled thousands of miles across China holding revival meetings. Wherever he preached, Sung also organised new believers into small evangelistic bands, usually of three, to meet, pray, study the Bible and preach every week, and many of those bands outlasted him."
+        },
+        {
+          "q": "When did he visit Indonesia?",
+          "a": "Between 1935 and 1940 he made several journeys to Southeast Asia, including the Dutch East Indies. In Batavia the crowds outgrew the Chinese church and moved to the larger Portuguese church; in Surabaya he drew blackboard cartoons of the lost sheep; and crowds sang his chorus \"Come Home\" in Malay. On Ambon, where a missionary couple had prayed for six months for his coming, about four thousand people came to his last meeting."
+        },
+        {
+          "q": "How did he understand faith and suffering?",
+          "a": "He defined faith as watching God work while on your knees, and he prayed for long hours before and after every campaign. His diaries show daily self-examination and repentance. He spoke candidly about the cost of his calling: \"Without great tribulation, there is no great illumination.\" He also warned the Chinese churches that Western money would one day stop and that they must learn to support themselves."
+        },
+        {
+          "q": "How did he die, and what did he leave?",
+          "a": "Worn out by constant travel and preaching, and long ill, he spent his last years confined in Beijing and died there of tuberculosis on 18 August 1944, aged forty-two, leaving his wife Yu Jinhua and their children. In about thirteen years of preaching he saw tens of thousands profess faith, and many pastors and church leaders across China and Southeast Asia, including Indonesia, traced their calling to his meetings."
+        }
+      ]
+    }
   }
 ]

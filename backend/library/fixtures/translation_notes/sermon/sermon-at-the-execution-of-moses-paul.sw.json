@@ -1,0 +1,329 @@
+{
+    "kind": "sermon",
+    "slug": "sermon-at-the-execution-of-moses-paul",
+    "language": "sw",
+    "job_issue": 11955,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Romans 6:23",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 4
+        },
+        {
+            "reference": "2 Peter 3:11",
+            "status": "self_rendered",
+            "block_index": 5
+        },
+        {
+            "reference": "Proverbs 27:1",
+            "status": "self_rendered",
+            "block_index": 5
+        },
+        {
+            "reference": "John 1:11",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 7
+        },
+        {
+            "reference": "1 John 3:4b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 12
+        },
+        {
+            "reference": "Luke 19:10",
+            "status": "self_rendered",
+            "block_index": 14
+        },
+        {
+            "reference": "Psalm 14:1",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 18
+        },
+        {
+            "reference": "James 3:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 18
+        },
+        {
+            "reference": "Isaiah 5:20",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 18
+        },
+        {
+            "reference": "John 3:19-20",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 18
+        },
+        {
+            "reference": "Psalm 36:1b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 18
+        },
+        {
+            "reference": "Psalm 58:4-5",
+            "status": "self_rendered",
+            "block_index": 19
+        },
+        {
+            "reference": "Revelation 3:17b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 19
+        },
+        {
+            "reference": "Philippians 3:19",
+            "status": "self_rendered",
+            "block_index": 19
+        },
+        {
+            "reference": "Psalm 58:3",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 20
+        },
+        {
+            "reference": "Job 11:12",
+            "status": "self_rendered",
+            "block_index": 20
+        },
+        {
+            "reference": "John 6:70b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 20
+        },
+        {
+            "reference": "John 8:44a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 20
+        },
+        {
+            "reference": "Romans 5:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 24
+        },
+        {
+            "reference": "Genesis 3:17b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 24
+        },
+        {
+            "reference": "Genesis 2:16-17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 26
+        },
+        {
+            "reference": "Ephesians 2:1",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 26
+        },
+        {
+            "reference": "Deuteronomy 32:29",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 27
+        },
+        {
+            "reference": "Psalm 103:16",
+            "status": "self_rendered",
+            "block_index": 28
+        },
+        {
+            "reference": "Mark 9:48",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 29
+        },
+        {
+            "reference": "Revelation 14:11a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 29
+        },
+        {
+            "reference": "Galatians 2:20a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 34
+        },
+        {
+            "reference": "1 John 4:16b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 34
+        },
+        {
+            "reference": "2 Corinthians 12:15",
+            "status": "self_rendered",
+            "block_index": 35
+        },
+        {
+            "reference": "Acts 20:24",
+            "status": "self_rendered",
+            "block_index": 35
+        },
+        {
+            "reference": "Genesis 32:10a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 38
+        },
+        {
+            "reference": "John 3:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 38
+        },
+        {
+            "reference": "Ephesians 2:8",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 38
+        },
+        {
+            "reference": "Genesis 2:23",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 42
+        },
+        {
+            "reference": "Numbers 32:23b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 42
+        },
+        {
+            "reference": "Genesis 9:6a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 42
+        },
+        {
+            "reference": "Revelation 19:16",
+            "status": "self_rendered",
+            "block_index": 44
+        },
+        {
+            "reference": "Matthew 11:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 44
+        },
+        {
+            "reference": "Matthew 17:5b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 44
+        },
+        {
+            "reference": "Isaiah 53:3a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 44
+        },
+        {
+            "reference": "Luke 23:34a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 44
+        },
+        {
+            "reference": "2 Corinthians 6:2b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 44
+        },
+        {
+            "reference": "Acts 16:31",
+            "status": "self_rendered",
+            "block_index": 44
+        },
+        {
+            "reference": "Hebrews 6:18",
+            "status": "self_rendered",
+            "block_index": 44
+        },
+        {
+            "reference": "Matthew 8:11",
+            "status": "self_rendered",
+            "block_index": 44
+        },
+        {
+            "reference": "Acts 20:27",
+            "status": "self_rendered",
+            "block_index": 47
+        },
+        {
+            "reference": "1 John 3:8",
+            "status": "self_rendered",
+            "block_index": 47
+        },
+        {
+            "reference": "Song of Solomon 6:10",
+            "status": "self_rendered",
+            "block_index": 47
+        },
+        {
+            "reference": "Isaiah 58:1",
+            "status": "self_rendered",
+            "block_index": 47
+        },
+        {
+            "reference": "Ephesians 6:10-18",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 47
+        },
+        {
+            "reference": "Isaiah 5:22",
+            "status": "self_rendered",
+            "block_index": 50
+        },
+        {
+            "reference": "Psalm 94:8b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 54
+        },
+        {
+            "reference": "Habakkuk 2:15",
+            "status": "self_rendered",
+            "block_index": 55
+        },
+        {
+            "reference": "1 Corinthians 6:10",
+            "status": "self_rendered",
+            "block_index": 56
+        },
+        {
+            "reference": "Acts 16:31a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+            "block_index": 57
+        },
+        {
+            "reference": "Hebrews 12:1",
+            "status": "self_rendered",
+            "block_index": 57
+        },
+        {
+            "reference": "1 Corinthians 15:34",
+            "status": "self_rendered",
+            "block_index": 57
+        }
+    ]
+}

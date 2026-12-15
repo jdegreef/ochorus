@@ -65,7 +65,9 @@ export const TOPIC_META: Record<string, { accent: string; emblem: EmblemName }> 
 	'men-of-valour': { accent: '#a5552f', emblem: 'sword-and-shield' }, // quit you like men
 	'for-teens': { accent: '#62a730', emblem: 'rooted-sapling' }, // like a tree planted by water
 	'soar-like-the-eagle': { accent: '#b0741f', emblem: 'eagles-wings' }, // mount up with wings as eagles
-	'for-young-readers': { accent: '#3f8fd0', emblem: 'guiding-star' } // the journey home under a guiding light
+	'for-young-readers': { accent: '#3f8fd0', emblem: 'guiding-star' }, // the journey home under a guiding light
+	humility: { accent: '#8a6a4f', emblem: 'basin-and-towel' }, // he took a towel, and girded himself (John 13)
+	'suffering-and-hard-times': { accent: '#5b7a9a', emblem: 'rain-and-rainbow' } // the bow in the cloud
 };
 
 /** Per-plan visual identity: accent hue + emblem (same shape as TOPIC_META). */

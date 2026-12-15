@@ -59,6 +59,9 @@
   "an-all-round-ministry": {
    "space-before-punct": 2
   },
+  "an-easter-sermon-at-the-communion": {
+   "word-fusion": 4
+  },
   "are-you-forgiven": {
    "orphan-close-quote": 2
   },
@@ -80,6 +83,9 @@
   "blessed-trust": {
    "space-before-punct": 2
   },
+  "blind-bartimeus": {
+   "lost-paragraphing": 1
+  },
   "bondage-of-the-will": {
    "orphan-close-quote": 2
   },
@@ -97,6 +103,9 @@
   },
   "christ-precious-to-believers": {
    "space-before-punct": 1
+  },
+  "christ-revealing-the-father": {
+   "space-before-punct": 3
   },
   "christ-the-healer": {
    "orphan-close-quote": 3
@@ -134,9 +143,15 @@
   "continual-sunshine": {
    "space-before-punct": 2
   },
+  "curiosity-a-temptation-to-sin": {
+   "space-before-punct": 2
+  },
   "daniel": {
    "lost-paragraphing": 3,
    "orphan-close-quote": 1
+  },
+  "deaths-duel": {
+   "lost-paragraphing": 1
   },
   "deuteronomy": {
    "lost-paragraphing": 3,
@@ -231,6 +246,9 @@
   },
   "grace-for-grace-2": {
    "space-before-punct": 6
+  },
+  "heaven-delayed-but-guaranteed": {
+   "space-before-punct": 1
   },
   "heroic-faith": {
    "space-before-punct": 4
@@ -365,6 +383,9 @@
   "messiah-suffering-and-wounded-for-us": {
    "space-before-punct": 7
   },
+  "miracles-no-remedy-for-unbelief": {
+   "space-before-punct": 6
+  },
   "morning-by-morning": {
    "space-before-punct": 1
   },
@@ -424,6 +445,9 @@
   "paradise-lost": {
    "hyphen-space": 1,
    "word-fusion": 1
+  },
+  "peters-love-and-work": {
+   "space-before-punct": 2
   },
   "phantastes": {
    "word-fusion": 1
@@ -526,6 +550,9 @@
   "stepping-stones-2": {
    "space-before-punct": 10
   },
+  "sudden-conversions": {
+   "space-before-punct": 2
+  },
   "susanna-wesley-clarke": {
    "hyphen-space": 1,
    "word-fusion": 1
@@ -594,6 +621,9 @@
   },
   "the-cloud-of-witnesses": {
    "space-before-punct": 12
+  },
+  "the-conqueror-of-the-world": {
+   "space-before-punct": 2
   },
   "the-consolation-of-philosophy": {
    "space-before-punct": 3
@@ -748,6 +778,9 @@
   "the-secret-of-tranquillity": {
    "space-before-punct": 2
   },
+  "the-seven-sayings-of-the-cross": {
+   "word-fusion": 1
+  },
   "the-shepherd-of-hermas": {
    "lost-paragraphing": 6
   },
@@ -770,6 +803,9 @@
   "the-way-to-god": {
    "space-before-punct": 12
   },
+  "the-way-to-the-kingdom": {
+   "orphan-close-quote": 1
+  },
   "the-wearied-christ": {
    "space-before-punct": 2
   },
@@ -782,6 +818,9 @@
   },
   "the-writing-on-gods-hands": {
    "space-before-punct": 2
+  },
+  "thirst-satisfied": {
+   "lost-paragraphing": 1
   },
   "thought-and-action": {
    "lost-paragraphing": 1,
@@ -807,6 +846,9 @@
   },
   "unspoken-sermons": {
    "word-fusion": 1
+  },
+  "vanity-of-human-glory": {
+   "space-before-punct": 8
   },
   "waiting-and-singing": {
    "space-before-punct": 4

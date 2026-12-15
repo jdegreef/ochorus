@@ -1,0 +1,13 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026, third batch): misread letters, fused or split words, stray page marks, running heads and translator footnotes. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "His passion. He could see",
+   "His passion, He could see"
+  ],
+  [
+   "once for all and forever. He had perfected",
+   "once for all and forever, He had perfected"
+  ]
+ ]
+}
