@@ -1,0 +1,49 @@
+{
+ "kind": "bio",
+ "slug": "absalom-jones",
+ "language": "fa",
+ "job_issue": 12049,
+ "note": [
+  "Exodus 3:7, the text of the 1808 sermon, stands in its own quotation marks and is OWB-fa verbatim (the clause through “دیده‌ام”, which in Persian word order includes “در مصر”).",
+  "Jones's “the same, yesterday, and to-day, and for ever” (Hebrews 13:8) and “wise unto salvation” (2 Timothy 3:15) sit inside his own sentences; they are worded with OWB-fa but are not set off as quotations, so they are self-rendered.",
+  "“A burning fiery furnace” (Daniel 3:17), “no respecter of persons” (Acts 10:34, turned to address God), “made of one blood all nations” (Acts 17:26) and “the freemen of the Lord” (1 Corinthians 7:22, plural) are adapted inside the quoted words of Jones and Allen, so they are self-rendered. Jacob crossing with his staff (Genesis 32:10) is an allusion in prose."
+ ],
+ "references": [
+  {
+   "reference": "Hebrews 13:8",
+   "status": "self_rendered",
+   "block_index": 2
+  },
+  {
+   "reference": "Daniel 3:17",
+   "status": "self_rendered",
+   "block_index": 20
+  },
+  {
+   "reference": "Exodus 3:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "Acts 10:34",
+   "status": "self_rendered",
+   "block_index": 31
+  },
+  {
+   "reference": "Acts 17:26",
+   "status": "self_rendered",
+   "block_index": 31
+  },
+  {
+   "reference": "2 Timothy 3:15",
+   "status": "self_rendered",
+   "block_index": 32
+  },
+  {
+   "reference": "1 Corinthians 7:22",
+   "status": "self_rendered",
+   "block_index": 32
+  }
+ ]
+}

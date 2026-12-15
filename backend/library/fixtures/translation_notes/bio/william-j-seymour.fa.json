@@ -1,0 +1,29 @@
+{
+ "kind": "bio",
+ "slug": "william-j-seymour",
+ "language": "fa",
+ "job_issue": 12048,
+ "note": [
+  "Acts 2:4 is cited as Seymour's text, not quoted.",
+  "“The power from on high” (Luke 24:49) is woven into the narrative with OWB-fa's “قدرت … از اعلی”, so it is self-rendered; Seymour's “Make your wants known unto God” (Philippians 4:6) is his own sentence, worded with OWB-fa's “درخواست‌های خود را نزد خدا ببرید”, so it is self-rendered.",
+  "The baptismal formula “in the name of the Father, and of the Son, and of the Holy Ghost” stands in its own quotation marks and is OWB-fa Matthew 28:19b verbatim."
+ ],
+ "references": [
+  {
+   "reference": "Luke 24:49",
+   "status": "self_rendered",
+   "block_index": 8
+  },
+  {
+   "reference": "Philippians 4:6",
+   "status": "self_rendered",
+   "block_index": 22
+  },
+  {
+   "reference": "Matthew 28:19b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  }
+ ]
+}

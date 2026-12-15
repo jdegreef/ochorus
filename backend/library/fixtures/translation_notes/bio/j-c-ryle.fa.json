@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "j-c-ryle",
+ "language": "fa",
+ "job_issue": 12044,
+ "note": [
+  "Ephesians 2:8 is OWB-fa throughout: the reader's slow reading keeps OWB-fa's clauses in OWB's order with the English's pauses (dashes) between them; the gravestone line and the FAQ quotes use OWB-fa pieces of the same verse («به همین فیض و به‌واسطهٔ ایمان نجات یافته‌اید»). OWB-fa's order differs from the KJV's (“through faith” comes before “are ye saved”), so the pauses fall at different words than in the English."
+ ],
+ "references": [
+  {
+   "reference": "Ephesians 2:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  }
+ ]
+}
