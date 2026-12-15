@@ -1533,6 +1533,15 @@ CURATED: dict[str, Artwork] = {
         "follow. The crop keeps the walkers and leaves the signature out.",
         focus=0.25, inset=0.04,
     ),
+    # ── Batch 34 · two more Apostolic Fathers (Lightfoot) ─────────────────────
+    "the-didache": Artwork(
+        "met", 12162, "John Singer Sargent", "Reapers Resting in a Wheat Field", "1885",
+        "Wheat cut and gathered into sheaves: the Didache prays that as the bread once scattered upon the mountains was gathered into one, so the church may be gathered into God's kingdom. (Inness's Wheat Field was the first pick, but he is already on three works.)",
+    ),
+    "the-epistle-of-barnabas": Artwork(
+        "met", 436090, "Charles-François Daubigny", "Landscape with a Sunlit Stream", "ca. 1877",
+        "Trees growing up beside sunlit water: Barnabas reads the tree planted by the streams of waters as the cross and the water of baptism together.",
+    ),
 }
 
 

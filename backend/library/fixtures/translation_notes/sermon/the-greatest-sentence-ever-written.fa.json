@@ -1,0 +1,93 @@
+{
+ "kind": "sermon",
+ "slug": "the-greatest-sentence-ever-written",
+ "language": "fa",
+ "job_issue": 12187,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "1 John 4:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "1 John 4:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 3
+  },
+  {
+   "reference": "Isaiah 55:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Hebrews 12:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "Hebrews 12:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "Isaiah 63:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "1 John 3:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "John 3:16a",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "Torrey breaks the verse with an aside (\"gave what?\") between \"gave\" and \"His only begotten Son\"; OWB puts the verb last (\"...را داد\"), so the split needs a re-ordered wording"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Matthew 27:46b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 22
+  },
+  {
+   "reference": "John 3:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 22
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "Isaiah 53:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Philippians 1:23",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "Cora re-persons Paul in her own dying prayer (\"I shall be glad to depart and to be with Christ\"); rendered as her words, echoing OWB wording"
+  }
+ ]
+}
