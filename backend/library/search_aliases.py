@@ -50,6 +50,7 @@ AUTHOR_ALIASES: dict[str, tuple[str, ...]] = {
     "jerome": ("Eusebius Hieronymus",),
     "julian-of-norwich": ("Mother Julian", "Dame Julian"),
     "kateri-tekakwitha": ("Lily of the Mohawks",),
+    "kathryn-kuhlman": ("Kathryn Johanna Kuhlman",),
     "lottie-moon": ("Charlotte Digges Moon",),
     "pastor-hsi": ("Hsi Sheng-mo",),
     "phillis-wheatley": ("Phillis Wheatley Peters",),

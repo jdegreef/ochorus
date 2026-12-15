@@ -263,10 +263,14 @@ def scope_entry(scope: tuple[str, str], language: str) -> dict | None:
 
     "Exists in this language" is asked of ``_base_querysets`` rather than
     restated, so the chip can never name a shelf the search then finds nothing
-    in — the two answers come from the same filter.
+    in — the two answers come from the same filter. The one narrowing: an
+    author found only by their biography has no works here to search inside.
     """
     kind, slug = scope
-    row = _base_querysets(language)[kind].filter(slug=slug).first()
+    rows = _base_querysets(language)[kind]
+    if kind == "author":
+        rows = rows.filter(_has_works(language))
+    row = rows.filter(slug=slug).first()
     label = _SCOPE_LABEL[kind](row, language) if row else None
     return {"kind": kind, "slug": slug, "label": label} if label else None
 
@@ -311,6 +315,12 @@ def _scoped(qs: dict, scope: tuple[str, str]) -> dict:
     # whichever narrowing happened to be last — searching nothing is the safe
     # failure, and parse_scope already rejects kinds this doesn't know.
     return empty
+
+
+def _has_works(language: str):
+    """An author has a published book or sermon in ``language``."""
+    published = {"author": OuterRef("pk"), "is_published": True, "language": language}
+    return Exists(Book.objects.filter(**published)) | Exists(Sermon.objects.filter(**published))
 
 
 def _base_querysets(language: str, scope: tuple[str, str] | None = None) -> dict:
@@ -365,20 +375,25 @@ def _base_querysets(language: str, scope: tuple[str, str] | None = None) -> dict
                 ).exclude(title="")
             )
         )
-    # Only authors who actually have something published to read in this language,
-    # mirroring the biographies roster (no ghost authors from unpublished drafts).
+    # Only authors who actually have something to read in this language: a
+    # published book or sermon, or a biography a reader of it can read — the
+    # biographies roster's own rule (no ghost authors from unpublished drafts).
+    # A biography-only author (one whose own works are in copyright) is a page
+    # readers search for by name, so the bio counts as much as a book does.
     # Imprints are excluded as the roster excludes them: a house byline is not a
     # person, and its books are still found as books (its shelf is /originals).
-    # Exists() rather than a join + DISTINCT: the join fanned each author out to
-    # one row per book and sermon (~1,600 rows for 148 authors), and DISTINCT
-    # then sorted on every column — the query-time vector included, so each
-    # bio was re-tokenised once per work. That was half a second per keystroke.
-    published = {"author": OuterRef("pk"), "is_published": True, "language": language}
+    # Unlike the roster, a writer withheld from the shelf (list_in_biographies)
+    # is still found by name when their works are here: search leads to the
+    # works too. Exists() rather than a join + DISTINCT: the join fanned each
+    # author out to one row per book and sermon (~1,600 rows for 148 authors),
+    # and DISTINCT then sorted on every column — the query-time vector included,
+    # so each bio was re-tokenised once per work. That was half a second per
+    # keystroke.
     authors = (
         Author.objects.filter(is_imprint=False)
         .filter(
-            Exists(Book.objects.filter(**published))
-            | Exists(Sermon.objects.filter(**published))
+            _has_works(language)
+            | Exists(Author.objects.listed_in_biographies(language).filter(pk=OuterRef("pk")))
         )
         .prefetch_related("translations")
     )
@@ -1852,10 +1867,13 @@ def suggest(q: str, language: str) -> str | None:
         for w in _WORD.findall(s):
             vocab.setdefault(w.lower(), w)
 
+    # The writers whose works are here, plus those known here only by their
+    # biography (a name readers misspell as often as any other).
     names = (
         Author.objects.filter(
             Q(books__is_published=True, books__language=language)
             | Q(sermons__is_published=True, sermons__language=language)
+            | Q(pk__in=Author.objects.listed_in_biographies(language).values("pk"))
         )
         .distinct()
         .values_list("name", flat=True)
