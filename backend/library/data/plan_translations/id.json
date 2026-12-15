@@ -216,5 +216,12 @@
     "note": [
       "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, New Testament 2026-12-15). AI-written."
     ]
+  },
+  "psalms-in-150-days": {
+    "title": "Mazmur dalam 150 Hari",
+    "description": "Satu mazmur sehari selama lima bulan dalam Open Word Bible, disusun baris demi baris: buku doa Alkitab sendiri, berisi pujian dan ratapan, kepercayaan dan ucapan syukur, dari “Berbahagialah orang yang tidak mengikuti nasihat orang fasik” sampai “Biarlah setiap makhluk yang bernapas memuji TUHAN!”",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, Torah and Psalms 2026-12-15): the quotes of Psalm 1:1 and Psalm 150:6 are owb-id's words. AI-written."
+    ]
   }
 }

@@ -26993,6 +26993,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/deuteronomy": {
+			"ground": "ac2fe7c28b7939e0a0bfc545acc7e504736edea0ad16bfe86c33f3f3d6f09cf9",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"id/divine-healing": {
 			"ground": "f21144ba357d0bb75da5253b49951d41d603c43627b42d532337d915e4f319f4",
 			"style": "devotional",
@@ -27089,6 +27104,21 @@
 				417
 			]
 		},
+		"id/exodus": {
+			"ground": "374ea2e6d86f8a5ca4c4ab159a15b3719aad3f66331a07090d02b0297abdb360",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"id/feasting-at-the-table": {
 			"ground": "5f8e8c7cee003816bf183388cc8c6b2c6591f8f34cbeb8d69a1d77d10c29f285",
 			"style": "lettered",
@@ -27164,6 +27194,21 @@
 		},
 		"id/galatians": {
 			"ground": "95ebb98f9a52ea14a4d3158bc283e0374c8360a5e1d39f9aa91d4db7583269f4",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/genesis": {
+			"ground": "165a0c80666e0ae5acdeb7e57d905bf64f10258508b9d795f424edfb7f6081a1",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -27700,6 +27745,21 @@
 				460
 			]
 		},
+		"id/leviticus": {
+			"ground": "e95a800ccf2591dabbb621de4097b36a6237e37f6ed18349bf6f599d5988d00a",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"id/life-and-diary-of-david-brainerd": {
 			"ground": "b32ce56851b3ac5eee477984ff2a3e172b9399076f1209c8ceaf88a6c1e658bd",
 			"style": "enlightenment",
@@ -27895,6 +27955,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/numbers": {
+			"ground": "d9a8db1da6d16cf4794e5d8f74f45035b29ca93a4fa2e0689686a75ad042709d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"id/on-loving-god": {
 			"ground": "2c9fe95b5da1a5a574d21c846e8e18ba4974836a416ef1ce383aceacfb9cc6f3",
@@ -28214,6 +28289,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/psalms": {
+			"ground": "bc8fa046b38f61d7a9e394059a8538a9393a22c809fb3b6983584136a7302b2f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"id/purity-of-heart": {
 			"ground": "0b1063fb228b8068b377624ccf20faf2651716c902e5d0cdcfb68b3f2dd9075d",
