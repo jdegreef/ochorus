@@ -247,11 +247,13 @@ redirect allow-list, the anon key in `app-env/.env`):
 `docs/launch-checklist.md` §2.6. Google on Android additionally needs, in the
 same Google Cloud project as the web client, an **Android** OAuth client for
 package `com.ochorus.app` with the SHA-1 of every key that signs a build you
-test: the debug key (`cd android && ./gradlew signingReport`; the Android APK
-workflow's builds use CI's debug key), the upload key, and Play's app-signing
+test: your own debug key (`cd android && ./gradlew signingReport`), the upload
+key, and Play's app-signing
 key (Play Console → Test and release → App integrity). Without it the sheet
 fails with `[28444] Developer console is not set up correctly`. Then set
-`PUBLIC_GOOGLE_CLIENT_ID` in `app-env/.env`.
+`PUBLIC_GOOGLE_CLIENT_ID` in `app-env/.env`. The Android APK workflow's
+builds cannot sign in with Google yet: each run signs with a fresh debug key,
+so no SHA-1 registered in advance matches it.
 
 ## Home-screen widgets
 
