@@ -1,9 +1,58 @@
 {
+  "brave-for-god-24-true-stories": {
+    "title": "شجاع برای خدا: 24 داستان واقعی",
+    "description": "سه هفته و نیم داستان واقعی برای خوانندگان جوان، هر روز یک داستان: هر چهار کتاب «شجاع برای خدا»، بیست‌وچهار انسان معمولی از سراسر جهان که به خدا توکل کردند و او آنان را شجاع ساخت.",
+    "note": [
+      "Ships with book:brave-for-god, -2, -3, -4 -> fa, which complete this plan's four source books in fa. The title opens with the fa series name. AI-written."
+    ]
+  },
+  "family-devotions-heroes-who-trusted-god": {
+    "title": "عبادت خانوادگی: قهرمانانی که به خدا توکل کردند",
+    "description": "پنج هفته عبادت پنج‌دقیقه‌ای خانوادگی: داستان واقعی سه نفر که در همه چیز به خدا توکل کردند، هر شب یک فصل کوتاه که بلند خوانده می‌شود — جورج مولر و یتیمانش، هادسون تیلور در سفرش به چین، و آماندا اسمیت که در بردگی به دنیا آمد و برای یک جفت کفش دعا کرد. هر فصل با یک دعا و سه پرسش برای گفت‌وگوی با هم تمام می‌شود.",
+    "note": [
+      "Ships with book:the-life-of-trust-children, book:a-retrospect-children and book:amanda-smith-autobiography-children -> fa, which complete this plan's source books in fa. Names as in the fa bios (جورج مولر, هادسون تیلور, آماندا اسمیت). AI-written."
+    ]
+  },
+  "family-devotions-pilgrims-journey": {
+    "title": "عبادت خانوادگی: سفر زائر",
+    "description": "عبادت‌های پنج‌دقیقه‌ای خانوادگی برای کودکان و بزرگ‌ترهایی که با آن‌ها می‌خوانند، برای حدود سه هفته و نیم از شب‌ها. هر شب یک فصل کوتاه را بلند بخوانید: نخست زائرِ بانیان در راه شهر آسمانی، و سپس تصویرهای مزرعه‌ای اسپرجن. هر فصل با یک دعا و سه پرسش برای گفت‌وگوی با هم تمام می‌شود.",
+    "note": [
+      "Ships with book:pilgrims-progress-children and book:talks-to-the-farmer-children -> fa, which complete this plan's two source books in fa. Book names echo the fa titles سیاحت مسیحی (برای کودکان) and گفت‌وگو با کشاورز (برای کودکان); شهر آسمانی and بانیان as in the fa John Bunyan bio. AI-written."
+    ]
+  },
+  "family-devotions-talking-with-god": {
+    "title": "عبادت خانوادگی: گفت‌وگو با خدا در تمام روز",
+    "description": "دوازده شب عبادت پنج‌دقیقه‌ای خانوادگی همراه برادر لارنس، آشپزخانه‌دار دست‌وپاچلفتی‌ای که یاد گرفت در میان دیگ‌ها و تابه‌ها با خدا گفت‌وگو کند. هر شب یک فصل کوتاه را بلند بخوانید: اینکه چگونه درختی عریان در زمستان او را به سوی خدا برد، چگونه هر کاری را از روی محبت به خدا انجام می‌داد، و وقتی اشتباه می‌کرد چه می‌کرد. هر فصل با یک دعا و سه پرسش برای گفت‌وگوی با هم تمام می‌شود.",
+    "note": [
+      "Ships with book:the-practice-of-the-presence-of-god-children -> fa (تمرین حضور خدا (برای کودکان)), this plan's only source book. برادر لارنس as in the fa bio. AI-written."
+    ]
+  },
+  "first-steps-for-teens": {
+    "title": "گام‌های نخست: ایمان برای نوجوانان",
+    "description": "نخستین سفر همراه عیسی، برای خوانندگان نوجوان. چارلز اسپرجن کنار دروازه از شما استقبال می‌کند و ساده‌ترین کمک را به هر کسی می‌دهد که راه مسیح را می‌جوید؛ سپس داستان‌های واقعی مردان و زنانی که همه چیز را به او دادند نشان می‌دهد آن زندگی چه می‌شود — دو کتاب کوتاه در حدود سه هفته.",
+    "note": [
+      "Ships with book:around-the-wicket-gate and book:men-and-women-who-gave-everything-2 -> fa («کنار دروازهٔ تنگ», «مردان و زنانی که همه چیز را دادند»), which complete this plan in fa. AI-written."
+    ]
+  },
+  "growing-in-wisdom-18-days": {
+    "title": "رشد در حکمت در 18 روز",
+    "description": "راهنمای James DeGreef برای دانش‌آموزان — هر روز یک خواندنی کوتاه، به مدت هجده روز. از کشف هدف زندگی‌تان تا ساختن رؤیایی برای آینده، هر روز اندرزی عملی را با آیه‌ای از کتاب‌مقدس، تأملی و دعایی همراه می‌کند.",
+    "note": [
+      "Ships with book:growing-in-wisdom -> fa (title رشد در حکمت), its only source book. Reader addressed as شما, as in the book. AI-written."
+    ]
+  },
   "humility-12-days": {
     "title": "فروتنی در 12 روز",
     "description": "اثر کلاسیک اندرو موری دربارهٔ ریشهٔ هر فضیلت؛ هر روز یک فصل کوتاه، به مدت دوازده روز.",
     "note": [
       "Single-book LAUNCH plan backed by the fa edition of humility-2, titled فروتنی (book job #12081), shipped with the book so seed_plans does not publish an fa plan row with no prose. The title opens with the edition's own title so the plan card and the book agree. AI-drafted."
+    ]
+  },
+  "voices-of-the-early-church": {
+    "title": "صداهای کلیسای نخستین",
+    "description": "نخستین قرن‌های مسیحی با کلمات خودشان. کلمنت رومی از سوی کلیسای روم می‌نویسد، در روزگاری که نسل خودِ رسولان هنوز زنده بود؛ ایگناتیوس انطاکی نامه‌هایش را در راه شهادت می‌فرستد؛ و آتاناسیوس اسکندرانی در «دربارهٔ تجسم» قلب ایمان را شرح می‌دهد — این‌که چرا خودِ خدا انسان شد. خواندنی‌های کوتاه روزانه، در حدود چهار ماه.",
+    "note": [
+      "Prose-ahead: ships with book:epistles-of-ignatius -> fa (job #12098, title «نامه‌های ایگناتیوس و داستان زندگی او»). first-epistle-of-clement and on-the-incarnation have no fa edition yet, so seed_plans creates no fa row until both land; whoever ships the last of them should check that «دربارهٔ تجسم» (the fa Athanasius bio's name for the book) and کلمنت رومی match those editions. Names follow the fa bios (ایگناتیوس انطاکی, آتاناسیوس اسکندرانی). AI-written."
     ]
   }
 }
