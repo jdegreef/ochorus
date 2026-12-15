@@ -6,6 +6,13 @@
       "Ships with book:brave-for-god, -2, -3, -4 -> fa, which complete this plan's four source books in fa. The title opens with the fa series name. AI-written."
     ]
   },
+  "faith-in-the-fire": {
+    "title": "خدای همهٔ تسلی‌ها: ایمان در میان آتش",
+    "description": "برای روزهایی که حتی دعا کردن سنگین است. هانا ویتال اسمیت دربارهٔ خدای همهٔ تسلی‌ها، و گرت ایوانز دربارهٔ اعتماد به او که فرداهای ما را در دست دارد؛ پنج هفته راه رفتن به سوی آرامشی استوار، آن‌گاه که زندگی نامطمئن است.",
+    "note": [
+      "Ships with the fa editions of the-god-of-all-comfort (خدای همهٔ تسلی‌ها) and he-holds-my-tomorrows (او فرداهای مرا در دست دارد), which complete this plan's two source books in fa. The title opens with the fa title of the-god-of-all-comfort. AI-written."
+    ]
+  },
   "family-devotions-heroes-who-trusted-god": {
     "title": "عبادت خانوادگی: قهرمانانی که به خدا توکل کردند",
     "description": "پنج هفته عبادت پنج‌دقیقه‌ای خانوادگی: داستان واقعی سه نفر که در همه چیز به خدا توکل کردند، هر شب یک فصل کوتاه که بلند خوانده می‌شود — جورج مولر و یتیمانش، هادسون تیلور در سفرش به چین، و آماندا اسمیت که در بردگی به دنیا آمد و برای یک جفت کفش دعا کرد. هر فصل با یک دعا و سه پرسش برای گفت‌وگوی با هم تمام می‌شود.",
@@ -34,6 +41,13 @@
       "Ships with book:around-the-wicket-gate and book:men-and-women-who-gave-everything-2 -> fa («کنار دروازهٔ تنگ», «مردان و زنانی که همه چیز را دادند»), which complete this plan in fa. AI-written."
     ]
   },
+  "grace-for-every-sinner": {
+    "title": "راه به سوی خدا: فیض برای هر گناهکار",
+    "description": "یک ماه با کهن‌ترین خبر خوش. دعوت مهربانانهٔ ریچارد بکستر به بازنگشتگان، دی. ال. مودی دربارهٔ راه به سوی خدا، و «همه از فیض» چارلز اسپرجن: ساده‌ترین راهنما دربارهٔ اینکه گناهکار چگونه نجات می‌یابد و چگونه می‌تواند از آن مطمئن باشد.",
+    "note": [
+      "Ships with the fa editions of a-call-to-the-unconverted, the-way-to-god and all-of-grace, which complete this plan's three source books in fa. The title opens with the fa title of the-way-to-god (راه به سوی خدا) and names همه از فیض. AI-written."
+    ]
+  },
   "growing-in-wisdom-18-days": {
     "title": "رشد در حکمت در 18 روز",
     "description": "راهنمای James DeGreef برای دانش‌آموزان — هر روز یک خواندنی کوتاه، به مدت هجده روز. از کشف هدف زندگی‌تان تا ساختن رؤیایی برای آینده، هر روز اندرزی عملی را با آیه‌ای از کتاب‌مقدس، تأملی و دعایی همراه می‌کند.",
@@ -48,11 +62,81 @@
       "Single-book LAUNCH plan backed by the fa edition of humility-2, titled فروتنی (book job #12081), shipped with the book so seed_plans does not publish an fa plan row with no prose. The title opens with the edition's own title so the plan card and the book agree. AI-drafted."
     ]
   },
+  "new-to-the-faith": {
+    "title": "تازه در ایمان",
+    "description": "پنج هفته و نیم برای هر کسی که تازه پیروی از مسیح را آغاز کرده است. چارلز اسپرجن کنار دروازهٔ تنگ به شما خوشامد می‌گوید و ساده‌ترین یاری را برای ایمان آوردن به عیسی پیش می‌نهد؛ سپس آر. ای. توری، که برای نوایمانان می‌نوشت، نشان می‌دهد چگونه درست آغاز کنید: اطمینان نجات، روح‌القدس، کلیسا، کتاب‌مقدس، دعا و شهادت. مقاله‌های کوتاه در طول راه به پرسش‌هایی پاسخ می‌دهند که هر مسیحی تازه‌ای می‌پرسد: انجیل چیست، چرا عیسی مرد، تعمید و عشای ربانی چه معنایی دارند، و چگونه در ایمان رشد کنیم.",
+    "note": [
+      "Backed by the fa editions of around-the-wicket-gate (کنار دروازهٔ تنگ) and how-to-succeed-in-the-christian-life (چگونه در زندگی مسیحی کامیاب شویم); the row is created once both ship. The description follows the plan's English prose. AI-written."
+    ]
+  },
+  "power-from-on-high": {
+    "title": "قدرت از اعلی: روح‌القدس",
+    "description": "چهار هفته با آر. ای. توری دربارهٔ زندگی پر از روح: نخست تعمید با روح‌القدس و قدرتی که برای خدمت می‌آورد، سپس بررسی کامل‌تر شخص و کار روحی که در هر ایماندار ساکن است.",
+    "note": [
+      "Backed by the fa editions of baptism-with-the-holy-spirit (تعمید با روح‌القدس) and the-person-and-work-of-the-holy-spirit (شخص و کار روح‌القدس). «قدرتی از اعلی» echoes OWB-fa Luke 24:49 as quoted in the fa Torrey edition. AI-written."
+    ]
+  },
+  "praying-men": {
+    "title": "مردان دعا: مدرسهٔ دعا با ای. ام. باندز",
+    "description": "هفت هفته در کورهٔ شفاعت با رسول بزرگ دعا. ای. ام. باندز از نیاز خود واعظ به قدرت آغاز می‌کند، سپس هدفی را می‌گشاید که دعا را پیروز می‌سازد، و نشان می‌دهد دعا چه اندازه ضروری است، همچون تمامِ کار زندگی مسیحی.",
+    "note": [
+      "Backed by the fa editions of power-through-prayer (قدرت از راه دعا), purpose-in-prayer (هدف در دعا) and necessity-of-prayer (ضرورت دعا); the card echoes the three titles (قدرت، هدف، ضروری). AI-written."
+    ]
+  },
+  "school-of-prayer": {
+    "title": "بنیادهای دعا",
+    "description": "چهار هفته پی‌ریزی بنیادهای دعا با سه راهنما: اندرو موری دربارهٔ اینکه خود خداوند چگونه دعا کردن را به ما می‌آموزد، دی. ال. مودی دربارهٔ دعای پیروزمند، و هانا بویینزا دربارهٔ دعا همچون نبض هر روزهٔ زندگی مسیحی.",
+    "note": [
+      "Backed by the fa editions of school-of-prayer (با مسیح در مدرسهٔ دعا), prevailing-prayer (دعای پیروزمند) and prayer-the-pulse-of-life (دعا – نبض زندگی); the wording echoes the last two titles. AI-written."
+    ]
+  },
+  "school-of-prayer-31-days": {
+    "title": "31 روز در مدرسهٔ دعا",
+    "description": "یک ماه با اندرو موری، نشسته نزد پاهای تنها استاد. هر روز یکی از سخنان خود عیسی دربارهٔ دعا را می‌گشاید، از «سرورا، دعا کردن را به ما بیاموز» تا وعده‌های شب آخر، و با دعایی پایان می‌یابد. روزی یک درس، حدود ده دقیقه، به سوی شفاعت و زندگی سرشار از دعا.",
+    "note": [
+      "Ships with the fa edition of school-of-prayer (با مسیح در مدرسهٔ دعا). The quoted request is Luke 11:1 in the wording of OWB-fa. AI-written."
+    ]
+  },
+  "the-inner-chamber-month": {
+    "title": "یک ماه در اتاق درونی",
+    "description": "عادت هر روزهٔ دعا و خواندن کلام را بنا کنید: سی و شش صبح با اندرو موری، هر روز یک فصل.",
+    "note": [
+      "Ships with the fa edition of the-inner-chamber, titled اتاق درونی; the plan title opens with the book's own title. AI-written."
+    ]
+  },
+  "the-pilgrims-way": {
+    "title": "راه زائر",
+    "description": "راه خانه، در سه اثر کلاسیک. چارلز اسپرجن جوینده را کنار دروازهٔ تنگ خوشامد می‌گوید، تمثیل جاودان جان بانیان زائر را در سراسر راه تا شهر آسمانی همراهی می‌کند، و شهادت خود بانیان فیضی فراوان را برای بزرگ‌ترینِ گناهکاران نشان می‌دهد.",
+    "note": [
+      "Backed by the fa editions of around-the-wicket-gate (کنار دروازهٔ تنگ), pilgrims-progress (سیاحت مسیحی) and grace-abounding (فیض فراوان برای بزرگ‌ترینِ گناهکاران); the description echoes that last title. AI-written."
+    ]
+  },
+  "the-puritan-heart": {
+    "title": "دل پیوریتن‌ها",
+    "description": "هشت هفته با سه استاد زندگی درونی. ریچارد سیبز نی خم‌شده را مرهم می‌نهد، جان اوون با گناهی که هنوز در ایماندار ساکن است می‌جنگد، و تامس واتسون همهٔ این کشمکش را بر این وعده استوار می‌کند که همه‌چیز با هم برای خیر در کار است.",
+    "note": [
+      "Ships with the fa editions of the-bruised-reed (نی خم‌شده), mortification-of-sin (میراندن گناه در ایمانداران) and all-things-for-good (همه‌چیز برای خیر), which complete this plan's three source books in fa. AI-written."
+    ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "دوازده روز کریسمس",
+    "description": "دوازده روز، از روز کریسمس تا شب پیش از عید ظهور، با آتاناسیوس، خواندن تمامی «دربارهٔ تجسم»، هر روز چند بخش: چرا کلمه جهان را آفرید، چگونه در مرگ فرو افتادیم، چرا خود خدا باید می‌آمد، صلیب و گور خالی، آنچه انبیا پیشگویی کرده بودند، و پاسخ به ریشخندکنندگان. از 25 دسامبر آغاز کنید. روزی حدود ده دقیقه.",
+    "note": [
+      "Ships with the fa edition of on-the-incarnation (دربارهٔ تجسم), this plan's single source. AI-written."
+    ]
+  },
   "voices-of-the-early-church": {
     "title": "صداهای کلیسای نخستین",
     "description": "نخستین قرن‌های مسیحی با کلمات خودشان. کلمنت رومی از سوی کلیسای روم می‌نویسد، در روزگاری که نسل خودِ رسولان هنوز زنده بود؛ ایگناتیوس انطاکی نامه‌هایش را در راه شهادت می‌فرستد؛ و آتاناسیوس اسکندرانی در «دربارهٔ تجسم» قلب ایمان را شرح می‌دهد — این‌که چرا خودِ خدا انسان شد. خواندنی‌های کوتاه روزانه، در حدود چهار ماه.",
     "note": [
       "Prose-ahead: ships with book:epistles-of-ignatius -> fa (job #12098, title «نامه‌های ایگناتیوس و داستان زندگی او»). first-epistle-of-clement and on-the-incarnation have no fa edition yet, so seed_plans creates no fa row until both land; whoever ships the last of them should check that «دربارهٔ تجسم» (the fa Athanasius bio's name for the book) and کلمنت رومی match those editions. Names follow the fa bios (ایگناتیوس انطاکی, آتاناسیوس اسکندرانی). AI-written."
+    ]
+  },
+  "week-of-prayer-for-unity": {
+    "title": "هفتهٔ دعا برای یگانگی مسیحیان",
+    "description": "هشت روز دعا با اندرو موری، برای هفتهٔ 18 تا 25 ژانویه که مسیحیان در سراسر جهان برای یگانگی‌ای دعا می‌کنند که مسیح طلبید: دعایی که به ما آموخت تا با هم بخوانیم، دعا و محبت، قدرت دعای یکدلانه، دعا برای کارگران، روحی که در ما دعا می‌کند، مسیح شفیع و کاهن اعظم ما، و خدمت شفاعت.",
+    "note": [
+      "Ships with the fa edition of school-of-prayer (با مسیح در مدرسهٔ دعا): all eight days read it. The day names follow its fa chapter titles (دعای یکدلانه، مسیح شفیع، کاهن اعظم، خدمت شفاعت). AI-written."
     ]
   }
 }
