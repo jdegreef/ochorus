@@ -66,6 +66,10 @@ describe('benediction', () => {
  * that choice is made. #6012 drifted (ebible ids vie1934/kor, which Take Root
  * does not carry, so vi and ko silently got no blessing) — hold them equal.
  * Amharic was added from the admin, so the seed has no entry to compare.
+ * A language seeded ahead of its UI catalogue (Persian's Bible landed before
+ * its interface) has no footer to bless yet; the first test above demands its
+ * blessings the moment it becomes a UI locale, and this one then holds them to
+ * the seed's Bible.
  */
 describe('benediction sources', () => {
 	it('quotes the Bible language_seed.py names for each locale', () => {
@@ -73,6 +77,9 @@ describe('benediction sources', () => {
 		const seeded = new Map<string, string>();
 		for (const m of seed.matchAll(/^ {4}"([a-z]{2})": \{[\s\S]*?^ {8}"bible": "([^"]+)"/gm)) seeded.set(m[1], m[2]);
 		expect(seeded.size).toBeGreaterThan(5);
-		for (const [l, bible] of seeded) expect(blessingBible(l), l).toBe(bible);
+		for (const [l, bible] of seeded) {
+			if (!(locales as readonly string[]).includes(l)) continue;
+			expect(blessingBible(l), l).toBe(bible);
+		}
 	});
 });
