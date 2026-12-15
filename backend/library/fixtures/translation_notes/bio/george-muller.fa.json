@@ -1,0 +1,15 @@
+{
+    "kind": "bio",
+    "slug": "george-muller",
+    "language": "fa",
+    "job_issue": 12013,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Psalm 119:68a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+            "block_index": 21
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+{
+ "kind": "bio",
+ "slug": "george-whitefield",
+ "language": "fa",
+ "job_issue": 12034,
+ "note": [
+  "Galatians 1:10b (“اگر هنوز در پی خشنود کردن مردم بودم، خادم مسیح نبودم”) and John 3:7b (“همهٔ شما باید از بالا زاده شوید”, the new birth) are OWB-fa verbatim.",
+  "Matthew 11:19's “دوست باجگیران” is OWB-fa's two-word phrase set inside Whitefield's own sentence, and Luke 5:32 is re-personed in the same sentence from Jesus' first person into Whitefield's third (“آمد تا گناهکاران را به توبه فرا بخواند، نه پارسایان را”); 2 Timothy 4:7b is negated inside the Exeter prayer (“اگر هنوز دوره‌ام را به پایان نرسانده‌ام”), 1 Peter 1:8b is expanded inside Whitefield's own sentence and Song of Solomon 3:11 (“the day of my espousals”) is re-personed, so all five are self-rendered on OWB-fa's vocabulary."
+ ],
+ "references": [
+  {
+   "reference": "Galatians 1:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 5:32",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 11:19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "John 3:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "2 Timothy 4:7b",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Peter 1:8b",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Song of Solomon 3:11",
+   "status": "self_rendered"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+    "kind": "bio",
+    "slug": "smith-wigglesworth",
+    "language": "fa",
+    "job_issue": 12019,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Mark 5:36b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+            "block_index": 0
+        }
+    ]
+}
