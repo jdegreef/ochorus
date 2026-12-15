@@ -27788,39 +27788,6 @@
 				549
 			]
 		},
-		"id/susanna-wesley-clarke": {
-			"ground": "0ddeefe623e4a637d366bf3d081857fb5dfa8d6f49d9ce224ed20507cce63d9a",
-			"style": "press",
-			"volume": null,
-			"script": "latin",
-			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
-			"art": true,
-			"scrim": 0.65,
-			"lift": 1.05,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[145, 102, 455, 131]
-				],
-				"title": [
-					[64, 327, 536, 420]
-				],
-				"subtitle": [
-					[74, 471, 526, 492]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				303,
-				492
-			]
-		},
 		"id/stepping-stones-2": {
 			"ground": "5aa90ccac2220eb3cceb7a41e6ae1692b843205c17d695a7a43cc0996660f0af",
 			"style": "lettered",
@@ -27856,6 +27823,39 @@
 			"middle": [
 				173,
 				441
+			]
+		},
+		"id/susanna-wesley-clarke": {
+			"ground": "0ddeefe623e4a637d366bf3d081857fb5dfa8d6f49d9ce224ed20507cce63d9a",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[145, 102, 455, 131]
+				],
+				"title": [
+					[64, 327, 536, 420]
+				],
+				"subtitle": [
+					[74, 471, 526, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				303,
+				492
 			]
 		},
 		"id/talks-to-the-farmer-children": {
