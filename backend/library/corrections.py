@@ -8783,6 +8783,8 @@ BODY_CORRECTIONS.setdefault("life-and-diary-of-david-brainerd", {})["back_matter
      "<p>The frequent dated quotations from Brainerd’s diaries"),
     ("істинної релігії! <i>Амінь.</i></p>",
      "<p>The frequent dated quotations from Brainerd’s diaries"),
+    ("kebangunan agama yang sejati! <i>Amin.</i></p>",
+     "<p>The frequent dated quotations from Brainerd’s diaries"),  # id
 ]
 # Edwards signs the preface `<div class="c012">JONATHAN EDWARDS.</div>`, the
 # last block of ch1: the half-title after it is front matter. The old walk
