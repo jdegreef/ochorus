@@ -83,6 +83,7 @@ export const COVER_LIFT: Record<string, number> = {
 	'the-death-of-death-in-the-death-of-christ': 1.45,
 	'the-divine-institutes': 1.20,
 	'the-dominion-of-sin-and-grace': 1.45,
+	'the-epistle-of-barnabas': 1.35,
 	'the-everlasting-man': 1.45,
 	'the-glory-of-christ': 1.30,
 	'the-grace-and-duty-of-being-spiritually-minded': 1.10,

@@ -1,0 +1,121 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "anonymous"
+  ],
+  "slug": "the-didache",
+  "language": "en",
+  "title": "The Didache",
+  "subtitle": "Translated by J. B. Lightfoot and J. R. Harmer",
+  "cover_title": "",
+  "cover_byline": "",
+  "description": "The oldest surviving manual of Christian practice, written in the late first or early second century and lost for centuries until a copy turned up in a Constantinople manuscript dated 1056. It sets out the two ways, of life and of death, and then gives the church’s earliest instructions outside the New Testament: how to baptize, when to fast, the Lord’s Prayer three times a day, the thanksgiving at the Lord’s table, how to welcome travelling apostles and prophets and test the false, gathering on the Lord’s Day, choosing bishops and deacons, and a closing call to watch for the Lord’s coming. Its compiler is unknown; its title credits the teaching to the twelve apostles.",
+  "hook": "",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "What is the Didache?",
+    "answer": "The Didache, or Teaching of the Twelve Apostles, is a short manual of Christian life and worship from the earliest days of the church. Its first part teaches the way of life and the way of death; its second gives directions for baptism, fasting, prayer, the thanksgiving at the Lord’s table, the treatment of apostles and prophets, and the choosing of bishops and deacons, and it closes with a warning to watch for the Lord’s coming."
+   },
+   {
+    "question": "Who wrote the Didache, and when?",
+    "answer": "No one knows who compiled it. Its full title is The Teaching of the Lord to the Gentiles by the Twelve Apostles, which credits the teaching to the apostles rather than claiming one of them wrote it. Its translators dated it to the end of the first century or the beginning of the second, because prophets still travel among the churches and the agape meal is still part of the Lord’s Supper."
+   },
+   {
+    "question": "What are the two ways?",
+    "answer": "“There are two ways, one of life and one of death, and there is a great difference between the two ways.” The way of life is to love the God who made you and your neighbor as yourself, and the teaching spells it out: bless those who curse you, give to everyone who asks, keep from murder, adultery, theft and lies, and do not abandon the commandments of the Lord. The way of death is a list of the sins that lead away from God."
+   },
+   {
+    "question": "What does the Didache say about baptism?",
+    "answer": "It says to baptize in the name of the Father and of the Son and of the Holy Spirit in living, that is running, water. If there is no running water, other water will do, and cold is preferred to warm; if neither is to hand, water is poured on the head three times in the threefold name. The one baptizing and the one being baptized should fast beforehand."
+   },
+   {
+    "question": "How did the Didache teach Christians to pray?",
+    "answer": "It gives the Lord’s Prayer as the Lord commanded in His Gospel, ending “for Thine is the power and the glory for ever and ever”, and says to pray it three times a day. It also gives the thanksgivings over the cup and the broken bread, with the prayer that as the bread once scattered on the mountains became one, so the church may be gathered from the ends of the earth into God’s kingdom."
+   },
+   {
+    "question": "How were Christians to recognise a false prophet?",
+    "answer": "A travelling apostle was to stay no more than a day or two; one who stayed three days, or asked for money, was a false prophet. Prophets were known by whether they had the ways of the Lord: one who ordered a meal in the Spirit and ate it, or taught the truth but did not do it, was false. Anyone who said in the Spirit “Give me silver” was not to be heeded."
+   }
+  ],
+  "parts": [],
+  "quiz": [],
+  "publication_year": 100,
+  "source_type": "public_domain",
+  "source_url": "https://ccel.org/ccel/lightfoot/fathers",
+  "attribution": "Public domain — The Teaching of the Lord to the Gentiles by the Twelve Apostles (the Didache, late first or early second century), translated by J. B. Lightfoot and J. R. Harmer, The Apostolic Fathers (1891). Text from the Christian Classics Ethereal Library, checked against the 1891 printing.",
+  "cover_url": "/covers/art/the-didache.jpg",
+  "pdf_url": "",
+  "cover_color": "#4a3e2e",
+  "series": null,
+  "series_position": null,
+  "sort_order": 364,
+  "is_published": true,
+  "created_at": "2026-12-15T20:53:03.286Z",
+  "updated_at": "2026-12-15T21:11:40.813Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-didache",
+   "en"
+  ],
+  "order": 1,
+  "title": "The Two Ways",
+  "body_html": "<h3>Chapter I</h3><p>There are two ways, one of life and one of death, and there is a great difference between the two ways.</p><p>The way of life is this. First of all, thou shalt love the God that made thee; secondly, Thy neighbor as thyself. And all things whatsoever thou wouldst not have befall thyself, neither do thou unto another.</p><p>Now of these words the doctrine is this. Bless them that curse you, and pray for your enemies and fast for them that persecute you; for what thank is it, if ye love them that love you? Do not even the Gentiles the same? But do ye love them that hate you, and ye shall not have an enemy.</p><p>Abstain thou from fleshly and bodily lusts. If any man give thee a blow on thy right cheek, turn to him the other also, and thou shalt be perfect; If a man impress thee to go with him one mile, go with him twain; if a man take away thy cloak, give him thy coat also; if a man take away from thee that which is thine own, ask it not back, for neither art thou able.</p><p>To every man that asketh of thee give, and ask not back; for the Father desireth that gifts be given to all from His own bounties. Blessed is he that giveth according to the commandment; for he is guiltless. Woe to him that receiveth; for, if a man receiveth having need, he is guiltless; but he that hath no need shall give satisfaction why and wherefore he received and being put in confinement he shall be examined concerning the deeds that he hath done, and he shall not come out thence until he hath given back the last farthing.</p><p>Yea, as touching this also it is said; Let thine alms sweat into thine hands, until thou shalt have learnt to whom to give.</p><h3>Chapter II</h3><p>And this is the second commandment of the teaching.</p><p>Thou shalt do no murder, thou shalt not commit adultery, thou shalt not corrupt boys, thou shalt not commit fornication, thou shalt not steal, thou shalt not deal in magic, thou shalt do no sorcery, thou shalt not murder a child by abortion nor kill them when born, thou shalt not covet thy neighbor’s goods, thou shalt not perjure thyself, thou shalt not bear false witness, thou shalt not speak evil, thou shalt not cherish a grudge, thou shalt not be double-minded nor double-tongued; for the double tongue is a snare of death.</p><p>Thy word shall not be false or empty, but fulfilled by action.</p><p>Thou shalt not be avaricious nor a plunderer nor a hypocrite nor ill-tempered nor proud. Thou shalt not entertain an evil design against thy neighbor.</p><p>Thou shalt not hate any man but some thou shalt reprove, and for others thou shalt pray, and others thou shalt love more than thy life.</p><h3>Chapter III</h3><p>My child, flee from every evil and everything that resembleth it.</p><p>Be not angry, for anger leadeth to murder, nor jealous nor contentious nor wrathful; for of all these things murders are engendered.</p><p>My child, be not lustful, for lust leadeth to fornication, neither foul-speaking neither with uplifted eyes; for of all these things adulteries are engendered.</p><p>My child, be no dealer in omens, since it leads to idolatry, nor an enchanter nor an astrologer nor a magician, neither be willing to look at them; for from all these things idolatry is engendered.</p><p>My child, be not a liar, since lying leads to theft, neither avaricious neither vainglorious; for from all these things thefts are engendered.</p><p>My child, be not a murmurer, since it leadeth to blasphemy, neither self-willed neither a thinker of evil thoughts; for from all these things blasphemies are engendered.</p><p>But be meek, since the meek shall inherit the earth.</p><p>Be long-suffering and pitiful and guileless and quiet and kindly and always fearing the words which thou hast heard.</p><p>Thou shalt not exalt thyself, neither shalt thou admit boldness into thy soul. Thy soul shall not cleave together with the lofty, but with the righteous and humble shalt thou walk.</p><p>The accidents that befall thee thou shalt receive as good, knowing that nothing is done without God.</p><h3>Chapter IV</h3><p>My child, thou shalt remember him that speaketh unto thee the word of God night and day, and shalt honor him as the Lord; for whencesoever the Lordship speaketh, there is the Lord.</p><p>Moreover thou shalt seek out day by day the persons of the saints, that thou mayest find rest in their words.</p><p>Thou shalt not make a schism, but thou shalt pacify them that contend; thou shalt judge righteously, thou shalt not make a difference in a person to reprove him for transgressions.</p><p>Thou shalt not doubt whether a thing shall be or not be.</p><p>Be not thou found holding out thy hands to receive, but drawing them in as to giving.</p><p>If thou hast ought passing through thy hands, thou shalt give a ransom for thy sins.</p><p>Thou shalt not hesitate to give, neither shalt thou murmur when giving; for thou shalt know who is the good paymaster of thy reward.</p><p>Thou shalt not turn away from him that is in want, but shalt make thy brother partaker in all things, and shalt not say that anything is thine own. For if ye are fellow-partakers in that which is imperishable, how much rather in the things which are perishable?</p><p>Thou shalt not withhold thy hand from thy son or from thy daughter, but from their youth thou shalt teach them the fear of God.</p><p>Thou shalt not command thy bondservant or thine handmaid in thy bitterness who trust in the same God as thyself, lest haply they should cease to fear the God who is over both of you; for He cometh, not to call men with respect of persons, but He cometh to those whom the Spirit hath prepared.</p><p>But ye, servants, shall be subject unto your masters, as to a type of God, in shame and fear.</p><p>Thou shalt hate all hypocrisy, and everything that is not pleasing to the Lord.</p><p>Thou shalt never forsake the commandments of the Lord but shalt keep those things which thou hast received, neither adding to them nor taking away from them.</p><p>In church thou shalt confess thy transgressions, and shalt not betake thyself to prayer with an evil conscience. This is the way of life.</p><h3>Chapter V</h3><p>But the way of death is this. First of all, it is evil and full of a curse; murders, adulteries, lusts, fornications, thefts, idolatries, magical arts, witchcrafts, plunderings, false witnessings, hypocrisies, doubleness of heart, treachery, pride, malice, stubbornness, covetousness, foul-speaking, jealousy, boldness, exaltation, boastfulness; persecutors of good men, hating truth, loving a lie, not perceiving the reward of righteousness, not cleaving to the good nor to righteous judgment, wakeful not for that which is good but for that which is evil; from whom gentleness and forbearance stand aloof; loving vain things, pursuing a recompense, not pitying the poor man, not toiling for him that is oppressed with toil, not recognizing Him that made them, murderers of children, corrupters of the creatures of God, turning away from him that is in want, oppressing him that is afflicted, advocates of the wealthy, unjust judges of the poor, altogether sinful. May ye be delivered, my children, from all these things.</p><h3>Chapter VI</h3><p>See lest any man lead you astray from this way of righteousness, for he teacheth thee apart from God.</p><p>For if thou art able to bear the whole yoke of the Lord, thou shalt be perfect; but if thou art not able, do that which thou art able.</p><p>But concerning eating, bear that which thou art able; yet abstain by all means from meat sacrificed to idols; for it is the worship of dead gods.</p>",
+  "study_questions": [],
+  "summary": "",
+  "word_count": 1313
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-didache",
+   "en"
+  ],
+  "order": 2,
+  "title": "Baptism, Prayer and the Thanksgiving",
+  "body_html": "<h3>Chapter VII</h3><p>But concerning baptism, thus shall ye baptize. Having first recited all these things, baptize in the name of the Father and of the Son and of the Holy Spirit in living (running) water.</p><p>But if thou hast not living water, then baptize in other water; and if thou art not able in cold, then in warm.</p><p>But if thou hast neither, then pour water on the head thrice in the name of the Father and of the Son and of the Holy Spirit.</p><p>But before the baptism let him that baptizeth and him that is baptized fast, and any others also who are able; and thou shalt order him that is baptized to fast a day or two before.</p><h3>Chapter VIII</h3><p>And let not your fastings be with the hypocrites, for they fast on the second and the fifth day of the week; but do ye keep your fast on the fourth and on the preparation (the sixth) day.</p><p>Neither pray ye as the hypocrites, but as the Lord commanded in His Gospel, thus pray ye:</p><blockquote><p>Our Father, which art in heaven,<br/>hallowed be Thy name;<br/>Thy kingdom come;<br/>Thy will be done,<br/>as in heaven, so also on earth;<br/>give us this day our daily bread;<br/>and forgive us our debt,<br/>as we forgive our debtors;<br/>and lead us not into temptation,<br/>but deliver us from the evil one;<br/>for Thine is the power and the glory for ever and ever.</p></blockquote><p>Three times in the day pray ye so.</p><h3>Chapter IX</h3><p>But as touching the eucharistic thanksgiving give ye thanks thus.</p><p>First, as regards the cup:</p><blockquote><p>We give Thee thanks, O our Father,<br/>for the holy vine of Thy son David,<br/>which Thou madest known unto us<br/>through Thy Son Jesus;<br/>Thine is the glory for ever and ever.</p></blockquote><p>Then as regards the broken bread:</p><blockquote><p>We give Thee thanks, O our Father,<br/>for the life and knowledge<br/>which Thou didst make known unto us<br/>through Thy Son Jesus;<br/>Thine is the glory for ever and ever.</p></blockquote><blockquote><p>As this broken bread was scattered upon the mountains<br/>and being gathered together became one,<br/>so may Thy Church be gathered together<br/>from the ends of the earth into Thy kingdom;<br/>for Thine is the glory and the power<br/>through Jesus Christ for ever and ever.</p></blockquote><p>But let no one eat or drink of this eucharistic thanksgiving, but they that have been baptized into the name of the Lord; for concerning this also the Lord hath said: Give not that which is holy to the dogs.</p><h3>Chapter X</h3><p>And after ye are satisfied thus give ye thanks:</p><blockquote><p>We give Thee thanks, Holy Father,<br/>for Thy holy name,<br/>which Thou hast made to tabernacle in our hearts,<br/>and for the knowledge and faith and immortality,<br/>which Thou hast made known unto us<br/>through Thy Son Jesus;<br/>Thine is the glory for ever and ever.</p></blockquote><blockquote><p>Thou, Almighty Master,<br/>didst create all things for Thy name’s sake,<br/>and didst give food and drink unto men for enjoyment,<br/>that they might render thanks to Thee;<br/>but didst bestow upon us spiritual food and drink and eternal life through Thy Son.</p></blockquote><blockquote><p>Before all things we give Thee thanks<br/>that Thou art powerful;<br/>Thine is the glory for ever and ever.</p></blockquote><blockquote><p>Remember, Lord, Thy Church<br/>to deliver it from all evil<br/>and to perfect it in Thy love;<br/>and gather it together from the four winds—<br/>even the Church which has been sanctified—<br/>into Thy kingdom which Thou hast prepared for it;<br/>for Thine is the power and the glory for ever and ever.</p></blockquote><blockquote><p>May grace come and may this world pass away.<br/>Hosanna to the God of David.<br/>If any man is holy, let him come;<br/>if any man is not, let him repent.<br/>Maran Atha. Amen.</p></blockquote><p>But permit the prophets to offer thanksgiving as much as they desire.</p>",
+  "study_questions": [],
+  "summary": "",
+  "word_count": 643
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-didache",
+   "en"
+  ],
+  "order": 3,
+  "title": "Apostles, Prophets and Teachers",
+  "body_html": "<h3>Chapter XI</h3><p>Whosoever therefore shall come and teach you all these things that have been said before, receive him; but if the teacher himself be perverted and teach a different doctrine to the destruction thereof, hear him not; but if to the increase of righteousness and the knowledge of the Lord, receive him as the Lord.</p><p>But concerning the apostles and prophets, so do ye according to the ordinance of the Gospel.</p><p>Let every apostle, when he cometh to you, be received as the Lord; but he shall not abide more than a single day, or if there be need, a second likewise; but if he abide three days, he is a false prophet.</p><p>And when he departeth let the apostle receive nothing save bread, until he findeth shelter; but if he ask money, he is a false prophet.</p><p>And any prophet speaking in the Spirit ye shall not try neither discern; for every sin shall be forgiven, but this sin shall not be forgiven.</p><p>Yet not every one that speaketh in the Spirit is a prophet, but only if he have the ways of the Lord. From his ways therefore the false prophet and the prophet shall be recognized.</p><p>And no prophet when he ordereth a table in the Spirit shall eat of it; otherwise he is a false prophet.</p><p>And every prophet teaching the truth, if he doeth not what he teacheth, is a false prophet.</p><p>And every prophet approved and found true, if he doeth ought as an outward mystery typical of the Church, and yet teacheth you not to do all that he himself doeth, shall not be judged before you; he hath his judgment in the presence of God; for in like manner also did the prophets of old time.</p><p>And whosoever shall say in the Spirit, Give me silver or anything else, ye shall not listen to him; but if he tell you to give on behalf of others that are in want, let no man judge him.</p><h3>Chapter XII</h3><p>But let every one that cometh in the name of the Lord be received; and then when ye have tested him ye shall know him, for ye shall have understanding on the right hand and on the left.</p><p>If the comer is a traveler, assist him, so far as ye are able; but he shall not stay with you more than two or three days, if it be necessary.</p><p>But if he wishes to settle with you, being a craftsman, let him work for and eat his bread.</p><p>But if he has no craft, according to your wisdom provide how he shall live as a Christian among you, but not in idleness.</p><p>If he will not do this, he is trafficking upon Christ. Beware of such men.</p><h3>Chapter XIII</h3><p>But every true prophet desiring to settle among you is worthy of his food.</p><p>In like manner a true teacher is also worthy, like the workman, of his food.</p><p>Every firstfruit then of the produce of the wine-vat and of the threshing-floor, of thy oxen and of thy sheep, thou shalt take and give as the firstfruit to the prophets; for they are your chief-priests.</p><p>But if ye have not a prophet, give them to the poor.</p><p>If thou makest bread, take the firstfruit and give according to the commandment.</p><p>In like manner, when thou openest a jar of wine or of oil, take the firstfruit and give to the prophets; yea and of money and raiment and every possession take the firstfruit, as shall seem good to thee, and give according to the commandment.</p>",
+  "study_questions": [],
+  "summary": "",
+  "word_count": 600
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-didache",
+   "en"
+  ],
+  "order": 4,
+  "title": "The Lord’s Day and the Last Days",
+  "body_html": "<h3>Chapter XIV</h3><p>And on the Lord’s own day gather yourselves together and break bread and give thanks, first confessing your transgressions, that your sacrifice may be pure.</p><p>And let no man, having his dispute with his fellow, join your assembly until they have been reconciled, that your sacrifice may not be defiled; for this sacrifice it is that was spoken of by the Lord; In every place and at every time offer me a pure sacrifice; for I am a great king, saith the Lord, and My name is wonderful among the nations.</p><h3>Chapter XV</h3><p>Appoint for yourselves therefore bishops and deacons worthy of the Lord, men who are meek and not lovers of money, and true and approved; for unto you they also perform the service of the prophets and teachers.</p><p>Therefore despise them not; for they are your honorable men along with the prophets and teachers.</p><p>And reprove one another, not in anger but in peace, as ye find in the Gospel; and let no one speak to any that has gone wrong towards his neighbor, neither let him hear a word from you, until he repent.</p><p>But your prayers and your almsgiving and all your deeds so do ye as ye find it in the Gospel of our Lord.</p><h3>Chapter XVI</h3><p>Be watchful for your life; let your lamps not be quenched and your loins not ungirdled, but be ye ready; for ye know not the hour in which our Lord cometh.</p><p>And ye shall gather yourselves together frequently, seeking what is fitting for your souls; for the whole time of your faith shall not profit you, if ye be not perfected at the last season.</p><p>For in the last days the false prophets and corrupters shall be multiplied, and the sheep shall be turned into wolves, and love shall be turned into hate.</p><p>For as lawlessness increaseth, they shall hate one another and shall persecute and betray. And then the world-deceiver shall appear as a son of God; and shall work signs and wonders, and the earth shall be delivered into his hands; and he shall do unholy things, which have never been since the world began.</p><p>Then all created mankind shall come to the fire of testing, and many shall be offended and perish; but they that endure in their faith shall be saved by the Curse Himself.</p><p>And then shall the signs of the truth appear; first a sign of a rift in the heaven, then a sign of a voice of a trumpet, and thirdly a resurrection of the dead; yet not of all, but as it was said The Lord shall come and all His saints with Him.</p><p>Then shall the world see the Lord coming upon the clouds of heaven.</p>",
+  "study_questions": [],
+  "summary": "",
+  "word_count": 459
+ }
+}
+]
+

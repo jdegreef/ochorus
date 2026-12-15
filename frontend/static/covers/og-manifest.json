@@ -38757,6 +38757,72 @@
 				515
 			]
 		},
+		"ko/the-didache": {
+			"ground": "2abfbb8040ad66942b3be3ac3b123d195a935a26e490b981469af085ac218fce",
+			"style": "house",
+			"volume": null,
+			"script": "korean",
+			"fonts": "be2e8ec06b2c29d2d252c14c15d00ce3204f609cab045f325af80b9692964fd0",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[235, 106, 365, 135]
+				],
+				"title": [
+					[180, 336, 420, 438]
+				],
+				"subtitle": [
+					[77, 467, 524, 495]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				301,
+				499
+			]
+		},
+		"ko/the-epistle-of-barnabas": {
+			"ground": "b846c2e00b30f019d6afc06e7b1bf3e4b50effae0cef9431269a6e79d540b51b",
+			"style": "house",
+			"volume": null,
+			"script": "korean",
+			"fonts": "be2e8ec06b2c29d2d252c14c15d00ce3204f609cab045f325af80b9692964fd0",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[256, 106, 344, 135]
+				],
+				"title": [
+					[118, 343, 483, 433]
+				],
+				"subtitle": [
+					[77, 461, 524, 489]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				308,
+				492
+			]
+		},
 		"ko/the-fourfold-gospel": {
 			"ground": "12bfe61f3e43acbbdf41ed097d3faad8c1f4bac4d3c70ed80bf165b9c627d5e3",
 			"style": "revival",
@@ -58912,6 +58978,39 @@
 				484
 			]
 		},
+		"the-didache": {
+			"ground": "22decdb0bd400719892f74a7d02524b65734175a1eba84c6b77d6964d1ebc7c5",
+			"style": "house",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[191, 102, 409, 131]
+				],
+				"title": [
+					[78, 342, 522, 432]
+				],
+				"subtitle": [
+					[67, 452, 534, 480]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				315,
+				480
+			]
+		},
 		"the-divine-institutes": {
 			"ground": "755c344a2a8e4654de5c9f168b27e6bc4c798e7132f1e1c129e2b6a9afcb6b94",
 			"style": "inscriptional",
@@ -58975,6 +59074,40 @@
 			"middle": [
 				304,
 				491
+			]
+		},
+		"the-epistle-of-barnabas": {
+			"ground": "9333b969f5f1efe6f40fe051fc4061c596a38bd337018556f9990b9ff43169b7",
+			"style": "house",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.35,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[208, 102, 392, 131]
+				],
+				"title": [
+					[133, 314, 468, 390],
+					[120, 385, 480, 461]
+				],
+				"subtitle": [
+					[67, 481, 534, 509]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				509
 			]
 		},
 		"the-epistles-of-cyprian": {

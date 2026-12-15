@@ -28,6 +28,9 @@
     "am": ["አንድሪው መሪ"], "ar": ["أندرو موري"], "hi": ["एंड्रयू मरे"], "ja": ["アンドリュー・マーレー"],
     "ko": ["앤드류 머레이"], "ru": ["Эндрю Мюррей"], "uk": ["Ендрю Мюррей"]
   },
+  "anonymous": {
+    "ko": ["작자 미상"]
+  },
   "anselm-of-canterbury": {
     "es": ["Anselmo de Canterbury"], "fr": ["Anselme de Cantorbéry"], "pt": ["Anselmo da Cantuária"]
   },
@@ -44,6 +47,9 @@
     "ko": ["히포의 아우구스티누스", "어거스틴"], "uk": ["Августин Гіппонський", "Блаженний Августин"],
     "es": ["Agustín de Hipona", "San Agustín"], "fr": ["Augustin d'Hippone", "saint Augustin"],
     "pt": ["Agostinho de Hipona", "Santo Agostinho"]
+  },
+  "barnabas": {
+    "ko": ["바나바", "바나바스"]
   },
   "basil-of-caesarea": {
     "es": ["Basilio de Cesarea", "Basilio el Grande"], "fr": ["Basile de Césarée"], "pt": ["Basílio de Cesareia"]
