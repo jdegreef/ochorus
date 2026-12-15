@@ -1,0 +1,201 @@
+{
+ "kind": "sermon",
+ "slug": "christs-boundless-compassion",
+ "language": "fa",
+ "job_issue": 12150,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Matthew 14:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Matthew 12:20a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Leviticus 13:45b",
+   "status": "self_rendered",
+   "block_index": 5,
+   "why": "Moody triples the cry; OWB gives it twice («نجس، نجس!»)"
+  },
+  {
+   "reference": "Matthew 8:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 5
+  },
+  {
+   "reference": "Matthew 8:3b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Matthew 8:3b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Luke 7:14b",
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "heading quotes the command shortened, without OWB's «به تو می‌گویم»"
+  },
+  {
+   "reference": "Mark 4:39b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Luke 19:10",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Moody's sentence is split across a heading, so OWB's clause order is rearranged"
+  },
+  {
+   "reference": "John 8:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "Luke 15:12b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Luke 15:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Luke 15:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Matthew 21:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "Matthew 23:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "Luke 19:44b",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "paraphrased allusion («روز دیدار خدا»), not a quotation"
+  },
+  {
+   "reference": "John 1:29b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "Matthew 26:75b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 26
+  },
+  {
+   "reference": "Acts 9:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "Acts 9:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "Acts 9:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "Acts 9:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "Acts 26:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "Acts 22:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "1 Kings 19:12b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 31
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 31
+  },
+  {
+   "reference": "Revelation 5:12b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Song of Solomon 5:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Song of Solomon 5:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "John 14:6b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 34
+  },
+  {
+   "reference": "John 11:44b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 41
+  },
+  {
+   "reference": "Luke 7:50b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 41
+  }
+ ]
+}

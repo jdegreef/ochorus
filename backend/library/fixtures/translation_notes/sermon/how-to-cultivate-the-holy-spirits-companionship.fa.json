@@ -1,0 +1,81 @@
+{
+ "kind": "sermon",
+ "slug": "how-to-cultivate-the-holy-spirits-companionship",
+ "language": "fa",
+ "job_issue": 12194,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "John 14:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "John 14:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "John 14:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Amos 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 42
+  },
+  {
+   "reference": "Amos 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 43
+  },
+  {
+   "reference": "Isaiah 60:13b",
+   "status": "self_rendered",
+   "block_index": 56,
+   "why": "Re-personed (\"he makes the place of his feet glorious\"), and argues from KJV \"glorious\" where OWB reads \"honour the place where my feet rest\"."
+  },
+  {
+   "reference": "Genesis 5:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 61
+  },
+  {
+   "reference": "Micah 6:8b",
+   "status": "self_rendered",
+   "block_index": 62,
+   "why": "Unquoted allusion (\"walked humbly with his God\"), re-personed to Jim Drish."
+  },
+  {
+   "reference": "1 Corinthians 2:4",
+   "status": "self_rendered",
+   "block_index": 67,
+   "why": "Preacher's loose paraphrase of Paul (with 2 Corinthians 11:6), not a quotation; rendered as he says it."
+  },
+  {
+   "reference": "1 Peter 3:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 69
+  },
+  {
+   "reference": "Job 11:12b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 69
+  },
+  {
+   "reference": "Matthew 19:6a",
+   "status": "self_rendered",
+   "block_index": 77,
+   "why": "Quoted as the wedding minister words it (\"henceforth there shall be no more two but one\"), not the verse text."
+  }
+ ]
+}

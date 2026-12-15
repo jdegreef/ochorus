@@ -1,0 +1,243 @@
+{
+ "kind": "sermon",
+ "slug": "pauls-praise-of-christian-love",
+ "language": "fa",
+ "job_issue": 12171,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Philippians 2:3b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Corinthians 13:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Corinthians 13:1b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "1 Corinthians 13:2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Titus 1:7",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Luther cites the Vulgate's Latin 'non superbus' and glosses it 'not haughty'; the Latin is kept with his gloss rendered, since OWB's wording ('خودرأی') is not what he argues from"
+  },
+  {
+   "reference": "1 Corinthians 13:2c",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "John 6:70b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "1 Corinthians 13:1a",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Luther's own clause 'if I speak with the tongues of angels' isolates the angels; OWB's 13:1 joins men and angels, so his shortened form is rendered"
+  },
+  {
+   "reference": "1 Corinthians 13:1a",
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "Same shortened clause 'the tongues of angels' that Luther argues from; rendered to match his wording"
+  },
+  {
+   "reference": "1 Corinthians 13:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "1 Corinthians 13:3a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "1 Corinthians 13:3",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Luther restates the verse as 'Were it possible for me to give all my goods to the poor, and my body to be burned'; his paraphrase rendered"
+  },
+  {
+   "reference": "1 Corinthians 13:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "1 Corinthians 13:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "1 Corinthians 13:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "1 Corinthians 13:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "1 Corinthians 13:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "1 Corinthians 13:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "1 Corinthians 13:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "1 Corinthians 13:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 22
+  },
+  {
+   "reference": "1 Corinthians 13:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "1 Corinthians 13:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "1 Corinthians 13:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Proverbs 2:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "1 Corinthians 13:6b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 26
+  },
+  {
+   "reference": "1 Corinthians 13:7a",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Luther expounds the KJV clause 'beareth all things'; OWB's 13:7 is restructured ('there is nothing love cannot bear...'), so the clause is rendered"
+  },
+  {
+   "reference": "1 Corinthians 13:7b",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Luther argues from 'believeth all things' as trust in men; OWB reads 'never gives up faith', which would undo his point"
+  },
+  {
+   "reference": "1 Corinthians 13:7c",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "Luther argues from 'hopeth all things' (love hopes for men); OWB reads 'never gives up hope'"
+  },
+  {
+   "reference": "1 Corinthians 13:7d",
+   "status": "self_rendered",
+   "block_index": 30,
+   "why": "Luther expounds 'endureth all things'; OWB's restructured verse has no matching clause"
+  },
+  {
+   "reference": "1 Corinthians 13:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 31
+  },
+  {
+   "reference": "1 Corinthians 13:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 31
+  },
+  {
+   "reference": "1 Corinthians 13:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 33
+  },
+  {
+   "reference": "1 Corinthians 13:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 34
+  },
+  {
+   "reference": "1 Corinthians 13:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 34
+  },
+  {
+   "reference": "1 Corinthians 13:12a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 34
+  },
+  {
+   "reference": "1 Corinthians 13:12b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 35
+  },
+  {
+   "reference": "1 Corinthians 13:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 37
+  },
+  {
+   "reference": "Romans 1:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 38
+  }
+ ]
+}

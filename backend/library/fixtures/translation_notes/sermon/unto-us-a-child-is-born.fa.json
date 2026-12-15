@@ -1,0 +1,255 @@
+{
+ "kind": "sermon",
+ "slug": "unto-us-a-child-is-born",
+ "language": "fa",
+ "job_issue": 12179,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Isaiah 9:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Isaiah 9:6b",
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "Newton expounds 'Wonderful' and 'Counsellor' as two separate names (sections 1 and 2) and ties 'Wonderful' to 'Secret'; OWB joins them as «طراح شگفتی‌ها», so the names clause is rendered «شگفت، مشیر، خدای توانا، پدر همیشگی، فرمانروای صلح», keeping OWB's wording for the last three"
+  },
+  {
+   "reference": "Hebrews 11:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Isaiah 9:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Isaiah 9:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "1 Timothy 3:16",
+   "status": "self_rendered",
+   "block_index": 6,
+   "why": "Newton's phrase 'the great mystery of godliness' (KJV); OWB reads 'the mystery of our faith', so the phrase is rendered «راز بزرگ دینداری»"
+  },
+  {
+   "reference": "1 Timothy 3:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 6
+  },
+  {
+   "reference": "Isaiah 9:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Romans 8:31b",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "re-personed to 'them' ('Since He is for them, who can be against them?')"
+  },
+  {
+   "reference": "Job 11:7",
+   "status": "self_rendered",
+   "block_index": 12,
+   "why": "Newton recasts Zophar's question in the third person ('Who can by searching find Him out?')"
+  },
+  {
+   "reference": "Matthew 11:27b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "Philippians 3:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "2 Timothy 3:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Psalm 25:14",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "Newton adapts the verse ('His secret is with them that consult Him'); rendered to his wording"
+  },
+  {
+   "reference": "Hebrews 2:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Hebrews 13:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Luke 1:48b",
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Mary's 'me' turned to 'Him' ('All generations shall call Him blessed')"
+  },
+  {
+   "reference": "Hebrews 1:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Hebrews 1:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Hebrews 1:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Psalm 85:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Isaiah 57:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Philippians 4:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Colossians 1:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Matthew 11:28a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Mark 4:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Romans 5:1",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "re-personed from 'we' to 'they'"
+  },
+  {
+   "reference": "1 Peter 5:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Matthew 10:30",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "allusion re-personed ('the hairs of their head are numbered')"
+  },
+  {
+   "reference": "Deuteronomy 33:25b",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "allusion to the KJV 'as thy days, so shall thy strength be'; rendered to Newton's wording"
+  },
+  {
+   "reference": "Psalm 48:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Psalm 112:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Isaiah 48:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Psalm 37:37",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "Newton argues from the KJV 'the end of that man is peace' (a peaceful death); OWB reads differently, so the KJV sense is rendered"
+  },
+  {
+   "reference": "John 12:32",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "Newton's own paraphrase ('that He might draw many hearts to Himself'), with the reference"
+  },
+  {
+   "reference": "Isaiah 45:22a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "Matthew 11:28a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "Hebrews 3:13a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Proverbs 13:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Proverbs 9:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "Proverbs 29:1",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Newton turns the proverb to the hearers ('Lest, if being often reproved, and still hardening your hearts, you should suddenly be destroyed'); rendered with OWB's vocabulary in the second person"
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "kind": "sermon",
+ "slug": "intercession-every-christians-duty",
+ "language": "fa",
+ "job_issue": 12144,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "1 Corinthians 13:3",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "unquoted allusion re-personed to third person plural"
+  },
+  {
+   "reference": "Acts 9:11c",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Matthew 22:39b",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "re-personed to 'our neighbour ... ourselves' with Whitefield's gloss inside the quotation"
+  },
+  {
+   "reference": "1 John 3:16b",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "re-personed as an infinitive ('to lay down our lives for the brethren')"
+  },
+  {
+   "reference": "1 Peter 2:21b",
+   "status": "self_rendered",
+   "block_index": 12,
+   "why": "re-personed to 'us' ('he hath set us an example')"
+  },
+  {
+   "reference": "Matthew 6:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "1 Timothy 2:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "1 Timothy 2:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "Isaiah 11:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "Psalm 67:2",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "re-personed to the third person ('God's ways ... his saving health')"
+  },
+  {
+   "reference": "James 1:27b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "Acts 20:28a",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "re-personed to 'over you' and reshaped around Whitefield's sentence"
+  },
+  {
+   "reference": "1 Thessalonians 5:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Ephesians 6:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Ephesians 6:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Romans 15:30b",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "re-personed to the third person, with Whitefield's gloss on the Greek ('be in an agony')"
+  },
+  {
+   "reference": "1 Corinthians 3:6",
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "unquoted allusion (Paul plants, Apollos waters, God gives the increase)"
+  },
+  {
+   "reference": "2 Timothy 2:15b",
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "unquoted allusion ('divide the word of truth')"
+  },
+  {
+   "reference": "Acts 10:44",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "unquoted allusion recast as a prayer ('may fall on all them that hear')"
+  },
+  {
+   "reference": "Numbers 12:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Mark 5:23",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "Whitefield's conflated form (a nobleman, 'Lord', 'come and heal her'); OWB's wording kept where it overlaps"
+  },
+  {
+   "reference": "John 16:13a",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "unquoted allusion re-personed ('lead him into all truth')"
+  },
+  {
+   "reference": "Luke 22:32a",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "unquoted allusion re-personed ('his faith may never fail')"
+  },
+  {
+   "reference": "Luke 6:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "Matthew 5:44b",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "'and persecute you' merged into Luke 6:28's clause, as Whitefield's KJV-style conflation has it"
+  },
+  {
+   "reference": "Luke 23:34a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "Romans 12:15",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "unquoted, re-personed to 'he will'"
+  },
+  {
+   "reference": "1 Peter 1:8b",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "unquoted phrase ('joy unspeakable and full of glory') joined from OWB's two clauses"
+  },
+  {
+   "reference": "Psalm 106:30a",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "Whitefield quotes the Prayer Book Psalter ('stood up and prayed'); OWB has 'intervened'"
+  },
+  {
+   "reference": "Daniel 10:12",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "re-personed to the third person ('his prayer was heard')"
+  },
+  {
+   "reference": "Exodus 32:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 31
+  },
+  {
+   "reference": "Romans 8:21",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "unquoted phrase ('glorious liberty of the sons of God') compressed from OWB's clause"
+  },
+  {
+   "reference": "Hebrews 12:23b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 33
+  },
+  {
+   "reference": "John 17:21-23",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "unquoted allusion re-personed ('that we may all be one ... made perfect in one')"
+  },
+  {
+   "reference": "Hebrews 7:25",
+   "status": "self_rendered",
+   "block_index": 34,
+   "why": "unquoted allusion ('to make continual intercession for us')"
+  },
+  {
+   "reference": "Genesis 32:30",
+   "status": "self_rendered",
+   "block_index": 35,
+   "why": "unquoted allusion re-personed ('saw him face to face, and his life was preserved')"
+  },
+  {
+   "reference": "Luke 22:44",
+   "status": "self_rendered",
+   "block_index": 35,
+   "why": "unquoted allusion ('being in an agony ... more earnestly')"
+  },
+  {
+   "reference": "Acts 20:22b",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "unquoted allusion ('knowing not what shall befall me')"
+  },
+  {
+   "reference": "Acts 20:24",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "recast as Whitefield's prayer that he may not count his life dear, with 'with joy', which OWB lacks"
+  },
+  {
+   "reference": "Acts 20:27",
+   "status": "self_rendered",
+   "block_index": 38,
+   "why": "unquoted allusion ('declare unto you the whole will of God')"
+  },
+  {
+   "reference": "2 Corinthians 5:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 38
+  },
+  {
+   "reference": "1 Corinthians 4:3a",
+   "status": "self_rendered",
+   "block_index": 39,
+   "why": "Whitefield's shortened form ('a small matter with me to be judged by man's judgment')"
+  },
+  {
+   "reference": "Romans 12:1a",
+   "status": "self_rendered",
+   "block_index": 39,
+   "why": "unquoted, with Whitefield's added 'in Christ Jesus'"
+  },
+  {
+   "reference": "Philippians 4:8",
+   "status": "self_rendered",
+   "block_index": 40,
+   "why": "Whitefield's own list ('holy, pure, honest, of good report') differs from the verse"
+  },
+  {
+   "reference": "Philippians 2:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 40
+  },
+  {
+   "reference": "Philippians 4:9",
+   "status": "self_rendered",
+   "block_index": 40,
+   "why": "Whitefield's paraphrase ('think of the things that you have heard')"
+  },
+  {
+   "reference": "Philippians 2:12b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 40
+  },
+  {
+   "reference": "Philippians 1:27a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 40
+  },
+  {
+   "reference": "Hebrews 13:17a",
+   "status": "self_rendered",
+   "block_index": 41,
+   "why": "Whitefield adds 'in the Lord' (from 1 Thessalonians 5:12); OWB's clause kept for the rest"
+  },
+  {
+   "reference": "1 Thessalonians 5:13a",
+   "status": "self_rendered",
+   "block_index": 41,
+   "why": "unquoted allusion ('esteem ... highly in love for their work's sake')"
+  },
+  {
+   "reference": "Acts 20:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 42
+  },
+  {
+   "reference": "1 Thessalonians 1:3",
+   "status": "self_rendered",
+   "block_index": 42,
+   "why": "unquoted allusion ('works of faith, and labours of love')"
+  },
+  {
+   "reference": "Psalm 16:11b",
+   "status": "self_rendered",
+   "block_index": 42,
+   "why": "re-personed to the third person ('in whose presence ... at whose right hand')"
+  }
+ ]
+}

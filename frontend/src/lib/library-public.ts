@@ -745,6 +745,12 @@ export type SearchHit = (
 export type SearchType = SearchHit['type'];
 export type SearchSort = 'relevance' | 'title' | 'newest';
 
+export interface LanguageHint {
+	code: string;
+	name: string;
+	native_name: string;
+}
+
 export interface SearchResponse {
 	query: string;
 	results: SearchHit[];
@@ -754,6 +760,9 @@ export interface SearchResponse {
 	searched_for?: string;
 	/** The query with a misspelt word corrected, searched alongside it. */
 	also_searched_for?: string;
+	/** Another live language the query names ("español", "kitabu"): the page
+	    offers a link to that language's site (search.py language_hint). */
+	language_hint?: LanguageHint;
 	/** The verse the query quotes by its words ("John 3:16"). */
 	verse?: string;
 	/**
