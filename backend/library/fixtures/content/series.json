@@ -1272,6 +1272,19 @@
  }
 },
 {
+"model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "power-from-on-high"
+  ],
+  "language": "fr",
+  "title": "Le Saint-Esprit, ou la puissance d’en haut",
+  "description": "L’étude en deux volumes d’A. B. Simpson sur le Saint-Esprit à travers toute la Bible : les types, les emblèmes et les prophéties de l’Ancien Testament dans la première partie, et le Nouveau Testament, des Évangiles à l’Apocalypse, dans la seconde.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
+ }
+},
+{
  "model": "library.seriestranslation",
  "fields": {
   "series": [

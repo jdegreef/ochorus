@@ -21423,6 +21423,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fr/power-from-on-high-new-testament": {
+			"ground": "28f3f7a8ba7ed50cc82640e4b9b94a179bfa629a9c1a48949ba41f71e6a4dc8f",
+			"style": "revival",
+			"volume": "2",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fr/power-through-prayer": {
 			"ground": "071275bf69fa6542954e4e693d88f4fb5bed861087179716819d0408c65d3911",
 			"style": "devotional",
