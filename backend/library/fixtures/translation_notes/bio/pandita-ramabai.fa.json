@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "pandita-ramabai",
+ "language": "fa",
+ "job_issue": 12055,
+ "note": [
+  "Ramabai's “Prove Me now” (Malachi 3:10) takes OWB-fa's own words, “مرا در این بیازمایید”, in the pull-quote (block 20), the closing paragraph (block 34) and the Q&A; OWB-fa has no word for “now”. The “Still Small Voice” (1 Kings 19:12) is an allusion, not a quotation, and is not recorded."
+ ],
+ "references": [
+  {
+   "reference": "Malachi 3:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  }
+ ]
+}
