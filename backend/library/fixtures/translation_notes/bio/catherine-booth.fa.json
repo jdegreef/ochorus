@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "catherine-booth",
+ "language": "fa",
+ "job_issue": 12038,
+ "note": [
+  "2 Corinthians 6:14a (the verse that ended her engagement) and 2 Corinthians 12:9a (the text on her sickroom wall, also in the Q&A) are OWB-fa verbatim. 'A fool for Christ' (1 Corinthians 4:10) is her own phrase, not a quotation, and is not listed."
+ ],
+ "references": [
+  {
+   "reference": "2 Corinthians 6:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "2 Corinthians 12:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  }
+ ]
+}

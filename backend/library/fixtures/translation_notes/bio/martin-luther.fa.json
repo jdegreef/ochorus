@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "martin-luther",
+ "language": "fa",
+ "job_issue": 12039,
+ "note": [
+  "Romans 1:17b (\"the righteous shall live by faith\", the <em> phrase of his discovery, also in the Q&A) is OWB-fa verbatim. Psalm 46 is named as the source of 'Ein feste Burg', not quoted; the hymn line is translated from the English."
+ ],
+ "references": [
+  {
+   "reference": "Romans 1:17b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  }
+ ]
+}

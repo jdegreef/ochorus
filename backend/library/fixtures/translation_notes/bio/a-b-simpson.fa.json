@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "a-b-simpson",
+ "language": "fa",
+ "job_issue": 12037,
+ "note": [
+  "The recited commission (KJV 'all power is given unto Me — go', no quote marks in the English) takes OWB-fa's words: Matthew 28:18b in «» and then 28:19a's «پس بروید» set unquoted after the dash, as the English sets 'go'."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 28:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 28:19a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  }
+ ]
+}
