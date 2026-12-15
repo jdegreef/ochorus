@@ -23043,40 +23043,6 @@
 			"caps": false,
 			"sitemark": null
 		},
-		"great-things": {
-			"ground": "acf86b9c519b16a457751ff6c10fbc80e96468892184d5525e8e08616b32b79a",
-			"style": "originals",
-			"volume": "2",
-			"script": "latin",
-			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
-			"art": true,
-			"scrim": 0.3,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[154, 102, 446, 131]
-				],
-				"title": [
-					[289, 283, 311, 327],
-					[104, 361, 496, 437]
-				],
-				"subtitle": [
-					[143, 495, 457, 523]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				271,
-				523
-			]
-		},
 		"growing-in-wisdom": {
 			"ground": "9fad74782c966323521d80fbc545a8f9f105d45188f8ab1b180ea7a43515b585",
 			"style": "originals",
@@ -26014,41 +25980,6 @@
 				498
 			]
 		},
-		"hide-it-post-it-say-it": {
-			"ground": "3358e8b392494f79663e9da630e20a38656a56777cd29e47a94b50017f9ece7c",
-			"style": "originals",
-			"volume": "3",
-			"script": "latin",
-			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
-			"art": true,
-			"scrim": 0.6,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[154, 102, 446, 131]
-				],
-				"title": [
-					[290, 250, 310, 294],
-					[114, 328, 486, 404],
-					[174, 394, 426, 470]
-				],
-				"subtitle": [
-					[143, 528, 457, 556]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				238,
-				556
-			]
-		},
 		"hide-it-post-it-say-it-children": {
 			"ground": "9e107b63645281cc5921f4bb69022704cd03c2279361ea7d7169bbd53f91a97d",
 			"style": "young",
@@ -26503,6 +26434,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/a-retrospect": {
+			"ground": "d442d3627980efa109c45f93d648be52beafd638be3687b547d065b921acde36",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/a-retrospect-children": {
 			"ground": "bf2c9afa0de94f2ddb2b458ad3ba476e748c1267b9f23c8d09d8610990216312",
 			"style": "young",
@@ -26612,6 +26558,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/all-things-for-good": {
+			"ground": "eca4b738250de3d0abc050d21fd372a711cef32719d4ddf132a340183461b5d7",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
@@ -26909,6 +26870,21 @@
 				173,
 				549
 			]
+		},
+		"id/gleanings-among-the-sheaves": {
+			"ground": "1f45659f3ce7e4e1d8e58afda5187bbe9a0563c7fd6151373f4237c9302cb98e",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"id/gospel-of-john": {
 			"ground": "7d6951fc77af568931e11df0c8b8fd8c03371666abea2add3f98915c385fb626",
@@ -27515,6 +27491,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/prayer-and-praying-men": {
+			"ground": "6fcf48d2a7c0253045817dfd72b99bd673aaf5a1f3fc7163cf1e6a5324c99232",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/prayer-the-pulse-of-life": {
 			"ground": "0f3e23155d0ed3f43d844e71eab5ff0e4a3fb2da192c5301e9081231cd89e2ec",
 			"style": "house",
@@ -27657,6 +27648,44 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/soar-like-the-eagle-3": {
+			"ground": "1ae40a47a1f006efa8760122b406ee3e081e398da418101c0b3aa507c7024d06",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "150 62 8",
+			"matte": true,
+			"fade": 0.8,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[167, 157, 433, 297],
+					[66, 266, 534, 406],
+					[160, 375, 440, 515]
+				],
+				"subtitle": [
+					[64, 513, 536, 551]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				549
+			]
+		},
 		"id/talks-to-the-farmer-children": {
 			"ground": "2564724deb6428eb1465fc3205cb2f766a97f5a203f6969e120a6178459b0d74",
 			"style": "young",
@@ -27689,6 +27718,40 @@
 			"middle": [
 				290,
 				504
+			]
+		},
+		"id/the-bruised-reed": {
+			"ground": "40a902118db551c581b8cae1fe6dc7d220757886f5e0c86f09b92829dec3bb9e",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[153, 102, 447, 131]
+				],
+				"title": [
+					[128, 289, 472, 382],
+					[208, 365, 392, 458]
+				],
+				"subtitle": [
+					[142, 509, 458, 530]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				265,
+				530
 			]
 		},
 		"id/the-christians-secret-of-a-happy-life-4": {
@@ -27771,6 +27834,43 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/the-key-in-my-hand": {
+			"ground": "7f1b4a0584002249cbc21793d40f1c78b3d9bad05817538de3a08456aa2858b1",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "128 52 50",
+			"matte": true,
+			"fade": 0.74,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[155, 157, 445, 297],
+					[133, 266, 467, 406]
+				],
+				"subtitle": [
+					[187, 404, 413, 442]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				441
+			]
 		},
 		"id/the-life-of-trust-children": {
 			"ground": "c9631892445fc80ff3e0bdba696e065019797a23b085078f5bbf0ed2a262e9f6",
@@ -63546,40 +63646,6 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
-		},
-		"yes-in-him": {
-			"ground": "571413637447ad39fd42af4f21a4deb0bf4434d7750a607584499ce53f81ae94",
-			"style": "originals",
-			"volume": "1",
-			"script": "latin",
-			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
-			"art": true,
-			"scrim": 0.45,
-			"lift": 1.45,
-			"medallion": null,
-			"layout": "framed",
-			"bar": 0,
-			"caps": false,
-			"sitemark": null,
-			"rows": {
-				"byline": [
-					[154, 102, 446, 131]
-				],
-				"title": [
-					[292, 283, 308, 327],
-					[141, 361, 459, 437]
-				],
-				"subtitle": [
-					[143, 495, 457, 523]
-				],
-				"mark": [
-					[232, 664, 368, 746]
-				]
-			},
-			"middle": [
-				271,
-				523
-			]
 		},
 		"zechariah": {
 			"ground": "05be89abbdc33b3db42191912e1e635b957ca01d47af109f980414296c14fd93",

@@ -30,6 +30,7 @@
 		type Trend
 	} from '$lib/library-admin';
 	import { ApiError } from '$lib/api';
+	import { searchTriageText } from '$lib/searchTriageText';
 
 	const stats = adminResource(
 		getAdminSearchStats,
@@ -200,6 +201,24 @@
 	const openCount = $derived(
 		(data?.unanswered_by_language ?? []).reduce((n, l) => n + openQueries(l).length, 0)
 	);
+	// "Copy list": every triage tab as plain text, to paste into a planning thread
+	// or a doc. If the browser refuses the clipboard, the text is shown instead.
+	let copyState = $state<'idle' | 'copied' | 'shown'>('idle');
+	let copyText = $state('');
+	async function copyTriage() {
+		copyText = searchTriageText(
+			(data?.unanswered_by_language ?? []).map((l) => ({ ...l, queries: openQueries(l) })),
+			decided
+		);
+		try {
+			await navigator.clipboard.writeText(copyText);
+			copyState = 'copied';
+			setTimeout(() => (copyState = 'idle'), 2500);
+		} catch {
+			copyState = 'shown';
+		}
+	}
+
 	// "Found, but not opened", minus what was pinned this session.
 	const unopened = $derived(
 		(data?.unopened_queries ?? []).filter(
@@ -632,8 +651,24 @@
 									onclick={() => (tab = key as TriageTab)}>{label} <span class="tabular-nums">{n}</span></button
 								>
 							{/each}
+							<button
+								type="button"
+								class="rounded-full border border-border px-3 py-1 text-small text-muted hover:text-text"
+								title="Copy the Open, Wanted and Handled lists as plain text"
+								onclick={copyTriage}>{copyState === 'copied' ? 'Copied' : 'Copy list'}</button
+							>
 						</div>
 					</div>
+					{#if copyState === 'shown'}
+						<!-- The clipboard was refused: the same text, selectable by hand. -->
+						<textarea
+							readonly
+							rows="8"
+							class="mb-4 w-full rounded-card border border-border bg-surface p-3 font-mono text-small"
+							aria-label="Unanswered searches as text"
+							value={copyText}
+							onfocus={(e) => e.currentTarget.select()}></textarea>
+					{/if}
 
 					{#if tab === 'open'}
 						<p class="mb-5 text-small text-muted">
