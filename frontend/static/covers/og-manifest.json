@@ -26841,6 +26841,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/cheque-book": {
+			"ground": "ae2cf424f4c8683af383302d9c5a4ba079b62decc08260c846fd2d7e4018da7e",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/clothed-with-strength-and-dignity": {
 			"ground": "c88a66b62a4415e771294f844e8ddddf59f3583be475f31bc61dcb8a7d72c92d",
 			"style": "originals",
@@ -27866,6 +27881,21 @@
 				549
 			]
 		},
+		"id/spurgeon-on-prayer": {
+			"ground": "6b8cca904177d1f1d313f9b49a74142d1c6a5ff177f1094e0d9197a24ba6dc2a",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/talks-to-the-farmer-children": {
 			"ground": "2564724deb6428eb1465fc3205cb2f766a97f5a203f6969e120a6178459b0d74",
 			"style": "young",
@@ -27965,6 +27995,21 @@
 				259,
 				536
 			]
+		},
+		"id/the-fundamental-doctrines-of-the-christian-faith": {
+			"ground": "256dc87aa650e0df2b9bacb1a9e1e264e381adcf137886b01a6ff6885ae1f497",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"id/the-imitation-of-christ": {
 			"ground": "7b9dbb0fb84bec27d4cd064558ba511a90fec2d7b0ceb44dc0fba18a58b6513a",
@@ -28214,6 +28259,21 @@
 				370
 			]
 		},
+		"id/the-reformed-pastor": {
+			"ground": "8e6083dec1e95ea099f250774444e1e6a3bd8620b02fb762ad0609223775fbd4",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/the-secret-of-guidance": {
 			"ground": "43f1318dae663ec6ee96cf39189f66db40f4bef327840a0979b2fcb0c522d2c9",
 			"style": "devotional",
@@ -28243,6 +28303,38 @@
 			"middle": [
 				290,
 				505
+			]
+		},
+		"id/the-unselfishness-of-god": {
+			"ground": "48f103e02b97866f1f7ef4b9dff362b4971aa9f2c58de4b71bbfb87971182678",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[84, 254, 516, 336],
+					[108, 326, 492, 408],
+					[151, 398, 449, 480]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				259,
+				536
 			]
 		},
 		"id/the-way-to-god": {
@@ -28338,6 +28430,41 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/watchman-nee-a-life": {
+			"ground": "aa399b2d48540779f1decf1977c102c18b446ca9efd00f9daa0735bbe5ebdde5",
+			"style": "house",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": "a168f2144f009cece5fc01c0f4bc3dc6e6bcdd22ff525f97df73af446d1362ab",
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[107, 393, 493, 483],
+					[233, 477, 367, 567]
+				],
+				"subtitle": [
+					[87, 586, 513, 614],
+					[100, 614, 500, 642]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				153,
+				642
+			]
 		},
 		"id/women-who-moved-heaven-2": {
 			"ground": "48115268f01abeaf9c60c56e465052b59c40bb8ef2fb426ea1df263e45354a83",
