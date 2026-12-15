@@ -16592,6 +16592,66 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/brave-for-god": {
+			"ground": "1b53eea1447cb8b4f9e43c6e0b26bf276bbda029687f4faa555835b7930a9f81",
+			"style": "young",
+			"volume": "۱",
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/brave-for-god-2": {
+			"ground": "b36d5888516aab07bccf6c8cdbf0e2d1dd6eedb3aa62cd27f1b7b572130ee6eb",
+			"style": "young",
+			"volume": "۲",
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/brave-for-god-3": {
+			"ground": "26b85d55e1c95d2ed053e6dbbe7d3acbc54c8308359929105797a0a796c5f35b",
+			"style": "young",
+			"volume": "۳",
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/brave-for-god-4": {
+			"ground": "ef37a248451e68e3aea1dd5044c55f633107cb088859d19d917904719f8b6eba",
+			"style": "young",
+			"volume": "۴",
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/slate",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/clothed-with-strength-and-dignity": {
 			"ground": "2b7c5c9211827085991cd73bc0dffacfbde7af524d3df1f655ffdedbef543f46",
 			"style": "originals",
@@ -16815,6 +16875,21 @@
 				490
 			]
 		},
+		"fa/pilgrims-progress-teens": {
+			"ground": "73b9b39d9577a77f5f7fc569e6cd81bba32f3adc648d53cb5c4f7d5d6644a306",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/power-through-prayer": {
 			"ground": "d9d40ee71285f4efc42840773e204a368fe8c2e4fb03e25c76db7f7f4b1ad413",
 			"style": "devotional",
@@ -16858,6 +16933,40 @@
 			"middle": [
 				322,
 				473
+			]
+		},
+		"fa/rooted-1": {
+			"ground": "c62572e06588b4d59bafbc7a869b25127f113577f4ff2fee601cb752a6073549",
+			"style": "young",
+			"volume": "۱",
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[289, 268, 311, 312],
+					[190, 357, 410, 438]
+				],
+				"subtitle": [
+					[94, 502, 506, 541]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				256,
+				539
 			]
 		},
 		"fa/talks-to-the-farmer-children": {
