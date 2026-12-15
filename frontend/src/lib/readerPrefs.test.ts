@@ -193,8 +193,17 @@ describe('readerPrefs store', () => {
 });
 
 describe('load(): a stored measure beats the device default', () => {
-	const setWidth = (w: number) =>
+	// load() asks min-width media queries, not innerWidth. jsdom 31.2+ has a
+	// matchMedia of its own that answers for its fixed 1024px window, so stub it
+	// to answer for `w` too (older jsdom has none and falls back to innerWidth).
+	const setWidth = (w: number) => {
 		Object.defineProperty(window, 'innerWidth', { value: w, configurable: true, writable: true });
+		vi.stubGlobal('matchMedia', (query: string) => {
+			const min = /\(min-width:\s*(\d+)px\)/.exec(query);
+			return { matches: min ? w >= Number(min[1]) : false, media: query } as MediaQueryList;
+		});
+	};
+	afterEach(() => vi.unstubAllGlobals());
 
 	it('picks the tablet default only when nothing is stored', () => {
 		setWidth(800);
