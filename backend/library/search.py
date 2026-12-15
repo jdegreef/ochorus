@@ -17,6 +17,7 @@ are plain text either way; the client escapes them and renders the markers as
 
 from __future__ import annotations
 
+import copy
 import difflib
 import re
 from contextlib import contextmanager, nullcontext
@@ -64,10 +65,10 @@ from .models import (
     TopicSermon,
     TopicTranslation,
 )
-from .people import People, fold, strongest
+from .people import People, bare, fold, letters, strongest
 from .people import words as name_words
 from .scripture import quoted_reference, reference_verse_ids
-from .search_aliases import books_named, display_name, other_names
+from .search_aliases import books_named, display_name, holds, other_names
 from .search_answers import ANSWER_CAP, answer_hits
 from .search_quotes import QUOTE_CAP, quote_hits
 
@@ -434,12 +435,14 @@ def _index_scans(language: str):
             cursor.execute("SELECT set_config('enable_seqscan', %s, true)", [previous])
 
 
-def search_library(q: str, language: str, scope=None) -> list[dict]:
+def search_library(q: str, language: str, scope=None, *, relax: bool = True) -> list[dict]:
     """Ranked search hits for ``q`` in ``language``.
 
     Entities (books, authors, topics, plans, articles) plus passages (chapters,
     sermons), merged and capped at ``MAX_RESULTS``. ``scope`` narrows the search
-    to one author / topic / book — see ``_scoped``.
+    to one author / topic / book — see ``_scoped``. ``relax=False`` skips the
+    any-word fallback, for an admin report asking whether the query's WORK
+    exists, which a match on one of its words doesn't show.
     """
     qs = _base_querysets(language, scope)
     # Only the two kinds the scripture-reference pass below still needs by name;
@@ -447,10 +450,14 @@ def search_library(q: str, language: str, scope=None) -> list[dict]:
     chapters, sermons = qs["chapter"], qs["sermon"]
 
     ctx = _Ctx(q=q, language=language)
-    if uses_fts(language):
-        base = _search_postgres(ctx, qs)
-    else:
-        base = _search_fallback(ctx, qs)
+    search = _search_postgres if uses_fts(language) else _search_fallback
+    base = search(ctx, qs)
+    if not base and relax and ctx.relaxable():
+        # Nothing holds every word: show what holds the most of them. Decided
+        # on the same test count_by_type and page_by_type make, so the counts
+        # and the "show more" pages describe this list.
+        ctx = ctx.relax()
+        base = search(ctx, qs)
 
     # If the query is itself a scripture reference, lead with everything that
     # engages the passage — sermons preached on an overlapping text, then
@@ -589,9 +596,41 @@ class _Ctx:
     def __init__(self, q: str, language: str):
         self.q = q
         self.language = language
+        #: Matching ANY of the query's words rather than all of them — the
+        #: fallback for a query that found nothing (see ``relaxed_words``).
+        self.relaxed = False
         self._people = None
         self._books = None
         self._corrected = None
+
+    @property
+    def relaxed_words(self) -> list[str]:
+        """The words a relaxed search matches any of: the query's own and its
+        corrections', once each, single letters left out ("l;e" is not a
+        word) except where one character is one (Japanese, Chinese)."""
+        out: dict[str, str] = {}
+        for text in (self.q, self.corrected or ""):
+            for w in positive_words(text, self.language):
+                if self.language in SUBSTRING_LANGUAGES or letters(w) >= 2:
+                    out.setdefault(w.lower(), w)
+        return list(out.values())
+
+    def relaxable(self) -> bool:
+        """Whether a strict miss may be retried as ``relaxed``: there are two or
+        more words to match any of, and the query isn't a chapter-and-verse
+        reference (that has its own hits, and "romans 8 28" as "romans OR 8 OR
+        28" is noise under them). A digit first, as _scripture_chapter_hits
+        asks: the parser reads "john macarthur" as the Gospel of John."""
+        return len(self.relaxed_words) >= 2 and not (
+            any(c.isdigit() for c in self.q) and reference_verse_ids(self.q)
+        )
+
+    def relax(self):
+        """This search, matching any of its words; what was read off the query
+        (people, corrections, other titles) is shared, not recomputed."""
+        relaxed = copy.copy(self)
+        relaxed.relaxed = True
+        return relaxed
 
     def _read_people(self):
         if self._people is None:
@@ -670,14 +709,43 @@ def _author_names(language: str) -> list[tuple[int, str]]:
 
 def _aliased_books(ctx) -> list[tuple[str, str]]:
     """(slug, title in this language) of the books the query names by another
-    title ("de civitate dei" → The City of God), from library/search_aliases.py."""
-    slugs = books_named(name_words(ctx.q))
+    title ("de civitate dei" → The City of God), from library/search_aliases.py
+    — or by their English one: "the gospel of matthew", typed on the Spanish
+    site, is El Evangelio según Mateo."""
+    typed = name_words(ctx.q)
+    slugs = books_named(typed)
+    if ctx.language != "en":
+        slugs += _english_titled(typed)
     if not slugs:
         return []
     return list(
         Book.objects.filter(slug__in=slugs, language=ctx.language, is_published=True)
         .values_list("slug", "title")
     )
+
+
+def _english_titled(typed: list[str]) -> list[str]:
+    """Slugs of the English books whose whole title the query holds, as
+    consecutive words (``search_aliases.holds``), a leading article optional.
+    A title of fewer than two real words must BE the query: "grace" alone may
+    name Grace, but "of prayer" inside "the power of prayer" isn't Of Prayer."""
+
+    def compute():
+        out = []
+        for slug, title in Book.objects.filter(is_published=True, language="en").values_list(
+            "slug", "title"
+        ):
+            want = name_words(title)
+            if len(want) > 2 and want[0] in ("the", "a", "an"):
+                want = want[1:]
+            out.append((slug, want, sum(letters(w) >= 4 for w in want) >= 2))
+        return out
+
+    return [
+        slug
+        for slug, want, long in memoized("english-titles", compute)
+        if (holds(typed, want) if long else typed == want)
+    ]
 
 
 #: A name match's weight in the merged list. One the query unmistakably IS
@@ -707,7 +775,13 @@ def _query(ctx):
     """The SearchQuery for ``ctx``: the query as typed, OR'd with its person
     spelt the library's way ("d l moody" also asks for "dwight l moody"), and
     with the title of any book it names by another one ("de civitate dei" also
-    asks for the phrase "The City of God")."""
+    asks for the phrase "The City of God").
+
+    Relaxed (``_Ctx.relaxed``), any one of the query's words will do instead:
+    "mambo vinavyo hitajika tunapoingia patakatifu pa patakatifu" finds Njia ya
+    Kuingia Patakatifu pa Patakatifu, ranked by how much of the query it holds."""
+    if ctx.relaxed:
+        return search_query(" OR ".join(ctx.relaxed_words), ctx.language)
     query = search_query(ctx.q, ctx.language)
     if ctx.rewritten:
         query = query | search_query(ctx.rewritten, ctx.language)
@@ -1083,16 +1157,27 @@ def _match(kind: str, ctx, qs):
     # A person the query names is found by name, not only by the words of it
     # that full-text search can read (library/people.py).
     named = Q(pk__in=[m.pk for m in ctx.people]) if kind == "author" else Q(pk__in=[])
+    if ctx.relaxed and kind == "author":
+        # A person is found by name or not at all: any one word of "gospel of
+        # john" is no search for every John, nor "the" for every bio holding it.
+        return qs.filter(named)
     if not uses_fts(ctx.language):
-        predicate = _lite_match(kind, ctx.q, ctx.language) | named
-        if ctx.corrected:
-            predicate |= _lite_match(kind, ctx.corrected, ctx.language)
+        if ctx.relaxed:
+            # Any word will do (see _query); the strict readings of the query
+            # (its correction, its person's works) have already found nothing.
+            predicate = Q(pk__in=[])
+            for word in ctx.relaxed_words:
+                predicate |= _lite_q(kind, word, ctx.language)
+        else:
+            predicate = _lite_match(kind, ctx.q, ctx.language) | named
+            if ctx.corrected:
+                predicate |= _lite_match(kind, ctx.corrected, ctx.language)
         person = ctx.person
-        if person and kind in _AUTHOR_FIELD:
+        if person and kind in _AUTHOR_FIELD and not ctx.relaxed:
             # Their works, narrowed by whatever else was typed ("moody prayer").
             works = Q(**{_AUTHOR_FIELD[kind]: person.pk})
             if person.rest:
-                works &= _lite_match(kind, " ".join(person.rest), ctx.language)
+                works &= _lite_match(kind, " ".join(person.rest_typed), ctx.language)
             predicate |= works
         book_slugs = [slug for slug, _ in ctx.aliased_books]
         if book_slugs and kind in ("book", "chapter"):
@@ -1143,8 +1228,9 @@ _ORDER = {
 SORTS = ("relevance", "title", "newest")
 
 
-def count_by_type(q: str, language: str, scope=None) -> tuple[dict, dict]:
-    """(counts, capped) per type — how many matches actually exist.
+def count_by_type(q: str, language: str, scope=None, *, relax: bool = True) -> tuple[dict, dict]:
+    """(counts, capped) per type — how many matches actually exist (``relax`` as
+    for ``search_library``).
 
     Counting stops at ``COUNT_CEILING`` and ``capped[kind]`` says when it did, so
     the reader is shown "200+" rather than a number we didn't finish computing.
@@ -1162,14 +1248,21 @@ def count_by_type(q: str, language: str, scope=None) -> tuple[dict, dict]:
             counts[kind] = n
             capped[kind] = n >= COUNT_CEILING
 
-    # In _base_querysets' order either way, so the totals serialise stably.
-    for kind in querysets:
-        if kind not in TOASTED:
-            tally(kind)
-    with _index_scans(language):
+    def tally_all():
+        # In _base_querysets' order either way, so the totals serialise stably.
         for kind in querysets:
-            if kind in TOASTED:
+            if kind not in TOASTED:
                 tally(kind)
+        with _index_scans(language):
+            for kind in querysets:
+                if kind in TOASTED:
+                    tally(kind)
+
+    tally_all()
+    if not counts and relax and ctx.relaxable():
+        # As search_library does: counted as the list it describes was found.
+        ctx = ctx.relax()
+        tally_all()
     for kind, n in (
         ("quote", len(quote_hits(q, language, ctx.writer, scope))),
         ("answer", len(answer_hits(q, language, scope))),
@@ -1231,20 +1324,28 @@ def page_by_type(
         return hits[offset : offset + limit]
     if kind not in CAPS:
         return []
-    ctx = _Ctx(q=q, language=language)
-    qs = _match(kind, ctx, _base_querysets(language, scope)[kind])
+    eligible = _base_querysets(language, scope)[kind]
 
-    if sort in ("title", "newest"):
-        qs = qs.order_by(*_ORDER[kind][sort])
-    elif uses_fts(language):
-        qs = _pg_rank_order(kind, ctx, qs)
-    else:
+    def ordered(ctx):
+        qs = _match(kind, ctx, eligible)
+        if sort in ("title", "newest"):
+            return qs.order_by(*_ORDER[kind][sort])
+        if uses_fts(language):
+            return _pg_rank_order(kind, ctx, qs)
         if kind == "author":
             qs = qs.annotate(name_score=_name_order(ctx))
-        qs = qs.order_by(*(("-name_score",) if kind == "author" else ()), *_ORDER[kind]["natural"])
+        return qs.order_by(*(("-name_score",) if kind == "author" else ()), *_ORDER[kind]["natural"])
 
+    ctx = _Ctx(q=q, language=language)
     with _index_scans(language) if kind in TOASTED else nullcontext():
-        return [_hit_for(kind, row, ctx) for row in qs[offset : offset + limit]]
+        qs = ordered(ctx)
+        rows = list(qs[offset : offset + limit])
+        # A page of the relaxed list the merged search fell back to: this kind
+        # has no strict match at all (a page past the end of one is just empty).
+        if not rows and ctx.relaxable() and not (offset and qs.exists()):
+            ctx = ctx.relax()
+            rows = list(ordered(ctx)[offset : offset + limit])
+        return [_hit_for(kind, row, ctx) for row in rows]
 
 
 def _hit_for(kind: str, row, ctx) -> dict:
@@ -1550,7 +1651,13 @@ CORRECT_MIN_LEN = 4
 #: difflib ratio a correction must reach ("humilty" -> "humility" is 0.93,
 #: "sorry" -> "worry" 0.8 — so the bar sits just above that).
 CORRECT_CUTOFF = 0.82
-_TITLE_WORD = re.compile(rf"[^\W\d_]{{{CORRECT_MIN_LEN},}}", re.UNICODE)
+_TITLE_WORD = re.compile(r"[^\W\d_]+", re.UNICODE)
+
+
+def _title_words(text: str) -> list[str]:
+    """``text``'s words long enough to correct to (``people.letters``: an
+    Ethiopic syllable counts two, so ጴጥሮስ is long enough)."""
+    return [w for w in _TITLE_WORD.findall(text or "") if letters(w) >= CORRECT_MIN_LEN]
 
 
 def _title_vocabulary(language: str) -> list[str]:
@@ -1563,7 +1670,7 @@ def _title_vocabulary(language: str) -> list[str]:
         vocab: set[str] = set()
 
         def add(text):
-            vocab.update(w.lower() for w in _TITLE_WORD.findall(text or ""))
+            vocab.update(w.lower() for w in _title_words(text))
 
         for title, subtitle in Book.objects.filter(
             is_published=True, language=language
@@ -1609,6 +1716,14 @@ def _in_library(word: str, language: str) -> bool:
     ).exists()
 
 
+def _spelling(word: str) -> str:
+    """``word`` as a correction compares it: folded (``people.fold``: no
+    accents, an Ethiopic letter as its row's first form) and without an Amharic
+    possessive የ, so "ጴጥሮሰ" meets the title's "የጴጥሮስ" as "oracion" meets
+    "oración"."""
+    return fold(bare(word))
+
+
 def correction(q: str, language: str) -> str | None:
     """``q`` with its misspelt words corrected to title words, or None.
 
@@ -1623,27 +1738,39 @@ def correction(q: str, language: str) -> str | None:
     def compute():
         vocab = _title_vocabulary(language)
         known = set(vocab)
-        # A title word typed without its accents ("oracion", "priere") is the
-        # word itself, whatever else the library holds.
-        unaccented = {fold(w): w for w in vocab if fold(w) != w}
+        # Title words as spelt for comparing, each back to the word itself (the
+        # first, of several that compare alike: any is a word of a title).
+        spelt: dict[str, str] = {}
+        for w in vocab:
+            spelt.setdefault(_spelling(w), w)
         fixed: dict[str, str] = {}
         for negated, word in query_tokens(q):
             low = word.lower()
             if (
                 negated
                 or word == "OR"
-                or len(low) < CORRECT_MIN_LEN
+                or letters(low) < CORRECT_MIN_LEN
                 or not low.isalpha()
                 or low in known
                 or low in fixed
             ):
                 continue
-            if low in unaccented:
-                fixed[low] = unaccented[low]
+            # A title word typed without its accents ("oracion", "priere"), or
+            # with an Ethiopic vowel slip ("ጴጥሮሰ"), is the word itself, whatever
+            # else the library holds.
+            key = _spelling(low)
+            if key in spelt:
+                fixed[low] = spelt[key]
                 continue
-            close = difflib.get_close_matches(low, vocab, n=1, cutoff=CORRECT_CUTOFF)
-            if close and not _in_library(word, language):
-                fixed[low] = close[0]
+            # Else one letter or so out — judged as typed: folded, an Ethiopic
+            # word has lost its vowels, and too many words sit that close — or
+            # the opening of exactly one title word ("ጴጥረ" of ጴጥሮስ).
+            to = next(iter(difflib.get_close_matches(low, vocab, n=1, cutoff=CORRECT_CUTOFF)), None)
+            if to is None:
+                opens = [k for k in spelt if k.startswith(key) and len(key) >= 0.6 * len(k)]
+                to = spelt[opens[0]] if len(opens) == 1 else None
+            if to and not _in_library(word, language):
+                fixed[low] = to
         if not fixed:
             return None
         return re.sub(
@@ -1653,6 +1780,46 @@ def correction(q: str, language: str) -> str | None:
         )
 
     return memoized("correction", compute, q, language)
+
+
+# --- Another language -----------------------------------------------------------
+# "español", "livre en français", "kitabu", typed on the English site: the reader
+# is asking for another language's shelf, which no text search here can give
+# them. The response names it, and the page links there.
+
+#: Words that ask for a language without naming it — its word for "book(s)".
+LANGUAGE_WORDS = {
+    "es": ("libro", "libros"),
+    "fr": ("livre", "livres"),
+    "pt": ("livro", "livros"),
+    "sw": ("kitabu", "vitabu"),
+}
+
+
+def language_hint(q: str, language: str) -> dict | None:
+    """The live language, other than ``language``, that ``q`` names — by its
+    English or its own name ("spanish", "español"), or by a LANGUAGE_WORDS word —
+    as ``{code, name, native_name}``; the first the query names, or None."""
+    from .languages import language_map
+    from .models import Language
+
+    names = [
+        (want, entry)
+        for code, entry in language_map().items()
+        if code != language and entry["status"] == Language.Status.LIVE
+        for want in (
+            name_words(re.sub(r"\(.*?\)", " ", entry["name"])),  # "Chinese (Simplified)"
+            name_words(entry["native_name"]),
+            *([w] for w in LANGUAGE_WORDS.get(code, ())),
+        )
+        if want
+    ]
+    typed = name_words(q)
+    for i in range(len(typed)):
+        for want, entry in names:
+            if typed[i : i + len(want)] == want:
+                return {k: entry[k] for k in ("code", "name", "native_name")}
+    return None
 
 
 # --- Did-you-mean -------------------------------------------------------------

@@ -1444,7 +1444,8 @@ class AdminSearchGapView(APIView):
         for code in live_codes():
             if code == language:
                 continue
-            counts, _ = count_by_type(q, code)
+            # Strict: a work matching one word of the query is no gap answered.
+            counts, _ = count_by_type(q, code, relax=False)
             total = sum(counts.values())
             if not total:
                 continue
@@ -1454,7 +1455,7 @@ class AdminSearchGapView(APIView):
             # Only languages that HAVE matches are searched in full, bounding the
             # extra work to the few that qualify (the counters above already
             # scanned every language; this adds a full search only where it pays).
-            for hit in search_library(q, code):
+            for hit in search_library(q, code, relax=False):
                 work = hit_work(hit)
                 if work is None:
                     continue
