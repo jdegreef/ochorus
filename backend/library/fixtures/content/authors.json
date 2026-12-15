@@ -10855,5 +10855,40 @@
         }
       ]
     }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "barnabas",
+      "name": "Barnabas",
+      "bio": "Barnabas is the name the early church gave to the writer of the Epistle of Barnabas. Clement of Alexandria, around AD 200, took him for the Barnabas who preached with Paul among the Gentiles; the letter never claims that, and its translators J. B. Lightfoot and J. R. Harmer judged it the work of an unknown Christian, probably of Alexandria, written between AD 70 and 132.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": null,
+      "death_year": null,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-15T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Epistle_of_Barnabas"
+      ]
+    }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "anonymous",
+      "name": "Anonymous",
+      "bio": "Some of the oldest Christian writings have come down without their writers’ names. Among them is the Didache, or Teaching of the Twelve Apostles, a church manual of the late first or early second century: its title credits the teaching to the apostles, but who gathered it is unknown.",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": null,
+      "death_year": null,
+      "original_language": "en",
+      "is_imprint": false,
+      "list_in_biographies": false,
+      "created_at": "2026-12-15T12:00:00Z",
+      "same_as": []
+    }
   }
 ]

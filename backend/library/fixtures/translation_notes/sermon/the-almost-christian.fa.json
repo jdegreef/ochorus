@@ -1,0 +1,519 @@
+{
+ "kind": "sermon",
+ "slug": "the-almost-christian",
+ "language": "fa",
+ "job_issue": 12136,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Acts 26:28",
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "the sermon turns on KJV 'Almost thou persuadest me'; OWB reads 'in a short time', which would undo the title and argument"
+  },
+  {
+   "reference": "Romans 13:8",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "allusion ('to owe no man anything')"
+  },
+  {
+   "reference": "Exodus 20:7",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "allusion recast into description"
+  },
+  {
+   "reference": "Romans 12:14",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "allusion recast into description"
+  },
+  {
+   "reference": "Matthew 5:34",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "allusion recast into description"
+  },
+  {
+   "reference": "Matthew 5:37",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "allusion re-personed ('his yea is yea')"
+  },
+  {
+   "reference": "Exodus 20:10",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "allusion ('the stranger within his gates')"
+  },
+  {
+   "reference": "Ephesians 5:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Ephesians 4:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Ephesians 4:30",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "recast into Wesley's clause ('grieves the Holy Spirit... sealed to the day of redemption')"
+  },
+  {
+   "reference": "Ephesians 5:18",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "Wesley quotes KJV 'wine wherein is excess'; OWB reads 'do not get drunk'"
+  },
+  {
+   "reference": "Romans 12:18",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "allusion"
+  },
+  {
+   "reference": "Romans 12:19",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "allusion"
+  },
+  {
+   "reference": "Romans 12:17",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "allusion"
+  },
+  {
+   "reference": "Matthew 7:12",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "Wesley quotes the negative form of the golden rule, which is not the wording of Matthew 7:12"
+  },
+  {
+   "reference": "1 Corinthians 9:22",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "adapted ('that by all means he may help some')"
+  },
+  {
+   "reference": "Ecclesiastes 9:10",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "re-personed to the third person"
+  },
+  {
+   "reference": "Romans 12:11",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Wesley argues from KJV 'not slothful in business'; OWB wording differs"
+  },
+  {
+   "reference": "Galatians 6:10",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "re-personed and broken into fragments as Wesley quotes it"
+  },
+  {
+   "reference": "Zechariah 13:1",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "KJV 'fountain opened for sin and for uncleanness'; OWB clause recast"
+  },
+  {
+   "reference": "Titus 2:10",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "allusion ('adorn the gospel')"
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "Matthew 6:2",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "re-personed ('thou hast thy reward')"
+  },
+  {
+   "reference": "2 Corinthians 7:4",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "Wesley's 'great is my boldness' adapted from OWB"
+  },
+  {
+   "reference": "2 Corinthians 12:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "2 Samuel 6:22",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "allusion ('yet more vile')"
+  },
+  {
+   "reference": "Acts 24:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Ephesians 5:16",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "allusion ('redeeming the time')"
+  },
+  {
+   "reference": "Romans 1:9",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "allusion ('God is my record')"
+  },
+  {
+   "reference": "1 Timothy 6:12",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "re-personed from imperative to first person"
+  },
+  {
+   "reference": "Romans 9:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Mark 12:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "Luke 1:47",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "re-personed to the third person"
+  },
+  {
+   "reference": "1 Thessalonians 5:18",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "re-personed to the third person"
+  },
+  {
+   "reference": "Isaiah 26:8",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Wesley adapts KJV wording to the third person; OWB differs"
+  },
+  {
+   "reference": "Psalm 73:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "Galatians 6:14",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "re-personed to the third person"
+  },
+  {
+   "reference": "1 John 2:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "1 Corinthians 13:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "1 John 4:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "Mark 12:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "Luke 10:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "Numbers 16:22",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "allusion ('Father of the spirits of all flesh') recast"
+  },
+  {
+   "reference": "Ephesians 5:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "1 Corinthians 13:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "1 Corinthians 9:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "1 Corinthians 13:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "1 Corinthians 13:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "1 Corinthians 13:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 24
+  },
+  {
+   "reference": "1 John 5:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "John 1:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "1 John 5:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "John 3:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "John 5:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Acts 15:9",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "re-tensed ('purifies the heart')"
+  },
+  {
+   "reference": "2 Corinthians 7:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "Song of Solomon 8:6",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "allusion ('love stronger than death')"
+  },
+  {
+   "reference": "2 Corinthians 12:15",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "allusion ('to spend and to be spent')"
+  },
+  {
+   "reference": "Proverbs 15:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 29
+  },
+  {
+   "reference": "Ecclesiastes 9:10",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "re-personed to the first person"
+  },
+  {
+   "reference": "Colossians 3:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 30
+  },
+  {
+   "reference": "1 Peter 2:5",
+   "status": "self_rendered",
+   "block_index": 30,
+   "why": "recast to the singular in Wesley's sentence"
+  },
+  {
+   "reference": "Romans 5:5",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "allusion ('love of God shed abroad in your heart')"
+  },
+  {
+   "reference": "1 John 4:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 31
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "re-personed to 'thee'"
+  },
+  {
+   "reference": "Micah 7:19",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "allusion re-personed"
+  },
+  {
+   "reference": "Colossians 2:14",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "re-personed to 'thee'"
+  },
+  {
+   "reference": "Ephesians 1:7",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "re-personed to 'thee'"
+  },
+  {
+   "reference": "Romans 8:16",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "re-personed to 'thee'"
+  },
+  {
+   "reference": "Matthew 26:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Ephesians 5:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Isaiah 55:6",
+   "status": "self_rendered",
+   "block_index": 32,
+   "why": "adapted to the singular"
+  },
+  {
+   "reference": "Exodus 33:19",
+   "status": "self_rendered",
+   "block_index": 32,
+   "why": "re-personed ('his goodness to pass before thee')"
+  },
+  {
+   "reference": "Exodus 34:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Exodus 34:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Philippians 3:14",
+   "status": "self_rendered",
+   "block_index": 32,
+   "why": "allusion ('prize of thy high calling')"
+  },
+  {
+   "reference": "Romans 5:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "2 Timothy 1:12",
+   "status": "self_rendered",
+   "block_index": 32,
+   "why": "allusion re-personed"
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Luke 18:1",
+   "status": "self_rendered",
+   "block_index": 32,
+   "why": "re-personed to 'thou'"
+  },
+  {
+   "reference": "John 21:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Romans 3:24",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "allusion recast to the first person plural"
+  },
+  {
+   "reference": "Romans 5:1",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "allusion recast"
+  },
+  {
+   "reference": "Romans 5:2",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "allusion recast"
+  },
+  {
+   "reference": "Romans 5:5",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "allusion recast"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "kind": "sermon",
+ "slug": "why-is-god-a-stranger-in-the-land",
+ "language": "fa",
+ "job_issue": 12182,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Jeremiah 14:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Jeremiah 14:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Song of Solomon 1:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 3
+  },
+  {
+   "reference": "Isaiah 48:4",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Preacher re-persons the verse (thy neck -> their neck); built on the OWB wording but shifted to third person plural."
+  },
+  {
+   "reference": "Isaiah 3:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "Jeremiah 14:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "Jeremiah 8:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Jude 1:23a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Philippians 3:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "2 Corinthians 5:11a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "2 Corinthians 4:13b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Jeremiah 14:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "Genesis 49:4a",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Preacher adapts KJV 'Unstable as water, thou shalt not excel' to 'you do not excel'; OWB's wording (sarkash, losing first place) does not carry the point, so rendered from the English."
+  },
+  {
+   "reference": "Matthew 18:19b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Acts 4:31b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Isaiah 5:6b",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Woven allusion, re-personed to 'on us' and set in the present; follows OWB's sense but not its words."
+  },
+  {
+   "reference": "Jeremiah 14:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Song of Solomon 5:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Song of Solomon 5:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Isaiah 53:2b",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "Woven paraphrase moved from 'our' to 'their' and applied to Christ; follows OWB's phrasing with the persons changed."
+  },
+  {
+   "reference": "Psalm 72:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "Jeremiah 14:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "Acts 3:20a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  }
+ ]
+}

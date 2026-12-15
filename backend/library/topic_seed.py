@@ -447,6 +447,8 @@ TOPICS = [
             "first-epistle-of-clement",
             "epistle-and-martyrdom-of-polycarp",
             "the-shepherd-of-hermas",
+            "the-didache",
+            "the-epistle-of-barnabas",
             "to-autolycus",
             "refutation-of-all-heresies",
             "letters-of-jerome",

@@ -1,0 +1,477 @@
+{
+ "kind": "sermon",
+ "slug": "christ-is-all",
+ "language": "fa",
+ "job_issue": 12184,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Colossians 3:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Philippians 1:21a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Galatians 2:20a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "John 1:1",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "Ryle fuses John 1:1 and Phil 2:6 into one paraphrase (\"was God, and was equal with God\"); rendered as his composite"
+  },
+  {
+   "reference": "Philippians 2:6",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "part of the same composite paraphrase with John 1:1"
+  },
+  {
+   "reference": "John 17:24b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "John 17:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Proverbs 8:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "1 Peter 1:20a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Ephesians 1:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "John 1:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Colossians 1:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Hebrews 1:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Proverbs 8:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Proverbs 8:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Proverbs 8:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Proverbs 8:30a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Genesis 3:15",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "indirect speech recasting the promise in the third person (\"the seed of the woman should bruise the serpent's head\")"
+  },
+  {
+   "reference": "Matthew 24:30",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "unquoted paraphrase woven into Ryle's own sentence"
+  },
+  {
+   "reference": "Revelation 11:15",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "Psalms 2:8",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "Philippians 2:10",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "Philippians 2:11",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "Daniel 7:14",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "John 5:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "Matthew 25:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "Matthew 25:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "2 Corinthians 5:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "John 5:23b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "1 Peter 3:18",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "Hebrews 11:4",
+   "status": "self_rendered",
+   "block_index": 30,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "Hebrews 9:22b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 30
+  },
+  {
+   "reference": "Jude 1:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 31
+  },
+  {
+   "reference": "Jude 1:15a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 31
+  },
+  {
+   "reference": "John 8:56",
+   "status": "self_rendered",
+   "block_index": 32,
+   "why": "unquoted paraphrase (\"by faith he saw Christ's day, and was glad\")"
+  },
+  {
+   "reference": "Genesis 49:10",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "Ryle argues from the KJV \"Shiloh\" and \"the gathering of the people\", which OWB renders differently"
+  },
+  {
+   "reference": "Galatians 3:24",
+   "status": "self_rendered",
+   "block_index": 34,
+   "why": "Ryle splices \"the Jews\" into the KJV \"schoolmaster to lead ... unto Christ\"; OWB lacks the \"lead unto\" wording"
+  },
+  {
+   "reference": "1 Corinthians 10:4",
+   "status": "self_rendered",
+   "block_index": 35,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "John 3:14",
+   "status": "self_rendered",
+   "block_index": 35,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "1 Peter 1:11",
+   "status": "self_rendered",
+   "block_index": 38,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "John 6:27b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 43
+  },
+  {
+   "reference": "Colossians 1:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 43
+  },
+  {
+   "reference": "Ephesians 3:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 46
+  },
+  {
+   "reference": "Romans 3:26",
+   "status": "self_rendered",
+   "block_index": 46,
+   "why": "unquoted paraphrase (\"God be just, and justify the ungodly\")"
+  },
+  {
+   "reference": "Mark 5:36b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 58
+  },
+  {
+   "reference": "Revelation 7:14b",
+   "status": "self_rendered",
+   "block_index": 59,
+   "why": "re-personed into the first person (\"I was washed and made white\")"
+  },
+  {
+   "reference": "John 15:5b",
+   "status": "self_rendered",
+   "block_index": 61,
+   "why": "re-personed from \"me\" to \"Him\" with Ryle's added gloss \"without Him\""
+  },
+  {
+   "reference": "Colossians 2:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 62
+  },
+  {
+   "reference": "Colossians 2:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 62
+  },
+  {
+   "reference": "Hebrews 12:2",
+   "status": "self_rendered",
+   "block_index": 63,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "2 Corinthians 3:18",
+   "status": "self_rendered",
+   "block_index": 63,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "Song of Solomon 8:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 64
+  },
+  {
+   "reference": "2 Kings 4:7",
+   "status": "self_rendered",
+   "block_index": 64,
+   "why": "unquoted allusion"
+  },
+  {
+   "reference": "Galatians 2:20b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 64
+  },
+  {
+   "reference": "Philippians 4:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 65
+  },
+  {
+   "reference": "Philippians 2:1a",
+   "status": "self_rendered",
+   "block_index": 68,
+   "why": "Ryle quotes the KJV noun phrase \"the consolation there is in Christ\"; OWB phrases it as a clause"
+  },
+  {
+   "reference": "Hebrews 4:15",
+   "status": "self_rendered",
+   "block_index": 69,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "Psalms 22:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 69
+  },
+  {
+   "reference": "Lamentations 3:57b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 70
+  },
+  {
+   "reference": "Psalms 35:3b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 70
+  },
+  {
+   "reference": "Psalms 94:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 71
+  },
+  {
+   "reference": "Psalms 124:5",
+   "status": "self_rendered",
+   "block_index": 71,
+   "why": "Ryle's own first-person adaptation of Ps 124:1-5"
+  },
+  {
+   "reference": "Hebrews 10:37b",
+   "status": "self_rendered",
+   "block_index": 78,
+   "why": "unquoted allusion woven into Ryle's sentence"
+  },
+  {
+   "reference": "Titus 2:13a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 79
+  },
+  {
+   "reference": "Psalms 62:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 80
+  },
+  {
+   "reference": "2 Chronicles 3:4",
+   "status": "self_rendered",
+   "block_index": 84,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "2 Chronicles 4:1",
+   "status": "self_rendered",
+   "block_index": 84,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "Revelation 5:6b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 84
+  },
+  {
+   "reference": "Revelation 21:23b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 84
+  },
+  {
+   "reference": "Revelation 5:12a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 85
+  },
+  {
+   "reference": "Revelation 5:13b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 85
+  },
+  {
+   "reference": "Revelation 7:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 86
+  },
+  {
+   "reference": "Revelation 22:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 87
+  },
+  {
+   "reference": "Psalms 17:15",
+   "status": "self_rendered",
+   "block_index": 87,
+   "why": "unquoted paraphrase"
+  },
+  {
+   "reference": "Ecclesiastes 6:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 88
+  },
+  {
+   "reference": "Luke 23:42",
+   "status": "self_rendered",
+   "block_index": 112,
+   "why": "Ryle's shortened KJV form \"Lord, remember me\"; OWB reads \"Jesus\" and the full clause"
+  },
+  {
+   "reference": "1 Peter 2:3",
+   "status": "self_rendered",
+   "block_index": 112,
+   "why": "unquoted allusion"
+  },
+  {
+   "reference": "Hebrews 12:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 122
+  }
+ ]
+}
