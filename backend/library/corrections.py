@@ -2572,6 +2572,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # id
             ("<p>Dalam kisah yang menarik ini kita mendapati",
              '<blockquote><em>“Aku sudah mendengar seluruh cerita tentang apa yang engkau lakukan ... bagaimana engkau meninggalkan ayah dan ibumu serta tanah tempat engkau dilahirkan, lalu datang kepada suatu bangsa yang sebelumnya tidak pernah engkau kenal. Kiranya TUHAN membalas apa yang telah engkau lakukan. Kiranya engkau menerima upah sepenuhnya dari TUHAN, Allah Israel, karena engkau telah datang berlindung di bawah sayap-Nya” (Rut 2:11, 12).</em></blockquote>'),
+            # fa
+            ('<p>در این روایت دلنشین نمونهٔ دیگری می‌ب',
+             '<blockquote><em>«همهٔ آنچه را ... کرده‌ای شنیده‌ام: اینکه پدر و مادر و سرزمین زادگاهت را ترک کردی و نزد قومی آمدی که پیش‌تر هرگز نمی‌شناختی. خداوند تو را برای آنچه کرده‌ای پاداش دهد. مزد کامل خود را از خداوند، خدای اسرائیل، بیابی که زیر بال‌هایش پناه آورده‌ای» (روت 2:11-12).</em></blockquote>'),
         ],
     },
     "self-denial-versus-self-assertion": {
