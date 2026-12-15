@@ -1,0 +1,129 @@
+{
+ "kind": "sermon",
+ "slug": "god-made-man-to-worship",
+ "language": "fa",
+ "job_issue": 12192,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Psalms 45:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "John 4:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Psalms 45:11a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "Psalms 45:11a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 6
+  },
+  {
+   "reference": "Genesis 3:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Matthew 4:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "2 Thessalonians 1:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "1 Corinthians 10:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 29
+  },
+  {
+   "reference": "1 Corinthians 10:21a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 29
+  },
+  {
+   "reference": "1 Corinthians 10:21b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 30
+  },
+  {
+   "reference": "John 4:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 87
+  },
+  {
+   "reference": "Romans 1:28b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 111
+  },
+  {
+   "reference": "John 4:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 112
+  },
+  {
+   "reference": "John 4:24b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 113
+  },
+  {
+   "reference": "Revelation 1:18",
+   "status": "self_rendered",
+   "block_index": 118,
+   "why": "Tozer alludes in his own third-person words (\"alive again forevermore\"); rendered as his paraphrase, not OWB's first-person verse"
+  },
+  {
+   "reference": "John 8:24b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 130
+  },
+  {
+   "reference": "John 3:3",
+   "status": "self_rendered",
+   "block_index": 130,
+   "why": "Tozer quotes from memory as \"you shall not enter into the kingdom of heaven\", which OWB (\"see the kingdom of God\") lacks; rendered as he says it"
+  },
+  {
+   "reference": "Luke 13:3",
+   "status": "self_rendered",
+   "block_index": 131,
+   "why": "Tozer adapts the verse to \"you shall not enter into heaven\"; OWB says \"you will all perish\"; rendered as he says it"
+  },
+  {
+   "reference": "Isaiah 28:10",
+   "status": "self_rendered",
+   "block_index": 134,
+   "why": "Tozer uses the KJV idiom \"line upon line, precept upon precept\"; OWB transliterates the Hebrew (صاو لاصاو), which would not carry his point; rendered from the KJV idiom"
+  },
+  {
+   "reference": "Psalms 96:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 140
+  }
+ ]
+}
