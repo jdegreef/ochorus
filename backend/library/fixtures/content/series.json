@@ -1147,6 +1147,19 @@
   "series": [
    "portraits-of-courage"
   ],
+  "language": "id",
+  "title": "Potret Keberanian",
+  "description": "Biografi Kristen lengkap tentang pria dan wanita yang telah memperhitungkan harganya dan tetap mengikut Kristus — setiap kehidupan diceritakan bersama ajarannya, ditimbang di bawah terang Kitab Suci, dan ditulis dengan rasa syukur tetapi tanpa pengultusan.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "portraits-of-courage"
+  ],
   "language": "ja",
   "title": "勇気の肖像",
   "description": "代価を計算したうえで、それでもキリストに従った男女の、本格的なキリスト教伝記です。一人ひとりの生涯をその教えと共に語り、聖書に照らして吟味し、感謝をもって、しかし聖人伝として美化することなく書いています。",
