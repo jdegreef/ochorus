@@ -839,6 +839,13 @@ EXPORT_PILOT = frozenset({
     ("numbers", "id"),
     ("deuteronomy", "id"),
     ("psalms", "id"),
+    ("joshua", "id"),
+    ("judges", "id"),
+    ("ruth", "id"),
+    ("1-samuel", "id"),
+    ("2-samuel", "id"),
+    ("1-kings", "id"),
+    ("2-kings", "id"),
     # The Vietnamese Bible: OWB's Vietnamese Balanced text
     # (build_owb_book --language vi), beginning with the four Gospels and Genesis.
     ("genesis", "vi"),
