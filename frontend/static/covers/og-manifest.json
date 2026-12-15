@@ -19786,6 +19786,40 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fr/generals-of-the-faith": {
+			"ground": "57f0801392781584460234b5196bdae402b74439ebfe819a7e669c80e92f66b5",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.15,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[98, 281, 502, 357],
+					[184, 347, 416, 423]
+				],
+				"subtitle": [
+					[155, 481, 445, 509]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				509
+			]
+		},
 		"fr/genesis": {
 			"ground": "3133ad2086fbcc3dbed9c49da88f3c1e96ba8d60d61ebb7cac357796098a2bf1",
 			"style": "devotional",
@@ -24040,6 +24074,40 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"generals-of-the-faith": {
+			"ground": "485a04f502cb168bffb179c841f50d024881325d0bfcb9a5d4d3c8f4e81c7d32",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.15,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[166, 281, 434, 357],
+					[131, 347, 469, 423]
+				],
+				"subtitle": [
+					[153, 481, 448, 509]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				509
+			]
 		},
 		"genesis": {
 			"ground": "e1030a35defbc8e9d8de242f73bbcc739779c8b8ddcdb42dbe4ce3dcf9db7dd4",
