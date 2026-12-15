@@ -138,5 +138,12 @@
     "note": [
       "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, Gospels and Acts 2026-12-15). AI-written."
     ]
+  },
+  "romans-with-luther": {
+    "title": "Roma bersama Luther",
+    "description": "Empat minggu menyusuri surat Paulus kepada jemaat di Roma dalam Open Word Bible, dengan Martin Luther di sampingnya. Sebagian besar pasal Roma disusul bagian ajaran Luther yang dinyalakannya: kebenaran Allah dalam Roma 1, iman saja bersama Abraham, baptisan dalam Roma 6, orang benar sekaligus orang berdosa dalam Roma 7, tidak ada penghukuman dalam Roma 8, kehendak yang terbelenggu, Firman yang didengar, panggilan orang Kristen, dua kerajaan dan kemerdekaan orang Kristen, dengan sebuah artikel singkat tentang pembenaran oleh iman di tengah jalan. Dua puluh delapan hari, kira-kira lima menit sehari.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): key-teachings-of-martin-luther.id (Ajaran-Ajaran Pokok Martin Luther) plus the OWB-id Romans edition now on main make this plan creatable in id. AI-written."
+    ]
   }
 }
