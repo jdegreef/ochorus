@@ -195,5 +195,26 @@
       "«Kristus di dalam kalian» is Colossians 1:27 in OWB-id. «Yesus Sendiri», «Sang Guru Tinggal di Dalam Kita» and «Persatuan dan Persekutuan» echo the id titles of the three source books, so the card and the books agree.",
       "Becomes creatable once the-masters-indwelling (this PR) joins jesus-himself-2 and union-and-communion in id."
     ]
+  },
+  "easter-the-risen-lord": {
+    "title": "Paskah: Tuhan yang Bangkit",
+    "description": "Delapan hari dari Minggu Paskah sampai Minggu berikutnya, satu pasal tentang kebangkitan setiap hari dalam Open Word Bible: kubur yang kosong dan Maria di taman, jalan ke Emaus, Amanat Agung, orang muda di kubur, sarapan di tepi danau, Paulus tentang yang sulung dari orang-orang mati, baptisan ke dalam hidup yang baru, dan Yang Hidup di antara kaki-kaki dian. Kira-kira empat menit sehari.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, New Testament 2026-12-15). AI-written."
+    ]
+  },
+  "new-testament-in-90-days": {
+    "title": "Perjanjian Baru dalam 90 Hari",
+    "description": "Seluruh Perjanjian Baru dalam Open Word Bible, dari Matius sampai Wahyu menurut urutannya: semua 260 pasal dalam 90 hari. Kebanyakan hari membaca dua sampai empat pasal, kira-kira sepuluh menit, dibagi supaya panjang setiap hari kurang lebih sama dan tetap dalam satu kitab; surat-surat yang terpendek masing-masing mendapat satu hari sendiri. Melewati keempat Injil, hari-hari pertama gereja dalam Kisah Para Rasul, surat-surat Paulus dan para rasul lainnya, sampai langit yang baru dan bumi yang baru.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, New Testament 2026-12-15). AI-written."
+    ]
+  },
+  "new-testament-gospels-woven": {
+    "title": "Perjanjian Baru dalam Setahun: Injil-Injil Terjalin di Sepanjangnya",
+    "description": "Seluruh Perjanjian Baru dalam Open Word Bible, satu pasal sehari, lima hari seminggu: 260 pasal memenuhi satu tahun dan menyisakan akhir pekan untuk mengejar ketinggalan. Setiap Injil membuka satu bagian tahun itu dan surat-surat menyusul sesudahnya, sehingga kisah hidup Yesus tidak pernah lebih dari beberapa bulan jauhnya. Kira-kira empat menit sehari.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, New Testament 2026-12-15). AI-written."
+    ]
   }
 }
