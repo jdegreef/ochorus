@@ -21235,6 +21235,7 @@ CORRECTIONS.setdefault("sermons-on-several-occasions", {}).setdefault("chapter_t
 })
 BODY_CORRECTIONS["secret-power"]["back_matter"] = [
     ("but in the power of God.”</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),
+    ("mais sur la puissance de Dieu. »</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),  # fr
 ]
 # Watson's A Body of Divinity: CCEL's TOC capitalises the small words ("The Being
 # Of God"); the house title case lowers them.
