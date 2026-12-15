@@ -26872,6 +26872,37 @@
 				486
 			]
 		},
+		"id/ever-increasing-faith": {
+			"ground": "4988342ba69b9d99fc0aca7d18d6cdeadb0bc7e467c75f59d2cf5a471f723a53",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[165, 223, 435, 299],
+					[69, 289, 531, 365]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				417
+			]
+		},
 		"id/feasting-at-the-table": {
 			"ground": "5f8e8c7cee003816bf183388cc8c6b2c6591f8f34cbeb8d69a1d77d10c29f285",
 			"style": "lettered",
@@ -26908,6 +26939,36 @@
 			"middle": [
 				173,
 				549
+			]
+		},
+		"id/godliness": {
+			"ground": "915a08d3944c33b4ec2c8c4ab30057c81830a8883386eae614ad7db5145f641b",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[134, 102, 466, 131]
+				],
+				"title": [
+					[107, 342, 493, 452]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				294,
+				501
 			]
 		},
 		"id/gospel-of-john": {
@@ -26970,6 +27031,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"id/grace-abounding": {
+			"ground": "8e351fd17912116c2f67a6ebeb25d624e0f542c9b4df57466e8bc6bc897235c8",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/growing-in-wisdom": {
 			"ground": "58a677e386c6333f89900df7a6bd7eec63eec3a05c5ad042d9d612af5c440b52",
 			"style": "originals",
@@ -27003,6 +27079,44 @@
 			"middle": [
 				272,
 				523
+			]
+		},
+		"id/he-holds-my-tomorrows": {
+			"ground": "5d8ff7c3d3147d36d9ad18f921f3dfe2e3ce47a0c7dbf8b6581d7da164f88ef0",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "16 70 118",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[57, 157, 543, 297],
+					[210, 266, 390, 406],
+					[106, 375, 494, 515]
+				],
+				"subtitle": [
+					[151, 513, 449, 551]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				549
 			]
 		},
 		"id/how-to-succeed-in-the-christian-life": {
@@ -27175,6 +27289,56 @@
 			"middle": [
 				280,
 				515
+			]
+		},
+		"id/ministry-of-intercession": {
+			"ground": "f767aea1ea223790d6f25ec9aa045f899a4d60aaaf4e005e826ce81a30860283",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/mortification-of-sin": {
+			"ground": "602a314328a0d6504a57f0decf2937262b7dc4249b1855685d7f8db3777fa5c9",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[196, 102, 404, 131]
+				],
+				"title": [
+					[166, 278, 434, 351],
+					[109, 337, 491, 410],
+					[127, 396, 473, 469]
+				],
+				"subtitle": [
+					[74, 522, 526, 543]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				252,
+				543
 			]
 		},
 		"id/necessity-of-prayer": {
@@ -27542,6 +27706,37 @@
 			"middle": [
 				259,
 				536
+			]
+		},
+		"id/the-god-of-all-comfort": {
+			"ground": "cb818030e8925b8a3d4ec81f8e5d9bf21248e6c1c63f7aca40c5819ddd4ddfcf",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[127, 290, 473, 372],
+					[55, 362, 545, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				295,
+				500
 			]
 		},
 		"id/the-imitation-of-christ": {
