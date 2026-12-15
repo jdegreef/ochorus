@@ -1309,6 +1309,7 @@ class ArticleQaShapeTests(SimpleTestCase):
                         25 <= words <= 80,
                         f"{path.name}[{i}]: answer is {words} words — keep it 40–60",
                     )
+                    # Arabic-script languages (fa) ask with ؟, CJK with ？.
                     self.assertTrue(item["question"].rstrip().endswith(("?", "？", "؟")), f"{path.name}[{i}]: a question ends in ?")
 
 
