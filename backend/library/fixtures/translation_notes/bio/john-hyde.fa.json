@@ -1,0 +1,22 @@
+{
+ "kind": "bio",
+ "slug": "john-hyde",
+ "language": "fa",
+ "job_issue": 12056,
+ "note": [
+  "The father's prayer (Matthew 9:38) quotes OWB-fa verbatim: «کارگرانی به محصول خود بفرستد». Zechariah 2:8 is re-personed in the English (“He that toucheth him … Mine eye”), so the Persian follows OWB-fa's vocabulary (دست بزند، مردمک چشم) with “او” and the first-person “من” of the heard words: self-rendered. “Accuser of the brethren” (Revelation 12:10) is an allusion and is not recorded."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 9:38b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Zechariah 2:8b",
+   "status": "self_rendered",
+   "block_index": 17
+  }
+ ]
+}
