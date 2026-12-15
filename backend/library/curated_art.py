@@ -1517,6 +1517,13 @@ CURATED: dict[str, Artwork] = {
         "met", 437431, "Auguste Renoir", "Hills around the Bay of Moulin Huet, Guernsey", "1883", "A green hillside falling to a quiet bay: the slope above the water where the Beatitudes were first spoken.",
         focus=0.20, inset=0.04,
     ),
+    "in-his-steps": Artwork(
+        "met", 437686, "Alfred Sisley", "Rue Eugène Moussoir at Moret: Winter", "1891",
+        "A town street under snow, a few figures walking up it one behind "
+        "another: Sheldon's Raymond, and the steps the novel asks its people to "
+        "follow. The crop keeps the walkers and leaves the signature out.",
+        focus=0.25, inset=0.04,
+    ),
 }
 
 

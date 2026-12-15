@@ -10729,5 +10729,24 @@
         }
       ]
     }
+  },
+  {
+    "model": "library.author",
+    "fields": {
+      "slug": "charles-m-sheldon",
+      "name": "Charles M. Sheldon",
+      "bio": "Charles Monroe Sheldon (1857–1946) was an American Congregational minister. Born in Wellsville, New York, and trained at Brown University and Andover Theological Seminary, he became pastor of Central Congregational Church in Topeka, Kansas, in 1889 and served there for three decades. He wrote stories to read aloud to his congregation on Sunday evenings, and one of them, In His Steps (1896), with its question “What would Jesus do?”, became one of the best-selling books of its age.",
+      "tagline": "Topeka minister whose novel In His Steps asked, “What would Jesus do?”",
+      "bio_html": "",
+      "photo_url": "",
+      "birth_year": 1857,
+      "death_year": 1946,
+      "original_language": "en",
+      "is_imprint": false,
+      "created_at": "2026-12-15T12:00:00Z",
+      "same_as": [
+        "https://en.wikipedia.org/wiki/Charles_Monroe_Sheldon"
+      ]
+    }
   }
 ]

@@ -76,6 +76,7 @@ export const COVER_SCRIM: Record<string, number> = {
 	'humility-2': 0.80,
 	'hurlbuts-life-of-christ': 0.50,
 	'in-darkest-england-and-the-way-out': 0.20,
+	'in-his-steps': 0.55,
 	'indwelling-sin-in-believers': 0.70,
 	'institutes-of-the-christian-religion': 0.85,
 	'interior-castle': 0.50,

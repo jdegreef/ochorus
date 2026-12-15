@@ -30828,6 +30828,39 @@
 				519
 			]
 		},
+		"in-his-steps": {
+			"ground": "ba532df5c50507757ce4c3a8fbbed77afd2146485dbfb6cb725b81bc0ca14e13",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[108, 102, 492, 131]
+				],
+				"title": [
+					[101, 327, 499, 424]
+				],
+				"subtitle": [
+					[156, 496, 444, 517]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				278,
+				517
+			]
+		},
 		"indwelling-sin-in-believers": {
 			"ground": "c29bddbdfb71b5421118d1c87ba9370d428ddc15a1be3e6056081adddb8e3a34",
 			"style": "press",
@@ -45573,6 +45606,40 @@
 			"middle": [
 				315,
 				480
+			]
+		},
+		"pt/in-his-steps": {
+			"ground": "8e757a49f677a27167e1a3ad390e75926e5037768d425722b761b80b281261a3",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[108, 102, 492, 131]
+				],
+				"title": [
+					[158, 285, 443, 382],
+					[190, 369, 411, 466]
+				],
+				"subtitle": [
+					[183, 538, 417, 559]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				236,
+				559
 			]
 		},
 		"pt/interior-castle": {
