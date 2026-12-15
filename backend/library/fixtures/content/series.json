@@ -555,6 +555,19 @@
   "series": [
    "brave-for-god"
   ],
+  "language": "fa",
+  "title": "شجاع برای خدا",
+  "description": "داستان‌های واقعی ایمان برای خوانندگان جوان: آدم‌هایی معمولی از هر گوشهٔ دنیا که به خدا اعتماد کردند و خدا شجاعشان ساخت.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "brave-for-god"
+  ],
   "language": "fr",
   "title": "Courageux pour Dieu",
   "description": "Des histoires vraies de foi pour les jeunes lecteurs : des gens ordinaires, venus de tous les coins du monde, qui se confièrent en Dieu et furent rendus courageux.",
