@@ -1,0 +1,154 @@
+{
+ "kind": "sermon",
+ "slug": "christ-crucified",
+ "language": "hi",
+ "job_issue": 11971,
+ "note": [
+  "Scripture: Indian Revised Version (IRV Hindi, irvhin, CC BY-SA 4.0), parsed from the USX mirror (gracious-tech/fetch_collection, bibles/hin_irv/usx), 31,104 verses, section headings and editorial cross-references stripped. A row is mined only where each quoted span is a byte substring of the IRV verse; adapted, re-personed or KJV-divergent quotations are self_rendered. Quotation marks mirror the English file.",
+  "1 Cor 1:23 in the IRV reads अन्यजातियों (Gentiles, the critical text) where the KJV has 'Greeks'; every quotation of the text keeps the IRV's word, while Spurgeon's own 'the Greek' (his second character) is यूनानी, as in IRV 1:24. 'Preach Christ and him crucified' (1 Cor 2:2 echoed) is rendered throughout with the text's own phrase क्रूस पर चढ़ाए हुए मसीह का प्रचार.",
+  "Matt 18:3 is quoted verbatim from the IRV, which says स्वर्ग के राज्य where Spurgeon's English says 'kingdom of God'. Eph 4:20 and 2 Tim 1:12 are re-personed ('we', 'now I know'), Job 19:26 is the martyr's adaptation ('though the fire devour this body … see the Lord'): all self_rendered. Acts 26:16 + Jer 31:3 are joined exactly as Spurgeon joins them.",
+  "Bunyan's Christian is क्रिश्चियन (pilgrims-progress.hi); Exeter Hall is एक्सेटर हॉल."
+ ],
+ "references": [
+  {
+   "reference": "1 Corinthians 1:23-24",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 0
+  },
+  {
+   "reference": "1 Corinthians 1:25",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Corinthians 1:21",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 1
+  },
+  {
+   "reference": "Acts 19:2",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 3
+  },
+  {
+   "reference": "Ephesians 4:20",
+   "status": "self_rendered",
+   "block_index": 3
+  },
+  {
+   "reference": "Matthew 23:13",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 7
+  },
+  {
+   "reference": "Matthew 27:25",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 7
+  },
+  {
+   "reference": "Matthew 18:3",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 7
+  },
+  {
+   "reference": "Job 19:25",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 8
+  },
+  {
+   "reference": "1 Corinthians 1:27-28",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 12
+  },
+  {
+   "reference": "Isaiah 55:11",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 13
+  },
+  {
+   "reference": "Isaiah 53:11",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 22:14",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 27
+  },
+  {
+   "reference": "John 20:16",
+   "status": "self_rendered",
+   "block_index": 27
+  },
+  {
+   "reference": "John 6:37",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 27
+  },
+  {
+   "reference": "Acts 9:5",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 27
+  },
+  {
+   "reference": "Acts 9:4",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 27
+  },
+  {
+   "reference": "Luke 19:5",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 27
+  },
+  {
+   "reference": "2 Timothy 1:12",
+   "status": "self_rendered",
+   "block_index": 38
+  },
+  {
+   "reference": "Acts 26:16",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 44
+  },
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 44
+  },
+  {
+   "reference": "Psalm 103:1",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 52
+  },
+  {
+   "reference": "Job 19:26",
+   "status": "self_rendered",
+   "block_index": 52
+  },
+  {
+   "reference": "Luke 23:46",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 52
+  }
+ ]
+}

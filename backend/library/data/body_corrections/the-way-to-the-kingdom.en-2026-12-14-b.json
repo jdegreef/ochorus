@@ -1,0 +1,45 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026, second batch of 25): misread letters, fused or split words, stray marks and footnote residue. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "passeth all under-standing",
+   "passeth all understanding"
+  ],
+  [
+   "consist Orthodoxy",
+   "consist in orthodoxy"
+  ],
+  [
+   "royal Psalmists declaration",
+   "royal Psalmist’s declaration"
+  ],
+  [
+   "is covered. he it is",
+   "is covered. He it is"
+  ],
+  [
+   "fruit of Gods reigning",
+   "fruit of God’s reigning"
+  ],
+  [
+   "joy in the holy Ghost",
+   "joy in the Holy Ghost"
+  ],
+  [
+   "his Son. he that hath",
+   "his Son. He that hath"
+  ],
+  [
+   "continually. of pride",
+   "continually. Of pride"
+  ],
+  [
+   "another. of the lust",
+   "another. Of the lust"
+  ],
+  [
+   "everlasting life is won,",
+   "Everlasting life is won,"
+  ]
+ ]
+}

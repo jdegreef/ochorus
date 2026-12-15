@@ -19,6 +19,13 @@ export function shareLinks(title: string, url: string, emailLabel: string): Shar
 	];
 }
 
+/** Locales whose readers pass links on WhatsApp first and foremost: there
+ *  ShareButton puts a one-tap WhatsApp button in front of the generic share
+ *  control, rather than leaving WhatsApp one row inside a menu or the OS sheet.
+ *  Indonesian from its launch (founder ask, 2026-12-14); add a locale here to
+ *  give its pages the same. */
+export const WHATSAPP_FIRST_LOCALES: ReadonlySet<string> = new Set(['id']);
+
 /** A whole MESSAGE (its link inside it) rather than a page: WhatsApp takes
  *  it as the text, email as the body under `subject`. The "Ochorus for"
  *  pages' pass-it-on kit. */

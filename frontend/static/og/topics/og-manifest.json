@@ -58,6 +58,10 @@
 			"content": "7853bd985413b9f9f511c3eec9f2a52896b903cfb0d41afadbaa930d75bebdc3",
 			"art": "837392065013ada84c67486b2a73e606d61db35dca3c78110e0a4f3fc4d19e02"
 		},
+		"humility": {
+			"content": "1b6741d82acd428cfa66e9de6b86487aaed1c87ce613fbcfb046a052233c8093",
+			"art": "215794021c55ab213184e78d7f5d22f85677fb21d63c836ed05e3813e23e3d2c"
+		},
 		"men-of-valour": {
 			"content": "77675896e36a36c316afd944078af538fd67c7d12fb68c8ab32ac3a64803f91e",
 			"art": "ba51fe4f5f554ffbdbafdd068e737a914d747b466232ef525c748ae7994e9194"
@@ -77,6 +81,10 @@
 		"soar-like-the-eagle": {
 			"content": "4ea7b6acc92bbd7320eb1ed7c9acec76e6b991d25b7a29698425ba2ebee98ed1",
 			"art": "ade15f8d1d51858b232b5c3835554dee2819fa4a667a5bcc9493d9cdc6dd96d9"
+		},
+		"suffering-and-hard-times": {
+			"content": "e57c04703a719bdd27435da121cb618547a8e2d4db1708d219245556afda24bf",
+			"art": "7b867de426bfcbb765937927a35a51fd91533a592421377d52e43f421b177be6"
 		},
 		"the-body-of-christ": {
 			"content": "bee24c68deb8e66ce3a713a1e1c5fe62aadafe5e179ba1d0a2056fb41f9aa1cf",

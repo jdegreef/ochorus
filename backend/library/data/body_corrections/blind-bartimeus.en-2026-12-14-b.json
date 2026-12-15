@@ -1,0 +1,61 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026, second batch of 25): misread letters, fused or split words, stray marks and footnote residue. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "people;” o[clou iJkanou' a great number",
+   "people;” ὄχλου ἱκανοῦ, a great number"
+  ],
+  [
+   "“That we went about doing good.”",
+   "“That he went about doing good.”"
+  ],
+  [
+   "It may be, her begged",
+   "It may be, he begged"
+  ],
+  [
+   "charged him t hold",
+   "charged him to hold"
+  ],
+  [
+   "good comfort, ruse, he",
+   "good comfort, rise, he"
+  ],
+  [
+   "to make us of the strength",
+   "to make use of the strength"
+  ],
+  [
+   "God us usually found",
+   "God is usually found"
+  ],
+  [
+   "or hand about their heels",
+   "or hang about their heels"
+  ],
+  [
+   "I believe thou are that",
+   "I believe thou art that"
+  ],
+  [
+   "that thy see",
+   "that they see"
+  ],
+  [
+   "for his is the King",
+   "for he is the King"
+  ],
+  [
+   "you will o more desire",
+   "you will no more desire"
+  ],
+  [
+   "will go “away,",
+   "will go away,"
+  ],
+  [
+   "vain speaking ,",
+   "vain speaking,"
+  ]
+ ]
+}
