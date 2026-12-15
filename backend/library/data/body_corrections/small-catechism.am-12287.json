@@ -1,0 +1,41 @@
+{
+ "why": "Slips in Robert E. Smith's English of Luther's Small Catechism found while translating it into Amharic (job #12287): the sixth and seventh petitions cited Matthew 6:12 for Matthew 6:13; the Close of the Commandments quotes Exodus 20:5-6 but cited only 20:5; a stray space inside one citation; a lower-case 'he' starting a sentence; a dropped 'it' in the third petition; a missing full stop between confession's two parts; a stray '>' left from e-mail quoting before 'From time to time'; and a doubled comma in the morning prayer. Each pair occurs once.",
+ "replacements": [
+  [
+   "Exodus 20:16 )",
+   "Exodus 20:16)"
+  ],
+  [
+   "great-grandchildren of those who hate me with their ancestor's sin. But I make whole those who love me for a thousand generations.\" (Exodus 20:5)",
+   "great-grandchildren of those who hate me with their ancestor's sin. But I make whole those who love me for a thousand generations.\" (Exodus 20:5-6)"
+  ],
+  [
+   "against all danger. he shields",
+   "against all danger. He shields"
+  ],
+  [
+   "that is accomplished among us",
+   "that it is accomplished among us"
+  ],
+  [
+   "And lead us not into temptation. (Matthew 6:12)",
+   "And lead us not into temptation. (Matthew 6:13)"
+  ],
+  [
+   "But set us free from the Evil One. ( Matthew 6:12)",
+   "But set us free from the Evil One. (Matthew 6:13)"
+  ],
+  [
+   "a person admits his sin Second,",
+   "a person admits his sin. Second,"
+  ],
+  [
+   "&gt;From time to time",
+   "From time to time"
+  ],
+  [
+   "evil and sin as well,, so",
+   "evil and sin as well, so"
+  ]
+ ]
+}
