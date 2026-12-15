@@ -50,7 +50,8 @@
 		| 'favorite'
 		| 'print'
 		| 'qr'
-		| 'gift';
+		| 'gift'
+		| 'whatsapp';
 
 	let {
 		name,
@@ -181,6 +182,11 @@
 	{:else if name === 'mountain'}
 		<path d="M3 20h18L14 6l-3.2 6-2.3-3z" />
 		<path d="m10.8 12 1.2-2 2 4" />
+	{:else if name === 'whatsapp'}
+		<!-- The WhatsApp-first share (ShareButton): a chat bubble with its tail
+		     at the lower start and a handset inside, drawn in the house stroke. -->
+		<path d="M3.5 20.5l1.2-4.1A8.5 8.5 0 1 1 7.9 19.4z" />
+		<path d="M9.2 8.2c-.2 3.3 3.3 6.8 6.6 6.6l.9-1.5-1.9-1-.9.8a4.6 4.6 0 0 1-2.9-2.9l.8-.9-1-1.9z" />
 	{:else if name === 'gift'}
 		<!-- "Give this book" (GiftBookButton): a box with a bow. -->
 		<rect x="3.5" y="8" width="17" height="4" rx="1" />
