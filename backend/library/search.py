@@ -364,20 +364,27 @@ def _base_querysets(language: str, scope: tuple[str, str] | None = None) -> dict
                 ).exclude(title="")
             )
         )
-    # Only authors who actually have something published to read in this language,
-    # mirroring the biographies roster (no ghost authors from unpublished drafts).
+    # Only authors who actually have something to read in this language: a
+    # published book or sermon, or a biography a reader of it can read — the
+    # biographies roster's own rule (no ghost authors from unpublished drafts).
+    # A biography-only author (one whose own works are in copyright) is a page
+    # readers search for by name, so the bio counts as much as a book does.
     # Imprints are excluded as the roster excludes them: a house byline is not a
     # person, and its books are still found as books (its shelf is /originals).
-    # Exists() rather than a join + DISTINCT: the join fanned each author out to
-    # one row per book and sermon (~1,600 rows for 148 authors), and DISTINCT
-    # then sorted on every column — the query-time vector included, so each
-    # bio was re-tokenised once per work. That was half a second per keystroke.
+    # Unlike the roster, a writer withheld from the shelf (list_in_biographies)
+    # is still found by name when their works are here: search leads to the
+    # works too. Exists() rather than a join + DISTINCT: the join fanned each
+    # author out to one row per book and sermon (~1,600 rows for 148 authors),
+    # and DISTINCT then sorted on every column — the query-time vector included,
+    # so each bio was re-tokenised once per work. That was half a second per
+    # keystroke.
     published = {"author": OuterRef("pk"), "is_published": True, "language": language}
     authors = (
         Author.objects.filter(is_imprint=False)
         .filter(
             Exists(Book.objects.filter(**published))
             | Exists(Sermon.objects.filter(**published))
+            | Exists(Author.objects.listed_in_biographies(language).filter(pk=OuterRef("pk")))
         )
         .prefetch_related("translations")
     )
@@ -1685,10 +1692,13 @@ def suggest(q: str, language: str) -> str | None:
         for w in _WORD.findall(s):
             vocab.setdefault(w.lower(), w)
 
+    # The writers whose works are here, plus those known here only by their
+    # biography (a name readers misspell as often as any other).
     names = (
         Author.objects.filter(
             Q(books__is_published=True, books__language=language)
             | Q(sermons__is_published=True, sermons__language=language)
+            | Q(pk__in=Author.objects.listed_in_biographies(language).values("pk"))
         )
         .distinct()
         .values_list("name", flat=True)

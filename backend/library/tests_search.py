@@ -17,6 +17,7 @@ from . import search as search_module
 from .models import (
     Article,
     Author,
+    AuthorTranslation,
     Book,
     Chapter,
     ChapterCitation,
@@ -259,6 +260,32 @@ class SearchTests(TestCase):
         Author.objects.create(slug="ghost", name="Ghost Humility Writer")
         slugs = {r.get("author_slug") for r in self.search("Humility")}
         self.assertNotIn("ghost", slugs)
+
+    def test_biography_only_author_is_found_where_the_bio_reads(self):
+        # A writer whose own works are in copyright has only our biography —
+        # in English, plus a French translation here. Readers search for them by
+        # name (and misspell it), so the bio makes them findable in each language
+        # it reads in, exactly as it puts them on that language's Biographies
+        # shelf; a language with no bio still doesn't show them.
+        kuhlman = Author.objects.create(
+            slug="kathryn-kuhlman", name="Kathryn Kuhlman",
+            bio="An American evangelist.", bio_html="<p>An American evangelist.</p>",
+        )
+        AuthorTranslation.objects.create(
+            author=kuhlman, language="fr", bio="Une évangéliste américaine."
+        )
+
+        def authors(q, language):
+            return [
+                r["author_slug"] for r in self.search(q, language) if r["type"] == "author"
+            ]
+
+        self.assertEqual(authors("Kuhlman", "en"), ["kathryn-kuhlman"])
+        self.assertEqual(authors("kulman", "fr"), ["kathryn-kuhlman"])
+        self.assertEqual(authors("Kuhlman", "pt"), [])
+        # Too far from her name to be found as typed (only "kulman" matches a
+        # word of it), it is near enough for the did-you-mean.
+        self.assertEqual(search_module.suggest("katherine kulman", "fr"), "Kathryn Kuhlman")
 
     def test_imprint_is_not_an_author_hit_but_its_books_are_found(self):
         # A house byline is not a person: no "Author" row for it, while its
