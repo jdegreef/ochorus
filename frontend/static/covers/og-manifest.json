@@ -22016,6 +22016,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fr/secret-power": {
+			"ground": "6450dbd3aedce68b0f95057752242c97a01e376587028f059f6df35fe647e3e0",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"fr/selected-sermons-edwards": {
 			"ground": "4781584f3179b598315fc9adf3d2a1b6bd082cbdd136cba202868b7cf806f89c",
 			"style": "enlightenment",
