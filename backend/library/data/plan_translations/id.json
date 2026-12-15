@@ -173,5 +173,27 @@
     "note": [
       "Translation-queue batch (Indonesian 51, 2026-12-15): the-life-of-trust.id (Hidup yang Percaya) completes the plan's id sources with Menanti-nantikan Allah and Rahasia Tuntunan Allah. AI-written."
     ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "Dua Belas Hari Natal",
+    "description": "Dua belas hari, dari hari Natal sampai malam sebelum Epifani, bersama Athanasius, membaca seluruh Tentang Inkarnasi, beberapa bagian setiap hari: mengapa Firman menciptakan dunia, bagaimana kita jatuh ke dalam maut, mengapa Allah sendiri harus datang, salib dan kubur yang kosong, apa yang telah dinubuatkan para nabi, dan jawaban bagi para pengejek. Mulailah pada tanggal 25 Desember. Kira-kira sepuluh menit sehari.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): on-the-incarnation.id (Tentang Inkarnasi) completes this plan's single source in id. AI-written."
+    ]
+  },
+  "voices-of-the-early-church": {
+    "title": "Suara Gereja Mula-Mula",
+    "description": "Abad-abad Kristen yang pertama dalam kata-kata mereka sendiri. Klemens dari Roma menulis atas nama jemaat di Roma ketika angkatan para rasul masih hidup, Ignatius dari Antiokhia mengirim surat-suratnya dalam perjalanan menuju kematiannya sebagai martir, dan Athanasius dari Aleksandria menguraikan inti iman, yaitu mengapa Allah sendiri menjadi manusia, dalam Tentang Inkarnasi. Bacaan singkat setiap hari selama kira-kira empat bulan.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): first-epistle-of-clement.id (Surat Pertama Klemens kepada Jemaat di Korintus) and on-the-incarnation.id (Tentang Inkarnasi) complete the plan's three id sources with epistles-of-ignatius.id. AI-written."
+    ]
+  },
+  "deeper-life-in-christ": {
+    "title": "Hidup yang Lebih Dalam: Kristus di dalam Kalian",
+    "description": "Bukan usaha yang lebih keras, melainkan seorang Pribadi: rahasia hidup yang lebih dalam adalah Kristus sendiri yang hidup di dalam kita. Andrew Murray membuka dengan keajaiban Yesus Sendiri, lalu menguraikan hidup Sang Guru yang tinggal di dalam kita, dan Hudson Taylor menutup dengan perhentian dalam persatuan dan persekutuan dengan Sang Kekasih.",
+    "note": [
+      "«Kristus di dalam kalian» is Colossians 1:27 in OWB-id. «Yesus Sendiri», «Sang Guru Tinggal di Dalam Kita» and «Persatuan dan Persekutuan» echo the id titles of the three source books, so the card and the books agree.",
+      "Becomes creatable once the-masters-indwelling (this PR) joins jesus-himself-2 and union-and-communion in id."
+    ]
   }
 }
