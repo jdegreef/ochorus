@@ -18,7 +18,14 @@ import { getLocale } from '$lib/paraglide/runtime';
 // holds hydration so the wrong page never flashes while the browser leaves.
 // Otherwise this document's UI strings load first: `t()` reads them while the
 // first page renders ($lib/i18n).
-export const init: ClientInit = () => {
+//
+// Old phones (Safari / iOS before 15.4, Chrome before 93-97) lack a few
+// built-ins the reader calls; $lib/polyfills adds them. It loads only on those
+// browsers, so every other reader's first page carries none of it. Nothing
+// calls these while modules load, only once the page runs, which waits on this.
+// findLast is the newest of them in every engine, so its absence is the test.
+export const init: ClientInit = async () => {
+	if (![].findLast) await import('$lib/polyfills');
 	const to = canonicalRedirect(location, SITE_URL);
 	if (!to) return loadUiCatalog(getLocale());
 	location.replace(to);

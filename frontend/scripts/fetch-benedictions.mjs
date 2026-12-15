@@ -49,7 +49,8 @@ const BIBLES = {
 	ja: 'owb-ja',
 	ru: 'owb-ru',
 	zh: 'owb-zh',
-	id: 'owb-id'
+	id: 'owb-id',
+	fa: 'owb-fa'
 };
 
 /**
@@ -105,7 +106,8 @@ const OWB_BOOKS = { NUM: [4, 'Numbers'], ROM: [45, 'Romans'], JUD: [65, 'Jude'],
  * Swahili, Japanese and Russian keep the forms their earlier Bibles printed
  * here (Russian in the short forms its library cites: Иуды, 2 Коринфянам); Chinese
  * uses the full mainland names its translations cite (罗马书, 哥林多后书); Indonesian
- * quotes OWB from its launch and cites the book names Indonesian Bibles print.
+ * quotes OWB from its launch and cites the book names Indonesian Bibles print;
+ * Persian likewise, with OWB-fa's own book names.
  */
 const OWB_BOOK_NAMES = {
 	'owb-am': { NUM: 'ዘኍልቍ', ROM: 'ሮሜ', JUD: 'ይሁዳ', HEB: 'ዕብራውያን', '2CO': '2ኛ ቆሮንቶስ' },
@@ -113,7 +115,8 @@ const OWB_BOOK_NAMES = {
 	'owb-ja': { NUM: '民数記', ROM: 'ローマ', JUD: 'ユダ', HEB: 'ヘブル', '2CO': '第二コリント' },
 	'owb-ru': { NUM: 'Числа', ROM: 'Римлянам', JUD: 'Иуды', HEB: 'Евреям', '2CO': '2 Коринфянам' },
 	'owb-zh': { NUM: '民数记', ROM: '罗马书', JUD: '犹大书', HEB: '希伯来书', '2CO': '哥林多后书' },
-	'owb-id': { NUM: 'Bilangan', ROM: 'Roma', JUD: 'Yudas', HEB: 'Ibrani', '2CO': '2 Korintus' }
+	'owb-id': { NUM: 'Bilangan', ROM: 'Roma', JUD: 'Yudas', HEB: 'Ibrani', '2CO': '2 Korintus' },
+	'owb-fa': { NUM: 'اعداد', ROM: 'رومیان', JUD: 'یهودا', HEB: 'عبرانیان', '2CO': 'دوم قرنتیان' }
 };
 const owbCache = {};
 function owbChapter(code, usfm, ch) {
