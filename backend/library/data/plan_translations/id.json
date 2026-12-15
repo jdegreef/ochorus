@@ -223,5 +223,40 @@
     "note": [
       "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, Torah and Psalms 2026-12-15): the quotes of Psalm 1:1 and Psalm 150:6 are owb-id's words. AI-written."
     ]
+  },
+  "proverbs-in-a-month": {
+    "title": "Amsal dalam Sebulan",
+    "description": "Satu pasal Amsal untuk setiap hari dalam sebulan dalam Open Word Bible: tiga puluh satu pasal hikmat untuk hidup sehari-hari, dari takut akan TUHAN sebagai permulaan pengetahuan sampai istri yang cakap.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, wisdom books 2026-12-15). AI-written."
+    ]
+  },
+  "advent-in-scripture": {
+    "title": "Adven dalam Alkitab",
+    "description": "Dua puluh lima hari dari 1 Desember sampai Hari Natal, satu pasal sehari dalam Open Word Bible. Janji-janji datang lebih dulu: ular yang kepalanya diserang, berkat bagi Abraham, bintang yang tampil dari Yakub, takhta Daud yang kekal, dan anak, hamba dan terang dalam Yesaya, bersama Tunas dalam Yeremia, Betlehem dalam Mikha dan utusan dalam Maleakhi. Lalu Firman yang menjadi manusia, Gabriel dan Maria, mimpi Yusuf, kelahiran pada Malam Natal dan orang-orang majus pada Hari Natal. Sekitar tiga menit sehari.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, prophets 2026-12-15). AI-written."
+    ]
+  },
+  "bible-in-a-year": {
+    "title": "Alkitab dalam Setahun",
+    "description": "Seluruh Alkitab dalam Open Word Bible, dari Kejadian sampai Wahyu menurut urutannya: semua 1.189 pasal dalam 365 hari. Kebanyakan hari membaca dua sampai empat pasal, sekitar sepuluh menit, dibagi supaya setiap hari kira-kira sama panjang dan tetap dalam satu kitab; Mazmur dibaca beberapa sekaligus dan surat-surat yang terpendek mendapat satu hari tersendiri. Melalui hukum Taurat dan sejarah, para penyair dan para nabi, Injil, surat-surat dan ciptaan baru.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, prophets 2026-12-15). AI-written."
+    ]
+  },
+  "lent-the-road-to-the-cross": {
+    "title": "Masa Prapaskah: Jalan Menuju Salib",
+    "description": "Empat puluh bacaan untuk empat puluh hari Masa Prapaskah dalam Open Word Bible. Mulailah pada Rabu Abu dan bacalah dari Senin sampai Sabtu, beristirahat pada hari Minggu; Jumat Agung dan Sabtu Sunyi mendapat pasalnya sendiri. Dari panggilan untuk kembali dengan segenap hati, melalui anak domba, Paskah dan hamba yang menderita, sampai Yesus membulatkan tekad menuju Yerusalem; kisah sengsara dalam Matius, Markus dan Lukas; apa yang dikerjakan salib, dalam Ibrani, Roma, Filipi dan surat Petrus; dan Pekan Suci hari demi hari dalam Yohanes. Sekitar lima menit sehari.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, prophets 2026-12-15). AI-written."
+    ]
+  },
+  "the-story-of-the-bible": {
+    "title": "Kisah Alkitab",
+    "description": "Dua bulan menelusuri satu kisah yang diceritakan seluruh Alkitab, satu pasal sehari dalam Open Word Bible: penciptaan dan kejatuhan, janji kepada Abraham, Paskah dan laut, hukum Taurat dan negeri itu, Daud dan janji tentang seorang raja, para nabi, pembuangan dan kepulangan; lalu Yesus yang lahir, mengajar, disalibkan dan bangkit, Roh yang dicurahkan ke atas gereja, dan ciptaan baru tempat Allah diam bersama umat-Nya. Enam puluh pasal kunci, masing-masing sekitar empat menit.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, prophets 2026-12-15). AI-written."
+    ]
   }
 }
