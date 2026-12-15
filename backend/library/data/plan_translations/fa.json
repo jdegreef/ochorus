@@ -1,0 +1,9 @@
+{
+  "family-devotions-pilgrims-journey": {
+    "title": "عبادت خانوادگی: سفر زائر",
+    "description": "عبادت‌های پنج‌دقیقه‌ای خانوادگی برای کودکان و بزرگ‌ترهایی که با آن‌ها می‌خوانند، برای حدود سه هفته و نیم از شب‌ها. هر شب یک فصل کوتاه را بلند بخوانید: نخست زائرِ بانیان در راه شهر آسمانی، و سپس تصویرهای مزرعه‌ای اسپرجن. هر فصل با یک دعا و سه پرسش برای گفت‌وگوی با هم تمام می‌شود.",
+    "note": [
+      "Ships with book:pilgrims-progress-children and book:talks-to-the-farmer-children -> fa, which complete this plan's two source books in fa. Book names echo the fa titles سیاحت مسیحی (برای کودکان) and گفت‌وگو با کشاورز (برای کودکان); شهر آسمانی and بانیان as in the fa John Bunyan bio. AI-written."
+    ]
+  }
+}
