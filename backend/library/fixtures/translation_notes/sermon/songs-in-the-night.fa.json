@@ -1,0 +1,207 @@
+{
+ "kind": "sermon",
+ "slug": "songs-in-the-night",
+ "language": "fa",
+ "job_issue": 12132,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Job 35:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Job 35:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Job 35:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Psalm 91:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Psalm 91:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Psalm 103:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Habakkuk 3:17a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Habakkuk 3:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Exodus 15:1b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Psalm 58:4-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Psalm 102:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Job 35:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Job 19:25a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Psalm 77:10",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "Spurgeon quotes the KJV \"I will remember the years of the right hand of the Most High\"; OWB reads this verse differently (the right hand \"is not what it was\"), so the KJV sense is rendered."
+  },
+  {
+   "reference": "Micah 2:13",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "Spurgeon puts \"I am the Breaker\" in Christ's mouth from the KJV title of Micah 2:13; an adapted allusion, rendered «من گشایندهٔ راهم» echoing OWB's «آن که راه می‌گشاید»."
+  },
+  {
+   "reference": "1 Kings 20:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "1 Kings 20:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Isaiah 55:1",
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "KJV idiom \"without money and without price\" inside an imagined speech; OWB words the verse differently, so rendered «بی‌پول و بی‌بها»."
+  },
+  {
+   "reference": "Lamentations 3:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Psalm 103:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Revelation 11:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 29
+  },
+  {
+   "reference": "Revelation 19:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 29
+  },
+  {
+   "reference": "Revelation 22:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 29
+  },
+  {
+   "reference": "Job 13:15a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 34
+  },
+  {
+   "reference": "Psalm 23:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 42
+  },
+  {
+   "reference": "Matthew 6:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 42
+  },
+  {
+   "reference": "Acts 13:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 43
+  },
+  {
+   "reference": "Romans 8:37",
+   "status": "self_rendered",
+   "block_index": 45,
+   "why": "Allusion re-personed to the hearer (\"through Him that loved you\"); rendered «به‌واسطهٔ او که تو را محبت کرد» after OWB's wording."
+  },
+  {
+   "reference": "John 8:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 46
+  },
+  {
+   "reference": "Acts 16:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 47
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 47
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 47
+  },
+  {
+   "reference": "Hebrews 7:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 50
+  }
+ ]
+}

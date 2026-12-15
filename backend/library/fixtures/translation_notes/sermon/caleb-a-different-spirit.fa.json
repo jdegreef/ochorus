@@ -1,0 +1,303 @@
+{
+ "kind": "sermon",
+ "slug": "caleb-a-different-spirit",
+ "language": "fa",
+ "job_issue": 12190,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Philippians 2:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 2:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 3
+  },
+  {
+   "reference": "Exodus 14:13a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Exodus 14:13b",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "adapted by the preacher («these taskmasters who've held you in bondage… no more, forever»)"
+  },
+  {
+   "reference": "Numbers 14:9",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "loose allusion in the spies' speech («those giants are bread for us»)"
+  },
+  {
+   "reference": "Numbers 14:23",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "the preacher's own compression («Because they do not trust me, surely they shall not enter the land»), no single verse's wording"
+  },
+  {
+   "reference": "Numbers 14:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "Numbers 14:24",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "his paraphrase repeating the text («my promises, my promised land… his seed»)"
+  },
+  {
+   "reference": "Joshua 14:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Joshua 14:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Joshua 14:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Joshua 14:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Joshua 14:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Joshua 14:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Joshua 14:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Joshua 14:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Joshua 14:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "1 Timothy 4:12a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "Joshua 14:12a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 29
+  },
+  {
+   "reference": "Numbers 14:24",
+   "status": "self_rendered",
+   "block_index": 32,
+   "why": "his paraphrase repeating the text"
+  },
+  {
+   "reference": "John 4:23",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "paraphrase («God is still seeking those who will worship him in spirit and in truth»)"
+  },
+  {
+   "reference": "Ephesians 5:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 38
+  },
+  {
+   "reference": "Ephesians 5:19b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 38
+  },
+  {
+   "reference": "Ephesians 5:21",
+   "status": "self_rendered",
+   "block_index": 39,
+   "why": "his wording («submitted to one another in the love of Christ») differs from OWB"
+  },
+  {
+   "reference": "Matthew 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 41
+  },
+  {
+   "reference": "Numbers 14:24",
+   "status": "self_rendered",
+   "block_index": 43,
+   "why": "recast as God's words «look at my servant Caleb, for he has another spirit»"
+  },
+  {
+   "reference": "Philippians 2:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 43
+  },
+  {
+   "reference": "John 1:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 52
+  },
+  {
+   "reference": "John 1:29b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 52
+  },
+  {
+   "reference": "Romans 12:2a",
+   "status": "self_rendered",
+   "block_index": 56,
+   "why": "re-personed to the third person («they do not let the world mold them»)"
+  },
+  {
+   "reference": "Psalms 103:5b",
+   "status": "self_rendered",
+   "block_index": 57,
+   "why": "KJV-shaped refrain «renews our youth like the eagles» that the sermon builds on; OWB reads «become young again like the eagle»"
+  },
+  {
+   "reference": "Isaiah 40:31a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 57
+  },
+  {
+   "reference": "John 15:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 58
+  },
+  {
+   "reference": "Hebrews 4:6",
+   "status": "self_rendered",
+   "block_index": 73,
+   "why": "the preacher says «I paraphrase»; rendered from his paraphrase with OWB's vocabulary"
+  },
+  {
+   "reference": "Hebrews 4:9",
+   "status": "self_rendered",
+   "block_index": 73,
+   "why": "the preacher says «I paraphrase»; rendered from his paraphrase with OWB's vocabulary"
+  },
+  {
+   "reference": "Hebrews 4:7",
+   "status": "self_rendered",
+   "block_index": 73,
+   "why": "the preacher says «I paraphrase»; rendered from his paraphrase with OWB's vocabulary"
+  },
+  {
+   "reference": "Hebrews 4:11",
+   "status": "self_rendered",
+   "block_index": 73,
+   "why": "the preacher says «I paraphrase»; rendered from his paraphrase with OWB's vocabulary"
+  },
+  {
+   "reference": "Matthew 16:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 75
+  },
+  {
+   "reference": "Hebrews 4:10",
+   "status": "self_rendered",
+   "block_index": 75,
+   "why": "paraphrase («On the seventh day, God rested from all his labors»)"
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "kind": "sermon",
+ "slug": "enduring-persecution-for-christ",
+ "language": "fa",
+ "job_issue": 12174,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Hebrews 13:13",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Calvin's adapted wording (“from the city”, “after the Lord Jesus”); OWB reads “out of the camp”"
+  },
+  {
+   "reference": "1 Thessalonians 3:3",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "indirect paraphrase in Calvin's words (“called and appointed to suffer”)"
+  },
+  {
+   "reference": "Romans 8:29",
+   "status": "self_rendered",
+   "block_index": 12,
+   "why": "indirect paraphrase; Calvin's “conformable to Him who is the pattern and head of all”"
+  },
+  {
+   "reference": "Acts 5:41",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "indirect narration; Calvin names “the Lord Jesus” and adds “reproach”"
+  },
+  {
+   "reference": "1 Peter 4:15",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "indirect paraphrase; Calvin's own list (thieves, adulterers, murderers)"
+  },
+  {
+   "reference": "1 Peter 4:16",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "indirect paraphrase in Calvin's words"
+  },
+  {
+   "reference": "1 Peter 1:7",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "indirect paraphrase; Calvin argues from gold and silver both"
+  },
+  {
+   "reference": "John 21:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "2 Timothy 2:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Matthew 5:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Matthew 10:32",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "indirect, re-personed paraphrase"
+  },
+  {
+   "reference": "Luke 12:8",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "indirect, re-personed paraphrase"
+  },
+  {
+   "reference": "Matthew 10:28",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "indirect paraphrase in Calvin's words"
+  },
+  {
+   "reference": "Luke 12:5",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "indirect paraphrase in Calvin's words"
+  },
+  {
+   "reference": "Matthew 10:33",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "indirect paraphrase in Calvin's words"
+  },
+  {
+   "reference": "Luke 12:10",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "cited by Calvin (Luke 12:9 in modern numbering); indirect paraphrase"
+  },
+  {
+   "reference": "Hebrews 10:27a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "Psalm 129:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Psalm 129:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Romans 8:36b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Psalm 44:22",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "quoted via Romans 8:36 (OWB Romans wording used)"
+  },
+  {
+   "reference": "Psalm 129:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 26
+  },
+  {
+   "reference": "Psalm 125:3",
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "Calvin's paraphrase of the verse; OWB wording differs entirely"
+  },
+  {
+   "reference": "Hebrews 4:9",
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "allusion (cited by Calvin as Heb. iii. 9); Calvin's own words"
+  },
+  {
+   "reference": "Psalm 7:15",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Calvin's paraphrase (sense of Psalm 129:2); OWB 7:15 says something else"
+  },
+  {
+   "reference": "2 Corinthians 4:8",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Calvin's indirect paraphrase (cited as I Cor. iv. 12)"
+  },
+  {
+   "reference": "2 Corinthians 4:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "2 Corinthians 4:10",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "indirect paraphrase in Calvin's words"
+  },
+  {
+   "reference": "Hebrews 12:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "Hebrews 11:35",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Calvin's wording (“stretched out like drums”) OWB lacks"
+  },
+  {
+   "reference": "Hebrews 11:36",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "indirect paraphrase in Calvin's words"
+  },
+  {
+   "reference": "Hebrews 11:37a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "Hebrews 11:38",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "indirect paraphrase in Calvin's words"
+  },
+  {
+   "reference": "Luke 21:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 35
+  },
+  {
+   "reference": "1 Peter 3:15",
+   "status": "self_rendered",
+   "block_index": 36,
+   "why": "indirect paraphrase"
+  },
+  {
+   "reference": "John 21:21",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "indirect narration"
+  },
+  {
+   "reference": "Matthew 24:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 37
+  },
+  {
+   "reference": "Luke 21:18",
+   "status": "self_rendered",
+   "block_index": 38,
+   "why": "Calvin's paraphrase (“without His leave”)"
+  },
+  {
+   "reference": "Psalm 116:15",
+   "status": "self_rendered",
+   "block_index": 40,
+   "why": "indirect, and Calvin argues from “precious” where OWB reads “weighty”"
+  },
+  {
+   "reference": "Isaiah 26:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 40
+  },
+  {
+   "reference": "Acts 9:4",
+   "status": "self_rendered",
+   "block_index": 41,
+   "why": "indirect paraphrase in Calvin's words"
+  },
+  {
+   "reference": "Zechariah 2:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 41
+  }
+ ]
+}

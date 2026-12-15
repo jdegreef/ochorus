@@ -78,7 +78,7 @@ class LanguageDemandTests(TestCase):
         with mock.patch("library.search.search_library", return_value=[hit]) as search:
             res = APIClient().get("/api/admin/languages/sw/wanted/")
         self.assertEqual(res.status_code, 200)
-        search.assert_called_once_with("pursuit", "en")
+        search.assert_called_once_with("pursuit", "en", relax=False)
         top = res.data["works"][0]
         self.assertEqual(
             (top["slug"], top["title"], top["author"], top["readers"], top["searches"]),

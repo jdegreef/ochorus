@@ -1,0 +1,483 @@
+{
+ "kind": "book",
+ "slug": "on-the-incarnation",
+ "language": "fa",
+ "job_issue": 12097,
+ "pull_request": null,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-fa, CC0) verbatim, as Persian does for every work (founder decision 2026-12-14). A `mined` row is a quotation whose words are exact OWB-fa (inner quotation marks re-nested as “ ” / ‘ ’ inside « », punctuation only); a `self_rendered` row is a verse the author adapts, re-persons or argues from the KJV wording, rendered by the translator, with the reason in `why`."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 19:4-6",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 1:3",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Genesis 1:1",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Hebrews 11:3",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Genesis 2:16-17",
+   "status": "self_rendered",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius argues from the doubled 'dying ye shall die' (LXX/Hebraism) and the plural 'ye'; OWB-fa's 'بی‌گمان خواهی مرد' drops the doubling his argument rests on, so rendered to keep 'مردن خواهید مرد'."
+  },
+  {
+   "reference": "Wisdom 6:18",
+   "status": "self_rendered",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Deuterocanonical (Wisdom of Solomon); not in OWB-fa."
+  },
+  {
+   "reference": "Psalm 82:6-7",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Wisdom 2:23-24",
+   "status": "self_rendered",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Deuterocanonical (Wisdom of Solomon); not in OWB-fa."
+  },
+  {
+   "reference": "Romans 1:26b-27",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "2 Corinthians 5:14-15",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Hebrews 2:9",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "OWB-fa follows the 'apart from God' reading in the last clause; Athanasius quotes 'by the grace of God', so that clause is rendered (rest of the verse is OWB verbatim)."
+  },
+  {
+   "reference": "Hebrews 2:10",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Hebrews 2:14-15",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 15:21-22",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Timothy 6:15a",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 1:25b",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 19:10",
+   "status": "self_rendered",
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius re-persons the verse into the first person ('I came to find and to save the lost'); rendered from OWB's wording in first person."
+  },
+  {
+   "reference": "John 3:3",
+   "status": "mined",
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 1:21",
+   "status": "mined",
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 19:10",
+   "status": "self_rendered",
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Re-personed into the first person ('I came to save and to find that which was lost'), order as Athanasius has it."
+  },
+  {
+   "reference": "Ephesians 3:17b-19",
+   "status": "mined",
+   "chapter_order": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Peter 2:22",
+   "status": "mined",
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 10:37-38",
+   "status": "mined",
+   "chapter_order": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Hebrews 2:14b-15",
+   "status": "mined",
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 15:53-55",
+   "status": "mined",
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Acts 26:26",
+   "status": "mined",
+   "chapter_order": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Galatians 3:13",
+   "status": "self_rendered",
+   "chapter_order": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "'become a curse' is adapted to Athanasius's sentence ('how could he «لعنت شود»'); the second quotation «لعنت بر هر که بر دار آویخته شود» is OWB verbatim."
+  },
+  {
+   "reference": "Ephesians 2:14",
+   "status": "mined",
+   "chapter_order": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 12:32",
+   "status": "mined",
+   "chapter_order": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Ephesians 2:2",
+   "status": "mined",
+   "chapter_order": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Hebrews 10:20",
+   "status": "mined",
+   "chapter_order": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 10:18",
+   "status": "mined",
+   "chapter_order": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 24:7",
+   "status": "mined",
+   "chapter_order": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 15:55",
+   "status": "mined",
+   "chapter_order": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Hebrews 4:12a",
+   "status": "mined",
+   "chapter_order": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 4:34b",
+   "status": "mined",
+   "chapter_order": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 8:28b",
+   "status": "self_rendered",
+   "chapter_order": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "author's conflated wording ('what have we to do with Thee, Thou Son of God'); adapted from OWB Luke 4:34/8:28"
+  },
+  {
+   "reference": "Matthew 1:23",
+   "status": "mined",
+   "chapter_order": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Numbers 24:17",
+   "status": "self_rendered",
+   "chapter_order": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text ('a man out of Israel', which the argument relies on)"
+  },
+  {
+   "reference": "Numbers 24:5-7",
+   "status": "self_rendered",
+   "chapter_order": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text"
+  },
+  {
+   "reference": "Isaiah 8:4",
+   "status": "self_rendered",
+   "chapter_order": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text (the child takes the power of Damascus)"
+  },
+  {
+   "reference": "Isaiah 19:1a",
+   "status": "mined",
+   "chapter_order": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 2:15b",
+   "status": "mined",
+   "chapter_order": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 53:3-6",
+   "status": "self_rendered",
+   "chapter_order": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text"
+  },
+  {
+   "reference": "Isaiah 53:7b",
+   "status": "mined",
+   "chapter_order": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 53:5b",
+   "status": "mined",
+   "chapter_order": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 53:8-10",
+   "status": "self_rendered",
+   "chapter_order": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text ('who shall declare his generation', argued from in §37)"
+  },
+  {
+   "reference": "Deuteronomy 28:66",
+   "status": "self_rendered",
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text ('your Life hanging before your eyes')"
+  },
+  {
+   "reference": "Jeremiah 11:19",
+   "status": "self_rendered",
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text ('cast a tree upon his bread')"
+  },
+  {
+   "reference": "Psalm 22:16-17",
+   "status": "self_rendered",
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text ('they pierced my hands and my feet'; the argument depends on it)"
+  },
+  {
+   "reference": "Psalm 22:18",
+   "status": "mined",
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 15:12",
+   "status": "mined",
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Deuteronomy 28:66",
+   "status": "self_rendered",
+   "chapter_order": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text"
+  },
+  {
+   "reference": "Isaiah 53:8",
+   "status": "self_rendered",
+   "chapter_order": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text"
+  },
+  {
+   "reference": "Isaiah 65:1-2",
+   "status": "self_rendered",
+   "chapter_order": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text ('made manifest', 'stretched out my hands', argued from)"
+  },
+  {
+   "reference": "Isaiah 35:3-5",
+   "status": "mined",
+   "chapter_order": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 35:6",
+   "status": "self_rendered",
+   "chapter_order": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "first clause from OWB; 'tongue of the stammerers shall be plain' is LXX wording the argument repeats"
+  },
+  {
+   "reference": "John 9:32-33",
+   "status": "mined",
+   "chapter_order": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Daniel 9:24-25",
+   "status": "self_rendered",
+   "chapter_order": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text (Theodotion: 'Holy of Holies', 'Christ the Prince', which the argument turns on)"
+  },
+  {
+   "reference": "Genesis 49:10",
+   "status": "self_rendered",
+   "chapter_order": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text"
+  },
+  {
+   "reference": "Matthew 11:13",
+   "status": "mined",
+   "chapter_order": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 118:27a",
+   "status": "mined",
+   "chapter_order": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 107:20a",
+   "status": "mined",
+   "chapter_order": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 63:9",
+   "status": "self_rendered",
+   "chapter_order": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius quotes the Septuagint, whose wording differs from OWB (Hebrew-based); rendered from the author's text ('not a messenger, not an angel, but the Lord himself')"
+  },
+  {
+   "reference": "Acts 17:28a",
+   "status": "mined",
+   "chapter_order": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 11:9",
+   "status": "self_rendered",
+   "chapter_order": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "author's adapted past-tense paraphrase"
+  },
+  {
+   "reference": "Colossians 2:15",
+   "status": "self_rendered",
+   "chapter_order": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "author's paraphrase ('put off from Himself... triumphed on the Cross')"
+  },
+  {
+   "reference": "Isaiah 2:4",
+   "status": "mined",
+   "chapter_order": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 2:8b",
+   "status": "mined",
+   "chapter_order": 53,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 9:5",
+   "status": "mined",
+   "chapter_order": 55,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 26:64",
+   "status": "self_rendered",
+   "chapter_order": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius blends Matthew 26:64 with \"in the glory of the Father\" (cf. Matthew 16:27); OWB 26:64 wording kept, «در جلال پدر» added from OWB Matthew 16:27."
+  },
+  {
+   "reference": "Matthew 24:42, 44",
+   "status": "self_rendered",
+   "chapter_order": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Athanasius conflates Matthew 24:42 and 24:44 into one saying (\"Be ye ready and watch, for He cometh at an hour ye know not\"); rendered from the OWB wording of both verses."
+  },
+  {
+   "reference": "2 Corinthians 5:10",
+   "status": "mined",
+   "chapter_order": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 2:9",
+   "status": "mined",
+   "chapter_order": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "kind": "sermon",
+ "slug": "the-holy-ghost",
+ "language": "fa",
+ "job_issue": 12166,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Acts 1:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Luke 24:49b",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Booth breaks the KJV clause \"until ye be endued with power\" to set the word \"power\" apart and argue from it; OWB's \"تا قدرتی از اعلی شما را بپوشاند\" cannot be split that way, so the two fragments are rendered here"
+  },
+  {
+   "reference": "Luke 21:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Zechariah 4:6b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Hosea 8:14a",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "applied by Booth to the church (\"she hath multiplied her defensed cities and her palaces, but hath forgotten the God of Israel, in whom her strength is\"); built from OWB's words but re-personed and expanded"
+  },
+  {
+   "reference": "Philippians 3:13b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Mark 16:7a",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "Booth puts the angel's message in Jesus' mouth to Mary as \"my disciples AND PETER\"; OWB's clause kept but \"his disciples\" turned to \"my disciples\""
+  },
+  {
+   "reference": "Mark 16:7a",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "repeat of the same adapted quotation"
+  },
+  {
+   "reference": "1 Corinthians 3:12b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 23
+  },
+  {
+   "reference": "Matthew 25:24b",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "put by Booth in the servant's address to God in the second person past (\"Thou wast a hard Master, reaping where Thou hast not sown\"); OWB's words kept, person and tense adapted"
+  },
+  {
+   "reference": "Matthew 25:26a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Luke 19:22a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  }
+ ]
+}
