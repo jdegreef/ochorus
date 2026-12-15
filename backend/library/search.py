@@ -262,10 +262,14 @@ def scope_entry(scope: tuple[str, str], language: str) -> dict | None:
 
     "Exists in this language" is asked of ``_base_querysets`` rather than
     restated, so the chip can never name a shelf the search then finds nothing
-    in — the two answers come from the same filter.
+    in — the two answers come from the same filter. The one narrowing: an
+    author found only by their biography has no works here to search inside.
     """
     kind, slug = scope
-    row = _base_querysets(language)[kind].filter(slug=slug).first()
+    rows = _base_querysets(language)[kind]
+    if kind == "author":
+        rows = rows.filter(_has_works(language))
+    row = rows.filter(slug=slug).first()
     label = _SCOPE_LABEL[kind](row, language) if row else None
     return {"kind": kind, "slug": slug, "label": label} if label else None
 
@@ -310,6 +314,12 @@ def _scoped(qs: dict, scope: tuple[str, str]) -> dict:
     # whichever narrowing happened to be last — searching nothing is the safe
     # failure, and parse_scope already rejects kinds this doesn't know.
     return empty
+
+
+def _has_works(language: str):
+    """An author has a published book or sermon in ``language``."""
+    published = {"author": OuterRef("pk"), "is_published": True, "language": language}
+    return Exists(Book.objects.filter(**published)) | Exists(Sermon.objects.filter(**published))
 
 
 def _base_querysets(language: str, scope: tuple[str, str] | None = None) -> dict:
@@ -378,12 +388,10 @@ def _base_querysets(language: str, scope: tuple[str, str] | None = None) -> dict
     # and DISTINCT then sorted on every column — the query-time vector included,
     # so each bio was re-tokenised once per work. That was half a second per
     # keystroke.
-    published = {"author": OuterRef("pk"), "is_published": True, "language": language}
     authors = (
         Author.objects.filter(is_imprint=False)
         .filter(
-            Exists(Book.objects.filter(**published))
-            | Exists(Sermon.objects.filter(**published))
+            _has_works(language)
             | Exists(Author.objects.listed_in_biographies(language).filter(pk=OuterRef("pk")))
         )
         .prefetch_related("translations")

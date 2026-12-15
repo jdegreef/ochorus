@@ -286,6 +286,8 @@ class SearchTests(TestCase):
         # Too far from her name to be found as typed (only "kulman" matches a
         # word of it), it is near enough for the did-you-mean.
         self.assertEqual(search_module.suggest("katherine kulman", "fr"), "Kathryn Kuhlman")
+        # Found by name, but there is nothing of hers here to search inside.
+        self.assertIsNone(search_module.scope_entry(("author", "kathryn-kuhlman"), "fr"))
 
     def test_imprint_is_not_an_author_hit_but_its_books_are_found(self):
         # A house byline is not a person: no "Author" row for it, while its
