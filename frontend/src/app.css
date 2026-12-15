@@ -1462,7 +1462,7 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
    a gilt initial's raised edge in a printed devotional. (No RTL variant: no
    right-to-left text gets a floated initial — see above. Print drops the gilt
    with the colour; see the print block.) */
-:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-letter {
+:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(fa)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-letter {
 	float: inline-start;
 	/* The house serif, not --font-display: that follows the site style
 	   (site-fonts.css), and an initial is part of the page, not the chrome. */
@@ -1481,7 +1481,7 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
    of verse gets neither: a three-line float over a hanging-indented stanza
    printed the cap across the second line's words (the Apology to Pilgrim's
    Progress), and a poem's first line is not a prose opening. */
-:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-line {
+:is(article .reading:not(.no-initial), .reading.bio, .has-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(fa)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-line {
 	font-variant-caps: small-caps;
 	letter-spacing: 0.02em;
 }
@@ -1508,10 +1508,10 @@ html[data-home-for='member']:not([data-home-ready]) .home-wait {
 }
 @media (prefers-reduced-motion: no-preference) {
 	@supports (color: color-mix(in srgb, red calc(1 * 50%), blue)) {
-		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh)) {
+		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(fa)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh)) {
 			animation: ink-in 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s backwards;
 		}
-		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-letter {
+		article:not(.paged) .reading.ink-in:not(.no-initial) > p:first-of-type:not(.verse):not(:lang(ar)):not(:lang(fa)):not(:lang(hi)):not(:lang(ko)):not(:lang(ja)):not(:lang(zh))::first-letter {
 			color: color-mix(in srgb, var(--initial) calc(var(--initial-ink) * 100%), transparent);
 			text-shadow:
 				0.035em 0.035em 0 color-mix(in srgb, var(--ornament) calc(var(--initial-ink) * 75%), transparent),
@@ -4085,7 +4085,7 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
    !important because every tracked label is a class or a utility that would
    otherwise win. A cover is left alone: cover-type.css sets each script's
    tracking itself, and a Latin byline on an Arabic edition keeps its caps. */
-:lang(ar):not(.cover-type, .cover-plate, :is(.cover-type, .cover-plate) *) {
+:is(:lang(ar), :lang(fa)):not(.cover-type, .cover-plate, :is(.cover-type, .cover-plate) *) {
 	letter-spacing: 0 !important;
 }
 /* The Arabic display headings (beauty review #81). Amiri, a tall Naskh, ships
@@ -4095,10 +4095,10 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
    (nothing heavier is tried below 500), while a Latin name in the heading,
    still in variable Fraunces, sets at a real 500 rather than thinning to
    400. Every heading takes a Naskh's line height. */
-:is(h1, .text-h1, .text-display):lang(ar) {
+:is(h1, .text-h1, .text-display):is(:lang(ar), :lang(fa)) {
 	font-weight: 500;
 }
-:is(h1, h2, h3, .text-h1, .text-h2, .text-h3, .text-display):lang(ar) {
+:is(h1, h2, h3, .text-h1, .text-h2, .text-h3, .text-display):is(:lang(ar), :lang(fa)) {
 	line-height: 1.5;
 }
 

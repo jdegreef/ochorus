@@ -1,0 +1,9 @@
+/* Persian — linked ONLY on Persian documents by the root layout
+   ($lib/fontSheets.ts). Persian is written in the Arabic script, so it takes
+   Arabic's faces (fonts-ar.css says why these and why the weight
+   entrypoints): Amiri and Noto Sans Arabic both carry پ چ ژ گ and the Persian
+   ی and ک. A file of its own because each locale links exactly one sheet. */
+@import '@fontsource/amiri/400.css';
+@import '@fontsource/amiri/700.css';
+@import '@fontsource/noto-sans-arabic/400.css';
+@import '@fontsource/noto-sans-arabic/700.css';
