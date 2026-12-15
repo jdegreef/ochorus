@@ -1,0 +1,213 @@
+{
+ "kind": "sermon",
+ "slug": "christ-all-in-all",
+ "language": "fa",
+ "job_issue": 12151,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Luke 2:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "Luke 2:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "Romans 8:32",
+   "status": "self_rendered",
+   "block_index": 5,
+   "why": "Moody's \"God gave Him up freely for us all\" adds \"freely\" to the clause; OWB's wording kept with Moody's addition"
+  },
+  {
+   "reference": "Revelation 22:17b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Luke 2:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Luke 2:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Isaiah 49:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Isaiah 49:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Psalms 55:18a",
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "Moody's \"He delivered my soul\" stresses deliverance; OWB here reads \"redeemed my soul\", which would blur his Redeemer/Deliverer distinction"
+  },
+  {
+   "reference": "Job 33:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "Job 33:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "Job 33:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "Job 33:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "Job 33:24b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "John 14:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 22
+  },
+  {
+   "reference": "John 14:6a",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "the heading abridges the verse to \"I am the way\"; OWB words it as one list (راه و حقیقت و حیات), so the short form is rendered"
+  },
+  {
+   "reference": "Nehemiah 9:15a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 36
+  },
+  {
+   "reference": "Malachi 3:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 36
+  },
+  {
+   "reference": "Isaiah 41:13",
+   "status": "self_rendered",
+   "block_index": 36,
+   "why": "Moody adapts the verse (\"Fear not, I will lead thee; I will help thee\"), adding \"lead\"; rendered as he says it"
+  },
+  {
+   "reference": "John 8:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 40
+  },
+  {
+   "reference": "Matthew 5:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 45
+  },
+  {
+   "reference": "2 Corinthians 3:2",
+   "status": "self_rendered",
+   "block_index": 45,
+   "why": "Moody's \"living epistles, known and read of all men\" adapts the verse; OWB's \"known and read by all\" clause kept, \"living\" added as he says it"
+  },
+  {
+   "reference": "James 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 60
+  },
+  {
+   "reference": "James 1:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 61
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 62
+  },
+  {
+   "reference": "Matthew 11:29a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 62
+  },
+  {
+   "reference": "John 3:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 63
+  },
+  {
+   "reference": "Mark 11:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 70
+  },
+  {
+   "reference": "Psalms 23:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 76
+  },
+  {
+   "reference": "Psalms 23:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 77
+  },
+  {
+   "reference": "Romans 8:32",
+   "status": "self_rendered",
+   "block_index": 81,
+   "why": "same adaptation as block 5 (\"freely\" added)"
+  },
+  {
+   "reference": "Colossians 3:2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 85
+  },
+  {
+   "reference": "Proverbs 18:24b",
+   "status": "self_rendered",
+   "block_index": 87,
+   "why": "Moody turns the clause into a title of Christ (\"the Friend that sticketh closer than a brother\"); OWB's plural reshaped to the singular"
+  },
+  {
+   "reference": "Isaiah 53:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 95
+  }
+ ]
+}
