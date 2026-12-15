@@ -103,6 +103,8 @@ export const GROUND_BARS: Record<string, number> = {
 	'the-consolation-of-philosophy': 0.020,
 	'the-death-of-death-in-the-death-of-christ': 0.050,
 	'the-deeper-christian-life': 0.095,
+	'the-didache': 0.015,
+	'the-epistle-of-barnabas': 0.035,
 	'the-everlasting-man': 0.065,
 	'the-glory-of-christ': 0.025,
 	'the-glowstone-bargain': 0.095,
