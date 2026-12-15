@@ -26503,6 +26503,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/a-retrospect": {
+			"ground": "d442d3627980efa109c45f93d648be52beafd638be3687b547d065b921acde36",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/a-retrospect-children": {
 			"ground": "bf2c9afa0de94f2ddb2b458ad3ba476e748c1267b9f23c8d09d8610990216312",
 			"style": "young",
@@ -26586,6 +26601,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/acts-of-the-apostles": {
+			"ground": "bff0a6a169495a63fa63c86491f0a39128a50d54d199be143765e2330e193e52",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"id/all-of-grace": {
 			"ground": "ea0c295836070ecff0a7affd2219a98db2ae4f81790eb5db427a2c857fd4e599",
 			"style": "revival",
@@ -26597,6 +26627,21 @@
 			"lift": 1,
 			"medallion": null,
 			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/all-things-for-good": {
+			"ground": "eca4b738250de3d0abc050d21fd372a711cef32719d4ddf132a340183461b5d7",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
@@ -26894,6 +26939,81 @@
 				173,
 				549
 			]
+		},
+		"id/gleanings-among-the-sheaves": {
+			"ground": "1f45659f3ce7e4e1d8e58afda5187bbe9a0563c7fd6151373f4237c9302cb98e",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
+		"id/gospel-of-john": {
+			"ground": "7d6951fc77af568931e11df0c8b8fd8c03371666abea2add3f98915c385fb626",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/gospel-of-luke": {
+			"ground": "29a8c045dd8332b7beb943e224ec0411954981c5a936b0cf15fa7f75b2ab856d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/gospel-of-mark": {
+			"ground": "3a26d2dae735fc62dbb8d31e3fb16131c0d935b406c7a52f891eb7a9eccac85b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/gospel-of-matthew": {
+			"ground": "6935bbe721b29bec7ed7b227ae1afd3719cb06a9c28dd1e400bfa52c08ebf454",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"id/growing-in-wisdom": {
 			"ground": "58a677e386c6333f89900df7a6bd7eec63eec3a05c5ad042d9d612af5c440b52",
@@ -27276,6 +27396,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/prayer-and-praying-men": {
+			"ground": "6fcf48d2a7c0253045817dfd72b99bd673aaf5a1f3fc7163cf1e6a5324c99232",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/prayer-the-pulse-of-life": {
 			"ground": "0f3e23155d0ed3f43d844e71eab5ff0e4a3fb2da192c5301e9081231cd89e2ec",
 			"style": "house",
@@ -27449,6 +27584,44 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/soar-like-the-eagle-3": {
+			"ground": "1ae40a47a1f006efa8760122b406ee3e081e398da418101c0b3aa507c7024d06",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "150 62 8",
+			"matte": true,
+			"fade": 0.8,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[167, 157, 433, 297],
+					[66, 266, 534, 406],
+					[160, 375, 440, 515]
+				],
+				"subtitle": [
+					[64, 513, 536, 551]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				549
+			]
+		},
 		"id/talks-to-the-farmer-children": {
 			"ground": "2564724deb6428eb1465fc3205cb2f766a97f5a203f6969e120a6178459b0d74",
 			"style": "young",
@@ -27497,6 +27670,40 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/the-bruised-reed": {
+			"ground": "40a902118db551c581b8cae1fe6dc7d220757886f5e0c86f09b92829dec3bb9e",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[153, 102, 447, 131]
+				],
+				"title": [
+					[128, 289, 472, 382],
+					[208, 365, 392, 458]
+				],
+				"subtitle": [
+					[142, 509, 458, 530]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				265,
+				530
+			]
 		},
 		"id/the-christians-secret-of-a-happy-life-4": {
 			"ground": "4196c4f10edafd8f733b7600d98ac102a624504bd829ae76d8d36a6178b83cce",
@@ -27593,6 +27800,43 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/the-key-in-my-hand": {
+			"ground": "7f1b4a0584002249cbc21793d40f1c78b3d9bad05817538de3a08456aa2858b1",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "128 52 50",
+			"matte": true,
+			"fade": 0.74,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[155, 157, 445, 297],
+					[133, 266, 467, 406]
+				],
+				"subtitle": [
+					[187, 404, 413, 442]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				441
+			]
 		},
 		"id/the-life-of-trust-children": {
 			"ground": "c9631892445fc80ff3e0bdba696e065019797a23b085078f5bbf0ed2a262e9f6",

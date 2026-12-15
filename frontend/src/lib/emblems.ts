@@ -693,6 +693,23 @@ export const EMBLEM_ART = {
 		<path d="M6 41c6-9 14-9 19-3 4 4.8 9 5 11 2v4H6z" fill="${GR}"/>
 		<path d="M20 43c1-6 8-8 6-15-1.5-5 3-7 5-10" stroke="${CRD}" stroke-width="3" fill="none" stroke-linecap="round"/>
 		<path d="M20 43c1-6 8-8 6-15-1.5-5 3-7 5-10" stroke="${W}" stroke-width="1.1" fill="none" stroke-linecap="round"/>`,
+	'basin-and-towel': `
+		<ellipse cx="24" cy="37.5" rx="15" ry="2.6" fill="${BRD}" fill-opacity=".22"/>
+		<path d="M8.5 24h31c-1 7.4-6.6 12-15.5 12S9.5 31.4 8.5 24z" fill="${BR}"/>
+		<ellipse cx="24" cy="24" rx="15.5" ry="3.4" fill="${BRD}"/>
+		<ellipse cx="24" cy="24.5" rx="13" ry="2.3" fill="${SK}"/>
+		<path d="M30.5 21.2h7.2v13.4l-2.4-1.7-2.4 1.7-2.4-1.7z" fill="${CR}"/>
+		<path d="M30.5 25.5h7.2" stroke="${R}" stroke-width="1.4"/>
+		<circle cx="20" cy="12" r="1.6" fill="${B}"/>
+		<circle cx="24" cy="8.5" r="1.3" fill="${B}"/>
+		<circle cx="23" cy="15.5" r="1.8" fill="${B}"/>`,
+	'rain-and-rainbow': `
+		<path d="M10 40a16 16 0 0 1 32 0" stroke="${R}" stroke-width="2.6" fill="none"/>
+		<path d="M13 40a13 13 0 0 1 26 0" stroke="${G}" stroke-width="2.6" fill="none"/>
+		<path d="M16 40a10 10 0 0 1 20 0" stroke="${GR}" stroke-width="2.6" fill="none"/>
+		<path d="M19 40a7 7 0 0 1 14 0" stroke="${B}" stroke-width="2.6" fill="none"/>
+		<path d="M5 19.5a4.5 4.5 0 0 1 4.4-4.6 6.6 6.6 0 0 1 12.6-1.6 4.8 4.8 0 0 1 5.4 4.6 3.6 3.6 0 0 1-.6 7.1H9.2A4.4 4.4 0 0 1 5 19.5z" fill="${SL}"/>
+		<path d="M9.5 28.5l-1.4 4M14.5 28.5l-1.4 4M19.5 28.5l-1.4 4M24 28.5l-1.4 4" stroke="${SK}" stroke-width="1.6" stroke-linecap="round"/>`,
 	// ── The "Ochorus for …" groups ($lib/forLinks) ──
 	'village-church': `
 		<circle cx="37" cy="11" r="5" fill="${G}" fill-opacity=".9"/>

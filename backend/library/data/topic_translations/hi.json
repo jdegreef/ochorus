@@ -3,7 +3,7 @@
   "Hindi shelf prose. Scripture is the Indian Revised Version (irvhin), the edition language_seed.py names for hi, parsed verbatim from the USX on disk — never recalled. Where an excerpt is shorter than the whole verse it is a CONTIGUOUS span, asserted as a substring of the full IRV verse at build time.",
   "Names follow the shipped hi content where one exists: स्पर्जन (21), ऑगस्टीन (8), बन्यन (1), बैक्सटर (1), मरे (116). Whitefield and Wesley appear nowhere in shipped Hindi yet, so व्हाइटफ़ील्ड and वेस्ली are the standard forms and the first Hindi content to name them — a later bio should match these, not diverge.",
   "Shelf wording echoes the hi book titles it stands over: «भीतरी कोठरी» is the title the-inner-chamber.hi ships under.",
-  "Shelf verses are WHOLE verses fetched verbatim from Take Root (irvhin) on 2026-10-01, at the English shelf's chapter:verse; only the book name is localized, as IRV prints it. The six earlier verses are excerpts (a contiguous span); a shelf without a hi entry (for-teens, soar-like-the-eagle, for-young-readers) has no verse until its title is translated."
+  "Shelf verses are WHOLE verses fetched verbatim from Take Root (irvhin) on 2026-10-01, at the English shelf's chapter:verse; only the book name is localized, as IRV prints it. The six earlier verses are excerpts (a contiguous span). The last three shelves (for-teens, soar-like-the-eagle, for-young-readers, 2026-12-14) take their whole verse verbatim from the IRV USX (hin_irv, the gracious-tech mirror of the same edition)."
  ],
  "christ-and-the-cross": {
   "title": "मसीह और क्रूस",
@@ -397,7 +397,46 @@
   ],
   "scripture": {
    "reference": "1 कुरिन्थियों 16:13",
-   "text": "जागते रहो, विश्वास में स्थिर रहो, पुरुषार्थ करो, बलवन्त हो। (इफि. 6:10)"
+   "text": "जागते रहो, विश्वास में स्थिर रहो, पुरुषार्थ करो, बलवन्त हो।"
+  }
+ },
+ "for-teens": {
+  "title": "किशोरों के लिए",
+  "description": "किशोर अवस्था के वर्षों के लिए विश्वास — मसीह के पास आना, उसके लोगों का अंग होना, और उसके पीछे चलने का साहस। छोटी, सरल और खरी पुस्तकें, और उन जीवनों की सच्ची कहानियाँ जो उसके लिए खपा दिए गए — जो कम उम्र के पाठकों के लिए लिखी गई हैं या उनकी पहुँच में भली-भाँति हैं।",
+  "seo_title": "किशोरों के लिए मसीही किताबें — Ochorus",
+  "meta_description": "किशोरों के लिए स्थायी ईसाई क्लासिक्स, Ochorus पर मुफ़्त में पढ़ें।",
+  "note": [
+   "«किशोरों के लिए» is the suffix the shipped hi teens editions carry (pilgrims-progress-teens, talks-to-the-farmer-teens)."
+  ],
+  "scripture": {
+   "reference": "1 तीमुथियुस 4:12",
+   "text": "कोई तेरी जवानी को तुच्छ न समझने पाए ; पर वचन, चाल चलन, प्रेम, विश्वास, और पवित्रता में विश्वासियों के लिये आदर्श बन जा।"
+  }
+ },
+ "soar-like-the-eagle": {
+  "title": "उकाब के समान ऊँचे उड़ो",
+  "description": "जो यहोवा की बाट जोहते हैं, वे नया बल प्राप्त करते हैं — जब अपना बल चुक जाए तब परमेश्वर से सामर्थ्य पाने पर क्लासिक्स। थके हुओं के लिए पुस्तकें: बाट जोहना, विश्राम करना, और फिर से उकाबों के समान पंख फैलाकर ऊपर उड़ना।",
+  "seo_title": "उकाब के समान ऊँचे उड़ो: थके हुओं के लिए किताबें — Ochorus",
+  "meta_description": "थके हुओं के लिए स्थायी ईसाई क्लासिक्स — परमेश्वर की बाट जोहकर नया बल पाना, Ochorus पर मुफ़्त में पढ़ें।",
+  "note": [
+   "The title is the shipped hi title of soar-like-the-eagle-3, the book this shelf is named after. «बाट जोहना» and «उकाबों» echo IRV Isa 40:31 and the shipped waiting-on-god title."
+  ],
+  "scripture": {
+   "reference": "यशायाह 40:31",
+   "text": "परन्तु जो यहोवा की बाट जोहते हैं, वे नया बल प्राप्त करते जाएँगे, वे उकाबों के समान उड़ेंगे, वे दौड़ेंगे और श्रमित न होंगे, चलेंगे और थकित न होंगे।"
+  }
+ },
+ "for-young-readers": {
+  "title": "छोटे पाठकों के लिए",
+  "description": "सरलता से कहा गया विश्वास, बच्चों के लिए और उनके साथ पढ़नेवालों के लिए — घर की ओर की यात्रा की महान कहानी, ऐसी भाषा में जिसे एक बच्चा समझ सके। एक शेल्फ़ जो बढ़ती जाती है, जैसे-जैसे छोटों के लिए और भी कहानियाँ फिर से कही और लिखी जाती हैं।",
+  "seo_title": "बच्चों के लिए मसीही किताबें — Ochorus",
+  "meta_description": "बच्चों और छोटे पाठकों के लिए कही गई ईसाई क्लासिक्स, Ochorus पर मुफ़्त में पढ़ें।",
+  "note": [
+   "«बच्चों के लिए» is the suffix the shipped hi children's editions carry (pilgrims-progress-children, a-retrospect-children)."
+  ],
+  "scripture": {
+   "reference": "मत्ती 19:14",
+   "text": "यीशु ने कहा, “बालकों को मेरे पास आने दो, और उन्हें मना न करो, क्योंकि स्वर्ग का राज्य ऐसों ही का है।”"
   }
  }
 }
