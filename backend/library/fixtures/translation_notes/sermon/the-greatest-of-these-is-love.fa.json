@@ -1,0 +1,249 @@
+{
+ "kind": "sermon",
+ "slug": "the-greatest-of-these-is-love",
+ "language": "fa",
+ "job_issue": 12198,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Matthew 5:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "John 14:2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "1 John 1:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 31
+  },
+  {
+   "reference": "Micah 7:19b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 33
+  },
+  {
+   "reference": "Galatians 5:22a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 35
+  },
+  {
+   "reference": "Matthew 5:44b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 39
+  },
+  {
+   "reference": "Romans 5:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 45
+  },
+  {
+   "reference": "1 Corinthians 13:1",
+   "status": "self_rendered",
+   "block_index": 45,
+   "why": "she reads J. B. Phillips' paraphrase aloud and names it; rendered from her Phillips wording, not OWB"
+  },
+  {
+   "reference": "1 Corinthians 13:2",
+   "status": "self_rendered",
+   "block_index": 45,
+   "why": "she reads J. B. Phillips' paraphrase aloud and names it; rendered from her Phillips wording, not OWB"
+  },
+  {
+   "reference": "1 Corinthians 13:3",
+   "status": "self_rendered",
+   "block_index": 46,
+   "why": "she reads J. B. Phillips' paraphrase aloud and names it; rendered from her Phillips wording, not OWB"
+  },
+  {
+   "reference": "1 Corinthians 13:4",
+   "status": "self_rendered",
+   "block_index": 46,
+   "why": "she reads J. B. Phillips' paraphrase aloud and names it; rendered from her Phillips wording, not OWB"
+  },
+  {
+   "reference": "1 Corinthians 13:5",
+   "status": "self_rendered",
+   "block_index": 47,
+   "why": "she reads J. B. Phillips' paraphrase aloud and names it; rendered from her Phillips wording, not OWB"
+  },
+  {
+   "reference": "1 Corinthians 13:6",
+   "status": "self_rendered",
+   "block_index": 47,
+   "why": "she reads J. B. Phillips' paraphrase aloud and names it; rendered from her Phillips wording, not OWB"
+  },
+  {
+   "reference": "1 Corinthians 13:7",
+   "status": "self_rendered",
+   "block_index": 48,
+   "why": "she reads J. B. Phillips' paraphrase aloud and names it; rendered from her Phillips wording, not OWB"
+  },
+  {
+   "reference": "1 Corinthians 13:8",
+   "status": "self_rendered",
+   "block_index": 48,
+   "why": "she reads J. B. Phillips' paraphrase aloud and names it; rendered from her Phillips wording, not OWB"
+  },
+  {
+   "reference": "Psalms 103:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 51
+  },
+  {
+   "reference": "John 12:46",
+   "status": "self_rendered",
+   "block_index": 60,
+   "why": "re-personed to the third person («Jesus is a light, come into this world…»); OWB wording kept otherwise"
+  },
+  {
+   "reference": "Colossians 2:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 70
+  },
+  {
+   "reference": "Hebrews 1:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 78
+  },
+  {
+   "reference": "2 Kings 6:16b",
+   "status": "self_rendered",
+   "block_index": 82,
+   "why": "adapted: she adds «far stronger» and speaks of those at our side / against us"
+  },
+  {
+   "reference": "Jeremiah 1:12b",
+   "status": "self_rendered",
+   "block_index": 103,
+   "why": "re-personed from God's first person to «God watches over his word»"
+  },
+  {
+   "reference": "2 Kings 6:16b",
+   "status": "self_rendered",
+   "block_index": 106,
+   "why": "re-personed to «with me / against me» and adds «stronger»"
+  },
+  {
+   "reference": "2 Corinthians 1:20a",
+   "status": "self_rendered",
+   "block_index": 109,
+   "why": "KJV «yea and amen» phrasing applied to all the promises in Jesus; OWB's «آری»/«آمین» words kept"
+  },
+  {
+   "reference": "Matthew 6:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 113
+  },
+  {
+   "reference": "Romans 5:5b",
+   "status": "self_rendered",
+   "block_index": 119,
+   "why": "re-personed into her prayer («you have brought into my heart… given to me»)"
+  },
+  {
+   "reference": "Galatians 5:22a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 120
+  },
+  {
+   "reference": "Micah 7:19b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 138
+  },
+  {
+   "reference": "John 16:7",
+   "status": "self_rendered",
+   "block_index": 150,
+   "why": "loose paraphrase of Jesus' promise («I will send you the Holy Spirit»), no single verse's wording"
+  },
+  {
+   "reference": "Ephesians 5:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 150
+  },
+  {
+   "reference": "Psalms 139:23a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 154
+  },
+  {
+   "reference": "John 8:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 160
+  },
+  {
+   "reference": "Galatians 5:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 162
+  },
+  {
+   "reference": "Galatians 5:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 162
+  },
+  {
+   "reference": "Romans 8:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 174
+  },
+  {
+   "reference": "Revelation 21:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 174
+  },
+  {
+   "reference": "Habakkuk 2:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 174
+  },
+  {
+   "reference": "Deuteronomy 33:27b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 175
+  },
+  {
+   "reference": "Galatians 5:22a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 184
+  },
+  {
+   "reference": "Matthew 11:28a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 186
+  },
+  {
+   "reference": "2 Timothy 1:7",
+   "status": "self_rendered",
+   "block_index": 190,
+   "why": "reordered and recast («the Holy Spirit is a spirit not of fear, but of love and of power…») using OWB's words"
+  }
+ ]
+}

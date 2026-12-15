@@ -1,0 +1,123 @@
+{
+ "kind": "sermon",
+ "slug": "unfailing-springs",
+ "language": "fa",
+ "job_issue": 12167,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "John 4:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "John 4:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Revelation 22:17b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 5
+  },
+  {
+   "reference": "John 4:17a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "John 4:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "John 3:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Matthew 28:20b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Psalm 18:30a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "John 4:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "John 4:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "John 4:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "John 6:35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "John 6:35",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Taylor's own literal re-rendering from the Greek ('[habitually] coming... shall by no means thirst at any time'); OWB's wording differs, so rendered after his gloss"
+  },
+  {
+   "reference": "John 1:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "John 7:37b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "John 7:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "John 7:39a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "1 Corinthians 1:30b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Ecclesiastes 10:10b",
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "KJV allusion ('wisdom is profitable to direct'); OWB's wording ('حکمت سود کامیابی را می‌آورد') does not carry 'direct', which Taylor's point needs"
+  }
+ ]
+}

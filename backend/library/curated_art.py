@@ -775,6 +775,15 @@ CURATED: dict[str, Artwork] = {
         "mountain, be removed. Wilson sets one great British mountain over a "
         "wide valley, the thing faith is told to speak to.",
     ),
+    "generals-of-the-faith": Artwork(
+        "met", 438635, "Camille Corot", "Waterfall at Terni", "1826",
+        "Eight preachers of revival and healing: a torrent pouring down a green "
+        "gorge, power from above and rivers of living water. Focus left of "
+        "centre keeps the falls and leaves the signature out; inset trims the "
+        "scan's thin edge.",
+        focus=0.3,
+        inset=0.02,
+    ),
     "evangelization-of-the-world": Artwork(
         "cma", 153388, "Eugène Boudin", "View of Bordeaux, from the Quai des Chartrons",
         "1874",

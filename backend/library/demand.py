@@ -153,7 +153,7 @@ def searched_elsewhere(code: str, *, since: datetime, queries: int = 10) -> dict
             break
         found = {
             (w["type"], w["slug"])
-            for hit in search_library(row["query"], "en")
+            for hit in search_library(row["query"], "en", relax=False)
             if (w := hit_work(hit)) and w["type"] in EDITION_MODELS
         }
         if len(found) > SPECIFIC_QUERY_WORKS:

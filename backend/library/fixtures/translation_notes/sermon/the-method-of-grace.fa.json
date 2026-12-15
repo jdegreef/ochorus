@@ -1,0 +1,279 @@
+{
+ "kind": "sermon",
+ "slug": "the-method-of-grace",
+ "language": "fa",
+ "job_issue": 12140,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Jeremiah 6:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Jeremiah 6:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Jeremiah 6:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Jeremiah 6:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Jeremiah 6:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Luke 17:21",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "Whitefield argues from KJV \"within you\" that religion is inward; OWB reads \"in your midst\" (در میان شماست), so the clause is rendered \"within us\" as he quotes it"
+  },
+  {
+   "reference": "Romans 2:28",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "Whitefield adapts Paul's \"Jew\" to \"Christian\" (\"He is not a Christian who is one outwardly\"); rendered as he adapts it"
+  },
+  {
+   "reference": "Romans 2:29",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "Same adaptation of \"Jew\" to \"Christian\", continued"
+  },
+  {
+   "reference": "Ezekiel 18:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 3
+  },
+  {
+   "reference": "Galatians 3:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 3
+  },
+  {
+   "reference": "Psalm 38:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 3
+  },
+  {
+   "reference": "Romans 7:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "Isaiah 64:6",
+   "status": "self_rendered",
+   "block_index": 5,
+   "why": "Whitefield builds on KJV \"filthy rags, a menstruous cloth\" (and later \"rotten rags\"); OWB has only the menstrual-cloth image, so \"filthy rags\" is rendered (ژنده‌هایی پلید) alongside OWB's wording"
+  },
+  {
+   "reference": "Romans 8:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 5
+  },
+  {
+   "reference": "Romans 14:23b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 5
+  },
+  {
+   "reference": "James 2:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 6
+  },
+  {
+   "reference": "John 16:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 6
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 6
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Luke 16:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Luke 16:24",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Adapted to the hearers (\"call for a drop of water to cool your tongue\"); a paraphrase, not a quotation"
+  },
+  {
+   "reference": "1 Corinthians 3:22b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "1 Corinthians 3:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Isaiah 12:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Romans 8:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Romans 12:2",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "Whitefield plays on \"conformists\"/\"conformed to the world\" (KJV); OWB's \"do not let this age squeeze you into its mould\" loses the wordplay, so rendered همشکل این دنیا نشوید"
+  },
+  {
+   "reference": "Zechariah 13:6",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "Applied to Christ (\"wounded in the house of his friends\"), re-personed from OWB's first-person reply"
+  },
+  {
+   "reference": "Romans 10:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Revelation 3:17",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Re-addressed to the congregation in the plural (\"you are poor, and blind, and naked\"); OWB words kept where possible"
+  },
+  {
+   "reference": "Revelation 3:18",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Paraphrase in Whitefield's counsel (\"buy of Jesus Christ gold, white raiment, and eye-salve\")"
+  },
+  {
+   "reference": "John 20:19",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "OWB reads the greeting as «سلام بر شما»; Whitefield's whole point is Christ speaking PEACE, so rendered «صلح بر شما باد»"
+  },
+  {
+   "reference": "John 20:17",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Composite paraphrase (\"Go tell my brethren, and tell broken-hearted Peter...\") joining John 20:17 and Mark 16:7, rendered as Whitefield adapts it"
+  },
+  {
+   "reference": "Mark 16:7",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Part of the same composite paraphrase as John 20:17"
+  },
+  {
+   "reference": "John 14:27a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Hosea 14:4",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Re-personed from God's first person to \"he will heal your backslidings, he will love you freely\"; OWB words kept"
+  },
+  {
+   "reference": "Ezekiel 36:26",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Re-personed to \"he will take away the heart of stone\"; paraphrase"
+  },
+  {
+   "reference": "Psalm 119:165",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Isaiah 57:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "John 14:6",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Re-personed (\"He is the way, he is the truth, and the life\")"
+  },
+  {
+   "reference": "2 Corinthians 5:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Galatians 6:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Hebrews 10:31",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Whitefield says \"an angry God\" where Scripture says \"the living God\"; rendered as he adapts it"
+  },
+  {
+   "reference": "John 18:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Matthew 25:41",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Philippians 4:7",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Whitefield applies \"passeth all understanding\" to the love of God rather than the peace of God; rendered as he adapts it"
+  }
+ ]
+}

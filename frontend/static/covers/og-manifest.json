@@ -4901,6 +4901,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"am/small-catechism": {
+			"ground": "3185b847d0ab47fd6adc0c63dda4cd33f5dc67a2837c7b44f27213a4be074cd4",
+			"style": "press",
+			"volume": null,
+			"script": "ethiopic",
+			"fonts": "4d39e4bd89a0fc7d93931312d805ac189ba318231e89294ca8ade0d7c916b299",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[215, 104, 385, 133]
+				],
+				"title": [
+					[49, 316, 551, 421]
+				],
+				"subtitle": [
+					[165, 486, 435, 514]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				518
+			]
+		},
 		"am/soar-like-the-eagle-3": {
 			"ground": "50215684ba6fe0c93c6590e7bb13f9d99029f481061025db42df27da2d7fa98b",
 			"style": "lettered",
@@ -16604,6 +16637,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/around-the-wicket-gate": {
+			"ground": "b9fe0e475531314a89c7ac4f778fdc53eadd2d39737951c9ae1a5a254597f288",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/at-the-masters-feet": {
 			"ground": "2b6d63cb7b20e2949f79005eebbdf828641b090cc4ac14c69a2b0c7aa57b579b",
 			"style": "revival",
@@ -16934,6 +16982,97 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"fa/humility-2": {
+			"ground": "7a790178ae092692530135264800de1f8e5cf2b7593c82f2d385d70bc97e1376",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[149, 102, 451, 131]
+				],
+				"title": [
+					[207, 308, 393, 426]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				300,
+				495
+			]
+		},
+		"fa/men-and-women-who-gave-everything-2": {
+			"ground": "65d3bce91b87fccba05f18b09cbd77dc9d02e4bd5e271a14f63996cd235ce359",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[124, 293, 476, 370],
+					[137, 387, 463, 464]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				510
+			]
+		},
+		"fa/men-of-prayer-2": {
+			"ground": "8669eb87fc66bab788744faf0d7f92f14a2b1d173c7349aa327e5d673e06d5ef",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[196, 340, 404, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				332,
+				463
+			]
 		},
 		"fa/mortification-of-sin": {
 			"ground": "fb2fd89b813398f377d54206dc70147150bc7bdd721705e139f6e3d17472aabf",
@@ -17757,6 +17896,37 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"fa/women-who-moved-heaven-2": {
+			"ground": "31984dc5823cbd14781d324d28bccb2f781682a65a1fcd71475f7eda8d7c2ab4",
+			"style": "originals",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[128, 293, 472, 370],
+					[106, 387, 494, 464]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				285,
+				510
+			]
 		},
 		"faithful-unto-death": {
 			"ground": "f2cbdec5e1316fe1b442ee8a8782e9538501c16ccbb131860ec0bd078ce8c635",
@@ -19883,6 +20053,40 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fr/generals-of-the-faith": {
+			"ground": "57f0801392781584460234b5196bdae402b74439ebfe819a7e669c80e92f66b5",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.15,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[98, 281, 502, 357],
+					[184, 347, 416, 423]
+				],
+				"subtitle": [
+					[155, 481, 445, 509]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				509
+			]
+		},
 		"fr/genesis": {
 			"ground": "3133ad2086fbcc3dbed9c49da88f3c1e96ba8d60d61ebb7cac357796098a2bf1",
 			"style": "devotional",
@@ -22002,6 +22206,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fr/power-from-on-high-new-testament": {
+			"ground": "28f3f7a8ba7ed50cc82640e4b9b94a179bfa629a9c1a48949ba41f71e6a4dc8f",
+			"style": "revival",
+			"volume": "2",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fr/power-through-prayer": {
 			"ground": "071275bf69fa6542954e4e693d88f4fb5bed861087179716819d0408c65d3911",
 			"style": "devotional",
@@ -22592,6 +22811,21 @@
 			"medallion": null,
 			"layout": "wash/sage",
 			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
+		"fr/secret-power": {
+			"ground": "6450dbd3aedce68b0f95057752242c97a01e376587028f059f6df35fe647e3e0",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0.03,
 			"caps": false,
 			"sitemark": null
 		},
@@ -24107,6 +24341,40 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
+		},
+		"generals-of-the-faith": {
+			"ground": "485a04f502cb168bffb179c841f50d024881325d0bfcb9a5d4d3c8f4e81c7d32",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.15,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[166, 281, 434, 357],
+					[131, 347, 469, 423]
+				],
+				"subtitle": [
+					[153, 481, 448, 509]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				286,
+				509
+			]
 		},
 		"genesis": {
 			"ground": "e1030a35defbc8e9d8de242f73bbcc739779c8b8ddcdb42dbe4ce3dcf9db7dd4",
@@ -31494,6 +31762,46 @@
 			"middle": [
 				315,
 				485
+			]
+		},
+		"ja/a-serious-call": {
+			"ground": "b4ef0115734c414738ac196ee8f1d91e20436d5886e7adc006fa4b2dee1b700a",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "e8dd7955e7fad1f0bac620ccd8e7337035e373edc039a85e09ab17827f9c8d49",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[180, 102, 420, 131]
+				],
+				"title": [
+					[50, 283, 200, 346],
+					[200, 283, 550, 346],
+					[125, 351, 275, 414],
+					[275, 351, 475, 414]
+				],
+				"subtitle": [
+					[58, 482, 212, 510],
+					[212, 482, 344, 510],
+					[344, 482, 410, 510],
+					[410, 482, 476, 510],
+					[476, 482, 542, 510]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				513
 			]
 		},
 		"ja/a-short-and-easy-method-of-prayer": {
@@ -63357,6 +63665,36 @@
 				236,
 				559
 			]
+		},
+		"vi/1-timothy": {
+			"ground": "c9b73db940ce11c91ef19239d54012e293dd069251e2fac70646d40b04b0daef",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/2-timothy": {
+			"ground": "512a9aac7c541308aaa0e69bb7421bca34978f95109fc4a7f81f30b2d93594ec",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/a-call-to-the-unconverted": {
 			"ground": "60149bc16560b89a77bbbca1d9fd826cde5447aa4b2dac217636d43f44f7708a",

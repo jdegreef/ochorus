@@ -1,0 +1,1723 @@
+{
+ "kind": "book",
+ "slug": "a-serious-call",
+ "language": "ja",
+ "job_issue": 12290,
+ "pull_request": null,
+ "note": [
+  "Scripture authority is the Open Word Bible (OWB), Japanese, Balanced edition (CC0), bundled as library/data/bible/owb-ja-b.json.gz and read offline (owb-ja). Every Scripture quotation gives OWB's words verbatim: the whole verse, the shortest contiguous span carrying the quoted clause, or exact OWB pieces joined with '……' where Law elides.",
+  "Where Law's next words lean on a quoted word, the prose follows OWB or carries a one-time bridge: the talents of Matt 25 are OWB's bags of silver, glossed once as the talent Law argues from; Phil 3:15's 成熟 is bridged once to Law's 'perfect'; 'Raca' / 'Thou fool' (Matt 5:22) are OWB's 「このからっぽ頭」 / 「ばか者」 in every back-reference; Matt 18:22 is 七十七回. OWB follows the critical text at Col 2:20 ('subject to ordinances' is v21's), which Law does not argue from, so OWB stands.",
+  "`self_rendered` rows (each with a why) are allusions, Law's own prose echoing a verse, and Acts 10:30: OWB has Cornelius praying where the A.V. has him fasting, and Law argues from the fast, so that clause is rendered from the English (「四日前、わたしはこの時刻まで断食していました」).",
+  "Block indices match the English edition paragraph for paragraph (the Japanese keeps every one of Law's paragraphs)."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 6:31-32",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Luke 6:24",
+   "status": "mined",
+   "block_index": 12,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Luke 14:12-14",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 John 2:16",
+   "status": "mined",
+   "block_index": 14,
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Philippians 2:12",
+   "status": "self_rendered",
+   "block_index": 9,
+   "chapter_order": 3,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 7:14",
+   "status": "mined",
+   "block_index": 10,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 22:14",
+   "status": "mined",
+   "block_index": 10,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Luke 13:24",
+   "status": "mined",
+   "block_index": 10,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Philippians 3:12-15",
+   "status": "mined",
+   "block_index": 28,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Philippians 3:15",
+   "status": "mined",
+   "block_index": 29,
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Mark 9:48",
+   "status": "self_rendered",
+   "block_index": 56,
+   "chapter_order": 3,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Corinthians 10:31",
+   "status": "mined",
+   "block_index": 14,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Corinthians 7:31",
+   "status": "mined",
+   "block_index": 14,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Romans 12:1",
+   "status": "mined",
+   "block_index": 14,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "2 Corinthians 5:7",
+   "status": "mined",
+   "block_index": 14,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Philippians 3:20",
+   "status": "mined",
+   "block_index": 14,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Luke 6:22",
+   "status": "mined",
+   "block_index": 18,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "John 3:8",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "2 Corinthians 5:17",
+   "status": "mined",
+   "block_index": 23,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Peter 2:11",
+   "status": "self_rendered",
+   "block_index": 23,
+   "chapter_order": 4,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Colossians 3:1-2",
+   "status": "self_rendered",
+   "block_index": 23,
+   "chapter_order": 4,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Ephesians 6:5-7",
+   "status": "mined",
+   "block_index": 26,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Colossians 3:1",
+   "status": "self_rendered",
+   "block_index": 30,
+   "chapter_order": 4,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Peter 1:15-16",
+   "status": "self_rendered",
+   "block_index": 30,
+   "chapter_order": 4,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Ephesians 5:26-27",
+   "status": "self_rendered",
+   "block_index": 30,
+   "chapter_order": 4,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Thessalonians 5:17",
+   "status": "mined",
+   "block_index": 44,
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 6:19",
+   "status": "self_rendered",
+   "block_index": 44,
+   "chapter_order": 4,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Corinthians 11:13",
+   "status": "self_rendered",
+   "block_index": 45,
+   "chapter_order": 4,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Timothy 2:9",
+   "status": "self_rendered",
+   "block_index": 45,
+   "chapter_order": 4,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Luke 12:48",
+   "status": "self_rendered",
+   "block_index": 3,
+   "chapter_order": 5,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Hebrews 1:14",
+   "status": "self_rendered",
+   "block_index": 7,
+   "chapter_order": 5,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 25:21",
+   "status": "mined",
+   "block_index": 9,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 18:10",
+   "status": "mined",
+   "block_index": 14,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 6:10",
+   "status": "mined",
+   "block_index": 33,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Philippians 4:8",
+   "status": "mined",
+   "block_index": 35,
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 25:31-46",
+   "status": "mined",
+   "block_index": 16,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 25:41",
+   "status": "mined",
+   "block_index": 19,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 18:21-22",
+   "status": "mined",
+   "block_index": 21,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Luke 17:4",
+   "status": "mined",
+   "block_index": 21,
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Luke 2:37",
+   "status": "mined",
+   "block_index": 24,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Luke 13:24",
+   "status": "mined",
+   "block_index": 24,
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 13:33",
+   "status": "self_rendered",
+   "block_index": 11,
+   "chapter_order": 8,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Luke 10:42",
+   "status": "mined",
+   "block_index": 16,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Corinthians 10:31",
+   "status": "mined",
+   "block_index": 22,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 25:35",
+   "status": "mined",
+   "block_index": 33,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Acts 3:6",
+   "status": "mined",
+   "block_index": 34,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Luke 16:22",
+   "status": "self_rendered",
+   "block_index": 34,
+   "chapter_order": 8,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 5:45",
+   "status": "mined",
+   "block_index": 35,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Romans 12:20",
+   "status": "mined",
+   "block_index": 36,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Acts 20:35",
+   "status": "mined",
+   "block_index": 39,
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "2 Timothy 4:7",
+   "status": "self_rendered",
+   "block_index": 41,
+   "chapter_order": 8,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 10:42",
+   "status": "self_rendered",
+   "block_index": 52,
+   "chapter_order": 9,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 19:11-12",
+   "status": "self_rendered",
+   "block_index": 62,
+   "chapter_order": 9,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Luke 10:42",
+   "status": "self_rendered",
+   "block_index": 78,
+   "chapter_order": 9,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 19:21",
+   "status": "mined",
+   "block_index": 79,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Corinthians 7:32",
+   "status": "mined",
+   "block_index": 80,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Corinthians 7:34",
+   "status": "mined",
+   "block_index": 80,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Acts 17:18",
+   "status": "self_rendered",
+   "block_index": 81,
+   "chapter_order": 9,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 24:12",
+   "status": "self_rendered",
+   "block_index": 81,
+   "chapter_order": 9,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 11:15",
+   "status": "mined",
+   "block_index": 83,
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Hebrews 6:6",
+   "status": "self_rendered",
+   "block_index": 6,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 11:22",
+   "status": "self_rendered",
+   "block_index": 6,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Corinthians 6:19",
+   "status": "self_rendered",
+   "block_index": 18,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Romans 12:1",
+   "status": "self_rendered",
+   "block_index": 18,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Hebrews 11:13",
+   "status": "self_rendered",
+   "block_index": 25,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Peter 2:11",
+   "status": "self_rendered",
+   "block_index": 25,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Corinthians 7:31",
+   "status": "self_rendered",
+   "block_index": 25,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 6:19",
+   "status": "self_rendered",
+   "block_index": 33,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Luke 10:42",
+   "status": "self_rendered",
+   "block_index": 39,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Philippians 3:8",
+   "status": "mined",
+   "block_index": 40,
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Peter 5:5",
+   "status": "self_rendered",
+   "block_index": 41,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Psalm 51:17",
+   "status": "self_rendered",
+   "block_index": 41,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "John 3:3",
+   "status": "self_rendered",
+   "block_index": 41,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Ephesians 6:7",
+   "status": "self_rendered",
+   "block_index": 41,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Colossians 3:23",
+   "status": "self_rendered",
+   "block_index": 41,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 19:21",
+   "status": "self_rendered",
+   "block_index": 44,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Mark 12:30-31",
+   "status": "self_rendered",
+   "block_index": 46,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Titus 2:5",
+   "status": "self_rendered",
+   "block_index": 48,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Timothy 2:9",
+   "status": "self_rendered",
+   "block_index": 48,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Acts 16:25",
+   "status": "self_rendered",
+   "block_index": 49,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Romans 12:2",
+   "status": "self_rendered",
+   "block_index": 52,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 7:13",
+   "status": "self_rendered",
+   "block_index": 62,
+   "chapter_order": 10,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "2 Peter 1:4",
+   "status": "self_rendered",
+   "block_index": 3,
+   "chapter_order": 11,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 22:39",
+   "status": "self_rendered",
+   "block_index": 49,
+   "chapter_order": 11,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 6:19",
+   "status": "self_rendered",
+   "block_index": 50,
+   "chapter_order": 11,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Timothy 6:8",
+   "status": "self_rendered",
+   "block_index": 50,
+   "chapter_order": 11,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 19:21",
+   "status": "mined",
+   "block_index": 51,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Peter 2:11",
+   "status": "self_rendered",
+   "block_index": 52,
+   "chapter_order": 11,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 25:24-25",
+   "status": "mined",
+   "block_index": 61,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 25:30",
+   "status": "mined",
+   "block_index": 62,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 25:24-25",
+   "status": "self_rendered",
+   "block_index": 63,
+   "chapter_order": 11,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 25:20-21",
+   "status": "mined",
+   "block_index": 67,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 25:21",
+   "status": "mined",
+   "block_index": 68,
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 7:14",
+   "status": "self_rendered",
+   "block_index": 1,
+   "chapter_order": 12,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Luke 16:19",
+   "status": "mined",
+   "block_index": 41,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Corinthians 15:58",
+   "status": "mined",
+   "block_index": 55,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Proverbs 8:1",
+   "status": "mined",
+   "block_index": 73,
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 13:16",
+   "status": "mined",
+   "block_index": 0,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Luke 10:42",
+   "status": "self_rendered",
+   "block_index": 5,
+   "chapter_order": 13,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 13:9",
+   "status": "self_rendered",
+   "block_index": 19,
+   "chapter_order": 13,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 24:42",
+   "status": "self_rendered",
+   "block_index": 22,
+   "chapter_order": 13,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Mark 13:35",
+   "status": "self_rendered",
+   "block_index": 22,
+   "chapter_order": 13,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 6:20",
+   "status": "mined",
+   "block_index": 30,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Timothy 2:9",
+   "status": "self_rendered",
+   "block_index": 30,
+   "chapter_order": 13,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Peter 3:3",
+   "status": "self_rendered",
+   "block_index": 30,
+   "chapter_order": 13,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Corinthians 9:13",
+   "status": "self_rendered",
+   "block_index": 31,
+   "chapter_order": 13,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Job 1:21",
+   "status": "self_rendered",
+   "block_index": 47,
+   "chapter_order": 13,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Timothy 6:7",
+   "status": "self_rendered",
+   "block_index": 47,
+   "chapter_order": 13,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Corinthians 15:52",
+   "status": "self_rendered",
+   "block_index": 49,
+   "chapter_order": 13,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 16:26",
+   "status": "self_rendered",
+   "block_index": 50,
+   "chapter_order": 13,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "2 Peter 3:8",
+   "status": "mined",
+   "block_index": 64,
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Corinthians 15:54",
+   "status": "self_rendered",
+   "block_index": 7,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Mark 8:18",
+   "status": "self_rendered",
+   "block_index": 20,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 16:24",
+   "status": "self_rendered",
+   "block_index": 22,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 5:30",
+   "status": "self_rendered",
+   "block_index": 23,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Mark 1:35",
+   "status": "self_rendered",
+   "block_index": 28,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Luke 6:12",
+   "status": "self_rendered",
+   "block_index": 28,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Luke 2:36-37",
+   "status": "self_rendered",
+   "block_index": 28,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Acts 16:25",
+   "status": "self_rendered",
+   "block_index": 28,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Corinthians 6:19",
+   "status": "self_rendered",
+   "block_index": 31,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Thessalonians 5:5",
+   "status": "self_rendered",
+   "block_index": 31,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 25:1-13",
+   "status": "self_rendered",
+   "block_index": 31,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Corinthians 9:26-27",
+   "status": "mined",
+   "block_index": 37,
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Timothy 5:23",
+   "status": "self_rendered",
+   "block_index": 37,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Luke 12:35",
+   "status": "self_rendered",
+   "block_index": 38,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Peter 2:11",
+   "status": "self_rendered",
+   "block_index": 44,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 Corinthians 3:6-7",
+   "status": "self_rendered",
+   "block_index": 46,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Hebrews 1:3",
+   "status": "self_rendered",
+   "block_index": 66,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Revelation 22:13",
+   "status": "self_rendered",
+   "block_index": 66,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Hebrews 2:14",
+   "status": "self_rendered",
+   "block_index": 66,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "2 Timothy 1:10",
+   "status": "self_rendered",
+   "block_index": 66,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Hebrews 9:12",
+   "status": "self_rendered",
+   "block_index": 66,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Ephesians 1:21",
+   "status": "self_rendered",
+   "block_index": 66,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "2 Timothy 4:1",
+   "status": "self_rendered",
+   "block_index": 66,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 16:27",
+   "status": "self_rendered",
+   "block_index": 66,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Luke 23:43",
+   "status": "self_rendered",
+   "block_index": 68,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Mark 16:9",
+   "status": "self_rendered",
+   "block_index": 68,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "John 11:43",
+   "status": "self_rendered",
+   "block_index": 68,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 10:1",
+   "status": "self_rendered",
+   "block_index": 68,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "John 20:19",
+   "status": "self_rendered",
+   "block_index": 68,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 11:5",
+   "status": "self_rendered",
+   "block_index": 68,
+   "chapter_order": 14,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 26:30",
+   "status": "self_rendered",
+   "block_index": 19,
+   "chapter_order": 15,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Exodus 15:2",
+   "status": "mined",
+   "block_index": 27,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 15:19",
+   "status": "mined",
+   "block_index": 29,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Psalm 57:7",
+   "status": "mined",
+   "block_index": 29,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Acts 16:25",
+   "status": "self_rendered",
+   "block_index": 70,
+   "chapter_order": 15,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Acts 16:26",
+   "status": "mined",
+   "block_index": 74,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 6:6",
+   "status": "self_rendered",
+   "block_index": 78,
+   "chapter_order": 15,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 6:16-18",
+   "status": "self_rendered",
+   "block_index": 81,
+   "chapter_order": 15,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Acts 10:30",
+   "status": "self_rendered",
+   "block_index": 84,
+   "chapter_order": 15,
+   "why": "critical text: OWB's Acts 10:30 has Cornelius praying, not fasting; Law argues from 'I was fasting' (and the next paragraph from his fast), so the clause is rendered from the English"
+  },
+  {
+   "reference": "Acts 10:2",
+   "status": "self_rendered",
+   "block_index": 84,
+   "chapter_order": 15,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Acts 10:7",
+   "status": "mined",
+   "block_index": 86,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Revelation 4:8",
+   "status": "self_rendered",
+   "block_index": 94,
+   "chapter_order": 15,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Revelation 7:9-10",
+   "status": "mined",
+   "block_index": 96,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Revelation 7:11-12",
+   "status": "mined",
+   "block_index": 97,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 26:30",
+   "status": "self_rendered",
+   "block_index": 101,
+   "chapter_order": 15,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Psalm 145:1",
+   "status": "mined",
+   "block_index": 104,
+   "chapter_order": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "James 4:3",
+   "status": "self_rendered",
+   "block_index": 20,
+   "chapter_order": 16,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Revelation 4:10",
+   "status": "mined",
+   "block_index": 52,
+   "chapter_order": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Revelation 4:11",
+   "status": "self_rendered",
+   "block_index": 52,
+   "chapter_order": 16,
+   "why": "allusion: Law's own summary of the elders' song ('giving glory, honour and power to Him alone'), not a quotation"
+  },
+  {
+   "reference": "John 14:30",
+   "status": "self_rendered",
+   "block_index": 4,
+   "chapter_order": 17,
+   "why": "allusion: 'the prince of this world' in Law's own sentence (世の支配者, OWB's term)"
+  },
+  {
+   "reference": "Romans 8:9",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 John 5:4",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Colossians 3:2-3",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Galatians 1:4",
+   "status": "mined",
+   "block_index": 33,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 John 4:5-6",
+   "status": "mined",
+   "block_index": 34,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 John 5:19",
+   "status": "mined",
+   "block_index": 34,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Colossians 2:20",
+   "status": "mined",
+   "block_index": 35,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "John 17:16",
+   "status": "mined",
+   "block_index": 36,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Galatians 6:14",
+   "status": "mined",
+   "block_index": 40,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "2 Timothy 2:12",
+   "status": "mined",
+   "block_index": 45,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Romans 6:6",
+   "status": "mined",
+   "block_index": 46,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "2 Timothy 2:11",
+   "status": "mined",
+   "block_index": 47,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Colossians 3:1",
+   "status": "mined",
+   "block_index": 48,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "John 17:14",
+   "status": "mined",
+   "block_index": 50,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "2 Corinthians 5:16-17",
+   "status": "mined",
+   "block_index": 52,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "John 15:19",
+   "status": "mined",
+   "block_index": 58,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "John 15:18",
+   "status": "mined",
+   "block_index": 62,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 John 2:16",
+   "status": "mined",
+   "block_index": 65,
+   "chapter_order": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Luke 16:9",
+   "status": "self_rendered",
+   "block_index": 77,
+   "chapter_order": 17,
+   "why": "allusion: 'the mammon of unrighteousness' in Law's own sentence (不正な世の富, OWB's phrase)"
+  },
+  {
+   "reference": "Isaiah 5:20",
+   "status": "self_rendered",
+   "block_index": 101,
+   "chapter_order": 18,
+   "why": "allusion: Law's 'make bitter sweet' in his own sentence; already OWB's words (苦いものを甘いものに、甘いものを苦いものに変え)"
+  },
+  {
+   "reference": "Matthew 20:28",
+   "status": "self_rendered",
+   "block_index": 106,
+   "chapter_order": 19,
+   "why": "allusion: 'came not to be ministered unto, but to minister' woven into Law's sentence; the translator's words"
+  },
+  {
+   "reference": "Luke 22:27",
+   "status": "self_rendered",
+   "block_index": 106,
+   "chapter_order": 19,
+   "why": "allusion: 'amongst them as one that serveth', in Law's own sentence"
+  },
+  {
+   "reference": "John 13:14",
+   "status": "self_rendered",
+   "block_index": 115,
+   "chapter_order": 19,
+   "why": "allusion: washing the saints' feet, Law's own words (with 1 Tim 5:10)"
+  },
+  {
+   "reference": "1 Timothy 5:10",
+   "status": "self_rendered",
+   "block_index": 115,
+   "chapter_order": 19,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 5:28",
+   "status": "mined",
+   "block_index": 131,
+   "chapter_order": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Corinthians 8:9-13",
+   "status": "mined",
+   "block_index": 136,
+   "chapter_order": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Corinthians 8:13",
+   "status": "self_rendered",
+   "block_index": 138,
+   "chapter_order": 19,
+   "why": "allusion: Law adapts the apostle's vow 'in the spirit of the Apostle' to a woman's adornment; only 'as long as I live' (生きている限り) and 'cause my brother to stumble' echo OWB"
+  },
+  {
+   "reference": "Romans 8:13-14",
+   "status": "mined",
+   "block_index": 26,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "2 Corinthians 5:10",
+   "status": "mined",
+   "block_index": 27,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Romans 14:7-9",
+   "status": "mined",
+   "block_index": 28,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Peter 1:15",
+   "status": "mined",
+   "block_index": 31,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Peter 1:18-19",
+   "status": "mined",
+   "block_index": 33,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Corinthians 6:19-20",
+   "status": "mined",
+   "block_index": 37,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Thessalonians 2:11-12",
+   "status": "mined",
+   "block_index": 42,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Thessalonians 2:12",
+   "status": "mined",
+   "block_index": 44,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Peter 4:11",
+   "status": "mined",
+   "block_index": 45,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Peter 2:9",
+   "status": "mined",
+   "block_index": 49,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "John 13:34-35",
+   "status": "mined",
+   "block_index": 53,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 7:12",
+   "status": "mined",
+   "block_index": 60,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "James 2:10",
+   "status": "self_rendered",
+   "block_index": 66,
+   "chapter_order": 20,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 John 4:16",
+   "status": "mined",
+   "block_index": 70,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 5:28",
+   "status": "self_rendered",
+   "block_index": 97,
+   "chapter_order": 20,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 John 3:15",
+   "status": "self_rendered",
+   "block_index": 97,
+   "chapter_order": 20,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 John 4:20",
+   "status": "mined",
+   "block_index": 104,
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 5:45",
+   "status": "self_rendered",
+   "block_index": 125,
+   "chapter_order": 20,
+   "why": "allusion: 'maketh His sun to rise on the evil and on the good' inside Law's argument; the translator's words"
+  },
+  {
+   "reference": "1 Corinthians 13:1",
+   "status": "self_rendered",
+   "block_index": 149,
+   "chapter_order": 20,
+   "why": "allusion: 'sounding brass' in Law's own sentence, in OWB's words"
+  },
+  {
+   "reference": "Philippians 1:3-4",
+   "status": "mined",
+   "block_index": 3,
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "2 Timothy 1:3",
+   "status": "mined",
+   "block_index": 4,
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "2 Corinthians 1:11",
+   "status": "mined",
+   "block_index": 5,
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Thessalonians 2:19",
+   "status": "self_rendered",
+   "block_index": 25,
+   "chapter_order": 21,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "John 13:14",
+   "status": "self_rendered",
+   "block_index": 35,
+   "chapter_order": 21,
+   "why": "allusion: Christ washing the disciples' feet, told in Law's own words"
+  },
+  {
+   "reference": "James 5:16",
+   "status": "mined",
+   "block_index": 39,
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Genesis 20:7",
+   "status": "mined",
+   "block_index": 42,
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Job 42:8",
+   "status": "mined",
+   "block_index": 43,
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 5:44",
+   "status": "self_rendered",
+   "block_index": 58,
+   "chapter_order": 21,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Job 1:5",
+   "status": "mined",
+   "block_index": 61,
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 5:22",
+   "status": "mined",
+   "block_index": 84,
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 5:22",
+   "status": "mined",
+   "block_index": 86,
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "1 Corinthians 6:19",
+   "status": "mined",
+   "block_index": 96,
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 5:22",
+   "status": "mined",
+   "block_index": 99,
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 5:22",
+   "status": "mined",
+   "block_index": 105,
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 6:10",
+   "status": "self_rendered",
+   "block_index": 5,
+   "chapter_order": 22,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Acts 17:28",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 5:34-36",
+   "status": "mined",
+   "block_index": 24,
+   "chapter_order": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 23:20-22",
+   "status": "mined",
+   "block_index": 26,
+   "chapter_order": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Hebrews 11:19",
+   "status": "mined",
+   "block_index": 34,
+   "chapter_order": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Hebrews 11:8",
+   "status": "self_rendered",
+   "block_index": 34,
+   "chapter_order": 22,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Romans 4:19-21",
+   "status": "self_rendered",
+   "block_index": 34,
+   "chapter_order": 22,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 10:30",
+   "status": "mined",
+   "block_index": 42,
+   "chapter_order": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 10:29",
+   "status": "self_rendered",
+   "block_index": 42,
+   "chapter_order": 22,
+   "why": "allusion: the sparrow that falls not without our Father, paraphrased by Law"
+  },
+  {
+   "reference": "John 9:2",
+   "status": "mined",
+   "block_index": 43,
+   "chapter_order": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "John 9:3",
+   "status": "mined",
+   "block_index": 43,
+   "chapter_order": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "John 9:3",
+   "status": "mined",
+   "block_index": 45,
+   "chapter_order": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Romans 8:28",
+   "status": "self_rendered",
+   "block_index": 57,
+   "chapter_order": 22,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 John 1:9",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Japanese"
+  },
+  {
+   "reference": "Matthew 5:29",
+   "status": "self_rendered",
+   "block_index": 31,
+   "chapter_order": 23,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Psalm 33:6",
+   "status": "self_rendered",
+   "block_index": 49,
+   "chapter_order": 23,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Romans 8:34",
+   "status": "self_rendered",
+   "block_index": 55,
+   "chapter_order": 23,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Hebrews 7:25",
+   "status": "self_rendered",
+   "block_index": 55,
+   "chapter_order": 23,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "John 4:34",
+   "status": "self_rendered",
+   "block_index": 57,
+   "chapter_order": 24,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "1 John 2:16",
+   "status": "self_rendered",
+   "block_index": 69,
+   "chapter_order": 24,
+   "why": "allusion: Law names the three, uncited, in his own sentence; the words are OWB's (肉の欲望、目の欲望、持ち物を誇るおごり)"
+  },
+  {
+   "reference": "Acts 17:28",
+   "status": "self_rendered",
+   "block_index": 78,
+   "chapter_order": 24,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  },
+  {
+   "reference": "Matthew 6:10",
+   "status": "self_rendered",
+   "block_index": 81,
+   "chapter_order": 24,
+   "why": "allusion: Law's own prose echoing the verse, not a quotation"
+  }
+ ]
+}

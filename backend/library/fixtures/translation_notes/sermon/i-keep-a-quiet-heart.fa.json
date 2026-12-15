@@ -1,0 +1,153 @@
+{
+ "kind": "sermon",
+ "slug": "i-keep-a-quiet-heart",
+ "language": "fa",
+ "job_issue": 12199,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Psalm 19:14",
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "Opening prayer adapts the verse ('all our hearts', 'our strength and our redeemer'); OWB wording adjusted to the prayer"
+  },
+  {
+   "reference": "Mark 4:35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Mark 4:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "Mark 4:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "Mark 4:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "Mark 4:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Mark 4:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Mark 4:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Mark 4:40",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Mark 4:41",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Mark 4:38",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "Elliot cites another translation ('don't you care if we perish?') and plays on 'perishing'/'panicking'; OWB reads 'we are dying', so the alternative wording is rendered directly"
+  },
+  {
+   "reference": "Matthew 6:25",
+   "status": "self_rendered",
+   "block_index": 49,
+   "why": "Loose paraphrase of Jesus' teaching on worry in Matthew ('don't worry about anything'), not a quotation"
+  },
+  {
+   "reference": "Philippians 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 50
+  },
+  {
+   "reference": "1 Kings 19:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 57
+  },
+  {
+   "reference": "Hebrews 13:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 68
+  },
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "self_rendered",
+   "block_index": 68,
+   "why": "Elliot re-persons the verse ('you are loved with an everlasting love'); OWB wording adapted"
+  },
+  {
+   "reference": "Deuteronomy 33:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 69
+  },
+  {
+   "reference": "Genesis 50:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 75
+  },
+  {
+   "reference": "Daniel 3:17",
+   "status": "self_rendered",
+   "block_index": 78,
+   "why": "Free retelling of the three men's answer to the king (with Daniel 3:15); only 'be it known unto you, O king' follows the verse, using OWB's «بدان، ای پادشاه»"
+  },
+  {
+   "reference": "Daniel 3:18",
+   "status": "self_rendered",
+   "block_index": 78,
+   "why": "Same free retelling; OWB's «بدان، ای پادشاه» kept, the rest rendered from the speaker's own words"
+  },
+  {
+   "reference": "Luke 11:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 87
+  },
+  {
+   "reference": "Matthew 6:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 87
+  },
+  {
+   "reference": "Psalm 16:5",
+   "status": "self_rendered",
+   "block_index": 102,
+   "why": "Elliot builds on the NIV word 'assigned' ('Everything that happens has been assigned'); OWB has no such verb, so the verse is rendered from her wording"
+  },
+  {
+   "reference": "Psalm 16:5",
+   "status": "self_rendered",
+   "block_index": 103,
+   "why": "Repeat of the same NIV-worded verse, rendered identically"
+  }
+ ]
+}

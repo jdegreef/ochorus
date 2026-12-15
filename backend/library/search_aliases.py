@@ -50,6 +50,7 @@ AUTHOR_ALIASES: dict[str, tuple[str, ...]] = {
     "jerome": ("Eusebius Hieronymus",),
     "julian-of-norwich": ("Mother Julian", "Dame Julian"),
     "kateri-tekakwitha": ("Lily of the Mohawks",),
+    "kathryn-kuhlman": ("Kathryn Johanna Kuhlman",),
     "lottie-moon": ("Charlotte Digges Moon",),
     "pastor-hsi": ("Hsi Sheng-mo",),
     "phillis-wheatley": ("Phillis Wheatley Peters",),
@@ -84,15 +85,17 @@ def books_named(words: list[str]) -> list[str]:
     name The City of God. ``words`` is the query as ``people.words`` folds it."""
     from .people import words as fold_words
 
-    found = []
-    for slug, titles in BOOK_ALIASES.items():
-        for title in titles:
-            want = fold_words(title)
-            n = len(want)
-            if n and any(words[i : i + n] == want for i in range(len(words) - n + 1)):
-                found.append(slug)
-                break
-    return found
+    return [
+        slug
+        for slug, titles in BOOK_ALIASES.items()
+        if any(holds(words, fold_words(title)) for title in titles)
+    ]
+
+
+def holds(words: list[str], want: list[str]) -> bool:
+    """Whether ``words`` hold all of ``want``, as consecutive words."""
+    n = len(want)
+    return bool(n) and any(words[i : i + n] == want for i in range(len(words) - n + 1))
 
 
 #: How each author's name is written in each language.
