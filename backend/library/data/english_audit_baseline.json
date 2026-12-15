@@ -143,6 +143,9 @@
   "continual-sunshine": {
    "space-before-punct": 2
   },
+  "curiosity-a-temptation-to-sin": {
+   "space-before-punct": 2
+  },
   "daniel": {
    "lost-paragraphing": 3,
    "orphan-close-quote": 1
@@ -380,6 +383,9 @@
   "messiah-suffering-and-wounded-for-us": {
    "space-before-punct": 7
   },
+  "miracles-no-remedy-for-unbelief": {
+   "space-before-punct": 6
+  },
   "morning-by-morning": {
    "space-before-punct": 1
   },
@@ -615,6 +621,9 @@
   },
   "the-cloud-of-witnesses": {
    "space-before-punct": 12
+  },
+  "the-conqueror-of-the-world": {
+   "space-before-punct": 2
   },
   "the-consolation-of-philosophy": {
    "space-before-punct": 3

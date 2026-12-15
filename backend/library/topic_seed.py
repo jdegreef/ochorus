@@ -993,6 +993,7 @@ TOPIC_SERMONS = {
         "prayer-that-prevails",
         "the-saints-converse-with-god",
         "on-the-love-of-the-spouse",
+        "how-to-secure-more-and-better-prayer",
     ],
     "holy-spirit": [
         "filled-with-the-spirit",
@@ -1010,6 +1011,8 @@ TOPIC_SERMONS = {
         "the-dispensation-of-the-spirit",
         "the-other-paraclete",
         "a-whitsunday-sermon",
+        "the-three-dispensations",
+        "the-work-of-the-holy-spirit-on-the-world",
     ],
     "deeper-life": [
         "himself",
@@ -1077,6 +1080,7 @@ TOPIC_SERMONS = {
         "on-the-love-of-the-spouse",
         "christ-the-food-of-man",
         "gratitude-not-a-sordid-affection",
+        "consecrated-to-consecrate",
     ],
     "grace-and-comfort": [
         "free-grace",
@@ -1175,6 +1179,8 @@ TOPIC_SERMONS = {
         "tribulation-conquered",
         "heaven-delayed-but-guaranteed",
         "the-young-and-old-christian",
+        "three-paradoxes",
+        "the-conqueror-of-the-world",
     ],
     "revival-and-missions": [
         "compel-them-to-come-in",
@@ -1249,6 +1255,10 @@ TOPIC_SERMONS = {
         "the-illusiveness-of-life",
         "the-day-of-resurrection",
         "the-young-and-old-christian",
+        "the-life-plan-of-peter-and-john",
+        "the-trial-of-saul",
+        "miracles-no-remedy-for-unbelief",
+        "christian-casuistry",
     ],
     "the-gospel-call": [
         "christ-crucified",
@@ -1314,6 +1324,7 @@ TOPIC_SERMONS = {
         "the-way-to-the-kingdom",
         "sudden-conversions",
         "the-prince-of-salvation",
+        "the-work-of-the-holy-spirit-on-the-world",
     ],
     "the-way-of-holiness": [
         "aggressive-christianity",
@@ -1361,6 +1372,9 @@ TOPIC_SERMONS = {
         "first-an-address-to-boys",
         "purity",
         "the-need-of-self-respect",
+        "consecrated-to-consecrate",
+        "curiosity-a-temptation-to-sin",
+        "josiah-a-pattern-for-the-ignorant",
     ],
     "christ-and-the-cross": [
         "behold-the-lamb-of-god",
@@ -1421,6 +1435,9 @@ TOPIC_SERMONS = {
         "the-love-that-bound-christ-to-the-cross",
         "the-seven-sayings-of-the-cross",
         "the-day-of-resurrection",
+        "drinking-the-cup",
+        "how-it-fared-with-peter",
+        "christs-burial",
     ],
     "soar-like-the-eagle": [
         "rest",
@@ -1490,6 +1507,8 @@ TOPIC_SERMONS = {
         "christ-revealing-the-father",
         "peters-love-and-work",
         "christ-the-food-of-man",
+        "three-paradoxes",
+        "the-life-plan-of-peter-and-john",
     ],
     "women-of-faith": [
         "women-that-make-a-difference",
@@ -1614,6 +1633,7 @@ TOPIC_SERMONS = {
         "christian-charity",
         "pauls-praise-of-christian-love",
         "the-dispensation-of-the-spirit",
+        "christian-casuistry",
     ],
     "for-those-who-lead": [
         "how-to-work-for-god-with-success",
@@ -1658,6 +1678,8 @@ TOPIC_SERMONS = {
         "inward-witness-to-the-truth-of-the-gospel",
         "the-ascension",
         "christ-revealing-the-father",
+        "the-three-dispensations",
+        "miracles-no-remedy-for-unbelief",
     ],
     "saints-of-the-african-diaspora": [
         "thanksgiving-sermon-abolition-of-the-slave-trade",
@@ -1705,6 +1727,9 @@ TOPIC_SERMONS = {
         "ignorance-of-evil",
         "the-victory-of-faith",
         "tribulation-conquered",
+        "the-conqueror-of-the-world",
+        "how-it-fared-with-peter",
+        "curiosity-a-temptation-to-sin",
     ],
     "to-the-ends-of-the-earth": [
         "the-logic-of-missions",
@@ -1745,6 +1770,8 @@ TOPIC_SERMONS = {
         "the-call-of-david",
         "endurance-of-the-worlds-censure",
         "the-need-of-self-respect",
+        "the-trial-of-saul",
+        "josiah-a-pattern-for-the-ignorant",
     ],
     "for-teens": [
         "a-young-mans-best-counsellor",
