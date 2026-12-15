@@ -27503,6 +27503,41 @@
 				501
 			]
 		},
+		"id/our-daily-walk": {
+			"ground": "51d35097e7ea12c791891de88c659f0ad96f6adab9e16d3d7fb1c57eb4d2f3e6",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[108, 252, 492, 334],
+					[163, 324, 437, 406]
+				],
+				"subtitle": [
+					[174, 482, 426, 510],
+					[149, 510, 451, 538]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				257,
+				538
+			]
+		},
 		"id/philemon": {
 			"ground": "95ec7b47b6dd80dc3df8b33f0adc90678b4ada29921f5bd5a782efb406de878d",
 			"style": "devotional",
@@ -27734,6 +27769,42 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"id/revival-lectures": {
+			"ground": "1b2148bd73798af6580dbd1218c1f35cb6147ac2f0cf989acb8406dc190d18ac",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[126, 102, 474, 131]
+				],
+				"title": [
+					[167, 239, 433, 315],
+					[76, 305, 524, 381],
+					[136, 370, 464, 446],
+					[207, 436, 393, 512]
+				],
+				"subtitle": [
+					[48, 585, 552, 606]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				189,
+				606
+			]
+		},
 		"id/romans": {
 			"ground": "f7fb5562504822aa03820b730a7bed427a7cd9b4c2bbe710c426e8f1d723dc8f",
 			"style": "devotional",
@@ -27798,6 +27869,41 @@
 			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/selected-sermons-whitefield": {
+			"ground": "7f3574e7a0bd544917540d658043a72d8c62d0cf35417266014a07dbf6875c7e",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[176, 257, 424, 320],
+					[88, 320, 512, 383],
+					[57, 382, 543, 445]
+				],
+				"subtitle": [
+					[141, 508, 459, 536]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				258,
+				536
+			]
 		},
 		"id/soar-like-the-eagle-3": {
 			"ground": "1ae40a47a1f006efa8760122b406ee3e081e398da418101c0b3aa507c7024d06",

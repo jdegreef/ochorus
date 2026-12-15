@@ -146,6 +146,13 @@
       "Translation-queue batch (Indonesian 51, 2026-12-15): backed by cheque-book.id (Buku Cek Bank Iman), shipped in the same PR. AI-written."
     ]
   },
+  "our-daily-walk-year": {
+    "title": "Setahun bersama Perjalanan Kita Sehari-hari",
+    "description": "Bacaan F. B. Meyer untuk setiap hari dalam setahun: satu renungan singkat berjudul beserta nas Kitab Sucinya, tentang berjalan bersama Allah melalui hari-hari biasa. Mulailah pada hari apa saja: hari pertama adalah bacaan tanggal 1 Januari, dan setiap hari berikutnya mengambil bacaan selanjutnya. Dua atau tiga menit sehari.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): backed by our-daily-walk.id (Perjalanan Kita Sehari-hari), shipped in the same PR. AI-written."
+    ]
+  },
   "easter-the-risen-lord": {
     "title": "Paskah: Tuhan yang Bangkit",
     "description": "Delapan hari dari Minggu Paskah sampai Minggu berikutnya, satu pasal tentang kebangkitan setiap hari dalam Open Word Bible: kubur yang kosong dan Maria di taman, jalan ke Emaus, Amanat Agung, orang muda di kubur, sarapan di tepi danau, Paulus tentang yang sulung dari orang-orang mati, baptisan ke dalam hidup yang baru, dan Yang Hidup di antara kaki-kaki dian. Kira-kira empat menit sehari.",
