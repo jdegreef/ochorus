@@ -2018,6 +2018,19 @@
   "series": [
    "the-bible"
   ],
+  "language": "id",
+  "title": "Alkitab",
+  "description": "Kitab-kitab Alkitab dalam Open Word Bible, sebuah terjemahan baru dari bahasa Ibrani dan Yunani yang diberikan dengan cuma-cuma ke domain publik, disusun menurut urutannya dari Kejadian sampai Wahyu. Setiap kitab disertai pendahuluan tentang bentuk dan makna kitab itu, dan penutup tentang apa yang dapat dibaca selanjutnya.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
   "language": "ja",
   "title": "聖書",
   "description": "Open Word Bibleで読む聖書の各書です。Open Word Bibleは、ヘブライ語とギリシア語から新しく訳され、パブリックドメインとして惜しみなく提供されている翻訳で、創世記からヨハネの黙示録まで正典の順に並んでいます。どの書にも、その書の組み立てと意味を案内する「はじめに」と、次に何を読むかを紹介する「おわりに」が添えられています。",

@@ -26552,6 +26552,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/acts-of-the-apostles": {
+			"ground": "bff0a6a169495a63fa63c86491f0a39128a50d54d199be143765e2330e193e52",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"id/all-of-grace": {
 			"ground": "ea0c295836070ecff0a7affd2219a98db2ae4f81790eb5db427a2c857fd4e599",
 			"style": "revival",
@@ -26790,6 +26805,66 @@
 				309,
 				486
 			]
+		},
+		"id/gospel-of-john": {
+			"ground": "7d6951fc77af568931e11df0c8b8fd8c03371666abea2add3f98915c385fb626",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/gospel-of-luke": {
+			"ground": "29a8c045dd8332b7beb943e224ec0411954981c5a936b0cf15fa7f75b2ab856d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/gospel-of-mark": {
+			"ground": "3a26d2dae735fc62dbb8d31e3fb16131c0d935b406c7a52f891eb7a9eccac85b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/gospel-of-matthew": {
+			"ground": "6935bbe721b29bec7ed7b227ae1afd3719cb06a9c28dd1e400bfa52c08ebf454",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"id/growing-in-wisdom": {
 			"ground": "58a677e386c6333f89900df7a6bd7eec63eec3a05c5ad042d9d612af5c440b52",
