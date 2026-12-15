@@ -1309,7 +1309,7 @@ class ArticleQaShapeTests(SimpleTestCase):
                         25 <= words <= 80,
                         f"{path.name}[{i}]: answer is {words} words — keep it 40–60",
                     )
-                    self.assertTrue(item["question"].rstrip().endswith(("?", "？")), f"{path.name}[{i}]: a question ends in ?")
+                    self.assertTrue(item["question"].rstrip().endswith(("?", "？", "؟")), f"{path.name}[{i}]: a question ends in ?")
 
 
 class ChapterQuestionsShapeTests(SimpleTestCase):
