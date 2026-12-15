@@ -49,6 +49,11 @@ EXACT, PREFIX, FUZZY, INITIAL = 3.0, 2.0, 1.5, 1.0
 
 _FUZZY_MIN_LEN = 5
 _FUZZY_RATIO = 0.84
+#: A looser bar for a word of a name whose OTHER word was typed in full: beside
+#: "charles", "sprñutgeon" (0.78) and "speon" (0.77) are Spurgeon, though alone
+#: either is too far from it to say so. Same first letter too, so the full word
+#: alone doesn't carry a stranger ("charles finney" is no Charles Simeon).
+_ANCHORED_RATIO = 0.75
 
 
 #: Letters written more than one way in names: Arabic alef forms, tā' marbūṭa
@@ -56,40 +61,83 @@ _FUZZY_RATIO = 0.84
 #: ムーディ and ムディ are one name).
 _VARIANTS = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ة": "ه", "ى": "ي", "ـ": None, "ー": None})
 
+#: Ethiopic writes a syllable as ONE character, its consonant row and vowel order
+#: together (ሰ ሱ ሲ ሳ ሴ ስ ሶ ሷ are se su si sa sē s(ɨ) so swa), and readers slip
+#: on the vowel: "ሉተረ" for ሉተር, "ጴጥሮሰ" for ጴጥሮስ (the admin's unanswered
+#: searches, 2026-12). So a letter folds to its row's first form, the way a Latin
+#: accent goes. The rows are eight code points wide from U+1200; punctuation and
+#: numerals (U+1360 on) are left alone.
+_ETHIOPIC_FIRST, _ETHIOPIC_LAST = 0x1200, 0x135A
+_VARIANTS.update(
+    {
+        cp: _ETHIOPIC_FIRST + (cp - _ETHIOPIC_FIRST) // 8 * 8
+        for cp in range(_ETHIOPIC_FIRST, _ETHIOPIC_LAST + 1)
+        if unicodedata.category(chr(cp)) == "Lo"
+    }
+)
+
+
+def letters(word: str) -> int:
+    """How long ``word`` is for a length threshold: an Ethiopic character is a
+    whole syllable, consonant and vowel, so it counts as two letters ("ሉተር" is
+    as long as "lutr"). Every other character counts once."""
+    return len(word) + sum(
+        1 for c in word if _ETHIOPIC_FIRST <= ord(c) <= _ETHIOPIC_LAST
+    )
+
 
 def fold(text: str) -> str:
     """Lowercase with accents and spelling variants removed ("Frères" →
-    "freres", "أوغسطينوس" → "اوغسطينوس"). Combining marks go — Latin accents,
-    Arabic vowel points, the Devanagari nukta — the same on both sides of a
-    match, so "ज़" and "ज" spellings meet."""
+    "freres", "أوغسطينوس" → "اوغسطينوس", "ሉተር" → "ለተረ"). Combining marks go —
+    Latin accents, Arabic vowel points, the Devanagari nukta — the same on both
+    sides of a match, so "ज़" and "ज" spellings meet."""
     decomposed = unicodedata.normalize("NFKD", text or "")
-    bare = "".join(c for c in decomposed if not unicodedata.combining(c))
+    unmarked = "".join(c for c in decomposed if not unicodedata.combining(c))
     # Recomposed, or Hangul stays as loose jamo and no Korean word is whole.
-    return unicodedata.normalize("NFC", bare).translate(_VARIANTS).lower()
+    return unicodedata.normalize("NFC", unmarked).translate(_VARIANTS).lower()
 
 
 _POSSESSIVE = re.compile(r"['’]s\b", re.IGNORECASE)
 
+#: Amharic writes "of" as a prefix: የሉተር is "Luther's", የጴጥሮስ "of Peter".
+_AM_OF = "የ"
+
+
+def bare(word: str) -> str:
+    """``word`` without the Amharic possessive prefix የ, if two letters remain —
+    the Amharic counterpart of the Korean particle ``strip_particle`` drops. Read
+    off the word as typed (before ``fold``, which would merge የ with ይ, ያ …)."""
+    return word[1:] if word.startswith(_AM_OF) and len(word) >= 3 else word
+
 
 def words(text: str) -> list[str]:
     """``text`` as folded words; punctuation splits, so "D.L." is ``d``, ``l``,
-    and a possessive goes ("Moody's" is ``moody``, not ``moody`` + ``s``).
+    and a possessive goes ("Moody's" is ``moody``, not ``moody`` + ``s``; an
+    Amharic የ-, see ``bare``).
 
     A word is letters, digits and the marks written on them (Devanagari vowel
     signs are marks, and must not split "मार्टिन"); a Korean word loses a
     trailing particle ("무디의" is 무디), as the Korean query does in fts."""
     from .fts import strip_particle
 
-    folded = fold(_POSSESSIVE.sub("", text or ""))
-    spaced = "".join(c if unicodedata.category(c)[0] in "LNM" else " " for c in folded)
-    return [strip_particle(w) for w in spaced.split()]
+    return [strip_particle(fold(bare(w))) for w in _split(text)]
+
+
+def _split(text: str) -> list[str]:
+    """``text``'s words as typed, one for each of ``words``."""
+    text = unicodedata.normalize("NFC", _POSSESSIVE.sub("", text or ""))
+    return "".join(c if unicodedata.category(c)[0] in "LNM" else " " for c in text).split()
+
+
+def _kept(q: str) -> str:
+    """``q`` without its ``-excluded`` words and ``OR``s."""
+    return " ".join(c for c in (q or "").split() if not c.startswith("-") and c != "OR")
 
 
 def asked_for(q: str) -> list[str]:
     """The words of ``q`` a person could be named by: no ``-excluded`` word
     (``moody -torrey`` asks for Moody, never Torrey) and no ``OR``."""
-    kept = [c for c in (q or "").split() if not c.startswith("-") and c != "OR"]
-    return words(" ".join(kept))
+    return words(_kept(q))
 
 
 @dataclass(frozen=True)
@@ -118,15 +166,21 @@ def _strength(typed: str, word: str) -> float:
         return INITIAL if word.startswith(typed) else 0.0
     # A prefix long enough to be meant ("spurg"), not a word that happens to
     # open a name ("christ" of Christenson, "ruth" of Rutherford).
-    if len(typed) >= 4 and word.startswith(typed) and len(typed) >= 0.6 * len(word):
+    if letters(typed) >= 4 and word.startswith(typed) and len(typed) >= 0.6 * len(word):
         return PREFIX
-    if (
-        len(typed) >= _FUZZY_MIN_LEN
-        and len(word) >= _FUZZY_MIN_LEN
-        and difflib.SequenceMatcher(None, typed, word).ratio() >= _FUZZY_RATIO
-    ):
+    if _close(typed, word, _FUZZY_RATIO):
         return FUZZY
     return 0.0
+
+
+def _close(typed: str, word: str, ratio: float) -> bool:
+    """Whether ``typed`` is a misspelling of ``word``: both long enough to judge,
+    and at least ``ratio`` alike."""
+    return (
+        letters(typed) >= _FUZZY_MIN_LEN
+        and letters(word) >= _FUZZY_MIN_LEN
+        and difflib.SequenceMatcher(None, typed, word).ratio() >= ratio
+    )
 
 
 def _initials(typed: str, tokens: tuple[str, ...], free: list[int]) -> list[int]:
@@ -165,9 +219,12 @@ class PersonMatch:
     #: the query is this person's name, not a name plus other words.
     whole: bool
     #: The query words the name consumed, and those it left (the rest of the
-    #: query: "prayer" in "moody prayer").
+    #: query: "prayer" in "moody prayer") — folded, as ``words`` gives them.
     used: list[int] = field(default_factory=list)
     rest: list[str] = field(default_factory=list)
+    #: ``rest`` as the reader typed it, for a text search to look for: folded,
+    #: "oración" and "ጸሎት" would be words no text holds.
+    rest_typed: list[str] = field(default_factory=list)
 
     @property
     def named(self) -> bool:
@@ -207,13 +264,16 @@ class People:
         typed = asked_for(q)
         if not typed:
             return []
-        found = [m for n in self._names if (m := self._match_one(typed, n))]
+        raw = _split(_kept(q))
+        found = [m for n in self._names if (m := self._match_one(typed, raw, n))]
         found.sort(key=lambda m: (-m.whole, -m.score, m.name))
         # One answer per person: the best of their names.
         seen: set = set()
         return [m for m in found if not (m.pk in seen or seen.add(m.pk))]
 
-    def _match_one(self, typed: list[str], person: _Name) -> PersonMatch | None:
+    def _match_one(
+        self, typed: list[str], raw: list[str], person: _Name
+    ) -> PersonMatch | None:
         free = list(range(len(person.tokens)))  # name words not yet used
         used: list[int] = []
         rest: list[str] = []
@@ -253,8 +313,23 @@ class People:
             word = person.tokens[best_j]
             if word == person.surname and best >= FUZZY:
                 surname_hit = True
-            if best == EXACT and len(t) >= 3 and t not in PARTICLES:
+            if best == EXACT and letters(t) >= 3 and t not in PARTICLES:
                 full_word_hit = True
+        if full_word_hit:
+            # A name word typed in full anchors a rougher spelling of another.
+            for i, t in list(rest):
+                j = next(
+                    (j for j in free if t[0] == person.tokens[j][0]
+                     and _close(t, person.tokens[j], _ANCHORED_RATIO)),
+                    None,
+                )
+                if j is None:
+                    continue
+                free.remove(j)
+                rest.remove((i, t))
+                used.append(i)
+                score += FUZZY
+                surname_hit = surname_hit or person.tokens[j] == person.surname
         if not (surname_hit or full_word_hit):
             return None
         # A first name alone ("john") is a weak naming; a surname, a strong one.
@@ -263,7 +338,7 @@ class People:
         # An honorific is skippable before the name ("st augustine", "rev
         # spurgeon"); after it, it is something else asked for ("moody mother").
         first = min(used)
-        rest = [t for i, t in rest if not (t in OPTIONAL and i < first)]
+        rest = [(i, t) for i, t in rest if not (t in OPTIONAL and i < first)]
         whole = not rest
         # Covering more of the name is a better match: "dwight l moody" over a
         # "dwight moody" that left the initial unread.
@@ -277,7 +352,8 @@ class People:
             score=score,
             whole=whole,
             used=used,
-            rest=rest,
+            rest=[t for _, t in rest],
+            rest_typed=[raw[i] for i, _ in rest],
         )
 
     def rewrite(self, q: str, found: list[PersonMatch] | None = None) -> str | None:
@@ -294,8 +370,8 @@ class People:
         top = strongest(self.match(q) if found is None else found)
         if top is None:
             return None
-        rewritten = " ".join([*words(top.name), *top.rest])
-        return None if rewritten == " ".join(words(q)) else rewritten
+        rewritten = " ".join([*words(top.name), *top.rest_typed])
+        return None if words(rewritten) == words(q) else rewritten
 
 
 def strongest(found: list[PersonMatch]) -> PersonMatch | None:

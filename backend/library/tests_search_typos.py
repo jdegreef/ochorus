@@ -45,6 +45,22 @@ class CorrectionTests(TestCase):
     def test_a_title_word_typed_without_accents(self):
         self.assertEqual(correction("oracion", "es"), "oración")
 
+    def test_an_ethiopic_vowel_slip_or_an_unfinished_word(self):
+        bible = Author.objects.create(slug="open-word-bible", name="Open Word Bible")
+        Book.objects.create(
+            author=bible, slug="1-peter", language="am", title="የጴጥሮስ የመጀመሪያ መልእክት"
+        )
+        Book.objects.create(
+            author=bible, slug="tells", language="am", title="ታሪኩን የሚተርክ"
+        )
+        # A vowel slip, past the possessive prefix: the title's own word.
+        self.assertEqual(correction("1ኛ ጴጥሮሰ", "am"), "1ኛ የጴጥሮስ")
+        # The opening of exactly one title word.
+        self.assertEqual(correction("1ኛ ጴጥረ", "am"), "1ኛ የጴጥሮስ")
+        # Judged as typed, not folded: ሞርክ is not one slip from የሚተርክ,
+        # however alike the two look without their vowels.
+        self.assertIsNone(correction("ሞርክ", "am"))
+
     def test_the_search_finds_the_corrected_word_and_says_so(self):
         data = self.get("humilty")
         self.assertIn("humility", {h.get("book_slug") for h in data["results"]})

@@ -17,6 +17,7 @@
 		getPopularSearches,
 		recordSearchClick,
 		type CoverFace,
+		type LanguageHint,
 		type SearchHit,
 		type SearchScope,
 		type SearchSort,
@@ -24,9 +25,10 @@
 		type TopicSummary,
 		SEARCH_MAX_CHARS
 	} from '$lib/library-public';
-	import { getLang } from '$lib/lang.svelte';
+	import { getLang, lang } from '$lib/lang.svelte';
+	import { hrefInLocale } from '$lib/editionHref';
 	import { minQueryLength } from '$lib/searchHits';
-	import { i18n } from '$lib/i18n.svelte';
+	import { i18n, tIn } from '$lib/i18n.svelte';
 	import { apiFetch } from '$lib/api';
 	import { readJSON, writeJSON } from '$lib/persisted';
 	import { readSearchState, searchStateKey, writeSearchState } from '$lib/searchState';
@@ -85,6 +87,17 @@
 	let searchedFor = $state('');
 	/** A misspelt word also searched as corrected ("humilty" → "humility"). */
 	let alsoSearchedFor = $state('');
+	/** Another language the query names ("español", "kitabu"), and that
+	    language's own line for the site, to link there with. */
+	let otherLanguage = $state<LanguageHint | null>(null);
+	let otherLanguageLine = $state('');
+	$effect(() => {
+		const hint = otherLanguage;
+		otherLanguageLine = '';
+		if (hint) void tIn(hint.code, 'home.heroTitle').then((line) => {
+			if (otherLanguage === hint) otherLanguageLine = line;
+		});
+	});
 	let timer: ReturnType<typeof setTimeout> | undefined;
 	// The view currently reflected in the URL — query, type facet and sort, as one
 	// string. Plain (non-reactive): it exists only to tell "the reader navigated"
@@ -323,6 +336,7 @@
 		suggestion = '';
 		searchedFor = '';
 		alsoSearchedFor = '';
+		otherLanguage = null;
 		scriptureAnswer = null;
 		totals = {};
 		totalsCapped = {};
@@ -463,6 +477,8 @@
 			suggestion = res.suggestion ?? '';
 			searchedFor = res.searched_for ?? '';
 			alsoSearchedFor = res.also_searched_for ?? '';
+			const hint = res.language_hint;
+			otherLanguage = hint && lang.isAvailable(hint.code) ? hint : null;
 			// Words that quote a verse ("for god so loved the world") get the
 			// passage card a typed reference gets.
 			if (res.verse) void maybeScripture(res.verse, token);
@@ -479,6 +495,7 @@
 			suggestion = '';
 			searchedFor = '';
 			alsoSearchedFor = '';
+			otherLanguage = null;
 			totals = {};
 			totalsCapped = {};
 			searchError = true;
@@ -799,6 +816,21 @@
      nothing — the second is where it matters more. `showRecent` is false in the
      no-results case, where re-running an earlier query is a stranger offer than
      browsing. -->
+<!-- The query names another language ("español", "livre en français",
+     "kitabu"): offer that language's site, in its own words — the reader who
+     typed it reads it. -->
+{#snippet languageLink(spacing: string)}
+	{#if otherLanguage}
+		<p class="{spacing} text-small text-muted" lang={otherLanguage.code} dir="auto">
+			<a
+				class="font-semibold text-accent hover:underline"
+				href={hrefInLocale('/', otherLanguage.code)}
+				data-sveltekit-reload>{otherLanguage.native_name} →</a
+			>{#if otherLanguageLine}<span> {otherLanguageLine}</span>{/if}
+		</p>
+	{/if}
+{/snippet}
+
 {#snippet waysIn(showRecent: boolean)}
 	{#if showRecent && recent.length}
 		<section class="mb-8">
@@ -1075,6 +1107,7 @@
 			     query. The same routes out the blank page offers work here, and this
 			     is where a reader actually needs them. -->
 			<p class="text-body text-text">{t('search.noResults')} <q>{ran}</q>.</p>
+			{@render languageLink('mt-2')}
 			{#if suggestion}
 				<p class="mt-2 text-small text-muted">
 					{t('search.didYouMean')}
@@ -1091,6 +1124,7 @@
 				{@render waysIn(false)}
 			</div>
 		{:else}
+			{@render languageLink('mb-4')}
 			{#if searchedFor}
 				<!-- An admin's synonym ran the search on another word; say which, so
 				     the reader isn't left wondering why theirs is in none of the results. -->

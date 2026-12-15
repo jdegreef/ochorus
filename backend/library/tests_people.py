@@ -55,6 +55,22 @@ class PeopleTests(SimpleTestCase):
         # "c s" is Lewis's, not either Charles's.
         self.assertEqual([m.name for m in self.people.match("c s lewis")], ["C. S. Lewis"])
 
+    def test_a_rougher_surname_beside_a_first_name_typed_in_full(self):
+        # es readers' "charles sprñutgeon", "charles speon": each too far from
+        # "spurgeon" alone, but "charles" holds them to a Charles.
+        for q in ("charles sprñutgeon", "charles speon"):
+            with self.subTest(q=q):
+                found = self.people.match(q)
+                self.assertEqual(found[0].name, "Charles H. Spurgeon")
+                self.assertTrue(found[0].named)
+        self.assertIsNone(self.top("speon"))  # alone, no one
+        # Another Charles's surname is not "loosely" Spurgeon's.
+        self.assertEqual(self.top("charles finney"), "Charles G. Finney")
+
+    def test_the_rest_of_the_query_is_kept_as_typed(self):
+        # The rewrite searches text, which holds "oración", not "oracion".
+        self.assertEqual(People(NAMES).rewrite("d l moody oración"), "dwight l moody oración")
+
     def test_a_misspelt_surname_still_finds_them(self):
         self.assertEqual(self.top("charles spurgen"), "Charles H. Spurgeon")
 
@@ -104,6 +120,34 @@ class PeopleTests(SimpleTestCase):
     def test_words_fold_accents_and_split_punctuation(self):
         self.assertEqual(words("Frédéric L. Godet"), ["frederic", "l", "godet"])
         self.assertEqual(words("D.L."), ["d", "l"])
+
+
+class EthiopicNameTests(SimpleTestCase):
+    """Amharic readers slip on a syllable's vowel (ሉተረ for ሉተር) and write
+    "Luther's" as የሉተር: the admin's unanswered searches, 2026-12."""
+
+    people = People([(1, "Martin Luther"), (1, "ማርቲን ሉተር", "Martin Luther"), (2, "John Wesley")])
+
+    def test_a_letter_folds_to_its_rows_first_form(self):
+        self.assertEqual(words("ሉተረ"), words("ሉተር"))
+        self.assertEqual(words("ጴጥሮሰ"), words("ጴጥሮስ"))
+        self.assertNotEqual(words("ሉተር"), words("ጴጥሮስ"))
+        # Ethiopic punctuation is not a letter, and still splits.
+        self.assertEqual(len(words("ሉተር፣ ጴጥሮስ")), 2)
+
+    def test_the_possessive_prefix_goes(self):
+        self.assertEqual(words("የሉተር"), words("ሉተር"))
+        # Only a literal የ, before folding merges it with ይ, ያ …
+        self.assertNotEqual(words("ይሆናል"), words("ሆናል"))
+
+    def test_misspellings_readers_typed_name_luther(self):
+        for q in ("ማርቲን ሉተረ", "የሉተረ", "የሉተር ሆሞርክ", "የሉተ ሞርክ", "ማርቲነ"):
+            with self.subTest(q=q):
+                found = self.people.match(q)
+                self.assertEqual(found[0].name, "Martin Luther")
+        self.assertTrue(self.people.match("ማርቲን ሉተረ")[0].named)
+        # The rest of the query is searched as typed, not folded.
+        self.assertEqual(self.people.match("የሉተር ሆሞርክ")[0].rest_typed, ["ሆሞርክ"])
 
 
 class PersonSearchTests(TestCase):
