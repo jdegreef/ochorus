@@ -1,0 +1,268 @@
+{
+  "_note": [
+    "Indonesian shelf prose, Protestant register in the shared church vocabulary (Allah, TUHAN, Tuhan, Roh Kudus, kasih karunia, kekudusan, syafaat), using the glossary language_seed.py names for id. Prose addresses the reader as Anda. A draft for native review.",
+    "Shelf verses are WHOLE verses, verbatim from the Open Word Bible (OWB), Balanced, Indonesian (CC0; bundled as data/bible/owb-id-b.json.gz, read with translation.fetch_verse_text('owb-id', …)) at the English shelf's chapter:verse; OWB uses English numbering. Only the book name is localized, in the full form Indonesian Bibles use (Kisah Para Rasul 1:8). OWB-id sets speech in straight quotes; smartQuotes.ts curls them on the page. Two spans, as the other OWB shelves take them: holy-spirit quotes the oracle inside Zech 4:6 (from Bukan dengan), and to-the-ends-of-the-earth drops the closing quote of the speech that ends at Acts 1:8. Psalm 68:31 keeps OWB's Kush. Founder decision 2026-12-10: Indonesian quotes OWB everywhere, from its launch.",
+    "Names follow common Indonesian church usage: Agustinus, Atanasius, Thomas à Kempis, Madame Guyon; English surnames stay as they are (Spurgeon, Whitefield, Wesley, Bunyan).",
+    "christ-and-the-cross carries no verse, as in English."
+  ],
+  "prayer": {
+    "title": "Tentang Doa",
+    "description": "Belajar berdoa — dan terus berdoa. Buku-buku klasik tentang kehidupan doa batiniah, dari tempat yang tersembunyi hingga syafaat yang tak kunjung menyerah.",
+    "scripture": {
+      "reference": "Yeremia 33:3",
+      "text": "Berserulah kepada-Ku, dan Aku akan menjawab engkau. Aku akan memberitahukan kepadamu hal-hal yang besar, hal-hal yang di luar jangkauanmu, yang belum engkau ketahui."
+    }
+  },
+  "holy-spirit": {
+    "title": "Roh Kudus",
+    "description": "Baptisan Roh, kehadiran-Nya yang tinggal di dalam kita, dan karya-Nya — kuasa yang dijanjikan bagi kehidupan Kristen.",
+    "scripture": {
+      "reference": "Zakharia 4:6",
+      "text": "Bukan dengan keperkasaan dan bukan dengan kekuatan, melainkan dengan Roh-Ku, firman TUHAN semesta alam."
+    }
+  },
+  "deeper-life": {
+    "title": "Kehidupan yang Lebih Dalam",
+    "description": "Kekudusan, penyerahan diri, dan hidup berkelimpahan yang tersembunyi bersama Kristus — buku-buku untuk melangkah lebih jauh.",
+    "scripture": {
+      "reference": "Kolose 3:3",
+      "text": "Sebab kalian telah mati, dan hidup yang sekarang kalian miliki tersembunyi bersama Kristus di dalam Allah."
+    }
+  },
+  "grace-and-comfort": {
+    "title": "Kasih Karunia & Penghiburan",
+    "description": "Kasih karunia Allah yang tidak pernah gagal dan penghiburan-Nya dalam setiap pencobaan — kabar baik bagi yang letih.",
+    "scripture": {
+      "reference": "2 Korintus 12:9",
+      "text": "Tetapi Dia menjawab aku, \"Kasih karunia-Ku cukup bagimu, sebab kuasa mencapai kepenuhannya di dalam kelemahan.\" Jadi aku akan lebih senang lagi bermegah tentang kelemahan-kelemahanku, supaya kuasa Kristus membentangkan kemahnya di atasku."
+    }
+  },
+  "revival-and-missions": {
+    "title": "Kebangunan Rohani & Misi",
+    "description": "Hidup yang dicurahkan bagi Injil, dan masa-masa kebangunan rohani — bahan bakar bagi hati yang berkobar.",
+    "scripture": {
+      "reference": "Habakuk 3:2",
+      "text": "TUHAN, aku telah mendengar kabar tentang Engkau, dan aku gentar. TUHAN, hidupkanlah kembali pekerjaan-Mu pada zaman kami; nyatakanlah itu pada zaman kami; dalam murka-Mu ingatlah akan belas kasihan."
+    }
+  },
+  "faith-and-guidance": {
+    "title": "Iman & Tuntunan",
+    "description": "Memercayai Allah untuk makanan sehari-hari, arah hidup, dan setiap janji-Nya — hidup karena iman, bukan karena melihat.",
+    "scripture": {
+      "reference": "Amsal 3:6",
+      "text": "Ingatlah akan Dia dalam segala hal yang kaulakukan, dan Dia akan merintis jalan yang lurus di depanmu."
+    }
+  },
+  "the-gospel-call": {
+    "title": "Panggilan Injil",
+    "description": "Undangan tertua yang pernah ada — datanglah, bertobatlah, percayalah. Para pengkhotbah yang memohon kepada mereka yang belum bertobat, dan kesaksian kasih karunia yang ditemukan oleh orang berdosa yang paling besar.",
+    "scripture": {
+      "reference": "2 Korintus 5:20",
+      "text": "Jadi kami adalah utusan-utusan yang berbicara atas nama Kristus, dan Allah sendirilah yang menyampaikan seruan-Nya melalui kami. Atas nama Kristus kami memohon kepada kalian: berdamailah dengan Allah."
+    }
+  },
+  "enduring-classics": {
+    "title": "Klasik Sepanjang Masa",
+    "description": "Buku-buku yang telah menemani para peziarah selama berabad-abad — pengakuan Agustinus, mimpi Bunyan, nasihat Thomas à Kempis — jalan-jalan yang dahulu, yang masih baik.",
+    "scripture": {
+      "reference": "Yeremia 6:16",
+      "text": "Beginilah firman TUHAN: Berdirilah di persimpangan jalan dan lihatlah, tanyakanlah jalan-jalan yang dahulu, di mana jalan yang baik itu; tempuhlah jalan itu, dan jiwamu akan mendapat ketenangan. Tetapi mereka berkata, \"Kami tidak mau menempuhnya.\""
+    }
+  },
+  "the-way-of-holiness": {
+    "title": "Jalan Kekudusan",
+    "description": "Dikhususkan bagi Allah — perintah-perintah-Nya diselidiki, kesempurnaan dikejar dengan jujur, dan perasaan hati diuji serta didapati tulus.",
+    "scripture": {
+      "reference": "Ibrani 12:14",
+      "text": "Berusahalah hidup dalam damai dengan semua orang, dan kejarlah kekudusan, sebab tanpa kekudusan tidak seorang pun akan melihat Tuhan."
+    }
+  },
+  "the-preached-word": {
+    "title": "Firman yang Diberitakan",
+    "description": "Khotbah-khotbah besar di atas kertas — Whitefield dan Wesley dengan suara lantang, Spurgeon di tengah para petaninya — dan pesan Baxter kepada setiap gembala jiwa.",
+    "scripture": {
+      "reference": "Roma 10:14",
+      "text": "Lalu bagaimana mereka dapat berseru kepada-Nya, jika mereka belum percaya kepada-Nya? Dan bagaimana mereka dapat percaya kepada-Nya, jika mereka belum pernah mendengar-Nya? Dan bagaimana mereka dapat mendengar tanpa ada yang memberitakan?"
+    }
+  },
+  "christ-and-the-cross": {
+    "title": "Kristus & Salib",
+    "description": "Pribadi dan karya Sang Juruselamat — Anak Domba yang disembelih, kehinaan dan kemenangan salib, keagungan Kristus, dan kubur yang kosong."
+  },
+  "the-puritans": {
+    "title": "Kaum Puritan",
+    "description": "Teologi kaum Puritan yang sederhana dan menyelidiki hati — peziarah Bunyan, Owen tentang dosa yang tinggal di dalam diri, kehangatan Watson dan api Edwards — ajaran yang ditekankan sampai ke hati.",
+    "scripture": {
+      "reference": "Ibrani 4:12",
+      "text": "Sebab firman Allah itu hidup dan penuh kuasa, lebih tajam daripada pedang bermata dua mana pun. Firman itu menusuk sampai memisahkan jiwa dan roh, sendi-sendi dan sumsum, dan sanggup menilai pikiran dan niat hati."
+    }
+  },
+  "abiding-in-christ": {
+    "title": "Tinggal di dalam Kristus",
+    "description": "Ranting pada Pokok Anggur — persatuan dan persekutuan dengan Tuhan Yesus, dan hidup yang tidak mengalir dari sumber lain selain tetap dekat dengan-Nya.",
+    "scripture": {
+      "reference": "Yohanes 15:4",
+      "text": "Tinggallah di dalam Aku, dan Aku akan tinggal di dalam kalian. Ranting tidak dapat berbuah dari dirinya sendiri; ia harus tetap tinggal pada pokok anggur. Demikian juga kalian tidak dapat berbuah kalau kalian tidak tinggal di dalam Aku."
+    }
+  },
+  "women-of-faith": {
+    "title": "Perempuan-Perempuan Beriman",
+    "description": "Para ibu, misionaris, dan mistikus — iman para perempuan yang berdoa, menderita, dan berani, dari sel penjara Madame Guyon hingga mimbar seorang mantan budak.",
+    "scripture": {
+      "reference": "Amsal 31:30",
+      "text": "Pesona dapat menipu dan kecantikan cepat berlalu seperti napas, tetapi perempuan yang takut akan TUHAN, dialah yang patut dipuji."
+    }
+  },
+  "voices-of-the-early-church": {
+    "title": "Suara Gereja Mula-Mula",
+    "description": "Iman abad-abad pertama dalam kata-katanya sendiri — hati Agustinus yang terbuka, Atanasius tentang Firman yang menjadi manusia, dan surat-surat para martir dan gembala.",
+    "scripture": {
+      "reference": "Ibrani 12:1",
+      "text": "Karena kita dikelilingi oleh begitu banyak saksi bagaikan awan, marilah kita juga menanggalkan semua beban dan dosa yang begitu mudah menjerat kita, dan berlomba dengan tekun dalam perlombaan yang terbentang di depan kita."
+    }
+  },
+  "day-by-day": {
+    "title": "Hari demi Hari",
+    "description": "Bacaan untuk pagi dan petang — makanan sehari-hari bagi jiwa, dari karya klasik Spurgeon yang dikasihi hingga buku-buku untuk saat teduh.",
+    "scripture": {
+      "reference": "Ratapan 3:22–23",
+      "text": "Karena kasih setia TUHAN kita tidak dibinasakan, sebab belas kasihan-Nya tidak pernah habis. Semuanya baru setiap pagi; betapa besar kesetiaan-Mu!"
+    }
+  },
+  "the-east-african-revival": {
+    "title": "Kebangunan Rohani Afrika Timur",
+    "description": "Tukutendereza Yesu — kebangunan rohani yang bermula dari sebuah bukit di Kampala, menjalar ke enam negara selama hampir satu abad, dan mengajarkan hidup di dalam terang.",
+    "scripture": {
+      "reference": "1 Yohanes 1:7",
+      "text": "Tetapi jika kita hidup di dalam terang sama seperti Dia ada di dalam terang, kita bersekutu satu sama lain, dan darah Yesus, Anak-Nya, terus menyucikan kita dari segala dosa."
+    }
+  },
+  "contemporary-voices": {
+    "title": "Suara Masa Kini",
+    "description": "Jalan yang lama memiliki pemandu yang masih hidup — para pengajar masa kini yang menulis untuk Afrika Timur dan dunia, menjumpai para murid di tempat pertanyaan-pertanyaan mereka berada sekarang.",
+    "scripture": {
+      "reference": "Mazmur 145:4",
+      "text": "Setiap angkatan akan memuji pekerjaan-pekerjaan-Mu kepada angkatan berikutnya dan memberitakan perbuatan-perbuatan perkasa-Mu."
+    }
+  },
+  "the-inner-life": {
+    "title": "Kehidupan Batin",
+    "description": "Jalan yang mengarah ke dalam — Thomas à Kempis, Law dan Guyon, kasih kepada Allah dan pintu kamar doa yang tertutup, jiwa seorang diri bersama Dia.",
+    "scripture": {
+      "reference": "Matius 6:6",
+      "text": "Tetapi apabila engkau berdoa, masuklah ke dalam kamarmu, tutuplah pintu, lalu berdoalah kepada Bapamu yang ada di tempat tersembunyi. Bapamu melihat apa yang tersembunyi, dan Dia akan membalasnya kepadamu."
+    }
+  },
+  "the-great-awakening": {
+    "title": "Kebangunan Rohani Besar",
+    "description": "Khotbah yang mengguncang dua benua — Whitefield dan Wesley di alam terbuka, Edwards di tengah jemaatnya, Finney tentang kebangunan rohani — dan ajaran yang ada di balik nyala apinya.",
+    "scripture": {
+      "reference": "Mazmur 85:6",
+      "text": "Bukankah Engkau akan menghidupkan kami sekali lagi, dan membuat umat-Mu bergembira di dalam Engkau?"
+    }
+  },
+  "the-body-of-christ": {
+    "title": "Tubuh Kristus",
+    "description": "Gereja sebagai satu kesatuan yang hidup — saling menjadi anggota, bersatu dengan Sang Kepala, dan pelayanan serta penggembalaan yang mengalir darinya.",
+    "scripture": {
+      "reference": "1 Korintus 12:27",
+      "text": "Kalian adalah tubuh Kristus, dan masing-masing kalian adalah anggotanya."
+    }
+  },
+  "for-those-who-lead": {
+    "title": "Bagi Para Pemimpin",
+    "description": "Amanat bagi para gembala dan pemenang jiwa — kepedulian seorang pendeta, kuasa doa seorang pengkhotbah, dan cara membawa orang kepada Kristus.",
+    "scripture": {
+      "reference": "1 Petrus 5:2",
+      "text": "Gembalakanlah kawanan domba Allah yang dipercayakan kepada kalian. Awasilah mereka bukan karena terpaksa, tetapi dengan sukarela, sesuai dengan kehendak Allah. Lakukanlah itu bukan karena mencari keuntungan, tetapi dengan penuh pengabdian."
+    }
+  },
+  "the-wesleys-and-early-methodism": {
+    "title": "Keluarga Wesley & Metodisme Awal",
+    "description": "Kebangunan rohani yang menjadi sebuah gerakan — khotbah-khotbah John Wesley dan uraiannya yang sederhana, ibu yang membentuknya, dan semangat yang menyusul.",
+    "scripture": {
+      "reference": "Lukas 24:32",
+      "text": "Lalu mereka berkata seorang kepada yang lain, \"Bukankah hati kita berkobar-kobar ketika Dia berbicara dengan kita di jalan dan menerangkan isi Kitab Suci kepada kita?\""
+    }
+  },
+  "foundations-of-the-faith": {
+    "title": "Dasar-Dasar Iman",
+    "description": "Ajaran-ajaran lama, dipegang dengan sederhana — inkarnasi, kasih karunia dan kehendak Allah, perintah-perintah-Nya, dan pokok-pokok iman yang telah disampaikan sekali untuk selamanya.",
+    "scripture": {
+      "reference": "Yudas 3",
+      "text": "Saudara-saudaraku yang kukasihi, sementara aku berusaha sungguh-sungguh menulis kepada kalian tentang keselamatan kita bersama, aku merasa perlu menulis kepada kalian untuk menasihati kalian supaya kalian berjuang dengan sungguh-sungguh untuk mempertahankan iman yang telah disampaikan sekali untuk selamanya kepada orang-orang kudus."
+    }
+  },
+  "saints-of-the-african-diaspora": {
+    "title": "Orang-Orang Kudus Diaspora Afrika",
+    "description": "Injil yang dibawa oleh suara-suara kulit hitam — Richard Allen dan para pengkhotbah merdeka, para perempuan kekudusan yang tidak mau dibungkam, dan Crowther di Sungai Niger.",
+    "scripture": {
+      "reference": "Mazmur 68:31",
+      "text": "Para pembesar akan datang dari Mesir; Kush akan segera mengangkat tangannya berdoa kepada Allah."
+    }
+  },
+  "the-grace-of-god": {
+    "title": "Kasih Karunia Allah",
+    "description": "Kasih karunia dari awal sampai akhir — cuma-cuma, berdaulat, dan cukup, melimpah bagi orang berdosa yang paling besar dan menopang orang kudus yang paling lemah.",
+    "scripture": {
+      "reference": "Efesus 2:8",
+      "text": "Sebab oleh kasih karunia itulah kalian diselamatkan, melalui iman. Semua ini bukan berasal dari kalian; ini adalah pemberian Allah."
+    }
+  },
+  "victory-over-sin": {
+    "title": "Kemenangan atas Dosa",
+    "description": "Pergumulan batin demi kekudusan — mematikan dosa, kemurnian hati, perasaan yang ditata dengan benar, dan jalan masuk ke tempat yang mahakudus.",
+    "scripture": {
+      "reference": "Roma 6:14",
+      "text": "Dosa tidak akan menjadi tuan atas kalian, sebab kalian tidak hidup di bawah hukum Taurat, tetapi di bawah kasih karunia."
+    }
+  },
+  "to-the-ends-of-the-earth": {
+    "title": "Sampai ke Ujung Bumi",
+    "description": "Jurnal-jurnal para misionaris — Brainerd di hutan, Taylor di Tiongkok, Carmichael di India, Crowther di Sungai Niger — Injil yang dibawa dengan harga berapa pun.",
+    "scripture": {
+      "reference": "Kisah Para Rasul 1:8",
+      "text": "Tetapi ketika Roh Kudus turun ke atas kalian, kalian akan menerima kuasa, dan kalian akan bersaksi tentang Aku di Yerusalem, di seluruh Yudea dan Samaria, sampai ke ujung bumi yang paling jauh."
+    }
+  },
+  "faith-for-the-impossible": {
+    "title": "Iman untuk Hal yang Mustahil",
+    "description": "Memegang Allah pada firman-Nya — anak-anak yatim Müller yang diberi makan hanya melalui doa, kasih karunia untuk menanti-nantikan Dia, dan bank iman yang tidak pernah bangkrut.",
+    "scripture": {
+      "reference": "Markus 9:23",
+      "text": "Yesus berkata kepadanya, \"'Jika Engkau dapat!' Segala sesuatu mungkin bagi orang yang percaya.\""
+    }
+  },
+  "men-of-valour": {
+    "title": "Laki-Laki yang Gagah Berani",
+    "description": "Panggilan bagi kaum laki-laki — untuk berdoa, memimpin, memberikan segalanya, dan menggembalakan kawanan domba — kisah hidup penuh keberanian bagi anak-anak Allah.",
+    "scripture": {
+      "reference": "1 Korintus 16:13",
+      "text": "Tetaplah waspada. Berdirilah teguh dalam iman. Beranilah dan jadilah kuat."
+    }
+  },
+  "for-teens": {
+    "title": "Untuk Remaja",
+    "description": "Iman untuk masa remaja — datang kepada Kristus, menjadi bagian dari umat-Nya, dan keberanian untuk mengikut Dia. Buku-buku yang singkat, sederhana, dan jujur, serta kisah nyata tentang hidup yang dipersembahkan bagi-Nya, ditulis untuk pembaca muda atau mudah dijangkau oleh mereka.",
+    "scripture": {
+      "reference": "1 Timotius 4:12",
+      "text": "Jangan biarkan siapa pun meremehkan engkau karena engkau masih muda, tetapi jadilah teladan bagi orang-orang percaya dalam cara engkau berbicara dan hidup, dalam kasih, dalam iman, dan dalam kesucian."
+    }
+  },
+  "soar-like-the-eagle": {
+    "title": "Terbang seperti Rajawali",
+    "description": "Orang-orang yang menantikan TUHAN akan menerima kekuatan baru — buku-buku klasik tentang menimba kuasa dari Allah ketika kekuatan sendiri telah habis. Buku-buku bagi yang letih: untuk menanti, beristirahat, dan terbang tinggi lagi dengan sayap rajawali.",
+    "scripture": {
+      "reference": "Yesaya 40:31",
+      "text": "Tetapi orang-orang yang menantikan TUHAN akan menerima kekuatan baru. Mereka akan terbang tinggi dengan sayap terkembang seperti burung rajawali. Mereka akan berlari dan tidak menjadi letih; mereka akan berjalan dan tidak menjadi lelah."
+    }
+  },
+  "for-young-readers": {
+    "title": "Untuk Pembaca Cilik",
+    "description": "Iman yang diceritakan dengan sederhana, untuk anak-anak dan mereka yang membaca bersama mereka — kisah agung tentang perjalanan pulang, dalam bahasa yang dapat diikuti seorang anak. Rak yang terus bertambah seiring makin banyak kisah yang diceritakan ulang dan ditulis untuk anak-anak.",
+    "scripture": {
+      "reference": "Matius 19:14",
+      "text": "Tetapi Yesus berkata, \"Biarkanlah anak-anak itu. Jangan menghalang-halangi mereka datang kepada-Ku, karena Kerajaan Surga adalah milik orang-orang yang seperti mereka.\""
+    }
+  }
+}

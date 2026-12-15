@@ -2769,4 +2769,84 @@ SERMONS: list[SermonEntry] = [
         text_starts="We love him, because he", body_starts="Some theologians have exacted",
         ends_before="SERMON XI.", scripture_ref="1 John 4:19",
     ),
+    # Batch 11, second part. Screened out on tone: Meyer's The Lord's Prayer
+    # for His People's Oneness (Rome as "the apostate church" across two
+    # sections); Robertson's Sensual and Spiritual Excitement (a section on
+    # French novels) and The Law of Christian Conscience; Newman's Truth
+    # Hidden When Not Sought After. Meyer's "Many Mansions" is too short.
+    SermonEntry(
+        "how-to-secure-more-and-better-prayer", 'How to Secure More and Better Prayer', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='VIII', section_level="h2",
+        scripture_ref="John 14:16",
+    ),
+    SermonEntry(
+        "the-three-dispensations", 'The Three Dispensations', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='X', section_level="h2",
+        scripture_ref="John 14:17",
+    ),
+    SermonEntry(
+        "three-paradoxes", 'Three Paradoxes', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='XI', section_level="h2",
+        scripture_ref="John 14:18-19",
+    ),
+    SermonEntry(
+        "the-work-of-the-holy-spirit-on-the-world", 'The Work of the Holy Spirit on the World', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='XVIII', section_level="h2",
+        scripture_ref="John 16:8",
+    ),
+    SermonEntry(
+        "the-conqueror-of-the-world", 'The Conqueror of the World', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='XX', section_level="h2",
+        scripture_ref="John 16:33",
+    ),
+    SermonEntry(
+        "consecrated-to-consecrate", 'Consecrated to Consecrate', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='XXI', section_level="h2",
+        scripture_ref="John 17:19",
+    ),
+    SermonEntry(
+        "drinking-the-cup", 'Drinking the Cup', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='XXIV', section_level="h2",
+        scripture_ref="John 18:1-14",
+    ),
+    SermonEntry(
+        "how-it-fared-with-peter", 'How It Fared with Peter', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='XXVI', section_level="h2",
+        scripture_ref="John 18:16",
+    ),
+    SermonEntry(
+        "christs-burial", "Christ's Burial", "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='XXXII', section_level="h2",
+        scripture_ref="John 19:40",
+    ),
+    SermonEntry(
+        "the-life-plan-of-peter-and-john", 'The Life-Plan of Peter and John', "frederick-brotherton-meyer", "gutenberg", "22376",
+        section='XXXVI', section_level="h2",
+        scripture_ref="John 21:22",
+    ),
+    SermonEntry(
+        "the-trial-of-saul", 'The Trial of Saul', "john-henry-newman", "gutenberg", "24284",
+        section='SERMON III.', section_level="h2",
+        scripture_ref="1 Samuel 13:9",
+    ),
+    SermonEntry(
+        "curiosity-a-temptation-to-sin", 'Curiosity a Temptation to Sin', "john-henry-newman", "gutenberg", "24284",
+        section='SERMON V.', section_level="h2",
+        scripture_ref="Proverbs 4:14-15",
+    ),
+    SermonEntry(
+        "miracles-no-remedy-for-unbelief", 'Miracles No Remedy for Unbelief', "john-henry-newman", "gutenberg", "24284",
+        section='SERMON VI.', section_level="h2",
+        scripture_ref="Numbers 14:11",
+    ),
+    SermonEntry(
+        "josiah-a-pattern-for-the-ignorant", 'Josiah, a Pattern for the Ignorant', "john-henry-newman", "gutenberg", "24284",
+        section='SERMON VII.', section_level="h2",
+        scripture_ref="2 Kings 22:19-20",
+    ),
+    SermonEntry(
+        "christian-casuistry", 'Christian Casuistry', "frederick-w-robertson", "gutenberg", "16645",
+        section='XIII. Preached January 4, 1852. CHRISTIAN CASUISTRY.', section_level="h2", preached_on="1852-01-04",
+        scripture_ref="1 Corinthians 7:18-24",
+    ),
 ]
