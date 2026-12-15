@@ -873,12 +873,15 @@ EXPORT_PILOT = frozenset({
     ("zechariah", "id"),
     ("malachi", "id"),
     # The Vietnamese Bible: OWB's Vietnamese Balanced text
-    # (build_owb_book --language vi), beginning with the four Gospels and Genesis.
+    # (build_owb_book --language vi), beginning with the four Gospels, Genesis
+    # and the letters to Timothy.
     ("genesis", "vi"),
     ("gospel-of-matthew", "vi"),
     ("gospel-of-mark", "vi"),
     ("gospel-of-luke", "vi"),
     ("gospel-of-john", "vi"),
+    ("1-timothy", "vi"),
+    ("2-timothy", "vi"),
     # The Hindi Bible: OWB's Hindi Balanced text
     # (build_owb_book --language hi), beginning with three Gospels and Genesis.
     ("genesis", "hi"),
