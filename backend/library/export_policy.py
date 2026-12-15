@@ -805,7 +805,7 @@ EXPORT_PILOT = frozenset({
     ("zechariah", "zh"),
     ("malachi", "zh"),
     # The Indonesian Bible: OWB's Indonesian Balanced text
-    # (build_owb_book --language id), New Testament first.
+    # (build_owb_book --language id), New Testament first, then the Old.
     ("gospel-of-matthew", "id"),
     ("gospel-of-mark", "id"),
     ("gospel-of-luke", "id"),
@@ -833,6 +833,12 @@ EXPORT_PILOT = frozenset({
     ("3-john", "id"),
     ("jude", "id"),
     ("revelation", "id"),
+    ("genesis", "id"),
+    ("exodus", "id"),
+    ("leviticus", "id"),
+    ("numbers", "id"),
+    ("deuteronomy", "id"),
+    ("psalms", "id"),
     # The Vietnamese Bible: OWB's Vietnamese Balanced text
     # (build_owb_book --language vi), beginning with the four Gospels and Genesis.
     ("genesis", "vi"),
