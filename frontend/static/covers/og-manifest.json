@@ -4901,6 +4901,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"am/small-catechism": {
+			"ground": "3185b847d0ab47fd6adc0c63dda4cd33f5dc67a2837c7b44f27213a4be074cd4",
+			"style": "press",
+			"volume": null,
+			"script": "ethiopic",
+			"fonts": "4d39e4bd89a0fc7d93931312d805ac189ba318231e89294ca8ade0d7c916b299",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[215, 104, 385, 133]
+				],
+				"title": [
+					[49, 316, 551, 421]
+				],
+				"subtitle": [
+					[165, 486, 435, 514]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				518
+			]
+		},
 		"am/soar-like-the-eagle-3": {
 			"ground": "50215684ba6fe0c93c6590e7bb13f9d99029f481061025db42df27da2d7fa98b",
 			"style": "lettered",
