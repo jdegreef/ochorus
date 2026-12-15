@@ -70,6 +70,7 @@ from .search import (
     SORTS,
     correction,
     count_by_type,
+    language_hint,
     memoized,
     min_query_len,
     page_by_type,
@@ -1975,6 +1976,10 @@ class SearchView(APIView):
             # A misspelt word was searched as typed AND corrected
             # (search.correction); say so, as for a synonym.
             payload["also_searched_for"] = also
+        if not scope and (other := language_hint(q, language)):
+            # "español" on the English site: the reader wants another language's
+            # shelf, and the page offers it (search.language_hint).
+            payload["language_hint"] = other
         if scope:
             # Resolved (or dropped) here so the page can name the shelf without a
             # second request. None means the place doesn't exist in this

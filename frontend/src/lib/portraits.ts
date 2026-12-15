@@ -129,10 +129,12 @@ export const PORTRAIT_POSITION: Record<string, string> = {
 	'justin-martyr': '50% 0%', // Theophanes the Cretan icon (1545), cropped to the bust; head at ~20% of a 0.82 plate
 	'kanzo-uchimura': '50% 15%', // c.1912 photo; face at ~37% of a 0.75 plate
 	'kateri-tekakwitha': '50% 0%', // Chauchetière's c.1690s painting cropped to the upper figure; face high at ~28%
+	'kathryn-kuhlman': '50% 0%', // 1975 stage photo (CC BY-SA) cropped to her bust; face high at ~30% of a 0.75 plate
 	'krupabai-satthianadhan': '50% 0%', // The Sketch, 1895; face at ~30% of a 0.75 plate
 	'lactantius': '50% 20%', // 4th-c. wall painting (probable likeness); face at ~30% of a 0.75 crop
 	'lawrence-barham': '50% 0%', // cropped from a photo with his wife Julia; head at the top edge
 	'lemuel-haynes': '50% 0%',
+	'leonard-ravenhill': '50% 0%', // 1988 photo (CC BY-SA); face high at ~30% of a 0.7 plate
 	'lilias-trotter': '50% 20%', // c.1888 oval photograph; face at ~34% of a 0.73 plate
 	'loren-cunningham': '50% 0%', // cropped from a group photo; face at ~22% of a 0.61 plate
 	'lottie-moon': '50% 30%', // oval studio photo; face at ~40% of a 0.66 plate

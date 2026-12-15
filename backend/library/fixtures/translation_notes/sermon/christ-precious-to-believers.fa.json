@@ -1,0 +1,213 @@
+{
+ "kind": "sermon",
+ "slug": "christ-precious-to-believers",
+ "language": "fa",
+ "job_issue": 12126,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "1 Peter 2:7a",
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "OWB renders 1 Peter 2:7a as \"honour is yours who believe\"; the sermon is built on the KJV reading \"he is precious\", so the text is rendered from that sense."
+  },
+  {
+   "reference": "1 Peter 2:7a",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "OWB renders 1 Peter 2:7a as \"honour is yours who believe\"; the sermon is built on the KJV reading \"he is precious\", so the text is rendered from that sense."
+  },
+  {
+   "reference": "Numbers 23:23b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 3:7-9",
+   "status": "self_rendered",
+   "block_index": 5,
+   "why": "Allusion re-personed to the early Christians (\"they counted\"); built on OWB's wording (زیان شمرده‌ام، فضله، تا مسیح را به دست آورم و در او یافت شوم)."
+  },
+  {
+   "reference": "Romans 8:35",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "OWB's question recast as Spurgeon's statement (\"shall not divide us\"); list of trials kept in OWB's words."
+  },
+  {
+   "reference": "Romans 8:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Matthew 10:37a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Matthew 10:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Hebrews 11:36",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Spurgeon quotes the KJV phrase \"trial of cruel mockings\", which OWB does not have."
+  },
+  {
+   "reference": "Hebrews 12:4",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Spurgeon adapts the KJV \"resist unto blood, striving against sin\" to a girl's resolve; OWB words the verse as a statement about the readers."
+  },
+  {
+   "reference": "1 Peter 2:7a",
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "OWB renders 1 Peter 2:7a as \"honour is yours who believe\"; the sermon is built on the KJV reading \"he is precious\", so the text is rendered from that sense."
+  },
+  {
+   "reference": "Lamentations 4:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "John 20:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "1 Peter 2:7a",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "OWB renders 1 Peter 2:7a as \"honour is yours who believe\"; the sermon is built on the KJV reading \"he is precious\", so the text is rendered from that sense."
+  },
+  {
+   "reference": "Ephesians 2:6",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "Subject shifted from God to Christ (\"he hath raised us up ... with him\"), so OWB's «با او» becomes «با خود»; otherwise OWB's words."
+  },
+  {
+   "reference": "Acts 26:29",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "Spurgeon quotes the KJV \"I would that ye were altogether such as I am\"; OWB phrases it as a prayer for \"all my hearers\". The tag \"except these bonds\" keeps OWB's «البته بی این زنجیرها»."
+  },
+  {
+   "reference": "Job 2:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "Isaiah 40:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "Psalm 63:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Isaiah 32:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Hebrews 11:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Ecclesiastes 11:7",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "KJV \"how pleasant a thing it is for a man to behold the sun\" woven into the sentence; OWB wording differs."
+  },
+  {
+   "reference": "Luke 7:47",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Spurgeon's \"Thy sins which are many, are all forgiven thee\" re-persons Luke 7:47 to the hearer; built on OWB's «گناهان او، هر قدر هم که بسیار باشد، آمرزیده شده است»."
+  },
+  {
+   "reference": "Psalm 41:3",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "KJV \"I will make all thy bed in his sickness\" re-personed as Christ speaking to the believer; built on OWB's «تمام بستر بیماری‌شان را ... بدل می‌کنی»."
+  },
+  {
+   "reference": "Romans 8:28",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Adapted to \"for thy good\"; built on OWB's «همهٔ چیزها با هم کار می‌کنند و به خیر می‌انجامند»."
+  },
+  {
+   "reference": "John 11:25a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 22
+  },
+  {
+   "reference": "Isaiah 46:4a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 22
+  },
+  {
+   "reference": "Psalm 23:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 22
+  },
+  {
+   "reference": "1 John 3:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 22
+  },
+  {
+   "reference": "Psalm 119:9",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "Question in OWB's words, but Spurgeon's answer turns \"thy word\" into \"Christ's word\" (کلام مسیح)."
+  },
+  {
+   "reference": "John 3:18",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "Re-personed to the hearers (\"you are condemned already\"); built on OWB's wording."
+  },
+  {
+   "reference": "John 21:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "John 21:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "1 John 4:19",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "Re-personed as a prayer (\"Lord I love thee, because thou hast first loved me\"); built on OWB's «او نخست ما را محبت کرد»."
+  }
+ ]
+}

@@ -139,6 +139,19 @@ BOOK_PEOPLE: list[tuple[str, list[Member]]] = [
     ),
     # Pierson's authorised memoir of Müller — like A Hidden Fire, a single
     # biography, so its subject is its lone member.
+    (
+        "generals-of-the-faith",
+        [
+            ("charles-finney", "subject"),
+            ("dwight-l-moody", "subject"),
+            ("a-b-simpson", "subject"),
+            ("smith-wigglesworth", "subject"),
+            ("william-j-seymour", "subject"),
+            ("john-g-lake", "subject"),
+            ("f-f-bosworth", "subject"),
+            ("charles-s-price", "subject"),
+        ],
+    ),
     ("george-muller-of-bristol", [("george-muller", "subject")]),
     (
         "men-and-women-who-gave-everything-2",

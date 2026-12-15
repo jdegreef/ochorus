@@ -59,6 +59,7 @@ ART_SOURCES: dict[str, str] = {
     "first-principles-of-the-reformation": "met-439343@0.40",
     "foxes-book-of-martyrs": "aic-60755@0.50",
     "freedom-of-the-will": "met-11319@0.50",
+    "generals-of-the-faith": "met-438635@0.30~0.02",
     "george-muller-of-bristol": "aic-152437@0.50",
     "gleanings-among-the-sheaves": "met-437097@0.50",
     "godliness": "aic-874@0.30",

@@ -1,0 +1,165 @@
+{
+ "kind": "sermon",
+ "slug": "the-worlds-need",
+ "language": "fa",
+ "job_issue": 12164,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Philippians 2:30",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "allusion (not quoted); Booth's wording 'nigh unto death' adapted to the apostles"
+  },
+  {
+   "reference": "Romans 16:4",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "allusion: 'laid down their necks', re-personed to the apostles"
+  },
+  {
+   "reference": "Acts 8:4",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "allusion paraphrased ('went everywhere preaching the Word'); OWB's wording differs"
+  },
+  {
+   "reference": "2 Timothy 4:2",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "allusion re-tensed to describe the early Christians ('instant in season and out of season')"
+  },
+  {
+   "reference": "Acts 8:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Genesis 4:9",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "allusion: 'your brother's keeper' woven into Booth's sentence"
+  },
+  {
+   "reference": "Matthew 12:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 5
+  },
+  {
+   "reference": "Jeremiah 2:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Jeremiah 2:3a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Revelation 2:5",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "allusion re-personed ('repent and do their first works')"
+  },
+  {
+   "reference": "Matthew 12:26",
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "allusion adapted ('Satan divided against himself')"
+  },
+  {
+   "reference": "Psalm 69:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "1 Timothy 2:8",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "Booth paraphrases ('all men everywhere ought to pray'); OWB clause adapted"
+  },
+  {
+   "reference": "Ephesians 6:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Jude 1:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Colossians 1:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "1 Peter 2:21",
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "re-personed from 'you' to Booth's address ('left you an example')"
+  },
+  {
+   "reference": "Matthew 8:20",
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "re-tensed to past ('He had not where to lay His head')"
+  },
+  {
+   "reference": "Isaiah 53:3",
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "Booth argues from KJV 'man of sorrows, acquainted with grief'; OWB reads 'sickness', so rendered to carry her argument"
+  },
+  {
+   "reference": "Mark 10:45",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "Philippians 2:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 19
+  },
+  {
+   "reference": "John 10:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "John 10:35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Luke 19:41",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "Booth conflates the multitudes (Matthew 9:36) with Jesus weeping (Luke 19:41); rendered as her sentence"
+  },
+  {
+   "reference": "1 John 2:2",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "re-tensed and shortened ('He was the propitiation for the sins of the whole world')"
+  },
+  {
+   "reference": "Luke 9:62",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "allusion ('put your hand to the plough')"
+  }
+ ]
+}

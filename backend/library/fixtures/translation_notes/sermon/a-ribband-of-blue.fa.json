@@ -1,0 +1,105 @@
+{
+ "kind": "sermon",
+ "slug": "a-ribband-of-blue",
+ "language": "fa",
+ "job_issue": 12169,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Luke 22:42b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Numbers 15:31b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 5
+  },
+  {
+   "reference": "1 John 1:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 6
+  },
+  {
+   "reference": "1 John 1:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 6
+  },
+  {
+   "reference": "1 John 1:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 6
+  },
+  {
+   "reference": "Ephesians 4:30a",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "one-word allusion ('grieve'), worded to fit the sentence; OWB's verb محزون kept"
+  },
+  {
+   "reference": "Acts 7:51b",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "one-word allusion ('resist'), worded to fit the sentence after OWB's ستیزید"
+  },
+  {
+   "reference": "1 Thessalonians 5:19",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "one-word allusion ('quench'); OWB's phrase آتش روح را فرو ... نشانید split around the sentence"
+  },
+  {
+   "reference": "Numbers 15:38",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Taylor narrates vv. 38-40 in the third person; re-personed from OWB's wording"
+  },
+  {
+   "reference": "Numbers 15:39",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "same narrated paraphrase, re-personed"
+  },
+  {
+   "reference": "Numbers 15:40",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "same narrated paraphrase ('a holy people, holy unto their GOD')"
+  },
+  {
+   "reference": "Ephesians 5:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Ephesians 5:2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 5:48",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 5:48",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Numbers 15:39",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "OWB's clause re-personed to first person plural ('remember ... and do them'), quoted piecewise"
+  }
+ ]
+}

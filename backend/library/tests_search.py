@@ -17,6 +17,7 @@ from . import search as search_module
 from .models import (
     Article,
     Author,
+    AuthorTranslation,
     Book,
     Chapter,
     ChapterCitation,
@@ -259,6 +260,34 @@ class SearchTests(TestCase):
         Author.objects.create(slug="ghost", name="Ghost Humility Writer")
         slugs = {r.get("author_slug") for r in self.search("Humility")}
         self.assertNotIn("ghost", slugs)
+
+    def test_biography_only_author_is_found_where_the_bio_reads(self):
+        # A writer whose own works are in copyright has only our biography —
+        # in English, plus a French translation here. Readers search for them by
+        # name (and misspell it), so the bio makes them findable in each language
+        # it reads in, exactly as it puts them on that language's Biographies
+        # shelf; a language with no bio still doesn't show them.
+        kuhlman = Author.objects.create(
+            slug="kathryn-kuhlman", name="Kathryn Kuhlman",
+            bio="An American evangelist.", bio_html="<p>An American evangelist.</p>",
+        )
+        AuthorTranslation.objects.create(
+            author=kuhlman, language="fr", bio="Une évangéliste américaine."
+        )
+
+        def authors(q, language):
+            return [
+                r["author_slug"] for r in self.search(q, language) if r["type"] == "author"
+            ]
+
+        self.assertEqual(authors("Kuhlman", "en"), ["kathryn-kuhlman"])
+        self.assertEqual(authors("kulman", "fr"), ["kathryn-kuhlman"])
+        self.assertEqual(authors("Kuhlman", "pt"), [])
+        # Too far from her name to be found as typed (only "kulman" matches a
+        # word of it), it is near enough for the did-you-mean.
+        self.assertEqual(search_module.suggest("katherine kulman", "fr"), "Kathryn Kuhlman")
+        # Found by name, but there is nothing of hers here to search inside.
+        self.assertIsNone(search_module.scope_entry(("author", "kathryn-kuhlman"), "fr"))
 
     def test_imprint_is_not_an_author_hit_but_its_books_are_found(self):
         # A house byline is not a person: no "Author" row for it, while its
@@ -754,14 +783,16 @@ class StoredSearchVectorTests(TestCase):
 
         # A queryset.update() rename bypasses the save cascade — vectors go
         # stale (documented edge)…
+        # One word, so the any-word fallback for a two-word miss (see
+        # UnansweredSearchTests) can't find the chapter by its other word.
         Author.objects.filter(pk=self.author.pk).update(name="Juan Wesley")
         self.assertFalse(
-            any(h["type"] == "chapter" for h in self._search("juan prayer"))
+            any(h["type"] == "chapter" for h in self._search("juan"))
         )
         # …and --all is the documented remedy.
         call_command("backfill_search_vectors", "--all", verbosity=0)
         self.assertTrue(
-            any(h["type"] == "chapter" for h in self._search("juan prayer"))
+            any(h["type"] == "chapter" for h in self._search("juan"))
         )
 
 
@@ -1187,6 +1218,13 @@ class SearchGapTests(TestCase):
         self.assertEqual(res.status_code, 200)
         self.assertEqual(res.data["elsewhere"], [])
         self.assertEqual(res.data["works"], [])
+
+    @override_settings(DEBUG=True)
+    def test_a_match_on_one_word_is_no_answer(self):
+        # Readers get the any-word fallback; the gap report doesn't, or every
+        # query sharing a word with a title would read as a work to translate.
+        res = self.gap("humility zebras", "sw")
+        self.assertEqual(res.data["elsewhere"], [])
 
     @override_settings(DEBUG=True)
     def test_a_missing_or_trivial_query_is_rejected(self):
@@ -1821,7 +1859,15 @@ class KoreanSearchTests(TestCase):
 
     def test_every_word_must_match(self):
         self.assertIn("chapter", self._types("은혜 겸손"))
-        self.assertNotIn("chapter", self._types("은혜 사랑"))
+        # Where something holds every word, nothing holding fewer is listed (a
+        # query nothing wholly matches falls back to any word: see
+        # UnansweredSearchTests).
+        Chapter.objects.create(
+            book=Book.objects.get(slug="humility"), order=2, title="사랑",
+            body_html="<p>은혜와 사랑이 넘칩니다.</p>",
+        )
+        titles = [h["chapter_title"] for h in search_library("은혜 사랑", "ko") if h["type"] == "chapter"]
+        self.assertEqual(titles, ["사랑"])
 
     def test_snippet_marks_the_match(self):
         [hit] = [h for h in search_library("은혜", "ko") if h["type"] == "chapter"]
@@ -2027,3 +2073,170 @@ class SideBySideSearchTests(TransactionTestCase):
             [(h["type"], h.get("chapter_order")) for h in res.data["results"]],
             [(h["type"], h.get("chapter_order")) for h in sequential],
         )
+
+
+class UnansweredSearchTests(TestCase):
+    """Searches readers really made that found nothing, though the library held
+    what they wanted (the admin's Search page, unanswered in the 30 days to
+    2026-12-15). One test per kind of miss; each runs on SQLite and Postgres."""
+
+    def setUp(self):
+        self.client = APIClient()
+        meyer = Author.objects.create(slug="frederick-brotherton-meyer", name="F. B. Meyer")
+        holiest = Book.objects.create(
+            author=meyer, slug="way-into-holiest", language="sw",
+            title="Njia ya Kuingia Patakatifu pa Patakatifu",
+        )
+        Chapter.objects.create(
+            book=holiest, order=1, title="Utangulizi", body_html="<p>Kristo ni kuhani mkuu.</p>",
+        )
+        Book.objects.create(
+            author=meyer, slug="things-as-they-are", language="sw", title="Mambo Kama Yalivyo"
+        )
+        torrey = Author.objects.create(slug="r-a-torrey", name="R. A. Torrey")
+        Book.objects.create(
+            author=torrey, slug="baptism-with-the-holy-spirit", language="fr",
+            title="Le baptême du Saint-Esprit",
+        )
+        bible = Author.objects.create(slug="open-word-bible", name="Open Word Bible")
+        Book.objects.create(
+            author=bible, slug="1-peter", language="am", title="የጴጥሮስ የመጀመሪያ መልእክት"
+        )
+        Book.objects.create(
+            author=bible, slug="1-timothy", language="vi", title="Thư thứ nhất gửi Ti-mô-thê"
+        )
+        for language, title in (("en", "The Gospel of Matthew"), ("es", "El Evangelio según Mateo")):
+            Book.objects.create(
+                author=bible, slug="gospel-of-matthew", language=language, title=title
+            )
+        luther = Author.objects.create(slug="martin-luther", name="Martin Luther")
+        Sermon.objects.create(
+            author=luther, slug="of-christs-resurrection", language="am", title="ስለ ክርስቶስ ትንሣኤ",
+            body_html="<p>ክርስቶስ ተነሥቶአል።</p>",
+        )
+        originals = Author.objects.create(
+            slug="ochorus-originals", name="Ochorus Originals", is_imprint=True
+        )
+        Book.objects.create(
+            author=originals, slug="key-teachings-of-martin-luther", language="am",
+            title="የማርቲን ሉተር ዋና ዋና ትምህርቶች",
+        )
+        tozer = Author.objects.create(slug="a-w-tozer", name="A. W. Tozer")
+        Book.objects.create(
+            author=tozer, slug="the-pursuit-of-god", language="pt", title="A Busca de Deus"
+        )
+        for code, name, native in (
+            ("en", "English", "English"),
+            ("es", "Spanish", "Español"),
+            ("fr", "French", "Français"),
+            ("pt", "Portuguese", "Português"),
+            ("sw", "Swahili", "Kiswahili"),
+        ):
+            # Only a live language is offered; pin what this test reads. Saved,
+            # so the post_save receiver drops the display cache.
+            Language.objects.update_or_create(
+                code=code,
+                defaults={"name": name, "native_name": native, "status": Language.Status.LIVE},
+            )
+
+    def get(self, q, language, **params):
+        res = self.client.get("/api/library/search/", {"q": q, "language": language, **params})
+        self.assertEqual(res.status_code, 200)
+        return res.data
+
+    def slugs(self, data, kind="book"):
+        key = {"book": "book_slug", "author": "author_slug"}[kind]
+        return [h[key] for h in data["results"] if h["type"] == kind]
+
+    def test_a_long_query_finds_what_holds_most_of_its_words(self):
+        # sw, ~12 searches: only "patakatifu pa patakatifu" is in the title.
+        q = "mambo vinavyo hitajika tunapoingia patakatifu pa patakatifu"
+        data = self.get(q, "sw")
+        self.assertIn("way-into-holiest", self.slugs(data))
+        # The counts and the "show more" page describe the same, relaxed list.
+        self.assertGreaterEqual(data["totals"]["book"], 1)
+        page = self.get(q, "sw", type="book")["results"]
+        self.assertIn("way-into-holiest", [h["book_slug"] for h in page])
+
+    def test_no_fallback_when_every_word_matched_something(self):
+        # A query that finds things as typed is never widened: Mambo Kama
+        # Yalivyo shares no word with it, and must not ride in on "pa".
+        data = self.get("kuingia patakatifu", "sw")
+        self.assertEqual(self.slugs(data), ["way-into-holiest"])
+        self.assertEqual(self.get("kuingia patakatifu", "sw", type="book")["results"][0]["book_slug"], "way-into-holiest")
+
+    def test_missing_accents_and_stray_punctuation(self):
+        # fr: "le bapteme du saint esprit" (2), "l;e bapteme du saint esprit" (2).
+        for q in ("le bapteme du saint esprit", "l;e bapteme du saint esprit"):
+            with self.subTest(q=q):
+                self.assertIn("baptism-with-the-holy-spirit", self.slugs(self.get(q, "fr")))
+
+    def test_an_ethiopic_name_misspelt(self):
+        # am, ~16: the vowel of a syllable slips (ሉተረ for ሉተር), or Luther is
+        # asked for with "of" (የሉተር, የሉተረ) and an unknown word beside him.
+        for q in ("ማርቲን ሉተረ", "የሉተረ", "የሉተር ሆሞርክ", "የሉተ ሞርክ", "ማርቲነ"):
+            with self.subTest(q=q):
+                self.assertIn("martin-luther", self.slugs(self.get(q, "am"), "author"))
+        self.assertIn(
+            "key-teachings-of-martin-luther", self.slugs(self.get("ማርቲን ሉተረ", "am"))
+        )
+
+    def test_an_ethiopic_title_misspelt(self):
+        # am, 5: "1ኛ ጴጥሮሰ" and "1ኛ ጴጥረ" for 1 Peter, የጴጥሮስ የመጀመሪያ መልእክት.
+        for q in ("1ኛ ጴጥሮሰ", "1ኛ ጴጥረ"):
+            with self.subTest(q=q):
+                data = self.get(q, "am")
+                self.assertIn("1-peter", self.slugs(data))
+                self.assertEqual(data["also_searched_for"], "1ኛ የጴጥሮስ")
+
+    def test_a_surname_misspelt_beside_a_first_name(self):
+        # es, 3: "charles sprñutgeon", "charles speon".
+        spurgeon = Author.objects.create(slug="charles-h-spurgeon", name="Charles H. Spurgeon")
+        finney = Author.objects.create(slug="charles-finney", name="Charles Finney")
+        for author, slug, title in (
+            (spurgeon, "all-of-grace", "Todo por gracia"),
+            (finney, "revival-lectures", "Discursos sobre el avivamiento"),
+        ):
+            Book.objects.create(author=author, slug=slug, language="es", title=title)
+        for q in ("charles sprñutgeon", "charles speon"):
+            with self.subTest(q=q):
+                data = self.get(q, "es")
+                self.assertEqual(self.slugs(data, "author")[0], "charles-h-spurgeon")
+                self.assertIn("all-of-grace", self.slugs(data))
+                self.assertNotIn("revival-lectures", self.slugs(data))
+
+    def test_an_english_title_typed_on_another_language_site(self):
+        # es, 3: the work is carried in Spanish under its Spanish title.
+        self.assertIn("gospel-of-matthew", self.slugs(self.get("the gospel of matthew", "es")))
+        self.assertIn("gospel-of-matthew", self.slugs(self.get("gospel of matthew", "es")))
+
+    def test_an_author_and_a_retitled_book(self):
+        # pt, 2: "a.w tozer a procura de deus" — The Pursuit of God is A Busca de Deus.
+        self.assertIn("the-pursuit-of-god", self.slugs(self.get("a.w tozer a procura de deus", "pt")))
+
+    def test_a_hyphenated_name_typed_without_its_diacritics(self):
+        # vi, 5: "ti-mô-the", "ti-mo" for Ti-mô-thê.
+        for q in ("ti-mô-the", "ti-mo"):
+            with self.subTest(q=q):
+                self.assertIn("1-timothy", self.slugs(self.get(q, "vi")))
+
+    def test_a_query_naming_another_language_offers_its_site(self):
+        # en, 11: readers asking for another language's shelf.
+        for q, code in (
+            ("kitabu", "sw"),
+            ("livre en français", "fr"),
+            ("livros de pregações", "pt"),
+            ("español", "es"),
+            ("spanish books", "es"),
+        ):
+            with self.subTest(q=q):
+                self.assertEqual(self.get(q, "en")["language_hint"]["code"], code)
+        # Not the language the reader is already in, not one that isn't live,
+        # and not for an ordinary search.
+        self.assertNotIn("language_hint", self.get("español", "es"))
+        Language.objects.filter(code="sw").update(status=Language.Status.DRAFT)
+        from .languages import invalidate
+
+        invalidate()
+        self.assertNotIn("language_hint", self.get("kitabu", "en"))
+        self.assertNotIn("language_hint", self.get("baptism", "en"))
