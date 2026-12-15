@@ -825,7 +825,7 @@
 			<a
 				class="font-semibold text-accent hover:underline"
 				href={hrefInLocale('/', otherLanguage.code)}
-				data-sveltekit-reload>{otherLanguage.native_name} →</a
+				data-sveltekit-reload>{otherLanguage.native_name} <Arrow /></a
 			>{#if otherLanguageLine}<span> {otherLanguageLine}</span>{/if}
 		</p>
 	{/if}
