@@ -26419,6 +26419,96 @@
 				503
 			]
 		},
+		"id/1-corinthians": {
+			"ground": "7a474f567a38935447a8cf09f4fdafa167dc8432f4f74ef20f6329e216d2b817",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/1-thessalonians": {
+			"ground": "2b38f65253c3bc1e1a6cca1d6fa283e5c03fff9312cb55967ac2f331b5089b9b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/1-timothy": {
+			"ground": "3d9103c91b57a587447471e7ec1abc627effc7fbc7258c32d1f775fca64a11ad",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/2-corinthians": {
+			"ground": "22e53b95e13513a19419498de11c87da862f2b800e6245cf3d08ffe7ada71b3d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/2-thessalonians": {
+			"ground": "277ce70763002aea7e812b7224bc0455d8a342e2cfe675f6b9323a70920ecc8a",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/2-timothy": {
+			"ground": "1f2c1e21c4ad1cb4d85f312c61cf827f801bc3d92afddb9a8bd19424e1c5ab9c",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"id/a-call-to-the-unconverted": {
 			"ground": "dcbddda34a106731ac668d1143ad11b778bbd7a92fd5b80f41a2efc9fd41565f",
 			"style": "press",
@@ -26751,6 +26841,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/cheque-book": {
+			"ground": "ae2cf424f4c8683af383302d9c5a4ba079b62decc08260c846fd2d7e4018da7e",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/clothed-with-strength-and-dignity": {
 			"ground": "c88a66b62a4415e771294f844e8ddddf59f3583be475f31bc61dcb8a7d72c92d",
 			"style": "originals",
@@ -26783,6 +26888,21 @@
 				515
 			]
 		},
+		"id/colossians": {
+			"ground": "ace3ef38d680c122985fcfe7c26c2ced3d22afd75e7369d1d3a5e4e7cb7062b6",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"id/divine-healing": {
 			"ground": "f21144ba357d0bb75da5253b49951d41d603c43627b42d532337d915e4f319f4",
 			"style": "devotional",
@@ -26797,6 +26917,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/ephesians": {
+			"ground": "052bd364ee92bc94497062c978793dfdd2f903df7c7e9cd7354884bd436adef0",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"id/epistles-of-ignatius": {
 			"ground": "01301f069e43afcb9dceffe80f0928cd0beb673884585f2bfa351957577d5c47",
@@ -26870,6 +27005,21 @@
 				173,
 				549
 			]
+		},
+		"id/galatians": {
+			"ground": "95ebb98f9a52ea14a4d3158bc283e0374c8360a5e1d39f9aa91d4db7583269f4",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"id/gleanings-among-the-sheaves": {
 			"ground": "1f45659f3ce7e4e1d8e58afda5187bbe9a0563c7fd6151373f4237c9302cb98e",
@@ -27233,6 +27383,36 @@
 				501
 			]
 		},
+		"id/philemon": {
+			"ground": "95ec7b47b6dd80dc3df8b33f0adc90678b4ada29921f5bd5a782efb406de878d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"id/philippians": {
+			"ground": "767e24085e4d88014026c36ad2fa7008270a405900f377f2c4876e320f9e9bed",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"id/pilgrims-progress": {
 			"ground": "5f3faef4904053dac43bc1854eb99606264b5c32d17ff247ac64e6b3c4c89011",
 			"style": "press",
@@ -27419,6 +27599,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/romans": {
+			"ground": "f7fb5562504822aa03820b730a7bed427a7cd9b4c2bbe710c426e8f1d723dc8f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"id/rooted-1": {
 			"ground": "c5e0a3ea595ecf17e62d8e288c1926b87941ef45daa7bf7ae8f583491d20f377",
 			"style": "young",
@@ -27506,6 +27701,21 @@
 				173,
 				549
 			]
+		},
+		"id/spurgeon-on-prayer": {
+			"ground": "6b8cca904177d1f1d313f9b49a74142d1c6a5ff177f1094e0d9197a24ba6dc2a",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"id/talks-to-the-farmer-children": {
 			"ground": "2564724deb6428eb1465fc3205cb2f766a97f5a203f6969e120a6178459b0d74",
@@ -27606,6 +27816,21 @@
 				259,
 				536
 			]
+		},
+		"id/the-fundamental-doctrines-of-the-christian-faith": {
+			"ground": "256dc87aa650e0df2b9bacb1a9e1e264e381adcf137886b01a6ff6885ae1f497",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"id/the-imitation-of-christ": {
 			"ground": "7b9dbb0fb84bec27d4cd064558ba511a90fec2d7b0ceb44dc0fba18a58b6513a",
@@ -27855,6 +28080,21 @@
 				370
 			]
 		},
+		"id/the-reformed-pastor": {
+			"ground": "8e6083dec1e95ea099f250774444e1e6a3bd8620b02fb762ad0609223775fbd4",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/the-secret-of-guidance": {
 			"ground": "43f1318dae663ec6ee96cf39189f66db40f4bef327840a0979b2fcb0c522d2c9",
 			"style": "devotional",
@@ -27886,6 +28126,38 @@
 				505
 			]
 		},
+		"id/the-unselfishness-of-god": {
+			"ground": "48f103e02b97866f1f7ef4b9dff362b4971aa9f2c58de4b71bbfb87971182678",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[84, 254, 516, 336],
+					[108, 326, 492, 408],
+					[151, 398, 449, 480]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				259,
+				536
+			]
+		},
 		"id/the-way-to-god": {
 			"ground": "c271ed2aa83ecc920ba950c6faf7cb99cf18dd323939df711346ff2b2a7999b8",
 			"style": "revival",
@@ -27900,6 +28172,21 @@
 			"bar": 0.015,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/titus": {
+			"ground": "b7aefaf4cb88270aa14ab18a1fdda4d06810a85aad9c563512eb9630dac2268f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"id/true-vine": {
 			"ground": "2016bf0f79c0c9234197167b856a6d0738d99d4257348ceefe67e2eb46605193",
@@ -27964,6 +28251,41 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"id/watchman-nee-a-life": {
+			"ground": "aa399b2d48540779f1decf1977c102c18b446ca9efd00f9daa0735bbe5ebdde5",
+			"style": "house",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": "a168f2144f009cece5fc01c0f4bc3dc6e6bcdd22ff525f97df73af446d1362ab",
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[107, 393, 493, 483],
+					[233, 477, 367, 567]
+				],
+				"subtitle": [
+					[87, 586, 513, 614],
+					[100, 614, 500, 642]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				153,
+				642
+			]
 		},
 		"id/women-who-moved-heaven-2": {
 			"ground": "48115268f01abeaf9c60c56e465052b59c40bb8ef2fb426ea1df263e45354a83",
