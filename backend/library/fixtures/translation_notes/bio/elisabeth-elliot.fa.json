@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "elisabeth-elliot",
+ "language": "fa",
+ "job_issue": 12047,
+ "note": [
+  "Elisabeth Elliot's radio sign-on (quoted twice, and in the FAQ) weaves Jeremiah 31:3 and Deuteronomy 33:27 into her own sentence and turns them to the listener (شما). Both follow OWB-fa's wording (محبتی جاودانه، زیر … بازوهای جاودان است) but are re-personed, so both are self-rendered."
+ ],
+ "references": [
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "self_rendered",
+   "block_index": 7
+  },
+  {
+   "reference": "Deuteronomy 33:27",
+   "status": "self_rendered",
+   "block_index": 7
+  }
+ ]
+}
