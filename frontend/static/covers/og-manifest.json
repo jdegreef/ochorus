@@ -27321,6 +27321,185 @@
 				474
 			]
 		},
+		"id/key-teachings-of-a-b-simpson": {
+			"ground": "cd18c1dad06dfdb5cb8d1ef883ad2d33f7e4565d00d96423b98f3598df8521a8",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[175, 102, 425, 131]
+				],
+				"title": [
+					[116, 169, 484, 232],
+					[187, 225, 413, 288],
+					[158, 280, 442, 343]
+				],
+				"subtitle": [
+					[153, 404, 447, 432],
+					[139, 432, 461, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
+		"id/key-teachings-of-gareth-evans": {
+			"ground": "e0122560a5dc5149a13f030e89c1df958f718272f475bdfe3003055adb268ae5",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[116, 169, 484, 232],
+					[44, 225, 556, 288]
+				],
+				"subtitle": [
+					[123, 348, 477, 376],
+					[106, 376, 494, 404]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				404
+			]
+		},
+		"id/key-teachings-of-martin-luther": {
+			"ground": "df793300d4aa5c3e08a2c2a0c091dcb2a8ec86548169cb3b8665580e9ef08ffe",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[157, 102, 443, 131]
+				],
+				"title": [
+					[203, 169, 397, 232],
+					[127, 225, 473, 288],
+					[121, 280, 479, 343]
+				],
+				"subtitle": [
+					[130, 404, 470, 432],
+					[139, 432, 461, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
+		"id/key-teachings-of-richard-baxter": {
+			"ground": "ae3e526ec0070d21652b42fecf7295f9d01fab164a298077ac4cf14acc111328",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.5,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[147, 102, 453, 131]
+				],
+				"title": [
+					[203, 169, 397, 232],
+					[127, 225, 473, 288],
+					[107, 280, 493, 343]
+				],
+				"subtitle": [
+					[153, 404, 447, 432],
+					[139, 432, 461, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
+		"id/key-teachings-of-watchman-nee": {
+			"ground": "c3aa041249c4d0345692201d7bc8316415fd3704293ac718dfc40735040c100d",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[161, 102, 439, 131]
+				],
+				"title": [
+					[203, 169, 397, 232],
+					[127, 225, 473, 288],
+					[109, 280, 491, 343]
+				],
+				"subtitle": [
+					[153, 404, 447, 432],
+					[139, 432, 461, 460]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				460
+			]
+		},
 		"id/men-and-women-who-gave-everything-2": {
 			"ground": "080a7ba87013c4898819110d5accf9877a0efa1a023fe6361ed99aad057b5a37",
 			"style": "originals",
