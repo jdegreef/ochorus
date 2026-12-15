@@ -16480,6 +16480,21 @@
 				490
 			]
 		},
+		"fa/absolute-surrender": {
+			"ground": "484350aad60cbcf8dea4f4c8cc6e04995d8720843092de76b38e54c69d4277ad",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/amanda-smith-autobiography-children": {
 			"ground": "fe016c7a2c709119e700c4f581d6749f23823675919305205390abc9427e47a1",
 			"style": "young",
@@ -16513,6 +16528,21 @@
 				258,
 				537
 			]
+		},
+		"fa/answers-to-prayer": {
+			"ground": "c4d4cbf087182054eac0117bd6897db8d4f2a0ad1eae4e753744c432d4d323bb",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/at-the-masters-feet": {
 			"ground": "2b6d63cb7b20e2949f79005eebbdf828641b090cc4ac14c69a2b0c7aa57b579b",
@@ -16818,6 +16848,69 @@
 				490
 			]
 		},
+		"fa/the-christians-secret-of-a-happy-life-4": {
+			"ground": "0c9cd5f4166d09edea685742d897e851b47e9455255d6b57cd75a6aaf0e97288",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[61, 323, 539, 411]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				317,
+				478
+			]
+		},
+		"fa/the-imitation-of-christ": {
+			"ground": "481b5de1cfc496a8165e6778055e01b6700db05cac5cc2f57d31eb21839d0fa5",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[139, 102, 461, 131]
+				],
+				"title": [
+					[130, 288, 470, 392]
+				],
+				"subtitle": [
+					[169, 478, 431, 517]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				281,
+				514
+			]
+		},
 		"fa/the-life-of-trust-children": {
 			"ground": "7ca318fa998d4b2d6d0b409621b9cf57ec3af717df7a7b0e000ae3d6790665e3",
 			"style": "young",
@@ -16915,6 +17008,36 @@
 			"middle": [
 				305,
 				490
+			]
+		},
+		"fa/the-pursuit-of-god": {
+			"ground": "6492f01587429dc2e21a5f1aa06bebb737d8ae2800fc055b9c4e421dc581a412",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[193, 102, 407, 131]
+				],
+				"title": [
+					[69, 235, 531, 341]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				406
 			]
 		},
 		"fa/true-vine": {
