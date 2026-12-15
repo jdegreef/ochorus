@@ -26940,6 +26940,41 @@
 				549
 			]
 		},
+		"id/first-epistle-of-clement": {
+			"ground": "81868c9e02a58e76a1357b4126ee136853647c1a525dfae5c7b8a985bee7cec5",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[136, 102, 464, 131]
+				],
+				"title": [
+					[68, 300, 532, 366],
+					[170, 349, 430, 415]
+				],
+				"subtitle": [
+					[152, 444, 448, 465],
+					[175, 465, 425, 486]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				309,
+				486
+			]
+		},
 		"id/gleanings-among-the-sheaves": {
 			"ground": "1f45659f3ce7e4e1d8e58afda5187bbe9a0563c7fd6151373f4237c9302cb98e",
 			"style": "revival",
@@ -27049,6 +27084,21 @@
 				272,
 				523
 			]
+		},
+		"id/holy-in-christ": {
+			"ground": "4451ad5376a60abc83988496d94f93ab5c4ceb69756872ed61b37cac1658ebff",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"id/how-to-succeed-in-the-christian-life": {
 			"ground": "059a4a261a7b3e9bcf024a7c0e4e937f9dd9f5d2a149c4467f48b71ed95ca4e8",
@@ -27272,6 +27322,21 @@
 				500
 			]
 		},
+		"id/on-the-incarnation": {
+			"ground": "1c5ca06c0d8c05156b36a640f5747e817f10759b98209d13c33c207605bea95c",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/orthodoxy": {
 			"ground": "cb836e5dacafbd230f6bddfecfaf45ab208db9c53a62631f6df02ee511f04c3d",
 			"style": "revival",
@@ -27488,6 +27553,42 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"id/religious-experience-and-journal": {
+			"ground": "0d0543e18e7ce969de33fcd3cff4a0a47533d1cd9aff7509ac2902843ec20c04",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[140, 172, 460, 235],
+					[149, 234, 451, 297],
+					[133, 296, 467, 359]
+				],
+				"subtitle": [
+					[154, 423, 446, 451],
+					[167, 451, 433, 479]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				479
+			]
+		},
 		"id/rooted-1": {
 			"ground": "c5e0a3ea595ecf17e62d8e288c1926b87941ef45daa7bf7ae8f583491d20f377",
 			"style": "young",
@@ -27574,6 +27675,76 @@
 			"middle": [
 				173,
 				549
+			]
+		},
+		"id/susanna-wesley-clarke": {
+			"ground": "0ddeefe623e4a637d366bf3d081857fb5dfa8d6f49d9ce224ed20507cce63d9a",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.65,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[145, 102, 455, 131]
+				],
+				"title": [
+					[64, 327, 536, 420]
+				],
+				"subtitle": [
+					[74, 471, 526, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				303,
+				492
+			]
+		},
+		"id/stepping-stones-2": {
+			"ground": "5aa90ccac2220eb3cceb7a41e6ae1692b843205c17d695a7a43cc0996660f0af",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "22 74 88",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[133, 157, 467, 297],
+					[170, 266, 430, 406]
+				],
+				"subtitle": [
+					[202, 404, 398, 442]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				441
 			]
 		},
 		"id/talks-to-the-farmer-children": {
@@ -27793,6 +27964,37 @@
 			"middle": [
 				321,
 				474
+			]
+		},
+		"id/the-masters-indwelling": {
+			"ground": "1adfba300ebe3e536dbd14421387211f3b6b71aaf0943caf3dd1489e918a15f5",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[149, 102, 451, 131]
+				],
+				"title": [
+					[61, 290, 539, 372],
+					[124, 362, 476, 444]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				295,
+				500
 			]
 		},
 		"id/the-person-and-work-of-the-holy-spirit": {
