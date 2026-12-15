@@ -27402,6 +27402,21 @@
 				515
 			]
 		},
+		"id/ministry-of-intercession": {
+			"ground": "f767aea1ea223790d6f25ec9aa045f899a4d60aaaf4e005e826ce81a30860283",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"id/mortification-of-sin": {
 			"ground": "602a314328a0d6504a57f0decf2937262b7dc4249b1855685d7f8db3777fa5c9",
 			"style": "press",
@@ -27436,21 +27451,6 @@
 				252,
 				543
 			]
-		},
-		"id/ministry-of-intercession": {
-			"ground": "f767aea1ea223790d6f25ec9aa045f899a4d60aaaf4e005e826ce81a30860283",
-			"style": "devotional",
-			"volume": null,
-			"script": "latin",
-			"fonts": "ca1a5e6dcc1208f64215491dae14cba200982bd69d348dddb3d13efc2123d5d6",
-			"art": true,
-			"scrim": 1,
-			"lift": 1,
-			"medallion": null,
-			"layout": "wash/sage",
-			"bar": 0.03,
-			"caps": false,
-			"sitemark": null
 		},
 		"id/necessity-of-prayer": {
 			"ground": "58ab452fb05b45a4572719abae7c89f73204212adbe5746dee9a947423f2241f",
