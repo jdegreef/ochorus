@@ -146,6 +146,13 @@
       "Translation-queue batch (Indonesian 51, 2026-12-15): backed by cheque-book.id (Buku Cek Bank Iman), shipped in the same PR. AI-written."
     ]
   },
+  "our-daily-walk-year": {
+    "title": "Setahun bersama Perjalanan Kita Sehari-hari",
+    "description": "Bacaan F. B. Meyer untuk setiap hari dalam setahun: satu renungan singkat berjudul beserta nas Kitab Sucinya, tentang berjalan bersama Allah melalui hari-hari biasa. Mulailah pada hari apa saja: hari pertama adalah bacaan tanggal 1 Januari, dan setiap hari berikutnya mengambil bacaan selanjutnya. Dua atau tiga menit sehari.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): backed by our-daily-walk.id (Perjalanan Kita Sehari-hari), shipped in the same PR. AI-written."
+    ]
+  },
   "everything-for-christ": {
     "title": "Segalanya bagi Kristus: Hidup yang Dicurahkan",
     "description": "Berapa harga penyerahan diri dengan segenap hati, dan apa buahnya? Buku harian misi David Brainerd yang menyelidiki hati, disusul kisah-kisah pria dan wanita yang memberikan segalanya demi Injil: sebuah panggilan untuk menguduskan diri, diceritakan lewat hidup orang-orang yang telah menjawabnya.",

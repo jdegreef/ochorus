@@ -22,6 +22,9 @@ export const SAME_AS_ENGLISH_OK = new Set([
 	'settings_width_normal',
 	'common_min',
 	'login_email',
+	// Settings' Email section: "Email" is the everyday word in Indonesian,
+	// Vietnamese and Luganda too, as `login_email` already shows.
+	'settings_nav_email',
 	// "Original" is the same word in Spanish — a legitimate borrowed term.
 	'reader_original',
 	// "A–Z" is the same alphabetical-sort label in every language we support.
