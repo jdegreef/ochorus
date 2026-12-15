@@ -1,0 +1,152 @@
+{
+ "kind": "sermon",
+ "slug": "songs-in-the-night",
+ "language": "hi",
+ "job_issue": 11972,
+ "note": [
+  "Scripture: Indian Revised Version (IRV Hindi, irvhin, CC BY-SA 4.0), parsed from the USX mirror (gracious-tech/fetch_collection, bibles/hin_irv/usx), 31,104 verses, section headings and editorial cross-references stripped. A row is mined only where each quoted span is a byte substring of the IRV verse; adapted, re-personed or KJV-divergent quotations are self_rendered. Quotation marks mirror the English file.",
+  "Job 35:10, the refrain: the IRV's 'मेरा सृजनेवाला परमेश्वर … जो रात में भी गीत गवाता है' is quoted wherever Spurgeon quotes the text; where he restates it in his own words ('My God gives me songs in the night') the prose says रात में गीत देता है.",
+  "Job 13:15 (IRV has no 'trust') and Ps 77:10 (IRV reads the verse as a lament, not 'I will remember the years of the right hand of the Most High') are rendered in Spurgeon's KJV sense. Acts 16:31 drops the IRV's 'and thy household', as Spurgeon does. Rev 19:6 doubles the hallelujah, as Spurgeon does.",
+  "Pilgrim's Progress names follow pilgrims-progress.hi: क्रिश्चियन, मनोहर पर्वत. Ps 42:6's Hill Mizar and Hermon take the IRV's spellings (मिसगार की पहाड़ी, हेर्मोन)."
+ ],
+ "references": [
+  {
+   "reference": "Job 35:10",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 0
+  },
+  {
+   "reference": "Psalm 91:6",
+   "status": "self_rendered",
+   "block_index": 2
+  },
+  {
+   "reference": "Psalm 91:5",
+   "status": "self_rendered",
+   "block_index": 2
+  },
+  {
+   "reference": "Psalm 103:1",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 9
+  },
+  {
+   "reference": "Habakkuk 3:17",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 9
+  },
+  {
+   "reference": "Habakkuk 3:18",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 9
+  },
+  {
+   "reference": "Exodus 15:1",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 9
+  },
+  {
+   "reference": "Psalm 102:9",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 11
+  },
+  {
+   "reference": "Job 19:25",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 17
+  },
+  {
+   "reference": "Psalm 77:10",
+   "status": "self_rendered",
+   "block_index": 17
+  },
+  {
+   "reference": "1 Kings 20:31",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 25
+  },
+  {
+   "reference": "1 Kings 20:32",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 25
+  },
+  {
+   "reference": "Lamentations 3:22",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 27
+  },
+  {
+   "reference": "Psalm 103:10",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 27
+  },
+  {
+   "reference": "Revelation 11:15",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 29
+  },
+  {
+   "reference": "Revelation 19:6",
+   "status": "self_rendered",
+   "block_index": 29
+  },
+  {
+   "reference": "Revelation 22:12",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 29
+  },
+  {
+   "reference": "Job 13:15",
+   "status": "self_rendered",
+   "block_index": 34
+  },
+  {
+   "reference": "Psalm 23:4",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 42
+  },
+  {
+   "reference": "Acts 13:10",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 43
+  },
+  {
+   "reference": "John 8:11",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 46
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "self_rendered",
+   "block_index": 47
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 47
+  },
+  {
+   "reference": "Hebrews 7:25",
+   "status": "mined",
+   "source_file": "IRV (irvhin) Bible text",
+   "block_index": 50
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "kind": "bio",
+ "slug": "richard-sibbes",
+ "language": "hi",
+ "job_issue": 11961,
+ "references": [
+  {
+   "reference": "Matthew 12:20a",
+   "status": "mined",
+   "source_file": "Indian Revised Version (IRV) Bible text",
+   "block_index": 10
+  },
+  {
+   "reference": "Psalm 42:5a",
+   "status": "mined",
+   "source_file": "Indian Revised Version (IRV) Bible text",
+   "block_index": 11
+  },
+  {
+   "reference": "Psalm 42:5a",
+   "status": "mined",
+   "source_file": "Indian Revised Version (IRV) Bible text",
+   "block_index": 12
+  },
+  {
+   "reference": "John 14:1a",
+   "status": "mined",
+   "source_file": "Indian Revised Version (IRV) Bible text",
+   "block_index": 19
+  }
+ ]
+}
