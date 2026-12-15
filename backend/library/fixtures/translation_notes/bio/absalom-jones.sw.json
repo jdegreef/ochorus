@@ -1,0 +1,34 @@
+{
+ "kind": "bio",
+ "slug": "absalom-jones",
+ "language": "sw",
+ "job_issue": 11950,
+ "references": [
+  {
+   "reference": "Hebrews 13:8",
+   "status": "self_rendered",
+   "block_index": 2
+  },
+  {
+   "reference": "Exodus 3:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Swahili",
+   "block_index": 28
+  },
+  {
+   "reference": "Acts 10:34",
+   "status": "self_rendered",
+   "block_index": 31
+  },
+  {
+   "reference": "Acts 17:26",
+   "status": "self_rendered",
+   "block_index": 31
+  },
+  {
+   "reference": "2 Timothy 3:15",
+   "status": "self_rendered",
+   "block_index": 32
+  }
+ ]
+}
