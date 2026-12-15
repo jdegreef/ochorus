@@ -16540,6 +16540,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/all-things-for-good": {
+			"ground": "2be14d1e5f07f65169d0541ec32df2a4bf339143f6d376bfc43857c62089e07d",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "fade/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/amanda-smith-autobiography-children": {
 			"ground": "fe016c7a2c709119e700c4f581d6749f23823675919305205390abc9427e47a1",
 			"style": "young",
@@ -16727,6 +16742,21 @@
 				463
 			]
 		},
+		"fa/confessions": {
+			"ground": "644c81646c0525d0952c3a7e29a25c88a21216b1384308e20895a157b001dc96",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/epistles-of-ignatius": {
 			"ground": "e382c6fe6e9712396ccad0b084686c9830cfc843304d628f110460862c919c96",
 			"style": "inscriptional",
@@ -16808,6 +16838,43 @@
 				493
 			]
 		},
+		"fa/he-holds-my-tomorrows": {
+			"ground": "ea6ccd22828ee4a32319d4d7dbb2f841c8e5d3edcb4246576d8cd412bf382352",
+			"style": "lettered",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "16 70 118",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[151, 180, 449, 258],
+					[156, 274, 445, 352]
+				],
+				"subtitle": [
+					[202, 379, 398, 417]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				421
+			]
+		},
 		"fa/how-to-succeed-in-the-christian-life": {
 			"ground": "63e894a0965e04fab1d31da350e95d6513ae50c710edd5ce4686a0f999a8e886",
 			"style": "revival",
@@ -16856,6 +16923,21 @@
 				507
 			]
 		},
+		"fa/necessity-of-prayer": {
+			"ground": "f66a89670e4403e8fd5c28e5c8df318e419fbd0baf29b459c8ce756f5ea9f136",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/on-loving-god": {
 			"ground": "b31a45a9d332a1d265e88c29bfd2b73e94bba16a93857dcc77b575d82b5d8fd8",
 			"style": "inscriptional",
@@ -16890,6 +16972,21 @@
 				533
 			]
 		},
+		"fa/on-the-incarnation": {
+			"ground": "7e203091ceca1128f02dd89b3e065d8eadad3de6b4ba0332f7d53459b8cb65bc",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/orthodoxy": {
 			"ground": "84722bbbb266b52621e430a8baea4045520d70b3d20b3b8b7fb92695b8bbb968",
 			"style": "revival",
@@ -16918,6 +17015,39 @@
 			"middle": [
 				273,
 				522
+			]
+		},
+		"fa/pensees": {
+			"ground": "7c51e9d3f8657ad8ee41d5043e5916bf0f51fc327e48b19c644e695c08b28248",
+			"style": "press",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[181, 310, 419, 425]
+				],
+				"subtitle": [
+					[192, 492, 408, 531]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				267,
+				528
 			]
 		},
 		"fa/pilgrims-progress": {
@@ -17028,6 +17158,36 @@
 				473
 			]
 		},
+		"fa/prevailing-prayer": {
+			"ground": "1632c75509dc9b6e610462efbc5176ef715725c4e53fafee4f158ebe570f30a2",
+			"style": "revival",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"fa/purpose-in-prayer": {
+			"ground": "0cf9bfb8e7785e8a1ec45ec913a92231dd7f3ea9c61b2362999a5fe2a51419a1",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"fa/religious-experience-and-journal": {
 			"ground": "07938eeac65c8c723bf8a2ee0c302f819288445497421c552f45868485fa3380",
 			"style": "enlightenment",
@@ -17095,6 +17255,21 @@
 				256,
 				539
 			]
+		},
+		"fa/school-of-prayer": {
+			"ground": "1a33ebca495cf05a457c710aa4b2a015ef58fee1e10ef29eb3f5595a706b4482",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/talks-to-the-farmer-children": {
 			"ground": "c8e34e56300425f576f3bb6740bbf89ef7164c84106f344d8ada1eb264fe952f",
@@ -17224,6 +17399,21 @@
 				281,
 				514
 			]
+		},
+		"fa/the-inner-chamber": {
+			"ground": "5b3834ee81a2c04ecf9e9e8fe8db7b876d2dc58e449aa86518a28ebfcfb304c5",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"fa/the-life-of-trust-children": {
 			"ground": "7ca318fa998d4b2d6d0b409621b9cf57ec3af717df7a7b0e000ae3d6790665e3",
