@@ -1,0 +1,118 @@
+{
+ "kind": "book",
+ "slug": "the-didache",
+ "language": "ko",
+ "job_issue": 12311,
+ "note": [
+  "The English (Lightfoot and Harmer, 1891) quotes Scripture without printed citations, often from the Septuagint or loosely from memory, so this Korean edition renders most quotations afresh from the English in a reverent register that follows 개역 vocabulary (세례, never 침례; 하나님). Rows marked mined are verbatim substrings of the cited verse in 개역 (ebible kor_old, cleaned by scripts/bible_mirror.py); every other identified quotation is self_rendered because the work's wording departs from the Hebrew-based Korean text. Allusions and non-canonical quotations (Enoch, 4 Ezra, unknown sayings) carry no row.",
+  "AI-translated (job #12311); prose in 합니다체, commandments in 하라체, book titles in 『』."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 22:39",
+   "status": "mined",
+   "block_index": 2,
+   "chapter_order": 1,
+   "source_file": "개역 (ebible kor_old, cleaned) Bible text"
+  },
+  {
+   "reference": "Deuteronomy 6:5",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 7:12",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 5:44",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 5:39-41",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Luke 6:30",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 5:26",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Psalm 37:11",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Isaiah 66:2",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 7:6a",
+   "status": "mined",
+   "block_index": 21,
+   "chapter_order": 2,
+   "source_file": "개역 (ebible kor_old, cleaned) Bible text"
+  },
+  {
+   "reference": "Matthew 28:19",
+   "status": "self_rendered",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Matthew 6:9-13",
+   "status": "self_rendered",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Matthew 12:31",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Zechariah 14:5b",
+   "status": "mined",
+   "block_index": 14,
+   "chapter_order": 4,
+   "source_file": "개역 (ebible kor_old, cleaned) Bible text"
+  },
+  {
+   "reference": "Malachi 1:11",
+   "status": "self_rendered",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Malachi 1:14",
+   "status": "self_rendered",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Matthew 5:23-24",
+   "status": "self_rendered",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Matthew 24:42",
+   "status": "self_rendered",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Matthew 24:10-13",
+   "status": "self_rendered",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Matthew 24:30",
+   "status": "self_rendered",
+   "chapter_order": 4
+  }
+ ]
+}

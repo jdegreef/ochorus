@@ -1,0 +1,360 @@
+{
+ "kind": "book",
+ "slug": "the-epistle-of-barnabas",
+ "language": "ko",
+ "job_issue": 12310,
+ "note": [
+  "The English (Lightfoot and Harmer, 1891) quotes Scripture without printed citations, often from the Septuagint or loosely from memory, so this Korean edition renders most quotations afresh from the English in a reverent register that follows 개역 vocabulary (세례, never 침례; 하나님). Rows marked mined are verbatim substrings of the cited verse in 개역 (ebible kor_old, cleaned by scripts/bible_mirror.py); every other identified quotation is self_rendered because the work's wording departs from the Hebrew-based Korean text. Allusions and non-canonical quotations (Enoch, 4 Ezra, unknown sayings) carry no row.",
+  "AI-translated (job #12310); prose in 합니다체, commandments in 하라체, book titles in 『』."
+ ],
+ "references": [
+  {
+   "reference": "Isaiah 1:11-13",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Jeremiah 7:22-23",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Zechariah 8:17",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Psalm 51:17",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Isaiah 58:4-10",
+   "status": "self_rendered",
+   "chapter_order": 1
+  },
+  {
+   "reference": "Matthew 22:14",
+   "status": "mined",
+   "block_index": 13,
+   "chapter_order": 2,
+   "source_file": "개역 (ebible kor_old, cleaned) Bible text"
+  },
+  {
+   "reference": "Isaiah 5:21",
+   "status": "mined",
+   "block_index": 11,
+   "chapter_order": 2,
+   "source_file": "개역 (ebible kor_old, cleaned) Bible text"
+  },
+  {
+   "reference": "Daniel 7:24",
+   "status": "self_rendered",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Daniel 7:7-8",
+   "status": "self_rendered",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Exodus 31:18",
+   "status": "self_rendered",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Exodus 32:7",
+   "status": "self_rendered",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Matthew 9:13b",
+   "status": "mined",
+   "block_index": 8,
+   "chapter_order": 3,
+   "source_file": "개역 (ebible kor_old, cleaned) Bible text"
+  },
+  {
+   "reference": "Isaiah 53:5-7",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Proverbs 1:17",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Zechariah 13:7",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Psalm 22:16-22",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Isaiah 50:6-9",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Isaiah 28:16",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Psalm 118:12",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Psalm 118:22-24",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Isaiah 3:9-10",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Exodus 33:1-3",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Genesis 1:26-28",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Ezekiel 11:19",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Psalm 42:2",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Leviticus 23:29",
+   "status": "self_rendered",
+   "chapter_order": 4
+  },
+  {
+   "reference": "Psalm 18:44",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Isaiah 33:13",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Jeremiah 4:4",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Jeremiah 7:2",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Isaiah 1:2",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Isaiah 1:10",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Isaiah 40:3",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Jeremiah 4:3-4",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Deuteronomy 10:16",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Jeremiah 9:26",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Genesis 17:23",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Deuteronomy 4:1",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Psalm 1:1",
+   "status": "self_rendered",
+   "chapter_order": 5
+  },
+  {
+   "reference": "Psalm 110:1",
+   "status": "mined",
+   "block_index": 22,
+   "chapter_order": 6,
+   "source_file": "개역 (ebible kor_old, cleaned) Bible text"
+  },
+  {
+   "reference": "Jeremiah 2:12-13",
+   "status": "self_rendered",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Isaiah 16:1-2",
+   "status": "self_rendered",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Isaiah 45:2-3",
+   "status": "self_rendered",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Isaiah 33:16-18",
+   "status": "self_rendered",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Psalm 1:3-6",
+   "status": "self_rendered",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Zephaniah 3:19",
+   "status": "self_rendered",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Ezekiel 47:1-12",
+   "status": "self_rendered",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Isaiah 65:2",
+   "status": "self_rendered",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Deuteronomy 27:15",
+   "status": "self_rendered",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Exodus 17:14",
+   "status": "self_rendered",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Isaiah 45:1",
+   "status": "self_rendered",
+   "chapter_order": 6
+  },
+  {
+   "reference": "Genesis 25:21-23",
+   "status": "self_rendered",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Genesis 48:9-19",
+   "status": "self_rendered",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Genesis 17:5",
+   "status": "self_rendered",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Exodus 24:18",
+   "status": "self_rendered",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Exodus 32:7",
+   "status": "self_rendered",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Isaiah 42:6-7",
+   "status": "self_rendered",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Isaiah 49:6-7",
+   "status": "self_rendered",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Isaiah 61:1-2",
+   "status": "self_rendered",
+   "chapter_order": 7
+  },
+  {
+   "reference": "Exodus 20:8",
+   "status": "self_rendered",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Jeremiah 17:24-25",
+   "status": "self_rendered",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Genesis 2:2",
+   "status": "self_rendered",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Psalm 90:4",
+   "status": "self_rendered",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Isaiah 1:13",
+   "status": "self_rendered",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Isaiah 40:12",
+   "status": "self_rendered",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Isaiah 66:1",
+   "status": "self_rendered",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Isaiah 49:17",
+   "status": "self_rendered",
+   "chapter_order": 8
+  },
+  {
+   "reference": "Daniel 9:24",
+   "status": "self_rendered",
+   "chapter_order": 8
+  }
+ ]
+}
