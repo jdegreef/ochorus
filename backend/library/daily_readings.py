@@ -89,7 +89,9 @@ def _marker_day(el, text: str, tag: str) -> int | None:
 
 def blocks(body_html: str) -> list:
     """The body's top-level elements — what the reader's ``?p=`` counts."""
-    return BeautifulSoup(f"<div>{body_html}</div>", "lxml").div.find_all(recursive=False)
+    return BeautifulSoup(f"<div>{body_html}</div>", "lxml").div.find_all(
+        recursive=False
+    )
 
 
 @dataclass(frozen=True)
@@ -168,14 +170,18 @@ def _reference_tail(text: str) -> str:
 def _excerpt(text: str) -> str:
     from .search import to_word_end
 
-    return text if len(text) <= _EXCERPT_MAX else f"{to_word_end(text, _EXCERPT_MAX, 0)}…"
+    return (
+        text if len(text) <= _EXCERPT_MAX else f"{to_word_end(text, _EXCERPT_MAX, 0)}…"
+    )
 
 
 def month_entries(els: list, spec: DatedBook) -> list[Entry]:
     """Each dated entry among one month chapter's top-level blocks, in order."""
     texts = [_text(el) for el in els]
     starts = [
-        (i, day) for i, el in enumerate(els) if (day := _marker_day(el, texts[i], spec.marker))
+        (i, day)
+        for i, el in enumerate(els)
+        if (day := _marker_day(el, texts[i], spec.marker))
     ]
     entries = []
     for n, (start, day) in enumerate(starts):
@@ -230,6 +236,20 @@ def month_body(book, month: int) -> str:
     )
 
 
+def month_bodies(book, months) -> dict[int, str]:
+    """``month_body`` for each of ``months``, in ONE query: a cold index needs
+    the whole year, and read month by month that was twelve (Sentry
+    OCHORUS-API-2)."""
+    months = list(months)
+    if not months:
+        return {}
+    orders = {chapter_order(book.slug, m): m for m in months}
+    found = dict(
+        book.chapters.filter(order__in=orders).values_list("order", "body_html")
+    )
+    return {m: found.get(order) or "" for order, m in orders.items()}
+
+
 def content_version() -> tuple[str, int]:
     """What a cached month index is valid for: the repo content digest and the
     admin content revision — the pair the public ETag keys on (http_cache)."""
@@ -258,10 +278,11 @@ def _months(
     missing = [m for m in months if m not in index and m not in fresh]
     if missing or fresh:
         spec = DATED_BOOKS[book.slug]
+        bodies = month_bodies(book, missing)
         index = {
             **index,
             **fresh,
-            **{m: month_entries(blocks(month_body(book, m)), spec) for m in missing},
+            **{m: month_entries(blocks(bodies[m]), spec) for m in missing},
         }
         cache.set(_index_key(book), (version, index), timeout=None)
     return index
@@ -294,7 +315,9 @@ def entry_on(book, entry_date: str, version: tuple[str, int]) -> Entry | None:
     return next((e for e in month_index(book, month, version) if e.day == day), None)
 
 
-def find_entry(book, month: int, day: int, version: tuple[str, int]) -> tuple[int, Entry] | None:
+def find_entry(
+    book, month: int, day: int, version: tuple[str, int]
+) -> tuple[int, Entry] | None:
     """(month, entry) for the entry on (month, day) in ``book``, or the nearest
     one before it within ``_FALLBACK_DAYS`` — into the previous month (and
     year) when the date is early in its own. None when there is none."""
@@ -303,11 +326,17 @@ def find_entry(book, month: int, day: int, version: tuple[str, int]) -> tuple[in
         before = [e for e in month_index(book, m, version) if e.day <= last]
         if before:
             entry = before[-1]
-            return (m, entry) if _days_back(month, day, m, entry.day) <= _FALLBACK_DAYS else None
+            return (
+                (m, entry)
+                if _days_back(month, day, m, entry.day) <= _FALLBACK_DAYS
+                else None
+            )
     return None
 
 
-def find_day(book, month: int, day: int, version: tuple[str, int]) -> tuple[int, Entry, str] | None:
+def find_day(
+    book, month: int, day: int, version: tuple[str, int]
+) -> tuple[int, Entry, str] | None:
     """For the day page: (month, entry, its stored HTML) from ONE fresh read of
     the month, so the blocks served are the blocks the entry was found in. The
     HTML leaves out the date line and heading (the page sets both itself); the
@@ -325,7 +354,9 @@ def find_day(book, month: int, day: int, version: tuple[str, int]) -> tuple[int,
     return m, entry, "".join(str(el) for el in els[entry.body_start : entry.end])
 
 
-def entry_payload(month: int, entry: Entry, requested: tuple[int, int], slug: str) -> dict:
+def entry_payload(
+    month: int, entry: Entry, requested: tuple[int, int], slug: str
+) -> dict:
     return {
         "date": format_date(month, entry.day),
         "requested": format_date(*requested),
@@ -337,7 +368,9 @@ def entry_payload(month: int, entry: Entry, requested: tuple[int, int], slug: st
     }
 
 
-def owb_verse_for(english: Entry | None, translated: Entry, language: str) -> str | None:
+def owb_verse_for(
+    english: Entry | None, translated: Entry, language: str
+) -> str | None:
     """The OWB words, in ``language``, of the verse a translated entry opens on.
 
     A translated devotional quotes its language's older Bible (Reina-Valera,

@@ -82,7 +82,9 @@ class OverviewDataTests(TestCase):
 
 class TrimBorrowedQuotesTests(SimpleTestCase):
     def test_a_closer_from_an_earlier_verse_goes(self):
-        self.assertEqual(trim_borrowed_quotes("a ransom for many.”"), "a ransom for many.")
+        self.assertEqual(
+            trim_borrowed_quotes("a ransom for many.”"), "a ransom for many."
+        )
 
     def test_an_opener_left_last_goes(self):
         self.assertEqual(trim_borrowed_quotes("And he said, “"), "And he said,")
@@ -110,7 +112,9 @@ class KeyVerseAnchorTests(TestCase):
 
     def test_links_the_verse_where_the_reader_prints_its_number(self):
         Chapter.objects.create(
-            book=self.book, order=2, title="Romans 1",
+            book=self.book,
+            order=2,
+            title="Romans 1",
             body_html='<p><sup class="v" id="v16">16</sup>I am not ashamed.</p>',
         )
         self.assertEqual(overview("romans")["key_verse"]["verse"], 16)
@@ -119,7 +123,9 @@ class KeyVerseAnchorTests(TestCase):
         # A verse inside a range ("15–16" carries only v15) or printed in the
         # chapter before has no anchor here: the card opens the chapter's top.
         Chapter.objects.create(
-            book=self.book, order=2, title="Romans 1",
+            book=self.book,
+            order=2,
+            title="Romans 1",
             body_html='<p><sup class="v" id="v15">15–16</sup>I am not ashamed.</p>',
         )
         self.assertIsNone(overview("romans")["key_verse"]["verse"])
@@ -171,36 +177,64 @@ class OtherLanguageOverviewTests(TestCase):
     def setUp(self):
         owb = Author.objects.create(slug="open-word-bible", name="Open Word Bible")
         bible = Series.objects.create(slug="the-bible", title="The Bible")
-        for lang, title in [("es", "Romanos"), ("fr", "Romains"), ("pt", "Romanos"), ("sw", "Warumi"), ("am", "ሮሜ")]:
+        for lang, title in [
+            ("es", "Romanos"),
+            ("fr", "Romains"),
+            ("pt", "Romanos"),
+            ("sw", "Warumi"),
+            ("am", "ሮሜ"),
+        ]:
             book = Book.objects.create(
-                author=owb, slug="romans", language=lang, title=title,
-                series=bible, series_position=45, is_published=True,
+                author=owb,
+                slug="romans",
+                language=lang,
+                title=title,
+                series=bible,
+                series_position=45,
+                is_published=True,
             )
             Chapter.objects.create(
-                book=book, order=2, title=f"{title} 1",
+                book=book,
+                order=2,
+                title=f"{title} 1",
                 body_html='<p><sup class="v" id="v16">16</sup>x</p>',
             )
         # A Bible edition in a language with no overview words: no card.
         Book.objects.create(
-            author=owb, slug="romans", language="ko", title="로마서",
-            series=bible, series_position=45, is_published=True,
+            author=owb,
+            slug="romans",
+            language="ko",
+            title="로마서",
+            series=bible,
+            series_position=45,
+            is_published=True,
         )
 
     def detail(self, language):
-        return self.client.get(f"/api/library/books/romans/?language={language}").json()["bible_overview"]
+        return self.client.get(
+            f"/api/library/books/romans/?language={language}"
+        ).json()["bible_overview"]
 
     def test_each_language_has_its_own_card(self):
         from .bible_overview import OVERVIEWS, words
         from .scripture import owb_verse
 
-        for lang, name in [("es", "Romanos"), ("fr", "Romains"), ("pt", "Romanos"), ("sw", "Warumi"), ("am", "ሮሜ")]:
+        for lang, name in [
+            ("es", "Romanos"),
+            ("fr", "Romains"),
+            ("pt", "Romanos"),
+            ("sw", "Warumi"),
+            ("am", "ሮሜ"),
+        ]:
             with self.subTest(lang):
                 card = self.detail(lang)
                 self.assertEqual(card["theme"], words(lang)["romans"]["theme"])
                 self.assertNotEqual(card["theme"], OVERVIEWS["romans"]["theme"])
                 self.assertEqual(card["key_verse"]["reference"], f"{name} 1:16")
                 self.assertEqual(card["key_verse"]["verse"], 16)
-                self.assertIn(owb_verse(45001016, lang)[1][:20], card["key_verse"]["text"])
+                self.assertIn(
+                    owb_verse(45001016, lang)[1][:20], card["key_verse"]["text"]
+                )
 
     def test_a_language_without_words_has_no_card(self):
         self.assertIsNone(self.detail("ko"))
@@ -231,12 +265,17 @@ class SwahiliOverviewTests(TestCase):
                 continue
             slug = rows[0]["fields"]["slug"]
             book = Book.objects.create(
-                author=owb, slug=slug, language="sw", title=rows[0]["fields"]["title"],
+                author=owb,
+                slug=slug,
+                language="sw",
+                title=rows[0]["fields"]["title"],
                 is_published=True,
             )
             for row in rows[1:]:
                 Chapter.objects.create(
-                    book=book, order=row["fields"]["order"], title=row["fields"]["title"],
+                    book=book,
+                    order=row["fields"]["order"],
+                    title=row["fields"]["title"],
                     body_html=row["fields"]["body_html"],
                 )
             self.names[slug] = rows[2]["fields"]["title"].rsplit(" ", 1)[0]
@@ -252,11 +291,31 @@ class SwahiliOverviewTests(TestCase):
                 # The reference reads in Swahili: the edition's book name, the
                 # English chapter and verse.
                 english_ref = meta["key_verse"].rsplit(" ", 1)[1]
-                self.assertEqual(verse["reference"], f"{self.names[slug]} {english_ref}")
+                self.assertEqual(
+                    verse["reference"], f"{self.names[slug]} {english_ref}"
+                )
                 self.assertTrue(verse["text"].strip())
                 self.assertNotIn('"', verse["text"])
                 self.assertNotEqual(card["theme"], meta["theme"])
                 self.assertTrue(card["theme"].endswith("."))
+
+    def test_a_plans_verses_name_their_chapters_from_one_query(self):
+        """A plan's weekly verses: the same as key_verse's, one query for all
+        their chapter titles (OCHORUS-API-5, one query a verse)."""
+        picks = [(slug, meta["key_verse"]) for slug, meta in OVERVIEWS.items()]
+        with self.assertNumQueries(1):
+            batch = bible_overview.key_verses(picks, "sw")
+        self.assertEqual(
+            batch,
+            [bible_overview.key_verse(s, r, "sw", anchor=False) for s, r in picks],
+        )
+        self.assertTrue(all(batch))
+
+    def test_english_verses_read_no_titles(self):
+        with self.assertNumQueries(0):
+            self.assertTrue(
+                bible_overview.key_verses([("romans", "Romans 1:16")], "en")[0]
+            )
 
 
 def bible_editions(language: str) -> list[list[dict]]:
@@ -282,12 +341,17 @@ class AmharicOverviewTests(TestCase):
         for rows in bible_editions("am"):
             slug = rows[0]["fields"]["slug"]
             book = Book.objects.create(
-                author=owb, slug=slug, language="am", title=rows[0]["fields"]["title"],
+                author=owb,
+                slug=slug,
+                language="am",
+                title=rows[0]["fields"]["title"],
                 is_published=True,
             )
             for row in rows[1:]:
                 Chapter.objects.create(
-                    book=book, order=row["fields"]["order"], title=row["fields"]["title"],
+                    book=book,
+                    order=row["fields"]["order"],
+                    title=row["fields"]["title"],
                     body_html=row["fields"]["body_html"],
                 )
             self.names[slug] = rows[2]["fields"]["title"].rsplit(" ", 1)[0]
@@ -303,7 +367,9 @@ class AmharicOverviewTests(TestCase):
                 # The reference reads in Amharic: the edition's book name, the
                 # English chapter and verse.
                 english_ref = meta["key_verse"].rsplit(" ", 1)[1]
-                self.assertEqual(verse["reference"], f"{self.names[slug]} {english_ref}")
+                self.assertEqual(
+                    verse["reference"], f"{self.names[slug]} {english_ref}"
+                )
                 self.assertTrue(verse["text"].strip())
                 self.assertNotIn('"', verse["text"])
                 self.assertNotEqual(card["theme"], meta["theme"])

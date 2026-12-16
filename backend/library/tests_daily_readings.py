@@ -15,7 +15,7 @@ from pathlib import Path
 
 from django.core.management import call_command
 from django.db import IntegrityError
-from django.test import SimpleTestCase, TestCase
+from django.test import SimpleTestCase, TestCase, override_settings
 
 from emails.plan_reminders import _reading_title, day_path
 
@@ -42,7 +42,9 @@ CHEQUE = DATED_BOOKS["cheque-book"]
 
 
 def _month_body(days):
-    return "".join(f"<h3>January {d}</h3><p>Text for day {d}.</p><p>More {d}.</p>" for d in days)
+    return "".join(
+        f"<h3>January {d}</h3><p>Text for day {d}.</p><p>More {d}.</p>" for d in days
+    )
 
 
 def _entries(body, spec=H3):
@@ -56,7 +58,9 @@ class FixtureGateTests(SimpleTestCase):
             self.assertTrue(files, f"{slug}: no fixture file")
             for path in files:
                 rows = json.loads(path.read_text(encoding="utf-8"))
-                bodies = {r["fields"]["order"]: r["fields"]["body_html"] for r in rows[1:]}
+                bodies = {
+                    r["fields"]["order"]: r["fields"]["body_html"] for r in rows[1:]
+                }
                 with self.subTest(edition=path.name):
                     missing = set()
                     for month in range(1, 13):
@@ -64,11 +68,17 @@ class FixtureGateTests(SimpleTestCase):
                         els = blocks(body)
                         # The index is taken on the stored body; the reader counts
                         # the served one. Annotation must not add or drop a block.
-                        self.assertEqual(len(els), len(served_block_texts(body)), f"month {month}")
+                        self.assertEqual(
+                            len(els), len(served_block_texts(body)), f"month {month}"
+                        )
                         days = [e.day for e in month_entries(els, spec)]
-                        self.assertEqual(days, sorted(set(days)), f"month {month} out of order")
+                        self.assertEqual(
+                            days, sorted(set(days)), f"month {month} out of order"
+                        )
                         last = calendar.monthrange(daily_readings._LEAP, month)[1]
-                        self.assertTrue(days and days[-1] <= last, f"month {month}: {days[-1:]}")
+                        self.assertTrue(
+                            days and days[-1] <= last, f"month {month}: {days[-1:]}"
+                        )
                         missing |= {(month, d) for d in range(1, last + 1)} - {
                             (month, d) for d in days
                         }
@@ -78,7 +88,10 @@ class FixtureGateTests(SimpleTestCase):
 class ParsingTests(SimpleTestCase):
     def test_entries_run_from_marker_to_marker(self):
         entries = _entries(_month_body([1, 2, 3]))
-        self.assertEqual([(e.day, e.start, e.end) for e in entries], [(1, 0, 3), (2, 3, 6), (3, 6, 9)])
+        self.assertEqual(
+            [(e.day, e.start, e.end) for e in entries],
+            [(1, 0, 3), (2, 3, 6), (3, 6, 9)],
+        )
         self.assertEqual(entries[0].label, "January 1")
         self.assertEqual(entries[0].excerpt, "Text for day 1.")
 
@@ -92,17 +105,22 @@ class ParsingTests(SimpleTestCase):
 
     def test_a_korean_month_day_line_is_a_marker(self):
         body = "<p>1월 1일</p> <h3>성경의 첫 약속</h3> <p>x</p><p>1월 2일</p> <h3>승리</h3> <p>y</p>"
-        self.assertEqual([(e.day, e.label) for e in _entries(body, CHEQUE)], [(1, "1월 1일"), (2, "1월 2일")])
+        self.assertEqual(
+            [(e.day, e.label) for e in _entries(body, CHEQUE)],
+            [(1, "1월 1일"), (2, "1월 2일")],
+        )
         # Two loose numbers are still not a date.
         self.assertEqual(_entries("<p>1장 2절</p><p>x</p>", CHEQUE), [])
 
     def test_the_cheque_books_shape(self):
         body = (
-            "<p>Jan. 1</p> <h3>THE BIBLE'S FIRST PROMISE</h3> <p>\"And I will put enmity.\" Gen. 3:15</p>"
+            '<p>Jan. 1</p> <h3>THE BIBLE\'S FIRST PROMISE</h3> <p>"And I will put enmity." Gen. 3:15</p>'
             "<p>Jan. 2</p> <h3>FROM CONQUEST TO REST</h3> <p>Rest.</p>"
         )
         first = _entries(body, CHEQUE)[0]
-        self.assertEqual((first.label, first.heading), ("Jan. 1", "The Bible's First Promise"))
+        self.assertEqual(
+            (first.label, first.heading), ("Jan. 1", "The Bible's First Promise")
+        )
         self.assertEqual(first.excerpt, '"And I will put enmity." Gen. 3:15')
 
     def test_the_day_page_body_leaves_out_the_heading(self):
@@ -113,14 +131,24 @@ class ParsingTests(SimpleTestCase):
 
     def test_a_poems_line_breaks_are_spaces(self):
         body = "<h3>January 1</h3><p>Lord, what I once had done<br/>Had I been true</p>"
-        self.assertEqual(_entries(body)[0].excerpt, "Lord, what I once had done Had I been true")
+        self.assertEqual(
+            _entries(body)[0].excerpt, "Lord, what I once had done Had I been true"
+        )
 
     def test_a_bold_title_line_is_the_heading(self):
         body = "<h3>January 1</h3><p><b>MAKING A FRESH START</b></p><p>We can all start afresh!</p>"
         entry = _entries(body, DATED_BOOKS["our-daily-walk"])[0]
-        self.assertEqual((entry.heading, entry.excerpt), ("Making a Fresh Start", "We can all start afresh!"))
-        split = "<h3>January 1</h3><p><b>MAKING A</b> <b>FRESH START</b></p><p>Text.</p>"
-        self.assertEqual(_entries(split, DATED_BOOKS["our-daily-walk"])[0].heading, "Making a Fresh Start")
+        self.assertEqual(
+            (entry.heading, entry.excerpt),
+            ("Making a Fresh Start", "We can all start afresh!"),
+        )
+        split = (
+            "<h3>January 1</h3><p><b>MAKING A</b> <b>FRESH START</b></p><p>Text.</p>"
+        )
+        self.assertEqual(
+            _entries(split, DATED_BOOKS["our-daily-walk"])[0].heading,
+            "Making a Fresh Start",
+        )
         half = "<h3>January 1</h3><p><b>Lord,</b> keep me.</p>"
         self.assertEqual(_entries(half, DATED_BOOKS["our-daily-walk"])[0].heading, "")
         # Only where the book sets its titles that way: elsewhere a bold line
@@ -151,7 +179,13 @@ class _DatedBooks:
         super().setUp()
         self.author = Author.objects.create(slug="a-b-simpson", name="A. B. Simpson")
 
-    def book(self, slug="days-of-heaven-upon-earth", language="en", *, missing=frozenset({(2, 29)})):
+    def book(
+        self,
+        slug="days-of-heaven-upon-earth",
+        language="en",
+        *,
+        missing=frozenset({(2, 29)}),
+    ):
         book = Book.objects.create(
             author=self.author, slug=slug, language=language, title=f"{slug} {language}"
         )
@@ -161,9 +195,32 @@ class _DatedBooks:
                 book=book,
                 order=daily_readings.chapter_order(slug, month),
                 title=calendar.month_name[month],
-                body_html=_month_body(d for d in range(1, last + 1) if (month, d) not in missing),
+                body_html=_month_body(
+                    d for d in range(1, last + 1) if (month, d) not in missing
+                ),
             )
         return book
+
+
+@override_settings(
+    CACHES={
+        "default": {
+            "BACKEND": "django.core.cache.backends.locmem.LocMemCache",
+            "LOCATION": "month-index-test",
+        }
+    }
+)
+class MonthIndexQueryTests(_DatedBooks, TestCase):
+    def test_a_cold_year_reads_its_months_in_one_query(self):
+        """The whole year from one read of its twelve months, not one each
+        (OCHORUS-API-2); a warm index reads none."""
+        book = self.book()
+        version = ("test", 0)
+        with self.assertNumQueries(1):
+            year = daily_readings.year_entries(book, version)
+        self.assertEqual(len(year), 365)
+        with self.assertNumQueries(0):
+            daily_readings.year_entries(book, version)
 
 
 class DailyApiTests(_DatedBooks, TestCase):
@@ -172,7 +229,9 @@ class DailyApiTests(_DatedBooks, TestCase):
 
     def test_the_day_page(self):
         self.book()
-        res = self.client.get(self.DAY.format("days-of-heaven-upon-earth", "10-30", "en"))
+        res = self.client.get(
+            self.DAY.format("days-of-heaven-upon-earth", "10-30", "en")
+        )
         self.assertEqual(res.status_code, 200)
         data = res.json()
         self.assertEqual(data["book"]["slug"], "days-of-heaven-upon-earth")
@@ -183,7 +242,9 @@ class DailyApiTests(_DatedBooks, TestCase):
 
     def test_a_missing_day_is_the_day_before(self):
         self.book()
-        data = self.client.get(self.DAY.format("days-of-heaven-upon-earth", "02-29", "en")).json()
+        data = self.client.get(
+            self.DAY.format("days-of-heaven-upon-earth", "02-29", "en")
+        ).json()
         self.assertEqual((data["date"], data["requested"]), ("02-28", "02-29"))
         # Stepping runs from the date ASKED: from the shown 28th, "next" would
         # be the 29th again — a loop.
@@ -191,15 +252,21 @@ class DailyApiTests(_DatedBooks, TestCase):
 
     def test_the_walk_back_crosses_the_year(self):
         self.book(missing={(1, 1), (2, 29)})
-        data = self.client.get(self.DAY.format("days-of-heaven-upon-earth", "01-01", "en")).json()
+        data = self.client.get(
+            self.DAY.format("days-of-heaven-upon-earth", "01-01", "en")
+        ).json()
         self.assertEqual((data["date"], data["chapter"]), ("12-31", 12))
 
     def test_a_gap_longer_than_a_week_is_not_bridged(self):
         self.book(missing={(10, d) for d in range(1, 32)})
-        res = self.client.get(self.DAY.format("days-of-heaven-upon-earth", "10-30", "en"))
+        res = self.client.get(
+            self.DAY.format("days-of-heaven-upon-earth", "10-30", "en")
+        )
         self.assertEqual(res.status_code, 404)
         # Early in the month the week reaches back into the last one.
-        data = self.client.get(self.DAY.format("days-of-heaven-upon-earth", "10-03", "en")).json()
+        data = self.client.get(
+            self.DAY.format("days-of-heaven-upon-earth", "10-03", "en")
+        ).json()
         self.assertEqual(data["date"], "09-30")
         shelf = self.client.get(self.SHELF.format("10-30", "en")).json()
         self.assertEqual(shelf["readings"], [])
@@ -213,7 +280,10 @@ class DailyApiTests(_DatedBooks, TestCase):
         ]
         for slug, date, language in cases:
             with self.subTest(slug=slug, date=date, language=language):
-                self.assertEqual(self.client.get(self.DAY.format(slug, date, language)).status_code, 404)
+                self.assertEqual(
+                    self.client.get(self.DAY.format(slug, date, language)).status_code,
+                    404,
+                )
 
     def test_the_shelf_lists_this_languages_dated_books(self):
         self.book()
@@ -223,15 +293,23 @@ class DailyApiTests(_DatedBooks, TestCase):
         slugs = sorted(r["book"]["slug"] for r in data["readings"])
         self.assertEqual(slugs, ["days-of-heaven-upon-earth", "morning-by-morning"])
         first = data["readings"][0]
-        self.assertEqual((first["label"], first["excerpt"]), ("January 30", "Text for day 30."))
+        self.assertEqual(
+            (first["label"], first["excerpt"]), ("January 30", "Text for day 30.")
+        )
         self.assertNotIn("html", first)
 
     def test_the_book_detail_says_it_is_dated(self):
         self.book()
-        Book.objects.create(author=self.author, slug="the-fourfold-gospel", language="en", title="x")
+        Book.objects.create(
+            author=self.author, slug="the-fourfold-gospel", language="en", title="x"
+        )
         detail = "/api/library/books/{}/?language=en"
-        self.assertTrue(self.client.get(detail.format("days-of-heaven-upon-earth")).json()["daily"])
-        self.assertFalse(self.client.get(detail.format("the-fourfold-gospel")).json()["daily"])
+        self.assertTrue(
+            self.client.get(detail.format("days-of-heaven-upon-earth")).json()["daily"]
+        )
+        self.assertFalse(
+            self.client.get(detail.format("the-fourfold-gospel")).json()["daily"]
+        )
 
 
 class OwbVerseTests(_DatedBooks, TestCase):
@@ -251,7 +329,10 @@ class OwbVerseTests(_DatedBooks, TestCase):
 
     def test_the_spanish_shelf_carries_the_owb_verse(self):
         self.dated("en", '"I have set the Lord always before me" Ps. 16:8')
-        self.dated("es", "«A Jehová he puesto siempre delante de mí; no seré conmovido» Salmos 16:8")
+        self.dated(
+            "es",
+            "«A Jehová he puesto siempre delante de mí; no seré conmovido» Salmos 16:8",
+        )
         (reading,) = self.client.get(self.SHELF.format("es")).json()["readings"]
         self.assertTrue(reading["excerpt"].startswith("«A Jehová"))
         self.assertEqual(
@@ -285,8 +366,12 @@ class OwbVerseForTests(SimpleTestCase):
         return entry
 
     def test_a_one_chapter_book_is_cited_by_its_verse(self):
-        english = self.entry("“Now unto him that is able to keep you from falling” (Jude 24)")
-        spanish = self.entry("«Y a aquel que es poderoso para guardaros sin caída». (Judas 24)")
+        english = self.entry(
+            "“Now unto him that is able to keep you from falling” (Jude 24)"
+        )
+        spanish = self.entry(
+            "«Y a aquel que es poderoso para guardaros sin caída». (Judas 24)"
+        )
         self.assertTrue(daily_readings.owb_verse_for(english, spanish, "es"))
 
     def test_the_reference_is_read_from_the_whole_paragraph(self):
@@ -304,7 +389,9 @@ class OwbVerseForTests(SimpleTestCase):
         self.assertIsNone(daily_readings.owb_verse_for(english, luganda, "lg"))
 
     def test_an_entry_that_opens_on_prose_has_no_reference(self):
-        self.assertEqual(self.entry("He said it in 1850, “and meant it” too.").reference, "")
+        self.assertEqual(
+            self.entry("He said it in 1850, “and meant it” too.").reference, ""
+        )
 
 
 class DailyPlanTests(_DatedBooks, TestCase):
@@ -317,29 +404,40 @@ class DailyPlanTests(_DatedBooks, TestCase):
         call_command("seed_plans", verbosity=0)
 
     def test_every_devotional_plan_reads_a_dated_book(self):
-        self.assertEqual(sorted(b for _, b, *_ in DAILY_PLANS if b not in DATED_BOOKS), [])
+        self.assertEqual(
+            sorted(b for _, b, *_ in DAILY_PLANS if b not in DATED_BOOKS), []
+        )
 
     def test_an_entry_date_is_never_on_an_article_day(self):
         plan = Plan.objects.create(slug="p", language="en", title="P")
         with self.assertRaises(IntegrityError):
-            PlanDay.objects.create(plan=plan, day=1, article_slug="a", entry_date="01-01")
+            PlanDay.objects.create(
+                plan=plan, day=1, article_slug="a", entry_date="01-01"
+            )
 
     def test_the_seed_makes_a_day_per_entry_january_first_sorted_last(self):
-        older = Plan.objects.create(slug="older", language="en", title="Older", sort_order=40)
+        older = Plan.objects.create(
+            slug="older", language="en", title="Older", sort_order=40
+        )
         self.book()
         self.seed()
         plan = Plan.objects.get(slug="days-of-heaven-upon-earth-year", language="en")
         days = list(plan.days.all())
         self.assertEqual(len(days), 365)  # the fixture's year: no 29 February
         self.assertEqual(
-            [(d.day, d.chapter_order, d.entry_date) for d in (days[0], days[58], days[59])],
+            [
+                (d.day, d.chapter_order, d.entry_date)
+                for d in (days[0], days[58], days[59])
+            ],
             [(1, 1, "01-01"), (59, 2, "02-28"), (60, 3, "03-01")],
         )
         # In the devotionals' own band at the foot of the shelf.
         self.assertGreater(plan.sort_order, older.sort_order)
         self.assertEqual(plan.sort_order, DAILY_SORT_BASE)  # first of DAILY_PLANS
         self.seed()  # idempotent
-        self.assertEqual(Plan.objects.filter(slug="days-of-heaven-upon-earth-year").count(), 1)
+        self.assertEqual(
+            Plan.objects.filter(slug="days-of-heaven-upon-earth-year").count(), 1
+        )
 
     def test_a_day_reads_its_entry_not_the_month(self):
         self.book()
@@ -360,7 +458,8 @@ class DailyPlanTests(_DatedBooks, TestCase):
         self.assertEqual(self.client.get(detail).json()["daily_plan"], "")
         self.seed()
         self.assertEqual(
-            self.client.get(detail).json()["daily_plan"], "days-of-heaven-upon-earth-year"
+            self.client.get(detail).json()["daily_plan"],
+            "days-of-heaven-upon-earth-year",
         )
 
     def test_the_reminder_email_links_the_day_page(self):
