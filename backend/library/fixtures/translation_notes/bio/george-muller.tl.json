@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "george-muller",
+ "language": "tl",
+ "job_issue": 12484,
+ "note": [
+  "Müller's funeral text for Mary, Psalm 119:68 (KJV “Thou art good, and doest good”), is quoted in OWB-tl's words, “Mabuti Ka, at nagdudulot Ka ng mabuti”; the book is cited by OWB-tl's name, Awit."
+ ],
+ "references": [
+  {
+   "reference": "Psalm 119:68a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
