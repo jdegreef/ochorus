@@ -39538,6 +39538,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/judges": {
+			"ground": "ec2d870e8f1773701a3c579a396789715180d9f3940657980e061a1ecfe8ff50",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "cbea59d01222732f46252bfc57fde81580311f4263e32ea6ac8983652b225df6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/key-teachings-of-a-b-simpson": {
 			"ground": "e9334223c6ea230598f1c68a76d906ea8821135dd4bf9b4e8493767d933a44f0",
 			"style": "originals",
