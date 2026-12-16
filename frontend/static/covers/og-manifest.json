@@ -69646,6 +69646,21 @@
 				496
 			]
 		},
+		"vi/colossians": {
+			"ground": "f20f0db562e12d248fe61dccc3732a34efe30197ecf5040e7d4a0d19b77d8f5e",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/confessions": {
 			"ground": "aaf976f27cb642df82eb5eca3b8cf5a0fedfe1f87426f0bccd74c565e4bd60c7",
 			"style": "inscriptional",
