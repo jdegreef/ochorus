@@ -1,0 +1,147 @@
+{
+ "kind": "sermon",
+ "slug": "christs-boundless-compassion",
+ "language": "tl",
+ "job_issue": 12420,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Matthew 14:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0
+  },
+  {
+   "reference": "Matthew 12:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "Matthew 8:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5
+  },
+  {
+   "reference": "Matthew 8:3",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "OWB’s words with the speech tag dropped (“Ibig ko,” sabi Niya. “Luminis ka!”), joined as Moody quotes it."
+  },
+  {
+   "reference": "Luke 7:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "Mark 4:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Luke 19:10",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Moody's allusion runs across a heading (“to seek and to save / THAT WHICH WAS LOST”), so the verse is paraphrased to fit."
+  },
+  {
+   "reference": "John 8:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "Luke 15:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 17
+  },
+  {
+   "reference": "Luke 15:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "Matthew 23:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 23
+  },
+  {
+   "reference": "Luke 22:62",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 26
+  },
+  {
+   "reference": "Acts 9:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 28
+  },
+  {
+   "reference": "Acts 9:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 28
+  },
+  {
+   "reference": "Acts 26:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 28
+  },
+  {
+   "reference": "Acts 9:6",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Moody quotes the KJV/TR addition “Lord, what wilt thou have me to do?”, which OWB’s Acts 9:6 does not carry."
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 31
+  },
+  {
+   "reference": "Revelation 5:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 32
+  },
+  {
+   "reference": "Song of Solomon 5:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 32
+  },
+  {
+   "reference": "Song of Solomon 5:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 32
+  },
+  {
+   "reference": "John 14:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 34
+  },
+  {
+   "reference": "John 11:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 41
+  },
+  {
+   "reference": "Luke 7:50",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 41
+  }
+ ]
+}

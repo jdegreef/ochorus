@@ -1,0 +1,378 @@
+{
+ "kind": "sermon",
+ "slug": "catholic-spirit",
+ "language": "tl",
+ "job_issue": 12409,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "2 Kings 10:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0
+  },
+  {
+   "reference": "James 2:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Matthew 5:43",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Matthew 5:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1,
+   "why": "OWB lacks the KJV clauses Wesley quotes (bless them that curse you, do good to them that hate you, despitefully use you); followed OWB."
+  },
+  {
+   "reference": "Matthew 5:45",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Psalm 16:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "John 13:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "John 13:35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 3:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 4:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 4:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 4:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 4:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 3:23",
+   "status": "self_rendered",
+   "block_index": 3,
+   "why": "Fragment recast into Wesley's question."
+  },
+  {
+   "reference": "Jeremiah 35:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "Jeremiah 35:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "Jeremiah 35:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "Jeremiah 35:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "Jeremiah 35:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "2 Kings 9:20",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "OWB's phrase recast as an infinitive for Wesley's sentence."
+  },
+  {
+   "reference": "1 Corinthians 13:9",
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "Allusion (“know in part”) woven into Wesley's sentence."
+  },
+  {
+   "reference": "Acts 3:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "2 Kings 10:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "2 Kings 10:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "Acts 24:16",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "Paul's first-person words recast for “men who desire to have a conscience void of offence”; again re-personed in §16."
+  },
+  {
+   "reference": "1 Corinthians 1:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "John 4:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "Romans 14:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 16
+  },
+  {
+   "reference": "Amos 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 17,
+   "why": "Wesley quotes it as a statement; OWB's question form is kept."
+  },
+  {
+   "reference": "Hebrews 1:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "2 Corinthians 5:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Romans 9:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "Romans 10:3",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "Re-personed into Wesley's second-person question."
+  },
+  {
+   "reference": "Philippians 3:9",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "Re-personed into Wesley's second-person question."
+  },
+  {
+   "reference": "1 Timothy 6:12",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "Recast as a participle in Wesley's question."
+  },
+  {
+   "reference": "Galatians 5:6",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Wesley's own gloss of the Greek energoumene di agapes."
+  },
+  {
+   "reference": "Mark 12:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22,
+   "why": "OWB order (heart, soul, mind, strength) kept over Wesley's."
+  },
+  {
+   "reference": "Luke 1:46",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Mary's words re-personed to “thy soul … thy spirit”."
+  },
+  {
+   "reference": "1 Thessalonians 5:18",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Fragment recast."
+  },
+  {
+   "reference": "Psalm 147:1",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Wesley quotes the Prayer Book psalter (“a joyful and pleasant thing to be thankful”), which OWB's wording does not carry."
+  },
+  {
+   "reference": "Galatians 6:14",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Re-personed."
+  },
+  {
+   "reference": "Colossians 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22
+  },
+  {
+   "reference": "John 6:38",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Re-personed to the hearer."
+  },
+  {
+   "reference": "Colossians 3:17",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Re-personed to the hearer."
+  },
+  {
+   "reference": "Psalm 2:11",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "Wesley's Prayer Book wording (“rejoice unto him with reverence”)."
+  },
+  {
+   "reference": "Psalm 119:104",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "Re-personed; Wesley's “all evil ways” kept."
+  },
+  {
+   "reference": "Luke 6:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 25
+  },
+  {
+   "reference": "Romans 9:3",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "Fragment in Wesley's question."
+  },
+  {
+   "reference": "Luke 6:28",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "OWB's words recast as gerunds."
+  },
+  {
+   "reference": "Galatians 6:10",
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "Recast into Wesley's question."
+  },
+  {
+   "reference": "Proverbs 18:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29
+  },
+  {
+   "reference": "1 Corinthians 13:4",
+   "status": "self_rendered",
+   "block_index": 30,
+   "why": "Wesley glosses the KJV wording of 1 Cor 13:4–7 (thinketh no evil, covereth/believeth/hopeth all things) phrase by phrase; kept his sense."
+  },
+  {
+   "reference": "1 Thessalonians 5:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 31
+  },
+  {
+   "reference": "Hebrews 10:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 32
+  },
+  {
+   "reference": "Psalm 141:5",
+   "status": "self_rendered",
+   "block_index": 32,
+   "why": "Wesley's Prayer Book wording (“smite me friendly, and reprove me”)."
+  },
+  {
+   "reference": "1 John 3:18",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "Applied to Wesley's request."
+  },
+  {
+   "reference": "Ephesians 4:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 37
+  },
+  {
+   "reference": "Luke 9:55",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "The KJV/TR addition (“ye know not what manner of spirit ye are of”) is not in OWB."
+  },
+  {
+   "reference": "2 Corinthians 12:15",
+   "status": "self_rendered",
+   "block_index": 41,
+   "why": "Re-personed to the third person."
+  },
+  {
+   "reference": "Jude 1:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 42
+  }
+ ]
+}
