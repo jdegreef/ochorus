@@ -32664,6 +32664,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ja/2-corinthians": {
+			"ground": "2f9d634590ffdcdb36725c75f98e34be495f12c939e8b011abac825ba4271426",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "04f926a705b2ab791c9154ba5d92a851d58836c94c9cff41c12f1fb892ad3a94",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/a-call-to-the-unconverted": {
 			"ground": "5b5c3750cd740effd59b26d252b2226648bfdb0fb4776b112a4657e2ddeccc09",
 			"style": "press",
