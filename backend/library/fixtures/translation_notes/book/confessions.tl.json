@@ -3,7 +3,7 @@
  "slug": "confessions",
  "language": "tl",
  "job_issue": 12366,
- "pull_request": null,
+ "pull_request": 12719,
  "note": [
   "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work. A `mined` row is a quotation whose words are exact OWB-tl; a `self_rendered` row is a verse Augustine weaves into his prayer, re-persons, or argues from in his Latin wording (rendered in English by Pusey), rendered by the translator.",
   "Augustine almost never cites chapter and verse: he threads Scripture through his own sentences, turned into the first or second person and addressed to God. Those echoes cannot be quoted verbatim without breaking his syntax, so most rows are self_rendered; where he quotes a passage as speech and OWB-tl fits, it is quoted exactly (e.g. Matthew 3:2, Romans 13:11-12, Philippians 4:11-16, 1 Corinthians 2:11-12, 2 Timothy 4:16).",
