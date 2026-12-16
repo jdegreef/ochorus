@@ -3,7 +3,7 @@
  "slug": "religious-experience-and-journal",
  "language": "tl",
  "job_issue": 12375,
- "pull_request": null,
+ "pull_request": 12714,
  "note": [
   "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work (from its launch, 2026-12-16). A `mined` row is a quotation whose words are exact OWB-tl; a `self_rendered` row is a verse the author adapts, re-persons or argues from the KJV wording, rendered by the translator. Most of this book's self_rendered rows are Jarena Lee's loose allusions worked into her own sentences (first person, compressed, or blended from two verses), which an OWB quotation would not fit. Where OWB's wording differs from the KJV the author quotes, the translation follows OWB.",
   "1 Samuel 15:22 as Lee uses it (`a good conscience` / `a humble heart` / `an humble cry` is better than sacrifice) is her own adaptation, so it is self_rendered each time.",
