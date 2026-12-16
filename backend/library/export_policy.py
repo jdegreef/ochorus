@@ -892,6 +892,7 @@ EXPORT_PILOT = frozenset({
     ("colossians", "vi"),
     ("1-thessalonians", "vi"),
     ("2-thessalonians", "vi"),
+    ("titus", "vi"),
     # The Ukrainian Bible: OWB's Ukrainian Balanced text
     # (build_owb_book --language uk), the books added after the first Gospels.
     ("gospel-of-mark", "uk"),
