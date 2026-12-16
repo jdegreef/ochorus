@@ -71003,6 +71003,21 @@
 				494
 			]
 		},
+		"vi/lamentations": {
+			"ground": "748faf1192525479c6136d3b756e64a89d9b8c0962806ef941b0910dab6bd21b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/leviticus": {
 			"ground": "7e7491c180e0732253f6783c9dbf1b0fb93c69df4b0f66f9a3cc2c9d2e7ff784",
 			"style": "devotional",
