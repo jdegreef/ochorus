@@ -2575,6 +2575,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # fa
             ('<p>در این روایت دلنشین نمونهٔ دیگری می‌ب',
              '<blockquote><em>«همهٔ آنچه را ... کرده‌ای شنیده‌ام: اینکه پدر و مادر و سرزمین زادگاهت را ترک کردی و نزد قومی آمدی که پیش‌تر هرگز نمی‌شناختی. خداوند تو را برای آنچه کرده‌ای پاداش دهد. مزد کامل خود را از خداوند، خدای اسرائیل، بیابی که زیر بال‌هایش پناه آورده‌ای» (روت 2:11-12).</em></blockquote>'),
+            # tl
+            ("<p>Sa kawili-wiling salaysay na ito",
+             '<blockquote><em>“Narinig ko ang buong salaysay ng ginawa mo … kung paano mo iniwan ang iyong ama at ina at ang lupaing sinilangan mo, at pumarito ka sa isang bayang hindi mo pa nakikilala kailanman. Gantihan ka nawa ng PANGINOON sa iyong ginawa. Tanggapin mo nawa ang buo mong gantimpala mula sa PANGINOON, ang Diyos ng Israel, na sa ilalim ng Kaniyang mga pakpak ay pumarito ka upang manganlong” (Ruth 2:11, 12).</em></blockquote>'),
         ],
     },
     "self-denial-versus-self-assertion": {
