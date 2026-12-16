@@ -64567,6 +64567,38 @@
 				518
 			]
 		},
+		"tl/the-christians-secret-of-a-happy-life-4": {
+			"ground": "51ac1e508c453c3e8d51a939d2be7368735e725d9ed31f4db2fa74bef345e779",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[124, 254, 476, 336],
+					[78, 326, 522, 408],
+					[91, 398, 509, 480]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				259,
+				536
+			]
+		},
 		"tl/the-god-of-all-comfort": {
 			"ground": "ab96da0752c44139fbd6a410cc44cf91691d891e7a690630dea6fbcd37ee0517",
 			"style": "devotional",
