@@ -3,240 +3,343 @@
  "slug": "consolation-in-the-furnace",
  "language": "ar",
  "job_issue": 8822,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
    "reference": "Daniel 3:25",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Timothy 6:6",
-   "status": "self_rendered"
+   "status": "mined",
+   "block_index": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 6:33",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 3,
+   "why": "Re-personed: Spurgeon speaks of 'those who seek first …'; OWB has the command 'فاسعوا قبل كلّ شيء إلى الملكوت وإلى برّه، وهذه كلّها ستُعطى لكم أيضًا', kept in its words but in the third person."
   },
   {
    "reference": "Luke 12:15",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 3,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Proverbs 15:17",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Mark 8:36",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 57:20",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Acts 14:22",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 15:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 15:19",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Hebrews 1:7",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "2 Timothy 3:12",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Matthew 10:24",
-   "status": "self_rendered"
+   "status": "mined",
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Ezra 4:15",
-   "status": "self_rendered"
+   "reference": "Ezra 4:19",
+   "status": "mined",
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalms 103:6",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 12,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Ecclesiastes 7:7",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Ephesians 2:2",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Psalms 73:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Revelation 12:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Peter 5:8",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Psalms 139:22",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Psalms 88:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalms 127:1",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Jeremiah 48:11",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Re-personed: said of Moab in OWB ('هادئًا على عكره، لم يُسكب قطّ من جرّة إلى جرّة'); Spurgeon turns it on his hearers, so the words are OWB's in the second person plural."
   },
   {
    "reference": "Psalms 12:6",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Lamentations 3:1",
-   "status": "self_rendered"
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Lamentations 3:15-16",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "Re-personed: OWB speaks of God in the third person ('سقاني الأفسنتين حتى ارتويت. جعلني أكسر أسناني على الحصى'); Spurgeon's sufferers address Him ('You have filled me')."
   },
   {
    "reference": "Psalms 47:4",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Re-personed: OWB has 'اختار لنا ميراثنا'; Spurgeon, 'with David', prays 'You shall choose my inheritance for me'."
   },
   {
    "reference": "1 Samuel 3:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Daniel 3:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Daniel 3:25a",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Corinthians 12:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Luke 12:19",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalms 84:2",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
+  },
+  {
+   "reference": "Daniel 3:25a",
+   "status": "mined",
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Genesis 5:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Galatians 5:25",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 40,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Genesis 32:31",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 41,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Judges 5:18",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 42,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Matthew 17:4",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 44,
+   "why": "Spurgeon puts Peter's words in the three young men's mouths and extends them to the furnace; OWB's opening 'يا ربّ، ما أطيب أن نكون هنا!' is kept, the rest is the preacher's."
+  },
+  {
+   "reference": "Daniel 3:25",
+   "status": "mined",
+   "block_index": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Revelation 7:13",
-   "status": "self_rendered"
+   "status": "mined",
+   "block_index": 48,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Acts 9:5",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 49,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Daniel 3:25b",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Song of Solomon 2:4",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 54,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Song of Solomon 1:2",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 54,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Song of Solomon 2:16",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 54,
+   "why": "Spurgeon gives the bride's words to Christ ('I am yours and you are Mine'); OWB has 'حبيبي لي، وأنا له'."
   },
   {
    "reference": "2 Samuel 23:15",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 55,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Isaiah 33:14",
-   "status": "self_rendered"
-  },
-  {
-   "reference": "Hebrews 12:29",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 56,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Hebrews 12:29",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 56,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hebrews 12:29",
+   "status": "mined",
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Malachi 4:1",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 57,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Psalms 50:22",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 57,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Hebrews 4:12",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 57,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Mark 9:44",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 59,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Matthew 10:28",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 59,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   }
  ]
 }
