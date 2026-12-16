@@ -309,6 +309,34 @@ describe('images', () => {
 	});
 });
 
+describe('library API', () => {
+	const CHAPTER = '/api/library/books/humility/chapters/3/?language=en';
+
+	it('offline, with nothing cached, answers an error rather than nothing', async () => {
+		// A null answer is itself an error in the browser ("Returned response is
+		// null", Sentry OCHORUS-WEB-6/-7/-8) instead of a plain network failure
+		// the page's API layer retries and reports as offline.
+		fetchMock.mockRejectedValue(new TypeError('offline'));
+		const res = await dispatch(CHAPTER).response!;
+		expect(res).toBeInstanceOf(Response);
+		expect(res.type).toBe('error');
+	});
+
+	it('offline, answers the copy kept when it was last read', async () => {
+		await fakeCache('ochorus-cache-v2').put(CHAPTER, new BasicResponse('kept'));
+		fetchMock.mockRejectedValue(new TypeError('offline'));
+		expect(await (await dispatch(CHAPTER).response!).text()).toBe('kept');
+	});
+
+	it('online, answers the network and keeps a copy', async () => {
+		fetchMock.mockResolvedValue(new BasicResponse('fresh'));
+		const { response, settled } = dispatch(CHAPTER);
+		expect(await (await response!).text()).toBe('fresh');
+		await settled();
+		expect(names('ochorus-cache-v2')).toContain(abs(CHAPTER));
+	});
+});
+
 describe('activate', () => {
 	it('drops old versions, keeps the durable caches, enables navigation preload', async () => {
 		for (const n of [

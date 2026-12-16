@@ -223,6 +223,13 @@ class OfflineBooks {
 			});
 			this.#save(list);
 			return true;
+		} catch {
+			// Storage refused: a private window or blocked site data, where
+			// `caches` exists but `open` throws a SecurityError (Sentry
+			// OCHORUS-WEB-12). A download that can't be stored has failed; the
+			// callers show that from `false`, and BookDownloadMenu doesn't await,
+			// so a throw was an unhandled rejection.
+			return false;
 		} finally {
 			this.active = null;
 		}
