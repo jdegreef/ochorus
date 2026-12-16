@@ -35207,6 +35207,21 @@
 				389
 			]
 		},
+		"ja/song-of-songs": {
+			"ground": "a39395cac83035685a913c9441875d7c02b0ac59c0b26d662e6f74009920e55b",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "620e8e5a8d70a5b059478fad4f91b8bb6a4873aaf7b6dd082a59f8fd520c46cd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/spurgeon-on-prayer": {
 			"ground": "eb29ba07d91c210aa0d6f09cbbf62c514e1a009a472ed2d954b29c4c9b49105e",
 			"style": "revival",
