@@ -26933,6 +26933,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/psalms": {
+			"ground": "ff9dc5efe803e85c04e360a6b615a654b704fab216cba54ee548660929f716ac",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/purity-of-heart": {
 			"ground": "96a88b5ae6d64a41e90c10ad14c14e7539562b2bc68bc15f2d4e2f6d7710e3a4",
 			"style": "revival",

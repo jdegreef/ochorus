@@ -929,6 +929,7 @@ EXPORT_PILOT = frozenset({
     ("nehemiah", "hi"),
     ("esther", "hi"),
     ("job", "hi"),
+    ("psalms", "hi"),
 })
 
 
