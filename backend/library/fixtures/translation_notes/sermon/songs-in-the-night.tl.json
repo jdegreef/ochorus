@@ -1,0 +1,187 @@
+{
+ "kind": "sermon",
+ "slug": "songs-in-the-night",
+ "language": "tl",
+ "job_issue": 12402,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Job 35:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "OWB's verse runs on into verse 11 with a comma; the question mark closes the quotation here."
+  },
+  {
+   "reference": "Psalm 121:1-2",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "An allusion in Spurgeon's own words."
+  },
+  {
+   "reference": "Psalm 91:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "Psalm 91:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "Psalm 103:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9
+  },
+  {
+   "reference": "Habakkuk 3:17-18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9,
+   "why": "Spurgeon quotes the opening of 3:17 and 3:18; OWB's words are used for both."
+  },
+  {
+   "reference": "Exodus 15:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9
+  },
+  {
+   "reference": "Psalm 58:4-5",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Spurgeon's allusion, adapted."
+  },
+  {
+   "reference": "Psalm 102:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Job 19:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 17
+  },
+  {
+   "reference": "Psalm 77:10",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "OWB renders the verse as a lament (“ang kanang kamay ng Kataas-taasan ay hindi na gaya ng dati”); Spurgeon's point needs the KJV's “I will remember the years of the right hand of the most High”, so his wording is kept."
+  },
+  {
+   "reference": "Proverbs 3:17",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "An allusion."
+  },
+  {
+   "reference": "Micah 2:13",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "Spurgeon puts the KJV's “the breaker” into Christ's mouth; OWB's “ang nagbubukas ng daan” supplies the word."
+  },
+  {
+   "reference": "Psalm 42:6",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "An allusion; OWB's “Bundok Mizar” is used for the place."
+  },
+  {
+   "reference": "1 Kings 20:31-32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 25,
+   "why": "Quoted from OWB inside Spurgeon's quotation; OWB names Ahab where Spurgeon has “the king”, and the inner speech marks are dropped to keep one level of quotation."
+  },
+  {
+   "reference": "Isaiah 55:1",
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "An allusion."
+  },
+  {
+   "reference": "Lamentations 3:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Psalm 103:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Revelation 11:15",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "OWB's words broken up and negated in Spurgeon's sentence."
+  },
+  {
+   "reference": "Revelation 19:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29
+  },
+  {
+   "reference": "Malachi 4:2",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "OWB's “sa mga pakpak nito” re-personed to Christ."
+  },
+  {
+   "reference": "Revelation 22:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29
+  },
+  {
+   "reference": "Job 13:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 34
+  },
+  {
+   "reference": "Psalm 23:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 42,
+   "why": "Bunyan's pilgrim sings the KJV's “valley of the shadow of death”; OWB's wording is used."
+  },
+  {
+   "reference": "Acts 13:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 43
+  },
+  {
+   "reference": "John 8:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 46
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 47
+  },
+  {
+   "reference": "Mark 16:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 47
+  },
+  {
+   "reference": "Hebrews 7:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 50
+  }
+ ]
+}
