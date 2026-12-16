@@ -40860,6 +40860,21 @@
 				547
 			]
 		},
+		"ko/ruth": {
+			"ground": "44ae1676668b9095e3e69b645f77cb2031c71b41a1f45dd40f062a7037179aae",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1b21c99e012057f70e1391dbd5e9a6d37336008c488d6d122adc957eff5ba3ca",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/samuel-ajayi-crowther-a-life-children": {
 			"ground": "f369c5456acdd737a7c9defc487d2af6042aee01fcd4aa5980126cfcb6843a65",
 			"style": "young",
