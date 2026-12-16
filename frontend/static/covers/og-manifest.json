@@ -61403,6 +61403,21 @@
 				548
 			]
 		},
+		"tl/on-the-incarnation": {
+			"ground": "d1e3e3085cdc31393b613e9df75e6f784716c0bd46c08873729523ab63a867bb",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/pilgrims-progress-children": {
 			"ground": "07d9f1f80f316c2a3830d3bbe1b71f0105436912e0883170f0a3db5fe0673765",
 			"style": "young",
@@ -61618,6 +61633,68 @@
 			"middle": [
 				290,
 				504
+			]
+		},
+		"tl/the-pursuit-of-god": {
+			"ground": "0ca10c851d3370213629f04662dbe56622b98b442caba1592757290069e21929",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[193, 102, 407, 131]
+				],
+				"title": [
+					[65, 223, 535, 305],
+					[184, 294, 416, 376]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				427
+			]
+		},
+		"tl/the-secret-of-guidance": {
+			"ground": "811c661cea3917cb943a208c1f0b79baac7d15148447ea2958118093e07326b9",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[151, 284, 449, 372],
+					[131, 361, 469, 449]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				505
 			]
 		},
 		"tl/tukutendereza": {
