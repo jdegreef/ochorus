@@ -33985,6 +33985,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/hosea": {
+			"ground": "b3a4439f2ae9a1f81f14dfef1948a3fb22316df961ee99796025c8a846564f10",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "9da3907eeabe22e29148f4b1edacc9d8bc2a6f96b015b36c464d5385e6556787",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/how-i-became-a-christian": {
 			"ground": "14222ce6cd946cc84237b9d7bbb16799a042a80a6f363616ea19b7a2896575fd",
 			"style": "revival",
