@@ -118,7 +118,8 @@ export const OG_LOCALES: Record<string, string> = {
 	ru: 'ru_RU',
 	zh: 'zh_CN',
 	id: 'id_ID',
-	fa: 'fa_IR'
+	fa: 'fa_IR',
+	tl: 'tl_PH'
 };
 
 export interface Hreflang {

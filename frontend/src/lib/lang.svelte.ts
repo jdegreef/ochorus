@@ -54,7 +54,8 @@ export const LOCALE_NAMES: Record<string, string> = {
 	ru: 'Русский',
 	zh: '简体中文',
 	id: 'Bahasa Indonesia',
-	fa: 'فارسی'
+	fa: 'فارسی',
+	tl: 'Tagalog'
 };
 
 /** The registry's autonym if it has one, else the map above, else the code. */

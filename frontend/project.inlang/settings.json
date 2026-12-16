@@ -18,7 +18,8 @@
     "ru",
     "zh",
     "id",
-    "fa"
+    "fa",
+    "tl"
   ],
   "modules": [
     "./local-plugins/plugin-message-format.js"
