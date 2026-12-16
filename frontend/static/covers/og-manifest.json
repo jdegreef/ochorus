@@ -34927,6 +34927,21 @@
 				547
 			]
 		},
+		"ja/ruth": {
+			"ground": "32237f64afcc54f79b93f354387386b5f99d26059db5de05aaa49df114c85360",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "48bd2d8e8c5c814cd93c8aa51952deb4e44c2784fe8867df4bc0a23093db2927",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/school-of-prayer": {
 			"ground": "615822508f29c2a4c1bdf8369381f8583ae36aad390f4a4048cd2f9ab5cdd1c1",
 			"style": "devotional",
