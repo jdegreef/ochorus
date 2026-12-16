@@ -33685,6 +33685,21 @@
 				599
 			]
 		},
+		"ja/hebrews": {
+			"ground": "daf3fb3a5f708eb90e5ca1eca1c4b92a06dc588d51f92f7e39d40bc8e66acb88",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "ba1ceaf0b25f40a9fcce3701862324568511f7ce5d745234b5590b18fc1a6558",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/holy-in-christ": {
 			"ground": "7aebcb7b74921ad433b212e21f70fd95c6041a19d7e37cb5c2eb7bb79516b402",
 			"style": "devotional",
