@@ -1,0 +1,296 @@
+{
+ "kind": "sermon",
+ "slug": "the-possibilities-of-faith",
+ "language": "ar",
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
+ "references": [
+  {
+   "reference": "Mark 9:23",
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "Simpson's text and section III read Mark 9:23 as 'If thou canst, believe' (KJV), and he builds the 'possibility of faith' on that 'believe'; OWB has «“إن كنت تقدر”!» with no 'believe', so his first clause stays and the promise that follows is OWB's «كلّ شيء ممكن لمن يؤمن»."
+  },
+  {
+   "reference": "Matthew 19:26",
+   "status": "mined",
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 9:23",
+   "status": "mined",
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 3:36",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 22:17",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 26:18",
+   "status": "mined",
+   "block_index": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 15:9",
+   "status": "mined",
+   "block_index": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 22:11",
+   "status": "mined",
+   "block_index": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "James 5:15",
+   "status": "mined",
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "James 1:7",
+   "status": "mined",
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 9:29",
+   "status": "mined",
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 15:28",
+   "status": "mined",
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 6:8",
+   "status": "self_rendered",
+   "block_index": 5,
+   "why": "Simpson's point is that Stephen's power was his faith: 'full of faith and power' (KJV Acts 6:8). OWB reads «ممتلئًا نعمة وقوة», so the preacher's wording stays."
+  },
+  {
+   "reference": "Acts 11:24",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 4:13",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Zechariah 4:6",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Daniel 6:23",
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 21:22",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 11:24",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Peter 1:8",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "Simpson has the reader say it ('Though now we see Him not, yet believing we rejoice'), so OWB's 'you' is re-personed to 'we'; otherwise OWB's words."
+  },
+  {
+   "reference": "Isaiah 25:9",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 19:7",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 20:24",
+   "status": "mined",
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 3:27",
+   "status": "mined",
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 19:26",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 9:23",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Philippians 4:13",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 9:23",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 9:23",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Simpson's text and section III read Mark 9:23 as 'If thou canst, believe' (KJV), and he builds the 'possibility of faith' on that 'believe'; OWB has «“إن كنت تقدر”!» with no 'believe', so his first clause stays and the promise that follows is OWB's «كلّ شيء ممكن لمن يؤمن»."
+  },
+  {
+   "reference": "Galatians 1:4",
+   "status": "mined",
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hebrews 3:12",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 3:5",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 5:44",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Proverbs 3:5",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "Simpson re-persons Prov 3:5 ('trust the Lord with all our heart … lean not to our own understanding'); kept in OWB's words («ثق بالرب من كل قلبك، ولا تعتمد على بصيرتك أنت») turned to 'we'."
+  },
+  {
+   "reference": "Habakkuk 2:4",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Simpson contrasts pride with trust and argues from 'the just shall live by faith' (KJV). OWB's first half is used; its «فيحيا بأمانته» ('by his faithfulness') would drop his 'faith', so «فبإيمانه يحيا» stays."
+  },
+  {
+   "reference": "2 Chronicles 14:11",
+   "status": "mined",
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 15:28",
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 11:22",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "Simpson's 'the faith of God' (Mark 11:22 margin), on which his close is built; OWB reads «آمنوا بالله»."
+  },
+  {
+   "reference": "Mark 11:22",
+   "status": "self_rendered",
+   "block_index": 34,
+   "why": "Simpson's 'Have the faith of God' (Mark 11:22 margin) carries his argument that faith itself is God's; OWB reads «آمنوا بالله», so his wording stays."
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "self_rendered",
+   "block_index": 34,
+   "why": "Simpson's 'I live by the faith of the Son of God' (KJV) is his proof that the faith is Christ's own; OWB reads «بالإيمان بابن الله», so his wording stays."
+  },
+  {
+   "reference": "Mark 9:23",
+   "status": "self_rendered",
+   "block_index": 35,
+   "why": "Simpson's text and section III read Mark 9:23 as 'If thou canst, believe' (KJV), and he builds the 'possibility of faith' on that 'believe'; OWB has «“إن كنت تقدر”!» with no 'believe', so his first clause stays and the promise that follows is OWB's «كلّ شيء ممكن لمن يؤمن»."
+  },
+  {
+   "reference": "Mark 9:24",
+   "status": "self_rendered",
+   "block_index": 35,
+   "why": "Simpson's own prayer on Mark 9:24 ('Lord, I believe, nay, not I, but Thou! Help Thou my unbelief'); the verse's words are now OWB's («أنا أؤمن! ساعدني في عدم إيماني!»)."
+  },
+  {
+   "reference": "Revelation 11:15",
+   "status": "mined",
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 19:6",
+   "status": "mined",
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 9:23",
+   "status": "mined",
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  }
+ ]
+}
