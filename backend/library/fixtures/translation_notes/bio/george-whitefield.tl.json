@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "george-whitefield",
+ "language": "tl",
+ "job_issue": 12506,
+ "note": [
+  "John 3:7b, Whitefield's watchword 'you must be born again', is quoted verbatim from OWB-tl: 'Kailangang ipanganak kayong lahat mula sa itaas.' OWB renders the Greek anothen as 'from above' (mula sa itaas) where the KJV has 'again'; OWB is followed, and the closing paragraph echoes it. Whitefield's own sentences that borrow Scripture inside them — 'joy unspeakable and full of glory' (1 Peter 1:8), 'if I thus pleased men, I should not be the servant of Christ' (Galatians 1:10), 'came not to call the righteous, but sinners, to repentance' (Luke 5:32) — are translated as his words, not quoted as verses, and are not recorded as mined references."
+ ],
+ "references": [
+  {
+   "reference": "John 3:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
