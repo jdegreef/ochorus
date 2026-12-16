@@ -180,13 +180,54 @@ class WhoTests(TestCase):
         _read_on(profile, oldest - timedelta(days=6))  # Monday of the first quiet week
         self.assertFalse(recap.stopped(profile))
 
-    def test_fewer_than_four_recaps_never_stop(self):
+    def test_fewer_than_four_recaps_do_not_stop_an_active_reader(self):
         profile = _reader(age_days=60)
         for i in range(1, recap.STOP_AFTER):
             _recap_sent(
                 profile, SUNDAY - timedelta(days=7 * i), at=NOW - timedelta(days=7 * i)
             )
-        self.assertFalse(recap.stopped(profile))
+        _read_on(profile, SUNDAY - timedelta(days=20))
+        self.assertFalse(recap.stopped(profile, NOW))
+
+    def test_a_reader_already_quiet_four_weeks_gets_none(self):
+        # A long-dormant account the day email is switched on: no recap has
+        # gone out yet, and none should.
+        profile = _reader(age_days=200)
+        _read_on(profile, SUNDAY - timedelta(weeks=recap.STOP_AFTER, days=1))
+        self.assertTrue(recap.stopped(profile, NOW))
+        # Reading again starts it...
+        ReadingDay.objects.create(profile=profile, day=SUNDAY - timedelta(days=3))
+        self.assertFalse(recap.stopped(profile, NOW))
+
+    def test_a_dormant_reader_who_opens_an_email_gets_it_again(self):
+        profile = _reader(age_days=200)
+        welcome = _sent_email(profile, "welcome")
+        EmailEvent.objects.create(
+            message=welcome, type=EventType.OPENED, occurred_at=NOW - timedelta(days=2)
+        )
+        self.assertFalse(recap.stopped(profile, NOW))
+
+    def test_a_dormant_reader_opening_a_test_does_not_count(self):
+        profile = _reader(age_days=200)
+        test = _sent_email(profile, "welcome")
+        EmailMessage.objects.filter(pk=test.pk).update(is_test=True)
+        EmailEvent.objects.create(
+            message=test, type=EventType.OPENED, occurred_at=NOW - timedelta(days=2)
+        )
+        self.assertTrue(recap.stopped(profile, NOW))
+
+    def test_a_new_reader_who_has_not_read_yet_still_gets_four_weeks(self):
+        # The quiet weeks count from when the recap could first reach them.
+        settled_days = recap._SURELY_SETTLED.days
+        weeks = recap.STOP_AFTER * 7
+        self.assertFalse(recap.stopped(_reader(age_days=settled_days + weeks - 1), NOW))
+        self.assertTrue(recap.stopped(_reader(age_days=settled_days + weeks + 1), NOW))
+
+    @mock.patch("emails.sending.send_email", return_value="rid")
+    def test_send_due_skips_a_dormant_reader(self, send):
+        profile = _reader(age_days=200)
+        self.assertIsNone(recap.send_due(profile, NOW))
+        send.assert_not_called()
 
 
 def _blocks(built: dict, kind: str) -> list[dict]:
