@@ -39069,6 +39069,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/esther": {
+			"ground": "8beb9326f74318921e074a733055a2e2c9a6e1e6d49caad8b47cf52a01bacf71",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/ever-increasing-faith": {
 			"ground": "394498c5a0ddc68985015da1eeb33bcf271f2bd38c9d4d91ff57222f6e9dadea",
 			"style": "revival",
