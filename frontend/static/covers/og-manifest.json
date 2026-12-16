@@ -32649,6 +32649,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ja/1-corinthians": {
+			"ground": "c881aa22ce9caff55d59941bfc233bf01a401f4d77d1e5b7293455298a45d492",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "732f31ebbe9550eb34f99d3b089b557eb5dd5117788ee0a74e8002dc9656eb13",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/2-corinthians": {
+			"ground": "2f9d634590ffdcdb36725c75f98e34be495f12c939e8b011abac825ba4271426",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "04f926a705b2ab791c9154ba5d92a851d58836c94c9cff41c12f1fb892ad3a94",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/a-call-to-the-unconverted": {
 			"ground": "5b5c3750cd740effd59b26d252b2226648bfdb0fb4776b112a4657e2ddeccc09",
 			"style": "press",
@@ -32819,6 +32849,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ja/acts-of-the-apostles": {
+			"ground": "b17c3d8703a18fe434184e8c33e336b394bf0ed0b85575e138d84e397aec5d18",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1a2a061ecc3becbf363b93ad1d01cbe0dad51d04e3e4edf2992c8b2fd6c2f4d8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ja/after-his-heart": {
 			"ground": "fb47785259a4d7622b4d9f0d1a6c27f34b0a8b345f7b5c93979c613e31aaedc7",
@@ -33110,6 +33155,21 @@
 				499
 			]
 		},
+		"ja/colossians": {
+			"ground": "ccc19b277b7e54621de7eb12fec66c7d8dfed76d16488d481e817db1d1809e58",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1af0c62249878b9b2d99480e22e57c6bf139aa7183e29e19b62554a9246f909e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/confessions": {
 			"ground": "786a19c6eece349268e7321ae6fbc3a5f3257d32bb4272b3016abb4937fd1fac",
 			"style": "inscriptional",
@@ -33154,6 +33214,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"ja/ephesians": {
+			"ground": "b139e992ade8ccb1f9b87e78e0ba2ed4d1953ac5eadc29ceff0edbd5b5fcdaa2",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1af0c62249878b9b2d99480e22e57c6bf139aa7183e29e19b62554a9246f909e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ja/epistles-of-ignatius": {
 			"ground": "8cb71cd106dd6a37d0da36e404136876a704a217e503a9f550780b3a8f4a0b78",
@@ -33325,6 +33400,21 @@
 				501
 			]
 		},
+		"ja/galatians": {
+			"ground": "b766f55d729664b76917b7a3db53857276c23ba2971385e4f6bcdc5bafb64311",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1af0c62249878b9b2d99480e22e57c6bf139aa7183e29e19b62554a9246f909e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/genesis": {
 			"ground": "ffd8d6bc1883f7ec7e425b8af00c26f401e6e4c6af9bdf2c5f7eb381cbbe7f05",
 			"style": "devotional",
@@ -33406,6 +33496,21 @@
 			"volume": null,
 			"script": "japanese",
 			"fonts": "c199c73be19376507ca5509464f785bf1c33c4ae48edf347763a3ea23a5dd06d",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/gospel-of-mark": {
+			"ground": "ef65a6595d8ef77a396c8a648e11a4e51e4686eac29759224e7e266ddaba813b",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "ba1ceaf0b25f40a9fcce3701862324568511f7ce5d745234b5590b18fc1a6558",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -34131,6 +34236,21 @@
 				574
 			]
 		},
+		"ja/philippians": {
+			"ground": "b132164c65cf67c7848e7c067c3e33061008bd7ae381b7f682b3c6d5a4005b38",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "da8bca092eea34e2fe1b87721aad549b6bbcf1a56b8af5cfcccf1564f263704b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/pilgrims-progress": {
 			"ground": "eca5aea4477760814495e1c196525b98f6195b820a06cde9c74e4533dc73dd63",
 			"style": "press",
@@ -34451,6 +34571,21 @@
 				296,
 				499
 			]
+		},
+		"ja/romans": {
+			"ground": "72bbd3bcb318c23d2cc51cb93959f32b2a909ff233b1f8cccd156a74a041f055",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1af0c62249878b9b2d99480e22e57c6bf139aa7183e29e19b62554a9246f909e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ja/rooted-1": {
 			"ground": "7d31fc8bdd1f76b96bc4e2c61607aec703d92b158368e534c7494ae1640bb57a",

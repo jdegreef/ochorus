@@ -80,6 +80,13 @@
         "html": "<p>Kitab Suci dalam buku ini adalah Open Word Bible, sebuah terjemahan Alkitab yang baru, yang dibuat langsung dari bahasa Ibrani dan Yunani ke dalam bahasa Indonesia masa kini.</p><p>Setiap kalimatnya diterjemahkan pada tiga tingkat: <em>Harfiah</em>, yang mengikuti teks aslinya dengan dekat dan menaruh setiap kata yang ditambahkannya di dalam kurung; <em>Seimbang</em>, akurat dan wajar; dan <em>Mudah Dibaca</em>, bahasa modern yang sederhana, yang dibuat lebih jelas di mana hal itu menolong. Buku ini mencetak tingkat Seimbang.</p><p>Di balik setiap kalimat ada catatan tentang kata-kata aslinya, terjemahan harfiah kata demi kata, ketiga terjemahan, dan setiap keputusan yang diambil para penerjemah, beserta alasannya. Di mana suatu bacaan tidak pasti, catatan itu mengatakannya.</p><p>Ini adalah edisi untuk pembaca: pasal dan paragraf, dengan nomor ayat yang dicetak kecil, dan puisi yang dicetak baris demi baris. “TUHAN” dengan huruf kapital mewakili nama pribadi Allah. Pendahuluan dan penutup ditulis untuk edisi ini oleh Ochorus.</p><p>Open Word Bible dipersembahkan ke domain publik di bawah CC0 1.0. Siapa pun boleh membaca, menyalin, mencetak, dan membagikannya dengan bebas.</p>",
         "more": "Bacalah setiap kalimat beserta alasannya, pada ketiga tingkatnya, di",
         "edition": "Edisi ini disiapkan oleh Ochorus, sebuah perpustakaan karya klasik Kristen yang gratis."
+      },
+      "ja": {
+        "title": "翻訳について",
+        "name": "Open Word Bible",
+        "html": "<p>この本の聖書本文はOpen Word Bibleです。ヘブライ語とギリシア語から直接、今日の日本語に訳された新しい聖書翻訳です。</p><p>その一つ一つの文は、三つの段階で訳されています。原文に近く寄り添い、補った言葉をすべて括弧に入れる<em>直訳</em>、正確で自然な<em>標準訳</em>、そして平易な現代の言葉で、助けになるところでは意味をはっきり言い表す<em>平易訳</em>です。この本には標準訳を載せています。</p><p>一つ一つの文の背後には記録があります。原語、逐語訳、三つの訳、そして翻訳者が下したすべての判断とその理由です。読みが確かでない箇所では、記録がそのことを述べています。</p><p>これは読むための版です。章と段落に分け、節番号は小さく示し、詩は一行ずつ組んでいます。神の個人的な名は「主」と記しています。「はじめに」と「おわりに」は、この版のためにOchorusが書いたものです。</p><p>Open Word BibleはCC0 1.0のもとでパブリックドメインに献呈されています。だれでも自由に読み、複製し、印刷し、分かち合うことができます。</p>",
+        "more": "一つ一つの文を、その理由とともに、三つの段階すべてで読むことができます：",
+        "edition": "この版は、キリスト教古典の無料ライブラリーであるOchorusが用意しました。"
       }
     }
   }

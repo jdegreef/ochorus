@@ -882,6 +882,17 @@ EXPORT_PILOT = frozenset({
     ("gospel-of-john", "vi"),
     ("1-timothy", "vi"),
     ("2-timothy", "vi"),
+    # The Japanese Bible: OWB's Japanese Balanced text
+    # (build_owb_book --language ja), the books added after the first Gospels.
+    ("gospel-of-mark", "ja"),
+    ("acts-of-the-apostles", "ja"),
+    ("romans", "ja"),
+    ("1-corinthians", "ja"),
+    ("2-corinthians", "ja"),
+    ("galatians", "ja"),
+    ("ephesians", "ja"),
+    ("philippians", "ja"),
+    ("colossians", "ja"),
     # The Hindi Bible: OWB's Hindi Balanced text
     # (build_owb_book --language hi), beginning with three Gospels and Genesis,
     # then Acts and Paul's letters.
