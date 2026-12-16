@@ -1,0 +1,136 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "brave-for-god-4",
+  "language": "tl",
+  "title": "Matapang para sa Diyos: Ikaapat na Aklat",
+  "subtitle": "Anim pang sumunod kay Jesus sa malawak na mundo",
+  "cover_title": "Matapang para sa Diyos",
+  "description": "Anim pang totoong kuwento ng pananampalataya, isinalaysay nang simple para sa mga batang mambabasa: isang lalaking naglibing ng sarili niyang pamilya sa isang malayong isla at nanatili upang humukay ng balon na nagdala sa islang iyon sa Diyos; isang batang babaeng taga-Wales na naglakad nang nakayapak sa mga burol para sa isang Biblia; isang dating alipin na nagdala ng ebanghelyo sa Jamaica bago pa man naglayag si Carey; isang tanyag na manlalaro ng cricket na ipinamigay ang isang kayamanan para sa mga kagubatan ng Africa; isang pintor na ipinagpalit ang katanyagan sa disyerto; at isang doktor na nagbukas ng mga pinto ng ospital para sa mga kababaihan ng India. Ang ikaapat na aklat ng Matapang para sa Diyos.",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Ano ang Matapang para sa Diyos: Ikaapat na Aklat?",
+    "answer": "Ito ang ikaapat na aklat ng Matapang para sa Diyos, mga totoong kuwento ng pananampalataya na isinalaysay nang simple para sa mga batang mambabasa. Ang anim na kuwento nito ay tungkol kina John Paton, Mary Jones, George Liele, C. T. Studd, Lilias Trotter at Ida Scudder, mga taong nagbitiw sa ginhawa, kaligtasan o katanyagan upang sumunod sa Diyos."
+   },
+   {
+    "question": "Paano nadala ng isang balon ang isang isla sa Diyos?",
+    "answer": "Lumaki si John Paton sa isang mahirap at madasaling pamilya sa Scotland, at noong 1858 ay naglayag siya patungo sa New Hebrides, kung saan kung minsan ay pinapatay ang mga dayuhan. Matapos ang matinding dalamhati, nanirahan siya sa isla ng Aniwa at humukay upang humanap ng tubig-tabang, isang bagay na inakala ng mga tao na imposible. Nang bumukal ang tubig mula sa lupa, nagsimula silang magsabi na kung tama siya tungkol sa nakatagong tubig, baka tama rin siya tungkol sa nakatagong Diyos."
+   },
+   {
+    "question": "Bakit naglakad si Mary Jones para sa isang Biblia?",
+    "answer": "Si Mary Jones ay isang batang babaeng taga-Wales na nag-ipon ng kaniyang mga barya sa loob ng maraming taon upang makabili ng sarili niyang Biblia. Ang tanging lalaking may Bibliang Welsh na ipinagbibili, ang ministrong si Thomas Charles, ay nakatira sa Bala, dalawampu’t limang milya ang layo sa kabila ng mga burol. Naglakad siya papunta roon, nakayapak sa malaking bahagi ng daan upang hindi masira ang kaniyang sapatos. Kahit nakalaan na sa iba ang lahat ng Biblia, labis na naantig si G. Charles sa kaniyang paglalakbay kaya binigyan siya nito ng isa."
+   },
+   {
+    "question": "Sino si George Liele?",
+    "answer": "Ipinanganak si George Liele na isang alipin sa Amerika at nagsimulang mangaral kahit noong alipin pa siya. Pinalaya siya ng kaniyang Kristiyanong amo upang makapangaral. Nang maglaon, upang mapanatili ang kaniyang kalayaan, pinagtrabahuhan niya ang bayad sa isang paglalayag at naglayag patungo sa Jamaica, kung saan nangaral siya sa mga inaalipin sa mga taniman ng tubo. Ginawa niya ito ilang taon bago naglayag si William Carey patungo sa India, kaya isa siya sa pinakaunang mga misyonerong umalis mula sa Amerika."
+   },
+   {
+    "question": "Ano ang ipinamigay ni C. T. Studd?",
+    "answer": "Si C. T. Studd ay isang tanyag na Ingles na manlalaro ng cricket mula sa isang mayamang pamilya. Sumali siya sa pangkat ng mga binatang tinawag na Cambridge Seven na nagpunta sa China bilang mga misyonero, at nang matanggap niya ang kaniyang malaking kayamanan ay ipinamigay niya ito. Makalipas ang maraming taon, kahit sinabihan siyang masyado na siyang matanda at may sakit, pumasok siya sa mga kagubatan ng Congo upang mangaral kung saan walang ibang gustong pumunta."
+   },
+   {
+    "question": "Ano ang mga kuwento nina Lilias Trotter at Ida Scudder?",
+    "answer": "Si Lilias Trotter ay isang magaling na pintor na sinabihan ng tanyag na guro ng sining na si John Ruskin na maaari siyang maging isa sa mga dakilang pintor ng kaniyang panahon, ngunit pinili niya ang Diyos at nagpunta sa Algeria upang mamuhay kasama ng mga taong bihirang makarinig tungkol kay Jesus. Tumakas si Ida Scudder mula sa India noong dalaga pa siya, ngunit tatlong katok sa gabi, mula sa tatlong lalaking nasa panganib ang mga asawa habang nanganganak at hindi maaaring tingnan ng isang lalaking doktor ayon sa kanilang kaugalian, ang nagpabalik sa kaniya upang maging doktor at buksan ang mga pinto ng ospital para sa mga kababaihan ng India."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Isang Ochorus Original, isinulat para sa mga batang mambabasa, malayang basahin at ibahagi. Totoo ang mga kuwento; amin ang pagkakasalaysay.",
+  "cover_url": "/covers/art/brave-for-god-4.jpg",
+  "pdf_url": "",
+  "cover_color": "#2f5a8a",
+  "series": [
+   "brave-for-god"
+  ],
+  "series_position": 4,
+  "sort_order": 74,
+  "is_published": true,
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "tl"
+  ],
+  "order": 1,
+  "title": "John Paton: Ang Lalaking Humukay para sa Tubig",
+  "body_html": "<p>Lumaki si John Paton sa isang mahirap na pamilya sa Scotland, sa isang napakaliit na kubo kung saan ang kaniyang ama ay nananalangin nang malakas, nang madalas at nang buong init, kaya halos naniniwala ang mga bata na ang langit ay nasa kabilang panig lamang ng dingding. Nang malaki na si John, nabalitaan niya ang tungkol sa mga tao ng New Hebrides — malalayong isla sa South Seas kung saan wala pang sinumang nagsabi sa mga tao tungkol kay Jesus, at kung saan kung minsan ay pinapatay ang mga dayuhan. Nagpasiya si John na pumunta. Nang babalaan siya ng isang matandang lalaki na kakainin siya ng mga kanibal, sumagot si John na kapag patay na siya, halos wala nang pagkakaiba kung kainin man siya ng mga kanibal o ng mga uod — ang mahalaga ay gawin ang iniutos ng Diyos.</p><p>Noong 1858, naglayag si John at ang kaniyang batang asawang si Mary patungo sa isla ng Tanna at nagtayo ng isang maliit na bahay sa dalampasigan. Ngunit halos kaagad, isang malaking dalamhati ang dumating sa kanila. Nagkasakit at namatay si Mary at ang kanilang sanggol na anak na lalaki, ilang buwan lamang matapos silang dumating. Si John mismo ang humukay ng kanilang mga libingan at inilibing sila roon sa malungkot na islang iyon. Sinabi niya pagkatapos na kung hindi siya nakatitiyak na malapit sa kaniya si Jesus, sa palagay niya ay nabaliw na sana siya sa dalamhati.</p><p>Hindi siya tumakas. Nanatili si John sa Tanna nang mag-isa, kasama ng mga taong madalas magbantang papatayin siya. Maraming gabi siyang gising na nakahiga, nakikinig sa tunog ng mga lalaking palihim na lumalapit sa kaniyang pinto, at paulit-ulit siyang iningatan ng Diyos. Sa wakas, nang lumala nang husto ang panganib, tumakas siya patungo sa ibang isla — ngunit hindi pa tapos ang kaniyang gawain.</p><p>Sa maliit na isla ng Aniwa, sinubukan ni John ang isang bagay na inakala ng mga taga-isla na kabaliwan: nagsimula siyang humukay ng isang malalim na butas sa lupa, naghahanap ng tubig-tabang. Ang tanging tubig na kilala ng mga tao ay ang tubig na bumabagsak bilang ulan mula sa langit, at pinagtawanan nila ang kakaibang misyonero na humuhukay pababa sa halip na tumingala. Pagkatapos, sa kailaliman, natagpuan ni John ang malamig at malinaw na tubig na bumubukal mula sa lupa. Namangha ang mga taga-isla — tubig mula sa lupa, gaya ng ulan mula sa ilalim! Kung tama ang misyonero tungkol sa nakatagong tubig, sabi nila, baka tama rin siya tungkol sa nakatagong Diyos.</p><p>Unti-unting tumalikod ang mga tao ng Aniwa sa kanilang dating mga takot upang sumunod kay Jesus. Ibinigay sa kanila ni John Paton ang Biblia sa kanilang sariling wika at namuhay siya kasama nila sa loob ng maraming taon — ang lalaking naglibing ng sarili niyang pamilya sa isang malayong dalampasigan at nanatili pa rin. Natutuhan niya na ang Diyos ay karapat-dapat pagtiwalaan kahit sa pinakamalalim na dalamhati, at na ang isang matapang na puso, na itinanim sa isang mahirap na lugar, ay kayang ibaling ang isang buong isla patungo sa langit.</p>",
+  "word_count": 505
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "tl"
+  ],
+  "order": 2,
+  "title": "Mary Jones: Ang Batang Babaeng Naglakad para sa Isang Biblia",
+  "body_html": "<p>Si Mary Jones ay anak ng isang mahirap na manghahabi, at lumaki siya sa isang maliit na kubo sa gitna ng luntiang mga burol ng Wales. Higit sa anumang bagay sa mundo, iisang bagay ang inaasam ni Mary — isang Bibliang talagang kaniya, na mababasa niya sa sarili niyang wika, ang Welsh. Ngunit bihira at mahal ang mga Biblia noong panahong iyon, napakamahal para sa isang mahirap na batang babae, at ang pinakamalapit na Bibliang mababasa niya ay pag-aari ng isang magsasaka na dalawang milya ang layo. Paulit-ulit na naglakad si Mary papunta sa bahay nito, para lamang mabuklat ang mga pahina nito.</p><p>Kaya nagsimulang mag-ipon si Mary. Nag-alaga siya ng mga inahing manok at ipinagbili ang kanilang mga itlog; nangalap siya ng panggatong; gumawa siya ng iba’t ibang maliliit na trabaho para sa kaniyang mga kapitbahay; at bawat maliit na baryang kinikita niya ay maingat niyang itinatabi. Inabot siya nang anim na mahahabang taon. Maliit pa siyang bata nang magsimula, at halos dalaga na siya nang sa wakas ay mapuno nang sapat ang kaniyang garapon ng mga barya.</p><p>May isa pang problema: ang tanging lalaking may Bibliang Welsh na ipinagbibili ay nakatira sa bayan ng Bala, dalawampu’t limang milya ang layo sa kabila ng mga burol. Kaya isang umaga, naglakad si Mary, nakayapak sa malaking bahagi ng daan upang hindi masira ang kaniyang sapatos, sa lahat ng milyang iyon sa kanayunan ng Wales, mahigpit na hawak ang perang pinaghirapan niya. Nang makarating siya sa Bala at matagpuan ang mabuting ministrong si Thomas Charles, humingi siya sa kaniya ng isang Biblia.</p><p>Noong una, halos madurog ang kaniyang puso, sapagkat nakalaan na sa ibang tao ang lahat ng Biblia — bawat isa. Ngunit nang makita ni G. Charles kung gaano kalayo ang nilakad ng batang babae, at kung ilang taon siyang nag-ipon, at kung paano siya umiyak sa isiping uuwi siya nang walang Biblia, hindi niya iyon matiis. Ibinigay pa rin niya sa kaniya ang isa sa mga nakalaang Biblia, at naglakad si Mary pauwi muli, yakap-yakap sa wakas ang Salita ng Diyos sa tapat ng kaniyang puso.</p><p>Ngunit ang mahabang paglalakad ni Mary ay may nagawang bagay na higit na malaki kaysa sa alam niya. Hindi siya malimutan ni G. Charles. Ikinuwento niya ang kaniyang kuwento sa ibang mga Kristiyano at nagtanong: kung ang isang mahirap na batang babae sa Wales ay ganito kasabik sa isang Biblia, ilang libong tao kaya sa buong mundo ang nananabik din sa isa? Mula sa tanong na iyon ay isinilang ang isang dakilang gawain — isang samahan na maglilimbag ng mga Biblia sa murang halaga at magdadala ng mga ito sa bawat lupain at bawat wika sa mundo. Milyun-milyong tao ang nakahawak ng Biblia dahil isang batang babaeng taga-Wales ang naglakad nang nakayapak sa mga burol para sa kaniyang sarili. Ipinakita ni Mary Jones sa buong mundo kung gaano kahalaga ang Salita ng Diyos, at kung gaano kalayo ang lalakarin ng isang matapang na puso upang mahawakan ito.</p>",
+  "word_count": 494
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "tl"
+  ],
+  "order": 3,
+  "title": "George Liele: Ang Dating Alipin na Unang Naglayag",
+  "body_html": "<p>Ipinanganak si George Liele na isang alipin sa Amerika, noong unang panahon, bago pa nagsimula ang malalaking samahang pangmisyon ng mga sumunod na taon. Nagtrabaho siya sa isang taniman at alam niya ang malalim na dalamhati ng pagiging pag-aari ng ibang tao. Ngunit isang araw, narinig ni George ang mabuting balita na mahal siya ni Jesus at namatay Siya upang palayain siya — malaya sa kaniyang kaluluwa, anumang tanikala ang nasa kaniyang katawan — at nagbago ang kaniyang buong buhay. Naging mangangaral siya, at kahit alipin pa siya ay nagsimula na siyang magkuwento sa iba, itim man o puti, alipin man o malaya, tungkol sa Tagapagligtas.</p><p>Napakahusay at napakatapat mangaral ni George kaya pinalaya siya ng kaniyang amo, na isang Kristiyano, upang magawa niya ito. Pagkatapos ay namatay ang amo, at may ilang nagtangkang ibalik si George sa pagkaalipin. Upang mapanatili ang kaniyang kalayaan at ang kaligtasan ng kaniyang pamilya, pumayag si George na pagtrabahuhan ang bayad sa kaniyang paglalakbay sakay ng isang barko, at sa ganitong paraan ay naglayag siya nang malayo patungo sa isla ng Jamaica, sa mainit na Dagat Caribbean.</p><p>Ngayon, narito ang isang bagay na iilan lamang ang nakapansin noon. Iniwan ni George Liele ang sarili niyang bansa upang dalhin ang ebanghelyo sa ibang lupain ilang taon bago pa naglayag si William Carey patungo sa India. Ang isang lalaking dating alipin ay naging isa sa pinakaunang mga taong umalis mula sa Amerika bilang misyonero.</p><p>Sa Jamaica, nangaral si George sa mga inaalipin sa mga taniman ng tubo, na labis na nagdurusa at halos walang ibang nagmamalasakit. Bininyagan niya ang daan-daan sa kanila at itinayo ang kauna-unahang iglesyang Baptist sa buong isla. Hindi nagustuhan ng mga pinuno na tinitipon ng isang itim na lalaki ang mga alipin upang sumamba, kaya ipinatapon nila si George sa bilangguan at ginapos pa siya ng tanikala. Ngunit hindi siya tumigil, at lalo pang lumago ang maliliit na iglesyang itinanim niya.</p><p>Hindi naging tanyag si George Liele gaya ng mga misyonerong dumating pagkatapos niya. Wala siyang isinulat na dakilang mga aklat at walang samahang sumusuporta sa kaniya — tanging ang kaniyang pusong pinalaya at ang kaniyang pag-ibig sa mga taong itinapon ng mundo. Gayunman, ang gawaing sinimulan niya sa Jamaica ay nagpatuloy nang nagpatuloy pagkatapos niya, at ang ilan sa mga iglesyang itinatag niya ay nakatayo pa hanggang ngayon. Ipinakita niya na walang sinumang masyadong hamak, at walang nakaraang masyadong mabigat, upang hindi isugo ng Diyos — at na ang isang lalaking dating alipin ay maaaring magdala sa iba ng pinakadakilang kalayaan sa lahat.</p>",
+  "word_count": 422
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "tl"
+  ],
+  "order": 4,
+  "title": "C.T. Studd: Ang Manlalaro ng Cricket na Ipinamigay ang Lahat",
+  "body_html": "<p>Si Charles Studd — C.T. ang tawag sa kaniya ng lahat — ay isa sa pinakatanyag na mga binata sa England. Napakagaling niyang manlalaro ng cricket, kabilang sa pinakamahuhusay sa buong bansa, at naglaro siya para sa England habang isinisigaw ng mga tao ang kaniyang pangalan. Mayaman din siya, sapagkat may kayamanan ang kaniyang pamilya na balang-araw ay magiging kaniya. Nasa kaniya ang lahat ng sinasabi ng mundo na dapat hangarin ng isang binata.</p><p>Ngunit ibinigay na ni C.T. ang kaniyang puso kay Jesus, at natuklasan niyang hindi siya maaaring maging masaya sa paglalaro lamang at paggastos ng pera habang milyun-milyong tao ang hindi pa kailanman nakarinig tungkol sa kaniyang Tagapagligtas. Noong binata pa siya, gumawa siya ng isang nakagugulat na pasiya: pupunta siya sa China bilang misyonero, sasama sa isang pangkat ng mga binatang mula sa mabubuting pamilya na sama-samang nagbitiw sa maliliwanag na kinabukasan, at tinawag sila ng mga tao na Cambridge Seven.</p><p>Pagkatapos ay gumawa si C.T. ng isang bagay na nagpasinghap sa mga pahayagan. Nang sumapit siya sa hustong gulang at naging kaniya na ang kaniyang malaking kayamanan, ipinamigay niya ang halos lahat nito — libu-libo at libu-libong pound — upang pakainin ang mahihirap at ipalaganap ang ebanghelyo, at halos wala siyang itinira para sa sarili. Sinabi niya na kung si Jesu-Cristo ay tunay na Diyos, at namatay para sa kaniya, kung gayon ay walang sakripisyong magiging napakalaki upang ibigay kay Jesus bilang ganti.</p><p>Naglingkod si C.T. sa China, at kalaunan sa India, ngunit kahit noong matanda na siya at madalas magkasakit ay hindi siya mapalagay habang may mga tao pang hindi nakaririnig. Nabasa niya na sa mismong puso ng Africa ay may buong mga bayan na walang kahit isang misyonero, at hindi niya iyon maalis sa kaniyang isip. Kahit sinabi sa kaniya ng lahat na masyado na siyang matanda at masyadong may sakit, pumunta siya — sa mga kagubatan ng Congo — upang mangaral kung saan walang ibang gustong pumunta.</p><p>Doon sa Africa ginugol ni C.T. Studd ang mga huling taon ng kaniyang buhay, nagtatag ng isang misyon upang dalhin ang mabuting balita sa mga lugar na nilampasan ng iba. Nagsimula siya na may katanyagan, at kayamanan, at isang larong minamahal ng buong bansa, at ipinagpalit niya ang lahat ng iyon sa isang kubo sa kagubatan at sa kagalakan ng pagsasabi sa mga naliligaw tungkol kay Jesus. Nagpasiya siya, nang napakasimple, na si Cristo ay higit na mahalaga kaysa sa lahat ng iba pang bagay na pinagsama-sama — at namuhay siya na para bang talagang pinaniniwalaan niya ito.</p>",
+  "word_count": 423
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "tl"
+  ],
+  "order": 5,
+  "title": "Lilias Trotter: Ang Pintor na Pumili sa Disyerto",
+  "body_html": "<p>Si Lilias Trotter ay isang dalagang taga-England na may kahanga-hangang kaloob: marunong siyang magpinta. Nakikita niya ang kulay at liwanag sa paraang iilang tao lamang ang nakakakita, at isa sa pinakadakilang guro ng sining sa buong England, isang tanyag na lalaking nagngangalang John Ruskin, ang nagsabi sa kaniya na kung ibubuhos niya ang sarili sa pagpipinta ay maaari siyang maging isa sa pinakadakilang pintor na nakita kailanman ng bansa. Isa itong nakasisilaw na pangako, at totoo ito.</p><p>Ngunit higit na mahal ni Lilias si Jesus kaysa sa pagpipinta. Nagsimula na siyang tumulong sa mahihirap na kababaihan at mga batang babae sa madidilim na lansangan ng London na walang sinumang nag-aalaga sa kanila, at dahan-dahan ay nadama niyang hinihila ng Diyos ang kaniyang puso tungo sa isang buhay na mas mahirap at hindi gaanong marangya. Kailangan niyang pumili sa pagitan ng katanyagang ipinangako ng kaniyang guro at ng tahimik at magastos na gawaing pinaniniwalaan niyang hinihingi sa kaniya ng Diyos.</p><p>Pinili ni Lilias ang Diyos. Isinantabi niya ang maningning na kinabukasan sa sining na sinasabi ng lahat na dapat ay kaniya, at sa halip ay naglayag siya patungo sa North Africa, sa lupain ng Algeria, upang mamuhay kasama ng mga taong sumusunod sa ibang relihiyon at napakabihirang makarinig tungkol kay Jesus. Para sa marami, mukhang isa itong kakila-kilabot na pag-aaksaya ng isang dakilang kaloob.</p><p>Sa Algeria, natagpuan ni Lilias na mabagal at malungkot ang gawain. Iilan lamang ang nakikinig; ang ilang naniwala ay pinagmalupitan dahil dito; at paunti-unti lamang dumarating ang bunga, gaya ng tubig na sumisipsip sa tuyong lupa. Gayunman, hindi siya sumuko. Pinag-aralan niya ang wika, nanirahan siya kasama ng mga tao, minahal niya ang mga bata, at nanatili siya nang halos apatnapung taon — halos ang buong buhay niya bilang may sapat na gulang.</p><p>At hindi pala nasayang ang kaniyang kaloob. Ginamit ni Lilias ang kaniyang pinsel upang gumawa ng maliliit na aklat na puno ng magagandang larawan na nagsasalaysay ng kuwento ni Jesus sa mga paraang mauunawaan at pakaiingatan ng mga tao sa kaniyang paligid. Isinuko niya ang pagiging tanyag upang maging tapat, at natutuhan niya na ang pinakamaliit at pinakamahirap na buhay na ibinuhos para sa Diyos ay higit na mahalaga kaysa sa pinakamarangyang buhay na itinago para sa sarili. Ang disyertong pinili niya ay namulaklak din sa huli, dahil nagpasiya ang isang dakilang pintor na si Jesus ang kaniyang obra maestra.</p>",
+  "word_count": 396
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-4",
+   "tl"
+  ],
+  "order": 6,
+  "title": "Ida Scudder: Ang Doktor na Tumugon sa Tatlong Katok",
+  "body_html": "<p>Lumaki si Ida Scudder sa isang pamilya ng mga misyonero sa India, at tiyak na tiyak siya na hindi niya gusto ang ganoong buhay para sa sarili. Nakita niya kung gaano ito kahirap, at noong dalaga na siya ay bumalik siya sa Amerika, determinadong magkaroon ng mas madali at mas masayang buhay na malayo sa lahat ng iyon. Ngunit may sorpresang naghihintay sa kaniya ang Diyos sa India na magbabago ng lahat.</p><p>Isang gabi, habang dinadalaw ni Ida ang kaniyang mga magulang, tatlong lalaki ang dumating at kumatok sa pinto, sunud-sunod. Bawat isa ay may asawang malubha ang sakit at nasa kakila-kilabot na panganib, habang sinisikap na magsilang ng sanggol. Inalok ni Ida na ipatawag agad ang kaniyang ama, na isang doktor — ngunit tumanggi nang may pagkasindak ang bawat lalaki, sapagkat ayon sa kanilang kaugalian ay walang lalaking hindi kapamilya, kahit isang doktor, ang maaaring pumasok sa silid, at wala pang kahit isang babaeng doktor. Babae lamang ang maaaring tumulong sa isang babae.</p><p>Nagpatawag pa rin si Ida ng doktor, ngunit lalaki ang doktor, kaya tinanggihan siya ng tatlong pamilya. Sa iisang kakila-kilabot na gabing iyon, namatay ang tatlong batang babaeng iyon — hindi dahil walang sinumang makapagliligtas sa kanila, kundi dahil walang babaeng may kasanayang sumubok. Hindi makatulog si Ida. Gising siyang nakahiga, paulit-ulit na naririnig ang kanilang kuwento, at pagsapit ng umaga ay alam na niyang tinatawag pala siya ng Diyos na ibigay ang kaniyang buhay sa India — sa pagkakataong ito, bilang isang doktor.</p><p>Kaya bumalik si Ida sa Amerika, hindi na upang tumakas kundi upang mag-aral, at nagsanay siya bilang isa sa mga unang babaeng doktor ng kaniyang panahon. Pagkatapos ay bumalik siya sa India dala ang kaniyang bag ng gamot at isang nag-aalab na layunin: na hindi na muling mamamatay ang mga babae dahil lamang walang babaeng makatutulong sa kanila.</p><p>Nagsimula si Ida nang maliit, tumitingin sa ilang pasyente sa beranda ng kaniyang bahay, ngunit napakalaki ng pangangailangan kaya lumago nang lumago ang gawain. Nagtayo siya ng isang ospital, at pagkatapos ay isang malaking paaralang medikal upang sanayin ang mga babaeng taga-India na maging mga doktor at nars mismo, upang lumaganap ang pagpapagaling nang higit na malayo sa anumang kaya niyang gawin nang mag-isa. Libu-libo at libu-libong buhay ang nailigtas sa pamamagitan ng mga pintong binuksan ni Ida Scudder. Tumakas siya mula sa India noong dalaga pa, ngunit tatlong katok sa gabi ang nagpabalik sa kaniya — at natutuhan niya na kayang kunin ng Diyos ang mismong bagay na pinakagusto nating takasan at gawin itong pinakamatapang at pinakamagandang gawain ng ating buhay.</p>",
+  "word_count": 428
+ }
+}
+]
