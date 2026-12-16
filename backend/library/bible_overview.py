@@ -171,20 +171,24 @@ def key_verse(
     return _key_verse(slug, reference, language, anchor)
 
 
-def key_verses(picks, language: str) -> list[dict | None]:
+@lru_cache(maxsize=256)
+def key_verses(
+    picks: tuple[tuple[str, str], ...], language: str
+) -> tuple[dict | None, ...]:
     """``key_verse(slug, reference, language, anchor=False)`` for each
     ``(slug, reference)`` of ``picks``, in order, naming every chapter from ONE
     query (``chapter_titles``) instead of one per verse — a plan's weekly
-    verses are up to 52 (Sentry OCHORUS-API-5). English needs no title."""
+    verses are up to 52 (Sentry OCHORUS-API-5). English needs no title.
+    Remembered for the process, as ``key_verse`` is."""
     titles = (
         chapter_titles((slug for slug, _ in picks), language)
         if language != "en"
         else None
     )
-    return [
+    return tuple(
         _key_verse(slug, ref, language, anchor=False, titles=titles)
         for slug, ref in picks
-    ]
+    )
 
 
 def _key_verse(

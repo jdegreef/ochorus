@@ -3257,7 +3257,7 @@ class PlanDetailSerializer(PlanListSerializer):
         }
         out = []
         for (slug, _), found in zip(
-            picks, key_verses(picks, obj.language), strict=True
+            picks, key_verses(tuple(map(tuple, picks)), obj.language), strict=True
         ):
             # English chapter n is the reader's chapter n + 1 (the introduction).
             day = found and day_of.get((slug, found["chapter"] + 1))

@@ -302,19 +302,23 @@ class SwahiliOverviewTests(TestCase):
     def test_a_plans_verses_name_their_chapters_from_one_query(self):
         """A plan's weekly verses: the same as key_verse's, one query for all
         their chapter titles (OCHORUS-API-5, one query a verse)."""
-        picks = [(slug, meta["key_verse"]) for slug, meta in OVERVIEWS.items()]
+        bible_overview.key_verses.cache_clear()
+        self.addCleanup(bible_overview.key_verses.cache_clear)
+        picks = tuple((slug, meta["key_verse"]) for slug, meta in OVERVIEWS.items())
         with self.assertNumQueries(1):
             batch = bible_overview.key_verses(picks, "sw")
         self.assertEqual(
-            batch,
+            list(batch),
             [bible_overview.key_verse(s, r, "sw", anchor=False) for s, r in picks],
         )
+        with self.assertNumQueries(0):  # and none once warm
+            bible_overview.key_verses(picks, "sw")
         self.assertTrue(all(batch))
 
     def test_english_verses_read_no_titles(self):
         with self.assertNumQueries(0):
             self.assertTrue(
-                bible_overview.key_verses([("romans", "Romans 1:16")], "en")[0]
+                bible_overview.key_verses((("romans", "Romans 1:16"),), "en")[0]
             )
 
 
