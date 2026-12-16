@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "absalom-jones",
+ "language": "tl",
+ "job_issue": 12521,
+ "note": [
+  "The one cited verse, Exodus 3:7 (“I have surely seen the affliction of my people”), takes OWB-tl's words: “Lubos kong nakita ang dalamhati ng aking bayan.” Jones's other scriptural phrases live inside his own sentences and are rendered with OWB-tl's vocabulary but not as quotations: “the same, yesterday, and to-day, and for ever” (Hebrews 13:8, said of God), “burning fiery furnace” (Daniel 3:17, “nagliliyab na hurno”), “come down to deliver” (Exodus 3:8), “no respecter of persons” (Acts 10:34, “walang itinatangi”), “made of one blood all nations” (Acts 17:26, kept as Jones's KJV “iisang dugo” since it is his prayer), “wise unto salvation” (2 Timothy 3:15, “marunong tungo sa kaligtasan”) and “freemen of the Lord” (1 Corinthians 7:22, “mga pinalaya ng Panginoon”)."
+ ],
+ "references": [
+  {
+   "reference": "Exodus 3:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
