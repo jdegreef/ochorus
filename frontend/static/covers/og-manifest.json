@@ -63331,6 +63331,38 @@
 				482
 			]
 		},
+		"tl/ever-increasing-faith": {
+			"ground": "12ad699101d038970d12022815bc07107e9273a9b6ec28b8b7ab03f9fe17ff11",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[96, 102, 504, 131]
+				],
+				"title": [
+					[42, 223, 566, 299],
+					[164, 289, 436, 365],
+					[171, 354, 429, 430]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				482
+			]
+		},
 		"tl/grace-abounding": {
 			"ground": "5f57083d31d20d05c9a06abace85b86536dfdbe69aee0bdba5e2f9aad8e0843d",
 			"style": "press",
