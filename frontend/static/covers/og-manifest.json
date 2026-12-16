@@ -34482,6 +34482,21 @@
 				499
 			]
 		},
+		"ja/romans": {
+			"ground": "72bbd3bcb318c23d2cc51cb93959f32b2a909ff233b1f8cccd156a74a041f055",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1af0c62249878b9b2d99480e22e57c6bf139aa7183e29e19b62554a9246f909e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/rooted-1": {
 			"ground": "7d31fc8bdd1f76b96bc4e2c61607aec703d92b158368e534c7494ae1640bb57a",
 			"style": "young",
