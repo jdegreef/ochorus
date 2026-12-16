@@ -1,0 +1,284 @@
+{
+  "_note": [
+    "Tagalog shelf prose in standard written Tagalog (not Taglish), Protestant register following the tl glossary in language_seed.py (Diyos, Panginoon, Banal na Espiritu, biyaya, kabanalan, manatili, pamamagitan sa panalangin, pagsuko). Prose addresses the reader as ikaw/kayo without po and capitalises God's pronouns (Siya, Niya, Kaniya, Iyo); curly “ ” and ‘ ’ in the prose. AI-written.",
+    "Shelf verses are WHOLE verses, verbatim from the Open Word Bible (OWB), Balanced, Tagalog (CC0; bundled as data/bible/owb-tl-b.json.gz, read with translation.fetch_verse_text('owb-tl', …)) at the English shelf's chapter:verse; OWB uses English numbering. Only the book name is localized, in OWB-tl's own Tagalog names (Jeremias 33:3, Mga Awit 145:4, Mga Panaghoy 3:22–23, 1 Mga Taga-Corinto 12:27, Judas 3). OWB-tl sets speech in straight quotes; smartQuotes.ts curls them on the page. Two spans, as the other OWB shelves take them: holy-spirit quotes the oracle inside Zech 4:6 (from Hindi sa pamamagitan ng lakas), and to-the-ends-of-the-earth drops the closing quote of the speech that ends at Acts 1:8. Psalm 68:31 keeps OWB's Cush. Jude 3 was read from the bundle by key (65001003): fetch_verse_text('owb-tl', 'Jude 3') returns nothing for the chapterless reference. Tagalog quotes OWB everywhere, from its launch.",
+    "Names keep their English spelling (Augustine, Athanasius, Thomas à Kempis, Madame Guyon, Spurgeon, Whitefield, Wesley, Bunyan, Müller). Shelf words echo OWB-tl where a shelf leans on a verse: sinaunang landas (Jer 6:16), ilaw (1 John 1:7), ipinagkatiwala nang minsanan (Jude 3), pinakadulo ng daigdig (Acts 1:8), and Isaiah 40:31's opening clause in soar-like-the-eagle.",
+    "christ-and-the-cross carries no verse, as in English. humility and suffering-and-hard-times are still translation-pending in topic_seed; they are translated here too so the Tagalog set is complete."
+  ],
+  "prayer": {
+    "title": "Tungkol sa Panalangin",
+    "description": "Pag-aaral manalangin — at patuloy na manalangin. Ang mga klasikong akda tungkol sa panloob na buhay ng panalangin, mula sa lihim na silid hanggang sa pamamagitan sa panalanging nagtatagumpay.",
+    "scripture": {
+      "reference": "Jeremias 33:3",
+      "text": "Tumawag ka sa akin, at sasagutin kita. Ipaaalam ko sa iyo ang mga dakilang bagay, mga bagay na hindi mo maaabot, na hindi mo pa nalalaman."
+    }
+  },
+  "holy-spirit": {
+    "title": "Ang Banal na Espiritu",
+    "description": "Ang bautismo, pananahan at gawain ng Espiritu — ang ipinangakong kapangyarihan para sa buhay Kristiyano.",
+    "scripture": {
+      "reference": "Zacarias 4:6",
+      "text": "Hindi sa pamamagitan ng lakas, ni sa pamamagitan ng kapangyarihan, kundi sa pamamagitan ng aking Espiritu, sabi ng PANGINOON ng mga hukbo."
+    }
+  },
+  "deeper-life": {
+    "title": "Ang Mas Malalim na Buhay",
+    "description": "Kabanalan, pagsuko at ang masaganang buhay na nakatagong kasama ni Cristo — mga aklat para sa mas malalim pang paglakad.",
+    "scripture": {
+      "reference": "Mga Taga-Colosas 3:3",
+      "text": "Sapagkat namatay na kayo, at ang buhay ninyo ngayon ay nakatagong kasama ni Cristo sa Diyos."
+    }
+  },
+  "grace-and-comfort": {
+    "title": "Biyaya at Aliw",
+    "description": "Ang di-nagmamaliw na biyaya ng Diyos at ang Kaniyang aliw sa bawat pagsubok — mabuting balita para sa mga pagod.",
+    "scripture": {
+      "reference": "2 Mga Taga-Corinto 12:9",
+      "text": "Ngunit sumagot Siya sa akin, \"Sapat na sa iyo ang Aking biyaya, sapagkat ang kapangyarihan ay nagiging lubos sa kahinaan.\" Kaya lalo pa akong magagalak na ipagmalaki ang aking mga kahinaan, upang lumukob sa akin na parang tolda ang kapangyarihan ni Cristo."
+    }
+  },
+  "revival-and-missions": {
+    "title": "Muling Pagkagising at Misyon",
+    "description": "Mga buhay na ibinuhos para sa ebanghelyo, at mga panahon ng espirituwal na pagkagising — panggatong para sa pusong nag-aalab.",
+    "scripture": {
+      "reference": "Habakuk 3:2",
+      "text": "PANGINOON, narinig ko ang Iyong katanyagan, at ako ay namamangha. PANGINOON, panibaguhin mo ang Iyong gawa sa aming kapanahunan; sa aming kapanahunan ay ipakilala mo ito; sa poot ay alalahanin mo ang habag."
+    }
+  },
+  "faith-and-guidance": {
+    "title": "Pananampalataya at Paggabay",
+    "description": "Pagtitiwala sa Diyos para sa pang-araw-araw na tinapay, sa direksiyon ng buhay at sa bawat pangako Niya — paglakad sa pananampalataya, hindi sa paningin.",
+    "scripture": {
+      "reference": "Mga Kawikaan 3:6",
+      "text": "Isaisip mo Siya sa lahat ng iyong ginagawa, at Siya ang maghahawan ng tuwid na daan sa unahan mo."
+    }
+  },
+  "the-gospel-call": {
+    "title": "Ang Panawagan ng Ebanghelyo",
+    "description": "Ang pinakamatandang paanyaya na umiiral — lumapit, magsisi, sumampalataya. Mga mangangaral na nagsusumamo sa mga hindi pa nagbabalik-loob, at ang patotoo ng biyayang natagpuan ng pinakamasama sa mga makasalanan.",
+    "scripture": {
+      "reference": "2 Mga Taga-Corinto 5:20",
+      "text": "Kaya kami ay mga sugong nagsasalita para kay Cristo, at ang Diyos mismo ang nakikiusap sa pamamagitan namin. Sa ngalan ni Cristo ay nagsusumamo kami sa inyo: makipagkasundo kayo sa Diyos."
+    }
+  },
+  "enduring-classics": {
+    "title": "Mga Klasikong Walang Kupas",
+    "description": "Ang mga aklat na sumabay sa mga peregrino sa loob ng maraming siglo — ang pagtatapat ni Augustine, ang panaginip ni Bunyan, ang payo ni à Kempis — ang mga sinaunang landas, mabuti pa rin.",
+    "scripture": {
+      "reference": "Jeremias 6:16",
+      "text": "Ito ang sinasabi ng PANGINOON: Tumayo kayo kung saan nagtatagpo ang mga daan at tumingin sa paligid; itanong ninyo ang tungkol sa mga sinaunang landas, kung alin ang mabuting daan, at lumakad kayo roon; sa gayon ay makasusumpong kayo ng kapahingahan para sa inyong mga kaluluwa. Ngunit sumagot sila, \"Hindi kami pupunta sa daang iyon.\""
+    }
+  },
+  "the-way-of-holiness": {
+    "title": "Ang Daan ng Kabanalan",
+    "description": "Ibinukod para sa Diyos — ang mga utos na sinaliksik, ang kasakdalang tapat na hinangad, at ang mga damdamin ng puso na sinubok at napatunayang tunay.",
+    "scripture": {
+      "reference": "Mga Hebreo 12:14",
+      "text": "Pagsikapan ninyong makipamuhay nang payapa sa lahat, at pagsikapan ninyong maging banal, sapagkat kung walang kabanalan ay walang sinumang makakakita sa Panginoon."
+    }
+  },
+  "the-preached-word": {
+    "title": "Ang Salitang Ipinangangaral",
+    "description": "Dakilang pangangaral sa pahina — sina Whitefield at Wesley sa buong lakas ng tinig, si Spurgeon sa gitna ng kaniyang mga magsasaka — at ang tagubilin ni Baxter sa bawat pastol ng mga kaluluwa.",
+    "scripture": {
+      "reference": "Mga Taga-Roma 10:14",
+      "text": "Paano nga sila tatawag sa Kaniya kung hindi sila sumampalataya sa Kaniya? At paano sila sasampalataya sa Kaniya kung hindi nila Siya narinig kailanman? At paano sila makaririnig kung walang nagpapahayag?"
+    }
+  },
+  "christ-and-the-cross": {
+    "title": "Si Cristo at ang Krus",
+    "description": "Ang Persona at gawain ng Tagapagligtas — ang Korderong pinatay, ang kahihiyan at tagumpay ng krus, ang kadakilaan ni Cristo, at ang libingang walang laman."
+  },
+  "the-puritans": {
+    "title": "Ang mga Puritano",
+    "description": "Ang payak at mapanuring teolohiya ng mga Puritano — ang peregrino ni Bunyan, si Owen tungkol sa kasalanang nasa loob, ang init ni Watson at ang apoy ni Edwards — doktrinang idinidiin sa puso.",
+    "scripture": {
+      "reference": "Mga Hebreo 4:12",
+      "text": "Sapagkat ang salita ng Diyos ay buhay at mabisa, at mas matalas kaysa sa alinmang tabak na may dalawang talim. Tumatagos ito hanggang sa kaibuturan, humihiwa sa pagitan ng kaluluwa at espiritu, ng mga kasukasuan at utak sa buto, at tinitimbang nito ang mga iniisip at mga hangarin ng puso."
+    }
+  },
+  "abiding-in-christ": {
+    "title": "Pananatili kay Cristo",
+    "description": "Ang sanga sa puno ng ubas — pakikiisa at pakikipag-ugnayan sa Panginoong Jesus, at ang buhay na walang ibang pinagmumulan kundi ang pananatiling malapit sa Kaniya.",
+    "scripture": {
+      "reference": "Juan 15:4",
+      "text": "Manatili kayo sa akin, at mananatili ako sa inyo. Hindi makapamumunga ang sanga nang mag-isa; kailangan nitong manatili sa puno ng ubas. Gayon din, hindi kayo makapamumunga malibang manatili kayo sa akin."
+    }
+  },
+  "women-of-faith": {
+    "title": "Mga Babaeng may Pananampalataya",
+    "description": "Mga ina, misyonera at mistiko — ang pananampalataya ng mga babaeng nanalangin, nagdusa at nangahas, mula sa selda ni Guyon hanggang sa pulpito ng babaeng dating alipin.",
+    "scripture": {
+      "reference": "Mga Kawikaan 31:30",
+      "text": "Maaaring manlinlang ang alindog at naglalahong gaya ng hininga ang ganda, ngunit ang babaing may takot sa PANGINOON ang dapat purihin."
+    }
+  },
+  "voices-of-the-early-church": {
+    "title": "Mga Tinig ng Unang Iglesya",
+    "description": "Ang pananampalataya ng mga unang siglo sa sarili nitong mga salita — ang pusong ibinukas ni Augustine, si Athanasius tungkol sa Salitang nagkatawang-tao, at ang mga liham ng mga martir at mga pastol.",
+    "scripture": {
+      "reference": "Mga Hebreo 12:1",
+      "text": "Kaya nga, yamang napapalibutan din tayo ng ganito kalaking ulap ng mga saksi, iwaksi natin ang bawat pabigat at ang kasalanang napakadaling pumulupot sa atin, at takbuhin natin nang may pagtitiyaga ang takbuhing inilagay sa harap natin."
+    }
+  },
+  "day-by-day": {
+    "title": "Araw-Araw",
+    "description": "Isang babasahin para sa umaga at sa gabi — pang-araw-araw na tinapay na bumubusog sa kaluluwa, mula sa minamahal na mga klasiko ni Spurgeon hanggang sa mga aklat ng tahimik na oras.",
+    "scripture": {
+      "reference": "Mga Panaghoy 3:22–23",
+      "text": "Dahil sa tapat na pag-ibig ng PANGINOON kaya hindi tayo napuksa, sapagkat hindi nauubos ang Kaniyang mga habag. Bago ang mga ito tuwing umaga; napakadakila ng Iyong katapatan!"
+    }
+  },
+  "the-east-african-revival": {
+    "title": "Ang Muling Pagkagising sa Silangang Aprika",
+    "description": "Tukutendereza Yesu — ang pagkagising na nagsimula sa isang burol sa Kampala, lumaganap sa anim na bansa at tumagal nang halos isang siglo, at ang paglakad sa ilaw na itinuro nito.",
+    "scripture": {
+      "reference": "1 Juan 1:7",
+      "text": "Ngunit kung lumalakad tayo sa ilaw, kung paanong Siya ay nasa ilaw, may pakikipag-isa tayo sa isa't isa, at ang dugo ni Jesus, na Kaniyang Anak, ay patuloy na naglilinis sa atin mula sa bawat kasalanan."
+    }
+  },
+  "contemporary-voices": {
+    "title": "Mga Tinig sa Kasalukuyan",
+    "description": "May mga buháy na gabay ang lumang daan — mga guro sa kasalukuyan na sumusulat para sa Silangang Aprika at sa iba pang dako, sinasalubong ang alagad kung nasaan ang mga tanong ngayon.",
+    "scripture": {
+      "reference": "Mga Awit 145:4",
+      "text": "Ang bawat salinlahi ay magpupuri sa Iyong mga gawa sa salinlahing susunod dito at magpapahayag ng Iyong makapangyarihang mga gawa."
+    }
+  },
+  "the-inner-life": {
+    "title": "Ang Panloob na Buhay",
+    "description": "Ang landas na patungo sa kalooban — sina à Kempis, Law at Guyon, ang pag-ibig ng Diyos at ang saradong pinto ng lihim na silid, ang kaluluwang nag-iisang kasama Niya.",
+    "scripture": {
+      "reference": "Mateo 6:6",
+      "text": "Ngunit kapag nananalangin ka, pumasok ka sa isang silid sa loob ng bahay, isara mo ang pinto, at manalangin ka sa iyong Ama na naroon sa lihim. Nakikita ng iyong Ama ang lihim, at gagantihan ka Niya."
+    }
+  },
+  "the-great-awakening": {
+    "title": "Ang Dakilang Pagkagising",
+    "description": "Ang pangangaral na yumanig sa dalawang kontinente — sina Whitefield at Wesley sa ilalim ng langit, si Edwards sa gitna ng kaniyang bayan, si Finney tungkol sa muling pagkagising — at ang doktrinang nasa ilalim ng apoy.",
+    "scripture": {
+      "reference": "Mga Awit 85:6",
+      "text": "Hindi Mo ba kami muling bubuhayin, at hahayaang matuwa sa Iyo ang Iyong bayan?"
+    }
+  },
+  "the-body-of-christ": {
+    "title": "Ang Katawan ni Cristo",
+    "description": "Ang iglesya bilang isang buháy na kabuuan — mga bahagi ng isa’t isa, nakaugnay sa Ulo, at ang paglilingkod at pagpapastol na dumadaloy mula rito.",
+    "scripture": {
+      "reference": "1 Mga Taga-Corinto 12:27",
+      "text": "Kayo ang katawan ni Cristo, at ang bawat isa sa inyo ay isa sa mga bahagi nito."
+    }
+  },
+  "for-those-who-lead": {
+    "title": "Para sa mga Namumuno",
+    "description": "Isang tagubilin sa mga pastol at sa mga nag-aakay ng kaluluwa — ang malasakit ng pastor, ang kapangyarihan ng mangangaral sa panalangin, at kung paano akayin ang mga tao kay Cristo.",
+    "scripture": {
+      "reference": "1 Pedro 5:2",
+      "text": "Alagaan ninyo ang kawan ng Diyos na nasa inyo gaya ng ginagawa ng mga pastol. Pangalagaan ninyo ito nang kusang-loob, ayon sa nais ng Diyos, hindi dahil napipilitan kayo; hindi upang kumita ng salapi, kundi nang may kasabikan."
+    }
+  },
+  "the-wesleys-and-early-methodism": {
+    "title": "Ang mga Wesley at ang Unang Metodismo",
+    "description": "Ang pagkagising na naging isang kilusan — ang mga sermon ni John Wesley at ang kaniyang payak na salaysay, ang inang humubog sa kaniya, at ang alab na sumunod.",
+    "scripture": {
+      "reference": "Lucas 24:32",
+      "text": "Sinabi nila sa isa't isa, \"Hindi ba parang nag-aalab ang ating puso habang kinakausap Niya tayo sa daan at ipinaliliwanag sa atin ang mga Kasulatan?\""
+    }
+  },
+  "foundations-of-the-faith": {
+    "title": "Mga Saligan ng Pananampalataya",
+    "description": "Ang mga sinaunang doktrina, payak na pinanghahawakan — ang pagkakatawang-tao, ang biyaya at kalooban ng Diyos, ang mga utos at ang mga saligang ipinagkatiwala nang minsanan.",
+    "scripture": {
+      "reference": "Judas 3",
+      "text": "Mga minamahal kong kaibigan, pinagsisikapan ko sanang sumulat sa inyo tungkol sa kaligtasang taglay nating lahat, ngunit nakita kong kailangan kong sumulat upang himukin kayong ipaglaban nang buong lakas ang pananampalatayang ipinagkatiwala nang minsanan sa mga banal."
+    }
+  },
+  "saints-of-the-african-diaspora": {
+    "title": "Mga Banal ng Diasporang Aprikano",
+    "description": "Ang ebanghelyong dinala ng mga tinig ng mga Itim — si Richard Allen at ang mga mangangaral na isinilang na malaya, ang mga babae ng kabanalan na hindi napatahimik, at si Crowther sa Niger.",
+    "scripture": {
+      "reference": "Mga Awit 68:31",
+      "text": "Darating mula sa Egipto ang matataas na opisyal; mabilis na itataas ng Cush ang kaniyang mga kamay sa panalangin sa Diyos."
+    }
+  },
+  "the-grace-of-god": {
+    "title": "Ang Biyaya ng Diyos",
+    "description": "Biyaya mula simula hanggang wakas — walang bayad, soberano at sapat, sumasagana sa pinakamasama sa mga makasalanan at umaalalay sa pinakamahinang banal.",
+    "scripture": {
+      "reference": "Mga Taga-Efeso 2:8",
+      "text": "Sapagkat sa biyayang ito kayo naligtas, sa pamamagitan ng pananampalataya. Hindi ito nagmula sa inyo; kaloob ito ng Diyos."
+    }
+  },
+  "victory-over-sin": {
+    "title": "Tagumpay Laban sa Kasalanan",
+    "description": "Ang panloob na pakikipaglaban para sa kabanalan — ang pagpatay sa kasalanan, kalinisan ng puso, mga damdaming naisaayos, at ang daan patungo sa Kabanal-banalang Dako.",
+    "scripture": {
+      "reference": "Mga Taga-Roma 6:14",
+      "text": "Hindi na magiging panginoon ninyo ang kasalanan, sapagkat wala na kayo sa ilalim ng Kautusan kundi nasa ilalim ng biyaya."
+    }
+  },
+  "to-the-ends-of-the-earth": {
+    "title": "Hanggang sa Dulo ng Daigdig",
+    "description": "Ang mga talaarawan ng mga misyonero — si Brainerd sa mga kagubatan, si Taylor sa Tsina, si Carmichael sa India, si Crowther sa Niger — ang ebanghelyong dinala anuman ang kapalit.",
+    "scripture": {
+      "reference": "Mga Gawa 1:8",
+      "text": "Ngunit pagdating sa inyo ng Banal na Espiritu, tatanggap kayo ng kapangyarihan, at kayo ay magiging mga saksi ko sa Jerusalem, sa buong Judea at Samaria, at hanggang sa pinakadulo ng daigdig."
+    }
+  },
+  "faith-for-the-impossible": {
+    "title": "Pananampalataya para sa Imposible",
+    "description": "Pagtitiwala sa salita ng Diyos — ang mga ulila ni Müller na pinakain sa pamamagitan lamang ng panalangin, ang biyaya ng paghihintay sa Kaniya, at ang bangko ng pananampalataya na hindi kailanman nalulugi.",
+    "scripture": {
+      "reference": "Marcos 9:23",
+      "text": "Sinabi ni Jesus sa kaniya, \"'Kung may magagawa Ka!' Ang lahat ay maaaring mangyari sa taong sumasampalataya.\""
+    }
+  },
+  "men-of-valour": {
+    "title": "Mga Lalaking Matapang",
+    "description": "Isang panawagan sa mga lalaki — na manalangin, mamuno, ibigay ang lahat at alagaan ang kawan — mga buhay ng katapangan para sa mga anak na lalaki ng Diyos.",
+    "scripture": {
+      "reference": "1 Mga Taga-Corinto 16:13",
+      "text": "Manatili kayong gising. Manindigan kayo sa pananampalataya. Magpakatapang kayo at magpakalakas."
+    }
+  },
+  "for-teens": {
+    "title": "Para sa mga Kabataan",
+    "description": "Pananampalataya para sa mga taon ng pagbibinata at pagdadalaga — ang paglapit kay Cristo, ang pagiging kabilang sa Kaniyang bayan, at ang tapang na sumunod. Maiikli, payak at tapat na mga aklat, at mga totoong kuwento ng mga buhay na inilaan para sa Kaniya, isinulat para sa mga nakababatang mambabasa o abot ng kanilang pag-unawa.",
+    "scripture": {
+      "reference": "1 Timoteo 4:12",
+      "text": "Huwag mong hayaang maliitin ka ninuman dahil bata ka pa, kundi maging huwaran ka ng mga mananampalataya sa pananalita at pamumuhay, sa pag-ibig, sa pananampalataya at sa kalinisan."
+    }
+  },
+  "soar-like-the-eagle": {
+    "title": "Lumipad Gaya ng Agila",
+    "description": "Ang mga naghihintay sa PANGINOON ay magkakaroon ng panibagong lakas — ang mga klasiko tungkol sa pagkuha ng kalakasan mula sa Diyos kapag ubos na ang sa iyo. Mga aklat para sa mga pagod: upang maghintay, magpahinga, at muling pumailanlang sa mga pakpak na gaya ng sa agila.",
+    "scripture": {
+      "reference": "Isaias 40:31",
+      "text": "Ngunit ang mga naghihintay sa PANGINOON ay magkakaroon ng panibagong lakas. Aakyat sila nang mataas sa nakabukang pakpak gaya ng mga agila. Tatakbo sila at hindi mapapagod; lalakad sila at hindi manghihina."
+    }
+  },
+  "for-young-readers": {
+    "title": "Para sa mga Batang Mambabasa",
+    "description": "Ang pananampalataya, ikinuwento nang payak, para sa mga bata at sa mga nagbabasa kasama nila — ang dakilang kuwento ng paglalakbay pauwi, sa wikang kayang sundan ng isang bata. Isang istanteng lumalago habang mas marami pang muling isinasalaysay at isinusulat para sa mga bata.",
+    "scripture": {
+      "reference": "Mateo 19:14",
+      "text": "Sinabi ni Jesus, \"Hayaan ninyo ang mga bata. Huwag ninyo silang pigilang lumapit sa akin, sapagkat ang kaharian ng langit ay para sa mga katulad nila.\""
+    }
+  },
+  "humility": {
+    "title": "Kababaang-loob",
+    "description": "Ang mapagpakumbabang pag-iisip ni Cristo — ang biyayang nasa ilalim ng bawat ibang biyaya, at ang daan paitaas na bumababa.",
+    "scripture": {
+      "reference": "1 Pedro 5:6",
+      "text": "Kaya magpakababa kayo sa ilalim ng makapangyarihang kamay ng Diyos, upang itaas Niya kayo sa tamang panahon."
+    }
+  },
+  "suffering-and-hard-times": {
+    "title": "Pagdurusa at Mahihirap na Panahon",
+    "description": "Para sa araw na gumuho ang lahat — ang mga klasiko tungkol sa pagtitiwala sa Diyos sa pagkawala, sa kalungkutan at sa baluktot na bahagi ng ating kapalaran.",
+    "scripture": {
+      "reference": "Mga Awit 34:18",
+      "text": "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso, at sinasagip ang mga taong durog ang espiritu."
+    }
+  }
+}
