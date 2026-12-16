@@ -62205,6 +62205,21 @@
 				474
 			]
 		},
+		"tl/absolute-surrender": {
+			"ground": "dde9e1f7bdd7080ef5569f98b85267ea3d6a9e64fc7a0244eaef50bba3e1498b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/amanda-smith-autobiography-children": {
 			"ground": "b3f09c983e24fd9aa3972e2a938526edb3bfe618efb77e46c9120d674de89143",
 			"style": "young",
@@ -62238,6 +62253,21 @@
 				290,
 				504
 			]
+		},
+		"tl/answers-to-prayer": {
+			"ground": "0bebbcb64e2f823239b36f3eaf5010be22661a213c94e8a597cd310e9f323a69",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/oxblood",
+			"bar": 0.105,
+			"caps": false,
+			"sitemark": null
 		},
 		"tl/around-the-wicket-gate": {
 			"ground": "14a6a77b6503c7ef692d32d9978e7e2ecfbc937a3d5b66f1abacc090eaf92a8a",
