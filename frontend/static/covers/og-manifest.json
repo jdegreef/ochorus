@@ -33191,6 +33191,21 @@
 				524
 			]
 		},
+		"ja/amos": {
+			"ground": "8871abc46aef29c32bafc4a3a97e60f9a902c5fb4e3ad1bd5c95e7e7cadf9421",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "03adefc4e879cbf24d71a0449eb4f304da57576f8c70da4ffe203cd122e0f6c4",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/answers-to-prayer": {
 			"ground": "228f1a9c57a57f632e7680fb3e4bba1c794d689b20fc6549e76611a96c88e7f7",
 			"style": "revival",
