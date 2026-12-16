@@ -40497,6 +40497,21 @@
 				361
 			]
 		},
+		"ko/revelation": {
+			"ground": "c5e289b3035c8f9a0e29c1138254e7180e33a28200a538e31fdcc185f76def07",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1c5998f54f1b066d0e61a9ef848a701ae40b1b0beb0a1cdb28e577febd2b4e3c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/rise-up-men-of-god-2": {
 			"ground": "24633be6f1fc165b5b79bf7ff5009c700110f55504711a0bca4eaa5fba9eb84d",
 			"style": "originals",
