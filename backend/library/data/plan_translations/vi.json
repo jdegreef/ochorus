@@ -224,5 +224,26 @@
   "note": [
    "Vietnamese Bible reading shelf (Open Word Bible, build_owb_book --language vi, romans.vi, 2026-12-16): key-teachings-of-martin-luther.vi plus the OWB-vi Romans edition make this plan creatable in vi. No Scripture quoted. AI-written."
   ]
+ },
+ "easter-the-risen-lord": {
+  "title": "Lễ Phục Sinh: Chúa đã sống lại",
+  "description": "Tám ngày, từ Chúa Nhật Phục Sinh đến Chúa Nhật tuần sau, mỗi ngày một chương về sự sống lại trong bản Open Word Bible: ngôi mộ trống và Ma-ri trong vườn, con đường đến Em-ma-út, Đại Mạng Lệnh, người thanh niên trong ngôi mộ, bữa sáng bên bờ hồ, lời của Phao-lô về Đấng đầu tiên sống lại từ cõi chết, phép báp-têm dẫn vào đời sống mới, và Đấng Hằng Sống giữa các chân đèn. Mỗi ngày khoảng bốn phút.",
+  "note": [
+   "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi): its sources became all published in Vietnamese when the last New Testament books (Philippians to Revelation) shipped in this PR. AI-drafted."
+  ]
+ },
+ "new-testament-gospels-woven": {
+  "title": "Tân Ước trong một năm, xen kẽ các sách Phúc Âm",
+  "description": "Toàn bộ Tân Ước trong bản Open Word Bible, mỗi ngày một chương, năm ngày một tuần: 260 chương trải đều trong một năm, còn những ngày cuối tuần để đọc bù phần bị lỡ. Các sách Phúc Âm mở đầu mỗi phần của năm và các thư tín đi theo sau, nên bạn không bao giờ rời xa cuộc đời Đức Giê-xu quá vài tháng. Mỗi ngày khoảng bốn phút.",
+  "note": [
+   "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi): its sources became all published in Vietnamese when the last New Testament books (Philippians to Revelation) shipped in this PR. AI-drafted."
+  ]
+ },
+ "new-testament-in-90-days": {
+  "title": "Tân Ước trong 90 ngày",
+  "description": "Toàn bộ Tân Ước trong bản Open Word Bible theo thứ tự, từ Ma-thi-ơ đến Khải Huyền: cả 260 chương trong 90 ngày. Phần lớn các ngày gồm hai đến bốn chương, khoảng mười phút, được chia sao cho phần đọc mỗi ngày đều nhau và kết thúc trong cùng một sách; những thư ngắn nhất có ngày riêng. Đi qua bốn sách Phúc Âm, những ngày đầu của Hội Thánh trong sách Công Vụ, các thư của Phao-lô và của các sứ đồ khác, đến trời mới và đất mới.",
+  "note": [
+   "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi): its sources became all published in Vietnamese when the last New Testament books (Philippians to Revelation) shipped in this PR. AI-drafted."
+  ]
  }
 }

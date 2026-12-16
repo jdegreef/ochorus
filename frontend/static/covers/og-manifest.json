@@ -69111,6 +69111,51 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"vi/1-john": {
+			"ground": "2089545420def74127302e605e4fb4e4284f7ca331cf87fb138400dc6b3a87bd",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/1-peter": {
+			"ground": "1f14aabb7f600258a8e264b738f1b5a6af79e4fc40164fd60b9059ccbfa03d76",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/1-thessalonians": {
+			"ground": "dbda74e650481dd76a9951fe0c3841eab52f6f1b1e70dc7d2c4bfd0a26bbd2dd",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/1-timothy": {
 			"ground": "c9b73db940ce11c91ef19239d54012e293dd069251e2fac70646d40b04b0daef",
 			"style": "devotional",
@@ -69141,8 +69186,68 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"vi/2-john": {
+			"ground": "d445e3631617282350d830e226937983901b9054fcc686f75663f2eacf8a3624",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/2-peter": {
+			"ground": "2f24fcf9276dbd3f43e826a20fbcb5b0e2fcdfbc5f754aa0077f043bdf3c923b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/2-thessalonians": {
+			"ground": "c0499fbec5b0428aad153be7590fcafffe828403282baffe985e5dd2588c1c7a",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/2-timothy": {
 			"ground": "512a9aac7c541308aaa0e69bb7421bca34978f95109fc4a7f81f30b2d93594ec",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/3-john": {
+			"ground": "5356348f7d4066bc5be34eb2de1b7f64fe21d8b345f3825a1c0446916f8463f5",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -69645,6 +69750,21 @@
 				299,
 				496
 			]
+		},
+		"vi/colossians": {
+			"ground": "f20f0db562e12d248fe61dccc3732a34efe30197ecf5040e7d4a0d19b77d8f5e",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/confessions": {
 			"ground": "aaf976f27cb642df82eb5eca3b8cf5a0fedfe1f87426f0bccd74c565e4bd60c7",
@@ -70194,6 +70314,21 @@
 				606
 			]
 		},
+		"vi/hebrews": {
+			"ground": "cca6c9dd6664ec10d0c11eeaa3f433ae6f9a1de35bacab06232555ae3f204868",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/holy-in-christ": {
 			"ground": "5f0b68ea99c835fbdb948baf1715c1acf6f3df59e9b3c92393c0c8dd7cde11a1",
 			"style": "devotional",
@@ -70304,6 +70439,21 @@
 				477
 			]
 		},
+		"vi/james": {
+			"ground": "f9e38778ee858bbf0864f00aacf21b5945dd069145402ff9f7bb7bce737a6e66",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/jesus-himself-2": {
 			"ground": "bec6fd95d0936e2f01d3b4aa16dddca5c850db83d48859c47749c3723f2b993f",
 			"style": "devotional",
@@ -70382,6 +70532,21 @@
 				314,
 				481
 			]
+		},
+		"vi/jude": {
+			"ground": "77a91198aa2f76aa19ba22d0e32ed5cbbef5d8d7624b29aa5db551459679f062",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/key-teachings-of-a-b-simpson": {
 			"ground": "9fa6669eaf7d78970687d556d0574e79a16c0ab14dad1d841fff626815de8f48",
@@ -71003,6 +71168,36 @@
 				519
 			]
 		},
+		"vi/philemon": {
+			"ground": "2a9525c2933c8ff29be0dde23f315237d65651d908810ccfe8037457c6b0c1e4",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/philippians": {
+			"ground": "3f9aca302f01fe3a0c598a5fda4a5af3ea2d561820c072b48b209ffc11703cca",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/pilgrims-progress": {
 			"ground": "f6be32b5a79162fd934474908d860b6602716427012908716c5526291c6e676e",
 			"style": "press",
@@ -71251,6 +71446,21 @@
 				173,
 				395
 			]
+		},
+		"vi/revelation": {
+			"ground": "ce21a0a4fd96c70e476bef36a88096cfde6e643ef9951603c9fc64859ce0bfd8",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/rise-up-men-of-god-2": {
 			"ground": "856b67a4cc6fb77de9b34ce60c1928fb6a6938999bb70e78aae8411edbcb5a44",
@@ -72190,6 +72400,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"vi/titus": {
+			"ground": "4fc0a15c658f31ab4dcd1791311620843e9123356dc8bad52beb82b715685dbc",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/true-vine": {
 			"ground": "128b8534466b56fce047270220f3ae596ad269dae0ee99cec7accf7a3b29a752",
