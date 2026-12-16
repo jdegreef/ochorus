@@ -40056,6 +40056,21 @@
 				519
 			]
 		},
+		"ko/philemon": {
+			"ground": "b171696fbf8f93102fb371c03a5b53505c9f289971ab6fb1551fb40071044183",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "b7d42ea6908c2342f26e2ea3c4fa5536c4ee958ed5c2d1b070564950f3260205",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/philippians": {
 			"ground": "46033a2623b3d690e6a0cea9eca00681dbd8099c6aa85b2a5d3cb0cd52b6d500",
 			"style": "devotional",
