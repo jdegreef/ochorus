@@ -38913,6 +38913,21 @@
 				496
 			]
 		},
+		"ko/galatians": {
+			"ground": "935e6c73d37b5bfe4150dab4e45244a78b1a52f2a1be8563e1c88c3a94eb0913",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "ae6d7eb9564290b5a3810f06fd36828acc533040d414dd1b5834975e80f4bd76",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/genesis": {
 			"ground": "52501f8a600746e523257edb7dc7a14e3a40e5895bc79b54790554aa1558aa2f",
 			"style": "devotional",
