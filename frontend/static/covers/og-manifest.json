@@ -39971,6 +39971,21 @@
 				409
 			]
 		},
+		"ko/lamentations": {
+			"ground": "a5ecbe5b0e8d879d9da15427a75ccfddbf50d79c9f01d73e1d56edecf1907f3f",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "d86542160177d74d200ec7dac34026889f54b39ac95f3765d99d8de9ae222279",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/leviticus": {
 			"ground": "fcb543d6f285b4001275a15090ab9649deeaa89c794c89bd3a1b7411427de017",
 			"style": "devotional",
