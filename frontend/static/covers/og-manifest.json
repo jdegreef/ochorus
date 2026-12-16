@@ -40327,6 +40327,21 @@
 				457
 			]
 		},
+		"ko/micah": {
+			"ground": "b98dc22226d8d99ff5bb2e8a3aad39913413e95496cf6a66ed7a576322f6a30a",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/ministry-of-intercession": {
 			"ground": "0abc17a9d3a2886f6c4b18da5b991ba112fbb87f9329c1ab017d6a54b2f62c58",
 			"style": "devotional",
