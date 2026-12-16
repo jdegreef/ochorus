@@ -1,0 +1,68 @@
+{
+ "kind": "sermon",
+ "slug": "how-to-cultivate-the-holy-spirits-companionship",
+ "language": "tl",
+ "job_issue": 12465,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "John 14:16-18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "split across the first two paragraphs as in the English, with Tozer's \"said Jesus\" set as a speech tag"
+  },
+  {
+   "reference": "Amos 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 42,
+   "why": "OWB-tl reads \"malibang nagkasundo silang magtagpo\" (unless they agreed to meet) where Tozer's KJV has \"except they be agreed\"; OWB quoted, and his repeated rhetorical form shortened in his own prose to \"malibang nagkasundo sila\""
+  },
+  {
+   "reference": "Isaiah 60:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 56,
+   "why": "last clause; OWB \"pararangalan\" (honour) for KJV \"make glorious\""
+  },
+  {
+   "reference": "Genesis 5:24",
+   "status": "self_rendered",
+   "block_index": 61,
+   "why": "applied to Jim Drish in Tozer's prose"
+  },
+  {
+   "reference": "Micah 6:8",
+   "status": "self_rendered",
+   "block_index": 62,
+   "why": "allusion"
+  },
+  {
+   "reference": "1 Corinthians 2:4",
+   "status": "self_rendered",
+   "block_index": 67,
+   "why": "Tozer's paraphrase of Paul"
+  },
+  {
+   "reference": "1 Peter 3:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 69,
+   "why": "phrase quoted"
+  },
+  {
+   "reference": "Job 11:12",
+   "status": "self_rendered",
+   "block_index": 69,
+   "why": "allusion"
+  },
+  {
+   "reference": "Mark 10:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 77,
+   "why": "second sentence; the wedding formula in the preacher's mouth"
+  }
+ ]
+}
