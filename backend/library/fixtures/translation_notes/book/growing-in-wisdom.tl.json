@@ -3,7 +3,7 @@
  "slug": "growing-in-wisdom",
  "language": "tl",
  "job_issue": 12381,
- "pull_request": null,
+ "pull_request": 12623,
  "note": [
   "Scripture authority is the Open Word Bible (OWB), Balanced edition, Tagalog (bundled owb-tl, CC0), as Tagalog quotes OWB for every work. The English NIV wording and attribution are replaced by OWB's; where OWB's wording differs from the NIV the author quotes, the quotation follows OWB.",
   "A `mined` row is a quotation whose words are exact OWB-tl, checked against the bundled text: the whole verse, a span of it, or pieces of it joined with '…'. Quote marks are typography (OWB's straight quotes become curly; quote marks OWB prints inside a verse are left out). block_index counts per chapter (chapter_order), splitting on </p>, </li>, </blockquote> and </h1-6>.",

@@ -3,7 +3,7 @@
  "slug": "prayer-the-pulse-of-life",
  "language": "tl",
  "job_issue": 12348,
- "pull_request": null,
+ "pull_request": 12623,
  "note": [
   "Quotes the Open Word Bible, Balanced edition, Tagalog (owb-tl, CC0) verbatim, as Tagalog does for every work. A `mined` row is a quotation whose words are exact OWB-tl (OWB's straight inner quotes set as ‘ ’ inside “ ”, punctuation only), checked against the bundled text. A `self_rendered` row is a verse the author adapts or argues from the KJV wording, rendered by the translator. Where OWB's wording differs from the KJV/ESV the author quotes, the quotation follows OWB."
  ],
