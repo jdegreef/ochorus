@@ -62367,6 +62367,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/a-retrospect": {
+			"ground": "a2f3620e5e366962419dadaf81b27efb10f1ccf1500bf8bdece705847c90d249",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/a-retrospect-children": {
 			"ground": "f20ef90d8785c350fa7f7302f8ace65f0ae1bd2d162608d7587ee9b9d7cae960",
 			"style": "young",
