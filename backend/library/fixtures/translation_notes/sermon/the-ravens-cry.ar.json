@@ -4,201 +4,211 @@
   "language": "ar",
   "job_issue": 3802,
   "pull_request": null,
+  "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
   "references": [
     {
       "reference": "Psalms 147:9",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 0
+      "block_index": 0,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Luke 12:24",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
+      "block_index": 5,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 77:9a",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 8
+      "block_index": 8,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Esther 4:16",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Genesis 32:26",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Genesis 1:26",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 13
+      "block_index": 13,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Luke 18:13",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 25
-    },
-    {
-      "reference": "Luke 18:13",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 38
-    },
-    {
-      "reference": "Luke 18:13",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 46
+      "block_index": 25,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Matthew 11:12",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 29
+      "block_index": 29,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Micah 7:18",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 33
+      "block_index": 33,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Luke 15:24",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 33
+      "block_index": 33,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Romans 10:13",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 36
+      "block_index": 36,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 50:15",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 36
+      "block_index": 36,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Mark 16:15",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 36
+      "block_index": 36,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Mark 16:16",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 36
+      "block_index": 36,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Acts 16:31",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 36
+      "block_index": 36,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Acts 2:38",
-      "status": "self_rendered",
-      "block_index": 36
-    },
-    {
-      "reference": "John 3:7",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 40
-    },
-    {
-      "reference": "Psalms 118:12",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 42
-    },
-    {
-      "reference": "Proverbs 15:8a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 43
-    },
-    {
-      "reference": "Luke 23:34",
-      "status": "self_rendered",
-      "block_index": 46
+      "block_index": 36,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Hosea 14:2",
       "status": "self_rendered",
-      "block_index": 37
+      "block_index": 37,
+      "why": "Re-personed and merged: Spurgeon tells sinners God will 'receive you graciously' and that they will offer 'the calves of your lips'; OWB has the people's prayer 'واقبل ما هو صالح، فنقدّم شفاهنا بدل الثيران'. The second clause keeps OWB's words in the second person."
     },
     {
       "reference": "Hosea 14:4",
       "status": "self_rendered",
-      "block_index": 37
+      "block_index": 37,
+      "why": "Re-personed: OWB has 'سأحبّهم بسخاء'; Spurgeon addresses his hearers, so 'ويحبّكم بسخاء'."
+    },
+    {
+      "reference": "Luke 18:13",
+      "status": "mined",
+      "block_index": 38,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 3:7",
+      "status": "mined",
+      "block_index": 40,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Psalms 118:12",
+      "status": "mined",
+      "block_index": 42,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Proverbs 15:8a",
+      "status": "mined",
+      "block_index": 43,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Luke 18:13",
+      "status": "mined",
+      "block_index": 46,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Luke 23:34",
+      "status": "self_rendered",
+      "block_index": 46,
+      "why": "Spurgeon puts Christ's intercession in his own words, 'Father, forgive them through My precious blood': OWB's opening 'يا أبتِ، اغفر لهم' is kept, the rest is the preacher's."
     },
     {
       "reference": "1 Kings 18:43",
-      "status": "self_rendered",
-      "block_index": 51
+      "status": "mined",
+      "block_index": 51,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 27:8",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 55
+      "block_index": 55,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Exodus 14:15",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 55
+      "block_index": 55,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Isaiah 49:8",
-      "status": "self_rendered",
-      "block_index": 55
+      "status": "mined",
+      "block_index": 55,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Isaiah 44:22",
-      "status": "self_rendered",
-      "block_index": 55
+      "status": "mined",
+      "block_index": 55,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Isaiah 43:1",
-      "status": "self_rendered",
-      "block_index": 55
+      "status": "mined",
+      "block_index": 55,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 3:18",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 64
-    },
-    {
-      "reference": "John 3:18",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 65
+      "block_index": 64,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 6:47",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 64
+      "block_index": 64,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 3:18",
+      "status": "mined",
+      "block_index": 65,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "1 John 5:10",
-      "status": "self_rendered",
-      "block_index": 67
+      "status": "mined",
+      "block_index": 67,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     }
   ]
 }
