@@ -70539,6 +70539,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"vi/hosea": {
+			"ground": "3188d959c8f9f6c1b74780174b3375c1361396b833c58f3c331f15144db28b3c",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/how-to-bring-men-to-christ": {
 			"ground": "221d09cf0d94f2be4ee4dd8d0eafb303e33a4057e96aa1512d74883c0fc11bdb",
 			"style": "revival",
