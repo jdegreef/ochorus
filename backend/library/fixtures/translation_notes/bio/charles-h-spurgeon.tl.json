@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "charles-h-spurgeon",
+ "language": "tl",
+ "job_issue": 12476,
+ "note": [
+  "Isaiah 45:22 is quoted from OWB-tl (“Humarap kayo sa akin at maligtas, bawat sulok ng lupa!”); the preacher's own cry to the young man, “Look to Jesus Christ”, is his words, not the verse, and is rendered plainly as “tumingin ka kay Jesu-Cristo”."
+ ],
+ "references": [
+  {
+   "reference": "Isaiah 45:22a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
