@@ -64192,6 +64192,38 @@
 				518
 			]
 		},
+		"tl/the-god-of-all-comfort": {
+			"ground": "ab96da0752c44139fbd6a410cc44cf91691d891e7a690630dea6fbcd37ee0517",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[79, 102, 521, 131]
+				],
+				"title": [
+					[130, 254, 470, 336],
+					[107, 326, 493, 408],
+					[83, 398, 517, 480]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				259,
+				536
+			]
+		},
 		"tl/the-imitation-of-christ": {
 			"ground": "43163d74995434c0ef40ec3d1d0b7dff80a031cd77a38a3e3994598455d5690e",
 			"style": "devotional",

@@ -1,0 +1,25 @@
+{
+ "why": "English slips found while translating The God of All Comfort to Tagalog (job #12363), beyond those already fixed for the Indonesian job (the-god-of-all-comfort.id-11572.json): the Exodus 3:13 epigraph labelled 3:14, a stray '(Holy Bible, ' source label (3x), a stray closing quote after 'perfect', and two misnamed figures: the 2 Chronicles 20 fight of faith is Jehoshaphat's, not Hezekiah's, and the 'covenant with death' lament (Isaiah 28:15) is Isaiah's, not Jeremiah's.",
+ "replacements": [
+  [
+   "<p>Exodus 3:14 The vital",
+   "<p>Exodus 3:13 The vital"
+  ],
+  [
+   "(Holy Bible, ",
+   "("
+  ],
+  [
+   "fight of King Hezekiah",
+   "fight of King Jehoshaphat"
+  ],
+  [
+   "it must be perfect’;",
+   "it must be perfect;"
+  ],
+  [
+   "The prophet Jeremiah, when lamenting",
+   "The prophet Isaiah, when lamenting"
+  ]
+ ]
+}
