@@ -3,53 +3,61 @@
  "slug": "self-denial-versus-self-assertion",
  "language": "ar",
  "job_issue": 11068,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
    "reference": "Luke 9:23",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 0
-  },
-  {
-   "reference": "2 Corinthians 11:23",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 4
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Corinthians 6:20",
    "status": "self_rendered",
-   "block_index": 2
+   "block_index": 2,
+   "why": "Re-personed and unquoted ('we are bought with a price'), in OWB's words: «اشتُرينا ودُفع ثمننا» from OWB's «لقد اشتُريتم، ودُفع ثمنكم»."
   },
   {
    "reference": "Romans 12:1",
    "status": "self_rendered",
-   "block_index": 2
+   "block_index": 2,
+   "why": "Unquoted allusion ('our bodies we must present to Him'); OWB: «قدّموا أجسادكم لله»."
   },
   {
    "reference": "Galatians 2:20",
    "status": "self_rendered",
-   "block_index": 4
+   "block_index": 4,
+   "why": "Unquoted allusion ('crucified together with Christ'), re-personed to 'we'."
   },
   {
    "reference": "1 Corinthians 15:31",
    "status": "self_rendered",
-   "block_index": 4
+   "block_index": 4,
+   "why": "Unquoted paraphrase ('dying daily'), third person; OWB: «أنا أموت كلّ يوم»."
+  },
+  {
+   "reference": "2 Corinthians 11:23",
+   "status": "mined",
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 18:23-35",
    "status": "self_rendered",
-   "block_index": 6
+   "block_index": 6,
+   "why": "The parable cited and retold in Taylor's words, not quoted."
   },
   {
    "reference": "Matthew 6:14-15",
    "status": "self_rendered",
-   "block_index": 6
+   "block_index": 6,
+   "why": "Cited and paraphrased ('on express condition of His servant's forgiving as he is forgiven'), not quoted."
   },
   {
    "reference": "John 18:36",
    "status": "self_rendered",
-   "block_index": 7
+   "block_index": 7,
+   "why": "Unquoted, third person ('Him whose kingdom is not of this world'), in OWB's words «لا تأتي من هذا العالم»."
   }
  ]
 }
