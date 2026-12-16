@@ -62756,6 +62756,21 @@
 				515
 			]
 		},
+		"tl/divine-healing": {
+			"ground": "1d3464a03755bf69db4e82b268b56f83de2e507d9174a790a16e8546d4d55010",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/epistles-of-ignatius": {
 			"ground": "6668f605befcb0117c43e9cf7c39b37078259118cc557a200d821d1be0e47d4e",
 			"style": "inscriptional",
