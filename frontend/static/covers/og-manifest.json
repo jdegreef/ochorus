@@ -69156,6 +69156,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"vi/2-thessalonians": {
+			"ground": "c0499fbec5b0428aad153be7590fcafffe828403282baffe985e5dd2588c1c7a",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/2-timothy": {
 			"ground": "512a9aac7c541308aaa0e69bb7421bca34978f95109fc4a7f81f30b2d93594ec",
 			"style": "devotional",
