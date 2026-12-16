@@ -696,6 +696,43 @@ LANGUAGES = {
         ),
         defaults={"deity_pronoun": 1},
     ),
+    # OWB's own Persian notes (`i18n/fa.json` disputed_note, disputed_note_mark),
+    # with the book left to {book}. OWB-fa quotes in « » itself. Persian writes
+    # no capitals, so the pronoun setting changes nothing; the default is kept
+    # to match the bundled text (`scripts/build_owb_bible.py --language fa`).
+    "fa": Language(
+        introduction="مقدمه",
+        conclusion="سخن پایانی",
+        attribution=(
+            "متن کتاب‌مقدس از Open Word Bible ({site})، فارسی، سطح متعادل، "
+            "commit {commit}: تحت CC0 1.0 به مالکیت عمومی تقدیم شده است. "
+            "مقدمه و سخن پایانی را Ochorus نوشته است."
+        ),
+        disputed_note=(
+            "کهن‌ترین نسخه‌های خطی {book} {ref} را ندارند. بیشتر کتاب‌مقدس‌ها، "
+            "مانند این‌جا، آن را جدا و درون قلاب چاپ می‌کنند."
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "کهن‌ترین نسخه‌های خطی مرقس در 16:8 پایان می‌یابند. دو پایانی که پس از "
+            "آن می‌آیند، یکی کوتاه و دیگری بلندتر در 16:9 تا 20، بعدها افزوده شدند. "
+            "بیشتر کتاب‌مقدس‌ها، مانند این‌جا، آنها را جدا و درون قلاب چاپ می‌کنند."
+        )},
+        # "برای رهبر سرایندگان.", "مزمور داود.", "از داود.", "سرود درجات.",
+        # "مسکیل.", "بر گتیت.", "دعای موسی، مرد خدا.": one sentence each. "از"
+        # takes only a psalmist's name, so Psalm 130's "از آب‌های ژرف تو را
+        # می‌خوانم" stays in the psalm; "بر" takes one word, so "بر من فیض نما"
+        # stays too. A tune named in quotation marks (Psalm 57: با آهنگ «نابود
+        # مکن.») ends its sentence inside them.
+        psalm_title=re.compile(
+            r"(?:(?:برای (?:رهبر سرایندگان|نی‌ها|یادآوری|آموختن|یدوتون)"
+            r"|با سازهای زهی[^.!?\n]*"
+            r"|بر (?!من\b)[^\s.!?،؛\n]+"
+            r"|(?:مزمور|مزموری|سرود|مسکیل|مکتام|شگایون|دعای)\b[^.!?\n]*"
+            r"|از (?:داود|آساف|سلیمان|موسی|پسران قورح|هیمان|ایتان)\b[^.!?\n]*)\."
+            r"|با آهنگ «[^»\n]*»)[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+    ),
 }
 
 
