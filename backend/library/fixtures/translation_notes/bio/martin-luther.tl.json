@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "martin-luther",
+ "language": "tl",
+ "job_issue": 12511,
+ "note": [
+  "Romans 1:17b (KJV \"the just shall live by faith\") takes OWB-tl's words, “ang matuwid ay mabubuhay sa pamamagitan ng pananampalataya”, in the bio and its Q&A. Psalm 46 is only named (the hymn), not quoted."
+ ],
+ "references": [
+  {
+   "reference": "Romans 1:17b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}

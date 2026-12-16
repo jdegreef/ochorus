@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "catherine-booth",
+ "language": "tl",
+ "job_issue": 12510,
+ "note": [
+  "Both recited verses take OWB-tl's words: 2 Corinthians 6:14a “Huwag kayong makipamatok sa mga hindi sumasampalataya” (KJV “unequally yoked”) and the deathbed text 2 Corinthians 12:9a “Sapat na sa iyo ang Aking biyaya”, in the bio and its Q&A."
+ ],
+ "references": [
+  {
+   "reference": "2 Corinthians 6:14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Corinthians 12:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
