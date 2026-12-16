@@ -252,5 +252,33 @@
   "note": [
    "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi, proverbs.vi, 2026-12-16): the quotes of Proverbs 1:7 and 31:25 are owb-vi's words. AI-written."
   ]
+ },
+ "advent-in-scripture": {
+  "title": "Mùa Vọng trong Kinh Thánh",
+  "description": "Hai mươi lăm ngày, từ 1 tháng 12 đến Lễ Giáng Sinh, mỗi ngày một chương theo bản Open Word Bible. Trước hết là các lời hứa: con rắn bị giày đạp, phước lành cho Áp-ra-ham, ngôi sao ra từ Gia-cốp, ngôi đời đời của Đa-vít, và Con Trẻ, Đầy Tớ và ánh sáng trong Ê-sai, cùng với Chồi của Giê-rê-mi, Bết-lê-hem của Mi-chê và sứ giả của Ma-la-chi. Rồi đến Ngôi Lời trở nên xác thịt, Gáp-ri-ên và Ma-ri, giấc mơ của Giô-sép, sự giáng sinh vào đêm Giáng Sinh và các nhà thông thái vào ngày Giáng Sinh. Khoảng ba phút mỗi ngày.",
+  "note": [
+   "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi, malachi.vi, 2026-12-16). No Scripture quoted. AI-written."
+  ]
+ },
+ "bible-in-a-year": {
+  "title": "Kinh Thánh trong một năm",
+  "description": "Trọn bộ Kinh Thánh theo bản Open Word Bible, từ Sáng Thế Ký đến Khải Huyền theo đúng thứ tự: tất cả 1.189 chương trong 365 ngày. Phần lớn các ngày gồm hai đến bốn chương, khoảng mười phút, được chia sao cho các ngày dài gần bằng nhau và không vượt ra ngoài một sách; các thi thiên đi chung vài bài một ngày, còn những thư ngắn nhất được trọn một ngày riêng. Đi qua luật pháp và lịch sử, các thi sĩ và các nhà tiên tri, các sách Phúc Âm, các thư tín và cuộc sáng tạo mới.",
+  "note": [
+   "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi, malachi.vi, 2026-12-16). No Scripture quoted. AI-written."
+  ]
+ },
+ "lent-the-road-to-the-cross": {
+  "title": "Mùa Chay: con đường đến thập tự giá",
+  "description": "Bốn mươi bài đọc cho bốn mươi ngày Mùa Chay theo bản Open Word Bible. Hãy bắt đầu vào Thứ Tư Lễ Tro và đọc từ thứ Hai đến thứ Bảy, nghỉ vào các ngày Chúa Nhật, thì Thứ Sáu Thánh và Thứ Bảy Thánh sẽ rơi đúng vào các chương của mình. Từ lời kêu gọi hãy hết lòng trở lại, qua chiên con, Lễ Vượt Qua và người đầy tớ chịu khổ, đến Chúa Giê-xu quyết chí đi lên Giê-ru-sa-lem; cuộc Thương Khó theo Ma-thi-ơ, Mác và Lu-ca; điều thập tự giá đã hoàn thành, trong các thư Hê-bơ-rơ, Rô-ma, Phi-líp và thư của Phi-e-rơ; và Tuần Thánh từng ngày một theo Giăng. Khoảng năm phút mỗi ngày.",
+  "note": [
+   "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi, joel.vi, 2026-12-16). No Scripture quoted. AI-written."
+  ]
+ },
+ "the-story-of-the-bible": {
+  "title": "Câu chuyện của Kinh Thánh",
+  "description": "Hai tháng đi qua một câu chuyện duy nhất mà cả Kinh Thánh kể lại, mỗi ngày một chương theo bản Open Word Bible: sự sáng tạo và sự sa ngã, lời hứa cho Áp-ra-ham, Lễ Vượt Qua và biển cả, luật pháp và xứ sở, Đa-vít và lời hứa về một vị vua, các nhà tiên tri, cuộc lưu đày và sự trở về; rồi Chúa Giê-xu giáng sinh, giảng dạy, chịu đóng đinh và sống lại, Thánh Linh được đổ xuống trên Hội Thánh, và cuộc sáng tạo mới nơi Đức Chúa Trời ngự với dân Ngài. Sáu mươi chương then chốt, mỗi chương khoảng bốn phút.",
+  "note": [
+   "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi, malachi.vi, 2026-12-16). No Scripture quoted. AI-written."
+  ]
  }
 }
