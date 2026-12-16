@@ -3,7 +3,7 @@
  "slug": "divine-healing",
  "language": "tl",
  "job_issue": 12361,
- "pull_request": null,
+ "pull_request": 12685,
  "note": [
   "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work (from its launch, 2026-12-16). A `mined` row is a quotation whose words are exact OWB-tl; a `self_rendered` row is a verse the author adapts, re-persons or argues from the KJV wording, rendered by the translator. Where OWB's wording differs from the KJV the author quotes, the translation follows OWB.",
   "Ch. 2: the epigraph gives OWB's Matthew 17:20 (“Dahil napakaliit ng inyong pananampalataya”, “because your faith is so small”), but the chapter title and Murray's argument turn on the KJV's “because of your unbelief”, so those two repetitions keep “dahil sa inyong kawalan ng pananampalataya” (self_rendered). Ch. 7: Mark 9:23's KJV “If thou canst believe” is rendered by the translator; the RV form Murray then quotes matches OWB. Ch. 8: Genesis 2:7's “living soul” is kept as “kaluluwang buháy” because Murray argues from the soul (OWB: “nilalang na may buhay”). Ch. 22: Psalm 78:41 keeps the KJV's “limited” (“naglimita”), which the argument needs (OWB: “sinugatan”); Romans 6:5 is Murray's French-version “one plant with him”. Ch. 24: OWB has no “fervent” in James 5:16, so Murray's point keeps “taimtim” (the word OWB uses for Elijah's prayer in 5:17). Ch. 28: Job 42:6 follows OWB's “binabawi ko ang aking sinabi” where the KJV reads “I abhor myself”. Ch. 32: the epigraph “Kayo ang mga sanga” and the closing “Ako ang puno ng ubas; kayo ang mga sanga” are both exact OWB John 15:5; the verse-consistency pin absorbs the pair with women-who-moved-heaven-2, which quotes the verse's other half."
