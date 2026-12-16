@@ -25720,6 +25720,21 @@
 				319
 			]
 		},
+		"hi/hebrews": {
+			"ground": "ae3269df2f7295afe9c07918c14f9c9fc336af4e9f9cba2a4162e6da7857122a",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/holy-in-christ": {
 			"ground": "9548306eb5b753d5761749d65f65005dc83983254c48a15f6445757b439f335c",
 			"style": "devotional",
