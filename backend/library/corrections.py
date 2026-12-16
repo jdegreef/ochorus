@@ -2541,7 +2541,7 @@ BODY_CORRECTIONS: dict[str, dict] = {
              '<blockquote><em>"Nimeelezwa kikamilifu yote uliyoyatenda ... na jinsi ulivyomwacha baba yako na mama yako, na nchi ulikozaliwa, ukaja kwa watu usiowajua tangu hapo. Bwana na akulipe kwa kazi yako, nawe upewe thawabu kamili na Bwana, Mungu wa Israeli, ambaye chini ya mbawa zake umekuja kutumainia" (Ruthu 2:11, 12).</em></blockquote>'),
             # ar
             ("<p>في هذه القصة الشائقة مثال آخر على الط",
-             "<blockquote><em>«إِنَّنِي قَدْ أُخْبِرْتُ بِكُلِّ مَا فَعَلْتِ ... حَتَّى تَرَكْتِ أَبَاكِ وَأُمَّكِ وَأَرْضَ مَوْلِدِكِ وَسِرْتِ إِلَى شَعْبٍ لَمْ تَعْرِفِيهِ مِنْ قَبْلُ. لِيُكَافِئِ ٱلرَّبُّ عَمَلَكِ، وَلْيَكُنْ أَجْرُكِ كَامِلًا مِنْ عِنْدِ ٱلرَّبِّ إِلَهِ إِسْرَائِيلَ ٱلَّذِي جِئْتِ لِكَيْ تَحْتَمِيَ تَحْتَ جَنَاحَيْهِ» (راعوث 2:11-12).</em></blockquote>"),
+             "<blockquote><em>«لقد سمعت القصّة كلّها، كلّ ما فعلته ... كيف تركت أباك وأمّك والأرض التي وُلدت فيها، وأتيت إلى شعب لم تعرفيه من قبل. ليجازك الرب على ما فعلت. ولتنالي أجرك كاملًا من الرب إله إسرائيل، الذي جئت لتحتمي تحت جناحيه» (راعوث 2:11-12).</em></blockquote>"),
             # pt
             ("<p>Nesta interessante narrati",
              '<blockquote><em>"Bem se me contou tudo quanto tens feito ... e como deixaste teu pai e tua mãe, e a terra onde nasceste, e vieste para um povo que dantes não conhecias. O Senhor galardoe o teu feito, e seja cheio o teu galardão da parte do Senhor Deus de Israel, sob cujas asas te vieste abrigar" (Rute ii. 11, 12).</em></blockquote>'),

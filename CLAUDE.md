@@ -103,10 +103,9 @@ See also `backend/CLAUDE.md` and `frontend/CLAUDE.md`.
 - **French sermons quote OWB** (`owb-fr`; owner decision 2026-12-10): the five
   Segond-quoting sermons of #11371 were re-quoted. Other French works are
   unchanged.
-- **Arabic sermons are moving to OWB** (`owb-ar`; owner decision 2026-12-16):
-  three Van Dyck-quoting sermons (christ-the-believers-wisdom, counterfeits,
-  the-resurrection-of-jesus) were re-quoted. The other 97 Arabic sermons (85
-  with notes citing the Van Dyck) are not yet switched.
+- **Arabic sermons quote OWB** (`owb-ar`; owner decision 2026-12-16): all 100
+  Arabic sermons were re-quoted from the Van Dyck. Arabic books still quote the
+  Van Dyck (`arb-vd`).
 
 ## The fixture (now a friendly edge)
 
