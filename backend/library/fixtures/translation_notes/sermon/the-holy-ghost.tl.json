@@ -1,0 +1,100 @@
+{
+ "kind": "sermon",
+ "slug": "the-holy-ghost",
+ "language": "tl",
+ "job_issue": 12436,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Hebrews 4:12",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "allusion"
+  },
+  {
+   "reference": "Acts 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11,
+   "why": "first clause quoted"
+  },
+  {
+   "reference": "Luke 24:49",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11,
+   "why": "clause quoted, split around Booth's aside"
+  },
+  {
+   "reference": "Luke 21:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Zechariah 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13,
+   "why": "the Lord's words quoted; Booth's later echo \"Aking Espiritu\" is her own prose"
+  },
+  {
+   "reference": "Philippians 3:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14,
+   "why": "OWB \"Iisa ang aking layon\" for KJV \"this one thing I do\""
+  },
+  {
+   "reference": "Acts 14:15",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "allusion (KJV \"men of like passions\")"
+  },
+  {
+   "reference": "Mark 16:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 17,
+   "why": "OWB reads \"Kaniyang mga alagad\" (the angel's words) where Booth has \"my disciples\"; OWB followed and her \"Jesus said\" made impersonal"
+  },
+  {
+   "reference": "1 Corinthians 3:12",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "allusion"
+  },
+  {
+   "reference": "Matthew 25:24",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "paraphrase in the servant's mouth"
+  },
+  {
+   "reference": "Matthew 25:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27,
+   "why": "exclamation only"
+  },
+  {
+   "reference": "Luke 19:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27,
+   "why": "first clause only"
+  },
+  {
+   "reference": "Acts 24:16",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "allusion"
+  },
+  {
+   "reference": "1 Peter 1:8",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "allusion"
+  }
+ ]
+}
