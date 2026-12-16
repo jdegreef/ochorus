@@ -1,0 +1,26 @@
+{
+ "kind": "bio",
+ "slug": "jonathan-edwards",
+ "language": "tl",
+ "job_issue": 12507,
+ "note": [
+  "1 Timothy 1:17, Deuteronomy 32:35 and Acts 16:30 are quoted verbatim from OWB-tl. OWB's 1 Timothy 1:17 has no 'only wise' ('ang Diyos na ... nag-iisa', the only God), following the critical text, where the KJV Edwards read has 'the only wise God'; OWB is followed. Deuteronomy 32:35 ('Their foot shall slide in due time') is OWB's 'sa panahong madulas ang kanilang paa'. The Enfield cry 'What shall I do to be saved?' is OWB's Acts 16:30 without the jailer's opening address ('Mga ginoo'). The 2 Corinthians 1:14 text of the Farewell Sermon is cited, not quoted."
+ ],
+ "references": [
+  {
+   "reference": "1 Timothy 1:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Deuteronomy 32:35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Acts 16:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
