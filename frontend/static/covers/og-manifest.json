@@ -66573,6 +66573,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"uk/judges": {
+			"ground": "0f3548b51d63b0373a32e8e858d92e18e09c40ce7136206eccf5ed88d28c977c",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/key-teachings-of-a-b-simpson": {
 			"ground": "75d3caf06311f035de23f09afca250efe0f54b30207112a26860d355589faac8",
 			"style": "originals",
