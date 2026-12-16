@@ -3,155 +3,253 @@
  "slug": "sweet-comfort-for-feeble-saints",
  "language": "ar",
  "job_issue": 8820,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
    "reference": "Matthew 12:20",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 18:36",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "Unquoted, third person ('whose kingdom is not of this world'), in OWB's words «لا تأتي من هذا العالم»."
   },
   {
-   "reference": "Psalms 55:21",
-   "status": "self_rendered"
+   "reference": "Psalm 55:21",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "Unquoted, turned from the treacherous friend to Christ ('his words were softer than butter … than oil'), shaped on OWB's «ناعمًا كالقشدة … تنساب ألطف من الزيت»."
   },
   {
    "reference": "John 7:46",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "Spurgeon's adaptation, unquoted ('never man spake so gently as this man'); OWB: «لم يتكلّم أحد قطّ بمثل هذا الكلام!»."
   },
   {
    "reference": "1 Kings 19:12",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 11:28",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 11:29",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Matthew 12:20b",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "John 5:35",
-   "status": "self_rendered"
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 12:20",
-   "status": "self_rendered"
+   "status": "mined",
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 12:20",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "Spurgeon puts the text in Christ's mouth, in the first person and in the KJV's 'bruised reed' / 'smoking flax' («القصبة المرضوضة» / «الفتيلة المدخّنة»), which his whole exposition argues from (a reed bruised and worthless, flax that smokes and smells); OWB Matt 12:20 has «قصبة منحنية» and «فتيلة يكاد لهبها ينطفئ»."
+  },
+  {
+   "reference": "John 5:35",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "Unquoted allusion ('a burning and a shining light'), applied to the backslider, in OWB's words «اتّقد وأضاء»."
+  },
+  {
+   "reference": "Matthew 12:20",
+   "status": "self_rendered",
+   "block_index": 3,
+   "why": "Spurgeon puts the text in Christ's mouth, in the first person and in the KJV's 'bruised reed' / 'smoking flax' («القصبة المرضوضة» / «الفتيلة المدخّنة»), which his whole exposition argues from (a reed bruised and worthless, flax that smokes and smells); OWB Matt 12:20 has «قصبة منحنية» and «فتيلة يكاد لهبها ينطفئ»."
   },
   {
    "reference": "Job 9:30-31",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 3,
+   "why": "Unquoted, re-personed to the moralist ('wash thy hands in snow-water … thine own clothes abhor thee')."
   },
   {
    "reference": "Luke 12:48",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Spurgeon's inversion, unquoted ('to whom little is given, of him little is required')."
   },
   {
    "reference": "1 Corinthians 10:31",
-   "status": "self_rendered"
+   "status": "mined",
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Proverbs 26:3",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Spurgeon's adaptation ('a whip for the ass, and a rod for the sluggard')."
   },
   {
    "reference": "Genesis 49:14",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Spurgeon's image of Issachar 'couching down between two burdens' (KJV), argued as laziness; OWB has «ممدّد بين حظائر الغنم»."
   },
   {
    "reference": "Proverbs 20:4",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Unquoted allusion ('the sluggard who will not plough by reason of the cold'), in OWB's words «لا يحرث في برد الشتاء»."
   },
   {
    "reference": "John 8:11",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 6,
+   "why": "Spurgeon joins John 8:11 to John 5:14 in one quotation; each part is OWB's wording («ولا أنا أحكم عليك. اذهبي، ولا تخطئي بعد الآن» + «لئلّا يحلّ بك ما هو أسوأ»)."
   },
   {
    "reference": "John 5:14",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 6,
+   "why": "The second half of the John 8:11 blend, in OWB's words."
   },
   {
    "reference": "Luke 23:42",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Luke 7:47",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Unquoted, applied to the thief ('he loved much, for he had much forgiven him')."
+  },
+  {
+   "reference": "Matthew 12:20",
+   "status": "mined",
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Jeremiah 3:22",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "Spurgeon's free form ('Return, ye backsliding children of men, for I will have mercy upon you'), not a verse's wording."
   },
   {
-   "reference": "Psalms 1:3",
-   "status": "self_rendered"
+   "reference": "Matthew 12:20",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "Spurgeon puts the text in Christ's mouth, in the first person and in the KJV's 'bruised reed' / 'smoking flax' («القصبة المرضوضة» / «الفتيلة المدخّنة»), which his whole exposition argues from (a reed bruised and worthless, flax that smokes and smells); OWB Matt 12:20 has «قصبة منحنية» and «فتيلة يكاد لهبها ينطفئ»."
+  },
+  {
+   "reference": "Psalm 1:3",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "Inside Christ's imagined first-person promise ('plant it by the rivers of water … a tree whose leaf shall not wither'), in OWB's words «عند سواقي الماء» and «لا تجفّ أوراقها أبدًا»."
   },
   {
    "reference": "Romans 3:22",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Exodus 30:15",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Unquoted retelling of the ransom shekel ('the poor brought no less, the rich no more')."
   },
   {
    "reference": "Mark 8:24",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Re-personed to the hearers ('you may see men only as trees walking'), in OWB's words «الناس» … «كأشجار تتحرّك»."
   },
   {
    "reference": "Ephesians 3:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 8:37",
-   "status": "self_rendered"
-  },
-  {
-   "reference": "Jeremiah 31:8",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "Re-personed to 'I' («سأنتصر، وأنتصر بفارق عظيم، بالذي أحبّني»); OWB: «ننتصر بفارق عظيم، بالذي أحبّنا»."
   },
   {
    "reference": "Isaiah 35:10",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "Spurgeon joins Isa 35:10 to Jer 31:8 in one quotation; the words are OWB's («يدخلون صهيون بهتافات الفرح» + «العميان والعرج، والحبالى … كلهم معًا»)."
+  },
+  {
+   "reference": "Jeremiah 31:8",
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "The second half of the Isa 35:10 blend, in OWB's words."
+  },
+  {
+   "reference": "Matthew 12:20",
+   "status": "mined",
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ecclesiastes 12:5",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Spurgeon's image of age from the KJV ('the grasshopper is a burden'); OWB has «يجرّ الجندب نفسه جرًّا»."
+  },
+  {
+   "reference": "Matthew 12:20",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Spurgeon puts the text in Christ's mouth, in the first person and in the KJV's 'bruised reed' / 'smoking flax' («القصبة المرضوضة» / «الفتيلة المدخّنة»), which his whole exposition argues from (a reed bruised and worthless, flax that smokes and smells); OWB Matt 12:20 has «قصبة منحنية» and «فتيلة يكاد لهبها ينطفئ»."
   },
   {
    "reference": "Isaiah 41:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Psalms 73:26",
-   "status": "self_rendered"
+   "reference": "Psalm 73:26",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Re-personed into God's promise to 'you' ('when thy heart and flesh faileth, I will be the strength of thy heart'), in OWB's words «الصخرة التي يستند إليها قلبك والنصيب الذي لك إلى الأبد»."
   },
   {
    "reference": "Proverbs 16:31",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 30,
+   "why": "A hymn line ('when hoary hairs adorn their temples'), not a quotation."
   },
   {
    "reference": "Romans 12:11",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "Spurgeon's pairing of KJV 'fervent in spirit' and 'diligent in business'; the first is OWB's «ملتهبين بالروح» re-cased, the second has no OWB counterpart («لا تدعوا حماستكم تفتر»)."
   },
   {
    "reference": "Habakkuk 3:19",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 34,
+   "why": "Re-personed to 'us' ('makes our feet like hinds' feet … upon the high places'), in OWB's words."
+  },
+  {
+   "reference": "Matthew 12:20",
+   "status": "self_rendered",
+   "block_index": 35,
+   "why": "Spurgeon puts the text in Christ's mouth, in the first person and in the KJV's 'bruised reed' / 'smoking flax' («القصبة المرضوضة» / «الفتيلة المدخّنة»), which his whole exposition argues from (a reed bruised and worthless, flax that smokes and smells); OWB Matt 12:20 has «قصبة منحنية» and «فتيلة يكاد لهبها ينطفئ»."
   }
  ]
 }
