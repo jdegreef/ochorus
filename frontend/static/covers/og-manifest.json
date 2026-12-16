@@ -16898,6 +16898,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/gospel-of-john": {
+			"ground": "9574d10e8c46f5e38fbbdab12855541ecdca86cd45c0196cc052ae9f33c8e9cf",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/gospel-of-luke": {
 			"ground": "bba62a9991022d180e3e9b256c9688803b20ef187996710643dc09798ee1ac4c",
 			"style": "devotional",
