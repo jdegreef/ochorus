@@ -1,0 +1,105 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "open-word-bible"
+  ],
+  "slug": "3-john",
+  "language": "vi",
+  "title": "Thư Thứ Ba Của Giăng",
+  "subtitle": "Iōannou Γ, “Thứ ba của Giăng”",
+  "cover_title": "3 Giăng",
+  "cover_byline": "",
+  "description": "Sách ngắn nhất của Kinh Thánh, một lá thư riêng của “Trưởng lão” gửi người bạn yêu dấu là Gai-út, và một khung cửa sổ nhìn vào đời sống hằng ngày của các Hội Thánh đầu tiên. Gai-út đã mở cửa nhà cho các tín hữu đi đây đó, là những người đã lên đường vì Danh ấy và không nhận gì từ những người ngoại đạo; Đi-ô-trép, người thích đứng đầu, đã đóng cửa với họ và đuổi những người muốn giúp đỡ họ. Đừng bắt chước điều xấu, trưởng lão viết, nhưng hãy bắt chước điều tốt; còn những điều khác ông sẽ nói trực tiếp. Theo bản Open Word Bible, một bản dịch mới từ tiếng Hy Lạp được hiến tặng tự do vào phạm vi công cộng, kèm một lời giới thiệu về cấu trúc và ý nghĩa của thư và một lời kết gợi ý nên đọc gì tiếp theo.",
+  "hook": "",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Thư 3 Giăng là gì?",
+    "answer": "Sách thứ hai mươi lăm của Tân Ước và là sách ngắn nhất của Kinh Thánh, một lá thư riêng của “Trưởng lão” gửi một Cơ Đốc nhân tên là Gai-út. Thư khen Gai-út vì đã tiếp đón và nâng đỡ các nhà truyền giảng đi đây đó, quở trách một người lãnh đạo Hội Thánh tên là Đi-ô-trép đã từ chối tiếp đón họ, và giới thiệu một người tên là Đê-mê-triu. Đây là sách duy nhất của Tân Ước không nhắc đến tên Đức Giê-xu hay Đấng Christ, mà nói về “Danh ấy” (1:7)."
+   },
+   {
+    "question": "Ai đã viết thư 3 Giăng, và Gai-út, Đi-ô-trép và Đê-mê-triu là ai?",
+    "answer": "Người viết tự gọi mình là “Trưởng lão”, như trong thư 2 Giăng, và hai lá thư giống nhau đến nỗi người ta thường đồng ý rằng chúng đến từ cùng một ngòi bút; Hội Thánh đã liên kết chúng với sứ đồ Giăng, dù một số Cơ Đốc nhân đầu tiên cho rằng trưởng lão có thể là một Giăng khác. Gai-út là một tín hữu trung tín, ngoài ra không được biết đến, đã tiếp đãi các nhà truyền giáo đi đây đó. Đi-ô-trép là một người lãnh đạo “thích đứng đầu” và không chịu tiếp đón họ hay trưởng lão. Đê-mê-triu, người được mọi người khen ngợi, có thể là người đã mang lá thư."
+   },
+   {
+    "question": "Thư 3 Giăng dạy gì về lòng hiếu khách và việc nâng đỡ các nhà truyền giáo?",
+    "answer": "Các tín hữu đi đây đó đã lên đường “vì Danh ấy” và không nhận gì từ những người không tin, nên họ phụ thuộc vào các Hội Thánh để có thức ăn, chỗ ở và những thứ cần dùng. Trưởng lão bảo Gai-út tiễn họ lên đường “cách xứng đáng với Đức Chúa Trời” (1:6) và nói rằng những ai tiếp đón và giúp đỡ những người như thế thì “trở nên những người cùng làm việc cho chân lý” (1:8). Những người cho cùng dự phần vào công việc của những người ra đi."
+   },
+   {
+    "question": "Thư 3 Giăng câu 2 có hứa ban sức khỏe và sự thịnh vượng không?",
+    "answer": "Trưởng lão viết: “Anh yêu dấu, tôi cầu nguyện cho anh được mọi sự tốt đẹp và được mạnh khỏe, cũng như linh hồn anh đang được tốt đẹp” (1:2). Một số người hiểu câu này như một lời hứa rằng Đức Chúa Trời muốn mọi tín hữu được thịnh vượng về thân thể và của cải. Nhưng đó là lời chúc tử tế bình thường mà các lá thư thời ấy thường dùng để mở đầu, giống như khi chúng ta viết “Mong bạn vẫn khỏe”. Điều khác thường là sự so sánh: trưởng lão mong thân thể Gai-út cũng được tốt đẹp như linh hồn ông. Và niềm vui ông nói đến tiếp theo không phải là của cải mà là điều này: “được nghe rằng con cái tôi đang bước đi trong chân lý” (1:4)."
+   },
+   {
+    "question": "Câu “Người làm điều lành thì thuộc về Đức Chúa Trời” trong thư 3 Giăng có nghĩa là gì?",
+    "answer": "Thay vì bảo Gai-út chiến đấu với Đi-ô-trép, trưởng lão đưa cho ông một quy tắc đơn giản: “Anh yêu dấu, đừng bắt chước điều xấu, nhưng hãy bắt chước điều tốt. Người làm điều lành thì thuộc về Đức Chúa Trời; người làm điều ác thì chưa thấy Đức Chúa Trời” (1:11). Gai-út có hai tấm gương trước mặt: Đi-ô-trép, người “thích đứng đầu” và đuổi các tín hữu đi đây đó ra khỏi Hội Thánh, và Đê-mê-triu, người mà trưởng lão nói: “Mọi người đều làm chứng tốt về Đê-mê-triu, và chính chân lý cũng vậy” (1:12). Những lời này vang vọng thư 1 Giăng, nơi việc làm điều đúng và yêu thương là dấu hiệu thuộc về Đức Chúa Trời. Ý không phải là việc làm tốt đem lại cho người ta một chỗ đứng trước mặt Đức Chúa Trời, mà là một đời sống cho thấy nó đến từ đâu."
+   },
+   {
+    "question": "Đây là bản dịch Kinh Thánh nào?",
+    "answer": "Open Word Bible, một bản dịch mới được dịch trực tiếp từ tiếng Hy Lạp và được hiến tặng vào phạm vi công cộng, in ở đây theo cấp độ Cân bằng, nhằm vừa chính xác vừa đọc to lên một cách tự nhiên. Lý do đằng sau từng câu của bản dịch, với nguyên văn tiếng Hy Lạp bên cạnh, được công bố tại openwordbible.org. Lời giới thiệu và lời kết được viết riêng cho ấn bản này."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "https://openwordbible.org/read/#3jn",
+  "attribution": "Kinh Thánh trích từ Open Word Bible (https://openwordbible.org), tiếng Việt, cấp độ Cân bằng, commit 8be391ecd7d3: được hiến tặng vào phạm vi công cộng theo CC0 1.0. Lời giới thiệu và lời kết do Ochorus biên soạn.",
+  "cover_url": "/covers/art/3-john.jpg",
+  "pdf_url": "https://eywunobxqijvwymdzlwy.supabase.co/storage/v1/object/public/book-pdfs/3-john.vi.pdf?download=3-john.vi.pdf",
+  "cover_color": "#4a3a24",
+  "series": [
+   "the-bible"
+  ],
+  "series_position": 64,
+  "sort_order": 311,
+  "is_published": true,
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "3-john",
+   "vi"
+  ],
+  "order": 1,
+  "title": "Lời Giới Thiệu",
+  "body_html": "<blockquote><p>Không có niềm vui nào lớn hơn đối với tôi bằng được nghe rằng con cái tôi đang bước đi trong chân lý.</p><p>— 3 Giăng 1:4</p></blockquote> <p>Thư 3 Giăng là sách ngắn nhất của Kinh Thánh. Trong tiếng Hy Lạp, thư chỉ dài hơn hai trăm chữ một chút, vừa một tờ giấy cói, khoảng bằng một mẩu giấy nhắn một người bạn có thể để lại trên bàn. Đây cũng là lá thư mang tính cá nhân nhất trong các thư của Giăng, và theo một nghĩa nào đó là lá thư đáng ngạc nhiên nhất trong mọi lá thư của Tân Ước: thư không một lần nào nhắc đến tên Đức Giê-xu hay Đấng Christ. Ngài có mặt ở đó, nhưng chỉ như “Danh ấy”, vì cớ Danh ấy mà các nhà truyền giảng đã lên đường.</p> <p>Điều đó khiến thư 3 Giăng trở thành một khung cửa sổ quý giá nhìn vào đời sống bình thường của các Hội Thánh đầu tiên. Ở đây không có giáo lý lớn lao, không có khải tượng, không có lập luận. Chỉ có ba người, một người tốt, một người xấu, một người được giới thiệu, và một câu hỏi mà mọi Hội Thánh vẫn còn phải đối diện: chúng ta nên đối xử thế nào với những người mang Tin Lành đi từ nơi này đến nơi khác?</p> <h3>Gai-út, người bạn yêu dấu</h3> <blockquote><p>Trưởng lão gửi đến anh Gai-út yêu dấu, người mà tôi yêu thương trong chân lý. Anh yêu dấu, tôi cầu nguyện cho anh được mọi sự tốt đẹp và được mạnh khỏe, cũng như linh hồn anh đang được tốt đẹp.</p><p>— 3 Giăng 1:1–2</p></blockquote> <p>Gai-út là một trong những cái tên phổ biến nhất trong thế giới La Mã, và chúng ta không thể biết Gai-út này có phải là một trong những người khác cùng tên trong Tân Ước hay không. Những gì chúng ta biết về ông chỉ đến từ lá thư này, và tất cả đều tốt đẹp. Bốn lần trưởng lão gọi ông là người yêu dấu. Các tín hữu đi đây đó đã trở về với tin tức về lòng trung tín của ông, “rằng anh đang bước đi trong chân lý” (1:3), và tin ấy là niềm vui lớn nhất của trưởng lão.</p> <p>Lời chúc trong câu 2, mong Gai-út được mạnh khỏe, đôi khi được hiểu như một lời hứa rằng Đức Chúa Trời muốn mọi tín hữu được thịnh vượng về thân thể và của cải. Thật ra đó là lời chúc tử tế bình thường mà các lá thư thời ấy thường dùng để mở đầu, giống như khi chúng ta viết “Mong bạn vẫn khỏe”. Điều khác thường là sự so sánh: trưởng lão mong thân thể Gai-út cũng được tốt đẹp như linh hồn ông.</p> <h3>Vì Danh ấy</h3> <p>Trọng tâm của lá thư là lòng hiếu khách. Gai-út đã tiếp đón những Cơ Đốc nhân đi đây đó, những người ông chưa từng gặp trước đó, và giúp họ tiếp tục lên đường:</p> <blockquote><p>Anh yêu dấu, anh đang làm cách trung tín mọi điều anh làm cho anh chị em, dù họ là những người xa lạ với anh. Họ đã làm chứng trước Hội Thánh về tình yêu thương của anh. Anh sẽ làm một việc tốt nếu cung cấp cho họ những gì cần cho chặng đường kế tiếp, cách xứng đáng với Đức Chúa Trời.</p><p>— 3 Giăng 1:5–6</p></blockquote> <p>Đó là những nhà truyền giáo, hoặc những người tương tự như vậy. “Họ đã lên đường vì Danh ấy, và không nhận gì từ những người ngoại đạo” (1:7). Họ không muốn xin những người không tin trả tiền cho việc rao giảng Tin Lành, nên họ phụ thuộc vào các Hội Thánh dọc đường để có chỗ ngủ, bữa ăn và những thứ cần cho chặng đường kế tiếp. Tiễn họ lên đường “cách xứng đáng với Đức Chúa Trời” có nghĩa là đối xử với họ như đối xử với chính các sứ giả của Đức Chúa Trời.</p> <p>Và trưởng lão rút ra bài học: “Vậy bổn phận của chúng ta là tiếp đón và giúp đỡ những người như thế, để trở nên những người cùng làm việc cho chân lý” (1:8). Không phải ai cũng được kêu gọi để đi. Nhưng những người ở nhà và mở cửa nhà mình thì cùng dự phần vào công việc của những người ra đi. Một Hội Thánh nâng đỡ các nhà truyền giáo của mình không phải là khán giả của Tin Lành; Hội Thánh ấy là người cộng tác trong Tin Lành.</p> <h3>Đi-ô-trép, người thích đứng đầu</h3> <p>Rồi giọng văn thay đổi:</p> <blockquote><p>Tôi đã viết mấy dòng cho Hội Thánh, nhưng Đi-ô-trép, là người thích đứng đầu giữa họ, không chịu tiếp nhận chúng tôi.</p><p>— 3 Giăng 1:9</p></blockquote> <p>Đây là lần duy nhất Đi-ô-trép xuất hiện trong lịch sử, và đó không phải là một bức chân dung đẹp đẽ. Ông khước từ thẩm quyền của trưởng lão. Ông tung ra “những lời nhảm nhí và độc ác” về trưởng lão. Chính ông không tiếp đón các tín hữu đi đây đó, ông ngăn cản người khác tiếp đón họ, và ông “đuổi những người ấy ra khỏi Hội Thánh” (1:10).</p> <p>Từ lâu người đọc đã tự hỏi điều gì nằm sau cuộc tranh chấp này. Một số người cho rằng Đi-ô-trép là người lãnh đạo một Hội Thánh tư gia, bực bội trước sự giám sát từ bên ngoài; một số người thấy nơi ông một giai đoạn sớm của cuộc tranh đấu về cách các Hội Thánh nên được điều hành; vài người tự hỏi có phải bên dưới là một sự bất đồng về giáo lý hay không. Lá thư không nói. Điều thư nói là gốc rễ của rắc rối, trong một chữ Hy Lạp duy nhất: ông là người “thích đứng đầu”. Dù còn điều gì khác bị đe dọa, trưởng lão chẩn đoán đó là tham vọng. Đó là tội lỗi các môn đồ đã bày tỏ khi họ cãi nhau xem ai là người lớn nhất, và nó đã làm Hội Thánh khốn đốn trong mọi thời đại kể từ đó.</p> <h3>Hãy làm điều tốt</h3> <p>Trưởng lão không bảo Gai-út chiến đấu với Đi-ô-trép. Ông đưa cho Gai-út một quy tắc đơn giản:</p> <blockquote><p>Anh yêu dấu, đừng bắt chước điều xấu, nhưng hãy bắt chước điều tốt. Người làm điều lành thì thuộc về Đức Chúa Trời; người làm điều ác thì chưa thấy Đức Chúa Trời.</p><p>— 3 Giăng 1:11</p></blockquote> <p>Đó là cùng một phép thử mà thư 1 Giăng đưa ra, được nói trong một dòng: một đời sống cho thấy nó đến từ đâu. Và trưởng lão đặt một tấm gương tốt bên cạnh tấm gương xấu. “Mọi người đều làm chứng tốt về Đê-mê-triu, và chính chân lý cũng vậy” (1:12). Đê-mê-triu có thể là một trong những người đi đây đó, có lẽ chính là người mang lá thư này, và những lời của trưởng lão là một lá thư giới thiệu: đây là người anh có thể tiếp đón.</p> <h3>Bút và mực</h3> <p>Lời kết rất giống lời kết của thư 2 Giăng. Trưởng lão còn nhiều điều muốn nói, nhưng “tôi không muốn dùng bút mực để viết ra” (1:13). Ông mong sớm đến và trò chuyện trực tiếp. Rồi đến ba dòng chào hỏi ngắn: bình an cho Gai-út, lời chào từ “Các bạn hữu ở đây”, và lời chào gửi đến “từng người trong các bạn hữu ở đó”. Trong lá thư này, Hội Thánh là một mạng lưới bạn hữu biết tên nhau.</p> <h3>Ai đã viết thư 3 Giăng?</h3> <p>Cũng như trong thư 2 Giăng, người viết chỉ tự gọi mình là “Trưởng lão”, và hai lá thư giống nhau về hình thức và cách diễn đạt, cho đến tận những dòng kết, đến nỗi hầu như mọi người đều đồng ý rằng chúng đến từ cùng một ngòi bút. Hội Thánh đã liên kết chúng với sứ đồ Giăng, dù, như Eusebius ghi lại, trong những thế kỷ đầu có người không chắc chúng thuộc về nhà truyền giảng Phúc Âm hay về một người khác cùng tên, tức là trưởng lão Giăng mà Papias nhắc đến. Có lẽ các thư được viết vào cuối thế kỷ thứ nhất, trong tỉnh A-si, nơi truyền thống đặt những năm cuối đời của Giăng.</p> <h3>Cách đọc thư 3 Giăng</h3> <p>Hãy đọc thư như một lá thư thật giữa những con người thật, với những khoảng trống mà một lá thư thật vẫn có. Hãy để ý ba người và điều mỗi người cho thấy: người chủ nhà trung tín, người thích đứng đầu, người được mọi người khen ngợi. Hãy để ý chữ chân lý xuất hiện thường xuyên biết bao, ngay cả ở đây. Và hãy đọc thư bên cạnh thư 2 Giăng. Một lá thư bảo một Hội Thánh đừng tiếp ai; lá thư kia bảo một người bạn phải tiếp ai. Cùng nhau, hai thư cho thấy một Hội Thánh canh giữ cửa mình và giữ cửa ấy luôn mở, cả hai đều vì cớ chân lý.</p> <h3>Về bản dịch này</h3> <p>Bản văn trong ấn bản này là Open Word Bible, một bản dịch mới được dịch trực tiếp từ tiếng Hy Lạp và được hiến tặng tự do vào phạm vi công cộng. Bản văn được in ở đây theo cấp độ Cân bằng, nhằm vừa chính xác vừa đọc to lên một cách tự nhiên. Có vài lựa chọn của bản dịch trong thư 3 Giăng đáng biết.</p> <p><strong>“Danh ấy”.</strong> Trong câu 7, bản dịch viết hoa chữ Danh. Tiếng Hy Lạp chỉ nói “danh”, và trưởng lão muốn nói đến danh Đức Giê-xu, như các sứ đồ trong sách Công Vụ đã vui mừng vì được kể là xứng đáng “chịu sỉ nhục vì Danh ấy” (Công Vụ 5:41).</p> <p><strong>“người ngoại đạo” và “anh chị em”.</strong> Chữ trong câu 7 có nghĩa là các dân tộc, những người không thuộc về dân của Đức Chúa Trời; ở đây chữ ấy được dịch là “người ngoại đạo”. Ở những chỗ chữ Hy Lạp “anh em” có nghĩa là những người đồng đức tin thuộc cả hai giới, bản dịch nói “anh chị em”.</p> <p><strong>Câu cuối cùng.</strong> Các bản Kinh Thánh chia những dòng kết theo những cách khác nhau. Một số bản, như bản King James, kết thúc lá thư ở câu 14; những bản khác tách lời chào cuối thành câu 15. Các chỗ dẫn ở đây theo cách đánh số thứ nhất.</p> <p>Muốn biết lý do đằng sau từng câu của bản dịch, với nguyên văn tiếng Hy Lạp bên cạnh, hãy xem chính Open Word Bible tại openwordbible.org.</p>",
+  "study_questions": [],
+  "summary": "",
+  "word_count": 1806
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "3-john",
+   "vi"
+  ],
+  "order": 2,
+  "title": "3 Giăng 1",
+  "body_html": "<h3>Trưởng lão gửi Gai-út</h3><p><sup class=\"v\" id=\"v1\">1</sup>Trưởng lão gửi đến anh Gai-út yêu dấu, người mà tôi yêu thương trong chân lý.</p><p><sup class=\"v\" id=\"v2\">2</sup>Anh yêu dấu, tôi cầu nguyện cho anh được mọi sự tốt đẹp và được mạnh khỏe, cũng như linh hồn anh đang được tốt đẹp. <sup class=\"v\" id=\"v3\">3</sup>Tôi đã rất vui mừng khi có anh chị em đến đây và làm chứng về lòng trung tín của anh đối với chân lý, rằng anh đang bước đi trong chân lý. <sup class=\"v\" id=\"v4\">4</sup>Không có niềm vui nào lớn hơn đối với tôi bằng được nghe rằng con cái tôi đang bước đi trong chân lý.</p><h3>Giúp đỡ các tín hữu đi đường xa</h3><p><sup class=\"v\" id=\"v5\">5</sup>Anh yêu dấu, anh đang làm cách trung tín mọi điều anh làm cho anh chị em, dù họ là những người xa lạ với anh. <sup class=\"v\" id=\"v6\">6</sup>Họ đã làm chứng trước Hội Thánh về tình yêu thương của anh. Anh sẽ làm một việc tốt nếu cung cấp cho họ những gì cần cho chặng đường kế tiếp, cách xứng đáng với Đức Chúa Trời. <sup class=\"v\" id=\"v7\">7</sup>Họ đã lên đường vì Danh ấy, và không nhận gì từ những người ngoại đạo. <sup class=\"v\" id=\"v8\">8</sup>Vậy bổn phận của chúng ta là tiếp đón và giúp đỡ những người như thế, để trở nên những người cùng làm việc cho chân lý.</p><h3>Đi-ô-trép và Đê-mê-triu</h3><p><sup class=\"v\" id=\"v9\">9</sup>Tôi đã viết mấy dòng cho Hội Thánh, nhưng Đi-ô-trép, là người thích đứng đầu giữa họ, không chịu tiếp nhận chúng tôi. <sup class=\"v\" id=\"v10\">10</sup>Vì thế, nếu tôi đến, tôi sẽ nhắc cho Hội Thánh biết những việc người ấy đang làm: tung ra những lời nhảm nhí và độc ác về chúng tôi. Mà người ấy vẫn chưa thấy đủ: chính người ấy không tiếp đón anh chị em, lại ngăn cản những người muốn tiếp đón họ, và đuổi những người ấy ra khỏi Hội Thánh.</p><p><sup class=\"v\" id=\"v11\">11</sup>Anh yêu dấu, đừng bắt chước điều xấu, nhưng hãy bắt chước điều tốt. Người làm điều lành thì thuộc về Đức Chúa Trời; người làm điều ác thì chưa thấy Đức Chúa Trời. <sup class=\"v\" id=\"v12\">12</sup>Mọi người đều làm chứng tốt về Đê-mê-triu, và chính chân lý cũng vậy. Chúng tôi cũng làm chứng cho anh ấy, và anh biết rằng lời chứng của chúng tôi là thật.</p><h3>Lời chào kết thư</h3><p><sup class=\"v\" id=\"v13\">13</sup>Tôi còn nhiều điều có thể viết cho anh, nhưng tôi không muốn dùng bút mực để viết ra. <sup class=\"v\" id=\"v14\">14</sup>Tôi mong sớm được gặp anh, rồi chúng ta sẽ trò chuyện trực tiếp với nhau.</p><p>Nguyện bình an ở cùng anh. Các bạn hữu ở đây gửi lời chào anh. Xin chào từng người trong các bạn hữu ở đó.</p>",
+  "study_questions": [],
+  "summary": "Trưởng lão khen Gai-út vì đã bước đi trong chân lý và giúp đỡ những tín hữu đi đường. Trưởng lão quở trách Đi-ô-trép, người không chịu tiếp đón họ, khen ngợi Đê-mê-triu, và gửi lời chào kết thúc.",
+  "word_count": 439
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "3-john",
+   "vi"
+  ],
+  "order": 3,
+  "title": "Lời Kết",
+  "body_html": "<blockquote><p>Vậy bổn phận của chúng ta là tiếp đón và giúp đỡ những người như thế, để trở nên những người cùng làm việc cho chân lý.</p><p>— 3 Giăng 1:8</p></blockquote> <p>Thư 3 Giăng để chúng ta lại giữa một câu chuyện. Chúng ta không bao giờ biết trưởng lão có đến hay không, Đi-ô-trép có nhượng bộ hay không, hay điều gì đã xảy đến với Gai-út và Đê-mê-triu. Lá thư còn tồn tại vì Hội Thánh thấy trong đó điều gì đó hơn là cuộc tranh chấp của một hội chúng: một bức tranh về điều Hội Thánh phải là, và về điều có thể làm hư hại Hội Thánh.</p> <h3>Câu hỏi bức thư để lại cho bạn</h3> <p>Lá thư đặt hai loại người cạnh nhau và hỏi chúng ta thuộc loại nào. Gai-út mở cửa nhà cho người lạ vì họ thuộc về Danh ấy. Đi-ô-trép đóng cửa nhà mình, và cả cửa nhà người khác, vì ông thích đứng đầu. Cả hai đều là thành viên Hội Thánh. Có lẽ cả hai đều sẽ nói rằng mình phục vụ Đức Chúa Trời. Điều phân chia họ không phải là giáo lý mà là điều họ yêu thích.</p> <p>Câu hỏi ấy chạm đến mọi Cơ Đốc nhân, nhưng đặc biệt là bất cứ ai có chút thẩm quyền: một mục sư, một trưởng lão, một người lãnh đạo bất cứ việc gì. Chúng ta đang dùng vị trí của mình để nhường chỗ cho người khác, hay để giữ chỗ cho chính mình? Chúng ta có vui mừng khi Tin Lành tiến lên qua một người khác, hay chỉ khi Tin Lành tiến lên qua chúng ta? Câu trả lời của trưởng lão vừa đơn giản vừa thấu suốt: “Người làm điều lành thì thuộc về Đức Chúa Trời; người làm điều ác thì chưa thấy Đức Chúa Trời.”</p> <h3>Nên đọc gì tiếp theo</h3> <p>Không sách nào trong thư viện này dành trọn cho thư 3 Giăng, nhưng nhiều sách bàn đến hai mối quan tâm lớn của thư, việc nâng đỡ những người ra đi với Tin Lành và mối nguy của việc thích đứng đầu:</p> <ul> <li><strong>Về tham vọng trong Hội Thánh.</strong> <em>The Book of Pastoral Rule</em> (“Sách Về Quy Tắc Mục Vụ”) của Gregory Cả, mà phần đầu cảnh báo về những người thèm muốn đứng trên người khác và nhận lấy vai trò lãnh đạo vì ham muốn được nổi trội; <em>Người Mục Sư Được Đổi Mới</em> của Richard Baxter, kêu gọi các mục sư tránh xa sự tư lợi và kiêu ngạo; và <em>Sự khiêm nhường</em> của Andrew Murray.</li> <li><strong>Về những người lên đường vì Danh ấy.</strong> <em>Hồi Tưởng</em> của Hudson Taylor, câu chuyện về một nhà truyền giáo đã quyết định chỉ nương cậy nơi một mình Đức Chúa Trời để được cung ứng, và <em>The Evangelization of the World in This Generation</em> (“Truyền Bá Tin Lành Cho Thế Giới Trong Thế Hệ Này”) của John R. Mott.</li> <li><strong>Về trưởng lão và các thư của ông.</strong> <em>The Church History</em> (“Lịch Sử Hội Thánh”) của Eusebius thành Sê-sa-rê, lưu giữ điều Papias nói về Giăng và trưởng lão Giăng, cùng với lập luận của chính Eusebius rằng đó là hai người, và ghi lại những thắc mắc ban đầu về thư 2 và 3 Giăng; và <em>Homilies on the First Epistle of John</em> (“Các Bài Giảng Về Thư Thứ Nhất Của Giăng”) của Augustine thành Hippo, về lá thư dài hơn của cùng một ngòi bút.</li> </ul> <p>Nhưng bước tiếp theo tốt nhất có lẽ đơn giản hơn. Hãy nghĩ đến một người đã ra đi vì Danh ấy, một nhà truyền giáo, một nhà truyền giảng đi đây đó, một tín hữu xa quê hương, và làm một điều gì đó để tiễn họ lên đường “cách xứng đáng với Đức Chúa Trời”. Đó là cách trưởng lão muốn lá thư của mình được đọc. Rồi hãy nhận lời chúc phước của ông, như Gai-út đã nhận:</p> <blockquote><p>Nguyện bình an ở cùng anh.</p><p>— 3 Giăng 1:14</p></blockquote>",
+  "study_questions": [],
+  "summary": "",
+  "word_count": 674
+ }
+}
+]

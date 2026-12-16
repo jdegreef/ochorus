@@ -69246,6 +69246,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"vi/3-john": {
+			"ground": "5356348f7d4066bc5be34eb2de1b7f64fe21d8b345f3825a1c0446916f8463f5",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/a-call-to-the-unconverted": {
 			"ground": "60149bc16560b89a77bbbca1d9fd826cde5447aa4b2dac217636d43f44f7708a",
 			"style": "press",
