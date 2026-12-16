@@ -40061,6 +40061,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/numbers": {
+			"ground": "fd9d00b6874f046b16ee7f443bf16a18cd28334147525b3f7115440ada5d96c3",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/on-loving-god": {
 			"ground": "c9715f81e24711e1649c287638cd3e85df19d5444c70c50f791735bc90a7aa7c",
 			"style": "inscriptional",
