@@ -38958,6 +38958,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/gospel-of-mark": {
+			"ground": "718bec10b12c7475bead66dd4b0bb83fe07e36cace1bca9efdf33a8f60bf3e42",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "cbea59d01222732f46252bfc57fde81580311f4263e32ea6ac8983652b225df6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/gospel-of-matthew": {
 			"ground": "6adb69db968b42a8279d1363eaec8b9d3579b346f39efad53dd7447ebe7e386e",
 			"style": "devotional",
