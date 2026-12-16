@@ -3,7 +3,7 @@
  "slug": "at-the-masters-feet",
  "language": "tl",
  "job_issue": 12376,
- "pull_request": null,
+ "pull_request": 12645,
  "note": [
   "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work. A `mined` row is a quotation whose words are exact OWB-tl (pieces may be joined with an ellipsis); a `self_rendered` row is a paraphrase, allusion or re-personed verse rendered by the translator."
  ],
