@@ -37985,6 +37985,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/2-timothy": {
+			"ground": "00c9831543fbdbc071d0f5f32b4de6074aa61d2fdd2b3a81cda9ad15c8d21e6e",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "f87204f253bb63dab98bb9a17a15bf67c3bdaf5e1c7493285542400ca6f3d423",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/a-brand-plucked-from-the-fire": {
 			"ground": "05ce1cb75a5f8aae6effa492407ad7fbfd249d9f2576535d30426dfce2bbfd45",
 			"style": "revival",
