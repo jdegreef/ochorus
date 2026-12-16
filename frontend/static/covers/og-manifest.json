@@ -39115,6 +39115,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/ezra": {
+			"ground": "7b376b43ef1c35e3967911629c97ca6ee584dcea975654654c0fae13e8f75d41",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "4649f313f87f03d9913472f54130b62d9187f299467b722e7c88335be3f6b569",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/faithful-with-little": {
 			"ground": "730d1145e252900c5c1b32b9872bec83dccc442df47a84c12486140dd08b031b",
 			"style": "originals",
