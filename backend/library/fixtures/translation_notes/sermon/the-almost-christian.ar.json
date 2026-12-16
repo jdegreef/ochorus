@@ -1,308 +1,340 @@
 {
-  "kind": "sermon",
-  "slug": "the-almost-christian",
-  "language": "ar",
-  "job_issue": 3805,
-  "pull_request": null,
-  "references": [
-    {
-      "reference": "Acts 26:28",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 0
-    },
-    {
-      "reference": "Matthew 5:37",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 7
-    },
-    {
-      "reference": "Ephesians 5:4",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 7
-    },
-    {
-      "reference": "Ephesians 4:29",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 7
-    },
-    {
-      "reference": "Ephesians 4:30",
-      "status": "self_rendered",
-      "block_index": 7
-    },
-    {
-      "reference": "Ephesians 5:18",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 8
-    },
-    {
-      "reference": "Tobit 4:15",
-      "status": "self_rendered",
-      "block_index": 8
-    },
-    {
-      "reference": "Ecclesiastes 9:10",
-      "status": "self_rendered",
-      "block_index": 9
-    },
-    {
-      "reference": "Romans 12:11",
-      "status": "self_rendered",
-      "block_index": 9
-    },
-    {
-      "reference": "Galatians 6:10",
-      "status": "self_rendered",
-      "block_index": 9
-    },
-    {
-      "reference": "Zechariah 13:1",
-      "status": "self_rendered",
-      "block_index": 9
-    },
-    {
-      "reference": "Luke 18:13",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 10
-    },
-    {
-      "reference": "Matthew 6:2",
-      "status": "self_rendered",
-      "block_index": 17
-    },
-    {
-      "reference": "2 Corinthians 7:4",
-      "status": "self_rendered",
-      "block_index": 20
-    },
-    {
-      "reference": "2 Corinthians 12:13",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 20
-    },
-    {
-      "reference": "1 Timothy 6:12",
-      "status": "self_rendered",
-      "block_index": 21
-    },
-    {
-      "reference": "Mark 12:30",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 23
-    },
-    {
-      "reference": "Luke 1:47",
-      "status": "self_rendered",
-      "block_index": 23
-    },
-    {
-      "reference": "1 Thessalonians 5:18",
-      "status": "self_rendered",
-      "block_index": 23
-    },
-    {
-      "reference": "Isaiah 26:8",
-      "status": "self_rendered",
-      "block_index": 23
-    },
-    {
-      "reference": "Psalms 73:25",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 23
-    },
-    {
-      "reference": "Galatians 6:14",
-      "status": "self_rendered",
-      "block_index": 23
-    },
-    {
-      "reference": "1 John 2:16",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 23
-    },
-    {
-      "reference": "1 Corinthians 13:4",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 23
-    },
-    {
-      "reference": "1 Corinthians 13:4",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 24
-    },
-    {
-      "reference": "1 John 4:16",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 23
-    },
-    {
-      "reference": "Matthew 22:39",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 24
-    },
-    {
-      "reference": "Luke 10:29",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 24
-    },
-    {
-      "reference": "Ephesians 5:2",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 24
-    },
-    {
-      "reference": "1 Corinthians 13:5",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 24
-    },
-    {
-      "reference": "1 Corinthians 9:22",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 24
-    },
-    {
-      "reference": "1 Corinthians 13:6",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 24
-    },
-    {
-      "reference": "1 Corinthians 13:7",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 24
-    },
-    {
-      "reference": "1 John 5:1",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 25
-    },
-    {
-      "reference": "John 1:12",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 25
-    },
-    {
-      "reference": "1 John 5:4",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 25
-    },
-    {
-      "reference": "John 3:36a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 25
-    },
-    {
-      "reference": "John 5:24b",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 25
-    },
-    {
-      "reference": "Acts 15:9",
-      "status": "self_rendered",
-      "block_index": 28
-    },
-    {
-      "reference": "1 John 1:9",
-      "status": "self_rendered",
-      "block_index": 28
-    },
-    {
-      "reference": "2 Corinthians 7:1",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 28
-    },
-    {
-      "reference": "Proverbs 15:11",
-      "status": "self_rendered",
-      "block_index": 29
-    },
-    {
-      "reference": "Job 26:6",
-      "status": "self_rendered",
-      "block_index": 29
-    },
-    {
-      "reference": "Colossians 3:17",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 30
-    },
-    {
-      "reference": "1 Peter 2:5",
-      "status": "self_rendered",
-      "block_index": 30
-    },
-    {
-      "reference": "1 John 4:21",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 31
-    },
-    {
-      "reference": "Exodus 33:19",
-      "status": "self_rendered",
-      "block_index": 32
-    },
-    {
-      "reference": "Exodus 34:6",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 32
-    },
-    {
-      "reference": "Exodus 34:7a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 32
-    },
-    {
-      "reference": "Romans 5:6",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 32
-    },
-    {
-      "reference": "John 20:28",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 32
-    },
-    {
-      "reference": "Luke 18:1",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 32
-    },
-    {
-      "reference": "John 21:17",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 32
-    }
-  ]
+ "kind": "sermon",
+ "slug": "the-almost-christian",
+ "language": "ar",
+ "job_issue": 3805,
+ "pull_request": null,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
+ "references": [
+  {
+   "reference": "Acts 26:28",
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "Wesley's whole sermon turns on 'almost' (the KJV's 'Almost thou persuadest me'); OWB reads 'في هذا الوقت القصير' (in this short time), so his 'بقليل' stays; the rest is OWB's 'تقنعني بأن أصير مسيحيًّا'."
+  },
+  {
+   "reference": "Matthew 5:37",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 5:4",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 4:29",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 4:30",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Re-personed to Wesley's subject; the words follow OWB ('لا تُحزنوا روح الله القدّوس. فبالروح خُتمتم … ليوم الفداء')."
+  },
+  {
+   "reference": "Ephesians 5:18",
+   "status": "mined",
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Tobit 4:15",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "The 'golden rule' in its negative form, from Tobit 4:15, which is not in OWB's canon; the translator's wording stays."
+  },
+  {
+   "reference": "Ecclesiastes 9:10",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Re-personed to Wesley's subject; the words follow OWB ('كل ما تجد يدك عملًا تعمله فابذل فيه كل قوّتك')."
+  },
+  {
+   "reference": "Romans 12:11",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Rom 12:11 re-personed ('لا تدعوا حماستكم تفتر'); Wesley's 'not slothful in business' becomes OWB's wording."
+  },
+  {
+   "reference": "Zechariah 13:1",
+   "status": "mined",
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Galatians 6:10",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Re-personed to Wesley's subject; the words follow OWB ('كلّما سنحت لنا الفرصة، علينا أن نعمل الخير للجميع')."
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 6:2",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "Re-personed to Wesley's subject; the words follow OWB ('إنّهم قد نالوا مكافأتهم كاملة'), said to the one who abstains only for fear of punishment."
+  },
+  {
+   "reference": "2 Corinthians 7:4",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 12:13",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Timothy 6:12",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "Re-personed to Wesley's subject; the words follow OWB ('خُض جيّدًا مباراة الإيمان الحسنة'), as Wesley's own calling."
+  },
+  {
+   "reference": "1 Timothy 6:12",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 12:30",
+   "status": "mined",
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 1:47",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Re-personed to Wesley's subject; the words follow OWB ('وروحي وجدت بهجتها في الله مخلّصي')."
+  },
+  {
+   "reference": "1 Thessalonians 5:18",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "1 Thess 5:18 and Isa 26:8 joined and re-personed ('اشكروا مهما حدث'; 'أعمق أشواقنا هو إلى اسمك، الاسم الذي تُذكر به')."
+  },
+  {
+   "reference": "Psalms 73:25",
+   "status": "mined",
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Galatians 6:14",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Re-personed to Wesley's subject; the words follow OWB ('صُلب العالم بالنسبة إليّ، وصُلبت أنا بالنسبة إلى العالم')."
+  },
+  {
+   "reference": "1 John 2:16",
+   "status": "mined",
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 13:4",
+   "status": "mined",
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 John 4:16",
+   "status": "mined",
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 26:8",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Joined to 1 Thess 5:18 and re-personed; OWB 'أعمق أشواقنا هو إلى اسمك، الاسم الذي تُذكر به'."
+  },
+  {
+   "reference": "1 Corinthians 13:4",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 22:39",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 10:29",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 5:2",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 13:4",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 13:4",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 13:5",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 9:22",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 13:5",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 13:5",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 13:5-7",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 John 5:1",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 1:12",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 John 5:4",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 3:36",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 5:24",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 7:1",
+   "status": "mined",
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 15:9",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Re-personed and generalised ('purifying the heart'); OWB 'طهّر قلوبهم بالإيمان'."
+  },
+  {
+   "reference": "1 John 1:9",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Wesley's list ('pride, anger, desire, and from all unrighteousness'); only its last words are 1 John 1:9 ('من كلّ إثم')."
+  },
+  {
+   "reference": "Proverbs 15:11",
+   "status": "mined",
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Colossians 3:17",
+   "status": "mined",
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Peter 2:5",
+   "status": "self_rendered",
+   "block_index": 30,
+   "why": "Singular for Wesley's 'a spiritual sacrifice'; otherwise OWB's 'ذبائح روحية يقبلها الله بسرور' and 'بيسوع المسيح'."
+  },
+  {
+   "reference": "1 John 4:21",
+   "status": "mined",
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Exodus 33:19",
+   "status": "self_rendered",
+   "block_index": 32,
+   "why": "Re-personed to Wesley's subject; the words follow OWB ('سأجعل كل صلاحي يمرّ أمامك')."
+  },
+  {
+   "reference": "Exodus 34:6-7",
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 5:6",
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 18:1",
+   "status": "self_rendered",
+   "block_index": 32,
+   "why": "Re-personed to Wesley's subject; the words follow OWB ('أن يصلّوا في كلّ وقت ولا تضعف عزيمتهم')."
+  },
+  {
+   "reference": "John 21:17",
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  }
+ ]
 }

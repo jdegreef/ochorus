@@ -1,347 +1,370 @@
 {
-  "kind": "sermon",
-  "slug": "fall-and-recovery-of-man",
-  "language": "ar",
-  "job_issue": 1658,
-  "pull_request": null,
-  "references": [
-    {
-      "reference": "Romans 5:15",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 0
-    },
-    {
-      "reference": "Romans 5:15",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
-    },
-    {
-      "reference": "Romans 3:10",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
-    },
-    {
-      "reference": "Romans 3:23",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
-    },
-    {
-      "reference": "Romans 5:15",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 2
-    },
-    {
-      "reference": "Romans 5:15",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 15
-    },
-    {
-      "reference": "Romans 5:12",
-      "status": "self_rendered",
-      "block_index": 2
-    },
-    {
-      "reference": "Romans 5:19",
-      "status": "self_rendered",
-      "block_index": 2
-    },
-    {
-      "reference": "Jeremiah 2:21",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 2
-    },
-    {
-      "reference": "John 3:6a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 3
-    },
-    {
-      "reference": "1 John 5:19b",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 4
-    },
-    {
-      "reference": "Isaiah 64:6a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 4
-    },
-    {
-      "reference": "Isaiah 59:19",
-      "status": "self_rendered",
-      "block_index": 4
-    },
-    {
-      "reference": "Daniel 5:25",
-      "status": "self_rendered",
-      "block_index": 4
-    },
-    {
-      "reference": "Daniel 5:27",
-      "status": "self_rendered",
-      "block_index": 4
-    },
-    {
-      "reference": "Matthew 12:33",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
-    },
-    {
-      "reference": "2 Peter 2:7",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
-    },
-    {
-      "reference": "Ephesians 5:11",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
-    },
-    {
-      "reference": "Matthew 12:34",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
-    },
-    {
-      "reference": "1 Peter 2:1",
-      "status": "self_rendered",
-      "block_index": 5
-    },
-    {
-      "reference": "Ephesians 5:4",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
-    },
-    {
-      "reference": "Romans 3:12",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
-    },
-    {
-      "reference": "Ephesians 5:6",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
-    },
-    {
-      "reference": "Romans 5:18",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
-    },
-    {
-      "reference": "John 3:18",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
-    },
-    {
-      "reference": "John 3:36",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
-    },
-    {
-      "reference": "Galatians 3:10",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
-    },
-    {
-      "reference": "Isaiah 3:11",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
-    },
-    {
-      "reference": "Job 4:8",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
-    },
-    {
-      "reference": "Psalms 11:6",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
-    },
-    {
-      "reference": "Psalms 7:11b-12",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
-    },
-    {
-      "reference": "Revelation 20:9",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 7
-    },
-    {
-      "reference": "1 Thessalonians 2:16",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 7
-    },
-    {
-      "reference": "Isaiah 9:5",
-      "status": "self_rendered",
-      "block_index": 7
-    },
-    {
-      "reference": "Ecclesiastes 8:6",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 8
-    },
-    {
-      "reference": "Matthew 25:41",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 8
-    },
-    {
-      "reference": "Romans 5:12",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
-    },
-    {
-      "reference": "Ephesians 2:1",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
-    },
-    {
-      "reference": "Romans 5:15",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 10
-    },
-    {
-      "reference": "Ezekiel 18:4",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 12
-    },
-    {
-      "reference": "Hebrews 9:22",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 12
-    },
-    {
-      "reference": "Daniel 9:24",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 12
-    },
-    {
-      "reference": "John 19:30",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 12
-    },
-    {
-      "reference": "Luke 2:14",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 12
-    },
-    {
-      "reference": "Ephesians 2:8-9",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 13
-    },
-    {
-      "reference": "Romans 5:20",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 15
-    },
-    {
-      "reference": "Romans 5:8-10",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 16
-    },
-    {
-      "reference": "Romans 8:7",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 17
-    },
-    {
-      "reference": "2 Corinthians 9:15",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
-    },
-    {
-      "reference": "2 Corinthians 5:20",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
-    },
-    {
-      "reference": "Romans 10:10a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 19
-    },
-    {
-      "reference": "Deuteronomy 32:10",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 20
-    },
-    {
-      "reference": "Romans 5:10",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 20
-    },
-    {
-      "reference": "John 14:19",
-      "status": "self_rendered",
-      "block_index": 20
-    },
-    {
-      "reference": "John 16:33",
-      "status": "self_rendered",
-      "block_index": 20
-    },
-    {
-      "reference": "Luke 21:28",
-      "status": "self_rendered",
-      "block_index": 20
-    },
-    {
-      "reference": "Zechariah 9:12",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 20
-    },
-    {
-      "reference": "1 Corinthians 15:57",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 20
-    }
-  ]
+ "kind": "sermon",
+ "slug": "fall-and-recovery-of-man",
+ "language": "ar",
+ "job_issue": 1658,
+ "pull_request": null,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
+ "references": [
+  {
+   "reference": "Romans 5:15",
+   "status": "mined",
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 5:15",
+   "status": "mined",
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 3:10",
+   "status": "mined",
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "mined",
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 5:15",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 5:15",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Jeremiah 2:21",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Jeremiah 2:21",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 5:12",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "Milton's line ('Brought death into the world, and all our woe'), quoted by Evans; not Scripture's wording."
+  },
+  {
+   "reference": "Romans 5:19",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "A single word from the verse ('العصيان', OWB 'عصيان إنسان واحد') framed by Evans's own sentence."
+  },
+  {
+   "reference": "John 3:6",
+   "status": "mined",
+   "block_index": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 John 5:19",
+   "status": "mined",
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 64:6",
+   "status": "mined",
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 59:19",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Evans's 'the enemy has come in like a flood' (KJV); in OWB Isa 59:19 it is the LORD who comes 'كنهر محصور في مضيق', so the application is the preacher's."
+  },
+  {
+   "reference": "Daniel 5:25",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Evans writes the wall's words on every heart ('Mene! Tekel!'); OWB reads 'منا، منا، تقيل وفرسين'."
+  },
+  {
+   "reference": "Daniel 5:27",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Evans's gloss 'Wanting! Wanting!'; OWB has 'وُزنت في الميزان فوُجدت خفيفًا'."
+  },
+  {
+   "reference": "Matthew 12:33",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Peter 2:7",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 12:34",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 5:4",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 3:12",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 5:11",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Peter 2:1",
+   "status": "self_rendered",
+   "block_index": 5,
+   "why": "A single word ('evil speaking') in Evans's list; the translator's word stays."
+  },
+  {
+   "reference": "Ephesians 5:6",
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 5:18",
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 3:18",
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 3:36",
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Galatians 3:10",
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 3:11",
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 4:8",
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalms 11:6",
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalms 7:11-12",
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 20:9",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Thessalonians 2:16",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 9:5",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Evans's 'confused noise' of battle is the preacher's; 'وكل رداء تلبّد بالدم' is OWB Isa 9:5."
+  },
+  {
+   "reference": "Ecclesiastes 8:6",
+   "status": "mined",
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 25:41",
+   "status": "mined",
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 5:12",
+   "status": "mined",
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 2:1",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Re-personed; the words follow OWB ('كنتم أمواتًا بزلّاتكم وخطاياكم')."
+  },
+  {
+   "reference": "Romans 5:15",
+   "status": "mined",
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ezekiel 18:4",
+   "status": "mined",
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hebrews 9:22",
+   "status": "mined",
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Daniel 9:24",
+   "status": "mined",
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 19:30",
+   "status": "mined",
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 2:14",
+   "status": "mined",
+   "block_index": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 2:8-9",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 5:15",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 5:20",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 5:8-10",
+   "status": "mined",
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 8:7",
+   "status": "mined",
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 9:15",
+   "status": "mined",
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 5:20",
+   "status": "mined",
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 10:10",
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Deuteronomy 32:10",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 5:10",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 14:19",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "Re-personed; the words follow OWB ('ولأنّي حيّ، ستحيون أنتم أيضًا')."
+  },
+  {
+   "reference": "John 16:33",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 21:28",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Zechariah 9:12",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 15:57",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  }
+ ]
 }
