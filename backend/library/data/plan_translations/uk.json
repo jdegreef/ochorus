@@ -211,5 +211,20 @@
     "title": "Страсний тиждень, день за днем",
     "description": "Сім днів від Вербної неділі до Великої суботи, щодня один розділ Євангелія в Open Word Bible, кожен у той день, коли це сталося: Цар вʼїжджає в Єрусалим, храм очищено і смоківниця всихає, запитання в храмових дворах, помазання у Віфанії і ціна зради, обмивання ніг учням, хрест і довга субота в гробниці. Почніть у Вербну неділю. Близько пʼяти хвилин на день.",
     "note": ["Ukrainian Bible reading plan (Open Word Bible, build_owb_book --language uk): its four source books are gospel-of-matthew, gospel-of-mark, gospel-of-luke and gospel-of-john; gospel-of-mark.uk is the last of them, shipped in the same PR. AI-drafted."]
+  },
+  "easter-the-risen-lord": {
+    "title": "Великдень: воскреслий Господь",
+    "description": "Вісім днів, від Великодня до наступної неділі, по одному розділу про воскресіння щодня в Open Word Bible: порожній гріб і Марія в саду, дорога до Еммауса, Велике доручення, юнак у гробі, сніданок на березі озера, слова Павла про первістка з-поміж мертвих, хрещення, що веде в нове життя, і Живий серед світильників. Близько чотирьох хвилин на день.",
+    "note": ["Ukrainian Bible reading plan (Open Word Bible, build_owb_book --language uk): its sources became all published in Ukrainian when the last New Testament books (Hebrews to Revelation) shipped in this PR. AI-drafted."]
+  },
+  "new-testament-gospels-woven": {
+    "title": "Новий Завіт за рік: з Євангеліями впереміш",
+    "description": "Увесь Новий Завіт в Open Word Bible, по одному розділу на день, пʼять днів на тиждень: 260 розділів заповнюють рік, а вихідні залишено, щоб надолужити пропущене. Євангелія відкривають кожну частину року, а листи йдуть за ними, тож ви ніколи не відходите від життя Ісуса більше ніж на кілька місяців. Близько чотирьох хвилин на день.",
+    "note": ["Ukrainian Bible reading plan (Open Word Bible, build_owb_book --language uk): its sources became all published in Ukrainian when the last New Testament books (Hebrews to Revelation) shipped in this PR. AI-drafted."]
+  },
+  "new-testament-in-90-days": {
+    "title": "Новий Завіт за 90 днів",
+    "description": "Увесь Новий Завіт в Open Word Bible по порядку, від Матвія до Обʼявлення: усі 260 розділів за 90 днів. Більшість днів — від двох до чотирьох розділів, близько десяти хвилин, поділених так, щоб денна порція була рівною і закінчувалася в межах однієї книги; найкоротші листи мають по власному дню. Через чотири Євангелія, перші дні церкви в Діях і листи Павла та інших апостолів — до нового неба і нової землі.",
+    "note": ["Ukrainian Bible reading plan (Open Word Bible, build_owb_book --language uk): its sources became all published in Ukrainian when the last New Testament books (Hebrews to Revelation) shipped in this PR. AI-drafted."]
   }
 }

@@ -65309,6 +65309,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"uk/1-john": {
+			"ground": "287c498776a3f70d76f71119f745c3d1f553eb524b68a9304b2d0a6114274383",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/1-peter": {
+			"ground": "7ba2c97975753f89a8e4b803a511d72bb3ae425fa1edfed3b82f030638ea2332",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/1-thessalonians": {
 			"ground": "0266314f365acbd5ac06f8641b3328059d52160d3d7e3db6585732b39ab41acb",
 			"style": "devotional",
@@ -65354,6 +65384,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"uk/2-john": {
+			"ground": "877c1bb58eee3b765ebc74f38bca789b41ce2d18a92edbc8034a2c0894b7fef2",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/2-peter": {
+			"ground": "038a39e31f692f8624e028d6ecffa1fd8773649e13797a6984ebd4e751b7a3ba",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/2-thessalonians": {
 			"ground": "4a1bf0dfb169c8b5b21ada5656b4203f1b06e1849dc1d080b566c303b6fc8ae9",
 			"style": "devotional",
@@ -65371,6 +65431,21 @@
 		},
 		"uk/2-timothy": {
 			"ground": "a76d48a8eeb497004b5bb790f31f3424be21707f163790602e129dfd693c46c5",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/3-john": {
+			"ground": "967597e1a4789bba149cd1e53a29fdee6b0a5f57609770a3c0d827065bd464e9",
 			"style": "devotional",
 			"volume": null,
 			"script": "cyrillic",
@@ -66288,6 +66363,21 @@
 				443
 			]
 		},
+		"uk/hebrews": {
+			"ground": "cf201346d8fc670a0655d84f38cf983e862d28e6e7cacb5cd9883eb7ff5fedc4",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/holy-in-christ": {
 			"ground": "76fccd0a697007c1636e731847ea3207914b3bcf301df1294f512834cb46adc9",
 			"style": "devotional",
@@ -66363,6 +66453,21 @@
 				481
 			]
 		},
+		"uk/james": {
+			"ground": "39c35fc5bc700bb34a33ce1c4970c0c0f79274e6741a7cdf5289cb29f382de4e",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/jesus-himself-2": {
 			"ground": "3d791e004e9bb439451d66d42660a0965dcd0f481b38b3642b374c29792078a6",
 			"style": "devotional",
@@ -66407,6 +66512,21 @@
 			"bar": 0.11,
 			"caps": false,
 			"sitemark": null
+		},
+		"uk/jude": {
+			"ground": "3f15fd2439439aafa919251153034ddaca22c167efb7890ab1ca781655037e32",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"uk/key-teachings-of-a-b-simpson": {
 			"ground": "75d3caf06311f035de23f09afca250efe0f54b30207112a26860d355589faac8",
@@ -67207,6 +67327,21 @@
 				175,
 				409
 			]
+		},
+		"uk/revelation": {
+			"ground": "589be9e044d4a43017c23245acb6065875beb24d641a6bd0f97cfc8b28082c26",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"uk/revival-lectures": {
 			"ground": "bf8352798d5aaf24e81e7dc490b0661963a1fb56855b50611be0a53a913cc908",
