@@ -61170,6 +61170,39 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/men-and-women-who-gave-everything-2": {
+			"ground": "c3c0550fe5751fb348504fb06e66a99e09965f7bfc8247173dea11c1fce3be3f",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[136, 242, 464, 318],
+					[134, 308, 466, 384],
+					[160, 374, 440, 450],
+					[169, 440, 431, 516]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				247,
+				548
+			]
+		},
 		"tl/pilgrims-progress-children": {
 			"ground": "07d9f1f80f316c2a3830d3bbe1b71f0105436912e0883170f0a3db5fe0673765",
 			"style": "young",
