@@ -3,472 +3,499 @@
  "slug": "walking-with-god",
  "language": "ar",
  "job_issue": 5243,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
    "reference": "Genesis 5:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 0
-  },
-  {
-   "reference": "Genesis 5:24",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 1
-  },
-  {
-   "reference": "Hebrews 11:5",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 1
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 25:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 1
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Genesis 5:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 6
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Kings 22:31",
-   "status": "self_rendered",
-   "block_index": 7
-  },
-  {
-   "reference": "Acts 17:28",
-   "status": "self_rendered",
-   "block_index": 7
-  },
-  {
-   "reference": "Genesis 3:12",
+   "reference": "Jude 1:14-15",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 7
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Jeremiah 17:9",
-   "status": "self_rendered",
-   "block_index": 7
-  },
-  {
-   "reference": "Job 9:12",
+   "reference": "Hebrews 11:5",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 7
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Romans 7:17",
-   "status": "self_rendered",
-   "block_index": 7
-  },
-  {
-   "reference": "Romans 7:21",
+   "reference": "Genesis 5:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 7
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 8:7",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 7
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 8:7",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Whitefield argues from 'the carnal mind is enmity against God; not only an enemy, but enmity itself', so «هو عداوة لله» stays his; OWB says the mind 'في حرب مع الله'. The verse's other two clauses are OWB."
+  },
+  {
+   "reference": "Acts 17:28",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Unquoted allusion applied to man ('the God in whom he lives and moves and has his being'); OWB 'ففيه نحيا ونتحرّك ونوجد'."
+  },
+  {
+   "reference": "Genesis 3:12",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 9:12",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Kings 22:31",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Unquoted allusion in Whitefield's simile ('fight only with the king'); OWB 'لا تقاتلوا أحدًا … إلا ملك إسرائيل وحده'."
+  },
+  {
+   "reference": "Jeremiah 17:9",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Unquoted allusion ('the desperately wicked and deceitful heart'); OWB 'القلب أكثر مكرًا من أيّ شيء آخر، ولا علاج له'."
+  },
+  {
+   "reference": "Romans 7:21",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 7:17",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Unquoted allusion ('indwelling sin'); OWB 'الخطيئة التي سكنت فيّ'."
   },
   {
    "reference": "Amos 3:3",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 8
-  },
-  {
-   "reference": "1 John 2:6",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 9
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Timothy 1:14",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 9
-  },
-  {
-   "reference": "Genesis 5:24",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 9
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 14:17",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 9
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Timothy 4:15",
+   "reference": "1 John 2:6",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 10
-  },
-  {
-   "reference": "2 Corinthians 3:18",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 10
-  },
-  {
-   "reference": "2 Peter 3:18",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 10
-  },
-  {
-   "reference": "Psalm 84:7",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 10
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Genesis 5:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 11
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Samuel 21:9",
+   "reference": "Psalm 84:7",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Timothy 4:13",
+   "reference": "2 Corinthians 3:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "2 Peter 1:18",
+   "reference": "1 Timothy 4:15",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "2 Peter 1:19",
+   "reference": "2 Peter 3:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "2 Timothy 3:16-17",
-   "status": "self_rendered",
-   "block_index": 13
-  },
-  {
-   "reference": "Ephesians 6:17",
+   "reference": "Genesis 5:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 5:39",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
-  },
-  {
-   "reference": "John 6:55",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
-  },
-  {
-   "reference": "John 6:63",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
-  },
-  {
-   "reference": "Joshua 1:8",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
-  },
-  {
-   "reference": "Matthew 4:4",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 119:105",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 1:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Timothy 4:13",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Joshua 1:8",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 15:4",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Thessalonians 5:17",
+   "reference": "2 Timothy 3:16-17",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Unquoted paraphrase ('profitable for reproof, for correction … throughly furnished unto all good works'); OWB 'نافع للتعليم والتوبيخ والتقويم والتدريب على البرّ'."
+  },
+  {
+   "reference": "Matthew 4:4",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 14
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 6:17",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Samuel 21:9",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Peter 1:18",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Peter 1:19",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 6:63",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 6:55",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ephesians 6:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 14
-  },
-  {
-   "reference": "Luke 18:1",
-   "status": "self_rendered",
-   "block_index": 14
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 26:41",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 14
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Timothy 3:16",
+   "reference": "Luke 18:1",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 15
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Thessalonians 5:17",
+   "status": "mined",
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 39:3",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 15
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 John 5:21",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 16
-  },
-  {
-   "reference": "Matthew 10:29",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 16
+   "reference": "1 Timothy 3:16",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "Whitefield's reading 'God manifest in the flesh' (the Received Text's θεός), which his 'mystery of godliness' rests on; OWB follows the critical text: 'أُظهر في جسد بشري'."
   },
   {
    "reference": "Matthew 10:30",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 16
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 10:29",
+   "status": "mined",
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 John 5:21",
+   "status": "mined",
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Proverbs 23:26",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 16
-  },
-  {
-   "reference": "Matthew 18:3",
-   "status": "self_rendered",
-   "block_index": 17
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 8:14",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 17
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Corinthians 11:26",
+   "reference": "Matthew 18:3",
    "status": "self_rendered",
-   "block_index": 18
-  },
-  {
-   "reference": "Galatians 4:9",
-   "status": "self_rendered",
-   "block_index": 18
+   "block_index": 17,
+   "why": "Re-personed and unquoted ('we must be converted and become as little children'), in OWB's words 'تغيّروا اتّجاهكم وتصيروا كالأطفال'."
   },
   {
    "reference": "Luke 1:6",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 18
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 122:1",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 18
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Galatians 4:9",
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Unquoted allusion ('not as weak and beggarly elements'); OWB 'القوى الأوّلية الضعيفة التي لا قيمة لها'."
   },
   {
    "reference": "Psalm 26:8",
    "status": "self_rendered",
-   "block_index": 18
+   "block_index": 18,
+   "why": "Unquoted allusion ('the place where God's glory dwells'); OWB 'المكان الذي يحلّ فيه مجدك'."
   },
   {
-   "reference": "Ecclesiastes 4:11",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 19
-  },
-  {
-   "reference": "Hebrews 10:24",
+   "reference": "1 Corinthians 11:26",
    "status": "self_rendered",
-   "block_index": 19
-  },
-  {
-   "reference": "Hebrews 10:25",
-   "status": "self_rendered",
-   "block_index": 19
-  },
-  {
-   "reference": "Proverbs 27:17",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 19
+   "block_index": 18,
+   "why": "Unquoted allusion ('to show forth the Lord's death until he come'); OWB 'تعلنون موت الرب، حتى يأتي'."
   },
   {
    "reference": "Psalm 16:3",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 19
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ecclesiastes 4:11",
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Proverbs 27:17",
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hebrews 10:25",
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "Unquoted allusion ('not to forsake the assembling of themselves together'); OWB 'ولا نهجر اجتماعاتنا'."
+  },
+  {
+   "reference": "Hebrews 10:24",
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "Unquoted allusion ('to provoke one another to love and good works'); OWB 'حتى يحفز كلٌّ منّا الآخر على المحبة والأعمال الصالحة'."
   },
   {
    "reference": "Esther 5:11",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 21
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Esther 5:12",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 21
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Esther 6:6",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 21
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Esther 6:8-9",
-   "status": "self_rendered",
-   "block_index": 21
-  },
-  {
-   "reference": "John 15:15",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 21
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 25:14",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 21
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 15:15",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 84:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 21
-  },
-  {
-   "reference": "Matthew 11:30",
-   "status": "self_rendered",
-   "block_index": 22
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Proverbs 3:17",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 22
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 84:10",
    "status": "self_rendered",
-   "block_index": 22
+   "block_index": 22,
+   "why": "Re-cast as a question to the hearers ('Is not one day in the Lord's courts better to you than a thousand?'); OWB 'يوم واحد في ديارك يساوي أكثر من ألف'."
+  },
+  {
+   "reference": "Matthew 11:30",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Re-personed and unquoted ('Christ's yoke is easy and his burden light'), in OWB's words 'فنيري سهل الحمل، والحمل الذي أعطيه خفيف'."
   },
   {
    "reference": "John 7:24",
-   "status": "self_rendered",
-   "block_index": 23
+   "status": "mined",
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 5:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 23
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 5:11",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 23
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 5:12",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 23
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 42:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 24
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 13:14",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ezekiel 33:11",
    "status": "self_rendered",
-   "block_index": 25
+   "block_index": 25,
+   "why": "Whitefield's own call to the unconverted ('Turn ye, turn ye, ye unconverted men'); OWB 'ارجعوا، ارجعوا عن طرقكم الشرّيرة!'."
   },
   {
    "reference": "Isaiah 57:15",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 66:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 25
-  },
-  {
-   "reference": "Romans 13:14",
-   "status": "self_rendered",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Revelation 3:16",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 26
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Hebrews 10:37",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 27
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   }
- ],
- "note": [
-  "Scripture authority is the Smith–Van Dyck Bible (arb-vd, public domain), fully vocalised, pasted by script from the ebible mirror arb_vdv.",
-  "Rows come from the translators' reports, and every 'mined' claim was re-verified: each quoted fragment must be a byte-exact substring of both this body and the Bible text; a claim that fails is recorded as self_rendered. Several verses are read by the speaker from a modern paraphrase or quoted loosely from memory; only the Bible's own words are presented as the Bible's, so those rows are self_rendered."
  ]
 }
