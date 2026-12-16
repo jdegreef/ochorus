@@ -69622,6 +69622,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"vi/amos": {
+			"ground": "3005b20d236894b84b2431f43829fbe168bde4add6489cb62da07747b6177a3a",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/answers-to-prayer": {
 			"ground": "4871e5b79c40de5beac700011b5c2df335610b9d464ace0b6af81b48f30fcbc9",
 			"style": "revival",
