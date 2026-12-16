@@ -63312,6 +63312,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/a-call-to-the-unconverted": {
+			"ground": "85de6f691ffc73835d36077cecbbb174ca99e6037f4ef8cdc2f36b5afa85ff43",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "box/rust",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/a-retrospect": {
 			"ground": "a2f3620e5e366962419dadaf81b27efb10f1ccf1500bf8bdece705847c90d249",
 			"style": "revival",
