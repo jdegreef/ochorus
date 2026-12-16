@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "john-wesley",
+ "language": "tl",
+ "job_issue": 12505,
+ "note": [
+  "Zechariah 3:2b ('a brand plucked out of the burning') is quoted verbatim from OWB-tl: 'isang nagliliyab na kahoy na inagaw mula sa apoy'; the section heading, Susanna's phrase and Wesley's epitaph all use OWB's wording. Wesley's letter to Wilberforce adapts Romans 8:31 to the second person ('if God be for you, who can be against you?'); it is rendered on OWB's wording ('Kung ang Diyos ay panig sa iyo, sino ang makalalaban sa iyo?') but, being Wesley's adaptation rather than a quotation of the verse, it is not recorded as a mined reference. The 2 April 1739 entry's 'be more vile' (2 Samuel 6:22) is an allusion inside Wesley's own sentence and is likewise not recorded."
+ ],
+ "references": [
+  {
+   "reference": "Zechariah 3:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
