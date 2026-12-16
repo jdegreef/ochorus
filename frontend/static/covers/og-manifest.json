@@ -24783,6 +24783,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"hi/1-peter": {
+			"ground": "8f6fff3de419b7100abe0fa6a6918f65a84372cb0c804c3928096d832c1dd90b",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/1-thessalonians": {
 			"ground": "21c70a4f2679e1a0a17be69b16dd248c7b8e8fcad5bf59be32e1f745f1d87ce5",
 			"style": "devotional",
