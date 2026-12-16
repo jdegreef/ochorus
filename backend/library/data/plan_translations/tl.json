@@ -13,6 +13,13 @@
       "Prose only (job #12549): brave-for-god, -2, -3 and -4 are not in tl yet, so seed_plans creates the row only once all four ship. The title opens with Matapang para sa Diyos, the series name this card assumes for the tl editions; a book job that names the series differently should bring this title into step. Reader-friendly register for young readers. AI-written."
     ]
   },
+  "everything-for-christ": {
+    "title": "Lahat para kay Cristo: Isang Buhay na Ibinuhos",
+    "description": "Ano ang halaga ng buong-pusong pagsuko, at ano ang bunga nito? Ang tapat at mapanuring talaarawan ni David Brainerd bilang misyonero, na sinusundan ng mga kuwento ng mga lalaki at babaeng nagbigay ng lahat alang-alang sa Mabuting Balita — isang panawagan sa pagtatalaga ng sarili, na isinalaysay sa pamamagitan ng mga buhay na tumugon dito.",
+    "note": [
+      "Prose only: men-and-women-who-gave-everything-2 is in tl (#12618, Mga Lalaki at Babaeng Nagbigay ng Lahat), but life-and-diary-of-david-brainerd is not in tl yet, so seed_plans creates the row only once it ships. AI-written."
+    ]
+  },
   "faith-in-the-fire": {
     "title": "Ang Diyos ng Lahat ng Aliw: Pananampalataya sa Gitna ng Apoy",
     "description": "Para sa mga araw na mabigat kahit ang manalangin. Si Hannah Whitall Smith tungkol sa Diyos ng lahat ng aliw, at si Gareth Evans tungkol sa pagtitiwala sa Kaniya na may hawak ng ating mga bukas — limang linggong paglakad tungo sa matatag na kapayapaan kapag walang katiyakan ang buhay.",
@@ -88,6 +95,13 @@
     "description": "Pitong linggo sa pugon ng pamamagitan sa panalangin kasama ang dakilang apostol ng panalangin. Nagsisimula si E. M. Bounds sa sariling pangangailangan ng mangangaral sa kapangyarihan, pagkatapos ay inilalahad ang layuning nagpapatagumpay sa panalangin, at ang pangangailangang ginagawa itong buong gawain ng buhay Kristiyano.",
     "note": [
       "Prose only (job #12542): power-through-prayer, purpose-in-prayer and necessity-of-prayer are not in tl yet, so seed_plans creates the row only once all three ship. The card echoes the three titles in lower case (kapangyarihan, layunin, pangangailangan); intercession is pamamagitan sa panalangin, the tl glossary term. AI-written."
+    ]
+  },
+  "rooted-three-months-books-1-3": {
+    "title": "Nakaugat: Tatlong Buwan kasama ang Diyos — Aklat 1–3",
+    "description": "Tatlong buwan kasama ang Diyos para sa mga mambabasang 9 hanggang 12 taong gulang: ang unang tatlong aklat ng Nakaugat — Itinanim, Pagsunod kay Jesus at Pamumunga — isang maikling debosyon bawat araw tungkol sa kung sino ang Diyos at sa Mabuting Balita ni Jesus, kasama Siyang naglalakad mula sa sabsaban hanggang sa walang-lamang libingan, at pinalalago ang bunga ng Espiritu.",
+    "note": [
+      "Prose only (with book job #12394): rooted-1 ships in tl here (Nakaugat – Aklat 1, subtitle Itinanim; series name Nakaugat), but rooted-2 and rooted-3 are not in tl yet, so seed_plans creates the row only once both ship. Pagsunod kay Jesus and Pamumunga name Books 2 and 3 ahead of their own jobs; a book job that titles them differently should bring this description into step. Reader-friendly register for young readers. AI-written."
     ]
   },
   "school-of-prayer-31-days": {
