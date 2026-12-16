@@ -104,6 +104,13 @@
       "Prose only (with book job #12394): rooted-1 ships in tl here (Nakaugat – Aklat 1, subtitle Itinanim; series name Nakaugat), but rooted-2 and rooted-3 are not in tl yet, so seed_plans creates the row only once both ship. Pagsunod kay Jesus and Pamumunga name Books 2 and 3 ahead of their own jobs; a book job that titles them differently should bring this description into step. Reader-friendly register for young readers. AI-written."
     ]
   },
+  "school-of-prayer": {
+    "title": "Mga Saligan ng Panalangin",
+    "description": "Apat na linggo ng paglalatag ng mga saligan ng panalangin kasama ang tatlong gabay: si Andrew Murray tungkol sa kung paano tayo tinuturuan ng Panginoon mismo na manalangin, si D. L. Moody tungkol sa panalanging nagtatagumpay, at si Hannah Buyinza tungkol sa panalangin bilang araw-araw na pulso ng buhay-Kristiyano.",
+    "note": [
+      "Backed by the tl editions of school-of-prayer (Kasama si Cristo sa Paaralan ng Panalangin), prevailing-prayer (Panalanging Nagtatagumpay) and prayer-the-pulse-of-life (Panalangin – Ang Pulso ng Buhay); the wording echoes the last two titles. Shipped with school-of-prayer's tl edition (job #12341), the last of the three. AI-written."
+    ]
+  },
   "school-of-prayer-31-days": {
     "title": "31 Araw sa Paaralan ng Panalangin",
     "description": "Isang buwan kasama si Andrew Murray sa paanan ng nag-iisang Guro. Bawat araw ay nagbubukas ng isa sa mga salita mismo ni Jesus tungkol sa panalangin, mula sa “Panginoon, turuan Mo po kaming manalangin” hanggang sa mga pangako ng huling gabi, at nagtatapos sa isang panalangin. Isang aralin bawat araw, mga sampung minuto, patungo sa pamamagitan sa panalangin at sa isang buhay na puspos ng panalangin.",
@@ -151,6 +158,13 @@
     "description": "Sampung linggo sa paaralan ng pagtitiwala. Itinuturo ni Andrew Murray ang araw-araw na disiplina ng paghihintay sa Diyos, binubuksan ni F. B. Meyer ang lihim ng pagpapaakay sa Kaniya, at ipinapakita ng kahanga-hangang buhay ng pananampalataya ni George Müller kung ano ang tinatanggap ng ganitong pagtitiwala.",
     "note": [
       "Prose shipped with the tl edition of the-secret-of-guidance (Ang Lihim ng Patnubay; batch tl-book-l1-202612160300, job #12358); waiting-on-god and the-life-of-trust are not in tl yet, so seed_plans creates the row only once both ship. The title opens with Paghihintay sa Diyos, assuming that title for the tl waiting-on-god; a book job that titles it differently should bring this card into step. Names keep their English spelling (Andrew Murray, F. B. Meyer, George Müller). AI-written."
+    ]
+  },
+  "week-of-prayer-for-unity": {
+    "title": "Isang Linggo ng Panalangin para sa Pagkakaisa ng mga Kristiyano",
+    "description": "Walong araw ng panalangin kasama si Andrew Murray, para sa linggo mula 18 hanggang 25 Enero kung kailan nananalangin ang mga Kristiyano sa buong daigdig para sa pagkakaisang hiniling ni Cristo: ang panalanging itinuro Niya upang sama-sama nating ipanalangin, ang panalangin at ang pag-ibig, ang kapangyarihan ng nagkakaisang panalangin, ang panalangin para sa mga manggagawa, ang Espiritung nananalangin sa atin, si Cristo na ating Tagapamagitan at Dakilang Saserdote, at ang ministeryo ng pamamagitan sa panalangin. Mga sampung minuto bawat araw.",
+    "note": [
+      "Ships with the tl edition of school-of-prayer (Kasama si Cristo sa Paaralan ng Panalangin, job #12341): all eight days read it. The day names follow its tl chapter titles (Ang Kapangyarihan ng Nagkakaisang Panalangin, Si Cristo ang Tagapamagitan, Si Cristo ang Dakilang Saserdote, Ang Ministeryo ng Pamamagitan sa Panalangin); intercession is pamamagitan sa panalangin, the tl glossary term. AI-written."
     ]
   }
 }
