@@ -898,6 +898,7 @@ EXPORT_PILOT = frozenset({
     ("james", "vi"),
     ("1-peter", "vi"),
     ("2-peter", "vi"),
+    ("1-john", "vi"),
     # The Ukrainian Bible: OWB's Ukrainian Balanced text
     # (build_owb_book --language uk), the books added after the first Gospels.
     ("gospel-of-mark", "uk"),
