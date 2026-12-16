@@ -62014,6 +62014,21 @@
 				504
 			]
 		},
+		"tl/around-the-wicket-gate": {
+			"ground": "14a6a77b6503c7ef692d32d9978e7e2ecfbc937a3d5b66f1abacc090eaf92a8a",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/at-the-masters-feet": {
 			"ground": "b249a52381b3890889628f22b10d667e170a6b6d058db9176e1f89a945fae869",
 			"style": "revival",
@@ -62156,6 +62171,41 @@
 				515
 			]
 		},
+		"tl/epistles-of-ignatius": {
+			"ground": "6668f605befcb0117c43e9cf7c39b37078259118cc557a200d821d1be0e47d4e",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[101, 102, 499, 131]
+				],
+				"title": [
+					[77, 304, 523, 366],
+					[133, 349, 467, 411]
+				],
+				"subtitle": [
+					[127, 440, 473, 461],
+					[140, 461, 460, 482]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
+		},
 		"tl/growing-in-wisdom": {
 			"ground": "793b203f6c187075b836eb16b93e2d860ce1249684f75a8f8ef0071f0c58f1bc",
 			"style": "originals",
@@ -62205,6 +62255,37 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"tl/humility-2": {
+			"ground": "255e68e7ebd614dceb39ede287b1d8e040fd18d1a3f81b7d619205abdfc9928d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[149, 102, 451, 131]
+				],
+				"title": [
+					[111, 268, 489, 373],
+					[228, 360, 372, 465]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				275,
+				520
+			]
 		},
 		"tl/men-and-women-who-gave-everything-2": {
 			"ground": "c3c0550fe5751fb348504fb06e66a99e09965f7bfc8247173dea11c1fce3be3f",
