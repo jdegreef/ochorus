@@ -69982,6 +69982,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"vi/ecclesiastes": {
+			"ground": "26edf2a4c1016b3519fee71acec1ea773c88712f03d3d84954ea0c8bb21ea55e",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/elisabeth-elliot-a-life-children": {
 			"ground": "f6a944280a89ac473e8313f154865556183f2f42340b81df2b40f203c06b4766",
 			"style": "young",
