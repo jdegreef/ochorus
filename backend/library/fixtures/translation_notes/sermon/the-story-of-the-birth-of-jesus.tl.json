@@ -1,0 +1,184 @@
+{
+ "kind": "sermon",
+ "slug": "the-story-of-the-birth-of-jesus",
+ "language": "tl",
+ "job_issue": 12443,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Haggai 2:6-7",
+   "status": "self_rendered",
+   "block_index": 0
+  },
+  {
+   "reference": "Luke 22:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9
+  },
+  {
+   "reference": "Genesis 3:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Psalm 80:1b",
+   "status": "self_rendered",
+   "block_index": 18
+  },
+  {
+   "reference": "Jeremiah 23:29a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Luke 2:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 25
+  },
+  {
+   "reference": "Luke 2:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 25
+  },
+  {
+   "reference": "Psalm 51:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "James 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Isaiah 9:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29
+  },
+  {
+   "reference": "John 13:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 32
+  },
+  {
+   "reference": "John 19:19b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 41
+  },
+  {
+   "reference": "Luke 2:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 48
+  },
+  {
+   "reference": "John 5:46",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 51
+  },
+  {
+   "reference": "Matthew 8:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 54
+  },
+  {
+   "reference": "Isaiah 7:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 57
+  },
+  {
+   "reference": "Matthew 11:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 60
+  },
+  {
+   "reference": "Matthew 5:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 60
+  },
+  {
+   "reference": "Matthew 6:24b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 60
+  },
+  {
+   "reference": "Proverbs 13:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 70
+  },
+  {
+   "reference": "Isaiah 2:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 71
+  },
+  {
+   "reference": "John 16:33b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 73
+  },
+  {
+   "reference": "Romans 5:3a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 74
+  },
+  {
+   "reference": "Psalm 18:25-26a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 75
+  },
+  {
+   "reference": "Psalm 18:26b",
+   "status": "self_rendered",
+   "block_index": 75
+  },
+  {
+   "reference": "1 Corinthians 10:33a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 76
+  },
+  {
+   "reference": "Genesis 22:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 81
+  },
+  {
+   "reference": "Psalm 132:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 81
+  }
+ ],
+ "note": [
+  "Haggai 2:6-7: Luther's “I will shake the heavens; and the precious things of all nations shall come” joins two half-verses; it is built from OWB-tl's own words (“yayanigin ko ang langit”, “darating ang yaman ng lahat ng bansa”) but is not one verbatim span, so self_rendered.",
+  "Psalm 80:1b: Luther's “He sitteth above the cherubim and looketh into the depths” is the Vulgate's Song of the Three Young Men (Dan 3:55), which OWB does not carry. The first clause takes OWB-tl Psalm 80:1's “nakaluklok sa itaas ng mga kerubin” in the third person; the second clause stays outside the quotation marks as in the English. Self_rendered.",
+  "Psalm 18:26b: OWB-tl reads “sa liko ay mas matalino Ka” (shrewd), which would undo Luther's gloss that God shows Himself froward, i.e. displeased, to the one displeased with Him; that clause keeps Luther's sense and is self_rendered. Verses 25-26a are OWB verbatim. OWB's “tapat” (faithful) stands for the KJV's “merciful” in v.25, which still carries Luther's point of like answering like.",
+  "John 13:34: the English introduces the verse as “This is my commandment” (the wording of John 15:12) but cites 13:34; the cited verse is quoted whole from OWB-tl, whose own opening (“a new commandment”) keeps Luther's point.",
+  "Luke 2:10-11: OWB-tl has “para sa inyo” (to you) in both verses, which carries Luther's whole argument on the angel's “to you”; where his prose repeats the phrase it echoes OWB.",
+  "Isaiah 7:14b: OWB-tl reads “ang dalaga” (the maiden, the usual Tagalog for an unmarried young woman), quoted verbatim; Luther's own prose keeps “birhen” for Mary.",
+  "Romans 5:3a: OWB-tl reads “ipinagmamalaki” (we boast) where the English has “rejoice”; OWB is followed and Luther's surrounding “nagbubunyi sila at nagagalak” carries the joy.",
+  "Matthew 5:3 is quoted where the English cites “Math. 5, 8”, and Genesis 22:18a where it cites “Gen. 22,17”; the citations are left as the English prints them and reported in the PR. Psalm 51:5 is quoted from OWB-tl where the English quotation is garbled (“and in mother conceive me”). Psalm 132:11's inner speech is set in single curly quotes inside Luther's double quotation; the words are OWB's."
+ ]
+}
