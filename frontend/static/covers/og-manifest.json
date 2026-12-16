@@ -39471,6 +39471,21 @@
 				487
 			]
 		},
+		"ko/habakkuk": {
+			"ground": "00d1e0026dd2f8eb9caef313011c7c70d51bbcf08e57d2f1b0d2c67347ddf7ba",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/he-holds-my-tomorrows": {
 			"ground": "abe1a666ecda806b4bf7aa983ac658b95164069ddd991c258409d1ef3cdfbdbb",
 			"style": "lettered",
