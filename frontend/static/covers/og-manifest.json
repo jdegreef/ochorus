@@ -37955,6 +37955,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/2-thessalonians": {
+			"ground": "0ca8039028d0481990a3ca1ed40d9f6aa9efbc10354c98d45b5938a3aa222a9f",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "f0921ffffe3e3434d6d8c22f11ef3eaa69afb38daa02701311c7fe6caf2c4fc6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/a-brand-plucked-from-the-fire": {
 			"ground": "05ce1cb75a5f8aae6effa492407ad7fbfd249d9f2576535d30426dfce2bbfd45",
 			"style": "revival",
