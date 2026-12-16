@@ -67153,6 +67153,21 @@
 				501
 			]
 		},
+		"uk/malachi": {
+			"ground": "835fd5fa58e6d3d36b38af74e227a943494149b3f16c0561f4839d5df3c2f008",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/men-and-women-who-gave-everything-2": {
 			"ground": "b3874fc17ee1288258431ddfe8a518f1458dfde646645835f8c35ce67994e51a",
 			"style": "originals",
