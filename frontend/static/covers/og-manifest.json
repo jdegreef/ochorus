@@ -24798,6 +24798,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"hi/1-kings": {
+			"ground": "cc6d7e0574e3708648b1c1f6ac8679cb558ed38ef0d14e6a7cf9f1b36da439f4",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/1-peter": {
 			"ground": "8f6fff3de419b7100abe0fa6a6918f65a84372cb0c804c3928096d832c1dd90b",
 			"style": "devotional",
