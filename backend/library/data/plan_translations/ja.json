@@ -264,5 +264,12 @@
   "note": [
    "Japanese Bible reading plan (Open Word Bible, build_owb_book --language ja, psalms.ja, job #11176, 2026-12-10): the quotes of Psalm 1:1 and Psalm 150:6 are owb-ja's words. AI-drafted."
   ]
+ },
+ "holy-week-day-by-day": {
+  "title": "聖週間を一日ずつ",
+  "description": "棕櫚の主日から聖土曜日までの七日間、Open Word Bibleで一日に福音書を一章ずつ、その出来事が起きたその日に読みます。王がエルサレムに入られること、宮清めといちじくの木が枯れること、神殿の庭での問答、ベタニアでの香油と裏切りの値、弟子たちの足を洗うこと、十字架、そして墓の中の長い安息日。棕櫚の主日から始めてください。一日およそ五分です。",
+  "note": [
+   "Japanese Bible reading plan (Open Word Bible, build_owb_book --language ja): its four source books are gospel-of-matthew, gospel-of-mark, gospel-of-luke and gospel-of-john; gospel-of-mark.ja is the last of them, shipped in the same PR. AI-drafted."
+  ]
  }
 }
