@@ -33508,6 +33508,21 @@
 				496
 			]
 		},
+		"ja/esther": {
+			"ground": "ed12f670e30b57867bb085f31f54176848673923b79cd713cdb6a345e3692085",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "f773905a9d4c1617a5cde8f9535679069b407415ecb03e8887a597cec272c396",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/ever-increasing-faith": {
 			"ground": "cec5b24b7a8db628921aaea8edc4d8c950dd99435dcb665366d3522ee0183072",
 			"style": "revival",
