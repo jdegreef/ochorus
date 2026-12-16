@@ -41879,6 +41879,40 @@
 				525
 			]
 		},
+		"lg/pensees": {
+			"ground": "4f65715959dc6a77a372fa7a8c5bf2ef1257acbea4d609480474d0fce1fa7108",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.25,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[167, 102, 433, 131]
+				],
+				"title": [
+					[113, 316, 487, 409]
+				],
+				"subtitle": [
+					[185, 461, 415, 482],
+					[144, 482, 456, 503]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				292,
+				503
+			]
+		},
 		"lg/pilgrims-progress": {
 			"ground": "70a60aa20638bb200073879645130b7856329ee0c52ea24d17f71965158d71b3",
 			"style": "press",
