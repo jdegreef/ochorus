@@ -920,6 +920,7 @@ EXPORT_PILOT = frozenset({
     ("1-kings", "ko"),
     ("2-kings", "ko"),
     ("1-chronicles", "ko"),
+    ("2-chronicles", "ko"),
     # The Japanese Bible: OWB's Japanese Balanced text
     # (build_owb_book --language ja), the books added after the first Gospels.
     ("gospel-of-mark", "ja"),
