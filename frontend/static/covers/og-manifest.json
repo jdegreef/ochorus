@@ -37940,6 +37940,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/1-timothy": {
+			"ground": "88fc4dfbeaf6de985bb17801a1373d64176b9935b2e7395fb75e824a43c0a8b7",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "fb23bd588c0f0b013366059e11e94909ab5a499b733d4fb78083466ed57559d9",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/2-corinthians": {
 			"ground": "259ab2a8a45ff1f352fa9c589d0677c31d57e14c63a656d789e372bb8137a571",
 			"style": "devotional",
