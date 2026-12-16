@@ -1,0 +1,111 @@
+{
+ "kind": "sermon",
+ "slug": "pauls-praise-of-christian-love",
+ "language": "tl",
+ "job_issue": 12441,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Philippians 2:3-4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1,
+   "why": "from the second sentence of v3; opening \"Sa halip\" dropped"
+  },
+  {
+   "reference": "1 Corinthians 13:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Corinthians 13:1b",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "OWB's verse split around Luther's gloss; pieces verbatim but interleaved"
+  },
+  {
+   "reference": "1 Corinthians 13:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4,
+   "why": "second half; Luther's \"if I have the gift of prophecy\" is OWB's opening clause"
+  },
+  {
+   "reference": "1 Corinthians 13:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10,
+   "why": "first clause"
+  },
+  {
+   "reference": "1 Corinthians 8:1",
+   "status": "self_rendered",
+   "why": "cited, not quoted"
+  },
+  {
+   "reference": "John 6:70",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 7,
+   "why": "last clause; OWB's \"Gayunman\" dropped"
+  },
+  {
+   "reference": "1 Corinthians 13:4-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14,
+   "why": "Luther's sixteen qualities quoted one phrase at a time in OWB's wording; OWB's v7 \"walang panahong tumitigil ito sa pagtitiwala o pag-asa\" is split across his 13th and 14th points with ellipses, and his bracketed KJV alternates rendered as Tagalog alternates"
+  },
+  {
+   "reference": "Proverbs 2:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 25,
+   "why": "first clause"
+  },
+  {
+   "reference": "1 Corinthians 13:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 31
+  },
+  {
+   "reference": "1 Corinthians 13:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 33
+  },
+  {
+   "reference": "1 Corinthians 13:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 34
+  },
+  {
+   "reference": "1 Corinthians 13:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 34,
+   "why": "both halves of the verse quoted in turn; OWB reads \"gaya ng lubos na pagkakilala ng Diyos sa akin\" where KJV has \"even as also I am known\""
+  },
+  {
+   "reference": "1 Corinthians 13:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 37
+  },
+  {
+   "reference": "1 Corinthians 15:28",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "paraphrase"
+  },
+  {
+   "reference": "Romans 1:16",
+   "status": "self_rendered",
+   "block_index": 38,
+   "why": "adapted: Luther applies it to the Word"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "kind": "sermon",
+ "slug": "god-made-man-to-worship",
+ "language": "tl",
+ "job_issue": 12463,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Psalm 45:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1,
+   "why": "OWB-tl reads \"yumukod ka sa Kaniya\" (bow down to him) where Tozer's KJV has \"worship thou him\"; OWB quoted, and Tozer's \"So shall the King greatly desire thy beauty\" refrain repeats OWB's first clause"
+  },
+  {
+   "reference": "John 4:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Genesis 3:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 7,
+   "why": "God's question only"
+  },
+  {
+   "reference": "Luke 4:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 7,
+   "why": "first clause of the quoted law"
+  },
+  {
+   "reference": "2 Thessalonians 1:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "Genesis 18:27",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "allusion"
+  },
+  {
+   "reference": "1 Corinthians 10:20-21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29,
+   "why": "OWB's opening \"Hindi. Ang ibig kong sabihin ay\" dropped; v21 split across the paragraph break as in the English"
+  },
+  {
+   "reference": "Romans 1:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 111,
+   "why": "clause only"
+  },
+  {
+   "reference": "John 8:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 130,
+   "why": "second sentence"
+  },
+  {
+   "reference": "John 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 130,
+   "why": "OWB \"mula sa itaas\" (from above) for KJV \"born again\"; OWB followed"
+  },
+  {
+   "reference": "Luke 13:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 131,
+   "why": "clause; OWB's \"gaya nila\" dropped"
+  },
+  {
+   "reference": "Isaiah 28:10",
+   "status": "self_rendered",
+   "block_index": 134,
+   "why": "OWB-tl transliterates (tsav latsav); Tozer's KJV idiom rendered in his prose"
+  },
+  {
+   "reference": "Psalm 96:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 140,
+   "why": "first clause"
+  }
+ ]
+}
