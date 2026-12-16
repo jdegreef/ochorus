@@ -70067,6 +70067,21 @@
 				562
 			]
 		},
+		"vi/esther": {
+			"ground": "82a3c1ae73b7a1b1bde56dc9c5677d77efdc8837504a9f8ff60466e17a0abd13",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/ever-increasing-faith": {
 			"ground": "45e309e9851899dc1c56b226e15fa22d047d5b0031719a19acd47ca23c9c0a9c",
 			"style": "revival",
