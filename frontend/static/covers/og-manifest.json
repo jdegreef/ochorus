@@ -32664,6 +32664,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ja/1-thessalonians": {
+			"ground": "a6d2740c9011292c9fde2b62459a039108facb6f561497d12aa6bc4db7f15a60",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "732f31ebbe9550eb34f99d3b089b557eb5dd5117788ee0a74e8002dc9656eb13",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/2-corinthians": {
 			"ground": "2f9d634590ffdcdb36725c75f98e34be495f12c939e8b011abac825ba4271426",
 			"style": "devotional",
