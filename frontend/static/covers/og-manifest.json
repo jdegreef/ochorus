@@ -38815,6 +38815,21 @@
 				485
 			]
 		},
+		"ko/daniel": {
+			"ground": "8e3c88861234b7c7d279720d9e9403df8319e85faaa0a871f0599118f38dd4aa",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "ba00e47e418ff2313b93951ca5c15c0c1e90fc03cc9a8d71d19a0083ef230634",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/daughters-of-the-king-1": {
 			"ground": "d4d8d8c7eb49e7d0f8620ada171b2e6d837af7df04e650745d956484034eb28f",
 			"style": "young",
