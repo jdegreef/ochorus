@@ -62606,6 +62606,42 @@
 				482
 			]
 		},
+		"tl/mortification-of-sin": {
+			"ground": "20398bc0e1c72e1563cb308beef597d6e976c59994d2d58c5d4beaba53546cb9",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[196, 102, 404, 131]
+				],
+				"title": [
+					[108, 267, 492, 340],
+					[97, 327, 503, 400],
+					[88, 386, 512, 459]
+				],
+				"subtitle": [
+					[74, 512, 526, 533],
+					[119, 533, 481, 554]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				241,
+				554
+			]
+		},
 		"tl/necessity-of-prayer": {
 			"ground": "c90b1806c6398a30d29d04612bac0ee743793aad4ae06da5c8c2cbf565bb6f94",
 			"style": "devotional",
@@ -62848,6 +62884,21 @@
 				290,
 				504
 			]
+		},
+		"tl/the-inner-chamber": {
+			"ground": "d7f73eba9bc15c501983a361b53c4d1a1de1a661d9a428cc84f09d42e1d431bf",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"tl/the-life-of-trust-children": {
 			"ground": "b6daafcdefad53b3631921c73d50a289b3d4fbd1070475f87ef25d0062b6ba79",
