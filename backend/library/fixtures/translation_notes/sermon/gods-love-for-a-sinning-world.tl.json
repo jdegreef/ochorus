@@ -1,0 +1,103 @@
+{
+ "kind": "sermon",
+ "slug": "gods-love-for-a-sinning-world",
+ "language": "tl",
+ "job_issue": 12426,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "John 3:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "John 3:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Jude 1:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9
+  },
+  {
+   "reference": "Hebrews 2:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 18
+  },
+  {
+   "reference": "Romans 10:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 32
+  },
+  {
+   "reference": "Matthew 21:38b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 35
+  },
+  {
+   "reference": "John 19:15a",
+   "status": "self_rendered",
+   "block_index": 36
+  },
+  {
+   "reference": "Job 21:14b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36
+  },
+  {
+   "reference": "2 Corinthians 8:9",
+   "status": "self_rendered",
+   "block_index": 37
+  },
+  {
+   "reference": "1 Corinthians 1:30b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 39
+  },
+  {
+   "reference": "Hebrews 1:14",
+   "status": "self_rendered",
+   "block_index": 47
+  },
+  {
+   "reference": "Jeremiah 44:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 52
+  },
+  {
+   "reference": "Colossians 1:24",
+   "status": "self_rendered",
+   "block_index": 56
+  },
+  {
+   "reference": "Galatians 6:17b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 62
+  },
+  {
+   "reference": "Isaiah 6:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 62
+  }
+ ],
+ "note": [
+  "Finney's “God so loved the world” is quoted from OWB-tl John 3:16 (“Sapagkat ganito inibig ng Diyos ang sanlibutan”); OWB's “ganito” (in this way) carries the same stress on the manner of the love that Finney draws out of “so”, and his own prose echoes it as “ganito inibig”.",
+  "OWB-tl reads “vineyard” in Mark 12:7, so Finney's “Let us kill Him and the inheritance shall be ours” is quoted from Matthew 21:38, where OWB has “mana” (inheritance); OWB's lowercase “siya” is kept verbatim.",
+  "John 19:15: Finney's unquoted “Away with him—crucify him, crucify him” joins John 19:15 and Luke 23:21; rendered from OWB's words (“Alisin Siya”, “Ipako Siya sa krus”) but not as one verbatim verse, so self_rendered.",
+  "2 Corinthians 8:9: OWB-tl addresses “kayo” (you); Finney re-persons it to “we”, so the clause is rendered with “tayo” and marked self_rendered.",
+  "Hebrews 1:14 and Colossians 1:24 are unquoted allusions woven into Finney's sentences; they borrow OWB's vocabulary but are adapted to the sentence, so self_rendered.",
+  "Isaiah 6:8: Finney's closing “Here am I! send me?” is set as OWB's reply “Handa ako. Suguin mo ako.” The hymn stanza (“I'll go to Jesus”) is translated, not Scripture."
+ ]
+}

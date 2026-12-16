@@ -1,0 +1,153 @@
+{
+ "kind": "sermon",
+ "slug": "sinners-in-the-hands-of-an-angry-god",
+ "language": "tl",
+ "job_issue": 12415,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Deuteronomy 32:35b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0
+  },
+  {
+   "reference": "Deuteronomy 32:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Psalm 73:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "Psalm 73:19a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 3
+  },
+  {
+   "reference": "Luke 13:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "John 3:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9
+  },
+  {
+   "reference": "John 8:23a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9
+  },
+  {
+   "reference": "Job 38:11a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Ecclesiastes 2:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "1 Thessalonians 5:3a",
+   "status": "self_rendered",
+   "block_index": 17
+  },
+  {
+   "reference": "Proverbs 20:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29
+  },
+  {
+   "reference": "Luke 12:4-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29
+  },
+  {
+   "reference": "Isaiah 59:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 30
+  },
+  {
+   "reference": "Isaiah 66:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 30
+  },
+  {
+   "reference": "Revelation 19:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 30
+  },
+  {
+   "reference": "Ezekiel 8:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 31
+  },
+  {
+   "reference": "Proverbs 1:26",
+   "status": "self_rendered",
+   "block_index": 31
+  },
+  {
+   "reference": "Isaiah 63:3b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 32
+  },
+  {
+   "reference": "Romans 9:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 33
+  },
+  {
+   "reference": "Isaiah 33:12-14a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 33
+  },
+  {
+   "reference": "Isaiah 66:23-24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 34
+  },
+  {
+   "reference": "Psalm 90:11a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 35
+  },
+  {
+   "reference": "Genesis 19:17b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 40
+  }
+ ],
+ "note": [
+  "Deuteronomy 32:35b, the text: OWB-tl's “sa panahong madulas ang kanilang paa” (at the time their foot slips) is quoted verbatim as the epigraph and in Edwards's first paragraph; it keeps both halves of his reading, the slipping and the appointed time. Where Edwards restates the text in his own words (“their foot shall slide”) the prose says “madudulas ang kanilang paa”.",
+  "Revelation 19:15b: OWB-tl joins the KJV's “fierceness and wrath” into “nag-aalab na poot” (burning wrath). Edwards's climb from “the wrath of God” to “the fierceness and wrath of God” to “of almighty God” is kept with OWB's own words: “poot ng Diyos”, “nag-aalab na poot ng Diyos”, “nag-aalab na poot ng Diyos, ang Makapangyarihan sa Lahat”, the bold falling on “Makapangyarihan sa Lahat”. The prose uses “nag-aalab na poot” for “fierceness and wrath” throughout.",
+  "Psalm 73:18 and Isaiah 63:3 follow OWB's tenses (present and past) where the KJV has past and future; Isaiah 63:3's “katas” (juice of the grapes) stands where the KJV has “blood”, and Edwards's application in the next sentences keeps his “dugo”.",
+  "Proverbs 20:2: OWB-tl has “ang poot ng hari” (the wrath of a king) where the KJV has “the fear of a king”; it fits Edwards's point about the wrath of kings and is quoted verbatim. Ecclesiastes 2:16b and Psalm 90:11a are OWB's exclamation and second-person question, quoted verbatim in place of Edwards's KJV forms.",
+  "1 Thessalonians 5:3a: “Peace and safety … sudden destruction” sits inside the imagined speech of the lost (first person) and recurs unquoted later; rendered with OWB's words but re-personed, so self_rendered.",
+  "Proverbs 1:26: Edwards's “laugh and mock” condenses the verse into two verbs; rendered from OWB's “tatawa … manunuya” but not one verbatim span, so self_rendered."
+ ]
+}
