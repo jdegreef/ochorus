@@ -250,5 +250,26 @@
   "note": [
    "Korean Bible reading plan (Open Word Bible, build_owb_book --language ko): its four source books are gospel-of-matthew, gospel-of-mark, gospel-of-luke and gospel-of-john; gospel-of-mark.ko is the last of them, shipped in the same PR. AI-drafted."
   ]
+ },
+ "easter-the-risen-lord": {
+  "title": "부활절: 살아나신 주님",
+  "description": "부활 주일부터 다음 주일까지 여드레 동안, Open Word Bible로 하루에 부활의 장을 하나씩 읽습니다. 빈 무덤과 동산의 마리아, 엠마오로 가는 길, 지상 명령, 무덤 안의 젊은이, 호숫가의 아침 식사, 죽은 사람들의 첫 열매에 관한 바울의 말, 새 생명 가운데 살게 하는 세례, 그리고 등잔대 사이에 계신 살아 계신 분입니다. 하루에 4분쯤 걸립니다.",
+  "note": [
+   "Korean Bible reading plan (Open Word Bible, build_owb_book --language ko): its sources became all published in Korean when the last New Testament books (2 Peter to Revelation) shipped in this PR. AI-drafted."
+  ]
+ },
+ "new-testament-gospels-woven": {
+  "title": "일 년 동안 읽는 신약성경: 복음서를 엮어서",
+  "description": "Open Word Bible로 신약성경 전체를 하루에 한 장씩, 일주일에 닷새 읽습니다. 260장으로 일 년이 차고, 주말은 밀린 부분을 따라잡도록 비워 두었습니다. 복음서가 한 해의 각 구간을 열고 편지들이 그 뒤를 따르므로, 예수님의 생애에서 몇 달 넘게 떨어지는 일이 없습니다. 하루에 4분쯤 걸립니다.",
+  "note": [
+   "Korean Bible reading plan (Open Word Bible, build_owb_book --language ko): its sources became all published in Korean when the last New Testament books (2 Peter to Revelation) shipped in this PR. AI-drafted."
+  ]
+ },
+ "new-testament-in-90-days": {
+  "title": "90일 동안 읽는 신약성경",
+  "description": "Open Word Bible로 신약성경 전체를 마태복음부터 요한계시록까지 차례대로 읽습니다. 260장 모두를 90일 동안 읽습니다. 대부분의 날은 두 장에서 네 장, 10분쯤이며, 하루 분량이 고르고 한 권 안에서 끝나도록 나누었습니다. 가장 짧은 편지들은 저마다 하루를 차지합니다. 네 복음서, 사도행전에 그려진 교회의 첫날들, 바울과 다른 사도들의 편지를 지나 새 하늘과 새 땅에 이릅니다.",
+  "note": [
+   "Korean Bible reading plan (Open Word Bible, build_owb_book --language ko): its sources became all published in Korean when the last New Testament books (2 Peter to Revelation) shipped in this PR. AI-drafted."
+  ]
  }
 }
