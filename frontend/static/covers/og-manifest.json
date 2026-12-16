@@ -33335,6 +33335,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/deuteronomy": {
+			"ground": "af48647eff8883116521fdeea0d0adb823de8d2964f18053967fc6039fc8cfff",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "705cad45a1bd176b296bfafba0ac04c5a0e9c3b27a66c666e02fbc1934fa9d68",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/divine-healing": {
 			"ground": "3810a3bb1166ab3df55628839e80557ef1f160e3525d52988633618f0f679e78",
 			"style": "devotional",
@@ -33432,6 +33447,21 @@
 				178,
 				389
 			]
+		},
+		"ja/exodus": {
+			"ground": "b1dea52c9042e6646acca523b56c20a258b735c496b06cbb17a6a108d74656cd",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "2047f3a7af352d3bb593e7922ca1c70fdcc043d64ae8c6fe722f4f21010280a5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ja/faithful-with-little": {
 			"ground": "46244d5fadf5ea506c2f01ca80bb9924daa8e5b46b7b3fa80c22b9d2e6e13bdc",
@@ -33931,12 +33961,42 @@
 				484
 			]
 		},
+		"ja/joshua": {
+			"ground": "9b3479c1caa5d677140f0b4661f0d15396c421efc80005f7bef4df02fdb8ca7c",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "f5bd1b3b30c4616c97b5af945b0b9206c1451cbc05298068a6ee77845ba8f94c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/jude": {
 			"ground": "b2a53267e6f45e8d7ef9a36a79412ee50cef0161e5cebeb6a407ea037507435b",
 			"style": "devotional",
 			"volume": null,
 			"script": "japanese",
 			"fonts": "ba1ceaf0b25f40a9fcce3701862324568511f7ce5d745234b5590b18fc1a6558",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/judges": {
+			"ground": "3eb02945cb1b176eff1aaa73caf902f759c9bc71c6dbc9c947ffe249bed8e2b5",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d79be49ddaa17335dfac86672a74b677fb6cf7a8818c27bc0323f59afe232c78",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -34139,6 +34199,21 @@
 				409
 			]
 		},
+		"ja/leviticus": {
+			"ground": "d9caab4b7825d4b4517e061c835f3de428face296945cfdb6a338fc59bc6b067",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "19f2409fb6040c5b61cb0e9c43cc891b35ae9660d98e6db2c350fcc215b8f656",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/men-and-women-who-gave-everything-2": {
 			"ground": "8982564b0d519ad4babdfca7f49bda95ef8c6193b85f0409e00dc6b46a0cc6b6",
 			"style": "originals",
@@ -34296,6 +34371,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"ja/numbers": {
+			"ground": "2022ff8f4c6d3e3332f4a31eaa1904089bdf7c25ff74eb116746c8f5ffc7a284",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "56767930480d5781b698c2f4fb66642380465f6b5acbca90995f038b4408326e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ja/on-loving-god": {
 			"ground": "dbd739f545daefdf11b9b755d64d3c7ca3d409be969d6df0ecfc0fa6b54d34c6",
@@ -34836,6 +34926,21 @@
 				247,
 				547
 			]
+		},
+		"ja/ruth": {
+			"ground": "32237f64afcc54f79b93f354387386b5f99d26059db5de05aaa49df114c85360",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "48bd2d8e8c5c814cd93c8aa51952deb4e44c2784fe8867df4bc0a23093db2927",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ja/school-of-prayer": {
 			"ground": "615822508f29c2a4c1bdf8369381f8583ae36aad390f4a4048cd2f9ab5cdd1c1",
