@@ -51892,6 +51892,40 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/on-loving-god": {
+			"ground": "7e00ee93809da428c4dbd579f03892e671987195f759fa4d2bfc158a0c8a0d92",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[85, 102, 515, 131]
+				],
+				"title": [
+					[114, 291, 486, 380],
+					[155, 357, 445, 446]
+				],
+				"subtitle": [
+					[188, 471, 412, 492]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				303,
+				492
+			]
+		},
 		"ru/orthodoxy": {
 			"ground": "bfeb7bfce7820803ee26393e3d8745f07e212682a80770c89e52dc74b9e67a9d",
 			"style": "revival",

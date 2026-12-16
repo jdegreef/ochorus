@@ -1,0 +1,13 @@
+{
+ "why": "Two pronoun slips in Patmore's English found while translating On Loving God to Russian (job #11915): the words of Song 1:16 'Behold thou art fair, my Beloved' are the Bride's ('Then she exclaims', after a run of 'she'), and the proud man 'has not used his intelligence for good' — the capital made it God's. Each pair occurs once.",
+ "replacements": [
+  [
+   "Then he exclaims :",
+   "Then she exclaims :"
+  ],
+  [
+   "not used His intelligence",
+   "not used his intelligence"
+  ]
+ ]
+}
