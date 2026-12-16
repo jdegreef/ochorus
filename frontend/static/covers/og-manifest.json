@@ -61155,6 +61155,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/brave-for-god-2": {
+			"ground": "660e2103e062e689cb061d4c3add482e598a7aad43ccce1633ddb7e3a7fbf1fd",
+			"style": "young",
+			"volume": "2",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/brave-for-god-3": {
 			"ground": "a8d0571fdf70b7c612c92daa9152b16772ce25d8b102301815cbb4d5652a65f8",
 			"style": "young",
@@ -61307,6 +61322,75 @@
 				"title": [
 					[164, 283, 436, 358],
 					[122, 345, 478, 420]
+				],
+				"edition": [
+					[150, 423, 450, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
+		},
+		"tl/the-practice-of-the-presence-of-god": {
+			"ground": "61b5af2893605fbd46a6fc976966ad3865a7dcb45021801bfa6333e2f4c7692a",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[85, 297, 515, 370],
+					[66, 356, 534, 429]
+				],
+				"subtitle": [
+					[102, 482, 498, 503],
+					[140, 503, 460, 524]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				271,
+				524
+			]
+		},
+		"tl/the-practice-of-the-presence-of-god-children": {
+			"ground": "e70218e5207d534327dd7573edf7bee2bd4736620a35c9e446f8ed3f5ff1cbe0",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[118, 102, 482, 131]
+				],
+				"title": [
+					[59, 283, 541, 358],
+					[49, 345, 551, 420]
 				],
 				"edition": [
 					[150, 423, 450, 467]

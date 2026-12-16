@@ -1,0 +1,25 @@
+{
+ "kind": "book",
+ "slug": "brave-for-god-2",
+ "language": "tl",
+ "job_issue": 12390,
+ "pull_request": null,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work (registered 2026-12-16). A `mined` row is a quotation whose words are exact OWB-tl; a `self_rendered` row is a verse the author adapts, re-persons or paraphrases, rendered by the translator."
+ ],
+ "references": [
+  {
+   "reference": "Luke 23:34a",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 Samuel 2:30b",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "note": "The English reports the note's words indirectly (God honours those who honour Him); the Tagalog quotes OWB-tl's own clause directly."
+  }
+ ]
+}
