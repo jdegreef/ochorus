@@ -1,0 +1,242 @@
+{
+ "kind": "sermon",
+ "slug": "the-lord-our-righteousness",
+ "language": "tl",
+ "job_issue": 12413,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Jeremiah 23:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "The text and Whitefield's refrain follow OWB (“Ang PANGINOON ang Aming Katuwiran”). OWB's PANGINOON for the divine name carries his point that “Lord” here is Jehovah."
+  },
+  {
+   "reference": "Romans 10:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1,
+   "why": "OWB verbatim in two fragments around Whitefield's asides; “through Jesus Christ our Lord” is his addition and stands outside the quotation."
+  },
+  {
+   "reference": "1 Peter 1:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 3
+  },
+  {
+   "reference": "Genesis 15:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4,
+   "why": "OWB reads “Abram” where Whitefield (after Rom 4:3) has “Abraham”."
+  },
+  {
+   "reference": "Jeremiah 23:5-6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12,
+   "why": "Whitefield's “(ver. 6)” marker is kept inside the reading."
+  },
+  {
+   "reference": "Psalm 2:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "John 5:23",
+   "status": "self_rendered",
+   "block_index": 12,
+   "why": "OWB's words, re-personed to address the Arians (“ninyo”)."
+  },
+  {
+   "reference": "Jeremiah 17:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12,
+   "why": "Whitefield's “arm of flesh” (Jer 17:5 with 2 Chr 32:8) is given in OWB's Jer 17:5, which carries the same point."
+  },
+  {
+   "reference": "Romans 9:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "Genesis 2:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "Philippians 2:6-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "2 Corinthians 5:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "Jeremiah 33:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15,
+   "why": "OWB verbatim, with Whitefield's parenthesis set inside it as he sets it."
+  },
+  {
+   "reference": "Matthew 5:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 24,
+   "why": "OWB's words with Whitefield's parentheses and “in a holy life” inserted, as he inserts them."
+  },
+  {
+   "reference": "Matthew 5:17",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "Whitefield drops “or the Prophets” and glosses the verse in parentheses; OWB's words, abridged."
+  },
+  {
+   "reference": "Mark 10:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Mark 10:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Mark 10:19",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Whitefield lists only some of the commandments; OWB's wording, abridged."
+  },
+  {
+   "reference": "Mark 10:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 28
+  },
+  {
+   "reference": "Galatians 3:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 28
+  },
+  {
+   "reference": "Mark 10:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29
+  },
+  {
+   "reference": "Luke 19:42",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29,
+   "why": "Whitefield's “O that thou hadst known, Me” follows OWB's opening clause."
+  },
+  {
+   "reference": "Matthew 25:34-36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 32,
+   "why": "OWB verbatim; the closing sentence (“I will therefore reward you…”) is Whitefield's own gloss inside his quotation, rendered from his text."
+  },
+  {
+   "reference": "Matthew 25:37-39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 32
+  },
+  {
+   "reference": "Luke 17:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 34
+  },
+  {
+   "reference": "Romans 8:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 35
+  },
+  {
+   "reference": "Acts 17:18",
+   "status": "self_rendered",
+   "block_index": 40,
+   "why": "OWB's phrase is about “foreign gods”; Whitefield applies it to doctrines, so the quotation is cut and the noun is his."
+  },
+  {
+   "reference": "Hebrews 12:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 42
+  },
+  {
+   "reference": "1 Corinthians 1:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 44
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 46
+  },
+  {
+   "reference": "Isaiah 64:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 46,
+   "why": "Whitefield's “your righteousness is as filthy rags” follows OWB's first-person wording, cut before its graphic gloss."
+  },
+  {
+   "reference": "Song of Songs 2:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 47
+  },
+  {
+   "reference": "1 Corinthians 3:22-23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 47,
+   "why": "OWB verbatim with an elision; Whitefield's paraphrase “all is yours if you are Christ's” gives way to OWB's order."
+  },
+  {
+   "reference": "1 Peter 1:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 47
+  },
+  {
+   "reference": "2 Peter 3:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 47
+  },
+  {
+   "reference": "Matthew 25:41",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 50
+  },
+  {
+   "reference": "John 6:27",
+   "status": "self_rendered",
+   "block_index": 53,
+   "why": "OWB's words broken up by Whitefield's “so anxiously”."
+  }
+ ]
+}
