@@ -33370,6 +33370,21 @@
 				501
 			]
 		},
+		"ja/galatians": {
+			"ground": "b766f55d729664b76917b7a3db53857276c23ba2971385e4f6bcdc5bafb64311",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1af0c62249878b9b2d99480e22e57c6bf139aa7183e29e19b62554a9246f909e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/genesis": {
 			"ground": "ffd8d6bc1883f7ec7e425b8af00c26f401e6e4c6af9bdf2c5f7eb381cbbe7f05",
 			"style": "devotional",
