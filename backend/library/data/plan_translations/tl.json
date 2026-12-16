@@ -1,4 +1,11 @@
 {
+  "advent-with-the-classics": {
+    "title": "Adbiyento kasama ang mga Klasiko",
+    "description": "Apat na linggo para sa Adbiyento, isang babasahin bawat araw. Tinuturuan ni Andrew Murray ang pusong naghihintay na abangan ang pagdating ng Panginoon; ipinapakita ni Justin Martyr kung paano inihula ng mga propeta ang paraan at ang lugar ng Kaniyang kapanganakan, at ang tagapagpaunang mauuna sa Kaniya; itinatanong nina Athanasius, Gregory ng Nyssa at Sadhu Sundar Singh kung bakit naging tao ang Diyos; at isinasalaysay ni Jesse Lyman Hurlbut ang kuwento ng Pasko, mula sa anghel sa gintong altar hanggang kay Simeon sa templo, kasama ang sermon ni George Whitefield tungkol sa tunay na paraan ng pagdiriwang ng Pasko. Mga limang minuto bawat araw.",
+    "note": [
+      "Prose shipped with the tl edition of on-the-incarnation (batch tl-book-l1-202612160300, job #12367); the plan's other books (waiting-on-god, the-first-apology, dialogue-with-trypho, the-great-catechism, reality-and-religion, hurlbuts-life-of-christ, selected-sermons-whitefield) are not all in tl yet, so seed_plans creates the row only once every one ships. Adbiyento is the season's name in Filipino churches. Names keep their English spelling (Justin Martyr, Gregory ng Nyssa, Sadhu Sundar Singh, Hurlbut, Whitefield). AI-written."
+    ]
+  },
   "brave-for-god-24-true-stories": {
     "title": "Matapang para sa Diyos: 24 na Totoong Kuwento",
     "description": "Tatlo’t kalahating linggo ng mga totoong kuwento para sa mga batang mambabasa, isa bawat araw: ang apat na aklat ng Matapang para sa Diyos, dalawampu’t apat na karaniwang tao mula sa iba’t ibang panig ng mundo na nagtiwala sa Diyos at ginawa Niyang matapang.",
@@ -102,6 +109,27 @@
     "description": "Walong linggo kasama ang tatlong dalubhasa sa panloob na buhay. Hinihilom ni Richard Sibbes ang tambong nabaluktot, nakikipagdigma si John Owen sa kasalanang nananahan pa rin sa loob, at isinasandig ni Thomas Watson ang buong pakikibaka sa pangakong ang lahat ng bagay ay nagtutulungan at humahantong sa ikabubuti.",
     "note": [
       "Prose only (job #12545): the-bruised-reed, mortification-of-sin and all-things-for-good are not in tl yet, so seed_plans creates the row only once all three ship. The bruised reed is OWB-tl Matthew 12:20’s tambong nabaluktot, and the promise is OWB-tl Romans 8:28’s own words (ang lahat ng bagay ay nagtutulungan at humahantong sa ikabubuti). AI-written."
+    ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "Ang Labindalawang Araw ng Pasko",
+    "description": "Labindalawang araw mula sa Araw ng Pasko hanggang sa bisperas ng Epipanya kasama si Athanasius, binabasa ang buong Tungkol sa Pagkakatawang-tao nang ilang seksiyon sa bawat pagkakataon: kung bakit nilikha ng Salita ang sanlibutan, kung paano tayo nahulog sa kamatayan, kung bakit kinailangang ang Diyos mismo ang dumating, ang krus at ang libingang walang laman, ang inihula ng mga propeta, at ang sagot sa mga nanunuya. Magsimula sa ika-25 ng Disyembre. Mga sampung minuto bawat araw.",
+    "note": [
+      "Single-book plan on on-the-incarnation, written in the same PR as the tl edition (batch tl-book-l1-202612160300, job #12367), so the row seeds with Tagalog prose. The card quotes the edition's title, Tungkol sa Pagkakatawang-tao; ang Salita is OWB-tl's word for the Word (Juan 1:1). AI-written."
+    ]
+  },
+  "voices-of-the-early-church": {
+    "title": "Mga Tinig ng Sinaunang Iglesya",
+    "description": "Ang mga unang siglong Kristiyano sa kanilang sariling mga salita. Sumusulat si Clement ng Roma mula sa iglesya sa Roma habang nabubuhay pa ang salinlahi ng mga apostol, nagpapadala si Ignatius ng Antioquia ng kaniyang mga liham habang nasa daan patungo sa pagkamartir, at inilalatag ni Athanasius ng Alexandria ang puso ng pananampalataya — kung bakit ang Diyos mismo ay naging tao — sa Tungkol sa Pagkakatawang-tao. Maiikling babasahin bawat araw sa loob ng mga apat na buwan.",
+    "note": [
+      "Prose shipped with the tl edition of on-the-incarnation (batch tl-book-l1-202612160300, job #12367); first-epistle-of-clement and epistles-of-ignatius are not in tl yet, so seed_plans creates the row only once both ship. The card quotes the tl title Tungkol sa Pagkakatawang-tao. Clement ng Roma, Ignatius ng Antioquia (the Tagalog Bible's Antioquia, Mga Gawa 11:26), Athanasius ng Alexandria. AI-written."
+    ]
+  },
+  "waiting-on-god-trust": {
+    "title": "Paghihintay sa Diyos: Isang Buhay ng Pagtitiwala",
+    "description": "Sampung linggo sa paaralan ng pagtitiwala. Itinuturo ni Andrew Murray ang araw-araw na disiplina ng paghihintay sa Diyos, binubuksan ni F. B. Meyer ang lihim ng pagpapaakay sa Kaniya, at ipinapakita ng kahanga-hangang buhay ng pananampalataya ni George Müller kung ano ang tinatanggap ng ganitong pagtitiwala.",
+    "note": [
+      "Prose shipped with the tl edition of the-secret-of-guidance (Ang Lihim ng Patnubay; batch tl-book-l1-202612160300, job #12358); waiting-on-god and the-life-of-trust are not in tl yet, so seed_plans creates the row only once both ship. The title opens with Paghihintay sa Diyos, assuming that title for the tl waiting-on-god; a book job that titles it differently should bring this card into step. Names keep their English spelling (Andrew Murray, F. B. Meyer, George Müller). AI-written."
     ]
   }
 }
