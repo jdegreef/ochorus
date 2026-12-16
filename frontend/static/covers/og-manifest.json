@@ -66816,6 +66816,21 @@
 				482
 			]
 		},
+		"uk/romans": {
+			"ground": "dce5215761ac8cf1a6b771e6713ba8d70472a803e9047cb0cf32145880a23754",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/rooted-1": {
 			"ground": "93c66803ca327dcc5452be80573ce5a91f37252ed431246b6cea846223d82f06",
 			"style": "young",
