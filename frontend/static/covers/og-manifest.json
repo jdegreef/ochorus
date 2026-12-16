@@ -62946,6 +62946,44 @@
 				523
 			]
 		},
+		"tl/he-holds-my-tomorrows": {
+			"ground": "81b90059cc289e91904c5ea870f194b088d7048ef81d4cd9c1b04934322344ea",
+			"style": "lettered",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"tint": "16 70 118",
+			"matte": true,
+			"fade": 0.55,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[168, 102, 432, 131]
+				],
+				"title": [
+					[116, 157, 484, 297],
+					[120, 266, 480, 406],
+					[126, 375, 474, 515]
+				],
+				"subtitle": [
+					[66, 513, 534, 551]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				549
+			]
+		},
 		"tl/how-to-succeed-in-the-christian-life": {
 			"ground": "f9ca50448e615586707724320ba5cfffa46dd8506e811bff5d77cb799aef7861",
 			"style": "revival",
