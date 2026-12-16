@@ -937,6 +937,7 @@ EXPORT_PILOT = frozenset({
     ("joel", "ja"),
     ("amos", "ja"),
     ("obadiah", "ja"),
+    ("jonah", "ja"),
     # The Hindi Bible: OWB's Hindi Balanced text
     # (build_owb_book --language hi), beginning with three Gospels and Genesis,
     # then Acts and Paul's letters.
