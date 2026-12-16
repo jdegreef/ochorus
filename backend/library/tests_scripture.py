@@ -881,3 +881,24 @@ class TagalogQuotesOwbTests(SimpleTestCase):
         from library import scripture
 
         self.assertTrue(scripture.owb_verse(19023001, "tl")[1].startswith("Awit ni David. Ang PANGINOON"))
+
+
+class ArabicBundleTests(SimpleTestCase):
+    """OWB renders all 66 books in Arabic, so it is bundled (owb-ar-b.json.gz)
+    and read offline. Arabic's seed still names Van Dyck: bundling makes OWB
+    available, it does not switch what Arabic translations quote."""
+
+    def test_it_reads_offline(self):
+        from library import translation as m
+
+        with mock.patch.object(m.requests, "get", side_effect=AssertionError("network")):
+            self.assertTrue(
+                m.fetch_verse_text("owb-ar", "John 3:16").startswith("فقد بلغت محبّة الله للعالم")
+            )
+
+    def test_every_verse_is_there(self):
+        from library import scripture
+
+        english, _ = scripture._owb("en")
+        verses, _ = scripture._owb("ar")
+        self.assertEqual(set(verses), set(english))
