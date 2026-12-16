@@ -39145,6 +39145,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/ezekiel": {
+			"ground": "1388a85c44f4258a2864cec9d5d9bc2572106a0f11992ee8a797bb50176952b4",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "0de96937f457e57084919f8f690af2266d0cca570212652279fbb0097e0654e1",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/ezra": {
 			"ground": "7b376b43ef1c35e3967911629c97ca6ee584dcea975654654c0fae13e8f75d41",
 			"style": "devotional",
