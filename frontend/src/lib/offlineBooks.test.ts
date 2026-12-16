@@ -68,6 +68,28 @@ describe('offlineBooks tracking', () => {
 		expect(offlineBooks.has('godliness', 'en')).toBe(false);
 	});
 
+	it('download fails quietly where the Cache API exists but refuses to open', async () => {
+		// A private window or blocked storage: `caches` is there, `open` throws
+		// (Sentry OCHORUS-WEB-12). BookDownloadMenu does not await the download,
+		// so a throw here was an unhandled rejection.
+		vi.stubGlobal('caches', {
+			open: async () => {
+				throw new DOMException('breaks the security policy', 'SecurityError');
+			}
+		});
+		const ok = await offlineBooks.download({
+			slug: 'godliness',
+			title: 'Godliness',
+			language: 'en',
+			cover_url: '',
+			author: { name: 'Catherine Booth' },
+			chapters: [{ order: 1 }]
+		});
+		expect(ok).toBe(false);
+		expect(offlineBooks.has('godliness', 'en')).toBe(false);
+		expect(offlineBooks.active).toBeNull();
+	});
+
 	it('downloads the cover files the browser will actually ask for', () => {
 		// `BookCover` requests a variant through srcset and never the original, so
 		// a download that cached `cover_url` alone put nothing in the durable cache

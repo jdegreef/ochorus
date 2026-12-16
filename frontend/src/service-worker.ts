@@ -454,11 +454,15 @@ async function networkThenShell(event: FetchEvent): Promise<Response> {
 async function staleWhileRevalidate(request: Request): Promise<Response> {
 	const cache = await caches.open(CACHE);
 	const cached = await cache.match(request);
+	// Offline with no copy: answer a network error, as the network would. This
+	// was `cached`, i.e. undefined, and a worker that answers nothing is its own
+	// error ("Returned response is null", Sentry OCHORUS-WEB-6/-7/-8) rather
+	// than the plain failure $lib/api retries and reports as offline.
 	const network = fetch(request)
 		.then((res) => {
 			if (res.ok) cache.put(request, res.clone());
 			return res;
 		})
-		.catch(() => cached);
-	return cached ?? (network as Promise<Response>);
+		.catch(() => cached ?? Response.error());
+	return cached ?? network;
 }
