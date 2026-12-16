@@ -1,0 +1,1283 @@
+{
+  "kind": "book",
+  "slug": "pensees",
+  "language": "lg",
+  "job_issue": 11231,
+  "pull_request": null,
+  "note": [
+    "Scripture follows the Open Luganda Contemporary Bible (OLCB 2017, lug_bib — the lug text language_seed.py names), looked up verse by verse from the whole parsed Bible. Every `mined` row was re-checked mechanically: each “…”-joined piece of its wording is a verbatim substring of the OLCB verse. `self_rendered` rows are Pascal’s loose or Vulgate-shaped quotations, re-personed verses, and places where OLCB’s wording or verse division differs from the English.",
+    "Pascal’s Latin (Vulgate) quotations stay in Latin, as in every other edition, and are not listed.",
+    "Translated by section translators in one session; tag sequence identical to the English chapter by chapter."
+  ],
+  "references": [
+    {
+      "reference": "Matthew 5:6",
+      "status": "self_rendered",
+      "chapter_order": 4,
+      "block_index": 63
+    },
+    {
+      "reference": "Joel 2:28",
+      "status": "self_rendered",
+      "chapter_order": 4,
+      "block_index": 116
+    },
+    {
+      "reference": "Luke 11:21",
+      "status": "self_rendered",
+      "chapter_order": 5,
+      "block_index": 27
+    },
+    {
+      "reference": "Genesis 8:21",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 92
+    },
+    {
+      "reference": "Psalm 37:32",
+      "status": "mined",
+      "chapter_order": 7,
+      "block_index": 96,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Psalm 4:4",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 97
+    },
+    {
+      "reference": "Psalm 36:1",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 97
+    },
+    {
+      "reference": "Ecclesiastes 4:13",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 98
+    },
+    {
+      "reference": "Psalm 35:10",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 99
+    },
+    {
+      "reference": "Proverbs 25:21a",
+      "status": "mined",
+      "chapter_order": 7,
+      "block_index": 99,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Proverbs 25:22a",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 100
+    },
+    {
+      "reference": "Ecclesiastes 9:14",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 101
+    },
+    {
+      "reference": "Psalm 41:1a",
+      "status": "mined",
+      "chapter_order": 7,
+      "block_index": 102,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Psalm 78:39b",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 103
+    },
+    {
+      "reference": "1 John 2:16a",
+      "status": "mined",
+      "chapter_order": 7,
+      "block_index": 133,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Luke 17:21b",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 204
+    },
+    {
+      "reference": "Wisdom 2:6",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 187
+    },
+    {
+      "reference": "Romans 2:4b",
+      "status": "mined",
+      "chapter_order": 7,
+      "block_index": 230,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Jonah 3:9",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 230
+    },
+    {
+      "reference": "Matthew 10:34",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 232
+    },
+    {
+      "reference": "Luke 12:49",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 232
+    },
+    {
+      "reference": "Matthew 8:9",
+      "status": "mined",
+      "chapter_order": 7,
+      "block_index": 243,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Matthew 25:44",
+      "status": "mined",
+      "chapter_order": 7,
+      "block_index": 288,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Romans 3:27",
+      "status": "mined",
+      "chapter_order": 7,
+      "block_index": 290,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "John 8:32b",
+      "status": "mined",
+      "chapter_order": 7,
+      "block_index": 298,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Luke 12:47",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 325
+    },
+    {
+      "reference": "Luke 12:48b",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 325
+    },
+    {
+      "reference": "Matthew 26:38a",
+      "status": "mined",
+      "chapter_order": 7,
+      "block_index": 389,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Matthew 26:41b",
+      "status": "mined",
+      "chapter_order": 7,
+      "block_index": 392,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Luke 5:20b",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 418
+    },
+    {
+      "reference": "1 John 2:1",
+      "status": "mined",
+      "chapter_order": 7,
+      "block_index": 423,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "2 Corinthians 5:21",
+      "status": "self_rendered",
+      "chapter_order": 7,
+      "block_index": 423
+    },
+    {
+      "reference": "Matthew 11:6",
+      "status": "self_rendered",
+      "chapter_order": 8,
+      "block_index": 61
+    },
+    {
+      "reference": "Hosea 14:9",
+      "status": "self_rendered",
+      "chapter_order": 8,
+      "block_index": 61
+    },
+    {
+      "reference": "John 7:27",
+      "status": "self_rendered",
+      "chapter_order": 8
+    },
+    {
+      "reference": "John 12:34",
+      "status": "self_rendered",
+      "chapter_order": 8,
+      "block_index": 66
+    },
+    {
+      "reference": "John 12:40a",
+      "status": "mined",
+      "chapter_order": 8,
+      "block_index": 66,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Deuteronomy 8:19-20a",
+      "status": "mined",
+      "chapter_order": 9,
+      "block_index": 65,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 56:3,6-7",
+      "status": "self_rendered",
+      "chapter_order": 9,
+      "block_index": 66
+    },
+    {
+      "reference": "Isaiah 63:16",
+      "status": "mined",
+      "chapter_order": 9,
+      "block_index": 67,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Deuteronomy 10:17",
+      "status": "self_rendered",
+      "chapter_order": 9,
+      "block_index": 68
+    },
+    {
+      "reference": "Jeremiah 4:4",
+      "status": "self_rendered",
+      "chapter_order": 9,
+      "block_index": 71
+    },
+    {
+      "reference": "Deuteronomy 10:16-17",
+      "status": "self_rendered",
+      "chapter_order": 9,
+      "block_index": 71
+    },
+    {
+      "reference": "Deuteronomy 30:6",
+      "status": "mined",
+      "chapter_order": 9,
+      "block_index": 72,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Jeremiah 9:26b",
+      "status": "mined",
+      "chapter_order": 9,
+      "block_index": 73,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Deuteronomy 30:19-20",
+      "status": "mined",
+      "chapter_order": 9,
+      "block_index": 75,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Deuteronomy 32:20-21",
+      "status": "mined",
+      "chapter_order": 9,
+      "block_index": 76,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Genesis 49:18",
+      "status": "self_rendered",
+      "chapter_order": 9,
+      "block_index": 102
+    },
+    {
+      "reference": "2 Maccabees 2:2",
+      "status": "self_rendered",
+      "chapter_order": 9,
+      "block_index": 167
+    },
+    {
+      "reference": "Deuteronomy 31:26",
+      "status": "self_rendered",
+      "chapter_order": 9,
+      "block_index": 159
+    },
+    {
+      "reference": "Numbers 11:14",
+      "status": "self_rendered",
+      "chapter_order": 9,
+      "block_index": 156
+    },
+    {
+      "reference": "Matthew 24:34",
+      "status": "mined",
+      "chapter_order": 10,
+      "block_index": 33,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Mark 13:32",
+      "status": "self_rendered",
+      "chapter_order": 10,
+      "block_index": 45
+    },
+    {
+      "reference": "Luke 17:21b",
+      "status": "mined",
+      "chapter_order": 10,
+      "block_index": 62,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "John 12:34",
+      "status": "self_rendered",
+      "chapter_order": 10,
+      "block_index": 66
+    },
+    {
+      "reference": "Matthew 6:23b",
+      "status": "self_rendered",
+      "chapter_order": 10,
+      "block_index": 73
+    },
+    {
+      "reference": "Exodus 25:40",
+      "status": "mined",
+      "chapter_order": 10,
+      "block_index": 111,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "John 8:36",
+      "status": "self_rendered",
+      "chapter_order": 10,
+      "block_index": 117
+    },
+    {
+      "reference": "John 1:47",
+      "status": "self_rendered",
+      "chapter_order": 10,
+      "block_index": 117
+    },
+    {
+      "reference": "Romans 2:29",
+      "status": "self_rendered",
+      "chapter_order": 10,
+      "block_index": 117
+    },
+    {
+      "reference": "John 6:32",
+      "status": "mined",
+      "chapter_order": 10,
+      "block_index": 117,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Hebrews 2:14",
+      "status": "self_rendered",
+      "chapter_order": 10,
+      "block_index": 134
+    },
+    {
+      "reference": "John 8:36b",
+      "status": "mined",
+      "chapter_order": 10,
+      "block_index": 148,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "John 6:32",
+      "status": "self_rendered",
+      "chapter_order": 10,
+      "block_index": 149
+    },
+    {
+      "reference": "Genesis 8:21",
+      "status": "self_rendered",
+      "chapter_order": 10,
+      "block_index": 172
+    },
+    {
+      "reference": "Exodus 20:5",
+      "status": "mined",
+      "chapter_order": 10,
+      "block_index": 172,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Deuteronomy 30:6",
+      "status": "self_rendered",
+      "chapter_order": 10,
+      "block_index": 177
+    },
+    {
+      "reference": "Genesis 48:22",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 48
+    },
+    {
+      "reference": "Genesis 48:19",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 48
+    },
+    {
+      "reference": "Jeremiah 11:11",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 54
+    },
+    {
+      "reference": "Isaiah 5:1-7",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 55
+    },
+    {
+      "reference": "Isaiah 8:13-17",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 56
+    },
+    {
+      "reference": "Isaiah 29:9-11",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 58
+    },
+    {
+      "reference": "Daniel 12:10b",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 58,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Hosea 14:9a",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 58
+    },
+    {
+      "reference": "Isaiah 29:11-14",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 59
+    },
+    {
+      "reference": "Isaiah 41:22-26",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 60
+    },
+    {
+      "reference": "Isaiah 42:8-10",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 62,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 43:8-9",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 63
+    },
+    {
+      "reference": "Isaiah 43:10a",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 64,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 43:12",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 65
+    },
+    {
+      "reference": "Isaiah 43:14-15",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 66
+    },
+    {
+      "reference": "Isaiah 43:16-17",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 67
+    },
+    {
+      "reference": "Isaiah 43:18",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 68,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 43:19",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 69,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 43:21",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 70
+    },
+    {
+      "reference": "Isaiah 43:25",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 71,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 43:26",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 71
+    },
+    {
+      "reference": "Isaiah 43:27",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 71,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 44:6-8",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 72
+    },
+    {
+      "reference": "Isaiah 45:4",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 73
+    },
+    {
+      "reference": "Isaiah 45:21",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 74,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 46:9-10",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 75,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 42:9",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 76,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 48:3-8",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 77
+    },
+    {
+      "reference": "Isaiah 65:1-16",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 80
+    },
+    {
+      "reference": "Isaiah 65:17",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 88,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 65:18",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 89,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 65:19",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 90
+    },
+    {
+      "reference": "Isaiah 65:24-25",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 91,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 56:1",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 92,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 56:2",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 93,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 56:3-5",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 94
+    },
+    {
+      "reference": "Isaiah 59:9-11",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 95
+    },
+    {
+      "reference": "Isaiah 66:18-20",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 97
+    },
+    {
+      "reference": "Jeremiah 7:12-14",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 99
+    },
+    {
+      "reference": "Jeremiah 7:15",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 100,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Jeremiah 7:16a",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 100,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Jeremiah 7:21-23",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 101
+    },
+    {
+      "reference": "Jeremiah 7:4",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 102,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 65:15",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 109
+    },
+    {
+      "reference": "Isaiah 6:10a",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 110
+    },
+    {
+      "reference": "Isaiah 48:5",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 118
+    },
+    {
+      "reference": "John 19:15b",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 128,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Daniel 2:27-28",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 130
+    },
+    {
+      "reference": "Daniel 2:30",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 131
+    },
+    {
+      "reference": "Daniel 2:31-36",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 132
+    },
+    {
+      "reference": "Daniel 2:37-39",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 134
+    },
+    {
+      "reference": "Daniel 2:40-43",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 135
+    },
+    {
+      "reference": "Daniel 2:44-45",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 138
+    },
+    {
+      "reference": "Daniel 2:46a",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 139
+    },
+    {
+      "reference": "Daniel 8:5-12",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 140
+    },
+    {
+      "reference": "Daniel 8:15-16a",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 141
+    },
+    {
+      "reference": "Daniel 8:16b",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 141,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Daniel 8:20-25",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 142
+    },
+    {
+      "reference": "Daniel 9:20-24",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 145
+    },
+    {
+      "reference": "Daniel 9:25-26",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 146
+    },
+    {
+      "reference": "Daniel 9:27",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 148
+    },
+    {
+      "reference": "Daniel 11:2-24",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 149
+    },
+    {
+      "reference": "Isaiah 49:1a",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 170,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 49:1b-26",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 170
+    },
+    {
+      "reference": "Isaiah 50:1-11b",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 173
+    },
+    {
+      "reference": "Isaiah 50:11c",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 180,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 51:1",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 181,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 51:2-3",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 181
+    },
+    {
+      "reference": "Isaiah 51:4",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 182,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Amos 8:9-12",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 184
+    },
+    {
+      "reference": "Amos 8:13",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 186,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Amos 8:14",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 186
+    },
+    {
+      "reference": "Amos 3:2a",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 187,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Daniel 12:7",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 188
+    },
+    {
+      "reference": "Haggai 2:3-7",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 189
+    },
+    {
+      "reference": "Haggai 2:8",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 190
+    },
+    {
+      "reference": "Psalm 50:10-13",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 190
+    },
+    {
+      "reference": "Haggai 2:9a",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 190
+    },
+    {
+      "reference": "Haggai 2:9b",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 190
+    },
+    {
+      "reference": "Deuteronomy 18:16-17",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 191
+    },
+    {
+      "reference": "Deuteronomy 18:18a",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 191,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Deuteronomy 18:18b-19",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 191
+    },
+    {
+      "reference": "Genesis 49:8a",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 192,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Genesis 49:8b",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 192
+    },
+    {
+      "reference": "Genesis 49:8c",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 192,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Genesis 49:9a",
+      "status": "mined",
+      "chapter_order": 11,
+      "block_index": 192,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Genesis 49:9b",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 192
+    },
+    {
+      "reference": "Genesis 49:10",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 193
+    },
+    {
+      "reference": "Hosea 1:9-10",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 219
+    },
+    {
+      "reference": "Jeremiah 31:34a",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 233
+    },
+    {
+      "reference": "Joel 2:28b",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 234
+    },
+    {
+      "reference": "Ezekiel 36:27",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 234
+    },
+    {
+      "reference": "Jeremiah 32:40",
+      "status": "self_rendered",
+      "chapter_order": 11,
+      "block_index": 234
+    },
+    {
+      "reference": "Luke 22:40",
+      "status": "mined",
+      "chapter_order": 12,
+      "block_index": 21,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Mark 13:2",
+      "status": "self_rendered",
+      "chapter_order": 12,
+      "block_index": 84
+    },
+    {
+      "reference": "Genesis 12:3a",
+      "status": "mined",
+      "chapter_order": 12,
+      "block_index": 104,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Genesis 22:18a",
+      "status": "self_rendered",
+      "chapter_order": 12,
+      "block_index": 104
+    },
+    {
+      "reference": "Luke 9:25",
+      "status": "self_rendered",
+      "chapter_order": 12,
+      "block_index": 128
+    },
+    {
+      "reference": "Luke 9:24a",
+      "status": "self_rendered",
+      "chapter_order": 12,
+      "block_index": 128
+    },
+    {
+      "reference": "Matthew 5:17b",
+      "status": "self_rendered",
+      "chapter_order": 12,
+      "block_index": 129
+    },
+    {
+      "reference": "John 1:29",
+      "status": "self_rendered",
+      "chapter_order": 12,
+      "block_index": 130
+    },
+    {
+      "reference": "John 8:36",
+      "status": "self_rendered",
+      "chapter_order": 12,
+      "block_index": 131
+    },
+    {
+      "reference": "Romans 11:4",
+      "status": "mined",
+      "chapter_order": 12,
+      "block_index": 144,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Luke 10:20",
+      "status": "self_rendered",
+      "chapter_order": 13,
+      "block_index": 18
+    },
+    {
+      "reference": "Luke 16:31",
+      "status": "self_rendered",
+      "chapter_order": 13,
+      "block_index": 19
+    },
+    {
+      "reference": "John 4:54",
+      "status": "self_rendered",
+      "chapter_order": 13,
+      "block_index": 24
+    },
+    {
+      "reference": "Judges 13:23",
+      "status": "self_rendered",
+      "chapter_order": 13,
+      "block_index": 79
+    },
+    {
+      "reference": "1 Kings 17:24",
+      "status": "self_rendered",
+      "chapter_order": 13,
+      "block_index": 83
+    },
+    {
+      "reference": "John 7:49",
+      "status": "mined",
+      "chapter_order": 13,
+      "block_index": 92,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "John 7:48",
+      "status": "mined",
+      "chapter_order": 13,
+      "block_index": 92,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "John 7:52b",
+      "status": "mined",
+      "chapter_order": 13,
+      "block_index": 92,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "John 7:51",
+      "status": "mined",
+      "chapter_order": 13,
+      "block_index": 92,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "John 10:38",
+      "status": "mined",
+      "chapter_order": 13,
+      "block_index": 121,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "John 9:29",
+      "status": "self_rendered",
+      "chapter_order": 13,
+      "block_index": 152
+    },
+    {
+      "reference": "John 10:20",
+      "status": "mined",
+      "chapter_order": 13,
+      "block_index": 156,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "John 10:21b",
+      "status": "mined",
+      "chapter_order": 13,
+      "block_index": 156,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Isaiah 1:18",
+      "status": "self_rendered",
+      "chapter_order": 13,
+      "block_index": 158
+    },
+    {
+      "reference": "Acts 19:15",
+      "status": "mined",
+      "chapter_order": 13,
+      "block_index": 165,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Galatians 1:8",
+      "status": "mined",
+      "chapter_order": 13,
+      "block_index": 180,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Matthew 24:24b",
+      "status": "mined",
+      "chapter_order": 13,
+      "block_index": 205,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "John 10:38b",
+      "status": "mined",
+      "chapter_order": 13,
+      "block_index": 121,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Ecclesiastes 3:4",
+      "status": "self_rendered",
+      "chapter_order": 14,
+      "block_index": 14
+    },
+    {
+      "reference": "James 5:17a",
+      "status": "mined",
+      "chapter_order": 14,
+      "block_index": 35,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "John 15:15",
+      "status": "mined",
+      "chapter_order": 14,
+      "block_index": 103,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Matthew 12:30a",
+      "status": "mined",
+      "chapter_order": 14,
+      "block_index": 108,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Luke 9:50b",
+      "status": "mined",
+      "chapter_order": 14,
+      "block_index": 108,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Jeremiah 6:16",
+      "status": "self_rendered",
+      "chapter_order": 14,
+      "block_index": 119
+    },
+    {
+      "reference": "Jeremiah 6:16b",
+      "status": "self_rendered",
+      "chapter_order": 14,
+      "block_index": 119
+    },
+    {
+      "reference": "18:12",
+      "status": "self_rendered",
+      "chapter_order": 14,
+      "block_index": 119
+    },
+    {
+      "reference": "1 Samuel 8:20a",
+      "status": "mined",
+      "chapter_order": 14,
+      "block_index": 119,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Luke 19:40b",
+      "status": "mined",
+      "chapter_order": 14,
+      "block_index": 160,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    },
+    {
+      "reference": "Acts 5:29b",
+      "status": "mined",
+      "chapter_order": 14,
+      "block_index": 167,
+      "source_file": "Open Luganda Contemporary Bible (lug_bib)"
+    }
+  ]
+}
