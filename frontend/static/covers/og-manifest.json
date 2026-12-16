@@ -32799,6 +32799,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ja/3-john": {
+			"ground": "d7aa2be48cbebed8fc4fc43c064ceadf1f28cfb642fd4bf3b18b1d0c41227e62",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "e9b975a59ac4b137763d937d25cf273d053b65602bd391b865e63f2cc70f01a6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/a-call-to-the-unconverted": {
 			"ground": "5b5c3750cd740effd59b26d252b2226648bfdb0fb4776b112a4657e2ddeccc09",
 			"style": "press",
