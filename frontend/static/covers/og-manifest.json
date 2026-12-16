@@ -60896,6 +60896,70 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/brave-for-god-3": {
+			"ground": "a8d0571fdf70b7c612c92daa9152b16772ce25d8b102301815cbb4d5652a65f8",
+			"style": "young",
+			"volume": "3",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"tl/pilgrims-progress-teens": {
+			"ground": "2b6a2d80c681bc4d98f9f9bdd78ceaff56aa01f3358ecf6ff60150566ad59c9a",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"tl/talks-to-the-farmer-children": {
+			"ground": "c73539b45f1904da69670d39722e5ff4cb313afa89790f3c34c476cf47b5b83c",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[97, 102, 503, 131]
+				],
+				"title": [
+					[107, 283, 493, 358],
+					[55, 345, 545, 420]
+				],
+				"edition": [
+					[150, 423, 450, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
+		},
 		"to-autolycus": {
 			"ground": "728c9aa1f397881c9df9206cbd5b584cf0689c0108e5fd8e96d12cc11befa9ea",
 			"style": "house",
