@@ -33934,6 +33934,21 @@
 				487
 			]
 		},
+		"ja/habakkuk": {
+			"ground": "c8f06ec9fd016b2912bd72d32f1fa50cb237b6defb0253b821cc6eed83fcac22",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "48bd2d8e8c5c814cd93c8aa51952deb4e44c2784fe8867df4bc0a23093db2927",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/he-holds-my-tomorrows": {
 			"ground": "e144c17b7b4d059860f1df08a9e5bd56da9deca41c5b097d4e956e27365a8713",
 			"style": "lettered",
