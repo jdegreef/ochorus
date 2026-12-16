@@ -69862,6 +69862,21 @@
 				481
 			]
 		},
+		"vi/deuteronomy": {
+			"ground": "aee6cc13753540dd3b74a2f2327ce1a323b3d23c362a2ec91f800e403b2a20d0",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/divine-healing": {
 			"ground": "e7cfde1dd6f0f093a5a5554b0282e6a0fc296579fb3b1af394c233e595e4c6ea",
 			"style": "devotional",
