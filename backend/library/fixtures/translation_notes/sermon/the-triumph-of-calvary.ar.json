@@ -4,139 +4,199 @@
   "language": "ar",
   "job_issue": 3807,
   "pull_request": null,
+  "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
   "references": [
     {
       "reference": "Isaiah 63:1-6",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 0
+      "block_index": 0,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Hebrews 2:10",
       "status": "self_rendered",
-      "block_index": 1
+      "block_index": 1,
+      "why": "Evans's title 'the Captain of our salvation' (KJV); OWB 'الرائد الذي يقودهم إلى الخلاص'."
     },
     {
       "reference": "Matthew 2:23",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
+      "block_index": 5,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
-      "reference": "Isaiah 63:3",
+      "reference": "Matthew 2:23",
       "status": "self_rendered",
-      "block_index": 6
-    },
-    {
-      "reference": "Isaiah 63:6",
-      "status": "self_rendered",
-      "block_index": 6
-    },
-    {
-      "reference": "Isaiah 26:19",
-      "status": "self_rendered",
-      "block_index": 8
-    },
-    {
-      "reference": "1 Peter 1:8",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
-    },
-    {
-      "reference": "Hebrews 7:16",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
-    },
-    {
-      "reference": "Isaiah 63:3b",
-      "status": "self_rendered",
-      "block_index": 10
-    },
-    {
-      "reference": "Isaiah 63:3b",
-      "status": "self_rendered",
-      "block_index": 11
-    },
-    {
-      "reference": "Isaiah 63:3b",
-      "status": "self_rendered",
-      "block_index": 18
-    },
-    {
-      "reference": "Isaiah 63:1b",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 10
-    },
-    {
-      "reference": "Isaiah 63:1b",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
-    },
-    {
-      "reference": "Isaiah 63:5",
-      "status": "self_rendered",
-      "block_index": 10
-    },
-    {
-      "reference": "Hebrews 10:7",
-      "status": "self_rendered",
-      "block_index": 10
-    },
-    {
-      "reference": "Psalms 16:10",
-      "status": "self_rendered",
-      "block_index": 10
-    },
-    {
-      "reference": "Acts 2:31",
-      "status": "self_rendered",
-      "block_index": 10
-    },
-    {
-      "reference": "Genesis 3:15",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 13
-    },
-    {
-      "reference": "Isaiah 42:17",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 14
-    },
-    {
-      "reference": "Revelation 22:16",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 14
-    },
-    {
-      "reference": "Malachi 4:2",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 14
-    },
-    {
-      "reference": "John 20:19",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
+      "block_index": 5,
+      "why": "Evans's own version of the verse with the proper names translated ('a city called plantation … the Branch'), set in OWB's wording."
     },
     {
       "reference": "Isaiah 63:1",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
+      "block_index": 5,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 63:3",
+      "status": "self_rendered",
+      "block_index": 6,
+      "why": "The Conqueror's speech in Evans's words: OWB's 'وحدي دستُ العنب في المعصرة' placed 'on Calvary'."
+    },
+    {
+      "reference": "Isaiah 63:6",
+      "status": "self_rendered",
+      "block_index": 6,
+      "why": "Evans reads the verse's second half as FUTURE ('I will tread them …', the KJV's tense) and builds his Calvary-then-Armageddon division on it; OWB's verbs are past ('في غضبي دستُ عليهم'), so his future form is kept, in OWB's vocabulary."
+    },
+    {
+      "reference": "Isaiah 26:19",
+      "status": "mined",
+      "block_index": 8,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "1 Peter 1:8",
+      "status": "mined",
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Hebrews 7:16",
+      "status": "mined",
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 63:3",
+      "status": "self_rendered",
+      "block_index": 10,
+      "why": "Evans reads the verse's second half as FUTURE ('I will tread them …', the KJV's tense) and builds his Calvary-then-Armageddon division on it; OWB's verbs are past ('في غضبي دستُ عليهم'), so his future form is kept, in OWB's vocabulary."
+    },
+    {
+      "reference": "Isaiah 63:1",
+      "status": "mined",
+      "block_index": 10,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 63:5",
+      "status": "self_rendered",
+      "block_index": 10,
+      "why": "Re-tensed to the future inside Evans's imagined dialogue ('mine own arm shall bring salvation'); OWB's wording, past tense."
+    },
+    {
+      "reference": "Hebrews 10:7",
+      "status": "self_rendered",
+      "block_index": 10,
+      "why": "Woven into the Son's answer in Evans's dialogue; the clause follows OWB ('ها أنا قد جئت، يا الله، لأعمل مشيئتك')."
+    },
+    {
+      "reference": "Acts 2:31",
+      "status": "self_rendered",
+      "block_index": 10,
+      "why": "The worms' reply in Evans's allegory, re-tensed ('He shall not see corruption'); OWB Acts 2:31 'ولم يعرف جسده الفساد' (Psalm 16:10 'الحفرة')."
+    },
+    {
+      "reference": "Isaiah 63:3",
+      "status": "self_rendered",
+      "block_index": 11,
+      "why": "Evans reads the verse's second half as FUTURE ('I will tread them …', the KJV's tense) and builds his Calvary-then-Armageddon division on it; OWB's verbs are past ('في غضبي دستُ عليهم'), so his future form is kept, in OWB's vocabulary."
+    },
+    {
+      "reference": "Genesis 3:15",
+      "status": "mined",
+      "block_index": 13,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 42:17",
+      "status": "mined",
+      "block_index": 14,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Revelation 22:16",
+      "status": "mined",
+      "block_index": 14,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Malachi 4:2",
+      "status": "mined",
+      "block_index": 14,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 20:19",
+      "status": "mined",
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 63:1",
+      "status": "mined",
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 63:1",
+      "status": "mined",
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 63:1",
+      "status": "mined",
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 63:1",
+      "status": "mined",
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 63:1",
+      "status": "mined",
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Isaiah 63:2",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 63:2",
+      "status": "mined",
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 63:3",
+      "status": "mined",
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 63:4",
+      "status": "mined",
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Ezekiel 34:16",
+      "status": "self_rendered",
+      "block_index": 18,
+      "why": "Recast in the Conqueror's first person ('I must seek that which was lost …') in Evans's speech, in OWB's vocabulary."
+    },
+    {
+      "reference": "Isaiah 63:3",
+      "status": "self_rendered",
+      "block_index": 18,
+      "why": "Evans reads the verse's second half as FUTURE ('I will tread them …', the KJV's tense) and builds his Calvary-then-Armageddon division on it; OWB's verbs are past ('في غضبي دستُ عليهم'), so his future form is kept, in OWB's vocabulary."
     }
   ]
 }

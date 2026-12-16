@@ -4,178 +4,247 @@
   "language": "ar",
   "job_issue": 3810,
   "pull_request": null,
+  "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
   "references": [
     {
       "reference": "Micah 6:6-8",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 0
-    },
-    {
-      "reference": "Micah 6:6a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 2
-    },
-    {
-      "reference": "Micah 6:6a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
-    },
-    {
-      "reference": "Micah 6:6a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 4
+      "block_index": 0,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Micah 6:6",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
-    },
-    {
-      "reference": "Micah 6:6",
-      "status": "self_rendered",
-      "block_index": 7
-    },
-    {
-      "reference": "Micah 6:8a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 8
-    },
-    {
-      "reference": "Micah 6:8a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 11
-    },
-    {
-      "reference": "Micah 6:8a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 12
-    },
-    {
-      "reference": "Micah 6:8a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 10
-    },
-    {
-      "reference": "Micah 6:8b",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 14
+      "block_index": 2,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Romans 8:7",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 2
+      "block_index": 2,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Exodus 5:2",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 2
+      "block_index": 2,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Job 21:14",
       "status": "self_rendered",
-      "block_index": 2
+      "block_index": 2,
+      "why": "Re-personed to the singular hearer ('Depart from me'); OWB 'اتركنا وشأننا! لا رغبة لنا في معرفة طرقك'."
+    },
+    {
+      "reference": "Psalm 16:11",
+      "status": "self_rendered",
+      "block_index": 3,
+      "why": "Unquoted allusion turned to the third person ('in his presence is fulness of joy'); OWB 'في حضرتك فرح كامل'."
     },
     {
       "reference": "Matthew 18:10",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 3
+      "block_index": 3,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalm 42:1-2",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 3
+      "block_index": 3,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Micah 6:6",
+      "status": "mined",
+      "block_index": 4,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Micah 6:6",
+      "status": "mined",
+      "block_index": 5,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Song of Songs 5:2",
+      "status": "self_rendered",
+      "block_index": 5,
+      "why": "Unquoted allusion applied to Christ at the shut door of the heart; OWB 'فرأسي مبلّل بالندى، وشعري بقطرات الليل'."
+    },
+    {
+      "reference": "Micah 6:6",
+      "status": "mined",
+      "block_index": 5,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Micah 6:6",
+      "status": "mined",
+      "block_index": 6,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 6:1-5",
+      "status": "mined",
+      "block_index": 6,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Job 42:5-6",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
+      "block_index": 6,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
-      "reference": "Luke 10:42a",
+      "reference": "Micah 6:6",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 7
+      "block_index": 6,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Micah 6:6",
+      "status": "mined",
+      "block_index": 7,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Luke 10:42",
+      "status": "mined",
+      "block_index": 7,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Amos 6:1",
+      "status": "self_rendered",
+      "block_index": 7,
+      "why": "Unquoted, turned to the second person ('woe to you that are at ease in Zion'); OWB 'الويل للمستريحين في صهيون'."
+    },
+    {
+      "reference": "Micah 6:6",
+      "status": "mined",
+      "block_index": 7,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Amos 4:12",
+      "status": "mined",
+      "block_index": 7,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "1 Peter 4:18",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 7
+      "block_index": 7,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Micah 6:8",
+      "status": "mined",
+      "block_index": 8,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Zechariah 3:4",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 10
+      "block_index": 10,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Micah 6:8",
+      "status": "mined",
+      "block_index": 10,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Jeremiah 6:16",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 10
+      "block_index": 10,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
-      "reference": "Jeremiah 6:16b",
+      "reference": "Micah 6:8",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 13
+      "block_index": 11,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Romans 5:19",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 12
+      "block_index": 12,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Micah 6:8",
+      "status": "mined",
+      "block_index": 12,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Philippians 3:8",
+      "status": "self_rendered",
+      "block_index": 13,
+      "why": "Unquoted allusion in the second person ('you will count all things but loss for the excellency of the knowledge of him'), in OWB's words."
+    },
+    {
+      "reference": "Jeremiah 6:16",
+      "status": "mined",
+      "block_index": 13,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 5:14",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 14
+      "block_index": 14,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 8:11",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 14
+      "block_index": 14,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Micah 6:8",
+      "status": "mined",
+      "block_index": 14,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Genesis 18:25",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 16
+      "block_index": 16,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalm 92:15",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 16
+      "block_index": 16,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Proverbs 20:14",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 16
+      "block_index": 16,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Micah 6:8",
+      "status": "self_rendered",
+      "block_index": 17,
+      "why": "M'Cheyne's second head, 'to love mercy', is an argument for being merciful; OWB reads 'وتحبّ المحبة الثابتة' (steadfast love), so the head keeps 'أن تحبّوا الرحمة'."
     },
     {
       "reference": "Matthew 11:29",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Philippians 4:19",
+      "status": "mined",
+      "block_index": 20,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     }
   ]
 }

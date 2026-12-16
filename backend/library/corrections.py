@@ -2813,7 +2813,8 @@ BODY_CORRECTIONS: dict[str, dict] = {
     # same reason as "The rest of Gutenberg #23438" above. The English block is
     # spelled exactly as `ingest.display_line` now emits it. Each
     # translation takes its registry Bible's wording of the clause (Arabic
-    # without the Van Dyck vowel marks, as this edition quotes John 4:10; the
+    # from the Open Word Bible since the 2026-12-16 re-quote, as this edition
+    # now quotes John 4:10; the
     # Luganda apostrophe straight, as this edition writes it), its own quotation
     # marks and its corpus's name for the book. `quote_seed` anchors and the uk
     # translation notes' `block_index` values below it shifted by one.
@@ -2824,7 +2825,7 @@ BODY_CORRECTIONS: dict[str, dict] = {
              '<p>"Whosoever will, let him take the water of life freely"<br/> (Rev. 22:17)</p>'),
             # ar
             ("<p>إنّ خير برهان على المسيحية",
-             "<p>«من يرد فليأخذ ماء حياة مجانًا»<br/> (رؤيا 22:17)</p>"),
+             "<p>«ومن أراد فليأخذ ماء الحياة بلا ثمن»<br/> (رؤيا 22:17)</p>"),
             # es
             ("<p>La mejor evidencia del cristianismo",
              "<p>«El que quiere, tome del agua de la vida de balde»<br/> (Apocalipsis 22:17)</p>"),
