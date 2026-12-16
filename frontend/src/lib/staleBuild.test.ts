@@ -1,5 +1,10 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { armStaleBuildCheck, isHeldForStaleCheck, type StaleBuildOptions } from './staleBuild';
+import {
+	armStaleBuildCheck,
+	isHeldForStaleCheck,
+	probeBuild,
+	type StaleBuildOptions
+} from './staleBuild';
 
 /** A failed lazy import, as Vite announces it before the import rejects. */
 const preloadError = (
@@ -83,12 +88,29 @@ describe('armStaleBuildCheck', () => {
 		expect(reporterSees(error)).toBe(true);
 	});
 
-	it('treats a failed version check as a current build', async () => {
-		const { target, report } = arm({ check: () => Promise.reject(new Error('offline')) });
-		const { error } = preloadError(target);
-		reporterSees(error);
+	it('keeps a failure held when the version check cannot reach the server', async () => {
+		for (const check of [async () => null, () => Promise.reject(new Error('offline'))]) {
+			const { target, report } = arm({ check });
+			const { error } = preloadError(target);
+			reporterSees(error);
+			await settle();
+			// A network failure, like the API's: not reported, and still held.
+			expect(report).not.toHaveBeenCalled();
+			expect(reporterSees(error)).toBe(false);
+			disarm?.();
+		}
+	});
+
+	it('asks again after a check that could not tell', async () => {
+		const results = [null, true];
+		const check = vi.fn(async () => results.shift() ?? false);
+		const { target } = arm({ check });
+		preloadError(target);
 		await settle();
-		expect(report).toHaveBeenCalledExactlyOnceWith(error);
+		const { error } = preloadError(target);
+		await settle();
+		expect(check).toHaveBeenCalledTimes(2);
+		expect(reporterSees(error)).toBe(false);
 	});
 
 	it('leaves an offline reader alone: no check, nothing held', async () => {
@@ -105,5 +127,30 @@ describe('armStaleBuildCheck', () => {
 		expect(isHeldForStaleCheck(new Error('unrelated'))).toBe(false);
 		expect(isHeldForStaleCheck(null)).toBe(false);
 		expect(isHeldForStaleCheck('a string')).toBe(false);
+	});
+});
+
+describe('probeBuild', () => {
+	const respond = (body: unknown, ok = true) =>
+		(async () => ({ ok, json: async () => body })) as unknown as typeof fetch;
+
+	it('tells a newer build from this one', async () => {
+		expect(await probeBuild('/v', 'a', respond({ version: 'b' }))).toBe(true);
+		expect(await probeBuild('/v', 'a', respond({ version: 'a' }))).toBe(false);
+	});
+
+	it('says null when it cannot tell', async () => {
+		const offline = (async () => {
+			throw new TypeError('Failed to fetch');
+		}) as unknown as typeof fetch;
+		expect(await probeBuild('/v', 'a', offline)).toBeNull();
+		expect(await probeBuild('/v', 'a', respond({ version: 'b' }, false))).toBeNull();
+		expect(await probeBuild('/v', 'a', respond('<html>'))).toBeNull();
+	});
+
+	it('never takes a cached answer', async () => {
+		const fetcher = vi.fn(respond({ version: 'a' }));
+		await probeBuild('/_app/version.json', 'a', fetcher);
+		expect(fetcher).toHaveBeenCalledWith('/_app/version.json', { cache: 'no-store' });
 	});
 });
