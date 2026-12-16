@@ -63194,6 +63194,36 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/orthodoxy": {
+			"ground": "5d9e62ba01dfdcb66762ba31ce5a1963136d4cee218afaed45b5a2bda637253e",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[137, 102, 463, 131]
+				],
+				"title": [
+					[94, 348, 506, 445]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				299,
+				496
+			]
+		},
 		"tl/pensees": {
 			"ground": "3f7a42df71785e1ff760cbb2946a7651df35e6f1f952457630001f44454263ee",
 			"style": "press",
