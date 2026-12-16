@@ -33410,6 +33410,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/daniel": {
+			"ground": "a0960462e308327134b9e74025b6659a6acb384fc940922609cd3f085e38b4df",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "0d674a441955555d904de0faf5e1dfef731d5dbdf0b89a42ba14dddaf08990d1",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/daughters-of-the-king-1": {
 			"ground": "2b9c46306ea03f71da50eab9d7d884779a6b335d364daaa0ab5814bd0149cfee",
 			"style": "young",
