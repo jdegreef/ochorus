@@ -70778,6 +70778,21 @@
 				494
 			]
 		},
+		"vi/leviticus": {
+			"ground": "7e7491c180e0732253f6783c9dbf1b0fb93c69df4b0f66f9a3cc2c9d2e7ff784",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/lord-teach-us-to-pray-2": {
 			"ground": "fc0dfe4a216d1099f804bba9263ea684521a25f16a2e42b655e7b71aa420c2c6",
 			"style": "devotional",

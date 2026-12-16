@@ -877,6 +877,7 @@ EXPORT_PILOT = frozenset({
     # and the letters to Timothy.
     ("genesis", "vi"),
     ("exodus", "vi"),
+    ("leviticus", "vi"),
     ("gospel-of-matthew", "vi"),
     ("gospel-of-mark", "vi"),
     ("gospel-of-luke", "vi"),
