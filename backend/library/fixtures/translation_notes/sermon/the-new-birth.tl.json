@@ -1,0 +1,137 @@
+{
+ "kind": "sermon",
+ "slug": "the-new-birth",
+ "language": "tl",
+ "job_issue": 12425,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "John 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "OWB-tl reads \"born from above\" (KJV \"born again\"); OWB followed, Moody's \"born again\" kept in his own prose"
+  },
+  {
+   "reference": "Mark 8:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "John 3:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4
+  },
+  {
+   "reference": "Matthew 13:19",
+   "status": "self_rendered",
+   "block_index": 5,
+   "why": "allusion"
+  },
+  {
+   "reference": "John 5:24",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "re-personed fragment"
+  },
+  {
+   "reference": "John 4:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Romans 8:7",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "paraphrase"
+  },
+  {
+   "reference": "John 10:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Revelation 7:14",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "verb bracketed for the relative clause"
+  },
+  {
+   "reference": "John 3:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 16
+  },
+  {
+   "reference": "John 3:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 16
+  },
+  {
+   "reference": "1 Corinthians 2:14",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "paraphrase"
+  },
+  {
+   "reference": "John 3:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Jeremiah 13:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 33
+  },
+  {
+   "reference": "Luke 7:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 33
+  },
+  {
+   "reference": "Ephesians 2:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 33
+  },
+  {
+   "reference": "Isaiah 55:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 35
+  },
+  {
+   "reference": "Romans 6:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 35
+  },
+  {
+   "reference": "John 3:14-15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 37,
+   "why": "OWB-tl, like modern critical texts, lacks the KJV's \"should not perish\"; OWB followed wherever the soldier repeats it"
+  },
+  {
+   "reference": "John 1:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 37
+  },
+  {
+   "reference": "Luke 19:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 38
+  }
+ ]
+}
