@@ -209,9 +209,12 @@ FUSION_HEADS = frozenset({
 #: (and the disciples are "towing the net full of fish", John 21:8).
 #: `socii` (Latin, in Owen's Communion with God) is `so`+`cii` once the
 #: numeral `cii` (Letter CII, Psalm cii) crosses COMMON_MIN.
+#: `nothin` is `no`+`thin` to the oracle, but it is dialect speech with the
+#: apostrophe outside the word — a holdup man in In His Steps says "we put in a
+#: night like this and don't make nothin'".
 FUSION_EXEMPT = frozenset({
-    "anaesthetic", "anothers", "nodes", "nomad", "nomen", "nosing", "noway",
-    "noways", "socii", "solet", "solos", "sounder", "towing", "washer",
+    "anaesthetic", "anothers", "nodes", "nomad", "nomen", "nosing", "nothin",
+    "noway", "noways", "socii", "solet", "solos", "sounder", "towing", "washer",
 })
 #: A tail must reach this many uses across the English library to count as a word.
 COMMON_MIN = 20

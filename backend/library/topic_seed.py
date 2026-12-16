@@ -193,6 +193,7 @@ TOPICS = [
             "hide-it-post-it-say-it",
             "numbers",
             "joshua",
+            "in-his-steps",
         ],
     ),
     (
@@ -257,6 +258,7 @@ TOPICS = [
             "diary-of-an-old-soul",
             "john-ploughmans-talk",
             "john-ploughmans-pictures",
+            "in-his-steps",
         ],
     ),
     (

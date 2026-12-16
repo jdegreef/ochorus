@@ -80,6 +80,7 @@ ART_SOURCES: dict[str, str] = {
     "humility-2": "met-459122@0.50",
     "hurlbuts-life-of-christ": "aic-16439@0.50",
     "in-darkest-england-and-the-way-out": "cma-140428@0.50",
+    "in-his-steps": "met-437686@0.25~0.04",
     "indwelling-sin-in-believers": "cma-126243@0.50",
     "institutes-of-the-christian-religion": "cma-141168@0.50",
     "interior-castle": "met-437171@0.10",
