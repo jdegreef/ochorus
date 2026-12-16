@@ -21,7 +21,7 @@ ids ``owb-am``, ``owb-sw`` and ``owb-ja`` from these files
 Portuguese, Hindi, Ukrainian, Vietnamese, Korean and Russian are bundled too
 (2026-11-20) so a new Ochorus Original's translations quote OWB in those
 languages; their classics keep the language's own Bible. Chinese (2026-11-30)
-Indonesian (2026-12-10) and Persian (2026-12-14) quote OWB everywhere
+Indonesian (2026-12-10), Persian (2026-12-14) and Tagalog (2026-12-16) quote OWB everywhere
 from their launch. Arabic (85 verses
 drafted) and Luganda (none) have no OWB text yet.
 

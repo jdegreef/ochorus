@@ -641,4 +641,46 @@ SEED_LANGUAGES: dict[str, dict] = {
             "surrender": "تسلیم",
         },
     },
+    "tl": {
+        "name": "Tagalog",
+        "native": "Tagalog",
+        # The Open Word Bible, Tagalog Balanced (CC0), bundled as
+        # data/bible/owb-tl-b.json.gz (scripts/build_owb_bible.py --language
+        # tl) and served offline by translation.fetch_chapter. Tagalog quotes
+        # OWB from its first work, as Chinese, Indonesian and Persian did (the
+        # project rule: OWB only). OWB-tl is complete (66 books, 31,079 verses,
+        # built from OWB commit 8be391e), uses English verse numbering and is
+        # CC0, so no credit line is owed and no bibleCredit.ts entry.
+        #
+        # OWB-tl is standard Tagalog (the base of Filipino). It says Diyos for
+        # God, PANGINOON (small caps in print) for the divine name, Jesus
+        # Cristo and Banal na Espiritu, and capitalises God's pronouns (Siya,
+        # Niya, Kaniya, Iyo). It sets speech in straight quotes; smartQuotes.ts
+        # curls them on the page.
+        "bible": "owb-tl",
+        # The NAME of the text, not a description: the translation prompt says
+        # "use the supplied {bible_label} wording", so this is what it quotes.
+        "bible_label": "Open Word Bible (OWB), Balanced",
+        # Each term follows OWB-tl's own Balanced wording: Romans 5:1
+        # (inaring-matuwid), Hebrews 10:10 (ginawa tayong banal), 1 John 2:2
+        # (handog ng pagtubos), Ephesians 2:8 (biyaya), Romans 8:9 (makasalanang
+        # pagkatao for the flesh as a power), John 15:4 (manatili), 1 Timothy
+        # 4:7 (pagkamaka-Diyos) and 2:1 (pagdulog para sa iba). Prose addresses
+        # the reader as "ikaw/kayo" with the polite "po" left out, as written
+        # devotional Tagalog does; a quoted verse keeps OWB's own wording. A
+        # draft for native review.
+        "glossary": {
+            "justification": "pag-aaring-matuwid (inaring-matuwid)",
+            "sanctification": "pagpapabanal",
+            "atonement": "pagtubos (handog ng pagtubos)",
+            "grace": "biyaya",
+            "the flesh": "makasalanang pagkatao (laman)",
+            "abide": "manatili (kay Cristo)",
+            "the Holy Spirit": "Banal na Espiritu",
+            "the Lord": "Panginoon",
+            "godliness": "pagkamaka-Diyos",
+            "intercession": "pamamagitan sa panalangin (pagdulog para sa iba)",
+            "surrender": "pagsuko",
+        },
+    },
 }
