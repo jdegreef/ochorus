@@ -3,219 +3,307 @@
  "slug": "the-scripture-way-of-salvation",
  "language": "ar",
  "job_issue": 11854,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
-   "reference": "Ephesians 2:8a",
+   "reference": "Ephesians 2:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Luke 16:22a",
+   "reference": "Luke 16:22",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Wesley names the place by Christ's term 'Abraham's bosom'; OWB has 'ليكون إلى جانب إبراهيم' (at Abraham's side), with no noun to quote."
+  },
+  {
+   "reference": "Ephesians 2:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 2:8",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Wesley's alternative rendering of the text ('Ye have been saved'), offered as a translation of the Greek, not a Bible quotation."
   },
   {
    "reference": "John 1:9",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Micah 6:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 53:12",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "Wesley's echo ('he poured out his soul for the transgressors'); OWB 'بذل حياته حتى الموت وعُدّ بين العصاة'."
   },
   {
-   "reference": "Philippians 4:7a",
+   "reference": "Philippians 4:7",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 5:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Peter 1:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 5:5",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Philippians 2:5",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Wesley contrasts minds ('the mind which was in Christ Jesus'); OWB has a verb ('فكّروا … كما فكّر المسيح يسوع'), with no noun to quote."
   },
   {
    "reference": "Galatians 5:17",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 8:16",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Re-personed to 'their spirits', in the preacher's words."
   },
   {
-   "reference": "Psalm 118:13",
-   "status": "self_rendered"
+   "reference": "Psalms 118:13",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Re-personed to 'them' ('thrust sore at them that they might fall'), in OWB's words."
   },
   {
    "reference": "Romans 8:13",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "Re-personed to 'we' ('through the Spirit … mortify the deeds of the body'); 'بالروح' is OWB's."
   },
   {
    "reference": "1 Thessalonians 5:22",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Titus 2:14",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "Re-personed to 'we' ('zealous of good works'), in OWB's words ('متحمّسًا لعمل الخير')."
   },
   {
-   "reference": "Hebrews 6:1a",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "reference": "Hebrews 6:1",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "Wesley argues from 'go on to PERFECTION' ('But what is perfection?'); OWB has 'ولنتقدّم نحو النضج' (maturity), which would remove the word he defines."
   },
   {
    "reference": "1 Thessalonians 5:16-18",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "Applied to love in the third person ('rejoicing evermore, praying without ceasing, in everything giving thanks'), in OWB's words."
   },
   {
    "reference": "Hebrews 11:1",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Wesley's own rendering of the Greek 'elenchos' ('evidence and conviction of things not seen'), which he expounds; not a Bible quotation."
   },
   {
    "reference": "2 Corinthians 4:6",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Corinthians 2:9",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Corinthians 5:19",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Galatians 2:20",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "Unquoted, Wesley's adaptation ('Christ loved me, and gave himself for me'), now with OWB's verbs."
   },
   {
    "reference": "1 Corinthians 1:30",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ephesians 4:4",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "Wesley's blend of 4:4 and 4:5 ('one faith and one hope of our calling')."
   },
   {
-   "reference": "Ephesians 4:5a",
+   "reference": "Ephesians 4:5",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Ephesians 4:6a",
+   "reference": "Ephesians 4:6",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 John 5:10a",
+   "reference": "1 John 5:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 8:16",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "Re-personed to 'his spirit … he is a child of God', in OWB's words."
   },
   {
    "reference": "Galatians 4:6",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "Re-personed to 'his heart … he is a son', in OWB's words."
   },
   {
    "reference": "Matthew 3:8",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Wesley's technical term 'fruits meet for repentance', on which his argument about works turns; OWB 'ثمرًا يبيّن أنّ توبتكم صادقة'."
   },
   {
    "reference": "Isaiah 1:16-17",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Unquoted, in an objector's question ('cease to do evil, learn to do well'), in the preacher's words."
+  },
+  {
+   "reference": "Titus 2:14",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "Re-personed in an objector's question ('zealous of good works'), in OWB's words."
   },
   {
    "reference": "1 John 4:18",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Wesley's 'fear that hath torment'; OWB 'الخوف مرتبط بالعقاب'."
+  },
+  {
+   "reference": "Matthew 3:8",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "Wesley's technical term 'fruits meet for repentance'."
   },
   {
    "reference": "Deuteronomy 30:6",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 19:26",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Job 14:4",
-   "status": "self_rendered"
+   "status": "mined",
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Genesis 1:3a",
+   "reference": "Genesis 1:3",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "2 Corinthians 6:2b",
+   "reference": "2 Corinthians 6:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Hebrews 3:7",
+   "reference": "Hebrews 3:7-8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Hebrews 3:8a",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 22:4",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 9:29",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 38,
+   "why": "Re-personed to the singular soul ('According to thy faith be it unto thee'), in OWB's words."
   },
   {
-   "reference": "1 John 1:9b",
+   "reference": "1 John 1:9",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 John 1:7",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "2 Thessalonians 2:8b",
+   "reference": "2 Thessalonians 2:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ephesians 2:10",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 39,
+   "why": "Re-personed ('created anew in Christ Jesus'), in the preacher's words."
   },
   {
    "reference": "1 Corinthians 15:3",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 39,
+   "why": "Two words ('Christ died'), Wesley's own."
   }
  ]
 }
