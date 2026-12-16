@@ -1,0 +1,225 @@
+{
+ "kind": "sermon",
+ "slug": "grace-abounding",
+ "language": "pt",
+ "job_issue": 11266,
+ "pull_request": null,
+ "note": [
+  "Scripture authority is the Open Word Bible (OWB), Portuguese, Balanced edition (CC0), bundled as library/data/bible/owb-pt-b.json.gz and read offline (owb-pt), per the founder's standing rule for this batch (OWB only).",
+  "A `mined` row is a quotation whose every piece (pieces joined by an ellipsis allowed) is a verbatim span of the cited OWB verse(s), checked mechanically against the bundle with punctuation and case folded. A `self_rendered` row is the translator's rendering, used where OWB's wording loses the point the author argues from (or the author re-personed or paraphrased the verse); the reviewer should compare it with OWB."
+ ],
+ "references": [
+  {
+   "reference": "Romans 5:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 0
+  },
+  {
+   "reference": "1 Timothy 1:15",
+   "status": "self_rendered",
+   "block_index": 5
+  },
+  {
+   "reference": "1 Timothy 1:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 6
+  },
+  {
+   "reference": "1 Timothy 1:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 6
+  },
+  {
+   "reference": "Isaiah 55:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 7
+  },
+  {
+   "reference": "Psalm 25:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 8
+  },
+  {
+   "reference": "2 Corinthians 10:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 10
+  },
+  {
+   "reference": "Galatians 6:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 12
+  },
+  {
+   "reference": "Joel 2:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 14
+  },
+  {
+   "reference": "Revelation 19:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 15
+  },
+  {
+   "reference": "Revelation 5:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 15
+  },
+  {
+   "reference": "Ephesians 2:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 16
+  },
+  {
+   "reference": "1 John 3:1-2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 18
+  },
+  {
+   "reference": "2 Peter 1:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 18
+  },
+  {
+   "reference": "Colossians 3:3-4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 18
+  },
+  {
+   "reference": "Jeremiah 18:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 20
+  },
+  {
+   "reference": "Philippians 4:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 21
+  },
+  {
+   "reference": "Hebrews 6:17",
+   "status": "self_rendered",
+   "block_index": 22
+  },
+  {
+   "reference": "Romans 5:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 23
+  },
+  {
+   "reference": "John 10:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 23
+  },
+  {
+   "reference": "Ephesians 1:7-8",
+   "status": "self_rendered",
+   "block_index": 23
+  },
+  {
+   "reference": "2 Corinthians 4:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 24
+  },
+  {
+   "reference": "2 Corinthians 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 24
+  },
+  {
+   "reference": "2 Corinthians 9:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 24
+  },
+  {
+   "reference": "Ephesians 3:20-21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 24
+  },
+  {
+   "reference": "Colossians 2:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 25
+  },
+  {
+   "reference": "Philippians 1:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 25
+  },
+  {
+   "reference": "1 Thessalonians 3:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 25
+  },
+  {
+   "reference": "1 Thessalonians 4:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 25
+  },
+  {
+   "reference": "Philippians 1:26",
+   "status": "self_rendered",
+   "block_index": 25
+  },
+  {
+   "reference": "Romans 15:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 25
+  },
+  {
+   "reference": "2 Corinthians 8:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 25
+  },
+  {
+   "reference": "2 Corinthians 8:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 25
+  },
+  {
+   "reference": "2 Peter 1:5-8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 26
+  },
+  {
+   "reference": "2 Peter 1:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 26
+  },
+  {
+   "reference": "John 1:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 27
+  }
+ ]
+}
