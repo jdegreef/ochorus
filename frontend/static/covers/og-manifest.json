@@ -26401,6 +26401,21 @@
 				350
 			]
 		},
+		"hi/lamentations": {
+			"ground": "76453afccb0ca0297eafefbd8c533eb8b86fd6733149db835394685a4c414c2b",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/leviticus": {
 			"ground": "575b2cc251f61a12bcaa3b30eea13e5c1bc80d20bdd3c4aa2e179beca3775292",
 			"style": "devotional",
