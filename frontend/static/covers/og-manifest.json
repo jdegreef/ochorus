@@ -38957,6 +38957,21 @@
 				525
 			]
 		},
+		"ko/ecclesiastes": {
+			"ground": "cc1015633db2cd61387ca8632f89c246f555461e5791c8e75df87ac86a73965a",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "963ff2ff96947c46a6a4f861a55cf01c49fb6270ca0ed751402c5aa1628e74ba",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/elisabeth-elliot-a-life-children": {
 			"ground": "a1c064b22e319b24b55193bc8521dc988727ea647b916878b1a4332de97c2df4",
 			"style": "young",
@@ -39069,6 +39084,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/esther": {
+			"ground": "8beb9326f74318921e074a733055a2e2c9a6e1e6d49caad8b47cf52a01bacf71",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/ever-increasing-faith": {
 			"ground": "394498c5a0ddc68985015da1eeb33bcf271f2bd38c9d4d91ff57222f6e9dadea",
 			"style": "revival",
@@ -39106,6 +39136,21 @@
 			"volume": null,
 			"script": "korean",
 			"fonts": "f9729acf8e415f3604828fd4a656c1c7aa55b15bedcd17184115075faa4a1e91",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ko/ezekiel": {
+			"ground": "1388a85c44f4258a2864cec9d5d9bc2572106a0f11992ee8a797bb50176952b4",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "0de96937f457e57084919f8f690af2266d0cca570212652279fbb0097e0654e1",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -39520,8 +39565,38 @@
 				491
 			]
 		},
+		"ko/isaiah": {
+			"ground": "1d18cbcec73f1e2056dbab7f8709ec06b3ceaccb8698e7b3dfa49ef1aa63210f",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/james": {
 			"ground": "cc81533c58cb38ced2fb4705e06d46c78efe05bc954d056074a3cf2cfd77b900",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1c5998f54f1b066d0e61a9ef848a701ae40b1b0beb0a1cdb28e577febd2b4e3c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ko/jeremiah": {
+			"ground": "9cb581158c4bc86fca428023f6afc7cf55127ef47437fb389890d6335636bdf8",
 			"style": "devotional",
 			"volume": null,
 			"script": "korean",
@@ -39579,6 +39654,21 @@
 			"bar": 0.11,
 			"caps": false,
 			"sitemark": null
+		},
+		"ko/job": {
+			"ground": "a285d1034233419d7d054ad26d6d18ad8b072fb6d62bc5c699ac9feae64969c6",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "376775431626d9e3ec8c4d454538b79e5a995da6040a666a4abb516fdd26a740",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/john-hyde-a-life-children": {
 			"ground": "bda9d5a04992546f217aac79f5c5aa3b050e7909744ab5efc9a7f9d6767c7535",
@@ -39895,6 +39985,21 @@
 				173,
 				409
 			]
+		},
+		"ko/lamentations": {
+			"ground": "a5ecbe5b0e8d879d9da15427a75ccfddbf50d79c9f01d73e1d56edecf1907f3f",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "d86542160177d74d200ec7dac34026889f54b39ac95f3765d99d8de9ae222279",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/leviticus": {
 			"ground": "fcb543d6f285b4001275a15090ab9649deeaa89c794c89bd3a1b7411427de017",
@@ -40584,6 +40689,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/proverbs": {
+			"ground": "afe16f35731d00989363d6fcf247687daacdb417e542935b38f849b69d6e5c9c",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "469160483327b377db6ae8f6ae39613bb1ad7c505a41e98a78c628149de11bfe",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/psalms": {
 			"ground": "c4bbbe9b517b2162fb4160bdc7587d224037aa3a270d4fb8cb7e70e43bf7c86e",
 			"style": "devotional",
@@ -41107,6 +41227,21 @@
 				178,
 				389
 			]
+		},
+		"ko/song-of-songs": {
+			"ground": "5b81187dc0523b85291d564228b3a22884ab3c3e8a3522c7dcb88ea52fb25c7b",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1c5998f54f1b066d0e61a9ef848a701ae40b1b0beb0a1cdb28e577febd2b4e3c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/spurgeon-on-prayer": {
 			"ground": "4ae8087f3706fadeb19b228ed7930204d75877bff3efa91c45ccab5691ef3874",

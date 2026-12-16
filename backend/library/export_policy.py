@@ -923,6 +923,15 @@ EXPORT_PILOT = frozenset({
     ("2-chronicles", "ko"),
     ("ezra", "ko"),
     ("nehemiah", "ko"),
+    ("esther", "ko"),
+    ("job", "ko"),
+    ("proverbs", "ko"),
+    ("ecclesiastes", "ko"),
+    ("song-of-songs", "ko"),
+    ("isaiah", "ko"),
+    ("jeremiah", "ko"),
+    ("lamentations", "ko"),
+    ("ezekiel", "ko"),
     # The Japanese Bible: OWB's Japanese Balanced text
     # (build_owb_book --language ja), the books added after the first Gospels.
     ("gospel-of-mark", "ja"),
