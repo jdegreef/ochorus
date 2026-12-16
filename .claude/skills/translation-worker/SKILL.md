@@ -479,6 +479,17 @@ So when the English does not say what it should:
      children's and teens' editions; a quoted verse keeps OWB's own wording
      ("kalian"). OWB-id sets speech in straight quotes; the prose uses “ ” and
      ‘ ’. Names keep their English spelling (Spurgeon, Andrew Murray).
+   - **Tagalog (`tl`) quotes `owb-tl` from its first work** (registered
+     2026-12-16; no other Bible is bundled for it). OWB-tl says Diyos for God,
+     PANGINOON for the divine name and Panginoon for "the Lord", Jesus Cristo
+     (never Hesus/Kristo) and Banal na Espiritu, and capitalises God's pronouns
+     (Siya, Niya, Kaniya, Iyo, Ikaw). Cite books by OWB's own Tagalog names
+     (Juan 3:16, Mga Taga-Roma 8:28, 2 Mga Taga-Corinto 13:14, Awit 23,
+     Mga Hebreo 11:6; the full list is `data/books.json` in the open-word-bible
+     repo). Write standard written Tagalog, not Taglish; address the reader as
+     "ikaw"/"kayo" in adult prose and keep the register warm and simple in
+     children's and teens' editions. OWB-tl sets speech in straight quotes;
+     the prose uses “ ” and ‘ ’. Names keep their English spelling.
    - **Japanese wording and register follow OWB**, which mixes である and
      です・ます by book; the translator's own prose stays です・ます. The bundle
      already drops the space OWB's exporter puts between poetic lines.
