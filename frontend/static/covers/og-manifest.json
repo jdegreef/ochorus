@@ -62656,6 +62656,21 @@
 				482
 			]
 		},
+		"tl/grace-abounding": {
+			"ground": "5f57083d31d20d05c9a06abace85b86536dfdbe69aee0bdba5e2f9aad8e0843d",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/growing-in-wisdom": {
 			"ground": "793b203f6c187075b836eb16b93e2d860ce1249684f75a8f8ef0071f0c58f1bc",
 			"style": "originals",
