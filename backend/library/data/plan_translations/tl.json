@@ -20,6 +20,20 @@
       "Prose only (job #12550): pilgrims-progress-children and talks-to-the-farmer-children are not in tl yet, so seed_plans creates the row only once both ship. Pilgrim is peregrino and the Celestial City is Lungsod ng Langit, as in the-pilgrims-way; the title assumes Ang Paglalakbay ng Peregrino for The Pilgrim’s Progress in tl, and a book job that titles it differently should bring both plan cards into step. AI-written."
     ]
   },
+  "first-steps-for-teens": {
+    "title": "Pagsisimula: Pananampalataya para sa mga Kabataan",
+    "description": "Isang unang paglakad kasama si Jesus, para sa mga kabataang mambabasa. Sinasalubong ka ni Charles Spurgeon sa pintuan, dala ang pinakapayak na tulong para sa sinumang naghahanap ng daan patungo kay Cristo; pagkatapos, ipinakikita ng mga totoong kuwento ng mga lalaki at babaeng nagbigay ng lahat sa Kaniya kung ano ang nagiging buhay na iyon — dalawang maikling aklat sa loob ng mga tatlong linggo.",
+    "note": [
+      "Prose only (job #12548): around-the-wicket-gate and men-and-women-who-gave-everything-2 are not in tl yet, so seed_plans creates the row only once both ship. Reader addressed as ikaw (ka), warm and simple for teens; Jesus and Cristo as OWB-tl spells them. AI-written."
+    ]
+  },
+  "grace-for-every-sinner": {
+    "title": "Ang Daan Patungo sa Diyos: Biyaya para sa Bawat Makasalanan",
+    "description": "Isang buwan sa pinakamatandang mabuting balita. Ang magiliw na panawagan ni Richard Baxter sa mga hindi pa nagbabalik-loob, si D. L. Moody tungkol sa daan patungo sa Diyos, at ang “Lahat ay Biyaya” ni Charles Spurgeon — ang pinakapayak na gabay kung paano naliligtas ang isang makasalanan, at kung paano niya ito matitiyak.",
+    "note": [
+      "Prose only (job #12537): a-call-to-the-unconverted, the-way-to-god and all-of-grace are not in tl yet, so seed_plans creates the row only once all three ship. The title opens with Ang Daan Patungo sa Diyos, the title this card assumes for the tl edition of the-way-to-god; “Lahat ay Biyaya” renders All of Grace (biyaya is the tl glossary word for grace). A book job that titles either differently should bring this card into step. AI-written."
+    ]
+  },
   "growing-in-wisdom-18-days": {
     "title": "Paglago sa Karunungan sa 18 Araw",
     "description": "Gabay ni James DeGreef para sa mga mag-aaral — isang maikling babasahin bawat araw sa loob ng labingwalong araw. Mula sa pagtuklas ng iyong layunin hanggang sa pagbuo ng pangitain para sa hinaharap, bawat araw ay nagtatambal ng praktikal na payo sa isang talata ng Kasulatan, isang pagninilay, at isang panalangin.",
@@ -34,6 +48,13 @@
       "Single-book LAUNCH plan (job #12539), prose shipped ahead of its book: humility-2 is not in tl yet, and this entry lets that book job land without publishing an English-titled card. The title opens with Kababaang-loob, the title it assumes for the tl edition of humility-2; the book job should keep the two in step. AI-written."
     ]
   },
+  "new-to-the-faith": {
+    "title": "Bago sa Pananampalataya",
+    "description": "Limang linggo at kalahati para sa sinumang nagsisimula pa lamang kay Cristo. Sinasalubong ka ni Charles Spurgeon sa makipot na pintuan, dala ang pinakapayak na tulong sa pagtitiwala kay Jesus; pagkatapos, ipinakikita ni R. A. Torrey, na sumulat para sa mga bagong mananampalataya, kung paano magsimula nang tama — katiyakan ng kaligtasan, ang Banal na Espiritu, ang iglesya, ang Biblia, ang panalangin, at ang pagpapatotoo. Sinasagot ng maiikling artikulo sa daan ang mga tanong ng bawat bagong Kristiyano: ano ang ebanghelyo, bakit namatay si Jesus, ano ang kahulugan ng bautismo at ng Hapunan ng Panginoon, at paano patuloy na lumago.",
+    "note": [
+      "Prose only (job #12538): around-the-wicket-gate and how-to-succeed-in-the-christian-life are not in tl yet (nor its 13 articles), so seed_plans creates the row only once all of them ship. The wicket gate is makipot na pintuan, OWB-tl Matthew 7:13’s word for the narrow gate. AI-written."
+    ]
+  },
   "school-of-prayer-31-days": {
     "title": "31 Araw sa Paaralan ng Panalangin",
     "description": "Isang buwan kasama si Andrew Murray sa paanan ng nag-iisang Guro. Bawat araw ay nagbubukas ng isa sa mga salita mismo ni Jesus tungkol sa panalangin, mula sa “Panginoon, turuan Mo po kaming manalangin” hanggang sa mga pangako ng huling gabi, at nagtatapos sa isang panalangin. Isang aralin bawat araw, mga sampung minuto, patungo sa pamamagitan sa panalangin at sa isang buhay na puspos ng panalangin.",
@@ -46,6 +67,13 @@
     "description": "Bumuo ng araw-araw na gawi ng pananalangin at pagbabasa ng Salita: tatlumpu’t anim na umaga kasama si Andrew Murray, isang kabanata bawat araw.",
     "note": [
       "Single-book LAUNCH plan (job #12541), prose shipped ahead of its book: the-inner-chamber is not in tl yet, and this entry lets that book job land without publishing an English-titled card. Silid-Dalanginan (the prayer room) renders the inner chamber of Matthew 6:6, where OWB-tl has silid; the title assumes Ang Silid-Dalanginan for the tl edition, and the book job should keep the two in step. AI-written."
+    ]
+  },
+  "the-pilgrims-way": {
+    "title": "Ang Daan ng Peregrino",
+    "description": "Ang daan pauwi, sa tatlong klasikong akda. Sinasalubong ni Charles Spurgeon ang naghahanap sa makipot na pintuan, sinusundan ng walang-kamatayang alegorya ni John Bunyan ang peregrino sa buong daan hanggang sa Lungsod ng Langit, at ipinakikita ng sariling patotoo ni Bunyan ang biyayang sumagana sa pinakamasama sa mga makasalanan.",
+    "note": [
+      "Prose only (job #12546): around-the-wicket-gate, pilgrims-progress and grace-abounding are not in tl yet, so seed_plans creates the row only once all three ship. Pilgrim is peregrino and the Celestial City Lungsod ng Langit, as in family-devotions-pilgrims-journey; the wicket gate is OWB-tl Matthew 7:13’s makipot na pintuan, and the chief of sinners echoes OWB-tl 1 Timothy 1:15 (ako ang pinakamasama sa kanila). AI-written."
     ]
   }
 }
