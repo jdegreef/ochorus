@@ -63989,6 +63989,21 @@
 				534
 			]
 		},
+		"tl/school-of-prayer": {
+			"ground": "7ec1d8776332a37c09cd7c298218535556904e03c004cd4c39602613c8d69117",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.04,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/talks-to-the-farmer-children": {
 			"ground": "c73539b45f1904da69670d39722e5ff4cb313afa89790f3c34c476cf47b5b83c",
 			"style": "young",
