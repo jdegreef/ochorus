@@ -1,0 +1,26 @@
+{
+ "kind": "bio",
+ "slug": "augustine-of-hippo",
+ "language": "tl",
+ "job_issue": 12493,
+ "note": [
+  "The garden reading takes OWB-tl's Romans 13:13b and 13:14, quoted as two adjacent quotations so each verse stands verbatim; Alypius's next line, Romans 14:1a, is OWB-tl's “Tanggapin ninyo ang sinumang mahina ang pananampalataya”. OWB-tl's 13:14 adds “na parang damit” (as clothing) and renders “the flesh” as “makasalanang pagkatao”; the KJV wording Augustine read is followed in sense only."
+ ],
+ "references": [
+  {
+   "reference": "Romans 13:13b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Romans 13:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Romans 14:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
