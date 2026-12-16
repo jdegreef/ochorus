@@ -1,0 +1,207 @@
+{
+ "kind": "sermon",
+ "slug": "broken-before-the-throne",
+ "language": "tl",
+ "job_issue": 12462,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "2 Chronicles 7:13-14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 6,
+   "why": "Evans reads the KJV; the reading is given verbatim from OWB, which has “sa aking bayan” where the KJV has “among my people”."
+  },
+  {
+   "reference": "Romans 1:18",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Evans's paraphrase of Romans 1:18-28."
+  },
+  {
+   "reference": "Luke 24:49",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Evans's spoken paraphrase."
+  },
+  {
+   "reference": "John 17:11",
+   "status": "self_rendered",
+   "block_index": 10,
+   "why": "Evans paraphrases Jesus' prayer (John 17:11-23) in his own words."
+  },
+  {
+   "reference": "John 17:15",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Paraphrase with Evans's aside."
+  },
+  {
+   "reference": "John 17:21",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Paraphrase; Evans adds “so that Hagerstown will know”."
+  },
+  {
+   "reference": "Ephesians 1:15-17",
+   "status": "self_rendered",
+   "block_index": 12,
+   "why": "Evans's spoken paraphrase."
+  },
+  {
+   "reference": "Isaiah 64:1",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "OWB-tl numbers this verse Isaiah 63:19b (“Kung hahatiin Mo lamang sana ang langit at bababa ka”); Evans turns it into his own question, so the words are his."
+  },
+  {
+   "reference": "Psalm 42:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "Exodus 32:15-35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 19,
+   "why": "Evans reads the KJV with spoken asides (“These are the ten commandments”, “he's been up there on the mountain for such a long time”); the reading is given verbatim from OWB with the asides dropped, except his “some terrible words”, kept between dashes."
+  },
+  {
+   "reference": "Exodus 32:27",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "Evans's own retelling after the reading."
+  },
+  {
+   "reference": "1 John 1:8",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "Evans blends 1 John 1:8 and 1:10 in his own words."
+  },
+  {
+   "reference": "Exodus 32:32",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "Evans's retelling."
+  },
+  {
+   "reference": "Exodus 33:1-3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 32,
+   "why": "Evans reads the KJV loosely (“lest I get so sick of your stiff-necked pride”); OWB's words are given."
+  },
+  {
+   "reference": "Exodus 23:21",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "Evans's allusion."
+  },
+  {
+   "reference": "Exodus 33:4-10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 40
+  },
+  {
+   "reference": "Hebrews 13:12",
+   "status": "self_rendered",
+   "block_index": 56,
+   "why": "An allusion."
+  },
+  {
+   "reference": "John 14:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 71
+  },
+  {
+   "reference": "Matthew 18:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 75
+  },
+  {
+   "reference": "Exodus 33:12-17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 78,
+   "why": "Read verbatim from OWB in place of Evans's loose KJV."
+  },
+  {
+   "reference": "Exodus 33:18",
+   "status": "self_rendered",
+   "block_index": 85,
+   "why": "Evans's own cry, framed on OWB's “ipakita Mo sa akin ang Iyong kaluwalhatian”."
+  },
+  {
+   "reference": "Luke 18:5",
+   "status": "self_rendered",
+   "block_index": 86,
+   "why": "Evans's retelling of the parable."
+  },
+  {
+   "reference": "Exodus 33:20",
+   "status": "self_rendered",
+   "block_index": 90,
+   "why": "Evans's paraphrase."
+  },
+  {
+   "reference": "Exodus 33:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 95
+  },
+  {
+   "reference": "Exodus 17:6",
+   "status": "self_rendered",
+   "block_index": 96,
+   "why": "Evans's retelling."
+  },
+  {
+   "reference": "Numbers 20:8-12",
+   "status": "self_rendered",
+   "block_index": 97,
+   "why": "Evans's retelling."
+  },
+  {
+   "reference": "Exodus 34:2-3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 102,
+   "why": "Evans's closing aside (“but come yourself”) is kept after the verses."
+  },
+  {
+   "reference": "Exodus 33:22-23",
+   "status": "self_rendered",
+   "block_index": 103,
+   "why": "Evans's retelling built on OWB's words."
+  },
+  {
+   "reference": "Psalm 24:3-4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 105,
+   "why": "Evans quotes the KJV (“hath not lifted up his soul unto vanity”); OWB's dynamic wording is followed."
+  },
+  {
+   "reference": "Matthew 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 108
+  },
+  {
+   "reference": "Matthew 16:18",
+   "status": "self_rendered",
+   "block_index": 112,
+   "why": "Spoken in prayer to Jesus; OWB reads “daigdig ng mga patay” where the prayer, like the KJV, says “hell”."
+  },
+  {
+   "reference": "Luke 12:48",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 115
+  }
+ ]
+}

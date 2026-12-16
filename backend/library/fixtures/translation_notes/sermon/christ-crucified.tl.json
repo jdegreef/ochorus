@@ -1,0 +1,212 @@
+{
+ "kind": "sermon",
+ "slug": "christ-crucified",
+ "language": "tl",
+ "job_issue": 12399,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "1 Corinthians 1:23-24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "Spurgeon's argument turns on “the Greeks”; OWB-tl reads “mga Hentil” in verse 23 and “Griego” in verse 24. The quotation follows OWB; the sermon's own prose keeps “Griego”."
+  },
+  {
+   "reference": "1 Corinthians 1:25",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "Folded into the sermon's imagined speech of God; Spurgeon's KJV wording (“the foolishness of God is wiser than men”) is kept because his whole opening plays on it."
+  },
+  {
+   "reference": "Romans 1:20",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "An allusion inside the imagined speech, not a quotation."
+  },
+  {
+   "reference": "1 Corinthians 1:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Corinthians 1:23b-24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2,
+   "why": "Spurgeon runs 1 Corinthians 2:2 (“Christ and him crucified”) into the text; the opening words are adapted, the rest is OWB."
+  },
+  {
+   "reference": "Ephesians 4:20",
+   "status": "self_rendered",
+   "block_index": 3,
+   "why": "Re-personed from OWB's “ninyo” to “namin” as Spurgeon applies it to the preachers."
+  },
+  {
+   "reference": "1 Corinthians 1:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4
+  },
+  {
+   "reference": "1 Corinthians 1:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4
+  },
+  {
+   "reference": "Matthew 23:13a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 7
+  },
+  {
+   "reference": "Matthew 27:25b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 7,
+   "why": "OWB's dynamic wording (“answer for His death”) replaces the KJV's “His blood be on us”."
+  },
+  {
+   "reference": "Matthew 18:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 7,
+   "why": "Spurgeon wrote “kingdom of God”; OWB's “kaharian ng langit” is followed."
+  },
+  {
+   "reference": "Job 19:25a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "1 Corinthians 1:27-28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12,
+   "why": "Spurgeon quotes 27a and 28b; the middle is elided with an ellipsis, both halves verbatim OWB."
+  },
+  {
+   "reference": "Isaiah 55:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Isaiah 53:11a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "1 Corinthians 1:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 22:14",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "OWB reads “inanyayahan” (invited); Spurgeon's paragraph answers a letter about the word “called” in two passages, so the KJV's “called” (tinawag) is kept or the question would vanish."
+  },
+  {
+   "reference": "John 20:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "John 6:37a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Acts 9:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Acts 9:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Luke 19:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "2 Timothy 1:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 38
+  },
+  {
+   "reference": "Acts 26:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 44
+  },
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 44
+  },
+  {
+   "reference": "1 Corinthians 2:2",
+   "status": "self_rendered",
+   "block_index": 47,
+   "why": "Re-personed from OWB's first person."
+  },
+  {
+   "reference": "Psalm 103:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 52
+  },
+  {
+   "reference": "Job 19:25-26",
+   "status": "self_rendered",
+   "block_index": 52,
+   "why": "The martyr's adapted words (“though the fire devour this body… I see the Lord”)."
+  },
+  {
+   "reference": "Luke 23:46",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 52
+  },
+  {
+   "reference": "1 Corinthians 1:18",
+   "status": "self_rendered",
+   "block_index": 52,
+   "why": "Spurgeon's own blend of 1:18 and 1:24."
+  },
+  {
+   "reference": "Proverbs 1:4",
+   "status": "self_rendered",
+   "block_index": 65,
+   "why": "An allusion applied to the gospel."
+  },
+  {
+   "reference": "Ecclesiastes 11:9",
+   "status": "self_rendered",
+   "block_index": 66,
+   "why": "An allusion; KJV wording kept."
+  },
+  {
+   "reference": "Mark 9:48",
+   "status": "self_rendered",
+   "block_index": 66,
+   "why": "An allusion."
+  }
+ ]
+}
