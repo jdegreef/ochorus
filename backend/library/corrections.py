@@ -2870,6 +2870,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # fa
             ('<p>بهترین گواه مسیحیت، زندگی‌ای همانند م',
              '<p>«هر که می‌خواهد آب حیات را رایگان بگیرد»<br/> (مکاشفه 22:17)</p>'),
+            # tl
+            ("<p>ANG pinakamabuting katibayan ng Cristianismo ",
+             "<p>“Ang sinumang may ibig ay kumuha ng tubig ng buhay, nang walang bayad”<br/> (Pahayag 22:17)</p>"),
         ],
     },
     "essentials-of-prayer": {

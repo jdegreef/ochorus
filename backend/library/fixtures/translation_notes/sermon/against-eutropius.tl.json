@@ -1,0 +1,57 @@
+{
+ "kind": "sermon",
+ "slug": "against-eutropius",
+ "language": "tl",
+ "job_issue": 12446,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Ecclesiastes 1:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0
+  },
+  {
+   "reference": "Proverbs 27:6",
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "Chrysostom paraphrases the proverb in his own reported speech; OWB's vocabulary ('mga sugat na mula sa kaibigan', 'halik ng kaaway') kept, not a quotation"
+  },
+  {
+   "reference": "Luke 23:34a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 3
+  },
+  {
+   "reference": "1 Peter 1:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4
+  },
+  {
+   "reference": "Psalm 37:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4
+  },
+  {
+   "reference": "Psalm 102:3a",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Chrysostom gives the verse in the third person ('his days'); OWB's 'aking mga araw' changed to 'kaniyang mga araw'"
+  },
+  {
+   "reference": "Matthew 6:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5
+  },
+  {
+   "reference": "Matthew 9:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5
+  }
+ ]
+}
