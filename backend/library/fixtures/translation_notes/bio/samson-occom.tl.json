@@ -1,0 +1,26 @@
+{
+ "kind": "bio",
+ "slug": "samson-occom",
+ "language": "tl",
+ "job_issue": 12522,
+ "note": [
+  "Three cited texts take OWB-tl's words: the execution-sermon text Romans 6:23b (“ngunit ang walang-bayad na kaloob ng Diyos ay buhay na walang hanggan kay Cristo Jesus na ating Panginoon”; the first half is given as prose because OWB-tl's 6:23a reads “Kamatayan ang upang ibinabayad ng kasalanan”, an apparent slip in the bundled text), “buto ng aking mga buto at laman ng aking laman” (Genesis 2:23b), and Kirkland's funeral text Matthew 24:44a “Kaya dapat din kayong manatiling handa”. Occom's “Brethren According to the Flesh” (Romans 9:3) and “lay hold of the hope set before you” (Hebrews 6:18) sit inside his own sentences and are rendered as his words, not as quotations."
+ ],
+ "references": [
+  {
+   "reference": "Romans 6:23b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Genesis 2:23b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 24:44a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}

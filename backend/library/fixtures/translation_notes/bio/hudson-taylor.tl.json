@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "hudson-taylor",
+ "language": "tl",
+ "job_issue": 12500,
+ "note": [
+  "John 19:30 ('It is finished') is quoted from OWB-tl as 'Natapos na'; the tract's phrase 'the finished work of Christ' is rendered 'ang tapos na gawain ni Cristo' to keep the link with OWB's wording."
+ ],
+ "references": [
+  {
+   "reference": "John 19:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}

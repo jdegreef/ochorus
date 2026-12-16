@@ -1,0 +1,34 @@
+{
+ "kind": "bio",
+ "slug": "dora-yu",
+ "language": "pt",
+ "job_issue": 11292,
+ "references": [
+  {
+   "reference": "Jeremiah 29:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 18
+  },
+  {
+   "reference": "Mark 6:31",
+   "status": "self_rendered",
+   "block_index": 21
+  },
+  {
+   "reference": "Revelation 2:4",
+   "status": "self_rendered",
+   "block_index": 21
+  },
+  {
+   "reference": "Luke 19:13",
+   "status": "self_rendered",
+   "block_index": 30
+  },
+  {
+   "reference": "Revelation 22:20",
+   "status": "self_rendered",
+   "block_index": 32
+  }
+ ]
+}

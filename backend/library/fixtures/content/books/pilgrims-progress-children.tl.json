@@ -1,0 +1,376 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "john-bunyan"
+  ],
+  "slug": "pilgrims-progress-children",
+  "language": "tl",
+  "title": "Ang Paglalakbay ng Manlalakbay (Para sa mga Bata)",
+  "subtitle": "",
+  "description": "Ang tanyag na kuwento ni John Bunyan tungkol sa isang manlalakbay na nagngangalang Cristiano, na umalis sa kaniyang lungsod na may mabigat na pasanin sa kaniyang likod at naglakbay hanggang sa Makalangit na Lungsod. Muling isinasalaysay ng edisyong ito para sa mga bata ang kaniyang pakikipagsapalaran sa maiikling kabanatang ginawa para basahin nang malakas: isang talata ng Biblia, isang tagpo ng paglalakbay, isang bagay na kahulugan nito para sa iyo, at isang maikling panalangin.",
+  "qa": [
+   {
+    "question": "Tungkol saan ang Ang Paglalakbay ng Manlalakbay (Para sa mga Bata)?",
+    "answer": "Ito ay bersiyon para sa mga bata ng tanyag na kuwento ni John Bunyan. Isang lalaking nagngangalang Cristiano ang umalis sa kaniyang tahanan na may mabigat na pasanin sa kaniyang likod at naglakbay sa isang mahaba at kapana-panabik na daan patungo sa Makalangit na Lungsod. Sa daan ay nakatagpo siya ng mga higante, mga halimaw, mga kaibigan at mga panganib — at bawat bahagi ng paglalakbay ay tahimik na naglalarawan kung ano ang pagsunod sa Diyos."
+   },
+   {
+    "question": "Sino si John Bunyan?",
+    "answer": "Isang Ingles na mangangaral na nabuhay noong unang panahon at gumugol ng maraming taon sa bilangguan dahil sa kaniyang pananampalataya. Habang naroon ay isinulat niya ang The Pilgrim's Progress, na naging isa sa pinakaminamahal na kuwento sa mundo — isang pakikipagsapalarang nagtuturo tungkol sa Diyos sa pamamagitan ng kuwento ng isang manlalakbay na tinatawag na Cristiano."
+   },
+   {
+    "question": "Paano nakaayos ang bawat kabanata?",
+    "answer": "Maikli ang bawat kabanata at ginawa para basahin nang malakas. Nagsisimula ito sa isang talata ng Biblia, nagsasalaysay ng isang tagpo ng paglalakbay ni Cristiano, nagpapakita ng isang simpleng bagay na kahulugan nito para sa iyo, at nagtatapos sa isang maikling panalangin."
+   },
+   {
+    "question": "Para kanino ang aklat na ito?",
+    "answer": "Para ito sa mga bata — para basahin nang malakas ng isang nakatatanda, o basahin nang mag-isa ng isang mas malaking bata. Mayroon ding mas buong Pilgrim's Progress ni Bunyan para sa mas nakatatandang mambabasa, kasama ang isang muling pagsasalaysay sa simpleng pananalita."
+   },
+   {
+    "question": "Bakit puno ng mga halimaw at higante ang kuwento?",
+    "answer": "Dahil ginawa ito ni Bunyan na isang kuwentong-larawan. Ang daan ni Cristiano ay sumasagisag sa buhay ng pagsunod sa Diyos, at ang mga panganib nito — isang lusak, isang higante, isang madilim na libis — ay sumasagisag sa totoong mga kaguluhan at tukso na nakakaharap natin. Ang pagsasalaysay nito bilang isang pakikipagsapalaran ay nagpapadali sa isang bata na matandaan ang mga aral na iyon."
+   },
+   {
+    "question": "Sinadya bang kakaiba ang mga pangalan sa kuwento?",
+    "answer": "Oo. Binigyan ni Bunyan ang kaniyang mga tauhan at mga lugar ng mga pangalang naglalarawan sa kanila — Cristiano, Tapat, Mapag-asa, ang Lusak ng Kawalang-Pag-asa, ang Burol ng Kahirapan, ang Higanteng Kawalang-Pag-asa. Sinasabi ng pangalan kung ano ang bawat isa, na tumutulong sa mga batang mambabasa na masundan ang kahulugan ng kuwento."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Isang muling pagsasalaysay ng Ochorus para sa mga batang mambabasa ng The Pilgrim's Progress ni John Bunyan, na nasa pampublikong domain. Ang pagsasalaysay ay sariling amin, malayang basahin at ibahagi. Ang mga sipi ng Kasulatan sa edisyong ito ay mula sa Open Word Bible (OWB), Balanced na edisyon (pampublikong domain, CC0).",
+  "cover_url": "/covers/art/pilgrims-progress-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 23,
+  "is_published": true,
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "tl"
+  ],
+  "order": 1,
+  "title": "Ang Lalaking Sumigaw, “Ano ang Gagawin Ko?”",
+  "body_html": "<blockquote>“Ano po ang dapat kong gawin upang maligtas?” — mula sa Mga Gawa 16</blockquote> <p>Sa isang lugar na tinatawag na Lungsod ng Pagkawasak, may nakatirang isang lalaking nagngangalang Cristiano. Isang araw ay nagbabasa siya ng isang aklat, at labis siyang natakot sa nabasa niya. Nalaman niyang wawasakin ang kaniyang lungsod — at ang pinakamasama sa lahat, nararamdaman niya ang isang malaki at mabigat na pasanin sa kaniyang likod na hindi niya maalis, gaano man niya subukan.</p> <p>Nagsimula siyang sumigaw, “Ano ang gagawin ko? Ano ang dapat kong gawin upang maligtas?” Akala ng kaniyang pamilya ay nasisiraan na siya ng bait. Pero hindi mapigil ni Cristiano ang pag-aalala tungkol sa mabigat na pasaning iyon.</p> <p>Pagkatapos ay lumapit sa kaniya ang isang lalaking nagngangalang Ebanghelista at nagtanong kung bakit siya umiiyak. Ikinuwento ni Cristiano ang tungkol sa pasanin at sa kaniyang takot. Itinuro ni Ebanghelista ang malayong dako sa kabila ng isang malawak na bukid at nagtanong, “Nakikita mo ba ang maliit na tarangkahang iyon?” Hindi iyon makita ni Cristiano. “Nakikita mo ba ang nagniningning na liwanag na iyon?” sabi ni Ebanghelista. “Oo, sa palagay ko’y nakikita ko,” sabi ni Cristiano. “Huwag mong alisin ang tingin mo sa liwanag na iyon, at dumiretso ka roon.”</p> <p>Kaya nagsimulang tumakbo si Cristiano — tumakbo patungo sa maliit na tarangkahan at sa nagniningning na liwanag — nakasalpak ang mga daliri sa kaniyang mga tainga para walang makapigil sa kaniya, at sumisigaw, “Buhay! Buhay! Buhay na walang hanggan!”</p> <p>Diyan nagsisimula ang bawat dakilang paglalakbay kasama ang Diyos: ang makitang may mali, at ang tumakbo patungo sa liwanag. Kung nararamdaman mo ang bigat ng paggawa ng mali, hindi mo kailangang pasanin iyon nang mag-isa. May liwanag na matatakbuhan. Jesus ang Kaniyang pangalan.</p> <p><em>Mahal na Diyos, kapag nararamdaman ko ang bigat ng maling nagawa ko, tulungan Mo akong tumakbo sa Iyo, ang tunay na Liwanag. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit sumigaw si Cristiano, “Ano ang gagawin ko?”",
+    "answer": "Nabasa niya sa isang aklat na wawasakin ang kaniyang lungsod, at nararamdaman niya ang isang malaki at mabigat na pasanin sa kaniyang likod na hindi niya maalis."
+   },
+   {
+    "question": "Bakit tumakbo si Cristiano nang nakasalpak ang mga daliri sa kaniyang mga tainga?",
+    "answer": "Para walang makapigil sa kaniya habang tumatakbo siya patungo sa maliit na tarangkahan at sa nagniningning na liwanag, at sumisigaw, “Buhay! Buhay! Buhay na walang hanggan!”"
+   },
+   {
+    "question": "Naramdaman mo na bang bumibigat ang loob mo dahil sa isang maling nagawa mo? Saan sinasabi ng kuwento na tumakbo?",
+    "answer": "Ang aral ng kabanatang ito: hindi mo kailangang pasanin nang mag-isa ang bigat ng paggawa ng mali — may liwanag na matatakbuhan, at Jesus ang Kaniyang pangalan."
+   }
+  ],
+  "word_count": 308
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "tl"
+  ],
+  "order": 2,
+  "title": "Nalubog sa Lusak",
+  "body_html": "<blockquote>“Hinila Niya ako mula sa umuugong na hukay, mula sa malagkit na putik; itinapak Niya ang aking mga paa sa isang bato.” — mula sa Mga Awit 40</blockquote> <p>Nagmamadaling tumawid si Cristiano sa bukid patungo sa nagniningning na liwanag. Pero hindi niya tinitingnan ang kaniyang dinaraanan — at biglang, <em>plok!</em> — nahulog siya mismo sa isang malalim at maputik na lusak.</p> <p>Hindi ito karaniwang lubak. May pangalan ito: ang Lusak ng Kawalang-Pag-asa. Habang lalong nagpupumiglas si Cristiano, lalo siyang lumulubog, dahil hinihila siya pababa sa putik ng mabigat na pasaning iyon sa kaniyang likod.</p> <p>May isang kapitbahay na nagngangalang Madaling-Matangay na sumusunod sa kaniya. Pero nang matilamsikan ng putik si Madaling-Matangay, nagreklamo siya, gumapang palabas sa malapit na pampang, at padabog na umuwi. Naiwang mag-isa ang kawawang si Cristiano, lumulubog, at paulit-ulit na sinisikap marating ang kabilang pampang.</p> <p>Pagkatapos ay may dumating na isang lalaki. Tulong ang pangalan niya. “Ano ang ginagawa mo riyan sa ibaba?” tanong niya. At iniabot niya ang kaniyang kamay at sinabi, “Iabot mo sa akin ang kamay mo.” Hinila niya si Cristiano palabas ng lusak at itinapak siyang muli sa mabuti at matibay na lupa.</p> <p>Kung minsan, sa simula ng pagsunod natin sa Diyos, may dinaraanan tayong bahagi kung saan parang walang pag-asa at mabigat ang lahat, at nagsisimula tayong lumubog. Normal iyan. Nangyari iyan kahit kay Cristiano. Pero hindi tayo ginawa para umahon nang mag-isa.</p> <p>Kapag pakiramdam mo ay lumulubog ka, gawin mo ang ginawa ni Cristiano — abutin mo ang kamay na umaabot sa iyo. Nagpapadala ng tulong ang Diyos.</p> <p><em>Mahal na Diyos, kapag pakiramdam ko ay nalubog ako at wala nang pag-asa, salamat po dahil iniaabot Mo ang Iyong kamay. Tulungan Mo akong humawak dito. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang nangyari kay Cristiano sa Lusak ng Kawalang-Pag-asa?",
+    "answer": "Nahulog siya sa isang malalim at maputik na lusak, at habang lalo siyang nagpupumiglas ay lalo siyang lumulubog dahil sa mabigat na pasanin sa kaniyang likod."
+   },
+   {
+    "question": "Ano ang ginawa ni Madaling-Matangay, at sino ang dumating para tulungan si Cristiano?",
+    "answer": "Nagreklamo si Madaling-Matangay, gumapang palabas sa malapit na pampang at umuwi. Pagkatapos ay iniabot ng isang lalaking nagngangalang Tulong ang kaniyang kamay at hinila si Cristiano patungo sa matibay na lupa."
+   },
+   {
+    "question": "Kailan mo naramdamang nalubog ka o wala nang pag-asa? Ano ang magagawa mo kapag nangyari iyon?",
+    "answer": "Ang aral ng kabanatang ito: nangyayari kahit kay Cristiano ang pakiramdam na nalubog, at hindi tayo ginawa para umahon nang mag-isa — abutin mo ang kamay na umaabot sa iyo, dahil nagpapadala ng tulong ang Diyos."
+   }
+  ],
+  "word_count": 284
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "tl"
+  ],
+  "order": 3,
+  "title": "Ang Maliit na Tarangkahang Bumubukas",
+  "body_html": "<blockquote>“Patuloy kayong kumatok, at pagbubuksan kayo ng pinto.” — mula sa Mateo 7</blockquote> <p>Sa wakas ay narating ni Cristiano ang maliit na tarangkahan — ang itinuro ni Ebanghelista. Sa itaas nito ay nakasulat ang mga salitang ito: “Patuloy kayong kumatok, at pagbubuksan kayo ng pinto.”</p> <p>Kaya kumatok si Cristiano. At kumatok muli. Hindi siya sigurado kung may darating. Paano kung manatiling sarado ang tarangkahan? Paano kung hindi siya sapat na mabuti para papasukin?</p> <p>Pero bumukas ang tarangkahan! Nakatayo roon ang isang mabait na lalaking nagngangalang Mabuting-Loob. “Sino iyan? Saan ka nanggaling, at ano ang gusto mo?” tanong niya.</p> <p>“Isa akong kawawang makasalanan na may mabigat na pasanin,” sabi ni Cristiano. “Nanggaling pa ako sa Lungsod ng Pagkawasak, at gusto kong pumunta sa kahanga-hangang Lungsod sa burol.”</p> <p>“Buong puso akong handa!” sabi ni Mabuting-Loob — at binuksan niya nang maluwang ang tarangkahan at hinila si Cristiano nang ligtas papasok. Nagtanong si Cristiano kung maaari nang maalis ang kaniyang pasanin. “Magtiyaga ka,” sabi ni Mabuting-Loob. “Magpatuloy ka, at sa tamang lugar ay kusa itong mahuhulog.”</p> <p>Pagkatapos ay ipinakita sa kaniya ni Mabuting-Loob ang makitid na landas at pinalakad siya.</p> <p>Heto ang isang kahanga-hangang bagay tungkol sa Diyos: hindi Niya kailanman itinataboy ang sinumang lumalapit sa Kaniya. Hindi mo kailangang maging sapat na mabuti muna. Kailangan mo lang kumatok. Lumapit ka sa Diyos, at bubuksan Niya ang pinto at buong puso ka Niyang tatanggapin.</p> <p><em>Mahal na Diyos, salamat po dahil kapag lumalapit ako sa Iyo, hindi Mo ako kailanman itinataboy. Kumakatok ako — pakipapasukin Mo po ako. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Anong mga salita ang nakasulat sa itaas ng maliit na tarangkahan?",
+    "answer": "“Patuloy kayong kumatok, at pagbubuksan kayo ng pinto.”"
+   },
+   {
+    "question": "Ano ang sinabi ni Mabuting-Loob nang magtanong si Cristiano kung maaari nang maalis ang kaniyang pasanin?",
+    "answer": "“Magtiyaga ka” — magpatuloy ka, at sa tamang lugar ay kusa itong mahuhulog."
+   },
+   {
+    "question": "Sa palagay mo ba ay kailangan mong maging sapat na mabuti muna bago ka papasukin ng Diyos?",
+    "answer": "Ang aral ng kabanatang ito: hindi kailanman itinataboy ng Diyos ang sinumang lumalapit sa Kaniya. Hindi mo kailangang maging sapat na mabuti muna — kumatok ka lang, at buong puso ka Niyang tatanggapin."
+   }
+  ],
+  "word_count": 255
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "tl"
+  ],
+  "order": 4,
+  "title": "Ang Bahay ng mga Kahanga-hangang Silid",
+  "body_html": "<blockquote>“Alisin Mo ang talukbong sa aking mga mata, upang makita ko ang mga kababalaghan sa Iyong kautusan.” — mula sa Mga Awit 119</blockquote> <p>Sa tabi ng landas ay narating ni Cristiano ang bahay ng isang lalaking tinatawag na Tagapagpaliwanag, na ang trabaho ay tulungan ang mga tao na maunawaan ang mahahalagang bagay. Nagsindi ng kandila ang Tagapagpaliwanag at sinabi, “Halika, ipapakita ko sa iyo ang ilang kababalaghan.” At dinala niya si Cristiano sa bawat silid.</p> <p>Sa isang silid ay may malaking salas na punung-puno ng alikabok kaya walang makahinga. Nagsimulang magwalis ang isang lalaki — pero lumipad pataas ang alikabok na parang makapal na ulap at napaubo at nasamid si Cristiano! Pagkatapos ay dumating ang isang batang babae at marahang winisikan ng tubig ang buong sahig, at biglang nawalis nang malinis at maganda ang silid.</p> <p>“Ang alikabok ay ang kasalanan,” paliwanag ng Tagapagpaliwanag. “Ang basta pagsasabi sa mga tao ng mga tuntunin ay lalo lamang nagpapalipad sa kasalanan, gaya ng pagwawalis ng tuyong alikabok. Pero ang mabuting balita tungkol kay Jesus ay gaya ng tubig — pinatatahimik nito ang alikabok at ginagawang tunay na malinis ang puso.”</p> <p>Sa isa pang silid ay may apoy na nagliliyab sa tabi ng isang pader. Paulit-ulit itong binubuhusan ng tubig ng isang lalaki para patayin — pero lalo lamang itong nagliyab nang mas mataas at mas mainit! Naguluhan si Cristiano. Pagkatapos ay dinala siya ng Tagapagpaliwanag sa likod ng pader, kung saan may isa pang lalaking palihim na nagbubuhos ng langis sa apoy para manatili itong buhay. “Iyan si Jesus,” sabi niya, “na pinananatiling nagliliyab ang apoy ng pananampalataya sa iyong puso, kahit may mga bagay na nagsisikap na patayin ito.”</p> <p>Gustong-gusto ng Diyos na ituro sa atin kung paano talaga gumagana ang mga bagay sa loob. Hilingin mo sa Kaniya na buksan ang iyong mga mata, at ipapakita Niya sa iyo ang mga kahanga-hangang bagay.</p> <p><em>Mahal na Diyos, pakibuksan Mo po ang aking mga mata upang maunawaan Ka. Panatilihin Mong nagliliyab sa akin ang apoy ng Iyong pag-ibig. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang nangyari nang walisin ng lalaki ang maalikabok na silid, at ano ang nagpalinis dito?",
+    "answer": "Lumipad pataas ang alikabok at nasamid si Cristiano. Nang winisikan ng isang batang babae ng tubig ang sahig, nawalis nang malinis at maganda ang silid."
+   },
+   {
+    "question": "Bakit patuloy na nagliyab ang apoy kahit binubuhusan ito ng tubig ng isang lalaki?",
+    "answer": "Sa likod ng pader ay may isa pang lalaking palihim na nagbubuhos ng langis dito. Sinabi ng Tagapagpaliwanag na iyon si Jesus, na pinananatiling nagliliyab ang apoy ng pananampalataya sa iyong puso."
+   },
+   {
+    "question": "May bagay ba tungkol sa Diyos na gusto mong mas maunawaan? Paano mo iyon hihilingin sa Kaniya?",
+    "answer": "Ang aral ng kabanatang ito: gustong-gusto ng Diyos na ituro sa atin kung paano talaga gumagana ang mga bagay sa loob — hilingin mo sa Kaniya na buksan ang iyong mga mata, at ipapakita Niya sa iyo ang mga kahanga-hangang bagay."
+   }
+  ],
+  "word_count": 336
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "tl"
+  ],
+  "order": 5,
+  "title": "Gumulong Palayo ang Pasanin",
+  "body_html": "<blockquote>“Lumapit kayo sa akin, kayong lahat na pagod sa paggawa at nabibigatan sa mga pasanin, at bibigyan ko kayo ng kapahingahan.” — mula sa Mateo 11</blockquote> <p>Ito ang pinakamagandang bahagi ng buong kuwento.</p> <p>Narating ni Cristiano ang isang lugar kung saan nakatayo ang isang Krus, at sa di-kalayuan sa ibaba nito, ang isang bukas na libingan. Natatandaan mo ba ang mabigat na pasaning dinala niya sa buong paglalakbay na ito — ang hindi niya kailanman maalis, gaano man siya magsikap?</p> <p>Sa mismong sandaling makarating si Cristiano sa Krus, natanggal ang pasanin mula sa kaniyang mga balikat. Gumulong ito mula sa kaniyang likod, at bumagsak pababa, pababa, pababa sa burol — diretso sa bukas na libingan — at nawala na. Wala na! Hindi na niya ito nakita kailanman.</p> <p>Labis na nagalak si Cristiano kaya halos hindi niya alam ang gagawin. Umagos sa kaniyang mukha ang luha ng kagalakan, at sinabi niya, “Binigyan Niya ako ng kapahingahan sa pamamagitan ng Kaniyang dalamhati, at ng buhay sa pamamagitan ng Kaniyang kamatayan.” Pagkatapos ay tatlong beses siyang lumundag nang mataas sa tuwa!</p> <p>At lumapit sa kaniya ang tatlong Nagniningning. Sinabi ng una, “Pinatawad na ang iyong mga kasalanan.” Inalis ng ikalawa ang dati niyang punit-punit na mga damit at binihisan siya ng magagandang bagong damit. At naglagay ang ikatlo ng tanda sa kaniyang noo at binigyan siya ng isang nakarolyong liham na babasahin niya sa daan at iaabot sa tarangkahan ng dakilang Lungsod.</p> <p>Ang mabigat na pasaning iyon ay ang kasalanan, at si Jesus lamang, na namatay sa Krus, ang makapag-aalis nito. Hindi mo kayang buhatin palayo sa iyong likod ang sarili mong pasanin ng paggawa ng mali — pero kaya iyon ni Jesus, at ginagawa Niya iyon. Iyan ang pinakamagandang balita sa lahat.</p> <p><em>Mahal na Jesus, salamat po sa pag-aalis Mo sa Krus ng mabigat na pasanin ng aking kasalanan. Salamat po sa pagbibigay Mo sa akin ng kapahingahan. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang nangyari sa pasanin ni Cristiano nang marating niya ang Krus?",
+    "answer": "Natanggal ito, gumulong pababa sa burol papasok sa bukas na libingan, at nawala na — hindi na niya ito nakita kailanman."
+   },
+   {
+    "question": "Ano ang ibinigay ng tatlong Nagniningning kay Cristiano?",
+    "answer": "Sinabi ng isa na pinatawad na ang kaniyang mga kasalanan, binihisan siya ng isa ng magagandang bagong damit, at naglagay ang isa ng tanda sa kaniyang noo at binigyan siya ng isang nakarolyong liham."
+   },
+   {
+    "question": "Kaya ba nating alisin ang sarili nating paggawa ng mali sa pamamagitan ng pagsisikap? Sino ang sinasabi ng kuwento na makagagawa nito?",
+    "answer": "Ang aral ng kabanatang ito: ang pasanin ay ang kasalanan, at hindi natin ito kayang buhatin palayo nang mag-isa — pero kaya iyon ni Jesus, na namatay sa Krus, at ginagawa Niya iyon. Iyan ang pinakamagandang balita sa lahat."
+   }
+  ],
+  "word_count": 317
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "tl"
+  ],
+  "order": 6,
+  "title": "Ang Mahirap na Burol at ang Palasyong Maganda",
+  "body_html": "<blockquote>“Isuot ninyo ang buong baluti ng Diyos.” — mula sa Mga Taga-Efeso 6</blockquote> <p>Hindi nagtagal ay narating ng landas ang isang matarik na burol na tinatawag na Kahirapan. Napakatarik nito kaya kinailangang umakyat ni Cristiano nang nakadapa sa kaniyang mga kamay at tuhod! Sa kalagitnaan ng akyatan ay may maliit na silungang mapagpapahingahan, at naupo roon si Cristiano — pero pagod na pagod siya kaya nakatulog siya nang mahimbing, at nadulas mula sa kaniyang kamay ang mahalagang liham.</p> <p>Nang magising siya at magmadaling magpatuloy, bigla niyang napansing wala na ang liham! Ay, labis siyang nalungkot. Kinailangan niyang bumaba muli hanggang sa pinanggalingan para hanapin ito. Naroon nga ito, sa mismong lugar na tinulugan niya. Pinulot niya ito, nagpasalamat sa Diyos, at muling umakyat.</p> <p>Malapit sa tuktok ng burol ay may nakatayong dalawang leon, at umungol sila! Katatakbo lang palayo sa takot ng dalawang manlalakbay. Pero sumigaw ang isang bantay, “Huwag kang matakot sa mga leon — nakakadena sila! Manatili ka lang sa gitna ng landas.” Kaya buong tapang na lumakad si Cristiano sa pagitan nila, at hindi nila siya maabot.</p> <p>Sa tuktok ay may isang marangyang bahay na tinatawag na Palasyong Maganda, na itinayo para tulungan ang mga pagod na manlalakbay. Tinanggap siya ng mababait na babaeng nagngangalang Pagpapasiya, Kaingatan, Kabanalan at Pag-ibig, pinakain siya, at pinagpahinga. At bago siya umalis, binihisan nila siya mula ulo hanggang paa ng matibay at nagniningning na baluti — para sa daang naghihintay sa kaniya.</p> <p>Ang pagsunod sa Diyos ay maaaring maging matarik at nakapapagod na akyatan, at kung minsan ang mga bagay na nakatatakot sa atin ay nakakadena at hindi talaga tayo masasaktan. Binibigyan tayo ng Diyos ng kapahingahan, mabubuting kaibigan, at baluti para sa paglalakbay. Patuloy na umakyat — at manatili sa landas.</p> <p><em>Mahal na Diyos, kapag mahirap at matarik ang daan, bigyan Mo ako ng kapahingahan, at bihisan Mo ako ng Iyong baluti upang makapagpatuloy ako. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit kinailangang bumaba muli ni Cristiano sa Burol ng Kahirapan?",
+    "answer": "Nakatulog siya sa silungang pahingahan at nadulas mula sa kaniyang kamay ang mahalagang liham, kaya bumalik siya para hanapin ito."
+   },
+   {
+    "question": "Bakit hindi masaktan ng umuungol na mga leon si Cristiano?",
+    "answer": "Nakakadena sila. Sinabihan siya ng bantay na manatili sa gitna ng landas, kaya buong tapang siyang lumakad sa pagitan nila."
+   },
+   {
+    "question": "Ano ang kinatatakutan mo na maaaring isang “nakakadenang leon” lamang? Sino ang tumutulong sa iyo kapag mahirap ang mga bagay?",
+    "answer": "Ang aral ng kabanatang ito: ang pagsunod sa Diyos ay maaaring maging matarik na akyatan, at may mga bagay na nakatatakot sa atin na hindi talaga tayo masasaktan. Nagbibigay ang Diyos ng kapahingahan, mabubuting kaibigan at baluti — patuloy na umakyat at manatili sa landas."
+   }
+  ],
+  "word_count": 316
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "tl"
+  ],
+  "order": 7,
+  "title": "Nakipaglaban si Cristiano sa Dragon",
+  "body_html": "<blockquote>“Labanan ninyo ang diyablo, at tatakas siya mula sa inyo.” — mula sa Santiago 4</blockquote> <p>Sa ibaba ng isang mababang libis, isang nakapangingilabot na halimaw ang padabog na lumakad para salubungin si Cristiano. Apollyon ang pangalan niya. Balot siya ng kaliskis na gaya ng isda, may mga pakpak siyang gaya ng dragon at mga paang gaya ng oso, at lumalabas sa kaniya ang apoy at usok. Nakakikilabot siya!</p> <p>“Akin ka,” ungol ni Apollyon, “at hindi kita hahayaang pumunta sa Lungsod na iyon.” Tumanggi si Cristiano — ang Hari na ang pinaglilingkuran niya ngayon. Kaya inihagis sa kaniya ng halimaw ang isang nagliliyab na palaso, at isa pa, at isa pa, na sinlakas ng ulang yelo. Itinaas ni Cristiano ang kaniyang kalasag para saluhin ang mga ito, pero nasugatan siya sa ulo, sa kamay, at sa paa.</p> <p>Nagpatuloy nang nagpatuloy ang labanan — nang kalahating araw! Sa wakas ay nanghina nang husto si Cristiano kaya tumilapon mula sa kaniyang kamay ang kaniyang espada, at sumugod si Apollyon para tapusin siya. Mukhang katapusan na iyon.</p> <p>Pero inabot ni Cristiano at muling dinampot ang kaniyang espada, at sumigaw, “Huwag ka munang magsaya, kaaway ko — kapag nabuwal ako, babangon akong muli!” Malakas siyang umulos, at sumigaw, “Sa lahat ng ito ay nagtatagumpay tayo, at lubos na nagtatagumpay, sa pamamagitan niya na umibig sa atin!” At ibinuka ni Apollyon ang kaniyang mga pakpak ng dragon at lumipad palayo. Nagtagumpay si Cristiano — at pinagaling ng mga dahon ng puno ng buhay ang kaniyang mga sugat.</p> <p>Totoo ang diyablo, pero hindi mo kailangang talunin siya sa sarili mong lakas. Nagtagumpay si Cristiano sa pamamagitan ng Salita ng Diyos at ng tagumpay ni Jesus. Kapag tumatanggi ka sa mali at kumakapit sa Diyos, tumatakas ang kaaway.</p> <p><em>Mahal na Diyos, gawin Mo akong matapang. Tulungan Mo akong tumanggi sa mali, at magtagumpay sa pagtitiwala kay Jesus. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang gusto ni Apollyon, at ano ang sinabi sa kaniya ni Cristiano?",
+    "answer": "Sinabi ni Apollyon na kaniya si Cristiano at hindi niya ito hahayaang pumunta sa Lungsod. Tumanggi si Cristiano — ang Hari na ang pinaglilingkuran niya ngayon."
+   },
+   {
+    "question": "Ano ang ginawa ni Cristiano nang tumilapon mula sa kaniyang kamay ang kaniyang espada?",
+    "answer": "Dinampot niya itong muli, sinabing, “Kapag nabuwal ako, babangon akong muli!”, at malakas na umulos — at lumipad palayo si Apollyon."
+   },
+   {
+    "question": "Ano ang tumutulong sa iyo na tumanggi sa isang bagay na alam mong mali?",
+    "answer": "Ang aral ng kabanatang ito: hindi natin tinatalo ang kaaway sa sarili nating lakas. Nagtagumpay si Cristiano sa pamamagitan ng Salita ng Diyos at ng tagumpay ni Jesus — tumanggi sa mali, kumapit sa Diyos, at tatakas ang kaaway."
+   }
+  ],
+  "word_count": 310
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "tl"
+  ],
+  "order": 8,
+  "title": "Sa Gitna ng Madilim na Libis",
+  "body_html": "<blockquote>“Kahit dumaan ang aking landas sa libis ng pinakamalalim na kadiliman, hindi ako matatakot sa anumang kapahamakan, sapagkat naroon Ka, kasama ko.” — mula sa Mga Awit 23</blockquote> <p>Ang sumunod na bahagi ng paglalakbay ang pinakanakatatakot sa lahat: isang lugar na tinatawag na Libis ng Lilim ng Kamatayan. Napakadilim nito kaya madalas ay hindi malaman ni Cristiano kung saan itatapak ang kaniyang mga paa. Sa isang panig ay may malalim na kanal, at sa kabila ay may mapanganib na latian, at may nakatatakot na mga ingay na lumalabas mula sa kadiliman.</p> <p>Walang silbi ang kaniyang espada laban sa kadilimang ito. Kaya inabot ni Cristiano ang ibang sandata — ang pinakamahusay sa lahat. Tinatawag itong Lahat-ng-Panalangin. Sumigaw lamang siya, “Pakiusap, O PANGINOON, iligtas Mo ang aking buhay!”</p> <p>Isa sa masasamang nilalang ang gumapang palapit sa kaniyang likuran at bumulong ng pangit na mga kaisipan sa kaniyang tainga, nang napakahina kaya natakot si Cristiano na baka galing sa sarili niyang isip ang masasamang kaisipan. Lalo pa siyang natakot dahil doon.</p> <p>Pero pagkatapos — sa gitna ng dilim — nakarinig siya ng isang tinig sa unahan. May isa pang naglalakad sa libis, na nagsasabi nang malakas: “Kahit dumaan ang aking landas sa libis ng pinakamalalim na kadiliman, hindi ako matatakot sa anumang kapahamakan, sapagkat naroon Ka, kasama ko.” Gumaan ang loob ni Cristiano. Hindi pala siya nag-iisa! At nang dumating ang umaga, ligtas siyang nakalabas sa kabilang dulo.</p> <p>Kung minsan ay parang madilim at nakatatakot ang buhay, at hindi natin makita ang daan. Iyan ang panahong ang pinakamabuting gawin ay ang pinakasimpleng bagay: manalangin. Kasama mo ang Diyos sa dilim, kahit hindi mo Siya nakikita, at laging dumarating ang umaga.</p> <p><em>Mahal na Diyos, kapag madilim at nakatatakot ang mga bagay, tulungan Mo akong manalangin. Salamat po dahil kasama Kita at hindi ko kailangang matakot. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Anong sandata ang ginamit ni Cristiano sa madilim na libis, dahil walang silbi ang kaniyang espada?",
+    "answer": "Isang sandatang tinatawag na Lahat-ng-Panalangin. Sumigaw lamang siya, “Pakiusap, O PANGINOON, iligtas Mo ang aking buhay!”"
+   },
+   {
+    "question": "Bakit gumaan ang loob ni Cristiano sa dilim?",
+    "answer": "May narinig siyang nagsasabi sa unahan, “Hindi ako matatakot sa anumang kapahamakan, sapagkat naroon Ka, kasama ko,” at nalaman niyang hindi siya nag-iisa."
+   },
+   {
+    "question": "Ano ang kinatatakutan mo sa dilim o sa mahihirap na panahon? Ano ang magagawa mo kapag ganoon?",
+    "answer": "Ang aral ng kabanatang ito: kapag parang madilim ang mga bagay at hindi natin makita ang daan, ang pinakamabuting gawin ay ang pinakasimple — manalangin. Kasama mo ang Diyos sa dilim, at laging dumarating ang umaga."
+   }
+  ],
+  "word_count": 302
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "tl"
+  ],
+  "order": 9,
+  "title": "Ang Perya ng Kawalang-Kabuluhan at ang Tapat na Kaibigan",
+  "body_html": "<blockquote>“Manatili kang tapat kahit hanggang kamatayan, at ibibigay ko sa iyo ang korona ng buhay.” — mula sa Pahayag 2</blockquote> <p>Sa ngayon ay may kasama nang manlalakbay si Cristiano — isang mabuti at matapang na kaibigang nagngangalang Tapat. Magkasama nilang narating ang isang mataong bayan na may napakalaking perya na tinatawag na Perya ng Kawalang-Kabuluhan, kung saan ipinagbibili ng mga tao ang bawat makintab na bagay na maiisip mo at wala na silang pinahahalagahang iba pa.</p> <p>Ayaw man lang tingnan ng dalawang manlalakbay ang lahat ng kumikinang na paninda. “Ano ang bibilhin ninyo?” sigaw ng mga tindero. “Ang katotohanan ang binibili namin,” sagot nila. Iyon lamang ang gusto nila.</p> <p>Labis itong ikinagalit ng mga tao. Kinutya nila ang dalawang magkaibigan, binalot sila ng dumi, at ikinulong sila sa isang hawla. Pagkatapos ay nilitis nila ang matapang na si Tapat, sa harap ng isang malupit na hukom at mga sinungaling na saksi, at pinagmalupitan siya nang labis — pero hindi kailanman huminto si Tapat sa pagtitiwala sa Diyos.</p> <p>At heto ang kahanga-hangang lihim na gustong ipaalam ni Bunyan sa mga bata: sa mismong sandaling natapos ang buhay ni Tapat sa lupa, isang karwahe na may mga kabayo ang bumaba at dinala siya paitaas sa mga ulap, diretso sa mga tarangkahan ng dakilang Lungsod. Siya ang pinakaunang nakarating doon! Nakatakas si Cristiano mula sa bayan — at hindi nagtagal ay sumama sa kaniya ang isang bagong kaibigang nagngangalang Mapag-asa, dahil nakita ni Mapag-asa kung gaano katapang umibig sa Diyos sina Cristiano at Tapat.</p> <p>Hindi laging gusto ng mundo ang mga taong umiibig sa Diyos, at maaaring may kapalit ang pagiging tapat. Pero nakikita ng Diyos, naaalala ng Diyos, at ang gantimpala ay higit na dakila kaysa sa anumang maipagbibili ng perya.</p> <p><em>Mahal na Diyos, tulungan Mo akong ibigin ang katotohanan nang higit sa makikintab na bagay, at manatiling tapat sa Iyo anuman ang mangyari. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang sinabi nina Cristiano at Tapat nang sumigaw ang mga tindero, “Ano ang bibilhin ninyo?”",
+    "answer": "“Ang katotohanan ang binibili namin.” Ayaw man lang nilang tingnan ang mga kumikinang na bagay."
+   },
+   {
+    "question": "Ano ang nangyari kay Tapat nang matapos ang kaniyang buhay sa lupa?",
+    "answer": "Isang karwahe na may mga kabayo ang bumaba at dinala siya paitaas sa mga ulap patungo sa mga tarangkahan ng dakilang Lungsod — siya ang unang nakarating doon."
+   },
+   {
+    "question": "Mahirap bang gawin ang tama kapag tumatawa ang iba o gusto nila ng makikintab na bagay? Ano ang nakatutulong?",
+    "answer": "Ang aral ng kabanatang ito: hindi laging gusto ng mundo ang mga taong umiibig sa Diyos, at maaaring may kapalit ang pagiging tapat — pero nakikita at naaalala ng Diyos, at ang Kaniyang gantimpala ay higit na dakila kaysa sa anumang maipagbibili ng perya."
+   }
+  ],
+  "word_count": 313
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "tl"
+  ],
+  "order": 10,
+  "title": "Ang Pagtakas mula sa Higanteng Kawalang-Pag-asa",
+  "body_html": "<blockquote>“Ibinigay Niya sa atin ang Kaniyang mga pangako, na mahalaga at higit na dakila sa alinman.” — mula sa 2 Pedro 1</blockquote> <p>Isang araw, para gumaan ang paglalakad, lumabas sina Cristiano at Mapag-asa sa makitid na landas at pumasok sa isang parang na mukhang mas maganda. Malaking pagkakamali! Dumating ang isang bagyo, naligaw sila, at nakatulog sila sa maling bukid.</p> <p>Pagbubukang-liwayway, natagpuan sila ng isang napakalaki at malupit na higante. Higanteng Kawalang-Pag-asa ang pangalan niya, at bahagi ang bukid ng kaniyang tahanan, ang Kastilyo ng Pag-aalinlangan. Kinaladkad niya ang dalawang magkaibigan at itinapon sa isang madilim at mabahong piitan, walang pagkain at walang liwanag, nang maraming araw. Napakalupit sa kanila ng higante at sinabihan silang talikuran na ang lahat ng pag-asa.</p> <p>Labis na nagdusa ang kawawang sina Cristiano at Mapag-asa. Pero paulit-ulit na sinasabi ni Mapag-asa, “Lakasan mo ang loob mo — kumapit ka — tutulungan tayo ng Diyos.” At noong hatinggabi ng Sabado, nagsimula silang manalangin.</p> <p>Pagkatapos, bago mag-umaga, biglang sumigaw si Cristiano: “Napakahangal ko! Nakahiga ako sa piitang ito gayong maaari naman akong lumakad nang malaya! May susi ako sa aking bulsa, na tinatawag na Pangako, na makapagbubukas ng anumang kandado sa Kastilyo ng Pag-aalinlangan!”</p> <p>Inilabas niya ang susi. Binuksan nito ang pinto ng piitan. Binuksan nito ang pinto sa labas. Binuksan pa nito ang mabigat na tarangkahang bakal. At lumakad nang malaya ang dalawang magkaibigan, pabalik sa daan ng mabuting Hari.</p> <p>Kapag pakiramdam mo ay nakakulong ka at wala nang pag-asa, alalahanin mo ang susi ni Cristiano. Ang mga pangako ng Diyos — ang mga bagay na sinabi Niya sa atin sa Biblia — ay makapagbubukas ng anumang piitan ng kawalang-pag-asa. Huwag mong kalimutang hawak mo ang susi.</p> <p><em>Mahal na Diyos, kapag pakiramdam ko ay nakakulong ako at malungkot, tulungan Mo akong alalahanin ang Iyong mga pangako. Salamat po dahil pinalalaya ako ng mga iyon. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Paano napunta sina Cristiano at Mapag-asa sa Kastilyo ng Pag-aalinlangan?",
+    "answer": "Iniwan nila ang makitid na landas para sa isang parang na mukhang mas madaling lakaran, naligaw sila sa isang bagyo, at nakatulog sa bukid ng Higanteng Kawalang-Pag-asa."
+   },
+   {
+    "question": "Paano sila sa wakas nakalabas sa piitan?",
+    "answer": "Matapos manalangin, naalala ni Cristiano ang isang susi sa kaniyang bulsa na tinatawag na Pangako. Binuksan nito ang pinto ng piitan, ang pinto sa labas at ang tarangkahang bakal."
+   },
+   {
+    "question": "Kapag malungkot ka o pakiramdam mo ay nakakulong ka, anong “susi” ang maaari mong alalahanin?",
+    "answer": "Ang aral ng kabanatang ito: ang mga pangako ng Diyos — ang mga bagay na sinasabi Niya sa atin sa Biblia — ay makapagbubukas ng anumang piitan ng kawalang-pag-asa. Huwag mong kalimutang hawak mo ang susi."
+   }
+  ],
+  "word_count": 309
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "tl"
+  ],
+  "order": 11,
+  "title": "Ang mga Pastol na Nagpapakita ng mga Kababalaghan",
+  "body_html": "<blockquote>“Ang PANGINOON ay aking pastol; hindi ako kailanman mangangailangan.” — mula sa Mga Awit 23</blockquote> <p>Matapos ang lahat ng iyon, narating nina Cristiano at Mapag-asa ang isang napakagandang lugar: ang Kaaya-ayang Kabundukan, na napakalapit sa dakilang Lungsod kaya halos matatanaw mo na ito. Luntiang mga burol, mga hardin, mga bukal — at apat na mababait na pastol na nag-aalaga sa mga tupa. Kaalaman, Karanasan, Mapagbantay, at Taos-puso ang kanilang mga pangalan.</p> <p>Tinanggap ng mga pastol ang mga pagod na manlalakbay, binigyan sila ng pagkain, at pinagpahinga. Pagkatapos ay sinabi nila, “Halikayo, may ipapakita kami sa inyo.” Dinala nila sila sa mga burol at ipinakita sa kanila ang mga tanawing bahagyang kahanga-hanga at bahagyang babala — mga lugar kung saan napahamak ang mga manlalakbay na umalis sa tamang landas. Dahil dito ay labis na natuwa sina Cristiano at Mapag-asa na nanatili sila sa daan.</p> <p>Ang pinakamaganda sa lahat, dinala sila ng mga pastol sa isang mataas na burol na tinatawag na Malinaw at binigyan sila ng isang natatanging teleskopyo. Nanginig sa pananabik ang mga kamay ng dalawang magkaibigan, pero sa pamamagitan nito ay nasulyapan nila — sa malayo, sa napakalayong unahan — ang mismong tarangkahan ng Makalangit na Lungsod. Tanaw na ang dulo ng kanilang paglalakbay!</p> <p>Nang muling lumakad ang mga manlalakbay, binigyan sila ng mga pastol ng isang magiliw na babala: patuloy kayong magbantay, at huwag kayong makatulog sa daan.</p> <p>Ang Diyos ay gaya ng mabubuting pastol na iyon. Pinakakain Niya tayo, binibigyan ng kapahingahan, binabalaan sa panganib, at hinahayaang masulyapan ang kahanga-hangang tahanang pinagdadalhan Niya sa atin. Ang Panginoon ang iyong pastol — maaari kang magtiwala na aakayin ka Niya hanggang sa dulo.</p> <p><em>Mahal na Diyos, salamat po dahil Ikaw ang aking pastol, na nagpapakain sa akin, gumagabay sa akin, at nagpapakita sa akin ng daan pauwi. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang ginawa ng mga pastol para kina Cristiano at Mapag-asa?",
+    "answer": "Tinanggap nila sila, binigyan ng pagkain at kapahingahan, ipinakita sa kanila ang mga babala tungkol sa pag-alis sa landas, at hinayaan silang tumingin sa isang teleskopyo."
+   },
+   {
+    "question": "Ano ang nakita ng mga manlalakbay sa teleskopyo sa burol na tinatawag na Malinaw?",
+    "answer": "Isang sulyap, sa malayong unahan, sa tarangkahan ng Makalangit na Lungsod — tanaw na ang dulo ng kanilang paglalakbay."
+   },
+   {
+    "question": "Paano naging gaya ng mabubuting pastol sa kuwentong ito ang Diyos?",
+    "answer": "Ang aral ng kabanatang ito: gaya ng mga pastol, pinakakain tayo ng Diyos, binibigyan ng kapahingahan, binabalaan sa panganib, at ipinakikita sa atin ang tahanang pinagdadalhan Niya sa atin — maaari kang magtiwala na aakayin ka Niya hanggang sa dulo."
+   }
+  ],
+  "word_count": 299
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "pilgrims-progress-children",
+   "tl"
+  ],
+  "order": 12,
+  "title": "Tumawid sa Ilog Patungo sa Ginintuang Lungsod",
+  "body_html": "<blockquote>“Kapag tumawid ka sa mga tubig, ako ay nasa tabi mo.” — mula sa Isaias 43</blockquote> <p>Sa wakas ay nalapit na sina Cristiano at Mapag-asa sa dulo ng kanilang mahabang paglalakbay. Natatanaw nila ang Makalangit na Lungsod na nagniningning sa burol nito, ang mga pader at tarangkahan nito ay kumikinang na parang ginto. Pero sa pagitan nila at ng tarangkahan ay may isang huling bagay: isang malalim na ilog, na walang tulay na tatawiran.</p> <p>“Kailangan ninyong dumaan sa ilog,” sabi sa kanila, “kung hindi ay hindi ninyo mararating ang tarangkahan.” Kaya lumusong ang dalawang magkaibigan — at malalim ang tubig. Nagsimulang lumubog si Cristiano, at napuno siya ng takot. “Lumulubog ako!” sigaw niya. “Lumalampas na sa ulo ko ang mga alon!” Bumalik nang sabay-sabay ang lahat ng dati niyang alalahanin.</p> <p>Pero itinaas ni Mapag-asa ang ulo ni Cristiano at sumigaw, “Lakasan mo ang loob mo, kapatid ko — nararamdaman ko ang ilalim, at matibay ito!” At naalala ni Cristiano ang pangako ng Diyos: “Kapag tumawid ka sa mga tubig, ako ay nasa tabi mo.” Agad na nakatapak sa lupa ang kaniyang mga paa, at magkasama silang ligtas na nakatawid sa kabilang pampang.</p> <p>Doon ay sinalubong sila ng dalawang nagniningning at inakay paakyat sa ginintuang tarangkahan. Iniabot nila ang kanilang mga liham, at bumukas ang tarangkahan. Binigyan sila ng nagniningning na mga balabal, at mga alpa, at mga korona — at habang pumapasok sila, tumunog sa kagalakan ang bawat kampana sa Lungsod, at may tinig na nagsabi, “Halika at makibahagi sa kagalakan ng iyong panginoon.”</p> <p>Nakauwi na rin sa wakas si Cristiano, ligtas at puno ng kagalakan magpakailanman. At diyan humahantong ang daan ng pagsunod sa Diyos para sa bawat manlalakbay na patuloy na nagtitiwala sa Kaniya — hanggang sa makauwi.</p> <p><em>Mahal na Diyos, salamat po dahil kasama Kita sa buong daan, hanggang sa pinakadulo, at dahil ang Iyong Lungsod ay tahanan. Tulungan Mo akong patuloy na lumakad kasama Mo. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang huling bagay sa pagitan ni Cristiano at ng Ginintuang Lungsod?",
+    "answer": "Isang malalim na ilog na walang tulay. Kinailangan nilang dumaan dito para marating ang tarangkahan."
+   },
+   {
+    "question": "Paano tinulungan ni Mapag-asa si Cristiano sa ilog?",
+    "answer": "Itinaas niya ang ulo ni Cristiano at sumigaw, “Lakasan mo ang loob mo, kapatid ko — nararamdaman ko ang ilalim, at matibay ito!”"
+   },
+   {
+    "question": "Kapag natatakot ka, anong pangako mula sa kuwentong ito ang maaari mong alalahanin?",
+    "answer": "Ang aral ng kabanatang ito: nangangako ang Diyos, “Kapag tumawid ka sa mga tubig, ako ay nasa tabi mo.” Kasama natin Siya sa buong daan, at ang Kaniyang Lungsod ay tahanan para sa lahat ng patuloy na nagtitiwala sa Kaniya."
+   }
+  ],
+  "word_count": 320
+ }
+}
+]

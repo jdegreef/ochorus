@@ -1,0 +1,26 @@
+{
+ "kind": "bio",
+ "slug": "william-j-seymour",
+ "language": "tl",
+ "job_issue": 12520,
+ "note": [
+  "Three recited phrases take OWB-tl's words: the prayer meeting's “power from on high” is Luke 24:49's “kapangyarihan mula sa itaas”; Seymour's “Make your wants known unto God” follows Philippians 4:6's “idulog ninyo sa Diyos ang inyong mga kahilingan”; and the Trinitarian baptismal formula is Matthew 28:19's “sa pangalan ng Ama at ng Anak at ng Banal na Espiritu” (OWB-tl says Banal na Espiritu where the KJV has Holy Ghost)."
+ ],
+ "references": [
+  {
+   "reference": "Luke 24:49",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Philippians 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 28:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}

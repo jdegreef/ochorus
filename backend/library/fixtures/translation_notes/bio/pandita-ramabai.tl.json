@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "pandita-ramabai",
+ "language": "tl",
+ "job_issue": 12527,
+ "note": [
+  "Ramabai's \"Prove Me now\" (Malachi 3:10, KJV) is quoted from OWB-tl: \"Subukin ninyo ako rito\". OWB keeps the divine pronoun lowercase (ako) inside the verse; quoted verbatim.",
+  "The \"Still Small Voice\" (an allusion to 1 Kings 19:12) is rendered \"Mahinang Tinig\", unquoted, echoing OWB-tl's \"mahinang tunog\"."
+ ],
+ "references": [
+  {
+   "reference": "Malachi 3:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "george-muller"
+  ],
+  "slug": "the-life-of-trust-children",
+  "language": "tl",
+  "title": "Ang Buhay ng Pagtitiwala (Para sa mga Bata)",
+  "subtitle": "",
+  "description": "Nag-alaga si George Müller ng libu-libong ulila sa England, at ginawa niya iyon nang walang hinihingan ng pera, pagkain, at tulong na kailangan niya kundi ang Diyos lamang — at nanalangin siya. Muling isinasalaysay ng edisyong ito para sa mga bata ang totoong kuwento ng kaniyang buhay sa maiikling kabanatang ginawa para basahin nang malakas: isang talata ng Biblia, isang kuwento ng panalanging sinagot ng Diyos, isang bagay na kahulugan nito para sa iyo, at isang maikling panalangin.",
+  "qa": [
+   {
+    "question": "Tungkol saan ang Ang Buhay ng Pagtitiwala (Para sa mga Bata)?",
+    "answer": "Ito ay bersiyon para sa mga bata ng sariling kuwento ng buhay ni George Müller. Nag-alaga si Müller ng libu-libong batang ulila sa England, at sa halip na humingi ng pera sa mga tao ay sa Diyos siya humingi — at paulit-ulit na nagbigay ang Diyos. Bawat maikling kabanata ay nagsasalaysay ng isang totoong kuwento ng panalanging sinagot ng Diyos."
+   },
+   {
+    "question": "Sino si George Müller?",
+    "answer": "Isang lalaking nabuhay sa England noong unang panahon at nagtayo ng mga tahanang nag-alaga ng libu-libong ulila — mga batang walang ina o ama. Nagpasiya siyang huwag kailanman humingi kaninuman kundi sa Diyos lamang ng kailangan ng mga bata, at isinulat niya kung paano sinagot ng Diyos ang kaniyang mga panalangin upang magtiwala rin sa Diyos ang iba."
+   },
+   {
+    "question": "Paano nakaayos ang bawat kabanata?",
+    "answer": "Maikli ang bawat kabanata at ginawa para basahin nang malakas. Nagsisimula ito sa isang talata ng Biblia, nagsasalaysay ng isang totoong kuwento mula sa buhay ni George Müller, nagpapakita ng isang simpleng bagay na kahulugan nito para sa iyo, at nagtatapos sa isang maikling panalangin."
+   },
+   {
+    "question": "Para kanino ang aklat na ito?",
+    "answer": "Para ito sa mga bata — para basahin nang malakas ng isang nakatatanda, o basahin nang mag-isa ng isang mas malaking bata. Mayroon ding mas buong talambuhay ni George Müller na siya mismo ang sumulat, ang The Life of Trust, para sa mas nakatatandang mambabasa."
+   },
+   {
+    "question": "Ano ang pangunahing itinuturo ng aklat?",
+    "answer": "Na dinirinig at sinasagot ng Diyos ang panalangin, at na maaasahan Siyang magbigay ng talagang kailangan natin. Ang buhay ni George Müller ay isang mahabang totoong kuwento ng paghingi ng tulong sa Diyos at panonood sa pagbibigay ng Diyos, upang matuto rin ang mga bata na magtiwala sa Kaniya."
+   },
+   {
+    "question": "Totoo ba ang mga kuwento?",
+    "answer": "Oo. Simple ang pagkakasalaysay ng mga ito para sa mga bata, pero galing ang mga ito sa sariling salaysay ni George Müller tungkol sa kaniyang buhay — ang totoong mga tahanan ng mga ulila na itinayo niya at ang totoong mga panalanging sinagot ng Diyos, na isinulat niya habang nangyayari ang mga ito."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Isang muling pagsasalaysay ng Ochorus para sa mga batang mambabasa ng The Life of Trust ni George Müller, na nasa pampublikong domain. Ang pagsasalaysay ay sariling amin, malayang basahin at ibahagi. Ang mga sipi ng Kasulatan sa edisyong ito ay mula sa Open Word Bible (OWB), Balanced na edisyon (pampublikong domain, CC0).",
+  "cover_url": "/covers/art/the-life-of-trust-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 22,
+  "is_published": true,
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "tl"
+  ],
+  "order": 1,
+  "title": "Ang Barya sa Sapatos",
+  "body_html": "<blockquote>“Ang bawat isa sa amin ay naligaw na gaya ng mga tupa.” — mula sa Isaias 53</blockquote> <p>Maniniwala ka bang ang lalaking nag-alaga sa libu-libong ulila ay isang magnanakaw noong bata pa siya? Totoo iyan. George Müller ang pangalan niya, at noong bata pa siya ay hindi talaga siya mabait.</p> <p>Mahilig si George kumuha ng perang hindi kaniya. Isang araw, gustong malaman ng kaniyang ama kung nagnanakaw nga si George. Kaya nagbilang siya ng pera, iniwan ito sa silid, at umalis, para makita kung may mawawala.</p> <p>Naiwang mag-isa si George kasama ng pera. At ano ang ginawa niya? Kumuha siya — at nagtago ng isang barya sa ilalim ng kaniyang paa, sa loob ng kaniyang sapatos! Pero pagbalik ng kaniyang ama at nagbilang ito, kulang na ang pera. Kinapkapan nila si George, at naroon nga ang barya, nakatago sa kaniyang sapatos.</p> <p>Hindi pa doon natapos si George. Habang lumalaki siya, nagsisinungaling siya at gumagastos ng perang wala naman siya, hanggang isang araw, noong labing-anim na taong gulang siya, ikinulong pa siya nang ilang panahon.</p> <p>Ngayon, bakit nagsisimula ang totoong kuwento niya sa lahat ng maling ginawa niya? Dahil iyon ang nagpapaganda sa lahat ng susunod. Hindi pa tapos ang Diyos kay George. Kaya ng Diyos na kunin ang isang batang nagsisinungaling at nagnanakaw at baguhin siya nang lubusan — at balang araw ay gamitin siya para tulungan ang mas maraming bata kaysa kayang bilangin ni George.</p> <p>Kaya kung nakagawa ka ng mga maling bagay, huwag mong isiping napakasama mo para sa Diyos. Walang ganoon. Gustong-gusto ng Diyos na baguhin ang mga puso.</p> <p><em>Mahal na Diyos, salamat po dahil kaya Mong baguhin ang sinuman, pati ako. Pakigawa Mo pong mabuti at malinis ang aking puso. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Saan itinago ng batang si George ang baryang kinuha niya sa kaniyang ama?",
+    "answer": "Itinago niya ito sa ilalim ng kaniyang paa, sa loob ng kaniyang sapatos. Nang bilangin ng kaniyang ama ang pera at kapkapan siya, doon natagpuan ang barya."
+   },
+   {
+    "question": "Bakit nagsisimula ang kuwento ni George sa lahat ng maling ginawa niya?",
+    "answer": "Dahil iyon ang nagpapaganda sa lahat ng susunod: hindi pa tapos ang Diyos kay George, at kaya ng Diyos na baguhin nang lubusan ang isang batang nagsisinungaling at nagnanakaw."
+   },
+   {
+    "question": "Naramdaman mo na bang napakakulit mo para mahalin ka ng Diyos? Ano ang sinasabi ng kuwento ni George tungkol diyan?",
+    "answer": "Ang aral ng kabanatang ito: walang sinumang napakasama para sa Diyos. Gustong-gusto ng Diyos na baguhin ang mga puso, at kaya Niyang gawing mabuti at malinis ang ating puso."
+   }
+  ],
+  "word_count": 285
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "tl"
+  ],
+  "order": 2,
+  "title": "Ang Bukas na Pinto",
+  "body_html": "<blockquote>“Malayo pa siya ay natanaw na siya ng kaniyang ama, at nahabag ito sa kaniya. Tumakbo ito upang salubungin siya.” — mula sa Lucas 15</blockquote> <p>Isang Sabado ng gabi, noong binata na si George, isinama siya ng kaniyang kaibigan sa isang bahay kung saan nagtitipon ang ilang Cristiano. Nahiya si George. Hindi pa siya nakapunta sa ganoong lugar kailanman.</p> <p>Sa loob, sama-samang binasa ng mga tao ang Biblia, at umawit sila, at pagkatapos ay may nangyaring hindi kailanman nalimutan ni George. Lumuhod ang isang lalaki para manalangin. Hindi pa nakakita si George ng sinumang lumuluhod para manalangin — ni minsan ay hindi pa siya nanalangin nang nakaluhod. Naantig nito ang kaibuturan ng kaniyang puso.</p> <p>Nakita ng mabait na may-ari ng bahay na parang hindi panatag si George. Kaya sinabi niya ang pinakamagandang bagay: “Pumarito ka hangga’t gusto mo. Bukas sa iyo ang aking bahay at ang aking puso.”</p> <p>Umuwi si George nang gabing iyon — at sa halip na makaramdam ng kahungkagan at pagkabalisa gaya ng dati, nahiga siya sa kaniyang kama nang payapa at masaya. May bagong-bagong nagsimula sa loob niya. Sinabi niya kalaunan na iyon ang naging pagbabago ng buong buhay niya. Iyon ang gabing umuwi si George sa Diyos.</p> <p>Ang Diyos ay gaya ng mabait na lalaking iyon sa pinto, pero higit na higit pang mabait. Gaano ka man kalayo napalayo sa Kaniya, bukas sa iyo ang Kaniyang puso. Hindi mo kailangang maging sapat na mabuti muna. Kailangan mo lang lumapit.</p> <p><em>Mahal na Diyos, salamat po dahil laging bukas sa akin ang puso Mo. Gusto kong lumapit sa Iyo. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang nakita ni George sa bahay ng mga Cristiano na hindi pa niya nakita kailanman?",
+    "answer": "Lumuhod ang isang lalaki para manalangin. Hindi pa nakakita si George ng sinumang lumuluhod para manalangin, at naantig nito ang kaibuturan ng kaniyang puso."
+   },
+   {
+    "question": "Anong mababait na salita ang sinabi ng may-ari ng bahay kay George?",
+    "answer": "Sinabi niya, “Pumarito ka hangga’t gusto mo. Bukas sa iyo ang aking bahay at ang aking puso.” Umuwi si George nang payapa at masaya."
+   },
+   {
+    "question": "Kailangan mo bang maging sapat na mabuti muna bago ka makalapit sa Diyos?",
+    "answer": "Ang aral ng kabanatang ito: ang Diyos ay gaya ng mabait na lalaking iyon sa pinto, pero higit pang mabait. Bukas sa iyo ang Kaniyang puso, at kailangan mo lang lumapit."
+   }
+  ],
+  "word_count": 263
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "tl"
+  ],
+  "order": 3,
+  "title": "Ipinanalangin Hanggang Mapaiyak ang Kaniyang mga Kaibigan",
+  "body_html": "<blockquote>“Ipanalangin ang isa't isa.” — mula sa Santiago 5</blockquote> <p>Ngayong napakasaya na ni George dahil kilala na niya ang Diyos, gusto niyang maging masaya rin ang kaniyang mga kaibigan. Kaya ikinuwento niya ang lahat ng ito sa dalawa sa kaniyang dating mga kaibigan.</p> <p>Pero nagkibit-balikat lang sila. “Hindi namin nararamdamang makasalanan kami,” sabi nila. “Hindi namin nararamdamang may nagawa kaming kailangang patawarin.”</p> <p>Ano ang magagawa ni George? Hindi niya sila mapipilit na makaunawa. Kaya ginawa niya ang tanging bagay na naisip niya — nanalangin siya. Doon mismo, lumuhod siya at hiniling sa Diyos na ipakita sa dalawa niyang kaibigan ang katotohanan tungkol sa sarili nilang puso. Pagkatapos ay pumasok siya sa kaniyang silid at patuloy na nanalangin para sa kanila.</p> <p>At nang bumalik si George — umiiyak na ang dalawa niyang kaibigan. Silang dalawa! Ginawa ng Diyos ang hindi kayang gawin ni George. Sinabi nila sa kaniya na alam na nila ngayong makasalanan sila, at na kailangan din nila ang Diyos.</p> <p>Natututuhan ni George ang isang bagay na gagamitin niya habambuhay: <strong>kapag hindi natin kayang baguhin ang isang bagay, maaari tayong manalangin, at kaya iyon ng Diyos.</strong></p> <p>May kakilala ka bang gusto mong makakilala sa Diyos — isang kaibigan, isang kapatid, isang kapamilya? Hindi mo kailangang piliting maniwala sila. Magagawa mo ang ginawa ni George. Maaari mo silang ipanalangin, at ipaubaya ang iba pa sa Diyos.</p> <p><em>Mahal na Diyos, pakitulungan Mo po ang mga taong mahal ko na makilala Ka. Hindi ko iyon kaya, pero kaya Mo. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang sinabi ng dalawang kaibigan ni George nang ikuwento niya sa kanila ang tungkol sa Diyos?",
+    "answer": "Nagkibit-balikat sila at sinabing hindi nila nararamdamang makasalanan sila o may nagawa silang kailangang patawarin."
+   },
+   {
+    "question": "Ano ang ginawa ni George nang hindi niya mapaunawa ang kaniyang mga kaibigan?",
+    "answer": "Lumuhod siya at ipinanalangin sila, at patuloy na nanalangin sa kaniyang silid. Pagbalik niya, umiiyak na ang dalawa niyang kaibigan at sinabing kailangan din nila ang Diyos."
+   },
+   {
+    "question": "May kakilala ka bang gusto mong makakilala sa Diyos? Ano ang magagawa natin para sa kanila?",
+    "answer": "Ang aral ng kabanatang ito: hindi natin kailangang pilitin ang sinuman na maniwala. Kapag hindi natin kayang baguhin ang isang bagay, maaari tayong manalangin, at kaya iyon ng Diyos."
+   }
+  ],
+  "word_count": 248
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "tl"
+  ],
+  "order": 4,
+  "title": "Wala Nang Sahod, Diyos Lamang",
+  "body_html": "<blockquote>“At pupunan ng aking Diyos ang bawat pangangailangan ninyo.” — mula sa Mga Taga-Filipos 4</blockquote> <p>Nang lumaki si George, naging mangangaral siya, at sinasahuran siya ng simbahan, gaya ng isang trabaho. Pero may kakaibang ideya si George. Nagpasiya siyang huwag nang tumanggap ng sahod kahit kailan!</p> <p>Sa halip, magtitiwala siya sa Diyos na magbibigay. Naglagay siya ng isang maliit na kahon sa dingding ng simbahan, para makapagbigay ang sinumang gustong magbigay — pero gumawa siya ng isang matibay na tuntunin: hinding-hindi siya hihingi ng pera sa kahit isang tao. Sa <em>Diyos</em> lamang siya hihingi. Kung may kailangan siya, sasabihin niya iyon sa Diyos, at wala nang iba.</p> <p>Medyo nakakatakot pakinggan, hindi ba? At hindi nagtagal ay nasubok ito. Halos wala nang pera si George at ang kaniyang asawa — ilang barya na lang. Kaya ginawa nila ang ipinangako nila: lumuhod sila at sinabi sa Diyos.</p> <p>Makalipas ang ilang oras, may babaeng dumating sa kanilang pinto at nagtanong, “Kailangan ba ninyo ng pera?” Binigyan niya sila — at heto ang kahanga-hangang bahagi. Sinabi niyang inilagay na ng Diyos sa puso niya na ibigay iyon dalawang linggo na ang nakararaan! Sinimulan na ng Diyos ang sagot bago pa man nanalangin si George. At hindi kailanman sinabi ni George sa babae na nangangailangan sila. Diyos lamang ang nakaaalam.</p> <p>Alam na alam ng Diyos ang kailangan mo bago mo pa man ito hingin sa Kaniya. Maaari mong sabihin sa Kaniya ang kahit ano, at magtiwalang aalagaan ka Niya.</p> <p><em>Mahal na Diyos, salamat po dahil alam Mo na ang kailangan ko. Tulungan Mo akong magtiwala sa Iyo at sabihin sa Iyo ang lahat. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang matibay na tuntunin ni George tungkol sa pera matapos siyang huminto sa pagtanggap ng sahod?",
+    "answer": "Hinding-hindi siya hihingi ng pera sa kahit isang tao. Sa Diyos lamang siya hihingi, at hindi niya sasabihin sa iba ang kaniyang mga pangangailangan."
+   },
+   {
+    "question": "Ano ang napakaganda tungkol sa babaeng dumating sa pinto na may dalang pera?",
+    "answer": "Sinabi niyang inilagay na ng Diyos sa puso niya na magbigay dalawang linggo na ang nakararaan, kaya sinimulan na ng Diyos ang sagot bago pa man nanalangin si George. Hindi kailanman sinabi ni George sa kaniya ang kanilang pangangailangan."
+   },
+   {
+    "question": "Anu-anong bagay ang maaari mong sabihin sa Diyos ngayong araw?",
+    "answer": "Ang aral ng kabanatang ito: alam na alam ng Diyos ang kailangan mo bago mo pa ito hingin. Maaari mong sabihin sa Kaniya ang kahit ano at magtiwalang aalagaan ka Niya."
+   }
+  ],
+  "word_count": 269
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "tl"
+  ],
+  "order": 5,
+  "title": "May Kumatok sa Pinto",
+  "body_html": "<blockquote>“Bigyan Mo kami ngayon ng tinapay na kailangan namin.” — mula sa Mateo 6</blockquote> <p>Isang Linggo, ilang sentimo na lang ang natitira kay George at sa kaniyang asawa. Halos sapat lang ang tinapay sa bahay para sa araw na iyon, at wala nang perang pambili pa para sa hapunan.</p> <p>Kaya nanalangin si George. Hindi magarbong panalangin ang dinasal niya. Napakasimple ng hiling niya sa Diyos: na padalhan sila ng tinapay para sa gabing iyon — totoong tinapay, para sa kanilang hapag, sa araw ding iyon.</p> <p>At heto ang nangyari. <strong>Habang nananalangin pa si George</strong> — bago pa man siya natapos — may kumatok sa pinto!</p> <p>Isang mahirap na babae ang nakatayo roon. Nagdala siya ng bahagi ng sarili niyang hapunan para ibahagi, at kaunting pera mula sa isa pang mahirap na kaibigan. At nang hapon ding iyon, bumalik siyang muli, at ngayon ay may dala siyang isang malaking tinapay.</p> <p>Narinig ng Diyos. Ang totoo, pinalakad na ng Diyos ang babaeng iyon dala ang tinapay bago pa natapos humiling si George. Paparating na ang sagot habang nakaluhod pa siya.</p> <p>Nang turuan tayo ni Jesus na manalangin, sinabi Niya sa atin na humingi ng “tinapay na kailangan namin” — ang mga bagay na kailangan natin sa araw-araw. Sineryoso iyon ni George, at inalagaan siya ng Diyos. Maaari mo ring hingin sa Diyos ang mga karaniwang bagay na kailangan mo. Mahalaga sa Kaniya ang lahat ng iyon, pati ang tinapay para sa hapunan.</p> <p><em>Mahal na Diyos, salamat po dahil mahalaga sa Iyo pati ang maliliit at pang-araw-araw na bagay. Pakibigay Mo po sa akin ang kailangan ko ngayong araw. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Anong simpleng bagay ang hiningi ni George sa Diyos noong Linggong iyon?",
+    "answer": "Hiniling niya sa Diyos na padalhan sila ng tinapay para sa gabing iyon, dahil halos sapat lang ang tinapay sa bahay para sa araw na iyon at wala nang perang pambili pa."
+   },
+   {
+    "question": "Ano ang nangyari habang nananalangin pa si George?",
+    "answer": "May kumatok sa pinto. Isang mahirap na babae ang nagdala ng bahagi ng sarili niyang hapunan at kaunting pera, at kalaunan ay bumalik siyang may dalang malaking tinapay."
+   },
+   {
+    "question": "Mahalaga ba sa Diyos ang mga karaniwang bagay gaya ng ating hapunan? Ano ang maaari mong hingin sa Kaniya?",
+    "answer": "Ang aral ng kabanatang ito: tinuruan tayo ni Jesus na humingi ng “tinapay na kailangan namin.” Mahalaga sa Diyos ang lahat ng iyon, pati ang tinapay para sa hapunan, kaya maaari nating hingin sa Kaniya ang mga pang-araw-araw na pangangailangan."
+   }
+  ],
+  "word_count": 267
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "tl"
+  ],
+  "order": 6,
+  "title": "Ibuka Mo Nang Malaki ang Iyong Bibig",
+  "body_html": "<blockquote>“Ibuka mo nang malaki ang iyong bibig, at pupunuin ko ito.” — mula sa Mga Awit 81</blockquote> <p>Isang araw, nabasa ni George ang tungkol sa isang lalaki noong unang panahon na nagtayo ng tahanan para sa mga ulila — mga batang walang ina o ama — sa pagtitiwala lamang sa Diyos. At nagsimulang lumago sa puso ni George ang isang malaking ideya. Paano kung <em>siya</em> rin ay magsimula ng tahanan para sa mga ulila?</p> <p>Nanalangin nang nanalangin si George tungkol dito. Hiniling pa nga niya sa Diyos na alisin ang ideya kung hindi ito galing sa Kaniya. Pagkatapos, habang binabasa ang kaniyang Biblia, natagpuan niya ang mga salitang ito: “Ibuka mo nang malaki ang iyong bibig, at pupunuin ko ito.” Para bang sinasabi ng Diyos, “Humingi ka sa Akin ng malalaking bagay, George. Kaya Kong gawin ang mga iyon.”</p> <p>Kaya humingi si George sa Diyos ng tatlong malalaking bagay: isang bahay para sa mga bata, isang malaking halaga ng pera, at mababait na taong mag-aalaga sa kanila.</p> <p>Pagkatapos ay naghintay siya para makita ang gagawin ng Diyos. Ang pinakaunang regalo ay isang shilling lamang — isang maliit na barya. Kinabukasan, may nagpadala ng isang malaking aparador. Pagkatapos ay may isang babaeng nag-alok na pumunta at tumulong. Pagkatapos ay may mag-asawang nag-alok na alagaan ang mga bata nang walang anumang bayad.</p> <p>Unti-unti, pinunan ng Diyos ang bawat pangangailangan. At isang araw ng tagsibol, binuksan ng tahanan ng mga ulila ang mga pinto nito — at labimpitong bata ang tumira roon!</p> <p>Hindi ginawa ni George ang lahat ng ito para magmukhang matalino. Ginawa niya ito para makita ng lahat, ng sarili nilang mga mata, na <strong>totoo ang Diyos, at dinirinig pa rin ng Diyos ang panalangin.</strong></p> <p><em>Mahal na Diyos, napakadakila Mo para sa anumang bagay. Tulungan Mo akong dalhin sa Iyo ang pinakamalalaki kong pag-asa, at ipagkatiwala ang mga iyon sa Iyo. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Anong malaking ideya ang lumago sa puso ni George matapos niyang mabasa ang tungkol sa isang lalaki noong unang panahon?",
+    "answer": "Ang magsimula ng tahanan para sa mga ulila, mga batang walang ina o ama, sa pagtitiwala lamang sa Diyos gaya ng lalaking iyon."
+   },
+   {
+    "question": "Anong tatlong malalaking bagay ang hiningi ni George sa Diyos?",
+    "answer": "Isang bahay para sa mga bata, isang malaking halaga ng pera, at mababait na taong mag-aalaga sa kanila. Unti-unting pinunan ng Diyos ang bawat pangangailangan, at labimpitong bata ang tumira roon."
+   },
+   {
+    "question": "Anong malaking pag-asa ang maaari mong dalhin sa Diyos?",
+    "answer": "Ang aral ng kabanatang ito: ang “Ibuka mo nang malaki ang iyong bibig, at pupunuin ko ito” ay nangangahulugang napakadakila ng Diyos para sa anumang bagay, kaya maaari nating dalhin sa Kaniya ang ating pinakamalalaking pag-asa at magtiwala sa Kaniya."
+   }
+  ],
+  "word_count": 311
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "tl"
+  ],
+  "order": 7,
+  "title": "Ang Dalagang Ibinigay ang Lahat",
+  "body_html": "<blockquote>“Iniibig ng Diyos ang nagbibigay nang masaya.” — mula sa 2 Mga Taga-Corinto 9</blockquote> <p>Isa sa pinakamagagandang regalong natanggap kailanman ng mga ulila ay galing sa isang mahirap na dalagang nananahi ng damit para mabuhay. Ilang sentimo lang ang kinikita niya bawat linggo, at ni minsan ay hindi siya nagreklamo.</p> <p>Pagkatapos, isang araw, nakatanggap siya ng sarili niyang pera — malaki-laking halaga. Ngayon, ano ang gagawin mo sa ganoong sorpresa? Bibili ng magagandang bagong damit? Itatago ang lahat para sa sarili mo?</p> <p>Heto ang ginawa niya. Una, binayaran niya ang ilang lumang utang. Pagkatapos ay nagbigay siya ng bahagi sa kaniyang ina. At pagkatapos ay nagdala siya ng malaking regalo — isandaang libra! — kay George, para sa mga ulila.</p> <p>Labis na nagulat si George kaya paulit-ulit niya itong tinanong, para matiyak na talagang gusto niyang magbigay nang ganoon kalaki. At sumagot siya ng mga salitang dapat tandaan: “Ibinigay ng Panginoong Jesus ang huling patak ng Kaniyang dugo para sa akin. Hindi ko ba dapat ibigay ito sa Kaniya?”</p> <p>At alam mo ba — inilihim niya ang lahat ng ito. Patuloy niyang isinuot ang dati niyang simple at lumang mga damit, at bumalik siya agad sa pananahi, nagtatrabaho nang masipag gaya ng dati, kahit tahimik siyang nagbibigay ng napakarami.</p> <p>Mahal niya si Jesus, kaya ang pagbibigay ay nagpasaya sa kaniya, hindi nagpalungkot. Hindi mo kailangang maging mayaman para maging isang mapagbigay. Kailangan mo lang ng pusong umiibig. Ano ang maaari mong ibigay — nang tahimik at masaya — sa isang nangangailangan?</p> <p><em>Mahal na Diyos, salamat po sa pagbibigay Mo sa akin kay Jesus. Gawin Mo akong masaya at lihim na mapagbigay, gaya ng mabait na babaeng iyon. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang ginawa ng dalagang nananahi ng damit sa perang natanggap niya?",
+    "answer": "Binayaran niya ang mga lumang utang, nagbigay ng bahagi sa kaniyang ina, at nagdala ng isandaang libra kay George para sa mga ulila."
+   },
+   {
+    "question": "Bakit niya sinabing gusto niyang magbigay nang ganoon kalaki?",
+    "answer": "Sinabi niya, “Ibinigay ng Panginoong Jesus ang huling patak ng Kaniyang dugo para sa akin. Hindi ko ba dapat ibigay ito sa Kaniya?” Mahal niya si Jesus, kaya ang pagbibigay ay nagpasaya sa kaniya."
+   },
+   {
+    "question": "Ano ang maaari mong ibigay, nang tahimik at masaya, sa isang nangangailangan?",
+    "answer": "Ang aral ng kabanatang ito: hindi mo kailangang maging mayaman para maging mapagbigay, kailangan mo lang ng pusong umiibig. Inilihim niya ang kaniyang pagbibigay at nagbigay siya nang masaya."
+   }
+  ],
+  "word_count": 278
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "tl"
+  ],
+  "order": 8,
+  "title": "Ang Regalo ng Panadero",
+  "body_html": "<blockquote>“Ang Diyos ay kumikilos bilang ama ng mga ulila.” — mula sa Mga Awit 68</blockquote> <p>Habang parami nang parami ang mga ulilang tumitira kay George, parami rin nang parami ang mga bibig na kailangang pakainin. At kung minsan ay muntik nang maubos ang pagkain.</p> <p>Isang umaga ay kasinghirap ng alinmang umaga. Pagkain lamang para sa araw na iyon ang natitira. Dalawang maliit na barya na lang ang hawak ng mabait na babaeng nagluluto para sa mga batang lalaki, at nakatayo siya roon na nag-iisip: ibibili ba niya ang mga ito ng tinapay, o ng karne? Hindi sapat para sa dalawa.</p> <p>At noon mismo — tok, tok — dumating ang panadero sa pinto. Pero hindi siya dumating para magpabayad. Dumating siya para <em>magbigay.</em> Nag-iwan siya ng tatlong malalaking sariwang tinapay bilang regalo, nang ganoon lang!</p> <p>May napansin si George nang balikan niya ang lahat ng araw na iyon. Isinulat niya ito para hindi niya malimutan: <strong>laging dumarating ang tulong bago pa magkaroon ng tunay na gutom.</strong> Ni minsan ay hindi hinayaan ng Diyos na talagang magkulang ang mga bata. Hindi Siya kailanman nahuli.</p> <p>Tinatawag ng Biblia ang Diyos na “ama ng mga ulila” — ibig sabihin, ang Diyos ay gaya ng isang mabuti at mapagmahal na tatay sa mga batang walang tatay. Walang sariling ama ang mga ulilang iyon. Pero nasa kanila ang pinakamabuting Ama sa lahat, na nagbabantay sa bawat kainan.</p> <p>Ang Diyos ay mabuting Ama rin sa iyo. Nakikita Niya ang kailangan mo, at hindi Siya kailanman nahuhuli.</p> <p><em>Mahal na Diyos, salamat po dahil Ikaw ay mapagmahal na Ama na hindi kailanman nakalilimot sa akin. Tulungan Mo akong magtiwala na lagi Kang dumarating sa tamang oras. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit nag-alala ang tagapagluto noong umagang iyon?",
+    "answer": "Pagkain lamang para sa araw na iyon ang natitira, at dalawang maliit na barya na lang ang hawak niya. Nag-iisip siya kung tinapay o karne ang bibilhin, dahil hindi sapat para sa dalawa."
+   },
+   {
+    "question": "Ano ang dinala ng panadero, at bakit iyon nakagugulat?",
+    "answer": "Hindi siya dumating para magpabayad kundi para magbigay. Nag-iwan siya ng tatlong malalaking sariwang tinapay bilang regalo."
+   },
+   {
+    "question": "Ano ang ibig sabihin na ang Diyos ay “ama ng mga ulila”? Paano Siya naging Ama sa iyo?",
+    "answer": "Ang aral ng kabanatang ito: ang Diyos ay gaya ng isang mabuti at mapagmahal na tatay. Nakikita Niya ang kailangan mo, hindi ka Niya kailanman nalilimutan, at hindi Siya kailanman nahuhuli."
+   }
+  ],
+  "word_count": 278
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "tl"
+  ],
+  "order": 9,
+  "title": "Tatlong Sako ng Patatas",
+  "body_html": "<blockquote>“Sasagutin ko sila bago pa sila tumawag.” — mula sa Isaias 65</blockquote> <p>Dumating ang isa pang umaga na halos wala nang laman ang bahay, at malaki-laking pera ang kailangan para pakainin ang lahat ng bata. Kaya ginawa ni George ang lagi niyang ginagawa. Pumunta siya para manalangin.</p> <p>At habang nananalangin pa siya — mga alas-diyes noon ng umaga — may lalaking dumating sa pinto na may dalang mensahe. May isang ginang na nag-utos na ipadala ang <strong>tatlong buong sako ng patatas</strong> sa mga tahanan ng mga ulila!</p> <p>Tatlong malalaking sako ng patatas, na dumating sa mismong tamang sandali. Sinabi ni George na hindi na sana sila darating sa mas magandang oras pa.</p> <p>Paulit-ulit na nangyari ang ganoong bagay. Minsan, may nakasalubong si George na lalaki sa kalye na nagbigay sa kaniya ng pera para sa mga ulila — at napagtanto ni George na kung kalahating minuto lang siyang nahuli sa pagdaan, hindi na sana niya ito naabutan! Pero hindi siya nahuli nang kalahating minuto. Inayos ng Diyos nang perpekto ang oras.</p> <p>Hindi ba kahanga-hanga iyon? Hindi lang ipinadadala ng Diyos ang kailangan natin. Ipinadadala Niya ito sa mismong tamang minuto — kung minsan ay habang nananalangin pa tayo, kung minsan ay bago tayo dumaan. Hindi Siya kailanman nagmamadali, at hindi Siya kailanman nahuhuli.</p> <p>Walang bagay na napakaliit para ayusin ng Diyos. Mahalaga sa Kaniya ang mga detalye ng iyong araw, hanggang sa bawat minuto.</p> <p><em>Mahal na Diyos, salamat po dahil alam Mo ang tamang panahon para sa lahat ng bagay. Tulungan Mo akong maghintay sa Iyo at huwag mag-alala. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang dumating sa pinto habang nananalangin si George nang mga alas-diyes?",
+    "answer": "Isang mensahe na may isang ginang na nag-utos na ipadala ang tatlong buong sako ng patatas sa mga tahanan ng mga ulila, sa mismong tamang sandali."
+   },
+   {
+    "question": "Ano ang nangyari nang may makasalubong si George na lalaki sa kalye?",
+    "answer": "Binigyan siya ng lalaki ng pera para sa mga ulila. Kung kalahating minuto lang nahuli si George sa pagdaan, hindi na sana niya ito naabutan."
+   },
+   {
+    "question": "May bagay bang napakaliit para asikasuhin ng Diyos? Ano ang maaari na nating hindi alalahanin?",
+    "answer": "Ang aral ng kabanatang ito: ipinadadala ng Diyos ang kailangan natin sa mismong tamang minuto. Walang napakaliit para sa Kaniya, kaya maaari tayong maghintay sa Kaniya at huwag mag-alala."
+   }
+  ],
+  "word_count": 260
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "tl"
+  ],
+  "order": 10,
+  "title": "Gatas para sa Almusal",
+  "body_html": "<blockquote>“Ang mga naghahanap sa PANGINOON ay hindi kailanman mawawalan ng anumang mabuti.” — mula sa Mga Awit 34</blockquote> <p>Tuwing umaga ay pareho ang masayang almusal ng mga ulila: mainit na lugaw na oatmeal na may gatas. Pero may bayad ang gatas — at isang gabi ay halos wala na.</p> <p>Darating nang maaga ang magagatas kinabukasan, bago mag-alas-otso, at wala nang perang pambayad sa kaniya at walang gatas para sa lugaw ng mga bata. Ano ang magagawa?</p> <p>Kaya nang gabing iyon, nang alas-sais, sama-samang lumuhod si George at ang dalawang katulong at hiniling sa Diyos na ipadala ang kailangan bago mag-umaga.</p> <p><strong>Kakatayo pa lang nila mula sa pagkakaluhod</strong> nang may dumating na liham. Sa loob ay may regalo para sa mga ulila! May isinulat pang kahanga-hanga ang mabait na taong nagpadala nito: “Gustong-gusto kong ipadala ang maliliit na regalong ito. Madalas ay dumarating ang mga ito sa mismong tamang oras.”</p> <p>Wala siyang kaalam-alam tungkol sa gatas, o sa umaga, o sa walang-lamang pitaka. Pero alam ng Diyos. At naipadala na Niya ang liham nito, kaya dumating ito sa mismong gabing kailangan iyon — sa tamang oras para sa gatas kinaumagahan.</p> <p>Gustong-gusto ng Diyos na sagutin ang ganoong mga panalangin: isang panalangin sa gabi, na sinagot bago pa sumikat ang araw. Kapag hinahanap mo ang Diyos at nagtitiwala ka sa Kaniya, hindi ka mawawalan ng mabubuting bagay na talagang kailangan mo.</p> <p><em>Mahal na Diyos, salamat po dahil sinasagot Mo ang mga panalangin, kahit bago pa dumating ang umaga. Ipagkakatiwala ko sa Iyo ang bukas. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit kinailangang manalangin ni George at ng kaniyang mga katulong nang gabing iyon?",
+    "answer": "Halos wala nang gatas, at darating nang maaga ang magagatas kinabukasan nang walang perang pambayad sa kaniya para sa lugaw ng mga bata."
+   },
+   {
+    "question": "Ano ang dumating pagkatayo nila mula sa pagkakaluhod?",
+    "answer": "Isang liham na may regalo para sa mga ulila. Isinulat ng nagpadala, “Gustong-gusto kong ipadala ang maliliit na regalong ito. Madalas ay dumarating ang mga ito sa mismong tamang oras.”"
+   },
+   {
+    "question": "Ano ang maaari mong ipagkatiwala sa Diyos ngayong gabi, bago dumating ang umaga?",
+    "answer": "Ang aral ng kabanatang ito: gustong-gusto ng Diyos na sagutin ang mga panalangin, kahit bago pa sumikat ang araw. Ang mga naghahanap sa Kaniya ay hindi mawawalan ng mabubuting bagay na talagang kailangan nila."
+   }
+  ],
+  "word_count": 253
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "tl"
+  ],
+  "order": 11,
+  "title": "Ang Bangkong Hindi Kailanman Babagsak",
+  "body_html": "<blockquote>“Mag-ipon kayo ng mga kayamanan para sa inyong sarili sa langit.” — mula sa Mateo 6</blockquote> <p>Isang araw, may ilang bisitang dumating para libutin ang tahanan ng mga batang lalaking ulila. Namangha sila sa husay ng pag-aalaga sa mga bata. Pero medyo naguluhan din sila.</p> <p>“Siyempre,” sabi ng isang ginang, “hindi ninyo mapatatakbo ang lahat ng ito nang walang malaking ipon ng pera sa bangko. Tiyak na may malaki kayong pondo.”</p> <p>At tinanong ng isang ginoo ang babaeng namamahala sa tahanan, “May malaki ba kayong naitabing pera?”</p> <p>Ngayon, ang totoo ay halos wala talagang pera noong panahong iyon. Pero pakinggan ang magandang sagot na ibinigay niya: “Ang pera namin ay nakatago sa isang bangkong hindi kailanman babagsak.”</p> <p>Ano ang ibig niyang sabihin? Ang ibig niyang sabihin ay <strong>ang Diyos mismo.</strong> Maaaring maubusan ang mga karaniwang bangko. Pero hindi kailanman nauubusan ang Diyos, at hindi kailanman binibigo ng Diyos ang Kaniyang bayan. Siya ang kanilang bangko — ang nag-iisang bangko sa buong mundo na hinding-hindi kailanman babagsak.</p> <p>Labis na naantig ang ginang kaya napaluha siya. At pag-alis ng mga bisita, nagbigay ang ginoo ng limang libra — na dumating sa mismong sandaling wala nang kahit isang sentimo si George.</p> <p>Maaari mo ring itago ang iyong kayamanan sa ligtas na lugar ding iyon. Maaaring mawala o magastos ang pera, pero ang mabubuting bagay na ginagawa mo para sa Diyos, at ang pagtitiwala mo sa Kaniya, ay nakaimbak sa lugar na walang anumang makasisira.</p> <p><em>Mahal na Diyos, hindi Ka kailanman nauubusan at hindi Ka kailanman nabibigo. Tulungan Mo akong itagong ligtas sa Iyo ang aking kayamanan. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang akala ng mga bisita na tiyak na mayroon ang tahanan ng mga ulila?",
+    "answer": "Akala nila ay tiyak na may malaking ipon itong pera sa bangko, isang malaking pondo."
+   },
+   {
+    "question": "Ano ang ibig sabihin ng babae sa “isang bangkong hindi kailanman babagsak”?",
+    "answer": "Ang ibig niyang sabihin ay ang Diyos mismo. Maaaring maubusan ang mga karaniwang bangko, pero hindi kailanman nauubusan ang Diyos at hindi Niya kailanman binibigo ang Kaniyang bayan."
+   },
+   {
+    "question": "Anu-ano ang ilang kayamanang hindi kailanman mawawala?",
+    "answer": "Ang aral ng kabanatang ito: maaaring mawala o magastos ang pera, pero ang mabubuting bagay na ginagawa mo para sa Diyos at ang pagtitiwala mo sa Kaniya ay nakaimbak sa lugar na walang makasisira."
+   }
+  ],
+  "word_count": 264
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-life-of-trust-children",
+   "tl"
+  ],
+  "order": 12,
+  "title": "Isang Bahay sa Burol, Itinayo sa Pamamagitan ng Panalangin",
+  "body_html": "<blockquote>“Hayaan ninyong tapusin ng pagtitiyaga ang gawain nito.” — mula sa Santiago 1</blockquote> <p>Napakapuno at napakaabala na ng mga tahanan ng mga ulila kaya nagpasiya si George na gumawa ng isang napakalaking bagay: magtayo ng isang napakalaking bahay sa probinsiya, sapat ang laki para sa <em>tatlong daang</em> bata. At babayaran niya ang lahat ng ito sa paraang lagi niyang ginagawa — sa pananalangin lamang.</p> <p>Napakalaking halaga ang kailangan para sa isang napakalaking bahay. Kaya nagsimulang manalangin si George para dito, araw-araw. At sa ikatatlumpu’t anim na araw ng pananalangin, dumating ang isang regalong isang libong libra! Napakalaking halaga iyon — pero kasing-panatag ni George na para bang isang maliit na barya lang ang iniabot sa kaniya, dahil sa ngayon ay talagang inaasahan na niyang sasagot ang Diyos.</p> <p>Pagkatapos, isang lalaking gumagawa ng plano ng gusali — isang taong hindi pa nakikilala ni George kailanman — ang nag-alok na idisenyo ang buong bahay at bantayan ang pagtatayo nang libre!</p> <p>Sunod na kailangan ni George ang lupa. Nabalitaan niya ang isang magandang bukid sa isang burol na tinatawag na Ashley Down. Pero noong unang gabi, hindi matagpuan kahit saan ang may-ari. Hindi nainis si George; nadama niyang may dahilan ang Diyos. At tama siya. Nang gabi ring iyon, nagising ang may-ari nang alas-tres ng madaling-araw at hindi na makatulog muli — puno ang isip niya ng bukid na iyon. Nagpasiya siyang kung gusto iyon ni George, ipagbibili niya iyon — at sa halagang mas mababa nang malaki kaysa sa balak niyang singilin!</p> <p>Kaya binili ni George ang malaking bukid, at nang magtagal ay nakatayo na sa burol na iyon ang malalaking bahay, puno ng daan-daan at daan-daang masaya at busog na mga ulila — bawat laryo nito ay itinayo sa pamamagitan ng panalangin.</p> <p>Kayang gawin ng Diyos ang higit pa sa anumang pinapangarap natin. Patuloy na manalangin, patuloy na maghintay, at panoorin ang kaya Niyang itayo.</p> <p><em>Mahal na Diyos, kaya Mong gawin ang napakalalaking bagay. Turuan Mo akong patuloy na manalangin at maghintay sa Iyo nang may pagtitiyaga. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Paano binalak ni George na bayaran ang malaking bahay para sa tatlong daang bata?",
+    "answer": "Sa paraang lagi niyang ginagawa, sa pananalangin lamang. Sa ikatatlumpu’t anim na araw ng pananalangin, dumating ang isang regalong isang libong libra."
+   },
+   {
+    "question": "Bakit nagpasiya ang may-ari ng bukid sa Ashley Down na ipagbili ito?",
+    "answer": "Nagising siya nang alas-tres ng madaling-araw na puno ang isip ng bukid na iyon, at nagpasiyang ipagbili ito kay George sa halagang mas mababa nang malaki kaysa sa binalak niya."
+   },
+   {
+    "question": "Ano ang isang bagay na maaari nating patuloy na ipanalangin, kahit kailangan nating maghintay?",
+    "answer": "Ang aral ng kabanatang ito: kayang gawin ng Diyos ang higit pa sa anumang pinapangarap natin. Patuloy na manalangin, maghintay nang may pagtitiyaga, at panoorin ang kaya Niyang itayo."
+   }
+  ],
+  "word_count": 337
+ }
+}
+]
