@@ -150,7 +150,7 @@
 				<span>{cta}</span>
 				<Icon name="chevron-right" size={16} class="signup-arrow" mirror={false} />
 			</a>
-			{#if auth.enabled}
+			{#if auth.enabled && auth.googleEnabled}
 				<button type="button" class="btn btn-ghost signup-google" onclick={google} disabled={busy}>
 					<GoogleMark />
 					{t('login.google')}

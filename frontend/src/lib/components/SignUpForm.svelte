@@ -86,11 +86,10 @@
 		if (!started) signupStarted();
 		started = true;
 		const err = await auth.signInWithGoogle(returnTo);
-		// On success the browser navigates to Google; only reachable on error.
-		if (err) {
-			error = t(authErrorKey(err));
-			busy = false;
-		}
+		// On the website success navigates to Google; in the app the session
+		// arrives and the page moves on (null too for a closed Google sheet).
+		busy = false;
+		if (err) error = t(authErrorKey(err));
 	}
 </script>
 
