@@ -24783,6 +24783,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"hi/2-corinthians": {
+			"ground": "d0f80d4420fb994f4141718a2aded6348d0780b2a9fc688d0443dacb1718f7d8",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/a-call-to-the-unconverted": {
 			"ground": "65532503a7ddcbe01ea86add88eb52fe9b484083935de8d12bd2501b0ac5bbf2",
 			"style": "press",
