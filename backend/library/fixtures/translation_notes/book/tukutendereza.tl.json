@@ -1,0 +1,71 @@
+{
+ "kind": "book",
+ "slug": "tukutendereza",
+ "language": "tl",
+ "job_issue": 12377,
+ "references": [
+  {
+   "reference": "1 John 1:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "why": "Quoted in full from OWB (ch. 2 and 14) and its second half in ch. 13; the English quotes the KJV."
+  },
+  {
+   "reference": "Ephesians 5:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "why": "Only the clause “hayaan ninyong puspusin kayo ng Espiritu” is quoted, verbatim."
+  },
+  {
+   "reference": "Galatians 3:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Ephesians 5:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "why": "The quoted words inside the verse (OWB sets them in straight quotes) are given verbatim."
+  },
+  {
+   "reference": "Romans 1:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "why": "OWB has “the Gospel” without the KJV’s “of Christ”; the comment on “everyone” follows OWB’s “bawat”."
+  },
+  {
+   "reference": "James 5:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "why": "Quoted to “gumaling”, opening with OWB’s “Kaya”; the emphasis “sa isa’t isa” follows OWB."
+  },
+  {
+   "reference": "Philippians 1:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 5:44",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "why": "OWB has the short text (love your enemies, pray for those who persecute you), not the KJV’s four clauses the English quotes."
+  },
+  {
+   "reference": "Revelation 12:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 Timothy 4:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "why": "First clause only."
+  },
+  {
+   "reference": "John 1:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "why": "The clause from “narito ang Kordero ng Diyos” is quoted verbatim."
+  }
+ ]
+}

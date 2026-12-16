@@ -60926,6 +60926,40 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/pilgrims-progress-children": {
+			"ground": "07d9f1f80f316c2a3830d3bbe1b71f0105436912e0883170f0a3db5fe0673765",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1.1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[177, 102, 423, 131]
+				],
+				"title": [
+					[89, 283, 511, 358],
+					[99, 345, 501, 420]
+				],
+				"edition": [
+					[150, 423, 450, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
+		},
 		"tl/pilgrims-progress-teens": {
 			"ground": "2b6a2d80c681bc4d98f9f9bdd78ceaff56aa01f3358ecf6ff60150566ad59c9a",
 			"style": "press",
@@ -60973,6 +61007,74 @@
 			"middle": [
 				290,
 				504
+			]
+		},
+		"tl/the-life-of-trust-children": {
+			"ground": "b6daafcdefad53b3631921c73d50a289b3d4fbd1070475f87ef25d0062b6ba79",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.35,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[155, 102, 445, 131]
+				],
+				"title": [
+					[164, 283, 436, 358],
+					[122, 345, 478, 420]
+				],
+				"edition": [
+					[150, 423, 450, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
+		},
+		"tl/tukutendereza": {
+			"ground": "fc2f31ee80267b16539f6b30e0df317438ea76484320b9527380924ed0ac7cc7",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.3,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[72, 300, 528, 376]
+				],
+				"subtitle": [
+					[161, 434, 439, 462],
+					[130, 462, 470, 490]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				305,
+				490
 			]
 		},
 		"to-autolycus": {
