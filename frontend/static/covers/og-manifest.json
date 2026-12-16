@@ -40202,6 +40202,21 @@
 				557
 			]
 		},
+		"ko/malachi": {
+			"ground": "31aa3aaacfca83a65f1e019873e95f3ecc19b11c0ab2077195388cd470fb72c2",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1c5998f54f1b066d0e61a9ef848a701ae40b1b0beb0a1cdb28e577febd2b4e3c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/mary-slessor-a-life-children": {
 			"ground": "b40dfecfc8636bff75e7aa08613f9b529284e2c07a485f1fa8bffa75311d98fc",
 			"style": "young",
