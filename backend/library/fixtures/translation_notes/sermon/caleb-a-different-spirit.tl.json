@@ -1,0 +1,120 @@
+{
+ "kind": "sermon",
+ "slug": "caleb-a-different-spirit",
+ "language": "tl",
+ "job_issue": 12461,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Philippians 2:1-11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1,
+   "why": "The reading is quoted from OWB; the reader's aside after verse 8 (“going to the lowest for us”) is kept between dashes as his own words."
+  },
+  {
+   "reference": "Philippians 2:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Exodus 14:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 7
+  },
+  {
+   "reference": "Numbers 14:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "Numbers 14:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 16,
+   "why": "Evans gives Numbers 14:23-24 in his own paraphrase (“Because they do not trust me…”); his framing is kept around OWB's wording of verse 24."
+  },
+  {
+   "reference": "Numbers 14:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 16
+  },
+  {
+   "reference": "Joshua 14:6-14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27,
+   "why": "Evans reads the KJV with spoken asides (“forty years ago”, “the giants were there”); the reading is given verbatim from OWB, which names the Anakim (“mga Anakita”)."
+  },
+  {
+   "reference": "Joshua 14:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "1 Timothy 4:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 28
+  },
+  {
+   "reference": "Ephesians 5:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 38
+  },
+  {
+   "reference": "Matthew 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 41
+  },
+  {
+   "reference": "Psalm 103:5",
+   "status": "self_rendered",
+   "block_index": 57,
+   "why": "Re-personed allusion; OWB: “upang ikaw ay muling bumata gaya ng agila”."
+  },
+  {
+   "reference": "Isaiah 40:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 57
+  },
+  {
+   "reference": "John 15:4",
+   "status": "self_rendered",
+   "block_index": 58,
+   "why": "Recast as a condition, as Evans gives it; OWB: “Manatili kayo sa akin, at mananatili ako sa inyo”."
+  },
+  {
+   "reference": "John 1:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 52
+  },
+  {
+   "reference": "John 1:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 52
+  },
+  {
+   "reference": "Hebrews 4:11",
+   "status": "self_rendered",
+   "block_index": 73,
+   "why": "Evans says he paraphrases Hebrews 4; OWB: “pagsikapan nating mabuti na makapasok sa kapahingahang iyon”."
+  },
+  {
+   "reference": "Matthew 16:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 75
+  }
+ ]
+}
