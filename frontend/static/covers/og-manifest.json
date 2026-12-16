@@ -64324,6 +64324,21 @@
 				497
 			]
 		},
+		"tl/pilgrims-progress": {
+			"ground": "4e1db4308eb41e6ccf41c1f5dd6a0f758a6c702328cb84ea41b37b4b26115bd4",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.03,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/pilgrims-progress-children": {
 			"ground": "07d9f1f80f316c2a3830d3bbe1b71f0105436912e0883170f0a3db5fe0673765",
 			"style": "young",
