@@ -13,9 +13,13 @@ fixture model; translations ship as files, upserted by
   renders these via CSS keyed on the `.prayer` / `.prayer.answered` classes —
   dropping the classes loses the styling; keep the `<aside>` element too, to
   match the `write-biography` markup and the shipped en/es/lg/sw bios).
-- Deliver two files under `backend/library/migrations/data/author_bios_<lang>/`:
+- Deliver three files under `backend/library/migrations/data/author_bios_<lang>/`:
   write the translated long-form HTML to `<slug>.html` and the translated short
-  bio (plain text, one paragraph) to `<slug>.short.txt`. One file per author
+  bio (plain text, one paragraph) to `<slug>.short.txt`, plus the translated
+  reader Q&A (`Author.faq`) to `<slug>.faq.json`: a JSON array of `{"q","a"}`
+  plain-text pairs, same count and order as the English, `ensure_ascii=False,
+  indent=2` (`seed_author_translations` reads it; nearly every shipped bio has
+  one). Check `wc -c` on the short bio: an empty one ships silently. One file per author
   per field — parallel bio jobs cannot collide. No new migration, no fixture.
   (Never touch a `short.json`: the two that remain are empty migration inputs.)
 - `seed_author_translations` creates/updates an `AuthorTranslation`
