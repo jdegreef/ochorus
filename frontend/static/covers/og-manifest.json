@@ -65277,6 +65277,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"uk/2-thessalonians": {
+			"ground": "4a1bf0dfb169c8b5b21ada5656b4203f1b06e1849dc1d080b566c303b6fc8ae9",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/a-call-to-the-unconverted": {
 			"ground": "5d39b8b2a0b17c7d8b93ddd23f3a675687a377cab1a8331e4385b3bee767759c",
 			"style": "press",
