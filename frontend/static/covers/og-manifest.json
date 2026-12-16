@@ -65309,6 +65309,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"uk/1-peter": {
+			"ground": "7ba2c97975753f89a8e4b803a511d72bb3ae425fa1edfed3b82f030638ea2332",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/1-thessalonians": {
 			"ground": "0266314f365acbd5ac06f8641b3328059d52160d3d7e3db6585732b39ab41acb",
 			"style": "devotional",
