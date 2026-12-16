@@ -32679,6 +32679,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ja/1-kings": {
+			"ground": "5e446c392984f72e82051eee83e97e2b9bc7b5b12ebac9bf829d5fa61ab058e0",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d12bb80f37089b668867829b40e471052117ec47d200ea2e3ebfe501d2d572f1",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/1-peter": {
 			"ground": "bfa87f348b53bbdb77da987540465f7f969c1b7674ebc0ad4a4f601b8c050088",
 			"style": "devotional",
