@@ -39508,6 +39508,21 @@
 				485
 			]
 		},
+		"ko/joshua": {
+			"ground": "a3cd4f8adead86af3b709183f84d28fc8d4e20bc5fd101e7e49457296e2ef908",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "963ff2ff96947c46a6a4f861a55cf01c49fb6270ca0ed751402c5aa1628e74ba",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/jude": {
 			"ground": "2ad9ee452c33bec89efa5d617e632e2422e0928d00849ce950fde20fa811b9de",
 			"style": "devotional",
