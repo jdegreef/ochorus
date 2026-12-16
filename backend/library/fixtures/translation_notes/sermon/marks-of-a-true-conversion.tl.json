@@ -1,0 +1,245 @@
+{
+ "kind": "sermon",
+ "slug": "marks-of-a-true-conversion",
+ "language": "tl",
+ "job_issue": 12411,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Matthew 18:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "OWB-tl reads \"magbabago\" (change) where Whitefield's KJV has \"be converted\"; OWB quoted each time the text recurs, and his own talk of conversion kept as \"pagbabalik-loob\" in his prose"
+  },
+  {
+   "reference": "Hebrews 9:27",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "allusion woven into Whitefield's sentence"
+  },
+  {
+   "reference": "Matthew 7:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Psalm 73:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1,
+   "why": "OWB-tl reads \"they die without pain\" where Whitefield's KJV has \"no bands in their death\"; OWB followed"
+  },
+  {
+   "reference": "Matthew 25:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "John 3:3-5",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "Whitefield fuses John 3:3 and 3:5 in indirect speech, glossing \"again\" with \"from above\"; built from OWB-tl's wording of both verses"
+  },
+  {
+   "reference": "Matthew 18:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "Psalm 51:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8,
+   "why": "apostrophe in \"ako'y\" set as a curly apostrophe"
+  },
+  {
+   "reference": "Jeremiah 17:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "Romans 3:10-12",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "Whitefield's own expanded paraphrase with his glosses; ends on OWB's \"wala kahit isa\""
+  },
+  {
+   "reference": "Revelation 3:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Revelation 3:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Romans 8:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11,
+   "why": "Whitefield's parenthetical gloss (\"they only are\") set after the quotation"
+  },
+  {
+   "reference": "1 John 2:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "Luke 12:32",
+   "status": "self_rendered",
+   "block_index": 12,
+   "why": "allusion"
+  },
+  {
+   "reference": "Ephesians 3:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12,
+   "why": "OWB-tl reads \"to bring to the Gentiles the Good News of the riches of Christ, riches no one can ever fully fathom\" for the KJV's \"preach... the unsearchable riches of Christ\"; OWB followed"
+  },
+  {
+   "reference": "John 1:47",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "John 1:47",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 10:16",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "allusion"
+  },
+  {
+   "reference": "Psalm 139:23",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "Whitefield's prayer built on the verse"
+  },
+  {
+   "reference": "Psalm 73:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14,
+   "why": "Whitefield extends the question in his own words"
+  },
+  {
+   "reference": "1 Peter 2:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15,
+   "why": "OWB-tl's \"tungo sa kaligtasan\" (unto salvation) is not in Whitefield's KJV and is left out of the clause quoted"
+  },
+  {
+   "reference": "2 Peter 3:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "Philippians 3:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "Psalm 103:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 16,
+   "why": "OWB-tl reads \"has compassion ... loves tenderly\" for the KJV's \"pitieth\"; OWB followed"
+  },
+  {
+   "reference": "Romans 8:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 16
+  },
+  {
+   "reference": "Hebrews 12:7-8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 17
+  },
+  {
+   "reference": "Isaiah 63:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 17
+  },
+  {
+   "reference": "Isaiah 43:2",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "echo in the words Whitefield gives to God at the bush"
+  },
+  {
+   "reference": "Hebrews 10:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 18
+  },
+  {
+   "reference": "1 John 4:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 19
+  },
+  {
+   "reference": "Genesis 45:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 19
+  },
+  {
+   "reference": "Matthew 7:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Mark 9:48",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Jeremiah 31:18",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "allusion in the sinner's prayer"
+  },
+  {
+   "reference": "Jeremiah 9:1",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "adapted to Whitefield's own lament; OWB-tl wording kept where it fits"
+  },
+  {
+   "reference": "Job 33:24",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "allusion, set in God's voice"
+  },
+  {
+   "reference": "John 14:6",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "allusion"
+  }
+ ]
+}
