@@ -1,0 +1,721 @@
+{
+ "why": "English QA of Our Daily Walk, settling the 'Found, not fixed here' list of the Vietnamese translation (PR #11118) where the Swahili drop-in (sw-10789) had not already: stray and mismatched quote marks, OCR misreadings (east/cast, deriver/deliver, fight/right, Wilt/Will, name/home at Craigenputtock, clap/clasp and He/Ah in Thompson's Hound of Heaven, solarium/solatium, tittle/little), garbled 'from. X)' citations, web-page residue from the online source ('-see in depth discussion', '(see in Christ ...)', and the two glosses written against OCR errors), Sidney/Sydney Smith, unmarked elisions in four epigraphs, citations that miss the verse quoted (Ps 116:12-14, 1Th 5:16-18, Mt 4:22, Eph 5:14, Ro 13:12, Ro 1:14), and May 15's title/epigraph and three PRAYER headings set without the <b> every other day has. The English pairs come first; the language-scoped pairs after them carry the same citation, residue, gloss, name and bold repairs into each edition that reproduced them (es also fixes its own Efesios 2:19 for 2:12 in the same block).",
+ "replacements": [
+  [
+   "call them brethren.'— Heb 2:10, 11",
+   "call them brethren.”— Heb 2:10, 11"
+  ],
+  [
+   "strike for liberty “Ye have died",
+   "strike for liberty. “Ye have died"
+  ],
+  [
+   "is one Spirit. Jesus is the Mediator",
+   "is one Spirit.” Jesus is the Mediator"
+  ],
+  [
+   "who for many “years toiled",
+   "who for many years toiled"
+  ],
+  [
+   "things seen and temporal,” we are exposed",
+   "things seen and temporal, we are exposed"
+  ],
+  [
+   "or in the midst Of daily toil",
+   "or in the midst of daily toil"
+  ],
+  [
+   "cut it off.” it is good for thee",
+   "cut it off: it is good for thee"
+  ],
+  [
+   "you said it was impossible then I had no idea",
+   "you said it was impossible.” “Then I had no idea"
+  ],
+  [
+   "“Elijah Was a man",
+   "“Elijah was a man"
+  ],
+  [
+   "Prayer must be simple, The Jewish proverb",
+   "Prayer must be simple. The Jewish proverb"
+  ],
+  [
+   "as He is in Heaven, Be reverent",
+   "as He is in Heaven. Be reverent"
+  ],
+  [
+   "till morning. ' Not first the light",
+   "till morning. “Not first the light"
+  ],
+  [
+   "The Past Tense. We saved at the moment",
+   "The Past Tense. We were saved at the moment"
+  ],
+  [
+   "“when the writing was signed '—that",
+   "“when the writing was signed”—that"
+  ],
+  [
+   "through the hush of night?' But",
+   "through the hush of night?” But"
+  ],
+  [
+   "the “days of Noah, for our Lord",
+   "the “days of Noah,” for our Lord"
+  ],
+  [
+   "afterwards east off.",
+   "afterwards cast off."
+  ],
+  [
+   "the Son shall deriver up",
+   "the Son shall deliver up"
+  ],
+  [
+   "come in us and through as;",
+   "come in us and through us;"
+  ],
+  [
+   "never be really fight or happy",
+   "never be really right or happy"
+  ],
+  [
+   "say “Thy Wilt be done,”",
+   "say “Thy Will be done,”"
+  ],
+  [
+   "this prayer as one—“as.”",
+   "this prayer as one—“us.”"
+  ],
+  [
+   "“'Thine is the Kingdom!”",
+   "“Thine is the Kingdom!”"
+  ],
+  [
+   "lead us by the untrodden” way",
+   "lead us by the untrodden way"
+  ],
+  [
+   "our Lord says: “'Blessed are they",
+   "our Lord says: “Blessed are they"
+  ],
+  [
+   "and Psalm 9l.",
+   "and Psalm 91."
+  ],
+  [
+   "in all ages when Carlyle was leaving",
+   "in all ages. When Carlyle was leaving"
+  ],
+  [
+   "his quiet mountain name at Craigen-puttock",
+   "his quiet mountain home at Craigenputtock"
+  ],
+  [
+   "sheweth His handiwork. Psa 19:1.",
+   "sheweth His handiwork.”— Psa 19:1."
+  ],
+  [
+   "will I carry you” I have made",
+   "will I carry you: I have made"
+  ],
+  [
+   "and will deliver you.— Is 46:4.",
+   "and will deliver you.”— Is 46:4."
+  ],
+  [
+   "which are not seen.'— 2Co 4:17-18",
+   "which are not seen.”— 2Co 4:17-18"
+  ],
+  [
+   "“Have not I commanded Thee! Be strong",
+   "“Have not I commanded thee? Be strong"
+  ],
+  [
+   "The lightning the lighting that flashed from me thunder-clouds",
+   "The lightning that flashed from the thunder-clouds"
+  ],
+  [
+   "of the flesh is in the blood' (R.V. marg.)",
+   "of the flesh is in the blood” (R.V. marg.)"
+  ],
+  [
+   "Jesus Christ our Lord. AMEN</p>",
+   "Jesus Christ our Lord. AMEN.</p>"
+  ],
+  [
+   "Rise, clap My hand, and come!",
+   "Rise, clasp My hand, and come!"
+  ],
+  [
+   "<p>He, fondest, blindest, weakest,</p>",
+   "<p>Ah, fondest, blindest, weakest,</p>"
+  ],
+  [
+   "he was able to say: “Send me.</p>",
+   "he was able to say: “Send me.”</p>"
+  ],
+  [
+   "the early Christians., “Temptations”",
+   "the early Christians. “Temptations”"
+  ],
+  [
+   "the hunger of the soul How often",
+   "the hunger of the soul. How often"
+  ],
+  [
+   "Say to Him” “All my times",
+   "Say to Him: “All my times"
+  ],
+  [
+   "discern the letters: DG., By the Grace",
+   "discern the letters: D.G., By the Grace"
+  ],
+  [
+   "come of Thee. David was right",
+   "come of Thee.” David was right"
+  ],
+  [
+   "knowledge of God s infinite",
+   "knowledge of God's infinite"
+  ],
+  [
+   "No king of David s line",
+   "No king of David's line"
+  ],
+  [
+   "the promptings of “ His inner Voice",
+   "the promptings of His inner Voice"
+  ],
+  [
+   "Pr 4:23-see in depth discussion</p>",
+   "Pr 4:23</p>"
+  ],
+  [
+   "in its praise— How I love Thy law",
+   "in its praise—“How I love Thy law"
+  ],
+  [
+   "has never failed to fail,",
+   "has never failed to fall,"
+  ],
+  [
+   "emblems of transitories,",
+   "emblems of transitoriness,"
+  ],
+  [
+   "Sidney Smith says:",
+   "Sydney Smith says:"
+  ],
+  [
+   "fragrance of our Lord s intercession",
+   "fragrance of our Lord's intercession"
+  ],
+  [
+   "“I will prepare a “mansion,” Jesus said",
+   "“I will prepare a mansion,” Jesus said"
+  ],
+  [
+   "into the darkness. (see in Christ or in Christ Jesus or in Christ) When,",
+   "into the darkness. When,"
+  ],
+  [
+   "<p><b>THE FRUIT OF THE SPIRIT PEACE</b></p>",
+   "<p><b>THE FRUIT OF THE SPIRIT—PEACE</b></p>"
+  ],
+  [
+   "but we an incorruptible.— 1Co 9:25.",
+   "but we an incorruptible.”— 1Co 9:25."
+  ],
+  [
+   "the tittle (a very small part of a) barque (boat, small sailing vessel) of your life",
+   "the little barque of your life"
+  ],
+  [
+   "worthy of Himself!. We may",
+   "worthy of Himself! We may"
+  ],
+  [
+   "for the mere joy of giving?' What,",
+   "for the mere joy of giving.” What,"
+  ],
+  [
+   "or suggest a solarium (a room in a hospital used especially for therapeutic exposure to light);",
+   "or suggest a solatium;"
+  ],
+  [
+   "“when deep sleep falleth upon men; there",
+   "“when deep sleep falleth upon men”; there"
+  ],
+  [
+   "a place for you I will come again",
+   "a place for you... I will come again"
+  ],
+  [
+   "broad rivers and streams The Lord is our King",
+   "broad rivers and streams... The Lord is our King"
+  ],
+  [
+   "at the tomb weeping Jesus saith unto her",
+   "at the tomb weeping... Jesus saith unto her"
+  ],
+  [
+   "leadeth to destruction Narrow is the way",
+   "leadeth to destruction... Narrow is the way"
+  ],
+  [
+   "dwelleth no good thing from. Rom 7:18).",
+   "dwelleth no good thing (Rom 7:18)."
+  ],
+  [
+   "withhold the other from. Psa 84:12).",
+   "withhold the other (Psa 84:12)."
+  ],
+  [
+   "to the Son of Man from. Mt 1:14).",
+   "to the Son of Man (Ro 1:14)."
+  ],
+  [
+   "I will pay my vows” (Ps116:13-14)",
+   "I will pay my vows” (Ps116:12-14)"
+  ],
+  [
+   "give thanks.”— 1Th 5:16-17 (R.V.)",
+   "give thanks.”— 1Th 5:16-18 (R.V.)"
+  ],
+  [
+   "nearest and dearest (Mt 4:20, 21, 23)",
+   "nearest and dearest (Mt 4:20, 21, 22)"
+  ],
+  [
+   "out of sleep (Eph 5:12)",
+   "out of sleep (Eph 5:14)"
+  ],
+  [
+   "works of darkness (Ro 13:13)",
+   "works of darkness (Ro 13:12)"
+  ],
+  [
+   "<h3>May 15</h3><p>A PSALM OF GRATITUDE</p><p>“Bless the Lord, O my soul; and forget not all His benefits.”— Psa 103:2.</p>",
+   "<h3>May 15</h3><p><b>A PSALM OF GRATITUDE</b></p><p><b>“Bless the Lord, O my soul; and forget not all His benefits.”— Psa 103:2.</b></p>"
+  ],
+  [
+   "<p>PRAYER</p><p>O Blessed God, ever engaged",
+   "<p><b>PRAYER</b></p><p>O Blessed God, ever engaged"
+  ],
+  [
+   "<p>PRAYER</p><p>Before we enter upon our work",
+   "<p><b>PRAYER</b></p><p>Before we enter upon our work"
+  ],
+  [
+   "<p>PRAYER</p><p>O God, we pray that Thou wouldst make",
+   "<p><b>PRAYER</b></p><p>O God, we pray that Thou wouldst make"
+  ],
+  [
+   "(ማቴዎስ 1:14)።",
+   "(ሮሜ 1:14)።"
+  ],
+  [
+   "(መዝሙር 116:13-14)",
+   "(መዝሙር 116:12-14)"
+  ],
+  [
+   "none of them.” Such knowledge is too wonderful",
+   "none of them.” “Such knowledge is too wonderful"
+  ],
+  [
+   "<p><b>Let this mind be in you,",
+   "<p><b>“Let this mind be in you,"
+  ],
+  [
+   "We shall know God. What shall I say, He hath",
+   "We shall know God. “What shall I say, He hath"
+  ],
+  [
+   "1ኛ ተሰሎንቄ 5:16-17 (የተሻሻለው ትርጉም)",
+   "1ኛ ተሰሎንቄ 5:16-18 (የተሻሻለው ትርጉም)"
+  ],
+  [
+   "(ማቴዎስ 4:20፣ 21፣ 23)",
+   "(ማቴዎስ 4:20፣ 21፣ 22)"
+  ],
+  [
+   "እንንቃ (ኤፌሶን 5:12)",
+   "እንንቃ (ኤፌሶን 5:14)"
+  ],
+  [
+   "እንጣል (ሮሜ 13:13)",
+   "እንጣል (ሮሜ 13:12)"
+  ],
+  [
+   "ካላወጣህ በቀር በክርስቶስ ውስጥ ትኖራለህ። («በክርስቶስ» ወይም «በክርስቶስ ኢየሱስ» የሚለውን ተመልከት) ስለዚህ",
+   "ካላወጣህ በቀር በክርስቶስ ውስጥ ትኖራለህ። ስለዚህ"
+  ],
+  [
+   "ወይም ሶላሪየም (በተለይ ለሕክምና ሲባል ለብርሃን መጋለጫ በሆስፒታል የሚያገለግል ክፍል) ማቅረብ",
+   "ወይም ካሣ ማቅረብ"
+  ],
+  [
+   "<h3>ሜይ 15</h3><p>የምስጋና መዝሙር</p><p>«ነፍሴ ሆይ፣ እግዚአብሔርን ባርኪ፤ ያደረገልሽንም ሁሉ ከቶ አትርሺ።»— መዝሙር 103:2።</p>",
+   "<h3>ሜይ 15</h3><p><b>የምስጋና መዝሙር</b></p><p><b>«ነፍሴ ሆይ፣ እግዚአብሔርን ባርኪ፤ ያደረገልሽንም ሁሉ ከቶ አትርሺ።»— መዝሙር 103:2።</b></p>"
+  ],
+  [
+   "<p>ጸሎት</p><p>ዘወትር ምርጥ ስጦታዎችህን ለእኛ ለማይገባን",
+   "<p><b>ጸሎት</b></p><p>ዘወትር ምርጥ ስጦታዎችህን ለእኛ ለማይገባን"
+  ],
+  [
+   "<p>ጸሎት</p><p>ወደ ሥራችንና ወደ ውጊያችን ከመግባታችን በ",
+   "<p><b>ጸሎት</b></p><p>ወደ ሥራችንና ወደ ውጊያችን ከመግባታችን በ"
+  ],
+  [
+   "<p>ጸሎት</p><p>አምላክ ሆይ፣ ፍጹም ደስ እንድናሰኝህና ቅዱ",
+   "<p><b>ጸሎት</b></p><p>አምላክ ሆይ፣ ፍጹም ደስ እንድናሰኝህና ቅዱ"
+  ],
+  [
+   "(Efesios 5:12)",
+   "(Efesios 5:14)"
+  ],
+  [
+   "tinieblas (Romanos 13:13)",
+   "tinieblas (Romanos 13:12)"
+  ],
+  [
+   "mis votos» (Salmos 116:13-14)",
+   "mis votos» (Salmos 116:12-14)"
+  ],
+  [
+   "1 Tesalonicenses 5:16-17 (R.V.)",
+   "1 Tesalonicenses 5:16-18 (R.V.)"
+  ],
+  [
+   "queridos (Mateo 4:20, 21, 23)",
+   "queridos (Mateo 4:20, 21, 22)"
+  ],
+  [
+   "Proverbios 4:23 (véase el estudio a fondo)</p>",
+   "Proverbios 4:23</p>"
+  ],
+  [
+   "tinieblas. (véase en Cristo o en Cristo Jesús o en Cristo) Por tanto,",
+   "tinieblas. Por tanto,"
+  ],
+  [
+   "sin Dios en el mundo». (Efesios 2:19)",
+   "sin Dios en el mundo». (Efesios 2:12)"
+  ],
+  [
+   "la pequeña (una parte muy pequeña de una) barca (embarcación, pequeño velero) de tu vida",
+   "la pequeña barca de tu vida"
+  ],
+  [
+   "o sugerir un solárium (una sala de hospital destinada especialmente a la exposición terapéutica a la luz);",
+   "o sugerir una compensación;"
+  ],
+  [
+   "Sidney Smith dice:",
+   "Sydney Smith dice:"
+  ],
+  [
+   "<h3>15 de mayo</h3><p>UN SALMO DE GRATITUD</p><p>«Bendice, alma mía, al Señor, y no olvides ninguno de sus beneficios».— Salmos 103:2.</p>",
+   "<h3>15 de mayo</h3><p><b>UN SALMO DE GRATITUD</b></p><p><b>«Bendice, alma mía, al Señor, y no olvides ninguno de sus beneficios».— Salmos 103:2.</b></p>"
+  ],
+  [
+   "<p>ORACIÓN</p><p>Oh Dios bendito, siempre oc",
+   "<p><b>ORACIÓN</b></p><p>Oh Dios bendito, siempre oc"
+  ],
+  [
+   "<p>ORACIÓN</p><p>Antes de emprender nuestra ",
+   "<p><b>ORACIÓN</b></p><p>Antes de emprender nuestra "
+  ],
+  [
+   "<p>ORACIÓN</p><p>Oh Dios, te rogamos que nos",
+   "<p><b>ORACIÓN</b></p><p>Oh Dios, te rogamos que nos"
+  ],
+  [
+   "n’habite rien de bon, d’après. Romains 7:18).",
+   "n’habite rien de bon (Romains 7:18)."
+  ],
+  [
+   "le Fils de l’homme (Matthieu 1:14).",
+   "le Fils de l’homme (Romains 1:14)."
+  ],
+  [
+   "(Éphésiens 5:12)",
+   "(Éphésiens 5:14)"
+  ],
+  [
+   "ténèbres (Romains 13:13)",
+   "ténèbres (Romains 13:12)"
+  ],
+  [
+   "mes vœux » (Psaume 116:13-14)",
+   "mes vœux » (Psaume 116:12-14)"
+  ],
+  [
+   "1 Thessaloniciens 5:16-17.</b>",
+   "1 Thessaloniciens 5:16-18.</b>"
+  ],
+  [
+   "chers (Matthieu 4:20, 21, 23)",
+   "chers (Matthieu 4:20, 21, 22)"
+  ],
+  [
+   "Proverbes 4:23 — voir l’étude approfondie</p>",
+   "Proverbes 4:23</p>"
+  ],
+  [
+   "ténèbres. (voir en Christ, ou en Jésus-Christ, ou en Christ) Lors donc",
+   "ténèbres. Lors donc"
+  ],
+  [
+   "l’infime (une très petite partie d’une) barque (bateau, petit voilier) de votre vie",
+   "l’infime barque de votre vie"
+  ],
+  [
+   "ou de proposer un solarium (une salle d’hôpital servant particulièrement à l’exposition thérapeutique à la lumière) ;",
+   "ou de proposer un dédommagement ;"
+  ],
+  [
+   "Sidney Smith dit :",
+   "Sydney Smith dit :"
+  ],
+  [
+   "<h3>15 mai</h3><p>UN PSAUME DE RECONNAISSANCE</p><p>« Mon âme, bénis l’Éternel, Et n’oublie aucun de ses bienfaits ! » — Psaume 103:2.</p>",
+   "<h3>15 mai</h3><p><b>UN PSAUME DE RECONNAISSANCE</b></p><p><b>« Mon âme, bénis l’Éternel, Et n’oublie aucun de ses bienfaits ! » — Psaume 103:2.</b></p>"
+  ],
+  [
+   "<p>PRIÈRE</p><p>Ô Dieu béni, toi qui ne ces",
+   "<p><b>PRIÈRE</b></p><p>Ô Dieu béni, toi qui ne ces"
+  ],
+  [
+   "<p>PRIÈRE</p><p>Avant que nous entrions dan",
+   "<p><b>PRIÈRE</b></p><p>Avant que nous entrions dan"
+  ],
+  [
+   "<p>PRIÈRE</p><p>Ô Dieu, nous te prions de f",
+   "<p><b>PRIÈRE</b></p><p>Ô Dieu, nous te prions de f"
+  ],
+  [
+   "Anak Manusia (Matius 1:14).",
+   "Anak Manusia (Roma 1:14)."
+  ],
+  [
+   "(Efesus 5:12)",
+   "(Efesus 5:14)"
+  ],
+  [
+   "kegelapan (Roma 13:13)",
+   "kegelapan (Roma 13:12)"
+  ],
+  [
+   "kulaksanakan” (Mazmur 116:13-14)",
+   "kulaksanakan” (Mazmur 116:12-14)"
+  ],
+  [
+   "kasihi (Matius 4:20, 21, 23)",
+   "kasihi (Matius 4:20, 21, 22)"
+  ],
+  [
+   "Amsal 4:23-lihat pembahasan mendalam</p>",
+   "Amsal 4:23</p>"
+  ],
+  [
+   "kegelapan. (lihat di dalam Kristus atau di dalam Kristus Yesus atau di dalam Kristus) Karena itu,",
+   "kegelapan. Karena itu,"
+  ],
+  [
+   "perahu kecil (perahu layar yang kecil) kehidupan Anda",
+   "perahu kecil kehidupan Anda"
+  ],
+  [
+   "atau menawarkan sebuah solarium (sebuah ruangan di rumah sakit yang khusus dipakai untuk terapi penyinaran cahaya);",
+   "atau menawarkan ganti rugi;"
+  ],
+  [
+   "Sidney Smith berkata:",
+   "Sydney Smith berkata:"
+  ],
+  [
+   "<h3>15 Mei</h3><p>MAZMUR TENTANG UCAPAN SYUKUR</p><p>“Pujilah TUHAN, hai jiwaku, dan jangan pernah lupakan segala yang telah dilakukan-Nya bagimu.”— Mazmur 103:2.</p>",
+   "<h3>15 Mei</h3><p><b>MAZMUR TENTANG UCAPAN SYUKUR</b></p><p><b>“Pujilah TUHAN, hai jiwaku, dan jangan pernah lupakan segala yang telah dilakukan-Nya bagimu.”— Mazmur 103:2.</b></p>"
+  ],
+  [
+   "<p>DOA</p><p>Ya Allah yang terpuji, yang",
+   "<p><b>DOA</b></p><p>Ya Allah yang terpuji, yang"
+  ],
+  [
+   "<p>DOA</p><p>Sebelum kami memulai pekerj",
+   "<p><b>DOA</b></p><p>Sebelum kami memulai pekerj"
+  ],
+  [
+   "<p>DOA</p><p>Ya Allah, kami berdoa kiran",
+   "<p><b>DOA</b></p><p>Ya Allah, kami berdoa kiran"
+  ],
+  [
+   "Filho do Homem (Mateus 1:14).",
+   "Filho do Homem (Romanos 1:14)."
+  ],
+  [
+   "(Efésios 5:12)",
+   "(Efésios 5:14)"
+  ],
+  [
+   "trevas (Romanos 13:13)",
+   "trevas (Romanos 13:12)"
+  ],
+  [
+   "meus votos” (Salmos 116:13-14)",
+   "meus votos” (Salmos 116:12-14)"
+  ],
+  [
+   "1 Tessalonicenses 5:16-17.</b>",
+   "1 Tessalonicenses 5:16-18.</b>"
+  ],
+  [
+   "queridos (Mateus 4:20, 21, 23)",
+   "queridos (Mateus 4:20, 21, 22)"
+  ],
+  [
+   "Provérbios 4:23 (veja o estudo aprofundado)</p>",
+   "Provérbios 4:23</p>"
+  ],
+  [
+   "trevas. (veja em Cristo ou em Cristo Jesus ou em Cristo) Portanto,",
+   "trevas. Portanto,"
+  ],
+  [
+   "o pequeno (uma parte muito pequena de um) barco (embarcação, pequeno veleiro) da sua vida",
+   "o pequeno barco da sua vida"
+  ],
+  [
+   "ou sugerir um solário (uma sala de hospital usada especialmente para exposição terapêutica à luz);",
+   "ou sugerir uma compensação;"
+  ],
+  [
+   "Sidney Smith diz:",
+   "Sydney Smith diz:"
+  ],
+  [
+   "<h3>15 de maio</h3><p>UM SALMO DE GRATIDÃO</p><p>“Louve ao SENHOR, minha alma, e não se esqueça de nenhum de seus benefícios.”— Salmos 103:2.</p>",
+   "<h3>15 de maio</h3><p><b>UM SALMO DE GRATIDÃO</b></p><p><b>“Louve ao SENHOR, minha alma, e não se esqueça de nenhum de seus benefícios.”— Salmos 103:2.</b></p>"
+  ],
+  [
+   "<p>ORAÇÃO</p><p>Ó Deus Bendito, sempre ocup",
+   "<p><b>ORAÇÃO</b></p><p>Ó Deus Bendito, sempre ocup"
+  ],
+  [
+   "<p>ORAÇÃO</p><p>Antes de entrarmos em nosso",
+   "<p><b>ORAÇÃO</b></p><p>Antes de entrarmos em nosso"
+  ],
+  [
+   "<p>ORAÇÃO</p><p>Ó Deus, nós te pedimos que ",
+   "<p><b>ORAÇÃO</b></p><p>Ó Deus, nós te pedimos que "
+  ],
+  [
+   "(yaani, katika mwili wetu). Warumi 7:18).",
+   "(yaani, katika mwili wetu) (Warumi 7:18)."
+  ],
+  [
+   "hatakuzuilia kingine. Zaburi 84:12).",
+   "hatakuzuilia kingine (Zaburi 84:12)."
+  ],
+  [
+   "Mwana wa Adamu (Mathayo 1:14).",
+   "Mwana wa Adamu (Warumi 1:14)."
+  ],
+  [
+   "(Waefeso 5:12)",
+   "(Waefeso 5:14)"
+  ],
+  [
+   "giza (Warumi 13:13)",
+   "giza (Warumi 13:12)"
+  ],
+  [
+   "nitayatimiza” (Zaburi 116:13-14)",
+   "nitayatimiza” (Zaburi 116:12-14)"
+  ],
+  [
+   "1 Wathesalonike 5:16-17 (R.V.)",
+   "1 Wathesalonike 5:16-18 (R.V.)"
+  ],
+  [
+   "wote (Mathayo 4:20, 21, 23)",
+   "wote (Mathayo 4:20, 21, 22)"
+  ],
+  [
+   "gizani. (tazama katika Kristo au katika Kristo Yesu au katika Kristo) Kwa hiyo,",
+   "gizani. Kwa hiyo,"
+  ],
+  [
+   "kijisehemu (sehemu ndogo sana ya) mashua (chombo, chombo kidogo cha tanga) ya maisha yako",
+   "mashua ndogo ya maisha yako"
+  ],
+  [
+   "au kupendekeza solarium (chumba katika hospitali kinachotumiwa hasa kwa matibabu ya kupigwa na mwanga);",
+   "au kupendekeza fidia;"
+  ],
+  [
+   "Sidney Smith anasema:",
+   "Sydney Smith anasema:"
+  ],
+  [
+   "<h3>Mei 15</h3><p>ZABURI YA SHUKRANI</p><p>“Nafsi yangu, mbariki BWANA, wala usisahau kamwe yote aliyokutendea.”— Zaburi 103:2.</p>",
+   "<h3>Mei 15</h3><p><b>ZABURI YA SHUKRANI</b></p><p><b>“Nafsi yangu, mbariki BWANA, wala usisahau kamwe yote aliyokutendea.”— Zaburi 103:2.</b></p>"
+  ],
+  [
+   "<p>MAOMBI</p><p>Ee Mungu Mbarikiwa, unayeji",
+   "<p><b>MAOMBI</b></p><p>Ee Mungu Mbarikiwa, unayeji"
+  ],
+  [
+   "<p>MAOMBI</p><p>Kabla hatujaingia katika ka",
+   "<p><b>MAOMBI</b></p><p>Kabla hatujaingia katika ka"
+  ],
+  [
+   "<p>MAOMBI</p><p>Ee Mungu, tunaomba utufanye",
+   "<p><b>MAOMBI</b></p><p>Ee Mungu, tunaomba utufanye"
+  ],
+  [
+   "(Ê-phê-sô 5:12)",
+   "(Ê-phê-sô 5:14)"
+  ],
+  [
+   "bóng tối (Rô-ma 13:13)",
+   "bóng tối (Rô-ma 13:12)"
+  ],
+  [
+   "thực hiện” (Thi Thiên 116:13-14)",
+   "thực hiện” (Thi Thiên 116:12-14)"
+  ],
+  [
+   "1 Tê-sa-lô-ni-ca 5:16-17 (R.V.)",
+   "1 Tê-sa-lô-ni-ca 5:16-18 (R.V.)"
+  ],
+  [
+   "nhất (Ma-thi-ơ 4:20, 21, 23)",
+   "nhất (Ma-thi-ơ 4:20, 21, 22)"
+  ],
+  [
+   "bóng tối. (xem trong Đấng Christ hoặc trong Đấng Christ Giê-xu hoặc trong Đấng Christ) Vậy",
+   "bóng tối. Vậy"
+  ],
+  [
+   "<h3>Ngày 15 tháng Năm</h3><p>THI THIÊN VỀ LÒNG BIẾT ƠN</p><p>“Hỡi linh hồn tôi, hãy chúc tụng CHÚA, và chớ bao giờ quên mọi điều Ngài đã làm cho mình.”— Thi Thiên 103:2.</p>",
+   "<h3>Ngày 15 tháng Năm</h3><p><b>THI THIÊN VỀ LÒNG BIẾT ƠN</b></p><p><b>“Hỡi linh hồn tôi, hãy chúc tụng CHÚA, và chớ bao giờ quên mọi điều Ngài đã làm cho mình.”— Thi Thiên 103:2.</b></p>"
+  ],
+  [
+   "<p>LỜI CẦU NGUYỆN</p><p>Lạy Đức Chúa Trời đầy phước",
+   "<p><b>LỜI CẦU NGUYỆN</b></p><p>Lạy Đức Chúa Trời đầy phước"
+  ],
+  [
+   "<p>LỜI CẦU NGUYỆN</p><p>Trước khi chúng con bước và",
+   "<p><b>LỜI CẦU NGUYỆN</b></p><p>Trước khi chúng con bước và"
+  ],
+  [
+   "<p>LỜI CẦU NGUYỆN</p><p>Lạy Đức Chúa Trời, chúng co",
+   "<p><b>LỜI CẦU NGUYỆN</b></p><p>Lạy Đức Chúa Trời, chúng co"
+  ]
+ ]
+}
