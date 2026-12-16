@@ -61185,6 +61185,56 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/brave-for-god-4": {
+			"ground": "e17d530414a46a4ecee6331ec6e3cf4b6f6745f1cfc112741a679b43b8b9d447",
+			"style": "young",
+			"volume": "4",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/slate",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"tl/growing-in-wisdom": {
+			"ground": "793b203f6c187075b836eb16b93e2d860ce1249684f75a8f8ef0071f0c58f1bc",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[140, 267, 460, 343],
+					[108, 333, 492, 409]
+				],
+				"subtitle": [
+					[152, 467, 448, 495],
+					[141, 495, 459, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				272,
+				523
+			]
+		},
 		"tl/men-and-women-who-gave-everything-2": {
 			"ground": "c3c0550fe5751fb348504fb06e66a99e09965f7bfc8247173dea11c1fce3be3f",
 			"style": "originals",
@@ -61266,6 +61316,37 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"tl/prayer-the-pulse-of-life": {
+			"ground": "7fa383d091d984cbb39e26071ae65061f97ea111cea7d47791c09696885af18d",
+			"style": "house",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[143, 102, 457, 131]
+				],
+				"title": [
+					[60, 344, 540, 415],
+					[87, 410, 513, 481]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				316,
+				478
+			]
 		},
 		"tl/talks-to-the-farmer-children": {
 			"ground": "c73539b45f1904da69670d39722e5ff4cb313afa89790f3c34c476cf47b5b83c",
