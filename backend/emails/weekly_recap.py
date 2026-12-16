@@ -34,8 +34,9 @@ getting started is behind them (:func:`getting_started.settled`) and at least
 :data:`AFTER_GETTING_STARTED` old, so the two never land in the same week.
 After :data:`STOP_AFTER` recaps with no reading and no opened or clicked email
 since the first of them, it stops; reading again, or opening any email, starts
-it again. A reader who was already that quiet before any recap went out (a
-long-dormant account when email was switched on) gets none until they come back.
+it again. A reader who was already four weeks quiet (no visit, reading or
+opened email) before any recap went out, a long-dormant account when email was
+switched on, gets none until they come back.
 
 It is a LIFECYCLE email on its own clock, so it neither waits for nor takes the
 shared 20h slot (``lifecycle.UNGATED_STEPS``). The words are app copy, in every
@@ -260,13 +261,14 @@ def stopped(profile, now: datetime | None = None) -> bool:
       covered and since, the reader neither read nor opened (or clicked) any
       email — four quiet weeks in a row. Weeks are the reader's own, Monday to
       Sunday in their time zone, as the recap draws them;
-    * fewer recaps than that went out, but the reader has already been quiet
-      for :data:`STOP_AFTER` weeks anyway: no reading and no opened email in
-      that time. That is a long-dormant account the day email is switched on,
-      which would otherwise get four recaps before the first rule could stop
-      them. The quiet weeks start no earlier than the day the recap could
-      first reach the reader (:data:`_SURELY_SETTLED` after sign-up), so a new
-      reader who hasn't read yet still gets their four."""
+    * no recap has gone out yet, and the reader has already been quiet for
+      :data:`STOP_AFTER` weeks: no visit while signed in, no reading and no
+      opened email in that time. That is a long-dormant account the day email
+      is switched on, which would otherwise get four recaps before the first
+      rule could stop them. The quiet weeks start no earlier than the day the
+      recap could first reach the reader (:data:`_SURELY_SETTLED` after
+      sign-up), so a new reader who hasn't read yet still gets their four; a
+      reader who has had a recap goes on to four under the first rule."""
     recent = _recent_recaps(profile)
     if len(recent) >= STOP_AFTER:
         first = recent[-1]
@@ -274,9 +276,13 @@ def stopped(profile, now: datetime | None = None) -> bool:
             days=6
         )
         return not _engaged_since(profile, read_from=first_monday, opened_from=first)
+    if recent:
+        return False
     now = now or timezone.now()
     since = now - timedelta(weeks=STOP_AFTER)
     if profile.created_at + _SURELY_SETTLED > since:
+        return False
+    if profile.last_seen_at and profile.last_seen_at >= since:
         return False
     local_since = since.astimezone(_zone(profile.timezone)).date()
     return not _engaged_since(profile, read_from=local_since, opened_from=since)

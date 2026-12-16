@@ -223,6 +223,28 @@ class WhoTests(TestCase):
         self.assertFalse(recap.stopped(_reader(age_days=settled_days + weeks - 1), NOW))
         self.assertTrue(recap.stopped(_reader(age_days=settled_days + weeks + 1), NOW))
 
+    def test_a_dormant_reader_who_signs_in_gets_it_again(self):
+        # Coming back counts even before they open a chapter: they may have
+        # just switched the recap on.
+        profile = _reader(age_days=200)
+        self.assertTrue(recap.stopped(profile, NOW))
+        UserProfile.objects.filter(pk=profile.pk).update(
+            last_seen_at=NOW - timedelta(days=1)
+        )
+        profile.refresh_from_db()
+        self.assertFalse(recap.stopped(profile, NOW))
+
+    def test_a_reader_who_has_had_a_recap_goes_on_to_four(self):
+        # Only a reader no recap has reached is judged by the quiet weeks
+        # before it; anyone else gets the four quiet recaps of the first rule.
+        profile = _reader(age_days=200)
+        _read_on(profile, SUNDAY - timedelta(days=34))
+        for i in (1, 2):
+            _recap_sent(
+                profile, SUNDAY - timedelta(days=7 * i), at=NOW - timedelta(days=7 * i)
+            )
+        self.assertFalse(recap.stopped(profile, NOW))
+
     @mock.patch("emails.sending.send_email", return_value="rid")
     def test_send_due_skips_a_dormant_reader(self, send):
         profile = _reader(age_days=200)
