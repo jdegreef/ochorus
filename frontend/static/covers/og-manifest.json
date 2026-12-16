@@ -39550,6 +39550,21 @@
 				491
 			]
 		},
+		"ko/isaiah": {
+			"ground": "1d18cbcec73f1e2056dbab7f8709ec06b3ceaccb8698e7b3dfa49ef1aa63210f",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/james": {
 			"ground": "cc81533c58cb38ced2fb4705e06d46c78efe05bc954d056074a3cf2cfd77b900",
 			"style": "devotional",
