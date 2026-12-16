@@ -1,4 +1,3 @@
-import { env } from '$env/dynamic/public';
 import { deLocalizeHref } from '$lib/paraglide/runtime';
 import { auth } from '$lib/auth.svelte';
 import { noteSignupSourceUndoable } from '$lib/signupSource';
@@ -6,6 +5,7 @@ import { signInSheet } from '$lib/signInSheet.svelte';
 import { IS_APP } from '$lib/platform';
 import { ADMIN_ROOTS } from '$lib/adminRoutes';
 import { makeNonce } from '$lib/nonce';
+import { GOOGLE_CLIENT_ID as CLIENT_ID } from '$lib/config';
 
 /**
  * Google One Tap: the "Continue as Grace" prompt Google shows a reader who is
@@ -24,8 +24,6 @@ import { makeNonce } from '$lib/nonce';
  * Google decides whether to show the prompt at all, and backs off by itself
  * after the reader closes it, so this only says when we would like to ask.
  */
-
-const CLIENT_ID = env.PUBLIC_GOOGLE_CLIENT_ID?.trim() || '';
 
 /**
  * True only when this deploy has a Google client ID — and never in the phone

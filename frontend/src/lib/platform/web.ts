@@ -5,9 +5,6 @@
 
 export type ShareResult = 'shared' | 'aborted' | 'unavailable';
 export type ShareData = { title?: string; text?: string; url?: string };
-/** A native Google sign-in's outcome: Google's ID token, or why there is none
- *  (`cancelled` = the reader closed Google's sheet; `failed` = anything else). */
-export type GoogleIdTokenResult = { idToken: string } | 'cancelled' | 'failed';
 
 /** Whether the browser has a share sheet worth opening. Not on desktop
  *  Chromium (the only engine with `userAgentData`, here with a fine pointer):
@@ -50,12 +47,6 @@ export async function shareFile(blob: Blob, filename: string, text: string): Pro
 /** A new tab — the website's "somewhere else". */
 export async function openExternal(url: string): Promise<void> {
 	window.open(url, '_blank', 'noopener,noreferrer');
-}
-
-/** The website signs in with Google by redirect or One Tap ($lib/auth,
- *  $lib/oneTap), never through the phone's own Google account. */
-export async function googleIdToken(_webClientId: string, _hashedNonce: string): Promise<GoogleIdTokenResult> {
-	return 'failed';
 }
 
 /*

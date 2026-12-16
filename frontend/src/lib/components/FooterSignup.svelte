@@ -1,7 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/stores';
 	import { auth } from '$lib/auth.svelte';
-	import { AUTH_CANCELLED } from '$lib/authErrors';
 	import { i18n } from '$lib/i18n.svelte';
 	import { getLang } from '$lib/lang.svelte';
 	import { localizeHref } from '$lib/paraglide/runtime';
@@ -107,7 +106,7 @@
 		started = true;
 		const err = await auth.signInWithGoogle(returnTo);
 		busy = false;
-		if (err && err !== AUTH_CANCELLED) signInSheet.show(source);
+		if (err) signInSheet.show(source);
 	}
 </script>
 

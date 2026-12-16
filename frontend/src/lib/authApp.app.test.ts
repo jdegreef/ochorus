@@ -6,10 +6,13 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
  * origin is capacitor://localhost, which is not a web address: every emailed
  * link must point at the website, and the reader signs in with the email's code.
  */
+// A build with the Google web client (below): still no Google on iOS (Apple guideline 4.8).
 vi.mock('./platform', () => ({ IS_APP: true, APP_PLATFORM: 'ios', APP_ASSET_ORIGIN: 'https://ochorus.com' }));
-// A build with the Google web client: still no Google on iOS (Apple guideline 4.8).
-vi.mock('$env/dynamic/public', () => ({ env: { PUBLIC_GOOGLE_CLIENT_ID: 'web.apps.googleusercontent.com' } }));
-vi.mock('./config', () => ({ SITE_URL: 'https://ochorus.com', API_BASE_URL: '' }));
+vi.mock('./config', () => ({
+	SITE_URL: 'https://ochorus.com',
+	API_BASE_URL: '',
+	GOOGLE_CLIENT_ID: 'web.apps.googleusercontent.com'
+}));
 
 const sb = vi.hoisted(() => ({
 	signUp: vi.fn(),

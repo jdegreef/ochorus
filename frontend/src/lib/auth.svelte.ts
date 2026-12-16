@@ -1,11 +1,10 @@
 import { browser } from '$app/environment';
-import { env } from '$env/dynamic/public';
-import { AUTH_CANCELLED, AUTH_NOT_CONFIGURED } from './authErrors';
+import { AUTH_NOT_CONFIGURED } from './authErrors';
 import { apiFetch, setAuthTokenProvider } from './api';
 import { authEnabled, supabase } from './supabase';
 import { APP_PLATFORM, IS_APP, googleIdToken } from './platform';
 import { makeNonce } from './nonce';
-import { SITE_URL } from './config';
+import { GOOGLE_CLIENT_ID, SITE_URL } from './config';
 import { readerPrefs } from './readerPrefs.svelte';
 import { listen } from './listen.svelte';
 import { theme, normalizePref } from './theme.svelte';
@@ -49,9 +48,6 @@ function deviceTimezone(): string {
 
 // A CODE, not a sentence: the page localizes it (see $lib/authErrors).
 const NOT_CONFIGURED = AUTH_NOT_CONFIGURED;
-/** The OAuth web client ID (public, One Tap's too): the Android app hands it
- *  to the phone's Google sign-in. */
-const GOOGLE_CLIENT_ID = env.PUBLIC_GOOGLE_CLIENT_ID?.trim() || '';
 
 /**
  * The web address an emailed link (or Google) brings the reader back to: this
@@ -440,7 +436,8 @@ class Auth {
 	/**
 	 * OAuth via Google. On the website the browser navigates away to Google on
 	 * success; in the app it resolves once signed in (the auth listener has the
-	 * session), or with AUTH_CANCELLED when the reader closed Google's sheet.
+	 * session). Either way a null means nothing to report: a reader who closed
+	 * the app's Google sheet gets null too, and the button back.
 	 */
 	async signInWithGoogle(returnTo?: string): Promise<string | null> {
 		const sb = await this.#client();
@@ -482,7 +479,7 @@ class Auth {
 		if (!this.googleEnabled) return NOT_CONFIGURED;
 		const nonce = await makeNonce();
 		const got = await googleIdToken(GOOGLE_CLIENT_ID, nonce.hashed);
-		if (got === 'cancelled') return AUTH_CANCELLED;
+		if (got === 'cancelled') return null;
 		if (got === 'failed') return 'unexpected_failure';
 		return this.signInWithGoogleIdToken(got.idToken, nonce.raw);
 	}

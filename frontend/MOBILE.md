@@ -230,10 +230,10 @@ one:
   and returns Google's ID token, which `auth.signInWithGoogle` trades with
   `signInWithIdToken` and a nonce (`$lib/nonce`), exactly as One Tap does on
   the website. A new account is credited to the prompt the reader followed
-  by the auth listener, as for Google on the website; a closed sheet is
-  `AUTH_CANCELLED` and shows nothing. `auth.googleEnabled` is true in the app
+  by the auth listener, as for Google on the website; a closed sheet
+  returns null and shows nothing. `auth.googleEnabled` is true in the app
   only when `APP_PLATFORM` is `android` and `app-env/.env` has
-  `PUBLIC_GOOGLE_CLIENT_ID`, the OAuth **web** client ID (the website's, which
+  `PUBLIC_GOOGLE_CLIENT_ID` (`GOOGLE_CLIENT_ID` in `$lib/config`), the OAuth **web** client ID (the website's, which
   Supabase's Google provider already lists, and the audience of the token
   Android returns). `capacitor.config.ts` keeps the plugin's other providers
   out of the build (Facebook's SDK would add the AD_ID permission).

@@ -2,7 +2,7 @@
 	import QuillLoader from '$lib/components/QuillLoader.svelte';
 	import { auth } from '$lib/auth.svelte';
 	import { i18n } from '$lib/i18n.svelte';
-	import { AUTH_CANCELLED, authErrorKey } from '$lib/authErrors';
+	import { authErrorKey } from '$lib/authErrors';
 	import { signupStarted } from '$lib/signupSource';
 	import GoogleButton from '$lib/components/GoogleButton.svelte';
 	import EmailCodeForm from '$lib/components/EmailCodeForm.svelte';
@@ -87,12 +87,9 @@
 		started = true;
 		const err = await auth.signInWithGoogle(returnTo);
 		// On the website success navigates to Google; in the app the session
-		// arrives and the page moves on. A closed Google sheet says nothing.
-		if (err === AUTH_CANCELLED) busy = false;
-		else if (err) {
-			error = t(authErrorKey(err));
-			busy = false;
-		}
+		// arrives and the page moves on (null too for a closed Google sheet).
+		busy = false;
+		if (err) error = t(authErrorKey(err));
 	}
 </script>
 

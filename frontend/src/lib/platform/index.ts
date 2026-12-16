@@ -16,8 +16,8 @@
 import * as web from './web';
 import { backStack } from './back';
 import { makeAuthStorage, type AuthStorage } from './authStorage';
-import type { AppShellHooks } from './native';
-import type { GoogleIdTokenResult, ShareData, ShareResult } from './web';
+import type { AppShellHooks, GoogleIdTokenResult } from './native';
+import type { ShareData, ShareResult } from './web';
 
 export type { GoogleIdTokenResult, ShareData, ShareResult, AppShellHooks, AuthStorage };
 
@@ -102,9 +102,7 @@ export async function openExternal(url: string): Promise<void> {
  * on the website, which signs in with Google its own way.
  */
 export async function googleIdToken(webClientId: string, hashedNonce: string): Promise<GoogleIdTokenResult> {
-	return IS_APP
-		? (await native()).googleIdToken(webClientId, hashedNonce)
-		: web.googleIdToken(webClientId, hashedNonce);
+	return IS_APP ? (await native()).googleIdToken(webClientId, hashedNonce) : 'failed';
 }
 
 /** Match the phone's status bar to the theme (`color` = the theme's ground).

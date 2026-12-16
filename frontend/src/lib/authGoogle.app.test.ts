@@ -14,14 +14,16 @@ const platform = vi.hoisted(() => ({
 	googleIdToken: vi.fn()
 }));
 vi.mock('./platform', () => platform);
-vi.mock('./config', () => ({ SITE_URL: 'https://ochorus.com', API_BASE_URL: '' }));
-vi.mock('$env/dynamic/public', () => ({ env: { PUBLIC_GOOGLE_CLIENT_ID: ' web.apps.googleusercontent.com ' } }));
+vi.mock('./config', () => ({
+	SITE_URL: 'https://ochorus.com',
+	API_BASE_URL: '',
+	GOOGLE_CLIENT_ID: 'web.apps.googleusercontent.com'
+}));
 
 const sb = vi.hoisted(() => ({ signInWithIdToken: vi.fn(), signInWithOAuth: vi.fn() }));
 vi.mock('./supabase', () => ({ authEnabled: true, supabase: () => Promise.resolve({ auth: sb }) }));
 
 const { auth } = await import('./auth.svelte');
-const { AUTH_CANCELLED } = await import('./authErrors');
 
 const sha256 = (s: string) => createHash('sha256').update(s).digest('hex');
 
@@ -48,7 +50,7 @@ describe('Google sign-in in the Android app', () => {
 
 	it('says nothing when the reader closes Google’s sheet', async () => {
 		platform.googleIdToken.mockResolvedValue('cancelled');
-		expect(await auth.signInWithGoogle()).toBe(AUTH_CANCELLED);
+		expect(await auth.signInWithGoogle()).toBeNull();
 		expect(sb.signInWithIdToken).not.toHaveBeenCalled();
 	});
 

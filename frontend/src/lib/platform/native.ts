@@ -17,7 +17,7 @@ import { SocialLogin } from '@capgo/capacitor-social-login';
 import { isPlainPrimaryClick } from '../plainClick';
 import { backStack } from './back';
 import { linkTarget } from './links';
-import type { GoogleIdTokenResult, ShareData, ShareResult } from './web';
+import type { ShareData, ShareResult } from './web';
 
 /** Both plugins reject a dismissed sheet with a "Share canceled" error. */
 const shareFailure = (err: unknown): ShareResult =>
@@ -86,6 +86,10 @@ export async function prefsSet(key: string, value: string): Promise<void> {
 export async function prefsRemove(key: string): Promise<void> {
 	await Preferences.remove({ key });
 }
+
+/** A native Google sign-in's outcome: Google's ID token, or why there is none
+ *  (`cancelled` = the reader closed Google's sheet; `failed` = anything else). */
+export type GoogleIdTokenResult = { idToken: string } | 'cancelled' | 'failed';
 
 /** Set up once per launch; a setup that failed is tried again next time. */
 let googleSetup: Promise<void> | null = null;
