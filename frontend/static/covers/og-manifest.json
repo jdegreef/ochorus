@@ -37925,6 +37925,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/1-john": {
+			"ground": "5ef7f6e977f73fb5939d5bf549a615006ec1a91e5197e1d4b04125c14a7d7193",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "f44959d4f75b0d7490fceba75361e3ef0dc393428631835c81668f0e7283e3a1",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/1-peter": {
 			"ground": "d772bb5e89d39906d29587b7fc023861e8d093aa1b258997b7b832598d0dc4ec",
 			"style": "devotional",
@@ -37985,6 +38000,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/2-john": {
+			"ground": "b6cf63e7a14acde4c80573c2c4a175e9e5c360dc29f5b1cd24f255e5c278b802",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "4e6e1a4a1031a0b9b1d72badfd9efa8e73d26823f7b220587d885d0d7fecf111",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ko/2-peter": {
+			"ground": "3a0a860ba7a509e09403eb34d4083662b1919c48faa3105698de4af68ac5b45a",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "58a0b49fde23629e727f467346a141d5c45629d4d82a692e16f4fed17ef69227",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/2-thessalonians": {
 			"ground": "0ca8039028d0481990a3ca1ed40d9f6aa9efbc10354c98d45b5938a3aa222a9f",
 			"style": "devotional",
@@ -38006,6 +38051,21 @@
 			"volume": null,
 			"script": "korean",
 			"fonts": "f87204f253bb63dab98bb9a17a15bf67c3bdaf5e1c7493285542400ca6f3d423",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ko/3-john": {
+			"ground": "204c6df5ad385ef3bb8ed7f5063a41a29c858a87976109396a3020a2b978da86",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "8e40ce313a9676b991889133dd689353d92eeca4935e04b4bd16533d41118519",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -39418,6 +39478,21 @@
 				485
 			]
 		},
+		"ko/jude": {
+			"ground": "2ad9ee452c33bec89efa5d617e632e2422e0928d00849ce950fde20fa811b9de",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "cbea59d01222732f46252bfc57fde81580311f4263e32ea6ac8983652b225df6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/key-teachings-of-a-b-simpson": {
 			"ground": "e9334223c6ea230598f1c68a76d906ea8821135dd4bf9b4e8493767d933a44f0",
 			"style": "originals",
@@ -40421,6 +40496,21 @@
 				178,
 				361
 			]
+		},
+		"ko/revelation": {
+			"ground": "c5e289b3035c8f9a0e29c1138254e7180e33a28200a538e31fdcc185f76def07",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1c5998f54f1b066d0e61a9ef848a701ae40b1b0beb0a1cdb28e577febd2b4e3c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/rise-up-men-of-god-2": {
 			"ground": "24633be6f1fc165b5b79bf7ff5009c700110f55504711a0bca4eaa5fba9eb84d",
