@@ -39220,6 +39220,21 @@
 				389
 			]
 		},
+		"ko/hebrews": {
+			"ground": "bea5ef9afadb104fcbe21c31e9ca304208115b2ba9f7f845c4dc6b0f4aca7d63",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/holy-in-christ": {
 			"ground": "e05a90312fb26864f0aecb44f8b751a3d3ed46cdeeb1efdc8b6affd0fcc61305",
 			"style": "devotional",
