@@ -87,7 +87,7 @@
     "title": "Kapangyarihan mula sa Itaas: Ang Banal na Espiritu",
     "description": "Apat na linggo kasama si R. A. Torrey tungkol sa buhay na puspos ng Espiritu: una, ang bautismo sa Banal na Espiritu at ang kapangyarihang dulot nito para sa paglilingkod; pagkatapos, ang mas malawak na pag-aaral tungkol sa Persona at gawain ng Espiritung nananahan sa bawat mananampalataya.",
     "note": [
-      "Prose only (job #12543): baptism-with-the-holy-spirit and the-person-and-work-of-the-holy-spirit are not in tl yet, so seed_plans creates the row only once both ship. Kapangyarihan mula sa itaas is OWB-tl Luke 24:49’s wording (mabihisan kayo ng kapangyarihan mula sa itaas); Banal na Espiritu as OWB-tl and the tl glossary have it. AI-written."
+      "Prose written ahead (job #12543); goes live with the-person-and-work-of-the-holy-spirit.tl (Ang Persona at Gawain ng Banal na Espiritu, job #12360), baptism-with-the-holy-spirit.tl having already shipped. Kapangyarihan mula sa itaas is OWB-tl Luke 24:49’s wording (mabihisan kayo ng kapangyarihan mula sa itaas); Banal na Espiritu as OWB-tl and the tl glossary have it. AI-written."
     ]
   },
   "praying-men": {

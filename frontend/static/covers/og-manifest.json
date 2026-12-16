@@ -64001,6 +64001,38 @@
 				504
 			]
 		},
+		"tl/the-person-and-work-of-the-holy-spirit": {
+			"ground": "a9a6bb97d9e8f67f2b3b69b647539cf85bf724666809942970779066200c5348",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[184, 102, 416, 131]
+				],
+				"title": [
+					[136, 293, 464, 369],
+					[132, 359, 468, 435],
+					[76, 424, 524, 500]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				243,
+				552
+			]
+		},
 		"tl/the-practice-of-the-presence-of-god": {
 			"ground": "61b5af2893605fbd46a6fc976966ad3865a7dcb45021801bfa6333e2f4c7692a",
 			"style": "press",
