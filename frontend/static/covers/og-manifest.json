@@ -38045,6 +38045,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/2-kings": {
+			"ground": "534fee69e28235b66592d251b4b8ccec713206afccc4de4d0679fb0422446562",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "469160483327b377db6ae8f6ae39613bb1ad7c505a41e98a78c628149de11bfe",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/2-peter": {
 			"ground": "3a0a860ba7a509e09403eb34d4083662b1919c48faa3105698de4af68ac5b45a",
 			"style": "devotional",
