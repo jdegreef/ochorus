@@ -1,0 +1,29 @@
+{
+ "kind": "bio",
+ "slug": "julia-foote",
+ "language": "ru",
+ "job_issue": 11207,
+ "references": [
+  {
+   "reference": "Judges 5:7b",
+   "status": "self_rendered",
+   "block_index": 4
+  },
+  {
+   "reference": "Genesis 16:12",
+   "status": "self_rendered",
+   "block_index": 4
+  },
+  {
+   "reference": "Philippians 3:10",
+   "status": "self_rendered",
+   "block_index": 17
+  },
+  {
+   "reference": "Zechariah 3:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Russian",
+   "block_index": 21
+  }
+ ]
+}
