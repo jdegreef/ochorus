@@ -4,160 +4,169 @@
   "language": "ar",
   "job_issue": 3801,
   "pull_request": null,
+  "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
   "references": [
     {
       "reference": "Genesis 13:15",
       "status": "self_rendered",
-      "block_index": 5
+      "block_index": 5,
+      "why": "Unquoted, re-personed paraphrase of God's promise to Abraham ('Abraham, all that you can see will be yours'); OWB 'فكل الأرض التي تراها أعطيها لك'."
     },
     {
       "reference": "Genesis 15:1",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
+      "block_index": 5,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 20:22",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 8
+      "block_index": 8,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "1 John 3:14",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 8
+      "block_index": 8,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Acts 26:18",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 8
+      "block_index": 8,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
-      "reference": "John 15:1-11",
+      "reference": "John 15:1-4",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 14
+      "block_index": 14,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
-      "reference": "John 15:1-11",
+      "reference": "John 15:5-7",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 15
+      "block_index": 15,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
-      "reference": "John 15:1-11",
+      "reference": "John 15:8-11",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 16
+      "block_index": 16,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Isaiah 5:1",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 19
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 80:8",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 21
+      "block_index": 20,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 80:9-11",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 21
+      "block_index": 20,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 80:12-13",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 22
+      "block_index": 21,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 80:14-16",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 23
+      "block_index": 22,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 80:17-19",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 24
+      "block_index": 23,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 80:17",
       "status": "self_rendered",
-      "block_index": 25
+      "block_index": 24,
+      "why": "Unquoted paraphrase of the psalmist's cry ('O God, touch the man of thy right hand… make him strong'), in the preacher's words."
     },
     {
       "reference": "Psalms 80:19",
       "status": "self_rendered",
-      "block_index": 25
+      "block_index": 24,
+      "why": "Unquoted paraphrase ('turn us again that we might know thee'), in the preacher's words."
     },
     {
       "reference": "John 15:1",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 25
+      "block_index": 24,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 15:4",
       "status": "self_rendered",
-      "block_index": 32
+      "block_index": 31,
+      "why": "Unquoted paraphrase that blends John 15:4 with 15:10 ('Abide in me as I abide in the Father'); the sermon's own word for 'abide' (اثبتوا) is kept in its prose."
     },
     {
       "reference": "Galatians 5:22-23",
-      "status": "self_rendered",
-      "block_index": 38
+      "status": "mined",
+      "block_index": 37,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 1:3",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 39
+      "block_index": 38,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 15:5",
       "status": "self_rendered",
-      "block_index": 42
+      "block_index": 41,
+      "why": "Unquoted, re-personed ('without Him I can do nothing'), in the preacher's words."
     },
     {
       "reference": "John 15:5",
       "status": "self_rendered",
-      "block_index": 43
+      "block_index": 42,
+      "why": "Unquoted, re-personed ('without Him we can do nothing'), in the preacher's words."
     },
     {
       "reference": "John 15:7",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 44
+      "block_index": 43,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "1 John 5:14",
       "status": "self_rendered",
-      "block_index": 59
+      "block_index": 58,
+      "why": "Unquoted allusion ('when we ask things according to his will'), worked into the preacher's prose."
     },
     {
       "reference": "Matthew 5:16",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 60
+      "block_index": 59,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 15:9",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 60
+      "block_index": 59,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 15:11",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 60
+      "block_index": 59,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     }
   ]
 }
