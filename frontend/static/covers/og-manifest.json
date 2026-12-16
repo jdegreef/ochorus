@@ -40211,6 +40211,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/nehemiah": {
+			"ground": "be740413dbd924bb7b2d2cff6d881c9e135224f3f9cb545f64b1698469f68185",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "e2a6c4937cbe1a2a927442092a879d5615ff8e4cc491c1f332a5bd7cd841c1f7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/numbers": {
 			"ground": "fd9d00b6874f046b16ee7f443bf16a18cd28334147525b3f7115440ada5d96c3",
 			"style": "devotional",
