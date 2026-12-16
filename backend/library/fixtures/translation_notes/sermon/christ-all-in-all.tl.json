@@ -1,0 +1,142 @@
+{
+ "kind": "sermon",
+ "slug": "christ-all-in-all",
+ "language": "tl",
+ "job_issue": 12421,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Luke 2:10-11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4,
+   "why": "OWB quoted from \"May dala akong\"; Moody's \"Behold\" opening is OWB's \"Huwag kayong matakot\" sentence, left out as Moody leaves out \"Fear not\""
+  },
+  {
+   "reference": "Romans 8:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5,
+   "why": "OWB's clause with the subject supplied in brackets"
+  },
+  {
+   "reference": "Revelation 22:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 7
+  },
+  {
+   "reference": "Isaiah 49:24-25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 18
+  },
+  {
+   "reference": "Psalm 116:8",
+   "status": "self_rendered",
+   "block_index": 19
+  },
+  {
+   "reference": "Job 33:24-28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 19,
+   "why": "OWB-tl's plural (\"sila\") followed where Moody's KJV has \"him\"; verse 27, which Moody skips, is marked with an ellipsis"
+  },
+  {
+   "reference": "John 14:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22
+  },
+  {
+   "reference": "Nehemiah 9:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36
+  },
+  {
+   "reference": "Isaiah 41:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36,
+   "why": "OWB's closing words, where Moody's paraphrase adds \"I will lead thee\""
+  },
+  {
+   "reference": "John 8:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 40
+  },
+  {
+   "reference": "Matthew 5:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 45
+  },
+  {
+   "reference": "2 Corinthians 3:2",
+   "status": "self_rendered",
+   "block_index": 45
+  },
+  {
+   "reference": "James 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 60
+  },
+  {
+   "reference": "Matthew 11:28-29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 62
+  },
+  {
+   "reference": "John 3:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 63
+  },
+  {
+   "reference": "Mark 11:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 70
+  },
+  {
+   "reference": "Psalm 23:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 76
+  },
+  {
+   "reference": "Colossians 3:2",
+   "status": "self_rendered",
+   "block_index": 85
+  },
+  {
+   "reference": "Proverbs 18:24",
+   "status": "self_rendered",
+   "block_index": 87
+  },
+  {
+   "reference": "Isaiah 53:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 95,
+   "why": "OWB-tl's first person plural (\"aming\") followed where Moody's KJV has \"our\""
+  },
+  {
+   "reference": "Colossians 3:11",
+   "status": "self_rendered",
+   "block_index": 100,
+   "why": "Moody's \"Our all in all\"; OWB reads \"Si Cristo ang lahat, at Siya ay nasa lahat\""
+  }
+ ]
+}

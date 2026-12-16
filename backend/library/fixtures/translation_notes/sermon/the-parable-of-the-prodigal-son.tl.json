@@ -1,0 +1,63 @@
+{
+ "kind": "sermon",
+ "slug": "the-parable-of-the-prodigal-son",
+ "language": "tl",
+ "job_issue": 12467,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Luke 15:1-2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "Luke 15:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 26
+  },
+  {
+   "reference": "Luke 15:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29
+  },
+  {
+   "reference": "Luke 15:16",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "Re-personed from the third person (OWB: “walang nagbibigay sa kaniya ng anuman”) to apply the verse to the hearer."
+  },
+  {
+   "reference": "Luke 15:19",
+   "status": "self_rendered",
+   "block_index": 34,
+   "why": "Lloyd-Jones's “give me” / “make me” wordplay on the son's speech; OWB reads “Ituring mo na lamang akong…”, so the preacher's own wording is kept."
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 48
+  },
+  {
+   "reference": "Luke 15:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 55
+  },
+  {
+   "reference": "Luke 15:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 56
+  },
+  {
+   "reference": "Galatians 3:13",
+   "status": "self_rendered",
+   "block_index": 52,
+   "why": "Allusion re-personed to the first person singular; OWB: “nang Siya ay maging sumpa alang-alang sa atin”."
+  }
+ ]
+}
