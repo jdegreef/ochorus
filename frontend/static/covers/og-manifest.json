@@ -65294,6 +65294,21 @@
 				476
 			]
 		},
+		"uk/1-chronicles": {
+			"ground": "bb3c14f8fd8a29aa01210166a26d7e6922525a2c97f2ac965aa2cf9ad5661969",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/1-corinthians": {
 			"ground": "e6c8cbb3d3f83c2ae873f7800eb230205e46c961e80df29b5271afe09e634b44",
 			"style": "devotional",
@@ -65311,6 +65326,21 @@
 		},
 		"uk/1-john": {
 			"ground": "287c498776a3f70d76f71119f745c3d1f553eb524b68a9304b2d0a6114274383",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/1-kings": {
+			"ground": "ce579d85cf6e7d7d1fde5b18055e5816b17bfe7173a7b22b19997f4f22e0bcef",
 			"style": "devotional",
 			"volume": null,
 			"script": "cyrillic",
@@ -65384,6 +65414,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"uk/2-chronicles": {
+			"ground": "9357603c56e3d2ce7c40b03a60c0e4a3d1ab27e9cbd752a3edaacd358e042470",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/2-corinthians": {
 			"ground": "bbfaefe233e04160580a034b69a15b23624e0f17fa16e60983f2c68a07077d67",
 			"style": "devotional",
@@ -65414,8 +65459,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"uk/2-kings": {
+			"ground": "a8f086dca2d07675dbc99cbb46431fbf46ab9e9661f101071d907b9457833051",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/2-peter": {
 			"ground": "038a39e31f692f8624e028d6ecffa1fd8773649e13797a6984ebd4e751b7a3ba",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/2-samuel": {
+			"ground": "6e08f7d0427ffdadb507ab09e74dcb0ec4a516717afef545948c0fa8470934ce",
 			"style": "devotional",
 			"volume": null,
 			"script": "cyrillic",
@@ -66073,6 +66148,21 @@
 		},
 		"uk/exodus": {
 			"ground": "c0b1e72b566f3ef562d31f8af658006d26d1dbb1d80125c2c87ee0d520e3746e",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/ezra": {
+			"ground": "9829f5fc823610511c006a3da1ad34704ec106d4451a7ad2a2db3bc8b5a93cc8",
 			"style": "devotional",
 			"volume": null,
 			"script": "cyrillic",
@@ -67040,6 +67130,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"uk/nehemiah": {
+			"ground": "77916e3dda94a1a621b6f184bbef4b2b0f5cec6e2ccf80a1298dc96757f37a57",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"uk/numbers": {
 			"ground": "81b35f79a0d6c3327fe6e48e75bab9c572aadf3f61e27576810826e20b25e0c1",
