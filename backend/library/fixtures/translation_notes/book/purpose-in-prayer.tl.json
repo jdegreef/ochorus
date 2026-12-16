@@ -3,7 +3,7 @@
  "slug": "purpose-in-prayer",
  "language": "tl",
  "job_issue": 12345,
- "pull_request": null,
+ "pull_request": 12692,
  "note": [
   "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work (from its launch, 2026-12-16). A `mined` row is a quotation whose words are exact OWB-tl; a `self_rendered` row is a verse the author adapts, re-persons or argues from the KJV wording, rendered by the translator. Where OWB's wording differs from the KJV the author quotes, the translation follows OWB."
  ],
