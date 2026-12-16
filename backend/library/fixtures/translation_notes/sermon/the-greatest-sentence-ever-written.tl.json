@@ -1,0 +1,62 @@
+{
+ "kind": "sermon",
+ "slug": "the-greatest-sentence-ever-written",
+ "language": "tl",
+ "job_issue": 12458,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "1 John 4:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "quotes the closing clause of 4:8 verbatim from OWB"
+  },
+  {
+   "reference": "Isaiah 55:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9
+  },
+  {
+   "reference": "Hebrews 12:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "Isaiah 63:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 17,
+   "why": "opening clause of 63:9 quoted, as Torrey does"
+  },
+  {
+   "reference": "1 John 3:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 19,
+   "why": "Torrey cites 1 John 3:1, 2 but quotes only the first clause of 3:1; OWB's opening clause quoted"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "Matthew 27:46",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22,
+   "why": "the cry itself quoted from OWB's rendering of 27:46"
+  },
+  {
+   "reference": "Isaiah 53:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 25,
+   "why": "OWB's first person plural (\"aming\"/\"amin\") followed where KJV has \"our\"/\"we\""
+  }
+ ]
+}
