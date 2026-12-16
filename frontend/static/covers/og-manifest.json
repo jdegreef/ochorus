@@ -60814,6 +60814,122 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/around-the-wicket-gate": {
+			"ground": "14a6a77b6503c7ef692d32d9978e7e2ecfbc937a3d5b66f1abacc090eaf92a8a",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0.025,
+			"caps": false,
+			"sitemark": null
+		},
+		"tl/at-the-masters-feet": {
+			"ground": "aace0c979f798d8ed6a3920837247cec7fb05ed7eda129653d6e1674e0167c33",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[104, 102, 496, 131]
+				],
+				"title": [
+					[156, 289, 444, 371],
+					[106, 360, 494, 442]
+				],
+				"subtitle": [
+					[74, 514, 526, 535],
+					[75, 535, 525, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
+		"tl/epistles-of-ignatius": {
+			"ground": "6668f605befcb0117c43e9cf7c39b37078259118cc557a200d821d1be0e47d4e",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.75,
+			"lift": 1.2,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[101, 102, 499, 131]
+				],
+				"title": [
+					[77, 304, 523, 366],
+					[133, 349, 467, 411]
+				],
+				"subtitle": [
+					[127, 440, 473, 461],
+					[140, 461, 460, 482]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
+		},
+		"tl/humility-2": {
+			"ground": "255e68e7ebd614dceb39ede287b1d8e040fd18d1a3f81b7d619205abdfc9928d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[149, 102, 451, 131]
+				],
+				"title": [
+					[111, 268, 489, 373],
+					[228, 360, 372, 465]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				275,
+				520
+			]
+		},
 		"to-autolycus": {
 			"ground": "728c9aa1f397881c9df9206cbd5b584cf0689c0108e5fd8e96d12cc11befa9ea",
 			"style": "house",
