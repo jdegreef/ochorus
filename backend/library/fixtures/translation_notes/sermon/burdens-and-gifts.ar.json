@@ -3,72 +3,109 @@
  "slug": "burdens-and-gifts",
  "language": "ar",
  "job_issue": 11065,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
    "reference": "Isaiah 40:28-31",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 6
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 40:31",
+   "status": "mined",
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 40:31",
+   "status": "mined",
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 11:29-30",
-   "status": "self_rendered",
-   "block_index": 9
+   "status": "mined",
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 8:9",
    "status": "self_rendered",
-   "block_index": 15
+   "block_index": 15,
+   "why": "Evans's own paraphrase, spoken to the hearer ('if you have not the Holy Spirit, you are none of his'); OWB 'ومن ليس فيه روح المسيح فليس هو للمسيح'."
   },
   {
    "reference": "1 Corinthians 12:11",
    "status": "self_rendered",
-   "block_index": 15
+   "block_index": 15,
+   "why": "Evans's paraphrase ('the Holy Spirit gives gifts to everyone as he wills'), repeated as a refrain; OWB 'ويعطي كلّ واحد على حدة كما يشاء'."
   },
   {
    "reference": "Ephesians 4:12",
    "status": "self_rendered",
-   "block_index": 19
+   "block_index": 19,
+   "why": "Evans's own sentence about church leadership, built on the verse; OWB 'ليجهّزوا القدّيسين لعمل الخدمة'."
   },
   {
    "reference": "1 Samuel 4:9",
    "status": "self_rendered",
-   "block_index": 30
+   "block_index": 30,
+   "why": "Evans's loose retelling of the Philistines' cry ('fight like men… be strong… let us die courageously'); OWB 'تشجّعوا أيها الفلسطينيون وكونوا رجالًا … كونوا رجالًا وقاتلوا!'."
   },
   {
    "reference": "1 Samuel 4:21",
-   "status": "self_rendered",
-   "block_index": 30
+   "status": "mined",
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Judges 21:25",
+   "status": "mined",
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Exodus 25:40",
    "status": "self_rendered",
-   "block_index": 40
+   "block_index": 48,
+   "why": "Evans's paraphrase of the charge to Moses ('make sure you follow the pattern implicitly'); the sermon's word 'المثال' (pattern) runs through it. OWB 'احرص على أن تصنعها على النموذج الذي يُعرَض عليك في الجبل'."
   },
   {
    "reference": "Numbers 4:15",
    "status": "self_rendered",
-   "block_index": 48
+   "block_index": 48,
+   "why": "Evans's summary of the chapter ('the sons of Kohath shall bear the Ark'), said twice; OWB 4:15 'يأتي بنو قهات ليحملوها' names the holy things, not the Ark alone."
   },
   {
    "reference": "John 17:15",
-   "status": "self_rendered",
-   "block_index": 54
+   "status": "mined",
+   "block_index": 54,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 17:20",
+   "status": "mined",
+   "block_index": 54,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 17:20-21",
    "status": "self_rendered",
-   "block_index": 55
+   "block_index": 55,
+   "why": "Evans re-voices the prayer for Nanaimo in 2006 ('that you will make them one … so that Nanaimo will know'); OWB 'يا أبتِ، أسألك أن يكونوا جميعهم واحدًا'."
   },
   {
    "reference": "Hebrews 12:1",
    "status": "self_rendered",
-   "block_index": 60
+   "block_index": 60,
+   "why": "A prayer that borrows the verse in the first person ('the sin that so easily ties me down'); OWB 'والخطيئة التي تلتفّ حولنا بسهولة'."
   },
   {
    "reference": "1 John 1:9",
    "status": "self_rendered",
-   "block_index": 62
+   "block_index": 62,
+   "why": "A prayer of thanks that borrows the verse's end ('that we might be cleansed from all unrighteousness'); OWB 'ويطهّرنا من كلّ إثم'."
   }
  ]
 }
