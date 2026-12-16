@@ -25969,6 +25969,36 @@
 				487
 			]
 		},
+		"hi/habakkuk": {
+			"ground": "b83c2d2d2659b671515440e5af20227ab97b0bfe7a215e0b351bab6fb2164b44",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/haggai": {
+			"ground": "6986aa44a37a4cd74aca4eadfcaf192c7dcba79a3ac950be4a5a1d77d1528a56",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/he-holds-my-tomorrows": {
 			"ground": "ae4fe9da8e18614408494fa882505d9f7ef0ad2f97777a50ef4030583713068e",
 			"style": "lettered",
@@ -26586,6 +26616,21 @@
 				511
 			]
 		},
+		"hi/malachi": {
+			"ground": "dc6bf4ffbde0560cbdf2fd5bc2045d81a15e647347745da5eb67f60c021feb7a",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/men-and-women-who-gave-everything-2": {
 			"ground": "e9d66b1d7379f8a44bc2199a8f5ceed76cb00c7b3f7e49e99c210570c51264d1",
 			"style": "originals",
@@ -26709,6 +26754,21 @@
 				498
 			]
 		},
+		"hi/micah": {
+			"ground": "9f9447d79a01e15b3f04f01165ff097d0fe49b738126f4bb118345a9b193baa2",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/ministry-of-intercession": {
 			"ground": "fb6150208a49aa578892c2844e53a2765c405fc4fe1454f22d7a79dfe727e45d",
 			"style": "devotional",
@@ -26757,6 +26817,21 @@
 				255,
 				544
 			]
+		},
+		"hi/nahum": {
+			"ground": "bc341d4ed36629cf1b6dc08814ff2fefae9224edd174e337e5ae607a1157fbe3",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"hi/necessity-of-prayer": {
 			"ground": "ae8835b6de0627925693c8efcde107fe8eee8c7f0ac0c7971b58bcfacb709899",
@@ -28368,6 +28443,36 @@
 				297,
 				498
 			]
+		},
+		"hi/zechariah": {
+			"ground": "ccaa8cc48227a5a15803de453d7f20f64d90af6c8055babe060ecb31f9aeb1ea",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/zephaniah": {
+			"ground": "1e2b659b4a7ea01255c209a3799a43d52cfbfc384ccf19b5747faa339daff88b",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"hide-it-post-it-say-it-children": {
 			"ground": "9e107b63645281cc5921f4bb69022704cd03c2279361ea7d7169bbd53f91a97d",

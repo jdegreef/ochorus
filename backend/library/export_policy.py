@@ -943,6 +943,13 @@ EXPORT_PILOT = frozenset({
     ("amos", "hi"),
     ("obadiah", "hi"),
     ("jonah", "hi"),
+    ("micah", "hi"),
+    ("nahum", "hi"),
+    ("habakkuk", "hi"),
+    ("zephaniah", "hi"),
+    ("haggai", "hi"),
+    ("zechariah", "hi"),
+    ("malachi", "hi"),
 })
 
 
