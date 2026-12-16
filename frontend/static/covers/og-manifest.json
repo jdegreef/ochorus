@@ -32724,6 +32724,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ja/2-timothy": {
+			"ground": "9b3350419402fbbe10aea791b38af1ebc30bf6fea14fabb223a981adf5936b18",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "332f32cb6ee3c85b833fd6d96967e6f455240168ec82d38dc08bbcb88e3c4552",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/a-call-to-the-unconverted": {
 			"ground": "5b5c3750cd740effd59b26d252b2226648bfdb0fb4776b112a4657e2ddeccc09",
 			"style": "press",
