@@ -35460,6 +35460,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/titus": {
+			"ground": "a03b89ab7187a3e217951c99a9eebe3efba1b2b3ff352eeb1f4a78468a83b84a",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "ba1ceaf0b25f40a9fcce3701862324568511f7ce5d745234b5590b18fc1a6558",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/true-vine": {
 			"ground": "1e0fad1a8e067457fbba99e9701132b242d8853492553de53c780d60cc8f3c73",
 			"style": "devotional",

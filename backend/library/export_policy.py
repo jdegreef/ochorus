@@ -897,6 +897,7 @@ EXPORT_PILOT = frozenset({
     ("2-thessalonians", "ja"),
     ("1-timothy", "ja"),
     ("2-timothy", "ja"),
+    ("titus", "ja"),
     # The Hindi Bible: OWB's Hindi Balanced text
     # (build_owb_book --language hi), beginning with three Gospels and Genesis,
     # then Acts and Paul's letters.
