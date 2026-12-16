@@ -1,0 +1,125 @@
+{
+ "why": "Slips in Ever-Increasing Faith, found while translating it to Indonesian (job #11571): transcription typos (‘minstered’, ‘hosiptals’, ‘gloryify’, ‘abunance’, ‘delivance’, ‘condtion’, ‘finshed’, ‘understook’, ‘imbred’, ‘langauge’, ‘Scandanavia’), dropped words and full stops, ‘lead’ for ‘led’, ‘firsthand’ for ‘first and’, ‘set for’ for Acts 2:33's ‘shed forth’, ‘Belgium Congo’, ‘Weston-super-mare’, a misplaced space before a quotation mark, and ‘verse 30’ for the Acts 4:31 words it introduces.",
+ "replacements": [
+  [
+   "an inpartation of His very life",
+   "an impartation of His very life"
+  ],
+  [
+   "For a brief while He minstered on the earth",
+   "For a brief while He ministered on the earth"
+  ],
+  [
+   "I picked up by tools",
+   "I picked up my tools"
+  ],
+  [
+   "I have been turned out of two hosiptals",
+   "I have been turned out of two hospitals"
+  ],
+  [
+   "my wife asked me,“ Which way",
+   "my wife asked me, “Which way"
+  ],
+  [
+   "Revivals in Scandanavia",
+   "Revivals in Scandinavia"
+  ],
+  [
+   "I had an unmanagable temper",
+   "I had an unmanageable temper"
+  ],
+  [
+   "you can gloryify God",
+   "you can glorify God"
+  ],
+  [
+   "in connection with Brother Wigglesworth’s minstry there",
+   "in connection with Brother Wigglesworth’s ministry there"
+  ],
+  [
+   "Weston-super-mare",
+   "Weston-super-Mare"
+  ],
+  [
+   "He has abunance of grace",
+   "He has abundance of grace"
+  ],
+  [
+   "Himself tok our infirmities",
+   "Himself took our infirmities"
+  ],
+  [
+   "there is delivance for you today",
+   "there is deliverance for you today"
+  ],
+  [
+   "They lead me up a staircase",
+   "They led me up a staircase"
+  ],
+  [
+   "Note the words of verse 30",
+   "Note the words of verse 31"
+  ],
+  [
+   "See that it is God who hath set for that which you see and hear today.",
+   "See that it is God who hath shed forth that which you see and hear today."
+  ],
+  [
+   "it will impossible for any man",
+   "it will be impossible for any man"
+  ],
+  [
+   "It it a luxury",
+   "It is a luxury"
+  ],
+  [
+   "like wonderful condtion",
+   "like wonderful condition"
+  ],
+  [
+   "you are finshed with",
+   "you are finished with"
+  ],
+  [
+   "He was traveling firsthand I was traveling second class.",
+   "He was traveling first and I was traveling second class."
+  ],
+  [
+   "of His rightful place, Many are",
+   "of His rightful place. Many are"
+  ],
+  [
+   "deacon of the Presbyterian Church She had",
+   "deacon of the Presbyterian Church. She had"
+  ],
+  [
+   "unless God understook",
+   "unless God undertook"
+  ],
+  [
+   "As soon at it was 9:30",
+   "As soon as it was 9:30"
+  ],
+  [
+   "the prophet must prophecy according",
+   "the prophet must prophesy according"
+  ],
+  [
+   "Every imbred sin must go",
+   "Every inbred sin must go"
+  ],
+  [
+   "laboring for God in the Belgium Congo",
+   "laboring for God in the Belgian Congo"
+  ],
+  [
+   "And He gives me langauge that",
+   "And He gives me language that"
+  ],
+  [
+   "It was impossible Talk?",
+   "It was impossible. Talk?"
+  ]
+ ]
+}

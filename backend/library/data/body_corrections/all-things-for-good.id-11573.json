@@ -1,0 +1,85 @@
+{
+ "why": "Slips in All Things for Good, found while translating it to Indonesian (job #11573): KJV words mis-transcribed (‘Thy prayer of faith’, ‘Knowest therefore’), ‘-fullness’ for ‘-fulness’ (thankfulness, watchfulness, faithfulness, fruitfulness, sinfulness, cheerfulness), a lost hyphen in ‘in-being’, OCR punctuation and markup slips (‘1<b>.’, ‘(ii )’, ‘11.)’, two apostrophes for an opening quotation mark, italics spilling past ‘Answer.’), a missing possessive and missing clause punctuation, and the KJV colon in 1 Corinthians 6:11.",
+ "replacements": [
+  [
+   "Thy prayer of faith shall save the sick",
+   "The prayer of faith shall save the sick"
+  ],
+  [
+   "chirps forth thankfullness",
+   "chirps forth thankfulness"
+  ],
+  [
+   "<p>1<b>. The evil of affliction",
+   "<p>1. <b>The evil of affliction"
+  ],
+  [
+   "circumspection and watchfullness",
+   "circumspection and watchfulness"
+  ],
+  [
+   "''<i> I am more brutish than any man",
+   "“<i>I am more brutish than any man"
+  ],
+  [
+   "(Psalm xcvii. 11.)",
+   "(Psalm xcvii. 11)."
+  ],
+  [
+   "Knowest therefore that the Lord thy God",
+   "Know therefore that the Lord thy God"
+  ],
+  [
+   "In faithfullness thou hast afflicted me",
+   "In faithfulness thou hast afflicted me"
+  ],
+  [
+   "a psalm of thankfullness",
+   "a psalm of thankfulness"
+  ],
+  [
+   "in fruitfullness as the vine",
+   "in fruitfulness as the vine"
+  ],
+  [
+   "(ii ) A love of complacency",
+   "(ii.) A love of complacency"
+  ],
+  [
+   "The disciples love to Christ",
+   "The disciples’ love to Christ"
+  ],
+  [
+   "The flower of love kills the weed of sin though sin does not die perfectly yet it dies daily.",
+   "The flower of love kills the weed of sin; though sin does not die perfectly, yet it dies daily."
+  ],
+  [
+   "It not only enlightens, but quickens it makes alive",
+   "It not only enlightens, but quickens; it makes alive"
+  ],
+  [
+   "And such were some of you but ye are sanctified",
+   "And such were some of you: but ye are sanctified"
+  ],
+  [
+   "<i>Answer. By </i>being",
+   "<i>Answer. </i>By being"
+  ],
+  [
+   "(2). The sense of their own sinfullness",
+   "(2). The sense of their own sinfulness"
+  ],
+  [
+   "The feeling of sinfullness in the saints",
+   "The feeling of sinfulness in the saints"
+  ],
+  [
+   "all helps to cheerfullness",
+   "all helps to cheerfulness"
+  ],
+  [
+   "(ii.) This in being of corruption",
+   "(ii.) This in-being of corruption"
+  ]
+ ]
+}

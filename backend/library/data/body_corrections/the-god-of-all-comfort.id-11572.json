@@ -1,0 +1,57 @@
+{
+ "why": "Slips in The God of All Comfort, found while translating it to Indonesian (job #11572): miscitations (‘Psalm 18:10’ for Proverbs 18:10, ‘Psalm 7:22-24’ for 2 Samuel 7:22-24, ‘Zechariah 11:27’ for 11:17, ‘John 12:49’ for the John 8:28 words, ‘John 20:30’ for a quotation that runs into 20:31), stray ESV footnote letters (‘themd’, ‘people,e’), ‘Creden’ for Cruden, a split ‘di vinely’, and modernisation slips (‘is’ for ‘if’, a lower-case sentence start, ‘straight’ for Faber's ‘strait’, ‘the reveals’, ‘You, O Christ, is’).",
+ "replacements": [
+  [
+   "(John 20:30)",
+   "(John 20:30-31)"
+  ],
+  [
+   "Creden, in his Concordance",
+   "Cruden, in his Concordance"
+  ],
+  [
+   "(Psalm 18:10)",
+   "(Proverbs 18:10)"
+  ],
+  [
+   "(Psalm 7:22-24)",
+   "(2 Samuel 7:22-24)"
+  ],
+  [
+   "doing for themd great and awesome things by driving out before your people,e whom",
+   "doing for them great and awesome things by driving out before your people, whom"
+  ],
+  [
+   "“I do nothing on my own authority, but speak just as the Father taught me.” (John 12:49)",
+   "“I do nothing on my own authority, but speak just as the Father taught me.” (John 8:28)"
+  ],
+  [
+   "di vinely",
+   "divinely"
+  ],
+  [
+   "(Zechariah 11:27)",
+   "(Zechariah 11:17)"
+  ],
+  [
+   "a good mother’s heart is she should be supposed",
+   "a good mother’s heart if she should be supposed"
+  ],
+  [
+   "for they are unsafe. but in God’s care",
+   "for they are unsafe. But in God’s care"
+  ],
+  [
+   "Though rough and straight the road",
+   "Though rough and strait the road"
+  ],
+  [
+   "from the reveals we have been considering",
+   "from the revelations we have been considering"
+  ],
+  [
+   "You, O Christ, is all I want",
+   "You, O Christ, are all I want"
+  ]
+ ]
+}
