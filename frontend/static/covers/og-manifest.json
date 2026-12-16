@@ -36284,6 +36284,21 @@
 				499
 			]
 		},
+		"ja/zechariah": {
+			"ground": "4c5c00e8a81f1f08f035aff947e9013d5c4bfcf7ab310364d222ab46372a0ca6",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "50c81ae8802ca34ce49225120f7e96906065b361f0b931926466465c80be0185",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/zephaniah": {
 			"ground": "9898eda2a264504c1da2dd62984a5a0d2f4f9fabf0c247ec37978ab3d7fa4916",
 			"style": "devotional",
