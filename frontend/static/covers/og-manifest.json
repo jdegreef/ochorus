@@ -34699,6 +34699,21 @@
 				361
 			]
 		},
+		"ja/revelation": {
+			"ground": "d5bb8a7ef9b2659350c36b50e2fbd6d5628dde4c52b0b48bcec626a94339dc9a",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d8cf234fcb618c3a1d77bb3d3d19cf4c7051eae6c8b6ad1bc94aaf2d0f1ef705",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/revival-lectures": {
 			"ground": "a21367c3d740289c74c599742f0bc5038c429a6b288ba6472672431c42c254b2",
 			"style": "revival",
