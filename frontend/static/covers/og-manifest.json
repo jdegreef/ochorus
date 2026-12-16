@@ -66713,6 +66713,21 @@
 				377
 			]
 		},
+		"uk/leviticus": {
+			"ground": "4c8701e18bd5603bea1288f1a15b2a66dab927089d6d3749e54678e46d650fa7",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/life-and-diary-of-david-brainerd": {
 			"ground": "8c2cf0058400b377f13269dbb6da21ac7c7a1027286329fb21a63df4f86fd446",
 			"style": "enlightenment",
