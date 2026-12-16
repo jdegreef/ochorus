@@ -34186,6 +34186,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ja/joel": {
+			"ground": "5423a6943b63e9fd68ceb349e9fa91418d27baab5b28779e16612cea3aa7756c",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "cc6dbdfade18dbfacbf00f2d41bf06af3f5a08690f2853de9a943bbe997afe42",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/joshua": {
 			"ground": "9b3479c1caa5d677140f0b4661f0d15396c421efc80005f7bef4df02fdb8ca7c",
 			"style": "devotional",
