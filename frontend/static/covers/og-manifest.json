@@ -39700,6 +39700,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/joel": {
+			"ground": "03f6bcfb9a11cddbaabd2718ae61704f7d0daa52d50901c83c2cba6bb26619de",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "56e5f66568691ed8003119020bad14bf8682cff3957f0542454ffcecf7fcc25d",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/john-hyde-a-life-children": {
 			"ground": "bda9d5a04992546f217aac79f5c5aa3b050e7909744ab5efc9a7f9d6767c7535",
 			"style": "young",
