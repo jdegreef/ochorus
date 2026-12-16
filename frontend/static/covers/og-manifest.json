@@ -25810,6 +25810,21 @@
 				489
 			]
 		},
+		"hi/james": {
+			"ground": "33e41fe9e204d57c66300eba1c729877417b7fff2bf793169b2688fe3afa10e1",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/jesus-himself-2": {
 			"ground": "79cdd6f400cd95e423e4ba146d6c814f59e36c3b36b93d54ab617fc9a5133946",
 			"style": "devotional",
