@@ -67328,6 +67328,21 @@
 				409
 			]
 		},
+		"uk/revelation": {
+			"ground": "589be9e044d4a43017c23245acb6065875beb24d641a6bd0f97cfc8b28082c26",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/revival-lectures": {
 			"ground": "bf8352798d5aaf24e81e7dc490b0661963a1fb56855b50611be0a53a913cc908",
 			"style": "revival",
