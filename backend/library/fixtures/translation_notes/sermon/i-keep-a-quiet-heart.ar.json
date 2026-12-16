@@ -3,93 +3,133 @@
  "slug": "i-keep-a-quiet-heart",
  "language": "ar",
  "job_issue": 11869,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
    "reference": "Psalm 19:14",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "Elliot's opening prayer adapts the verse to 'all our hearts' and 'our strength and our redeemer'; it now follows OWB's words ('ما ينطق به فمي… مقبولًا أمامك') where she does, but OWB's 'صخرتي' and the singular are hers to change."
   },
   {
-   "reference": "Mark 4:35b",
+   "reference": "Mark 4:35",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Mark 4:36",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Mark 4:37",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Mark 4:38a",
+   "reference": "Mark 4:38",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Mark 4:38b",
-   "status": "self_rendered"
-  },
-  {
-   "reference": "Mark 4:38b",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "reference": "Mark 4:38",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "Elliot reads 'don't you care if we drown?' and then contrasts it with 'perish', 'a different translation from the one I read'; OWB's words with her reading's verb 'نغرق' kept, so the contrast with OWB's 'سنموت' in block 20 still stands."
   },
   {
    "reference": "Mark 4:39",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 4:39",
+   "status": "mined",
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Mark 4:40",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Mark 4:41",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Philippians 4:6a",
+   "reference": "Mark 4:41",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 4:38",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Philippians 4:6",
+   "status": "mined",
+   "block_index": 50,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Hebrews 13:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Jeremiah 31:3b",
+   "reference": "Jeremiah 31:3",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Deuteronomy 33:27a",
+   "reference": "Deuteronomy 33:27",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 69,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Genesis 50:20a",
+   "reference": "Genesis 50:20",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 75,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Daniel 3:18a",
+   "reference": "Daniel 3:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 78,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Luke 11:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 87,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 16:5",
-   "status": "self_rendered"
+   "status": "self_rendered",
+   "block_index": 102,
+   "why": "Elliot reads an 'assigned' rendering ('Lord, you have assigned me my portion and my cup') and builds on it: 'Everything that happens has been assigned.' OWB reads 'الرب هو النصيب الذي أُعطيته والكأس التي أشربها', without the assigning, so her wording is kept."
+  },
+  {
+   "reference": "Psalm 16:5",
+   "status": "self_rendered",
+   "block_index": 103,
+   "why": "Repetition of the same 'assigned' rendering, kept for the same reason."
   }
  ]
 }
