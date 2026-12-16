@@ -1,0 +1,284 @@
+{
+ "kind": "sermon",
+ "slug": "the-immutability-of-god",
+ "language": "ar",
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
+ "references": [
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 8:9",
+   "status": "mined",
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Spurgeon argues the name should be translated 'Jehovah' ('for so it should be translated'), so 'يهوه' stays where OWB has 'الرب'; the rest of the verse is OWB's."
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Exodus 3:14",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hebrews 6:18",
+   "status": "mined",
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 1:19",
+   "status": "mined",
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 1:20",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "Spurgeon's 'yea, yea' sums up 2 Cor 1:20; OWB reads 'ففيه كلّ واحد منها «نعم»… «آمين»'."
+  },
+  {
+   "reference": "1 Corinthians 3:12",
+   "status": "mined",
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 16:28",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "Re-personed to the hearers ('lest ye also come'); OWB has 'حتّى لا يأتوا هم أيضًا إلى مكان العذاب هذا', whose words it now uses."
+  },
+  {
+   "reference": "Hebrews 10:31",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Numbers 23:19",
+   "status": "mined",
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 46:10",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Spurgeon's summary ('He hath done all his will, and he hath accomplished all his purpose'), not one verse's wording; nearest is OWB Isa 46:10 'إنّ قصدي يثبت وإنّي أنفّذ كل ما أريد'."
+  },
+  {
+   "reference": "Isaiah 14:31",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Spurgeon's paraphrase of the oracles on Philistia (cf. Isa 14:31, OWB 'أيها الباب، ولول!'); no verse names Ashdod and Gaza this way."
+  },
+  {
+   "reference": "Numbers 24:18",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Spurgeon's paraphrase of the oracles on Edom ('Edom shall be a prey, and shall be destroyed'); OWB Num 24:18 'يصير أدوم ملكًا له' does not carry 'destroyed'."
+  },
+  {
+   "reference": "Isaiah 38:5",
+   "status": "mined",
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 9:13",
+   "status": "mined",
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 9:11",
+   "status": "mined",
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 9:12",
+   "status": "mined",
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 22:14",
+   "status": "mined",
+   "block_index": 36,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 42:36",
+   "status": "mined",
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Lamentations 3:1",
+   "status": "mined",
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 53:3",
+   "status": "mined",
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 3:18",
+   "status": "mined",
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 25:6",
+   "status": "mined",
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  }
+ ]
+}
