@@ -66004,6 +66004,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"uk/daniel": {
+			"ground": "57ee331514cd3ae695fa98d169c740607bee63db524d05ecf415ff2bb51d60df",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/daughters-of-the-king-1": {
 			"ground": "f9cfde004acad1b79a9134b24662b65cc1c9ca624402b3d8a462f875afbc3f81",
 			"style": "young",
@@ -66178,6 +66193,21 @@
 		},
 		"uk/exodus": {
 			"ground": "c0b1e72b566f3ef562d31f8af658006d26d1dbb1d80125c2c87ee0d520e3746e",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/ezekiel": {
+			"ground": "d2e08aa48bf6ef3218273a5ed313f3af5f89c150da85b4e7a4e12bac3e0e3f60",
 			"style": "devotional",
 			"volume": null,
 			"script": "cyrillic",
@@ -66937,6 +66967,21 @@
 				173,
 				377
 			]
+		},
+		"uk/lamentations": {
+			"ground": "b3b32a7fe0a159251eb11e7ca08a32050c54ac24fcb54e183855af0493447879",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"uk/leviticus": {
 			"ground": "4c8701e18bd5603bea1288f1a15b2a66dab927089d6d3749e54678e46d650fa7",
