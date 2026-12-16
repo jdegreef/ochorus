@@ -24768,6 +24768,21 @@
 				501
 			]
 		},
+		"hi/1-chronicles": {
+			"ground": "32639fa15dfcec2447809d43b75e6d90728e3fc3ecc6395553dfdd23482f8e1c",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/1-corinthians": {
 			"ground": "5d46e03ed59de1226c71ed0b72c0ced1a19aeab7553f6ce87f6a752d45e9a0a5",
 			"style": "devotional",
@@ -24798,8 +24813,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"hi/1-kings": {
+			"ground": "cc6d7e0574e3708648b1c1f6ac8679cb558ed38ef0d14e6a7cf9f1b36da439f4",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/1-peter": {
 			"ground": "8f6fff3de419b7100abe0fa6a6918f65a84372cb0c804c3928096d832c1dd90b",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/1-samuel": {
+			"ground": "0226efc42a0c60d40139612d75c0eba01b96c05b345b99483df16797f5c7a809",
 			"style": "devotional",
 			"volume": null,
 			"script": "devanagari",
@@ -24843,6 +24888,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"hi/2-chronicles": {
+			"ground": "7a1d7d8c92aace8520ea92fe7dad51f44c20d82f16968470c6a41328c7c52b6e",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/2-corinthians": {
 			"ground": "d0f80d4420fb994f4141718a2aded6348d0780b2a9fc688d0443dacb1718f7d8",
 			"style": "devotional",
@@ -24873,8 +24933,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"hi/2-kings": {
+			"ground": "30cf6383943576a3db85ca27bb37cd0b5076704822dd782c7046dcabb0e0fce2",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/2-peter": {
 			"ground": "c776cac22eb89d1e0608db4e581281d784da51fea247ccdc0dee4164a1463ffe",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/2-samuel": {
+			"ground": "8678275176fd3193fb4e10d6d12ca542f6f228a615faad0e0e52096abec0002a",
 			"style": "devotional",
 			"volume": null,
 			"script": "devanagari",
@@ -25156,6 +25246,21 @@
 				486
 			]
 		},
+		"hi/amos": {
+			"ground": "e66c111fe83aac6172175ff4f1f64b276a401ea2c697adc1efc3f3e6c522827f",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/answers-to-prayer": {
 			"ground": "26d4aa7027c0960804a43de0876e73a95b9409c820329a5024c3c9075a97e089",
 			"style": "revival",
@@ -25369,6 +25474,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/daniel": {
+			"ground": "8ac3cec9a1fdf837223695a25e6550f4049b7b8c5d350aa7623e58726b7075f1",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/daughters-of-the-king-1": {
 			"ground": "0ede6ece57955175842da26c2be13fa6394255e5097468c1fdae941133d3c3f8",
 			"style": "young",
@@ -25384,6 +25504,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/deuteronomy": {
+			"ground": "5df58baa06544216fff54dca2f16e5e76b0a022884660774628cb6b99b3e1f22",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/divine-healing": {
 			"ground": "b3433bff378bfbd851b399d207fd5b2dbdc14783951178234ba0d4ec0b06f267",
 			"style": "devotional",
@@ -25398,6 +25533,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"hi/ecclesiastes": {
+			"ground": "4a2c88b63b3210febc9b676162d1254f06016abe79d671ddcbe7292da9a15ad9",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"hi/ephesians": {
 			"ground": "5bb83726b68c98bc6822fa935d838d6fbcc9a345ec5146c732537af2893a983f",
@@ -25449,6 +25599,21 @@
 				557
 			]
 		},
+		"hi/esther": {
+			"ground": "698a05c18e1a2bd19452e794ee472f2b60e5d7631de89ca45fdf6ba1ea62be18",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/ever-increasing-faith": {
 			"ground": "e567bf5d2c35bd1f7568c7a496f410ad296c758bce87ed139cd98f5614d3eca2",
 			"style": "revival",
@@ -25478,6 +25643,51 @@
 				177,
 				378
 			]
+		},
+		"hi/exodus": {
+			"ground": "a4d3372b2a7c1aac467cdd4ef861dfa0fbeca71426917705b2a2706ec268a8fa",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/ezekiel": {
+			"ground": "6ced71a4b629e2f729caa7aeea8043be5ee2fbf5ae3f06d645f103c81c7b47bf",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/ezra": {
+			"ground": "011e7ca350cb1c894fa0977625e5d83a5a1710d217daf01d026d760fde9d1618",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"hi/faithful-with-little": {
 			"ground": "29a0d5d20722498a5e6bc9aa350c9928538b2c30886fb42fe39f783a8833f7ff",
@@ -25825,6 +26035,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/hosea": {
+			"ground": "536fc38a3190e6dbd7aa2681f838581f453153bdf8506e27b6c76f1dbdd39ebf",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/how-to-bring-men-to-christ": {
 			"ground": "59a50ac7afaf39039d6956e0f94226e79ec29d45dee5cda8e39055af28667b87",
 			"style": "revival",
@@ -25885,8 +26110,38 @@
 				489
 			]
 		},
+		"hi/isaiah": {
+			"ground": "c7fae8ad12af57e668f99cfe1193a6091b022c82324fb1707467a9b28e8006f3",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/james": {
 			"ground": "33e41fe9e204d57c66300eba1c729877417b7fff2bf793169b2688fe3afa10e1",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/jeremiah": {
+			"ground": "1d556475883973177ea94b3baa566cd76dcd0179f9bae48ea7c5aac37c2f3aa2",
 			"style": "devotional",
 			"volume": null,
 			"script": "devanagari",
@@ -25945,8 +26200,83 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/job": {
+			"ground": "676f7597a03511e6816611f94dc42f924cf3af7fff540f9b02485968e6370931",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/joel": {
+			"ground": "7454dea0f2dae69fd03698c6bab3b8a8b3dad04eae2a69e381a03ccb8678913e",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/jonah": {
+			"ground": "ccfd8b32d8357d383f37f716ce55471f8b9b3da587ff4a27ec65b68df6a3d595",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/joshua": {
+			"ground": "589d0388f091f8d321e4364d0f4b877820c4b5b6cb0424a1e1aee074a3670f2c",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/jude": {
 			"ground": "d0fde48e2ef7435124f7f3ed2b387f58330df261a5b52dd2995a7206973e621b",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/judges": {
+			"ground": "c12a98f9254c6a4a9de67886d67a27a5829cee543f6446e0777788a8f4fb160a",
 			"style": "devotional",
 			"volume": null,
 			"script": "devanagari",
@@ -26160,6 +26490,36 @@
 				173,
 				350
 			]
+		},
+		"hi/lamentations": {
+			"ground": "76453afccb0ca0297eafefbd8c533eb8b86fd6733149db835394685a4c414c2b",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/leviticus": {
+			"ground": "575b2cc251f61a12bcaa3b30eea13e5c1bc80d20bdd3c4aa2e179beca3775292",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"hi/life-and-diary-of-david-brainerd": {
 			"ground": "6df883eab749683a55119715b5af55ec2f763e67e5808caed72049141fbb0e2b",
@@ -26412,6 +26772,51 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"hi/nehemiah": {
+			"ground": "4acc7d37e3cbe081f6b8264221281db4cbe28eb4143a2c9c417355063d3e0393",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/numbers": {
+			"ground": "a26468e77f68212359d1ac8f210747f1e00e83edadf5f76602eda61b0778fc48",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/obadiah": {
+			"ground": "8ae204f3747492d51ff03fe08d3c623647b6df3b66d25b09854c3edf5baf2316",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"hi/on-loving-god": {
 			"ground": "2a4b35037f4acd401a0b581bad1154994dd316ca38110ef6a67628a00b003cea",
@@ -26693,6 +27098,36 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/proverbs": {
+			"ground": "7d25cab17625af8740bb16224cf93e6972d3ee51c384efd2a87c4824f5506e6f",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/psalms": {
+			"ground": "ff9dc5efe803e85c04e360a6b615a654b704fab216cba54ee548660929f716ac",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/purity-of-heart": {
 			"ground": "96a88b5ae6d64a41e90c10ad14c14e7539562b2bc68bc15f2d4e2f6d7710e3a4",
 			"style": "revival",
@@ -26952,6 +27387,21 @@
 				549
 			]
 		},
+		"hi/ruth": {
+			"ground": "cae338a8be8d73533baebd9c9182ed788973ff78710592bb66368b2745c87384",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/school-of-prayer": {
 			"ground": "2829e288f95f548eac4cf71a4e1d27c0f0fe7410e5f00fb4ddfb76c03f5cbad6",
 			"style": "devotional",
@@ -27002,6 +27452,21 @@
 				177,
 				319
 			]
+		},
+		"hi/song-of-songs": {
+			"ground": "5272268c9b4343b0026201b26a9f3a8f245bd1657a48af6fc9c6e97a21e78513",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"hi/spurgeon-on-prayer": {
 			"ground": "58f7549c906381a2e671aa60a71f6c4c84c917d365a333296d45d36e708bbfbc",

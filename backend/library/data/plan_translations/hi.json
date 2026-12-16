@@ -274,5 +274,26 @@
   "note": [
    "Hindi Bible reading plan (Open Word Bible, build_owb_book --language hi): its sources became all published in Hindi when the last New Testament books (Hebrews to Revelation) shipped in this PR. AI-drafted."
   ]
+ },
+ "lent-the-road-to-the-cross": {
+  "title": "लेंट: क्रूस का मार्ग",
+  "description": "Open Word Bible में लेंट के चालीस दिनों के लिए चालीस पाठ। राख बुधवार से आरम्भ करें और सोमवार से शनिवार तक पढ़ें, रविवार को विश्राम करें; गुड फ़्राइडे और पवित्र शनिवार के अपने अध्याय हैं। सारे मन से लौटने के बुलावे से, मेम्ने, फसह और दुःख उठाने वाले दास से होते हुए, यीशु के दृढ़ता से यरूशलेम की ओर मुँह करने तक; मत्ती, मरकुस और लूका में दुःख-भोग की कहानी; क्रूस ने क्या किया, इब्रानियों, रोमियों, फिलिप्पियों और पतरस के पत्रों में; और यूहन्ना में दिन-प्रतिदिन पवित्र सप्ताह। दिन में लगभग पाँच मिनट।",
+  "note": [
+   "Hindi Bible reading plans (Open Word Bible, build_owb_book --language hi, Old Testament 2026-12-16): the quotes of Psalm 1:1 and Psalm 150:6 are owb-hi's words. AI-written."
+  ]
+ },
+ "proverbs-in-a-month": {
+  "title": "एक महीने में नीतिवचन",
+  "description": "Open Word Bible में महीने के हर दिन के लिए नीतिवचन का एक अध्याय: रोज़मर्रा के जीवन के लिए बुद्धि के इकतीस अध्याय, इस बात से कि ज्ञान प्रभु के भय से आरम्भ होता है, गुणवन्ती पत्नी तक।",
+  "note": [
+   "Hindi Bible reading plans (Open Word Bible, build_owb_book --language hi, Old Testament 2026-12-16): the quotes of Psalm 1:1 and Psalm 150:6 are owb-hi's words. AI-written."
+  ]
+ },
+ "psalms-in-150-days": {
+  "title": "150 दिनों में भजन संहिता",
+  "description": "Open Word Bible में पाँच महीने तक हर दिन एक भजन, पंक्ति-दर-पंक्ति छापा गया: बाइबल की अपनी प्रार्थना-पुस्तक, स्तुति और विलाप, भरोसे और धन्यवाद से भरी, “कितना धन्य है वह व्यक्ति जो दुष्टों की सलाह पर नहीं चलता” से लेकर “हर प्राणी जो साँस लेता है, प्रभु की स्तुति करे!” तक।",
+  "note": [
+   "Hindi Bible reading plans (Open Word Bible, build_owb_book --language hi, Old Testament 2026-12-16): the quotes of Psalm 1:1 and Psalm 150:6 are owb-hi's words. AI-written."
+  ]
  }
 }
