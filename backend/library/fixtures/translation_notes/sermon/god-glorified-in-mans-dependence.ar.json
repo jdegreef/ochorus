@@ -3,230 +3,283 @@
  "slug": "god-glorified-in-mans-dependence",
  "language": "ar",
  "job_issue": 11072,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
    "reference": "1 Corinthians 1:29-31",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 0
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Corinthians 1:22b",
+   "reference": "1 Corinthians 1:22",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 1
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Corinthians 1:27-28",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 1
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Corinthians 1:29",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 0
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 1:29",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Corinthians 1:31",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Corinthians 1:30b",
+   "reference": "1 Corinthians 1:30",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 0
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Corinthians 1:30a",
+   "reference": "1 Corinthians 1:30",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 1:30",
    "status": "self_rendered",
-   "block_index": 6
+   "block_index": 6,
+   "why": "Edwards builds his third point on 'of him are ye in Christ Jesus' («منه نحن في المسيح يسوع»), reading 'of him' as the Spirit's work; OWB 1:30 reads 'والله هو الذي جعلكم في المسيح يسوع', so his phrase is kept as his own."
+  },
+  {
+   "reference": "1 Corinthians 1:30",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Edwards builds his third point on 'of him are ye in Christ Jesus' («منه نحن في المسيح يسوع»), reading 'of him' as the Spirit's work; OWB 1:30 reads 'والله هو الذي جعلكم في المسيح يسوع', so his phrase is kept as his own."
   },
   {
    "reference": "Ephesians 2:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Corinthians 4:7",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 13
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ephesians 1:19",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 19
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "2 Corinthians 5:17a",
+   "reference": "2 Corinthians 5:17",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 20
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ephesians 2:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ephesians 4:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 20
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Colossians 2:12b",
+   "reference": "Colossians 2:12",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 20
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Peter 1:5",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 21
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Luke 11:21-22",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 22
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Hebrews 7:27b",
+   "reference": "Hebrews 7:27",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 24
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Hebrews 9:26b",
+   "reference": "Hebrews 9:26",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 24
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Jeremiah 23:6b",
+   "reference": "1 Corinthians 1:30",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "2 Corinthians 5:21b",
+   "reference": "Jeremiah 23:6",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 5:21",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Corinthians 8:6",
    "status": "self_rendered",
-   "block_index": 25
+   "block_index": 25,
+   "why": "Edwards argues from 'in him' and 'by him' (b31 says the Greek word rendered 'to him' in Rom 11:36 is rendered 'in him' here); OWB 8:6 has 'إليه تتّجه حياتنا … وبه نحن موجودون', so his wording is kept."
   },
   {
-   "reference": "Revelation 22:1-2",
-   "status": "self_rendered"
+   "reference": "Revelation 22:1",
+   "status": "mined",
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Revelation 2:7",
-   "status": "self_rendered"
+   "status": "mined",
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 4:14",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 29
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 7:38-39",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 29
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 36:8",
-   "status": "self_rendered",
-   "block_index": 29
+   "status": "mined",
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Corinthians 1:22",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 29
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Corinthians 5:5",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 29
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Ephesians 1:13b-14a",
+   "reference": "Ephesians 1:13-14",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 29
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Matthew 7:11b",
+   "reference": "Matthew 7:11",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 30
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Luke 11:13b",
+   "reference": "Luke 11:13",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 30
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Galatians 3:13-14",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 30
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Luke 24:49a",
+   "reference": "Luke 24:49",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 30
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ephesians 1:13",
    "status": "self_rendered",
-   "block_index": 29
+   "block_index": 30,
+   "why": "Edwards's title for the Spirit, 'the Spirit of promise' («روح الموعد»), which his argument turns on; OWB 1:13 has 'الروح القدس الذي وعد به الله'."
   },
   {
    "reference": "Acts 2:33",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 30
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Romans 11:36a",
+   "reference": "Romans 11:36",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 31
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Revelation 3:17b",
+   "reference": "1 Corinthians 1:29",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 40
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Mark 10:15b",
+   "reference": "Revelation 3:17",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 40
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Psalm 115:1a",
+   "reference": "Mark 10:15",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 40
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 115:1",
+   "status": "mined",
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 1:31",
+   "status": "mined",
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 2:10",
+   "status": "mined",
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   }
  ]
 }
