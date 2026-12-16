@@ -69904,6 +69904,21 @@
 				481
 			]
 		},
+		"vi/daniel": {
+			"ground": "8665d8596c6e361a9a664bb1c165e7d442d87cdbe258377f10a338d3219c6a2f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/daughters-of-the-king-1": {
 			"ground": "f4578689b51dd2c9628970321e27c8ceb65893c777145f582c6ffcebc7ff4e44",
 			"style": "young",
