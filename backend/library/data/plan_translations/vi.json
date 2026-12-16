@@ -245,5 +245,12 @@
   "note": [
    "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi): its sources became all published in Vietnamese when the last New Testament books (Philippians to Revelation) shipped in this PR. AI-drafted."
   ]
+ },
+ "proverbs-in-a-month": {
+  "title": "Châm Ngôn trong một tháng",
+  "description": "Mỗi ngày trong tháng một chương sách Châm Ngôn, theo bản Open Word Bible: ba mươi mốt chương khôn ngoan cho đời sống thường ngày, từ lời “Tri thức bắt đầu từ sự kính sợ CHÚA” đến người vợ giỏi giang mà “Sức mạnh và vẻ uy nghi là áo nàng mặc”.",
+  "note": [
+   "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi, proverbs.vi, 2026-12-16): the quotes of Proverbs 1:7 and 31:25 are owb-vi's words. AI-written."
+  ]
  }
 }

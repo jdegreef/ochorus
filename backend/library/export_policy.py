@@ -893,6 +893,7 @@ EXPORT_PILOT = frozenset({
     ("nehemiah", "vi"),
     ("esther", "vi"),
     ("job", "vi"),
+    ("proverbs", "vi"),
     ("gospel-of-matthew", "vi"),
     ("gospel-of-mark", "vi"),
     ("gospel-of-luke", "vi"),
