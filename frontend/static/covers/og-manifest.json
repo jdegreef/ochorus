@@ -60926,6 +60926,102 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/clothed-with-strength-and-dignity": {
+			"ground": "6c82b7b9d201f84605ef1c4fcd773b50b5832d31b68ea1c076dbe08ad18d597f",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[134, 275, 466, 351],
+					[167, 341, 433, 417],
+					[114, 407, 486, 483]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				515
+			]
+		},
+		"tl/men-and-women-who-gave-everything-2": {
+			"ground": "c3c0550fe5751fb348504fb06e66a99e09965f7bfc8247173dea11c1fce3be3f",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[136, 242, 464, 318],
+					[134, 308, 466, 384],
+					[160, 374, 440, 450],
+					[169, 440, 431, 516]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				247,
+				548
+			]
+		},
+		"tl/men-of-prayer-2": {
+			"ground": "08ae31e4c2d86e292823d601634a5b11a8b4ea282f82717f24c9fe43b29ac596",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.25,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[98, 308, 502, 384],
+					[54, 374, 546, 450]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				313,
+				482
+			]
+		},
 		"tl/pilgrims-progress-children": {
 			"ground": "07d9f1f80f316c2a3830d3bbe1b71f0105436912e0883170f0a3db5fe0673765",
 			"style": "young",
@@ -60974,6 +61070,41 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"tl/rooted-1": {
+			"ground": "74a4915d2f276eb3d35290cfc9df72f2f7ee1a7feeff8ef8e71b2cd9b2bdbfc2",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.7,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[292, 273, 308, 317],
+					[178, 348, 422, 423]
+				],
+				"subtitle": [
+					[90, 478, 510, 506],
+					[126, 506, 474, 534]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				261,
+				534
+			]
 		},
 		"tl/talks-to-the-farmer-children": {
 			"ground": "c73539b45f1904da69670d39722e5ff4cb313afa89790f3c34c476cf47b5b83c",
