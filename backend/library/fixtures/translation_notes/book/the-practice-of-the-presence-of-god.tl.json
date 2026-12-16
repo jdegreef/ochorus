@@ -1,0 +1,26 @@
+{
+ "kind": "book",
+ "slug": "the-practice-of-the-presence-of-god",
+ "language": "tl",
+ "job_issue": 12353,
+ "pull_request": null,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work (registered 2026-12-16). A `mined` row is a quotation whose words are exact OWB-tl; a `self_rendered` row is a verse the author adapts, re-persons or paraphrases, rendered by the translator."
+ ],
+ "references": [
+  {
+   "reference": "Mark 9:23b",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "note": "OWB-tl's clause (Ang lahat ay maaaring mangyari sa taong sumasampalataya) carries the first of the author's three steps; the hope and love steps are the author's own and are rendered by the translator."
+  },
+  {
+   "reference": "2 Corinthians 1:3",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "note": "Only OWB-tl's phrase 'mahabaging Ama' (the Father of mercies) is quoted, inside the author's own sentence."
+  }
+ ]
+}

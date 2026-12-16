@@ -1,0 +1,376 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "brother-lawrence"
+  ],
+  "slug": "the-practice-of-the-presence-of-god-children",
+  "language": "tl",
+  "title": "Ang Pagsasanay sa Presensiya ng Diyos (Para sa mga Bata)",
+  "subtitle": "",
+  "description": "Ang totoong kuwento ni Brother Lawrence, isang lampang batang lingkod na naging tagapagluto sa isang abalang kusina at natutong makipag-usap sa Diyos buong araw, kahit sa gitna ng mga kaldero at kawali. Isinasalaysay muli ng edisyong ito para sa mga bata ang kaniyang buhay at ang kaniyang payak na aral sa maiikling kabanata na ginawa upang basahin nang malakas: isang talata mula sa Biblia, isang bahagi ng kaniyang kuwento, isang bagay na ibig sabihin nito para sa iyo, at isang maikling panalangin, kasama ang mga tanong na mapag-uusapan nang magkakasama.",
+  "qa": [
+   {
+    "question": "Tungkol saan ang Ang Pagsasanay sa Presensiya ng Diyos (Para sa mga Bata)?",
+    "answer": "Ito ay bersiyon para sa mga bata ng isang minamahal na maliit na aklat tungkol kay Brother Lawrence. Isinasalaysay nito kung paano natutong umibig sa Diyos ang isang lampang binata, nagtrabaho nang maraming taon sa isang kusinang hindi niya gusto, at natutong makipag-usap sa Diyos sa buong maghapon: habang nagluluto, naglalakbay, nagkakasakit at tumatanda."
+   },
+   {
+    "question": "Sino si Brother Lawrence?",
+    "answer": "Isang Pranses na nabuhay mahigit tatlong daang taon na ang nakalipas. Naging alalay siya, isang lingkod, at tinawag niya ang sarili na lampa. Matapos baguhin ng Diyos ang kaniyang puso noong labing-walong taong gulang siya, sumali siya sa isang samahan ng mga Brother at naglingkod bilang kanilang tagapagluto. Lumapit at sumulat sa kaniya ang mga tao upang matutuhan kung paano siya nananatiling napakalapit sa Diyos."
+   },
+   {
+    "question": "Paano nakaayos ang bawat kabanata?",
+    "answer": "Bawat kabanata ay maikli at ginawa upang basahin nang malakas. Nagsisimula ito sa isang talata mula sa Biblia, isinasalaysay ang isang bahagi ng kuwento o aral ni Brother Lawrence, ipinakikita ang isang payak na bagay na ibig sabihin nito para sa iyo, at nagtatapos sa isang maikling panalangin. Sumusunod ang tatlong tanong upang pag-usapan ito."
+   },
+   {
+    "question": "Para kanino ang aklat na ito?",
+    "answer": "Para ito sa mga batang mga walo hanggang labindalawang taong gulang, upang basahin nang malakas ng isang nakatatanda o basahin nang mag-isa ng isang mas malaking bata. Mayroon ding buong Pagsasanay sa Presensiya ng Diyos, kasama ang mga naitalang pag-uusap at mga liham, para sa mas nakatatandang mambabasa."
+   },
+   {
+    "question": "Ano ang ibig sabihin ng “pagsasanay sa presensiya ng Diyos”?",
+    "answer": "Ang ibig sabihin nito ay ang pag-alala na lagi nating kasama ang Diyos, at ang pakikipag-usap sa Kaniya sa buong maghapon, hindi lamang sa mga natatanging oras ng panalangin. Ginawa ito ni Brother Lawrence sa pamamagitan ng maiikli at payak na panalangin sa kaniyang puso habang nagtatrabaho."
+   },
+   {
+    "question": "Kailangan bang tumira sa monasteryo upang manalangin gaya ni Brother Lawrence?",
+    "answer": "Hindi. Si Brother Lawrence mismo ang nagsabi na hindi mo kailangang nasa simbahan upang makasama ang Diyos, at na sinuman ay maaaring makipag-usap sa Kaniya: sa paaralan, sa bahay, sa oras ng pagkain o sa gitna ng isang abalang araw."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Isang muling pagsasalaysay ng Ochorus para sa mga batang mambabasa ng The Practice of the Presence of God ni Brother Lawrence, na nasa pampublikong pag-aari. Amin ang pagkakasalaysay, malayang basahin at ibahagi. Ang mga sipi mula sa Biblia sa edisyong ito ay mula sa Open Word Bible (OWB), Balanced na edisyon (pampublikong pag-aari, CC0).",
+  "cover_url": "/covers/art/the-practice-of-the-presence-of-god-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 136,
+  "is_published": true,
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "tl"
+  ],
+  "order": 1,
+  "title": "Ang Binatang Laging Nakababasag",
+  "body_html": "<blockquote>“Ang tao ay tumitingin sa nakikita ng mata, ngunit ang PANGINOON ay tumitingin sa puso.” — mula sa 1 Samuel 16</blockquote> <p>Noong unang panahon, mahigit tatlong daang taon bago ka ipinanganak, may isang lalaking tinatawag natin ngayong Brother Lawrence. Bago pa siya tawaging “Brother,” isa siyang batang lingkod.</p> <p>Nagtrabaho siya bilang alalay ng isang mahalagang tao, isang ingat-yaman na nagngangalang Monsieur Fieubert. Ang trabaho ng isang alalay ay maglingkod sa kaniyang amo, magbuhat ng mga bagay, kumuha ng mga bagay, at panatilihing malinis at maayos ang lahat.</p> <p>Ngunit may isang problema. Malaki si Lawrence, at lampa siya. Siya mismo ang nagsabi niyon. Tinawag niya ang sarili na “isang malaking asiwang lalaki na nakababasag ng lahat.” Isipin mo siyang nagdadala ng isang bandehado ng magagandang tasa at nabangga sa isang pinto. Kalabog! Isipin mo siyang inaabot ang isang pinggan at natabig ang isang pitsel. Splash!</p> <p>Hindi aakalain ng karamihan sa mga tao na ang lampang binatang ito ay aalalahanin balang-araw sa buong mundo. Hindi nila aakalain na babasahin pa rin ng mga tao ang tungkol sa kaniya pagkaraan ng daan-daang taon. Ngunit hindi tinitingnan ng Diyos ang kaniyang lampang mga kamay. Tinitingnan ng Diyos ang kaniyang puso.</p> <p>At may mangyayari na sa pusong iyon.</p> <p>Nararamdaman mo rin ba kung minsan na lampa ka, o hindi magaling sa mga bagay-bagay? Baka natatapon mo ang iyong inumin, o nabibitawan mo ang bola, o mali ang sagot mo. Hindi iyon pumipigil sa Diyos na ibigin ka o gamitin ka. Tinitingnan Niya ang iyong puso.</p> <p><em>Mahal na Diyos, salamat po na iniibig Mo ako hindi dahil matalino o maingat ako, kundi dahil Iyo ako. Pakialagaan Mo po ang aking puso. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "What job did Lawrence do when he was young?",
+    "answer": "He was a footman, a servant, for an important man called Monsieur Fieubert, the treasurer."
+   },
+   {
+    "question": "What did Lawrence say about himself?",
+    "answer": "He said he was “a great awkward fellow who broke everything”, which means very clumsy."
+   },
+   {
+    "question": "Have you ever felt clumsy or not good enough? What does God look at?",
+    "answer": "The chapter’s point: God doesn’t look at how skilful we are on the outside. He looks at the heart, and he can use anyone."
+   }
+  ],
+  "word_count": 276
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "tl"
+  ],
+  "order": 2,
+  "title": "Ang Puno sa Taglamig",
+  "body_html": "<blockquote>“Mula pa nang likhain ang sanlibutan, ang hindi nakikita sa Diyos, ang Kaniyang walang hanggang kapangyarihan at pagka-Diyos, ay kitang-kita at nauunawaan mula sa mga bagay na ginawa Niya.” — mula sa Mga Taga-Roma 1</blockquote> <p>Noong labing-walong taong gulang si Lawrence, taglamig noon. Malamig at kulay-abo ang lahat.</p> <p>Isang araw, huminto siya at tumingin sa isang puno. Naubos na ang lahat ng dahon nito. Hubad at kayumanggi ang mga sanga nito, parang mga buto-butong daliri na nakaturo sa langit. Mukha itong patay.</p> <p>Ngunit may alam si Lawrence tungkol sa mga puno. Alam niyang hindi magtatagal, pagdating ng tagsibol, babalik ang mga bagong luntiang dahon sa mga hubad na sangang iyon. Pagkatapos niyon ay magkakaroon ng mga bulaklak. At pagkatapos ng mga bulaklak, magkakaroon ng bunga.</p> <p>Habang nakatayo siya roon at nag-iisip, isang dakilang kaisipan ang pumuno sa kaniyang isip. Sino ang nagpapabalik sa mga dahon? Sino ang nagdadala ng mga bulaklak at ng bunga, taun-taon? Ang Diyos! Biglang nakita ni Lawrence kung gaano kalakas ang Diyos, at kung gaano Niya kaingat inaalagaan ang lahat ng Kaniyang ginawa.</p> <p>Binago ng iisang hubad na punong iyon ang kaniyang buong buhay. Sinabi niyang hindi kailanman nawala sa kaniya ang kaisipang iyon. Ginawa nitong ibigin niya nang labis ang Diyos kaya, pagkaraan ng mahigit apatnapung taon, hindi pa rin niya masabi kung lumaki ang kaniyang pag-ibig, sapagkat napakalaki na nito mula pa sa simula.</p> <p>Ginawa ng Diyos ang lahat ng nasa paligid mo: mga puno, mga ibon, ulan at mga bituin. Sa susunod na tumingin ka sa isang puno, alalahanin mo si Lawrence. Ang Diyos ding nagpapabalik sa mga dahon ang nag-aalaga sa iyo.</p> <p><em>Mahal na Diyos, salamat po sa mga puno at sa lahat ng bagay na ginawa Mo. Tulungan Mo po akong makita kung gaano Ka kadakila at kabait. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "What did Lawrence see when he was eighteen?",
+    "answer": "In winter he saw a tree with no leaves, and he thought about how its leaves, flowers and fruit would come back."
+   },
+   {
+    "question": "What did the bare tree teach him about God?",
+    "answer": "It showed him God’s great power and how faithfully God looks after everything he has made. It made him love God for the rest of his life."
+   },
+   {
+    "question": "What could you look at outside this week that reminds you of God?",
+    "answer": "The chapter’s point: everything God made can remind us how strong and caring he is, just as one bare tree did for Lawrence."
+   }
+  ],
+  "word_count": 298
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "tl"
+  ],
+  "order": 3,
+  "title": "Isang Masayang Sorpresa",
+  "body_html": "<blockquote>“Sa Iyong harapan ay may lubos na kagalakan.” — mula sa Awit 16</blockquote> <p>Pagkatapos niyang makita ang puno, gusto ni Lawrence na ibigay ang kaniyang buong buhay sa Diyos. Kaya humiling siyang sumali sa isang monasteryo. Ang monasteryo ay isang malaking bahay kung saan magkakasamang namumuhay ang mga lalaki upang manalangin at magtrabaho. Ang mga lalaki roon ay tinatawag na “mga Brother,” at sa ganoong paraan siya naging si Brother Lawrence.</p> <p>Ngunit may nakatatawang dahilan si Lawrence sa pagpunta roon. Inakala niyang sa monasteryo ay mapapagalitan siya dahil sa pagiging lampa. Inasahan niyang pagsasabihan siya sa bawat pagkakamaling magagawa niya. Handa siyang isuko ang lahat ng magagandang bagay sa buhay para sa Diyos, kahit pa maging miserable siya.</p> <p>Pagkatapos ay sinorpresa siya ng Diyos.</p> <p>Sinabi ni Brother Lawrence na “binigo” siya ng Diyos, ngunit sa pinakamabuting paraan! Sa halip na maging miserable, wala siyang natagpuan doon kundi kaligayahan. Handa siya sa isang mahirap at malungkot na buhay. Sa halip, pinuspos siya ng Diyos ng kagalakan.</p> <p>Natutuhan ni Brother Lawrence na ang pagsunod sa Diyos ay hindi tungkol sa pagiging malungkot. Ang pagiging malapit sa Diyos ang pinakamasayang lugar na maaaring puntahan.</p> <p>Iniisip ng ilang tao na ang pag-ibig sa Diyos ay nangangahulugang isuko ang lahat ng kasiyahan. Ngunit ang Diyos ay hindi isang masungit na hari. Mabait Siya, at habang lalo tayong lumalapit sa Kaniya, lalo Niya tayong binibigyan ng kagalakan.</p> <p><em>Mahal na Diyos, salamat po na ang pagiging malapit sa Iyo ang pinakamabuti at pinakamasayang lugar. Punuin Mo po ako ng Iyong kagalakan. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Why did Brother Lawrence think he would be unhappy in the monastery?",
+    "answer": "He thought he would be punished for his clumsiness and mistakes, and that he would be giving up all of life’s pleasures."
+   },
+   {
+    "question": "How did God surprise him?",
+    "answer": "Instead of being miserable, Brother Lawrence found nothing but happiness there. He joked that God had “disappointed” him."
+   },
+   {
+    "question": "Do you think following God makes people happy or sad? Why?",
+    "answer": "The chapter’s point: God is kind, not grumpy. Coming close to him brings real joy, just as Brother Lawrence found."
+   }
+  ],
+  "word_count": 255
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "tl"
+  ],
+  "order": 4,
+  "title": "Napakaraming Aklat",
+  "body_html": "<blockquote>“Ibigin mo ang Panginoon mong Diyos nang buong puso, nang buong kaluluwa, at nang buong pag-iisip.” — mula sa Mateo 22</blockquote> <p>Gusto ni Brother Lawrence na malaman kung paano maging malapit sa Diyos. Kaya nagbasa siya ng napakaraming aklat tungkol dito. Ngunit iba-iba ang sinasabi ng bawat aklat. Gawin mo ito! Hindi, gawin mo iyan! Manalangin ka sa ganitong paraan! Hindi, sa ganoong paraan! Sa halip na matulungan siya, ginulo lamang ng lahat ng iba't ibang ideyang iyon ang kaniyang isip.</p> <p>Kaya nagpasiya siyang gawin itong payak. Ibinigay niya ang kaniyang buong sarili sa Diyos, at hiniling sa Diyos na alisin ang kaniyang kasalanan. Pagkatapos ay nagsimula siyang mamuhay na para bang dalawa lamang ang tao sa buong mundo: ang Diyos at siya.</p> <p>Sinikap niyang isipin ang Diyos hangga't kaya niya, sa buong maghapon. May mga araw na iniisip niya ang Diyos bilang isang hukom, at nalulungkot siya sa mga maling bagay na nagawa niya. Sa ibang mga araw naman, iniisip niya ang Diyos bilang kaniyang mapagmahal na Ama, na nananahan mismo sa loob ng kaniyang puso.</p> <p>Hindi iyon madali. Paulit-ulit na lumilipad sa ibang bagay ang kaniyang isip. At sa loob ng maraming taon, nag-alala siya na hindi niya iniibig ang Diyos nang gaya ng nararapat, at paulit-ulit niyang naaalala ang mga maling bagay na nagawa niya. Madalas siyang nadadapa, at bumabangon muli. Ngunit patuloy siyang nagtiwala sa Diyos.</p> <p>Pagkatapos, isang araw, biglang napuno ng isang malalim at tahimik na kapayapaan ang kaniyang puso, at nanatili ito. Mula noon, lumakad siya kasama ng Diyos nang payak, nang may pagtitiwala at nang may pag-ibig.</p> <p>Hindi kailangang maging komplikado ang pag-ibig sa Diyos. Hindi mo kailangang malaman ang napakaraming matatalinong tuntunin. Maaari kang magsimula ngayon, sa pamamagitan lamang ng pag-alala na kasama mo ang Diyos at ng pagsasabi sa Kaniya na iniibig mo Siya.</p> <p><em>Mahal na Diyos, gusto Kitang ibigin nang buong puso ko. Tulungan Mo po akong alalahanin na Ikaw ay kasama ko, ngayon at araw-araw. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Why did all the books muddle Brother Lawrence up?",
+    "answer": "Each book gave a different method for coming close to God, and all the different ideas confused him instead of helping."
+   },
+   {
+    "question": "What simple thing did he decide to do instead?",
+    "answer": "He gave himself wholly to God and lived as if there were only God and him in the world, thinking of God as often as he could."
+   },
+   {
+    "question": "When could you remember today that God is with you?",
+    "answer": "The chapter’s point: loving God doesn’t have to be complicated. We can simply remember he is with us and tell him we love him."
+   }
+  ],
+  "word_count": 327
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "tl"
+  ],
+  "order": 5,
+  "title": "Ang Kusinang Hindi Niya Gusto",
+  "body_html": "<blockquote>“Anuman ang ginagawa ninyo, gawin ninyo nang buong puso, na parang sa Panginoon at hindi sa tao.” — mula sa Mga Taga-Colosas 3</blockquote> <p>Sa monasteryo, may trabaho ang bawat isa. At alam mo ba kung anong trabaho ang ibinigay nila sa lampang si Brother Lawrence? Ginawa nila siyang tagapagluto!</p> <p>Hindi gusto ni Brother Lawrence ang trabaho sa kusina. Sinabi niyang salungat ito sa lahat ng likas niyang gusto. Isipin mo ang malaking kusina: mainit na apoy, mabibigat na bakal na kaldero, singaw kahit saan, at napakaraming gutom na mga Brother na naghihintay ng kanilang hapunan.</p> <p>Ngunit nakatuklas si Brother Lawrence ng isang lihim. Bago siya magsimulang magtrabaho, pinag-iisipan muna niya kung ano ang kailangang gawin, at kailan, at paano. Pagkatapos ay kinakausap niya ang Diyos. Ganito ang sinasabi niya: “Diyos ko, narito Ka, kasama ko. Ngayon ay kailangan kong isipin ang lahat ng gawaing ito. Pakiusap, tulungan Mo akong manatiling malapit sa Iyo habang ginagawa ko ang mga ito. Tulungan Mo ako, at tanggapin Mo ang lahat ng aking gawain bilang regalo para sa Iyo.”</p> <p>Pagkatapos, habang nagluluto siya, patuloy niyang kinakausap ang Diyos nang tahimik sa kaniyang puso. Hiniling niya sa Diyos na tulungan siyang gawin nang mahusay ang kaniyang trabaho, at ginawa niya ang lahat ng iyon dahil sa pag-ibig sa Diyos.</p> <p>At narito ang sorpresa. Ang trabaho sa kusina na dati niyang inaayawan ay naging madali! Nagtrabaho siya roon nang labinlimang taon, at natuklasan niyang malaki ang naging pagkakaiba nang gawin niya ito para sa Diyos.</p> <p>May trabaho ka bang hindi mo gusto, gaya ng pagliligpit ng iyong kuwarto, paggawa ng takdang-aralin o paghuhugas ng pinggan? Subukan mong gawin ito para sa Diyos. Hilingin mo sa Kaniya na tulungan ka, at gawin mo ito bilang regalo ng pag-ibig para sa Kaniya.</p> <p><em>Mahal na Diyos, kapag may trabaho akong hindi ko gusto, tulungan Mo po akong gawin ito para sa Iyo, at alalahanin na Ikaw ay nasa tabi ko mismo. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Why was it surprising that Brother Lawrence became the cook?",
+    "answer": "He didn’t like kitchen work at all. It went against what he naturally enjoyed."
+   },
+   {
+    "question": "What was his secret for doing the work?",
+    "answer": "He asked God to help him and did everything for the love of God, talking to God as he worked. Then the job became easy."
+   },
+   {
+    "question": "Which job do you find hard to do? How could you do it for God?",
+    "answer": "The chapter’s point: any job, even one we don’t like, can become a gift of love to God when we ask his help and do it for him."
+   }
+  ],
+  "word_count": 323
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "tl"
+  ],
+  "order": 6,
+  "title": "Isang Dayami sa Lupa",
+  "body_html": "<blockquote>“Kapag kumakain kayo, kapag umiinom, anuman ang gawin ninyo, gawin ninyo ang lahat para sa kaluwalhatian ng Diyos.” — mula sa 1 Mga Taga-Corinto 10</blockquote> <p>Iniisip ng ilang tao na ang malalaki at mahahalagang bagay lamang ang mahalaga sa Diyos, gaya ng pangangaral sa napakaraming tao o pagtatayo ng malalaking simbahan. Hindi ganoon ang iniisip ni Brother Lawrence.</p> <p>Sinabi niyang natutuwa siya kapag nakapupulot siya ng kahit isang dayami mula sa lupa dahil sa pag-ibig sa Diyos. Isang maliit na dayami lamang! Halos wala iyong halaga. Ngunit kung ginawa niya iyon dahil iniibig niya ang Diyos, regalo iyon para sa Diyos.</p> <p>Sinabi ni Brother Lawrence na hindi tinitingnan ng Diyos kung gaano kalaki ang trabaho. Tinitingnan Niya kung gaano kalaking pag-ibig ang ibinuhos dito. Ang isang napakaliit na trabahong ginawa nang may pag-ibig ay mahalaga sa Diyos.</p> <p>Kaya sinabi niya sa mga tao na huwag kailanman mapagod sa paggawa ng maliliit na bagay dahil sa pag-ibig sa Diyos. Sinabi niyang ang pagiging higit na katulad ng Diyos ay hindi nangangahulugang paggawa ng ibang mga trabaho. Nangangahulugan ito ng paggawa ng mga pang-araw-araw na trabahong ginagawa na natin, ngunit ginagawa ang mga ito para sa Diyos sa halip na para lamang sa ating sarili.</p> <p>Ibig sabihin, ang paghalo sa isang kaldero ay maaaring gawin para sa Diyos. Ang pagwawalis ng sahig ay maaaring gawin para sa Diyos. Kahit ang pagpulot ng isang dayami ay maaaring gawin para sa Diyos.</p> <p>Hindi mo kailangang hintaying lumaki ka bago ka gumawa ng isang bagay para sa Diyos. Magagawa mo na ito ngayon: kapag ipinahiram mo ang isang laruan, tumulong sa paghahain sa mesa o pumulot ng isang bagay na nahulog ng iba, gawin mo ito para sa Kaniya.</p> <p><em>Mahal na Diyos, tulungan Mo po akong gumawa ng maliliit na bagay ngayon dahil iniibig Kita. Salamat po na kahit ang maliliit na bagay ay mahalaga sa Iyo. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "What tiny thing was Brother Lawrence happy to do for God?",
+    "answer": "He was glad to pick up a single straw from the ground for the love of God."
+   },
+   {
+    "question": "What does God look at, according to Brother Lawrence?",
+    "answer": "Not how big the job is, but how much love it is done with."
+   },
+   {
+    "question": "What is one little thing you could do for God today?",
+    "answer": "The chapter’s point: small, everyday things done out of love for God are precious to him. We don’t have to wait to do something big."
+   }
+  ],
+  "word_count": 313
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "tl"
+  ],
+  "order": 7,
+  "title": "Mga Kaldero, Kawali at Panalangin",
+  "body_html": "<blockquote>“Magalak kayo sa lahat ng panahon. Huwag kayong tumigil sa pananalangin. Anuman ang mangyari, magpasalamat kayo.” — mula sa 1 Mga Taga-Tesalonica 5</blockquote> <p>Naiisip mo ba ang kusina ng monasteryo sa oras ng hapunan? Kumukulong mga kaldero. Kumakalansing na mga kawali. Kumakalampag na mga sandok. Maraming taong nagmamadali, at ilan sa kanila ang sabay-sabay na humihingi ng iba't ibang bagay.</p> <p>Mababalisa ang karamihan sa mga tao sa ganoong kusina. Ngunit may napansin ang mga tao kay Brother Lawrence. Kahit sa pinakaabala at pinakamaingay na sandali, nananatili siyang kalmado. Hindi siya kailanman nagmamadali, at hindi rin siya kailanman tamad. Ginagawa niya ang bawat bagay sa tamang oras, nang payapa at tuluy-tuloy.</p> <p>Paano niya iyon nagawa? Nananalangin siya sa lahat ng oras, hindi sa malalakas na salita, kundi sa kaniyang puso. Sinabi niyang ang oras ng kaniyang pagtatrabaho ay walang ipinagkaiba sa oras ng kaniyang pananalangin.</p> <p>Sa sarili niyang mga salita, sa payak na paraan: “Sa ingay at kalansing ng aking kusina, habang ilang tao ang sabay-sabay na humihingi ng iba't ibang bagay, taglay ko ang Diyos nang kasingpayapa na para bang nakaluhod ako sa panalangin.”</p> <p>Para kay Brother Lawrence, ang panalangin ay hindi lamang para sa mga natatanging oras. Maaari siyang maging malapit sa Diyos kahit saan, kahit nakalubog ang kaniyang mga kamay sa hugasin.</p> <p>Maaari kang makipag-usap sa Diyos sa paaralan, sa kotse, sa palaruan o habang nagsisipilyo ka. Hindi mo kailangang maghintay ng isang tahimik na lugar. Kasama mo rin Siya sa mga abala at maiingay na oras.</p> <p><em>Mahal na Diyos, salamat po na maaari Kitang kausapin kahit saan. Tulungan Mo po akong manatiling malapit sa Iyo kapag abala at maingay ang paligid. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "What was the kitchen like at busy times?",
+    "answer": "It was noisy, with pots and pans clattering and several people calling for different things all at once."
+   },
+   {
+    "question": "How did Brother Lawrence stay calm?",
+    "answer": "He kept praying in his heart while he worked. He said his working time was no different from his prayer time."
+   },
+   {
+    "question": "When is the busiest, noisiest part of your day? Could you talk to God then?",
+    "answer": "The chapter’s point: prayer isn’t only for quiet, special times. We can stay close to God in the middle of busy, noisy days."
+   }
+  ],
+  "word_count": 275
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "tl"
+  ],
+  "order": 8,
+  "title": "Pakikipag-usap sa Diyos na Parang Isang Kaibigan",
+  "body_html": "<blockquote>“Lumapit kayo sa Diyos, at lalapit Siya sa inyo.” — mula sa Santiago 4</blockquote> <p>Sumulat si Brother Lawrence ng mga liham sa kaniyang mga kaibigan, at madalas niyang sinasabi sa mga iyon kung paano makipag-usap sa Diyos. Sinabi niyang mas payak ito kaysa sa inaakala ng mga tao.</p> <p>“Hindi mo kailangang sumigaw,” isinulat niya. “Mas malapit sa atin ang Diyos kaysa sa ating namamalayan.” Hindi mo rin kailangang nasa simbahan upang kausapin Siya. Sinabi niyang maaari mong gawing isang maliit na silid-dalanginan ang iyong puso, at pumasok doon upang makipag-usap sa Diyos anumang oras.</p> <p>Kadalasan ay napakaikli ng kaniyang mga panalangin. Minsan ay sinasabi lamang niya, “Diyos ko, narito ako, buong-buo na Iyo. Panginoon, gawin Mong katulad ng sa Iyo ang aking puso.” Minsan naman ay iniisip lamang niya ang Diyos nang may pagmamahal, nang walang anumang salita. Sinabi niya sa isang kaibigan na itaas ang kaniyang puso sa Diyos kahit sa oras ng pagkain, o kapag kasama niya ang ibang tao. Sinabi niyang kahit ang pinakamaliit na pag-alala sa Diyos ay nakalulugod sa Kaniya.</p> <p>Nagbigay rin siya sa kaniyang mga kaibigan ng isang larawang dapat tandaan. Kung may kaibigang dumalaw sa iyo, hindi mo siya iiwan at hahayaang nakaupong mag-isa. Kabastusan iyon! Kung gayon, lagi nating kasama ang Diyos. Kaya huwag mo Siyang iwanang mag-isa. Isipin mo Siya nang madalas.</p> <p>Iyan lamang ang ibig sabihin ng pagsasanay sa presensiya ng Diyos: ang pag-alala na narito Siya, at ang pakikipag-usap sa Kaniya.</p> <p>Maaari kang makipag-usap sa Diyos gaya ng pakikipag-usap mo sa isang kaibigan. Magpasalamat ka sa Kaniya. Sabihin mo sa Kaniya na nag-aalala ka. Humingi ka ng tulong. Maaaring kasing-ikli ng isang pangungusap ang iyong panalangin, at gustung-gusto Niyang marinig ito.</p> <p><em>Mahal na Diyos, salamat po na lagi Kitang kasama. Tulungan Mo po akong huwag Kang iwanang mag-isa, kundi makipag-usap sa Iyo sa buong maghapon. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Where did Brother Lawrence say you could go to talk with God?",
+    "answer": "Anywhere. He said you can make your heart into a little prayer room and talk with God there, and you don’t need to shout, because God is very near."
+   },
+   {
+    "question": "What picture did he use about a visiting friend?",
+    "answer": "It would be rude to leave a friend alone who came to visit you, so we shouldn’t leave God alone either. We should think of him often."
+   },
+   {
+    "question": "What is one short prayer you could say to God today?",
+    "answer": "The chapter’s point: talking with God can be simple and short, like talking to a friend who is always with us."
+   }
+  ],
+  "word_count": 307
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "tl"
+  ],
+  "order": 9,
+  "title": "Ang Bangkang Punô ng mga Bariles",
+  "body_html": "<blockquote>“Gawin ninyo ito sa pamamagitan ng paghahagis sa Kaniya ng lahat ng inyong alalahanin, sapagkat mahalaga kayo sa Kaniya.” — mula sa 1 Pedro 5</blockquote> <p>Isang araw, binigyan ng mga pinuno ng monasteryo si Brother Lawrence ng isang trabahong talagang ayaw niya. Pinapunta nila siya sa isang mahabang paglalakbay sa isang lugar na tinatawag na Burgundy, upang bumili ng alak na kakailanganin ng mga Brother.</p> <p>Hindi inakala ni Brother Lawrence na magaling siya sa pagbili at pagbebenta. At may isa pang problema. Pilay ang kaniyang binti, kaya nahihirapan siyang maglakad. Sa bangka, halos hindi siya makalakad. Ang tanging paraan niya upang makagalaw ay ang pagpapagulong sa sarili sa ibabaw ng mga bariles ng alak!</p> <p>Naiisip mo ba iyon? Isang malaking lalaking may masakit na binti, gumugulong sa ibabaw ng bariles pagkatapos ng bariles, bog, bog, bog.</p> <p>Ngunit hindi nag-alala si Brother Lawrence. Sinabi niya sa Diyos na gawain ng Diyos ang ginagawa niya. Nagtiwala siya na aasikasuhin iyon ng Diyos. At pagkatapos, natuklasan niyang naging napakaayos ng buong trabaho.</p> <p>Noong nakaraang taon, ipinadala rin siya sa ganoong uri ng paglalakbay sa ibang lugar, na tinatawag na Auvergne. Hindi man lang niya maipaliwanag kung paano iyon naging maayos, ngunit naging maayos din iyon noon.</p> <p>Kung minsan ay kailangan nating gumawa ng mga bagay na pakiramdam natin ay napakahirap, gaya ng isang pagsusulit, isang bagong paaralan o isang bagay na nakatatakot. Magagawa mo ang ginawa ni Brother Lawrence: sabihin mo ito sa Diyos, at magtiwala kang tutulungan ka Niya.</p> <p><em>Mahal na Diyos, kapag kailangan kong gumawa ng isang mahirap na bagay, tulungan Mo po akong ibigay sa Iyo ang aking mga alalahanin at magtiwala na aalagaan Mo ako. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Why was the trip to Burgundy hard for Brother Lawrence?",
+    "answer": "He wasn’t good at business, and he was lame, so on the boat he could only get around by rolling himself over the wine barrels."
+   },
+   {
+    "question": "What did he do instead of worrying?",
+    "answer": "He told God it was God’s business he was doing and trusted him with it, and the job went very well."
+   },
+   {
+    "question": "What is something hard you have to do soon? How could you give it to God?",
+    "answer": "The chapter’s point: when a job feels too hard for us, we can hand our worries to God and trust him to help."
+   }
+  ],
+  "word_count": 277
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "tl"
+  ],
+  "order": 10,
+  "title": "Nang Siya ay Magkamali",
+  "body_html": "<blockquote>“Kung ipinahahayag natin ang ating mga kasalanan, Siya ay tapat at matuwid: patatawarin Niya ang ating mga kasalanan.” — mula sa 1 Juan 1</blockquote> <p>Labis na iniibig ni Brother Lawrence ang Diyos. Ngunit hindi siya perpekto. Nagkakamali pa rin siya. Kung minsan ay nakalilimutan niya ang Diyos nang matagal-tagal. Kung minsan ay gumagawa siya ng mga bagay na alam niyang mali.</p> <p>Kaya ano ang ginawa niya kapag nagkamali siya? Hindi siya nagmukmok. Hindi siya sumuko. At hindi siya nagdahilan.</p> <p>Sinabi lamang niya ito sa Diyos. Ganito ang sinabi niya: “Panginoon, ganito ako. Kung pababayaan Mo akong mag-isa, lagi kong gagawin ito. Ikaw ang dapat pumigil sa aking pagkahulog, at mag-ayos sa aking pagkakamali.” Pagkatapos ay tumigil na siya sa pag-aalala tungkol dito, at bumalik sa pag-ibig sa Diyos, gaya ng dati.</p> <p>Alam ni Brother Lawrence na ang ating mga kasalanan ay pinatatawad dahil kay Jesus, na namatay para sa atin, at hindi dahil sapat na ang ating kabutihan. Kaya nagtiwala siya kay Jesus, at hindi niya pinasan ang kaniyang mga pagkakamali na parang isang mabigat na bag.</p> <p>At kapag tama ang nagawa niya, nagpapasalamat siya sa Diyos, sapagkat alam niyang mula sa Diyos ang lakas. Sinabi niyang sa pagbangon muli pagkatapos ng bawat pagkadapa, unti-unti, natutuhan niyang isipin ang Diyos sa lahat ng oras.</p> <p>Lahat ay nagkakamali, kahit ang mga nakatatanda at kahit ang mga taong labis na umiibig sa Diyos. Kapag nagkamali ka, huwag mo itong itago o alalahanin nang ilang araw. Sabihin mo sa Diyos na nagsisisi ka, magtiwala kang patatawarin ka ni Jesus, at magsimula kang muli.</p> <p><em>Mahal na Diyos, patawarin Mo po ako sa mga maling bagay na nagawa ko. Salamat po na pinatatawad ako ni Jesus. Tulungan Mo po akong bumangon at magpatuloy kasama Mo. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "What did Brother Lawrence do when he made a mistake?",
+    "answer": "He told God about it honestly, asked God to help him, and then stopped worrying and went back to loving God."
+   },
+   {
+    "question": "Why didn’t he need to keep worrying about his sins?",
+    "answer": "Because he trusted that his sins were forgiven through Jesus, not because he was good enough."
+   },
+   {
+    "question": "What can you do the next time you get something wrong?",
+    "answer": "The chapter’s point: when we mess up, we can tell God, trust Jesus to forgive us, and start again without carrying our mistakes around."
+   }
+  ],
+  "word_count": 291
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "tl"
+  ],
+  "order": 11,
+  "title": "Mga Liham sa mga Kaibigang may Problema",
+  "body_html": "<blockquote>“Kahit dumaan ang aking landas sa libis ng pinakamalalim na kadiliman, hindi ako matatakot sa anumang kapahamakan, sapagkat naroon Ka, kasama ko.” — mula sa Awit 23</blockquote> <p>Habang tumatanda si Brother Lawrence, maraming tao ang sumulat sa kaniya, at sumulat siya ng mga liham bilang tugon. Ang ilan sa kaniyang mga kaibigan ay dumaranas ng napakahirap na panahon.</p> <p>Ikinuwento sa kaniya ng isang kaibigan ang tungkol sa isang batang sundalo na nasa panganib. Sumulat si Brother Lawrence bilang tugon na hindi kailangan ng sundalo ang mahahabang panalangin. Kahit habang nagmamartsa, hawak ang kaniyang espada, maaari niyang itaas ang kaniyang puso sa Diyos sa loob ng isang saglit. Sinabi niyang sapat na ang kaunting pag-alala sa Diyos, at gagawin ng maiikling panalanging iyon na mas matapang ang sundalo, hindi mas mahina.</p> <p>Ang isa pang kaibigan ay may malubhang sakit, nang matagal na panahon, at hindi tumatalab ang gamot. Naawa si Brother Lawrence sa kaibigang ito. Sinabi niya sa kaibigan na kadalasan ay mas malapit pa sa atin ang Diyos kapag may sakit tayo kaysa kapag malusog tayo. Sinabi niya sa kaibigan na patuloy na makipag-usap sa Diyos, magtiwala sa Kaniya, at ialay sa Kaniya ang sakit.</p> <p>Sumulat din si Brother Lawrence ng isang matapang na bagay. Sinabi niyang hindi lamang siya nananalangin na tumigil ang sakit, kundi na bigyan ng Diyos ang kaniyang kaibigan ng lakas at pagtitiis upang mabata ito. Alam niyang ang Diyos ay ating mapagmahal na Ama, at mapagkakatiwalaan Siya kahit masakit ang mga bagay-bagay.</p> <p>Malungkot at nasasaktan ang kaniyang mga kaibigan, ngunit itinuro sila ng kaniyang mga liham sa Diyos na naroon mismo, kasama nila.</p> <p>Kapag may sakit ka, malungkot o takot, hindi umalis ang Diyos. Malapit Siya. Maaari kang magsabi ng isang maikling panalangin, kahit “Tulungan Mo ako, Diyos,” lamang, at magtiwala na kasama mo Siya.</p> <p><em>Mahal na Diyos, kapag may sakit ako o takot, salamat po na malapit Ka sa akin. Pakibigyan Mo po ako ng lakas at tulungan Mo akong magtiwala sa Iyo. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "What did Brother Lawrence say a soldier could do, even while marching with his sword?",
+    "answer": "He could lift up his heart to God for a moment. Short prayers like that are pleasing to God and make a soldier braver."
+   },
+   {
+    "question": "What did he tell his friend who was very ill?",
+    "answer": "That God is often nearer to us in sickness than in health, and to keep talking with God, trust him, and ask for strength to bear the pain."
+   },
+   {
+    "question": "Have you ever been sick, sad or scared? What could you say to God then?",
+    "answer": "The chapter’s point: God stays close in hard times. Even a very short prayer, like “Help me, God,” is heard by him."
+   }
+  ],
+  "word_count": 330
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "the-practice-of-the-presence-of-god-children",
+   "tl"
+  ],
+  "order": 12,
+  "title": "Pag-uwi sa Diyos",
+  "body_html": "<blockquote>“Paroroon ako upang ipaghanda kayo ng lugar.” — mula sa Juan 14</blockquote> <p>Tumanda si Brother Lawrence. Sa isa sa kaniyang mga liham, isinulat niya, “Halos walumpung taong gulang na ako.” Noon ay mahigit apatnapung taon na siyang lumalakad kasama ng Diyos, mula pa noong araw na iyon ng taglamig nang makita niya ang hubad na puno.</p> <p>Sa kaniyang katandaan, madalas siyang magkasakit nang malubha. Ngunit hindi niya hiniling sa Diyos na alisin ang sakit. Sa halip, humingi siya ng lakas upang mabata ito nang may tapang at pag-ibig. Sinabi niyang lagi siyang masaya, sapagkat kasama niya ang Diyos.</p> <p>Sa kaniyang mga huling liham, isinulat niyang umaasa siyang makikita na niya ang Diyos sa lalong madaling panahon. Dalawang araw lamang pagkatapos ng isa sa mga liham na iyon, nahiga siya dahil sa sakit, at bago natapos ang linggo, namatay siya, at umuwi upang makasama ang Diyos na kaniyang iniibig.</p> <p>Ngunit iningatan ang kaniyang mga liham at ang kaniyang mga salita, upang mabasa natin ang mga iyon. At sa mga iyon, paulit-ulit niyang ibinibigay ang iisang paanyaya. Isipin mo ang Diyos nang madalas. Makipag-usap ka sa Kaniya. Magtiwala ka sa Kaniya. “Magsimula na tayo,” isinulat niya. Nang may magsabi sa kaniya na lagi niyang sinasabi ang iisang bagay, sumang-ayon siya! Iyon ang pinakamabuti at pinakamadaling paraang alam niya, kaya sinabi niya ito sa lahat.</p> <p>Natutuhan ng lampang batang alalay na mamuhay araw-araw kasama ng Diyos, at gusto niyang malaman din ng lahat kung paano.</p> <p>Para sa iyo rin ang paanyaya ni Brother Lawrence. Hindi mo kailangang maging nakatatanda, o matalino, o maingat. Maaari kang magsimula ngayon: alalahanin mo na kasama mo ang Diyos, at makipag-usap ka sa Kaniya sa buong maghapon.</p> <p><em>Mahal na Diyos, salamat po na lagi Kitang kasama. Tulungan Mo po akong magsimula ngayon na makipag-usap sa Iyo at magtiwala sa Iyo, sa buong buhay ko. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "How old was Brother Lawrence near the end of his life, and what did he hope for?",
+    "answer": "He wrote that he was almost eighty, and in his last letters he said he hoped to see God soon."
+   },
+   {
+    "question": "What invitation did Brother Lawrence keep giving in his letters?",
+    "answer": "To think of God often, talk with him and trust him. “Let us begin,” he wrote, and he said it was the best and easiest way he knew."
+   },
+   {
+    "question": "How could you begin to practise being with God this week?",
+    "answer": "The chapter’s point: Brother Lawrence’s invitation is for children too. Anyone can start today by remembering God is near and talking with him."
+   }
+  ],
+  "word_count": 307
+ }
+}
+]
