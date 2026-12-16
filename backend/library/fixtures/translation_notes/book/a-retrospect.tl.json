@@ -3,7 +3,7 @@
  "slug": "a-retrospect",
  "language": "tl",
  "job_issue": 12374,
- "pull_request": null,
+ "pull_request": 12680,
  "note": [
   "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work (from its launch, 2026-12-16). A `mined` row is a quotation whose words are exact OWB-tl; a `self_rendered` row is a verse the author adapts, re-persons or argues from the KJV wording, rendered by the translator. Where OWB's wording differs from the KJV the author quotes, the translation follows OWB.",
   "Where OWB differs from the KJV Taylor quoted, the Tagalog follows OWB: 2 Timothy 2:13 reads 'if we are faithless' (Kung hindi tayo tapat) for 'if we believe not'; Psalm 91:14-16 is plural ('those who cling to Me'); Matthew 6:33's 'first' is OWB's 'Higit sa lahat' (above all), which carries Taylor's emphasis; Psalm 45:10-11 and 34:3-10 keep OWB's PANGINOON/'hari'. 'I will not fail thee, nor forsake thee' (ch. 9) is OWB's Joshua 1:5, the closer wording. Self-rendered: John 17:3 (Taylor's bracketed glosses argue from the KJV 'might know'), Proverbs 24:11-12 (his argument turns on the KJV 'forbear' and 'thy'), Genesis 42:36 'All these things are against me' (OWB's 'Ako ang pinapasan ng lahat ng ito' loses Jacob's sense of being opposed), Acts 9:6 'Lord, what wilt Thou have me to do?' (KJV-only words), and the inline allusions (Phil 4:19, Isa 42:16, Mark 6:31, etc.). Hymn and poem verses are the translator's own renderings."
