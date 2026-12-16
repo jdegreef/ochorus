@@ -138,5 +138,26 @@
     "note": [
       "Ships with the fa edition of school-of-prayer (با مسیح در مدرسهٔ دعا): all eight days read it. The day names follow its fa chapter titles (دعای یکدلانه، مسیح شفیع، کاهن اعظم، خدمت شفاعت). AI-written."
     ]
+  },
+  "holy-week-day-by-day": {
+    "title": "هفتهٔ مقدس، روز به روز",
+    "description": "هفت روز از یکشنبهٔ نخل تا شنبهٔ مقدس، هر روز یک فصل از انجیل‌ها به ترجمهٔ Open Word Bible، هر یک در همان روزی که رخ داد: پادشاه وارد اورشلیم می‌شود، معبد پاک می‌شود و درخت انجیر می‌خشکد، پرسش‌ها در صحن‌های معبد، تدهین در بیت‌عنیا و بهای خیانت، شستن پاهای شاگردان، صلیب، و شبات بلند در قبر. در یکشنبهٔ نخل آغاز کنید. حدود پنج دقیقه در روز.",
+    "note": [
+      "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa): its four source books are the Gospels; gospel-of-john.fa completes them, shipped in the same PR. AI-drafted."
+    ]
+  },
+  "john-in-21-days": {
+    "title": "انجیل یوحنا در 21 روز",
+    "description": "سه هفته با انجیل چهارم به ترجمهٔ Open Word Bible، هر روز یک فصل: کلمه‌ای که جسم گردید، هفت آیت، گفته‌های «من هستم»، خداحافظی بلند در بالاخانه، صلیب همچون ساعت جلال، و صبحانه کنار دریاچه.",
+    "note": [
+      "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa, gospel-of-john.fa). AI-drafted."
+    ]
+  },
+  "psalms-in-150-days": {
+    "title": "مزامیر در 150 روز",
+    "description": "هر روز یک مزمور در پنج ماه به ترجمهٔ Open Word Bible، سطر به سطر: دعانامهٔ خودِ کتاب‌مقدس، با ستایش و سوگواری، توکل و سپاس، از «چه خوشبخت است کسی که به پند شریران راه نمی‌رود» تا «هر آفریده‌ای که نفس می‌کشد خداوند را ستایش کند!»",
+    "note": [
+      "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa, psalms.fa): the quotes of Psalm 1:1 and Psalm 150:6 are owb-fa's words. AI-drafted."
+    ]
   }
 }
