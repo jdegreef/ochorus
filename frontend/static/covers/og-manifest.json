@@ -24768,6 +24768,21 @@
 				501
 			]
 		},
+		"hi/1-chronicles": {
+			"ground": "32639fa15dfcec2447809d43b75e6d90728e3fc3ecc6395553dfdd23482f8e1c",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/1-corinthians": {
 			"ground": "5d46e03ed59de1226c71ed0b72c0ced1a19aeab7553f6ce87f6a752d45e9a0a5",
 			"style": "devotional",
