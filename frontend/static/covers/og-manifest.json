@@ -42374,6 +42374,21 @@
 				499
 			]
 		},
+		"ko/zephaniah": {
+			"ground": "48b957e65054c88d3f47cfd6c14160ae23cd2030d404d1679a39c1ae749c3ba9",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "815166e51e9c864088f4befa55a4609c081b2bae412dd81ae1dd7c3a4abe5936",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"lamentations": {
 			"ground": "1925ec61abc7d9939f9caba8309f1aa92d51d65011e67946f6297e81f1f72c3f",
 			"style": "devotional",
