@@ -1,0 +1,136 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "brave-for-god-2",
+  "language": "tl",
+  "title": "Matapang para sa Diyos: Ikalawang Aklat",
+  "subtitle": "Anim pang sumunod kay Jesus sa malawak na mundo",
+  "cover_title": "Matapang para sa Diyos",
+  "description": "Anim pang totoong kuwento ng pananampalataya, isinalaysay nang payak para sa mga batang mambabasa: isang mahirap na sapatero na nagbigay ng Biblia sa India; isang batang manggagawa sa pabrika na naglakad sa kabila ng Africa at lumaban sa pangangalakal ng alipin; isang obispong taga-Uganda na umibig kahit sa isang malupit na pinuno; isang napakatalinong iskolar na taga-India na sumagip sa mga balo at ulila na walang ibang gustong tumulong; isang gumagawa ng relo na nagtago sa mga tinutugis; at isang mananakbo na nagparaya sa karera. Mga karaniwang tao na ginawang matapang ng Diyos — ang ikalawang aklat ng Matapang para sa Diyos.",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Ano ang Matapang para sa Diyos: Ikalawang Aklat?",
+    "answer": "Ito ang ikalawang aklat ng Matapang para sa Diyos, isang serye ng mga totoong kuwento ng pananampalataya na isinalaysay nang payak para sa mga batang mambabasa. Anim ang kuwento nito: sina William Carey, David Livingstone, Festo Kivengere, Pandita Ramabai, Corrie ten Boom at Eric Liddell, mga karaniwang tao na ginawang matapang ng Diyos."
+   },
+   {
+    "question": "Sino si William Carey?",
+    "answer": "Si William Carey ay isang mahirap na sapatero sa isang nayon sa Inglatera na nag-aral ng mga wika nang mag-isa mula sa mga aklat na nakasandal sa kaniyang mesang-gawaan, habang nakasabit sa kaniyang dingding ang isang mapa ng mundo na iginuhit ng sarili niyang kamay. Sinabi niya sa ibang mga Kristiyano, Umasa ng mga dakilang bagay mula sa Diyos; magtangka ng mga dakilang bagay para sa Diyos, at pagkatapos ay siya mismo ang pumunta sa India, kung saan nagpagal siya upang maibigay sa mga tao ang Biblia sa sarili nilang mga wika."
+   },
+   {
+    "question": "Ano ang ginawa ni David Livingstone?",
+    "answer": "Naglakad si David Livingstone sa kabila ng Africa, mas malayo kaysa halos sinumang manlalakbay bago sa kaniya. Saanman siya magpunta, nakita niya ang mga mangangalakal ng alipin na nagnanakaw ng mga tao mula sa kanilang tahanan at nagmamartsa sa kanila palayo nang nakakadena. Tinawag niya ang pangangalakal ng alipin na bukas na sugat ng mundo, at ginawa niyang gawain ng kaniyang buhay ang tumulong na wakasan ito."
+   },
+   {
+    "question": "Paano inibig ni Festo Kivengere ang kaniyang kaaway?",
+    "answer": "Si Festo Kivengere ay isang mangangaral at obispong taga-Uganda na labis na minamahal. Nang agawin ng malupit na pinunong si Idi Amin ang kapangyarihan at pumatay ng maraming tao, kinailangang tumakas ni Festo upang iligtas ang kaniyang buhay. Gayunman, pinili niyang huwag mamuhi, sapagkat naalala niyang nanalangin si Jesus sa krus, Ama, patawarin Mo sila. Sumulat pa siya ng isang aklat na pinamagatang Iniibig Ko si Idi Amin, upang ipakita na ang pagpapatawad ay mas malakas kaysa poot."
+   },
+   {
+    "question": "Sino si Pandita Ramabai?",
+    "answer": "Si Pandita Ramabai ay isang napakatalinong iskolar na taga-India na nag-alaga sa mga balo at ulila na walang ibang gustong tumulong. Noong panahon ng taggutom, tinipon niya ang nagugutom na mga batang babae at mga ulila nang daan-daan at nagtayo para sa kanila ng tahanan malapit sa lungsod ng Pune. Tinawag niya itong Mukti, na ang ibig sabihin ay Kaligtasan, at libu-libong sinagip na kababaihan at mga bata ang pinakain, tinuruan at inibig doon."
+   },
+   {
+    "question": "Ano ang mga kuwento nina Corrie ten Boom at Eric Liddell?",
+    "answer": "Si Corrie ten Boom ay isang gumagawa ng relo na taga-Holland na ang pamilya ay nagtago ng mga Judio mula sa mga tumutugis sa kanila, sa isang lihim na silid sa likod ng dingding ng kaniyang silid-tulugan. Nang sila ay ipagkanulo, siya at ang kapatid niyang si Betsie ay ipinadala sa isang kampo ng bilanggo, kung saan sinabi ni Betsie na walang hukay na napakalalim na hindi mas malalim pa ang pag-ibig ng Diyos. Si Eric Liddell ay isang mananakbo na ayaw tumakbo sa sandaang metro sa Olympics dahil gaganapin ito sa araw ng Linggo."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Isang Ochorus Original, isinulat para sa mga batang mambabasa, malayang basahin at ibahagi. Totoo ang mga kuwento; amin ang pagkakasalaysay. Ang mga sipi mula sa Biblia sa edisyong ito ay mula sa Open Word Bible (OWB), Balanced na edisyon (pampublikong pag-aari, CC0).",
+  "cover_url": "/covers/art/brave-for-god-2.jpg",
+  "pdf_url": "",
+  "cover_color": "#2f6b5c",
+  "series": [
+   "brave-for-god"
+  ],
+  "series_position": 2,
+  "sort_order": 72,
+  "is_published": true,
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "tl"
+  ],
+  "order": 1,
+  "title": "William Carey: Ang Sapaterong Hindi Sumuko",
+  "body_html": "<p>Si William Carey ay isang mahirap na lalaking nag-aayos ng sapatos sa isang maliit na nayon sa Inglatera. Hindi siya matalino sa paraan ng pagiging matalino ng mayayaman — maaga siyang huminto sa pag-aaral upang magtrabaho — ngunit may isip siyang uhaw na uhaw matuto. Habang tinatahi ng kaniyang mga kamay ang katad, nag-aral siya ng mga wika nang mag-isa, isang salita sa bawat pagkakataon, mula sa mga aklat na nakasandal sa kaniyang mesang-gawaan.</p><p>Sa dingding ng kaniyang pagawaan, isinabit ni William ang isang mapa ng buong mundo, na iginuhit ng sarili niyang kamay at punô ng mga talang isinulat niya rito at doon. Habang nagtatrabaho, tinitingnan niya ang malalawak na lupain sa malayo — ang India, ang China, ang Africa, ang mga pulo ng dagat — kung saan milyun-milyong tao ang ni minsan ay hindi pa nakaririnig ng pangalan ni Jesus. At nadurog ang kaniyang puso.</p><p>Noong panahong iyon, maraming Kristiyano ang nag-aakalang wala nang magagawa tungkol dito. Kung nais ng Diyos na makarinig ang malalayong taong iyon, sabi nila, Siya na ang bahala roon nang walang anumang tulong mula sa atin. Ngunit hindi naniniwala si William na ganoon kumilos ang Diyos. Tumayo siya sa harap ng mas matatanda at mas kilalang mga lalaki at nagsabi ng isang bagay na bumago sa mundo: <em>Umasa ng mga dakilang bagay mula sa Diyos; magtangka ng mga dakilang bagay para sa Diyos.</em></p><p>Pagkatapos ay ginawa niya ang mahirap na bahagi — umalis siya. Naglayag si William patungong India, at doon siya nanatili sa buong natitirang bahagi ng kaniyang buhay, apatnapung taon, at hindi na kailanman umuwi. Inako niya ang napakalaking gawain na isalin ang Biblia sa mga wika ng India, upang mabasa ng mga tao ang mga salita ng Diyos para sa kanilang sarili. Kasama ang kaniyang mga kaibigan, isinalin niya ang Biblia, buo man o bahagi lamang, sa napakaraming wika ng India — higit pa sa kayang matutuhang salitain ng karamihan sa mga tao.</p><p>Higit pa sa pagsasalin ang ginawa niya. Nagtayo siya ng mga paaralan. Nagtanim siya ng mga hardin at pinag-aralan ang mga halaman ng India. At buong-lakas siyang lumaban, at sa wakas ay nagtagumpay, laban sa isang malupit na kaugalian ng pagsusunog nang buháy sa mga balo.</p><p>Inaalala ng mga tao si William Carey bilang ama ng makabagong gawaing misyonero — ang gumising sa iglesia upang makita ang buong malawak na mundo. Ngunit hindi niya kailanman itinuring ang sarili na espesyal. Kung may makaaalala man sa kaniya, sabi niya minsan, sana ay bilang isang lalaking marunong magtiyaga lamang — na nagpatuloy nang nagpatuloy at ayaw sumuko. At nagtiyaga nga siya, hanggang sa ang malalayong bansa sa mapang iginuhit ng kaniyang kamay ay makabasa na ng mabuting balita sa sarili nilang wika.</p>",
+  "word_count": 453
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "tl"
+  ],
+  "order": 2,
+  "title": "David Livingstone: Ang Lalaking Naglakad sa Kabila ng Africa",
+  "body_html": "<p>Gaya ni Mary Slessor na sumunod sa kaniya, lumaking mahirap si David Livingstone sa Scotland at nagtrabaho sa isang pabrika ng bulak noong sampung taong gulang pa lamang siya. Iniipit niyang nakabukas ang isang aklat sa makinang panghabi at nagbabasa habang nagtatrabaho, sumasalok ng karunungan sa gitna ng ugong ng mga gulong. Unti-unti, natuto siya nang mag-isa hanggang sa maging isang doktor.</p><p>Nagpunta si David sa Africa upang sabihin sa mga tao ang tungkol kay Jesus, ngunit hindi nagtagal ay natuklasan niyang hindi siya mapakali sa iisang lugar. May isang buong napakalawak na kontinente na iniwang blangko ng mga mapa noong kaniyang panahon, punô ng mga bayang hindi pa nakikilala ng sinumang dayuhan. Kaya naglakad si David. Naglakad siya nang libu-libo at libu-libong milya, sa kabila ng mga disyerto at sa loob ng mga gubat, sa ibabaw ng mga bundok at sa tabi ng malalaking ilog, mas malayo kaysa halos sinumang manlalakbay na nauna sa kaniya.</p><p>Ngunit habang lalo siyang naglalakad, lalo niyang nakikita ang isang kakila-kilabot na bagay. Saanman siya magpunta, may mga mangangalakal ng alipin na nagnanakaw ng mga tao mula sa kanilang tahanan — mga ina, mga ama, mga bata — at nagmamartsa sa kanila palayo nang nakakadena upang ipagbili. Tinawag ni David ang pangangalakal ng alipin na “ang bukas na sugat ng mundo,” at ginawa niyang gawain ng kaniyang buhay ang tumulong na wakasan ito. Sumulat siya, nagsalita, at naglakbay upang hiyain ang mga makapangyarihan hanggang itigil nila ito.</p><p>Nagkaroon si David ng malalalim na pakikipagkaibigan sa mga Aprikanong kasama niyang namuhay at naglakbay, at minahal nila siya. Madalas siyang magkasakit, madalas mag-isa, at malayo sa tahanan nang ilang taon sa bawat pagkakataon. Namatay siya sa Africa, nakaluhod sa tabi ng kaniyang higaan, na para bang nakatulog siya habang nananalangin.</p><p>Pagkatapos ay gumawa ang kaniyang mga kaibigang Aprikano ng isang kahanga-hangang bagay. Ayaw nilang mawala ang kaniyang katawan sa ilang. Kaya binuhat nila siya — sa kanilang mga kamay, nagsasalitan — nang mahigit isang libong milya hanggang sa baybayin, isang paglalakbay na tumagal nang maraming buwan, upang maipadala siya pauwi at mailibing nang may karangalan. Ngunit una, dahil alam nila kung gaano niya kamahal ang kanilang lupain, inilibing nila ang kaniyang puso sa lupa ng Africa. At doon ito nanatili.</p>",
+  "word_count": 374
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "tl"
+  ],
+  "order": 3,
+  "title": "Festo Kivengere: Ang Lalaking Umibig sa Kaniyang Kaaway",
+  "body_html": "<p>Lumaki si Festo Kivengere na nagpapastol ng mga baka sa luntiang mga burol ng Uganda, sa puso ng Africa. Noong binata pa siya, nakilala niya si Jesus sa panahon ng isang malaking alon ng bagong pananampalataya na lumaganap sa Silangang Africa, at labis siyang napuno ng kagalakan kaya hindi niya ito masarili. Naging isa siya sa pinakaminamahal na mangangaral na nakilala kailanman ng kaniyang bansa — tinawag pa siya ng ilan na “ang Billy Graham ng Africa.”</p><p>Ngunit dumating ang isang madilim na panahon sa Uganda. Inagaw ng isang malupit na pinunong nagngangalang Idi Amin ang kapangyarihan, at takot na takot siya sa sinumang ayaw yumukod sa kaniya. Inaresto at pinatay ng kaniyang mga sundalo ang maraming tao, pati na ang mga Kristiyanong nagsasabi ng katotohanan. Isa sa kanila ang mahal na kaibigan mismo ni Festo, si Arsobispo Janani Luwum, na pinaslang dahil sa paninindigan laban sa diktador.</p><p>Alam ni Festo na maaaring siya na ang susunod. Hinahanap siya ng mga sundalo. Kaya isang gabi, tumakas sila ng kaniyang asawa, umakyat nang naglalakad sa matatarik na bundok sa hangganan, sa gitna ng dilim, hanggang sa ligtas silang makatawid sa kalapit na bansa. Nawalan siya ng tahanan at ng kaibigan, at muntik na ring mawalan ng buhay.</p><p>Ngayon, mauunawaan ng sinuman kung namuhi si Festo kay Idi Amin. Ngunit may natutuhan si Festo sa paanan ng krus ni Jesus, kung saan nanalangin ang isang naghihingalong Lalaki, <em>“Ama, patawarin Mo sila.”</em> Sa halip na poot, pag-ibig ang pinili ni Festo. Sumulat pa siya ng isang buong aklat na may pamagat na ikinagulat ng mga tao: <em>Iniibig Ko si Idi Amin.</em> Hindi niya ibig sabihin na mabuti ang malulupit na bagay — masasama ang mga iyon, at sinabi niya iyon. Ang ibig niyang sabihin ay hindi niya hahayaang lumago ang poot sa sarili niyang puso, sapagkat pinatawad siya ni Jesus, kaya kaya rin niyang magpatawad.</p><p>Ginugol ni Festo Kivengere ang natitirang bahagi ng kaniyang buhay sa pagdadala ng mensaheng iyon sa buong mundo: na ang pag-ibig ng Diyos ay mas malakas kaysa sa pinakamasamang kayang gawin ng kasamaan, at na kahit ang isang kaaway ay maaaring ibigin.</p>",
+  "word_count": 354
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "tl"
+  ],
+  "order": 4,
+  "title": "Pandita Ramabai: Ang Iskolar na Sumagip sa mga Nakalimutan",
+  "body_html": "<p>Sa India noong unang panahon, karamihan sa mga batang babae ay hindi man lang tinuturuang bumasa. Ngunit naniniwala ang ama ni Ramabai na kayang matuto ng isang batang babae, at itinuro niya sa kaniyang anak ang pinakamatanda at pinakamahihirap na aklat sa lupain. Napakarami niyang natutuhan kaya nang lumaki siya, binigyan siya ng mga pantas ng India ng isang natatanging pangalan: <em>Pandita</em>, na ang ibig sabihin ay “ang marunong.” Halos hindi pa kailanman nabigyan ng ganoong karangalan ang isang babae.</p><p>Ngunit nakita ni Ramabai kung gaano kahirap ang buhay ng mga babae at batang babae sa kaniyang bansa. Kapag namatay ang asawa ng isang babae, madalas siyang pakitunguhan na para bang kasalanan niya ang kalungkutang iyon — pinagdurusa ang mga “balong” ito, na ang ilan ay mga bata pa lamang, at marami ang walang sinumang mag-aalaga sa kanila. At kapag dumating ang taggutom at nabigo ang mga ani, ang mga ulila at ang mahihirap ang nagugutom hanggang mamatay.</p><p>Naging tagasunod ni Jesus si Ramabai, at naniwala siyang ibinigay Niya sa kaniya ang lahat ng kaniyang karunungan para sa iisang layunin: ang sagipin ang mga taong kinalimutan ng India. Kaya iyon nga ang ginawa niya. Naglakbay siya sa pinakamatinding bahagi ng taggutom at tinipon ang nagugutom na mga batang babae at mga ulila nang daan-daan at iniuwi sila.</p><p>Nagtayo siya ng isang lugar para sa kanila malapit sa lungsod ng Pune at tinawag itong <em>Mukti</em>, na ang ibig sabihin ay “Kaligtasan.” Lumaki ito at naging isang malaking tahanan kung saan libu-libong sinagip na kababaihan at mga bata ang pinakain, tinuruan at inibig, at natuto ng mga hanapbuhay upang makatayo sila sa sarili nilang mga paa. At gaya ni William Carey, ibinigay ni Ramabai sa kaniyang mga kababayan ang Kasulatan sa sarili nilang mga salita, nang isalin niya ang buong Biblia sa kaniyang wikang Marathi — isang pagpapagal na tumagal nang maraming taon at natapos niya bago pa lamang siya mamatay.</p><p>Naging tanyag si Ramabai, at pinarangalan kahit ng mga hindi kapareho niya ng pananampalataya, dahil sa kaniyang karunungan at sa kaniyang walang-pagod na pag-ibig sa mahihirap. Ngunit hindi siya kailanman pinagmalaki ng katanyagan. Nagsusuot siya ng payak na damit, kumakain ng simpleng pagkain, at nagtatrabaho katabi mismo ng mga babaeng kaniyang sinagip, hanggang sa hindi na sila kaniyang mga lingkod kundi kaniyang pamilya.</p><p>Kinuha ni Pandita Ramabai ang karunungang dapat sanang magpatanyag sa kaniya at ginugol ito, bawat bahagi, para sa mga balo at ulila na walang ibang gustong tumulong.</p>",
+  "word_count": 411
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "tl"
+  ],
+  "order": 5,
+  "title": "Corrie ten Boom: Ang Gumagawa ng Relo na Nagtago sa mga Tinutugis",
+  "body_html": "<p>Nakatira si Corrie ten Boom sa itaas ng tindahan ng relo ng kaniyang pamilya sa Holland, kung saan nag-aayos ng mga orasan ang kaniyang ama at itinuro sa kaniya ang hanapbuhay na iyon. Ang mga ten Boom ay tahimik at mababait na taong umiibig sa Diyos at umiibig sa kanilang kapuwa — at isang araw, ang pag-ibig na iyon ay sinubok nang matindi.</p><p>Nagmartsa ang mga hukbo papasok sa Holland, na pinamumunuan ng mga lalaking tumutugis sa mga Judio upang ibilanggo at patayin sila, dahil lamang sila ay mga Judio. Nang kumatok sa tindahan ng relo ang mga pamilyang Judiong takot na takot, hindi sila itinaboy ng mga ten Boom. Pinapasok nila sila at itinago.</p><p>Nagtayo ang matatapang na katulong ni Corrie ng isang lihim na silid sa likod ng dingding ng sarili niyang silid-tulugan — napakatalino ng pagkakagawa kaya walang makapagsabing naroon iyon. Kapag dumarating ang mga sundalo upang maghalughog, lumulusot ang mga nakatagong pamilya sa isang maliit na pinto at tumatayo nang tahimik sa makitid na puwang na iyon hanggang sa lumipas ang panganib. Sa ganitong paraan, maraming buhay ang nailigtas ng mga ten Boom.</p><p>Ngunit isang araw, ipinagkanulo sila. Inaresto ng mga sundalo ang buong pamilya at ipinadala si Corrie at ang kapatid niyang si Betsie sa isang kakila-kilabot na kampo ng bilanggo, isang lugar ng ginaw, gutom at kalupitan. Kahit doon, sinabi ng magkapatid sa ibang mga bilanggo ang tungkol sa pag-ibig ng Diyos, at paulit-ulit na sinasabi ni Betsie na walang hukay na napakalalim na hindi mas malalim pa ang pag-ibig ng Diyos. Namatay si Betsie sa kampong iyon. Nabuhay si Corrie, at pinalaya.</p><p>Pagkatapos ng digmaan, naglakbay si Corrie sa buong mundo upang ikuwento ang kaniyang karanasan. Dumating ang pinakamahirap na bahagi nang makaharap niya, mukhaan, ang isa sa malulupit na bantay mula sa kampo — na ngayon ay nagsisisi na sa kaniyang ginawa, at iniaabot ang kaniyang kamay. Gusto ng buong pagkatao niya na tumalikod. Ngunit naalala niyang pinatawad siya ng Diyos, at nanalangin siya para sa lakas na mapatawad ang lalaking iyon — at tinanggap niya ang kamay nito. Ginugol ni Corrie ten Boom ang natitirang bahagi ng kaniyang mahabang buhay sa pagtuturo sa mundo na walang taong hindi kayang patawarin ng Diyos, at walang sugat na hindi kayang pagalingin ng Kaniyang pag-ibig.</p>",
+  "word_count": 381
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-2",
+   "tl"
+  ],
+  "order": 6,
+  "title": "Eric Liddell: Ang Mananakbong Ayaw Tumakbo sa Araw ng Linggo",
+  "body_html": "<p>Ipinanganak si Eric Liddell sa China, kung saan nagpunta ang kaniyang mga magulang upang sabihin sa mga tao ang tungkol kay Jesus, at lumaki siya bilang pinakamabilis na mananakbo sa buong Scotland. Kapag tumatakbo siya, sabi ng mga tao, nakatingala ang kaniyang ulo at nakaharap sa langit ang kaniyang mukha, na para bang tumatakbo siya dahil lamang sa dalisay na kagalakan. Naniniwala si Eric na ang kaniyang bilis ay kaloob mula sa Diyos, at gustung-gusto niyang gamitin ito.</p><p>Noong 1924, napili si Eric na tumakbo para sa kaniyang bansa sa Olympic Games, at sigurado ang lahat na mananalo siya sa karerang sandaang metro. Pagkatapos ay inihayag ang iskedyul, at nanlumo ang puso ni Eric: ang kaniyang karera ay gaganapin sa araw ng Linggo. Naniniwala si Eric na ang Linggo ay araw ng Diyos, araw ng pamamahinga at pagsamba, at nagpasiya siyang hindi siya tatakbo sa araw na iyon — kahit para pa sa isang gintong medalya sa Olympics.</p><p>Nagalit ang mga tao. Tinawag siyang hangal ng mga pahayagan. Hinimok siya ng buong bansa na magbago ng isip. Ngunit ayaw ni Eric. Kaya nagsanay siya sa halip para sa ibang karera na mas mahaba, ang apatnaraang metro, na hindi niya pinakamahusay at na walang umaasang mapapanalunan niya.</p><p>Sa araw ng karerang iyon, may nagsingit ng isang sulat sa kamay ni Eric. Nakasulat doon ang salita ng Diyos: “pararangalan ko ang mga nagpaparangal sa akin.” Tumakbo si Eric na para bang may pakpak ang kaniyang mga paa — at hindi lamang niya napanalunan ang gintong medalya, nagtakda pa siya ng bagong rekord sa Olympics. Ang batang nagparaya sa kaniyang pinakamahusay na karera ay binigyan ng mas mabuti pa.</p><p>Ngunit ang pinakanakagugulat na bagay ay dumating pagkatapos. Sa mismong rurok ng kaniyang katanyagan, kung kailan maaari sana niyang makamit ang kahit ano, iniwan ni Eric ang lahat at bumalik sa China upang maglingkod bilang misyonero at guro. Pagkaraan ng maraming taon, sa panahon ng isang malaking digmaan, ikinulong siya sa isang siksikang kampo ng bilanggo. Doon siya naging kaibigan at katulong ng lahat, nagtuturo sa mga bata ng mga laro at aralin, nagbubuhat sa mga maysakit, at ipinamimigay ang sarili niyang maliit na bahagi ng pagkain. Namatay siya sa kampong iyon, pagod na pagod sa pag-aalaga sa iba, at ipinagluksa siya ng buong kampo. Natakbo na ni Eric Liddell ang kaniyang huli at pinakamahusay na karera — hindi para sa isang medalya, kundi dahil sa pag-ibig sa Diyos at sa lahat ng nasa paligid niya.</p>",
+  "word_count": 412
+ }
+}
+]

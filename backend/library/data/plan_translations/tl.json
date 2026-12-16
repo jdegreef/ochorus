@@ -34,6 +34,13 @@
       "Prose only (job #12550): pilgrims-progress-children and talks-to-the-farmer-children are not in tl yet, so seed_plans creates the row only once both ship. Pilgrim is peregrino and the Celestial City is Lungsod ng Langit, as in the-pilgrims-way; the title assumes Ang Paglalakbay ng Peregrino for The Pilgrim’s Progress in tl, and a book job that titles it differently should bring both plan cards into step. AI-written."
     ]
   },
+  "family-devotions-talking-with-god": {
+    "title": "Debosyon ng Pamilya: Pakikipag-usap sa Diyos Buong Araw",
+    "description": "Labindalawang gabi ng limang-minutong debosyon ng pamilya kasama si Brother Lawrence, ang lampang katulong sa kusina na natutong makipag-usap sa Diyos sa gitna ng mga kaldero at kawali. Basahin nang malakas ang isang maikling kabanata: kung paano siya ibinaling sa Diyos ng isang hubad na puno sa taglamig, kung paano niya ginawa ang bawat trabaho dahil sa pag-ibig sa Diyos, at kung ano ang ginawa niya kapag nagkamali siya. Bawat isa ay nagtatapos sa isang panalangin at tatlong tanong na mapag-uusapan nang magkakasama.",
+    "note": [
+      "Ships with book:the-practice-of-the-presence-of-god-children -> tl (Ang Pagsasanay sa Presensiya ng Diyos (Para sa mga Bata)), this plan's only source book. Brother Lawrence as in the shipped tl edition. AI-written."
+    ]
+  },
   "first-steps-for-teens": {
     "title": "Pagsisimula: Pananampalataya para sa mga Kabataan",
     "description": "Isang unang paglakad kasama si Jesus, para sa mga kabataang mambabasa. Sinasalubong ka ni Charles Spurgeon sa pintuan, dala ang pinakapayak na tulong para sa sinumang naghahanap ng daan patungo kay Cristo; pagkatapos, ipinakikita ng mga totoong kuwento ng mga lalaki at babaeng nagbigay ng lahat sa Kaniya kung ano ang nagiging buhay na iyon — dalawang maikling aklat sa loob ng mga tatlong linggo.",
