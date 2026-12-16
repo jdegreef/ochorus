@@ -3,61 +3,79 @@
  "slug": "of-christs-resurrection",
  "language": "ar",
  "job_issue": 8631,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
-  {
-   "reference": "Mark 16:1-8",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Romans 4:25",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
   {
    "reference": "Mark 16:1",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Genesis 1:5",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Genesis 1:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Genesis 1:13",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 4:25",
+   "status": "mined",
+   "block_index": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 4:25",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 1:29",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Genesis 3:15",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Genesis 22:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 4:25",
+   "status": "mined",
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Corinthians 15:55",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Hebrews 11:1",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   }
  ]
 }
