@@ -39746,6 +39746,21 @@
 				409
 			]
 		},
+		"ko/leviticus": {
+			"ground": "fcb543d6f285b4001275a15090ab9649deeaa89c794c89bd3a1b7411427de017",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "ba00e47e418ff2313b93951ca5c15c0c1e90fc03cc9a8d71d19a0083ef230634",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/life-experience-gospel-labours": {
 			"ground": "d32a3d1f5dd30bd27dfbb54b28a15c4f5bbfd5d8a368d80111849c08cc3e1133",
 			"style": "enlightenment",
