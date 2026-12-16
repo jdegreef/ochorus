@@ -24813,6 +24813,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"hi/2-thessalonians": {
+			"ground": "1aa9cff5bbf36ee5d862262ea851ec50efc168447910dcc503062c8a80868ac4",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/a-call-to-the-unconverted": {
 			"ground": "65532503a7ddcbe01ea86add88eb52fe9b484083935de8d12bd2501b0ac5bbf2",
 			"style": "press",
