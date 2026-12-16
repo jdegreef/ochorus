@@ -34379,6 +34379,21 @@
 				409
 			]
 		},
+		"ja/lamentations": {
+			"ground": "64bb9e10958f7838e544a542f2eeaf524da7a008818b45a41706d07db167199d",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "43346750bc3884519962fac715e4ce7339798c9bdfcfda1166501ed72a6ab71c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/leviticus": {
 			"ground": "d9caab4b7825d4b4517e061c835f3de428face296945cfdb6a338fc59bc6b067",
 			"style": "devotional",
