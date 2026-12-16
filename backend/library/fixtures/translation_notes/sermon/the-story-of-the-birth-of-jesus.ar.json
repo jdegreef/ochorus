@@ -3,156 +3,193 @@
  "slug": "the-story-of-the-birth-of-jesus",
  "language": "ar",
  "job_issue": 11859,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
-   "reference": "Haggai 2:6b",
+   "reference": "Haggai 2:6-7",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Haggai 2:7a",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Luke 22:11",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Genesis 3:16b",
+   "reference": "Genesis 3:16",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Jeremiah 23:29a",
+   "reference": "Jeremiah 23:29",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Luke 2:10b",
+   "reference": "Luke 2:10-11",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Luke 2:11",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Psalm 51:5",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "James 1:18",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Isaiah 9:6a",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "John 15:12",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "John 19:19b",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Luke 2:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 51:5",
+   "status": "mined",
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "James 1:18",
+   "status": "mined",
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 9:6",
+   "status": "mined",
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 13:34",
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 19:19",
+   "status": "mined",
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 2:10",
+   "status": "mined",
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 2:11",
+   "status": "mined",
+   "block_index": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 2:11",
+   "status": "mined",
+   "block_index": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Luke 2:12",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 48,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 5:46",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 51,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 8:4",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 54,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 7:14",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Matthew 11:5b",
+   "reference": "Matthew 11:5",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 5:3",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Matthew 6:24b",
+   "reference": "Matthew 6:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Proverbs 13:10a",
+   "reference": "Luke 2:14",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 66,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Isaiah 2:4b",
+   "reference": "Luke 2:14",
+   "status": "self_rendered",
+   "block_index": 66,
+   "why": "Luther builds his third point ('good will toward men', blocks 66-76) on the Greek 'en anthropis eudokia', the reading he cites; OWB follows the critical text 'السلام للناس الذين يرضى عنهم'."
+  },
+  {
+   "reference": "Proverbs 13:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 70,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 2:4",
+   "status": "mined",
+   "block_index": 71,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 16:33",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 73,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Romans 5:3a",
+   "reference": "Romans 5:3",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 74,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 18:25-26",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 75,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Corinthians 10:33a",
+   "reference": "1 Corinthians 10:33",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 76,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Genesis 22:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 81,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 132:11",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Luke 2:14a",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Luke 2:14b",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 81,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   }
  ]
 }

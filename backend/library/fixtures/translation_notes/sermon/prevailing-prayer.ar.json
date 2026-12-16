@@ -3,128 +3,139 @@
  "slug": "prevailing-prayer",
  "language": "ar",
  "job_issue": 11074,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
    "reference": "James 5:16b",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 0
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Mark 11:24b",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 18
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 8:26",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 8:27a",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 20
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ephesians 5:18b",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 20
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Samuel 12:22",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 22
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Samuel 12:23",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 22
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Genesis 32:26",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Deuteronomy 9:14",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Exodus 32:12a",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 25
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Revelation 12:1-2",
+   "reference": "Genesis 32:26",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 35
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 12:2",
+   "status": "mined",
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 119:53",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 35
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Psalm 119:136",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 35
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Jeremiah 4:19",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 35
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Esther 4:1",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 35
-  },
-  {
-   "reference": "1 Peter 1:8b",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 48
+   "block_index": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 66:8b",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 45
+   "block_index": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Peter 1:8b",
+   "status": "mined",
+   "block_index": 48,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Galatians 4:19",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Colossians 1:27b",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 52
-  },
-  {
-   "reference": "Ezekiel 36:37a",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 65
+   "block_index": 52,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 8:18",
    "status": "self_rendered",
-   "block_index": 52
+   "block_index": 52,
+   "why": "Finney turns the verse into an address to the Lord («ها أنا يا رب والأولاد الذين أعطيتنيهم»); OWB Isa 8:18 reads «ها أنا مع الأولاد الذين وهبهم لي الرب»."
+  },
+  {
+   "reference": "Ezekiel 36:37a",
+   "status": "mined",
+   "block_index": 65,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   }
  ]
 }
