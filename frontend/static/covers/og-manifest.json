@@ -51288,6 +51288,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ru/grace-abounding": {
+			"ground": "3436ab2448db550e68d14f419268e503271ecae8f791ed43fab5c1a6fbbcc6a3",
+			"style": "press",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/teal",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"ru/growing-in-wisdom": {
 			"ground": "2889274617c2fbd69715edd3bfb122c2ccf92d799c489894f5e98e6e33fd6f49",
 			"style": "originals",
