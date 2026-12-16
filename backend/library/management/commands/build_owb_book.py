@@ -659,6 +659,43 @@ LANGUAGES = {
         ),
         unspaced=True,
     ),
+    # OWB's own Indonesian notes (`i18n/id.json` disputed_note, disputed_note_mark),
+    # with the book left to {book}. OWB-id capitalises God's pronouns with a
+    # hyphen (-Nya, -Mu, Engkau): the second option, as the bundled popover
+    # text (`scripts/build_owb_bible.py --language id`) is built.
+    "id": Language(
+        introduction="Pendahuluan",
+        conclusion="Penutup",
+        attribution=(
+            "Kitab Suci dari Open Word Bible ({site}), bahasa Indonesia, tingkat Seimbang, "
+            "commit {commit}: dipersembahkan ke domain publik di bawah CC0 1.0. "
+            "Pendahuluan dan penutup ditulis oleh Ochorus."
+        ),
+        disputed_note=(
+            "Naskah-naskah {book} yang paling tua tidak memuat {ref}. Kebanyakan Alkitab "
+            "mencetaknya, seperti di sini, terpisah dalam kurung siku."
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "Naskah-naskah Markus yang paling tua berakhir pada 16:8. Dua penutup "
+            "sesudahnya, satu yang pendek dan yang lebih panjang dalam 16:9–20, "
+            "ditambahkan kemudian. Kebanyakan Alkitab mencetaknya, seperti di sini, "
+            "terpisah dalam kurung siku."
+        )},
+        # "Untuk pemimpin musik.", "Mazmur Daud.", "Dari bani Korah.", "Nyanyian
+        # ziarah.", "Menurut gitit.", "Dengan alat-alat musik bertali.", "Dengan
+        # lagu "Jangan Binasakan."": one sentence each. "Dari" takes only a
+        # psalmist's name, so a first line such as Psalm 130's "Dari air yang
+        # dalam aku berseru" stays in the psalm.
+        psalm_title=re.compile(
+            r"(?:(?:Untuk (?:pemimpin musik|suling|Yedutun|peringatan)"
+            r"|Dengan (?:alat-alat |alat )?musik bertali"
+            r"|Menurut [^.!?\n]*"
+            r"|(?:Mazmur|Maskil|Miktam|Syigayon|Doa|Nyanyian)\b[^.!?\n]*"
+            r"|Dari (?:bani Korah|Daud|Asaf|Salomo|Musa|Heman|Etan|hamba)\b[^.!?\n]*)\.[ \n]*"
+            r"|Dengan lagu [\"“][^\"”]*[\"”][ \n]*)"
+        ),
+        defaults={"deity_pronoun": 1},
+    ),
 }
 
 

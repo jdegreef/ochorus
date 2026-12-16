@@ -1,0 +1,219 @@
+{
+ "kind": "sermon",
+ "slug": "the-story-of-the-birth-of-jesus",
+ "language": "fa",
+ "job_issue": 12173,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Haggai 2:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Haggai 2:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Luke 22:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "Genesis 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Luke 2:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Song of the Three Young Men 1:32",
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Luther quotes the Song of the Three Young Men (Vulgate Daniel 3:55), “who sittest above the cherubim and beholdest the depths”; a deuterocanonical addition OWB does not carry."
+  },
+  {
+   "reference": "Jeremiah 23:29a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "Luke 2:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Luke 2:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Psalm 51:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "James 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Isaiah 9:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 29
+  },
+  {
+   "reference": "John 15:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Luke 2:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 40
+  },
+  {
+   "reference": "John 19:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 41
+  },
+  {
+   "reference": "Luke 2:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 44
+  },
+  {
+   "reference": "Luke 2:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 44
+  },
+  {
+   "reference": "Luke 2:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 45
+  },
+  {
+   "reference": "Luke 2:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 48
+  },
+  {
+   "reference": "Romans 3:21b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 48
+  },
+  {
+   "reference": "John 5:46",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 51
+  },
+  {
+   "reference": "Matthew 8:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 54
+  },
+  {
+   "reference": "Isaiah 7:14",
+   "status": "self_rendered",
+   "block_index": 57,
+   "why": "Luther reads the verse as a prophecy of the virgin birth (paras 74–76 rest on Mary’s virginity); OWB renders “young woman”, which would empty his point."
+  },
+  {
+   "reference": "Matthew 11:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 60
+  },
+  {
+   "reference": "Matthew 5:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 60
+  },
+  {
+   "reference": "Matthew 6:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 60
+  },
+  {
+   "reference": "Proverbs 13:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 70
+  },
+  {
+   "reference": "Isaiah 2:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 71
+  },
+  {
+   "reference": "John 16:33",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 73
+  },
+  {
+   "reference": "Romans 5:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 74
+  },
+  {
+   "reference": "Psalm 18:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 75
+  },
+  {
+   "reference": "Psalm 18:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 75
+  },
+  {
+   "reference": "1 Corinthians 10:33",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 76
+  },
+  {
+   "reference": "Genesis 22:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 81
+  },
+  {
+   "reference": "Psalm 132:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 81
+  }
+ ]
+}

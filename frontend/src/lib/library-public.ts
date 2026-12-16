@@ -745,6 +745,12 @@ export type SearchHit = (
 export type SearchType = SearchHit['type'];
 export type SearchSort = 'relevance' | 'title' | 'newest';
 
+export interface LanguageHint {
+	code: string;
+	name: string;
+	native_name: string;
+}
+
 export interface SearchResponse {
 	query: string;
 	results: SearchHit[];
@@ -754,6 +760,9 @@ export interface SearchResponse {
 	searched_for?: string;
 	/** The query with a misspelt word corrected, searched alongside it. */
 	also_searched_for?: string;
+	/** Another live language the query names ("español", "kitabu"): the page
+	    offers a link to that language's site (search.py language_hint). */
+	language_hint?: LanguageHint;
 	/** The verse the query quotes by its words ("John 3:16"). */
 	verse?: string;
 	/**
@@ -2734,7 +2743,7 @@ export const submitFeedback = (body: FeedbackSubmission) =>
 		body: JSON.stringify(body)
 	});
 
-// --- Email preference center (token-gated, no login) --------------------------
+// --- Email preference center (by email token, or signed in) -------------------
 
 export interface EmailStreamPref {
 	key: string;
@@ -2754,6 +2763,17 @@ export interface EmailPreferences {
 	email_locale: string;
 	unsubscribed_all: boolean;
 	suppressed: boolean;
+	/** Signed-in only: the plans that send this reader reminders, newest first. */
+	plans?: EmailReminderPlan[];
+	/** Signed-in only: why no plan reminder can reach this reader, or null. */
+	plan_reminders_blocked?: 'suppressed' | 'all' | 'language' | 'stream' | null;
+}
+
+export interface EmailReminderPlan {
+	slug: string;
+	title: string;
+	/** "HH:MM", the reader's own wall-clock time. */
+	remind_at: string;
 }
 
 /** What the reader may change — any subset is honored server-side. */
@@ -2774,6 +2794,25 @@ export const getEmailPreferences = (token: string, f?: Fetch) =>
 
 export const saveEmailPreferences = (token: string, update: EmailPreferencesUpdate) =>
 	apiFetch<EmailPreferences>(`/api/emails/preferences/${encodeURIComponent(token)}/`, {
+		method: 'POST',
+		body: JSON.stringify(update)
+	});
+
+/**
+ * The signed-in reader's own email preferences (Settings → Email): the same
+ * subscription the token page edits, found by the account's Bearer token.
+ */
+export const getMyEmailPreferences = () =>
+	apiFetch<EmailPreferences>('/api/emails/me/preferences/');
+
+/** Just why no plan reminder can reach the signed-in reader (the plan-page note). */
+export const getPlanRemindersBlocked = () =>
+	apiFetch<Pick<EmailPreferences, 'plan_reminders_blocked'>>(
+		'/api/emails/me/preferences/?only=blocked'
+	);
+
+export const saveMyEmailPreferences = (update: EmailPreferencesUpdate) =>
+	apiFetch<EmailPreferences>('/api/emails/me/preferences/', {
 		method: 'POST',
 		body: JSON.stringify(update)
 	});

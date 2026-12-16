@@ -1,0 +1,279 @@
+{
+ "kind": "sermon",
+ "slug": "the-immutability-of-god",
+ "language": "fa",
+ "job_issue": 12125,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Job 8:9",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "re-personed to \"I\" (\"I am but of yesterday, and know nothing\")"
+  },
+  {
+   "reference": "Job 11:12",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "unquoted allusion argued from the KJV wording (\"vain man would be wise, though man be born like a wild ass's colt\"); OWB reads the verse differently"
+  },
+  {
+   "reference": "1 Corinthians 2:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Spurgeon re-translates \"the Lord\" as \"Jehovah\"; rendered with یهوه, otherwise OWB wording"
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 5
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "self_rendered",
+   "block_index": 6,
+   "why": "preacher varies the text to \"I am God, I change not\""
+  },
+  {
+   "reference": "Exodus 3:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Revelation 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "James 1:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "Spurgeon's \"I am Jehovah\" form, rendered with یهوه"
+  },
+  {
+   "reference": "Hebrews 6:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "2 Corinthians 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "2 Corinthians 1:20",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "Spurgeon's paraphrase \"yea, yea, to the glory of God\""
+  },
+  {
+   "reference": "1 Corinthians 3:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "1 Peter 2:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "Luke 16:28",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "re-personed to \"ye\" (\"lest ye also come into this place of torment\")"
+  },
+  {
+   "reference": "Hebrews 10:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "Romans 8:30",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "paraphrase: future tenses and \"sanctify\" added to the chain"
+  },
+  {
+   "reference": "Numbers 23:19",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Spurgeon's free form (\"Hath he sworn, and hath it not come to pass?\")"
+  },
+  {
+   "reference": "Isaiah 46:10",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "free paraphrase (\"He hath done all his will ...\")"
+  },
+  {
+   "reference": "Zephaniah 2:4",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "composite paraphrase (\"Howl Ashdod, and ye gates of Gaza, for ye shall fall\") matching no single verse"
+  },
+  {
+   "reference": "Ezekiel 35:15",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "paraphrase (\"Edom shall be a prey, and shall be destroyed\") matching no single verse"
+  },
+  {
+   "reference": "Isaiah 38:1",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "preacher's paraphrase of Isaiah's message"
+  },
+  {
+   "reference": "Isaiah 38:5",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "paraphrase (\"Thou shalt live fifteen years more\")"
+  },
+  {
+   "reference": "2 Kings 20:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 28
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "preacher varies the text to \"I am God, I change not\""
+  },
+  {
+   "reference": "Romans 9:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 30
+  },
+  {
+   "reference": "Romans 9:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 30
+  },
+  {
+   "reference": "Romans 9:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 30
+  },
+  {
+   "reference": "John 1:12",
+   "status": "self_rendered",
+   "block_index": 36,
+   "why": "unquoted allusion; Spurgeon adds \"and power\""
+  },
+  {
+   "reference": "Revelation 22:14",
+   "status": "self_rendered",
+   "block_index": 36,
+   "why": "OWB clause recast from future indicative to \"have a right to enter\""
+  },
+  {
+   "reference": "Genesis 28:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 37
+  },
+  {
+   "reference": "Exodus 33:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 38
+  },
+  {
+   "reference": "Revelation 3:20",
+   "status": "self_rendered",
+   "block_index": 38,
+   "why": "allusion recast in the third person (\"Christ hath been with them to sup with them, and they with Christ\")"
+  },
+  {
+   "reference": "Genesis 42:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 39
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 39
+  },
+  {
+   "reference": "Lamentations 3:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 39
+  },
+  {
+   "reference": "Isaiah 53:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 39
+  },
+  {
+   "reference": "Ecclesiastes 3:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 41
+  },
+  {
+   "reference": "Revelation 21:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 41
+  },
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 42
+  },
+  {
+   "reference": "John 3:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 42
+  },
+  {
+   "reference": "Isaiah 25:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 43
+  }
+ ]
+}

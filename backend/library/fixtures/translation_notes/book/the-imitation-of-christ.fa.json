@@ -1,0 +1,869 @@
+{
+ "kind": "book",
+ "slug": "the-imitation-of-christ",
+ "language": "fa",
+ "job_issue": 12087,
+ "pull_request": null,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-fa, CC0) verbatim, as Persian does for every work (founder decision 2026-12-14). A `mined` row is a quotation whose words are exact OWB-fa (inner quotation marks re-nested as “ ” / ‘ ’ inside « », punctuation only); a `self_rendered` row is a verse the author adapts, re-persons or argues from the KJV wording, rendered by the translator, with the reason in `why`."
+ ],
+ "references": [
+  {
+   "reference": "John 8:12b",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Ecclesiastes 1:2",
+   "status": "self_rendered",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "The author extends the verse ('…except to love God and serve Him alone') and builds a chapter-long 'It is vanity' refrain on it; OWB-fa's «دم بر دم» cannot carry the refrain, so rendered «باطلِ اباطیل… همه چیز باطل»."
+  },
+  {
+   "reference": "Ecclesiastes 1:8b",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 13:2",
+   "status": "self_rendered",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Adapted paraphrase in the author's own first person ('If I knew all things… and had not charity, what would it profit me before God…'), not a quotation."
+  },
+  {
+   "reference": "Mark 8:18",
+   "status": "self_rendered",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Re-personed to 'We have eyes and do not see' as the author's own aphorism."
+  },
+  {
+   "reference": "Psalm 37:11",
+   "status": "self_rendered",
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "The author's adaptation ('Blessed are the simple of heart, for they shall enjoy peace in abundance'), a beatitude-form paraphrase OWB's wording does not contain."
+  },
+  {
+   "reference": "Job 7:1",
+   "status": "self_rendered",
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "The author argues from the Vulgate/Douay wording 'the life of man upon earth is a warfare' (temptation as warfare); OWB-fa reads «خدمتی سخت», which drops the point."
+  },
+  {
+   "reference": "1 Corinthians 10:13",
+   "status": "self_rendered",
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Indirect citation re-personed to 'us' ('that we may be able to bear it'); follows OWB's «راه بیرون رفتن را نیز فراهم خواهد کرد» wording."
+  },
+  {
+   "reference": "Matthew 24:46-47",
+   "status": "mined",
+   "chapter_order": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 4:4",
+   "status": "self_rendered",
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Quoted from the Vulgate (Ps 4:5) as 'In your chamber bewail your sins'; OWB-fa (Ps 4:4) has no such wording."
+  },
+  {
+   "reference": "1 John 2:17a",
+   "status": "mined",
+   "chapter_order": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 80:5",
+   "status": "self_rendered",
+   "chapter_order": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Recast by the author as a first-person prayer ('Feed me, Lord, with the bread of mourning…'), Vulgate wording; rendered directly."
+  },
+  {
+   "reference": "Psalm 25:17",
+   "status": "self_rendered",
+   "chapter_order": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "The author's point rests on the Vulgate 'From my necessities, O Lord, deliver me' (bodily necessities); OWB-fa's «تنگناها» (straits) loses it."
+  },
+  {
+   "reference": "2 Corinthians 6:2b",
+   "status": "mined",
+   "chapter_order": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 37:3",
+   "status": "mined",
+   "chapter_order": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 17:21",
+   "status": "self_rendered",
+   "chapter_order": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "The chapter's argument rests on 'The kingdom of God is within you' (interiority); OWB-fa reads «در میان شما» (among you)."
+  },
+  {
+   "reference": "John 14:23",
+   "status": "mined",
+   "chapter_order": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 48:22",
+   "status": "mined",
+   "chapter_order": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "2 Corinthians 10:18",
+   "status": "mined",
+   "chapter_order": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 40:6b",
+   "status": "mined",
+   "chapter_order": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 11:28",
+   "status": "mined",
+   "chapter_order": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 30:6",
+   "status": "mined",
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 30:7b",
+   "status": "mined",
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 30:8",
+   "status": "mined",
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 30:10",
+   "status": "self_rendered",
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Author quotes the Vulgate/Douay past tense ('The Lord hath heard, and hath had mercy on me: the Lord became my helper') as the answered prayer; OWB-fa is an imperative plea, which would break the argument."
+  },
+  {
+   "reference": "Psalm 30:11",
+   "status": "mined",
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Job 7:18",
+   "status": "mined",
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Revelation 2:7b",
+   "status": "mined",
+   "chapter_order": 35,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 17:10",
+   "status": "mined",
+   "chapter_order": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 25:16b",
+   "status": "mined",
+   "chapter_order": 37,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 16:24",
+   "status": "self_rendered",
+   "chapter_order": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Re-personed into the second person ('Deny thyself, take up thy cross and follow Me'); adapted from OWB-fa's wording."
+  },
+  {
+   "reference": "Matthew 25:41",
+   "status": "mined",
+   "chapter_order": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 24:46",
+   "status": "mined",
+   "chapter_order": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 24:26",
+   "status": "mined",
+   "chapter_order": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Acts 9:16",
+   "status": "mined",
+   "chapter_order": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 9:23",
+   "status": "mined",
+   "chapter_order": 38,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 85:8a",
+   "status": "mined",
+   "chapter_order": 39,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Samuel 3:9",
+   "status": "mined",
+   "chapter_order": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 119:125",
+   "status": "mined",
+   "chapter_order": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 119:36a",
+   "status": "mined",
+   "chapter_order": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Deuteronomy 32:2",
+   "status": "self_rendered",
+   "chapter_order": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Re-personed as a prayer ('Let Thy speech distil as the dew'); OWB-fa has Moses' first-person «سخنانم چون شبنم بنشیند», adapted to «سخن تو»."
+  },
+  {
+   "reference": "Exodus 20:19",
+   "status": "mined",
+   "chapter_order": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 6:68b",
+   "status": "mined",
+   "chapter_order": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 94:12-13a",
+   "status": "mined",
+   "chapter_order": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 23:4a",
+   "status": "mined",
+   "chapter_order": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 27:1",
+   "status": "mined",
+   "chapter_order": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 27:3a",
+   "status": "mined",
+   "chapter_order": 44,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 37:4",
+   "status": "mined",
+   "chapter_order": 50,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 103:9",
+   "status": "self_rendered",
+   "chapter_order": 54,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Re-personed to second person addressed to God ('You will not always be angry…'); shaped on OWB's «خشم خود را برای همیشه نگاه نمی‌دارد»."
+  },
+  {
+   "reference": "Hebrews 12:4",
+   "status": "self_rendered",
+   "chapter_order": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Re-personed from OWB plural (شما) to singular for Christ addressing the disciple; otherwise OWB wording."
+  },
+  {
+   "reference": "Psalm 32:5",
+   "status": "self_rendered",
+   "chapter_order": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Author's Vulgate-based adaptation ('I will bring witness against myself to my injustice'), not OWB's wording."
+  },
+  {
+   "reference": "Psalm 69:14a",
+   "status": "mined",
+   "chapter_order": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 John 2:16",
+   "status": "mined",
+   "chapter_order": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 119:35a",
+   "status": "mined",
+   "chapter_order": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "2 Maccabees 1:4",
+   "status": "self_rendered",
+   "chapter_order": 60,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Deuterocanonical ('Open my heart to Your law'); not in OWB."
+  },
+  {
+   "reference": "Psalm 71:12",
+   "status": "mined",
+   "chapter_order": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 45:2-3",
+   "status": "self_rendered",
+   "chapter_order": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Vulgate wording ('humble the great ones of earth… open the doors of the prison… reveal hidden secrets') differs from OWB."
+  },
+  {
+   "reference": "Mark 4:39",
+   "status": "mined",
+   "chapter_order": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 43:3a",
+   "status": "mined",
+   "chapter_order": 61,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 21:22",
+   "status": "mined",
+   "chapter_order": 62,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 14:27a",
+   "status": "mined",
+   "chapter_order": 63,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Ecclesiastes 1:14b",
+   "status": "mined",
+   "chapter_order": 65,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 12:27",
+   "status": "mined",
+   "chapter_order": 67,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 77:10",
+   "status": "self_rendered",
+   "chapter_order": 67,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Vulgate sense ('this change of the right hand of the Most High') is opposite in tone to OWB's reading."
+  },
+  {
+   "reference": "Nahum 1:7",
+   "status": "self_rendered",
+   "chapter_order": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Adapted to Christ's first person ('I am the Lord Who gives strength in the day of trouble'), Vulgate sense."
+  },
+  {
+   "reference": "Jeremiah 32:27b",
+   "status": "mined",
+   "chapter_order": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 8:25",
+   "status": "self_rendered",
+   "chapter_order": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Singularized («ایمانت کجاست؟») from OWB «ایمانتان کجاست؟»."
+  },
+  {
+   "reference": "Matthew 6:34c",
+   "status": "mined",
+   "chapter_order": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 14:27d",
+   "status": "self_rendered",
+   "chapter_order": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Singularized («دلت مضطرب نشود…») from OWB plural."
+  },
+  {
+   "reference": "James 1:17a",
+   "status": "self_rendered",
+   "chapter_order": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Re-personed: 'every good gift and every perfect gift is Mine'; OWB wording kept for the gifts."
+  },
+  {
+   "reference": "John 15:9a",
+   "status": "mined",
+   "chapter_order": 68,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 55:6",
+   "status": "mined",
+   "chapter_order": 69,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Genesis 6:12b",
+   "status": "mined",
+   "chapter_order": 69,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Revelation 3:18a",
+   "status": "mined",
+   "chapter_order": 70,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 13:46",
+   "status": "mined",
+   "chapter_order": 70,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 John 2:15",
+   "status": "mined",
+   "chapter_order": 72,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 144:6a",
+   "status": "mined",
+   "chapter_order": 72,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 15:28",
+   "status": "mined",
+   "chapter_order": 72,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 68:30",
+   "status": "self_rendered",
+   "chapter_order": 72,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Author turns OWB's statement into a petition ('Scatter the nations that delight in war')."
+  },
+  {
+   "reference": "Romans 8:18",
+   "status": "self_rendered",
+   "chapter_order": 73,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Indirect paraphrase in the author's words ('the sufferings of this life… glory that is to come'), shaped on OWB."
+  },
+  {
+   "reference": "Psalm 27:14a",
+   "status": "mined",
+   "chapter_order": 73,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 51:12",
+   "status": "mined",
+   "chapter_order": 74,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 9:22b",
+   "status": "self_rendered",
+   "chapter_order": 74,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Re-personed to third person about Paul ('برای همه همه چیز شد'); OWB clause otherwise."
+  },
+  {
+   "reference": "Matthew 26:41a",
+   "status": "mined",
+   "chapter_order": 77,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 8:4",
+   "status": "mined",
+   "chapter_order": 78,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "2 Corinthians 12:5b",
+   "status": "mined",
+   "chapter_order": 78,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 4:20",
+   "status": "self_rendered",
+   "chapter_order": 81,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Author's Vulgate reading 'in virtue' (فضیلت) where OWB has 'power'."
+  },
+  {
+   "reference": "Psalm 94:10b",
+   "status": "self_rendered",
+   "chapter_order": 81,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Re-personed to Christ's first person ('I am He who teaches man knowledge')."
+  },
+  {
+   "reference": "Zephaniah 1:12a",
+   "status": "self_rendered",
+   "chapter_order": 81,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Re-personed to third person (Christ will search Jerusalem with lamps); OWB clause otherwise."
+  },
+  {
+   "reference": "Psalm 60:11b",
+   "status": "mined",
+   "chapter_order": 83,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 3:4",
+   "status": "mined",
+   "chapter_order": 83,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 10:17a",
+   "status": "mined",
+   "chapter_order": 83,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 10:36",
+   "status": "mined",
+   "chapter_order": 83,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 24:23",
+   "status": "self_rendered",
+   "chapter_order": 83,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Author's shortened form ('Behold he is here, or behold he is there') without OWB's 'Christ'."
+  },
+  {
+   "reference": "Luke 2:35b",
+   "status": "mined",
+   "chapter_order": 84,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 7:11",
+   "status": "self_rendered",
+   "chapter_order": 84,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Vulgate wording 'just Judge, strong and patient' differs from OWB."
+  },
+  {
+   "reference": "1 Corinthians 4:4a",
+   "status": "mined",
+   "chapter_order": 84,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 143:2b",
+   "status": "mined",
+   "chapter_order": 84,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Zechariah 14:7",
+   "status": "mined",
+   "chapter_order": 85,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 7:24b",
+   "status": "mined",
+   "chapter_order": 85,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 120:5",
+   "status": "self_rendered",
+   "chapter_order": 85,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Vulgate wording 'my sojourn is prolonged' differs from OWB's Meshech/Kedar line."
+  },
+  {
+   "reference": "Matthew 6:21",
+   "status": "mined",
+   "chapter_order": 86,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Romans 8:18",
+   "status": "mined",
+   "chapter_order": 89,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Job 10:20-21",
+   "status": "self_rendered",
+   "chapter_order": 90,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "why": "Adapted prayer ('I have sinned, O Lord… have mercy on me and pardon me. Suffer me a little… before I go to that dark land…') in the author's own first person, built on the Vulgate/Douay wording of Job 10:20-21; OWB-fa's wording does not carry it, so rendered in the author's frame."
+  },
+  {
+   "reference": "Psalm 119:137",
+   "status": "mined",
+   "chapter_order": 96,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 19:9b",
+   "status": "mined",
+   "chapter_order": 96,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 18:3b-4",
+   "status": "mined",
+   "chapter_order": 96,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "chapter_order": 98,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 11:28a",
+   "status": "mined",
+   "chapter_order": 98,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 15:32b",
+   "status": "mined",
+   "chapter_order": 100,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "chapter_order": 101,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Ezekiel 33:11a",
+   "status": "mined",
+   "chapter_order": 104,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 14:33b",
+   "status": "mined",
+   "chapter_order": 105,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Leviticus 19:2",
+   "status": "mined",
+   "chapter_order": 108,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 13:10",
+   "status": "mined",
+   "chapter_order": 108,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 119:105",
+   "status": "mined",
+   "chapter_order": 108,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 14:16",
+   "status": "mined",
+   "chapter_order": 108,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 116:13",
+   "status": "mined",
+   "chapter_order": 108,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 22:12",
+   "status": "self_rendered",
+   "chapter_order": 109,
+   "why": "Author adapts Luke 22:11-12 into Christ's first-person command (Vulgate 'Pasch'); built on OWB wording «بالاخانه‌ای بزرگ».",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 5:7",
+   "status": "mined",
+   "chapter_order": 109,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 102:7",
+   "status": "self_rendered",
+   "chapter_order": 109,
+   "why": "Turned into an imperative ('Sit as the sparrow'); OWB wording kept for the image.",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 38:15",
+   "status": "self_rendered",
+   "chapter_order": 109,
+   "why": "Vulgate-based 'think on your transgressions in bitterness of soul'; only «تلخی جان» matches OWB.",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Song of Songs 5:10",
+   "status": "mined",
+   "chapter_order": 110,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 45:15",
+   "status": "mined",
+   "chapter_order": 110,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Proverbs 3:32",
+   "status": "self_rendered",
+   "chapter_order": 110,
+   "why": "Author follows the Vulgate ('His conversation is with the simple'); OWB wording differs.",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Deuteronomy 4:7",
+   "status": "self_rendered",
+   "chapter_order": 110,
+   "why": "Free adaptation ('no other people so fortunate as to have their god near them').",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 116:12",
+   "status": "self_rendered",
+   "chapter_order": 110,
+   "why": "Adapted ('for this love, this grace so boundless'); OWB verb «به خداوند بازگردانم» kept.",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 31:19",
+   "status": "mined",
+   "chapter_order": 111,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 24:35",
+   "status": "mined",
+   "chapter_order": 111,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Isaiah 60:5",
+   "status": "self_rendered",
+   "chapter_order": 112,
+   "why": "Author follows the Vulgate ('see and abound'), which OWB does not have.",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Psalm 24:4",
+   "status": "self_rendered",
+   "chapter_order": 112,
+   "why": "Vulgate reading ('has not received his soul in vain'); OWB differs.",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "1 Corinthians 6:17",
+   "status": "mined",
+   "chapter_order": 113,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Luke 1:38",
+   "status": "mined",
+   "chapter_order": 114,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "John 3:29",
+   "status": "mined",
+   "chapter_order": 114,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "James 4:7",
+   "status": "mined",
+   "chapter_order": 115,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  },
+  {
+   "reference": "Job 5:9",
+   "status": "mined",
+   "chapter_order": 115,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+  }
+ ]
+}

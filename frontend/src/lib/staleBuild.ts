@@ -26,7 +26,38 @@
  * on purpose (`import(…).catch(() => null)`) never reaches a reporter, so it
  * stays unreported, as before. If the build is stale, the error is the old
  * tab's and stays held.
+ *
+ * A check that cannot reach the server says nothing either way: the reader's
+ * connection failed, the lazy import most likely with it. That error stays
+ * held too, like the API's own network failures, which Sentry never sees. It
+ * once counted as a current build, so every flaky connection was reported as a
+ * failed import (OCHORUS-WEB-G from a tab sixteen deploys old, in Shanghai).
  */
+
+/** What a version check found: a newer build (`true`), this one (`false`), or
+ *  nothing, because the server could not be reached (`null`). */
+export type BuildCheck = boolean | null;
+
+/**
+ * Ask the server which build is live. SvelteKit's own `updated.check()` cannot
+ * be used for the answer: it returns `false` when the fetch fails, which reads
+ * as "current". `no-store` because a cached copy is the one answer this must
+ * never give.
+ */
+export async function probeBuild(
+	url: string,
+	running: string,
+	fetcher: typeof fetch = fetch
+): Promise<BuildCheck> {
+	try {
+		const res = await fetcher(url, { cache: 'no-store' });
+		if (!res.ok) return null;
+		const { version } = (await res.json()) as { version?: unknown };
+		return typeof version === 'string' ? version !== running : null;
+	} catch {
+		return null;
+	}
+}
 
 const held = new WeakSet<object>();
 /** Held errors a reporter tried to send: the ones nobody else handled. */
@@ -44,8 +75,8 @@ export function isHeldForStaleCheck(error: unknown): boolean {
 }
 
 export interface StaleBuildOptions {
-	/** Whether a newer build has been deployed (`updated.check` in the app). */
-	check: () => Promise<boolean>;
+	/** Whether a newer build has been deployed; `null` when it can't tell. */
+	check: () => Promise<BuildCheck>;
 	/** Report a failure that was not a stale build. */
 	report: (error: unknown) => void;
 	isOnline?: () => boolean;
@@ -61,7 +92,7 @@ export function armStaleBuildCheck({
 	target = window
 }: StaleBuildOptions): () => void {
 	// One check for a burst of failures (a page often imports several files).
-	let checking: Promise<boolean> | null = null;
+	let checking: Promise<BuildCheck> | null = null;
 	let stale = false;
 
 	const onPreloadError = (event: Event) => {
@@ -71,13 +102,16 @@ export function armStaleBuildCheck({
 		if (!isOnline() || !isObject(error)) return;
 		held.add(error);
 		if (stale) return; // the old build's noise: keep it out of Sentry
-		checking ??= check().catch(() => false);
-		checking.then((isStale) => {
-			if (isStale) {
+		checking ??= check().catch(() => null);
+		checking.then((result) => {
+			if (result === true) {
 				stale = true;
 				return;
 			}
 			checking = null;
+			// Unreachable: a network failure, so it stays held and unreported.
+			// The next failure asks again.
+			if (result === null) return;
 			held.delete(error);
 			if (wanted.has(error)) {
 				wanted.delete(error);

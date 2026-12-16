@@ -1,0 +1,393 @@
+{
+ "kind": "sermon",
+ "slug": "catholic-spirit",
+ "language": "fa",
+ "job_issue": 12139,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "2 Kings 10:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Matthew 22:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Matthew 5:43",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Matthew 5:44",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "Wesley quotes the KJV long reading (\"bless them that curse you, do good to them that hate you ... despitefully use you\"), which OWB lacks; rendered from his wording"
+  },
+  {
+   "reference": "Matthew 5:45",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Psalm 16:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "John 13:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "John 13:35",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 3:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 4:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 4:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 4:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 4:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "1 John 3:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 3
+  },
+  {
+   "reference": "Jeremiah 35:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Jeremiah 35:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Jeremiah 35:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Jeremiah 35:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Jeremiah 35:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "2 Kings 9:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "1 Corinthians 13:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "Acts 3:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "2 Kings 10:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "2 Kings 10:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Acts 24:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "1 Corinthians 1:21",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "re-personed to \"these knew not God\" in Wesley's sentence; OWB words kept where possible"
+  },
+  {
+   "reference": "John 4:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "Amos 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 17
+  },
+  {
+   "reference": "Hebrews 1:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 20
+  },
+  {
+   "reference": "2 Corinthians 5:7",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "re-personed to second person singular (\"Dost thou walk by faith\")"
+  },
+  {
+   "reference": "Romans 9:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Romans 10:3",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "Wesley re-persons and expands (\"submitted thyself unto the righteousness of God, which is by faith in Christ Jesus\")"
+  },
+  {
+   "reference": "Philippians 3:9",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "re-personed (\"found in him, not having thy own righteousness\")"
+  },
+  {
+   "reference": "1 Timothy 6:12",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "re-personed into a question (\"art thou fighting the good fight of faith\")"
+  },
+  {
+   "reference": "Galatians 5:6",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Wesley gives the Greek energoumene di agapes and his own gloss \"filled with the energy of love\""
+  },
+  {
+   "reference": "Mark 12:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 22
+  },
+  {
+   "reference": "Luke 1:46",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "re-personed (\"does thy soul magnify the Lord\")"
+  },
+  {
+   "reference": "Luke 1:47",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "re-personed (\"thy spirit rejoice in God thy Saviour\")"
+  },
+  {
+   "reference": "1 Thessalonians 5:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 22
+  },
+  {
+   "reference": "Psalm 147:1",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Wesley quotes the Prayer Book Psalter (\"a joyful and a pleasant thing to be thankful\"); OWB reads differently"
+  },
+  {
+   "reference": "Galatians 6:14",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "re-personed (\"thou art crucified to the world\")"
+  },
+  {
+   "reference": "Colossians 3:3",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "re-personed (\"thy life is hid with Christ in God\")"
+  },
+  {
+   "reference": "John 6:38",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "re-personed (\"not thy own will, but the will of him that sent thee\")"
+  },
+  {
+   "reference": "Matthew 12:50",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "re-personed (\"to do the will of thy Father which is in heaven\")"
+  },
+  {
+   "reference": "Colossians 3:17",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "re-personed into a question"
+  },
+  {
+   "reference": "Psalm 2:11",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "Prayer Book Psalter wording (\"rejoice unto him with reverence\"), which OWB lacks"
+  },
+  {
+   "reference": "Psalm 119:104",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "Prayer Book wording (\"hate all evil ways\"); OWB reads \"every false way\""
+  },
+  {
+   "reference": "Acts 24:16",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "re-personed (\"exercise thyself, to have a conscience void of offence\")"
+  },
+  {
+   "reference": "Luke 6:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Matthew 5:44a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 25
+  },
+  {
+   "reference": "Romans 9:3",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "adapted (\"could you wish yourself temporally accursed\")"
+  },
+  {
+   "reference": "Galatians 6:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 26
+  },
+  {
+   "reference": "1 Corinthians 13:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 30
+  },
+  {
+   "reference": "1 Corinthians 13:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 30
+  },
+  {
+   "reference": "1 Corinthians 13:5b",
+   "status": "self_rendered",
+   "block_index": 30,
+   "why": "KJV \"thinketh no evil\", which Wesley turns into \"think no evil of me\"; OWB reads \"keeps no record of wrongs\""
+  },
+  {
+   "reference": "1 Corinthians 13:7",
+   "status": "self_rendered",
+   "block_index": 30,
+   "why": "KJV \"covereth/believeth/hopeth all things\"; OWB paraphrases differently"
+  },
+  {
+   "reference": "Hebrews 10:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Psalm 141:5",
+   "status": "self_rendered",
+   "block_index": 32,
+   "why": "Prayer Book Psalter wording (\"smite me friendly, and reprove me\")"
+  },
+  {
+   "reference": "1 John 3:18",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "re-personed (\"love me not in word only\")"
+  },
+  {
+   "reference": "Ephesians 4:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 37
+  },
+  {
+   "reference": "Luke 9:55",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "KJV-only clause \"ye know not what manner of spirit ye are of\", absent from OWB"
+  },
+  {
+   "reference": "2 Corinthians 12:15",
+   "status": "self_rendered",
+   "block_index": 41,
+   "why": "re-personed into third person (\"to spend and be spent for them\")"
+  },
+  {
+   "reference": "Jude 1:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 42
+  }
+ ]
+}

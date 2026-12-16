@@ -1507,6 +1507,7 @@ _HOLY_IN_CHRIST_COLOPHON: list[tuple[str, str]] = [
     ("của chính Ngài.”</p>", "<p>HẾT.</p>"),
     ("決して破られません」</p>", "<p>終わり。</p>"),
     ("他自己的印。”</p>", "<p>完。</p>"),
+    ("tidak akan pernah mematahkan meterai-Nya sendiri.”</p>", "<p>TAMAT.</p>"),  # id
 ]
 
 
@@ -2571,6 +2572,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # id
             ("<p>Dalam kisah yang menarik ini kita mendapati",
              '<blockquote><em>“Aku sudah mendengar seluruh cerita tentang apa yang engkau lakukan ... bagaimana engkau meninggalkan ayah dan ibumu serta tanah tempat engkau dilahirkan, lalu datang kepada suatu bangsa yang sebelumnya tidak pernah engkau kenal. Kiranya TUHAN membalas apa yang telah engkau lakukan. Kiranya engkau menerima upah sepenuhnya dari TUHAN, Allah Israel, karena engkau telah datang berlindung di bawah sayap-Nya” (Rut 2:11, 12).</em></blockquote>'),
+            # fa
+            ('<p>در این روایت دلنشین نمونهٔ دیگری می‌ب',
+             '<blockquote><em>«همهٔ آنچه را ... کرده‌ای شنیده‌ام: اینکه پدر و مادر و سرزمین زادگاهت را ترک کردی و نزد قومی آمدی که پیش‌تر هرگز نمی‌شناختی. خداوند تو را برای آنچه کرده‌ای پاداش دهد. مزد کامل خود را از خداوند، خدای اسرائیل، بیابی که زیر بال‌هایش پناه آورده‌ای» (روت 2:11-12).</em></blockquote>'),
         ],
     },
     "self-denial-versus-self-assertion": {
@@ -2857,6 +2861,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # id
             ("<p>BUKTI terbaik kekristenan",
              "<p>“Siapa yang mau, hendaklah ia mengambil air kehidupan dengan cuma-cuma”<br/> (Wahyu 22:17)</p>"),
+            # fa
+            ('<p>بهترین گواه مسیحیت، زندگی‌ای همانند م',
+             '<p>«هر که می‌خواهد آب حیات را رایگان بگیرد»<br/> (مکاشفه 22:17)</p>'),
         ],
     },
     "essentials-of-prayer": {
@@ -5242,6 +5249,7 @@ BODY_CORRECTIONS: dict[str, dict] = {
             ("ለተባረከው ስሙ ክብር ይሁን!</p>", "<p>ተፈጸመ</p>"),  # am
             ("المجد لاسمه المبارك!</p>", "<p>النهاية</p>"),  # ar
             ("¡Gloria a su bendito nombre!</p>", "<p>FIN</p>"),  # es
+            ("جلال بر نام مبارک او!</p>", "<p>پایان</p>"),  # fa
             ("Gloire soit à son nom béni !</p>", "<p>FIN</p>"),  # fr
             ("उसके धन्य नाम की महिमा हो!</p>", "<p>समाप्त</p>"),  # hi
             ("Kemuliaan bagi nama-Nya yang terberkati!</p>", "<p>TAMAT</p>"),  # id
@@ -6201,6 +6209,25 @@ BODY_CORRECTIONS: dict[str, dict] = {
             ("<p>Tetapi Dia yang mengirimkan", "<h3>KASIH KARUNIA YANG CUKUP.</h3>"),
             ("<p>Namun, seperti telah kita lihat,", "<h3>PENCOBAAN YANG LEBIH DALAM.</h3>"),
             ("<p>Berkat yang diberikan Allah", "<h3>KASIH SETIA TUHAN.</h3>"),
+            # fa
+            ('<p>در تأملاتمان بر مزمور نخست، از «کامیا',
+             '<h3>مقدمه</h3>'),
+            ('<p>در آیهٔ 8 از باب 1، خود خدا دربارهٔ خ',
+             '<h3>گواهی خدا و هماوردطلبی او</h3>'),
+            ('<p>در آیهٔ 8 از باب 1، خود خدا دربارهٔ خ',
+             '<p><em>«خداوند داد، و خداوند بازگرفت؛ نام خداوند متبارک باد</em>.»—ایوب 1:21.</p>'),
+            ('<p>پاسخ شیطان درخور توجه است. لازم نیست ',
+             '<h3>حصار نادیدنی</h3>'),
+            ('<p>به سرگذشت ایوب بازگردیم: آن متهم‌کنند',
+             '<h3>آزمایش ایوب</h3>'),
+            ('<p>و به‌زودی شیطان بدخواهی سرشت خود را ن',
+             '<h3>بدخواهی شیطان</h3>'),
+            ('<p>اما او که آزمایش را فرستاد، فیض لازم ',
+             '<h3>فیض کافی</h3>'),
+            ('<p>اما چنان که دیدیم، آزمایش ایوب با گرف',
+             '<h3>آزمایش‌های ژرف‌تر</h3>'),
+            ('<p>و برکتی که خدا به خادمش داد کوچک نبود',
+             '<h3>محبت پایدار خداوند</h3>'),
         ],
     },
     # --- Drop caps that lost the space after them -----------------------------
@@ -8782,6 +8809,8 @@ BODY_CORRECTIONS.setdefault("life-and-diary-of-david-brainerd", {})["back_matter
      "<p>The frequent dated quotations from Brainerd’s diaries"),
     ("істинної релігії! <i>Амінь.</i></p>",
      "<p>The frequent dated quotations from Brainerd’s diaries"),
+    ("kebangunan agama yang sejati! <i>Amin.</i></p>",
+     "<p>The frequent dated quotations from Brainerd’s diaries"),  # id
 ]
 # Edwards signs the preface `<div class="c012">JONATHAN EDWARDS.</div>`, the
 # last block of ch1: the half-title after it is front matter. The old walk
@@ -8851,6 +8880,7 @@ BODY_CORRECTIONS["susanna-wesley-clarke"]["back_matter"] = [
     ("кореня, який ще так далеко не вичерпався.</p>", "<p>ЛОНДОН:"),  # uk
     ("dòng giống ban đầu vốn còn lâu mới cạn kiệt.</p>", "<p>LONDON:"),  # vi
     ("来做事；正是在这些特点上，他们证明了自己的血统，也证明了那原始血脉的活力至今还远没有耗尽。</p>", "<p>伦敦："),  # zh
+    ("kekuatan darah asli yang sampai sekarang masih jauh dari pudar.</p>", "<p>LONDON:"),  # id
 ]
 BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
     ("прежде чем Бог сможет их использовать.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # ru
@@ -8889,6 +8919,8 @@ BODY_CORRECTIONS["how-to-bring-men-to-christ"].setdefault("replacements", []).ex
 ])
 BODY_CORRECTIONS.setdefault("how-to-bring-men-to-christ", {}).setdefault("back_matter", []).append(
     ("神才能使用他们。</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # zh
+BODY_CORRECTIONS["how-to-bring-men-to-christ"]["back_matter"].append(
+    ("sebelum Allah dapat memakai mereka.</p>", "<p>“<i>Few books of recent years are better adapted to instruct"))  # id
 # Two stanzas of verse lost at import (Gutenberg #73032). Every chapter heading
 # sits in its own wrapper div, so `import_gutenberg.split_by_heading` takes its
 # fallback walk, and that walk dropped every div that was not hand-made poem
@@ -21228,6 +21260,7 @@ CORRECTIONS.setdefault("sermons-on-several-occasions", {}).setdefault("chapter_t
 })
 BODY_CORRECTIONS["secret-power"]["back_matter"] = [
     ("but in the power of God.”</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),
+    ("mais sur la puissance de Dieu. »</p>", "<hr/> <p> WORKS BY D. L. MOODY</p>"),  # fr
 ]
 # Watson's A Body of Divinity: CCEL's TOC capitalises the small words ("The Being
 # Of God"); the house title case lowers them.

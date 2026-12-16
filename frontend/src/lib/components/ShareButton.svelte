@@ -3,7 +3,8 @@
 	import { i18n } from '$lib/i18n.svelte';
 	import { dismissable } from '$lib/actions/dismissable';
 	import { menuShift } from '$lib/menuShift';
-	import { nativeShare, shareLinks, type ShareLink } from '$lib/share';
+	import { getLocale } from '$lib/paraglide/runtime';
+	import { nativeShare, shareLinks, WHATSAPP_FIRST_LOCALES, type ShareLink } from '$lib/share';
 
 	/**
 	 * The one share control for a leaf page (book / sermon / article / author /
@@ -17,6 +18,10 @@
 	 * Facebook, Email. WhatsApp leads because that is how this content travels.
 	 * The button always renders (no prerender branch); the capability check and
 	 * the menu are decided at click time.
+	 *
+	 * In a WhatsApp-first locale (`WHATSAPP_FIRST_LOCALES`) a one-tap WhatsApp
+	 * button stands in front of it, opening WhatsApp with the link already
+	 * written, and the generic control stays beside it for everything else.
 	 *
 	 * `showLabel` picks the shape like FavoriteButton: a labelled `.btn-sm` for a
 	 * leaf-page action row, else an icon-only `.btn-icon`.
@@ -60,6 +65,12 @@
 	$effect(() => () => clearTimeout(copyTimer));
 
 	const links = $derived(targets ?? shareLinks(title, url, t('login.email')));
+	// Only where the target set offers WhatsApp at all (a page's custom
+	// `targets` may not), and then it leaves the menu: it has its own button.
+	const whatsapp = $derived(
+		WHATSAPP_FIRST_LOCALES.has(getLocale()) ? links.find((l) => l.name === 'WhatsApp') : undefined
+	);
+	const menuLinks = $derived(whatsapp ? links.filter((l) => l !== whatsapp) : links);
 
 	async function onClick() {
 		// Any failure other than a dismissed sheet falls through to the menu.
@@ -83,6 +94,20 @@
 </script>
 
 <div class="share-wrap" bind:this={root} use:dismissable={{ open, onDismiss: () => (open = false) }}>
+	{#if whatsapp}
+		<a
+			class="btn btn-whatsapp {!showLabel ? 'btn-icon' : size === 'sm' ? 'btn-sm' : ''}"
+			href={whatsapp.href}
+			target="_blank"
+			rel="noopener"
+			aria-label={showLabel ? undefined : 'WhatsApp'}
+			title="WhatsApp"
+			onclick={() => onshare?.()}
+		>
+			<Icon name="whatsapp" size={18} strokeWidth={1.7} />
+			{#if showLabel}<span class="btn-label">WhatsApp</span>{/if}
+		</a>
+	{/if}
 	<button
 		type="button"
 		class="btn btn-ghost {!showLabel ? 'btn-icon' : size === 'sm' ? 'btn-sm' : ''}"
@@ -111,7 +136,7 @@
 			<button type="button" class="share-opt text-small" onclick={copyLink}>
 				{copied ? t('share.linkCopied') : t('share.copyLink')}
 			</button>
-			{#each links as l (l.name)}
+			{#each menuLinks as l (l.name)}
 				<a
 					class="share-opt text-small"
 					href={l.href}
@@ -131,6 +156,27 @@
 	.share-wrap {
 		position: relative;
 		display: inline-flex;
+		gap: 0.4rem;
+	}
+	/* WhatsApp's own green, so the one-tap share reads as WhatsApp at a
+	   glance (a vendor's brand mark, the same in every theme); white on it is
+	   4.6:1. */
+	.btn-whatsapp {
+		/* hex-ok: WhatsApp's brand green, not a theme surface */
+		background: #128c7e;
+		/* hex-ok: WhatsApp's brand green */
+		border-color: #128c7e;
+		/* hex-ok: white on the brand green, in every theme */
+		color: #fff;
+		text-decoration: none;
+	}
+	.btn-whatsapp:hover {
+		/* hex-ok: WhatsApp's brand green, one step darker */
+		background: #0e7266;
+		/* hex-ok: WhatsApp's brand green, one step darker */
+		border-color: #0e7266;
+		/* hex-ok: white on the brand green, in every theme */
+		color: #fff;
 	}
 	.share-menu {
 		position: absolute;

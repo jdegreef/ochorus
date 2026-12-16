@@ -132,6 +132,9 @@ class FixtureIdentifierTests(SimpleTestCase):
             # No Wikipedia article (the "Charles S. Price" there is a ship)
             # and no Wikidata item for the evangelist.
             "charles-s-price",
+            # The byline of works whose writers are unknown (the Didache): no
+            # person to identify.
+            "anonymous",
         }
         blank = {a["slug"] for a in fixture_authors() if not a.get("same_as")}
         self.assertEqual(

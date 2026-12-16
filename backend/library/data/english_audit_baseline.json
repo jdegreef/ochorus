@@ -104,6 +104,9 @@
   "christ-precious-to-believers": {
    "space-before-punct": 1
   },
+  "christ-revealing-the-father": {
+   "space-before-punct": 3
+  },
   "christ-the-healer": {
    "orphan-close-quote": 3
   },
@@ -138,6 +141,9 @@
    "orphan-close-quote": 1
   },
   "continual-sunshine": {
+   "space-before-punct": 2
+  },
+  "curiosity-a-temptation-to-sin": {
    "space-before-punct": 2
   },
   "daniel": {
@@ -240,6 +246,9 @@
   },
   "grace-for-grace-2": {
    "space-before-punct": 6
+  },
+  "heaven-delayed-but-guaranteed": {
+   "space-before-punct": 1
   },
   "heroic-faith": {
    "space-before-punct": 4
@@ -374,6 +383,9 @@
   "messiah-suffering-and-wounded-for-us": {
    "space-before-punct": 7
   },
+  "miracles-no-remedy-for-unbelief": {
+   "space-before-punct": 6
+  },
   "morning-by-morning": {
    "space-before-punct": 1
   },
@@ -433,6 +445,9 @@
   "paradise-lost": {
    "hyphen-space": 1,
    "word-fusion": 1
+  },
+  "peters-love-and-work": {
+   "space-before-punct": 2
   },
   "phantastes": {
    "word-fusion": 1
@@ -535,6 +550,9 @@
   "stepping-stones-2": {
    "space-before-punct": 10
   },
+  "sudden-conversions": {
+   "space-before-punct": 2
+  },
   "susanna-wesley-clarke": {
    "hyphen-space": 1,
    "word-fusion": 1
@@ -603,6 +621,9 @@
   },
   "the-cloud-of-witnesses": {
    "space-before-punct": 12
+  },
+  "the-conqueror-of-the-world": {
+   "space-before-punct": 2
   },
   "the-consolation-of-philosophy": {
    "space-before-punct": 3
@@ -757,6 +778,9 @@
   "the-secret-of-tranquillity": {
    "space-before-punct": 2
   },
+  "the-seven-sayings-of-the-cross": {
+   "word-fusion": 1
+  },
   "the-shepherd-of-hermas": {
    "lost-paragraphing": 6
   },
@@ -822,6 +846,9 @@
   },
   "unspoken-sermons": {
    "word-fusion": 1
+  },
+  "vanity-of-human-glory": {
+   "space-before-punct": 8
   },
   "waiting-and-singing": {
    "space-before-punct": 4

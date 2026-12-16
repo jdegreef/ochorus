@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { auth } from '$lib/auth.svelte';
+	import PlanEmailBlockedNote from '$lib/components/PlanEmailBlockedNote.svelte';
 	import { i18n } from '$lib/i18n.svelte';
 	import { planCalendarHref } from '$lib/planView';
 	import { planSchedules } from '$lib/planSchedules.svelte';
@@ -57,6 +58,10 @@
 			aria-label={t('plans.remindAt')}
 			onchange={(e) => setTime(e.currentTarget.value)}
 		/>
+		{#if prefs.email && auth.initialized}
+			<!-- Mounts when the switch turns on, so it asks the API afresh. -->
+			<PlanEmailBlockedNote />
+		{/if}
 	{:else if auth.enabled && auth.initialized}
 		<!-- Only once the session is known: before that a signed-in reader
 		     would be shown (and counted as seeing) the sign-up ask. -->

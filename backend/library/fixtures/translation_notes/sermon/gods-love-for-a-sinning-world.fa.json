@@ -1,0 +1,141 @@
+{
+ "kind": "sermon",
+ "slug": "gods-love-for-a-sinning-world",
+ "language": "fa",
+ "job_issue": 12156,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Isaiah 50:6",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "allusion woven into Finney's sentence (\"withheld not his face from spitting, nor his back from stripes\"), re-personed to third person"
+  },
+  {
+   "reference": "Jude 1:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "John 3:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 10
+  },
+  {
+   "reference": "John 3:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "John 3:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "John 3:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "John 3:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 15
+  },
+  {
+   "reference": "Hebrews 2:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 18
+  },
+  {
+   "reference": "Romans 10:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Matthew 21:38b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 35
+  },
+  {
+   "reference": "John 19:15a",
+   "status": "self_rendered",
+   "block_index": 36,
+   "why": "Finney doubles \"crucify him\" and puts it in the hearer's mouth; the OWB clause is kept and the repetition added"
+  },
+  {
+   "reference": "Job 21:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 36
+  },
+  {
+   "reference": "2 Corinthians 8:9",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "re-personed: Finney says \"that we through his poverty might be rich\" where OWB has \"you\""
+  },
+  {
+   "reference": "1 Corinthians 1:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 39
+  },
+  {
+   "reference": "Hebrews 1:14",
+   "status": "self_rendered",
+   "block_index": 47,
+   "why": "allusion (\"ministering spirits to the heirs of salvation\") worked into Finney's sentence"
+  },
+  {
+   "reference": "Luke 19:10",
+   "status": "self_rendered",
+   "block_index": 47,
+   "why": "allusion (\"to seek and save the lost\") worked into Finney's sentence"
+  },
+  {
+   "reference": "Job 20:12",
+   "status": "self_rendered",
+   "block_index": 52,
+   "why": "allusion (\"roll as a sweet morsel under your tongue\") addressed to the hearer"
+  },
+  {
+   "reference": "Jeremiah 44:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 52
+  },
+  {
+   "reference": "Colossians 1:24b",
+   "status": "self_rendered",
+   "block_index": 56,
+   "why": "re-personed: Paul's \"I fill up\" applied by Finney to martyrs and saints"
+  },
+  {
+   "reference": "Matthew 26:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 60
+  },
+  {
+   "reference": "Galatians 6:17b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 62
+  },
+  {
+   "reference": "Isaiah 6:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 62
+  }
+ ]
+}

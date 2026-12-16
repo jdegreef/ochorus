@@ -1,0 +1,53 @@
+{
+ "why": "Keying and OCR slips found by the readers when this sermon joined the shelf (December 2026, third batch): misread letters, fused or split words, stray page marks, running heads and translator footnotes. Period spellings are left as printed. Each pair occurs once.",
+ "replacements": [
+  [
+   "ar good-will of Him that dwelt in the bush.</p><p>IV.</p>",
+   "ar good-will of Him that dwelt in the bush.</p>"
+  ],
+  [
+   "TIT. ** The good will",
+   "“The good will"
+  ],
+  [
+   "God’s. eternal",
+   "God’s eternal"
+  ],
+  [
+   "“TI know that Christ",
+   "“I know that Christ"
+  ],
+  [
+   "There isa man",
+   "There is a man"
+  ],
+  [
+   "I have made. known",
+   "I have made known"
+  ],
+  [
+   "aS you can",
+   "as you can"
+  ],
+  [
+   "“TI cannot,”",
+   "“I cannot,”"
+  ],
+  [
+   "bringing him tome.",
+   "bringing him to me."
+  ],
+  [
+   "church machinerles",
+   "church machineries"
+  ],
+  [
+   "and i# seems",
+   "and it seems"
+  ],
+  [
+   "Divinity;</p><p>God called you",
+   "Divinity; God called you"
+  ]
+ ]
+}

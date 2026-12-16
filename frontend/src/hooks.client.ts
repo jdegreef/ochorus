@@ -1,12 +1,13 @@
 import type { ClientInit, HandleClientError } from '@sveltejs/kit';
-import { dev } from '$app/environment';
+import { dev, version } from '$app/environment';
+import { assets } from '$app/paths';
 import { env } from '$env/dynamic/public';
 import { canonicalRedirect } from '$lib/canonicalRedirect';
 import { armCspReports } from '$lib/cspReport';
 import { SITE_URL } from '$lib/config';
 import { loadUiCatalog } from '$lib/i18n.svelte';
 import { armSentryOnError } from '$lib/sentryOnError';
-import { armStaleBuildCheck, isHeldForStaleCheck } from '$lib/staleBuild';
+import { armStaleBuildCheck, isHeldForStaleCheck, probeBuild } from '$lib/staleBuild';
 import { updated } from '$app/state';
 // Static, tiny (a regex list): lets the first-error listener ignore extension
 // errors without loading the SDK. The rest of sentryScrub stays lazy.
@@ -18,7 +19,14 @@ import { getLocale } from '$lib/paraglide/runtime';
 // holds hydration so the wrong page never flashes while the browser leaves.
 // Otherwise this document's UI strings load first: `t()` reads them while the
 // first page renders ($lib/i18n).
-export const init: ClientInit = () => {
+//
+// Old phones (Safari / iOS before 15.4, Chrome before 93-97) lack a few
+// built-ins the reader calls; $lib/polyfills adds them. It loads only on those
+// browsers, so every other reader's first page carries none of it. Nothing
+// calls these while modules load, only once the page runs, which waits on this.
+// findLast is the newest of them in every engine, so its absence is the test.
+export const init: ClientInit = async () => {
+	if (![].findLast) await import('$lib/polyfills');
 	const to = canonicalRedirect(location, SITE_URL);
 	if (!to) return loadUiCatalog(getLocale());
 	location.replace(to);
@@ -84,7 +92,14 @@ function loadSentry(): Promise<SentryModule> {
 // fresh load is for the reader.
 if (!dev) {
 	armStaleBuildCheck({
-		check: () => updated.check(),
+		// probeBuild tells "couldn't reach the server" from "current"; a newer
+		// build is then confirmed through SvelteKit, which sets updated.current
+		// for the root layout's next-navigation reload.
+		check: async () => {
+			const found = await probeBuild(`${assets}/_app/version.json`, version);
+			if (found) await updated.check(); // stale either way: the probe saw it
+			return found;
+		},
 		report: (error) => {
 			console.error('[ochorus] failed to load part of the page', error);
 			if (env.PUBLIC_SENTRY_DSN) {

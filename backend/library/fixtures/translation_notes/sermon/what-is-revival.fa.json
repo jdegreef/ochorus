@@ -1,0 +1,117 @@
+{
+ "kind": "sermon",
+ "slug": "what-is-revival",
+ "language": "fa",
+ "job_issue": 12195,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Job 40:4",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "allusion re-personed ('put their hands on their mouths')"
+  },
+  {
+   "reference": "Isaiah 6:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 11
+  },
+  {
+   "reference": "Philippians 3:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "Isaiah 64:6",
+   "status": "self_rendered",
+   "block_index": 12,
+   "why": "Lloyd-Jones uses the KJV image 'filthy rags'; OWB's rendering differs"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 14
+  },
+  {
+   "reference": "Galatians 2:20",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "re-personed to 'them'"
+  },
+  {
+   "reference": "Genesis 32:26",
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "allusion ('will not let God go')"
+  },
+  {
+   "reference": "2 Corinthians 5:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 21
+  },
+  {
+   "reference": "Hebrews 2:3",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "allusion ('the great salvation')"
+  },
+  {
+   "reference": "Deuteronomy 11:21",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "KJV-derived phrase 'days of heaven upon earth'; OWB reads differently"
+  },
+  {
+   "reference": "Psalm 68:24",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Edwards' allusion ('the goings of God in His sanctuary') rendered as his sentence"
+  },
+  {
+   "reference": "Isaiah 58:13",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "allusion ('God's day was a delight')"
+  },
+  {
+   "reference": "Luke 1:68",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "allusion ('God visiting His people')"
+  },
+  {
+   "reference": "John 10:10",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "allusion ('life abundant')"
+  },
+  {
+   "reference": "John 3:34",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "allusion ('without measure')"
+  },
+  {
+   "reference": "Acts 2:12",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "Lloyd-Jones doubles the question ('What is this? What is it?'); OWB clause used for the second"
+  },
+  {
+   "reference": "Acts 2:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  }
+ ]
+}

@@ -124,5 +124,139 @@
     "note": [
       "Ships with book:the-practice-of-the-presence-of-god-children -> id (Mempraktikkan Hadirat Allah (Untuk Anak-anak)), this plan's only source book. Bruder Lawrence as in the shipped id edition. AI-written."
     ]
+  },
+  "john-in-21-days": {
+    "title": "Injil Yohanes dalam 21 Hari",
+    "description": "Tiga minggu bersama Injil keempat dalam Open Word Bible, satu pasal sehari: Firman yang menjadi manusia, tujuh tanda, perkataan-perkataan “Akulah”, perpisahan yang panjang di ruang atas, salib sebagai saat kemuliaan, dan sarapan di tepi danau.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, Gospels and Acts 2026-12-15). AI-written."
+    ]
+  },
+  "holy-week-day-by-day": {
+    "title": "Pekan Suci, Hari demi Hari",
+    "description": "Tujuh hari dari Minggu Palma sampai Sabtu Sunyi, satu pasal Injil sehari dalam Open Word Bible, masing-masing pada hari peristiwa itu terjadi: Raja memasuki Yerusalem, Bait Allah dibersihkan dan pohon ara menjadi kering, pertanyaan-pertanyaan di pelataran Bait Allah, pengurapan di Betania dan harga pengkhianatan, pembasuhan kaki murid-murid, salib, dan Sabat yang panjang di dalam kubur. Mulailah pada Minggu Palma. Kira-kira lima menit sehari.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, Gospels and Acts 2026-12-15). AI-written."
+    ]
+  },
+  "cheque-book-year": {
+    "title": "Setahun bersama Buku Cek Bank Iman",
+    "description": "Janji-janji harian Charles Spurgeon: satu janji Allah untuk setiap hari dalam setahun, disertai sepatah kata singkat tentang cara menerimanya dengan iman. Mulailah pada hari apa saja: hari pertama adalah bacaan tanggal 1 Januari, dan setiap hari berikutnya mengambil bacaan selanjutnya. Satu atau dua menit sehari.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): backed by cheque-book.id (Buku Cek Bank Iman), shipped in the same PR. AI-written."
+    ]
+  },
+  "our-daily-walk-year": {
+    "title": "Setahun bersama Perjalanan Kita Sehari-hari",
+    "description": "Bacaan F. B. Meyer untuk setiap hari dalam setahun: satu renungan singkat berjudul beserta nas Kitab Sucinya, tentang berjalan bersama Allah melalui hari-hari biasa. Mulailah pada hari apa saja: hari pertama adalah bacaan tanggal 1 Januari, dan setiap hari berikutnya mengambil bacaan selanjutnya. Dua atau tiga menit sehari.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): backed by our-daily-walk.id (Perjalanan Kita Sehari-hari), shipped in the same PR. AI-written."
+    ]
+  },
+  "romans-with-luther": {
+    "title": "Roma bersama Luther",
+    "description": "Empat minggu menyusuri surat Paulus kepada jemaat di Roma dalam Open Word Bible, dengan Martin Luther di sampingnya. Sebagian besar pasal Roma disusul bagian ajaran Luther yang dinyalakannya: kebenaran Allah dalam Roma 1, iman saja bersama Abraham, baptisan dalam Roma 6, orang benar sekaligus orang berdosa dalam Roma 7, tidak ada penghukuman dalam Roma 8, kehendak yang terbelenggu, Firman yang didengar, panggilan orang Kristen, dua kerajaan dan kemerdekaan orang Kristen, dengan sebuah artikel singkat tentang pembenaran oleh iman di tengah jalan. Dua puluh delapan hari, kira-kira lima menit sehari.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): key-teachings-of-martin-luther.id (Ajaran-Ajaran Pokok Martin Luther) plus the OWB-id Romans edition now on main make this plan creatable in id. AI-written."
+    ]
+  },
+  "everything-for-christ": {
+    "title": "Segalanya bagi Kristus: Hidup yang Dicurahkan",
+    "description": "Berapa harga penyerahan diri dengan segenap hati, dan apa buahnya? Buku harian misi David Brainerd yang menyelidiki hati, disusul kisah-kisah pria dan wanita yang memberikan segalanya demi Injil: sebuah panggilan untuk menguduskan diri, diceritakan lewat hidup orang-orang yang telah menjawabnya.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): life-and-diary-of-david-brainerd.id (Riwayat Hidup dan Buku Harian David Brainerd) completes the plan's id sources with Pria dan Wanita yang Memberikan Segalanya. AI-written."
+    ]
+  },
+  "waiting-on-god-trust": {
+    "title": "Menanti-nantikan Allah: Hidup yang Percaya",
+    "description": "Sepuluh minggu di sekolah kepercayaan. Andrew Murray mengajarkan disiplin harian menanti-nantikan Allah, F. B. Meyer membuka rahasia dituntun oleh-Nya, dan hidup iman George Müller yang menakjubkan menunjukkan apa yang diterima oleh kepercayaan seperti itu.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): the-life-of-trust.id (Hidup yang Percaya) completes the plan's id sources with Menanti-nantikan Allah and Rahasia Tuntunan Allah. AI-written."
+    ]
+  },
+  "twelve-days-of-christmas": {
+    "title": "Dua Belas Hari Natal",
+    "description": "Dua belas hari, dari hari Natal sampai malam sebelum Epifani, bersama Athanasius, membaca seluruh Tentang Inkarnasi, beberapa bagian setiap hari: mengapa Firman menciptakan dunia, bagaimana kita jatuh ke dalam maut, mengapa Allah sendiri harus datang, salib dan kubur yang kosong, apa yang telah dinubuatkan para nabi, dan jawaban bagi para pengejek. Mulailah pada tanggal 25 Desember. Kira-kira sepuluh menit sehari.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): on-the-incarnation.id (Tentang Inkarnasi) completes this plan's single source in id. AI-written."
+    ]
+  },
+  "voices-of-the-early-church": {
+    "title": "Suara Gereja Mula-Mula",
+    "description": "Abad-abad Kristen yang pertama dalam kata-kata mereka sendiri. Klemens dari Roma menulis atas nama jemaat di Roma ketika angkatan para rasul masih hidup, Ignatius dari Antiokhia mengirim surat-suratnya dalam perjalanan menuju kematiannya sebagai martir, dan Athanasius dari Aleksandria menguraikan inti iman, yaitu mengapa Allah sendiri menjadi manusia, dalam Tentang Inkarnasi. Bacaan singkat setiap hari selama kira-kira empat bulan.",
+    "note": [
+      "Translation-queue batch (Indonesian 51, 2026-12-15): first-epistle-of-clement.id (Surat Pertama Klemens kepada Jemaat di Korintus) and on-the-incarnation.id (Tentang Inkarnasi) complete the plan's three id sources with epistles-of-ignatius.id. AI-written."
+    ]
+  },
+  "deeper-life-in-christ": {
+    "title": "Hidup yang Lebih Dalam: Kristus di dalam Kalian",
+    "description": "Bukan usaha yang lebih keras, melainkan seorang Pribadi: rahasia hidup yang lebih dalam adalah Kristus sendiri yang hidup di dalam kita. Andrew Murray membuka dengan keajaiban Yesus Sendiri, lalu menguraikan hidup Sang Guru yang tinggal di dalam kita, dan Hudson Taylor menutup dengan perhentian dalam persatuan dan persekutuan dengan Sang Kekasih.",
+    "note": [
+      "«Kristus di dalam kalian» is Colossians 1:27 in OWB-id. «Yesus Sendiri», «Sang Guru Tinggal di Dalam Kita» and «Persatuan dan Persekutuan» echo the id titles of the three source books, so the card and the books agree.",
+      "Becomes creatable once the-masters-indwelling (this PR) joins jesus-himself-2 and union-and-communion in id."
+    ]
+  },
+  "easter-the-risen-lord": {
+    "title": "Paskah: Tuhan yang Bangkit",
+    "description": "Delapan hari dari Minggu Paskah sampai Minggu berikutnya, satu pasal tentang kebangkitan setiap hari dalam Open Word Bible: kubur yang kosong dan Maria di taman, jalan ke Emaus, Amanat Agung, orang muda di kubur, sarapan di tepi danau, Paulus tentang yang sulung dari orang-orang mati, baptisan ke dalam hidup yang baru, dan Yang Hidup di antara kaki-kaki dian. Kira-kira empat menit sehari.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, New Testament 2026-12-15). AI-written."
+    ]
+  },
+  "new-testament-in-90-days": {
+    "title": "Perjanjian Baru dalam 90 Hari",
+    "description": "Seluruh Perjanjian Baru dalam Open Word Bible, dari Matius sampai Wahyu menurut urutannya: semua 260 pasal dalam 90 hari. Kebanyakan hari membaca dua sampai empat pasal, kira-kira sepuluh menit, dibagi supaya panjang setiap hari kurang lebih sama dan tetap dalam satu kitab; surat-surat yang terpendek masing-masing mendapat satu hari sendiri. Melewati keempat Injil, hari-hari pertama gereja dalam Kisah Para Rasul, surat-surat Paulus dan para rasul lainnya, sampai langit yang baru dan bumi yang baru.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, New Testament 2026-12-15). AI-written."
+    ]
+  },
+  "new-testament-gospels-woven": {
+    "title": "Perjanjian Baru dalam Setahun: Injil-Injil Terjalin di Sepanjangnya",
+    "description": "Seluruh Perjanjian Baru dalam Open Word Bible, satu pasal sehari, lima hari seminggu: 260 pasal memenuhi satu tahun dan menyisakan akhir pekan untuk mengejar ketinggalan. Setiap Injil membuka satu bagian tahun itu dan surat-surat menyusul sesudahnya, sehingga kisah hidup Yesus tidak pernah lebih dari beberapa bulan jauhnya. Kira-kira empat menit sehari.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, New Testament 2026-12-15). AI-written."
+    ]
+  },
+  "psalms-in-150-days": {
+    "title": "Mazmur dalam 150 Hari",
+    "description": "Satu mazmur sehari selama lima bulan dalam Open Word Bible, disusun baris demi baris: buku doa Alkitab sendiri, berisi pujian dan ratapan, kepercayaan dan ucapan syukur, dari “Berbahagialah orang yang tidak mengikuti nasihat orang fasik” sampai “Biarlah setiap makhluk yang bernapas memuji TUHAN!”",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, Torah and Psalms 2026-12-15): the quotes of Psalm 1:1 and Psalm 150:6 are owb-id's words. AI-written."
+    ]
+  },
+  "proverbs-in-a-month": {
+    "title": "Amsal dalam Sebulan",
+    "description": "Satu pasal Amsal untuk setiap hari dalam sebulan dalam Open Word Bible: tiga puluh satu pasal hikmat untuk hidup sehari-hari, dari takut akan TUHAN sebagai permulaan pengetahuan sampai istri yang cakap.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, wisdom books 2026-12-15). AI-written."
+    ]
+  },
+  "advent-in-scripture": {
+    "title": "Adven dalam Alkitab",
+    "description": "Dua puluh lima hari dari 1 Desember sampai Hari Natal, satu pasal sehari dalam Open Word Bible. Janji-janji datang lebih dulu: ular yang kepalanya diserang, berkat bagi Abraham, bintang yang tampil dari Yakub, takhta Daud yang kekal, dan anak, hamba dan terang dalam Yesaya, bersama Tunas dalam Yeremia, Betlehem dalam Mikha dan utusan dalam Maleakhi. Lalu Firman yang menjadi manusia, Gabriel dan Maria, mimpi Yusuf, kelahiran pada Malam Natal dan orang-orang majus pada Hari Natal. Sekitar tiga menit sehari.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, prophets 2026-12-15). AI-written."
+    ]
+  },
+  "bible-in-a-year": {
+    "title": "Alkitab dalam Setahun",
+    "description": "Seluruh Alkitab dalam Open Word Bible, dari Kejadian sampai Wahyu menurut urutannya: semua 1.189 pasal dalam 365 hari. Kebanyakan hari membaca dua sampai empat pasal, sekitar sepuluh menit, dibagi supaya setiap hari kira-kira sama panjang dan tetap dalam satu kitab; Mazmur dibaca beberapa sekaligus dan surat-surat yang terpendek mendapat satu hari tersendiri. Melalui hukum Taurat dan sejarah, para penyair dan para nabi, Injil, surat-surat dan ciptaan baru.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, prophets 2026-12-15). AI-written."
+    ]
+  },
+  "lent-the-road-to-the-cross": {
+    "title": "Masa Prapaskah: Jalan Menuju Salib",
+    "description": "Empat puluh bacaan untuk empat puluh hari Masa Prapaskah dalam Open Word Bible. Mulailah pada Rabu Abu dan bacalah dari Senin sampai Sabtu, beristirahat pada hari Minggu; Jumat Agung dan Sabtu Sunyi mendapat pasalnya sendiri. Dari panggilan untuk kembali dengan segenap hati, melalui anak domba, Paskah dan hamba yang menderita, sampai Yesus membulatkan tekad menuju Yerusalem; kisah sengsara dalam Matius, Markus dan Lukas; apa yang dikerjakan salib, dalam Ibrani, Roma, Filipi dan surat Petrus; dan Pekan Suci hari demi hari dalam Yohanes. Sekitar lima menit sehari.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, prophets 2026-12-15). AI-written."
+    ]
+  },
+  "the-story-of-the-bible": {
+    "title": "Kisah Alkitab",
+    "description": "Dua bulan menelusuri satu kisah yang diceritakan seluruh Alkitab, satu pasal sehari dalam Open Word Bible: penciptaan dan kejatuhan, janji kepada Abraham, Paskah dan laut, hukum Taurat dan negeri itu, Daud dan janji tentang seorang raja, para nabi, pembuangan dan kepulangan; lalu Yesus yang lahir, mengajar, disalibkan dan bangkit, Roh yang dicurahkan ke atas gereja, dan ciptaan baru tempat Allah diam bersama umat-Nya. Enam puluh pasal kunci, masing-masing sekitar empat menit.",
+    "note": [
+      "Indonesian Bible reading plans (Open Word Bible, build_owb_book --language id, prophets 2026-12-15). AI-written."
+    ]
   }
 }

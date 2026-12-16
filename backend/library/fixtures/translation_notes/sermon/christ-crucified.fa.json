@@ -1,0 +1,273 @@
+{
+ "kind": "sermon",
+ "slug": "christ-crucified",
+ "language": "fa",
+ "job_issue": 12129,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "1 Corinthians 1:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "1 Corinthians 1:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Romans 1:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Corinthians 1:25b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "Isaiah 14:12a",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "Spurgeon names Lucifer (KJV); OWB reads \"ای درخشنده\", so the clause is kept from OWB but the name Lucifer is the preacher's"
+  },
+  {
+   "reference": "1 Corinthians 1:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Corinthians 2:2",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "KJV phrase \"Christ and him crucified\" fused into 1:23-24 and put in the preacher's first person; OWB 2:2 is worded differently"
+  },
+  {
+   "reference": "1 Corinthians 1:23",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "re-personed (\"to preach\") and joined to the 2:2 phrase; the clauses after it follow OWB"
+  },
+  {
+   "reference": "1 Corinthians 1:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 2
+  },
+  {
+   "reference": "Acts 19:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 3
+  },
+  {
+   "reference": "Ephesians 4:20",
+   "status": "self_rendered",
+   "block_index": 3,
+   "why": "re-personed from \"you\" to \"we\" as the preacher does (\"We have not so learned Christ\")"
+  },
+  {
+   "reference": "1 Corinthians 1:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "1 Corinthians 1:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 4
+  },
+  {
+   "reference": "1 Corinthians 4:13b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 5
+  },
+  {
+   "reference": "Acts 8:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 5
+  },
+  {
+   "reference": "Matthew 23:13a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Matthew 27:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Matthew 18:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 7
+  },
+  {
+   "reference": "Job 19:25a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 8
+  },
+  {
+   "reference": "1 Corinthians 1:24",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "adapted by the preacher to \"unto us who are called\""
+  },
+  {
+   "reference": "Isaiah 55:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "Isaiah 53:11a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "1 Corinthians 1:24",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "adapted by the preacher to \"unto us who are called\" (also the italic heading)"
+  },
+  {
+   "reference": "Matthew 22:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "John 20:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "John 6:37a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Acts 9:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Acts 9:4b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "Luke 19:5b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 27
+  },
+  {
+   "reference": "1 Kings 22:34",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "allusion \"arrow between the joints of the harness\"; OWB wording \"درزهای زره\" reused without quotation"
+  },
+  {
+   "reference": "2 Timothy 1:12b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 38
+  },
+  {
+   "reference": "John 5:24b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 38
+  },
+  {
+   "reference": "1 Corinthians 1:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 43
+  },
+  {
+   "reference": "Acts 26:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 44
+  },
+  {
+   "reference": "Jeremiah 31:3b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 44
+  },
+  {
+   "reference": "Job 39:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 47
+  },
+  {
+   "reference": "Psalms 103:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 52
+  },
+  {
+   "reference": "Job 19:25a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 52
+  },
+  {
+   "reference": "Job 19:26",
+   "status": "self_rendered",
+   "block_index": 52,
+   "why": "the martyr adapts it (\"though the fire devour this body ... I shall see the Lord\"); rendered to follow his wording"
+  },
+  {
+   "reference": "Luke 23:46",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 52
+  },
+  {
+   "reference": "1 Corinthians 1:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 52
+  },
+  {
+   "reference": "Exodus 3:3",
+   "status": "self_rendered",
+   "block_index": 64,
+   "why": "Moses' \"I must turn aside and see this great sight\" turned by the preacher into an imperative to the hearers"
+  },
+  {
+   "reference": "Proverbs 1:4",
+   "status": "self_rendered",
+   "block_index": 65,
+   "why": "loose allusion (\"teaches young men wisdom and discretion, and gives understanding to the simple\"); rendered to follow the preacher"
+  },
+  {
+   "reference": "Ecclesiastes 11:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 66
+  }
+ ]
+}

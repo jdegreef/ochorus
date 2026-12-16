@@ -555,6 +555,19 @@
   "series": [
    "brave-for-god"
   ],
+  "language": "fa",
+  "title": "شجاع برای خدا",
+  "description": "داستان‌های واقعی ایمان برای خوانندگان جوان: آدم‌هایی معمولی از هر گوشهٔ دنیا که به خدا اعتماد کردند و خدا شجاعشان ساخت.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "brave-for-god"
+  ],
   "language": "fr",
   "title": "Courageux pour Dieu",
   "description": "Des histoires vraies de foi pour les jeunes lecteurs : des gens ordinaires, venus de tous les coins du monde, qui se confièrent en Dieu et furent rendus courageux.",
@@ -978,6 +991,19 @@
   "series": [
    "key-teachings"
   ],
+  "language": "id",
+  "title": "Ajaran-Ajaran Pokok",
+  "description": "Panduan singkat dan setia dari Ochorus menuju inti ajaran seorang penulis klasik — setiap bab diakhiri dengan pertanyaan dan doa, dan mengarahkan pembaca kepada buku-buku karya penulis itu sendiri.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "key-teachings"
+  ],
   "language": "ja",
   "title": "教えの核心",
   "description": "一人の古典的著者の教えの核心へと導く、Ochorusによる短く忠実な手引きのシリーズです。各章は問いと祈りで結ばれ、読者を著者自身の書物へと案内します。",
@@ -1147,6 +1173,19 @@
   "series": [
    "portraits-of-courage"
   ],
+  "language": "id",
+  "title": "Potret Keberanian",
+  "description": "Biografi Kristen lengkap tentang pria dan wanita yang telah memperhitungkan harganya dan tetap mengikut Kristus — setiap kehidupan diceritakan bersama ajarannya, ditimbang di bawah terang Kitab Suci, dan ditulis dengan rasa syukur tetapi tanpa pengultusan.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "portraits-of-courage"
+  ],
   "language": "ja",
   "title": "勇気の肖像",
   "description": "代価を計算したうえで、それでもキリストに従った男女の、本格的なキリスト教伝記です。一人ひとりの生涯をその教えと共に語り、聖書に照らして吟味し、感謝をもって、しかし聖人伝として美化することなく書いています。",
@@ -1230,6 +1269,19 @@
   "description": "Những cuốn tiểu sử Cơ Đốc trọn vẹn về những người nam và người nữ đã tính cái giá phải trả mà vẫn theo Đấng Christ — mỗi cuộc đời được kể cùng với sự dạy dỗ của mình, được cân nhắc dưới ánh sáng Kinh Thánh, và được viết với lòng biết ơn nhưng không tôn sùng thái quá.",
   "created_at": "2026-11-12T00:00:00Z",
   "updated_at": "2026-11-12T00:00:00Z"
+ }
+},
+{
+"model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "power-from-on-high"
+  ],
+  "language": "fr",
+  "title": "Le Saint-Esprit, ou la puissance d’en haut",
+  "description": "L’étude en deux volumes d’A. B. Simpson sur le Saint-Esprit à travers toute la Bible : les types, les emblèmes et les prophéties de l’Ancien Testament dans la première partie, et le Nouveau Testament, des Évangiles à l’Apocalypse, dans la seconde.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
  }
 },
 {
@@ -1399,6 +1451,19 @@
   "description": "Devocionales de treinta días para lectores de 9 a 12 años, un libro a la vez: un versículo, lo que significa, una pregunta para pensar, algo que hacer y una oración.",
   "created_at": "2026-10-15T00:00:00Z",
   "updated_at": "2026-10-15T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "rooted"
+  ],
+  "language": "fa",
+  "title": "ریشه‌دار – 30 روز با خدا برای نوجوانان",
+  "description": "تأملات سی‌روزه برای خوانندگان 9 تا 12 ساله، هر بار یک کتاب: یک آیه، معنای آن، پرسشی برای فکر کردن، کاری برای امتحان کردن، و یک دعا.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
  }
 },
 {
@@ -1620,6 +1685,19 @@
   "description": "Clásicos cristianos y vidas verdaderas contados de nuevo para lectores adolescentes, con honestidad y en palabras sencillas: el peregrino de Bunyan camino a la Ciudad Celestial, las charlas francas de Spurgeon desde la granja, y los hombres y mujeres que lo apostaron todo por Dios.",
   "created_at": "2026-11-08T00:00:00Z",
   "updated_at": "2026-11-08T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "straight-talk"
+  ],
+  "language": "fa",
+  "title": "رک و راست",
+  "description": "کلاسیک‌های مسیحی و زندگی‌های واقعی که برای خوانندگان نوجوان، صادقانه و با کلماتی ساده دوباره روایت شده‌اند: زائرِ بانیان در راه شهر آسمانی، حرف‌های رک و راستِ اسپرجن از مزرعه، و مردان و زنانی که همه چیزشان را به پای خدا گذاشتند.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
  }
 },
 {
@@ -2018,6 +2096,19 @@
   "series": [
    "the-bible"
   ],
+  "language": "id",
+  "title": "Alkitab",
+  "description": "Kitab-kitab Alkitab dalam Open Word Bible, sebuah terjemahan baru dari bahasa Ibrani dan Yunani yang diberikan dengan cuma-cuma ke domain publik, disusun menurut urutannya dari Kejadian sampai Wahyu. Setiap kitab disertai pendahuluan tentang bentuk dan makna kitab itu, dan penutup tentang apa yang dapat dibaca selanjutnya.",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
   "language": "ja",
   "title": "聖書",
   "description": "Open Word Bibleで読む聖書の各書です。Open Word Bibleは、ヘブライ語とギリシア語から新しく訳され、パブリックドメインとして惜しみなく提供されている翻訳で、創世記からヨハネの黙示録まで正典の順に並んでいます。どの書にも、その書の組み立てと意味を案内する「はじめに」と、次に何を読むかを紹介する「おわりに」が添えられています。",
@@ -2306,6 +2397,21 @@
   "verse_ref": "1 तीमुथियुस 4:12",
   "created_at": "2026-12-05T00:00:00Z",
   "updated_at": "2026-12-05T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "they-were-young"
+  ],
+  "language": "id",
+  "title": "Mereka Masih Muda",
+  "description": "Kisah-kisah nyata untuk pembaca berusia 13 sampai 17 tahun tentang orang-orang yang imannya bermula, atau diuji, sebelum mereka dewasa — diceritakan secara utuh, dengan kata-kata mereka sendiri bila ada, disertai pertanyaan untuk direnungkan.",
+  "verse_text": "Jangan biarkan siapa pun meremehkan engkau karena engkau masih muda",
+  "verse_ref": "1 Timotius 4:12",
+  "created_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z"
  }
 },
 {

@@ -1,0 +1,20 @@
+{
+    "kind": "bio",
+    "slug": "hudson-taylor",
+    "language": "fa",
+    "job_issue": 12029,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "John 19:30b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+            "block_index": 1
+        },
+        {
+            "reference": "John 15:4-5",
+            "status": "self_rendered",
+            "block_index": 17
+        }
+    ]
+}

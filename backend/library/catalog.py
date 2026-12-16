@@ -949,6 +949,16 @@ AUTHORS: dict[str, AuthorEntry] = {
             "Protestant Reformation."
         ),
     ),
+    "charles-m-sheldon": AuthorEntry(
+        slug="charles-m-sheldon",
+        name="Charles M. Sheldon",
+        birth_year=1857,
+        death_year=1946,
+        bio=(
+            "Congregational minister in Topeka, Kansas, whose novel In His "
+            "Steps asked, \"What would Jesus do?\""
+        ),
+    ),
 }
 
 # Shelf order. Small, clean books first.
@@ -1929,6 +1939,12 @@ BOOKS: list[BookEntry] = [
               "ccel", "calvin/calcom38", group_parts=True,
               subtitle="Translated by John Owen", cover_color="#4a3b2a",
               skip=("Translator's Preface", "Translation of Romans")),
+    # In His Steps (1896, Gutenberg #4540) — Sheldon's novel, first read as
+    # Sunday-evening sermon-stories to his Topeka congregation. Added because
+    # a Portuguese reader searched for it ("Em Seus Passos").
+    BookEntry("in-his-steps", "In His Steps", "charles-m-sheldon",
+              "gutenberg", "4540", subtitle="What Would Jesus Do?",
+              cover_color="#3b5b7a"),
 ]
 
 # Chapters of source="web" books: (title, page URL, optional anchor). When an

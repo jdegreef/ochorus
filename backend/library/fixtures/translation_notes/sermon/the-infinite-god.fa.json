@@ -1,0 +1,99 @@
+{
+ "kind": "sermon",
+ "slug": "the-infinite-god",
+ "language": "fa",
+ "job_issue": 12193,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Psalm 147:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 0
+  },
+  {
+   "reference": "Isaiah 46:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 1
+  },
+  {
+   "reference": "John 17:3a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 9
+  },
+  {
+   "reference": "1 Corinthians 2:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "1 Corinthians 2:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 12
+  },
+  {
+   "reference": "1 Corinthians 2:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 13
+  },
+  {
+   "reference": "1 Corinthians 2:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 16
+  },
+  {
+   "reference": "Malachi 3:6a",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Unquoted allusion re-personed to the third person (\"he cannot change\")."
+  },
+  {
+   "reference": "Jeremiah 31:3b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 98
+  },
+  {
+   "reference": "Jeremiah 23:24b",
+   "status": "self_rendered",
+   "block_index": 104,
+   "why": "Preacher conflates Jeremiah 23:24 and 1 Kings 8:27 into one first-person saying; rendered as he says it."
+  },
+  {
+   "reference": "1 Kings 8:27b",
+   "status": "self_rendered",
+   "block_index": 104,
+   "why": "Part of the same conflated paraphrase (\"heavens cannot contain me\")."
+  },
+  {
+   "reference": "Romans 5:20b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 105
+  },
+  {
+   "reference": "Romans 5:20b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 114
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 123
+  },
+  {
+   "reference": "Matthew 6:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 124
+  }
+ ]
+}

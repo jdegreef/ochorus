@@ -36,11 +36,10 @@ export const COVER_LIFT: Record<string, number> = {
 	'exhortation-to-the-heathen': 1.15,
 	'first-principles-of-the-reformation': 1.45,
 	'foxes-book-of-martyrs': 1.25,
+	'generals-of-the-faith': 1.15,
 	'george-muller-of-bristol': 1.45,
-	'great-things': 1.45,
 	'growing-in-wisdom': 1.45,
 	'heretics': 1.45,
-	'hide-it-post-it-say-it': 1.45,
 	'hide-it-post-it-say-it-children': 1.45,
 	'holy-dying': 1.30,
 	'homilies-on-romans': 1.15,
@@ -84,6 +83,7 @@ export const COVER_LIFT: Record<string, number> = {
 	'the-death-of-death-in-the-death-of-christ': 1.45,
 	'the-divine-institutes': 1.20,
 	'the-dominion-of-sin-and-grace': 1.45,
+	'the-epistle-of-barnabas': 1.35,
 	'the-everlasting-man': 1.45,
 	'the-glory-of-christ': 1.30,
 	'the-grace-and-duty-of-being-spiritually-minded': 1.10,
@@ -97,7 +97,6 @@ export const COVER_LIFT: Record<string, number> = {
 	'the-spiritual-exercises': 1.15,
 	'tukutendereza': 1.45,
 	'who-is-the-rich-man-that-shall-be-saved': 1.10,
-	'yes-in-him': 1.45,
 };
 
 /** How far to brighten one work's painting. */

@@ -1,0 +1,668 @@
+{
+    "kind": "book",
+    "slug": "clothed-with-strength-and-dignity",
+    "language": "fa",
+    "job_issue": 12112,
+    "pull_request": null,
+    "references": [
+        {
+            "reference": "Genesis 1:27",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Genesis 1:26a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "John 4:29a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "John 1:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Romans 8:17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 Thessalonians 5:17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Luke 2:37b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 6:9b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 6:10a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 6:11",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Psalms 119:11",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 4:4b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "2 Timothy 3:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Luke 2:19",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "2 Timothy 1:5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "2 Timothy 3:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Acts 17:11",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Psalms 119:18",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Ephesians 5:33",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Ephesians 5:25b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 Peter 3:6a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 Peter 3:3",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 Peter 3:4",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Acts 18:26b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Ruth 3:11b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Psalms 68:5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Psalms 68:6a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 Corinthians 7:34b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Ephesians 2:19",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Mark 3:35",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Philippians 4:11b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Psalms 34:18a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Isaiah 54:5a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Deuteronomy 6:6",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Deuteronomy 6:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Hebrews 11:25",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Ephesians 6:2",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 13:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 Corinthians 15:33b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:27",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:11a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:28a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:13",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:15a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:25",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 14:1",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "2 Kings 4:10a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:14b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:18b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Titus 2:3",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Titus 2:4",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Titus 2:5a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 11:14",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Judges 4:5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Judges 5:7b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 19:14b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 4:23",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Luke 6:45b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Ephesians 4:26",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Isaiah 41:10",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Hebrews 12:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "James 3:6a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 21:9",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 21:19",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:26",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Luke 1:38a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Psalms 141:3",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:18a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Colossians 3:23",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Ecclesiastes 9:10a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 31:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Proverbs 29:18a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Acts 9:36b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Acts 9:39b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Psalms 127:1",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Hebrews 13:2",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 Kings 17:12",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 Kings 17:16a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Romans 16:2b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 25:36",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "James 1:27a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Romans 16:1",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Ephesians 4:7",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Romans 16:3",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Romans 16:4a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Romans 16:7b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Romans 16:6",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Philippians 4:2",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Philippians 4:3b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "2 Corinthians 9:7b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Hebrews 13:17a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 5:14",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 5:15",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 5:16",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Esther 4:14b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 Peter 3:15b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 Peter 3:16a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Luke 6:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 6:20",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 11:28",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 11:29",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 11:30",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 John 4:8b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Zephaniah 3:17",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Jeremiah 31:3b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Romans 8:38",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Romans 8:39",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Genesis 5:24",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "James 2:23b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Exodus 33:11a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Luke 10:42b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Philippians 3:10a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "John 15:5",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Romans 8:26b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 Corinthians 10:13",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Mark 12:30",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "1 John 4:19",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Mark 12:31a",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Matthew 25:21",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "James 2:26b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "Psalms 51:10b",
+            "status": "mined",
+            "source_file": "Open Word Bible (OWB), Balanced edition, Persian"
+        },
+        {
+            "reference": "James 5:16b",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "Psalms 119:105",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "1 Peter 3:1b",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "1 Corinthians 7:35",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "Philippians 1:6",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "Proverbs 3:9",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "Ezekiel 36:26",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "1 Peter 5:7",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "Romans 12:15",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "Galatians 5:22-23",
+            "status": "self_rendered"
+        },
+        {
+            "reference": "Genesis 3:8",
+            "status": "self_rendered"
+        }
+    ]
+}

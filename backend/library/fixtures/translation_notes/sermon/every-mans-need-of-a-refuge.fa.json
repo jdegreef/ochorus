@@ -1,0 +1,105 @@
+{
+ "kind": "sermon",
+ "slug": "every-mans-need-of-a-refuge",
+ "language": "fa",
+ "job_issue": 12186,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Isaiah 32:2",
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "OWB reads 'each of them' (هر یک از ایشان); Torrey's whole argument ('A man shall be — who is that man?') rests on KJV's 'a man', so the subject is rendered; the rest of the verse is OWB's wording"
+  },
+  {
+   "reference": "Isaiah 32:2",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "same as the opening text: 'a man' kept for Torrey's argument"
+  },
+  {
+   "reference": "1 Peter 5:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Ephesians 6:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "Ephesians 6:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 32
+  },
+  {
+   "reference": "1 Thessalonians 1:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 33
+  },
+  {
+   "reference": "Acts 17:31a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 33
+  },
+  {
+   "reference": "Romans 2:5b",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "Torrey paraphrases ('a day of wrath and revelation of the righteous judgment of a holy and outraged God'); OWB's words for 'day of wrath' and 'righteous judgment' kept, his additions rendered"
+  },
+  {
+   "reference": "1 Thessalonians 1:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 34
+  },
+  {
+   "reference": "Isaiah 32:2",
+   "status": "self_rendered",
+   "block_index": 35,
+   "why": "same as the opening text: 'a man' kept for Torrey's argument"
+  },
+  {
+   "reference": "Isaiah 53:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 35
+  },
+  {
+   "reference": "Isaiah 53:6b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 35
+  },
+  {
+   "reference": "Isaiah 53:6c",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 35
+  },
+  {
+   "reference": "Isaiah 53:6c",
+   "status": "self_rendered",
+   "block_index": 35,
+   "why": "Torrey substitutes 'Jesus Christ' for 'Him' in the verse; OWB's wording with that substitution"
+  },
+  {
+   "reference": "Isaiah 53:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 35
+  },
+  {
+   "reference": "Isaiah 53:6c",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Persian",
+   "block_index": 35
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "bio",
+ "slug": "festo-kivengere",
+ "language": "fa",
+ "job_issue": 12052,
+ "note": [
+  "Luke 23:34a (“Father, forgive them, for they know not what they do”) is quoted verbatim from OWB-fa (“ای پدر، ایشان را ببخش. نمی‌دانند چه می‌کنند.”) in the body (« ») and inside Kivengere's own pull-quote (“ ”, a quote within a quote); the Q&A quotes its first clause.",
+  "Book title: I Love Idi Amin = من عیدی امین را دوست دارم. African Evangelistic Enterprise = مؤسسهٔ بشارتی آفریقا. The Balokole song title Tukutendereza Yesu stays in Luganda."
+ ],
+ "references": [
+  {"reference": "Luke 23:34a", "status": "mined", "source_file": "Open Word Bible (OWB), Balanced edition, Persian", "block_index": 18}
+ ]
+}
