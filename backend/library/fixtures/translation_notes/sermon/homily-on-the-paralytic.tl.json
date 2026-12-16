@@ -1,0 +1,254 @@
+{
+ "kind": "sermon",
+ "slug": "homily-on-the-paralytic",
+ "language": "tl",
+ "job_issue": 12448,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "John 5:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "John 5:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9,
+   "why": "Chrysostom's “Lord” is OWB's “Ginoo” (Sir) in the sick man's mouth; OWB is followed. His paraphrase “Yea Lord” has no verse behind it and is rendered “Opo, Panginoon”."
+  },
+  {
+   "reference": "John 5:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5
+  },
+  {
+   "reference": "Sirach 2:1-4",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Chrysostom quotes Ecclesiasticus (“a certain wise man”), which OWB does not include; translated from his text."
+  },
+  {
+   "reference": "Luke 22:31-32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4,
+   "why": "OWB's “upang hindi manghina at maubos ang iyong pananampalataya” is kept when Chrysostom repeats “that thy faith fail not”."
+  },
+  {
+   "reference": "1 Corinthians 10:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4
+  },
+  {
+   "reference": "2 Corinthians 1:4-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4,
+   "why": "Chrysostom quotes verse 5 and then verse 4b; both are OWB verbatim, set as two quotations."
+  },
+  {
+   "reference": "John 5:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4,
+   "why": "Quoted several times, whole and in part; the last citation keeps OWB's “sa bakuran ng templo”."
+  },
+  {
+   "reference": "Matthew 25:42",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5
+  },
+  {
+   "reference": "Matthew 9:1-2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9,
+   "why": "OWB verbatim, joined by Chrysostom's “and”; Christ's words “Lakasan mo ang iyong loob, anak ko. Pinatatawad na ang iyong mga kasalanan” are repeated through the homily."
+  },
+  {
+   "reference": "Matthew 8:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9
+  },
+  {
+   "reference": "Matthew 8:10b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9
+  },
+  {
+   "reference": "John 5:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9
+  },
+  {
+   "reference": "Matthew 15:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10,
+   "why": "Chrysostom runs the Canaanite woman's words (Matt 15:22) into the epileptic boy's father's (Matt 17:15); both halves are OWB verbatim, joined by an ellipsis."
+  },
+  {
+   "reference": "Matthew 17:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "Matthew 7:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "Luke 7:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "Matthew 9:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "1 Corinthians 11:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Matthew 6:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Isaiah 40:1-2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11,
+   "why": "OWB's words abridged with marked ellipses; the clause Chrysostom's argument rests on (“double for all her sins”) is OWB's."
+  },
+  {
+   "reference": "Isaiah 26:12",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Chrysostom quotes the Septuagint (“thou hast requited all things to us”), and his point that punishment works forgiveness rests on it; OWB reads differently, so his wording is kept."
+  },
+  {
+   "reference": "Mark 2:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11,
+   "why": "The scribes' objection is given in Mark's OWB wording, which carries both of Chrysostom's clauses."
+  },
+  {
+   "reference": "John 5:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Micah 7:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Matthew 9:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "1 Kings 8:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "John 2:25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Romans 8:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Matthew 9:4-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Matthew 9:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12,
+   "why": "Chrysostom's parenthesis and his shortened command “Bumangon ka at lumakad” (from verse 5) are kept around OWB's words."
+  },
+  {
+   "reference": "Matthew 8:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "1 Corinthians 4:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "1 Timothy 5:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 5:11-12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13,
+   "why": "OWB verbatim, with “dahil sa akin” elided where Chrysostom stops."
+  },
+  {
+   "reference": "Luke 6:22-23",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Chrysostom reorders the two verses; OWB's words, rearranged."
+  },
+  {
+   "reference": "Matthew 12:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13,
+   "why": "Chrysostom's “whether it be good or evil” is his own gloss and stands outside the quotation."
+  },
+  {
+   "reference": "1 Thessalonians 4:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "Job 1:21",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "Chrysostom quotes the Septuagint, which adds “as it seemed good unto the Lord, so has it come to pass” and “for ever”; OWB's wording is used for the rest."
+  }
+ ]
+}
