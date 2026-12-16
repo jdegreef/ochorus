@@ -1,0 +1,193 @@
+{
+ "kind": "sermon",
+ "slug": "the-ravens-cry",
+ "language": "tl",
+ "job_issue": 12404,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Psalm 147:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0
+  },
+  {
+   "reference": "Luke 12:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5,
+   "why": "Spurgeon's “How much more are you better than the fowls?” follows OWB's statement “At higit na mahalaga kayo kaysa mga ibon!”"
+  },
+  {
+   "reference": "Psalm 77:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "Esther 4:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9,
+   "why": "Spurgeon's KJV “I will go in unto the King” follows OWB, which reads “kahit labag ito sa batas” (“which is not according to the law”) between the clauses."
+  },
+  {
+   "reference": "Genesis 32:26b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9
+  },
+  {
+   "reference": "Genesis 1:26a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 25,
+   "why": "Quoted three times (sections II, V and VI)."
+  },
+  {
+   "reference": "Matthew 11:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29
+  },
+  {
+   "reference": "Isaiah 58:1",
+   "status": "self_rendered",
+   "block_index": 30,
+   "why": "OWB's singular imperatives turned plural to address the congregation, as Spurgeon does."
+  },
+  {
+   "reference": "Micah 7:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 33,
+   "why": "Spurgeon's KJV “He delights in mercy”; OWB's “tapat na pag-ibig” (steadfast love) is followed."
+  },
+  {
+   "reference": "Luke 15:24",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "Spurgeon reverses the clauses and puts them in the third person; OWB's words, rearranged."
+  },
+  {
+   "reference": "Romans 10:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36
+  },
+  {
+   "reference": "Psalm 50:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36
+  },
+  {
+   "reference": "Mark 16:15-16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36,
+   "why": "OWB reads “Panginoong Jesus” where Spurgeon's text has “Lord Jesus Christ”; OWB is followed."
+  },
+  {
+   "reference": "Acts 2:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36,
+   "why": "OWB reads “Jesus Cristo” where Spurgeon has “the Lord Jesus”."
+  },
+  {
+   "reference": "Hosea 14:2-4",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "Spurgeon re-persons Hos 14:2 and 14:4 (“receive you graciously and love you freely… render the calves of your lips”); OWB's vocabulary, his sentence."
+  },
+  {
+   "reference": "John 3:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 40,
+   "why": "OWB reads “mula sa itaas” (from above) for the KJV's “again”; OWB is followed."
+  },
+  {
+   "reference": "Psalm 118:12",
+   "status": "self_rendered",
+   "block_index": 42,
+   "why": "Spurgeon's own repetition around Ps 118:11-12; only the first clause is OWB's wording."
+  },
+  {
+   "reference": "Proverbs 15:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 43,
+   "why": "OWB's “handog” stands for the KJV's “sacrifice”, which is the distinction Spurgeon draws from “prayer” (panalangin)."
+  },
+  {
+   "reference": "1 Kings 18:43",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 51,
+   "why": "Only Elijah's command “Bumalik ka” is OWB's; “seven times” is Spurgeon's framing."
+  },
+  {
+   "reference": "Matthew 18:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 51
+  },
+  {
+   "reference": "Psalm 27:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 55
+  },
+  {
+   "reference": "Exodus 14:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 55
+  },
+  {
+   "reference": "Isaiah 49:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 55
+  },
+  {
+   "reference": "Isaiah 44:22a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 55
+  },
+  {
+   "reference": "John 3:18a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 64,
+   "why": "Quoted twice, the second time inside the angel anecdote."
+  },
+  {
+   "reference": "John 6:47",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 64
+  },
+  {
+   "reference": "1 John 5:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 67
+  }
+ ]
+}

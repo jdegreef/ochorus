@@ -1,0 +1,157 @@
+{
+ "kind": "sermon",
+ "slug": "free-grace",
+ "language": "tl",
+ "job_issue": 12397,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Ezekiel 36:32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "Spurgeon's “Not for your sakes do I this”, repeated through the sermon, follows OWB's wording of the verse (“Hindi alang-alang sa inyo ang gagawin ko”)."
+  },
+  {
+   "reference": "Galatians 4:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1,
+   "why": "Spurgeon splits the quotation with “said the Scripture”; both halves are OWB verbatim."
+  },
+  {
+   "reference": "Ezekiel 36:24a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Ezekiel 36:25a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Ezekiel 36:26a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Ezekiel 36:27a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Peter 2:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "1 Peter 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Psalm 115:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 19,
+   "why": "Spurgeon's “Not unto us… but unto thy name be all the glory” follows OWB's wording of the verse; quoted again in the study questions."
+  },
+  {
+   "reference": "Romans 3:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Galatians 1:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20,
+   "why": "Spurgeon joins Gal 1:1 and John 1:13 into one quotation; each half is OWB's wording."
+  },
+  {
+   "reference": "John 1:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Romans 13:4",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "An allusion folded into the crowd's cry; OWB's phrase is bent to fit the sentence."
+  },
+  {
+   "reference": "Isaiah 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22,
+   "why": "Spurgeon's KJV-based “as wool” (from the verse's second half) gives way to OWB's “kasimputi ng niyebe” in the first half; the address “Makasalanan!” is his."
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22,
+   "why": "OWB reads “Panginoong Jesus” where Spurgeon's text has “Lord Jesus Christ”; OWB is followed."
+  },
+  {
+   "reference": "Ezekiel 33:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22,
+   "why": "Spurgeon's singular “that he should turn unto me and live” follows OWB's plural “talikuran nila ang kanilang mga lakad at mabuhay”."
+  },
+  {
+   "reference": "Song of Songs 5:2",
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "OWB's words, abridged (Spurgeon omits the string of endearments) and so not verbatim."
+  },
+  {
+   "reference": "1 Timothy 1:15a",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Re-personed into the sinner's prayer (“Ka”); OWB's wording otherwise."
+  },
+  {
+   "reference": "1 Timothy 1:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 28,
+   "why": "Spurgeon quotes the hymn-line “I the chief of sinners am”; OWB's clause is used."
+  },
+  {
+   "reference": "Luke 18:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29
+  },
+  {
+   "reference": "Matthew 9:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29,
+   "why": "Spurgeon's “to repentance” is absent from OWB's verse; OWB is followed."
+  },
+  {
+   "reference": "Matthew 9:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29
+  },
+  {
+   "reference": "Revelation 1:5-6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 34,
+   "why": "Verse 5b and the doxology of verse 6, OWB verbatim, joined as Spurgeon joins them."
+  }
+ ]
+}
