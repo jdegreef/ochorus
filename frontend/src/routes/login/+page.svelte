@@ -488,9 +488,12 @@
 		   Ukrainian and Swahili words are wide enough to sit on top of the dots. */
 		padding-inline-end: calc(var(--reveal-w, 3rem) + 1.1rem);
 	}
+	/* Padded to a thumb-sized target (it sits inside the field, so the
+	   padding costs no layout). */
 	.pw-toggle {
 		position: absolute;
-		inset-inline-end: 0.6rem;
+		inset-inline-end: 0.2rem;
+		padding: 0.5rem 0.4rem;
 		top: 50%;
 		transform: translateY(-50%);
 		font-size: var(--fs-small);

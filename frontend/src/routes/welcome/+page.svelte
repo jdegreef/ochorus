@@ -222,7 +222,7 @@
 			<section class="goal rounded-card border border-border bg-surface-2" aria-labelledby="welcome-goal">
 				<h2 id="welcome-goal" class="font-display text-h3">{t('welcomePage.goalTitle')}</h2>
 				<p class="mt-1 text-small text-muted">{t('welcomePage.goalSub')}</p>
-				<div class="seg mt-4 self-start" role="group" aria-label={t('settings.goalPerWeek')}>
+				<div class="seg goal-seg mt-4" role="group" aria-label={t('settings.goalPerWeek')}>
 					{#each GOAL_DAYS as n (n)}
 						<button
 							class:active={readingGoal.perWeek === n}
@@ -280,6 +280,11 @@
 	}
 	.goal {
 		order: 4;
+	}
+	/* Seven one-digit buttons were 22px wide; across the card each is a
+	   thumb-sized target. */
+	.goal-seg button {
+		flex: 1 1 0;
 	}
 	@media (min-width: 1024px) {
 		.welcome {

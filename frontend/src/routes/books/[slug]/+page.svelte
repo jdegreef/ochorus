@@ -844,7 +844,7 @@
 				     Not on a fallback page:
 				     the notice above lists the editions, and the row is hidden there. -->
 				<p class="mt-2 text-small text-muted">
-					{#each heroFacts as fact, i (fact.text)}{#if i}{' · '}{/if}<span class="whitespace-nowrap" title={fact.title}
+					{#each heroFacts as fact, i (fact.text)}{#if i}{' · '}{/if}<span class="hero-fact" title={fact.title}
 							>{fact.text}</span
 						>{/each}{#if showLanguages}<span class="facts-also-in" class:in-glance={hasGlance}
 							>{#if heroFacts.length}{' · '}{/if}{@render alsoInLink()}</span
@@ -2172,6 +2172,14 @@
 			bottom: 50%;
 		}
 	}
+	/* A fact ("3 hr 43 min read") moves to the next line whole, like a
+	   nowrap span, but wraps inside when it is longer than a phone's line
+	   (Luganda's "essaawa 2 eddakiika 8 ez'okusoma") instead of pushing
+	   the page sideways. */
+	.hero-fact {
+		display: inline-block;
+		max-width: 100%;
+	}
 	.contents-row {
 		position: relative;
 		display: flex;
@@ -2188,6 +2196,9 @@
 	.contents-title {
 		flex: 1 1 auto;
 		min-width: 0;
+		/* A long single word on a 320px phone breaks instead of pushing the
+		   minutes off the row. */
+		overflow-wrap: anywhere;
 	}
 	.contents-row:has(.contents-leader) .contents-title {
 		flex-grow: 0;
