@@ -34154,6 +34154,21 @@
 				409
 			]
 		},
+		"ja/leviticus": {
+			"ground": "d9caab4b7825d4b4517e061c835f3de428face296945cfdb6a338fc59bc6b067",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "19f2409fb6040c5b61cb0e9c43cc891b35ae9660d98e6db2c350fcc215b8f656",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/men-and-women-who-gave-everything-2": {
 			"ground": "8982564b0d519ad4babdfca7f49bda95ef8c6193b85f0409e00dc6b46a0cc6b6",
 			"style": "originals",
