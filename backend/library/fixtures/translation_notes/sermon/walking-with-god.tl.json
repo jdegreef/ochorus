@@ -1,0 +1,276 @@
+{
+ "kind": "sermon",
+ "slug": "walking-with-god",
+ "language": "tl",
+ "job_issue": 12412,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Genesis 5:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0
+  },
+  {
+   "reference": "Matthew 25:24",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "re-personed into the third person from OWB's wording"
+  },
+  {
+   "reference": "Hebrews 11:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Jude 1:14-15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Genesis 3:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 7
+  },
+  {
+   "reference": "Romans 7:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 7
+  },
+  {
+   "reference": "Amos 3:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8,
+   "why": "OWB-tl reads \"nagkasundo silang magtagpo\" (agreed to meet) where Whitefield's KJV has \"agreed\"; OWB followed"
+  },
+  {
+   "reference": "Psalm 84:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "2 Corinthians 3:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10,
+   "why": "OWB-tl reads \"to ever greater glory\" for the KJV's \"from glory to glory\"; OWB followed"
+  },
+  {
+   "reference": "1 Timothy 4:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "2 Peter 3:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "John 5:39",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Whitefield quotes the KJV imperative \"Search the scriptures\"; OWB-tl reads it as a statement (\"Masusi ninyong sinasaliksik\"), so the command is rendered here and the clause that follows is OWB's (\"at ang mga ito mismo ang nagpapatotoo tungkol sa akin\")"
+  },
+  {
+   "reference": "Psalm 119:105",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Psalm 1:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "1 Timothy 4:13",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Whitefield's short form \"Give thyself to reading\"; OWB-tl's fuller \"hayagang pagbasa ng Kasulatan\" shortened"
+  },
+  {
+   "reference": "Joshua 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "1 Samuel 21:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "2 Peter 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "2 Peter 1:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13,
+   "why": "OWB-tl adds \"maruming\" (dark and dirty place) and reads \"tala sa umaga\"; OWB followed"
+  },
+  {
+   "reference": "Ephesians 6:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14,
+   "why": "OWB-tl has \"pray in the Spirit\", which Whitefield's short quotation omits; OWB followed"
+  },
+  {
+   "reference": "Matthew 26:41",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "Psalm 39:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "1 Timothy 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15,
+   "why": "OWB-tl reads \"He was revealed in the flesh\" where Whitefield's KJV has \"God manifest in the flesh\"; OWB followed"
+  },
+  {
+   "reference": "Matthew 10:29-30",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "re-personed and merged with Whitefield's own aside; OWB wording kept where it fits"
+  },
+  {
+   "reference": "1 John 5:21",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "Whitefield turns the plural into God's word to one son; OWB-tl's plural recast to the singular"
+  },
+  {
+   "reference": "Proverbs 23:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 16
+  },
+  {
+   "reference": "Romans 8:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 17
+  },
+  {
+   "reference": "Luke 1:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 18
+  },
+  {
+   "reference": "Psalm 122:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 18
+  },
+  {
+   "reference": "Psalm 16:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 19,
+   "why": "OWB-tl reads \"the saints in the land are the truly great; they are all my delight\"; Whitefield's \"them that do excel\" follows OWB's sense"
+  },
+  {
+   "reference": "Proverbs 27:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 19,
+   "why": "OWB-tl reads \"so a man sharpens his neighbour\" for the KJV's \"the countenance of a man his friend\"; OWB followed"
+  },
+  {
+   "reference": "Esther 5:11-12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "Esther 6:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "Esther 6:8-9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "Psalm 25:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "John 15:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21,
+   "why": "OWB-tl reads \"does not know what his master is doing\" for the KJV's \"knoweth not the will of his master\"; OWB followed"
+  },
+  {
+   "reference": "Psalm 84:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "Proverbs 3:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22
+  },
+  {
+   "reference": "Matthew 5:11-12",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "re-personed into the third person from OWB's wording; \"Magalak kayo at magdiwang\" is OWB verbatim"
+  },
+  {
+   "reference": "Psalm 42:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 24
+  },
+  {
+   "reference": "Isaiah 57:15",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "Whitefield fuses Isaiah 57:15 with 66:2 into one first-person saying; rendered from OWB-tl's wording of both verses"
+  },
+  {
+   "reference": "Revelation 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 26,
+   "why": "OWB-tl includes \"you are lukewarm\", which Whitefield's shortened quotation leaves out; OWB followed"
+  },
+  {
+   "reference": "Hebrews 10:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  }
+ ]
+}
