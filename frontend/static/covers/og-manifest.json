@@ -34221,6 +34221,21 @@
 				574
 			]
 		},
+		"ja/philippians": {
+			"ground": "b132164c65cf67c7848e7c067c3e33061008bd7ae381b7f682b3c6d5a4005b38",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "da8bca092eea34e2fe1b87721aad549b6bbcf1a56b8af5cfcccf1564f263704b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/pilgrims-progress": {
 			"ground": "eca5aea4477760814495e1c196525b98f6195b820a06cde9c74e4533dc73dd63",
 			"style": "press",
