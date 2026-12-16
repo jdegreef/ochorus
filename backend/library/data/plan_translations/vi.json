@@ -217,5 +217,12 @@
   "note": [
    "Vietnamese Bible reading plan (Open Word Bible, build_owb_book --language vi, Psalms 2026-12-10): the quotes of Psalm 1:1 and Psalm 150:6 are owb-vi's words. AI-drafted."
   ]
+ },
+ "romans-with-luther": {
+  "title": "Rô-ma cùng Luther",
+  "description": "Bốn tuần đọc thư Phao-lô gửi tín hữu Rô-ma trong bản Open Word Bible, với Martin Luther bên cạnh. Phần lớn các chương của thư Rô-ma được tiếp nối bằng phần giáo huấn của Luther mà chương ấy đã thắp sáng: sự công chính của Đức Chúa Trời trong Rô-ma 1, chỉ bởi đức tin cùng với Áp-ra-ham, phép báp-têm trong Rô-ma 6, vừa là người công chính vừa là tội nhân trong Rô-ma 7, không còn sự kết án trong Rô-ma 8, ý chí bị trói buộc, Lời được nghe, ơn gọi của người Cơ Đốc, hai vương quốc và sự tự do của người Cơ Đốc, cùng một bài viết ngắn về sự xưng công chính bởi đức tin ở giữa chặng đường. Hai mươi tám ngày, mỗi ngày khoảng năm phút.",
+  "note": [
+   "Vietnamese Bible reading shelf (Open Word Bible, build_owb_book --language vi, romans.vi, 2026-12-16): key-teachings-of-martin-luther.vi plus the OWB-vi Romans edition make this plan creatable in vi. No Scripture quoted. AI-written."
+  ]
  }
 }
