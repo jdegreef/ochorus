@@ -1,0 +1,376 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "hudson-taylor"
+  ],
+  "slug": "a-retrospect-children",
+  "language": "tl",
+  "title": "Pagbabalik-tanaw (Para sa mga Bata)",
+  "subtitle": "",
+  "description": "Iniwan ni Hudson Taylor ang Inglatera upang dalhin ang mabuting balita tungkol kay Jesus sa kaloob-looban ng Tsina, at nagtiwala siya sa Diyos para sa lahat ng kaniyang kailangan. Muling isinasalaysay ng edisyong ito para sa mga bata ang totoong kuwento ng kaniyang buhay sa maiikling kabanata na ginawa upang basahin nang malakas: isang talata ng Bibliya, isang pakikipagsapalaran o isang sinagot na panalangin, isang bagay na kahulugan nito para sa iyo, at isang maikling panalangin.",
+  "qa": [
+   {
+    "question": "Tungkol saan ang Pagbabalik-tanaw (Para sa mga Bata)?",
+    "answer": "Ito ay bersiyon para sa mga bata ng sariling kuwento ng buhay ni Hudson Taylor. Naglayag si Taylor mula Inglatera patungong Tsina upang ikuwento sa mga tao ang tungkol kay Jesus, at nagtiwala siya sa Diyos na ibibigay Niya ang lahat ng kaniyang kailangan sa buong paglalakbay. Bawat maikling kabanata ay nagkukuwento ng isang totoong pakikipagsapalaran o isang sinagot na panalangin mula sa kaniyang buhay."
+   },
+   {
+    "question": "Sino si Hudson Taylor?",
+    "answer": "Isang Ingles na naging misyonero sa Tsina noong unang panahon at nagsimula ng isang misyon na nagpadala ng maraming manggagawa sa kaloob-looban ng bansa upang ikuwento sa mga tao ang tungkol kay Jesus. Kilala siya sa pagtitiwala sa Diyos para sa kaniyang pagkain, sa kaniyang pera, at sa kaniyang kaligtasan, at sa pagsusuot ng damit-Tsino upang maabot niya ang mga taong minamahal niya."
+   },
+   {
+    "question": "Paano nakaayos ang bawat kabanata?",
+    "answer": "Maikli ang bawat kabanata at ginawa upang basahin nang malakas. Nagsisimula ito sa isang talata ng Bibliya, nagkukuwento ng isang totoong pangyayari sa buhay ni Hudson Taylor, nagpapakita ng isang simpleng bagay na kahulugan nito para sa iyo, at nagtatapos sa isang maikling panalangin."
+   },
+   {
+    "question": "Para kanino ang aklat na ito?",
+    "answer": "Para ito sa mga bata — upang basahin nang malakas ng isang nakatatanda, o basahin nang mag-isa ng mas malaking bata. Mayroon ding mas buong talambuhay na isinulat mismo ni Hudson Taylor, ang A Retrospect, para sa mas nakatatandang mambabasa."
+   },
+   {
+    "question": "Ano ang pangunahing itinuturo ng aklat?",
+    "answer": "Na lubos na mapagkakatiwalaan ang Diyos — para sa pera, para sa kaligtasan, at para sa tulong — ng sinumang sumusunod sa Kaniya. Ang buhay ni Hudson Taylor ay isang totoong pakikipagsapalaran ng paghingi sa Diyos at ng pagmamasid habang naglalaan Siya, upang matuto rin ang mga bata na magtiwala sa Kaniya."
+   },
+   {
+    "question": "Totoo ba ang mga kuwento?",
+    "answer": "Oo. Isinalaysay ang mga ito nang payak para sa mga bata, ngunit nagmula ang lahat ng ito sa sariling salaysay ni Hudson Taylor tungkol sa kaniyang buhay — ang totoong paglalayag, ang mga totoong sinagot na panalangin, at ang totoong simula ng kaniyang misyon sa Tsina."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Muling pagsasalaysay ng Ochorus para sa mga batang mambabasa ng A Retrospect ni Hudson Taylor, na nasa pampublikong domain. Sarili naming pagsasalaysay ito, malayang basahin at ibahagi. Ang mga sipi mula sa Kasulatan sa edisyong ito ay mula sa Open Word Bible (OWB), edisyong Balanced (pampublikong domain, CC0).",
+  "cover_url": "/covers/art/a-retrospect-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 24,
+  "is_published": true,
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "tl"
+  ],
+  "order": 1,
+  "title": "Ang Munting Aklat sa Basket",
+  "body_html": "<blockquote>“Natapos na.” — mula sa Juan 19</blockquote> <p>Noong mga labinlimang taong gulang si Hudson Taylor, nagkaroon siya ng isang mahaba at walang-lamang hapon na wala siyang magawa. Malayo ang kaniyang ina, dumadalaw sa mga kaibigan. Naglibot si Hudson papasok sa silid-aklatan ng kaniyang ama, naghahanap ng anumang — kahit ano — na mababasa, at mula sa isang maliit na basket ng mga polyeto ay hinugot niya ang isang maliit na aklat tungkol sa Ebanghelyo.</p> <p>“Babasahin ko ang bahaging kuwento,” naisip niya, “at lalaktawan ko ang pangangaral sa dulo.”</p> <p>Ngunit habang nagbabasa siya, may mga salitang tumalon sa kaniyang paningin: “ang natapos na gawa ni Cristo.” At pumasok sa kaniyang isip ang mga salita ni Jesus mula sa Krus: “Natapos na.” Biglang naunawaan ni Hudson. Nabayaran na ni Jesus ang lahat ng kaniyang kasalanan — nang buong-buo, minsan at magpakailanman. Wala nang natitirang kailangang pagsikapan o idagdag ni Hudson. Ang kailangan lamang niyang gawin ay magpasalamat at tanggapin ito.</p> <p>Kaya doon mismo, nag-iisa sa isang tahimik na lumang bodega na pinuntahan niya upang magbasa, lumuhod si Hudson at ibinigay ang kaniyang buhay kay Jesus.</p> <p>Ito ang mabuting balitang natuklasan ni Hudson, at para rin ito sa iyo: nang sabihin ni Jesus na “Natapos na,” totoo ang sinabi Niya. Hindi mo kailangang maging sapat na mabuti upang makamit ang pag-ibig ng Diyos. Nagawa na ni Jesus ang lahat. Ang kailangan mo lamang ay tanggapin ito, gaya ng isang regalo.</p> <p><em>Mahal na Jesus, salamat po na tinapos Mo sa Krus ang gawain ng pagliligtas sa akin. Tinatanggap ko po ang Iyong regalo nang buong puso. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang natagpuan ni Hudson sa maliit na basket sa silid-aklatan ng kaniyang ama?",
+    "answer": "Isang maliit na aklat tungkol sa Ebanghelyo. Balak niyang basahin ang bahaging kuwento at laktawan ang “pangangaral” sa dulo."
+   },
+   {
+    "question": "Aling mga salita mula sa Krus ang pumasok sa isip ni Hudson, at ano ang naunawaan niya?",
+    "answer": "“Natapos na.” Naunawaan niya na nabayaran na ni Jesus ang lahat ng kaniyang kasalanan, kaya wala nang natitirang kailangan niyang pagsikapan o idagdag."
+   },
+   {
+    "question": "Pag-usapan natin: Sa palagay mo ba ay kailangan mong maging sapat na mabuti upang mahalin ka ng Diyos?",
+    "answer": "Ang punto ng kabanata: hindi mo kailangang pagsikapang makamit ang pag-ibig ng Diyos. Nagawa na ni Jesus ang lahat; tinatanggap na lamang natin ito, gaya ng isang regalo."
+   }
+  ],
+  "word_count": 263
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "tl"
+  ],
+  "order": 2,
+  "title": "Ang Nakakandadong Pinto ni Nanay",
+  "body_html": "<blockquote>“Kapag nananalangin ang taong matuwid, kumikilos ang panalanging iyon, at malaki ang nagagawa nito.” — mula sa Santiago 5</blockquote> <p>Narito ang kamangha-manghang bahagi. Sa mismong oras na binabasa ni Hudson ang maliit na aklat na iyon, may nangyayari sa isang napakalayong lugar.</p> <p>Ang kaniyang ina, na dumadalaw sa mga kaibigan na maraming milya ang layo sa kanilang tahanan, ay biglang nakadama na talagang kailangan niyang ipanalangin ang kaniyang anak. Umakyat siya sa kaniyang silid, ikinandado ang pinto upang walang gumambala sa kaniya, at nanalangin — at nanalangin — nang ilang oras. Patuloy siyang nanalangin hanggang sa kaibuturan ng kaniyang puso ay natiyak niyang narinig na ng Diyos, at na ligtas na si Hudson sa piling ng Diyos. Pagkatapos ay tumigil na siya sa paghingi at nagsimulang magpasalamat sa Kaniya.</p> <p>Makalipas ang dalawang linggo, umuwi siya. Patakbong sumalubong si Hudson, sabik na sabik na ibahagi ang kaniyang magandang balita. Ngunit bago pa siya makapagsalita, ngumiti ang kaniyang ina at nagsabi, “Alam ko na, anak. Dalawang buong linggo na akong nagagalak!” Ang Diyos mismo ang nagsabi sa kaniya, at wala siyang pinagsabihang sinuman.</p> <p>Nang maglaon, natagpuan ni Hudson ang maliit na talaarawan ng kaniyang kapatid na si Amelia. Doon ay isinulat niya na ipapanalangin niya ang kaniyang kuya araw-araw hanggang sa lumapit ito sa Diyos. At eksaktong isang buwan pagkatapos noon, lumapit nga siya.</p> <p>Maaaring may isang tao, sa kung saan, na nananalangin para sa iyo ngayon mismo — at naririnig ng Diyos ang bawat isa sa mga panalanging iyon. At maaari ka ring manalangin nang ganoon para sa mga taong mahal mo. Talagang nakikinig ang Diyos.</p> <p><em>Mahal na Diyos, salamat po sa mga taong nananalangin para sa akin. Tulungan Mo po akong manalangin nang tapat para sa mga taong mahal ko. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang ginawa ng ina ni Hudson habang malayo siya at dumadalaw sa mga kaibigan?",
+    "answer": "Ikinandado niya ang sarili sa kaniyang silid at ipinanalangin si Hudson nang ilang oras, hanggang sa natiyak niyang narinig na ng Diyos. Pagkatapos ay tumigil na siya sa paghingi at nagsimulang magpasalamat sa Kaniya."
+   },
+   {
+    "question": "Ano ang sinabi ng kaniyang ina nang patakbong lumapit si Hudson upang ibalita ang kaniyang magandang balita?",
+    "answer": "“Alam ko na, anak. Dalawang buong linggo na akong nagagalak!” Ang Diyos mismo ang nagsabi sa kaniya. (Araw-araw din siyang ipinapanalangin ng kaniyang kapatid na si Amelia.)"
+   },
+   {
+    "question": "Pag-usapan natin: Sino ang maaari mong ipanalangin, gaya ng pananalangin ng ina at kapatid ni Hudson para sa kaniya?",
+    "answer": "Ang punto ng kabanata: maaaring may nananalangin para sa iyo ngayon mismo, at maaari ka ring manalangin nang tapat para sa mga taong mahal mo, dahil talagang nakikinig ang Diyos."
+   }
+  ],
+  "word_count": 291
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "tl"
+  ],
+  "order": 3,
+  "title": "Ang Huling Half-Crown",
+  "body_html": "<blockquote>“Bigyan mo ang sinumang humihingi sa iyo.” — mula sa Mateo 5</blockquote> <p>Nais ni Hudson na maging misyonero sa malayong Tsina, kung saan kailangan niyang magtiwala sa Diyos para sa lahat ng bagay. Kaya nagpasya siyang magsimulang magsanay na magtiwala sa Diyos ngayon pa lamang.</p> <p>Isang gabi, iisang barya na lamang ang natitira sa kaniya sa buong mundo — isang half-crown. Gabing-gabi na nang makiusap sa kaniya ang isang mahirap na lalaki na sumama at ipanalangin ang asawa nitong malubha ang sakit. Sa kanilang hubad at malamig na silid, natagpuan ni Hudson ang mga gutom na bata at isang ina na may maliit na bagong silang na sanggol, at walang anumang pagkain.</p> <p>Gustong tumulong ni Hudson — ngunit kung ibibigay niya sa kanila ang nag-iisa niyang barya, wala nang matitira sa kaniya! Sinubukan niyang sabihin sa kanila ang tungkol sa isang mapagmahal na Ama sa langit, ngunit hindi lumabas ang mga salita. Paano siya makapagsasalita tungkol sa pag-aalaga ng Diyos habang mahigpit niyang hawak ang huli niyang barya? Kaya huminga siya nang malalim at ibinigay sa mahirap na pamilya ang buo niyang half-crown. Agad na bumalik nang umaapaw ang kaniyang kagalakan, at umuwi siyang umaawit.</p> <p>Kinaumagahan mismo, may dalang sulat ang kartero. Sa loob nito ay may isang pares ng guwantes — at mula roon ay nahulog ang isang baryang apat na ulit ang halaga kaysa sa ibinigay ni Hudson! “Kahanga-hanga!” tawa ni Hudson. Ibinalik ng Diyos ang higit na marami kaysa sa binitawan niya.</p> <p>Hindi mo kailanman malalamangan ang Diyos sa pagbibigay. Kapag ibinahagi mo ang mayroon ka sa isang nangangailangan, makapagtitiwala kang aalagaan ka ng iyong mapagmahal na Ama.</p> <p><em>Mahal na Diyos, tulungan Mo po akong magbigay nang may kagalakan, kahit mahirap, at magtiwalang aalagaan Mo ako. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit ibinigay ni Hudson ang kaniyang pinakahuling barya?",
+    "answer": "Walang anumang pagkain ang isang mahirap na pamilya. Hindi siya makapagsalita tungkol sa pag-aalaga ng Diyos habang mahigpit niyang hawak ang huli niyang barya, kaya ibinigay niya sa kanila ang buo niyang half-crown."
+   },
+   {
+    "question": "Ano ang dumating sa koreo kinaumagahan?",
+    "answer": "Isang sulat na may isang pares ng guwantes sa loob, at may nahulog na baryang apat na ulit ang halaga kaysa sa ibinigay ni Hudson."
+   },
+   {
+    "question": "Pag-usapan natin: Nahihirapan ka bang magbahagi minsan? Ano ang makatutulong?",
+    "answer": "Ang punto ng kabanata: hindi mo kailanman malalamangan ang Diyos sa pagbibigay. Kapag nagbahagi ka sa isang nangangailangan, makapagtitiwala kang aalagaan ka ng iyong mapagmahal na Ama."
+   }
+  ],
+  "word_count": 290
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "tl"
+  ],
+  "order": 4,
+  "title": "Ang Nakalimutang Sahod",
+  "body_html": "<blockquote>“Alam na ng inyong Ama ang kailangan ninyo bago pa kayo humingi sa Kaniya.” — mula sa Mateo 6</blockquote> <p>Nagtatrabaho si Hudson para sa isang abalang doktor, na nagbabayad sa kaniya ng sahod. Ngunit gusto pa ni Hudson na lalong sanayin ang kaniyang pagtitiwala sa Diyos. Kaya gumawa siya ng plano: kapag dapat na siyang bayaran, <em>hindi</em> niya ito ipaaalala sa doktor. Sa halip, hihilingin niya sa Diyos na ipaalala ito sa doktor.</p> <p>Dumating at lumipas ang araw ng sahod — at ang doktor, na napakamakakalimutin, ay nakalimot lamang. Walang sinabi si Hudson sa kaniya, ngunit sinabi niya ang lahat ng ito sa Diyos, at paubos nang paubos ang kaniyang pera.</p> <p>Pagkatapos, isang araw ay biglang nagsabi ang doktor, “Siyanga pala, Taylor — hindi ba’t dapat ka na namang bayaran?” Lumundag ang puso ni Hudson! Ngunit naalala ng doktor na kapapadala lamang niya sa bangko ng lahat ng kaniyang ekstrang pera. Naku. Tumahimik si Hudson at patuloy na nanalangin.</p> <p>Gabing-gabi noong Sabadong iyon — mga alas-diyes — bumalik ang doktor sa silid, tumatawa nang mahina. Ang isa sa kaniyang pinakamayayamang pasyente ay biglang dumating sa kakaibang oras na iyon upang magbayad ng utang! Iniabot ng doktor ang pera kay Hudson at nagsabi, “Mabuti pang kunin mo na ang mga ito.”</p> <p>Ginawa iyon ng Diyos — tahimik Niyang inudyukan ang ibang tao, sa tamang-tamang oras, nang hindi na kinailangan ni Hudson na humingi kaninuman maliban sa Diyos.</p> <p>Hindi mo laging kailangang lutasin ang lahat nang mag-isa o kulitin ang mga tao para sa iyong kailangan. Alam na ito ng iyong Ama sa langit, at kaya Niyang ayusin ang mga bagay sa mga paraang hindi mo inaasahan. Humingi ka sa Kaniya.</p> <p><em>Mahal na Diyos, salamat po na alam Mo na ang kailangan ko. Tulungan Mo po akong dalhin muna ito sa Iyo, at magtiwala sa Iyong tamang panahon. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang plano ni Hudson nang dapat na siyang bayaran?",
+    "answer": "Hindi niya ito ipaaalala sa makakalimuting doktor. Sa halip, hihilingin niya sa Diyos na ipaalala ito sa doktor."
+   },
+   {
+    "question": "Paano sa wakas nakuha ni Hudson ang kaniyang pera?",
+    "answer": "Gabing-gabi noong Sabado, dumating ang isang mayamang pasyente upang magbayad ng utang, at iniabot ng doktor ang pera kay Hudson, na nagsasabi, “Mabuti pang kunin mo na ang mga ito.”"
+   },
+   {
+    "question": "Pag-usapan natin: Kapag may kailangan ka, kanino ka unang humihingi?",
+    "answer": "Ang punto ng kabanata: alam na ng iyong Ama sa langit ang kailangan mo at kaya Niyang ayusin ang mga bagay sa mga paraang hindi mo inaasahan. Dalhin mo muna ito sa Kaniya at magtiwala sa Kaniyang tamang panahon."
+   }
+  ],
+  "word_count": 307
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "tl"
+  ],
+  "order": 5,
+  "title": "“Hindi Ka Mamamatay”",
+  "body_html": "<blockquote>“Hindi ako mamamatay; mabubuhay ako at isasalaysay ang ginawa ng PANGINOON.” — mula sa Mga Awit 118</blockquote> <p>Habang nag-aaral upang maging doktor sa London, napakahirap ni Hudson at madalas ay kayumangging tinapay at tubig lamang ang kinakain niya. Isang gabi, natusok ng karayom ang kaniyang daliri, at hindi niya ito pinansin. Ngunit kinabukasan, habang tumutulong siya sa isang mahirap at mapanganib na gawaing medikal, pinapasok ng maliit na sugat na iyon ang isang malubhang sakit, at lubhang nagkasakit si Hudson.</p> <p>Tumingin sa kaniya nang seryoso ang nakatatandang doktor at nagsabi, “Patay ka nang tao.”</p> <p>Ano sa palagay mo ang unang naisip ni Hudson? Hindi takot para sa sarili niya. Kalungkutan na baka hindi na siya kailanman makarating sa Tsina! Ngunit pagkatapos ay may malalim at payapang katiyakang bumalot sa kaniyang puso: “May gawain ako sa Tsina, at hindi ako mamamatay.”</p> <p>Wala siyang perang pambayad sa karwahe, kaya sa kabila ng kaniyang panghihina, dahan-dahan siyang umuwi sakay ng bus at sa paglalakad. Dalawang ibang lalaking nagkaroon ng parehong sakit sa parehong panahon ay kapwa namatay. Ngunit nabuhay si Hudson. Iningatan siya ng Diyos — dahil may gawain pa ang Diyos para sa kaniya sa malayong Tsina.</p> <p>May plano ang Diyos para sa iyong buhay, at aalagaan ka Niya hanggang sa matapos ito. Ligtas ka sa Kaniyang mga kamay.</p> <p><em>Mahal na Diyos, salamat po na nasa Iyong mga kamay ang aking buhay at mayroon Kang mabubuting plano para sa akin. Tulungan Mo po akong magtiwala sa Iyo, anuman ang dumating. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Paano nagkasakit nang ganoon kalubha si Hudson?",
+    "answer": "Natusok ng karayom ang kaniyang daliri, at kinabukasan, sa isang mapanganib na gawaing medikal, pinapasok ng maliit na sugat na iyon ang isang malubhang sakit."
+   },
+   {
+    "question": "Ano ang unang naisip ni Hudson nang sabihin ng doktor, “Patay ka nang tao”?",
+    "answer": "Hindi takot para sa sarili niya, kundi kalungkutan na baka hindi na siya makarating sa Tsina. Pagkatapos ay nakadama siya ng kapayapaan at katiyakan: “May gawain ako sa Tsina, at hindi ako mamamatay.”"
+   },
+   {
+    "question": "Pag-usapan natin: Ano ang pakiramdam ng malaman na nasa mga kamay ng Diyos ang iyong buhay?",
+    "answer": "Ang punto ng kabanata: may plano ang Diyos para sa iyong buhay at aalagaan ka Niya hanggang sa matapos ito. Ligtas ka sa Kaniyang mga kamay."
+   }
+  ],
+  "word_count": 249
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "tl"
+  ],
+  "order": 6,
+  "title": "Ang Bagyo sa Tabi ng mga Bato",
+  "body_html": "<blockquote>“Ginawa niyang marahang hininga ang malakas na hangin, at tumahimik ang mga alon sa palibot nila. … At dinala Niya sila sa daungang kanilang pinananabikan.” — mula sa Mga Awit 107</blockquote> <p>Sa wakas ay dumating ang dakilang araw. Sumakay si Hudson sa isang barkong de-layag na patungong Tsina. Dumating ang kaniyang ina upang magpaalam, inayos ang kaniyang maliit na higaan at nanalanging kasama niya sa huling pagkakataon. Habang papalayo ang barko, ang malungkot na iyak ng kaniyang ina ay “tumagos sa akin na parang kutsilyo,” sabi ni Hudson. Ngunit pupunta siya sa lugar kung saan siya tinawag ng Diyos.</p> <p>Pagkatapos ay dumating ang gulo. Isang mabangis na unos ang umihip at ikinulong ang barko sa loob ng labindalawang araw ng bagyo. Isang gabi ng Linggo, itinulak sila ng hangin nang tuwiran patungo sa isang mabatong baybayin — palapit nang palapit, hanggang halos maabot na ng barko ang mga bato. Mukhang katapusan na.</p> <p>Ang kapitan, na nagmamahal din sa Diyos, ay bumaling kay Hudson at nagsabi, “Hindi na tayo tatagal nang kalahating oras. Paano na ang pagkatawag sa iyo na maglingkod sa Panginoon sa Tsina?” Sumagot si Hudson na mas gugustuhin pa niyang naroon siya, sumusunod sa Diyos, kaysa saanman — at na naniniwala pa rin siyang makararating siya sa Tsina.</p> <p>Makalipas ang ilang minuto, nagmamadaling bumalik ang kapitan na sumisigaw: “Nagbago ang ihip ng hangin! Makapaglalayag na tayo palabas ng look!” At gayon nga ang nangyari. Ligtas nilang naiwan ang mga bato.</p> <p>Kahit sa gitna ng nakatatakot na bagyo, maaari kang magkaroon ng kapayapaan kapag alam mong nasa lugar ka kung saan ka gustong ilagay ng Diyos. Siya ang Panginoon ng hangin at ng mga alon.</p> <p><em>Mahal na Diyos, kapag parang bagyo ang buhay, tulungan Mo po akong manatiling payapa, dahil alam kong kasama Kita at Ikaw ang may hawak ng lahat. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Anong panganib ang hinarap ng barko sa bagyo?",
+    "answer": "Ikinulong ito ng isang mabangis na unos sa loob ng labindalawang araw, at isang gabi ng Linggo ay halos itinulak ito ng hangin sa mga bato."
+   },
+   {
+    "question": "Ano ang sinabi ni Hudson sa kapitan nang mukhang katapusan na?",
+    "answer": "Na mas gugustuhin pa niyang naroon siya, sumusunod sa Diyos, kaysa saanman, at na naniniwala pa rin siyang makararating siya sa Tsina. Di-nagtagal ay nagbago ang ihip ng hangin at nakapaglayag sila palabas ng look."
+   },
+   {
+    "question": "Pag-usapan natin: Kapag natatakot ka, ano ang nakatutulong sa iyo upang maging payapa?",
+    "answer": "Ang punto ng kabanata: kahit sa nakatatakot na bagyo, maaari kang magkaroon ng kapayapaan kapag alam mong nasa lugar ka na gusto ng Diyos, dahil Siya ang Panginoon ng hangin at ng mga alon."
+   }
+  ],
+  "word_count": 303
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "tl"
+  ],
+  "order": 7,
+  "title": "Pananalangin para sa Hangin",
+  "body_html": "<blockquote>“Tumawag ka sa akin, at sasagutin kita.” — mula sa Jeremias 33</blockquote> <p>Sa parehong mahabang paglalayag, dumating ang ibang panganib — ang kabaligtaran ng bagyo. Nakarating ang barko sa isang lugar na <em>walang hangin kahit kaunti.</em> Nakalaylay ang mga layag, at dahan-dahang hinihila ng isang malakas na agos ang barko patungo sa mapanganib na mga nakatagong bato, habang may mga apoy na nagliliyab sa kalapit na baybayin.</p> <p>Sinubukan ng mga mandaragat ang lahat upang maibaling ang barko, ngunit walang umubra. Sa huli ay malungkot na nagsabi ang kapitan, “Maghihintay na lamang tayo at titingnan kung ano ang mangyayari.”</p> <p>“Hindi po,” sabi ni Hudson. “May isang bagay pa tayong hindi nagagawa.” Hinanap niya ang iba pang sakay ng barko na nagmamahal sa Diyos — apat lamang sila, kasama na siya — at hiniling sa bawat isa na pumunta at manalangin para sa hangin.</p> <p>Nanalangin si Hudson ng maikling panalangin, at tiyak na tiyak siyang sasagot ang Diyos kaya umakyat siya sa kubyerta at hiniling sa isang masungit na opisyal na ihanda na sana ang mga layag. Nangutya ang opisyal, “Mas gusto ko pang <em>makita</em> ang hangin kaysa makarinig tungkol dito!” Ngunit habang nagsasalita pa siya — tingnan mo! — nagsimulang pumagaspas ang layag sa itaas. May paparating na simoy! Di-nagtagal ay mabilis at ligtas nang naglalayag ang barko palayo sa mga bato.</p> <p>Minsan ay sinusubukan natin ang lahat maliban sa pinakamahalagang bagay. Kapag hindi mo na alam kung ano pa ang gagawin, alalahanin ang mga salita ni Hudson: “May isang bagay pa tayong hindi nagagawa.” Manalangin ka. Gustung-gusto ng Diyos na sumagot.</p> <p><em>Mahal na Diyos, tulungan Mo po akong manalangin muna, hindi sa huli. Salamat po na naririnig Mo ako at sumasagot Ka sa tamang-tamang oras. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang problema sa pagkakataong ito sa paglalayag?",
+    "answer": "Walang hangin kahit kaunti, at hinihila ng isang malakas na agos ang barko patungo sa mapanganib na mga nakatagong bato."
+   },
+   {
+    "question": "Ano ang “isang bagay pa tayong hindi nagagawa”?",
+    "answer": "Manalangin. Hiniling ni Hudson sa apat na sakay ng barko na nagmamahal sa Diyos na manalangin para sa hangin, at di-nagtagal ay nagsimulang pumagaspas ang layag sa itaas."
+   },
+   {
+    "question": "Pag-usapan natin: Karaniwan ka bang nananalangin muna o sa huli kapag may problema?",
+    "answer": "Ang punto ng kabanata: minsan ay sinusubukan natin ang lahat maliban sa pinakamahalagang bagay. Kapag hindi mo na alam ang gagawin, manalangin ka. Gustung-gusto ng Diyos na sumagot."
+   }
+  ],
+  "word_count": 286
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "tl"
+  ],
+  "order": 8,
+  "title": "Nagdamit Gaya ng mga Taong Minamahal Niya",
+  "body_html": "<blockquote>“Sa lahat ng tao ay naging lahat ng bagay ako, upang sa anumang paraan ay mailigtas ko ang ilan.” — mula sa 1 Mga Taga-Corinto 9</blockquote> <p>Nang dumating si Hudson sa Tsina, gusto niyang makinig ang mga tao roon sa kaniyang mabuting balita tungkol kay Jesus. Ngunit may problema: ibang-iba ang kaniyang hitsura! Sa kaniyang damit-Ingles, sinusundan siya ng mga tao, itinuturo siya, pinagtatawanan, at sinisigawan pa ng mga bastos na pangalan. Mahirap siyang marinig sa gitna ng lahat ng panunuya.</p> <p>Kaya gumawa si Hudson ng isang matapang na bagay. Nagpasya siyang magdamit gaya ng pananamit ng mga Tsino, at ipinaahit at ipinaayos pa niya ang kaniyang buhok na tulad ng sa kanila. Ngayon, kapag naglalakad siya sa isang bayan, hindi na siya tinititigan at kinukutya ng mga tao. Tahimik silang nakikinig, at inaanyayahan pa siya sa kanilang mga tahanan.</p> <p>May kaibigan si Hudson, si Mr. Burns, na nakadamit-Ingles pa rin. Napansin ni Mr. Burns na payapa at magiliw ang mga taong lumalapit kay Hudson, samantalang siya naman ay sinusundan ng mga bastos at nanunuyang batang lalaki. Matapos itong pagmasdan nang ilang linggo, nagsuot na rin ng damit-Tsino si Mr. Burns!</p> <p>Hindi nagpalit ng damit si Hudson dahil napilitan siya. Ginawa niya ito dahil sa pag-ibig — handa siyang isuko ang sarili niyang ginhawa at pagmamataas upang makinig ang mga tao at makilala nila si Jesus.</p> <p>Ganiyan ang pag-ibig. Inuuna nito ang iba. May paraan ba upang maisuko mo ang isang maliit na bagay — ang pagiging tama, ang pagiging una, ang pagiging komportable — upang matulungan ang ibang tao na madamang tinatanggap siya?</p> <p><em>Mahal na Diyos, gawin Mo po akong handang isuko ang sarili kong ginhawa dahil sa pag-ibig, upang makita ng iba ang Iyong kabutihan sa akin. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit pinagtawanan ng mga tao sa Tsina si Hudson noong una?",
+    "answer": "Ibang-iba ang hitsura niya sa kaniyang damit-Ingles kaya sinusundan siya ng mga tao, itinuturo, pinagtatawanan at sinisigawan ng mga bastos na pangalan."
+   },
+   {
+    "question": "Ano ang nagbago nang magdamit si Hudson gaya ng mga Tsino?",
+    "answer": "Tumigil ang mga tao sa pagtitig at pangungutya. Tahimik silang nakinig at inanyayahan siya sa kanilang mga tahanan, at di-nagtagal ay nagsuot na rin ng damit-Tsino ang kaniyang kaibigang si Mr. Burns."
+   },
+   {
+    "question": "Pag-usapan natin: Maaari mo bang isuko ang isang maliit na bagay upang madama ng iba na tinatanggap sila?",
+    "answer": "Ang punto ng kabanata: ginawa ito ni Hudson dahil sa pag-ibig. Inuuna ng pag-ibig ang iba at handa itong isuko ang ginhawa o pagmamataas, gaya ng pagiging tama o pagiging una."
+   }
+  ],
+  "word_count": 290
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "tl"
+  ],
+  "order": 9,
+  "title": "Ang Gabi sa Hagdanan ng Templo",
+  "body_html": "<blockquote>“Hinding-hindi kita bibitawan, at hinding-hindi kita pababayaan kailanman.” — mula sa Mga Hebreo 13</blockquote> <p>Isang araw, tumakas ang sariling katulong ni Hudson — at tinangay ang lahat ng bagahe ni Hudson! Biglang halos wala nang natira kay Hudson, malayo sa tahanan sa isang di-kilalang lugar. Masakit ang paa at pagod, naghanap siya kung saan-saan ng matutulugan, ngunit walang gustong tumanggap sa kaniya.</p> <p>Sa wakas ay humiga siya sa malamig na hagdang-bato sa harap ng isang nakakandadong templo, at isiniksik ang kaunti niyang pera sa ilalim ng kaniyang ulo bilang unan. Sa dilim, gumapang palapit ang isang pulubi, umaasang mananakawan siya. Tahimik na nagtanong si Hudson, “Ano ang gusto mo?” — at palihim na umalis ang lalaki. Pagkatapos ay may iba pang mga lalaking nagtipon sa paanan niya, nagkukunwaring gusto lamang nila siyang samahan.</p> <p>Hindi nalinlang si Hudson, at hindi rin siya nag-iisa. “Sinasamba ko ang Diyos,” sabi niya sa kanila. “Siya ang aking Ama, at nagtitiwala ako sa Kaniya.” Upang manatiling gising at ligtas, umawit siya ng mga himno, binigkas nang malakas ang mga talata ng Bibliya, at nanalangin — hanggang sa sawang-sawa na ang mga lalaki kaya umalis sila bago mag-umaga.</p> <p>Sa buong madilim at nakatatakot na gabing iyon, binabantayan ng Diyos si Hudson, gaya ng ipinangako Niya: “Hinding-hindi kita bibitawan, at hinding-hindi kita pababayaan kailanman.”</p> <p>Kapag nadarama mong nag-iisa ka, o may nangyayaring mali at natatakot ka, alalahanin mo: naroon mismo ang Diyos kasama mo, kahit sa dilim. Ipinangako Niyang hindi ka Niya iiwan kailanman.</p> <p><em>Mahal na Diyos, salamat po na hindi Mo ako iniiwan, kahit sa madilim at nakatatakot na mga panahon. Tulungan Mo po akong magtiwalang lagi Kang malapit. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit kinailangang matulog ni Hudson sa hagdanan ng templo?",
+    "answer": "Tumakas ang kaniyang katulong dala ang lahat ng kaniyang bagahe, at walang gustong tumanggap sa kaniya nang gabing iyon."
+   },
+   {
+    "question": "Paano nanatiling ligtas si Hudson mula sa mga lalaking gustong magnakaw sa kaniya?",
+    "answer": "Nanatili siyang gising, umaawit ng mga himno, binibigkas nang malakas ang mga talata ng Bibliya at nananalangin, hanggang sa napagod ang mga lalaki at umalis bago mag-umaga."
+   },
+   {
+    "question": "Pag-usapan natin: Ano ang maaari mong alalahanin kapag nadarama mong nag-iisa ka o natatakot sa dilim?",
+    "answer": "Ang punto ng kabanata: naroon mismo ang Diyos kasama mo, kahit sa dilim. Ipinangako Niya, “Hinding-hindi kita bibitawan, at hinding-hindi kita pababayaan kailanman.”"
+   }
+  ],
+  "word_count": 274
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "tl"
+  ],
+  "order": 10,
+  "title": "Pagpapatawad sa Magnanakaw",
+  "body_html": "<blockquote>“Magpatawad kayo, at patatawarin kayo.” — mula sa Lucas 6</blockquote> <p>Di-nagtagal ay may natuklasan si Hudson na nakababagabag: ang sarili niyang katulong ang nagplano at nagnakaw ng lahat ng pag-aari niya sa Tsina — mga bagay na nagkakahalaga ng mga apatnapung libra, na napakalaking halaga.</p> <p>Maaari sanang ipahuli at ipaparusa ni Hudson ang magnanakaw. Madali sana iyon, at walang sisisi sa kaniya. Ngunit ang katulong na ito ay isang taong ipinanalangin ni Hudson. At naalala ni Hudson ang turo ni Jesus — ang mismong mga salitang minsan nilang binasa nang magkasama — tungkol sa hindi pagganti ng masama sa masama.</p> <p>Kaya gumawa si Hudson ng isang nakagugulat na pasya. Mas mahalaga, ayon sa kaniyang pasya, ang kaluluwa ng lalaki kaysa sa isang tumpok ng mga ninakaw na bagay. Sa halip na parusahan siya, sinulatan ni Hudson ang magnanakaw ng isang mabait na liham, nakikiusap sa kaniya na magsisi at magtiwala sa Panginoong Jesus.</p> <p>At narito ang isang magandang wakas: isang kaibigan sa Inglatera, na natuwang mabalitaan kung paano pinatawad ni Hudson ang magnanakaw, ang nagpadala sa kaniya ng isang regalo — isang tseke na eksaktong apatnapung libra, ang parehong halagang nawala sa kaniya. Iyon ang una sa maraming regalo mula sa kaibigang iyon.</p> <p>Ang pagpapatawad sa taong nanakit sa iyo ay isa sa pinakamahirap at pinakamatapang na bagay na magagawa mo. Ngunit iyan ang ginawa ni Jesus para sa atin, at inaalagaan ng Diyos ang mga nagpapatawad.</p> <p><em>Mahal na Diyos, kapag may nanakit sa akin, tulungan Mo po akong magpatawad gaya ng pagpapatawad sa akin ni Jesus. Ipinagkakatiwala ko po sa Iyo ang iba pa. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Sino ang nagnakaw ng lahat ng pag-aari ni Hudson sa Tsina?",
+    "answer": "Ang sarili niyang katulong, isang lalaking ipinanalangin ni Hudson. Ang mga bagay ay nagkakahalaga ng mga apatnapung libra."
+   },
+   {
+    "question": "Ano ang ginawa ni Hudson sa halip na ipaparusa ang magnanakaw?",
+    "answer": "Sinulatan niya ang magnanakaw ng isang mabait na liham, nakikiusap sa kaniya na magsisi at magtiwala sa Panginoong Jesus. Nang maglaon ay pinadalhan siya ng isang kaibigan ng eksaktong apatnapung libra."
+   },
+   {
+    "question": "Pag-usapan natin: Bakit napakahirap magpatawad sa taong nanakit sa iyo?",
+    "answer": "Ang punto ng kabanata: ang pagpapatawad ay isa sa pinakamahirap at pinakamatapang na bagay na magagawa mo, ngunit iyan ang ginawa ni Jesus para sa atin, at inaalagaan ng Diyos ang mga nagpapatawad."
+   }
+  ],
+  "word_count": 266
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "tl"
+  ],
+  "order": 11,
+  "title": "Isang Barya na Lamang, at Isang Tasang Kakaw",
+  "body_html": "<blockquote>“Ang PANGINOON ang Bahala.” — mula sa Genesis 22</blockquote> <p>Sa lungsod ng Ningpo, si Hudson at ang kaniyang kaibigang si Mr. Jones ay nagpapakain ng almusal sa mga pitumpung mahihirap na tao araw-araw. Sa kanilang dingding ay nakasabit ang dalawang maliit na karatula upang ipaalala sa kanila kung sino ang nagbabayad sa lahat ng iyon. Ang isa ay nagsasabing, “Hanggang dito ay tinulungan tayo ng PANGINOON.” Ang isa naman ay nagsasabing, “Ang PANGINOON ang Bahala.”</p> <p>Isang umaga, iisang maliit na barya na lamang ang natitira sa kanila — na mas mababa pa ang halaga kaysa sa isang sentimo. Nagpasya silang ipagbili ang kanilang kalang bakal upang makabili ng pagkain. Ngunit nang umalis sila, natuklasan nilang tinangay ng tubig ang tulay sa ilog nang nagdaang gabi! Dalawang barya ang bayad sa maliit na bangkang tawiran, at isa lamang ang mayroon sila. Kaya bumalik sila sa bahay nang walang dala.</p> <p>Sa bahay ay may natuklasan silang isang maliit na pakete ng kakaw. Hinalo nila ito sa mainit na tubig at ininom, at nagbigay ito sa kanila ng sapat na lakas upang makapagpatuloy. At pagkatapos — habang nakaluhod pa sila at nananalangin — dumating ang isang sulat mula sa Inglatera. Sa loob nito ay may pera, ipinadala ng isang kaibigan sa malayo na walang kaalam-alam kung gaano ito kailangan nang umagang iyon mismo.</p> <p>Hindi ito ipinadala ng Diyos nang isang araw na maaga. Ngunit hindi rin Niya ito ipinadala nang huli kahit sandali. Lumabas na ganap na totoo ang “Ang PANGINOON ang Bahala.”</p> <p>Ibinibigay ng Diyos ang kailangan natin para sa araw na ito, sa mismong oras na kailangan natin ito. Makapagtitiwala ka rin sa Kaniya para sa iyong “pang-araw-araw na tinapay.”</p> <p><em>Mahal na Diyos, salamat po na ibinibigay Mo ang eksaktong kailangan ko, sa tamang oras. Tulungan Mo po akong magtiwala sa Iyo araw-araw. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit hindi naipagbili nina Hudson at Mr. Jones ang kanilang kalan?",
+    "answer": "Tinangay ng tubig ang tulay nang nagdaang gabi, at dalawang barya ang bayad sa tawiran. Isa lamang ang mayroon sila, kaya bumalik sila sa bahay."
+   },
+   {
+    "question": "Ano ang nangyari habang nakaluhod pa sila at nananalangin?",
+    "answer": "Dumating ang isang sulat mula sa Inglatera na may pera, ipinadala ng isang kaibigan na walang kaalam-alam kung gaano ito kailangan nang umagang iyon mismo."
+   },
+   {
+    "question": "Pag-usapan natin: Ano ang kahulugan ng “Ang PANGINOON ang Bahala” para sa ating pamilya ngayon?",
+    "answer": "Ang punto ng kabanata: ibinibigay ng Diyos ang kailangan natin para sa araw na ito, sa mismong oras na kailangan natin ito, hindi masyadong maaga at hindi huli. Makapagtitiwala tayo sa Kaniya araw-araw."
+   }
+  ],
+  "word_count": 303
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "a-retrospect-children",
+   "tl"
+  ],
+  "order": 12,
+  "title": "Dalawang Salita sa Buhanginan",
+  "body_html": "<blockquote>“Kaya manalangin kayo sa Panginoon ng anihan, at hilingin ninyo sa Kaniya na magpadala ng mga manggagawa sa Kaniyang anihan.” — mula sa Mateo 9</blockquote> <p>Makalipas ang ilang taon, bumalik si Hudson sa Inglatera, pagod na pagod at may sakit. Isang araw ay nakatayo siya, nakatingin sa isang napakalaking mapa ng Tsina. Naisip niya ang milyun-milyong taong naninirahan sa kaloob-looban ng bansa, malayo sa baybayin, na ni minsan ay hindi pa nakarinig tungkol kay Jesus — at halos madurog ang kaniyang puso.</p> <p>Alam ni Hudson kung ano ang kailangan: mas maraming manggagawa, napakarami, na pupunta at magsasabi sa mga taong iyon ng mabuting balita. Ngunit natatakot siyang humingi sa Diyos ng mga ito — dahil kung ipadadala sila ng Diyos, si Hudson ang mananagot sa pag-aalaga sa kanilang lahat! Parang napakabigat ng alalahaning iyon.</p> <p>Isang Linggo, sa isang bayang tinatawag na Brighton, hindi na siya mapakali sa loob ng simbahan kasama ang isang libong taong komportable sa buhay. Kaya lumabas siyang mag-isa patungo sa mabuhanging dalampasigan. Doon, habang dumadaluyong ang mga alon, sa wakas ay tumigil na siya sa pagkatakot at ibinigay sa Diyos ang buong napakalaking gawain.</p> <p>At pagkatapos ay nanalangin siya ng isang matapang at tiyak na panalangin: humingi siya sa Diyos ng <strong>dalawampu’t apat na kapwa manggagawa</strong> na pupunta sa mga bahagi ng Tsina na wala pang kahit isang misyonero. Isinulat pa niya ang kaniyang panalangin sa gilid ng pahina ng Bibliyang dala niya. Pagkatapos ay umuwi siya, at sa unang pagkakataon sa loob ng maraming buwan, puno ng kapayapaan ang kaniyang puso.</p> <p>Ang panalanging iyon sa dalampasigan ang naging simula ng isang dakilang misyon na magpapadala ng daan-daang manggagawa sa Tsina.</p> <p>Kapag sa wakas ay tumigil ka na sa pagkatakot at ibinigay mo sa Diyos ang pinakamalaki mong alalahanin, binibigyan ka Niya ng kapayapaan — at kaya Niyang gumawa nang higit pa sa inakala mo kailanman. Kaya huwag kang matakot na humingi sa Kaniya ng malalaking bagay.</p> <p><em>Mahal na Diyos, tulungan Mo po akong tumigil sa pagkatakot at ibigay sa Iyo ang pinakamalalaki kong alalahanin. Salamat po na kaya Mong gumawa ng mga dakilang bagay. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit nalungkot nang ganoon si Hudson habang nakatingin sa malaking mapa ng Tsina?",
+    "answer": "Naisip niya ang milyun-milyong tao sa kaloob-looban ng bansa na ni minsan ay hindi pa nakarinig tungkol kay Jesus."
+   },
+   {
+    "question": "Ano ang ipinanalangin ni Hudson sa dalampasigan ng Brighton?",
+    "answer": "Ibinigay niya sa Diyos ang buong napakalaking gawain at humingi ng dalawampu’t apat na manggagawa para sa mga bahagi ng Tsina na walang misyonero. Isinulat niya ang panalangin sa gilid ng pahina ng kaniyang Bibliya."
+   },
+   {
+    "question": "Pag-usapan natin: Ano ang isang malaking alalahanin na maaari mong ibigay sa Diyos?",
+    "answer": "Ang punto ng kabanata: kapag tumigil ka sa pagkatakot at ibinigay mo sa Diyos ang pinakamalaki mong alalahanin, binibigyan ka Niya ng kapayapaan at kaya Niyang gumawa nang higit pa sa inakala mo kailanman. Huwag kang matakot na humingi sa Kaniya ng malalaking bagay."
+   }
+  ],
+  "word_count": 350
+ }
+}
+]
