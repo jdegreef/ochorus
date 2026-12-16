@@ -30,10 +30,9 @@ from accounts.models import AdminCapability, AdminVerb
 from accounts.permissions import requires
 
 from .. import readiness
-from ..content_targets import LEVEL_1
 from ..demand import readers_elsewhere
 from ..models import Book, Chapter, Language, LanguageHealthSnapshot, Sermon
-from .targets import level_summary
+from .targets import current_levels
 
 # What the composite weighs, and by how much (weights sum to 1). Readiness leads
 # — a language that fails its go-live bar isn't serving readers whatever else is
@@ -163,9 +162,10 @@ class AdminLanguageHealthView(APIView):
         # of. Shown beside the score, not folded into it, so the score keeps
         # its meaning; the language page lists the works themselves.
         elsewhere = readers_elsewhere([lang.code for lang in languages])
-        # Progress on the named Level 1 set (library.content_targets). Shown
-        # beside the score like reading-elsewhere, not folded into it.
-        level1 = level_summary(LEVEL_1, [lang.code for lang in languages if not lang.is_source])
+        # Progress on the language's current level of the named content
+        # targets (library.content_targets). Shown beside the score like
+        # reading-elsewhere, not folded into it.
+        level = current_levels([lang.code for lang in languages if not lang.is_source])
 
         # Coverage is measured against the source language's published shelf — the
         # ceiling any translation is working toward.
@@ -226,7 +226,7 @@ class AdminLanguageHealthView(APIView):
                     },
                     "readers": n_readers,
                     "reading_elsewhere": elsewhere.get(lang.code, 0),
-                    "level1": level1.get(lang.code),
+                    "level": level.get(lang.code),
                 }
             )
 

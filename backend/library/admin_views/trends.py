@@ -1,12 +1,12 @@
 """Admin dashboard API — how things are moving: the reader pulse, and each
-language's progress toward its Level 1 target.
+language's progress toward its current level of the content targets.
 
 The stats beside it (``content.AdminStatsView``) are what the library *is*;
 this is what it is *doing*. Its numbers move with time, not with content, so
 they get a short time-based memo rather than the stats' content-revision one.
 
 Everything here is a summary of something a fuller page already shows — the
-Engagement page's pulse, the Language health page's Level 1 pill and trend —
+Engagement page's pulse, the Language health page's level pill and trend —
 computed with those pages' own helpers so a number on the dashboard is the
 number you find when you click through.
 """
@@ -25,13 +25,12 @@ from accounts.models import AdminCapability, AdminVerb
 from accounts.permissions import requires
 
 from ..admin_cache import ALIAS
-from ..content_targets import LEVEL_1
 from ..engagement_trends import distinct_readers, latest_day, window
 from ..models import Language, SearchQueryLog
 from ..views import _language_entry
 from ..weeks import start_of, week_starts
 from .health import health_history
-from .targets import level_summary
+from .targets import current_levels
 
 #: Weekly points per sparkline — the Engagement page's own span.
 WEEKS = 8
@@ -108,28 +107,33 @@ def _pulse(now) -> dict:
 
 
 def _languages(today) -> list[dict]:
-    """Every target language's Level 1 progress and its health line — the
+    """Every target language's progress on its current level and its health line — the
     Language health page's own snapshots (``health_history``), read and never
     written: a dashboard load must not stamp a score of its own."""
     languages = [lang for lang in Language.objects.all() if not lang.is_source]
     codes = [lang.code for lang in languages]
     if not codes:
         return []
-    level1 = level_summary(LEVEL_1, codes)
+    level = current_levels(codes)
     history = health_history(today)
     out = [
         {
             "code": lang.code,
             "name": _language_entry(lang.code)["name"],
             "is_live": lang.status == Language.Status.LIVE,
-            "level1": level1[lang.code],
+            "level": level[lang.code],
             "health": history.get(lang.code, []),
         }
         for lang in languages
     ]
-    # The furthest from its target first: that is where the work is.
+    # The lowest level, then the furthest from its target, first: that is
+    # where the work is.
     out.sort(
-        key=lambda r: (r["level1"]["done"] / (r["level1"]["total"] or 1), r["code"])
+        key=lambda r: (
+            r["level"]["number"],
+            r["level"]["done"] / (r["level"]["total"] or 1),
+            r["code"],
+        )
     )
     return out
 
