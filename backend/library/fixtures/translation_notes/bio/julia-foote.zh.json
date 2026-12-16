@@ -1,0 +1,18 @@
+{
+ "kind": "bio",
+ "slug": "julia-foote",
+ "language": "zh",
+ "job_issue": 11283,
+ "references": [
+  {
+   "reference": "Genesis 16:12",
+   "status": "self_rendered",
+   "block_index": 4
+  },
+  {
+   "reference": "Zechariah 3:2",
+   "status": "self_rendered",
+   "block_index": 21
+  }
+ ]
+}
