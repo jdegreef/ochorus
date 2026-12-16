@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "athanasius-of-alexandria",
+ "language": "tl",
+ "job_issue": 12494,
+ "note": [
+  "The refrain of Psalm 136 sung at the Theonas raid (“for his mercy endureth for ever”) takes OWB-tl's words, “sapagkat ang Kaniyang tapat na pag-ibig ay nananatili magpakailanman” (Psalm 136:1b, repeated in every verse)."
+ ],
+ "references": [
+  {
+   "reference": "Psalm 136:1b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
