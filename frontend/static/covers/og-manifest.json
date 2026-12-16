@@ -33410,6 +33410,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/daniel": {
+			"ground": "a0960462e308327134b9e74025b6659a6acb384fc940922609cd3f085e38b4df",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "0d674a441955555d904de0faf5e1dfef731d5dbdf0b89a42ba14dddaf08990d1",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/daughters-of-the-king-1": {
 			"ground": "2b9c46306ea03f71da50eab9d7d884779a6b335d364daaa0ab5814bd0149cfee",
 			"style": "young",
@@ -33574,6 +33589,21 @@
 			"volume": null,
 			"script": "japanese",
 			"fonts": "2047f3a7af352d3bb593e7922ca1c70fdcc043d64ae8c6fe722f4f21010280a5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/ezekiel": {
+			"ground": "b43cf5ed3ee87ad3c627f6b63c9b0de4253e60c41c24de47850648665f77802b",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "b22cd569326a2af8e71af64c30455815618bb8ae9530c41b28c204bbdcd39f01",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -33955,6 +33985,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/hosea": {
+			"ground": "b3a4439f2ae9a1f81f14dfef1948a3fb22316df961ee99796025c8a846564f10",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "9da3907eeabe22e29148f4b1edacc9d8bc2a6f96b015b36c464d5385e6556787",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/how-i-became-a-christian": {
 			"ground": "14222ce6cd946cc84237b9d7bbb16799a042a80a6f363616ea19b7a2896575fd",
 			"style": "revival",
@@ -34051,12 +34096,42 @@
 				491
 			]
 		},
+		"ja/isaiah": {
+			"ground": "d1c4e7b74a11ab1dedaf28cc92d3c208b54662d9771e9bcf263542d9644c5141",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "c9e1446526a477efe23411a8945e261f41c5f659b501365d1cfef38013da12e7",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/james": {
 			"ground": "33c82f5fc010ad49203db0c4dc20cb101422b7a671bf039e0444c4bd63acc45c",
 			"style": "devotional",
 			"volume": null,
 			"script": "japanese",
 			"fonts": "ba1ceaf0b25f40a9fcce3701862324568511f7ce5d745234b5590b18fc1a6558",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/jeremiah": {
+			"ground": "56a02658f8c1dcedcb945c93555d6dd92bf723a492d0bdac6c0293da91fefb0f",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "48bd2d8e8c5c814cd93c8aa51952deb4e44c2784fe8867df4bc0a23093db2927",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -34348,6 +34423,21 @@
 				173,
 				409
 			]
+		},
+		"ja/lamentations": {
+			"ground": "64bb9e10958f7838e544a542f2eeaf524da7a008818b45a41706d07db167199d",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "43346750bc3884519962fac715e4ce7339798c9bdfcfda1166501ed72a6ab71c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ja/leviticus": {
 			"ground": "d9caab4b7825d4b4517e061c835f3de428face296945cfdb6a338fc59bc6b067",
