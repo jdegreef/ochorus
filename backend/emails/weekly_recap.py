@@ -34,7 +34,9 @@ getting started is behind them (:func:`getting_started.settled`) and at least
 :data:`AFTER_GETTING_STARTED` old, so the two never land in the same week.
 After :data:`STOP_AFTER` recaps with no reading and no opened or clicked email
 since the first of them, it stops; reading again, or opening any email, starts
-it again.
+it again. A reader who was already four weeks quiet (no visit, reading or
+opened email) before any recap went out, a long-dormant account when email was
+switched on, gets none until they come back.
 
 It is a LIFECYCLE email on its own clock, so it neither waits for nor takes the
 shared 20h slot (``lifecycle.UNGATED_STEPS``). The words are app copy, in every
@@ -239,25 +241,51 @@ def _recent_recaps(profile) -> list[datetime]:
     )
 
 
-def stopped(profile) -> bool:
-    """Whether the recap has stopped for this reader: the last
-    :data:`STOP_AFTER` recaps went out, and
-    in the weeks they covered and since, the reader neither read nor opened (or
-    clicked) any email — four quiet weeks in a row. Weeks are the reader's own,
-    Monday to Sunday in their time zone, as the recap draws them."""
-    recent = _recent_recaps(profile)
-    if len(recent) < STOP_AFTER:
-        return False
-    first = recent[-1]
-    first_monday = first.astimezone(_zone(profile.timezone)).date() - timedelta(days=6)
-    read = ReadingDay.objects.filter(profile=profile, day__gte=first_monday).exists()
+def _engaged_since(profile, *, read_from: date, opened_from: datetime) -> bool:
+    """Whether the reader read on ``read_from`` (a day of their own) or later,
+    or opened or clicked a real email at or after ``opened_from``."""
+    read = ReadingDay.objects.filter(profile=profile, day__gte=read_from).exists()
     engaged = EmailEvent.objects.filter(
         message__recipient=profile,
         message__is_test=False,
         type__in=(EventType.OPENED, EventType.CLICKED),
-        occurred_at__gte=first,
+        occurred_at__gte=opened_from,
     ).exists()
-    return not (read or engaged)
+    return read or engaged
+
+
+def stopped(profile, now: datetime | None = None) -> bool:
+    """Whether the recap has stopped for this reader. Two ways:
+
+    * the last :data:`STOP_AFTER` recaps went out, and in the weeks they
+      covered and since, the reader neither read nor opened (or clicked) any
+      email — four quiet weeks in a row. Weeks are the reader's own, Monday to
+      Sunday in their time zone, as the recap draws them;
+    * no recap has gone out yet, and the reader has already been quiet for
+      :data:`STOP_AFTER` weeks: no visit while signed in, no reading and no
+      opened email in that time. That is a long-dormant account the day email
+      is switched on, which would otherwise get four recaps before the first
+      rule could stop them. The quiet weeks start no earlier than the day the
+      recap could first reach the reader (:data:`_SURELY_SETTLED` after
+      sign-up), so a new reader who hasn't read yet still gets their four; a
+      reader who has had a recap goes on to four under the first rule."""
+    recent = _recent_recaps(profile)
+    if len(recent) >= STOP_AFTER:
+        first = recent[-1]
+        first_monday = first.astimezone(_zone(profile.timezone)).date() - timedelta(
+            days=6
+        )
+        return not _engaged_since(profile, read_from=first_monday, opened_from=first)
+    if recent:
+        return False
+    now = now or timezone.now()
+    since = now - timedelta(weeks=STOP_AFTER)
+    if profile.created_at + _SURELY_SETTLED > since:
+        return False
+    if profile.last_seen_at and profile.last_seen_at >= since:
+        return False
+    local_since = since.astimezone(_zone(profile.timezone)).date()
+    return not _engaged_since(profile, read_from=local_since, opened_from=since)
 
 
 # --- What ---------------------------------------------------------------------------
@@ -754,7 +782,7 @@ def send_due(
         return None
     if not _getting_started_behind(profile, now):
         return None
-    if stopped(profile):
+    if stopped(profile, now):
         return None
     if email_language(profile, subscription) not in copy_mod.LIFECYCLE[STEP]:
         return None

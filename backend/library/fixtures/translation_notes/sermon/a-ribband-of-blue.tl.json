@@ -1,0 +1,87 @@
+{
+ "kind": "sermon",
+ "slug": "a-ribband-of-blue",
+ "language": "tl",
+ "job_issue": 12439,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Luke 22:42b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Numbers 15:31b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5
+  },
+  {
+   "reference": "1 John 1:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 6
+  },
+  {
+   "reference": "1 John 1:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 6
+  },
+  {
+   "reference": "1 John 1:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 6
+  },
+  {
+   "reference": "Ephesians 4:30",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "a single word echoed from the verse, not a quotation"
+  },
+  {
+   "reference": "Acts 7:51",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "a single word echoed from the verse, not a quotation"
+  },
+  {
+   "reference": "1 Thessalonians 5:19",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "a single word echoed from the verse, not a quotation"
+  },
+  {
+   "reference": "Numbers 15:38-40",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Taylor retells the command in his own narration (third person, no quotation marks); OWB's 'panaling asul' and 'palawit' kept"
+  },
+  {
+   "reference": "Ephesians 5:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Ephesians 5:2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Matthew 5:48",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 13
+  },
+  {
+   "reference": "Numbers 15:39a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 17
+  }
+ ]
+}

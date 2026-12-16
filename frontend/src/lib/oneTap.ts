@@ -1,10 +1,11 @@
-import { env } from '$env/dynamic/public';
 import { deLocalizeHref } from '$lib/paraglide/runtime';
 import { auth } from '$lib/auth.svelte';
 import { noteSignupSourceUndoable } from '$lib/signupSource';
 import { signInSheet } from '$lib/signInSheet.svelte';
 import { IS_APP } from '$lib/platform';
 import { ADMIN_ROOTS } from '$lib/adminRoutes';
+import { makeNonce } from '$lib/nonce';
+import { GOOGLE_CLIENT_ID as CLIENT_ID } from '$lib/config';
 
 /**
  * Google One Tap: the "Continue as Grace" prompt Google shows a reader who is
@@ -23,8 +24,6 @@ import { ADMIN_ROOTS } from '$lib/adminRoutes';
  * Google decides whether to show the prompt at all, and backs off by itself
  * after the reader closes it, so this only says when we would like to ask.
  */
-
-const CLIENT_ID = env.PUBLIC_GOOGLE_CLIENT_ID?.trim() || '';
 
 /**
  * True only when this deploy has a Google client ID — and never in the phone
@@ -50,15 +49,6 @@ export function oneTapAllowedOn(pathname: string): boolean {
 	const path = deLocalizeHref(pathname);
 	if (YOUNG_EDITION.test(path)) return false;
 	return !QUIET_PREFIXES.some((p) => path === p || path.startsWith(`${p}/`));
-}
-
-/** A random nonce and the SHA-256 hex Google is given in its place. */
-export async function makeNonce(): Promise<{ raw: string; hashed: string }> {
-	const bytes = crypto.getRandomValues(new Uint8Array(32));
-	const raw = btoa(String.fromCharCode(...bytes));
-	const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(raw));
-	const hashed = Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, '0')).join('');
-	return { raw, hashed };
 }
 
 /**

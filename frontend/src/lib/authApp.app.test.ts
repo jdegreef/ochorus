@@ -6,8 +6,13 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
  * origin is capacitor://localhost, which is not a web address: every emailed
  * link must point at the website, and the reader signs in with the email's code.
  */
-vi.mock('./platform', () => ({ IS_APP: true, APP_ASSET_ORIGIN: 'https://ochorus.com' }));
-vi.mock('./config', () => ({ SITE_URL: 'https://ochorus.com', API_BASE_URL: '' }));
+// A build with the Google web client (below): still no Google on iOS (Apple guideline 4.8).
+vi.mock('./platform', () => ({ IS_APP: true, APP_PLATFORM: 'ios', APP_ASSET_ORIGIN: 'https://ochorus.com' }));
+vi.mock('./config', () => ({
+	SITE_URL: 'https://ochorus.com',
+	API_BASE_URL: '',
+	GOOGLE_CLIENT_ID: 'web.apps.googleusercontent.com'
+}));
 
 const sb = vi.hoisted(() => ({
 	signUp: vi.fn(),
@@ -32,7 +37,7 @@ beforeEach(() => {
 const here = `${window.location.origin}/es/books/humility?plan=x#c2`;
 
 describe('auth in the app', () => {
-	it('signs in by code, without Google', () => {
+	it('signs in by code, without Google on iOS', () => {
 		expect(auth.emailCodes).toBe(true);
 		expect(auth.googleEnabled).toBe(false);
 	});

@@ -136,9 +136,11 @@ Then raise the email rate limit under **Authentication → Rate Limits**.
 
 The app is the same reader, wrapped by Capacitor (`frontend/MOBILE.md`).
 Sign-in in the app is email + password and emailed one-time codes (MOBILE.md,
-"Sign-in in the app"; set it up in §2.6). It offers no Google sign-in, which
-is what keeps it clear of Apple's Sign in with Apple requirement (guideline
-4.8). Until §2.6 is done the app reads signed-out, which can also ship.
+"Sign-in in the app"; set it up in §2.6), plus Google on **Android only**
+once its OAuth client is set up (same section). The iOS app offers no Google
+sign-in, which is what keeps it clear of Apple's Sign in with Apple
+requirement (guideline 4.8). Until §2.6 is done the app reads signed-out,
+which can also ship.
 
 ### 2.1 Apple Developer Program (start today)
 
@@ -243,3 +245,19 @@ emails carry only a link until their templates add the code:
    sign in with the password, sign in with an emailed code, "Forgot your
    password?" (the link opens the website; sign in back in the app), and
    Settings → Account → Delete my account.
+5. **Google on Android** (optional; the button stays hidden until step c):
+   a. Google Cloud → the project that holds the website's OAuth **web**
+      client → **APIs & Services → Credentials → Create credentials → OAuth
+      client ID → Android**: package name `com.ochorus.app`, SHA-1 of the
+      debug key (`cd frontend/android && ./gradlew signingReport`). Add one
+      more Android client per further signing key: the upload key, and Play's
+      app-signing key (Play Console → Test and release → App integrity).
+   b. Supabase → **Authentication → Providers → Google**: make sure the web
+      client ID is in its Client IDs (One Tap needs it there too). The Android
+      client ID does not go there: Android's token is issued for the web
+      client.
+   c. `frontend/app-env/.env`: set `PUBLIC_GOOGLE_CLIENT_ID` to that web
+      client ID (the website's value on Render).
+   d. Try it on an Android phone with a Google account: Continue with Google
+      on the sign-in page, sign out, sign in again, and close the sheet once
+      (nothing should happen).

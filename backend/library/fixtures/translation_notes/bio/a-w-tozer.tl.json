@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "a-w-tozer",
+ "language": "tl",
+ "job_issue": 12486,
+ "note": [
+  "The street preacher's cry in the Q&A, the tax collector's prayer of Luke 18:13, takes OWB-tl's words, “O Diyos, mahabag Ka sa akin, ang makasalanan!” — OWB has “God” where the English Q&A paraphrases it as “Lord”."
+ ],
+ "references": [
+  {
+   "reference": "Luke 18:13b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}

@@ -21,6 +21,12 @@ export const SITE_URL = (env.PUBLIC_SITE_URL || 'https://ochorus-web.onrender.co
 // DEPLOYMENT.md §5 warns against touching the MX/TXT records because they carry
 // mail for this address. Overridable per deployment so a future forwarding
 // address is a config change, not a code change.
+// The Google OAuth WEB client ID (public by design): One Tap on the website
+// ($lib/oneTap) and the Android app's native Google sign-in ($lib/auth) both
+// use it. Empty = no Google sign-in of either kind. render.yaml / app-env/.env
+// say where it comes from.
+export const GOOGLE_CLIENT_ID = env.PUBLIC_GOOGLE_CLIENT_ID?.trim() || '';
+
 export const CONTACT_EMAIL = env.PUBLIC_CONTACT_EMAIL || 'support@ochorus.com';
 
 // The Ochorus WhatsApp channel's public link (https://whatsapp.com/channel/…).

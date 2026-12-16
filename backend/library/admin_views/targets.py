@@ -1,11 +1,12 @@
 """Progress against the Language Content Targets (``library.content_targets``).
 
 Two readers share one rule for what counts as *done*: the language page's
-"Level 1 targets" panel (every item, with its state) and the Language health
-scoreboard (one count per language). An item is done when this language has a
+"Level N targets" panel (every item, with its state) and the Language health
+scoreboard (one count per language, against its current level). An item is done when this language has a
 **published** edition of it. For a biography that means a translated
 ``bio_html``, and for a topic shelf a translated title. A drafted but
-unpublished edition is reported as such, but it is not done.
+unpublished edition is reported as such, but it is not done. A level's Bible
+shelf counts the language's published Open Word Bible books.
 """
 
 from __future__ import annotations
@@ -18,7 +19,7 @@ from rest_framework.views import APIView
 from accounts.models import AdminCapability, AdminVerb
 from accounts.permissions import requires
 
-from ..content_targets import KINDS, LEVEL_1, Level
+from ..content_targets import BIBLE_AUTHOR, KINDS, LEVELS, Level, level_by_number
 from ..models import (
     Article,
     Author,
@@ -49,15 +50,19 @@ _WORK_MODELS = {"books": Book, "sermons": Sermon, "articles": Article, "plans": 
 def _editions(level: Level, codes: list[str]) -> dict[str, dict[str, dict[str, dict]]]:
     """kind → code → slug → {published} for every edition of a level
     item in ``codes``. One query per kind, whatever the number of languages."""
-    out: dict[str, dict[str, dict[str, dict]]] = {k: defaultdict(dict) for k in KIND_META}
+    out: dict[str, dict[str, dict[str, dict]]] = {
+        k: defaultdict(dict) for k in KIND_META
+    }
     for kind, model in _WORK_MODELS.items():
-        rows = model.objects.filter(slug__in=level.slugs(kind), language__in=codes).values(
-            "language", "slug", "is_published"
-        )
+        rows = model.objects.filter(
+            slug__in=level.slugs(kind), language__in=codes
+        ).values("language", "slug", "is_published")
         for r in rows:
             out[kind][r["language"]][r["slug"]] = {"published": r["is_published"]}
     bios = (
-        AuthorTranslation.objects.filter(author__slug__in=level.slugs("bios"), language__in=codes)
+        AuthorTranslation.objects.filter(
+            author__slug__in=level.slugs("bios"), language__in=codes
+        )
         .exclude(bio_html="")
         .values("language", "author__slug")
     )
@@ -79,17 +84,55 @@ def _topic_counts(codes: list[str]) -> tuple[int, dict[str, int]]:
     return topics.count(), counts
 
 
+def _bible_counts(codes: list[str]) -> tuple[int, dict[str, int]]:
+    """(OWB books in English, code → published OWB books in that language)."""
+    rows = Book.objects.filter(author__slug=BIBLE_AUTHOR)
+    total = rows.filter(language="en", is_published=True).count()
+    counts: dict[str, int] = defaultdict(int)
+    for code in rows.filter(language__in=codes, is_published=True).values_list(
+        "language", flat=True
+    ):
+        counts[code] += 1
+    return total, counts
+
+
 def level_summary(level: Level, codes: list[str]) -> dict[str, dict]:
-    """code → {done, total} across every kind plus topics, for the scoreboard."""
+    """code → {number, name, done, total} across every kind plus topics and
+    the Bible shelf, for the scoreboard."""
     editions = _editions(level, codes)
-    n_topics, topics = _topic_counts(codes)
-    total = sum(len(level.slugs(k)) for k in KIND_META) + (n_topics if level.all_topics else 0)
+    n_topics, topics = _topic_counts(codes) if level.all_topics else (0, {})
+    n_bible, bible = _bible_counts(codes) if level.bible else (0, {})
+    total = sum(len(level.slugs(k)) for k in KIND_META) + n_topics + n_bible
     out = {}
     for code in codes:
-        done = sum(
-            sum(1 for e in editions[k][code].values() if e["published"]) for k in KIND_META
-        ) + (topics[code] if level.all_topics else 0)
-        out[code] = {"done": done, "total": total}
+        done = (
+            sum(
+                sum(1 for e in editions[k][code].values() if e["published"])
+                for k in KIND_META
+            )
+            + topics.get(code, 0)
+            + bible.get(code, 0)
+        )
+        out[code] = {
+            "number": level.number,
+            "name": level.name,
+            "done": done,
+            "total": total,
+        }
+    return out
+
+
+def current_levels(codes: list[str]) -> dict[str, dict]:
+    """code → the summary of the first level that language hasn't finished
+    (the last level once it has finished them all)."""
+    out: dict[str, dict] = {}
+    pending = list(codes)
+    for level in LEVELS:
+        if not pending:
+            break
+        summary = level_summary(level, pending)
+        out.update(summary)
+        pending = [c for c in pending if summary[c]["done"] >= summary[c]["total"]]
     return out
 
 
@@ -97,9 +140,12 @@ def _titles(level: Level) -> dict[str, dict[str, tuple[str, str]]]:
     """kind → slug → (title, author) from the English editions."""
     out: dict[str, dict[str, tuple[str, str]]] = {}
     for kind in ("books", "sermons"):
-        rows = _WORK_MODELS[kind].objects.filter(language="en", slug__in=level.slugs(kind))
+        rows = _WORK_MODELS[kind].objects.filter(
+            language="en", slug__in=level.slugs(kind)
+        )
         out[kind] = {
-            r["slug"]: (r["title"], r["author__name"] or "") for r in rows.values("slug", "title", "author__name")
+            r["slug"]: (r["title"], r["author__name"] or "")
+            for r in rows.values("slug", "title", "author__name")
         }
     # Articles, plans and authors carry no byline worth showing here.
     for kind, qs, field in (
@@ -114,17 +160,30 @@ def _titles(level: Level) -> dict[str, dict[str, tuple[str, str]]]:
 
 @requires(AdminCapability.REPORTING, verb=AdminVerb.VIEW)
 class AdminLanguageTargetsView(APIView):
-    """``GET /api/admin/languages/<code>/targets/``: this language against the
-    Level 1 content targets, every item with its state. A missing plan also
-    names the source books and articles it is waiting on, since a plan can't be
-    built here until they exist."""
+    """``GET /api/admin/languages/<code>/targets/[?level=N]``: this language
+    against one level of the content targets (by default its current level),
+    every item with its state. A missing plan also names the source books and
+    articles it is waiting on, since a plan can't be built here until they
+    exist."""
 
     def get(self, request, code):
         code = code.lower()
-        level = LEVEL_1
+        asked = request.query_params.get("level")
+        if asked:
+            level = level_by_number(int(asked)) if asked.isdigit() else None
+            if level is None:
+                return Response({"detail": f"No level {asked}."}, status=404)
+        else:
+            level = level_by_number(current_levels([code])[code]["number"])
         editions = _editions(level, [code])
         titles = _titles(level)
         needs = all_plan_sources()
+        # A Bible-reading plan's sources are OWB books: shelved, not level items.
+        owb = Book.objects.filter(author__slug=BIBLE_AUTHOR, language__in=["en", code])
+        owb_slugs = set(owb.filter(language="en").values_list("slug", flat=True))
+        owb_have = set(
+            owb.filter(language=code, is_published=True).values_list("slug", flat=True)
+        )
         kinds = []
         for kind, (job_type, label) in KIND_META.items():
             have = editions[kind][code]
@@ -146,9 +205,29 @@ class AdminLanguageTargetsView(APIView):
                     }
                     if kind == "plans" and not item["done"]:
                         need_books, need_articles = needs.get(slug, ([], []))
-                        item["waiting_on"] = [
-                            s for s in need_books if not editions["books"][code].get(s, {}).get("published")
-                        ] + [s for s in need_articles if not editions["articles"][code].get(s, {}).get("published")]
+                        missing_owb = [
+                            s
+                            for s in need_books
+                            if s in owb_slugs and s not in owb_have
+                        ]
+                        item["waiting_on"] = (
+                            [
+                                s
+                                for s in need_books
+                                if s not in owb_slugs
+                                and not editions["books"][code]
+                                .get(s, {})
+                                .get("published")
+                            ]
+                            + (["the Open Word Bible"] if missing_owb else [])
+                            + [
+                                s
+                                for s in need_articles
+                                if not editions["articles"][code]
+                                .get(s, {})
+                                .get("published")
+                            ]
+                        )
                     items.append(item)
                 out_groups.append({"label": group_label, "items": items})
             flat = [i for g in out_groups for i in g["items"]]
@@ -163,11 +242,18 @@ class AdminLanguageTargetsView(APIView):
                 }
             )
         n_topics, topics = _topic_counts([code])
+        n_bible, bible = _bible_counts([code]) if level.bible else (0, {})
         return Response(
             {
                 "language": code,
                 "level": {"number": level.number, "name": level.name},
+                "levels": [{"number": lv.number, "name": lv.name} for lv in LEVELS],
                 "kinds": kinds,
-                "topics": {"target": n_topics, "done": topics[code]} if level.all_topics else None,
+                "topics": {"target": n_topics, "done": topics[code]}
+                if level.all_topics
+                else None,
+                "bible": {"target": n_bible, "done": bible.get(code, 0)}
+                if level.bible
+                else None,
             }
         )

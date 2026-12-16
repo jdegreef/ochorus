@@ -188,11 +188,10 @@
 		error = null;
 		if (mode === 'signup') signupStarted();
 		const err = await auth.signInWithGoogle();
-		// On success the browser navigates to Google; only reachable on error.
-		if (err) {
-			error = t(authErrorKey(err));
-			busy = false;
-		}
+		// On the website success navigates to Google; in the app the session
+		// arrives and the page moves on (null too for a closed Google sheet).
+		busy = false;
+		if (err) error = t(authErrorKey(err));
 	}
 
 	// 30s between sends. Without this the button was tappable as fast as a finger
