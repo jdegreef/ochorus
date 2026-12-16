@@ -40243,6 +40243,21 @@
 				499
 			]
 		},
+		"ko/romans": {
+			"ground": "c5aab7b4347749c29c53ec38b648f73770b0b0364420a87c58dd60f08a411eb2",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "963ff2ff96947c46a6a4f861a55cf01c49fb6270ca0ed751402c5aa1628e74ba",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/rooted-1": {
 			"ground": "a87b6f52780c7283557703a1f0b9c9751f7be8e07128313aef1846a11c0a5667",
 			"style": "young",
