@@ -38501,6 +38501,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/amos": {
+			"ground": "75e0ddd5856a3ca11b79729cdc440beffa6899c0c02a267019330f7bfee15198",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "21ecf8ac43e8a625eb929fdfde235fd63fd2849a8c56fb52630c51ea6a95c2f3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/answers-to-prayer": {
 			"ground": "4c5a08be17e18f9dbbb0c514828cc486ced3db15ede22a07e0a0132f5fa49ad9",
 			"style": "revival",
