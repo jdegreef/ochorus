@@ -243,5 +243,12 @@
   "note": [
    "Korean Bible reading plan (Open Word Bible, build_owb_book --language ko, psalms.ko, job #11151, 2026-12-10): the quotes of Psalm 1:1 and Psalm 150:6 are owb-ko's words. AI-drafted."
   ]
+ },
+ "holy-week-day-by-day": {
+  "title": "성주간, 하루하루",
+  "description": "종려 주일부터 성토요일까지 이레 동안, Open Word Bible로 날마다 복음서 한 장씩을 그 일이 일어난 바로 그날에 읽습니다. 왕이 예루살렘에 들어가시고, 성전을 깨끗하게 하시고 무화과나무가 마르며, 성전 뜰에서 질문들이 오가고, 베다니에서 향유를 붓는 일과 배반의 값, 제자들의 발을 씻기심, 십자가, 그리고 무덤 속의 긴 안식일이 이어집니다. 종려 주일에 시작하십시오. 하루 약 오 분입니다.",
+  "note": [
+   "Korean Bible reading plan (Open Word Bible, build_owb_book --language ko): its four source books are gospel-of-matthew, gospel-of-mark, gospel-of-luke and gospel-of-john; gospel-of-mark.ko is the last of them, shipped in the same PR. AI-drafted."
+  ]
  }
 }
