@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "a-b-simpson",
+ "language": "tl",
+ "job_issue": 12509,
+ "note": [
+  "The recited commission (KJV 'all power is given unto Me — go', no quote marks in the English) takes OWB-tl's words: Matthew 28:18b (“Ang lahat ng awtoridad sa langit at sa lupa ay ipinagkatiwala sa aking mga kamay”) then 28:19a's “Kaya humayo kayo”. OWB-tl's lowercase “aking” for Jesus' speech is kept verbatim."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 28:18b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 28:19a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
