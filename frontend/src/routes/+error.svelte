@@ -181,7 +181,7 @@
 		<!-- "Fresh picks daily" divider -->
 		<div class="mx-auto my-12 flex max-w-md items-center gap-4 text-muted">
 			<span class="h-px flex-1 bg-gold/30"></span>
-			<span class="eyebrow whitespace-nowrap">
+			<span class="eyebrow min-w-0 text-center">
 				{t('error.picksLabel')}
 			</span>
 			<span class="h-px flex-1 bg-gold/30"></span>

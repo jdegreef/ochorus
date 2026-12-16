@@ -295,13 +295,17 @@
 	.shelf-words {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.2rem 0.8rem;
+		gap: 0 0.8rem;
 		list-style: none;
 		margin: 0;
 		padding: 0;
 		font-family: var(--font-display, Georgia, serif);
 	}
+	/* Each word a thumb-sized target: the padding, not a row gap, spaces the
+	   rows, so a tap between two words still lands on one. */
 	.shelf-words a {
+		display: inline-block;
+		padding-block: 0.25rem;
 		color: var(--color-text);
 		text-decoration: none;
 	}

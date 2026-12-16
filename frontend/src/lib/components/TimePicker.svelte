@@ -135,8 +135,16 @@
 </section>
 
 <style>
+	/* Four choices in a row; on a phone a long label ("eddakiika 15") wraps
+	   inside its button rather than pushing the row off the screen. */
 	.time-seg {
 		display: inline-flex;
+		max-width: 100%;
+	}
+	.time-seg button {
+		min-width: 0;
+		white-space: normal;
+		text-align: center;
 	}
 	/* The shape of a SermonCard row (hairline above, same padding), with the
 	   book's cover where a sermon row has its words alone. */
