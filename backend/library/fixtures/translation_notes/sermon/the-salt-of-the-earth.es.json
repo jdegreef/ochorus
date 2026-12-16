@@ -1,0 +1,33 @@
+{
+ "kind": "sermon",
+ "slug": "the-salt-of-the-earth",
+ "language": "es",
+ "job_issue": 11303,
+ "pull_request": 12504,
+ "references": [
+  {
+   "reference": "1 Peter 2:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 1
+  },
+  {
+   "reference": "Matthew 5:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 2
+  },
+  {
+   "reference": "Genesis 6:3a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 8
+  },
+  {
+   "reference": "2 Corinthians 5:16a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 17
+  }
+ ]
+}
