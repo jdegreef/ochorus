@@ -65232,6 +65232,36 @@
 				476
 			]
 		},
+		"uk/1-corinthians": {
+			"ground": "e6c8cbb3d3f83c2ae873f7800eb230205e46c961e80df29b5271afe09e634b44",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/2-corinthians": {
+			"ground": "bbfaefe233e04160580a034b69a15b23624e0f17fa16e60983f2c68a07077d67",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/a-call-to-the-unconverted": {
 			"ground": "5d39b8b2a0b17c7d8b93ddd23f3a675687a377cab1a8331e4385b3bee767759c",
 			"style": "press",
@@ -65358,6 +65388,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"uk/acts-of-the-apostles": {
+			"ground": "aa926f9afee5aaeb602932311828f50ba83ab25d3290a89ab4facb4398e016c7",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"uk/after-his-heart": {
 			"ground": "3ff5c990eeaf0ef4c60fc2c7a13f64aad5fb98eb1b4df5ed7345f53cd1d603fe",
@@ -65702,6 +65747,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"uk/ephesians": {
+			"ground": "b3294b91d3d66f5c5f50904ef9b90c46b092099dd6f2ad2c3a8690ca1c177352",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/epistles-of-ignatius": {
 			"ground": "2e9ebdba3ba69676c9af3f3a90d88794f05b30f2ff6e00cb72cc21ae1dee848a",
 			"style": "inscriptional",
@@ -65869,6 +65929,21 @@
 				531
 			]
 		},
+		"uk/galatians": {
+			"ground": "8376b0dccc3be552a756a723cdb437b909af37669c3ec6ece8dac4d770bae676",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/genesis": {
 			"ground": "a86d67dd3e8765a803febc00377d79d71e3001a88eb62c397fa8dc6d80d9e0a2",
 			"style": "devotional",
@@ -65950,6 +66025,21 @@
 			"volume": null,
 			"script": "cyrillic",
 			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/gospel-of-mark": {
+			"ground": "53d239fa1616d2160367660feeb49c66e69e06388aceb1ff3f6a522815aeed69",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -67016,6 +67106,21 @@
 				313,
 				482
 			]
+		},
+		"uk/romans": {
+			"ground": "dce5215761ac8cf1a6b771e6713ba8d70472a803e9047cb0cf32145880a23754",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"uk/rooted-1": {
 			"ground": "93c66803ca327dcc5452be80573ce5a91f37252ed431246b6cea846223d82f06",
