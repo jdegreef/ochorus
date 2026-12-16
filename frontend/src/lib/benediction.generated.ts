@@ -476,5 +476,33 @@ export const BLESSINGS = {
 			"passage": "13:14",
 			"text": "فیض خداوند عیسی مسیح، محبت خدا، و رفاقت روح‌القدس با یکایک شما باد."
 		}
+	},
+	"tl": {
+		"bible": "owb-tl",
+		"aaronic": {
+			"book": "Mga Bilang",
+			"passage": "6:24–26",
+			"text": "Pagpalain ka nawa ng PANGINOON at bantayan ka. Paliwanagin nawa ng PANGINOON ang Kaniyang mukha sa iyo at pagpakitaan ka ng biyaya. Itaas nawa ng PANGINOON ang Kaniyang mukha upang tumingin sa iyo at pagkalooban ka ng kapayapaan."
+		},
+		"hope": {
+			"book": "Mga Taga-Roma",
+			"passage": "15:13",
+			"text": "Ang Diyos ng pag-asa nawa ay pumuspos sa inyo ng lahat ng uri ng kagalakan at kapayapaan habang sumasampalataya kayo, upang sa kapangyarihan ng Banal na Espiritu ay mag-umapaw kayo sa pag-asa."
+		},
+		"keep": {
+			"book": "Judas",
+			"passage": "24–25",
+			"text": "At sa may kakayahang ingatan kayo upang hindi matisod, at iharap kayo sa Kaniyang kaluwalhatian nang walang dungis at may malaking kagalakan, sa iisang Diyos na ating Tagapagligtas, sa pamamagitan ni Jesus Cristo na ating Panginoon, ang kaluwalhatian, kadakilaan, kapangyarihan, at awtoridad, bago pa nagsimula ang panahon, ngayon, at magpakailanman. Amen."
+		},
+		"shepherd": {
+			"book": "Mga Hebreo",
+			"passage": "13:20–21",
+			"text": "Ang Diyos nawa ng kapayapaan, na nag-ahon mula sa mga patay sa ating Panginoong Jesus, ang dakilang pastol ng mga tupa, sa pamamagitan ng dugo ng walang-hanggang tipan, ay maghanda sa inyo sa bawat mabuting bagay upang magawa ninyo ang Kaniyang kalooban. Gawin nawa Niya sa atin ang anumang nakalulugod sa Kaniya, sa pamamagitan ni Jesus Cristo. Sa Kaniya ang kaluwalhatian magpakailanman. Amen."
+		},
+		"grace": {
+			"book": "2 Mga Taga-Corinto",
+			"passage": "13:14",
+			"text": "Sumainyo nawang lahat ang biyaya ng Panginoong Jesus Cristo, ang pag-ibig ng Diyos, at ang pakikipag-isa ng Banal na Espiritu."
+		}
 	}
 } as const;

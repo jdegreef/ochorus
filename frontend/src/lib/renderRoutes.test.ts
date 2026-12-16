@@ -116,7 +116,8 @@ describe('render.yaml routing rules', () => {
 		// each bare and under /:lang, with and without a subtree.
 		// 84 -> 85 for Indonesian's landing rewrite (/id -> /id.html).
 		// 85 -> 86 for Persian's (/fa -> /fa.html).
-		expect(all.length).toBeLessThanOrEqual(86);
+		// 86 -> 87 for Tagalog's (/tl -> /tl.html).
+		expect(all.length).toBeLessThanOrEqual(87);
 	});
 
 	it('has no catch-all, so a missing page answers 404', () => {
