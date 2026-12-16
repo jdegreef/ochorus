@@ -1,0 +1,24 @@
+{
+ "kind": "bio",
+ "slug": "william-carey",
+ "language": "tl",
+ "job_issue": 12536,
+ "note": [
+  "Isaiah 54:2 (\"Enlarge the place of thy tent\", KJV) is quoted from OWB-tl: \"Gumawa ka ng puwang sa iyong tolda\" (OWB: make room in your tent).",
+  "Psalm 46:10 (\"Be still, and know that I am God\") is quoted from OWB-tl: \"Tumigil kayo, at kilalanin ninyong ako ang Diyos\"; OWB keeps the divine pronoun lowercase (ako) inside the verse, quoted as is. The section heading uses \"Tumigil kayo\".",
+  "Christ's command to make disciples of all nations (Matthew 28:19) is unquoted prose following OWB-tl's wording. Carey's \"How unsearchable are the ways of God!\" echoes Romans 11:33 but is his own sentence, translated.",
+  "Carey's self-description \"plodder\" is rendered \"masipag na mabagal\"."
+ ],
+ "references": [
+  {
+   "reference": "Isaiah 54:2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 46:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
