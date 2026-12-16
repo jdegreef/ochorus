@@ -1,0 +1,149 @@
+{
+ "kind": "sermon",
+ "slug": "enduring-persecution-for-christ",
+ "language": "tl",
+ "job_issue": 12444,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Hebrews 13:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11,
+   "why": "Calvin's translator reads \"go forth from the city after the Lord Jesus, bearing His reproach\"; OWB's \"sa labas ng kampo\" is quoted, which Calvin's argument (leaving the world) does not depend on."
+  },
+  {
+   "reference": "1 Thessalonians 3:3",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Calvin's paraphrase of the chapter."
+  },
+  {
+   "reference": "Acts 5:41",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Calvin's retelling, built on OWB's wording with his additions."
+  },
+  {
+   "reference": "1 Peter 4:15-16",
+   "status": "self_rendered",
+   "block_index": 16,
+   "why": "Paraphrase, not a quotation."
+  },
+  {
+   "reference": "1 Peter 1:7",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "Paraphrase, not a quotation."
+  },
+  {
+   "reference": "John 21:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 19,
+   "why": "KJV \"another shall carry thee whither thou wouldest not\"; OWB quoted."
+  },
+  {
+   "reference": "2 Timothy 2:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20,
+   "why": "Uncited; Calvin says \"with Jesus Christ\", OWB's \"Niya\" stands."
+  },
+  {
+   "reference": "Matthew 5:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "Matthew 10:32",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Paraphrase."
+  },
+  {
+   "reference": "Hebrews 10:27",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Paraphrase."
+  },
+  {
+   "reference": "Psalm 129:1-3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 25,
+   "why": "Calvin cites 129:1 and paraphrases (\"tormented me… dragged the plow over me\"); OWB's verses 1 and 3 are joined."
+  },
+  {
+   "reference": "Romans 8:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 25,
+   "why": "The English cites \"Rom. vii., 36\" (for Romans 8:36); the citation is carried over as printed."
+  },
+  {
+   "reference": "Psalm 129:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 26
+  },
+  {
+   "reference": "Psalm 125:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 26,
+   "why": "Calvin's \"He breaks their staff, lest the good should fall away, by being too hardly pressed\" is a paraphrase; OWB's verse carries the same point."
+  },
+  {
+   "reference": "Psalm 7:15",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Calvin's wording; the cited verse does not contain it (the sense is closer to Psalm 129:2)."
+  },
+  {
+   "reference": "2 Corinthians 4:8-10",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Calvin's paraphrase, cited in the English as \"I Cor. iv., 12\"; carried over as printed."
+  },
+  {
+   "reference": "Hebrews 12:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 28
+  },
+  {
+   "reference": "Hebrews 11:35-38",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Calvin's paraphrase (\"stretched out like drums\")."
+  },
+  {
+   "reference": "Luke 21:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 35,
+   "why": "KJV \"a mouth and wisdom\"; OWB's phrase quoted."
+  },
+  {
+   "reference": "Psalm 116:15",
+   "status": "self_rendered",
+   "block_index": 40,
+   "why": "Paraphrase in OWB's vocabulary (\"Mabigat\")."
+  },
+  {
+   "reference": "Isaiah 26:21",
+   "status": "self_rendered",
+   "block_index": 40,
+   "why": "Paraphrase."
+  },
+  {
+   "reference": "Zechariah 2:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 41,
+   "why": "KJV \"mine eye\"; OWB reads \"Kaniyang mata\" and is followed."
+  }
+ ]
+}

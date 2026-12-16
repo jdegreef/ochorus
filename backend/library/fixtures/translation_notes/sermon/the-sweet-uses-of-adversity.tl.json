@@ -1,0 +1,111 @@
+{
+ "kind": "sermon",
+ "slug": "the-sweet-uses-of-adversity",
+ "language": "tl",
+ "job_issue": 12403,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Job 10:2",
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "The whole sermon turns on God \"contending\" (and its play on contention/contentment); OWB's \"kung anong paratang ang mayroon Ka laban sa akin\" (what charge You have) would break it, so the KJV sense is kept, in the epigraph and in the text."
+  },
+  {
+   "reference": "Job 10:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 3
+  },
+  {
+   "reference": "1 Samuel 24:14",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "David's words turned by Spurgeon toward God (\"my Lord the King\"); OWB's ending is kept, the opening follows him."
+  },
+  {
+   "reference": "Micah 7:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 4
+  },
+  {
+   "reference": "Genesis 32:28",
+   "status": "self_rendered",
+   "block_index": 9,
+   "why": "Spurgeon builds on the KJV's \"as a prince hast thou power with God\" (\"a prevailing prince like Israel\"); OWB's wording drops the prince."
+  },
+  {
+   "reference": "Hebrews 3:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Exodus 4:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "1 Corinthians 15:49",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "Matthew 26:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "Matthew 27:46",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "Song of Solomon 2:12",
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Spurgeon's point rests on the KJV's \"singing of birds\" being also the time of \"pruning of vines\"; OWB's \"panahon ng pag-awit\" loses the birds."
+  },
+  {
+   "reference": "Job 13:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Isaiah 58:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Lamentations 2:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Luke 19:10",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Spurgeon's wording adds \"into the world\" (after 1 Timothy 1:15); rendered as he gives it."
+  },
+  {
+   "reference": "2 Timothy 1:12",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "Spurgeon adapts Paul (\"whom I may believe\", \"able to save\"); his wording is kept with OWB's phrasing where it matches."
+  },
+  {
+   "reference": "2 Corinthians 13:14",
+   "status": "self_rendered",
+   "block_index": 30,
+   "why": "Spurgeon's closing blessing reorders Paul's (love of Christ, grace of the Father); kept as he says it."
+  }
+ ]
+}
