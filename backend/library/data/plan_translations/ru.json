@@ -143,4 +143,10 @@
     "description": "Восемь недель с тремя мастерами внутренней жизни. Ричард Сиббс перевязывает надломленный тростник, Джон Оуэн ведёт войну с грехом, который всё ещё живёт внутри, а Томас Уотсон опирает всю борьбу на обетование, что всё вместе служит к добру.",
     "note": ["Ships with book:the-bruised-reed -> ru (#11185): the-bruised-reed completes this plan's three source books in ru (mortification-of-sin.ru «Умерщвление греха в верующих» and all-things-for-good.ru «Всё служит к добру» are live). «всё вместе служит к добру» is OWB-ru Rom 8:28; Оуэн and Уотсон are the ru bios' spellings. AI-drafted."]
   }
+,
+  "the-pilgrims-way": {
+    "title": "Путь пилигрима",
+    "description": "Дорога домой — в трёх классических книгах. Чарльз Сперджен встречает ищущего у тесных врат, бессмертная аллегория Джона Беньяна проводит пилигрима весь путь до Небесного Града, а собственное свидетельство Беньяна показывает благодать, изобильно излившуюся на первого из грешников.",
+    "note": ["Ships with book:grace-abounding -> ru (#11916): grace-abounding completes this plan's three source books in ru (around-the-wicket-gate.ru «У тесных врат» and pilgrims-progress.ru «Путешествие пилигрима» are live). «Небесный Град» is pilgrims-progress.ru's own phrase; Сперджен and Беньян are the ru bios' spellings. AI-drafted."]
+  }
 }
