@@ -71916,6 +71916,21 @@
 				606
 			]
 		},
+		"vi/song-of-songs": {
+			"ground": "fc76b8bdfa91d9575d6c4f94be404c1c7f9666b32953fbee2f403ca2e2f82492",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/spurgeon-on-prayer": {
 			"ground": "3eb99d258e45fbf68394ab2177bb33aca5ae9354614cd96da946a670a21bdde3",
 			"style": "revival",
