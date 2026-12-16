@@ -278,5 +278,12 @@
   "note": [
    "Korean Bible reading plan (Open Word Bible, build_owb_book --language ko): its sources became all published in Korean when the last New Testament books (2 Peter to Revelation) shipped in this PR. AI-drafted."
   ]
+ },
+ "lent-the-road-to-the-cross": {
+  "title": "사순절: 십자가로 가는 길",
+  "description": "Open Word Bible로 사순절 사십 일을 위한 마흔 번의 읽기입니다. 재의 수요일에 시작해 월요일부터 토요일까지 읽고, 주일에는 쉽니다. 성금요일과 성토요일에는 그날을 위한 장이 따로 있습니다. 마음을 다하여 돌아오라는 부름에서 시작해, 어린양과 유월절과 고난받는 종을 지나, 예루살렘으로 얼굴을 향하신 예수님께 이릅니다. 마태와 마가와 누가가 들려주는 수난 이야기, 히브리서와 로마서와 빌립보서와 베드로전서에서 십자가가 이룬 일을 읽고, 요한복음으로 하루씩 고난 주간을 따라갑니다. 하루 5분쯤입니다.",
+  "note": [
+   "Korean Bible reading plan (Open Word Bible, build_owb_book --language ko): its sources became all published in Korean when the Minor Prophets (Daniel to Nahum) shipped in this PR. AI-drafted."
+  ]
  }
 }

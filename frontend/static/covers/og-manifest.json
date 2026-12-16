@@ -38501,6 +38501,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/amos": {
+			"ground": "75e0ddd5856a3ca11b79729cdc440beffa6899c0c02a267019330f7bfee15198",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "21ecf8ac43e8a625eb929fdfde235fd63fd2849a8c56fb52630c51ea6a95c2f3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/answers-to-prayer": {
 			"ground": "4c5a08be17e18f9dbbb0c514828cc486ced3db15ede22a07e0a0132f5fa49ad9",
 			"style": "revival",
@@ -38814,6 +38829,21 @@
 				315,
 				485
 			]
+		},
+		"ko/daniel": {
+			"ground": "8e3c88861234b7c7d279720d9e9403df8319e85faaa0a871f0599118f38dd4aa",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "ba00e47e418ff2313b93951ca5c15c0c1e90fc03cc9a8d71d19a0083ef230634",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/daughters-of-the-king-1": {
 			"ground": "d4d8d8c7eb49e7d0f8620ada171b2e6d837af7df04e650745d956484034eb28f",
@@ -39505,6 +39535,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/hosea": {
+			"ground": "54a87afd058644d41db725bcb857d78acd0ee85e1c4a0e038dff6c6a3a670086",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1c5998f54f1b066d0e61a9ef848a701ae40b1b0beb0a1cdb28e577febd2b4e3c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/how-to-bring-men-to-christ": {
 			"ground": "7f88ba212e672077e7bdd6647543499cbb6c3f36bc529a4309b9980856d5953a",
 			"style": "revival",
@@ -39670,6 +39715,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/joel": {
+			"ground": "03f6bcfb9a11cddbaabd2718ae61704f7d0daa52d50901c83c2cba6bb26619de",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "56e5f66568691ed8003119020bad14bf8682cff3957f0542454ffcecf7fcc25d",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/john-hyde-a-life-children": {
 			"ground": "bda9d5a04992546f217aac79f5c5aa3b050e7909744ab5efc9a7f9d6767c7535",
 			"style": "young",
@@ -39702,6 +39762,21 @@
 				315,
 				485
 			]
+		},
+		"ko/jonah": {
+			"ground": "0968cf4f3ca6843ce95000961307e4514535d66d9cc184f0ecac818a1c84f531",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "13e837a14427e860739ce8488833ed05451b69724ed6b717fa84640e99538aca",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/joshua": {
 			"ground": "a3cd4f8adead86af3b709183f84d28fc8d4e20bc5fd101e7e49457296e2ef908",
@@ -40252,6 +40327,21 @@
 				457
 			]
 		},
+		"ko/micah": {
+			"ground": "b98dc22226d8d99ff5bb2e8a3aad39913413e95496cf6a66ed7a576322f6a30a",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/ministry-of-intercession": {
 			"ground": "0abc17a9d3a2886f6c4b18da5b991ba112fbb87f9329c1ab017d6a54b2f62c58",
 			"style": "devotional",
@@ -40301,6 +40391,21 @@
 				546
 			]
 		},
+		"ko/nahum": {
+			"ground": "98b8dda73f9cffea2ed156c5b37ef42613ba46a081f57012a9ec33d2ad39daa9",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "310cab86ce1226d166152b27305872233c53506e90f75483ebebfe66926f8267",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/necessity-of-prayer": {
 			"ground": "e2e483df20c1ec60094095ebb48eee24ca8c2c68c320fcd76ce6cda04e342e48",
 			"style": "devotional",
@@ -40337,6 +40442,21 @@
 			"volume": null,
 			"script": "korean",
 			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ko/obadiah": {
+			"ground": "a5184350272d2b3d19541d3351c606c5f94c0af44baa4042ddb529a9cbb17354",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "376775431626d9e3ec8c4d454538b79e5a995da6040a666a4abb516fdd26a740",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
