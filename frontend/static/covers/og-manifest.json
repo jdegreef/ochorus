@@ -37955,6 +37955,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/1-samuel": {
+			"ground": "66ff45d0e6f0ca1020d6720b1ab1a8f0901e9358637cf3188b9e0db0294a2cb5",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a4b23e181e32dc7f48bfd06c40bb863af3bc075ab540ae61ad77188fcb569430",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/1-thessalonians": {
 			"ground": "0ceada2e412ecfd81a7bc8f035ab1b546fb3f0f76a2699fceb12a360214e927f",
 			"style": "devotional",
@@ -38788,6 +38803,21 @@
 				485
 			]
 		},
+		"ko/deuteronomy": {
+			"ground": "080e842ac019f4f63f19053f1e0de21345a0b47fa43935672ad7b360836aaafc",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "ae6884701a98e1ae6c8efccf717d453f0c2425b7f6757e2dd9ea25e2e6cbb60c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/devoted-to-prayer": {
 			"ground": "06d13c2125cc71fe6fc18bb1c5de2ee67b52a635be65280e3e582f071eed0a4b",
 			"style": "originals",
@@ -38994,6 +39024,21 @@
 				178,
 				488
 			]
+		},
+		"ko/exodus": {
+			"ground": "6480617973427c06dbcdaf70121fa59c6df0e3def7698118f5f58d21ce51454c",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "f9729acf8e415f3604828fd4a656c1c7aa55b15bedcd17184115075faa4a1e91",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/faithful-with-little": {
 			"ground": "730d1145e252900c5c1b32b9872bec83dccc442df47a84c12486140dd08b031b",
@@ -39478,8 +39523,38 @@
 				485
 			]
 		},
+		"ko/joshua": {
+			"ground": "a3cd4f8adead86af3b709183f84d28fc8d4e20bc5fd101e7e49457296e2ef908",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "963ff2ff96947c46a6a4f861a55cf01c49fb6270ca0ed751402c5aa1628e74ba",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/jude": {
 			"ground": "2ad9ee452c33bec89efa5d617e632e2422e0928d00849ce950fde20fa811b9de",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "cbea59d01222732f46252bfc57fde81580311f4263e32ea6ac8983652b225df6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ko/judges": {
+			"ground": "ec2d870e8f1773701a3c579a396789715180d9f3940657980e061a1ecfe8ff50",
 			"style": "devotional",
 			"volume": null,
 			"script": "korean",
@@ -39730,6 +39805,21 @@
 				173,
 				409
 			]
+		},
+		"ko/leviticus": {
+			"ground": "fcb543d6f285b4001275a15090ab9649deeaa89c794c89bd3a1b7411427de017",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "ba00e47e418ff2313b93951ca5c15c0c1e90fc03cc9a8d71d19a0083ef230634",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/life-experience-gospel-labours": {
 			"ground": "d32a3d1f5dd30bd27dfbb54b28a15c4f5bbfd5d8a368d80111849c08cc3e1133",
@@ -40030,6 +40120,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"ko/numbers": {
+			"ground": "fd9d00b6874f046b16ee7f443bf16a18cd28334147525b3f7115440ada5d96c3",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/on-loving-god": {
 			"ground": "c9715f81e24711e1649c287638cd3e85df19d5444c70c50f791735bc90a7aa7c",
@@ -40769,6 +40874,21 @@
 				247,
 				547
 			]
+		},
+		"ko/ruth": {
+			"ground": "44ae1676668b9095e3e69b645f77cb2031c71b41a1f45dd40f062a7037179aae",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1b21c99e012057f70e1391dbd5e9a6d37336008c488d6d122adc957eff5ba3ca",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/samuel-ajayi-crowther-a-life-children": {
 			"ground": "f369c5456acdd737a7c9defc487d2af6042aee01fcd4aa5980126cfcb6843a65",
