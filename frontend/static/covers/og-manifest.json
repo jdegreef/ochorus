@@ -32664,6 +32664,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ja/1-peter": {
+			"ground": "bfa87f348b53bbdb77da987540465f7f969c1b7674ebc0ad4a4f601b8c050088",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "8b06f8a05d640e5af8776c86c16b86121d99564576e7e5bf4df8c323cb91392a",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/1-thessalonians": {
 			"ground": "a6d2740c9011292c9fde2b62459a039108facb6f561497d12aa6bc4db7f15a60",
 			"style": "devotional",
