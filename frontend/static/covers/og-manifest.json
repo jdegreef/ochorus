@@ -34657,6 +34657,21 @@
 				512
 			]
 		},
+		"ja/nahum": {
+			"ground": "9a4956b955857f1b50b2da19a52768c364365672a92a399d58ca8779369785bc",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d3b2924dbc9dcf4718475f82da7cd969941ff61b61d277a76540874535f61a4f",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/necessity-of-prayer": {
 			"ground": "5bbcdbc53c5e2357b57aa02e7b1e0e1f007a5a470386c965ffe9802b00351566",
 			"style": "devotional",
