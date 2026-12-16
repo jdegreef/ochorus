@@ -40614,6 +40614,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/proverbs": {
+			"ground": "afe16f35731d00989363d6fcf247687daacdb417e542935b38f849b69d6e5c9c",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "469160483327b377db6ae8f6ae39613bb1ad7c505a41e98a78c628149de11bfe",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/psalms": {
 			"ground": "c4bbbe9b517b2162fb4160bdc7587d224037aa3a270d4fb8cb7e70e43bf7c86e",
 			"style": "devotional",
