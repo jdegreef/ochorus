@@ -24888,6 +24888,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"hi/2-chronicles": {
+			"ground": "7a1d7d8c92aace8520ea92fe7dad51f44c20d82f16968470c6a41328c7c52b6e",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/2-corinthians": {
 			"ground": "d0f80d4420fb994f4141718a2aded6348d0780b2a9fc688d0443dacb1718f7d8",
 			"style": "devotional",
