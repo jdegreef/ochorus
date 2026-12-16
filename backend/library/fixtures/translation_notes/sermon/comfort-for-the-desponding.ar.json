@@ -3,189 +3,319 @@
  "slug": "comfort-for-the-desponding",
  "language": "ar",
  "job_issue": 11066,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
  "references": [
   {
    "reference": "Job 29:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 0
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "2 Timothy 1:12",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 4
-  },
-  {
-   "reference": "Job 19:25",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 4
-  },
-  {
-   "reference": "Genesis 22:14",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 24
-  },
-  {
-   "reference": "Matthew 16:23",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 42
-  },
-  {
-   "reference": "2 Peter 3:1",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 47
-  },
-  {
-   "reference": "Lamentations 3:15",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 48
-  },
-  {
-   "reference": "Jonah 2:2",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 50
-  },
-  {
-   "reference": "Joel 2:31",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 55
-  },
-  {
-   "reference": "Matthew 25:29",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 57
-  },
-  {
-   "reference": "1 Timothy 1:15",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 58
-  },
-  {
-   "reference": "John 6:37",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 58
-  },
-  {
-   "reference": "Revelation 22:17",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text",
-   "block_index": 58
-  },
-  {
-   "reference": "Psalm 23:2",
+   "reference": "Psalms 23:2",
    "status": "self_rendered",
-   "block_index": 1
+   "block_index": 1,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
-   "reference": "Psalm 107:4-6",
+   "reference": "Psalms 107:4-6",
    "status": "self_rendered",
-   "block_index": 1
+   "block_index": 1,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Proverbs 3:17",
    "status": "self_rendered",
-   "block_index": 1
+   "block_index": 1,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
-   "reference": "Psalm 66:12",
+   "reference": "Psalms 66:12",
    "status": "self_rendered",
-   "block_index": 1
+   "block_index": 1,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Peter 3:15",
    "status": "self_rendered",
-   "block_index": 4
+   "block_index": 4,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
-   "reference": "Psalm 57:1",
+   "reference": "2 Timothy 1:12",
+   "status": "mined",
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 19:25",
+   "status": "mined",
+   "block_index": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalms 57:1",
    "status": "self_rendered",
-   "block_index": 12
+   "block_index": 12,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Acts 27:20",
    "status": "self_rendered",
-   "block_index": 12
+   "block_index": 12,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 22:14",
+   "status": "mined",
+   "block_index": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Job 29:3",
    "status": "self_rendered",
-   "block_index": 40
+   "block_index": 40,
+   "why": "Spurgeon recites 'when the candle of the Lord shone round about me' after the refrain; OWB has 'حين كان سراجه يضيء فوق رأسي', which needs Job's antecedent, so the allusion stays as the translator's prose."
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 16:23",
+   "status": "mined",
+   "block_index": 42,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 43,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 45,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Proverbs 14:4",
    "status": "self_rendered",
-   "block_index": 45
+   "block_index": 45,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Habakkuk 2:11",
    "status": "self_rendered",
-   "block_index": 45
+   "block_index": 45,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
-   "reference": "Psalm 46:4",
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 46,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalms 46:4",
    "status": "self_rendered",
-   "block_index": 46
+   "block_index": 46,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 47,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Peter 3:1",
+   "status": "mined",
+   "block_index": 47,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Lamentations 3:15",
+   "status": "mined",
+   "block_index": 48,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 48,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Jeremiah 2:13",
    "status": "self_rendered",
-   "block_index": 48
+   "block_index": 48,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Exodus 15:23",
    "status": "self_rendered",
-   "block_index": 48
+   "block_index": 48,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 49,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Jonah 2:2",
+   "status": "mined",
+   "block_index": 50,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Joel 2:31",
+   "status": "mined",
+   "block_index": 55,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 55,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 23:27",
    "status": "self_rendered",
-   "block_index": 55
+   "block_index": 55,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "Matthew 23:25",
    "status": "self_rendered",
-   "block_index": 55
+   "block_index": 55,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "1 Corinthians 3:12",
    "status": "self_rendered",
-   "block_index": 55
+   "block_index": 55,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
    "reference": "2 Timothy 1:12b",
    "status": "self_rendered",
-   "block_index": 57
+   "block_index": 57,
+   "why": "Re-personed: OWB has 'أعرف من هو الذي آمنت به'; Spurgeon says 'we know whom we have believed', so 'نعرف من هو الذي آمنّا به'."
+  },
+  {
+   "reference": "Matthew 25:29",
+   "status": "mined",
+   "block_index": 57,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "3 John 1:2",
    "status": "self_rendered",
-   "block_index": 57
+   "block_index": 57,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   },
   {
-   "reference": "Psalm 1:3",
+   "reference": "Psalms 1:3",
    "status": "self_rendered",
-   "block_index": 57
+   "block_index": 57,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
+  },
+  {
+   "reference": "Job 29:2",
+   "status": "mined",
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Timothy 1:15",
+   "status": "mined",
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Timothy 1:15",
+   "status": "self_rendered",
+   "block_index": 58,
+   "why": "The hearer's own echo of the verse ('Jesus came into the world to save sinners … he came to save me') and Spurgeon's 'worthy of ALL acceptation' argument, now built on OWB's 'يستحقّ القبول التامّ'."
+  },
+  {
+   "reference": "John 6:37",
+   "status": "mined",
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Revelation 22:17a",
    "status": "self_rendered",
-   "block_index": 58
+   "block_index": 58,
+   "why": "Spurgeon's summary 'Whosoever will, let him come'; OWB has 'ومن كان عطشان فليأتِ؛ ومن أراد فليأخذ', so 'من أراد فليأتِ' joins the two."
+  },
+  {
+   "reference": "Revelation 22:17",
+   "status": "mined",
+   "block_index": 58,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Corinthians 5:17",
    "status": "self_rendered",
-   "block_index": 58
+   "block_index": 58,
+   "why": "Allusion woven into Spurgeon's prose without quote marks; left as the translator's wording."
   }
  ]
 }
