@@ -33155,6 +33155,21 @@
 				499
 			]
 		},
+		"ja/colossians": {
+			"ground": "ccc19b277b7e54621de7eb12fec66c7d8dfed76d16488d481e817db1d1809e58",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1af0c62249878b9b2d99480e22e57c6bf139aa7183e29e19b62554a9246f909e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/confessions": {
 			"ground": "786a19c6eece349268e7321ae6fbc3a5f3257d32bb4272b3016abb4937fd1fac",
 			"style": "inscriptional",
