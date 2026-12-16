@@ -41168,6 +41168,21 @@
 				389
 			]
 		},
+		"ko/song-of-songs": {
+			"ground": "5b81187dc0523b85291d564228b3a22884ab3c3e8a3522c7dcb88ea52fb25c7b",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1c5998f54f1b066d0e61a9ef848a701ae40b1b0beb0a1cdb28e577febd2b4e3c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/spurgeon-on-prayer": {
 			"ground": "4ae8087f3706fadeb19b228ed7930204d75877bff3efa91c45ccab5691ef3874",
 			"style": "revival",
