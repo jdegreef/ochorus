@@ -1,0 +1,166 @@
+{
+ "kind": "sermon",
+ "slug": "the-immutability-of-god",
+ "language": "tl",
+ "job_issue": 12395,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Malachi 3:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "OWB-tl reads \"mga inapo ni Jacob\" (descendants) and \"nalipol\" where KJV has \"sons of Jacob\" and \"consumed\"; OWB followed, and Spurgeon's whole exposition of \"the sons of Jacob\" and \"consumed\" uses those same words. His own retranslation \"I am Jehovah\" is kept in his words"
+  },
+  {
+   "reference": "Job 8:9",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "OWB's clause, without its opening \"Sapagkat\" and capitalised as Spurgeon's exclamation"
+  },
+  {
+   "reference": "Job 11:12",
+   "status": "self_rendered",
+   "block_index": 1
+  },
+  {
+   "reference": "James 1:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 7
+  },
+  {
+   "reference": "Hebrews 6:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "2 Corinthians 1:19-20",
+   "status": "self_rendered",
+   "block_index": 14
+  },
+  {
+   "reference": "1 Corinthians 3:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15,
+   "why": "OWB-tl \"hahatulang may sala\" (shall be condemned) where KJV has \"shall be damned\"; OWB followed, and Spurgeon's repeated \"SHALL BE DAMNED\" echoes it"
+  },
+  {
+   "reference": "1 Peter 2:8",
+   "status": "self_rendered",
+   "block_index": 15
+  },
+  {
+   "reference": "Luke 16:28",
+   "status": "self_rendered",
+   "block_index": 15
+  },
+  {
+   "reference": "Hebrews 10:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "Romans 8:30",
+   "status": "self_rendered",
+   "block_index": 24
+  },
+  {
+   "reference": "Numbers 23:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 28,
+   "why": "OWB's wording of the verse Spurgeon quotes (KJV \"Hath he said, and shall he not do it?\")"
+  },
+  {
+   "reference": "Zephaniah 2:4",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Spurgeon's free conflation of prophecies against Philistia"
+  },
+  {
+   "reference": "Jeremiah 49:17",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Spurgeon's paraphrase"
+  },
+  {
+   "reference": "Isaiah 38:1",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Spurgeon's retelling"
+  },
+  {
+   "reference": "Romans 9:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 30
+  },
+  {
+   "reference": "Romans 9:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 30
+  },
+  {
+   "reference": "Romans 9:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 30
+  },
+  {
+   "reference": "Revelation 22:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36
+  },
+  {
+   "reference": "Exodus 33:11",
+   "status": "self_rendered",
+   "block_index": 38
+  },
+  {
+   "reference": "Genesis 42:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 39
+  },
+  {
+   "reference": "Lamentations 3:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 39
+  },
+  {
+   "reference": "Isaiah 53:3",
+   "status": "self_rendered",
+   "block_index": 39
+  },
+  {
+   "reference": "Ecclesiastes 3:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 41
+  },
+  {
+   "reference": "John 3:18",
+   "status": "self_rendered",
+   "block_index": 42
+  },
+  {
+   "reference": "Isaiah 25:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 43
+  }
+ ]
+}
