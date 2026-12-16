@@ -108,7 +108,10 @@ export interface AdminTrendLanguage {
 	code: string;
 	name: string;
 	is_live: boolean;
-	level1: { done: number; total: number };
+	/** Progress on the language's current level (the first it hasn't finished).
+	 *  Absent from an API from before levels, which sends `level1` instead. */
+	level?: AdminLevelProgress;
+	level1?: { done: number; total: number };
 	/** Daily health scores, oldest first (the Language health page's snapshots). */
 	health: { date: string; health: number }[];
 }
@@ -606,9 +609,10 @@ export interface AdminLanguageHealth {
 	/** Readers whose site language this is, reading a work it has no edition
 	 *  of (admin_views/demand.py). Shown beside the score, not part of it. */
 	reading_elsewhere: number;
-	/** Progress on the named Level 1 content targets (library/content_targets.py).
-	 *  Null for the source language; absent from an API before targets existed. */
-	level1?: { done: number; total: number } | null;
+	/** Progress on the language's current level of the named content targets
+	 *  (library/content_targets.py): the first level it hasn't finished. Null for
+	 *  the source language; absent from an API before targets existed. */
+	level?: AdminLevelProgress | null;
 }
 
 export const getAdminLanguageHealth = () =>
@@ -863,13 +867,30 @@ export interface AdminTargetKind {
 
 export interface AdminLanguageTargets {
 	language: string;
+	/** The level shown: the one asked for, else the language's current level. */
 	level: { number: number; name: string };
+	/** Every level, lowest first, for the switcher. */
+	levels: { number: number; name: string }[];
 	kinds: AdminTargetKind[];
 	topics: { target: number; done: number } | null;
+	/** The language's Open Word Bible books on the shelf; null below Level 2.
+	 *  Built from the OWB, never translated, so nothing here is queueable. */
+	bible: { target: number; done: number } | null;
 }
 
-export const getAdminLanguageTargets = (code: string) =>
-	apiFetch<AdminLanguageTargets>(`/api/admin/languages/${encodeURIComponent(code)}/targets/`);
+/** One language against one level, as the health page and dashboard show it. */
+export interface AdminLevelProgress {
+	number: number;
+	name: string;
+	done: number;
+	total: number;
+}
+
+/** `level` omitted: the language's current level (the first it hasn't finished). */
+export const getAdminLanguageTargets = (code: string, level?: number) =>
+	apiFetch<AdminLanguageTargets>(
+		`/api/admin/languages/${encodeURIComponent(code)}/targets/${level ? `?level=${level}` : ''}`
+	);
 
 // Adding a language. The row IS the language: the translate_* commands read
 // their Bible and glossary from it, so creating one here is what makes the

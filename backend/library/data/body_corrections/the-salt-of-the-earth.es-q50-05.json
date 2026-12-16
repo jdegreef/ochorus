@@ -1,0 +1,33 @@
+{
+ "why": "Transcription slips in Lloyd-Jones's The Salt of the Earth found while translating it to Spanish (job #11303): a stray full stop splitting \"many Christian people\", an OCR'd \"Me\" for \"life\" (\"the whole life of that town\"), a hyphen for the closing dash around \"for that is the emphasis of the text\", two sentences opening on a lower-case \"just\", a parenthesis for the opening quote of 'saints', and a stray comma in \"all this talk\".",
+ "replacements": [
+  [
+   "there are many. Christian people in the world today",
+   "there are many Christian people in the world today"
+  ],
+  [
+   "the whole Me of that town was affected",
+   "the whole life of that town was affected"
+  ],
+  [
+   "the emphasis of the text-\"are the salt",
+   "the emphasis of the text—\"are the salt"
+  ],
+  [
+   "pollution. just by being a Christian man",
+   "pollution. Just by being a Christian man"
+  ],
+  [
+   "cellular infiltration. just a little salt",
+   "cellular infiltration. Just a little salt"
+  ],
+  [
+   "by being (saints' in the way",
+   "by being 'saints' in the way"
+  ],
+  [
+   "We have had all this, talk about",
+   "We have had all this talk about"
+  ]
+ ]
+}

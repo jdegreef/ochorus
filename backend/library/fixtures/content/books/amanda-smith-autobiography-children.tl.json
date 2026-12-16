@@ -1,0 +1,384 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "amanda-berry-smith"
+  ],
+  "slug": "amanda-smith-autobiography-children",
+  "language": "tl",
+  "title": "Ang Kuwento ni Amanda Smith (Para sa mga Bata)",
+  "subtitle": "",
+  "description": "Kilalanin si Amanda Berry Smith, na isinilang bilang alipin sa Maryland noong unang-unang panahon, at lumaking nagtitiwala sa Diyos para sa lahat ng bagay — kahit sa isang pares ng sapatos. Sa sarili niyang mga totoong kuwento, na marahang muling isinalaysay para sa mga bata, isang matapang na ama ang tumubos upang lumaya ang kaniyang pamilya, isang lalaking nagtatago ang iningatang ligtas, at isang labandera ang nagdala ng mabuting balita tungkol kay Jesus hanggang sa Inglatera, India, at Aprika.",
+  "qa": [
+   {
+    "question": "Sino si Amanda Berry Smith?",
+    "answer": "Siya ay isang babaeng Itim, na isinilang bilang alipin sa Maryland noong mga taóng 1837, at lumaki upang maging isang kilalang mangangaral na naglalakbay. Ipinagkatiwala niya sa Diyos ang lahat ng bagay at ikinuwento niya sa mga tao ang tungkol kay Jesus sa Amerika, Inglatera, India, at Aprika."
+   },
+   {
+    "question": "Talaga bang isinilang na alipin si Amanda?",
+    "answer": "Oo, totoo iyon. Ngunit ang kaniyang ama, si Samuel Berry, ay nagtrabaho gabi-gabi upang kumita ng pera at bilhin ang kalayaan — una ang sarili niya, at pagkatapos ay ang sa kaniyang asawa at mga anak. Napakaliit pa ni Amanda nang tubusin siya ng kaniyang ama upang lumaya."
+   },
+   {
+    "question": "Ano ang trabaho ni Amanda bago siya naging mangangaral?",
+    "answer": "Sa loob ng maraming taon ay naging labandera siya. Nakatayo siya sa harap ng kaniyang batya, kinukuskos ang mga damit ng ibang tao, minsan ay buong magdamag, upang kumita ng pera at alagaan ang kaniyang pamilya."
+   },
+   {
+    "question": "Gawa-gawa lamang ba ang mga himala sa mga kuwentong ito?",
+    "answer": "Hindi. Ang bawat kuwento ay nagmula sa aklat na isinulat ni Amanda tungkol sa sarili niyang buhay. Wala kaming idinagdag na kunwaring himala — ito ang mga totoong bagay na sinabi niyang ginawa ng Diyos para sa kaniya."
+   },
+   {
+    "question": "Bakit kinakausap ni Amanda ang Diyos tungkol sa maliliit na bagay, gaya ng sapatos?",
+    "answer": "Naniniwala si Amanda na mahalaga sa Diyos ang bawat bahagi ng kaniyang buhay, malaki man o maliit. Nang masira ang kaniyang sapatos, humingi lamang siya sa Diyos, at di-nagtagal ay iniabot sa kaniya ng isang kaibigan ang eksaktong halagang kailangan niya."
+   },
+   {
+    "question": "Masaya ba ang naging buhay ni Amanda?",
+    "answer": "Nakaranas siya ng dakilang kagalakan sa Diyos, ngunit nakaranas din siya ng malalim na kalungkutan. Namatay ang ilan sa kaniyang maliliit na anak noong napakabata pa nila, at madalas ay hindi mabait sa kaniya ang mga tao. Gayunman, lagi niyang sinasabi na inaaliw siya ng Diyos at hindi Siya kailanman nag-iwan sa kaniyang mag-isa."
+   },
+   {
+    "question": "Sino si Bob?",
+    "answer": "Si Bob ay isang maliit na batang lalaki sa Aprika na ipinakiusap ng kaniyang ama kay Amanda na palakihin at turuan tungkol sa Diyos. Mahina si Amanda at kakaunti ang kaniyang pera, ngunit nagtiwala siya sa Diyos at tinanggap si Bob bilang sarili niyang anak."
+   },
+   {
+    "question": "Ano ang matututuhan ng mga bata sa buhay ni Amanda?",
+    "answer": "Na mapagkakatiwalaan ang Diyos sa dilim gayundin sa liwanag, na ang katapatan at kabaitan ay higit na mahalaga kaysa sa pera, at na naririnig ng Diyos kahit ang pinakamaliit na panalangin."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Muling pagsasalaysay ng Ochorus para sa mga batang mambabasa ng talambuhay na isinulat ni Amanda Berry Smith, na nasa pampublikong domain. Sarili naming pagsasalaysay ito, malayang basahin at ibahagi. Ang mga sipi mula sa Kasulatan sa edisyong ito ay mula sa Open Word Bible (OWB), edisyong Balanced (pampublikong domain, CC0).",
+  "cover_url": "/covers/art/amanda-smith-autobiography-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 25,
+  "is_published": true,
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "tl"
+  ],
+  "order": 1,
+  "title": "Ang Araw na Tinubos Kami ni Tatay",
+  "body_html": "<blockquote><p><em>“Kalayaan ang layunin ni Cristo nang palayain Niya tayo. Kaya manindigan kayo…”</em> — Mga Taga-Galacia 5:1</p></blockquote> <p>Noong unang panahon, sa isang lugar na tinatawag na Maryland, isinilang ang isang batang babae na nagngangalang Amanda. Sa malulungkot na panahong iyon, hindi malaya ang mga pamilyang Itim na gaya ng kaniya. Maaari silang bilhin at ipagbili, gaya ng isang kabayo o isang sako ng butil, at pinagtatrabaho sila nang walang anumang bayad.</p> <p>Ngunit may kahanga-hangang ama si Amanda na nagngangalang Samuel Berry. Malakas siya, at matiyaga, at may isa siyang dakilang pangarap — ang gawing malaya ang buo niyang pamilya.</p> <p>Kaya nagtrabaho si Samuel. Buong araw siyang nagtatrabaho para sa babaeng nagmamay-ari sa kaniya. Pagkatapos, paglubog ng araw at habang natutulog ang ibang tao, nagtatrabaho pa siya. Gumagawa siya ng mga walis. Naghahabi siya ng mga banig mula sa balat ng mais. Nagsusunog siya ng apog. Sa panahon ng anihan ay naglalakad siya ng tatlo o apat na milya pagdilim upang magtrabaho sa bukid hanggang ala-una o alas-dos ng madaling-araw, saka natutulog nang isang oras lamang bago muling magsimula.</p> <p>Sentimo-sentimo, taon-taon, nag-ipon siya. Una ay binili niya ang sarili niyang kalayaan. Pagkatapos ay binili niya ang kaniyang asawa. Pagkatapos, isa-isa, binili niya ang kaniyang mga anak — hanggang sa wakas ay malaya na rin ang munting si Amanda.</p> <p>Napakaliit pa niya noon kaya hindi na niya naaalala na naging alipin siya. Ngunit sa buong buhay niya ay gustung-gusto niyang sabihin na pinalaya siya ng Diyos.</p> <p>Nakikita mo ba kung gaano kasipag nagtrabaho ang ama ni Amanda para sa mga taong mahal niya? Higit pa ang ginawa ng iyong Ama sa langit upang palayain ka — ibinigay Niya ang sarili Niyang Anak, si Jesus. Hindi mo ito pinagtrabahuhan; regalo Niya ito sa iyo.</p> <p>Mahal na Diyos, salamat po sa pagmamahal Mo sa akin nang lubos kaya gumawa Ka ng paraan upang palayain ako. Tulungan Mo po akong mahalin ang iba gaya ng pagmamahal ng ama ni Amanda sa kaniyang pamilya. Amen.</p>",
+  "study_questions": [
+   {
+    "question": "Ano ang ginagawa ng ama ni Amanda, si Samuel Berry, pagkatapos ng kaniyang mahabang araw ng trabaho?",
+    "answer": "Patuloy siyang nagtatrabaho sa gabi — gumagawa ng mga walis, naghahabi ng mga banig mula sa balat ng mais, nagsusunog ng apog, at naglalakad nang ilang milya upang magtrabaho sa bukid hanggang ala-una o alas-dos ng madaling-araw."
+   },
+   {
+    "question": "Bakit nag-ipon si Samuel ng pera nang sentimo-sentimo sa loob ng maraming taon?",
+    "answer": "Gusto niyang gawing malaya ang buo niyang pamilya. Una niyang binili ang sarili niyang kalayaan, pagkatapos ay ang kaniyang asawa, pagkatapos ay isa-isa ang kaniyang mga anak, hanggang sa malaya na rin si Amanda."
+   },
+   {
+    "question": "Nagsikap nang husto ang ama ni Amanda upang palayain ang kaniyang pamilya. Ano ang ginawa ng Diyos upang palayain ka?",
+    "answer": "Ang punto ng kabanata: ibinigay ng iyong Ama sa langit ang sarili Niyang Anak, si Jesus, upang palayain ka. Hindi mo ito pinagtrabahuhan; regalo Niya ito sa iyo."
+   }
+  ],
+  "word_count": 328
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "tl"
+  ],
+  "order": 2,
+  "title": "Ang mga Panalangin ni Lola sa Tabi ng Gatasan",
+  "body_html": "<blockquote><p><em>“Kapag nananalangin ang taong matuwid, kumikilos ang panalanging iyon, at malaki ang nagagawa nito.”</em> — Santiago 5:16</p></blockquote> <p>Bago mabili ng ama ni Amanda ang kaniyang pamilya, may kailangang magbago. At nagbago iyon dahil sa isang matandang babae na marunong manalangin — ang lola ni Amanda.</p> <p>Minamahal ni Lola ang Diyos nang buong puso. Paulit-ulit niyang hiniling sa Kaniya na magbukas Siya ng daan upang lumaya ang kaniyang mga apo. Kapag may dala siyang napakabigat na pasanin, palihim siyang lumalabas sa mga palumpong at, gaya ng sabi ni Amanda, basta “sinasabi kay Jesus” ang lahat ng tungkol dito.</p> <p>Isang araw, isang dalagang nagngangalang Miss Celie ang pumunta sa isang camp meeting para lamang manood. Ngunit doon ay narinig niya ang tungkol kay Jesus, at ibinigay niya sa Kaniya ang kaniyang puso. Hindi ito nagustuhan ng kaniyang pamilya kahit kaunti. Ginawa nila ang lahat upang baguhin ang kaniyang isip.</p> <p>Pagkatapos ay nagkasakit nang malubha si Miss Celie dahil sa lagnat. Habang naghihingalo siya, tinipon niya nang malapit ang kaniyang pamilya at hiniling na mangako sila ng isang bagay: na papayagan nilang bilhin ni Samuel ang kaniyang asawa at mga anak. Tatlong beses siyang nakiusap, at sa wakas ay nangako sila.</p> <p>Sa tuwing nagsasalita si Miss Celie, tumatakbo ang ina ni Amanda upang sabihin kay Lola, at sa tuwina ay nagmamadaling lumalabas si Lola upang magpasalamat sa Diyos. Sinasagot na ang kaniyang mahahabang taon ng pananalangin.</p> <p>Kapag ipinanalangin mo ang isang bagay at hindi agad dumating ang sagot, huwag kang susuko. Nanalangin ang lola ni Amanda nang maraming taon, at narinig ng Diyos ang bawat salita. Naririnig ka rin Niya.</p> <p>Mahal na Diyos, salamat po na hindi Ka napapagod sa pakikinig sa akin. Turuan Mo po akong patuloy na manalangin, kahit matagal dumating ang sagot. Amen.</p>",
+  "study_questions": [
+   {
+    "question": "Kapag may dala si Lola na napakabigat na pasanin, ano ang ginagawa niya?",
+    "answer": "Palihim siyang lumalabas sa mga palumpong at, gaya ng sabi ni Amanda, basta “sinasabi kay Jesus” ang lahat ng tungkol dito. Paulit-ulit siyang nanalangin na lumaya ang kaniyang mga apo."
+   },
+   {
+    "question": "Ano ang hiniling ni Miss Celie na ipangako ng kaniyang pamilya bago siya namatay?",
+    "answer": "Hiniling niyang payagan nilang bilhin ni Samuel ang kaniyang asawa at mga anak. Tatlong beses siyang nakiusap, at sa wakas ay nangako sila."
+   },
+   {
+    "question": "Naipanalangin mo na ba ang isang bagay na hindi agad nangyari? Ano ang maaari mong gawin habang naghihintay?",
+    "answer": "Ang punto ng kabanata: huwag kang susuko sa pananalangin. Nanalangin si Lola nang maraming taon, at narinig ng Diyos ang bawat salita — naririnig din Niya ang iyong anak."
+   }
+  ],
+  "word_count": 293
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "tl"
+  ],
+  "order": 3,
+  "title": "Ang Lalaking Itinago sa Kama",
+  "body_html": "<blockquote><p><em>“nang ako ay dayuhan ay pinatuloy ninyo ako sa inyong tahanan”</em> — Mateo 25:35</p></blockquote> <p>Nang lumaya na ang pamilya ni Amanda, tumira sila sa isang bukid sa Pennsylvania. Naging lihim na ligtas na lugar ang kanilang maliit na bahay. Kapag may mga taong tumatakas mula sa pagkaalipin, pagod at takot, lumalapit sila kay Samuel Berry, at tinutulungan niya silang maglakbay patungo sa kalayaan, madalas ay sa dilim ng gabi.</p> <p>Mapanganib na gawain ito, at may malulupit na lalaking mahigpit na nagbabantay sa bahay, umaasang may mahuhuli sila.</p> <p>Isang umaga, habang maaga pa, nasa labas ang ama ni Amanda at nagpapakain ng mga baboy. Pagtingala niya, nakita niya ang apat na lalaking nakasakay sa kabayo na papalapit sa bahay. Wala nang oras upang tumakbo papasok. Kaya tinawag niya ang kaniyang asawa, “Nanay, may nakikita akong apat na lalaking paparating; gawin mo ang lahat ng makakaya mo.”</p> <p>Mabilis at matapang ang ina ni Amanda. May isang lalaking nakatakas na nagtatago sa itaas. Sa isang iglap ay ibinaba niya ito at itinago sa loob ng kama, nakasiksik sa ilalim ng kutson. Pagkatapos ay inihiga niya sa ibabaw ang sarili niyang dalawang-taóng-gulang na anak na lalaki, natutulog.</p> <p>Hinalughog ng mga lalaki ang lahat ng lugar. Tumingin sila sa itaas at sa kusina. Sinilip pa nila ang natutulog na bata sa kama — ngunit hindi nila natagpuan ang lalaking nakatago sa ilalim. Umalis sila, at di-nagtagal ay ligtas nang naglalakbay ang lalaki patungong hilaga.</p> <p>Ginamit ng ina ni Amanda ang kaniyang tapang at talino upang ipagtanggol ang isang taong nangangailangan ng tulong. Kapag binigyan ka ng Diyos ng pagkakataong maging mabait sa isang taong may problema, maaari ka ring maging matapang at matulungin.</p> <p>Mahal na Diyos, gawin Mo po akong matapang at mabait gaya ng ina ni Amanda. Tulungan Mo po akong alagaan ang sinumang nangangailangan ng isang ligtas at magiliw na kaibigan. Amen.</p>",
+  "study_questions": [
+   {
+    "question": "Ano ang ginawa ng pamilya ni Amanda upang tulungan ang mga taong tumatakas mula sa pagkaalipin?",
+    "answer": "Ang kanilang bahay ay isang lihim na ligtas na lugar. Tinutulungan ni Samuel Berry ang mga pagod at takot na tao na maglakbay patungo sa kalayaan, madalas ay sa dilim ng gabi."
+   },
+   {
+    "question": "Nang dumating ang apat na lalaking nakasakay sa kabayo, paano iningatang ligtas ng ina ni Amanda ang nakatagong lalaki?",
+    "answer": "Itinago niya ito sa loob ng kama sa ilalim ng kutson at inihiga sa ibabaw ang kaniyang natutulog na dalawang-taóng-gulang na anak. Naghalughog ang mga lalaki ngunit hindi nila siya natagpuan."
+   },
+   {
+    "question": "May naiisip ka bang tao na maaaring nangangailangan ng isang mabait at matapang na kaibigan? Paano mo siya matutulungan?",
+    "answer": "Ang punto ng kabanata: ginamit ng ina ni Amanda ang tapang at talino upang ipagtanggol ang isang nangangailangan. Kapag binigyan tayo ng Diyos ng pagkakataong maging mabait sa isang taong may problema, maaari rin tayong maging matapang at matulungin."
+   }
+  ],
+  "word_count": 309
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "tl"
+  ],
+  "order": 4,
+  "title": "Pag-aaral Bumasa sa Tabi ng Bintana",
+  "body_html": "<blockquote><p><em>“Dito nagsisimula ang karunungan: kumuha ka ng karunungan.”</em> — Mga Kawikaan 4:7</p></blockquote> <p>Sabik na sabik si Amanda na pumasok sa paaralan. Ngunit noong bata pa siya, halos hindi pinapayagang matuto ang mga batang Itim. Malayo ang pinakamalapit na paaralan, at kahit doon ay pinaghihintay siya sa likuran habang tinuturuan muna ang lahat ng ibang bata. Sa buong buhay niya, mga tatlong buwan lamang nakapag-aral si Amanda sa paaralan.</p> <p>Isang napakalamig na umaga ng taglamig, nakiusap pa rin siyang lakarin ang dalawa’t kalahating milya patungo sa paaralan. Malalim ang niyebe, at nanigas siya sa lamig kaya hindi na siya makapagsalita nang sa wakas ay makarating siya sa pinto. Isang batang lalaki ang kinailangang magbukas nito para sa kaniya, at pinainit siya ng mababait na kamay sa loob.</p> <p>Ngunit hindi sumuko si Amanda sa pag-aaral. Nag-uuwi ng mga pahayagan ang kaniyang ama, at nagkaroon siya ng isang matalinong ideya. Ginupit niya ng gunting ang malalaking titik. Pagkatapos ay inihanay niya ang mga ito sa pasamano ng bintana at hiniling sa kaniyang ina na tulungan siyang pagdugtung-dugtungin ang mga titik upang maging mga salita.</p> <p>Kay laking tuwa ng kaniyang puso noong araw na nabasa niya ang kaniyang pinakaunang pangungusap: “The house, the tree, the dog, the cow.” Ipinagmalaki niya iyon nang husto! Tinipon niya ang ibang mga bata upang ipakita sa kanila na marunong na siyang bumasa.</p> <p>Gustong matuto ni Amanda, at nagsikap siya nang husto, kahit mahirap. Ang pagkatuto ay isang regalo mula sa Diyos. Kapag mahirap para sa iyo ang isang bagay, patuloy kang sumubok — kayang gumawa ng kahanga-hangang mga bagay ng isang pusong matiyaga.</p> <p>Mahal na Diyos, salamat po sa aking isip at sa mabubuting bagay na natututuhan ko. Tulungan Mo po akong huwag sumuko kapag parang mahirap ang pag-aaral. Amen.</p>",
+  "study_questions": [
+   {
+    "question": "Ano ang nangyari kay Amanda nang lakarin niya ang daan patungo sa paaralan noong napakalamig na umaga ng taglamig?",
+    "answer": "Nanigas siya sa lamig sa malalim na niyebe kaya hindi na siya makapagsalita nang makarating siya sa pinto. Isang batang lalaki ang nagbukas nito, at pinainit siya ng mababait na kamay."
+   },
+   {
+    "question": "Paano ginamit ni Amanda ang mga pahayagan ng kaniyang ama upang matutong bumasa?",
+    "answer": "Ginupit niya ang malalaking titik, inihanay ang mga ito sa pasamano ng bintana, at hiniling sa kaniyang ina na tulungan siyang pagdugtung-dugtungin ang mga ito upang maging mga salita."
+   },
+   {
+    "question": "Ano ang isang bagay na parang mahirap para sa iyo na matutuhan ngayon? Ano ang makatutulong sa iyo upang patuloy na sumubok?",
+    "answer": "Ang punto ng kabanata: ang pagkatuto ay isang regalo mula sa Diyos, at kapag mahirap ang isang bagay, patuloy na sumubok — kayang gumawa ng kahanga-hangang mga bagay ng isang pusong matiyaga."
+   }
+  ],
+  "word_count": 292
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "tl"
+  ],
+  "order": 5,
+  "title": "Pananalangin sa Silong",
+  "body_html": "<blockquote><p><em>“hinding-hindi ko itataboy ang sinumang lumalapit sa akin.”</em> — Juan 6:37</p></blockquote> <p>Nang lumaki si Amanda, higit sa lahat ay gusto niyang mapabilang sa Diyos. Ngunit may mapagmataas at matigas siyang kalooban, at sa mahabang panahon ay gusto niyang maligtas sa sarili niyang paraan, nang tahimik, nang walang anumang gulo.</p> <p>Nanalangin siya nang nanalangin. Sa kaniyang puso ay nadarama niyang hindi siya sapat na mabuti, at may isang tinig na patuloy na bumubulong sa kaniya, “Hindi ka pakikinggan ng Diyos.” Habang lalo siyang nagsisikap, lalo namang tila lumalayo ang Diyos.</p> <p>Sa wakas, isang hapon habang nagtatrabaho siya sa tahanan ng isang mabait na pamilyang Quaker, nakapagpasya si Amanda. Inihanda niya ang mesa, isinalang ang takure, at bumaba sa silong upang manalangin. “Kailangan kong maligtas ngayong hapon,” sabi niya, “o mananalangin ako hanggang sa maligtas ako.”</p> <p>Ibinuhos niya ang buong puso niya sa Diyos. At pagkatapos ay ipinanalangin niya ang pinakapayak na mga salita sa lahat: “O Panginoon, kung tutulungan Mo ako, maniniwala ako sa Iyo.” At sa mismong sandaling sinabi niyang magtitiwala siya sa Kaniya — nagtiwala nga siya.</p> <p>Bumaha sa kaniyang kaluluwa ang kagalakan na parang sikat ng araw. Gumulong palayo ang mabigat na pasanin. Tiningnan niya ang kaniyang mga kamay at nadama niyang bagong-bago siya sa kabuuan. Patakbo siyang umakyat sa hagdan ng silong, at nang maglaon ay tumingin siya sa malaking salamin, tiyak na pati ang kaniyang mukha ay iba na ang hitsura.</p> <p>Akala ni Amanda ay kailangan niyang gawing sapat na mabuti ang kaniyang sarili para sa Diyos. Ngunit tinatanggap ni Jesus ang sinumang basta lumalapit sa Kaniya at nagtitiwala sa Kaniya. Hindi mo kailangang maging sapat na mabuti muna. Kailangan mo lamang lumapit.</p> <p>Mahal na Jesus, salamat po na hindi Mo itinataboy ang sinuman. Narito po ako — lumalapit ako sa Iyo, at nagtitiwala ako sa Iyo. Amen.</p>",
+  "study_questions": [
+   {
+    "question": "Saan pumunta si Amanda upang manalangin noong hapong nakapagpasya siya?",
+    "answer": "Inihanda niya ang mesa, isinalang ang takure, at bumaba sa silong upang manalangin, na sinasabing mananalangin siya hanggang sa maligtas siya."
+   },
+   {
+    "question": "Anong mga payak na salita ang ipinanalangin ni Amanda, at ano ang nangyari nang gawin niya iyon?",
+    "answer": "Nanalangin siya, “O Panginoon, kung tutulungan Mo ako, maniniwala ako sa Iyo.” Sa sandaling nagtiwala siya sa Kaniya, bumaha sa kaniyang kaluluwa ang kagalakan at gumulong palayo ang kaniyang pasanin."
+   },
+   {
+    "question": "Sa palagay mo ba ay kailangan mong maging sapat na mabuti bago ka makalapit kay Jesus? Bakit o bakit hindi?",
+    "answer": "Ang punto ng kabanata: tinatanggap ni Jesus ang sinumang basta lumalapit sa Kaniya at nagtitiwala sa Kaniya. Hindi mo kailangang maging sapat na mabuti muna — kailangan mo lamang lumapit."
+   }
+  ],
+  "word_count": 302
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "tl"
+  ],
+  "order": 6,
+  "title": "Ang Pera sa Sahig ng Kusina",
+  "body_html": "<blockquote><p><em>“Ang tapat sa pinakamaliit na bagay ay tapat din sa malaki”</em> — Lucas 16:10</p></blockquote> <p>May nakababatang kapatid na babae si Amanda na nagngangalang Frances, at mahal na mahal siya ni Amanda. Upang palayain siya, kinailangang magbayad ni Amanda ng napakalaking halaga — higit pa sa mayroon siya. Kaya nangutang siya ng limampung dolyar, at ngayon ay may utang siya. Ikinabahala niya ito araw at gabi.</p> <p>Isang hapon, dumalaw sa pamilya ang isang mabait at mayamang lalaki na nagngangalang Mr. Robert. Pagkatapos ng hapunan ay naglaro siya sa kusina, at nang hindi niya namamalayan, nahulog niya sa sahig ang isang maliit na nakapilipit na papel. Mukha itong walang halaga.</p> <p>Nang maglaon, nang yumuko si Amanda upang pulutin ito, nanlaki ang kaniyang mga mata. Pera ito — tatlong daang dolyar! At walang ibang tao sa silid.</p> <p>Isang tusong kaisipan ang gumapang papasok: “Itago mo. Ngayon ay mababayaran mo na ang utang mo, at walang makaaalam kailanman.” Ngunit agad na sumagot si Amanda, “Hindi. Ayaw kong masangkot sa anumang gulo tungkol sa perang ito.”</p> <p>Nang umuwi si Mr. Robert at hinanap ito kung saan-saan, tahimik na dinukot ni Amanda ang kaniyang bulsa at iniabot sa kaniya ang bawat dolyar. Tuwang-tuwa siya at nagpasalamat nang husto kaya binigyan niya si Amanda ng limampung dolyar bilang pasasalamat — ang eksaktong halagang kailangan niya upang bayaran ang kaniyang utang!</p> <p>Ginawa ni Amanda ang tapat na bagay, kahit walang nakatingin at kahit talagang kailangan niya ang pera. Nakita iyon ng Diyos, at inalagaan siya ng Diyos. Kapag tapat ka sa maliliit na bagay, makapagtitiwala ka ring aalagaan ka Niya.</p> <p>Mahal na Diyos, tulungan Mo po akong maging tapat kahit mahirap, at kahit walang nakatingin. Salamat po na lagi akong makapagtitiwala sa Iyo. Amen.</p>",
+  "study_questions": [
+   {
+    "question": "Bakit may utang si Amanda na limampung dolyar?",
+    "answer": "Inutang niya ito upang makatulong sa pagbabayad ng perang kailangan upang palayain ang kaniyang nakababatang kapatid na si Frances, at ikinabahala niya ang utang araw at gabi."
+   },
+   {
+    "question": "Ano ang ginawa ni Amanda sa tatlong daang dolyar na natagpuan niya sa sahig ng kusina?",
+    "answer": "Tumanggi siyang itago ito at iniabot ang bawat dolyar pabalik kay Mr. Robert. Nagpasalamat siya nang husto kaya binigyan niya si Amanda ng limampung dolyar — eksaktong kailangan niya para sa kaniyang utang."
+   },
+   {
+    "question": "Mahirap bang maging tapat kapag walang nakatingin? Ano ang makatutulong sa iyo upang gawin ang tama?",
+    "answer": "Ang punto ng kabanata: naging tapat si Amanda kahit walang nakatingin at talagang kailangan niya ang pera. Nakita iyon ng Diyos, at inalagaan siya ng Diyos — makapagtitiwala rin tayo sa Kaniya."
+   }
+  ],
+  "word_count": 286
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "tl"
+  ],
+  "order": 7,
+  "title": "Pagtitiwala sa Diyos para sa Sanggol",
+  "body_html": "<blockquote><p><em>“Sa araw na sumapit ang takot, sa Iyo ako aasa.”</em> — Mga Awit 56:3</p></blockquote> <p>Isang umaga ng Linggo, gustung-gusto ni Amanda na pumunta at makinig sa isang mangangaral sa kabilang dulo ng lungsod. Pinaliguan niya ang kaniyang sanggol na si Will at marahang inihiga sa kaniyang duyan. Pagkatapos ay hiniling niya sa kaniyang nakatatandang anak na babae, si Mazie, na bantayan ito. “Kung umiyak siya,” sabi niya, “huwag mo siyang kargahin; iduyan mo lamang siya.”</p> <p>Umalis siya patungo sa simbahan. Ngunit habang nagsasalita ang mangangaral, isang nakatatakot na pakiramdam ang bumalot sa kaniya. Tiyak siyang naririnig niya ang kaniyang sanggol na tumitili sa malayo. May tinig na bumulong, “Nahulog ni Mazie ang bata! May masamang nangyari! Umuwi ka na ngayon din!”</p> <p>Kumabog ang puso ni Amanda. Muntik na siyang tumayo upang kumaripas pauwi. Ngunit pagkatapos ay naalala niya — sinabihan niya ang ibang tao na magtiwala sa Diyos. Hindi ba siya mismo makapagtitiwala sa Kaniya?</p> <p>“Magtitiwala ako sa Panginoon,” mahina niyang sabi, “kahit para sa aking sanggol.” Muling dumating ang nakatatakot na mga kaisipan, at muli siyang sumagot, “Sinabi kong magtitiwala ako sa Panginoon, at magtitiwala ako.” Kaya nanatili siya, at nakinig, at pinuspos ng Diyos ang kaniyang puso ng kahanga-hangang kapayapaan.</p> <p>Nang sa wakas ay nagmamadaling umuwi si Amanda at binuksan ang pinto, natagpuan niya ang munting si Will na mahimbing na natutulog sa kaniyang duyan. Ni hindi man lamang ito nagising. Ligtas na ligtas ito.</p> <p>Minsan ay napupuno ang ating isip ng nakatatakot na mga “paano kung.” Kapag natatakot ka, magagawa mo ang ginawa ni Amanda: ibigay sa Diyos ang alalahanin at magtiwala sa Kaniya. Mahal ka Niya, at lagi ka Niyang inaalagaan.</p> <p>Mahal na Diyos, kapag natatakot ako, tulungan Mo po akong alalahanin na malapit Ka. Ibinibigay ko po sa Iyo ang aking mga alalahanin, dahil alam kong inaalagaan Mo ako nang mabuti. Amen.</p>",
+  "study_questions": [
+   {
+    "question": "Habang nasa simbahan si Amanda, anong nakatatakot na mga kaisipan ang pumasok sa kaniyang isip?",
+    "answer": "Tiyak siyang naririnig niya ang kaniyang sanggol na tumitili, at may tinig na bumulong na nahulog ito ni Mazie at dapat siyang umuwi ngayon din."
+   },
+   {
+    "question": "Ano ang ipinasya ni Amanda na gawin sa halip na umuwi, at ano ang natagpuan niya nang maglaon?",
+    "answer": "Sinabi niya, “Magtitiwala ako sa Panginoon, kahit para sa aking sanggol,” at nanatili siya. Pag-uwi niya, mahimbing na natutulog ang munting si Will, ligtas na ligtas."
+   },
+   {
+    "question": "Anong mga “paano kung” ang minsan ay nagpapatakot sa iyo? Ano ang maaari mong gawin sa mga alalahaning iyon?",
+    "answer": "Ang punto ng kabanata: kapag natatakot ka, ibigay sa Diyos ang alalahanin at magtiwala sa Kaniya, gaya ng ginawa ni Amanda. Mahal ka Niya at lagi ka Niyang inaalagaan."
+   }
+  ],
+  "word_count": 307
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "tl"
+  ],
+  "order": 8,
+  "title": "Ang Sapatos na Ipinanalangin Niya",
+  "body_html": "<blockquote><p><em>“anuman ang hingin ninyo sa panalangin, sumampalataya kayong tinanggap na ninyo iyon, at mapapasainyo iyon.”</em> — Marcos 11:24</p></blockquote> <p>Isang araw ay natiyak ni Amanda na gusto ng Diyos na pumunta siya at ikuwento sa mga tao ang tungkol kay Jesus sa isang bayang tinatawag na Salem. Malayo iyon, at wala siyang kakilala kahit isang tao roon. Ngunit nagtiwala siya sa Diyos, at nagsimula siyang maghanda sa pag-alis.</p> <p>Iisa lamang ang problema. Butas-butas na ang kaniyang sapatos — may mga butas sa suwelas. Kung mababasa ang kaniyang mga paa sa paglalakbay, alam niyang magkakasakit siya.</p> <p>Walang pera si Amanda para sa bagong sapatos. Kaya ginawa niya ang lagi niyang ginagawa: sinabi niya ito sa Diyos. “Panginoon,” panalangin niya, “kung kalooban Mo, pakibigyan Mo po ako ng perang pambili ng sapatos.” At naniwala siyang ibibigay Niya ito.</p> <p>Makalipas ang ilang araw, sa isang pagtitipon, isang mabait na matandang lalaki na tinatawag na Father Brummell ang nakipagkamay sa kaniya habang nagpapaalam. Habang ginagawa niya iyon, tahimik siyang nagdiin ng isang bagay sa palad ni Amanda. Nagpasalamat si Amanda at isinilid ito sa kaniyang bulsa nang hindi tinitingnan.</p> <p>Nang gabing iyon sa tabi ng apoy, naalala niya ito. Inilabas niya ito at binilang — isa, dalawa, tatlo, apat, limang dolyar! Eksaktong sapat iyon para sa isang bagong pares ng sapatos. Tuwang-tuwa siya kaya halos hindi siya makatulog. Sinagot ng Diyos ang kaniyang panalangin.</p> <p>Hindi kailanman masyadong abala ang Diyos para sa maliliit na bagay sa iyong buhay. Anuman ang talagang kailangan mo, maaari mo itong sabihin sa Kaniya at magtiwalang tutulong Siya — kahit sa isang bagay na kasing-karaniwan ng isang pares ng sapatos.</p> <p>Mahal na Diyos, salamat po na mahalaga sa Iyo ang maliliit na bagay na kailangan ko. Tulungan Mo po akong dalhin sa Iyo ang lahat ng bagay at magtiwala sa Iyo para sa sagot. Amen.</p>",
+  "study_questions": [
+   {
+    "question": "Bakit kailangan ni Amanda ng bagong sapatos bago pumunta sa Salem?",
+    "answer": "May mga butas na ang suwelas ng kaniyang sapatos, at alam niyang kung mababasa ang kaniyang mga paa sa paglalakbay ay magkakasakit siya."
+   },
+   {
+    "question": "Paano sinagot ng Diyos ang panalangin ni Amanda para sa sapatos?",
+    "answer": "Sa isang pagtitipon, nagdiin si Father Brummell ng isang bagay sa kaniyang kamay. Nang gabing iyon ay binilang niya ito: limang dolyar, eksaktong sapat para sa isang bagong pares ng sapatos."
+   },
+   {
+    "question": "May maliit bang bagay na kailangan mo? Sa palagay mo ba ay mahalaga ito sa Diyos?",
+    "answer": "Ang punto ng kabanata: hindi kailanman masyadong abala ang Diyos para sa maliliit na bagay. Anuman ang talagang kailangan natin, maaari natin itong sabihin sa Kaniya at magtiwalang tutulong Siya — kahit sa isang pares ng sapatos."
+   }
+  ],
+  "word_count": 305
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "tl"
+  ],
+  "order": 9,
+  "title": "Takot sa Malalim na Tubig",
+  "body_html": "<blockquote><p><em>“Kapag tumawid ka sa mga tubig, ako ay nasa tabi mo”</em> — Isaias 43:2</p></blockquote> <p>Sa panahong ito, kilala na ng lahat si Amanda bilang isang babaeng nagsasabi sa iba na magtiwala sa Diyos, anuman ang mangyari. Pagkatapos, isang araw, sinabi ng ilang kaibigan, “Amanda, naniniwala kaming gusto ng Diyos na maglayag ka sa malawak na karagatan patungong Inglatera, upang ikuwento sa mga tao roon ang tungkol kay Jesus.”</p> <p>Ngunit may lihim sa puso ni Amanda. Takot siya sa malalim at malawak na dagat. Patuloy siyang nagdadahilan. Sumulat pa siya ng liham na nagsasabing hindi siya pupunta.</p> <p>Nang gabing iyon, isang mabigat na kalungkutan ang dumating sa kaniya, at hindi niya maunawaan kung bakit. Lumuhod siya at nagsabi, “Panginoon, hindi ako matutulog hangga’t hindi ko nalalaman kung ano ang mali sa akin.”</p> <p>At marahang ipinakita sa kaniya ng Diyos ang katotohanan. Para bang may tinig na nagsabi, “Naglilibot ka at sinasabihan ang ibang tao na magtiwala sa Panginoon sa dilim. Ngunit sinasabihan mo silang gawin ang hindi mo gagawin mismo. Natatakot kang magtiwala sa Akin at tumawid sa karagatan.”</p> <p>Nahiya si Amanda. “Panginoon, iyan nga ang totoo,” sabi niya. “Patawarin Mo ako, at bigyan Mo ako ng isa pang pagkakataon, at pupunta ako.” At ginawa nga niya — naglayag siya sa buong dagat hanggang Inglatera, at sumama sa kaniya ang Diyos sa buong paglalakbay.</p> <p>Madaling sabihan ang iba na maging matapang. Mas mahirap ang maging matapang ka mismo! Kapag hiniling ng Diyos na magtiwala ka sa Kaniya sa isang nakatatakot na bagay, alalahanin mong kasama mo Siya sa pagtawid sa malalim na tubig.</p> <p>Mahal na Diyos, kapag natatakot ako sa isang malaking bagay, tulungan Mo po akong magtiwala sa Iyo para sa aking sarili. Salamat po na lagi Kang nasa tabi ko. Amen.</p>",
+  "study_questions": [
+   {
+    "question": "Nang sabihin ng mga kaibigan ni Amanda na gusto ng Diyos na pumunta siya sa Inglatera, ano ang kaniyang lihim na takot?",
+    "answer": "Takot siya sa malalim at malawak na dagat. Patuloy siyang nagdadahilan at sumulat pa ng liham na nagsasabing hindi siya pupunta."
+   },
+   {
+    "question": "Ano ang marahang ipinakita ng Diyos kay Amanda nang lumuhod siya upang manalangin nang gabing iyon?",
+    "answer": "Na sinasabihan niya ang ibang tao na magtiwala sa Panginoon sa dilim ngunit hindi niya ito gagawin mismo — natatakot siyang magtiwala sa Kaniya at tumawid sa karagatan."
+   },
+   {
+    "question": "Nasabihan mo na ba ang iba na maging matapang tungkol sa isang bagay na kinatatakutan mo rin? Ano ang makatutulong sa iyo upang maging matapang?",
+    "answer": "Ang punto ng kabanata: mas madaling sabihan ang iba na maging matapang kaysa maging matapang ka mismo. Kapag hiniling ng Diyos na magtiwala ka sa Kaniya sa isang nakatatakot na bagay, kasama mo Siya sa pagtawid sa malalim na tubig."
+   }
+  ],
+  "word_count": 292
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "tl"
+  ],
+  "order": 10,
+  "title": "Ang Ninakaw na Baul",
+  "body_html": "<blockquote><p><em>“Mas mahalaga ang pagtitiyaga kaysa sa lakas ng mandirigma, at ang pagpipigil sa sarili kaysa sa pagsakop sa isang lungsod.”</em> — Mga Kawikaan 16:32</p></blockquote> <p>Inakay ng Diyos si Amanda sa isa pang mahabang paglalakbay — sa pagkakataong ito ay sakay ng barko hanggang sa Aprika. Maingat na nakaimpake ang kaniyang mga damit at mga gamit sa kaniyang baul sa pinakailalim ng barko.</p> <p>Ngunit habang nagkakarga ang barko, sinira ng ilang lalaki ang kandado ng kaniyang baul at ninakaw ang marami sa kaniyang mga gamit — pati ang kaniyang sapatos. Nang malaman ito ni Amanda, labis siyang nalungkot sa pagkawala ng mga iyon. Ang ilan sa mga bagay na iyon ay hindi na niya kailanman nabawi.</p> <p>Ngayon, inaasahan ng lahat na sisigaw siya at magpapadyak at mawawalan ng pagtitimpi. Pati ang kapitan ng barko ay nagmasid, namamangha, at nagsabi, “Mrs. Smith, hindi ko maunawaan kung paano ka nakapagtitimpi!”</p> <p>Ngumiti si Amanda at sumagot, “Kapitan, nalulungkot ako sa pagkawala ng aking mga gamit. Ngunit kung maibabalik sila ng pagkawala ng aking pagtitimpi at ng pagkagalit, tiyak na makikita mo akong magwala! Dahil hindi naman sila maibabalik niyon, bakit ko pa gagawin iyon?” At pinanatiling tahimik at payapa ng Diyos ang kaniyang puso.</p> <p>Kapag may ninakaw o nasira o may hindi makatarungan, madaling sumabog sa galit. Ngunit hindi naaayos ng pagkagalit ang mga bagay — lalo lamang tayong sumasama ang pakiramdam. Matutulungan ka ng Diyos na manatiling payapa at mahinahon, kahit may nangyayaring mali. Iyan ang tunay na lakas.</p> <p>Mahal na Diyos, kapag may nangyayaring mali at nagagalit ako, tulungan Mo po akong manatiling payapa gaya ni Amanda. Pamahalaan Mo po ang aking puso sa pamamagitan ng Iyong kapayapaan. Amen.</p>",
+  "study_questions": [
+   {
+    "question": "Ano ang nangyari sa baul ni Amanda sa barkong patungong Aprika?",
+    "answer": "Sinira ng ilang lalaki ang kandado at ninakaw ang marami sa kaniyang mga gamit, pati ang kaniyang sapatos. Ang ilan sa mga iyon ay hindi na niya nabawi."
+   },
+   {
+    "question": "Bakit sinabi ni Amanda sa kapitan na hindi siya mawawalan ng pagtitimpi?",
+    "answer": "Sinabi niya na kung maibabalik ng pagkagalit ang kaniyang mga gamit, makikita siya ng kapitan na magwala — ngunit dahil hindi naman, bakit pa niya gagawin iyon?"
+   },
+   {
+    "question": "Ano ang gusto mong gawin kapag may nasira o kinuha sa iyo? Ano ang maaari mong gawin sa halip?",
+    "answer": "Ang punto ng kabanata: hindi naaayos ng pagkagalit ang mga bagay at lalo lamang tayong sumasama ang pakiramdam. Matutulungan tayo ng Diyos na manatiling payapa at mahinahon kapag may nangyayaring mali — iyan ang tunay na lakas."
+   }
+  ],
+  "word_count": 277
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "tl"
+  ],
+  "order": 11,
+  "title": "Ang Karitong Ayaw Umusad",
+  "body_html": "<blockquote><p><em>“Sapagkat bibigyan Niya ng utos ang Kaniyang mga anghel tungkol sa iyo, upang ingatan ka saanman ka pumunta.”</em> — Mga Awit 91:11</p></blockquote> <p>Naglakbay pa nang mas malayo si Amanda, hanggang sa malayong lupain ng India, upang ikuwento sa mga tao ang tungkol kay Jesus. Isang gabi, siya at ang kaniyang kaibigang si Miss Frow ay nakasakay sa isang kariton na hinihila ng malalaki at mababagal na baka na tinatawag na bullock, sa isang baku-bakong daan sa probinsiya.</p> <p>Napakadilim, napakadilim. Walang mga ilaw sa kalye at walang buwan na tutulong sa kanilang makita ang daan sa unahan.</p> <p>Biglang huminto ang mga baka. Ayaw na talaga nilang humakbang pa kahit isa. Inutusan sila ng kutsero na magpatuloy, ngunit tumanggi ang mga hayop. Nainis si Amanda at ang kaniyang kaibigan. “Bakit ayaw umusad ng karitong ito?” tanong nila.</p> <p>Sa wakas ay bumaba sila upang tingnan ito mismo. Naglakad sila nang ilang hakbang lamang pasulong sa dilim — at halos tumigil ang tibok ng kanilang puso. Sa mismong harapan nila ay may isang malalim at mapanganib na kanal na humihiwa sa buong daan! Kung nagpatuloy ang mga baka, babagsak sana ang kariton, at maaaring malubhang nasaktan ang lahat.</p> <p>Kay laki ng pagpupuri nila sa Diyos noon! Hindi pala matigas ang ulo ng mga hayop na iyon. Ginamit sila ng Diyos upang pahintuin ang kariton at ingatang ligtas ang Kaniyang mga manlalakbay mula sa panganib na ni hindi nila nakikita.</p> <p>Minsan ay iniingatan ka ng Diyos sa mga paraang hindi mo napapansin, at minsan ang isang “hindi” o isang pagkaantala ay talagang Siya na nag-iingat sa iyo. Makapagtitiwala kang binabantayan Niya ang bawat daan mo.</p> <p>Mahal na Diyos, salamat po sa pagbabantay Mo sa akin, kahit hindi ko nakikita ang panganib. Tulungan Mo po akong magtiwalang lagi Mo akong iniingatang ligtas. Amen.</p>",
+  "study_questions": [
+   {
+    "question": "Ano ang ginawa ng mga baka sa madilim na daan sa India?",
+    "answer": "Bigla silang huminto at ayaw nang humakbang pa kahit isa, kahit inutusan sila ng kutsero na magpatuloy."
+   },
+   {
+    "question": "Ano ang natagpuan nina Amanda at Miss Frow nang maglakad sila pasulong sa dilim?",
+    "answer": "Isang malalim at mapanganib na kanal na humihiwa sa buong daan. Kung nagpatuloy ang mga baka, babagsak sana ang kariton."
+   },
+   {
+    "question": "Naaalala mo ba ang isang pagkakataon na ang paghihintay o ang pagkarinig ng “hindi” ay naging mabuti pala para sa iyo?",
+    "answer": "Ang punto ng kabanata: minsan ay iniingatan tayo ng Diyos sa mga paraang hindi natin napapansin, at ang isang “hindi” o isang pagkaantala ay maaaring talagang Siya na nag-iingat sa atin. Binabantayan Niya ang lahat ng ating daan."
+   }
+  ],
+  "word_count": 297
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "amanda-smith-autobiography-children",
+   "tl"
+  ],
+  "order": 12,
+  "title": "Ang Batang Lalaki sa Tarangkahan",
+  "body_html": "<blockquote><p><em>“At ang sinumang tumatanggap sa isang batang gaya nito alang-alang sa akin ay ako ang tinatanggap.”</em> — Mateo 18:5</p></blockquote> <p>Habang naninirahan si Amanda sa Aprika, may dalawang maliit na batang lalaki na madalas dumalaw sa kaniya. Ang isa sa kanila ay nagngangalang Bob. Malambot at maitim ang kaniyang balat, at napakaliwanag ng kaniyang ngiti. Madalas magtabi si Amanda ng kaunting pagkain para sa mga bata, at lagi silang tuwang-tuwa. Napamahal sila nang husto kay Amanda.</p> <p>Isang araw, lumapit kay Amanda ang ama ni Bob, si Jack. Malungkot niyang sinabi na siya mismo ay hindi kailanman natuto tungkol sa Diyos. “Ayaw kong lumaki ang aking munting anak nang hindi nakikilala ang Diyos, gaya ng nangyari sa akin,” sabi niya. “Pakiusap, kukunin mo ba siya at tuturuan?”</p> <p>Gustong tumulong ni Amanda. Ngunit madalas siyang mahina at may sakit na lagnat, at kakaunti ang kaniyang pera. “Paano ako makapag-aalaga ng isang bata?” tanong niya sa sarili. Kaya dinala niya ang tanong sa Diyos sa panalangin.</p> <p>At marahang sinagot ng Diyos ang kaniyang puso: “Gawin mo ang kaya mo, at kung saan ka tumigil, magbabangon ang Diyos ng ibang tao upang gawin ang iba pa.”</p> <p>“Makatarungan iyan,” sabi ni Amanda. “Magtitiwala ako sa Panginoon at kukunin ko ang bata, at gagawin ko ang lahat ng makakaya ko.” Kaya naging sarili niyang anak ang munting si Bob, upang palakihin at mahalin.</p> <p>Hindi hinihiling ng Diyos na gawin mo ang lahat nang mag-isa. Hinihiling lamang Niya na gawin mo ang kaya mo, at pagkatapos ay ipagkatiwala sa Kaniya ang iba pa. Kapag tinanggap at tinulungan mo ang isang bata, sinasabi ni Jesus na para mo na rin Siyang tinanggap.</p> <p>Mahal na Diyos, tulungan Mo po akong gawin ang kabutihang kaya ko, at ipagkatiwala sa Iyo ang hindi ko kaya. Salamat po sa labis Mong pagmamahal sa mga bata. Amen.</p>",
+  "study_questions": [
+   {
+    "question": "Ano ang hiniling ng ama ni Bob, si Jack, na gawin ni Amanda?",
+    "answer": "Hindi siya kailanman natuto tungkol sa Diyos at ayaw niyang lumaki si Bob nang ganoon din, kaya hiniling niya kay Amanda na kunin ang kaniyang munting anak at turuan ito."
+   },
+   {
+    "question": "Bakit nag-alinlangan si Amanda noong una, at ano ang sinabi sa kaniya ng Diyos?",
+    "answer": "Madalas siyang may sakit at kakaunti ang kaniyang pera. Sumagot ang Diyos, “Gawin mo ang kaya mo, at kung saan ka tumigil, magbabangon ang Diyos ng ibang tao upang gawin ang iba pa.”"
+   },
+   {
+    "question": "Ano ang isang mabuting bagay na magagawa mo upang tumulong sa isang tao ngayong linggo, kahit maliit?",
+    "answer": "Ang punto ng kabanata: hindi hinihiling ng Diyos na gawin natin ang lahat nang mag-isa — ang kaya lamang natin, at ipagkatiwala sa Kaniya ang iba pa. Ang pagtanggap sa isang bata ay parang pagtanggap kay Jesus."
+   }
+  ],
+  "word_count": 303
+ }
+}
+]

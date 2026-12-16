@@ -1,0 +1,212 @@
+{
+ "kind": "sermon",
+ "slug": "god-is-our-refuge-and-strength",
+ "language": "pt",
+ "job_issue": 11259,
+ "note": [
+  "Scripture authority is the Open Word Bible (OWB), Portuguese, Balanced edition (CC0), bundled as library/data/bible/owb-pt-b.json.gz and read offline (owb-pt). The English is an audio transcript; quotations were taken from OWB verbatim where the preacher recites a verse.",
+  "A `mined` row is a quotation whose every piece (pieces joined by an ellipsis allowed) is a verbatim span of the cited OWB verse(s), checked mechanically against the bundle with punctuation and case folded. A `self_rendered` row is the preacher's own adaptation (re-personed, paraphrased or altered for effect) rendered by the translator."
+ ],
+ "references": [
+  {
+   "reference": "Luke 21:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 1
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 2
+  },
+  {
+   "reference": "1 Corinthians 13:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 6
+  },
+  {
+   "reference": "Deuteronomy 6:4-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 8
+  },
+  {
+   "reference": "Psalm 23:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 21
+  },
+  {
+   "reference": "Psalm 23:2",
+   "status": "self_rendered",
+   "block_index": 21
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 22
+  },
+  {
+   "reference": "Psalm 56:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 29
+  },
+  {
+   "reference": "Proverbs 18:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 29
+  },
+  {
+   "reference": "Matthew 25:31-32",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 41
+  },
+  {
+   "reference": "Jeremiah 31:35-37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 48
+  },
+  {
+   "reference": "Psalm 46:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 58
+  },
+  {
+   "reference": "Revelation 7:9-10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 63
+  },
+  {
+   "reference": "Luke 21:26",
+   "status": "self_rendered",
+   "block_index": 71
+  },
+  {
+   "reference": "Psalm 46:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 72
+  },
+  {
+   "reference": "Psalm 115:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 72
+  },
+  {
+   "reference": "Genesis 2:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 76
+  },
+  {
+   "reference": "John 1:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 78
+  },
+  {
+   "reference": "Acts 22:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 88
+  },
+  {
+   "reference": "Matthew 4:10",
+   "status": "self_rendered",
+   "block_index": 89
+  },
+  {
+   "reference": "Matthew 16:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 94
+  },
+  {
+   "reference": "Revelation 4:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 97
+  },
+  {
+   "reference": "Matthew 24:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 99
+  },
+  {
+   "reference": "Psalm 46:2-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 112
+  },
+  {
+   "reference": "Psalm 46:6-8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 113
+  },
+  {
+   "reference": "Psalm 46:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 114
+  },
+  {
+   "reference": "Psalm 46:9",
+   "status": "self_rendered",
+   "block_index": 114
+  },
+  {
+   "reference": "Psalm 46:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 115
+  },
+  {
+   "reference": "Revelation 5:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 116
+  },
+  {
+   "reference": "Revelation 5:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 116
+  },
+  {
+   "reference": "Psalm 46:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 117
+  },
+  {
+   "reference": "Psalm 127:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 117
+  },
+  {
+   "reference": "Psalm 3:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 118
+  },
+  {
+   "reference": "Psalm 46:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 119
+  }
+ ]
+}

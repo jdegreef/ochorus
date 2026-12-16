@@ -1,0 +1,73 @@
+{
+ "kind": "book",
+ "slug": "a-retrospect-children",
+ "language": "tl",
+ "job_issue": 12386,
+ "references": [
+  {
+   "reference": "John 19:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "James 5:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 5:42",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 6:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 118:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 107:29-30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Jeremiah 33:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 Corinthians 9:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Hebrews 13:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 6:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Genesis 22:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 Samuel 7:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 9:38",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}

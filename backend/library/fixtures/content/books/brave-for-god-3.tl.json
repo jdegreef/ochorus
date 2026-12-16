@@ -1,0 +1,136 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "ochorus-originals"
+  ],
+  "slug": "brave-for-god-3",
+  "language": "tl",
+  "title": "Matapang para sa Diyos: Ikatlong Aklat",
+  "subtitle": "Anim pang sumunod kay Jesus hanggang sa malawak na mundo",
+  "cover_title": "Matapang para sa Diyos",
+  "description": "Anim pang tunay na kuwento ng pananampalataya, isinalaysay nang payak para sa mga batang mambabasa: isang lalaking nagtago ng Biblia sa loob ng unan upang mailigtas ito; isang asawa at isang kapatid na babae na tumira sa piling ng mismong mga taong pumatay sa mga lalaking minamahal nila; isang nakayapak na banal na lalaking tumawid sa Himalaya para kay Jesus; isang babaeng nakuha ang puso ng mga bata sa China sa pamamagitan ng mga cookie; isang doktor na nagtiwala sa Diyos sa gitna ng dilim; at isang lalaking nagpaliyab ng apoy sa Silangang Africa. Ang ikatlong aklat ng Matapang para sa Diyos.",
+  "about_html": "",
+  "qa": [
+   {
+    "question": "Ano ang Matapang para sa Diyos: Ikatlong Aklat?",
+    "answer": "Ito ang ikatlong aklat ng Matapang para sa Diyos, mga tunay na kuwento ng pananampalataya na isinalaysay nang payak para sa mga batang mambabasa. Ang anim na kuwento nito ay tungkol kina Adoniram Judson, Jim at Elisabeth Elliot, Sundar Singh, Lottie Moon, Helen Roseveare at Simeon Nsibambi, mga taong nagtiwala sa Diyos sa gitna ng panganib, pagkawala at hirap."
+   },
+   {
+    "question": "Paano nailigtas ng isang unan ang Biblia?",
+    "answer": "Naglayag si Adoniram Judson mula Amerika patungong Burma noong 1812 at gumugol ng maraming taon sa pagsasalin ng buong Biblia sa wikang Burmese. Nang dumating ang digmaan, itinapon siya sa bilangguan, at nanganib ang mahahalagang pahina. Tinahi ng kaniyang asawang si Ann ang mga ito sa loob ng isang matigas at bukol-bukol na unan at dinala ito sa kaniya. Hindi pinansin ng mga bantay ang pangit na unan, kaya gabi-gabi siyang natulog sa ibabaw ng Biblia, at ito ay nailigtas."
+   },
+   {
+    "question": "Ano ang nangyari kina Jim at Elisabeth Elliot?",
+    "answer": "Nais ni Jim Elliot at ng apat niyang kaibigan na marinig ng mga Waorani sa mga kagubatan ng Ecuador ang tungkol kay Jesus. Noong 1956, pinatay ng mga sibat ang limang lalaki sa isang buhanginan sa ilog. Sa paningin ng mundo, para itong isang malungkot na pagsasayang, ngunit si Elisabeth Elliot, at ang kapatid na babae ng isa sa iba pang lalaki, ay tumira kalaunan sa piling ng mismong mga taong pumatay sa kanila, at marami ang sumunod kay Jesus."
+   },
+   {
+    "question": "Sino si Sundar Singh?",
+    "answer": "Si Sundar Singh ay isang banal na lalaki mula sa India na sumunod kay Jesus matapos magpakita sa kaniya si Cristo. Naglakad siya nang nakayapak sa kabila ng Himalaya papasok sa Tibet, isang mapanganib na lupain para sa isang Kristiyano, kung saan siya binugbog at minsang iniwang akala ay patay na. Tinawag siya ng mga tao na apostol na may dumudugong mga paa. Noong 1929, muli siyang naglakbay patungong Tibet at hindi na siya nakita kailanman."
+   },
+   {
+    "question": "Ano ang mga kuwento nina Lottie Moon at Helen Roseveare?",
+    "answer": "Nagpunta si Lottie Moon sa China at nakuha niya ang puso ng mga bata sa pamamagitan ng mga platito ng cookie, at ibinigay niya ang lahat ng mayroon siya para sa mga taong minamahal niya; inaalala pa rin siya ng mga Kristiyano tuwing Pasko. Si Helen Roseveare ay isang napakatalinong doktor na Ingles na nagpunta sa Congo, binihag at pinagmalupitan noong isang marahas na rebelyon, at pagkatapos, nang siya ay mapalaya at makapagpahinga, pinili niyang bumalik upang patuloy na magpagaling at magsanay ng mga doktor na Aprikano."
+   },
+   {
+    "question": "Sino si Simeon Nsibambi?",
+    "answer": "Si Simeon Nsibambi ay isang lalaking taga-Uganda na ang alab para sa Diyos ay kumalat sa iba, na nahawa sa kaniya at nagpasa nito mula nayon hanggang nayon at mula bansa hanggang bansa. Ito ang naging dakilang Muling Pagkabuhay sa Silangang Africa (East African Revival), na lumaganap sa Uganda, Rwanda, Kenya at Tanzania at bumago sa daan-daang libong buhay."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Isang Ochorus Original, isinulat para sa mga batang mambabasa, malayang basahin at ibahagi. Totoo ang mga kuwento; amin ang paraan ng pagsasalaysay. Ang mga sipi ng Banal na Kasulatan sa edisyong ito ay mula sa Open Word Bible (OWB), edisyong Balanced (pampublikong pag-aari, CC0).",
+  "cover_url": "/covers/art/brave-for-god-3.jpg",
+  "pdf_url": "",
+  "cover_color": "#5a3f7a",
+  "series": [
+   "brave-for-god"
+  ],
+  "series_position": 3,
+  "sort_order": 73,
+  "is_published": true,
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "tl"
+  ],
+  "order": 1,
+  "title": "Adoniram Judson: Ang Lalaking Nagtago ng Biblia sa Loob ng Unan",
+  "body_html": "<p>Si Adoniram Judson ay isa sa mga pinakaunang tao mula sa Amerika na naglayag sa kabilang panig ng mundo bilang misyonero. Noong 1812, siya at ang kaniyang batang asawang si Ann ay naglakbay patungong Burma, isang malayong lupain sa Asia kung saan halos walang nakarinig tungkol kay Jesus. Isa itong matapang at malungkot na gawain; walang sinumang nagturo sa kanila kung paano.</p><p>Mahirap ang Burma. Mahirap ang wika, mahirap ang klima, at sa loob ng anim na mahahabang taon ay nangaral, nagturo at naghintay si Adoniram bago pa man sumampalataya kahit isang Burmese. Ngunit may isang napakalaking gawain na pinagtuunan ng puso ni Adoniram higit sa lahat: ang isalin ang buong Biblia sa wikang Burmese, upang mabasa ng mga tao ang mga salita ng Diyos para sa kanilang sarili. Taon-taon niya itong pinagtrabahuhan, pahina pagkatapos ng pahina.</p><p>Pagkatapos ay sumiklab ang digmaan sa pagitan ng Burma at Britain, at dahil dayuhan si Adoniram, itinapon siya ng natatakot na mga pinuno sa isang kakila-kilabot na bilangguan. Ikinadena siya at iniwan sa init at dilim nang halos dalawang taon, hindi alam kung makalalabas pa siya nang buhay.</p><p>Sa gitna ng lahat ng paghihirap na iyon, may isang alalahaning bumabagabag sa kaniya nang higit sa lahat. Ang kaniyang salin ng Biblia — mga taon at taon ng mahalagang gawain — ay nakatago sa bahay, at kung ito ay matagpuan at sirain, hindi na ito mapapalitan kailanman. Nakaisip ang kaniyang asawang si Ann ng isang matalino at matapang na plano. Tinahi niya ang malaking bungkos ng mga papel sa loob ng isang matigas at bukol-bukol na unan at dinala ito sa bilangguan upang mapagpahingahan ng ulo ni Adoniram. Ang mga magaspang na bantay, na naghahanap ng bagay na malambot at maganda, ay umismid sa pangit at hindi komportableng unan at hinayaan na lamang ito — kaya gabi-gabi, natulog si Adoniram sa ibabaw ng Biblia, at ito ay nailigtas.</p><p>Sa wakas ay natapos ang digmaan at pinalaya si Adoniram. Pagod na pagod at nagdadalamhati — sapagkat hindi na nabuhay nang matagal ang tapat na si Ann pagkatapos noon — tinapos pa rin niya ang gawain. Ibinigay niya sa mga tao ng Burma ang buong Biblia sa kanilang sariling wika, at binabasa pa rin ito roon hanggang ngayon. Natutuhan ni Adoniram Judson na ang gawain ng Diyos ay sulit hintayin, sulit pagtiisan, at sulit ingatan — kahit sa loob pa ng isang pangit na unan.</p>",
+  "word_count": 399
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "tl"
+  ],
+  "order": 2,
+  "title": "Jim at Elisabeth Elliot: Ang mga Bumalik",
+  "body_html": "<p>Sa kailaliman ng mga kagubatan ng Ecuador, sa Timog Amerika, nakatira ang isang bayang tinatawag na Waorani, na halos walang ugnayan sa labas na mundo at pumapatay sa mga dayuhang lumalapit. Naniwala si Jim Elliot at ang apat niyang kaibigan na kahit ang mga taong ito ay dapat magkaroon ng pagkakataong marinig na mahal sila ng Diyos. Kaya inaral ng mga binata ang lahat ng kaya nilang matutuhan, naghulog ng mga regalo mula sa isang maliit na eroplano upang makipagkaibigan, at sa wakas ay lumapag sa isang mabuhanging pampang ng ilog upang makaharap sila nang mukhaan.</p><p>Sa loob ng ilang araw ay naging maayos ang lahat. Pagkatapos, isang hapon noong 1956, sinalakay at pinatay ng mga sibat ang limang lalaki sa malungkot na buhanginang iyon. Sa paningin ng nanonood na mundo, para itong isang ganap at malungkot na pagsasayang — limang mabubuting binata ang patay, at wala man lang naging bunga. Minsang isinulat ni Jim ang mga salitang hindi kailanman nalimutan ng kaniyang mga kaibigan: hindi hangal ang nagbibigay ng hindi niya kayang panatilihin upang makamit ang hindi niya maaaring mawala.</p><p>At pagkatapos ay dumating ang bahaging walang sinumang nakaisip. Sa halip na sumuko sa galit at dalamhati, ang asawa ni Jim na si Elisabeth, kasama ang kapatid na babae ng isa sa iba pang lalaki, ay nagpasiyang pumunta at tumira sa piling ng mismong mga taong pumatay sa kanilang mga mahal sa buhay.</p><p>Pumasok sila sa kagubatan at nanirahan kasama ng mga Waorani. Inaral nila ang mahirap na wika. Inalagaan nila ang mga maysakit, kinarga ang mga sanggol, at namuhay bilang mga kaibigan at kapitbahay — umuupo araw-araw sa tabi ng mga lalaking naghagis ng mga sibat. Unti-unti, habang pinagmamasdan ng mga Waorani ang kamangha-manghang kabaitang ito, nagsimula silang magtanong kung bakit. At marami sa kanila, kabilang ang ilan sa mismong mga pumatay, ay naging mga tagasunod ni Jesus, at mga kapatid ng mga pamilyang kanilang sinugatan.</p><p>Ang mga taong tila pinakamahirap abutin ay naabot — hindi sa pamamagitan ng dahas, at hindi sa pamamagitan ng paghihiganti, kundi dahil pinili ng dalawang babae na bumalik nang may pagpapatawad at pag-ibig. Iyon mismo ang bagay na pinaniwalaan ni Jim na sulit pagbuwisan ng buhay.</p>",
+  "word_count": 364
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "tl"
+  ],
+  "order": 3,
+  "title": "Sundar Singh: Ang Banal na Lalaking Sumunod kay Jesus",
+  "body_html": "<p>Lumaki si Sundar Singh sa isang pamilyang Sikh sa hilaga ng India, isang seryosong batang lalaki na hanap nang hanap sa Diyos ngunit hindi makatagpo ng kapayapaan. Labis siyang nagalit at naging malungkot kaya isang araw ay gumawa siya ng nakagugulat na bagay — sinunog niya ang isang Biblia. Gayunman, sa kaibuturan ng kaniyang puso, desperado pa rin siyang makilala ang Diyos, kaya nagpasiya siya na kung hindi magpapakilala ang Diyos, hindi sulit mabuhay.</p><p>Isang madaling-araw, sa gitna ng kaniyang kawalan ng pag-asa, nanalangin si Sundar sa huling pagkakataon — at nakita niya si Jesus, buhay, puspos ng pag-ibig, nagsasalita sa kaniya. Mula sa sandaling iyon, si Sundar ay naging pag-aari na ni Jesus, at walang makayayanig sa kaniya, kahit pa itinaboy siya ng sarili niyang pamilya at, ayon sa paniwala niya, sinubukan pa siyang lasunin dahil dito.</p><p>Nagpasiya si Sundar na paglingkuran si Jesus sa paraang mauunawaan ng sarili niyang mga kababayan. Sa India, ang <em>sadhu</em> ay isang banal na lalaking tumatalikod sa pera at ginhawa at naglilibot sa iba’t ibang lugar sa paghahanap sa Diyos. Kaya naging sadhu si Sundar para kay Jesus. Nagsuot siya ng payak na kulay-dalandan na balabal, halos walang pag-aari, at naglakad nang nakayapak sa buong haba ng India, ikinukuwento sa bawat taong makasalubong niya ang tungkol sa Tagapagligtas na kaniyang nakita.</p><p>Hindi siya tumigil sa India. Umakyat si Sundar sa nagyeyelong kabundukan ng Himalaya, ang pinakamataas sa mundo, at tumawid papasok sa Tibet, isang lupaing sarado at mapanganib para sa isang Kristiyano, kung saan siya binugbog at minsang iniwang akala ay patay na. Madalas na sugatan at dumudugo ang kaniyang mga paa dahil sa mabatong mga daan, at nagsimula siyang tawagin ng mga tao na “ang apostol na may dumudugong mga paa.”</p><p>Noong 1929, kahit may sakit at pagod na, muling naglakbay si Sundar patungo sa kabundukan ng Tibet, upang dalhin ang mabuting balita sa mga taong hindi pa ito naririnig. Umakyat siya sa matataas na daanan sa bundok — at hindi na siya nakita kailanman. Walang nakaaalam kung ano talaga ang nangyari sa kaniya. Ngunit sa buong India at sa kabundukan, inalala ng mga tao ang nakayapak na banal na lalaking nagbitiw ng lahat upang sumunod kay Jesus, at handang pumunta saanman, gaano man kahirap, upang magsalaysay tungkol sa Kaniya.</p>",
+  "word_count": 378
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "tl"
+  ],
+  "order": 4,
+  "title": "Lottie Moon: Ang Babae ng mga Cookie sa China",
+  "body_html": "<p>Si Lottie Moon ay isang napakaliit na babae — halos apat at kalahating talampakan lamang ang taas — ngunit isa siya sa may pinakamalalaking puso at pinakamatatalas na isip sa kaniyang panahon. Isa siya sa mga unang babae sa Timog ng Amerika na nakatapos ng buong kurso sa kolehiyo, sa panahong inaakala ng karamihan na hindi ito kailangan ng mga babae. Kaya sana niyang gawin ang anuman. Pinili niyang pumunta sa China.</p><p>Nang dumating si Lottie sa kaniyang bayan sa China, nahihiya ang mga bata sa kakaibang dayuhang babae at tumatakbo palayo sa kaniya. Kaya nakaisip si Lottie ng isang masarap na ideya. Pumasok siya sa kaniyang maliit na kusina at nagluto ng mga bandehado ng matatamis na tinapay at cookie, at inialok ang mga ito sa mga bata. Hindi nagtagal, hindi na tumatakbo palayo ang mga bata — tumatakbo na sila palapit sa kaniya, at sumama na rin ang kanilang mga ina, at habang kumakain ng cookie, ikinuwento ni Lottie sa kanilang lahat kung gaano sila kamahal ng Diyos.</p><p>Nanirahan si Lottie sa China nang halos apatnapung taon. Natuto siyang manamit, magsalita at magluto gaya ng mga tao sa paligid niya, hanggang sa hindi na niya nadama na dayuhan siya kundi isa na sa kanila. Minahal niya ang mga Tsino na gaya ng sarili niyang pamilya, at minahal din nila siya.</p><p>Pagkatapos ay dumating ang isang kakila-kilabot na taggutom, at nagsimulang magutom ang mga tao sa paligid ni Lottie. Hindi ito matiis ni Lottie. Ipinamigay niya ang kaniyang pagkain. Ipinamigay niya ang kaniyang pera. Nagbigay siya nang nagbigay hanggang halos wala nang natira para sa kaniyang sarili, at lalo siyang pumayat at nanghina dahil ayaw niyang kumain habang walang-wala ang kaniyang mga kapitbahay.</p><p>Nang mapagtanto ng iba kung gaano kaunti ang itinira niya para sa sarili, napakahina na ni Lottie. Namatay siya noong 1912 sakay ng isang barkong mag-uuwi sana sa kaniya upang magpahinga, matapos na literal na ibigay ang lahat ng mayroon siya para sa mga taong minamahal niya. Hanggang ngayon, inaalala ng mga Kristiyano si Lottie Moon tuwing Pasko — ang maliit na babaeng may platito ng cookie na nag-alay ng kaniyang buong sarili para sa China.</p>",
+  "word_count": 360
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "tl"
+  ],
+  "order": 5,
+  "title": "Helen Roseveare: Ang Doktor na Nagtiwala sa Diyos sa Gitna ng Dilim",
+  "body_html": "<p>Si Helen Roseveare ay isang napakatalinong batang doktor mula sa England na maaari sanang magkaroon ng maginhawang buhay sa pagpapagaling ng mga pasyente sa sariling bayan. Sa halip, inimpake niya ang kaniyang bag na pang-medisina at nagpunta sa Congo, sa kaibuturan ng Africa, kung saan halos walang doktor.</p><p>Doon ay nagtrabaho si Helen nang higit kaysa kailanman sa kaniyang buhay. Nagtayo siya ng isang ospital mula sa halos wala. Sinanay niya ang mga kabataang lalaki at babaeng Aprikano upang maging mga nars at doktor, upang magpatuloy ang pagpapagaling matagal na matapos siyang umalis. Ginamot niya ang libu-libong maysakit na hindi pa nakakita ng doktor kahit kailan. Nakapapagod iyon at kahanga-hanga.</p><p>Pagkatapos ay lumaganap sa buong bansa ang isang marahas na rebelyon, at sinakop ng mga sundalo ang misyon. Binihag si Helen at pinagmalupitan nang labis, at sa loob ng ilang buwan ay namuhay siya sa takot at sakit, hindi alam kung mabubuhay o mamamatay. Iyon ang pinakamadilim na panahon ng kaniyang buhay.</p><p>Gayunman, sa dilim na iyon, sinabi ni Helen na nadama niyang may itinatanong sa kaniya ang Diyos na hindi niya kailanman nalimutan. Hindi <em>kaya mo bang tiisin ang paghihirap na ito,</em> kundi isang bagay na mas kakaiba at mas magiliw: <em>kaya mo bang pasalamatan Ako sa pagtitiwala Ko sa iyo ng bagay na ito, kahit hindi Ko kailanman sabihin sa iyo kung bakit?</em> Hindi nito pinawi ang sakit. Ngunit ginawa nitong isang uri ng tahimik na tapang ang kaniyang takot, dahil alam niyang hindi siya nag-iisa at hindi siya nakalimutan.</p><p>Nang sa wakas ay palayain siya, inakala ng lahat na uuwi na si Helen sa England nang tuluyan, at walang sinumang sisisi sa kaniya. Ngunit nang makapagpahinga na siya, bumalik siya — bumalik sa Congo, upang patuloy na magtayo, magpagaling at magturo. Sa mga sumunod na taon, tumulong siyang sanayin ang isang buong bagong salinlahi ng mga doktor at nars na Aprikano, upang magpatuloy ang pagpapagaling magpakailanman at hindi na umasa sa kaniya lamang.</p><p>Ginugol ni Helen Roseveare ang natitira sa kaniyang mahabang buhay sa pagsasabi sa mga tao ng natutuhan niya sa dilim: na kasama natin ang Diyos sa ating pinakamahihirap na oras, at hindi Niya kailanman sinasayang ang ating paghihirap kapag inilalagay natin ito sa Kaniyang mga kamay.</p>",
+  "word_count": 372
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "brave-for-god-3",
+   "tl"
+  ],
+  "order": 6,
+  "title": "Simeon Nsibambi: Ang Lalaking Nagpaliyab ng Apoy",
+  "body_html": "<p>Si Simeon Nsibambi ay isang maykaya at iginagalang na lalaki sa Uganda, sa Silangang Africa. Mayroon siyang magandang trabaho sa pamahalaan bilang opisyal pangkalusugan, magagandang damit, at isang maginhawang tahanan. Nagsisimba na rin siya. Sa lahat ng nakikita sa labas, nasa kaniya na ang lahat ng maaaring naisin ng isang lalaki.</p><p>Ngunit hindi kontento si Simeon. May bahagi sa kaniya na nagugutom sa Diyos nang higit pa sa nakilala niya kailanman — isang tunay, buhay at masayang pananampalataya, hindi lamang isang kagalang-galang. Hindi niya maalis ang pakiramdam na may higit pa sa pagkilala kay Jesus kaysa sa natagpuan na niya.</p><p>Isang araw ay nakilala ni Simeon ang isang batang doktor na Ingles na nagngangalang Joe Church, na ganoon din mismo ang gutom na nadarama. Nagkulong ang dalawang lalaki nang isang buong dulo ng sanlinggo na walang ibang dala kundi isang Biblia, nagbabasa at nananalangin at humihiling sa Diyos na punuin sila ng Kaniyang Espiritu at gawin silang tunay na bago. At sinalubong sila ng Diyos. May nagliyab sa puso ni Simeon na hindi na kailanman namatay.</p><p>Hindi niya masarili ang kagalakan. Iniwan ni Simeon ang kaniyang magandang trabaho at nilakbay ang mga daan ng Uganda, hinihinto ang mayayaman at mahihirap, mga estranghero at mga kaibigan, sinumang makikinig, upang sabihin sa kanila na sila rin ay maaaring makakilala kay Jesus at mahugasang malinis at gawing bago. Inakala ng mga tao na kakaiba na iiwan ng isang lalaki ang magandang posisyon upang gawin ang ganoong bagay — ngunit hindi nila matutulan ang kagalakan sa kaniyang mukha.</p><p>Nahawa ang iba sa apoy ni Simeon, at pagkatapos ay nahawa naman ang iba pa sa kanila, at kumalat ang ningas mula nayon hanggang nayon at mula bansa hanggang bansa. Ito ang naging dakilang Muling Pagkabuhay sa Silangang Africa, isang alon ng bagong buhay na lumaganap sa Uganda, Rwanda, Kenya at Tanzania at bumago sa daan-daang libong buhay — at nag-aalab pa rin ito hanggang ngayon. Si Simeon Nsibambi ay inaalala, sa madaling salita, bilang ang lalaking nagpaliyab ng apoy.</p>",
+  "word_count": 334
+ }
+}
+]

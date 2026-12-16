@@ -1,0 +1,120 @@
+{
+ "kind": "sermon",
+ "slug": "guard-the-gift",
+ "language": "uk",
+ "job_issue": 11271,
+ "references": [
+  {
+   "reference": "Isaiah 40:28-31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian",
+   "block_index": 4
+  },
+  {
+   "reference": "Psalm 103:1-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian",
+   "block_index": 7
+  },
+  {
+   "reference": "John 15:4",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Philippians 1:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian",
+   "block_index": 19
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian",
+   "block_index": 30
+  },
+  {
+   "reference": "Romans 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian",
+   "block_index": 30
+  },
+  {
+   "reference": "Matthew 11:28a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian",
+   "block_index": 30
+  },
+  {
+   "reference": "Matthew 6:24",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ephesians 4:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian",
+   "block_index": 38
+  },
+  {
+   "reference": "Mark 10:42-43",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "1 Samuel 4:21",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Numbers 4:15",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "2 Kings 4:1-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian",
+   "block_index": 48
+  },
+  {
+   "reference": "Isaiah 53:6",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Psalm 121:1",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Matthew 4:19",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Ephesians 4:9-11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian",
+   "block_index": 59
+  },
+  {
+   "reference": "Romans 12:3",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 12:4-6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian",
+   "block_index": 62
+  },
+  {
+   "reference": "Romans 12:6b-8",
+   "status": "self_rendered"
+  },
+  {
+   "reference": "Romans 12:9a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian",
+   "block_index": 62
+  },
+  {
+   "reference": "1 Corinthians 12:4-10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Ukrainian",
+   "block_index": 63
+  }
+ ]
+}

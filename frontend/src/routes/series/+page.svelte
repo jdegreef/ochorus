@@ -294,10 +294,12 @@
 	.rung-series {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.15rem 0.9rem;
+		gap: 0 0.9rem;
 		font-size: var(--fs-small);
 	}
+	/* Padded rather than gapped, so each series name is a thumb-sized target. */
 	.rung-series a {
+		padding-block: 0.25rem;
 		color: var(--text);
 	}
 	.rung-series a:hover {

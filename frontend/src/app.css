@@ -1161,6 +1161,9 @@
 			gap: 0;
 			padding-top: 0.6rem;
 			border-top: 1px solid var(--border);
+			/* If a language is longer still, the strip scrolls, never the page. */
+			overflow-x: auto;
+			scrollbar-width: none;
 		}
 		.action-strip > * {
 			display: flex;
@@ -1196,15 +1199,18 @@
 	   the 20px gutters), so the old bound never matched the phone it was for,
 	   and the French strip overflowed by 58px, scrolling the page sideways. The
 	   strip itself scrolls if a language is longer still, never the page. */
-	@container action-host (max-width: 299.98px) {
-		.action-strip {
-			margin-inline: -1.25rem;
-			overflow-x: auto;
-			scrollbar-width: none;
-		}
+	/* A 360px phone leaves the strip 320px: six labels in Ukrainian or French
+	   ("Завантажити · Поділитися · Пошук") overflowed it by ~40px, so the labels
+	   drop to the micro step below 340px as well. */
+	@container action-host (max-width: 339.98px) {
 		.action-strip .btn:not(.account-menu *) {
 			padding-inline: 0;
 			font-size: var(--fs-micro);
+		}
+	}
+	@container action-host (max-width: 299.98px) {
+		.action-strip {
+			margin-inline: -1.25rem;
 		}
 	}
 	/* In the row: icon-only buttons lose their `.btn-label` (aria-label/title

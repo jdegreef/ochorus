@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "hannah-whitall-smith",
+ "language": "tl",
+ "job_issue": 12487,
+ "note": [
+  "Two scriptural phrases inside quotations take OWB-tl's words: the diary's “Ask, and ye shall receive” (John 16:24b) as “Humingi kayo at tatanggap kayo”, and Luther's “Get thee behind me, Satan” (Matthew 16:23a) as “Pumunta ka sa likuran ko, Satanas!”. Smith's four-word motto “Not I, but Christ” is her own compression of Galatians 2:20, not a verse quotation, and is rendered as a motto (“Hindi ako, kundi si Cristo”)."
+ ],
+ "references": [
+  {
+   "reference": "John 16:24b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 16:23a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}

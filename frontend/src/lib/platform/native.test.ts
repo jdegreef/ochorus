@@ -25,6 +25,7 @@ const m = vi.hoisted(() => ({
 	setBackgroundColor: vi.fn(),
 	// Never reset: the splash is hidden on a frame, which can land at any point.
 	hide: vi.fn(() => Promise.resolve()),
+	social: { initialize: vi.fn(), login: vi.fn() },
 	platform: 'ios'
 }));
 
@@ -51,6 +52,7 @@ vi.mock('@capacitor/status-bar', () => ({
 	Style: { Dark: 'DARK', Light: 'LIGHT' },
 	StatusBar: { setStyle: m.setStyle, setBackgroundColor: m.setBackgroundColor }
 }));
+vi.mock('@capgo/capacitor-social-login', () => ({ SocialLogin: m.social }));
 vi.mock('@capacitor/splash-screen', () => ({ SplashScreen: { hide: m.hide } }));
 vi.mock('@capacitor/core', () => ({
 	registerPlugin: (name: string) => (name === 'OchorusWidgets' ? { setSnapshot: m.widgetSet } : {}),
@@ -62,6 +64,7 @@ vi.mock('@capacitor/core', () => ({
 
 import { backStack } from './back';
 import {
+	googleIdToken,
 	offlineDelete,
 	offlineFileBase,
 	offlineReadText,
@@ -251,6 +254,40 @@ describe('native setWidgetSnapshot', () => {
 	it('is a "no" on a build without the plugin', async () => {
 		m.widgetSet.mockRejectedValueOnce(new Error('"OchorusWidgets" plugin is not implemented on ios'));
 		expect(await setWidgetSnapshot('{}')).toBe(false);
+	});
+});
+
+describe('native googleIdToken', () => {
+	const signedIn = (idToken: string | null) => ({
+		provider: 'google',
+		result: { responseType: 'online', idToken, accessToken: null, profile: {} }
+	});
+	const cancelled = Object.assign(new Error('The user canceled the sign-in flow.'), { code: 'USER_CANCELLED' });
+
+	beforeEach(() => {
+		m.social.initialize.mockReset().mockResolvedValue(undefined);
+		m.social.login.mockReset().mockResolvedValue(signedIn('id-token'));
+	});
+
+	// Runs first: the plugin is set up once per launch, then reused.
+	it('sets Google up once with the web client, then signs in with the nonce’s hash', async () => {
+		expect(await googleIdToken('web.apps.googleusercontent.com', 'hash-1')).toEqual({ idToken: 'id-token' });
+		expect(await googleIdToken('web.apps.googleusercontent.com', 'hash-2')).toEqual({ idToken: 'id-token' });
+		expect(m.social.initialize).toHaveBeenCalledTimes(1);
+		expect(m.social.initialize).toHaveBeenCalledWith({
+			google: { webClientId: 'web.apps.googleusercontent.com', skipAuthOnlyAuthorizationAfterSignIn: true }
+		});
+		expect(m.social.login).toHaveBeenNthCalledWith(1, { provider: 'google', options: { nonce: 'hash-1' } });
+		expect(m.social.login).toHaveBeenNthCalledWith(2, { provider: 'google', options: { nonce: 'hash-2' } });
+	});
+
+	it('tells a closed sheet from a failure', async () => {
+		m.social.login.mockRejectedValue(cancelled);
+		expect(await googleIdToken('w', 'h')).toBe('cancelled');
+		m.social.login.mockRejectedValue(new Error('[28444] Developer console is not set up correctly'));
+		expect(await googleIdToken('w', 'h')).toBe('failed');
+		m.social.login.mockResolvedValue(signedIn(null));
+		expect(await googleIdToken('w', 'h')).toBe('failed');
 	});
 });
 

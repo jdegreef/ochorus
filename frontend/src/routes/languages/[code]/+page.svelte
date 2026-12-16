@@ -85,33 +85,44 @@
 		}
 	}
 
-	// Progress on the named Level 1 set (library/content_targets.py). Its own
-	// fetch, like the panels above; a late answer for a language the admin has
-	// left is dropped, since its Translate buttons queue jobs for data.code.
+	// Progress on a named level of the content targets (library/content_targets.py),
+	// by default the language's current level (the first it hasn't finished). Its
+	// own fetch, like the panels above; a late answer for a language the admin has
+	// left, or for a level they've switched away from, is dropped, since its
+	// Translate buttons queue jobs for data.code.
 	let targets = $state<AdminLanguageTargets | null>(null);
 	let targetsError = $state<string | null>(null);
+	let targetsAsked: number | undefined;
 
-	async function loadTargets(code: string) {
+	async function loadTargets(code: string, level?: number) {
 		targets = null;
 		targetsError = null;
+		targetsAsked = level;
 		try {
-			const res = await getAdminLanguageTargets(code);
-			if (code !== data.code) return;
+			const res = await getAdminLanguageTargets(code, level);
+			if (code !== data.code || level !== targetsAsked) return;
 			targets = res;
 			if (location.hash === '#sec-targets') {
 				await tick();
 				document.getElementById('sec-targets')?.scrollIntoView();
 			}
 		} catch (e) {
-			if (code === data.code) targetsError = e instanceof Error ? e.message : 'Could not load the Level 1 targets.';
+			if (code === data.code && level === targetsAsked)
+				targetsError = e instanceof Error ? e.message : 'Could not load the level targets.';
 		}
 	}
 
 	const targetsTotal = $derived(
 		targets
 			? {
-					done: targets.kinds.reduce((n, k) => n + k.done, 0) + (targets.topics?.done ?? 0),
-					target: targets.kinds.reduce((n, k) => n + k.target, 0) + (targets.topics?.target ?? 0)
+					done:
+						targets.kinds.reduce((n, k) => n + k.done, 0) +
+						(targets.topics?.done ?? 0) +
+						(targets.bible?.done ?? 0),
+					target:
+						targets.kinds.reduce((n, k) => n + k.target, 0) +
+						(targets.topics?.target ?? 0) +
+						(targets.bible?.target ?? 0)
 				}
 			: null
 	);
@@ -127,7 +138,7 @@
 	/** What "Queue all" may file. */
 	const queueable = (groups: { label: string; items: AdminTargetItem[] }[]) =>
 		groups.flatMap((g) => g.items.filter((i) => !i.done && canFile(i)));
-	/** Where a Level 1 item lives. Plans aren't a WorkKind; the rest go through
+	/** Where a level item lives. Plans aren't a WorkKind; the rest go through
 	 *  workPath, so their routes (an article's trailing slash) stay in one place. */
 	const targetHref = (k: AdminTargetKind, slug: string) =>
 		k.job_type === 'plan' ? `/plans/${slug}` : workPath(k.job_type as WorkKind, slug);
@@ -294,7 +305,7 @@
 	// count first. Sequential (not Promise.all) to keep it gentle on the API and
 	// to stop cleanly on the first error. `busy` gates every queue control while
 	// any single or bulk POST is in flight.
-	let bulkQueueing = $state<TranslationJobType | 'level1' | null>(null);
+	let bulkQueueing = $state<TranslationJobType | `level${number}` | null>(null);
 	const busy = $derived(queueing !== null || bulkQueueing !== null);
 
 	// Queueing translation work is super-admin-only: a language admin sees this
@@ -310,8 +321,8 @@
 		);
 	}
 
-	/** Every queueable missing Level 1 item, across all kinds, as one batch. */
-	const level1Gap = $derived(
+	/** Every queueable missing item of the level shown, across all kinds, as one batch. */
+	const levelGap = $derived(
 		(targets?.kinds ?? []).flatMap((k) =>
 			queueable(k.groups)
 				.filter((i) => !jobFor(k.job_type, i.slug))
@@ -322,7 +333,7 @@
 	// One batch: every row shares a batch id, so the worker ships them together,
 	// `batch.perPr` to a PR.
 	async function queueBatch(
-		key: TranslationJobType | 'level1',
+		key: TranslationJobType | `level${number}`,
 		rows: { type: TranslationJobType; slug: string }[],
 		noun: string
 	) {
@@ -428,7 +439,7 @@
 			? [
 					{ id: 'sec-readiness', label: 'Readiness', count: null as number | null },
 					{ id: 'sec-wanted', label: 'Asked for', count: wanted?.works.length ?? null },
-					{ id: 'sec-targets', label: 'Level 1', count: null as number | null }
+					{ id: 'sec-targets', label: 'Levels', count: null as number | null }
 				]
 			: []),
 		{ id: 'sec-books', label: 'Books', count: shown.books.length },
@@ -891,8 +902,9 @@
 					{/if}
 				</section>
 
-				<!-- Level 1 content targets: the named set of works every language
-				     should hold (library/content_targets.py). One meter per kind, then
+				<!-- Level content targets: the named sets of works every language
+				     should hold (library/content_targets.py), shown at the language's
+				     current level unless another is picked. One meter per kind, then
 				     each kind's missing items, queued through the same controls as the
 				     "Next to work on" lists. -->
 				<section
@@ -900,20 +912,36 @@
 					class="mb-6 scroll-mt-[calc(var(--appnav-h,0px)+4rem)] rounded-card border border-border bg-surface p-5"
 				>
 					<div class="mb-3 flex flex-wrap items-baseline justify-between gap-2">
-						<h2 class="text-h3">Level 1 targets</h2>
+						<span class="flex flex-wrap items-baseline gap-3">
+							<h2 class="text-h3">{targets ? `${targets.level.name} targets` : 'Level targets'}</h2>
+							{#if targets && targets.levels.length > 1}
+								<span class="flex gap-1" role="group" aria-label="Show level">
+									{#each targets.levels as lv (lv.number)}
+										<button
+											class="rounded-full border px-2 py-0.5 text-micro {lv.number === targets.level.number
+												? 'border-accent-soft-border text-accent'
+												: 'border-border text-muted hover:text-accent'}"
+											aria-pressed={lv.number === targets.level.number}
+											onclick={() => loadTargets(data.code, lv.number)}>{lv.name}</button
+										>
+									{/each}
+								</span>
+							{/if}
+						</span>
 						<span class="flex flex-wrap items-baseline gap-3">
 							{#if targetsTotal}
 								<span class="text-small tabular-nums text-muted"
 									>{fmt(targetsTotal.done)} of {fmt(targetsTotal.target)} · {pct(targetsTotal.done, targetsTotal.target)}%</span
 								>
 							{/if}
-							{#if canQueue && jobsConfigured !== false && level1Gap.length}
+							{#if targets && canQueue && jobsConfigured !== false && levelGap.length}
+								{@const key = `level${targets.level.number}` as const}
 								<button
 									class="text-small font-semibold text-accent hover:underline disabled:opacity-50"
 									disabled={busy}
-									onclick={() => queueBatch('level1', level1Gap, 'Level 1 translation')}
+									onclick={() => queueBatch(key, levelGap, `${targets?.level.name} translation`)}
 								>
-									{bulkQueueing === 'level1' ? 'Queueing…' : `Queue the whole gap (${fmt(level1Gap.length)})`}
+									{bulkQueueing === key ? 'Queueing…' : `Queue the whole gap (${fmt(levelGap.length)})`}
 								</button>
 							{/if}
 						</span>
@@ -923,7 +951,9 @@
 					{:else if !targets}
 						<p class="text-small text-muted">Loading…</p>
 					{:else}
-						<div class="grid grid-cols-2 gap-x-5 gap-y-3 sm:grid-cols-3 lg:grid-cols-6">
+						<div
+							class="grid grid-cols-2 gap-x-5 gap-y-3 sm:grid-cols-3 {targets.bible ? 'lg:grid-cols-7' : 'lg:grid-cols-6'}"
+						>
 							{#each targets.kinds as k (k.key)}
 								<div class="min-w-0">
 									<ProgressBar percent={pct(k.done, k.target)} label="{k.label}: {k.done} of {k.target}" size="md" />
@@ -944,6 +974,21 @@
 										<span class="tabular-nums text-muted">{fmt(targets.topics.done)}/{fmt(targets.topics.target)}</span>
 									</p>
 									<p class="text-micro text-muted">all shelves</p>
+								</div>
+							{/if}
+							{#if targets.bible}
+								<div class="min-w-0">
+									<ProgressBar
+										percent={pct(targets.bible.done, targets.bible.target)}
+										label="Bible: {targets.bible.done} of {targets.bible.target} books"
+										size="md"
+									/>
+									<p class="mt-1 text-small text-text">
+										Bible <span class="tabular-nums text-muted">{fmt(targets.bible.done)}/{fmt(targets.bible.target)}</span>
+									</p>
+									<p class="text-micro text-muted" title="Built from this language's Open Word Bible, not translated">
+										Open Word Bible books
+									</p>
 								</div>
 							{/if}
 						</div>

@@ -13,6 +13,7 @@ import { Preferences } from '@capacitor/preferences';
 import { Share } from '@capacitor/share';
 import { SplashScreen } from '@capacitor/splash-screen';
 import { StatusBar, Style } from '@capacitor/status-bar';
+import { SocialLogin } from '@capgo/capacitor-social-login';
 import { isPlainPrimaryClick } from '../plainClick';
 import { backStack } from './back';
 import { linkTarget } from './links';
@@ -84,6 +85,41 @@ export async function prefsSet(key: string, value: string): Promise<void> {
 
 export async function prefsRemove(key: string): Promise<void> {
 	await Preferences.remove({ key });
+}
+
+/** A native Google sign-in's outcome: Google's ID token, or why there is none
+ *  (`cancelled` = the reader closed Google's sheet; `failed` = anything else). */
+export type GoogleIdTokenResult = { idToken: string } | 'cancelled' | 'failed';
+
+/** Set up once per launch; a setup that failed is tried again next time. */
+let googleSetup: Promise<void> | null = null;
+
+/**
+ * Google's own account sheet (Credential Manager on Android), through
+ * @capgo/capacitor-social-login. Only the ID token is wanted, so the plugin's
+ * follow-up authorization for an access token is skipped
+ * (`skipAuthOnlyAuthorizationAfterSignIn`): it is the step that can hang on a
+ * stock BridgeActivity, and nothing here calls a Google API.
+ */
+export async function googleIdToken(webClientId: string, hashedNonce: string): Promise<GoogleIdTokenResult> {
+	try {
+		googleSetup ??= SocialLogin.initialize({
+			google: { webClientId, skipAuthOnlyAuthorizationAfterSignIn: true }
+		}).catch((err: unknown) => {
+			googleSetup = null;
+			throw err;
+		});
+		await googleSetup;
+		const { result } = await SocialLogin.login({ provider: 'google', options: { nonce: hashedNonce } });
+		const idToken = result.responseType === 'online' ? result.idToken : null;
+		return idToken ? { idToken } : 'failed';
+	} catch (err) {
+		if ((err as { code?: string })?.code === 'USER_CANCELLED') return 'cancelled';
+		// Shows in logcat: a [28444] here means the Android OAuth client (package
+		// + signing SHA-1) is missing or wrong (MOBILE.md, "Sign-in in the app").
+		console.warn('Google sign-in failed:', err);
+		return 'failed';
+	}
 }
 
 /** Status bar icons readable on the theme's ground. The ground under them is

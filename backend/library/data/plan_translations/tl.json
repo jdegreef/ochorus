@@ -6,6 +6,13 @@
       "Prose only (job #12549): brave-for-god, -2, -3 and -4 are not in tl yet, so seed_plans creates the row only once all four ship. The title opens with Matapang para sa Diyos, the series name this card assumes for the tl editions; a book job that names the series differently should bring this title into step. Reader-friendly register for young readers. AI-written."
     ]
   },
+  "faith-in-the-fire": {
+    "title": "Ang Diyos ng Lahat ng Aliw: Pananampalataya sa Gitna ng Apoy",
+    "description": "Para sa mga araw na mabigat kahit ang manalangin. Si Hannah Whitall Smith tungkol sa Diyos ng lahat ng aliw, at si Gareth Evans tungkol sa pagtitiwala sa Kaniya na may hawak ng ating mga bukas — limang linggong paglakad tungo sa matatag na kapayapaan kapag walang katiyakan ang buhay.",
+    "note": [
+      "Prose only (job #12544): the-god-of-all-comfort and he-holds-my-tomorrows are not in tl yet, so seed_plans creates the row only once both ship. Ang Diyos ng Lahat ng Aliw is the title this card assumes for the tl edition of the-god-of-all-comfort; it follows OWB-tl 2 Corinthians 1:3 (ang Diyos na pinagmumulan ng lahat ng aliw), where aliw is the word for comfort. He Holds My Tomorrows is glossed as the One who holds our tomorrows (may hawak ng ating mga bukas). AI-written."
+    ]
+  },
   "family-devotions-heroes-who-trusted-god": {
     "title": "Debosyon ng Pamilya: Mga Bayaning Nagtiwala sa Diyos",
     "description": "Limang linggo ng limang-minutong debosyon ng pamilya: mga totoong kuwento ng tatlong taong nagtiwala sa Diyos sa lahat ng bagay, binabasa nang malakas, isang maikling kabanata bawat gabi — si George Müller at ang kaniyang mga ulila, si Hudson Taylor sa kaniyang paglalakbay patungong Tsina, at si Amanda Smith, na ipinanganak sa pagkaalipin at nanalangin para sa isang pares ng sapatos. Bawat isa ay nagtatapos sa isang panalangin at tatlong tanong na mapag-uusapan ninyo nang sama-sama.",
@@ -18,6 +25,20 @@
     "description": "Limang-minutong debosyon ng pamilya para sa mga bata at sa mga nakatatandang nagbabasa kasama nila, sa loob ng mga tatlo’t kalahating linggo ng mga gabi. Basahin nang malakas ang isang maikling kabanata: una, ang peregrino ni Bunyan sa daan patungo sa Lungsod ng Langit; pagkatapos, ang mga larawan ni Spurgeon mula sa bukid. Bawat isa ay nagtatapos sa isang panalangin at tatlong tanong na mapag-uusapan ninyo nang sama-sama.",
     "note": [
       "Prose only (job #12550): pilgrims-progress-children and talks-to-the-farmer-children are not in tl yet, so seed_plans creates the row only once both ship. Pilgrim is peregrino and the Celestial City is Lungsod ng Langit, as in the-pilgrims-way; the title assumes Ang Paglalakbay ng Peregrino for The Pilgrim’s Progress in tl, and a book job that titles it differently should bring both plan cards into step. AI-written."
+    ]
+  },
+  "first-steps-for-teens": {
+    "title": "Pagsisimula: Pananampalataya para sa mga Kabataan",
+    "description": "Isang unang paglakad kasama si Jesus, para sa mga kabataang mambabasa. Sinasalubong ka ni Charles Spurgeon sa pintuan, dala ang pinakapayak na tulong para sa sinumang naghahanap ng daan patungo kay Cristo; pagkatapos, ipinakikita ng mga totoong kuwento ng mga lalaki at babaeng nagbigay ng lahat sa Kaniya kung ano ang nagiging buhay na iyon — dalawang maikling aklat sa loob ng mga tatlong linggo.",
+    "note": [
+      "Prose only (job #12548): around-the-wicket-gate and men-and-women-who-gave-everything-2 are not in tl yet, so seed_plans creates the row only once both ship. Reader addressed as ikaw (ka), warm and simple for teens; Jesus and Cristo as OWB-tl spells them. AI-written."
+    ]
+  },
+  "grace-for-every-sinner": {
+    "title": "Ang Daan Patungo sa Diyos: Biyaya para sa Bawat Makasalanan",
+    "description": "Isang buwan sa pinakamatandang mabuting balita. Ang magiliw na panawagan ni Richard Baxter sa mga hindi pa nagbabalik-loob, si D. L. Moody tungkol sa daan patungo sa Diyos, at ang “Lahat ay Biyaya” ni Charles Spurgeon — ang pinakapayak na gabay kung paano naliligtas ang isang makasalanan, at kung paano niya ito matitiyak.",
+    "note": [
+      "Prose only (job #12537): a-call-to-the-unconverted, the-way-to-god and all-of-grace are not in tl yet, so seed_plans creates the row only once all three ship. The title opens with Ang Daan Patungo sa Diyos, the title this card assumes for the tl edition of the-way-to-god; “Lahat ay Biyaya” renders All of Grace (biyaya is the tl glossary word for grace). A book job that titles either differently should bring this card into step. AI-written."
     ]
   },
   "growing-in-wisdom-18-days": {
@@ -34,6 +55,27 @@
       "Single-book LAUNCH plan (job #12539), prose shipped ahead of its book: humility-2 is not in tl yet, and this entry lets that book job land without publishing an English-titled card. The title opens with Kababaang-loob, the title it assumes for the tl edition of humility-2; the book job should keep the two in step. AI-written."
     ]
   },
+  "new-to-the-faith": {
+    "title": "Bago sa Pananampalataya",
+    "description": "Limang linggo at kalahati para sa sinumang nagsisimula pa lamang kay Cristo. Sinasalubong ka ni Charles Spurgeon sa makipot na pintuan, dala ang pinakapayak na tulong sa pagtitiwala kay Jesus; pagkatapos, ipinakikita ni R. A. Torrey, na sumulat para sa mga bagong mananampalataya, kung paano magsimula nang tama — katiyakan ng kaligtasan, ang Banal na Espiritu, ang iglesya, ang Biblia, ang panalangin, at ang pagpapatotoo. Sinasagot ng maiikling artikulo sa daan ang mga tanong ng bawat bagong Kristiyano: ano ang ebanghelyo, bakit namatay si Jesus, ano ang kahulugan ng bautismo at ng Hapunan ng Panginoon, at paano patuloy na lumago.",
+    "note": [
+      "Prose only (job #12538): around-the-wicket-gate and how-to-succeed-in-the-christian-life are not in tl yet (nor its 13 articles), so seed_plans creates the row only once all of them ship. The wicket gate is makipot na pintuan, OWB-tl Matthew 7:13’s word for the narrow gate. AI-written."
+    ]
+  },
+  "power-from-on-high": {
+    "title": "Kapangyarihan mula sa Itaas: Ang Banal na Espiritu",
+    "description": "Apat na linggo kasama si R. A. Torrey tungkol sa buhay na puspos ng Espiritu: una, ang bautismo sa Banal na Espiritu at ang kapangyarihang dulot nito para sa paglilingkod; pagkatapos, ang mas malawak na pag-aaral tungkol sa Persona at gawain ng Espiritung nananahan sa bawat mananampalataya.",
+    "note": [
+      "Prose only (job #12543): baptism-with-the-holy-spirit and the-person-and-work-of-the-holy-spirit are not in tl yet, so seed_plans creates the row only once both ship. Kapangyarihan mula sa itaas is OWB-tl Luke 24:49’s wording (mabihisan kayo ng kapangyarihan mula sa itaas); Banal na Espiritu as OWB-tl and the tl glossary have it. AI-written."
+    ]
+  },
+  "praying-men": {
+    "title": "Mga Taong Nananalangin: Isang Paaralan ng Panalangin kasama si E. M. Bounds",
+    "description": "Pitong linggo sa pugon ng pamamagitan sa panalangin kasama ang dakilang apostol ng panalangin. Nagsisimula si E. M. Bounds sa sariling pangangailangan ng mangangaral sa kapangyarihan, pagkatapos ay inilalahad ang layuning nagpapatagumpay sa panalangin, at ang pangangailangang ginagawa itong buong gawain ng buhay Kristiyano.",
+    "note": [
+      "Prose only (job #12542): power-through-prayer, purpose-in-prayer and necessity-of-prayer are not in tl yet, so seed_plans creates the row only once all three ship. The card echoes the three titles in lower case (kapangyarihan, layunin, pangangailangan); intercession is pamamagitan sa panalangin, the tl glossary term. AI-written."
+    ]
+  },
   "school-of-prayer-31-days": {
     "title": "31 Araw sa Paaralan ng Panalangin",
     "description": "Isang buwan kasama si Andrew Murray sa paanan ng nag-iisang Guro. Bawat araw ay nagbubukas ng isa sa mga salita mismo ni Jesus tungkol sa panalangin, mula sa “Panginoon, turuan Mo po kaming manalangin” hanggang sa mga pangako ng huling gabi, at nagtatapos sa isang panalangin. Isang aralin bawat araw, mga sampung minuto, patungo sa pamamagitan sa panalangin at sa isang buhay na puspos ng panalangin.",
@@ -46,6 +88,20 @@
     "description": "Bumuo ng araw-araw na gawi ng pananalangin at pagbabasa ng Salita: tatlumpu’t anim na umaga kasama si Andrew Murray, isang kabanata bawat araw.",
     "note": [
       "Single-book LAUNCH plan (job #12541), prose shipped ahead of its book: the-inner-chamber is not in tl yet, and this entry lets that book job land without publishing an English-titled card. Silid-Dalanginan (the prayer room) renders the inner chamber of Matthew 6:6, where OWB-tl has silid; the title assumes Ang Silid-Dalanginan for the tl edition, and the book job should keep the two in step. AI-written."
+    ]
+  },
+  "the-pilgrims-way": {
+    "title": "Ang Daan ng Peregrino",
+    "description": "Ang daan pauwi, sa tatlong klasikong akda. Sinasalubong ni Charles Spurgeon ang naghahanap sa makipot na pintuan, sinusundan ng walang-kamatayang alegorya ni John Bunyan ang peregrino sa buong daan hanggang sa Lungsod ng Langit, at ipinakikita ng sariling patotoo ni Bunyan ang biyayang sumagana sa pinakamasama sa mga makasalanan.",
+    "note": [
+      "Prose only (job #12546): around-the-wicket-gate, pilgrims-progress and grace-abounding are not in tl yet, so seed_plans creates the row only once all three ship. Pilgrim is peregrino and the Celestial City Lungsod ng Langit, as in family-devotions-pilgrims-journey; the wicket gate is OWB-tl Matthew 7:13’s makipot na pintuan, and the chief of sinners echoes OWB-tl 1 Timothy 1:15 (ako ang pinakamasama sa kanila). AI-written."
+    ]
+  },
+  "the-puritan-heart": {
+    "title": "Ang Puso ng mga Puritano",
+    "description": "Walong linggo kasama ang tatlong dalubhasa sa panloob na buhay. Hinihilom ni Richard Sibbes ang tambong nabaluktot, nakikipagdigma si John Owen sa kasalanang nananahan pa rin sa loob, at isinasandig ni Thomas Watson ang buong pakikibaka sa pangakong ang lahat ng bagay ay nagtutulungan at humahantong sa ikabubuti.",
+    "note": [
+      "Prose only (job #12545): the-bruised-reed, mortification-of-sin and all-things-for-good are not in tl yet, so seed_plans creates the row only once all three ship. The bruised reed is OWB-tl Matthew 12:20’s tambong nabaluktot, and the promise is OWB-tl Romans 8:28’s own words (ang lahat ng bagay ay nagtutulungan at humahantong sa ikabubuti). AI-written."
     ]
   }
 }

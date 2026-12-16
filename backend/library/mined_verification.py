@@ -110,6 +110,7 @@ OWB_LANGUAGE_NAMES = {
     "Spanish": "es", "French": "fr", "Portuguese": "pt", "Hindi": "hi",
     "Ukrainian": "uk", "Vietnamese": "vi", "Korean": "ko", "Russian": "ru",
     "Chinese": "zh", "Indonesian": "id", "Persian": "fa", "Tagalog": "tl",
+    "Arabic": "ar",
 }
 _OWB_REF = re.compile(
     r"^(?P<book>(?:[1-3]\s)?[A-Za-z][A-Za-z ]*?)\s+(?P<ch>\d{1,3})\s*:\s*(?P<v1>\d{1,3})[ab]?"

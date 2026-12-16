@@ -1,0 +1,145 @@
+{
+ "kind": "sermon",
+ "slug": "the-guiding-pillar",
+ "language": "pt",
+ "job_issue": 11286,
+ "note": [
+  "Scripture authority is the Open Word Bible (OWB), Portuguese, Balanced edition (CC0), bundled as library/data/bible/owb-pt-b.json.gz and read offline (owb-pt). Quotations were taken from OWB verbatim wherever the preacher recites a verse, with or without quote marks.",
+  "A `mined` row is a quotation whose every piece (pieces joined by an ellipsis allowed) is a verbatim span of the cited OWB verse(s), checked mechanically against the bundle with punctuation and case folded. A `self_rendered` row is the preacher's own adaptation (re-personed, paraphrased, quoted from an older version whose wording the argument depends on, or absent from OWB) rendered by the translator."
+ ],
+ "references": [
+  {
+   "reference": "Numbers 9:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 0
+  },
+  {
+   "reference": "Hebrews 11:40",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 1
+  },
+  {
+   "reference": "Habakkuk 3:4",
+   "status": "self_rendered",
+   "block_index": 5
+  },
+  {
+   "reference": "1 Timothy 1:17",
+   "status": "self_rendered",
+   "block_index": 5
+  },
+  {
+   "reference": "1 Timothy 6:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 5
+  },
+  {
+   "reference": "1 John 2:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 5
+  },
+  {
+   "reference": "Hebrews 10:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 6
+  },
+  {
+   "reference": "John 14:9",
+   "status": "self_rendered",
+   "block_index": 6
+  },
+  {
+   "reference": "Numbers 10:36",
+   "status": "self_rendered",
+   "block_index": 7
+  },
+  {
+   "reference": "Isaiah 4:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 7
+  },
+  {
+   "reference": "Numbers 9:21-22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 12
+  },
+  {
+   "reference": "John 8:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 13
+  },
+  {
+   "reference": "Psalm 48:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 13
+  },
+  {
+   "reference": "Psalm 23:4",
+   "status": "self_rendered",
+   "block_index": 13
+  },
+  {
+   "reference": "Revelation 14:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 13
+  },
+  {
+   "reference": "Numbers 9:18-19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 16
+  },
+  {
+   "reference": "Numbers 9:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 16
+  },
+  {
+   "reference": "Numbers 9:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 16
+  },
+  {
+   "reference": "Numbers 9:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 16
+  },
+  {
+   "reference": "Numbers 9:23",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 16
+  },
+  {
+   "reference": "Joshua 3:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 17
+  },
+  {
+   "reference": "Micah 2:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 20
+  },
+  {
+   "reference": "Psalm 107:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 20
+  }
+ ]
+}

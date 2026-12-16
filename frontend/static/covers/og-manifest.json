@@ -24880,6 +24880,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/acts-of-the-apostles": {
+			"ground": "966c6d1a7cac043e5f0d513219469eaa9e792167db50fdb534abc5fa0e50e1dc",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/after-his-heart": {
 			"ground": "b0f1b83b39058843474301f3301f86b7868b80a12cc2278e22eb2e250200484f",
 			"style": "originals",
@@ -60814,6 +60829,73 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/a-retrospect-children": {
+			"ground": "f20ef90d8785c350fa7f7302f8ace65f0ae1bd2d162608d7587ee9b9d7cae960",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.15,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[154, 102, 446, 131]
+				],
+				"title": [
+					[74, 314, 526, 389]
+				],
+				"edition": [
+					[150, 392, 450, 436]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				321,
+				474
+			]
+		},
+		"tl/amanda-smith-autobiography-children": {
+			"ground": "b3f09c983e24fd9aa3972e2a938526edb3bfe618efb77e46c9120d674de89143",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.1,
+			"lift": 1.05,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[103, 102, 497, 131]
+				],
+				"title": [
+					[100, 283, 500, 358],
+					[114, 345, 486, 420]
+				],
+				"edition": [
+					[150, 423, 450, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
+			]
+		},
 		"tl/around-the-wicket-gate": {
 			"ground": "14a6a77b6503c7ef692d32d9978e7e2ecfbc937a3d5b66f1abacc090eaf92a8a",
 			"style": "revival",
@@ -60863,6 +60945,36 @@
 				238,
 				556
 			]
+		},
+		"tl/baptism-with-the-holy-spirit": {
+			"ground": "9b44e46d1b8dac1e4274514aafca1f94a3dcf25405b292ea137db069c13a8d5a",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0.085,
+			"caps": false,
+			"sitemark": null
+		},
+		"tl/brave-for-god-3": {
+			"ground": "a8d0571fdf70b7c612c92daa9152b16772ce25d8b102301815cbb4d5652a65f8",
+			"style": "young",
+			"volume": "3",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
 		},
 		"tl/epistles-of-ignatius": {
 			"ground": "6668f605befcb0117c43e9cf7c39b37078259118cc557a200d821d1be0e47d4e",
@@ -60928,6 +61040,55 @@
 			"middle": [
 				275,
 				520
+			]
+		},
+		"tl/pilgrims-progress-teens": {
+			"ground": "2b6a2d80c681bc4d98f9f9bdd78ceaff56aa01f3358ecf6ff60150566ad59c9a",
+			"style": "press",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "teenposter/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"tl/talks-to-the-farmer-children": {
+			"ground": "c73539b45f1904da69670d39722e5ff4cb313afa89790f3c34c476cf47b5b83c",
+			"style": "young",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.4,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[97, 102, 503, 131]
+				],
+				"title": [
+					[107, 283, 493, 358],
+					[55, 345, 545, 420]
+				],
+				"edition": [
+					[150, 423, 450, 467]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				504
 			]
 		},
 		"to-autolycus": {

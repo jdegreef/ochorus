@@ -1,0 +1,30 @@
+{
+ "kind": "sermon",
+ "slug": "in-money-matters",
+ "language": "pt",
+ "job_issue": 11267,
+ "pull_request": null,
+ "note": [
+  "Scripture authority is the Open Word Bible (OWB), Portuguese, Balanced edition (CC0), bundled as library/data/bible/owb-pt-b.json.gz and read offline (owb-pt), per the founder's standing rule for this batch (OWB only).",
+  "A `mined` row is a quotation whose every piece (pieces joined by an ellipsis allowed) is a verbatim span of the cited OWB verse(s), checked mechanically against the bundle with punctuation and case folded. A `self_rendered` row is the translator's rendering, used where OWB's wording loses the point the author argues from (or the author re-personed or paraphrased the verse); the reviewer should compare it with OWB."
+ ],
+ "references": [
+  {
+   "reference": "Ephesians 4:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 0
+  },
+  {
+   "reference": "Matthew 6:31",
+   "status": "self_rendered",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Corinthians 16:1-2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 2
+  }
+ ]
+}

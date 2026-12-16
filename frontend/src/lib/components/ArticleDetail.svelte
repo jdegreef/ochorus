@@ -399,7 +399,7 @@
 					<a href={inArticleLang(`/books/${lead.slug}`)} class="w-14 shrink-0" tabindex="-1" aria-hidden="true">
 						<BookCover book={lead} />
 					</a>
-					<div class="min-w-0 flex-1">
+					<div class="teaser-text min-w-0">
 						<p class="eyebrow text-accent">{t('articles.readInFull')}</p>
 						<a href={inArticleLang(`/books/${lead.slug}`)} class="teaser-title">{lead.title}</a>
 						<p class="text-small text-muted">{lead.author.name}</p>
@@ -711,6 +711,7 @@
 	/* "Read it in full": the lead book, after the article. */
 	.book-teaser {
 		display: flex;
+		flex-wrap: wrap;
 		align-items: center;
 		gap: 1rem;
 		margin: 1.75rem 0 2rem;
@@ -720,8 +721,14 @@
 		background: var(--color-surface);
 		font-family: var(--font-sans);
 	}
+	/* The words keep at least 10rem beside the cover; on a narrow phone the
+	   button drops to its own line instead of sitting on the title. */
+	.teaser-text {
+		flex: 1 1 10rem;
+	}
 	.book-teaser .teaser-title {
 		display: block;
+		overflow-wrap: break-word;
 		font-family: var(--font-display);
 		font-size: var(--fs-h3);
 		font-weight: 600;

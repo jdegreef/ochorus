@@ -1,0 +1,74 @@
+{
+ "kind": "sermon",
+ "slug": "a-young-mans-best-counsellor",
+ "language": "es",
+ "job_issue": 11312,
+ "references": [
+  {
+   "reference": "Proverbs 1:1-19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 0
+  },
+  {
+   "reference": "Proverbs 1:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 2
+  },
+  {
+   "reference": "Proverbs 1:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 3
+  },
+  {
+   "reference": "Proverbs 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 5
+  },
+  {
+   "reference": "1 Timothy 4:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 6
+  },
+  {
+   "reference": "Proverbs 1:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 7
+  },
+  {
+   "reference": "Psalm 89:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 7
+  },
+  {
+   "reference": "James 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 8
+  },
+  {
+   "reference": "Luke 12:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 8
+  },
+  {
+   "reference": "Proverbs 1:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 12
+  },
+  {
+   "reference": "Psalm 49:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 15
+  }
+ ]
+}

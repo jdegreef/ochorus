@@ -40,7 +40,7 @@ class AdminTrendsTests(TestCase):
         for series in ("readers", "signups", "reading_seconds"):
             self.assertEqual(len(pulse[series]["weekly"]), 8, series)
 
-    def test_languages_carry_level1_and_dated_health(self):
+    def test_languages_carry_their_level_and_dated_health(self):
         LanguageHealthSnapshot.objects.create(
             language="sw",
             date=timezone.localdate() - timedelta(days=1),
@@ -54,7 +54,8 @@ class AdminTrendsTests(TestCase):
         sw = rows["sw"]
         self.assertEqual([p["health"] for p in sw["health"]], [40])
         self.assertIn("date", sw["health"][0])
-        self.assertEqual(set(sw["level1"]), {"done", "total"})
+        self.assertEqual(set(sw["level"]), {"number", "name", "done", "total"})
+        self.assertEqual(sw["level"]["number"], 1)  # nothing translated yet
 
     def test_the_dashboard_never_writes_a_health_snapshot(self):
         before = LanguageHealthSnapshot.objects.count()

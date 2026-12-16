@@ -16,10 +16,10 @@
 import * as web from './web';
 import { backStack } from './back';
 import { makeAuthStorage, type AuthStorage } from './authStorage';
-import type { AppShellHooks } from './native';
+import type { AppShellHooks, GoogleIdTokenResult } from './native';
 import type { ShareData, ShareResult } from './web';
 
-export type { ShareData, ShareResult, AppShellHooks, AuthStorage };
+export type { GoogleIdTokenResult, ShareData, ShareResult, AppShellHooks, AuthStorage };
 
 /**
  * True in the app's bundle, false on the website. A build-time constant
@@ -35,6 +35,20 @@ export const IS_APP: boolean = __APP__;
  * reading of PUBLIC_SITE_URL that the app's CSP img-src admits.
  */
 export const APP_ASSET_ORIGIN: string = __APP_ASSET_ORIGIN__;
+
+/**
+ * Which phone the app is running on: 'android' or 'ios', and '' on the
+ * website. Read from the `Capacitor` global that the native shell injects
+ * before the bundle runs, so it is known synchronously at startup (no
+ * @capacitor/* import here, which would reach the website's bundle).
+ */
+export const APP_PLATFORM: 'android' | 'ios' | '' = IS_APP ? readAppPlatform() : '';
+
+function readAppPlatform(): 'android' | 'ios' | '' {
+	if (typeof window === 'undefined') return '';
+	const name = (window as { Capacitor?: { getPlatform?(): string } }).Capacitor?.getPlatform?.();
+	return name === 'android' || name === 'ios' ? name : '';
+}
 
 const native = () => import('./native');
 
@@ -78,6 +92,17 @@ export async function shareFile(blob: Blob, filename: string, text: string): Pro
  *  on the website. */
 export async function openExternal(url: string): Promise<void> {
 	return IS_APP ? (await native()).openExternal(url) : web.openExternal(url);
+}
+
+/**
+ * Sign in with the Google account on the phone (Android's Credential
+ * Manager), for $lib/auth to trade for a session. `webClientId` is the OAuth
+ * WEB client (the one Supabase checks the token's audience against);
+ * `hashedNonce` is the SHA-256 Google signs into the token. Always `failed`
+ * on the website, which signs in with Google its own way.
+ */
+export async function googleIdToken(webClientId: string, hashedNonce: string): Promise<GoogleIdTokenResult> {
+	return IS_APP ? (await native()).googleIdToken(webClientId, hashedNonce) : 'failed';
 }
 
 /** Match the phone's status bar to the theme (`color` = the theme's ground).

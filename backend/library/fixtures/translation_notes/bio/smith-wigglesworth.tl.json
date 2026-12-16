@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "smith-wigglesworth",
+ "language": "tl",
+ "job_issue": 12490,
+ "note": [
+  "Wigglesworth's watchword “only believe” is Jesus' word to Jairus (Mark 5:36b) and takes OWB-tl's wording, “Manampalataya ka lamang”; the bio's “two words” become three in Tagalog accordingly."
+ ],
+ "references": [
+  {
+   "reference": "Mark 5:36b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}

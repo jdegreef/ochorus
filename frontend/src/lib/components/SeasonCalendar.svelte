@@ -224,6 +224,14 @@
 		letter-spacing: 0.06em;
 		color: var(--color-muted);
 	}
+	/* A phone's day cell is ~72px: spaced capitals clipped French
+	   "AUJOURD'HUI" (85px). Plain case fits every locale's word. */
+	@media (max-width: 479.98px) {
+		.today-label {
+			text-transform: none;
+			letter-spacing: 0;
+		}
+	}
 	.door.locked {
 		border-style: dashed;
 		color: var(--color-muted);

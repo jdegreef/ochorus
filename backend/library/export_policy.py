@@ -883,11 +883,13 @@ EXPORT_PILOT = frozenset({
     ("1-timothy", "vi"),
     ("2-timothy", "vi"),
     # The Hindi Bible: OWB's Hindi Balanced text
-    # (build_owb_book --language hi), beginning with three Gospels and Genesis.
+    # (build_owb_book --language hi), beginning with three Gospels and Genesis,
+    # then Acts.
     ("genesis", "hi"),
     ("gospel-of-mark", "hi"),
     ("gospel-of-luke", "hi"),
     ("gospel-of-john", "hi"),
+    ("acts-of-the-apostles", "hi"),
 })
 
 

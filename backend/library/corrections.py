@@ -2575,6 +2575,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # fa
             ('<p>در این روایت دلنشین نمونهٔ دیگری می‌ب',
              '<blockquote><em>«همهٔ آنچه را ... کرده‌ای شنیده‌ام: اینکه پدر و مادر و سرزمین زادگاهت را ترک کردی و نزد قومی آمدی که پیش‌تر هرگز نمی‌شناختی. خداوند تو را برای آنچه کرده‌ای پاداش دهد. مزد کامل خود را از خداوند، خدای اسرائیل، بیابی که زیر بال‌هایش پناه آورده‌ای» (روت 2:11-12).</em></blockquote>'),
+            # tl
+            ("<p>Sa kawili-wiling salaysay na ito",
+             '<blockquote><em>“Narinig ko ang buong salaysay ng ginawa mo … kung paano mo iniwan ang iyong ama at ina at ang lupaing sinilangan mo, at pumarito ka sa isang bayang hindi mo pa nakikilala kailanman. Gantihan ka nawa ng PANGINOON sa iyong ginawa. Tanggapin mo nawa ang buo mong gantimpala mula sa PANGINOON, ang Diyos ng Israel, na sa ilalim ng Kaniyang mga pakpak ay pumarito ka upang manganlong” (Ruth 2:11, 12).</em></blockquote>'),
         ],
     },
     "self-denial-versus-self-assertion": {
@@ -2631,6 +2634,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # ja
             ('<p>本当の子どもにとって',
              '<blockquote><em>「主なる神は、太陽であり、盾である。<br/>主は恵みと誉れをお与えになり、<br/>非の打ちどころなく歩む者たちに、<br/>良いものを何一つ惜しむことはなさらない。」<br/></em>——詩篇84:11。</blockquote>'),
+            # pt
+            ('<p>Como é agradável ao coração',
+             '<blockquote><em>"O SENHOR DEUS é sol e escudo:<br/> o SENHOR dará graça e glória:<br/> "Nenhum bem negará<br/> aos que andam retamente."<br/></em>—SALMOS 84:11.</blockquote>'),
         ],
     },
     "under-the-shepherds-care": {
@@ -2864,6 +2870,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # fa
             ('<p>بهترین گواه مسیحیت، زندگی‌ای همانند م',
              '<p>«هر که می‌خواهد آب حیات را رایگان بگیرد»<br/> (مکاشفه 22:17)</p>'),
+            # tl
+            ("<p>ANG pinakamabuting katibayan ng Cristianismo ",
+             "<p>“Ang sinumang may ibig ay kumuha ng tubig ng buhay, nang walang bayad”<br/> (Pahayag 22:17)</p>"),
         ],
     },
     "essentials-of-prayer": {
