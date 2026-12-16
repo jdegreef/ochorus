@@ -34826,6 +34826,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/proverbs": {
+			"ground": "4883eb2f64a9d841c914649d65d4cd4c08f5b21fe2faadd413def2f5c53ac8fa",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d9561bf1959a595de1e5278eb5566149ba57271ecfd5796a43f78117d8a6a799",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/psalms": {
 			"ground": "aae512d4e7fa1b0dfa646431139a9db671f9760963626a139db5921b02a53551",
 			"style": "devotional",
