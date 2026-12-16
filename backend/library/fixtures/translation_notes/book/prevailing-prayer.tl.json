@@ -1,0 +1,1391 @@
+{
+ "kind": "book",
+ "slug": "prevailing-prayer",
+ "language": "tl",
+ "job_issue": 12346,
+ "pull_request": null,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work (registered 2026-12-16). A `mined` row is a quotation whose words are exact OWB-tl; a `self_rendered` row is a verse the author adapts, re-persons or paraphrases, rendered by the translator."
+ ],
+ "references": [
+  {
+   "reference": "James 5:17a",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 9:29",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 6:12",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 11:41b",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 11:42",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 12:27",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 12:28a",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 12:28b",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 22:41",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 11:1b",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 18:13b",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 15:25b",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 23:42",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 14:30b",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 23:34a",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Acts 16:30b",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Genesis 30:1b",
+   "status": "mined",
+   "chapter_order": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Genesis 28:20b",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Daniel 9:3",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Daniel 9:4",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 6:1",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 6:2",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 6:3",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 5:8b",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Job 40:3",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Job 40:4",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Job 38:3a",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Job 42:5",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Job 42:6",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 8:8a",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 9:18",
+   "status": "self_rendered",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Mark 1:40",
+   "status": "self_rendered",
+   "chapter_order": 2
+  },
+  {
+   "reference": "Mark 7:25b",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 5:12b",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 1:14b",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Ecclesiastes 5:1",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Ecclesiastes 5:2",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 6:9b",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Hebrews 12:28b",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Hebrews 12:29",
+   "status": "mined",
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Daniel 9:5",
+   "status": "self_rendered",
+   "chapter_order": 3,
+   "note": "Brooks splits the verse into his seven aggravations; OWB-tl words recast in first person plural"
+  },
+  {
+   "reference": "Daniel 9:6",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "Isaiah 6:5a",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Daniel 9:20",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Daniel 9:21",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Daniel 9:22",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Samuel 12:13a",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 32:5",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 51:3",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 51:4a",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Exodus 8:8b",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 18:11b",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 18:13b",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 59:1",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 59:2",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 59:3",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 1:10",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 1:11",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 1:12",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 1:13",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 1:14",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 1:15",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 1:16",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 1:17",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 1:18",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Proverbs 28:9",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 139:23",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 139:24",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Deuteronomy 32:29",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "note": "OWB-tl wording differs from the KJV 'Oh that they would consider their latter end'; follows OWB"
+  },
+  {
+   "reference": "Psalm 4:4b",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "note": "OWB-tl 'pag-isipan ninyo ito sa inyong puso' for KJV 'commune with your own heart'"
+  },
+  {
+   "reference": "Mark 9:33",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 9:34",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 9:35",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 9:36",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 9:37",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 10:35",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 10:36",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 10:37",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 10:38",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 10:39",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 10:40",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 10:41",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 10:42",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 10:43",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 10:44",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 10:45",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 26:38a",
+   "status": "self_rendered",
+   "chapter_order": 3
+  },
+  {
+   "reference": "1 John 3:20",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 John 3:21",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 John 3:22",
+   "status": "mined",
+   "chapter_order": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 19:8b",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Romans 12:2a",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Exodus 22:1",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Exodus 22:5",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Exodus 22:6",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Leviticus 6:2",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Leviticus 6:3",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Leviticus 6:4",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Leviticus 6:5",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Numbers 5:5",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Numbers 5:6",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Numbers 5:7",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Numbers 5:8",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 58:4",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 58:5",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 58:6",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 58:7",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 58:8",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 58:9a",
+   "status": "mined",
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 3:8",
+   "status": "self_rendered",
+   "chapter_order": 4,
+   "note": "allusion, recast in the third person"
+  },
+  {
+   "reference": "Psalm 35:13",
+   "status": "self_rendered",
+   "chapter_order": 4,
+   "note": "Moody's 'returned into his own bosom' follows the KJV; OWB-tl reads differently, so the phrase is rendered from the English"
+  },
+  {
+   "reference": "1 Thessalonians 5:18a",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 33:1b",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 63:8",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 36:8b",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 149:1b",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 149:2b",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 149:5",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 149:6a",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Chronicles 5:11",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Chronicles 5:12",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Chronicles 5:13",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Chronicles 5:14",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Chronicles 20:20",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Chronicles 20:21",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Chronicles 20:22",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Job 1:21b",
+   "status": "self_rendered",
+   "chapter_order": 5,
+   "note": "Adams paraphrases Job"
+  },
+  {
+   "reference": "Psalm 50:15",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Philippians 4:6",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Colossians 1:3",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Hebrews 13:15",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 6:9b",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Romans 8:14",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 John 3:10a",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 6:12",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "note": "OWB-tl says 'pagkakautang' (debts) where Moody quotes the liturgical 'trespasses'; follows OWB"
+  },
+  {
+   "reference": "Matthew 6:14",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 6:15",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 5:23",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 5:24",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 23:34a",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Jeremiah 31:34b",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Ezekiel 18:22",
+   "status": "self_rendered",
+   "chapter_order": 6,
+   "note": "paraphrase"
+  },
+  {
+   "reference": "Hebrews 8:12b",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Peter 2:7",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "note": "fragment 'isang taong matuwid'"
+  },
+  {
+   "reference": "Jeremiah 50:20",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 18:15",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 18:21",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 18:22a",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "note": "OWB-tl reads 'pitumpu't pitong ulit' (seventy-seven times) where the KJV has 'seventy times seven'; follows OWB, including Moody's echo of it"
+  },
+  {
+   "reference": "Psalm 32:1",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 32:2",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 32:3",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 32:4",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 32:5",
+   "status": "mined",
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 Corinthians 12:4",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 Corinthians 12:5",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 13:35",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 Corinthians 1:10",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 Corinthians 1:11",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 Corinthians 1:12",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 Corinthians 1:13",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Jude 1:3",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "note": "fragment 'kaligtasang taglay nating lahat'"
+  },
+  {
+   "reference": "John 13:34a",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "James 1:5",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "James 1:6a",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Mark 11:24",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 15:25b",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 15:26",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 15:27",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 15:28a",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 7:6-7",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "note": "the centurion's message, paraphrased by Moody"
+  },
+  {
+   "reference": "Matthew 8:10b",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 4:49",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Acts 7:59b",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 20:29b",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Isaiah 9:6b",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "note": "OWB-tl's titles differ from the KJV 'the mighty God, the everlasting Father, the Prince of Peace'; follows OWB"
+  },
+  {
+   "reference": "1 John 5:4b",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "note": "Rutherford's allusion"
+  },
+  {
+   "reference": "Matthew 21:19",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 21:20",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 21:21",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 21:22",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 14:12",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 14:13",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 14:14",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 15:7",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 16:23b",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 16:24",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 6:33",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "note": "hymn line"
+  },
+  {
+   "reference": "John 16:24b",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 11:9b",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 7:7",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Luke 18:39b",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Thessalonians 3:1",
+   "status": "self_rendered",
+   "chapter_order": 9,
+   "note": "allusion: 'the Word of God had free course'"
+  },
+  {
+   "reference": "Matthew 6:10b",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 121:1",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "note": "Spurgeon's allusion"
+  },
+  {
+   "reference": "Deuteronomy 3:25",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "note": "paraphrase"
+  },
+  {
+   "reference": "Deuteronomy 34:6",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "note": "'God buried him': OWB-tl's own wording reads 'Inilibing niya siya'; the phrase is rendered to name God"
+  },
+  {
+   "reference": "Matthew 17:5b",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 11:26",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Corinthians 12:7",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "note": "'ang tinik sa laman' from OWB-tl's wording"
+  },
+  {
+   "reference": "Romans 8:28a",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 15:7",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:25",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:26",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:27",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:28",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:29",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:30",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:31",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:32",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:33",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:37",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:38",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:39",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:40",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Lamentations 3:41",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 15:7",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "James 4:3a",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Acts 22:10a",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "note": "Moody quotes Acts 9:6 KJV; OWB-tl lacks that clause there, so Paul's question is given from Acts 22:10"
+  },
+  {
+   "reference": "Luke 23:42",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Jeremiah 32:17",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Jeremiah 33:3",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 84:11c",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Proverbs 12:1b",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "note": "allusion 'hated reproof'"
+  },
+  {
+   "reference": "Matthew 19:26b",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Acts 26:28",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "note": "'almost persuaded' follows the KJV; OWB-tl words Agrippa differently"
+  },
+  {
+   "reference": "Proverbs 12:10b",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Hebrews 7:25a",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 1:21b",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Philippians 4:13",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "note": "OWB-tl has no 'Christ' in the verse (KJV: 'through Christ which strengtheneth me'); follows OWB"
+  }
+ ]
+}
