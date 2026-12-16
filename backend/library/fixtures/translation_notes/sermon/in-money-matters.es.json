@@ -1,0 +1,38 @@
+{
+ "kind": "sermon",
+ "slug": "in-money-matters",
+ "language": "es",
+ "job_issue": 11308,
+ "references": [
+  {
+   "reference": "Ephesians 4:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 0
+  },
+  {
+   "reference": "Matthew 6:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 1
+  },
+  {
+   "reference": "Philippians 4:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 1
+  },
+  {
+   "reference": "1 Corinthians 16:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 2
+  },
+  {
+   "reference": "1 Corinthians 16:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Spanish",
+   "block_index": 2
+  }
+ ]
+}
