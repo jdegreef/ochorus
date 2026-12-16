@@ -64329,6 +64329,42 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/religious-experience-and-journal": {
+			"ground": "4932954c66c95d33d984e14efaba2c2b19666d916ecf1433be17fc60742fb702",
+			"style": "enlightenment",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[195, 102, 405, 131]
+				],
+				"title": [
+					[149, 172, 451, 235],
+					[131, 234, 469, 297],
+					[122, 296, 478, 359]
+				],
+				"subtitle": [
+					[91, 423, 509, 451],
+					[149, 451, 451, 479]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				479
+			]
+		},
 		"tl/rooted-1": {
 			"ground": "74a4915d2f276eb3d35290cfc9df72f2f7ee1a7feeff8ef8e71b2cd9b2bdbfc2",
 			"style": "young",
