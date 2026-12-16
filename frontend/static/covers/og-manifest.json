@@ -40391,6 +40391,21 @@
 				546
 			]
 		},
+		"ko/nahum": {
+			"ground": "98b8dda73f9cffea2ed156c5b37ef42613ba46a081f57012a9ec33d2ad39daa9",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "310cab86ce1226d166152b27305872233c53506e90f75483ebebfe66926f8267",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/necessity-of-prayer": {
 			"ground": "e2e483df20c1ec60094095ebb48eee24ca8c2c68c320fcd76ce6cda04e342e48",
 			"style": "devotional",
