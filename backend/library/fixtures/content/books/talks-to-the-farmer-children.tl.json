@@ -1,0 +1,376 @@
+[
+{
+ "model": "library.book",
+ "fields": {
+  "author": [
+   "charles-h-spurgeon"
+  ],
+  "slug": "talks-to-the-farmer-children",
+  "language": "tl",
+  "title": "Mga Pakikipag-usap sa Magsasaka (Para sa mga Bata)",
+  "subtitle": "",
+  "description": "Nakita ni Charles Spurgeon ang katotohanan ng Diyos na nakatago sa isang karaniwang bukid — isang bukid na puno ng damo, ang binhi ng manghahasik, ang unang luntiang usbong ng tagsibol, ang mga tupa sa panahon ng paggupit, at ang kamalig sa panahon ng anihan. Isinasalaysay muli ng edisyong ito para sa mga bata ang kaniyang mga larawan mula sa bukid sa maiikli at payak na mga kabanata na ginawa upang basahin nang malakas: isang talata, isang maikling kuwento mula sa bukid, isang bagay na kahulugan nito para sa iyo, at isang maikling panalangin sa dulo.",
+  "qa": [
+   {
+    "question": "Tungkol saan ang Mga Pakikipag-usap sa Magsasaka (Para sa mga Bata)?",
+    "answer": "Ito ay bersiyong pambata ng Mga Pakikipag-usap sa Magsasaka (Talks to the Farmer) ni Charles Spurgeon. Ang bawat maikling kabanata ay kumukuha ng isang larawan mula sa buhay sa bukid — isang sirang bakod, isang manghahasik na nagtatanim ng binhi, ang unang usbong ng tagsibol, mga tupang ginugupitan, ang anihan — at marahang ipinapakita kung ano ang itinuturo nito sa atin tungkol sa Diyos, sa mga payak na salita para sa mga batang mambabasa."
+   },
+   {
+    "question": "Sino si Charles Spurgeon?",
+    "answer": "Siya ay isang tanyag na mangangaral na nanirahan sa London noong unang panahon at mahilig magpaliwanag ng malalaking katotohanan tungkol sa Diyos gamit ang mga pang-araw-araw na bagay gaya ng bukid, panahon at anihan. Iyan mismo ang dahilan kung bakit angkop na angkop sa mga bata ang kaniyang mga kuwento tungkol sa bukid."
+   },
+   {
+    "question": "Paano nakaayos ang bawat kabanata?",
+    "answer": "Maikli ang bawat kabanata at ginawa upang basahin nang malakas. Nagsisimula ito sa isang talata mula sa Biblia, nagkukuwento ng isang maliit na kuwento mula sa bukid, nagpapakita ng isang payak na bagay na kahulugan nito para sa iyo, at nagtatapos sa isang maikling panalangin."
+   },
+   {
+    "question": "Para kanino ang aklat na ito?",
+    "answer": "Para ito sa mga bata — upang basahin nang malakas ng isang nakatatanda, o basahin nang mag-isa ng isang mas malaking bata. Mayroon ding buo at hindi pinaikling Mga Pakikipag-usap sa Magsasaka ni Spurgeon para sa mas nakatatandang mambabasa, kasama ang isang bersiyong ginawa para sa mga kabataan."
+   },
+   {
+    "question": "Bakit gumagamit ito ng mga kuwento mula sa bukid upang magturo tungkol sa Diyos?",
+    "answer": "Dahil ganoon din ang ginawa ni Jesus — ang kuwento Niya tungkol sa magsasakang naghahasik ng binhi ay isa sa pinakakilala sa Biblia. Ang isang larawang nakikita mo, gaya ng isang binhi o isang tupa o isang anihan, ay tumutulong sa isang bata na maalala ang isang katotohanan nang higit na mabuti kaysa sa isang mahabang paliwanag."
+   },
+   {
+    "question": "Ano ang ilan sa mga kuwento sa aklat?",
+    "answer": "Sinusundan nito ang taon ng pagsasaka. Mayroong bukid na puno ng damo na pinabayaan ng isang tamad na lalaki, isang magsasakang naghahasik ng kaniyang mga binhi, ang hamog na nagyelo na natutunaw pagdating ng tagsibol, ang unang luntiang usbong na tumutulak paitaas mula sa lupa, mga tupa sa panahon ng paggupit, ang kawawang si Ruth na namumulot ng butil, at ang anihang ligtas na naipon sa kamalig. Ang bawat maliit na kuwento ay nagtuturo ng isang payak na bagay tungkol sa Diyos."
+   }
+  ],
+  "publication_year": null,
+  "source_type": "ai_translation",
+  "source_url": "",
+  "attribution": "© Ochorus. Isang muling pagsasalaysay ng Ochorus para sa mga batang mambabasa ng Mga Pakikipag-usap sa Magsasaka (Talks to the Farmer) ni Charles H. Spurgeon, na pampublikong pag-aari. Amin ang paraan ng pagsasalaysay, malayang basahin at ibahagi. Ang mga sipi ng Banal na Kasulatan sa edisyong ito ay mula sa Open Word Bible (OWB), edisyong Balanced (pampublikong pag-aari, CC0).",
+  "cover_url": "/covers/art/talks-to-the-farmer-children.jpg",
+  "pdf_url": "",
+  "cover_color": "",
+  "sort_order": 21,
+  "is_published": true,
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "tl"
+  ],
+  "order": 1,
+  "title": "Ang Bukid ng Tamad",
+  "body_html": "<blockquote>“Napadaan ako sa bukid ng isang tamad… at nakita kong may tumubong tinik sa lahat ng dako, natakpan ng damo ang lupa” — mula sa Mga Kawikaan 24</blockquote> <p>Isang araw ay naglakad-lakad ang marunong na si Haring Solomon, at huminto siya upang tingnan ang isang maliit na bukid. Naku — napakagulo nito! Tumubo kahit saan ang matitinik na damo at dawag. Halos hindi mo na makita ang lupa.</p> <p>Ngayon, ang lalaking may-ari ng bukid na iyon ay hindi masamang tao. Hindi siya kailanman nagtanim kahit isang damo. Kaya paano ito napuno ng mga damo?</p> <p>Ito ang sagot, at medyo nakagugulat ito. Wala siyang ginawa kahit ano! Tamad siya. Hindi niya kailanman binunot ang mga damo, at hindi siya kailanman nagtanim ng mabubuting binhi. At alam mo ba? Hindi kailanman nananatiling walang laman ang isang bukid. Kung hindi ka magpapatubo ng mabubuting halaman dito, kusang tutubo ang mga damo. Walang kailangang magtanim ng damo — basta na lang silang dumarating.</p> <p>Medyo kahawig ng bukid na iyon ang iyong puso. Ang mabubuting bagay na ginagawa mo — ang pagdarasal, ang pagiging mabait, ang pagsasabi ng totoo, ang pagsunod — ay parang mabubuting halamang tumutubo. Ngunit kung titigil ka sa paggawa ng mabubuting bagay at wala ka nang gagawin, iba ang tutubo, nang kusa. Pagkamainitin ng ulo. Masasakit na salita. Pagkalimot sa Diyos.</p> <p>Kaya huwag kang maghintay! Huwag mong sabihing, “Bukas na lang ako magpapakabait.” Laging “bukas” ang sinasabi ng tamad na lalaki, at naging damuhan ang buo niyang bukid. Magtanim ka ng mabuting binhi ngayon — isang mabait na salita, isang maikling panalangin — at hayaan itong lumago.</p> <p><em>Mahal na Diyos, tulungan Mo akong huwag maging tamad. Tulungan Mo akong magtanim ng mabubuting bagay sa aking puso ngayon, at huwag nang maghintay hanggang bukas. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang nakita ni Haring Solomon nang mapadaan siya sa bukid ng tamad na lalaki?",
+    "answer": "Isang magulong bukid na puno ng matitinik na damo at dawag, napakakapal kaya halos hindi mo na makita ang lupa."
+   },
+   {
+    "question": "Hindi kailanman nagtanim ng damo ang tamad na lalaki. Kaya bakit puno ng mga ito ang kaniyang bukid?",
+    "answer": "Dahil wala siyang ginawa kahit ano. Hindi siya kailanman nagbunot ng damo o nagtanim ng mabubuting binhi, at hindi kailanman nananatiling walang laman ang isang bukid — kusang tumutubo ang mga damo."
+   },
+   {
+    "question": "Ano ang isang mabuting binhi na maaari mong itanim sa iyong puso ngayon, sa halip na maghintay hanggang bukas?",
+    "answer": "Ang punto ng kabanata: huwag mong sabihing “Bukas na lang ako magpapakabait.” Magtanim ka ng mabuting binhi ngayon — isang mabait na salita o isang maikling panalangin — at hayaan itong lumago."
+   }
+  ],
+  "word_count": 293
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "tl"
+  ],
+  "order": 2,
+  "title": "Ang Sirang Bakod",
+  "body_html": "<blockquote>“Napadaan ako sa bukid ng isang tamad… natakpan ng damo ang lupa, at gumuho ang pader nitong bato.” — mula sa Mga Kawikaan 24</blockquote> <p>Isang araw, naglakad-lakad ang marunong na si Haring Solomon. Huminto siya sa tabi ng isang maliit na bukid, at matagal niya itong tinitigan.</p> <p>Napakagulo nito! Tumubo kahit saan ang mga damo at matitinik na dawag. At ang pader na bato sa paligid ng bukid ay gumuho na, at may malalaking puwang ito.</p> <p>Ngayon, ang lalaking may-ari ng bukid na iyon ay hindi masamang tao. Hindi niya kailanman <em>giniba</em> ang pader. Iyan ang nakatatawang bahagi. Tamad lang talaga siya. Kapag may batong nalaglag, sinasabi niya, “Bukas ko na aayusin.” Ngunit kinabukasan, sinasabi na naman niya, “Bukas ko na aayusin.” Kaya nanatiling sira ang pader.</p> <p>At alam mo ba kung ano ang nangyayari sa isang bukid kapag sira ang pader? Nakapapasok ang lahat! Gumagala ang mga tupa at kambing sa mga puwang at kinakain ang lahat ng mabubuting halaman. Tinatangay ng hangin papasok ang mga damo at sinasakop ang bukid. At kapag malakas ang ulan, walang pader na hahawak sa mabuting lupa, kaya naaanod ito.</p> <p>Nawala sa kawawa at tamad na lalaking iyon ang buo niyang bukid — hindi dahil may ginawa siyang masama, kundi dahil <em>wala siyang ginawa kahit ano.</em></p> <p>May pader din ang iyong puso. Gawa ito sa mabubuting bagay na nag-iingat sa iyo: ang pagdarasal, ang pakikinig sa mga taong nagtuturo sa iyo tungkol sa Diyos, at ang pagiging matapang na magsabi ng “hindi” kapag may maling bagay.</p> <p>Kung tayo ay magiging tamad at pababayaan ang mabubuting bagay na iyon, nagkakaroon ng mga puwang ang pader. At saka maaaring makapasok ang lahat ng uri ng masasamang bagay.</p> <p>Kaya panatilihin mong matibay ang iyong pader! At kung may batong nalaglag, hindi mo kailangang ayusin ang lahat ngayon. Pulutin mo lang ang isang bato at ibalik ito.</p> <p><em>Mahal na Diyos, tulungan Mo akong ingatan ang mabuting pader sa paligid ng aking puso. Kapag may batong nalaglag, tulungan Mo akong ibalik ito agad. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang problema sa pader sa paligid ng bukid ng tamad na lalaki?",
+    "answer": "Gumuho na ito at may malalaking puwang, dahil tuwing may batong nalalaglag ay sinasabi niya, “Bukas ko na aayusin.”"
+   },
+   {
+    "question": "Ano ang nangyari sa bukid nang masira ang pader?",
+    "answer": "Pumasok ang mga tupa at kambing at kinain ang mabubuting halaman, tinangay ng hangin papasok ang mga damo, at inanod ng malakas na ulan ang mabuting lupa."
+   },
+   {
+    "question": "Ano ang tumutulong na panatilihing matibay ang “pader” sa paligid ng iyong puso?",
+    "answer": "Binabanggit ng kabanata ang pagdarasal, ang pakikinig sa mga taong nagtuturo sa iyo tungkol sa Diyos, at ang pagiging matapang na magsabi ng “hindi” sa mali. Kung may batong nalaglag, magbalik ka lang ng isa."
+   }
+  ],
+  "word_count": 336
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "tl"
+  ],
+  "order": 3,
+  "title": "Hamog na Nagyelo at Pagtunaw",
+  "body_html": "<blockquote>“Nagpapadala Siya ng niyebe… Ipinadadala Niya ang Kaniyang salita, at natutunaw ang yelo” — mula sa Mga Awit 147</blockquote> <p>Nakita mo na ba ang mundo sa isang malamig na umaga ng taglamig na may hamog na nagyelo? Ang lahat ay matigas, maputi at nagyeyelo. Nagiging yelo ang mga lusak. Kasintigas ng bato ang lupa.</p> <p>Pagkatapos, makalipas ang ilang sandali, umiihip ang mainit na hangin. Sumisikat ang araw. At sa loob lamang ng ilang oras, natutunaw ang lahat ng yelo at hamog na nagyelo at nagiging tubig, na para bang hindi sila kailanman naroon!</p> <p>Sino ang gumagawa niyan? Sinasabi ng Biblia na ang Diyos. Ipinadadala Niya ang hamog na nagyelo, at ipinadadala Niya ang mainit na hangin na tumutunaw dito. Kapwa sila nagmumula sa Kaniya.</p> <p>Maaari ring mangyari ang ganiyang bagay sa loob natin. Kung minsan ay gumagawa tayo ng mali, at pagkatapos ay nararamdaman natin ito. Nanlalamig, nalulungkot at nagsisisi ang ating puso. Ang malungkot at nagsisising pakiramdam na iyon ay medyo kahawig ng hamog na nagyelo.</p> <p>Ngunit hindi iyon ang katapusan ng kuwento! Kapag sinabi natin sa Diyos na nagsisisi tayo, ipinadadala Niya ang Kaniyang pag-ibig na gaya ng mainit na hangin ng tagsibol. Tinutunaw nito ang malamig na kalungkutan, at pinatatawad Niya tayo, at muling sumasaya at umiinit ang ating puso.</p> <p>Ang Diyos lamang ang makatutunaw ng puso nang ganiyan. Hindi natin ito kayang gawin nang mag-isa. Kaya kung sakaling makaramdam ka ng lamig at pagsisisi sa loob dahil sa isang bagay na ginawa mo, huwag kang manatiling nagyeyelo. Sabihin mo sa Diyos. Gustong-gusto Niyang ipadala ang mainit na hangin.</p> <p><em>Mahal na Diyos, kapag malamig at nagsisisi ang aking puso, pakisuyong ipadala Mo ang Iyong mainit na pag-ibig upang tunawin ito, at patawarin Mo ako. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang nangyayari sa hamog na nagyelo kapag umihip ang mainit na hangin at sumikat ang araw?",
+    "answer": "Sa loob lamang ng ilang oras, natutunaw ang lahat ng yelo at hamog na nagyelo at nagiging tubig, na para bang hindi sila kailanman naroon."
+   },
+   {
+    "question": "Sino ang nagpapadala ng hamog na nagyelo at ng mainit na hanging tumutunaw dito?",
+    "answer": "Ang Diyos. Sinasabi ng kabanata na kapwa sila nagmumula sa Kaniya."
+   },
+   {
+    "question": "Kapag nakararamdam ka ng lamig at pagsisisi sa loob dahil sa isang bagay na ginawa mo, ano ang maaari mong gawin?",
+    "answer": "Ang punto ng kabanata: huwag kang manatiling nagyeyelo — sabihin mo sa Diyos na nagsisisi ka. Gustong-gusto Niyang ipadala ang Kaniyang mainit na pag-ibig upang tunawin ang kalungkutan at patawarin ka."
+   }
+  ],
+  "word_count": 288
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "tl"
+  ],
+  "order": 4,
+  "title": "Ang Butil na Lumalago",
+  "body_html": "<blockquote>“Kung ang butil ng trigo ay hindi mahulog sa lupa at mamatay, mananatili itong iisang butil lamang; ngunit kung mamatay, mamumunga ito nang marami.” — mula sa Juan 12</blockquote> <p>Isipin mong may hawak kang isang maliit na binhi sa iyong kamay. Isa lang.</p> <p>Ngayon, paano kung itinago mo itong ligtas sa isang garapon sa istante, upang walang mangyari dito kailanman? Pagkalipas ng isang taon, ilang binhi ang mayroon ka? Isa pa rin! Mananatili itong isang malungkot na maliit na binhi magpakailanman.</p> <p>Ngunit paano kung itinanim mo ito sa lupa? May kamangha-manghang nangyayari sa ilalim ng lupa. Bumubuka at nagbabago ang maliit na binhi — at tumutubo ang isang mataas na halaman, na may napakarami at napakaraming bagong binhi! Ang isang binhi ay naging marami, dahil itinanim ito.</p> <p>Sinabi ni Jesus na Siya ay gaya ng binhing iyon. Handa Niyang ialay ang sarili Niyang buhay, gaya ng binhing pumapasok sa lupa — at dahil ginawa Niya iyon, napakarami, napakaraming tao ang maaari na ngayong magkaroon ng bagong buhay kasama ng Diyos. Hindi Niya iningatan ang Kaniyang buhay para lamang sa Kaniyang sarili. Ibinigay Niya ito, at lumago ito at naging isang napakalaking ani ng mga taong nagmamahal sa Kaniya.</p> <p>At sinabi ni Jesus na maaari rin tayong maging ganoon. Kung kakapitan mo ang lahat para lamang sa iyong sarili — laging gustong mauna, hindi kailanman nagbabahagi — mananatili kang maliit, gaya ng isang binhi sa garapon. Ngunit kung magbibigay ka at magbabahagi at iisipin mo ang iba, lalago ang iyong buhay at magiging isang bagay na malaki at maganda.</p> <p>Ang pagbibigay ay hindi pagkawala. Ang pagbibigay ang paraan kung paano lumalago ang mabubuting bagay.</p> <p><em>Mahal na Diyos, salamat po kay Jesus, na nag-alay ng Kaniyang buhay para sa akin. Tulungan Mo akong magbigay at magbahagi, upang lumago ang mabubuting bagay. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Kung itatago mong ligtas ang isang binhi sa isang garapon, ilang binhi ang mayroon ka pagkalipas ng isang taon?",
+    "answer": "Isa pa rin. Mananatili itong isang malungkot na maliit na binhi magpakailanman."
+   },
+   {
+    "question": "Bakit naging maraming binhi ang binhing itinanim sa lupa?",
+    "answer": "Dahil itinanim ito. Bumuka ito at nagbago, at tumubo ang isang mataas na halaman na may maraming bagong binhi."
+   },
+   {
+    "question": "Ano ang isang paraan kung paano ka makapagbibigay o makapagbabahagi ngayong linggo?",
+    "answer": "Ang punto ng kabanata: ang pagkapit sa lahat para sa iyong sarili ay nagpapanatili sa iyong maliit na gaya ng binhi sa garapon, ngunit ang pagbibigay at pagbabahagi ay tumutulong na lumago ang mabubuting bagay. “Ang pagbibigay ay hindi pagkawala.”"
+   }
+  ],
+  "word_count": 300
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "tl"
+  ],
+  "order": 5,
+  "title": "Ang Manghahasik",
+  "body_html": "<blockquote>“Lumabas ang isang manghahasik upang maghasik ng kaniyang binhi.” — mula sa Lucas 8</blockquote> <p>Noong unang panahon, may isang magsasakang lumabas upang magtanim ng mga binhi. Dumukot siya sa kaniyang supot, kumuha ng isang malaking dakot, at inihagis ang mga ito sa kaniyang bukid. Sundan natin ang mga binhi at tingnan kung saan sila napunta!</p> <p>May mga binhing nahulog sa <strong>matigas na daan</strong>, kung saan naglalakad ang lahat. Masyadong matigas ang daan para bumaon ang mga binhi. Kaya bumulusok ang mga ibon at — tuka, tuka — inubos nilang kainin ang lahat.</p> <p>May mga binhing nahulog sa <strong>mabatong lupa</strong>, kung saan manipis ang lupa. Mabilis na tumubo ang mga binhing ito! Ngunit hindi makababa nang malalim ang kanilang mga ugat. Kaya nang sumikat ang mainit na araw, natuyo at namatay ang maliliit na halaman.</p> <p>May mga binhing nahulog kung saan tumutubo ang <strong>mga tinik at damo</strong>. Nagsimulang tumubo ang mga binhi — ngunit mas mabilis at mas mataas na tumubo ang mga damo, at siniksik sila, hanggang wala nang lugar at sikat ng araw ang maliliit na halaman.</p> <p>Ngunit may mga binhing nahulog sa <strong>mabuti at malambot na lupa.</strong> Bumaon nang malalim at tumaas nang mataas ang mga binhing ito, at nagbunga sila ng napakarami at napakaraming bagong butil. Napakasaganang ani!</p> <p>Ikinuwento ito ni Jesus, at pagkatapos ay sinabi Niya sa atin ang kahulugan nito. Ang binhi ay ang salita ng Diyos. At ang iba’t ibang uri ng lupa ay gaya ng iba’t ibang uri ng puso.</p> <p>Ang puso mo ba ay gaya ng matigas na daan, masyadong abala para makinig? Gaya ng mabatong lupa, nasasabik sandali at pagkatapos ay nakalilimot? Gaya ng madamong lupa, masyadong puno ng ibang mga bagay? O gaya ba ito ng mabuting lupa, handang makinig at lumago?</p> <p>Ito ang masayang lihim: kahit ang matigas na lupa ay maaaring hukayin at gawing malambot at mabuti. Kung hihilingin mo sa Kaniya, ihahanda ng Diyos ang iyong puso, upang ang Kaniyang salita ay lumago nang malaki at malakas sa loob mo.</p> <p><em>Mahal na Diyos, pakisuyong gawin Mong gaya ng mabuting lupa ang aking puso, handang makinig sa Iyo at lumago. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang nangyari sa mga binhing nahulog sa matigas na daan?",
+    "answer": "Masyadong matigas ang daan para bumaon sila, kaya bumulusok ang mga ibon at inubos silang kainin."
+   },
+   {
+    "question": "Ano ang nangyari sa mga binhing nahulog sa mabuti at malambot na lupa?",
+    "answer": "Bumaon sila nang malalim at tumaas nang mataas at nagbunga ng napakarami at napakaraming bagong butil — isang malaking ani."
+   },
+   {
+    "question": "Anong uri ng lupa ang gusto mong maging iyong puso, at paano ito maihahanda?",
+    "answer": "Ang punto ng kabanata: ang binhi ay ang salita ng Diyos, at kahit ang matigas na lupa ay maaaring palambutin. Kung hihilingin natin sa Kaniya, ihahanda ng Diyos ang ating puso upang lumago ang Kaniyang salita."
+   }
+  ],
+  "word_count": 356
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "tl"
+  ],
+  "order": 6,
+  "title": "Tagsibol sa Puso",
+  "body_html": "<blockquote>“Dinadalaw Mo ang lupa at binababad ito ng ulan… pinagpapala ang lahat ng sumisibol mula rito.” — mula sa Mga Awit 65</blockquote> <p>Malamig ang taglamig, at mukhang kayumanggi, hubad at walang laman ang lupa. Tila walang nangyayari kahit ano.</p> <p>Ngunit pagkatapos ay dumarating ang tagsibol. At isang araw, kung titingnan mo nang napakalapit, makikita mo ito — isang maliit na luntiang usbong, tumutulak paitaas sa malamig at matigas na lupa. Napakaliit nito. Halos matapakan mo ito nang hindi mo napapansin. Ngunit buhay ito! At ang maliit na luntiang usbong na iyon ang pinakasimula ng isang buong bukid ng trigo.</p> <p>Kapag nagsisimula kang mahalin ang Diyos, maaaring kasingliit iyon. Marahil ay nagdarasal ka ng isang maikling panalangin. Marahil ay gusto mong magpakabait. Marahil ay naniniwala ka kay Jesus nang kaunti lamang. Maaaring pakiramdam mo ay masyado itong maliit para magkaroon ng halaga.</p> <p>Ngunit napakahalaga nito! Nakikita ng Diyos ang maliit na luntiang usbong na iyon sa iyong puso, at labis Siyang napasasaya nito. Hindi tinatapakan ng magsasaka ang isang maliit na usbong dahil hindi pa ito malaking halaman — inaalagaan niya ito at dinidiligan at tinutulungang lumago. Iyan mismo ang ginagawa ng Diyos sa iyo.</p> <p>Kaya huwag mong isiping masyadong maliit ang pagmamahal mo sa Diyos para mabilang. Ang pinakamalaki at pinakamataas na trigo sa buong bukid ay nagsimula bilang isang maliit na luntiang usbong. Patuloy kang humarap sa Diyos, gaya ng isang maliit na halamang humaharap sa araw, at tutulungan ka Niyang lumago.</p> <p><em>Mahal na Diyos, salamat po na kahit ang pinakamaliit kong pagmamahal sa Iyo ay mahalaga. Pakisuyong tulungan Mo itong lumaki at lumakas. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Anong maliit na bagay ang makikita mo sa bukid pagdating ng tagsibol?",
+    "answer": "Isang maliit na luntiang usbong na tumutulak paitaas sa malamig at matigas na lupa — ang pinakasimula ng isang buong bukid ng trigo."
+   },
+   {
+    "question": "Ano ang ginagawa ng isang mabuting magsasaka sa isang maliit na usbong na hindi pa malaking halaman?",
+    "answer": "Hindi niya ito tinatapakan. Inaalagaan niya ito, dinidiligan, at tinutulungang lumago."
+   },
+   {
+    "question": "Naramdaman mo na ba na masyadong maliit ang pagmamahal mo sa Diyos para mabilang?",
+    "answer": "Ang punto ng kabanata: kahit ang isang maikling panalangin o kaunting paniniwala ay mahalaga at nagpapasaya sa Diyos. Ang pinakamataas na trigo ay nagsimula bilang isang maliit na usbong, at tinutulungan ito ng Diyos na lumago."
+   }
+  ],
+  "word_count": 266
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "tl"
+  ],
+  "order": 7,
+  "title": "Mga Tupa sa Harap ng mga Gumugupit",
+  "body_html": "<blockquote>“Gaya ng tupang babaing tahimik sa harap ng mga gumugupit sa kaniya” — mula sa Isaias 53</blockquote> <p>Nakakita ka na ba ng tupa na may makapal at malagong balahibo? Minsan isang taon, ginugupitan ng magsasaka ang bawat tupa. Tinatawag itong paggupit. Ginugupit niya ang lahat ng mabigat na balahibo upang maging presko at komportable ang tupa sa mainit na tag-araw.</p> <p>Ngayon, may matalinong ginagawa ang isang marunong na tupa habang ginugupitan ito. Humihiga ito nang <em>tahimik na tahimik.</em> At dahil nananatili itong tahimik, hindi ito kailanman nasasaktan ng matalas na panggupit. Ngunit kung sisipa, mamimilipit at manlalaban ang isang tupa — aray! — doon ito maaaring masugatan. Ang pamimilipit ang nakasasakit, hindi ang panggupit.</p> <p>Sinasabi ng Biblia na kung minsan ang Diyos ay gaya ng mabait na magsasakang iyon, at tayo ay gaya ng mga tupa. Kung minsan ay inaalis ng Diyos sa atin ang isang bagay na mahal natin. Maaari tayong labis na malungkot dahil dito, gaya ng pagkawala ng ating mainit at malagong balahibo.</p> <p>Ngunit makinig ka — narito ang tatlong bagay na dapat tandaan.</p> <p>Sa <em>mainit</em> na panahon lamang naggugupit ang Diyos, hindi kailanman sa nagyeyelong lamig. Ibig sabihin, alam ng Diyos ang tamang panahon, at hindi Niya kailanman ibibigay sa iyo ang higit sa kaya mong pasanin.</p> <p>Laging <em>tumutubong muli</em> ang balahibo. Hindi kailanman nag-aalis ang Diyos ng isang bagay nang walang mabuting bagay na ibibigay.</p> <p>At pinakakaunti ang sakit kapag nanatili kang <em>tahimik</em> at nagtitiwala sa Kaniya, sa halip na sumipa at manlaban.</p> <p>At alam mo ba kung sino ang nanatiling ganap na tahimik, gaya ng isang maliit na tupa? Si Jesus. Nang maging malupit sa Kaniya ang mga tao, nanatili Siyang tahimik at mahinahon, dahil lahat sa pagmamahal Niya sa atin. Kaya kapag may dumating na mahirap na bagay, maaari kang maging matapang at tahimik, gaya ni Jesus.</p> <p><em>Mahal na Diyos, kapag may nagpapalungkot sa akin, tulungan Mo akong manatiling tahimik at magtiwala sa Iyo, dahil alam kong mahal Mo ako. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit ginugupit ng magsasaka ang balahibo ng tupa minsan isang taon?",
+    "answer": "Upang maging presko at komportable ang tupa sa mainit na tag-araw nang wala ang mabigat nitong balahibo."
+   },
+   {
+    "question": "Bakit humihiga nang tahimik ang marunong na tupa habang ginugupitan ito?",
+    "answer": "Dahil kung mananatili itong tahimik, hindi ito kailanman masasaktan ng panggupit. Ang pamimilipit at pagsipa ang nakasasakit, hindi ang panggupit."
+   },
+   {
+    "question": "Kapag may malungkot na nangyari at nawalan ka ng isang bagay na mahal mo, ano ang maaari mong alalahanin?",
+    "answer": "Ang punto ng kabanata: alam ng Diyos ang tamang panahon, laging tumutubong muli ang balahibo, at pinakakaunti ang sakit kapag nanatili tayong tahimik at nagtitiwala sa Kaniya — gaya ni Jesus, na nanatiling tahimik at mahinahon."
+   }
+  ],
+  "word_count": 328
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "tl"
+  ],
+  "order": 8,
+  "title": "Sa Damuhan",
+  "body_html": "<blockquote>“Pinasisibol niya ang damo para sa mga kawan” — mula sa Mga Awit 104</blockquote> <p>Isipin mo ang damo. Tumutubo ito kahit saan — sa mga bukid, sa mga parke, sa tabi ng daan. Nilalakaran mo ito araw-araw at marahil ay hindi mo man lang ito naiisip.</p> <p>Ngunit narito ang isang tanong: sino ang nagpapatubo sa damo? Maaaring sabihin natin, “Naku, kusa lang itong tumutubo.” Ngunit ang totoo, hindi. Ang Diyos ang nagpapatubo sa bawat isang dahon ng damo. Ganiyan Siya kalapit sa mundo, at ganiyan Siya kaabala sa pag-aalaga dito.</p> <p>At bakit Niya pinatutubo ang lahat ng damong iyon? Sinasabi ng Biblia na pinasisibol Niya ito “para sa mga kawan” — para sa mga baka at mga tupa, upang magkaroon sila ng saganang makakain. Isipin mo iyon. Nagpapatubo ang Diyos ng pagkain para sa mga hayop, na hindi man lang makapagsabi ng salamat!</p> <p>Kaya narito ang isang kahanga-hangang bagay na dapat tandaan: kung ganoon kahusay inaalagaan ng Diyos ang damo at ang mga baka at ang mga tupa, gaano pa kaya Niya inaalagaan <em>ikaw?</em></p> <p>Alam mo ba na ang bawat maliit na dahon ng damo ay may sariling patak ng hamog sa umaga? Hindi isang malaking patak para sa buong bukid — isang maliit na patak para sa bawat isa. Ganiyan kaingat ibinibigay ng Diyos sa mga bagay ang kailangan nila. At alam din Niya nang eksakto kung ano ang kailangan mo.</p> <p>Kahit pakiramdam mo ay maliit ka, o iniisip mong walang nakapapansin sa iyo, nakikita ka ng Diyos. Hindi ka Niya kailanman nakalimutan kahit minsan.</p> <p><em>Mahal na Diyos, salamat po sa pag-aalaga Mo kahit sa damo. Salamat po sa pag-aalaga Mo sa akin. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Sino ang nagpapatubo sa damo?",
+    "answer": "Ang Diyos. Sinasabi ng kabanata na hindi talaga ito kusang tumutubo — ang Diyos ang nagpapatubo sa bawat isang dahon nito."
+   },
+   {
+    "question": "Para kanino pinatutubo ng Diyos ang damo?",
+    "answer": "Para sa mga hayop — ang mga baka at mga tupa — upang magkaroon sila ng saganang makakain, kahit hindi sila makapagsabi ng salamat."
+   },
+   {
+    "question": "Kung binibigyan ng Diyos ang bawat dahon ng damo ng sariling patak ng hamog, ano ang sinasabi nito sa iyo tungkol sa pag-aalaga Niya sa iyo?",
+    "answer": "Ang punto ng kabanata: kung ganoon kahusay inaalagaan ng Diyos ang damo at mga hayop, gaano pa kaya Niya inaalagaan ikaw. Nakikita ka Niya at hindi ka Niya kailanman nakalimutan."
+   }
+  ],
+  "word_count": 275
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "tl"
+  ],
+  "order": 9,
+  "title": "Ang Kagalakan ng Anihan",
+  "body_html": "<blockquote>“Sa Iyong harapan ay nagagalak sila sa kagalakan ng panahon ng anihan” — mula sa Isaias 9</blockquote> <p>Sa buong tag-araw, nagsisikap ang magsasaka. Itinatanim niya ang mga binhi. Binubunot niya ang mga damo. Naghihintay siya nang naghihintay na lumago ang butil. Napakatagal nito.</p> <p>At pagkatapos, sa wakas, dumarating ang pinakamagandang araw sa lahat — ang anihan! Ginintuan at hinog na ang butil. Tumutulong ang lahat sa pag-iipon nito. Napupuno ang kamalig. At kapag tapos na ang gawain, may malaki at masayang handaan ng anihan, at sama-samang nagdiriwang ang lahat.</p> <p>Sinasabi ng Biblia na may masasayang panahon ang bayan ng Diyos na gaya ng panahon ng anihan. At alam mo ba kung ano ang pinakamasaya sa lahat? Ito ay kapag may isang taong natutong magmahal sa Diyos.</p> <p>Ang lalaking unang nagkuwento ng mga kuwentong ito tungkol sa bukid, si Spurgeon, ay nagsabi na ang pinakamasayang araw ng kaniyang buong buhay ay noong tinulungan niya ang kahit isang tao na makilala si Jesus. Sinabi niyang mas masaya pa siya kaysa kung may nagbigay sa kaniya ng lahat ng kayamanan sa mundo!</p> <p>At may isang patakaran ng magsasaka na dapat malaman: <strong>ang itinanim mo ang siyang tutubo.</strong> Kung magtatanim ang magsasaka ng mabubuting binhi ng trigo, mabuting trigo ang aanihin niya. Kaya kung magtatanim ka ng mabubuting bagay sa iyong buhay ngayon — kabaitan, mga panalangin, pagmamahal sa Diyos — balang-araw ay magkakaroon ka ng isang kahanga-hanga at masayang anihan.</p> <p>Ano ang itatanim mo ngayon?</p> <p><em>Mahal na Diyos, tulungan Mo akong magtanim ng mabubuti at mababait na bagay araw-araw, at salamat po sa masayang anihan na pinalalago Mo sa akin. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang nangyayari sa araw ng anihan kapag tapos na ang gawain ng magsasaka?",
+    "answer": "Tumutulong ang lahat sa pag-iipon ng ginintuang butil, napupuno ang kamalig, at may malaki at masayang handaan ng anihan."
+   },
+   {
+    "question": "Ano ang sinabi ni Spurgeon na pinakamasayang araw ng kaniyang buong buhay?",
+    "answer": "Ang araw na tinulungan niya ang kahit isang tao na makilala si Jesus. Mas masaya pa siya kaysa kung ibinigay sa kaniya ang lahat ng kayamanan sa mundo."
+   },
+   {
+    "question": "Anong mabubuting bagay ang maaari mong itanim sa iyong buhay ngayon?",
+    "answer": "Ang punto ng kabanata: ang itinanim mo ang siyang tutubo. Ang pagtatanim ng kabaitan, mga panalangin at pagmamahal sa Diyos ngayon ay humahantong sa isang kahanga-hanga at masayang anihan."
+   }
+  ],
+  "word_count": 268
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "tl"
+  ],
+  "order": 10,
+  "title": "Pamumulot",
+  "body_html": "<blockquote>“Hayaan ninyo siyang mamulot kahit sa gitna ng mga bigkis… Huwag ninyo siyang pagalitan.” — mula sa kuwento ni Ruth</blockquote> <p>Noong unang panahon, may isang dalagang nagngangalang Ruth. Mahirap siya, at wala siyang pagkain. Kaya ginawa niya ang ginagawa ng mahihirap na tao noon: pumunta siya sa mga bukid upang <em>mamulot.</em></p> <p>Ang pamumulot ay ang paglalakad sa likod ng mga manggagawa sa bukid at ang pagpulot ng maliliit na butil na nalalaglag nila habang nagtatrabaho. Ang mga tira. Mahirap na trabaho iyon, yumuyuko nang paulit-ulit, upang makaipon lamang ng kaunti.</p> <p>Ngayon, ang bukid na pinuntahan ni Ruth ay pag-aari ng isang mabuti at mabait na lalaking nagngangalang Boaz. At nang makita ni Boaz si Ruth na nagsisikap nang husto, ginawa niya ang pinakamagandang bagay. Tahimik niyang sinabi sa kaniyang mga manggagawa, “Sadyain ninyong maglaglag ng dagdag na butil, mismo sa lugar na matatagpuan niya ito. At maging mabait kayo sa kaniya.” Tiniyak niyang magkakaroon si Ruth ng sagana — at hindi man lang niya sinabi kay Ruth na ginawa niya iyon.</p> <p>Ang Diyos ay gaya ng mabait na si Boaz. Marahil ay pakiramdam mo ay maliit ka, o iniisip mong wala kang gaanong mayroon. Ngunit napakaraming mabubuting bagay ang inihanda ng Diyos para sa iyo, at gusto Niyang lumapit ka at ipunin ang mga ito. Ang kailangan mo lang gawin ay yumuko at pulutin ang mga ito — ibig sabihin, lumapit ka sa Kaniya, makinig ka sa Kaniya, at manalangin.</p> <p>At narito ang isang magandang bahagi: nang makaipon na si Ruth ng sapat, iniuwi niya ang ilan upang ibahagi sa isang taong nagugutom. Kapag pinupuno ng Diyos ang iyong puso ng mabubuting bagay, maaari mo rin itong ibahagi sa iba.</p> <p><em>Mahal na Diyos, salamat po sa pagiging napakabait at mapagbigay Mo sa akin. Tulungan Mo akong lumapit sa Iyo, at ibahagi sa iba ang Iyong mabubuting kaloob. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Ano ang ginawa ni Ruth sa mga bukid upang magkaroon ng pagkain?",
+    "answer": "Namulot siya — naglakad sa likod ng mga manggagawa at pinulot ang maliliit na butil na nalaglag nila."
+   },
+   {
+    "question": "Anong mabait na bagay ang ginawa ni Boaz para kay Ruth?",
+    "answer": "Sinabihan niya ang kaniyang mga manggagawa na sadyaing maglaglag ng dagdag na butil kung saan ito matatagpuan ni Ruth at maging mabait sa kaniya — at hindi niya kailanman sinabi kay Ruth na ginawa niya iyon."
+   },
+   {
+    "question": "Paano mo “maiipon” ang mabubuting kaloob ng Diyos, at kanino mo maaaring ibahagi ang mga ito?",
+    "answer": "Ang punto ng kabanata: mabait ang Diyos gaya ni Boaz. Nag-iipon tayo sa pamamagitan ng paglapit sa Kaniya, pakikinig at pananalangin — at, gaya ni Ruth na nag-uwi ng pagkain, maaari nating ibahagi sa iba ang Kaniyang mabubuting kaloob."
+   }
+  ],
+  "word_count": 308
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "tl"
+  ],
+  "order": 11,
+  "title": "Paggiik",
+  "body_html": "<blockquote>“Walang gumigiik dito nang walang katapusan.” — mula sa Isaias 28</blockquote> <p>Kapag naipon na ang trigo, may isa pang gawaing dapat gawin, at mukha itong medyo magaspang. Alam mo, ang bawat butil ng trigo ay nakakulong sa loob ng isang matigas at walang silbing balat, na tinatawag na ipa. Upang mailabas ang mabuting butil, kailangan itong hampasin ng magsasaka — bag, bag, bag — ng isang patpat. Tinatawag itong paggiik.</p> <p>Maaaring mukhang malupit ang magsasaka sa trigo. Ngunit hindi! Pinalalaya niya ang mabuting butil mula sa balat na nakadikit sa paligid nito. Kailangan niya itong gawin, kung hindi ay mananatiling nakakulong sa loob ang mabuting butil.</p> <p>Kung minsan ay may nangyayaring mahihirap o malulungkot na bagay sa atin, at maaaring pakiramdam natin ay para tayong ginigiik. Ngunit narito ang dalawang bagay na dapat tandaan, at kapwa sila puno ng kaaliwan.</p> <p>Una: ang <em>mabuting</em> butil lamang ang pinag-aabalahang giikin ng magsasaka. Pinababayaan niya ang mga damo. Kaya kapag dumating ang mahirap na panahon, hindi ito nangangahulugang nakalimutan ka na ng Diyos. Nangangahulugan itong mahalaga ka sa Kaniya, gaya ng mabuting trigo.</p> <p>Ikalawa: hindi kailanman, kahit kailan, hinahampas ng magsasaka ang butil nang walang katapusan. Lagi siyang tumitigil! Hindi rin nagtatagal magpakailanman ang mahihirap na panahon. Mahinahon at maingat ang Diyos, at hindi Niya kailanman ibibigay sa iyo ang higit sa kaya mong pasanin. Di magtatagal ay titigil ang paghampas, at ligtas na ang mabuting butil.</p> <p><em>Mahal na Diyos, kapag may nangyayaring mahihirap na bagay, tulungan Mo akong alalahanin na hindi Mo ako nakalimutan, at na hindi ito magtatagal magpakailanman. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Bakit hinahampas ng magsasaka ang trigo ng patpat?",
+    "answer": "Upang palayain ang mabuting butil mula sa matigas at walang silbing balat (ang ipa) na nakadikit sa paligid nito. Tinatawag itong paggiik."
+   },
+   {
+    "question": "Ginigiik din ba ng magsasaka ang mga damo?",
+    "answer": "Hindi. Ang mabuting butil lamang ang pinag-aabalahan niyang giikin at pinababayaan niya ang mga damo."
+   },
+   {
+    "question": "Kapag dumating ang isang mahirap o malungkot na panahon, anong dalawang bagay ang makatutulong upang gumaan ang iyong pakiramdam?",
+    "answer": "Ang dalawang kaaliwan ng kabanata: ang mahirap na panahon ay hindi nangangahulugang nakalimutan ka na ng Diyos — mahalaga ka, gaya ng mabuting trigo — at hindi ito magtatagal magpakailanman, dahil laging tumitigil ang magsasaka."
+   }
+  ],
+  "word_count": 259
+ }
+},
+{
+ "model": "library.chapter",
+ "fields": {
+  "book": [
+   "talks-to-the-farmer-children",
+   "tl"
+  ],
+  "order": 12,
+  "title": "Trigo sa Kamalig",
+  "body_html": "<blockquote>“Ang trigo ay ipunin ninyo sa aking kamalig.” — mula sa Mateo 13</blockquote> <p>Narito ang pinakahuling bahagi ng anihan, at ito ang pinakamasayang bahagi sa lahat.</p> <p>Kapag handa na sa wakas ang mabuting trigo, iniipon ito lahat ng magsasaka at ligtas na dinadala sa loob ng kamalig. At kapag nasa loob na ito, wala nang makasasakit dito. Walang ulan. Walang hamog na nagyelo. Walang malamig na hangin. Ligtas ito, tuyo at mainit, mismo sa lugar na nararapat dito.</p> <p>Nagkuwento si Jesus ng isang kuwentong ganito mismo. Sinabi Niya na balang-araw ay titipunin ng Diyos ang lahat ng Kaniyang bayan — mga tao mula sa bawat bansa sa mundo, malalaki at maliliit, bata at matanda — at ligtas silang iuuwi upang makasama Niya. Gaya ng trigong iniipon sa kamalig.</p> <p>Ang ligtas, masaya at walang hanggang tahanang iyon ay tinatawag na langit. Isa itong lugar na wala nang iyakan at wala nang kalungkutan — kasama lamang ang Diyos, at ligtas, magpakailanman.</p> <p>Kaya hindi natin kailangang matakot kailanman sa katapusan. Para sa bawat isang nagmamahal sa Diyos, hindi malungkot na bagay ang katapusan. Para itong trigong pumapasok sa kamalig sa wakas. Ito ay pag-uwi.</p> <p>Magiging bahagi ka ba ng anihan ng Diyos? Maaari kang maging bahagi! Sabihin mo lang sa Kaniya na gusto mong maging pag-aari Niya. At pagkatapos, balang-araw, ligtas kang titipunin pauwi.</p> <p><em>Mahal na Diyos, salamat po na ligtas Mong tinitipon pauwi ang Iyong bayan. Gusto kong maging pag-aari Mo. Pakisuyong panatilihin Mo akong malapit sa Iyo, ngayon at magpakailanman. Amen.</em></p>",
+  "study_questions": [
+   {
+    "question": "Saan inilalagay ng magsasaka ang mabuting trigo kapag handa na ito?",
+    "answer": "Ligtas niya itong dinadala sa loob ng kamalig, kung saan walang ulan, hamog na nagyelo o malamig na hangin ang makasasakit dito."
+   },
+   {
+    "question": "Sa kuwento ni Jesus, sino ang titipunin ng Diyos na gaya ng trigo sa kamalig?",
+    "answer": "Ang lahat ng Kaniyang bayan, mula sa bawat bansa — malalaki at maliliit, bata at matanda — na ligtas na iuuwi upang makasama Niya."
+   },
+   {
+    "question": "Bakit hindi kailangang matakot sa katapusan ang mga taong nagmamahal sa Diyos?",
+    "answer": "Ang punto ng kabanata: para sa bawat isang nagmamahal sa Diyos, ang katapusan ay gaya ng trigong pumapasok sa kamalig — pag-uwi ito sa langit, ligtas magpakailanman. Maaaring sabihin ng sinuman sa Diyos na gusto nilang maging pag-aari Niya."
+   }
+  ],
+  "word_count": 250
+ }
+}
+]

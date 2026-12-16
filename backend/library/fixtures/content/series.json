@@ -685,6 +685,19 @@
   "series": [
    "brave-for-god"
   ],
+  "language": "tl",
+  "title": "Matapang para sa Diyos",
+  "description": "Mga tunay na kuwento ng pananampalataya para sa mga batang mambabasa: mga karaniwang tao mula sa bawat sulok ng mundo na nagtiwala sa Diyos at ginawa Niyang matapang.",
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "brave-for-god"
+  ],
   "language": "uk",
   "title": "Відважні для Бога",
   "description": "Правдиві історії віри для юних читачів: звичайні люди з усіх куточків світу, які довіряли Богові й стали відважними.",
@@ -1815,6 +1828,19 @@
   "description": "Vitabu vya kale vya Kikristo na maisha ya kweli yaliyosimuliwa upya kwa ajili ya vijana, kwa uaminifu na kwa maneno rahisi: msafiri wa Bunyan njiani kuelekea Mji wa Mbinguni, maneno ya wazi ya Spurgeon kutoka shambani, na wanaume na wanawake waliohatarisha kila kitu kwa ajili ya Mungu.",
   "created_at": "2026-12-06T00:00:00Z",
   "updated_at": "2026-12-06T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "straight-talk"
+  ],
+  "language": "tl",
+  "title": "Tapatang Usapan",
+  "description": "Mga klasikong Kristiyano at mga tunay na buhay na muling isinalaysay para sa mga kabataang mambabasa, tapat at sa payak na pananalita: ang peregrino ni Bunyan sa daan patungo sa Lungsod sa Langit, ang tapatang usapan ni Spurgeon mula sa bukid, at ang mga lalaki at babaeng itinaya ang lahat sa Diyos.",
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
  }
 },
 {
