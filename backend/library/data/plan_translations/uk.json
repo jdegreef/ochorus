@@ -206,5 +206,10 @@
     "title": "Псалми за 150 днів",
     "description": "По псалму на день протягом п’яти місяців у перекладі Open Word Bible, рядок за рядком: власний молитовник Біблії — хвала і плач, довіра і подяка, від «Блаженна та людина, що не живе за порадами нечестивих» до «Нехай кожне створіння, що дихає, хвалить ГОСПОДА!»",
     "note": ["Ukrainian Bible reading plan (Open Word Bible, build_owb_book --language uk, psalms.uk, job #11192, 2026-12-10): the quotes of Psalm 1:1 and Psalm 150:6 are owb-uk's words. AI-drafted."]
+  },
+  "holy-week-day-by-day": {
+    "title": "Страсний тиждень, день за днем",
+    "description": "Сім днів від Вербної неділі до Великої суботи, щодня один розділ Євангелія в Open Word Bible, кожен у той день, коли це сталося: Цар вʼїжджає в Єрусалим, храм очищено і смоківниця всихає, запитання в храмових дворах, помазання у Віфанії і ціна зради, обмивання ніг учням, хрест і довга субота в гробниці. Почніть у Вербну неділю. Близько пʼяти хвилин на день.",
+    "note": ["Ukrainian Bible reading plan (Open Word Bible, build_owb_book --language uk): its four source books are gospel-of-matthew, gospel-of-mark, gospel-of-luke and gospel-of-john; gospel-of-mark.uk is the last of them, shipped in the same PR. AI-drafted."]
   }
 }
