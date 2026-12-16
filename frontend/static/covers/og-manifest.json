@@ -38104,6 +38104,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/acts-of-the-apostles": {
+			"ground": "a36696ada0398156bc1fb3b90713e5af5c2050988acc854ebe46ce496b483862",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1c5998f54f1b066d0e61a9ef848a701ae40b1b0beb0a1cdb28e577febd2b4e3c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/after-his-heart": {
 			"ground": "5c75a12ac821ea5731f6d3e9a33b7e7028398a7f313a44a04d3ef55e057c9f1d",
 			"style": "originals",
