@@ -2631,6 +2631,9 @@ BODY_CORRECTIONS: dict[str, dict] = {
             # ja
             ('<p>本当の子どもにとって',
              '<blockquote><em>「主なる神は、太陽であり、盾である。<br/>主は恵みと誉れをお与えになり、<br/>非の打ちどころなく歩む者たちに、<br/>良いものを何一つ惜しむことはなさらない。」<br/></em>——詩篇84:11。</blockquote>'),
+            # pt
+            ('<p>Como é agradável ao coração',
+             '<blockquote><em>"O SENHOR DEUS é sol e escudo:<br/> o SENHOR dará graça e glória:<br/> "Nenhum bem negará<br/> aos que andam retamente."<br/></em>—SALMOS 84:11.</blockquote>'),
         ],
     },
     "under-the-shepherds-care": {
