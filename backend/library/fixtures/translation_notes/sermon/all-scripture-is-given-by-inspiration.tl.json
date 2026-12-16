@@ -1,0 +1,16 @@
+{
+ "kind": "sermon",
+ "slug": "all-scripture-is-given-by-inspiration",
+ "language": "tl",
+ "job_issue": 12445,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "2 Timothy 3:16-17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "OWB-tl reads \"hiningahan ng Diyos\" (breathed by God) and \"lubos na may kakayahan\" (fully able) where KJV has \"given by inspiration\" and \"perfect\"; OWB followed, and Calvin's exposition of each word uses OWB's terms (pagtuturo, pagsaway, pagtutuwid, pagsasanay sa katuwiran)"
+  }
+ ]
+}
