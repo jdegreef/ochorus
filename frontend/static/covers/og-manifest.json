@@ -70563,6 +70563,21 @@
 				481
 			]
 		},
+		"vi/joshua": {
+			"ground": "c495b6e0295a98544ad19d849aedd0bfcff299c7913a6feefc23ae8827d1a6e9",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/jude": {
 			"ground": "77a91198aa2f76aa19ba22d0e32ed5cbbef5d8d7624b29aa5db551459679f062",
 			"style": "devotional",
