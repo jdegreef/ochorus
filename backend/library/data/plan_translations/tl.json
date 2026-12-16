@@ -1,0 +1,51 @@
+{
+  "brave-for-god-24-true-stories": {
+    "title": "Matapang para sa Diyos: 24 na Totoong Kuwento",
+    "description": "Tatlo’t kalahating linggo ng mga totoong kuwento para sa mga batang mambabasa, isa bawat araw: ang apat na aklat ng Matapang para sa Diyos, dalawampu’t apat na karaniwang tao mula sa iba’t ibang panig ng mundo na nagtiwala sa Diyos at ginawa Niyang matapang.",
+    "note": [
+      "Prose only (job #12549): brave-for-god, -2, -3 and -4 are not in tl yet, so seed_plans creates the row only once all four ship. The title opens with Matapang para sa Diyos, the series name this card assumes for the tl editions; a book job that names the series differently should bring this title into step. Reader-friendly register for young readers. AI-written."
+    ]
+  },
+  "family-devotions-heroes-who-trusted-god": {
+    "title": "Debosyon ng Pamilya: Mga Bayaning Nagtiwala sa Diyos",
+    "description": "Limang linggo ng limang-minutong debosyon ng pamilya: mga totoong kuwento ng tatlong taong nagtiwala sa Diyos sa lahat ng bagay, binabasa nang malakas, isang maikling kabanata bawat gabi — si George Müller at ang kaniyang mga ulila, si Hudson Taylor sa kaniyang paglalakbay patungong Tsina, at si Amanda Smith, na ipinanganak sa pagkaalipin at nanalangin para sa isang pares ng sapatos. Bawat isa ay nagtatapos sa isang panalangin at tatlong tanong na mapag-uusapan ninyo nang sama-sama.",
+    "note": [
+      "Prose only (job #12551): the-life-of-trust-children, a-retrospect-children and amanda-smith-autobiography-children are not in tl yet, so seed_plans creates the row only once all three ship. Personal names keep their English spelling (George Müller, Hudson Taylor, Amanda Smith). Debosyon ng Pamilya is the series label shared with family-devotions-pilgrims-journey. AI-written."
+    ]
+  },
+  "family-devotions-pilgrims-journey": {
+    "title": "Debosyon ng Pamilya: Ang Paglalakbay ng Peregrino",
+    "description": "Limang-minutong debosyon ng pamilya para sa mga bata at sa mga nakatatandang nagbabasa kasama nila, sa loob ng mga tatlo’t kalahating linggo ng mga gabi. Basahin nang malakas ang isang maikling kabanata: una, ang peregrino ni Bunyan sa daan patungo sa Lungsod ng Langit; pagkatapos, ang mga larawan ni Spurgeon mula sa bukid. Bawat isa ay nagtatapos sa isang panalangin at tatlong tanong na mapag-uusapan ninyo nang sama-sama.",
+    "note": [
+      "Prose only (job #12550): pilgrims-progress-children and talks-to-the-farmer-children are not in tl yet, so seed_plans creates the row only once both ship. Pilgrim is peregrino and the Celestial City is Lungsod ng Langit, as in the-pilgrims-way; the title assumes Ang Paglalakbay ng Peregrino for The Pilgrim’s Progress in tl, and a book job that titles it differently should bring both plan cards into step. AI-written."
+    ]
+  },
+  "growing-in-wisdom-18-days": {
+    "title": "Paglago sa Karunungan sa 18 Araw",
+    "description": "Gabay ni James DeGreef para sa mga mag-aaral — isang maikling babasahin bawat araw sa loob ng labingwalong araw. Mula sa pagtuklas ng iyong layunin hanggang sa pagbuo ng pangitain para sa hinaharap, bawat araw ay nagtatambal ng praktikal na payo sa isang talata ng Kasulatan, isang pagninilay, at isang panalangin.",
+    "note": [
+      "Single-book LAUNCH plan (job #12547), prose shipped ahead of its book: growing-in-wisdom is not in tl yet, and this entry lets that book job land without publishing an English-titled card. The title opens with Paglago sa Karunungan, the title it assumes for the tl edition; the book job should keep the two in step. Reader addressed as ikaw, as for students. AI-written."
+    ]
+  },
+  "humility-12-days": {
+    "title": "Kababaang-loob sa 12 Araw",
+    "description": "Ang klasikong akda ni Andrew Murray tungkol sa ugat ng bawat kabutihan — isang maikling kabanata bawat araw sa loob ng labindalawang araw.",
+    "note": [
+      "Single-book LAUNCH plan (job #12539), prose shipped ahead of its book: humility-2 is not in tl yet, and this entry lets that book job land without publishing an English-titled card. The title opens with Kababaang-loob, the title it assumes for the tl edition of humility-2; the book job should keep the two in step. AI-written."
+    ]
+  },
+  "school-of-prayer-31-days": {
+    "title": "31 Araw sa Paaralan ng Panalangin",
+    "description": "Isang buwan kasama si Andrew Murray sa paanan ng nag-iisang Guro. Bawat araw ay nagbubukas ng isa sa mga salita mismo ni Jesus tungkol sa panalangin, mula sa “Panginoon, turuan Mo po kaming manalangin” hanggang sa mga pangako ng huling gabi, at nagtatapos sa isang panalangin. Isang aralin bawat araw, mga sampung minuto, patungo sa pamamagitan sa panalangin at sa isang buhay na puspos ng panalangin.",
+    "note": [
+      "Single-book LAUNCH plan (job #12540), prose shipped ahead of its book: school-of-prayer is not in tl yet, and this entry lets that book job land without publishing an English-titled card. The quoted request is OWB-tl Luke 11:1 verbatim (“Panginoon, turuan Mo po kaming manalangin”, the disciple’s own po kept). Paaralan ng Panalangin assumes the tl edition’s title ends that way (Kasama si Cristo sa Paaralan ng Panalangin). Intercession is pamamagitan sa panalangin, the tl glossary term. AI-written."
+    ]
+  },
+  "the-inner-chamber-month": {
+    "title": "Isang Buwan sa Silid-Dalanginan",
+    "description": "Bumuo ng araw-araw na gawi ng pananalangin at pagbabasa ng Salita: tatlumpu’t anim na umaga kasama si Andrew Murray, isang kabanata bawat araw.",
+    "note": [
+      "Single-book LAUNCH plan (job #12541), prose shipped ahead of its book: the-inner-chamber is not in tl yet, and this entry lets that book job land without publishing an English-titled card. Silid-Dalanginan (the prayer room) renders the inner chamber of Matthew 6:6, where OWB-tl has silid; the title assumes Ang Silid-Dalanginan for the tl edition, and the book job should keep the two in step. AI-written."
+    ]
+  }
+}
