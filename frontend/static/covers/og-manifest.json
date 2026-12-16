@@ -38788,6 +38788,21 @@
 				485
 			]
 		},
+		"ko/deuteronomy": {
+			"ground": "080e842ac019f4f63f19053f1e0de21345a0b47fa43935672ad7b360836aaafc",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "ae6884701a98e1ae6c8efccf717d453f0c2425b7f6757e2dd9ea25e2e6cbb60c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/devoted-to-prayer": {
 			"ground": "06d13c2125cc71fe6fc18bb1c5de2ee67b52a635be65280e3e582f071eed0a4b",
 			"style": "originals",
