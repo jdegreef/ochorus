@@ -38957,6 +38957,21 @@
 				525
 			]
 		},
+		"ko/ecclesiastes": {
+			"ground": "cc1015633db2cd61387ca8632f89c246f555461e5791c8e75df87ac86a73965a",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "963ff2ff96947c46a6a4f861a55cf01c49fb6270ca0ed751402c5aa1628e74ba",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/elisabeth-elliot-a-life-children": {
 			"ground": "a1c064b22e319b24b55193bc8521dc988727ea647b916878b1a4332de97c2df4",
 			"style": "young",
