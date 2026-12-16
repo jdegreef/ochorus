@@ -38995,6 +38995,21 @@
 				488
 			]
 		},
+		"ko/exodus": {
+			"ground": "6480617973427c06dbcdaf70121fa59c6df0e3def7698118f5f58d21ce51454c",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "f9729acf8e415f3604828fd4a656c1c7aa55b15bedcd17184115075faa4a1e91",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/faithful-with-little": {
 			"ground": "730d1145e252900c5c1b32b9872bec83dccc442df47a84c12486140dd08b031b",
 			"style": "originals",
