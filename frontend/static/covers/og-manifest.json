@@ -34592,6 +34592,21 @@
 				499
 			]
 		},
+		"ja/micah": {
+			"ground": "368d14f5fa606f3c001c830428ccf4222887d1de7e631b88e3477a56df0cabd6",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d82e5eda73ddac6019e8ba1de83a99e086befc9a224055d577e21288a6028789",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/ministry-of-intercession": {
 			"ground": "b295fec27dbd2dd8b3b3d7866dccd0b17861ea46c04c8dadd126e65babae51ab",
 			"style": "devotional",
