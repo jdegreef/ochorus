@@ -61437,6 +61437,21 @@
 				548
 			]
 		},
+		"tl/necessity-of-prayer": {
+			"ground": "c90b1806c6398a30d29d04612bac0ee743793aad4ae06da5c8c2cbf565bb6f94",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.05,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/on-the-incarnation": {
 			"ground": "d1e3e3085cdc31393b613e9df75e6f784716c0bd46c08873729523ab63a867bb",
 			"style": "inscriptional",
