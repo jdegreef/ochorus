@@ -32649,6 +32649,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ja/1-chronicles": {
+			"ground": "acd370c01eb63fc2c87f31af3a7d3d7ca3f4a2844fda2b8eb60f7fa77179e29d",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "98855c45a0b25a2c35c6512cf165d0e93a3b6732e40a9febadb44b748c88d5eb",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/1-corinthians": {
 			"ground": "c881aa22ce9caff55d59941bfc233bf01a401f4d77d1e5b7293455298a45d492",
 			"style": "devotional",
