@@ -4,188 +4,319 @@
   "language": "ar",
   "job_issue": 3808,
   "pull_request": null,
+  "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
   "references": [
     {
       "reference": "Jeremiah 6:14",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 0
+      "block_index": 0,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
-      "reference": "Jeremiah 6:14",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
+      "reference": "Matthew 7:15",
+      "status": "self_rendered",
+      "block_index": 1,
+      "why": "Unquoted allusion ('wolves in sheep's clothing'); OWB 'يأتون إليكم في مظهر الخراف، لكنّهم في الداخل ذئاب'."
+    },
+    {
+      "reference": "Ezekiel 13:10",
+      "status": "self_rendered",
+      "block_index": 1,
+      "why": "Unquoted allusion ('daubed with untempered mortar'); OWB 'جاءوا يطلونه بالجير'."
+    },
+    {
+      "reference": "2 Corinthians 2:17",
+      "status": "self_rendered",
+      "block_index": 1,
+      "why": "Unquoted allusion ('corrupt the Word of God'); OWB 'يتاجرون بكلمة الله'."
     },
     {
       "reference": "Jeremiah 6:13",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
+      "block_index": 1,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
-      "reference": "Jeremiah 6:11",
+      "reference": "Jeremiah 6:14",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
+      "block_index": 1,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
-      "reference": "Jeremiah 6:12",
+      "reference": "Jeremiah 6:11-12",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
+      "block_index": 1,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Jeremiah 17:9",
+      "status": "self_rendered",
+      "block_index": 1,
+      "why": "Unquoted allusion, re-personed ('our hearts are exceedingly deceitful'); OWB 'القلب أكثر مكرًا من أيّ شيء آخر، ولا علاج له'."
+    },
+    {
+      "reference": "Zephaniah 1:12",
+      "status": "self_rendered",
+      "block_index": 1,
+      "why": "Unquoted allusion ('settled upon their lees'); OWB 'كخمر تُركت لتغلظ على عكرها'."
+    },
+    {
+      "reference": "Philippians 4:7",
+      "status": "self_rendered",
+      "block_index": 1,
+      "why": "Unquoted allusion ('a peace that passeth human understanding'); OWB 'وسلام الله، الذي هو أبعد من كلّ ما ندركه'."
+    },
+    {
+      "reference": "Acts 20:26-27",
+      "status": "self_rendered",
+      "block_index": 1,
+      "why": "Unquoted allusion, Whitefield's own vow; OWB 'أنا بريء من دم أيّ واحد منكم … أن أطلعكم على قصد الله كله'."
     },
     {
       "reference": "Luke 17:21",
       "status": "self_rendered",
-      "block_index": 2
+      "block_index": 2,
+      "why": "Whitefield's 'within us', the point he argues (religion is inward); OWB reads 'فملكوت الله بينكم'."
     },
     {
       "reference": "Romans 2:28-29",
       "status": "self_rendered",
-      "block_index": 2
+      "block_index": 2,
+      "why": "Whitefield's adaptation (Jew → Christian, outwardly/inwardly); OWB 'فليس اليهودي يهوديًّا بما يظهر منه … بل اليهودي هو من كان يهوديًّا في الباطن'."
     },
     {
       "reference": "Ezekiel 18:4",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 3
+      "block_index": 3,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Galatians 3:10",
+      "status": "mined",
+      "block_index": 3,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Job 13:26",
+      "status": "self_rendered",
+      "block_index": 3,
+      "why": "Unquoted allusion, re-personed ('God wrote bitter things against you'); OWB 'فأنت تكتب عليّ تُهمًا مريرة'."
+    },
+    {
+      "reference": "Job 6:4",
+      "status": "self_rendered",
+      "block_index": 3,
+      "why": "Unquoted allusion, re-personed ('the arrows of the Almighty were within you'); OWB 'فسهام القدير مغروسة فيّ'."
     },
     {
       "reference": "Psalms 38:4",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 3
-    },
-    {
-      "reference": "Galatians 3:10",
-      "status": "self_rendered",
-      "block_index": 3
+      "block_index": 3,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Romans 7:24",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 4
+      "block_index": 4,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Romans 8:8",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
+      "block_index": 5,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Romans 14:23",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
+      "block_index": 5,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 16:9",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
+      "block_index": 6,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 20:28",
       "status": "self_rendered",
-      "block_index": 6
+      "block_index": 6,
+      "why": "Thomas's confession turned into the hearer's prayer ('enable me to call thee my Lord and my God'); OWB 'ربّي وإلهي!'."
     },
     {
       "reference": "Matthew 11:28",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 7
+      "block_index": 7,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Luke 16:26",
+      "status": "self_rendered",
+      "block_index": 7,
+      "why": "Unquoted allusion ('when the great gulf is fixed'); OWB 'هناك هوّة شاسعة ثابتة بيننا وبينكم'."
     },
     {
       "reference": "Matthew 28:9",
       "status": "self_rendered",
-      "block_index": 8
+      "block_index": 8,
+      "why": "Greeting pluralized and given to the angels, as Whitefield has it; OWB 'السلام عليكما!'."
     },
     {
-      "reference": "Romans 8:28",
+      "reference": "Matthew 28:5",
       "status": "self_rendered",
-      "block_index": 8
+      "block_index": 8,
+      "why": "Pluralized ('Fear not ye'); OWB 'لا داعي لأن تخافا أنتما'."
     },
     {
       "reference": "1 Corinthians 3:22-23",
       "status": "self_rendered",
-      "block_index": 8
+      "block_index": 8,
+      "why": "Joins 3:21's 'كلّ شيء هو لكم' to 3:23 without the list; OWB 'كلّ ذلك لكم، وأنتم للمسيح، والمسيح لله'."
+    },
+    {
+      "reference": "Romans 8:28",
+      "status": "self_rendered",
+      "block_index": 8,
+      "why": "Re-personed promise ('all things shall work together for your good'); OWB 'كلّ الأمور تتضافر وتؤول إلى الخير عند الذين يحبّون الله'."
+    },
+    {
+      "reference": "Matthew 10:30",
+      "status": "mined",
+      "block_index": 8,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Zechariah 2:8",
+      "status": "self_rendered",
+      "block_index": 8,
+      "why": "Unquoted allusion ('touches the apple of God's eye'); OWB 'من يمسّكم يمسّ بؤبؤ عينه'."
+    },
+    {
+      "reference": "Isaiah 12:3",
+      "status": "self_rendered",
+      "block_index": 8,
+      "why": "Unquoted allusion ('draw water out of the wells of salvation'); OWB 'تستقون الماء من ينابيع الخلاص'."
+    },
+    {
+      "reference": "Philippians 3:13",
+      "status": "self_rendered",
+      "block_index": 8,
+      "why": "Unquoted allusion, re-personed; OWB 'أُسقط من بالي ما ورائي وأمتدّ نحو ما أمامي'."
     },
     {
       "reference": "Romans 8:1",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 8
+      "block_index": 8,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Romans 10:4",
+      "status": "mined",
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Zephaniah 1:12",
       "status": "self_rendered",
-      "block_index": 9
+      "block_index": 9,
+      "why": "Unquoted allusion ('you that are settled on your lees'); OWB 'كخمر تُركت لتغلظ على عكرها'."
+    },
+    {
+      "reference": "Revelation 3:17-18",
+      "status": "self_rendered",
+      "block_index": 9,
+      "why": "Re-personed (thou → you) and shortened to the three purchases; OWB 'فقير وأعمى وعريان … ذهبًا نقّته النار … ثيابًا بيضاء … مرهمًا تضعه على عينيك'."
     },
     {
       "reference": "John 20:19",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Mark 16:7",
       "status": "self_rendered",
-      "block_index": 9
+      "block_index": 9,
+      "why": "Whitefield's composite of the Easter message ('tell my brethren, and broken-hearted Peter in particular'); OWB 'اذهبن وأخبرن تلاميذه، وبطرس أيضًا'."
     },
     {
       "reference": "John 20:17",
       "status": "self_rendered",
-      "block_index": 9
+      "block_index": 9,
+      "why": "Same composite, in the third person; OWB 'أنا صاعد إلى أبي وأبيكم، إلى إلهي وإلهكم'."
     },
     {
       "reference": "John 14:27",
+      "status": "mined",
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Hosea 14:4",
       "status": "self_rendered",
-      "block_index": 9
+      "block_index": 9,
+      "why": "Unquoted allusion, re-personed ('he will heal your backslidings, and love you freely'); OWB 'سأشفي ارتدادهم؛ سأحبّهم بسخاء'."
+    },
+    {
+      "reference": "Ezekiel 36:26",
+      "status": "self_rendered",
+      "block_index": 9,
+      "why": "Unquoted allusion, third person; OWB 'سأنزع من أجسادكم القلب الحجري وأعطيكم قلبًا من لحم'."
     },
     {
       "reference": "Psalms 119:165",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Isaiah 57:21",
-      "status": "self_rendered",
-      "block_index": 9
+      "status": "mined",
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 14:6",
       "status": "self_rendered",
-      "block_index": 9
+      "block_index": 9,
+      "why": "Third person ('he is the way, the truth, and the life'); OWB 'أنا هو الطريق والحقّ والحياة'."
+    },
+    {
+      "reference": "Isaiah 33:14",
+      "status": "self_rendered",
+      "block_index": 9,
+      "why": "Unquoted allusion turned on the hearers ('dwell with everlasting burnings'); OWB 'من منّا يقدر أن يمكث حيث اللهيب لا ينطفئ أبدًا؟'."
     },
     {
       "reference": "Galatians 6:7",
-      "status": "self_rendered",
-      "block_index": 9
+      "status": "mined",
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 76:7",
       "status": "self_rendered",
-      "block_index": 9
+      "block_index": 9,
+      "why": "Third person ('who can stand before God when he is angry?'); OWB 'حين يشتعل غضبك، من يصمد في حضرتك؟'."
     },
     {
       "reference": "Hebrews 10:31",
       "status": "self_rendered",
-      "block_index": 9
+      "block_index": 9,
+      "why": "Whitefield's 'an angry God' for 'the living God'; OWB 'ما أرهب الوقوع في يدي الله الحيّ!'."
     },
     {
       "reference": "John 18:6",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Matthew 25:41",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     }
   ]
 }

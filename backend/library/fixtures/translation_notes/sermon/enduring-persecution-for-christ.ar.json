@@ -4,178 +4,199 @@
   "language": "ar",
   "job_issue": 1659,
   "pull_request": null,
+  "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
   "references": [
     {
       "reference": "Hebrews 13:13",
       "status": "self_rendered",
-      "block_index": 11
+      "block_index": 11,
+      "why": "Calvin's paraphrase ('Let us go forth from the city after the Lord Jesus'); OWB 'فلنخرج إذًا إليه، إلى خارج المخيَّم، ولنشاركه الإهانات التي انهالت عليه'."
     },
     {
       "reference": "1 Thessalonians 3:3",
       "status": "self_rendered",
-      "block_index": 11
+      "block_index": 11,
+      "why": "Indirect paraphrase ('called and appointed to suffer'); OWB 'أنّنا معيَّنون لهذا'."
     },
     {
       "reference": "Romans 8:29",
       "status": "self_rendered",
-      "block_index": 12
+      "block_index": 12,
+      "why": "Indirect paraphrase of the predestination to be conformed to Christ; OWB 'ليصيروا على صورة ابنه'."
     },
     {
       "reference": "Acts 5:41",
       "status": "self_rendered",
-      "block_index": 13
+      "block_index": 13,
+      "why": "Indirect, naming the Lord Jesus; OWB 'فرحين، لأنهم وُجدوا أهلًا لاحتمال الإهانة من أجل الاسم'."
     },
     {
       "reference": "1 Peter 4:15-16",
       "status": "self_rendered",
-      "block_index": 16
+      "block_index": 16,
+      "why": "Indirect paraphrase; Calvin's list (thieves, adulterers, murderers) differs from OWB 'قاتل أو سارق أو مجرم'."
     },
     {
       "reference": "1 Peter 1:7",
       "status": "self_rendered",
-      "block_index": 17
+      "block_index": 17,
+      "why": "Indirect paraphrase (gold and silver tried by fire); OWB 'والذهب يفنى مع أنّه هو أيضًا يُمتحَن بالنار'."
     },
     {
       "reference": "John 21:18",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 19
-    },
-    {
-      "reference": "John 21:18",
-      "status": "self_rendered",
-      "block_index": 37
+      "block_index": 19,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "2 Timothy 2:11",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 20
+      "block_index": 20,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
-      "reference": "Matthew 5:10a",
+      "reference": "Matthew 5:10",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 21
+      "block_index": 21,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Matthew 10:32",
       "status": "self_rendered",
-      "block_index": 22
+      "block_index": 22,
+      "why": "Indirect paraphrase of the promise; not quoted."
     },
     {
       "reference": "Luke 12:8",
       "status": "self_rendered",
-      "block_index": 22
+      "block_index": 22,
+      "why": "Indirect paraphrase of the promise; not quoted."
     },
     {
       "reference": "Matthew 10:28",
       "status": "self_rendered",
-      "block_index": 23
+      "block_index": 23,
+      "why": "Indirect paraphrase of the warning; not quoted."
     },
     {
       "reference": "Luke 12:5",
       "status": "self_rendered",
-      "block_index": 23
+      "block_index": 23,
+      "why": "Indirect paraphrase of the warning; not quoted."
     },
     {
       "reference": "Matthew 10:33",
       "status": "self_rendered",
-      "block_index": 23
+      "block_index": 23,
+      "why": "Indirect paraphrase of the warning; not quoted."
     },
     {
       "reference": "Hebrews 10:27",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 23
+      "block_index": 23,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 129:1",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 25
+      "block_index": 25,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 129:3",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 25
+      "block_index": 25,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
-      "reference": "Romans 8:36b",
+      "reference": "Romans 8:36",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 25
+      "block_index": 25,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
-      "reference": "Psalms 129:4b",
+      "reference": "Psalms 129:4",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 26
+      "block_index": 26,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 125:3",
       "status": "self_rendered",
-      "block_index": 26
+      "block_index": 26,
+      "why": "Calvin argues from 'he will break their rod, lest the righteous fall away'; OWB 'حكم الأشرار لن يدوم … لئلا يمدّ الأبرار أنفسهم أيديهم إلى فعل السوء'."
     },
     {
       "reference": "Psalms 7:15",
       "status": "self_rendered",
-      "block_index": 27
+      "block_index": 27,
+      "why": "Calvin's sense of the verse ('the wicked never reached their aim'); OWB 'حفر حفرة وعمّقها، فسقط في الهوّة التي صنعها هو'."
     },
     {
       "reference": "2 Corinthians 4:8-10",
-      "status": "self_rendered",
-      "block_index": 27
+      "status": "mined",
+      "block_index": 27,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Hebrews 12:1",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 28
+      "block_index": 28,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Hebrews 11:35-38",
       "status": "self_rendered",
-      "block_index": 28
+      "block_index": 28,
+      "why": "Indirect, with Calvin's 'stretched like drums' for the tortured; the rest follows OWB 11:35-38."
     },
     {
       "reference": "Matthew 7:6",
       "status": "self_rendered",
-      "block_index": 32
+      "block_index": 32,
+      "why": "Objectors' proverb ('casting pearls before swine'); OWB 'ولا ترموا لآلئكم للخنازير'."
     },
     {
       "reference": "Luke 21:15",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 35
+      "block_index": 35,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 21:18",
+      "status": "self_rendered",
+      "block_index": 37,
+      "why": "Indirect, third person ('he should be led in his old age where he would not'); OWB 'ويأخذك إلى حيث لا تشاء'."
     },
     {
       "reference": "Matthew 24:44",
-      "status": "self_rendered",
-      "block_index": 37
+      "status": "mined",
+      "block_index": 37,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Luke 21:18",
       "status": "self_rendered",
-      "block_index": 38
+      "block_index": 38,
+      "why": "Indirect, with Calvin's 'without his leave'; OWB 'لن تضيع شعرة واحدة من رؤوسكم'."
     },
     {
       "reference": "Psalms 116:15",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 40
+      "block_index": 40,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Isaiah 26:21",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 40
+      "block_index": 40,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Zechariah 2:8",
-      "status": "self_rendered",
-      "block_index": 41
+      "status": "mined",
+      "block_index": 41,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     }
   ]
 }
