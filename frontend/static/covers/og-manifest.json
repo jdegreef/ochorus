@@ -34529,6 +34529,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ja/malachi": {
+			"ground": "954a02b9410780d4ac45554875d9be770ca0912a9c31a6fb10ae48da90eba9c0",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "db499b8627e59ad7add3f69c2b482fe54bb1f162ba15d82fd098c90376df5a68",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/men-and-women-who-gave-everything-2": {
 			"ground": "8982564b0d519ad4babdfca7f49bda95ef8c6193b85f0409e00dc6b46a0cc6b6",
 			"style": "originals",
