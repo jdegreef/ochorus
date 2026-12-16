@@ -3,7 +3,7 @@
  "slug": "pensees",
  "language": "tl",
  "job_issue": 12370,
- "pull_request": null,
+ "pull_request": 12690,
  "note": [
   "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work (from its launch, 2026-12-16). A `mined` row is a quotation whose words are exact OWB-tl; a `self_rendered` row is a verse the author adapts, re-persons or argues from the KJV wording, rendered by the translator. Where OWB's wording differs from the KJV the author quotes, the translation follows OWB.",
   "Pascal quotes Scripture from the Vulgate and from French versions of his day, often condensing, re-ordering or annotating a passage as he goes (the long prophecy catenas of chs. 9–11 above all). Where his wording is the argument, or a passage is interleaved with his own glosses, it is kept as his and marked self_rendered; short exact quotations follow OWB-tl verbatim. His Latin tags are left in Latin, as in the English edition, and are not listed.",
