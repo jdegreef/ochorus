@@ -66551,6 +66551,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"uk/haggai": {
+			"ground": "d75d8177a858c6c02684bc7fee9fdc3fa0492438f70a69bf6fd0ad6db33c73e6",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/he-holds-my-tomorrows": {
 			"ground": "70349598c45564efa25cf7ec9199d30c253043cc4a9d50dbaf2f289233d1b531",
 			"style": "lettered",
@@ -67137,6 +67152,21 @@
 				296,
 				501
 			]
+		},
+		"uk/malachi": {
+			"ground": "835fd5fa58e6d3d36b38af74e227a943494149b3f16c0561f4839d5df3c2f008",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"uk/men-and-women-who-gave-everything-2": {
 			"ground": "b3874fc17ee1288258431ddfe8a518f1458dfde646645835f8c35ce67994e51a",
@@ -68987,6 +69017,36 @@
 				482
 			]
 		},
+		"uk/zechariah": {
+			"ground": "906a075fc1a9d5f72fcc6ac316e54e9875530b0f8c4260fa30cee3e0b8c5f113",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/zephaniah": {
+			"ground": "fa545be665eb3996051479f4362f2bf42adc3815f309b9c3dcc80bba659e6129",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"union-and-communion": {
 			"ground": "526cff85d67cbd9bd08c0b5116e2bcfbb07b1b84c81d11f66b5104d0a2245b50",
 			"style": "revival",
@@ -69036,8 +69096,38 @@
 				559
 			]
 		},
+		"vi/1-corinthians": {
+			"ground": "14d2f9871994d20aa7ecf391d247773913f8918b08e54ebdb942f1daec5678df",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/1-timothy": {
 			"ground": "c9b73db940ce11c91ef19239d54012e293dd069251e2fac70646d40b04b0daef",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/2-corinthians": {
+			"ground": "594b5d6b47f596a1f133fcda7e9cc365cb014904330268d04b652009219000d5",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -69193,6 +69283,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"vi/acts-of-the-apostles": {
+			"ground": "dd9bec639b761c83033399fbc24283e561b5e3e76036c82bf86ec4cac21b929a",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/after-his-heart": {
 			"ground": "0cc73f9fa7e54a8ff7042dff78d65ea18911b3560b87027af29ae033b3f99bd9",
@@ -69685,6 +69790,21 @@
 				481
 			]
 		},
+		"vi/ephesians": {
+			"ground": "464fe05eb29959beee34711c69a2062f4987335396168b9fce6cf268d5c9dd25",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/epistles-of-ignatius": {
 			"ground": "49ce0606db0311d90fb64ee466e5d3f8384c34699c088d969f0d3a4ffaf43bbe",
 			"style": "inscriptional",
@@ -69853,6 +69973,21 @@
 				239,
 				556
 			]
+		},
+		"vi/galatians": {
+			"ground": "d4f3d8e61ad222e3db2fe094f50626d7199a5dd6cc5fcc79ad079d3b87074720",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/genesis": {
 			"ground": "83f26a40ce15007630e499e3659111360b571267405d3fe7c85165b26f3a61bf",
@@ -71148,6 +71283,21 @@
 				285,
 				510
 			]
+		},
+		"vi/romans": {
+			"ground": "48ca10f1140a09065c025b93d60abf54bedf2ebc864a59118233f2e4b0f33515",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/rooted-1": {
 			"ground": "9a7095085e59d96d8053fc17a2e478fb164443b57e1f9c77ec455455c4e668eb",

@@ -4,124 +4,145 @@
     "language": "ar",
     "job_issue": 7944,
     "pull_request": null,
+    "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
     "references": [
         {
             "reference": "Ephesians 5:18",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 0
+            "block_index": 0,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "Luke 11:13",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 9
+            "block_index": 9,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+        },
+        {
+            "reference": "Ephesians 5:18",
+            "status": "mined",
+            "block_index": 10,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "Proverbs 28:13",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 25
+            "block_index": 25,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "Luke 14:11",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 25
+            "block_index": 25,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "Numbers 20:10",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 29
+            "block_index": 29,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+        },
+        {
+            "reference": "Ephesians 5:18",
+            "status": "mined",
+            "block_index": 34,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "Acts 26:24",
             "status": "self_rendered",
-            "block_index": 39
+            "block_index": 39,
+            "why": "Festus's charge reported in Finney's indirect speech ('much learning had made him mad'); the words follow OWB's 'كثرة علمك تدفعك إلى الجنون'."
         },
         {
             "reference": "Acts 26:25",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 39
+            "block_index": 39,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "2 Corinthians 4:10",
             "status": "self_rendered",
-            "block_index": 41
+            "block_index": 41,
+            "why": "Re-personed and unquoted ('he bore about in his body the dying of Jesus'); the words follow OWB's 'نحمل في أجسادنا أينما ذهبنا موت يسوع'."
         },
         {
             "reference": "1 Corinthians 15:31",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 41
+            "block_index": 41,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "Mark 10:38",
             "status": "self_rendered",
-            "block_index": 41
+            "block_index": 41,
+            "why": "Re-personed and unquoted ('to be baptized with the baptism he was baptized with'), after OWB's 'تتعمّدا بالمعموديّة التي أجتازها'."
         },
         {
             "reference": "Romans 9:1-3",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 41
+            "block_index": 41,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "2 Timothy 3:12",
             "status": "self_rendered",
-            "block_index": 43
+            "block_index": 43,
+            "why": "Finney's paraphrase ('if any man will live godly in Christ Jesus, he must expect persecution'), unquoted."
         },
         {
             "reference": "Galatians 5:17",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 45
+            "block_index": 45,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "Isaiah 48:18",
             "status": "self_rendered",
-            "block_index": 46
+            "block_index": 46,
+            "why": "Re-personed allusion ('your peace … will flow like a river'), unquoted."
         },
         {
-            "reference": "Psalm 25:14",
+            "reference": "Psalms 25:14",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 49
+            "block_index": 49,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "Genesis 32:28",
             "status": "self_rendered",
-            "block_index": 49
+            "block_index": 49,
+            "why": "Finney's KJV image 'as a prince he had power with God and prevailed'; OWB has 'صارعت الله والناس وخرجت منتصرًا', which has no 'prince'."
         },
         {
             "reference": "Romans 8:14",
-            "status": "self_rendered",
-            "block_index": 55
+            "status": "mined",
+            "block_index": 55,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "1 Timothy 4:2",
             "status": "self_rendered",
-            "block_index": 55
+            "block_index": 55,
+            "why": "Re-personed ('unless your conscience is seared as with a hot iron'); the words follow OWB's 'كُويت ضمائرهم كما بحديد محمًى'."
         },
         {
             "reference": "Romans 8:9",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 55
+            "block_index": 55,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "2 Corinthians 13:5",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 55
+            "block_index": 55,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         },
         {
             "reference": "Luke 18:8",
             "status": "mined",
-            "source_file": "Van Dyck (arb-vd) Bible text",
-            "block_index": 76
+            "block_index": 76,
+            "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
         }
     ]
 }

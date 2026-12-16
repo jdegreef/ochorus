@@ -4,231 +4,265 @@
   "language": "ar",
   "job_issue": 3003,
   "pull_request": null,
+  "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
   "references": [
     {
       "reference": "John 1:29",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
+      "block_index": 1,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 1:29",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 2
-    },
-    {
-      "reference": "John 1:29",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 4
+      "block_index": 2,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Revelation 15:3",
       "status": "self_rendered",
-      "block_index": 3
+      "block_index": 3,
+      "why": "Newton's opening doxology, recast as a statement ('great and marvellous are the works of the LORD God almighty'), unquoted; OWB 15:3 is an address ('ما أعظم أعمالك وما أعجبها')."
     },
     {
       "reference": "Ephesians 2:12",
       "status": "self_rendered",
-      "block_index": 3
+      "block_index": 3,
+      "why": "Unquoted allusion ('men live without God in the world'), in the translator's prose."
     },
     {
       "reference": "Acts 17:28",
       "status": "self_rendered",
-      "block_index": 3
+      "block_index": 3,
+      "why": "Re-personed and unquoted ('in him they live and move and have their being'); the verbs follow OWB's 'نحيا ونتحرّك ونوجد'."
     },
     {
       "reference": "Genesis 1:3",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 4
+      "block_index": 4,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 40:7",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 4
+      "block_index": 4,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 1:29",
+      "status": "mined",
+      "block_index": 4,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Daniel 9:24",
       "status": "self_rendered",
-      "block_index": 10
+      "block_index": 10,
+      "why": "Unquoted allusion ('made an end of sin and brought in everlasting righteousness') woven into Newton's sentence about the Messiah's one offering."
     },
     {
       "reference": "Romans 3:26",
       "status": "self_rendered",
-      "block_index": 11
+      "block_index": 11,
+      "why": "Newton's own question ('how God can be just and yet justify') with a citation; not a quotation."
     },
     {
       "reference": "Galatians 4:4",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 11
+      "block_index": 11,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Galatians 4:5",
       "status": "self_rendered",
-      "block_index": 11
+      "block_index": 11,
+      "why": "Paraphrased and unquoted ('to redeem sinners from the curse of the law'), joining Gal 3:13 to 4:5."
     },
     {
       "reference": "John 6:40",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 13
+      "block_index": 13,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "1 John 2:2",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 16
+      "block_index": 16,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 10:11",
       "status": "self_rendered",
-      "block_index": 17
+      "block_index": 17,
+      "why": "A title Newton draws from the verse ('his sheep, for whom he laid down his life'), cited, not quoted."
     },
     {
       "reference": "Philippians 1:29",
       "status": "self_rendered",
-      "block_index": 17
+      "block_index": 17,
+      "why": "Re-personed and unquoted ('those to whom it is given to believe in his name')."
     },
     {
       "reference": "Ephesians 1:5",
       "status": "self_rendered",
-      "block_index": 17
+      "block_index": 17,
+      "why": "Re-personed and unquoted ('whom the Father was pleased to predestinate to adoption')."
     },
     {
       "reference": "Ephesians 2:3",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 17
+      "block_index": 17,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 110:3",
       "status": "self_rendered",
-      "block_index": 17
+      "block_index": 17,
+      "why": "Newton's KJV phrase 'the day of his power', cited as an allusion; OWB has 'يوم تخرج بقوّتك'."
     },
     {
       "reference": "1 Corinthians 4:7",
       "status": "self_rendered",
-      "block_index": 17
+      "block_index": 17,
+      "why": "Unquoted allusion ('grace makes them differ')."
     },
     {
       "reference": "Romans 8:29",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 17
+      "block_index": 17,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Isaiah 65:1",
       "status": "self_rendered",
-      "block_index": 17
+      "block_index": 17,
+      "why": "Unquoted allusion ('he found them first when they were not seeking him')."
     },
     {
       "reference": "1 Samuel 12:22",
       "status": "self_rendered",
-      "block_index": 17
+      "block_index": 17,
+      "why": "Re-personed and unquoted ('it pleased the Lord to make them his people')."
     },
     {
       "reference": "1 Timothy 1:15",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Luke 19:10",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 5:40",
       "status": "self_rendered",
-      "block_index": 18
+      "block_index": 18,
+      "why": "Re-personed and unquoted ('they will not come to him that they may have life'); the words follow OWB's 'لا تريدون أن تأتوا إليّ لتنالوا الحياة'."
     },
     {
       "reference": "Isaiah 55:8-9",
       "status": "self_rendered",
-      "block_index": 18
+      "block_index": 18,
+      "why": "Newton's prose ('whose ways and thoughts are higher than ours'), re-personed; only the quoted simile is OWB's (Isaiah 55:9)."
     },
     {
-      "reference": "Isaiah 55:9a",
+      "reference": "Isaiah 55:9",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
+      "block_index": 18,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 19:30",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 19
+      "block_index": 19,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Psalms 65:10",
       "status": "self_rendered",
-      "block_index": 19
+      "block_index": 19,
+      "why": "Unquoted allusion ('when God waters the earth he waters it abundantly')."
     },
     {
       "reference": "Romans 3:25-26",
       "status": "self_rendered",
-      "block_index": 19
+      "block_index": 19,
+      "why": "Newton's summary of the passage ('to declare his righteousness … just while he justifies the ungodly'), unquoted."
     },
     {
       "reference": "Revelation 1:5",
       "status": "self_rendered",
-      "block_index": 19
+      "block_index": 19,
+      "why": "The preacher's 'loved them and washed them from their sins in his blood' (KJV 'washed'), re-personed; OWB has 'حرّرنا من خطايانا بدمه'."
     },
     {
       "reference": "Psalms 130:7",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 19
+      "block_index": 19,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Romans 10:12",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 19
+      "block_index": 19,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Isaiah 45:22",
       "status": "self_rendered",
-      "block_index": 19
+      "block_index": 19,
+      "why": "Re-personed and unquoted ('to turn to him and be saved'); the verbs follow OWB's 'اتّجهوا نحوي واخلُصوا'."
     },
     {
       "reference": "Acts 17:30",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 20
+      "block_index": 20,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 1:29",
+      "status": "mined",
+      "block_index": 20,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Galatians 6:7",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 20
+      "block_index": 20,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Luke 18:22",
       "status": "self_rendered",
-      "block_index": 20
+      "block_index": 20,
+      "why": "Newton's paraphrase of the command to the young ruler, in indirect speech."
+    },
+    {
+      "reference": "John 1:29",
+      "status": "mined",
+      "block_index": 25,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Romans 9:19",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 25
+      "block_index": 25,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Acts 18:6",
       "status": "self_rendered",
-      "block_index": 25
+      "block_index": 25,
+      "why": "Paul's words applied to the hearers ('your blood be upon your own heads'), unquoted."
     },
     {
       "reference": "Matthew 5:18",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 25
+      "block_index": 25,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     }
   ]
 }
