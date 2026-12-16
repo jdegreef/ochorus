@@ -37910,6 +37910,21 @@
 				528
 			]
 		},
+		"ko/1-chronicles": {
+			"ground": "aef11e4cbd232d68e313f686ac94d45983e71f0922976e10f596e96f2ed4f69e",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/1-corinthians": {
 			"ground": "165323313f04887e1d0cc1648c8bd6011310149d9a0e4e2b8a1aa965a79a533f",
 			"style": "devotional",
