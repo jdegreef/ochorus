@@ -897,6 +897,7 @@ EXPORT_PILOT = frozenset({
     ("2-thessalonians", "ko"),
     ("1-timothy", "ko"),
     ("2-timothy", "ko"),
+    ("titus", "ko"),
     # The Japanese Bible: OWB's Japanese Balanced text
     # (build_owb_book --language ja), the books added after the first Gospels.
     ("gospel-of-mark", "ja"),

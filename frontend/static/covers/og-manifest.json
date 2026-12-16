@@ -41572,6 +41572,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ko/titus": {
+			"ground": "b6bdcf8edb9c29aea5841e63910220196497cbe8f8bdbe19cfa493b2d701d346",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1c5998f54f1b066d0e61a9ef848a701ae40b1b0beb0a1cdb28e577febd2b4e3c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/true-vine": {
 			"ground": "6570f17f91b2bd5dbdd127cddf45ded1e5e91e117195e0febe13638912069e60",
 			"style": "devotional",
