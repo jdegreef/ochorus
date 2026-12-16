@@ -38060,6 +38060,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/3-john": {
+			"ground": "204c6df5ad385ef3bb8ed7f5063a41a29c858a87976109396a3020a2b978da86",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "8e40ce313a9676b991889133dd689353d92eeca4935e04b4bd16533d41118519",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/a-brand-plucked-from-the-fire": {
 			"ground": "05ce1cb75a5f8aae6effa492407ad7fbfd249d9f2576535d30426dfce2bbfd45",
 			"style": "revival",
