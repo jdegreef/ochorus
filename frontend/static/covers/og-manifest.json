@@ -26095,6 +26095,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/job": {
+			"ground": "676f7597a03511e6816611f94dc42f924cf3af7fff540f9b02485968e6370931",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/joshua": {
 			"ground": "589d0388f091f8d321e4364d0f4b877820c4b5b6cb0424a1e1aee074a3670f2c",
 			"style": "devotional",
