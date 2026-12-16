@@ -37925,6 +37925,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/2-corinthians": {
+			"ground": "259ab2a8a45ff1f352fa9c589d0677c31d57e14c63a656d789e372bb8137a571",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "b32a1537c9847b87bf6b6ff2b52f761c4e7fe55d175bbe7d7eb8d4b45c022d8c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/a-brand-plucked-from-the-fire": {
 			"ground": "05ce1cb75a5f8aae6effa492407ad7fbfd249d9f2576535d30426dfce2bbfd45",
 			"style": "revival",

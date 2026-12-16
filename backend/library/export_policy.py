@@ -888,6 +888,7 @@ EXPORT_PILOT = frozenset({
     ("acts-of-the-apostles", "ko"),
     ("romans", "ko"),
     ("1-corinthians", "ko"),
+    ("2-corinthians", "ko"),
     # The Japanese Bible: OWB's Japanese Balanced text
     # (build_owb_book --language ja), the books added after the first Gospels.
     ("gospel-of-mark", "ja"),
