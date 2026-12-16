@@ -1,0 +1,53 @@
+{
+ "kind": "sermon",
+ "slug": "breaking-up-the-fallow-ground",
+ "language": "tl",
+ "job_issue": 12427,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Hosea 10:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "OWB \"ground not yet plowed\" for KJV \"fallow ground\"; OWB in the quotation, Finney's own \"fallow ground\" (once tilled, now waste) rendered \"lupang tiwangwang\" in his prose"
+  },
+  {
+   "reference": "Exodus 20:5",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "allusion"
+  },
+  {
+   "reference": "Luke 11:13",
+   "status": "self_rendered",
+   "block_index": 19,
+   "why": "indirect speech"
+  },
+  {
+   "reference": "Matthew 7:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 40
+  },
+  {
+   "reference": "Matthew 7:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 40,
+   "why": "Finney's capitals kept"
+  },
+  {
+   "reference": "Matthew 13:8",
+   "status": "self_rendered",
+   "block_index": 46,
+   "why": "allusion"
+  },
+  {
+   "reference": "Revelation 2:5",
+   "status": "self_rendered",
+   "block_index": 55,
+   "why": "allusion"
+  }
+ ]
+}
