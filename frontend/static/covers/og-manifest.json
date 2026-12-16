@@ -34296,6 +34296,21 @@
 				574
 			]
 		},
+		"ja/philemon": {
+			"ground": "4955867aaeb9035fa5800b2807628a95d050b0b9e00dd1a87bf7be08b414a126",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "0d38ac112f9517d1690c8807a17a2ae0a6c91be775d2cca18813af96de74203e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/philippians": {
 			"ground": "b132164c65cf67c7848e7c067c3e33061008bd7ae381b7f682b3c6d5a4005b38",
 			"style": "devotional",
