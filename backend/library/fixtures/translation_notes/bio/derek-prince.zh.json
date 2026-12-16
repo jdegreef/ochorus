@@ -1,0 +1,17 @@
+{
+ "kind": "bio",
+ "slug": "derek-prince",
+ "language": "zh",
+ "job_issue": 11244,
+ "references": [
+  {
+   "reference": "Exodus 19:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Chinese"
+  },
+  {
+   "reference": "Galatians 3:3",
+   "status": "self_rendered"
+  }
+ ]
+}
