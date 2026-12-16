@@ -3,7 +3,7 @@
  "slug": "a-call-to-the-unconverted",
  "language": "tl",
  "job_issue": 12336,
- "pull_request": null,
+ "pull_request": 12697,
  "note": [
   "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work (from its launch, 2026-12-16). A `mined` row is a quotation whose words are exact OWB-tl; a `self_rendered` row is a verse the author adapts, re-persons or argues from the KJV wording, rendered by the translator. Where OWB's wording differs from the KJV the author quotes, the translation follows OWB.",
   "Psalm 9:17: OWB-tl reads `Sheol`; Baxter's argument is about hell, so his wording (impiyerno) is kept, self_rendered.",
