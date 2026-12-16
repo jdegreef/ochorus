@@ -63956,6 +63956,21 @@
 				515
 			]
 		},
+		"tl/confessions": {
+			"ground": "f0fb51c84d6f57a46b99224fec38126f2032b90b41a65630138a122d8cd4ef49",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/rust",
+			"bar": 0.015,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/divine-healing": {
 			"ground": "1d3464a03755bf69db4e82b268b56f83de2e507d9174a790a16e8546d4d55010",
 			"style": "devotional",
