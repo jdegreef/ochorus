@@ -71185,6 +71185,21 @@
 				550
 			]
 		},
+		"vi/malachi": {
+			"ground": "12123651905a279b08d17479af78f450409a6dca6e7bc8be77972ba6dbc93ae3",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/mary-slessor-a-life-children": {
 			"ground": "4515e976e7ed5b33b1cbad126c6c9e62611a75534a62ca3122180b857a650f12",
 			"style": "young",
