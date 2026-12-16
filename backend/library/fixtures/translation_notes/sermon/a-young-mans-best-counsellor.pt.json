@@ -1,0 +1,76 @@
+{
+ "kind": "sermon",
+ "slug": "a-young-mans-best-counsellor",
+ "language": "pt",
+ "job_issue": 11287,
+ "note": [
+  "Scripture authority is the Open Word Bible (OWB), Portuguese, Balanced edition (CC0), bundled as library/data/bible/owb-pt-b.json.gz and read offline (owb-pt). Quotations were taken from OWB verbatim wherever the preacher recites a verse, with or without quote marks.",
+  "A `mined` row is a quotation whose every piece (pieces joined by an ellipsis allowed) is a verbatim span of the cited OWB verse(s), checked mechanically against the bundle with punctuation and case folded. A `self_rendered` row is the preacher's own adaptation (re-personed, paraphrased, quoted from an older version whose wording the argument depends on, or absent from OWB) rendered by the translator."
+ ],
+ "references": [
+  {
+   "reference": "Proverbs 1:1-19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 0
+  },
+  {
+   "reference": "Proverbs 1:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 2
+  },
+  {
+   "reference": "Proverbs 1:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 3
+  },
+  {
+   "reference": "Proverbs 1:5",
+   "status": "self_rendered",
+   "block_index": 5
+  },
+  {
+   "reference": "1 Timothy 4:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 6
+  },
+  {
+   "reference": "Psalm 89:7",
+   "status": "self_rendered",
+   "block_index": 7
+  },
+  {
+   "reference": "James 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 8
+  },
+  {
+   "reference": "Luke 12:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 8
+  },
+  {
+   "reference": "Proverbs 1:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 12
+  },
+  {
+   "reference": "Proverbs 1:19",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 15
+  },
+  {
+   "reference": "Psalm 49:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 15
+  }
+ ]
+}
