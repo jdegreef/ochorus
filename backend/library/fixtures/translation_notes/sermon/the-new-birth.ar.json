@@ -4,86 +4,145 @@
   "language": "ar",
   "job_issue": 824,
   "pull_request": null,
+  "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
   "references": [
     {
-      "reference": "John 3:5",
+      "reference": "John 3:3",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 16
-    },
-    {
-      "reference": "John 4:24",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 13
-    },
-    {
-      "reference": "John 3:8",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 20
-    },
-    {
-      "reference": "John 1:29",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 37
-    },
-    {
-      "reference": "Romans 6:23",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 35
-    },
-    {
-      "reference": "John 3:6",
-      "status": "self_rendered",
-      "block_index": 4
-    },
-    {
-      "reference": "John 3:4",
-      "status": "self_rendered",
-      "block_index": 16
-    },
-    {
-      "reference": "John 10:1",
-      "status": "self_rendered",
-      "block_index": 13
-    },
-    {
-      "reference": "Matthew 11:30",
-      "status": "self_rendered",
-      "block_index": 13
+      "block_index": 0,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Mark 8:24",
       "status": "self_rendered",
-      "block_index": 2
+      "block_index": 2,
+      "why": "Allusion woven into Moody's prose without quote marks ('like the man that saw men as trees walking'); left as the translator's wording."
+    },
+    {
+      "reference": "John 3:3",
+      "status": "mined",
+      "block_index": 2,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 3:6",
+      "status": "self_rendered",
+      "block_index": 4,
+      "why": "Unquoted, and expanded by Moody ('it remains flesh … and remains spirit'); OWB: 'كلّ ما يولد من الجسد هو جسد، وكلّ ما يولد من الروح هو روح'."
+    },
+    {
+      "reference": "John 3:3",
+      "status": "mined",
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 5:24",
       "status": "self_rendered",
-      "block_index": 11
+      "block_index": 11,
+      "why": "Allusion woven into Moody's prose without quote marks ('passed from death unto life'); left as the translator's wording."
+    },
+    {
+      "reference": "John 3:3",
+      "status": "mined",
+      "block_index": 11,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 4:24",
+      "status": "mined",
+      "block_index": 13,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Matthew 11:30",
+      "status": "self_rendered",
+      "block_index": 13,
+      "why": "Allusion woven into Moody's prose without quote marks ('the yoke is easy, and the burden is light'); left as the translator's wording."
+    },
+    {
+      "reference": "John 10:1",
+      "status": "self_rendered",
+      "block_index": 13,
+      "why": "Unquoted and adapted ('he that climbeth up by some other way than the Lord's way'); left as the translator's wording."
     },
     {
       "reference": "Revelation 7:14",
       "status": "self_rendered",
-      "block_index": 14
+      "block_index": 14,
+      "why": "Allusion woven into Moody's prose without quote marks ('washed their robes and made them white in the blood of the Lamb'); left as the translator's wording."
+    },
+    {
+      "reference": "John 3:3",
+      "status": "mined",
+      "block_index": 16,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 3:4",
+      "status": "self_rendered",
+      "block_index": 16,
+      "why": "Moody's own dramatised paraphrase of Nicodemus's question, expanded ('What do you mean by being born again … I am an old man'); OWB 'أيقدر أن يعود إلى بطن أمّه ويولد مرّة ثانية؟'."
+    },
+    {
+      "reference": "John 3:5",
+      "status": "mined",
+      "block_index": 16,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 3:8",
+      "status": "mined",
+      "block_index": 20,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Jeremiah 13:23",
       "status": "self_rendered",
-      "block_index": 33
+      "block_index": 33,
+      "why": "Unquoted, recast as a statement ('The Ethiopian cannot change his skin, nor the leopard his spots'); OWB asks it as a question: 'هل يغيّر الكوشيّ جلده، أو النمر بقعه؟'."
     },
     {
       "reference": "Luke 7:14",
-      "status": "self_rendered",
-      "block_index": 33
+      "status": "mined",
+      "block_index": 33,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Romans 6:23",
+      "status": "mined",
+      "block_index": 35,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 3:14-15",
+      "status": "mined",
+      "block_index": 37,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 1:29",
-      "status": "self_rendered",
-      "block_index": 39
+      "status": "mined",
+      "block_index": 37,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 3:14-15",
+      "status": "mined",
+      "block_index": 38,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 3:14-15",
+      "status": "mined",
+      "block_index": 38,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "John 1:29",
+      "status": "mined",
+      "block_index": 39,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     }
   ]
 }
