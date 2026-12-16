@@ -17372,6 +17372,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/psalms": {
+			"ground": "efe4c5038b87782bb857aa0571ec0e36432d1107d247d9fe35fefe9bcb90ef2c",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/purpose-in-prayer": {
 			"ground": "0cf9bfb8e7785e8a1ec45ec913a92231dd7f3ea9c61b2362999a5fe2a51419a1",
 			"style": "devotional",
