@@ -61275,6 +61275,41 @@
 				504
 			]
 		},
+		"tl/at-the-masters-feet": {
+			"ground": "b249a52381b3890889628f22b10d667e170a6b6d058db9176e1f89a945fae869",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[104, 102, 496, 131]
+				],
+				"title": [
+					[156, 289, 444, 371],
+					[186, 360, 414, 442]
+				],
+				"subtitle": [
+					[126, 514, 474, 535],
+					[125, 535, 475, 556]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				238,
+				556
+			]
+		},
 		"tl/baptism-with-the-holy-spirit": {
 			"ground": "9b44e46d1b8dac1e4274514aafca1f94a3dcf25405b292ea137db069c13a8d5a",
 			"style": "revival",
