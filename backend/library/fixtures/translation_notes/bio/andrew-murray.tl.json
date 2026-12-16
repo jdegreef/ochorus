@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "andrew-murray",
+ "language": "tl",
+ "job_issue": 12482,
+ "note": [
+  "The closing words “Lord, teach us to pray” are the disciple's request in Luke 11:1 and take OWB-tl's wording (“Panginoon, turuan Mo po kaming manalangin”), including its polite “po”."
+ ],
+ "references": [
+  {
+   "reference": "Luke 11:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
