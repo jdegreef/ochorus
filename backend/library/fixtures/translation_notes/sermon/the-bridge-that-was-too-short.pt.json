@@ -1,0 +1,105 @@
+{
+ "kind": "sermon",
+ "slug": "the-bridge-that-was-too-short",
+ "language": "pt",
+ "job_issue": 11260,
+ "note": [
+  "Scripture authority is the Open Word Bible (OWB), Portuguese, Balanced edition (CC0), bundled as library/data/bible/owb-pt-b.json.gz and read offline (owb-pt). The English is an audio transcript; quotations were taken from OWB verbatim where the preacher recites a verse.",
+  "A `mined` row is a quotation whose every piece (pieces joined by an ellipsis allowed) is a verbatim span of the cited OWB verse(s), checked mechanically against the bundle with punctuation and case folded. A `self_rendered` row is the preacher's own adaptation (re-personed, paraphrased or altered for effect) rendered by the translator."
+ ],
+ "references": [
+  {
+   "reference": "Acts 26:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 0
+  },
+  {
+   "reference": "Acts 26:2-3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 1
+  },
+  {
+   "reference": "Acts 26:4-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 2
+  },
+  {
+   "reference": "Acts 26:8-11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 3
+  },
+  {
+   "reference": "Acts 26:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 4
+  },
+  {
+   "reference": "Acts 26:17",
+   "status": "self_rendered",
+   "block_index": 4
+  },
+  {
+   "reference": "Acts 26:17-20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 4
+  },
+  {
+   "reference": "Acts 26:20-22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 5
+  },
+  {
+   "reference": "Acts 26:23-25",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 6
+  },
+  {
+   "reference": "Acts 26:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 7
+  },
+  {
+   "reference": "Acts 26:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 8
+  },
+  {
+   "reference": "Acts 26:28-29",
+   "status": "self_rendered",
+   "block_index": 8
+  },
+  {
+   "reference": "Acts 26:28-29",
+   "status": "self_rendered",
+   "block_index": 12
+  },
+  {
+   "reference": "Matthew 27:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 83
+  },
+  {
+   "reference": "John 8:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 92
+  },
+  {
+   "reference": "Isaiah 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Portuguese",
+   "block_index": 163
+  }
+ ]
+}
