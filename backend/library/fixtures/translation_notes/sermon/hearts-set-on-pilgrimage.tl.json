@@ -1,0 +1,86 @@
+{
+ "kind": "sermon",
+ "slug": "hearts-set-on-pilgrimage",
+ "language": "tl",
+ "job_issue": 12471,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Hebrews 11:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 19,
+   "why": "Elliot recites the verse loosely and twice; OWB's clauses are given in her order."
+  },
+  {
+   "reference": "Job 10:8-9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20,
+   "why": "Elliot reads a modern version with a question (\"Will you now turn and destroy me?\"); OWB's statement is quoted."
+  },
+  {
+   "reference": "Job 10:9b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "Psalm 77:8-9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "Romans 8:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14,
+   "why": "The rest of Elliot's sentence is her own paraphrase (\"fits into a pattern for good\")."
+  },
+  {
+   "reference": "Romans 8:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "Ephesians 3:20",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "Allusion, re-personed from OWB."
+  },
+  {
+   "reference": "1 Peter 4:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 40,
+   "why": "Elliot reads the KJV (\"Think it not strange\"); OWB quoted. Her following sentence is her own loose paraphrase."
+  },
+  {
+   "reference": "Psalm 84:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 50,
+   "why": "Elliot's \"make it well\" (KJV \"make it a well\"); OWB's \"lupain ng mga bukal\" quoted."
+  },
+  {
+   "reference": "Hebrews 5:8",
+   "status": "self_rendered",
+   "block_index": 77,
+   "why": "Uncited recitation woven into Elliot's sentence (\"Jesus himself\"); OWB's words without its \"Siya\"."
+  },
+  {
+   "reference": "Psalm 126:5",
+   "status": "self_rendered",
+   "block_index": 93,
+   "why": "Elliot's first-person conditional paraphrase; re-personed from OWB's wording."
+  },
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "self_rendered",
+   "block_index": 98,
+   "why": "Allusion."
+  }
+ ]
+}
