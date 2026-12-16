@@ -62325,6 +62325,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/all-of-grace": {
+			"ground": "89173eba3738c3d2cfa4fa478383fa32965090ff11fb6edef0e5a07bdd045495",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "band/oxblood",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/amanda-smith-autobiography-children": {
 			"ground": "b3f09c983e24fd9aa3972e2a938526edb3bfe618efb77e46c9120d674de89143",
 			"style": "young",
