@@ -66378,6 +66378,21 @@
 				481
 			]
 		},
+		"uk/james": {
+			"ground": "39c35fc5bc700bb34a33ce1c4970c0c0f79274e6741a7cdf5289cb29f382de4e",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/jesus-himself-2": {
 			"ground": "3d791e004e9bb439451d66d42660a0965dcd0f481b38b3642b374c29792078a6",
 			"style": "devotional",
