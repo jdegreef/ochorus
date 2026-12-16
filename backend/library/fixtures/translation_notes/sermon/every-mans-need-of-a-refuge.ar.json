@@ -4,68 +4,109 @@
   "language": "ar",
   "job_issue": 2995,
   "pull_request": null,
+  "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
   "references": [
     {
       "reference": "Isaiah 32:2",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 0
+      "status": "self_rendered",
+      "block_index": 0,
+      "why": "Torrey's text keeps 'A man shall be' («ويكون إنسان»), which he expounds ('who is that man? … the God-man, Jesus Christ'), and his key word 'hiding-place' («مخبأ»), which heads all four of his points; OWB reads 'يكون كل واحد منهم ملاذًا من الريح', so those two words are his. The rest of the verse is OWB's ('وسترًا من المطر الجارف، مثل جداول ماء في أرض عطشى، مثل ظلّ صخرة عظيمة في أرض مُنهَكة')."
     },
     {
       "reference": "Isaiah 32:2",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
-    },
-    {
-      "reference": "Isaiah 32:2",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 35
+      "status": "self_rendered",
+      "block_index": 1,
+      "why": "Torrey's text keeps 'A man shall be' («ويكون إنسان»), which he expounds ('who is that man? … the God-man, Jesus Christ'), and his key word 'hiding-place' («مخبأ»), which heads all four of his points; OWB reads 'يكون كل واحد منهم ملاذًا من الريح', so those two words are his. The rest of the verse is OWB's ('وسترًا من المطر الجارف، مثل جداول ماء في أرض عطشى، مثل ظلّ صخرة عظيمة في أرض مُنهَكة')."
     },
     {
       "reference": "1 Peter 5:8",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 32
+      "block_index": 32,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Ephesians 6:11-12",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 32
+      "block_index": 32,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Acts 17:31",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 33
+      "block_index": 33,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Romans 2:5",
       "status": "self_rendered",
-      "block_index": 33
+      "block_index": 33,
+      "why": "Torrey's own expanded paraphrase ('a day of wrath and revelation of the righteous judgment of a holy and outraged God'); OWB 'ليوم الغضب، يوم يكشف الله حكمه العادل'."
     },
     {
       "reference": "Matthew 3:7",
       "status": "self_rendered",
-      "block_index": 33
+      "block_index": 33,
+      "why": "Torrey's phrase 'a wrath to come', which names his fourth point («الغضب الآتي»); OWB 'الغضب المقبل'."
     },
     {
       "reference": "Matthew 3:7",
       "status": "self_rendered",
-      "block_index": 34
+      "block_index": 34,
+      "why": "Same phrase as block 33 ('a wrath to come'); OWB 'الغضب المقبل'."
     },
     {
       "reference": "Romans 3:23",
       "status": "self_rendered",
-      "block_index": 34
+      "block_index": 34,
+      "why": "Unquoted and re-personed ('every one of us has sinned and come short of the glory of God'); in OWB's words ('قاصرون عن بلوغ مجد الله')."
+    },
+    {
+      "reference": "Isaiah 32:2",
+      "status": "self_rendered",
+      "block_index": 35,
+      "why": "Torrey's text keeps 'A man shall be' («ويكون إنسان»), which he expounds ('who is that man? … the God-man, Jesus Christ'), and his key word 'hiding-place' («مخبأ»), which heads all four of his points; OWB reads 'يكون كل واحد منهم ملاذًا من الريح', so those two words are his. The rest of the verse is OWB's ('وسترًا من المطر الجارف، مثل جداول ماء في أرض عطشى، مثل ظلّ صخرة عظيمة في أرض مُنهَكة')."
+    },
+    {
+      "reference": "Isaiah 32:2",
+      "status": "self_rendered",
+      "block_index": 35,
+      "why": "Torrey repeats 'A man shall be' («ويكون إنسان») to ask 'who is that man?'; OWB has 'كل واحد منهم'."
     },
     {
       "reference": "Isaiah 53:6",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 35
+      "block_index": 35,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 53:6",
+      "status": "mined",
+      "block_index": 35,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 53:6",
+      "status": "mined",
+      "block_index": 35,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 53:6",
+      "status": "self_rendered",
+      "block_index": 35,
+      "why": "Torrey's own restatement for the woman, putting 'Jesus Christ' for 'him'; in OWB's words ('والرب جعل ذنبنا كله يقع عليه')."
+    },
+    {
+      "reference": "Isaiah 53:6",
+      "status": "mined",
+      "block_index": 35,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+    },
+    {
+      "reference": "Isaiah 53:6",
+      "status": "mined",
+      "block_index": 35,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     }
   ]
 }
