@@ -1,0 +1,55 @@
+{
+ "kind": "sermon",
+ "slug": "every-mans-need-of-a-refuge",
+ "language": "tl",
+ "job_issue": 12457,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Isaiah 32:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "OWB-tl reads \"Bawat isa sa kanila\" (each of them) where Torrey's KJV has \"a man\"; OWB quoted verbatim, and Torrey's \"A man shall be—who is that man?\" kept in his own prose"
+  },
+  {
+   "reference": "1 Peter 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 32,
+   "why": "second half quoted; Torrey's KJV opens \"Be sober, be vigilant\" / \"Because your adversary\""
+  },
+  {
+   "reference": "Ephesians 6:11-12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 32
+  },
+  {
+   "reference": "Acts 17:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 33,
+   "why": "clause quoted; God's raising of Christ paraphrased in Torrey's prose"
+  },
+  {
+   "reference": "Romans 2:5",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "Torrey's paraphrase (\"holy and outraged God\")"
+  },
+  {
+   "reference": "Romans 3:23",
+   "status": "self_rendered",
+   "block_index": 34,
+   "why": "allusion"
+  },
+  {
+   "reference": "Isaiah 53:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 35,
+   "why": "quoted piecemeal in the dialogue; OWB's \"sa kaniya\" kept; the version with \"kay Jesus Cristo\" substituted is Torrey's own gloss"
+  }
+ ]
+}
