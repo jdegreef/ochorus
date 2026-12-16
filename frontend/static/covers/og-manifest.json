@@ -61904,6 +61904,21 @@
 				523
 			]
 		},
+		"tl/how-to-succeed-in-the-christian-life": {
+			"ground": "f9ca50448e615586707724320ba5cfffa46dd8506e811bff5d77cb799aef7861",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "diagonal/ochre",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/men-and-women-who-gave-everything-2": {
 			"ground": "c3c0550fe5751fb348504fb06e66a99e09965f7bfc8247173dea11c1fce3be3f",
 			"style": "originals",
@@ -62013,6 +62028,21 @@
 			"medallion": null,
 			"layout": "teenposter/oxblood",
 			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
+		"tl/power-through-prayer": {
+			"ground": "36a726939003b48268ced8523b3ecbb5323421925d7113ccde9abc29c3744c57",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
 		},
@@ -62246,6 +62276,21 @@
 				505
 			]
 		},
+		"tl/true-vine": {
+			"ground": "53bed36bc6807fe99b3fadfbfce137430f73314907b001a492798adfbba64c50",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/tukutendereza": {
 			"ground": "fc2f31ee80267b16539f6b30e0df317438ea76484320b9527380924ed0ac7cc7",
 			"style": "originals",
@@ -62279,6 +62324,21 @@
 				305,
 				490
 			]
+		},
+		"tl/waiting-on-god": {
+			"ground": "fda89cdbed9d5ac975280091a3ab1ba52bd5ef9b340ffbca664e77f6f756bec8",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "wash/sage",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
 		},
 		"to-autolycus": {
 			"ground": "728c9aa1f397881c9df9206cbd5b584cf0689c0108e5fd8e96d12cc11befa9ea",
