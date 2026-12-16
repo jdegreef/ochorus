@@ -25246,6 +25246,21 @@
 				486
 			]
 		},
+		"hi/amos": {
+			"ground": "e66c111fe83aac6172175ff4f1f64b276a401ea2c697adc1efc3f3e6c522827f",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/answers-to-prayer": {
 			"ground": "26d4aa7027c0960804a43de0876e73a95b9409c820329a5024c3c9075a97e089",
 			"style": "revival",
