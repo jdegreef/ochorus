@@ -1,0 +1,26 @@
+{
+ "kind": "bio",
+ "slug": "richard-sibbes",
+ "language": "tl",
+ "job_issue": 12499,
+ "note": [
+  "Matthew 12:20a, Psalm 42:5a and John 14:1a are quoted verbatim from OWB-tl. OWB's Matthew 12:20 has 'Hindi Niya puputulin ang tambong nabaluktot' (He will not snap the bent reed) and 'mitsang aandap-andap' (flickering wick) where the KJV has 'bruised reed' and 'smoking flax'; the bio's running images follow OWB's wording. OWB's Psalm 42:5a ('Bakit ka nakayuko nang ganiyan kababa, kaluluwa ko?' — why are you bowed so low, my soul?) is followed in place of the KJV's 'Why art thou cast down'. The English book titles (The Bruised Reed, The Soul's Conflict with Itself) are kept untranslated."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 12:20a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Psalm 42:5a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "John 14:1a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}

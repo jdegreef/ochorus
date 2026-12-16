@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "john-owen",
+ "language": "tl",
+ "job_issue": 12498,
+ "note": [
+  "Matthew 8:26a, the text of the sermon under which Owen found assurance, is quoted verbatim from OWB-tl: 'Bakit kayo takot na takot, kayong napakaliit ng pananampalataya?' OWB's 'takot na takot' (so very afraid) is a little stronger than the KJV's 'fearful'; OWB is followed."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 8:26a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "blaise-pascal",
+ "language": "tl",
+ "job_issue": 12497,
+ "note": [
+  "Psalm 119:16b (the Memorial's closing line) and 2 Timothy 1:12 (Pascal's seal motto, Scio cui credidi) are quoted verbatim from OWB-tl. OWB's Psalm 119:16b reads 'hindi ko hahayaang mawala sa aking isip ang Iyong salita' (I will not let Your word slip from my mind), slightly fuller than the KJV's 'I will not forget thy word'; OWB is followed."
+ ],
+ "references": [
+  {
+   "reference": "Psalm 119:16b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "2 Timothy 1:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
