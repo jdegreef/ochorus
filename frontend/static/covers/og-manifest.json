@@ -33949,6 +33949,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ja/haggai": {
+			"ground": "a98f0e1288578ae445dc84f881b2c89cd9c082c397951c1b32b3f38384bbbaf9",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "39f3fd6acd4c399be0a544eb4fa6370ec47d2d4aa37e78a3de5523a6962c14c5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/he-holds-my-tomorrows": {
 			"ground": "e144c17b7b4d059860f1df08a9e5bd56da9deca41c5b097d4e956e27365a8713",
 			"style": "lettered",
