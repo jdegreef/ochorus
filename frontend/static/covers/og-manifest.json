@@ -66551,6 +66551,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"uk/haggai": {
+			"ground": "d75d8177a858c6c02684bc7fee9fdc3fa0492438f70a69bf6fd0ad6db33c73e6",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/he-holds-my-tomorrows": {
 			"ground": "70349598c45564efa25cf7ec9199d30c253043cc4a9d50dbaf2f289233d1b531",
 			"style": "lettered",
@@ -67137,6 +67152,21 @@
 				296,
 				501
 			]
+		},
+		"uk/malachi": {
+			"ground": "835fd5fa58e6d3d36b38af74e227a943494149b3f16c0561f4839d5df3c2f008",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"uk/men-and-women-who-gave-everything-2": {
 			"ground": "b3874fc17ee1288258431ddfe8a518f1458dfde646645835f8c35ce67994e51a",
@@ -68986,6 +69016,36 @@
 				313,
 				482
 			]
+		},
+		"uk/zechariah": {
+			"ground": "906a075fc1a9d5f72fcc6ac316e54e9875530b0f8c4260fa30cee3e0b8c5f113",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/zephaniah": {
+			"ground": "fa545be665eb3996051479f4362f2bf42adc3815f309b9c3dcc80bba659e6129",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"union-and-communion": {
 			"ground": "526cff85d67cbd9bd08c0b5116e2bcfbb07b1b84c81d11f66b5104d0a2245b50",
