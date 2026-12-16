@@ -32820,6 +32820,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/acts-of-the-apostles": {
+			"ground": "b17c3d8703a18fe434184e8c33e336b394bf0ed0b85575e138d84e397aec5d18",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "1a2a061ecc3becbf363b93ad1d01cbe0dad51d04e3e4edf2992c8b2fd6c2f4d8",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/after-his-heart": {
 			"ground": "fb47785259a4d7622b4d9f0d1a6c27f34b0a8b345f7b5c93979c613e31aaedc7",
 			"style": "originals",
