@@ -33455,6 +33455,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/ecclesiastes": {
+			"ground": "20c908adbe5257d209a11e94490bd3e14b1c606a2b4f2db69be0aca326beffff",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "f1b1939c67d97c0084886c625a1fc69839b871640c7572ac7828aa76067b1f75",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/ephesians": {
 			"ground": "b139e992ade8ccb1f9b87e78e0ba2ed4d1953ac5eadc29ceff0edbd5b5fcdaa2",
 			"style": "devotional",
@@ -33508,6 +33523,21 @@
 				496
 			]
 		},
+		"ja/esther": {
+			"ground": "ed12f670e30b57867bb085f31f54176848673923b79cd713cdb6a345e3692085",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "f773905a9d4c1617a5cde8f9535679069b407415ecb03e8887a597cec272c396",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/ever-increasing-faith": {
 			"ground": "cec5b24b7a8db628921aaea8edc4d8c950dd99435dcb665366d3522ee0183072",
 			"style": "revival",
@@ -33544,6 +33574,21 @@
 			"volume": null,
 			"script": "japanese",
 			"fonts": "2047f3a7af352d3bb593e7922ca1c70fdcc043d64ae8c6fe722f4f21010280a5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/ezra": {
+			"ground": "da6361eb55126557738f51030d65697523a4f0b91322fb25a53bab7eb3e0786a",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d84bc355405155a3a5f09c7e9c03fbaabcecb5b7159cb87ec78f30fb61559c06",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -34051,6 +34096,21 @@
 				484
 			]
 		},
+		"ja/job": {
+			"ground": "0206f1d676009e8df3d591c4e2ba27553044c046f30479d0dd495e231bffdcce",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "48bd2d8e8c5c814cd93c8aa51952deb4e44c2784fe8867df4bc0a23093db2927",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/joshua": {
 			"ground": "9b3479c1caa5d677140f0b4661f0d15396c421efc80005f7bef4df02fdb8ca7c",
 			"style": "devotional",
@@ -34462,6 +34522,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/nehemiah": {
+			"ground": "2b5b3128d7a83a57e107b263a331a651611d48a88511e7e9c47a95705a02a42a",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "73d2c6d2c7c3dd3c9655f35e1f6177c964d457c18bbfa83d08deb87e2f7c48bf",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/numbers": {
 			"ground": "2022ff8f4c6d3e3332f4a31eaa1904089bdf7c25ff74eb116746c8f5ffc7a284",
 			"style": "devotional",
@@ -34765,6 +34840,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ja/proverbs": {
+			"ground": "4883eb2f64a9d841c914649d65d4cd4c08f5b21fe2faadd413def2f5c53ac8fa",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d9561bf1959a595de1e5278eb5566149ba57271ecfd5796a43f78117d8a6a799",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ja/psalms": {
 			"ground": "aae512d4e7fa1b0dfa646431139a9db671f9760963626a139db5921b02a53551",
@@ -35116,6 +35206,21 @@
 				178,
 				389
 			]
+		},
+		"ja/song-of-songs": {
+			"ground": "a39395cac83035685a913c9441875d7c02b0ac59c0b26d662e6f74009920e55b",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "620e8e5a8d70a5b059478fad4f91b8bb6a4873aaf7b6dd082a59f8fd520c46cd",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ja/spurgeon-on-prayer": {
 			"ground": "eb29ba07d91c210aa0d6f09cbbf62c514e1a009a472ed2d954b29c4c9b49105e",
