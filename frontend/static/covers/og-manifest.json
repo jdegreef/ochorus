@@ -69096,6 +69096,21 @@
 				559
 			]
 		},
+		"vi/1-chronicles": {
+			"ground": "6064c724d3a8f3d67c0ffe186b75bb0244d4bb158b10efd70c6fd85f26446556",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/1-corinthians": {
 			"ground": "14d2f9871994d20aa7ecf391d247773913f8918b08e54ebdb942f1daec5678df",
 			"style": "devotional",
@@ -69126,8 +69141,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"vi/1-kings": {
+			"ground": "d9b03b0f450525620e6e39a72d9db469ea2de9044098db14fcaf4789fed68dff",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/1-peter": {
 			"ground": "1f14aabb7f600258a8e264b738f1b5a6af79e4fc40164fd60b9059ccbfa03d76",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/1-samuel": {
+			"ground": "066574cbaf42590985574d38f7719f5a03c8944f906770736a665cbeba8389d8",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -69171,6 +69216,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"vi/2-chronicles": {
+			"ground": "6faec7f82e094bf526d56c06153bc600d356406e89ba359bb0ab716bb49c1a69",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/2-corinthians": {
 			"ground": "594b5d6b47f596a1f133fcda7e9cc365cb014904330268d04b652009219000d5",
 			"style": "devotional",
@@ -69201,8 +69261,38 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"vi/2-kings": {
+			"ground": "eb53b55d2de5fd7de706250f8fd86e63b03b3bdd8ec7e67618018f564dbbcdef",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/2-peter": {
 			"ground": "2f24fcf9276dbd3f43e826a20fbcb5b0e2fcdfbc5f754aa0077f043bdf3c923b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/2-samuel": {
+			"ground": "776ff1441c44a21c051fd97ae4d4048a83bd03e7e913989ea9c8a8ebb11160f9",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -69862,6 +69952,21 @@
 				481
 			]
 		},
+		"vi/deuteronomy": {
+			"ground": "aee6cc13753540dd3b74a2f2327ce1a323b3d23c362a2ec91f800e403b2a20d0",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/divine-healing": {
 			"ground": "e7cfde1dd6f0f093a5a5554b0282e6a0fc296579fb3b1af394c233e595e4c6ea",
 			"style": "devotional",
@@ -69876,6 +69981,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"vi/ecclesiastes": {
+			"ground": "26edf2a4c1016b3519fee71acec1ea773c88712f03d3d84954ea0c8bb21ea55e",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/elisabeth-elliot-a-life-children": {
 			"ground": "f6a944280a89ac473e8313f154865556183f2f42340b81df2b40f203c06b4766",
@@ -69962,6 +70082,21 @@
 				562
 			]
 		},
+		"vi/esther": {
+			"ground": "82a3c1ae73b7a1b1bde56dc9c5677d77efdc8837504a9f8ff60466e17a0abd13",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/ever-increasing-faith": {
 			"ground": "45e309e9851899dc1c56b226e15fa22d047d5b0031719a19acd47ca23c9c0a9c",
 			"style": "revival",
@@ -69992,6 +70127,36 @@
 				173,
 				434
 			]
+		},
+		"vi/exodus": {
+			"ground": "a709d834c31b2fb38b0d8dbc99635138c8e7aa7bd50afdbda566e1a3048dec86",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/ezra": {
+			"ground": "b374da87955a439a9e7d62cf57ddd533ce2cc6036620b1b80182bcf40b525a32",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/faithful-with-little": {
 			"ground": "14835dccd6f3dcec4a921ca82dea2580ace98c9666a7f8411117bfa819bd6aeb",
@@ -70439,6 +70604,21 @@
 				477
 			]
 		},
+		"vi/isaiah": {
+			"ground": "dff8a5d28e543270cff4c874e6a151058de6b547ad9b3a6bea41d26375e93bbc",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/james": {
 			"ground": "f9e38778ee858bbf0864f00aacf21b5945dd069145402ff9f7bb7bce737a6e66",
 			"style": "devotional",
@@ -70500,6 +70680,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"vi/job": {
+			"ground": "11a428100018a09d16ef4bca0e1cd2aee99e0e7322bd4516d2504c0a047040d0",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/john-hyde-a-life-children": {
 			"ground": "0e6a51f698a799f1f1f3f7ac85556c9e26875779b5667bb27cb0ec1fbf8d96de",
 			"style": "young",
@@ -70533,8 +70728,38 @@
 				481
 			]
 		},
+		"vi/joshua": {
+			"ground": "c495b6e0295a98544ad19d849aedd0bfcff299c7913a6feefc23ae8827d1a6e9",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/jude": {
 			"ground": "77a91198aa2f76aa19ba22d0e32ed5cbbef5d8d7624b29aa5db551459679f062",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/judges": {
+			"ground": "c0f239a6d85fadab1ef4de2790c22b189a0e2e3d4adee0fca99cb30ca0323135",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -70763,6 +70988,21 @@
 				494
 			]
 		},
+		"vi/leviticus": {
+			"ground": "7e7491c180e0732253f6783c9dbf1b0fb93c69df4b0f66f9a3cc2c9d2e7ff784",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/lord-teach-us-to-pray-2": {
 			"ground": "fc0dfe4a216d1099f804bba9263ea684521a25f16a2e42b655e7b71aa420c2c6",
 			"style": "devotional",
@@ -70987,6 +71227,36 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"vi/nehemiah": {
+			"ground": "49dd8c52bfb692312f2966cf4f536d969ebeebbe08918f41846429d8ab097800",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"vi/numbers": {
+			"ground": "eb1c3dd0abf104830be0705b00f0040d37ffae4ba82db170eee7e6a560ce6612",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/on-loving-god": {
 			"ground": "417ea900e97c254584b58beb3d2baae81bde8671c6bbb766a738f6f927ac5827",
@@ -71337,6 +71607,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"vi/proverbs": {
+			"ground": "99b99a43bf369297077a0ed9f43374f7b8aaedaf8f189b9704d96edaa9f1f977",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/psalms": {
 			"ground": "c71c4e2a4479299b9f16fcf329b837b08d66dc851e2f3b61a16255477e10c064",
 			"style": "devotional",
@@ -71547,6 +71832,21 @@
 				628
 			]
 		},
+		"vi/ruth": {
+			"ground": "96bb2a98c36a494b98ee429f8160f6e55016e0c3ad2b7c602af1ae6b319c46ef",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/samuel-ajayi-crowther-a-life-children": {
 			"ground": "c34b3a2ab472f00d10a6b4d8eddc724902464903cf26f05dd530b2bc21db7882",
 			"style": "young",
@@ -71630,6 +71930,21 @@
 				173,
 				606
 			]
+		},
+		"vi/song-of-songs": {
+			"ground": "fc76b8bdfa91d9575d6c4f94be404c1c7f9666b32953fbee2f403ca2e2f82492",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"vi/spurgeon-on-prayer": {
 			"ground": "3eb99d258e45fbf68394ab2177bb33aca5ae9354614cd96da946a670a21bdde3",
