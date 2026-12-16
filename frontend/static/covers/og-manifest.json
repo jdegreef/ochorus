@@ -33335,6 +33335,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ja/deuteronomy": {
+			"ground": "af48647eff8883116521fdeea0d0adb823de8d2964f18053967fc6039fc8cfff",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "705cad45a1bd176b296bfafba0ac04c5a0e9c3b27a66c666e02fbc1934fa9d68",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/divine-healing": {
 			"ground": "3810a3bb1166ab3df55628839e80557ef1f160e3525d52988633618f0f679e78",
 			"style": "devotional",
