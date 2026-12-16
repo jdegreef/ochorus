@@ -3,281 +3,166 @@
  "slug": "at-the-masters-feet",
  "language": "tl",
  "job_issue": 12376,
- "pull_request": 12645,
  "note": [
-  "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work. A `mined` row is a quotation whose words are exact OWB-tl (pieces may be joined with an ellipsis); a `self_rendered` row is a paraphrase, allusion or re-personed verse rendered by the translator."
+  "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work. A `mined` row is a quotation whose words are exact OWB-tl (quotation marks re-set as “ ” / ‘ ’, punctuation only); a `self_rendered` row is a verse the author adapts, re-persons or argues from the KJV wording, rendered by the translator, with the reason in `why`."
  ],
  "references": [
   {
    "reference": "John 13:13",
-   "chapter_order": 2,
    "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 1
+   "chapter_order": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   },
   {
    "reference": "Matthew 11:29",
+   "status": "self_rendered",
    "chapter_order": 2,
+   "why": "elided like the English (\". . .\"): 11:29a and 11:29c in OWB's wording, the middle clause left out"
+  },
+  {
+   "reference": "Matthew 22:39b",
    "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 2
-  },
-  {
-   "reference": "2 Corinthians 8:9",
-   "chapter_order": 3,
-   "status": "self_rendered",
-   "block_index": 1
-  },
-  {
-   "reference": "Matthew 4:10a",
-   "chapter_order": 3,
-   "status": "self_rendered",
-   "block_index": 5
-  },
-  {
-   "reference": "Matthew 7:15",
-   "chapter_order": 3,
-   "status": "self_rendered",
-   "block_index": 5
-  },
-  {
-   "reference": "Matthew 7:13-14",
-   "chapter_order": 3,
-   "status": "self_rendered",
-   "block_index": 5
-  },
-  {
-   "reference": "John 14:9",
    "chapter_order": 4,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 16
-  },
-  {
-   "reference": "1 John 4:8",
-   "chapter_order": 4,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 16
-  },
-  {
-   "reference": "Matthew 22:39",
-   "chapter_order": 4,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 20
-  },
-  {
-   "reference": "John 6:63",
-   "chapter_order": 4,
-   "status": "self_rendered",
-   "block_index": 22
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   },
   {
    "reference": "Genesis 1:31",
+   "status": "self_rendered",
    "chapter_order": 4,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 24
+   "why": "adapted: \"All is very good\" spoken by the onlooker"
   },
   {
    "reference": "John 10:28",
-   "chapter_order": 4,
    "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 28
+   "chapter_order": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   },
   {
    "reference": "Revelation 1:8",
-   "chapter_order": 4,
    "status": "self_rendered",
-   "block_index": 28
+   "chapter_order": 4,
+   "why": "re-personed to the first person (\"I am the Lord God Almighty\")"
   },
   {
    "reference": "Matthew 10:16b",
-   "chapter_order": 5,
    "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 17
-  },
-  {
-   "reference": "John 10:10b",
    "chapter_order": 5,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 19
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   },
   {
    "reference": "John 6:55",
-   "chapter_order": 5,
    "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 20
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   },
   {
    "reference": "John 16:22",
-   "chapter_order": 5,
    "status": "self_rendered",
-   "block_index": 23
+   "chapter_order": 5,
+   "why": "re-personed (\"which none shall take away from him\")"
   },
   {
-   "reference": "Matthew 19:17",
-   "chapter_order": 5,
+   "reference": "Matthew 19:17b",
    "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 28
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   },
   {
    "reference": "Genesis 2:7",
+   "status": "mined",
    "chapter_order": 6,
-   "status": "self_rendered",
-   "block_index": 4
+   "note": "\"living souls\": OWB's \"nilalang na may buhay\" (a living being), pluralized",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   },
   {
    "reference": "Matthew 26:41a",
-   "chapter_order": 6,
    "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 12
+   "chapter_order": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Matthew 24:20",
+   "status": "mined",
+   "chapter_order": 6,
+   "note": "OWB's wording, split by the author's glosses",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   },
   {
    "reference": "John 4:14",
-   "chapter_order": 6,
    "status": "self_rendered",
-   "block_index": 20
+   "chapter_order": 6,
+   "why": "adapted: \"whoever now comes to Me\" added, OWB's 4:14 wording otherwise"
   },
   {
-   "reference": "Ecclesiastes 12:8",
-   "chapter_order": 6,
+   "reference": "Ecclesiastes 12:8a",
    "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 21
+   "chapter_order": 6,
+   "note": "OWB renders \"vanity of vanities\" as \"hininga at hininga lamang\" (breath, mere breath); followed OWB",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   },
   {
-   "reference": "Matthew 24:20",
-   "chapter_order": 6,
+   "reference": "1 Corinthians 2:14c",
    "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 32
+   "chapter_order": 6,
+   "note": "\"spiritually discerned\": OWB's 2:14c clause",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   },
   {
-   "reference": "Matthew 24:20",
-   "chapter_order": 6,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 32
-  },
-  {
-   "reference": "1 Corinthians 2:14",
-   "chapter_order": 6,
+   "reference": "John 13:35b",
    "status": "self_rendered",
-   "block_index": 37
-  },
-  {
-   "reference": "Acts 3:15",
    "chapter_order": 7,
-   "status": "self_rendered",
-   "block_index": 5
-  },
-  {
-   "reference": "Revelation 19:16",
-   "chapter_order": 7,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 5
-  },
-  {
-   "reference": "John 13:35",
-   "chapter_order": 7,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 13
+   "why": "allusion in the Master's voice: OWB's 13:35b wording with the pronoun capitalized (\"Ko\")"
   },
   {
    "reference": "John 14:19b",
+   "status": "self_rendered",
    "chapter_order": 7,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 13
-  },
-  {
-   "reference": "1 Peter 1:12",
-   "chapter_order": 8,
-   "status": "self_rendered",
-   "block_index": 10
-  },
-  {
-   "reference": "1 John 4:8",
-   "chapter_order": 8,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 10
-  },
-  {
-   "reference": "Luke 6:26",
-   "chapter_order": 8,
-   "status": "self_rendered",
-   "block_index": 16
+   "why": "allusion in the Master's voice: OWB's 14:19b wording with the pronoun capitalized (\"Ako\")"
   },
   {
    "reference": "Matthew 21:9",
-   "chapter_order": 8,
    "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 17
+   "chapter_order": 8,
+   "note": "the crowd's \"Hosana\" (OWB's word), repeated as in the English",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   },
   {
    "reference": "Luke 23:21",
-   "chapter_order": 8,
    "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 17
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "1 Peter 1:12d",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "why": "allusion, not quoted: follows OWB's \"maging ang mga anghel ay nananabik\" ... \"tingnan\", shortened to \"tingnan ito\""
+  },
+  {
+   "reference": "Revelation 2:17",
+   "status": "mined",
+   "chapter_order": 9,
+   "note": "\"hidden manna\": OWB's \"nakatagong mana\"",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   },
   {
    "reference": "Revelation 3:20",
-   "chapter_order": 9,
    "status": "self_rendered",
-   "block_index": 7
+   "chapter_order": 9,
+   "why": "allusion: \"stands knocking at the door\" in the narrator's words"
   },
   {
    "reference": "Deuteronomy 30:14",
-   "chapter_order": 9,
    "status": "self_rendered",
-   "block_index": 10
+   "chapter_order": 9,
+   "why": "re-personed: \"My word is nigh thee\" in the Master's voice, singular; OWB's wording otherwise"
   },
   {
    "reference": "Colossians 2:8",
-   "chapter_order": 9,
    "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 15
-  },
-  {
-   "reference": "1 Corinthians 15:50",
    "chapter_order": 9,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 21
-  },
-  {
-   "reference": "Matthew 6:10",
-   "chapter_order": 9,
-   "status": "self_rendered",
-   "block_index": 21
-  },
-  {
-   "reference": "Romans 14:17",
-   "chapter_order": 9,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 21
-  },
-  {
-   "reference": "Revelation 22:5",
-   "chapter_order": 9,
-   "status": "mined",
-   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
-   "block_index": 21
+   "note": "OWB's 2:8 clauses quoted (\"hindi kay Cristo\" left off, as the English stops before it)",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
   }
  ]
 }
