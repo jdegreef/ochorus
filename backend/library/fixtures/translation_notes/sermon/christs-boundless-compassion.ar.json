@@ -1,0 +1,176 @@
+{
+ "kind": "sermon",
+ "slug": "christs-boundless-compassion",
+ "language": "ar",
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
+ "references": [
+  {
+   "reference": "Matthew 14:14",
+   "status": "mined",
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 14:14",
+   "status": "mined",
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 12:20",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Leviticus 13:45",
+   "status": "self_rendered",
+   "block_index": 5,
+   "why": "The leper's cry, tripled by Moody ('Unclean! unclean! unclean!'); OWB Lev 13:45 has it twice, «نجس! نجس!»."
+  },
+  {
+   "reference": "Matthew 8:2",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 8:3",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 8:3",
+   "status": "mined",
+   "block_index": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 7:14",
+   "status": "mined",
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 4:39",
+   "status": "mined",
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 8:11",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 15:12",
+   "status": "mined",
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 15:18",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 15:18",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 23:37",
+   "status": "mined",
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 26:75",
+   "status": "mined",
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 9:1",
+   "status": "mined",
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 9:4",
+   "status": "mined",
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 9:4",
+   "status": "mined",
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 9:5",
+   "status": "mined",
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 9:5",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "First sentence is OWB Acts 9:5. 'It is hard for thee to kick against the pricks' (KJV Acts 9:5) is kept, because Moody's next sentence argues from 'hard'; OWB has the clause only at Acts 26:14, as 'إنّك تؤذي نفسك حين ترفس المناخس'."
+  },
+  {
+   "reference": "Acts 22:10",
+   "status": "mined",
+   "block_index": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 5:12",
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Song of Songs 5:10",
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Song of Songs 5:16",
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 14:6",
+   "status": "mined",
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 11:44",
+   "status": "mined",
+   "block_index": 41,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 7:50",
+   "status": "self_rendered",
+   "block_index": 41,
+   "why": "Moody speaks Christ's 'Go in peace' to a man; OWB Luke 7:50 is feminine («اذهبي بسلام»), so the masculine «اذهب بسلام» (OWB's own form at 2 Kgs 5:19) stays."
+  }
+ ]
+}
