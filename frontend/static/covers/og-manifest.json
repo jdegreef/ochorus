@@ -27597,6 +27597,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"hi/titus": {
+			"ground": "cf8c0b951723fdc56de8bbb020c4325749920b7752d699fb5ad3e997f272685d",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/true-vine": {
 			"ground": "ede48c8384ae6e344001ea139c7ef26275ad823c503fc6e2d3b89bb817984bb5",
 			"style": "devotional",
