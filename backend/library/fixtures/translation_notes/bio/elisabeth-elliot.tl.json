@@ -1,0 +1,21 @@
+{
+ "kind": "bio",
+ "slug": "elisabeth-elliot",
+ "language": "tl",
+ "job_issue": 12519,
+ "note": [
+  "Her radio sign-on paraphrases two verses in the second person (“You are loved with an everlasting love … underneath are the everlasting arms”). The Tagalog quotes OWB-tl's own words for both pieces: Jeremiah 31:3 “Inibig kita ng walang hanggang pag-ibig” (God speaking, first person) and Deuteronomy 33:27 “sa ilalim ay ang mga bisig na nananatili magpakailanman”, joined by her “that's what the Bible says”. The closing paragraph's unquoted echo is her paraphrase, rendered as prose."
+ ],
+ "references": [
+  {
+   "reference": "Jeremiah 31:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  },
+  {
+   "reference": "Deuteronomy 33:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
