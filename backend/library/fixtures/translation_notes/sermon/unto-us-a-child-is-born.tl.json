@@ -1,0 +1,171 @@
+{
+ "kind": "sermon",
+ "slug": "unto-us-a-child-is-born",
+ "language": "tl",
+ "job_issue": 12450,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Isaiah 9:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0
+  },
+  {
+   "reference": "Isaiah 9:6",
+   "status": "self_rendered",
+   "block_index": 12,
+   "why": "Newton treats Wonderful and Counsellor as two names and preaches on each (and calls the third simply 'the Mighty God'); OWB joins the first two as 'Tagaplano ng mga Kababalaghan' and reads 'Diyos na Makapangyarihang Mandirigma', so his heads keep the KJV division (Kahanga-hanga, Tagapayo, Diyos na Makapangyarihan) while the verse itself is quoted from OWB; 'Ama Magpakailanman' and 'Pinuno ng Kapayapaan' are OWB's"
+  },
+  {
+   "reference": "1 Timothy 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 6
+  },
+  {
+   "reference": "Romans 8:31b",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "Newton re-persons the verse ('Since He is for them, who can be against them?'); OWB's words kept, persons changed"
+  },
+  {
+   "reference": "Job 11:7a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "Matthew 11:27b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "Philippians 3:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "Philippians 3:8b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "2 Timothy 3:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "Psalm 25:14",
+   "status": "self_rendered",
+   "block_index": 14,
+   "why": "Newton's own adaptation ('His secret is with them that consult Him'); rendered from his words with OWB's vocabulary"
+  },
+  {
+   "reference": "Hebrews 2:11b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 18
+  },
+  {
+   "reference": "Hebrews 1:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 18
+  },
+  {
+   "reference": "Hebrews 1:11-12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 18
+  },
+  {
+   "reference": "Psalm 85:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Isaiah 57:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Philippians 4:7",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "Newton's 'a peace which passeth all understanding' woven into his sentence; OWB's 'na hindi kayang abutin ng ating pagkaunawa' compressed"
+  },
+  {
+   "reference": "Colossians 1:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Mark 4:39",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Romans 5:1",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "Newton gives the verse in the third person ('they have peace'); OWB's words kept, persons changed"
+  },
+  {
+   "reference": "Psalm 112:7b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Psalm 37:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "Isaiah 45:22a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 24
+  },
+  {
+   "reference": "Matthew 11:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 24
+  },
+  {
+   "reference": "Hebrews 3:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 25
+  },
+  {
+   "reference": "Proverbs 13:15b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Proverbs 9:6a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 28
+  },
+  {
+   "reference": "Proverbs 29:1",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "Newton applies the proverb to his hearers in the second person; OWB's 'mababali sa isang iglap, nang wala nang lunas' adapted"
+  }
+ ]
+}

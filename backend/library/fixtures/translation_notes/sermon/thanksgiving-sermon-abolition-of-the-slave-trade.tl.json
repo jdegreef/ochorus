@@ -1,0 +1,147 @@
+{
+ "kind": "sermon",
+ "slug": "thanksgiving-sermon-abolition-of-the-slave-trade",
+ "language": "tl",
+ "job_issue": 12474,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Exodus 3:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0
+  },
+  {
+   "reference": "Exodus 3:8a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0
+  },
+  {
+   "reference": "Psalm 97:2a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 3
+  },
+  {
+   "reference": "Psalm 97:2b",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 3
+  },
+  {
+   "reference": "Psalm 98:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 3
+  },
+  {
+   "reference": "Psalm 98:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 3
+  },
+  {
+   "reference": "Hebrews 13:8",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Jones applies the verse to God within his own sentence; OWB's wording (which names Jesus Cristo as subject) adapted"
+  },
+  {
+   "reference": "Luke 2:14",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "first clause verbatim OWB; Jones's next phrase 'peace upon earth, and good will to man' follows the KJV sense (OWB: 'kapayapaan sa mga taong kinasisiyahan Niya'), so the verse as a whole is marked self-rendered"
+  },
+  {
+   "reference": "Psalm 105:1-2",
+   "status": "self_rendered",
+   "block_index": 4,
+   "why": "Jones turns the imperatives into 'let us' phrases inside his own sentence; OWB's words kept, persons adapted"
+  },
+  {
+   "reference": "Isaiah 51:1b",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "Jones re-persons the verse ('we were hewn... we were digged'); OWB's words kept, 'inyo' changed to 'atin'"
+  },
+  {
+   "reference": "Deuteronomy 26:5",
+   "status": "self_rendered",
+   "block_index": 8,
+   "why": "Jones gives the confession in the third person; OWB's 'Ang aking ninuno ay isang Arameo, isang pagala-gala' adapted"
+  },
+  {
+   "reference": "2 Timothy 3:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "Acts 10:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Acts 17:26a",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "addressed to God in the second person in Jones's prayer; OWB's 'ginawa Niya' changed to 'ginawa Mo'"
+  },
+  {
+   "reference": "Isaiah 64:1",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Jones turns the verse's wish into petitions ('Rend thy heavens... come down... flow down at thy presence'); OWB's vocabulary kept, mood changed"
+  },
+  {
+   "reference": "Isaiah 9:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Psalm 68:31",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "OWB reads Cush where the KJV has Ethiopia, so '(Etiopia)' is added for the reader; turned into a petition addressed to God"
+  },
+  {
+   "reference": "Isaiah 2:20",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "adapted inside Jones's petition; OWB's 'mga daga sa lungga at sa mga paniki' kept"
+  },
+  {
+   "reference": "Habakkuk 2:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Isaiah 11:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Isaiah 55:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Revelation 4:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 11
+  },
+  {
+   "reference": "Isaiah 6:3b",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Jones joins Isaiah 6:3 to Revelation 4:8 and addresses God ('thy glory'); OWB's 'Kaniyang' changed to 'Iyong'"
+  }
+ ]
+}
