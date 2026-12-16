@@ -876,6 +876,7 @@ EXPORT_PILOT = frozenset({
     # (build_owb_book --language vi), beginning with the four Gospels, Genesis
     # and the letters to Timothy.
     ("genesis", "vi"),
+    ("exodus", "vi"),
     ("gospel-of-matthew", "vi"),
     ("gospel-of-mark", "vi"),
     ("gospel-of-luke", "vi"),
