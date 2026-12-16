@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "john-newton",
+ "language": "tl",
+ "job_issue": 12514,
+ "note": [
+  "The saying attributed to Newton (“I am not what I ought to be, but by the grace of God I am what I am”) folds 1 Corinthians 15:10a into his own sentence. The Tagalog sets the two halves as two quotations: the second uses OWB-tl's words (“ang biyaya ng Diyos ang gumawa sa akin kung ano ako ngayon”), but the sentence as a whole is Newton's, so its first half is rendered as prose. The hymn lines and epitaph are Newton's own words, translated."
+ ],
+ "references": [
+  {
+   "reference": "1 Corinthians 15:10a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
