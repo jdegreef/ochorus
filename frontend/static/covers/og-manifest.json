@@ -33191,6 +33191,21 @@
 				524
 			]
 		},
+		"ja/amos": {
+			"ground": "8871abc46aef29c32bafc4a3a97e60f9a902c5fb4e3ad1bd5c95e7e7cadf9421",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "03adefc4e879cbf24d71a0449eb4f304da57576f8c70da4ffe203cd122e0f6c4",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/answers-to-prayer": {
 			"ground": "228f1a9c57a57f632e7680fb3e4bba1c794d689b20fc6549e76611a96c88e7f7",
 			"style": "revival",
@@ -33919,6 +33934,36 @@
 				487
 			]
 		},
+		"ja/habakkuk": {
+			"ground": "c8f06ec9fd016b2912bd72d32f1fa50cb237b6defb0253b821cc6eed83fcac22",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "48bd2d8e8c5c814cd93c8aa51952deb4e44c2784fe8867df4bc0a23093db2927",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/haggai": {
+			"ground": "a98f0e1288578ae445dc84f881b2c89cd9c082c397951c1b32b3f38384bbbaf9",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "39f3fd6acd4c399be0a544eb4fa6370ec47d2d4aa37e78a3de5523a6962c14c5",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/he-holds-my-tomorrows": {
 			"ground": "e144c17b7b4d059860f1df08a9e5bd56da9deca41c5b097d4e956e27365a8713",
 			"style": "lettered",
@@ -34177,6 +34222,36 @@
 			"volume": null,
 			"script": "japanese",
 			"fonts": "48bd2d8e8c5c814cd93c8aa51952deb4e44c2784fe8867df4bc0a23093db2927",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/joel": {
+			"ground": "5423a6943b63e9fd68ceb349e9fa91418d27baab5b28779e16612cea3aa7756c",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "cc6dbdfade18dbfacbf00f2d41bf06af3f5a08690f2853de9a943bbe997afe42",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/jonah": {
+			"ground": "a255aa982ea518146388148da125342419c35a33474e250df151cc03113969dc",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "79de2cd8a0115fc8db4a548f6c9c1fae26a5652ed7b548329c690ced24e58737",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -34454,6 +34529,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ja/malachi": {
+			"ground": "954a02b9410780d4ac45554875d9be770ca0912a9c31a6fb10ae48da90eba9c0",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "db499b8627e59ad7add3f69c2b482fe54bb1f162ba15d82fd098c90376df5a68",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/men-and-women-who-gave-everything-2": {
 			"ground": "8982564b0d519ad4babdfca7f49bda95ef8c6193b85f0409e00dc6b46a0cc6b6",
 			"style": "originals",
@@ -34547,6 +34637,21 @@
 				499
 			]
 		},
+		"ja/micah": {
+			"ground": "368d14f5fa606f3c001c830428ccf4222887d1de7e631b88e3477a56df0cabd6",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d82e5eda73ddac6019e8ba1de83a99e086befc9a224055d577e21288a6028789",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/ministry-of-intercession": {
 			"ground": "b295fec27dbd2dd8b3b3d7866dccd0b17861ea46c04c8dadd126e65babae51ab",
 			"style": "devotional",
@@ -34597,6 +34702,21 @@
 				512
 			]
 		},
+		"ja/nahum": {
+			"ground": "9a4956b955857f1b50b2da19a52768c364365672a92a399d58ca8779369785bc",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d3b2924dbc9dcf4718475f82da7cd969941ff61b61d277a76540874535f61a4f",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ja/necessity-of-prayer": {
 			"ground": "5bbcdbc53c5e2357b57aa02e7b1e0e1f007a5a470386c965ffe9802b00351566",
 			"style": "devotional",
@@ -34633,6 +34753,21 @@
 			"volume": null,
 			"script": "japanese",
 			"fonts": "56767930480d5781b698c2f4fb66642380465f6b5acbca90995f038b4408326e",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/obadiah": {
+			"ground": "5a7f824f12262fd5a51b699809f65e40e9edb8e6b61fb16b4d769166bd75c93f",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "d82e5eda73ddac6019e8ba1de83a99e086befc9a224055d577e21288a6028789",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -36163,6 +36298,36 @@
 				296,
 				499
 			]
+		},
+		"ja/zechariah": {
+			"ground": "4c5c00e8a81f1f08f035aff947e9013d5c4bfcf7ab310364d222ab46372a0ca6",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "50c81ae8802ca34ce49225120f7e96906065b361f0b931926466465c80be0185",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ja/zephaniah": {
+			"ground": "9898eda2a264504c1da2dd62984a5a0d2f4f9fabf0c247ec37978ab3d7fa4916",
+			"style": "devotional",
+			"volume": null,
+			"script": "japanese",
+			"fonts": "9dbc980fa270eb08735360c6fea5118c58ba69ebe50c19504463b5a63b50415b",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"james": {
 			"ground": "063d330a75164dead466f10646bd7392fdfd7e4da3f18daabace1377db3b150c",

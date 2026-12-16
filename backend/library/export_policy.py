@@ -934,6 +934,17 @@ EXPORT_PILOT = frozenset({
     ("ezekiel", "ja"),
     ("daniel", "ja"),
     ("hosea", "ja"),
+    ("joel", "ja"),
+    ("amos", "ja"),
+    ("obadiah", "ja"),
+    ("jonah", "ja"),
+    ("micah", "ja"),
+    ("nahum", "ja"),
+    ("habakkuk", "ja"),
+    ("zephaniah", "ja"),
+    ("haggai", "ja"),
+    ("zechariah", "ja"),
+    ("malachi", "ja"),
     # The Hindi Bible: OWB's Hindi Balanced text
     # (build_owb_book --language hi), beginning with three Gospels and Genesis,
     # then Acts and Paul's letters.
