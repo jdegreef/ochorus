@@ -1,0 +1,231 @@
+{
+ "kind": "sermon",
+ "slug": "blessed-adversity",
+ "language": "tl",
+ "job_issue": 12438,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Psalm 23:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Psalm 23:6",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "Taylor's own alternative: the Revised Version's marginal reading (\"Only goodness and mercy\"), which OWB's text does not carry."
+  },
+  {
+   "reference": "Psalm 119:68",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "Allusion folded into Taylor's sentence, not a quotation."
+  },
+  {
+   "reference": "Romans 8:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "Romans 5:3-5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "Job 1:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5
+  },
+  {
+   "reference": "Job 1:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 6
+  },
+  {
+   "reference": "Job 2:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 6
+  },
+  {
+   "reference": "Revelation 12:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "Job 1:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "1 Peter 5:8",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "Philippians 4:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "Philippians 4:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "Philippians 4:6-7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 12
+  },
+  {
+   "reference": "Job 1:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "Job 1:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 16
+  },
+  {
+   "reference": "Job 2:9",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 19
+  },
+  {
+   "reference": "Job 1:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22
+  },
+  {
+   "reference": "Job 2:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22
+  },
+  {
+   "reference": "Acts 2:23",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Allusion (\"determinate counsel and foreknowledge\"); no verse words quoted."
+  },
+  {
+   "reference": "John 18:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 24
+  },
+  {
+   "reference": "Job 2:3",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Job 2:4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Job 2:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Job 19:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 29
+  },
+  {
+   "reference": "Job 42:5-6",
+   "status": "self_rendered",
+   "block_index": 32,
+   "why": "Taylor's paraphrase keeps the KJV's \"abhorred himself\"; OWB reads \"binabawi ko ang aking sinabi, at nagsisisi ako sa alabok at abo\"."
+  },
+  {
+   "reference": "Job 42:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 33
+  },
+  {
+   "reference": "Job 42:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 33
+  },
+  {
+   "reference": "Psalm 30:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 34
+  },
+  {
+   "reference": "Genesis 1:5",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 34
+  },
+  {
+   "reference": "Ephesians 6:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 35
+  },
+  {
+   "reference": "Ephesians 6:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 35
+  },
+  {
+   "reference": "Ephesians 6:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36
+  },
+  {
+   "reference": "2 Corinthians 2:11",
+   "status": "self_rendered",
+   "block_index": 36,
+   "why": "Taylor's KJV phrasing (\"not ignorant of his devices\"); OWB words it \"Alam na alam natin kung ano ang nasa isip niya\"."
+  },
+  {
+   "reference": "Genesis 15:1",
+   "status": "self_rendered",
+   "block_index": 36,
+   "why": "Allusion to \"thy exceeding great reward\"; no verse words quoted."
+  },
+  {
+   "reference": "Romans 8:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36
+  },
+  {
+   "reference": "Romans 8:37",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 36
+  }
+ ]
+}
