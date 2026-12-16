@@ -61929,6 +61929,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/brave-for-god": {
+			"ground": "b5f5584e7bb956cdac77badd8a2a2a2ff563bc11bd1c26a6a1cf49cb61cd8b01",
+			"style": "young",
+			"volume": "1",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/teal",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/brave-for-god-2": {
 			"ground": "660e2103e062e689cb061d4c3add482e598a7aad43ccce1633ddb7e3a7fbf1fd",
 			"style": "young",
@@ -62134,6 +62149,40 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"tl/on-loving-god": {
+			"ground": "19ec8a276d69c788dcd7958e681be5d9b3d175f3e2c5567d5b3cce299ccef005",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.55,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[85, 102, 515, 131]
+				],
+				"title": [
+					[55, 314, 545, 376],
+					[109, 360, 491, 422]
+				],
+				"subtitle": [
+					[188, 451, 412, 472]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				323,
+				472
+			]
 		},
 		"tl/on-the-incarnation": {
 			"ground": "d1e3e3085cdc31393b613e9df75e6f784716c0bd46c08873729523ab63a867bb",
@@ -62542,6 +62591,38 @@
 			"bar": 0.02,
 			"caps": false,
 			"sitemark": null
+		},
+		"tl/women-who-moved-heaven-2": {
+			"ground": "6ed683abdde2fcf08d57b57fd29df36c50047e7f122f13d842d8d18fc196068e",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.6,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[99, 275, 501, 351],
+					[132, 341, 468, 417],
+					[164, 407, 436, 483]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				280,
+				515
+			]
 		},
 		"to-autolycus": {
 			"ground": "728c9aa1f397881c9df9206cbd5b584cf0689c0108e5fd8e96d12cc11befa9ea",
