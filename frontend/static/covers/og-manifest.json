@@ -63299,6 +63299,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/purpose-in-prayer": {
+			"ground": "953ac12185200fa3b102769398c43b20f05198b611c2bde7a7c44d930e49a2b7",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "split/navy",
+			"bar": 0.02,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/rooted-1": {
 			"ground": "74a4915d2f276eb3d35290cfc9df72f2f7ee1a7feeff8ef8e71b2cd9b2bdbfc2",
 			"style": "young",
