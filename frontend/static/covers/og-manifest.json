@@ -24783,6 +24783,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"hi/1-john": {
+			"ground": "408f851bcca19f138bd32470d162078d4531073d0e6db6f39d4d19a9e0e9eb48",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/1-peter": {
+			"ground": "8f6fff3de419b7100abe0fa6a6918f65a84372cb0c804c3928096d832c1dd90b",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/1-thessalonians": {
 			"ground": "21c70a4f2679e1a0a17be69b16dd248c7b8e8fcad5bf59be32e1f745f1d87ce5",
 			"style": "devotional",
@@ -24828,6 +24858,36 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"hi/2-john": {
+			"ground": "f98a9cb2594e4a5c05533cbd5decd39b32605bcd1414bf28e81b61252939c977",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/2-peter": {
+			"ground": "c776cac22eb89d1e0608db4e581281d784da51fea247ccdc0dee4164a1463ffe",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/2-thessalonians": {
 			"ground": "1aa9cff5bbf36ee5d862262ea851ec50efc168447910dcc503062c8a80868ac4",
 			"style": "devotional",
@@ -24845,6 +24905,21 @@
 		},
 		"hi/2-timothy": {
 			"ground": "13ce16f43cb5f23c6f3b64c2afcdc1d5a1051e207bb477f08d95ddf5f8b4e9b7",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"hi/3-john": {
+			"ground": "74923f71ae83760436bbdf511fa917d3843c9e96c0238a5645f0cb1b717f755b",
 			"style": "devotional",
 			"volume": null,
 			"script": "devanagari",
@@ -25720,6 +25795,21 @@
 				319
 			]
 		},
+		"hi/hebrews": {
+			"ground": "ae3269df2f7295afe9c07918c14f9c9fc336af4e9f9cba2a4162e6da7857122a",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/holy-in-christ": {
 			"ground": "9548306eb5b753d5761749d65f65005dc83983254c48a15f6445757b439f335c",
 			"style": "devotional",
@@ -25795,6 +25885,21 @@
 				489
 			]
 		},
+		"hi/james": {
+			"ground": "33e41fe9e204d57c66300eba1c729877417b7fff2bf793169b2688fe3afa10e1",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/jesus-himself-2": {
 			"ground": "79cdd6f400cd95e423e4ba146d6c814f59e36c3b36b93d54ab617fc9a5133946",
 			"style": "devotional",
@@ -25839,6 +25944,21 @@
 			"bar": 0.11,
 			"caps": false,
 			"sitemark": null
+		},
+		"hi/jude": {
+			"ground": "d0fde48e2ef7435124f7f3ed2b387f58330df261a5b52dd2995a7206973e621b",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"hi/key-teachings-of-a-b-simpson": {
 			"ground": "a907948d6b03312dadfe7315b985453f037f2e7b2f1d41ab5f102dbcb5615d7c",
@@ -26666,6 +26786,21 @@
 				177,
 				437
 			]
+		},
+		"hi/revelation": {
+			"ground": "4d5b35268e96744e147f9f92e951a62e1b36a350cf91af89c8a691a4d0c1af23",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"hi/rise-up-men-of-god-2": {
 			"ground": "18a9b2fe5e0b6af814913c9d01083af07d61dd39dceb293bff085bd4690709e4",
@@ -61185,6 +61320,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/brave-for-god-4": {
+			"ground": "e17d530414a46a4ecee6331ec6e3cf4b6f6745f1cfc112741a679b43b8b9d447",
+			"style": "young",
+			"volume": "4",
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "poster/slate",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/clothed-with-strength-and-dignity": {
 			"ground": "6c82b7b9d201f84605ef1c4fcd773b50b5832d31b68ea1c076dbe08ad18d597f",
 			"style": "originals",
@@ -61215,6 +61365,41 @@
 			"middle": [
 				280,
 				515
+			]
+		},
+		"tl/growing-in-wisdom": {
+			"ground": "793b203f6c187075b836eb16b93e2d860ce1249684f75a8f8ef0071f0c58f1bc",
+			"style": "originals",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.9,
+			"lift": 1.45,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[114, 102, 486, 131]
+				],
+				"title": [
+					[140, 267, 460, 343],
+					[108, 333, 492, 409]
+				],
+				"subtitle": [
+					[152, 467, 448, 495],
+					[141, 495, 459, 523]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				272,
+				523
 			]
 		},
 		"tl/men-and-women-who-gave-everything-2": {
@@ -61281,6 +61466,21 @@
 				482
 			]
 		},
+		"tl/on-the-incarnation": {
+			"ground": "d1e3e3085cdc31393b613e9df75e6f784716c0bd46c08873729523ab63a867bb",
+			"style": "inscriptional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "rail/indigo",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null
+		},
 		"tl/pilgrims-progress-children": {
 			"ground": "07d9f1f80f316c2a3830d3bbe1b71f0105436912e0883170f0a3db5fe0673765",
 			"style": "young",
@@ -61329,6 +61529,37 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"tl/prayer-the-pulse-of-life": {
+			"ground": "7fa383d091d984cbb39e26071ae65061f97ea111cea7d47791c09696885af18d",
+			"style": "house",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.8,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[143, 102, 457, 131]
+				],
+				"title": [
+					[60, 344, 540, 415],
+					[87, 410, 513, 481]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				316,
+				478
+			]
 		},
 		"tl/rooted-1": {
 			"ground": "74a4915d2f276eb3d35290cfc9df72f2f7ee1a7feeff8ef8e71b2cd9b2bdbfc2",
@@ -61500,6 +61731,68 @@
 			"middle": [
 				290,
 				504
+			]
+		},
+		"tl/the-pursuit-of-god": {
+			"ground": "0ca10c851d3370213629f04662dbe56622b98b442caba1592757290069e21929",
+			"style": "revival",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.85,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-top",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[193, 102, 407, 131]
+				],
+				"title": [
+					[65, 223, 535, 305],
+					[184, 294, 416, 376]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				173,
+				427
+			]
+		},
+		"tl/the-secret-of-guidance": {
+			"ground": "811c661cea3917cb943a208c1f0b79baac7d15148447ea2958118093e07326b9",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 0.45,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed",
+			"bar": 0,
+			"caps": false,
+			"sitemark": null,
+			"rows": {
+				"byline": [
+					[197, 102, 403, 131]
+				],
+				"title": [
+					[151, 284, 449, 372],
+					[131, 361, 469, 449]
+				],
+				"mark": [
+					[232, 664, 368, 746]
+				]
+			},
+			"middle": [
+				290,
+				505
 			]
 		},
 		"tl/tukutendereza": {
