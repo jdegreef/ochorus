@@ -1,0 +1,173 @@
+{
+ "kind": "sermon",
+ "slug": "the-way-of-salvation-made-plain",
+ "language": "tl",
+ "job_issue": 12459,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Acts 16:29-31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0,
+   "why": "OWB's inner speech marks set as single curly quotes"
+  },
+  {
+   "reference": "Acts 16:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 0
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1,
+   "why": "OWB reads \"Panginoong Jesus\" (critical text; KJV \"Lord Jesus Christ\"); OWB followed in quotations, Torrey's \"Lord Jesus Christ\" kept in his prose"
+  },
+  {
+   "reference": "Acts 10:43",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 1
+  },
+  {
+   "reference": "Matthew 20:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5
+  },
+  {
+   "reference": "Isaiah 53:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5,
+   "why": "Torrey's gloss kept in parentheses inside the verse"
+  },
+  {
+   "reference": "1 Peter 2:24",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5
+  },
+  {
+   "reference": "John 8:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 6,
+   "why": "OWB \"keeps on sinning\" for KJV \"committeth sin\""
+  },
+  {
+   "reference": "John 8:36",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 6
+  },
+  {
+   "reference": "John 14:10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 7,
+   "why": "English wording blends John 14:10-11; OWB 14:10 quoted"
+  },
+  {
+   "reference": "John 15:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 8
+  },
+  {
+   "reference": "John 8:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 9
+  },
+  {
+   "reference": "John 13:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "John 20:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10
+  },
+  {
+   "reference": "John 20:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 10,
+   "why": "OWB sets Jesus' first clause as a question"
+  },
+  {
+   "reference": "Luke 7:48",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "Luke 7:50",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "John 3:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 16
+  },
+  {
+   "reference": "1 Corinthians 15:1-4",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 16
+  },
+  {
+   "reference": "Matthew 28:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 17,
+   "why": "OWB \"authority\" for KJV \"power\"; OWB followed in the quotation, Torrey's \"power\" kept in his prose"
+  },
+  {
+   "reference": "Luke 6:46",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 23
+  },
+  {
+   "reference": "John 8:12",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "re-personed"
+  },
+  {
+   "reference": "1 John 2:6",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 24,
+   "why": "OWB names Jesus where KJV has \"he\""
+  },
+  {
+   "reference": "Romans 10:9-10",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 25
+  },
+  {
+   "reference": "Matthew 12:34",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 26
+  },
+  {
+   "reference": "2 Corinthians 5:17",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "allusion"
+  }
+ ]
+}
