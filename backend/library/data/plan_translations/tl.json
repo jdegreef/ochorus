@@ -10,7 +10,7 @@
     "title": "Lahat para kay Cristo: Isang Buhay na Ibinuhos",
     "description": "Ano ang halaga ng buong-pusong pagsuko, at ano ang bunga nito? Ang tapat at mapanuring talaarawan ni David Brainerd bilang misyonero, na sinusundan ng mga kuwento ng mga lalaki at babaeng nagbigay ng lahat alang-alang sa Mabuting Balita — isang panawagan sa pagtatalaga ng sarili, na isinalaysay sa pamamagitan ng mga buhay na tumugon dito.",
     "note": [
-      "Prose only (with book job #12380): men-and-women-who-gave-everything-2 ships in tl here (Mga Lalaki at Babaeng Nagbigay ng Lahat), but life-and-diary-of-david-brainerd is not in tl yet, so seed_plans creates the row only once it ships. AI-written."
+      "Prose only: men-and-women-who-gave-everything-2 is in tl (#12618, Mga Lalaki at Babaeng Nagbigay ng Lahat), but life-and-diary-of-david-brainerd is not in tl yet, so seed_plans creates the row only once it ships. AI-written."
     ]
   },
   "faith-in-the-fire": {
@@ -32,6 +32,13 @@
     "description": "Limang-minutong debosyon ng pamilya para sa mga bata at sa mga nakatatandang nagbabasa kasama nila, sa loob ng mga tatlo’t kalahating linggo ng mga gabi. Basahin nang malakas ang isang maikling kabanata: una, ang peregrino ni Bunyan sa daan patungo sa Lungsod ng Langit; pagkatapos, ang mga larawan ni Spurgeon mula sa bukid. Bawat isa ay nagtatapos sa isang panalangin at tatlong tanong na mapag-uusapan ninyo nang sama-sama.",
     "note": [
       "Prose only (job #12550): pilgrims-progress-children and talks-to-the-farmer-children are not in tl yet, so seed_plans creates the row only once both ship. Pilgrim is peregrino and the Celestial City is Lungsod ng Langit, as in the-pilgrims-way; the title assumes Ang Paglalakbay ng Peregrino for The Pilgrim’s Progress in tl, and a book job that titles it differently should bring both plan cards into step. AI-written."
+    ]
+  },
+  "family-devotions-talking-with-god": {
+    "title": "Debosyon ng Pamilya: Pakikipag-usap sa Diyos Buong Araw",
+    "description": "Labindalawang gabi ng limang-minutong debosyon ng pamilya kasama si Brother Lawrence, ang lampang katulong sa kusina na natutong makipag-usap sa Diyos sa gitna ng mga kaldero at kawali. Basahin nang malakas ang isang maikling kabanata: kung paano siya ibinaling sa Diyos ng isang hubad na puno sa taglamig, kung paano niya ginawa ang bawat trabaho dahil sa pag-ibig sa Diyos, at kung ano ang ginawa niya kapag nagkamali siya. Bawat isa ay nagtatapos sa isang panalangin at tatlong tanong na mapag-uusapan nang magkakasama.",
+    "note": [
+      "Ships with book:the-practice-of-the-presence-of-god-children -> tl (Ang Pagsasanay sa Presensiya ng Diyos (Para sa mga Bata)), this plan's only source book. Brother Lawrence as in the shipped tl edition. AI-written."
     ]
   },
   "first-steps-for-teens": {

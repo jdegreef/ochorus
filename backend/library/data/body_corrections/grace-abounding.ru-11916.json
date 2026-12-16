@@ -1,0 +1,7 @@
+{
+ "why": "Slips in the English of Grace Abounding found while translating it to Russian (job #11916): 'in these flying sins' for Bunyan's 'in these flying fits' (§173), and a stray space before the full stop in 'forgive me my transgressions .' (§24).",
+ "replacements": [
+  ["in these flying sins, would call", "in these flying fits, would call"],
+  ["forgive me my transgressions . </p>", "forgive me my transgressions. </p>"]
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "kind": "bio",
+ "slug": "festo-kivengere",
+ "language": "tl",
+ "job_issue": 12524,
+ "note": [
+  "Christ's prayer from the cross (KJV “Father, forgive them, for they know not what they do”) takes OWB-tl's Luke 23:34a, “Ama, patawarin Mo sila. Hindi nila alam ang kanilang ginagawa,” in the bio's prose, its pull-quote and the Q&A."
+ ],
+ "references": [
+  {
+   "reference": "Luke 23:34a",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog"
+  }
+ ]
+}
