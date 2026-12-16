@@ -299,5 +299,33 @@
   "note": [
    "Japanese Bible reading plan (Open Word Bible, build_owb_book --language ja): its sources became all published in Japanese when the last New Testament books (1 Thessalonians to Revelation) shipped in this PR. AI-drafted."
   ]
+ },
+ "advent-in-scripture": {
+  "title": "聖書で迎えるアドベント",
+  "description": "12月1日からクリスマスの日までの二十五日間、Open Word Bibleで一日一章を読みます。まず約束が来ます。砕かれる蛇、アブラハムへの祝福、ヤコブから出る星、ダビデのとこしえの王座、そしてイザヤ書の幼子としもべと光、エレミヤ書の若枝、ミカ書のベツレヘム、マラキ書の使者です。それから、肉となったことば、ガブリエルとマリア、ヨセフの夢、クリスマス・イブの誕生、そしてクリスマスの日の博士たちです。一日およそ三分です。",
+  "note": [
+   "Japanese Bible reading plans (Open Word Bible, build_owb_book --language ja): their sources became all published in Japanese when the last prophets (Joel to Malachi) shipped in this PR. AI-drafted."
+  ]
+ },
+ "the-story-of-the-bible": {
+  "title": "聖書の物語",
+  "description": "聖書全体が語る一つの物語を、Open Word Bibleで一日一章ずつたどる二か月です。創造と堕落、アブラハムへの約束、過越と海、律法と約束の地、ダビデと王の約束、預言者たち、捕囚と帰還。それから、生まれ、教え、十字架につけられ、よみがえられるイエス、教会に注がれる聖霊、そして神がご自分の民と共に住まわれる新しい創造です。六十の鍵となる章を、それぞれおよそ四分で読みます。",
+  "note": [
+   "Japanese Bible reading plans (Open Word Bible, build_owb_book --language ja): their sources became all published in Japanese when the last prophets (Joel to Malachi) shipped in this PR. AI-drafted."
+  ]
+ },
+ "bible-in-a-year": {
+  "title": "聖書を一年で",
+  "description": "Open Word Bibleで聖書全体を、創世記から黙示録まで順に読みます。1,189章すべてを365日で。たいていの日は二章から四章、およそ十分で、毎日がほぼ同じ長さになり、一つの書の中にとどまるように区切られています。詩篇は数篇ずつまとめて読み、最も短い手紙には一日が丸ごと割り当てられています。律法と歴史、詩人たちと預言者たち、福音書、手紙、そして新しい創造を通って進みます。",
+  "note": [
+   "Japanese Bible reading plans (Open Word Bible, build_owb_book --language ja): their sources became all published in Japanese when the last prophets (Joel to Malachi) shipped in this PR. AI-drafted."
+  ]
+ },
+ "lent-the-road-to-the-cross": {
+  "title": "レント——十字架への道",
+  "description": "Open Word Bibleで、レントの四十日のための四十の朗読です。灰の水曜日に始め、月曜日から土曜日まで読み、日曜日は休みます。聖金曜日と聖土曜日には、それぞれの日のための章があります。心のすべてをもって立ち帰れという呼びかけから、小羊、過越、苦しむしもべを経て、エルサレムに顔を向けられるイエスへ。マタイ、マルコ、ルカの受難の物語。十字架が成し遂げたことを、ヘブル人への手紙、ローマの信徒への手紙、フィリピの信徒への手紙、ペトロの手紙で。そして、ヨハネによる福音書で一日ずつたどる聖週間です。一日およそ五分です。",
+  "note": [
+   "Japanese Bible reading plans (Open Word Bible, build_owb_book --language ja): their sources became all published in Japanese when the last prophets (Joel to Malachi) shipped in this PR. AI-drafted."
+  ]
  }
 }
