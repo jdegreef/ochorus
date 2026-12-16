@@ -26405,6 +26405,21 @@
 				522
 			]
 		},
+		"hi/philemon": {
+			"ground": "4e3c10ccbba134cf4a8a09904a02a568a05ce2a485685d635d039fad32168b6f",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/philippians": {
 			"ground": "09cf2a20db619a5ff45284a4a0d4bfb75a1c4fd1bb7f1b8c8215e18905c30302",
 			"style": "devotional",
