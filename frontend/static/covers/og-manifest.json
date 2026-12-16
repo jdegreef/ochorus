@@ -27042,6 +27042,21 @@
 				549
 			]
 		},
+		"hi/ruth": {
+			"ground": "cae338a8be8d73533baebd9c9182ed788973ff78710592bb66368b2745c87384",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/school-of-prayer": {
 			"ground": "2829e288f95f548eac4cf71a4e1d27c0f0fe7410e5f00fb4ddfb76c03f5cbad6",
 			"style": "devotional",
