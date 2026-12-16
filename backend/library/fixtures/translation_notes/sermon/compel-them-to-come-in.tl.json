@@ -1,0 +1,267 @@
+{
+ "kind": "sermon",
+ "slug": "compel-them-to-come-in",
+ "language": "tl",
+ "job_issue": 12398,
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Luke 14:23",
+   "status": "self_rendered",
+   "block_index": 0,
+   "why": "The sermon is built on the word \"compel\" (\"the sweet compulsions of the Holy Spirit\", \"I am to compel you\"); OWB's \"pakiusapan mong mabuti ang mga tao na pumasok\" (urge them earnestly) would empty it, so Spurgeon's KJV sense is kept in the text and its repetitions. Where he quotes the verse's \"highways and hedges\" OWB's wording is used."
+  },
+  {
+   "reference": "1 Peter 3:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "Acts 16:31",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "Spurgeon's summary of the gospel offer in the form of Acts 16:31; not a quotation."
+  },
+  {
+   "reference": "Romans 10:13",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "1 Timothy 1:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 2
+  },
+  {
+   "reference": "John 6:37",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "Spurgeon's composite of John 6:37 and Hebrews 7:25, turned into the third person; OWB's words."
+  },
+  {
+   "reference": "Hebrews 7:25",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "Spurgeon's \"for us\" for the verse's \"for them\"; otherwise OWB."
+  },
+  {
+   "reference": "John 3:16",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "Spurgeon's summary of the verse."
+  },
+  {
+   "reference": "Luke 14:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5
+  },
+  {
+   "reference": "Acts 13:26",
+   "status": "self_rendered",
+   "block_index": 5,
+   "why": "Spurgeon's \"unto you\" for Paul's \"to us\"."
+  },
+  {
+   "reference": "Luke 7:22",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5
+  },
+  {
+   "reference": "Revelation 22:17",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 5
+  },
+  {
+   "reference": "1 Kings 18:21",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "Haggai 1:5",
+   "status": "self_rendered",
+   "block_index": 15,
+   "why": "Uncited, addressed to one hearer; OWB's words in the singular."
+  },
+  {
+   "reference": "Isaiah 38:1",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "Amos 4:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 15
+  },
+  {
+   "reference": "Zechariah 4:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 17
+  },
+  {
+   "reference": "Ezekiel 33:11",
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Spurgeon's composite of Ezekiel 33:11 and 18:32."
+  },
+  {
+   "reference": "Isaiah 1:18",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 18
+  },
+  {
+   "reference": "John 19:30",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 18
+  },
+  {
+   "reference": "Mark 16:15",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Mark 16:16",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Hebrews 10:28",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "Hebrews 10:29",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 20
+  },
+  {
+   "reference": "2 Timothy 4:2",
+   "status": "self_rendered",
+   "block_index": 20,
+   "why": "Spurgeon's \"command, exhort, rebuke\" alters Paul's list to fit his point about commanding."
+  },
+  {
+   "reference": "Psalm 34:8",
+   "status": "self_rendered",
+   "block_index": 21,
+   "why": "OWB's words recast as a condition (\"If you will taste and see\")."
+  },
+  {
+   "reference": "Isaiah 55:2",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22
+  },
+  {
+   "reference": "Genesis 19:17",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Uncited allusion built on OWB's words."
+  },
+  {
+   "reference": "1 John 1:7",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Uncited allusion; OWB's words."
+  },
+  {
+   "reference": "1 Corinthians 3:11",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22
+  },
+  {
+   "reference": "Acts 4:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22
+  },
+  {
+   "reference": "Hebrews 2:3",
+   "status": "self_rendered",
+   "block_index": 22,
+   "why": "Allusion in Spurgeon's own sentence."
+  },
+  {
+   "reference": "2 Corinthians 5:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 22
+  },
+  {
+   "reference": "Matthew 25:41",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 23
+  },
+  {
+   "reference": "Isaiah 33:14",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 23
+  },
+  {
+   "reference": "1 Timothy 6:12",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 23
+  },
+  {
+   "reference": "John 6:27",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 23
+  },
+  {
+   "reference": "Proverbs 1:24",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "Spurgeon's abridgement of Proverbs 1:24 joined to 1:26; OWB's words without the \"dahil\" clauses."
+  },
+  {
+   "reference": "Proverbs 1:26",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 24
+  },
+  {
+   "reference": "Hebrews 3:7-8",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "OWB's words, with Spurgeon's stress on \"To-day\" kept as italics."
+  },
+  {
+   "reference": "Hosea 4:17",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Spurgeon applies the verse to the hearer (\"He\" for Ephraim)."
+  },
+  {
+   "reference": "Revelation 3:20",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 30
+  },
+  {
+   "reference": "Revelation 3:7",
+   "status": "mined",
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 30
+  }
+ ]
+}
