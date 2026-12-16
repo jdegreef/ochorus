@@ -26330,6 +26330,21 @@
 				522
 			]
 		},
+		"hi/philippians": {
+			"ground": "09cf2a20db619a5ff45284a4a0d4bfb75a1c4fd1bb7f1b8c8215e18905c30302",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/pilgrims-progress": {
 			"ground": "bbbafdb205a9a12d14bb78c09902f9079ef3ffa31762750f3678375532d42d13",
 			"style": "press",
