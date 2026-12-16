@@ -1,0 +1,821 @@
+{
+ "kind": "book",
+ "slug": "pensees",
+ "language": "tl",
+ "job_issue": 12370,
+ "pull_request": null,
+ "note": [
+  "Quotes the Open Word Bible, Balanced edition (owb-tl, CC0) verbatim, as Tagalog does for every work (from its launch, 2026-12-16). A `mined` row is a quotation whose words are exact OWB-tl; a `self_rendered` row is a verse the author adapts, re-persons or argues from the KJV wording, rendered by the translator. Where OWB's wording differs from the KJV the author quotes, the translation follows OWB.",
+  "Pascal quotes Scripture from the Vulgate and from French versions of his day, often condensing, re-ordering or annotating a passage as he goes (the long prophecy catenas of chs. 9–11 above all). Where his wording is the argument, or a passage is interleaved with his own glosses, it is kept as his and marked self_rendered; short exact quotations follow OWB-tl verbatim. His Latin tags are left in Latin, as in the English edition, and are not listed.",
+  "Self-rendered: Ch. 4: Matthew 5:6 — Pascal’s two-word allusion (‘Hunger after righteousness’), rendered with OWB’s words nagugutom/nauuhaw sa katuwiran but not the verse itself. Ch. 7: Psalm 36:1 — The Midrash reads 'The wicked has said within his own heart'; OWB-tl's wording (rebellion speaking to the wicked) does not carry the gloss Pascal draws from it. Ch. 7: Ecclesiastes 4:13 — The Midrash's form ('child', 'cannot foresee the future') carries the gloss child = virtue, king = malignity; OWB-tl has 'binata' and 'ayaw nang makinig sa babala'. Ch. 7: Psalm 35:10 — The gloss hinges on 'all my bones shall bless Thee' and 'the tyrant', which OWB-tl does not have. Ch. 7: Proverbs 25:21 — The Midrash's gloss turns on 'bread' (the bread of wisdom); OWB-tl's 'makakain' loses the word, so the KJV form is kept. Ch. 7: Ecclesiastes 9:14 — A one-clause summary of the verse as the Midrash cites it, not OWB-tl's two sentences. Ch. 7: Psalm 78:39 — The argument turns on 'spirit' being misread as the soul; OWB-tl's 'simoy' (breath) removes that, so the old wording is kept. Ch. 7: Luke 17:21 — Pascal argues that the universal good is 'within us'; OWB-tl reads 'nasa gitna ninyo' (among you), which removes the point, so the older reading is kept. Ch. 7: Jonah 3:9 — Pascal quotes the Ninevites' resolve in the Vulgate's penitential form ('Let us do penance'), not the verse's own wording. Ch. 7: Matthew 10:34 — Pascal's composite paraphrase of Matthew 10:34 and Luke 12:49 ('war', 'fire and the sword'), not a quotation of either verse. Ch. 7: Luke 7:48 — Christ's words re-addressed to the reader with 'Behold' added; not OWB's sentence. Ch. 8: Matthew 11:6 — Pascal's 'in him' (third person) where OWB has 'sa akin'; adapted wording. Ch. 8: Hosea 14:9 — Pascal's free Latin-based paraphrase of Hosea's closing verse; OWB's wording differs throughout. Ch. 9: Isaiah 56:3 — Pascal's composite of Isaiah 56:3, 6-7 condensed into one saying; OWB's verses do not run together this way. Ch. 9: Deuteronomy 10:17 — Pascal's gloss ('neither persons nor sacrifices') is not OWB's wording, which speaks of bribes. Ch. 9: Jeremiah 4:4 — Pascal's composite of Deut 10:16-17 and Jer 4:4 from the Vulgate; no single OWB verse matches. Ch. 9: Deuteronomy 30:19 — Pascal condenses Deut 30:19-20 into one line ending 'for God is your life'; OWB's two verses differ in order and wording. Ch. 9: Deuteronomy 32:20 — Pascal's Vulgate-based wording ('in view of their latter sins', 'without faith') differs from OWB's verse. Ch. 9: Genesis 49:18 — Pascal's expanded paraphrase of Jacob's cry ('the Saviour whom Thou hast promised'), not OWB's wording. Ch. 10: Luke 17:21 — Pascal's point is inwardness ('within you'); OWB-tl reads 'nasa gitna ninyo' (among you), which removes it, so the older reading is kept. Ch. 10: John 12:34 — Pascal's paraphrase of the crowd's objection, not OWB's verse. Ch. 10: Hebrews 2:14 — Pascal's liturgical compression of the verse ('destroy death through death'), not OWB's sentence. Ch. 10: John 6:32 — Pascal puts the 'true bread' of John 6:32 into Christ's 'I am' (John 6:35, 51); no OWB verse has this sentence. Ch. 10: Deuteronomy 30:6 — A compressed citation of the promise used as a test phrase; OWB's verse reads differently in full. Ch. 11: Genesis 48:22 — Pascal's shortened form ('one part more than to your brothers') drops the place-name and weapons of OWB's verse. Ch. 11: Isaiah 5:1 — Pascal compresses Isaiah 5:1-7 into one speech in his own wording; OWB's song runs differently. Ch. 11: Isaiah 8:13 — Pascal's condensed Vulgate reading of Isaiah 8:13-16; OWB's verses differ in wording and order. Ch. 11: Isaiah 8:17 — Pascal doubles the verb ('hideth and concealeth') and adds 'in patience'; not OWB's sentence. Ch. 11: Isaiah 29:9 — Pascal's own condensed rendering of Isaiah 29:9-14, interleaved with his comments; OWB's wording differs throughout, so his text is kept. Ch. 11: Hosea 14:9 — Pascal's Vulgate-shaped question, not OWB's two-part question. Ch. 11: Isaiah 41:22 — Pascal's paraphrase of Isaiah 41:22-26 with his own inserted gloss ('among contemporary writers'); not OWB's wording. Ch. 11: Isaiah 42:8 — Opens Pascal's catena drawn from Isaiah 42-43 (42:8-10; 43:8-27), condensed and reordered in his own words; OWB's text is not a match. Ch. 11: Isaiah 44:6 — Pascal's condensation of Isaiah 44:6-8. Ch. 11: Isaiah 45:4 — Pascal's shortened verse; OWB's fuller wording differs. Ch. 11: Isaiah 45:21 — Pascal adds 'Come and let us reason together'; not OWB's verse. Ch. 11: Isaiah 46:9 — Pascal's condensation of Isaiah 46:9-10. Ch. 11: Isaiah 42:9 — Pascal's wording of the verse within his catena. Ch. 11: Isaiah 48:3 — Pascal's condensation of Isaiah 48:3-8 with Vulgate glosses. Ch. 11: Isaiah 65:1 — Opens Pascal's long condensed rendering of Isaiah 65:1-25 with interpolations; OWB's chapter is not quoted. Ch. 11: Isaiah 56:1 — Pascal's condensation of Isaiah 56:1-5 (cited as lvi, 3). Ch. 11: Isaiah 59:9 — Pascal's rendering of Isaiah 59:9-11. Ch. 11: Isaiah 66:18 — Pascal's Vulgate-based rendering of Isaiah 66:18-20 (with 'Africa, Lydia, Italy, Greece'); OWB names other places. Ch. 11: Jeremiah 7:12 — Pascal's condensation of Jeremiah 7:12-16 with his own bracketed glosses. Ch. 11: Jeremiah 7:22 — Pascal's paraphrase of Jeremiah 7:21-23. Ch. 11: Jeremiah 7:4 — Pascal's wording of the verse; OWB's sentence differs. Ch. 11: Isaiah 65:15 — Pascal's paraphrase of the verse. Ch. 11: Isaiah 6:10 — A three-word allusion in Pascal's own wording. Ch. 11: Daniel 2:27 — Opens Pascal's own long retelling of Daniel 2:27-46 with his asides; it is not OWB's text. Ch. 11: Daniel 8:8 — Pascal's narrative summary of Daniel 8:3-25 in his own words. Ch. 11: Daniel 9:20 — Pascal's rendering of Daniel 9:20-27 with his bracketed chronological commentary woven through; OWB's wording is not used. Ch. 11: Daniel 11:2 — Pascal's annotated paraphrase of Daniel 11:2-21, broken by his historical identifications. Ch. 11: Isaiah 49:1 — Opens Pascal's long condensed rendering of Isaiah 49:1-51:4 (with 'the synagogue' and other glosses of his own); OWB's chapters are not quoted. Ch. 11: Amos 8:9 — Pascal's condensed rendering of Amos 8:9-14. Ch. 11: Daniel 12:7 — Pascal's summary sentence, not OWB's verse. Ch. 11: Haggai 2:4 — Pascal's rendering of Haggai 2:3-9 with his own parenthetical glosses. Ch. 11: Hosea 1:9 — Pascal's composite of Hosea 1:9-10 with his own clause ('when ye are multiplied after the dispersion'); not OWB's wording. Ch. 11: Jeremiah 31:34 — Pascal's paraphrase of the verse with his own italicised gloss. Ch. 13: 1 Kings 17:24 — Pascal's paraphrase of the widow's words; OWB's sentence is longer and differently framed. Ch. 14: Jeremiah 6:16 — Pascal applies the prophets' call to the Church in his own words ('Enter into the Church'); not a quotation of OWB. Ch. 14: Jeremiah 18:12 — Pascal's compressed form of the people's reply; OWB's verse differs. Ch. 14: 1 Samuel 8:20 — A short allusion in Pascal's wording."
+ ],
+ "references": [
+  {
+   "reference": "Matthew 5:6",
+   "status": "self_rendered",
+   "chapter_order": 4,
+   "block_index": 63
+  },
+  {
+   "reference": "Luke 11:21",
+   "status": "mined",
+   "chapter_order": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 27
+  },
+  {
+   "reference": "Genesis 8:21",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 92
+  },
+  {
+   "reference": "Psalm 37:32",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 96
+  },
+  {
+   "reference": "Psalm 4:4",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 97
+  },
+  {
+   "reference": "Psalm 36:1",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "block_index": 97
+  },
+  {
+   "reference": "Ecclesiastes 4:13",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "block_index": 98
+  },
+  {
+   "reference": "Psalm 35:10",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "block_index": 99
+  },
+  {
+   "reference": "Proverbs 25:21",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "block_index": 99
+  },
+  {
+   "reference": "Ecclesiastes 9:14",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "block_index": 101
+  },
+  {
+   "reference": "Psalm 41:1",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 102
+  },
+  {
+   "reference": "Psalm 78:39",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "block_index": 103
+  },
+  {
+   "reference": "1 John 2:16",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 133
+  },
+  {
+   "reference": "Luke 17:21",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "block_index": 204
+  },
+  {
+   "reference": "Romans 2:4",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 230
+  },
+  {
+   "reference": "Jonah 3:9",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "block_index": 230
+  },
+  {
+   "reference": "Matthew 10:34",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "block_index": 232
+  },
+  {
+   "reference": "Matthew 25:37",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 288
+  },
+  {
+   "reference": "Romans 3:27",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 290
+  },
+  {
+   "reference": "Matthew 26:38",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 389
+  },
+  {
+   "reference": "Matthew 26:41",
+   "status": "mined",
+   "chapter_order": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 392
+  },
+  {
+   "reference": "Luke 7:48",
+   "status": "self_rendered",
+   "chapter_order": 7,
+   "block_index": 418
+  },
+  {
+   "reference": "Matthew 11:6",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "block_index": 61
+  },
+  {
+   "reference": "Hosea 14:9",
+   "status": "self_rendered",
+   "chapter_order": 8,
+   "block_index": 61
+  },
+  {
+   "reference": "John 12:40",
+   "status": "mined",
+   "chapter_order": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 66
+  },
+  {
+   "reference": "Deuteronomy 8:19",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 65
+  },
+  {
+   "reference": "Deuteronomy 8:20",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 65
+  },
+  {
+   "reference": "Isaiah 56:3",
+   "status": "self_rendered",
+   "chapter_order": 9,
+   "block_index": 66
+  },
+  {
+   "reference": "Isaiah 63:16",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 67
+  },
+  {
+   "reference": "Deuteronomy 10:17",
+   "status": "self_rendered",
+   "chapter_order": 9,
+   "block_index": 68
+  },
+  {
+   "reference": "Jeremiah 4:4",
+   "status": "self_rendered",
+   "chapter_order": 9,
+   "block_index": 71
+  },
+  {
+   "reference": "Deuteronomy 30:6",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 72
+  },
+  {
+   "reference": "Jeremiah 9:26",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 73
+  },
+  {
+   "reference": "Deuteronomy 30:19",
+   "status": "self_rendered",
+   "chapter_order": 9,
+   "block_index": 75
+  },
+  {
+   "reference": "Deuteronomy 32:20",
+   "status": "self_rendered",
+   "chapter_order": 9,
+   "block_index": 76
+  },
+  {
+   "reference": "Deuteronomy 32:21",
+   "status": "mined",
+   "chapter_order": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 76
+  },
+  {
+   "reference": "Genesis 49:18",
+   "status": "self_rendered",
+   "chapter_order": 9,
+   "block_index": 102
+  },
+  {
+   "reference": "Matthew 24:34",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 33
+  },
+  {
+   "reference": "Luke 17:21",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "block_index": 62
+  },
+  {
+   "reference": "John 12:34",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "block_index": 66
+  },
+  {
+   "reference": "Matthew 6:23",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 73
+  },
+  {
+   "reference": "Hebrews 8:5",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 111
+  },
+  {
+   "reference": "Hebrews 2:14",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "block_index": 134
+  },
+  {
+   "reference": "John 8:36",
+   "status": "mined",
+   "chapter_order": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 148
+  },
+  {
+   "reference": "John 6:32",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "block_index": 149
+  },
+  {
+   "reference": "Deuteronomy 30:6",
+   "status": "self_rendered",
+   "chapter_order": 10,
+   "block_index": 179
+  },
+  {
+   "reference": "Genesis 48:22",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 48
+  },
+  {
+   "reference": "Genesis 48:19",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 48
+  },
+  {
+   "reference": "Jeremiah 11:11",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 54
+  },
+  {
+   "reference": "Isaiah 5:1",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 55
+  },
+  {
+   "reference": "Isaiah 8:13",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 56
+  },
+  {
+   "reference": "Isaiah 8:17",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 57
+  },
+  {
+   "reference": "Isaiah 29:9",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 58
+  },
+  {
+   "reference": "Daniel 12:10",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 58
+  },
+  {
+   "reference": "Hosea 14:9",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 58
+  },
+  {
+   "reference": "Isaiah 41:22",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 60
+  },
+  {
+   "reference": "Isaiah 42:8",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 62
+  },
+  {
+   "reference": "Isaiah 44:6",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 72
+  },
+  {
+   "reference": "Isaiah 45:4",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 73
+  },
+  {
+   "reference": "Isaiah 45:21",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 74
+  },
+  {
+   "reference": "Isaiah 46:9",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 75
+  },
+  {
+   "reference": "Isaiah 42:9",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 76
+  },
+  {
+   "reference": "Isaiah 48:3",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 77
+  },
+  {
+   "reference": "Isaiah 65:1",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 80
+  },
+  {
+   "reference": "Isaiah 56:1",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 92
+  },
+  {
+   "reference": "Isaiah 59:9",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 95
+  },
+  {
+   "reference": "Isaiah 66:18",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 97
+  },
+  {
+   "reference": "Jeremiah 7:12",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 99
+  },
+  {
+   "reference": "Jeremiah 7:22",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 101
+  },
+  {
+   "reference": "Jeremiah 7:4",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 102
+  },
+  {
+   "reference": "Isaiah 65:15",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 109
+  },
+  {
+   "reference": "Isaiah 6:10",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 110
+  },
+  {
+   "reference": "John 19:15",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 128
+  },
+  {
+   "reference": "Daniel 2:27",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 130
+  },
+  {
+   "reference": "Daniel 8:8",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 140
+  },
+  {
+   "reference": "Daniel 9:20",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 145
+  },
+  {
+   "reference": "Daniel 11:2",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 149
+  },
+  {
+   "reference": "Isaiah 49:1",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 170
+  },
+  {
+   "reference": "Amos 8:9",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 184
+  },
+  {
+   "reference": "Amos 3:2",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 187
+  },
+  {
+   "reference": "Daniel 12:7",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 188
+  },
+  {
+   "reference": "Haggai 2:4",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 189
+  },
+  {
+   "reference": "Deuteronomy 18:16",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 191
+  },
+  {
+   "reference": "Deuteronomy 18:17",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 191
+  },
+  {
+   "reference": "Deuteronomy 18:18",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 191
+  },
+  {
+   "reference": "Deuteronomy 18:19",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 191
+  },
+  {
+   "reference": "Genesis 49:8",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 192
+  },
+  {
+   "reference": "Genesis 49:9",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 192
+  },
+  {
+   "reference": "Genesis 49:10",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 193
+  },
+  {
+   "reference": "Hosea 1:9",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 219
+  },
+  {
+   "reference": "Jeremiah 31:34",
+   "status": "self_rendered",
+   "chapter_order": 11,
+   "block_index": 233
+  },
+  {
+   "reference": "Joel 2:28",
+   "status": "mined",
+   "chapter_order": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 234
+  },
+  {
+   "reference": "Luke 22:40",
+   "status": "mined",
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 21
+  },
+  {
+   "reference": "Luke 8:10",
+   "status": "mined",
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 49
+  },
+  {
+   "reference": "Genesis 12:3",
+   "status": "mined",
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 104
+  },
+  {
+   "reference": "Genesis 22:18",
+   "status": "mined",
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 104
+  },
+  {
+   "reference": "Matthew 16:26",
+   "status": "mined",
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 128
+  },
+  {
+   "reference": "Matthew 16:25",
+   "status": "mined",
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 128
+  },
+  {
+   "reference": "Matthew 5:17",
+   "status": "mined",
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 129
+  },
+  {
+   "reference": "Romans 11:4",
+   "status": "mined",
+   "chapter_order": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 144
+  },
+  {
+   "reference": "Luke 10:20",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 18
+  },
+  {
+   "reference": "Luke 16:31",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 19
+  },
+  {
+   "reference": "Judges 13:23",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 79
+  },
+  {
+   "reference": "1 Kings 17:24",
+   "status": "self_rendered",
+   "chapter_order": 13,
+   "block_index": 83
+  },
+  {
+   "reference": "John 7:49",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 92
+  },
+  {
+   "reference": "John 7:48",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 92
+  },
+  {
+   "reference": "John 7:52",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 92
+  },
+  {
+   "reference": "John 7:51",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 92
+  },
+  {
+   "reference": "John 10:38",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 121
+  },
+  {
+   "reference": "John 9:29",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 152
+  },
+  {
+   "reference": "John 10:20",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 156
+  },
+  {
+   "reference": "John 10:21",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 156
+  },
+  {
+   "reference": "Acts 19:15",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 165
+  },
+  {
+   "reference": "Matthew 24:24",
+   "status": "mined",
+   "chapter_order": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 205
+  },
+  {
+   "reference": "Ecclesiastes 3:4",
+   "status": "mined",
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 14
+  },
+  {
+   "reference": "James 5:17",
+   "status": "mined",
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 35
+  },
+  {
+   "reference": "John 15:15",
+   "status": "mined",
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 103
+  },
+  {
+   "reference": "Matthew 12:30",
+   "status": "mined",
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 108
+  },
+  {
+   "reference": "Luke 9:50",
+   "status": "mined",
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 108
+  },
+  {
+   "reference": "Jeremiah 6:16",
+   "status": "self_rendered",
+   "chapter_order": 14,
+   "block_index": 119
+  },
+  {
+   "reference": "Jeremiah 18:12",
+   "status": "self_rendered",
+   "chapter_order": 14,
+   "block_index": 119
+  },
+  {
+   "reference": "1 Samuel 8:20",
+   "status": "self_rendered",
+   "chapter_order": 14,
+   "block_index": 119
+  },
+  {
+   "reference": "Luke 19:40",
+   "status": "mined",
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 160
+  },
+  {
+   "reference": "Acts 5:29",
+   "status": "mined",
+   "chapter_order": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Tagalog",
+   "block_index": 167
+  }
+ ]
+}
