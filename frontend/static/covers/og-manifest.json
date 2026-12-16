@@ -39471,6 +39471,36 @@
 				487
 			]
 		},
+		"ko/habakkuk": {
+			"ground": "00d1e0026dd2f8eb9caef313011c7c70d51bbcf08e57d2f1b0d2c67347ddf7ba",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "a28c37de555befff82122278971d339353e2f1afa056852bd1cf4d941b40b959",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ko/haggai": {
+			"ground": "01c7733566fc555043e8ee46c5434d040170e0b93a45f15b75b38b9537a613b6",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "888da4e67daed63b2cf69ebda91a98b3507dbd7afda973b84b92f87b082e06bf",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/he-holds-my-tomorrows": {
 			"ground": "abe1a666ecda806b4bf7aa983ac658b95164069ddd991c258409d1ef3cdfbdbb",
 			"style": "lettered",
@@ -40171,6 +40201,21 @@
 				243,
 				557
 			]
+		},
+		"ko/malachi": {
+			"ground": "31aa3aaacfca83a65f1e019873e95f3ecc19b11c0ab2077195388cd470fb72c2",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1c5998f54f1b066d0e61a9ef848a701ae40b1b0beb0a1cdb28e577febd2b4e3c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ko/mary-slessor-a-life-children": {
 			"ground": "b40dfecfc8636bff75e7aa08613f9b529284e2c07a485f1fa8bffa75311d98fc",
@@ -42358,6 +42403,36 @@
 				296,
 				499
 			]
+		},
+		"ko/zechariah": {
+			"ground": "7185e869e8e7ed44ec7eff6204387c1809e35c269265cac7690afbd67e0c4634",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "79e1c639194a088f156f99b3afa720ec4ac9560220118e6a4e9d90a639b01618",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ko/zephaniah": {
+			"ground": "48b957e65054c88d3f47cfd6c14160ae23cd2030d404d1679a39c1ae749c3ba9",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "815166e51e9c864088f4befa55a4609c081b2bae412dd81ae1dd7c3a4abe5936",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"lamentations": {
 			"ground": "1925ec61abc7d9939f9caba8309f1aa92d51d65011e67946f6297e81f1f72c3f",
