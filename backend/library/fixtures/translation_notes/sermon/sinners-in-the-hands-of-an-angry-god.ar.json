@@ -1,320 +1,358 @@
 {
-  "kind": "sermon",
-  "slug": "sinners-in-the-hands-of-an-angry-god",
-  "language": "ar",
-  "job_issue": 3809,
-  "pull_request": null,
-  "references": [
-    {
-      "reference": "Deuteronomy 32:35",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 0
-    },
-    {
-      "reference": "Deuteronomy 32:35",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
-    },
-    {
-      "reference": "Deuteronomy 32:35",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 5
-    },
-    {
-      "reference": "Deuteronomy 32:28",
-      "status": "self_rendered",
-      "block_index": 1
-    },
-    {
-      "reference": "Psalms 73:18",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 2
-    },
-    {
-      "reference": "Psalms 73:18",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 3
-    },
-    {
-      "reference": "Psalms 73:19a",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 3
-    },
-    {
-      "reference": "Ezekiel 22:14",
-      "status": "self_rendered",
-      "block_index": 7
-    },
-    {
-      "reference": "Ezekiel 22:14",
-      "status": "self_rendered",
-      "block_index": 30
-    },
-    {
-      "reference": "Luke 13:7",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 8
-    },
-    {
-      "reference": "John 3:18",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
-    },
-    {
-      "reference": "John 8:23",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
-    },
-    {
-      "reference": "Psalms 50:21",
-      "status": "self_rendered",
-      "block_index": 11
-    },
-    {
-      "reference": "2 Peter 2:3",
-      "status": "self_rendered",
-      "block_index": 11
-    },
-    {
-      "reference": "2 Peter 2:3",
-      "status": "self_rendered",
-      "block_index": 36
-    },
-    {
-      "reference": "Job 38:11",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 13
-    },
-    {
-      "reference": "James 3:6",
-      "status": "self_rendered",
-      "block_index": 13
-    },
-    {
-      "reference": "Ecclesiastes 2:16",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 15
-    },
-    {
-      "reference": "1 Thessalonians 5:3",
-      "status": "self_rendered",
-      "block_index": 17
-    },
-    {
-      "reference": "1 Thessalonians 5:3",
-      "status": "self_rendered",
-      "block_index": 26
-    },
-    {
-      "reference": "2 Corinthians 1:20",
-      "status": "self_rendered",
-      "block_index": 18
-    },
-    {
-      "reference": "Romans 8:20-22",
-      "status": "self_rendered",
-      "block_index": 24
-    },
-    {
-      "reference": "Isaiah 27:8",
-      "status": "self_rendered",
-      "block_index": 24
-    },
-    {
-      "reference": "Isaiah 27:8",
-      "status": "self_rendered",
-      "block_index": 31
-    },
-    {
-      "reference": "Daniel 2:35",
-      "status": "self_rendered",
-      "block_index": 24
-    },
-    {
-      "reference": "Romans 2:5",
-      "status": "self_rendered",
-      "block_index": 25
-    },
-    {
-      "reference": "Romans 2:5",
-      "status": "self_rendered",
-      "block_index": 38
-    },
-    {
-      "reference": "Deuteronomy 32:42",
-      "status": "self_rendered",
-      "block_index": 26
-    },
-    {
-      "reference": "Habakkuk 1:13",
-      "status": "self_rendered",
-      "block_index": 27
-    },
-    {
-      "reference": "Proverbs 20:2",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 29
-    },
-    {
-      "reference": "Isaiah 40:17",
-      "status": "self_rendered",
-      "block_index": 29
-    },
-    {
-      "reference": "Isaiah 40:22",
-      "status": "self_rendered",
-      "block_index": 29
-    },
-    {
-      "reference": "Luke 12:4-5",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 29
-    },
-    {
-      "reference": "Isaiah 59:18",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 30
-    },
-    {
-      "reference": "Isaiah 66:15",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 30
-    },
-    {
-      "reference": "Revelation 19:15",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 30
-    },
-    {
-      "reference": "Ezekiel 8:18",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 31
-    },
-    {
-      "reference": "Proverbs 1:26",
-      "status": "self_rendered",
-      "block_index": 31
-    },
-    {
-      "reference": "Romans 9:22",
-      "status": "self_rendered",
-      "block_index": 31
-    },
-    {
-      "reference": "Isaiah 63:3",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 32
-    },
-    {
-      "reference": "Daniel 3:19",
-      "status": "self_rendered",
-      "block_index": 33
-    },
-    {
-      "reference": "Romans 9:22",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 33
-    },
-    {
-      "reference": "Isaiah 33:12-14",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 33
-    },
-    {
-      "reference": "Revelation 14:10",
-      "status": "self_rendered",
-      "block_index": 34
-    },
-    {
-      "reference": "Isaiah 66:23-24",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 34
-    },
-    {
-      "reference": "Psalms 90:11",
-      "status": "self_rendered",
-      "block_index": 35
-    },
-    {
-      "reference": "Revelation 1:5",
-      "status": "self_rendered",
-      "block_index": 37
-    },
-    {
-      "reference": "Luke 13:29",
-      "status": "self_rendered",
-      "block_index": 37
-    },
-    {
-      "reference": "Romans 5:2",
-      "status": "self_rendered",
-      "block_index": 37
-    },
-    {
-      "reference": "Isaiah 65:14",
-      "status": "self_rendered",
-      "block_index": 37
-    },
-    {
-      "reference": "Ephesians 2:12",
-      "status": "self_rendered",
-      "block_index": 38
-    },
-    {
-      "reference": "Romans 13:11",
-      "status": "self_rendered",
-      "block_index": 38
-    },
-    {
-      "reference": "Isaiah 61:2",
-      "status": "self_rendered",
-      "block_index": 39
-    },
-    {
-      "reference": "Romans 11:7",
-      "status": "self_rendered",
-      "block_index": 39
-    },
-    {
-      "reference": "Jeremiah 20:14",
-      "status": "self_rendered",
-      "block_index": 39
-    },
-    {
-      "reference": "Matthew 3:10",
-      "status": "self_rendered",
-      "block_index": 39
-    },
-    {
-      "reference": "Matthew 3:7",
-      "status": "self_rendered",
-      "block_index": 40
-    },
-    {
-      "reference": "Genesis 19:17",
-      "status": "self_rendered",
-      "block_index": 40
-    }
-  ]
+ "kind": "sermon",
+ "slug": "sinners-in-the-hands-of-an-angry-god",
+ "language": "ar",
+ "job_issue": 3809,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
+ "pull_request": null,
+ "references": [
+  {
+   "reference": "Deuteronomy 32:35",
+   "status": "mined",
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Deuteronomy 32:35",
+   "status": "mined",
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Deuteronomy 32:28",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "Unquoted allusion in Edwards's setting of the text ('void of counsel, having no understanding'); OWB 'فهم أمّة لا رأي لها، وليس فيهم فهم'."
+  },
+  {
+   "reference": "Psalms 73:18",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalms 73:18",
+   "status": "mined",
+   "block_index": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalms 73:19a",
+   "status": "mined",
+   "block_index": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Deuteronomy 32:35",
+   "status": "mined",
+   "block_index": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ezekiel 22:14",
+   "status": "self_rendered",
+   "block_index": 7,
+   "why": "Unquoted allusion ('men's hands cannot be strong when God rises up'); OWB 'هل تصمد شجاعتك، أو تبقى يداك قويّتين'."
+  },
+  {
+   "reference": "Luke 13:7",
+   "status": "mined",
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 3:18",
+   "status": "mined",
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 8:23",
+   "status": "mined",
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalms 50:21",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Unquoted allusion ('God is not altogether such an one as themselves'); OWB 'فتوهّمت أني لا أختلف عنك'."
+  },
+  {
+   "reference": "2 Peter 2:3",
+   "status": "self_rendered",
+   "block_index": 11,
+   "why": "Unquoted allusion ('their damnation does not slumber'); OWB 'وهلاكهم لم ينم'."
+  },
+  {
+   "reference": "Job 38:11",
+   "status": "mined",
+   "block_index": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "James 3:6",
+   "status": "self_rendered",
+   "block_index": 13,
+   "why": "Unquoted allusion ('set on fire of hell'); OWB 'وهو نفسه تُشعله نار جهنّم'."
+  },
+  {
+   "reference": "Ecclesiastes 2:16",
+   "status": "mined",
+   "block_index": 15,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Thessalonians 5:3",
+   "status": "self_rendered",
+   "block_index": 17,
+   "why": "Put in the mouth of the lost, in the first person and unquoted ('when I was saying, Peace and safety, then sudden destruction came upon me'); OWB 'كلّ شيء سلام وأمان'."
+  },
+  {
+   "reference": "2 Corinthians 1:20",
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Unquoted allusion ('the promises … are yea and amen'); OWB 'ففيه كلّ واحد منها «نعم»'."
+  },
+  {
+   "reference": "Romans 8:20-22",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "Applied to the hearer and unquoted ('the creation groans with you … subject to the bondage of your corruption, not willingly'); OWB 'فالخليقة أُخضعت للباطل. لم يكن ذلك باختيارها'."
+  },
+  {
+   "reference": "Isaiah 27:8",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "Unquoted allusion (God's 'rough wind'); OWB 'جرفها بهبّته العنيفة'."
+  },
+  {
+   "reference": "Daniel 2:35",
+   "status": "self_rendered",
+   "block_index": 24,
+   "why": "Unquoted allusion ('as the chaff of the summer threshing floor'); OWB 'كالتبن المتطاير في بيادر الصيف'."
+  },
+  {
+   "reference": "Romans 2:5",
+   "status": "self_rendered",
+   "block_index": 25,
+   "why": "Applied to the hearer and unquoted ('treasuring up more wrath'); OWB 'تكدّس لنفسك غضبًا ليوم الغضب'."
+  },
+  {
+   "reference": "1 Thessalonians 5:3",
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "Unquoted allusion ('while they were saying, Peace and safety'); OWB 'كلّ شيء سلام وأمان'."
+  },
+  {
+   "reference": "Deuteronomy 32:42",
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "Unquoted allusion ('the arrow … made drunk with your blood'); OWB 'سأُسكر سهامي بالدم'."
+  },
+  {
+   "reference": "Habakkuk 1:13",
+   "status": "self_rendered",
+   "block_index": 27,
+   "why": "Unquoted allusion ('of purer eyes than to bear to have you in his sight'); OWB 'عيناك أطهر من أن تنظرا إلى الشرّ'."
+  },
+  {
+   "reference": "Proverbs 20:2",
+   "status": "mined",
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 40:17",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "Unquoted allusion ('less than nothing'); OWB 'هي عنده أقلّ من العدم'."
+  },
+  {
+   "reference": "Isaiah 40:22",
+   "status": "self_rendered",
+   "block_index": 29,
+   "why": "Unquoted allusion ('as grasshoppers'); OWB 'وسكّانها يبدون مثل الجنادب'."
+  },
+  {
+   "reference": "Luke 12:4-5",
+   "status": "mined",
+   "block_index": 29,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 59:18",
+   "status": "mined",
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 66:15",
+   "status": "mined",
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 19:15",
+   "status": "mined",
+   "block_index": 30,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ezekiel 22:14",
+   "status": "self_rendered",
+   "block_index": 30,
+   "why": "Unquoted allusion ('what hands can be strong? what heart can endure?'); OWB 'هل تصمد شجاعتك، أو تبقى يداك قويّتين'."
+  },
+  {
+   "reference": "Isaiah 27:8",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "Unquoted allusion (God 'stays his rough wind'); OWB 'جرفها بهبّته العنيفة'."
+  },
+  {
+   "reference": "Ezekiel 8:18",
+   "status": "mined",
+   "block_index": 31,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Proverbs 1:26",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "Re-personed (I → he) and cut to two verbs, «يضحك ويشمت» ('laugh and mock'); OWB 'سأضحك عند نكبتكم، وأسخر'."
+  },
+  {
+   "reference": "Romans 9:22",
+   "status": "self_rendered",
+   "block_index": 31,
+   "why": "Unquoted allusion ('vessels of wrath'); OWB 'آنية الغضب'. The verse is quoted in OWB's words in block 33."
+  },
+  {
+   "reference": "Isaiah 63:3",
+   "status": "mined",
+   "block_index": 32,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Daniel 3:19",
+   "status": "self_rendered",
+   "block_index": 33,
+   "why": "Unquoted allusion (the furnace heated 'seven times'); OWB 'سبعة أضعاف ما كان يُحمى عادة'."
+  },
+  {
+   "reference": "Romans 9:22",
+   "status": "mined",
+   "block_index": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 33:12-14",
+   "status": "mined",
+   "block_index": 33,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 14:10",
+   "status": "self_rendered",
+   "block_index": 34,
+   "why": "Unquoted allusion ('in the presence of the holy angels, and of the Lamb'); OWB 'أمام الملائكة القدّيسين وأمام الحمل'."
+  },
+  {
+   "reference": "Isaiah 66:23-24",
+   "status": "mined",
+   "block_index": 34,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalms 90:11",
+   "status": "self_rendered",
+   "block_index": 35,
+   "why": "Re-personed (your anger → God's anger), in OWB's words: «من يعرف شدّة غضب الله؟»; OWB 'من يعرف شدّة غضبك؟'."
+  },
+  {
+   "reference": "2 Peter 2:3",
+   "status": "self_rendered",
+   "block_index": 36,
+   "why": "Unquoted allusion (damnation that 'does not slumber'); OWB 'وهلاكهم لم ينم'."
+  },
+  {
+   "reference": "Revelation 1:5",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "Unquoted allusion ('him who has loved them, and washed them from their sins in his own blood'); OWB 'للذي يحبّنا وقد حرّرنا من خطايانا بدمه'."
+  },
+  {
+   "reference": "Luke 13:29",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "Unquoted allusion ('coming from the east, west, north and south'); OWB 'من الشرق والغرب، ومن الشمال والجنوب'."
+  },
+  {
+   "reference": "Romans 5:2",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "Unquoted allusion ('rejoicing in hope of the glory of God'); OWB 'نفتخر برجاء المشاركة في مجد الله'."
+  },
+  {
+   "reference": "Isaiah 65:14",
+   "status": "self_rendered",
+   "block_index": 37,
+   "why": "Turned on the hearer and unquoted ('singing for joy of heart, while you … howl for vexation of spirit'); OWB 'سيغنّون من قلوب ملؤها السرور'."
+  },
+  {
+   "reference": "Romans 2:5",
+   "status": "self_rendered",
+   "block_index": 38,
+   "why": "Unquoted allusion ('treasure up wrath against the day of wrath'); OWB 'تكدّس لنفسك غضبًا ليوم الغضب'."
+  },
+  {
+   "reference": "Ephesians 2:12",
+   "status": "self_rendered",
+   "block_index": 38,
+   "why": "Unquoted allusion ('aliens from the commonwealth of Israel'); OWB 'مُبعَدين عن مواطنة إسرائيل'."
+  },
+  {
+   "reference": "Romans 13:11",
+   "status": "self_rendered",
+   "block_index": 38,
+   "why": "Unquoted allusion ('awake thoroughly out of sleep'); OWB 'لتستيقظوا من النوم'."
+  },
+  {
+   "reference": "Isaiah 61:2",
+   "status": "self_rendered",
+   "block_index": 39,
+   "why": "Unquoted allusion ('this acceptable year of the Lord … a day of vengeance'); OWB 'سنة يُظهر فيها الرب رضاه ويومًا ينتقم فيه إلهنا'."
+  },
+  {
+   "reference": "Romans 11:7",
+   "status": "self_rendered",
+   "block_index": 39,
+   "why": "Unquoted allusion ('the election will obtain, and the rest will be blinded'); OWB 'ناله الذين اختارهم الله، أمّا الباقون فقُسّيت قلوبهم'."
+  },
+  {
+   "reference": "Jeremiah 20:14",
+   "status": "self_rendered",
+   "block_index": 39,
+   "why": "Turned on the hearer and unquoted ('curse the day that ever you was born'); OWB 'لعنة على اليوم الذي وُلدت فيه!'."
+  },
+  {
+   "reference": "Matthew 3:10",
+   "status": "self_rendered",
+   "block_index": 39,
+   "why": "Unquoted allusion ('the axe is … laid at the root of the trees'); OWB 'ها هي الفأس موضوعة على جذور الأشجار'."
+  },
+  {
+   "reference": "Matthew 3:7",
+   "status": "self_rendered",
+   "block_index": 40,
+   "why": "Unquoted allusion ('flee from the wrath to come'); OWB 'لتفرّوا من الغضب المقبل'."
+  },
+  {
+   "reference": "Genesis 19:17",
+   "status": "mined",
+   "block_index": 40,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  }
+ ]
 }

@@ -4,227 +4,241 @@
   "language": "ar",
   "job_issue": 3803,
   "pull_request": null,
+  "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
   "references": [
     {
       "reference": "Acts 16:30",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
+      "block_index": 1,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Acts 16:17",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
+      "block_index": 1,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Acts 16:31",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 3
+      "block_index": 3,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Luke 19:10",
       "status": "self_rendered",
-      "block_index": 4
+      "block_index": 4,
+      "why": "Inside a hearer's imagined words, not a quotation of the verse; now in OWB's wording ('ليبحث عن الضائع ويخلّصه')."
     },
     {
       "reference": "Mark 16:16",
       "status": "self_rendered",
-      "block_index": 4
+      "block_index": 4,
+      "why": "The hearer's own summary of Mark 16:16 ('he that believeth shall be saved'), not a quotation; OWB 'كلّ من آمن واعتمد ينال الخلاص'."
     },
     {
       "reference": "James 2:19",
       "status": "self_rendered",
-      "block_index": 4
+      "block_index": 4,
+      "why": "Moody's allusion ('the devils believe, and are not saved. Ay, they believe and tremble'), now in OWB's words ('والأرواح الشرّيرة أيضًا تؤمن بذلك، وترتجف')."
     },
     {
       "reference": "John 1:11",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
+      "block_index": 6,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 1:12",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 6
+      "block_index": 6,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 1:12",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 7
-    },
-    {
-      "reference": "John 1:12",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 22
+      "block_index": 7,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Jeremiah 3:14",
-      "status": "self_rendered",
-      "block_index": 9
+      "status": "mined",
+      "block_index": 9,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Genesis 24:55",
       "status": "self_rendered",
-      "block_index": 14
+      "block_index": 14,
+      "why": "Moody's retelling ('No, she shall wait awhile'); OWB has 'لتبقَ الفتاة عندنا أيامًا، عشرة مثلًا'."
     },
     {
       "reference": "Genesis 24:57",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 14
+      "block_index": 14,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Genesis 24:58",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 14
+      "block_index": 14,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Genesis 24:58",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 15
+      "block_index": 15,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Romans 8:17",
       "status": "self_rendered",
-      "block_index": 20
+      "block_index": 20,
+      "why": "Unquoted allusion woven into Moody's sentence ('joint-heirs with Christ'); OWB 'ونرث مع المسيح'."
+    },
+    {
+      "reference": "John 1:12",
+      "status": "mined",
+      "block_index": 22,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Ruth 1:15",
       "status": "self_rendered",
-      "block_index": 27
+      "block_index": 27,
+      "why": "Moody puts Orpah's choice in her own mouth ('I will go back to my people'); the verse is Naomi's report of it."
     },
     {
       "reference": "Ruth 1:15",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 28
+      "block_index": 28,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Ruth 1:16",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 28
+      "block_index": 28,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Ruth 1:16",
       "status": "self_rendered",
-      "block_index": 30
+      "block_index": 30,
+      "why": "Moody's call to the hearers to take Ruth's resolve as their own ('I will follow, and thy God shall be my God'), not the verse; OWB 'وإلهك صار إلهي'."
     },
     {
       "reference": "Ephesians 2:12",
       "status": "self_rendered",
-      "block_index": 30
+      "block_index": 30,
+      "why": "Unquoted allusion ('without God and without hope') said of Orpah; OWB 'لم يكن لكم رجاء، وكنتم في العالم بلا إله'."
     },
     {
       "reference": "2 Chronicles 32:8",
-      "status": "self_rendered",
-      "block_index": 34
+      "status": "mined",
+      "block_index": 34,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Job 13:15",
       "status": "self_rendered",
-      "block_index": 41
-    },
-    {
-      "reference": "Job 13:15",
-      "status": "self_rendered",
-      "block_index": 73
+      "block_index": 41,
+      "why": "Moody builds this section on the word 'trust' (الاتكال) and quotes Job 13:15 for it ('yet will I trust in Him'); OWB reads 'حتى لو قتلني فإني أرجوه', so his wording is kept."
     },
     {
       "reference": "John 3:3",
       "status": "self_rendered",
-      "block_index": 42
+      "block_index": 42,
+      "why": "Unquoted allusion ('born again'); OWB 'ما لم يولد من فوق'."
     },
     {
       "reference": "Colossians 1:27",
       "status": "self_rendered",
-      "block_index": 42
+      "block_index": 42,
+      "why": "Unquoted allusion re-personed to 'us' ('Christ must be in us the hope of glory'); OWB 'المسيح فيكم، رجاء المجد'."
     },
     {
       "reference": "John 5:24",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 44
+      "block_index": 44,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 5:24",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 45
-    },
-    {
-      "reference": "John 5:24",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 49
+      "block_index": 45,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Revelation 22:17",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 47
+      "block_index": 47,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "John 3:36",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 49
+      "block_index": 49,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Isaiah 53:6",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 50
+      "block_index": 50,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "1 Peter 2:24",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 50
+      "block_index": 50,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "1 Peter 1:18-19",
       "status": "self_rendered",
-      "block_index": 53
+      "block_index": 53,
+      "why": "Unquoted allusion re-told of Christ ('not with corruptible things… but with His precious blood'); OWB 'لم يكن الثمن فضّة أو ذهبًا، وهما ممّا يفنى، بل دم المسيح الثمين'."
     },
     {
       "reference": "Hebrews 2:3",
       "status": "self_rendered",
-      "block_index": 54
+      "block_index": 54,
+      "why": "Moody's own question joining two verses ('If you make light of so great a salvation, how can you escape the damnation of hell?'), unquoted."
     },
     {
       "reference": "Matthew 23:33",
       "status": "self_rendered",
-      "block_index": 54
+      "block_index": 54,
+      "why": "Moody's own question joining two verses ('If you make light of so great a salvation, how can you escape the damnation of hell?'), unquoted."
     },
     {
       "reference": "Matthew 27:24",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 56
+      "block_index": 56,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Acts 16:31",
       "status": "self_rendered",
-      "block_index": 68
+      "block_index": 68,
+      "why": "Unquoted, said to the inquirer ('you have only to believe on the Lord Jesus Christ'); OWB 'آمن بالرب يسوع'."
+    },
+    {
+      "reference": "Job 13:15",
+      "status": "self_rendered",
+      "block_index": 73,
+      "why": "As in block 41: the word 'trust' is the point; OWB 'فإني أرجوه'."
     },
     {
       "reference": "1 Timothy 1:15",
-      "status": "self_rendered",
-      "block_index": 76
+      "status": "mined",
+      "block_index": 75,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     },
     {
       "reference": "Revelation 3:20",
       "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 76
+      "block_index": 76,
+      "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
     }
   ]
 }

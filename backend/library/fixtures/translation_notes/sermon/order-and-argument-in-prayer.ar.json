@@ -1,267 +1,309 @@
 {
-  "kind": "sermon",
-  "slug": "order-and-argument-in-prayer",
-  "language": "ar",
-  "job_issue": 823,
-  "pull_request": null,
-  "references": [
-    {
-      "reference": "Job 23:3",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 0
-    },
-    {
-      "reference": "Job 23:4",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 0
-    },
-    {
-      "reference": "Job 23:3",
-      "status": "self_rendered",
-      "block_index": 1
-    },
-    {
-      "reference": "Job 16:2",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
-    },
-    {
-      "reference": "Jeremiah 17:5",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
-    },
-    {
-      "reference": "Jeremiah 17:7",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 1
-    },
-    {
-      "reference": "(Psalm 91:9",
-      "status": "self_rendered",
-      "block_index": 1
-    },
-    {
-      "reference": "(Job 23:3",
-      "status": "self_rendered",
-      "block_index": 1
-    },
-    {
-      "reference": "Job 23:3",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 2
-    },
-    {
-      "reference": "Matthew 27:46",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 2
-    },
-    {
-      "reference": "(Song of Solomon 3:1",
-      "status": "self_rendered",
-      "block_index": 2
-    },
-    {
-      "reference": "Song of Solomon 3:3",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 2
-    },
-    {
-      "reference": "(Isaiah 54:7",
-      "status": "self_rendered",
-      "block_index": 2
-    },
-    {
-      "reference": "Job 23:4",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 3
-    },
-    {
-      "reference": "Psalms 5:3",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 8
-    },
-    {
-      "reference": "Genesis 18:27",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 9
-    },
-    {
-      "reference": "Genesis 17:18",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 10
-    },
-    {
-      "reference": "Genesis 32:26",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 11
-    },
-    {
-      "reference": "Genesis 18:24",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 16
-    },
-    {
-      "reference": "Genesis 18:25",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 16
-    },
-    {
-      "reference": "Genesis 32:12",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 17
-    },
-    {
-      "reference": "2 Samuel 7:25",
-      "status": "self_rendered",
-      "block_index": 17
-    },
-    {
-      "reference": "Romans 3:4",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 17
-    },
-    {
-      "reference": "Joshua 23:14",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 17
-    },
-    {
-      "reference": "Joshua 7:9",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
-    },
-    {
-      "reference": "Numbers 14:16",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
-    },
-    {
-      "reference": "Job 5:19",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 18
-    },
-    {
-      "reference": "(Ps 42:3",
-      "status": "self_rendered",
-      "block_index": 18
-    },
-    {
-      "reference": "Lamentations 4:7",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 19
-    },
-    {
-      "reference": "Lamentations 4:8",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 19
-    },
-    {
-      "reference": "Lamentations 4:2",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 19
-    },
-    {
-      "reference": "Psalms 27:9",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 20
-    },
-    {
-      "reference": "Psalms 71:18",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 20
-    },
-    {
-      "reference": "(Ex 32:11",
-      "status": "self_rendered",
-      "block_index": 20
-    },
-    {
-      "reference": "Judges 14:14",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 21
-    },
-    {
-      "reference": "Psalms 25:11",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 21
-    },
-    {
-      "reference": "1 Samuel 24:14",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 21
-    },
-    {
-      "reference": "Job 7:12",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 21
-    },
-    {
-      "reference": "1 Kings 18:27",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 22
-    },
-    {
-      "reference": "John 14:14",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 23
-    },
-    {
-      "reference": "(John 16:15",
-      "status": "self_rendered",
-      "block_index": 23
-    },
-    {
-      "reference": "Psalms 81:10",
-      "status": "mined",
-      "source_file": "Van Dyck (arb-vd) Bible text",
-      "block_index": 26
-    },
-    {
-      "reference": "(Ps 81:10",
-      "status": "self_rendered",
-      "block_index": 26
-    },
-    {
-      "reference": "(Ps 37:4",
-      "status": "self_rendered",
-      "block_index": 25
-    },
-    {
-      "reference": "Numbers 14:1",
-      "status": "self_rendered",
-      "block_index": 28
-    }
-  ]
+ "kind": "sermon",
+ "slug": "order-and-argument-in-prayer",
+ "language": "ar",
+ "job_issue": 823,
+ "note": "Re-quoted 2026-12-16 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are adaptations, re-personed verses, or wording the preacher argues from that OWB lacks.",
+ "references": [
+  {
+   "reference": "Job 23:3",
+   "status": "mined",
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 23:4",
+   "status": "mined",
+   "block_index": 0,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 23:3",
+   "status": "mined",
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 91:9",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "Spurgeon turns the verse into a title for the believer, in the third person; OWB Ps 91:9 reads «لقد اتّخذتَ العلي بيتًا لك»."
+  },
+  {
+   "reference": "Job 16:2",
+   "status": "mined",
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 23:3",
+   "status": "self_rendered",
+   "block_index": 1,
+   "why": "Spurgeon's paraphrase of Job 23:3 that names «إلهي»; OWB reads «ليتني أعرف كيف أجده»."
+  },
+  {
+   "reference": "Jeremiah 17:5",
+   "status": "mined",
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Jeremiah 17:7",
+   "status": "mined",
+   "block_index": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 23:3",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 27:46",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Song of Solomon 3:1-2",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "An unquoted paraphrase woven into the prose and re-personed to «they»; its wording follows OWB Song 3:1-2 («بحثت عنه فلم أجده»، «أجول في المدينة»)."
+  },
+  {
+   "reference": "Song of Solomon 3:3",
+   "status": "mined",
+   "block_index": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 54:7-8",
+   "status": "self_rendered",
+   "block_index": 2,
+   "why": "An unquoted allusion woven into the prose and re-personed to «you»; its wording follows OWB Isa 54:7-8 («هجرتُك لحظة عابرة… أدرتُ وجهي عنك لحظة»)."
+  },
+  {
+   "reference": "Job 23:4",
+   "status": "mined",
+   "block_index": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 5:3",
+   "status": "mined",
+   "block_index": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 18:27",
+   "status": "mined",
+   "block_index": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 17:18",
+   "status": "mined",
+   "block_index": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 32:26",
+   "status": "mined",
+   "block_index": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 18:24",
+   "status": "mined",
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 18:25",
+   "status": "mined",
+   "block_index": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 32:12",
+   "status": "mined",
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Samuel 7:25",
+   "status": "mined",
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 3:4",
+   "status": "mined",
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Joshua 23:14",
+   "status": "mined",
+   "block_index": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Joshua 7:9",
+   "status": "mined",
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Numbers 14:16",
+   "status": "mined",
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 42:3",
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "The scoffers' cry blends Ps 35:21's «aha, aha» with Ps 42:3's taunt; only «أين إلهك؟» is OWB's wording (Ps 42:3), kept as the preacher's composite."
+  },
+  {
+   "reference": "Joshua 7:9",
+   "status": "mined",
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 5:19",
+   "status": "mined",
+   "block_index": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Kings 19:10-13",
+   "status": "self_rendered",
+   "block_index": 18,
+   "why": "Spurgeon's own summary of Rabshakeh's letter (2 Kgs 18:33-35; 19:10-13), not a verbatim quotation; it carries no Van Dyck wording."
+  },
+  {
+   "reference": "Lamentations 4:7",
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Lamentations 4:8",
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Lamentations 4:2",
+   "status": "mined",
+   "block_index": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 27:9",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 71:18",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Exodus 32:11",
+   "status": "mined",
+   "block_index": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Judges 14:14",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 25:11",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Samuel 24:14",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 7:12",
+   "status": "mined",
+   "block_index": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Kings 18:27",
+   "status": "mined",
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Kings 18:34",
+   "status": "mined",
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Kings 18:36",
+   "status": "mined",
+   "block_index": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 16:15",
+   "status": "self_rendered",
+   "block_index": 23,
+   "why": "Spurgeon puts John 16:15 into Christ's mouth as an address to the believer («اذهب واستعمل اسمي»); only the clause «كلّ ما عند الآب هو لي» is OWB's wording."
+  },
+  {
+   "reference": "John 14:14",
+   "status": "mined",
+   "block_index": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 37:4",
+   "status": "mined",
+   "block_index": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 81:10",
+   "status": "mined",
+   "block_index": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 81:10",
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "Spurgeon's own application of Ps 81:10 («افتح فمك… فأملأه»), adding «بالحجج» from his text in Job 23:4."
+  },
+  {
+   "reference": "2 Corinthians 6:12",
+   "status": "self_rendered",
+   "block_index": 26,
+   "why": "An unquoted allusion re-personed from «you» (plural) to the single hearer and applied to God; its wording follows OWB 2 Cor 6:12."
+  },
+  {
+   "reference": "Numbers 14:1-21",
+   "status": "self_rendered",
+   "block_index": 28,
+   "why": "A notice of the chapter read before the sermon, not a quotation."
+  }
+ ]
 }
