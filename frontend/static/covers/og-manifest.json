@@ -16928,6 +16928,21 @@
 				406
 			]
 		},
+		"fa/galatians": {
+			"ground": "102616085b7b7ba94540b40f8074fd806314d73c41ecf9f3089d46ec4fe8cc96",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/genesis": {
 			"ground": "264f1491cf2663c3f26b46ed45958687b96f64f5bd7711a1710576e92984921f",
 			"style": "devotional",
