@@ -71283,6 +71283,21 @@
 				535
 			]
 		},
+		"vi/micah": {
+			"ground": "e636ec956a7cb60bf30163750b75512d01859df764a2cd5ab90558c4e0517396",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"vi/ministry-of-intercession": {
 			"ground": "6d01d000720ca31e2b0ddece36e53fc87e17ae226577022f8953d7eadbdf1ad1",
 			"style": "devotional",
