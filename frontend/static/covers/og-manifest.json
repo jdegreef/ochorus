@@ -25984,6 +25984,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"hi/haggai": {
+			"ground": "6986aa44a37a4cd74aca4eadfcaf192c7dcba79a3ac950be4a5a1d77d1528a56",
+			"style": "devotional",
+			"volume": null,
+			"script": "devanagari",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"hi/he-holds-my-tomorrows": {
 			"ground": "ae4fe9da8e18614408494fa882505d9f7ef0ad2f97777a50ef4030583713068e",
 			"style": "lettered",
