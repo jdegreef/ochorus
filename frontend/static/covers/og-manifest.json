@@ -65788,6 +65788,21 @@
 				475
 			]
 		},
+		"uk/amos": {
+			"ground": "605dc97958051158ae887575fa61b88956919e093024cfd4c51c98343e3eeed2",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/answers-to-prayer": {
 			"ground": "d77c559f38124f9d7df4a6145f93d15119de8d50b559a0ac268df3c34aafefd6",
 			"style": "revival",
@@ -66588,6 +66603,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"uk/hosea": {
+			"ground": "835f99f8f76d7a9f7cf48fb0c025632b8ecaf41fa5a7892f7394925e4618fc35",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/how-to-bring-men-to-christ": {
 			"ground": "1e9bb9d86daa6d86b43dfc9506e9b6cfa2a238e60d0b4f4aa2d219c7c7872c2b",
 			"style": "revival",
@@ -66740,6 +66770,36 @@
 		},
 		"uk/job": {
 			"ground": "2fa99d54061716b4a31dd7f75cbe40c7794127ce8fffc56a916ee76aa2a34e59",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/joel": {
+			"ground": "0cfa88fab1a2c4ed170847d73387d095d67caf032d2a909b4e42be2689a19bfb",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/jonah": {
+			"ground": "515befd04af03df09071add4e4646f130a3180d8d920172aca0e08a347dee925",
 			"style": "devotional",
 			"volume": null,
 			"script": "cyrillic",
@@ -67187,6 +67247,21 @@
 				482
 			]
 		},
+		"uk/micah": {
+			"ground": "c8a41c42f558eeed5d32d183729e3ea941339b79f3a2fb575c14493e307657f3",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"uk/ministry-of-intercession": {
 			"ground": "058fa27558c2ae0e362424e4241de6326f7c9841be34cf8764268ac1cd04d1be",
 			"style": "devotional",
@@ -67268,6 +67343,21 @@
 		},
 		"uk/numbers": {
 			"ground": "81b35f79a0d6c3327fe6e48e75bab9c572aadf3f61e27576810826e20b25e0c1",
+			"style": "devotional",
+			"volume": null,
+			"script": "cyrillic",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"uk/obadiah": {
+			"ground": "f107b32ca5925f8e6b2dd1e5f250dc48403bbb66df2a40bae54fb8e14f4dc839",
 			"style": "devotional",
 			"volume": null,
 			"script": "cyrillic",

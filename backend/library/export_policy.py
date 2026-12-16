@@ -933,6 +933,12 @@ EXPORT_PILOT = frozenset({
     ("lamentations", "uk"),
     ("ezekiel", "uk"),
     ("daniel", "uk"),
+    ("hosea", "uk"),
+    ("joel", "uk"),
+    ("amos", "uk"),
+    ("obadiah", "uk"),
+    ("jonah", "uk"),
+    ("micah", "uk"),
     # The Korean Bible: OWB's Korean Balanced text
     # (build_owb_book --language ko), the books added after the first Gospels.
     ("gospel-of-mark", "ko"),
