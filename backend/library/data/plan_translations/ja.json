@@ -271,5 +271,26 @@
   "note": [
    "Japanese Bible reading plan (Open Word Bible, build_owb_book --language ja): its four source books are gospel-of-matthew, gospel-of-mark, gospel-of-luke and gospel-of-john; gospel-of-mark.ja is the last of them, shipped in the same PR. AI-drafted."
   ]
+ },
+ "easter-the-risen-lord": {
+  "title": "イースター：よみがえられた主",
+  "description": "イースターの日曜日から次の日曜日までの八日間、Open Word Bibleで一日に復活の章を一つずつ読みます。空の墓と園のマリア、エマオへの道、大宣教命令、墓の中の若者、湖のほとりの朝食、死者の初穂についてのパウロ、新しい命に生きるための洗礼、そして燭台の間におられる生きておられる方。一日およそ四分です。",
+  "note": [
+   "Japanese Bible reading plan (Open Word Bible, build_owb_book --language ja): its sources became all published in Japanese when the last New Testament books (1 Thessalonians to Revelation) shipped in this PR. AI-drafted."
+  ]
+ },
+ "new-testament-in-90-days": {
+  "title": "新約聖書を90日で",
+  "description": "Open Word Bibleで新約聖書全体を、マタイからヨハネの黙示録まで順に読みます。全260章を90日で。ほとんどの日は二章から四章、およそ十分で、一日の長さがほぼそろい、一つの書の中に収まるように区切られています。最も短い手紙には、それぞれ一日が充てられます。四つの福音書、使徒言行録に描かれた教会の最初の日々、パウロとほかの使徒たちの手紙を通って、新しい天と新しい地まで。",
+  "note": [
+   "Japanese Bible reading plan (Open Word Bible, build_owb_book --language ja): its sources became all published in Japanese when the last New Testament books (1 Thessalonians to Revelation) shipped in this PR. AI-drafted."
+  ]
+ },
+ "new-testament-gospels-woven": {
+  "title": "新約聖書を一年で：福音書を織り込んで",
+  "description": "Open Word Bibleで新約聖書全体を、一日一章、週に五日読みます。260章で一年が満ち、週末は遅れを取り戻すために空けてあります。それぞれの福音書が一年のひと区切りを開き、手紙がその後に続くので、イエスの生涯から数か月以上離れることはありません。一日およそ四分です。",
+  "note": [
+   "Japanese Bible reading plan (Open Word Bible, build_owb_book --language ja): its sources became all published in Japanese when the last New Testament books (1 Thessalonians to Revelation) shipped in this PR. AI-drafted."
+  ]
  }
 }
