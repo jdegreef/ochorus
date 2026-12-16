@@ -40406,6 +40406,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/obadiah": {
+			"ground": "a5184350272d2b3d19541d3351c606c5f94c0af44baa4042ddb529a9cbb17354",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "376775431626d9e3ec8c4d454538b79e5a995da6040a666a4abb516fdd26a740",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/on-loving-god": {
 			"ground": "c9715f81e24711e1649c287638cd3e85df19d5444c70c50f791735bc90a7aa7c",
 			"style": "inscriptional",
