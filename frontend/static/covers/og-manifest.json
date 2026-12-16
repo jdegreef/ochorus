@@ -39580,6 +39580,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ko/jeremiah": {
+			"ground": "9cb581158c4bc86fca428023f6afc7cf55127ef47437fb389890d6335636bdf8",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "1c5998f54f1b066d0e61a9ef848a701ae40b1b0beb0a1cdb28e577febd2b4e3c",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/jesus-himself-2": {
 			"ground": "b57d16adab20f4abc239e1dbfc7799d732f91b9a83d456d694724e155df24a60",
 			"style": "devotional",
