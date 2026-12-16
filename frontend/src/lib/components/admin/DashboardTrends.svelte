@@ -50,7 +50,9 @@
 		{#if trends.languages.length}
 			<ul class="space-y-4">
 				{#each trends.languages as l (l.code)}
-					{@const p = levelProgress(l.level)}
+					<!-- An API from before levels sends `level1` instead (a deploy window). -->
+					{@const lv = l.level ?? (l.level1 ? { number: 1, name: 'Level 1', ...l.level1 } : null)}
+					{@const p = lv ? levelProgress(lv) : null}
 					<li>
 						<div class="flex flex-wrap items-baseline justify-between gap-x-3 text-small">
 							<a href="/admin/languages/{l.code}" class="font-semibold text-text hover:text-accent">
@@ -59,11 +61,13 @@
 										not live
 									</span>{/if}
 							</a>
-							<span class="tabular-nums text-muted">{l.level.name}: {p.text} · {p.pct}%</span>
+							{#if lv && p}<span class="tabular-nums text-muted">{lv.name}: {p.text} · {p.pct}%</span>{/if}
 						</div>
-						<div class="mt-1">
-							<ProgressBar percent={p.pct} label="{l.name}: {l.level.name} progress" />
-						</div>
+						{#if lv && p}
+							<div class="mt-1">
+								<ProgressBar percent={p.pct} label="{l.name}: {lv.name} progress" />
+							</div>
+						{/if}
 						{#if l.health.length > 1}
 							<div class="mt-1 flex justify-end text-micro text-muted">
 								<span class="inline-flex items-center gap-1">

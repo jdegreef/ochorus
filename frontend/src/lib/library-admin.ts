@@ -108,8 +108,10 @@ export interface AdminTrendLanguage {
 	code: string;
 	name: string;
 	is_live: boolean;
-	/** Progress on the language's current level (the first it hasn't finished). */
-	level: AdminLevelProgress;
+	/** Progress on the language's current level (the first it hasn't finished).
+	 *  Absent from an API from before levels, which sends `level1` instead. */
+	level?: AdminLevelProgress;
+	level1?: { done: number; total: number };
 	/** Daily health scores, oldest first (the Language health page's snapshots). */
 	health: { date: string; health: number }[];
 }
