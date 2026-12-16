@@ -39478,6 +39478,21 @@
 				485
 			]
 		},
+		"ko/jude": {
+			"ground": "2ad9ee452c33bec89efa5d617e632e2422e0928d00849ce950fde20fa811b9de",
+			"style": "devotional",
+			"volume": null,
+			"script": "korean",
+			"fonts": "cbea59d01222732f46252bfc57fde81580311f4263e32ea6ac8983652b225df6",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ko/key-teachings-of-a-b-simpson": {
 			"ground": "e9334223c6ea230598f1c68a76d906ea8821135dd4bf9b4e8493767d933a44f0",
 			"style": "originals",
