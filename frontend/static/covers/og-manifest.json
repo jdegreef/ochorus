@@ -8453,6 +8453,21 @@
 				517
 			]
 		},
+		"ar/nahum": {
+			"ground": "4da4e9482ab7ef2417ef841ba46dc73df709e35ed5f0265a65ffb532e7c49faf",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/necessity-of-prayer": {
 			"ground": "4929d10f6b7fdb867e334296311b83e4c61cb2ba1c08ab6c365ab97168a00c66",
 			"style": "devotional",
