@@ -66407,6 +66407,21 @@
 				520
 			]
 		},
+		"tl/james": {
+			"ground": "f5a622a9e849347a668010a8e042f834c88665bb99ef3587d4e83b85217ec8e8",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/men-and-women-who-gave-everything-2": {
 			"ground": "c3c0550fe5751fb348504fb06e66a99e09965f7bfc8247173dea11c1fce3be3f",
 			"style": "originals",
