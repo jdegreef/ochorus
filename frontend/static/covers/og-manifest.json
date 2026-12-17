@@ -17459,6 +17459,21 @@
 				528
 			]
 		},
+		"fa/philemon": {
+			"ground": "2452922c8ee7134cd2166409797234905ff5d6a911d9abdc83f831180807775a",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/philippians": {
 			"ground": "4d27739512fea02663d8f1c38ff3499163c475e4cc3342dbc228e98c9e2e7d2b",
 			"style": "devotional",
