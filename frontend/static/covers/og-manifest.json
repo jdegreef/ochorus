@@ -16600,6 +16600,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/2-chronicles": {
+			"ground": "17c0d9df9982d342d52bfda50a49c12dd8894e72e4d7253bf2c8414a169fa3de",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/2-corinthians": {
 			"ground": "05ed5335ec28e8ffdde8854a567aa9a31de92f0d420918519daef2cec7948648",
 			"style": "devotional",
