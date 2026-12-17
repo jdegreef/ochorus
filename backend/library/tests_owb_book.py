@@ -467,6 +467,73 @@ class UkrainianEditionTests(SimpleTestCase):
         self.assertIn("<blockquote><p>[Коротке закінчення.]", html)
 
 
+class PersianEditionTests(SimpleTestCase):
+    """`--language fa`: OWB-fa's psalm titles and its notes."""
+
+    def source(self, code: str, records: list[dict], name: str) -> Source:
+        for r in records:
+            r["renderings"]["fa"] = {"B": r["renderings"].pop("en")["B"]}
+        chapter = records[0]["refs"][0].split(".")[1]
+        fake = FakeCheckout({code: {chapter: records}}, {})
+        self.addCleanup(fake.close)
+        (fake.root / "data" / "books.json").write_text(
+            json.dumps({"books": {code: {"en": code, "fa": name}}})
+        )
+        return Source(fake.root, code, "fa")
+
+    def test_a_fused_psalm_title_is_peeled(self):
+        source = self.source("PSA", [record(
+            "PSA.23.1.s1", ["PSA.23.1"],
+            "مزمور داود. \\q {{divine_name:خداوند|یهوه}} شبان من است؛ "
+            "\\q هرگز محتاج نخواهم شد.",
+        )], "مزامیر")
+        self.assertEqual(
+            layout(source, 23, source.chapters()[23]),
+            "<p><em>مزمور داود.</em></p>"
+            "<p>خداوند شبان من است؛<br>هرگز محتاج نخواهم شد.</p>",
+        )
+
+    def test_a_title_of_several_sentences_is_peeled_whole(self):
+        source = self.source("PSA", [record(
+            "PSA.109.1.s1", ["PSA.109.1"],
+            "برای رهبر سرایندگان. از داود. مزمور. \\q ای خدایی که تو را می‌ستایم، خاموش ممان.",
+        )], "مزامیر")
+        self.assertEqual(
+            layout(source, 109, source.chapters()[109]),
+            "<p><em>برای رهبر سرایندگان. از داود. مزمور.</em></p>"
+            "<p>ای خدایی که تو را می‌ستایم، خاموش ممان.</p>",
+        )
+
+    def test_a_tune_in_quotation_marks_ends_inside_them(self):
+        source = self.source("PSA", [record(
+            "PSA.58.1.s1", ["PSA.58.1"],
+            "با آهنگ «نابود مکن.» از داود. مکتام. \\q ای خدایان، آیا به‌راستی آنچه را درست است می‌گویید؟",
+        )], "مزامیر")
+        self.assertEqual(
+            layout(source, 58, source.chapters()[58]),
+            "<p><em>با آهنگ «نابود مکن.» از داود. مکتام.</em></p>"
+            "<p>ای خدایان، آیا به‌راستی آنچه را درست است می‌گویید؟</p>",
+        )
+
+    def test_a_first_line_that_is_not_a_title_stays(self):
+        for text in (
+            "از آب‌های ژرف تو را می‌خوانم، ای {{divine_name:خداوند|یهوه}}.",
+            "بر من فیض نما، ای خدا، بر من فیض نما.",
+            "{{divine_name:خداوند|یهوه}} را ستایش کنید!",
+        ):
+            source = self.source("PSA", [record("PSA.147.1.s1", ["PSA.147.1"], text)], "مزامیر")
+            self.assertNotIn("<em>", layout(source, 147, source.chapters()[147]))
+
+    def test_marks_endings_take_their_persian_note(self):
+        source = self.source("MRK", [
+            record("MRK.16.8.s1", ["MRK.16.8"], "زنان ترسیده بودند."),
+            record("MRK.16.8.s2", ["MRK.16.8"], "[پایان کوتاه.]"),
+        ], "مرقس")
+        html = layout(source, 16, source.chapters()[16])
+        self.assertIn("<em>کهن‌ترین نسخه‌های خطی مرقس در 16:8 پایان می‌یابند.", html)
+        self.assertIn("<blockquote><p>[پایان کوتاه.]", html)
+
+
 class JapaneseEditionTests(SimpleTestCase):
     """`--language ja`: OWB-ja's psalm titles, its notes, and no spaces."""
 

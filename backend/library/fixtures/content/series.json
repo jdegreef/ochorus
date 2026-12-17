@@ -2109,6 +2109,19 @@
   "series": [
    "the-bible"
   ],
+  "language": "fa",
+  "title": "کتاب‌مقدس",
+  "description": "کتاب‌های کتاب‌مقدس به ترجمهٔ Open Word Bible، ترجمه‌ای تازه از عبری و یونانی که رایگان به مالکیت عمومی تقدیم شده است، به ترتیبشان از پیدایش تا مکاشفه. هر کتاب مقدمه‌ای دربارهٔ ساختار و معنایش دارد و سخن پایانی دربارهٔ آنچه در ادامه می‌توان خواند.",
+  "created_at": "2026-12-16T00:00:00Z",
+  "updated_at": "2026-12-16T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
   "language": "fr",
   "title": "La Bible",
   "description": "Les livres de la Bible dans l’Open Word Bible, une nouvelle traduction de l’hébreu et du grec offerte librement au domaine public, dans leur ordre, de la Genèse à l’Apocalypse. Chaque livre a une introduction à sa forme et à son sens, et une conclusion sur ce qu’il faut lire ensuite.",
