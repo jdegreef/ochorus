@@ -65700,6 +65700,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/acts-of-the-apostles": {
+			"ground": "22947669a505b827bee58676d060f653b107b06967ae06b74f7a13a6f14ce6f5",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/all-of-grace": {
 			"ground": "89173eba3738c3d2cfa4fa478383fa32965090ff11fb6edef0e5a07bdd045495",
 			"style": "revival",
