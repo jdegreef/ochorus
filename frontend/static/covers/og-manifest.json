@@ -7908,6 +7908,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ar/joel": {
+			"ground": "730f58789e71ac454bab96af3137f64f1e23a49e1b14c42ff9598209df0ea7d1",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/joshua": {
 			"ground": "76ecc2df32e82fde5b2c676feb9e491c8aa1938e29afbe80a8a5fc36a778d6aa",
 			"style": "devotional",
