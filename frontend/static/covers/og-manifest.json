@@ -66675,6 +66675,21 @@
 				479
 			]
 		},
+		"tl/romans": {
+			"ground": "8f03b93ac3c03e62e74998e5b4f82d7e5ee7311faacb576857b997ce0208a9f3",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/rooted-1": {
 			"ground": "74a4915d2f276eb3d35290cfc9df72f2f7ee1a7feeff8ef8e71b2cd9b2bdbfc2",
 			"style": "young",
