@@ -66363,6 +66363,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/ezra": {
+			"ground": "b83118308fdc84df0514f1f216281b97e810eb65846fa01e1f4bd184381ba92d",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/galatians": {
 			"ground": "2cf6564164dc63ddc20966f0bd9bd596f543261eee0f8301e97e188aa46de9c5",
 			"style": "devotional",
