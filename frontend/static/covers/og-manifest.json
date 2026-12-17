@@ -8820,6 +8820,21 @@
 				539
 			]
 		},
+		"ar/ruth": {
+			"ground": "da833b31c6a8333c73da52eff949dc79a39a1444a682feb7d13911bb96474ff7",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/school-of-prayer": {
 			"ground": "c09c258a502696d930eb8585a04a97a64649ad57bafb6d28fb926782084eb011",
 			"style": "devotional",
