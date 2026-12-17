@@ -2239,6 +2239,19 @@
   "series": [
    "the-bible"
   ],
+  "language": "tl",
+  "title": "Ang Bibliya",
+  "description": "Ang mga aklat ng Bibliya sa Open Word Bible, isang bagong salin mula sa Hebreo at Griego na malayang inialay sa pampublikong domain, nakaayos mula Genesis hanggang Pahayag. Bawat aklat ay may panimula tungkol sa balangkas at kahulugan nito, at pangwakas tungkol sa susunod na mababasa.",
+  "created_at": "2026-12-17T00:00:00Z",
+  "updated_at": "2026-12-17T00:00:00Z"
+ }
+},
+{
+ "model": "library.seriestranslation",
+ "fields": {
+  "series": [
+   "the-bible"
+  ],
   "language": "uk",
   "title": "Біблія",
   "description": "Книги Біблії в перекладі Open Word Bible — новому перекладі з єврейської та грецької, вільно переданому в суспільне надбання, — у їхньому порядку від Буття до Об’явлення. Кожна книга має вступ про її будову і зміст та висновок про те, що читати далі.",

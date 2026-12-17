@@ -334,5 +334,26 @@
   "answers_young": "یادداشت‌هایی برای بزرگ‌ترها",
   "answers_teens": "یک راه برای پاسخ دادن",
   "questions_reflect": "پرسش‌هایی برای تأمل"
+ },
+ "tl": {
+  "about": "Tungkol sa aklat na ito",
+  "author_title": "Tungkol sa May-akda",
+  "chapter": "Kabanata {n}",
+  "contents": "Nilalaman",
+  "edition": "Inihanda ang edisyong ito ng Ochorus, isang libreng aklatan ng mga klasikong Kristiyano.",
+  "full_bio": "Basahin ang buong talambuhay sa",
+  "more": "Iba pang libreng klasiko sa",
+  "ochorus_html": "<p class=\"vision\">“Ibigay nang libre sa Iglesia sa buong mundo ang mga dakilang klasiko ng pananampalatayang Kristiyano — sa sarili nilang wika, para sa kaluwalhatian ng Diyos.”</p><p>Ang Ochorus ay isang ministeryong Kristiyano na nakabase sa Victoria, Canada, at Kampala, Uganda. Mula pa noong 2021, muli naming hinahanap ang pinakamahuhusay na aklat Kristiyano mula sa nakaraan, maingat na inihahanda ang mga ito para sa mga mambabasa ngayon, at ibinabahagi ang mga ito — libreng basahin at libreng itago.</p><p>Higit kami sa isang website. Ang mga aklat na inililimbag sa Uganda ay iniaabot mismo sa mga tao sa buong Silangang Aprika — sa mga kumperensiya ng mga pastor, at sa mga iglesia, paaralan at bilangguan kung saan kami inaanyayahang maglingkod.</p><h2>Patuloy na magbasa sa {site}</h2><ul><li>Daan-daang klasiko, sermon at talambuhay — libre, walang patalastas, at hindi kailangan ng account.</li><li>Mga aklat sa maraming wika, mula Ingles at Swahili hanggang Arabe at Hindi.</li><li>Mga plano sa pagbasa, mga highlight at mga tala na sumusunod sa iyo saanmang device.</li><li>Pakinggan itong binabasa nang malakas, o itago ang mga aklat para mabasa offline.</li><li>Mga libreng download tulad ng aklat na ito. Malaya mo itong ibahagi.</li></ul><p class=\"verse\">“Tumanggap kayo nang walang bayad, kaya magbigay kayo nang walang bayad.” <span>Mateo 10:8</span></p>",
+  "ochorus_title": "Tungkol sa Ochorus",
+  "public_domain": "Ang teksto ng aklat na ito ay nasa pampublikong domain. Inihanda ang edisyong ito ng Ochorus, isang libreng aklatan ng mga klasikong Kristiyano.",
+  "published": "Unang inilathala noong {year}.",
+  "read_online": "Basahin online, nang libre, sa",
+  "translation_edition": "Inihanda ang saling ito ng Ochorus, isang libreng aklatan ng mga klasikong Kristiyano.",
+  "translation_rights": "Ang orihinal na teksto ng aklat na ito ay nasa pampublikong domain. Inihanda ang saling ito ng Ochorus, isang libreng aklatan ng mga klasikong Kristiyano.",
+  "questions_young": "Pag-usapan natin ito",
+  "questions_teens": "Mga tanong na pag-iisipan",
+  "answers_young": "Mga tala para sa nakatatanda",
+  "answers_teens": "Isang paraan ng pagsagot",
+  "questions_reflect": "Mga tanong para pagnilayan"
  }
 }

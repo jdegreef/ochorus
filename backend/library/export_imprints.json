@@ -115,6 +115,13 @@
         "html": "<p>النص الكتابي في هذا الكتاب هو Open Word Bible، وهي ترجمة جديدة للكتاب المقدس نُقلت مباشرة من العبرية واليونانية إلى العربية المعاصرة.</p><p>تُرجمت كل جملة منها في ثلاثة مستويات: <em>حرفية</em>، تتبع الأصل عن قرب وتضع كل كلمة تضيفها بين معقوفين؛ و<em>متوازنة</em>، دقيقة وسلسة؛ و<em>ميسّرة</em>، بلغة بسيطة معاصرة توضّح المعنى حيث يفيد ذلك. يطبع هذا الكتاب المستوى المتوازن.</p><p>وراء كل جملة سجلّ يضمّ كلمات الأصل، وترجمة حرفية لها، والترجمات الثلاث، وكل قرار اتخذه المترجمون مع سببه. وحيث تكون القراءة غير مؤكَّدة، يقول السجلّ ذلك.</p><p>هذه طبعة للقراءة: فصول وفقرات، وأرقام الآيات بخط صغير، والشعر سطرًا سطرًا. وكلمة «الرب» تحلّ محلّ اسم الله الشخصي. أما المقدمة والخاتمة فقد كتبتهما Ochorus لهذه الطبعة.</p><p>Open Word Bible مُهداة إلى الملك العام بموجب CC0 1.0. يحقّ لأي شخص أن يقرأها وينسخها ويطبعها ويشاركها بحرية.</p>",
         "more": "اقرأ كل جملة مع تعليلها، في المستويات الثلاثة، على",
         "edition": "أعدّت هذه الطبعة Ochorus، وهي مكتبة مجانية لكلاسيكيات الكتب المسيحية."
+      },
+      "tl": {
+        "title": "Tungkol sa Salin",
+        "name": "Open Word Bible",
+        "html": "<p>Ang Kasulatan sa aklat na ito ay ang Open Word Bible, isang bagong salin ng Bibliya na tuwirang isinalin mula sa Hebreo at Griego tungo sa Tagalog ng kasalukuyan.</p><p>Isinalin ang bawat pangungusap nito sa tatlong antas: <em>Literal</em>, na malapit na sumusunod sa orihinal at naglalagay sa loob ng panaklong ng bawat salitang idinaragdag nito; <em>Balanse</em>, tumpak at natural; at <em>Madaling Basahin</em>, simpleng makabagong wika, na nililinaw ang kahulugan kung saan ito nakatutulong. Ang antas na Balanse ang inililimbag ng aklat na ito.</p><p>Sa likod ng bawat pangungusap ay may talaan ng mga orihinal na salita, isang literal na salin salita sa salita, ang tatlong salin, at bawat pasyang ginawa ng mga tagasalin, kasama ang dahilan nito. Kung saan hindi tiyak ang isang pagbasa, sinasabi iyon ng talaan.</p><p>Ito ay edisyon para sa mambabasa: mga kabanata at talata, na maliit ang pagkakalimbag ng mga bilang ng talata, at tula na nakalimbag nang linya sa linya. Ang “PANGINOON” na nasa malalaking titik ay kumakatawan sa personal na pangalan ng Diyos. Ang panimula at pangwakas ay isinulat para sa edisyong ito ng Ochorus.</p><p>Ang Open Word Bible ay inialay sa pampublikong domain sa ilalim ng CC0 1.0. Maaari itong basahin, kopyahin, ilimbag at ibahagi ninuman, nang malaya.</p>",
+        "more": "Basahin ang bawat pangungusap kasama ang paliwanag nito, sa tatlong antas, sa",
+        "edition": "Inihanda ang edisyong ito ng Ochorus, isang libreng aklatan ng mga klasikong Kristiyano."
       }
     }
   }
