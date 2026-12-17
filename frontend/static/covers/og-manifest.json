@@ -7134,6 +7134,21 @@
 				528
 			]
 		},
+		"ar/gospel-of-luke": {
+			"ground": "dd282081ccc6a43acc604ed96b4d0a5e4379191665a534a5571a50791a83cb31",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/gospel-of-mark": {
 			"ground": "fa9ad86822136560ea8a061ba6e8aff4cd4157ba7d87cdde194a2f3fecf08174",
 			"style": "devotional",
