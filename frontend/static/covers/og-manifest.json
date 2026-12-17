@@ -7134,6 +7134,21 @@
 				528
 			]
 		},
+		"ar/gospel-of-matthew": {
+			"ground": "447dd02320c5c69714efae13385d5d3066eafd1f0a2b75326882afbfeb98234a",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/grace-abounding": {
 			"ground": "f85a8b8983344167b4bf7d08bbd39609b0480aa56cd9276d55a67dc0b33a4492",
 			"style": "press",
