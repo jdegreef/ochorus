@@ -187,5 +187,26 @@
     "note": [
       "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl, psalms.tl): the quotes of Psalm 1:1 and Psalm 150:6 are owb-tl's words. AI-written."
     ]
+  },
+  "easter-the-risen-lord": {
+    "title": "Pasko ng Pagkabuhay: Ang Panginoong Muling Nabuhay",
+    "description": "Walong araw, mula Linggo ng Pagkabuhay hanggang sa sumunod na Linggo, isang kabanata bawat araw tungkol sa muling pagkabuhay sa Open Word Bible: ang libingang walang laman at si Maria sa halamanan, ang daan patungong Emaus, ang Dakilang Utos, ang binatang nakaupo sa libingan, ang almusal sa tabi ng lawa, ang sinabi ni Pablo tungkol sa unang nabuhay mula sa mga patay, ang bautismong umaakay sa bagong buhay, at ang Buháy na nakatayo sa gitna ng mga ilawan. Mga apat na minuto bawat araw.",
+    "note": [
+      "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl): its sources became all published in Tagalog when the last New Testament books (2 Thessalonians to Revelation) shipped in this PR. AI-written."
+    ]
+  },
+  "new-testament-gospels-woven": {
+    "title": "Ang Bagong Tipan sa Isang Taon, Kasama ang mga Ebanghelyo sa Buong Taon",
+    "description": "Ang buong Bagong Tipan sa Open Word Bible, isang kabanata bawat araw, limang araw sa isang linggo: 260 kabanata na pumupuno sa isang taon at nag-iiwan ng mga dulo ng linggo para makahabol. Bawat Ebanghelyo ay nagbubukas ng isang bahagi ng taon at sinusundan ng mga sulat, kaya hindi kailanman napapalayo nang higit sa ilang buwan ang buhay ni Jesus. Mga apat na minuto bawat araw.",
+    "note": [
+      "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl): its sources became all published in Tagalog when the last New Testament books (2 Thessalonians to Revelation) shipped in this PR. AI-written."
+    ]
+  },
+  "new-testament-in-90-days": {
+    "title": "Ang Bagong Tipan sa 90 Araw",
+    "description": "Ang buong Bagong Tipan sa Open Word Bible ayon sa pagkakasunod, mula Mateo hanggang Pahayag: lahat ng 260 kabanata sa loob ng 90 araw. Karamihan ng araw ay dalawa hanggang apat na kabanata, mga sampung minuto, hinati upang magkakasinghaba ang pagbasa bawat araw at manatili sa iisang aklat; may sariling araw ang pinakamaiikling sulat. Mula sa apat na Ebanghelyo, sa mga unang araw ng Iglesia sa Mga Gawa, at sa mga sulat ni Pablo at ng iba pang apostol, hanggang sa bagong langit at bagong lupa.",
+    "note": [
+      "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl): its sources became all published in Tagalog when the last New Testament books (2 Thessalonians to Revelation) shipped in this PR. AI-written."
+    ]
   }
 }
