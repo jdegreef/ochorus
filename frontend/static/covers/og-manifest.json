@@ -66608,6 +66608,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/haggai": {
+			"ground": "82645d330004ad6b78f5c2455324272e3e6ae4d845dc1d90918432fba4b20c0f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/he-holds-my-tomorrows": {
 			"ground": "81b90059cc289e91904c5ea870f194b088d7048ef81d4cd9c1b04934322344ea",
 			"style": "lettered",
