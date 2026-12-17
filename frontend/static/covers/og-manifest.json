@@ -17168,6 +17168,21 @@
 				483
 			]
 		},
+		"fa/esther": {
+			"ground": "4c8b085ac0006986773b96205aab5bce041e9614b6b9566668dddd33f15f3764",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/ever-increasing-faith": {
 			"ground": "d2e5f1ee3e959e9107611ce44f9ee860c22da4ba50d19251926bdf0dddc1677b",
 			"style": "revival",
