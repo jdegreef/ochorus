@@ -9322,6 +9322,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ar/titus": {
+			"ground": "a97a2beb8ac8554c53e3c0cecc664d0873521464cfccab5bcd0d0085454d8b5e",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/true-vine": {
 			"ground": "3c4928c08168a3788b049c374bc094ee377dbbe5068214cccc6a7a1c1f48c94e",
 			"style": "devotional",

@@ -1282,6 +1282,7 @@ EXPORT_PILOT = frozenset({
     ("2-thessalonians", "ar"),
     ("1-timothy", "ar"),
     ("2-timothy", "ar"),
+    ("titus", "ar"),
 })
 
 
