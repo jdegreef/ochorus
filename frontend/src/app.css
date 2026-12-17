@@ -3403,6 +3403,21 @@ nav.appnav .navsearch.navsearch-away {
 	background: var(--gold);
 }
 
+/* A hero title beside a cover on a phone ($lib/titleFit): the host is the
+   title's column, and the title keeps h1 size unless its longest word
+   (--title-word, its estimated width in em) would not fit the column; then
+   it steps down to fit, never below 1.15rem. Past the floor (a 15-letter
+   word on a 320px phone) the heading's own hyphens/overflow-wrap remain. */
+.title-fit-host {
+	container: title-fit / inline-size;
+}
+.title-fit[style*='--title-word'] {
+	font-size: clamp(1.15rem, calc(100cqi / var(--title-word)), var(--fs-h1));
+	/* Sized so its words fit, the title needs no hyphenation: `hyphens: auto`
+	   with balanced wrapping still split a word that fit ("Реформиро-ванный"). */
+	hyphens: manual;
+}
+
 /* Any input, select or textarea in the app. One height, one radius, one edge.
    `.filter-field` is the same thing under its original name — the filter rows
    on the browse pages read better with it, and both names resolve here. */
