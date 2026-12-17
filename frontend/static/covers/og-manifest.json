@@ -17493,6 +17493,21 @@
 				495
 			]
 		},
+		"fa/isaiah": {
+			"ground": "5220e6a586ae588ac8a52f55864e375845a67f9cc02320d3f1646a599bc01a06",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/james": {
 			"ground": "93f554c3565e188650884e8828aa12a9f583417912a8c8d2363a40dd879a5b30",
 			"style": "devotional",
