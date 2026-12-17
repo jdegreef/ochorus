@@ -65622,6 +65622,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/1-corinthians": {
+			"ground": "26a239d50e9fa3dd73cde243175a6251ebba22287503270d49458310d68efb57",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/a-call-to-the-unconverted": {
 			"ground": "85de6f691ffc73835d36077cecbbb174ca99e6037f4ef8cdc2f36b5afa85ff43",
 			"style": "press",
