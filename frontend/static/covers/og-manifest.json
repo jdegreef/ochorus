@@ -8009,6 +8009,21 @@
 				534
 			]
 		},
+		"ar/philippians": {
+			"ground": "230b35c4e4ced4d137f20982071f666d3cd36e07c845f7ebfb3acb32f6266501",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/pilgrims-progress": {
 			"ground": "ce5b50e53f9742e9abf23f47966ca4153c970965666f2fd6877c5c964035d2f1",
 			"style": "press",
