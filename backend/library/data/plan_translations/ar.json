@@ -180,5 +180,26 @@
     "note": [
       "Arabic Bible reading plan (Open Word Bible, build_owb_book --language ar, psalms.ar): the quotes of Psalm 1:1 and Psalm 150:6 are owb-ar's words. AI-drafted."
     ]
+  },
+  "easter-the-risen-lord": {
+    "title": "عيد الفصح: الرب القائم",
+    "description": "ثمانية أيام، من أحد الفصح إلى الأحد الذي يليه، أصحاح كل يوم عن القيامة في Open Word Bible: القبر الفارغ ومريم في البستان، وطريق عمواس، والإرسالية العظمى، والشابّ الجالس في القبر، والفطور على شاطئ البحيرة، وكلام بولس عن أوّل من قام من الأموات، والمعمودية التي تقود إلى حياة جديدة، والحيّ الواقف بين المنائر. نحو أربع دقائق كل يوم.",
+    "note": [
+      "Arabic Bible reading plan (Open Word Bible, build_owb_book --language ar): its sources became all published in Arabic when the last New Testament books (2 Thessalonians to Revelation) shipped in this PR. AI-drafted."
+    ]
+  },
+  "new-testament-gospels-woven": {
+    "title": "العهد الجديد في سنة، والأناجيل على مدار السنة",
+    "description": "العهد الجديد كلّه في Open Word Bible، أصحاح كل يوم، خمسة أيام في الأسبوع: 260 أصحاحًا تملأ سنة وتترك عطلات نهاية الأسبوع للّحاق بما فات. كل إنجيل يفتتح جزءًا من السنة وتتبعه الرسائل، فلا تبتعد حياة يسوع أكثر من بضعة أشهر. نحو أربع دقائق كل يوم.",
+    "note": [
+      "Arabic Bible reading plan (Open Word Bible, build_owb_book --language ar): its sources became all published in Arabic when the last New Testament books (2 Thessalonians to Revelation) shipped in this PR. AI-drafted."
+    ]
+  },
+  "new-testament-in-90-days": {
+    "title": "العهد الجديد في 90 يومًا",
+    "description": "العهد الجديد كلّه في Open Word Bible بالترتيب، من متّى إلى الرؤيا: كل الأصحاحات الـ260 في 90 يومًا. معظم الأيام من أصحاحين إلى أربعة، نحو عشر دقائق، مقسّمة بحيث تتقارب قراءة كل يوم في طولها وتبقى في سفر واحد؛ وأقصر الرسائل لها يومها الخاصّ. من الأناجيل الأربعة، ومن أيام الكنيسة الأولى في سفر الأعمال، ومن رسائل بولس والرسل الآخرين، حتى السماء الجديدة والأرض الجديدة.",
+    "note": [
+      "Arabic Bible reading plan (Open Word Bible, build_owb_book --language ar): its sources became all published in Arabic when the last New Testament books (2 Thessalonians to Revelation) shipped in this PR. AI-drafted."
+    ]
   }
 }
