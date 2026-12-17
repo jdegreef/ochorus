@@ -1265,6 +1265,7 @@ EXPORT_PILOT = frozenset({
     ("malachi", "hi"),
     # The Tagalog Bible: OWB's Tagalog Balanced text (build_owb_book --language tl).
     ("genesis", "tl"),
+    ("psalms", "tl"),
     # The Arabic Bible: OWB's Arabic Balanced text (build_owb_book --language ar).
     ("genesis", "ar"),
     ("psalms", "ar"),
