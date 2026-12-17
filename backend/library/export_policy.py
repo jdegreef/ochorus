@@ -1314,6 +1314,7 @@ EXPORT_PILOT = frozenset({
     ("ecclesiastes", "ar"),
     ("song-of-songs", "ar"),
     ("isaiah", "ar"),
+    ("jeremiah", "ar"),
 })
 
 
