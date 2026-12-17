@@ -8466,6 +8466,21 @@
 				469
 			]
 		},
+		"ar/revelation": {
+			"ground": "2345ee423a8305b7b175dd2f98e35b7da0f8886ee812f07c3263c9cadd0a8905",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/rise-up-men-of-god-2": {
 			"ground": "182cee651d1d891823e4c2dd1c5cc45d60212cced56afe66e4e4a00a88ce0337",
 			"style": "originals",
