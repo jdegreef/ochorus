@@ -67002,6 +67002,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/obadiah": {
+			"ground": "95a8d604c8c27719ec73aa9088cf0c7b05088d2b62affa0b0d464839482221a7",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/on-loving-god": {
 			"ground": "19ec8a276d69c788dcd7958e681be5d9b3d175f3e2c5567d5b3cce299ccef005",
 			"style": "inscriptional",
