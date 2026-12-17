@@ -67134,6 +67134,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/proverbs": {
+			"ground": "4af2e6e594a2e90f360a6e98e078e1a90a6447399916881a39c0e00e268a28d0",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/psalms": {
 			"ground": "0ef261c3e30a659b9aba973aeece9ca6cc38216066f5c9f832dceb2397356c4e",
 			"style": "devotional",
