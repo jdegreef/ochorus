@@ -66011,6 +66011,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/ephesians": {
+			"ground": "df2ccf7ed1b09234ff5f38f28c4bd9b8a46bed5adb7704855ab674d220b0176c",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/epistles-of-ignatius": {
 			"ground": "6668f605befcb0117c43e9cf7c39b37078259118cc557a200d821d1be0e47d4e",
 			"style": "inscriptional",
