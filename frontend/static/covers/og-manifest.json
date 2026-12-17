@@ -6537,6 +6537,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ar/1-samuel": {
+			"ground": "f0a9e43b2b6b17205b210473d84947d4abfccb465ec1d7ca4817c44703732010",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/1-thessalonians": {
 			"ground": "126de8d6b99dca268eed3ec5de5d658e91a3c11f8d5c3427de577fcb3d619af4",
 			"style": "devotional",
