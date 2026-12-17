@@ -6522,6 +6522,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"ar/1-kings": {
+			"ground": "f7ba2eb0f80c9dbf0593d0512d9223b06493c7d720abdf6a464045aad9cf543c",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/1-peter": {
 			"ground": "f8c51cf74eb9be885fcfe486889bbff72c67e8963f9c114d9f9cb755661d4b8f",
 			"style": "devotional",
