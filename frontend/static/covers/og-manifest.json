@@ -67115,6 +67115,21 @@
 				534
 			]
 		},
+		"tl/ruth": {
+			"ground": "a98e30ec764c3773c2e445b66b2ef59d084092561fa06680d5a523123b21b971",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/school-of-prayer": {
 			"ground": "7ec1d8776332a37c09cd7c298218535556904e03c004cd4c39602613c8d69117",
 			"style": "devotional",
