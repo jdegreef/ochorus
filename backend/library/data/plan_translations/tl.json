@@ -215,5 +215,33 @@
     "note": [
       "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl, proverbs.tl): the quotes of Proverbs 1:7 and 31:25 are owb-tl's words. AI-drafted."
     ]
+  },
+  "advent-in-scripture": {
+    "title": "Adbiyento sa Kasulatan",
+    "description": "Dalawampu’t limang araw mula Disyembre 1 hanggang sa araw ng Pasko, isang kabanata bawat araw sa Open Word Bible. Nauuna ang mga pangako: ang ahas na dudurugin ang ulo, ang pagpapala kay Abraham, ang bituing lilitaw mula kay Jacob, ang walang hanggang trono ni David, ang sanggol, ang lingkod at ang liwanag sa Isaias, kasama ang Sanga ni Jeremias, ang Betlehem ni Mikas at ang sugo ni Malakias. Pagkatapos ay ang Salitang naging tao, si Gabriel at si Maria, ang panaginip ni Jose, ang kapanganakan sa bisperas ng Pasko, at ang mga pantas sa araw ng Pasko. Mga tatlong minuto bawat araw.",
+    "note": [
+      "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl, malachi.tl, 2026-12-17). No Scripture quoted. AI-written."
+    ]
+  },
+  "bible-in-a-year": {
+    "title": "Ang Bibliya sa Isang Taon",
+    "description": "Ang buong Bibliya sa Open Word Bible, mula Genesis hanggang Pahayag nang sunud-sunod: lahat ng 1,189 na kabanata sa loob ng 365 araw. Karamihan sa mga araw ay may dalawa hanggang apat na kabanata, mga sampung minuto, na hinati upang halos magkasinghaba ang mga araw at walang araw na lumalampas sa iisang aklat; magkakasamang dumarating ang Mga Awit, at may sariling araw ang bawat isa sa pinakamaiikling sulat. Sa kautusan at kasaysayan, sa mga makata at mga propeta, sa mga Ebanghelyo, sa mga sulat, at sa bagong paglikha.",
+    "note": [
+      "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl, malachi.tl, 2026-12-17). No Scripture quoted. AI-written."
+    ]
+  },
+  "lent-the-road-to-the-cross": {
+    "title": "Kuwaresma: Ang Daan Patungo sa Krus",
+    "description": "Apatnapung pagbasa para sa apatnapung araw ng Kuwaresma sa Open Word Bible. Magsimula sa Miyerkoles ng Abo at magbasa mula Lunes hanggang Sabado, at magpahinga tuwing Linggo, kaya tumatapat ang Biyernes Santo at Sabado de Gloria sa kanilang mga kabanata. Mula sa panawagang manumbalik nang buong puso, sa kordero, sa Paskuwa at sa nagdurusang lingkod, hanggang kay Jesus na itinuon ang Kaniyang mukha sa Jerusalem; ang pasyon sa Mateo, Marcos at Lucas; ang natupad ng krus, sa Mga Hebreo, Mga Taga-Roma, Mga Taga-Filipos at sa sulat ni Pedro; at ang Semana Santa araw-araw sa Juan. Mga limang minuto bawat araw.",
+    "note": [
+      "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl, malachi.tl, 2026-12-17). No Scripture quoted. AI-written."
+    ]
+  },
+  "the-story-of-the-bible": {
+    "title": "Ang Kuwento ng Bibliya",
+    "description": "Dalawang buwan sa iisang kuwentong isinasalaysay ng buong Bibliya, isang kabanata bawat araw sa Open Word Bible: ang paglikha at ang pagkahulog, ang pangako kay Abraham, ang Paskuwa at ang dagat, ang kautusan at ang lupain, si David at ang pangako ng isang hari, ang mga propeta, ang pagkatapon at ang pagbabalik; pagkatapos ay si Jesus na isinilang, nagtuturo, ipinako sa krus at muling nabuhay, ang Espiritung ibinuhos sa iglesia, at ang bagong paglikha kung saan naninirahan ang Diyos kasama ng Kaniyang bayan. Animnapung pangunahing kabanata, bawat isa ay mga apat na minuto.",
+    "note": [
+      "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl, malachi.tl, 2026-12-17). No Scripture quoted. AI-written."
+    ]
   }
 }
