@@ -66936,6 +66936,21 @@
 				482
 			]
 		},
+		"tl/micah": {
+			"ground": "8c14da16e3bfc7321284f857a623e60a9e13347e33136bd6fde1b6fb8415e5f8",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/mortification-of-sin": {
 			"ground": "20398bc0e1c72e1563cb308beef597d6e976c59994d2d58c5d4beaba53546cb9",
 			"style": "press",
