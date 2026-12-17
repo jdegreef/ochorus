@@ -6970,6 +6970,21 @@
 				496
 			]
 		},
+		"ar/amos": {
+			"ground": "08e5805cb1bd2c879e030ba755de2689bcc37f899716e29a7aad04ece23448d0",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/answers-to-prayer": {
 			"ground": "c65fc52992942e10d76a5c786c8712f6e75d94558c2fa3c061a08990e30e4f08",
 			"style": "revival",
