@@ -104,7 +104,8 @@
 		authorNodeId,
 		toQa,
 		chapterHreflang,
-		MODERN_EDITIONS_INDEXED
+		MODERN_EDITIONS_INDEXED,
+		BIBLE_CHAPTERS_INDEXED
 	} from '$lib/seo';
 	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH, coverVariants, isArtCover, landscapeUrl, shareImage } from '$lib/coverArt';
 	import { baseEdition, bookChapterPath, modernChapterPath } from '$lib/reading-schema';
@@ -192,8 +193,11 @@
 	const canonical = $derived(
 		edition === 'modern' ? absUrl(modernChapterPath(slug, chapter.order)) : seo.canonical
 	);
+	// A Bible chapter is out of the index (and the sitemap) while $lib/seo's
+	// BIBLE_CHAPTERS_INDEXED is off: noindex, and so no hreflang either.
+	const bibleNoindex = $derived(edition === null && isBibleChapter(chapter) && !BIBLE_CHAPTERS_INDEXED);
 	const headHreflang = $derived(
-		edition || shownElsewhere
+		edition || shownElsewhere || bibleNoindex
 			? null
 			: chapterHreflang(`${bookChapterPath(slug, chapter.order, false)}/`, chapter.indexed_languages ?? [], language)
 	);
@@ -2075,7 +2079,7 @@
 <!-- A Modern English edition is AI-rewritten text: kept out of the index as well
      as the sitemap while $lib/sitemap's MODERN_EDITIONS_INDEXED is off. -->
 <svelte:head>
-	{#if edition === 'modern' && !MODERN_EDITIONS_INDEXED}
+	{#if (edition === 'modern' && !MODERN_EDITIONS_INDEXED) || bibleNoindex}
 		<meta name="robots" content="noindex" />
 	{/if}
 	<!-- The payload minus its body, for the hydration load: the body is read back

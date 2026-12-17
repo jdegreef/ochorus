@@ -58,7 +58,7 @@ import { locales } from '$lib/paraglide/runtime';
 import { ADVERTISED_LOCALES, UNADVERTISED_LOCALES } from '$lib/advertised-locales';
 import { ERAS, eraOf } from '$lib/eras';
 import { shareImage } from '$lib/coverArt';
-import { absUrl, hreflangTag, MODERN_EDITIONS_INDEXED } from '$lib/seo';
+import { absUrl, BIBLE_CHAPTERS_INDEXED, hreflangTag, MODERN_EDITIONS_INDEXED } from '$lib/seo';
 import { xmlEscape } from '$lib/xml';
 import { ORIGINALS_PATH, ORIGINALS_SLUG, hasBylinePage } from '$lib/originals';
 import { BIBLE_PATH, BIBLE_SERIES, BIBLE_STORY_PATH, bibleIn, isBibleBook } from '$lib/bible';
@@ -270,6 +270,8 @@ export interface SitemapData {
  * twice. Every advertised language whose Bible has shipped, reviewed or not:
  * past the introduction the text is the Open Word Bible's own translation, not
  * an AI rendering of ours (see the `byBibleChapter` loop in build()).
+ * PAUSED since 2026-12-17 behind `BIBLE_CHAPTERS_INDEXED` ($lib/seo): ~20k
+ * chapters were most of the sitemap when Google demoted the whole site.
  *
  * The remaining order is DELIBERATELY not the reader-facing nav order
  * (`$lib/contentNav`). It answers a crawl/coverage question, not "what order
@@ -278,7 +280,8 @@ export interface SitemapData {
 export const sections = (): string[] => [
 	...localeChildren('books'),
 	'chapters',
-	...localeChildren('bible'),
+	// Off while `BIBLE_CHAPTERS_INDEXED` is (see $lib/seo): the chapters also say noindex.
+	...(BIBLE_CHAPTERS_INDEXED ? localeChildren('bible') : []),
 	'modern',
 	'guides',
 	...localeChildren('sermons'),
