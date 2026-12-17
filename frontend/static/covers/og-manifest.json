@@ -7183,6 +7183,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ar/daniel": {
+			"ground": "31598b75c32f2499278bf0eb5a385ff707aa344ebd6a1b48856e1cc33a7e76d6",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/daughters-of-the-king-1": {
 			"ground": "7ae4eeb1a45835ffcd65a376a90e2f1d6e8a6d017964a7dcc9982c88645ab7bb",
 			"style": "young",
