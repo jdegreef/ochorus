@@ -16480,6 +16480,51 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/1-corinthians": {
+			"ground": "0f12debef2f715bf1eeb77bbdbf3736e1a43732d75cd7c56066d6216bf8a6399",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"fa/1-thessalonians": {
+			"ground": "beceb09a4676c8d67d9c1bcb659e6df17f806f43d4c1c0b2af1fcf79a00982ba",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"fa/2-corinthians": {
+			"ground": "05ed5335ec28e8ffdde8854a567aa9a31de92f0d420918519daef2cec7948648",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/a-call-to-the-unconverted": {
 			"ground": "c14a2d6e958818055fb75120ef321cab1ade89c56f77af39498bbc80de440169",
 			"style": "press",
@@ -16557,6 +16602,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"fa/acts-of-the-apostles": {
+			"ground": "b6b436563901c3d79c7b92237ab333ba2d15e7a91f922773c2a3f50f8208f47a",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"fa/all-of-grace": {
 			"ground": "1534990e7c5ff77645e23e5b0bb30f855a8aee81adcf2f4559a59302b999624e",
@@ -16790,6 +16850,21 @@
 				463
 			]
 		},
+		"fa/colossians": {
+			"ground": "3aac1d4de56be3fd03ef59b1706aecc54b5e6edcb56dfe7b6ba7952a3c623acd",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/confessions": {
 			"ground": "644c81646c0525d0952c3a7e29a25c88a21216b1384308e20895a157b001dc96",
 			"style": "inscriptional",
@@ -16819,6 +16894,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"fa/ephesians": {
+			"ground": "3531a4dc7ccde4b60c36d4565e48d9f6877d3b07f0137a30d6e421e169421eac",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"fa/epistles-of-ignatius": {
 			"ground": "e382c6fe6e9712396ccad0b084686c9830cfc843304d628f110460862c919c96",
@@ -16882,6 +16972,21 @@
 				173,
 				406
 			]
+		},
+		"fa/galatians": {
+			"ground": "102616085b7b7ba94540b40f8074fd806314d73c41ecf9f3089d46ec4fe8cc96",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"fa/genesis": {
 			"ground": "264f1491cf2663c3f26b46ed45958687b96f64f5bd7711a1710576e92984921f",
@@ -17309,6 +17414,21 @@
 				528
 			]
 		},
+		"fa/philippians": {
+			"ground": "4d27739512fea02663d8f1c38ff3499163c475e4cc3342dbc228e98c9e2e7d2b",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/pilgrims-progress": {
 			"ground": "2316b61afb1d84e812a451f015d14f093d5004171c168418258c0ce714883c49",
 			"style": "press",
@@ -17495,6 +17615,21 @@
 				173,
 				457
 			]
+		},
+		"fa/romans": {
+			"ground": "11bf5b7f323c6b95f243cfe300a5661ef5754e49f832111a7ba17a65bdb58d53",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"fa/rooted-1": {
 			"ground": "c62572e06588b4d59bafbc7a869b25127f113577f4ff2fee601cb752a6073549",
