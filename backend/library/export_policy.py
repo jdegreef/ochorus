@@ -1296,6 +1296,7 @@ EXPORT_PILOT = frozenset({
     ("exodus", "tl"),
     ("leviticus", "tl"),
     ("numbers", "tl"),
+    ("deuteronomy", "tl"),
     # The Arabic Bible: OWB's Arabic Balanced text (build_owb_book --language ar).
     ("genesis", "ar"),
     ("psalms", "ar"),
