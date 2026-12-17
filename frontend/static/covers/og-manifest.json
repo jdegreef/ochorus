@@ -66527,6 +66527,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/joshua": {
+			"ground": "154d23eae1327c2156b8541ccc3987be6bcc094dab26d56249cfa886b3b62e8e",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/jude": {
 			"ground": "282b62d4cd296d1c0f3c041e258cccaa853b9c37d09235c70614c8e56a2491f4",
 			"style": "devotional",
