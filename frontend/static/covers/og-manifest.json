@@ -8211,6 +8211,21 @@
 				463
 			]
 		},
+		"ar/romans": {
+			"ground": "82bd85944330f36e47fe0fe85b31c2613fad2573313389c6e3e53b9cd1990a66",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/rooted-1": {
 			"ground": "6cbffc5d4be1ed3ad120324c14492590365b95c7b8fec72b052ff4caea205e2b",
 			"style": "young",
