@@ -1318,6 +1318,7 @@ EXPORT_PILOT = frozenset({
     ("lamentations", "tl"),
     ("ezekiel", "tl"),
     ("daniel", "tl"),
+    ("hosea", "tl"),
     # The Arabic Bible: OWB's Arabic Balanced text (build_owb_book --language ar).
     ("genesis", "ar"),
     ("psalms", "ar"),
