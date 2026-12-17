@@ -66266,6 +66266,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/ecclesiastes": {
+			"ground": "4096a5913a95e784798a907942752dd0e4b4e3661722e18eb35200d0f3352086",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/ephesians": {
 			"ground": "df2ccf7ed1b09234ff5f38f28c4bd9b8a46bed5adb7704855ab674d220b0176c",
 			"style": "devotional",
