@@ -17493,6 +17493,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/job": {
+			"ground": "995d054446709735ca60203f062fe3db9049fd77a7d269ec4a8d0792200b6a43",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/joshua": {
 			"ground": "3d50cbc664ce57325a78cc6ac90808265d0438ee5fdc04787d885821b0029bb3",
 			"style": "devotional",
