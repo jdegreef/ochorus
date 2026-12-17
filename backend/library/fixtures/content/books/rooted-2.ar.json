@@ -26,7 +26,7 @@
    },
    {
     "question": "ما ترجمة الكتاب المقدس المستخدمة فيه؟",
-    "answer": "الاقتباسات الكتابية في هذه الطبعة العربية مأخوذة من ترجمة فان دايك، وهي ترجمة من الملك العام."
+    "answer": "الاقتباسات الكتابية في هذه الطبعة العربية مأخوذة من الكتاب المقدّس المفتوح (Open Word Bible)، وهو ترجمة متاحة للجميع في الملك العام."
    },
    {
     "question": "كيف يتناول الكتاب موضوع الصلب؟",
@@ -40,7 +40,7 @@
   "publication_year": 2026,
   "source_type": "ai_translation",
   "source_url": "",
-  "attribution": "An Ochorus Original, written for young readers. الاقتباسات الكتابية في هذه الطبعة العربية مأخوذة من ترجمة فان دايك.",
+  "attribution": "An Ochorus Original, written for young readers. الاقتباسات الكتابية في هذه الطبعة العربية مأخوذة من الكتاب المقدّس المفتوح (Open Word Bible).",
   "cover_url": "/covers/art/rooted-2.jpg",
   "pdf_url": "",
   "cover_color": "#7a4a2a",
