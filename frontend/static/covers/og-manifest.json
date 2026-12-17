@@ -17628,6 +17628,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"fa/jonah": {
+			"ground": "7ae6cd31050141ab47309b5e108308166c4cd0102d4e5039ec99a368d7e5e89f",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/joshua": {
 			"ground": "3d50cbc664ce57325a78cc6ac90808265d0438ee5fdc04787d885821b0029bb3",
 			"style": "devotional",
