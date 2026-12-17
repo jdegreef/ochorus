@@ -769,6 +769,45 @@ LANGUAGES = {
         ),
         defaults={"deity_pronoun": 1},
     ),
+    # OWB-tl's i18n carries no note on disputed passages, so these are
+    # Ochorus's Tagalog of the English notes, with the book left to {book}.
+    # OWB-tl capitalises God's pronouns (Siya, Mo, Iyo): the second option, as
+    # the bundled popover text (`scripts/build_owb_bible.py --language tl`) is built.
+    "tl": Language(
+        introduction="Panimula",
+        conclusion="Pangwakas",
+        attribution=(
+            "Kasulatan mula sa Open Word Bible ({site}), Tagalog, antas na Balanse, "
+            "commit {commit}: inialay sa pampublikong domain sa ilalim ng CC0 1.0. "
+            "Ang panimula at pangwakas ay isinulat ng Ochorus."
+        ),
+        disputed_note=(
+            "Wala sa pinakamatatandang manuskrito ng {book} ang {ref}. Inililimbag ito "
+            "ng karamihan ng mga Bibliya, gaya rito, nang nakahiwalay at nasa loob ng panaklong."
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "Nagtatapos sa 16:8 ang pinakamatatandang manuskrito ng Marcos. Idinagdag "
+            "lamang sa kalaunan ang dalawang pangwakas na kasunod nito, isang maikli at "
+            "ang mas mahaba sa 16:9–20. Inililimbag ang mga ito ng karamihan ng mga "
+            "Bibliya, gaya rito, nang nakahiwalay at nasa loob ng panaklong."
+        )},
+        # "Para sa punong mang-aawit.", "Awit ni David.", "Ng mga anak ni Kora.",
+        # "Isang awit ng pag-akyat.", "Sa gitit.", "Sa saliw ng mga instrumentong
+        # may kuwerdas.", "Sa himig na "Huwag Mong Wasakin."": one sentence each.
+        # "Sa" takes only a tune or instrument word, so a first line such as
+        # Psalm 137's "Sa tabi ng mga ilog ng Babilonia" stays in the psalm, and
+        # "Ni", "Ng", "Kay" take only a psalmist (or "lingkod").
+        psalm_title=re.compile(
+            r"(?:(?:Para (?:sa (?:punong mang-aawit|direktor ng musika|mga plauta|pag-aalaala)|kay Jedutun)"
+            r"|Ayon kay Jedutun|Upang (?:ipaalaala|ituro)"
+            r"|Sa (?:saliw ng )?(?:mga )?instrumentong may kuwerdas[^.!?\n]*"
+            r"|Sa (?:gitit|Mut-laben|sheminit|Jedutun|shoshanim|alamot|yonat|mahalat|shushan|Ayelet)[^.!?\n]*"
+            r"|(?:Isang )?(?:[Aa]wit|[Ss]almo|Maskil|Miktam|Shigaion|[Pp]analangin)\b[^.!?\n]*"
+            r"|(?:Ni|Ng|Kay) (?:David|Solomon|Asaf|Moises|Heman|Etan|mga anak ni Kora|lingkod)\b[^.!?\n]*)\.[ \n]*"
+            r"|Sa himig na [\"“][^\"”]*[\"”][ \n]*)"
+        ),
+        defaults={"deity_pronoun": 1},
+    ),
 }
 
 
@@ -1167,6 +1206,14 @@ class Command(BaseCommand):
         # "Psalm 23", not "Psalms 23": a chapter of the book can have its own label.
         label = meta.get("chapter_label", source.name)
         summaries = source.chapter_summaries()
+        # An edition may shorten one of OWB's summaries (`"summaries": {"12": …}`
+        # in its book.json): a wordier language can run past the reader's
+        # 420-character card (tests_book_extras), and OWB's own text is kept
+        # everywhere else.
+        for chapter, summary in meta.get("summaries", {}).items():
+            if int(chapter) not in summaries:
+                raise CommandError(f"{code} {lang}: no OWB summary for chapter {chapter} to replace")
+            summaries[int(chapter)] = summary
         bodies += [
             (
                 f"{label} {chapter}",

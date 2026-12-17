@@ -601,6 +601,73 @@ class ArabicEditionTests(SimpleTestCase):
         self.assertIn("<blockquote><p>[الخاتمة القصيرة.]", html)
 
 
+class TagalogEditionTests(SimpleTestCase):
+    """`--language tl`: OWB-tl's psalm titles and Ochorus's Tagalog notes."""
+
+    def source(self, code: str, records: list[dict], name: str) -> Source:
+        for r in records:
+            r["renderings"]["tl"] = {"B": r["renderings"].pop("en")["B"]}
+        chapter = records[0]["refs"][0].split(".")[1]
+        fake = FakeCheckout({code: {chapter: records}}, {})
+        self.addCleanup(fake.close)
+        (fake.root / "data" / "books.json").write_text(
+            json.dumps({"books": {code: {"en": code, "tl": name}}})
+        )
+        return Source(fake.root, code, "tl")
+
+    def test_a_fused_psalm_title_is_peeled(self):
+        source = self.source("PSA", [record(
+            "PSA.23.1.s1", ["PSA.23.1"],
+            "Awit ni David. \\q {{divine_name:Ang PANGINOON|Si Yahweh}} ay aking pastol; "
+            "\\q hindi ako kailanman mangangailangan.",
+        )], "Mga Awit")
+        self.assertEqual(
+            layout(source, 23, source.chapters()[23]),
+            "<p><em>Awit ni David.</em></p>"
+            "<p>Ang PANGINOON ay aking pastol;<br>hindi ako kailanman mangangailangan.</p>",
+        )
+
+    def test_a_title_of_several_sentences_is_peeled_whole(self):
+        source = self.source("PSA", [record(
+            "PSA.109.1.s1", ["PSA.109.1"],
+            "Para sa direktor ng musika. Kay David. Isang salmo. "
+            "\\q O Diyos na aking pinupuri, huwag Kang manatiling tahimik.",
+        )], "Mga Awit")
+        self.assertEqual(
+            layout(source, 109, source.chapters()[109]),
+            "<p><em>Para sa direktor ng musika. Kay David. Isang salmo.</em></p>"
+            "<p>O Diyos na aking pinupuri, huwag Kang manatiling tahimik.</p>",
+        )
+
+    def test_a_tune_in_quotation_marks_is_part_of_the_title(self):
+        source = self.source("PSA", [record(
+            "PSA.58.1.s1", ["PSA.58.1"],
+            'Para sa punong mang-aawit. Sa himig na "Huwag Mong Wasakin." Ni David. '
+            "Isang Miktam. \\q Talaga bang nagsasalita kayo nang makatarungan?",
+        )], "Mga Awit")
+        html = layout(source, 58, source.chapters()[58])
+        self.assertTrue(html.startswith("<p><em>Para sa punong mang-aawit. Sa himig na "), html)
+        self.assertIn("Ni David. Isang Miktam.</em></p><p>Talaga bang", html)
+
+    def test_a_first_line_that_is_not_a_title_stays(self):
+        for text in (
+            "Sa tabi ng mga ilog ng Babilonia, doon kami naupo;",
+            "Purihin {{divine_name:ang PANGINOON|si Yah}}!",
+            "Napakapalad ng taong hindi sumusunod sa payo ng masasama.",
+        ):
+            source = self.source("PSA", [record("PSA.137.1.s1", ["PSA.137.1"], text)], "Mga Awit")
+            self.assertNotIn("<em>", layout(source, 137, source.chapters()[137]))
+
+    def test_marks_endings_take_their_tagalog_note(self):
+        source = self.source("MRK", [
+            record("MRK.16.8.s1", ["MRK.16.8"], "Natakot ang mga babae."),
+            record("MRK.16.8.s2", ["MRK.16.8"], "[Ang maikling pangwakas.]"),
+        ], "Marcos")
+        html = layout(source, 16, source.chapters()[16])
+        self.assertIn("<em>Nagtatapos sa 16:8 ang pinakamatatandang manuskrito ng Marcos.", html)
+        self.assertIn("<blockquote><p>[Ang maikling pangwakas.]", html)
+
+
 class JapaneseEditionTests(SimpleTestCase):
     """`--language ja`: OWB-ja's psalm titles, its notes, and no spaces."""
 
