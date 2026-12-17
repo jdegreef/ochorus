@@ -1313,6 +1313,23 @@ EXPORT_PILOT = frozenset({
     ("proverbs", "ar"),
     ("ecclesiastes", "ar"),
     ("song-of-songs", "ar"),
+    ("isaiah", "ar"),
+    ("jeremiah", "ar"),
+    ("lamentations", "ar"),
+    ("ezekiel", "ar"),
+    ("daniel", "ar"),
+    ("hosea", "ar"),
+    ("joel", "ar"),
+    ("amos", "ar"),
+    ("obadiah", "ar"),
+    ("jonah", "ar"),
+    ("micah", "ar"),
+    ("nahum", "ar"),
+    ("habakkuk", "ar"),
+    ("zephaniah", "ar"),
+    ("haggai", "ar"),
+    ("zechariah", "ar"),
+    ("malachi", "ar"),
 })
 
 

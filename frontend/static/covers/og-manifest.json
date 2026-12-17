@@ -6970,6 +6970,21 @@
 				496
 			]
 		},
+		"ar/amos": {
+			"ground": "08e5805cb1bd2c879e030ba755de2689bcc37f899716e29a7aad04ece23448d0",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/answers-to-prayer": {
 			"ground": "c65fc52992942e10d76a5c786c8712f6e75d94558c2fa3c061a08990e30e4f08",
 			"style": "revival",
@@ -7183,6 +7198,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ar/daniel": {
+			"ground": "31598b75c32f2499278bf0eb5a385ff707aa344ebd6a1b48856e1cc33a7e76d6",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/daughters-of-the-king-1": {
 			"ground": "7ae4eeb1a45835ffcd65a376a90e2f1d6e8a6d017964a7dcc9982c88645ab7bb",
 			"style": "young",
@@ -7339,6 +7369,21 @@
 		},
 		"ar/exodus": {
 			"ground": "8424dec4412feb9beabc21adab426e7c631e5c156b8a43587267524543445d2e",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ar/ezekiel": {
+			"ground": "a807a6236a8496b9b8447cf92fd8822c138fa54a7b4103e08ef284bd0fd1a868",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
@@ -7632,6 +7677,36 @@
 				493
 			]
 		},
+		"ar/habakkuk": {
+			"ground": "af255f3a2750a43410cf916f3dcad9290728cf209c41911df75aa9e62b27a418",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ar/haggai": {
+			"ground": "4c14bbef8f0ea837a14ebd5fd3e7d7d180ed95b1abd31c0ebc798d95de0a6505",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/he-holds-my-tomorrows": {
 			"ground": "835c9abb8ae15fc9b6656e66563d5c5eacd1f195d742284b3a6ada701ec344f0",
 			"style": "lettered",
@@ -7698,6 +7773,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ar/hosea": {
+			"ground": "ef7959d3a735748a23ae520ee233d1e2c03327f8dfdaddf93906ea7be500a9fb",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/how-to-bring-men-to-christ": {
 			"ground": "9508be583627a2885cf605121c5058565e23e31bc90a106235470861a483ce49",
 			"style": "revival",
@@ -7758,8 +7848,38 @@
 				501
 			]
 		},
+		"ar/isaiah": {
+			"ground": "59f9ed421efe541c70569d223d018eb02af3d77befe202f0d38ad2e2d9a1c32d",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/james": {
 			"ground": "d98eb54ea63cdb962629d75c30874d1ef3dbec752aa3286b68c5158540cf5f1d",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ar/jeremiah": {
+			"ground": "9363373a540cf5323017c1fa8f74452d1d3885e5560890ba946199af53d9fdd9",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
@@ -7820,6 +7940,36 @@
 		},
 		"ar/job": {
 			"ground": "c97862070159fd09b80d080999159c5a3536d2ed63700ff6e035eab45e81cbf0",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ar/joel": {
+			"ground": "730f58789e71ac454bab96af3137f64f1e23a49e1b14c42ff9598209df0ea7d1",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ar/jonah": {
+			"ground": "6ed369351f307abcf6ac1a970bcd493ae1c58dd2c0dc489d595f6bd524a62c53",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
@@ -8055,6 +8205,21 @@
 				347
 			]
 		},
+		"ar/lamentations": {
+			"ground": "5e5037af2ec81c72266bc3234528fe954d696d1253871b4efc68efe9bd00c57f",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/leviticus": {
 			"ground": "56f320e09106ccf9570872518d4b3ebe0801bfa2889d61ff73183aa4e97a412d",
 			"style": "devotional",
@@ -8133,6 +8298,21 @@
 				323,
 				484
 			]
+		},
+		"ar/malachi": {
+			"ground": "40911288ae2c3b1cc71e7f4352a74da6bfdf9b2552d03b7ebacaa33c5fc455fa",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ar/men-and-women-who-gave-everything-2": {
 			"ground": "c3a85a55a1b0a7e1b184a7026f56277e6135c1fb8b84f239140dd9da7cd82e2f",
@@ -8255,6 +8435,21 @@
 				463
 			]
 		},
+		"ar/micah": {
+			"ground": "c9aa86edfe05b81af69a7967632eb7b2b1a559cd735edf3197817194e980875d",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/ministry-of-intercession": {
 			"ground": "b1c4af8c23a06099092ebce5d163d531b7cd9a4083d8bb51557440dc9d9c3491",
 			"style": "devotional",
@@ -8303,6 +8498,21 @@
 				517
 			]
 		},
+		"ar/nahum": {
+			"ground": "4da4e9482ab7ef2417ef841ba46dc73df709e35ed5f0265a65ffb532e7c49faf",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/necessity-of-prayer": {
 			"ground": "4929d10f6b7fdb867e334296311b83e4c61cb2ba1c08ab6c365ab97168a00c66",
 			"style": "devotional",
@@ -8335,6 +8545,21 @@
 		},
 		"ar/numbers": {
 			"ground": "b00de171a5fb811a98c07dc4fbbeef782082ef8ad59ed66109543e76b3c86cf7",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ar/obadiah": {
+			"ground": "ec9223dc2b8585e46cdfdd4437fbd17065b706e5541f7707184cec886ded7b4f",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
@@ -9927,6 +10152,36 @@
 				332,
 				463
 			]
+		},
+		"ar/zechariah": {
+			"ground": "d27d4e6a8b09949c8acd5091d3b1d7b73a911a6e7945b0b1b763da132da4956c",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ar/zephaniah": {
+			"ground": "fc57708a452cc8ac5188801e67ed4c2481a9a94b589ae4b96972f0c76731771f",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"around-the-wicket-gate": {
 			"ground": "1711699f1128891de30e5ec7bcc7841e3af5edc7f1e31d0e155435d26ceee6f0",
