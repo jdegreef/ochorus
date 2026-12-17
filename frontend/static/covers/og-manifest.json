@@ -6604,6 +6604,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ar/acts-of-the-apostles": {
+			"ground": "f951fb41f44de094b9167f0297e0f0dcf91d33a325905405c9877ccfdff2edc5",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/after-his-heart": {
 			"ground": "5e07b30704ff72c0c5281426d8688e835aad4c1b4d17b460a57824aec643836d",
 			"style": "originals",
