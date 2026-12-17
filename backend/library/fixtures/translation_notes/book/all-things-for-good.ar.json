@@ -1,61 +1,1834 @@
 {
-  "kind": "book",
-  "slug": "all-things-for-good",
-  "language": "ar",
-  "job_issue": null,
-  "pull_request": null,
-  "references": [
-    {
-      "reference": "Romans 8:28",
-      "status": "self_rendered"
-    },
-    {
-      "reference": "Jeremiah 24:5",
-      "status": "self_rendered"
-    },
-    {
-      "reference": "Romans 7:25",
-      "status": "self_rendered"
-    },
-    {
-      "reference": "Genesis 50:20",
-      "status": "self_rendered"
-    },
-    {
-      "reference": "Philippians 1:12",
-      "status": "self_rendered"
-    },
-    {
-      "reference": "Hebrews 12:6",
-      "status": "self_rendered"
-    },
-    {
-      "reference": "James 1:2-4",
-      "status": "self_rendered"
-    },
-    {
-      "reference": "2 Corinthians 4:17",
-      "status": "self_rendered"
-    },
-    {
-      "reference": "Psalm 119:71",
-      "status": "self_rendered"
-    },
-    {
-      "reference": "Job 23:10",
-      "status": "self_rendered"
-    },
-    {
-      "reference": "1 Peter 1:7",
-      "status": "self_rendered"
-    },
-    {
-      "reference": "Matthew 13:38-42",
-      "status": "self_rendered"
-    },
-    {
-      "reference": "Romans 8:29",
-      "status": "self_rendered"
-    }
-  ]
+ "kind": "book",
+ "slug": "all-things-for-good",
+ "language": "ar",
+ "job_issue": null,
+ "note": "Re-quoted 2026-12-17 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are fragments, adaptations, or wording the author argues from that OWB lacks.",
+ "references": [
+  {
+   "reference": "1 Corinthians 13:12",
+   "status": "mined",
+   "chapter": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 3:18",
+   "status": "mined",
+   "chapter": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 John 3:14",
+   "status": "mined",
+   "chapter": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 5:1",
+   "status": "mined",
+   "chapter": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Samuel 14:27",
+   "status": "mined",
+   "chapter": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 25:10",
+   "status": "mined",
+   "chapter": 2,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Deuteronomy 33:27",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 12:9",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Micah 7:19",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 23:16",
+   "status": "self_rendered",
+   "chapter": 3,
+   "why": "Watson argues from 'The Almighty maketh my heart soft' (God softening a hard heart); OWB reads 'الله أوهن قلبي' (made my heart faint), which does not carry his point, so his wording stays."
+  },
+  {
+   "reference": "Psalm 2:9",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Chronicles 14:11",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Deuteronomy 33:29",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 32:8",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 2:4",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 103:4",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Peter 1:4",
+   "status": "self_rendered",
+   "chapter": 3,
+   "why": "Watson's two-word title 'precious promises'; OWB says the promises are 'ثمينة وأعظم من كلّ ما سواها' with no noun phrase to lift."
+  },
+  {
+   "reference": "Exodus 34:6",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hosea 14:4",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 91:15",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 37:39",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 34:10",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Exodus 23:25",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 37:25",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 32:7",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 10:29",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 119:92",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Samuel 7:18",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 116:12",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 116:9",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 112:5",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Thessalonians 1:5",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 45:11",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Samuel 1:18",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Proverbs 31:12",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Thessalonians 5:8",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Peter 3:4",
+   "status": "self_rendered",
+   "chapter": 3,
+   "why": "One-word fragment ('the ornament') naming meekness; OWB has 'المتزيّن', which does not fit his list of nouns."
+  },
+  {
+   "reference": "Colossians 3:14",
+   "status": "self_rendered",
+   "chapter": 3,
+   "why": "Watson's noun phrase 'the bond of perfectness'; OWB turns it into a clause ('تربط كلّ شيء معًا وتجعله كاملًا')."
+  },
+  {
+   "reference": "Hebrews 1:14",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 91:11",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 24:31",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 38:20",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 13:38-42",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 1:24",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hebrews 10:24",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 17:20",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 17:17",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 17:24",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "James 5:15",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 37:4",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 37:36",
+   "status": "self_rendered",
+   "chapter": 3,
+   "why": "OWB's wording, but the bundle prints the number as Latin digits (185000); it is written out in words here to match the book's Arabic text."
+  },
+  {
+   "reference": "Acts 12:5-7",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 42:8",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ruth 1:21",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Jeremiah 24:5",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 119:71",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 25:10",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 50:20",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 32:30",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Chronicles 33:12",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Micah 6:9",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 53:3",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 27:9",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 87:7",
+   "status": "self_rendered",
+   "chapter": 4,
+   "why": "Watson's own form 'all our fresh springs'; OWB is first person ('كل ينابيعي تنبع منك') and does not fit his sentence."
+  },
+  {
+   "reference": "Hosea 2:15",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 16:20",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 7:17",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 1:5",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hebrews 12:7",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "James 5:11",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 5:17",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 1:9",
+   "status": "self_rendered",
+   "chapter": 4,
+   "why": "Watson puts 'put forth thy hand, touch his estate' in God's mouth; in OWB the words are the accuser's (Job 1:11), so his attribution is kept with his wording."
+  },
+  {
+   "reference": "Job 13:15",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 2:9",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 12:8",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 12:7",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hosea 7:11",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 2:11",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hebrews 2:18",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 8:37",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 26:75",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 21:15",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Song of Songs 5:6",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 6:4",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 51:11",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 54:8",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 57:16",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Song of Songs 5:2",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 John 2:15",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 63:3",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 20:13",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Judges 18:24",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Song of Songs 3:2",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Song of Songs 3:3",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 57:17",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 27:46",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 97:11",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 120:5",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 119:136",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Jeremiah 11:15",
+   "status": "self_rendered",
+   "chapter": 4,
+   "why": "Watson's 'when thou doest evil, then thou rejoicest' is KJV's reading; OWB renders the verse differently, so it stays as Watson quotes it."
+  },
+  {
+   "reference": "Mark 3:5",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 35:13",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 119:126",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 18:11",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 109:4",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Daniel 12:3",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 7:24",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 7:25",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 13:23",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Deuteronomy 32:5",
+   "status": "self_rendered",
+   "chapter": 4,
+   "why": "Fragment 'the spots of God's children' (KJV); OWB reads the verse as 'they are not His children', which reverses Watson's point."
+  },
+  {
+   "reference": "Proverbs 30:2",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 11:31",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Galatians 5:17",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 2:7",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 119:59",
+   "status": "self_rendered",
+   "chapter": 4,
+   "why": "Re-personed to the believer ('turns to God's testimonies'); OWB is first person."
+  },
+  {
+   "reference": "Psalm 51:8",
+   "status": "self_rendered",
+   "chapter": 4,
+   "why": "Re-personed ('his broken bones'); OWB is David's own words to God."
+  },
+  {
+   "reference": "Jeremiah 32:38",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 50:7",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Deuteronomy 8:16",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Deuteronomy 8:5",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 103:13",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 5:29",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 54:5",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Song of Songs 5:16",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Deuteronomy 7:9",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Titus 1:2",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 119:75",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hebrews 13:5",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 23:4",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 13:1",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 5:23",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 103:19",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 112:4",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 36:10",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hebrews 12:11",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 22:21",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 69:22",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Deuteronomy 32:15",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ecclesiastes 5:13",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 6:10",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Amos 5:10",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Jeremiah 44:16",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Proverbs 15:8",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 109:7",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 10:21",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 11:29",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Peter 2:8",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 11:33",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 9:4",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 11:12",
+   "status": "self_rendered",
+   "chapter": 5,
+   "why": "Watson's 'vain man would be wise' (KJV); OWB reads it as a proverb about a donkey born a man, which does not fit."
+  },
+  {
+   "reference": "Psalm 37:8",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 8:28",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 73:1",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Lamentations 3:15",
+   "status": "self_rendered",
+   "chapter": 5,
+   "why": "Re-personed to 'them' (God's people); OWB is first person ('وسقاني الأفسنتين')."
+  },
+  {
+   "reference": "1 Corinthians 11:32",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Thessalonians 5:18",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 1:21",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 10:31",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 15:8",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 15:10",
+   "status": "mined",
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 22:17",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 48:14",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 14:8",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 12:30",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hosea 10:2",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 6:24",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 5:14",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 11:2",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Song of Songs 4:12",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Song of Songs 8:6",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Song of Songs 8:7",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 3:17",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 73:25",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 22:2",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hebrews 10:34",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 3:9",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 73:9",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 16:22",
+   "status": "mined",
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 139:18",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 10:4",
+   "status": "self_rendered",
+   "chapter": 7,
+   "why": "KJV's 'God is not in all his thoughts'; OWB has 'كل تدبيرهم يقول: لا إله', a different reading."
+  },
+  {
+   "reference": "Psalm 84:2",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 143:7",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 21:14",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 26:75",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Jeremiah 11:15",
+   "status": "self_rendered",
+   "chapter": 7,
+   "why": "KJV reading Watson quotes; OWB renders the verse differently."
+  },
+  {
+   "reference": "Acts 4:20",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Peter 2:7",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Hosea 14:8",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Galatians 6:14",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 John 2:15",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 4:35",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Amos 2:7",
+   "status": "self_rendered",
+   "chapter": 7,
+   "why": "KJV's 'pant after the dust of the earth', which Watson applies to the covetous; OWB reads 'trample the heads of the poor into the dust'."
+  },
+  {
+   "reference": "Genesis 39:9",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Samuel 4:13",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 58:13",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 2:3",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 John 5:1",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 13:5",
+   "status": "self_rendered",
+   "chapter": 7,
+   "why": "Watson argues from 'thinketh no evil' (putting the best sense on a friend's dealings); OWB has 'ولا تحفظ سجلًّا بالإساءات', a different sense."
+  },
+  {
+   "reference": "John 14:21",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 4:32",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 21:13",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 13:7",
+   "status": "self_rendered",
+   "chapter": 7,
+   "why": "Short form 'love endureth all things'; OWB phrases it negatively ('ما من شيء تعجز المحبّة عن احتماله')."
+  },
+  {
+   "reference": "Hebrews 11:35",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Timothy 4:8",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 John 3:2",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 31:23",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 John 4:16",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Song of Songs 1:4",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 21:15",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 78:34",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 John 4:19",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 20:22",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 17:15",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Amos 5:8",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Mark 10:23",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 14:23",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 6:26",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 15:19",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Judges 9:15",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Proverbs 8:17",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ezekiel 16:30",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 73:26",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 6:12",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 1:5",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "James 1:21",
+   "status": "self_rendered",
+   "chapter": 8,
+   "why": "One-word fragment ('filthiness') naming sin; kept as the author's word."
+  },
+  {
+   "reference": "Zechariah 11:8",
+   "status": "self_rendered",
+   "chapter": 8,
+   "why": "KJV 'my soul loathed them', which Watson uses of God loathing sinners; OWB reads 'نفد صبري من القطيع'."
+  },
+  {
+   "reference": "Proverbs 23:32",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 54:5",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 13:8",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 5:7",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Peter 3:18",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Thessalonians 3:5",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 2:9",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Thessalonians 2:10",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ruth 1:16",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 63:1",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Galatians 5:6",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Kings 3:9",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 2:4",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Peter 2:3",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 6:6",
+   "status": "self_rendered",
+   "chapter": 8,
+   "why": "KJV 'the white of an egg'; OWB reads 'لعاب الرجلة' (purslane), so Watson's image stays."
+  },
+  {
+   "reference": "Matthew 5:6",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Philippians 1:9",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 21:16",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Corinthians 12:4",
+   "status": "mined",
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 22:14",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 5:8",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 5:6",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 7:51",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ezekiel 16:6",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 110:2",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 10:44",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 110:3",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Timothy 1:9",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 63:18",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Thessalonians 4:7",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 26:19",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 9:19",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 16:30",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Philippians 3:14",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 1:26",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 11:26",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Peter 5:10",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 3:4",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 11:29",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 1:12",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Colossians 1:12",
+   "status": "self_rendered",
+   "chapter": 9,
+   "why": "Fragment re-cast ('made meet for an inheritance'); OWB's 'أهّلكم لتشاركوا في ميراث' does not fit the sentence."
+  },
+  {
+   "reference": "Revelation 20:6",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 8:23",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Peter 1:10",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Jeremiah 7:4",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 2:12",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Colossians 1:21",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 19:27",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Philippians 3:9",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 6:11",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 9:25",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Peter 2:9",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 2:1",
+   "status": "self_rendered",
+   "chapter": 9,
+   "why": "Re-personed to 'those who were dead'; OWB addresses 'you'."
+  },
+  {
+   "reference": "John 8:12",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 7:18",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 9:6",
+   "status": "self_rendered",
+   "chapter": 9,
+   "why": "'Lord, what wilt thou have me to do?' is in KJV's Acts 9:6 but not in OWB's text."
+  },
+  {
+   "reference": "Hebrews 3:1",
+   "status": "mined",
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 145:1",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 26:18",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 15:17",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 4:1",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Peter 2:9",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Galatians 6:16",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 7:1",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Philippians 4:4",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 15:24",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ecclesiastes 2:14",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Peter 3:8",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Genesis 23:7",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 9:22",
+   "status": "mined",
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 1:11",
+   "status": "self_rendered",
+   "chapter": 11,
+   "why": "Watson's phrase 'according to His purpose' (from his text, Romans 8:28); OWB's Ephesians 1:11 reads 'بقصد الله'."
+  },
+  {
+   "reference": "Romans 9:16",
+   "status": "mined",
+   "chapter": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Timothy 1:9",
+   "status": "mined",
+   "chapter": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Timothy 4:8",
+   "status": "mined",
+   "chapter": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Ephesians 1:4",
+   "status": "mined",
+   "chapter": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Peter 1:10",
+   "status": "mined",
+   "chapter": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Thessalonians 2:13",
+   "status": "mined",
+   "chapter": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "2 Timothy 2:19",
+   "status": "mined",
+   "chapter": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  }
+ ],
+ "pull_request": null
 }
