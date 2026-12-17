@@ -159,5 +159,26 @@
     "note": [
       "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa, psalms.fa): the quotes of Psalm 1:1 and Psalm 150:6 are owb-fa's words. AI-drafted."
     ]
+  },
+  "easter-the-risen-lord": {
+    "title": "عید پاک: خداوند برخاسته",
+    "description": "هشت روز، از یکشنبهٔ عید پاک تا یکشنبهٔ بعد، هر روز یک فصل دربارهٔ رستاخیز در Open Word Bible: قبر خالی و مریم در باغ، راه عمائوس، مأموریت بزرگ، جوانی که در قبر نشسته بود، صبحانه بر کرانهٔ دریاچه، سخن پولس دربارهٔ نخستین کسی که از مردگان برخاست، تعمیدی که به زندگی تازه می‌انجامد، و آن زنده در میان چراغدان‌ها. هر روز حدود چهار دقیقه.",
+    "note": [
+      "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa): its sources became all published in Persian when the last New Testament books (2 Thessalonians to Revelation) shipped in this PR. AI-drafted."
+    ]
+  },
+  "new-testament-gospels-woven": {
+    "title": "عهد جدید در یک سال، با انجیل‌هایی در سراسر سال",
+    "description": "تمام عهد جدید در Open Word Bible، هر روز یک فصل، پنج روز در هفته: 260 فصل یک سال را پر می‌کنند و آخر هفته‌ها را برای جبران روزهای از دست رفته آزاد می‌گذارند. هر انجیل بخشی از سال را می‌گشاید و نامه‌ها در پی آن می‌آیند، تا زندگی عیسی هرگز بیش از چند ماه دور نباشد. هر روز حدود چهار دقیقه.",
+    "note": [
+      "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa): its sources became all published in Persian when the last New Testament books (2 Thessalonians to Revelation) shipped in this PR. AI-drafted."
+    ]
+  },
+  "new-testament-in-90-days": {
+    "title": "عهد جدید در 90 روز",
+    "description": "تمام عهد جدید در Open Word Bible به ترتیب، از متی تا مکاشفه: همهٔ 260 فصل در 90 روز. بیشتر روزها دو تا چهار فصل‌اند، حدود ده دقیقه، چنان تقسیم شده که خوانش هر روز تقریباً هم‌اندازه باشد و در یک کتاب بماند؛ کوتاه‌ترین نامه‌ها روز خود را دارند. از چهار انجیل، از روزهای نخستین کلیسا در اعمال رسولان، از نامه‌های پولس و دیگر رسولان، تا آسمان تازه و زمین تازه.",
+    "note": [
+      "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa): its sources became all published in Persian when the last New Testament books (2 Thessalonians to Revelation) shipped in this PR. AI-drafted."
+    ]
   }
 }
