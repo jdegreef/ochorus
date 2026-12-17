@@ -733,6 +733,42 @@ LANGUAGES = {
         ),
         defaults={"deity_pronoun": 1},
     ),
+    # OWB's own Arabic notes (`i18n/ar.json` disputed_note, disputed_note_mark),
+    # with the book left to {book} and "printed Gospels" widened to printed
+    # Bibles, since the note serves every book. OWB-ar quotes in « » itself.
+    # Arabic writes no capitals, so the pronoun setting changes nothing; the
+    # default is kept to match the bundled text (`build_owb_bible.py --language ar`).
+    "ar": Language(
+        introduction="مقدمة",
+        conclusion="خاتمة",
+        attribution=(
+            "النص الكتابي من Open Word Bible ({site})، بالعربية، المستوى المتوازن، "
+            "commit {commit}: مُهدى إلى الملك العام بموجب CC0 1.0. "
+            "المقدمة والخاتمة من إعداد Ochorus."
+        ),
+        disputed_note=(
+            "أقدم مخطوطات {book} لا تحتوي على {ref}. ومعظم طبعات الكتاب المقدس "
+            "تثبتها، كما هنا، مميَّزة بين قوسين."
+        ),
+        own_notes={"MRK.16.8.s2": (
+            "أقدم مخطوطات مرقس تنتهي عند 16:8. والخاتمتان اللتان تليانها، قصيرة "
+            "وأخرى أطول في 16:9–20، أُضيفتا لاحقًا. ومعظم طبعات الكتاب المقدس "
+            "تثبتهما، كما هنا، مميَّزتين بين قوسين."
+        )},
+        # "لقائد المرنّمين.", "مزمور لداود.", "لداود.", "ترنيمة المصاعد.",
+        # "قصيدة تأمّل لآساف.", "على الجتّية.", "على لحن «لا تُهلك».": one
+        # sentence each. "ل" takes only a psalmist's name (or "للتذكير",
+        # "للتعليم"), and no first line of a psalm opens with "على", "مع" or
+        # one of the title words, so a psalm's own first words stay in it.
+        psalm_title=re.compile(
+            r"(?:(?:لقائد المرنّمين"
+            r"|مع آلات? وترية[^.!?؟\n]*"
+            r"|على (?:لحن «[^»\n]*»|[^.!?؟«\n]+)"
+            r"|(?:مزمور|نشيد|ترنيمة|قصيدة|مِكتام|شجّايون|صلاة|تسبيحة)\b[^.!?؟\n]*"
+            r"|ل(?:داود|آساف|سليمان|بني قورح|موسى|هيمان|إيثان|يدوثون|عبد|لتذكير|لتعليم)\b[^.!?؟\n]*)\.)[ \n]*"
+        ),
+        defaults={"deity_pronoun": 1},
+    ),
 }
 
 

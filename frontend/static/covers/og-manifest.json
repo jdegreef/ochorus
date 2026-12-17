@@ -7074,6 +7074,21 @@
 				532
 			]
 		},
+		"ar/genesis": {
+			"ground": "be8718637dd7b070ebe15a072043f7c63d850416212e1d48af9486b7ba58e841",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/gleanings-among-the-sheaves": {
 			"ground": "46dca5919b40147aa277a2d573b25a283d88ce6c3fac7744c4d487e9ff66d4dd",
 			"style": "revival",
@@ -7118,6 +7133,66 @@
 				279,
 				528
 			]
+		},
+		"ar/gospel-of-john": {
+			"ground": "28c50de3c6ab9b4945714f93dee7b1c682d86ae2d2bba024d7fa8371a149df03",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ar/gospel-of-luke": {
+			"ground": "dd282081ccc6a43acc604ed96b4d0a5e4379191665a534a5571a50791a83cb31",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ar/gospel-of-mark": {
+			"ground": "fa9ad86822136560ea8a061ba6e8aff4cd4157ba7d87cdde194a2f3fecf08174",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"ar/gospel-of-matthew": {
+			"ground": "447dd02320c5c69714efae13385d5d3066eafd1f0a2b75326882afbfeb98234a",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ar/grace-abounding": {
 			"ground": "f85a8b8983344167b4bf7d08bbd39609b0480aa56cd9276d55a67dc0b33a4492",
@@ -7996,6 +8071,21 @@
 			"bar": 0,
 			"caps": false,
 			"sitemark": null
+		},
+		"ar/psalms": {
+			"ground": "82e277fd0abbc2a349c693f524303917808019b4f79272bd9c893b6e5f0279e9",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"ar/purity-of-heart": {
 			"ground": "b2352936259b67495bda64ee928fffbd48ecee89b0be959da5da511ac1e658c6",

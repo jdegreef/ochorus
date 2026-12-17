@@ -159,5 +159,26 @@
   "week-of-prayer-for-unity": {
     "title": "أسبوع الصلاة من أجل وحدة المسيحيين",
     "description": "ثمانية أيام من الصلاة مع أندرو موري، للأسبوع من ١٨ إلى ٢٥ كانون الثاني (يناير) حين يصلّي المسيحيون في كل مكان من أجل الوحدة التي طلبها المسيح، من كتاب مع المسيح في مدرسة الصلاة: الصلاة التي علّمنا أن نصلّيها معًا، والصلاة والمحبة، وقوة الصلاة الجماعية، والصلاة من أجل الفعلة، والروح الذي يصلّي فينا، والمسيح شفيعنا ورئيس كهنتنا، وخدمة الشفاعة. نحو عشر دقائق في اليوم."
+  },
+  "holy-week-day-by-day": {
+    "title": "أسبوع الآلام يومًا بيوم",
+    "description": "سبعة أيام من أحد الشعانين إلى سبت النور، كل يوم أصحاح من الأناجيل بترجمة Open Word Bible، كلٌّ في اليوم الذي حدث فيه: الملك يدخل أورشليم، وتطهير الهيكل ويبس شجرة التين، والأسئلة في ساحات الهيكل، والدهن بالطيب في بيت عنيا وثمن الخيانة، وغسل أقدام التلاميذ، والصليب، والسبت العظيم في القبر. ابدأ في أحد الشعانين. نحو خمس دقائق في اليوم.",
+    "note": [
+      "Arabic Bible reading plan (Open Word Bible, build_owb_book --language ar): its four source books are the Gospels; gospel-of-john.ar completes them, shipped in the same PR. AI-drafted."
+    ]
+  },
+  "john-in-21-days": {
+    "title": "إنجيل يوحنا في 21 يومًا",
+    "description": "ثلاثة أسابيع مع الإنجيل الرابع بترجمة Open Word Bible، كل يوم أصحاح: الكلمة الذي صار جسدًا، والآيات السبع، وأقوال «أنا هو»، والوداع الطويل في العلّية، والصليب ساعةً للمجد، والفطور عند البحيرة.",
+    "note": [
+      "Arabic Bible reading plan (Open Word Bible, build_owb_book --language ar, gospel-of-john.ar). AI-drafted."
+    ]
+  },
+  "psalms-in-150-days": {
+    "title": "المزامير في 150 يومًا",
+    "description": "مزمور كل يوم على مدى خمسة أشهر بترجمة Open Word Bible، سطرًا بسطر: كتاب صلاة الكتاب المقدس نفسه، بالتسبيح والرثاء، والثقة والشكر، من «طوبى لمن لا يسير بحسب نصيحة الأشرار» إلى «ليسبّح الرب كل مخلوق يتنفّس!»",
+    "note": [
+      "Arabic Bible reading plan (Open Word Bible, build_owb_book --language ar, psalms.ar): the quotes of Psalm 1:1 and Psalm 150:6 are owb-ar's words. AI-drafted."
+    ]
   }
 }
