@@ -8012,6 +8012,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ar/psalms": {
+			"ground": "82e277fd0abbc2a349c693f524303917808019b4f79272bd9c893b6e5f0279e9",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/purity-of-heart": {
 			"ground": "b2352936259b67495bda64ee928fffbd48ecee89b0be959da5da511ac1e658c6",
 			"style": "revival",
