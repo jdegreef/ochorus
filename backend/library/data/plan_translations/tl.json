@@ -166,5 +166,26 @@
     "note": [
       "Ships with the tl edition of school-of-prayer (Kasama si Cristo sa Paaralan ng Panalangin, job #12341): all eight days read it. The day names follow its tl chapter titles (Ang Kapangyarihan ng Nagkakaisang Panalangin, Si Cristo ang Tagapamagitan, Si Cristo ang Dakilang Saserdote, Ang Ministeryo ng Pamamagitan sa Panalangin); intercession is pamamagitan sa panalangin, the tl glossary term. AI-written."
     ]
+  },
+  "holy-week-day-by-day": {
+    "title": "Semana Santa Araw-araw",
+    "description": "Pitong araw mula Linggo ng Palaspas hanggang Sabado de Gloria, isang kabanata ng mga Ebanghelyo bawat araw sa Open Word Bible, bawat isa sa araw na nangyari ito: ang Hari na pumapasok sa Jerusalem, ang paglilinis ng templo at ang natuyong puno ng igos, ang mga tanong sa mga looban ng templo, ang pagpapahid ng pabango sa Betania at ang halaga ng pagkakanulo, ang paghuhugas sa mga paa ng mga alagad, ang krus, at ang dakilang Sabbath sa libingan. Magsimula sa Linggo ng Palaspas. Mga limang minuto bawat araw.",
+    "note": [
+      "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl): its four source books are the Gospels; gospel-of-john.tl completes them, shipped in the same PR. AI-written."
+    ]
+  },
+  "john-in-21-days": {
+    "title": "Ang Ebanghelyo ni Juan sa 21 Araw",
+    "description": "Tatlong linggo kasama ang ikaapat na Ebanghelyo sa Open Word Bible, isang kabanata bawat araw: ang Salita na naging tao, ang pitong tanda, ang mga pananalitang “Ako ang”, ang mahabang pamamaalam sa silid sa itaas, ang krus bilang oras ng kaluwalhatian, at ang almusal sa tabi ng lawa.",
+    "note": [
+      "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl, gospel-of-john.tl). AI-written."
+    ]
+  },
+  "psalms-in-150-days": {
+    "title": "Ang Mga Awit sa 150 Araw",
+    "description": "Isang awit bawat araw sa loob ng limang buwan sa Open Word Bible, linya por linya: ang aklat ng panalangin ng Bibliya mismo, sa papuri at panaghoy, pagtitiwala at pasasalamat, mula sa “Napakapalad ng taong hindi sumusunod sa payo ng masasama” hanggang sa “Purihin nawa ang PANGINOON ng bawat nilalang na may hininga!”",
+    "note": [
+      "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl, psalms.tl): the quotes of Psalm 1:1 and Psalm 150:6 are owb-tl's words. AI-written."
+    ]
   }
 }
