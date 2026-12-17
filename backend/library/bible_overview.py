@@ -112,12 +112,37 @@ _REFERENCE = re.compile(r"^(?P<name>.+?) (?P<ref>\d.*)$")
 _TRAILING_NUMBER = re.compile(r"\s\d+$")
 
 
-def local_reference(reference: str, slug: str, chapter: int, language: str) -> str | None:
+def chapter_titles(slugs, language: str) -> dict[tuple[str, int], str]:
+    """``{(slug, order): title}`` for every chapter of ``slugs`` in
+    ``language``: ONE query, for a caller that names several key verses at
+    once (a plan's weekly verses), which looked each title up on its own."""
+    from .models import Chapter
+
+    rows = Chapter.objects.filter(book__slug__in=set(slugs), book__language=language)
+    return {
+        (slug, order): title
+        for slug, order, title in rows.values_list("book__slug", "order", "title")
+    }
+
+
+def local_reference(
+    reference: str,
+    slug: str,
+    chapter: int,
+    language: str,
+    titles: dict[tuple[str, int], str] | None = None,
+) -> str | None:
     """``reference`` ("Romans 1:16") with the book named as ``language``'s
     edition titles its chapter ("Romanos 1" -> "Romanos 1:16"); None when that
-    edition has no such chapter."""
+    edition has no such chapter. ``titles`` (``chapter_titles``) spares the
+    query."""
     m = _REFERENCE.match(reference)
-    title = _chapter_title(slug, chapter + 1, language)
+    order = chapter + 1
+    title = (
+        titles.get((slug, order), "")
+        if titles is not None
+        else _chapter_title(slug, order, language)
+    )
     name = _TRAILING_NUMBER.sub("", title)
     if not m or not title or name == title:
         return None
@@ -139,7 +164,40 @@ def _anchor_exists(slug: str, order: int, verse: int, language: str = "en") -> b
 
 
 @lru_cache(maxsize=512)
-def key_verse(slug: str, reference: str, language: str = "en", anchor: bool = True) -> dict | None:
+def key_verse(
+    slug: str, reference: str, language: str = "en", anchor: bool = True
+) -> dict | None:
+    """One key verse (``_key_verse``), remembered for the process."""
+    return _key_verse(slug, reference, language, anchor)
+
+
+@lru_cache(maxsize=256)
+def key_verses(
+    picks: tuple[tuple[str, str], ...], language: str
+) -> tuple[dict | None, ...]:
+    """``key_verse(slug, reference, language, anchor=False)`` for each
+    ``(slug, reference)`` of ``picks``, in order, naming every chapter from ONE
+    query (``chapter_titles``) instead of one per verse — a plan's weekly
+    verses are up to 52 (Sentry OCHORUS-API-5). English needs no title.
+    Remembered for the process, as ``key_verse`` is."""
+    titles = (
+        chapter_titles((slug for slug, _ in picks), language)
+        if language != "en"
+        else None
+    )
+    return tuple(
+        _key_verse(slug, ref, language, anchor=False, titles=titles)
+        for slug, ref in picks
+    )
+
+
+def _key_verse(
+    slug: str,
+    reference: str,
+    language: str,
+    anchor: bool,
+    titles: dict[tuple[str, int], str] | None = None,
+) -> dict | None:
     """``{reference, text, chapter, verse}`` for a key verse, or None when the
     Bible lookup cannot resolve it. ``chapter`` is its ENGLISH chapter (the
     reader prints English chapter ``n`` as reader chapter ``n + 1``); ``verse``
@@ -164,7 +222,7 @@ def key_verse(slug: str, reference: str, language: str = "en", anchor: bool = Tr
         for vid in ids:
             if hit := owb_verse(vid, language):
                 printed.setdefault(hit[0], hit[1])
-        label = local_reference(reference, slug, chapter, language)
+        label = local_reference(reference, slug, chapter, language, titles)
         if not printed or not label:
             return None
         text = " ".join(printed.values())
@@ -173,7 +231,9 @@ def key_verse(slug: str, reference: str, language: str = "en", anchor: bool = Tr
         "reference": label,
         "text": trim_borrowed_quotes(set_quotes(text, language), *marks),
         "chapter": chapter,
-        "verse": verse if anchor and _anchor_exists(slug, chapter + 1, verse, language) else None,
+        "verse": verse
+        if anchor and _anchor_exists(slug, chapter + 1, verse, language)
+        else None,
     }
 
 
