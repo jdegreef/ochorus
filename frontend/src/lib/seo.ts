@@ -183,6 +183,18 @@ export function hreflangExact(path: string, available: string[]): Hreflang | nul
 export const MODERN_EDITIONS_INDEXED = false;
 
 /**
+ * Whether the Bible's chapters ("Psalm 23", "John 3": every chapter past each
+ * book's introduction) are offered to search engines — the sitemap's `bible`
+ * section, and no `noindex` on those chapter pages. Off since 2026-12-17: on
+ * Dec 14 Google demoted the whole site (every non-brand query in every
+ * language fell to ~0; no manual action), right after ~20k Bible chapter pages
+ * (~60% of the sitemap, the same text as openwordbible.org) had been added in
+ * a few weeks. Pulling them is the scaled-content cleanup; the pages stay
+ * readable and linked. Book pages and each book's introduction stay indexed.
+ */
+export const BIBLE_CHAPTERS_INDEXED = false;
+
+/**
  * A chapter page's hreflang: the editions whose chapters are offered to search
  * (`indexed`, the API's English + native-language editions) — or `null`. Null
  * when THIS page's edition is not among them (an AI translation's chapter must

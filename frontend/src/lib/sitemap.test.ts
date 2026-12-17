@@ -8,6 +8,7 @@
  * be weeks reporting the damage.
  */
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { BIBLE_CHAPTERS_INDEXED } from '$lib/seo';
 import {
 	loc,
 	resetSitemapData,
@@ -287,7 +288,9 @@ describe('sections', () => {
 		// can't say whether the Spanish shelf is indexing.
 		for (const type of ['books', 'bible', 'sermons', 'authors']) {
 			expect(sections()).not.toContain(type);
-			for (const l of ['en', 'es', 'sw']) expect(sections()).toContain(`${type}-${l}`);
+			// The Bible's children are listed only while its chapters are indexed.
+			const listed = type !== 'bible' || BIBLE_CHAPTERS_INDEXED;
+			for (const l of ['en', 'es', 'sw']) expect(sections().includes(`${type}-${l}`)).toBe(listed);
 		}
 		const both = entry({ en: '/books/psalms/23/', sw: '/books/psalms/23/' });
 		const d = data({ bible: [both, entry({ en: '/books/psalms/24/' })] });
