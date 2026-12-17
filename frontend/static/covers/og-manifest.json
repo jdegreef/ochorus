@@ -7428,6 +7428,21 @@
 				339
 			]
 		},
+		"ar/hebrews": {
+			"ground": "17a12bec56209365eab83d625dadce9d13f61d15cd849b4d220ee6a3e76a1423",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/holy-in-christ": {
 			"ground": "c90e353bc175fddd6e1d420c17f1a059cd58d5c98b53168106b0a3c6c242e98c",
 			"style": "devotional",
