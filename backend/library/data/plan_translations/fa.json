@@ -187,5 +187,33 @@
     "note": [
       "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa): its sources became all published in Persian when the last New Testament books (2 Thessalonians to Revelation) shipped in this PR. AI-drafted."
     ]
+  },
+  "advent-in-scripture": {
+    "title": "ایام ظهور در کتاب‌مقدس",
+    "description": "بیست و پنج روز، از اول دسامبر تا کریسمس، هر روز یک فصل از ترجمهٔ Open Word Bible. نخست وعده‌ها: ماری که سرش کوبیده می‌شود، برکت برای ابراهیم، ستاره‌ای که از یعقوب برمی‌آید، تخت جاودانهٔ داوود، و کودک، خادم و نور در اشعیا، همراه با شاخهٔ ارمیا، بیت‌لحم میکاه و پیام‌آور ملاکی. سپس کلمه که جسم شد، جبرائیل و مریم، خواب یوسف، تولد در شب کریسمس و مجوسیان در روز کریسمس. هر روز حدود سه دقیقه.",
+    "note": [
+      "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa, malachi.fa, 2026-12-17). No Scripture quoted. AI-written."
+    ]
+  },
+  "bible-in-a-year": {
+    "title": "کتاب‌مقدس در یک سال",
+    "description": "تمامی کتاب‌مقدس به ترجمهٔ Open Word Bible، از پیدایش تا مکاشفه به ترتیب: همهٔ 1189 فصل در 365 روز. بیشتر روزها دو تا چهار فصل است، حدود ده دقیقه، چنان تقسیم شده که روزها تقریباً هم‌اندازه باشند و هیچ روزی از یک کتاب بیرون نرود؛ مزمورها چند تا با هم در یک روز می‌آیند، و کوتاه‌ترین نامه‌ها هر یک روزی از آن خود دارند. از شریعت و تاریخ، شاعران و انبیا، انجیل‌ها، نامه‌ها و آفرینش نو می‌گذرد.",
+    "note": [
+      "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa, malachi.fa, 2026-12-17). No Scripture quoted. AI-written."
+    ]
+  },
+  "lent-the-road-to-the-cross": {
+    "title": "ایام روزه: راه به سوی صلیب",
+    "description": "چهل خوانش برای چهل روز ایام روزه، به ترجمهٔ Open Word Bible. در چهارشنبهٔ خاکستر آغاز کنید و از دوشنبه تا شنبه بخوانید و یکشنبه‌ها را آزاد بگذارید، تا جمعهٔ نیک و شنبهٔ مقدس درست بر فصل‌های خود بیفتند. از فراخوان به بازگشت با تمامی دل، از راه بره، پسح و خادم رنجبر، تا عیسی که روی خود را به سوی اورشلیم استوار کرد؛ رنج‌های مسیح در متی، مرقس و لوقا؛ آنچه صلیب به انجام رساند، در عبرانیان، رومیان، فیلیپیان و نامهٔ پطرس؛ و هفتهٔ مقدس روز به روز در یوحنا. هر روز حدود پنج دقیقه.",
+    "note": [
+      "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa, malachi.fa, 2026-12-17). No Scripture quoted. AI-written."
+    ]
+  },
+  "the-story-of-the-bible": {
+    "title": "داستان کتاب‌مقدس",
+    "description": "دو ماه در داستان یگانه‌ای که تمامی کتاب‌مقدس روایت می‌کند، هر روز یک فصل از ترجمهٔ Open Word Bible: آفرینش و سقوط، وعده به ابراهیم، پسح و دریا، شریعت و سرزمین، داوود و وعدهٔ یک پادشاه، انبیا، تبعید و بازگشت؛ سپس تولد، تعلیم، مصلوب شدن و رستاخیز عیسی، روح که بر کلیسا ریخته می‌شود، و آفرینش نو که در آن خدا با قوم خود ساکن است. شصت فصل کلیدی، هر یک حدود چهار دقیقه.",
+    "note": [
+      "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa, malachi.fa, 2026-12-17). No Scripture quoted. AI-written."
+    ]
   }
 }
