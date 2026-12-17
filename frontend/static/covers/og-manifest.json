@@ -17441,6 +17441,21 @@
 				493
 			]
 		},
+		"fa/habakkuk": {
+			"ground": "d1141f285fca36a82566ed69d18620a7aa92209c74c1e036ac6390f2d406ed4f",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/he-holds-my-tomorrows": {
 			"ground": "ea6ccd22828ee4a32319d4d7dbb2f841c8e5d3edcb4246576d8cd412bf382352",
 			"style": "lettered",
