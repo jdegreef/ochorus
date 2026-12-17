@@ -17796,6 +17796,21 @@
 				457
 			]
 		},
+		"fa/revelation": {
+			"ground": "9faee53170fb0d1624fcdf7a8032b30eedadeca23fc8ddb00aff4b08905e63f0",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/romans": {
 			"ground": "11bf5b7f323c6b95f243cfe300a5661ef5754e49f832111a7ba17a65bdb58d53",
 			"style": "devotional",
