@@ -8299,6 +8299,21 @@
 				484
 			]
 		},
+		"ar/malachi": {
+			"ground": "40911288ae2c3b1cc71e7f4352a74da6bfdf9b2552d03b7ebacaa33c5fc455fa",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/men-and-women-who-gave-everything-2": {
 			"ground": "c3a85a55a1b0a7e1b184a7026f56277e6135c1fb8b84f239140dd9da7cd82e2f",
 			"style": "originals",
