@@ -89,6 +89,7 @@
 	import ProgressBar from '$lib/components/ProgressBar.svelte';
 	import { auth } from '$lib/auth.svelte';
 	import { adminWorkHref } from '$lib/adminLinks';
+	import { longestWordEm } from '$lib/titleFit';
 
 	let { data } = $props();
 	const t = i18n.t;
@@ -787,9 +788,9 @@
 				{/if}
 			</div>
 
-			<div class="book-hero-head min-w-0">
+			<div class="book-hero-head title-fit-host min-w-0">
 				<p class="eyebrow mb-1 text-muted">{t('search.typeBook')}</p>
-				<h1 class="text-h1" dir="auto" lang={contentLang(book.language)}>{book.title}</h1>
+				<h1 class="text-h1 title-fit" style:--title-word={longestWordEm(book.title) || undefined} dir="auto" lang={contentLang(book.language)}>{book.title}</h1>
 				{#if book.subtitle}<p class="mt-1 text-h3 text-muted">{book.subtitle}</p>{/if}
 				<!-- Where this book sits in its series, and the way on to the next
 				     volume in this language. Absent outside a series and where the series
@@ -1833,10 +1834,10 @@
 	}
 	/* Beside the cover on a 320px phone the title column is ~150px, narrower
 	   than one long word at h1 size ("Lamentations" rendered "Lamentatio" and
-	   widened the page). Hyphenate in the title's own language, and break as a
-	   last resort. */
+	   widened the page). `.title-fit` ($lib/titleFit) sizes the title so its
+	   longest word fits; breaking stays the last resort for a word too long
+	   even at its floor. */
 	.book-hero h1 {
-		hyphens: auto;
 		overflow-wrap: break-word;
 	}
 	.book-hero-actions {

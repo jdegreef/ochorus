@@ -59,6 +59,7 @@
 	import { PLAN_QUESTIONS, QUESTION_PLANS } from '$lib/journal';
 	import ReadBar from '$lib/components/ReadBar.svelte';
 	import { readJSON, writeJSON } from '$lib/persisted';
+	import { longestWordEm } from '$lib/titleFit';
 
 	let { data } = $props();
 	const plan = $derived<PlanDetail>(data.plan);
@@ -521,7 +522,7 @@
 				<CoverStrip covers={heroCovers} size={solo ? 'one' : 'fan'} priority />
 			</div>
 		{/if}
-		<div class="plan-hero-head min-w-0">
+		<div class="plan-hero-head title-fit-host min-w-0">
 			<p class="eyebrow mb-1 text-muted">
 				<!-- The separator as an expression: a literal space at an {#if}
 				     boundary is compiler-trimmed ("Reading plan· 3 hr"). The day
@@ -530,7 +531,7 @@
 			</p>
 			<!-- The whole title stays the h1's text; its subtitle is drawn as the
 			     book page draws one. -->
-			<h1 class="text-h1" dir="auto" lang={contentLang(plan.language)}>
+			<h1 class="text-h1 title-fit" style:--title-word={longestWordEm(titleParts.main) || undefined} dir="auto" lang={contentLang(plan.language)}>
 				{titleParts.main}{#if titleParts.sub}<span class="sr-only">{': '}</span><span
 						class="mt-1 block text-h3 font-normal text-muted">{titleParts.sub}</span
 					>{/if}
