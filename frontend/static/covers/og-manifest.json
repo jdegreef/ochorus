@@ -7074,6 +7074,21 @@
 				532
 			]
 		},
+		"ar/genesis": {
+			"ground": "be8718637dd7b070ebe15a072043f7c63d850416212e1d48af9486b7ba58e841",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/gleanings-among-the-sheaves": {
 			"ground": "46dca5919b40147aa277a2d573b25a283d88ce6c3fac7744c4d487e9ff66d4dd",
 			"style": "revival",
