@@ -65742,6 +65742,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/2-chronicles": {
+			"ground": "1b8e173b3eb0bab34d1d511a5b0cefde041ae7d6506e2d322e427a238ffcd60e",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/2-corinthians": {
 			"ground": "ef5f3446d3c483320b83ef711349488a000dcccb58307f73f0ce054a00e06486",
 			"style": "devotional",
@@ -66251,6 +66266,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/ecclesiastes": {
+			"ground": "4096a5913a95e784798a907942752dd0e4b4e3661722e18eb35200d0f3352086",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/ephesians": {
 			"ground": "df2ccf7ed1b09234ff5f38f28c4bd9b8a46bed5adb7704855ab674d220b0176c",
 			"style": "devotional",
@@ -66301,6 +66331,21 @@
 				482
 			]
 		},
+		"tl/esther": {
+			"ground": "554dab13bc3f42928033faa6a706df2f17dc76dce38466625a517d11a1ff1f7b",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/ever-increasing-faith": {
 			"ground": "12ad699101d038970d12022815bc07107e9273a9b6ec28b8b7ab03f9fe17ff11",
 			"style": "revival",
@@ -66335,6 +66380,21 @@
 		},
 		"tl/exodus": {
 			"ground": "35e64a6f269e79fee0a7f0b614873d5822b1be90b05f461b6561e33977a9869a",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
+		"tl/ezra": {
+			"ground": "b83118308fdc84df0514f1f216281b97e810eb65846fa01e1f4bd184381ba92d",
 			"style": "devotional",
 			"volume": null,
 			"script": "latin",
@@ -66602,6 +66662,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/job": {
+			"ground": "c830ffe8b64f8096ecef0d533c4bbec3b14fb95583430fff2d5def4128e8aee2",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/joshua": {
 			"ground": "154d23eae1327c2156b8541ccc3987be6bcc094dab26d56249cfa886b3b62e8e",
 			"style": "devotional",
@@ -66776,6 +66851,21 @@
 			"bar": 0.05,
 			"caps": false,
 			"sitemark": null
+		},
+		"tl/nehemiah": {
+			"ground": "ba7fa544921d2723ade28870969f710a454a75f8ef7a2aa403813c657a435601",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"tl/numbers": {
 			"ground": "cabe9d312b677b2eea5c8ce8720b927d6e9fd4d819f99aca1e1c64dce3972853",
@@ -67059,6 +67149,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"tl/proverbs": {
+			"ground": "4af2e6e594a2e90f360a6e98e078e1a90a6447399916881a39c0e00e268a28d0",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/psalms": {
 			"ground": "0ef261c3e30a659b9aba973aeece9ca6cc38216066f5c9f832dceb2397356c4e",
 			"style": "devotional",
@@ -67219,6 +67324,21 @@
 			"bar": 0.04,
 			"caps": false,
 			"sitemark": null
+		},
+		"tl/song-of-songs": {
+			"ground": "713fa09cda55c2ae80af37d8cfb03d4a71f734f4cea1f326218e6b8e3fc64d2f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
 		},
 		"tl/talks-to-the-farmer-children": {
 			"ground": "c73539b45f1904da69670d39722e5ff4cb313afa89790f3c34c476cf47b5b83c",

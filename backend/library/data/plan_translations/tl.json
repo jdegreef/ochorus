@@ -208,5 +208,12 @@
     "note": [
       "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl): its sources became all published in Tagalog when the last New Testament books (2 Thessalonians to Revelation) shipped in this PR. AI-written."
     ]
+  },
+  "proverbs-in-a-month": {
+    "title": "Mga Kawikaan sa Isang Buwan",
+    "description": "Isang kabanata ng Mga Kawikaan bawat araw ng buwan, sa Open Word Bible: tatlumpu’t isang kabanata ng karunungan para sa araw-araw na buhay, mula sa “Ang kaalaman ay nagsisimula sa takot sa PANGINOON” hanggang sa asawang mahusay na “Nakadamit siya ng lakas at karilagan”.",
+    "note": [
+      "Tagalog Bible reading plan (Open Word Bible, build_owb_book --language tl, proverbs.tl): the quotes of Proverbs 1:7 and 31:25 are owb-tl's words. AI-drafted."
+    ]
   }
 }
