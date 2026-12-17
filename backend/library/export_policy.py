@@ -1270,6 +1270,15 @@ EXPORT_PILOT = frozenset({
     ("gospel-of-mark", "ar"),
     ("gospel-of-luke", "ar"),
     ("gospel-of-john", "ar"),
+    ("acts-of-the-apostles", "ar"),
+    ("romans", "ar"),
+    ("1-corinthians", "ar"),
+    ("2-corinthians", "ar"),
+    ("galatians", "ar"),
+    ("ephesians", "ar"),
+    ("philippians", "ar"),
+    ("colossians", "ar"),
+    ("1-thessalonians", "ar"),
 })
 
 
