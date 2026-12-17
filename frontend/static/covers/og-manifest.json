@@ -66048,6 +66048,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/gospel-of-luke": {
+			"ground": "83651649a2d30c10302b44d351a4fc2574cc95d9d765b293be4b9f95c212766f",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/gospel-of-mark": {
 			"ground": "422e6af460a9d5c656bfbe5447c412790ed84f982be1e4f7f6bc8165b0bee8ce",
 			"style": "devotional",
