@@ -1316,6 +1316,7 @@ EXPORT_PILOT = frozenset({
     ("isaiah", "tl"),
     ("jeremiah", "tl"),
     ("lamentations", "tl"),
+    ("ezekiel", "tl"),
     # The Arabic Bible: OWB's Arabic Balanced text (build_owb_book --language ar).
     ("genesis", "ar"),
     ("psalms", "ar"),
