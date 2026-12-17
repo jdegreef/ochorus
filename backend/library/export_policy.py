@@ -1026,6 +1026,7 @@ EXPORT_PILOT = frozenset({
     ("hebrews", "fa"),
     ("james", "fa"),
     ("1-peter", "fa"),
+    ("2-peter", "fa"),
     # The Korean Bible: OWB's Korean Balanced text
     # (build_owb_book --language ko), the books added after the first Gospels.
     ("gospel-of-mark", "ko"),
