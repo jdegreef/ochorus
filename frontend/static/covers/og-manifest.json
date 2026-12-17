@@ -66033,6 +66033,21 @@
 				482
 			]
 		},
+		"tl/genesis": {
+			"ground": "7bd935e370c53a01bb64457dd01047d33c96a6e4f9082258c23d10a96edd5774",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/grace-abounding": {
 			"ground": "5f57083d31d20d05c9a06abace85b86536dfdbe69aee0bdba5e2f9aad8e0843d",
 			"style": "press",
