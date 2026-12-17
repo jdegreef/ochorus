@@ -160,6 +160,13 @@
       "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa, psalms.fa): the quotes of Psalm 1:1 and Psalm 150:6 are owb-fa's words. AI-drafted."
     ]
   },
+  "proverbs-in-a-month": {
+    "title": "امثال در یک ماه",
+    "description": "هر روز ماه یک فصل از امثال به ترجمهٔ Open Word Bible: سی و یک فصل حکمت برای زندگی روزمره، از «دانش با ترس خداوند آغاز می‌شود» تا زن شایسته‌ای که «نیرو و شکوه جامهٔ اوست».",
+    "note": [
+      "Persian Bible reading plan (Open Word Bible, build_owb_book --language fa, proverbs.fa): the quotes of Proverbs 1:7 and 31:25 are owb-fa's words. AI-drafted."
+    ]
+  },
   "easter-the-risen-lord": {
     "title": "عید پاک: خداوند برخاسته",
     "description": "هشت روز، از یکشنبهٔ عید پاک تا یکشنبهٔ بعد، هر روز یک فصل دربارهٔ رستاخیز در Open Word Bible: قبر خالی و مریم در باغ، راه عمائوس، مأموریت بزرگ، جوانی که در قبر نشسته بود، صبحانه بر کرانهٔ دریاچه، سخن پولس دربارهٔ نخستین کسی که از مردگان برخاست، تعمیدی که به زندگی تازه می‌انجامد، و آن زنده در میان چراغدان‌ها. هر روز حدود چهار دقیقه.",
