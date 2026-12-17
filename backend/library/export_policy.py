@@ -1250,6 +1250,7 @@ EXPORT_PILOT = frozenset({
     ("genesis", "ar"),
     ("psalms", "ar"),
     ("gospel-of-matthew", "ar"),
+    ("gospel-of-mark", "ar"),
 })
 
 
