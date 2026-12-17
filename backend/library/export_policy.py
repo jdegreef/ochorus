@@ -1279,6 +1279,20 @@ EXPORT_PILOT = frozenset({
     ("philippians", "ar"),
     ("colossians", "ar"),
     ("1-thessalonians", "ar"),
+    ("2-thessalonians", "ar"),
+    ("1-timothy", "ar"),
+    ("2-timothy", "ar"),
+    ("titus", "ar"),
+    ("philemon", "ar"),
+    ("hebrews", "ar"),
+    ("james", "ar"),
+    ("1-peter", "ar"),
+    ("2-peter", "ar"),
+    ("1-john", "ar"),
+    ("2-john", "ar"),
+    ("3-john", "ar"),
+    ("jude", "ar"),
+    ("revelation", "ar"),
 })
 
 
