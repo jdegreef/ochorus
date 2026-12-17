@@ -1206,6 +1206,14 @@ class Command(BaseCommand):
         # "Psalm 23", not "Psalms 23": a chapter of the book can have its own label.
         label = meta.get("chapter_label", source.name)
         summaries = source.chapter_summaries()
+        # An edition may shorten one of OWB's summaries (`"summaries": {"12": …}`
+        # in its book.json): a wordier language can run past the reader's
+        # 420-character card (tests_book_extras), and OWB's own text is kept
+        # everywhere else.
+        for chapter, summary in meta.get("summaries", {}).items():
+            if int(chapter) not in summaries:
+                raise CommandError(f"{code} {lang}: no OWB summary for chapter {chapter} to replace")
+            summaries[int(chapter)] = summary
         bodies += [
             (
                 f"{label} {chapter}",
