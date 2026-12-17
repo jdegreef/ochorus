@@ -1279,6 +1279,7 @@ EXPORT_PILOT = frozenset({
     ("philippians", "tl"),
     ("colossians", "tl"),
     ("1-thessalonians", "tl"),
+    ("2-thessalonians", "tl"),
     # The Arabic Bible: OWB's Arabic Balanced text (build_owb_book --language ar).
     ("genesis", "ar"),
     ("psalms", "ar"),
