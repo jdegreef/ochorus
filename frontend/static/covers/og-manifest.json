@@ -17090,6 +17090,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"fa/daniel": {
+			"ground": "32193f50a0d78acc9f7013658eefec1f0a273ccefb75a66c3575f273c0736e85",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/deuteronomy": {
 			"ground": "9e25f96a2ba046ed0db2656e0e3083682e5389f4c1919033a08c86c359a98c0b",
 			"style": "devotional",
