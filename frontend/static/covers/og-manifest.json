@@ -68054,6 +68054,21 @@
 				515
 			]
 		},
+		"tl/zechariah": {
+			"ground": "e06fa297f13260db21f70c10bde4c08f9ee0eb40bf9847797b698c7577a86e28",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/zephaniah": {
 			"ground": "bc83bf0e0d3b09c34343cc804b76b1e98ac3afa1e788d1cc7c3232beb11f2fe6",
 			"style": "devotional",
