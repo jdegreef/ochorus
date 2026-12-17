@@ -6492,6 +6492,21 @@
 				556
 			]
 		},
+		"ar/1-chronicles": {
+			"ground": "d43a98e815b81a01013af2679e8782f0c0bf35f9abdc8739a5cd75f7462a22e5",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/1-corinthians": {
 			"ground": "6cf2c495d29d1a7d75ab0439d15aff26889a233e2ed039e81ff1b59de312f419",
 			"style": "devotional",
