@@ -8390,6 +8390,21 @@
 				463
 			]
 		},
+		"ar/micah": {
+			"ground": "c9aa86edfe05b81af69a7967632eb7b2b1a559cd735edf3197817194e980875d",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/ministry-of-intercession": {
 			"ground": "b1c4af8c23a06099092ebce5d163d531b7cd9a4083d8bb51557440dc9d9c3491",
 			"style": "devotional",
