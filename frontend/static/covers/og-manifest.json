@@ -17193,6 +17193,21 @@
 				421
 			]
 		},
+		"fa/hebrews": {
+			"ground": "22698448b6fcd97449e7f8a7dda5d332ba19a009756f38dcf3b6ff710bc76a99",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"fa/how-to-succeed-in-the-christian-life": {
 			"ground": "63e894a0965e04fab1d31da350e95d6513ae50c710edd5ce4686a0f999a8e886",
 			"style": "revival",
