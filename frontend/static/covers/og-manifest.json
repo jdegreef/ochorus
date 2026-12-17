@@ -8273,6 +8273,21 @@
 			"caps": false,
 			"sitemark": null
 		},
+		"ar/nehemiah": {
+			"ground": "c610d38c5368ec3c751a74831bfeb98d3a1de17f8dce9110b31f4c4259014154",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"ar/numbers": {
 			"ground": "b00de171a5fb811a98c07dc4fbbeef782082ef8ad59ed66109543e76b3c86cf7",
 			"style": "devotional",
