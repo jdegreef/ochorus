@@ -66677,6 +66677,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/jeremiah": {
+			"ground": "b3b3fc1ce0c7e395cd51b1c7cb9c2d3edccc470bf296128d469af8acd68e9702",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/job": {
 			"ground": "c830ffe8b64f8096ecef0d533c4bbec3b14fb95583430fff2d5def4128e8aee2",
 			"style": "devotional",
