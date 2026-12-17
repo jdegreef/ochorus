@@ -66557,6 +66557,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/judges": {
+			"ground": "b65bb69c49ac6ebb7a2d0345de9b72c820acfee4c8c65648a0f0e8efffdd6d51",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/leviticus": {
 			"ground": "70309623ae704b5a63160d4942cc0d063117d0ab17ea8edb1120858a9f122e63",
 			"style": "devotional",
