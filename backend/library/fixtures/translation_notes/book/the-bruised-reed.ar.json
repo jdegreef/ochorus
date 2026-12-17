@@ -3,780 +3,703 @@
  "slug": "the-bruised-reed",
  "language": "ar",
  "job_issue": 8427,
+ "note": "Re-quoted 2026-12-17 from the Van Dyck (arb-vd) to the Open Word Bible (OWB), Balanced, Arabic (owner decision: the Open Word Bible is Ochorus's one Bible). Mined rows are verbatim owb-ar at English verse numbering; self_rendered rows are fragments, adaptations, or wording the author argues from that OWB lacks.",
  "references": [
-  {
-   "reference": "Matthew 12:20",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "John 1:29",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
   {
    "reference": "2 Corinthians 5:19",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 11:28",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Isaiah 55:1",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 5:3",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 1,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Matthew 12:18",
+   "reference": "Matthew 11:28",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Matthew 12:19",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Matthew 26:33",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 9:36",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Hebrews 2:18",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Acts 9:4",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Luke 2:10",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Matthew 14:27",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 9:6",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Psalms 103:14",
+   "reference": "Hebrews 2:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 9:4",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Luke 2:10",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 14:27",
+   "status": "mined",
+   "chapter": 3,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 103:14",
+   "status": "mined",
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Peter 4:19",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Corinthians 10:13",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Mark 16:7",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ezekiel 34:16",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 40:11",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "John 21:15",
+   "reference": "Mark 16:7",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 4,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Zechariah 4:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Matthew 2:6",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 5,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 8:26",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Psalms 34:18",
+   "reference": "Psalm 34:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Psalms 31:22",
+   "reference": "Psalm 31:22",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Mark 4:38",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Mark 9:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Jonah 2:4",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 7:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Romans 7:25",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Song of Songs 5:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Matthew 8:2",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Matthew 26:41",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Psalms 65:2",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Romans 15:1",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "1 Corinthians 9:22",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Acts 26:27",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 6,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 65:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Mark 9:22",
+   "reference": "Matthew 26:41",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Matthew 8:3",
+   "reference": "Psalm 65:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Psalms 130:4",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 57:16",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 15:1",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 9:22",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Acts 26:27",
+   "status": "mined",
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Zechariah 13:9",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Isaiah 48:10",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 7,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Corinthians 4:1",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 11:12",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 40:1",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 58:1",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Revelation 2:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Jeremiah 48:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 8,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Corinthians 2:7",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "James 3:1",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Corinthians 10:4",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Luke 24:49",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Job 1:9",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 9,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Luke 15:19",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Peter 1:1",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Deuteronomy 6:5",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Song of Solomon 1:5",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "2 Kings 4:40",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 10,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Corinthians 4:6",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 50:11",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Romans 7:13",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Psalms 119:5",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Revelation 3:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Corinthians 10:31",
+   "reference": "Psalm 119:5",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Ephesians 4:18",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Proverbs 13:9",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 11,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Proverbs 27:19",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Psalms 38:9",
+   "reference": "Romans 7:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 12,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 8:26",
+   "status": "mined",
+   "chapter": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Psalm 38:9",
+   "status": "mined",
+   "chapter": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "James 5:17",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Psalms 50:15",
+   "reference": "Psalm 50:15",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 7:7",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Kings 14:13",
+   "reference": "Mark 9:24",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 13,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "James 5:11",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Chronicles 30:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "2 Chronicles 30:19",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 7:17",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Psalms 145:19",
+   "reference": "Psalm 145:19",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Psalms 103:13",
+   "reference": "Psalm 103:13",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "1 Corinthians 1:31",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Matthew 4:6",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 14,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 50:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Ephesians 5:29",
+   "reference": "Isaiah 9:6",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Proverbs 1:31",
-   "status": "self_rendered"
+   "chapter": 16,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Thessalonians 5:19",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "1 Thessalonians 5:20",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Ecclesiastes 4:9",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Luke 24:32",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "1 Chronicles 22:16",
+   "reference": "1 Thessalonians 5:19-20",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Philippians 2:1",
+   "reference": "Philippians 2:1-2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Philippians 2:2",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Ephesians 4:3",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Proverbs 25:11",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "James 3:17",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Psalms 109:16",
+   "reference": "Psalm 109:16",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 17,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Revelation 6:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Matthew 6:10",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 18,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 14:9",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Luke 1:75",
+   "reference": "Luke 1:74-75",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Luke 1:74",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Hosea 11:4",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "2 Peter 1:4",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 19,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 Corinthians 2:15",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Peter 2:12",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Colossians 3:11",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 16:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Timothy 3:9",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 20,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Isaiah 11:2",
+   "reference": "Psalm 122:5",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Psalms 122:3",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Psalms 122:5",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Philippians 1:9",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Proverbs 19:16",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 8:13",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 21,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Romans 9:5",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Matthew 25:29",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Joshua 10:25",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Luke 1:33",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ephesians 2:6",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Corinthians 3:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Psalms 59:11",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Hebrews 12:2",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Song of Songs 8:6",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 John 5:4",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Corinthians 13:8",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Song of Songs 8:7",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 22,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Proverbs 1:17",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "1 John 5:18",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Psalms 86:11",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "status": "self_rendered",
+   "chapter": 23,
+   "why": "Sibbes argues from 'he that is born of God keepeth himself' (our own care to keep ourselves); OWB follows the reading 'the Son ... keeps him', which does not carry his point, so his wording stays."
   },
   {
    "reference": "1 Chronicles 29:18",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Psalms 2:12",
+   "reference": "Psalm 86:11",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 23,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Romans 8:19",
+   "reference": "Psalm 2:12",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Matthew 10:26",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Revelation 11:11",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Job 9:4",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Isaiah 5:20",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Genesis 3:13",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 24,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Thessalonians 1:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Romans 8:19",
+   "status": "mined",
+   "chapter": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Matthew 10:26",
+   "status": "mined",
+   "chapter": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Revelation 19:16",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Job 9:4",
+   "status": "mined",
+   "chapter": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Isaiah 5:20",
+   "status": "mined",
+   "chapter": 25,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ephesians 6:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Psalms 144:1",
+   "reference": "Psalm 144:1",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "John 15:5",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Chronicles 20:12",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 26,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Isaiah 42:3",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Romans 8:6",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "1 Corinthians 4:3",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Luke 2:34",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "2 Thessalonians 2:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 27,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
-   "reference": "Judges 9:54",
+   "reference": "Ephesians 6:10",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "1 Corinthians 15:57",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "Revelation 18:8",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
-  },
-  {
-   "reference": "John 10:16",
-   "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   },
   {
    "reference": "Ephesians 6:16",
    "status": "mined",
-   "source_file": "Van Dyck (arb-vd) Bible text"
+   "chapter": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Judges 9:54",
+   "status": "mined",
+   "chapter": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "1 Corinthians 15:57",
+   "status": "mined",
+   "chapter": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 18:8",
+   "status": "mined",
+   "chapter": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "Revelation 19:16",
+   "status": "mined",
+   "chapter": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
+  },
+  {
+   "reference": "John 10:16",
+   "status": "mined",
+   "chapter": 28,
+   "source_file": "Open Word Bible (OWB), Balanced edition, Arabic"
   }
  ]
 }
