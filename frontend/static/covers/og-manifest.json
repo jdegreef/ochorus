@@ -65637,6 +65637,21 @@
 			"caps": false,
 			"sitemark": "OpenWordBible.org"
 		},
+		"tl/1-john": {
+			"ground": "1a08e8fcf2266a547965b84b4b00cfbc12432dd95dc0544a276f10d204d4cf2e",
+			"style": "devotional",
+			"volume": null,
+			"script": "latin",
+			"fonts": "dbc9f9ad51ecc516cbf7fa352168e7c4c9478491b75455464eb7a745889817e3",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"tl/1-peter": {
 			"ground": "0a08770fe484ceaac4f7bb472c081bf7f8fc24990df1335acbc9fbdd8c8e93a4",
 			"style": "devotional",
