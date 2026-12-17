@@ -18858,6 +18858,21 @@
 				510
 			]
 		},
+		"fa/zephaniah": {
+			"ground": "16c4654ac234bdcb091f1a2de31eaa2ac1b2bc02667a3f34a50c2d4c796a8b3a",
+			"style": "devotional",
+			"volume": null,
+			"script": "arabic",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
+			"art": true,
+			"scrim": 1,
+			"lift": 1,
+			"medallion": null,
+			"layout": "framed-light",
+			"bar": 0,
+			"caps": false,
+			"sitemark": "OpenWordBible.org"
+		},
 		"faithful-unto-death": {
 			"ground": "f2cbdec5e1316fe1b442ee8a8782e9538501c16ccbb131860ec0bd078ce8c635",
 			"style": "originals",
