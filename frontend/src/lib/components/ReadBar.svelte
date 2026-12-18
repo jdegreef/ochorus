@@ -85,6 +85,24 @@
 	:global(body[data-read-bar]) {
 		padding-bottom: 4.5rem;
 	}
+	/* One bottom bar, not two (phone review 2026-12-18): where the phone tab
+	   bar shows, the read bar takes its place while it is up, rather than
+	   stacking on it (the two with the header and a sticky sub-nav were 29% of
+	   the screen). The tab bar slides away and its clearance goes to 0 for
+	   everything under <body>; the read bar then covers the home-indicator
+	   strip itself. The tab bar's own query, so the two always agree. */
+	@media (max-width: 639.98px), (max-height: 499.98px) and (pointer: coarse) {
+		:global(body[data-read-bar]) {
+			--tabbar-h: 0px;
+		}
+		:global(body[data-read-bar] .tabbar) {
+			transform: translateY(100%);
+		}
+		.read-bar {
+			bottom: var(--listenbar-h, 0px);
+			padding-bottom: calc(0.625rem + env(safe-area-inset-bottom));
+		}
+	}
 	@media (min-width: 640px) {
 		.read-bar.until-sm {
 			display: none;

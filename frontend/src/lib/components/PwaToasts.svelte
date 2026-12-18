@@ -4,6 +4,7 @@
 	import { undo } from '$lib/undo.svelte';
 	import { midBook } from '$lib/midBook.svelte';
 	import FavoriteButton from '$lib/components/FavoriteButton.svelte';
+	import Icon from '$lib/components/Icon.svelte';
 	import { page } from '$app/stores';
 	import { install } from '$lib/install.svelte';
 	import { chromeIntentUrl } from '$lib/installPrompt';
@@ -106,9 +107,21 @@
 			</span>
 			<div class="midbook-actions">
 				<a class="btn btn-sm btn-primary" href={w.firstHref} onclick={() => midBook.clear()}>{t('midBook.fromStart')}</a>
-				<a class="btn btn-sm btn-ghost" href={w.bookHref} onclick={() => midBook.clear()}>{t('midBook.aboutBook')}</a>
-				<FavoriteButton kind="book" slug={w.slug} />
-				<button class="pwa-link" onclick={() => midBook.dismiss()}>{t('pwa.dismiss')}</button>
+				<!-- On a phone the card keeps to one action and a close: the
+				     bar's back button already opens the book's page (About, Save),
+				     and the full card sat on a fifth of the chapter's first screen
+				     (phone review 2026-12-18). -->
+				<a class="btn btn-sm btn-ghost midbook-extra" href={w.bookHref} onclick={() => midBook.clear()}
+					>{t('midBook.aboutBook')}</a
+				>
+				<span class="midbook-extra"><FavoriteButton kind="book" slug={w.slug} /></span>
+				<button class="pwa-link midbook-extra" onclick={() => midBook.dismiss()}>{t('pwa.dismiss')}</button>
+				<button
+					class="midbook-close"
+					onclick={() => midBook.dismiss()}
+					aria-label={t('pwa.dismiss')}
+					title={t('pwa.dismiss')}><Icon name="close" size={18} /></button
+				>
 			</div>
 		</div>
 	{/if}
@@ -216,6 +229,35 @@
 		flex-wrap: wrap;
 		align-items: center;
 		gap: 0.5rem;
+	}
+	.midbook-close {
+		display: none;
+	}
+	@media (max-width: 639.98px) {
+		.midbook {
+			gap: 0.25rem;
+			padding-block: 0.4rem;
+		}
+		.midbook-extra {
+			display: none;
+		}
+		.midbook-actions {
+			flex-wrap: nowrap;
+			justify-content: space-between;
+		}
+		.midbook-close {
+			display: inline-grid;
+			place-items: center;
+			width: 2.75rem;
+			height: 2.75rem;
+			margin-inline-end: -0.6rem;
+			color: var(--muted);
+		}
+	}
+	/* A drawer or sheet (the reader's Contents, Text settings) owns the screen:
+	   the card would otherwise sit on top of its list. */
+	:global(body:has(.drawer-panel)) .midbook {
+		display: none;
 	}
 	.install {
 		flex-direction: column;

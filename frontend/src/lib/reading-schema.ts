@@ -443,6 +443,21 @@ export function chapterSegment(slug: string, order: number): string {
 	return String(order - BIBLE_INTRO_CHAPTERS);
 }
 
+/** The chapter number a reader is shown for stored chapter `order`: on a
+ *  Bible book the Bible's own number (Genesis 23, not the stored 24 that counts
+ *  the Introduction), null for its Introduction or Conclusion; elsewhere the
+ *  order itself. */
+export function chapterNumber(slug: string, order: number): number | null {
+	const n = bibleCount(slug);
+	if (n === undefined) return order;
+	const k = order - BIBLE_INTRO_CHAPTERS;
+	return k >= 1 && k <= n ? k : null;
+}
+
+/** How many numbered chapters book `slug` has, given its `stored` count: a
+ *  Bible book's own count (50 for Genesis, not 52), else `stored`. */
+export const chapterTotal = (slug: string, stored: number): number => bibleCount(slug) ?? stored;
+
 /**
  * The stored chapter order a URL segment names, or `null` for one that names
  * no chapter (a word on an ordinary book, `0`, a Bible chapter past the end).

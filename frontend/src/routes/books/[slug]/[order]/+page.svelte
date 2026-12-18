@@ -108,7 +108,7 @@
 		BIBLE_CHAPTERS_INDEXED
 	} from '$lib/seo';
 	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH, coverVariants, isArtCover, landscapeUrl, shareImage } from '$lib/coverArt';
-	import { baseEdition, bookChapterPath, modernChapterPath } from '$lib/reading-schema';
+	import { baseEdition, bookChapterPath, chapterNumber, chapterTotal, isBibleBookSlug, modernChapterPath } from '$lib/reading-schema';
 	import { localizeHref } from '$lib/href';
 	import ReaderControls from '$lib/components/ReaderControls.svelte';
 	import ReaderSiteLinks from '$lib/components/ReaderSiteLinks.svelte';
@@ -681,8 +681,13 @@
 		const w = bookWords;
 		const b = bookForProgress;
 		if (!w || !b) return null;
-		const done = b.chapters.filter((c) => c.order <= chapter.order).length;
-		const total = b.chapters.length;
+		// A Bible book counts its own chapters (Genesis 23 is "23 of 50"), not
+		// the stored rows, whose Introduction and Conclusion add two.
+		const bible = isBibleBookSlug(slug);
+		const total = bible ? chapterTotal(slug, b.chapters.length) : b.chapters.length;
+		const done = bible
+			? Math.min(total, Math.max(0, chapter.order - 1))
+			: b.chapters.filter((c) => c.order <= chapter.order).length;
 		const percent = w.total
 			? Math.min(100, Math.round(((w.before + chapter.word_count) / w.total) * 100))
 			: Math.round((done / total) * 100);
@@ -703,8 +708,11 @@
 	// The slim bar's "1 of 13" — from the book fetch, so it joins the bar once
 	// that lands (the prerendered bar names the chapter alone). Not for a
 	// one-chapter book, as the end card's progress isn't.
+	// The number in "Chapter N": the Bible's own (null on its Introduction or
+	// Conclusion, which say no number), else the stored order.
+	const kickerNumber = $derived(chapterNumber(slug, chapter.order));
 	const chapterPosition = $derived(
-		endProgress && endProgress.total > 1
+		endProgress && endProgress.total > 1 && kickerNumber !== null
 			? t('reader.position')
 					.replace('%n%', String(endProgress.done))
 					.replace('%total%', String(endProgress.total))
@@ -1332,6 +1340,7 @@
 			midBook.landing &&
 			localRecord == null &&
 			order > 1 &&
+			chapterNumber(s, order) !== null &&
 			!deliberateJump &&
 			!planSlug
 		) {
@@ -1339,7 +1348,7 @@
 				slug: s,
 				bookTitle: chapter.book_title,
 				author: chapter.author_name,
-				order,
+				order: chapterNumber(s, order) ?? order,
 				firstHref: chapterHref(1),
 				bookHref: localizeHref(`/books/${s}`)
 			});
@@ -2151,17 +2160,26 @@
 					title={t('reader.backToContents')}
 					><Icon name="chevron-left" size={20} /></a
 				>
-				<div class="min-w-0 flex-1 text-center">
-					<div class="truncate text-small font-semibold text-text">{chapter.book_title}</div>
+				<!-- Where you are, and a tap on it opens the contents (phone review
+				     2026-12-18: it was plain text, so the bar's widest target did
+				     nothing). Spans, as a button holds phrasing content only. -->
+				<button
+					type="button"
+					class="min-h-11 min-w-0 flex-1 text-center"
+					onclick={() => (tocOpen = true)}
+					aria-haspopup="dialog"
+					title={t('reader.contents')}
+				>
+					<span class="block truncate text-small font-semibold text-text">{chapter.book_title}</span>
 					<!-- The chapter's place in the book ("1 of 13") as on the wider bar;
 					     the chapter's name gives way first. -->
-					<div class="flex min-w-0 justify-center gap-1 text-small text-muted">
+					<span class="flex min-w-0 justify-center gap-1 text-small text-muted">
 						<bdi class="truncate">{phoneChapterLine}</bdi>
 						{#if chapterPosition}
 							<span class="sep" aria-hidden="true">·</span><span class="shrink-0 whitespace-nowrap">{chapterPosition}</span>
 						{/if}
-					</div>
-				</div>
+					</span>
+				</button>
 				<button
 					class="btn btn-icon btn-ghost min-w-11 shrink-0"
 					onclick={() => (tocOpen = true)}
@@ -2439,7 +2457,7 @@
 		{/if}
 
 		<p class="eyebrow chapter-kicker mb-1 text-muted">
-			{#if chapter.part}<span lang={contentLang(language)}>{chapter.part.title}</span>{' · '}{/if}{t('continue.chapter')} {chapter.order} · {readingTime(chapter.word_count)}
+			{#if chapter.part}<span lang={contentLang(language)}>{chapter.part.title}</span>{' · '}{/if}{#if kickerNumber !== null}{t('continue.chapter')} {kickerNumber} · {/if}{readingTime(chapter.word_count)}
 			{#if listen.offered}
 				· {listenTime(chapter.word_count, listen.rate)}
 			{/if}

@@ -1896,6 +1896,15 @@ nav.appnav {
 		--appnav-h: 0px;
 	}
 }
+/* The footer starts at the fold, never above it (phone review 2026-12-18):
+   on a page whose content comes from the API (Bookshelf, Notebook, Search,
+   Today) the footer otherwise drew high on the near-empty first paint and was
+   then shoved down: a layout shift of 0.75-1.29 on a phone, a tap landing on
+   the wrong thing. Below the fold, its move doesn't count and can't misdirect
+   a tap. Pages with site chrome only (an embed sizes to its content). */
+.fold-main {
+	min-height: calc(100svh - var(--appnav-h));
+}
 /* The phone app (<html data-app>, set by $lib/platform's startAppShell).
    Unlayered, so it outranks the scoped and utility `top: 0` it adjusts.
    Capacitor 8 runs the web view edge to edge on iOS and Android, so the
@@ -4094,8 +4103,12 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
    its two lines (beauty review #85). Headings only: in running prose the
    character-level break above is right, and auto-phrase would leave ragged
    lines. A browser without it keeps line-break: strict. */
+/* A phrase longer than its column still breaks rather than push the page
+   sideways (/ja/ home's plan card at 360 px, phone review 2026-12-18): anywhere
+   only applies where no phrase break fits. */
 :is(h1, h2, h3, .text-h1, .text-h2, .text-h3):lang(ja) {
 	word-break: auto-phrase;
+	overflow-wrap: anywhere;
 }
 
 /* Arabic is never tracked (beauty review #82). Letter-spacing pulls apart
