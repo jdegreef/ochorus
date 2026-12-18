@@ -95,8 +95,7 @@
 		</p>
 		{#if textPath}
 			<a href={`${textPath}/`} class="read-text mt-4">
-				{t('scripture.readText').replace('%ref%', page.reference)}
-				<Arrow />
+				{t('scripture.readText').replace('%ref%', page.reference)} <Arrow />
 			</a>
 		{/if}
 	</header>
@@ -215,4 +214,5 @@
 		line-height: 1.55;
 	}
 	/* How many chapters treat this verse — the reason it earned its own page. */
+
 </style>

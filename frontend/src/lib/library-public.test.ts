@@ -58,8 +58,8 @@ describe('localized detail fallback', () => {
 		const sermon = await getSermon('s', 'es');
 		expect((sermon as { title: string }).title).toBe('English Sermon');
 		// It tried es first, then fell back to en.
-		const langs = fetchSpy.mock.calls.map(([u]) =>
-			new URL(String(u), 'http://x').searchParams.get('language')
+		const langs = fetchSpy.mock.calls.map(
+			([u]) => new URL(String(u), 'http://x').searchParams.get('language')
 		);
 		expect(langs).toEqual(['es', 'en']);
 	});

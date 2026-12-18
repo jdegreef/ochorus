@@ -135,6 +135,8 @@ export interface Entry {
 	images?: Map<string, string>;
 }
 
+
+
 /**
  * The `<url>` rows for one entry.
  *
@@ -147,10 +149,7 @@ export interface Entry {
  */
 export function urlXml(entry: Entry, only?: string): string {
 	const alts = [...entry.byLocale.entries()]
-		.map(
-			([l, p]) =>
-				`    <xhtml:link rel="alternate" hreflang="${hreflangTag(l)}" href="${loc(l, p)}"/>`
-		)
+		.map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${hreflangTag(l)}" href="${loc(l, p)}"/>`)
 		.join('\n');
 	// x-default follows the head-tag convention (PR #209): the English URL when
 	// the work exists in English, else the first available language.
@@ -310,8 +309,7 @@ export const sections = (): string[] => [
 export const PER_LOCALE_SECTIONS = ['books', 'bible', 'sermons', 'authors'] as const;
 type PerLocaleSection = (typeof PER_LOCALE_SECTIONS)[number];
 
-const localeChildren = (type: PerLocaleSection): string[] =>
-	ADVERTISED_LOCALES.map((l) => `${type}-${l}`);
+const localeChildren = (type: PerLocaleSection): string[] => ADVERTISED_LOCALES.map((l) => `${type}-${l}`);
 
 const PER_LOCALE_RE = new RegExp(`^(${PER_LOCALE_SECTIONS.join('|')})-(.+)$`);
 
@@ -414,9 +412,7 @@ async function build(): Promise<SitemapData> {
 	// The Modern English edition's own rows — the list its route's entry
 	// generator builds from, so every advertised modern chapter is a built page.
 	// Only while `MODERN_EDITIONS_INDEXED` is on.
-	const modernBooks = MODERN_EDITIONS_INDEXED
-		? await listBooks(MODERN_EDITION).catch(() => [])
-		: [];
+	const modernBooks = MODERN_EDITIONS_INDEXED ? await listBooks(MODERN_EDITION).catch(() => []) : [];
 	// The leader's guides: each young-reader hub's `leader_guides`, in every
 	// advertised locale the hub has something in. The English ones are exactly
 	// the guide route's entries; a translated one is built because its book
@@ -590,8 +586,7 @@ async function build(): Promise<SitemapData> {
 	// only, so each has those two URLs. Undated: the copy lives in the
 	// frontend, and no API row says when it last changed.
 	pages.push({ byLocale: new Map(FOR_LOCALES.map((l) => [l, FOR_INDEX])) });
-	for (const link of FOR_LINKS)
-		pages.push({ byLocale: new Map(FOR_LOCALES.map((l) => [l, forPath(link.slug)])) });
+	for (const link of FOR_LINKS) pages.push({ byLocale: new Map(FOR_LOCALES.map((l) => [l, forPath(link.slug)])) });
 
 	// New to the Faith ($lib/newFaith), in each advertised language it is
 	// written in. Undated, like the "Ochorus for …" pages: its words live in the
@@ -727,14 +722,10 @@ async function build(): Promise<SitemapData> {
 	const authorsIn = new Map(
 		advertisedSlices.map((x) => {
 			const works = new Map<string, number>();
-			for (const w of [...x.books, ...x.sermons])
-				works.set(w.author.slug, (works.get(w.author.slug) ?? 0) + 1);
+			for (const w of [...x.books, ...x.sermons]) works.set(w.author.slug, (works.get(w.author.slug) ?? 0) + 1);
 			const bio = new Set(x.authors.filter((a) => a.bio || a.has_long_bio).map((a) => a.slug));
 			const slugs = new Set([...bio, ...works.keys()]);
-			return [
-				x.locale,
-				new Set([...slugs].filter((s) => authorIndexable(bio.has(s), works.get(s) ?? 0)))
-			] as const;
+			return [x.locale, new Set([...slugs].filter((s) => authorIndexable(bio.has(s), works.get(s) ?? 0)))] as const;
 		})
 	);
 	const authorSlugs = new Set([...authorsIn.values()].flatMap((slugs) => [...slugs]));
@@ -902,21 +893,11 @@ async function build(): Promise<SitemapData> {
 			(t) => t.indexable !== false
 		)
 	);
-	pages.push(
-		...collect(
-			'plans',
-			(s) => `/plans/${s}/`,
-			(p, l) => dates.get(l)?.plan.get(p.slug)
-		)
-	);
+	pages.push(...collect('plans', (s) => `/plans/${s}/`, (p, l) => dates.get(l)?.plan.get(p.slug)));
 	// A series has a page only where it has a name and a book (no English
 	// fallback), which is exactly what each locale's list holds.
 	pages.push(
-		...collect(
-			'series',
-			(s) => `/series/${s}/`,
-			(sr, l) => dates.get(l)?.series.get(sr.slug)
-		)
+		...collect('series', (s) => `/series/${s}/`, (sr, l) => dates.get(l)?.series.get(sr.slug))
 	);
 
 	// Scripture pages carry ONE locale, not the advertised set: citations parse
@@ -1084,10 +1065,7 @@ async function build(): Promise<SitemapData> {
 		quotes,
 		// The same list the /glossary/[term] route's entries() builds from; the
 		// one-word pages only while `GLOSSARY_TERMS_INDEXED` ($lib/thinPages).
-		glossary: [
-			'/glossary/',
-			...(GLOSSARY_TERMS_INDEXED ? GLOSSARY_TERMS.map(glossaryHref) : [])
-		].map((path) => ({
+		glossary: ['/glossary/', ...(GLOSSARY_TERMS_INDEXED ? GLOSSARY_TERMS.map(glossaryHref) : [])].map((path) => ({
 			byLocale: new Map([['en', path]] as [string, string][])
 		})),
 		articles: articleEntries,
@@ -1101,9 +1079,7 @@ async function build(): Promise<SitemapData> {
 		// are. English only, like the edition. Dated by the edition's own row.
 		modern: modernBooks.flatMap((b) =>
 			Array.from({ length: b.chapter_count }, (_, i) => ({
-				byLocale: new Map([
-					['en', withTrailingSlash(modernChapterPath(b.slug, i + 1))] as [string, string]
-				]),
+				byLocale: new Map([['en', withTrailingSlash(modernChapterPath(b.slug, i + 1))] as [string, string]]),
 				lastmod: b.updated_at
 			}))
 		)

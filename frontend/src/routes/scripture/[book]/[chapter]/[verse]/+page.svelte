@@ -38,9 +38,7 @@
 
 	// The verse itself, set large beside the classics that cite it — drawn into
 	// the build for every verse page by scripts/build-verse-cards.mjs.
-	const ogImage = $derived(
-		`${SITE_URL}${verseCardUrl(page.book.slug, page.chapter, page.verse ?? 0)}`
-	);
+	const ogImage = $derived(`${SITE_URL}${verseCardUrl(page.book.slug, page.chapter, page.verse ?? 0)}`);
 
 	const crumbs = $derived([
 		{ name: t('common.home'), href: '/' },
@@ -97,8 +95,7 @@
 		</p>
 		{#if textPath}
 			<a href={`${textPath}/`} class="read-text mt-4">
-				{t('scripture.readText').replace('%ref%', `${page.book.title} ${page.chapter}`)}
-				<Arrow />
+				{t('scripture.readText').replace('%ref%', `${page.book.title} ${page.chapter}`)} <Arrow />
 			</a>
 		{/if}
 	</header>
@@ -116,9 +113,9 @@
 	</section>
 
 	<p class="mt-8 text-small">
-		<a class="text-accent hover:underline" href={chapterPath}>
-			{t('scripture.allOf').replace('%reference%', `${page.book.title} ${page.chapter}`)}
-		</a>
+		<a class="text-accent hover:underline" href={chapterPath}
+			>{t('scripture.allOf').replace('%reference%', `${page.book.title} ${page.chapter}`)}</a
+		>
 	</p>
 </div>
 

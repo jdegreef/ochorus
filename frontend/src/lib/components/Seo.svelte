@@ -76,7 +76,9 @@
 	// editions its hreflang names — the share-card twin of hreflang.
 	const ogLocale = $derived(OG_LOCALES[getLocale()]);
 	const ogAlternates = $derived(
-		(hreflang?.alternates ?? []).map((a) => OG_LOCALES[a.loc]).filter((l) => l && l !== ogLocale)
+		(hreflang?.alternates ?? [])
+			.map((a) => OG_LOCALES[a.loc])
+			.filter((l) => l && l !== ogLocale)
 	);
 </script>
 
