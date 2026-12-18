@@ -16,17 +16,12 @@ from django.test import TestCase, override_settings
 from rest_framework.test import APIClient
 
 from accounts.models import AdminCapability, AdminGrant, AdminVerb, UserProfile
+from common.testing import supabase_response as _resp
 from reading.models import Favorite
 
 from .models import AdminAction
 
 SUPABASE = {"SUPABASE_URL": "https://example.supabase.co", "SUPABASE_SERVICE_ROLE_KEY": "srk"}
-
-
-def _resp(status, body=None):
-    return mock.Mock(
-        status_code=status, ok=200 <= status < 300, json=mock.Mock(return_value=body or {})
-    )
 
 
 @override_settings(DEBUG=True, **SUPABASE)

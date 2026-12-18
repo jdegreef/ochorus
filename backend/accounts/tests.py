@@ -1,3 +1,6 @@
+from unittest import mock
+
+import requests
 from django.contrib.auth import get_user_model
 from django.test import TestCase, override_settings
 from rest_framework.test import APIClient
@@ -5,6 +8,7 @@ from rest_framework.test import APIClient
 from accounts.models import UserProfile
 from accounts.permissions import is_admin_user
 from common.env import origin_url
+from common.testing import supabase_response
 from reading.models import ChapterMarks, Favorite, ReadingDay, ReadingProgress
 
 User = get_user_model()
@@ -118,6 +122,64 @@ class MeViewTests(TestCase):
         anon = APIClient()
         self.assertEqual(anon.get("/api/auth/me/").status_code, 401)
         self.assertEqual(anon.delete("/api/auth/me/").status_code, 401)
+
+
+@override_settings(SUPABASE_URL="https://example.supabase.co", SUPABASE_SERVICE_ROLE_KEY="srk")
+class MeDeleteRemovesSignInTests(TestCase):
+    """The reader's own "Delete my account" removes the account outright: the
+    Supabase sign-in first (App Store 5.1.1(v) wants the account gone, not only
+    its data), then every Ochorus row. If Supabase fails, nothing is touched.
+    ``delete_account`` itself (grants, "already gone", no Supabase configured)
+    is covered in ``library.tests_admin_user_delete``; these pin the wiring."""
+
+    def setUp(self):
+        self.user = User.objects.create(
+            username="33333333-3333-3333-3333-333333333333", email="me@example.com"
+        )
+        self.profile = UserProfile.objects.create(
+            user=self.user, supabase_uid=self.user.username, email="me@example.com"
+        )
+        Favorite.objects.create(profile=self.profile, kind="book", slug="humility")
+        self.other_user = User.objects.create(username="44444444-4444-4444-4444-444444444444")
+        self.other = UserProfile.objects.create(
+            user=self.other_user, supabase_uid=self.other_user.username, email="o@example.com"
+        )
+        Favorite.objects.create(profile=self.other, kind="book", slug="humility")
+        self.client = APIClient()
+        self.client.force_authenticate(self.user)
+
+    def _intact(self, user, profile):
+        return (
+            User.objects.filter(pk=user.pk).exists()
+            and UserProfile.objects.filter(pk=profile.pk).exists()
+            and Favorite.objects.filter(profile=profile).exists()
+        )
+
+    @mock.patch("accounts.supabase_admin.requests.request", return_value=supabase_response(200))
+    def test_deletes_only_the_requesters_sign_in_and_rows(self, request):
+        res = self.client.delete("/api/auth/me/")
+        self.assertEqual(res.status_code, 204, res.content)
+        # One Supabase call, for the requester's own sign-in.
+        request.assert_called_once()
+        method, url = request.call_args.args
+        self.assertEqual(method, "delete")
+        self.assertTrue(url.endswith(f"/auth/v1/admin/users/{self.user.username}"))
+        # The Django user goes too, not only the profile.
+        self.assertFalse(User.objects.filter(pk=self.user.pk).exists())
+        self.assertFalse(Favorite.objects.filter(profile_id=self.profile.pk).exists())
+        # Another reader is untouched.
+        self.assertTrue(self._intact(self.other_user, self.other))
+
+    def test_supabase_failure_deletes_nothing(self):
+        for failure in (
+            {"return_value": supabase_response(500)},
+            {"side_effect": requests.ConnectionError("down")},
+        ):
+            with self.subTest(**failure), mock.patch(
+                "accounts.supabase_admin.requests.request", **failure
+            ):
+                self.assertEqual(self.client.delete("/api/auth/me/").status_code, 502)
+                self.assertTrue(self._intact(self.user, self.profile))
 
 
 class SignupSourceViewTests(TestCase):

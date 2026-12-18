@@ -42,3 +42,11 @@ def body_of(words: int, end: str = "") -> str:
     that read whether a chapter stops on terminal punctuation.
     """
     return f"<p>{' '.join(['word'] * words)}{end}</p>"
+
+
+def supabase_response(status: int, body: dict | None = None):
+    """A stand-in for the ``requests`` response ``accounts.supabase_admin``
+    reads: ``status_code``, ``ok`` and ``json()``."""
+    return mock.Mock(
+        status_code=status, ok=200 <= status < 300, json=mock.Mock(return_value=body or {})
+    )

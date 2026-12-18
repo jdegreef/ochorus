@@ -713,10 +713,11 @@ class Auth {
 	}
 
 	/**
-	 * Delete the account: erase all server-side reading data (the profile and,
-	 * via CASCADE, progress/highlights/favorites), then sign out — which also
-	 * wipes the local cache. Resolves false if there's no session or the request
-	 * fails (so the UI can keep the reader on the page).
+	 * Delete the account outright: the API removes the Supabase sign-in, then
+	 * the profile and, via CASCADE, progress/highlights/favorites; then sign
+	 * out — which also wipes the local cache. Resolves false if there's no
+	 * session or the request fails (the API deletes nothing then), so the UI
+	 * can keep the reader on the page.
 	 */
 	async deleteAccount(): Promise<boolean> {
 		if (!this.user) return false;
