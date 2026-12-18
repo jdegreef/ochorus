@@ -144,6 +144,17 @@ export function signInPending(): boolean {
 
 /** Whether an account created at `createdAt` (Supabase's ISO time) is a
  *  brand-new sign-up rather than a returning login: made in the last 15 min. */
+/**
+ * This sign-in CREATED the account: Supabase stamps `last_sign_in_at` on every
+ * sign-in, so on the first one it sits right beside `created_at`. (A time
+ * window alone would also catch a second sign-in minutes later.)
+ */
+function isFirstSignIn(user: { created_at?: string; last_sign_in_at?: string } | null | undefined) {
+	const created = Date.parse(user?.created_at ?? '');
+	const last = Date.parse(user?.last_sign_in_at ?? '');
+	return Number.isFinite(created) && Number.isFinite(last) && Math.abs(last - created) < 60 * 1000;
+}
+
 function isNewAccount(createdAt: string | null | undefined): boolean {
 	const created = createdAt ? Date.parse(createdAt) : NaN;
 	return Number.isFinite(created) && Date.now() - created <= 15 * 60 * 1000;
@@ -554,11 +565,16 @@ class Auth {
 		const got = await appleSignIn(nonce.hashed);
 		if (got === 'cancelled') return null;
 		if (got === 'failed') return 'unexpected_failure';
-		const { user, error } = await this.#tradeIdToken(sb, 'apple', got.idToken, nonce.raw);
-		if (error) return error;
+		// Set before the trade: the auth listener pulls the profile as soon as
+		// the session lands, possibly before the trade below resolves.
 		this.#appleName = [got.givenName, got.familyName].filter(Boolean).join(' ');
+		const { user, error } = await this.#tradeIdToken(sb, 'apple', got.idToken, nonce.raw);
+		if (error) {
+			this.#appleName = '';
+			return error;
+		}
 		const email = user?.email ?? '';
-		if (/@privaterelay\.appleid\.com$/i.test(email) && isNewAccount(user?.created_at)) {
+		if (/@privaterelay\.appleid\.com$/i.test(email) && isFirstSignIn(user)) {
 			this.appleRelayPrompt = got.authorizationCode;
 		}
 		return null;
@@ -583,13 +599,18 @@ class Auth {
 	 * "I already have an account" on the Hide My Email prompt: delete the
 	 * empty account the Apple sign-in just created (revoking Apple with the
 	 * code from that sign-in), so the reader can sign in the way they did on
-	 * the website. Resolves false if the deletion failed.
+	 * the website. The sign-in merged this device's reading into the empty
+	 * account; it is put back on the device after the deletion's sign-out wipe,
+	 * so the next sign-in carries it to the reader's real account. Resolves
+	 * false if the deletion failed (the prompt stays up to say so).
 	 */
 	async undoAppleSignup(): Promise<boolean> {
-		const code = this.appleRelayPrompt ?? '';
+		await this.#revokeApple(this.appleRelayPrompt ?? '');
+		const kept = readingSync.takeDeviceData();
+		if (!(await this.#deleteSignedInAccount())) return false;
+		readingSync.putBack(kept);
 		this.appleRelayPrompt = null;
-		await this.#revokeApple(code);
-		return this.#deleteSignedInAccount();
+		return true;
 	}
 
 	/**
@@ -676,13 +697,15 @@ class Auth {
 
 	/** Pull the saved profile and apply reading preferences locally. */
 	async #pullProfile() {
+		// Apple's name is for the account that just signed in, this pull only.
+		const appleName = this.#appleName;
+		this.#appleName = '';
 		try {
 			const p = await apiFetch<Profile>('/api/auth/me/');
 			this.isAdmin = !!p.is_admin;
 			this.scopes = p.scopes ?? [];
 			this.displayName = p.display_name || '';
-			if (this.#appleName && !this.displayName) this.setDisplayName(this.#appleName);
-			this.#appleName = '';
+			if (appleName && !this.displayName) this.setDisplayName(appleName);
 			// Blank theme = no saved prefs yet (see UserProfile.theme): the
 			// account's values are model defaults, so it takes this device's.
 			const fresh = !p.theme;

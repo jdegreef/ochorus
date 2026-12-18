@@ -38,7 +38,7 @@ const appleOk = {
 	familyName: 'Hopper'
 };
 const signedIn = (email: string, createdAt = new Date().toISOString()) => ({
-	data: { user: { email, created_at: createdAt } },
+	data: { user: { email, created_at: createdAt, last_sign_in_at: new Date().toISOString() } },
 	error: null
 });
 
@@ -111,9 +111,9 @@ describe('Sign in with Apple', () => {
 		expect(auth.appleRelayPrompt).toBe('code-1');
 	});
 
-	it('does not ask a returning Hide My Email reader', async () => {
+	it('does not ask a returning Hide My Email reader, even minutes after signing up', async () => {
 		sb.signInWithIdToken.mockResolvedValue(
-			signedIn('x7k2q9@privaterelay.appleid.com', '2026-01-01T00:00:00Z')
+			signedIn('x7k2q9@privaterelay.appleid.com', new Date(Date.now() - 5 * 60 * 1000).toISOString())
 		);
 		const auth = await load();
 		await auth.signInWithApple();
@@ -168,5 +168,23 @@ describe('deleting an Apple account', () => {
 		expect(platform.appleSignIn).not.toHaveBeenCalled();
 		expect(paths()).toEqual(['POST /api/auth/apple/revoke/', 'DELETE /api/auth/me/']);
 		expect(auth.appleRelayPrompt).toBeNull();
+	});
+
+	it('keeps the prompt up when the deletion fails', async () => {
+		const auth = await appleReader();
+		auth.appleRelayPrompt = 'code-from-sign-in';
+		api.apiFetch.mockImplementation(async (path: string, init?: { method?: string }) => {
+			if (init?.method === 'DELETE') throw new Error('offline');
+		});
+		expect(await auth.undoAppleSignup()).toBe(false);
+		expect(auth.appleRelayPrompt).toBe('code-from-sign-in');
+	});
+
+	it('puts the device’s reading back after undoing the sign-up', async () => {
+		localStorage.setItem('ochorus:progress', '{"book:x":1}');
+		const auth = await appleReader();
+		auth.appleRelayPrompt = 'code-from-sign-in';
+		expect(await auth.undoAppleSignup()).toBe(true);
+		expect(localStorage.getItem('ochorus:progress')).toBe('{"book:x":1}');
 	});
 });

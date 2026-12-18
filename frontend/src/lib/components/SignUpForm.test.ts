@@ -8,6 +8,7 @@ const auth = vi.hoisted(() => ({
 	enabled: true,
 	// The website: Google offered, emailed links (not codes).
 	googleEnabled: true,
+	socialEnabled: true,
 	emailCodes: false,
 	initialized: true,
 	user: null as { email: string } | null,

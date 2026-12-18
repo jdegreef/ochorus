@@ -158,7 +158,9 @@ export async function appleSignIn(hashedNonce: string): Promise<AppleSignInResul
 		await appleSetup;
 		const { result } = await SocialLogin.login({
 			provider: 'apple',
-			options: { scopes: ['name', 'email'], nonce: hashedNonce }
+			// No `scopes`: the plugin casts them straight to ASAuthorization.Scope
+			// (raw "full_name"), and its default is already [.fullName, .email].
+			options: { nonce: hashedNonce }
 		});
 		if (!result.idToken) return 'failed';
 		return {

@@ -15,13 +15,16 @@
 	 */
 	const t = i18n.t;
 	let busy = $state(false);
+	let failed = $state(false);
 
 	const keep = () => (auth.appleRelayPrompt = null);
 	async function existing() {
 		busy = true;
+		failed = false;
 		const undone = await auth.undoAppleSignup();
 		busy = false;
 		if (undone) goto(localizeHref('/login'));
+		else failed = true;
 	}
 </script>
 
@@ -38,4 +41,5 @@
 		<button class="btn btn-primary" onclick={keep} disabled={busy}>{t('appleRelay.new')}</button>
 		<button class="btn btn-ghost" onclick={existing} disabled={busy}>{t('appleRelay.existing')}</button>
 	</div>
+	{#if failed}<p role="alert" class="mt-3 mb-0 text-small text-danger">{t('authErr.generic')}</p>{/if}
 </ModalShell>
