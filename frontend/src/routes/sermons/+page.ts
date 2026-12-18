@@ -174,7 +174,8 @@
 // #1213). Rebuilds the localized /sw/sermons and /lg/sermons shelves.
 // prerender refresh 2026-08-21: the-joy-of-the-lord.pt (job #775, PR #1008)
 // prerender refresh 2026-08-20: himself.hi (job #700, PR #1004)
-import { listSermonQuotes, listSermons, type SavedQuote } from '$lib/library-public';
+import { listSermonQuotes, type SavedQuote } from '$lib/library-public';
+import { listShelfSermons } from '$lib/shelfPack';
 import { shelfVerse } from '$lib/shelfVerse';
 import { loadShelf } from '$lib/loadShelf';
 import { getLang } from '$lib/lang.svelte';
@@ -344,7 +345,7 @@ export const load: PageLoad = async ({ fetch }) => {
 	// may fail the shelf. Quotations are English-only (quote_seed), so other
 	// shelves don't ask.
 	const [{ items, loadError }, verse, quotes] = await Promise.all([
-		loadShelf(listSermons(lang, fetch)),
+		loadShelf(listShelfSermons(lang, fetch)),
 		shelfVerse(lang, 'hearing'),
 		lang === 'en' ? listSermonQuotes(fetch).catch((): SavedQuote[] => []) : ([] as SavedQuote[])
 	]);
