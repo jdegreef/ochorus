@@ -578,7 +578,14 @@
 					<button
 						class="navsearch"
 						class:navsearch-away={heroSearch.visible}
-						onclick={() => paletteUi.openPalette()}
+						onclick={() => {
+							// On a phone the search page is the search screen: full height,
+							// recent searches and suggestions, no keyboard-hint row. The
+							// palette (a desktop pop-over, still ⌘K) hid its results under
+							// the keyboard there (phone review 2026-12-18).
+							if (window.matchMedia('(max-width: 639.98px)').matches) goto(localizeSlashed('/search'));
+							else paletteUi.openPalette();
+						}}
 						onpointerenter={() => commandPalette.load()}
 						onfocus={() => commandPalette.load()}
 						aria-label={t('nav.search')}
