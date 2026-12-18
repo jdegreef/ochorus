@@ -121,6 +121,7 @@ export const PORTRAIT_POSITION: Record<string, string> = {
 	'john-owen': '50% 0%', // Greenhill portrait; face at ~31% of a 0.81 plate
 	'john-r-mott': '50% 0%', // 1910 Review of Reviews bust; face at ~28% of a 0.81 plate
 	'john-stott': '50% 0%', // photograph, bust; face at ~25% of a 0.73 plate
+	'john-sung': '50% 0%', // 1935 Singapore group photo cropped to the man; face at ~25% of a 0.79 plate
 	'john-wesley': '50% 0%',
 	'jonathan-edwards': '50% 0%',
 	'josephine-bakhita': '50% 21%', // studio photo cropped to a bust; face at ~39% of a 0.75 plate
