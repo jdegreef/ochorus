@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { scriptureIndexable } from '$lib/thinPages';
 	import { bibleTextPath, bookChapterPath } from '$lib/reading-schema';
 	import Arrow from '$lib/components/Arrow.svelte';
 	import { scriptureBookHref, type ScripturePage, SCRIPTURE_OG } from '$lib/library-public';
@@ -81,6 +82,7 @@
 	{hreflang}
 	structuredData={[crumbsLd, quotesLd]}
 	{...SCRIPTURE_OG}
+	noindex={!scriptureIndexable({ verse: null, citing_count: page.citing_count })}
 />
 
 <div class="page-col px-5 py-10">
@@ -93,7 +95,8 @@
 		</p>
 		{#if textPath}
 			<a href={`${textPath}/`} class="read-text mt-4">
-				{t('scripture.readText').replace('%ref%', page.reference)} <Arrow />
+				{t('scripture.readText').replace('%ref%', page.reference)}
+				<Arrow />
 			</a>
 		{/if}
 	</header>
@@ -212,5 +215,4 @@
 		line-height: 1.55;
 	}
 	/* How many chapters treat this verse — the reason it earned its own page. */
-
 </style>

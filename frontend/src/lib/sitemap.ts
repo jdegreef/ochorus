@@ -60,6 +60,7 @@ import { ADVERTISED_LOCALES, UNADVERTISED_LOCALES } from '$lib/advertised-locale
 import { ERAS, eraOf } from '$lib/eras';
 import { shareImage } from '$lib/coverArt';
 import { absUrl, BIBLE_CHAPTERS_INDEXED, hreflangTag, MODERN_EDITIONS_INDEXED } from '$lib/seo';
+import { authorIndexable, GLOSSARY_TERMS_INDEXED, scriptureIndexable } from '$lib/thinPages';
 import { xmlEscape } from '$lib/xml';
 import { ORIGINALS_PATH, ORIGINALS_SLUG, hasBylinePage } from '$lib/originals';
 import { BIBLE_PATH, BIBLE_SERIES, BIBLE_STORY_PATH, bibleIn, isBibleBook } from '$lib/bible';
@@ -134,8 +135,6 @@ export interface Entry {
 	images?: Map<string, string>;
 }
 
-
-
 /**
  * The `<url>` rows for one entry.
  *
@@ -148,7 +147,10 @@ export interface Entry {
  */
 export function urlXml(entry: Entry, only?: string): string {
 	const alts = [...entry.byLocale.entries()]
-		.map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${hreflangTag(l)}" href="${loc(l, p)}"/>`)
+		.map(
+			([l, p]) =>
+				`    <xhtml:link rel="alternate" hreflang="${hreflangTag(l)}" href="${loc(l, p)}"/>`
+		)
 		.join('\n');
 	// x-default follows the head-tag convention (PR #209): the English URL when
 	// the work exists in English, else the first available language.
@@ -308,17 +310,13 @@ export const sections = (): string[] => [
 export const PER_LOCALE_SECTIONS = ['books', 'bible', 'sermons', 'authors'] as const;
 type PerLocaleSection = (typeof PER_LOCALE_SECTIONS)[number];
 
-const localeChildren = (type: PerLocaleSection): string[] => ADVERTISED_LOCALES.map((l) => `${type}-${l}`);
+const localeChildren = (type: PerLocaleSection): string[] =>
+	ADVERTISED_LOCALES.map((l) => `${type}-${l}`);
 
 const PER_LOCALE_RE = new RegExp(`^(${PER_LOCALE_SECTIONS.join('|')})-(.+)$`);
 
-/**
- * How many citing passages a chapter-level scripture page needs before the
- * sitemap advertises it. Deliberately ABOVE the API's build floor
- * (`scripture_graph.CHAPTER_FLOOR`, 3): that one decides whether a page is
- * worth a URL at all, this one whether it is worth a crawl we ask for.
- */
-export const SCRIPTURE_SITEMAP_FLOOR = 6;
+/** Re-exported: the floor lives with the other thin-page rules. */
+export { SCRIPTURE_SITEMAP_FLOOR } from '$lib/thinPages';
 
 /** The `<loc>` of a child sitemap. Root-level, deliberately — see sitemap.xml. */
 export const sectionUrl = (section: string) => `${SITE_URL}/sitemap-${section}.xml`;
@@ -416,7 +414,9 @@ async function build(): Promise<SitemapData> {
 	// The Modern English edition's own rows — the list its route's entry
 	// generator builds from, so every advertised modern chapter is a built page.
 	// Only while `MODERN_EDITIONS_INDEXED` is on.
-	const modernBooks = MODERN_EDITIONS_INDEXED ? await listBooks(MODERN_EDITION).catch(() => []) : [];
+	const modernBooks = MODERN_EDITIONS_INDEXED
+		? await listBooks(MODERN_EDITION).catch(() => [])
+		: [];
 	// The leader's guides: each young-reader hub's `leader_guides`, in every
 	// advertised locale the hub has something in. The English ones are exactly
 	// the guide route's entries; a translated one is built because its book
@@ -590,7 +590,8 @@ async function build(): Promise<SitemapData> {
 	// only, so each has those two URLs. Undated: the copy lives in the
 	// frontend, and no API row says when it last changed.
 	pages.push({ byLocale: new Map(FOR_LOCALES.map((l) => [l, FOR_INDEX])) });
-	for (const link of FOR_LINKS) pages.push({ byLocale: new Map(FOR_LOCALES.map((l) => [l, forPath(link.slug)])) });
+	for (const link of FOR_LINKS)
+		pages.push({ byLocale: new Map(FOR_LOCALES.map((l) => [l, forPath(link.slug)])) });
 
 	// New to the Faith ($lib/newFaith), in each advertised language it is
 	// written in. Undated, like the "Ochorus for …" pages: its words live in the
@@ -719,17 +720,22 @@ async function build(): Promise<SitemapData> {
 	}
 
 	// Author pages prerender for every locale but are advertised only where the
-	// writer has a bio, a book or a sermon in that language — `hasOwnContent`,
-	// which the page uses to noindex the rest. Keep the two in step. The alternates are then only the real ones, as for books.
+	// writer has a bio, or `AUTHOR_MIN_WORKS` works, in that language —
+	// `authorIndexable` ($lib/thinPages), which the page uses (via
+	// `hasOwnContent`) to noindex the rest. The alternates are then only the
+	// real ones, as for books.
 	const authorsIn = new Map(
-		advertisedSlices.map((x) => [
-			x.locale,
-			new Set([
-				...x.authors.map((a) => a.slug),
-				...x.books.map((b) => b.author.slug),
-				...x.sermons.map((s) => s.author.slug)
-			])
-		])
+		advertisedSlices.map((x) => {
+			const works = new Map<string, number>();
+			for (const w of [...x.books, ...x.sermons])
+				works.set(w.author.slug, (works.get(w.author.slug) ?? 0) + 1);
+			const bio = new Set(x.authors.filter((a) => a.bio || a.has_long_bio).map((a) => a.slug));
+			const slugs = new Set([...bio, ...works.keys()]);
+			return [
+				x.locale,
+				new Set([...slugs].filter((s) => authorIndexable(bio.has(s), works.get(s) ?? 0)))
+			] as const;
+		})
 	);
 	const authorSlugs = new Set([...authorsIn.values()].flatMap((slugs) => [...slugs]));
 	// The imprint and the translation are not people and have no author page —
@@ -896,11 +902,21 @@ async function build(): Promise<SitemapData> {
 			(t) => t.indexable !== false
 		)
 	);
-	pages.push(...collect('plans', (s) => `/plans/${s}/`, (p, l) => dates.get(l)?.plan.get(p.slug)));
+	pages.push(
+		...collect(
+			'plans',
+			(s) => `/plans/${s}/`,
+			(p, l) => dates.get(l)?.plan.get(p.slug)
+		)
+	);
 	// A series has a page only where it has a name and a book (no English
 	// fallback), which is exactly what each locale's list holds.
 	pages.push(
-		...collect('series', (s) => `/series/${s}/`, (sr, l) => dates.get(l)?.series.get(sr.slug))
+		...collect(
+			'series',
+			(s) => `/series/${s}/`,
+			(sr, l) => dates.get(l)?.series.get(sr.slug)
+		)
 	);
 
 	// Scripture pages carry ONE locale, not the advertised set: citations parse
@@ -934,9 +950,8 @@ async function build(): Promise<SitemapData> {
 	//
 	// Each is dated by the newest edit among the books it quotes (the API's
 	// `updated_at`), and the hub by the newest of those.
-	const advertisedScripture = scripturePages.filter(
-		(p) => p.verse === null && p.citing_count >= SCRIPTURE_SITEMAP_FLOOR
-	);
+	// Since 2026-12-18 the pages left out here also say noindex (`$lib/thinPages`).
+	const advertisedScripture = scripturePages.filter(scriptureIndexable);
 	// Book → newest edit among its advertised chapters (`bump` keeps the max).
 	const scriptureByBook = new Map<string, string>();
 	for (const p of advertisedScripture) {
@@ -1067,8 +1082,12 @@ async function build(): Promise<SitemapData> {
 		sermons,
 		scripture,
 		quotes,
-		// The same list the /glossary/[term] route's entries() builds from.
-		glossary: ['/glossary/', ...GLOSSARY_TERMS.map(glossaryHref)].map((path) => ({
+		// The same list the /glossary/[term] route's entries() builds from; the
+		// one-word pages only while `GLOSSARY_TERMS_INDEXED` ($lib/thinPages).
+		glossary: [
+			'/glossary/',
+			...(GLOSSARY_TERMS_INDEXED ? GLOSSARY_TERMS.map(glossaryHref) : [])
+		].map((path) => ({
 			byLocale: new Map([['en', path]] as [string, string][])
 		})),
 		articles: articleEntries,
@@ -1082,7 +1101,9 @@ async function build(): Promise<SitemapData> {
 		// are. English only, like the edition. Dated by the edition's own row.
 		modern: modernBooks.flatMap((b) =>
 			Array.from({ length: b.chapter_count }, (_, i) => ({
-				byLocale: new Map([['en', withTrailingSlash(modernChapterPath(b.slug, i + 1))] as [string, string]]),
+				byLocale: new Map([
+					['en', withTrailingSlash(modernChapterPath(b.slug, i + 1))] as [string, string]
+				]),
 				lastmod: b.updated_at
 			}))
 		)

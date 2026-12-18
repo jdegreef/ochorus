@@ -54,55 +54,87 @@ vi.mock('$lib/library-public', () => {
 		getAudienceShelf: async (audience: string, l = 'en') => {
 			if (audience !== 'young_readers') throw new Error(`teens hub asked for ${l}`);
 			if (l === 'es') throw new Error('asked for a locale the hub is not in');
-			const pp = { slug: 'pilgrims-progress-children', updated_at: l === 'sw' ? '2026-09-20T00:00:00Z' : undefined };
+			const pp = {
+				slug: 'pilgrims-progress-children',
+				updated_at: l === 'sw' ? '2026-09-20T00:00:00Z' : undefined
+			};
 			return { leader_guides: l === 'en' || l === 'sw' ? [pp] : [] };
 		},
 		// One article in English and Swahili, none in Spanish.
 		listArticles: async (l = 'en') =>
 			l === 'en'
-				? [{ slug: 'how-to-pray', updated_at: '2026-09-01T00:00:00Z', topics: [{ slug: 'prayer', title: 'Prayer' }] }]
+				? [
+						{
+							slug: 'how-to-pray',
+							updated_at: '2026-09-01T00:00:00Z',
+							topics: [{ slug: 'prayer', title: 'Prayer' }]
+						}
+					]
 				: l === 'sw'
 					? [{ slug: 'how-to-pray', updated_at: '2026-09-15T00:00:00Z', topics: [] }]
 					: [],
-		// A writer on the English shelf only, and one whose sole Swahili presence
-		// is a book (no bio there) — enough to tell "every locale" from "where
-		// they have something".
+		// Two writers with an English bio; Murray's Swahili presence is two
+		// books (no bio there), enough to index his page there ($lib/thinPages).
 		listAuthors: async (l = 'en') =>
-			l === 'en' ? [author('andrew-murray'), author('e-m-bounds')] : [],
+			l === 'en'
+				? [
+						{ ...author('andrew-murray'), bio: 'A life.' },
+						{ ...author('e-m-bounds'), bio: 'A life.' }
+					]
+				: [],
 		// Two Modern English editions — never listed while MODERN_EDITIONS_INDEXED is off.
 		listBooks: async (l = 'en') =>
 			l === 'en-modern'
 				? [
-						{ slug: 'humility', chapter_count: 2, updated_at: '2026-09-10T10:00:00Z', source_type: 'ai_translation' },
-						{ slug: 'grace', chapter_count: 3, updated_at: '2026-09-10T10:00:00Z', source_type: 'ai_translation' }
-					]
-				: l === 'sw'
-				? [
 						{
 							slug: 'humility',
 							chapter_count: 2,
-							author: author('andrew-murray'),
-							updated_at: '2026-08-25T10:00:00Z',
-							source_type: swahili.original ? 'public_domain' : 'ai_translation',
-							topics: [{ slug: 'prayer', title: 'Maombi' }],
-							series: { slug: 'rooted', title: 'Rooted', position: 1, total: 2 }
+							updated_at: '2026-09-10T10:00:00Z',
+							source_type: 'ai_translation'
 						},
 						{
-							slug: 'with-christ',
-							author: author('andrew-murray'),
-							updated_at: '2026-09-02T10:00:00Z',
-							topics: [],
-							series: null
-						},
-						...swahili.bible
+							slug: 'grace',
+							chapter_count: 3,
+							updated_at: '2026-09-10T10:00:00Z',
+							source_type: 'ai_translation'
+						}
 					]
-				: l === 'en'
-					? english.books
-					: [],
+				: l === 'sw'
+					? [
+							{
+								slug: 'humility',
+								chapter_count: 2,
+								author: author('andrew-murray'),
+								updated_at: '2026-08-25T10:00:00Z',
+								source_type: swahili.original ? 'public_domain' : 'ai_translation',
+								topics: [{ slug: 'prayer', title: 'Maombi' }],
+								series: { slug: 'rooted', title: 'Rooted', position: 1, total: 2 }
+							},
+							{
+								slug: 'with-christ',
+								author: author('andrew-murray'),
+								updated_at: '2026-09-02T10:00:00Z',
+								topics: [],
+								series: null
+							},
+							...swahili.bible
+						]
+					: l === 'en'
+						? english.books
+						: [],
 		// A place hub in English and Swahili, none in Spanish.
 		listHubs: async (l = 'en') =>
 			l === 'en' || l === 'sw'
-				? [{ kind: 'place', slug: 'wales', region: null, members: ['andrew-murray'], name: 'Wales', label: 'Wales' }]
+				? [
+						{
+							kind: 'place',
+							slug: 'wales',
+							region: null,
+							members: ['andrew-murray'],
+							name: 'Wales',
+							label: 'Wales'
+						}
+					]
 				: [],
 		listPlans: async (l = 'en') =>
 			l === 'sw' ? [{ slug: 'humility-in-12', covers: [{ slug: 'humility' }] }] : [],
@@ -178,10 +210,7 @@ describe('a per-locale child sitemap', () => {
 	});
 
 	it('leaves no blank line where a skipped entry would have been', () => {
-		const xml = urlsetXml(
-			[entry({ en: '/a/' }), entry({ sw: '/b/' }), entry({ en: '/c/' })],
-			'en'
-		);
+		const xml = urlsetXml([entry({ en: '/a/' }), entry({ sw: '/b/' }), entry({ en: '/c/' })], 'en');
 		expect(xml).not.toMatch(/\n\n/);
 		expect([...xml.matchAll(/<loc>/g)]).toHaveLength(2);
 	});
@@ -231,9 +260,9 @@ describe('urlXml without a locale filter', () => {
 	});
 
 	it('carries lastmod as a bare date when there is one, and omits it otherwise', () => {
-		expect(
-			urlXml(entry({ en: '/books/x/' }, '2026-08-25T19:55:13Z'))
-		).toContain('<lastmod>2026-08-25</lastmod>');
+		expect(urlXml(entry({ en: '/books/x/' }, '2026-08-25T19:55:13Z'))).toContain(
+			'<lastmod>2026-08-25</lastmod>'
+		);
 		expect(urlXml(entry({ en: '/books/x/' }))).not.toContain('<lastmod>');
 	});
 });
@@ -251,7 +280,10 @@ describe('sections', () => {
 		// The one chapter per book that came back (see sections()): not the full
 		// per-locale set, which stays unlisted.
 		expect(sections()).toContain('chapters');
-		const d = data({ chapters: [chapter, entry({ en: '/books/humility/2/' })], openings: [chapter] });
+		const d = data({
+			chapters: [chapter, entry({ en: '/books/humility/2/' })],
+			openings: [chapter]
+		});
 		expect(sectionEntries(d, 'chapters')).toEqual([chapter]);
 		expect(sectionLocale('chapters')).toBeUndefined();
 	});
@@ -414,8 +446,22 @@ describe('build() chapter entries', () => {
 
 	it('advertises where an English book’s own text starts, past its front matter', async () => {
 		english.books = [
-			{ slug: 'pilgrims-progress', chapter_count: 3, series: null, topics: [], source_type: 'public_domain', author: { slug: 'john-bunyan', name: 'John Bunyan' } },
-			{ slug: 'humility', chapter_count: 2, series: null, topics: [], source_type: 'public_domain', author: { slug: 'andrew-murray', name: 'Andrew Murray' } }
+			{
+				slug: 'pilgrims-progress',
+				chapter_count: 3,
+				series: null,
+				topics: [],
+				source_type: 'public_domain',
+				author: { slug: 'john-bunyan', name: 'John Bunyan' }
+			},
+			{
+				slug: 'humility',
+				chapter_count: 2,
+				series: null,
+				topics: [],
+				source_type: 'public_domain',
+				author: { slug: 'andrew-murray', name: 'Andrew Murray' }
+			}
 		];
 		resetSitemapData();
 		try {
@@ -439,8 +485,21 @@ describe('build() chapter entries', () => {
 	it('lists every chapter of a Bible book past its opening, and no other book’s', async () => {
 		const bible = { slug: 'the-bible', title: 'The Bible', position: 19, total: 66 };
 		english.books = [
-			{ slug: 'psalms', chapter_count: 3, series: bible, updated_at: '2026-11-01T00:00:00Z', topics: [], author: { slug: 'open-word-bible', name: 'Open Word Bible' } },
-			{ slug: 'humility', chapter_count: 2, series: null, topics: [], author: { slug: 'andrew-murray', name: 'Andrew Murray' } }
+			{
+				slug: 'psalms',
+				chapter_count: 3,
+				series: bible,
+				updated_at: '2026-11-01T00:00:00Z',
+				topics: [],
+				author: { slug: 'open-word-bible', name: 'Open Word Bible' }
+			},
+			{
+				slug: 'humility',
+				chapter_count: 2,
+				series: null,
+				topics: [],
+				author: { slug: 'andrew-murray', name: 'Andrew Murray' }
+			}
 		];
 		resetSitemapData();
 		try {
@@ -465,7 +524,15 @@ describe('build() chapter entries', () => {
 		// (chapter 1) stays gated.
 		const bible = { slug: 'the-bible', title: 'Biblia', position: 19, total: 66 };
 		swahili.bible = [
-			{ slug: 'psalms', chapter_count: 3, series: bible, source_type: 'ai_translation', updated_at: '2026-11-02T00:00:00Z', topics: [], author: { slug: 'open-word-bible', name: 'Open Word Bible' } }
+			{
+				slug: 'psalms',
+				chapter_count: 3,
+				series: bible,
+				source_type: 'ai_translation',
+				updated_at: '2026-11-02T00:00:00Z',
+				topics: [],
+				author: { slug: 'open-word-bible', name: 'Open Word Bible' }
+			}
 		];
 		resetSitemapData();
 		try {
@@ -651,7 +718,6 @@ describe('build() the Bible hub', () => {
 		for (const path of ['/bible/', '/bible/story/', '/open-word-bible/'])
 			expect([...at(path)!.byLocale.keys()], path).toEqual(['sw']);
 	});
-
 });
 
 describe('build() sermons on a book of the Bible', () => {

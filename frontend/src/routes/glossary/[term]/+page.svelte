@@ -1,10 +1,18 @@
 <script lang="ts">
+	import { GLOSSARY_TERMS_INDEXED } from '$lib/thinPages';
 	import { SITE_URL } from '$lib/config';
 	import { jsonLd, breadcrumbLd, hreflangFor, absUrl } from '$lib/seo';
 	import Arrow from '$lib/components/Arrow.svelte';
 	import Breadcrumb from '$lib/components/Breadcrumb.svelte';
 	import Seo from '$lib/components/Seo.svelte';
-	import { definitionOf, glossaryHref, headOf, relatedTerms, titleCase, wordFamily } from '$lib/glossary';
+	import {
+		definitionOf,
+		glossaryHref,
+		headOf,
+		relatedTerms,
+		titleCase,
+		wordFamily
+	} from '$lib/glossary';
 	import type { WordPassage, WordVerse } from '$lib/library-public';
 	import Portrait from '$lib/components/Portrait.svelte';
 	import { i18n } from '$lib/i18n.svelte';
@@ -27,7 +35,9 @@
 
 	// English literals: the word, its definition and the passages are English
 	// content; the chrome around them is catalogued.
-	const title = $derived(`${titleCase(term)} — meaning in the Bible and Christian classics — Ochorus`);
+	const title = $derived(
+		`${titleCase(term)} — meaning in the Bible and Christian classics — Ochorus`
+	);
 	const description = $derived(
 		`What does “${term}” mean? ${definition} ` +
 			(passages.length
@@ -66,6 +76,7 @@
 	{hreflang}
 	ogImage={absUrl('/og/default.png')}
 	structuredData={[crumbsLd, termLd]}
+	noindex={!GLOSSARY_TERMS_INDEXED}
 />
 
 <div class="page-col px-5 py-10">
@@ -102,9 +113,16 @@
 					<li class="passage verse">
 						<p class="excerpt" lang="en">{v.before}<mark>{v.match}</mark>{v.after}</p>
 						{#if v.href}
-							<a class="who" href={v.href}><span class="font-semibold">{v.ref}</span><span class="sep mx-1">·</span>{v.bible ?? 'Open Word Bible'} <Arrow /></a>
+							<a class="who" href={v.href}>
+								<span class="font-semibold">{v.ref}</span><span class="sep mx-1">·</span>{v.bible ??
+									'Open Word Bible'}
+								<Arrow />
+							</a>
 						{:else}
-							<span class="who"><span class="font-semibold">{v.ref}</span><span class="sep mx-1">·</span>{v.bible ?? 'Open Word Bible'}</span>
+							<span class="who">
+								<span class="font-semibold">{v.ref}</span><span class="sep mx-1">·</span>{v.bible ??
+									'Open Word Bible'}
+							</span>
 						{/if}
 					</li>
 				{/each}
@@ -131,13 +149,15 @@
 							initialsClass="text-small"
 						/>
 						<div class="min-w-0">
-						<p class="excerpt" lang="en">{p.before}<mark>{p.match}</mark>{p.after}</p>
-						<a class="who" href={p.href}>
-							<span class="whitespace-nowrap">{p.author.name}</span>
-							<span class="sep mx-1">·</span>
-							<cite>{p.work}</cite>{#if p.title && p.title !== p.work}<span class="sep mx-1">·</span><span>{p.title}</span>{/if}
-							<Arrow />
-						</a>
+							<p class="excerpt" lang="en">{p.before}<mark>{p.match}</mark>{p.after}</p>
+							<a class="who" href={p.href}>
+								<span class="whitespace-nowrap">{p.author.name}</span>
+								<span class="sep mx-1">·</span>
+								<cite>{p.work}</cite>{#if p.title && p.title !== p.work}<span class="sep mx-1">
+										·
+									</span><span>{p.title}</span>{/if}
+								<Arrow />
+							</a>
 						</div>
 					</li>
 				{/each}
