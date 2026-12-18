@@ -7924,17 +7924,17 @@
 			]
 		},
 		"ar/jesus-teacher-of-prayer": {
-			"ground": "d8509bbc94a9c9e9911764c7984f469e7e70d1afd9bc0dfa5f8d335a754c5424",
+			"ground": "b25ab8c1471884a1a5b5820904fb5ca9aadb31d4a0e29ea3516a363378ecc59d",
 			"style": "originals",
 			"volume": "2",
 			"script": "arabic",
-			"fonts": "fb24f1dc2c2c15f46890f9ca7f3718bb45b3523829a74a26f3b9ba92ae354969",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
 			"medallion": null,
 			"layout": "spine/mauve",
-			"bar": 0.11,
+			"bar": 0,
 			"caps": false,
 			"sitemark": null
 		},
