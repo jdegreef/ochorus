@@ -41,6 +41,7 @@ import {
 	listScripturePages,
 	listSeries,
 	listSermons,
+	listStoryStarts,
 	listTopics,
 	MODERN_EDITION,
 	type Hub
@@ -397,6 +398,10 @@ async function build(): Promise<SitemapData> {
 	// "built" from drifting apart — the failure prerenderCoverage.test.ts exists
 	// to catch, and which is only cheap to avoid up front.
 	const scripturePages = await listScripturePages().catch(() => []);
+	// Where each English book's own text starts, when chapter 1 is a preface,
+	// dedication or apology: the opening chapter `openings` advertises (see
+	// there). A failure only falls back to chapter 1, as before.
+	const storyStarts = await listStoryStarts('en').catch(() => ({}) as Record<string, number>);
 	// Authors whose quotations a person has REVIEWED. The same list the route's
 	// entry generator builds from, so the sitemap cannot advertise a quote page
 	// the review gate has not opened.
@@ -1001,14 +1006,20 @@ async function build(): Promise<SitemapData> {
 
 	// The opening chapters — the one chapter per edition the sitemap advertises
 	// (see sections()). Like a book entry: only the locales whose edition has a
-	// chapter, each dated by its own edition.
+	// chapter, each dated by its own edition. "Opening" means where the work
+	// itself starts, the chapter "Begin reading" opens (`$lib/frontMatter`):
+	// for ~70 English classics chapter 1 is a preface or a dedication, which is
+	// not the page a search for the work wants. Its alternates are paired on
+	// the slug, so a locale keeps its own chapter 1.
 	const byOpening = new Map<string, Entry>();
 	for (const slice of chapterSlices) {
 		for (const b of slice.books) {
 			if (b.chapter_count < 1) continue;
 			let e = byOpening.get(b.slug);
 			if (!e) byOpening.set(b.slug, (e = { byLocale: new Map() }));
-			e.byLocale.set(slice.locale, `/books/${b.slug}/${chapterSegment(b.slug, 1)}/`);
+			const start = slice.locale === 'en' ? storyStarts[b.slug] : undefined;
+			const order = start && start <= b.chapter_count ? start : 1;
+			e.byLocale.set(slice.locale, `/books/${b.slug}/${chapterSegment(b.slug, order)}/`);
 			if (b.updated_at) (e.lastmods ??= new Map()).set(slice.locale, b.updated_at);
 		}
 	}

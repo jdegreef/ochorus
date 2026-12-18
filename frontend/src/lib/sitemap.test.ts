@@ -120,6 +120,8 @@ vi.mock('$lib/library-public', () => {
 				: l === 'es'
 					? [{ slug: 'prayer', indexable: false }]
 					: [],
+		// Pilgrim's Progress opens on Bunyan's apology; its story starts at 2.
+		listStoryStarts: async (l = 'en') => (l === 'en' ? { 'pilgrims-progress': 2 } : {}),
 		listScripturePages: async () => [
 			{ book: 'romans', chapter: 8, verse: null, citing_count: 40 },
 			{ book: 'jude', chapter: 1, verse: null, citing_count: 3 },
@@ -407,6 +409,24 @@ describe('build() chapter entries', () => {
 			]);
 		} finally {
 			swahili.original = false;
+		}
+	});
+
+	it('advertises where an English book’s own text starts, past its front matter', async () => {
+		english.books = [
+			{ slug: 'pilgrims-progress', chapter_count: 3, series: null, topics: [], source_type: 'public_domain', author: { slug: 'john-bunyan', name: 'John Bunyan' } },
+			{ slug: 'humility', chapter_count: 2, series: null, topics: [], source_type: 'public_domain', author: { slug: 'andrew-murray', name: 'Andrew Murray' } }
+		];
+		resetSitemapData();
+		try {
+			const { openings } = await sitemapData();
+			expect(openings.map((e) => e.byLocale.get('en'))).toEqual([
+				'/books/pilgrims-progress/2/',
+				'/books/humility/1/'
+			]);
+		} finally {
+			english.books = [];
+			resetSitemapData();
 		}
 	});
 

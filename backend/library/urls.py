@@ -14,6 +14,7 @@ from .views import (
     BookEpubView,
     BookGuideView,
     BookListView,
+    BookStoryStartsView,
     ChapterBatchView,
     ChapterCatenaView,
     ChapterDetailView,
@@ -57,6 +58,8 @@ urlpatterns = [
     path("authors/<slug:slug>/", AuthorDetailView.as_view(), name="author-detail"),
     path("originals/", OriginalsView.as_view(), name="originals"),
     path("books/", BookListView.as_view(), name="book-list"),
+    # Before books/<slug>/ so "story-starts" is never read as a book slug.
+    path("books/story-starts/", BookStoryStartsView.as_view(), name="book-story-starts"),
     path("sermons/", SermonListView.as_view(), name="sermon-list"),
     path("languages/", LanguageListView.as_view(), name="language-list"),
     path("search/", SearchView.as_view(), name="search"),
