@@ -2380,6 +2380,14 @@ nav.appnav .navsearch {
 	color: var(--muted);
 	cursor: pointer;
 }
+/* A 44px target on a phone (it measured 39×30). */
+@media (max-width: 639.98px) {
+	nav.appnav .navsearch {
+		min-width: 2.75rem;
+		min-height: 2.75rem;
+		justify-content: center;
+	}
+}
 nav.appnav .navsearch:hover {
 	color: var(--text);
 	border-color: var(--accent);

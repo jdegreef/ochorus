@@ -409,7 +409,8 @@
 				{/if}
 			</div>
 
-			<div class="flex items-center gap-3 border-t border-border px-4 py-2 text-micro text-muted">
+			<!-- Key hints only where there are keys (a touch tablet has none). -->
+			<div class="palette-keys flex items-center gap-3 border-t border-border px-4 py-2 text-micro text-muted">
 				<span>↑↓ {t('search.paletteNavigate')}</span>
 				<span>↵ {t('search.paletteOpen')}</span>
 				<span>esc {t('search.paletteClose')}</span>
@@ -418,3 +419,11 @@
 		</div>
 	</div>
 {/if}
+
+<style>
+	@media (hover: none) {
+		.palette-keys {
+			display: none;
+		}
+	}
+</style>
