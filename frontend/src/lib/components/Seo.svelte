@@ -27,7 +27,8 @@
 		ogImageAlt = '',
 		ogImageWidth,
 		ogImageHeight,
-		structuredData = []
+		structuredData = [],
+		noindex = false
 	}: {
 		/** The full <title> text (routes append " — Ochorus" themselves). */
 		title: string;
@@ -54,6 +55,9 @@
 		/** Ready-to-inject <script type="application/ld+json"> strings — build them
 		 *  with jsonLd() so `<` is escaped before it reaches {@html}. */
 		structuredData?: string[];
+		/** Keep this page out of search results (it stays crawlable, so its
+		 *  links are still followed) — a thin page, see `$lib/thinPages`. */
+		noindex?: boolean;
 	} = $props();
 
 	// Resolve the card image once. The default is a 1200×630 house raster, so it
@@ -83,6 +87,7 @@
 	<title>{fitTitle(title)}</title>
 	<meta name="description" content={meta} />
 	<link rel="canonical" href={canonical} />
+	{#if noindex}<meta name="robots" content="noindex" />{/if}
 	{#if hreflang}
 		{#each hreflang.alternates as a (a.loc)}
 			<link rel="alternate" hreflang={hreflangTag(a.loc)} href={a.href} />
