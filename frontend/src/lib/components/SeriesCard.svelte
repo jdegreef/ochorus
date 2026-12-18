@@ -253,7 +253,7 @@
 		font-style: italic;
 		font-size: var(--fs-small);
 		line-height: 1.4;
-		color: color-mix(in srgb, var(--shelf-hue) 70%, var(--text));
+		color: color-mix(in srgb, var(--shelf-hue) 60%, var(--text));
 	}
 	/* Five lines, not the shelf's three: series blurbs run to ~210 characters
 	   in English (longer in translation), and at three a three-up grid cut

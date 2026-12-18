@@ -561,7 +561,8 @@ describe('the hub locales’ book names', () => {
 			BIBLE_SLUGS.forEach((slug, i) =>
 				expect(chapterLabel(i + 1, 1, lang), `${slug} ${lang}`).toBe(firstChapter(slug, lang))
 			);
-	});
+		// Opens a file per Bible edition (~1,100): past vitest's 5 s on a busy runner.
+	}, 60_000);
 });
 
 describe('quotations on the hub', () => {
