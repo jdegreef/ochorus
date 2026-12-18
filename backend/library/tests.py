@@ -1007,6 +1007,25 @@ class LocalizedAuthorBioTests(TestCase):
         self.assertEqual(row["author"]["name"], self.author.name)
         self.assertNotIn("bio", row["author"])
 
+    def test_shelf_lists_name_each_author_and_topic_once(self):
+        # ?fields=shelf: what the /books and /sermons hubs inline (shelf_pack).
+        long = "word " * 200
+        Sermon.objects.filter(slug="a-sermon").update(summary=long)
+        books = self.client.get("/api/library/books/?language=lg&fields=shelf").data
+        self.assertEqual(set(books), {"authors", "topics", "blank", "items"})
+        self.assertEqual(books["items"][0]["author"], "gareth-evans")
+        self.assertEqual(books["authors"]["gareth-evans"]["name"], self.author.name)
+        self.assertNotIn("updated_at", books["items"][0])
+        self.assertNotIn("language", books["items"][0])
+        sermons = self.client.get("/api/library/sermons/?language=lg&fields=shelf").data
+        row = sermons["items"][0]
+        self.assertEqual(row["author"], "gareth-evans")
+        self.assertLessEqual(len(row["summary"]), 221)
+        self.assertTrue(row["summary"].endswith("…"))
+        # The plain list is untouched.
+        plain = self.client.get("/api/library/sermons/?language=lg").data
+        self.assertEqual(plain[0]["summary"], long)
+
     def test_sermon_outline_is_slim(self):
         # The shelf's Sermon of the day band reads only the outline of the day's
         # sermon, never its body.

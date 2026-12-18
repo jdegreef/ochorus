@@ -40,8 +40,7 @@ export type SourceType = 'public_domain' | 'ai_translation';
  * in it. It feeds the shelf's source filter, which segments a mixed shelf into
  * "Original" and "Translated".
  */
-export const isTranslated = (sourceType: SourceType): boolean =>
-	sourceType !== 'public_domain';
+export const isTranslated = (sourceType: SourceType): boolean => sourceType !== 'public_domain';
 
 /**
  * Content-language code of the Modern English edition (not a UI locale).
@@ -141,10 +140,7 @@ export const COVER_AUTHOR_KEYS = ['slug', 'name', 'birth_year'] as const;
 export type CoverBook = Pick<BookSummary, (typeof COVER_BOOK_KEYS)[number]> & {
 	author: Pick<Author, (typeof COVER_AUTHOR_KEYS)[number]>;
 };
-type Classified =
-	| (typeof COVER_BOOK_KEYS)[number]
-	| (typeof COVER_BOOK_DROPS)[number]
-	| 'author';
+type Classified = (typeof COVER_BOOK_KEYS)[number] | (typeof COVER_BOOK_DROPS)[number] | 'author';
 type Unclassified = Exclude<keyof BookSummary, Classified>;
 /**
  * Fails to compile, naming the field, when `BookSummary` gains an unclassified
@@ -1089,6 +1085,50 @@ export async function localizedWithLang<T>(
 export const listBooks = (language = 'en', f?: Fetch) =>
 	apiFetch<BookSummary[]>(`/api/library/books/?language=${language}`, {}, f);
 
+/**
+ * The packed shelf (`?fields=shelf`, backend `shelf_pack`): every author and
+ * topic once, rows naming them by slug, no `language`/`updated_at`. The /books
+ * and /sermons hubs read it because the prerender inlines what a load fetched,
+ * and the plain list was most of each page (SEO review 2026-12-18: 409 KB of
+ * /books' 890 KB, 594 KB of /sermons' 845 KB). `unpackShelf` rebuilds ordinary
+ * cards, so nothing past the load sees a different shape.
+ * The packing itself is the backend's (`shelf_pack.pack`): keep the two in step.
+ */
+export interface PackedShelf<A> {
+	authors: Record<string, A>;
+	topics: Record<string, string>;
+	/** Each field's blank value ("", null, false), left out of the rows that have it. */
+	blank?: Record<string, unknown>;
+	items: ({ author: string; topics: string[] } & Record<string, unknown>)[];
+}
+
+export function unpackShelf<T, A>(packed: PackedShelf<A> | T[], language: string): T[] {
+	// An API running behind this build ignores `fields=shelf` and answers the
+	// plain list: already cards.
+	if (Array.isArray(packed)) return packed;
+	return packed.items.map(
+		(row) =>
+			({
+				...packed.blank,
+				...row,
+				language,
+				author: packed.authors[row.author],
+				topics: row.topics.map((slug) => ({ slug, title: packed.topics[slug] ?? slug }))
+			}) as T
+	);
+}
+
+/** Every book in `language`, as the /books hub's packed shelf (`unpackShelf`). */
+export const listShelfBooks = async (language = 'en', f?: Fetch) =>
+	unpackShelf<BookSummary, CardAuthor>(
+		await apiFetch<PackedShelf<CardAuthor> | BookSummary[]>(
+			`/api/library/books/?language=${language}&fields=shelf`,
+			{},
+			f
+		),
+		language
+	);
+
 /** `{slug: order}` for the books whose own text starts past a leading preface,
  *  dedication or apology (backend `front_matter`, the twin of `$lib/frontMatter`).
  *  English only; other languages answer `{}`. The sitemap's opening chapters. */
@@ -1167,7 +1207,11 @@ export const getBook = async (slug: string, language = 'en', f?: Fetch) =>
 /** A book in exactly `language` — no English fallback: a 404 means that
  *  language has no edition (the season calendar must not stand English in). */
 export const getBookExact = async (slug: string, language: string) =>
-	requireFields<BookDetail>(`book ${slug}`, await apiFetch<BookDetail>(bookApiPath(slug, language)), BOOK_FIELDS);
+	requireFields<BookDetail>(
+		`book ${slug}`,
+		await apiFetch<BookDetail>(bookApiPath(slug, language)),
+		BOOK_FIELDS
+	);
 
 /** A chapter's API path. The build's chapter batcher ($lib/chapterBatch) must
  * recognise exactly this shape, so its test builds requests with it; a
@@ -1214,12 +1258,11 @@ export const getChapterWithLang = async (
 	// The route the chapter reader actually takes, so this is where the guard
 	// has to be: `getChapter` above is the notebook's and the search drawer's
 	// path, and guarding only that would leave the reader itself unchecked.
-	const res = await localizedWithLang<Chapter>(
-		(l) => chapterApiPath(slug, order, l),
-		language,
-		f
-	);
-	return { ...res, data: requireFields<Chapter>(`chapter ${slug}/${order}`, res.data, CHAPTER_FIELDS) };
+	const res = await localizedWithLang<Chapter>((l) => chapterApiPath(slug, order, l), language, f);
+	return {
+		...res,
+		data: requireFields<Chapter>(`chapter ${slug}/${order}`, res.data, CHAPTER_FIELDS)
+	};
 };
 
 /** A chapter in exactly `language` — a 404 is a 404, with no English fallback.
@@ -1277,6 +1320,18 @@ export const getPopularSearches = (language = 'en') =>
 export const listSermons = (language = 'en', f?: Fetch) =>
 	apiFetch<SermonSummary[]>(`/api/library/sermons/?language=${language}`, {}, f);
 
+/** Every sermon in `language`, as the /sermons hub's packed shelf
+ *  (`unpackShelf`): briefs clipped to the two lines a row shows. */
+export const listShelfSermons = async (language = 'en', f?: Fetch) =>
+	unpackShelf<SermonSummary, SermonSummary['author']>(
+		await apiFetch<PackedShelf<SermonSummary['author']> | SermonSummary[]>(
+			`/api/library/sermons/?language=${language}&fields=shelf`,
+			{},
+			f
+		),
+		language
+	);
+
 /** Every sermon in `language` as a `SermonPick` — what the daily pick needs. */
 export const listSermonPicks = (language = 'en') =>
 	apiFetch<SermonPick[]>(`/api/library/sermons/?language=${language}&fields=pick`);
@@ -1290,8 +1345,7 @@ export const getSermonOutline = (slug: string, language = 'en') =>
 
 // Every language the library supports publishing in — not just ones that
 // already have content — so the admin import picker can start a new language.
-export const listImportLanguages = () =>
-	apiFetch<Language[]>('/api/admin/import/languages/');
+export const listImportLanguages = () => apiFetch<Language[]>('/api/admin/import/languages/');
 
 // Create a name-only stub author from the import flow when the writer isn't in
 // the system yet (bio/portrait filled in later). Returns the AuthorBio new row.
@@ -1335,7 +1389,11 @@ export async function getPreachingText(ref: string, f?: Fetch): Promise<Scriptur
 	if (preachingTextOff) return null;
 	const init: RequestInit = building ? {} : { signal: AbortSignal.timeout?.(1200) };
 	try {
-		return await apiFetch<ScriptureResult>(`/api/library/scripture/?ref=${encodeURIComponent(ref)}`, init, f);
+		return await apiFetch<ScriptureResult>(
+			`/api/library/scripture/?ref=${encodeURIComponent(ref)}`,
+			init,
+			f
+		);
 	} catch (e) {
 		if (building && !(e instanceof ApiError && e.status === 404)) preachingTextOff = true;
 		return null;
@@ -1435,7 +1493,9 @@ export const listArticles = (language = 'en', f?: Fetch) =>
 export async function listArticlesWithFallback(language: string): Promise<ArticleSummary[]> {
 	const [own, en] = await Promise.all([
 		listArticles(language).catch(() => [] as ArticleSummary[]),
-		language === 'en' ? Promise.resolve([] as ArticleSummary[]) : listArticles('en').catch(() => [] as ArticleSummary[])
+		language === 'en'
+			? Promise.resolve([] as ArticleSummary[])
+			: listArticles('en').catch(() => [] as ArticleSummary[])
 	]);
 	const bySlug = new Map(en.map((a) => [a.slug, a]));
 	for (const a of own) bySlug.set(a.slug, a);
@@ -1458,9 +1518,7 @@ export const getArticle = async (slug: string, language = 'en', f?: Fetch) =>
  * navigational kinds only, and never logged server-side.
  */
 export const searchComplete = (q: string, language = 'en') =>
-	apiFetch<SearchResponse>(
-		`/api/library/search/complete/?${new URLSearchParams({ q, language })}`
-	);
+	apiFetch<SearchResponse>(`/api/library/search/complete/?${new URLSearchParams({ q, language })}`);
 
 /**
  * The longest query the search box takes. A longer one is no search anyone
@@ -1610,9 +1668,11 @@ export interface BibleBookLinks {
 }
 
 export const getBibleLinks = (language = 'en', f?: Fetch) =>
-	apiFetch<{ books: BibleBookLinks[] }>(`/api/library/bible/links/?language=${language}`, {}, f).then(
-		(r) => r.books
-	);
+	apiFetch<{ books: BibleBookLinks[] }>(
+		`/api/library/bible/links/?language=${language}`,
+		{},
+		f
+	).then((r) => r.books);
 
 export const listPlans = (language = 'en', f?: Fetch) =>
 	apiFetch<PlanSummary[]>(`/api/library/plans/?language=${language}`, {}, f);
@@ -1633,7 +1693,9 @@ export const getPlan = (slug: string, language = 'en', f?: Fetch) =>
  * either way — a tile arriving without `kind` still falls to the book branch,
  * because `isSermonTile` asks for `'sermon'` rather than assuming.
  */
-export interface BookTile extends Partial<Omit<CoverFace, 'slug' | 'title' | 'cover_url' | 'cover_color'>> {
+export interface BookTile extends Partial<
+	Omit<CoverFace, 'slug' | 'title' | 'cover_url' | 'cover_color'>
+> {
 	kind: 'book';
 	slug: string;
 	cover_url: string;
@@ -1682,8 +1744,7 @@ export type TopicCover = BookTile | SermonTile;
  * TypeScript knows is there. Without it the call site needs a `?? ''` fallback,
  * which would quietly draw a hash-picked emblem instead of failing.
  */
-export const isSermonTile = (cover: TopicCover): cover is SermonTile =>
-	cover.kind === 'sermon';
+export const isSermonTile = (cover: TopicCover): cover is SermonTile => cover.kind === 'sermon';
 
 export interface TopicSummary {
 	slug: string;
@@ -2162,7 +2223,10 @@ export const guideSlugs = (shelves: Pick<AudienceShelf, 'leader_guides'>[]): str
 
 /** A `BookCard` link that opens a book's printable leader's guide instead of
  *  the book. `t` is the caller's i18n lookup. */
-export const guideCardLink = (book: Pick<BookSummary, 'slug' | 'title'> & { author: { name: string } }, t: (key: string) => string) => ({
+export const guideCardLink = (
+	book: Pick<BookSummary, 'slug' | 'title'> & { author: { name: string } },
+	t: (key: string) => string
+) => ({
 	href: `/books/${book.slug}/guide`,
 	cta: t('guide.open'),
 	label: t('guide.label'),
@@ -2584,7 +2648,8 @@ export const workHref = (q: Quote): string =>
 // deeper — the doorway shape a quote page must never take (see quote_seed.py).
 
 /** The standalone label ("The Holy Spirit") lowered for the running "Quotes on …" form. */
-export const onPhrase = (title: string): string => title.replace(/^(The|A|An) /, (m) => m.toLowerCase());
+export const onPhrase = (title: string): string =>
+	title.replace(/^(The|A|An) /, (m) => m.toLowerCase());
 
 /**
  * A full citation for a quote where the work is NOT already the heading — the

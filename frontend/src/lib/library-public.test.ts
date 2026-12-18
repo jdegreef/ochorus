@@ -5,6 +5,7 @@ import {
 	getBook,
 	fullLifeDiscriminates,
 	hasOwnContent,
+	unpackShelf,
 	type AuthorBio
 } from './library-public';
 
@@ -58,8 +59,8 @@ describe('localized detail fallback', () => {
 		const sermon = await getSermon('s', 'es');
 		expect((sermon as { title: string }).title).toBe('English Sermon');
 		// It tried es first, then fell back to en.
-		const langs = fetchSpy.mock.calls.map(
-			([u]) => new URL(String(u), 'http://x').searchParams.get('language')
+		const langs = fetchSpy.mock.calls.map(([u]) =>
+			new URL(String(u), 'http://x').searchParams.get('language')
 		);
 		expect(langs).toEqual(['es', 'en']);
 	});
@@ -128,5 +129,36 @@ describe('hasOwnContent', () => {
 		expect(hasOwnContent({ ...none, bio_html: '<p>A life.</p>' })).toBe(true);
 		expect(hasOwnContent({ ...none, books: [{}] as never })).toBe(true);
 		expect(hasOwnContent({ ...none, sermons: [{}] as never })).toBe(true);
+	});
+});
+
+describe('unpackShelf', () => {
+	it('rebuilds ordinary cards from the packed shelf', () => {
+		const cards = unpackShelf<
+			{ slug: string; language: string; author: { name: string }; topics: unknown[] },
+			{ name: string }
+		>(
+			{
+				authors: { a: { name: 'A' } },
+				topics: { prayer: 'Prayer' },
+				blank: { hook: '' },
+				items: [{ slug: 'x', author: 'a', topics: ['prayer'] }]
+			},
+			'sw'
+		);
+		expect(cards).toEqual([
+			{
+				hook: '',
+				slug: 'x',
+				language: 'sw',
+				author: { name: 'A' },
+				topics: [{ slug: 'prayer', title: 'Prayer' }]
+			}
+		]);
+	});
+
+	it('passes a plain list through (an API behind this build)', () => {
+		const plain = [{ slug: 'x' }];
+		expect(unpackShelf(plain, 'en')).toBe(plain);
 	});
 });
