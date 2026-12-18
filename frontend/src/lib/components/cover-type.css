@@ -2955,3 +2955,20 @@
 		font-size: 10.4cqw;
 	}
 }
+
+/* ═══ SMALL COVERS, EVERY LAYOUT (phone review 2026-12-18) ════════════════════
+   The THUMBNAIL rule above drops the small lines below 110px, but a series
+   layout re-sets its byline (the kicker) with a longer selector, so an
+   Originals cover in a 40-88px row still printed it at 2-3px; and between
+   110px and 140px (a phone's shelves, the home cover fan, the book page's
+   cover) the byline and subtitle came out at 3.6-5.3px. Neither can be read,
+   and the shelf prints the author under the cover anyway. So below 140px,
+   the width the cover faces are gated at too, every layout keeps its title
+   and art and drops the byline, subtitle and sitemark. Doubled `[class]`
+   and last in the file, so it outranks each layout's own line without
+   !important. Share cards and downloads draw at 600px and never reach it. */
+@container (max-width: 139.98px) {
+	.cover-plate[class] .cover-type[class] :is(.byline, .subtitle, .sitemark) {
+		display: none;
+	}
+}
