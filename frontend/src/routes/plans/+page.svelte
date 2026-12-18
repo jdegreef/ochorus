@@ -164,7 +164,7 @@
 </script>
 
 <Seo
-	title={`${t('plans.title')} — Ochorus`}
+	title={`${t('plans.metaTitle')} — Ochorus`}
 	description={t('plans.tagline')}
 	{canonical}
 	{hreflang}
