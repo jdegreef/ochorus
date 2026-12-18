@@ -1486,7 +1486,7 @@ _HOLY_IN_CHRIST_PSALM_99: list[str] = [
     "Na walisifu jina Lako kuu",
     "Amawanga gonna gatendereze erinnya lyo",
     "वे तेरे महान और भययोग्य",
-    "يَحْمَدُونَ ٱسْمَكَ ٱلْعَظِيمَ وَٱلْمَهُوبَ، قُدُّوسٌ",
+    "لتحمد الشعوب اسمك العظيم المهيب. قدّوس",
     "ሕዝቦች ታላቅና የሚያስፈራ ስምህን ያመስግኑ። እርሱ",
 ]
 
