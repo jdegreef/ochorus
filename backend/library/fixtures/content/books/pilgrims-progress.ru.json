@@ -47,77 +47,77 @@
   ],
   "parts": [
    {
-    "title": "Part One",
+    "title": "Часть первая",
     "year": 1678,
-    "subtitle": "Christian's journey",
+    "subtitle": "Путь Христианина",
     "first_chapter": 1
    },
    {
-    "title": "Part Two",
+    "title": "Часть вторая",
     "year": 1684,
-    "subtitle": "Christiana and her children",
+    "subtitle": "Христиана и её дети",
     "first_chapter": 13
    }
   ],
   "quiz": [
    {
-    "question": "Who pulls Christian out of the Slough of Despond?",
+    "question": "Кто вытаскивает Христианина из Трясины Уныния?",
     "options": [
-     "Evangelist",
-     "Help",
-     "Hopeful",
-     "Faithful"
+     "Евангелист",
+     "Помощь",
+     "Уповающий",
+     "Верный"
     ],
     "answer_index": 1,
-    "explanation": "A man named Help gives Christian his hand and draws him out, asking why he did not look for the steps.",
+    "explanation": "Человек по имени Помощь подаёт Христианину руку и вытаскивает его, спрашивая, почему он не поискал ступеней.",
     "chapter": 2
    },
    {
-    "question": "Where does Christian's burden finally fall from his back?",
+    "question": "Где бремя наконец падает со спины Христианина?",
     "options": [
-     "At the wicket gate",
-     "At the cross",
-     "In the Interpreter's house",
-     "At the Palace Beautiful"
+     "У калитки",
+     "У креста",
+     "В доме Истолкователя",
+     "В Прекрасном дворце"
     ],
     "answer_index": 1,
-    "explanation": "When Christian comes up to the cross his burden comes loose, rolls down and falls into the mouth of a sepulchre, and he sees it no more.",
+    "explanation": "Когда Христианин подходит к кресту, его бремя развязывается, скатывается вниз и падает в отверстие гробницы, и больше он его не видит.",
     "chapter": 4
    },
    {
-    "question": "Whom does Christian fight in the Valley of Humiliation?",
+    "question": "С кем сражается Христианин в долине Унижения?",
     "options": [
-     "Giant Despair",
-     "Apollyon",
-     "Giant Maul",
-     "Lord Hate-good"
+     "Великан Отчаяние",
+     "Аполлион",
+     "Великан Молот",
+     "Лорд Ненавистник Добра"
     ],
     "answer_index": 1,
-    "explanation": "Apollyon claims Christian as his subject and attacks him; Christian wounds him with his sword and he flies away.",
+    "explanation": "Аполлион объявляет Христианина своим подданным и нападает на него; Христианин ранит его мечом, и тот улетает.",
     "chapter": 5
    },
    {
-    "question": "What happens to Faithful at Vanity Fair?",
+    "question": "Что происходит с Верным на Ярмарке Тщеславия?",
     "options": [
-     "He escapes with Christian",
-     "He is put to death, and a chariot carries him away",
-     "He stays to keep a shop in the fair",
-     "He is set free by Lord Hate-good"
+     "Он убегает вместе с Христианином",
+     "Его казнят, и колесница уносит его",
+     "Он остаётся держать лавку на ярмарке",
+     "Лорд Ненавистник Добра отпускает его на свободу"
     ],
     "answer_index": 1,
-    "explanation": "The jury condemns Faithful and he is burned at the stake; a chariot waiting behind the crowd carries him up through the clouds.",
+    "explanation": "Присяжные осуждают Верного, и его сжигают на костре; колесница, ожидавшая за толпой, уносит его ввысь сквозь облака.",
     "chapter": 7
    },
    {
-    "question": "How do Christian and Hopeful get out of Doubting Castle?",
+    "question": "Как Христианин и Уповающий выбираются из замка Сомнения?",
     "options": [
-     "Hopeful picks the lock",
-     "Giant Despair lets them go",
-     "Christian remembers a key called Promise",
-     "Great-heart breaks down the gate"
+     "Уповающий взламывает замок",
+     "Великан Отчаяние отпускает их",
+     "Христианин вспоминает о ключе по имени Обетование",
+     "Великодушный разбивает ворота"
     ],
     "answer_index": 2,
-    "explanation": "After praying through the night, Christian remembers the key called Promise in his bosom, and it opens every door of the castle.",
+    "explanation": "Промолившись всю ночь, Христианин вспоминает, что у него за пазухой есть ключ по имени Обетование, и этот ключ открывает все двери замка.",
     "chapter": 8
    }
   ],

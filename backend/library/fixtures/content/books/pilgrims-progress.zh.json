@@ -47,77 +47,77 @@
   ],
   "parts": [
    {
-    "title": "Part One",
+    "title": "第一部",
     "year": 1678,
-    "subtitle": "Christian's journey",
+    "subtitle": "基督徒的旅程",
     "first_chapter": 1
    },
    {
-    "title": "Part Two",
+    "title": "第二部",
     "year": 1684,
-    "subtitle": "Christiana and her children",
+    "subtitle": "女基督徒和她的孩子们",
     "first_chapter": 13
    }
   ],
   "quiz": [
    {
-    "question": "Who pulls Christian out of the Slough of Despond?",
+    "question": "是谁把基督徒从灰心沼里拉出来的？",
     "options": [
-     "Evangelist",
-     "Help",
-     "Hopeful",
-     "Faithful"
+     "传道者",
+     "帮助",
+     "美徒",
+     "忠信"
     ],
     "answer_index": 1,
-    "explanation": "A man named Help gives Christian his hand and draws him out, asking why he did not look for the steps.",
+    "explanation": "一个名叫帮助的人向基督徒伸出手，把他拉了出来，还问他为什么不找那些踏脚石。",
     "chapter": 2
    },
    {
-    "question": "Where does Christian's burden finally fall from his back?",
+    "question": "基督徒的重担最终在哪里从背上脱落？",
     "options": [
-     "At the wicket gate",
-     "At the cross",
-     "In the Interpreter's house",
-     "At the Palace Beautiful"
+     "在窄门",
+     "在十字架前",
+     "在晓示者的家里",
+     "在美宫"
     ],
     "answer_index": 1,
-    "explanation": "When Christian comes up to the cross his burden comes loose, rolls down and falls into the mouth of a sepulchre, and he sees it no more.",
+    "explanation": "基督徒来到十字架前，重担就松脱了，滚下去落进一座坟墓的口里，从此再也看不见了。",
     "chapter": 4
    },
    {
-    "question": "Whom does Christian fight in the Valley of Humiliation?",
+    "question": "基督徒在屈辱谷与谁争战？",
     "options": [
-     "Giant Despair",
-     "Apollyon",
-     "Giant Maul",
-     "Lord Hate-good"
+     "绝望巨人",
+     "亚玻伦",
+     "大锤巨人",
+     "恨善大人"
     ],
     "answer_index": 1,
-    "explanation": "Apollyon claims Christian as his subject and attacks him; Christian wounds him with his sword and he flies away.",
+    "explanation": "亚玻伦声称基督徒是他的臣民，向他发动攻击；基督徒用剑刺伤了他，他就飞走了。",
     "chapter": 5
    },
    {
-    "question": "What happens to Faithful at Vanity Fair?",
+    "question": "忠信在名利场遭遇了什么？",
     "options": [
-     "He escapes with Christian",
-     "He is put to death, and a chariot carries him away",
-     "He stays to keep a shop in the fair",
-     "He is set free by Lord Hate-good"
+     "他和基督徒一起逃走了",
+     "他被处死，一辆马车把他接走了",
+     "他留在集市上开了一家铺子",
+     "恨善大人释放了他"
     ],
     "answer_index": 1,
-    "explanation": "The jury condemns Faithful and he is burned at the stake; a chariot waiting behind the crowd carries him up through the clouds.",
+    "explanation": "陪审团定了忠信的罪，他被烧死在火刑柱上；一辆等候在人群后面的马车把他接走，穿过云层升上天去。",
     "chapter": 7
    },
    {
-    "question": "How do Christian and Hopeful get out of Doubting Castle?",
+    "question": "基督徒和美徒是怎样逃出疑惑堡的？",
     "options": [
-     "Hopeful picks the lock",
-     "Giant Despair lets them go",
-     "Christian remembers a key called Promise",
-     "Great-heart breaks down the gate"
+     "美徒撬开了锁",
+     "绝望巨人放走了他们",
+     "基督徒想起了一把名叫“应许”的钥匙",
+     "大心先生打破了城门"
     ],
     "answer_index": 2,
-    "explanation": "After praying through the night, Christian remembers the key called Promise in his bosom, and it opens every door of the castle.",
+    "explanation": "祷告了一整夜之后，基督徒想起怀里有一把名叫“应许”的钥匙，这把钥匙打开了城堡的每一道门。",
     "chapter": 8
    }
   ],
