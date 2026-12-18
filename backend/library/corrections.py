@@ -16059,7 +16059,7 @@ BODY_CORRECTIONS.setdefault("absolute-surrender", {}).setdefault("replacements",
     # am
     ("<h2>ለመንፈስ ቅዱስ የተለዩት</h2> <p><i>«በአንጾኪያ ያለችው", "<p><i>«በአንጾኪያ ያለችው"),
     # ar
-    ("<h2>مُخَصَّصُونَ لِلرُّوحِ ٱلْقُدُسِ</h2> <p><i>«وَكَانَ فِي", "<p><i>«وَكَانَ فِي"),
+    ("<h2>مُخَصَّصُونَ لِلرُّوحِ ٱلْقُدُسِ</h2> <p><i>«وكان بين", "<p><i>«وكان بين"),
     # es
     ("<h2>SEPARADOS PARA EL ESPÍRITU SANTO</h2> <p><i>«Había entonces", "<p><i>«Había entonces"),
     # fr
