@@ -112,10 +112,9 @@
 	</div>
 {:else}
 	<form class="suf" onsubmit={submit}>
-		{#if auth.appleEnabled || auth.googleEnabled}
+		{#if auth.socialEnabled}
 			<SocialButtons
-				onapple={() => social('apple')}
-				ongoogle={() => social('google')}
+				onsignin={social}
 				disabled={busy || !auth.enabled}
 			/>
 			<div class="or-divider text-small text-muted" aria-hidden="true">{t('login.or')}</div>

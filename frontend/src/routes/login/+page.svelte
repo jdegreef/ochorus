@@ -243,8 +243,7 @@
 
 {#snippet socialButtons()}
 	<SocialButtons
-		onapple={() => social('apple')}
-		ongoogle={() => social('google')}
+		onsignin={social}
 		disabled={busy || !auth.enabled}
 	/>
 {/snippet}
@@ -292,7 +291,7 @@
 					<p class="mt-1 mb-4 text-small text-muted">
 						{mode === 'signup' ? t('login.pitchFree') : t('login.syncNote')}
 					</p>
-					{#if mode !== 'reset' && (auth.appleEnabled || auth.googleEnabled)}
+					{#if mode !== 'reset' && auth.socialEnabled}
 						<!-- Apple / Google first here: one tap is the shortest way from "that
 						     sounds good" to an account, which is this layout's whole job. -->
 						{@render socialButtons()}
@@ -378,7 +377,7 @@
 						{auth.emailCodes ? t('login.emailMeCode') : t('login.magicLink')}
 					</button>
 
-					{#if !pitch && (auth.appleEnabled || auth.googleEnabled)}
+					{#if !pitch && auth.socialEnabled}
 						<div class="or-divider text-small text-muted" aria-hidden="true">{t('login.or')}</div>
 						{@render socialButtons()}
 					{/if}

@@ -176,17 +176,21 @@ class Auth {
 		!IS_APP ||
 		(APP_PLATFORM === 'android' && GOOGLE_CLIENT_ID !== '') ||
 		(APP_PLATFORM === 'ios' && GOOGLE_IOS_CLIENT_ID !== '' && this.appleEnabled);
+	/** Any one-tap button (Apple or Google) shows: callers gate their "or" divider on it. */
+	socialEnabled = this.appleEnabled || this.googleEnabled;
 	/**
 	 * After an Apple sign-in that just CREATED an account with a Hide My Email
 	 * relay address, the reader may well have a website account under their
 	 * real email that this one can't find. Non-null = ask, once
-	 * (AppleRelayPrompt); it holds Apple's authorization code from that
+	 * (AppleRelayPrompt); it is Apple's authorization code from that
 	 * sign-in, so "I already have an account" can undo it without asking
 	 * Apple again.
 	 */
-	appleRelayPrompt = $state<{ authorizationCode: string } | null>(null);
+	appleRelayPrompt = $state<string | null>(null);
 	/** The sign-in methods on the account (Supabase's `app_metadata.providers`). */
 	providers = $state<string[]>([]);
+	/** The account signs in with Apple (deletion then also revokes Apple). */
+	isAppleAccount = $derived(this.providers.includes('apple'));
 	/**
 	 * The app signs in by an emailed one-time CODE, typed in: a link in an
 	 * email cannot come back to the app (no Universal Links yet), so the magic
@@ -501,9 +505,19 @@ class Auth {
 	async signInWithGoogleIdToken(token: string, nonce: string): Promise<string | null> {
 		const sb = await this.#client();
 		if (!sb) return NOT_CONFIGURED;
-		const { error } = await sb.auth.signInWithIdToken({ provider: 'google', token, nonce });
+		return (await this.#tradeIdToken(sb, 'google', token, nonce)).error;
+	}
+
+	/** Trade a native sheet's ID token for a session; `error` is an auth error code. */
+	async #tradeIdToken(
+		sb: NonNullable<Awaited<ReturnType<typeof supabase>>>,
+		provider: 'google' | 'apple',
+		token: string,
+		nonce: string
+	) {
+		const { data, error } = await sb.auth.signInWithIdToken({ provider, token, nonce });
 		// `||`, not `??`: see signIn.
-		return error ? error.code || 'unexpected_failure' : null;
+		return { user: data?.user, error: error ? error.code || 'unexpected_failure' : null };
 	}
 
 	/**
@@ -540,20 +554,12 @@ class Auth {
 		const got = await appleSignIn(nonce.hashed);
 		if (got === 'cancelled') return null;
 		if (got === 'failed') return 'unexpected_failure';
+		const { user, error } = await this.#tradeIdToken(sb, 'apple', got.idToken, nonce.raw);
+		if (error) return error;
 		this.#appleName = [got.givenName, got.familyName].filter(Boolean).join(' ');
-		const { data, error } = await sb.auth.signInWithIdToken({
-			provider: 'apple',
-			token: got.idToken,
-			nonce: nonce.raw
-		});
-		if (error) {
-			this.#appleName = '';
-			// `||`, not `??`: see signIn.
-			return error.code || 'unexpected_failure';
-		}
-		const email = data.user?.email ?? '';
-		if (/@privaterelay\.appleid\.com$/i.test(email) && isNewAccount(data.user?.created_at)) {
-			this.appleRelayPrompt = { authorizationCode: got.authorizationCode };
+		const email = user?.email ?? '';
+		if (/@privaterelay\.appleid\.com$/i.test(email) && isNewAccount(user?.created_at)) {
+			this.appleRelayPrompt = got.authorizationCode;
 		}
 		return null;
 	}
@@ -561,21 +567,16 @@ class Auth {
 	/**
 	 * Ask the API to revoke this app's Sign in with Apple access with a fresh
 	 * authorization code (App Store account-deletion rules, TN3194), before the
-	 * account is deleted. Best effort: false when it could not be done, and the
-	 * deletion goes ahead anyway (the reader can remove Ochorus under Apple ID
-	 * → Sign in with Apple).
+	 * account is deleted. Best effort: when it can't be done the deletion goes
+	 * ahead anyway (the reader can remove Ochorus under Apple ID → Sign in with
+	 * Apple).
 	 */
-	async #revokeApple(authorizationCode: string): Promise<boolean> {
-		if (!authorizationCode) return false;
-		try {
-			await apiFetch('/api/auth/apple/revoke/', {
-				method: 'POST',
-				body: JSON.stringify({ code: authorizationCode })
-			});
-			return true;
-		} catch {
-			return false;
-		}
+	async #revokeApple(authorizationCode: string): Promise<void> {
+		if (!authorizationCode) return;
+		await apiFetch('/api/auth/apple/revoke/', {
+			method: 'POST',
+			body: JSON.stringify({ code: authorizationCode })
+		}).catch(() => {});
 	}
 
 	/**
@@ -585,7 +586,7 @@ class Auth {
 	 * the website. Resolves false if the deletion failed.
 	 */
 	async undoAppleSignup(): Promise<boolean> {
-		const code = this.appleRelayPrompt?.authorizationCode ?? '';
+		const code = this.appleRelayPrompt ?? '';
 		this.appleRelayPrompt = null;
 		await this.#revokeApple(code);
 		return this.#deleteSignedInAccount();
@@ -834,7 +835,7 @@ class Auth {
 		// (#revokeApple). A closed sheet means the reader changed their mind;
 		// any other failure, or no Apple here (the website, Android), still
 		// deletes the account.
-		if (this.appleEnabled && this.providers.includes('apple')) {
+		if (this.appleEnabled && this.isAppleAccount) {
 			const nonce = await makeNonce();
 			const got = await appleSignIn(nonce.hashed);
 			if (got === 'cancelled') return false;

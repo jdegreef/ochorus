@@ -108,7 +108,7 @@ describe('Sign in with Apple', () => {
 		sb.signInWithIdToken.mockResolvedValue(signedIn('x7k2q9@privaterelay.appleid.com'));
 		const auth = await load();
 		await auth.signInWithApple();
-		expect(auth.appleRelayPrompt).toEqual({ authorizationCode: 'code-1' });
+		expect(auth.appleRelayPrompt).toBe('code-1');
 	});
 
 	it('does not ask a returning Hide My Email reader', async () => {
@@ -163,7 +163,7 @@ describe('deleting an Apple account', () => {
 
 	it('“I already have an account” revokes with the sign-in’s code and deletes', async () => {
 		const auth = await appleReader();
-		auth.appleRelayPrompt = { authorizationCode: 'code-from-sign-in' };
+		auth.appleRelayPrompt = 'code-from-sign-in';
 		expect(await auth.undoAppleSignup()).toBe(true);
 		expect(platform.appleSignIn).not.toHaveBeenCalled();
 		expect(paths()).toEqual(['POST /api/auth/apple/revoke/', 'DELETE /api/auth/me/']);

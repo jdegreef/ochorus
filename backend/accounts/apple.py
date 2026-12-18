@@ -38,7 +38,6 @@ def is_configured() -> bool:
         settings.APPLE_TEAM_ID
         and settings.APPLE_KEY_ID
         and settings.APPLE_PRIVATE_KEY
-        and settings.APPLE_CLIENT_ID
     )
 
 

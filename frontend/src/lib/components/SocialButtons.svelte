@@ -12,21 +12,20 @@
 	 * up there: an Apple sign-in behind Hide My Email would make them a new,
 	 * empty account (AppleRelayPrompt is the catch if it does). Renders
 	 * nothing when neither is on, so callers gate their "or" divider on
-	 * `auth.appleEnabled || auth.googleEnabled`.
+	 * `auth.socialEnabled`.
 	 */
 	let {
-		onapple,
-		ongoogle,
+		onsignin,
 		disabled = false
-	}: { onapple: () => void; ongoogle: () => void; disabled?: boolean } = $props();
+	}: { onsignin: (provider: 'apple' | 'google') => void; disabled?: boolean } = $props();
 	const t = i18n.t;
 </script>
 
 {#if auth.appleEnabled}
-	<AppleButton onclick={onapple} {disabled} />
+	<AppleButton onclick={() => onsignin('apple')} {disabled} />
 {/if}
 {#if auth.googleEnabled}
-	<div class:mt-2={auth.appleEnabled}><GoogleButton onclick={ongoogle} {disabled} /></div>
+	<div class:mt-2={auth.appleEnabled}><GoogleButton onclick={() => onsignin('google')} {disabled} /></div>
 {/if}
 {#if auth.appleEnabled}
 	<p class="mt-2 mb-0 text-center text-small text-muted">{t('login.webAccountHint')}</p>
