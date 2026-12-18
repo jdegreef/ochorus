@@ -411,7 +411,7 @@ class BookDetailView(PublicContentCacheMixin, generics.RetrieveAPIView):
                 Prefetch(
                     "chapters",
                     queryset=Chapter.objects.only(
-                        "order", "title", "word_count", "book_id"
+                        "order", "title", "word_count", "summary", "book_id"
                     ),
                 ),
                 card_author_translations(_language(self.request)),

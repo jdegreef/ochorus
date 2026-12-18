@@ -6,7 +6,7 @@
 	import { coverWash, isArtCover, isPlateCover, shareCard, shareImage } from '$lib/coverArt';
 	import { hydrateSrc } from '$lib/hydrateSrc';
 	import { authorLdType, authorPath, isImprint } from '$lib/originals';
-	import { type BookDetail, formatLifespan, isTranslated } from '$lib/library-public';
+	import { type BookDetail, type ChapterToc, formatLifespan, isTranslated } from '$lib/library-public';
 	import { getProgressRecord, restartWork } from '$lib/progress';
 	import {
 		bookChapterPath,
@@ -297,6 +297,16 @@
 			(modernHere?.slug === book.slug ? modernHere.modern : readerPrefs.preferModern)
 	);
 	const readHref = (order: number) => localizeHref(bookChapterPath(book.slug, order, useModern));
+
+	// The "Chapter by chapter" guide: every chapter with its summary, where
+	// summaries cover nearly the whole book (a guide with holes reads as a bug),
+	// never for a Bible book (its contents are numbered chips) or a short work.
+	const GUIDE_LEAD = 6;
+	const chapterGuide = $derived.by(() => {
+		if (book.series?.slug === BIBLE_SERIES || book.chapters.length < 3) return [];
+		const done = book.chapters.filter((c) => c.summary?.trim());
+		return done.length >= book.chapters.length * 0.8 ? done : [];
+	});
 
 	// Self-referential canonical + hreflang: this page is prerendered per locale,
 	// so each localized copy points at ITSELF (not the English URL, which would
@@ -1440,6 +1450,36 @@
 		{/if}
 	</section>
 
+	<!-- Chapter by chapter (SEO 2026-12-18): each chapter's 2-3 sentence summary
+	     under its title, so the page is a reading guide to the work and not only
+	     a copy of it — the part of a classic's page no other library has. Only
+	     where nearly every chapter has one (`chapterGuide`). The first few show;
+	     the rest sit in a <details>, which the prerender still bakes in full. -->
+	{#snippet guideRow(c: ChapterToc)}
+		<li class="guide-row">
+			<a href={readHref(c.order)} class="font-semibold text-text hover:underline" dir="auto">{c.title}</a>
+			<p class="mt-1 text-small text-muted" dir="auto">{c.summary}</p>
+		</li>
+	{/snippet}
+	{#if chapterGuide.length}
+		<section id="chapter-guide" class="jump-anchor mt-10" aria-labelledby="chapter-guide-heading">
+			<h2 id="chapter-guide-heading" class="section-heading no-rule">{t('book.chapterGuide')}</h2>
+			<ol class="guide-list" lang={contentLang(book.language)}>
+				{#each chapterGuide.slice(0, GUIDE_LEAD) as c (c.order)}{@render guideRow(c)}{/each}
+			</ol>
+			{#if chapterGuide.length > GUIDE_LEAD}
+				<details class="guide-more">
+					<summary class="text-small font-semibold text-accent">
+						{t('book.contentsShowAll').replace('%n%', String(chapterGuide.length))}
+					</summary>
+					<ol class="guide-list" start={GUIDE_LEAD + 1} lang={contentLang(book.language)}>
+						{#each chapterGuide.slice(GUIDE_LEAD) as c (c.order)}{@render guideRow(c)}{/each}
+					</ol>
+				</details>
+			{/if}
+		</section>
+	{/if}
+
 	<!-- The road (The Pilgrim's Progress, Part One): each place a stop linked
 	     to its chapter, the reader's place on it from this device. Only for a
 	     book with a map drawn ($lib/journeyMaps), and only in its language. -->
@@ -1733,6 +1773,23 @@
 />
 
 <style>
+	.guide-list {
+		margin-top: 1rem;
+		display: grid;
+		gap: 1rem;
+		list-style: none;
+		padding: 0;
+	}
+	.guide-row {
+		max-width: 42rem;
+	}
+	.guide-more {
+		margin-top: 1rem;
+	}
+	.guide-more summary {
+		cursor: pointer;
+	}
+
 	/* A1: lift the cover off the page. `filter: drop-shadow` follows the cover's
 	   own rounded (and possibly matted, off-3:4) shape — a plain box-shadow would
 	   be a rectangle behind it — so it reads for a painting, a plate and a

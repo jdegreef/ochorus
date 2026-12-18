@@ -2052,11 +2052,13 @@ class AuthorDetailSerializer(LocalizedNameMixin, serializers.ModelSerializer):
 
 
 class ChapterTocSerializer(serializers.ModelSerializer):
-    """A chapter's metadata for the table of contents (no body)."""
+    """A chapter's metadata for the table of contents (no body). ``summary``
+    (2-3 sentences, "" when unwritten) is the book page's "Chapter by chapter"
+    guide: the part of a classic's page only Ochorus has (SEO 2026-12-18)."""
 
     class Meta:
         model = Chapter
-        fields = ["order", "title", "word_count"]
+        fields = ["order", "title", "word_count", "summary"]
 
 
 class BookDetailSerializer(BookListSerializer):

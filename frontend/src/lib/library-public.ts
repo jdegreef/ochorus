@@ -192,6 +192,9 @@ export interface ChapterToc {
 	order: number;
 	title: string;
 	word_count: number;
+	/** 2-3 sentences on the chapter ("" when unwritten) — the book page's
+	 *  "Chapter by chapter" guide. Optional: an API behind this build omits it. */
+	summary?: string;
 }
 
 /**
