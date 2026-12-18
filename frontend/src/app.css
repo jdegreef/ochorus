@@ -2431,6 +2431,24 @@ nav.appnav .navsearch.navsearch-away {
 	}
 }
 
+/* A finger-sized target for a small text or icon control, without moving the
+   layout (phone review 2026-12-18: "See all", "Start with …", "Show all",
+   plan day checks, the welcome seals measured 18-32px). An invisible box
+   centred on the control, at least 44px each way: the pattern the nav
+   buttons and breadcrumbs already use. Touch only. Not for an element that
+   draws its own ::after, or a stretched link whose ::after covers a card. */
+@media (pointer: coarse) {
+	.tap {
+		position: relative;
+	}
+	.tap::after {
+		content: '';
+		position: absolute;
+		inset-block: min(0px, calc((100% - 2.75rem) / 2));
+		inset-inline: min(0px, calc((100% - 2.75rem) / 2));
+	}
+}
+
 /* Account menu (avatar → dropdown). */
 .account {
 	position: relative;

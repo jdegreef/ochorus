@@ -379,7 +379,7 @@
 		<section class="mb-8">
 			<div class="flex items-baseline justify-between gap-3">
 				<h2 class="section-label">{t('nav.series')}</h2>
-				<a href={localizeHref('/series/')} class="min-w-0 text-end text-small font-medium">
+				<a href={localizeHref('/series/')} class="tap min-w-0 text-end text-small font-medium">
 					{t('series.seeAll')}
 				</a>
 			</div>
@@ -470,7 +470,7 @@
 					<section class="mb-8" aria-labelledby="row-bible">
 						<div class="flex items-baseline justify-between gap-3">
 							<h2 id="row-bible" class="section-label">{t('nav.bible')}</h2>
-							<a href={localizeHref(`${BIBLE_PATH}/`)} class="min-w-0 text-end text-small font-medium">
+							<a href={localizeHref(`${BIBLE_PATH}/`)} class="tap min-w-0 text-end text-small font-medium">
 								{t('books.seeAll').replace('%n%', String(bibleBooks.length))}
 							</a>
 						</div>
@@ -489,7 +489,7 @@
 						<div class="flex items-baseline justify-between gap-3">
 							<h2 {id} class="section-label">{row.topic?.title ?? t('books.startHere')}</h2>
 							{#if row.topic}
-								<a href={seeAllHref(row.topic.slug)} class="min-w-0 text-end text-small font-medium">
+								<a href={seeAllHref(row.topic.slug)} class="tap min-w-0 text-end text-small font-medium">
 									{t('books.seeAll').replace('%n%', String(row.count))}
 								</a>
 							{/if}

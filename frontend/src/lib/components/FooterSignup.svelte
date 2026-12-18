@@ -135,7 +135,7 @@
 				<p class="mt-1 max-w-xl text-small text-muted">{text}</p>
 			{/if}
 			{#if pitch === 'season'}
-				<a class="mt-2 inline-block text-small font-semibold text-accent" href="{localizeHref('/today')}#calendar"
+				<a class="tap mt-2 inline-block text-small font-semibold text-accent" href="{localizeHref('/today')}#calendar"
 					>{t('calendar.seeDoors')}</a
 				>
 			{/if}

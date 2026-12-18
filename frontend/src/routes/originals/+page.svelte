@@ -293,7 +293,7 @@
 											     boundary is compiler-trimmed ("2 books· 2 hr"). -->
 											{count(s.books.length, 'common.bookOne', 'common.bookMany')}{#if s.words}{` · ${readingTime(s.words)}`}{/if}
 										</p>
-										<a class="mt-2 inline-block text-small font-semibold text-accent" href={localizeHref(`/books/${s.books[0].slug}`)}>
+										<a class="tap mt-2 inline-block text-small font-semibold text-accent" href={localizeHref(`/books/${s.books[0].slug}`)}>
 											{t('originals.startSeries').replace(
 												'%n%',
 												volumeNumeral(s.books[0].series_position, lang.current) ?? '1'

@@ -252,7 +252,7 @@
 									>{m.author.name}</a
 								>
 								{#if life}<p class="text-small text-muted">{life}</p>{/if}
-								<a class="mt-1 block text-small font-semibold" href={localizeHref(`/books/${m.book.slug}`)}
+								<a class="tap mt-1 block text-small font-semibold" href={localizeHref(`/books/${m.book.slug}`)}
 									>{t('authors.startWith').replace('%title%', m.book.title)} <Arrow /></a
 								>
 							</div>
@@ -286,7 +286,7 @@
 								{/each}
 							</ul>
 							{#if row.more}
-								<a class="mt-2 inline-block text-small text-muted" href={localizeHref(`/biographies/era/${row.era.id}`)}
+								<a class="tap mt-2 inline-block text-small text-muted" href={localizeHref(`/biographies/era/${row.era.id}`)}
 									>{t('authors.timelineMore').replace('%n%', String(row.more))}</a
 								>
 							{/if}

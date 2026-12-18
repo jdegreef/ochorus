@@ -43,7 +43,7 @@
 </script>
 
 <details class="cite mt-3 text-small">
-	<summary class="text-muted">{t(work.kind === 'book' ? 'cite.book' : 'cite.sermon')}</summary>
+	<summary class="tap text-muted">{t(work.kind === 'book' ? 'cite.book' : 'cite.sermon')}</summary>
 	<p class="mt-2 text-muted">{t('cite.note')}</p>
 	<dl class="mt-3 space-y-3">
 		{#each citations as c (c.style)}
