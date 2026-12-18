@@ -8,7 +8,9 @@ import {
 	bibleTextPath,
 	bookChapterPath,
 	chapterOrder,
+	chapterNumber,
 	chapterSegment,
+	chapterTotal,
 	isBibleBookSlug
 } from './reading-schema';
 
@@ -82,5 +84,26 @@ describe('the Bible text a scripture page links to', () => {
 		for (const b of bibleRows().filter((r) => r.language === 'en')) {
 			expect(bibleBookSlugAt(b.series_position as number)).toBe(b.slug);
 		}
+	});
+});
+
+describe('chapter numbers a reader is shown', () => {
+	it('a Bible chapter says its own number, not the stored order', () => {
+		// Stored order 24 is Genesis 23: the Introduction is order 1.
+		expect(chapterNumber('genesis', 24)).toBe(23);
+		expect(chapterNumber('genesis', 2)).toBe(1);
+		expect(chapterNumber('genesis', 51)).toBe(50);
+	});
+	it('a Bible Introduction or Conclusion has no number', () => {
+		expect(chapterNumber('genesis', 1)).toBeNull();
+		expect(chapterNumber('genesis', 52)).toBeNull();
+	});
+	it('an ordinary book keeps its stored order', () => {
+		expect(chapterNumber('pilgrims-progress', 2)).toBe(2);
+		expect(chapterTotal('pilgrims-progress', 22)).toBe(22);
+	});
+	it('a Bible book counts its own chapters', () => {
+		expect(chapterTotal('genesis', 52)).toBe(50);
+		expect(chapterTotal('psalms', 152)).toBe(150);
 	});
 });

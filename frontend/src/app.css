@@ -4094,8 +4094,12 @@ input[type='search'].filter-field::-webkit-search-cancel-button:hover {
    its two lines (beauty review #85). Headings only: in running prose the
    character-level break above is right, and auto-phrase would leave ragged
    lines. A browser without it keeps line-break: strict. */
+/* A phrase longer than its column still breaks rather than push the page
+   sideways (/ja/ home's plan card at 360 px, phone review 2026-12-18): anywhere
+   only applies where no phrase break fits. */
 :is(h1, h2, h3, .text-h1, .text-h2, .text-h3):lang(ja) {
 	word-break: auto-phrase;
+	overflow-wrap: anywhere;
 }
 
 /* Arabic is never tracked (beauty review #82). Letter-spacing pulls apart
