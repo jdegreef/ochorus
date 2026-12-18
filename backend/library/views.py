@@ -29,6 +29,7 @@ from . import book_export, daily_readings
 from . import languages as languages_module
 from .contemporize import MODERN_LANGUAGE
 from .export_policy import EXPORT_EDITIONS, is_exportable
+from .front_matter import story_starts
 from .http_cache import (
     DETAIL_RESPONSE_CACHE,
     PublicContentCacheMixin,
@@ -188,6 +189,27 @@ class AuthorListView(PublicContentCacheMixin, generics.ListAPIView):
         ctx = super().get_serializer_context()
         ctx["language"] = _language(self.request)
         return ctx
+
+
+class BookStoryStartsView(PublicContentCacheMixin, APIView):
+    """``{slug: order}``: the English books whose own text starts past a
+    leading preface, dedication or apology (``front_matter.story_starts``).
+
+    For the sitemap, which advertises one chapter per edition and should name
+    the one a searcher for the work wants, not the preface. Cached per content
+    revision, like the era presence: the sitemap build asks once per locale.
+    """
+
+    def get(self, request):
+        language = _language(request)
+        key = f"book-story-starts:{language}"
+        revision = ContentRevision.current()
+        cached = cache.get(key)
+        if cached is not None and cached[0] == revision:
+            return Response(cached[1])
+        starts = story_starts(language)
+        cache.set(key, (revision, starts), timeout=None)
+        return Response(starts)
 
 
 class AuthorEraPresenceView(PublicContentCacheMixin, APIView):

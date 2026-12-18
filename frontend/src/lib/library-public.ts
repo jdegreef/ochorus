@@ -1089,6 +1089,12 @@ export async function localizedWithLang<T>(
 export const listBooks = (language = 'en', f?: Fetch) =>
 	apiFetch<BookSummary[]>(`/api/library/books/?language=${language}`, {}, f);
 
+/** `{slug: order}` for the books whose own text starts past a leading preface,
+ *  dedication or apology (backend `front_matter`, the twin of `$lib/frontMatter`).
+ *  English only; other languages answer `{}`. The sitemap's opening chapters. */
+export const listStoryStarts = (language = 'en', f?: Fetch) =>
+	apiFetch<Record<string, number>>(`/api/library/books/story-starts/?language=${language}`, {}, f);
+
 /** The slim book row the A–Z draws (`?fields=index`): title, link, writer, and
  * the series that tells the Bible's books apart. A fraction of the full shelf,
  * which the prerender would otherwise inline into /authors/ (bug #19). */
