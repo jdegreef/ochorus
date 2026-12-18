@@ -11,6 +11,9 @@ from rest_framework.views import APIView
 
 from common.throttling import ScopedCacheThrottle
 
+from . import supabase_admin
+from .deletion import delete_account
+
 logger = logging.getLogger(__name__)
 
 
@@ -182,11 +185,24 @@ class MeView(APIView):
         return Response(self._serialize(profile))
 
     def delete(self, request):
-        """Delete the reader's account data: the profile and, via CASCADE, all
-        their reading progress, highlights/notes and favorites. The Supabase
-        auth identity itself is managed by Supabase; a later sign-in simply
-        starts a fresh, empty profile."""
-        self._profile(request).delete()
+        """Delete the reader's account outright (:func:`accounts.deletion.delete_account`):
+        their Supabase sign-in first, which frees the email for a new sign-up,
+        then the Django user, the profile and, via CASCADE, all their reading
+        progress, highlights/notes and favorites. App Store 5.1.1(v) asks for
+        the account itself to go, not only its data.
+
+        The target is only ever the requester: nothing in the request names an
+        account. If Supabase fails, nothing local is touched (502), so a retry
+        finds the account whole.
+        """
+        try:
+            delete_account(self._profile(request))
+        except supabase_admin.SupabaseDeleteError:
+            logger.warning("Supabase refused a reader's account deletion", exc_info=True)
+            return Response(
+                {"detail": "Couldn't delete your account. Nothing was deleted; please try again."},
+                status=status.HTTP_502_BAD_GATEWAY,
+            )
         return Response(status=204)
 
 

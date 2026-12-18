@@ -1,7 +1,7 @@
 """Deleting an account outright: the Supabase sign-in, then every Ochorus row.
 
-Distinct from the reader's own ``DELETE /api/auth/me/``, which clears their
-data but keeps the sign-in (so the address stays taken). This is the full
+Used by both the reader's own "Delete my account" (``DELETE /api/auth/me/``)
+and the admin's delete (``/api/admin/users/<uid>/account/``). It is the full
 removal, which frees the email for a new sign-up.
 """
 
