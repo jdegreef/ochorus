@@ -108,7 +108,7 @@
 		BIBLE_CHAPTERS_INDEXED
 	} from '$lib/seo';
 	import { LANDSCAPE_HEIGHT, LANDSCAPE_WIDTH, coverVariants, isArtCover, landscapeUrl, shareImage } from '$lib/coverArt';
-	import { baseEdition, bookChapterPath, modernChapterPath } from '$lib/reading-schema';
+	import { baseEdition, bookChapterPath, chapterNumber, chapterTotal, isBibleBookSlug, modernChapterPath } from '$lib/reading-schema';
 	import { localizeHref } from '$lib/href';
 	import ReaderControls from '$lib/components/ReaderControls.svelte';
 	import ReaderSiteLinks from '$lib/components/ReaderSiteLinks.svelte';
@@ -681,8 +681,13 @@
 		const w = bookWords;
 		const b = bookForProgress;
 		if (!w || !b) return null;
-		const done = b.chapters.filter((c) => c.order <= chapter.order).length;
-		const total = b.chapters.length;
+		// A Bible book counts its own chapters (Genesis 23 is "23 of 50"), not
+		// the stored rows, whose Introduction and Conclusion add two.
+		const bible = isBibleBookSlug(slug);
+		const total = bible ? chapterTotal(slug, b.chapters.length) : b.chapters.length;
+		const done = bible
+			? Math.min(total, Math.max(0, chapter.order - 1))
+			: b.chapters.filter((c) => c.order <= chapter.order).length;
 		const percent = w.total
 			? Math.min(100, Math.round(((w.before + chapter.word_count) / w.total) * 100))
 			: Math.round((done / total) * 100);
@@ -703,8 +708,11 @@
 	// The slim bar's "1 of 13" — from the book fetch, so it joins the bar once
 	// that lands (the prerendered bar names the chapter alone). Not for a
 	// one-chapter book, as the end card's progress isn't.
+	// The number in "Chapter N": the Bible's own (null on its Introduction or
+	// Conclusion, which say no number), else the stored order.
+	const kickerNumber = $derived(chapterNumber(slug, chapter.order));
 	const chapterPosition = $derived(
-		endProgress && endProgress.total > 1
+		endProgress && endProgress.total > 1 && kickerNumber !== null
 			? t('reader.position')
 					.replace('%n%', String(endProgress.done))
 					.replace('%total%', String(endProgress.total))
@@ -1332,6 +1340,7 @@
 			midBook.landing &&
 			localRecord == null &&
 			order > 1 &&
+			chapterNumber(s, order) !== null &&
 			!deliberateJump &&
 			!planSlug
 		) {
@@ -1339,7 +1348,7 @@
 				slug: s,
 				bookTitle: chapter.book_title,
 				author: chapter.author_name,
-				order,
+				order: chapterNumber(s, order) ?? order,
 				firstHref: chapterHref(1),
 				bookHref: localizeHref(`/books/${s}`)
 			});
@@ -2439,7 +2448,7 @@
 		{/if}
 
 		<p class="eyebrow chapter-kicker mb-1 text-muted">
-			{#if chapter.part}<span lang={contentLang(language)}>{chapter.part.title}</span>{' · '}{/if}{t('continue.chapter')} {chapter.order} · {readingTime(chapter.word_count)}
+			{#if chapter.part}<span lang={contentLang(language)}>{chapter.part.title}</span>{' · '}{/if}{#if kickerNumber !== null}{t('continue.chapter')} {kickerNumber} · {/if}{readingTime(chapter.word_count)}
 			{#if listen.offered}
 				· {listenTime(chapter.word_count, listen.rate)}
 			{/if}
