@@ -70,8 +70,10 @@
 		subtitle?: string;
 		/** The cover fan's size: `lg` on the series index, where the covers are
 		 *  the point of the card — they grow to legible width, centred in the
-		 *  band, and the emblem badge steps aside for them. */
-		fan?: 'sm' | 'lg';
+		 *  band, and the emblem badge steps aside for them. `row` is the Books
+		 *  page's series rail: three covers side by side, unoverlapped, each
+		 *  wide enough to keep its title, and no badge either. */
+		fan?: 'sm' | 'lg' | 'row';
 		/** A picture washed behind the band (a series' hero art), under the
 		 *  covers: the series' own world, not only its colour. */
 		art?: string;
@@ -90,11 +92,14 @@
 		 */
 		action?: Snippet;
 	} = $props();
-	const bigFan = $derived(fan === 'lg' && covers.length > 0);
+	const bigFan = $derived(fan !== 'sm' && covers.length > 0);
+	const coverRow = $derived(fan === 'row' && covers.length > 0);
 </script>
 
 {#snippet content()}
-	<div class="shelf-card-band hue-band" class:fan-lg={bigFan} class:with-art={!!art}>
+	<div class="shelf-card-band hue-band" class:fan-lg={bigFan && !coverRow}
+		class:fan-row={coverRow}
+		class:with-art={!!art}>
 		{#if art}
 			{@const src = assetUrl(art)}
 			<img class="shelf-card-art" {src} use:hydrateSrc={{ src }} alt="" loading="lazy" decoding="async" />
@@ -115,7 +120,7 @@
 		{/if}
 		{#if covers.length}
 			<div class="cover-fan" aria-hidden="true">
-				{#each covers.slice(0, 4) as cover (`${cover.kind ?? 'book'}:${cover.slug ?? cover.title}`)}
+				{#each covers.slice(0, coverRow ? 3 : 4) as cover (`${cover.kind ?? 'book'}:${cover.slug ?? cover.title}`)}
 					{#if isSermonTile(cover)}
 						<!-- Round, not a 3:4 tile: the shape is what says "sermon, not a
 						     volume" at a glance, which is why sermons are
@@ -361,6 +366,33 @@
 		}
 		.fan-lg .cover-fan .cover {
 			width: 4.25rem;
+		}
+		/* The series rail's row (ShelfCard fan="row"). Its cards are ~255px on a
+		   phone, too narrow for the large fan, and the small one drew 40px tiles:
+		   under 56px cover-type.css hides a cover's whole title block, so a
+		   series lettered on a plain ground (Straight Talk's poster type, the
+		   King series' framed pages, Power from on High's panels) showed as a row
+		   of blank colour swatches. Three covers at 3.75rem keep their titles, and
+		   they stand apart rather than overlap, which cut each title off at the
+		   next book's edge. */
+		.shelf-card-band.fan-row {
+			justify-content: center;
+		}
+		.shelf-card-band.fan-row > .cover-fan {
+			margin-inline-start: 0;
+			gap: 0.5rem;
+			padding-block: 0.25rem;
+			padding-inline: 0.25rem;
+			max-width: 100%;
+		}
+		.fan-row .cover-fan > * {
+			margin-inline-start: 0;
+		}
+		.fan-row .cover-fan .cover {
+			width: 3.75rem;
+		}
+		.fan-row .cover-fan .sermon-tile {
+			--chip-size: 3.75rem;
 		}
 		/* The bare-ground fallback only (`> img`): a drawn BookCover inside `.cover`
 		   sizes its own images, and this rule would crop its mat. */

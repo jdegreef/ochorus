@@ -145,7 +145,7 @@
 	hue={meta.accent}
 	emblem={meta.emblem}
 	covers={series.covers}
-	fan={compact ? 'sm' : 'lg'}
+	fan={compact ? 'row' : 'lg'}
 	art={series.hero?.image}
 	title={heading.name}
 	subtitle={heading.subtitle}
