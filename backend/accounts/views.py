@@ -11,7 +11,7 @@ from rest_framework.views import APIView
 
 from common.throttling import ScopedCacheThrottle
 
-from . import supabase_admin
+from . import apple, supabase_admin
 from .deletion import delete_account
 
 logger = logging.getLogger(__name__)
@@ -303,4 +303,45 @@ class PromptEventView(APIView):
                     PromptTally.objects.filter(**key).update(count=F("count") + 1)
         except Exception:
             logger.warning("prompt event counting failed", exc_info=True)
+        return Response(status=status.HTTP_204_NO_CONTENT)
+
+
+class _AppleRevokeThrottle(ScopedCacheThrottle):
+    """Its own small bucket: each call reaches Apple twice, and a reader only
+    ever needs it once (at deletion)."""
+
+    scope = "apple-revoke"
+
+
+class AppleRevokeView(APIView):
+    """POST ``{"code": "<Apple authorization code>"}``: revoke Ochorus's Sign in
+    with Apple access (``accounts.apple``) just before the reader deletes their
+    account. The iPhone app gets the code by asking the reader to confirm with
+    Apple; nothing from Apple is stored.
+
+    204 when revoked; 503 when Apple isn't configured here; 502 when Apple
+    refused. The app deletes the account in every case (best effort, as
+    Apple's TN3194 allows when a revoke can't be done).
+    """
+
+    permission_classes = [IsAuthenticated]
+    parser_classes = [JSONParser]
+    throttle_classes = [_AppleRevokeThrottle]
+
+    def post(self, request):
+        code = request.data.get("code") if isinstance(request.data, dict) else None
+        if not isinstance(code, str) or not code.strip() or len(code) > 512:
+            return Response({"detail": "A code is required."}, status=status.HTTP_400_BAD_REQUEST)
+        try:
+            revoked = apple.revoke_authorization_code(code.strip())
+        except apple.AppleRevokeError:
+            logger.warning("Apple refused a Sign in with Apple revoke", exc_info=True)
+            return Response(
+                {"detail": "Apple refused the request."}, status=status.HTTP_502_BAD_GATEWAY
+            )
+        if not revoked:
+            return Response(
+                {"detail": "Sign in with Apple isn't set up here."},
+                status=status.HTTP_503_SERVICE_UNAVAILABLE,
+            )
         return Response(status=status.HTTP_204_NO_CONTENT)

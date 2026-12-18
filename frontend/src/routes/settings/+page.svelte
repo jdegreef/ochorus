@@ -378,6 +378,14 @@
 						<div class="mt-6 border-t border-border pt-5">
 							<div class="setting-label">{t('settings.deleteAccount')}</div>
 							<div class="setting-sub mb-3">{t('settings.deleteAccountSub')}</div>
+							{#if auth.providers.includes('apple')}
+								<!-- An Apple account: in the iPhone app Apple confirms and the API
+								     revokes Ochorus's access (auth.deleteAccount); elsewhere the
+								     reader removes it in their Apple ID settings. -->
+								<div class="setting-sub mb-3">
+									{t(auth.appleEnabled ? 'settings.deleteAppleConfirm' : 'settings.deleteAppleElsewhere')}
+								</div>
+							{/if}
 							<button
 								class="btn btn-ghost text-danger"
 								class:font-semibold={deleteConfirm}

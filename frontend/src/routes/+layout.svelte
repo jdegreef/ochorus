@@ -648,3 +648,11 @@
 		<UnsyncedSignOutDialog />
 	{/await}
 {/if}
+
+<!-- Sign in with Apple just made a new account behind Hide My Email: ask once
+     whether the reader already has one (iPhone app only; see auth.appleRelayPrompt). -->
+{#if auth.appleRelayPrompt}
+	{#await import('$lib/components/AppleRelayPrompt.svelte') then { default: AppleRelayPrompt }}
+		<AppleRelayPrompt />
+	{/await}
+{/if}

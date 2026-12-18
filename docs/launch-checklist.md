@@ -137,10 +137,9 @@ Then raise the email rate limit under **Authentication → Rate Limits**.
 The app is the same reader, wrapped by Capacitor (`frontend/MOBILE.md`).
 Sign-in in the app is email + password and emailed one-time codes (MOBILE.md,
 "Sign-in in the app"; set it up in §2.6), plus Google on **Android only**
-once its OAuth client is set up (same section). The iOS app offers no Google
-sign-in, which is what keeps it clear of Apple's Sign in with Apple
-requirement (guideline 4.8). Until §2.6 is done the app reads signed-out,
-which can also ship.
+once its OAuth client is set up (same section). On iOS, Google comes only
+beside Sign in with Apple (guideline 4.8), both off until §2.6 step 6 is done.
+Until §2.6 is done the app reads signed-out, which can also ship.
 
 ### 2.1 Apple Developer Program (start today)
 
@@ -261,3 +260,32 @@ emails carry only a link until their templates add the code:
    d. Try it on an Android phone with a Google account: Continue with Google
       on the sign-in page, sign out, sign in again, and close the sheet once
       (nothing should happen).
+6. **Sign in with Apple and Google on iOS** (optional; both stay hidden until
+   step f). Needs the Apple Developer Program (§2.1).
+   a. Apple Developer → **Certificates, Identifiers & Profiles → Identifiers**
+      → `com.ochorus.app` → turn on **Sign in with Apple**.
+   b. Apple Developer → **Keys → +**: a key with **Sign in with Apple**
+      (configure it for `com.ochorus.app`). Download the `.p8` (once only);
+      note its Key ID and the Team ID (top right of the page).
+   c. Apple Developer → **Services → Sign in with Apple for Email
+      Communication**: register every domain that emails readers (the
+      Resend sending domain and Supabase's auth email sender), with SPF
+      passing. Without it a reader who hid their email gets none of our mail.
+   d. Supabase → **Authentication → Providers → Apple**: enable it, Client IDs
+      = `com.ochorus.app`. No secret key is needed for the app alone.
+   e. Google Cloud (same project as the web client) → **Create credentials →
+      OAuth client ID → iOS**, bundle ID `com.ochorus.app`. Then Supabase →
+      **Providers → Google**: add this iOS client ID to Client IDs, after the
+      web client ID.
+   f. `frontend/app-env/.env`: `PUBLIC_APPLE_SIGN_IN=true` and
+      `PUBLIC_GOOGLE_IOS_CLIENT_ID=` the iOS client ID. Then the two Xcode
+      steps in `frontend/MOBILE.md` ("Sign-in in the app").
+   g. Render → **ochorus-api** → Environment: `APPLE_TEAM_ID`, `APPLE_KEY_ID`,
+      `APPLE_PRIVATE_KEY` (the `.p8` file's contents; a secret) and
+      `APPLE_CLIENT_ID=com.ochorus.app`. These let "Delete my account" revoke
+      the app's Apple access; without them deletion still works.
+   h. Try it on an iPhone: Continue with Apple sharing your email, then
+      again with a fresh Apple ID hiding it (the "Do you already have an
+      account?" question should appear), Continue with Google, and Delete my
+      account as an Apple user (Apple asks to confirm; afterwards Ochorus is
+      gone from Settings → your name → Sign in with Apple).

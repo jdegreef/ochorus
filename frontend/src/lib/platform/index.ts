@@ -16,10 +16,10 @@
 import * as web from './web';
 import { backStack } from './back';
 import { makeAuthStorage, type AuthStorage } from './authStorage';
-import type { AppShellHooks, GoogleIdTokenResult } from './native';
+import type { AppShellHooks, AppleSignInResult, GoogleIdTokenResult } from './native';
 import type { ShareData, ShareResult } from './web';
 
-export type { GoogleIdTokenResult, ShareData, ShareResult, AppShellHooks, AuthStorage };
+export type { AppleSignInResult, GoogleIdTokenResult, ShareData, ShareResult, AppShellHooks, AuthStorage };
 
 /**
  * True in the app's bundle, false on the website. A build-time constant
@@ -96,13 +96,27 @@ export async function openExternal(url: string): Promise<void> {
 
 /**
  * Sign in with the Google account on the phone (Android's Credential
- * Manager), for $lib/auth to trade for a session. `webClientId` is the OAuth
- * WEB client (the one Supabase checks the token's audience against);
+ * Manager; on iOS Google's own sheet, with the app's iOS client
+ * `iOSClientId`), for $lib/auth to trade for a session. `webClientId` is the
+ * OAuth WEB client (Android's token audience);
  * `hashedNonce` is the SHA-256 Google signs into the token. Always `failed`
  * on the website, which signs in with Google its own way.
  */
-export async function googleIdToken(webClientId: string, hashedNonce: string): Promise<GoogleIdTokenResult> {
-	return IS_APP ? (await native()).googleIdToken(webClientId, hashedNonce) : 'failed';
+export async function googleIdToken(
+	webClientId: string,
+	hashedNonce: string,
+	iOSClientId = ''
+): Promise<GoogleIdTokenResult> {
+	return IS_APP ? (await native()).googleIdToken(webClientId, hashedNonce, iOSClientId) : 'failed';
+}
+
+/**
+ * Sign in with Apple through the iPhone's own Apple sheet: Apple's ID token
+ * (it carries the nonce's hash), its one-time authorization code and the name
+ * it shares. 'failed' on the website, which has no Apple sign-in.
+ */
+export async function appleSignIn(hashedNonce: string): Promise<AppleSignInResult> {
+	return IS_APP ? (await native()).appleSignIn(hashedNonce) : 'failed';
 }
 
 /** Match the phone's status bar to the theme (`color` = the theme's ground).

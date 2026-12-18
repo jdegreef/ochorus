@@ -26,11 +26,12 @@ const config: CapacitorConfig = {
 			backgroundColor: '#faf6ef',
 			showSpinner: false
 		},
-		// @capgo/capacitor-social-login: Google sign-in on Android only (MOBILE.md,
-		// "Sign-in in the app"). Its sync hook leaves the other providers' SDKs
-		// out of the build — Facebook's would add the AD_ID permission.
+		// @capgo/capacitor-social-login: Google sign-in (Android; iOS with Apple)
+		// and Sign in with Apple (iOS only) — MOBILE.md, "Sign-in in the app".
+		// Its sync hook leaves the other providers' SDKs out of the build —
+		// Facebook's would add the AD_ID permission.
 		SocialLogin: {
-			providers: { google: true, apple: false, facebook: false, twitter: false }
+			providers: { google: true, apple: true, facebook: false, twitter: false }
 		}
 	}
 };

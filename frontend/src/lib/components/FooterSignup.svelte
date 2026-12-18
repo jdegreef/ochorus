@@ -150,7 +150,9 @@
 				<span>{cta}</span>
 				<Icon name="chevron-right" size={16} class="signup-arrow" mirror={false} />
 			</a>
-			{#if auth.enabled && auth.googleEnabled}
+			<!-- Not beside Apple (iPhone): there the sign-up panel offers both, as
+			     guideline 4.8 wants, rather than Google alone here. -->
+			{#if auth.enabled && auth.googleEnabled && !auth.appleEnabled}
 				<button type="button" class="btn btn-ghost signup-google" onclick={google} disabled={busy}>
 					<GoogleMark />
 					{t('login.google')}

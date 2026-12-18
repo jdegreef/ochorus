@@ -2,9 +2,9 @@ import { browser } from '$app/environment';
 import { AUTH_NOT_CONFIGURED } from './authErrors';
 import { apiFetch, setAuthTokenProvider } from './api';
 import { authEnabled, supabase } from './supabase';
-import { APP_PLATFORM, IS_APP, googleIdToken } from './platform';
+import { APP_PLATFORM, IS_APP, appleSignIn, googleIdToken } from './platform';
 import { makeNonce } from './nonce';
-import { GOOGLE_CLIENT_ID, SITE_URL } from './config';
+import { APPLE_SIGN_IN, GOOGLE_CLIENT_ID, GOOGLE_IOS_CLIENT_ID, SITE_URL } from './config';
 import { readerPrefs } from './readerPrefs.svelte';
 import { listen } from './listen.svelte';
 import { theme, normalizePref } from './theme.svelte';
@@ -142,6 +142,13 @@ export function signInPending(): boolean {
 	return /[?&#](code|access_token|refresh_token|error_description|token_hash)=/.test(search + hash);
 }
 
+/** Whether an account created at `createdAt` (Supabase's ISO time) is a
+ *  brand-new sign-up rather than a returning login: made in the last 15 min. */
+function isNewAccount(createdAt: string | null | undefined): boolean {
+	const created = createdAt ? Date.parse(createdAt) : NaN;
+	return Number.isFinite(created) && Date.now() - created <= 15 * 60 * 1000;
+}
+
 /**
  * Auth + cross-device preference sync. Supabase owns the credentials; on sign-in
  * we pull the Django-side profile (reading prefs) and apply it, and we push prefs
@@ -150,14 +157,36 @@ export function signInPending(): boolean {
 class Auth {
 	enabled = authEnabled;
 	/**
-	 * Google sign-in (the button; One Tap is gated in $lib/oneTap). In the
-	 * phone app only on Android, and only when this build has the Google web
-	 * client ID: Google refuses OAuth in an embedded web view, so the app signs
-	 * in with the phone's own Google account instead (`#signInWithAppGoogle`).
-	 * Not on iOS: offering Google there obliges Sign in with Apple too (App
-	 * Store guideline 4.8) — see frontend/MOBILE.md, "Sign-in in the app".
+	 * Sign in with Apple: in the iPhone app only, and only once this build
+	 * says Supabase's Apple provider is set up (`PUBLIC_APPLE_SIGN_IN`). Not on
+	 * Android or the website (founder decision 2026-12-16): there it would need
+	 * Apple's web flow and a secret that expires every six months.
 	 */
-	googleEnabled = !IS_APP || (APP_PLATFORM === 'android' && GOOGLE_CLIENT_ID !== '');
+	appleEnabled = IS_APP && APP_PLATFORM === 'ios' && authEnabled && APPLE_SIGN_IN;
+	/**
+	 * Google sign-in (the button; One Tap is gated in $lib/oneTap). Google
+	 * refuses OAuth in an embedded web view, so the app signs in with the
+	 * phone's own Google account instead (`#signInWithAppGoogle`): on Android
+	 * when this build has the Google web client ID; on iOS when it has the iOS
+	 * client ID AND Sign in with Apple is on, because offering Google there
+	 * obliges an equivalent login (App Store guideline 4.8) — see
+	 * frontend/MOBILE.md, "Sign-in in the app".
+	 */
+	googleEnabled =
+		!IS_APP ||
+		(APP_PLATFORM === 'android' && GOOGLE_CLIENT_ID !== '') ||
+		(APP_PLATFORM === 'ios' && GOOGLE_IOS_CLIENT_ID !== '' && this.appleEnabled);
+	/**
+	 * After an Apple sign-in that just CREATED an account with a Hide My Email
+	 * relay address, the reader may well have a website account under their
+	 * real email that this one can't find. Non-null = ask, once
+	 * (AppleRelayPrompt); it holds Apple's authorization code from that
+	 * sign-in, so "I already have an account" can undo it without asking
+	 * Apple again.
+	 */
+	appleRelayPrompt = $state<{ authorizationCode: string } | null>(null);
+	/** The sign-in methods on the account (Supabase's `app_metadata.providers`). */
+	providers = $state<string[]>([]);
 	/**
 	 * The app signs in by an emailed one-time CODE, typed in: a link in an
 	 * email cannot come back to the app (no Universal Links yet), so the magic
@@ -237,6 +266,9 @@ class Auth {
 	/** The Supabase account's ISO creation time (for the new-vs-returning check
 	 *  when attributing the sign-up band); null when signed out. */
 	#userCreatedAt: string | null = null;
+	// The name Apple shared at sign-in, saved as the display name once the
+	// profile is read, if the account has none (Apple sends it only once).
+	#appleName = '';
 	/**
 	 * Whether the account's saved preferences have been applied locally yet.
 	 *
@@ -348,13 +380,18 @@ class Auth {
 	}
 
 	#applySession(
-		session: { access_token: string; user: { email?: string; created_at?: string } } | null
+		session: {
+			access_token: string;
+			user: { email?: string; created_at?: string; app_metadata?: { providers?: unknown } };
+		} | null
 	) {
 		this.#token = session?.access_token ?? null;
 		this.user = session ? { email: session.user.email ?? '' } : null;
 		// The Supabase account's creation time, used only to tell a brand-new
 		// sign-up from a returning login when attributing the sign-up band.
 		this.#userCreatedAt = session?.user.created_at ?? null;
+		const providers = session?.user.app_metadata?.providers;
+		this.providers = Array.isArray(providers) ? providers.map(String) : [];
 		if (!session) {
 			this.isAdmin = false;
 			this.scopes = [];
@@ -478,10 +515,80 @@ class Auth {
 	async #signInWithAppGoogle(): Promise<string | null> {
 		if (!this.googleEnabled) return NOT_CONFIGURED;
 		const nonce = await makeNonce();
-		const got = await googleIdToken(GOOGLE_CLIENT_ID, nonce.hashed);
+		const got = await googleIdToken(
+			GOOGLE_CLIENT_ID,
+			nonce.hashed,
+			APP_PLATFORM === 'ios' ? GOOGLE_IOS_CLIENT_ID : ''
+		);
 		if (got === 'cancelled') return null;
 		if (got === 'failed') return 'unexpected_failure';
 		return this.signInWithGoogleIdToken(got.idToken, nonce.raw);
+	}
+
+	/**
+	 * Sign in with Apple (the iPhone app): Apple's sheet hands back an ID token
+	 * carrying the nonce's hash, traded with Supabase as Google's is. Apple
+	 * shares the reader's name on the first sign-in only, so it is kept for the
+	 * profile (#pullProfile). A NEW account behind a Hide My Email address
+	 * raises `appleRelayPrompt` (see there). Null = signed in, or the reader
+	 * closed Apple's sheet.
+	 */
+	async signInWithApple(): Promise<string | null> {
+		const sb = await this.#client();
+		if (!sb || !this.appleEnabled) return NOT_CONFIGURED;
+		const nonce = await makeNonce();
+		const got = await appleSignIn(nonce.hashed);
+		if (got === 'cancelled') return null;
+		if (got === 'failed') return 'unexpected_failure';
+		this.#appleName = [got.givenName, got.familyName].filter(Boolean).join(' ');
+		const { data, error } = await sb.auth.signInWithIdToken({
+			provider: 'apple',
+			token: got.idToken,
+			nonce: nonce.raw
+		});
+		if (error) {
+			this.#appleName = '';
+			// `||`, not `??`: see signIn.
+			return error.code || 'unexpected_failure';
+		}
+		const email = data.user?.email ?? '';
+		if (/@privaterelay\.appleid\.com$/i.test(email) && isNewAccount(data.user?.created_at)) {
+			this.appleRelayPrompt = { authorizationCode: got.authorizationCode };
+		}
+		return null;
+	}
+
+	/**
+	 * Ask the API to revoke this app's Sign in with Apple access with a fresh
+	 * authorization code (App Store account-deletion rules, TN3194), before the
+	 * account is deleted. Best effort: false when it could not be done, and the
+	 * deletion goes ahead anyway (the reader can remove Ochorus under Apple ID
+	 * → Sign in with Apple).
+	 */
+	async #revokeApple(authorizationCode: string): Promise<boolean> {
+		if (!authorizationCode) return false;
+		try {
+			await apiFetch('/api/auth/apple/revoke/', {
+				method: 'POST',
+				body: JSON.stringify({ code: authorizationCode })
+			});
+			return true;
+		} catch {
+			return false;
+		}
+	}
+
+	/**
+	 * "I already have an account" on the Hide My Email prompt: delete the
+	 * empty account the Apple sign-in just created (revoking Apple with the
+	 * code from that sign-in), so the reader can sign in the way they did on
+	 * the website. Resolves false if the deletion failed.
+	 */
+	async undoAppleSignup(): Promise<boolean> {
+		const code = this.appleRelayPrompt?.authorizationCode ?? '';
+		this.appleRelayPrompt = null;
+		await this.#revokeApple(code);
+		return this.#deleteSignedInAccount();
 	}
 
 	/**
@@ -573,6 +680,8 @@ class Auth {
 			this.isAdmin = !!p.is_admin;
 			this.scopes = p.scopes ?? [];
 			this.displayName = p.display_name || '';
+			if (this.#appleName && !this.displayName) this.setDisplayName(this.#appleName);
+			this.#appleName = '';
 			// Blank theme = no saved prefs yet (see UserProfile.theme): the
 			// account's values are model defaults, so it takes this device's.
 			const fresh = !p.theme;
@@ -647,8 +756,7 @@ class Auth {
 		if (!this.user) return;
 		const variant = signupSource();
 		if (!variant) return;
-		const created = this.#userCreatedAt ? Date.parse(this.#userCreatedAt) : NaN;
-		if (!Number.isFinite(created) || Date.now() - created > 15 * 60 * 1000) return;
+		if (!isNewAccount(this.#userCreatedAt)) return;
 		apiFetch('/api/auth/signup-source/', {
 			method: 'POST',
 			body: JSON.stringify({ signup_variant: variant })
@@ -720,6 +828,22 @@ class Auth {
 	 * can keep the reader on the page.
 	 */
 	async deleteAccount(): Promise<boolean> {
+		if (!this.user) return false;
+		// An Apple account in the iPhone app: confirm with Apple once more for a
+		// fresh authorization code, so the API can revoke the app's access
+		// (#revokeApple). A closed sheet means the reader changed their mind;
+		// any other failure, or no Apple here (the website, Android), still
+		// deletes the account.
+		if (this.appleEnabled && this.providers.includes('apple')) {
+			const nonce = await makeNonce();
+			const got = await appleSignIn(nonce.hashed);
+			if (got === 'cancelled') return false;
+			if (got !== 'failed') await this.#revokeApple(got.authorizationCode);
+		}
+		return this.#deleteSignedInAccount();
+	}
+
+	async #deleteSignedInAccount(): Promise<boolean> {
 		if (!this.user) return false;
 		try {
 			await apiFetch('/api/auth/me/', { method: 'DELETE' });

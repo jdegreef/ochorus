@@ -27,6 +27,16 @@ export const SITE_URL = (env.PUBLIC_SITE_URL || 'https://ochorus-web.onrender.co
 // say where it comes from.
 export const GOOGLE_CLIENT_ID = env.PUBLIC_GOOGLE_CLIENT_ID?.trim() || '';
 
+// The iPhone app's own Google OAuth client ID (an "iOS" client for bundle id
+// com.ochorus.app, public by design). Google on iOS also needs Sign in with
+// Apple on (App Store guideline 4.8; see $lib/auth). Empty = no Google on iOS.
+export const GOOGLE_IOS_CLIENT_ID = env.PUBLIC_GOOGLE_IOS_CLIENT_ID?.trim() || '';
+
+// Sign in with Apple in the iPhone app: on only once Supabase's Apple provider
+// lists the bundle id (frontend/MOBILE.md, "Sign-in in the app"). Any value but
+// "true" keeps it off.
+export const APPLE_SIGN_IN = env.PUBLIC_APPLE_SIGN_IN?.trim() === 'true';
+
 export const CONTACT_EMAIL = env.PUBLIC_CONTACT_EMAIL || 'support@ochorus.com';
 
 // The Ochorus WhatsApp channel's public link (https://whatsapp.com/channel/…).
