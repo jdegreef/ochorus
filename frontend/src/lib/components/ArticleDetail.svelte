@@ -310,8 +310,24 @@
 						<ReaderControls />
 					</div>
 
+					{#if otherEditions.length > 3}
+						<!-- On a phone a long list folds into one "Also in N languages"
+						     that opens to a column of finger-sized links: sixteen inline
+						     13px links over four lines were hard to hit (phone review
+						     2026-12-18). Wider screens keep the line below. -->
+						<details class="also-in mt-3 text-small sm:hidden">
+							<summary class="tap text-muted">{t('book.alsoInCount').replace('%n%', String(otherEditions.length))}</summary>
+							<ul class="also-in-list">
+								{#each otherEditions as e (e.loc)}<li>
+										<a href={e.href} hreflang={hreflangTag(e.loc)} lang={e.loc} data-sveltekit-reload
+											>{localeName(e.loc)}</a
+										>
+									</li>{/each}
+							</ul>
+						</details>
+					{/if}
 					{#if otherEditions.length}
-						<p class="mt-3 text-small text-muted">
+						<p class="mt-3 text-small text-muted {otherEditions.length > 3 ? 'max-sm:hidden' : ''}">
 							{t('articles.alsoIn')}
 							<!-- A full load, as LanguageFallbackNotice does: the locale is
 							     set per document, so a client-side hop would keep this one. -->
@@ -539,6 +555,19 @@
 <FloatingBookmark {bookmark} {frac} />
 
 <style>
+	.also-in-list {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0 1rem;
+		margin-top: 0.5rem;
+	}
+	.also-in-list a {
+		display: flex;
+		align-items: center;
+		min-height: 2.75rem;
+		border-bottom: 1px solid var(--border);
+	}
+
 	/* The prose column at the reader's measure; on a wide screen, a contents
 	   column beside it (the column the grid centres the prose between). */
 	.article-col {
