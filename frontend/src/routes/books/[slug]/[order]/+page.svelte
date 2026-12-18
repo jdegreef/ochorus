@@ -2151,17 +2151,26 @@
 					title={t('reader.backToContents')}
 					><Icon name="chevron-left" size={20} /></a
 				>
-				<div class="min-w-0 flex-1 text-center">
-					<div class="truncate text-small font-semibold text-text">{chapter.book_title}</div>
+				<!-- Where you are, and a tap on it opens the contents (phone review
+				     2026-12-18: it was plain text, so the bar's widest target did
+				     nothing). Spans, as a button holds phrasing content only. -->
+				<button
+					type="button"
+					class="min-h-11 min-w-0 flex-1 text-center"
+					onclick={() => (tocOpen = true)}
+					aria-haspopup="dialog"
+					title={t('reader.contents')}
+				>
+					<span class="block truncate text-small font-semibold text-text">{chapter.book_title}</span>
 					<!-- The chapter's place in the book ("1 of 13") as on the wider bar;
 					     the chapter's name gives way first. -->
-					<div class="flex min-w-0 justify-center gap-1 text-small text-muted">
+					<span class="flex min-w-0 justify-center gap-1 text-small text-muted">
 						<bdi class="truncate">{phoneChapterLine}</bdi>
 						{#if chapterPosition}
 							<span class="sep" aria-hidden="true">·</span><span class="shrink-0 whitespace-nowrap">{chapterPosition}</span>
 						{/if}
-					</div>
-				</div>
+					</span>
+				</button>
 				<button
 					class="btn btn-icon btn-ghost min-w-11 shrink-0"
 					onclick={() => (tocOpen = true)}

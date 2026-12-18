@@ -187,7 +187,7 @@
 	// measure run the rail over the text, and hid it with room to spare.
 	const railFits = marginHolds(18);
 
-	// The footer's action row folds away while reading on and returns on the
+	// The footer folds away (slides down) while reading on and returns on the
 	// first scroll up, as the chapter's does (nextBarHidden). Folding changes no
 	// LAYOUT: the spacer and --foot-h keep the unfolded height, or shrinking them
 	// at the sermon's end would clamp scrollY upward, read as a scroll-up, and
@@ -253,13 +253,6 @@
 		}
 	});
 
-	/** Scroll to a fraction of the sermon — drives the footer's scrubber. */
-	function scrubTo(to: number) {
-		if (!body) return;
-		const rect = body.getBoundingClientRect();
-		const top = window.scrollY + rect.top;
-		window.scrollTo({ top: Math.max(0, top - window.innerHeight + to * rect.height) });
-	}
 	$effect(() => {
 		void sermon.slug; // rebuild when navigating between sermons
 		outline = body ? buildOutline(body) : [];
@@ -1035,27 +1028,23 @@
 	</div>
 {/if}
 
-<!-- Phone footer, in thumb reach — the chapter reader's: a scrubber, the
-     minutes left, and Previous · Listen · + · Aa · Next (Previous/Next step
-     through this author's sermons, as the nav at the foot of the page does).
-     Hidden in focus and while listening, when the Listen bar owns the bottom. -->
+<!-- Phone footer, in thumb reach — the chapter reader's one row: Previous ·
+     minutes left · Listen · + · Aa · Next (Previous/Next step through this
+     author's sermons, as the nav at the foot of the page does). The progress
+     is the hairline under the top bar, as in the chapter (design #18); the
+     slider block that sat here made the bar 123px, a fifth of a small phone
+     (phone review 2026-12-18), and on touch the scroll is the seek. Hidden in
+     focus and while listening, when the Listen bar owns the bottom. -->
 {#if isPhone && !readerUi.focus && listen.status === 'idle'}
 	<div class="sermon-foot-spacer" aria-hidden="true"></div>
-	<div bind:this={footEl} class="sermon-foot">
+	<div
+		bind:this={footEl}
+		class="sermon-foot"
+		class:folded={foldActions}
+		onfocusin={() => (footFolded = false)}
+	>
 		<div class="foot-fade" aria-hidden="true"></div>
-		<input
-			class="scrubber"
-			type="range"
-			min="0"
-			max="1"
-			step="0.005"
-			value={frac}
-			oninput={(e) => scrubTo(Number(e.currentTarget.value))}
-			aria-label={t('progress.scrub')}
-			aria-valuetext="{i18n.unit('sermon.minLeft', minsLeft)}"
-		/>
-		<p class="sermon-foot-meta" aria-hidden="true">{i18n.unit('sermon.minLeft', minsLeft)}</p>
-		<div class="foot-actions" class:folded={foldActions}>
+		<div class="foot-actions">
 			{#if sermon.prev}
 				<a href={localizeHref(`/sermons/${sermon.prev.slug}`)} class="foot-btn"
 					><Icon name="chevron-left" size={22} /><span>{t('reader.previous')}</span></a
@@ -1063,6 +1052,7 @@
 			{:else}
 				<span class="foot-btn" aria-hidden="true"></span>
 			{/if}
+			<span class="foot-left">{i18n.unit('sermon.minLeft', minsLeft)}</span>
 			{#if listen.offered}
 				<button class="foot-btn" onclick={() => reader?.startListening()}
 					><Icon name="headphones" size={22} /><span>{t('reader.listen')}</span></button
@@ -1119,14 +1109,22 @@
 		   The measured unfolded height; the fallback covers the first frame. */
 		.sermon-foot-spacer {
 			display: block;
-			height: var(--foot-h, calc(8rem + env(safe-area-inset-bottom)));
+			height: var(--foot-h, calc(3.6rem + env(safe-area-inset-bottom)));
 		}
 		.foot-actions {
 			display: flex;
-			margin-top: 0.15rem;
+			align-items: center;
 		}
-		.foot-actions.folded {
-			display: none;
+		/* Folded, it slides down off the screen, as the chapter's does; the
+		   fade above it goes with it. */
+		.sermon-foot {
+			transition: transform var(--duration-base) ease;
+		}
+		.sermon-foot.folded {
+			transform: translateY(100%);
+		}
+		.sermon-foot.folded .foot-fade {
+			opacity: 0;
 		}
 	}
 	/* A short fade above the footer, so a line scrolling under it dissolves
@@ -1139,24 +1137,12 @@
 		background: linear-gradient(to top, var(--bg), transparent);
 		pointer-events: none;
 	}
-	.sermon-foot-meta {
-		margin-top: 0.1rem;
-	}
-	.scrubber {
-		display: block;
-		width: 100%;
-		margin: 0 auto;
-		height: 1.1rem;
-		cursor: pointer;
-		accent-color: var(--accent);
-		background: transparent;
-	}
-	/* Touch: a range input's whole height is its hit area — a ≥44px target
-	   without restyling the native thumb. */
-	@media (pointer: coarse) {
-		.scrubber {
-			height: 2.75rem;
-		}
+	/* The minutes left, between Previous and the tools: read, not tapped. */
+	.foot-left {
+		flex: 1 1 0;
+		font-size: var(--fs-micro);
+		color: var(--muted);
+		white-space: nowrap;
 	}
 	.foot-btn {
 		flex: 1 1 0;

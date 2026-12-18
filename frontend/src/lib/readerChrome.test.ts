@@ -183,10 +183,14 @@ describe('a floating reader control clears the bottom bars', () => {
 		}
 	});
 
-	it('the sermon footer matches the chapter footer: scrubber, and Previous/Next in the row', () => {
+	it('the sermon footer matches the chapter footer: one row, progress on the top hairline', () => {
 		const src = read('routes/sermons/[slug]/+page.svelte');
 		const row = src.slice(src.indexOf('<div class="foot-actions"'));
-		expect(src).toMatch(/class="scrubber"/);
+		// The slider block made the phone bar 123px (phone review 2026-12-18);
+		// the progress is the .read-progress hairline, as in the chapter.
+		expect(src).not.toMatch(/class="scrubber"/);
+		expect(src).toMatch(/class="read-progress"/);
+		expect(src).toMatch(/\.sermon-foot\.folded \{\s*transform: translateY\(100%\)/);
 		expect(row).toMatch(/sermon\.prev\.slug[\s\S]*<FootFeedback \/>[\s\S]*sermon\.next\.slug/);
 		// FootFeedback (always inside the row) flags <html> while it is mounted,
 		// and the floating "+" steps aside on that flag.
