@@ -1301,7 +1301,7 @@
 								{#if typeFilter === 'all'}
 									<button
 										type="button"
-										class="text-small font-semibold text-accent hover:underline"
+										class="tap text-small font-semibold text-accent hover:underline"
 										onclick={() => selectType(g.type)}
 									>
 										{t('search.showAll')}

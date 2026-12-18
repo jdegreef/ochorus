@@ -61,7 +61,7 @@
 		</div>
 		{#if children}<div class="mt-3">{@render children()}</div>{/if}
 	{:else if compact && !asked}
-		<button class="write text-small" onclick={() => (asked = true)}>
+		<button class="tap write text-small" onclick={() => (asked = true)}>
 			<span aria-hidden="true" class="me-1">✎</span>{t('notebook.reflectWrite')}
 		</button>
 	{:else}

@@ -573,7 +573,7 @@
 					{plan.description}
 				</p>
 				{#if longDesc && !descOpen}
-					<button type="button" class="mt-1 text-small font-medium text-accent sm:hidden" onclick={() => (descOpen = true)}
+					<button type="button" class="tap mt-1 text-small font-medium text-accent sm:hidden" onclick={() => (descOpen = true)}
 						>{t('search.showMore')}</button
 					>
 				{/if}
@@ -924,12 +924,12 @@
 								</summary>
 								<div class="plan-group-body">
 									{#if g.bookSlug}
-										<a href={localizeHref(`/books/${g.bookSlug}`)} class="text-small font-medium text-accent hover:underline"
+										<a href={localizeHref(`/books/${g.bookSlug}`)} class="tap text-small font-medium text-accent hover:underline"
 											>{t('plans.aboutBook')}<Icon name="chevron-right" size={14} class="ms-0.5 inline" /></a
 										>
 									{/if}
 									{#if introHref(g)}
-										<a href={introHref(g)} class="ms-4 text-small font-medium text-accent hover:underline"
+										<a href={introHref(g)} class="tap ms-4 text-small font-medium text-accent hover:underline"
 											>{t('plans.bookIntro')}<Icon name="chevron-right" size={14} class="ms-0.5 inline" /></a
 										>
 									{/if}
@@ -1069,7 +1069,7 @@
 						aria-pressed={done}
 						aria-label={markLabel}
 						title={done ? t('plans.dayDoneNum').replace('%n%', String(d.day)) : markLabel}
-						class="day-toggle flex h-8 w-8 shrink-0 items-center justify-center rounded-full border text-small font-semibold transition-colors hover:border-accent"
+						class="tap day-toggle flex h-8 w-8 shrink-0 items-center justify-center rounded-full border text-small font-semibold transition-colors hover:border-accent"
 						class:border-accent={isNext}
 						class:text-accent={isNext && !done}
 						class:border-border={!isNext}

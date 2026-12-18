@@ -67,7 +67,7 @@
 		     would be shown (and counted as seeing) the sign-up ask. -->
 		<button
 			type="button"
-			class="remind-link font-medium text-accent hover:underline"
+			class="tap remind-link font-medium text-accent hover:underline"
 			use:seenOnView={'plan_start'}
 			onclick={() => askForPlanEmail(slug, 'plan_start', time)}>{t('plans.emailSignin')}</button
 		>

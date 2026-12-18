@@ -96,7 +96,7 @@
 			     permanent slug, so the saved-quotes shelf can resolve it back to
 			     this same card (see resolveQuotes). -->
 			<FavoriteButton kind="quote" slug={quote.slug} />
-			<button class="act" aria-expanded={contextOpen} onclick={() => {
+			<button class="tap act" aria-expanded={contextOpen} onclick={() => {
 					contextOpen = !contextOpen;
 					contextMounted = true;
 				}}
@@ -104,15 +104,15 @@
 			>
 			<!-- Text, not a glyph: the icon set has no copy mark, and extending a
 			     curated set for a minor affordance is not worth it. -->
-			<button class="act" onclick={copy}>{copied ? t('quotes.copied') : t('quotes.copy')}</button>
+			<button class="tap act" onclick={copy}>{copied ? t('quotes.copied') : t('quotes.copy')}</button>
 			<!-- The same "Quote card" the reader offers on a highlight: a branded
 			     PNG with the line and its source, built to leave the site. Reuses the
 			     reader's label so the one action reads the same in both places. -->
-			<button class="act" onclick={() => quoteCard()} disabled={cardBusy} aria-busy={cardBusy}
+			<button class="tap act" onclick={() => quoteCard()} disabled={cardBusy} aria-busy={cardBusy}
 				>{t('reader.quoteCard')}</button
 			>
 			<!-- The same quote as a vintage postcard — the card's second style. -->
-			<button class="act" onclick={() => quoteCard('postcard')} disabled={cardBusy} aria-busy={cardBusy}
+			<button class="tap act" onclick={() => quoteCard('postcard')} disabled={cardBusy} aria-busy={cardBusy}
 				>{t('reader.postcard')}</button
 			>
 		</div>

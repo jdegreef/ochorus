@@ -280,7 +280,7 @@
 						<a href={feedbackSignedOutHref} use:seenOnView={'feedback'}>{t('feedback.send')}</a>
 					{/if}
 				{/if}
-				<a href={localizeHref('/rss/')}>RSS</a>
+				<a class="tap" href={localizeHref('/rss/')}>RSS</a>
 				<!-- Only once a channel exists ($lib/config). -->
 				{#if WHATSAPP_CHANNEL_URL}
 					<a href={WHATSAPP_CHANNEL_URL} target="_blank" rel="noopener">WhatsApp</a>

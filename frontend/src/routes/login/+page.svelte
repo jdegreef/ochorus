@@ -382,7 +382,7 @@
 
 				{#if mode === 'signin'}
 					<p class="mt-4 mb-0 text-center text-small">
-						<button type="button" class="text-accent" onclick={() => switchMode('reset')}>
+						<button type="button" class="tap text-accent" onclick={() => switchMode('reset')}>
 							{t('login.forgot')}
 						</button>
 					</p>
@@ -392,10 +392,10 @@
 			<p class="mt-4 text-center text-small text-muted">
 				{#if mode === 'signin'}
 					{t('login.newTo')}
-					<button type="button" class="text-accent" onclick={() => switchMode('signup')}>{t('login.createAccountLink')}</button>
+					<button type="button" class="tap text-accent" onclick={() => switchMode('signup')}>{t('login.createAccountLink')}</button>
 				{:else if mode === 'signup'}
 					{t('login.haveAccount')}
-					<button type="button" class="text-accent" onclick={() => switchMode('signin')}>{t('account.signIn')}</button>
+					<button type="button" class="tap text-accent" onclick={() => switchMode('signin')}>{t('account.signIn')}</button>
 				{:else}
 					<button type="button" class="text-accent" onclick={() => switchMode('signin')}><Arrow back /> {t('login.backToSignIn')}</button>
 				{/if}

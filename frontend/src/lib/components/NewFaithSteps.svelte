@@ -108,7 +108,7 @@
 			<li class="stop" class:done={step.done} class:next={isNext}>
 				<button
 					type="button"
-					class="seal"
+					class="tap seal"
 					class:stamp={stamped === step.key && step.done}
 					aria-pressed={step.done}
 					aria-label="{step.done ? words.unmark : words.mark}: {title}"

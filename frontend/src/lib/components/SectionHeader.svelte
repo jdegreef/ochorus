@@ -57,7 +57,7 @@
 		{@render heading()}
 	{/if}
 	{#if href && linkText}
-		<a {href} class="whitespace-nowrap text-small font-semibold text-accent">{linkText} <Arrow /></a>
+		<a {href} class="tap whitespace-nowrap text-small font-semibold text-accent">{linkText} <Arrow /></a>
 	{/if}
 </div>
 
