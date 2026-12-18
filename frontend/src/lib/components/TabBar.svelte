@@ -167,6 +167,8 @@
 			padding-bottom: env(safe-area-inset-bottom);
 			border-top: 1px solid var(--border);
 			background: var(--surface);
+			/* Slides away while a page's read bar takes its place (ReadBar). */
+			transition: transform var(--duration-base) ease;
 		}
 		/* Published for fixed bottom UI (the PWA toasts, the layout's clearance)
 		   so nothing sits underneath the bar. */
