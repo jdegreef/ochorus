@@ -611,7 +611,7 @@
 		</nav>
 	{/if}
 
-	<main id="main" class="flex-1">
+	<main id="main" class="flex-1" class:fold-main={siteChrome}>
 		{@render children()}
 	</main>
 
