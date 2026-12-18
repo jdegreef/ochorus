@@ -311,7 +311,7 @@ class NamesInEachLanguageTests(SimpleTestCase):
 
         content = Path(__file__).parent / "fixtures" / "content"
         slugs = {r["fields"]["slug"] for r in json.loads((content / "authors.json").read_text())}
-        site = {"am", "ar", "es", "fr", "hi", "ja", "ko", "lg", "pt", "ru", "sw", "uk", "vi", "zh", "id"}
+        site = {"am", "ar", "es", "fr", "hi", "ja", "ko", "lg", "pt", "ru", "sw", "uk", "vi", "zh", "id", "fa", "tl"}
         for slug, by_language in author_names_by_language().items():
             self.assertIn(slug, slugs)
             for language, forms in by_language.items():
