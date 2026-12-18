@@ -51,7 +51,6 @@ from .fts import (
     search_query,
     uses_fts,
 )
-from .http_cache import MAX_AGE
 from .models import (
     Article,
     Author,
@@ -159,11 +158,16 @@ HL_END = "⟧"
 SNIPPET_BEFORE = 800
 SNIPPET_WINDOW = 2400
 
-# How long a memoised answer may outlive a change ContentRevision can't see —
-# an edit in the Django admin, which bumps nothing. The public API's own
-# freshness promise (http_cache.MAX_AGE: an admin's change reaches readers in
-# about a minute), so a takedown is no slower to leave search than any page.
-MEMO_SECONDS = MAX_AGE
+# How long a memoised answer may outlive a change ContentRevision can't see.
+# It used to be the public API's freshness promise (http_cache.MAX_AGE, a
+# minute), on the reasoning that an edit in the Django admin bumps nothing. But
+# Django's admin is mounted only in local DEBUG (config/urls.py); in production
+# every content change goes through the API and bumps the revision, which
+# empties this memo at once. What the timeout still bounds is an edit made
+# outside the app (Supabase's SQL editor), and ten minutes is fine for that.
+# The minute made almost every search cold: the memo is per worker, so a popular
+# query ("prayer", "grace") paid its 1.5-4 s of index scans again every minute.
+MEMO_SECONDS = 10 * 60
 
 
 def memoized(name: str, compute, *key):
