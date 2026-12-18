@@ -168,7 +168,7 @@
 		max-width: 44rem;
 	}
 	.label {
-		color: var(--color-gold);
+		color: var(--color-gold-ink);
 	}
 	.line {
 		margin: 0.6rem 0 0;

@@ -208,7 +208,7 @@
 		background: var(--color-surface);
 	}
 	.wotd-label {
-		color: var(--color-gold);
+		color: var(--color-gold-ink);
 	}
 	.wotd-term {
 		font-size: var(--fs-display);
@@ -265,7 +265,7 @@
 		text-align: end;
 		font-family: var(--font-display, Georgia, serif);
 		font-weight: 600;
-		color: var(--color-gold);
+		color: var(--color-gold-ink);
 	}
 	.ten-term {
 		font-size: var(--fs-h3);

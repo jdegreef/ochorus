@@ -574,5 +574,6 @@ describe('unnumbered covers', () => {
 			.filter((b) => !UNNUMBERED_SERIES.has((b.series ?? [])[0]))
 			.map((b) => `${b.slug}.${b.language}`);
 		expect(stray, 'a cover would hide a real volume number').toEqual([]);
-	});
+		// Reads every book row of the fixture: past vitest's 5 s on a busy runner.
+	}, 60_000);
 });

@@ -822,7 +822,7 @@
 					     listening, as the pill: the Listen bar owns progress then. -->
 					{#if listen.status === 'idle'}
 						<div class="rail-progress">
-							<ProgressBar percent={frac * 100} label="{i18n.unit('sermon.minLeft', minsLeft)}" />
+							<ProgressBar percent={frac * 100} label={i18n.unit('sermon.minLeft', minsLeft)} />
 						</div>
 						<p class="rail-left count" aria-hidden="true">{i18n.unit('sermon.minLeft', minsLeft)}</p>
 					{/if}
@@ -938,7 +938,7 @@
 					class="end-next btn btn-primary flex-1 flex-col items-start gap-0.5 text-start sm:items-end sm:text-end"
 					aria-label="{t('reader.next')}: {sermon.next.title}"
 				>
-					<span class="eyebrow opacity-75">{t('reader.next')}</span>
+					<span class="eyebrow opacity-90">{t('reader.next')}</span>
 					<span class="end-next-title" dir="auto">{sermon.next.title}</span>
 				</a>
 			{:else}
