@@ -2836,11 +2836,11 @@
 			]
 		},
 		"am/interior-castle": {
-			"ground": "e552e5e3efd7befd2a5d3280e3c3620e66882c4c8bbce4894bd564c7c53416ea",
+			"ground": "67c5a679fe6332eb740774fee28b2044009cbed3806b1be041f29235db385225",
 			"style": "press",
 			"volume": null,
 			"script": "ethiopic",
-			"fonts": "96779dc24011d53744f840c3e23a34c74b5d1261e153d2f338dd1ea9a29f2aa9",
+			"fonts": "4d39e4bd89a0fc7d93931312d805ac189ba318231e89294ca8ade0d7c916b299",
 			"art": true,
 			"scrim": 0.5,
 			"lift": 1.3,
@@ -2851,22 +2851,22 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[147, 102, 453, 131]
+					[208, 104, 392, 133]
 				],
 				"title": [
-					[124, 209, 476, 314],
-					[214, 321, 386, 426]
+					[124, 212, 476, 317],
+					[214, 324, 386, 429]
 				],
 				"subtitle": [
-					[227, 491, 373, 519]
+					[227, 494, 373, 522]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				173,
-				522
+				176,
+				525
 			]
 		},
 		"am/isaiah": {
@@ -17726,11 +17726,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/a-call-to-the-unconverted": {
-			"ground": "c14a2d6e958818055fb75120ef321cab1ade89c56f77af39498bbc80de440169",
+			"ground": "ab34cdfdd70295069d5676dc01af05473870a75ee6c03ba59a200086367aeafc",
 			"style": "press",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -17741,11 +17741,11 @@
 			"sitemark": null
 		},
 		"fa/a-retrospect": {
-			"ground": "20f1c381a8ad3dd69f68836cfffc1782923c9ac2bad38ae1e4a945a5777534a8",
+			"ground": "e7aad49a99fb50c4b6bd6d1074a5784b99ab237b9ec2692b7bd27e855a2f45ad",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -17756,11 +17756,11 @@
 			"sitemark": null
 		},
 		"fa/a-retrospect-children": {
-			"ground": "2fc67c57b23b49869b9d0d5cefa56d71c5b94201a361a93876360933f6a37f48",
+			"ground": "54c844dbd029926bbd93b4223dba192516f9da98e66ac7d0e7bdd27f05184a61",
 			"style": "young",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.15,
 			"lift": 1,
@@ -17771,29 +17771,29 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[154, 102, 446, 131]
+					[246, 105, 354, 134]
 				],
 				"title": [
-					[84, 311, 516, 392]
+					[84, 317, 516, 398]
 				],
 				"edition": [
-					[223, 408, 377, 452]
+					[223, 414, 377, 458]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				305,
-				490
+				311,
+				496
 			]
 		},
 		"fa/absolute-surrender": {
-			"ground": "484350aad60cbcf8dea4f4c8cc6e04995d8720843092de76b38e54c69d4277ad",
+			"ground": "e8b8f5d0b96af6638885d4e5c2bf363ec37b2f8a1186352f116bde8a3565289c",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -17819,11 +17819,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/all-of-grace": {
-			"ground": "1534990e7c5ff77645e23e5b0bb30f855a8aee81adcf2f4559a59302b999624e",
+			"ground": "67d70d372a7f2219e6d85fcf0107ffd53998eb82206b57d7358474426c527b37",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -17834,11 +17834,11 @@
 			"sitemark": null
 		},
 		"fa/all-things-for-good": {
-			"ground": "2be14d1e5f07f65169d0541ec32df2a4bf339143f6d376bfc43857c62089e07d",
+			"ground": "19a0fcdef220c85651d2ac90767fd220c29a20fab65d4de1c36d310c30a3d911",
 			"style": "press",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -17849,11 +17849,11 @@
 			"sitemark": null
 		},
 		"fa/amanda-smith-autobiography-children": {
-			"ground": "fe016c7a2c709119e700c4f581d6749f23823675919305205390abc9427e47a1",
+			"ground": "58613b3f72eb61f08fd040f529f755f87e87aad14a4adf5deaf385bead265448",
 			"style": "young",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.1,
 			"lift": 1.05,
@@ -17864,22 +17864,22 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[103, 102, 497, 131]
+					[230, 105, 370, 134]
 				],
 				"title": [
-					[119, 264, 481, 345],
-					[194, 358, 406, 439]
+					[119, 270, 481, 351],
+					[194, 364, 406, 445]
 				],
 				"edition": [
-					[223, 455, 377, 499]
+					[223, 461, 377, 505]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				258,
-				537
+				264,
+				543
 			]
 		},
 		"fa/amos": {
@@ -17898,11 +17898,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/answers-to-prayer": {
-			"ground": "c4d4cbf087182054eac0117bd6897db8d4f2a0ad1eae4e753744c432d4d323bb",
+			"ground": "d9adc95b265ece61385504136379ce76aceb7fe00bd3039258085c515101a5fc",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -17913,11 +17913,11 @@
 			"sitemark": null
 		},
 		"fa/around-the-wicket-gate": {
-			"ground": "b9fe0e475531314a89c7ac4f778fdc53eadd2d39737951c9ae1a5a254597f288",
+			"ground": "1835523fe2811675dd3eabd72d0442f0a230f58cfdf89b41cfb6168ec09bf9c6",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -17928,11 +17928,11 @@
 			"sitemark": null
 		},
 		"fa/at-the-masters-feet": {
-			"ground": "2b6d63cb7b20e2949f79005eebbdf828641b090cc4ac14c69a2b0c7aa57b579b",
+			"ground": "a1404ce36c22974846bda1c23afd4d89d3ef6dedbaf07644c292919a060bbdf7",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1,
@@ -17943,29 +17943,29 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[104, 102, 496, 131]
+					[219, 105, 381, 134]
 				],
 				"title": [
-					[132, 316, 468, 422]
+					[132, 322, 468, 428]
 				],
 				"subtitle": [
-					[95, 505, 505, 544]
+					[95, 511, 505, 550]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				254,
-				541
+				260,
+				547
 			]
 		},
 		"fa/baptism-with-the-holy-spirit": {
-			"ground": "aa94fa7f0b30b857264e90eb6da32fae76449914ddef025310b1f3702a5dac3d",
+			"ground": "70ffda0177bc5fe93bb14462371639db6e4aee8de7bca819009dcc7524047e23",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -18081,11 +18081,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/confessions": {
-			"ground": "644c81646c0525d0952c3a7e29a25c88a21216b1384308e20895a157b001dc96",
+			"ground": "bb98906206fc6c8fded805d41b1108d7dd4620efe0a57b7220675ff05c50a1ab",
 			"style": "inscriptional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -18126,11 +18126,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/divine-healing": {
-			"ground": "242ce22503d2f6e31d41adb45c7c4872c8d51ac7f633e07e6fa4d30ab2b33454",
+			"ground": "d9add5c77033be887c918ca33618e6c6b2fc2b3443157d128fe4a4d24ae02157",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -18171,11 +18171,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/epistles-of-ignatius": {
-			"ground": "e382c6fe6e9712396ccad0b084686c9830cfc843304d628f110460862c919c96",
+			"ground": "88ffb4bbfc3e276d13dab93d6ba583002911146c031d659517815074fdc58d18",
 			"style": "inscriptional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.75,
 			"lift": 1.2,
@@ -18186,21 +18186,21 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[101, 102, 499, 131]
+					[230, 105, 370, 134]
 				],
 				"title": [
-					[93, 317, 507, 408]
+					[93, 323, 507, 414]
 				],
 				"subtitle": [
-					[210, 446, 390, 485]
+					[210, 452, 390, 491]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				312,
-				483
+				318,
+				489
 			]
 		},
 		"fa/esther": {
@@ -18219,11 +18219,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/ever-increasing-faith": {
-			"ground": "d2e5f1ee3e959e9107611ce44f9ee860c22da4ba50d19251926bdf0dddc1677b",
+			"ground": "2a2497e569480bf73f217775b148e2275f49105782e2fcbe29e15e8eab435b87",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.55,
 			"lift": 1,
@@ -18234,18 +18234,18 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[96, 102, 504, 131]
+					[229, 105, 371, 134]
 				],
 				"title": [
-					[112, 235, 488, 341]
+					[112, 247, 488, 353]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				173,
-				406
+				185,
+				418
 			]
 		},
 		"fa/exodus": {
@@ -18384,11 +18384,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/grace-abounding": {
-			"ground": "cfd5ae557e6d5146a7cb50076da343041036e18f338fd659567a510f4b6d5eda",
+			"ground": "dd959a2af148eeac74993ace06fd7b9f946679578c3383a2dfaf789bf5eec1cf",
 			"style": "press",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -18462,11 +18462,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/he-holds-my-tomorrows": {
-			"ground": "ea6ccd22828ee4a32319d4d7dbb2f841c8e5d3edcb4246576d8cd412bf382352",
+			"ground": "a751a73c8e21f24785cd284f36c2ebd1290d57e9d8de9dfd971ae25212a6e535",
 			"style": "lettered",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -18480,22 +18480,22 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[168, 102, 432, 131]
+					[256, 105, 344, 134]
 				],
 				"title": [
-					[151, 180, 449, 258],
-					[156, 274, 445, 352]
+					[151, 192, 449, 270],
+					[156, 286, 445, 364]
 				],
 				"subtitle": [
-					[202, 379, 398, 417]
+					[202, 391, 398, 429]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				173,
-				421
+				185,
+				433
 			]
 		},
 		"fa/hebrews": {
@@ -18529,11 +18529,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/how-to-succeed-in-the-christian-life": {
-			"ground": "63e894a0965e04fab1d31da350e95d6513ae50c710edd5ce4686a0f999a8e886",
+			"ground": "197b6a4c69069fcb2139678f34f742635578707b2b88c5062dcc85e65ad4bf9f",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -18544,11 +18544,11 @@
 			"sitemark": null
 		},
 		"fa/humility-2": {
-			"ground": "7a790178ae092692530135264800de1f8e5cf2b7593c82f2d385d70bc97e1376",
+			"ground": "37a5a5ea1157cf5be0145f65bab5cd40dee3794eae189535f20cbd421320ed30",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1,
@@ -18559,18 +18559,18 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[149, 102, 451, 131]
+					[252, 105, 348, 134]
 				],
 				"title": [
-					[207, 308, 393, 426]
+					[207, 314, 393, 432]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				300,
-				495
+				306,
+				501
 			]
 		},
 		"fa/isaiah": {
@@ -18830,11 +18830,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/mortification-of-sin": {
-			"ground": "fb2fd89b813398f377d54206dc70147150bc7bdd721705e139f6e3d17472aabf",
+			"ground": "539ad0485ad28ff7c25bbd8eed7a29c32888a9ee3ff8bde7060e235553dba4f9",
 			"style": "press",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.3,
 			"lift": 1.05,
@@ -18845,21 +18845,21 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[196, 102, 404, 131]
+					[259, 105, 341, 134]
 				],
 				"title": [
-					[51, 328, 549, 407]
+					[51, 334, 549, 413]
 				],
 				"subtitle": [
-					[183, 471, 417, 510]
+					[183, 477, 417, 516]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				288,
-				507
+				294,
+				513
 			]
 		},
 		"fa/nahum": {
@@ -18878,11 +18878,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/necessity-of-prayer": {
-			"ground": "f66a89670e4403e8fd5c28e5c8df318e419fbd0baf29b459c8ce756f5ea9f136",
+			"ground": "979ff5c45a7e916f5c9d2557e2db4c3da288bce61497def3302fa64c70c595a7",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -18938,11 +18938,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/on-loving-god": {
-			"ground": "b31a45a9d332a1d265e88c29bfd2b73e94bba16a93857dcc77b575d82b5d8fd8",
+			"ground": "bffa1b69c6e503243919223bd6ae7f63f06d022315fd28c1888d3abd38fc5ffa",
 			"style": "inscriptional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.55,
 			"lift": 1,
@@ -18953,30 +18953,30 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[85, 102, 515, 131]
+					[242, 105, 358, 134]
 				],
 				"title": [
-					[210, 267, 390, 358],
-					[147, 368, 453, 459]
+					[210, 273, 390, 364],
+					[147, 374, 453, 465]
 				],
 				"subtitle": [
-					[198, 497, 402, 536]
+					[198, 503, 402, 542]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				262,
-				533
+				268,
+				539
 			]
 		},
 		"fa/on-the-incarnation": {
-			"ground": "7e203091ceca1128f02dd89b3e065d8eadad3de6b4ba0332f7d53459b8cb65bc",
+			"ground": "e440057468e215d5410d649230b03c8865d17c8b6fe73760c9380418d7f37e04",
 			"style": "inscriptional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -18987,11 +18987,11 @@
 			"sitemark": null
 		},
 		"fa/orthodoxy": {
-			"ground": "84722bbbb266b52621e430a8baea4045520d70b3d20b3b8b7fb92695b8bbb968",
+			"ground": "bcc0d004c7b0d967590dac65161c4de70049a27020101a1c76da19969d5253bc",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.4,
 			"lift": 1,
@@ -19002,26 +19002,26 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[137, 102, 463, 131]
+					[225, 105, 375, 134]
 				],
 				"title": [
-					[171, 337, 429, 458]
+					[171, 343, 429, 464]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				273,
-				522
+				279,
+				528
 			]
 		},
 		"fa/pensees": {
-			"ground": "7c51e9d3f8657ad8ee41d5043e5916bf0f51fc327e48b19c644e695c08b28248",
+			"ground": "3d7adc96ce61cca96733b13ea07b6d4b8aaca28ebb4d0663d5a94ae5ef2d62f5",
 			"style": "press",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.25,
 			"lift": 1,
@@ -19032,21 +19032,21 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[167, 102, 433, 131]
+					[259, 105, 341, 134]
 				],
 				"title": [
-					[181, 310, 419, 425]
+					[181, 316, 419, 431]
 				],
 				"subtitle": [
-					[192, 492, 408, 531]
+					[192, 498, 408, 537]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				267,
-				528
+				273,
+				534
 			]
 		},
 		"fa/philemon": {
@@ -19080,11 +19080,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/pilgrims-progress": {
-			"ground": "2316b61afb1d84e812a451f015d14f093d5004171c168418258c0ce714883c49",
+			"ground": "76389a655c1a44d9c15f8d1fb36c969f013b36a47b75dddb5c0598946b87f2f5",
 			"style": "press",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -19095,11 +19095,11 @@
 			"sitemark": null
 		},
 		"fa/pilgrims-progress-children": {
-			"ground": "4dddf8ea96d2c28834ef8dfcd1b5e2d264e2e9ae427c549ca57bd7beef921b2c",
+			"ground": "7e976357c311e18a3d486a0e847178ce499ce465a566714769ab21e2d28ce5c3",
 			"style": "young",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.15,
 			"lift": 1.1,
@@ -19110,29 +19110,29 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[177, 102, 423, 131]
+					[258, 105, 342, 134]
 				],
 				"title": [
-					[76, 311, 524, 392]
+					[76, 317, 524, 398]
 				],
 				"edition": [
-					[223, 408, 377, 452]
+					[223, 414, 377, 458]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				305,
-				490
+				311,
+				496
 			]
 		},
 		"fa/pilgrims-progress-teens": {
-			"ground": "73b9b39d9577a77f5f7fc569e6cd81bba32f3adc648d53cb5c4f7d5d6644a306",
+			"ground": "c8f6cdeb9a3f095009d415283eae1318d4a7b236f084fd6000fd0cb133c587ad",
 			"style": "press",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -19143,11 +19143,11 @@
 			"sitemark": null
 		},
 		"fa/power-through-prayer": {
-			"ground": "d9d40ee71285f4efc42840773e204a368fe8c2e4fb03e25c76db7f7f4b1ad413",
+			"ground": "0ab1341e044720838aa60674b8f5a7a96014ad29772431f0ce37ed1ed6d574ca",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -19158,11 +19158,11 @@
 			"sitemark": null
 		},
 		"fa/prayer-the-pulse-of-life": {
-			"ground": "d145b893ed6c1967122f77271c32168528cd1e938327d6b14026db889f749ce5",
+			"ground": "7194853a3992b6acc3480bb933e2a6f8be0bd242f5f6b721f371ce8da32bc032",
 			"style": "house",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1,
@@ -19173,26 +19173,26 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[143, 102, 457, 131]
+					[260, 105, 340, 134]
 				],
 				"title": [
-					[72, 363, 528, 461]
+					[72, 369, 528, 467]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				322,
-				473
+				328,
+				479
 			]
 		},
 		"fa/prevailing-prayer": {
-			"ground": "1632c75509dc9b6e610462efbc5176ef715725c4e53fafee4f158ebe570f30a2",
+			"ground": "cfe1ea9de9a425c881fe64661b3f97aa1eec30d4c125b7c176175101614be76f",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -19233,11 +19233,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/purpose-in-prayer": {
-			"ground": "0cf9bfb8e7785e8a1ec45ec913a92231dd7f3ea9c61b2362999a5fe2a51419a1",
+			"ground": "9fd689808e473668133061cf9d70c69819b8c651b1093960162fd37078e19012",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -19248,11 +19248,11 @@
 			"sitemark": null
 		},
 		"fa/religious-experience-and-journal": {
-			"ground": "07938eeac65c8c723bf8a2ee0c302f819288445497421c552f45868485fa3380",
+			"ground": "7a5359cd89ccfd3baf9fe24f43d5bc88f24925ceeb5913125fb720d70acf03a3",
 			"style": "enlightenment",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1,
@@ -19263,22 +19263,22 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[195, 102, 405, 131]
+					[266, 105, 334, 134]
 				],
 				"title": [
-					[173, 180, 427, 258],
-					[161, 274, 439, 352]
+					[173, 192, 427, 270],
+					[161, 286, 439, 364]
 				],
 				"subtitle": [
-					[186, 421, 414, 460]
+					[186, 433, 414, 472]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				173,
-				457
+				185,
+				469
 			]
 		},
 		"fa/revelation": {
@@ -19361,11 +19361,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/school-of-prayer": {
-			"ground": "1a33ebca495cf05a457c710aa4b2a015ef58fee1e10ef29eb3f5595a706b4482",
+			"ground": "3d75b5caf4964af429abd348e6e986732a4983d170fa493dffc4ca55546186c5",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -19391,11 +19391,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/talks-to-the-farmer-children": {
-			"ground": "c8e34e56300425f576f3bb6740bbf89ef7164c84106f344d8ada1eb264fe952f",
+			"ground": "e89c2f9fc201b8bf32edec76ee0aafad1757ff806da0acdbb9e74c7cf46030ad",
 			"style": "young",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.4,
 			"lift": 1.45,
@@ -19406,29 +19406,29 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[97, 102, 503, 131]
+					[243, 105, 357, 134]
 				],
 				"title": [
-					[55, 311, 545, 392]
+					[55, 317, 545, 398]
 				],
 				"edition": [
-					[223, 408, 377, 452]
+					[223, 414, 377, 458]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				305,
-				490
+				311,
+				496
 			]
 		},
 		"fa/the-bruised-reed": {
-			"ground": "eb097c04da27fb71a3e3ad11a5c084523d40ab77a64d6395c13e702096d91ab6",
+			"ground": "b561b0e6aa74a9337054ecd2d7cbdf815c5091953ea6c5b1b5666e6edcb2be64",
 			"style": "press",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1,
@@ -19439,29 +19439,29 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[153, 102, 447, 131]
+					[252, 105, 348, 134]
 				],
 				"title": [
-					[140, 310, 460, 425]
+					[140, 316, 460, 431]
 				],
 				"subtitle": [
-					[240, 492, 360, 531]
+					[240, 498, 360, 537]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				267,
-				528
+				273,
+				534
 			]
 		},
 		"fa/the-christians-secret-of-a-happy-life-4": {
-			"ground": "0c9cd5f4166d09edea685742d897e851b47e9455255d6b57cd75a6aaf0e97288",
+			"ground": "91b46e1b0cc21db67d03a0e30e6ea3b0bfc8763a08a46ef22acc97e83f0f2ccb",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.7,
 			"lift": 1.2,
@@ -19472,26 +19472,26 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[79, 102, 521, 131]
+					[231, 105, 369, 134]
 				],
 				"title": [
-					[61, 323, 539, 411]
+					[61, 329, 539, 417]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				317,
-				478
+				323,
+				484
 			]
 		},
 		"fa/the-god-of-all-comfort": {
-			"ground": "48d69d0ad35652d04cdc59a45c19647282b2be306f02027317b4ab791f71ca4c",
+			"ground": "60c0cd82298088e0c2b88c57d87843cb64d73fc65254bf7627d5ebb9d98c4986",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.85,
 			"lift": 1,
@@ -19502,26 +19502,26 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[79, 102, 521, 131]
+					[231, 105, 369, 134]
 				],
 				"title": [
-					[113, 323, 487, 411]
+					[113, 329, 487, 417]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				317,
-				478
+				323,
+				484
 			]
 		},
 		"fa/the-imitation-of-christ": {
-			"ground": "481b5de1cfc496a8165e6778055e01b6700db05cac5cc2f57d31eb21839d0fa5",
+			"ground": "10e0991d5cc347a74f69b4b9841c0b4e284ec0b25465fd9e7d1f348ab11ab80a",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.65,
 			"lift": 1,
@@ -19532,29 +19532,29 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[139, 102, 461, 131]
+					[233, 105, 367, 134]
 				],
 				"title": [
-					[130, 288, 470, 392]
+					[130, 294, 470, 398]
 				],
 				"subtitle": [
-					[169, 478, 431, 517]
+					[169, 484, 431, 523]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				281,
-				514
+				287,
+				520
 			]
 		},
 		"fa/the-inner-chamber": {
-			"ground": "5b3834ee81a2c04ecf9e9e8fe8db7b876d2dc58e449aa86518a28ebfcfb304c5",
+			"ground": "1a3db8a641db5b4a9cecbbc3f848d5d080897b03c2bfe699516e0e49c1ae659e",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -19565,11 +19565,11 @@
 			"sitemark": null
 		},
 		"fa/the-life-of-trust-children": {
-			"ground": "7ca318fa998d4b2d6d0b409621b9cf57ec3af717df7a7b0e000ae3d6790665e3",
+			"ground": "faf558f495c49d3b61696403ac5d70da2ebff1ee3064949e7f71c057dae6ac6d",
 			"style": "young",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.35,
 			"lift": 1,
@@ -19580,29 +19580,29 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[155, 102, 445, 131]
+					[255, 105, 345, 134]
 				],
 				"title": [
-					[147, 311, 453, 392]
+					[147, 317, 453, 398]
 				],
 				"edition": [
-					[223, 408, 377, 452]
+					[223, 414, 377, 458]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				305,
-				490
+				311,
+				496
 			]
 		},
 		"fa/the-person-and-work-of-the-holy-spirit": {
-			"ground": "12de38424e6ce325028cfe15f3f479fdccc2ced034de40c1c99862b510b8758d",
+			"ground": "6a0fcc1c75e420907fffd40f1f2e7518f2fed2259c69674c9b66b65a7c727344",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.85,
 			"lift": 1,
@@ -19613,27 +19613,27 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[184, 102, 416, 131]
+					[244, 105, 356, 134]
 				],
 				"title": [
-					[168, 301, 432, 391],
-					[176, 402, 424, 492]
+					[168, 307, 432, 397],
+					[176, 408, 424, 498]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				240,
-				555
+				246,
+				561
 			]
 		},
 		"fa/the-practice-of-the-presence-of-god": {
-			"ground": "2d512d3f806bc9dda88a4f798d3079ebd4c0765266c5630a4651c0e56a4ee15b",
+			"ground": "4c6e51ecc6da59f50f9ee7f21f3bfddb44497a20eb8d04eb243a6631bf68ed34",
 			"style": "press",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.6,
 			"lift": 1.45,
@@ -19644,29 +19644,29 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[118, 102, 482, 131]
+					[250, 105, 350, 134]
 				],
 				"title": [
-					[83, 317, 517, 418]
+					[83, 323, 517, 424]
 				],
 				"subtitle": [
-					[186, 484, 414, 523]
+					[186, 490, 414, 529]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				275,
-				520
+				281,
+				526
 			]
 		},
 		"fa/the-practice-of-the-presence-of-god-children": {
-			"ground": "6c89c2978298671955baf832f7f8fd6c5698d64129282f8467079e242bd9626e",
+			"ground": "0bb32c2f4670eba6ddc4c9c17f2918192941b5ea9a9b6d2b235614cbb5fdc130",
 			"style": "young",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.8,
 			"lift": 1.45,
@@ -19677,29 +19677,29 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[118, 102, 482, 131]
+					[250, 105, 350, 134]
 				],
 				"title": [
-					[78, 311, 522, 392]
+					[78, 317, 522, 398]
 				],
 				"edition": [
-					[223, 408, 377, 452]
+					[223, 414, 377, 458]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				305,
-				490
+				311,
+				496
 			]
 		},
 		"fa/the-pursuit-of-god": {
-			"ground": "6492f01587429dc2e21a5f1aa06bebb737d8ae2800fc055b9c4e421dc581a412",
+			"ground": "94f47636126ddd3c935e5e7b0824f6d3cc70e3e1486f308fb0d8ccf2ceb6aaa7",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.85,
 			"lift": 1,
@@ -19710,26 +19710,26 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[193, 102, 407, 131]
+					[239, 105, 361, 134]
 				],
 				"title": [
-					[69, 235, 531, 341]
+					[69, 247, 531, 353]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				173,
-				406
+				185,
+				418
 			]
 		},
 		"fa/the-secret-of-guidance": {
-			"ground": "bf8d5db7d9889ceede8908eda013a98a40b61c11613cc1791c7562839bbe9aca",
+			"ground": "b6978ce98c9f4fd765811e6c89615f8f5d40c4fa3b8e0fefbf11299bb853f56a",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 0.45,
 			"lift": 1,
@@ -19740,26 +19740,26 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[197, 102, 403, 131]
+					[247, 105, 353, 134]
 				],
 				"title": [
-					[105, 315, 495, 419]
+					[105, 321, 495, 425]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				308,
-				487
+				314,
+				493
 			]
 		},
 		"fa/the-way-to-god": {
-			"ground": "768da2b47d2dd2ab6b110162a9a84b07e9ae2b7f4ddf3ea7d2e470fc84fa7719",
+			"ground": "130683194e6dee58879cd75fa7c600bd61692c3ba16b2a37135831801bdcd308",
 			"style": "revival",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -19785,11 +19785,11 @@
 			"sitemark": "OpenWordBible.org"
 		},
 		"fa/true-vine": {
-			"ground": "eb5a93c48321cd43208afded445829fd54d2763658c1a10073860b75d3a702e7",
+			"ground": "a0bda9461a859b8ebf1eac0e28d6a363b679533043e6703cc7115915bfbdc2a3",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -19833,11 +19833,11 @@
 			]
 		},
 		"fa/waiting-on-god": {
-			"ground": "db26e22d9b8afbbf43e6043f1df3ef00f5674d3c6ef0eca4364680900afdd6be",
+			"ground": "a8d6ec6dd83ed688289f2df1544257b8cfa847351cf04385c47fce47bc70a844",
 			"style": "devotional",
 			"volume": null,
 			"script": "arabic",
-			"fonts": "64083484c6f3b10edc87be66356818112d1f4de3ea24ba8fa0d16cb07f92cb83",
+			"fonts": "45a7c799aeb001533d3209d33ce8ee46421186ee97e8771ddedff36e1d7f54af",
 			"art": true,
 			"scrim": 1,
 			"lift": 1,
@@ -30132,11 +30132,11 @@
 			"sitemark": null
 		},
 		"hi/the-rise-and-progress-of-religion-in-the-soul": {
-			"ground": "8b88479ef313b17b12a115b6ca27f454a5f03a7f9935d4b11622f66cb4b3ba4b",
+			"ground": "3ced66224d05d15565867fde0e44580b0baa3dc11a718e5ed2dbb314ad5106be",
 			"style": "enlightenment",
 			"volume": null,
 			"script": "devanagari",
-			"fonts": "8e37c1f5d6ffd02796d2e3bbf541e217746169445ab4c2468fa263a04b92a19a",
+			"fonts": "604ec241d1cb8073b73fe4b7acd037c3b82f028ed009a283e97f9df1eec6754c",
 			"art": true,
 			"scrim": 0.7,
 			"lift": 1.35,
@@ -30147,19 +30147,19 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[129, 102, 471, 131]
+					[216, 102, 384, 131]
 				],
 				"title": [
-					[143, 305, 457, 370],
-					[150, 387, 450, 452]
+					[143, 307, 457, 372],
+					[150, 389, 450, 454]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				297,
-				498
+				299,
+				500
 			]
 		},
 		"hi/the-secret-of-guidance": {
@@ -34948,11 +34948,11 @@
 			]
 		},
 		"ja/a-serious-call": {
-			"ground": "b4ef0115734c414738ac196ee8f1d91e20436d5886e7adc006fa4b2dee1b700a",
+			"ground": "f557783b828bb15fe57712f846ca281817978300a4d83a148c41e1e8fd050e1d",
 			"style": "enlightenment",
 			"volume": null,
 			"script": "japanese",
-			"fonts": "e8dd7955e7fad1f0bac620ccd8e7337035e373edc039a85e09ab17827f9c8d49",
+			"fonts": "6271fabad2d8f0f4579c5df69e917a0da95d3a954ff457d712364ca697b22f40",
 			"art": true,
 			"scrim": 0.55,
 			"lift": 1,
@@ -34963,36 +34963,36 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[180, 102, 420, 131]
+					[182, 106, 418, 135]
 				],
 				"title": [
-					[50, 283, 200, 346],
-					[200, 283, 550, 346],
-					[125, 351, 275, 414],
-					[275, 351, 475, 414]
+					[49, 286, 200, 349],
+					[200, 286, 551, 349],
+					[124, 354, 275, 417],
+					[275, 354, 476, 417]
 				],
 				"subtitle": [
-					[58, 482, 212, 510],
-					[212, 482, 344, 510],
-					[344, 482, 410, 510],
-					[410, 482, 476, 510],
-					[476, 482, 542, 510]
+					[56, 485, 211, 513],
+					[211, 485, 344, 513],
+					[344, 485, 411, 513],
+					[411, 485, 477, 513],
+					[477, 485, 544, 513]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				281,
-				513
+				284,
+				516
 			]
 		},
 		"ja/a-short-and-easy-method-of-prayer": {
-			"ground": "7c79f586579106bc0a7b0b8f49b451118777c0aae1279d376fb02b25962218ee",
+			"ground": "9231860b05ae734be69cc15911f3986fdd40a7d7a2fa4d494f8ad04044e3cc75",
 			"style": "devotional",
 			"volume": null,
 			"script": "japanese",
-			"fonts": "8823aa90b3115fac8ec25f81f465f03fc252eb4880c34282d0739669768fc8e8",
+			"fonts": "204422a933d3d290cdd798e67d5b11baf9ba02cec240632058eb4573e29a0409",
 			"art": true,
 			"scrim": 0.9,
 			"lift": 1.3,
@@ -35003,26 +35003,26 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[167, 102, 433, 131]
+					[151, 106, 449, 135]
 				],
 				"title": [
-					[63, 250, 537, 338],
-					[198, 342, 266, 430],
-					[266, 342, 402, 430]
+					[63, 253, 537, 341],
+					[198, 344, 266, 432],
+					[266, 344, 402, 432]
 				],
 				"subtitle": [
-					[148, 514, 186, 542],
-					[186, 514, 231, 542],
-					[231, 514, 363, 542],
-					[363, 514, 452, 542]
+					[148, 517, 186, 545],
+					[186, 517, 231, 545],
+					[231, 517, 363, 545],
+					[363, 517, 452, 545]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				249,
-				546
+				252,
+				548
 			]
 		},
 		"ja/abide-in-christ": {
@@ -44075,11 +44075,11 @@
 			"sitemark": null
 		},
 		"ko/the-rise-and-progress-of-religion-in-the-soul": {
-			"ground": "441ee6463f1648d606fe4e2b723d90872b50dd86027a8990b634b00bee2e067e",
+			"ground": "6d5c373a43227f443d6cadf6d96575bfc9632de63abf06ea81ef57b11d06bd94",
 			"style": "enlightenment",
 			"volume": null,
 			"script": "korean",
-			"fonts": "3068ffa5fbeba64b1fce6a39e9fb73d17f8fdfdd2556a95da5e48f557d4aa230",
+			"fonts": "d7cb98dfb70ef40abe6a09c328113ed5ac4515f5b6863cf30ae2094a3fd6e5d4",
 			"art": true,
 			"scrim": 0.7,
 			"lift": 1.35,
@@ -44090,19 +44090,19 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[129, 102, 471, 131]
+					[207, 106, 393, 135]
 				],
 				"title": [
-					[140, 313, 460, 376],
-					[172, 381, 428, 444]
+					[140, 316, 460, 379],
+					[172, 383, 428, 446]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				311,
-				484
+				314,
+				486
 			]
 		},
 		"ko/the-secret-of-guidance": {
@@ -71691,11 +71691,11 @@
 			"sitemark": null
 		},
 		"uk/the-rise-and-progress-of-religion-in-the-soul": {
-			"ground": "2d5c8537948c77d630f48c913fcc43cac198cd11a9bfb0bbb8dc1821cb6926b1",
+			"ground": "7fa6a9aa445f3e6ae93f9f8ad4aad6da39745cd7619ed51965e3e0570c90a177",
 			"style": "enlightenment",
 			"volume": null,
 			"script": "cyrillic",
-			"fonts": "28ceda5bf2f357e9a3d877b4e3b79d0428fd6f23271b10a150987c980df2f50b",
+			"fonts": "419424e4a6946ee0d6eadef999c848605afc33e4a2c5ec8c6c56318753a1d266",
 			"art": true,
 			"scrim": 0.7,
 			"lift": 1.35,
@@ -71706,20 +71706,20 @@
 			"sitemark": null,
 			"rows": {
 				"byline": [
-					[129, 102, 471, 131]
+					[155, 103, 445, 132]
 				],
 				"title": [
-					[139, 273, 461, 343],
-					[154, 344, 446, 414],
-					[129, 414, 471, 484]
+					[139, 274, 461, 344],
+					[154, 345, 446, 415],
+					[129, 415, 471, 485]
 				],
 				"mark": [
 					[232, 664, 368, 746]
 				]
 			},
 			"middle": [
-				273,
-				522
+				274,
+				523
 			]
 		},
 		"uk/the-secret-of-guidance": {
