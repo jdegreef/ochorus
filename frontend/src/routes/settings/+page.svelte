@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { sealsPref } from '$lib/sealsPref.svelte';
+	import { continueCount, MAX_CONTINUE_COUNT, MIN_CONTINUE_COUNT } from '$lib/continueCount.svelte';
 	import { onMount } from 'svelte';
 	import GoalPips from '$lib/components/GoalPips.svelte';
 	import { editionHref, workPath } from '$lib/editionHref';
@@ -491,6 +492,30 @@
 						<button class:active={readerPrefs.preferModern} onclick={() => readerPrefs.setPreferModern(true)}>
 							{t('reader.modern')}
 						</button>
+					</div>
+				</div>
+
+				<!-- How many works the home page's "Continue reading" strip shows. -->
+				<div class="setting-row">
+					<div>
+						<div class="setting-label">{t('continue.title')}</div>
+						<div class="setting-sub">{t('continue.countSub')}</div>
+					</div>
+					<!-- A stepper, like Text size: any count from 4 to 10. -->
+					<div class="flex items-center gap-1">
+						<button
+							class="btn btn-sm btn-ghost"
+							disabled={continueCount.n <= MIN_CONTINUE_COUNT}
+							onclick={() => continueCount.bump(-1)}
+							aria-label={t('continue.fewer')}>−</button
+						>
+						<span class="w-12 text-center text-small text-muted" aria-live="polite">{continueCount.n}</span>
+						<button
+							class="btn btn-sm btn-ghost"
+							disabled={continueCount.n >= MAX_CONTINUE_COUNT}
+							onclick={() => continueCount.bump(1)}
+							aria-label={t('continue.more')}>+</button
+						>
 					</div>
 				</div>
 
