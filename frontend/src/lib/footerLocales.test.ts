@@ -2,7 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { footerLocales } from './footerLocales';
-import { ADVERTISED_LOCALES } from './advertised-locales';
+import { ADVERTISED_LOCALES, SEARCH_HOLD_LOCALES } from './advertised-locales';
+import { LIVE_LOCALES } from './live-locales.generated';
 
 const entry = (code: string) => ({ code });
 
@@ -72,5 +73,17 @@ describe('the two locale lists agree', () => {
 				'project.inlang/settings.json (and messages/<code>.json), or set the ' +
 				'language back to draft in the admin.'
 		).toEqual([]);
+	});
+});
+
+describe('a live language held out of search', () => {
+	it('still appears in the footer, so readers can reach it', () => {
+		// The committed live list lags production, so only the held locales it names can be checked.
+		for (const held of SEARCH_HOLD_LOCALES.filter((l) =>
+			(LIVE_LOCALES as readonly string[]).includes(l)
+		)) {
+			expect(ADVERTISED_LOCALES as readonly string[]).not.toContain(held);
+			expect(footerLocales([entry('en'), entry(held)], 'en').map((l) => l.code)).toContain(held);
+		}
 	});
 });

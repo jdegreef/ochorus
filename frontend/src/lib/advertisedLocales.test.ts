@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
 	ADVERTISED_LOCALES,
+	SEARCH_HOLD_LOCALES,
 	UNADVERTISED_LOCALES,
 	UNADVERTISED_ROBOTS,
 	markUnadvertisedNoindex
@@ -28,5 +29,18 @@ describe('markUnadvertisedNoindex', () => {
 		if (!l) return;
 		const own = page.replace('</head>', '<meta name="robots" content="noindex"/></head>');
 		expect(markUnadvertisedNoindex(own, l)).toBe(own);
+	});
+});
+
+describe('SEARCH_HOLD_LOCALES (Google recovery, 2026-12-19)', () => {
+	it('keeps a held live language out of search but noindexes it like any unadvertised one', () => {
+		for (const l of SEARCH_HOLD_LOCALES) {
+			expect(ADVERTISED_LOCALES as readonly string[]).not.toContain(l);
+			expect(markUnadvertisedNoindex(page, l)).toContain(UNADVERTISED_ROBOTS);
+		}
+	});
+
+	it('only holds languages, never English', () => {
+		expect(SEARCH_HOLD_LOCALES).not.toContain('en');
 	});
 });
