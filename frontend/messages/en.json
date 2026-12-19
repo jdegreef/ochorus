@@ -417,6 +417,8 @@
   "plans_google_hint": "One repeating event at your reminder time; Google alerts you with your calendar’s default notification.",
   "continue_title": "Continue reading",
   "continue_count_sub": "How many books and sermons to show on your home page.",
+  "continue_fewer": "Show fewer",
+  "continue_more": "Show more",
   "continue_mark_finished": "Mark as finished",
   "continue_chapter": "Chapter",
   "account_title": "Account",

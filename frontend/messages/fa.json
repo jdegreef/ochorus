@@ -417,6 +417,8 @@
   "plans_google_hint": "یک رویداد تکرارشونده در ساعت یادآوری شما؛ Google با اعلان پیش‌فرض تقویمتان به شما خبر می‌دهد.",
   "continue_title": "ادامهٔ خواندن",
   "continue_count_sub": "چند کتاب و موعظه در صفحهٔ اصلی شما نشان داده شود.",
+  "continue_fewer": "نمایش کمتر",
+  "continue_more": "نمایش بیشتر",
   "continue_mark_finished": "علامت زدن به عنوان تمام‌شده",
   "continue_chapter": "فصل",
   "account_title": "حساب کاربری",

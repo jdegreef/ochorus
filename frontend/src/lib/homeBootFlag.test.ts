@@ -5,7 +5,7 @@ import { ACTIVITY_KEY, PLANS_KEY, PROGRESS_KEY, RESUME_BOOKS_KEY } from './readi
 import { SCHEMA as RESUME_SCHEMA } from './resumeBooks';
 import { localToday, shiftDay } from './streak';
 import { storedSessionUser } from './auth.svelte';
-import { CONTINUE_COUNT_KEY, CONTINUE_COUNTS, DEFAULT_CONTINUE_COUNT } from './continueCount.svelte';
+import { CONTINUE_COUNT_KEY, DEFAULT_CONTINUE_COUNT, MAX_CONTINUE_COUNT, MIN_CONTINUE_COUNT } from './continueCount.svelte';
 
 /**
  * app.html's boot script flags, before first paint, a home page that will not
@@ -36,10 +36,10 @@ describe('the home boot flag', () => {
 		expect(block).toBeTruthy();
 		for (const key of [PROGRESS_KEY, ACTIVITY_KEY, RESUME_BOOKS_KEY, PLANS_KEY, CONTINUE_COUNT_KEY])
 			expect(block).toContain(`'${key}'`);
-		// The reader's Continue reading count: the same choices and default.
+		// The reader's Continue reading count: the same range and default.
 		expect(block).toContain(`'${DEFAULT_CONTINUE_COUNT}'`);
 		expect(block).toContain(`cc = ${DEFAULT_CONTINUE_COUNT}`);
-		for (const c of CONTINUE_COUNTS) expect(block).toContain(`cc !== ${c}`);
+		expect(block).toContain(`cc >= ${MIN_CONTINUE_COUNT} && cc <= ${MAX_CONTINUE_COUNT}`);
 		expect(block).toContain(`rb.schema === ${RESUME_SCHEMA}`);
 	});
 
@@ -123,7 +123,12 @@ describe('the home boot flag', () => {
 		expect(root().getAttribute('data-home-cards')).toBe('4');
 		localStorage.setItem(CONTINUE_COUNT_KEY, '7');
 		flag();
-		expect(root().getAttribute('data-home-cards')).toBe('10');
+		expect(root().getAttribute('data-home-cards')).toBe('7');
+		for (const bad of ['3', '11', '6.5', '"8"']) {
+			localStorage.setItem(CONTINUE_COUNT_KEY, bad);
+			flag();
+			expect(root().getAttribute('data-home-cards')).toBe('10');
+		}
 	});
 
 	it('says whether, and how, the reading nudge will show', () => {

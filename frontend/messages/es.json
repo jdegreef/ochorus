@@ -417,6 +417,8 @@
   "plans_google_hint": "Un evento que se repite a la hora de tu recordatorio; Google te avisa con la notificación predeterminada de tu calendario.",
   "continue_title": "Seguir leyendo",
   "continue_count_sub": "Cuántos libros y sermones mostrar en tu página de inicio.",
+  "continue_fewer": "Mostrar menos",
+  "continue_more": "Mostrar más",
   "continue_mark_finished": "Marcar como terminado",
   "continue_chapter": "Capítulo",
   "account_title": "Mi cuenta",
