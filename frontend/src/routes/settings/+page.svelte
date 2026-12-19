@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { sealsPref } from '$lib/sealsPref.svelte';
+	import { continueCount, CONTINUE_COUNTS } from '$lib/continueCount.svelte';
 	import { onMount } from 'svelte';
 	import GoalPips from '$lib/components/GoalPips.svelte';
 	import { editionHref, workPath } from '$lib/editionHref';
@@ -491,6 +492,21 @@
 						<button class:active={readerPrefs.preferModern} onclick={() => readerPrefs.setPreferModern(true)}>
 							{t('reader.modern')}
 						</button>
+					</div>
+				</div>
+
+				<!-- How many works the home page's "Continue reading" strip shows. -->
+				<div class="setting-row">
+					<div>
+						<div class="setting-label">{t('continue.title')}</div>
+						<div class="setting-sub">{t('continue.countSub')}</div>
+					</div>
+					<div class="seg">
+						{#each CONTINUE_COUNTS as c (c)}
+							<button class:active={continueCount.n === c} aria-pressed={continueCount.n === c} onclick={() => continueCount.set(c)}>
+								{c}
+							</button>
+						{/each}
 					</div>
 				</div>
 

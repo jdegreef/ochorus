@@ -416,6 +416,7 @@
   "plans_download_ics": "Apple ou Outlook (.ics)",
   "plans_google_hint": "Un événement récurrent à l’heure de votre rappel ; Google vous prévient avec la notification par défaut de votre agenda.",
   "continue_title": "Poursuivre la lecture",
+  "continue_count_sub": "Combien de livres et de sermons afficher sur votre page d'accueil.",
   "continue_mark_finished": "Marquer comme terminé",
   "continue_chapter": "Chapitre",
   "account_title": "Mon compte",

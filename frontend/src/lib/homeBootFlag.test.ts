@@ -5,6 +5,7 @@ import { ACTIVITY_KEY, PLANS_KEY, PROGRESS_KEY, RESUME_BOOKS_KEY } from './readi
 import { SCHEMA as RESUME_SCHEMA } from './resumeBooks';
 import { localToday, shiftDay } from './streak';
 import { storedSessionUser } from './auth.svelte';
+import { CONTINUE_COUNT_KEY, CONTINUE_COUNTS, DEFAULT_CONTINUE_COUNT } from './continueCount.svelte';
 
 /**
  * app.html's boot script flags, before first paint, a home page that will not
@@ -33,7 +34,12 @@ describe('the home boot flag', () => {
 
 	it('is in app.html, reading the keys (and cache schema) the stores write', () => {
 		expect(block).toBeTruthy();
-		for (const key of [PROGRESS_KEY, ACTIVITY_KEY, RESUME_BOOKS_KEY, PLANS_KEY]) expect(block).toContain(`'${key}'`);
+		for (const key of [PROGRESS_KEY, ACTIVITY_KEY, RESUME_BOOKS_KEY, PLANS_KEY, CONTINUE_COUNT_KEY])
+			expect(block).toContain(`'${key}'`);
+		// The reader's Continue reading count: the same choices and default.
+		expect(block).toContain(`'${DEFAULT_CONTINUE_COUNT}'`);
+		expect(block).toContain(`cc = ${DEFAULT_CONTINUE_COUNT}`);
+		for (const c of CONTINUE_COUNTS) expect(block).toContain(`cc !== ${c}`);
 		expect(block).toContain(`rb.schema === ${RESUME_SCHEMA}`);
 	});
 
@@ -107,11 +113,17 @@ describe('the home boot flag', () => {
 		flag();
 		// `gone` (the newest book) is now the block's; `a` and `sermon:b` are left.
 		expect(root().getAttribute('data-home-cards')).toBe('2');
-		// At most the strip's four.
-		const many = Object.fromEntries([...'abcdefg'].map((s, i) => [s, { order: 1, at: i }]));
+		// At most the strip's count: ten by default, else the reader's choice.
+		const many = Object.fromEntries([...'abcdefghijklmn'].map((s, i) => [s, { order: 1, at: i }]));
 		localStorage.setItem(PROGRESS_KEY, JSON.stringify(many));
 		flag();
+		expect(root().getAttribute('data-home-cards')).toBe('10');
+		localStorage.setItem(CONTINUE_COUNT_KEY, '4');
+		flag();
 		expect(root().getAttribute('data-home-cards')).toBe('4');
+		localStorage.setItem(CONTINUE_COUNT_KEY, '7');
+		flag();
+		expect(root().getAttribute('data-home-cards')).toBe('10');
 	});
 
 	it('says whether, and how, the reading nudge will show', () => {

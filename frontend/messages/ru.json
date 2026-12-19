@@ -416,6 +416,7 @@
   "plans_download_ics": "Apple или Outlook (.ics)",
   "plans_google_hint": "Одно повторяющееся событие во время вашего напоминания; Google предупредит вас уведомлением, заданным в календаре по умолчанию.",
   "continue_title": "Продолжить чтение",
+  "continue_count_sub": "Сколько книг и проповедей показывать на главной странице.",
   "continue_mark_finished": "Отметить как прочитанное",
   "continue_chapter": "Глава",
   "account_title": "Учётная запись",
