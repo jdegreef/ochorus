@@ -1,9 +1,11 @@
-import { isLive } from './advertised-locales';
+// Straight from the generated list, not $lib/advertised-locales: the footer is
+// on every page, and that module is not needed in the root bundle.
+import { LIVE_LOCALES } from './live-locales.generated';
 
 /**
  * Which locales the footer language switcher lists.
  *
- * The base rule is `isLive` (pressed "Go live"): the list is a promise ("Ochorus is
+ * The base rule is LIVE (an admin pressed "Go live"): the list is a promise ("Ochorus is
  * available in your language"), and a locale with nothing to read delivers a
  * fully translated interface wrapped around an empty library. The sitemap and
  * hreflang use the same rule minus SEARCH_HOLD_LOCALES.
@@ -24,5 +26,7 @@ import { isLive } from './advertised-locales';
  * set) are maintained independently and have disagreed in both directions.
  */
 export function footerLocales<T extends { code: string }>(available: T[], current: string): T[] {
-	return available.filter((l) => isLive(l.code) || l.code === current);
+	return available.filter(
+		(l) => (LIVE_LOCALES as readonly string[]).includes(l.code) || l.code === current
+	);
 }

@@ -19,7 +19,9 @@
  * (build-tombstones runs after this, and must stay last) and any path
  * robots.txt disallows (Google could not fetch it to see the noindex anyway).
  *
- * It is NOT linked from sitemap.xml: it advertises nothing.
+ * It is NOT linked from sitemap.xml: it advertises nothing. Over the protocol's
+ * 50,000-URL cap it becomes a sitemap index over sitemap-recrawl-1.xml, -2.xml
+ * …, so the one address James submits still covers every page.
  *
  *   node scripts/build-recrawl-sitemap.mjs [buildDir]
  */
@@ -85,6 +87,31 @@ export function disallowed(robots) {
 	return out;
 }
 
+/** The protocol's cap on URLs in one sitemap file. */
+export const MAX_URLS = 50000;
+
+/**
+ * @param {string[]} list
+ * @param {number} size
+ * @returns {string[][]}
+ */
+export const chunk = (list, size) =>
+	Array.from({ length: Math.ceil(list.length / size) }, (_, i) =>
+		list.slice(i * size, (i + 1) * size)
+	);
+
+/** @param {string[]} files */
+export function recrawlIndexXml(files) {
+	return (
+		'<?xml version="1.0" encoding="UTF-8"?>\n' +
+		'<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+		files
+			.map((f) => `  <sitemap><loc>${f}</loc><lastmod>${RECRAWL_LASTMOD}</lastmod></sitemap>`)
+			.join('\n') +
+		'\n</sitemapindex>\n'
+	);
+}
+
 /** @param {string[]} urls */
 export function recrawlXml(urls) {
 	return (
@@ -138,11 +165,20 @@ export function noindexedPaths(buildDir) {
 if (import.meta.url === `file://${process.argv[1]}`) {
 	const buildDir = process.argv[2] || 'build';
 	const site = (process.env.PUBLIC_SITE_URL || 'https://ochorus.com').replace(/\/+$/, '');
-	const paths = noindexedPaths(buildDir);
-	// The protocol caps a sitemap at 50,000 URLs; past that, keep the first 50k.
-	const urls = paths.slice(0, 50000).map((p) => site + encodeURI(p));
-	writeFileSync(join(buildDir, 'sitemap-recrawl.xml'), recrawlXml(urls));
+	const urls = noindexedPaths(buildDir).map((p) => site + encodeURI(p));
+	const parts = chunk(urls, MAX_URLS);
+	if (parts.length <= 1) {
+		writeFileSync(join(buildDir, 'sitemap-recrawl.xml'), recrawlXml(urls));
+	} else {
+		parts.forEach((part, i) =>
+			writeFileSync(join(buildDir, `sitemap-recrawl-${i + 1}.xml`), recrawlXml(part))
+		);
+		writeFileSync(
+			join(buildDir, 'sitemap-recrawl.xml'),
+			recrawlIndexXml(parts.map((_, i) => `${site}/sitemap-recrawl-${i + 1}.xml`))
+		);
+	}
 	console.log(
-		`recrawl sitemap: ${urls.length} noindexed pages${paths.length > 50000 ? ` (of ${paths.length})` : ''}`
+		`recrawl sitemap: ${urls.length} noindexed pages in ${Math.max(parts.length, 1)} file(s)`
 	);
 }

@@ -3,7 +3,10 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
+	chunk,
 	disallowed,
+	MAX_URLS,
+	recrawlIndexXml,
 	noindexedPaths,
 	recrawlXml,
 	RECRAWL_LASTMOD
@@ -40,6 +43,17 @@ describe('the temporary recrawl sitemap (Google recovery, 2026-12-19)', () => {
 	it('dates every URL to the day the pages left search', () => {
 		expect(recrawlXml(['https://ochorus.com/x/'])).toContain(
 			`<url><loc>https://ochorus.com/x/</loc><lastmod>${RECRAWL_LASTMOD}</lastmod></url>`
+		);
+	});
+
+	it('splits past the 50,000-URL cap behind one index address', () => {
+		const parts = chunk(
+			Array.from({ length: MAX_URLS + 2 }, (_, i) => `u${i}`),
+			MAX_URLS
+		);
+		expect(parts.map((p: string[]) => p.length)).toEqual([MAX_URLS, 2]);
+		expect(recrawlIndexXml(['https://ochorus.com/sitemap-recrawl-1.xml'])).toContain(
+			'<sitemap><loc>https://ochorus.com/sitemap-recrawl-1.xml</loc>'
 		);
 	});
 });
