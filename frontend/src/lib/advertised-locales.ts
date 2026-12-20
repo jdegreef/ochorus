@@ -39,7 +39,7 @@ import { LIVE_LOCALES } from '$lib/live-locales.generated';
  * December 2026 core-update demotion (recovery plan, phase 1, James 2026-12-19).
  * Persian and Tagalog went live Dec 14-16, in the middle of the drop, adding
  * ~650 machine-translated URLs to the sitemap. Held here they stay fully
- * readable and listed in the footer (`isLive`), but leave the sitemap and
+ * readable and listed in the footer ($lib/footerLocales), but leave the sitemap and
  * hreflang and prerender with `noindex, follow` (markUnadvertisedNoindex).
  * Empty this list to put them back; review at the end-of-January checkpoint.
  */
@@ -48,10 +48,6 @@ export const SEARCH_HOLD_LOCALES: readonly string[] = ['fa', 'tl'];
 export const ADVERTISED_LOCALES: readonly (typeof LIVE_LOCALES)[number][] = LIVE_LOCALES.filter(
 	(l) => !SEARCH_HOLD_LOCALES.includes(l)
 );
-
-/** Live in the Language registry (readers can pick it), whether or not search sees it. */
-export const isLive = (locale: string): boolean =>
-	(LIVE_LOCALES as readonly string[]).includes(locale);
 
 export type AdvertisedLocale = (typeof ADVERTISED_LOCALES)[number];
 
