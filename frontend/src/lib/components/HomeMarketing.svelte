@@ -155,6 +155,14 @@
      above the row it would push the books down after first paint. -->
 <TonightShelf items={data.tonight ?? []} />
 
+<!-- Everything from here down sits below the first screen on every phone,
+     so the browser skips its style and layout until the reader scrolls near
+     it (`content-visibility: auto`). On a throttled phone that took the
+     first layout pass from ~500 ms to ~320 ms and ~250 ms off the style
+     work before first paint (2026-12-20): the long tasks a tap waits behind
+     (INP). Its content stays in the DOM, so links, find-in-page, #questions
+     and the FAQ JSON-LD are untouched. -->
+<div class="home-lower">
 <!-- The house's printer's ornament between the page's halves (homepage
      beauty #15): the books above, the ways in below. -->
 <div class="home-break" aria-hidden="true"><Fleuron /></div>
@@ -251,8 +259,16 @@
 <!-- The leader behind the reader: one closing line for churches and
      ministries and a link to the /for/ hub (design #27). -->
 <div class="pb-20"><HomeForGroups /></div>
+</div>
 
 <style>
+	/* See the comment on the wrapper. `auto` remembers the real height once
+	   it has been laid out, so the guess only sizes the scrollbar before then. */
+	.home-lower {
+		content-visibility: auto;
+		contain-intrinsic-size: auto 5000px;
+	}
+
 	/* A break between the page's halves: the ornament centred on its own. */
 	.home-break {
 		display: flex;
