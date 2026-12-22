@@ -10,6 +10,40 @@
   "title": "Usafi wa Moyo",
   "subtitle": "",
   "description": "Je, moyo waweza kweli kufanywa safi — huru mbali na dhambi, umejaa upendo, na kujitoa kwa Mungu kabisa? Katika Usafi wa Moyo, William Booth anaifunua njia ya utakaso wa ndani, maisha matakatifu, na ushindi wa kiroho. Kwa uwazi na kwa msisitizo, anawaita waamini kwenye kujisalimisha kwa kina zaidi na kubadilishwa kudumuko. Ingia katika ujumbe huu ubadilishao maisha — kaufuatie usafi ambao roho yako iliumbwa kwa ajili yake.",
+  "qa": [
+   {
+    "question": "Kitabu Usafi wa Moyo kinahusu nini?",
+    "answer": "Ni mwito wa dhati wa William Booth kwa utakatifu: kwa moyo uliotakaswa, ulioachiliwa kutoka kwa dhambi, uliojaa upendo na uliojitoa kabisa kwa Mungu. Booth anaifunua njia ya kutakaswa ndani na kuishi maisha matakatifu, akiwaita waumini kwa uwazi na kwa haraka kwenye kujisalimisha kwa kina zaidi na badiliko la kudumu la moyo, na akipinga dini ya kuigiza inayoishia njiani."
+   },
+   {
+    "question": "William Booth alikuwa nani?",
+    "answer": "William Booth alikuwa mwanzilishi, pamoja na mke wake Catherine, wa Jeshi la Wokovu, na mmoja wa viongozi Wakristo wenye bidii zaidi wa karne ya kumi na tisa. Shauku yake ilikuwa wokovu na utakatifu wa maskini na waliopotea, na Usafi wa Moyo kina utakatifu ule ule wa bidii na wa vitendo ulioendesha vuguvugu lote la Jeshi la Wokovu."
+   },
+   {
+    "question": "Booth anamaanisha nini kwa usafi wa moyo?",
+    "answer": "Moyo uliotakaswa kutoka kwa dhambi na kujazwa upendo kwa Mungu: si tu uliosamehewa bali uliofanywa safi ndani, ili mwelekeo wa kutenda dhambi uvunjwe na mapenzi yote yaelekezwe kwa Mungu. Booth, katika mapokeo ya utakatifu, anatoa ahadi ya kutakaswa halisi kwa maisha ya ndani, uzoefu wa utakatifu wa moyo zaidi ya kuokoka peke yake."
+   },
+   {
+    "question": "Je, Booth anafundisha ukamilifu usio na dhambi?",
+    "answer": "Anafundisha wokovu kamili kutoka kwa nguvu inayotawala ya dhambi na moyo uliotakaswa na kujazwa upendo, msisitizo wa utakatifu wa Wesley wa utakaso kamili. Booth hajali sana usahihi wa kitheolojia kuliko uhalisi wenyewe: moyo uliojisalimisha na kutakaswa hivi kwamba unampenda Mungu kikamilifu. Anawasukuma waumini kuelekea utakaso huo kama kazi dhahiri ya neema ya kutafutwa na kupokelewa."
+   },
+   {
+    "question": "Booth anasema nini kuhusu Ukristo wa kuigiza?",
+    "answer": "Anapinga dini inayoridhika na msamaha huku ikiacha moyo bila kutakaswa: kukiri kwa nje bila utakatifu wa ndani. Booth anawaonya waumini wajichunguze kwa uaminifu katika nuru ya Maandiko, wakikataa nusu-hatua ya starehe, na anawaita kuendelea hadi kitu halisi: moyo safi, uliojitoa kabisa kwa Mungu."
+   },
+   {
+    "question": "Kitabu kina sauti gani?",
+    "answer": "Ya haraka na ya vitendo, kwa namna ya mtu aliyetumia maisha yake kuwasukuma waliopotea na walio vuguvugu kuelekea kwa Mungu. Booth haandiki ili kutosheleza udadisi bali kuisukuma nia: kumleta msomaji kwenye kujisalimisha na kutafuta utakaso anaoueleza. Uwazi na uharaka wa mimbari ya Jeshi la Wokovu vinaonekana katika kila ukurasa."
+   },
+   {
+    "question": "Kitabu hiki ni kwa ajili ya nani?",
+    "answer": "Kwa muumini yeyote anayetamani kuwa huru kutoka kwa nguvu ya dhambi na kujitoa kabisa kwa Mungu, na asiyeridhika na Ukristo wa juujuu au wa nje tu. Booth anamwandikia mtafutaji wa dhati wa utakatifu, na kitabu kinamwita msomaji kama huyo kwenye kujisalimisha kwa kina zaidi na badiliko halisi na la kudumu la ndani."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni, ukimwacha Booth asisitize swali ambalo kitabu kinaanza nalo, kama moyo unaweza kweli kufanywa safi, kisha ukifuata njia yake kupitia kujisalimisha hadi kutakaswa. Kimekusudiwa kumchunguza msomaji na kumwongoza kutafuta waziwazi utakatifu wa moyo, kwa hiyo kinasomwa vizuri zaidi kwa maombi na kwa kutenda, si kwa kujifunza tu."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

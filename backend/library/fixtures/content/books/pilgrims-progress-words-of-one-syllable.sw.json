@@ -10,6 +10,40 @@
   "title": "Safari ya Msafiri kwa Watoto",
   "subtitle": "Hadithi ya Bunyan iliyosimuliwa upya kwa ajili ya watoto na Mary Godolphin",
   "description": "Fumbo lipendwalo la John Bunyan, lililosimuliwa upya miaka ya 1860 na “Mary Godolphin” (Lucy Aikin) kwa maneno rahisi kabisa, ili hata wasomaji wadogo kabisa waweze kumfuata Mkristo katika safari yake kutoka Mji wa Uharibifu hadi Mji wa Mbinguni. Hadithi nzima imo humu — Bwawa la Kukata-Tamaa, Lango Jembamba, Msalaba, Soko la Ubatili, Ngome ya Mashaka na Milima ya Kupendeza — kwa lugha iliyo rahisi mno, pamoja na safari ya Christiana katika Sehemu ya Pili. Njia nyororo ya kwanza ya kuingia katika mafumbo makuu ya Kiingereza.",
+  "qa": [
+   {
+    "question": "Safari ya Msafiri kwa Watoto ni nini?",
+    "answer": "Ni hadithi ya mfano inayopendwa ya John Bunyan, iliyosimuliwa upya katika miaka ya 1860 na «Mary Godolphin» (Lucy Aikin) kwa kutumia maneno ya silabi moja tu katika Kiingereza, ili wasomaji wadogo kabisa waweze kumfuata Mkristo katika safari yake kutoka Mji wa Uharibifu hadi Mji wa Mbinguni. Hadithi nzima iko hapa: Tope la Kukata Tamaa, Lango Jembamba, Msalaba, Soko la Ubatili, Ngome ya Mashaka na Milima ya Kupendeza, kwa lugha rahisi kabisa, pamoja na safari ya Mkristiana katika sehemu ya pili."
+   },
+   {
+    "question": "Nani aliisimulia upya, na kwa nini kwa maneno ya silabi moja?",
+    "answer": "Iliandikwa upya na Lucy Aikin, akitumia jina «Mary Godolphin», aliyetayarisha vitabu kadhaa maarufu kwa maneno ya silabi moja. Lengo lilikuwa kuwafikishia watoto wadogo kabisa na wanaoanza kujifunza kusoma vitabu vikuu, ili hata msomaji anayeanza aweze kuifuata njia ya msafiri kwa maneno rahisi ya kutosha kuyatamka."
+   },
+   {
+    "question": "Je, hadithi nzima ya Safari ya Msafiri imo?",
+    "answer": "Ndiyo; usimulizi huu unahifadhi safari nzima: Mkristo akikimbia Mji wa Uharibifu na mzigo wake, Tope la Kukata Tamaa, Lango Jembamba, kupoteza mzigo wake msalabani, Soko la Ubatili, Ngome ya Mashaka, Milima ya Kupendeza, na kuvuka hadi Mji wa Mbinguni. Una hata sehemu ya pili, safari ya Mkristiana, ili watoto wapate hadithi kamili ya mfano kwa namna rahisi."
+   },
+   {
+    "question": "Je, kutumia maneno rahisi tu kunabadilisha hadithi?",
+    "answer": "Kunarahisisha lugha lakini kunahifadhi kiini. Matukio makuu, wahusika na maana ya hadithi ya Bunyan yote yanabaki; ni msamiati tu unaopunguzwa ili mtoto aweze kusoma. Baadhi ya utajiri wa maneno ya Bunyan hupotea kwa lazima, lakini faida ni kwamba wasomaji wadogo kabisa wanaweza kukutana na hadithi wao wenyewe badala ya kungoja hadi wakue."
+   },
+   {
+    "question": "Toleo hili ni kwa ajili ya nani?",
+    "answer": "Kwa watoto wadogo na wasomaji wanaoanza: wale ambao bado hawako tayari kwa lugha ya asili ya Bunyan lakini wana umri wa kutosha kufurahia safari. Linatumika kama njia ya upole ya kwanza ya kuingia katika hadithi kuu kuliko zote za mfano za Kiingereza, iwe inasomwa kwa sauti kwa mtoto au inasomwa na mtoto anayepata ujasiri wa kusoma."
+   },
+   {
+    "question": "Linahusianaje na Safari ya Msafiri ya asili?",
+    "answer": "Ni kurahisisha kwa uaminifu hadithi ile ile ya mfano, si hadithi tofauti. Watoto wanaokutana na safari ya Mkristo hapa wanaweza baadaye kusoma toleo kamili la asili la Bunyan wakiwa tayari wanaifahamu sura ya hadithi, kwa hiyo toleo hili linafaa kama hadithi kamili lenyewe na pia kama hatua ya kuelekea kitabu kile maarufu."
+   },
+   {
+    "question": "Watoto wanaweza kujifunza nini kutoka kwalo?",
+    "answer": "Kweli kuu ambazo Bunyan aliijenga hadithi yake ili kuzifundisha: kwamba maisha ya Kikristo ni safari yenye hatari na misaada halisi, kwamba mzigo wa dhambi huanguka msalabani, na kwamba msafiri anayesonga mbele hufika Mji wa Mbinguni. Yakisimuliwa kwa urahisi, masomo haya yanawafikia watoto kama safari ya kusisimua ambayo pia ni picha ya imani."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni, Mkristo anapoanza safari kutoka Mji wa Uharibifu, na kuendelea katika safari yake kwa mpangilio. Ni hadithi inayoendelea iliyokusudiwa kusomwa mfululizo, kwa sauti kwa watoto wadogo au na watoto wakubwa wenyewe, kwa hiyo njia bora ya kuingia ni kuanza tu safari mwanzoni mwake."
+   }
+  ],
   "about_html": "",
   "publication_year": null,
   "source_type": "ai_translation",

@@ -10,6 +10,40 @@
   "title": "Mzabibu wa Kweli",
   "subtitle": "Tafakari za Mwezi Mzima juu ya Yohana 15",
   "description": "Tafakari thelathini na moja za Andrew Murray juu ya mzabibu na matawi — mwezi mzima katika sura ya kumi na tano ya Yohana. Siku baada ya siku anasisitiza siri moja ya maisha yenye kuzaa matunda: kukaa ndani ya Kristo. Kuanzia Mzabibu na Mkulima, kupitia kisu cha kupogoa, “hamwezi kufanya neno lo lote,” na upendo wa ajabu, hadi maombi yenye kushinda, ni wito wake wa upole zaidi na uliokolezwa zaidi wa kukaa ndani yake.",
+  "qa": [
+   {
+    "question": "Kitabu Mzabibu wa Kweli kinahusu nini?",
+    "answer": "Ni tafakari fupi thelathini na moja za kila siku za Andrew Murray kuhusu mzabibu na matawi: mwezi mzima ndani ya sura ya kumi na tano ya Yohana. Siku kwa siku Murray anasisitiza siri moja ya maisha ya Kikristo yenye matunda: kukaa ndani ya Kristo. Kuanzia Mzabibu na Mkulima hadi kupogolewa na matunda, anafunua maana ya kudumu ndani ya Kristo na kuuacha uzima wake utiririke ndani yetu."
+   },
+   {
+    "question": "Kwa nini Murray alikipanga kama masomo ya kila siku?",
+    "answer": "Kwa sababu kukaa ndani ya Kristo hujifunzwa kwa kurudi tena na tena, si kwa kuelewa mara moja. Murray anatoa sura thelathini na moja fupi, moja kwa kila siku ya mwezi, kila moja ikichukua neno moja kutoka Yohana 15, ili msomaji akae juu ya kweli ile ile asubuhi baada ya asubuhi hadi kukaa ndani ya Kristo kuwe si wazo tu bali tabia thabiti ya moyo."
+   },
+   {
+    "question": "«Kukaa ndani ya Kristo» kunamaanisha nini katika kitabu hiki?",
+    "answer": "Kunamaanisha kudumu katika muungano hai na Kristo kama tawi linavyodumu katika mzabibu: kuchota uzima wote, nguvu na matunda kutoka kwake badala ya kutoka kwa nafsi yako. Murray anafundisha kwamba kazi yote ya tawi ni kubaki limeungana na mzabibu na kuuacha utomvu wake utiririke; matunda ni kazi ya mzabibu, si juhudi za tawi. Kukaa ndani yake ni kumtegemea, kupokea na kupumzika ndani ya Kristo."
+   },
+   {
+    "question": "Murray anasema nini kuhusu tawi kuzaa matunda?",
+    "answer": "Kwamba matunda ni matokeo ya kawaida na ya hakika ya kukaa ndani yake, si mafanikio yanayokamuliwa kutoka kwa tawi. Tawi lililoungana na mzabibu wenye afya haliwezi kukosa kuzaa matunda; vivyo hivyo muumini anayekaa ndani yake kweli atazaa matunda ya maisha yanayofanana na ya Kristo. Murray anamgeuza msomaji kutoka kwa juhudi za wasiwasi kuelekea sharti moja ambalo Kristo alilitoa, kukaa ndani yake, na kuyaacha matunda yafuate."
+   },
+   {
+    "question": "Murray anashughulikiaje kupogolewa katika Yohana 15?",
+    "answer": "Analichukua kwa uzito neno la Yesu kwamba Baba hulipogoa hata tawi lenye kuzaa ili lizae zaidi. Murray anayasoma majaribu na hasara za maisha ya Kikristo kama kisu cha Mkulima: si adhabu bali utunzaji, kukata kinachozuia ukuaji. Kupogolewa, anafundisha, ni alama ya upendo wa Baba kwa tawi analokusudia kulifanya lizae zaidi, si kidogo."
+   },
+   {
+    "question": "Andrew Murray alikuwa nani?",
+    "answer": "Mchungaji wa Afrika Kusini na mmoja wa waandishi wa ibada wanaopendwa zaidi kuhusu maisha ya ndani ya Kikristo, aliyeandika vitabu vingi vifupi kuhusu maombi na kukaa ndani ya Kristo, ikiwemo Kaeni Ndani ya Kristo na Unyenyekevu. Mzabibu wa Kweli, kilichochapishwa mwaka 1897, ni cha mkondo huo huo: tafakari ya mwezi mzima juu ya muungano na Kristo uliokuwa kiini cha mafundisho yake."
+   },
+   {
+    "question": "Nani atakayeona kitabu hiki kina msaada?",
+    "answer": "Mkristo yeyote aliyechoka kujikaza kwa nguvu zake mwenyewe, au anayetamani kutembea na Mungu kwa matunda zaidi na kwa pumziko zaidi. Murray anamwandikia muumini wa kawaida, na kusisitiza kwake kwa upole na kwa kurudia somo moja, kaa ndani yake, kumekifanya kitabu kuwa msaada wa kudumu kwa wanaotafuta kuishi kutoka kwa Kristo badala ya kujitahidi kwa ajili yake."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Kwenye somo la siku ya kwanza, kisha moja kila siku kwa mwezi mmoja, bila haraka. Kitabu kimeundwa kwa matumizi ya polepole na ya maombi badala ya kusomwa chote mara moja; kikichukuliwa siku moja kwa wakati, tafakari zake juu ya mzabibu na matawi zinaingia ndani taratibu hadi kukaa ndani ya Kristo kuwe njia thabiti ya msomaji."
+   }
+  ],
   "about_html": "",
   "publication_year": 1897,
   "source_type": "ai_translation",

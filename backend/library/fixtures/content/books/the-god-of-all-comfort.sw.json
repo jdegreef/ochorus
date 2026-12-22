@@ -10,6 +10,40 @@
   "title": "Mungu wa Faraja Yote",
   "subtitle": "",
   "description": "Kwa nini Wakristo wengi hubeba imani yao kama mzigo mzito badala ya chemchemi ya raha? Katika kitabu hiki cha kale kisichofifia, Hannah Whitall Smith huondoa tabaka zenye kuchosha za jitihada za kidini ili kudhihirisha tabia ya kweli ya Mungu. Anakualika uache maisha ya kiroho ya “kupanda na kushuka” na utulie katika uthabiti ulio kimya na wa daima utokao kwa kumwamini Mungu kwa neno lake tu. Gundua amani isiyotikisika.",
+  "qa": [
+   {
+    "question": "Kitabu Mungu wa Faraja Yote kinahusu nini?",
+    "answer": "Ni jibu la upole la Hannah Whitall Smith kwa swali linalochunguza moyo: kwa nini Wakristo wengi hubeba imani yao kama mzigo mzito badala ya chanzo cha pumziko? Akiondoa matabaka ya kuchosha ya juhudi za kidini, anaeleza tabia ya kweli ya Mungu kama mwema, mwenye upendo na anayeaminika kabisa, na anamkaribisha muumini mwenye wasiwasi kwenye faraja na pumziko linalotokana na kumjua jinsi alivyo kweli."
+   },
+   {
+    "question": "Hannah Whitall Smith alikuwa nani?",
+    "answer": "Mwandishi na mzungumzaji wa Marekani wa karne ya kumi na tisa na mwanzoni mwa karne ya ishirini, aliyelelewa katika imani ya Kiquaker, ambaye alikuja kuwa mmoja wa sauti zenye ushawishi mkubwa zaidi za maisha ya juu ya Kikristo. Akijulikana zaidi kwa Siri ya Mkristo ya Maisha ya Furaha, aliandika kitabu hiki cha baadaye, kilichochapishwa mwaka 1906, kuhusu faraja na pumziko linalopatikana kwa muumini anayeutumaini kweli wema wa Mungu."
+   },
+   {
+    "question": "Ujumbe mkuu wa kitabu ni upi?",
+    "answer": "Kwamba tabia ya Mungu mwenyewe, wema wake, upendo wake na uaminifu wake, ndiyo msingi wa faraja yote halisi, na kwamba Wakristo wengi wamelemewa kwa sababu tu hawamjui jinsi alivyo. Smith anamhimiza msomaji apumzike si katika hisia zake au utendaji wake, bali katika kweli thabiti ya Mungu ni nani, na hivyo abadilishe dini ya wasiwasi kwa amani."
+   },
+   {
+    "question": "Kwa mtazamo wa Smith, kwa nini Wakristo wengi hukosa pumziko?",
+    "answer": "Kwa sababu wanamwelewa Mungu vibaya, wakimwona kama mkali au asiyeridhika kwa urahisi, na hivyo wanaichukulia imani yao kama juhudi ya kuchosha ya kumridhisha. Smith anahoji kwamba picha hiyo ya uongo ndiyo chanzo cha wasiwasi mwingi wa Kikristo, na kwamba kuuona wema wa kweli wa Mungu usiokoma kunaondoa mzigo na kumwacha muumini apumzike katika utunzaji wake."
+   },
+   {
+    "question": "Kitabu hiki kinahusianaje na Siri ya Mkristo ya Maisha ya Furaha?",
+    "answer": "Ni mwenzi wa kitabu hicho maarufu na kinasisitiza kweli ile ile ya moyo kwa upande mwingine. Wakati Siri ya Mkristo kinaeleza maisha ya kutumaini na kujisalimisha, Mungu wa Faraja Yote kinakaa juu ya tabia ya Mungu tunayepaswa kumtumaini, kikiyajenga maisha ya pumziko juu ya wema wa Yule tunayepumzika ndani yake. Jina lenyewe linarudia 2 Wakorintho 1:3, inayomwita Mungu chanzo cha faraja yote."
+   },
+   {
+    "question": "Je, kitabu hiki kinahusu hisia za faraja tu?",
+    "answer": "Hapana; faraja anayoieleza Smith inategemea kweli, si hali ya moyo. Inatokana na kuijua tabia halisi ya Mungu, kwa hiyo inasimama imara hata hisia zinapokwisha au hali zinapotiwa giza. Anajali kumwondoa msomaji kutoka kwa hisia zinazobadilika na kumweka juu ya msingi imara wa Mungu ni nani, ili amani yake iwe na msingi usiotikisika."
+   },
+   {
+    "question": "Kitabu hiki ni kwa ajili ya nani?",
+    "answer": "Kwa Mkristo yeyote anayeiona imani yake kama mzigo badala ya pumziko, mwenye wasiwasi, aliyechoka, au anayesumbuliwa na picha ya kutisha ya Mungu. Smith anawaandikia wasomaji kama hao kwa upole na unyoofu usio wa kawaida, na kitabu hiki kimewaletea wengi nafuu kwa kugeuza macho yao kutoka kwa juhudi zao wenyewe kuelekea wema wa Mungu wa faraja yote."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni, ukimwacha Smith azungumzie dini yenye mzigo na isiyo na furaha ambayo wengi huibeba, kabla hajaifunua tabia ya kweli ya Mungu inayoijibu. Kitabu kinajenga hoja yake kwa upole na kwa mpangilio, na kinasomwa vizuri zaidi polepole na kwa kutekeleza, kwa kuwa faraja yake imekusudiwa kuingiwa na kupumzikiwa, si kueleweka tu."
+   }
+  ],
   "about_html": "",
   "publication_year": 1906,
   "source_type": "ai_translation",

@@ -10,6 +10,40 @@
   "title": "Mazungumzo na Mkulima",
   "subtitle": "",
   "description": "Je, umewahi kujiuliza jinsi mandhari za kawaida za maisha ya shambani zinavyoweza kufunua kweli za kiroho zenye kina? Katika Mazungumzo na Mkulima, Charles Spurgeon anatoa mafunzo yenye uhai kutoka kwa mbegu, udongo, kazi, na mavuno, akigeuza maisha ya kila siku ya shambani kuwa tafakari nzito juu ya toba, neema, na kazi ya Mungu moyoni. Fungua kurasa hizi na uache hekima yake isiyopitwa na wakati ikuchokoze, ikutie moyo, na kuilisha imani yako.",
+  "qa": [
+   {
+    "question": "Kitabu Mazungumzo na Mkulima kinahusu nini?",
+    "answer": "Ni mkusanyiko wa hotuba na mazungumzo ya Charles Spurgeon yanayotoa mafundisho ya kiroho kutoka kwa matukio ya kawaida ya maisha ya shambani: mbegu, udongo, kulima, kupanda, kazi na mavuno. Spurgeon anaigeuza kazi ya kila siku ya kijijini kuwa picha hai za toba, neema, imani na kazi ya Mungu ndani ya nafsi, akiyafanya maisha ya shambani kuwa mfano wa Injili."
+   },
+   {
+    "question": "Charles Spurgeon alikuwa nani?",
+    "answer": "Charles Haddon Spurgeon alikuwa mhubiri maarufu zaidi wa Uingereza wa karne ya kumi na tisa, aliyejulikana kama «mkuu wa wahubiri», aliyehutubia maelfu ya watu kila wiki huko London. Akiwa hodari wa mifano ya maisha ya kawaida, alipenda kutoa kweli ya Injili kutoka kwa vitu vya kawaida, na kitabu hiki kinakusanya mazungumzo yake yanayofanya hivyo hasa kwa picha za shambani."
+   },
+   {
+    "question": "Kwa nini Spurgeon alitumia picha za kilimo?",
+    "answer": "Kwa sababu aliamini kwamba matukio ya kawaida kabisa yanaweza kubeba kweli za ndani kabisa, na kwa sababu Maandiko yenyewe yamejaa mbegu, udongo na mavuno. Kwa kuzungumza kupitia picha za kijijini zinazojulikana, Spurgeon aliifanya Injili iwe halisi na ya kukumbukwa, akiwafikia watu wa kawaida pale walipoishi na kuyaacha mashamba yawahubirie kuhusu Mungu."
+   },
+   {
+    "question": "Kitabu kinatoa mafundisho gani ya kiroho?",
+    "answer": "Mengi, yote yakiwa yamejikita katika maisha ya kijijini: aina tofauti za udongo wa moyo zinazopokea mbegu ya Injili; hitaji la jembe la kusadikishwa kuvunja ardhi iliyoachwa bila kulimwa; uvumilivu wa kupanda na uhakika wa mavuno; ngano na magugu; kazi ambayo kuvuna kunahitaji. Kila moja linakuwa somo linalochunguza jinsi nafsi inavyohusiana na Mungu."
+   },
+   {
+    "question": "Je, kitabu hiki ni kwa ajili ya wasomaji wa vijijini tu?",
+    "answer": "Hapana; ingawa picha zake zinatoka shambani, mafundisho yake ni kwa ajili ya kila mtu. Spurgeon anatumia matukio ya kijijini kama mlango wa kweli za ulimwengu wote kuhusu dhambi, neema na wokovu, kwa hiyo msomaji wa mjini ambaye hajawahi kushika jembe bado ataziona picha wazi na matumizi yake yakielekezwa moja kwa moja kwenye dhamiri."
+   },
+   {
+    "question": "Lengo la Spurgeon katika mazungumzo haya ni lipi?",
+    "answer": "Daima lile lile kama katika mahubiri yake yote: kumleta msikilizaji kwa Kristo. Picha za kilimo kamwe si mapambo tu; Spurgeon anatumia kila picha kusisitiza toba, imani na kupokea neema, akigeuza mazungumzo kuhusu mbegu au udongo kuwa mwito wa dhati kwa nafsi ya msomaji."
+   },
+   {
+    "question": "Kitabu kina sauti gani?",
+    "answer": "Ya upole, hai na ya moja kwa moja: sauti ya mhubiri aliyefurahia maneno rahisi na mifano ya nyumbani. Spurgeon wakati mwingine ni mcheshi, wakati mwingine mpole, na wakati mwingine wa haraka, na picha za kijijini zinayapa mazungumzo upya na mvuto unaobeba kusudi zito la Injili lililo chini yake bila kulificha."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Popote, kwa kweli; mazungumzo yanajitegemea, kila moja likijengwa juu ya picha moja ya kijijini na somo lake, kwa hiyo kitabu kinaweza kusomwa mfululizo au kufunguliwa popote. Msomaji anaweza kuanza na mpanzi na aina za udongo, jambo alilopenda Spurgeon, na kuyaacha mashamba yamwongoze katika Injili anayokusudia kuihubiri."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",
