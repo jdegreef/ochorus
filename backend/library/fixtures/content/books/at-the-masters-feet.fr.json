@@ -14,7 +14,32 @@
   "description": "Un entretien entre le Disciple et le Maître, dans lequel Sadhu Sundar Singh consigne les vérités que, dit-il, le Maître lui a révélées dans la prière : sur la manifestation de la présence de Dieu, le péché et le salut, la prière, le service, la Croix et le mystère de la souffrance, le ciel et l’enfer. « Il me serait impossible d’exposer ces vérités qui m’ont été révélées, écrit-il, autrement qu’en langage de paraboles » — et c’est ainsi que le Maître répond par des paraboles : l’éponge dans l’eau, le charbon dans le feu, l’enfant qui ne veut que sa mère. Traduit de l’ourdou avec le concours du Sadhu lui-même.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Aux pieds du Maître ?",
+    "answer": "C’est un petit livre de méditation de Sadhou Sundar Singh, le chrétien indien qui parcourait le pays en saint homme errant pour prêcher Christ. Écrit comme un dialogue entre le Disciple et le Maître, il consigne des vérités que Christ lui avait, croyait-il, montrées dans la prière. Il parut d’abord en ourdou et fut traduit en anglais avec l’aide du Sadhou lui-même."
+   },
+   {
+    "question": "Pourquoi est-il écrit en paraboles ?",
+    "answer": "Sundar Singh disait qu’il lui serait impossible d’exposer les vérités qui lui avaient été révélées autrement qu’en paraboles. À l’exemple de Jésus et de l’enseignement indien, le Maître répond aux questions du Disciple par de courtes images de la vie quotidienne, qui rendent les vérités spirituelles faciles à retenir et difficiles à oublier."
+   },
+   {
+    "question": "Quelle est la parabole de l’éponge ?",
+    "answer": "Le Maître dit que, comme une éponge plongée dans l’eau est remplie d’eau sans que l’eau soit l’éponge ni l’éponge l’eau, ainsi il est présent en tout lieu et en toute chose, sans qu’elles soient lui. L’union avec Dieu remplit entièrement le croyant, mais Dieu et le croyant restent distincts."
+   },
+   {
+    "question": "Quelle est la parabole du charbon de bois ?",
+    "answer": "Un morceau de charbon reste noir, si longtemps qu’on le lave. Mais quand le feu y entre, sa noirceur disparaît et il rougeoie. De même, dit le Maître, quand il entre en quelqu’un par le baptême de feu, toute la noirceur du péché est chassée, et cette personne devient une lumière pour le monde. Le péché est vaincu par sa présence, non par l’effort humain."
+   },
+   {
+    "question": "Qu’enseigne le livre sur la prière ?",
+    "answer": "La prière, dit le Maître, c’est respirer l’Esprit de Dieu qui donne la vie. Comme les poissons passent toute leur vie dans l’eau salée de la mer sans devenir salés, parce qu’ils ont la vie en eux, ainsi l’homme de prière reste pur tout en vivant dans un monde souillé par le péché. La prière n’est pas surtout demander des choses, mais recevoir Dieu lui-même."
+   },
+   {
+    "question": "Quelle est l’histoire de l’enfant et de sa mère ?",
+    "answer": "Une mère se cacha un jour dans un jardin, parmi d’épais buissons, et son petit garçon partit à sa recherche. Quand un serviteur lui offrit des mangues et de jolies fleurs, il s’écria qu’il voulait sa mère, dont la nourriture et l’amour étaient plus doux que tout cela. Le Maître s’en sert pour montrer que ses vrais enfants le veulent, lui, et non seulement ses dons."
+   }
+  ],
   "publication_year": 1922,
   "source_type": "ai_translation",
   "source_url": "https://ccel.org/ccel/singh/feet",

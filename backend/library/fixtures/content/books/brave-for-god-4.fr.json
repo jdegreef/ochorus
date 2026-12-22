@@ -12,7 +12,32 @@
   "cover_title": "Courageux pour Dieu",
   "description": "Six nouvelles histoires vraies de foi, racontées simplement pour les jeunes lecteurs : un homme qui enterra sa propre famille sur une île lointaine et resta pour y creuser un puits qui gagna l’île à Dieu ; une jeune Galloise qui marcha pieds nus à travers les collines pour avoir une Bible ; un esclave affranchi qui porta l’Évangile en Jamaïque avant même que Carey ne prenne la mer ; un célèbre joueur de cricket qui donna une fortune pour les forêts d’Afrique ; une artiste qui échangea la gloire contre le désert ; et une médecin qui ouvrit les portes de l’hôpital aux femmes de l’Inde. Le quatrième livre de Courageux pour Dieu.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Courageux pour Dieu : Livre quatre ?",
+    "answer": "C’est le quatrième livre de Courageux pour Dieu, des histoires vraies de foi racontées simplement pour les jeunes lecteurs. Ses six histoires parlent de John Paton, Mary Jones, George Liele, C. T. Studd, Lilias Trotter et Ida Scudder, des gens qui ont renoncé au confort, à la sécurité ou à la gloire pour suivre Dieu."
+   },
+   {
+    "question": "Comment un puits a-t-il gagné une île à Dieu ?",
+    "answer": "John Paton grandit dans une famille écossaise pauvre et priante et partit en 1858 pour les Nouvelles-Hébrides, où l’on tuait parfois les étrangers. Après un grand deuil, il s’installa sur l’île d’Aniwa et creusa pour trouver de l’eau douce, ce que les habitants croyaient impossible. Quand l’eau jaillit du sol, ils commencèrent à dire que, s’il avait raison au sujet de l’eau cachée, il avait peut-être raison aussi au sujet du Dieu caché."
+   },
+   {
+    "question": "Pourquoi Mary Jones a-t-elle marché pour une Bible ?",
+    "answer": "Mary Jones était une jeune Galloise qui économisa ses pièces pendant des années pour acheter sa propre Bible. Le seul homme qui vendait des Bibles en gallois, le pasteur Thomas Charles, vivait à Bala, à quarante kilomètres de l’autre côté des collines. Elle s’y rendit à pied, souvent pieds nus pour épargner ses chaussures. Bien que toutes les Bibles fussent promises, M. Charles fut si ému par son voyage qu’il lui en donna une."
+   },
+   {
+    "question": "Qui était George Liele ?",
+    "answer": "George Liele naquit esclave en Amérique et commença à prêcher alors qu’il était encore asservi. Son maître chrétien l’affranchit pour qu’il puisse prêcher. Plus tard, pour garder sa liberté, il travailla pour payer une traversée et partit pour la Jamaïque, où il prêcha aux esclaves des plantations de canne à sucre. Il le fit des années avant le départ de William Carey pour l’Inde, ce qui fait de lui l’un des tout premiers missionnaires partis d’Amérique."
+   },
+   {
+    "question": "Qu’est-ce que C. T. Studd a donné ?",
+    "answer": "C. T. Studd était un célèbre joueur de cricket anglais issu d’une famille riche. Il rejoignit le groupe de jeunes hommes appelés les « Sept de Cambridge », partis comme missionnaires en Chine, et quand il hérita de sa grande fortune, il la donna. Des années plus tard, alors qu’on le disait bien trop vieux et malade, il partit dans les forêts du Congo pour prêcher là où personne d’autre ne voulait aller."
+   },
+   {
+    "question": "Quelles sont les histoires de Lilias Trotter et d’Ida Scudder ?",
+    "answer": "Lilias Trotter était une artiste douée à qui le célèbre professeur d’art John Ruskin avait dit qu’elle pourrait devenir l’une des grandes peintres de son temps, mais elle choisit Dieu et partit en Algérie vivre parmi des gens qui entendaient rarement parler de Jésus. Ida Scudder s’était enfuie d’Inde dans sa jeunesse, mais trois coups frappés une nuit, par trois hommes dont les femmes étaient en danger en couches et ne pouvaient, selon la coutume, être vues par un médecin homme, la ramenèrent : elle devint médecin et ouvrit les portes de l’hôpital aux femmes de l’Inde."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

@@ -7,6 +7,40 @@
   "title": "Il tient mes lendemains",
   "subtitle": "Une étude sur la foi",
   "description": "Ce livre sonde le vrai sens de la foi : il redresse des idées reçues et explore les définitions et distinctions bibliques — « l'œuvre de la foi » et « la marche par la foi ». À travers des exemples bibliques et un examen des différents types de foi — la foi qui sauve, le fruit de la foi et le don de la foi — il éclaire la manière dont la foi agit dans la vie du croyant. Sommaire : Controverse — Trois sortes de foi — Marcher par la foi — Entendre la voix de Dieu — Hébreux 11 — Caïn et Abel — Énoch — Noé — Abraham — Sara — La confession de la foi — Abraham mis à l'épreuve — Isaac et Jacob — Joseph — Moïse — Rahab — Que dirai-je encore ?",
+  "qa": [
+   {
+    "question": "De quoi parle Il tient mes lendemains ?",
+    "answer": "C’est une étude de la foi par Gareth Evans, qui explore le vrai sens de la foi et répond aux idées fausses courantes à son sujet. En parcourant l’Écriture, et surtout Hébreux 11, il examine différentes sortes de foi, comme la foi qui sauve, le fruit de la foi et le don de la foi, ainsi que les distinctions bibliques entre « l’œuvre de la foi » et « la marche de la foi », pour montrer comment la foi agit réellement dans la vie du croyant."
+   },
+   {
+    "question": "Qui est Gareth Evans ?",
+    "answer": "Gareth Evans est un enseignant biblique et prédicateur dont le ministère a compris l’enseignement, l’œuvre missionnaire et des interventions lors de conférences pendant de nombreuses années. Il tient mes lendemains reflète son approche pratique et centrée sur l’Écriture, appliquée ici à l’un des thèmes centraux de la vie chrétienne : la foi."
+   },
+   {
+    "question": "Quelles idées fausses sur la foi le livre aborde-t-il ?",
+    "answer": "Il s’attaque aux malentendus courants sur ce qu’est la foi, en distinguant la foi biblique d’un vague optimisme ou d’une simple croyance. En examinant les définitions et les distinctions de l’Écriture elle-même, comme la différence entre « l’œuvre de la foi » et « la marche de la foi », ou entre la foi qui sauve et d’autres sortes de foi, le livre veut dissiper la confusion et montrer ce que signifie vraiment la foi."
+   },
+   {
+    "question": "Quelles sortes de foi le livre distingue-t-il ?",
+    "answer": "Il en examine plusieurs, dont la foi qui sauve (par laquelle une personne est justifiée), le fruit de la foi (produit par l’Esprit) et le don de la foi. En les distinguant, Evans aide les lecteurs à voir que l’Écriture parle de la foi en plus d’un sens, et que comprendre ces différences éclaire la manière dont la foi agit dans la vie du croyant."
+   },
+   {
+    "question": "Pourquoi le livre accorde-t-il tant de place à Hébreux 11 ?",
+    "answer": "Parce qu’Hébreux 11 est la grande galerie biblique de la foi : il la définit et l’illustre par des figures comme Abel, Énoch, Noé, Abraham, Sara, Moïse et Rahab. Evans parcourt ces exemples pour montrer la foi en action à travers l’Écriture, en tirant de chaque vie une leçon sur la manière dont une foi authentique fait confiance à Dieu et lui obéit."
+   },
+   {
+    "question": "Quelle différence entre « l’œuvre de la foi » et « la marche de la foi » ?",
+    "answer": "Ce sont deux des distinctions que le livre tire de l’Écriture. En gros, « l’œuvre de la foi » concerne ce que la foi fait et produit, tandis que « la marche de la foi » concerne la vie continue de confiance et d’obéissance par laquelle le croyant vit. Evans les distingue pour aider les lecteurs à comprendre la foi à la fois comme une puissance active et comme une manière de vivre au quotidien."
+   },
+   {
+    "question": "À qui s’adresse ce livre ?",
+    "answer": "À tout chrétien qui veut mieux comprendre la foi, surtout ceux que des idées fausses embrouillent ou qui veulent dépasser une conception superficielle. Enraciné dans l’Écriture et riche en exemples bibliques, il convient aux croyants ordinaires qui cherchent à saisir comment la foi fonctionne réellement et à en vivre avec plus d’assurance."
+   },
+   {
+    "question": "Par où commencer la lecture ?",
+    "answer": "Par le début, en suivant le mouvement du livre, du sens et des sortes de foi jusqu’aux exemples d’Hébreux 11. Comme il bâtit son enseignement des définitions vers la galerie biblique de la foi, il gagne à être lu dans l’ordre, avec les passages de l’Écriture ouverts à côté."
+   }
+  ],
   "hook": "Ce qu’est vraiment la foi, et ce que Noé, Abraham et Rahab nous apprennent sur confier demain à Dieu.",
   "author": [
    "gareth-evans"

@@ -12,7 +12,32 @@
   "cover_title": "",
   "description": "Dix-huit messages du plombier de Bradford devenu évangéliste, imprimés en 1924 tels qu’il les a prêchés — messages en langues et interprétations compris. Le thème unique de Wigglesworth est la foi qui prend Dieu au mot — « Tout est possible si vous voulez croire » — et il le développe à travers le nom de Jésus, la guérison, la justice et la vie dans l’Esprit, puis à travers la liste des dons de l’Esprit que donne Paul en 1 Corinthiens 12, un don après l’autre. Simple, direct et plein de récits tirés de ses réunions à Belfast, en Nouvelle-Zélande, en Australie et en Scandinavie, le livre se termine par un appel à demander, et à croire.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Une foi toujours grandissante ?",
+    "answer": "C’est un recueil de dix-huit messages de Smith Wigglesworth, l’évangéliste anglais de Bradford qui avait été plombier avant son ministère. Publiés en 1924, les sermons ont été imprimés à peu près tels qu’il les prêchait, y compris des messages en langues avec leur interprétation, et ils sont remplis de récits de ses réunions en Grande-Bretagne et dans le monde."
+   },
+   {
+    "question": "Quel est le message principal du livre ?",
+    "answer": "Le grand thème unique de Wigglesworth est une foi qui prend Dieu au mot. Il commence par Marc 11.23-24 sur la foi qui déplace les montagnes, et revient sans cesse à la conviction que, si seulement vous croyez, tout est possible. La foi, dit-il, peut changer n’importe qui, si lié soit-il, car une seule parole de Dieu suffit."
+   },
+   {
+    "question": "Qu’enseigne Wigglesworth sur la guérison ?",
+    "answer": "Plusieurs messages traitent de la guérison, dont « Je suis l’Éternel qui te guérit » et « Il a pris nos infirmités ». Wigglesworth enseigne que Jésus est le même hier, aujourd’hui et éternellement, et qu’il sauve et guérit encore comme dans les Évangiles. Il raconte beaucoup d’histoires de personnes guéries quand il priait, et exhorte les malades à croire Dieu."
+   },
+   {
+    "question": "Qu’enseigne le livre sur le Saint-Esprit ?",
+    "answer": "Wigglesworth décrit ce que signifie être rempli du Saint-Esprit et soutient que le signe biblique du baptême de l’Esprit est le parler en langues, comme au jour de la Pentecôte. Il exhorte les croyants à rechercher une vie dans l’Esprit, remplie de la puissance de Dieu pour une vie sainte et pour le service."
+   },
+   {
+    "question": "Comment Wigglesworth traite-t-il les dons de l’Esprit ?",
+    "answer": "La seconde moitié du livre parcourt la liste des dons spirituels de Paul en 1 Corinthiens 12, un don à la fois : la parole de connaissance et la foi, les dons de guérisons et de miracles, la prophétie, le discernement des esprits et les langues. Il les traite comme des dons présents pour l’Église, à désirer et à exercer dans l’amour."
+   },
+   {
+    "question": "Pourquoi la prédication de Wigglesworth est-elle si particulière ?",
+    "answer": "Son style est simple, direct et pressant : la parole d’un ouvrier plutôt que d’un savant. Il parle d’un Dieu merveilleux dont la grâce et la puissance sont sans limites, et met en garde contre le fait de mesurer Dieu aux limites de notre incrédulité. Ses messages sont moins des raisonnements que des appels à faire confiance à Dieu maintenant, ce qui explique qu’ils restent très lus dans les milieux pentecôtistes."
+   }
+  ],
   "publication_year": 1924,
   "source_type": "ai_translation",
   "source_url": "https://archive.org/details/everincreasingfa00wigg_0",
