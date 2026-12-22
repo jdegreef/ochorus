@@ -9,10 +9,12 @@ and an address can't be forged on a completed TCP connection. So a request is a
 that engine's published ranges.
 
 The ranges ship as a snapshot (``crawler_ranges.json``, written by
-``scripts/refresh_crawler_ranges.py``) and the running API refreshes the Google
-and Bing lists from the source once a day in a background thread, so a new
-Googlebot range is known within a day without a deploy. A failed refresh keeps
-what it had. Tests and DEBUG never fetch (``CRAWLER_RANGES_REFRESH``).
+``scripts/refresh_crawler_ranges.py``) and the running API refreshes all three
+lists from the source in a background thread: once when an instance first
+needs them, then daily. The refreshed copy is kept in a file in the temp dir,
+because gunicorn recycles its worker every ~500 requests and a per-process
+"once a day" would otherwise never come round. A failed refresh keeps what it
+had. Tests and DEBUG never fetch (``CRAWLER_RANGES_REFRESH``).
 
 The address is the other half. api.ochorus.com sits behind Cloudflare, so the
 hop Render sees — the X-Forwarded-For entry ``NUM_PROXIES`` points at — is a
@@ -28,7 +30,9 @@ from __future__ import annotations
 import ipaddress
 import json
 import logging
+import os
 import pathlib
+import tempfile
 import threading
 import time
 import urllib.request
@@ -39,6 +43,8 @@ from django.conf import settings
 logger = logging.getLogger("ochorus.traffic")
 
 SNAPSHOT = pathlib.Path(__file__).with_name("crawler_ranges.json")
+# The last refresh, shared by every worker this instance starts.
+FRESH = pathlib.Path(tempfile.gettempdir()) / "ochorus-crawler-ranges.json"
 REFRESH_SECONDS = 24 * 3600
 
 # Google's lists moved once already (…/search/apis/ipranges/ now 301s here).
@@ -92,40 +98,58 @@ def _networks(prefixes: list[str]) -> tuple[Network, ...]:
 
 class _Ranges:
     def __init__(self) -> None:
-        data = json.loads(SNAPSHOT.read_text())
         self.lock = threading.Lock()
+        self.refreshing = False
+        self.refreshed = 0.0  # wall clock of the lists held; 0 = the snapshot
+        self._use(json.loads(SNAPSHOT.read_text()))
+        if settings.CRAWLER_RANGES_REFRESH:
+            try:
+                self._use(json.loads(FRESH.read_text()))
+                self.refreshed = FRESH.stat().st_mtime
+            except (OSError, ValueError, KeyError):
+                pass  # none yet: the first check fetches
+
+    def _use(self, data: dict) -> None:
         self.cloudflare = _networks(data["cloudflare"])
         self.providers = {p: _networks(data[p]) for p in SOURCES}
-        self.refreshed = time.monotonic()
-        self.refreshing = False
+        _in_provider.cache_clear()
 
     def maybe_refresh(self) -> None:
         if not settings.CRAWLER_RANGES_REFRESH:
             return
         with self.lock:
-            if self.refreshing or time.monotonic() - self.refreshed < REFRESH_SECONDS:
+            if self.refreshing or time.time() - self.refreshed < REFRESH_SECONDS:
                 return
             self.refreshing = True
         threading.Thread(target=self._refresh, daemon=True).start()
 
     def _refresh(self) -> None:
         try:
-            for provider in SOURCES:
-                try:
-                    nets = _networks(fetch_provider(provider))
-                except Exception:  # noqa: BLE001 — keep the last good list
-                    logger.warning("crawler ranges: %s refresh failed", provider)
-                    continue
-                if nets:
-                    self.providers[provider] = nets
-            _in_provider.cache_clear()
+            data = {p: fetch_provider(p) for p in SOURCES}
+            data["cloudflare"] = fetch_cloudflare()
+            if not all(data.values()):
+                raise ValueError("an empty list")
+            self._use(data)
+            tmp = FRESH.with_suffix(f".{os.getpid()}.tmp")
+            tmp.write_text(json.dumps(data))
+            tmp.replace(FRESH)
+        except Exception:  # noqa: BLE001 — keep the last good lists
+            logger.warning("crawler ranges: refresh failed", exc_info=True)
         finally:
             with self.lock:
-                self.refreshed = time.monotonic()
+                self.refreshed = time.time()
                 self.refreshing = False
 
 
-_ranges = _Ranges()
+_ranges_instance: _Ranges | None = None
+
+
+def _ranges() -> _Ranges:
+    """The process's lists, loaded on first use (settings must be ready)."""
+    global _ranges_instance
+    if _ranges_instance is None:
+        _ranges_instance = _Ranges()
+    return _ranges_instance
 
 
 def _ip(address: str):
@@ -136,14 +160,16 @@ def _ip(address: str):
 
 
 def is_cloudflare(address: str) -> bool:
+    ranges = _ranges()
+    ranges.maybe_refresh()
     ip = _ip(address)
-    return ip is not None and any(ip in n for n in _ranges.cloudflare)
+    return ip is not None and any(ip in n for n in ranges.cloudflare)
 
 
 @lru_cache(maxsize=4096)
 def _in_provider(provider: str, address: str) -> bool:
     ip = _ip(address)
-    return ip is not None and any(ip in n for n in _ranges.providers[provider])
+    return ip is not None and any(ip in n for n in _ranges().providers[provider])
 
 
 def is_verified(family: str, address: str) -> bool:
@@ -151,5 +177,5 @@ def is_verified(family: str, address: str) -> bool:
     provider = PROVIDER_OF_FAMILY.get(family)
     if provider is None:
         return False
-    _ranges.maybe_refresh()
+    _ranges().maybe_refresh()
     return _in_provider(provider, address)

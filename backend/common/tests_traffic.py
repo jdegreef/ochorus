@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import pathlib
+import tempfile
 from unittest import mock
 
 from django.test import RequestFactory, SimpleTestCase, override_settings
@@ -168,6 +170,25 @@ class SnapshotTests(SimpleTestCase):
         self.assertTrue(crawlers.is_cloudflare(CLOUDFLARE_EDGE))
         self.assertFalse(crawlers.is_cloudflare("not an address"))
 
+    def test_a_refresh_is_shared_with_the_workers_started_after_it(self):
+        lists = {"google": ["192.0.2.0/24"], "bing": ["198.51.100.0/24"]}
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            mock.patch.object(crawlers, "FRESH", pathlib.Path(tmp) / "fresh.json"),
+            mock.patch.object(crawlers, "fetch_provider", lists.__getitem__),
+            mock.patch.object(crawlers, "fetch_cloudflare", lambda: ["203.0.113.0/24"]),
+            override_settings(CRAWLER_RANGES_REFRESH=True),
+        ):
+            first = crawlers._Ranges()
+            self.assertEqual(first.refreshed, 0.0)  # nothing fresh: due now
+            first._refresh()
+            later = crawlers._Ranges()  # a recycled worker
+            self.assertGreater(later.refreshed, 0.0)
+            self.assertEqual(
+                [str(n) for n in later.providers["google"]], lists["google"]
+            )
+            self.assertEqual([str(n) for n in later.cloudflare], ["203.0.113.0/24"])
+
     def test_tests_never_fetch(self):
         with mock.patch.object(crawlers, "_get") as get:
             crawlers.is_verified("googlebot", "8.8.8.8")
@@ -209,6 +230,10 @@ class LaneTests(SimpleTestCase):
             res = self.get("node", **{"x-ochorus-key": KEY})
         self.assertNotEqual(res.status_code, 503)
         self.assertNotEqual(self.get("", path="/api/health/").status_code, 503)
+        # The build's prerender (no key yet in production) and the uptime probe.
+        res = self.get("node", origin=traffic.PRERENDER_ORIGIN)
+        self.assertNotEqual(res.status_code, 503)
+        self.assertNotEqual(self.get("ochorus-uptime/1.0").status_code, 503)
 
     def test_a_slot_is_given_back_when_the_request_ends(self):
         self.assertNotEqual(self.get("python-requests/2.32").status_code, 503)

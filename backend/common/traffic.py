@@ -251,6 +251,20 @@ def _cappable(request, family: str) -> bool:
     return family not in UNCAPPED_FAMILIES and _limitable(request)
 
 
+# Our own non-browser callers, which the lane must never shed: the build's
+# prerender (SvelteKit fetches with this Origin, ~8 requests a second in
+# parallel, and sends no key until OCHORUS_API_KEY is set on ochorus-web) and
+# the uptime probe. Both can be imitated; the lane only has to hold back the
+# bulk traffic that doesn't pretend, and the key replaces the Origin test once set.
+PRERENDER_ORIGIN = "http://sveltekit-prerender"
+
+
+def _own_caller(request) -> bool:
+    return request.headers.get("Origin") == PRERENDER_ORIGIN or request.headers.get(
+        "User-Agent", ""
+    ).startswith("ochorus-uptime/")
+
+
 class TrafficMiddleware:
     """See the module docstring. Sits right after CorsMiddleware, so a 429
     carries the CORS headers a browser needs to read it."""
@@ -290,7 +304,12 @@ class TrafficMiddleware:
                     return res
 
         slots = settings.CRAWLER_LANE_BULK_SLOTS
-        if not slots or family in PRIORITY_FAMILIES or not _limitable(request):
+        if (
+            not slots
+            or family in PRIORITY_FAMILIES
+            or not _limitable(request)
+            or _own_caller(request)
+        ):
             return self.get_response(request)
         if not _lane.enter(slots):
             if _lane.should_log(family, now):
