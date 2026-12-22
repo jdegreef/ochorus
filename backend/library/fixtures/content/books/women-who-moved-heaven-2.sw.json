@@ -10,6 +10,40 @@
   "title": "Wanawake Waliozitikisa Mbingu",
   "subtitle": "Juzuu la 3: Wanawake kumi hodari wa Kikristo wa maombi",
   "description": "Je, umewahi kujiuliza jinsi wanawake walivyobadilisha mkondo wa historia kutoka vyumba vya faragha na madawati yaliyolowana kwa machozi? Kitabu hiki kinafunua siri yao: nguvu ya maombi ya kudumu. Kuanzia maombezi ya Monika ya miaka kumi na saba hadi imani ya Corrie ten Boom katika kambi ya mateso, gundua jinsi mashujaa hawa walivyoishika mbingu wazi.",
+  "qa": [
+   {
+    "question": "Kitabu Wanawake Waliozitikisa Mbingu kinahusu nini?",
+    "answer": "Kinaonyesha jinsi wanawake walivyobadilisha mwenendo wa historia kutoka vyumba vya kimya na viti vilivyolowa machozi, kwa nguvu ya maombi ya kudumu. Kuanzia maombezi ya Monika ya miaka kumi na saba kwa ajili ya mwanawe Augustino hadi imani ya Corrie ten Boom katika kambi ya mateso, kitabu kinakusanya maisha ya wanawake ambao maombi yao yaliiweka mbingu wazi, na kinamwita msomaji kwa maombezi yale yale ya siri yanayobadilisha ulimwengu."
+   },
+   {
+    "question": "Ujumbe mkuu wa kitabu ni upi?",
+    "answer": "Kwamba wanawake wameunda historia si kutoka kwenye viti vya enzi au majukwaa, bali kutoka mahali pa siri pa maombi: kwamba maombezi ya kudumu na ya imani ni nguvu halisi iliyobadilisha maisha na mataifa. Kitabu kinawaonyesha wanawake hawa kama ushahidi kwamba hakuna aliyefichika au wa kawaida kiasi cha kushindwa kuusogeza mkono wa Mungu kwa maombi."
+   },
+   {
+    "question": "Monika ana nafasi gani katika kitabu?",
+    "answer": "Ni mmoja wa mifano yake mikuu ya maombi ya kudumu. Monika aliomba kwa miaka kumi na saba kwa ajili ya kuokoka kwa mwanawe aliyepotoka kabla hajawa Augustino wa Hippo, mmoja wa walimu wakuu wa kanisa. Kitabu kinatumia maombezi yake marefu ya machozi kama kielelezo cha kudumu kunakokataa kukata tamaa juu ya nafsi, na hatimaye kunajibiwa."
+   },
+   {
+    "question": "Corrie ten Boom ana nafasi gani?",
+    "answer": "Ni shahidi wa imani na maombi katika hali za giza kuu. Baada ya kuwaficha Wayahudi kutoka kwa Wanazi, ten Boom alinusurika katika kambi ya mateso ambako dada yake alifariki, na akatoka humo kuhubiri msamaha na uaminifu wa Mungu duniani kote. Kitabu kinaonyesha maombi yake na tumaini lake katikati ya mateso kama ushahidi kwamba maombezi na imani husimama imara hata katika kambi ya kifo."
+   },
+   {
+    "question": "Kitabu kimeandikwa kwa ajili ya nani?",
+    "answer": "Kwa Mkristo yeyote, na hasa mwanamke yeyote, anayejisikia amefichika au hana nguvu na anajiuliza kama maombi yake yana maana. Kwa kuwaonyesha wanawake waliobadilisha historia kutoka mahali pa kimya na pasipojulikana, kitabu kinamhakikishia msomaji kwamba maombi ya kudumu ni kazi halisi na yenye nguvu, iliyo wazi kwa yeyote aliye tayari kuiweka mbingu wazi kwa maombezi."
+   },
+   {
+    "question": "Kitabu kinasema siri ya wanawake hawa ilikuwa nini?",
+    "answer": "Nguvu ya maombi ya kudumu. Kutoka vyumba vya kimya na viti vilivyolowa machozi, bila mamlaka ya hadharani, wanawake hawa waliomba na hawakukata tamaa, na kupitia maombezi hayo waliunda mwenendo wa matukio. Somo ambalo kitabu kinalirudia ni kwamba nguvu yao haikuwa katika vyeo vyao, bali katika maombi yaliyokataa kuachilia."
+   },
+   {
+    "question": "Kina uhusiano gani na Wanaume Waliozitikisa Mbingu?",
+    "answer": "Ni kitabu kinachoandamana nacho, kinachotumia imani ile ile kwa maisha ya wanawake. Wakati Wanaume Waliozitikisa Mbingu kinawakusanya wanaume wa maombi, kitabu hiki kinawakusanya wanawake wa maombi, Monika, Corrie ten Boom na wengine, na kwa pamoja vinaonyesha kwamba Mungu huunda historia kupitia maombezi ya siri ya watu wanyenyekevu, wanawake kama wanaume."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni, au kwenye maisha yanayokuvutia zaidi, kwa kuwa kila moja linajitegemea; lakini kitabu kimekusudiwa kuijenga imani hadi kuwa mwito wa kuomba. Ikisomwa kwa maombi, mifano ya Monika, Corrie ten Boom na wengine inakusudiwa kumpeleka msomaji, hata kama amefichika kiasi gani, mahali pa siri pa maombezi yanayobadilisha ulimwengu."
+   }
+  ],
   "hook": "Kuanzia mama aliyeomba kwa miaka kumi na saba hadi Corrie ten Boom katika kambi ya mateso.",
   "about_html": "",
   "publication_year": null,

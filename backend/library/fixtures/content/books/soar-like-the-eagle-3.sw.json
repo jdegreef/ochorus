@@ -10,6 +10,40 @@
   "title": "Kupaa Kama Tai",
   "subtitle": "Kuifikia Hatima Yako ndani ya Kristo",
   "description": "Kitabu hiki hufunua vizuizi vinavyowazuia waamini kufikia uwezo wao wa kiroho. Chunguza sababu zinazowafanya wengi kujikwaa, jifunze hatua sita za kutimiza kusudi lako ndani ya Kristo, na ukumbatie maisha tele, ukipaa juu ya pepo za Roho. Yaliyomo: Kupaa Juu Sana—Karama za Upendo—Kuifanya kwa Njia ya Mungu—Kuifikia Hatima Yako—Maono—Mzigo—Karama—Huduma—Upako—Kupaa—Jinsi ya Kuwaachilia Watu Wako—Kuachiliwa.",
+  "qa": [
+   {
+    "question": "Kitabu Kupaa Kama Tai kinahusu nini?",
+    "answer": "Ni kitabu cha Gareth Evans kuhusu kufikia uwezo wako wa kiroho ndani ya Kristo. Kinachunguza vikwazo vinavyowazuia waumini kupanda hadi kile ambacho Mungu anakusudia, kinaeleza kwa nini wengi hulegea, na kinaonyesha hatua za kutimiza hatima yako ndani ya Kristo, kikiwaita wasomaji kwenye uzima tele, unaoonyeshwa kama kupaa juu ya pepo za Roho kama tai."
+   },
+   {
+    "question": "Gareth Evans ni nani?",
+    "answer": "Gareth Evans ni mwalimu wa Biblia na mhubiri ambaye huduma yake imejumuisha kufundisha, kazi ya umisionari na kuhutubia mikutano kwa miaka mingi. Kupaa Kama Tai kinaonyesha mtindo wake wa vitendo unaojikita katika Maandiko, ukitumiwa hapa kwa mada ya muumini anayepanda hadi maisha kamili na mwito ambao Mungu anao kwa ajili yake."
+   },
+   {
+    "question": "Picha ya tai inawakilisha nini?",
+    "answer": "Inamwakilisha muumini anayeinuka juu ya kile kinachomshikilia chini ili aishi katika uhuru na kimo cha maisha yaliyotiwa nguvu na Roho, kama tai anavyopanda juu kwa upepo. Ikichukua picha ya Kibiblia ya kupanda juu kwa mbawa kama tai, kitabu kinaitumia kwa uzima tele ambao Mungu anakusudia, unaoinuka juu ya vikwazo vinavyowafanya Wakristo wengi kubaki chini."
+   },
+   {
+    "question": "Kitabu kinataja vikwazo gani vya ukuaji wa kiroho?",
+    "answer": "Kinachunguza sababu zinazowafanya waumini wengi kulegea na kushindwa kufikia uwezo wao wa kiroho: vikwazo, viwe vya ndani au vya mazingira, vinavyowazuia wasiingie katika uzima tele. Kwa kuvitaja, kitabu kinawasaidia wasomaji kutambua kinachowarudisha nyuma kabla ya kuwaonyesha hatua zinazoelekea juu."
+   },
+   {
+    "question": "Kinatoa hatua gani za kutimiza hatima ya mtu?",
+    "answer": "Kitabu kinaonyesha njia ya kuelekea hatima ya mtu ndani ya Kristo, kikipitia mada kama maono, mzigo, karama, huduma, upako, na kuachiliwa na kuwaachilia wengine. Kwa pamoja, haya ni mwongozo wa vitendo wa Evans kwa muumini anayetoka katika hali ya kuzuiliwa hadi kupanda kwenye mwito na uzima tele ambao Mungu anakusudia."
+   },
+   {
+    "question": "Kitabu kinamaanisha nini kwa «uzima tele»?",
+    "answer": "Kinategemea ahadi ya Yesu ya uzima, na uzima tele: maisha ya Kikristo yaliyojaa na yanayostawi, si yaliyodumaa au kushindwa. Kitabu kinawaita wasomaji kuushika wingi huo, wakiinuka juu ya mambo yanayowazuia Wakristo wengi kustawi, na kuishi badala yake katika uhuru, kusudi na nguvu ya Roho."
+   },
+   {
+    "question": "Kitabu hiki ni kwa ajili ya nani?",
+    "answer": "Kwa waumini wanaohisi kwamba hawaishi kulingana na uwezo wao wa kiroho na wanataka kupanda juu zaidi katika kutembea kwao na Mungu. Kinazungumza hasa na wale wanaojisikia wamekwama au wamezuiliwa, kikiwapa uchunguzi wa kile kinachowashikilia na hatua za vitendo kuelekea maono, huduma na uzima tele."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni, ukikiacha kitabu kwanza kivitaje vikwazo vinavyowashikilia waumini chini kabla ya kuonyesha hatua za kupanda juu kupitia maono, karama, huduma na kuachiliwa. Kwa kuwa kinasonga kutoka vikwazo hadi njia ya kusonga mbele, kinafaa zaidi kusomwa kwa mpangilio wake na kutumiwa kwa uaminifu katika maisha yako mwenyewe."
+   }
+  ],
   "hook": "Kwa nini waumini wengi hukwama, na hatua sita kuelekea maisha ambayo Mungu alikuumbia.",
   "about_html": "",
   "publication_year": null,

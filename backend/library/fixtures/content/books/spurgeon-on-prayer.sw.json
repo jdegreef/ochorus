@@ -10,6 +10,40 @@
   "title": "Nguvu Kuu katika Maombi",
   "subtitle": "Mahubiri Kumi na Mawili juu ya Maombi",
   "description": "Hakuna somo lililowasha moto wa Charles Spurgeon kuliko maombi. Haya hapa ni mahubiri kumi na mawili miongoni mwa yaliyo bora zaidi juu ya somo hilo, yaliyokusanywa katika juzuu moja — kuanzia ujasiri wa “Kiti cha Enzi cha Neema” na hoja takatifu ya “Utaratibu na Hoja katika Maombi” hadi faraja ya upole ya “Maombi, Dawa ya Masumbufu.” Shule ya maombi kutoka kwa Mkuu wa Wahubiri.",
+  "qa": [
+   {
+    "question": "Kitabu Nguvu Kuu katika Maombi kinahusu nini?",
+    "answer": "Ni mkusanyiko wa hotuba kumi na mbili bora za Charles Spurgeon kuhusu maombi, zilizokusanywa katika kitabu kimoja. Hakuna somo lililowasha moto wa Spurgeon kuliko maombi, na hotuba hizi, kuanzia ujasiri wa «Kiti cha Enzi cha Neema» hadi hoja takatifu ya «Mpangilio na Hoja katika Maombi», zinawahimiza waumini kuomba kwa ujasiri, bidii na imani kwa Mungu anayesikia."
+   },
+   {
+    "question": "Charles Spurgeon alikuwa nani?",
+    "answer": "Charles Haddon Spurgeon alikuwa mhubiri maarufu zaidi wa Uingereza wa karne ya kumi na tisa, «mkuu wa wahubiri», aliyehutubia maelfu ya watu kila wiki huko London. Yeye mwenyewe alikuwa mtu wa maombi mengi, aliyehusisha nguvu ya huduma yake na maombi ya watu wa kanisa lake, na maombi yalikuwa kati ya mada alizozihubiri kwa nguvu zaidi."
+   },
+   {
+    "question": "Mkusanyiko una hotuba za aina gani?",
+    "answer": "Hotuba kumi na mbili za Spurgeon kuhusu maombi, kila moja ikigusia upande tofauti: kukikaribia kiti cha enzi cha neema kwa ujasiri, kumkumbusha Mungu ahadi zake mwenyewe, kudumu katika maombi, kuomba katika Roho na mengine. Kwa pamoja hazifanyi kitabu cha nadharia, bali mfululizo wa maombi hai na ya bidii, kila moja likimsukuma msomaji kuelekea neema fulani ya maombi."
+   },
+   {
+    "question": "«Kiti cha Enzi cha Neema» kinahusu nini?",
+    "answer": "Ni mojawapo ya hotuba za Spurgeon zinazopendwa zaidi kuhusu maombi, inayotafakari ajabu ya kwamba wenye dhambi wanaweza kukikaribia kiti cha enzi cha Mungu kwa ujasiri, kiti cha neema na si cha hukumu, kupitia Yesu Kristo. Spurgeon anafunua faraja ambayo jambo hili linaleta katika maombi: Mungu tunayemkaribia anatawala kwa neema, yuko tayari kupokea na kutoa, ili tuje kwa ujasiri na matarajio."
+   },
+   {
+    "question": "Spurgeon anamaanisha nini kwa «hoja katika maombi»?",
+    "answer": "Anamaanisha ujasiri mtakatifu wa kuleta sababu mbele za Mungu: kushika tabia yake, ahadi zake na rehema zake za zamani, na kumkumbusha hizo kama msingi wa jibu tunalolitafuta. Spurgeon anapendekeza «kupanga hoja zetu» mbele za Mungu si kama kukosa heshima, bali kama bidii ya imani, na hotuba yake kuhusu jambo hili inawafundisha waumini kuomba kwa hoja, kama watakatifu wa Maandiko walivyofanya."
+   },
+   {
+    "question": "Hotuba hizi zina sauti gani kuhusu maombi?",
+    "answer": "Ya ujasiri, ya upole na ya kutia moyo. Spurgeon analenga kupanua ujasiri na matarajio ya muumini katika maombi, akiondoa woga na kutoamini na kumhimiza kuomba mambo makubwa kwa Mungu mkuu. Hata anapochunguza moyo, kusudi lake ni kumpeleka msikilizaji kwenye kiti cha enzi cha neema akiwa na ujasiri na imani mpya."
+   },
+   {
+    "question": "Nani anapaswa kusoma kitabu hiki?",
+    "answer": "Mkristo yeyote anayetaka kuchochewa kuomba, na kuomba kwa imani na ujasiri zaidi. Wahubiri na waumini wa kawaida kwa pamoja wamezithamini hotuba za Spurgeon kuhusu maombi kwa bidii yake na faraja yake ya Kimaandiko, na mkusanyiko huu unakusanya zilizo bora zaidi katika kitabu kimoja kinachojenga imani."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Kwenye hotuba yoyote inayokuvutia, kwa kuwa kila moja imekamilika yenyewe, ingawa «Kiti cha Enzi cha Neema» ni mahali pa kawaida na pa kutia moyo pa kuanzia. Zikisomwa chache kwa wakati na kwa maombi, hotuba hizi zilihubiriwa ili kuisukuma mioyo kuomba, na sehemu ya nguvu hiyo ya asili bado inaonekana kwenye ukurasa."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

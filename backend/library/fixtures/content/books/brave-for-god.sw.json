@@ -10,6 +10,40 @@
   "title": "Jasiri kwa ajili ya Mungu",
   "subtitle": "Sita waliomfuata Yesu hadi katika ulimwengu mpana",
   "description": "Hadithi sita za kweli za imani, zilizosimuliwa kwa urahisi kwa ajili ya wasomaji wachanga: mvulana aliyechukuliwa kwa meli ya watumwa ambaye aliwapa watu wake Biblia katika lugha yao wenyewe; msichana wa kiwandani asiyeogopa chochote; mtu aliyeomba chakula cha asubuhi na kuwalisha mayatima elfu kumi; mjakazi aliyewaongoza watoto mia moja kuvuka milima; na wengineo. Watu wa kawaida waliomwamini Mungu na kufanywa kuwa jasiri — kutoka Afrika na Asia na miisho ya dunia.",
+  "qa": [
+   {
+    "question": "Kitabu Jasiri kwa ajili ya Mungu kinahusu nini?",
+    "answer": "Ni mkusanyiko wa hadithi sita za kweli za imani, zilizosimuliwa kwa urahisi kwa ajili ya wasomaji wachanga. Kila hadithi inamhusu mtu wa kawaida aliyemtumaini Mungu na akafanywa jasiri: mvulana aliyechukuliwa kwenye meli ya watumwa ambaye baadaye aliwapa watu wake Biblia katika lugha yao, mfanyakazi wa kiwanda cha nguo ambaye hakuogopa kitu, mtu aliyeomba kwa ajili ya kifungua kinywa chake na akawalisha yatima elfu kumi, mjakazi aliyewaongoza watoto mia moja kuvuka milima, na wengine, kutoka Afrika, Asia na miisho ya dunia."
+   },
+   {
+    "question": "Kitabu hiki kimeandikwa kwa ajili ya nani?",
+    "answer": "Kwa ajili ya wasomaji wachanga. Hadithi zimesimuliwa kwa njia rahisi na fupi ili watoto waweze kuzifuata, zikitumia maisha halisi ya imani kuonyesha jinsi kumtumaini Mungu kunavyoweza kuonekana. Kimekusudiwa kusomwa kwa watoto au na watoto wenyewe, na kinawapa mashujaa wa kweli wa imani badala ya mashujaa wa kubuni."
+   },
+   {
+    "question": "Je, hadithi za kitabu hiki ni za kweli?",
+    "answer": "Ndiyo, hadithi zote sita ni za kweli, za watu halisi waliomtumaini Mungu na wakafanywa jasiri. Kitabu kinatumia maisha ya wamisionari, watumishi na waumini kutoka pande zote za dunia, na kinaeleza ujasiri na imani yao kwa namna ambayo wasomaji wachanga wanaweza kuielewa na kuvutiwa nayo."
+   },
+   {
+    "question": "Baadhi ya watu walio katika hadithi hizi ni akina nani?",
+    "answer": "Miongoni mwao ni mvulana aliyechukuliwa kwenye meli ya watumwa ambaye alipokuwa mtu mzima aliwapa watu wake Maandiko katika lugha yao, mfanyakazi wa kiwanda asiyeogopa kitu, mtu aliyewalisha yatima elfu kumi kwa maombi yaliyojibiwa, na mjakazi aliyewafikisha watoto mia moja mahali salama kwa kuvuka milima. Ni watu wa kawaida, kutoka nchi nyingi, ambao Mungu aliwafanya jasiri."
+   },
+   {
+    "question": "Somo kuu la kitabu ni lipi?",
+    "answer": "Kwamba Mungu huwachukua watu wa kawaida wanaomtumaini na kuwafanya jasiri. Hadithi zimechaguliwa ili kuwaonyesha watoto kwamba ujasiri katika maisha ya Kikristo hautokani na kuwa wa pekee au kuwa na nguvu peke yako, bali kutokana na kumtumaini Mungu, na kwamba Yeye amewatumia watu wa kila aina, kutoka sehemu nyingi, kufanya mambo makubwa kwa ajili yake."
+   },
+   {
+    "question": "Kwa nini hadithi zinatoka katika nchi nyingi tofauti?",
+    "answer": "Kwa sababu kitabu kinawakusanya mashujaa wake kutoka Afrika, Asia na miisho ya dunia ili kuwaonyesha watoto kwamba imani na ujasiri havifungwi na mahali au taifa moja. Mungu amewafanya jasiri waumini wa kawaida duniani kote, na wingi wa hadithi unawasaidia wasomaji wachanga kuona jinsi Injili ilivyoenea ulimwenguni na Mungu anayefanya kazi kila mahali."
+   },
+   {
+    "question": "Kitabu hiki kinaweza kutumiwaje pamoja na watoto?",
+    "answer": "Kinaweza kusomwa kwa sauti kwa watoto wadogo, hadithi moja kwa wakati, au watoto wakubwa wanaweza kukisoma wenyewe. Hadithi zake fupi na za kweli zinafaa kwa kusoma pamoja kama familia, wakati wa kulala au kufundisha, na zinawapa wazazi na walimu mifano halisi ya imani ya kushiriki, na watoto mashujaa jasiri wa kukumbukwa wa kuwapenda na kuwaiga."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Kwenye hadithi yoyote kati ya zile sita, kwa kuwa kila moja inajitegemea: moja kila usiku, au moja kwa wakati. Kitabu kimetengenezwa ili kuchaguliwa sehemu kwa sehemu, kwa hiyo mtoto au familia inaweza kuanza na maisha yanayowavutia zaidi, na kuziacha hadithi hizi za kweli za watu wa kawaida waliofanywa jasiri ziwapeleke kwenye nyingine."
+   }
+  ],
   "about_html": "",
   "publication_year": null,
   "source_type": "ai_translation",

@@ -10,6 +10,40 @@
   "title": "Utauwa",
   "subtitle": "",
   "description": "Utauwa wa kweli unaonekanaje? Gundua nguvu ibadilishayo ya toba ya kweli, imani hai, maombi ya bidii, upendo mtakatifu, na kujisalimisha kwa Mungu kwa moyo wote. Kabiliana na Ukristo wa uongo, jichunguze moyo wako katika nuru ya Maandiko, na ukumbatie maisha yaliyotiwa alama ya utakatifu, utii, na nguvu za kiroho.",
+  "qa": [
+   {
+    "question": "Kitabu Utauwa cha Catherine Booth kinahusu nini?",
+    "answer": "Ni mwito mkali wa Catherine Booth kwa utauwa halisi unaotoka moyoni: maisha yenye toba ya kweli, imani hai, maombi ya bidii, upendo mtakatifu na kujitoa kabisa kwa Mungu. Kinapinga Ukristo wa jina tu au wa kuigiza, kinamhimiza msomaji kuuchunguza moyo wake kwa nuru ya Maandiko, na kinaeleza utauwa wa ndani unaobadilisha na uliojaa nguvu za kiroho, wala si wa nje na wa kidesturi."
+   },
+   {
+    "question": "Catherine Booth alikuwa nani?",
+    "answer": "Catherine Booth alikuwa, pamoja na mumewe William, mwanzilishi mwenza wa Jeshi la Wokovu na mmoja wa wanawake Wakristo wenye ushawishi mkubwa zaidi wa karne ya kumi na tisa, mhubiri na mwandishi hodari aliyejulikana kama «mama wa Jeshi la Wokovu». Utauwa una shauku ile ile kubwa ya utakatifu iliyounda vuguvugu lote la Jeshi la Wokovu."
+   },
+   {
+    "question": "Booth anamaanisha nini kwa utauwa wa kweli?",
+    "answer": "Si dini ya nje wala maadili yanayoheshimika tu, bali moyo uliobadilishwa kweli na kujitoa kabisa kwa Mungu: wenye toba, imani, maombi na upendo mtakatifu. Booth anasisitiza kwamba utauwa ni wa ndani na halisi, unaoonekana kwa maisha yaliyobadilishwa na nguvu za kiroho, na hamwachi msomaji kuchanganya taratibu za kidini au sifa njema na kitu halisi."
+   },
+   {
+    "question": "«Ukristo wa kuigiza» anaoupinga ni upi?",
+    "answer": "Ni dini yenye sura ya utauwa lakini inayokana nguvu zake: desturi za nje, imani sahihi au heshima katika jamii bila moyo uliotubu kweli na kujitoa. Booth anawaonya wasomaji wasitulie katika kuigiza huko, na anachunguza dhamiri ili kuonyesha tofauti kati ya kumkiri Kristo na kubadilishwa ndani na Yeye."
+   },
+   {
+    "question": "Kitabu kinagusia mada gani?",
+    "answer": "Alama za maisha ya utauwa kama Booth anavyozielewa: toba ya kweli, imani hai, maombi ya bidii, upendo mtakatifu na kujitoa kabisa kwa Mungu. Anazipitia moja moja, akimhimiza msomaji kujichunguza kama mambo hayo yapo kweli ndani yake, na akimwita kuacha dini ya juujuu au ya kidesturi kwa ajili ya maisha ya utakatifu na utii wa kweli."
+   },
+   {
+    "question": "Kitabu kina sauti gani?",
+    "answer": "Ya haraka, ya moja kwa moja na inayochunguza, kwa mtindo wa mhubiri aliyetumia maisha yake kuwasukuma watu kwa Mungu. Booth anaandika ili kuwaamsha waliotulia na kuisukuma nia, si kuifahamisha akili tu, na uwazi na bidii ya majukwaa ya Jeshi la Wokovu vinaonekana katika kila ukurasa anapowaita wasomaji kwa utauwa wa kweli."
+   },
+   {
+    "question": "Kitabu hiki ni kwa ajili ya nani?",
+    "answer": "Kwa Mkristo yeyote anayetaka kujua kama imani yake ni halisi na anayetamani kutembea na Mungu kwa kina zaidi na kwa utakatifu, badala ya dini ya starehe na ya jina tu. Booth anamwandikia anayetafuta utakatifu kwa dhati, na yule anayehofia kwamba Ukristo wake ni desturi zaidi kuliko nguvu, akimwita kwenye toba na kujitoa kwa kweli."
+   },
+   {
+    "question": "Nianzie wapi kusoma?",
+    "answer": "Mwanzoni, ukimwacha Booth aulize swali la utauwa ni nini hasa, kisha ukimfuata katika toba, imani, maombi, upendo na kujitoa. Kitabu kimekusudiwa kumchunguza msomaji na kumleta kwenye uamuzi thabiti wa kuugeuzia moyo wake kwa Mungu, kwa hiyo kinasomwa vizuri zaidi kwa maombi na kwa kutenda, si kama somo tu."
+   }
+  ],
   "publication_year": 1881,
   "source_type": "ai_translation",
   "source_url": "",

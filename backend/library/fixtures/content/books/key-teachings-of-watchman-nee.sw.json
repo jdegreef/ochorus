@@ -11,7 +11,32 @@
   "subtitle": "Mwongozo wa Ochorus kuhusu maisha yake na mafundisho yake",
   "description": "Mwongozo mfupi na mwaminifu wa kiini cha huduma ya Watchman Nee — maisha ya kawaida ya Kikristo kama Kristo akiishi ndani ya mwamini, kazi iliyokamilika ya msalaba, na njia ya washindi. Sura kumi na tisa fupi, kila moja ikimalizika kwa maswali na sala, zilizoandikwa na Ochorus kama mwongozo huru wa huduma ya Nee, zikivitaja vitabu vyake kwa ajili ya msomaji kujifunza zaidi mwenyewe.",
   "about_html": "<p>Huu ni mwongozo kumhusu Watchman Nee, si kitabu chake. Kimeandikwa na Ochorus, nacho kinaeleza katika sura kumi na tisa fupi mafundisho ambayo Nee anakumbukwa nayo hasa — maisha ya kawaida ya Kikristo kama Kristo akiishi ndani ya mwamini, kazi iliyokamilika ya msalaba, kuachiliwa kwa roho kwa njia ya kuvunjwa kwa mtu wa nje, na njia ya washindi.</p><p>Ni muhimu kuwa wazi kuhusu kile kitabu hiki kilicho na kisicho. Ni kazi huru ya ufafanuzi, muhtasari na shukrani. Hakijachapishwa na, hakihusiani na, wala hakijaidhinishwa na shirika lolote linalomiliki haki za maandiko ya Watchman Nee. Maelezo yote ya mafundisho yake ni muhtasari wa mwandishi wa sasa mwenyewe; vitabu vyake na huduma yake ya kunena vinatajwa tu kwa ajili ya msomaji kujifunza zaidi, na wasomaji wanahimizwa kwa moyo wote kuzipata kazi hizo kutoka kwa wachapishaji wake halali. Hakuna maandishi ya Nee mwenyewe yaliyonakiliwa hapa — ni Maandiko tu, na maelezo ya Ochorus kuhusu kile alichofundisha. Kwa Kiingereza mwongozo huu unanukuu Maandiko kutoka Toleo Lililoidhinishwa (King James); toleo hili la Kiswahili linanukuu Maandiko kwa lugha ya mapokeo ya Biblia ya Union ya Kiswahili.</p><p>Nee alifundisha, kwa msisitizo kuliko karibu mtu mwingine yeyote, kwamba hakuna mtumishi wa Mungu anayepaswa kutazamwa. Jibu sahihi kwa huduma yake si kumstaajabia bali kutii — si kumtii yeye, bali kumtii Bwana ambaye alitumia maisha yake yote akijaribu kumweleza.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Mafundisho Makuu ya Watchman Nee ni nini?",
+    "answer": "Ni mwongozo mfupi wa kiini cha huduma ya Watchman Nee, ulioandikwa kama msaidizi huru unaoeleza mafundisho yake kwa maneno yake wenyewe na kutaja vitabu vyake kwa ajili ya kujifunza zaidi. Baada ya sura kuhusu maisha yake, unaeleza maisha ya kawaida ya Kikristo kama Kristo anayeishi ndani ya muumini, damu na msalaba, hatua za kujua, kuhesabu na kujitoa, kuketi, kutembea na kusimama kutoka Waefeso, kuvunjwa kwa mtu wa nje, mwili wa Kristo na washindi."
+   },
+   {
+    "question": "Watchman Nee alikuwa nani?",
+    "answer": "Watchman Nee, aliyezaliwa kwa jina Ni Shu-tsu, alizaliwa tarehe 4 Novemba 1903 huko Swatow, kusini mwa China, katika familia ya Kikristo; mama yake alikuwa ameweka nadhiri ya kumrudishia Mungu mtoto wa kiume. Akiathiriwa na mmisionari Margaret Barber, akawa mhubiri na mwandishi, na makusanyiko ya mahali alikosaidia kuanzisha yakaenea China yote. Alikamatwa na serikali ya Kikomunisti tarehe 10 Aprili 1952, akakaa kifungoni miaka ishirini, na akafariki katika shamba la kazi ngumu huko Anhwei tarehe 30 Mei 1972."
+   },
+   {
+    "question": "Maisha ya kawaida ya Kikristo ni nini?",
+    "answer": "Ni jina la kitabu kinachojulikana zaidi cha Watchman Nee, kilichotokana na hotuba alizotoa Ulaya mwaka 1938 na 1939. Akieleza kitabu cha Warumi, alihoji kwamba maisha ya kawaida ya Kikristo si maisha ya watakatifu wachache wa pekee, bali ni maisha ya Wagalatia 2:20, yasiyoishiwa tena na muumini mwenyewe bali na Kristo ndani yake. Msaidizi huu unafuata mpangilio wake wa Warumi 6: kujua, kuhesabu, kujitoa na kutii, na unaonya kwamba kugeuza mpangilio huo kumewaangusha waumini wengi wenye bidii."
+   },
+   {
+    "question": "«Keti, Tembea, Simama» maana yake nini?",
+    "answer": "Ni maelezo mafupi ya kitabu cha Waefeso, ambayo msaidizi huu unaiita huenda kazi yake iliyojengwa vizuri kuliko zote. Nee aliona maneno matatu yanayoonyesha sehemu tatu za barua hiyo: kuketi, kwa nafasi yetu mbele za Mungu, tukiwa tumeketishwa pamoja na Kristo kwa neema; kutembea, kwa maisha yetu ulimwenguni; na kusimama, kwa msimamo wetu mbele ya adui. Hoja yake ilikuwa kwamba mwenendo na vita vya Mkristo vinategemea kwanza kupumzika katika yale ambayo Kristo amekwisha kufanya."
+   },
+   {
+    "question": "Je, kitabu kinasema Watchman Nee anapaswa kusomwa kwa uangalifu?",
+    "answer": "Ndiyo. Kinasema kwamba historia ya maisha yake ina mambo yenye uchungu na yanayobishaniwa, ikiwemo mabishano kati ya watendakazi wenzake, na mashtaka ya kimaadili na ya kifedha katika kesi yake ya 1956, ambayo watetezi wake wamekuwa wakisema yalibuniwa na serikali yenye uadui. Katika mafundisho yake, kinachunguza tofauti aliyoiweka kati ya wokovu na thawabu, aliyoichukua kutoka kwa waandishi kama Robert Govett na D. M. Panton, na kinaiita mtazamo wake wenye utata zaidi kuhusu mambo ya mwisho."
+   },
+   {
+    "question": "Nianzie wapi kumsoma Watchman Nee?",
+    "answer": "Mwongozo wa wasomaji wa kitabu unapendekeza kuanza na Maisha ya Kawaida ya Kikristo, kitabu chake kinachojulikana zaidi, kilichokusanywa na Angus Kinnear kutoka kwa hotuba zake. Kisha soma Keti, Tembea, Simama, ambacho ni kifupi sana; ukiwa na saa moja, unasema, itumie hapo. Kuachiliwa kwa Roho, kilichochapishwa pia kama Kuvunjwa kwa Mtu wa Nje na Kuachiliwa kwa Roho, ni kifupi na kinachochunguza moyo. Vitabu vyake bado vina hakimiliki, kwa hiyo msaidizi huu unavieleza badala ya kunukuu."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

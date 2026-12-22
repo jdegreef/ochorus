@@ -11,7 +11,32 @@
   "subtitle": "Mwongozo wa Ochorus kuhusu maisha yake na mafundisho yake",
   "description": "Mwongozo mfupi na mwaminifu wa kiini cha ujumbe wa A. B. Simpson — Injili Nne ya Kristo Mwokozi wetu, Mtakasaji, Mponyaji na Mfalme Ajaye, na lile wazo moja lililo chini ya yote: si baraka, bali Mtoaji wa baraka, Kristo Mwenyewe. Sura kumi na sita fupi, kila moja ikimalizika kwa maswali na sala, zilizoandikwa na Ochorus kama mwongozo wa kazi za Simpson mwenyewe zilizo huru kwa umma — ambazo wasomaji wanahimizwa kwa moyo wote kuzisoma moja kwa moja.",
   "about_html": "<p>Hiki si kitabu cha A. B. Simpson. Ni mwongozo kumhusu yeye — kazi huru ya ufafanuzi na shukrani, iliyoandikwa na Ochorus, inayokusanya kiini cha mafundisho yake katika sura kumi na sita fupi kwa ajili ya msomaji wa kawaida.</p><p>Wazo moja la Simpson lilikuwa Kristo Mwenyewe. Nyuma ya Injili Nne — Kristo Mwokozi wetu, Mtakasaji, Mponyaji na Mfalme Ajaye — kulikuwa na ugunduzi mmoja ambao hakuchoka kuusisitiza: kwamba maisha ya Kikristo si kuitafuta baraka, uzoefu au karama, bali ni kummiliki Mtu. Zamani ilikuwa ni baraka, aliimba, sasa ni Bwana. Kitabu hiki kinaufuata uzi huo katika maisha yake, mafundisho yake juu ya maisha ya ndani zaidi, na ufahamu wake wa imani, maombi na utume, na kinamaliza kila sura mahali ambapo yeye angependa imalizike: katika maswali machache na sala.</p><p>Maandiko ya Simpson mwenyewe ni huru kwa umma na yanapatikana bila malipo, na kila sura hapa inayataja ili msomaji aweze kwenda kwenye chanzo. Mwongozo huu unatolewa tu ili kufungua mlango. Kwa Kiingereza unanukuu Maandiko kutoka Toleo Lililoidhinishwa (King James), Biblia ambayo Simpson aliihubiri; toleo hili la Kiswahili linanukuu Maandiko kwa lugha ya mapokeo ya Biblia ya Union ya Kiswahili. Hakijidai kusimama mahali pa kurasa za mtu huyo mwenyewe zisizo na haraka, zilizojaa Kristo.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Mafundisho Makuu ya A. B. Simpson ni nini?",
+    "answer": "Ni mwongozo mfupi wa kiini cha ujumbe wa A. B. Simpson, ulioandikwa kama msaidizi wa kazi zake, wala si na yeye mwenyewe. Sura zake zinaeleza Injili Nne ya Kristo kama Mwokozi, Mtakasaji, Mponyaji na Mfalme Ajaye, maisha ya nafsi na maisha ya Kristo, maisha ya imani na maombi, na moyo wa kimisionari; kila sura inamalizika kwa maswali na sala, kisha unafuata mwongozo wa vitabu vyake."
+   },
+   {
+    "question": "A. B. Simpson alikuwa nani?",
+    "answer": "Albert Benjamin Simpson alizaliwa tarehe 15 Desemba 1843 katika Kisiwa cha Prince Edward, Kanada, katika familia kali ya Kipresbiteri yenye asili ya Uskoti. Akiwa mtoto, dini yake ilimfanya awe na wasiwasi na huzuni, hadi alipopata amani katikati ya ujana wake. Akawa mchungaji wa Kipresbiteri, akaanzisha chuo cha mafunzo kilichohamia Nyack baadaye, na akaongoza vuguvugu lililokuja kuwa Christian and Missionary Alliance mwaka 1897. Alifariki Nyack mwaka 1919."
+   },
+   {
+    "question": "Injili Nne ni nini?",
+    "answer": "Simpson alifupisha ujumbe wake wote katika maneno manne, aliyoyahubiri kwa miaka arobaini: Kristo Mwokozi wetu, Kristo Mtakasaji wetu, Kristo Mponyaji wetu na Kristo Mfalme wetu Ajaye. Aliyaona kama magurudumu manne ya gari la vita. Kitabu kinatoa sura moja kwa kila moja, kikionyesha kwamba yote manne yanamlenga Kristo mwenyewe, wala si baraka zilizo mbali naye."
+   },
+   {
+    "question": "Kwa nini kitabu kina sura inayoitwa «Yeye Mwenyewe»?",
+    "answer": "Simpson aliandika wimbo uitwao «Yeye Mwenyewe», ambao beti zake zinamweleza mtu aliyekuwa akitafuta baraka na sasa anamtafuta Bwana, aliyekuwa akiishi kwa hisia na sasa anapumzika katika Neno, aliyekuwa akitaka karama na sasa anamtaka Mtoaji. Kitabu kinaliona badiliko hili kutoka karama hadi kwa Mtoaji kuwa ufunguo wa mafundisho yote ya Simpson."
+   },
+   {
+    "question": "Simpson alikujaje kumwona Kristo kama Mtakasaji wake?",
+    "answer": "Mwaka 1874, akiwa mchungaji wa kanisa kubwa la Kipresbiteri huko Louisville, Simpson alikuwa sahihi katika mafundisho na aliheshimiwa, lakini moyoni alikuwa amechoka na mkavu, akifanya kazi kwa nguvu zake mwenyewe. Akisoma kitabu cha W. E. Boardman kuhusu maisha ya juu ya Kikristo, aliingia katika kile alichokiita kumpokea Kristo kama mtakasaji wake, akijifunza kwamba utakatifu ni Kristo anayeishi ndani ya muumini, wala si juhudi za muumini mwenyewe."
+   },
+   {
+    "question": "Nianzie wapi kumsoma A. B. Simpson?",
+    "answer": "Mwongozo wa wasomaji wa kitabu unapendekeza kuanza na Injili Nne, kitabu kifupi kinachoeleza mfumo wake wote. Maisha ya Nafsi na Maisha ya Kristo ni kitabu chake cha vitendo kinachochunguza zaidi, na Siku za Mbinguni Hapa Duniani, kitabu cha ibada cha kila siku ambacho bado kinachapishwa baada ya zaidi ya karne moja, kinaelezwa kuwa utangulizi mpole zaidi kwake."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

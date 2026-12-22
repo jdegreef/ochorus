@@ -12,7 +12,32 @@
   "description": "Mwongozo wa Kikristo kuhusu masomo, maisha, na mafanikio, ulioandikwa kwa ajili ya wanafunzi na vijana. Sura zake fupi — pamoja na mazoea kumi na mawili ya maisha na Maandiko kumi muhimu ya kukariri — zinakusaidia kukua katika hekima, tabia, na imani: kugundua kusudi lako, kusoma vizuri, kushinda majaribu, kushughulikia pesa na hisia, na kujenga maisha ya baadaye yanayomheshimu Mungu.",
   "hook": "Masomo, marafiki, shinikizo, pesa na kushindwa: mwongozo wa kukua kwa hekima.",
   "about_html": "<p>Kukua katika Hekima ni kitabu asilia cha Ochorus, kilichoandikwa na James DeGreef kwa ajili ya wanafunzi na vijana wanaoanza safari ya maisha. Tofauti na vitabu vingi vya maktaba hii, hakitokani na urithi wa umma bali ni mwongozo wa kisasa, unaotolewa bure kwa wasomaji wa kila mahali.</p><p>Sura zake zinasonga kutoka kugundua kusudi lako hadi kujenga maono kwa ajili ya siku zijazo, kila moja ikichanganya ushauri wa vitendo — jinsi ya kusoma, jinsi ya kushinda uvivu, jinsi ya kukabiliana na kushindwa, jinsi ya kusimamia vyema muda na pesa — pamoja na andiko la Maandiko, tafakari ya kutulia nayo, na sala ya kuhitimisha. Sehemu mbili zaidi, Mazoea Kumi na Mawili ya Maisha na Maandiko Kumi Muhimu kwa Wanafunzi, zinakusanya tabia na mistari ya kuchukua mbele na kukariri moyoni.</p><p>Kilichoandikwa hasa kwa kuwazingatia wanafunzi wa Afrika Mashariki, mifano yake inaanzia kwa Yusufu na Daudi hadi Ben Carson na mkimbiaji wa Uganda Stephen Kiprotich, na sauti yake katika kitabu chote ni ya upole, ya moja kwa moja, na iliyojikita katika imani kwamba hakuna aliye mdogo mno au dhaifu mno kuishi kwa hekima kwa ajili ya Mungu. Nukuu za Maandiko zimetoka katika Biblia Takatifu, New International Version® (NIV®).</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Kukua katika Hekima ni nini?",
+    "answer": "Kukua katika Hekima ni mwongozo wa Kikristo kuhusu masomo, maisha na mafanikio kwa ajili ya wanafunzi na vijana, ulioandikwa kwanza kwa kuwafikiria wasomaji vijana wa Uganda. Sura zake fupi zinazungumzia kugundua kusudi, bidii na nidhamu, kusoma vizuri, kushinda tabia ya kuahirisha, uadilifu, urafiki na shinikizo la wenzako, hisia na msongo wa mawazo, maombi, fedha, usafi na maono ya siku zijazo, na zinamalizika na mazoea kumi na mawili ya maisha na mistari kumi muhimu ya kukariri."
+   },
+   {
+    "question": "Kitabu kinasema nini kuhusu kusudi?",
+    "answer": "Kitabu kinaanza kwa kuwaambia wasomaji kwamba walizaliwa kwa sababu fulani, na kwamba Mungu hakukosea kuwaweka katika familia yao, shule yao na wakati huu wa historia. Kinataja Yeremia 29:11, kwamba Mungu ana mipango ya kuwapa tumaini na mustakabali, na kinatumia hadithi ya Yusufu, aliyetoka kuwa mwotaji ndoto hadi mtumwa, mfungwa na mtawala, kuonyesha kwamba kusudi la Mungu hukua kwa muda."
+   },
+   {
+    "question": "Kinasaidiaje kushinda tabia ya kuahirisha?",
+    "answer": "Kinaeleza sauti mbili ambazo kila mwanafunzi huzisikia, moja ikisema «fanya kazi sasa» na nyingine ikisema «baadaye», na kinaita uvivu na kuahirisha wezi wa kimya wanaoiba muda, alama na hatima. Ushauri wake ni kuanza na jambo dogo: anza kazi ile, pitia somo moja, soma sura moja, kwa sababu kasi huja ukishaanza, na nidhamu huanza na uamuzi mdogo."
+   },
+   {
+    "question": "Kinatumia mifano gani ya nidhamu?",
+    "answer": "Kinamtaja Danieli, aliyebaki mwaminifu na mwenye nidhamu hata akiwa mateka Babeli, na Stephen Kiprotich, aliyekulia katika kijiji kidogo cha Uganda, akafanya mazoezi kwa kukimbia mwendo mrefu bila viatu, na mwaka 2012 akaishindia Uganda medali ya dhahabu ya Olimpiki. Somo ni kwamba mafanikio huonekana hadharani, lakini maandalizi hufanyika sirini."
+   },
+   {
+    "question": "Kinapendekeza tabia gani za kusoma?",
+    "answer": "Sura ya kusoma kwa ufanisi inawahimiza wanafunzi kupanga muda wao wa kusoma badala ya kusoma tu wanapojisikia, kupitia maandishi yao kila siku yakiwa bado mapya akilini, kwa sababu hata dakika thelathini za marudio kila siku huleta tofauti kubwa, na kuuliza maswali wasipoelewa, kwa sababu wanafunzi wenye bidii ni wadadisi."
+   },
+   {
+    "question": "Mazoea kumi na mawili ya maisha ni yapi?",
+    "answer": "Kitabu kinamalizika na mazoea kumi na mawili ya kusonga mbele kwa ukomavu ndani ya Kristo. Yanaanza na kuanza kila siku na Mungu katika maombi na Maandiko, hata kwa dakika tano tu, na kudumu katika maombi kama urafiki badala ya wajibu, na yanamalizika na kuota ndoto kubwa na kumkabidhi Mungu maisha yako ya baadaye, bila kamwe kufikiri kwamba wewe ni mdogo sana au kijana mno kuleta mabadiliko."
+   }
+  ],
   "publication_year": 2026,
   "source_type": "ai_translation",
   "source_url": "",
