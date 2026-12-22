@@ -11,7 +11,32 @@
   "subtitle": "Edición de William Byron Forbush (1926), con añadidos",
   "description": "Durante cuatro siglos, después de la Biblia misma, pocos libros moldearon tanto el corazón protestante como el registro que John Foxe hizo de quienes murieron antes que negar a Cristo. Aquí están los apóstoles y las diez persecuciones bajo los emperadores romanos, los valdenses y la Inquisición, Juan Hus y Jerónimo de Praga, William Tyndale y los hombres y mujeres quemados bajo la reina María —entre ellos Rogers, Hooper, Ridley, Latimer y Cranmer—, contados con pasión y ternura. Esta es la edición de William Byron Forbush de 1926, que abrevia a Foxe y añade capítulos que él nunca escribió: las vidas de Wiclef, Lutero, Calvino, Bunyan y Wesley, la matanza irlandesa de 1641, los cuáqueros, los protestantes franceses de 1814–1820 y los comienzos de las misiones extranjeras norteamericanas. Describe la tortura y la ejecución sin rodeos, como la historia que es.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es El libro de los mártires de Fox?",
+    "answer": "Es el registro de John Foxe de cristianos que murieron antes que negar a Cristo, publicado por primera vez en 1563 y durante siglos uno de los libros más leídos del mundo de habla inglesa después de la Biblia. Esta es la edición de William Byron Forbush de 1926, que abrevia el enorme original de Foxe y añade capítulos posteriores, entre ellos las vidas de Wycliffe, Lutero, Calvino, Bunyan y Wesley."
+   },
+   {
+    "question": "¿Qué períodos de la historia abarca el libro?",
+    "answer": "Comienza con los apóstoles y las diez persecuciones bajo los emperadores romanos, y después trata de los cristianos en Persia, los valdenses y la Inquisición, Juan Hus y Jerónimo de Praga, las persecuciones de la Reforma en Alemania y los Países Bajos, y las hogueras bajo la reina María en Inglaterra. Los añadidos de Forbush llegan hasta los siglos XVIII y XIX."
+   },
+   {
+    "question": "¿Qué dice el libro sobre Policarpo?",
+    "answer": "Cuenta cómo Policarpo, el anciano obispo de Esmirna, fue descubierto y llevado ante el procónsul, que lo instó a jurar y a injuriar a Cristo a cambio de su vida. Policarpo respondió que había servido a Cristo ochenta y seis años y que nunca le había hecho ningún mal; ¿cómo, entonces, podía blasfemar contra su Rey que lo había salvado? Fue quemado en la plaza del mercado."
+   },
+   {
+    "question": "¿Qué le pasó a William Tyndale?",
+    "answer": "Tyndale tradujo el Nuevo Testamento al inglés a partir del griego, y por ello fue perseguido. Fue traicionado, encarcelado más de un año y luego estrangulado y quemado en Vilvoorde en 1536. En la hoguera, registra el libro, clamó en alta voz: «¡Señor, abre los ojos del rey de Inglaterra!». Pocos años después había una Biblia en inglés en cada iglesia parroquial."
+   },
+   {
+    "question": "¿Qué le dijo Latimer a Ridley en la hoguera?",
+    "answer": "Hugh Latimer y Nicholas Ridley, obispos bajo Eduardo VI, fueron quemados juntos en Oxford en 1555, bajo la reina María. Cuando encendieron el fuego, Latimer dijo: «Ánimo, Ridley, y pórtate como un hombre. Hoy, por la gracia de Dios, encenderemos en Inglaterra una vela que, confío, nunca se apagará». Llegó a ser una de las escenas más famosas del libro."
+   },
+   {
+    "question": "¿Cómo murió Thomas Cranmer?",
+    "answer": "Cranmer, arzobispo de Canterbury, había firmado bajo presión retractaciones de su fe protestante. Al final las rechazó públicamente, y en la hoguera extendió la mano derecha, la mano que había firmado, y la mantuvo en el fuego hasta que se quemó, repitiendo: «Esta indigna mano derecha». Murió orando con las palabras de Esteban: «Señor Jesús, recibe mi espíritu»."
+   }
+  ],
   "publication_year": 1926,
   "source_type": "ai_translation",
   "source_url": "https://ccel.org/ccel/f/foxe/martyrs/files/martyrs.html",

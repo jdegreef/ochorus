@@ -13,7 +13,32 @@
   "cover_byline": "",
   "description": "El hermano Lorenzo fue un hermano lego de los Carmelitas Descalzos de París, antiguo soldado y lacayo, que pasó quince años como cocinero del monasterio, en una cocina por la que sentía, según decía, una gran aversión natural. Lo que allí aprendió fue a vivir cada hora en compañía de Dios —«en medio del ruido y del alboroto de mi cocina», como él mismo lo expresó— con tanta tranquilidad como de rodillas ante el Santísimo Sacramento. Aquí están las cuatro conversaciones que Joseph de Beaufort dejó escritas de sus encuentros con él en 1666 y 1667, y quince de sus cartas, muchas de ellas escritas ya en su vejez a amigos enfermos o atribulados: un librito sencillo y sin letras que católicos y protestantes han amado por igual durante tres siglos.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Quién fue el hermano Lorenzo?",
+    "answer": "El hermano Lorenzo de la Resurrección fue un hermano lego de los carmelitas descalzos de París en el siglo XVII. Había sido soldado y luego lacayo antes de entrar en el convento, donde durante muchos años trabajó como cocinero, en una cocina hacia la que, según decía, sentía una gran aversión natural. Allí aprendió a vivir cada hora en compañía de Dios."
+   },
+   {
+    "question": "¿Qué es La práctica de la presencia de Dios?",
+    "answer": "Es un librito reunido después de la muerte del hermano Lorenzo: cuatro conversaciones que Joseph de Beaufort mantuvo con él en 1666 y 1667, y quince de sus cartas, muchas escritas en la vejez a amigos enfermos o afligidos. Juntas describen una sola práctica sencilla: volver el corazón a Dios continuamente, en cada tarea, como un hábito de atención amorosa."
+   },
+   {
+    "question": "¿Cómo se convirtió el hermano Lorenzo?",
+    "answer": "En la primera conversación le contó a De Beaufort que a los dieciocho años, un invierno, vio un árbol despojado de sus hojas. Al pensar que en poco tiempo las hojas se renovarían y aparecerían las flores y los frutos, recibió una alta idea de la providencia y del poder de Dios. Esa visión, dijo, nunca lo abandonó y lo desprendió del mundo."
+   },
+   {
+    "question": "¿Qué significa practicar la presencia de Dios?",
+    "answer": "Para el hermano Lorenzo significaba una conversación continua y serena con Dios a lo largo del día, haciendo el trabajo ordinario por amor a él. Decía que poseía a Dios con tanta tranquilidad en el ruido y el alboroto de su cocina, con varias personas pidiéndole cosas distintas a la vez, como de rodillas ante el Santísimo Sacramento. Para él, los tiempos fijos de oración no eran diferentes de los demás."
+   },
+   {
+    "question": "¿Qué hacía el hermano Lorenzo cuando fallaba?",
+    "answer": "No se atormentaba. Cuando caía en una falta, simplemente la confesaba a Dios y le decía que nunca haría otra cosa si Dios lo dejaba a sí mismo, y que a Dios le tocaba impedir sus caídas y corregir lo que estaba mal. Luego volvía a su trabajo y a su práctica de amar a Dios, sin inquietarse por el fallo."
+   },
+   {
+    "question": "¿Por qué se ha amado tanto este libro?",
+    "answer": "Es breve, sencillo y nada erudito, y no pide métodos ni lugares especiales, solo un corazón vuelto hacia Dios en cualquier trabajo que se tenga entre manos. Esa sencillez lo ha hecho el favorito de católicos y protestantes durante más de tres siglos, y de personas ocupadas que no pueden retirarse a un convento pero quieren vivir en compañía de Dios en la vida ordinaria."
+   }
+  ],
   "publication_year": 1694,
   "source_type": "ai_translation",
   "source_url": "https://www.gutenberg.org/ebooks/13871",

@@ -14,7 +14,32 @@
   "description": "Una guía concisa y fiel al corazón del ministerio de Watchman Nee: la vida cristiana normal como Cristo que vive en el creyente, la obra consumada de la cruz y el camino de los vencedores. Diecinueve capítulos breves, cada uno de los cuales termina con preguntas y una oración, escritos por Ochorus como una guía independiente del ministerio de Nee, que mencionan sus libros para que el lector siga estudiando por su cuenta.",
   "hook": "",
   "about_html": "<p>Esta es una guía sobre Watchman Nee, no un libro suyo. Escrita por Ochorus, expone en diecinueve capítulos breves la enseñanza por la que Nee es recordado sobre todo: la vida cristiana normal como Cristo que vive en el creyente, la obra consumada de la cruz, la liberación del espíritu mediante el quebrantamiento del hombre exterior y el camino de los vencedores.</p><p>Es importante dejar claro lo que este libro es y lo que no es. Es una obra independiente de exposición, resumen y aprecio. No está publicada por ninguna organización que posea derechos sobre los escritos de Watchman Nee, ni está afiliada a ella ni cuenta con su respaldo. Todas las descripciones de su enseñanza son resúmenes propios del presente autor; sus libros y su ministerio oral se mencionan únicamente para que el lector siga estudiando, y se anima de corazón a los lectores a obtener esas obras de sus editores legítimos. Aquí no se reproduce nada del texto del propio Nee: solo las Escrituras, que siguen el texto de la Reina-Valera, y el relato de Ochorus sobre lo que él enseñó.</p><p>Nee enseñó, con más insistencia que casi nadie, que no hay que poner la mirada en ningún siervo de Dios. La respuesta correcta a su ministerio no es la admiración, sino la obediencia: no a él, sino al Señor que pasó la vida intentando describir.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es Las enseñanzas clave de Watchman Nee?",
+    "answer": "Es una guía breve al corazón del ministerio de Watchman Nee, escrita como complemento independiente que describe su enseñanza con sus propias palabras y nombra sus libros para un estudio posterior. Tras un capítulo sobre su vida, presenta la vida cristiana normal como Cristo viviendo en el creyente, la sangre y la cruz, los pasos de saber, considerar y presentarse, el sentarse, andar y estar firmes de Efesios, el quebrantamiento del hombre exterior, el cuerpo de Cristo y los vencedores."
+   },
+   {
+    "question": "¿Quién fue Watchman Nee?",
+    "answer": "Watchman Nee, nacido Ni Shu-tsu, nació el 4 de noviembre de 1903 en Swatow, en el sur de China, en una familia cristiana; su madre había prometido devolver un hijo a Dios. Influido por la misionera Margaret Barber, llegó a ser predicador y escritor, y las asambleas locales que ayudó a fundar se extendieron por toda China. Fue arrestado por el gobierno comunista el 10 de abril de 1952, pasó veinte años encarcelado y murió en una granja de trabajo en Anhwei el 30 de mayo de 1972."
+   },
+   {
+    "question": "¿Qué es la vida cristiana normal?",
+    "answer": "Es el título del libro más conocido de Watchman Nee, tomado de mensajes dados en Europa en 1938 y 1939. Exponiendo Romanos, sostenía que la vida cristiana normal no es la vida de unos pocos santos excepcionales, sino la vida de Gálatas 2:20, ya no vivida por el creyente sino por Cristo en él. El complemento sigue su secuencia de Romanos 6: saber, considerar, presentarse y obedecer, y advierte que invertir el orden hace naufragar a muchos creyentes sinceros."
+   },
+   {
+    "question": "¿Qué significa «Siéntate, anda, estad firmes»?",
+    "answer": "Es una breve exposición de Efesios, que el complemento considera posiblemente su obra mejor construida. Nee encontró tres palabras que marcan los tres movimientos de la carta: sentarse, por nuestra posición delante de Dios, sentados con Cristo por gracia; andar, por nuestra vida en el mundo; y estar firmes, por nuestra actitud ante el enemigo. Su idea era que la conducta y la lucha del cristiano descansan en un reposo previo en lo que Cristo ha hecho."
+   },
+   {
+    "question": "¿Dice el libro que hay que leer a Watchman Nee con cuidado?",
+    "answer": "Sí. Dice que la historia de su vida incluye asuntos dolorosos y disputados, como la controversia entre sus colaboradores y las acusaciones morales y financieras en su juicio de 1956, que sus defensores siempre han dicho que fueron inventadas por un gobierno hostil. En cuanto a su enseñanza, examina su distinción entre salvación y recompensa, que tomó de autores como Robert Govett y D. M. Panton, y la llama su opinión más controvertida sobre las últimas cosas."
+   },
+   {
+    "question": "¿Por dónde empezar a leer a Watchman Nee?",
+    "answer": "La guía de lectura del libro recomienda comenzar con La vida cristiana normal, su libro más conocido, compilado por Angus Kinnear a partir de sus mensajes. Después, leer Siéntate, anda, estad firmes, que es muy breve; si tienes una hora, dice, dedícala a él. La liberación del espíritu, publicado también como El quebrantamiento del hombre exterior y la liberación del espíritu, es breve y escrutador. Sus libros siguen protegidos por derechos de autor, así que el complemento los describe en lugar de citarlos."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

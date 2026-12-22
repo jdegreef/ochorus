@@ -12,7 +12,32 @@
   "cover_byline": "Hannah Whitall Smith",
   "description": "Una guía concisa y fiel al corazón del mensaje de Hannah Whitall Smith: que la parte del creyente es confiar y la parte de Dios es obrar, y que esa confianza descansa en la sencilla bondad de Dios, que es el Dios de toda consolación y que basta. Catorce capítulos breves, cada uno de los cuales termina con preguntas y una oración, escritos por Ochorus como compañía de las propias obras de Hannah Whitall Smith, de dominio público, a las que se anima de corazón a los lectores a acudir directamente.",
   "about_html": "<p>Este no es un libro de Hannah Whitall Smith. Es una obra que la acompaña: una obra independiente de exposición y aprecio, escrita por Ochorus, que reúne el corazón de su enseñanza en catorce capítulos breves para el lector corriente, con un relato de su vida, una conclusión y una guía de sus libros.</p><p>Su enseñanza tiene un solo hilo. La vida cristiana, insistía ella, no es una lucha por gobernarnos a nosotros mismos hasta llegar a la santidad, sino entregarnos a Dios, el único que puede hacer la obra; y esa entrega solo es tan firme como el Dios a quien nos entregamos. Por eso sus primeros escritos sobre la consagración, la fe y la voluntad desembocan, en sus libros posteriores, en el carácter de Dios mismo: el Pastor, el Padre con corazón de madre, el Dios de toda consolación, el Dios que basta. Este volumen sigue ese hilo, sopesa con honestidad los puntos en que hay que leerla con cuidado y termina cada capítulo con unas cuantas preguntas y una oración.</p><p>Los escritos de Hannah Whitall Smith son de dominio público y están disponibles gratuitamente, y cada capítulo nombra el libro del que se nutre para que el lector pueda acudir a la fuente. Esta obra se ofrece solo para abrirle la puerta. Cita la Escritura según el texto de la Reina-Valera, ya que esta edición usa la Biblia en español, y nada de lo que aquí se dice pretende ocupar el lugar de sus propias páginas, sencillas, alegres y penetrantes.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es Las enseñanzas clave de Hannah Whitall Smith?",
+    "answer": "Es una guía breve al corazón de la enseñanza de Hannah Whitall Smith, escrita como complemento a sus propios libros y no por ella. Tras un capítulo sobre su vida, presenta la vida escondida con Cristo en Dios, la parte de Dios y la parte del hombre, la consagración y la fe, la voluntad, la guía, la tentación y la duda, el gozo de la obediencia, el Dios de toda consolación y la verdad de que Dios basta, con una guía a sus libros."
+   },
+   {
+    "question": "¿Quién fue Hannah Whitall Smith?",
+    "answer": "Hannah Tatum Whitall nació en Filadelfia el 7 de febrero de 1832 en una devota familia cuáquera. Se casó con Robert Pearsall Smith en 1851 y, tras años de búsqueda, encontró la paz en Cristo. Ella y su esposo llegaron a ser maestros conocidos de la vida cristiana superior en Estados Unidos e Inglaterra, y su libro El secreto del cristiano para una vida feliz se leyó en todo el mundo. Perdió hijos, y vio a su esposo perder la fe, pero ella conservó la suya. Murió el 1 de mayo de 1911, a los setenta y nueve años."
+   },
+   {
+    "question": "¿Qué es la parte de Dios y la parte del hombre?",
+    "answer": "Es una de sus enseñanzas más conocidas. Sostenía que en la vida cristiana hay una parte que pertenece a Dios, la obra de transformar y guardar el alma, y otra que pertenece al creyente, que es confiar y rendirse. Los problemas surgen cuando los creyentes intentan hacer la parte de Dios o dejan de hacer la suya. El libro dedica un capítulo a esta idea y luego muestra que la consagración y la fe son los dos lados de la parte del creyente."
+   },
+   {
+    "question": "¿Qué quería decir Hannah Whitall Smith con que es algo que se obtiene?",
+    "answer": "Insistía en que la vida de reposo y victoria en Cristo no se alcanza con esfuerzo, sino que se recibe. En sus palabras, no debe verse como un logro, sino como algo que se obtiene. Es un don de Dios en Cristo, y lo único que se hace con un regalo es tomarlo y dar gracias a quien lo da. El libro explica esto antes de pasar a las dos condiciones que ella nombra: la consagración y la fe."
+   },
+   {
+    "question": "¿Dice el libro algo crítico sobre ella?",
+    "answer": "Sí. Dice desde el principio que hay que leerla con cuidado. En primer lugar, el movimiento que ella y su esposo encabezaban quedó gravemente herido en 1875, cuando Robert Pearsall Smith se retiró del ministerio público en medio de acusaciones de conducta impropia, y en años posteriores perdió por completo la fe. El libro dice que nada de esto afecta a la integridad de ella, pero es una advertencia seria. En segundo lugar, en El altruismo de Dios ella describe su creencia de que Dios finalmente restaurará a todo ser humano, una opinión que muchos lectores de las mismas Escrituras no pueden compartir."
+   },
+   {
+    "question": "¿Por dónde empezar a leer a Hannah Whitall Smith?",
+    "answer": "La guía de lectura del libro recomienda comenzar con El secreto del cristiano para una vida feliz (1875), su clásico sobre confiar en Dios para toda la vida cristiana, del que se nutren la mayoría de los primeros capítulos del complemento. Después, leer El Dios de toda consolación (1906), escrito más tarde en su vida, que pasa de lo que hace el creyente a quién es Dios. Su capítulo «Dios basta» es un buen resumen breve de adónde llegó su enseñanza."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

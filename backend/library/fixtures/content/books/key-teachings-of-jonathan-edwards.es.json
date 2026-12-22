@@ -14,7 +14,32 @@
   "description": "Una guía concisa y fiel de la mente y el corazón de Jonathan Edwards: la soberanía y la hermosura de Dios, la verdadera religión como afectos santos, y el fin para el cual Dios creó el mundo —su propia gloria, en la que se deleitan sus criaturas—. Veinte capítulos breves, cada uno de los cuales termina con preguntas y una oración, escritos por Ochorus como complemento a las obras del propio Edwards, que son de dominio público y a las que se anima cordialmente a los lectores a acudir directamente.",
   "hook": "",
   "about_html": "<p>Esta es una guía sobre Jonathan Edwards, no un libro escrito por él. Escrita por Ochorus, destila el pensamiento del mayor teólogo de Estados Unidos en veinte capítulos breves que cualquier lector puede llevar consigo.</p><p>Edwards vio más lejos en la grandeza y la hermosura de Dios que casi nadie que haya escrito en inglés, y volcó toda la fuerza de una mente formidable en un único fin: que Dios fuera visto como supremamente glorioso y gozado como supremamente bueno. Este volumen sigue esa visión a través de sus obras más importantes —la soberanía de Dios, la hermosura de la santidad, la verdadera religión como afectos santos, el fin para el cual Dios creó el mundo— y a través de los textos más severos, como el sermón sobre los pecadores en manos de un Dios airado, que la gente recuerda y recuerda mal. Cada capítulo se cierra con preguntas y una oración, porque Edwards sostenía que una verdad que no se siente ni se obedece aún no se ha conocido de verdad.</p><p>Los escritos del propio Edwards son de dominio público y están disponibles libremente, y esta guía los menciona a lo largo de sus páginas para que el lector pueda ir a la fuente. Cita la Escritura según la redacción de la Reina-Valera, ya que esta edición utiliza la Biblia en español, y se ofrece solo para abrir la puerta a las propias páginas de Edwards.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es Las enseñanzas clave de Jonathan Edwards?",
+    "answer": "Es una guía breve a la mente y el corazón de Jonathan Edwards, escrita como complemento a sus propias obras y no por él. Tras un capítulo sobre su vida, presenta el fin para el cual Dios creó el mundo, la dependencia absoluta de Dios, la luz divina y sobrenatural, la excelencia de Cristo, el pecado original y la voluntad, la justificación, su famoso sermón sobre los pecadores, la verdadera religión como afectos santos, la verdadera virtud, el cielo como un mundo de amor y sus Resoluciones."
+   },
+   {
+    "question": "¿Quién fue Jonathan Edwards?",
+    "answer": "Jonathan Edwards nació el 5 de octubre de 1703 en East Windsor, Connecticut, único varón entre once hijos. Entró en 1716 en el colegio que llegaría a ser Yale, y en 1727 se casó con Sarah Pierpont y fue ministro en Northampton. Fue una voz principal del Gran Despertar. Su congregación lo destituyó después de veintitrés años, y se fue a la misión fronteriza de Stockbridge. En 1758 llegó a ser presidente del College of New Jersey, después Princeton, y murió allí el 22 de marzo tras una inoculación contra la viruela que salió mal."
+   },
+   {
+    "question": "¿Qué enseña Edwards sobre el fin para el cual Dios creó el mundo?",
+    "answer": "Edwards respondió que el fin último de Dios al crear el mundo era su propia gloria: su plenitud conocida, comunicada, estimada y disfrutada. Eso puede sonar a vanidad, pero argumentaba que si Dios es el bien supremo, valorar algo por encima de sí mismo sería una falsedad. Así que la estima de Dios por su gloria no es egocentrismo. El libro pone esto en primer lugar, porque nada en Edwards se entiende sin ello."
+   },
+   {
+    "question": "¿Qué son los afectos santos?",
+    "answer": "En su Tratado sobre los afectos religiosos (1746), Edwards sostuvo que la verdadera religión consiste en gran parte en afectos santos, las inclinaciones del corazón hacia Dios, y no solo en opiniones correctas o deberes exteriores. Escribiendo después de los avivamientos, expuso señales que no prueban la gracia en un sentido ni en otro, como la emoción intensa, y señales que sí la prueban, sobre todo un amor a la santidad de Dios que da fruto en la práctica cristiana. El complemento le dedica cuatro capítulos."
+   },
+   {
+    "question": "¿Es Edwards solo el predicador de «Pecadores en manos de un Dios airado»?",
+    "answer": "No. El complemento dedica un capítulo a ese sermón, pero sostiene que su reputación necesita corregirse. El mismo hombre escribió La excelencia de Cristo y el sermón «El cielo es un mundo de amor», y escribió sobre la belleza de la santidad. El libro también dice con claridad que el trabajo de personas esclavizadas ayudó a hacer posibles su hogar y sus horas de estudio, y no lo oculta."
+   },
+   {
+    "question": "¿Por dónde empezar a leer a Jonathan Edwards?",
+    "answer": "La guía de lectura del libro recomienda comenzar con Una luz divina y sobrenatural (1734), que es breve y es la clave de todo lo demás. Después, leer La excelencia de Cristo, el más hermoso de sus sermones, y «El cielo es un mundo de amor», el sermón final de La caridad y sus frutos, al que llama la mejor corrección a su reputación. Su Narración personal y sus Resoluciones muestran al hombre detrás de los argumentos."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

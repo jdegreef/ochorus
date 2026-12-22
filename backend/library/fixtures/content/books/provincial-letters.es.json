@@ -12,7 +12,32 @@
   "cover_title": "",
   "description": "En enero de 1656 la Sorbona estaba a punto de condenar a Antoine Arnauld, amigo de Pascal en Port-Royal, y Pascal salió en su defensa con una carta anónima «a un provincial», un amigo que vivía en el campo. Le siguieron diecisiete más en los catorce meses siguientes, que pasaron de mano en mano por París mientras la policía buscaba a los impresores. Comienzan como una comedia, con un forastero perplejo que interroga a teólogos incapaces de decir qué significan sus propias palabras, y se convierten en un ataque feroz y serio contra una moral que había aprendido a excusarlo casi todo. La acusación de Pascal es que los casuistas jesuitas habían hecho fácil el Evangelio a fuerza de vaciarlo, y sus cartas sobre el homicidio, la calumnia y el amor de Dios siguen preguntando cuánto cuesta ser honesto delante de Dios. Son también el libro que fijó la prosa francesa moderna.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué son Las cartas provinciales?",
+    "answer": "Son dieciocho cartas, con el fragmento de una decimonovena, que Blaise Pascal publicó anónimamente en 1656 y 1657. Comenzaron como una defensa de su amigo Antoine Arnauld cuando la Sorbona estaba a punto de condenarlo, escritas como cartas a un amigo de provincias. Se convirtieron en un ataque mordaz a la enseñanza moral de los casuistas jesuitas, y ayudaron a fijar el estilo de la prosa francesa moderna."
+   },
+   {
+    "question": "¿Cómo comienzan las cartas?",
+    "answer": "La primera carta, fechada en París el 23 de enero de 1656, empieza: «Estábamos muy equivocados». El narrador de Pascal, un forastero perplejo, había creído que las disputas de la Sorbona eran de enorme importancia, y acude a los teólogos para saber de qué trata la querella. Descubre que están de acuerdo en la expresión «poder próximo», pero no en lo que significa. Las primeras cartas usan esta comedia para poner al descubierto discusiones sobre palabras sin sentido."
+   },
+   {
+    "question": "¿En qué consiste la disputa sobre la gracia suficiente?",
+    "answer": "En la segunda carta, Pascal explica que los jesuitas sostenían que a todos se da una gracia que el libre albedrío hace eficaz o no, mientras que otros aceptaban llamar suficiente a esa gracia aunque por sí sola no bastara. Pascal se burla de una gracia suficiente que no basta, argumentando que los teólogos se habían unido en una palabra para condenar a Arnauld mientras discrepaban sobre la cosa misma."
+   },
+   {
+    "question": "¿Qué critica Pascal en la enseñanza moral de los jesuitas?",
+    "answer": "A partir de la quinta carta, un padre jesuita muestra alegremente al narrador los libros de su orden, sobre todo la Teología moral de Escobar. Pascal pone al descubierto la doctrina de las opiniones probables, según la cual una acción está permitida si algún doctor la considera lícita, y el método de dirigir la intención, por el que una mala acción se excusa fijando la mente en algún otro fin. Acusa a estos métodos de hacer fácil el evangelio vaciándolo."
+   },
+   {
+    "question": "¿Por qué se vuelve Pascal más serio en las últimas cartas?",
+    "answer": "Desde la undécima carta, Pascal escribe directamente a los padres jesuitas, defendiendo su uso del ridículo contra opiniones absurdas y tratando después su enseñanza sobre la limosna, la simonía, el homicidio y la calumnia. El tono se vuelve grave y personal. Defiende a Port-Royal de las acusaciones de herejía e insiste en que lo que el evangelio exige es el amor de Dios, no un simple temor al castigo."
+   },
+   {
+    "question": "¿Cuál es la famosa frase sobre una carta larga?",
+    "answer": "En la decimosexta carta, Pascal se disculpa por su extensión, diciendo que la ha hecho más larga solo porque no tuvo tiempo de hacerla más corta. La observación, muy citada, refleja la prisa con que se escribieron e imprimieron las cartas mientras las autoridades perseguían las imprentas."
+   }
+  ],
   "publication_year": 1657,
   "source_type": "ai_translation",
   "source_url": "https://www.gutenberg.org/ebooks/73959",

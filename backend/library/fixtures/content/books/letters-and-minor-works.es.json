@@ -12,7 +12,32 @@
   "cover_title": "",
   "description": "Pascal, el hombre, de su propia mano. Aquí están las cartas a sus hermanas en el primer fervor de la conversión de la familia; la larga carta escrita tras la muerte de su padre, una de las grandes meditaciones cristianas sobre la muerte; y las cartas de dirección espiritual a la señorita de Roannez, escritas el año de las Cartas provinciales. Junto a ellas figuran sus obras breves: la Oración para pedir a Dios el buen uso de las enfermedades, compuesta durante la enfermedad que marcó sus últimos años; la Conversión del pecador; su comparación de los primeros cristianos con los de su propio tiempo; y su conversación con el señor de Saci sobre Epicteto y Montaigne, el germen de los Pensamientos.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué contienen las Cartas y obras menores de Pascal?",
+    "answer": "Reúne las cartas y escritos más breves de Blaise Pascal: cartas a sus hermanas durante la conversión de la familia, su larga carta sobre la muerte de su padre y cartas de consejo espiritual a la señorita de Roannez. También incluye su Oración para pedir a Dios el buen uso de las enfermedades, Sobre la conversión del pecador y su famosa conversación con el señor de Saci sobre Epicteto y Montaigne."
+   },
+   {
+    "question": "¿Qué es la carta sobre la muerte de su padre?",
+    "answer": "Después de la muerte de su padre en 1651, Pascal escribió una larga carta de consuelo a su hermana y a su cuñado. Es una de las grandes meditaciones cristianas sobre la muerte. Sostiene que la muerte no debe verse como la ve la naturaleza, sino como la ve Jesucristo: como la consumación del sacrificio de una vida entregada a Dios y la entrada en la verdadera vida."
+   },
+   {
+    "question": "¿Qué es la Oración para pedir a Dios el buen uso de las enfermedades?",
+    "answer": "Pascal compuso esta oración durante la larga enfermedad que marcó sus últimos años. En ella no pide a Dios salud ni enfermedad, sino el buen uso de lo que Dios le envíe. Ora para que sus sufrimientos lo unan a los sufrimientos de Cristo, lo desprendan del mundo y lo lleven al arrepentimiento y al amor."
+   },
+   {
+    "question": "¿Qué es la conversación con el señor de Saci?",
+    "answer": "Recoge una conversación entre Pascal e Isaac Le Maistre de Saci, sacerdote de Port-Royal. Pascal le dijo que sus dos libros más familiares eran Epicteto y Montaigne. Explica que Epicteto vio la grandeza humana pero no la debilidad, y Montaigne la debilidad pero no la grandeza. Solo el cristianismo mantiene unidas ambas verdades, una idea que está en el corazón de los Pensamientos."
+   },
+   {
+    "question": "¿Quién era la señorita de Roannez?",
+    "answer": "Charlotte de Roannez era la hermana del duque de Roannez, amigo íntimo de Pascal, y una joven que consideraba una vocación religiosa. Pascal le escribió cartas de dirección espiritual el mismo año en que escribió las Provinciales. Son cartas tiernas y escrutadoras sobre el costo y el gozo de seguir a Cristo."
+   },
+   {
+    "question": "¿Por qué son importantes estos escritos?",
+    "answer": "Muestran a Pascal no solo como un pensador brillante, sino como un hombre de profunda fe personal, que escribe a personas que amaba sobre la muerte, la enfermedad, la conversión y la vida cristiana. Arrojan luz sobre cómo tomaron forma por primera vez las ideas de los Pensamientos, y muchos lectores los encuentran más personales y conmovedores que sus obras mayores."
+   }
+  ],
   "publication_year": 1859,
   "source_type": "ai_translation",
   "source_url": "https://en.wikisource.org/wiki/Blaise_Pascal",

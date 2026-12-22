@@ -14,7 +14,32 @@
   "description": "Una guía concisa y fiel al corazón pastoral de Richard Baxter: el reposo eterno de los santos, el llamado a los inconversos y el encargo del pastor de mirar por sí mismo y por todo el rebaño. Quince capítulos breves, cada uno de los cuales termina con preguntas y una oración, escritos por Ochorus como compañía a las propias obras de Baxter, que son de dominio público y a las que animamos de corazón al lector a acudir directamente.",
   "hook": "",
   "about_html": "<p>Este libro es una guía sobre Richard Baxter, no un libro escrito por él. Escrito por Ochorus, vierte la sabiduría pastoral del gran puritano de Kidderminster en quince capítulos breves en un lenguaje llano y moderno.</p><p>Baxter escribió, según sus propias palabras, como un moribundo a moribundos, y esa urgencia nunca lo abandonó. De toda una vida de enfermedad y trabajo surgieron libros que la iglesia nunca ha dejado de leer: El reposo eterno de los santos, sobre el cielo hacia el que caminan los cansados; Un llamado a los inconversos, dirigido con lágrimas a los indiferentes; y El pastor reformado, todavía el libro más penetrante que un pastor puede leer sobre su propia alma. Este volumen sigue esos temas y otros más (la conversión, la religión en el hogar, la crucifixión del mundo, el consejo para los melancólicos, la paz entre los cristianos) y termina cada capítulo, como lo haría Baxter, con el examen de sí mismo y la oración.</p><p>Los escritos de Baxter son de dominio público y están disponibles gratuitamente. Como su inglés del siglo XVII puede resultar arduo, esta guía vierte su pensamiento a prosa moderna en lugar de citarlo, y nombra sus obras a lo largo del texto para que el lector pueda acudir a la fuente. Las citas bíblicas siguen el texto de la versión Reina-Valera.</p>",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es Las enseñanzas clave de Richard Baxter?",
+    "answer": "Es una guía breve al corazón pastoral de Richard Baxter, escrita como complemento a sus propias obras y no por él. Tras un capítulo sobre su vida, presenta su llamado a ser un simple cristiano, el reposo eterno de los santos, el llamado a los inconversos, la fe y la justificación, la obra del pastor y de la catequesis, la religión familiar, la vida de fe, aprovechar bien el tiempo, consejos para los melancólicos, la paz entre los cristianos, el sufrimiento y los pensamientos ante la muerte."
+   },
+   {
+    "question": "¿Quién fue Richard Baxter?",
+    "answer": "Richard Baxter nació el 12 de noviembre de 1615 en Rowton, Shropshire. Nunca fue a la universidad, pero a fuerza de leer llegó a ser uno de los hombres más sabios de Inglaterra. En 1641 fue a Kidderminster, una ruda ciudad de tejedores, donde su paciente labor pastoral transformó la parroquia en unos veinte años. Después de 1662 fue expulsado de la Iglesia de Inglaterra, predicó cuando se le permitía y escribió unas 140 obras. Murió en Londres el 8 de diciembre de 1691, a los setenta y seis años."
+   },
+   {
+    "question": "¿Qué quería decir Baxter con «un simple cristiano»?",
+    "answer": "Cansado de que le preguntaran a qué partido pertenecía, Baxter dijo que era cristiano, un simple cristiano, sin otra religión, y que no aceptaría que lo etiquetaran con ningún nombre más estrecho. El complemento dedica un capítulo a esto y señala que casi tres siglos después C. S. Lewis tomó prestada la expresión para un libro. También da forma al capítulo posterior sobre la paz entre los cristianos, por la que Baxter trabajó toda su vida."
+   },
+   {
+    "question": "¿De qué trata El pastor reformado?",
+    "answer": "Es el encargo de Baxter a los ministros, sobre las palabras de Pablo: «Mirad por vosotros y por todo el rebaño». Llamaba a los pastores a cuidar primero su propia alma y luego a ocuparse de cada persona de la parroquia, sobre todo visitando a las familias y enseñándoles una por una. En Kidderminster se dedicó a catequizar a los hogares de su parroquia. El complemento dedica capítulos al pastor y a la catequesis, con una advertencia sobre cómo aplicar su método hoy."
+   },
+   {
+    "question": "¿Dice el libro que hay que leer a Baxter con cuidado?",
+    "answer": "Sí. Menciona su enseñanza sobre la justificación, donde su preocupación por proteger la santidad lo llevó a un remedio que, a juicio de la mayoría de los teólogos reformados de entonces y después, comprometía la gratuidad de la justificación. Sus seguidores posteriores llevaron sus ideas más lejos que él, y la controversia sobre lo que se llamó neonomianismo dividió al inconformismo inglés durante generaciones. El complemento expone ambas posturas y luego dice con claridad que coincide con ese juicio mayoritario."
+   },
+   {
+    "question": "¿Por dónde empezar a leer a Richard Baxter?",
+    "answer": "La guía de lectura del libro recomienda comenzar con El pastor reformado (1656), su libro más útil y el que todavía se lee, que todo pastor, anciano y maestro de escuela dominical debería leer una vez. Después, leer Llamado a los inconversos (1658), breve, sencillo y todavía útil como regalo evangelístico. El reposo eterno de los santos (1650) se lee mejor en una versión abreviada, que conserva la descripción del cielo y las indicaciones para la meditación celestial."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

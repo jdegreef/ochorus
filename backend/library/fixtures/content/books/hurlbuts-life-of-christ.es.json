@@ -14,7 +14,32 @@
   "description": "La vida de Jesús contada como una sola historia continua, con la sencillez suficiente para que un niño pueda seguirla, pero sin ser nunca infantil: desde la visita del ángel a Nazaret, pasando por el nacimiento en Belén, la niñez en Galilea, los milagros y las parábolas, la última cena y la cruz, hasta el sepulcro vacío y la ascensión. Jesse Lyman Hurlbut se ciñe estrictamente a los cuatro evangelios, sin añadir escenas imaginarias, de modo que los lectores más jóvenes son llevados directamente a la Biblia misma. Sus más de cien capítulos breves, cada uno una sola escena, lo hacen ideal para leer en voz alta, una historia cada vez.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué es La vida de Cristo de Hurlbut para jóvenes y mayores?",
+    "answer": "Es un relato de la vida de Jesús como una sola historia continua, escrito por Jesse Lyman Hurlbut, ministro metodista estadounidense y líder de escuela dominical, conocido sobre todo por su Historia de la Biblia. Escrito con sencillez para los niños, pero nunca de forma infantil, sigue a Jesús desde la visita del ángel a Nazaret hasta la ascensión."
+   },
+   {
+    "question": "¿Añade Hurlbut escenas imaginarias a los Evangelios?",
+    "answer": "No. Hurlbut se ciñe estrictamente a lo que registran los cuatro Evangelios, sin añadir episodios inventados. Señala, por ejemplo, que aunque muchos artistas han pintado a María, ninguno sabía cómo era; todo lo que realmente sabemos de ella lo leemos en los Evangelios. Su propósito es llevar a los jóvenes lectores directamente a la Biblia."
+   },
+   {
+    "question": "¿Por qué dice Hurlbut que todos deberían conocer la vida de Cristo?",
+    "answer": "En su primer capítulo observa que la gente quiere saber de personajes famosos como Washington, Lincoln o la reina Victoria. Pero por cada libro sobre Washington, Napoleón o Colón hay cientos sobre Jesús, y cada año se imprimen millones de Biblias, porque ese libro habla de él. Es la persona más importante que jamás haya vivido."
+   },
+   {
+    "question": "¿Cómo está organizado el libro?",
+    "answer": "Está dividido en más de cien capítulos breves, cada uno de los cuales narra una escena: el nacimiento en Belén, la visita del niño al templo, el bautismo, la tentación, el llamamiento de los discípulos, los milagros y las parábolas, la última cena, la cruz y la resurrección. Cada capítulo puede leerse en voz alta en pocos minutos."
+   },
+   {
+    "question": "¿Para quién es este libro?",
+    "answer": "Como dice el título, para jóvenes y mayores. Padres y maestros pueden leerlo en voz alta a los niños un capítulo cada vez, y los lectores mayores pueden usarlo como un panorama claro y continuo de los Evangelios. Comienza con capítulos sobre la tierra y el pueblo del tiempo de Jesús, para ayudar a imaginar el escenario."
+   },
+   {
+    "question": "¿Cómo termina el libro?",
+    "answer": "Sigue los relatos de los Evangelios a través del juicio, la crucifixión y la sepultura de Jesús, la tumba vacía y sus apariciones a los discípulos, hasta su ascensión al cielo. Hurlbut concluye con la esperanza y la comisión que Jesús dejó a sus seguidores, invitando al lector a conocerlo y seguirlo personalmente."
+   }
+  ],
   "publication_year": null,
   "source_type": "ai_translation",
   "source_url": "",

@@ -14,7 +14,32 @@
   "description": "Cuando Blaise Pascal murió en 1662, a los treinta y nueve años, dejó cientos de notas para una gran defensa de la fe cristiana que nunca llegó a terminar. Sus amigos de Port-Royal las publicaron en 1670 con el título de Pensées, es decir, «Pensamientos». Pascal no comienza con pruebas sacadas de la naturaleza, sino con el hombre mismo: su grandeza y su miseria, su inquietud, las diversiones con que se esconde de la única pregunta que importa. Aquí están la caña pensante, la famosa apuesta, «el corazón tiene sus razones, que la razón no conoce», y el «Misterio de Jesús», escrito como si estuviera de rodillas junto a Cristo en Getsemaní.",
   "hook": "",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "¿Qué son los Pensamientos de Pascal?",
+    "answer": "Cuando Blaise Pascal murió en 1662, a los treinta y nueve años, dejó cientos de notas para una gran defensa de la fe cristiana que nunca terminó. Sus amigos de Port-Royal las publicaron en 1670 con el título de Pensamientos. Algunos son párrafos pulidos y otros apenas una línea, pero juntos forman uno de los libros más penetrantes jamás escritos sobre la fe y la condición humana."
+   },
+   {
+    "question": "¿Por qué empieza Pascal por la naturaleza humana y no por las pruebas?",
+    "answer": "Pascal creía que los argumentos tomados de la naturaleza rara vez convierten a nadie. En su lugar, empieza por el hombre mismo: su grandeza y su miseria, su inquietud y sus contradicciones. Solo el cristianismo, sostiene, explica ambas a la vez, al enseñar que fuimos hechos para Dios y hemos caído lejos de él. Quien ve ese enigma en sí mismo está listo para buscar la respuesta."
+   },
+   {
+    "question": "¿Qué es la caña pensante?",
+    "answer": "Pascal escribe que el hombre no es más que una caña, la más débil de la naturaleza, pero una caña que piensa. Basta un vapor o una gota de agua para matarlo. Pero aunque el universo lo aplastara, el hombre sería aún más noble que lo que lo mata, porque sabe que muere, mientras que el universo no sabe nada. Toda nuestra dignidad, dice, consiste en el pensamiento."
+   },
+   {
+    "question": "¿Qué dice Pascal sobre la diversión?",
+    "answer": "Pascal observa que toda la desdicha de los hombres viene de una sola cosa: no saber quedarse tranquilos en una habitación. La gente persigue el juego, la caza, la guerra y los negocios no por el premio, sino por la distracción, porque si se quedaran en reposo sentirían su nada, su debilidad y su vacío. La diversión nos impide pensar en la muerte y en Dios, y precisamente por eso la deseamos tanto."
+   },
+   {
+    "question": "¿Qué quería decir Pascal con «el corazón tiene sus razones»?",
+    "answer": "La frase completa es: el corazón tiene sus razones que la razón no conoce. Pascal no despreciaba la razón, pero sostenía que las verdades más profundas, incluido Dios mismo, se perciben con el corazón y no se alcanzan solo con argumentos. La fe, escribe en otro lugar, es Dios sensible al corazón, no a la razón."
+   },
+   {
+    "question": "¿Qué es el Misterio de Jesús?",
+    "answer": "Es una meditación que Pascal escribió como si velara con Cristo en Getsemaní. Reflexiona que Jesús estará en agonía hasta el fin del mundo, y que no hay que dormir durante ese tiempo. Luego oye a Cristo que le habla: «Consuélate, no me buscarías si no me hubieras encontrado», y «Pensaba en ti en mi agonía»."
+   }
+  ],
   "publication_year": 1670,
   "source_type": "ai_translation",
   "source_url": "https://www.gutenberg.org/ebooks/18269",
