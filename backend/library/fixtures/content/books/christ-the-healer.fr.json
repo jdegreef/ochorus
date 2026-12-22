@@ -12,7 +12,32 @@
   "cover_title": "",
   "description": "Cinq sermons sur la guérison divine, publiés en 1924 à la demande des pasteurs et d’autres personnes des villes où Bosworth avait tenu des campagnes de réveil aux États-Unis et au Canada. Écrits, comme il le reconnaît dans sa préface, sous une forte pression et dans la fatigue, entre deux réveils, ils ne prétendent à aucun style littéraire ; leur seul but est d’exposer l’argument aussi simplement que possible : que la guérison du corps, comme le pardon, a été prévue dans l’expiation de Christ, que c’est la volonté de Dieu de guérir, et comment le malade peut se l’approprier par la foi en sa Parole. Bosworth répond aux objections courantes, dont l’« écharde » de Paul, et termine par trente et une questions et des témoignages de personnes guéries dans ses réunions.",
   "about_html": "",
-  "qa": [],
+  "qa": [
+   {
+    "question": "Qu’est-ce que Christ le guérisseur ?",
+    "answer": "C’est un recueil de sermons sur la guérison divine de F. F. Bosworth, publié en 1924 à la demande de pasteurs des villes où il avait tenu des campagnes de réveil aux États-Unis et au Canada. Bosworth reconnaît dans la préface qu’il a écrit sous la pression et dans la fatigue, entre deux réunions, en ne visant que l’exposé le plus simple possible de l’argument biblique."
+   },
+   {
+    "question": "Quel est l’argument principal de Christ le guérisseur ?",
+    "answer": "Bosworth soutient que la guérison du corps, comme le pardon des péchés, a été prévue dans l’expiation de Christ ; que Dieu veut guérir ; et que les malades peuvent la recevoir par la foi en la parole de Dieu. Il raisonne ainsi : puisque la maladie, qu’il appelle une mort commencée, est entrée dans le monde par le péché, la rédemption du péché par Christ s’étend aussi à la maladie."
+   },
+   {
+    "question": "Comment Bosworth se sert-il d’Ésaïe 53 ?",
+    "answer": "Il comprend Ésaïe 53.4, « ce sont nos souffrances qu’il a portées, c’est de nos douleurs qu’il s’est chargé », comme visant la maladie et la douleur du corps, et pas seulement la tristesse de l’âme. Sa preuve clé est Matthieu 8.16-17, qui dit que Jésus guérit tous les malades afin que s’accomplisse la parole d’Ésaïe : « Il a pris nos infirmités, et il s’est chargé de nos maladies. » Il y voit un commentaire inspiré de la prophétie."
+   },
+   {
+    "question": "Que dit Bosworth de l’écharde de Paul ?",
+    "answer": "Bosworth invite les lecteurs qui voient la maladie comme une écharde dans la chair devant demeurer à lire d’abord ce sermon. Il soutient que Paul lui-même appelle cette écharde un ange de Satan envoyé pour le souffleter, et il la comprend comme la persécution et l’opposition que Paul affrontait, non comme une maladie. On ne peut donc, dit-il, s’en servir pour affirmer que Dieu veut que les chrétiens restent malades."
+   },
+   {
+    "question": "D’où vient la foi pour la guérison, selon Bosworth ?",
+    "answer": "Il insiste sur le fait que la foi vient de ce qu’on entend, et ce qu’on entend vient de la parole de Dieu. Beaucoup de malades, dit-il, n’ont pas été guéris parce qu’ils n’ont jamais entendu que c’est la volonté de Dieu, les pasteurs ne l’ayant pas prêché. Il exhorte les malades à remplir leur esprit des promesses de Dieu, à agir en conséquence et à remercier Dieu avant même de voir le changement."
+   },
+   {
+    "question": "Que contient encore le livre ?",
+    "answer": "Outre les sermons, le livre comprend une section de questions et réponses sur les objections courantes, et des témoignages de personnes disant avoir été guéries lors des réunions de Bosworth. Bosworth fut l’un des évangélistes de guérison les plus connus de son temps, et le livre est resté édité et influent dans les milieux pentecôtistes et charismatiques."
+   }
+  ],
   "publication_year": 1924,
   "source_type": "ai_translation",
   "source_url": "https://archive.org/details/christhealerserm00bosw_0",
