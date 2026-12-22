@@ -71,7 +71,7 @@ class ChapterBatchTests(TestCase):
         # its chapters are not offered to search (no hreflang to them).
         self.assertEqual(first["indexed_languages"], ["en"])
         self.assertTrue(first["has_modern_edition"])
-        self.assertIn('href="/scripture/romans/8/28/"', first["body_html"])
+        self.assertIn('href="/scripture/romans/8/#v28"', first["body_html"])
         self.assertTrue(any(r["page"] for r in first["scripture_refs"]))
         self.assertTrue(any(r["page"] is None for r in first["scripture_refs"]))
 
@@ -106,7 +106,7 @@ class ChapterBatchTests(TestCase):
         (chapter,) = res.data
         self.assertEqual(chapter, self.client.get("/api/library/books/w/chapters/1/?language=es").data)
         self.assertEqual(chapter["scripture_refs"], [])
-        self.assertIn('href="/scripture/romans/8/28/"', chapter["body_html"])
+        self.assertIn('href="/scripture/romans/8/#v28"', chapter["body_html"])
         self.assertFalse(chapter["has_modern_edition"])
         self.assertFalse(chapter["is_modern_edition"])
 

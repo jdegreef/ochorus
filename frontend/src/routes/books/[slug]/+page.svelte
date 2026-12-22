@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { scriptureLinkHref } from '$lib/scriptureLink';
 	import { assetUrl } from '$lib/assetUrl';
 	import ForPromo from '$lib/components/ForPromo.svelte';
 	import Arrow from '$lib/components/Arrow.svelte';
@@ -1266,8 +1267,7 @@
 				{#each book.scripture as entry, i (entry.reference)}{#if i}{', '}{/if}<a
 						class="whitespace-nowrap"
 						href={entry.page
-							? `/scripture/${entry.page.book}/${entry.page.chapter}/` +
-								(entry.page.verse ? `${entry.page.verse}/` : '')
+							? scriptureLinkHref(entry.page)
 							: localizeHref(`/search?q=${encodeURIComponent(entry.reference)}`)}>{entry.reference}</a
 					>{/each}
 			</p>

@@ -2781,7 +2781,7 @@ class ChapterBatch:
 
     def __init__(self, book, chapters):
         from .scripture import cited_references, reference_candidates
-        from .scripture_graph import page_url, pages_for
+        from .scripture_graph import link_url, pages_for
 
         # Both from one query: the batch's query count is pinned by a test.
         self.available_languages, self.indexed_languages = _book_languages(book.slug)
@@ -2823,7 +2823,7 @@ class ChapterBatch:
         refs = [ref for cited in self._cited.values() for ref in cited]
         pages = pages_for(list(dict.fromkeys(candidates + refs)))
         self.scripture_links = {
-            ref: page_url(pages[ref]) for ref in candidates if pages.get(ref)
+            ref: link_url(pages[ref]) for ref in candidates if pages.get(ref)
         }
         self._pages = pages
         # A Bible chapter's related passages (library/bible_crossrefs): the
